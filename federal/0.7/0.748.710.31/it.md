@@ -1,0 +1,916 @@
+---
+jurisdiction: "CH"
+sr: "0.748.710.31"
+eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
+title: "Protocollo del 24 febbraio 1988 per la repressione degli atti illeciti di violenza negli aeroporti adibiti all'aviazione civile internazionale, complementare alla Convenzione per la repressione di atti illeciti contro la sicurezza dell'aviazione civile, fatta a Montreal il 23 settembre 1971"
+lang: "it"
+version: "2004-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20040213/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20040213-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Traduzione1
+
+0.748.710.31
+
+Protocollo
+per la repressione degli atti illeciti di violenza
+negli aeroporti adibiti all’aviazione civile internazionale,
+complementare alla Convenzione per la repressione di atti illeciti
+contro la sicurezza dell’aviazione civile,
+fatta a Montreal il 23 settembre 1971
+Concluso a Montreal il 24 febbraio 1988
+Approvato dall’Assemblea federale il 18 giugno 19902
+Ratificato dalla Svizzera con strumento depositato il 9 ottobre 1990
+Entrato in vigore per la Svizzera l’8 novembre 1990
+
+(Stato 30 marzo 2004)
+
+Gli Stati parti al presente protocollo,
+considerando che gli atti illeciti di violenza che pongono a repentaglio o sono di
+natura tale da porre a repentaglio la sicurezza delle persone negli aeroporti adibiti
+all’aviazione civile internazionale o che pregiudicano la sicurezza della gestione di
+tali aeroporti, minano la fiducia dei popoli di tutto il mondo nella sicurezza di tali
+aeroporti, e turbano la sicurezza e l’andamento ordinato dell’aviazione civile in tutti
+gli Stati;
+considerando che tali atti sono motivo di grave preoccupazione per la Comunità
+internazionale e che, al fine di prevenirli, è urgente prevedere misure appropriate per
+la punizione degli autori di tali atti;
+considerando che è necessario adottare disposizioni complementari a quelle della
+Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione
+civile, fatta a Montreal il 23 settembre 19713, per far fronte a tali atti illeciti di
+violenza negli aeroporti adibiti all’aviazione civile internazionale,
+hanno convenuto le seguenti disposizioni:
+Art. I
+Il presente Protocollo integra la Convenzione per la repressione di atti illeciti contro
+la sicurezza dell’aviazione civile fatta a Montreal il 23 settembre 19714 (in appresso
+denominata «la Convenzione»). La Convenzione ed il Protocollo saranno considerati
+ed interpretati tra le Parti al presente Protocollo come un solo ed unico strumento.
+
+RU 1990 1935; FF 1989 III 418 ediz. franc. 1989 III 425 ediz. ted.
+1
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
+2
+RU 1990 1934
+3
+RS 0.748.710.3
+4
+RS 0.748.710.3
+
+1
+
+0.748.710.31
+
+Aviazione
+
+Art. II
+1. All’articolo 1 della Convenzione, è aggiunto il nuovo capoverso 1bis in appresso:
+…5
+2. Al capoverso 2 lettera a) dell’articolo 1 della Convenzione, sono inserite le
+seguenti parole dopo le parole «capoverso 1»:
+…6
+Art. III
+All’articolo 5 della Convenzione è aggiunto il seguenti capoverso 2bis:
+…7
+Art. IV
+Il presente Protocollo è aperto il 24 febbraio 1988 a Montreal alla firma degli Stati
+partecipanti alla Conferenza internazionale di diritto aereo, svoltasi a Montreal dal 9
+al 24 febbraio 1988. Dopo il 1° marzo 1988, esso sarà aperto alla firma di tutti gli
+Stati a Londra, Mosca, Washington e Montreal, fino alla sua entrata in vigore ai
+sensi dell’articolo VI.
+Art. V
+1. Il presente Protocollo sarà sottoposto alla ratifica degli Stati firmatari.
+2. Ogni Stato che non è uno Stato contraente della Convenzione può ratificare il
+presente Protocollo se contestualmente ratifica la Convenzione, o vi aderisce, in
+conformità con l’articolo 15 di quest’ultima.
+3. Gli strumenti di ratifica saranno depositati presso i governi degli Stati Uniti
+d’America, del Regno Unito di Gran Bretagna e d’Irlanda del Nord e dell’Unione
+delle Repubbliche socialiste sovietiche, o presso l’Organizzazione dell’aviazione
+civile internazionale, designate da detti strumenti come depositari.
+Art. VI
+1. Non appena dieci degli Stati firmatari avranno depositato i loro strumenti di
+ratifica del presente Protocollo, esso entrerà in vigore tra gli stessi il trentesimo
+giorno dopo la data di deposito del decimo strumento di ratifica. Nei confronti di
+ciascuno Stato che depone il proprio strumento di ratifica successivamente a tale
+data, esso entrerà in vigore il trentesimo giorno dopo il deposito del suo strumento di
+ratifica.
+
+5
+6
+7
+
+2
+
+Frase introdotta in detta Convenzione
+Frase introdotta in detta Convenzione
+Frase introdotta in detta Convenzione
+
+Repressione di atti illeciti contro la sicurezza
+dell’aviazione civile – Prot.
+
+0.748.710.31
+
+2. A partire dalla sua entrata in vigore, il presente Protocollo sarà registrato dai
+depositari, ai sensi dell’articolo 102 della Carta delle Nazioni Unite8 e dell’articolo
+83 della Convenzione sull’Aviazione Civile internazionale (Chicago, 1944)9.
+Art. VII
+1. Dopo la sua entrata in vigore, il presente Protocollo sarà aperto all’adesione di
+ogni Stato non firmatario.
+2. Ogni Stato che non è Stato contraente della Convenzione può aderire al presente
+Protocollo se contestualmente ratifica la Convenzione, o vi aderisce in conformità
+con l’articolo 15 di quest’ultima.
+3. Gli strumenti di adesione saranno depositati presso i depositari e l’adesione
+produrrà i suoi effetti il trentesimo giorno dopo tale deposito.
+Art. VIII
+1. Ogni Parte al presente Protocollo può denunciarlo per mezzo di notifica scritta
+indirizzata ai depositari.
+2. La denuncia produrrà i suoi effetti sei mesi dopo la data alla quale la notifica è
+stata ricevuta dai depositari.
+3. La denuncia del presente Protocollo non ha di per sé effetto di una denuncia della
+Convenzione.
+4. La denuncia della Convenzione da parte di uno Stato contraente della Convenzione, completata dal presente Protocollo, ha anche effetto di denuncia del presente
+Protocollo.
+Art. IX
+1. I depositari informeranno sollecitamente tutti gli Stati che hanno firmato il presente Protocollo o vi hanno aderito, nonché tutti gli Stati che hanno firmato la Convenzione o vi hanno aderito:
+a)
+
+della data di ciascuna firma e della data del deposito di ciascun strumento di
+ratifica del presente Protocollo o di adesione a quest’ultimo;
+
+b)
+
+della ricezione di ogni notifica di denuncia del presente Protocollo, e della
+data di tale ricezione.
+
+2. I depositari notificheranno altresì agli Stati di cui al paragrafo 1 la data alla quale
+il presente Protocollo è entrato in vigore in conformità con l’articolo VI.
+
+8
+9
+
+RS 0.120
+RS 0.748.0
+
+3
+
+0.748.710.31
+
+Aviazione
+
+In fede di che i sottoscritti Plenipotenziari, a tal fine debitamente autorizzati, hanno
+firmato il presente Protocollo.
+Fatto a Montreal, il 24 febbraio 1988, in quattro originali, ciascuno in quattro testi
+autentici redatti in lingua francese, inglese, spagnola e russa.
+(Seguono le firme)
+
+4
+
+0.748.710.31
+
+Repressione di atti illeciti contro la sicurezza
+dell’aviazione civile – Prot.
+
+Campo d’applicazione del Protocollo il 13 febbraio 2004
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Albania
+Algeria
+Arabia Saudita
+Argentina
+Australia
+Austria
+Azerbaigian
+Bahrein
+Barbados
+Belarus
+Belgio
+Belize
+Bosnia e Erzegovina
+Botswana
+Brasile
+Brunei
+Bulgaria
+Burkina Faso
+Cambogia
+Camerun
+Canada
+Capo Verde
+Cile
+Cina*
+Hong Kong
+Corea (Sud)
+Costa Rica
+Croazia
+Danimarca*
+Isole Faeröer
+Egitto
+El Salvador
+Emirati Arabi Uniti
+Estonia
+Etiopia
+Figi
+Finlandia
+Francia*
+
+29 aprile
+6 ottobre
+21 febbraio
+12 febbraio
+23 ottobre
+28 dicembre
+23 marzo
+12 febbraio
+12 settembre
+1° maggio
+20 aprile
+10 giugno
+15 agosto
+30 ottobre
+9 maggio
+20 dicembre
+26 marzo
+8 dicembre
+8 novembre
+13 marzo
+2 agosto
+12 settembre
+15 agosto
+5 marzo
+18 giugno
+27 giugno
+22 aprile
+12 giugno
+23 novembre
+27 settembre
+25 luglio
+8 aprile
+9 marzo
+22 dicembre
+15 dicembre
+21 settembre
+3 aprile
+6 settembre
+
+Entrata in vigore
+
+2002 A
+1995 A
+1989
+1992
+1990 A
+1989
+2000 A
+1996 A
+2002 A
+1989
+1999
+1998 A
+1994 S
+2000 A
+1997
+2000 A
+1991
+1998 A
+1996 A
+2003
+1993
+2002 A
+1989
+1999
+1997
+1990
+2003
+1993 S
+1989
+1994
+2000
+1998
+1989
+1993 A
+1999
+1992 A
+1998
+1989
+
+29 maggio
+5 novembre
+6 agosto
+13 marzo
+22 novembre
+27 gennaio
+22 aprile
+13 marzo
+12 ottobre
+6 agosto
+20 maggio
+10 luglio
+6 marzo
+29 novembre
+8 giugno
+19 gennaio
+25 aprile
+7 gennaio
+8 dicembre
+8 dicembre
+1° settembre
+12 ottobre
+14 settembre
+4 aprile
+1° luglio
+27 luglio
+22 maggio
+8 ottobre
+23 dicembre
+1° ottobre
+24 agosto
+8 maggio
+6 agosto
+21 gennaio
+14 gennaio
+21 ottobre
+3 maggio
+6 ottobre
+
+2002
+1995
+1989
+1992
+1990
+1990
+2000
+1996
+2002
+1989
+1999
+1998
+1992
+2000
+1997
+2001
+1991
+1999
+1996
+2003
+1993
+2002
+1989
+1999
+1997
+1990
+2003
+1991
+1989
+1994
+2000
+1998
+1989
+1994
+2000
+1992
+1998
+1989
+
+5
+
+0.748.710.31
+
+Aviazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Gambia
+Georgia
+Germania
+Ghana
+Giappone
+Giordania
+Grecia
+Guatemala
+Guinea
+India
+Iran
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kazakstan
+Kenya
+Kirghizistan
+Kuwait
+Laos
+Libano
+Liberia
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Maldive
+Mali
+Malta
+Marocco
+Marshall, Isole
+Maurizio
+Messico
+Micronesia
+Moldova
+Monaco
+Mongolia
+Mozambico
+Myanmar
+
+16 giugno
+15 febbraio
+25 aprile
+15 luglio
+24 aprile
+18 settembre
+25 aprile
+11 ottobre
+1° ottobre
+22 marzo
+14 febbraio
+31 gennaio
+26 luglio
+9 maggio
+2 aprile
+13 marzo
+18 maggio
+5 ottobre
+28 febbraio
+8 marzo
+7 ottobre
+27 maggio
+10 marzo
+26 luglio
+26 febbraio
+4 dicembre
+14 novembre
+4 gennaio
+30 marzo
+22 marzo
+31 ottobre
+14 giugno
+15 febbraio
+30 maggio
+17 agosto
+11 ottobre
+19 marzo
+20 giugno
+22 dicembre
+22 settembre
+16 gennaio
+20 maggio
+
+6
+
+Entrata in vigore
+
+2000 A
+1999 A
+1994
+1997
+1998 A
+1992
+1991
+1994 A
+1998 A
+1995 A
+2002 A
+1990 A
+1991
+1990
+1993
+1990
+1995 A
+1995
+2000 A
+1989
+2002 A
+1996
+2003
+1996 A
+2001 A
+1996 A
+2003
+1995 S
+1998
+1999 A
+1990 A
+1991 A
+2002
+1989
+1989
+1990
+2003 A
+1997 A
+1993 A
+1999 A
+2003 A
+1996 A
+
+16 luglio
+17 marzo
+25 maggio
+14 agosto
+24 maggio
+18 ottobre
+25 maggio
+10 novembre
+31 ottobre
+21 aprile
+16 marzo
+2 marzo
+25 agosto
+8 giugno
+2 maggio
+12 aprile
+17 giugno
+4 novembre
+29 marzo
+6 agosto
+6 novembre
+26 giugno
+9 aprile
+25 agosto
+28 marzo
+3 gennaio
+14 dicembre
+17 settembre
+29 aprile
+21 aprile
+30 novembre
+14 luglio
+17 marzo
+6 agosto
+16 settembre
+10 novembre
+18 aprile
+20 luglio
+21 gennaio
+22 ottobre
+15 febbraio
+21 giugno
+
+2000
+1999
+1994
+1997
+1998
+1992
+1991
+1994
+1998
+1995
+2002
+1990
+1991
+1990
+1993
+1990
+1995
+1995
+2000
+1989
+2002
+1996
+2003
+1996
+2001
+1997
+2003
+1991
+1998
+1999
+1990
+1991
+2002
+1989
+1989
+1990
+2003
+1997
+1994
+1999
+2003
+1996
+
+0.748.710.31
+
+Repressione di atti illeciti contro la sicurezza
+dell’aviazione civile – Prot.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Nicaragua
+Nigeria
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi*
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Portogallo
+Regno Unito
+Isola di Man
+Repubblica Ceca
+Repubblica centrafricana
+Romania
+Russia
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+Senegal
+Serbia e Montenegro
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Tagikistan
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+
+23 aprile
+25 marzo
+29 maggio
+2 agosto
+27 novembre
+11 luglio
+26 settembre
+12 ottobre
+10 aprile
+11 luglio
+23 luglio
+7 giugno
+18 dicembre
+15 novembre
+14 febbraio
+25 marzo
+1° luglio
+3 settembre
+31 marzo
+11 giugno
+29 novembre
+9 luglio
+24 marzo
+6 settembre
+22 novembre
+18 luglio
+20 marzo
+27 maggio
+8 maggio
+11 febbraio
+19 ottobre
+21 settembre
+15 maggio
+27 marzo
+26 luglio
+9 ottobre
+29 febbraio
+14 maggio
+9 febbraio
+3 aprile
+7 giugno
+
+Entrata in vigore
+
+2002 A
+2003 A
+1990
+1999
+1992 A
+1995
+2000
+1995 A
+1996 A
+2002 A
+2002 A
+1989
+2001
+1990
+1997
+1993 S
+1991 A
+1998
+1989
+1990 A
+1991
+1998 A
+2003
+2001 S
+1996 A
+2002 A
+1995 S
+1992 S
+1991
+1997
+1994
+1998 A
+2000
+2003 A
+1990
+1990
+1996 A
+1996 A
+1990
+2001 A
+1994 A
+
+23 maggio
+24 aprile
+28 giugno
+1° settembre
+27 dicembre
+10 agosto
+26 ottobre
+11 novembre
+10 maggio
+10 agosto
+22 agosto
+6 agosto
+17 gennaio
+15 dicembre
+14 febbraio
+1° gennaio
+31 luglio
+3 ottobre
+6 agosto
+11 luglio
+29 dicembre
+8 agosto
+24 marzo
+27 aprile
+22 dicembre
+17 agosto
+1° gennaio
+25 giugno
+7 giugno
+13 marzo
+18 novembre
+21 ottobre
+14 giugno
+26 aprile
+25 agosto
+8 novembre
+30 giugno
+13 giugno
+11 marzo
+3 maggio
+7 luglio
+
+2002
+2003
+1990
+1999
+1992
+1995
+2000
+1995
+1996
+2002
+2002
+1989
+2002
+1990
+1997
+1993
+1991
+1998
+1989
+1990
+1991
+1998
+2003
+1992
+1996
+2002
+1993
+1991
+1991
+1997
+1994
+1998
+2000
+2003
+1990
+1990
+1996
+1996
+1990
+2001
+1994
+
+7
+
+0.748.710.31
+
+Aviazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Turchia
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vietnam
+
+7 luglio
+25 maggio
+3 gennaio
+17 marzo
+7 settembre
+3 dicembre
+7 febbraio
+25 agosto
+
+*
+
+8
+
+Entrata in vigore
+
+1989
+1999 A
+1990
+1994 A
+1988
+1998 A
+1994 A
+1999 A
+
+6 agosto
+24 giugno
+2 febbraio
+16 aprile
+6 agosto
+2 gennaio
+9 marzo
+24 settembre
+
+1989
+1999
+1990
+1994
+1989
+1999
+1994
+1999
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, non sono pubblicate nella RU. I testi inglesi si possono
+consultare sul Sito Internet del Governo degli Stati Uniti d’America: www.state.gov ed
+ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
+
+Repressione di atti illeciti contro la sicurezza
+dell’aviazione civile – Prot.
+
+0.748.710.31
+
+9
+
+0.748.710.31
+
+10
+
+Aviazione
