@@ -4,32 +4,34 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20030101-fr-pdf-a.pdf"
+version: "2003-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20031208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20031208-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-0.211.221.311
-
 Convention
 sur la protection des enfants et la coopération
 en matière d’adoption internationale
+
+0.211.221.311
+
 Conclue à La Haye le 29 mai 1993
 Approuvée par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 24 septembre 2002
 Entrée en vigueur pour la Suisse le 1er janvier 2003
 
-(Etat le 11 mars 2003)
+(Etat le 25 mai 2004)
 
 Les Etats signataires de la présente Convention,
 reconnaissant que, pour l’épanouissement harmonieux de sa personnalité, l’enfant
 doit grandir dans un milieu familial, dans un climat de bonheur, d’amour et de compréhension,
-rappelant que chaque Etat devrait prendre, par priorité, des mesures appropriées
-pour permettre le maintien de l’enfant dans sa famille d’origine,
+rappelant que chaque Etat devrait prendre, par priorité, des mesures appropriées pour
+permettre le maintien de l’enfant dans sa famille d’origine,
 reconnaissant que l’adoption internationale peut présenter l’avantage de donner une
-famille permanente à l’enfant pour lequel une famille appropriée ne peut être trouvée dans son Etat d’origine,
+famille permanente à l’enfant pour lequel une famille appropriée ne peut être trouvée
+dans son Etat d’origine,
 convaincus de la nécessité de prévoir des mesures pour garantir que les adoptions
 internationales aient lieu dans l’intérêt supérieur de l’enfant et le respect de ses
 droits fondamentaux, ainsi que pour prévenir l’enlèvement, la vente ou la traite
@@ -115,7 +117,6 @@ de droit entre l’enfant et sa famille d’origine,
 Protection des enfants et coopération en matière d'adoption - Conv.
 
 2.
-
 3.
 4.
 d)
@@ -179,9 +180,8 @@ enfants et réaliser les autres objectifs de la Convention.
 (2) Elles prennent directement toutes mesures appropriées pour:
 a)
 
-fournir des informations sur la législation de leurs Etats en matière
-d'adoption et d’autres informations générales, telles que des statistiques et
-formules types;
+fournir des informations sur la législation de leurs Etats en matière d'adoption et d’autres informations générales, telles que des statistiques et formules
+types;
 
 b)
 
@@ -279,8 +279,7 @@ Art. 16
 a)
 
 elle établit un rapport contenant des renseignements sur l’identité de
-l’enfant, son adoptabilité, son milieu social, son évolution personnelle et
-familiale, son passé médical et celui de sa famille, ainsi que sur ses besoins
+l’enfant, son adoptabilité, son milieu social, son évolution personnelle et familiale, son passé médical et celui de sa famille, ainsi que sur ses besoins
 particuliers;
 
 b)
@@ -294,8 +293,8 @@ elle s’assure que les consentements visés à l’art. 4 ont été obtenus; et
 
 d)
 
-elle constate, en se fondant notamment sur les rapports concernant l’enfant
-et les futurs parents adoptifs, que le placement envisagé est dans l’intérêt
+elle constate, en se fondant notamment sur les rapports concernant l’enfant et
+les futurs parents adoptifs, que le placement envisagé est dans l’intérêt
 supérieur de l’enfant.
 
 (2) Elle transmet à l’Autorité centrale de l’Etat d’accueil son rapport sur l’enfant, la
@@ -396,9 +395,9 @@ noms et adresses de ces organismes et personnes.
 
 Droit civil
 
-(4) Un Etat contractant peut déclarer auprès du dépositaire de la Convention que
-les adoptions d’enfants dont la résidence habituelle est située sur son territoire ne
-peuvent avoir lieu que si les fonctions conférées aux Autorités centrales sont exercées conformément au par. 1.
+(4) Un Etat contractant peut déclarer auprès du dépositaire de la Convention que les
+adoptions d’enfants dont la résidence habituelle est située sur son territoire ne peuvent avoir lieu que si les fonctions conférées aux Autorités centrales sont exercées
+conformément au par. 1.
 (5) Nonobstant toute déclaration effectuée conformément au par. 2, les rapports
 prévus aux art. 15 et 16 sont, dans tous les cas, établis sous la responsabilité de
 l’Autorité centrale ou d’autres autorités ou organismes, conformément au par. 1.
@@ -412,11 +411,9 @@ Art. 23
 l’Etat contractant où elle a eu lieu est reconnue de plein droit dans les autres Etats
 contractants. Le certificat indique quand et par qui les acceptations visées à l’art. 17,
 let. c, ont été données.
-(2) Tout Etat contractant, au moment de la signature, de la ratification, de
-l'acceptation, de l’approbation ou de l’adhésion, notifiera au dépositaire de la
-Convention l’identité et les fonctions de l’autorité ou des autorités qui, dans cet Etat,
-sont compétentes pour délivrer le certificat. Il lui notifiera aussi toute modification
-dans la désignation de ces autorités.
+(2) Tout Etat contractant, au moment de la signature, de la ratification, de l'acceptation, de l’approbation ou de l’adhésion, notifiera au dépositaire de la Convention
+l’identité et les fonctions de l’autorité ou des autorités qui, dans cet Etat, sont compétentes pour délivrer le certificat. Il lui notifiera aussi toute modification dans la
+désignation de ces autorités.
 Art. 24
 La reconnaissance d’une adoption ne peut être refusée dans un Etat contractant que
 si l’adoption est manifestement contraire à son ordre public, compte tenu de l’intérêt
@@ -439,9 +436,9 @@ c)
 de la rupture du lien préexistant de filiation entre l’enfant et sa mère et son
 père, si l’adoption produit cet effet dans l’Etat contractant où elle a eu lieu.
 
-(2) Si l’adoption a pour effet de rompre le lien préexistant de filiation, l’enfant
-jouit, dans l’Etat d’accueil et dans tout autre Etat contractant où l’adoption est reconnue, des droits équivalents à ceux résultant d’une adoption produisant cet effet
-dans chacun de ces Etats.
+(2) Si l’adoption a pour effet de rompre le lien préexistant de filiation, l’enfant jouit,
+dans l’Etat d’accueil et dans tout autre Etat contractant où l’adoption est reconnue,
+des droits équivalents à ceux résultant d’une adoption produisant cet effet dans chacun de ces Etats.
 8
 
 Protection des enfants et coopération en matière d'adoption - Conv.
@@ -471,12 +468,11 @@ Dispositions générales
 
 Art. 28
 La Convention ne déroge pas aux lois de l’Etat d’origine qui requièrent que
-l’adoption d’un enfant résidant habituellement dans cet Etat doive avoir lieu dans
-cet Etat ou qui interdisent le placement de l’enfant dans l’Etat d’accueil ou son déplacement vers cet Etat avant son adoption.
+l’adoption d’un enfant résidant habituellement dans cet Etat doive avoir lieu dans cet
+Etat ou qui interdisent le placement de l’enfant dans l’Etat d’accueil ou son déplacement vers cet Etat avant son adoption.
 Art. 29
-Aucun contact entre les futurs parents adoptifs et les parents de l’enfant ou toute
-autre personne qui a la garde de celui-ci ne peut avoir lieu tant que les dispositions
-de l’art. 4, let. a à c, et de l’art. 5, let. a, n’ont pas été respectées, sauf si l’adoption a
+Aucun contact entre les futurs parents adoptifs et les parents de l’enfant ou toute autre personne qui a la garde de celui-ci ne peut avoir lieu tant que les dispositions de
+l’art. 4, let. a à c, et de l’art. 5, let. a, n’ont pas été respectées, sauf si l’adoption a
 lieu entre membres d’une même famille ou si les conditions fixées par l’autorité
 compétente de l’Etat d’origine sont remplies.
 Art. 30
@@ -544,9 +540,9 @@ Protection des enfants et coopération en matière d'adoption - Conv.
 0.211.221.311
 
 Art. 38
-Un Etat dans lequel différentes unités territoriales ont leurs propres règles de droit
-en matière d’adoption ne sera pas tenu d’appliquer la Convention lorsqu’un Etat
-dont le système de droit est unifié ne serait pas tenu de l’appliquer.
+Un Etat dans lequel différentes unités territoriales ont leurs propres règles de droit en
+matière d’adoption ne sera pas tenu d’appliquer la Convention lorsqu’un Etat dont le
+système de droit est unifié ne serait pas tenu de l’appliquer.
 Art. 39
 (1) La Convention ne déroge pas aux instruments internationaux auxquels des Etats
 contractants sont Parties et qui contiennent des dispositions sur les matières réglées
@@ -605,8 +601,7 @@ d’acceptation ou d’approbation prévu par l’art. 43.
 (2) Par la suite, la Convention entrera en vigueur:
 a)
 
-pour chaque Etat ratifiant, acceptant ou approuvant postérieurement, ou
-adhérant, le premier jour du mois suivant l’expiration d’une période de trois
+pour chaque Etat ratifiant, acceptant ou approuvant postérieurement, ou adhérant, le premier jour du mois suivant l’expiration d’une période de trois
 mois après le dépôt de son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion;
 
@@ -620,13 +615,14 @@ Art. 47
 adressée par écrit au dépositaire.
 (2) La dénonciation prendra effet le premier jour du mois suivant l’expiration d’une
 période de douze mois après la date de réception de la notification par le dépositaire.
-Lorsqu’une période plus longue pour la prise d’effet de la dénonciation est spécifiée
+
 12
 
 Protection des enfants et coopération en matière d'adoption - Conv.
 
 0.211.221.311
 
+Lorsqu’une période plus longue pour la prise d’effet de la dénonciation est spécifiée
 dans la notification, la dénonciation prendra effet à l’expiration de la période en
 question après la date de réception de la notification.
 Art. 48
@@ -658,8 +654,7 @@ f)
 les dénonciations visées à l’art. 47.
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention.
-Fait à La Haye, le 29 mai 1993, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire, qui sera déposé dans les archives du Gouvernement du Royaume des Pays-Bas et dont une copie certifiée conforme sera remise,
+Fait à La Haye, le 29 mai 1993, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire, qui sera déposé dans les archives du Gouvernement du Royaume des Pays-Bas et dont une copie certifiée conforme sera remise,
 par la voie diplomatique, à chacun des Etats membres de la Conférence de La Haye
 de droit international privé lors de la dix-septième session, ainsi qu’à chacun des
 autres Etats ayant participé à cette Session.
@@ -706,6 +701,7 @@ Postfach 106022
 70049 Stuttgart
 Tél.: (711) 6375-416/415/417
 Fax: +49 (711) 6375-449
+RO 2004 2583
 
 14
 
@@ -953,7 +949,6 @@ Fax: +43 (463) 5363 1356
 19
 
 0.211.221.311
-
 Niederösterreichische Landesregierung
 Abteilung GS/6
 Landhausplatz 1, Haus 14
@@ -1013,6 +1008,22 @@ Rüdengasse 11
 Tél.: +43 (1) 4000 90714
 Fax: +43 (1) 4000 99 90714
 e-mail: zib@m11.magwien.gv.at
+Bélarus
+Centre national de l’adoption du ministère de l’Éducation
+22, rue Platonova,
+220071 Minsk
+République Bélarus
+Bolivie
+El Viceministerio de asuntos del niño, niña y adolescente (Vice-Ministry for
+Children and Youth Affairs)
+(dependiente del Ministerio sin cartera, responsable de asuntos campesinos e indígenas, genero y generacionales) (part of Ministry for Rural, Indigenous, Gender and
+Family Affairs)
+Edificio «Condor»
+1st floor
+Calle Batallón Colorados No. 25
+La Paz
+Bolivia
+Tél.: +591 (2) 214 1817
 Brésil
 Fédéral
 State Secretariat for Human Rights
@@ -1026,6 +1037,13 @@ Tél.: +55 (61) 429.3225
 +55 (61) 429.3481
 Fax: +55 (61) 223.4889
 +55 (61) 226.3125
+
+21
+
+0.211.221.311
+
+Droit civil
+
 Amapá
 Comissão Estadual Judiciária de Adoção do Estado do Amapá
 Prédio do Tribunal de Justiça do Estado
@@ -1048,13 +1066,6 @@ Tél.: +55 (82) 221.1475
 +55 (82) 221.1108
 Fax: +55 (82) 326.1997
 +55 (82) 326.4636
-
-21
-
-0.211.221.311
-
-Droit civil
-
 Amazonas
 Comissão Estadual Judiciária de Adoção Internacional do Amazonas
 Rua José Clemente no 380, Centro
@@ -1076,6 +1087,13 @@ Centro Administrativo Ministro José Américo, Bairro Cambeba
 60839-900, Fortaleza, CE
 Tél.: +55 (85) 216.2534
 Fax: +55 (85) 216.2536
+
+22
+
+Protection des enfants et coopération en matière d'adoption - Conv.
+
+0.211.221.311
+
 Distrito Federal
 Comissão Distrital Judiciária de Adoção
 Palácio da Justiça do Distrito Federal
@@ -1094,13 +1112,6 @@ Rua 10, no 150, 11 andar, Edifício Fórum, Setor Oeste
 74120-020, Goiânia, GO
 Tél.: +55 (62) 216.2656
 Fax: +55 (62) 216.2711
-
-22
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
-
 Maranhão
 Comissão Estadual Judiciária de Adoção do Estado do Maranhão
 Av. D. Pedro II, s/n – Centro
@@ -1125,6 +1136,13 @@ Político Administrativo – CP 1071
 78050-970, Cuiabá, MT
 Tél.:+55 (65) 617.3121
 Fax: +55 (65) 644.1788
+
+23
+
+0.211.221.311
+
+Droit civil
+
 Minas Gerais
 Comissão Estadual Judiciária de Adoção do Estado de Minas Gerais
 Rua Goiás, 253, no andar, Centro, Anexo II do Tribunal de Justiça do Estado
@@ -1141,13 +1159,6 @@ Praça Felipe Pationi, s/n, Cidade Velha
 65010-450, São Luís, MA
 Té.:+55 (91) 218.2331
 e-mail cejai@tj.pa.gov.br
-
-23
-
-0.211.221.311
-
-Droit civil
-
 Paraíba
 Comissão Estadual Judiciária do Estado da Paraíba
 Praça Venâncio Neiva, s/n, Centro
@@ -1177,6 +1188,12 @@ Praça Edgar Nogueira, s/n
 64.000-830, Teresina, PI
 Tél.:+55 (86) 221.6755
 Fax: +55 (86) 221.8766
+24
+
+Protection des enfants et coopération en matière d'adoption - Conv.
+
+0.211.221.311
+
 Rio de Janeiro
 Comissão Estadual Judiciária de Adoção do Estado do Rio de Janeiro
 Av. Erasmo Braga, 115, 2o andar, sala 202, Corredor B
@@ -1193,12 +1210,6 @@ Tél.:+55 (84) 221.3264
 +55 (84) 221.3267
 +55 (84) 211.5712
 Fax: +55 (84) 221.3264 r. 253
-24
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
-
 Rio Grande do Sul
 Conselho de Supervisão da infância e da Juventude do Estado do Rio Grande do Sul
 Praça Marechal Deodoro, 55
@@ -1228,6 +1239,13 @@ Edifício do Tribunal de Justiça - Corregedoria Geral de Justiça
 Tél.: +55 (48) 221.1224
 Fax: +55 (48) 221.1226
 e-mailceja@tj.sc.gov.br
+
+25
+
+0.211.221.311
+
+Droit civil
+
 São Paulo
 Comissão Estadual Judiciária de Adoção Internacional do Estado do São Paulo
 Fórum João Mendes, 20o andar
@@ -1241,13 +1259,6 @@ Av. Gentil Tavares, no 380, Getúlio Vargas
 49055-260, Aracajú, SE
 Tél.: +55 (79) 211.1565
 Fax: +55 (79) 224.4202
-
-25
-
-0.211.221.311
-
-Droit civil
-
 Tocantins
 Comissão Estadual Judiciária de Adoção do Estado de Tocantins
 Tribunal de Justiça do Estado de Tocantins
@@ -1272,6 +1283,13 @@ Ministère de l’Action sociale et de la Promotion de la Femme
 Bujumbura
 Tél.: +257 217988 ou/or +257 223331 ou/or +257 222431
 Fax: +257 216102
+
+26
+
+Protection des enfants et coopération en matière d'adoption - Conv.
+
+0.211.221.311
+
 Canada
 Pour le Gouvernement fédéral/For the Federal Government
 Human Resources Development Canada / Développement des Ressources humaines
@@ -1286,13 +1304,6 @@ Canada
 K1A 0J9
 Tél.: +1 (613) 997 1562
 Fax: +1 (819) 953 1115
-
-26
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
-
 Pour la Province de l’Alberta/For the Province of Alberta
 Minister of Children’s Services as represented by:
 Anne Scully
@@ -1325,6 +1336,12 @@ Winnipeg, Manitoba
 Canada R3C 4V5
 Tél.: +1 (204) 945 1186
 Fax: +1 (204) 945 6717
+27
+
+0.211.221.311
+
+Droit civil
+
 Pour la Province du Nouveau-Brunswick/For the Province of New Brunswick
 Minister of Family and Community Services/Ministre de la Famille et des Services
 communautaires as represented by:
@@ -1338,11 +1355,6 @@ Fredericton, New Brunswick
 Canada E3B 5H1
 Tél.: +1 (506) 444 4516
 Fax: +1 (506) 453 2082
-
-27
-
-0.211.221.311
-
 Pour les Territoires du Nord-Ouest/For the Northwest Territories
 Director of Adoptions
 Child and Family Services
@@ -1376,6 +1388,12 @@ Pour l’Ontario / For Ontario
 Ministry of Community and Social Services as represented by:
 Mr Rich Partridge
 Co-ordinator, Private and International Adoption
+28
+
+Protection des enfants et coopération en matière d'adoption - Conv.
+
+0.211.221.311
+
 Adoption Unit
 Provincial Services Branch
 Program Management Division
@@ -1385,15 +1403,6 @@ Toronto, Ontario
 Canada M7A 1E9
 Tél.: +1 (416) 327 4733
 Fax: +1 (416) 327 0573
-
-28
-
-Droit civil
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
-
 Pour la Province de l’Ile-du-Prince-Edouard/For the Province of Prince Edward
 Island
 Director of Child Welfare, Ronald D. Stanley, as represented by:
@@ -1418,6 +1427,18 @@ Tél.:+1 (306) 787 0008
 Fax: +1 (306) 787 0925
 e-mail: bwilson@ss.gov.sk.ca
 website: www.gov.sk.ca/socserv/
+Pour Terre-Neuve et Labrador/For Newfoundland and Labrador
+Director of Child, Youth and Family Services
+Department of Justice
+P.O. Box 8700
+St John’s, Newfoundland
+Canada A1B 4J6
+Tél.:+1 (709) 729-6721
+Fax: +1 (709) 729-6382
+
+29
+
+0.211.221.311
 Pour le Territoire du Yukon/For the Yukon Territory
 Director of Family and Children’s Services (H-10)
 Department of Health and Social Services
@@ -1435,11 +1456,6 @@ Santiago
 Chile
 Tél.: +56 (2) 239 2283
 Fax: +56 (2) 239 2427
-
-29
-
-0.211.221.311
-
 Chypre
 Autorité centrale
 The Permanent Secretary
@@ -1458,6 +1474,24 @@ Cyprus
 Tél.: +357 (22) 406602
 Fax: +357 (22) 667907
 e-mail: swscy@cytanet.com.cy
+
+30
+
+Droit civil
+
+Protection des enfants et coopération en matière d'adoption - Conv.
+
+0.211.221.311
+
+Colombie
+Instituto Colombiano de Bienestar Familiar – ICBF
+Subdirección de Intervenciones Directas
+y/o Dirección General
+Avenida 68 Número 64-01
+Bogotá D.C.
+Colombia
+Tél.: +57 (1) 437 7630, ext. 2125
+Fax: +57 (1) 437 7630, ext. 2161
 Danemark
 Autorité centrale
 The Danish Ministry of Justice
@@ -1481,15 +1515,6 @@ Governor of Bornholm County
 Storegade 36
 3700 Rønne
 Denmark
-
-30
-
-Droit civil
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
-
 Governor of Frederiksborg County
 Trollesminde Kontorpark
 Roskildevej 10A
@@ -1501,6 +1526,9 @@ Entrance A
 Nørregade 36-38
 5000 Odense c
 Denmark
+31
+
+0.211.221.311
 Governor of the County of North Jutland
 Aalborghus Slot
 Slotspladsen 1
@@ -1531,11 +1559,6 @@ Governor of Vejle County
 Vedelsgade 17 B
 1700 Vejle
 Denmark
-
-31
-
-0.211.221.311
-
 Governor of the County of West Zealand
 Slagelsevej 7
 4180 Sorø
@@ -1548,6 +1571,15 @@ Governor of Århus County
 Marselis Boulevard 1
 8000 Århus
 Denmark
+
+32
+
+Droit civil
+
+Protection des enfants et coopération en matière d'adoption - Conv.
+
+0.211.221.311
+
 El Salvador
 Autorité centrale
 El Instituto de Protección al Menor (ISPM)
@@ -1571,15 +1603,6 @@ Av. Orellana 1725 y 9 de Octubre
 Quito
 Ecuador
 Fax: +593 (2) 544 011, +593 (2) 232 022
-
-32
-
-Droit civil
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
-
 Autorité compétente
 Corte Nacional de Menores
 Av. Orellana 1725 y 9 de Octubre
@@ -1594,6 +1617,13 @@ Madrid
 Spain
 Tél.: +34 (91) 3478173
 Fax: +34 (91) 3478120
+
+33
+
+0.211.221.311
+
+Droit civil
+
 Autorités compétentes
 comunidad autónoma de andalucía
 Dirección General de Atención al Niño
@@ -1620,13 +1650,6 @@ Dirección General de Protección del Menor y la Familia
 Consejería de Sanidad y Asuntos Sociales del Gobierno de Canarias
 Avda. San Sebastián, 53
 38071 Santa Cruz de Tenerife
-
-33
-
-0.211.221.311
-
-Droit civil
-
 comunidad autónoma de cantabria
 Dirección Regional de Bienestar Social
 Consejería de Sanidad, Consumo y Bienestar Social de la Diputación Regional de
@@ -1643,6 +1666,13 @@ Dirección General de Servicios Sociales
 Consejería de Sanidad y Bienestar Social de la Junta de Castilla y Léon
 C/. María de Molina, 13
 47071 Valldolid
+
+34
+
+Protection des enfants et coopération en matière d'adoption - Conv.
+
+0.211.221.311
+
 comunidad autónoma de cataluña
 Dirección General de Atención a la Infancia
 Departamento de Bienestar Social de la Generalidad de Cataluña
@@ -1669,13 +1699,6 @@ Comisión de Tutela del Menor
 Consejería de Integración Social
 C/. Orense, 11, 9.0 planta
 28071 Madrid
-
-34
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
-
 comunidad autónoma de la región de murcia
 Instituto de Servicios Sociales
 Consejería de Sanidad y Asuntos Sociales
@@ -1693,6 +1716,13 @@ C/. General Alava, 10
 2. Departamento de Bienestar Social de la Diputación Foral de Vizcaya
 C/. Gran Vía, 26
 48071 Bilbao
+
+35
+
+0.211.221.311
+
+Droit civil
+
 3. Departamento de Servicios Sociales de la Diputación Foral de Guipuzcoa
 Avda. de la Libertad, 17-19, 40 planta
 20071 San Sebastián
@@ -1718,11 +1748,6 @@ Kirkkokatu 14
 Finland
 Tél.: +358 (9) 160 1
 Fax: +358 (9) 160 3816
-
-35
-
-0.211.221.311
-
 France
 Mission de l’adoption internationale
 Ministère des Affaires Etrangères
@@ -1735,6 +1760,13 @@ Fax: +33 (1) 4317 9344
 e-mail: mai@diplomatie.gouv.fr (pour le public)
 autorite.centrale@diplomatie.gouv.fr (pour les autorités)
 website: http://www.diplomatie.gouv.fr/mai
+
+36
+
+Protection des enfants et coopération en matière d'adoption - Conv.
+
+0.211.221.311
+
 Géorgie
 Ministry of Education of Georgia
 2 Uznade Str.
@@ -1742,6 +1774,24 @@ Tbilisi
 Georgia 380002
 Tél.:+995 (32) 952514 ou / or +995 (32) 953155
 Fax: +995 (32) 953155
+Guatemala
+Procuraduría General de la Nación
+15 Ave. 9-69 Zona 13
+C.P. 01013
+Ciudad de Guatemala
+Tél.: + 502 361.4905
++ 502 334.8409
+Fax: +502 331.1765
+Inde
+Central Adoption Resource Agency
+West Block VIII, Wing II, Floor II
+R.K. Puram
+New Delhi 110 066
+India
+Tél.: +91 (11) 2618 0194 et/and
++91 (11) 2618 0196 et/and
++91 (11) 2610 5346
+Fax: +91 (11) 2618 1098
 Islande
 Ministry of Justice and Ecclesiastical Affairs
 Arnarhvoli
@@ -1758,27 +1808,25 @@ Ministry of Labour and Social Affairs
 Talpiot, 93420 Jerusalem
 Tél.: +972 (2) 6708177
 Fax: +972 (2) 6708451
+
+37
+
+0.211.221.311
+
+Droit civil
+
 Italie
 Commissione per le adozioni internazionali
 Via Fornovo, 8
 00192 Roma
 Fax.:+39 (06) 4816 1723 et/and +39 (06) 4816 1475
-
-36
-
-Droit civil
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
-
 Lettonie
-Ministry of Justice
-Brivibas blvd. 36
-1536 Riga
+Secretariat of the Minister for Special Assignments for Children and Family Affairs
+Basteja blvd. 14
+1050 RIGA
 Latvia
-Tél.: +371 703 6801, +371 703 6716
-Fax: +371 721 0823, +371 728 5575
+Tél.: +371 735 6497
+Fax: +371 735 6464
 Lituanie
 Adoption Agency under the Ministry of Social Security and Labour
 Sodu St. 15
@@ -1807,11 +1855,11 @@ L-9202 Diekirch
 Tél.: +352 803 214 27
 Fax: +352 807 119
 
-37
+38
+
+Protection des enfants et coopération en matière d'adoption - Conv.
 
 0.211.221.311
-
-Droit civil
 
 Moldova
 The Ministry of Education and Science of the Republic of Moldova
@@ -1847,12 +1895,9 @@ Peru
 Tél.: +51 428-9800 Anexos 2700 ó 2701ó 2702 ó 2704 ó 2710
 Fax: +51 428-9800 Anexo 2717 ó 426-1336
 
-38
-
-Protection des enfants et coopération en matière d'adoption - Conv.
+39
 
 0.211.221.311
-
 Philippines
 Autorité centrale
 Philippines Intercountry Adoption Board
@@ -1888,7 +1933,11 @@ Tél.: +48 (22) 661 0480
 +48 (22) 629 6289
 Fax: +48 (22) 661 0493
 
-39
+40
+
+Droit civil
+
+Protection des enfants et coopération en matière d'adoption - Conv.
 
 0.211.221.311
 
@@ -1902,6 +1951,53 @@ Romania
 Tél.: +40 (1) 312 7363 ou/or
 +40 (1) 314 3400, ext. 1096 ou/or 1428
 Fax: +40 (1) 312 7363 ou/or +40 (1) 312 7474
+Royaume-Uni
+For England:
+The Department of Health
+Adoption and Permanence Team (Intercountry Section)
+Wellington House
+135–155 Waterloo Road
+London SE1 8UG
+Tél: +44 (20) 7972 4014
+Fax: +44 (20) 7972 4179
+For Wales:
+The National Assembly for Wales
+Child Protection and Placements Team
+Children and Families Division
+Cathays Park
+Cardiff CF10 3NQ
+Tél: +44 (29) 2082 3676 or +44 (29) 2082 3668
+Fax: +44 (29) 2082 3142
+For Scotland:
+The Scottish Executive
+Young People and Looked After Children
+Education Department
+Area B (S)
+Victoria Quay
+Edinburgh EH6 6QQ
+Tél: +44 (131) 244 7137
+Fax: +44 (131) 244 3547
+
+41
+
+0.211.221.311
+For Northern Ireland:
+The Department of Health, Social Services and Public Safety
+Child Care Unit
+D1.4 Castle Buildings
+Stormont
+Belfast BT4 3SQ
+Tél: +44 (28) 9052 2610
+Fax: +44 (28) 9052 2500
+For the Isle of Man:
+The Department of Health and Social Security
+Social Services Division
+Hillary House
+Prospect Hill
+Douglas
+Isle of Man
+Tél: +44 (1624) 686205
+Fax: +44 (1624) 686198
 Slovaquie
 Centrum pre medzinárodno-právnu ochranu detí a mládeze
 (Centre for International Legal Protection of Children and Youth)
@@ -1928,8 +2024,7 @@ Sweden
 Tél.: +46 (8) 5455 5680
 Fax: +46 (8) 650 4110
 e-mail: adoption@nia.se
-
-40
+42
 
 Droit civil
 
@@ -1978,7 +2073,7 @@ Leimenstrasse 1
 Tél.: +41 (61) 267 84 66
 Fax: +41 (61) 267 84 94
 
-41
+43
 
 0.211.221.311
 
@@ -2024,7 +2119,7 @@ Gürtelstrasse 89
 7000 Chur
 Tél.: +41 (81) 257 26 62
 
-42
+44
 
 Droit civil
 
@@ -2076,7 +2171,7 @@ Spisergasse 41
 Tél.: +41 (71) 229 43 51
 Fax: +41 (71) 229 45 00
 
-43
+45
 
 0.211.221.311
 
@@ -2123,7 +2218,7 @@ Avenue Ritz 29
 Tél.: +41 (27) 606 48 40
 Fax: +41 (27) 606 48 24
 
-44
+46
 
 Protection des enfants et coopération en matière d'adoption - Conv.
 
@@ -2167,29 +2262,31 @@ Venezuela
 Tél.: +582 (8) 621 145 ou/or +582 (8) 196 91
 Fax: +582 (8) 622 420
 
-45
+47
 
 0.211.221.311
 
 Droit civil
 
-Champ d’application de la convention le 10 février 2003
+Champ d’application de la convention le 8 décembre 2003
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afrique du Sud
 Albanie
-Allemagne*
+Allemagne* **
 Andorre*
 Australie*
 Autriche*
+Bélarus*
 Bolivie*
 Brésil*
 Bulgarie*
 Burkina Faso*
 Burundi
-Canada*
+Canada* **
 Chili
 Chypre
 Colombie*
@@ -2197,11 +2294,14 @@ Costa Rica
 Danemark*
 El Salvador*
 Equateur
-Espagne*
+Espagne* **
 Estonie
 Finlande*
 France*
 Géorgie
+Guatemala
+Guinée
+Inde
 Islande
 Israël
 Italie*
@@ -2217,17 +2317,14 @@ Norvège*
 Nouvelle-Zélande
 Panama*
 Paraguay
-Pays-Bas*
-Pérou*
-Philippines*
-Pologne*
-République tchèque*
 
+21 août
 12 septembre
 22 novembre
 3 janvier
 25 août
 19 mai
+17 juillet
 12 mars
 10 mars
 15 mai
@@ -2246,6 +2343,9 @@ République tchèque*
 27 mars
 30 juin
 9 avril
+26 novembre
+21 octobre
+6 juin
 17 janvier
 3 février
 18 janvier
@@ -2261,21 +2361,18 @@ République tchèque*
 18 septembre
 29 septembre
 13 mai
-26 juin
-14 septembre
-2 juillet
-12 juin
-11 février
 
-46
+48
 
 Entrée en vigueur
 
+2003 A
 2000
 2001
 1997 A
 1998
 1999
+2003
 2002
 1999
 2002
@@ -2294,6 +2391,9 @@ Entrée en vigueur
 1997
 1998
 1999 A
+2002 A
+2003 A
+2003
 2000 A
 1999
 2000
@@ -2309,17 +2409,14 @@ Entrée en vigueur
 1998 A
 1999
 1998 A
-1998
-1995
-1996
-1995
-2000
 
+1er décembre
 1er janvier
 1er mars
 1er mai
 1er décembre
 1er septembre
+1er novembre
 1er juillet
 1er juillet
 1er septembre
@@ -2338,6 +2435,9 @@ Entrée en vigueur
 1er juillet
 1er octobre
 1er août
+1er mars
+1er février
+1er octobre
 1er mai
 1er juin
 1er mai
@@ -2353,17 +2453,14 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er septembre
-1er octobre
-1er janvier
-1er novembre
-1er octobre
-1er juin
 
+2003
 2001
 2002
 1997
 1998
 1999
+2003
 2002
 1999
 2002
@@ -2382,6 +2479,9 @@ Entrée en vigueur
 1997
 1998
 1999
+2003
+2004
+2003
 2000
 1999
 2000
@@ -2397,11 +2497,6 @@ Entrée en vigueur
 1999
 2000
 1998
-1998
-1996
-1996
-1995
-2000
 
 Protection des enfants et coopération en matière d'adoption - Conv.
 
@@ -2410,68 +2505,114 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Bas* **
+Pérou*
+Philippines*
+Pologne*
+République tchèque*
 Roumanie
+Royaume-Uni**
+Ile de Man* **
 Slovaquie*
 Slovénie
 Sri Lanka*
 Suède*
-Suisse**
+Suisse***
+Uruguay
 Venezuela*
 
+26 juin
+14 septembre
+2 juillet
+12 juin
+11 février
 28 décembre
+27 février
+1er juillet
 6 juin
 24 janvier
 23 janvier
 28 mai
 24 septembre
+3 décembre
 10 janvier
+
+*
+**
+* **
 
 0.211.221.311
 
 Entrée en vigueur
 
+1998
+1995
+1996
+1995
+2000
 1994
+2003
+2003
 2001
 2002
 1995
 1997
 2002
+2003
 1997
 
+1er octobre
+1er janvier
+1er novembre
+1er octobre
+1er juin
 1er mai
+1er juin
+1er novembre
 1er octobre
 1er mai
 1er mai
 1er septembre
 1er janvier
+1er avril
 1er mai
 
+1998
+1996
+1996
 1995
+2000
+1995
+2003
+2003
 2001
 2002
 1995
 1997
 2003
+2004
 1997
 
-*
-**
+Réserves et déclarations
+Objections
+Les réserves et déclarations et les objections, à l'exception de celles de la Suisse, ne sont
+pas publiées au RO. Les textes en français et en anglais pourront être consultés à
+l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/f/status ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
-Réserves et déclarations3.
-Lors de la ratification, le Conseil fédéral a fait des déclarations concernant les art. 22,
-al. 4, et 25 (art. 1 al. 3 de l'AF du 22 juin 2001 - RO 2003 414).
+Déclarations
+Lors de la ratification, le Conseil fédéral a fait des déclarations concernant
+les art. 22, al. 4, et 25.3
 
 3
 
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de La Haye:
-www.hcch.net/f/status ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Art. 1 al. 3 de l'AF du 22 juin 2001 (RO 2003 414).
 
-47
+49
 
 0.211.221.311
 
-48
+50
 
 Droit civil

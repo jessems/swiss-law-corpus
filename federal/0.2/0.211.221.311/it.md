@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco)"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20030101-it-pdf-a.pdf"
+version: "2003-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20031208/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20031208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Approvata dall’Assemblea federale il 22 giugno 20012
 Ratificata dalla Svizzera con strumento depositato il 24 settembre 2002
 Entrata in vigore per la Svizzera il 1o gennaio 2003
 
-(Stato 11 marzo 2003)
+(Stato 25 maggio 2004)
 
 Gli Stati firmatari della presente Convenzione,
-riconoscendo che, per lo sviluppo armonioso della sua personalità, il minore deve crescere in un ambiente familiare, in un clima di felicità, d’amore e di comprensione,
+riconoscendo che, per lo sviluppo armonioso della sua personalità, il minore deve
+crescere in un ambiente familiare, in un clima di felicità, d’amore e di comprensione,
 ricordando che ogni Stato dovrebbe adottare, con criterio di priorità, misure appropriate per consentire la permanenza del minore nella famiglia d’origine,
 riconoscendo che l’adozione internazionale può offrire l’opportunità di dare una
 famiglia permanente a quei minori per i quali non può essere trovata una famiglia
@@ -49,7 +50,8 @@ gli sono riconosciuti nel diritto internazionale;
 
 RU 2003 415; FF 1999 4799
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 2003 414
 3
@@ -63,8 +65,7 @@ Diritto civile
 
 b)
 
-d’instaurare un sistema di cooperazione fra gli Stati contraenti, al fine di
-assicurare il rispetto di queste garanzie e quindi prevenire la sottrazione, la
+d’instaurare un sistema di cooperazione fra gli Stati contraenti, al fine di assicurare il rispetto di queste garanzie e quindi prevenire la sottrazione, la
 vendita e la tratta dei minori;
 
 c)
@@ -100,9 +101,7 @@ c)
 si sono assicurate:
 1) che le persone, istituzioni ed autorità, il cui consenso è richiesto per
 l’adozione, sono state assistite con la necessaria consulenza e sono state
-debitamente informate sulle conseguenze del loro consenso, in particolare per quanto riguarda il mantenimento o la cessazione, a causa
-dell’adozione, dei legami giuridici fra il minore e la sua famiglia
-d’origine;
+debitamente informate sulle conseguenze del loro consenso, in particolare per quanto riguarda il mantenimento o la cessazione, a causa dell’adozione, dei legami giuridici fra il minore e la sua famiglia d’origine;
 2) che tali persone, istituzioni ed autorità hanno prestato il consenso
 liberamente, nelle forme legalmente stabilite e che questo consenso è
 stato espresso o attestato per iscritto;
@@ -126,7 +125,8 @@ debitamente informato sulle conseguenze dell’adozione e del suo consenso all�
 2) che i desideri e le opinioni del minore sono stati presi in considerazione;
 3) che il consenso del minore all’adozione, quando è richiesto, è stato
 prestato liberamente, nelle forme legalmente stabilite, ed è stato espresso o constatato per iscritto; e
-4) che il consenso non è stato ottenuto mediante pagamento o contropartita di alcun genere.
+4) che il consenso non è stato ottenuto mediante pagamento o contropartita
+di alcun genere.
 
 Art. 5
 Le adozioni contemplate dalla Convenzione possono aver luogo soltanto se le
@@ -196,8 +196,7 @@ l’adozione e per la fase successiva all’adozione;
 
 d)
 
-scambiare rapporti generali di valutazione sulle esperienze in materia di
-adozione internazionale;
+scambiare rapporti generali di valutazione sulle esperienze in materia di adozione internazionale;
 
 e)
 
@@ -205,8 +204,8 @@ rispondere, nella misura consentita dalla legge del proprio Stato, alle richiest
 formulate da altre Autorità Centrali o da autorità pubbliche.
 
 Art. 10
-Possono ottenere l’abilitazione e conservarla solo quegli organismi che dimostrino
-la loro idoneità a svolgere correttamente i compiti che potrebbero essere loro
+Possono ottenere l’abilitazione e conservarla solo quegli organismi che dimostrino la
+loro idoneità a svolgere correttamente i compiti che potrebbero essere loro
 affidati.
 Art. 11
 Un organismo abilitato deve:
@@ -294,9 +293,8 @@ genitori adottivi;
 
 b)
 
-l’Autorità Centrale dello Stato di accoglienza abbia approvato la decisione
-di affidamento, allorché la legge di questo Stato o l’Autorità Centrale dello
-Stato d’origine lo richiedano;
+l’Autorità Centrale dello Stato di accoglienza abbia approvato la decisione di
+affidamento, allorché la legge di questo Stato o l’Autorità Centrale dello Stato d’origine lo richiedano;
 
 c)
 
@@ -305,7 +303,8 @@ procedura di adozione prosegua; e
 
 d)
 
-sia stato determinato, in conformità all’articolo 5, che i futuri genitori adottivi sono qualificati ed idonei all’adozione e che il minore è o sarà autorizzato ad entrare ed a soggiornare in permanenza nello Stato di accoglienza.
+sia stato determinato, in conformità all’articolo 5, che i futuri genitori adottivi sono qualificati ed idonei all’adozione e che il minore è o sarà autorizzato
+ad entrare ed a soggiornare in permanenza nello Stato di accoglienza.
 
 Art. 18
 Le Autorità Centrali di entrambi gli Stati effettuano i passi necessari per far ottenere
@@ -371,13 +370,13 @@ nel campo dell’adozione internazionale.
 
 3. Lo Stato contraente che fa la dichiarazione prevista al comma 2 comunica regolarmente all’Ufficio Permanente della Conferenza dell’Aia di diritto internazionale
 privato i nomi e gli indirizzi degli organismi e delle persone interessati.
-4. Uno Stato contraente può dichiarare al depositario della Convenzione che le adozioni dei minori residenti abitualmente sul suo territorio possono aver luogo solo se
-le funzioni conferite alle Autorità Centrali sono esercitate in conformità al primo
+4. Uno Stato contraente può dichiarare al depositario della Convenzione che le
+adozioni dei minori residenti abitualmente sul suo territorio possono aver luogo solo
+se le funzioni conferite alle Autorità Centrali sono esercitate in conformità al primo
 comma.
 5. Anche se è stata fatta la dichiarazione indicata al comma 2, le relazioni previste
 dagli articoli 15 e 16 sono, in ogni caso, redatte sotto la responsabilità dell’Autorità
 Centrale o di altre autorità o organismi, in conformità al primo comma.
-
 7
 
 0.211.221.311
@@ -435,7 +434,8 @@ in materia di adozione internazionale - Convenzione
 Art. 27
 1. L’adozione fatta nello Stato d’origine, se non ha per effetto di porre fine al
 legame preesistente di filiazione, può essere convertita, nello Stato di accoglienza
-che la riconosce in conformità alla Convenzione, in una adozione che produce questo effetto,
+che la riconosce in conformità alla Convenzione, in una adozione che produce
+questo effetto,
 a)
 
 se l’ordinamento giuridico dello Stato di accoglienza lo consente; e
@@ -455,8 +455,10 @@ territorio o che proibisca l’affidamento del minore nello Stato di accoglienza
 trasferimento verso questo Stato prima dell’adozione.
 Art. 29
 Nessun contatto può aver luogo fra i futuri genitori adottivi ed i genitori del minore
-o qualsiasi altra persona che ne abbia la custodia, fino a quando non sono soddisfatte le condizioni previste dall’articolo 4, lettere da a) a c), e dall’articolo 5
-lettera a), salvo se l’adozione abbia luogo fra i membri della stessa famiglia o se siano osservate le condizioni fissate dall’autorità competente dello Stato d’origine.
+o qualsiasi altra persona che ne abbia la custodia, fino a quando non sono soddisfatte
+le condizioni previste dall’articolo 4, lettere da a) a c), e dall’articolo 5
+lettera a), salvo se l’adozione abbia luogo fra i membri della stessa famiglia o se
+siano osservate le condizioni fissate dall’autorità competente dello Stato d’origine.
 Art. 30
 1. Le autorità competenti di ciascuno Stato contraente conservano con cura le
 informazioni in loro possesso sulle origini del minore, in particolare quelle relative
@@ -481,8 +483,8 @@ Art. 32
 una adozione internazionale.
 2. Possono essere richiesti e pagati soltanto gli oneri e le spese, compresi gli onorari, in misura ragionevole, dovuti alle persone che sono intervenute nell’adozione.
 3. I dirigenti, gli amministratori e gli impiegati degli organismi che intervengono
-nell’adozione non possono ricevere una remunerazione sproporzionata in rapporto
-ai servizi resi.
+nell’adozione non possono ricevere una remunerazione sproporzionata in rapporto ai
+servizi resi.
 Art. 33
 Quando un’autorità competente constata che una disposizione della Convenzione è
 stata trasgredita o rischia chiaramente di esserlo, ne informa subito l’Autorità
@@ -546,8 +548,8 @@ articoli da 14 a 16 e da 18 a 21. Gli Stati che concludono simili accordi ne tra
 Art. 40
 Non è ammessa alcuna riserva alla Convenzione.
 Art. 41
-La Convenzione è applicabile in ogni caso in cui la domanda, prevista dall’articolo 14, sia pervenuta in epoca successiva all’entrata in vigore della Convenzione
-nello Stato di accoglienza ed in quello d’origine.
+La Convenzione è applicabile in ogni caso in cui la domanda, prevista dall’articolo 14, sia pervenuta in epoca successiva all’entrata in vigore della Convenzione nello
+Stato di accoglienza ed in quello d’origine.
 Art. 42
 Il Segretario generale della Conferenza dell’Aia di diritto internazionale privato
 convoca periodicamente una Commissione speciale, al fine di valutare il funzionamento pratico della Convenzione.
@@ -692,6 +694,7 @@ Manager, Adoption Services
 New South Wales Department of Community Services
 P.O. Box 3485
 Parramatta nsw2124
+RU 2004 2583
 
 14
 
@@ -743,7 +746,6 @@ E-mail: adoption.services@tas.gov.au
 15
 
 0.211.221.311
-
 For the Northern Territory:
 Manager, Adoptions and Placement Support Unit
 Northern Territory Health Services
@@ -853,6 +855,23 @@ Rüdengasse 11
 Tel.: +43 (1) 4000 90714
 Fax: +43 (1) 4000 99 90714
 e-mail: zib@m11.magwien.gv.at
+Bielorussia
+Centre national de l’adoption du ministère de l’Éducation
+22, rue Platonova,
+220071 Minsk
+Belarus
+Bolivia
+El Viceministerio de asuntos del niño, niña y adolescente (Vice-Ministry for
+Children and Youth Affairs)
+(dependiente del Ministerio sin cartera, responsable de asuntos campesinos e
+indígenas, genero y generacionales) (part of Ministry for Rural, Indigenous, Gender
+and Family Affairs)
+Edificio «Condor»
+1st floor
+Calle Batallón Colorados No. 25
+La Paz
+Bolivia
+Tel.: +591 (2) 214 1817
 Brasile
 Autorità federale
 State Secretariat for Human Rights
@@ -866,6 +885,14 @@ Tel.: +55 (61) 429.3225
 +55 (61) 429.3481
 Fax: +55 (61) 223.4889
 +55 (61) 226.3125
+
+18
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Amapá
 Comissão Estadual Judiciária de Adoção do Estado do Amapá
 Prédio do Tribunal de Justiça do Estado
@@ -888,14 +915,6 @@ Tel.: +55 (82) 221.1475
 +55 (82) 221.1108
 Fax: +55 (82) 326.1997
 +55 (82) 326.4636
-
-18
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Amazonas
 Comissão Estadual Judiciária de Adoção Internacional do Amazonas
 Rua José Clemente no 380, Centro
@@ -917,6 +936,13 @@ Centro Administrativo Ministro José Américo, Bairro Cambeba
 60839-900, Fortaleza, CE
 Tel.: +55 (85) 216.2534
 Fax: +55 (85) 216.2536
+
+19
+
+0.211.221.311
+
+Diritto civile
+
 Distrito Federal
 Comissão Distrital Judiciária de Adoção
 Palácio da Justiça do Distrito Federal
@@ -935,13 +961,6 @@ Rua 10, no 150, 11 andar, Edifício Fórum, Setor Oeste
 74120-020, Goiânia, GO
 Tel.: +55 (62) 216.2656
 Fax: +55 (62) 216.2711
-
-19
-
-0.211.221.311
-
-Diritto civile
-
 Maranhão
 Comissão Estadual Judiciária de Adoção do Estado do Maranhão
 Av. D. Pedro II, s/n – Centro
@@ -966,6 +985,14 @@ Político Administrativo – CP 1071
 78050-970, Cuiabá, MT
 Tel.: +55 (65) 617.3121
 Fax: +55 (65) 644.1788
+
+20
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Minas Gerais
 Comissão Estadual Judiciária de Adoção do Estado de Minas Gerais
 Rua Goiás, 253, no andar, Centro, Anexo II do Tribunal de Justiça do Estado
@@ -982,14 +1009,6 @@ Praça Felipe Pationi, s/n, Cidade Velha
 65010-450, São Luís, MA
 Tel.: +55 (91) 218.2331
 e-mail: cejai@tj.pa.gov.br
-
-20
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Paraíba
 Comissão Estadual Judiciária do Estado da Paraíba
 Praça Venâncio Neiva, s/n, Centro
@@ -1012,6 +1031,13 @@ Comissão Estadual Judiciária de Adoção do Estado de Pernambuco
 Av. Martins de Barros, no 593, Santo Antônio
 50010-230, Recife, PE
 Tel.: +55 (81) 224.0911 r. 2153
+
+21
+
+0.211.221.311
+
+Diritto civile
+
 Piauí
 Comissão Estadual Judiciária do Estado do Piauí
 Tribunal de Justiça do Estado do Piauí
@@ -1026,13 +1052,6 @@ Av. Erasmo Braga, 115, 2o andar, sala 202, Corredor B
 Tel.: +55 (21) 588.2657 Gabinete
 Fax: +55 (21) 588.2656 / 3295
 e-mail: ceja@tj.rj.gov.br
-
-21
-
-0.211.221.311
-
-Diritto civile
-
 Rio Grande do Norte
 Comissão Estadual Judiciária de Adoção Internacional do Estado do Rio Grande
 do Norte
@@ -1063,6 +1082,14 @@ Praça do Centro Cívico, s/n
 69301-380, Boa Vista, RR
 Tel.: +55 (95) 623.1622
 +55 (95) 623.2082
+
+22
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Santa Catarina
 Comissão Estadual Judiciária de Adoção do Estado de Santa Catarina
 Rua Álvaro Milen da Silveira 208, 8o andar
@@ -1078,14 +1105,6 @@ Av. Ceará 1220, Centro
 01501-001, São Paulo, SP
 Tel.: +55 (11) 232.3465
 Fax: +55 (11) 232.3465
-
-22
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Sergipe
 Comissão Estadual Judiciária de Adoção do Estado de Sergipe
 Av. Gentil Tavares, no 380, Getúlio Vargas
@@ -1111,11 +1130,6 @@ Ouagadougou 01
 Burkina Faso
 Tel.: +226 30 68 75
 Fax: +226 31 67 37
-Burundi
-Ministère de l’Action sociale et de la Promotion de la Femme
-Bujumbura
-Tel.: +257 217988 o +257 223331 o +257 222431
-Fax: +257 216102
 
 23
 
@@ -1123,6 +1137,11 @@ Fax: +257 216102
 
 Diritto civile
 
+Burundi
+Ministère de l’Action sociale et de la Promotion de la Femme
+Bujumbura
+Tel.: +257 217988 o +257 223331 o +257 222431
+Fax: +257 216102
 Canada
 Pour le Gouvernement fédéral/For the Federal Government
 Human Resources Development Canada / Développement des Ressources humaines
@@ -1159,6 +1178,14 @@ Victoria, British Columbia
 Canada V8W 9S12
 Tel.: +1 (250) 387 7060
 Fax: +1 (250) 356 7862
+
+24
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Pour la Province du Manitoba/For the Province of Manitoba
 Director of Child and Family Services / Directeur des services à l’enfant et
 à la famille as represented by:
@@ -1169,13 +1196,6 @@ Winnipeg, Manitoba
 Canada R3C 4V5
 Tel.: +1 (204) 945 1186
 Fax: +1 (204) 945 6717
-24
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Pour la Province du Nouveau-Brunswick/For the Province of New Brunswick
 Minister of Family and Community Services / Ministre de la Famille et des Services
 communautaires as represented by:
@@ -1209,6 +1229,13 @@ Canada B3J 2T7
 Tel.: +1 (902) 424 3205
 Fax: +1 (902) 424 0708
 website: http://www.gov.ns.ca/coms/files/services.asp
+
+25
+
+0.211.221.311
+
+Diritto civile
+
 Pour Nunavut/For Nunavut
 Director of Adoptions
 Social Services Unit
@@ -1218,13 +1245,6 @@ Iqualuit, Nunavut
 Canada X0A 0H0
 Tel.: +1 (867) 975-5700
 Fax: +1 (867) 975-5722
-
-25
-
-0.211.221.311
-
-Diritto civile
-
 Pour l’Ontario/For Ontario
 Ministry of Community and Social Services as represented by:
 Mr Rich Partridge
@@ -1261,8 +1281,6 @@ Regina, Saskatchewan
 Canada S4P 3V6
 Tel.: +1 (306) 787 0008
 Fax: +1 (306) 787 0925
-e-mail: bwilson@ss.gov.sk.ca
-website: www.gov.sk.ca/socserv/
 
 26
 
@@ -1271,6 +1289,8 @@ in materia di adozione internazionale - Convenzione
 
 0.211.221.311
 
+e-mail: bwilson@ss.gov.sk.ca
+website: www.gov.sk.ca/socserv/
 Pour le Territoire du Yukon/For the Yukon Territory
 Director of Family and Children’s Services (H-10)
 Department of Health and Social Services
@@ -1280,6 +1300,14 @@ Whitehorse, Yukon
 Canada Y1A 4T4
 Tel.: +1 (867) 667 5045
 Fax: +1 (867) 393 6204
+Pour Terre-Neuve et Labrador/For Newfoundland and Labrador
+Director of Child, Youth and Family Services
+Department of Justice
+P.O. Box 8700
+St John’s, Newfoundland
+Canada A1B 4J6
+Tél.:+1 (709) 729-6721
+Fax: +1 (709) 729-6382
 Cile
 National Service for Minors
 Avenida Pedro de Valdivia No 4070
@@ -1298,6 +1326,10 @@ Cyprus
 Tel.: +357 (22) 401741
 Fax: +357 (22) 670993
 e-mail: min.of.labour@cytanet.com.cy
+
+27
+
+0.211.221.311
 Autorità competente
 Social Welfare Services
 Prodromou 63
@@ -1306,11 +1338,15 @@ Cyprus
 Tel.: +357 (22) 406602
 Fax: +357 (22) 667907
 e-mail: swscy@cytanet.com.cy
-
-27
-
-0.211.221.311
-
+Colombia
+Instituto Colombiano de Bienestar Familiar – ICBF
+Subdirección de Intervenciones Directas
+y/o Dirección General
+Avenida 68 Número 64-01
+Bogotá D.C.
+Colombia
+Tél.: +57 (1) 437 7630, ext. 2125
+Fax: +57 (1) 437 7630, ext. 2161
 Danimarca
 Autorità centrale
 The Danish Ministry of Justice
@@ -1334,6 +1370,16 @@ Governor of Bornholm County
 Storegade 36
 3700 Rønne
 Denmark
+
+28
+
+Diritto civile
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Governor of Frederiksborg County
 Trollesminde Kontorpark
 Roskildevej 10A
@@ -1354,15 +1400,6 @@ Governor of Ribe County
 Puggaardsgade 7
 6760 Ribe
 Denmark
-28
-
-Diritto civile
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Governor of Ringkøbing County
 Rindumgård
 Holstebrovej 31
@@ -1384,6 +1421,10 @@ Governor of Vejle County
 Vedelsgade 17 B
 1700 Vejle
 Denmark
+
+29
+
+0.211.221.311
 Governor of the County of West Zealand
 Slagelsevej 7
 4180 Sorø
@@ -1403,11 +1444,6 @@ Av. Orellana 1725 y 9 de Octubre
 Quito
 Ecuador
 Fax: +593 (2) 544 011, +593 (2) 232 022
-
-29
-
-0.211.221.311
-
 Autorità competente
 Corte Nacional de Menores
 Av. Orellana 1725 y 9 de Octubre
@@ -1423,6 +1459,16 @@ Complejo «La Gloria»
 San Salvador
 Tel.: +503 270 4142
 Fax: +503 270 1348
+
+30
+
+Diritto civile
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Autorità competente
 La Procuraduría General de la República (PGR)
 13A. Calle Peniente
@@ -1444,16 +1490,6 @@ Tel.: +63 (2) 4101643/4
 +63 (2) 726 4551
 +63 (2) 414 9974
 Fax: +63 (2) 727 2026
-
-30
-
-Diritto civile
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Autorità competenti
 Department of Social Welfare and Development
 Batasan Pambansa Complex
@@ -1467,6 +1503,10 @@ Makati City
 Philippines
 Tel.: +63 (2) 818 6301 / 6309
 Fax: +63 (2) 817 6037
+
+31
+
+0.211.221.311
 Finlandia
 The Finnish Board of Intercountry Adoption Affairs
 Ministry of Social Affairs and Health
@@ -1494,11 +1534,6 @@ TBILISI
 Georgia 380002
 Tel.: +995 (32) 952514 o +995 (32) 953155
 Fax: +995 (32) 953155
-
-31
-
-0.211.221.311
-
 Germania
 Autorità federale
 Der Generalbundesanwalt beim Bundesgerichtshof
@@ -1508,6 +1543,16 @@ Bundeszentralstelle für Auslandsadoption
 Bundesrepublik Deutschland
 Tel.: 49 (228) 410-40
 Fax: 49 (228) 410-5050
+
+32
+
+Diritto civile
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Baden-Württemberg
 Landeswohlfahrtsverband Baden
 Ernst-Frey-Strasse 9
@@ -1541,16 +1586,6 @@ des Landes Brandenburg
 Fritz-Heckert-Strasse 1
 16321 Bernau
 Tel.: +49 (3338) 701-860/861/862
-
-32
-
-Diritto civile
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Gemeinsame Zentrale Adoptionsstelle der Länder Freie Hansestadt Bremen,
 Freie und Hansestadt Hamburg, Niedersachsen und Schleswig-Holstein
 -bei der Behörde für Schule, Jugend und Berufsbildung der Freien und Hansestadt
@@ -1559,6 +1594,10 @@ Feuerbergstrasse 43 B
 22337 Hamburg
 Tel.: +49 (40) 428-49-286/281/284/289/287/285/288/286/278
 Fax: +49 (40) 428-49-270
+
+33
+
+0.211.221.311
 Hessen
 Hessisches Sozialministerium
 Abt. II - Landesjugendamt
@@ -1591,11 +1630,6 @@ Postfach 11 01 63
 17041 Neubrandenburg
 Tel.: +49 (395) 380-3320/3322
 Fax: +49 (395) 380-3302
-
-33
-
-0.211.221.311
-
 Rheinland-Pfalz
 Landesamt für Soziales, Jugend und Versorgung
 Landesjugendamt/Zentrale Adoptionsstelle
@@ -1609,6 +1643,15 @@ Landesjugendamt
 Zentrale Adoptionsstelle
 Malstatter Markt 11
 66115 Saarbrücken
+34
+
+Diritto civile
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Tel.: +49 (681) 94812-25/26
 Fax: +49 (681) 42715
 Sachsen
@@ -1640,16 +1683,29 @@ Postfach 100141
 98490 Suhl
 Tel.: +49 (3693) 442329
 Fax: +49 (3693) 442334
-
-34
-
-Diritto civile
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
+Guatemala
+Procuraduría General de la Nación
+15 Ave. 9-69 Zona 13
+C.P. 01013
+Ciudad de Guatemala
+Tél.: + 502 361.4905, + 502 334.8409
+Fax: +502 331.1765
+India
+Central Adoption Resource Agency
+West Block VIII, Wing II, Floor II
+R.K. Puram
+New Delhi 110 066
+35
 
 0.211.221.311
 
+Diritto civile
+
+India
+Tél.: +91 (11) 2618 0194 et/and
++91 (11) 2618 0196 et/and
++91 (11) 2610 5346
+Fax: +91 (11) 2618 1098
 Islanda
 Ministry of Justice and Ecclesiastical Affairs
 Arnarhvoli
@@ -1672,24 +1728,26 @@ Via Fornovo, 8
 00192 Roma
 Fax.: +39 (06) 4816 1723 o +39 (06) 4816 1475
 Lettonia
-Ministry of Justice
-Brivibas blvd. 36
-1536 Riga
+Secretariat of the Minister for Special Assignments for Children and Family Affairs
+Basteja blvd. 14
+1050 Riga
 Latvia
-Tel.: +371 703 6801, +371 703 6716
-Fax: +371 721 0823, +371 728 5575
+Tél.: +371 735 6497
+Fax: +371 735 6464
 Lituania
 Adoption Agency under the Ministry of Social Security and Labour
 Sodu St. 15
 2006 Vilnius
 Lithuania
-Tel.: +3702 310 928
-Fax: +3702 310 927
+36
 
-35
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
 
 0.211.221.311
 
+Tel.: +3702 310 928
+Fax: +3702 310 927
 Lussemburgo
 Autorità centrale
 Ministère de la Famille
@@ -1724,21 +1782,18 @@ Palais de Justice
 MC 98000 Monaco
 Tel.: +377 9315 8430
 Fax: +377 9350 0568
+
+37
+
+0.211.221.311
+
+Diritto civile
+
 Norvegia
 The Governmental Office for Youth and Adoption
 PO Box 8036 Dep
 0030 Oslo
 Norway
-
-36
-
-Diritto civile
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Panama
 Autorità centrale
 The Ministry of Youth, Women, Children and the Family
@@ -1762,11 +1817,69 @@ Poland
 Tel.: +48 (22) 661 0480
 +48 (22) 629 6289
 Fax: +48 (22) 661 0493
+Regno Unito
+For England:
+The Department of Health
+Adoption and Permanence Team (Intercountry Section)
+Wellington House
+135–155 Waterloo Road
+London SE1 8UG
+Tél: +44 (20) 7972 4014
+Fax: +44 (20) 7972 4179
+
+38
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
+For Wales:
+The National Assembly for Wales
+Child Protection and Placements Team
+Children and Families Division
+Cathays Park
+Cardiff CF10 3NQ
+Tél: +44 (29) 2082 3676 or +44 (29) 2082 3668
+Fax: +44 (29) 2082 3142
+For Scotland:
+The Scottish Executive
+Young People and Looked After Children
+Education Department
+Area B (S)
+Victoria Quay
+Edinburgh EH6 6QQ
+Tél: +44 (131) 244 7137
+Fax: +44 (131) 244 3547
+For Northern Ireland:
+The Department of Health, Social Services and Public Safety
+Child Care Unit
+D1.4 Castle Buildings
+Stormont
+Belfast BT4 3SQ
+Tél: +44 (28) 9052 2610
+Fax: +44 (28) 9052 2500
+For the Isle of Man:
+The Department of Health and Social Security
+Social Services Division
+Hillary House
+Prospect Hill
+Douglas
+Isle of Man
+Tél: +44 (1624) 686205
+Fax: +44 (1624) 686198
 Repubblica ceca
 The Office of International Legal Protection of Children
 Benesova 22
 602 00 Brno
 Czech Republic
+
+39
+
+0.211.221.311
+
+Diritto civile
+
 Romania
 Comitetul Român Pentru Adoptii
 (The Romanian Committee for Adoptions)
@@ -1777,12 +1890,6 @@ Romania
 Tel.: +40 (1) 312 7363 o
 +40 (1) 314 3400, ext. 1096 o 1428
 Fax: +40 (1) 312 7363 o +40 (1) 312 7474
-37
-
-0.211.221.311
-
-Diritto civile
-
 Slovacchia
 Centrum pre medzinárodno-právnu ochranu detí a mládeze
 (Centre for International Legal Protection of Children and Youth)
@@ -1812,6 +1919,14 @@ Dirección General de Bienestar Social
 Departamento de Bienestar Social y Trabajo de la Diputación General de Aragón
 Paseo María Agustín, 36
 50071 Zaragoza
+
+40
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 comunidad autónoma del principado de asturias
 Dirección General de Acción Social
 Consejería de Sanidad y Servicios Sociales
@@ -1822,14 +1937,6 @@ y Familia
 Consejería de Governación del Gobierno Balear
 C/. Francisco Salvá s/n, Pont d’Inca-Marratxi
 07071 Palma de Mallorca
-
-38
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 comunidad autónoma de canarias
 Dirección General de Protección del Menor y la Familia
 Consejería de Sanidad y Asuntos Sociales del Gobierno de Canarias
@@ -1861,6 +1968,13 @@ Dirección General de Acción Social
 Consejería de Bienestar Social de la Junta de Extremadura
 C/. Santa Eulalia, 30
 06071 Mérida (badajoz)
+
+41
+
+0.211.221.311
+
+Diritto civile
+
 comunidad autónoma de galicia
 Dirección General de la Familia
 Consejería de Familia, Mujer y Juventud
@@ -1871,13 +1985,6 @@ Dirección General de Bienestar Social
 Consejería de Salud, Consumo y Bienestar Social
 C/. Villamendiana, 17
 26071 Logroño
-
-39
-
-0.211.221.311
-
-Diritto civile
-
 comunidad autónoma de madrid
 Comisión de Tutela del Menor
 (Instituto Madrileño de Atención a la Infancia)
@@ -1911,19 +2018,19 @@ Paseo Alameda, 16
 46010 Valencia
 Tel.: +34 (96) 386 76 08
 Fax: +34 (96) 386 67 77
-en las ciudades de ceuta y melilla
-Dirección General del Menor y Familia
-Ministerio de Asuntos Sociales
-C/. Condesa de Venadito, 34
-28071 Madrid
 
-40
+42
 
 Protezione dei minori e cooperazione
 in materia di adozione internazionale - Convenzione
 
 0.211.221.311
 
+en las ciudades de ceuta y melilla
+Dirección General del Menor y Familia
+Ministerio de Asuntos Sociales
+C/. Condesa de Venadito, 34
+28071 Madrid
 Sri Lanka
 The Commissioner of Probation and Child Care Services
 Department of Probation and Child Care Services
@@ -1959,11 +2066,9 @@ Postfach
 5001 Aarau
 Tel.: +41 (62) 835 14 49
 Fax: +41 (62) 835 14 59
-
-41
+43
 
 0.211.221.311
-
 Appenzello Esterno
 Direktion des Innern
 Zivilstands- und Bürgerrechtsdienst
@@ -2006,7 +2111,7 @@ bd de Pérolles 30
 Tel.: +41 (26) 347 27 37
 Fax: +41 (26( 347 27 38
 
-42
+44
 
 Diritto civile
 
@@ -2054,16 +2159,14 @@ Fbg de l’Hôpital 36
 2000 Neuchâtel
 Tel.: +41 (32) 889 66 40
 Fax: +41 (32) 889 60 93
-
-43
-
-0.211.221.311
-
 Nidvaldo
 Gesundheits- und Sozialdirektion Nidwalden
 Kantonales Sozialamt
 Engelbergstrasse 34
 6371 Stans
+45
+
+0.211.221.311
 Tel.: +41 (41) 618 75 50
 Fax: +41 (41) 618 77 15
 Obvaldo
@@ -2096,16 +2199,6 @@ Ambassadorenhof
 4509 Solothurn
 Tel.: +41 (32) 627 22 82
 Fax: +41 (32) 627 22 95
-
-44
-
-Diritto civile
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale - Convenzione
-
-0.211.221.311
-
 Ticino
 Dipartimento della sanità e della socialità
 Divisione dell’azione sociale
@@ -2115,6 +2208,16 @@ P.O. Box
 6501 Bellinzona
 Tel.: +41 (91) 814 71 17
 Fax: +41 (91) 814 71 19
+
+46
+
+Diritto civile
+
+Protezione dei minori e cooperazione
+in materia di adozione internazionale - Convenzione
+
+0.211.221.311
+
 Turgovia
 Generalsekretariat des Departementes für Justiz und Sicherheit des Kantons Thurgau
 Regierungsgebäude
@@ -2149,11 +2252,6 @@ Postfach 146
 6301 Zug
 Tel.: +41 (41) 728 39 17
 Fax: +41 (41) 728 37 17
-
-45
-
-0.211.221.311
-
 Zurigo
 Bildungsdirektion
 Amt für Jugend und Berufsberatung
@@ -2161,6 +2259,10 @@ Schaffhauserstrasse 78
 8090 Zürich
 Tel.: +41 (43) 259 23 94
 Fax: +41 (43) 259 51 34
+
+47
+
+0.211.221.311
 Venezuela
 Ministerio de Relaciones Exteriores
 División de Asuntos Especiales
@@ -2172,7 +2274,7 @@ Venezuela
 Tel.: +582 (8) 621 145 o +582 (8) 196 91
 Fax: +582 (8) 622 420
 
-46
+48
 
 Diritto civile
 
@@ -2183,7 +2285,7 @@ in materia di adozione internazionale - Convenzione
 
 II
 
-Campo d’applicazione della convenzione il 10 febbraio 2003
+Campo di applicazione della convenzione l'8 dicembre 2003
 Stati partecipanti
 
 Ratifica
@@ -2193,12 +2295,13 @@ Albania
 Andorra*
 Australia*
 Austria*
+Belarus*
 Bolivia*
 Brasile*
 Bulgaria*
 Burkina Faso*
 Burundi
-Canada*
+Canada* **
 Cile
 Cipro
 Colombia*
@@ -2211,29 +2314,29 @@ Filippine*
 Finlandia*
 Francia*
 Georgia
-Germania*
+Germania* **
+Guatemala
+Guinea
+India
 Islanda
 Israele
 Italia*
 Lettonia*
 Lituania
 Lussemburgo*
-Mauritius
+Maurizio
 Messico*
-Moldavia
+Moldova
 Monaco
 Mongolia
 Norvegia*
 Nuova Zelanda
-Paesi Bassi*
-Panama*
-Paraguay
-Perù*
 
 12 settembre
 3 gennaio
 25 agosto
 19 maggio
+17 luglio
 12 marzo
 10 marzo
 15 maggio
@@ -2253,6 +2356,9 @@ Perù*
 30 giugno
 9 aprile
 22 novembre
+26 novembre
+21 ottobre
+6 giugno
 17 gennaio
 3 febbraio
 18 gennaio
@@ -2266,10 +2372,6 @@ Perù*
 25 aprile
 25 settembre
 18 settembre
-26 giugno
-29 settembre
-13 maggio
-14 settembre
 
 Entrata in vigore
 
@@ -2277,6 +2379,7 @@ Entrata in vigore
 1997 A
 1998
 1999
+2003
 2002
 1999
 2002
@@ -2296,6 +2399,9 @@ Entrata in vigore
 1998
 1999 A
 2001
+2002 A
+2003 A
+2003
 2000 A
 1999
 2000
@@ -2309,15 +2415,12 @@ Entrata in vigore
 2000 A
 1997
 1998 A
-1998
-1999
-1998 A
-1995
 
 1° gennaio
 1° maggio
 1° dicembre
 1° settembre
+1° novembre
 1° luglio
 1° luglio
 1° settembre
@@ -2337,6 +2440,9 @@ Entrata in vigore
 1° ottobre
 1° agosto
 1° marzo
+1° marzo
+1° febbraio
+1° ottobre
 1° maggio
 1° giugno
 1° maggio
@@ -2350,15 +2456,12 @@ Entrata in vigore
 1° agosto
 1° gennaio
 1° gennaio
-1° ottobre
-1° gennaio
-1° settembre
-1° gennaio
 
 2001
 1997
 1998
 1999
+2003
 2002
 1999
 2002
@@ -2378,6 +2481,9 @@ Entrata in vigore
 1998
 1999
 2002
+2003
+2004
+2003
 2000
 1999
 2000
@@ -2391,11 +2497,7 @@ Entrata in vigore
 2000
 1998
 1999
-1998
-2000
-1998
-1996
-47
+49
 
 0.211.221.311
 
@@ -2406,75 +2508,117 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Paesi Bassi* **
+Panama*
+Paraguay
+Perù*
 Polonia*
-Repubblica ceca*
+Regno Unito**
+Isola di Man* **
+Repubblica Ceca*
 Romania
 Slovacchia*
 Slovenia
-Spagna*
+Spagna* **
 Sri Lanka*
+Sudafrica
 Svezia*
-Svizzera**
+Svizzera*
+Uruguay
 Venezuela*
 
+26 giugno
+29 settembre
+13 maggio
+14 settembre
 12 giugno
+27 febbraio
+1° luglio
 11 febbraio
 28 dicembre
 6 giugno
 24 gennaio
 11 luglio
 23 gennaio
+21 agosto
 28 maggio
 24 settembre
+3 dicembre
 10 gennaio
+
+*
+
+**
 
 Entrata in vigore
 
+1998
+1999
+1998 A
 1995
+1995
+2003
+2003
 2000
 1994
 2001
 2002
 1995
 1995
+2003 A
 1997
 2002
+2003
 1997
 
 1° ottobre
+1° gennaio
+1° settembre
+1° gennaio
+1° ottobre
+1° giugno
+1° novembre
 1° giugno
 1° maggio
 1° ottobre
 1° maggio
 1° novembre
 1° maggio
+1° dicembre
 1° settembre
 1° gennaio
+1° aprile
 1° maggio
 
+1998
+2000
+1998
+1996
 1995
+2003
+2003
 2000
 1995
 2001
 2002
 1995
 1995
-1997
 2003
 1997
+2003
+2004
+1997
 
-*
-**
+Riserve e dichiarazioni
+Obiezioni
+Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
+pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet
+della Conferenza dell’Aia: www.hcch.net/f/status oppure ottenuti presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-Riserve e dichiarazioni4.
-Il Consiglio federale ha fatto le dichiarazioni concernenti gli articoli 22 comma 4 e 25
-(art. 1 cpv. 3 del DF del 22 giu. 2001 - RU 2003 414)
+Dichiarazione
+Svizzera
+Il Consiglio federale ha fatto le dichiarazioni concernenti gli articoli 22 comma 4 e
+25 (art. 1 cpv. 3 del DF del 22 giu. 2001 - RU 2003 414)
 
-4
-
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese
-possono essere consultati sul sito Internet della Conferenza dell’Aia:
-www.hcch.net/f/status o richiesti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-48
+50
