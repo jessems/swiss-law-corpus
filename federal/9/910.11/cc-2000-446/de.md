@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Verordnung vom 18. Oktober 2000 über Gebühren des Bundesamtes für Landwirtschaft (GebV BLW)"
 short: "GebV BLW"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.11
 
 (GebV BLW)
-vom 18. Oktober 2000 (Stand am 21. Januar 2003)
+vom 18. Oktober 2000 (Stand am 30. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -31,23 +31,20 @@ Geltungsbereich
 
 Diese Verordnung regelt die Erhebung von Gebühren durch das Bundesamt für
 Landwirtschaft, einschliesslich seiner Forschungsanstalten, (Bundesamt) für Dienstleistungen und Verfügungen im Bereich des Landwirtschaftsgesetzes vom 29. April
-19913 und seiner Ausführungserlasse.
+1998 und seiner Ausführungserlasse.
 Art. 2
 
 Ausnahmen vom Geltungsbereich
 
 1 Für Gebühren im Rahmen von Einsprache-, Schieds- und Beschwerdeverfahren
 
-des Bundesamtes gilt die Verordnung vom 10. September 19694 über Kosten und
+des Bundesamtes gilt die Verordnung vom 10. September 19693 über Kosten und
 Entschädigungen im Verwaltungsverfahren.
 2 Die Gebührenansätze für die Löschung von Einfuhren landwirtschaftlicher Erzeug-
 
-nisse mit Generaleinfuhrbewilligung (GEB) sind im Anhang 7 der Agrareinfuhrverordnung vom 7. Dezember 19985 geregelt.
-2bis Die Gebühren für Kontrollen im Zusammenhang mit der Ausstellung eines Aus-
-
-tauschpflanzenpasses oder eines Pflanzenschutzzeugnisses für die Ausfuhr sowie die
-Gebühren für Pflanzenschutzkontrollen an der Grenze sind in Artikel 48 der Pflanzenschutzverordnung vom 28. Februar 20016 geregelt.7
-3 Diese Verordnung gilt nicht für Dienstleistungen für Dritte, welche deren Ergebnisse gewerblich nutzen wollen. Für solche Dienstleistungen wird ein Entgelt auf
+nisse mit Generaleinfuhrbewilligung (GEB) sind im Anhang 7 der Agrareinfuhrverordnung vom 7. Dezember 19984 geregelt.
+2bis Die Gebühren für Kontrollen im Zusammenhang mit der Ausstellung eines Austauschpflanzenpasses oder eines Pflanzenschutzzeugnisses für die Ausfuhr sowie die
+Gebühren für Pflanzenschutzkontrollen an der Grenze sind in Artikel 48 der Pflanzenschutzverordnung vom 28. Februar 20015 geregelt.6
 
 AS 2000 2698
 1
@@ -55,16 +52,14 @@ SR 910.1
 2
 SR 611.010
 3
-SR 910.1
-4
 SR 172.041.0
-5
+4
 SR 916.01
-6
+5
 SR 916.20
-7
+6
 Eingefügt durch Art. 51 Ziff. 5 der Pflanzenschutzverordung vom 28. Febr. 2001,
-in Kraft seit 1. Juli 2001(SR 916.20).
+in Kraft seit 1. Juli 2001 (SR 916.20).
 
 1
 
@@ -72,8 +67,11 @@ in Kraft seit 1. Juli 2001(SR 916.20).
 
 Landwirtschaft
 
-der Grundlage des Vollkostendeckungsprinzips und nach den Bedingungen des
-Markts vereinbart.
+3 Diese Verordnung gilt nicht für Dienstleistungen für Dritte, welche deren Ergeb-
+
+nisse gewerblich nutzen wollen. Für solche Dienstleistungen wird ein Entgelt auf der
+Grundlage des Vollkostendeckungsprinzips und nach den Bedingungen des Markts
+vereinbart.
 Art. 3
 
 Gebührenpflicht
@@ -134,6 +132,10 @@ b.
 
 Reise- und Transportkosten;
 
+Gebühren des BLW
+
+910.11
+
 c.
 
 Kosten für Arbeiten, welche durch Dritte, Experten oder sonstige Beauftragte erstellt werden;;
@@ -142,11 +144,7 @@ d.
 
 Übersetzungskosten.
 
-Gebühren des BLW
-
 Art. 8
-
-910.11
 
 Gebührenermässigung oder -erlass
 
@@ -193,6 +191,12 @@ Verjährung
 
 Forderung geltend gemacht wird.
 
+3
+
+910.11
+
+Landwirtschaft
+
 2. Abschnitt: Schlussbestimmungen
 Art. 14
 
@@ -201,25 +205,16 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-5
-
 Verordnung vom 17. Juni 19965 über die Gebühren der eidgenössischen
 landwirtschaftlichen Forschungsanstalten
 
-[AS 1996 1808]
-
-3
-
-910.11
-
 2.
-
-Art. 15
-
-Landwirtschaft
 
 Verordnung vom 7. Dezember 19986 über Gebühren des Bundesamtes für
 Landwirtschaft
+
+Art. 15
+
 Übergangsbestimmung
 
 Für Dienstleistungen und Verfahren, die bei Inkrafttreten dieser Verordnung noch
@@ -230,17 +225,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
+5
 6
 
 4
 
+[AS 1996 1808]
 [AS 1998 3088]
 
 Gebühren des BLW
 
 910.11
-
-Anhang8
+Anhang7
 
 Gebühren für Dienstleistungen und Verfügungen
 in Anwendung folgender Verordnungen:
@@ -248,8 +244,7 @@ Franken
 
 1
 
-GUB/GGA-Verordnung vom 28. Mai 19977:
-Einsicht in das Register (Art. 13)
+...
 
 2
 
@@ -257,35 +252,61 @@ Bio-Verordnung vom 22. September 19978:
 
 2.1
 
-Prüfung der Zulassung der schrittweisen Umstellung
-Für jedes Jahr, welches über die normale Umstellungszeit von
-zwei Jahren hinausgeht (Art. 9)
-
-20
+Prüfung der Zulassung der schrittweisen Umstellung (Art. 9)
 
 200
-100
 
 2.2
 
-Prüfung eines Gesuchs um befristete Verwendung von Zutaten
-landwirtschaftlichen Ursprungs, die nicht biologisch produziert
-wurden (Art. 18)
+Prüfung von Gesuchen bezüglich Nutztierhaltung betreffend:
+Futtermittel (Art. 16a Abs. 6), Zucht (Art. 16c Abs. 3), zootechnische Massnahmen (Art. 16e Abs. 2) und Herkunft der
+Nutztiere (Art. 16f Abs. 5 und 6).
 
-200
+30
 
 2.3
 
-Prüfung eines Einzelermächtigungsgesuchs (Art. 24)
+Grundgebühr für die Prüfung eines Gesuchs um befristete Verwendung von Zutaten landwirtschaftlichen Ursprungs, die nicht
+biologisch erzeugt wurden (Art. 18 Abs. 4)
+
+250
+
+Gebühr für die Prüfung zur Verlängerung von erteilten
+Bewilligungen
+
+100
+
+Grundgebühr für die Prüfung eines Einzelermächtigungsgesuchs
+(Art. 24)
+
+300
+
+Gebühr für die Prüfung zur Verlängerung von erteilten
+Bewilligungen
 
 200
+
+2.5
+
+Prüfung von Gesuchen betreffend die Bienenhaltung (Art. 8
+Abs. 3 der Verordnung des EVD vom 22. September 19979 über
+die biologische Landwirtschaft)
+
+30
+
+2.6
+
+Ausstellen eines Nachweises gemäss Artikel 16b Absatz 2
+Buchstabe b der Verordnung des EVD vom 22. September 1997
+über die biologische Landwirtschaft
+a. Sorbinsäure, HPLC
+b. Asche allein, Gravimetrie
+
+50
+50
+80
 
 2.4
-
-Prüfung von Ausnahmegesuchen für die Aufbereitung von
-Lebensmitteln nach altem Recht (Art. 36)
-
-200
 
 3
 
@@ -298,12 +319,32 @@ Nichteintretensentscheid bei Überprüfung der Zonengrenzen
 
 300
 
+3.2
+
 Materieller Entscheid bei Überprüfung der Zonengrenzen, je
 nach Umfang
 
 200–1500
 
-3.2
+7
+8
+9
+9
+
+Bereinigt durch Ziff. II der V vom 18. Dez. 2002 (AS 2003 152) und Ziff. I der V des
+EVD vom 15. Dez. 2003 (AS 2003 5319).
+SR 910.18
+SR 910.181
+SR 912.1
+
+5
+
+910.11
+
+Landwirtschaft
+
+Franken
+
 4
 
 Verordnung des BLW vom 7. Dezember 199810 über die
@@ -332,26 +373,6 @@ b. Asche allein, Gravimetrie
 
 50
 80
-
-8
-7
-8
-9
-10
-
-Bereinigt durch Ziff. II der V vom 18. Dez. 2002 (AS 2003 152).
-SR 910.12
-SR 910.18
-SR 912.1
-SR 916.145.211
-
-5
-
-910.11
-
-Landwirtschaft
-
-Franken
 
 5
 
@@ -393,8 +414,7 @@ Anbau- und Verwendungsprüfung (Art. 17) jährliche Gebühr
 für:
 a. Kartoffeln
 1. eine Sorte
-2. jede weitere Sorte derselben Züchterin oder desselben
-Züchters
+2. jede weitere Sorte derselben Züchterin oder desselben Züchters
 b. Alle anderen Arten:
 1. eine Sorte
 2. jede weitere Sorte derselben Züchterin oder desselben
@@ -417,6 +437,22 @@ Nachkontrollanbau pro Probe
 
 40
 
+10
+11
+12
+
+6
+
+SR 916.145.211
+SR 916.151
+SR 916.151.1
+
+910.11
+
+Gebühren des BLW
+
+Franken
+
 7
 
 Pflanzenschutzmittel-Verordnung vom 23. Juni 199913:
@@ -427,6 +463,8 @@ Grundgebühr für die Behandlung eines Gesuchs für die
 Bewilligung eines Pflanzenschutzmittels (Art. 4)
 
 1400
+
+7.2
 
 Erteilung einer Zweitbewilligung mit Einwilligung der
 Inhaberin oder des Inhabers der Erstbewilligung (Art. 14)
@@ -446,64 +484,54 @@ Prüfung von Pflanzenschutzmitteln (Art. 8):
 a. chemische und physikalisch-chemische Prüfungen
 b. biologische Prüfungen
 
-7.2
-
-7.5
-11
-12
-13
-
-6
-
-Ausstellung von Exportzertifikaten (Art. 9 Abs. 5)
-SR 916.151
-SR 916.151.1
-SR 916.161
-
 30–500
 1900–11000
-60
 
-910.11
+7.5
 
-Gebühren des BLW
-
-Franken
+Ausstellung von Exportzertifikaten (Art. 9 Abs. 5)
 
 8
 
-Dünger-Verordnung vom 26. Januar 199414:
+Dünger-Verordnung vom 10. Januar 200110
 
 8.1
 
-Grundgebühr für die Behandlung eines Gesuchs für die
-Bewilligung eines Düngers (Art. 11)
-
-200
-
-8.2
-
-Grundgebühr für die Behandlung eines Gesuchs um Aufnahme
-in die Düngerliste (Art. 8)
+Grundgebühr für die Behandlung eines Antrags um Aufnahme
+eines Düngertyps in die Düngerliste (Art. 7)
 
 100
 
+8.2
+
+Grundgebühr für die Behandlung eines Gesuchs für die
+Bewilligung eines Düngers (Art. 10)
+
+200
+
 8.3
 
-Kontrollanalysen (Art. 23):
+Grundgebühr für die Behandlung der Anmeldung eines
+Düngers(Art. 19)
+
+100
+
+8.4
+
+Kontrollanalysen (Art. 29):
 Kompostanalyse
+
 TS, OS, Leitfähigkeit, N, P, K, Ca,
 Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn
 
-570
-
 Klärschlammanalyse
 
-+
-
-TS, OS, N, NH4 , P, Ca, Mg, Cd,
+TS, OS, N, NH4+, P, Ca, Mg, Cd,
 Co, Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
+60
+
+570
 590
 
 9
@@ -517,25 +545,39 @@ in die Futtermittelliste oder die Liste der zugelassenen Zusatzstoffe und Diätf
 
 100
 
-9.2
-
 Grundgebühr für die Behandlung eines Gesuchs um die Aufnahme in die GVO-Futtermittelliste (Art. 6)
 
 1400
-
-9.3
 
 Grundgebühr für die Behandlung eines Gesuchs für die
 Bewilligung eines Futtermittels (Art. 8)
 
 1400
 
-9.4
-
 Erteilung einer Zweitbewilligung mit Einwilligung der
 Inhaberin oder des Inhabers der Erstbewilligung (Art. 9)
 
 700
+
+9.2
+9.3
+9.4
+
+13
+10
+15
+
+SR 916.161
+SR 916.171
+SR 916.307
+
+7
+
+910.11
+
+Landwirtschaft
+
+Franken
 
 9.5
 
@@ -544,12 +586,12 @@ der Erstbewilligung (Art. 9)
 
 1400
 
+9.6
+
 Grundgebühr für die Futtermittelkontrolle (Art. 25) sofern das
 Produkt in Ordnung ist; andernfalls wird die Gebühr nach Aufwand berechnet
 
 70
-
-9.6
 
 10
 
@@ -561,9 +603,7 @@ bei der Milchproduktion:
 Grundgebühr für die Behandlung eines Gesuchs für die
 Anerkennung von
 
-14
-15
-16
+10.2
 
 a. chemischen Mitteln für die kombinierte Reinigung und
 Entkeimung (Art. 22 Abs. 1 und 25 Abs. 3)
@@ -574,20 +614,6 @@ b. chemischen Mitteln für die Reinigung (Art. 22 Abs. 1 und
 25 Abs. 3)
 
 500
-
-SR 916.171
-SR 916.307
-SR 916.351.021.1
-
-7
-
-910.11
-
-Landwirtschaft
-
-Franken
-
-10.2
 
 c. chemischen Mitteln für die Entkeimung (Art. 22 Abs. 1 und
 25 Abs. 3)
@@ -611,7 +637,7 @@ Inhaberin oder des Inhabers der Erstanerkennung
 
 11
 
-Verordnung vom 13. April 199917über die Qualitätssicherung
+Verordnung vom 13. April 199917 über die Qualitätssicherung
 bei der gewerblichen Milchverarbeitung:
 
 11.1
@@ -619,8 +645,10 @@ bei der gewerblichen Milchverarbeitung:
 Grundgebühr für die Behandlung eines Gesuchs für die
 Anerkennung von
 
-11.2
-12
+16
+17
+
+8
 
 a. chemischen Mitteln für die kombinierte Reinigung und
 Entkeimung (Art. 29 Abs. 1, 64 Abs. 1 und 92 Abs. 1)
@@ -637,20 +665,34 @@ Abs. 1 und 92 Abs. 1)
 
 650
 
+SR 916.351.021.1
+SR 916.351.021.3
+
+Gebühren des BLW
+
+910.11
+
+Franken
+
+11.2
+12
+
 Erteilung einer Zweitanerkennung mit Einwilligung der
 Inhaberin oder des Inhabers der Erstanerkennung
-
-330
-
-Milchkontingentierungsverordnung vom 7. Dezember 19989:
+Milchkontingentierungsverordnung vom 7. Dezember 199811:
 Bearbeitungsgebühr für eine Nachmeldung (Art. 11 Abs. 2bis)
 
-17
-9
+11
 
-8
+330
+25
 
-SR 916.351.021.3
 SR 916.350.1
 
-25
+9
+
+910.11
+
+10
+
+Landwirtschaft
