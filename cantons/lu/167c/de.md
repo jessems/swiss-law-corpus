@@ -1,0 +1,33 @@
+---
+jurisdiction: "LU"
+number: "167c"
+title: "Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Beromünster mit ihrer Einwohnergemeinde"
+lang: "de"
+version: "2002-09-09"
+source: "https://www.lexfind.ch/tolv/56609/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10688"
+format: "pdf"
+---
+
+Grossratsbeschluss
+über die Genehmigung der Vereinigung der Bürgergemeinde Beromünster mit ihrer Einwohnergemeinde
+vom 9. September 2002*
+
+Der Grosse Rat des Kantons Luzern,
+gestützt auf § 24a Absatz 2 des Gemeindegesetzes vom 9. Oktober 196 2 1 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Juni 200 2 2 ,
+
+beschliesst:
+1. Der Beschluss der Bürgergemeinde Beromünster über die Vereinigung mit der Einwohnergemeinde wird
+genehmigt.
+2. Der Grossratsbeschluss ist zu veröffentlichen.
+
+Luzern, 9. September 2002
+
+Im Namen des Grossen Rates
+Die Präsidentin: Yvonne Schärli-Gerig
+Der Staatsschreiber: Viktor Baumeler
+
+* K 2002 2208 und G 2002 227
+1 SRL Nr. 150
+2 Erscheint in den Verhandlungen des Grossen Rates 2002.
