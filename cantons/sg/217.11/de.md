@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.11"
 title: "Gesetz über die Universität St.Gallen"
 lang: "de"
-version: "2000-11-01"
-source: "https://www.lexfind.ch/tolv/71427/de"
+version: "2001-01-01"
+source: "https://www.lexfind.ch/tolv/71428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14137"
 format: "pdf"
 ---
@@ -432,12 +432,13 @@ a) Verfügungen des Senatsausschusses, des Senates und der
 
 Disziplinarkommission;
 b)98 Entscheide des Senatsausschusses, der Rekurskommission und der von
-der Teilkörperschaft bezeichneten Rekursinstanz.
-2 Der Entscheid des Universitätsrates ist endgültig.
+der Teilkörperschaft bezeichneten Rekursinstanz. Der Entscheid des
+Universitätsrates ist endgültig.
 
 Anfechtung von Prüfungen
 Art. 45.
-1 Angefochtene Verfügungen über Prüfungsergebnisse werden auf
+1
+Angefochtene Verfügungen über Prüfungsergebnisse werden auf
 Rechtswidrigkeit überprüft.
 
 VIII. Wissenschaftliche Institute und Forschungsstellen
@@ -446,24 +447,24 @@ Art. 46.
 1 Wissenschaftliche Institute und Forschungsstellen sind der Universität
 angegliedert.99 Sie werden gesondert geleitet und verwaltet. Sie haben keine
 eigene Rechtspersönlichkeit.
-2
-Sie regeln Bestand, Organisation und Aufgaben durch Satzung 100.
-3 Die wissenschaftlichen Institute führen eigene Rechnung im Rahmen des
+2 Sie regeln Bestand, Organisation und Aufgaben durch Satzung 100.
+3
+Die wissenschaftlichen Institute führen eigene Rechnung im Rahmen des
 Universitätshaushaltes.101
 
 IX. Finanzhaushalt
 Ausgaben
 a) ordentliche
 Art. 47.
-1 Die Universität finanziert die laufenden Ausgaben durch Gebühren,
+1
+Die Universität finanziert die laufenden Ausgaben durch Gebühren,
 Vermögenserträge und besondere Einnahmen.102
 2
 Der Staat trägt die nicht gedeckten Ausgaben und bezieht die
 Bundesbeiträge.
 b) ausserordentliche
 Art. 48.
-1
-Der Staat trägt die ausserordentlichen Ausgaben, soweit diese nicht durch
+1 Der Staat trägt die ausserordentlichen Ausgaben, soweit diese nicht durch
 Bundes- und andere Beiträge gedeckt werden.
 Voranschlag
 Art. 49. 103
@@ -487,8 +488,7 @@ Art. 51.
 1 Universität und Pädagogische Hochschule 107 arbeiten in Lehre und
 Forschung zusammen.108
 2 Sie nutzen Einrichtungen soweit möglich gemeinsam.
-3
-Der Rektor der Universität vertritt in interkantonalen, nationalen und
+3 Der Rektor der Universität vertritt in interkantonalen, nationalen und
 internationalen Universitätsorganisationen in der Regel auch die
 Pädagogische Hochschule.109
 
