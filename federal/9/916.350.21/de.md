@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020701-de-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20030301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ und die Einfuhr von Vollmilchpulver
 
 916.350.21
 
-vom 7. Dezember 1998 (Stand am 16. Juli 2002)
+vom 7. Dezember 1998 (Stand am 18. Februar 2003)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 9 und 14 der Verordnung vom 7. Dezember 19981
 über Zielpreis, Zulagen und Beihilfen im Milchbereich (MSV),
-und auf die Artikel 9 Absatz 2, 10 Absatz 3, 12 Absatz 4, 14 Absatz 2 und 16
-Absatz 2 der Verordnung vom 7. Dezember 19982 für den Übergang zur neuen
+und auf die Artikel 9 Absatz 2, 10 Absatz 3, 12 Absatz 4, 14 Absatz 2 und
+16 Absatz 2 der Verordnung vom 7. Dezember 19982 für den Übergang zur neuen
 Milchmarktordnung (Übergangsverordnung Milch),
 sowie auf Artikel 4 Absatz 2 der Verordnung vom 7. Dezember 19983
 über die Einfuhr von Milch und Milchprodukten, Speiseölen und Speisefetten
@@ -56,20 +56,20 @@ direktes Verfahren.
 
 2 Bei der Mischung von gelagerter Butter müssen die Butterkomponenten mecha-
 
-nisch so behandelt werden, dass der Strukturbruch überwunden und eine ausreichende Wasserverteilung erreicht wird. Die Butter muss vollständig trocken geknetet werden (Prüfung mit Indikator-Papier). Ohne vorgängige Umarbeitung darf
-die Buttermischung nicht ausgeformt werden.
+nisch so behandelt werden, dass der Strukturbruch überwunden und eine ausreichende Wasserverteilung erreicht wird. Die Butter muss vollständig trocken geknetet
+werden (Prüfung mit Indikator-Papier). Ohne vorgängige Umarbeitung darf die
+Buttermischung nicht ausgeformt werden.
 
 AS 1999 1220
-SR 916.350.2
-SR 916.350.3
-SR 916.355.1
-Fassung gemäss Ziff. I der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 2002 (AS
-2002 1100).
-
 1
+SR 916.350.2
 2
+SR 916.350.3
 3
+SR 916.355.1
 4
+Fassung gemäss Ziff. I der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 2002
+(AS 2002 1100).
 
 1
 
@@ -129,8 +129,8 @@ die Eigenproduktion von Vollmilchpulver und Milchkondensat aus inländischer Mil
 5 Der Zukauf oder die Eigenproduktion von Vollmilchpulver oder Milchkondensat
 werden als Inlandleistung nur anerkannt, wenn sie nicht länger als 18 Monate vor
 der Einfuhr erbracht wurden.
-6 Wer ausdrücklich auf die Einfuhr von Vollmilchpulver verzichtet, kann den Zukauf oder die Eigenproduktion von inländischem Vollmilchpulver, die er während
-der Dauer des Einfuhrverzichts tätigt, nicht als Inlandleistung geltend machen.
+6 Wer ausdrücklich auf die Einfuhr von Vollmilchpulver verzichtet, kann den
+Zukauf oder die Eigenproduktion von inländischem Vollmilchpulver, die er während der Dauer des Einfuhrverzichts tätigt, nicht als Inlandleistung geltend machen.
 
 Art. 5
 
@@ -178,7 +178,7 @@ Produktebezeichnung
 
 Beihilfe
 in Franken je Kilogramm
-ab 1. Mai 2002
+ab 1. März 2003
 
 1
 
@@ -211,6 +211,8 @@ Milchfett im Speiseeis
 1.3
 1.4
 
+1.5
+
 Magermilch
 – frisch verfüttert
 – Milchersatzfuttermittel
@@ -222,6 +224,25 @@ Magermilch
 – Kaseinaten
 – Promilk ®
 – Miprotein ®
+Vollmilchpulver und Milchkondensat
+– Vollmilchpulver (VMP) 26 % FiT
+bei Importverzicht
+(Milchkondensat Art. 16 Abs. 4 Übergangsverordnung Milch)
+
+2
+
+Ausfuhrbeihilfen
+
+2.1
+
+Käseausfuhren in die EG
+– Emmentaler
+– Sbrinz
+– Weichkäse
+
+5
+
+4
 
 0.08
 0.08
@@ -232,39 +253,20 @@ Magermilch
 0.115
 0.115
 
-1.5
+0.80
 
-Vollmilchpulver und Milchkondensat
-– Vollmilchpulver (VMP) 26 % FiT bei Importverzicht 0.90
-(Milchkondensat Art. 16 Abs. 4 Übergangsverordnung Milch)
-
-2
-
-Ausfuhrbeihilfen
-
-2.1
-
-Käseausfuhren in die EG
-Tarifnummern6
-
-– Emmentaler
-– Sbrinz
-– Weichkäse
-5
-6
-
-4
+Tarifnummern
 
 ex 0406.9099
 ex 0406.9099
 0406.4029, 9019
 
-0.90
+0.45
 1.00
 0.60
 
-Fassung gemäss Ziff. I der V des EVD vom 24. Juni 2002 (AS 2002 1793).
-Siehe SR 632.10 Anhang
+Fassung gemäss Ziff. I der V des EVD vom 17. Dez. 2002, in Kraft seit 1. März 2003
+(AS 2003 340).
 
 916.350.21
 
@@ -289,7 +291,8 @@ Käseausfuhren in andere Länder
 
 Beihilfe
 in Franken je Kilogramm
-ab 1. Mai 2002
+ab 1. März 2003
+Tarifnummern
 
 ex 0406.9099
 ex 0406.9099

@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente l'importo degli aiuti per i latticini e le prescrizioni relative all'importazione di latte intero in polvere"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020701-it-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20030301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20030301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ Ordinanza del DFE
 concernente l’importo degli aiuti per i latticini
 nonché le prescrizioni relative al settore del burro
 e all’importazione di latte intero in polvere
-del 7 dicembre 1998 (Stato 16 luglio 2002)
+del 7 dicembre 1998 (Stato 18 febbraio 2003)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19981 concernente il prezzo
 d’obiettivo, i supplementi e gli aiuti nel settore lattiero (OSL);
 visti gli articoli 9 capoverso 2, 10 capoverso 3, 12 capoverso 4, 14 capoverso 2 e 16
-capoverso 2 dell’ordinanza del 7 dicembre 19982 concernente la transizione al nuovo disciplinamento del mercato lattiero (ordinanza di transizione nel settore
+capoverso 2 dell’ordinanza del 7 dicembre 19982 concernente la transizione al
+nuovo disciplinamento del mercato lattiero (ordinanza di transizione nel settore
 del latte);
 visto l’articolo 4 capoverso 2 dell’ordinanza del 7 dicembre 19983
 sull’importazione di latte e latticini, di oli e grassi commestibili, nonché di caseina
@@ -110,8 +111,9 @@ in base al contenuto in sostanza grassa del latte.
 2 Se la differenza tra il contenuto in sostanza grassa del latte intero in polvere o del
 latte condensato indigeni e quello del latte intero in polvere importato è superiore
 all’1 per cento, la differenza dev’essere compensata integralmente dal profilo quantitativo.
-3 Il ritiro di latte in polvere indigeno destinato a essere utilizzato in distributori automatici di bibite è riconosciuto come prestazione all’interno del Paese soltanto per
-l’importazione di latte in polvere speciale.
+3 Il ritiro di latte in polvere indigeno destinato a essere utilizzato in distributori
+automatici di bibite è riconosciuto come prestazione all’interno del Paese soltanto
+per l’importazione di latte in polvere speciale.
 4 È pure riconosciuta come prestazione all’interno del Paese:
 
 a.
@@ -142,7 +144,8 @@ Art. 5
 Prova del rispetto dell’obbligo di ritiro
 
 Una prestazione all’interno del Paese è considerata fornita se l’importatore dimostra
-che il quantitativo corrispondente di latte intero in polvere o di latte condensato indigeno:
+che il quantitativo corrispondente di latte intero in polvere o di latte condensato
+indigeno:
 a.
 
 è stato venduto a singoli addetti alla trasformazione; oppure
@@ -174,6 +177,10 @@ Allegato5
 Importo degli aiuti
 Designazione del prodotto
 
+Aiuto in franchi
+al chilogrammo
+dal 1° marzo 2003
+
 1
 
 Aiuti per promuovere lo smercio all’interno del Paese
@@ -184,6 +191,22 @@ Burro
 – Mescolanze di burro
 – piccoli imballaggi (fino a 1 chilogrammo)
 – grandi imballaggi (a partire da 1 chilogrammo)
+
+1.12
+3.16
+
+Burro disidratato
+– Burro fuso (BF) e frazioni semplici del grasso del latte
+– Crema per arrostire
+
+4.84
+7.27
+
+Grasso di latte nel gelato commestibile
+– Trasformazione di panna 35 % grasso in gelato
+commestibile
+
+2.20
 
 1.2
 
@@ -197,13 +220,6 @@ Burro
 
 4
 
-Burro disidratato
-– Burro fuso (BF) e frazioni semplici del grasso
-del latte
-– Crema per arrostire
-Grasso di latte nel gelato commestibile
-– Trasformazione di panna 35% grasso in gelato
-commestibile
 Latte scremato
 – Somministrato fresco agli animali
 – Succedanei del latte da foraggio
@@ -213,23 +229,13 @@ Latte scremato
 – caseina acida
 – caseina al presame
 – caseinati
-– Promilk ®
-– Miprotein ®
+– Promilk®
+– Miprotein®
 Latte intero in polvere e latte condensato
-– Latte intero in polvere 26% grasso s.s., in caso
+– Latte intero in polvere 26 % grasso s.s., in caso
 di rinuncia all’importazione
-(latte condensato art.16 cpv. 4 ordinanza di transizione
+(latte condensato art. 16 cpv. 4 ordinanza di transizione
 nel settore del latte)
-
-Aiuto in franchi
-al chilogrammo
-dal 1° maggio 2002
-
-1.12
-3.16
-4.84
-7.27
-2.20
 
 0.08
 0.08
@@ -239,9 +245,11 @@ dal 1° maggio 2002
 0.115
 0.115
 0.115
-0.90
 
-Nuovo testo giusta il n. I dell’O del DFE del 24 giu. 2002 (RU 2002 1793).
+0.80
+
+Nuovo testo giusta il n. I dell’O del DFE del 17 dic. 2002, in vigore dal 1° mar. 2003
+(RU 2003 340).
 
 916.350.21
 
@@ -260,13 +268,11 @@ Esportazione di formaggio nella CE
 
 Aiuto in franchi
 al chilogrammo
-dal 1° maggio 2002
+dal 1° marzo 2003
 
-Voci di tariffa6
+Voci di tariffa
 
 2.2
-
-6
 
 – Emmentaler
 – Sbrinz
@@ -276,7 +282,7 @@ ex 0406.9099
 ex 0406.9099
 0406.4029, 9019
 
-0.90
+0.45
 1.00
 0.60
 
@@ -314,8 +320,6 @@ ex 0406.9099
 0.60
 0.60
 0.60
-
-RS 632.10 allegato
 
 5
 
