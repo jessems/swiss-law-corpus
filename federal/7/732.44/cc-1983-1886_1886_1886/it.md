@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886"
 title: "Legge federale del 18 marzo 1983 sulla responsabilità civile in materia nucleare (LRCN)"
 short: "LRCN"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20030101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1886_1886_1886/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1886_1886_1886-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla responsabilità civile in materia nucleare
 732.44
 
 (LRCN)
-del 18 marzo 1983 (Stato 5 novembre 2002)
+del 18 marzo 1983 (Stato 28 dicembre 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 24quinquies della Costituzione federale1;2
@@ -35,9 +35,9 @@ impianti nucleari o dal trasporto di materie nucleari, come pure la loro copertu
 
 utilizzati per scopi industriali, artigianali, agricoli, medici o scientifici, fuori di un
 impianto nucleare.
-3 Il Consiglio federale può escludere dal campo d’applicazione della presente legge
+3 Il Consiglio federale può escludere dal campo d’applicazione della presente legge le
 
-le materie nucleari le cui radiazioni siano di tenue intensità.
+materie nucleari le cui radiazioni siano di tenue intensità.
 Art. 2
 
 Definizioni
@@ -53,13 +53,14 @@ b.4 il danno causato da un’altra sorgente di radiazioni all’interno di un im
 nucleare;
 c.5 il danno conseguente a provvedimenti ordinati o raccomandati dalle autorità
 per evitare o ridurre un pericolo nucleare imminente, escluso il mancato utile.
+
 RU 1983 1886
 1
 [CS 1 3; RU 1957 1065]. Questa disposizione corrisponde agli articoli 90 e 118
 capoverso 2 lettera c della Costituzione federale del 18 aprile 1999 (RS 101).
 2
-Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 3
 FF 1980 I 164
 4
@@ -75,21 +76,26 @@ Introdotta dall’art. 12 della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
 
 Energia
 
-2 Per materie nucleari s’intendono i combustibili nucleari, i prodotti e le scorie
-radioattivi.
-3 Per combustibili nucleari s’intendono le materie fissili comprendenti uranio o plutonio sotto forma di metallo, lega o composto chimico come anche qualsiasi altra
+2 Per materie nucleari s’intendono i combustibili nucleari, i prodotti e le scorie radio-
+
+attivi.
+3 Per combustibili nucleari s’intendono le materie fissili comprendenti uranio o plu-
+
+tonio sotto forma di metallo, lega o composto chimico come anche qualsiasi altra
 materia fissile designata dal Consiglio federale.
 4 Per prodotti o scorie radioattivi s’intendono le materie radioattive prodotte o le
+
 materie radioattivate mediante esposizione a radiazioni risultanti dalla produzione,
 dall’uso, dal deposito, dal ritrattamento o dal trasporto di combustibili nucleari.
 5 Per impianti nucleari s’intendono quelli che servono a generare energia nucleare
+
 oppure alla produzione, all’uso, al deposito o al ritrattamento di materie nucleari.
 6 Per energia nucleare s’intende qualsiasi forma di energia liberata in procedimenti
 
 nucleari.
-7 Per esercente di un impianto nucleare s’intende chiunque costruisca o detenga
+7 Per esercente di un impianto nucleare s’intende chiunque costruisca o detenga detto
 
-detto impianto oppure se ne sia spossessato senza il consenso dell’autorità competente.
+impianto oppure se ne sia spossessato senza il consenso dell’autorità competente.
 
 Capitolo 2: Responsabilità civile
 Art. 3
@@ -99,19 +105,26 @@ Principio
 1 L’esercente di un impianto nucleare risponde, senza limitazione finanziaria, dei
 
 danni nucleari causati da materie nucleari trovantisi nel suo impianto.
-2 Del pari, esso risponde dei danni nucleari causati da materie nucleari provenienti
-dal suo impianto e che, al momento dell’evento, non siano ancora state assunte
+2 Del pari, esso risponde dei danni nucleari causati da materie nucleari provenienti dal
+
+suo impianto e che, al momento dell’evento, non siano ancora state assunte
 dall’esercente di un altro impianto nucleare. Il momento dell’assunzione è quello in
 cui le materie varcano il perimetro dell’altro impianto nucleare, oppure di un luogo,
 convenuto contrattualmente, fuori della Svizzera.
-3 L’esercente di un impianto nucleare che riceve materie nucleari dall’estero risponde, in Svizzera, dei danni nucleari causati da dette materie durante il trasporto verso
-il suo impianto. È riservato il regresso contro il mittente straniero.
-4 Se l’esercente e il proprietario di un impianto non sono la stessa persona, la responsabilità è solidale.
+3 L’esercente di un impianto nucleare che riceve materie nucleari dall’estero risponde,
+
+in Svizzera, dei danni nucleari causati da dette materie durante il trasporto verso il suo
+impianto. È riservato il regresso contro il mittente straniero.
+4 Se l’esercente e il proprietario di un impianto non sono la stessa persona, la respon-
+
+sabilità è solidale.
 5 Il titolare della licenza di trasporto risponde del danno nucleare causato da materie
+
 nucleari in transito attraverso la Svizzera. Se non è domiciliato in Svizzera, egli deve
 dichiarare per scritto di sottoporsi alla giurisdizione svizzera ed eleggere in Svizzera
 un domicilio dove possa essere convenuto per le azioni secondo la presen-te legge.
 6 Le persone non menzionate nei capoversi 1 a 5 non rispondono dei danni nucleari
+
 verso il danneggiato. Il responsabile in virtù di convenzioni internazionali ha il
 regresso contro la persona civilmente responsabile secondo la presente legge.
 
@@ -132,10 +145,9 @@ Art. 5
 
 Esenzione
 
-1 L’esercente di un impianto nucleare o il titolare di una licenza di trasporto è libe-
+1 L’esercente di un impianto nucleare o il titolare di una licenza di trasporto è liberato
 
-rato dalla responsabilità civile ove provi che il danneggiato ha cagionato il danno
-intenzionalmente.
+dalla responsabilità civile ove provi che il danneggiato ha cagionato il danno intenzionalmente.
 2 Egli può essere liberato completamente o parzialmente dalla responsabilità civile se
 
 il danneggiato ha cagionato il danno per negligenza grave.
@@ -163,9 +175,10 @@ Art. 7
 
 Risarcimento, riparazione
 
-1 Il modo e la misura del risarcimento e dell’indennità a titolo di riparazione sono
+1 Il modo e la misura del risarcimento e dell’indennità a titolo di riparazione sono retti
 
-retti dalle norme del Codice delle obbligazioni6 concernenti gli atti illeciti. L’articolo 44 capoverso 2 del Codice delle obbligazioni non è applicabile.
+dalle norme del Codice delle obbligazioni6 concernenti gli atti illeciti. L’articolo 44
+capoverso 2 del Codice delle obbligazioni non è applicabile.
 2 Se la persona uccisa o lesa aveva un reddito straordinariamente elevato, il giudice
 
 può, tenendo conto di tutte le circostanze, ridurre adeguatamente l’indennità.
@@ -173,9 +186,9 @@ Art. 8
 
 Convenzioni
 
-1 È nulla ogni convenzione che escluda o restringa la responsabilità civile discipli-
+1 È nulla ogni convenzione che escluda o restringa la responsabilità civile disciplinata
 
-nata dalla presente legge.
+dalla presente legge.
 2 Ogni convenzione che preveda un’indennità manifestamente inadeguata è annul-
 
 labile nel termine di 3 anni a contare dal giorno nel quale è stata conclusa.
@@ -201,7 +214,9 @@ Energia
 
 legge federale del 6 ottobre 20008 sulla parte generale del diritto delle assicurazioni
 sociali.9
-2 Le prestazioni che al danneggiato fossero fatte da un’assicurazione non obbligatoria contro gli infortuni, i cui premi siano stati pagati interamente o in parte dall’esercente o dal titolare di una licenza di trasporto, saranno detratte, secondo siffatta partecipazione al pagamento dei medesimi, dall’ammontare del risarcimento dovuto,
+2 Le prestazioni che al danneggiato fossero fatte da un’assicurazione non obbligatoria
+contro gli infortuni, i cui premi siano stati pagati interamente o in parte dall’esercente
+o dal titolare di una licenza di trasporto, saranno detratte, secondo siffatta partecipazione al pagamento dei medesimi, dall’ammontare del risarcimento dovuto,
 eccetto che il contratto d’assicurazione non disponga altrimenti.
 
 Art. 10
@@ -213,17 +228,20 @@ Prescrizione e perenzione
 in cui il danneggiato ha avuto conoscenza del danno e della persona responsabile o
 tenuta alla copertura. Se l’azione non è promossa entro 30 anni dall’evento che ha
 causato il danno, le pretese sono perente, eccettuate quelle per danni tardivi (art. 13);
-se il danno è dovuto ad un influsso prolungato, questo termine decorre dal momento
-in cui cessa l’influsso.
-2 Per il regresso, il termine di 3 anni decorre dal giorno in cui l’avente diritto ha
+se il danno è dovuto ad un influsso prolungato, questo termine decorre dal momento in
+cui cessa l’influsso.
+2 Per il regresso, il termine di 3 anni decorre dal giorno in cui l’avente diritto ha saputo
 
-saputo a quanto ammonta la prestazione che gli incombe.
+a quanto ammonta la prestazione che gli incombe.
 3 Se dopo la sentenza, rispettivamente dopo la convenzione, lo stato di salute del
+
 danneggiato peggiora oppure se emergono nuovi fatti o nuovi mezzi di prova, può
 essere chiesta la revisione della sentenza, rispettivamente la modificazione della
-convenzione, entro 3 anni dal giorno in cui il danneggiato ne ha avuto conoscenza,
-al più tardi però entro 30 anni dall’evento che ha causato il danno.
-4 L’interruzione della prescrizione nei confronti della persona civilmente responsabile vale anche nei confronti dell’assicuratore e della Confederazione, e viceversa.
+convenzione, entro 3 anni dal giorno in cui il danneggiato ne ha avuto conoscenza, al
+più tardi però entro 30 anni dall’evento che ha causato il danno.
+4 L’interruzione della prescrizione nei confronti della persona civilmente responsabile
+
+vale anche nei confronti dell’assicuratore e della Confederazione, e viceversa.
 
 Capitolo 3: Copertura
 Sezione 1: Assicurazione privata
@@ -232,17 +250,20 @@ Art. 11
 
 curabili della sua responsabilità civile, stipulare presso un assicuratore autorizzato a
 operare in Svizzera un’assicurazione di almeno 300 milioni di franchi per impianto
-nucleare nonché di almeno 30 milioni di franchi per gli interessi e i costi di procedura riguardanti le prestazioni dell’assicurazione. Per il transito di materie nucleari
-attraverso la Svizzera, la somma assicurata deve essere di almeno 50 milioni di franchi per trasporto e di almeno 5 milioni di franchi per i relativi interessi e costi di procedura.
-2 Il Consiglio federale deve aumentare queste somme minime, ove il mercato assicurativo offra una copertura maggiore a condizioni accettabili.
+nucleare nonché di almeno 30 milioni di franchi per gli interessi e i costi di procedura
+riguardanti le prestazioni dell’assicurazione. Per il transito di materie nucleari attraverso la Svizzera, la somma assicurata deve essere di almeno 50 milioni di franchi per
+trasporto e di almeno 5 milioni di franchi per i relativi interessi e costi di procedura.
+2 Il Consiglio federale deve aumentare queste somme minime, ove il mercato assicu-
+
+rativo offra una copertura maggiore a condizioni accettabili.
 8
 9
 
 4
 
 RS 830.1
-Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 Responsabilità civile in materia nucleare – L
 
@@ -259,22 +280,24 @@ Assicurazione
 
 Nella misura in cui il danno nucleare supera la somma coperta dall’assicurazione
 privata, o ne è escluso (art. 11 cpv. 3), la Confederazione assicura alla persona
-civilmente responsabile una copertura del danno nucleare fino a un miliardo di franchi per impianto nucleare o per trasporto e fino a 100 milioni di franchi per i relativi
+civilmente responsabile una copertura del danno nucleare fino a un miliardo di franchi
+per impianto nucleare o per trasporto e fino a 100 milioni di franchi per i relativi
 interessi e costi di procedura.
 Art. 13
 
 Danni tardivi
 
-Decorso il termine di 30 anni (art. 10 cpv. 1), la Confederazione copre, entro i limiti
-di cui all’articolo 12, i danni nucleari per cui non può più essere preteso il risarcimento dalla persona civilmente responsabile.
+Decorso il termine di 30 anni (art. 10 cpv. 1), la Confederazione copre, entro i limiti di
+cui all’articolo 12, i danni nucleari per cui non può più essere preteso il risarcimento
+dalla persona civilmente responsabile.
 Art. 14
 
 Contributi delle persone civilmente responsabili
 
-1 Per coprire gli obblighi derivantile dagli articoli 12 e 13, la Confederazione riscuo-
+1 Per coprire gli obblighi derivantile dagli articoli 12 e 13, la Confederazione riscuote,
 
-te, presso gli esercenti di impianti nucleari e i titolari di licenze di trasporto, contributi calcolati in modo da soddisfare il più possibile al principio della copertura dei
-costi.
+presso gli esercenti di impianti nucleari e i titolari di licenze di trasporto, contributi
+calcolati in modo da soddisfare il più possibile al principio della copertura dei costi.
 2 Il Consiglio federale stabilisce l’ammontare dei contributi.
 3 L’autorità designata dal Consiglio federale determina e riscuote i contributi. Contro
 
@@ -291,7 +314,8 @@ Casi speciali
 
 1 La Confederazione, attingendo alle proprie risorse generali, copre inoltre i danni
 
-nucleari, nei limiti di cui all’articolo 12 e per quanto il danneggiato non abbia causato il danno intenzionalmente, quando:
+nucleari, nei limiti di cui all’articolo 12 e per quanto il danneggiato non abbia causato
+il danno intenzionalmente, quando:
 a.
 
 non può essere individuato il responsabile;
@@ -300,20 +324,18 @@ b.
 
 il danno è stato causato da un impianto nucleare o da un trasporto non assicurati;
 
-c.
-
-non vi è copertura per insolvenza dell’assicuratore e nemmeno il responsabile è in grado di provvedervi;
-
 5
 
 732.44
 
-d.
-
 Energia
 
-per un sinistro avvenuto all’estero, il danneggiato in Svizzera non può ottenere dallo Stato estero un risarcimento conforme alla presente legge.
-
+c.10 il danno è stato causato da un deposito in strati geologici profondi che non
+soggiace più alla legislazione in materia di energia nucleare;
+d.11 non vi è copertura per insolvenza dell’assicuratore e nemmeno il responsabile
+è in grado di provvedervi;
+e.12 per un sinistro avvenuto all’estero, il danneggiato in Svizzera non può ottenere
+dallo Stato estero un risarcimento conforme alla presente legge.
 2 La Confederazione può ridurre le proprie prestazioni o negarle quando il danneg-
 
 giato ha causato il danno per negligenza grave.
@@ -339,42 +361,49 @@ Ripristino della copertura integrale
 
 1 Se l’assicuratore privato o la Confederazione ha fornito prestazioni o costituito
 
-riserve per un sinistro accaduto, la somma assicurata è diminuita d’altrettanto. Quando tali prestazioni o riserve ascendono a un decimo della somma assicurata,
-l’assicuratore deve informarne lo stipulante e l’autorità federale competente.
-2 In questo caso, lo stipulante deve conchiudere un’assicurazione completiva, onde
+riserve per un sinistro accaduto, la somma assicurata è diminuita d’altrettanto. Quando
+tali prestazioni o riserve ascendono a un decimo della somma assicurata, l’assicuratore
+deve informarne lo stipulante e l’autorità federale competente.
+2 In questo caso, lo stipulante deve conchiudere un’assicurazione completiva, onde sia
 
-sia ristabilita la garanzia per l’intera somma assicurata. Tale assicurazione copre tuttavia solo i danni occorsi dopo la sua entrata in vigore. Nei casi dubbi, l’autorità
-competente, considerato l’ammontare delle riserve, risolve circa l’obbligo dello stipulante di accrescere la somma assicurata.
+ristabilita la garanzia per l’intera somma assicurata. Tale assicurazione copre tuttavia
+solo i danni occorsi dopo la sua entrata in vigore. Nei casi dubbi, l’autorità competente, considerato l’ammontare delle riserve, risolve circa l’obbligo dello stipulante di
+accrescere la somma assicurata.
 3 Le somme riservate per sopperire ai danni anteriori all’entrata in vigore dell’assicurazione completiva, le quali fossero ancora disponibili, non possono essere rivendicate per sinistri occorsi successivamente.
 
 Art. 19
 
 Azione diretta del danneggiato, eccezioni
 
-1 Il danneggiato può, nei limiti dell’ammontare previsto nel contratto d’assicura-
+1 Il danneggiato può, nei limiti dell’ammontare previsto nel contratto d’assicurazione,
 
-zione, proporre l’azione direttamente contro l’assicuratore privato e la Confederazione.
-2 Al danneggiato non sono opponibili eccezioni fondate sul contratto d’assicurazione
-o sulla legge federale sul contratto d’assicurazione10.
-
+proporre l’azione direttamente contro l’assicuratore privato e la Confederazione.
 10
+11
+12
 
 6
 
-RS 221.229.1
+Introdotta dal n. II 3 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal
+1° feb. 2005 (RS 732.1).
+Originaria lett. c.
+Originaria lett. d.
 
 Responsabilità civile in materia nucleare – L
 
-Art. 20
-
 732.44
+
+2 Al danneggiato non sono opponibili eccezioni fondate sul contratto d’assicurazione
+
+o sulla legge federale sul contratto d’assicurazione13.
+Art. 20
 
 Regresso dell’assicuratore
 
-1 All’assicuratore privato e alla Confederazione è dato il regresso contro lo stipulante
+1 All’assicuratore privato e alla Confederazione è dato il regresso contro lo stipulante e
 
-e contro l’assicurato nella misura in cui, secondo il contratto d’assicurazione o la
-legge federale sul contratto d’assicurazione11, sarebbero stati autorizzati a negare o a
+contro l’assicurato nella misura in cui, secondo il contratto d’assicurazione o la legge
+federale sul contratto d’assicurazione 14 , sarebbero stati autorizzati a negare o a
 decurtare le proprie prestazioni. Essi possono avvalersi del regresso unicamente nella
 misura in cui non siano svantaggiati i danneggiati.
 2 Nei diritti di regresso, l’assicuratore privato e la Confederazione sono surrogati al
@@ -395,28 +424,29 @@ Provvedimenti per assicurare le prove
 1 Quando accade un sinistro di una certa gravità, il Consiglio federale ordina un’in-
 
 dagine. Per diffida pubblica ingiunge a tutte le persone che possano aver subìto un
-danno nucleare di notificarsi entro 3 mesi dall’ingiunzione, indicando la data e il
-luogo del danno, all’ufficio designato.
+danno nucleare di notificarsi entro 3 mesi dall’ingiunzione, indicando la data e il luogo
+del danno, all’ufficio designato.
 2 La diffida deve menzionare che l’inosservanza del termine di notificazione, pur non
-comportando la perdita di eventuali diritti al risarcimento, può successivamente rendere difficoltosa la prova di un nesso causale tra il sinistro e un eventuale danno.
 
+comportando la perdita di eventuali diritti al risarcimento, può successivamente rendere difficoltosa la prova di un nesso causale tra il sinistro e un eventuale danno.
 Art. 23
 
 Giurisdizione cantonale unica
 
 Ogni Cantone designa, per il proprio territorio, un tribunale che giudica, in istanza
 cantonale unica, le azioni promosse per danni nucleari.
-Art. 2412
+Art. 2415
 Art. 25
 
 Impugnazione
 
-La decisione del tribunale cantonale può essere impugnata davanti al Tribunale federale giusta le disposizioni della legge federale sull’organizzazione giudiziaria13.
-
-11
-12
+La decisione del tribunale cantonale può essere impugnata davanti al Tribunale federale giusta le disposizioni della legge federale sull’organizzazione giudiziaria16.
 13
+14
+15
+16
 
+RS 221.229.1
 RS 221.229.1
 Abrogato dal n. 16 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
 RS 173.110
@@ -424,7 +454,6 @@ RS 173.110
 7
 
 732.44
-
 Art. 26
 
 Energia
@@ -433,12 +462,13 @@ Principi applicabili alla procedura
 
 1 Il tribunale cantonale accerta d’ufficio i fatti determinanti. Esso assume le prove
 
-necessarie e le apprezza liberamente. Non è vincolato alle conclusioni delle parti.
-Ove preveda di andar oltre le conclusioni dell’attore, deve dapprima dare alle parti la
+necessarie e le apprezza liberamente. Non è vincolato alle conclusioni delle parti. Ove
+preveda di andar oltre le conclusioni dell’attore, deve dapprima dare alle parti la
 possibilità di pronunciarsi.
-2 Se l’azione è promossa contro persone civilmente responsabili, contro gli assicuratori privati o contro la Confederazione, il tribunale deve dare ad ognuno di essi la
-possibilità di tutelare i propri interessi nella procedura.
+2 Se l’azione è promossa contro persone civilmente responsabili, contro gli assicura-
 
+tori privati o contro la Confederazione, il tribunale deve dare ad ognuno di essi la
+possibilità di tutelare i propri interessi nella procedura.
 Art. 27
 
 Determinazione delle spese processuali e ripetibili
@@ -464,11 +494,14 @@ pretese (grandi sinistri), l’Assemblea federale, mediante decreto di obbligato
 generale non sottostante a referendum, stabilisce un ordinamento sulle indennità.
 Quest’ultimo può sopprimere, con riserva dell’articolo 20, il diritto di regresso degli
 istituti d’assicurazione pubblici e privati e quello delle casse ammalati contro la persona civilmente responsabile. All’occorrenza, la Confederazione può concedere prestazioni suppletive per i danni non coperti.
-2 Affinché tutti i fondi disponibili siano equamente ripartiti, detto ordinamento stabilisce i principi generali sul risarcimento dei danneggiati. Esso può, ove occorra,
+2 Affinché tutti i fondi disponibili siano equamente ripartiti, detto ordinamento sta-
+
+bilisce i principi generali sul risarcimento dei danneggiati. Esso può, ove occorra,
 derogare alla presente legge.
 3 L’Assemblea federale può commettere l’applicazione di tale ordinamento a una
-autorità speciale e indipendente. Contro le decisioni di tale autorità deve essere dato
-il ricorso al Tribunale federale.
+
+autorità speciale e indipendente. Contro le decisioni di tale autorità deve essere dato il
+ricorso al Tribunale federale.
 4 Il Consiglio federale prende i necessari provvedimenti cautelari.
 
 8
@@ -507,7 +540,9 @@ Art. 31
 Inadempimento dell’obbligo d’assicurazione o di costituzione
 di riserve
 
-1 Chiunque, intenzionalmente, non adempie gli obblighi d’assicurazione o di costituzione di riserve è punito con la detenzione e con la multa sino a 100 000 franchi.
+1 Chiunque, intenzionalmente, non adempie gli obblighi d’assicurazione o di costitu-
+
+zione di riserve è punito con la detenzione e con la multa sino a 100 000 franchi.
 2 Se il colpevole ha agito per negligenza, la pena è della detenzione fino a un anno o
 
 della multa sino a 20 000 franchi.
@@ -522,7 +557,7 @@ Art. 33
 
 Competenza
 
-È applicabile la legge federale sul diritto penale amministrativo14. L’Ufficio federale
+È applicabile la legge federale sul diritto penale amministrativo17. L’Ufficio federale
 dell’energia è l’autorità amministrativa competente per il perseguimento e il giudizio.
 
 Capitolo 7: Reciprocità
@@ -533,7 +568,7 @@ licenza di trasporto accordata dalla Svizzera, il risarcimento sul fondamento de
 presente legge è dovuto nella misura in cui lo Stato interessato preveda, nei confronti
 della Svizzera, un trattamento almeno equivalente. La copertura massima non deve
 
-14
+17
 
 RS 313.0
 
@@ -543,7 +578,8 @@ RS 313.0
 
 Energia
 
-però essere inferiore ai 50 milioni di franchi, nemmeno se lo Stato interessato prevede un limite meno elevato della responsabilità civile.
+però essere inferiore ai 50 milioni di franchi, nemmeno se lo Stato interessato prevede
+un limite meno elevato della responsabilità civile.
 
 Capitolo 8: Disposizioni finali
 Art. 35
@@ -555,16 +591,18 @@ Art. 36
 
 Modificazioni di leggi federali
 
-1. La legge federale sull’organizzazione giudiziaria15 è modificata come segue:
-Art 41 lett. b16
+1. La legge federale del 16 dicembre 194318 sull’organizzazione giudiziaria
+è modificata come segue:
+Art 41 lett. b19
 ...
 Art. 45 lett. c
 ...
 Art. 117 lett. abis
 ...
-2. La legge federale del 23 dicembre 195917 su l’uso pacifico dell’energia nucleare e
-la protezione contro le radiazioni è modificata come segue:
+2. La legge federale del 23 dicembre 195920 su l’uso pacifico dell’energia nucleare
+e la protezione contro le radiazioni è modificata come segue:
 Art. 12 a 28
+
 Abrogati
 Art. 35 cpv. 1
 ...
@@ -578,15 +616,16 @@ perti successivamente, la Confederazione risponde secondo il nuovo diritto, in v
 del responsabile, in quanto questi non sia tenuto al risarcimento in virtù del diritto
 anteriore.
 
-15
-16
-17
+18
+19
+20
 
 10
 
 RS 173.110. Le modificazioni qui appresso sono inserite nella L menzionata.
 Ora: art. 41 cpv. 1 lett. b.
-RS 732.0. Le modificazioni qui appresso sono inserite nella L menzionata.
+[RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954,
+2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. [RU 2004 4719 all. n. I 1].
 
 Responsabilità civile in materia nucleare – L
 
@@ -594,7 +633,7 @@ Responsabilità civile in materia nucleare – L
 
 2 Il patrimonio del Fondo per danni nucleari tardivi (art. 19 della legge del 23 dic.
 
-195918) è trasferito al Fondo per danni nucleari, istituito giusta l’articolo 15 della
+195921) è trasferito al Fondo per danni nucleari, istituito giusta l’articolo 15 della
 presente legge.
 Art. 38
 
@@ -603,12 +642,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198419
+Data dell’entrata in vigore: 1° gennaio 198422
 
-18
-19
+21
+22
 
-RS 732.0
+[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1,
+1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. [RU 2004 4719 all. n. I 1].
 DCF del 5 dic. 1983 (RU 1983 1897).
 
 11
