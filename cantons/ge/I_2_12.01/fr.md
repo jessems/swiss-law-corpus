@@ -1,0 +1,166 @@
+---
+jurisdiction: "GE"
+number: "I 2 12.01"
+title: "Règlement d'exécution de la loi sur les agents intermédiaires"
+lang: "fr"
+version: "1996-03-23"
+source: "https://www.lexfind.ch/tolv/175267/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
+format: "pdf"
+---
+
+Règlement d'exécution de la loi sur les agents
+intermédiaires(7)
+
+I 2 12.01
+
+Tableau historique
+du 31 octobre 1950
+(Entrée en vigueur : 5 novembre 1950)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu l'article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci-après : loi), (7)
+arrête :
+Art. 1 Demande d'autorisation
+1 Quiconque désire exercer l'une des professions définies par la loi sur les agents intermédiaires doit adresser sa requête, sur papier timbré, au Conseil d'Etat. Le requérant doit y
+joindre :
+a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
+b) un extrait de son casier judiciaire suisse; les étrangers peuvent être invités à produire en outre un extrait de leur casier judiciaire étranger;
+c) un certificat de bonne vie et moeurs délivré par l'autorité compétente de son dernier domicile;
+d) une déclaration délivrée par le Tribunal tutélaire (10) constatant que le requérant n'est pas interdit;
+e) une attestation des offices compétents constatant qu'il ne tombe pas sous le coup de l'article 3, lettre b, de la loi.
+2 Celui qui désire exercer la profession d'agent intermédiaire en fonds de commerce doit fournir, en plus de ces documents, la preuve qu'il satisfait aux exigences de l'article 8 de la loi
+(garanties).
+Art. 2 (7)
+Art. 3
+1 Les étrangers au canton doivent justifier qu'ils sont au bénéfice d'une attestation ou d'une autorisation régulière de séjour. (6)
+2 Aucune autorisation ne peut être délivrée à ceux qui ne sont pas en règle avec le bureau des permis de séjour.
+Art. 4
+Nul ne peut commencer son activité comme agent intermédiaire sans être en possession d'une autorisation écrite du Conseil d'Etat et avoir acquitté les émoluments y relatifs.
+Art. 5
+1 Le Conseil d'Etat statue sur toute demande dans le délai d'un mois à partir du jour où tous les renseignements lui sont parvenus.
+2 Tout refus est motivé.
+Art. 6 Emoluments
+1 Il est perçu pour toute autorisation délivrée un émolument fixé par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975. (5)
+2 L'émolument est réduit à 5 F s'il s'agit d'un changement d'adresse ou de qualités.
+Art. 7 Agents d'affaires
+1 Les agents d'affaires dûment autorisés qui désirent user de la faculté que leur donne l'article 9 de la loi doivent en informer préalablement et par écrit le département de justice, police
+et sécurité.
+2 Ils figurent sur le tableau officiel des agents en fonds de commerce dressé par le Conseil d'Etat et sont soumis, en tant qu'agents intermédiaires, à toutes les prescriptions applicables
+à ceux-ci.
+3 Si le cautionnement fourni par eux comme agents d'affaires satisfait à tous égards aux exigences de la loi sur les agents intermédiaires, ils sont dispensés de fournir des garanties
+supplémentaires. Ce cautionnement garantit dans ce cas, en plus de leur gestion comme agents d'affaires, celle en tant qu'agents intermédiaires.
+Art. 8 Garanties
+Le département de justice, police et sécurité, agissant par délégation du Conseil d'Etat, est l'autorité compétente pour exercer les attributions prévues à l'article 8 de la loi.
+Art. 9 Annulation de l'autorisation
+L'autorisation est annulée d'office en cas de décès du titulaire ou lorsque ce dernier n'exerce plus la profession d'agent intermédiaire.
+Art. 10 Publications
+L'octroi, le retrait et l'annulation de l'autorisation sont publiés dans la Feuille d'avis officielle.
+Art. 11 Devoirs des agents intermédiaires
+Toutes les sommes perçues par l'agent intermédiaire doivent figurer chronologiquement sur son livre de caisse. L'agent délivre quittance de toute somme encaissée et, à la demande
+du client, lui donne un extrait détaillé de son compte. Il a également l'obligation de délivrer à son client, si celui-ci le demande, un récépissé des pièces et titres qu'il a reçus de lui.
+Art. 12
+1 L'agent intermédiaire doit tenir un registre dans lequel sont inscrites chronologiquement toutes les opérations faites par son agence, avec l'indication du genre et de l'objet de chaque
+opération, ainsi que les déboursés, commissions, honoraires et émoluments perçus.
+2 Ce registre peut être remplacé par des dossiers individuels complets, constamment tenus à jour et pouvant être retrouvés immédiatement au moyen d'un fichier.
+Art. 13
+1 L'agent en fonds de commerce est tenu de constituer et de conserver dans ses archives, dans chaque cas, un dossier contenant tous les renseignements dont l'acquéreur a besoin
+pour pouvoir apprécier exactement la valeur et l'importance de l'affaire (notamment revenu locatif, valeur du mobilier et des marchandises, inventaires, importance de la clientèle, chiffre
+d'affaires et autorisations administratives nécessaires).
+2 Il est tenu d'en donner connaissance, en entier, dès le début des pourparlers, à tout acquéreur.
+Art. 14
+1 Le département de justice, police et sécurité et, le cas échéant, la commission de surveillance des agents en fonds de commerce, ont le droit d'exiger de l'agent intermédiaire tous
+renseignements sur son activité et les affaires dont il est chargé.
+2 Ces autorités peuvent prendre connaissance en tout temps du registre des opérations et des dossiers tenus par les agents intermédiaires; leurs mandataires sont tenus au secret de
+fonction (art. 320 CPS).
+Art. 15 Taxation
+1 Tout différend quant aux honoraires, provisions, commissions, déboursés ou émoluments réclamés par un agent intermédiaire peut faire l'objet d'une demande de taxation adressée
+au département de justice, police et sécurité.
+2 Celui-ci transmet la demande à une commission de taxation de 3 membres, composée d'un juge au Tribunal de première instance, qui la préside, d'un représentant du département
+de justice, police et sécurité et d'un représentant de la profession entrant en considération (agents en fonds de commerce, agents de renseignements).(4)
+3 La commission est nommée tous les quatre (2) ans par le Conseil d'Etat. Elle juge en dernier ressort après avoir entendu les parties.
+Art. 16 Carte de légitimation des agents de renseignements
+1 Les agents de renseignements et leurs employés doivent être en possession d'une carte de légitimation qu'ils sont tenus de présenter spontanément à toute personne à laquelle ils
+s'adressent dans l'exercice de leur profession.
+2 Cette carte, qui est munie d'une photographie du type passeport, indique la profession du titulaire (agent de renseignements commerciaux, détective privé ou employé). Elle ne doit
+contenir aucune expression qui puisse laisser supposer qu'il appartient à la police. Les termes de « police » ou de « policier » sont interdits.
+3 La carte de légitimation est délivrée par la chancellerie d'Etat contre un émolument fixé par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975. (8)
+4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée à la chancellerie d'Etat.
+Art. 17
+Les agents de renseignements ont l'obligation de communiquer au département de justice, police et sécurité l'état civil complet des personnes qu'ils emploient, ainsi que tout
+changement survenu dans leur personnel.
+Art. 18 Renseignements fournis aux détectives privés par l'administration
+
+1 Les départements sont autorisés à fournir aux détectives privés, pour les besoins de leur activité professionnelle, moyennant finance, des renseignements d'ordre administratif. Ils ne
+peuvent cependant le faire lorsqu'il s'agit de renseignements secrets (art. 320 CPS) ou lorsqu'il peut en résulter un préjudice quelconque pour des tiers.
+2 En cas d'abus, cette faculté est supprimée temporairement ou définitivement, sans préjudice des sanctions administratives ou pénales pouvant en découler (art. 16 de la loi).
+Art. 19 Commission de surveillance des agents en fonds de commerce
+Tous les quatre ans (2), les agents en fonds de commerce sont convoqués en temps utile par le département de justice, police et sécurité pour élire deux membres titulaires et un
+suppléant de la commission de surveillance (art. 10 de la loi).
+Art. 20
+1 Ne sont électeurs et éligibles que les agents en fonds de commerce et les agents d'affaires inscrits sur le tableau officiel dressé par le Conseil d'Etat.
+2 L'élection a lieu au bulletin secret. Sont élus ceux qui obtiennent le plus grand nombre de voix. En cas d'égalité, le candidat le plus âgé l'emporte.
+Art. 21
+Un bureau électoral est constitué par le département de justice, police et sécurité. Il se compose d'un représentant de ce département, qui préside l'élection, et de deux adjoints choisis
+parmi les agents en fonds de commerce.
+Art. 22
+Ce bureau tranche tous les cas litigieux. Il dresse un procès-verbal de ses opérations et le transmet dans les 48 heures, dès la clôture du scrutin, au Conseil d'Etat, en indiquant, dans
+l'ordre de leur nomination, les candidats élus.
+Art. 23
+1 Les réclamations qui peuvent s'élever au sujet de l'élection doivent être adressées au Conseil d'Etat. (3)
+2 Le Conseil d'Etat statue sur la validité de l'élection et sur toute réclamation y relative.
+3 Il n'en prononce la nullité que si l'inobservation des conditions et formes prescrites, ou les irrégularités constatées, ont pu influer sur le résultat définitif de l'élection. Dans ce cas, il
+invite le département de justice, police et sécurité à procéder à une nouvelle élection.
+Art. 24
+Les mêmes règles et formes sont applicables, en cas de vacance, aux élections complémentaires.
+Art. 25
+Le département de justice, police et sécurité est chargé du secrétariat de la commission de surveillance et de la tenue des procès-verbaux de ses séances.
+
+RSG
+
+Intitulé
+
+I 2 12.01
+
+R d'exécution de la loi sur les agents intermédiaires
+
+Date d'adoption
+31.10.1950
+
+Entrée en vigueur
+05.11.1950
+
+Modifications :
+1. d.t. : 26 devenu sans objet
+2. n.t. : 15/3 phr. 1, 19
+3. n.t. : 23/1
+4. n.t. : 15/2
+5. n.t. : 6/1
+6. n.t. : 3/1
+7. n.t. : intitulé du règlement, 1°cons.; a. : 2
+8. n.t. : 16/3
+9. n.t. : dénomination du département (7/1, 8, 14/1, 15/1-2, 17, 19, 21, 23/3, 25)
+10. n.t. : 1/1d
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+
+15.10.1957
+22.04.1969
+02.06.1970
+15.09.1975
+12.12.1983
+09.07.1986
+08.03.1993
+22.12.1993
+26.01.1996
+
+28.06.1951
+01.12.1957
+29.04.1969
+11.06.1970
+01.01.1976
+22.12.1983
+17.07.1986
+18.03.1993
+01.01.1994
+23.03.1996
