@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Verordnung vom 23. August 2000 über das Fahrberechtigungsregister"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20030401-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 741.53
 
-vom 23. August 2000 (Stand am 22. Oktober 2002)
+vom 23. August 2000 (Stand am 23. September 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104c des Strassenverkehrsgesetzes vom 19. Dezember 19582
@@ -205,9 +205,9 @@ Strassenverkehr
 1ter Der Eintrag nach Absatz 1bis erlischt automatisch nach 10 Tagen, sofern die für
 
 den Entzug zuständige Behörde keine Mutation vorgenommen hat.22
-2 Die Eidgenössische Fahrzeugkontrolle bearbeitet die Daten über die militärischen
+2 Das Strassenverkehrs- und Schifffahrtsamt der Armee23 bearbeitet die Daten über
 
-Fahrberechtigungen.
+die militärischen Fahrberechtigungen.
 3 Das Bundesamt kontrolliert die eingegebenen Daten und Mutationen auf Vollstän-
 
 digkeit und Plausibilität.
@@ -220,18 +220,18 @@ Art. 5
 
 Zugriffsberechtigung und Abrufverfahren
 
-1 Die vollständigen Daten können nur vom Bundesamt, der Eidgenössischen Fahr-
+1 Die vollständigen Daten können nur vom Bundesamt, vom Strassenverkehrs- und
 
-zeugkontrolle, den für die Erteilung und den Entzug von Lernfahr-, Führer- und
-Fahrlehrerausweisen zuständigen kantonalen und liechtensteinischen Behörden
-sowie den Strafverfolgungs- und -gerichtsbehörden im Rahmen von Verfahren zur
-Beurteilung von Strassenverkehrswiderhandlungen abgefragt werden, und zwar
-nach:23
+Schifffahrtsamt der Armee, den für die Erteilung und den Entzug von Lernfahr-,
+Führer- und Fahrlehrerausweisen zuständigen kantonalen und liechtensteinischen
+Behörden sowie den Strafverfolgungs- und -gerichtsbehörden im Rahmen von
+Verfahren zur Beurteilung von Strassenverkehrswiderhandlungen abgefragt werden,
+und zwar nach:24
 a.
 
 persönlicher Identifikationsnummer (PIN);
 
-b.24 kantonaler oder liechtensteinischer Registeridentifikation;
+b.25 kantonaler oder liechtensteinischer Registeridentifikation;
 c.
 
 PIN und fortlaufender Ausweisnummer;
@@ -268,17 +268,19 @@ Name und Wohnort.
 
 Einsicht in die für die Kontrolle der Fahrberechtigungen erforderlichen Daten. Nicht
 erforderlich sind die Daten betreffend die medizinischen Kontrolluntersuchungen
-(Art. 3 Bst. e Ziff. 9 und 10).25
-
+(Art. 3 Bst. e Ziff. 9 und 10).26
 22
 23
 24
 25
+26
 
 4
 
 Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
+Neuer Ausdruck gemäss Ziff. I der V vom 3. Sept. 2003 (AS 2003 3375). Diese Änd. ist
+im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
@@ -288,9 +290,16 @@ Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 
 Fahrberechtigungsregister
 
-Art. 6
+Art. 5a27
 
 741.53
+
+Übernahme von Daten aus FABER in andere automatisierte Register
+
+Die Polizeien der Schweiz und des Fürstentums Liechtenstein sowie die mit verkehrspolizeilichen Aufgaben betrauten Zollorgane dürfen Daten aus dem FABER in
+eigene andere Datensysteme übernehmen, wenn sie den Schutz und die Sicherheit
+der Daten gewährleisten und die Daten ausschliesslich für die Erstellung von Rapporten oder Berichten im Rahmen einer Fahndung oder einer Strafverfolgung verwenden.
+Art. 6
 
 Auskunfts- und Berichtigungsrecht der betroffenen Person
 
@@ -299,23 +308,46 @@ Auskunfts- und Berichtigungsrecht der betroffenen Person
 Fahrlehrerausweisen zuständigen Behörde ihres Wohnortes Auskunft über ihre
 eigenen Daten zu verlangen. Bei Urteilsunfähigen steht das Auskunftsrecht auch
 dem gesetzlichen Vertreter oder der gesetzlichen Vertreterin zu, aber ausschliesslich
-im Namen und im Interesse der betroffenen Person. Die Auskunft verlangende Person beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat
+im Namen und im Interesse der betroffenen Person. Die Auskunft verlangende
+Person beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat
 sich auszuweisen und ein schriftliches Gesuch einzureichen.
-2 Die Behörde gibt den Inhalt der Daten innert 30 Tagen seit Erhalt des Auskunftsbegehrens vollständig, unentgeltlich und in der Regel schriftlich bekannt.
-3 Personen nach Absatz 1 können verlangen, dass unrichtige Daten, die sie betreffen,
-berichtigt, ergänzt oder aus dem FABER entfernt werden. Sie müssen das Begehren
-schriftlich bei der zuständigen Behörde einreichen.26
-4 Anfragen und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
+2 Die Behörde gibt den Inhalt der Daten innert 30 Tagen seit Erhalt des Auskunfts-
 
-land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.27
-Art. 728
+begehrens vollständig, unentgeltlich und in der Regel schriftlich bekannt.
+3 Personen nach Absatz 1 können verlangen, dass unrichtige Daten, die sie betreffen,
+
+berichtigt, ergänzt oder aus dem FABER entfernt werden. Sie müssen das Begehren
+schriftlich bei der zuständigen Behörde einreichen.28
+4 Anfragen und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Ausland werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.29
+
+Art. 730
 
 Wohnsitzänderung
 
 Nach der Verlegung des Wohnsitzes in einen andern Kanton oder ins Fürstentum
 Liechtenstein erfolgt die Adressänderung im FABER durch den neuen Wohnsitzkanton oder das Fürstentum Liechtenstein. Der bisherige Wohnsitzkanton oder das
 Fürstentum Liechtenstein erhält eine Mutationsmeldung.
-Art. 829
+
+27
+28
+29
+30
+
+Eingefügt durch Ziff. I der V vom 3. Sept. 2003 (AS 2003 3375).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+
+5
+
+741.53
+
+Art. 831
+
+Strassenverkehr
 
 Entfernen von Daten; Archivierung
 
@@ -332,35 +364,12 @@ Datensicherheit und Protokollierung
 
 1 Für die Gewährleistung der Datensicherheit haben die zugriffsberechtigten Behör-
 
-den die Verordnung vom 14. Juni 199330 zum Bundesgesetz über den Datenschutz
-
-26
-27
-28
-29
-30
-
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
-SR 235.11
-
-5
-
-741.53
-
-Strassenverkehr
-
+den die Verordnung vom 14. Juni 199332 zum Bundesgesetz über den Datenschutz
 und den Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung
-vom 23. Februar 200031 zu beachten.
+vom 23. Februar 200033 zu beachten.
 2 Im Rahmen der Datenbearbeitung wird vom System selber protokolliert, welcher
-Benutzer oder welche Benutzerin wann den aktuellen Datenstand herbeigeführt hat.
 
+Benutzer oder welche Benutzerin wann den aktuellen Datenstand herbeigeführt hat.
 Art. 10
 
 Interne Datenschutzkontrolle
@@ -377,35 +386,55 @@ der Amtsstelle, welche die Daten in das System eingibt.
 2 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
 
 Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
-Art. 11a32
+Art. 11a34
 
 Statistik über die Fahrberechtigungen
 
 Das Bundesamt veröffentlicht jährlich eine Statistik über die Fahrberechtigungen.
-Art. 11b33
+
+31
+32
+33
+34
+
+6
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+SR 235.11
+SR 172.010.58
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+
+Fahrberechtigungsregister
+
+Art. 11b35
+
+741.53
 
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
 Die Bekanntgabe von im FABER erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
-14. Juni 199334 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199235.
+14. Juni 199336 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199237.
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-31
-32
-33
-34
 35
+36
+37
 
-6
-
-SR 172.010.58
-Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
 Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
 SR 235.11
 SR 431.01
+
+7
+
+741.53
+
+8
+
+Strassenverkehr
