@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020501-de-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und die Einfuhr von Vollmilchpulver
 
 916.350.21
 
-vom 7. Dezember 1998 (Stand am 21. Mai 2002)
+vom 7. Dezember 1998 (Stand am 16. Juli 2002)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 9 und 14 der Verordnung vom 7. Dezember 19981
@@ -202,7 +202,7 @@ Entwässerte Butter
 7.27
 
 Milchfett im Speiseeis
-– Zu Speiseeis verarbeiteter Rahm 35% Fett
+– Zu Speiseeis verarbeiteter Rahm 35 % Fett
 
 2.20
 
@@ -235,7 +235,7 @@ Magermilch
 1.5
 
 Vollmilchpulver und Milchkondensat
-– Vollmilchpulver (VMP) 26% FiT bei Importverzicht 0.70
+– Vollmilchpulver (VMP) 26 % FiT bei Importverzicht 0.90
 (Milchkondensat Art. 16 Abs. 4 Übergangsverordnung Milch)
 
 2
@@ -263,9 +263,8 @@ ex 0406.9099
 1.00
 0.60
 
-Fassung gemäss Ziff. II der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 2002 (AS
-2002 1100).
-SR 632.10 Anhang
+Fassung gemäss Ziff. I der V des EVD vom 24. Juni 2002 (AS 2002 1793).
+Siehe SR 632.10 Anhang
 
 916.350.21
 
@@ -276,13 +275,7 @@ Produktebezeichnung
 
 2.2
 
-Beihilfe
-in Franken je Kilogramm
-ab 1. Mai 2002
-
 Käseausfuhren in andere Länder
-Tarifnummern
-
 – Emmentaler
 – Switzerland Swiss
 – Gruyère
@@ -293,6 +286,10 @@ Tarifnummern
 – Weichkäse
 – Halbhartkäse
 – Andere Käse
+
+Beihilfe
+in Franken je Kilogramm
+ab 1. Mai 2002
 
 ex 0406.9099
 ex 0406.9099
