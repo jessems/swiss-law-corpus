@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898"
 title: "Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN)"
 short: "ORCN"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20000401-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla responsabilità civile in materia nucleare
 732.441
 
 (ORCN)
-del 5 dicembre 1983 (Stato 25 aprile 2000)
+del 5 dicembre 1983 (Stato 20 febbraio 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 11 capoversi 2 e 3, 14 capoversi 2 e 3 e 35 della legge
@@ -38,8 +38,7 @@ b.
 
 all’uranio naturale ed all’uranio impoverito (eccezion fatta per l’esafluoruro
 d’uranio) in quantità illimitate, qualora sia provato che una reazione a catena
-autogena è impossibile visti lo stato fisico-chimico delle materie e le
-condizioni esistenti nell’impianto nucleare o durante il trasporto;
+autogena è impossibile visti lo stato fisico-chimico delle materie e le condizioni esistenti nell’impianto nucleare o durante il trasporto;
 
 c.
 
@@ -52,15 +51,12 @@ di uranio 233 e 235 è inferiore a 150 g in totale;
 
 e.
 
-agli elementi combustibili d’uranio sinterizzati non irradiati, anche se
-contengono più di 150 g d’uranio 235, qualora sia provato che una reazione
-a catena autogena è impossibile viste le condizioni esistenti nell’impianto
-nucleare o durante il trasporto;
+agli elementi combustibili d’uranio sinterizzati non irradiati, anche se contengono più di 150 g d’uranio 235, qualora sia provato che una reazione a
+catena autogena è impossibile viste le condizioni esistenti nell’impianto nucleare o durante il trasporto;
 
 f.3
 
-a prodotti o scorie radioattivi la cui attività totale sia inferiore a 1
-terabecquerel.
+a prodotti o scorie radioattivi la cui attività totale sia inferiore a 1 terabecquerel.
 
 Art. 2
 
@@ -88,17 +84,18 @@ Art. 34
 
 Somme assicurate e spese procedurali
 
-1 Per gli impianti nucleari, la somma assicurata è pari ad almeno 700 milioni di
+1 Per gli impianti nucleari, la somma assicurata è pari ad almeno 1 miliardo di fran-
 
-franchi più 70 milioni di franchi per gli interessi e le spese procedurali.
-2 Le somme minime di 700 e 50 milioni di franchi (art. 11 cpv. 1 della legge) e di un
+chi più 100 milioni di franchi per gli interessi e le spese procedurali.
+2 Le somme minime di 1 miliardo e 50 milioni di franchi (art. 11 cpv. 1 e art. 12
 
-miliardo di franchi (art. 12 della legge) coprono i danni nucleari, compresi i costi
-delle perizie extragiudiziali e di difesa degli interessi delle vittime e le spese di salvataggio secondo l’articolo 70 della legge federale sul contratto d’assicurazione5.
-3 Le somme supplementari di 70 milioni di franchi (cpv. 1), di 5 milioni di franchi
+della legge) coprono i danni nucleari, compresi i costi delle perizie extragiudiziali e
+di difesa degli interessi delle vittime e le spese di salvataggio secondo l’articolo 70
+della legge federale del 2 aprile 19085 sul contratto d’assicurazione.
+3 Le somme supplementari di 100 milioni di franchi (cpv. 1 e art. 12 della legge) e di
+5 milioni di franchi (art. 11 cpv. 1 della legge) coprono segnatamente le seguenti
+spese procedurali:
 
-(art. 11 cpv. 1 della legge) e di 100 milioni di franchi (art. 12 della legge) coprono
-segnatamente le seguenti spese procedurali:
 a.
 
 le spese di difesa dell’esercente o del titolare della licenza di trasporto;
@@ -124,8 +121,7 @@ Rischi non coperti
 
 a.
 
-i rischi nucleari imputabili a fenomeni naturali straordinari o ad eventi
-bellici;
+i rischi nucleari imputabili a fenomeni naturali straordinari o ad eventi bellici;
 
 b.
 
@@ -140,70 +136,67 @@ nucleari.
 
 2 Se il rischio in questione non è coperto, ai sensi del capoverso 1, il diritto del danneggiato di proporre un’azione diretta (art. 19 della legge) è soppresso.
 
-Sezione 3: Copertura dei costi da parte della Confederazione
-Art. 5
-
-Contributi
-
-1 I contributi delle persone civilmente responsabili (art. 14 della legge) ammontano a:
-Franchi
-
-a.
-
 4
 5
 
 2
 
-per le centrali nucleari di Beznau I e II
-
-2 500 000
-
-Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3119).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2001 322).
 RS 221.229.1
 
 732.441
 
 Responsabilità civile in materia nucleare – O
 
+Sezione 3: Copertura dei costi da parte della Confederazione
+Art. 5
+
+Contributi
+
+1 I contributi delle persone civilmente responsabili (art. 14 della legge) ammon-
+
+tano a:
 Franchi
+
+a.
+
+per le centrali nucleari di Beznau I+II
+
+2 000 000
 
 b.
 
 per la centrale nucleare di Mühleberg
 
-1 470 000
+1 180 000
 
 c.
 
 per la centrale nucleare di Gösgen
 
-1 880 000
+1 500 000
 
 d.
 
 per la centrale nucleare di Leibstadt
 
-1 880 000
+1 500 000
 
 e.
 
-per il reattore dell’università di Basilea
+per il reattore dell’Università di Basilea
 
 3 500
 
-f.6
+f.
 
 per il deposito intermedio di Würenlingen
 
-265 000.7
+210 000.6
 
-1bis I contributi delle persone civilmente responsabili per il trasporto di sostanze
-
-nucleari in transito ammontano al 100 per cento dei premi per le prestazioni
-assicurative legali dell’assicurazione privata di responsabilità civile; non sono
-considerate eventuali riduzioni dovute, ad esempio, ad una franchigia convenuta tra
-stipulante e assicuratore.8
+1bis I contributi delle persone civilmente responsabili per il trasporto di sostanze nucleari in transito ammontano al 100 per cento dei premi per le prestazioni assicurative legali dell’assicurazione privata di responsabilità civile; non sono considerate
+eventuali riduzioni dovute, ad esempio, ad una franchigia convenuta tra stipulante e
+assicuratore.7
 2 L’Ufficio federale dell’energia s’informa presso gli assicuratori privati circa i premi
 che riscuotono per i danni nucleari.
 
@@ -212,7 +205,7 @@ Art. 6
 Tassazione e scadenza
 
 1 L’Ufficio federale dell’energia determina e riscuote i contributi.
-2 In linea di massima, i contributi sono determinati una volta all’anno per gli esercenti di impianti nucleari, in ogni singolo caso per i titolari di licenze di trasporto9.
+2 In linea di massima, i contributi sono determinati una volta all’anno per gli esercenti di impianti nucleari, in ogni singolo caso per i titolari di licenze di trasporto8.
 3 I contributi sono pagabili 30 giorni dopo che la decisione concernente il loro am-
 
 montare è divenuta esecutiva.
@@ -226,22 +219,11 @@ zione.
 2 L’Ufficio può affidarne il mandato all’Amministrazione federale delle finanze o,
 con il suo consenso, a compagnie private d’assicurazione.
 
-Sezione 4: Fondi per danni nucleari
-Art. 8
-
-Istituzione e amministrazione
-
-1 La Confederazione istituisce un fondo senza personalità giuridica, ma finanziaria-
-
-mente autonomo, per la copertura dei danni nucleari (il fondo).
-
 6
 7
 8
-9
 
-Nuovo testo giusta il n. I dell’O del 6 marzo 2000 (RU 2000 1033).
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2497).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2001 322).
 Introdotto dal n. I dell’O del 2 dic. 1985 (RU 1985 1981). Nuovo testo giusta il n. I dell’O
 del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2497).
 Nuovo testo giusta il n. I dell’O del 2 dic. 1985 (RU 1985 1981).
@@ -252,7 +234,17 @@ Nuovo testo giusta il n. I dell’O del 2 dic. 1985 (RU 1985 1981).
 
 Energia
 
-2 L’Ufficio federale dell’energia gestisce il fondo. Ne pubblica i conti annui, il bilancio e lo stato patrimoniale.10
+Sezione 4: Fondi per danni nucleari
+Art. 8
+
+Istituzione e amministrazione
+
+1 La Confederazione istituisce un fondo senza personalità giuridica, ma finanziaria-
+
+mente autonomo, per la copertura dei danni nucleari (il fondo).
+2 L’Ufficio federale dell’energia gestisce il fondo. Ne pubblica i conti annui, il bi-
+
+lancio e lo stato patrimoniale.9
 3 Il fondo è sottoposto alla sorveglianza del Controllo federale delle finanze il cui
 
 rapporto è spedito agli obbligati al pagamento di contributi.
@@ -280,7 +272,7 @@ a.
 
 le prestazioni secondo gli articoli 12 e 13 della legge;
 
-b.11 le spese amministrative, comprese le spese di liquidazione dei sinistri;
+b.10 le spese amministrative, comprese le spese di liquidazione dei sinistri;
 c.
 
 gli interessi secondo l’articolo 10 capoverso 2.
@@ -310,12 +302,8 @@ Imputazione delle spese
 2 La legislazione cantonale fissa le competenze e la procedura per le spese sostenute
 
 dal Cantone e i Comuni. La decisione cantonale di ultima istanza può essere impugnata con ricorso di diritto amministrativo al Tribunale federale.
-3 L’autorità federale competente decide in merito alle spese della Confederazione. Le
-disposizioni dell’organizzazione giudiziaria federale disciplinano la procedura e i
-rimedi giuridici.
-
+9
 10
-11
 
 4
 
@@ -324,9 +312,13 @@ Nuovo testo giusta il n. I dell’O del 2 dic. 1985 (RU 1985 1981).
 
 Responsabilità civile in materia nucleare – O
 
-Art. 12
-
 732.441
+
+3 L’autorità federale competente decide in merito alle spese della Confederazione. Le
+disposizioni dell’organizzazione giudiziaria federale disciplinano la procedura e i
+rimedi giuridici.
+
+Art. 12
 
 Rapporto con l’assicurazione obbligatoria
 
@@ -341,18 +333,16 @@ Diritto previgente: abrogazioni
 
 1.
 
-L’ordinanza del 13 giugno 196012 concernente il Fondo per danni nucleari
+L’ordinanza del 13 giugno 196011 concernente il Fondo per danni nucleari
 tardivi;
 
 2.
 
-Il decreto del Consiglio federale del 19 dicembre 196013 concernente i
-contributi al Fondo per danni nucleari tardivi;
+Il decreto del Consiglio federale del 19 dicembre 196012 concernente i contributi al Fondo per danni nucleari tardivi;
 
 3.
 
-L’ordinanza del 30 novembre 198114 sulla copertura della responsabilità
-civile connessa con l’esercizio delle centrali nucleari.
+L’ordinanza del 30 novembre 198113 sulla copertura della responsabilità civile connessa con l’esercizio delle centrali nucleari.
 
 2 Il Fondo per danni nucleari tardivi essendo sciolto, i suoi attivi e passivi sono tra-
 
@@ -363,9 +353,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
+11
 12
 13
-14
 
 [RU 1960 592, 1969 81 n. II F n. 3]
 [RU 1960 1692]

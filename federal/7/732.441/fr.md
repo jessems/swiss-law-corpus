@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898"
 title: "Ordonnance du 5 décembre 1983 sur la responsabilité civile en matière nucléaire (ORCN)"
 short: "ORCN"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20000401-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,17 @@ sur la responsabilité civile en matière nucléaire
 732.441
 
 (ORCN)
-du 5 décembre 1983 (Etat le 25 avril 2000)
+du 5 décembre 1983 (Etat le 20 février 2001)
 
 Le Conseil fédéral suisse,
 vu les articles premier, 3e alinéa, 11, 2e et 3e alinéas, 14, 2e et 3e alinéas, et 35 de la
 loi du 18 mars 19831 sur la responsabilité civile en matière nucléaire (loi),
 arrête:
 
-Section 1: Champ d’application, autorité compétente
+Section 1:
+
+Champ d’application, autorité compétente
+
 Art. 12
 
 Champ d’application
@@ -82,37 +85,45 @@ Nouvelle teneur selon le ch. III de l’O du 28 oct. 1987, en vigueur depuis le 
 
 Energie
 
-Section 2: Obligation de s’assurer, couverture
+Section 2:
+
+Obligation de s’assurer, couverture
+
 Art. 34
 
 Montants assurés et frais de procédure
 
-1 Pour les installations nucléaires, le montant assuré atteint au moins 700 millions de
+1
 
-francs plus 70 millions de francs pour les intérêts et les frais de procédure.
-2 Les montants minimaux de 700 et 70 millions de francs (art. 11, 1er al. de la loi) et
+Pour les installations nucléaires, le montant assuré atteint 1 milliard de francs plus
+100 millions de francs pour les intérêts et les frais de procédure.
 
-d’un milliard de francs (art. 12 de la loi) couvrent les dommages nucléaires, y compris les coûts d’expertises extrajudiciaires, les coûts de défense des intérêts des victimes et les frais de sauvetage selon l’article 70 de la loi fédérale sur le contrat
-d’assurance5.
-3 Les montants supplémentaires de 70 millions de francs (1er al.), de 5 millions de
-francs (art. 11, 1er al. de la loi) et de 100 millions de francs (art. 12 de la loi) couvrent en particulier les frais de procédure suivants:
+2
 
+Les montants de 1 milliard et de 50 millions (art. 11, al. 1, et art. 12 de la loi) couvrent les dommages nucléaires, y compris les coûts d’expertises extrajudiciaires, les
+coûts de défense des intérêts des victimes et les frais de sauvetage selon l’art. 70 de
+la loi fédérale du 2 avril 1908 sur le contrat d’assurance5.
+
+3
+
+Les montants supplémentaires de 100 millions (al. 1 et art. 12 de la loi), de 5 millions de francs (art. 11, al. 1, de la loi) couvrent en particulier les frais de procédure
+suivants:
 a.
 
-Les frais de défense de l’exploitant ou du détenteur de l’autorisation de
+les frais de défense de l’exploitant ou du détenteur de l’autorisation de
 transport;
 
 b.
 
-Les frais des expertises ordonnées par le tribunal;
+les frais des expertises ordonnées par le tribunal;
 
 c.
 
-Les dépens, les frais d’arbitrage et de médiation;
+les dépens, les frais d’arbitrage et de médiation;
 
 d.
 
-Les frais de conservation des preuves (art. 22 de la loi).
+les frais de conservation des preuves (art. 22 de la loi).
 
 Art. 4
 
@@ -140,53 +151,67 @@ de la perte, du vol, du largage ou de la fin de la possession de substances nucl
 
 intenter une action directe (art. 19 de la loi) est supprimé.
 
-Section 3: Couverture des coûts par la Confédération
-Art. 5
-1
-
 4
 5
 
 2
 
-Contributions
-
-Les contributions des personnes responsables (art. 14 de la loi) s'élèvent à:
-
-Nouvelle teneur selon le ch. I de l'O du 2 déc. 1996 (RO 1996 3119).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 322).
 RS 221.229.1
-
-732.441
 
 Responsabilité civile en matière nucléaire – O
 
+732.441
+
+Section 3: Couverture des coûts par la Confédération
+Art. 5
+1
+
+Contributions
+
+Les contributions des personnes responsables (art. 14 de la loi) s’élèvent à:
 Francs
 
 a.
-b.
-c.
-d.
-e.
-f.6
 
 pour les centrales nucléaires de Beznau I+II
+
+2 000 000
+
+b.
+
 pour la centrale nucléaire de Mühleberg
+
+1 180 000
+
+c.
+
 pour la centrale nucléaire de Gösgen
+
+1 500 000
+
+d.
+
 pour la centrale nucléaire de Leibstadt
-pour le réacteur de l'Université de Bâle
+
+1 500 000
+
+e.
+
+pour le réacteur de l’Université de Bâle
+
+3 500
+
+f.
+
 pour le dépôt intermédiaire de la ZWILAG à Würenlingen
 
-2 500 000
-1 470 000
-1 880 000
-1 880 000
-3 500
-265 0007
+210 0006
 
 1bis
 
-Les contributions des personnes responsables du transport de substances nucléaires en transit s'élèvent à 100 pour cent de la prime due à l'assurance responsabilité
-civile au titre des prestations légales de l'assurance; il n'est pas tenu compte de réductions éventuelles découlant par exemple d'une franchise convenue entre le preneur et l'assureur.8
+Les contributions des personnes responsables du transport de substances nucléaires en transit s’élèvent à 100 pour cent de la prime due à l’assurance responsabilité
+civile au titre des prestations légales de l’assurance; il n’est pas tenu compte de réductions éventuelles découlant par exemple d’une franchise convenue entre le preneur et l’assureur.7
 2 L’Office fédéral de l’énergie s’informe auprès des assureurs privés sur les primes
 qu’ils perçoivent pour les dommages nucléaires.
 
@@ -196,7 +221,7 @@ Taxation et échéance
 
 1 L’Office fédéral de l’énergie détermine et perçoit les contributions.
 2 En règle générale, les contributions sont déterminées une fois l’an pour les exploitants d’installations nucléaires, cas par cas pour les détenteurs d’autorisations de
-transit.9
+transit.8
 3 Les contributions sont dues 30 jours après que la décision relative à leur montant
 
 est devenue exécutoire.
@@ -211,24 +236,11 @@ l’égard de la Confédération.
 
 avec son assentiment, à des compagnies d’assurance privées.
 
-Section 4: Fonds pour dommages nucléaires
-Art. 8
-
-Institution et administration
-
-1 La Confédération institue un fonds ne disposant pas de la personnalité juridique,
-
-mais financièrement autonome, pour la couverture des dommages nucléaires (le
-fonds).
-
 6
 7
 8
-9
 
-Nouvelle teneur selon le ch. I de l’O du 6 mars 2000 (RO 2000 1033).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2497).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 322).
 Introduit par le ch. I de l’O du 2 déc. 1985 (RO 1985 1981). Nouvelle teneur selon le ch. I
 de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2497).
 Nouvelle teneur selon le ch. I de l’O du 2 déc. 1985 (RO 1985 1981).
@@ -239,7 +251,19 @@ Nouvelle teneur selon le ch. I de l’O du 2 déc. 1985 (RO 1985 1981).
 
 Energie
 
-2 L’Office fédéral de l’énergie gère le fonds. Il en publie les comptes annuels, le bilan et l’état de la fortune.10
+Section 4:
+
+Fonds pour dommages nucléaires
+
+Art. 8
+
+Institution et administration
+
+1 La Confédération institue un fonds ne disposant pas de la personnalité juridique,
+
+mais financièrement autonome, pour la couverture des dommages nucléaires (le
+fonds).
+2 L’Office fédéral de l’énergie gère le fonds. Il en publie les comptes annuels, le bilan et l’état de la fortune.9
 3 Le fonds est soumis à la surveillance du Contrôle fédéral des finances, dont le rap-
 
 port est envoyé aux cotisants.
@@ -267,7 +291,7 @@ a.
 
 Les prestations selon les articles 12 et 13 de la loi;
 
-b.11 Les frais administratifs, y compris les frais de liquidation des sinistres;
+b.10 Les frais administratifs, y compris les frais de liquidation des sinistres;
 Les intérêts selon l’article 10, 2e alinéa.
 
 c.
@@ -284,8 +308,11 @@ Intérêts et avances
 
 portent intérêts et sont remboursables.
 
-Section 5: Coûts des mesures prises par les autorités
+Section 5:
+
+Coûts des mesures prises par les autorités
 (art. 4 de la loi)
+
 Art. 11
 
 Imputation des coûts
@@ -293,16 +320,9 @@ Imputation des coûts
 1 Les coûts des mesures prises par les autorités en vertu de l’article 4 de la loi sont
 
 imputés par une décision de celles-ci.
-2 Pour les frais déboursés par le canton et les communes, la législation cantonale fixe
 
-les compétences et la procédure. La décision cantonale de dernière instance peut être
-attaquée par la voie d’un recours de droit administratif devant le Tribunal fédéral.
-3 Pour les frais occasionnés à la Confédération, l’autorité fédérale compétente prend
-
-une décision. Les dispositions de l’organisation judiciaire fédérale règlent la procédure et les voies de recours.
-
+9
 10
-11
 
 4
 
@@ -311,9 +331,16 @@ Nouvelle teneur selon le ch. I de l’O du 2 déc. 1985 (RO 1985 1981).
 
 Responsabilité civile en matière nucléaire – O
 
-Art. 12
-
 732.441
+
+2 Pour les frais déboursés par le canton et les communes, la législation cantonale fixe
+
+les compétences et la procédure. La décision cantonale de dernière instance peut être
+attaquée par la voie d’un recours de droit administratif devant le Tribunal fédéral.
+3 Pour les frais occasionnés à la Confédération, l’autorité fédérale compétente prend
+
+une décision. Les dispositions de l’organisation judiciaire fédérale règlent la procédure et les voies de recours.
+Art. 12
 
 Relation avec l’assurance obligatoire
 
@@ -328,18 +355,18 @@ Abrogation du droit en vigueur
 
 1.
 
-L’ordonnance du 13 juin 196012 concernant le Fonds pour dommages atomiques différés;
+L’ordonnance du 13 juin 196011 concernant le Fonds pour dommages atomiques différés;
 
 2.
 
-L’arrêté du Conseil fédéral du 19 décembre 196013 concernant les contributions au Fonds pour dommages atomiques différés;
+L’arrêté du Conseil fédéral du 19 décembre 196012 concernant les contributions au Fonds pour dommages atomiques différés;
 
 3.
 
-L’ordonnance du 30 novembre 198114 relative à la couverture de la responsabilité civile résultant de l'exploitation de centrales nucléaires.
+L’ordonnance du 30 novembre 198113 relative à la couverture de la responsabilité civile résultant de l’exploitation de centrales nucléaires.
 
 2 Le Fonds pour dommages atomiques différés étant dissous, ses actifs et passifs sont
-transférés au Fonds pour dommages nucléaires, à la date d'entrée en vigueur de la
+transférés au Fonds pour dommages nucléaires, à la date d’entrée en vigueur de la
 présente ordonnance.
 
 Art. 14
@@ -348,9 +375,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
+11
 12
 13
-14
 
 [RO 1960 607, 1969 81 ch. II let. F ch. 3]
 

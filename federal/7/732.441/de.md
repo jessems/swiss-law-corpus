@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898"
 title: "Kernenergiehaftpflichtverordnung vom 5. Dezember 1983 (KHV)"
 short: "KHV"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20000401-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiehaftpflichtverordnung
 732.441
 
 (KHV)
-vom 5. Dezember 1983 (Stand am 25. April 2000)
+vom 5. Dezember 1983 (Stand am 20. Februar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 11 Absätze 2 und 3, 14 Absätze 2 und 3 sowie 35
@@ -86,18 +86,20 @@ Art. 35
 
 Versicherungssummen, Verfahrenskosten
 
-1 Für Kernanlagen beträgt die Versicherungssumme mindestens 700 Millionen Fran-
+1 Für Kernanlagen beträgt die Versicherungssumme 1 Milliarde Franken zuzüglich
 
-ken zuzüglich 70 Millionen Franken für die anteilmässigen Zinsen und Verfahrenskosten.
-2 Die Grundbeträge von 700 beziehungsweise 50 Millionen Franken (Art. 11 Abs. 1
+100 Millionen Franken für die Zinsen und Verfahrenskosten.
+2 Die Grundbeträge von 1 Milliarde beziehungsweise 50 Millionen Franken (Art. 11
+Abs. 1 und Art. 12 des Gesetzes) decken die Nuklearschäden mit Einschluss der
+Kosten für aussergerichtliche Expertisen, der Vertretungskosten der Geschädigten
+und der Rettungskosten nach Artikel 70 des Bundesgesetzes über den Versicherungsvertrag vom 2. April 19086.
+3 Die Zusatzbeträge von 100 Millionen (Abs. 1 und Art. 12 des Gesetzes) bezie-
 
-des Gesetzes) und von 1 Milliarde Franken (Art. 12 des Gesetzes) decken die Nuklearschäden mit Einschluss der Kosten für aussergerichtliche Expertisen, der Vertretungskosten der Geschädigten und der Rettungskosten nach Artikel 70 des Bundesgesetzes über den Versicherungsvertrag6.
-3 Die Zusatzbeträge von 70 Millionen Franken (Abs. 1) beziehungsweise 5 Millionen Franken (Art. 11 Abs. 1 des Gesetzes) und 100 Millionen Franken (Art. 12 des
-Gesetzes) decken insbesondere die folgenden Verfahrenskosten:
-
+hungsweise 5 Millionen Franken (Art. 11 Abs. 1 des Gesetzes) decken insbesondere
+die folgenden Verfahrenskosten:
 a.
 
-die Vertretungskosten des Inhabers der Kernanlage oder der Transportbewilligung;
+die Verfahrenskosten des Inhabers der Kernanlage oder der Transportbewilligung;
 
 b.
 
@@ -142,7 +144,7 @@ Forderungsrecht des Geschädigten (Art. 19 des Gesetzes) ausgeschlossen.
 
 2
 
-Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3119).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 322).
 SR 221.229.1
 
 732.441
@@ -163,7 +165,7 @@ b.
 c.
 d.
 e.
-f.7
+f.
 
 für die Kernkraftwerke Beznau I+II
 für das Kernkraftwerk Mühleberg
@@ -172,17 +174,17 @@ für das Kernkraftwerk Leibstadt
 für den Universitätsreaktor Basel
 für das Zwischenlager Würenlingen
 
-2 500 000
-1 470 000
-1 880 000
-1 880 000
+2 000 000
+1 180 000
+1 500 000
+1 500 000
 3 500
-265 000 .8
+210 000 .7
 
 1bis
 
 Die Beträge der Haftpflichtigen für die Beförderung von Kernmaterialien im
-Transit betragen 100 Prozent der Prämie für die gesetzlichen Versicherungsleistungen der privaten Haftpflichtversicherung; allfällige Reduktionen, zum Beispiel aufgrund eines intern vereinbarten Selbstbehaltes, werden nicht berücksichtigt.9
+Transit betragen 100 Prozent der Prämie für die gesetzlichen Versicherungsleistungen der privaten Haftpflichtversicherung; allfällige Reduktionen, zum Beispiel aufgrund eines intern vereinbarten Selbstbehaltes, werden nicht berücksichtigt.8
 
 2 Das Bundesamt für Energie ermittelt die Versicherungsprämien für Nuklearschäden
 
@@ -192,7 +194,7 @@ Art. 6
 Veranlagung und Fälligkeit
 
 1 Das Bundesamt für Energie veranlagt und erhebt die Beiträge.
-2 Es veranlagt die Beiträge der Inhaber von Kernanlagen in der Regel jährlich, diejenigen der Inhaber von Transitbewilligungen im Einzelfall.10
+2 Es veranlagt die Beiträge der Inhaber von Kernanlagen in der Regel jährlich, diejenigen der Inhaber von Transitbewilligungen im Einzelfall.9
 3 Die Beiträge werden 30 Tage nach der rechtskräftigen Veranlagung fällig.
 
 Art. 7
@@ -204,14 +206,20 @@ Ansprüche gegen den Bund
 
 Versicherer mit der Behandlung beauftragen.
 
+4. Abschnitt: Nuklearschadenfonds
+Art. 8
+
+Errichtung und Verwaltung
+
+1 Der Bund errichtet einen rechtlich unselbständigen, eigenwirtschaftlichen Nuklear-
+
+schadenfonds (Fonds).
+
 7
 8
 9
-10
 
-Fassung gemäss Ziff. I der V vom 6. März 2000 (AS 2000 1033).
-Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2497).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 322).
 Eingefügt durch Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981). Fassung gemäss Ziff. I
 der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2497).
 Fassung gemäss Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981).
@@ -222,17 +230,9 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981).
 
 Energie
 
-4. Abschnitt: Nuklearschadenfonds
-Art. 8
-
-Errichtung und Verwaltung
-
-1 Der Bund errichtet einen rechtlich unselbständigen, eigenwirtschaftlichen Nuklear-
-
-schadenfonds (Fonds).
 2 Das Bundesamt für Energie verwaltet den Fonds. Es veröffentlicht die Jahresrech-
 
-nung, die Bilanz und den Vermögensausweis.11
+nung, die Bilanz und den Vermögensausweis.10
 3 Die Eidgenössische Finanzkontrolle übt die finanzielle Aufsicht über den Fonds
 
 aus. Ihr Bericht wird den Beitragspflichtigen zugestellt.
@@ -260,7 +260,7 @@ a.
 
 die Leistungen nach den Artikeln 12 und 13 des Gesetzes;
 
-b.12 die Verwaltungskosten einschliesslich der Kosten für die Schadenbehandlung;
+b.11 die Verwaltungskosten einschliesslich der Kosten für die Schadenbehandlung;
 c.
 
 die Zinsen nach Artikel 10 Absatz 2.
@@ -287,9 +287,16 @@ Auferlegung von Kosten
 1 Die Kosten für Massnahmen der Behörden nach Artikel 4 des Gesetzes werden
 
 dem Kostenpflichtigen durch eine Verfügung auferlegt.
+2 Für Kosten, die Kantonen oder Gemeinden entstanden sind, richten sich Zustän-
 
+digkeit und Verfahren nach kantonalem Recht. Gegen den letztinstanzlichen kantonalen Entscheid ist Verwaltungsgerichtsbeschwerde an das Bundesgericht möglich.
+3 Für Kosten, die dem Bund entstanden sind, erlässt die in der Sache zuständige
+
+Bundesbehörde eine Verfügung. Das Verfahren und die Rechtsmittel richten sich
+nach den allgemeinen Vorschriften über die Bundesverwaltungsrechtspflege.
+
+10
 11
-12
 
 4
 
@@ -298,14 +305,9 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981).
 
 Kernenergiehaftpflichtverordnung
 
-732.441
-
-2 Für Kosten, die Kantonen oder Gemeinden entstanden sind, richten sich Zuständigkeit und Verfahren nach kantonalem Recht. Gegen den letztinstanzlichen kantonalen Entscheid ist Verwaltungsgerichtsbeschwerde an das Bundesgericht möglich.
-3 Für Kosten, die dem Bund entstanden sind, erlässt die in der Sache zuständige
-
-Bundesbehörde eine Verfügung. Das Verfahren und die Rechtsmittel richten sich
-nach den allgemeinen Vorschriften über die Bundesverwaltungsrechtspflege.
 Art. 12
+
+732.441
 
 Verhältnis zur Versicherungspflicht
 
@@ -321,16 +323,16 @@ Aufhebung bisherigen Rechts
 
 1.
 
-die Verordnung vom 13. Juni 196013 über den Fonds für Atomspätschäden;
+die Verordnung vom 13. Juni 196012 über den Fonds für Atomspätschäden;
 
 2.
 
-der Bundesratsbeschluss vom 19. Dezember 196014 über die an den Fonds
+der Bundesratsbeschluss vom 19. Dezember 196013 über die an den Fonds
 für Atomspätschäden zu leistenden Beiträge;
 
 3.
 
-die Verordnung vom 30. November 198115 über die Deckung der Haftpflicht
+die Verordnung vom 30. November 198114 über die Deckung der Haftpflicht
 aus dem Betrieb von Kernkraftwerken;
 
 2 Das Vermögen des aufgelösten Fonds für Atomspätschäden wird mit dem Inkraft-
@@ -343,9 +345,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
+12
 13
 14
-15
 
 [AS 1960 563, 1969 77 Ziff. II Bst. F Ziff. 3]
 [AS 1960 1632]
