@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.610.1"
 title: "Interkantonale Übereinkunft über den Viehhandel"
 lang: "de"
-version: "1944-01-01"
-source: "https://www.lexfind.ch/tolv/84436/de"
+version: "1967-05-29"
+source: "https://www.lexfind.ch/tolv/84438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17091"
 format: "pdf-layout"
 ---
@@ -145,9 +145,9 @@ Sie melden dem Vorort und den interessierten Konkordatskantonen Wahrnehmungen ü
 
 Die Kantone melden dem Vorort, den andern Konkordatskantonen und dem Eidgenössischen Veterinäramt die Erteilung, die Änderung sowie den Entzug eines Patentes.
 
-###### § 19 d) Viehhandelskontrolle
+###### § 19[^3] d) Viehhandelskontrolle
 
-Jeder Viehhändler hat über alle von ihm abgeschlossenen Käufe und Verkäufe ein lückenloses Verzeichnis (Viehhandelskontrolle) auf vorgeschriebenem Formular zu führen.
+Die Viehhändler sind zur gewissenhaften Führung einer lückenlosen Viehhandelskontrolle verpflichtet, in welcher laufend jeder Tierzuwachs und -abgang einzutragen ist. Die kantonale Patentausgabestelle ist ermächtigt, Metzgereiinhaber von der Eintragung der Schlachttiere für den eigenen Bedarf in die Viehhandelskontrolle zu befreien, sofern auf andere Weise dieser Tierverkehr festgestellt werden kann.
 
 Diese Kontrollen können von den Kontrollbeamten jederzeit eingesehen und geprüft werden und sind gemäss den kantonalen Vorschriften den Amtsstellen einzusenden.
 
@@ -217,7 +217,7 @@ Der Beitritt zur Übereinkunft steht jedem Kanton offen. Der Rücktritt ist unte
 
 Diese interkantonale Übereinkunft über den Viehhandel tritt nach Genehmigung durch den Bundesrat und nach der Beitrittserklärung mindestens zweier Kantone auf den 1. Januar 1944 in Kraft.
 
-Sie ersetzt die interkantonale Übereinkunft betreffend die Ausübung des Viehhandels vom 1. Juli 1927.[^3]
+Sie ersetzt die interkantonale Übereinkunft betreffend die Ausübung des Viehhandels vom 1. Juli 1927.[^4]
 
 ###### § 32 5. Kantonale Ausführungsbestimmungen
 
@@ -227,4 +227,5 @@ Also beschlossen durch die Konferenz der Kantone vom 13. September 1943 in Lausa
 
 [^1]: GS 12-351.
 [^2]: Vom Bundesrat am 29. Oktober 1943 genehmigt.
-[^3]: GS 12-188.
+[^3]: Abs. 1 in der Fassung vom 29. Mai 1967.
+[^4]: GS 12-188.
