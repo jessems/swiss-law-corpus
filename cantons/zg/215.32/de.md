@@ -1,0 +1,496 @@
+---
+jurisdiction: "ZG"
+number: "215.32"
+title: "Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches"
+lang: "de"
+version: "1951-12-18"
+source: "https://www.lexfind.ch/tolv/106930/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20290"
+format: "pdf"
+---
+
+215.32
+
+Verordnung
+über die Bereinigung der dinglichen Rechte
+und die Anlage des Grundbuches
+vom 29. Juni 19401)
+Der Regierungsrat des Kantons Zug,
+gestützt auf das Gesetz betreffend Abänderung des Einführungsgesetzes zum
+Zivilgesetzbuch vom 7. März 19402),
+beschliesst:
+I. Allgemeine Bestimmungen
+§1
+Die Bereinigung der dinglichen Rechte erfolgt gemeindeweise; daran
+schliesst sich die Anlage des eidgenössischen Grundbuches.
+2
+Mit den Arbeiten wird begonnen, wenn die Grundbuchvermessung vorschriftsgemäss abgeschlossen ist.
+3
+Der Regierungsrat setzt die Reihenfolge der Gemeinden und den Zeitpunkt des Beginns fest und teilt ihn dem eidgenössischen Justiz- und Polizeidepartement und dem Einwohnerrat mit.
+1
+
+§2
+Zur Durchführung der Arbeiten wählt der Regierungsrat auf die gesetzliche Amtsdauer einen Bereinigungsbeamten.3)
+2
+Der Bereinigungsbeamte steht unter der Aufsicht des Grundbuchverwalters.
+1
+
+GS 14, 173. Vom Bundesrat genehmigt am 22. August 1940 (GS 14, 184), vom Kantonsrat genehmigt am
+22. Juli 1940 (GS 14, 184).
+2)
+GS 14, 145 (BGS 211.1)
+3)
+Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dezember
+1951 (GS 16, 565).
+1)
+
+1
+1. 1. 1995 - 0
+
+215.32
+§3
+Das Grundbuchamt, die Einwohnerräte und die Einwohnerkanzleien
+sind verpflichtet, an den Bereinigungsarbeiten unentgeltlich mitzuwirken.
+2
+Die Einwohnergemeinden haben auf ihre Kosten dem Bereinigungsbeamten die nötigen Räumlichkeiten zur Verfügung zu stellen.
+3
+Die Formulare liefert der Kanton.
+1
+
+§ 4 1)
+
+II. Bereinigung der dinglichen Rechte
+§5
+An Hand der vom Grundbuchgeometer erstellten Pläne, Eigentümerund Flächenverzeichnisse und des Inhalts der Hypothekenbücher, Kaufregister und Servitutenprotokolle werden vom Grundbuchamt für sämtliche Liegenschaften, selbständigen und dauernden Rechte Bereinigungshefte angelegt.
+2
+Mehrere Parzellen, die eine wirtschaftliche Einheit bilden, dem gleichen
+Eigentümer gehören und in der nämlichen Gemeinde liegen, werden in einem
+Heft vereinigt.
+1
+
+§6
+Das Bereinigungsheft enthält:
+1. die fortlaufende Ordnungsnummer, die Parzellennummer der Vermessung, sowie die Blattnummer des Hypothekenbuches und gegebenenfalls
+auch die Polizei- (Haus-) Nummer;
+2. die genaue Bezeichnung des Eigentümers, den Zeitpunkt und die Art des
+Eigentumserwerbs;
+3. die Beschreibung des Grundstücks (Kulturart, Grenzen, Ortsbezeichnung,
+Gebäudeart, Assekuranznummer usw.) und das durch die Vermessung
+festgestellte Flächenmass;
+4. sämtliche aus dem Hypothekenbuch, Kaufregister und Servitutenprotokoll ersichtlichen beschränkten dinglichen Rechte (Dienstbarkeiten,
+Grundlasten und Pfandrechte) sowie die Vormerkungen und Anmerkungen mit Angabe des Datums der Eintragung oder Errichtung.
+1)
+
+2
+
+Aufgehoben durch RRB vom 1. Dez. 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dez. 1951
+(GS 16, 565).
+
+215.32
+§7
+Sofort nach Anlage der Bereinigungshefte in einer Gemeinde erlässt der
+Bereinigungsbeamte im Amtsblatt eine Auskündigung, durch welche alle Ansprecher von dinglichen Rechten, die nicht im Bereinigungsheft eingetragen
+sind, aufgefordert werden, diese innert drei Monaten bei der Einwohnerkanzlei schriftlich anzumelden unter der Androhung, dass nicht angemeldete
+Rechte vom Bereinigungsverfahren nicht erfasst werden.1)
+2
+Die Auskündigung ist einen Monat vor Ablauf der Eingabefrist zu
+wiederholen.
+3
+Während der Eingabefrist sind die Bereinigungshefte auf der Einwohnerkanzlei zur Einsichtnahme durch die Interessenten aufzulegen.
+4
+Die Auskündigung ist dem Einwohner-, Bürger-, Kirchen- und Korporationsrat der betreffenden Gemeinde, dem Vermessungsamt2), dem eidgenössischen Departement des Innern, dem Militär- und Finanzdepartement, der
+Kreisdirektion II der Bundesbahnen und der eidgenössischen Landestopographie besonders mitzuteilen.
+5
+Der Bereinigungsbeamte hat Anmeldungen, die nach Ablauf der Anmeldefrist eingehen, entgegenzunehmen, soweit die Bereinigung des betreffenden Grundstücks noch nicht abgeschlossen ist und die Gegenpartei keinen
+Einspruch dagegen erhebt. Vorbehalten bleibt die Kostenauflage gemäss § 34
+Abs. 2.3)
+1
+
+§8
+Die Anmeldung nicht eingetragener dinglicher Rechte hat an Hand des
+amtlichen Formulars zu erfolgen.
+2
+Ein dingliches Recht, das sich auf mehrere in der nämlichen Gemeinde
+liegende Grundstücke bezieht, muss nur einmal angemeldet werden.
+3
+Ansprachen, die nicht auf dem Formular angemeldet oder unvollständig
+sind, werden zur Richtigstellung zurückgewiesen.
+1
+
+§9
+Die Anmeldung hat folgende Angaben zu enthalten:
+1. bezüglich Dienstbarkeiten und Grundlasten:
+a) genaue Umschreibung und Inhaltsangabe der Rechte, Name und
+Wohnort des Berechtigten;
+b) Angabe der Titel, auf die sich die Rechte stützen;
+Fassung gemäss RRB vom 1. Dezember 1951 (GS 15, 563), vom Bundesrat genehmigt am 18. Dez. 1951
+(GS 16, 565).
+2)
+Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251)
+3)
+Eingefügt durch RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dez. 1951
+(GS 16, 565).
+1)
+
+3
+1. 1. 1999 - 9
+
+215.32
+c) Angabe des belasteten Grundstücks;
+d) Name und Wohnort des Eigentümers des belasteten Grundstücks;
+e) bei Grunddienstbarkeiten die Angabe des berechtigten Grundstückes;
+f) bei Grundlasten den Gesamtwert.
+2. bezüglich Grundpfandrechte:
+a) Angabe der Grundpfandart, des Pfandtitels, Betrag der ursprünglichen
+und der gegenwärtigen Pfandschuld;
+b) Name und Wohnort des Pfandgläubigers und -schuldners.
+3. bezüglich Grundeigentum:
+a) genaue Bezeichnung des Grundstücks (Liegenschaft, selbständiges
+dauerndes Recht, Bergwerk);
+b) Angabe des Erwerbes und der ihn begründenden Rechtstitel.
+§ 10
+Zur Anmeldung sind befugt:
+1. die unmittelbar Berechtigten;
+2. allfällige Faustpfandgläubiger und Nutzniesser;
+3. mit Bezug auf Rechte, welche juristischen Personen des öffentlichen
+Rechts zustehen, deren Verwaltungen, dazu auch die die Rechtsausübung
+beanspruchenden Privatpersonen.
+§ 11
+Die Bereinigungshefte bilden mit den zugehörigen Anmeldeakten die
+Grundlage der Bereinigung.
+2
+Dabei ist von Anfang darauf Bedacht zu nehmen, dass das Ergebnis zur
+möglichsten Entlastung des Grundbuches und zur Klarstellung aller an einem
+Grundstück bestehenden dinglichen Rechte führt.
+3
+Im übrigen sind für die Bereinigung die nachfolgenden Grundsätze
+massgebend.
+1
+
+§ 12
+Der Bereinigungsbeamte nimmt zunächst eine materielle Vorprüfung
+nach folgenden Gesichtspunkten vor:
+1. Feststellung derjenigen Eintragungen, die überflüssig oder offensichtlich
+bedeutungslos geworden sind;
+2. Ausschluss von Rechten, die nach ZGB nicht oder nicht mehr eintragsfähig sind;
+3. Ausschluss gesetzlicher oder nachbarrechtlicher Einschränkungen, die
+der Eintragung nicht bedürfen;
+4
+
+215.32
+4. Verweisung bestehender Rechte, die nach Grundbuchrecht nicht eintragsfähig, jedoch anmerkungsfähig sind, in die Anmerkungen;
+5. Anmerkungsfähigkeit öffentlich-rechtlicher Eigentumsbeschränkungen
+gemäss kantonaler Spezialgesetzgebung;
+6. Angabe des Gesamtwertes von Grundlasten (Art. 783 Abs. 2 ZGB);
+7. …1)
+§ 13
+Der Bereinigungsbeamte hat die Grundeigentümer nötigenfalls über die
+in § 12 erwähnten Punkte einzuvernehmen, ferner auch über:
+1. ihre Stellungnahme zu angemeldeten, bisher nicht eingetragenen Ansprüchen und zu den bisher eingetragenen Rechten;
+2. Abweichungen zwischen bisherigen Eintragungen und eingegangenen
+Anmeldungen;
+3. Datierung der aus dem Hypothekenbuch, Kaufregister und Servitutenprotokoll herübergenommenen undatierten und der neu angemeldeten Rechte. Soweit eine sichere Datierung nicht möglich ist und auch eine Neubestellung des betreffenden Rechtes nicht erfolgt, hat als Entstehungsdatum
+der Zeitpunkt der Anerkennung oder Feststellung des Rechtes zu gelten.2)
+§ 14
+Erforderlichenfalls ist ausser dem Grundeigentümer auch der Berechtigte
+einzuvernehmen, insbesondere:
+1. zwecks Löschung nicht eintragbarer oder bedeutungslos gewordener
+Rechte;
+2. bei Unvollständigkeit einer Anmeldung, sofern der Mangel nicht in Anwendung von § 8 Abs. 3 behoben werden konnte;
+3. bei ganzer oder teilweiser Bestreitung eines bisher eingetragenen oder angemeldeten Rechts.
+§ 15
+Die Einvernahmen haben in der Regel in der Gemeinde zu erfolgen, wo
+die Bereinigung durchgeführt wird.
+2
+Anlässlich der Einvernahmen ist die unverzügliche Nachholung der nach
+§ 12 Ziff. 73) erforderlichen Rechtsvorkehren anzuordnen.
+1
+
+Aufgehoben durch RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dezember
+1951 (GS 16, 565).
+2)
+Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dezember
+1951 (GS 16, 565).
+3)
+Heute aufgehoben.
+1)
+
+5
+1. 1. 1995 - 0
+
+215.32
+3
+Alle Beteiligten sind zur Erteilung von Auskunft und zur Vorlage von
+Urkunden im Rahmen der Zivilprozessordnung1) verpflichtet.
+
+§ 162)
+Bei Grundstücken, die bisher nicht im Hypothekenbuch enthalten waren,
+hat der einzutragende Eigentümer den Nachweis zu erbringen, dass sein
+Eigentum beim Inkrafttreten des Schweizerischen Zivilgesetzbuches3) zu
+Recht bestanden hat.
+2
+Erachtet der Bereinigungsbeamte den Nachweis als nicht erbracht, so
+hat er den Ansprecher in das Verfahren nach Art. 662 ZGB zu verweisen.
+3
+Das öffentliche Grundeigentum des Bundes, der Bundesbahnen sowie
+die öffentlichen Gewässer, die Strassen und Plätze des Kantons und der Gemeinden fallen nicht unter diese Bestimmung.
+1
+
+§ 17
+Sind Grundstücke nicht auf den Namen der jetzigen Eigentümer im Hypothekenbuch eingetragen, z.B. infolge Erbgangs, so hat der Bereinigungsbeamte die Beteiligten zur Veranlassung der erforderlichen Übertragungen zu
+verhalten.
+2
+Er ist befugt, den betreffenden Grundeigentümern eine Frist zur Nachholung der ihnen obliegenden Rechtsvorkehren anzusetzen, mit der Androhung, dass im Unterlassungsfalle deren Vornahme auf Kosten der Säumigen
+von Amts wegen durchgeführt werde.
+1
+
+§ 18
+Unter der alten Rechtsordnung entstandene dingliche Rechte, die nach
+ZGB nicht mehr begründet werden können, sind in eine eintragsfähige Form
+überzuführen oder am Grundbuch anzumerken, wenn sie nicht abgelöst werden können.
+2
+Für unklar lautende Eintragungen ist eine unmissverständliche Form zu
+vereinbaren.
+3
+Dingliche Rechte, die jede Bedeutung verloren haben, jedoch im Hypothekenbuch und Servitutenprotokoll noch aufgeführt werden, sollen gelöscht
+werden.
+1
+
+BGS 222.1
+Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dezember
+1951 (GS 16, 565).
+3)
+SR 210
+1)
+2)
+
+6
+
+215.32
+4
+Ist an Dienstbarkeiten ein Interesse zwar noch vorhanden, aber im Vergleich zur Belastung von unverhältnismässig geringer Bedeutung, so ist auf
+Ablösung zu dringen.
+5
+Insbesondere sind die Landwirtschaft hemmende Dienstbarkeiten nach
+Möglichkeit abzulösen.
+
+§ 19
+Bei der Bereinigung der Pfandrechte ist auf mögliche Beschränkung der
+Titelzahl zu dringen. Pfandtitel dürfen nur in durch 500 teilbaren Beträgen errichtet werden.
+2
+Alle zur Zeit der Bereinigung noch zu Recht bestehenden Grundpfandtitel des alten Rechts sind in Titel des neuen Rechts umzuwandeln.
+3
+Die Neuerrichtung bestehender Titel des neuen Rechts ist dem Ermessen
+des Bereinigungsbeamten anheimgestellt.
+1
+
+§ 20
+Für den Ersatz von Titeln des alten Rechts ist eine Gebühr von 1 ‰ des
+Betrages, für den Ersatz von Schuldbriefen nach ZGB die tarifmässige
+Schreibgebühr zu entrichten.
+2
+Der Grundeigentümer hat die Kosten einer nötig werdenden Schätzung
+zu tragen. Für die zufolge der Anlage des Grundbuches erforderlichen Schätzungen wird der Zuschlag nach Regierungsratsbeschluss vom 18. Januar
+1935 nicht erhoben.
+3
+Die durch Neuerrichtung ersetzten Titel sind zu entkräften und dem
+Grundbuchamt zur Aufbewahrung zu übergeben.
+1
+
+§ 21
+Im Hypothekenbuch eingetragene Pfandtitel, die nicht beigebracht werden können, verloren oder vermisst sind, sollen beim Kantonsgericht zur
+Kraftloserklärung angemeldet werden.
+2
+Grundpfandverschreibungen, die angeblich nicht mehr zu Recht bestehen, für welche aber weder eine Löschungsbewilligung noch ein Zahlungsausweis beigebracht werden kann, sind vom Kantonsgericht nach vorausgegangener Auskündigung kraftlos zu erklären.
+3
+Kommen mehrere solche Fälle in Betracht, so ist das Verfahren womöglich gemeinsam durchzuführen.
+1
+
+§ 22
+Die Erklärungen des Grundeigentümers und des Berechtigten werden im
+Bereinigungsheft entsprechend vorgemerkt.
+1
+
+7
+1. 1. 1995 - 0
+
+215.32
+2
+Soweit der Eigentümer das in das Bereinigungsheft aufgenommene
+Recht anerkennt, hat er es unterschriftlich zu bestätigen.
+3
+Wird eine eingetragene Dienstbarkeit oder Grundlast neu umschrieben,
+so ist der neue Wortlaut von beiden Parteien zu unterzeichnen.1)
+4
+Ansprecher, die auf ein Recht verzichten, haben die Verzichtserklärung
+schriftlich abzugeben.
+5
+Für Veränderungen, die das Eigentum, die Pfandrechte und Grundlasten
+betreffen, und die sich nicht als blosse Neufassungen oder Bereinigungen,
+sondern als ganze oder teilweise Neubegründung des Rechtsbestandes erweisen, hat die öffentliche Beurkundung stattzufinden.
+
+§ 23
+Hinsichtlich aller im Hypothekenbuch, Kaufregister oder Servituten protokoll oder in Anmeldungen erwähnten Rechte, die der Bereinigungsbeamte
+als nicht eintragsfähig erachtet, ist, sofern eine Verständigung nicht erzielt
+werden kann, den Berechtigten eine Frist von 10 Tagen zur Beschwerdeführung an die Justizkommission des Obergerichts anzusetzen.
+2
+Diese Vorschrift findet auch Anwendung, wenn Streit darüber besteht,
+ob ein dingliches Recht als Dienstbarkeit oder als Grundlast oder als selbständiges dauerndes Recht zu behandeln ist, oder ob der Grundbucheintrag
+richtig gefasst wurde.1)
+3
+Der Entscheid der Kommission ist im Bereinigungsheft vorzumerken.
+1
+
+§ 24
+Wo im Bereinigungsverfahren zwischen den Beteiligten über Bestand,
+Inhalt, Umfang und Rang eines Rechtes oder über den Gesamtwert einer
+Grundlast keine gütliche Einigung erzielt werden kann, ist die rechtliche Erledigung herbeizuführen. Es soll ihr ein Einigungsversuch des Grundbuchverwalters vorangehen.
+2
+Der Bereinigungsbeamte hat in den unausgemittelten Fällen der klägerischen Partei durch eingeschriebenen Brief eine Frist von 30 Tagen zur gerichtlichen Geltendmachung ihres Anspruches anzusetzen, unter der Androhung der Annahme des Rechtsverzichts im Falle der Nichtbeachtung.
+1
+
+§ 25
+In dieser Zustellung sind die Parteirollen für den einzuleitenden Rechtsstreit in der Weise zu verteilen, dass dort, wo ein Grundeigentümer ein aus
+1
+
+1)
+
+8
+
+Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dezember
+1951 (GS 16, 565).
+
+215.32
+dem Hypothekenbuch oder Servitutenprotokoll übernommenes Recht bestreitet, dieser Eigentümer als Kläger aufzutreten hat.
+2
+Handelt es sich um eine infolge Anmeldung in das Bereinigungsheft
+aufgenommene Ansprache, oder weicht eine Anmeldung von einer Eintragung im Hypothekenbuch oder Servitutenprotokoll ab, so hat der Anmeldende als Kläger aufzutreten.
+3
+Bei der Festsetzung des Gesamtwertes einer Grundlast hat der Berechtigte als Kläger aufzutreten.
+4
+Die Klage ist unter Umgehung des Friedensrichters dem Kantonsgerichtspräsidenten einzureichen.
+§ 26
+Der Bereinigungsbeamte führt ein in geeigneter Form angelegtes Verzeichnis der Streitfälle.
+III. Anlage des Grundbuches
+§ 27
+Die Bereinigungshefte einer Gemeinde werden während 60 Tagen zur
+allgemeinen Einsicht auf dem Grundbuchamt aufgelegt.
+2
+Die Interessenten werden durch das Amtsblatt aufgefordert, Einsprachen
+gegen Eintragungen oder Nichteintragungen bis zum Ablauf der Frist der Justizkommission des Obergerichts einzureichen.
+3
+Die Aufforderung hat in zwei aufeinanderfolgenden Nummern, sowie
+einmal vor Ablauf der Frist zu erfolgen.
+1
+
+§ 28
+Nach Ablauf der Einsprachefrist prüft die Justizkommission die Einsprachen und fällt ihren Entscheid. Dieser ist dem Einsprecher und dem
+Grundeigentümer mitzuteilen.
+2
+Im Bereinigungsverfahren anerkannte Eintragungen in die Bereinigungshefte können im Auflageverfahren nicht mehr angefochten werden.
+1
+
+§ 29
+Die Anlage des Grundbuches erfolgt durch Eintragung des bereinigten
+Heftinhalts auf lose Grundbuchblätter nach dem amtlichen Formular, mit erweitertem Raum für die Aufnahme der Liegenschaftsbeschreibung.
+2
+Für die Eintragungen gilt im übrigen die eidgenössische Verordnung
+über das Grundbuch1).
+1
+
+1)
+
+V vom 22. Febr. 1910 betr. das Grundbuch (SR 211.432.1).
+
+9
+1. 1. 1995 - 0
+
+215.32
+§ 30
+Nach Durchführung der Bereinigung und Auflage werden die unangefochtenen Grundbuchblätter definitiv. Die angefochtenen werden nötigenfalls
+neu geschrieben.
+2
+Die Grundbuchblätter werden alsdann eingebunden; gleichzeitig werden
+die nötigen Hilfsregister erstellt.
+3
+Die Grundbuchblätter sollen so numeriert werden, dass ihre Nummer
+mit der Parzellennummer des Grundbuchplans übereinstimmt.
+4
+Als «alte Nummer» wird die Nummer des Bereinigungsheftes eingetragen.
+1
+
+§ 31
+Der Regierungsrat setzt das eidgenössische Grundbuch nach Erledigung
+dieser Arbeiten gestützt auf einen Bericht des Bereinigungsbeamten in Kraft.
+2
+Der Beschluss ist im Amtsblatt zu veröffentlichen und dem eidgenössischen Justiz- und Polizeidepartement mitzuteilen.
+1
+
+§ 32
+Die Bereinigungshefte sind samt den zugehörigen Akten einzubinden
+und sorgfältig aufzubewahren.
+2
+Die nach Anlage des Grundbuches eingehenden Belege werden gemäss
+Art. 29 der eidgenössischen Grundbuchverordnung1) chronologisch geordnet.
+1
+
+IV. Straf- und Übergangsbestimmungen
+§ 33
+Wer die Einreichung der verlangten Unterlagen verweigert, oder zur
+Klarstellung der Verhältnisse nicht Hand bietet, obwohl er dazu in der Lage
+wäre, oder wer zur persönlichen Einvernahme ohne hinreichende Entschuldigung nicht erscheint, wird vom Bereinigungsbeamten in eine Busse von
+Fr. 10.– bis 100.– verfällt.
+2
+Die Bussentscheide können binnen 10 Tagen2) an den Regierungsrat
+weitergezogen werden.
+1
+
+1)
+2)
+
+V vom 22. Febr. 1910 betr. das Grundbuch (SR 211.432.1).
+Heute hinnen 20 Tagen (§ 43 VRG).
+
+10
+
+215.32
+§ 34
+Die Kosten des Bereinigungsverfahrens und der Anlage des Grundbuches trägt unter Vorbehalt von §§ 41) und 20 der Kanton.
+2
+Mehrkosten, die durch das Verhalten der Parteien entstehen, werden denselben vom Bereinigungsbeamten auferlegt.
+3
+Sein Entscheid kann binnen 10 Tagen2) an den Regierungsrat weitergezogen werden.
+1
+
+§ 35
+Bis zur Inkraftsetzung des Grundbuches sind für den Grundstückverkehr
+das Hypothekenbuch und Servitutenprotokoll massgebend (§ 191 EG ZGB).
+2
+Während des Bereinigungsverfahrens sind die bisherigen Rechtsformen
+anzuwenden.
+3
+Das Grundbuchamt hat aber von jeder Änderung dem Bereinigungsbeamten Kenntnis zu geben, der sie im Bereinigungsheft bzw. provisorischen
+Grundbuchblatt eintragen lässt.
+4
+Ist eine Liegenschaft bereinigt, so ist jeder künftigen Handänderung
+oder Begründung und Veränderung eines beschränkten dinglichen Rechts an
+derselben die Beschreibung des Vermessungswerkes und das Ergebnis der
+Bereinigung zugrunde zu legen.
+1
+
+§ 36
+Diese Verordnung tritt nach Genehmigung durch den Bundesrat3) sofort
+in Kraft.
+2
+Sie ist in die Gesetzessammlung aufzunehmen und dem Amtsblatt beizulegen.
+1
+
+§ 4 ist aufgehoben.
+Heute binnen 20 Tagen (§ 43 VRG).
+3)
+Vom Bundesrat genehmigt am 22. Aug. 1940 (GS 14, 184).
+1)
+2)
+
+11
+1. 1. 1995 - 0
