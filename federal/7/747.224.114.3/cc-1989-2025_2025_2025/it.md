@@ -4,8 +4,8 @@ sr: "747.224.114.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025"
 title: "Prescrizioni del 19 maggio 1989 concernenti l'installazione e il controllo del funzionamento degli impianti radar e degli indicatori di velocità di virata per la navigazione sul Reno"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2025_2025_2025-20030401-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2025_2025_2025-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ Prescrizioni
 
 concernenti l’installazione e il controllo del funzionamento
 degli impianti radar e degli indicatori di velocità di virata
-per la navigazione sul Reno1
+per la navigazione sul Reno
 Adottate dalla Commissione centrale per la navigazione sul Reno il 19 maggio 1989
 Entrate in vigore il 1° gennaio 1990 per la sezione del Reno compresa tra
-la frontiera svizzera e il ponte «Mittlere Rheinbrücke» a Basilea2 e tra
-il ponte «Mittlere Rheinbrücke» e il ponte-strada di Rheinfelden3
+la frontiera svizzera e il ponte «Mittlere Rheinbrücke» a Basilea1 e tra
+il ponte «Mittlere Rheinbrücke» e il ponte-strada di Rheinfelden2
 
 (Stato 18 marzo 2003)
 
 I
-§ 14
+§ 13
 
 Scopo delle presenti prescrizioni
 
@@ -40,7 +40,7 @@ Omologazione degli apparecchi
 Per la navigazione radar sul Reno possono essere installati unicamente apparecchi
 con un certificato conforme alle vigenti disposizioni, adottate dalla Commissione
 centrale per la navigazione sul Reno e muniti di un numero d’omologazione.
-§ 35
+§ 34
 
 Ditte specializzate riconosciute
 
@@ -52,18 +52,16 @@ limitato. Essa può revocarlo qualora le condizioni di cui all’articolo 1 cess
 essere adempiute.
 3. L’autorità competente comunica immediatamente alla Commissione centrale per
 la navigazione sul Reno le ditte specializzate che ha riconosciuto.
+
 RU 1989 2025
 1
-Modificati giusta le pres. non pubblicati dell’O del DATEC del 7 giu. 2002, in vigore dal
-1° apr. 2003 (vedi RU 2002 2476).
-2
 Art. 1 dell’O del DFTCE del 14 giu. 1989 (RS 747.224.114.4).
-3
+2
 Art. 2 cpv. 1 lett. k dell’O del DFTCE del 1° apr. 1976 (RS 747.224.211).
-4
+3
 Nuovo testo giusta il n. I dell’O del DATEC del 7 giu. 2002, in vigore dal 1° apr. 2003
 (RU 2003 472).
-5
+4
 Nuovo testo giusta il n. I dell’O del DFTCE del 22 dic. 1992, in vigore dal 1° apr. 1993
 (RU 1993 859).
 
@@ -104,8 +102,7 @@ riflessi in direzione dell’osservatore.
 3. Se il blocco di comando non è installato nell’apparecchio indicatore, esso deve
 trovarsi in un alloggiamento situato a non più di 1 m dallo schermo. Non sono
 ammessi telecomandi senza cavo.
-4. Se vengono installate apparecchiature ripetitrici, esse sono assoggettate alle
-prescrizioni valide per gli impianti di navigazione a mezzo radar.
+4. Se vengono installate apparecchiature ripetitrici, esse sono assoggettate alle prescrizioni valide per gli impianti di navigazione a mezzo radar.
 §7
 
 Installazione dell’indicatore di velocità di virata
@@ -120,7 +117,7 @@ prescrizioni valide per gli indicatori di velocità di virata.
 Impianti radar e indicatori di velocità di virata.
 Installazione e controllo del funzionamento
 
-§ 86
+§ 85
 
 747.224.114.3
 
@@ -129,23 +126,23 @@ Installazione del sensore di posizione
 Il sensore di posizione (p. es. antenna DGPS) deve essere installato in modo da
 assicurare una precisione massima e limitare il più possibile un calo delle prestazioni
 dovuto a sovrastrutture ed emittenti situate a bordo.
-§ 97
+§ 96
 
 Controllo dell’installazione e del funzionamento
 
 L’autorità competente o una ditta riconosciuta di cui al § 3 deve eseguire un
 controllo dell’installazione e del funzionamento prima della prima messa in funzione
 dopo l’installazione, in caso di sostituzioni rispettivamente proroghe del certificato
-del battello (eccetto conformemente al § 2.09 cifra 2 del R del 18 maggio 19948 per
-l’ispezione dei battelli del Reno) e dopo ogni modificazione apportata al battello,
-suscettibile di perturbare il funzionamento di questi impianti. Devono essere adempiute le seguenti condizioni:
+del battello (eccetto conformemente al § 2.09 cifra 2 del R del 18 maggio 19947 per
+l’ispezione dei battelli del Reno) e dopo ogni modificazione apportata al battello, suscettibile di perturbare il funzionamento di questi impianti. Devono essere adempiute
+le seguenti condizioni:
 
+5
 6
 7
 8
 9
 10
-11
 
 a.
 
@@ -153,15 +150,15 @@ l’alimentazione elettrica deve essere dotata di un proprio fusibile;
 
 b.
 
-la tensione d’esercizio deve rientrare nella tolleranza (§ 2.01 delle prescrizioni del 19 maggio 19899 concernenti i requisiti minimi e le modalità di
-prova degli impianti radar per la navigazione sul Reno, risp. delle prescrizioni del 19 maggio 198910 concernenti i requisiti minimi e le modalità di prova
+la tensione d’esercizio deve rientrare nella tolleranza (§ 2.01 delle prescrizioni del 19 maggio 19898 concernenti i requisiti minimi e le modalità di
+prova degli impianti radar per la navigazione sul Reno, risp. delle prescrizioni del 19 maggio 19899 concernenti i requisiti minimi e le modalità di prova
 degli indicatori di velocità di virata per la navigazione sul Reno);
 
 c.
 
 i cavi e la loro posa devono adempiere le prescrizioni del regolamento per
 l’ispezione dei battelli del Reno e, se del caso, del regolamento del
-29 novembre 200111 per il trasporto di materie pericolose sul Reno (ADNR);
+29 novembre 200110 per il trasporto di materie pericolose sul Reno (ADNR);
 
 d.
 
@@ -195,9 +192,9 @@ k.
 
 la linearità nelle zone vicine deve essere in ordine (pushing e pulling);
 
-Nuovo testo giusta il n. I dell’O del DFTCE del 7 giu. 2002, in vigore dal 1° apr. 2003
+Nuovo testo giusta il n. I dell’O del DATEC del 7 giu. 2002, in vigore dal 1° apr. 2003
 (RU 2003 472).
-Nuovo testo giusta il n. I dell’O del DFTCE del 7 giu. 2002, in vigore dal 1° apr. 2003
+Nuovo testo giusta il n. I dell’O del DATEC del 7 giu. 2002, in vigore dal 1° apr. 2003
 (RU 2003 472).
 RS 747.224.131
 RS 747.224.114.1
@@ -262,35 +259,49 @@ il margine d’errore angolare statico per la carta non deve essere superiore a
 
 Inoltre, per gli apparecchi ECDIS interno:
 
-§ 1012
+§ 1011
 
 Certificato relativo all’installazione e al funzionamento
 
 Dopo il superamento del controllo conformemente al § 8, l’autorità competente o la
 ditta riconosciuta emette un certificato conforme al modello qui accluso (appendice).
 Questo certificato va tenuto costantemente a bordo. Nel caso in cui non fossero
-adempiute tutte le condizioni del controllo, sarà allestito un elenco dei difetti. Qualsiasi certificato ancora disponibile viene ritirato, rispettivamente inviato all’autorità
-competente dalla ditta riconosciuta.
+adempiute tutte le condizioni del controllo, sarà allestito un elenco dei difetti.
+Qualsiasi certificato ancora disponibile viene ritirato, rispettivamente inviato
+all’autorità competente dalla ditta riconosciuta.
+§ 1112
 
-II
-Disposizioni transitorie
-1. Per i battelli che, conformemente alla risoluzione 1969-II-1813, il 1° gennaio
-1990 sono dotati di impianti radar e di indicatori di velocità di virata, a partire dal
-1° gennaio 1995 sono applicabili soltanto i § 8 e 9 delle presenti prescrizioni. Questi
+Prescrizioni temporanee
+
+La Commissione centrale per la navigazione sul Reno potrà promulgare delle
+prescrizioni temporanee quando, per tener conto dell’evoluzione tecnica della
+navigazione interna, risulterà necessario adottare delle misure che portino delle
+modifiche urgenti alle presenti prescrizioni o che permettano delle prove senza
+nuocere alla sicurezza o alla fluidità della navigazione. Tali prescrizioni saranno
+11
 12
-13
 
 4
 
 Introdotto dal n. I dell’O del DATEC del 7 giu. 2002, in vigore dal 1° apr. 2003
 (RU 2003 472).
-[RU 1974 1263 1273, 1989 2031 art. 3 lett. a e b]
+Introdotto dal n. I dell’O del DATEC del 29 gen. 2003, in vigore dal 1° gen. 2004
+(RU 2003 378).
 
 Impianti radar e indicatori di velocità di virata.
 Installazione e controllo del funzionamento
 
 747.224.114.3
 
+pubblicate dall’autorità competente e avranno una validità massima di tre anni.
+Saranno messe in vigore simultaneamente in tutti gli Stati rivieraschi del Reno e in
+Belgio e verranno abrogate nelle stesse condizioni.
+
+II
+Disposizioni transitorie
+1. Per i battelli che, conformemente alla risoluzione 1969-II-1813, il 1° gennaio
+1990 sono dotati di impianti radar e di indicatori di velocità di virata, a partire dal 1°
+gennaio 1995 sono applicabili soltanto i § 8 e 9 delle presenti prescrizioni. Questi
 battelli dovranno tuttavia essere in possesso di un certificato conformemente al § 9 al
 più tardi entro il 1° gennaio 1995.
 2. I battelli che sono dotati di tipi di impianti di navigazione radar e di indicatori di
@@ -300,6 +311,10 @@ adempiute le disposizioni dei § 8 e 9 delle presenti prescrizioni.
 
 III
 Le presenti prescrizioni entrano in vigore il 1° gennaio 1990.
+
+13
+
+[RU 1974 1263 1273, 1989 2031 art. 3 lett. a e b]
 
 5
 
