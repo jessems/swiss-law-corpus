@@ -4,21 +4,21 @@ sr: "916.351.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/315"
 title: "Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der Käsereifung und Käsevorverpackung"
 lang: "de"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/315/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-315-20001101-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/315/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-315-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung des EVD
 über die Qualitätssicherung bei der
-Käsereifung und Käsevorverpackung
+Käsereifung und Käsevorverpackung1
 
 916.351.021.4
 
-vom 13. April 1999 (Stand am 28. November 2000)
+vom 13. April 1999 (Stand am 18. Februar 2003)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 4 der Milchqualitätsverordnung vom 7. Dezember 19981,
+gestützt auf Artikel 4 der Milchqualitätsverordnung vom 7. Dezember 19982,
 verordnet:
 
 Art. 1
@@ -26,7 +26,7 @@ Art. 1
 Zweck
 
 Die Qualitätssicherung soll eine einwandfreie Produktequalität und die Rückverfolgbarkeit des Produktionsprozesses für Käse gewährleisten.
-Art. 22
+Art. 23
 
 Geltungsbereich
 
@@ -39,14 +39,13 @@ Betriebszulassung
 
 1 Die Käsereifungs- und Käsevorverpackungsbetriebe müssen in jedem Fall über
 
-eine Betriebszulassung verfügen.3
+eine Betriebszulassung verfügen.4
 2 Die Gesuche für eine Zulassung sind der Inspektionsstelle zu unterbreiten.
 3 Die Inspektionsstelle prüft, ob:
 
 a.
 
-die Anforderungen dieser Verordnung an die Räume und Einrichtungen
-erfüllt sind;
+die Anforderungen dieser Verordnung an die Räume und Einrichtungen erfüllt sind;
 
 b.
 
@@ -54,26 +53,35 @@ der Betrieb sich darüber ausweisen kann, dass er über ein wirksames Qualitäts
 
 4 Die Inspektionsstelle reicht ihren Antrag der Eidgenössischen Zentralstelle für
 
-dieMilchwirtschaftlichen Inspektions- und Beratungsdienste zuhanden des Bundesamtes für Veterinärwesen ein. Dieses erteilt die Zulassung, wenn die Anforderungen
+die
+Milchwirtschaftlichen Inspektions- und Beratungsdienste zuhanden des Bundesamtes für Veterinärwesen ein. Dieses erteilt die Zulassung, wenn die Anforderungen
 dieser Verordnung erfüllt sind.
 
 AS 1999 2013
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 356).
+2
 SR 916.351.0
-Fassung gemäss Ziff. I der V des EVD vom 28. Sept. 2000, in Kraft seit 1. Nov. 2000
-(AS 2000 2712).
 3
 Fassung gemäss Ziff. I der V des EVD vom 28. Sept. 2000, in Kraft seit 1. Nov. 2000
 (AS 2000 2712).
+4
+Fassung gemäss Ziff. I der V des EVD vom 28. Sept. 2000, in Kraft seit 1. Nov. 2000
+(AS 2000 2712).
 1
-2
 
 1
 
 916.351.021.4
 
-Art. 4
-
 Landwirtschaft
+
+5 Zugelassene Betriebe müssen der Inspektionsstelle wesentliche bauliche oder be-
+
+triebliche Änderungen, namentlich bezüglich Raumeinteilung oder -nutzung, melden
+und die sachdienlichen Unterlagen unverzüglich einreichen. Die Inspektionsstelle
+prüft, ob die Anforderungen für die Betriebszulassung immer noch erfüllt sind.5
+Art. 4
 
 Verantwortung der obersten operativen Leitung
 
@@ -145,7 +153,18 @@ Zeitraumes von mindestens zwei Jahren aufzubewahren.
 4 Die mikrobiologischen Anforderungen an Käse und die allfällig notwendigen
 Massnahmen sind im Anhang 1 umschrieben.
 
+5
+
+2
+
+Eingefügt durch Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 356).
+
+Qualitätssicherung bei der Käsereifung und Käsevorverpackung
+
 Art. 6
+
+916.351.021.4
 
 Rückverfolgbarkeit
 
@@ -155,14 +174,7 @@ packte Käsestück seinem Herstellungsbetrieb zugeordnet werden kann.
 2 In Käsereifungs- und Käsevorverpackungsbetrieben muss die Qualitätsklasse der
 
 Käse jederzeit ersichtlich sein.
-
-2
-
-Qualitätssicherung bei der Käsereifung und Käsevorverpackung
-
 Art. 7
-
-916.351.021.4
 
 Klimawerte für Reifungs- und Bearbeitungsräume
 
@@ -187,8 +199,7 @@ Ausstattung der Räume
 1 Die Böden in Käsevorverpackungsräumen müssen aus undurchlässigem, festem,
 
 leicht zu reinigendem und zu desinfizierendem Material sein. Das Ablaufen des
-Wassers muss sichergestellt und ein den Hygieneanforderungen entsprechendes
-Abflusssystem vorhanden sein.
+Wassers muss sichergestellt und ein den Hygieneanforderungen entsprechendes Abflusssystem vorhanden sein.
 2 In Käsereifungsräumen müssen leicht zu reinigende Böden vorhanden sein und ein
 
 den Hygieneanforderungen entsprechendes Wasserabflusssystem oder eine hygienische Restwasserentfernung sichergestellt sein. Unter den Käsebankungen können
@@ -209,7 +220,14 @@ verfügen.
 6 Käsereifungs- und Käsevorverpackungsräume dürfen keinen direkten Zugang zu
 
 Toiletten haben.
+
+3
+
+916.351.021.4
+
 Art. 10
+
+Landwirtschaft
 
 Einrichtungen für die Personalhygiene
 
@@ -220,13 +238,6 @@ und Desinfektion der Hände bestehen.
 2 Die Hahnen der Vorrichtungen zur Handreinigung in Toiletten, Käsereifungs- und
 
 Käsevorverpackungsräumen müssen ohne Berührung mit den Händen zu bedienen
-
-3
-
-916.351.021.4
-
-Landwirtschaft
-
 sein. Es müssen Reinigungs- und Desinfektionsmittel sowie hygienische Mittel zum
 Händetrocknen vorhanden sein.
 3 Der Betrieb muss über die nötigen Umkleideräume und Einrichtungen zur Pflege
@@ -275,18 +286,17 @@ Käsepflege
 1 Der Pflegerhythmus und die Art der Käsepflege müssen für die einzelnen Käse-
 
 sorten im betrieblichen HACCP-Konzept festgelegt und dessen Einhaltung dokumentiert sein.
-2 Abfälle,
-
-die bei der Käsepflege und Weiterverarbeitung anfallen, müssen in
-geschlossenen, gut gekennzeichneten Behältnissen aufbewahrt werden. Die Entsorgung dieser Abfälle muss geregelt sein.
 
 4
 
 Qualitätssicherung bei der Käsereifung und Käsevorverpackung
 
-Art. 14
-
 916.351.021.4
+
+2 Abfälle, die bei der Käsepflege und Weiterverarbeitung anfallen, müssen in ge-
+
+schlossenen, gut gekennzeichneten Behältnissen aufbewahrt werden. Die Entsorgung dieser Abfälle muss geregelt sein.
+Art. 14
 
 Käsetransporte
 
@@ -317,12 +327,12 @@ den Verantwortlichen im Betrieb vorliegt und umgesetzt wird.
 
 Lebensmitteln auf persönliche Hygiene und Sauberkeit achten. Die Arbeitskleidung
 muss zweckmässig und sauber sein.
-3 In Käsereifungs- und Käsevorverpackungsräumen muss eine Kopfbedeckung
-getragen werden.
+3 In Käsereifungs- und Käsevorverpackungsräumen muss eine Kopfbedeckung ge-
+
+tragen werden.
 4 Das für die Käsebehandlung und die Käsevorverpackung zuständige Personal muss
 
-sich die Hände bei jeder Wiederaufnahme der Tätigkeit und bei Kontaminierung
-waschen. Hautverletzungen müssen durch einen undurchlässigen Verband abgedeckt
+sich die Hände bei jeder Wiederaufnahme der Tätigkeit und bei Kontaminierung waschen. Hautverletzungen müssen durch einen undurchlässigen Verband abgedeckt
 sein.
 5 In allen Räumen, in denen Käse gelagert, gereift oder verpackt werden, ist es verboten zu rauchen, zu essen, zu trinken oder zu spucken.
 
@@ -330,13 +340,14 @@ Art. 17
 
 Gesundheitszustand des Personals
 
-1 Bei der Einstellung von Personen, die Käse behandeln, pflegen oder weiterverar-
-
-beiten sollen, ist der ärztliche Nachweis zu verlangen, dass ihrem Einsatz aus medizinischer Sicht nichts im Wege steht. Der Nachweis von Infektionserregern hat auf
-Grund einer Stuhlprobe oder eines Analabstrichs auf Salmonellen und Campylobacter zu erfolgen.
+1 ...6
 2 Die im Betrieb beschäftigten Personen müssen den Betriebsverantwortlichen all-
 
-fällige ärztlich festgestellte Krankheitsbefunde melden. Die Betriebsverantwortlichen sind verpflichtet, Neueintretende beim Stellenantritt auf die Meldepflicht aufmerksam zu machen und darüber zu informieren, dass besondere Schutzmassnahmen angeordnet werden können.
+fällige ärztlich festgestellte Krankheitsbefunde melden. Die Betriebsverantwortlichen sind verpflichtet, Neueintretende beim Stellenantritt auf die Meldepflicht
+aufmerksam zu machen und darüber zu informieren, dass besondere Schutzmassnahmen angeordnet werden können.
+6
+
+Aufgehoben durch Ziff. I der V des EVD vom 20. Dez. 2002 (AS 2003 356).
 
 5
 
@@ -347,27 +358,23 @@ Landwirtschaft
 3 Treten im Betrieb gleichzeitig bei mehreren Personen Infektionserkrankungen auf,
 so müssen die Betriebsverantwortlichen dies den kantonalen Vollzugsbehörden
 melden.
-4 Personen, die auf Lebensmittel
-
-übertragbare Infektionserreger ausscheiden und
-dadurch die Sicherheit der Lebensmittel gefährden, dürfen während der Zeit der
+4 Personen, die auf Lebensmittel übertragbare Infektionserreger ausscheiden und dadurch die Sicherheit der Lebensmittel gefährden, dürfen während der Zeit der
 Keimausscheidung nur Arbeiten ausführen, welche Lebensmittelkontaminationen
 ausschliessen.
+
 Art. 18
 
 Käsevorverpackung
 
 1 Lagerräume für Verpackungsmaterial müssen sauber und frei von Ungeziefer und
 
-getrennt von Räumen sein, in denen sich Stoffe befinden, welche die Produkte
-kontaminieren können.
+getrennt von Räumen sein, in denen sich Stoffe befinden, welche die Produkte kontaminieren können.
 2 Die Bereitstellung, Umhüllung und Verpackung von Käse muss hygienisch ein-
 
 wandfrei in den dafür vorgesehenen Räumen durchgeführt werden.
-3 Bei
+3 Bei Handels- und Konsumentenpackungen ist die Rückverfolgbarkeit mittels Be-
 
-Handels- und Konsumentenpackungen ist die Rückverfolgbarkeit mittels
-Betriebszulassungsnummer sicherzustellen.
+triebszulassungsnummer sicherzustellen.
 Art. 19
 
 Kennzeichnung
@@ -390,13 +397,12 @@ Qualitätssicherung bei der Käsereifung und Käsevorverpackung
 
 916.351.021.4
 
-Anhang 1
+Anhang 17
 (Art. 5 Abs. 4)
 
 Mikrobiologische Anforderungen
-1. Die Anforderungen für die aufgeführten Keime entsprechen denjenigen der
-Hygieneverordnung4 und berücksichtigen ausserdem die Normen, die zur Erhaltung
-der Exportfähigkeit der Milchprodukte einzuhalten sind.
+1. Die Anforderungen für die aufgeführten Keime entsprechen denjenigen der Hygieneverordnung8 und berücksichtigen ausserdem die Normen, die zur Erhaltung der
+Exportfähigkeit der Milchprodukte einzuhalten sind.
 2. Erläuterung
 Die Paramter «m», «M», «n» und «c» werden wie folgt definiert:
 m = Schwellenwert für die Keimzahl; das Ergebnis gilt als zufrieden stellend, wenn
@@ -418,16 +424,13 @@ Grenzwert
 Listeria monocytogenes
 Salmonella spp.
 Escherichia coli
-Staphylococcus aureus
 
 Käse*
 Käse
 Käse
-Käse
 
 nicht nachweisbar in 25 g
 nicht nachweisbar in 25 g
-10 000 KbE/g
 10 000 KbE/g
 
 * Einschliesslich anteilmässige Käseoberfläche
@@ -437,12 +440,14 @@ Werden diese Grenzwerte überschritten, so müssen die betroffenen Käse und die
 unter technisch vergleichbaren Umständen hergestellten und möglicherweise mit
 demselben Risiko behafteten Fabrikationen vom Verkehr ausgeschlossen und vom
 Markt zurückgerufen werden. Der betreffende Herstellerbetrieb, die Lebensmittelkontrollbehörde und die Inspektionsstelle müssen orientiert werden.
-Diese vom Markt genommene Menge hat so lange unter der Überwachung und Verantwortung der Lebensmittelkontrollbehörde zu verbleiben, bis sie unschädlich
-beseitigt oder für andere Zwecke als zum Verzehr durch den Menschen verwendet
+Diese vom Markt genommene Menge hat so lange unter der Überwachung und Verantwortung der Lebensmittelkontrollbehörde zu verbleiben, bis sie unschädlich beseitigt oder für andere Zwecke als zum Verzehr durch den Menschen verwendet
 wird oder nach Genehmigung durch die Lebensmittelkontrollbehörde so aufbereitet
 wird, dass ihre Unbedenklichkeit gewährleistet ist.
-4
+7
+8
 
+Bereinigt gemäss Ziff. I und II der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr.
+2003 (AS 2003 356).
 SR 817.051
 
 7
@@ -456,43 +461,67 @@ Erzeugnisse
 
 Art der Keime
 
-Käse extrahart und
-hart (inkl. in
-geriebener Form)
+Anforderungen KbE/g
+
+Käse extrahart und hart Escherichia coli
+(inkl. in geriebener
+Koagulasepositive
+Form)
+Staphylokokokken
 
 m = 10
-Escherichia coli
-Staphylococcus aureus m = 100
 
 Käse halbhart
 (inkl. in geriebener
 Form)
 
+Escherichia coli
+Koagulasepositive
+Staphylokokokken
+
 m = 1000
-Escherichia coli
-Staphylococcus aureus m = 1000
 
-Weichkäse inkl. essbarem Rindenanteil
+Weichkäse aus
+Rohmilch
+oder thermisierter
+Milch (inkl. essbarem
+Rindenanteil)
 
 Escherichia coli
+Koagulasepositive
+Staphylokokken
+
+m = 1000
+
+Weichkäse aus
+pasteurisierter Milch
+(inkl. essbarem
+Rindenanteil)
+
+Escherichia coli
+Koagulasepositive
+Staphylokokken
+
+m = 100, M = 1000
+n = 5, c = 2
+m = 100, M = 1000
+n = 5, c = 2
 
 Frischkäse
 
-Anforderungen KbE/g
-
-m = 100,
-n = 5, c = 2
-Staphylococcus aureus m = 100,
-n = 5, c = 2
-m = 1000
 Enterobacteriaceae
-Staphylococcus aureus m = 10,
+Koagulasepositive
+Staphylokokken
+
+m = 1000
+m = 10, M = 100
 n = 5, c = 2
 
-M = 1000
-M = 1000
+m = 100
 
-M = 100
+m = 1000
+
+m = 1000
 
 Massnahmen
 Bei Überschreiten dieser Normen muss in jedem Fall der betreffende Herstellerbetrieb unterrichtet werden, welcher die im Verarbeitungsbetrieb angewandten Überwachungs- und Kontrollverfahren für die kritischen Punkte (HACCP-Konzept) zu
@@ -501,7 +530,9 @@ Die Inspektionsstelle muss von ihm anschliessend über die Verbesserungen unterr
 um eine erneute Überschreitung der Normen zu verhindern.
 Bei Weichkäse muss darüber hinaus nach jeder Überschreitung der Norm «M» nach
 vorgegebener Methode überprüft werden, ob möglicherweise Enterotoxin bildende
-Staphylocococcus-aureus-Keime oder pathogene Escherichia-coli-Keime und gegebenenfalls ob Staphylokokkentoxine in diesen Erzeugnissen vorhanden sind.
+koagulasepositive Staphylokokken-Keime oder pathogene Escherichia-coli-Keime
+und gegebenenfalls ob Staphylokokkentoxine in diesen Erzeugnissen vorhanden
+sind.
 Werden die vorgenannten Keime festgestellt oder ist Staphylokokkentoxin vorhanden, so müssen alle beanstandeten Lose vom Markt genommen werden. In diesem
 Falle ist die Lebensmittelkontrollbehörde und die Inspektionsstelle über die ermittelten Ergebnisse sowie über die Massnahmen zur Rücknahme der beanstandeten
 Lose vom Markt und die am Produktionsüberwachungssystem vorgenommenen
@@ -513,16 +544,16 @@ Verbesserungen zu unterrichten.
 
 Qualitätssicherung bei der Käsereifung und Käsevorverpackung
 
-Anhang 2
+Anhang 29
 (Art. 19)
 
 Kennzeichnung der Produkte mit der Zulassungsnummer
-1. Die Produkte müssen ein Kennzeichen mit der Zulassungsnummer des Herstellerbetriebes tragen. Dieses Kennzeichen ist zum Zeitpunkt der Herstellung oder
-unmittelbar nach der Herstellung im Betrieb an einer augenfälligen Stelle gut lesbar,
-unverwischbar und leicht entzifferbar anzubringen. Das Kennzeichen kann auf das
-Erzeugnis selbst, seine Umhüllung oder auf das Etikett dieser Umhüllung aufgebracht werden. Bei einzeln umhüllten und anschliessend gemeinsam verpackten
+1. Die Produkte müssen ein Kennzeichen mit der Zulassungsnummer des Herstellerbetriebes tragen. Dieses Kennzeichen ist zum Zeitpunkt der Herstellung oder unmittelbar nach der Herstellung im Betrieb an einer augenfälligen Stelle gut lesbar,
+unverwischbar und leicht entzifferbar anzubringen. Das Kennzeichen kann auf dem
+Erzeugnis selbst, seiner Umhüllung oder auf dem Etikett dieser Umhüllung angebracht werden. Bei einzeln umhüllten und anschliessend gemeinsam verpackten
 kleinen Erzeugnissen oder bei einzeln umhüllten kleinen Portionen, die an die Konsumentinnen und Konsumenten abgegeben werden, muss das Kennzeichen nur auf
-der gemeinsamen Verpackung aufgebracht werden.
+der gemeinsamen Verpackung angebracht werden. Käsevorverpackungsbetriebe
+müssen auf den Verpackungen die eigene Nummer und die erforderlichen Informationen anbringen, die eine Rückverfolgung bis zum Herstellerbetrieb gewährleisten.
 2. Werden die Produkte mit einem Kennzeichen anschliessend verpackt, so ist diese
 Überverpackung ebenfalls mit einem Kennzeichen zu versehen.
 3. Das Kennzeichen muss in einem ovalen Feld die Kennbuchstaben «CH» in grossen Druckbuchstaben und die Zulassungsnummer des Betriebes enthalten.
@@ -538,8 +569,12 @@ CH
 
 4. Das Kennzeichen kann mit einem Farb- oder Brennstempel auf das Erzeugnis, die
 Umhüllung oder Verpackung aufgebracht oder auf das Etikett aufgedruckt oder aufgebracht werden.
-5. Das Kennzeichen kann auch aus einem unlösbar angebrachten Schild aus widerstandsfähigem Material bestehen, das alle Hygieneanforderungen erfüllt und die
-Angaben nach Ziffer 3 trägt.
+5. Das Kennzeichen kann auch aus einem unlösbar angebrachten Schild aus widerstandsfähigem Material bestehen, das alle Hygieneanforderungen erfüllt und die Angaben nach Ziffer 3 trägt.
+
+9
+
+Bereinigt gemäss Ziff. II der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 356).
 
 9
 
