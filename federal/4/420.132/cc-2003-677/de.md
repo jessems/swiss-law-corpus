@@ -4,8 +4,8 @@ sr: "420.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/677"
 title: "Verordnung vom 19. November 2003 über die Begleitmassnahmen für die Beteiligung der Schweiz an den Sechsten Rahmenprogrammen der Europäischen Gemeinschaften in den Jahren 20022006"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/677/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-677-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/677/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-677-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Verordnung
 über die Begleitmassnahmen für die Beteiligung
 der Schweiz an den Sechsten Rahmenprogrammen der
 Europäischen Gemeinschaften in den Jahren 2002–2006
-vom 19. November 2003 (Stand am 22. Dezember 2003)
+vom 19. November 2003 (Stand am 28. Dezember 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 32 des Forschungsgesetzes vom 7. Oktober 19831,
+gestützt auf Artikel 32 des Forschungsgesetzes vom 7. Oktober 19831 (FG),
 verordnet:
 Art. 1
 
@@ -81,42 +81,49 @@ Wissenschaft und Forschung
 
 Information und Beratung
 
-1 Das Bundesamt für Bildung und Wissenschaft (Bundesamt) sorgt für die Informa-
+1 Das Staatssekretariat für Bildung und Forschung (Staatssekretariat)2 sorgt für die
 
-tion und Beratung von Forschungsorganen, Organisationen und Unternehmungen zu
-den Sechsten Rahmenprogrammen.
+Information und Beratung von Forschungsorganen, Organisationen und Unternehmungen zu den Sechsten Rahmenprogrammen.
 2 Das
 
 Eidgenössische Departement des Innern (Departement) kann Institutionen
 beauftragen, Aufgaben der Information und Beratung von Forschenden zu den
 Sechsten Rahmenprogrammen zu erbringen. Es vereinbart mit diesen Institutionen
-die mit den Bundesmitteln zu erbringenden Leistungen.
+die mit den Bundesmitteln zu erbringenden Leistungen. Das Departement kann diese
+Kompetenz an das Staatssekretariat delegieren (Art. 31a FG).3
+
 Art. 4
 
 Überprüfung der Wirksamkeit
 
-Das Bundesamt sorgt dafür, dass die Schweizer Beteiligung an den Sechsten Rahmenprogrammen regelmässig auf ihre Wirksamkeit überprüft wird. Es erstattet dem
-Bundesrat Bericht.
+Das Staatssekretariat sorgt dafür, dass die Schweizer Beteiligung an den Sechsten
+Rahmenprogrammen regelmässig auf ihre Wirksamkeit überprüft wird. Es erstattet
+dem Bundesrat Bericht.
 Art. 5
 
 Vertretung von Schweizer Anliegen
 
-Das Bundesamt kann Expertinnen und Experten zur Mitwirkung bei der Vertretung
-von Schweizer Anliegen in Gremien und Institutionen der Europäischen Gemeinschaften im Bereich der Forschung und der technologischen Entwicklung beiziehen.
-Die entstehenden Zusatzkosten werden durch das Bundesamt gemäss den Bestimmungen nach Abschnitt 6 der Verordnung des EFD vom 6. Dezember 20012 zur
-Bundespersonalverordnung und gemäss den Bestimmungen der Richtlinien des
-Bundesrates vom 24. November 19993 für die Entsendung von Delegationen an
-internationale Konferenzen sowie für deren Vorbereitung und Folgearbeiten vergütet.
+Das Staatssekretariat kann Expertinnen und Experten zur Mitwirkung bei der Vertretung von Schweizer Anliegen in Gremien und Institutionen der Europäischen
+Gemeinschaften im Bereich der Forschung und der technologischen Entwicklung
+beiziehen. Die entstehenden Zusatzkosten werden durch das Staatssekretariat
+gemäss den Bestimmungen nach Abschnitt 6 der Verordnung des EFD vom
+6. Dezember 20014 zur Bundespersonalverordnung und gemäss den Bestimmungen
+der Richtlinien des Bundesrates vom 24. November 19995 für die Entsendung von
+Delegationen an internationale Konferenzen sowie für deren Vorbereitung und
+Folgearbeiten vergütet.
 Art. 6
 
 Nationale Expertisen
 
-Das Bundesamt gibt eine nationale Expertise über die Schweizer Beteiligung an
-Projekten der Sechsten Rahmenprogramme und anderer Programme der Europäischen Gemeinschaften im Bereich der Forschung, der technologischen Entwicklung
+Das Staatssekretariat gibt eine nationale Expertise über die Schweizer Beteiligung
+an Projekten der Sechsten Rahmenprogramme und anderer Programme der Europäischen Gemeinschaften im Bereich der Forschung, der technologischen Entwicklung
 und der Demonstration in Auftrag, wenn:
 
 2
+
 3
+4
+5
 
 2
 
@@ -130,27 +137,30 @@ b.
 ein Bundesbeitrag beantragt wird und thematische Verbindungen zu bereits
 national finanzierten Projekten bestehen;
 
-c.
-
-ein Bundesbeitrag beantragt wird und Zweifel an der Durchführbarkeit der
-Aufgaben des Schweizer Projektteilnehmers oder der Schweizer Projektteilnehmerin gemäss Projektvertrag der Europäischen Kommission bestehen.
-
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5293).
 SR 172.220.111.31
 BBl 2000 222
 
 Begleitmassnahmen für die Beteiligung der Schweiz an den Sechsten
 Rahmenprogrammen der EG in den Jahren 2002–2006
 
+c.
+
 Art. 7
 
 420.132
 
+ein Bundesbeitrag beantragt wird und Zweifel an der Durchführbarkeit der
+Aufgaben des Schweizer Projektteilnehmers oder der Schweizer Projektteilnehmerin gemäss Projektvertrag der Europäischen Kommission bestehen.
 Gewährung von Beiträgen für die Vorbereitung von
 Projektvorschlägen im Rahmen der Sechsten Rahmenprogramme
 
-1 Das Bundesamt kann für die Vorbereitung eines Projektvorschlags im Rahmen der
+1 Das Staatssekretariat kann für die Vorbereitung eines Projektvorschlags im Rah-
 
-Sechsten Rahmenprogramme auf Gesuch hin durch Verfügung einen Pauschalbeitrag von 6000 Franken gewähren, wenn:
+men der Sechsten Rahmenprogramme auf Gesuch hin durch Verfügung einen Pauschalbeitrag von 6000 Franken gewähren, wenn:
 a.
 
 der Projektvorschlag bei der Europäischen Kommission eingereicht worden
@@ -164,9 +174,9 @@ b.
 
 dieser Projektvorschlag durch die von der Europäischen Kommission beauftragten unabhängigen Sachverständigen begutachtet wurde.
 
-2 Das Bundesamt erstellt eine Wegleitung über die Gesuchseinreichung und stellt die
+2 Das Staatssekretariat erstellt eine Wegleitung über die Gesuchseinreichung und
 
-entsprechenden Formulare zur Verfügung.
+stellt die entsprechenden Formulare zur Verfügung.
 Art. 8
 
 Finanzierung der Begleitmassnahmen
