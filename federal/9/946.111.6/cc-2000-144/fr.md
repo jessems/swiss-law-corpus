@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordonnance du DFE du 15 février 2000 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2000-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000509-fr-pdf-a.pdf"
+version: "2000-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ avec la garantie contre les risques à l'exportation
 
 946.111.6
 
-du 15 février 2000 (Etat le 25 juillet 2000)
+du 15 février 2000 (Etat le 26 septembre 2000)
 
 Le Département fédéral de l'économie,
 Vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
@@ -53,7 +53,7 @@ Catégorie de pays:
 
 Afghanistan
 Albanie
-1
+a
 Afrique du Sud
 Algérie
 Allemagne
@@ -81,7 +81,7 @@ Bolivie
 Bosnie-Herzégovine
 Botswana
 Brésil
-1
+a
 Brunei
 Bulgarie
 Burkina Faso
@@ -140,7 +140,7 @@ CO
 7
 7
 4
-6
+5
 1
 7
 7
@@ -159,7 +159,7 @@ CO
 7
 1
 5
-6
+7
 4
 6
 7
@@ -183,8 +183,8 @@ CO
 
 2
 
-Mise à jour selon le ch. I de l'O du DFE du 5 juillet 2000, en vigueur depuis le 9 mai
-2000 (RO 2000 1887).
+Mise à jour selon le ch. I des O du DFE du 5 juillet 2000 (RO 2000 1887) et du 30 août
+2000, en vigueur depuis le 20 juillet 2000 (RO 2000 2313).
 
 946.111.6
 
@@ -315,7 +315,7 @@ IR
 6
 7
 7
-5
+6
 1
 1
 6
@@ -360,7 +360,7 @@ Kirghizistan
 Kiribati
 Koweït
 Laos
-1
+a
 Lesotho
 Lettonie
 Liban
@@ -371,7 +371,7 @@ Luxembourg
 Macao
 Macédonie
 Madagascar
-1
+a
 Malaisie
 Malawi
 Maldives
@@ -544,7 +544,7 @@ Tadjikistan
 Taiwan
 Tanzanie
 Tchad
-1
+a
 Thaïlande
 Togo
 Trinité-et-Tobago
@@ -664,7 +664,7 @@ Vietnam
 Yémen
 Yougoslavie
 Zambie
-1
+a
 Zimbabwe
 
 TN
@@ -695,7 +695,7 @@ ZW
 7
 7
 
-1
+a
 
 6
 
