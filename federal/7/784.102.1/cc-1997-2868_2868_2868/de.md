@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Verordnung vom 6. Oktober 1997 über Frequenzmanagement und Funkkonzessionen (FKV)"
 short: "FKV"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20020701-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Frequenzmanagement und Funkkonzessionen
 (FKV)
-vom 6. Oktober 1997 (Stand am 30. Juli 2002)
+vom 6. Oktober 1997 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 22 Absatz 3, 24 Absatz 2, 26 Absatz 2, 62 und 64 des Fernmeldegesetzes vom 30. April 19971 (FMG),2
@@ -43,7 +43,6 @@ Werden mittels der Frequenznutzung Rundfunkprogramme drahtlos verbreitet oder
 weiterverbreitet, so bleiben abweichende Bestimmungen des Bundesgesetzes vom
 21. Juni 19916 über Radio und Fernsehen und der Radio- und Fernsehverordnung
 vom 6. Oktober 19977 vorbehalten.
-
 4
 
 Erfasst wird insbesondere die Benützung von:
@@ -116,7 +115,6 @@ durch ein oder mehrere Systeme unter genau festgelegten Bedingungen.
 Das Bundesamt für Kommunikation (Bundesamt) erstellt den nationalen Frequenzzuweisungsplan und unterbreitet diesen der Kommunikationskommission (Kommission) zur Genehmigung.
 
 3
-
 Der Frequenzzuweisungsplan basiert auf dem Internationalen Radioreglement9 sowie auf anderen internationalen Vereinbarungen. Militärische Bedürfnisse werden
 angemessen berücksichtigt.
 4
@@ -145,11 +143,9 @@ Frequenzverteilung
 Die Frequenzverteilung (Allotment) beinhaltet die Aufnahme einer bezeichneten
 Frequenz oder eines bezeichneten Frequenzbereiches in einen im Rahmen einer
 Vereinbarung angenommenen Plan zwecks Nutzung durch einen oder mehrere Frequenznutzerinnen oder -nutzer in einem oder mehreren Ländern oder geographischen Gebieten unter genau festgelegten Bedingungen.
-
 2
 
 Das Bundesamt erstellt im Rahmen internationaler Vereinbarungen nationale Frequenzverteilungspläne.
-
 Art. 5
 
 Frequenzzuteilung
@@ -288,13 +284,14 @@ Identifikation von Aussendungen
 1
 
 Alle Aussendungen mit Ausnahme derjenigen nach Artikel 22 Absatz 2 des FMG
-müssen zum Zwecke der technischen Kontrolle identifiziert werden können.
-Aussendungen mit irreführender oder falscher Identifikation sind verboten.
+müssen zum Zwecke der technischen Kontrolle identifiziert werden können. Aussendungen mit irreführender oder falscher Identifikation sind verboten.
 
 2
+
 Wickelt die Konzessionärin ihren Funkverkehr nicht in offener Sprache ab oder
 überträgt sie Daten oder digitalisierte Sprache, so bestimmt die Konzessionsbehörde
 im Einzelfall, wie die Identifikation erfolgen muss.
+
 3
 
 Ist die Identifikation nicht anders oder nur mit unverhältnismässigem Aufwand
@@ -314,8 +311,8 @@ Die Konzessionsbehörde legt die für die Benützung der Funkanlage notwendigen
 Parameter fest.
 
 2
-Die Konzessionärin darf diese Parameter nur mit Bewilligung der Konzessionsbehörde ändern.
 
+Die Konzessionärin darf diese Parameter nur mit Bewilligung der Konzessionsbehörde ändern.
 Art. 13
 
 Funktechnische Netzbeschriebe
@@ -351,7 +348,6 @@ SR 0.784.403
 5
 
 784.102.1
-
 Art. 16
 1
 
@@ -494,7 +490,6 @@ Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2725).
 7
 
 784.102.1
-
 b.
 
 Fernmeldeverkehr
@@ -503,29 +498,25 @@ die Benützung von beweglichen Flug-, See- oder Rheinfunkanlagen sowie
 für Radaranlagen auf Binnenschiffen.
 
 3. Abschnitt: Amateurfunkkonzession
-Art. 23
+Art. 2319
 
 Inhalt
 
-1
+1 Die Amateurfunkkonzession CEPT und die Amateurfunkkonzessionen 1 und 2
 
-Die Amateurfunkkonzession 1 berechtigt die Konzessionärin, eine Funkanlage auf
-den Frequenzbändern des Amateurfunks in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie, Faksimile und Fernsehen zu benützen.
+berechtigen die Konzessionärin, eine Funkanlage auf den Frequenzbändern des
+Amateurfunks in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio,
+Radiotelefonie, Faksimile und Fernsehen zu benützen.
+2 Die Amateurfunkkonzession 3 berechtigt die Konzessionärin, eine Funkanlage auf
 
-2 Die Amateurfunkkonzession 2 berechtigt die Konzessionärin, eine Funkanlage auf
+den Frequenzbändern 144–146 MHz und 430–440 MHz in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie und Faksimile zu benützen.
+3 Die
 
-den Frequenzbändern des Amateurfunks über 30 MHz in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie, Faksimile und Fernsehen zu
-benützen.19
-3
-
-Die Amateurfunkkonzession 3 berechtigt die Konzessionärin, eine Funkanlage auf
-den Frequenzbändern 144–146 MHz und 430–440 MHz in den Betriebsarten Fernschreiben, Packet Radio, Radiotelefonie und Faksimile zu benützen.20
-
-4 Die Spitzenleistung beim Senderausgang darf für die Amateurfunkkonzessionen 1
-
-und 2 höchstens 1000 Watt und für die Amateurfunkkonzession 3 höchstens 25 Watt
-betragen.21
+Spitzenleistung beim Senderausgang darf für die Amateurfunkkonzession
+CEPT und die Amateurfunkkonzessionen 1 und 2 höchstens 1000 Watt und für die
+Amateurfunkkonzession 3 höchstens 25 Watt betragen.
 Art. 24
+
 1
 
 Besondere Voraussetzungen
@@ -536,18 +527,13 @@ Die Konzession wird natürlichen Personen und Amateurfunkvereinen erteilt.
 
 Für die Benützung unbedienter Funkanlagen wird die Konzession nur Amateurfunkvereinen erteilt.
 
-3
+3 Natürliche Personen, die eine Amateurfunkkonzession erwerben wollen, müssen
 
-Natürliche Personen, die eine Amateurfunkkonzession erwerben wollen, müssen
 einen der folgenden Fähigkeitsausweise besitzen:
-a.
-
-für die Amateurfunkkonzession 1 den Radiotelegrafistenausweis für Funkamateure;
-
-b.
-
-für die Amateurfunkkonzession 2 den Radiotelegrafisten- oder den Radiotelefonistenausweis für Funkamateure;
-
+a.20 für die Amateurfunkkonzession CEPT den Fähigkeitsausweis für den Amateurfunk, den Radiotelegrafistenausweis oder den Radiotelefonistenausweis
+für den Amateurfunk;
+b.21 für die Amateurfunkkonzession 3 den Fähigkeitsausweis für den Amateurfunk, den Radiotelegrafistenausweis, den Radiotelefonistenausweis oder den
+Einsteigerausweis für Funkamateurinnen und Funkamateure.
 c.22 für die Amateurfunkkonzession 3 den Radiotelegrafistenausweis, den Radiotelefonistenausweis oder den Einsteigerausweis für Funkamateure.
 4
 
@@ -561,9 +547,9 @@ ausländischer Fähigkeitsausweise.
 
 8
 
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 3020).
-Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1088).
-Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4773).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4773).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4773).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 
 Frequenzmanagement und Funkkonzessionen
@@ -615,11 +601,9 @@ Empfängt die Konzessionärin Informationen eines Funkamateurs, die für einen a
 Die Benützung in Luftfahrzeugen ist mit Zustimmung des Luftfahrzeugführers in
 allen Höhen erlaubt.
 
-5
+5 Die Funkanlage der Inhaberin oder des Inhabers einer Amateurfunkkonzession
 
-Die Funkanlage der Inhaberin oder des Inhabers einer Amateurfunkkonzession 1
-oder 2 darf ohne Zustimmung der Konzessionsbehörde geändert werden.23
-
+CEPT oder einer Amateurfunkkonzession 1 oder 2 darf ohne Zustimmung der Konzessionsbehörde geändert werden.23
 6 Inhaberinnen und Inhaber einer Amateurfunkkonzession 3 dürfen nur im Handel
 
 erhältliche Funkanlagen betreiben. Anpassungen an diesen Geräten sind zulässig,
@@ -643,13 +627,12 @@ b.
 
 ein Schaltschema der nicht industriell gefertigten Sender und Empfänger.
 
-Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1088).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4773).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1088).
 
 9
 
 784.102.1
-
 Art. 29
 
 Fernmeldeverkehr
@@ -767,11 +750,11 @@ Zusammenarbeit mit anderen Stellen
 Wo notwendig und sinnvoll, arbeiten die zuständigen zivilen Stellen unter sich
 oder mit militärischen Stellen zusammen, insbesondere bei der Identifizierung von
 Störquellen.
+
 2
 
 Der ausschliesslich militärisch genutzte Bereich des Frequenzspektrums wird für
 militärische Nutzungen durch militärische Stellen kontrolliert.
-
 Art. 39
 
 Aufhebung bisherigen Rechts
@@ -823,12 +806,11 @@ Die bisherige Leitungskonzession nach Artikel 51 der Fernmelde-Konzessionsverord
 
 b.
 
-Die bisherige Funk-Installationskonzession nach Artikel 49 der FernmeldeKonzessionsverordnung vom 25. März 199230 wird mit Inkrafttreten der
-vorliegenden Verordnung ersetzt durch die Funkkonzession für Vorführungen.
+Die bisherige Funk-Installationskonzession nach Artikel 49 der FernmeldeKonzessionsverordnung vom 25. März 1992 wird mit Inkrafttreten der vorliegenden Verordnung ersetzt durch die Funkkonzession für Vorführungen.
 
 c.
 
-Die Konzession für Hausinstallationen nach Artikel 22 der Fernmelde-Konzessionsverordnung vom 25. März 199231 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
+Die Konzession für Hausinstallationen nach Artikel 22 der Fernmelde-Konzessionsverordnung vom 25. März 1992 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
 
 Art. 43
 
@@ -840,14 +822,10 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 27
 28
 29
-30
-31
 
 12
 
 [AS 1992 1093, 1993 2795, 1994 1764 1932, 1995 1212 3546 5500]
 [AS 1992 889, 1995 3548]
 SR 747.201.1
-[AS 1992 873, 1993 2548, 1995 747 5239]
-[AS 1992 873, 1993 2548, 1995 747 5239]
 [AS 1992 873, 1993 2548, 1995 747 5239]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication (OGC)"
 short: "OGC"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20020701-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 784.102.1
 
 (OGC)
-du 6 octobre 1997 (Etat le 30 juillet 2002)
+du 6 octobre 1997 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 22, al. 3, 24, al. 2, 26, al. 2, 62 et 64 de la loi du 30 avril 1997 sur les
@@ -36,6 +36,7 @@ Objet de l’ordonnance
 1
 
 La présente ordonnance règle l’utilisation du spectre des fréquences et les concessions octroyées pour l’utilisation des fréquences.
+
 2
 Si des fréquences sont utilisées pour fournir des services de télécommunication
 soumis à concession, les dispositions contraires de l’ordonnance du 31 octobre 2001
@@ -48,30 +49,24 @@ du 21 juin 1991 et de l’ordonnance du 6 octobre 1997 sur la radio et la télé
 demeurent réservées.
 4
 
-1
-2
-3
-4
-5
-6
-
 La présente réglementation s’applique notamment à l’utilisation:
 a.
 
 d’installations de radiocommunication situées sur le territoire et dans
 l’espace aérien suisses;
 
-b.
-
-d’installations de radiocommunication au moyen desquelles des services de
-télécommunication sont fournis en Suisse à partir du territoire d’un Etat
-étranger, conformément à un accord international;
-
+RO 1997 2868
+1
 RS 784.10
+2
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2121).
+3
 RS 784.40
+4
 RS 784.101.1
+5
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001 (RO 2001 2725).
+6
 RS 784.401
 
 1
@@ -79,6 +74,12 @@ RS 784.401
 784.102.1
 
 Télécommunications
+
+b.
+
+d’installations de radiocommunication au moyen desquelles des services de
+télécommunication sont fournis en Suisse à partir du territoire d’un Etat
+étranger, conformément à un accord international;
 
 c.
 
@@ -113,30 +114,21 @@ Plan d’attribution des fréquences
 
 1
 
-Le plan d’attribution des fréquences résulte de l’attribution (allocation) de certaines bandes de fréquences pour l’utilisation à une ou plusieurs fins (services) ou par
-un ou plusieurs systèmes selon des conditions spécifiées.
-2
+Le plan d’attribution des fréquences résulte de l’attribution (allocation) de certaines
+bandes de fréquences pour l’utilisation à une ou plusieurs fins (services) ou par un
+ou plusieurs systèmes selon des conditions spécifiées.
 
+2
 L’Office fédéral de la communication (office) établit le plan national d’attribution
 des fréquences et le soumet à la Commission de la communication (commission)
 pour approbation.
-
 3
 
 Le plan d’attribution des fréquences est fondé sur le règlement des radiocommunications du 21 décembre 19598 et sur d’autres accords internationaux. Les besoins de
 l’armée sont pris en considération de manière adéquate.
 4
-
 Le plan est régulièrement adapté et est rendu accessible au public de manière appropriée.
-Art. 4
 
-Allotissement des fréquences
-
-1
-
-L’allotissement des fréquences (allotment) est l’inscription d’une fréquence ou
-d’une bande de fréquences déterminée dans un plan adopté dans le cadre d’un accord, aux fins de son utilisation par un ou plusieurs utilisateurs dans un ou plusieurs
-pays ou zones géographiques et selon des conditions spécifiées.
 7
 8
 
@@ -147,12 +139,21 @@ RS 0.784.403
 
 Gestion des fréquences et concessions de radiocommunication
 
+Art. 4
+
 784.102.1
 
+Allotissement des fréquences
+
+1
+
+L’allotissement des fréquences (allotment) est l’inscription d’une fréquence ou
+d’une bande de fréquences déterminée dans un plan adopté dans le cadre d’un accord, aux fins de son utilisation par un ou plusieurs utilisateurs dans un ou plusieurs
+pays ou zones géographiques et selon des conditions spécifiées.
 2
+
 L’office établit les plans nationaux d’allotissement des fréquences dans le cadre
 d’accords internationaux.
-
 Art. 5
 
 Assignation des fréquences
@@ -160,14 +161,18 @@ Assignation des fréquences
 1
 
 L’assignation des fréquences (assignment) est l’affectation d’une fréquence de radiocommunication aux fins de son utilisation au moyen d’une installation de radiocommunication selon des conditions spécifiées.9
+
 2
 
 L’office assigne les fréquences aux utilisateurs en fonction du plan d’attribution
 des fréquences et des plans d’allotissement des fréquences.
+
 3
+
 L’organe militaire compétent et l’Office fédéral de l’aviation civile assignent aux
 utilisateurs les fréquences qui leur sont attribuées, sur la base du plan d’attribution
 des fréquences et des plans d’allotissement des fréquences.
+
 4
 
 S’agissant des bandes de fréquences attribuées en commun à l’armée et au secteur
@@ -181,7 +186,6 @@ Classes de fréquences
 1
 
 Les fréquences exclusives sont assignées à un concessionnaire unique dans un domaine d’utilisation spécifié (classe de fréquences 1).
-
 2
 
 Les fréquences communes sont assignées à un nombre limité de concessionnaires
@@ -189,10 +193,20 @@ dans un domaine d’utilisation spécifié (classe de fréquences 2).
 3
 
 Les fréquences collectives sont assignées à un nombre indéterminé de concessionnaires dans un domaine d’utilisation spécifié (classe de fréquences 3).
-
 4
 
 L’assignation dépend du degré de sécurité requis en matière d’appel et de transmission.
+
+9
+
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
+(RO 1999 376).
+
+3
+
+784.102.1
+
+Télécommunications
 
 Chapitre 3
 Section 1
@@ -213,20 +227,8 @@ L’utilisation des fréquences jusqu’à 3000 GHz nécessite une concession.
 L’utilisation des fréquences par l’administration civile des forces armées ou celle
 de la protection civile dans le cadre de leurs tâches normales ne constitue pas une
 utilisation des fréquences au sens de l’art. 22, al. 2, LTC.
-
-9
-
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
-(RO 1999 376).
-
-3
-
-784.102.1
-
 Art. 8
 1
-
-Télécommunications
 
 Exceptions
 
@@ -248,8 +250,8 @@ e.
 les installations de radiocommunication utilisées exclusivement pour les appels d’urgence sur les fréquences qui leur sont assignées.
 
 2 L’office détermine les fréquences collectives conformément à l’al. 1, let. a, les
-fréquences exclusives conformément à l’al. 1, let. c, d et e.13
 
+fréquences exclusives conformément à l’al. 1, let. c, d et e.13
 Art. 9
 
 Vérification
@@ -257,28 +259,6 @@ Vérification
 1
 
 L’office peut vérifier les installations de radiocommunication qui, selon les indications de l’exploitant, ne sont pas soumises au régime de la concession.
-2
-
-Il vérifie les installations utilisées à des fins militaires et de protection civile après
-entente avec les autorités compétentes.
-3
-
-L’exploitant de l’installation doit accorder à l’office l’accès aux installations.
-
-Art. 10
-
-Identification des émissions
-
-1
-
-A l’exception de celles qui sont prévues par l’art. 22, al. 2, LTC, toute émission
-doit être identifiée aux fins du contrôle technique. Les émissions comportant une
-identification fausse ou prêtant à confusion sont interdites.
-2
-
-Si le concessionnaire n’effectue pas ses communications radio en clair, ou s’il
-transmet des données ou de la parole en mode numérique, l’autorité concédante fixe
-au cas par cas la manière de procéder à l’identification.
 
 10
 11
@@ -293,13 +273,36 @@ Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1
 (RO 1999 376).
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er fév. 1999
 (RO 1999 376).
-Introduit par le ch. I de l’O du 14 déc. 1998 (RO 1999 376). Nouvelle teneur selon le ch.
-I de l'O du 14 juin 2002 (RO 2002 2121).
+Introduit par le ch. I de l’O du 14 déc. 1998 (RO 1999 376). Nouvelle teneur selon le ch. I
+de l’O du 14 juin 2002 (RO 2002 2121).
 
 Gestion des fréquences et concessions de radiocommunication
 
 784.102.1
 
+2
+
+Il vérifie les installations utilisées à des fins militaires et de protection civile après
+entente avec les autorités compétentes.
+
+3
+
+L’exploitant de l’installation doit accorder à l’office l’accès aux installations.
+
+Art. 10
+
+Identification des émissions
+
+1
+
+A l’exception de celles qui sont prévues par l’art. 22, al. 2, LTC, toute émission
+doit être identifiée aux fins du contrôle technique. Les émissions comportant une
+identification fausse ou prêtant à confusion sont interdites.
+
+2
+Si le concessionnaire n’effectue pas ses communications radio en clair, ou s’il
+transmet des données ou de la parole en mode numérique, l’autorité concédante fixe
+au cas par cas la manière de procéder à l’identification.
 3
 
 Si l’identification n’est pas possible autrement, ou seulement en faisant appel à des
@@ -318,9 +321,9 @@ Utilisation de l’installation de radiocommunication
 
 L’autorité concédante détermine les paramètres nécessaires à l’utilisation de l’installation de radiocommunication.
 2
+
 Le concessionnaire ne peut modifier ces paramètres qu’avec l’autorisation de
 l’autorité concédante.
-
 Art. 13
 
 Descriptifs techniques des réseaux
@@ -330,20 +333,29 @@ Descriptifs techniques des réseaux
 L’office établit un descriptif technique du réseau pour définir les caractéristiques
 techniques et de service, notamment la fréquence, la largeur de bande occupée, la
 puissance de rayonnement, l’emplacement et les heures d’émission dévolus à l’installation.
+
 2
 
 Le descriptif technique fait partie intégrante de toute concession contenant le droit
 d’utiliser le spectre des fréquences de radiocommunication.
 Art. 14
 
-Utilisation de l’installation de radiocommunication à bord
-d’aéronefs
+Utilisation de l’installation de radiocommunication à bord d’aéronefs
 
 Les installations de radiocommunication qui ne sont pas exclusivement prévues pour
 les radiocommunications aéronautiques ou pour le système de correspondance publique mobile de ou vers des aéronefs au sens du règlement des radiocommunications du 21 décembre 195914, ne peuvent être utilisées à bord d’un aéronef qu’avec
 l’autorisation de l’autorité concédante et uniquement jusqu’à une altitude de vol de
 300 m. Les dispositions sur les concessions de radioamateurs demeurent réservées.
+14
+
+RS 0.784.403
+
+5
+
+784.102.1
 Art. 15
+
+Télécommunications
 
 Prévention des perturbations
 
@@ -357,19 +369,8 @@ Perturbations des télécommunications ou de la radiodiffusion
 Sur demande, l’office tente de découvrir l’origine d’une perturbation.
 
 2
-
 S’il s’avère que la cause de la perturbation réside dans le fait que l’installation perturbée ou perturbatrice ne correspond pas au niveau actuel de la technique ou qu’elle
 n’a pas été utilisée selon les prescriptions en vigueur, l’office prélève auprès de l’exploitant ou du concessionnaire un émolument pour les frais de recherche.
-14
-
-RS 0.784.403
-
-5
-
-784.102.1
-
-Télécommunications
-
 3
 Si l’installation correspond au niveau actuel de la technique, l’office décide des
 mesures à prendre. Si l’installation perturbée ne correspond pas au niveau actuel de
@@ -381,18 +382,33 @@ Procédure d’octroi d’une concession
 
 Art. 17
 1
+
 Si une concession de radiocommunication est demandée en vue de fournir des services de télécommunication, les dispositions de l’ordonnance sur les services de télécommunication sont applicables.
+
 2
 
 Si une concession de radiocommunication est demandée en vue de diffuser ou rediffuser des programmes de radio ou de télévision, les dispositions de la loi fédérale
 du 21 juin 1991 et de l’ordonnance du 6 octobre 1997 sur la radio et la télévision15
 sont applicables.
 3
+
 Toute personne requérant une concession doit le faire en déposant une demande
 écrite auprès de l’autorité concédante.
+
 4
+
 Le requérant ne peut pas utiliser l’installation de radiocommunication avant que la
 concession ne lui soit octroyée.
+
+15
+
+6
+
+RS 784.401
+
+Gestion des fréquences et concessions de radiocommunication
+
+784.102.1
 
 Chapitre 4
 Concessions excluant la fourniture de services de télécommunication
@@ -407,29 +423,19 @@ Obligations du concessionnaire
 Le concessionnaire ne peut utiliser l’installation de radiocommunication que pour
 ses propres besoins et doit éviter que des personnes non autorisées l’utilisent.
 2
+
 Il ne peut utiliser le spectre des fréquences que dans le respect des principes de
 gestion rationnelle des fréquences.
 3
 
-Il ne peut utiliser les fréquences assignées par l’autorité concédante que
-lorsqu’elles sont libres.
+Il ne peut utiliser les fréquences assignées par l’autorité concédante que lorsqu’elles sont libres.
 
 4
+
 Il doit renseigner gratuitement l’autorité concédante dans toute affaire relative à la
 concession.
-
-15
-
-6
-
-RS 784.401
-
-Gestion des fréquences et concessions de radiocommunication
-
 Art. 19
 1
-
-784.102.1
 
 Utilisation par des tiers
 
@@ -473,7 +479,18 @@ Art. 2017
 Contenu
 
 La concession de radiocommunication à usage professionnel habilite le concessionnaire à utiliser une installation de radiocommunication aux fins définies dans la concession. L’installation est désignée dans la concession.
+16
+17
+
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001 (RO 2001 2725).
+
+7
+
+784.102.1
 Art. 21
+
+Télécommunications
 
 Révocation en cas de non-utilisation
 
@@ -485,10 +502,6 @@ Dispositions spéciales pour les radiocommunications aériennes et
 maritimes et la navigation intérieure
 
 L’office détermine les conditions particulières applicables à:
-
-16
-17
-
 a.
 
 l’utilisation d’installations de radiocommunication à bord d’un navire, d’un
@@ -499,38 +512,29 @@ b.
 l’utilisation d’installations de radiocommunication mobiles aéronautiques,
 maritimes ou à bord de bateaux naviguant sur le Rhin ainsi qu’aux installations de radar à bord de bateaux naviguant dans les eaux intérieures.
 
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2001 (RO 2001 2725).
-
-7
-
-784.102.1
-
-Télécommunications
-
 Section 2
 
 Concession de radioamateur
 
-Art. 23
+Art. 2318
 
 Teneur
 
-1
+1 La concession de radioamateur CEPT ainsi que les concessions de radioamateur 1
 
-La concession de radioamateur 1 autorise son titulaire à utiliser une installation de
-radiocommunication sur les bandes de fréquences réservées aux radioamateurs en
-opérant en mode télégraphie par code Morse, téléimprimeur, transmission de données par paquets, téléphonie, télécopie ou télévision.
-2 La concession de radioamateur 2 autorise son titulaire à utiliser une installation de
-radiocommunication sur les bandes de fréquences supérieures à 30 MHz réservées
-aux radioamateurs en opérant en mode télégraphie par code Morse, téléimprimeur,
-transmission de données par paquets, téléphonie, télécopie ou télévision.18
-3 La concession de radioamateur 3 autorise son titulaire à utiliser une installation de
-radiocommunication sur les bandes de fréquences 144–146 MHz et 430–440 MHz
-en opérant en mode téléimprimeur, transmission de données par paquets, téléphonie
-ou télécopie.19
-4 La puissance de crête de l’émetteur ne doit pas dépasser 1000 watts pour les concessions de radioamateur 1 et 2, et 25 watts pour la concession de radioamateur 3.20
+et 2 autorisent leur titulaire à utiliser une installation de radiocommunication sur les
+bandes de fréquences réservées aux radioamateurs en opérant en mode télégraphie
+par code Morse, téléimprimeur, transmission de données par paquets, téléphonie,
+télécopie ou télévision.
+2 La concession de radioamateur 3 autorise son titulaire à utiliser une installation de
 
+radiocommunication sur les bandes de fréquences 144 à 146 MHz et 430 à 440 MHz
+en opérant en mode télégraphie par code Morse, téléimprimeur, transmission de
+données par paquets, téléphonie ou télécopie.
+3 La puissance de crête de l’émetteur ne doit pas dépasser 1000 watts pour la conces-
+
+sion de radioamateur CEPT et pour les concessions de radioamateur 1 et 2, et
+25 watts pour la concession de radioamateur 3.
 Art. 24
 
 Conditions spéciales
@@ -540,21 +544,27 @@ Conditions spéciales
 La concession de radioamateur est octroyée à des personnes physiques et à des associations de radioamateurs.
 2
 
-La concession autorisant l’utilisation d’une installation de radiocommunication
-non desservie n’est octroyée qu’à des associations de radioamateurs.
+La concession autorisant l’utilisation d’une installation de radiocommunication non
+desservie n’est octroyée qu’à des associations de radioamateurs.
+
 3
 
 Les personnes physiques qui veulent obtenir une concession de radioamateur doivent être titulaires de l’un des certificats de capacité suivants:
-a.
 
-pour la concession de radioamateur 1, le certificat de radiotélégraphiste pour
-radioamateurs;
+18
 
-b.
+8
 
-pour la concession de radioamateur 2, le certificat de radiotélégraphiste ou
-de radiotéléphoniste pour radioamateurs;
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2003 (RO 2003 4773).
 
+Gestion des fréquences et concessions de radiocommunication
+
+784.102.1
+
+a.19 pour la concession de radioamateur CEPT, le certificat de capacité, le certificat de radiotélégraphiste ou le certificat de radiotéléphoniste pour radioamateurs;
+b.20 pour la concession de radioamateur 3, le certificat de capacité, le certificat de
+radiotélégraphiste, le certificat de radiotéléphoniste ou le certificat novice
+pour radioamateurs.
 c.21 pour la concession de radioamateur 3, le certificat de radiotélégraphiste, le
 certificat de radiotéléphoniste ou le certificat novice pour radioamateurs.
 4
@@ -566,23 +576,7 @@ Art. 25
 Bandes de fréquences et adjonctions à l’indicatif d’appel
 
 L’office détermine les bandes de fréquences, les modes d’utilisation et les adjonctions à l’indicatif d’appel disponibles pour les communications des radioamateurs.
-18
-19
-20
-21
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 3020).
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
-Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
-
-Gestion des fréquences et concessions de radiocommunication
-
 Art. 26
-
-784.102.1
 
 Puissance de crête de l’émetteur
 
@@ -596,6 +590,7 @@ Utilisation de l’installation de radiocommunication
 
 Le concessionnaire ne peut utiliser son installation de radiocommunication que
 pour transmettre des informations de nature technique portant sur des essais d’émission et de réception ainsi que pour des communications personnelles et des communications en cas de détresse.
+
 2
 
 Ne sont pas admises:
@@ -619,11 +614,31 @@ radioamateur, il a le droit de les retransmettre à ce dernier.
 
 L’utilisation dans des aéronefs est autorisée à toutes les altitudes de vol si le pilote
 y consent.
-5 L’installation de radiocommunication du titulaire d’une concession de radioamateur 1 ou 2 peut être modifiée sans l’accord de l’autorité concédante.22
-6 Le titulaire d’une concession de radioamateur 3 ne peut exploiter que des installations de radiocommunication en vente dans le commerce. Des adaptations peuvent
+5 L’installation de radiocommunication du titulaire d’une concession de radioama-
+
+teur CEPT ou d’une concession de radioamateur 1 ou 2 peut être modifiée sans
+l’accord de l’autorité concédante.22
+19
+20
+21
+22
+
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2003 (RO 2003 4773).
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2003 (RO 2003 4773).
+Introduite par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2003 (RO 2003 4773).
+
+9
+
+784.102.1
+
+Télécommunications
+
+6 Le titulaire d’une concession de radioamateur 3 ne peut exploiter que des installa-
+
+tions de radiocommunication en vente dans le commerce. Des adaptations peuvent
 être réalisées sur ces appareils, à condition qu’elles ne concernent pas la partie
 émettrice.23
-
 Art. 28
 
 Documentation concernant l’installation de radiocommunication
@@ -644,19 +659,7 @@ Art. 29
 Enregistrements des communications radio
 
 L’autorité concédante peut exiger du concessionnaire qu’il effectue des enregistrements de ses communications radio.
-22
-23
-
-Nouvelle teneur selon le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
-Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
-
-9
-
-784.102.1
-
 Art. 30
-
-Télécommunications
 
 Installation de radiocommunication d’une association de radioamateurs
 
@@ -686,6 +689,7 @@ Teneur
 
 La concession d’essai de radiocommunication autorise son titulaire à utiliser une
 installation de radiocommunication à titre d’essai.
+
 2
 
 L’installation est décrite dans la concession.
@@ -695,7 +699,18 @@ L’installation est décrite dans la concession.
 Les essais de radiocommunication aux fins d’évaluation de nouveaux services de
 télécommunication ne sont autorisés que dans un cadre spatio-temporel et pour un
 nombre de clients déterminés par l’autorité concédante.
+
+23
+
+10
+
+Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1088).
+
+Gestion des fréquences et concessions de radiocommunication
+
 Art. 33
+
+784.102.1
 
 Conditions particulières
 
@@ -709,8 +724,8 @@ Obligations particulières du concessionnaire
 
 La réalisation des essais au sens de l’art. 32, al. 3, doit faire l’objet d’un procèsverbal qui renseigne sur le but, le mode d’exécution ainsi que le début et la fin de
 l’essai.
-2
 
+2
 Le procès-verbal doit être conservé et tenu à la disposition de l’autorité concédante
 pendant trois ans.
 
@@ -721,13 +736,8 @@ Art. 35
 
 La concession de radiocommunication pour des présentations autorise le concessionnaire à utiliser, dans un cadre spatio-temporel déterminé, des installations de
 radiocommunication en vue d’en vérifier les fonctions ou d’en présenter le fonctionnement à des tiers.
-10
-
-Gestion des fréquences et concessions de radiocommunication
-
-784.102.1
-
 2
+
 Celui qui veut utiliser une installation de radiocommunication au sens de l’al. 1
 pour laquelle un certificat de capacité est exigé, doit être titulaire du certificat approprié.
 
@@ -737,11 +747,17 @@ Concession de radiocommunication à usage général
 
 Art. 36
 1
-
 La concession de radiocommunication à usage général autorise son titulaire à participer à la radiotéléphonie et à la radiocommunication de données à courte distance
 avec trois installations de radiocommunication à usage général au plus.
 2
+
 L’office détermine les bandes de fréquences à utiliser et les autres détails techniques.
+
+11
+
+784.102.1
+
+Télécommunications
 
 Chapitre 5
 
@@ -754,7 +770,6 @@ Exécution
 1
 
 L’office est chargé de l’exécution de la présente ordonnance; il édicte les dispositions nécessaires.
-
 2
 
 Il est habilité à conclure des accords internationaux portant sur des questions techniques ou administratives qui relèvent du champ d’application de la présente ordonnance. Il collabore avec des administrations des télécommunications étrangères.
@@ -764,21 +779,17 @@ Collaboration avec d’autres organes
 
 1
 
-Si cela est nécessaire et utile, les organes civils compétents collaborent entre eux
-ou avec les organes militaires, en particulier pour identifier les sources de perturbations.
+Si cela est nécessaire et utile, les organes civils compétents collaborent entre eux ou
+avec les organes militaires, en particulier pour identifier les sources de perturbations.
 2
-
 La gamme de fréquences utilisée exclusivement par les forces armées est contrôlée
 par des organes militaires.
+
 Art. 39
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-24
-25
-
 a.
 
 l’ordonnance du 25 mars 199224 sur les concessions en matière de télécommunications;
@@ -788,18 +799,9 @@ b.
 l’ordonnance du DFTCE du 31 mars 199225 sur les concessions en matière
 de télécommunications;
 
-[RO 1992 873, 1993 2548, 1995 747 5239]
-[RO 1992 1093, 1993 2795, 1994 1764 1932, 1995 1212 3546 5500]
-
-11
-
-784.102.1
-
-Télécommunications
+c.
 
 l’ordonnance du 25 mars 199226 sur les examens en matière de télécommunications et de radiodiffusion.
-
-c.
 
 Art. 40
 
@@ -809,7 +811,26 @@ L’ordonnance du 8 novembre 1978 sur la navigation intérieure27 est modifiée
 comme suit:
 Art. 13328, 1er al.
 Abrogé
+
+24
+25
+26
+27
+28
+
+12
+
+[RO 1992 873, 1993 2548, 1995 747 5239]
+[RO 1992 1093, 1993 2795, 1994 1764 1932, 1995 1212 3546 5500]
+[RO 1992 889, 1995 3548]
+RS 747.201.1
+Cet art. a actuellement une nouvelle teneur.
+
+Gestion des fréquences et concessions de radiocommunication
+
 Art. 41
+
+784.102.1
 
 Demandes de concession en suspens
 
@@ -843,14 +864,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-26
-27
-28
 29
 
-12
-
-[RO 1992 889, 1995 3548]
-RS 747.201.1
-Cet art. a actuellement une nouvelle teneur.
 [RO 1992 873, 1993 2548, 1995 747 5239]
+
+13
+
+784.102.1
+
+14
+
+Télécommunications
