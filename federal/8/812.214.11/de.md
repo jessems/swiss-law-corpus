@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20040401-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Schweizerischen Heilmittelinstituts
 
 812.214.11
 
-vom 9. November 2001 (Stand am 24. Februar 2004)
+vom 9. November 2001 (Stand am 8. Juni 2004)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20001
@@ -31,26 +31,24 @@ a.
 Pharmacopoea Europaea, 4. Ausgabe (Ph. Eur. 4), vom Mai 20013, Nachtrag
 4.1 zur Pharmacopoea Europaea vom Juli 20013, Nachtrag 4.2 zur Pharmacopoea Europaea vom November 20013, Nachtrag 4.3 zur Pharmacopoea
 Europaea vom Januar 20023, Nachtrag 4.4 zur Pharmacopoea Europaea vom
-März 20023, Nachtrag 4.5 zur Pharmacopoea Europaea vom Juni 20024,
-Nachtrag 4.6 zur Pharmacopoea Europaea vom November 20024 und Nachtrag 4.7 zur Pharmacopoea Europaea vom März 20034;
+März 20023, Nachtrag 4.5 zur Pharmacopoea Europaea vom Juni 20023,
+Nachtrag 4.6 zur Pharmacopoea Europaea vom November 20024, Nachtrag
+4.7 zur Pharmacopoea Europaea vom März 20034 und Nachtrag 4.8 zur
+Pharmacopoea Europaea vom Juni 20034;
 
 b.
 
 Pharmacopoea Helvetica, 9. Ausgabe (Ph. Helv. 9), vom November 20025,
-Supplement 9.1 zur Pharmacopoea Helvetica vom April 20035 und Supplement 9.2 zur Pharmacopoea Helvetica vom Oktober 20035.
-
-Art. 2
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+Supplement 9.1 zur Pharmacopoea Helvetica vom April 20035, Supplement
+9.2 zur Pharmacopoea Helvetica vom Oktober 20035 und Supplement 9.3
+zur Pharmacopoea Helvetica vom April 20045.
 
 AS 2001 3008
 1
 SR 812.21
 2
-Fassung gemäss Ziff. I der V des Instituts vom 12. Febr. 2004, in Kraft seit 1. April 2004
-(AS 2004 1033).
+Fassung gemäss Ziff. I der V des Instituts vom 19. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2759).
 3
 Sie werden im Original vom Europarat herausgegeben. Die französische Originalausgabe
 und die deutsche Fassung können beim BBL Vertrieb Publikationen, 3003 Bern, zu den in
@@ -72,7 +70,12 @@ werden.
 1
 
 812.214.11
-
-2
+Art. 2
 
 Heilmittel
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+2
