@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2003-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030923-de-pdf-a.pdf"
+version: "2003-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031021-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über den internationalen Handel mit Rohdiamanten
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 30. September 2003)
+vom 29. November 2002 (Stand am 28. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -222,7 +222,7 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 5
 
 [AS 1999 151, 2000 187 Art. 21 Ziff. 14, 2001 3583, 2002 1947 3957. AS 2003 133]
-SR 946.209. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 946.209. Dieser Art. ist heute aufgehoben.
 
 3
 
@@ -239,6 +239,7 @@ Armenien
 Australien
 Belarus
 Botswana
+Bulgarien
 China
 Côte d’Ivoire (Elfenbeinküste)
 Demokratische Republik Kongo
@@ -253,8 +254,9 @@ Kroatien
 Laos
 Lesotho
 Libanon
-Mauritius
+Malaysia
 
+Mauritius
 Namibia
 Polen
 Republik Kongo
@@ -283,5 +285,5 @@ Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 4
 
 Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
-durch Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260) und vom 22. Sept. 2003
-(AS 2003 3493).
+gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003 (AS
+2003 3493) und 20. Okt. 2003 (AS 2003 3771).
