@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Verordnung des BLW vom 12. Januar 2000 über die Festlegung von Perioden und Fristen sowie die Freigabe von Zollkontingentsteilmengen für die Einfuhr von frischem Gemüse, frischem Obst und von frischen Schnittblumen (VEAGOG-Freigabeverordnung)"
 lang: "de"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20010301-de-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20041101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,12 @@ Verordnung des BLW
 von Zollkontingentsteilmengen für die Einfuhr von frischem Gemüse,
 frischem Obst und von frischen Schnittblumen
 (VEAGOG-Freigabeverordnung)
-vom 12. Januar 2000 (Stand am 27. Februar 2001)
+vom 12. Januar 2000 (Stand am 26. Oktober 2004)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 19 der Verordnung vom 7. Dezember 19981 über die Einfuhr
 und die Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG),
 verordnet:
-
 Art. 1
 
 Geltungsbereich
@@ -35,7 +34,8 @@ Art. 2
 Perioden für Einfuhren zum Kontingentszollansatz ohne Freigabe
 von Zollkontingentsteilmengen
 
-Die Perioden für Einfuhren zum Kontingentszollansatz ohne Freigabe von Zollkontingentsteilmengen nach Artikel 4 Absatz 1 Buchstabe b der VEAGOG sind in Anhang 1 festgelegt.
+Die Perioden für Einfuhren zum Kontingentszollansatz ohne Freigabe von Zollkontingentsteilmengen nach Artikel 4 Absatz 1 Buchstabe b der VEAGOG sind in
+Anhang 1 festgelegt.
 Art. 3
 
 Freigabe von Zollkontingentsteilmengen
@@ -52,40 +52,39 @@ Fristen für die Meldung der Inlandleistungen
 
 Der Berechtigte meldet seine Inlandleistung nach Artikel 6 Absatz 1 Buchstabe a der
 VEAGOG innerhalb der folgenden Frist:
-a.
-
-bei Tomaten und Gurken, die in der Zeit vom 1. Januar bis zum 31. Dezember übernommen wurden, bis zum 31. Januar der Kontingentsperiode;
 
 AS 2000 394
+1
 SR 916.121.10
+2
 SR 916.01
+3
 Eingefügt durch Ziff. I der V des BLW vom 22. Jan. 2001, in Kraft seit 1. März 2001
 (AS 2001 452).
-
-1
-2
-3
 
 1
 
 916.121.100
 
+Landwirtschaft
+
+a.4 bei Tomaten, Gurken, Setzzwiebeln und Witloof-Zichorien, die in der Zeit
+vom 1. Januar bis zum 31. Dezember übernommen wurden, bis zum
+31. Januar der Kontingentsperiode;
 b.
 
-Art. 5
-
-Landwirtschaft
+Art. 55
 
 bei Äpfeln, die in der Zeit vom 1. September bis zum 31. August übernommen wurden, bis zum 31. Dezember vor Beginn der Kontingentsperiode.
 Frist für die Einreichung von Kaufverträgen
 
-Die Kaufverträge nach Artikel 14 Absatz 4 der VEAGOG müssen bis zum 31. März
-zugestellt werden.
+Die Kaufverträge nach Artikel 14 Absatz 4 Buchstabe b der VEAGOG müssen bis
+zum 31. März zugestellt werden.
 Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des BLW vom 7. Dezember 19984 über die Festlegung von Perioden und die Freigabe von Zollkontingentsteilmengen für die Einfuhr von frischem
+Die Verordnung des BLW vom 7. Dezember 19986 über die Festlegung von Perioden und die Freigabe von Zollkontingentsteilmengen für die Einfuhr von frischem
 Gemüse und frischem Obst wird aufgehoben.
 Art. 7
 
@@ -94,19 +93,22 @@ Inkrafttreten
 Diese Verordnung tritt am 1. März 2000 in Kraft.
 
 4
+5
+6
 
 2
 
+Fassung gemäss Ziff. I der V des BLW vom 12. Okt. 2004 (AS 2004 4393).
+Fassung gemäss Ziff. I der V des BLW vom 12. Okt. 2004 (AS 2004 4393).
 [1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2760 3046 3667.
-AS 2000 394 Art. 6]. Siehe heute die VEAGOG-Freigabeverordnung vom 12. Jan. 2000
-(SR 916.121.100).
+AS 2000 394 Art. 6].
 
 VEAGOG-Freigabeverordnung
 
 916.121.100
-
-Anhang 15
+Anhang 17
 (Art. 2)
+
 Tarifnummer
 
 Periode für Einfuhren zum Kontingentszollansatz
@@ -192,9 +194,10 @@ ohne Freigabe von Zollkontingentsteilmengen
 26.11.–15.12.
 01.01.–10.05.
 
-5
+7
 
-Nach Art. 19 VEAGOG werden die Änderungen dieses Anhangs in der AS nicht veröffentlicht. Der vollständige Text der Änderungen kann beim BLW, Sektion Ein- und
+Nach Art. 19 VEAGOG werden die Änderungen dieses Anhangs in der AS nicht
+veröffentlicht. Der vollständige Text der Änderungen kann beim BLW, Sektion Ein- und
 Ausfuhr, 3003 Bern, eingesehen oder bezogen werden.
 
 3
@@ -393,24 +396,24 @@ ohne Freigabe von Zollkontingentsteilmengen
 
 Landwirtschaft
 
-Anhang 26
+Anhang 28
 (Art. 3 Abs. 1)
 
-6
+8
 
 6
 
-Nach Art. 19 VEAGOG werden die Änderungen dieses Anhangs in der AS nicht veröffentlicht. Der vollständige Text der Änderungen kann beim BLW, Sektion Ein- und
+Nach Art. 19 VEAGOG werden die Änderungen dieses Anhangs in der AS nicht
+veröffentlicht. Der vollständige Text der Änderungen kann beim BLW, Sektion Ein- und
 Ausfuhr, 3003 Bern, eingesehen oder bezogen werden.
 
 VEAGOG-Freigabeverordnung
 
 916.121.100
-
-Anhang 37
+Anhang 39
 (Art. 3 Abs. 2)
 
-7
+9
 
 Eingefügt durch Ziff. II der V des BLW vom 22. Jan. 2001, in Kraft seit 1. März 2001
 (AS 2001 452).
