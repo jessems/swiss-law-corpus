@@ -4,16 +4,17 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20010101-fr-pdf-a.pdf"
+version: "2001-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20010315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20010315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE sur l’agriculture biologique
+Ordonnance du DFE
+sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 6 février 2001)
+du 22 septembre 1997 (Etat le 13 mars 2001)
 
 Le Département fédéral de l’économie1,
 vu les articles 11, 2e alinéa, 12, 2e alinéa, 18, lettres b, c et d, et 23, de l’ordonnance
@@ -51,13 +52,6 @@ Liste de pays
 
 Les produits biologiques provenant des pays énumérés dans l’annexe 4 avec les spécifications nécessaires peuvent être commercialisés avec la désignation prévue pour
 l’agriculture biologique.
-Art. 4a4
-
-Exigences propres au genre en matière de garde biologique
-d’animaux de rente
-
-1 Les dispositions selon l’annexe 5 sont applicables pour ce qui a trait aux exigences
-propres au genre en matière de garde biologique des animaux de rente.
 
 RO 1997 2519
 1
@@ -66,16 +60,20 @@ Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 RS 910.18
 3
 RS 910.18
-4
-Introduit par le ch. I de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2508).
 
 1
 
 910.181
 
+Art. 4a4
+
 Agriculture
 
+Exigences propres au genre en matière de garde biologique
+d’animaux de rente
+
+1 Les dispositions selon l’annexe 5 sont applicables pour ce qui a trait aux exigences
+propres au genre en matière de garde biologique des animaux de rente.
 2 Les exigences concernant le parcours et l’aire à climat extérieur, de même que
 d’autres caractéristiques relatives à l’hébergement des diverses espèces d’animaux,
 sont fixées dans l’annexe 6.
@@ -100,12 +98,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
+4
 5
 6
 7
 
 2
 
+Introduit par le ch. I de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2508).
 Introduit par le ch. I de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2508).
 RS 916.307.1
@@ -248,15 +249,16 @@ Préparations à base d’argile
 
 Préparations à base de chaux.
 
-5.
-
-Adjuvants
 –
-
-6.
 
 Adjuvants servant à accroître l’efficacité tels que l’huile de résine de pin et
 l’huile de paraffine.
+
+5.
+
+Adjuvants
+
+6.
 
 Produits destinés à la lutte contre les parasites ou les maladies
 dans les bâtiments et les installations où sont gardés des
@@ -311,18 +313,18 @@ Carbonate de calcium d’origine naturelle
 (p. ex. craie, marne, roche calcique moulue, maërl [lithotamne, calcaire d’algues
 marines], craie phosphatée)
 Carbonate de calcium et de magnésium
+(p. ex.: craie magnésienne, roche calcique
+magnésienne moulue, dolomite)
 9
+
 10
 
-Mise à jour selon le ch. I de l' O du DFE du 7 déc. 1998 (RO 1999 292) et le ch. I, al. 1
-de l'O du DFE du 14 déc. 2000 (RO 2001 252).
-Les dispositions de l’O du 9 juin 1986 sur les substances (RS 814.013), de l’O du 26
-janv. 1994 sur les engrais (RS 916.171) et de l’O du 8 mai 1995 sur le Livre des engrais
-(RS 916.171.1) sont réservées. Conformément à l’O sur les engrais, on entend par engrais
-et par produits assimilés aux engrais: les engrais, les agents à ajouter aux engrais, les
-agents de compostage, les amendements, les cultures de micro-organismes pour le
-traitement des sols, des semences ou des plantes, ainsi que les produits influant sur la
-biologie du sol.
+Mise à jour selon le ch. I de l’ O du DFE du 7 déc. 1998 (RO 1999 292), le ch. I, al. 1 de
+l’O du DFE du 14 déc. 2000 (RO 2001 252) et l'art. 9 de l'O du DFE du 28 fév. 2001 sur
+le Livre des engrais (RS 916.171.1).
+Les dispositions de l’O du 9 juin 1986 sur les substances (RS 814.013), de l’O du 10
+janv. 2001 sur les engrais (RS 916.171) et de l’O du 28 fév. 2001 sur le Livre des engrais
+(RS 916.171.1) sont réservées.
 
 5
 
@@ -330,8 +332,6 @@ biologie du sol.
 
 Dénomination
 
-(p. ex.: craie magnésienne, roche calcique
-magnésienne moulue, dolomite)
 Chaux dérivée de la production de sucre
 (Ricokalk)*
 Sulfate de magnésium (p. ex. kiésérite)*
@@ -384,26 +384,28 @@ La composition initiale du substrat
 doit être limitée à des produits mentionnés dans la présente liste, et le
 substrat doit être composté
 Déjections de vers (lombricompost) et
+d’insectes
+
 6
+
+910.181
 
 Agriculture biologique - O du DFE
 
 Dénomination
 
-d’insectes
 Guano*
 Compost végétal*
 Les produits et les sous-produits d’origine
 animale mentionnés ci-dessous*:
-– farine de sang
-– farine d’os
-– farine de viande
-– poudre de sabot
-– poudre de corne
-– noir animal
+– farine de sang***
+– farine d’os***
+– farine de viande***
+– poudre de sabot***
+– poudre de corne***
+– noir animal***
 – farine de poisson
 – farine de plumes et de poils
-– laine
 – chiquettes
 – poils
 – produits laitiers
@@ -421,8 +423,9 @@ Algues et produits d’algues*
 Sciures et copeaux de bois
 Compost d’écorces
 Cendres de bois
-
-910.181
+Extraits et préparations végétales tels que
+les infusions et le thé
+Préparations bio-dynamiques
 
 Description; exigences concernant la composition;
 règles d’utilisation
@@ -430,14 +433,14 @@ règles d’utilisation
 Teneur maximale de la matière sèche
 en chrome (VI) en mg/kg: 0**
 
-D’origine suisse, exclusion des drêches amoniacales
+D’origine suisse, exclusion des
+drêches amoniacales
 Obtenus directement et uniquement
 par:
-a. traitements physiques incluant dés
-hydratation, congélation et
-broyage; ou
-b. extraction à l’eau, ou avec des solu
-tions aqueuses acides et/ou
+a. traitements physiques incluant déshydratation, congélation et broyage;
+ou
+b. extraction à l’eau, ou avec des
+solutions aqueuses acides et/ou
 basiques; ou
 c. fermentation.
 Bois non traité chimiquement
@@ -448,16 +451,13 @@ Bois non traité chimiquement
 
 910.181
 
-Agriculture
-
 Dénomination
+
+Agriculture
 
 Description; exigences concernant la composition;
 règles d’utilisation
 
-Extraits et préparations végétales tels que
-les infusions et le thé
-Préparations bio-dynamiques
 2.3. Oligo-éléments
 Oligo-éléments*
 2.4. Cultures de micro-organismes pour le traitement des sols
@@ -476,10 +476,10 @@ Pour la production de champignons, des substrats peuvent être employés s’ils
 Provenant d’exploitations biologiques
 Le fumier d’équidés peut être
 a. utilise de la paille issue de la culture
-utilisé, à condition que le détenteur
-biologique;
+utilisé, à condition que le détenteur biologique;
 b. respecte les prescriptions de
-l’ordonnance sur l’agriculture biologique en matière d’affouragement;
+l’ordonnance sur l’agriculture
+biologique en matière d’affouragement;
 c. accorde à l’organe de certification un
 droit de contrôle sur sa production
 chevaline.
@@ -493,32 +493,36 @@ déshydratée
 Compost d’excréments animaux, y Indication obligatoire des espèces animales
 compris les fientes de volaille et le
 fumier composté
-Excréments animaux liquides (li- Utilisation après fermentation contrôlée
-sier, urine)
+Utilisation après fermentation contrôlée
+Excréments animaux liquides
+(lisier, urine)
 et/ou dilution appropriée
+4.3 Autres produits d’origine agricole Provenant d’exploitations biologiques
+(paille p. ex.)
+4.4 Tourbe, bois
+Non traités chimiquement
 
 8
+
+910.181
 
 Agriculture biologique - O du DFE
 
 Dénomination
 
-910.181
+4.5 Produits d’origine minérale
 
 Description; exigences concernant la composition;
 règles d’utilisation
 
-4.3 Autres produits d’origine agricole Provenant d’exploitations biologiques
-(paille p. ex.)
-4.4 Tourbe, bois
-Non traités chimiquement
-4.5 Produits d’origine minérale
-Conformément au chiffre 2.1 de la présente annexe
+Conformément au chiffre 2.1 de la
+présente annexe
+
 4.6 Eau, terre
 *
 A utiliser après mise en évidence du besoin.
 ** Limite de détermination.
-*** Pourcentage calculé sans matériel d’isolation, avant le compostage et l’addition d’eau.
+*** Seulement les produits autorisés selon l'art. 11 de l'O sur les engrais
 
 9
 
@@ -571,19 +575,26 @@ Dioxyde de carbone
 Acide malique
 Acide ascorbique
 
-Toutes fonctions autorisées sauf coloration
+E 306
+
+Extrait riche en tocophérol
+
+Toutes fonctions autorisées sauf
+coloration
 –
 –
 –
 Sauf si les sources naturelles ne sont
 pas disponibles en quantité suffisante
+Antioxydant dans les graisses et les
+huiles
 
 11
 
 10
 
 Nouvelle teneur selon le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Mise à
-jour selon le ch. I, al. 2 de l'O du DFE du 14 déc. 2000 (RO 2001 252).
+jour selon le ch. I, al. 2 de l’O du DFE du 14 déc. 2000 (RO 2001 252).
 
 910.181
 
@@ -592,10 +603,6 @@ Agriculture biologique - O du DFE
 Désignation
 
 Remarque:
-
-E 306
-
-Extrait riche en tocophérol
 
 E 322
 E 330
@@ -665,15 +672,14 @@ Argon
 Azote
 Oxygène
 
-Antioxydant dans les graisses et les
-huiles
 –
 –
 –
 –
 –
 –
-Poudre à lever pour farine instantanée
+Poudre à lever pour farine
+instantanée
 –
 –
 –
@@ -722,65 +728,35 @@ Désignation
 
 Remarque:
 
-E 250
-
-Nitrite de sodium
+E 250 Nitrite de sodium
 
 Saumure pour produits à base de
 viande, à l’exception des saucisses à
-rôtir, des préparations de viande hachée, des préparations de poissons, de
-crustacés et de mollusques
-
-E 251
+rôtir, des préparations de viande
+hachée, des préparations de poissons,
+de crustacés et de mollusques
+Produits de salaison et de charcuterie
+crus
+Produits de salaison et de charcuterie
+crus
+Dans les produits à base de viande, sauf
+si les sources naturelles ne sont pas
+disponibles en quantité suffisante
+Dans les produits à base de viande, sauf
+si les sources naturelles ne sont pas
+disponibles en quantité suffisante
+Dans les produits à base de viande, sauf
+si les sources naturelles ne sont pas
+disponibles en quantité suffisante
+-
 
 Nitrate de sodium
-
-Produits de salaison et de charcuterie
-crus
-
-E 252
-
-Nitrate de potassium
-
-Produits de salaison et de charcuterie
-crus
-
-E 301
-
+E 252 Nitrate de potassium
 Ascorbate de sodium
-
-Dans les produits à base de viande,
-sauf si les sources naturelles ne sont
-pas disponibles en quantité suffisante
-
-E 302
-
-Ascorbate de calcium
-
-Dans les produits à base de viande,
-sauf si les sources naturelles ne sont
-pas disponibles en quantité suffisante
-
-E 303
-
-Ascorbate de potassium
-
-Dans les produits à base de viande,
-sauf si les sources naturelles ne sont
-pas disponibles en quantité suffisante
-
-E 331
-
-Citrate de sodium
-
--
-
-E 332
-
-Citrate de potassium
-
--
-
+E 302 Ascorbate de calcium
+E 303 Ascorbate de potassium
+E 331 Citrate de sodium
+E 332 Citrate de potassium
 A.2.
 
 Eau et sel
@@ -800,17 +776,20 @@ Minéraux (oligo-éléments y compris) et vitamines
 
 Ils sont autorisés si leur emploi dans les denrées alimentaires dans lesquelles ils sont
 incorporés est exigé par la loi.
+Lorsque les denrées alimentaires visées à l’article 183 de l’ordonnance du 1er mars
+1995 sur les denrées alimentaires (ODAI)13 sont additionnées de minéraux ou de
+vitamines, l’Office fédéral de la santé publique décide, dans le cadre de la procédure
+d’autorisation prévue à l’article 168 ODAI, jusqu’à quel point elles peuvent être
+13
 
 12
+
+RS 817.02
 
 910.181
 
 Agriculture biologique - O du DFE
 
-Lorsque les denrées alimentaires visées à l’article 183 de l’ordonnance du 1er mars
-1995 sur les denrées alimentaires (ODAI)13 sont additionnées de minéraux ou de
-vitamines, l’Office fédéral de la santé publique décide, dans le cadre de la procédure
-d’autorisation prévue à l’article 168 ODAI, jusqu’à quel point elles peuvent être
 pourvues d’une référence à l’agriculture biologique. Il entend au préalable l’Office
 fédéral de l’agriculture.
 A.5.
@@ -860,6 +839,8 @@ colza
 Production de sucre
 Solvant
 Auxiliaire de filtration
+Agent de graissage, antiagglomérant, ou
+agent antimousse
 -
 
 Hydroxyde de sodium
@@ -871,9 +852,13 @@ Acide tannique
 Ovalbumine
 Caséine
 Gélatine
-13
+Ichtyocolle
+Huiles végétales
+Gel ou solution colloïdale de dioxyde
+de silicium
+Charbon activé
 
-RS 817.02
+-
 
 13
 
@@ -885,16 +870,6 @@ Désignation
 
 Remarque:
 
-Ichtyocolle
-Huiles végétales
-
-Agent de graissage, antiagglomérant, ou
-agent antimousse
--
-
-Gel ou solution colloïdale de dioxyde
-de silicium
-Charbon activé
 Talc
 Bentonite
 Kaolin
@@ -905,13 +880,15 @@ Farine de riz
 Cire d’abeilles
 Cire de carnauba
 Isopropanol (Propanol-2)
-Matériaux filtrants exempts d’amiante
 
 Antiagglomérant
 Antiagglomérant
-Processus de cristallisation dans la production de sucre, jusqu’au 31 décembre
-2006
+Processus de cristallisation dans la
+production de sucre, jusqu’au 31
+décembre 2006
 -
+
+Matériaux filtrants exempts d’amiante
 
 Auxiliaires technologiques admissibles uniquement pour les produits animaux
 Tableau 2
@@ -926,8 +903,10 @@ Agent de coagulation
 Régulation du pH dans la fabrication de
 ricotta
 Régulation de saumures
-Agent de coagulation, régulation de saumures, régulation du pH
-Agent de coagulation, régulation de saumures
+Agent de coagulation, régulation de
+saumures, régulation du pH
+Agent de coagulation, régulation de
+saumures
 
 Acide acétique
 Acide lactique
@@ -938,32 +917,34 @@ B.2.
 Cultures de micro-organismes et enzymes
 
 Les cultures de micro-organismes et les enzymes utilisés normalement dans la fabrication des denrées alimentaires, à l’exception des organismes génétiquement modifiés et de leurs produits dérivés (inclus enzymes).
-
-14
-
-910.181
-
-Agriculture biologique - O du DFE
-
 B.3.
 
 Auxiliaires utilisés indirectement et autres produits autorisés dans la
 transformation d’ingrédients produits biologiquement
 
-Bois, rognures et farines de bois non traités
+Bois, rognures et farines de bois non
+traités
 Colles d’origine naturelle
 Colorants naturels selon l’art. 164, al. 1,
 ODAl
 Shellac
 Silicates de calcium et de magnésium
-Cendres
-Graisses animales naturelles
+
+14
 
 Production de fumé pour la fumaison
 Etiquetage de meules de fromage
 Coloration de coquilles d’œufs
 Agent d’enrobage pour œufs
 Agent d’enrobage pour œufs
+
+910.181
+
+Agriculture biologique - O du DFE
+
+Cendres
+Graisses animales naturelles
+
 Traitement de la croûte de fromage
 Agent d’enrobage pour œufs
 
@@ -971,8 +952,10 @@ Les colorants autorisés dans l’ODAl peuvent être utilisés pour le marquage 
 de viande et de fromage.
 
 Partie C
-Ingrédients d’origine agricole n’ayant pas été produits selon le mode de
-production biologique, y compris plantes sauvages cueillies ne répondant pas aux exigences fixées dans l’ordonnance sur l’agriculture biologique
+Ingrédients d’origine agricole n’ayant pas été produits selon le mode
+de production biologique, y compris plantes sauvages cueillies ne
+répondant pas aux exigences fixées dans l’ordonnance sur l’agriculture
+biologique
 C.1. Produits végétaux non transformés et leurs produits dérivés, obtenus
 selon les procédés mentionnés dans l’introduction, ch. 1, let. a
 C.1.1. Fruits, noix et graines comestibles
@@ -991,13 +974,6 @@ Poivre d’Amérique (Schinus molle L.)
 Safran bâtard (Cartamus tinctorius)
 C.1.3. Divers
 Algues, y compris les algues marines, dont l’utilisation est autorisée dans les méthodes traditionnelles d’élaboration des denrées alimentaires.
-
-15
-
-910.181
-
-Agriculture
-
 C.2. Produits végétaux transformés selon les procédés mentionnés dans
 l’introduction, ch. 1, let. b
 C.2.1. Graisses et huiles, raffinées ou non raffinées, n’ayant pas été modifiées
@@ -1007,6 +983,12 @@ noix de coco (Cocos nucifera)
 olives (Olea europea)
 tournesols (Helianthus annuus)
 palme (Elaeis guineensis)
+15
+
+910.181
+
+Agriculture
+
 colza (Brassica napus, rapa)
 safran bâtard (Carthamus tinctorius)
 sésame (Sesamum indicum)
@@ -1129,7 +1111,7 @@ d’un mode de production écologique, des produits visés au point 1, let. b,
 doivent provenir de l’UE ou y avoir été importés:
 a. de Suisse; ou
 
-Nouvelle teneur selon le ch. I, al. 3 de l'O du DFE du 14 déc. 2000 (RO 2001 252).
+Nouvelle teneur selon le ch. I, al. 3 de l’O du DFE du 14 déc. 2000 (RO 2001 252).
 
 Agriculture biologique - O du DFE
 
@@ -1386,17 +1368,18 @@ Parcours pour les équidés, les moutons et les chèvres
 
 Animaux
 
-Surface totale (voir remar- dont au moins ... m2 /
-que) au moins ... m2 /
-animal non couverts
-animal
+Surface totale (voir
+dont au moins ... m2 /
+remarque) au moins ... m2 animal non couverts
+/ animal
 
 Animaux de
 9 + 0,7 par 100 kg 0,7 par 100 kg
 l’espèce chevaline
-Moutons et chè- 4
+Moutons et
+4
 2,5
-vres
+chèvres
 
 de cette surface non couverte, ... ne
 doivent présenter ni caillebotis ni
@@ -1418,10 +1401,26 @@ Surface totale (étable et
 parcours)
 au moins ... m2/animal
 
-Truies d’élevage non allaitan- 2,8
-tes
-Truies d’élevage allaitantes, 10,5
+Surface du parcours au moins ... m2/animal
+
+Truies d’élevage non
+allaitantes
+Truies d’élevage allaitantes,
 y compris porcelets
+
+2,8
+
+1,3
+
+10,5
+
+6
+A partir de 3 truies, cette surface
+peut être ramenée à 4m2/ animal
+pour les boxes d’allaitement en
+groupe
+4
+0,65
 
 Verrats
 10
@@ -1436,17 +1435,6 @@ Porcelets sevrés
 
 19
 20
-
-Surface du parcours au moins ... m2/animal
-
-1,3
-6
-A partir de 3 truies, cette surface
-peut être ramenée à 4m2/ animal
-pour les boxes d’allaitement en
-groupe
-4
-0,65
 
 0,45
 0,30
@@ -1503,7 +1491,8 @@ premières et d’aliments simples (OLAA, annexe 1, parties 1 à 4)
 
 11
 
-Les matières premières et les aliments simples sont laissés à l’état
+Les matières premières et les
+aliments simples sont laissés à l’état
 naturel
 
 111
@@ -1514,26 +1503,32 @@ Définition selon ODAl24
 
 112
 
-Pas de produits chimiquement modifiés
+Pas de produits chimiquement
+modifiés
 
 Les procédés mentionnés dans
 l’annexe 1 OLAA autorisées, avec
 quatre restrictions. Sont interdites:
-– l’extraction par des solvants organiques (à l’exception de
+– l’extraction par des solvants
+organiques (à l’exception de
 l’éthanol)
 – la solidification des graisses
-– l’hydrolyse par des acides ou bases
-– le raffinage au moyen d’un traitement chimique.
+– l’hydrolyse par des acides ou
+bases
+– le raffinage au moyen d’un
+traitement chimique.
 
 12
 
-Pas de produits chimiques de synthèse
+Pas de produits chimiques de
+synthèse
 
 121
 
 Des acides organiques à chaînes
-courtes sont autorisés dans la conservation d’ensilages et d’aliments
-pour volailles.
+courtes sont autorisés dans la
+conservation d’ensilages et
+d’aliments pour volailles.
 
 22
 23
@@ -1568,7 +1563,8 @@ Critères d’ordre général pour l’appréciation d’additifs
 
 21
 
-Les additifs sont laissés à l’état naturel ou aussi proche que possible
+Les additifs sont laissés à l’état
+naturel ou aussi proche que possible
 de l’état naturel
 
 211
@@ -1577,27 +1573,32 @@ Pas de produits à base d’OGM
 
 212
 
-En principe, seules des sources naturelles sont autorisées
+En principe, seules des sources
+naturelles sont autorisées
 
 213
 
 Lorsqu’aucune source naturelle
 n’est disponible et que les additifs
-sont indispensables à une composition des rations conforme aux besoins, on peut exceptionnellement
+sont indispensables à une composition des rations conforme aux
+besoins, on peut exceptionnellement
 utiliser des produits chimiques de
 synthèse
 
 22
 
-Stimulateurs de performance antimicrobiens
+Stimulateurs de performance
+antimicrobiens
 
 23
 
-Des micro-organismes (probiotiques) sont autorisés
+Des micro-organismes
+(probiotiques) sont autorisés
 
 24
 
-Pas d’antioxidants destinés à la prévention de la coccidiose et de
+Pas d’antioxidants destinés à la
+prévention de la coccidiose et de
 l’histomonose
 
 25
@@ -1614,13 +1615,15 @@ conservateurs d’ensilage (art. 25 OLAA)
 
 Tous les produits remplissant les
 exigences fixées dans la présente
-ordonnance pour les matières premières et les aliments simples sont
-autorisés
+ordonnance pour les matières
+premières et les aliments simples
+sont autorisés
 
 26
 
-A l’exception du lait et des sousproduits laitiers ainsi que des poissons et des autres animaux marins,
-de leurs produits et sous-produits
+A l’exception du lait et des sousproduits laitiers ainsi que des
+poissons et des autres animaux
+marins, de leurs produits et sousproduits
 
 Interdits
 
@@ -1635,7 +1638,8 @@ Pas de produits à base d’OGM
 33
 
 Les bactéries produisant les acides
-lactique, acétique, formique et propionique sont autorisées
+lactique, acétique, formique et
+propionique sont autorisées
 
 34
 
@@ -1652,7 +1656,8 @@ premières et d’aliments simples (OLAA, annexe 1, parties 1 à 4)
 41
 
 OLAA, annexe 1, partie 1:
-Aliments simples et matières premières
+Aliments simples et matières
+premières
 
 411
 
@@ -1668,8 +1673,9 @@ Section 2:
 Grains et fruits oléagineux, leurs
 produits et sous-produits
 
-Si les raffinats sont des sousproduits d’une production biologique certifiée, ils peuvent être ajoutés
-aux tourteaux de pression.
+Si les raffinats sont des sous-produits d’une production biologique
+certifiée, ils peuvent être ajoutés aux
+tourteaux de pression.
 
 413
 
@@ -1691,7 +1697,8 @@ Section 11:
 Aliments minéraux simples
 
 La préférence doit être donnée aux
-produits à haute disponibilité physiologique.
+produits à haute disponibilité
+physiologique.
 Pas de composés avec des matières
 premières et aliments simples non
 autorisés.
@@ -1706,10 +1713,12 @@ Pas de dispositions supplémentaires
 42
 
 OLAA, annexe 1, partie 2:
-Produits protéiques d’origine microbienne
+Produits protéiques d’origine
+microbienne
 
 Seuls les levures tuées des genres
-Saccharomyces et Candida sont autorisées.
+Saccharomyces et Candida sont
+autorisées.
 
 Doit être autorisée par l’organe de
 contrôle.
@@ -1743,7 +1752,8 @@ Dispositions spéciales pour l’appréciation d’additifs
 51
 
 OLAA, annexe 2, section A:
-Substances ayant des effets antioxygènes
+Substances ayant des effets
+antioxygènes
 
 Sources naturelles uniquement
 
@@ -1775,7 +1785,10 @@ Sources naturelles uniquement
 OLAA, annexe 2, section E:
 Agents conservateurs
 
-Seuls sont autorisés les acides lactique, acétique, formique et propionique destinés aux aliments pour volailles et aux ensilages.
+Seuls sont autorisés les acides
+lactique, acétique, formique et
+propionique destinés aux aliments
+pour volailles et aux ensilages.
 
 56
 
@@ -1800,7 +1813,8 @@ sont interdits.
 58
 
 OLAA, annexe 2, section H:
-Agents liants, antimottants et coagulants
+Agents liants, antimottants et
+coagulants
 
 Sources naturelles uniquement
 
