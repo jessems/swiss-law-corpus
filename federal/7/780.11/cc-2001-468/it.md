@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Ordinanza del 31 ottobre 2001 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040501-it-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.11
 
 (OSCPT)
-del 31 ottobre 2001 (Stato 20 aprile 2004)
+del 31 ottobre 2001 (Stato 13 luglio 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 17 della legge federale del 6 ottobre 20001 sulla sorveglianza della
@@ -163,8 +163,10 @@ della telefonia mobile (International Mobile Subscribers Identity);
 o.
 
 numero IMEI: il numero d’identificazione internazionale degli apparecchi di
-telefonia mobile (International Mobile Equipment Identity).
+telefonia mobile (International Mobile Equipment Identity);
 
+p.3 carta SIM prepagata: la carta SIM che consente la relazione commerciale
+con i clienti di telefoni mobili senza conclusione di un abbonamento.
 Art. 3
 
 Servizio
@@ -227,6 +229,10 @@ decisione e le eventuali misure supplementari a tutela della personalità.
 
 3
 
+Introdotta dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3383).
+
+3
+
 780.11
 
 Misure di sorveglianza
@@ -284,15 +290,15 @@ Sicurezza dei dati
 
 1 La sicurezza dei dati trattati dal Servizio è retta dalle disposizioni dell’ordinanza
 
-del 14 giugno 19933 sulla protezione dei dati e dagli articoli 14 e 15 dell’ordinanza
-del 23 febbraio 20004 sull’informatica nell’Amministrazione federale.
+del 14 giugno 19934 sulla protezione dei dati e dagli articoli 14 e 15 dell’ordinanza
+del 23 febbraio 20005 sull’informatica nell’Amministrazione federale.
 2 Gli offerenti di servizi postali o di prestazioni di telecomunicazione si uniformano
 
 alle istruzioni del Servizio per tutte le questioni di sicurezza dei dati connesse con la
 trasmissione dei dati risultanti da una sorveglianza.
 
-3
 4
+5
 
 4
 
@@ -315,7 +321,7 @@ della sorveglianza.
 2 Distrugge i dati figuranti nel sistema di controllo delle pratiche un anno dopo la
 
 fine della sorveglianza.
-3 Sono fatti salvi l’articolo 962 del Codice delle obbligazioni5 e la legislazione in
+3 Sono fatti salvi l’articolo 962 del Codice delle obbligazioni6 e la legislazione in
 
 materia di archiviazione.
 
@@ -372,7 +378,7 @@ Forme di sorveglianza
 
 Possono essere ordinate le forme di sorveglianza seguenti:
 
-5
+6
 
 a.
 
@@ -632,7 +638,8 @@ se è consultato su tali impianti tecnici.
 
 6 Il Servizio può esigere dagli offerenti di prestazioni di telecomunicazione che col-
 
-laborino all’esecuzione della sorveglianza delle comunicazioni che si svolgono attraverso più reti o sono trattate da più offerenti.
+laborino all’esecuzione della sorveglianza delle comunicazioni che si svolgono
+attraverso più reti o sono trattate da più offerenti.
 7 Gli offerenti di prestazioni di telecomunicazione sono tenuti ad autorizzare tempo-
 
 raneamente i collaboratori del Servizio a utilizzare gratuitamente i servizi di telecomunicazione da essi offerti, affinché detti collaboratori possano controllare le modalità di esecuzione delle diverse forme di sorveglianza. Se necessario, essi assistono il
@@ -692,7 +699,28 @@ rilascio di informazioni.
 5 Gli offerenti di prestazioni di telecomunicazione sostengono le spese inerenti
 all’infrastruttura di cui necessitano per trattare le domande di informazioni; il Servizio assume le spese d’installazione e di esercizio del sistema di smistamento.
 
+Art. 19a7
+
+Registrazione di dati personali in occasione della vendita
+di carte SIM prepagate
+
+Gli offerenti di prestazioni di telecomunicazione devono garantire che in occasione
+della vendita di carte SIM prepagate i dati personali dei clienti (cognome, nome,
+indirizzo, data di nascita) vengano registrati sulla scorta di un passaporto valido, di
+una carta di identità o di un altro documento di identità valido per passare il confine
+svizzero. Vanno inoltre registrati il tipo di documento e il suo numero.
+
+7
+
+10
+
+Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3383).
+
+Corrispondenza postale e traffico delle telecomunicazioni - O
+
 Art. 20
+
+780.11
 
 Utilizzo del sistema di smistamento
 
@@ -702,9 +730,6 @@ abilitate ad avvalersi del sistema di smistamento.
 2 Il Servizio autorizza tali persone ad avvalersi del sistema di smistamento se è pre-
 
 vedibile che dovranno spesso farvi capo per:
-
-10
-
 a.
 
 determinare i collegamenti e le persone da sorvegliare;
@@ -717,11 +742,7 @@ c.
 
 evadere pratiche attinenti al diritto penale amministrativo.
 
-Corrispondenza postale e traffico delle telecomunicazioni - O
-
 Art. 21
-
-780.11
 
 Verbalizzazione
 
@@ -773,6 +794,12 @@ e.
 
 il reato sul quale la sorveglianza mira a fare luce;
 
+11
+
+780.11
+
+Misure di sorveglianza
+
 f.
 
 il nome dell’offerente Internet, se è noto;
@@ -785,12 +812,6 @@ le forme di sorveglianza ordinate, come pure:
 3. l’autorizzazione a effettuare un collegamento diretto,
 4. le domande tendenti all’adozione di misure a tutela degli utenti non
 interessati;
-
-11
-
-780.11
-
-Misure di sorveglianza
 
 h.
 
@@ -806,6 +827,9 @@ Art. 24
 Forme di sorveglianza
 
 Possono essere ordinate le forme di sorveglianza seguenti:
+
+12
+
 a.
 
 la trasmissione delle seguenti informazioni utili in ordine alle e-mail pervenute a una casella postale elettronica gestita dall’offerente Internet a favore
@@ -841,9 +865,7 @@ a partire da un indirizzo e-mail da un impianto di posta elettronica gestito
 dall’offerente Internet a favore della sua clientela (sorveglianza in tempo
 reale):
 
-e.
-
-12
+Corrispondenza postale e traffico delle telecomunicazioni - O
 
 1.
 
@@ -861,23 +883,18 @@ le informazioni dell’intestazione;
 
 i documenti allegati.
 
+780.11
+
+e.
+
 la messa a disposizione e la trasmissione simultanea o periodica di elenchi
 contenenti i seguenti parametri di comunicazione, raccolti nel corso della
 sorveglianza in tempo reale delle e-mail inviate a partire da un indirizzo
 e-mail da un impianto di posta elettronica gestito da un offerente Internet a
 favore della sua clientela:
-
-Corrispondenza postale e traffico delle telecomunicazioni - O
-
-1.
-2.
-3.
-
-780.11
-
-la data e l’ora di spedizione,
-le informazioni della busta secondo il protocollo SMTP,
-l’indirizzo IP del mittente o dell’impianto di posta elettronica mittente o
+1. la data e l’ora di spedizione,
+2. le informazioni della busta secondo il protocollo SMTP,
+3. l’indirizzo IP del mittente o dell’impianto di posta elettronica mittente o
 destinatario;
 
 f.
@@ -909,7 +926,12 @@ elettronica messi a disposizione degli utenti (sorveglianza retroattiva):
 3. l’indirizzo IP del mittente o dell’impianto di posta elettronica mittente o
 destinatario.
 
+13
+
+780.11
 Art. 25
+
+Misure di sorveglianza
 
 Esecuzione della sorveglianza
 
@@ -929,12 +951,6 @@ in tempo reale e i formati di dati ammessi, previa consultazione dell’offerent
 tenute al segreto professionale e che non è stata ordinata alcuna misura speciale di
 protezione ai sensi dell’articolo 4 capoversi 5 e 6 LSCPT, il Servizio registra la
 posta elettronica e avverte l’autorità che ha ordinato la sorveglianza.
-13
-
-780.11
-
-Misure di sorveglianza
-
 3 Gli offerenti Internet annunciano al Servizio l’esecuzione delle misure ordinate.
 4 Se, a seguito di un guasto tecnico o di altra natura, un offerente Internet è tempo-
 
@@ -972,15 +988,18 @@ Informazioni sugli utenti di Internet
 1 Gli offerenti Internet forniscono al Servizio, se questi ne fa domanda, i dati seguen-
 
 ti:
+a.
 
 14
 
-a.
-
 per gli indirizzi IP attribuiti in modo definitivo: il tipo di collegamento e la
 data della sua attivazione, il nome, l’indirizzo e, se nota, la professione
-dell’utente, nonché gli altri indirizzi IP che l’offerente Internet gli ha attribuito;
 
+Corrispondenza postale e traffico delle telecomunicazioni - O
+
+780.11
+
+dell’utente, nonché gli altri indirizzi IP che l’offerente Internet gli ha attribuito;
 b.
 
 per i sistemi informatici: la denominazione dei dominii e di altri elementi
@@ -991,10 +1010,6 @@ c.
 per gli indirizzi e-mail provenienti da impianti di posta elettronica messi a
 disposizione della clientela da parte di offerenti Internet: il nome, l’indirizzo
 e la professione degli utenti, sempre che tali informazioni siano note.
-
-Corrispondenza postale e traffico delle telecomunicazioni - O
-
-780.11
 
 2 Il Servizio ricerca, per mezzo di banche dati accessibili al pubblico, l’offerente
 
@@ -1026,12 +1041,18 @@ questi vi acconsenta e disponga delle apparecchiature idonee.
 
 di sicurezza dei dati.
 
+15
+
+780.11
+
+Misure di sorveglianza
+
 Sezione 8: Emolumenti e rimedi giuridici
 Art. 30
 
 Emolumenti e indennità
 
-1 e 2 ...6
+1 e 2 ...8
 3 Le autorità che ordinano una sorveglianza possono chiedere al Servizio di comuni-
 
 care loro l’importo prevedibile degli emolumenti risultanti dalla sorveglianza in
@@ -1040,24 +1061,12 @@ Art. 31
 
 Fatturazione
 
-1 Dopo la fine della sorveglianza, il Servizio stila una fattura indicante tutte le
+1 Dopo la fine della sorveglianza, il Servizio stila una fattura indicante tutte le pre-
 
-prestazioni fornite all’autorità che ha ordinato la sorveglianza.
+stazioni fornite all’autorità che ha ordinato la sorveglianza.
 2 Gli offerenti di servizi postali o di prestazioni di telecomunicazione trasmettono al
 
 Servizio i loro conteggi al più tardi due mesi dopo la fine della sorveglianza.
-6
-
-Abrogati dall'art. 7 dell'O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
-sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-(RS 780.115.1).
-
-15
-
-780.11
-
-Misure di sorveglianza
-
 Art. 32
 
 Rimedi giuridici
@@ -1093,12 +1102,29 @@ capoverso 2;
 
 e.
 
-...7
+...9
 
 1bis Il Servizio disciplina per il tramite di direttive i dettagli tecnici e amministrativi
 
-dei singoli tipi di sorveglianza.8
+dei singoli tipi di sorveglianza.10
 2 Esso determina forma e contenuto dei moduli seguenti:
+
+8
+
+9
+10
+
+16
+
+Abrogati dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
+sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+(RS 780.115.1).
+Abrogata dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
+Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
+
+Corrispondenza postale e traffico delle telecomunicazioni - O
+
+780.11
 
 a.
 
@@ -1123,28 +1149,12 @@ Art. 34
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 19979 sul servizio di sorveglianza della corrispondenza
-postale e del traffico delle telecomunicazioni è abrogata.
-
-7
-8
-9
-
-16
-
-Abrogata dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
-Introdotto dal n. I dell’O del 12 mar. 2004 (RU 2004 1431).
-[RU 1997 3022]
-
-Corrispondenza postale e traffico delle telecomunicazioni - O
-
+L’ordinanza del 1° dicembre 199711 sul servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
 Art. 35
-
-780.11
 
 Modifica del diritto vigente
 
-L’ordinanza del 6 ottobre 199710 sui servizi di telecomunicazione è modificata come
+L’ordinanza del 6 ottobre 199712 sui servizi di telecomunicazione è modificata come
 segue:
 Art. 50 cpv. 1
 ...
@@ -1168,49 +1178,64 @@ Essi prendono i provvedimenti necessari al fine di potere eseguire tali forme di
 appena sono in grado di farlo.
 4 Entro il 1° aprile 2004, gli offerenti di prestazioni di telecomunicazione trasmetto-
 
-no i dati raccolti nel corso di ciascuna sorveglianza del traffico delle telecomunicazioni conformemente alle direttive di cui all’articolo 33 capoverso 1bis. Il Dipartimento può aumentare in modo adeguato la quota di emolumenti spettanti agli
-offerenti che già tra il 1° aprile 2003 e il 1° aprile 2004 trasmettono questi dati
-secondo le nuove esigenze; le spese supplementari non sono addossate alle autorità
-che hanno ordinato la sorveglianza. Il Dipartimento può convenire con gli offerenti
-un riporto dell’inizio della trasmissione dei dati. Tale riporto dipende dalle capacità
-tecniche degli offerenti e può essere fissato al più tardi al momento della soppressione dei centri regionali.11
-5 Dal 1° aprile 2003, gli offerenti Internet trasmettono al Servizio i dati raccolti nel
-corso di ogni sorveglianza. Anteriormente a tale data, forniscono le informazioni di
-cui all’articolo 14 LSCPT e trasmettono i dati sul traffico di cui sono in possesso.
-6 ...12
-
-10
-11
+no i dati raccolti nel corso di ciascuna sorveglianza del traffico delle telecomunica11
 12
 
+[RU 1997 3022]
 [RU 1997 2833, 2000 1044. RU 2001 2759 art. 83]
-Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1431).
-Abrogato dall'art. 7 dell'O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
-sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-(RS 780.115.1).
 
 17
 
 780.11
-Art. 37
 
 Misure di sorveglianza
+
+zioni conformemente alle direttive di cui all’articolo 33 capoverso 1bis. Il Dipartimento può aumentare in modo adeguato la quota di emolumenti spettanti agli offerenti che già tra il 1° aprile 2003 e il 1° aprile 2004 trasmettono questi dati secondo
+le nuove esigenze; le spese supplementari non sono addossate alle autorità che
+hanno ordinato la sorveglianza. Il Dipartimento può convenire con gli offerenti un
+riporto dell’inizio della trasmissione dei dati. Tale riporto dipende dalle capacità
+tecniche degli offerenti e può essere fissato al più tardi al momento della soppressione dei centri regionali.13
+5 Dal 1° aprile 2003, gli offerenti Internet trasmettono al Servizio i dati raccolti nel
+corso di ogni sorveglianza. Anteriormente a tale data, forniscono le informazioni di
+cui all’articolo 14 LSCPT e trasmettono i dati sul traffico di cui sono in possesso.
+6 ...14
+
+Art. 36a15
+
+Disposizione transitoria relativa alla modifica del 23 giugno 2004
+
+Entro il 31 ottobre 2004 gli offerenti di prestazioni di telecomunicazione devono
+registrare i dati menzionati nell’articolo 19a concernenti i clienti la cui carta SIM
+prepagata è stata messa in servizio dopo il 1° novembre 2002. Trascorso questo
+termine, i numeri dei clienti non registrati sono posti fuori servizio.
+Art. 37
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
+13
+14
+
+15
+
 18
+
+Nuovo testo giusta il n. I dell’O del 12 mar. 2004 (RU 2004 1431).
+Abrogato dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
+sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+(RS 780.115.1).
+Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3383).
 
 780.11
 
 Corrispondenza postale e traffico delle telecomunicazioni - O
 
-Allegato13
+Allegato16
 
-13
+16
 
-Abrogato dall'art. 7 dell'O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
+Abrogato dall’art. 7 dell’O del 7 apr. 2004 sulle tasse e indennità nell’ambito della
 sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
 (RS 780.115.1).
 
