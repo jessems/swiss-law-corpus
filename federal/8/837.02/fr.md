@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20020601-fr-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20021001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage [OACI])
-du 31 août 1983 (Etat le 16 juillet 2002)
+du 31 août 1983 (Etat le 29 octobre 2002)
 
 Le Conseil fédéral suisse,
 vu l’article 109 de la loi fédérale du 25 juin 19821 sur l’assurance-chômage
@@ -666,7 +666,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1e
 Introduite par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2002 1094). Nouvelle teneur selon
-l'art. 35 ch. 4 de l'O du 22 mai 2002 sur l’introduction de la libre circulation des
+l’art. 35 ch. 4 de l’O du 22 mai 2002 sur l’introduction de la libre circulation des
 personnes (RS 142.203).
 RS 0.831.109.268.1
 RS 0.831.109.268.11
@@ -1891,7 +1891,8 @@ prolongée de six périodes de décomptes.
 
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295).
 Introduit par le ch. I de l’O du 25 juin 1997, en vigueur du 1er août 1997 au 30 juin 1998
-(RO 1997 1547).
+(RO 1997 1547). Prorogé jusqu'au 30 juin 2003 par le ch. I de l'O du 30 sept. 2002
+(RO 2002 3352).
 
 837.02
 
@@ -3645,7 +3646,7 @@ PLASTA/SIPAC définies par l’organe de compensation.
 
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
-Nouvelle teneur selon l'art. 35 ch. 4 de l'O du 22 mai 2002 sur l’introduction de la libre
+Nouvelle teneur selon l’art. 35 ch. 4 de l’O du 22 mai 2002 sur l’introduction de la libre
 circulation des personnes (RS 142.203).
 Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er juin 2002
 (RO 2002 1094).
