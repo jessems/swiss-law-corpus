@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Concordato intercantonale del 23 ottobre 1998 concernente l'eliminazione degli ostacoli tecnici al commercio (CIOTC)"
 short: "CIOTC"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040601-it-pdf-a.pdf"
+version: "2004-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040608/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ al commercio
 946.513
 
 (CIOTC)
-del 23 ottobre 1998 (Stato 1° giugno 2004)
+del 23 ottobre 1998 (Stato 8 giugno 2004)
 
 Sezione 1: Disposizioni generali
 Art. 1
@@ -272,8 +272,7 @@ Il presente concordato entra in vigore non appena almeno 18 Cantoni vi aderiscon
 mediante pubblicazione nella Raccolta ufficiale delle leggi federali; per ulteriori
 membri, mediante pubblicazione della loro adesione nel medesimo organo.
 Adottato dalla Conferenza dei Governi cantonali a Berna il 23 ottobre 1998.
-
-Adesioni
+I seguenti cantoni hanno aderito all'accordo intercantonale:
 Cantoni
 
 Data dell’adesione
@@ -294,6 +293,7 @@ Soletta
 Basilea Città
 Basilea Campagna
 Sciaffusa
+Appenzello Esterno
 Appenzello Interno
 San Gallo
 Grigioni
@@ -302,9 +302,6 @@ Turgovia
 Ticino
 Vaud
 Vallese
-Neuchâtel
-Ginevra
-Giura
 
 23.11.2001
 13.09.2000
@@ -320,6 +317,7 @@ Giura
 07.06.2000
 26.06.2001
 03.04.2001
+10.02.2004
 28.02.2000
 11.01.2001
 23.05.2000
@@ -328,9 +326,6 @@ Giura
 05.11.2001
 01.05.2004
 10.07.2003
-07.01.2003
-25.07.2001
-01.07.2003
 
 04.02.2003
 04.02.2003
@@ -346,36 +341,56 @@ Giura
 04.02.2003
 04.02.2003
 04.02.2003
+08.06.20047
 04.02.2003
 04.02.2003
 04.02.2003
 04.02.2003
-08.04.20037
+08.04.20038
 04.02.2003
-01.06.20048
-28.10.20039
-08.04.200310
-04.02.2003
-04.11.200311
+01.06.20049
+28.10.200310
 
 6
 7
 8
 9
 10
-11
 
 RU 2003 786 1270
+RU 2004 2765
 RU 2003 625
 RU 2004 2733
 RU 2003 3773
-RU 2003 625
-RU 2003 3885
 
 5
 
 946.513
 
+Commercio estero
+
+Cantoni
+
+Data dell’adesione
+
+Entrata in vigore
+
+Neuchâtel
+Ginevra
+Giura
+
+07.01.2003
+25.07.2001
+01.07.2003
+
+08.04.200311
+04.02.2003
+04.11.200312
+
+11
+12
+
 6
 
-Commercio estero
+RU 2003 625
+RU 2003 3885

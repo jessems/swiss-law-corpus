@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Accord intercantonal du 23 octobre 1998 sur l'élimination des entraves techniques au commerce (AIETC)"
 short: "AIETC"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040601-fr-pdf-a.pdf"
+version: "2004-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Accord intercantonal
 sur l’élimination des entraves techniques au commerce
 (AIETC)
-du 23 octobre 1998 (Etat le 1er juin 2004)
+du 23 octobre 1998 (Etat le 8 juin 2004)
 
 Section 1
 
@@ -295,7 +295,8 @@ Soleure
 Bâle-Ville
 Bâle-Campagne
 Schaffhouse
-Appenzell Rhodes-Intérieures
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Saint-Gall
 Grisons
 Argovie
@@ -321,6 +322,7 @@ Jura
 07.06.2000
 26.06.2001
 03.04.2001
+10.02.2004
 28.02.2000
 11.01.2001
 23.05.2000
@@ -347,17 +349,18 @@ Jura
 04.02.2003
 04.02.2003
 04.02.2003
+08.06.20047
 04.02.2003
 04.02.2003
 04.02.2003
 04.02.2003
-08.04.20037
+08.04.20038
 04.02.2003
-01.06.20048
-28.10.20039
-08.04.200310
+01.06.20049
+28.10.200310
+08.04.200311
 04.02.2003
-04.11.200311
+04.11.200312
 
 6
 7
@@ -365,8 +368,10 @@ Jura
 9
 10
 11
+12
 
 RO 2003 786 1270
+RO 2004 2765
 RO 2003 625
 RO 2004 2733
 RO 2003 3773
