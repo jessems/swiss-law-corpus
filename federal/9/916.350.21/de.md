@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20010201-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und die Einfuhr von Vollmilchpulver
 
 916.350.21
 
-vom 7. Dezember 1998 (Stand am 13. März 2001)
+vom 7. Dezember 1998 (Stand am 21. Mai 2002)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 9 und 14 der Verordnung vom 7. Dezember 19981
@@ -30,20 +30,16 @@ sowie von Kasein und Kaseinaten (VEMSK),
 verordnet:
 
 Art. 14
-1 Die Ausfuhrbeihilfe für Milchprodukte nach Artikel 12 Absatz 1 Buchstabe b der
 
-MSV beträgt je Gehaltsäquivalent:
-a.
+Höhe der Beihilfen
 
-40 Rappen vom 1. Februar 2001 bis zum 30. April 2001;
+1 Die Höhe der Beihilfen zur Förderung des Absatzes von Milchprodukten im Inland
 
-b.
+sowie die Höhe der Ausfuhrbeihilfen für Käse sind im Anhang festgelegt.
+2 Die Ausfuhrbeihilfe für Milchprodukte nach Artikel 12 Absatz 1 Buchstabe b der
 
-38 Rappen ab 1. Mai 2001.
-
-2 Ein Gehaltsäquivalent entspricht dem Fett- und Proteingehalt eines Kilogramms
-Milch (73 g).
-
+MSV beträgt 31 Rappen je Gehaltsäquivalent. Ein Gehaltsäquivalent entspricht dem
+Fett- und Proteingehalt eines Kilogramms Milch (73 g).
 Art. 2
 
 Verfahren zur Herstellung von Buttermischungen
@@ -67,7 +63,8 @@ AS 1999 1220
 SR 916.350.2
 SR 916.350.3
 SR 916.355.1
-Fassung gemäss Ziff. I der V des EVD vom 10. Jan. 2001 (AS 2001 820).
+Fassung gemäss Ziff. I der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 2002 (AS
+2002 1100).
 
 1
 2
@@ -179,58 +176,40 @@ Anhang5
 Höhe der Beihilfen
 Produktebezeichnung
 
-1
-
 Beihilfe
-in Fr. je kg
-ab 1. Februar 2001
+in Franken je Kilogramm
+ab 1. Mai 2002
+
+1
 
 Beihilfen zur Förderung des Inlandabsatzes
 
-1.1 Butter
-– Vorzugsbutter
-– Vorzugsbutter
+1.1
+
+Butter
 – Buttermischungen
-– Kleinpackungen (unter 1 Kilogramm)
-– Kleinpackungen (unter 1 Kilogramm)
-– Grosspackungen (ab 1 Kilogramm)
+– Kleinpackungen (bis 1 Kilogramm)
 – Grosspackungen (ab 1 Kilogramm)
 
-1.27
-–.–– ab 1. 5.2001
-2.71
-1.75 ab 1.5.2001
-4.25
-3.29 ab 1.5.2001
+1.12
+3.16
 
-1.2 Entwässerte Butter
-– Eingesottene Butter (EB) und Milchfettfraktionen
+Entwässerte Butter
 – Eingesottene Butter (EB) und Milchfettfraktionen
 – Bratcrème
-– Bratcrème
 
-4.66
-3.49 ab 1.5.2001
-7.92
-5.92 ab 1.5.2001
+4.84
+7.27
 
-1.3 Milchfett im Speiseeis
-– Zu Speiseeis verarbeitete(r):
-– Rahm 35 % Fett
-– Rahm 35 % Fett
-– Buttermischungen
-– Buttermischungen
+Milchfett im Speiseeis
+– Zu Speiseeis verarbeiteter Rahm 35% Fett
 
-3.50
-2.95 ab 1.5.2001
-3.34
-1.70 ab 1.5.2001
+2.20
 
+1.2
+
+1.3
 1.4
-
-5
-
-4
 
 Magermilch
 – frisch verfüttert
@@ -239,29 +218,54 @@ Magermilch
 – je kg Magermilchpulver
 – je Kilogramm Magermilch bei Verarbeitung zu:
 – Säurekasein
-– Säurekasein
-– Labkasein
 – Labkasein
 – Kaseinaten
-– Kaseinaten
-– Promilk ®
 – Promilk ®
 – Miprotein ®
 
-0.12
-0.091
-1.00
-0.15
-0.14 ab 1.5.2001
-0.15
-0.14 ab 1.5.2001
-0.15
-0.14 ab 1.5.2001
-0.15
-0.14 ab 1.5.2001
-0.15
+0.08
+0.08
+0.88
+0.115
+0.115
+0.115
+0.115
+0.115
 
-Fassung gemäss Ziff. II der V des EVD vom 10. Jan. 2001 (AS 2001 820).
+1.5
+
+Vollmilchpulver und Milchkondensat
+– Vollmilchpulver (VMP) 26% FiT bei Importverzicht 0.70
+(Milchkondensat Art. 16 Abs. 4 Übergangsverordnung Milch)
+
+2
+
+Ausfuhrbeihilfen
+
+2.1
+
+Käseausfuhren in die EG
+Tarifnummern6
+
+– Emmentaler
+– Sbrinz
+– Weichkäse
+5
+6
+
+4
+
+ex 0406.9099
+ex 0406.9099
+0406.4029, 9019
+
+0.90
+1.00
+0.60
+
+Fassung gemäss Ziff. II der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 2002 (AS
+2002 1100).
+SR 632.10 Anhang
 
 916.350.21
 
@@ -270,216 +274,52 @@ und die Einfuhr von Vollmilchpulver
 
 Produktebezeichnung
 
+2.2
+
 Beihilfe
-in Fr. je kg
-ab 1. Februar 2001
+in Franken je Kilogramm
+ab 1. Mai 2002
 
-– Miprotein ®
-
-0.14 ab 1.5.2001
-
-1.5 Käse
-– Mozzarella mind. 35 % FiT
-– Mozzarella mind. 35 % FiT
-– Weichkäse mind. 45 % FiT
-– Weichkäse mind. 45 % FiT
-– Feta aus Kuhmilch mind. 45 % FiT
-– Feta aus Kuhmilch mind. 45 % FiT
-– Ziegenkäse und Käse mit Zusatz von Ziegenmilch
-mind. 45 % FiT
-– Ziegenkäse und Käse mit Zusatz von Ziegenmilch
-mind. 45 % FiT
-– Schafkäse und Käse mit Zusatz von Schafmilch
-mind. 45 % FiT
-– Schafkäse und Käse mit Zusatz von Schafmilch
-mind. 45 % FiT
-1.6 Vollmilchpulver und Milchkondensat
-– Vollmilchpulver (VMP) 26 % FiT
-– Vollmilchpulver (VMP) 26 % FiT
-– VMP 26 % bei Importverzicht FiT
-– VMP 26 % bei Importverzicht FiT
-(Milchkondensat Art. 16 Abs. 4
-Übergangsverordnung Milch)
-2
-
-0.70
-–.–– ab 1.5.2001
-1.10
-0.50 ab 1.5.2001
-1.10
-0.50 ab 1.5.2001
-1.50
-–.–– ab 1.5.2001
-1.50
-–.–– ab 1.5.2001
-
-0.40
-–.–– ab 1.5.2001
-1.25
-0.90 ab 1.5.2001
-
-Ausfuhrbeihilfen
-
-2.1 Käseausfuhren in die EG
+Käseausfuhren in andere Länder
 Tarifnummern
 
 – Emmentaler
-– Emmentaler
-– Gruyère
+– Switzerland Swiss
 – Gruyère
 – Sbrinz
-– Sbrinz
-– Frischkäse mit Inlandbeihilfen
-– Frischkäse mit Inlandbeihilfen
-– Frischkäse ohne Inlandbeihilfen
-– Frischkäse ohne Inlandbeihilfen
-– Reibkäse
+– Frischkäse
 – Reibkäse
 – Schmelzkäse
-– Schmelzkäse
+– Weichkäse
+– Halbhartkäse
+– Andere Käse
 
 ex 0406.9099
 ex 0406.9099
 ex 0406.9099
 ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-0406.10
-0406.10
-0406.10
 0406.10
 0406.20
-0406.20
 0406.30
-0406.30
+0406.4029, 9019
+0406.4081, 9091
+0406.4089, 9099
 
-2.00
-1.20 ab 1.7.2001
+1.80
+1.80
 1.00
-–.–– ab 1.7.2001
-3.70
-1.35 ab 1.7.2001
-0.95
-–.–– ab 1.7.2001
-1.90
-–.–– ab 1.7.2001
-0.80
-–.–– ab 1.7.2001
-2.80
-–.–– ab 1.7.2001
+1.80
+0.60
+0.60
+1.80
+0.60
+0.60
+0.60
+
 5
 
 916.350.21
 
-Landwirtschaft
-
-Produktebezeichnung
-
-Beihilfe
-in Fr. je kg
-ab 1. Februar 2001
-
-– Weichkäse mit Inlandbeihilfen
-– Weichkäse mit Inlandbeihilfen
-– Weichkäse ohne Inlandbeihilfen
-– Weichkäse ohne Inlandbeihilfen
-– Halbhartkäse
-– Halbhartkäse
-– Andere Käse
-– Andere Käse
-– Fertigfondue
-– Fertigfondue
-
-0406.4029, 9019
-0406.4029, 9019
-0406.4029, 9019
-0406.4029, 9019
-0406.4081, 9091
-0406.4081, 9091
-0406.4089, 9099
-0406.4089, 9099
-2106.90
-2106.90
-
-0.95
-0.75 ab 1.7.2001
-2.70
-0.75 ab 1.7.2001
-0.80
-–.–– ab 1.7.2001
-0.80
-–.–– ab 1.7.2001
-0.30
-–.–– ab 1.7.2001
-
-2.2 Käseausfuhren in andere Länder
-– Emmentaler
-– Emmentaler
-– Switzerland Swiss
-– Switzerland Swiss
-– Gruyère
-– Gruyère
-– Sbrinz
-– Sbrinz
-– Frischkäse mit Inlandbeihilfen
-– Frischkäse mit Inlandbeihilfen
-– Frischkäse ohne Inlandbeihilfen
-– Frischkäse ohne Inlandbeihilfen
-– Reibkäse
-– Schmelzkäse
-– Weichkäse mit Inlandbeihilfen
-– Weichkäse mit Inlandbeihilfen
-– Weichkäse ohne Inlandbeihilfen
-– Weichkäse ohne Inlandbeihilfen
-– Halbhartkäse
-– Andere Käse
-– Fertigfondue
-– Fertigfondue
-
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-ex 0406.9099
-0406.10
-0406.10
-0406.10
-0406.10
-0406.20
-0406.30
-0406.4029, 9019
-0406.4029, 9019
-0406.4029, 9019
-0406.4029, 9019
-0406.4081, 9091
-0406.4089, 9099
-2106.90
-2106.90
-
-3.90
-2.80 ab 1.7.2001
-3.90
-2.80 ab 1.7.2001
-2.90
-1.90 ab 1.7.2001
-5.30
-2.80 ab 1.7.2001
-0.95
-0.60 ab 1.7.2001
-1.90
-0.60 ab 1.7.2001
-0.60
-2.80
-0.95
-0.60 ab 1.7.2001
-2.70
-0.60 ab 1.7.2001
-0.60
-0.60
-0.30
-–.–– ab 1.7.2001
-
 6
+
+Landwirtschaft
