@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040101-de-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 22. Dezember 2003)
+vom 9. Dezember 1997 (Stand am 24. Februar 2004)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -89,6 +89,11 @@ von Schnittstellen der Grundversorgung (Ausgabe 2)
 Technische und administrative Vorschriften betreffend die Identifikation des
 anrufenden Anschlusses (Ausgabe 1)
 
+8.
+
+Technische und administrative Vorschriften betreffend die Qualitätskriterien
+des öffentlichen Telefondienstes (Ausgabe 1)
+
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR
 nicht publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel (AS 2001 3130, 2002 2673 4226, 2003 3246
@@ -149,7 +154,7 @@ Rufnummern ohne formelle Zuteilung
 12. Technische und administrative Vorschriften betreffend die Kurznummern für
 die Auskunftsdienste über die Verzeichnisse (Ausgabe 2)
 13. Technische und administrative Vorschriften über die Zuteilung und Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain «.ch»
-untergeordnet sind
+untergeordnet sind (Ausgabe 2)
 
 6
 
@@ -161,7 +166,7 @@ Der Text der nationalen Nummerierungspläne und der technischen und administrati
 Vorschriften wird in der AS und SR nicht publiziert. Er kann bezogen werden beim
 Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel (siehe AS 1999
 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276
-368 3246).
+368 3246, 2004 1031).
 Von der Eidgenössischen Kommunikationskommission genehmigt am 20. Aug. 2003
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
