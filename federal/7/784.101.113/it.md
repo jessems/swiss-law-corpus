@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20010901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20010901-it-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20011001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 17 aprile 2001)
+del 9 dicembre 1997 (Stato 11 settembre 2001)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -71,7 +71,7 @@ du service universel
 
 3.
 
-Prescrizioni tecniche e amministrative sull’istradamento e sull’identificazione dell’ubicazione delle chiamate d’emergenza (3 edizione)
+Prescrizioni tecniche e amministrative sull’istradamento e sull’identificazione dell’ubicazione delle chiamate d’emergenza (4a edizione)
 
 4.
 
@@ -84,8 +84,9 @@ Prescrizioni tecniche e amministrative relative al giustificativo delle tasse
 
 Aggiornato dal n. I dell’O dell’UFCOM del 15 dic. 1998 (RU 1999 600),
 del 17 apr. 2000 (RU 2000 1056), dal n. II dell’O dell’UFCOM del 22 mag. 2000
-(RU 2000 1486), del 4 set. 2000 (RU 2000 2229) e dal n. I dell’O dell’UFCOM
-del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3009).
+(RU 2000 1486), del 4 set. 2000 (RU 2000 2229), dal n. I delle O dell’UFCOM
+del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3009) e del 2 lug. 2001, in vigore
+dal 1° ott. 2001 (RU 2001 2145).
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU.
 Può essere ottenuto presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
@@ -117,7 +118,8 @@ Piano di numerazione X.12112
 5.
 
 Technische und administrative Vorschriften betreffend die Verwendung von
-Kennzahlen ohne formelle Zuteilung/Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle
+Kennzahlen ohne formelle Zuteilung / Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle
+(2a edizione)
 
 6.
 
@@ -156,7 +158,8 @@ Aggiornato dal n. I dell’O dell’UFCOM del 15 dic. 1998 (RU 1999 600),
 del 1° sett. 1999 (RU 1999 2470), del 5 nov. 1999 (RU 1999 3589), del 17 apr. 2000
 (RU 2000 1056), del 4 ago. 2000 (RU 2000 2066), dal n. II dell’O dell’UFCOM
 del 4 set. 2000 (RU 2000 2229), dal n. I delle O dell’UFCOM del 27 nov. 2000
-(RU 2000 3009) e del 27 feb. 2001, in vigore dal 1° apr. 2001 (RU 2001 1024).
+(RU 2000 3009), del 27 feb. 2001, in vigore dal 1° apr. 2001 (RU 2001 1024) e del 2 lug.
+2001, in vigore dal 1° ott. 2001 (RU 2001 2145).
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
 non è pubblicato nella RU e nella RS. Può essere ottenuto presso l’UFCOM,
 Rue de l’Avenir 44, casella postale, 2501 Bienne.

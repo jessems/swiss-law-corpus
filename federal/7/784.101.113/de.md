@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20010901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20010901-de-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20011001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 17. April 2001)
+vom 9. Dezember 1997 (Stand am 11. September 2001)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -52,6 +52,13 @@ Anhang 15
 
 Technische und administrative Vorschriften zu den
 Fernmeldediensten6
+
+5
+
+6
+
+2
+
 1.
 
 Technische Vorschriften für Zugang zu und Interkonnektion von elektronischen Verzeichnissen
@@ -63,24 +70,21 @@ Technische und administrative Vorschriften zur Dienstqualität der Grundversorgu
 3.
 
 Technische und administrative Vorschriften für die Leitweglenkung und die
-Standortidentifikation der Notrufe (Ausgabe 3)
-Technische und administrative Vorschriften betreffend die Schnittstellen von
-Fernmeldenetzen
-Technische und administrative Vorschriften für den Gebührennachweis
+Standortidentifikation der Notrufe (Ausgabe 4)
 
 4.
+
+Technische und administrative Vorschriften betreffend die Schnittstellen von
+Fernmeldenetzen
+
 5.
 
-5
+Technische und administrative Vorschriften für den Gebührennachweis
 
-6
-
-2
-
-Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600),
-vom 17. April 2000 (AS 2000 1056), Ziff. II der V des BAKOM vom 22. Mai 2000
-(AS 2000 1486), vom 4. Sept. 2000 (AS 2000 2229) und I der V des BAKOM
-vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3009).
+Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600), vom
+17. April 2000 (AS 2000 1056), Ziff. II der V des BAKOM vom 22. Mai 2000 (AS 2000
+1486), vom 4. Sept. 2000 (AS 2000 2229), I der V des BAKOM vom 27. Nov. 2000 (AS
+2000 3009) und 2. Juli 2001, in Kraft seit 1. Okt. 2001 (AS 2001 2145).
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR nicht
 publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel.
@@ -113,7 +117,7 @@ Nummerierungsplan X.12112
 5.
 
 Technische und administrative Vorschriften betreffend die Verwendung von
-Kennzahlen ohne formelle Zuteilung
+Kennzahlen ohne formelle Zuteilung (Ausgabe 2)
 
 6.
 
@@ -129,8 +133,12 @@ Vorschriften über die Verwaltung der Kommunikationsparameter
 
 Technische und administrative Vorschriften für die Aufteilung der E.164
 Nummern (Ausgabe 5)
-9. Technische und administrative Vorschriften betreffend die Verwendung von
+
+9.
+
+Technische und administrative Vorschriften betreffend die Verwendung von
 Rufnummern ohne formelle Zuteilung
+
 10. Technische und administrative Vorschriften für die Einzelnummerzuteilung
 (Ausgabe 2)13
 11. Technische und administrative Vorschriften betreffend die Einführung des
@@ -146,12 +154,12 @@ Nummerierungsplans E.164/2002
 12
 13
 
-Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600),
-vom 1. Sept. 1999 (AS 1999 2470), vom 5. Nov. 1999 (AS 1999 3589),
-vom 17. April 2000 (AS 2000 1056), vom 4. Aug. 2000 (AS 2000 2066), Ziff. II der V
-des BAKOM vom 4. Sept. 2000 (AS 2000 2229), Ziff. I der V des BAKOM
-vom 27. Nov. 2000 (AS 2000 3009) und vom 27. Februar 2001, in Kraft seit
-1. April 2001(AS 2001 1024).
+Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600), vom
+1. Sept. 1999 (AS 1999 2470), vom 5. Nov. 1999 (AS 1999 3589), vom 17. April 2000
+(AS 2000 1056), vom 4. Aug. 2000 (AS 2000 2066), Ziff. II der V des BAKOM vom
+4. Sept. 2000 (AS 2000 2229), Ziff. I der V des BAKOM vom 27. Nov. 2000 (AS 2000
+3009), 27. Febr. 2001 (AS 2001 1024) und 2. Juli 2001, in Kraft seit 1. Okt. 2001 (AS
+2001 2145).
 Der Text der nationalen Nummerierungspläne und der technischen und administrativen
 Vorschriften wird in der AS und SR nicht publiziert. Er kann bezogen werden beim
 Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel.
