@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Verordnung vom 9. November 2001 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung, HGebV)"
 short: "HGebV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20020101-de-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20021101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Schweizerischen Heilmittelinstituts
 (Heilmittel-Gebührenverordnung, HGebV)
-vom 9. November 2001 (Stand am 28. Dezember 2001)
+vom 9. November 2001 (Stand am 22. Oktober 2002)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institut),
 gestützt auf Artikel 72 Buchstabe f des Heilmittelgesetzes vom
@@ -106,9 +106,11 @@ Art. 4
 Festsetzung der Gebühren für Bewilligungen, Kontrollen
 und Dienstleistungen
 
-1 Die Gebühren für Bewilligungen, Kontrollen und Dienstleistungen setzen sich zu-
+1 Die Gebühren für Bewilligungen,
 
-sammen aus:
+Kontrollen und Dienstleistungen setzen sich
+
+zusammen aus:
 a.
 
 den Ansätzen im Anhang;
@@ -187,7 +189,8 @@ den Nachweis der Richtigkeit der Selbstdeklaration einzureichen.
 4 Reicht
 
 die Zulassungsinhaberin die Selbstdeklaration sowie den Nachweis der
-Richtigkeit der Selbstdeklaration trotz Mahnung nicht oder unvollständig ein, so erfolgt die Festsetzung der Verkaufsgebühr auf Grund einer Schätzung.
+Richtigkeit der Selbstdeklaration trotz Mahnung nicht oder unvollständig ein, so
+erfolgt die Festsetzung der Verkaufsgebühr auf Grund einer Schätzung.
 Art. 7
 
 Festsetzung der Gebühr für besondere Verwaltungsmassnahmen
@@ -195,7 +198,8 @@ Festsetzung der Gebühr für besondere Verwaltungsmassnahmen
 Die Gebühr für besondere Verwaltungsmassnahmen setzt sich zusammen aus:
 a.
 
-dem Aufwand, der dem Institut entstanden ist, gemäss Stundenansatz im Anhang;
+dem Aufwand, der dem Institut entstanden ist, gemäss Stundenansatz im
+Anhang;
 
 b.
 
@@ -270,7 +274,7 @@ Gebühren des Schweizerischen Heilmittelinstituts
 
 812.214.5
 
-Anhang
+Anhang4
 (Art. 4–7)
 
 I. Gebühren für Humanarzneimittel
@@ -344,9 +348,9 @@ Formularium stützt
 
 1 000.–
 
-3 Prüfung eines Gesuchs um Durchführung des beschleunigten Zulas-
+3 Prüfung eines Gesuchs um Durchführung des beschleunigten
 
-sungsverfahrens für ein Arzneimittel
+Zulassungsverfahrens für ein Arzneimittel
 
 5 000.–
 
@@ -367,6 +371,8 @@ der Komplementärmedizin
 
 5 Prüfung eines Gesuchs um
 
+4
+
 a.
 
 Änderung eines Arzneimittels im beschleunigten Verfahren
@@ -379,19 +385,8 @@ genehmigungspflichtige Änderung eines Arzneimittels
 
 2 000.–
 
-c.
-
-genehmigungspflichtige Änderung eines Arzneimittels ohne
-wissenschaftliche Begutachtung
-
-1 000.–
-
-d.
-
-genehmigungspflichtige Änderung eines Arzneimittels der
-Komplementärmedizin
-
-1 000.–
+Bereinigt gemäss Ziff. I der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
+(AS 2002 3321).
 
 5
 
@@ -401,11 +396,63 @@ Heilmittel
 
 Franken
 
+c.
+
+genehmigungspflichtige Änderung eines Arzneimittels im
+Rahmen eines Sammelgesuchs
+– für das erste Arzneimittel
+– für jedes weitere Arzneimittel
+
+2 000.–
+250.–
+
+d.
+
+genehmigungspflichtige Änderung eines Arzneimittels ohne
+wissenschaftliche Begutachtung
+
+1 000.–
+
 e.
+
+genehmigungspflichtige Änderung eines Arzneimittels ohne
+wissenschaftliche Begutachtung im Rahmen eines Sammelgesuchs
+– für das erste Arzneimittel
+– für jedes weitere Arzneimittel
+
+1 000.–
+250.–
+
+f.
+
+genehmigungspflichtige Änderung eines Arzneimittels
+der Komplementärmedizin
+
+1 000.–
+
+g.
+
+genehmigungspflichtige Änderung eines Arzneimittels
+der Komplementärmedizin im Rahmen eines Sammelgesuchs
+– für das erste Arzneimittel
+– für jedes weitere Arzneimittel
+
+1 000.–
+250.–
+
+h.
 
 Änderung einer Zulassungsbewilligung für ein Herstellungsverfahren
 
+i
+
+genehmigungspflichtige Änderung der Angaben und Texte
+auf Behälter und Packungsmaterial eines Arzneimittels
+(exkl. Packungsbeilage)
+
 2 000.–
+
+250.–
 
 6 Prüfung eines Gesuchs um Anerkennung
 
@@ -423,7 +470,7 @@ einer Präparate-Monografie eines Formulariums
 
 c.
 
-von Änderungen eines Formulariums oder einer Präparate-Monografie eines Formulariums
+von Änderungen eines Formulariums oder einer PräparateMonografie eines Formulariums
 
 1 000.–
 
@@ -456,6 +503,8 @@ Blutprodukts
 
 8 Prüfung eines Gesuchs um Umteilung in eine andere Abgabekategorie
 
+6
+
 a.
 
 eines Arzneimittels
@@ -468,6 +517,11 @@ eines Arzneimittels der Komplementärmedizin
 
 2 000.–
 
+Gebühren des Schweizerischen Heilmittelinstituts
+
+812.214.5
+
+Franken
 9 Prüfung eines Gesuchs um Verlängerung
 
 a.
@@ -508,8 +562,6 @@ Meldung für einen klinischen Versuch mit einem Arzneimittel
 
 12 Ausstellen oder Bestätigen
 
-6
-
 a.
 
 eines Betriebs-, Chargenfreigabe-, Einfuhr- oder Ausfuhrzertifikats
@@ -527,10 +579,6 @@ c.
 einer Beilage zu einem Zertifikat
 
 200.–
-
-Gebühren des Schweizerischen Heilmittelinstituts
-
-812.214.5
 
 II. Gebühren für Betäubungsmittel, psychotrope Stoffe, Vorläufer
 oder andere Chemikalien, die zur Herstellung von Betäubungsmitteln
@@ -550,9 +598,9 @@ Ausfuhr
 
 III. Gebühren für Medizinprodukte
 Franken
-1 Bezeichnung einer Konformitätsbewertungsstelle für Medizinpro-
+1 Bezeichnung einer Konformitätsbewertungsstelle für Medizin-
 
-dukte
+produkte
 
 5 000.–
 
@@ -567,16 +615,22 @@ für Medizinprodukte
 einem Medizinprodukt
 
 1 000.–
+7
 
+812.214.5
+
+Heilmittel
+
+Franken
 4 Prüfung eines Gesuchs um Gewährung einer Ausnahmebewilligung
 
 für das Inverkehrbringen eines nicht konformen Medizinprodukts
 
 1 000.–
 
-5 Ausstellen eines Einfuhr- oder Ausfuhrzertifikats für ein Medizinpro-
+5 Ausstellen eines Einfuhr- oder Ausfuhrzertifikats für ein Medizin-
 
-dukt
+produkt
 
 100.–
 
@@ -618,39 +672,72 @@ einer Präparate-Monografie eines Formulariums
 
 c.
 
-von Änderungen eines Formulariums oder einer Präparate-Monografie eines Formulariums
+von Änderungen eines Formulariums oder einer PräparateMonografie eines Formulariums
 
 500.–
 
-7
-
-812.214.5
-
-Heilmittel
-
-Franken
 3 Prüfung eines Gesuchs um
 
 a.
 
 genehmigungspflichtige Änderung eines Arzneimittels
 
+1 000.–
+
 b.
+
+genehmigungspflichtige Änderung eines Arzneimittels im
+Rahmen eines Sammelgesuchs
+– für das erste Arzneimittel
+– für jedes weitere Arzneimittel
+
+1 000.–
+250.–
+
+c.
+d.
+
+genehmigungspflichtige Änderung eines Arzneimittels ohne
+wissenschaftliche Begutachtung
+genehmigungspflichtige Änderung eines Arzneimittels ohne
+wissenschaftliche Begutachtung im Rahmen eines Sammelgesuchs
+– für das erste Arzneimittel
+– für jedes weitere Arzneimittel
+
+500.–
+
+e.
 
 Verlängerung einer Zulassung eines Arzneimittels
 
-1 000.–
+500.–
+250.–
+250.–
+
+f.
+
+genehmigungspflichtige Änderung der Angaben und Texte
+auf Behälter und Packungsmaterial eines Arzneimittels
+(exkl. Packungsbeilage)
+
 250.–
 
 4 Kontrolle der Auflagen und Bedingungen beim Monitored Release
 
 eines Arzneimittels
 
+8
+
 750.–
 
+812.214.5
+
+Gebühren des Schweizerischen Heilmittelinstituts
+
+Franken
 5 Entgegennahme einer meldepflichtigen Änderung eines Arzneimittels
 
-500.–
+250.–
 
 6 Ausstellen oder Bestätigen
 
@@ -664,14 +751,30 @@ b.
 
 eines Produktzertifikats
 
-100.–
+200.–
 
 c.
 
 einer Beilage zu einem Zertifikat
 
+100.–
+
 V. Verkaufsgebühren
 Stufe
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
 
 Fabrikabgabepreis des Arzneimittels
 in Franken
@@ -680,101 +783,39 @@ Gebühr
 pro verkaufte Packung
 in Franken
 
-1
-
-0–
-
-1.99
-
-–.01
-
-2
-
-2–
-
-4.99
-
-–.03
-
-3
-
+0– 1.99
+2– 4.99
 5– 10.99
-
-–.06
-
-4
-
 11– 16.99
-
-–.1
-
-5
-
 17– 21.99
-
-–.14
-
-6
-
 22– 27.99
-
-–.18
-
-7
-
 28– 41.99
-
-–.25
-
-8
-
 42– 55.99
-
-–.35
-
-9
-
 65– 90.99
-
-–.4
-
-10
-
 91–121.99
-
-–.5
-
-11
-
 122–194.99
-
-–.7
-
-12
-
 195–364.99
-
-1.0
-
-13
-
 ab 365
 
+–.01
+–.03
+–.06
+–.1
+–.14
+–.18
+–.25
+–.35
+–.4
+–.5
+–.7
+1.0
 1.5
-
-8
-
-200.–
-
-Gebühren des Schweizerischen Heilmittelinstituts
-
-812.214.5
 
 VI. Gebühren für Betriebsbewilligungen und Inspektionen
 Franken
-1 Prüfung eines Gesuchs um Erteilung oder Verlängerung einer Be-
+1 Prüfung eines Gesuchs um Erteilung oder Verlängerung einer
 
-triebsbewilligung für
+Betriebsbewilligung für
 a.
 
 die Herstellung von Arzneimitteln
@@ -799,6 +840,12 @@ die Ausfuhr von verwendungsfertigen Arzneimitteln
 
 500.–
 
+9
+
+812.214.5
+
+Heilmittel
+
 e.
 
 den Handel mit Arzneimitteln von der Schweiz aus im Ausland
@@ -817,7 +864,8 @@ die Herstellung und Verarbeitung von Betäubungsmitteln
 
 h.
 
-den Anbau von Pflanzen oder Pilzen zur Gewinnung von Betäubungsmitteln
+den Anbau von Pflanzen oder Pilzen zur Gewinnung von
+Betäubungsmitteln
 
 500.–
 
@@ -879,7 +927,8 @@ die Herstellung und Verarbeitung von Betäubungsmitteln
 
 h.
 
-den Anbau von Pflanzen oder Pilzen zur Gewinnung von Betäubungsmitteln
+den Anbau von Pflanzen oder Pilzen zur Gewinnung von
+Betäubungsmitteln
 
 200.–
 
@@ -901,12 +950,6 @@ den Verkehr mit Vorläuferchemikalien
 
 800.–
 
-9
-
-812.214.5
-
-Heilmittel
-
 VII. Verwaltungsgebühren
 Franken
 
@@ -919,13 +962,25 @@ Franken
 
 besondere Verwaltungsmassnahmen nach Aufwand pro Stunde
 
+10
+
 200.–
+
+Gebühren des Schweizerischen Heilmittelinstituts
+
+812.214.5
 
 IX. Gebühren für schriftliche Auskünfte
 Franken
 
 Gebühr für schriftliche Auskünfte nach Aufwand pro Stunde
 
-10
-
 200.–
+
+11
+
+812.214.5
+
+12
+
+Heilmittel
