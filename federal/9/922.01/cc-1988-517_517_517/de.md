@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20010415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20010415-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.01
 
 (Jagdverordnung, JSV)
-vom 29. Februar 1988 (Stand am 10. April 2001)
+vom 29. Februar 1988 (Stand am 4. Februar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Bundesgesetzes vom 20. Juni 19861
@@ -137,11 +137,9 @@ Art. 3 bis 5
 Beschränkung und Erweiterung jagdbarer Arten und Schonzeiten
 
 1 Die Moorente ist geschützt.
-2 Zur
+2 Zur Verhütung von Wildschäden können Wildschweine, die im laufenden Jahr
 
-Verhütung von Wildschäden können Wildschweine, die im laufenden Jahr
 oder im Vorjahr geboren wurden, während der Schonzeit ausserhalb des Waldes gejagt werden. Die Kantone erlassen die entsprechenden Richtlinien.
-
 3
 4
 
@@ -208,9 +206,9 @@ d.
 die Art des geplanten Eingriffs in den Bestand.
 
 3 Sie melden dem Bundesamt jährlich Ort, Zeit und Erfolg der Eingriffe.
-4 Das Eidgenössische Departement des Innern (Departement) legt in einer Verord-
+4 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-nung die Regulierung von Steinbockbeständen fest. Es hört zuvor die Kantone an.
+tion8 (Departement) legt in einer Verordnung die Regulierung von Steinbockbeständen fest. Es hört zuvor die Kantone an.
 Art. 5
 
 Präparation von geschützten Tieren
@@ -227,6 +225,7 @@ verwaltung des Kantons melden, aus dem das Tier stammt:
 
 6
 7
+8
 
 a.
 
@@ -244,6 +243,16 @@ d.
 
 Sing- und Zwergschwan, alle Wildgänse, Marmelente, Scheckente, Kragenente, Ruderente, Kolbenente, alle Sägerarten;
 
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+
+3
+
+922.01
+
+Jagd
+
 e.
 
 Auerhuhn, Haselhuhn, Steinhuhn, Wachtel;
@@ -251,15 +260,6 @@ Auerhuhn, Haselhuhn, Steinhuhn, Wachtel;
 f.
 
 alle Taggreifvögel;
-
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
-
-3
-
-922.01
-
-Jagd
 
 g.
 
@@ -299,7 +299,6 @@ b.
 nachgewiesen ist, dass Erwerb, Haltung oder Pflege der Tiere der Gesetzgebung über Tierschutz sowie über Jagd und Artenschutz genügt.
 
 2 Die Bewilligung zur Pflege wird ausserdem nur erteilt, wenn ein Tier nachweislich
-
 pflegebedürftig ist. Sie ist zu befristen.
 3 Das Bundesamt erlässt Richtlinien über die Pflege von Taggreifvögeln und Eulen.
 
@@ -311,7 +310,7 @@ Handel mit geschützten Tieren
 
 Ausgenommen sind Tiere, die in Gefangenschaft geboren wurden und für die eine
 Zuchtbestätigung vorliegt, oder die entsprechend gekennzeichnet sind, sowie Steinböcke, die gemäss Artikel 4 Absatz 4 gefangen wurden.
-2 Die Bestimmungen der Artenschutzverordnung vom 19. August 19818 über Ein-,
+2 Die Bestimmungen der Artenschutzverordnung vom 19. August 19819 über Ein-,
 Durch- und Ausfuhr bleiben vorbehalten.
 
 Art. 8
@@ -329,15 +328,13 @@ Oryctolagus cuniculus
 Sylvilagus spec.
 Tamias sibiricus
 Ondatra zibethicus
-Myocastor coypus
 
 Wildkaninchen
 nordamerikanisches Baumwollschwanzkaninchen
 Streifenhörnchen
 Bisamratte
-Nutria
 
-8
+9
 
 4
 
@@ -351,6 +348,7 @@ Lateinisch
 
 Deutsch
 
+Myocastor coypus
 Nyctereutes procyonoides
 Procyon lotor
 Cervus dama
@@ -360,6 +358,7 @@ Ovis ammon musimon
 Alectoris chukar
 Alectoris rufa
 
+Nutria
 Marderhund
 Waschbär
 Damhirsch
@@ -389,10 +388,9 @@ c.
 
 weder Nachteile für die Erhaltung der Artenvielfalt und die genetische Eigenart noch für die Land- und Forstwirtschaft entstehen.
 
-4 Das
+4 Das Bundesamt kann mit Zustimmung der Kantone bewilligen, dass Tiere ge-
 
-Bundesamt kann mit Zustimmung der Kantone bewilligen, dass Tiere geschützter Arten, die in der Schweiz bereits vorkommen und in ihrem Bestand bedroht sind, ausgesetzt werden. Die Bewilligung wird nur erteilt, wenn die Voraussetzungen gemäss Absatz 3 erfüllt sind.
-
+schützter Arten, die in der Schweiz bereits vorkommen und in ihrem Bestand bedroht sind, ausgesetzt werden. Die Bewilligung wird nur erteilt, wenn die Voraussetzungen gemäss Absatz 3 erfüllt sind.
 5 Wer Tiere aussetzen will, muss sie markieren und melden (Art. 13 Abs. 4).
 
 3. Abschnitt: Wildschaden
@@ -404,9 +402,9 @@ Selbsthilfemassnahmen gegen Tiere geschützter Arten
 
 und Haussperlinge, Stare, Wacholderdrosseln und Amseln.
 2 Die Kantone bezeichnen die zulässigen Hilfsmittel und legen fest, wer in welchem
-
 Gebiet und in welchem Zeitraum Selbsthilfemassnahmen ergreifen darf.
-Art. 109
+
+Art. 1010
 
 Entschädigung und Schadenverhütung
 
@@ -414,7 +412,7 @@ Entschädigung und Schadenverhütung
 
 den Abgeltungen:
 
-9
+10
 
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
 
@@ -439,10 +437,12 @@ verursacht werden.
 4 Der Bund kann Massnahmen fördern, die in regionalen Projekten getroffen werden,
 
 um Wildschäden durch Luchse, Bären oder Wölfe zu verhüten.
-5 Das Bundesamt kann bewilligen, dass Luchse, Biber, Fischotter, Adler, Bären und
+5 Das Bundesamt kann Massnahmen gegen Biber, Fischotter und Adler verfügen, die
 
-Wölfe, die untragbare Schäden verursachen, ausnahmsweise abgeschossen oder eingefangen werden. Vorbehalten ist Artikel 21 Absatz 3.
-6 Das Bundesamt erstellt Konzepte für die Tierarten nach Absatz 1. Sie enthalten namentlich Grundsätze über den Schutz, den Abschuss oder Fang, die Verhütung und
+erheblichen Schaden anrichten.11
+6 Das Bundesamt erstellt Konzepte für die Tierarten nach Absatz 1. Sie enthalten na-
+
+mentlich Grundsätze über den Schutz, den Abschuss oder Fang, die Verhütung und
 Ermittlung von Schäden sowie die Entschädigung von Verhütungsmassnahmen.
 
 4. Abschnitt: Forschung
@@ -455,13 +455,12 @@ Forschung über wildlebende Säugetiere und Vögel
 Bedeutung für ihre Tätigkeit im öffentlichen Interesse Finanzhilfen gewähren. Diese
 können mit Auflagen verbunden werden.
 2 Das Bundesamt unterstützt im Rahmen der bewilligten Kredite die praxisorientierte
-
 wildbiologische und ornithologische Forschung, insbesondere Untersuchungen über
 den Artenschutz, die Beeinträchtigung von Lebensräumen, über Wildschäden und
 Krankheiten wildlebender Tiere.
 3 Das Bundesamt kann mit Zustimmung der kantonalen Jagdbehörden Organe der
-
 Jagdaufsicht oder Jagdberechtigte zur Unterstützung von wissenschaftlichen Untersuchungen beiziehen.
+
 Art. 12
 
 Schweizerische Dokumentationsstelle für Wildforschung
@@ -472,24 +471,25 @@ Art. 13
 
 Markierung wildlebender Säugetiere und Vögel
 
-1 Die Kantone können Aktionen zur Markierung jagdbarer
+1 Die Kantone können Aktionen zur Markierung jagdbarer Säugetiere und Vögel
 
-Säugetiere und Vögel
 bewilligen, sofern sie wissenschaftlichen Zwecken, der Jagdplanung oder der Erhaltung der Artenvielfalt dienen.
 
-2 Aktionen zur Markierung geschützter Säugetiere und Vögel kann das Bundesamt
-
-nach Anhören der Kantone bewilligen, sofern sie wissenschaftlichen Zwecken oder
-der Erhaltung der Artenvielfalt dienen.
+11
 
 6
+
+Fassung gemäss Ziff. I der V vom 15. Jan. 2003 (AS 2003 269).
 
 922.01
 
 Verordnung
 
-3 Das Bundesamt bezeichnet Stellen, welche die Markierungsaktionen koordinieren.
+2 Aktionen zur Markierung geschützter Säugetiere und Vögel kann das Bundesamt
 
+nach Anhören der Kantone bewilligen, sofern sie wissenschaftlichen Zwecken oder
+der Erhaltung der Artenvielfalt dienen.
+3 Das Bundesamt bezeichnet Stellen, welche die Markierungsaktionen koordinieren.
 Diese Stellen legen die Art der Markierung, die Meldung und Rückmeldung markierter Tiere fest und informieren die beteiligten Stellen und Personen. Sie erstellen
 jährlich einen Bericht zuhanden des Bundesamtes.
 4 Alle Tiere, die markiert und freigelassen werden, müssen den Koordinationsstellen
@@ -507,13 +507,13 @@ Art. 15
 Vollzug des Gesetzes durch die Kantone
 
 Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Gesetzes.
-Art. 15a10
+Art. 15a12
 
 Vollzug des Gesetzes durch den Bund
 
 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen
 sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für
-die Mitwirkung des Bundesamtes gelten die Artikel 62a und 62b des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 199711.
+die Mitwirkung des Bundesamtes gelten die Artikel 62a und 62b des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 199713.
 Art. 16
 
 Eidgenössische Jagdstatistik
@@ -523,12 +523,9 @@ Eidgenössische Jagdstatistik
 wichtigsten jagdbaren und geschützten Tierarten, die Anzahl der erlegten und der
 eingegangenen Tiere sowie die gemeldeten präparierten geschützten Tiere. Sie machen zudem Angaben über die Anzahl der Jäger, die verwendeten verbotenen Hilfsmittel und über die zur Verhütung und Vergütung von Wildschäden aufgewendeten
 Mittel.
-2 Das Bundesamt kann in besonderen Fällen, insbesondere wenn der Bestand einer
 
-Art stark zu- oder abnimmt, von den Kantonen weitere statistische Unterlagen verlangen und Richtlinien über die Erhebung der Bestände erlassen. Es hört die Kantone vorher an.
-
-10
-11
+12
+13
 
 Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 SR 172.010
@@ -537,9 +534,12 @@ SR 172.010
 
 922.01
 
-Art. 17
-
 Jagd
+
+2 Das Bundesamt kann in besonderen Fällen, insbesondere wenn der Bestand einer
+
+Art stark zu- oder abnimmt, von den Kantonen weitere statistische Unterlagen verlangen und Richtlinien über die Erhebung der Bestände erlassen. Es hört die Kantone vorher an.
+Art. 17
 
 Entzug der Jagdberechtigung
 
@@ -547,40 +547,36 @@ Das Bundesamt stellt den Kantonen jährlich eine Liste der Personen zu, denen di
 Jagdberechtigung nach Artikel 20 Absatz 1 des Gesetzes entzogen worden ist.
 Art. 18
 
-Bundesamt12
+Bundesamt14
 
 1 Das Bundesamt hat die Aufsicht über den Vollzug des Gesetzes.
 2 Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Ab-
 
-satz 1.13
+satz 1.15
 
 7. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 7. Juni 197114 zum Bundesgesetz über Jagd und
+Die Vollziehungsverordnung vom 7. Juni 197116 zum Bundesgesetz über Jagd und
 Vogelschutz wird aufgehoben.
 Art. 20
 
 Änderung bisherigen Rechts
 
-1. Die Artenschutzverordnung vom 19. August 198115 wird wie folgt geändert:
+1. Die Artenschutzverordnung vom 19. August 198117 wird wie folgt geändert:
 Ingress, dritte Zeile
 ...
 Art. 1 Abs. 1 Einleitung und Bst. c. sowie Abs. 2
 ...
 Art. 5 Bst. d–f
 ...
-Art. 7
-...
-Art. 7a
-...
 
-12
-13
 14
 15
+16
+17
 
 8
 
@@ -593,8 +589,12 @@ SR 453. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Verordnung
 
-2. ...16
-3. Die Verordnung vom 19. August 198117 über die eidgenössischen Jagdbanngebiete wird wie folgt geändert:
+Art. 7
+...
+Art. 7a
+...
+2. ...18
+3. Die Verordnung vom 19. August 198119 über die eidgenössischen Jagdbanngebiete wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
 Art. 21
@@ -620,12 +620,8 @@ d.
 
 die eidgenössischen Grenzwächter, soweit die Mitwirkung ohne Beeinträchtigung ihrer übrigen dienstlichen Aufgaben möglich ist.
 
-2 Das Rebhuhn darf bis zum 1. April 2008 nicht gejagt werden.18
-
-3 Bis zum Inkrafttreten der entsprechenden Anpassung des Jagdgesetzes vom
-20. Juni 198619, längstens aber bis zum 31. Dezember 2003, können versuchsweise
-die Kantone die Massnahmen nach Artikel 10 Absatz 5 für Luchse, Bären und Wölfe
-bewilligen; sie teilen die Bewilligungen dem Bundesamt mit und führen in Zusammenarbeit mit diesem eine Erfolgskontrolle durch.20
+2 Das Rebhuhn darf bis zum 1. April 2008 nicht gejagt werden.20
+3 ...21
 
 Art. 22
 
@@ -633,19 +629,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1988 in Kraft.
 
-16
-17
 18
 19
 20
+21
 
 Aufgehoben durch Art. 6 Abs. 2 der V vom 1. Nov. 1989 über die Mitteilung kantonaler
 Strafentscheide [AS 1989 2328].
 [AS 1981 1452, 1986 1440. AS 1991 2304 Art. 18]
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. April 1998
 (AS 1998 708).
-SR 922.0
-Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1005).
+Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1005). Aufgehoben durch
+Ziff. I der V vom 15. Jan. 2003 (AS 2003 269).
 
 9
 

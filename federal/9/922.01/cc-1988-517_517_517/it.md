@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20010415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20010415-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+922.01
 Ordinanza
 su la caccia e la protezione dei mammiferi
 e degli uccelli selvatici
-
-922.01
-
 (Ordinanza sulla caccia OCP)
-del 29 febbraio 1988 (Stato 10 aprile 2001)
+del 29 febbraio 1988 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 20 giugno 19861 sulla caccia (legge),
@@ -76,7 +74,8 @@ RS 922.0
 
 Caccia
 
-mira con convertitore elettronico d’immagine (apparecchi agli infrarossi, intensificatori della luce residua) e silenziatori;
+mira con convertitore elettronico d’immagine (apparecchi agli infrarossi,
+intensificatori della luce residua) e silenziatori;
 c.
 
 esplosivi, veleni, sostanze soporifere, esche avvelenate o soporifere;
@@ -139,10 +138,10 @@ Limitazione ed estensione delle specie cacciabili e dei periodi di
 protezione
 
 1 La moretta tabaccata è protetta.
-2 Per la prevenzione dei danni da selvaggina, è possibile cacciare al di fuori del bo-
+2 Per la prevenzione dei danni da selvaggina, è possibile cacciare al di fuori del
 
-sco durante il periodo di protezione i cinghiali nati nell’anno in corso oppure l’anno
-precedente. I Cantoni emanano le necessarie direttive.
+bosco durante il periodo di protezione i cinghiali nati nell’anno in corso oppure
+l’anno precedente. I Cantoni emanano le necessarie direttive.
 
 3
 4
@@ -213,9 +212,9 @@ il genere di intervento previsto.
 3 Comunicano annualmente all’Ufficio federale il luogo, il momento e il risultato
 
 degli interventi.
-4 Il Dipartimento federale dell’interno (Dipartimento) stabilisce in un’ordinanza la
+4 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento)9 stabilisce in un’ordinanza la regolazione dell’effettivo degli
+stambecchi. Consulta previamente i Cantoni.
 
-regolazione dell’effettivo degli stambecchi. Consulta previamente i Cantoni.
 Art. 5
 
 Imbalsamatura di animali protetti
@@ -232,6 +231,7 @@ all’amministrazione della caccia del Cantone da cui proviene l’animale:
 
 7
 8
+9
 
 a.
 
@@ -245,22 +245,25 @@ c.
 
 l’airone purpureo, l’airone nano, la cicogna bianca;
 
-d.
-
-il cigno selvatico e il cigno minore, tutte le oche selvatiche, l’anitra marmorizzata, l’edredone di Steller, la moretta arlecchina, il gobbo rugginoso, il fistione turco, tutte le specie di smerghi;
-
-e.
-
-la femmina dell’urogallo, il francolino di monte, la coturnice, la quaglia;
-
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 3
 
 922.01
 
 Caccia
+
+d.
+
+il cigno selvatico e il cigno minore, tutte le oche selvatiche, l’anitra marmorizzata, l’edredone di Steller, la moretta arlecchina, il gobbo rugginoso, il
+fistione turco, tutte le specie di smerghi;
+
+e.
+
+la femmina dell’urogallo, il francolino di monte, la coturnice, la quaglia;
 
 f.
 
@@ -296,9 +299,11 @@ Art. 6
 
 Tenuta in cattività e cura di animali protetti
 
-1 L’autorizzazione di tenere in cattività e curare animali protetti è accordata sola-
+1 L’autorizzazione
 
-mente se:
+di tenere in cattività e curare animali protetti è accordata
+
+solamente se:
 a.
 
 non è messa in pericolo la sopravvivenza della specie allo stato selvatico; e
@@ -319,19 +324,12 @@ Commercio di animali protetti
 1 È vietato offrire e vendere animali vivi delle specie protette. Sono eccettuati gli
 
 animali nati in cattività per i quali esiste un attestato di allevamento oppure che sono
-adeguatamente contrassegnati nonché gli stambecchi catturati giusta l’articolo 4 capoverso 4.
-2 Sono salve le disposizioni dell’ordinanza del 19 agosto 19819 sulla conservazione
+adeguatamente contrassegnati nonché gli stambecchi catturati giusta l’articolo 4
+capoverso 4.
+2 Sono salve le disposizioni dell’ordinanza del 19 agosto 198110 sulla conservazione
 delle specie relative all’importazione, al transito e all’esportazione.
 
-Art. 8
-1 Gli
-
-Messa in libertà di animali
-
-animali che non appartengono alla varietà delle specie indigene o causano
-danni ingenti non possono essere messi in libertà. Ciò vale in particolare per le seguenti specie:
-
-9
+10
 
 4
 
@@ -339,6 +337,17 @@ RS 453
 
 Protezione dei mammiferi e degli uccelli selvatici - O
 
+Art. 8
+
+922.01
+
+Messa in libertà di animali
+
+1 Gli
+
+animali che non appartengono alla varietà delle specie indigene o causano
+danni ingenti non possono essere messi in libertà. Ciò vale in particolare per le
+seguenti specie:
 Latino
 
 Italiano
@@ -371,14 +380,10 @@ muflone
 pernice chukan
 pernice rossa
 
-922.01
-
 2 I Cantoni prendono provvedimenti affinché gli animali di cui al capoverso 1 ritornati allo stato selvatico non si propaghino e non si moltiplichino.
-3 Il
-
-Dipartimento può, con l’approvazione dei Cantoni interessati, autorizzare la
-messa in libertà di animali di specie indigene ormai scomparse dalla Svizzera. Va
+3 Il Dipartimento può, con l’approvazione dei Cantoni interessati, autorizzare la messa in libertà di animali di specie indigene ormai scomparse dalla Svizzera. Va
 provato che:
+
 a.
 
 esiste un biotopo sufficientemente grande adatto alla specie;
@@ -407,14 +412,13 @@ mattugi e passeri domestici, stornelli, cesene e merli.
 2 I Cantoni designano i mezzi autorizzati e determinano chi può prendere misure di
 
 autodifesa, in quale regione e in quale momento.
-
 5
 
 922.01
 
 Caccia
 
-Art. 1010
+Art. 1011
 
 Risarcimento e prevenzione dei danni
 
@@ -437,10 +441,9 @@ costi rimanenti.
 4 La Confederazione può promuovere misure nell’ambito di progetti regionali desti-
 
 nati alla prevenzione dei danni da selvaggina causati da linci, orsi o lupi..
-5 L’Ufficio federale può autorizzare eccezionalmente l’abbattimento o la cattura di
+5 L’Ufficio federale può ordinare misure contro castori, lontre e aquile che causano
 
-linci, castori, lontre, aquile, orsi e lupi che causano danni insopportabili. Resta salvo
-l’articolo 21 capoverso 3.
+danni rilevanti.12
 6 L’Ufficio federale elabora strategie di tutela delle specie animali ai sensi del capoverso 1. Si tratta segnatamente di definire principi che reggono la protezione, l’abbattimento o la cattura di dette specie, nonché la prevenzione e l’accertamento dei
 danni e il risarcimento delle spese causate dalle misure di prevenzione.
 
@@ -465,11 +468,13 @@ Centro svizzero di documentazione per la ricerca sulla selvaggina
 Il Dipartimento stabilisce i compiti del Centro svizzero di documentazione per la
 ricerca sulla selvaggina.
 
-10
+11
+12
 
 6
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1005).
+Nuovo testo giusta il n. I dell’O del 15 gen. 2003 (RU 2003 269).
 
 Protezione dei mammiferi e degli uccelli selvatici - O
 
@@ -481,7 +486,8 @@ Marcatura di mammiferi e uccelli selvatici
 
 1 I Cantoni possono autorizzare campagne di marcatura di mammiferi e uccelli che
 
-possono essere cacciati purché queste campagne servano a scopi scientifici, alla pianificazione della caccia o alla conservazione della diversità della specie.
+possono essere cacciati purché queste campagne servano a scopi scientifici, alla
+pianificazione della caccia o alla conservazione della diversità della specie.
 2 L’Ufficio federale, sentiti i Cantoni, può autorizzare campagne di marcatura di
 mammiferi e uccelli protetti purché queste campagne servano a scopi scientifici o
 alla conservazione della diversità delle specie.
@@ -503,14 +509,14 @@ Esecuzione della legge da parte dei Cantoni
 
 I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in vigore
 della legge.
-Art. 15a11
+Art. 15a13
 
 Esecuzione della legge da parte della Confederazione
 
 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’Ufficio federale è retta dagli articoli 62a e
-62b della legge federale del 21 marzo 199712 sull’organizzazione del Governo e
+62b della legge federale del 21 marzo 199714 sull’organizzazione del Governo e
 dell’Amministrazione.
 Art. 16
 
@@ -518,8 +524,9 @@ Statistica federale della caccia
 
 1 Ogni anno entro il 30 giugno i Cantoni comunicano all’Ufficio federale l’effettivo
 
-delle più importanti specie animali cacciabili e protette, il numero degli animali uc11
-12
+delle più importanti specie animali cacciabili e protette, il numero degli animali
+13
+14
 
 Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
@@ -531,7 +538,7 @@ RS 172.010
 
 Caccia
 
-cisi e morti nonché gli animali protetti imbalsamati annunciati. Inoltre danno indicazioni sul numero dei cacciatori, sui mezzi ausiliari di caccia vietati che sono stati
+uccisi e morti nonché gli animali protetti imbalsamati annunciati. Inoltre danno indicazioni sul numero dei cacciatori, sui mezzi ausiliari di caccia vietati che sono stati
 usati e sui mezzi impiegati per la prevenzione e il risarcimento dei danni causati
 dalla selvaggina.
 2 In casi particolari, soprattutto quando l’effettivo di una specie aumenta o diminuisce fortemente, l’Ufficio federale può esigere dai Cantoni altre informazioni statistiche ed emanare direttive sul censimento degli effettivi. Consulta previamente i
@@ -545,40 +552,40 @@ L’Ufficio federale consegna ogni anno ai Cantoni un elenco delle persone cui �
 ritirata l’autorizzazione di caccia giusta l’articolo 20 capoverso 1 della legge.
 Art. 18
 
-Ufficio federale13
+Ufficio federale15
 
 1 L’Ufficio federale vigila sull’esecuzione della legge.
-2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11 capoverso 1.14
+2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11
+capoverso 1.16
 
 Sezione 7: Disposizioni finali
 Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 197115, della legge federale su la caccia e la
+L’ordinanza d’esecuzione, del 7 giugno 197117, della legge federale su la caccia e la
 protezione degli uccelli è abrogata.
 Art. 20
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 19 agosto 198116 sulla conservazione delle specie è modificata
+1. L’ordinanza del 19 agosto 198118 sulla conservazione delle specie è modificata
 come segue:
 Ingresso, terzo comma
 ...
 Art. 1 cpv. 1 periodo introduttivo, lett. c e cpv. 2
 ...
 
-13
-
-14
 15
+
 16
+17
+18
 
 8
 
-Nuovo testo giusta il n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
-competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
-(RU 1996 2243).
+Nuovo testo giusta il n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996
+2243).
 Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
 decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
 [RU 1971 851]
@@ -594,9 +601,8 @@ Art. 7
 ...
 Art. 7a
 ...
-2 . ...17
-
-3. L’ordinanza del 19 agosto 198118 sulle bandite federali è modificata come segue:
+2 . ...19
+3. L’ordinanza del 19 agosto 198120 sulle bandite federali è modificata come segue:
 Art. 1 cpv. 2
 ...
 Art. 21
@@ -624,30 +630,25 @@ le guardie di confine, compatibilmente con le esigenze di servizio.
 
 2 La pernice, comunemente detta starna, non può essere cacciata sino al 1° aprile
 
-2008.19
-3 A titolo sperimentale, sino all’entrata in vigore della corrispondente modifica della
+2008.21
+3 ...22
 
-legge federale del 20 giugno 198620 sulla caccia, ma al più tardi fino al 31 dicembre
-2003, i Cantoni possono autorizzare le misure di cui all’articolo 10 capoverso 5 per
-linci, orsi e lupi; essi notificano all’Ufficio federale le autorizzazioni rilasciate e, in
-collaborazione con esso, effettuano un controllo dei risultati.21
 Art. 22
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1988.
 
-17
-18
 19
 20
 21
+22
 
 Abrogato dall’art. 6 cpv. 2 dell’O del 1° nov. 1989 sulla comunicazione [RU 1989 2328].
 [RU 1981 1452, 1986 1440. RU 1991 2304 art. 18].
 Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° apr. 1998 (RU 1998 708).
-RS 922.0
-Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1005).
+Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1005). Abrogato dal n. I dell’O del
+15 gen. 2003 (RU 2003 269).
 
 9
 
