@@ -5,34 +5,33 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3114_3114_3114"
 title: "Ordonnance de l'OFAG du 7 décembre 1998 sur l'échelonnement des taux forfaitaires de l'aide à l'investissement (OFOR)"
 short: "OFOR"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3114_3114_3114/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3114_3114_3114-19990101-fr-pdf-a.pdf"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3114_3114_3114/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3114_3114_3114-20000101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance de l’OFAG
-sur l’échelonnement des taux forfaitaires de l’aide à
-l’investissement
+sur l’échelonnement des taux forfaitaires
+de l’aide à l’investissement
 
 913.211
 
 (OFOR)
-du 7 décembre 1998 (Etat le 24 décembre 1998)
+du 7 décembre 1998 (Etat le 1er février 2000)
 
 L’Office fédéral de l’agriculture,
-vu les art. 19, al. 4, 43, al. 5 et 46, al. 5, de l’ordonnance du 7 décembre 19981 sur
+vu les art. 19, al. 4, 43, al. 5 et 46, al. 5, de l’ordonnance du 7 décembre 1998 1 sur
 les améliorations structurelles,
 arrête:
+
 Art. 1
 
 Echelonnement de l’aide à l’investissement
 
-L’échelonnement des taux forfaitaires de l’aide à l’investissement applicables à l’aide
-initiale, ainsi qu’à l’aide accordée pour les maisons d’habitation, les bâtiments
-d’exploitation destinés aux animaux consommant des fourrages grossiers, les remises,
-les bâtiments alpestres, les porcheries et les poulaillers, de même que les suppléments
-alloués pour les systèmes de stabulation particulièrement respectueux des animaux
-(SST) sont fixés dans l’annexe.
+L’échelonnement des taux forfaitaires de l’aide à l’investissement applicables à
+l’aide initiale, ainsi qu’à l’aide accordée pour les maisons d’habitation, les bâtiments
+d’exploitation destinés aux animaux consommant des fourrages grossiers, les remises, les bâtiments alpestres, les porcheries et les poulaillers, de même que les suppléments alloués pour les systèmes de stabulation particulièrement respectueux des
+animaux (SST) sont fixés dans l’annexe.
 Art. 2
 
 Prise en compte de l’emplacement de la surface agricole utile
@@ -53,15 +52,14 @@ Art. 3
 
 Aide à l’investissement maximale par exploitation
 
-L’aide à l’investissement allouée pour les bâtiments d’exploitation est plafonnée à 40
-unités de gros bétail (UGB) par exploitation. Pour les bâtiments communautaires
-(communautés d’exploitation et d’élevage et communautés similaires), elle est limitée
-à 80 UGB, un maximum de 40 UGB étant imputable par membre.
+L’aide à l’investissement allouée pour les bâtiments d’exploitation est plafonnée à
+40 unités de gros bétail (UGB) par exploitation. Pour les bâtiments communautaires
+(communautés d’exploitation et d’élevage et communautés similaires), elle est limitée à 80 UGB, un maximum de 40 UGB étant imputable par membre.
 Art. 4
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 1999.
+La présente ordonnance entre en vigueur le 1 er janvier 1999.
 
 RO 1998 3114
 1
@@ -73,7 +71,7 @@ RS 913.1
 
 Agriculture
 
-Annexe
+Annexe2
 (art. 1)
 
 Taux forfaitaires de l’aide à l’investissement
@@ -90,16 +88,16 @@ Catégorie 3
 
 0.80–1.19
 1.20–2.19
-2.20
+≥2.20
 
-40 000
-75 000
-100 000
+50 000
+90 000
+130 000
 
 Les unités de main-d’œuvre standard sont calculées conformément à l’art. 3 de
-l’ordonnance du 7 décembre 19982 sur la terminologie agricole.
+l’ordonnance du 7 décembre 19983 sur la terminologie agricole.
 L’aide initiale de la catégorie 1 n’est accordée que dans les régions visées à l’art. 89,
-al. 2, de la loi sur l’agriculture3.
+al. 2, de la loi sur l’agriculture 4.
 
 B. Crédits d’investissements alloués pour les maisons d’habitation
 Elément
@@ -115,21 +113,23 @@ Logement des parents (Stöckli)
 
 1200 m3
 
-130 000
+150 000
 
 900 m3
 600 m3
 
-100 000
-60 000
+120 000
+90 000
 
 Les taux sont réduits de moitié pour les entreprises exploitées à titre accessoire répondant aux conditions de l’art. 89, al. 2, de la loi sur l’agriculture.
 
 2
 3
+4
 
 2
 
+Mise à jour selon le ch. I de l'O de l'OFAG du 23 déc. 1999 (RO 2000 238).
 RS 910.91
 RS 910.1
 
@@ -155,7 +155,7 @@ collines exclue montagne I
 Zones de montagne
 II à IV
 
-Construction de bâtiments d’exploitation ou transformation équivalente
+Construction de bâtiments d’exploitation ou transformation équiv alente
 Construction
 
 Forfait de
@@ -310,9 +310,9 @@ II à IV
 25.00–29.50 35.00–41.50
 
 Remarques concernant les contributions:
-La contribution totale résulte de l’addition du forfait de base alloué par cas et des taux
-forfaitaires par UGB. Le forfait de base n’est octroyé que pour la construction de
-bâtiments d’exploitation et pour l’élément «étable».
+La contribution totale résulte de l’addition du forfait de base alloué par cas et des
+taux forfaitaires par UGB. Le forfait de base n’est octroyé que pour la construction
+de bâtiments d’exploitation et pour l’élément «étable».
 C. 2 Crédits d’investissements
 Crédit d’investissement en francs
 Elément
@@ -327,7 +327,7 @@ collines exclue montagne I
 Zones de montagne
 II à IV
 
-Construction de bâtiments d’exploitation ou transformation équivalente
+Construction de bâtiments d’exploitation ou transformation équiv alente
 Construction
 Construction SST
 
@@ -401,15 +401,14 @@ Construction d’éléments
 
 Echelonnement des taux forfaitaires de l'aide à l'investissement
 
-C. 3 Dispositions s’appliquant aux contributions et aux crédits
-d’investissements
-a. s’agissant de la construction d’éléments et des transformations, la somme des
-forfaits partiels ne peut en aucun cas dépasser le forfait accordé pour un
+C. 3 Dispositions s’appliquant aux contributions et aux crédits d’investissements
+a. s’agissant de la construction d’éléments et des transformations, la somme
+des forfaits partiels ne peut en aucun cas dépasser le forfait accordé pour un
 bâtiment d’exploitation neuf.
 b.
 
-les taux sont réduits de 40% pour les bergeries, sauf celles destinées aux brebis
-laitières.
+les taux sont réduits de 40% pour les bergeries, sauf celles destinées aux
+brebis laitières.
 
 c.
 
@@ -492,7 +491,7 @@ Agriculture
 Dispositions s’appliquant aux contributions et aux crédits d’investissements
 Une aide maximale d’une place de porc à l’engrais est accordée par vache laitière.
 Les montants maximums fixés aux art. 19, al. 2, let. b et 46, al. 2, let. c, de
-l’ordonnance du 7 décembre 19984 sur les améliorations structurelles ne peuvent pas
+l’ordonnance du 7 décembre 19985 sur les améliorations structurelles ne peuvent pas
 être dépassés.
 
 E. Crédits d’investissements accordés pour les bâtiments d’exploitation
@@ -534,7 +533,7 @@ Place
 3550
 1650
 
-4
+5
 
 6
 
