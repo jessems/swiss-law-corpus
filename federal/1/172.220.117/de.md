@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer)"
 short: "PVGer"
 lang: "de"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20031101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,6 @@ vom 26. September 2003 (Stand am 14. Oktober 2003)
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001
 verordnet:
-
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -70,7 +69,6 @@ SR 172.220.111.4
 1
 
 172.220.117
-
 Art. 5
 
 Bundespersonal
@@ -105,9 +103,9 @@ Richtlinien des EFD sinngemäss an und sorgt dafür, dass das Lohngefüge beim
 Bundesstrafgericht im Vergleich mit den anderen Justizbehörden des Bundes sowie
 der Bundesverwaltung kohärent ist.
 2 Reiht das Bundesstrafgericht eine Funktion in die Lohnklasse 28 oder in eine
+
 höhere Lohnklasse ein, so holt es vorgängig die Zustimmung der Finanzdelegation
 ein. Es legt seinem Antrag ein Gutachten des EFD bei.
-
 Art. 8
 
 Wohnort
@@ -225,12 +223,9 @@ Art. 3 Bst. c
 6. Verordnung vom 25. November 197412 über Kosten und
 Entschädigungen im Verwaltungsstrafverfahren
 Art. 1 Abs. 3
-3 Für die Kosten des Verfahrens vor dem Bundesgericht und dem Bundesstrafgericht
+...
 
-bleiben die Artikel 245 des Bundesgesetzes vom 15. Juni 193413 über die Bundesstrafrechtspflege und 146–161 des Bundesrechtspflegegesetzes vom 16. Dezember
-194314 massgebend.
-
-7. Verordnung vom 1. Dezember 199915 über das automatisierte
+7. Verordnung vom 1. Dezember 199913 über das automatisierte
 Strafregister
 Art. 2 Bst. a
 Betrifft nur den französischen und italienischen Text.
@@ -239,7 +234,7 @@ Betrifft nur den französischen und italienischen Text.
 Art. 20 Abs. 1
 Betrifft nur den französischen und italienischen Text.
 
-8. Verordnung vom 24. Februar 198216 über internationale Rechtshilfe
+8. Verordnung vom 24. Februar 198214 über internationale Rechtshilfe
 in Strafsachen
 Art. 4 Abs. 1
 Betrifft nur den französischen und italienischen Text.
@@ -248,13 +243,9 @@ Betrifft nur den französischen und italienischen Text.
 12
 13
 14
-15
-16
 
 SR 172.222.023. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 313.32
-SR 312.0
-SR 173.110
+SR 313.32. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 331
 SR 351.11
 
