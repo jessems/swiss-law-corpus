@@ -1,0 +1,1955 @@
+---
+jurisdiction: "CH"
+sr: "742.141.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
+title: "Verordnung vom 23. November 1983 über Bau und Betrieb der Eisenbahnen (Eisenbahnverordnung, EBV)"
+short: "EBV"
+lang: "de"
+version: "2000-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20000501-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Verordnung
+über Bau und Betrieb der Eisenbahnen
+
+742.141.1
+
+(Eisenbahnverordnung [EBV])
+vom 23. November 1983 (Stand am 6. Juni 2000)
+
+Der Schweizerische Bundesrat,
+gestützt auf die Artikel 17 Absatz 2 und 97 des Eisenbahngesetzes (EBG) vom
+20. Dezember 19571,
+...2
+
+verordnet:
+
+1. Kapitel: Allgemeine Bestimmungen
+Art. 1
+
+Gegenstand, Zweck und Geltungsbereich
+
+1 Diese Verordnung regelt Bau, Betrieb und Instandhaltung der Bauten, Anlagen und
+
+Fahrzeuge der Eisenbahnen.
+2 Sie bezweckt insbesondere die Sicherheit der Eisenbahnen.
+3 Sie gilt für alle dem EBG unterstehenden Eisenbahnen mit Ausnahme der Stand-
+
+seilbahnen.3
+Art. 2
+
+Regeln der Technik, Sorgfaltsregeln
+
+Vorschriften dieser Verordnung und ihre Ausführungsbestimmungen4 sind
+zusammen mit den anerkannten Regeln der Technik anzuwenden.
+
+1 Die
+
+2 Planung, Berechnung, Fabrikation und Erstellung der Bauten, Anlagen und Fahr-
+
+zeuge von Eisenbahnen müssen unter der Leitung von Fachleuten stehen.
+3 Die verwendeten Bau-, Anlagen- und Fahrzeugteile müssen für den sicheren Be-
+
+trieb tauglich sowie wartungs- und kontrollgerecht konstruiert sein.
+4 Bei den für die Sicherheit wesentlichen Teilen müssen funktionsgerechte Eigen-
+
+schaften und einwandfreier Zustand der verwendeten Werkstoffe nachgewiesen werden können.
+
+AS 1983 1902
+1
+SR 742.101
+2
+2. Lemma aufgehoben durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1083).
+3
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+4
+SR 742.141.11
+
+1
+
+742.141.1
+
+Art. 3
+
+Eisenbahnen
+
+Berücksichtigung anderer Interessen
+
+1 Den Belangen der Raumplanung, des Umweltschutzes und des Natur- und Heimat-
+
+schutzes ist bereits bei der Planung und Projektierung Rechnung zu tragen.
+2 Die Bedürfnisse der Behinderten sind angemessen zu beachten.
+
+Art. 4
+
+Ergänzende Vorschriften
+
+1 Bau, Betrieb und Instandhaltung der elektrischen Teile der Bauten, Anlagen und
+
+Fahrzeuge von Eisenbahnen richten sich nach der Elektrizitätsgesetzgebung, insbesondere nach
+der Verordnung vom 7. Juli 19335 über die Erstellung, den Betrieb und den
+Unterhalt elektrischer Einrichtungen von Bahnen;
+
+a.
+
+b.6 der Verordnung vom 26. Juni 19917 über das Plangenehmigungsverfahren
+für Starkstromanlagen (VPS);
+c.
+
+der Verordnung vom 7. Juli 19338 über die Erstellung, den Betrieb und den
+Unterhalt von elektrischen Starkstromanlagen;
+
+d.
+
+der Schwachstromverordnung vom 5. April 19789;
+
+e.
+
+der Verordnung vom 7. Juli 193310 über die Parallelführungen und Kreuzungen elektrischer Leitungen unter sich und mit Eisenbahnen.
+
+2 Soweit diese Verordnung nichts anderes bestimmt, gilt für Bauten die Verordnung
+
+vom 21. August 196211 über die Berechnung, die Ausführung und den Unterhalt der
+der Aufsicht des Bundes unterstellten Bauten.
+3 Die Normalspurbahnen müssen der Verordnung vom 16. Dezember 193812 betref-
+
+fend die Technische Einheit im Eisenbahnwesen entsprechen. Bei Fahrzeugen kann
+davon abgewichen werden, soweit ihr geplanter Einsatz dies zulässt. Für den Netzzugang gilt die Eisenbahn-Netzzugangsverordnung vom 25. November 199813
+(NZV).14
+
+5
+6
+7
+8
+
+9
+10
+11
+12
+13
+14
+
+2
+
+[BS 4 866; AS 1957 613; SR 734.2 Art. 85, 734.27 Art. 42 Ziff. 3. SR 734.42 Art. 58].
+Siehe heute die V vom 5. Dez. 1994 über elektrische Anlagen von Bahnen (SR 734.42).
+Fassung gemäss Art. 34 Ziff. 3 VPS, in Kraft seit 1. Aug. 1991 (SR 734.25).
+SR 734.25
+[BS 4 798; AS 1948 789, 1954 1119, 1971 24, 1977 1943, 1985 35, 1987 888 Art. 21 22
+Bst. a; SR 173.51 Anhang Ziff. 13, 734.27 Art. 41 Ziff. 1. SR 734.2 Art. 84]. Siehe heute
+die Starkstromverordnung vom 30. März 1994 (SR 734.2).
+[AS 1978 375, 1985 35 Ziff. II; SR 173.51 Anhang Ziff. 12. SR 734.1 Art. 25 Bst. a].
+Siehe heute die Schwachstromverordnung vom 30. März 1994 (SR 734.1).
+[BS 4 848. SR 734.31 Art. 144]
+SR 720.1
+SR 742.141.3
+SR 742.122
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+742.141.1
+
+Bau und Betrieb
+
+4 Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November
+
+199815.16
+Art. 5
+
+Abweichungen von den Vorschriften
+
+1 Das Bundesamt für Verkehr (Bundesamt) kann in Ausnahmefällen Abweichungen
+
+von Vorschriften dieser Verordnung anordnen, um Gefahren für Menschen, Sachen
+oder wichtige Rechtsgüter abzuwenden.
+2 Es
+
+kann in Einzelfällen Abweichungen bewilligen, wenn einfache Verhältnisse
+oder neue Erkenntnisse dies mit dem gleichen Grad an Sicherheit erlauben.
+Art. 617
+
+Plangenehmigung für Bauten und Anlagen
+
+1 Der Plangenehmigung nach Artikel 18 EBG unterliegen die Pläne aller Bauten und
+
+Anlagen, die ganz oder überwiegend dem Bau und Betrieb einer Eisenbahn dienen
+(Eisenbahnanlagen). Sie sind nach der Verordnung vom 2. Februar 200018 über das
+Plangenehmigungsverfahren für Eisenbahnanlagen einzureichen.
+2
+
+Mit der Plangenehmigung stellt das Bundesamt fest, dass die genehmigten
+Unterlagen die Erstellung einer vorschriftskonformen Baute oder Anlage erlauben.
+3 Das Bundesamt beurteilt die Unterlagen risikoorientiert. Es kann Unterlagen selbst
+
+prüfen oder durch Sachverständige prüfen lassen oder Nachweise vom Gesuchsteller
+verlangen.
+4 Es kann gestützt auf den Sicherheitsbericht im Rahmen der
+
+festlegen, für welche Bauten oder Anlagen oder
+Sicherheitsnachweise nach Artikel 8a einzureichen sind.
+
+Teile
+
+Plangenehmigung
+davon weitere
+
+5 Es erlässt Richtlinien über den Beizug von Sachverständigen.
+6 Die Plangenehmigung für Bauten und Anlagen gilt als Baubewilligung.
+
+Art. 6a19
+
+Fahrzeuge und Sicherungsanlagen
+
+Pflichtenheft und Typenskizze sind vor Baubeginn der Fahrzeuge und Sicherungsanlagen dem Bundesamt einzureichen. Dieses prüft, ob die Vorschriften dieser Verordnung und die Ausführungsbestimmungen eingehalten sind.
+
+15
+16
+17
+18
+19
+
+SR 742.102
+Eingefügt durch Art. 52 Bst. a der Gebührenverordnung BAV [AS 1987 1052]. Fassung
+gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 1083).
+Fassung gemäss Ziff. I der V vom 12. April 2000 (AS 2000 1386).
+SR 742.142.1
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+3
+
+742.141.1
+
+Art. 720
+
+Eisenbahnen
+
+Typenzulassung
+
+Für Fahrzeuge, Bauelemente und Sicherungsanlagen, die in genau gleicher Weise
+und in gleicher Funktion mehrfach Anwendung finden, kann eine Typenzulassung
+ausgestellt werden.
+Art. 821
+
+Betriebsbewilligung
+
+1 Das Bundesamt entscheidet bei der Plangenehmigung oder bei der Typenzulassung
+
+darüber, ob die Inbetriebnahme einer Eisenbahnanlage oder eines Fahrzeugs einer
+Betriebsbewilligung bedarf.
+2 Ist eine Betriebsbewilligung angeordnet, reicht die Bahnunternehmung dem
+Bundesamt einen Sicherheitsnachweis nach Artikel 8a ein.
+3
+
+Das Bundesamt erteilt die Betriebsbewilligung nach einer Prüfung des
+Sicherheitsnachweises nach Artikel 8a Absatz 2 und wenn die übrigen Auflagen der
+Plangenehmigung oder Typenzulassung erfüllt sind.
+
+4 Ist keine Betriebsbewilligung angeordnet, kann das Bundesamt im Rahmen der
+Überwachung nach Artikel 9 die Umsetzung der Auflagen jederzeit an der Anlage
+oder am Fahrzeug selbst überprüfen, die Bahnunternehmung zur Bestätigung
+auffordern oder die Prüfung durch einen Sachverständigen anordnen.
+5 Die Bahnunternehmung stellt den Kontrollorganen das für die Untersuchung und
+
+Erprobung nötige Personal, das Material und die Pläne kostenlos zur Verfügung und
+erteilt jede notwendige Auskunft.
+6 Das Bundesamt führt ein öffentliches Verzeichnis der zugelassenen Fahrzeuge. Die
+
+Fahrzeuge tragen eine Typenbezeichnung nach Anhang 2 und eine Zulassungsnummer. Diese wird vom Bundesamt bei der erstmaligen Zulassung in der Schweiz zugeteilt. Sie identifiziert ein bestimmtes Fahrzeug (Untergestell) und wird auch bei
+Umbau, Halterwechsel, vorübergehender Ausserbetriebsetzung oder zeitweiser Zulassung im Ausland nicht geändert.
+Art. 8a22
+
+Sicherheitsnachweis
+
+1
+
+Der Sicherheitsnachweis ist durch Fachleute zu erstellen und durch diese zu
+unterzeichnen.
+2 Das Bundesamt prüft die Vollständigkeit des Sicherheitsnachweises. Zudem prüft
+
+es anhand des Sicherheitsnachweises, ob die im Sicherheitsbericht aufgezeigten
+Massnahmen umgesetzt sind.
+3 Es kann Sicherheitsnachweise überprüfen, indem es Feststellungen an der Anlage
+
+selbst vornimmt.
+4 Es kann den Beizug von Sachverständigen anordnen.
+
+20
+21
+22
+
+4
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Fassung gemäss Ziff. I der V vom 12. April 2000 (AS 2000 1386).
+Eingefügt durch Ziff. I der V vom 12. April 2000 (AS 2000 1386).
+
+742.141.1
+
+Bau und Betrieb
+
+Art. 9
+
+Überwachung
+
+1 Das Bundesamt überwacht Bau, Betrieb und Instandhaltung der Bauten, Anlagen
+
+und Fahrzeuge mit Stichproben. Gegebenenfalls ordnet es die Herstellung des vorschriftsgemässen Zustandes an.
+2 Bei Unfällen oder ausserordentlichen Betriebsstörungen überwacht das Bundesamt
+
+die technische Untersuchung.
+Art. 1023
+
+Verantwortlichkeit der Bahnunternehmungen
+
+Die Bahnunternehmungen sind für die vorschriftsgemässe Erstellung, den sicheren
+Betrieb und die Instandhaltung der Eisenbahnanlagen und Fahrzeuge verantwortlich.
+Art. 11
+
+Betriebsorganisation
+
+Betriebsorganisation und Personalbestand der Bahnunternehmungen müssen den Eigenheiten der Bahn sowie dem technischen Stand der Anlagen und Fahrzeuge
+entsprechen und die Instandhaltung gewährleisten.
+Art. 11a24
+
+Fahrdienstvorschriften
+
+1 Das Bundesamt erlässt die schweizerischen Fahrdienstvorschriften.
+2 Es kann zur Erleichterung des grenzüberschreitenden Verkehrs auf kurzen, grenz-
+
+nahen Strecken die Fahrdienstvorschriften des angrenzenden Staates für anwendbar
+erklären.
+Art. 12
+
+Betriebsvorschriften
+
+1 Die Bahnunternehmungen erlassen die für die Bedienung und Instandhaltung not-
+
+wendigen Betriebsvorschriften. Diese sind frühzeitig, in der Regel drei Monate vor
+der beabsichtigten Inkraftsetzung, dem Bundesamt vorzulegen.25
+2 Die Anweisungen betreffend Funktion, Bedienung und Instandhaltung für eine An-
+
+lage oder ein Fahrzeug sollen zusammen eine geeignete Betriebsanleitung ergeben.
+3 Für Netzbenutzerinnen sind die Betriebsvorschriften verbindlich, die in Bezug auf
+
+die benutzte Strecke Regeln enthalten:
+
+23
+24
+25
+
+a.
+
+welche öffentlich-rechtliche Auflagen umsetzen;
+
+b.
+
+über das bei einer bestimmten Geschwindigkeit erforderliche Bremsverhältnis (inkl. Feststellbremse) sowie die erlaubten Längs- und Querkräfte;
+
+c.
+
+über das Verwenden thermischer Triebfahrzeuge in Tunnels;
+
+d.
+
+zum einzuhaltenden Lichtraumprofil;
+
+Fassung gemäss Ziff. I der V vom 12. April 2000 (AS 2000 1386).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+5
+
+742.141.1
+
+Eisenbahnen
+
+e.
+
+zur zulässigen Radsatzlast und Meterlast;
+
+f.
+
+über das Verkehren von Fahrzeugen mit grossem Achsstand und von Zügen
+mit Überlänge;
+
+g.
+
+über die maximale Stromentnahme aus der Fahrleitung;
+
+h.
+
+über die anzuwendende Dienstsprache;
+
+i.
+
+zur elektromagnetischen Verträglichkeit.26
+
+4 Das Bundesamt sorgt für möglichst einheitliche Betriebsvorschriften.27
+
+Art. 12a28
+
+Technisch-betriebliche Empfehlungen
+
+Die Infrastrukturbetreiberin erlässt technisch-betriebliche Empfehlungen für die Benützung der Infrastruktur. Die Empfehlungen dienen dazu, Betriebsstörungen zu
+minimieren und die Netzbenutzerinnen auf mögliche Schadenfälle aufmerksam zu
+machen. Sie enthalten insbesondere Hinweise:
+a.
+
+zur Traktion auf grossen bzw. langen Steigungen;
+
+b.
+
+zum Verschleiss der Infrastruktur;
+
+c.
+
+zur optimalen Zugslänge und zu Zughakenlasten, Fahrcharakteristik, Entgleisungssicherheit;
+
+d.
+
+zum Schutz der Güter gegen Ladungsverschiebung und Beschädigung.
+
+Art. 13
+
+Instandhaltung
+
+1 Instandhaltung und Erneuerung müssen den für die Betriebssicherheit erforderli-
+
+chen Zustand der Bauten, Anlagen und Fahrzeuge gewährleisten.
+2 Die Instandhaltung ist so zu organisieren, dass
+
+a.
+
+die gesetzlichen und die betriebsinternen Vorschriften eingehalten werden;
+
+b.
+
+die Verantwortlichen jederzeit den Zustand der Bauten, Anlagen und
+Fahrzeuge überblicken.
+
+3 Die Instandhaltung ist zu planen und durch Arbeitsabläufe und -anweisungen zu
+regeln.
+
+Art. 14
+
+Personal für Betrieb und Instandhaltung
+
+1 Betrieb und Instandhaltung dürfen nur entsprechend ausgebildetem Personal über-
+
+tragen werden. Soweit die Sicherheit des Betriebes besondere Anforderungen stellt,
+sind Dienstkenntnisse und Gesundheitszustand periodisch zu überprüfen.
+
+26
+27
+28
+
+6
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+742.141.1
+
+Bau und Betrieb
+
+2 Die
+
+Bahnunternehmungen ernennen für die Leitung von Betrieb und Instandhaltung mindestens einen Verantwortlichen sowie einen Stellvertreter.
+Art. 15
+
+Meldungen über Betrieb und Instandhaltung
+
+1 Die Bahnunternehmungen orientieren das Bundesamt über den Zustand ihrer Bau-
+
+ten, Anlagen und Fahrzeuge. Das Departement für Umwelt, Verkehr, Energie und
+Kommunikation (Departement) bestimmt, welche Meldungen sie dem Bundesamt
+periodisch übermitteln müssen.29
+2 Im übrigen gilt die Verordnung vom 11. November 192530 betreffend das bei Gefährdungen oder Unfällen im Bahn- oder Schiffsbetrieb zu beobachtende Verfahren.
+
+2. Kapitel: Feste Anlagen
+1. Abschnitt: Geometrische Gestaltung der Fahrbahn
+Art. 16
+
+Spurweite
+
+Das Grundmass der Spurweite beträgt:
+Normalspur
+1435 mm
+Meterspur
+1000 mm Schmalspur
+Spezialspur
+1200, 800, 750 mm Schmalspur
+Art. 17
+
+Trassierungselemente
+
+Bahnlinien sind für eine ausgeglichene Fahrgeschwindigkeit zu trassieren. Die Trassierungselemente (Kurven, Längsneigung, Querneigung, vertikale Ausrundungsradien) müssen den Betriebsverhältnissen der Bahn entsprechen und sollen der Sicherheit, dem Fahrkomfort und der Wirtschaftlichkeit Rechnung tragen.
+
+2. Abschnitt: Sicherheitsabstände
+Art. 18
+
+Lichtraumprofil
+
+1 Das Lichtraumprofil umfasst den von der Grenzlinie fester Anlagen umschriebenen
+
+Raum und die Sicherheitsräume.
+2 Die Grenzlinie fester Anlagen wird anhand einer ideellen, vom Bundesamt im Ein-
+
+vernehmen mit den Bahnen festzulegenden Bezugslinie gemäss Anhang bestimmt. In
+den von der Grenzlinie fester Anlagen umschriebenen Raum dürfen keine festen
+Gegenstände hineinragen.
+3 Sicherheitsräume sind Fensterbereich, Dienstweg, Schlupfweg, Raum für Reisende
+
+in Stationen und elektrische Sicherheitsräume. Weitere Räume, zum Beispiel für In29
+30
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+SR 742.161
+
+7
+
+742.141.1
+
+Eisenbahnen
+
+standhaltung, Schneeräumung, Sendungen mit Lademassüberschreitungen, Sicht auf
+Signale und weitere betriebliche Bedürfnisse, sind im Einzelfall festzulegen.
+4 Die
+
+Bahnen bestimmen für zusammenhängende Teile des Eisenbahnnetzes die
+Grenzlinie fester Anlagen und das Lichtraumprofil und unterbreiten sie dem Bundesamt zur Genehmigung.
+Art. 19
+
+Parallelgleise auf offener Strecke
+
+1 Der Abstand zwischen Parallelgleisen ist so zu wählen, dass sich die Grenzlinien
+
+fester Anlagen nicht überschneiden. Für hohe Fahrgeschwindigkeit ist der Abstand
+zu vergrössern.
+2 Bei mehr als zwei parallelen Gleisen sind zusätzliche Sicherheitsräume vorzusehen.
+
+Art. 20
+
+Parallelgleise in Stationen
+
+Zwischen den Grenzlinien fester Anlagen bei Parallelgleisen ist freizuhalten:
+a.
+
+ein Raum für Reisende, wenn zwischen den Fahrzeugen regelmässig ein- und
+ausgestiegen wird;
+
+b.
+
+ein erweiterter Dienstweg, wo sich Personal zwischen Gleisen aufhalten
+muss.
+
+Art. 21
+
+Abstände auf Perrons31
+
+1 Auf Perrons sind Stützen, Masten und dergleichen so zu stellen, dass der Personen-
+
+verkehr sowie der Gepäck- und der Postumlad möglichst wenig behindert werden.32
+2 Wo regelmässig ein- und ausgestiegen wird, ist zwischen längeren Hindernissen
+und der Grenzlinie fester Anlagen ein Raum für Reisende vorzusehen.
+
+3 Der Abstand zwischen der Perronkante und der Grenzlinie fester Anlagen soll mö-
+
+glichst klein gehalten sein.33
+Art. 22
+
+Sicherheitszeichen
+
+Die Grenzpunkte der Nutzlänge von Stationsgleisen sind mit Sicherheitszeichen zu
+kennzeichnen. Ausgenommen sind Strassenbahnen und Anlagen mit signalmässig
+gesicherten Rangierfahrstrassen.
+
+31
+32
+33
+
+8
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+742.141.1
+
+Bau und Betrieb
+
+Art. 23
+
+Abstände von Strassen
+
+1 Wo Bahnlinie und Strasse parallel verlaufen, ist für Neuanlagen von Bahnen oder
+
+Strassen zwischen dem Rand des nächsten Fahrstreifens und der nächsten Gleisachse
+genügend Abstand einzuhalten.
+2 Wo die Gefahr besteht, dass Strassenfahrzeuge auf das Bahntrassee geraten, sind
+
+Schutzvorrichtungen anzubringen.
+3 Das Bahntrassee muss gegenüber einer parallel verlaufenden Strasse sichtbar abge-
+
+grenzt sein.
+Art. 24
+
+Freihalten des Bahntrassees
+
+Neben dem Bahntrassee dürfen keine Bäume, Stangen oder Konstruktionen stehen,
+die dem Wind und den Witterungseinflüssen nicht genügend Widerstand leisten und
+auf die Bahnanlage stürzen könnten.
+
+3. Abschnitt: Unterbau und Kunstbauten
+Art. 25
+
+Unterbau
+
+Der Unterbau ist auf den zu erwartenden Verkehr und eine hohe Lebensdauer auszurichten.
+Art. 26
+
+Bahnbrücken
+
+1 Brücken
+
+und ähnlich beanspruchte Bauwerke sind nach den für die einzelnen
+Bahnarten und Belastungsformen festgelegten Normen zu bemessen. Für Sonderfälle
+sind die Belastungsannahmen im Einvernehmen mit dem Bundesamt zu treffen.
+2 Brücken sind so auszubilden, dass sie die Lasten entgleister Fahrzeuge ohne grös-
+
+seren Schaden an den Haupttragelementen aufnehmen können.
+3 Die Gleisbettung auf der Brücke ist derjenigen der anschliessenden Strecke anzu-
+
+gleichen.
+Art. 27
+
+Bauten an, über und unter der Bahn
+
+1 Bauten an, über und unter der Bahn, die durch entgleisende Bahnfahrzeuge beschä-
+
+digt werden, dürfen dadurch keine zusätzliche ernste Gefährdung des Bahnbetriebes
+verursachen.
+2 Schutzvorrichtungen müssen verhindern, dass Strassenfahrzeuge auf Bahnanlagen
+
+stürzen können.
+Art. 28
+
+Tunnel und Galerien
+
+In Tunneln und Galerien sind beidseitig des Gleises in regelmässigen Abständen
+Nischen anzubringen und gut sichtbar zu kennzeichnen. Mit Bewilligung des Bun-
+
+9
+
+742.141.1
+
+Eisenbahnen
+
+desamtes darf darauf verzichtet werden, wenn ein Dienstweg vorhanden und die
+Strekkengeschwindigkeit gering ist.
+Art. 29
+
+Schutzmassnahmen gegen elektrische Einflüsse
+
+Es sind geeignete Schutzmassnahmen gegen die Gefahren und schädigenden Einflüsse des elektrischen Stromes zu treffen.
+Art. 30
+
+Bahnübergänge
+
+1 Neue
+
+Bahnübergänge dürfen nur ausnahmsweise erstellt werden. Bestehende
+Bahnübergänge sind der Verkehrsbelastung und der Gefahrensituation entsprechend
+wirksam zu signalisieren oder aufzuheben.
+
+2 Für die Signalisierung gilt die Verordnung vom 15. Dezember 197534 über die
+Signalisierung von Bahnübergängen.
+
+4. Abschnitt: Oberbau
+Art. 3135
+
+Gleisbau und -material
+
+Das Departement bezeichnet die Reglemente, Normalien und Pflichtenhefte, die für
+das Oberbaumaterial und dessen Verlegung gelten.
+Art. 32
+
+Weichen
+
+1 Die Weichen müssen eine einwandfreie Führung und einen möglichst ruhigen Lauf
+
+der Räder aller auf der betreffenden Strecke fahrenden Fahrzeuge gewährleisten.
+2 Die Weichen müssen einen mechanischen Verschluss aufweisen, der gegen Spur-
+
+erweiterung und Schienenwanderung möglichst unempfindlich ist und in der Regel
+ermöglicht, sie bei kleiner Geschwindigkeit ohne Beschädigung der Bauelemente
+aufzuschneiden.
+Art. 33
+
+Zahnstangen von Zahnradbahnen
+
+1 Kein Belastungs- oder Abnützungszustand darf die vorgeschriebene Bruchsicher-
+
+heit der Zahnstange, die Eingriffsverhältnisse sowie die Entgleisungssicherheit der
+Fahrzeuge beeinträchtigen.
+2 Die Zahnstangenstrecken sind so festzulegen, dass in jedem Fall sicher ein- und
+
+ausgefahren sowie angehalten werden kann.
+
+34
+35
+
+10
+
+SR 742.148.31
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+742.141.1
+
+Bau und Betrieb
+
+5. Abschnitt: Stationen
+Art. 34
+
+Allgemeines
+
+1 Die Stationen sind so anzulegen, dass die Durchfahrgleise mit Streckengeschwin-
+
+digkeit befahren werden können.
+2 Die Neigung der Gleise in Stationen, auf denen Züge zusammengestellt, getrennt
+
+oder Wagen abgestellt werden, soll nicht grösser als 2 Promille sein.
+3 Die Zugänge zu den Perrons sollen wenn möglich kein Überschreiten der Gleise
+
+erfordern.36
+4 Die Perrons müssen beleuchtet werden können.37
+5 Die Stationsnamen sind für die Reisenden gut sichtbar anzuschreiben.
+
+Art. 35
+
+Gleisabschluss
+
+Die Gleisenden sind mit Abschlüssen zu versehen.
+Art. 36
+
+Stationsbauten
+
+1 Stationen sind entsprechend ihrer betrieblichen Bedeutung mit den nötigen Dienst-
+
+räumen auszurüsten.
+2 Den Reisenden soll ein Warteraum zur Verfügung stehen. Bei Strassenbahnen und
+
+Bahnen mit dichter Zugfolge kann darauf verzichtet werden.
+3 Bei der Gestaltung der Stationsbauten sind die Gefahren der Fahrleitungsanlage zu
+
+berücksichtigen.
+
+6. Abschnitt: 38 ...
+Art. 37
+
+7. Abschnitt: Sicherungsanlagen
+Art. 38
+
+Allgemeines
+
+1 Fahrten auf Gleisanlagen sind mit Sicherungsanlagen zu sichern. Die Sicherungs-
+
+anlagen müssen unter festgelegten Bedingungen voraussehbare Gefährdungen ausschliessen.
+
+36
+37
+38
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Aufgehoben durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1083).
+
+11
+
+742.141.1
+
+Eisenbahnen
+
+2 Art und Ausbau der Sicherungsanlagen richten sich nach den besonderen betriebli-
+
+chen Verhältnissen sowie den systemtechnischen und baulichen Gegebenheiten.
+Art. 39
+
+Sicherungstechnische Anforderungen; konstruktive und
+schaltungstechnische Massnahmen
+
+1 Die Sicherungsanlagen sind konstruktiv und schaltungstechnisch so auszuführen,
+
+dass sie sowohl die sicherungstechnischen Anforderungen erfüllen, als auch eine
+grosse Zuverlässigkeit gewährleisten.
+2 Die Sicherungsanlagen sind vor äusseren Einwirkungen zu schützen.
+
+Art. 40
+
+Sicherungseinrichtungen bei Weichen
+
+1 Örtliche Festhalteeinrichtungen sowie die Antriebe müssen ein sicheres Festhalten
+
+und zuverlässiges Umstellen der Weichenzungen gewährleisten.
+2 Die Stellung der Weichen in Anlagen ohne signalmässig gesicherte Rangierfahrstrassen soll in der Regel am Weichensignal ersichtlich sein.
+3 Das Aufschneiden der in die Sicherungsanlage einbezogenen Weichen ist zu er-
+
+fassen.
+Art. 41
+
+Gleisfreimelde-Einrichtungen
+
+In der Regel sind Gleisfreimelde-Einrichtungen vorzusehen. Sie können entfallen,
+wo einfache betriebliche Verhältnisse vorliegen und wo visuell überprüft werden
+kann, ob der Fahrweg frei ist.
+Art. 42
+
+Signale, Zugsicherung und Übermittlungssysteme39
+
+1 Signale müssen so ausgeführt und aufgestellt sein, dass sie gut erkennbar und dem
+
+betreffenden Gleis eindeutig zugeordnet sind.
+2 Das Bundesamt legt fest:
+
+39
+40
+
+12
+
+a.
+
+die Zugsicherungs-, Zugbeeinflussungs- und Übermittlungssysteme, die in
+der Schweiz auf den jeweiligen Streckenkategorien zum Einsatz kommen;
+
+b.
+
+die streckenseitige Mindestausrüstung;
+
+c.
+
+die Mindestausrüstung der Fahrzeuge je Streckenkategorie bei regelmässigen
+und bei nicht regelmässigen Fahrten;
+
+d.
+
+das Vorgehen bei Systemstörungen.40
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+742.141.1
+
+Bau und Betrieb
+
+3 Die Systeme und Mindestausrüstungen sind so festzulegen, dass ein angemessener
+streckenbezogener Sicherheitsstandard gewährleistet ist und die Interoperabilität
+gefördert wird.41
+
+Art. 43
+
+Abhängigkeiten, Verschlüsse, Streckenblock
+
+1 Die für die Regelung der Zugs- und Rangierfahrten gültigen Signale sind unter sich
+
+und in der Regel mit den Weichen, den Entgleisungsvorrichtungen, den Gleisfreimelde-Einrichtungen sowie mit den Anlagen zur Sicherung von Bahnübergängen
+derart in Abhängigkeit zu bringen, dass unter festgelegten Bedingungen voraussehbare Gefährdungen ausgeschlossen sind.
+2 Auf den Einbau des Streckenblocks darf nur bei einfachen betrieblichen Verhält-
+
+nissen verzichtet werden.
+Art. 44
+
+Stromversorgung
+
+Die Stromversorgung von Sicherungsanlagen muss zuverlässig sein. Für den Ausfall
+des normalerweise speisenden Netzes sind besondere Massnahmen zu treffen.
+Art. 45
+
+Informationsübertragung
+
+Die Übertragungssicherheit muss der Wichtigkeit der Informationen und deren Einfluss auf voraussehbare Gefährdungen angemessen sein.
+
+3. Kapitel: Fahrzeuge
+1. Abschnitt: Grundlagen des Fahrzeugbaus
+Art. 46
+
+Belastungsannahmen
+
+Die Fahrzeuge sind auf den Oberbau, die Bauwerke und die Betriebsverhältnisse abzustimmen.
+Art. 47
+
+Begrenzung der Fahrzeuge und Ladungen
+
+1 Die Begrenzung der Fahrzeuge und Ladungen bestimmt sich nach der Bezugslinie
+
+gemäss Anhang.
+2 Die Bezugslinie darf unter Berücksichtigung des in den Ausführungsbestimmun-
+
+gen42 definierten Fahrzeugverhaltens in der Regel von keinem Teil der Fahrzeuge
+und Ladungen überschritten werden.
+
+41
+42
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+SR 742.141.11
+
+13
+
+742.141.1
+
+Art. 48
+
+Eisenbahnen
+
+Konstruktionsgrundsätze
+
+1 Werkstoffe, Konstruktion und Abmessungen der Laufwerke müssen den sicheren
+
+Lauf der Fahrzeuge gewährleisten.
+2 Die Fahrzeuge müssen federnd
+
+auf ihren Achsen ruhen. Bei keinem zulässigen
+Belastungszustand darf die Radlastverteilung die Sicherheit vor Entgleisung beeinträchtigen.
+
+3 Konstruktion,
+
+Werkstoffe und Innenausstattung der Wagenkasten sollen grösstmöglichen Personenschutz und angemessenen Komfort gewähren.
+
+4 Steuer- und Überwachungseinrichtungen sind wenn möglich so aufzubauen, dass
+
+sich eine Störung im Interesse der Sicherheit bemerkbar macht.
+5 Die Fahrzeuge sind mit geeigneten Zug- und Stossvorrichtungen sowie Angriffs-
+
+punkten für Hebevorrichtungen zu versehen.
+6 Gegen Wärmewirkung und Funkenwurf der Bremsen sind Massnahmen zu treffen.
+7 Für
+
+Dienstfahrzeuge sind unter bestimmten Voraussetzungen Vereinfachungen
+zulässig.
+Art. 49
+
+Bremsen
+
+1 Die Fahrzeuge der Eisenbahnen sind in der Regel mit folgenden Bremsen auszu-
+
+rüsten:
+a.
+
+mit einer automatischen Bremse,
+1. mit der jederzeit angehalten werden kann,
+2. die bei Zugtrennung auf jedem Zugteil selbsttätig wirkt,
+3. die von jedem Fahrzeug aus, auf dem sich während der Fahrt Personen
+befinden, betätigt werden kann, und
+4. die unabhängig von einer Energiequelle ausserhalb des Fahrzeuges ausreichend lange wirksam ist;
+
+b.
+
+mit einer Feststellbremse, mit der das Fahrzeug gegen Entlaufen gesichert
+werden kann. Für Wagen des internationalen Verkehrs gelten die
+entsprechenden Vereinbarungen.
+
+2 Für Triebfahrzeuge und Zugskompositionen der Adhäsionsbahnen gilt zudem Ar-
+
+tikel 52, für die Zahnradbahnen Artikel 60.
+3 Die Bremsen müssen folgenden Anforderungen genügen:
+
+14
+
+a.
+
+Die Bremskraft muss auf die im Mittel verfügbare Reibung zwischen Rad
+und Schiene abgestimmt sein.
+
+b.
+
+Die Bremswirkung muss über den ganzen Bereich der zulässigen Abnützung
+erhalten bleiben.
+
+c.
+
+Die Bremswirkung darf durch das Federspiel des Fahrzeuges nicht beeinträchtigt werden.
+
+d.
+
+Das richtige Funktionieren der Bremsen muss durch eine Bremsprobe im
+Stillstand kontrollierbar sein.
+
+742.141.1
+
+Bau und Betrieb
+
+e.
+
+Die Benützung von Teilen des Bremssystems für weitere Funktionen darf die
+Wirkung der Bremsen nicht beeinträchtigen.
+
+Art. 50
+
+Ausrüstung und Kennzeichnung
+
+1 Die Fahrzeuge haben die für Betrieb und Sicherheit nötigen Ausrüstungsgegen-
+
+stände mitzuführen.
+2 Zugskompositionen müssen mit Bahnräumern ausgerüstet sein. An der Spitze von
+
+Strassenbahnzügen sind an Stelle der Bahnräumer Schutzvorrichtungen anzubringen,
+die verhindern, dass Personen überfahren werden können.
+3 Spitze und Schluss jedes Zuges müssen vorschriftsgemäss signalisierbar sein; auf
+die vor dem Zug liegende Strecke müssen akustische Warnsignale abgegeben werden
+können.
+4 Die Fahrzeuge haben die für Betrieb und Benützer notwendigen Anschriften zu
+
+tragen.
+
+2. Abschnitt:
+Triebfahrzeuge und Zugskompositionen der Adhäsionsbahnen
+Art. 51
+
+Allgemeines
+
+1 Die Streckentriebfahrzeuge sollen
+
+Vorrichtungen aufweisen, die das Schleudern
+
+und Gleiten der Räder vermindern.
+2 Für den wagenbaulichen Teil der Triebwagen gelten die Bestimmungen des 4. Ab-
+
+schnittes.
+Art. 52
+
+Bremsen
+
+1 Triebfahrzeuge
+
+müssen in der Regel zusätzlich zur automatischen Bremse eine
+Bremse besitzen, mit der das alleinfahrende Fahrzeug jederzeit angehalten werden
+kann.
+
+2 Zugskompositionen sind mit einer von der Reibung zwischen Rad und Schiene
+
+unabhängigen Sicherheitsbremse auszurüsten:
+a.
+
+auf Strecken ohne unabhängigen Bahnkörper, auf denen die Geschwindigkeit
+nicht angemessen reduziert wird, sowie bei Strassenbahnen;
+
+b.
+
+auf Strecken mit unabhängigem Bahnkörper, die mehr als 60 Promille
+Neigung aufweisen.
+
+Art. 53
+
+Führerstand
+
+1 Zugskompositionen müssen mindestens einen Führerstand aufweisen, der sämtliche
+
+Einrichtungen enthält, um den Zug sicher führen zu können.
+2 Zugskompositionen für führerlosen Betrieb sind mit einem Hilfsführerstand auszu-
+
+rüsten.
+15
+
+742.141.1
+
+Art. 54
+
+Eisenbahnen
+
+Geschwindigkeitsmesser
+
+1 Zugskompositionen
+
+müssen einen registrierenden Geschwindigkeitsmesser mit
+bleibender Aufzeichnung sowie, im besetzten Führerstand, eine Geschwindigkeitsanzeige aufweisen.
+
+2 Bei Zugskompositionen, die zahlreiche Bahnübergänge oder Strecken ohne unab-
+
+hängigen Bahnkörper zu befahren haben und bei Strassenbahnzügen, muss der Geschwindigkeitsverlauf während des Bremsvorganges mit erhöhter Genauigkeit ausgewertet werden können.
+3 Für Strassenbahnzüge und mit Rangiertriebfahrzeugen geführte Züge genügt ein
+
+Geschwindigkeitsmesser, der nur den Verlauf der Geschwindigkeit auf der zuletzt
+zurückgelegten Wegstrecke aufzeichnet.
+Art. 55
+
+Sicherheitssteuerung und Zugsicherung
+
+1 Zugskompositionen müssen in der Regel eine Sicherheitssteuerung aufweisen, die
+
+bei Dienstunfähigkeit des Triebfahrzeugführers den Zug auf jedem Streckenabschnitt
+zum Stillstand bringen kann.
+2 Auf den entsprechend ausgerüsteten Streckenabschnitten muss die Zugsicherungs-
+
+einrichtung den Zug zum Stillstand bringen können.
+3 Geeignete Massnahmen müssen bewirken, dass nach Ansprechen von Sicherheits-
+
+steuerung oder Zugsicherungseinrichtung die Bremskraft der durch sie betätigten
+Bremse ausreichend lange erhalten bleibt.
+4 Eine
+
+Fahr- und Bremsautomatik darf die Wirkung der Sicherheitseinrichtungen
+nicht beeinträchtigen.
+
+Art. 56
+
+Informationsübertragung zwischen festen Anlagen und Fahrzeugen
+
+Sofern die Informationsübertragung zwischen festen Anlagen und Fahrzeugen sicherheitstechnische Funktionen erfüllt, müssen angemessene Sicherheit und Verfügbarkeit gewährleistet sein.
+Art. 57
+
+Thermische Triebfahrzeuge
+
+Die Anforderungen an die besonderen Einrichtungen thermischer Triebfahrzeuge
+werden in den Ausführungsbestimmungen43 festgelegt.
+
+43
+
+16
+
+SR 742.141.11
+
+742.141.1
+
+Bau und Betrieb
+
+3. Abschnitt:
+Triebfahrzeuge und Zugskompositionen der Zahnradbahnen
+Art. 58
+
+Allgemeines
+
+1 Für Triebfahrzeuge und Zugskompositionen der Zahnradbahnen gelten die gleichen
+
+Bestimmungen wie für die Adhäsionsbahnen, soweit die Bestimmungen dieses
+Abschnittes nichts anderes vorschreiben.
+2 Die Sicherheit vor Entgleisung muss in den auf der ganzen Strecke voraussehbaren
+
+Extremfällen gewährleistet sein.
+3 Die
+
+Zug- und Stossvorrichtungen müssen den besonderen Anforderungen der
+Zahnradbahnen entsprechen.
+Art. 59
+
+Besondere Ausrüstung der Triebfahrzeuge
+
+1 Triebfahrzeuge sind mit wenigstens zwei bremsbaren, in die Zahnstange eingrei-
+
+fenden Zahnrädern zu versehen. Diese müssen bei Drehgestellfahrzeugen auf mindestens zwei Drehgestelle verteilt sein. Alle Zahnräder haben genügende Eingriffsverhältnisse aufzuweisen.
+2 Triebfahrzeuge,
+
+deren Antriebe bei Störungen grössere Bremskräfte entwickeln
+können als die der Untersuchung der Entgleisungssicherheit zugrunde gelegten,
+müssen in der Kraftübertragung zwischen Antrieb und Zahnrad ein DrehmomentBegrenzungsorgan besitzen. Dieses darf nicht zwischen dem Bremsorgan der mechanischen Anhaltebremse und dem Zahnrad liegen. Beträgt das Gefälle auf keinem
+Streckenabschnitt mehr als 125 Promille, so kann auf das Organ unter den in den
+Ausführungsbestimmungen44 festgelegten Voraussetzungen verzichtet werden.
+
+3 Die Triebfahrzeuge sind mit einem Übergeschwindigkeitsauslöser auszurüsten, der
+
+mittels einer der mechanischen Anhaltebremsen den Zug selbsttätig zum Stillstand
+bringt, sobald bei Talfahrt die höchstzulässige Fahrgeschwindigkeit überschritten
+wird. Beträgt das Gefälle auf keinem Streckenabschnitt mehr als 125 Promille, so
+kann auf diese Einrichtung unter den in den Ausführungsbestimmungen festgelegten
+Voraussetzungen verzichtet werden.
+4 Triebfahrzeuge, die Steigungen von mehr als 125 Promille befahren, müssen eine
+
+Rücklaufsicherung aufweisen, die während der Bergfahrt ein unbeabsichtigtes Rückwärtsrollen des Zuges selbsttätig verhindert. Dies gilt auch für Fahrzeuge, die in derselben Fahrrichtung sowohl Steigungen wie Gefälle befahren.
+Art. 60
+
+Bremsen
+
+1 Zugskompositionen müssen folgende Bremseinrichtungen besitzen:
+
+a.
+
+44
+
+eine Beharrungsbremse, mit der die normale Geschwindigkeit des vollbeladenen Zuges bei Talfahrt gehalten, auf mindestens 50 Prozent der für das
+betreffende Gefälle zulässigen Fahrgeschwindigkeit ermässigt und diese
+ermässigte Geschwindigkeit gehalten werden kann;
+SR 742.141.11
+
+17
+
+742.141.1
+
+b.
+
+Eisenbahnen
+
+zwei voneinander unabhängige mechanische Anhaltebremsen für die
+Talfahrt.
+
+2 Die mechanischen Anhaltebremsen haben folgenden Bedingungen zu genügen:
+
+a.
+
+Mindestens eine dieser Bremsen muss eine reine Zahnradbremse sein.
+
+b.
+
+Jede dieser Bremsen muss bei Talfahrt in der Lage sein, den Zug sicher anzuhalten; auf Neigungen von höchstens 125 Promillen und unter den in den
+Ausführungsbestimmungen45 festgelegten Voraussetzungen sind Erleichterungen durch Kombination mit einer der übrigen Bremsen zulässig.
+
+c.
+
+Nur eine dieser Bremsen muss bei der Fahrt in Steigungen, auf horizontalen
+Teilstrecken sowie in schwachen Gegengefällen wirksam sein.
+
+d.
+
+Eine dieser Bremsen muss für die Talfahrt und in der Regel auch für die
+Bergfahrt beim Bremsen und Lösen regulierbar sein.
+
+e.
+
+Eine dieser Bremsen muss auch direkt betätigt werden können.
+
+f.
+
+Beide Bremsen müssen vom besetzten Führerstand aus betätigt werden
+können, sofern nicht diejenige Bremse, welche die Rücklaufsicherung
+gewährleistet, bereits vor der Bergfahrt wirksam gemacht werden kann. Sie
+müssen durch den Triebfahrzeugführer über zwei voneinander vollständig
+getrennte Systeme bedient werden können.
+
+3 Auf den Zahnstangen-Ein- und -Ausfahrten der Bahnen mit Zahnstangen- und Ad-
+
+häsionsstrecken muss die zum Anhalten des Zuges nötige Bremskraft jederzeit vorhanden sein.
+Art. 61
+
+Mehrfachtraktion
+
+1 Bei Mehrfachtraktion müssen Beharrungsbremse und Anhaltebremsen sowohl jeder
+
+Teil-Zugskomposition als auch, bei gleichzeitiger Wirkung der entsprechenden
+Bremse aller Fahrzeuge, der Gesamt-Zugskomposition den Bedingungen von Artikel
+60 genügen.
+2 Bei Zugskompositionen, die für Mehrfachtraktion vorgesehen
+
+sind, ist dafür zu
+sorgen, dass die betreffende mechanische Anhaltebremse im ganzen Zug gleichzeitig
+wirkt, wenn sie durch eine Überwachungseinrichtung oder durch Notbremsung in
+Funktion gesetzt wird.
+
+3 Auf Neigungen über 125 Promille ist Mehrfachtraktion ohne Fernsteuerung nicht
+
+zulässig.
+Art. 62
+
+Ziehen von Wagen
+
+1 Damit bei Bergfahrt auf Steigungen bis höchstens 250 Promille Wagen gezogen
+
+werden dürfen, müssen folgende Bedingungen erfüllt sein:
+a.
+
+45
+
+18
+
+Der Zug muss mit einer automatischen Bremse nach Artikel 49 Absatz 1
+Buchstabe a ausgerüstet sein.
+
+SR 742.141.11
+
+742.141.1
+
+Bau und Betrieb
+
+b.
+
+Jeder beliebige Zugteil muss innerhalb nützlicher Zeit und auf der grössten
+Neigung einwandfrei gegen Entlaufen gesichert werden können.
+
+2 Diese Bedingungen gelten sinngemäss auch bei Talfahrt mit bergseitig eingereihtem Triebfahrzeug.
+
+Art. 63
+
+Sicherheitseinrichtungen der Zugskompositionen
+
+1 Zugskompositionen müssen folgende Sicherheitseinrichtungen aufweisen:
+
+a.
+
+eine Sicherheitssteuerung mit Wachsamkeitskontrolle, die bewirkt, dass der
+Zug auf jedem Streckenabschnitt sicher zum Stillstand kommt. Die
+Wachsamkeitskontrolle kann entfallen, wenn Einrichtungen auf der Strecke
+gewährleisten, dass sich ein gleichwertiger Sicherheitsgrad ergibt. Auf
+Sicherheitssteuerung und Wachsamkeitskontrolle kann ausnahmsweise
+verzichtet werden, wenn der Führerstand mit zwei Personen besetzt wird;
+
+b.
+
+eine Einrichtung, die den Reisenden ermöglicht, den Zug direkt anzuhalten
+oder den Triebfahrzeugführer zum Anhalten zu veranlassen;
+
+c.
+
+eine Einrichtung (z.B. Schaltungsabhängigkeit), die automatisch eine
+mechanische Anhaltebremse betätigt oder dem Triebfahrzeugführer ein
+Anhaltesignal gibt, falls durch einen Ausfall der Steuermittel (Spannung,
+Druck) die Beharrungsbremse, der Übergeschwindigkeitsauslöser, die
+Sicherheitssteuerung oder die Wachsamkeitskontrolle in ihrer Funktion
+beeinträchtigt sind.
+
+2 Die Sicherheitssteuerung muss auf eine von Energiequellen ausserhalb des Fahr-
+
+zeuges vollständig unabhängige Bremse wirken, oder es muss, nachdem der Zug
+durch eine erste Bremse zum Stillstand gekommen ist, eine zweite Bremse wirksam
+werden, deren Bremskraft einerseits zum Sichern des angehaltenen Zuges gegen
+Entlaufen genügt und andererseits von Energiequellen ausserhalb des Fahrzeuges
+vollständig unabhängig ist. Auf diese Massnahmen kann verzichtet werden, wenn
+sich neben dem Triebfahrzeugführer weiteres Zugpersonal auf dem Zug befindet.
+3 Diese
+
+Bestimmungen gelten sinngemäss, wenn eine Fahr- und Bremsautomatik
+eingebaut wird.
+
+4 In der Regel muss der Übergeschwindigkeitsauslöser auf die eine, die Sicherheitssteuerung auf die andere der beiden mechanischen Anhaltebremsen wirken.
+
+Art. 64
+
+Bergseitiger Führerstand
+
+Für die Bergfahrt kann der Führerstand an der Spitze des Zuges durch eine vereinfachte Einrichtung ersetzt sein, die es erlaubt, den Zug einwandfrei zu führen.
+
+19
+
+742.141.1
+
+Eisenbahnen
+
+4. Abschnitt: Wagen der Adhäsionsbahnen
+Art. 65
+
+Allgemeines
+
+Die Personen- und Gepäckwagen müssen in der Regel geschlossen gebaut und
+durchgehend begehbar sein. Der Übergang von Wagen zu Wagen muss möglich sein,
+sofern die betrieblichen Verhältnisse oder bauliche Gegebenheiten der Strecke dies
+erfordern.
+Art. 66
+
+Türen
+
+1 Einstiegtüren müssen ohne Gefährdung benützt werden können, zuverlässig wir-
+
+kende Verschlüsse aufweisen und gegen unbeabsichtigtes Öffnen gesichert sein.
+2 Ferngesteuerte Türen sind in der Regel mit Sicherungs- und Schutzeinrichtungen
+
+auszurüsten, die folgende Funktionen erfüllen:
+a.
+
+Überwachen des geschlossenen Zustandes vom Führerstand aus;
+
+b.
+
+Verriegeln während der Fahrt;
+
+c.
+
+Schutz gegen Festklemmen von Personen;
+
+d.
+
+Öffnen im Notfall;
+
+e.
+
+Anfordern des Öffnens, sofern das Öffnen nicht unaufgefordert vom Führerstand aus für die ganze Zugskomposition erfolgt;
+
+f.
+
+Stillegen einzelner Türen.
+
+3 Die seitlichen Schiebetüren der Gepäckwagen und -abteile sind mit einer Einrich-
+
+tung zu versehen, die ein unbeabsichtigtes Schliessen verhindert. Im geöffneten
+Zustand muss eine Geländerstange eingelegt werden können.
+4 Die Übergangstüren an den Zugenden müssen gegen unbeabsichtigtes Öffnen gesichert werden können.
+
+Art. 67
+
+Spezialfahrzeuge
+
+Spezialfahrzeuge, insbesondere solche, die den Übergang von Eisenbahnwagen zwischen Strecken verschiedener Spurweite ermöglichen, sowie Güterwagen müssen
+sinngemäss den Vorschriften dieser Verordnung entsprechen.
+
+5. Abschnitt: Wagen der Zahnradbahnen
+Art. 68
+
+Allgemeines
+
+1 Für Wagen der Zahnradbahnen gelten die gleichen Bestimmungen wie für Wagen
+
+der Adhäsionsbahnen, soweit die Artikel 68 und 69 oder die Ausführungsbestimmungen46 nichts anderes vorschreiben.
+
+46
+
+20
+
+SR 742.141.11
+
+742.141.1
+
+Bau und Betrieb
+
+2 Die Sicherheit vor Entgleisung muss sinngemäss wie für die Triebfahrzeuge der
+
+Zahnradbahnen gewährleistet sein.
+Art. 69
+
+Bremsen
+
+1 Die Wagen müssen ausgerüstet sein mit
+
+a.
+
+Zahnradbremse oder kombinierter Adhäsions- und Zahnradbremse für den
+Betrieb auf Zahnstangenstrecken;
+
+b.
+
+Adhäsionsbremse für den Betrieb auf Adhäsionsstrecken.
+
+2 Durch direkte Betätigung der in Absatz 1 Buchstabe a verlangten Bremse muss der
+
+vollbeladene Wagen auf dem maximalen Gefälle gegen Entlaufen gesichert werden
+können.
+3 In begründeten Fällen kann auf die Zahnradbremse verzichtet werden.
+
+6. Abschnitt: Unter Druck stehende Anlagen der Fahrzeuge
+Art. 70
+1 Unter Druck stehende Teile der Luft-, Hydraulik- und Dampfanlagen, die mit dem
+
+Fahrzeug fest verbunden sind und seinem Betrieb dienen, müssen so ausgelegt sein,
+dass wirksame Kontrollen durchgeführt werden können.
+2 Diese Teile sind vor ihrer Inbetriebnahme Druckproben zu unterziehen.
+
+4. Kapitel: Bahnbetrieb
+1. Abschnitt: Voraussetzungen für den Bahnbetrieb
+Art. 71
+
+Fernmeldeanlagen
+
+Entsprechend den betrieblichen und fahrdienstlichen Erfordernissen sind Fernmeldeanlagen einzurichten, die genügende Übertragungsqualität gewährleisten.
+Art. 72
+
+Betriebspersonal auf den Stationen
+
+Die Besetzung einer Station mit Betriebspersonal richtet sich nach ihrer Bedeutung
+für die Regelung und Sicherung des Zugverkehrs und nach ihrer sicherungstechnischen Ausrüstung; sie ist in den Betriebsvorschriften zu ordnen.
+Art. 73
+
+Bezeichnung der Bahnanlagen und Züge
+
+1 Die einzelnen Teile der Bahnanlagen sind zur Orientierung der Reisenden und für
+
+dienstliche Zwecke zu kennzeichnen.
+2 Jeder Zug ist entsprechend seiner Aufgabe zu bezeichnen.
+
+21
+
+742.141.1
+
+Art. 74
+
+Eisenbahnen
+
+Ausschluss Unbefugter
+
+An den für die Sicherheit wichtigen Einsatzorten – wie Stellwerk, Relaisraum, Führerstand – darf sich nur das für die Bedienung, Kontrollen und Instandhaltungsarbeiten instruierte Personal aufhalten. Ausnahmen bedürfen der ausdrücklichen Bewilligung der Bahnunternehmung.
+
+2. Abschnitt: Bilden und Bedienen der Züge
+Art. 7547
+
+Bilden der Züge
+
+1 Ein Zug darf nur aus Fahrzeugen gebildet werden, deren Beschaffenheit und La-
+
+dung die Voraussetzungen eines sicheren Betriebes erfüllen.
+2 Bestehen Zweifel bezüglich physikalischer Grenzen oder der Betriebssicherheit der
+einzusetzenden Züge, sind vor Betriebsaufnahme Probe- bzw. Messfahrten durchzuführen.
+
+Art. 76
+
+Fahrgeschwindigkeit und Fahrordnung
+
+1 Die höchstzulässige Fahrgeschwindigkeit ist nach folgenden Gesichtspunkten fest-
+
+zulegen:
+a.
+
+Streckenverhältnisse;
+
+b.
+
+Sicherungsanlagen und Weichen;
+
+c.
+
+Bauart der Fahrzeuge;
+
+d.
+
+Zusammensetzung des Zuges;
+
+e.
+
+Bremsen;
+
+f.
+
+betriebliche Verhältnisse.
+
+2 Für jeden Zug ist eine Fahrordnung aufzustellen, die insbesondere Angaben über
+
+die zulässigen Höchstgeschwindigkeiten enthält.
+Art. 77
+
+Bremsordnung
+
+1 Die Funktionsfähigkeit der automatischen Bremse ist nach dem Bilden der Züge
+
+und in der Regel nach Änderungen in deren Zusammensetzung zu prüfen.
+2 Die Wirkung der Bremsen eines Zuges muss den betrieblichen Erfordernissen ent-
+
+sprechen.
+3 Auf Adhäsionsstrecken mit unabhängigem Bahnkörper darf am Schluss eines Zu-
+
+ges eine beschränkte Zahl ungebremster, nicht mit Reisenden besetzter Wagen mitgeführt werden.
+
+47
+
+22
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+742.141.1
+
+Bau und Betrieb
+
+4 Auf Zahnstangenstrecken müssen mindestens so viele Zahnradbremsen an die au-
+
+tomatische Bremse angeschlossen sein, dass der Zug die Bedingungen nach Artikel
+60 Absatz 2 Buchstabe b erfüllt.
+5 Auf
+
+Adhäsionsstrecken ohne unabhängigen Bahnkörper muss die automatische
+Bremse auf alle Fahrzeuge wirken.
+Art. 7848
+
+Bedienen der Triebfahrzeuge
+
+1 Arbeitende Triebfahrzeuge müssen von einer dafür ausgebildeten und geprüften
+
+Person geführt werden.
+2 Die Triebfahrzeugführenden müssen überdies:
+
+a.
+
+auf dem betreffenden Fahrzeugtyp ausgebildet sein und diesen beherrschen;
+
+b.
+
+den medizinischen und psychologischen Anforderungen genügen;
+
+c.
+
+genügende Sprachkenntnisse für den Fahrdienst der zu befahrenden Strecken
+haben;
+
+d.
+
+über die erforderliche Kenntnis der streckenspezifischen Vorschriften und
+Empfehlungen verfügen;
+
+e.
+
+jeweils über Änderungen und temporäre Ergänzungen der Fahrdienstvorschriften sowie der streckenspezifischen Vorschriften informiert sein.
+
+3 Wenn der zu besetzende Führerstand nicht für die Bedienung durch eine einzige
+
+Person eingerichtet ist oder wenn die fahrzeugführende Person nicht streckenkundig
+ist, muss eine zweite Person mit der erforderlichen Ausbildung und den nötigen
+Kenntnissen assistieren.
+4 Bei automatischer Zugführung kann mit Bewilligung des Bundesamtes auf Trieb-
+
+fahrzeugführende verzichtet werden.
+Art. 78a49
+
+Prüfung der Triebfahrzeugführenden
+
+1 Triebfahrzeugführende
+
+haben sich an einer Prüfung über die Kenntnisse der
+schweizerischen Fahrdienstvorschriften auszuweisen.
+
+2 Die Prüfung wird nach den Vorschriften des Departements und unter Aufsicht des
+
+Bundesamtes durchgeführt. Ist die Prüfung bestanden, stellt das Bundesamt einen
+Ausweis aus.
+3 Der Umfang der Prüfung kann reduziert werden, wenn der künftige Einsatz dies
+
+erlaubt. In diesem Fall nennt der Ausweis den Netzteil oder den Einsatz, für den die
+Prüfung abgelegt wurde.
+
+48
+49
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+23
+
+742.141.1
+
+Art. 78b50
+
+Eisenbahnen
+
+Ausweistragpflicht
+
+Die Triebfahrzeugführenden haben die erforderlichen Ausweise stets mit sich zu
+führen.
+Art. 7951
+
+Zugbegleitung
+
+Die Begleitung der Züge richtet sich nach der technischen Ausrüstung der Fahrzeuge, den Streckenverhältnissen und allfälligen zusätzlichen Bedürfnissen des Dienstes. Sie ist in den Betriebsvorschriften zu regeln.
+Art. 80
+
+Massnahmen mit Rücksicht auf die Reisenden
+
+1 Reisenden offenstehende Personenwagen sind zur Nachtzeit, in Tunneln auch tags-
+
+über, zu beleuchten.
+2 Die Reisenden sind über besondere Vorkommnisse rechtzeitig zu informieren.
+
+5. Kapitel: Schlussbestimmungen
+Art. 8152
+
+Ausführungsbestimmungen
+
+Das Departement erlässt die Ausführungsbestimmungen53.
+Art. 82
+
+Aufhebung bisherigen Rechts
+
+Es werden aufgehoben:
+
+50
+51
+52
+53
+54
+55
+56
+57
+
+24
+
+a.
+
+die Verordnung vom 19. März 192954 betreffend Bau und Betrieb der
+schweizerischen Nebenbahnen;
+
+b.
+
+die Verordnung vom 12. November 192955 über die Begrenzung des lichten
+Raumes und der Fahrzeuge der schweizerischen Normalspurbahnen;
+
+c.
+
+die Verordnung vom 14. Juli 191056 betreffend den Unterhalt des Rollmaterials der schweizerischen Hauptbahnen;
+
+d.
+
+die Verordnung vom 19. Februar 192957 betreffend Festsetzung der höchsten
+Fahrgeschwindigkeiten auf den schweizerischen Hauptbahnen;
+
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+SR 742.141.11
+[BS 7 121]
+[BS 7 43]
+[BS 7 84]
+[BS 7 88]
+
+742.141.1
+
+Bau und Betrieb
+
+die Verordnung vom 24. April 192958 betreffend die Einführung der
+durchgehenden Güterzugsbremse im Bereiche der Schweizerischen Bundesbahnen und der normalspurigen Privatbahnen.
+
+e.
+
+Art. 83
+
+Übergangsbestimmungen
+
+1 Bauten, Anlagen und Fahrzeuge, die beim Inkrafttreten dieser Verordnung schon
+
+bestehen, müssen diesen Vorschriften oder den zugehörigen Ausführungsbestimmungen59 soweit angepasst werden, als es Gründe der Sicherheit zwingend erfordern.
+2 Notwendige Anpassungen verfügt das Bundesamt innerhalb zweier Jahre nach In-
+
+krafttreten dieser Verordnung nach Anhören der Bahnunternehmung.
+3 Triebfahrzeugführende, welche vor dem 1. Januar 1999 eine den SBB-Anforde-
+
+rungen gleichwertige Prüfung abgelegt haben, erhalten einen Ausweis nach Artikel
+78a Absatz 2, andere Triebfahrzeugführende, welche vor dem 1. Januar 1999 eine
+Prüfung abgelegt haben, einen solchen nach Absatz 3.60
+4 Fahrzeuge, die vor dem 1. Januar 1999 in der Schweiz in Betrieb gesetzt wurden,
+gelten als zugelassen und werden in das Verzeichnis nach Artikel 8 aufgenommen.61
+
+Art. 83a62
+
+Hoheitliche Aufgaben
+
+1 Das Bundesamt kann die Schweizerischen Bundesbahnen beauftragen, Aufgaben,
+
+die sie nach altem Recht in den Bereichen technische Aufsicht, Plangenehmigung für
+Bauten und Anlagen einschliesslich elektrischer Anlagen, Zulassung von Triebfahrzeug-führenden und Kontrolle der elektrischen Anlagen wahrgenommen haben,
+bis zum 31. Dezember 1999 weiterhin wahrzunehmen. Für die Erfüllung dieser Aufgaben haben die SBB keinen Anspruch auf Entschädigung durch den Bund.
+2 Das Bundesamt kann Triebfahrzeugführende einer Bahnunternehmung zur Ausbildung und Prüfung zuweisen.
+3 Die bisherigen Fahrdienstvorschriften der Bahnen gelten weiter bis zum Erlass von
+
+Fahrdienstvorschriften durch das Bundesamt.
+Art. 84
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1984 in Kraft.
+
+58
+59
+60
+61
+62
+
+[BS 7 42]
+SR 742.141.11
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+Eingefügt durch Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+25
+
+742.141.1
+
+Eisenbahnen
+
+Anhang 1
+(Art. 18 und 47)
+
+Lichtraumprofil, Bezugslinie:
+Begriffe
+
+26
+
+Bau und Betrieb
+
+742.141.1
+
+Anhang 263
+(Art. 8 Abs. 3)
+
+Zeichen für die Zusammensetzung der Typenbezeichnung
+Erläuterung: Grossbuchstaben haben eine einzige Bedeutung. Kleinbuchstaben
+können verschiedene Bedeutungen annehmen, abhängig von den Grossbuchstaben,
+vor oder nach denen sie verwendet werden.
+1. Triebfahrzeuge, Einzelfahrzeuge von Triebzügen und Steuerwagen:
+M tragen Triebfahrzeuge an erster Stelle, gefolgt von der Traktionsart oder den
+Traktionsarten:
+e
+elektrisch ab Fahrdraht
+a
+elektrisch mit Akkumulator
+m mit Verbrennungsmotor
+v mit Dampfmaschine
+g mit Gasturbine
+z
+vor Traktionsart: reiner Zahnradbetrieb
+nach Traktionsart: Zahnrad- und Adhäsionsbetrieb
+t
+Steuerwagen
+u Zwischenwagen von Triebzügen
+ohne führenden Buchstaben: übrige Wagen
+2. Anschliessend: die Zeichen für die Nutzungsarten des Fahrzeuges:
+A mit Abteilen 1. Klasse oder Abteilen, die für Reisende reserviert sind, welche
+einen erhöhten Fahrpreis bezahlen
+Kleinbuchstaben wie bei B
+B mit Abteilen 2. Klasse oder Abteilen, die allen Reisenden zugänglich sind:
+c
+Couchetteabteile
+l
+Schlafabteile
+r
+Restaurationseinrichtung
+b Einrichtung für ambulante Verpflegung (Minibarstation)
+s
+Sondereinrichtungen
+C mit offenen Personenabteilen
+D mit Abteilen für den Gepäck- und Posttransport
+E offener Güterwagen einer Regelbauart
+F offener Güterwagen einer Sonderbauart, offener Gepäckwagen
+G gedeckter Güterwagen einer Regelbauart
+H gedeckter Güterwagen einer Sonderbauart
+63
+
+Eingefügt durch Ziff. II der V vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999
+1083).
+
+27
+
+742.141.1
+
+I
+K
+L
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+
+Kühlwagen
+Flachwagen einer Regelbauart
+Flachwagen einer Sonderbauart, Behältertragwagen
+Hybrid aus Typ E und K (abklappbare Seitenwände, in der Schweiz nicht
+gebräuchlich)
+
+Flachwagen mit Drehgestellen einer Regelbauart
+Flachwagen mit Drehgestellen einer Sonderbauart
+Güterwagen mit öffnungsfähigem Dach
+Sonder-Güterwagen (Silowagen, Schwerlastwagen, Rollschemel)
+anderen Grossbuchstaben vorangestellt: Fahrzeug darf nur für unternehmungsinterne Zwecke verwendet werden (kein kommerzieller Einsatz zugelassen)
+Dienstwagen (aber: Dienst-Transportwagen sind nach A ... Z einzureihen, evtl.
+mit V)
+Kesselwagen (für Flüssigkeiten und Gase)
+
+Die Unternehmungen dürfen weitere Kleinbuchstaben anbringen.
+3. Anschliessend: die Bauartbezeichnung für Triebfahrzeuge:
+0 Dampf-Triebfahrzeuge
+00 Triebwagen
+01 mit einer Triebachse
+02 mit zwei Triebachsen
+03 mit drei Triebachsen
+04 mit vier Triebachsen
+05 mit fünf Triebachsen
+06 mit sechs Triebachsen
+08 Schneeschleudern
+2
+
+09 für reinen Zahnradbetrieb
+Elektrolokomotiven und elektrische Traktoren mit zwei Triebachsen
+20 Ma
+21 Me
+22 Mem
+24 Mea
+
+28
+
+Eisenbahnen
+
+Bau und Betrieb
+
+3
+
+742.141.1
+
+29 für reinen Zahnradbetrieb
+Elektrolokomotiven mit drei Triebachsen
+30 mit Laufachsen oder Rangierlok
+33 mit Thyristorsteuerung
+34 Mea
+35 mit Umrichter
+
+4
+
+39 für reinen Zahnradbetrieb
+Elektrolokomotiven mit vier Triebachsen
+40 mit Laufachsen oder Rangierlok
+41 mit elektromechanischer Steuerung, Leistung < 4 MW
+42 mit elektromechanischer Steuerung, Leistung > 4 MW
+43 mit Thyristorsteuerung, Leistung < 4 MW
+44 mit Thyristorsteuerung, Leistung > 4 MW
+45 mit Umrichter, Leistung < 4 MW
+
+5
+
+46 mit Umrichter, Leistung > 4 MW
+Elektrotriebwagen und Triebzüge
+50 Triebzüge Fernverkehr
+51 Triebzüge Regionalverkehr
+52 Triebwagen mit elektromechanischer Steuerung, Leistung < 1 MW
+53 Triebwagen mit elektromechanischer Steuerung, Leistung 1 bis 1,8 MW
+54 Triebwagen mit elektromechanischer Steuerung, Leistung ca. 2 MW
+55 Leichttriebwagen
+56 Triebwagen mit Thyristorsteuerung
+57 Triebwagen mit Umrichter
+
+59 für reinen Zahnradbetrieb
+6 Elektrolokomotiven mit mehr als vier Triebachsen
+60 mit Laufachsen oder Rangierlok
+61 mit elektromechanischer Steuerung, Leistung < 1 MW/Triebachse
+8
+
+62 mit elektromechanischer Steuerung, Leistung > 1 MW/Triebachse
+Thermische Triebfahrzeuge
+82 mit zwei Triebachsen
+83 mit drei Triebachsen
+84 mit vier Triebachsen
+85 Triebwagen
+86 mit sechs Triebachsen
+29
+
+742.141.1
+
+87 selbstfahrende Dienstfahrzeuge
+88 Schneeschleudern
+89 für reinen Zahnradbetrieb
+
+30
+
+Eisenbahnen
