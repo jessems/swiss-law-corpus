@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2002-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20021023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20021023-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,8 @@ Verordnung
 vom 19. März 2002 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021 über die
+Durchsetzung von internationalen Sanktionen (Embargogesetz),2
 verordnet:
 
 Art. 1
@@ -39,7 +40,7 @@ menhang mit der Lieferung, der Herstellung, dem Unterhalt oder der Verwendung
 von Gütern nach den Absätzen 1 und 2 ist untersagt.
 4 Die Absätze 1 und 2 gelten nur so weit, als nicht das Güterkontrollgesetz vom
 
-13. Dezember 19962 sowie das Kriegsmaterialgesetz vom 13. Dezember 19963 und
+13. Dezember 19963 sowie das Kriegsmaterialgesetz vom 13. Dezember 19964 und
 deren Ausführungsverordnungen anwendbar sind.
 Art. 2
 
@@ -60,10 +61,13 @@ Angelegenheiten und der Eidgenössischen Finanzverwaltung über solche Ausnahmen
 
 AS 2002 875
 1
-SR 101
+SR 946.231
 2
-SR 946.202
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3976).
 3
+SR 946.202
+4
 SR 514.51
 
 1
@@ -114,141 +118,62 @@ b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten.
 
-Art. 6
+Art. 5a5
+
+Kontrolle
+
+1 Das seco führt die Kontrollen durch.
+2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+
+Art. 66
 
 Strafbestimmungen
 
-1 Wer vorsätzlich gegen eine Bestimmung dieser Verordnung verstösst, wird mit
+1 Wer gegen die Artikel 1, 2 und 4 dieser Verordnung verstösst, wird nach Artikel 9
 
-Haft oder Busse bis zu 500 000 Franken bestraft.
-2 Bei Fahrlässigkeit beträgt die Busse bis zu 50 000 Franken.
-3 Der Versuch ist strafbar.
-4 Die Strafverfolgung verjährt in fünf Jahren.
-5 Das Bundesgesetz vom 22. März 19744 über das Verwaltungsstrafrecht findet An-
-
-wendung. Verstösse werden vom seco verfolgt und beurteilt.
-
-4
+des Embargogesetzes bestraft.
+5
+6
 
 2
 
-SR 313.0
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3976).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3976).
 
 Massnahmen gegenüber Simbabwe
 
 946.209.2
 
-6 Das seco kann Güter nach Artikel 1 sowie Transportmittel, welche diese Güter be-
+2 Wer
 
-fördern, beschlagnahmen oder einziehen.
-7 Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes vom
+gegen Artikel 3 dieser Verordnung verstösst, wird nach Artikel 10 des
+Embargogesetzes bestraft.
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
-1. Oktober 19255, des Kriegsmaterialgesetzes vom 13. Dezember 19966 oder des
-Güterkontrollgesetzes vom 13. Dezember 19967 vor, so gelten, vorbehältlich der
-Widerhandlungen gegen die Meldepflicht nach Artikel 3, ausschliesslich die Strafbestimmungen des betreffenden Gesetzes.
-Art. 7
+verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-Zusammenarbeit mit ausländischen Behörden und
-den Vereinten Nationen
+Art. 7–107
+Art. 118
 
-1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
+Inkrafttreten
 
-können mit den ausländischen Behörden und den Vereinten Nationen zusammenarbeiten.
-2 Sie können die ausländischen Behörden sowie die Vereinten Nationen namentlich
-um Herausgabe der für den Vollzug dieser Verordnung erforderlichen Daten ersuchen. Zu diesem Zweck können sie ihnen Daten bekannt geben über gesperrte Gelder und Konten, über Beschaffenheit, Menge, Bestimmungs- und Verwendungsort,
-Verwendungszweck, Empfänger der Güter, Bestandteile und Technologien sowie
-über deren Herstellung, Lieferung oder Vermittlung beteiligte Personen, sofern die
-ausländischen Behörden oder die Vereinten Nationen:
+Diese Verordnung tritt am 20. März 2002 in Kraft.
 
-a.
-
-an das Amtsgeheimnis gebunden sind;
-
-b.
-
-zusichern, dass die Daten ausschliesslich zur Beschaffung der gewünschten
-Informationen verwendet werden.
-
-Art. 8
-
-Amtshilfe zu Gunsten ausländischer Behörden und
-der Vereinten Nationen
-
-1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
-
-können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
-Artikel 7 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:
-
-5
-6
 7
+8
 
-a.
-
-die Daten im Zusammenhang mit der Verhütung oder Verfolgung von strafbaren Handlungen benötigt;
-
-b.
-
-an das Amtsgeheimnis gebunden ist;
-
-c.
-
-bestätigt, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht wegen der Art der Straftat
-ausgeschlossen wäre; das seco entscheidet im Einvernehmen mit dem Bundesamt für Justiz;
-
-d.
-
-zusichert, dass die Daten ausschliesslich für Massnahmen nach dieser Verordnung verwendet und nicht weitergeleitet werden; und
-
-e.
-
-Gegenrecht hält.
-SR 631.0
-SR 514.51
-SR 946.202
+Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3976).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3976).
 
 3
 
 946.209.2
 
 Aussenhandel
-
-2 Das Rechtshilfegesetz vom 20. März 19818 (IRSG) bleibt vorbehalten. Embargoverletzungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte
-im Sinne von Artikel 3 Absatz 3 IRSG.
-
-Art. 9
-
-Verwendung von Daten
-
-1 Die schweizerischen Behörden dürfen die Daten, die im Zusammenhang mit dieser
-
-Verordnung anfallen, nur zum Vollzug dieser Verordnung verwenden.
-2 Vorbehalten bleibt die Verwendung in einem anderen Strafverfahren, sofern konkrete Anhaltspunkte bestehen, dass die Daten in diesem Verfahren Aufschluss geben
-können.
-
-Art. 10
-
-Nachführung der Anhänge und Verlängerung der Geltungsdauer
-
-Das Eidgenössische Volkswirtschaftsdepartement kann die Anhänge 1 und 2 nach
-Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten
-sowie dem Eidgenössischen Finanzdepartement nachführen und die Geltungsdauer
-dieser Verordnung um eine befristete Zeitspanne verlängern.
-Art. 11
-
-Inkrafttreten und Geltungsdauer
-
-Diese Verordnung tritt am 20. März 2002 in Kraft und gilt bis zum 31. März 2003.
-
-8
-
-4
-
-SR 351.1
-
-Massnahmen gegenüber Simbabwe
-
-946.209.2
 
 Anhang 1
 (Art. 1 Abs. 2)
@@ -310,11 +235,11 @@ hergestellten – und speziell hierfür ausgelegte Bauteile
 Angreifern unter Strom gesetzt zu werden, sowie speziell für diesen Zweck
 ausgelegte oder angepasste Bauteile
 
-5
+4
+
+Massnahmen gegenüber Simbabwe
 
 946.209.2
-
-Aussenhandel
 
 20. Akustikgeräte, die nach Angaben des Herstellers oder Lieferanten zur Niederschlagung von Aufständen geeignet sind, sowie speziell hierfür ausgelegte Bauteile
 21. Fussschellen, Fussketten, Fesseln und Elektroschock-Gürtel, die speziell für
@@ -344,16 +269,16 @@ handelt
 28. Nachtsicht- und Wärmebildgeräte und Bildverstärkerröhren oder Festkörpersensoren hierfür
 29. Explosivladungen mit linearer Schneidwirkung
 
-6
+5
 
-Massnahmen gegenüber Simbabwe
+946.209.2
 
 30.
 –
 –
 –
 
-946.209.2
+Aussenhandel
 
 Explosivstoffe und zugehörige Stoffe wie folgt
 Amatol
@@ -367,11 +292,11 @@ Nitroglykol
 31. Software, die speziell für die aufgeführten Ausrüstungen entwickelt wurde,
 und Technologie, die für die aufgeführten Ausrüstungen erforderlich ist.
 
-7
+6
 
 946.209.2
 
-Aussenhandel
+Massnahmen gegenüber Simbabwe
 
 Anhang 29
 (Art. 2 Abs. 1 und 2 sowie Art. 4 Abs. 1)
@@ -432,16 +357,16 @@ Wirtschaftsentwicklung, geb. 4.4.1949
 
 9
 
-8
-
 Fassung gemäss Ziff. I der V des EVD vom 22. Okt. 2002 (AS 2002 3970).
 
-Massnahmen gegenüber Simbabwe
+7
 
 946.209.2
 
 20. Lesabe, Thenjiwe
 21. *Machava, Jaison
+
+Aussenhandel
 
 Sekretärin für Frauenfragen, geb. 1933
 Minister für Bergwerke und die Entwicklung
@@ -499,9 +424,9 @@ Minister für Information, geb. 12.1.1957
 Minister für den öffentlichen Dienst, Arbeit
 und soziale Wohlfahrt, geb. 7.5.1950
 
-9
+8
 
-946.209.2
+Massnahmen gegenüber Simbabwe
 
 40. Moyo, Simon Khaya
 41. Mpofu, Obert
@@ -528,9 +453,7 @@ und soziale Wohlfahrt, geb. 7.5.1950
 59. Ndlovu, Naison
 60. Ndlovu, Sikhanyiso
 
-10
-
-Aussenhandel
+946.209.2
 
 Stellvertretender Sekretär für Rechtsangelegenheiten, geb. 1945
 Stellvertretender Sekretär für Nationale
@@ -571,7 +494,9 @@ geb. 22.10.1930
 Stellvertretender Sekretär für Kommissariat,
 geb. 20.9.1949
 
-Massnahmen gegenüber Simbabwe
+9
+
+946.209.2
 
 61. Nhema, Francis
 62. Nkomo, John
@@ -598,7 +523,9 @@ Massnahmen gegenüber Simbabwe
 78. Zimonte, Paradzai
 79. Zvinavashe, Vitalis
 
-946.209.2
+10
+
+Aussenhandel
 
 Minister für Umwelt und Tourismus,
 geb. 17.4.1959
@@ -632,11 +559,3 @@ Sekretär für Beschäftigung und Eingeborenenförderung, geb. 8.10.1948
 Kabinettschef, geb. 30.10.1938
 Leiter der Strafvollzugsanstalten
 General (CDS), geb. 1943
-
-11
-
-946.209.2
-
-12
-
-Aussenhandel
