@@ -4,8 +4,8 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Ordinanza del DFF del 19 giugno 1995 concernente la concessione di agevolazioni doganali sui prodotti agricoli di base nel traffico di perfezionamento attivo"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20000101-it-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20001101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20001101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di perfezionamento attivo
 
 631.149.3
 
-del 19 giugno 1995 (Stato 14 dicembre 1999)
+del 19 giugno 1995 (Stato 21 novembre 2000)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 39 capoversi 2, 4 e 5 dell’ordinanza del 10 luglio 19261 della legge
@@ -47,7 +47,7 @@ e.5 il burro.
 pendice.
 Art. 2
 
-Restituzione del dazio 6
+Restituzione del dazio6
 
 1 L'ammontare della restituzione del dazio viene calcolato in base all'aliquota di da-
 
@@ -80,16 +80,15 @@ Fondamenti per la riscossione del dazio
 
 1bis
 Per il burro trasformato è restituito un dazio di franchi 25.60 per 100 kg peso
-netto di grasso butirrico. 7
+netto di grasso butirrico.7
 2 Per gli oli e i grassi alimentari trasformati è restituito un dazio di 159.50 franchi
 
 per 100 kg peso netto (base prodotto raffinato).8
 2bis Le domande di restituzione vanno presentate entro 2 anni dall'esportazione della
 
 merce.9
-3 La restituzione del dazio è accordata solo verso presentazione delle quietanze do-
+3 La restituzione del dazio è accordata solo verso presentazione delle quietanze doganali stese durante il periodo di domanda.
 
-ganali stese durante il periodo di domanda.
 Art. 3
 
 Prodotti di base
@@ -127,13 +126,21 @@ nel traffico di perfezionamento attivo
 
 631.149.3
 
-Appendice
+Appendice10
 
 Elenco
 delle merci svizzere nel senso dell’articolo 39 capoverso 2 OLD
 Designazione della merce
-
 Caffè greggio
+Carne per l'approvvigionamento delle cucine dei servizi di bordo delle compagnie
+aeree
+Coscia di manzo (anca, sottofesa, girello [magatello], noce) per la produzione di carne secca
+Uova
+
+10
+
+Nuovo testo giusta il n. I dell'O del DFF del 22 set. 2000, in vigore dal 1° nov. 2000
+(RU 2000 2667).
 
 3
 
