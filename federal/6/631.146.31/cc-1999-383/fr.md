@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030101-fr-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 21 janvier 2003)
+du 20 septembre 1999 (Etat le 18 mars 2003)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -164,11 +164,6 @@ autres que de rentea
 pour la fabrication de
 fourrages pour animaux
 autres que de rentea
-pour la fabrication de
-denrées alimentaires ou
-comme aliment de
-complément pour les
-jeunes animaux
 
 —.10
 
@@ -197,9 +192,6 @@ Viandes et abats comestibles des
 Viandes et abats comestibles de lapins
 10 00 ou de lièvres ou de gibier, congelés
 90 10
-0404.
-Lactosérum en poudre, déminéralisé
-10 00
 
 Taux du droit
 Fr. par 100
@@ -208,8 +200,6 @@ kg brut
 —.10
 
 —.10
-
-50.—
 
 a
 
@@ -232,7 +222,8 @@ du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
 (RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002 (RO 2002 1473
 1475), du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août
 2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000), du 30 sept. 2002
-(RO 2002 3173), du 30 oct. 2002 (RO 2002 3479) et du 31 déc. 2002 (RO 2003 135).
+(RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 2002 (RO 2003 135) et du
+28 fév. 2003 (RO 2003 467).
 
 3
 
@@ -246,10 +237,15 @@ Désignation de la marchandise
 
 Emploi
 
-0405.
+0404.
 
-Beurre de chèvre
+Lactosérum en poudre, déminéralisé
 
+pour la fabrication de
+denrées alimentaires ou
+comme aliment de
+complément pour les
+jeunes animaux
 pour la fabrication de
 produits pharmaceutiques
 œufs de transformation
@@ -280,7 +276,13 @@ pour la fabrication de
 confitures
 pour la mise en œuvre
 
+10 00
+
+0405.
+
+Beurre de chèvre
 10 19
+
 0407.
 
 Oeufs d’oiseaux, en coquilles, frais
@@ -315,12 +317,9 @@ Oranges amères, non enveloppées, en
 Fruits, non cuits ou cuits à l’eau ou à la
 *10 00 vapeur, congelés, non additionnés de su*20 90 cre ou d’autres édulcorants, en gros
 *90 10
-1001.
-Froment (blé) dur, non dénaturé
-pour usages techniques
-10 39
 a
 
+20.––
 35.—
 1.—
 
@@ -331,15 +330,13 @@ a
 3.—
 10.—
 
-3.—
-
 Remarques
 
 0811.
 
 4
 
-20.––
+50.—
 
 Sont considérés comme animaux de rente : les animaux des espèces chevaline, bovine,
 porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
@@ -369,7 +366,17 @@ Désignation de la marchandise
 
 Emploi
 
+Taux du droit
+Fr. par 100
+kg brut
+
 1001.
+
+Froment (blé) dur, non dénaturé
+
+pour usages techniques
+
+3.—
 
 Froment (blé) dur, non dénaturé
 
@@ -388,6 +395,10 @@ pour la fabrication
 d’amidon
 pour usages techniques
 
+3.—
+
+10 39
+1001.
 *10 39
 
 1001.
@@ -413,12 +424,6 @@ Froment tendre, non dénaturé
 1001.
 
 Froment (blé) et méteil, non dénaturé
-
-Taux du droit
-Fr. par 100
-kg brut
-
-3.—
 
 11.—
 20.—
@@ -447,11 +452,6 @@ Orge
 Graines de maïs
 90 29
 
-1007.
-
-Sorgho à grains
-00 29
-
 a
 
 destiné à être fauché
@@ -464,17 +464,12 @@ d’extraits de malt pour
 denrées alimentaires
 pour la fabrication de
 pop-corn
-pour la fabrication de
-denrées alimentaires
-avec résidus pour
-l’affouragement
 
 exempt
 2.—
 28.—
 1.85
 —.50
-8.00
 
 Sont considérés comme animaux de rente : les animaux des espèces chevaline, bovine,
 porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
@@ -509,10 +504,14 @@ Désignation de la marchandise
 
 Emploi
 
-1008.
+1007.
 
-Sarrasin
+Sorgho à grains
 
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
 pour la fabrication de
 denrées alimentaires
 sans résidus pour
@@ -542,6 +541,10 @@ d’amidon
 pour usages techniques
 Zwecken
 
+00 29
+1008.
+
+Sarrasin
 10 29
 10 29
 
@@ -580,7 +583,6 @@ Farines de céréales autres que de froment (blé) ou de méteil
 30 11 – de riz, non dénaturée
 90 10 – de triticale, non dénaturée
 90 29 – d’autres céréales, non dénaturées
-90 29 – d’autres céréales, non dénaturées
 
 *
 
@@ -600,11 +602,12 @@ pour usages techniques
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-pour usages techniques
 
 Taux du droit
 Fr. par 100
 kg brut
+
+8.00
 
 —.60
 
@@ -627,7 +630,6 @@ kg brut
 20.—
 40.—
 20.—
-19.50
 
 Remarques
 
@@ -644,6 +646,7 @@ No du tarif
 
 Désignation de la marchandise
 
+90 29 – d’autres céréales, non dénaturées
 Gruaux, semoules et agglomérés sous
 forme de pellets, de céréales
 – gruaux et semoules
@@ -666,6 +669,10 @@ Emploi
 Taux du droit
 Fr. par 100
 kg brut
+
+pour usages techniques
+
+19.50
 
 pour la fabrication de
 pâtes
@@ -872,7 +879,7 @@ pour l’alimentation humaine
 40.—
 
 10.—
-17.40
+19.80
 
 10.—
 10.—
