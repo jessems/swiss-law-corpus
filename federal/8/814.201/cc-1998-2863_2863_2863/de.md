@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20000301-de-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20010301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Gewässerschutzverordnung
 814.201
 
 (GSchV)
-vom 28. Oktober 1998 (Stand am 28. März 2000)
+vom 28. Oktober 1998 (Stand am 6. März 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 46 Absatz 2,
@@ -358,6 +358,10 @@ Versickerung
 2 Die Behörde kann das Versickernlassen von kommunalem Abwasser oder von anderem verschmutztem Abwasser vergleichbarer Zusammensetzung bewilligen,
 wenn:
 
+5
+6
+7
+
 a.
 
 das Abwasser behandelt worden ist und die Anforderungen an die Einleitung
@@ -371,33 +375,32 @@ nach Anhang 2 nach der Versickerung des Abwassers eingehalten werden;
 c.
 
 die Versickerung in einer dafür bestimmten Anlage erfolgt, die Richtwerte
-der VBBo auch langfristig nicht überschritten werden oder beim Fehlen von
-Richtwerten die Bodenfruchtbarkeit auch langfristig gewährleistet ist; und
+der VBBo7 auch langfristig nicht überschritten werden oder beim Fehlen
+von Richtwerten die Bodenfruchtbarkeit auch langfristig gewährleistet ist;
+und
 
 d.
 
 die Anforderungen eingehalten sind, die für den Betrieb von Abwasseranlagen, die Abwasser in ein Gewässer einleiten, gelten (Art. 13–17).
 
-Art. 9
-
-Abwasser besonderer Herkunft
-
-1 Verschmutztes Abwasser, das ausserhalb des Bereichs der öffentlichen Kanalisa-
-
-tionen anfällt und für das weder die Einleitung in ein Gewässer, noch die Versickerung, noch die Verwertung zusammen mit Hofdünger (Art. 12 Abs. 4 GSchG) zuläs5
-6
-
 SR 814.013
 Fassung des Ausdrucks gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-V vom
 23. Juni 1999, in Kraft seit 1. Aug. 1999 (SR 916.161).
+SR 814.12
 
 5
 
 814.201
 
+Art. 9
+
 Schutz des ökologischen Gleichgewichts
 
-sig ist, muss in einer abflusslosen Grube gesammelt und regelmässig einer zentralen
+Abwasser besonderer Herkunft
+
+1 Verschmutztes Abwasser, das ausserhalb des Bereichs der öffentlichen Kanalisa-
+
+tionen anfällt und für das weder die Einleitung in ein Gewässer, noch die Versickerung, noch die Verwertung zusammen mit Hofdünger (Art. 12 Abs. 4 GSchG) zulässig ist, muss in einer abflusslosen Grube gesammelt und regelmässig einer zentralen
 Abwasserreinigungsanlage oder einer besonderen Behandlung zugeführt werden.
 2 Abwasser aus der Aufbereitung von Hofdüngern, der hors-sol-Produktion und
 
@@ -449,6 +452,9 @@ Kanalisationsanschluss
 1 Der Anschluss von verschmutztem Abwasser an die öffentliche Kanalisation aus-
 
 serhalb von Bauzonen (Art. 11 Abs. 2 Bst. c GSchG) ist:
+
+6
+
 a.
 
 zweckmässig, wenn er sich einwandfrei und mit normalem baulichem Aufwand herstellen lässt;
@@ -458,17 +464,14 @@ b.
 zumutbar, wenn die Kosten des Anschlusses diejenigen für vergleichbare
 Anschlüsse innerhalb der Bauzone nicht wesentlich überschreiten.
 
-2 Die Behörde darf neue Zuleitungen von nicht verschmutztem Abwasser, das stetig
-anfällt, in eine zentrale Abwasserreinigungsanlage nur bewilligen (Art. 12 Abs. 3
-GSchG), wenn die örtlichen Verhältnisse die Versickerung oder die Einleitung in
-ein Gewässer nicht erlauben.
-
-6
-
 Gewässerschutzverordnung
 
 814.201
 
+2 Die Behörde darf neue Zuleitungen von nicht verschmutztem Abwasser, das stetig
+anfällt, in eine zentrale Abwasserreinigungsanlage nur bewilligen (Art. 12 Abs. 3
+GSchG), wenn die örtlichen Verhältnisse die Versickerung oder die Einleitung in
+ein Gewässer nicht erlauben.
 3 Der Rindvieh- und Schweinebestand eines Landwirtschaftsbetriebes ist für die Be-
 
 freiung vom Kanalisationsanschluss (Art. 12 Abs. 4 GSchG) erheblich, wenn er
@@ -538,18 +541,17 @@ einleiten, und die Inhaber von Abwasserreinigungsanlagen, die Abwasser in die ö
 a.
 
 die eingeleitete Abwassermenge;
-
-b.
-
-die Mengen und Konzentrationen der eingeleiteten Stoffe, die sie nach Artikel 13 ermitteln müssen.
-
-2 Die Inhaber von zentralen Abwasserreinigungsanlagen müssen ausserdem melden:
-
 7
 
 814.201
 
+b.
+
 Schutz des ökologischen Gleichgewichts
+
+die Mengen und Konzentrationen der eingeleiteten Stoffe, die sie nach Artikel 13 ermitteln müssen.
+
+2 Die Inhaber von zentralen Abwasserreinigungsanlagen müssen ausserdem melden:
 
 a.
 
@@ -593,9 +595,9 @@ leiten, und die Inhaber von Betrieben, die Industrieabwasser in eine Abwasserrei
 2 Ist das Risiko trotz dieser Massnahmen nicht tragbar, so ordnet die Behörde die
 
 erforderlichen zusätzlichen Massnahmen an.
-3 Weitergehende Vorschriften der Störfallverordnung vom 27. Februar 19917 und
+3 Weitergehende Vorschriften der Störfallverordnung vom 27. Februar 19918 und
 
-der Verordnung vom 20. November 19918 über die Sicherstellung der Trinkwasserversorgung in Notlagen bleiben vorbehalten.
+der Verordnung vom 20. November 19919 über die Sicherstellung der Trinkwasserversorgung in Notlagen bleiben vorbehalten.
 Art. 17
 
 Meldung ausserordentlicher Ereignisse
@@ -603,11 +605,8 @@ Meldung ausserordentlicher Ereignisse
 1 Die Inhaber von Abwasserreinigungsanlagen, die Abwasser in ein Gewässer ein-
 
 leiten, müssen dafür sorgen, dass ausserordentliche Ereignisse unverzüglich der
-Behörde gemeldet werden, wenn diese dazu führen können, dass die vorschriftgemässe Einleitung des Abwassers in ein Gewässer oder die vorgesehene Verwertung
-oder Beseitigung des Klärschlamms nicht mehr möglich ist.
-
-7
-8
+Behörde gemeldet werden, wenn diese dazu führen können, dass die vorschriftge8
+9
 
 8
 
@@ -618,6 +617,8 @@ Gewässerschutzverordnung
 
 814.201
 
+mässe Einleitung des Abwassers in ein Gewässer oder die vorgesehene Verwertung
+oder Beseitigung des Klärschlamms nicht mehr möglich ist.
 2 Die Inhaber von Betrieben, die Industrieabwasser ableiten, müssen dafür sorgen,
 
 dass ausserordentliche Ereignisse unverzüglich dem Inhaber der Abwasserreinigungsanlage gemeldet werden, wenn diese dazu führen können, dass der ordnungsgemässe Betrieb der Abwasseranlagen erschwert oder gestört wird.
@@ -667,6 +668,13 @@ Klärschlamm so lange lagern können, bis eine umweltverträgliche Entsorgung si
 2 Wenn der Klärschlamm einer zentralen Abwasserreinigungsanlage nicht jederzeit
 
 umweltverträglich entsorgt werden kann, müssen folgende Lagerkapazitäten vorhanden sein:
+
+9
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 bei Verwendung als Dünger für mindestens vier Monate;
@@ -674,11 +682,6 @@ bei Verwendung als Dünger für mindestens vier Monate;
 b.
 
 bei anderer Entsorgung für mindestens einen Monat.
-9
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
 
 3 Die Behörde verlangt eine grössere Lagerkapazität, wenn der Standort der Anlage
 
@@ -698,7 +701,7 @@ Umwelt, Wald und Landschaft (Bundesamt) jährlich eine Zusammenfassung der Ergeb
 3
 
 Erfüllt Klärschlamm, der nach dem Klärschlamm-Entsorgungsplan als Dünger
-verwendet werden soll, die Anforderungen zur Abgabe nach Anhang 4.5 StoV9
+verwendet werden soll, die Anforderungen zur Abgabe nach Anhang 4.5 StoV10
 nicht, informiert die Behörde so rasch wie möglich das BLW über die bei den Verursachern getroffenen und vorgesehenen Massnahmen.
 Art. 21
 
@@ -709,11 +712,11 @@ Abgabe
 von Klärschlamm, die abgegebene Menge, die angegebene Entsorgung und den
 Zeitpunkt der Abgabe Buch führen, diese Angaben während mindestens zehn Jahren
 aufbewahren und der Behörde auf Verlangen zur Verfügung stellen.
-2 Geben sie Klärschlamm als Dünger ab, so gilt Anhang 4.5 StoV10. Muss der Klär-
+2 Geben sie Klärschlamm als Dünger ab, so gilt Anhang 4.5 StoV11. Muss der Klär-
 
 schlamm hygienisiert sein, müssen sie dafür sorgen, dass der Klärschlamm während
 des ganzen Jahres hygienisiert wird.
-3 Geben sie Klärschlamm ab, der nach der Verordnung vom 12. November 198611
+3 Geben sie Klärschlamm ab, der nach der Verordnung vom 12. November 198612
 
 über den Verkehr mit Sonderabfällen (VVS) Sonderabfall ist, gilt die VVS.
 4 Sie dürfen den Klärschlamm nur mit Zustimmung der kantonalen Behörde auf an-
@@ -727,15 +730,12 @@ Art. 22
 Betriebe mit Nutztierhaltung
 
 Als Betriebe mit Nutztierhaltung (Art. 14 GSchG) gelten:
-a.
 
-9
 10
 11
+12
 
 10
-
-landwirtschaftliche Betriebe und Betriebsgemeinschaften mit Nutztierhaltung;
 
 SR 814.013
 SR 814.013
@@ -743,9 +743,13 @@ SR 814.610
 
 Gewässerschutzverordnung
 
-b.
-
 814.201
+
+a.
+
+landwirtschaftliche Betriebe und Betriebsgemeinschaften mit Nutztierhaltung;
+
+b.
 
 übrige Betriebe mit gewerblicher Nutztierhaltung; ausgenommen sind Betriebe mit Zoo- und Zirkustieren sowie mit einzelnen Zug-, Reit- oder Liebhabertieren.
 
@@ -800,10 +804,10 @@ sätzen 1 und 2 nur für denjenigen Teil der Nutztierhaltung, welcher die Voraus
 5 Die kantonale Behörde gewährt Ausnahmen nach den Absätzen 1 und 2 jeweils für
 
 eine Dauer von höchstens fünf Jahren.
-
 11
 
 814.201
+
 Art. 26
 
 Schutz des ökologischen Gleichgewichts
@@ -884,7 +888,7 @@ d.
 
 814.201
 
-den Zuströmbereich Zo zum Schutz der Wasserqualität oberirdischer Gewässer, wenn das Wasser durch abgeschwemmte Pflanzenschutzmittel nach Anhang 4.3 StoV12 13 oder Nährstoffe verunreinigt ist.
+den Zuströmbereich Zo zum Schutz der Wasserqualität oberirdischer Gewässer, wenn das Wasser durch abgeschwemmte Pflanzenschutzmittel nach Anhang 4.3 StoV13 14 oder Nährstoffe verunreinigt ist.
 
 2 Sie scheiden zum Schutz der im öffentlichen Interesse liegenden Grundwasserfassungen und -anreicherungsanlagen die in Anhang 4 Ziffer 12 umschriebenen
 Grundwasserschutzzonen (Art. 20 GSchG) aus. Sie können Grundwasserschutzzonen auch für geplante, im öffentlichen Interesse liegende Fassungen und Anreicherungsanlagen ausscheiden, deren Lage und Entnahmemenge feststehen.
@@ -941,8 +945,8 @@ die erforderlichen Überwachungs-, Alarm- und Bereitschaftsdispositive erstellen
 
 2 Die Behörde sorgt dafür, dass:
 
-12
 13
+14
 
 SR 814.013
 Ausdruck gemäss Anhang 2 Ziff. 4 der Pflanzenschutzmittel-V vom 23. Juni 1999, in
@@ -1026,7 +1030,7 @@ Gewässerschutzverordnung
 2 Wenn das Gewässer am Ort der Wasserentnahme keine ständige Wasserführung
 
 aufweist, sorgt die Behörde dafür, dass die nach den Bundesgesetzen vom 1. Juli
-196614 über den Natur- und Heimatschutz und vom 21. Juli 199115 über die Fischerei erforderlichen Massnahmen getroffen werden.
+196615 über den Natur- und Heimatschutz und vom 21. Juli 199116 über die Fischerei erforderlichen Massnahmen getroffen werden.
 Art. 34
 
 Schutz- und Nutzungsplanung
@@ -1074,8 +1078,8 @@ Inventar der bestehenden Wasserentnahmen
 
 (Art. 82 Abs. 1 GschG) mindestens:
 
-14
 15
+16
 
 a.
 
@@ -1330,7 +1334,7 @@ b.
 nötigenfalls weitere Anforderungen an die Einleitung in Fliessgewässer.
 
 8. Kapitel: Vollzug
-Art. 4516
+Art. 4517
 
 Vollzug durch Kantone und Bund
 
@@ -1366,7 +1370,7 @@ dafür, dass Wasserentnahmen so aufeinander abgestimmt werden, dass keine überm
 
 den Artikeln 6–8 berücksichtigt die Behörde auch die Anforderungen des Umwelt-
 
-16
+17
 
 Fassung gemäss Ziff. II 12 der V vom 2. Febr. 2000 zum BG über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 2000 703).
@@ -1377,7 +1381,7 @@ Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 Schutz des ökologischen Gleichgewichts
 
-schutzgesetzes vom 7. Oktober 198317 an den Schutz der Bevölkerung vor Geruchsimmissionen sowie die Anforderungen des Arbeitsgesetzes18 und des Unfallversicherungsgesetzes19 an den Schutz der Gesundheit des Personals von Abwasseranlagen.
+schutzgesetzes vom 7. Oktober 198318 an den Schutz der Bevölkerung vor Geruchsimmissionen sowie die Anforderungen des Arbeitsgesetzes19 und des Unfallversicherungsgesetzes20 an den Schutz der Gesundheit des Personals von Abwasseranlagen.
 Art. 47
 
 Vorgehen bei verunreinigten Gewässern
@@ -1410,7 +1414,7 @@ Untersuchungen und Ermittlungen
 
 1 Untersuchungen und Ermittlungen richten sich nach den anerkannten Regeln der
 
-Technik; als solche gelten insbesondere die entsprechenden Normen des CEN (Europäisches Komitee für Normung)20 oder andere Normen, die gleichwertige Ergebnisse liefern.
+Technik; als solche gelten insbesondere die entsprechenden Normen des CEN (Europäisches Komitee für Normung)21 oder andere Normen, die gleichwertige Ergebnisse liefern.
 2 Soweit diese Verordnung keine Vorschriften über die Art und Häufigkeit der Probenahmen und die Ermittlung der Einhaltung der Anforderungen enthält, legt dies
 die Behörde im Einzelfall fest.
 
@@ -1428,18 +1432,18 @@ in ihrem Kanton; dabei informieren sie auch über die getroffenen Massnahmen und
 über Badeplätze, bei denen die Voraussetzungen für das Baden (Anh. 2 Ziff. 11 Abs.
 1 Bst. e) nicht erfüllt sind.
 
-17
 18
 19
 20
+21
 
 20
 
 SR 814.01
 SR 822.11
 SR 832.20
-Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Mühlebachstr. 54,
-8008 Zürich
+Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29,
+8400 Winterthur
 
 Gewässerschutzverordnung
 
@@ -1493,24 +1497,24 @@ führen könnte.
 
 Art. 51
 
-Internationale Beschlüsse, Empfehlungen und Kommissionen21
+Internationale Beschlüsse, Empfehlungen und Kommissionen22
 
 1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
 tion (Departement) ist ermächtigt, Beschlüsse und Empfehlungen, die gestützt auf
 die folgenden völkerrechtlichen Vereinbarungen erfolgen, mit Zustimmung des Eidgenössischen Volkswirtschaftsdepartementes zu genehmigen:
 
-21
 22
 23
+24
 
 a.
 
-Übereinkommen vom 22. September 199222 über den Schutz der Meeresumwelt des Nordost-Atlantiks (OSPAR-Übereinkommen);
+Übereinkommen vom 22. September 199223 über den Schutz der Meeresumwelt des Nordost-Atlantiks (OSPAR-Übereinkommen);
 
 b.
 
-Vereinbarung vom 29. April 196323 über die Internationale Kommission
+Vereinbarung vom 29. April 196324 über die Internationale Kommission
 zum Schutze des Rheins gegen Verunreinigung;
 
 Fassung gemäss Ziff. II 12 der V vom 2. Febr. 2000 zum BG über die Koordination und
@@ -1524,7 +1528,7 @@ SR 0.814.284
 
 Schutz des ökologischen Gleichgewichts
 
-Übereinkommen vom 3. Dezember 197624 zum Schutz des Rheins gegen
+Übereinkommen vom 3. Dezember 197625 zum Schutz des Rheins gegen
 chemische Verunreinigung.
 
 c.
@@ -1534,7 +1538,7 @@ c.
 Verlangen zu.
 3 Das Departement wählt die Mitglieder der schweizerischen Delegationen in den
 
-zwischenstaatlichen Kommissionen für den Gewässerschutz.25
+zwischenstaatlichen Kommissionen für den Gewässerschutz.26
 
 9. Kapitel: Gewährung von Bundesbeiträgen
 1. Abschnitt: Beitragsberechtigung
@@ -1576,8 +1580,8 @@ nes wichtigen Gewässers im Hinblick auf die Sanierungsmassnahmen (Art. 64
 Abs. 1 Bst. a GSchG) werden geleistet, soweit sie den Zustand des Gewässers und
 dessen Zuflüsse betreffen.
 
-24
 25
+26
 
 22
 
@@ -1736,6 +1740,7 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 Gewässerschutzverordnung
 
 814.201
+
 Anhang 1
 (Art. 1)
 
@@ -1784,6 +1789,7 @@ sie dort natürlicherweise vorkommen,
 25
 
 814.201
+
 2
 
 Schutz des ökologischen Gleichgewichts
@@ -2022,7 +2028,7 @@ Anforderungen
 
 Organische Pestizide
 (Pflanzenschutzmittel nach Anhang
-4.3 StoV26, Holzschutzmittel, Antifoulings, usw.)
+4.3 StoV27, Holzschutzmittel, Antifoulings, usw.)
 
 0,1 µg/l je Einzelstoff. Vorbehalten bleiben andere Werte auf Grund von Einzelstoffbeurteilungen im Rahmen des Zulassungsverfahrens.
 
@@ -2067,10 +2073,8 @@ Unterirdische Gewässer
 Allgemeine Anforderungen
 
 1 Die Konzentration von Stoffen, für die Ziffer 22 nummerische Anforderungen enthält, darf im Grundwasser nicht stetig zunehmen.
-2 Die Qualität des Grundwassers muss so beschaffen sein, dass es bei Exfiltration
-oberirdische Gewässer nicht verunreinigt.
 
-26
+27
 
 SR 814.013
 
@@ -2080,6 +2084,8 @@ SR 814.013
 
 Schutz des ökologischen Gleichgewichts
 
+2 Die Qualität des Grundwassers muss so beschaffen sein, dass es bei Exfiltration
+oberirdische Gewässer nicht verunreinigt.
 3 Die Temperatur des Grundwassers darf durch Wärmeeintrag oder -entzug gegen-
 
 über dem natürlichen Zustand um höchstens 3 °C verändert werden; vorbehalten
@@ -2139,7 +2145,6 @@ Ammonium
 7
 8
 9
-10
 
 30
 
@@ -2153,8 +2158,6 @@ Polycyclische aromatische
 Kohlenwasserstoffe (PAK)
 Flüchtige halogenierte
 Kohlenwasserstoffe (FHKW)
-Adsorbierbare organische
-Halogenverbindungen (AOX)
 
 bei oxischen Verhältnissen: 0,08 mg/l N
 (entspricht 0,1 mg/l Ammonium)
@@ -2167,7 +2170,6 @@ bei anoxischen Verhältnissen: 0,4 mg/l N
 0,001 mg/l je Einzelstoff
 0,1 µg/l je Einzelstoff
 0,001 mg/l je Einzelstoff
-0,01 mg/l X
 
 814.201
 
@@ -2177,15 +2179,20 @@ Nr.
 
 Parameter
 
-Anforderung
+10
 
-11
-
+Adsorbierbare organische
+0,01 mg/l X
+Halogenverbindungen (AOX)
 Organische Pestizide
 0,1 µg/l je Einzelstoff.
 (Pflanzenschutzmittel nach Anhang Vorbehalten bleiben andere Werte auf Grund von
 4.3 StoV, Holzschutzmittel, Antifou- Einzelstoffbeurteilungen im Rahmen des Zulaslings, usw.)
 sungsverfahrens.
+
+11
+
+Anforderung
 
 31
 
@@ -2217,7 +2224,7 @@ das von bebauten oder befestigten Flächen abfliessende und mit dem häuslichen 
 
 2 Die nachstehenden Anforderungen gelten für kommunales Abwasser aus Abwas-
 
-serreinigungsanlagen mit mehr als 200 Einwohnerwerten (EW27). Sie gelten am Ort
+serreinigungsanlagen mit mehr als 200 Einwohnerwerten (EW28). Sie gelten am Ort
 der Einleitung und für den Normalbetrieb der Anlage; vorbehalten sind Ausnahmesituationen wie extrem starke Niederschläge.
 3 Für kommunales Abwasser aus Abwasserreinigungsanlagen mit 200 oder weniger
 EW und für Abwasser aus Überläufen von Mischsystemen legt die Behörde die Anforderungen im Einzelfall unter Berücksichtigung der örtlichen Verhältnisse fest.
@@ -2226,7 +2233,7 @@ Behörde die Anforderungen an die Einleitung ins Gewässer in der Bewilligung, n
 dass mit dem Abwasser gesamthaft nicht mehr Stoffe eingeleitet werden, die Gewässer verunreinigen können, als dies bei getrennter Behandlung und Einhaltung der
 Anforderungen der entsprechenden Anhänge der Fall wäre.
 
-27
+28
 
 32
 
@@ -2316,6 +2323,7 @@ den Anhängen 3.2 und 3.3 erforderlichen Massnahmen fest.
 33
 
 814.201
+
 3
 
 Schutz des ökologischen Gleichgewichts
@@ -2684,6 +2692,7 @@ oder
 37
 
 814.201
+
 3
 
 Schutz des ökologischen Gleichgewichts
@@ -2692,7 +2701,7 @@ Besondere Anforderungen für bestimmte Stoffe
 aus bestimmten Branchen
 
 Zusätzlich zu den nachfolgenden Anforderungen gelten für die ganze Schweiz die
-international vereinbarten und vom Bundesrat oder vom Departement nach Artikel 51 genehmigten Beschlüsse und Empfehlungen.28
+international vereinbarten und vom Bundesrat oder vom Departement nach Artikel 51 genehmigten Beschlüsse und Empfehlungen.29
 
 31
 Nr.
@@ -2755,7 +2764,7 @@ Gesamte ungelöste Stoffe:
 Kohlenwasserstoffe:
 – 5 g/t behandelter Stahl im Tagesmittel
 
-28
+29
 
 38
 
@@ -3010,6 +3019,7 @@ des TOC-Wertes (Totaler organischer Kohlenstoff) erfolgen, wenn die Korrelation 
 41
 
 814.201
+
 Nr.
 
 Schutz des ökologischen Gleichgewichts
@@ -3060,32 +3070,10 @@ Gesamte ungelöste Stoffe:
 – 30 mg/l im Tagesmittel
 (Richtwert)
 
-Keine besonderen Anforderungen
-
 2
 
-Kehrichtverbrennungsanlagen
-
-Antimon (Sb):
-– 0,1 mg/l Sb
-Arsen (As):
-– 0,1 mg/l As
-Blei (Pb):
-– 0,1 mg/l Pb
-Cadmium (Cd):
-– 0,05 mg/l Cd
-Chrom (gesamt Cr):
-– 0,1 mg/l Cr
-Kupfer (Cu):
-– 0,1 mg/l Cu
-Nickel (Ni):
-– 0,1 mg/l Ni
-Zink (Zn):
-– 0,1 mg/l Zn
-Quecksilber (Hg):
-– 0,001 mg/l Hg
-
-Antimon (Sb):
+Kehrichtverbrennungsanla- Antimon (Sb):
+gen
 – 0,1 mg/l Sb
 Arsen (As):
 – 0,1 mg/l As
@@ -3105,6 +3093,26 @@ Quecksilber (Hg):
 – 0,001 mg/l Hg
 
 42
+
+Keine besonderen Anforderungen
+Antimon (Sb):
+– 0,1 mg/l Sb
+Arsen (As):
+– 0,1 mg/l As
+Blei (Pb):
+– 0,1 mg/l Pb
+Cadmium (Cd):
+– 0,05 mg/l Cd
+Chrom (gesamt Cr):
+– 0,1 mg/l Cr
+Kupfer (Cu):
+– 0,1 mg/l Cu
+Nickel (Ni):
+– 0,1 mg/l Ni
+Zink (Zn):
+– 0,1 mg/l Zn
+Quecksilber (Hg):
+– 0,001 mg/l Hg
 
 814.201
 
@@ -3310,6 +3318,7 @@ Das Einlaufbauwerk muss eine rasche Durchmischung gewährleisten.
 45
 
 814.201
+
 d.
 
 Schutz des ökologischen Gleichgewichts
@@ -3448,6 +3457,7 @@ andere Stoffe, die Gewässer verunreinigen können, verwendet werden, legt die B
 47
 
 814.201
+
 28
 
 Schutz des ökologischen Gleichgewichts
@@ -3515,6 +3525,7 @@ Verunreinigung des oberirdischen Gewässers stammt.
 49
 
 814.201
+
 12
 121
 
@@ -3558,6 +3569,8 @@ Fassungsbereich (Zone S1)
 Bohr- oder Bauvorgang aufgelockerten Bereich sowie, soweit zweckmässig, die unmittelbare Umgebung der Anlagen.
 3 Bei Karst- und Kluftgesteinsgrundwasser umfasst sie auch weitere Gebiete, wenn:
 
+50
+
 a.
 
 diese eine besonders hohe Vulnerabilität aufweisen (z. B. Ponore, Dolinen,
@@ -3567,7 +3580,11 @@ b.
 
 eine direkte Verbindung dieser Gebiete zur Grundwasserfassung oder -anreicherungsanlage nachgewiesen ist oder angenommen werden muss.
 
+Gewässerschutzverordnung
+
 123
+
+814.201
 
 Engere Schutzzone (Zone S2)
 
@@ -3575,13 +3592,7 @@ Engere Schutzzone (Zone S2)
 
 a.
 
-50
-
 Keime und Viren in die Grundwasserfassung oder -anreicherungsanlage gelangen;
-
-Gewässerschutzverordnung
-
-814.201
 
 b.
 
@@ -3632,25 +3643,23 @@ Die Grundwasserschutzareale werden so ausgeschieden, dass die Standorte der
 Grundwasserfassungen und -anreicherungsanlagen zweckmässig festgelegt und die
 Grundwasserschutzzonen entsprechend ausgeschieden werden können.
 
+51
+
+814.201
+
 2
 21
 211
+
+Schutz des ökologischen Gleichgewichts
 
 Massnahmen zum Schutz der Gewässer
 Besonders gefährdete Gewässerschutzbereiche
 Gewässerschutzbereiche Au und Ao
 
 1 In den Gewässerschutzbereichen Au und Ao dürfen keine Anlagen erstellt werden,
-die eine besondere Gefahr für ein Gewässer darstellen; für das Erstellen von Gross-
-
-51
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
-tanks für die Lagerung wassergefährdender Flüssigkeiten gilt Artikel 9 Absatz 1 der
-Verordnung vom 1. Juli 199829 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF).
+die eine besondere Gefahr für ein Gewässer darstellen; für das Erstellen von Grosstanks für die Lagerung wassergefährdender Flüssigkeiten gilt Artikel 9 Absatz 1 der
+Verordnung vom 1. Juli 199830 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF).
 2 Im Gewässerschutzbereich Au dürfen keine Anlagen erstellt werden, die unter dem
 
 mittleren Grundwasserspiegel liegen. Die Behörde kann Ausnahmen bewilligen, soweit die Durchflusskapazität des Grundwassers gegenüber dem unbeeinflussten Zustand um höchstens 10 Prozent vermindert wird.
@@ -3677,20 +3686,20 @@ Schutzwirkung der ursprünglichen entspricht.
 Zuströmbereiche Zu und Zo
 
 Wenn bei der Bodenbewirtschaftung in den Zuströmbereichen Zu und Zo wegen der
-Abschwemmung und Auswaschung von Stoffen, wie Pflanzenschutzmittel nach Anhang 4.3 StoV30 oder Dünger und diesen gleichgestellte Erzeugnisse, Gewässer verunreinigt werden, legen die Kantone die zum Schutz des Wassers erforderlichen
-Massnahmen fest. Als solche gelten beispielsweise:
+Abschwemmung und Auswaschung von Stoffen, wie Pflanzenschutzmittel nach Anhang 4.3 StoV31 oder Dünger32, Gewässer verunreinigt werden, legen die Kantone
+die zum Schutz des Wassers erforderlichen Massnahmen fest. Als solche gelten beispielsweise:
 
-29
 30
+31
+32
 
 52
 
 a.
 
 Verwendungseinschränkungen für Pflanzenschutzmittel nach Anhang 4.3
-StoV sowie Dünger und diesen gleichgestellte Erzeugnisse, welche die
-Kantone nach den Anhängen 4.3 Ziffer 3 Absatz 3 und 4.5 Ziffer 33 Absatz
-3 der StoV festlegen;
+StoV sowie Dünger, welche die Kantone nach den Anhängen 4.3 Ziffer 3
+Absatz 3 und 4.5 Ziffer 33 Absatz 3 der StoV festlegen;
 
 b.
 
@@ -3699,6 +3708,14 @@ Einschränkung der acker- und gemüsebaulichen Produktionsflächen;
 c.
 
 Einschränkung bei der Kulturwahl, bei der Fruchtfolge und bei Anbauverfahren;
+SR 814.202
+SR 814.013
+Ausdruck gemäss Anhang Ziff. 3 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft
+seit 1. März 2001 (SR 916.171). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+Gewässerschutzverordnung
+
+814.201
 
 d.
 
@@ -3717,15 +3734,8 @@ g.
 Verpflichtung zur Verwendung besonders geeigneter technischer Hilfsmittel,
 Verfahren, Einrichtungen oder Betriebsmethoden.
 
-SR 814.202
-SR 814.013
-
-Gewässerschutzverordnung
-
 22
 221
-
-814.201
 
 Grundwasserschutzzonen
 Weitere Schutzzone (Zone S3)
@@ -3752,12 +3762,11 @@ wesentliche Verminderung der schützenden Deckschicht;
 
 e.
 
-Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 196331 unterstehen; ausgenommen sind Gasleitungen.
+Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 196333 unterstehen; ausgenommen sind Gasleitungen.
 
 2
 
-Für die Verwendung von Pflanzenschutzmittel nach Anhang 4.3 StoV, Holzschutzmitteln sowie Düngern und diesen gleichgestellten Erzeugnissen gelten die
-Anhänge 4.3, 4.4 und 4.5 der StoV.
+Für die Verwendung von Pflanzenschutzmittel nach Anhang 4.3 StoV, Holzschutzmitteln sowie Düngern gelten die Anhänge 4.3, 4.4 und 4.5 der StoV.
 
 3 Für Anlagen mit wassergefährdenden Flüssigkeiten gilt Artikel 9 Absatz 3 VWF.
 
@@ -3768,6 +3777,9 @@ Engere Schutzzone (Zone S2)
 1 In der Zone S2 gelten die Anforderungen nach Ziffer 221; überdies sind unter
 
 Vorbehalt der Absätze 2 und 3 nicht zulässig:
+
+33
+
 a.
 
 das Erstellen von Anlagen; die Behörde kann aus wichtigen Gründen Ausnahmen gestatten, wenn eine Gefährdung der Trinkwassernutzung ausgeschlossen werden kann;
@@ -3784,23 +3796,21 @@ d.
 
 andere Tätigkeiten, die das Trinkwasser quantitativ und qualitativ beeinträchtigen können.
 
-2
-
-Für die Verwendung von Pflanzenschutzmittel nach Anhang 4.3 StoV, Holzschutzmitteln sowie Düngern und diesen gleichgestellten Erzeugnissen gelten die
-Anhänge 4.3, 4.4 und 4.5 der StoV.
-
-3 Für Anlagen mit wassergefährdenden Flüssigkeiten gilt Artikel 9 Absatz 2 VWF.
-
-31
-
 SR 746.1
 
 53
 
 814.201
-223
 
 Schutz des ökologischen Gleichgewichts
+
+2
+
+Für die Verwendung von Pflanzenschutzmittel nach Anhang 4.3 StoV, Holzschutzmitteln sowie Düngern gelten die Anhänge 4.3, 4.4 und 4.5 der StoV.
+
+3 Für Anlagen mit wassergefährdenden Flüssigkeiten gilt Artikel 9 Absatz 2 VWF.
+
+223
 
 Fassungsbereich (Zone S1)
 
@@ -3824,19 +3834,32 @@ Absätze 1 und 3.
 Gewässerschutzverordnung
 
 814.201
+
 Anhang 5
 (Art. 62)
 
 Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
-a. die Allgemeine Gewässerschutzverordnung vom 19. Juni 197232;
-b.die Verordnung vom 8. Dezember 197533 über Abwassereinleitungen;
-c. die Verordnung vom 22. Oktober 198134 über die Zonenkarten für den Gewässerschutz;
-d.das Reglement vom 9. August 197235 für die Eidgenössische Gewässerschutzkommission.
-2. Die Wasserbauverordnung vom 2. November 199436 wird wie folgt geändert:
+a.
+
+die Allgemeine Gewässerschutzverordnung vom 19. Juni 197234;
+
+b.
+
+die Verordnung vom 8. Dezember 197535 über Abwassereinleitungen;
+
+c.
+
+die Verordnung vom 22. Oktober 198136 über die Zonenkarten für den Gewässerschutz;
+
+d.
+
+das Reglement vom 9. August 197237 für die Eidgenössische Gewässerschutzkommission.
+
+2. Die Wasserbauverordnung vom 2. November 199438 wird wie folgt geändert:
 Art. 21
 ...
-3. Die Stoffverordnung vom 9. Juni 198637 wird wie folgt geändert:
+3. Die Stoffverordnung vom 9. Juni 198639 wird wie folgt geändert:
 Ingress zweiter Teil
 ...
 Art. 2 Abs. 3 letzter Teilsatz
@@ -3845,17 +3868,16 @@ Art. 21 Abs. 1 Bst. c Einleitung und Pos. “Meldestelle”
 ...
 Art. 36 Abs. 4
 Aufgehoben
-Anhang 3.1 Ziff. 3 Bst. h
-...
-32
-33
+
 34
 35
 36
 37
+38
+39
 
-[AS 1972 967, 1980 48, 1993 3022 Ziff. I, II; SR 172.068 Anhang Ziff. 6, 814.013
-Ziff. II 2]
+[AS 1972 967, 1980 48, 1986 1254 Ziff. II 2, 1991 370 Anhang Ziff. 6, 1993 3022 Ziff.
+I, II]
 [AS 1975 2403, 1989 2048, 1993 3022 Ziff. IV 5]
 [AS 1981 1738]
 [AS 1972 1708]
@@ -3868,6 +3890,8 @@ SR 814.013. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Schutz des ökologischen Gleichgewichts
 
+Anhang 3.1 Ziff. 3 Bst. h
+...
 Anhang 4.3 Ziff. 3 Abs. 1 Einleitungssatz und Bst. c–e, 2 Einleitungssatz und Bst. c
 und d sowie 3–5
 ...
@@ -3887,11 +3911,11 @@ Anhang 4.5 Ziffer 31 Abs. 1 Bst. a
 ...
 Anhang 4.5 Ziff. 33 Abs. 1 Bst. c und d, 2-4
 ...
-4. Die Verordnung vom 1. Juli 199838 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten wird wie folgt geändert:
+4. Die Verordnung vom 1. Juli 199840 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten wird wie folgt geändert:
 Art. 9 Abs. 1 erster Satz und Abs. 2
 ...
 
-38
+40
 
 56
 
@@ -3901,13 +3925,13 @@ Gewässerschutzverordnung
 
 814.201
 
-5. Die Altlastenverordnung vom 26. August 199839 wird wie folgt geändert:
+5. Die Altlastenverordnung vom 26. August 199841 wird wie folgt geändert:
 Art. 9 Abs. 2 Bst. b und c
 ...
 Art. 15 Abs. 2 Bst. c
 ...
 
-39
+41
 
 SR 814.680. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
