@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni"
 lang: "it"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20001101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20001101-it-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20010801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ concernente la legge sulle telecomunicazioni
 
 784.101.112
 
-del 17 novembre 1997 (Stato 24 ottobre 2000)
+del 17 novembre 1997 (Stato 10 luglio 2001)
 
 La Commissione federale delle comunicazioni,
-visti gli articoli 5 capoverso 2 e 28 capoverso 4 della legge del 30 aprile 19971 sulle
-telecomunicazioni (detta qui di seguito «legge»),
+visti gli articoli 5 capoverso 2 e 28 capoverso 4 della legge del 30 aprile 19971
+sulle telecomunicazioni (detta qui di seguito «legge»),
 ordina:
 
 Sezione 1: Compiti delegati all’Ufficio federale
@@ -115,9 +115,8 @@ Portabilità geografica
 1 I fornitori di servizi di telecomunicazione possono offrire ai loro utenti la possibi-
 
 lità di mantenere i loro numeri di chiamata, in caso di cambiamento dell’ubicazione
-del collegamento in un settore con lo stesso indicativo interurbano. Dopo
-l’introduzione di un piano di numerazione chiuso, questa possibilità è ampliata a
-tutta la Svizzera ad eccezione dei numeri telefonici con indicativo interurbano 01.4
+del collegamento in un settore con lo stesso indicativo interurbano. Dopo l’introduzione di un piano di numerazione chiuso, questa possibilità è ampliata a tutta la
+Svizzera ad eccezione dei numeri telefonici con indicativo interurbano 01.4
 2 I fornitori di servizi di telecomunicazione regolano tra loro le questioni relative
 
 alla tariffazione e all’istradamento delle comunicazioni a destinazione dei numeri
@@ -131,11 +130,10 @@ trasferiti geograficamente.5
 
 Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del
 13 dic. 1999 (RU 1999 3588).
-Per. introdotto dal n. I dell’O della Commissione federale delle comunicazioni del 26 set.
-2000, in vigore dal 1° nov. 2000 (RU 2000 2489).
-Abrogato dal n. I dell'O della Commissione federale delle comunicazioni del 13 dic. 1999
-(RU 1999 3588). Nuovo testo giusta il n. I dell'O della Commissione federale delle
-comunicazioni del 26 set. 2000, in vigore dal 1° nov. 2000 (RU 2000 2489).
+Per. introdotto dal n. I dell’O della Commissione federale delle comunicazioni
+del 26 set. 2000, in vigore dal 1° nov. 2000 (RU 2000 2489).
+Abrogato dal n. I dell’O della Commissione federale delle comunicazioni del
+13 dic. 1999 (RU 1999 3588). Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del 26 set. 2000, in vigore dal 1° nov. 2000 (RU 2000 2489).
 
 O della Commissione concernente la LTC
 
@@ -196,11 +194,13 @@ Nel caso componga un codice di selezione non valido, l’utilizzatore deve esser
 L’obbligo di garantire la libera scelta del fornitore di collegamenti internazionali in modo
 prestabilito è provvisoriamente sospeso. Verrà reintrodotto successivamente in funzione
 dell’evoluzione della tecnica e dell’armonizzazione internazionale (Nota introdotta
-dall'O della Commissione federale delle comunicazioni del 9 nov. 1998 - RU 1998 3017).
+dall’O della Commissione federale delle comunicazioni del 9 nov. 1998 –
+RU 1998 3017).
 
 3
 
 784.101.112
+
 Art. 12
 
 Telecomunicazioni
@@ -212,8 +212,8 @@ Art. 13
 
 Prescrizioni tecniche e amministrative
 
-Le modalità tecniche e amministrive necessarie alla realizzazione della libera scelta
-del fornitore di collegamenti nazionali e internazionali sono fissate nell’appendice 2.
+Le modalità tecniche e amministrative necessarie alla realizzazione della libera
+scelta del fornitore di collegamenti nazionali e internazionali sono fissate nell’appendice 2.
 
 Sezione 4: Disposizioni finali
 Art. 14
@@ -223,19 +223,16 @@ Disposizioni transitorie
 1 I fornitori di servizi di telecomunicazione devono offrire la portabilità dei numeri
 
 ai sensi dell’articolo 3 al più tardi entro il 1° marzo 2000.7
-2 I fornitori di servizi di telecomunicazione devono offrire la libera scelta del fornitore di collegamenti nazionali e internazionali secondo l’articolo 9:
+2 I fornitori di servizi di telecomunicazione devono offrire la libera scelta del forni-
 
+tore di collegamenti nazionali e internazionali secondo l’articolo 9:
 a.
 
 per ogni chiamata, non appena la presente ordinanza entra in vigore;
 
-b.8
-
-in modo prestabilito, per quanto concerne il servizio telefonico pubblico
-fisso, a partire dal 1° settembre 1998 per il 50 per cento dei loro utenti e a
-partire dal 1° gennaio 1999 per tutti i loro utenti, ad eccezione degli utenti
-della Swisscom collegati a un commutatore di tipo Alcatel S12, i quali dovranno disporre di questa funzione al più tardi entro il 1° aprile 1999.
-
+b.8 in modo prestabilito, per quanto concerne il servizio telefonico pubblico fisso, a partire dal 1° settembre 1998 per il 50 per cento dei loro utenti e a partire dal 1° gennaio 1999 per tutti i loro utenti, ad eccezione degli utenti della
+Swisscom collegati a un commutatore di tipo Alcatel S12, i quali dovranno
+disporre di questa funzione al più tardi entro il 1° aprile 1999.
 3 I fornitori di servizi di telecomunicazione, che hanno l’obbligo di assicurare la li-
 
 bera scelta dei fornitori di servizi secondo il capoverso 2 lettera b, devono informare
@@ -260,24 +257,21 @@ Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazio
 O della Commissione concernente la LTC
 
 784.101.112
+
 Appendici9
 
-Appendice 1:
-
-Appendice 2:
+Appendice 1: Prescrizioni tecniche e amministrative concernenti la portabilità dei
+numeri tra fornitori di servizi di telecomunicazione
+(4a edizione)
+Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta
+del fornitore di collegamenti nazionali e internazionali
+(4a edizione)
 
 9
 
-Prescrizioni tecniche e amministrative concernenti la portabilità
-dei numeri tra fornitori di servizi di telecomunicazione
-(3a edizione)
-Prescrizioni tecniche e amministrative concernenti la libera scelta
-del fornitore di collegamenti nazionali e internazionali
-(3a edizione)
-
 Il testo delle appendici modificate non è pubblicato nella RU. Può essere chiesto
-all’Ufficio federale delle comunicazioni, rue de l'Avenir 44, casella postale 1003,
-2501 Bienne (vedi RU 1998 3017 1999 2469 2000 2489).
+all’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale 1003,
+2501 Bienne (vedi RU 2001 1652).
 
 5
 

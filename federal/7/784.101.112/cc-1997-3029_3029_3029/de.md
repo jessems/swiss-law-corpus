@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz"
 lang: "de"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20001101-de-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20010801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 der Eidgenössischen Kommunikationskommission
 betreffend das Fernmeldegesetz
-vom 17. November 1997 (Stand am 24. Oktober 2000)
+vom 17. November 1997 (Stand am 10. Juli 2001)
 
 Die Eidgenössische Kommunikationskommission,
 gestützt auf die Artikel 5 Absatz 2 und 28 Absatz 4 des Fernmeldegesetzes
@@ -22,9 +22,8 @@ verordnet:
 
 1. Abschnitt: An das Bundesamt delegierte Aufgaben
 Art. 1
-1
+1 Das Bundesamt für Kommunikation (Bundesamt) erteilt:
 
-Das Bundesamt für Kommunikation (Bundesamt) erteilt:
 a.
 
 die Konzessionen für Fernmeldedienste, die nicht Gegenstand einer öffentlichen Ausschreibung sind, unter Ausnahme der in Artikel 66 des Fernmeldegesetzes vom 30. April 19972 vorgesehenen Konzessionen;
@@ -34,9 +33,9 @@ b
 die Funkkonzessionen, die nicht für die Erbringung von Fernmeldediensten
 vorgesehen sind.
 
-2
+2 Für die übrigen Konzessionen prüft das Bundesamt die Gesuche nach den Richtli-
 
-Für die übrigen Konzessionen prüft das Bundesamt die Gesuche nach den Richtlinien der Eidgenössischen Kommunikationskommission und unterbreitet ihr Vorschläge für die Weiterbehandlung dieser Gesuche.
+nien der Eidgenössischen Kommunikationskommission und unterbreitet ihr Vorschläge für die Weiterbehandlung dieser Gesuche.
 
 2. Abschnitt: Nummernportabilität
 Art. 2
@@ -48,9 +47,9 @@ Art. 3
 
 Portabilität zwischen Fernmeldedienstanbieterinnen
 
-1
+1 Die Fernmeldedienstanbieterinnen
 
-Die Fernmeldedienstanbieterinnen müssen ihren Teilnehmerinnen und Teilnehmern die Möglichkeit bieten, ihre Rufnummer zu behalten, wenn sie die Dienstanbieterin innerhalb der gleichen Kategorie von Fernmeldediensten wechseln wollen.
+müssen ihren Teilnehmerinnen und Teilnehmern die Möglichkeit bieten, ihre Rufnummer zu behalten, wenn sie die Dienstanbieterin innerhalb der gleichen Kategorie von Fernmeldediensten wechseln wollen.
 
 AS 1997 3029
 1
@@ -64,11 +63,11 @@ Place des Nations, 1211 Genève, bezogen werden.
 1
 
 784.101.112
-2
 
 Fernmeldeverkehr
 
-Als Dienstkategorien gelten:
+2 Als Dienstkategorien gelten:
+
 a.
 
 der öffentliche Telefondienst, unter Ausnahme der Mobiltelefonie;
@@ -81,54 +80,46 @@ c.
 
 die nicht-geografischen Dienste des gleichen Typs wie die Dienste der gebührenfreien Nummern.
 
-3
-
-Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die Nummernportabilität
+3 Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die Nummernportabilität
 nach Absatz 1 sicherzustellen, müssen den übrigen Anbieterinnen den Zugang zu
 denjenigen Informationen ermöglichen, welche die korrekte Verbindungssteuerung
 zum Bestimmungsort der portierten Nummern ermöglichen.
+
 Art. 4
 
 Verbindungssteuerungsadresse
 
-1
+1 Das Bundesamt teilt jeder Fernmeldedienstanbieterin, die dies verlangt, eine im
 
-Das Bundesamt teilt jeder Fernmeldedienstanbieterin, die dies verlangt, eine im
 ganzen Land gültige Verbindungssteuerungsadresse zu.
-
-2
-
-Es veröffentlicht die Liste der zugeteilten Verbindungssteuerungsadressen.
+2 Es veröffentlicht die Liste der zugeteilten Verbindungssteuerungsadressen.
 
 Art. 5
 
 Kosten
 
-1
+1 Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die Nummernportabilität
 
-Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die Nummernportabilität
 sicherzustellen, tragen die Kosten für deren Realisierung.
-
 2 Sie können von der neuen Anbieterin finanzielle Beiträge zur Deckung der mit der
 
 Übertragung der Nummern direkt verbundenen Verwaltungskosten verlangen.4 Die
 Regeln der Interkonnektion sind sinngemäss anwendbar.
-3
-
-Die Deckung der mit der Verbindungssteuerung zum Bestimmungsort der portierten Nummern verbundenen Kosten wird durch die Fernmeldedienstanbieterinnen in
+3 Die Deckung der mit der Verbindungssteuerung zum Bestimmungsort der portierten Nummern verbundenen Kosten wird durch die Fernmeldedienstanbieterinnen in
 ihren Interkonnektionsverträgen geregelt.
+
 Art. 6
 
 Geografische Portabilität
 
-1
+1 Die Fernmeldedienstanbieterinnen
 
-Die Fernmeldedienstanbieterinnen können ihren Teilnehmerinnen und Teilnehmern die Möglichkeit anbieten, bei einer Änderung des Anschlussstandortes innerhalb des gleichen Fernkennzahlbereichs ihre Rufnummer zu behalten. Mit Ausnahme der Rufnummern der Fernkennzahl 01 erweitert sich diese Möglichkeit nach
+können ihren Teilnehmerinnen und Teilnehmern die Möglichkeit anbieten, bei einer Änderung des Anschlussstandortes innerhalb des gleichen Fernkennzahlbereichs ihre Rufnummer zu behalten. Mit Ausnahme der Rufnummern der Fernkennzahl 01 erweitert sich diese Möglichkeit nach
 der Einführung eines geschlossenen Nummerierungsplanes auf die ganze Schweiz.5
 
-2
+2 Die Fernmeldedienstanbieterinnen regeln unter sich die Fragen bezüglich Tarifie-
 
-Die Fernmeldedienstanbieterinnen regeln unter sich die Fragen bezüglich Tarifierung und Verbindungssteuerung zu geografisch portierten Nummern.6
+rung und Verbindungssteuerung zu geografisch portierten Nummern.6
 
 4
 5
@@ -153,14 +144,14 @@ Art. 7
 
 Pflichten der Fernmeldedienstanbieterinnen
 
-1
+1 Die
 
-Die Fernmeldedienstanbieterinnen, welche die Nummernportabilität anbieten,
+Fernmeldedienstanbieterinnen, welche die Nummernportabilität anbieten,
 müssen die Rufnummeranzeige der Anrufenden und die Anschlussnummer der Angerufenen sicherstellen.
 
-2
+2 Durchwahlnummern von Teilnehmerinnen und Teilnehmern können nur gesamt-
 
-Durchwahlnummern von Teilnehmerinnen und Teilnehmern können nur gesamthaft portiert werden.
+haft portiert werden.
 Art. 8
 
 Technische und administrative Vorschriften
@@ -174,40 +165,30 @@ Art. 9
 
 Grundsatz
 
-1
+1 Die Anbieterinnen von fixen öffentlichen Telefondiensten müssen ihren Teilneh-
 
-Die Anbieterinnen von fixen öffentlichen Telefondiensten müssen ihren Teilnehmerinnen und Teilnehmern die Möglichkeit bieten, eine Anbieterin für nationale und
+merinnen und Teilnehmern die Möglichkeit bieten, eine Anbieterin für nationale und
 internationale Verbindungen zu wählen, und zwar sowohl vorbestimmt als auch für
 jeden Anruf.
+2 Die Anbieterinnen von mobilen öffentlichen Telefondiensten, unter Ausnahme des
 
-2
-
-Die Anbieterinnen von mobilen öffentlichen Telefondiensten, unter Ausnahme des
 Dienstes Natel C, müssen ihren Teilnehmerinnen und Teilnehmern die Möglichkeit
 bieten, eine Anbieterin für internationale Verbindungen zu wählen, und zwar sowohl
 vorbestimmt als auch für jeden Anruf.7
-
 Art. 10
 
 Auswahlcodes
 
-1
+1 Das Bundesamt teilt auf Antrag allen Anbieterinnen von nationalen und internatio-
 
-Das Bundesamt teilt auf Antrag allen Anbieterinnen von nationalen und internationalen Verbindungen bis zu drei Kurznummern mit fünf Ziffern zur Identifikation der
+nalen Verbindungen bis zu drei Kurznummern mit fünf Ziffern zur Identifikation der
 Anbieterin zu (Auswahlcodes).
+2 Es kann die Auswahlcodes durch das Los zuteilen.
+3 Es veröffentlicht die zugeteilten Auswahlcodes im Bundesblatt.
+4 Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die freie Wahl der Dienst-
 
-2
-
-Es kann die Auswahlcodes durch das Los zuteilen.
-
-3
-
-Es veröffentlicht die zugeteilten Auswahlcodes im Bundesblatt.
-
-4
-
-Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die freie Wahl der Dienstanbieterin für nationale und internationale Verbindungen zu garantieren, müssen
-die Auswahlcodes spätestens 90 Tage nach ihrer Veröffentlichung in Betrieb nehmen.
+anbieterin für nationale und internationale Verbindungen zu garantieren, müssen die
+Auswahlcodes spätestens 90 Tage nach ihrer Veröffentlichung in Betrieb nehmen.
 
 7
 
@@ -215,8 +196,8 @@ Die Verpflichtung zur Sicherstellung der vorbestimmten freien Wahl der Dienstanb
 für internationale Verbindungen wird vorläufig suspendiert. Sie wird unter
 Berücksichtigung der technischen Entwicklung und der internationalen Harmonisierung
 zu einem späteren Zeitpunkt wieder eingeführt werden (Fussnote eingefügt durch Ziff. I
-der V der Eidg. Kommunikationskommission vom 9. Nov. 1998, in Kraft seit 1. Jan.
-1999 - AS 1998 3017).
+der V der Eidg. Kommunikationskommission vom 9. Nov. 1998, in Kraft
+seit 1. Jan. 1999 – AS 1998 3017).
 
 3
 
@@ -251,21 +232,17 @@ Art. 14
 1 Die Anbieterinnen von Fernmeldediensten müssen die Nummernportabilität im
 
 Sinne von Artikel 3 spätestens am 1. März 2000 anbieten.8
-2
+2 Die Anbieterinnen von Fernmeldediensten müssen die freie Wahl der Dienstanbieterin für nationale und internationale Verbindungen nach Artikel 9 anbieten:
 
-Die Anbieterinnen von Fernmeldediensten müssen die freie Wahl der Dienstanbieterin für nationale und internationale Verbindungen nach Artikel 9 anbieten:
 a.
 
 für jeden Anruf, sobald diese Verordnung in Kraft tritt;
 
 b.9 vorbestimmt für die fixen öffentlichen Telefondienste ab dem 1. September
 1998 für 50 Prozent ihrer Teilnehmerinnen und Teilnehmer, ab dem 1. Januar 1999 für alle Teilnehmerinnen und Teilnehmer, mit Ausnahme der mit
-einer Alcatel S12-Vermittlungsanlage verbundenen Swisscom-Teilnehmerinnen und -Teilnehmer. Diese müssen spätestens am 1. April 1999 über
-diese Funktion verfügen.
-3
-
-Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die freie Wahl der Dienstanbieterin nach Absatz 2 Buchstabe b sicherzustellen, müssen die Anbieterinnen
-von nationalen und internationalen Verbindungen sowie das Bundesamt bis zum
+einer Alcatel S12-Vermittlungsanlage verbundenen Swisscom-Teilnehmerinnen und -Teilnehmer. Diese müssen spätestens am 1. April 1999 über diese Funktion verfügen.
+3 Die Fernmeldedienstanbieterinnen, die verpflichtet sind, die freie Wahl der Dienstanbieterin nach Absatz 2 Buchstabe b sicherzustellen, müssen die Anbieterinnen von
+nationalen und internationalen Verbindungen sowie das Bundesamt bis zum
 31. März 1998 über ihren Plan, wie die freie Wahl der Dienstanbieterin in Betrieb
 genommen werden soll, informieren. Diese Information beinhaltet, jeweils auf den
 ersten Tag der Monate September bis Dezember 1998 hin, die Bekanntgabe der betroffenen Teilnehmergruppen.
@@ -278,7 +255,7 @@ ersten Tag der Monate September bis Dezember 1998 hin, die Bekanntgabe der betro
 Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
 13. Dez. 1999 (AS 1999 3588).
 Fassung gemäss Ziff. I der V der Eidg. Kommunikationskommission vom 9. Nov. 1998,
-in Kraft seit 1. Jan. 1999 - AS 1998 3017).
+in Kraft seit 1. Jan. 1999 – AS 1998 3017).
 
 V betreffend das Fernmeldegesetz
 
@@ -300,17 +277,18 @@ Anhänge10
 
 Anhang 1
 
-Technische und administrative Vorschriften für die Nummernportabilität zwischen Fernmeldedienstanbieterinnen (Ausgabe 3)
+Technische und administrative Vorschriften für die Nummernportabilität zwischen Fernmeldedienstanbieterinnen (Ausgabe 4)
 
 Anhang 2
 
-Technische und administrative Vorschriften betreffend die freie
-Wahl der Dienstanbieterin für nationale und internationale Verbindungen (Ausgabe 3)
+Technische und administrative Vorschriften betreffend die freie Wahl
+der Dienstanbieterin für nationale und internationale Verbindungen
+(Ausgabe 4)
 
 10
 
 6
 
-Der Text dieser Anhänge und ihrer Änderungen wird nicht in der AS publiziert. Er kann
-bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach 1003,
-2501 Biel (siehe AS 1998 3017, 1999 2469, 2000 2489).
+Der Text der Anhänge und ihrer Änderungen wird in der AS und SR nicht publiziert.
+Er kann bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44,
+Postfach 1003, 2501 Biel (siehe AS 2001 1652).
