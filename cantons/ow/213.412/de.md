@@ -1,0 +1,76 @@
+---
+jurisdiction: "OW"
+number: "213.412"
+title: "Ausführungsbestimmungen über den Zugriff auf Daten des EDV-Grundbuchs"
+lang: "de"
+version: "2003-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.412/versions/714/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/13243"
+format: "lexwork"
+---
+
+213.412
+
+Ausführungsbestimmungen<br>über den Zugriff auf Daten des EDV-Grundbuchs
+
+vom 20.05.2003 (Stand 01.06.2003)
+
+Der Regierungsrat des Kantons Obwalden,
+
+gestützt auf Artikel 17b der Verordnung über das Grundbuch vom 29. Februar 1980[^1],
+
+beschliesst:
+
+###### Art. 1 Zugriffsberechtigung und Umfang
+
+<sup>1</sup> Den Amtsstellen des Kantons, den Einwohnergemeindekanzleien, dem Nachführungsgeometer, dem Elektrizitätswerk Obwalden, dem Entsorgungszweckverband Obwalden sowie den Korporationen ist der direkte Zugriff auf das Grundbuch mit elektronischer Datenverarbeitung (EDV-Grundbuch), beschränkt auf die Abteilungen Eigentum und Grundstückbeschrieb, gestattet. Der Zugriff der Korporationen ist auf die Daten der jeweiligen Gemeinde beschränkt.
+
+<sup>2</sup> Das Schätzungssekretariat erhält zusätzlich den Zugriff auf die Abteilung Dienstbarkeiten und Grundlasten. Diesen Zugriff, beschränkt auf die jeweilige Gemeinde, erhalten auch die Einwohnergemeindekanzleien.
+
+<sup>3</sup> Die Abteilung Betreibung und Konkurs erhält zusätzlich den Zugriff auf die Abteilungen Dienstbarkeiten, Grundlasten, Grundpfandrechte, Vormerkungen sowie Anmerkungen.
+
+<sup>4</sup> Die technischen Installationen für den Zugriff erfolgen durch das Informatikleistungszentrum Obwalden/Nidwalden.
+
+###### Art. 2 Nutzung der Daten a. Grundsatz
+
+<sup>1</sup> Die zugriffsberechtigten Stellen dürfen die Daten einzig zur Erfüllung ihrer amtlichen Aufgaben nutzen. Die Weitergabe der Daten an Dritte ist nicht gestattet.
+
+<sup>2</sup> Die Daten sind in der Regel nur einzusehen und nicht auszudrucken. Werden ausnahmsweise Eigentümerlisten ausgedruckt, so sind diese nach Gebrauch so zu vernichten, dass sie für Dritte nicht lesbar sind.
+
+###### Art. 3 b. Benutzercode und Passwort
+
+<sup>1</sup> Die kantonalen Amtsstellen und Gemeindekanzleien melden der Abteilung Grundbuch und Vermessung namentlich die Benutzerin bzw. den Benutzer sowie die Stellvertretung. Die Abteilung Grundbuch und Vermessung weist den zugriffsberechtigten Stellen einen Benutzercode „Extern“ und ein Passwort zu.
+
+###### Art. 4 Datensicherheit und Datenschutz
+
+<sup>1</sup> Die der Abteilung Grundbuch und Vermessung gemeldeten Benutzer und Benutzerinnen sind für die sachgemässe und korrekte Nutzung der Daten und den Datenschutz verantwortlich.
+
+<sup>2</sup> Das Informatikleistungszentrum Obwalden/Nidwalden veranlasst die automatische Aufzeichnung der Abfragen gemäss Art. 111m der Verordnung über das Grundbuch[^2]. Es meldet der Abteilung Grundbuch und Vermessung ausserordentliche Vorkommnisse und Feststellungen sofort und vernichtet die Aufzeichnungen nach Ablauf von fünf Jahren.
+
+<sup>3</sup> Die Abteilung Grundbuch und Vermessung informiert die Benutzerinnen und Benutzer und kann für die Datensicherheit noch ergänzende Weisungen erlassen.
+
+###### Art. 5 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Ausführungsbestimmungen über den Zugriff auf Daten des EDV-Grundbuchs vom 15. Juni 1999[^3] werden aufgehoben.
+
+###### Art. 6 Inkrafttreten
+
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juni 2003 in Kraft.
+
+OGS 2003, 19
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.05.2003 | 01.06.2003 | Erlass | Erstfassung | OGS 2003, 19 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.05.2003 | 01.06.2003 | Erstfassung | OGS 2003, 19 |
+
+[^1]: GDB 213.41
+[^2]: SR 211.432.1
+[^3]: OGS 1999, 85
