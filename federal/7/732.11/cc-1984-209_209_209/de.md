@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/209_209_209"
 title: "Verordnung vom 18. Januar 1984 über Begriffsbestimmungen und Bewilligungen auf dem Gebiet der Atomenergie (Atomverordnung, AtV)"
 short: "AtV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/209_209_209/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-209_209_209-20010101-de-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/209_209_209/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-209_209_209-20020301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ auf dem Gebiet der Atomenergie
 732.11
 
 (Atomverordnung, AtV)1
-vom 18. Januar 1984 (Stand am 23. Januar 2001)
+vom 18. Januar 1984 (Stand am 12. März 2002)
 
 Der Schweizerische Bundesrat,
 in Ausführung von Artikel III Ziffer 2 des Vertrages vom 1. Juli 19682 über die
@@ -200,8 +200,8 @@ a.
 
 17
 
-jede Änderung der Anlage oder ihres Betriebs, die einen Einfluss auf die Sicherheit der Anlage selbst oder den Schutz von Menschen, fremden Sachen
-und wichtigen Rechtsgütern haben könnte;
+jede Änderung der Anlage oder ihres Betriebs, die einen Einfluss auf die
+Sicherheit der Anlage selbst oder den Schutz von Menschen, fremden Sachen und wichtigen Rechtsgütern haben könnte;
 
 Fassung gemäss Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änderung
@@ -233,7 +233,8 @@ Absatz 1 Buchstabe c spätestens unmittelbar nach der Ausführung zu melden.
 3 Änderungsvorhaben müssen dem Bundesamt für Energie gemeldet werden.
 4 Im Zweifelsfall unterbreitet das Bundesamt für Energie die Meldung der Bewilli-
 
-gungsbehörde. Ist diese der Ansicht, die vorgesehene Änderung sei aufgrund der gesetzlichen Bestimmungen bewilligungspflichtig, so trifft sie darüber eine Zwischenverfügung und behandelt die Meldung als Bewilligungsgesuch.
+gungsbehörde. Ist diese der Ansicht, die vorgesehene Änderung sei aufgrund der
+gesetzlichen Bestimmungen bewilligungspflichtig, so trifft sie darüber eine Zwischenverfügung und behandelt die Meldung als Bewilligungsgesuch.
 Art. 9
 
 Transport, Abgabe und Bezug von Kernbrennstoffen und
@@ -246,7 +247,9 @@ Art. 10
 
 Aufsicht
 
-Die Aufsichtsbehörden können aufsichtsrechtliche Anordnungen nach Artikel 8 Absatz 2 des Gesetzes treffen, soweit damit keine Änderung der Bewilligung nach Artikel 4 Absatz 1 Buchstabe a des Gesetzes verbunden ist.
+Die Aufsichtsbehörden können aufsichtsrechtliche Anordnungen nach Artikel 8
+Absatz 2 des Gesetzes treffen, soweit damit keine Änderung der Bewilligung nach
+Artikel 4 Absatz 1 Buchstabe a des Gesetzes verbunden ist.
 
 3. Abschnitt:
 Einfuhr, Ausfuhr, Durchfuhr, Vermittlung, Lagerverkehr18
@@ -257,7 +260,8 @@ Kernbrennstoffe, Rückstände und Abfälle
 1 Für die Einfuhr, Ausfuhr, Durchfuhr und Vermittlung von Kernbrennstoffen und
 
 von Rückständen braucht es eine Bewilligung. Der Durchfuhr gleichgestellt ist die
-Einlagerung in ein Zollager oder die Auslagerung aus einem solchen, sofern die Ware ins Ausland verbracht wird.
+Einlagerung in ein Zollager oder die Auslagerung aus einem solchen, sofern die
+Ware ins Ausland verbracht wird.
 2 Für die Einfuhr, Ausfuhr und Durchfuhr von radioaktiven Abfällen aus Kernanla-
 
 gen braucht es eine Bewilligung.
@@ -283,11 +287,11 @@ Zusammenarbeit auf dem Gebiet der friedlichen Verwendung der Atomenergie;
 Fassung gemäss Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
 Fassung gemäss Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
 
-732.11
-
 Atomverordnung
 
 d.
+
+732.11
 
 die von der Schweiz ratifizierten völkerrechtlichen Übereinkommen über den
 Transport gefährlicher Güter.
@@ -296,33 +300,6 @@ Transport gefährlicher Güter.
 
 hang.
 Art. 1220
-
-Kernreaktoren und übrige Anlagen sowie dazugehörende Ausrüstungen und Materialien
-
-1 Für die Ausfuhr und die Vermittlung von Kernreaktoren und übrigen Anlagen so-
-
-wie dazugehörenden Ausrüstungen und Materialien nach Anhang, Beilage A,
-braucht es eine Bewilligung.
-2 Das gleiche gilt für die Durchfuhr von solchen nuklearen Gütern, sofern während
-
-des Transports durch die Schweiz neue speditionstechnische Dispositionen getroffen
-werden. Der Durchfuhr gleichgestellt ist die Einlagerung in ein Zollager oder die
-Auslagerung aus einem solchen, sofern die Ware ins Ausland verbracht wird.
-3 Für die Beurteilung von Gesuchen gelten:
-
-a.
-
-Artikel 5 des Gesetzes;
-
-b.
-
-die von der Schweiz ratifizierten völkerrechtlichen Übereinkommen über die
-Zusammenarbeit auf dem Gebiet der friedlichen Verwendung der Atomenergie;
-
-c.
-
-der Anhang.
-
 Art. 1321
 Art. 1422 Technologie
 1 Für die Ausfuhr und
@@ -342,27 +319,6 @@ die von der Schweiz ratifizierten völkerrechtlichen Übereinkommen über die
 Zusammenarbeit auf dem Gebiete der friedlichen Verwendung der Atomenergie;
 
 c.24 der Anhang.
-
-20
-21
-22
-23
-24
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
-Aufgehoben durch Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
-Fassung gemäss Ziff. I der V vom 28. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
-1484).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
-Fassung gemäss Ziff. I der V vom 22. Dez. 1993, in Kraft seit 1. März 1994 (AS 1994
-140).
-
-5
-
-732.11
-
-Energie
-
 Art. 1525 Bewilligungsinstanzen
 1 Bewilligungsinstanz ist:
 
@@ -372,14 +328,41 @@ für Bewilligungen nach Artikel 11: das Bundesamt für Energie;
 
 b.
 
-für Bewilligungen nach den Artikeln 12 und 14: das Staatssekretariat für
-Wirtschaft (seco)26 im Einvernehmen mit dem Bundesamt für Energie.
+...26
 
 2 Über Gesuche von besonderer politischer oder wirtschaftlicher Bedeutung entscheiden die Politische Direktion des Eidgenössischen Departementes für auswärtige
-Angelegenheiten, das seco und das Bundesamt für Energie im Einvernehmen.
-Kommt keine Einigung zustande, entscheidet der Bundesrat.
+Angelegenheiten, das Staatssekretariat für Wirtschaft27 und das Bundesamt für Energie im Einvernehmen. Kommt keine Einigung zustande, entscheidet der Bundesrat.
 
-Art. 1627
+20
+21
+22
+23
+24
+25
+26
+27
+
+Aufgehoben durch Art. 29 der Güterkontrollverordnung vom 25. Juni 1997, in der
+Fassung vom 21. Nov. 2001 (SR 946.202.1).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
+Fassung gemäss Ziff. I der V vom 28. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
+1484).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
+Fassung gemäss Ziff. I der V vom 22. Dez. 1993, in Kraft seit 1. März 1994 (AS 1994
+140).
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
+Aufgehoben durch Art. 29 der Güterkontrollverordnung vom 25. Juni 1997, in der
+Fassung vom 21. Nov. 2001 (SR 946.202.1).
+Bezeichnung gemäss Art. 21 Ziff. 7 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
+(AS 2002 187).
+
+5
+
+732.11
+
+Energie
+
+Art. 1628
 
 Gesuch
 
@@ -394,7 +377,7 @@ b.
 
 technische Einzelheiten der Ausrüstung;
 
-c.28 Form und Inhalt der Technologie nach Beilage A zum Anhang, Teil B;
+c.29 Form und Inhalt der Technologie nach Beilage A zum Anhang;
 d.
 
 Ort der Herstellung;
@@ -417,77 +400,83 @@ Transport.
 
 2 Die Bewilligungsinstanz kann vom Gesuchsteller zusätzliche sachdienliche Unter-
 
-lagen und von den zuständigen Stellen des Empfängerstaates die nötigen Bestätigungen anfordern.29 Bestätigungen aus dem Ausland holt das Eidgenössische Departement für auswärtige Angelegenheiten ein.
-Art. 1730 Bewilligung
-1 Eine Bewilligung wird befristet und ist nicht übertragbar.31 Sie kann auf begründe-
+lagen und von den zuständigen Stellen des Empfängerstaates die nötigen Bestätigungen anfordern.30 Bestätigungen aus dem Ausland holt das Eidgenössische Departement für auswärtige Angelegenheiten ein.
+Art. 1731 Bewilligung
+1 Eine Bewilligung wird befristet und ist nicht übertragbar.32 Sie kann auf begründe-
 
 tes Gesuch hin verlängert werden.
-
-25
-26
-27
-28
-29
-30
-31
-
-6
-
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
-Ausdruck gemäss Art. 21 Ziff. 7 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS
-2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 28. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
-1484).
-Fassung gemäss Ziff. I der V vom 22. Dez. 1993, in Kraft seit 1. März 1994 (AS 1994
-140).
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
-Fassung gemäss Ziff. I der V vom 28. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
-1484).
-Fassung gemäss Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
-
-732.11
-
-Atomverordnung
-
 2 Die Einfuhr, Ausfuhr und Durchfuhr der Güter, die der Bewilligungspflicht unter-
 
 liegen, sind nur bei den Hauptzollämtern gestattet.
 3 Auf Antrag des Gesuchstellers führt das Bundesamt für Energie Vorabklärungen
 
-durch, ob und unter welchen Voraussetzungen eine Bewilligung nach diesem Abschnitt erteilt werden könnte.32 Solche Vorabklärungen geben keinen Rechtsanspruch auf die Bewilligung. Hingegen werden die bereits überprüften Bewilligungsvoraussetzungen für den Bewilligungsentscheid nur dann anders beurteilt, wenn die
-tatsächlichen oder rechtlichen Verhältnisse sich seit der Vorabklärung verändert haben oder neue Tatsachen bekannt geworden sind.
+durch, ob und unter welchen Voraussetzungen eine Bewilligung nach diesem Abschnitt erteilt werden könnte.33 Solche Vorabklärungen geben keinen Rechtsanspruch auf die Bewilligung. Hingegen werden die bereits überprüften Bewilligungsvoraussetzungen für den Bewilligungsentscheid nur dann anders beurteilt, wenn die
+tatsächlichen oder rechtlichen Verhältnisse sich seit der Vorabklärung verändert
+haben oder neue Tatsachen bekannt geworden sind.
 4 Das Bundesamt für Energie erhebt für Bewilligungen nach Artikel 11 und damit
 
 verbundene Vorabklärungen Gebühren nach der Verordnung vom 30. September
-198533 über die Gebühren auf dem Gebiet der Kernenergie.34
-Art. 1835
+198534 über die Gebühren auf dem Gebiet der Kernenergie.35
+
+28
+29
+30
+31
+32
+33
+34
+35
+
+6
+
+Fassung gemäss Art. 29 der Güterkontrollverordnung vom 25. Juni 1997, in der Fassung
+vom 21. Nov. 2001 (SR 946.202.1).
+Fassung gemäss Ziff. I der V vom 21. November 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
+Fassung gemäss Ziff. I der V vom 28. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
+1484).
+Fassung gemäss Ziff. I der V vom 15. Nov. 1995 (AS 1995 4959).
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
+SR 732.89
+Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
+
+732.11
+
+Atomverordnung
+
+Art. 1836
 
 Ausfuhrdeklaration und Nachweispflicht
 
-Bei der Ausfuhr von Gütern, die unter die Zolltarifkapitel36 28–29, 30 (nur die Tarifnummern 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (nur die Tarifnummer
+Bei der Ausfuhr von Gütern, die unter die Zolltarifkapitel37 28–29, 30 (nur die Tarifnummern 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (nur die Tarifnummer
 6506.1000), 68–76, 79, 81–90 und 93 fallen, jedoch nicht der Bewilligungspflicht
 gemäss Artikel 11 und 14 unterliegen, hat der Exporteur oder sein bevollmächtigter
 Vertreter in der Ausfuhrdeklaration den Vermerk «bewilligungsfrei» anzubringen.
 Für derart ausgeführte Güter hat der Exporteur auf Verlangen der Bewilligungsstelle
 durch Vorlage geeigneter Unterlagen (Messprotokolle, Datenblätter usw.) jederzeit
 nachzuweisen, dass der Export zu Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der zollamtlichen Abfertigung.
-Art. 19 und 2037
+Art. 19 und 2038
 
-4. Abschnitt:38 Vermögensrechtliche Ansprüche
+4. Abschnitt:39 Vermögensrechtliche Ansprüche
 Art. 20a
-Verfügungen über Entschädigungen nach Artikel 9 Absatz 5 und über die Rückforderung von Beiträgen nach Artikel 41 des Gesetzes erlässt das Bundesamt für Energie. Vorbehalten bleibt die verwaltungsrechtliche Klage nach Artikel 116 Buch-
+Verfügungen über Entschädigungen nach Artikel 9 Absatz 5 und über die Rückforderung von Beiträgen nach Artikel 41 des Gesetzes erlässt das Bundesamt für
+Energie. Vorbehalten bleibt die verwaltungsrechtliche Klage nach Artikel 116 Buchstabe a des Bundesrechtspflegegesetzes40 bei Streitigkeiten über das Verhältnis zwischen Bund und Kantonen.
 
-32
-33
-34
-35
+5. Abschnitt:41 Schlussbestimmungen
+Art. 2142 Änderung des Anhangs
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation43 kann den Anhang nach Massgabe von Beschlüssen der von der Schweiz unterstützten Exportkontrollregimes ändern.
+
 36
 37
 38
+39
 
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
-SR 732.89
-Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
+40
+41
+42
+43
+
 Fassung gemäss Ziff. I der V vom 22. Dez. 1993, in Kraft seit 1. März 1994 (AS 1994
 140).
 Siehe SR 632.10 Anhang
@@ -495,6 +484,10 @@ Aufgehoben durch Ziff. I der V vom 22. Dez. 1993 (AS 1994 140).
 Eingefügt durch Anhang Ziff. 10 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
 (SR 173.51).
+SR 173.110
+Ursprünglich 4. Abschn.
+Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 7
 
@@ -502,13 +495,8 @@ Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. 
 
 Energie
 
-stabe a des Bundesrechtspflegegesetzes39 bei Streitigkeiten über das Verhältnis zwischen Bund und Kantonen.
-
-5. Abschnitt:40 Schlussbestimmungen
-Art. 2141 Änderung des Anhangs
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation42 kann den Anhang nach Massgabe von Beschlüssen der von der Schweiz unterstützten Exportkontrollregimes ändern.
-Art. 21a43 Aufhebung bisherigen Rechts
-Die Verordnung vom 17. Mai 197844 über Begriffsbestimmungen und Bewilligungen im Gebiete der Atomenergie mit Ausnahme der Anhänge 2 und 345 wird aufgehoben.
+Art. 21a44 Aufhebung bisherigen Rechts
+Die Verordnung vom 17. Mai 197845 über Begriffsbestimmungen und Bewilligungen im Gebiete der Atomenergie mit Ausnahme der Anhänge 2 und 346 wird aufgehoben.
 Art. 22
 
 Übergangsbestimmung
@@ -521,20 +509,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 1984 in Kraft.
 
-39
-40
-41
-42
-43
 44
 45
+46
 
 8
 
-SR 173.110
-Ursprünglich 4. Abschn.
-Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2128).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Ursprünglich Art. 21
 [AS 1978 767]
 Siehe hiernach.
@@ -543,9 +523,9 @@ Atomverordnung
 
 732.11
 
-Anhänge 1 und 246
+Anhänge 1 und 247
 
-46
+47
 
 Aufgehoben durch Ziff. I der V vom 22. Dez. 1993 (AS 1994 140).
 
@@ -555,13 +535,13 @@ Aufgehoben durch Ziff. I der V vom 22. Dez. 1993 (AS 1994 140).
 
 Energie
 
-Anhang47
+Anhang48
 (Art. 11–14)
 
-47
+48
 
 10
 
 Ursprünglich Anhang 3. Der Text dieses Anhangs wird in der AS nicht veröffentlicht.
-Separatdrucke der V mit Einschluss des Anhangs sind bei der EDMZ, 3003 Bern,
-erhältlich (siehe AS 1995 4959, 1998 1464, 2001 131).
+Separatdrucke der V mit Einschluss des Anhangs sind beim Bundesamt für Bauten und
+Logistik, Vertrieb Publikationen, 3003 Bern, erhältlich (siehe SR 946.202.1 Art. 29).

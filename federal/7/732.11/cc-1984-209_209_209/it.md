@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/209_209_209"
 title: "Ordinanza del 18 gennaio 1984 sulle definizioni e le autorizzazioni nel campo dell'energia nucleare (Ordinanza sull'energia nucleare, OENu)"
 short: "OENu"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/209_209_209/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-209_209_209-20010101-it-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/209_209_209/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-209_209_209-20020301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ nel campo dell’energia nucleare
 732.11
 
 (Ordinanza sull’energia nucleare, OENu1)2
-del 18 gennaio 1984 (Stato 23 gennaio 2001)
+del 18 gennaio 1984 (Stato 12 marzo 2002)
 
 Il Consiglio federale svizzero,
-conformemente all’articolo III numero 2 del trattato del 1° luglio 19683 di non proliferazione nucleare:
+conformemente all’articolo III numero 2 del trattato del 1° luglio 19683
+di non proliferazione nucleare:
 visti gli articoli 1, 4, 6 e 37 della legge del 23 dicembre 19594 su l’uso pacifico
 dell’energia nucleare e la protezione contro le radiazioni (detta qui di seguito
 «legge»);
@@ -50,7 +51,6 @@ b.
 le materie fissili speciali seguenti:
 1. il plutonio 239;
 2. ...8
-3. l’uranio 233;
 
 RU 1984 209
 1
@@ -78,10 +78,12 @@ Abrogato dal n. I dell’O del 15 nov. 1995 (RU 1995 4959).
 
 Energia
 
+3.
 4.
 
 5.
 
+l’uranio 233;
 l’uranio arricchito, segnatamente quello in cui il tenore d’uranio 233,
 d’uranio 235 o di entrambi gli isotopi è superiore a quello dell’uranio
 235 nell’uranio naturale;
@@ -287,31 +289,7 @@ Definizioni e autorizzazioni nel campo dell’energia nucleare
 
 4 Per quanto concerne l’esportazione di combustibili nucleari, trova inoltre applicazione l’allegato.
 
-Art. 1220 Reattori nucleari e altri impianti, compresi i relativi equipaggiamenti e
-materiali
-1 È richiesta la licenza per l’esportazione dei reattori nucleari e degli altri impianti,
-compresi gli equipaggiamenti ed i materiali secondo l’allegato, appendice A, e per
-l’attività di intermediario in questo campo.
-2 Lo stesso si applica al transito di questi prodotti nucleari se, durante il trasporto at-
-
-traverso la Svizzera, sono prese nuove disposizioni circa la tecnica di spedizione. Il
-collocamento in un deposito doganale è assimilato ad un’operazione di transito; lo
-stesso vale per il ritiro dei prodotti da un tale deposito, ammesso che i prodotti vengano trasferiti all’estero.
-3 La valutazione delle richieste si fonda su:
-
-a.
-
-l’articolo 5 della legge;
-
-b.
-
-le convenzioni internazionali ratificate dalla Svizzera sulla cooperazione per
-l’uso pacifico dell’energia nucleare;
-
-c.
-
-l’allegato.
-
+Art. 1220
 Art. 1321
 Art. 1422
 
@@ -340,46 +318,53 @@ Uffici che rilasciano le licenze
 
 a.
 
+per licenze secondo l’articolo 11: l’Ufficio federale dell’energia;
+
+b.
+
+...26
+
+2 In merito alle domande di particolare importanza politica o economica decidono di
+
+comune intesa la Direzione politica del Dipartimento federale degli affari esteri, il
+Segretariato di Stato dell’economia (Seco)27 e l’Ufficio federale dell’energia. Nel
+caso in cui non si giunga a un’intesa, il Consiglio federale decide.
+
 20
 21
 22
 23
 24
 25
+26
+27
 
-per licenze secondo l’articolo 11: l’Ufficio federale dell’energia;
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995 (RU 1995 4959).
+Abrogato dall’art. 29 dell’O del 25 giu. 1997 sul controllo dei beni a duplice impiego, nel
+testo del 21 nov. 2001 (RS 946.202.1).
 Abrogato dal n. I dell’O del 15 nov. 1995 (RU 1995 4959).
 Nuovo testo giusta il n. I dell’O del 28 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1484).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1995 (RU 1995 4959).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1993, in vigore dal 1° mar. 1994 (RU 1994
 140).
 Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2128).
+Abrogato dall’art. 29 dell’O del 25 giu. 1997 sul controllo dei beni a duplice impiego, nel
+testo del 21 nov. 2001 (RS 946.202.1).
+Nuova denominazione giusta l’art. 21 n. 7 dell’O del 17 nov. 1999, in vigore dal 1° lug.
+1999 (RU 2000 187).
 
 5
 
 732.11
 
-b.
-
 Energia
 
-per licenze secondo gli articoli 12 e 14: il Segretariato di Stato dell’economia
-(Seco)26 d’intesa con l’Ufficio federale dell’energia.
-
-2 In merito alle domande di particolare importanza politica o economica decidono di
-
-comune intesa la Direzione politica del Dipartimento federale degli affari esteri, il
-Segretariato di Stato dell’economia e l’Ufficio federale dell’energia. Nel caso in cui
-non si giunga a un’intesa, il Consiglio federale decide.
-Art. 1627
+Art. 1628
 
 Domanda
 
 1 Le domande devono contenere i dati necessari alla loro valutazione, in partico-
 
-lare:28
+lare:29
 a.
 
 la composizione e le proprietà delle materie;
@@ -388,8 +373,7 @@ b.
 
 i particolari tecnici degli equipaggiamenti;
 
-c.29 forma e contenuto della tecnologia secondo appendice A dell’allegato, parte
-B;
+c.30 forma e contenuto della tecnologia secondo l’appendice A dell’allegato;
 d.
 
 il luogo di fabbricazione;
@@ -413,80 +397,82 @@ il trasporto.
 2 L’Ufficio che rilascia le licenze può esigere che il richiedente fornisca una docu-
 
 mentazione pertinente supplementare, nonché chiedere le necessarie attestazioni ai
-servizi competenti dello Stato di destinazione.30 Per ottenere queste attestazioni esso
+servizi competenti dello Stato di destinazione.31 Per ottenere queste attestazioni esso
 può rivolgersi al Dipartimento federale degli affari esteri.
-Art. 1731
+Art. 1732
 
 Licenza
 
-1 La licenza è rilasciata per una durata limitata e non è trasmissibile.32 Su domanda
+1 La licenza è rilasciata per una durata limitata e non è trasmissibile.33 Su domanda
 
 motivata, la validità può essere prolungata.
 2 L’importazione, l’esportazione e il transito di merci assoggettate a licenza possono
 essere attuati unicamente attraverso gli uffici doganali principali.
-3 Su domanda del richiedente, l’Ufficio federale dell’energia esamina preventivamente se e a quali condizioni possa essere rilasciata una licenza in virtù della presen-
+3 Su domanda del richiedente, l’Ufficio federale dell’energia esamina preventivamente se e a quali condizioni possa essere rilasciata una licenza in virtù della presente sezione.34 Per contro, le condizioni esaminate preliminarmente devono essere
+mantenute se la situazione reale o giuridica non si è modificata nel frattempo oppure
+se l’autorità non è venuta a conoscenza di nuovi fatti.
+4 Per le licenze ai sensi dell’articolo 11 e gli esami preliminari ad esse legati, l’Ufficio federale dell’energia riscuote emolumenti secondo l’ordinanza del 30 settembre
+198535 sugli emolumenti nel campo dell’energia nucleare.36
 
-26
-27
 28
 29
 30
 31
 32
-
-6
-
-Nuova denominazione giusta l’art. 21 n. 7 dell’O del 17 nov. 1999, in vigore dal 1° lug.
-1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 28 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1484).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1993, in vigore dal 1° mar. 1994 (RU 1994
-140).
-Nuovo testo giusta il n. I dell’O del 22 dic. 1993, in vigore dal 1° mar. 1994 (RU 1994
-140).
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2128).
-Nuovo testo giusta il n. I dell’O del 28 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1484).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1995 (RU 1995 4959).
-
-Definizioni e autorizzazioni nel campo dell’energia nucleare
-
-732.11
-
-te sezione.33 Per contro, le condizioni esaminate preliminarmente devono essere
-mantenute se la situazione reale o giuridica non si è modificata nel frattempo oppure
-se l’autorità non è venuta a conoscenza di nuovi fatti.
-4 Per le licenze ai sensi dell’articolo 11 e gli esami preliminari ad esse legati, l’Ufficio federale dell’energia riscuote emolumenti secondo l’ordinanza del 30 settembre
-198534 sugli emolumenti nel campo dell’energia nucleare.35
-
-Art. 1836
-
-Dichiarazione d’esportazione e onere della prova
-
-Per l’esportazione di merci e tecnologie enumerate nei capitoli della tariffa doganale37 28–29, 30 (solo le voci 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (solo la
-voce 6506.1000), 68–76, 79, 81–90 e 93, ma non sottostanti all’obbligo d’autorizzazione secondo l’articolo 4 e gli allegati 1–4, l’esportatore o il suo rappresentante
-provvisto di procura deve apporre sulla dichiarazione d’esportazione la menzione
-«esente da autorizzazione». Per prodotti esportati in tal modo, l’esportatore, su richiesta dell’ente preposto alle autorizzazioni, deve provare, esibendo documenti appropriati (verbali di misurazione, documentazione tecnica ecc.), che l’esportazione è
-legittimamente avvenuta esente da autorizzazione. L’onere della prova decade cinque anni dopo lo sdoganamento.
-Art. 19 e 2038
-
-Sezione 4:39 Pretese d’ordine pecuniario
-Art. 20 a40
-L’Ufficio federale dell’energia decide in merito alle indennità previste dall’articolo 9
-capoverso 5 e alla restituzione di sussidi giusta l’articolo 41 della legge. È fatta riserva dell’azione di diritto amministrativo in virtù dell’articolo 116 lettera a della
-legge sull’organizzazione giudiziaria41.
-
 33
 34
 35
 36
+
+6
+
+Nuovo testo giusta il n. I dell’O del 28 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1484).
+Nuovo testo giusta il n. I dell’O del 22 dic. 1993, in vigore dal 1° mar. 1994 (RU 1994
+140).
+Nuovo testo giusta l’art. 29 dell’O del 25 giu. 1997 sul controllo dei beni a duplice
+impiego, nel testo del 21 nov. 2001 (RS 946.202.1).
+Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2128).
+Nuovo testo giusta il n. I dell’O del 28 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1484).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1995 (RU 1995 4959).
+Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2128).
+RS 732.89
+Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2128).
+
+Definizioni e autorizzazioni nel campo dell’energia nucleare
+
+Art. 1837
+
+732.11
+
+Dichiarazione d’esportazione e onere della prova
+
+Per l’esportazione di merci e tecnologie enumerate nei capitoli della tariffa doganale38 28–29, 30 (solo le voci 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (solo la
+voce 6506.1000), 68–76, 79, 81–90 e 93, ma non sottostanti all’obbligo d’autorizzazione secondo l’articolo 4 e gli allegati 1–4, l’esportatore o il suo rappresentante
+provvisto di procura deve apporre sulla dichiarazione d’esportazione la menzione
+«esente da autorizzazione». Per prodotti esportati in tal modo, l’esportatore, su richiesta dell’ente preposto alle autorizzazioni, deve provare, esibendo documenti appropriati (verbali di misurazione, documentazione tecnica ecc.), che l’esportazione è
+legittimamente avvenuta esente da autorizzazione. L’onere della prova decade cinque anni dopo lo sdoganamento.
+Art. 19 e 2039
+
+Sezione 4:40 Pretese d’ordine pecuniario
+Art. 20 a41
+L’Ufficio federale dell’energia decide in merito alle indennità previste dall’articolo 9
+capoverso 5 e alla restituzione di sussidi giusta l’articolo 41 della legge. È fatta riserva dell’azione di diritto amministrativo in virtù dell’articolo 116 lettera a della
+legge sull’organizzazione giudiziaria42.
+
+Sezione 5:43 Disposizioni finali
+Art. 2144 Modifica dell’allegato
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni45 può modificare l’allegato secondo le decisioni dei regimi di controllo dell’esportazione ai quali la Svizzera prende parte.
+
 37
 38
 39
 40
 41
+42
+43
+44
+45
 
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2128).
-RS 732.89
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2128).
 Nuovo testo giusta il n. I dell’O del 22 dic. 1993, in vigore dal 1° mar. 1994 (RU 1994
 140).
 RS 632.10 allegato.
@@ -496,6 +482,9 @@ essere deferite al TF e al TFA, in vigore dal 1° gen. 1994 (RS 173.51).
 Introdotta(o) dal n. 10 dell’all. all’O del 3 feb. 1993 sulle autorità le cui decisioni possono
 essere deferite al TF e al TFA, in vigore dal 1° gen. 1994 (RS 173.51).
 RS 173.110
+Originaria sezione 4.
+Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2128).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 7
 
@@ -503,11 +492,8 @@ RS 173.110
 
 Energia
 
-Sezione 5:42 Disposizioni finali
-Art. 2143 Modifica dell’allegato
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni44 può modificare l’allegato secondo le decisioni dei regimi di controllo dell’esportazione ai quali la Svizzera prende parte.
-Art. 21a45 Diritto previgente: abrogazione
-L’ordinanza del 17 maggio 197846 su le definizioni e le autorizzazioni in energia nucleare, eccettuati gli allegati 2 e 347, è abrogata.
+Art. 21a46 Diritto previgente: abrogazione
+L’ordinanza del 17 maggio 197847 su le definizioni e le autorizzazioni in energia nucleare, eccettuati gli allegati 2 e 348, è abrogata.
 Art. 22
 
 Disposizione transitoria
@@ -521,18 +507,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 1984.
 
-42
-43
-44
-45
 46
 47
+48
 
 8
 
-Originaria sezione 4.
-Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2128).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Originario art. 21
 [RU 1978 767]
 Vedi qui di seguito.
@@ -541,9 +521,9 @@ Definizioni e autorizzazioni nel campo dell’energia nucleare
 
 732.11
 
-Allegati 1 e 248
+Allegati 1 e 249
 
-48
+49
 
 Abrogati dal n. II dell’O del 22 dic. 1993 (RU 1994 140).
 
@@ -553,13 +533,14 @@ Abrogati dal n. II dell’O del 22 dic. 1993 (RU 1994 140).
 
 Energia
 
-Allegato49
+Allegato50
 (art. 11 a 14)
 
-49
+50
 
 10
 
 Originario allegato 3. Il testo dell’allegato non è pubblicato nella Raccolta ufficiale.
 L’ordinanza (con allegato e relative modifiche) può essere ordinata sotto forma di estratto
-presso l’EDMZ, 3003 Berna (vedi RU 1995 4959, 1998 1464, 2001 131).
+presso l’UFCL, Distribuzione pubblicazioni, 3003 Berna (vedi RU 1995 4959, 1998
+1464, 2001 131; RS 946.202.1 art. 29).
