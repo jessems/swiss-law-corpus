@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV)"
 lang: "de"
-version: "1998-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/19980924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-19980924-de-pdf-a.pdf"
+version: "2003-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20030828/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20030828-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. März 19822
 Schweizerische Ratifikationsurkunde hinterlegt am 20. August 1982
 In Kraft getreten für die Schweiz am 2. Dezember 1983
 
-(Stand am 25. November 2003)
+(Stand am 16. Dezember 2003)
 
 Die Hohen Vertragsparteien,
 eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen3 die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
@@ -128,8 +128,7 @@ beim Depositar hinterlegt.
 3. Jeder Staat kann zustimmen, durch eines der zu diesem Übereinkommen gehörenden Protokolle gebunden zu sein, sofern er im Zeitpunkt der Hinterlegung seiner
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dem Übereinkommen dem Depositar seine Zustimmung notifiziert, durch zwei oder mehr dieser
 Protokolle gebunden zu sein.
-4. Nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde zu diesem Übereinkommen kann ein Staat dem Depositar jederzeit
+4. Nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen kann ein Staat dem Depositar jederzeit
 seine Zustimmung notifizieren, durch ein dazugehöriges Protokoll, durch das er
 nicht bereits gebunden ist, gebunden zu sein.
 5. Jedes Protokoll, durch das eine Hohe Vertragspartei gebunden ist, ist für diese
@@ -140,10 +139,8 @@ Inkrafttreten
 
 1. Dieses Übereinkommen tritt sechs Monate nach Hinterlegung der zwanzigsten
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
-2. Für jeden Staat, der seine Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde nach Hinterlegung der zwanzigsten Ratifikations-, Annahme-,
-Genehmigungs- oder Beitrittsurkunde hinterlegt, tritt dieses Übereinkommen sechs
-Monate nach dem Zeitpunkt der Hinterlegung seiner Urkunde in Kraft.
+2. Für jeden Staat, der seine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde nach Hinterlegung der zwanzigsten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt, tritt dieses Übereinkommen sechs Monate
+nach dem Zeitpunkt der Hinterlegung seiner Urkunde in Kraft.
 3. Jedes der zu diesem Übereinkommen gehörenden Protokolle tritt sechs Monate
 nach dem Zeitpunkt in Kraft, zu dem zwanzig Staaten nach Artikel 4 Absatz 3 oder
 4 ihre Zustimmung notifiziert haben, durch das Übereinkommen gebunden zu sein.
@@ -215,46 +212,50 @@ Verbot oder Beschränkung des Einsatzes bestimmter
 konventioneller Waffen – Übereink.
 
 Art. 8
-1.
+
+0.515.091
+
+Revision und Änderungen
+
+1. a)
+
+Nach Inkrafttreten dieses Übereinkommens kann jede Hohe Vertragspartei
+jederzeit Änderungen dieses Übereinkommens oder eines dazugehörigen
+Protokolls, durch das sie gebunden ist, vorschlagen. Jeder Änderungsvorschlag wird dem Depositar mitgeteilt; dieser notifiziert ihn allen Hohen Vertragsparteien und holt ihre Ansicht darüber ein, ob eine Konferenz zur Prüfung des Vorschlags einberufen werden soll. Stimmt eine Mehrheit, die
+mindestens achtzehn Hohe Vertragsparteien umfassen muss, dem zu, so beruft er umgehend eine Konferenz ein, zu der alle Hohen Vertragsparteien
+eingeladen werden. Staaten, die nicht Vertragsparteien dieses Übereinkommens sind, werden als Beobachter zu der Konferenz eingeladen.
+
+b)
 
 Eine solche Konferenz kann Änderungen vereinbaren, die in derselben Weise wie dieses Übereinkommen und die dazugehörigen Protokolle angenommen werden und in Kraft treten; jedoch können Änderungen des Übereinkommens nur von den Hohen Vertragsparteien und Änderungen eines
 bestimmten dazugehörigen Protokolls nur von den Hohen Vertragsparteien,
 die durch das Protokoll gebunden sind, angenommen werden.
 
-a) Nach Inkrafttreten dieses Übereinkommens kann jede Hohe Vertragspartei
+2. a)
+
+Nach Inkrafttreten dieses Übereinkommens kann jede Hohe Vertragspartei
 jederzeit zusätzliche Protokolle über andere Kategorien konventioneller
 Waffen vorschlagen, die durch die bestehenden dazugehörigen Protokolle
 nicht erfasst sind. Jeder Vorschlag für ein zusätzliches Protokoll wird dem
 Depositar mitgeteilt, der ihn allen Hohen Vertragsparteien nach Absatz 1
 Buchstabe a notifiziert. Stimmt eine Mehrheit, die mindestens achtzehn
 Hohe Vertragsparteien umfassen muss, dem zu, so beruft der Depositar umgehend eine Konferenz ein, zu der alle Staaten eingeladen werden.
+
 b)
-
-3.
-
-Revision und Änderungen
-
-a) Nach Inkrafttreten dieses Übereinkommens kann jede Hohe Vertragspartei
-jederzeit Änderungen dieses Übereinkommens oder eines dazugehörigen
-Protokolls, durch das sie gebunden ist, vorschlagen. Jeder Änderungsvorschlag wird dem Depositar mitgeteilt; dieser notifiziert ihn allen Hohen Vertragsparteien und holt ihre Ansicht darüber ein, ob eine Konferenz zur Prüfung des Vorschlags einberufen werden soll. Stimmt eine Mehrheit, die
-mindestens achtzehn Hohe Vertragsparteien umfassen muss, dem zu, so beruft er umgehend eine Konferenz ein, zu der alle Hohen Vertragsparteien
-eingeladen werden. Staaten, die nicht Vertragsparteien dieses Übereinkommens sind, werden als Beobachter zu der Konferenz eingeladen.
-b)
-
-2.
-
-0.515.091
 
 Eine solche Konferenz kann unter voller Beteiligung aller auf der Konferenz
 vertretenen Staaten zusätzliche Protokolle vereinbaren, die in derselben Weise wie dieses Übereinkommen angenommen werden, ihm beigefügt werden
 und nach Artikel 5 Absätze 3 und 4 in Kraft treten.
 
-a) Ist innerhalb von zehn Jahren nach Inkrafttreten dieses Übereinkommens
+3. a)
+
+Ist innerhalb von zehn Jahren nach Inkrafttreten dieses Übereinkommens
 keine Konferenz nach Absatz 1 Buchstabe a oder Absatz 2 Buchstabe a einberufen worden, so kann jede Hohe Vertragspartei den Depositar um die
 Einberufung einer Konferenz ersuchen, zu der alle Hohen Vertragsparteien
 eingeladen werden, um die Tragweite und die Wirkungsweise dieses Übereinkommens und der dazugehörigen Protokolle zu überprüfen und etwaige
 Änderungsvorschläge zu dem Übereinkommen oder den bestehenden Protokollen zu prüfen. Staaten, die nicht Vertragsparteien dieses Übereinkommens sind, werden als Beobachter zu der Konferenz eingeladen. Die Konferenz kann Änderungen vereinbaren, die nach Absatz 1 Buchstabe b
 angenommen werden und in Kraft treten.
+
 b)
 
 Auf einer solchen Konferenz können auch Vorschläge für zusätzliche Protokolle über andere Kategorien konventioneller Waffen geprüft werden, die
@@ -289,8 +290,7 @@ Bestimmungen über Situationen, in denen friedenssichernde, Beobachtungs- oder
 ähnliche Aufgaben von Truppen oder Missionen der Vereinten Nationen in dem
 betreffenden Gebiet durchgeführt werden, bis zur Beendigung dieser Aufgaben
 gebunden.
-3. Eine Kündigung dieses Übereinkommens gilt auch für alle dazugehörigen
-Protokolle, durch welche die kündigende Hohe Vertragspartei gebunden ist.
+3. Eine Kündigung dieses Übereinkommens gilt auch für alle dazugehörigen Protokolle, durch welche die kündigende Hohe Vertragspartei gebunden ist.
 4. Eine Kündigung wird nur in Bezug auf die kündigende Hohe Vertragspartei
 wirksam.
 5. Eine Kündigung berührt nicht die wegen eines bewaffneten Konflikts von der
@@ -301,11 +301,10 @@ Art. 10
 Depositar
 
 1. Der Generalsekretär der Vereinten Nationen ist Depositar dieses Übereinkommens und der dazugehörigen Protokolle.
-2.
+2. Zusätzlich zu seinen üblichen Aufgaben unterrichtet der Depositar alle Staaten
 
 6
 
-Zusätzlich zu seinen üblichen Aufgaben unterrichtet der Depositar alle Staaten
 a)
 
 von jeder Unterzeichnung dieses Übereinkommens nach Artikel 3;
@@ -418,14 +417,13 @@ der Auffindung von Minenfeldern, Minen und Sprengfallen zu erlangen.
 
 0.515.091
 Art. 3
-1.
 
 Kriegsverhütung
 
 Allgemeine Beschränkungen des Einsatzes von Minen, Sprengfallen
 und anderen Vorrichtungen
 
-Dieser Artikel findet Anwendung auf
+1. Dieser Artikel findet Anwendung auf
 a)
 
 Minen;
@@ -463,13 +461,11 @@ keinem Verhältnis zum erwarteten konkreten und unmittelbaren militärischen Vor
 einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
 Artikel 4
 
-1.
-
 Beschränkungen des Einsatzes von Minen, die keine fernverlegten
 Minen sind, von Sprengfallen und anderen Vorrichtungen
 in bevölkerten Gebieten
 
-Dieser Artikel findet Anwendung auf
+1. Dieser Artikel findet Anwendung auf
 a)
 
 Minen, die keine fernverlegten Minen sind,
@@ -526,7 +522,8 @@ dient, für den sie verlegt worden ist, oder ein Fernbedienungsmechanismus,
 der dazu bestimmt ist, eine Mine unschädlich zu machen oder zu zerstören,
 wenn die Mine nicht mehr dem militärischen Zweck dient, für den sie verlegt worden ist.
 
-2. Der Verlegung oder dem Abwurf fernverlegter Minen, durch welche die Zivilbevölkerung in Mitleidenschaft gezogen werden kann, muss eine wirksame Warnung vorausgehen, es sei denn, die gegebenen Umstände erlaubten dies nicht.
+2. Der Verlegung oder dem Abwurf fernverlegter Minen, durch welche die Zivilbevölkerung in Mitleidenschaft gezogen werden kann, muss eine wirksame Warnung
+vorausgehen, es sei denn, die gegebenen Umstände erlaubten dies nicht.
 Art. 6
 
 Verbot des Einsatzes bestimmter Sprengfallen
@@ -565,15 +562,13 @@ viii) Gegenständen eindeutig religiöser Art;
 ix) geschichtlichen Denkmälern, Kunstwerken oder Kultstätten, die zum
 kulturellen oder geistigen Erbe der Völker gehören;
 x) Tieren oder Tierkadavern.
-2. Es ist unter allen Umständen verboten, Sprengfallen einzusetzen, die dazu
-bestimmt sind, überflüssige Verletzungen oder unnötige Leiden zu verursachen.
+2. Es ist unter allen Umständen verboten, Sprengfallen einzusetzen, die dazu bestimmt sind, überflüssige Verletzungen oder unnötige Leiden zu verursachen.
 Art. 7
-1.
 
 Aufzeichnung und Veröffentlichung der Lage von Minenfeldern,
 Minen und Sprengfallen
 
-Die an einem Konflikt beteiligten Parteien haben die Lage
+1. Die an einem Konflikt beteiligten Parteien haben die Lage
 a)
 
 aller von ihnen verlegten vorgeplanten Minenfelder und
@@ -584,11 +579,10 @@ aller Gebiete, in denen sie Sprengfallen in grossem Umfang und vorgeplant
 angebracht haben, aufzuzeichnen.
 
 2. Die Parteien bemühen sich, die Aufzeichnung der Lage aller übrigen Minenfelder, Minen und Sprengfallen, die sie verlegt oder angebracht haben, sicherzustellen.
-3.
+3. Alle diese Aufzeichnungen sind von den Parteien aufzubewahren; die Parteien
 
 12
 
-Alle diese Aufzeichnungen sind von den Parteien aufzubewahren; die Parteien
 a)
 
 haben sofort nach Beendigung der aktiven Feindseligkeiten
@@ -631,12 +625,14 @@ Mission der Vereinten Nationen in dem Gebiet darum ersucht wird, soweit es in
 ihren Kräften steht,
 a)
 
-alle Minen oder Sprengfallen in dem Gebiet beseitigen oder unschädlich machen;
+alle Minen oder Sprengfallen in dem Gebiet beseitigen oder unschädlich
+machen;
 
 b)
 
 alle gegebenenfalls erforderlichen Massnahmen treffen, um die Truppe oder
-Mission während der Erfüllung ihrer Pflichten vor den Wirkungen von Minenfeldern, Minen und Sprengfallen zu schützen, und
+Mission während der Erfüllung ihrer Pflichten vor den Wirkungen von
+Minenfeldern, Minen und Sprengfallen zu schützen, und
 
 c)
 
@@ -737,19 +733,17 @@ Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen ein
 bedeutet «zivile Objekte» alle Objekte, die nicht militärische Ziele im Sinne
 der Nummer 3 sind;
 
-5.
-
-bedeutet «praktisch mögliche Vorsichtsmassnahmen» Massnahmen, die unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Um-
-
 15
 
 0.515.091
+5.
+
+Art. 2
 
 Kriegsverhütung
 
-stände einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
-Art. 2
-
+bedeutet «praktisch mögliche Vorsichtsmassnahmen» Massnahmen, die
+unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Umstände einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
 Schutz von Zivilpersonen und zivilen Objekten
 
 1. Es ist unter allen Umständen verboten, die Zivilbevölkerung als solche, einzelne
@@ -791,7 +785,7 @@ Siehe SR 0.515.091.1
 Kriegsverhütung
 
 Geltungsbereich des Übereinkommens und der Protokolle
-am 1. Oktober 1990
+am 28. August 2003
 Vertragsstaaten
 
 Ratifikation
@@ -799,191 +793,441 @@ Beitritt (B)
 
 Inkrafttreten
 
+Albanien
+Argentinien*
 Australien
+Bangladesch
 Belarus
-Benin
+Belgien
+Benin a
+Bolivien
+Bosnien und Herzegowina
+Brasilien
 Bulgarien
-China
+China*
+Costa Rica
 Dänemark
 Deutschland
+Dschibuti
 Ekuador
+El Salvador
+Estlanda
 Finnland
-Frankreich
-Protokolle I und II
+Frankreich*
+Georgien
+Griechenland
 Guatemala
+Heiliger Stuhl*
 Indien
+Irland
+Israel* b
+Italien*
 Japan
-Jugoslawien
+Jordaniena
+Kambodscha
+Kanada*
+Kap Verde
+Kolumbien
+Korea (Süd-)a b
+Kroatien
 Kuba
-Liechtenstein
 Laos
-Mexiko
-Mongolei
-Niederlande*
-Norwegen
-Österreich
-Pakistan
-Polen
-Russland
-Schweden
-Schweiz
-Tschechoslowakei
-Tunesien
-Ukraine
-Ungarn
-Zypern*
+Lesotho
+Lettland
+Liechtenstein
 
+28. August
+2002 B
+2. Oktober
+1995
 29. September 1983
+6. September 2000 B
 23. Juni
 1982
+7. Februar
+1995
 27. März
 1989 B
+21. September 2001 B
+1. September 1993 N
+3. Oktober
+1995 B
 15. Oktober
 1982
 7. April
 1982
+17. Dezember 1998 B
 7. Juli
 1982
-20. Juli
-1982
+25. November 1992
+29. Juli
+1996 B
 4. Mai
 1982
+26. Januar
+2000 B
+20. April
+2000 B
 8. April
 1982
-
-29. März
-1984
-2. Dezember 1983
-27. September 1989
-2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1984
-
 4. März
+1988
+29. April
+1996 B
+28. Januar
+1992
 21. Juli
+1983 B
+22. Juli
+1997 B
 1. März
-9. Juni
-24. Mai
-2. März
-16. August
-3. Januar
-11. Februar
-8. Juni
-18. Juni
-7. Juni
-14. März
-1. April
-2. Juni
-10. Juni
-7. Juli
-20. August
-31. August
-15. Mai
-23. Juni
-14. Juni
-12. Dezember
-
-4. September 1988
-21. Januar
 1984
-1. September 1984
-2. Dezember 1983
-2. Dezember 1983
-2. September 1987
-16. Februar
-1990
-2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1983
-18. Dezember 1987
-7. Dezember 1983
-2. Dezember 1983
-1. Oktober 1985
-2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1983
-15. November 1987
-2. Dezember 1983
-2. Dezember 1983
-12. Juni
+13. März
+1995
+22. März
+1995 B
+20. Januar
+1995
+9. Juni
+1982
+19. Oktober
+1995 B
+25. März
+1997 B
+24. Juni
+1994
+16. September 1997 B
+6. März
+2000 B
+9. Mai
+2001 B
+2. Dezember 1993 N
+2. März
+1987
+3. Januar
+1983 B
+6. September 2000 B
+4. Januar
+1993 B
+16. August
 1989
 
-* Erklärungen siehe hiernach.
+28. Februar
+2003
+2. April
+1996
+29. März
+1984
+6. März
+2001
+2. Dezember 1983
+7. August
+1995
+27. September 1989
+21. März
+2002
+6. März
+1992
+3. April
+1996
+2. Dezember 1983
+2. Dezember 1983
+17. Juni
+1999
+2. Dezember 1983
+25. Mai
+1993
+29. Januar
+1997
+2. Dezember 1983
+26. Juli
+2000
+20. Oktober
+2000
+2. Dezember 1984
+4. September 1988
+29. Oktober
+1996
+28. Juli
+1992
+21. Januar
+1984
+22. Januar
+1998
+1. September 1984
+13. September 1995
+22. September 1995
+20. Juli
+1995
+2. Dezember 1983
+19. April
+1996
+25. September 1997
+24. Dezember 1994
+16. März
+1998
+6. September 2000
+9. November 2001
+8. Oktober
+1991
+2. September 1987
+2. Dezember 1983
+6. März
+2001
+4. Juli
+1993
+16. Februar
+1990
 
 18
 
-1988
-1983 B
-1984
-1982
-1983
-1987
-1989
-1983 B
-1982
-1982
-1987
-1983
-1983
-1985
-1983
-1982
-1982
-1982
-1982
-1987 B
-1982
-1982
-1988 B
+0.515.091
 
 Verbot oder Beschränkung des Einsatzes bestimmter
 konventioneller Waffen – Übereink.
 
-0.515.091
+Vertragsstaaten
 
-Erklärungen
-Niederlande
-1. Bezüglich Artikel 2 Absatz 4 des Protokolls II:
-Nach der Auslegung der Regierung des Königreiches der Niederlande kann auch ein
-bestimmtes Geländegebiet ein militärisches Ziel sein, wenn aufgrund seines Standorts oder der anderen in Absatz 4 aufgeführten Gründe dessen gänzliche oder teilweise Zerstörung, Inbesitznahme oder Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen einen eindeutigen militärischen Vorteil
-darstellt.
-2.
+Ratifikation
+Beitritt (B)
 
-Bezüglich Artikel 3 Absatz 3 Buchstabe c) des Protokolls II:
+Inkrafttreten
 
-Nach Auslegung der Regierung des Königreiches der Niederlande ist unter militärischem Vorteil der von der Gesamtheit und nicht allein von gewissen vereinzelten
-oder spezifischen Aspekten des Angriffs erwartete Vorteil zu verstehen.
-3.
+Litauena
+Luxemburg
+Mali
+Malta
+Marokkob c
+Mauritius
+Mazedonien
+Mexiko
+Moldau
+Monacoa b
+Mongolei c
+Nauru
+Neuseeland
+Nicaraguaa
+Niederlande*
+Niger
+Norwegen
+Österreich
+Pakistan
+Panama
+Perua
+Philippinen
+Polen
+Portugal
+Rumänien*
+Russland
+Schweden
+Schweiz
+Senegala c
+Serbien und Montenegro
+Seychellen
+Slowakei
+Slowenien
+Spanien
+Südafrika
+Tadschikistan
+Togo
+Tschechische Republik
+Tunesien
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
 
-Bezüglich Artikel 8 Absatz 1 des Protokolls II:
+3. Juni
+1998 B
+21. Mai
+1996
+24. Oktober
+2001 B
+26. Juni
+1995 B
+19. März
+2002
+6. Mai
+1996 B
+30. Dezember 1996 N
+11. Februar
+1982
+8. September 2000 B
+12. August
+1997 B
+8. Juni
+1982
+12. November 2001 B
+18. Oktober
+1993
+5. Dezember 2000
+18. Juni
+1987
+10. November 1992 B
+7. Juni
+1983
+14. März
+1983
+1. April
+1985
+26. März
+1997 B
+3. Juli
+1997 B
+15. Juli
+1996
+2. Juni
+1983
+4. April
+1997
+26. Juli
+1995
+10. Juni
+1982
+7. Juli
+1982
+20. August
+1982
+29. November 1999 B
+12. März
+2001 N
+8. Juni
+2000 B
+28. Mai
+1993 N
+6. Juli
+1992 N
+29. Dezember 1993
+13. September 1995 B
+12. Oktober
+1999 B
+4. Dezember 1995
+22. Februar
+1993 N
+15. Mai
+1987 B
+14. November 1995 B
+23. Juni
+1982
+14. Juni
+1982
+6. Oktober
+1994 B
+29. September 1997 B
 
-Nach Auslegung der Regierung des Königreiches der Niederlande sind die Worte
-«soweit es in ihren Kräften steht» zu verstehen als «soweit es technisch in ihren
-Kräften steht».
-4.
-
-Bezüglich Artikel 1 Absatz 3 des Protokolls III:
-
-Nach der Auslegung der Regierung des Königreiches der Niederlande kann auch ein
-bestimmtes Geländegebiet ein militärisches Ziel sein, wenn aufgrund seines Standorts oder der anderen in Absatz 3 aufgeführten Gründe dessen gänzliche oder teilweise Zerstörung, Inbesitznahme oder Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen einen eindeutigen militärischen Vorteil
-darstellt.
-Zypern
-Die Bestimmungen von Artikel 7 Absatz 3 b) und von Artikel 8 des Protokolls über
-das Verbot oder die Beschränkung des Einsatzes von Minen, Sprengfallen und
-andern Vernichtungen (Protokoll 11) werden so interpretiert werden, dass weder der
-Status der Truppen für die Friedenssicherung noch der der Missionen der Vereinten
-Nationen in Zypern dadurch betroffen werden und dass ihnen kein zusätzliches
-Recht ipso iure gewährt wird.
-
+3. Dezember 1998
+21. November 1996
+24. April
+2002
+26. Dezember 1995
+19. September 2002
+6. November 1996
+17. November 1991
+2. Dezember 1983
+8. März
+2001
+12. Februar
+1998
+2. Dezember 1983
+12. Mai
+2002
+18. April
+1994
+5. Juni
+2001
+18. Dezember 1987
+10. Mai
+1993
+7. Dezember 1983
+2. Dezember 1983
+1. Oktober
+1985
+26. September 1997
+3. Januar
+1998
+15. Januar
+1997
+2. Dezember 1983
+4. Oktober
+1997
+26. Januar
+1996
+2. Dezember 1983
+2. Dezember 1983
+2. Dezember 1983
+29. Mai
+2000
+27. April
+1992
+8. Dezember 2000
+1. Januar
+1993
+25. Juni
+1991
+29. Juni
+1994
+13. März
+1996
+12. April
+2000
+4. Juni
+1996
+1. Januar
+1993
+15. November 1987
+14. Mai
+1996
+2. Dezember 1983
+2. Dezember 1983
+6. April
+1995
+29. März
+1998
 19
 
 0.515.091
 
+Kriegsverhütung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigte Staaten* b
+Vereinigtes Königreich*
+Zypern*
+
+24. März
+1995
+13. Februar
+1995
+12. Dezember 1988 B
+
+24. September 1995
+13. August
+1995
+12. Juni
+1989
+
+*
+
+a
+b
+c
+
 20
 
-Kriegsverhütung
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Dieser Vertragstaat hat nicht seine Zustimmung durch Protokoll II gebunden zu sein
+gegeben.
+Dieser Vertragstaat hat nicht seine Zustimmung durch Protokoll III gebunden zu sein
+gegeben.
+Dieser Vertragstaat hat nicht seine Zustimmung durch Protokoll I gebunden zu sein
+gegeben.
