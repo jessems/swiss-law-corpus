@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20010301-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Gewässerschutzverordnung
 814.201
 
 (GSchV)
-vom 28. Oktober 1998 (Stand am 6. März 2001)
+vom 28. Oktober 1998 (Stand am 18. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 46 Absatz 2,
@@ -1769,12 +1769,16 @@ Gewässersohle sowie die Wechselwirkung mit der Umgebung uneingeschränkt gewäh
 3 Die Wasserqualität soll so beschaffen sein, dass:
 
 a.
-b.
-c.
 
 die Temperaturverhältnisse naturnah sind;
+
+b.
+
 im Wasser, in den Schwebstoffen und in den Sedimenten keine künstlichen,
 langlebigen Stoffe enthalten sind;
+
+c.
+
 andere Stoffe, die Gewässer verunreinigen können und die durch menschliche Tätigkeit ins Wasser gelangen können,
 – in Pflanzen, Tieren, Mikroorganismen, Schwebstoffen oder Sedimenten
 nicht angereichert werden,
@@ -1812,14 +1816,18 @@ serstauer und die Deckschichten sowie die Hydrodynamik des Grundwassers
 (Grundwasserstände, Abflussverhältnisse) sollen naturnahen Verhältnissen entsprechen. Insbesondere sollen sie die Selbstreinigungsprozesse und die Wechselwirkungen zwischen Wasser und Umgebung uneingeschränkt gewährleisten.
 3 Die Grundwasserqualität soll so beschaffen sein, dass:
 
-a.
-b.
-c.
-
 26
 
+a.
+
 die Temperaturverhältnisse naturnah sind;
+
+b.
+
 im Wasser keine künstlichen, langlebigen Stoffe enthalten sind;
+
+c.
+
 andere Stoffe, die Gewässer verunreinigen können und die durch menschliche Tätigkeit ins Wasser gelangen können,
 – in der Biozönose und in der unbelebten Materie des Grundwasserleiters
 nicht angereichert werden,
@@ -2204,7 +2212,7 @@ Anhang 3
 
 Anforderungen an die Ableitung von verschmutztem
 Abwasser
-Anhang 3.1
+Anhang 3.128
 (Art. 6 Abs. 1)
 
 Einleitung von kommunalem Abwasser in Gewässer
@@ -2224,7 +2232,7 @@ das von bebauten oder befestigten Flächen abfliessende und mit dem häuslichen 
 
 2 Die nachstehenden Anforderungen gelten für kommunales Abwasser aus Abwas-
 
-serreinigungsanlagen mit mehr als 200 Einwohnerwerten (EW28). Sie gelten am Ort
+serreinigungsanlagen mit mehr als 200 Einwohnerwerten (EW29). Sie gelten am Ort
 der Einleitung und für den Normalbetrieb der Anlage; vorbehalten sind Ausnahmesituationen wie extrem starke Niederschläge.
 3 Für kommunales Abwasser aus Abwasserreinigungsanlagen mit 200 oder weniger
 EW und für Abwasser aus Überläufen von Mischsystemen legt die Behörde die Anforderungen im Einzelfall unter Berücksichtigung der örtlichen Verhältnisse fest.
@@ -2234,9 +2242,12 @@ dass mit dem Abwasser gesamthaft nicht mehr Stoffe eingeleitet werden, die Gewä
 Anforderungen der entsprechenden Anhänge der Fall wäre.
 
 28
+29
 
 32
 
+Bereinigt gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3168).
 Ein EW entspricht einer organisch-biologisch abbaubaren Belastung mit einem
 biochemischen Sauerstoffbedarf in 5 Tagen von 60 g Sauerstoff pro Tag.
 
@@ -2363,8 +2374,8 @@ Schlammbehandlung möglichst viel Stickstoff eliminiert
 wird. Bauliche Anpassungen sind so weit vorzunehmen, als
 dies mit geringem Aufwand möglich ist; dies gilt insbesondere für Anlagen, die bereits eine Nitrifikation durchführen.
 Die Kantone im Einzugsgebiet des Rheins legen bis am
-31. Dezember 2000 in einer Planung fest, wie ab dem Jahre
-2005 aus Abwasserreinigungsanlagen 2000 Tonnen Stickstoff
+28. Februar 2002 in einer Planung fest, wie ab dem Jahre
+2005 aus Abwasserreinigungsanlagen 2600 Tonnen Stickstoff
 weniger eingeleitet werden als 1995. Anlagen, die in dieser
 Planung zur Stickstoff-Elimination vorgesehen sind, müssen
 die Stickstoff-Elimination spätestens ab dem Jahre 2005
@@ -2701,7 +2712,7 @@ Besondere Anforderungen für bestimmte Stoffe
 aus bestimmten Branchen
 
 Zusätzlich zu den nachfolgenden Anforderungen gelten für die ganze Schweiz die
-international vereinbarten und vom Bundesrat oder vom Departement nach Artikel 51 genehmigten Beschlüsse und Empfehlungen.29
+international vereinbarten und vom Bundesrat oder vom Departement nach Artikel 51 genehmigten Beschlüsse und Empfehlungen.30
 
 31
 Nr.
@@ -2764,7 +2775,7 @@ Gesamte ungelöste Stoffe:
 Kohlenwasserstoffe:
 – 5 g/t behandelter Stahl im Tagesmittel
 
-29
+30
 
 38
 
@@ -3015,6 +3026,8 @@ Zellstoff im Monatsmittel für Anlagen, die vor dem
 1.1.1997 in Betrieb genommen wurden
 Anstelle des CSB-Wertes kann die Überwachung anhand
 des TOC-Wertes (Totaler organischer Kohlenstoff) erfolgen, wenn die Korrelation zwischen CSB und TOC gegeben und nachgewiesen ist.
+Gesamte ungelöste Stoffe:
+– 4,5 Kilogramm pro Tonne Produktion an
 
 41
 
@@ -3033,8 +3046,6 @@ Parameter/Anforderungen
 an die Einleitung in die
 öffentliche Kanalisation
 
-Gesamte ungelöste Stoffe:
-– 4,5 Kilogramm pro Tonne Produktion an
 lufttrockenem Zellstoff im Monatsmittel
 8,0 Kilogramm pro Tonne Produktion an lufttrockenem Zellstoff im Monatsmittel ab 1.1.2000 für
 Anlagen, die vor dem 1.1.1997 in Betrieb genommen
@@ -3659,7 +3670,7 @@ Gewässerschutzbereiche Au und Ao
 
 1 In den Gewässerschutzbereichen Au und Ao dürfen keine Anlagen erstellt werden,
 die eine besondere Gefahr für ein Gewässer darstellen; für das Erstellen von Grosstanks für die Lagerung wassergefährdender Flüssigkeiten gilt Artikel 9 Absatz 1 der
-Verordnung vom 1. Juli 199830 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF).
+Verordnung vom 1. Juli 199831 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF).
 2 Im Gewässerschutzbereich Au dürfen keine Anlagen erstellt werden, die unter dem
 
 mittleren Grundwasserspiegel liegen. Die Behörde kann Ausnahmen bewilligen, soweit die Durchflusskapazität des Grundwassers gegenüber dem unbeeinflussten Zustand um höchstens 10 Prozent vermindert wird.
@@ -3686,12 +3697,12 @@ Schutzwirkung der ursprünglichen entspricht.
 Zuströmbereiche Zu und Zo
 
 Wenn bei der Bodenbewirtschaftung in den Zuströmbereichen Zu und Zo wegen der
-Abschwemmung und Auswaschung von Stoffen, wie Pflanzenschutzmittel nach Anhang 4.3 StoV31 oder Dünger32, Gewässer verunreinigt werden, legen die Kantone
+Abschwemmung und Auswaschung von Stoffen, wie Pflanzenschutzmittel nach Anhang 4.3 StoV32 oder Dünger33, Gewässer verunreinigt werden, legen die Kantone
 die zum Schutz des Wassers erforderlichen Massnahmen fest. Als solche gelten beispielsweise:
 
-30
 31
 32
+33
 
 52
 
@@ -3762,7 +3773,7 @@ wesentliche Verminderung der schützenden Deckschicht;
 
 e.
 
-Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 196333 unterstehen; ausgenommen sind Gasleitungen.
+Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 196334 unterstehen; ausgenommen sind Gasleitungen.
 
 2
 
@@ -3778,7 +3789,7 @@ Engere Schutzzone (Zone S2)
 
 Vorbehalt der Absätze 2 und 3 nicht zulässig:
 
-33
+34
 
 a.
 
@@ -3842,24 +3853,24 @@ Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
 a.
 
-die Allgemeine Gewässerschutzverordnung vom 19. Juni 197234;
+die Allgemeine Gewässerschutzverordnung vom 19. Juni 197235;
 
 b.
 
-die Verordnung vom 8. Dezember 197535 über Abwassereinleitungen;
+die Verordnung vom 8. Dezember 197536 über Abwassereinleitungen;
 
 c.
 
-die Verordnung vom 22. Oktober 198136 über die Zonenkarten für den Gewässerschutz;
+die Verordnung vom 22. Oktober 198137 über die Zonenkarten für den Gewässerschutz;
 
 d.
 
-das Reglement vom 9. August 197237 für die Eidgenössische Gewässerschutzkommission.
+das Reglement vom 9. August 197238 für die Eidgenössische Gewässerschutzkommission.
 
-2. Die Wasserbauverordnung vom 2. November 199438 wird wie folgt geändert:
+2. Die Wasserbauverordnung vom 2. November 199439 wird wie folgt geändert:
 Art. 21
 ...
-3. Die Stoffverordnung vom 9. Juni 198639 wird wie folgt geändert:
+3. Die Stoffverordnung vom 9. Juni 198640 wird wie folgt geändert:
 Ingress zweiter Teil
 ...
 Art. 2 Abs. 3 letzter Teilsatz
@@ -3869,12 +3880,12 @@ Art. 21 Abs. 1 Bst. c Einleitung und Pos. “Meldestelle”
 Art. 36 Abs. 4
 Aufgehoben
 
-34
 35
 36
 37
 38
 39
+40
 
 [AS 1972 967, 1980 48, 1986 1254 Ziff. II 2, 1991 370 Anhang Ziff. 6, 1993 3022 Ziff.
 I, II]
@@ -3911,11 +3922,11 @@ Anhang 4.5 Ziffer 31 Abs. 1 Bst. a
 ...
 Anhang 4.5 Ziff. 33 Abs. 1 Bst. c und d, 2-4
 ...
-4. Die Verordnung vom 1. Juli 199840 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten wird wie folgt geändert:
+4. Die Verordnung vom 1. Juli 199841 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten wird wie folgt geändert:
 Art. 9 Abs. 1 erster Satz und Abs. 2
 ...
 
-40
+41
 
 56
 
@@ -3925,13 +3936,13 @@ Gewässerschutzverordnung
 
 814.201
 
-5. Die Altlastenverordnung vom 26. August 199841 wird wie folgt geändert:
+5. Die Altlastenverordnung vom 26. August 199842 wird wie folgt geändert:
 Art. 9 Abs. 2 Bst. b und c
 ...
 Art. 15 Abs. 2 Bst. c
 ...
 
-41
+42
 
 SR 814.680. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
