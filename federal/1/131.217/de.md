@@ -4,8 +4,8 @@ sr: "131.217"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga"
 title: "Verfassung des Kantons Glarus, vom 1. Mai 1988"
 lang: "de"
-version: "2003-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20030924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20030924-de-pdf-a.pdf"
+version: "2004-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20040310/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20040310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Glarus
 
 131.217
 
-vom 1. Mai 19881 (Stand am 21. Oktober 2003)
+vom 1. Mai 19881 (Stand am 30. März 2004)
 
 Präambel
 Das Volk des Landes Glarus,
@@ -40,11 +40,10 @@ Geltung der Grundrechte
 
 1 Alle Staatsgewalt ist durch die Grundrechte beschränkt.
 2 Jedermann soll bei der Ausübung seiner Grundrechte die Rechte anderer achten.
-3 Die Grundrechte können nur im Rahmen der Verfassung und aufgrund des Gesetzes eingeschränkt werden. Vorbehalten bleiben Fälle ernster, unmittelbarer und
-offensichtlicher Gefahr.
-4 Kein Eingriff in die Freiheit darf weiter gehen, als es ein zulässiger Zweck und ein
+3 Die Grundrechte können nur im Rahmen der Verfassung und aufgrund des Geset-
 
-überwiegendes öffentliches Interesse erfordern.
+zes eingeschränkt werden. Vorbehalten bleiben Fälle ernster, unmittelbarer und
+offensichtlicher Gefahr.
 
 1
 2
@@ -60,9 +59,12 @@ Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
 
 Kantonsverfassungen
 
-5 In der Ausübung privatrechtlicher Befugnisse haben Kanton und Gemeinden Sinn
-und Geist der Grundrechte zu wahren.
+4 Kein Eingriff in die Freiheit darf weiter gehen, als es ein zulässiger Zweck und ein
 
+überwiegendes öffentliches Interesse erfordern.
+5 In der Ausübung privatrechtlicher Befugnisse haben Kanton und Gemeinden Sinn
+
+und Geist der Grundrechte zu wahren.
 Art. 3
 
 Persönlichkeit, Würde und Freiheit des Menschen
@@ -73,9 +75,10 @@ Art. 4
 Rechtsgleichheit
 
 1 Die Rechtsgleichheit ist für jedermann gewährleistet.
-2 Niemand darf wegen seines Geschlechts, seiner Sprache, seiner Rasse, seiner Heimat oder Herkunft, seiner religiösen, weltanschaulichen oder politischen Ansichten
-benachteiligt oder bevorzugt werden.
+2 Niemand darf wegen seines Geschlechts, seiner Sprache, seiner Rasse, seiner Hei-
 
+mat oder Herkunft, seiner religiösen, weltanschaulichen oder politischen Ansichten
+benachteiligt oder bevorzugt werden.
 Art. 5
 
 Persönliche Freiheit
@@ -85,6 +88,7 @@ Persönliche Freiheit
 hat das Recht auf Leben, körperliche und geistige Unversehrtheit,
 Bewegungsfreiheit, persönliche Sicherheit, Schutz der Gesundheit sowie Schutz vor
 Missbrauch der ihn betreffenden Daten.
+
 2 Das Privatleben und das Hausrecht sind unverletzlich.
 
 Art. 6
@@ -103,8 +107,7 @@ Art. 8
 Meinungsfreiheit
 
 Die freie Meinungsbildung, Meinungsäusserung und Meinungsverbreitung in Wort,
-Schrift und Bild oder auf andere Weise ist gewährleistet, soweit die öffentliche Ordnung, der Jugendschutz und der Schutz der persönlichen Verhältnisse Dritter
-gewahrt bleiben.
+Schrift und Bild oder auf andere Weise ist gewährleistet, soweit die öffentliche Ordnung, der Jugendschutz und der Schutz der persönlichen Verhältnisse Dritter gewahrt bleiben.
 Art. 9
 
 Medienfreiheit
@@ -112,18 +115,17 @@ Medienfreiheit
 1 Die Freiheit der Medien ist gewährleistet.
 2 Es besteht keine Zensur von Presse, Film oder andern Medien.
 
-Art. 10
-
-Kultur- und Kunstfreiheit
-
-Die Freiheit der Kultur und der Kunst ist gewährleistet.
-
 2
 
 131.217
 
 Glarus
 
+Art. 10
+
+Kultur- und Kunstfreiheit
+
+Die Freiheit der Kultur und der Kunst ist gewährleistet.
 Art. 11
 
 Unterrichts- und Lehrfreiheit
@@ -136,10 +138,10 @@ Vereins- und Versammlungsfreiheit
 
 1 Die Vereins- und Versammlungsfreiheit ist gewährleistet.
 2 Versammlungen und Kundgebungen auf öffentlichem Grund können von einer
+
 Bewilligung abhängig gemacht werden. Sie dürfen nur verboten oder eingeschränkt
 werden, wenn eine ernste und unmittelbare Gefahr für die öffentliche Ordnung und
 Sicherheit besteht.
-
 Art. 13
 
 Niederlassungsfreiheit
@@ -150,7 +152,9 @@ Art. 14
 Eigentumsgarantie
 
 1 Das Eigentum ist gewährleistet.
-2 Das Gesetz kann im öffentlichen Interesse Enteignungen oder Eigentumsbeschränkungen vorsehen.
+2 Das Gesetz kann im öffentlichen Interesse Enteignungen oder Eigentumsbeschrän-
+
+kungen vorsehen.
 3 für
 
 Enteignungen sowie für Eigentumsbeschränkungen, die einer Enteignung
@@ -177,11 +181,9 @@ henden Rechtsmittel angeben; vorbehalten bleiben gesetzliche Ausnahmen.
 5 Die Gesetzgebung bestimmt die für die Betroffenen notwendigen Garantien bei
 
 Hausdurchsuchung, Verhaftung oder Beschlagnahmung sowie während der Strafuntersuchung, des Strafvollzugs oder der Versorgung.
-
 3
 
 131.217
-
 Art. 17
 
 Kantonsverfassungen
@@ -228,6 +230,7 @@ Art. 21
 
 und der Gemeinden auferlegt.
 2 Die Teilnahme an der Landsgemeinde, an den Gemeindeversammlungen und an
+
 den geheimen Wahlen und Abstimmungen ist Bürgerpflicht.
 
 3
@@ -252,8 +255,8 @@ Schutz der Umwelt
 
 ten und treffen Massnahmen zum Schutz des Menschen und seiner Umwelt.
 3 Sie bewahren die Schönheit und Eigenart der Landschaft und der Ortsbilder sowie
-der Natur- und Kulturdenkmäler.
 
+der Natur- und Kulturdenkmäler.
 Art. 23
 
 Raumplanung
@@ -268,11 +271,13 @@ Bauwesen, Strassen und Gewässer
 
 Kanton und die Gemeinden regeln das Bauwesen. Den Bedürfnissen der
 Behinderten ist angemessen Rechnung zu tragen.
+
 2 Der Kanton und die Gemeinden ordnen Planung, Bau und Unterhalt der Strassen
 
 und Wege.
 3 Der Kanton übt nach Gesetz die Aufsicht über die Gewässer aus.
 4 Er stellt Vorschriften über die öffentlichen Sachen sowie über deren Gebrauch und
+
 Nutzung auf.
 
 Zweiter Abschnitt: Öffentliche Ordnung
@@ -310,15 +315,15 @@ Art. 28
 
 Arbeitslosenfürsorge und Arbeitsrecht
 
-1 Der Kanton regelt im Rahmen des
-
-Bundesrechts die Arbeitslosenfürsorge und
+1 Der Kanton regelt im Rahmen des Bundesrechts die Arbeitslosenfürsorge und
 
 Arbeitsvermittlung.
 2 Er kann in Ergänzung des Bundesrechts Vorschriften über das Arbeitsverhältnis
-und den Schutz der Arbeitnehmer erlassen.
-3 Der Kanton und die Gemeinden können Massnahmen zur Arbeitsbeschaffung treffen.
 
+und den Schutz der Arbeitnehmer erlassen.
+3 Der Kanton und die Gemeinden können Massnahmen zur Arbeitsbeschaffung tref-
+
+fen.
 Art. 295
 
 Sozialhilfe und Vormundschaftswesen
@@ -329,7 +334,7 @@ den, soweit das Gesetz nichts anderes bestimmt.
 2 Das
 
 Gesetz regelt die Aufsicht des Kantons über Sozialhilfeeinrichtungen, im
-besonderen über stationäre Einrichtungen.
+Besonderen über stationäre Einrichtungen.
 Art. 30
 
 Betreuung von Ausländern
@@ -375,13 +380,13 @@ Spitäler und Heime
 
 1 Der Kanton führt ein Kantonsspital.
 2 Der Kanton und die Gemeinden können Kranken- und Pflegeheime führen oder
+
 unterstützen.
 3 Das Gesetz regelt die Aufsicht des Kantons über die Kranken- und Pflegeheime.
 
 Fünfter Abschnitt: Schutz der Familie
 Art. 34
-Der Kanton und die Gemeinden sind bestrebt, die Familie als Grundlage des
-Gemeinwesens zu schützen und zu festigen.
+Der Kanton und die Gemeinden sind bestrebt, die Familie als Grundlage des Gemeinwesens zu schützen und zu festigen.
 
 Sechster Abschnitt: Schul- und Bildungswesen
 Art. 35
@@ -395,9 +400,8 @@ und Gewissensfreiheit besuchen können.
 3 Beiden Geschlechtern sind die gleichen Ausbildungsmöglichkeiten zu gewährleis-
 
 ten.
-4 Während
+4 Während der obligatorischen Schulzeit ist der Unterricht an allen öffentlichen
 
-der obligatorischen Schulzeit ist der Unterricht an allen öffentlichen
 Schulen für Kantonseinwohner unentgeltlich. Soweit das Gesetz nichts anderes
 bestimmt, werden die Lehr- und Unterrichtsmittel unentgeltlich zur Verfügung
 gestellt.
@@ -457,6 +461,7 @@ Erziehung und Ausbildung.
 
 Kanton und die Gemeinden unterstützen oder führen Sonderschulen und
 Erziehungsheime.
+
 3 Das Gesetz regelt die Aufsicht des Kantons über die Sonderschulen und Erzie-
 
 hungsheime.
@@ -494,8 +499,9 @@ dern, indem sie insbesondere günstige Rahmenbedingungen schaffen.
 
 Werke oder Unternehmen, die der Förderung der wirtschaftlichen Entwicklung des
 Kantons dienen, unterstützen, betreiben oder sich daran beteiligen.
-3 Der Kanton achtet bei der Wirtschaftsförderung auf eine ausgeglichene Entwicklung aller Landesteile.
+3 Der Kanton achtet bei der Wirtschaftsförderung auf eine ausgeglichene Entwick-
 
+lung aller Landesteile.
 Art. 43
 
 Wirtschaftspolizei
@@ -603,6 +609,7 @@ Voranschlag und Rechnung
 
 Voranschlag enthält die voraussichtlichen Einnahmen und die bewilligten
 Ausgaben der Rechnungsperiode.
+
 2 Die Rechnung enthält sämtliche Einnahmen und Ausgaben und gibt den Stand des
 
 Vermögens auf Ende der Rechnungsperiode an.
@@ -651,7 +658,7 @@ hier wohnhaft sind und das 18. Altersjahr zurückgelegt haben.
 2 Ausgeschlossen vom Stimmrecht ist, wer wegen Geisteskrankheit oder Geistes-
 
 schwäche entmündigt ist.
-3 Das Stimmrecht wird an der Landsgemeinde und im übrigen, soweit das Gesetz
+3 Das Stimmrecht wird an der Landsgemeinde und im Übrigen, soweit das Gesetz
 
 keine Erleichterungen vorsieht, am Wohnort ausgeübt; es wird mit der Niederlassung erlangt.
 Art. 57
@@ -708,16 +715,20 @@ Memorialsanträge
 oder gemeinsam mit andern Stimmberechtigten Memorialsanträge zu stellen. Dieses
 Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.
 2 Ein Memorialsantrag kann jeden Gegenstand betreffen, der in die Zuständigkeit
-
 der Landsgemeinde fällt; er darf nichts enthalten, was dem Bundesrecht oder, wenn
 er nicht eine Verfassungsänderung betrifft, der Kantonsverfassung widerspricht.
-3 Der Antrag kann in der Form einer allgemeinen Anregung oder eines ausgearbeiteten Entwurfs gestellt werden.
-4 Zwischen den einzelnen Teilen des Antrags muss ein sachlicher Zusammenhang
-bestehen.
-5 Der Antrag muss genau umschrieben, begründet und von den Antragstellern unterzeichnet sein.
-6 Ein Memorialsantrag kann jederzeit dem Regierungsrat eingereicht werden. Er
-kann bis zum Beschluss über die Erheblichkeit zurückgezogen werden.
+3 Der Antrag kann in der Form einer allgemeinen Anregung oder eines ausgearbeite-
 
+ten Entwurfs gestellt werden.
+4 Zwischen den einzelnen Teilen des Antrags muss ein sachlicher Zusammenhang
+
+bestehen.
+5 Der Antrag muss genau umschrieben, begründet und von den Antragstellern unter-
+
+zeichnet sein.
+6 Ein Memorialsantrag kann jederzeit dem Regierungsrat eingereicht werden. Er
+
+kann bis zum Beschluss über die Erheblichkeit zurückgezogen werden.
 Art. 59
 
 Behandlung der Memorialsanträge
@@ -727,8 +738,7 @@ Behandlung der Memorialsanträge
 lungnahme zu ihrer rechtlichen Zulässigkeit innert drei Monaten dem Landrat.
 2 Der
 
-Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und
-beschliesst über deren Erheblichkeit; die zulässigen Anträge sind erheblich, wenn sie
+Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit; die zulässigen Anträge sind erheblich, wenn sie
 wenigstens zehn Stimmen auf sich vereinigen.
 
 3 Der Landrat legt die Memorialsanträge nach dem Beschluss über die Erheblichkeit
@@ -796,6 +806,7 @@ Behandlung dringlicher Geschäfte zusammenruft.
 
 Einberufung erfolgt spätestens 14 Tage vor der Versammlung durch das
 Amtsblatt.
+
 5 Der Regierungsrat kann Massnahmen zur Erleichterung der Teilnahme treffen,
 
 besonders für Stimmberechtigte aus entfernteren Gemeinden.
@@ -806,12 +817,13 @@ Leitung und Eröffnung
 1 Der Landammann leitet die Landsgemeinde. Wenn er verhindert ist, tritt an seine
 
 Stelle der Landesstatthalter, bei dessen Verhinderung der amtsälteste Regierungsrat.
-2 Der Landammann eröffnet die Landsgemeinde mit einer Ansprache. Danach werden die stimmberechtigten Teilnehmer vereidigt.
+2 Der Landammann eröffnet die Landsgemeinde mit einer Ansprache. Danach wer-
+
+den die stimmberechtigten Teilnehmer vereidigt.
 
 13
 
 131.217
-
 Art. 65
 
 Kantonsverfassungen
@@ -826,11 +838,9 @@ werden.
 
 auf Unterstützung, Abänderung, Ablehnung, Verschiebung oder Rückweisung zu
 stellen.
-3 Abänderungsanträge
+3 Abänderungsanträge müssen zum Beratungsgegenstand in einem sachlichen Zu-
 
-müssen zum Beratungsgegenstand in einem sachlichen
-
-Zusammenhang stehen.
+sammenhang stehen.
 4 Auf die vom Landrat nicht erheblich erklärten Memorialsanträge tritt die Lands-
 
 gemeinde nur auf besonderen Antrag hin ein; sie kann entweder die Ablehnung oder
@@ -846,6 +856,7 @@ Abstimmungsverfahren
 
 gestellt wird.
 2 Wird aber ein solcher Antrag gestellt, so hat die Landsgemeinde zu mindern oder
+
 zu mehren.
 3 Werden an einer Vorlage zwei oder mehr Abänderungen vorgenommen, so ist eine
 
@@ -977,12 +988,15 @@ Unvereinbarkeiten
 1 Die Mitglieder des Regierungsrates, der Gerichte sowie die im Gesetz bezeichne-
 
 ten kantonalen Angestellten können dem Landrat nicht angehören.7
-2 Die Mitglieder des Regierungsrates können weder einem Gericht oder einer Gemeindebehörde angehören noch Angestellte oder Lehrpersonen des Kantons oder
+2 Die Mitglieder des Regierungsrates können weder einem Gericht oder einer Ge-
+
+meindebehörde angehören noch Angestellte oder Lehrpersonen des Kantons oder
 einer Gemeinde sein.8
 3 Es dürfen nur zwei Mitglieder des Regierungsrates, und nicht gleichzeitig Land-
 
 ammann und Landesstatthalter, den eidgenössischen Räten angehören.
 4 Die Verwaltungsrichter und die Mitglieder einer Verwaltungsrekurskommission
+
 dürfen weder einer Gemeindebehörde angehören noch Angestellte des Kantons
 sein.9
 5 Das Gesetz bestimmt, welche Tätigkeiten mit den Aufgaben einer Gerichts- oder
@@ -1032,15 +1046,18 @@ Amtsdauer und Wiederwahl
 
 Angestellten des Kantons und der Gemeinden beträgt vier Jahre.10
 2 Sie nimmt ihren Anfang jeweils am 1. Juli, mit folgenden Ausnahmen: Für den
+
 Landrat beginnt sie mit der konstituierenden Sitzung, für den Landammann, den
 Landesstatthalter und die übrigen Mitglieder des Regierungsrates sowie für die
 Richter an der Landsgemeinde. Die Amtsdauer der Ständeräte beginnt mit der konstituierenden Sitzung nach der Gesamterneuerung des Nationalrates.11
 3 Nach Ablauf der Amtsdauer ist die Wiederwahl zulässig. Vorbehalten bleiben die
+
 Vorschriften für den Landammann, den Landesstatthalter sowie den Präsidenten und
 den Vizepräsidenten des Landrates.
 4 Die Mitglieder des Regierungsrates, die beiden Ständeräte sowie die Gerichtspräsi-
 
-denten und Richter, die das 65. Altersjahr vollendet haben, scheiden auf die darauffolgende Landsgemeinde aus ihrem Amte aus.
+denten und Richter, die das 65. Altersjahr vollendet haben, scheiden auf die darauf
+folgende Landsgemeinde aus ihrem Amte aus.
 Art. 79
 
 Beschlussfähigkeit
@@ -1066,7 +1083,9 @@ lagen, denen die Wirtschaft nicht selber begegnen kann, bei Katastrophen oder
 kriegerischen Ereignissen können dem Landrat und dem Regierungsrat durch Gesetz
 für beschränkte Zeit Befugnisse eingeräumt werden, die von den Vorschriften dieser
 Verfassung abweichen.
-2 Sobald es die Umstände zulassen, erstattet der Regierungsrat dem Landrat und dieser der Landsgemeinde Bericht über die getroffenen Massnahmen.
+2 Sobald es die Umstände zulassen, erstattet der Regierungsrat dem Landrat und die-
+
+ser der Landsgemeinde Bericht über die getroffenen Massnahmen.
 
 10
 11
@@ -1133,7 +1152,10 @@ Verhandlungen
 1 Der Landrat regelt durch Verordnung seine Organisation, seine Sitzungen, das
 
 Verhandlungsverfahren sowie die Wahl und Organisation der Kommissionen.
-2 Verfassungsänderungen, Gesetze und Verordnungen unterliegen einer zweiten
+2 Verfassungsänderungen,
+
+Gesetze und Verordnungen unterliegen einer zweiten
+
 Lesung.
 3 Die Landräte verhandeln und stimmen ohne Instruktion.
 
@@ -1158,12 +1180,12 @@ diese zur Erfüllung ihrer Aufgaben benötigen. In begründeten Fällen kann der
 Verwaltungskommission der Gerichte einzelne Mitglieder oder Angestellte eines
 Gerichts in Fragen der Gerichtsverwaltung vom Amtsgeheimnis entbinden.13
 3 Setzt der Landrat zur Klärung von Vorkommnissen von grosser Tragweite eine
+
 Untersuchungskommission ein, so kann diese vom Regierungsrat, in Fragen der
 Gerichtsverwaltung von den Gerichten oder in Fragen der Zusammenarbeit von
 Kanton und Gemeinden von den Gemeindebehörden sämtliche notwendigen Informationen einholen. Die Mitglieder von Behörden sowie die Angestellten und Lehrpersonen des Kantons und der Gemeinden müssen auch über Wahrnehmungen, die
 dem Amtsgeheimnis unterliegen, Auskunft erteilen. Private Personen können nach
 Massgabe des Gesetzes über die Verwaltungsrechtspflege befragt werden.14
-
 Art. 87
 
 Mitwirkung des Regierungsrates
@@ -1201,7 +1223,6 @@ Angenommen an der Landsgemeinde vom 3. Mai 1998. Gewährleistungsbeschluss vom
 19
 
 131.217
-
 Art. 8917
 
 Kantonsverfassungen
@@ -1299,8 +1320,7 @@ e.
 die Erteilung von Konzessionen, soweit das Gesetz nichts anderes vorsieht;
 
 f. 19 die Festlegung der Besoldungen und Taggelder sowie der Leistungen der
-Sozialversicherungen für die Behördenmitglieder und Angestellten des
-Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden;
+Sozialversicherungen für die Behördenmitglieder und Angestellten des Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden;
 g.
 
 der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und
@@ -1357,7 +1377,6 @@ tons. Er besteht aus sieben hauptamtlichen Mitgliedern. Das Gesetzt bestimmt, we
 2 Der Regierungsrat führt die kantonale Verwaltung, wirkt bei der kantonalen und
 
 eidgenössischen Rechtsetzung mit, ist beim Vollzug der Gesetze und in der Verwaltungsrechtspflege tätig, beaufsichtigt nach Gesetz die Gemeinden und die andern
-
 19
 
 Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
@@ -1371,16 +1390,16 @@ Kantonsverfassungen
 
 Träger öffentlicher Aufgaben und sorgt für die Verbindung der Behörden mit der
 Öffentlichkeit.
-3 Zu seinen Regierungsaufgaben gehört, unter Wahrung der Befugnisse der Landsgemeinde und des Landrates, das staatliche Handeln zu planen, die Verwaltungsarbeiten zu koordinieren, Initiativen zu ergreifen sowie die Beziehungen zum Bund
+3 Zu seinen Regierungsaufgaben gehört, unter Wahrung der Befugnisse der Lands-
+
+gemeinde und des Landrates, das staatliche Handeln zu planen, die Verwaltungsarbeiten zu koordinieren, Initiativen zu ergreifen sowie die Beziehungen zum Bund
 und zu den andern Kantonen zu pflegen und den Kanton nach innen und aussen zu
 vertreten.
-
 Art. 95
 
 Kollegialsystem
 
-Wichtige und grundsätzliche Entscheide trifft der Regierungsrat in jedem Fall
-gesamthaft.
+Wichtige und grundsätzliche Entscheide trifft der Regierungsrat in jedem Fall gesamthaft.
 Art. 96
 
 Stellung und Aufgabe des Landammanns
@@ -1400,8 +1419,8 @@ Wahl des Landammanns und des Landesstatthalters
 dem Kreis der Mitglieder des Regierungsrates für eine Amtsdauer gewählt.
 2 Erfolgt die Wahl im Lauf einer Amtsdauer, so wird diese nicht angerechnet.
 3 Der abtretende Landammann ist in der folgenden Amtsdauer nur als Regierungsrat,
-der abtretende Landesstatthalter nur als Landammann oder als Regierungsrat wählbar.
 
+der abtretende Landesstatthalter nur als Landammann oder als Regierungsrat wählbar.
 Art. 9820
 
 Wahlbefugnisse
@@ -1539,6 +1558,7 @@ Organisation
 
 Regierungsrat verteilt die Direktionen unter seine Mitglieder und ordnet die Stellvertretung.
 2 Der Ratsschreiber führt die Regierungskanzlei als Stabstelle des Regierungsrates;
+
 er untersteht dem Landammann.
 3 für besondere Aufgaben können durch Gesetz selbständige kantonale Anstalten
 
@@ -1575,6 +1595,7 @@ Dienstrecht
 
 stellten des Kantons sowie der Lehrpersonen des Kantons und der Gemeinden.
 2 Es bestimmt insbesondere die Wahlvoraussetzungen und Unvereinbarkeiten für die
+
 kantonalen Angestellten sowie für die Lehrpersonen.
 
 Dritter Abschnitt: Gerichte
@@ -1583,8 +1604,9 @@ Art. 106
 Richterliche Unabhängigkeit
 
 1 Die Gerichte sind unabhängig und nur an Recht und Gesetz gebunden.
-2 Sie dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalen Verfassungsund Gesetzesrecht widersprechen.
+2 Sie dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalen Verfassungs-
 
+und Gesetzesrecht widersprechen.
 Art. 107
 
 Vermittlung
@@ -1636,14 +1658,14 @@ Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
 25
 
 131.217
-
-Art. 110
+Art. 11024
 
 Kantonsverfassungen
 
 Jugendstrafrechtspflege
 
-Das Jugendgericht, bestehend aus dem Präsidenten und zwei Richtern, das Jugendamt und der Jugendanwalt üben in erster Instanz die Jugendstrafrechtspflege aus.
+Die Jugendanwaltschaft übt in erster Instanz die Jugendstrafrechtspflege aus.
+Rechtsmittelinstanz ist die Strafgerichtskommission des Kantonsgerichts.
 Art. 111
 
 Strafverfolgungsbehörden
@@ -1652,20 +1674,12 @@ Strafverfolgungsbehörden
 2 Das Gesetz regelt die richterlichen Aufgaben der Strafverfolgungsbehörden sowie
 
 die Befugnisse der kantonalen Behörden und Verwaltungsstellen und der Gemeindebehörden, Bussen auszusprechen.
-Art. 112
+Art. 11225
 
 Obergericht
 
-Das Obergericht urteilt in Zivil– und Strafsachen und in der Jugendstrafrechtspflege
-als letzte, in Zivilsachen auch als einzige kantonale Instanz durch:
-a.
-
-das Gesamtgericht, bestehend aus dem Präsidenten und sechs Mitgliedern;
-
-b.
-
-die Obergerichtskommission, bestehend aus dem Präsidenten und zwei Mitgliedern.
-
+Das Obergericht urteilt in Zivil- und Strafsachen als letzte, in Zivilsachen auch als
+einzige kantonale Instanz. Es besteht aus dem Präsidenten und sechs Mitgliedern.
 Art. 113
 
 Verwaltungsgericht
@@ -1675,7 +1689,6 @@ Verwaltungsgericht
 Verwaltungsgericht beurteilt verwaltungs- und andere öffentlich-rechtliche
 Streitigkeiten als erste oder als Beschwerdeinstanz. Es besteht aus dem Präsidenten
 und acht Richtern; der Präsident und je vier Richter bilden eine Kammer.
-
 2 für besondere Verwaltungsstreitigkeiten können durch Gesetz verwaltungsunab-
 
 hängige Rekurskommissionen eingesetzt werden.
@@ -1690,6 +1703,7 @@ Verfahren vor Gericht.
 
 ordnet die Geschäftsverteilung, die Stellvertretung der Präsidenten und die
 Gerichtsergänzung in Ausstands- und Verhinderungsfällen.
+
 3 Das Obergericht hat die Aufsicht über die Geschäftsführung des Kantonsgerichtes,
 
 das Verwaltungsgericht über die der Rekurskommissionen, der Regierungsrat über
@@ -1697,12 +1711,18 @@ die der Jugendstrafrechtsbehörden. Die Strafverfolgungsbehörden unterstehen de
 Strafkammer des Kantonsgerichtes.
 4 Die Verwaltungskommission der Gerichte besteht aus den Präsidenten des Ober-,
 
-des Verwaltungs- und des Kantonsgerichtes. Sie wählt und beaufsichtigt nach Gesetz die Angestellten der Gerichte und der Strafverfolgungsbehörden.24
+des Verwaltungs- und des Kantonsgerichtes. Sie wählt und beaufsichtigt nach Gesetz die Angestellten der Gerichte und der Strafverfolgungsbehörden.26
 
 24
+25
+26
 
 26
 
+Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
+10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087).
+Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
+10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087).
 Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
@@ -1733,12 +1753,9 @@ Zweckverbände
 1 Gemeinden können mit andern Gemeinden innerhalb oder ausserhalb des Kantons
 
 für bestimmte Aufgaben Zweckverbände bilden.
-2 Der
+2 Der Gründungsvertrag und das Organisationsstatut sowie deren Änderungen be-
 
-Gründungsvertrag und das Organisationsstatut sowie deren Änderungen
-bedürfen der Zustimmung der beteiligten Gemeinden und der Genehmigung des
-Regierungsrates.
-
+dürfen der Zustimmung der beteiligten Gemeinden und der Genehmigung des Regierungsrates.
 3 Aus
 
 wichtigen Gründen kann der Regierungsrat Zweckverbände errichten und
@@ -1760,17 +1777,14 @@ die im gemeinsamen Interesse liegen, mit andern Gemeinden oder Zweckverbänden
 zusammen.
 3 Die Ortsgemeinde, der Tagwen, die Schul– und Fürsorgegemeinde sprechen sich
 
-bei der Aufstellung des Voranschlags, bei der Finanzplanung sowie bei der
-Erhebung von Abgaben gegenseitig ab.
+bei der Aufstellung des Voranschlags, bei der Finanzplanung sowie bei der Erhebung von Abgaben gegenseitig ab.
 Art. 118
 
 Bestandes- und Grenzänderungen
 
-1 Änderungen im Bestand der Gemeinden oder deren
+1 Änderungen im Bestand der Gemeinden oder deren Grenzen müssen von den
 
-Grenzen müssen von den
 betroffenen Gemeinden beschlossen und vom Landrat genehmigt werden.
-
 2 Kommt eine Einigung nicht zustande, kann die Landsgemeinde auf Antrag einer
 
 der betroffenen Gemeinden oder des Landrates eine solche Änderung beschliessen.
@@ -1781,10 +1795,9 @@ der betroffenen Gemeinden oder des Landrates eine solche Änderung beschliessen.
 
 Kantonsverfassungen
 
-3 Der
+3 Der Kanton kann Gemeinden, die sich zusammenschliessen, Beiträge an die Um-
 
-Kanton kann Gemeinden, die sich zusammenschliessen, Beiträge an die
-Umstellung und Neuordnung ihrer Verwaltung gewähren.
+stellung und Neuordnung ihrer Verwaltung gewähren.
 Art. 119
 
 Gemeindeautonomie
@@ -1794,7 +1807,7 @@ Gemeindeautonomie
 noch der Kanton zuständig sind.
 2 Sie bestimmen, soweit Verfassung und Gesetz nichts anderes vorsehen, ihre Orga-
 
-nisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.25
+nisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.27
 Art. 120
 
 Aufsicht
@@ -1803,6 +1816,7 @@ Aufsicht
 
 der Aufsicht des Regierungsrates.
 2 Der Regierungsrat prüft, soweit die Gesetzgebung nichts anderes bestimmt, nur die
+
 Rechtmässigkeit von Verfügungen, Beschlüssen und Erlassen der Gemeinden.
 3 Er trifft bei Unregelmässigkeiten geeignete Massnahmen; er kann in schwerwie-
 
@@ -1819,7 +1833,7 @@ Rechtsschutz
 
 Gemeinden und Zweckverbände kann jeder, der ein eigenes schutzwürdiges Interesse hat, innert der gesetzlichen Frist beim Regierungsrat oder bei einer Direktion
 Beschwerde erheben. Beide Parteien können nach Massgabe des Gesetzes an das
-Verwaltungsgericht weitergelangen.26
+Verwaltungsgericht weitergelangen.28
 2 In Wahl- und Abstimmungssachen ist jeder Stimmberechtigte unter Vorbehalt
 gesetzlicher Ausnahmen beschwerdeberechtigt.
 
@@ -1833,8 +1847,8 @@ Ortsgemeinde
 
 oder eine andere Gemeinde zuständig ist.
 
-25
-26
+27
+28
 
 28
 
@@ -1858,12 +1872,14 @@ wohnhaften Tagwensbürger. Diese finden im Tagwen jederzeit Aufnahme.
 
 bürger zu, wenn er in kantonalen Angelegenheiten stimmberechtigt ist.
 3 Der Tagwen kann den übrigen in der Gemeinde wohnhaften stimmberechtigten
+
 Personen das Stimm- und Wahlrecht einräumen.
 4 Der Tagwen bestellt keine eigenen Organe. Die Behörden und Angestellten der
-Ortsgemeinde besorgen die Aufgaben des Tagwens.27
-5 Alle Mitglieder des Gemeinderates sind in den Angelegenheiten des Tagwens
-stimmberechtigt.
 
+Ortsgemeinde besorgen die Aufgaben des Tagwens.29
+5 Alle Mitglieder des Gemeinderates sind in den Angelegenheiten des Tagwens
+
+stimmberechtigt.
 Art. 124
 
 Aufgaben des Tagwens
@@ -1883,10 +1899,9 @@ c.
 
 die Förderung der allgemeinen Gemeindeinteressen.
 
-2 Das Gesetz legt die Grundsätze der Bewirtschaftung und Nutzung der Tagwens-
+2 Das Gesetz legt die Grundsätze der Bewirtschaftung und Nutzung der Tagwengü-
 
-güter fest und bestimmt, welche Leistungen der Tagwen und die Ortsgemeinde
-einander zur Erfüllung ihrer Aufgaben erbringen müssen.
+ter fest.30
 3 Der Tagwen richtet keinen Bürgernutzen aus, soweit damit nicht die Leistung eines
 
 Gemeindewerkes abgegolten wird.
@@ -1907,18 +1922,25 @@ Fürsorgegemeinde
 
 betreuen und zu unterstützen, soweit nicht andere Gemeinden zuständig sind.
 
-27
+29
+30
 
 Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
+Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
+10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087).
 
 29
 
 131.217
-
-Art. 127
+Art. 126a31
 
 Kantonsverfassungen
+
+Gegenseitige Unterstützungspflicht
+
+Das Gesetz regelt die gegenseitige Unterstützungspflicht von Tagwen, Orts-, Schulund Fürsorgegemeinde.
+Art. 127
 
 Kirchgemeinde
 
@@ -1953,7 +1975,9 @@ c.
 mindestens zwei Rechnungsrevisoren oder eine Rechnungsprüfungskommission, bestehend aus dem Präsidenten und mindestens zwei Mitgliedern, die
 alle nicht der Vorsteherschaft angehören dürfen.
 
-2 In der Ortsgemeinde bildet der Gemeinderat die Vorsteherschaft, in der Schulgemeinde der Schulrat, in der Fürsorgegemeinde der Fürsorgerat und in der Kirchgemeinde der Kirchenrat.
+2 In der Ortsgemeinde bildet der Gemeinderat die Vorsteherschaft, in der Schul-
+
+gemeinde der Schulrat, in der Fürsorgegemeinde der Fürsorgerat und in der Kirchgemeinde der Kirchenrat.
 3 Die Ortsgemeinde bestellt eine Vormundschaftsbehörde (Waisenamt), bestehend
 
 aus dem Präsidenten und mindestens vier Mitgliedern. Durch die Gemeindeordnung
@@ -1968,6 +1992,18 @@ Antragsrecht
 Stimmberechtigte hat das Recht, der Vorsteherschaft jederzeit Anträge
 zuhanden der Gemeindeversammlung über Gegenstände einzureichen, die in deren
 Zuständigkeit fallen.
+
+31
+
+30
+
+Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom
+10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2, 2003 8087).
+
+131.217
+
+Glarus
+
 2 Das Gesetz regelt die Zulässigkeit, die Form und das Verfahren der Behandlung
 
 der Anträge.
@@ -1978,20 +2014,12 @@ Gemeindeversammlung, Urnenwahl und Urnenabstimmung
 1 Die Stimmberechtigten üben das Stimmrecht an der Gemeindeversammlung aus;
 
 diese tritt nach Bedarf, jährlich aber mindestens einmal, zusammen.
-2 Eine ausserordentliche Gemeindeversammlung findet statt, wenn die Vorsteherschaft es beschliesst oder wenn es von einem Zehntel der Stimmberechtigten, min-
+2 Eine ausserordentliche Gemeindeversammlung findet statt, wenn die Vorsteher-
 
-30
-
-131.217
-
-Glarus
-
-destens aber von zehn Stimmberechtigten, unter Angabe der zu behandelnden
-Geschäfte verlangt wird.
+schaft es beschliesst oder wenn es von einem Zehntel der Stimmberechtigten, mindestens aber von zehn Stimmberechtigten, unter Angabe der zu behandelnden Geschäfte verlangt wird.
 3 für bestimmte Angelegenheiten können Gesetz oder Gemeindeordnung die Urnen-
 
-wahl oder Urnenabstimmung vorsehen. Die Gemeindeversammlung kann ausnahmsweise auch in andern fällen die Urnenwahl oder die Urnenabstimmung
-beschliessen.
+wahl oder Urnenabstimmung vorsehen. Die Gemeindeversammlung kann ausnahmsweise auch in andern fällen die Urnenwahl oder die Urnenabstimmung beschliessen.
 4 Der Gemeindepräsident und die Mitglieder des Gemeinderates der Ortsgemeinde
 
 werden an der Urne nach dem Mehrheitswahlverfahren gewählt.
@@ -2008,16 +2036,18 @@ b.
 
 die Wahl der Rechnungsrevisoren oder der Rechnungsprüfungskommission;
 
-c.28 die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten,
+c.32 die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten,
 soweit diese nicht der Vorsteherschaft übertragen ist;
+
+32
+
 d.
 
 den Erlass der Gemeindeordnung;
 
 e.
 
-den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht in
-bestimmten Angelegenheiten der Vorsteherschaft übertragen ist;
+den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht in bestimmten Angelegenheiten der Vorsteherschaft übertragen ist;
 
 f.
 
@@ -2041,25 +2071,21 @@ k.
 Beschlüsse über die Vereinigung oder Auflösung der Gemeinde und über
 Grenzänderungen;
 
-l.
-
-Beschlüsse über die Mitgliedschaft in Zweckverbänden, über die Genehmigung und Änderung des Gründungsvertrags und des Organisationsstatuts
-sowie über den Abschluss weiterer Verträge;
-
-m. weitere ihnen von der Vorsteherschaft vorgelegte Beschlüsse.
-
-28
-
 Angenommen an der Landsgemeinde vom 5. Mai 2002. Gewährleistungsbeschluss vom
 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3 3388).
 
 31
 
 131.217
-
-Art. 13229
+l.
 
 Kantonsverfassungen
+
+Beschlüsse über die Mitgliedschaft in Zweckverbänden, über die Genehmigung und Änderung des Gründungsvertrags und des Organisationsstatuts
+sowie über den Abschluss weiterer Verträge;
+
+m. weitere ihnen von der Vorsteherschaft vorgelegte Beschlüsse.
+Art. 13233
 
 Stillschweigende Beschlussfassung
 
@@ -2085,9 +2111,10 @@ Beschlüsse nach Artikel 131 Buchstabe h bis zu einem bestimmten Betrag;
 
 c.
 
-den Abschluss bestimmter Verträge nach Artikel 131 Buchstabe l.30
+den Abschluss bestimmter Verträge nach Artikel 131 Buchstabe l.34
 
 2 Diese Erlasse und Beschlüsse unterstehen dem fakultativen Referendum. Es ist
+
 zustandegekommen, wenn innert 14 Tagen nach deren Veröffentlichung mindestens
 ein Zehntel der Stimmberechtigten, jedoch mindestens zehn Stimmberechtigte, verlangen, dass der Erlass oder Beschluss der nächsten Gemeindeversammlung als
 Antrag zur Abstimmung vorgelegt wird.
@@ -2102,8 +2129,8 @@ nen bedürfen der Zustimmung des Regierungsrates.
 das Gesetz nichts anderes vorsieht.
 3 Sie stehen unter der Aufsicht des Regierungsrates.
 
-29
-30
+33
+34
 
 32
 
@@ -2142,9 +2169,12 @@ Kirchgemeinden zum Staat wird durch die Gesetzgebung geregelt.
 2 Die Kirchen ordnen ihre innern Angelegenheiten selbst. Das Stimm- und Wahl-
 
 recht in kirchlichen Angelegenheiten wird durch die Kirchenverfassung geregelt.
-3 Die Verfassung einer öffentlich-rechtlich anerkannten Religionsgemeinschaft
+3 Die
+
+Verfassung einer öffentlich-rechtlich anerkannten Religionsgemeinschaft
 bedarf der Genehmigung des Landrates; diese wird erteilt, wenn nicht Bundesrecht
 oder kantonales Recht verletzt ist.
+
 4 Gegen
 
 Verfügungen, Beschlüsse und Erlasse der Kirchenbehörden kann nach
@@ -2158,11 +2188,12 @@ Art. 137
 
 Steuern und Beiträge
 
-1 Die
+1 Die öffentlich-rechtlich anerkannten Kirchen und ihre Kirchgemeinden sind be-
 
-öffentlich-rechtlich anerkannten Kirchen und ihre Kirchgemeinden sind
-berechtigt, nach Gesetz Steuern zu erheben.
-2 Der Kanton und die Gemeinden können die überkonfessionellen öffentlichen
+rechtigt, nach Gesetz Steuern zu erheben.
+2 Der
+
+Kanton und die Gemeinden können die überkonfessionellen öffentlichen
 Arbeiten der Kirchen mit Beiträgen unterstützen.
 
 Achtes Kapitel: Revision der Kantonsverfassung
@@ -2175,15 +2206,15 @@ Voraussetzungen
 3 Jeder Stimmberechtigte sowie die Gemeinden und ihre Vorsteherschaften haben
 
 das Recht, zuhanden der Landsgemeinde Memorialsanträge auf Revision der Kantonsverfassung zu stellen.
-
 33
 
 131.217
 
 Kantonsverfassungen
 
-4 Der Memorialsantrag auf eine Totalrevision ist in der Form der allgemeinen Anregung zu stellen.
+4 Der Memorialsantrag auf eine Totalrevision ist in der Form der allgemeinen Anre-
 
+gung zu stellen.
 Art. 139
 
 Teilrevision
@@ -2192,8 +2223,8 @@ Teilrevision
 
 menhängende Abschnitte der Verfassung betreffen.
 2 Werden mehrere, sachlich verschiedene Materien zur Revision vorgeschlagen, so
-bildet jede Materie Gegenstand einer besondern Revision.
 
+bildet jede Materie Gegenstand einer besondern Revision.
 Art. 140
 
 Totalrevision
@@ -2203,8 +2234,11 @@ Totalrevision
 Landsgemeinde vor der Durchführung entscheiden, ob darauf eingetreten werden
 soll oder nicht.
 2 Über den Entwurf der totalrevidierten Verfassung befindet die Landsgemeinde
+
 grundsätzlich nach dem für die Gesetzgebung vorgesehenen Verfahren. Abänderungsanträge gegenüber dem Entwurf des Landrates sind aber als formulierte Memorialsanträge zu einzelnen Artikeln zu stellen und zu behandeln. Abänderungsanträge an der Landsgemeinde sind nur zulässig, soweit sie zu einem gestellten Memorialsantrag in unmittelbarem Zusammenhang stehen.
-3 Wird der Entwurf abgelehnt, so hat die Landsgemeinde anschliessend zu entscheiden, ob die Revision fortzusetzen ist.
+3 Wird der Entwurf abgelehnt, so hat die Landsgemeinde anschliessend zu entschei-
+
+den, ob die Revision fortzusetzen ist.
 
 Neuntes Kapitel: Schlussbestimmungen
 Art. 141
@@ -2217,7 +2251,9 @@ Art. 142
 Aufhebung bisherigen Rechts
 
 1 Die Verfassung des Kantons Glarus vom 22. Mai 1887 ist aufgehoben.
-2 Bestimmungen des bisherigen Rechts, die der vorliegenden Verfassung widersprechen, sind aufgehoben.
+2 Bestimmungen des bisherigen Rechts, die der vorliegenden Verfassung widerspre-
+
+chen, sind aufgehoben.
 3 Vorbehalten bleiben die folgenden Artikel.
 
 Art. 143
@@ -2228,9 +2264,8 @@ Beschränkte Weitergeltung
 
 ren oder von einer nicht mehr zuständigen Behörde erlassen worden sind, bleiben bis
 zu ihrer Änderung oder Aufhebung in Kraft.
-2 Dasselbe gilt für Vereinbarungen
+2 Dasselbe gilt für Vereinbarungen oder Planungen, die nach einem nicht mehr
 
-oder Planungen, die nach einem nicht mehr
 zulässigen Verfahren c der von einer nicht mehr zuständigen Behörde beschlossen
 worden sind.
 34
@@ -2256,6 +2291,7 @@ Kraft getreten ist.
 mit der Gesamterneuerungswahl des Regierungsrates im Jahre 1990. Die Amtsdauer
 der beiden Ständeräte läuft bis zur konstituierenden Sitzung nach der Gesamterneuerung des Nationalrates im Jahre 1995.
 4 Die bisherigen Bestimmungen über die Gerichtsorganisation, insbesondere über
+
 die Vermittlung, das Zivil- und das Augenscheingericht sowie über das Kriminalund das Polizeigericht, gelten bis zur gesetzlichen Neuordnung.
 5 Artikel 78 Absatz 4 gilt erstmals für den Ablauf der Amtsdauer 1986–1990.
 
@@ -2535,7 +2571,6 @@ Finanzordnung
 39
 
 131.217
-
 Fraktionen 84
 Fürsorgerat 128
 Gebäudeversicherung 48
@@ -2563,13 +2598,14 @@ Gemeinden
 – stillschweigende Beschlussfassung 132
 – Stimm- und Wahlrecht 57, 129–132
 – Tagwen 123, 124
+– Unterstützungspflicht 126a
 – Voranschlag 131
 – Vormundschaftsbehörde 128
 – Wahlen 130, 131
 – Zusammenarbeit 117
 – Zweckverbände s. dort
 Gerichte
-– Jugendstrafrechtspflege 110, 112
+– Jugendstrafrechtspflege 110
 – Kantonsgericht 108
 – Obergericht 112
 – Schiedsgerichtsurteile 109
@@ -2591,23 +2627,20 @@ Gewässer s. Bauwesen
 Glaubens- und Gewissensfreiheit 6
 Grundrechte 2ff.
 – Einschränkung 2
-– Geltung 2
 
 40
 
 Kantonsverfassungen
 
+– Geltung 2
 – Verhältnismässigkeit 2, 17
 Haftung s. Staat
 Hausdurchsuchung 16
 Information 80
-Jugendamt 110
-Jugendanwalt
+Jugendanwaltschaft
 – Strafrechtspflege 110
 – Wahl 88
 Jugendarbeit 40
-Jugendgericht 110
-– Wahl 88
 Kantonalbank 49, 91
 Kantonsbürgerrecht s. Bürgerrecht
 Kantonsspital 33
@@ -2648,11 +2681,11 @@ Landesstatthalter
 – Stellung 96
 – Unvereinbarkeiten 75
 – Wahl 68, 97
+Landrat
+– Amtsdauer und Wiederwahl 78, 83
 
 Glarus
 
-Landrat
-– Amtsdauer und Wiederwahl 78, 83
 – Büro 83
 – Finanzbefugnisse 90
 – Informationsrechte 86a
@@ -2704,11 +2737,10 @@ Politische Rechte
 – Memorialsantrag 58, 59
 – Petitionsrecht 60
 – Referendum 133
-
-131.217
-
 – Stimmrecht 56, 57, 130, 132
 – Wahlrecht 57
+
+131.217
 Ratsschreiber 103
 Raumplanung 23
 Rechtsetzung s.
@@ -2760,13 +2792,12 @@ Schul- und Bildungswesen
 – Kantonsschule 37
 – Kindergärten und -horte 38
 – Musikunterricht 37
+– Privatschulen 36
+– Schulgemeinde 125, 126a, 128
 
 41
 
 131.217
-
-– Privatschulen 36
-– Schulgemeinde 125, 128
 – Schulpflicht 35
 – Sonderschulen 39
 – Stipendien 37
@@ -2826,8 +2857,11 @@ Strassen s. Bauwesen
 Tagwen 123
 – Aufgaben 124
 – Bürgerrecht 20
+– Unterstützungspflichten 126a
 Truppenaufgebote 91
 Umweltschutz 22
+Unterstützungspflichten, gegenseitige
+126a
 Unterrichts- und Lehrfreiheit 11
 Unvereinbarkeiten 75, 94
 Vereins- und Versammlungsfreiheit 12
