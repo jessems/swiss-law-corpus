@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040501-it-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20041201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20041201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 29 gennaio 1997 (Stato 23 marzo 2004)
+del 29 gennaio 1997 (Stato 30 novembre 2004)
 
 Il Consiglio federale svizzero,
 visto il decreto del 9 ottobre 1981 sulle preferenze tariffali1,
@@ -28,12 +28,14 @@ Oggetto e campo di applicazione
 1 Per i prodotti originari provenienti da Paesi in sviluppo giusta l’allegato 2 vengono
 
 applicate le aliquote di dazio preferenziali giusta l’allegato 1.
-2 Ai prodotti dei Paesi in sviluppo meno progrediti menzionati nell’allegato 2, par-
+2 Ai
 
-te 2 (PMP), si applicano le aliquote di dazio preferenziali di cui nell’allegato 3. Se
-per determinate voci di tariffa le aliquote dell’allegato 1 sono superiori a quelle
+prodotti dei Paesi in sviluppo meno progrediti menzionati nell’allegato 2,
+parte 2 (PMP), si applicano le aliquote di dazio preferenziali di cui nell’allegato 3.
+Se per determinate voci di tariffa le aliquote dell’allegato 1 sono superiori a quelle
 dell’allegato 3, per la corrispondente voce di tariffa sussiste l’attuale preferenza
 fissata nell’allegato 1.2
+
 3 ...3
 
 Art. 24
@@ -194,7 +196,8 @@ Abrogazione e modifica del diritto vigente
 
 1. L’ordinanza del 26 maggio 198212 concernente le aliquote di dazio preferenziali a
 favore dei Paesi in sviluppo è abrogata.
-2. L’ordinanza del 18 ottobre 199513 concernente i contributi all’esportazione di prodotti agricoli trasformati è modificata come segue:
+2. L’ordinanza del 18 ottobre 199513 concernente i contributi all’esportazione di
+prodotti agricoli trasformati è modificata come segue:
 Art. 1 cpv. 2
 ...
 
@@ -331,9 +334,9 @@ Seychelles
 
 Aggiornato giusta il n. I dell’O del 28 set. 1998 (RU 1998 2679), il n. I dell’O del
 14 giu. 1999 (RU 1999 1694), il n. I dell’O del 5 ott. 1998 (RU 1999 3584), il n. II dell’O
-del 31 gen. 2001 (RU 2001 720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380),
-il n. III 2 dell’O del 15 giugno 2001 (RU 2002 740) e il n. II dell’O del 5 mar. 2004, in
-vigore, per il ritiro di Malta, dal 1° mag. 2004 (2004 1427).
+del 31 gen. 2001 (RU 2001 720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380), il n. III
+2 dell’O del 15 giugno 2001 (RU 2002 740), il n. II dell’O del 5 mar. 2004 (2004 1427) e
+il n. I dell’O del 28 apr. 2004, in vigore dal 1° dic. 2004 (RU 2004 4707).
 
 632.911
 
@@ -395,7 +398,6 @@ Barbados
 Belize
 Bolivia
 Brasiled)
-Cile
 Colombia
 Costa Rica
 Cuba
@@ -406,9 +408,9 @@ El Salvador
 Georgia del Sud e Isole Sandwich
 Giamaica
 Grenada
+Guatemala
 18
 
-Guatemala
 Guyana
 Haiti
 Honduras
