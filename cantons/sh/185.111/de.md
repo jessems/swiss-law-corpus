@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "185.111"
 title: "Reglement der Verwaltungskommission zum Dekret über die Kantonale Pensionskasse Schaffhausen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/73695/de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/73697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14588"
 format: "pdf"
 ---
@@ -53,13 +53,13 @@ Besoldung
 33
 34
 35
-50
-51
-52
-53
-54
-55
-56
+36
+37
+38
+39
+40
+41
+42
 
 1
 8
@@ -75,21 +75,14 @@ Besoldung
 98
 110
 122
-420
-450
-482
-515
-549
-585
-623
+135
+149
+164
+179
+195
+212
+229
 
-36
-37
-38
-39
-40
-41
-42
 43
 44
 45
@@ -97,6 +90,13 @@ Besoldung
 47
 48
 49
+50
+51
+52
+53
+54
+55
+56
 57
 58
 59
@@ -105,13 +105,6 @@ Besoldung
 62
 63
 
-135
-149
-164
-179
-195
-212
-229
 248
 268
 287
@@ -119,6 +112,13 @@ Besoldung
 334
 361
 390
+420
+450
+482
+515
+549
+585
+623
 661
 701
 743
@@ -136,7 +136,7 @@ berechnet.
 Das maximale Eintrittsgeld (nach § 22 Abs. 2) ist so zu berechnen, dass das Altersguthaben am Ende des Eintrittsjahres den Richtwert nach Ziff.
 1 erreicht.
 3.
-Das Alterssparkonto (§ 26 Abs. 1) wird mit einem Satz von jährlich 2.25 % verzinst. Der Zins wird am Ende des Jahres zum Kapital geschlagen.
+Das Alterssparkonto (§ 26 Abs. 1) wird mit einem Satz von jährlich 2.50 % verzinst. Der Zins wird am Ende des Jahres zum Kapital geschlagen.
 10)
 
 4. 6)
@@ -203,7 +203,7 @@ Abzug in Prozent der
 
 6. 8)
 6a. 9)
-Die Mitglieder und die Arbeitgeber leisten (siehe § 16 Abs.4) folgende Prämien in Prozenten der versicherten Besoldung:
+Die Mitglieder und die Arbeitgeber leisten (siehe § 16 Abs. 4) folgende Prämien in Prozenten der versicherten Besoldung:
 Massgebliches
 Alter
 
@@ -319,11 +319,10 @@ Totalbeitrag
 
 6b. 9)
 Am Ende des Kalenderjahres oder bei Beendigung der Versicherungspflicht werden dem Alterssparkonto fol
+(siehe § 26 Abs. 3) gutgeschrieben:
+Massgebliches Alter
 
 gende Altersgutschriften
-
-(siehe § 26 Abs.3) gutgeschrieben:
-Massgebliches Alter
 
 Jährliche Altersgutschriften in
 Prozenten der versicherten Besoldung
@@ -442,6 +441,16 @@ in %
 3 Die Extragutschrift wird in 24 monatlichen Raten ab April 2002 gutgeschrieben. Die Höhe einer Rate wird mit dem Zinssatz des
 
 Altersguthabens berechnet. Im Versicherungsfall werden alle noch ausstehenden Raten sofort gutgeschrieben.
+6d. 11)
+Die Mitglieder und die Arbeitgeber leisten (siehe § 4 Abs. 4) folgende Sonderprämien in Prozenten der versicherten Besoldung:
+Mitglied
+
+Arbeitgeber
+
+1.00
+
+1.50
+
 7.
 1 Dieses Reglement tritt am 1. Januar 1995 in Kraft.
 2 Es ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
@@ -462,5 +471,7 @@ in Kraft getreten am 1. April 2002 (Amtsblatt 2002, S. 544).
 2002, in Kraft getreten am 1. April 2002 (Amtsblatt 2002, S. 544).
 9) Fassung gemäss Beschluss der Verwaltungskommission vom 21. August
 2003, in Kraft getreten am 1. Januar 2004 (Amtsblatt 2003, S. 1579).
-10) Fassung gemäss Beschluss der Verwaltungskommission vom 29. Oktober
-2003, in Kraft getreten am 1. Januar 2004 (Amtsblatt 2003, S. 1579).
+10) Fassung gemäss Beschluss der Verwaltungskommission vom 17. Dezember
+2004, in Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1949).
+11) Eingefügt durch Beschluss der Verwaltungskommission vom 17. Dezember
+2004, in Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1949).
