@@ -4,15 +4,15 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2002-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20020320/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20020320-it-pdf-a.pdf"
+version: "2002-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20020809/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20020809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209.2
 Ordinanza
 che istituisce provvedimenti nei confronti dello Zimbabwe
-del 19 marzo 2002 (Stato 7 maggio 2002)
+del 19 marzo 2002 (Stato 27 agosto 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -326,93 +326,263 @@ trinitrofenilmetilnitrammina (tetrile)
 
 Commercio con l’estero
 
-Allegato 2
+Allegato 29
 (art. 2 cpv. 1 e 2 nonché art. 4 cpv. 1)
 
-Elenco delle persone interessate dalle sanzioni finanziarie e dal
-divieto di entrata e transito in Svizzera
-1. Mugabe Robert Gabriel
-
-Presidente, nato il 21.2.1924 a Kutama
-
-2. Utete Charles
-
-Capogabinetto, nato il 30.10.1938
-
-3. Mnangagwa Emmerson
-
-Portavoce del Parlamento, nato il 15.9.1946
-
-4. Nkomo John
-
-Ministro degli interni, nato il 22.8.1934
-
-5. Goche Nicholas
-
-Ministro della sicurezza, nato l’1.8.1946
-
-6. Manyika Elliot
-
-Ministro della gioventù, nato il 30.7.1955
-
+Elenco delle persone interessate dalle sanzioni finanziarie
+e dal divieto di entrata e transito in Svizzera
+1. Mugabe, Robert Gabriel
+2. Utete, Charles
+3. Mnangagwa, Emmerson
+4. Nkomo, John
+5. Goche, Nicholas
+6. Manyika, Elliot
 7. Moyo Jonathan
+8. Charamba, George
+9. Chinamasa, Patrick
+10. Made, Joseph
+11. Chombo, Ignatius
+12. Mudenge, Stan
+13. Chiwewe, Willard
+14. Zvinavashe, Vitalis
+15. Chiwenga, Constantine
+16. Shiri, Perence
+17. Chihuri, Augustine
+18. Muzonzini, Elisha
+19. Rimonte, Paradzai
 
-Ministro dell’informazione, nato il 12.1.1957
-
-8. Charamba George
-
-Segretario permanente e portavoce del ministro
-dell’informazione
-
-9. Chinamasa Patrick
-
-Ministro della giustizia, nato il 25.1.1947
-
-10. Made Joseph
-
-Ministro dell’agricoltura, nato il 21.11.1954
-
-11. Chombo Ignatius
-
-Ministro degli enti locali, nato l’1.8.1952
-
-12. Mudenge Stan
-
-Ministro degli affari esteri, nato il 17.12.1941, Riserva di
-Zimutu
-
-13. Chiwewe Willard
-
-Segretario principale del ministero degli affari esteri, nato il
-19.3.1949
-
-14. Zvinavashe Vitalis
-
-Generale (CSM), nato nel 1943
-
-15. Chiwenga Constantine
-
-Luogotenente generale (Esercito), nato il 25.8.1956
-
-16. Shiri Perence
-
-Generale (Forze aeree), nato l’1.11.1955
-
-17. Chihuri Augustine
-
-Commissario (Polizia), nato il 10.3.1953
-
-18. Muzonzini Elisha
-
-Brigadiere generale (Servizi d’informazione), nato il
-24.6.1957
-
-19. Zimonte Paradzai
-
-Direttore penitenziario
-
-20. Sekeramayi Sidney
-
-Ministro della difesa, nato il 30.3.1944
+9
 
 8
+
+Presidente, data di nascita 21.2.1924, Kutama
+Capo di gabinetto, data di nascita 30.10.1938
+Portavoce del parlamento,
+data di nascita 15.9.1946
+Ministro degli affari interni,
+data di nascita 22.8.1934
+Ministro della sicurezza,
+data di nascita 1.8.1946
+Ministro della gioventù,
+data di nascita 30.7.1955
+Ministro dell’informazione,
+data di nascita 12.1.1957
+Segretario permanente e portavoce
+del ministro dell’informazione
+Ministro della giustizia,
+data di nascita 25.1.1947
+Ministro dell’agricoltura,
+data di nascita 21.11.1954
+Ministro degli enti locali,
+data di nascita 1.8.1952
+Ministro degli affari esteri,
+data di nascita 17.12.1941, Riserva di Zimutu
+Primo segretario del ministero degli affari
+esteri, data di nascita 19.3.1949
+Generale (CSM), nato nel 1943
+Luogotenente generale (esercito),
+data di nascita 25.8.1956
+Generale (forze aeree),
+data di nascita 1.11.1955
+Commissario (polizia),
+data di nascita 10.3.1953
+Brigadiere generale (servizi d’informazione),
+data di nascita 24.6.1957
+Direttore penitenziario
+
+Nuovo testo giusta il n. I dell’O del DFE del 7 ago. 2002 (RU 2002 2682).
+
+Provvedimenti nei confronti dello Zimbabwe
+
+20. Sekeramayi, Sidney
+21. Muzenda, Simon Vengesai
+22. Msika, Joseph
+23. Makoni, Simbarashe
+24. Murerwa, Herbert
+25. Mujuru, Joyce
+26. Moyo, July
+
+27. Chigwedere, Aeneas
+28. Stamps, Timothy
+29. Mobeshora, Swithun
+30. Chindori-Chininga, Edward
+31. Nhema, Francis
+32. Mumbengegwi, Samuel
+33. Nyoni, Sithembiso
+34. Muchena, Olivia
+
+35. Buka, Flora
+
+36. Dabengwa, Dumiso
+37. Mujuru, Solomon
+38. Nkomo, Stephen
+39. Mugabe, Sabina
+40. Muzenda, Tsitsi
+
+946.209.2
+
+Ministro della difesa,
+data di nascita 30.3.1944
+Vicepresidente, data di nascita 28.10.1922
+Vicepresidente, data di nascita 6.12.1923
+Ministro delle finanze,
+data di nascita 22.3.1950
+Ministro dell’industria e del commercio
+internazionale, data di nascita 31.7.1941
+Ministro delle risorse rurali e idriche,
+data di nascita 15.4.1955
+Ministro della funzione pubblica,
+del lavoro e della previdenza sociale,
+data di nascita 7.5.1950
+Ministro dell’istruzione, dello sport
+e della cultura, data di nascita 25.11.1939
+Ministro della salute e dell’infanzia,
+data di nascita 15.10.1936
+Ministro dei trasporti e delle
+telecomunicazioni, data di nascita 20.8.1945
+Ministro delle attività minerarie e dell’energia,
+data di nascita 14.3.1955
+Ministro dell’ambiente e del turismo,
+data di nascita 17.4.1959
+Ministro dell’istruzione superiore e della
+tecnologia,data di nascita 23.10.1942
+Ministro aggiunto del settore informale,
+data di nascita 20.9.1949
+Ministro aggiunto presso l’ufficio del
+vicepresidente Msika, data di nascita
+18.8.1946
+Ministro aggiunto presso l’ufficio del
+vicepresidente Muzenda, data di nascita
+25.2.1968
+Alto funzionario del comitato,
+data di nascita 1939
+Alto funzionario del comitato,
+data di nascita 1949
+Alto funzionario del comitato,
+data di nascita 1925
+Alto funzionario del comitato,
+data di nascita 14.10.1934
+Alto funzionario del comitato
+
+9
+
+946.209.2
+
+41. Karimanzira, David
+42. Mutasa, Didymus
+43. Shamuyarira, Nathan
+44. Tungamirai, Josiah
+45. Ndlovu, Naison
+46. Hove, Richard
+47. Muchinguri, Oppah
+48. Masuku, Angeline
+49. Sikhosana, Absolom
+50. Lesabe, Thenjiwe
+51. Chikowore, Enos
+52. Kuruneri, Christopher
+53. Ncube, Abedinico
+54. Mohadi, Kembo
+
+55. Shumba, Isaiah
+56. Parirenyatwa, David
+57. Mangwana, Paul
+
+58. Mushohwe, Christopher
+59. Mahofa, Shuvai
+
+60. Gumbo, Rugare
+
+10
+
+Commercio con l’estero
+
+Segretario per le finanze,
+data di nascita 25.5.1947
+Segretario per le relazioni esterne,
+data di nascita 27.7.1935
+Segretario per l’informazione e la propaganda,
+data di nascita 29.9.1928
+Segretario per l’occupazione
+e l’indigenizzazione, data di nascita 8.10.1948
+Segretario per la produzione ed il lavoro,
+data di nascita 22.10.1930
+Segretario per le questioni economiche,
+data di nascita 1935
+Segretario per le pari opportunità
+e la cultura, data di nascita 14.12.1958
+Segretario per il benessere delle persone
+disabili e svantaggiate
+Segretario per la gioventù
+Segretario per la condizione femminile,
+data di nascita 1933
+Segretario per i terreni e i nuovi insediamenti,
+data di nascita 1936
+Viceministro delle finanze e dello sviluppo
+economico, data di nascita 4.4.1949
+Viceministro degli affari esteri,
+data di nascita 13.10.1954
+Viceministro degli enti locali, dei lavori
+pubblici e dell’edilizia popolare,
+data di nascita 15.11.1949
+Viceministro dell’istruzione, dello sport
+e della cultura, data di nascita 3.1.1949
+Viceministro della sanità e dell’infanzia,
+data di nascita 2.8.1950
+Viceministro della giustizia, delle questioni
+giuridiche e parlamentari,
+data di nascita 10.8.1961
+Viceministro dei trasporti e delle
+telecomunicazioni, data di nascita 6.2.1954
+Viceministro della formazione giovanile, delle
+pari opportunità e dell’occupazione,
+data di nascita 4.4.1941
+Viceministro degli affari interni,
+data di nascita 8.3.1940
+
+Provvedimenti nei confronti dello Zimbabwe
+
+61. Mangwende, Witness
+62. Tawengwa, Solomon
+63. Ndlovu, Sikhanyiso
+64. Mpofu, Obert
+65. Moyo, Simon Khaya
+66. Malinga, Joshua
+67. Madzongwe, Edna
+68. Sakupwanya, Stanley
+69. Pote, S M
+70. Kasukuwere, Saviour
+71. Mathuthu T
+72. Mugabe, Grace
+
+946.209.2
+
+Vicesegretario per l’amministrazione,
+data di nascita 1946
+Vicesegretario per le finanze
+Vicesegretario per il commissariato,
+data di nascita 20.9.1949
+Vicesegretario per la sicurezza nazionale,
+data di nascita 12.10.1951
+Vicesegretario per le questioni giuridiche,
+data di nascita 1945
+Vicesegretario per le persone disabili
+e svantaggiate
+Vicesegretario per la produzione ed il lavoro,
+data di nascita 11.7.1943
+Vicesegretario per la sanità e l’infanzia
+Vicesegretario per le pari opportunità
+e la cultura
+Vicesegretario per la gioventù,
+data di nascita 23.10.1970
+Vicesegretario per i trasporti e la previdenza
+sociale
+Moglie di Robert Mugabe,
+data di nascita 23.7.1965
+
+11
+
+946.209.2
+
+12
+
+Commercio con l’estero

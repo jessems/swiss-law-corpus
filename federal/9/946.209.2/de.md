@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2002-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20020320/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20020320-de-pdf-a.pdf"
+version: "2002-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20020809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20020809-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 7. Mai 2002)
+vom 19. März 2002 (Stand am 27. August 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -374,135 +374,239 @@ und Technologie, die für die aufgeführten Ausrüstungen erforderlich ist.
 
 Aussenhandel
 
-Anhang 2
+Anhang 29
 (Art. 2 Abs. 1 und 2 sowie Art. 4 Abs. 1)
 
 Liste der Personen, gegen die sich die Finanzsanktionen
 und Reiserestriktionen richten
-1.
+1. Mugabe, Robert Gabriel
+2. Utete, Charles
+3. Mnangagwa, Emmerson
+4. Nkomo, John
+5. Goche, Nicholas
+6. Manyika Elliot
+7. Moyo, Jonathan
+8. Charamba, George
+9. Chinamasa, Patrick
+10. Made, Joseph
+11. Chombo, Ignatius
+12. Mudenge, Stan
+13. Chiwewe, Willard
+14. Zvinavashe, Vitalis
+15. Chiwenga, Constantine
+16. Shiri, Perence
+17. Chihuri, Augustine
+18. Muzonzini, Elisha
+19. Zimonte, Paradzai
+20. Sekeramayi, Sidney
+21. Muzenda, Simon Vengesai
+22. Msika, Joseph
+23. Makoni, Simbarashe
+24. Murerwa, Herbert
+25. Mujuru, Joyce
 
-Mugabe Robert Gabriel
-
-2.
-
-Utete Charles
-
-Kabinettschef, geb. 30.10.1938
-
-3.
-
-Mnangagwa Emmerson
-
-Parlamentssprecher, geb. 15.9.1946
-
-4.
-
-Nkomo John
-
-Minister für Inneres, geb. 22.8.1934
-
-5.
-
-Goche Nicholas
-
-Minister für Sicherheit, geb. 1.8.1946
-
-6.
-
-Manyika Elliot
-
-Minister für Jugend, geb. 30.7.1955
-
-7.
-
-Moyo Jonathan
-
-Minister für Information, geb. 12.1.1957
-
-8.
-
-Charamba George
-
-Ständiger Sekretär und Sprecher des Ministers
-für Information
-
-9.
-
-Chinamasa Patrick
-
-Minister für Justiz, geb. 25.1.1947
-
-10.
-
-Made Joseph
-
-Minister für Landwirtschaft, geb. 21.11.1954
-
-11.
-
-Chombo Ignatius
-
-Minister für Kommunalverwaltung,
-geb. 1.8.1952
-
-12.
-
-Mudenge Stan
-
-Aussenminister, geb. 17.12.1941, Zimutu
-Reserve
-
-13.
-
-Chiwewe Willard
-
-Erster Sekretär im Aussenministerium,
-geb. 19.3.1949
-
-14.
-
-Zvinavashe Vitalis
-
-General (CDS), geb. 1943
-
-15.
-
-Chiwenga Constantine
-
-Generalleutnant der Landstreitkr.,
-geb. 25.8.1956
-
-16.
-
-Shiri Perence
-
-Generalleutnant der Luftwaffe, geb. 1.11.1955
-
-17.
-
-Chihuri Augustine
-
-Polizeichef, geb. 10.3.1953
-
-18.
-
-Muzonzini Elisha
-
-Brigadegeneral (Nachrichtendienst),
-geb. 24.6.1957
-
-19.
-
-Zimonte Paradzai
-
-Leiter der Strafvollzugsanstalten
-
-20.
-
-Sekeramayi Sidney
-
-Minister für Verteidigung, geb. 30.3.1944
+9
 
 8
 
 Präsident, geb. 21.2.1924, Kutama
+Kabinettschef, geb. 30.10.1938
+Parlamentssprecher, geb. 15.9.1946
+Minister für Inneres, geb. 22.8.1934
+Minister für Sicherheit, geb. 1.8.1946
+Minister für Jugend, geb. 30.7.1955
+Minister für Information, geb. 12.1.1957
+Ständiger Sekretär und Sprecher des Ministers
+für Infomation
+Minister für Justiz, geb. 25.1.1947
+Minister für Landwirtschaft, geb. 21.11.1954
+Minister für Kommunalverwaltung,
+geb. 1.8.1952
+Aussenminister, geb. 17.12.1941,
+Zimutu Reserve
+Erster Sekretär im Aussenministerium,
+geb. 19.3.1949
+General (CDS), geb. 1943
+Generalleutnant der Landstreitkräfte,
+geb. 25.8.1956
+Generalleutnant der Luftwaffe, geb. 1.11.1955
+Polizeichef, geb. 10.3.1953
+Brigadegeneral (Nachrichtendienst),
+geb. 24.6.1957
+Leiter der Strafvollzugsanstalten
+Minister für Verteidigung, geb. 30.3.1944
+Vizepräsident, geb. 28.10.1922
+Vizepräsident, geb. 6.12.1923
+Finanzminister, geb. 22.3.1950
+Minister für Industrie und Internationalen
+Handel, geb. 31.7.1941
+Ministerin für Ländliche Ressourcen
+und Wasser, geb. 15.4.1955
+
+Fassung gemäss Ziff. I der V des EVD vom 7. Aug. 2002 (AS 2002 2682).
+
+Massnahmen gegenüber Simbabwe
+
+26. Moyo, July
+27. Chigwedere, Aeneas
+28. Stamps, Timothy
+29. Mobeshora, Swithun
+30. Chindori-Chininga, Edward
+31. Nhema, Francis
+32. Mumbengegwi, Samuel
+33. Nyoni, Sithembiso
+34. Muchena, Olivia
+35. Buka, Flora
+36. Dabengwa, Dumiso
+37. Mujuru, Solomon
+38. Nkomo, Stephen
+39. Mugabe, Sabina
+40. Muzenda, Tsitsi
+41. Karimanzira, David
+42. Mutasa, Didymus
+43. Shamuyarira, Nathan
+44. Tungamirai, Josiah
+45. Ndlovu, Naison
+46. Hove, Richard
+47. Muchinguri, Oppah
+48. Masuku, Angeline
+49. Sikhosana Absolom
+50. Lesabe, Thenjiwe
+
+946.209.2
+
+Minister für den öffentlichen Dienst, Arbeit
+und soziale Wohlfahrt, geb. 7.5.1950
+Minister für Bildung, Sport und Kultur,
+geb. 25.11.1939
+Minister für Gesundheitsfragen und Wohlfahrt
+der Kinder, geb. 15.10.1936
+Minister für Verkehr und Kommunikation,
+geb. 20.8.1945
+Minister für Bergbau und Energie,
+geb. 14.3.1955
+Minister für Umwelt und Tourismus,
+geb. 17.4.1959
+Minister für Hochschulbildung
+und Technologie, geb. 23.10.1942
+Staatsministerin, informeller Sektor,
+geb. 20.9.1949
+Staatsministerin im Amt des Vizepräsidenten
+Msika, geb. 18.8.1946
+Staatsministerin im Amt des Vizepräsidenten
+Muzenda, geb. 25.2.1968
+Hochrangiges Ausschussmitglied, geb. 1939
+Hochrangiges Ausschussmitglied, geb. 1949
+Hochrangiges Ausschussmitglied, geb. 1925
+Hochrangiges Ausschussmitglied,
+geb. 14.10.1934
+Hochrangiges Ausschussmitglied
+Sekretär für Finanzen, geb. 25.5.1947
+Sekretär für Aussenbeziehungen,
+geb. 27.7.1935
+Sekretär für Information und
+Öffentlichkeits-arbeit, geb. 29.9.1928
+Sekretär für Beschäftigung und
+Eingeborenen-förderung, geb. 8.10.1948
+Sekretär für Produktion und Arbeit,
+geb. 22.10.1930
+Sekretär für Wirtschaftsfragen, geb. 1935
+Sekretärin für Gleichstellungsfragen
+und Kultur, geb. 14.12.1958
+Sekretärin für Wohlfahrt behinderter
+und benachteiligter Personen
+Sekretär für Jugendfragen
+Sekretärin für Frauenfragen, geb. 1933
+
+9
+
+946.209.2
+
+51. Chikowore, Enos
+52. Kuruneri, Christopher
+53. Ncube, Abedinico
+54. Mohadi, Kembo
+
+55. Shumba, Isaiah
+56. Parirenyatwa, David
+
+57. Mangwana, Paul
+
+58. Mushohwe, Christopher
+59. Mahofa, Shuvai
+
+60. Gumbo, Rugare
+61. Mangwende, Witness
+62. Tawengwa, Solomon
+63. Ndlovu, Sikhanyiso
+64. Mpofu, Obert
+65. Moyo, Simon Khaya
+66. Malinga, Joshua
+67. Madzongwe, Edna
+68. Sakupwanya, Stanley
+69. Pote, S M
+70. Kasukuwere, Saviour
+
+10
+
+Aussenhandel
+
+Sekretär für Land und Wiederansiedlung,
+geb. 1936
+Stellvertretender Minister für Finanzen
+und Wirtschaftsentwicklung, geb. 4.4.1949
+Stellvertretender Minister für Auswärtige
+Angelegenheiten, geb. 13.10.1954
+Stellvertretender Minister für die Lokalverwaltungen, öffentliche Arbeiten und das
+nationale Wohnungswesen, geb. 15.11.1949
+Stellvertretender Minister für Bildung, Sport
+und Kultur, geb. 3.1.1949
+Stellvertretender Minister für
+Gesundheits-fragen und Wohlfahrt der Kinder,
+geb. 2.8.1950
+Stellvertretender Minister für Justiz-, Rechtsund Parlamentsangelegenheiten,
+geb. 10.8.1961
+Stellvertretender Minister für Verkehr
+und Kommunikation, geb. 6.2.1954
+Stellvertretende Ministerin für Jugendentwicklung, Gleichstellungsfragen und
+Schaffung von Arbeitsplätzen, geb. 4.4.1941
+Stellvertretender Minister für Inneres,
+geb. 8.3.1940
+Stellvertretender Sekretär für Verwaltung,
+geb. 1946
+Stellvertretender Sekretär für Finanzen
+Stellvertretender Sekretär für Kommissariat,
+geb. 20.9.1949
+Stellvertretender Sekretär für Nationale
+Sicherheit, geb. 12.10.1951
+Stellvertretender Sekretär
+für Rechts-angelegenheiten, geb. 1945
+Stellvertretender Sekretär für Behinderte
+und Benachteiligte
+Stellvertretende Sekretärin für Produktion
+und Arbeit, geb. 11.7.1943
+Stellvertretender Sekretär für
+Gesundheits-fragen und Wohlfahrt der Kinder
+Stellvertretende Sekretärin
+für Gleichstellungsfragen und Kultur
+Stellvertretender Sekretär für Jugendfragen,
+geb. 23.10.1970
+
+Massnahmen gegenüber Simbabwe
+
+71. Mathuthu T
+72. Mugabe, Grace
+
+946.209.2
+
+Stellvertretender Sekretär für Verkehr
+und soziale Wohlfahrt
+Ehefrau von Robert Mugabe, geb. 23.7.1965
+
+11
+
+946.209.2
+
+12
+
+Aussenhandel
