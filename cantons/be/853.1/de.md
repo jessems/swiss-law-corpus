@@ -1,0 +1,151 @@
+---
+jurisdiction: "BE"
+number: "853.1"
+title: "Gesetz über die Erhaltung von Wohnraum"
+lang: "de"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/103109/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19917"
+format: "pdf"
+---
+
+853.1
+9. September 1975
+
+Gesetz
+über die Erhaltung von Wohnraum
+Der Grosse Rat des Kantons Bern,
+auf Antrag des Regierungsrates,
+beschliesst:
+Art. 1
+Örtlicher Geltungsbereich
+1 Dieses Gesetz gilt in den Gemeinden, die sich ihm unterstellen.
+2 Den Unterstellungsbeschluss fasst die Gemeindebehörde, die nach der Zuständigkeitsordnung der
+
+Gemeinde zur Übernahme selbstgewählter Aufgaben zuständig ist. [Fassung vom 16. 3. 1998]
+3 ... [Aufgehoben am 16. 3. 1998]
+
+Art. 2 [Fassung vom 16. 3. 1998]
+Zeitlicher Geltungsbereich, Verfahren
+1 Die Gemeinden können sich ganz oder nur für ein Teilgebiet dem Gesetz unterstellen, wenn im
+
+Verhältnis zur Nachfrage und zur Zahl der Arbeitsplätze kein ausgewogenes Wohnungsangebot besteht.
+2 Die Unterstellung gilt für die Dauer von längstens fünf Jahren und kann jeweils um zwei Jahre verlängert
+
+werden.
+3 Die Gemeinde hebt die Unterstellung auf, wenn sich die Verhältnisse wesentlich verbessert haben und
+
+die Anwendung der in diesem Gesetz vorgesehenen Einschränkungen als nicht mehr zweckmässig
+erscheint.
+Art. 3
+... [Aufgehoben am 16. 3. 1998]
+Art. 4
+Bewilligung
+a Grundsatz
+1 Abbruch, Zweckänderung und wesentliche bauliche Umwandlung von Wohnungen sind nur mit
+
+behördlicher Bewilligung gestattet;
+2 Die Bewilligung ist zu erteilen, wenn das Interesse des Grundeigentümers gegenüber dem allgemeinen
+
+Interesse am Weiterbestand eindeutig überwiegt.
+Art. 5
+b Erteilung
+Die Bewilligung kann insbesondere erteilt werden, wenn
+a
+b
+c
+d
+e
+
+f
+
+der Eigentümer auf dem Grundstück seinen Handels-, Fabrikations- oder einen anderen von ihm
+geführten Betrieb erweitern oder einen neuen, eigenen Betrieb einrichten will;
+durch die Erstellung eines Neubaus wesentlich mehr preis- oder mietzinsgünstiger Wohnraum
+entstehen soll;
+durch die Erstellung eines Neubaus vor allem Alters-, Invaliden- oder Familienwohnungen
+entstehen sollen;
+die Mehrzahl der Wohnungen des zum Abbruch vorgesehenen Hauses in ihrer räumlichen oder
+hygienischen Beschaffenheit auch bescheidenen Ansprüchen nicht mehr genügt;
+die notwendige Instandstellung der Wohnungen dem Eigentümer unzumutbare Kosten
+verursachen würde, es sei denn, der Gebäudeunterhalt sei offensichtlich vernachlässigt worden,
+um einen Abbruch zu erwirken;
+sich der Abbruch aus städte- oder ortsbaulichen Gründen aufdrängt.
+
+Art. 6
+c Ausnahmen
+Keine Bewilligung ist erforderlich, wenn:
+a
+b
+c
+d
+
+der Abbruch von der Baupolizeibehörde verfügt worden ist;
+die Wohnungen aus gesundheitspolizeilichen Gründen behördlich abgesprochen worden sind;
+der Abbruch zur Durchführung eines rechtskräftig beschlossenen Strassenbaus oder zur
+Errichtung einer Anlage für öffentliche Zwecke nötig wird;
+ein als Eigenheim bewohntes Einfamilienhaus abgebrochen werden soll.
+
+Art. 7
+Verfahren
+a Erteilung der Bewilligung
+1 Die Bewilligung wird von der im Gemeindebeschluss zu bezeichnenden Gemeindebehörde erteilt.
+2 Der Entscheid ist dem Eigentümer, den Mietern und der Volkswirtschaftsdirektion zu eröffnen.
+
+Art. 8
+b Beschwerde
+Gegen den Entscheid der Gemeindebehörde können der Eigentümer, die Mieter und die
+Volkswirtschaftsdirektion nach den Vorschriften des Gemeindegesetzes [BSG 170.11] Beschwerde beim
+Regierungsstatthalter erheben.
+Art. 9
+c Weiterziehung
+1 Der Entscheid des Regierungsstatthalters ist den Beteiligten und der kantonalen
+
+Volkswirtschaftsdirektion zu eröffnen, er unterliegt der Weiterziehung an das Verwaltungsgericht nach den
+Vorschriften des Gesetzes über die Verwaltungsrechtspflege (Art. 70 VRPG [Aufgehoben durch G vom 23. 5.
+1989 über die Verwaltungsrechtspflege; BSG 155.21] ).
+2 Zur Weiterziehung ist auch die Volkswirtschaftsdirektion befugt.
+
+Art. 10
+Widerhandlungen
+1 Widerhandlungen gegen die Vorschriften dieses Gesetzes, die Ausführungsbestimmungen oder die
+
+gestützt darauf erlassenen Verfügungen werden mit Busse bis zu 20 000 Franken bestraft.
+2 In besonders schweren Fällen oder bei Rückfall kann die Busse bis auf 50 000 Franken erhöht und
+
+überdies auf Haft erkannt werden.
+3 Juristische Personen, Kollektiv- und Kommanditgesellschaften sowie Inhaber von Einzelfirmen haften
+
+solidarisch für Bussen und Kosten, die ihren Organen oder Hilfspersonen auferlegt werden; im Verfahren
+stehen ihnen die Rechte einer Partei zu.
+Art. 11
+Wiederherstellung des rechtmässigen Zustandes; Ersatzvornahme
+Die Einstellung rechtswidriger Arbeiten und die Wiederherstellung des rechtmässigen Zustandes richten
+sich nach den Vorschriften des Baugesetzes [Aufgehoben durch Baugesetz vom 9. 6. 1985; BSG 721.0] (Art.
+61, 62 Abs. 1 und 3, und Art. 63 BauG).
+Art. 12
+Befristung für den Abbruch
+1 Die Abbruch- oder Umwandlungsbewilligung erlischt, wenn nicht innerhalb eines Jahres mit dem
+
+Abbruch oder Umbau begonnen wird.
+2 Soll das abzubrechende Gebäude umgebaut oder ersetzt werden, so darf der Abbruch erst
+
+vorgenommen werden, wenn eine rechtskräftige Baubewilligung für den Um- oder Neubau vorliegt. Die
+Frist zur Durchführung des Abbruchs beginnt in diesem Fall mit der Rechtskraft der Baubewilligung.
+3 Die Abbruch- oder Umwandlungsbewilligung kann angemessen verlängert werden.
+
+4 Vorbehalten bleibt die baupolizeiliche Abbruchbewilligung.
+
+Art. 13
+Inkrafttreten; Vollzug
+1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [1. 1. 1976] dieses Gesetzes.
+2 Er wird mit dem Vollzug beauftragt und erlässt die nötigen Ausführungsvorschriften.
+
+Bern, 9. September 1975
+Im Namen des Grossen Rates
+Der Präsident: Gerber
+Der Staatsschreiber i. V.: Rentsch
+Anhang
+9. 9. 1975 G GS 1975/155, in Kraft am 1. 1. 1976
+Änderungen
+16. 3. 1998 G Gemeindegesetz, BAG 98-57 (Art. 140), in Kraft am 1. 1. 1999
