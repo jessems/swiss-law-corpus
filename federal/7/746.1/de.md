@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Bundesgesetz vom 4. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG)"
 short: "RLG"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,22 +17,21 @@ flüssiger oder gasförmiger Brenn- oder Treibstoffe
 746.1
 
 (Rohrleitungsgesetz, RLG1)
-vom 4. Oktober 1963 (Stand am 21. Dezember 1999)
+vom 4. Oktober 1963 (Stand am 3. Oktober 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 23, 24quater, 26bis, 64 und 64 bis der Bundesverfassung2,
-nach Einsicht in eine Botschaft des Bundesrates vom 28. September 1962 3,
+gestützt auf die Artikel 23, 24quater, 26bis, 64 und 64bis der Bundesverfassung2,3
+nach Einsicht in eine Botschaft des Bundesrates vom 28. September 19624,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-...4
+...5
 Art. 1
-Geltungsbereich5 1 Dieses Gesetz findet Anwendung auf Rohrleitungen zur Beförderung
+Geltungsbereich6 1 Dieses Gesetz findet Anwendung auf Rohrleitungen zur Beförderung
 
 von Erdöl, Erdgas oder anderen vom Bundesrat bezeichneten flüssigen
 oder gasförmigen Brenn- oder Treibstoffen sowie auf die dem Betrieb
-dienenden Einrichtungen wie Pumpen und Speicher (in ihrer
-Gesamtheit im folgenden Rohrleitungsanlagen genannt).
+dienenden Einrichtungen wie Pumpen und Speicher (in ihrer Gesamtheit im folgenden Rohrleitungsanlagen genannt).
 2 In vollem Umfange ist das Gesetz anwendbar auf
 
 a.
@@ -52,14 +51,17 @@ und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 30
 3124; BBl 1998 2591).
 2
 [BS 1 3; AS 1961 476, 1976 711]. Den genannten Bestimmungen entsprechen heute die
-Art. 76, 81, 91, 122 und 123 der BV vom 18. April 1999 (SR 101).
+Art. 81, 91, 122 und 123 der BV vom 18. April 1999 (SR 101).
 3
-BBl 1962 II 791
+Fassung gemäss Anhang Ziff. 21 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
+seit 1. Jan.2001 (SR 272).
 4
+BBl 1962 II 791
+5
 Gliederungstitel aufgehoben durch Ziff. I 11 des BG vom vom 18. Juni 1999 über die
 Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998
 2591).
-5
+6
 Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
@@ -82,8 +84,8 @@ Treibstoffen bilden, vom Gesetz ausnehmen.
 
 ses Gesetzes entscheidet der Bundesrat.
 
-...6
-Art. 27
+...7
+Art. 28
 1. Plangenehmigung
 
 1
@@ -94,7 +96,7 @@ Plangenehmigung der Aufsichtsbehörde erstellt oder geändert werden.
 2
 
 Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und
-subsidiär nach dem Bundesgesetz vom 20. Juni 19308 über die Enteignung (EntG).
+subsidiär nach dem Bundesgesetz vom 20. Juni 19309 über die Enteignung (EntG).
 
 3
 
@@ -102,30 +104,29 @@ Mit der Plangenehmigung werden sämtliche nach Bundesrecht erforderlichen Bewill
 
 4
 
-Kantonale Bewilligungen und Pläne sind nicht erforderlich. Das
-kantonale Recht ist zu berücksichtigen, soweit es die Betreiberin der
+Kantonale Bewilligungen und Pläne sind nicht erforderlich. Das kantonale Recht ist zu berücksichtigen, soweit es die Betreiberin der
 Rohrleitungsanlage (Unternehmung) in der Erfüllung ihrer Aufgaben
 nicht unverhältnismässig einschränkt.
-Art. 3
 
+Art. 3
 2. Voraussetzungen
-a. allgemeine9
+a. allgemeine10
 
 1 Die
 
 Plangenehmigung ist zu verweigern oder, wenn eine mildere
 Massnahme ausreicht, nur unter einschränkenden Bedingungen oder
-Auflagen zu erteilen:10
+Auflagen zu erteilen:11
 a.
-
-6
 
 7
 
 8
-9
 
+9
 10
+
+11
 
 2
 
@@ -163,10 +164,9 @@ wenn von den Kantonen geltend gemachte wesentliche öffentliche Interessen an de
 
 d.
 
-wenn die Sicherheit des Landes, die Behauptung der Unabhängigkeit oder Neutralität der Schweiz es verlangen, oder um
-eine dem Gesamtinteresse des Landes widersprechende wirtschaftliche Abhängigkeit zu vermeiden,
+wenn die Sicherheit des Landes, die Behauptung der Unabhängigkeit oder Neutralität der Schweiz es verlangen, oder um eine dem Gesamtinteresse des Landes widersprechende wirtschaftliche Abhängigkeit zu vermeiden,
 
-e.11 wenn die ersuchende Unternehmung die Anforderungen nach
+e.12 wenn die ersuchende Unternehmung die Anforderungen nach
 Artikel 4 nicht erfüllt, oder
 f.
 
@@ -176,23 +176,23 @@ erfordern.
 2 Aus anderen als den in Absatz 1 genannten Gründen darf die Plange-
 
 nehmigung weder verweigert noch mit einschränkenden Bedingungen
-oder Auflagen versehen werden.12
-Art. 413
+oder Auflagen versehen werden.13
+Art. 414
 b. ausländische
 Unternehmung
 
 Eine ausländische Unternehmung muss eine in der Schweiz ansässige
 Geschäftsführung und Betriebsleitung sowie eine Betriebsorganisation
 haben, welche die Einhaltung des schweizerischen Rechts gewährleistet.
-Art. 5 - 914
-
-11
+Art. 5–915
 
 12
 
 13
 
 14
+
+15
 
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
@@ -212,8 +212,8 @@ Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
 
 Rohrleitungsanlagen
 
-...15
-Art. 1016
+...16
+Art. 1017
 3. Enteignungsrecht
 
 Der Unternehmung, die um eine Plangenehmigung ersucht, steht das
@@ -222,19 +222,20 @@ Art. 11
 
 4. Anspruch
 auf Kreuzung
-von Verkehrswegen17
+von Verkehrswegen18
 
 1 Die Unternehmung hat gegen angemessene Entschädigung Anspruch
+
 auf Kreuzung von Verkehrswegen, sofern nach der Erstellung der
 Kreuzung der unbehinderte Betrieb des Verkehrswegs durch die nötigen Sicherheitsvorkehren gewährleistet bleibt und ein geplanter Ausbau des Verkehrswegs nicht beeinträchtigt wird. Während des Baus
 der Kreuzung darf der Verkehr nur so weit eingeschränkt werden, als
-dies für die Bauarbeiten erforderlich ist. 18
+dies für die Bauarbeiten erforderlich ist.19
 2 Im Falle von Streitigkeiten über das Vorliegen der Voraussetzungen
 
-nach Absatz 1 und über die Höhe der Entschädigung findet das EntG19
+nach Absatz 1 und über die Höhe der Entschädigung findet das EntG20
 Anwendung.
-Art. 1220
-Art. 1321
+Art. 1221
+Art. 1322
 5. Transportpflicht
 
 1
@@ -248,8 +249,6 @@ Im Falle von Streitigkeiten entscheidet das Bundesamt für Energie
 (Bundesamt) über die Verpflichtung des Vertragsabschlusses sowie
 über die Vertragsbedingungen.
 
-15
-
 16
 
 17
@@ -257,8 +256,10 @@ Im Falle von Streitigkeiten entscheidet das Bundesamt für Energie
 18
 
 19
+
 20
 21
+22
 
 4
 
@@ -288,7 +289,7 @@ Bundesgesetz
 3
 
 Über zivilrechtliche Ansprüche aus dem Vertrag entscheiden die Zivilgerichte.
-Art. 14 - 15 22
+Art. 14–1523
 
 II. Aufsicht, Bau und Betrieb
 1. Aufsicht
@@ -301,8 +302,8 @@ Art. 16
 2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 
 Kommunikation (Departement) kann diese Aufsicht ausdehnen auf den
-Bau, den Unterhalt und den Betrieb anderer Rohrleitungsanlagen, sofern diese dem Bund oder einer Bundesanstalt gehören. 23
-Art. 1724
+Bau, den Unterhalt und den Betrieb anderer Rohrleitungsanlagen, sofern diese dem Bund oder einer Bundesanstalt gehören.24
+Art. 1725
 2. Zuständigkeit
 
 1
@@ -313,16 +314,16 @@ Aufsicht die Kantone und private Fachverbände zuziehen.
 2
 
 Zur Begutachtung von Fragen der Sicherheit der Rohrleitungsanlagen setzt das Departement eine Kommission ein.
-Art. 1825
+Art. 1826
 
 3. Inhalt
 
-22
 23
-
 24
 
 25
+
+26
 
 Das Bundesamt ordnet die zum Schutz von Personen, Sachen und
 wichtigen Rechtsgütern erforderlichen Massnahmen an. Zu diesem
@@ -363,12 +364,12 @@ Art. 20
 statistische
 Angaben
 
-Die Rohrleitungsunternehmungen haben dem Bundesamt26 alljährlich
+Die Rohrleitungsunternehmungen haben dem Bundesamt27 alljährlich
 den Geschäftsbericht mit Jahresrechnung und Bilanz zu übermitteln
 und ihr die nötigen statistischen Angaben zur Verfügung zu stellen.
 
 2. Bau
-Art. 2127
+Art. 2128
 1. Ordentliches
 Plangenehmigungsverfahren
 a. Einleitung
@@ -376,33 +377,32 @@ a. Einleitung
 Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen
 beim Bundesamt einzureichen. Dieses prüft die Unterlagen auf ihre
 Vollständigkeit und verlangt allenfalls Ergänzungen.
-Art. 21a 28
 
 b. Aussteckung
 
 1
 
+Art. 21a 29
 Vor der öffentlichen Auflage des Gesuchs muss die Unternehmung
 die Linienführung der Rohrleitung im Gelände durch Aussteckung
 kenntlich machen.
 
 2
-
 Einwände gegen die Aussteckung sind sofort, jedenfalls aber vor
 Ablauf der Auflagefrist beim Bundesamt vorzubringen.
-Art. 21b 29
 
+Art. 21b 30
 c. Anhörung,
 Publikation
 und Auflage
-
-26
 
 27
 
 28
 
 29
+
+30
 
 6
 
@@ -436,52 +436,51 @@ Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen Kantone und 
 3
 
 Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln
-42–44 EntG 30 zur Folge.
-Art. 2231
+42–44 EntG31 zur Folge.
+Art. 2232
 
 d. Persönliche
 Anzeige
 
-Spätestens mit der öffentlichen Auflage des Gesuchs muss die Unternehmung den Entschädigungsberechtigten nach Artikel 31 EntG32 eine
+Spätestens mit der öffentlichen Auflage des Gesuchs muss die Unternehmung den Entschädigungsberechtigten nach Artikel 31 EntG33 eine
 persönliche Anzeige über die zu enteignenden Rechte zustellen.
-Art. 22a 33
 
 e. Einsprache
 
 1
 
-Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes34
-oder des EntG35 Partei ist, kann während der Auflagefrist beim Bundesamt Einsprache erheben. Wer keine Einsprache erhebt, ist vom
+Art. 22a 34
+Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes35
+oder des EntG36 Partei ist, kann während der Auflagefrist beim Bundesamt Einsprache erheben. Wer keine Einsprache erhebt, ist vom
 weiteren Verfahren ausgeschlossen.
 2
 
 Innerhalb der Auflagefrist sind auch sämtliche enteignungsrechtlichen Einwände sowie Begehren um Entschädigung oder Sachleistung
 geltend zu machen. Nachträgliche Einsprachen und Begehren nach den
 Artikeln 39–41 EntG sind beim Bundesamt einzureichen.
-
 3
 
 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
-Art. 22b 36
+Art. 22b 37
 f. Bereinigung
 in der Bundesverwaltung
 
-30
 31
-
 32
-33
 
+33
 34
+
 35
 36
-
 37
+
+38
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach
 Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 1997 37.
+vom 21. März 199738.
 
 SR 711
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
@@ -504,7 +503,7 @@ SR 172.010
 
 Rohrleitungsanlagen
 
-Art. 2338
+Art. 2339
 2. Plangenehmigung;
 Geltungsdauer;
 Beschwerde
@@ -518,14 +517,13 @@ auch über die enteignungsrechtlichen Einsprachen.
 
 Die Plangenehmigung erlischt, wenn ein Jahr nach ihrer rechtskräftigen Erteilung mit der Ausführung des Bauvorhabens nicht begonnen
 worden ist. Das Bundesamt kann die Geltungsdauer der Plangenehmigung aus wichtigen Gründen angemessen verlängern.
-
 3
 
 Gegen den Plangenehmigungsentscheid und weitere Verfügungen
 des Bundesamtes kann bei der Rekurskommission UVEK Beschwerde
 geführt werden.
-Art. 2439
 
+Art. 2440
 3. Vereinfachtes
 Plangenehmigungsverfahren
 
@@ -565,9 +563,9 @@ Stellungnahmen einholen. Es setzt dafür eine angemessene Frist.
 Im übrigen gelten die Bestimmungen für das ordentliche Verfahren.
 Im Zweifelsfall wird dieses durchgeführt.
 
-38
-
 39
+
+40
 
 8
 
@@ -583,19 +581,19 @@ BBl 1998 2591).
 Bundesgesetz
 
 Art. 25
-4. Baubeginn40
+4. Baubeginn41
 
 Vor der rechtskräftigen Genehmigung der Pläne darf mit dem Bau
 nicht begonnen werden.
-Art. 2641
 
 5. Schätzungsverfahren;
 vorzeitige Besitzeinweisung
 
 1
 
+Art. 2642
 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen
-des EntG42 durchgeführt. Es werden nur angemeldete Forderungen behandelt.
+des EntG43 durchgeführt. Es werden nur angemeldete Forderungen behandelt.
 2
 
 Das Bundesamt übermittelt dem Präsidenten der Schätzungskommission die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die angemeldeten Forderungen.
@@ -610,31 +608,26 @@ Art. 27
 
 6. Schutzmassnahmen
 während des
-Baues43
+Baues44
 
-Unternehmung44 trifft diejenigen Massnahmen, die zur
-Sicherheit des Baues und zur Vermeidung von Gefahren für Personen,
-Sachen und wichtige Rechtsgüter sowie von unzumutbaren
-Belästigungen der Anwohner notwendig sind.
-1 Die
+1 Die Unternehmung45 trifft diejenigen Massnahmen, die zur Sicher-
 
+heit des Baues und zur Vermeidung von Gefahren für Personen, Sachen und wichtige Rechtsgüter sowie von unzumutbaren Belästigungen der Anwohner notwendig sind.
 2 Werden durch die Bauarbeiten öffentliche Einrichtungen wie Ver-
 
-kehrswege, Leitungen oder andere Anlagen betroffen, so hat die
-Unternehmung nach Massgabe des öffentlichen Interesses deren
-Fortbenutzung zu ermöglichen.
+kehrswege, Leitungen oder andere Anlagen betroffen, so hat die Unternehmung nach Massgabe des öffentlichen Interesses deren Fortbenutzung zu ermöglichen.
 3 Die wirtschaftliche Nutzung des Grundeigentums während des Baues
 
 ist sicherzustellen.
 
-40
-
 41
 
 42
-43
 
+43
 44
+
+45
 
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
@@ -656,7 +649,7 @@ BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 Rohrleitungsanlagen
 
-Art. 2845
+Art. 2846
 7. Bauvorhaben
 Dritter
 
@@ -672,7 +665,7 @@ die Betriebssicherheit der Rohrleitungsanlage beeinträchtigen
 könnten.
 
 Art. 29
-8. Kostentragung46
+8. Kostentragung47
 
 1 Beeinträchtigt
 
@@ -682,11 +675,10 @@ neue Anlage.
 
 2 Im Falle von Streitigkeiten über die Anwendung dieser Bestimmung
 
-ist das in den Artikeln 57 ff. des EntG47 vorgesehene Verfahren
-einzuleiten.
+ist das in den Artikeln 57 ff. des EntG48 vorgesehene Verfahren einzuleiten.
 
 3. Betrieb
-Art. 3048
+Art. 3049
 1. Betriebsbewilligung
 
 1
@@ -695,12 +687,12 @@ Rohrleitungsanlagen dürfen nur mit einer Bewilligung des Bundesamtes betrieben 
 
 2
 
-45
-
 46
 
 47
+
 48
+49
 
 10
 
@@ -734,7 +726,7 @@ BBl 1998 2591).
 
 Bundesgesetz
 
-Art. 3149
+Art. 3150
 2. Betriebsbereitschaft und
 -sicherheit
 
@@ -743,52 +735,47 @@ Art. 32
 
 3. Schadhaftigkeit der Anlage
 
-1 Wird
+1 Wird eine Rohrleitungsanlage undicht, so hat die Unternehmung un-
 
-eine Rohrleitungsanlage undicht, so hat die Unternehmung
-unverzüglich alle geeigneten Massnahmen zu treffen, um das
-Entstehen oder die Ausbreitung eines Schadens zu verhindern und
-entstandene Schäden oder Gefahren raschestens zu beheben.
-
+verzüglich alle geeigneten Massnahmen zu treffen, um das Entstehen
+oder die Ausbreitung eines Schadens zu verhindern und entstandene
+Schäden oder Gefahren raschestens zu beheben.
 2 Das Bundesamt und die von der Kantonsregierung bezeichnete
 Alarmstelle sind unverzüglich zu benachrichtigen.
 
-Art. 32a 50
+Art. 32a 51
 4. Betriebseinstellung
 
 1
-
 Fällt eine der Voraussetzungen nach Artikel 30 Absatz 2 nachträglich
-dahin, so ist der Betrieb einzustellen; das Bundesamt ist darüber zu
-informieren.
-
+dahin, so ist der Betrieb einzustellen; das Bundesamt ist darüber zu informieren.
 2
 
-Das Bundesamt kann die Einstellung des Betriebs anordnen, namentlich bei schwerer oder wiederholter Missachtung dieses Gesetzes,
-der Ausführungsbestimmungen, der Plangenehmigung oder der von
-ihm erteilten Weisungen.
+Das Bundesamt kann die Einstellung des Betriebs anordnen, namentlich bei schwerer oder wiederholter Missachtung dieses Gesetzes, der
+Ausführungsbestimmungen, der Plangenehmigung oder der von ihm
+erteilten Weisungen.
 
 3
 
 Es hört vor seinem Entscheid die betroffenen Kantone und die Unternehmung an.
-Art. 32b 51
+Art. 32b 52
 
 5. Beseitigung
 der Anlage
 
 Soweit ein öffentliches Interesse besteht, muss die Unternehmung bei
 Aufgabe des Betriebes die Rohrleitungsanlage auf eigene Kosten beseitigen und den früheren Zustand wiederherstellen.
-Art. 32c 52
+Art. 32c 53
 
 6. Eigentumsverhältnisse
-
-49
 
 50
 
 51
 
 52
+
+53
 
 Die Rohrleitungsanlage steht, sofern es nicht anders geordnet ist, im
 Eigentum der Unternehmung, welche die Betriebsbewilligung besitzt.
@@ -828,24 +815,23 @@ mit ihm der Eigentümer solidarisch.
 er beweist, dass der Schaden durch ausserordentliche Naturvorgänge,
 durch kriegerische Ereignisse oder durch grobes Verschulden des Geschädigten verursacht wurde, ohne dass ihn selbst oder eine Person,
 für die er verantwortlich ist, ein Verschulden trifft.
-3 Die Haftung für Schäden am Transportgut richtet sich nach dem Obligationenrecht53.
+3 Die Haftung für Schäden am Transportgut richtet sich nach dem Obligationenrecht54.
 Art. 34
 b. Schadenersatz, Genugtuung usw.
 
 Art und Umfang des Schadenersatzes, die Zusprechung einer Genugtuungssumme, die Haftung mehrerer und der Rückgriff unter den
-Haftpflichtigen richten sich nach den Bestimmungen des Obligationenrechtes54 über unerlaubte Handlungen.
-Art. 35
+Haftpflichtigen richten sich nach den Bestimmungen des Obligationenrechtes55 über unerlaubte Handlungen.
 
 2. Haftpflichtversicherung
 a. Grundsatz
 
 1 Die
 
+Art. 35
 Unternehmung hat bei einer zum Geschäftsbetrieb in der
 Schweiz zugelassenen Versicherungsunternehmung eine Versicherung
 zur Deckung der versicherbaren Risiken seiner Haftpflicht gemäss den
 Artikeln 33 und 34 abzuschliessen.
-
 2 Die Versicherung muss die Ersatzrechte der Geschädigten für jedes
 
 Schadenereignis decken bis zum Betrage von mindestens
@@ -859,15 +845,13 @@ b.
 5 Millionen Franken bei Rohrleitungsanlagen für gasförmige
 Brenn- oder Treibstoffe.
 
-3 Sofern
+3 Sofern das öffentliche Interesse es zulässt oder erheischt, können die-
 
-das öffentliche Interesse es zulässt oder erheischt, können
-diese Beträge durch die Plangenehmigung55 herabgesetzt oder erhöht
+se Beträge durch die Plangenehmigung56 herabgesetzt oder erhöht
 werden.
-
-53
 54
 55
+56
 
 12
 
@@ -881,12 +865,9 @@ BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 Bundesgesetz
 
-4 Das
+4 Das Bundesamt kann von der Versicherungspflicht ganz oder teil-
 
-Bundesamt kann von der Versicherungspflicht ganz oder
-teilweise entbinden, wenn in anderer Weise gleichwertige Sicherheit
-geleistet wird.
-
+weise entbinden, wenn in anderer Weise gleichwertige Sicherheit geleistet wird.
 5 Der Bund und die Kantone sind als Inhaber von Rohrleitungsanlagen
 
 nicht versicherungspflichtig.
@@ -896,38 +877,33 @@ Aufhören der
 Versicherung
 
 Aussetzen und Aufhören der Versicherung sind vom Versicherer dem
-Bundesamt56 zu melden. Sie werden, sofern die Versicherung nicht
-vorher durch eine andere ersetzt wurde, erst 30 Tage nach dem
-Eingang der Meldung wirksam.
+Bundesamt57 zu melden. Sie werden, sofern die Versicherung nicht
+vorher durch eine andere ersetzt wurde, erst 30 Tage nach dem Eingang der Meldung wirksam.
 
-c. Anspruch
-gegen den Versicherer:
+c. Anspruch gegen den Versicherer:
 Einreden; Rückgriffsrecht
 
-1 Der
+1 Der Geschädigte hat
 
 Art. 37
-Geschädigte hat im Rahmen der vertraglichen Versicherungsdeckung ein Forderungsrecht unmittelbar gegen den Versicherer.
-
+im Rahmen der vertraglichen Versicherungsdeckung ein Forderungsrecht unmittelbar gegen den Versicherer.
 2 Einreden
 
-aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz vom 2. April 190857 können dem Geschädigten
+aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz vom 2. April 190858 können dem Geschädigten
 nicht entgegengehalten werden.
-3 Der Versicherer hat ein Rückgriffsrecht gegen den Versicherungsnehmer, soweit er nach dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz zur Ablehnung oder Kürzung seiner Leistung
-befugt wäre.
 
+3 Der Versicherer hat ein Rückgriffsrecht gegen den Versicherungs-
+
+nehmer, soweit er nach dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz zur Ablehnung oder Kürzung seiner Leistung befugt wäre.
 Art. 38
 d. Mehrere
 Geschädigte
 
-1 Übersteigen
+1 Übersteigen die den Geschädigten zustehenden Forderungen die ver-
 
-die den Geschädigten zustehenden Forderungen die
-vertragliche Versicherungsdeckung, so ermässigt sich der Anspruch
-jedes Geschädigten gegen den Versicherer im Verhältnis der Versicherungsdeckung zur Summe der Forderungen.
-
+tragliche Versicherungsdeckung, so ermässigt sich der Anspruch jedes
+Geschädigten gegen den Versicherer im Verhältnis der Versicherungsdeckung zur Summe der Forderungen.
 2 Der Geschädigte, der als erster klagt, sowie der beklagte Versicherer
-
 können die übrigen Geschädigten durch den angerufenen Richter unter
 Hinweis auf die Rechtsfolgen auffordern lassen, ihre Ansprüche innert
 bestimmter Frist beim gleichen Richter einzuklagen. Der angerufene
@@ -938,9 +914,9 @@ Rücksicht auf die übrigen, vorab zu decken.
 
 der Versicherer in Unkenntnis anderweitiger Ansprüche gutgläubig einem Geschädigten eine Zahlung geleistet, die dessen ver-
 
-56
-
 57
+
+58
 
 Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
@@ -974,15 +950,13 @@ wirkt auch gegenüber dem Versicherer und umgekehrt.
 
 Rückgriff unter mehreren aus einem Schadenereignis Haftpflichtigen und der Rückgriff des Versicherers verjähren in zwei Jahren vom Tag hinweg, an dem die zugrunde liegende Leistung vollständig erbracht und der Pflichtige bekannt wurde.
 
-4 Im übrigen gilt das Obligationenrecht 58.
+4 Im übrigen gilt das Obligationenrecht59.
 
-Art. 40
-b. Gerichtsstand
+Art. 4060
 
-Zivilklagen gegen den Haftpflichtigen oder dessen Versicherer sowie
-den Versicherungsnehmer aus Schadenereignissen gemäss Artikel 33
-sind nach Wahl des Klägers am Sitz des Beklagten oder am Ort des
-Schadeneintritts anzubringen.
+b. ...
+
+.
 
 IV. Rohrleitungsanlagen unter der Aufsicht der Kantone
 Art. 41
@@ -993,29 +967,30 @@ nicht gestützt auf Artikel 1 Absatz 4 vom Gesetz ausgenommen sind,
 unterstehen ausser den Bestimmungen dieses Abschnitts nur den Bestimmungen über Haftpflicht und Versicherung (Abschnitt III), Strafen
 und Verwaltungsmassnahmen (Abschnitt V) des Gesetzes sowie den
 vom Bundesrat zu erlassenden Sicherheitsvorschriften.
-Art. 42
 
 2. Bewilligungspflicht
 
-58
+1 Bau und Betrieb von Rohrleitungsanlagen im Sinne von Artikel 41
+
+Art. 42
+bedürfen, soweit sie nicht gestützt auf Artikel 16 Absatz 2 der Bundesaufsicht unterstellt sind, einer Bewilligung der Kantonsregierung
+oder der von ihr bezeichneten Stelle.
+2 Die Bewilligung darf nur unter den in Artikel 3 Buchstaben a–d ge-
+
+nannten Voraussetzungen verweigert oder an einschränkende Bedin59
+60
 
 14
 
 SR 220
-
-1 Bau und Betrieb von Rohrleitungsanlagen im Sinne von Artikel 41
-
-bedürfen, soweit sie nicht gestützt auf Artikel 16 Absatz 2 der Bun-
+Aufgehoben durch Anhang Ziff. 21 des Gerichtsstandsgesetzes vom 24. März 2000 (SR
+272).
 
 746.1
 
 Bundesgesetz
 
-desaufsicht unterstellt sind, einer Bewilligung der Kantonsregierung
-oder der von ihr bezeichneten Stelle.
-2 Die Bewilligung darf nur unter den in Artikel 3 Buchstaben a–d ge-
-
-nannten Voraussetzungen verweigert oder an einschränkende Bedingungen oder Auflagen geknüpft werden. Vorbehalten bleiben Bedingungen und Auflagen, die dem Vollzug der übrigen Gesetzgebung
+gungen oder Auflagen geknüpft werden. Vorbehalten bleiben Bedingungen und Auflagen, die dem Vollzug der übrigen Gesetzgebung
 dienen.
 Art. 43
 3. Aufsicht und
@@ -1036,7 +1011,6 @@ Betriebes
 vorsätzlich eine Rohrleitungsanlage beschädigt und dadurch,
 insbesondere durch Verunreinigung oder andere schädliche Beeinträchtigung ober- oder unterirdischer Gewässer, wissentlich das Leben
 oder die Gesundheit von Menschen oder fremde Sachen von erheblichem Wert in Gefahr bringt, wird mit Zuchthaus oder Gefängnis bestraft.
-
 2 Wer vorsätzlich den Betrieb einer Rohrleitungsanlage, die im öffent-
 
 lichen Interesse liegt, hindert, stört oder gefährdet, wird, sofern nicht
@@ -1044,54 +1018,50 @@ Absatz 1 anwendbar ist, mit Gefängnis bestraft.
 3 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
 
 Art. 45
-2. Widerhandlungen
-gegen das
+2. Widerhandlungen gegen das
 Gesetz
 
 1. Wer zwecks Erlangung einer Plangenehmigung unrichtige oder unvollständige Angaben macht,
 wer unbefugt den Bau einer Rohrleitungsanlage oder die Verwirklichung eines Bauvorhabens gemäss Artikel 28 beginnt oder weiterführt,
 wer unbefugt den Betrieb einer Rohrleitungsanlage aufnimmt oder
 weiterführt,
-wer die an eine Plangenehmigung oder Bewilligung geknüpften
-Bedingungen oder Auflagen oder seine Versicherungs- oder
-Sicherstellungspflicht nicht erfüllt,
+wer die an eine Plangenehmigung oder Bewilligung geknüpften Bedingungen oder Auflagen oder seine Versicherungs- oder Sicherstellungspflicht nicht erfüllt,
 wer bei Undichtwerden einer Rohrleitungsanlage die in Artikel 32
 vorgesehenen Massnahmen und Meldungen nicht unverzüglich vornimmt,
-
+wird, wenn er vorsätzlich handelt, und sofern kein schwererer Straftatbestand erfüllt ist, mit Haft oder Busse bis zu 20 000 Franken bestraft. Versuch und Gehilfenschaft sind strafbar.
+Dienen die verletzten Bedingungen oder Auflagen dem Schutze der
+Sicherheit des Landes, der Unabhängigkeit oder der Neutralität der
 15
 
 746.1
 
 Rohrleitungsanlagen
 
-wird, wenn er vorsätzlich handelt, und sofern kein schwererer Straftatbestand erfüllt ist, mit Haft oder Busse bis zu 20 000 Franken bestraft. Versuch und Gehilfenschaft sind strafbar.
-Dienen die verletzten Bedingungen oder Auflagen dem Schutze der
-Sicherheit des Landes, der Unabhängigkeit oder der Neutralität der
 Schweiz oder der Vermeidung einer dem Gesamtinteresse des Landes
 widersprechenden wirtschaftlichen Abhängigkeit, so kann auf Gefängnis erkannt werden.
 2. Handelt der Täter fahrlässig, so ist die Strafe Busse bis 10 000
 Franken.
 3. Der Bundesrat kann Widerhandlungen gegen die Ausführungsvorschriften mit den gleichen Strafen bedrohen.
-4. ...59
-Art. 45a60
+4. ...61
+Art. 45a62
 2a. Weitere
 Strafbestimmungen
 
-Die besonderen Bestimmungen des Verwaltungsstrafrechtsgesetzes61
+Die besonderen Bestimmungen des Verwaltungsstrafrechtsgesetzes63
 (Art. 14–18) sind anwendbar.
-Art. 4662
+Art. 4664
 
 3. Allgemeine
 Bestimmungen
 
 1 Auf die Widerhandlungen des Artikels 44 werden die allgemeinen
 
-Bestimmungen des Strafgesetzbuches63 angewendet.
+Bestimmungen des Strafgesetzbuches65 angewendet.
 2 Auf die Widerhandlungen der Artikel 45 und 45a werden die allge-
 
-meinen Bestimmungen des Verwaltungsstrafrechtsgesetzes64 (Art. 2–
+meinen Bestimmungen des Verwaltungsstrafrechtsgesetzes66 (Art. 2–
 13) angewendet.
-Art. 46a 65
+Art. 46a 67
 3a. Verfahren
 und Zuständigkeit
 
@@ -1100,18 +1070,27 @@ und Zuständigkeit
 gerichtsbarkeit.
 2 Die Widerhandlungen der Artikel 45 und 45a werden nach den Ver-
 
-fahrensvorschriften des Verwaltungsstrafrechtsgesetzes66 vom Eidgenössischen Amt für Energiewirtschaft verfolgt und beurteilt.
+fahrensvorschriften des Verwaltungsstrafrechtsgesetzes68 vom Eidgenössischen Amt für Energiewirtschaft verfolgt und beurteilt.
+Art. 47
+4. Verwaltungsmassnahmen
 
-59
-60
 61
 62
 63
 64
 65
 66
+67
+68
 
 16
+
+1 Wird
+
+eine Verfügung des Bundesamtes nach vorausgegangener
+Mahnung nicht innert der festgesetzten Frist befolgt, so kann sie das
+Bundesamt unbeschadet der Einleitung oder des Ausganges eines
+Strafverfahrens auf Kosten des Säumigen durchführen oder durchführen lassen.
 
 Aufgehoben durch Ziff. 14 des Anhangs zum VStrR (SR 313.0).
 Eingefügt durch Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
@@ -1126,20 +1105,9 @@ SR 313.0
 
 Bundesgesetz
 
-Art. 47
-4. Verwaltungsmassnahmen
+2 ...69
 
-1 Wird
-
-eine Verfügung des Bundesamtes nach vorausgegangener
-Mahnung nicht innert der festgesetzten Frist befolgt, so kann sie das
-Bundesamt unbeschadet der Einleitung oder des Ausganges eines
-Strafverfahrens auf Kosten des Säumigen durchführen oder
-durchführen lassen.
-
-2 ...67
-
-Art. 47a 68
+Art. 47a 70
 1
 5. Bearbeitung
 Die mit dem Vollzug betrauten Stellen bearbeiten die für die Anwenvon Personendaten
@@ -1163,18 +1131,28 @@ die sich im Bau oder Betrieb befinden.
 Entschädigungsansprüche entscheidet das Bundesgericht.
 
 Art. 49
-b. Rohrleitungs- 1 Die durch kantonale Bewilligung oder Konzession begründeten
-anlagen mit
-wohlerworbenen Rechte werden im Sinne von Absatz 2 anerkannt.
-kantonaler
-Bewilligung oder
-2 Während der Geltungsdauer der kantonalen Bewilligung oder KonKonzession
+b. Rohrleitungsanlagen mit
+kantonaler Bewilligung oder
+Konzession
 
-zession, höchstens aber während 50 Jahren vom Inkrafttreten dieses
+1 Die
+
+durch kantonale Bewilligung oder Konzession begründeten
+wohlerworbenen Rechte werden im Sinne von Absatz 2 anerkannt.
+
+2 Während der Geltungsdauer der kantonalen Bewilligung oder Konzession, höchstens aber während 50 Jahren vom Inkrafttreten dieses
 Gesetzes an, ist der Inhaber von der Einholung einer Bundeskonzession befreit. Er hat sich innert zweier Jahre vom gleichen Zeitpunkt an
 den Vorschriften des Artikels 4 anzupassen. Die Rechte und Pflichten
-des Inhabers einer vom Kanton vor Inkrafttreten dieses Gesetzes erteilten Bewilligung oder Konzession zum Bau und Betrieb einer Rohr67
-68
+des Inhabers einer vom Kanton vor Inkrafttreten dieses Gesetzes erteilten Bewilligung oder Konzession zum Bau und Betrieb einer Rohrleitungsanlage dürfen gestützt auf dieses Gesetz nur aus zwingenden
+Gründen des öffentlichen Interesses zu seinen Ungunsten geändert
+werden.
+
+3 Innert dreier Monate vom Inkrafttreten dieses Gesetzes an haben die
+
+Kantone dem Departement alle erforderlichen Unterlagen über die von
+
+69
+70
 
 Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
@@ -1188,11 +1166,6 @@ BBl 1998 2591).
 
 Rohrleitungsanlagen
 
-leitungsanlage dürfen gestützt auf dieses Gesetz nur aus zwingenden
-Gründen des öffentlichen Interesses zu seinen Ungunsten geändert
-werden.
-3 Innert dreier Monate vom Inkrafttreten dieses Gesetzes an haben die
-Kantone dem Departement alle erforderlichen Unterlagen über die von
 ihnen bewilligten oder konzessionierten Rohrleitungsanlagen im Sinne
 von Artikel 1 Absatz 2 zu übermitteln.
 Art. 50
@@ -1203,23 +1176,20 @@ Konzession
 1 Für Rohrleitungsanlagen, für die keine kantonale Bewilligung oder
 
 Konzession besteht, hat die Unternehmung innert dreier Monate vom
-Inkrafttreten dieses Gesetzes an bei der für die betreffende Anlage
-zuständigen Behörde ein alle erforderlichen Angaben enthaltendes
-Bewilligungs- oder Konzessionsgesuch einzureichen.
+Inkrafttreten dieses Gesetzes an bei der für die betreffende Anlage zuständigen Behörde ein alle erforderlichen Angaben enthaltendes Bewilligungs- oder Konzessionsgesuch einzureichen.
 2 Bis zum Entscheid über das Gesuch kann die Unternehmung den Bau
 
 oder Betrieb weiterführen, sofern nicht die zuständige Bewilligungsoder Konzessionsbehörde eine gegenteilige Verfügung trifft.
 3 Die Bewilligung oder Konzession ist zu erteilen, sofern nicht zwin-
 
 gende Gründe des öffentlichen Interesses entgegenstehen.
-Art. 5169
+Art. 5171
 2. Übergangsbestimmungen
 zur Änderung
 vom 18. Juni
 1999
 
 1 Konzessionen, die im Zeitpunkt des Inkrafttretens dieser Änderung
-
 bestehen, werden nach Ablauf der Konzessionsdauer nicht erneuert.
 Die Anlagen können weiterbetrieben werden.
 2
@@ -1248,8 +1218,14 @@ Art. 52
 1 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Ge-
 
 setzes.
+2
 
-69
+Er erlässt die erforderlichen Ausführungsvorschriften, namentlich
+über:72
+
+71
+
+72
 
 18
 
@@ -1257,15 +1233,14 @@ Aufgehoben durch Art. 45 Abs. 2 des Gewässerschutzgesetzes vom 8. Okt. 1971 [AS
 1972 950]. Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination
 und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071
 3124; BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
 
 746.1
 
 Bundesgesetz
 
-2
-
-Er erlässt die erforderlichen Ausführungsvorschriften, namentlich
-über:70
 1.
 
 die mit dem Vollzug betrauten Amtsstellen des Bundes, ihre
@@ -1278,24 +1253,19 @@ die Anforderungen, denen die Rohrleitungsanlagen zum
 Schutze von Personen, Sachen und wichtigen Rechtsgütern zu
 entsprechen haben;
 
-3.71 das Plangenehmigungsverfahren;
-4.72 die Gebühren für die Tätigkeit des Bundesamtes.
+3.73 das Plangenehmigungsverfahren;
+4.74 die Gebühren für die Tätigkeit des Bundesamtes.
 3 Die Kantone regeln soweit nötig die Zuständigkeiten zur Erfüllung
 
 der ihnen zugewiesenen Aufgaben und das dabei anwendbare Verfahren.
-Datum des Inkrafttretens: 1. März 196473
-
-70
-
-71
-
-72
+Datum des Inkrafttretens: 1. März 196475
 
 73
 
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
+74
+
+75
+
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
