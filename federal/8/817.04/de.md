@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643"
 title: "Verordnung vom 1. März 1995 über Gebrauchsgegenstände (GebrV)"
 short: "GebrV"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20020501-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1643_1643_1643/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1643_1643_1643-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.04
 
 (GebrV)
-vom 1. März 1995 (Stand am 30. April 2002)
+vom 1. März 1995 (Stand am 2. März 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 37 und 38 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -33,7 +33,8 @@ Geltungsbereich
 Die Vorschriften dieser Verordnung gelten für:
 a.
 
-das Herstellen, Behandeln, Lagern, Transportieren und Abgeben von Gebrauchsgegenständen;
+das Herstellen, Behandeln, Lagern, Transportieren und Abgeben von
+Gebrauchsgegenständen;
 
 b.
 
@@ -46,18 +47,19 @@ Grundsatz
 1 Gebrauchsgegenstände dürfen bei bestimmungsgemässem oder üblicherweise zu
 
 erwartendem Gebrauch die Gesundheit nicht gefährden.
-2 Das Eidgenössische Departement des Innern (EDI) kann in einer Verordnung (An-
+2 Das
 
-hang 1) hygienisch-mikrobiologische Anforderungen an Gebrauchsgegenstände
+Eidgenössische Departement des Innern (EDI) kann in einer Verordnung
+(Anhang 1) hygienisch-mikrobiologische Anforderungen an Gebrauchsgegenstände
 festlegen.
 Art. 3
 
 Angaben über Gebrauchsgegenstände
 
-1 Die Bezeichnung, Anpreisung, Aufmachung und Verpackung von Gebrauchsge-
+1 Die
 
-genständen (Etiketten, Packungen, Prospekte, usw.) muss so gestaltet sein, dass keine Gefahr einer gesundheitsschädigenden Verwendung des Gebrauchsgegenstandes
-besteht.
+Bezeichnung, Anpreisung, Aufmachung und Verpackung von Gebrauchsgegenständen (Etiketten, Packungen, Prospekte, usw.) muss so gestaltet sein, dass
+keine Gefahr einer gesundheitsschädigenden Verwendung des Gebrauchsgegenstandes besteht.
 
 AS 1995 1643
 1
@@ -95,12 +97,11 @@ Art. 4
 
 Markttests
 
-1 Das
+1 Das Bundesamt für Gesundheitswesen (Bundesamt) kann für Gebrauchsgegen-
 
-Bundesamt für Gesundheitswesen (Bundesamt) kann für Gebrauchsgegenstände, welche die Anforderungen dieser Verordnung nicht erfüllen, einen Markttest
+stände, welche die Anforderungen dieser Verordnung nicht erfüllen, einen Markttest
 bewilligen. Die Erteilung der Bewilligung erfolgt nach Anhören der zuständigen
 kantonalen Vollzugsbehörden.
-
 2 In der Bewilligung werden die Bedingungen und Auflagen für den Markttest fest-
 
 gelegt; dabei ist der Schutz der Gesundheit sicherzustellen. Die Bewilligung ist zu
@@ -112,15 +113,15 @@ Art. 5
 
 Definition
 
-Bedarfsgegenstände sind Gebrauchsgegenstände, die als Fertigerzeugnisse dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen. Überzugsstoffe für
+Bedarfsgegenstände sind Gebrauchsgegenstände, die als Fertigerzeugnisse dazu
+bestimmt sind, mit Lebensmitteln in Berührung zu kommen. Überzugsstoffe für
 Lebensmittel wie Käse, Fleisch- und Wurstwaren oder Obst, die mit den Lebensmitteln ein Ganzes bilden und mitverzehrt werden können, gelten nicht als Bedarfsgegenstände.
 Art. 6
 
 Allgemeine Anforderungen
 
-Bedarfsgegenstände dürfen an Lebensmittel Stoffe nur in Mengen abgeben, die gesundheitlich unbedenklich und technisch unvermeidbar sind und keine Veränderung
-der Zusammensetzung oder der organoleptischen Eigenschaften der Lebensmittel
-herbeiführen.
+Bedarfsgegenstände dürfen an Lebensmittel Stoffe nur in Mengen abgeben, die
+gesundheitlich unbedenklich und technisch unvermeidbar sind und keine Veränderung der Zusammensetzung oder der organoleptischen Eigenschaften der Lebensmittel herbeiführen.
 
 2
 
@@ -149,14 +150,17 @@ c.
 der Name oder die Firma und die Adresse oder die eingetragene Marke der
 Person, welche den Bedarfsgegenstand herstellt, importiert oder verkauft.
 
-2 Die Angaben nach Absatz 1 können auch auf der Packung, einer
+2 Die Angaben nach Absatz 1 können auch auf der Packung, einer Etikette oder
 
-Etikette oder
-einem Schild, das sich in unmittelbarer Nähe des Bedarfsgegenstandes befindet, angebracht werden; die Angabe nach Absatz 1 Buchstabe c darf jedoch nur dann auf
+einem Schild, das sich in unmittelbarer Nähe des Bedarfsgegenstandes befindet,
+angebracht werden; die Angabe nach Absatz 1 Buchstabe c darf jedoch nur dann auf
 einem Schild angebracht werden, wenn sie aus technischen Gründen nicht direkt auf
 dem Bedarfsgegenstand angebracht werden kann.
+3 Werden
 
-3 Werden die Bedarfsgegenstände nicht an Konsumentinnen oder Konsumenten abgegeben, so können die Angaben auf den Bedarfsgegenständen, den Begleitpapieren, den Etiketten oder den Packungen angebracht werden.
+die Bedarfsgegenstände nicht an Konsumentinnen oder Konsumenten
+abgegeben, so können die Angaben auf den Bedarfsgegenständen, den Begleitpapieren, den Etiketten oder den Packungen angebracht werden.
+
 4 Auf die Angaben nach Absatz 1 Buchstabe a kann verzichtet werden, wenn die
 
 Bedarfsgegenstände aufgrund ihrer Beschaffenheit offensichtlich dafür bestimmt
@@ -167,13 +171,14 @@ Art. 8
 
 Besondere Anforderungen
 
-1
+1 Bedarfsgegenstände dürfen nicht aus Blei, Cadmium oder Zink oder deren Legie-
 
-Bedarfsgegenstände dürfen nicht aus Blei, Cadmium oder Zink oder deren Legierungen bestehen. Dieses Verbot gilt auch für Bedarfsgegenstände, welche mit Überzügen versehen sind. Zugelassen sind Legierungen aus Messing ohne Blei als Legierungsbestandteil.5
+rungen bestehen. Dieses Verbot gilt auch für Bedarfsgegenstände, welche mit Überzügen versehen sind. Zugelassen sind Legierungen aus Messing ohne Blei als Legierungsbestandteil.5
+2 Bedarfsgegenstände
 
-2 Bedarfsgegenstände aus Zinn müssen aus mindestens 90 Massenprozent Zinn be-
+aus Zinn müssen aus mindestens 90 Massenprozent Zinn
+bestehen und dürfen höchstens 0,5 Massenprozent Blei und höchstens 0,05 Massenprozent Cadmium enthalten (Grenzwerte).
 
-stehen und dürfen höchstens 0,5 Massenprozent Blei und höchstens 0,05 Massenprozent Cadmium enthalten (Grenzwerte).
 3 Bedarfsgegenstände aus Kupfer oder dessen Legierungen müssen mit einem dau-
 
 erhaften Überzug versehen sein. Ausgenommen sind solche, die erwiesenermassen
@@ -197,7 +202,8 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 sind, dürfen nicht mehr als 10 mg Aluminium pro Liter an die Säfte abgeben (Toleranzwert).
 5 Metallene Vorrichtungen zum Ausschank von säurehaltigen Getränken wie Wein,
 
-Bier usw. (z. B. Leitungen, Siphons, Ausschankhahnen) dürfen nicht aus Nickel bestehen oder vernickelt sein.
+Bier usw. (z. B. Leitungen, Siphons, Ausschankhahnen) dürfen nicht aus Nickel
+bestehen oder vernickelt sein.
 Art. 9
 
 Metallische Überzüge
@@ -213,9 +219,10 @@ zum Löten oder Verzinnen verwendete Zinn muss aus mindestens
 97 Massenprozent Zinn bestehen und darf höchstens 0,5 Massenprozent Blei
 (Grenzwert) enthalten. Ausgenommen ist Zinn zum Verlöten von Konservendosen.
 
-3 Bei verzinnten, vernickelten, verchromten, versilberten, vergoldeten oder mit an-
+3 Bei
 
-dern Metallen überzogenen Bedarfsgegenständen muss der Überzug stets in gutem
+verzinnten, vernickelten, verchromten, versilberten, vergoldeten oder mit
+andern Metallen überzogenen Bedarfsgegenständen muss der Überzug stets in gutem
 Zustand sein.
 
 3. Abschnitt: Bedarfsgegenstände aus Kunststoff
@@ -260,23 +267,19 @@ d.
 
 Elastomere und natürlicher oder synthetischer Kautschuk;
 
-e.
-
-Überzüge aus:
-
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 669).
 
 Gebrauchsgegenstände
 
-1.
-2.
+e.
 
 817.04
 
-Paraffinwachs, einschliesslich synthetischem Paraffinwachs, sowie
+Überzüge aus:
+1. Paraffinwachs, einschliesslich synthetischem Paraffinwachs, sowie
 mikrokristallinem Wachs,
-Gemischen der unter Ziffer 1 genannten Wachse untereinander oder mit
+2. Gemischen der unter Ziffer 1 genannten Wachse untereinander oder mit
 Kunststoff.
 
 Art. 11
@@ -286,14 +289,15 @@ Besondere Anforderungen
 1 Das EDI regelt in einer Verordnung (Anhang 1) die Zulässigkeit der Stoffe, erlässt
 
 Listen, in denen die zugelassenen Stoffe aufgeführt werden und legt Migrationsgrenzwerte sowie besondere Anforderungen fest.
-2 Das Bundesamt kann auf begründeten Antrag hin weitere Stoffe zulassen. Die Be-
+2 Das Bundesamt kann auf begründeten Antrag hin weitere Stoffe zulassen. Die
 
-willigung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
+Bewilligung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
 Art. 12
 
 Kunststoffüberzüge, -lackierungen und -beschichtungen
 
-Kunststoffe, die zum Überziehen, Kaschieren, Lackieren, Beschichten oder Imprägnieren von Bedarfsgegenständen verwendet werden, müssen sinngemäss den Anforderungen an Bedarfsgegenstände aus Kunststoff (Art. 11 Abs. 1) entsprechen.
+Kunststoffe, die zum Überziehen, Kaschieren, Lackieren, Beschichten oder Imprägnieren von Bedarfsgegenständen verwendet werden, müssen sinngemäss den
+Anforderungen an Bedarfsgegenstände aus Kunststoff (Art. 11 Abs. 1) entsprechen.
 Art. 137
 
 Mitteilungspflicht
@@ -306,14 +310,11 @@ Art. 14
 
 Definition
 
-1 Zellglasfolien
+1 Zellglasfolien (Cellophan) sind dünne Folien, die aus raffinierter Zellulose aus
 
-(Cellophan) sind dünne Folien, die aus raffinierter Zellulose aus
 nicht wiederverarbeitetem Holz oder nicht wiederverarbeiteter Baumwolle gewonnen werden. Sie können auf einer oder beiden Seiten beschichtet sein.
+2 Um den technischen Anforderungen zu genügen, können Zellglasfolien in der
 
-2 Um
-
-den technischen Anforderungen zu genügen, können Zellglasfolien in der
 Masse oder auf der Oberfläche geeignete Stoffe beigefügt werden.
 Art. 15
 
@@ -322,9 +323,6 @@ Besondere Anforderungen
 1 Das EDI regelt in einer Verordnung (Anhang 1) die Zulässigkeit der Stoffe, erlässt
 
 Listen, in denen die zugelassenen Stoffe aufgeführt werden und legt Migrationsgrenzwerte sowie besondere Anforderungen fest.
-2 Das Bundesamt kann auf begründeten Antrag hin weitere Stoffe zulassen. Die Be-
-
-willigung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
 
 7
 
@@ -336,6 +334,9 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+2 Das Bundesamt kann auf begründeten Antrag hin weitere Stoffe zulassen. Die
+
+Bewilligung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
 Art. 168
 
 Mitteilungspflicht
@@ -343,16 +344,19 @@ Mitteilungspflicht
 Wer Zellglasfolien nach Artikel 14 Absatz 1 herstellt, verarbeitet oder importiert,
 muss dem Bundesamt neue Erkenntnisse über gesundheitsschädigende Eigenschaften dieser Stoffe unaufgefordert und unverzüglich mitteilen.
 
-5. Abschnitt: Bedarfsgegenstände aus Keramik, Glas, Email und ähnlichen Materialien
+5. Abschnitt: Bedarfsgegenstände aus Keramik, Glas, Email und
+ähnlichen Materialien
 Art. 17
-1
+1 Die
 
-Die Teile von Bedarfsgegenständen aus Keramik, Glas, Email und ähnlichen Materialien, die mit Lebensmitteln in Kontakt kommen, dürfen während 24 Stunden bei
-22 °C höchstens folgende Blei- und Cadmiummengen (Grenzwerte) an
+Teile von Bedarfsgegenständen aus Keramik, Glas, Email und ähnlichen
+Materialien, die mit Lebensmitteln in Kontakt kommen, dürfen während 24 Stunden
+bei 22 °C höchstens folgende Blei- und Cadmiummengen (Grenzwerte) an
 4-volumenprozentige Essigsäure abgeben (Blei- und Cadmiumlässigkeit):9
 a.
 
-nicht füllbare und füllbare Gegenstände, deren innere Tiefe bis 25 mm beträgt:
+nicht füllbare und füllbare Gegenstände, deren innere Tiefe bis 25 mm
+beträgt:
 – Blei
 0.8 mg/dm2
 – Cadmium
@@ -375,18 +379,11 @@ Füllvolumen grösser als drei Liter ist:
 – Cadmium
 0.1 mg/l
 
-2
+2 Besteht ein Gegenstand aus einem Behälter und einem Deckel, so werden diese
 
-Besteht ein Gegenstand aus einem Behälter und einem Deckel, so werden diese
 unter den gleichen Bedingungen geprüft. Die Summe der beiden Blei- und Cadmiumlässigkeitswerte wird auf die Fläche (Abs. 1 Bst. a) oder das Volumen (Abs. 1
 Bst. b und c) des Behälters allein bezogen. Für die Beurteilung gelten die Grenzwerte in mg/dm2 oder mg/l, wie sie in Absatz 1 für den entsprechenden Behälter
 festgelegt sind.10
-
-6. Abschnitt: Bedarfsgegenstände aus Papier und Karton
-Art. 18
-1 Bedarfsgegenstände aus Papier und Karton müssen so beschaffen sein, dass sich
-
-Lebensmittel einwandfrei davon trennen lassen.
 
 8
 9
@@ -402,6 +399,11 @@ Gebrauchsgegenstände
 
 817.04
 
+6. Abschnitt: Bedarfsgegenstände aus Papier und Karton
+Art. 18
+1 Bedarfsgegenstände aus Papier und Karton müssen so beschaffen sein, dass sich
+
+Lebensmittel einwandfrei davon trennen lassen.
 2 Altpapier darf ausser bei nicht saftabgebendem Obst und Gemüse sowie bei Eiern
 
 nicht als Umhüllungs- oder Packmaterial für Lebensmittel verwendet werden, wenn
@@ -415,8 +417,9 @@ Art. 19
 
 Paraffine und Wachse
 
-Paraffine und Wachse, die zur Herstellung der unmittelbaren Verpackung von Lebensmitteln dienen, müssen den Anforderungen der Pharmacopoea Helvetica, editio
-septima11, entsprechen und frei von kanzerogenen Substanzen sein.
+Paraffine und Wachse, die zur Herstellung der unmittelbaren Verpackung von
+Lebensmitteln dienen, müssen den Anforderungen der Pharmacopoea Helvetica,
+editio septima11, entsprechen und frei von kanzerogenen Substanzen sein.
 Art. 20
 
 Farbstoffe
@@ -451,15 +454,10 @@ Definition
 1 Kosmetische Mittel sind Stoffe oder Zubereitungen, die bestimmungsgemäss äus-
 
 serlich mit den verschiedenen Teilen des menschlichen Körpers (Haut, Behaarungssystem, Nägel, Lippen und äussere Genitalregionen) oder mit den Zähnen oder den
-Schleimhäuten der Mundhöhle in Berührung kommen. Sie dienen ausschliesslich
-oder überwiegend ihrem Schutz, der Erhaltung ihres guten Zustandes, ihrer Reinigung, Parfumierung oder Desodorierung oder der Veränderung des Aussehens.
-2 Sie wirken lokal auf die gesunde Haut und ihre Organe, auf die Schleimhäute des
-
-Mundes oder der äusseren Genitalregionen oder auf die Zähne. Die darin enthaltenen Stoffe dürfen bei der Resorption keine inneren Wirkungen entfalten.
 11
 
-In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen,
-3003 Bern.
+Heute: 9. Ausgabe. In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb
+Publikationen, 3003 Bern.
 
 7
 
@@ -467,6 +465,12 @@ In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen,
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+Schleimhäuten der Mundhöhle in Berührung kommen. Sie dienen ausschliesslich
+oder überwiegend ihrem Schutz, der Erhaltung ihres guten Zustandes, ihrer Reinigung, Parfumierung oder Desodorierung oder der Veränderung des Aussehens.
+2 Sie wirken lokal auf die gesunde Haut und ihre Organe, auf die Schleimhäute des
+
+Mundes oder der äusseren Genitalregionen oder auf die Zähne. Die darin enthaltenen
+Stoffe dürfen bei der Resorption keine inneren Wirkungen entfalten.
 3 Als kosmetische Mittel gelten namentlich die in Anhang 2 dieser Verordnung auf-
 
 geführten Erzeugnisse.
@@ -477,10 +481,9 @@ Zulässige Stoffe
 1 Das EDI regelt in einer Verordnung (Anhang 1) die Zulässigkeit der Stoffe. Es
 
 kann überdies Reinheitsanforderungen an kosmetische Mittel festlegen.
-2
+2 Das Bundesamt kann auf begründeten Antrag hin weitere Stoffe zulassen. Die
 
-Das Bundesamt kann auf begründeten Antrag hin weitere Stoffe zulassen. Die Bewilligung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.12
-
+Bewilligung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.12
 Art. 22a13
 
 Verpackungen kosmetischer Mittel
@@ -502,7 +505,8 @@ an Konsumentinnen und Konsumenten folgende Angaben angebracht sein:14
 
 a.
 
-die Zusammensetzung, in mengenmässig absteigender Reihenfolge, nach einer gebräuchlichen Nomenklatur (z. B. INCI, INN); Mengen unter
+die Zusammensetzung, in mengenmässig absteigender Reihenfolge, nach
+einer gebräuchlichen Nomenklatur (z. B. INCI, INN); Mengen unter
 1 Massenprozent des Endproduktes können in beliebiger Reihenfolge aufgeführt werden;
 
 b.
@@ -514,6 +518,15 @@ c.
 Name oder Firma und Adresse oder eine eingetragene Marke der in der
 Schweiz niedergelassenen Herstellerin, Importeurin oder Verkäuferin oder
 einer sonstigen in der Schweiz ansässigen verantwortlichen Person;
+
+Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
+Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669).
+
+Gebrauchsgegenstände
+
+817.04
 
 d.
 
@@ -530,19 +543,11 @@ f.
 
 das Warenlos;
 
-Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
-Eingefügt durch Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
-
-Gebrauchsgegenstände
-
 g.
 
-817.04
-
 besondere Vorsichtsmassnahmen für den Gebrauch; diese Angaben müssen
-in den drei Amtssprachen erfolgen und sich deutlich vom übrigen Text abheben.
+in den drei Amtssprachen erfolgen und sich deutlich vom übrigen Text
+abheben.
 
 2 Können die Angaben nach Absatz 1 Buchstaben a und g aus praktischen Gründen
 
@@ -581,13 +586,6 @@ Nickelhaltige Gegenstände
 
 siv mit der Haut in Kontakt kommen (z. B. Fingerringe, Ohrringe, Gürtelschnallen,
 Nieten bei Hosen oder Brillengestelle) dürfen nicht mehr als 0,5 µg Nickel pro cm2
-und Woche abgeben (Grenzwert). Sind solche Gegenstände mit einem Überzug versehen, so muss dieser so beschaffen sein, dass der Grenzwert bei normalem Gebrauch des Gegenstandes während eines Zeitraums von mindestens zwei Jahren
-nicht überschritten wird (Grenzwert).
-2 Stäbe, die während der Epithelisation der beim Durchstechen verursachten Wunde
-
-in durchstochenen Ohren oder andere durchstochene Körperteile eingeführt werden,
-dürfen nicht mehr als 0,05 Massenprozent Nickel enthalten (Grenzwert). Dies gilt
-auch für ihre Verschlussteile.
 15
 16
 17
@@ -603,6 +601,15 @@ Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+und Woche abgeben (Grenzwert). Sind solche Gegenstände mit einem Überzug
+versehen, so muss dieser so beschaffen sein, dass der Grenzwert bei normalem
+Gebrauch des Gegenstandes während eines Zeitraums von mindestens zwei Jahren
+nicht überschritten wird (Grenzwert).
+2 Stäbe, die während der Epithelisation der beim Durchstechen verursachten Wunde
+
+in durchstochenen Ohren oder andere durchstochene Körperteile eingeführt werden,
+dürfen nicht mehr als 0,05 Massenprozent Nickel enthalten (Grenzwert). Dies gilt
+auch für ihre Verschlussteile.
 Art. 26
 
 Textile Materialien
@@ -617,7 +624,8 @@ usw.;
 
 b.
 
-textile Gegenstände, die zur Ausstattung und Auskleidung von Räumen bestimmt sind (Bettwäsche, Tischtücher, Möbelstoffe, Teppiche, Vorhänge,
+textile Gegenstände, die zur Ausstattung und Auskleidung von Räumen
+bestimmt sind (Bettwäsche, Tischtücher, Möbelstoffe, Teppiche, Vorhänge,
 Gardinen usw.).
 
 2 Das EDI legt in einer Verordnung (Anhang 1) die für Gegenstände nach Absatz 1
@@ -638,12 +646,27 @@ Art. 27
 
 Spielzeug
 
-1 Als Spielzeug gelten alle Gebrauchsgegenstände,
+1 Als Spielzeug gelten alle Gebrauchsgegenstände, die dazu gestaltet oder offen-
 
-die dazu gestaltet oder offensichtlich dazu bestimmt sind, von Kindern bis 14 Jahren zum Spielen verwendet zu
+sichtlich dazu bestimmt sind, von Kindern bis 14 Jahren zum Spielen verwendet zu
 werden.
-
 2 ...20
+
+18
+19
+20
+
+10
+
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669).
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 669).
+Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 669).
+
+Gebrauchsgegenstände
+
+817.04
+
 3 Das EDI regelt in einer Verordnung (Anhang 1):
 
 a.
@@ -663,26 +686,10 @@ Gegenstände für Säuglinge und Kleinkinder
 
 gende Mengen abgeben:
 a.
-18
-19
-20
-21
-
-10
 
 0,01 mg N-Nitrosamine pro kg Elastomer- oder Gummiteile;
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 669).
-Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 669).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
-
-Gebrauchsgegenstände
 
 b.
-
-817.04
 
 0,1 mg N-nitrosierbare Stoffe pro Kilogramm Elastomer- oder Gummiteile.
 
@@ -715,8 +722,31 @@ Besondere Anforderungen
 
 1 Für die Herstellung von Gegenständen nach Artikel 29 dürfen keine Substanzen
 
-(Farbstoffe, Pigmente, Lösungsmittel, Weichmacher, Füllstoffe oder Konservierungsmittel) in einer Menge oder in einer Weise verwendet werden, welche die Gesundheit gefährden kann. Die akutorale Letaldosis (Art. 4 Abs. 4 der Giftverordnung
-vom 19. Sept. 198326) der Gesamtrezeptur darf 2000 mg pro Kilogramm Körpergewicht nicht unterschreiten.
+(Farbstoffe, Pigmente, Lösungsmittel, Weichmacher, Füllstoffe oder Konservie21
+22
+23
+24
+25
+
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669).
+Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+Ursprünglich 2. Abschn. des 6. Kap. Fassung gemäss Ziff. I der V vom 27. März 2002,
+in Kraft seit 1. Mai 2002 (AS 2002 669).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 669).
+
+11
+
+817.04
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+rungsmittel) in einer Menge oder in einer Weise verwendet werden, welche die
+Gesundheit gefährden kann. Die akutorale Letaldosis (Art. 4 Abs. 4 der Giftverordnung vom 19. Sept. 198326) der Gesamtrezeptur darf 2000 mg pro Kilogramm Körpergewicht nicht unterschreiten.
 2 Eine Aromatisierung oder Parfümierung ist nur zum Überdecken störender Gerü-
 
 che erlaubt. Dabei dürfen keine an Lebensmittel erinnernde Stoffe, z. B. Apfelaroma, verwendet werden.
@@ -727,28 +757,6 @@ Art. 31
 Überzüge von Malfarben, Zeichen- und Malgeräten
 
 Die Überzüge von Bleistiften, Farbstiften, Faserschreibern, Kugelschreibern, Filzstiften, Pinseln und ähnlichen Gegenständen müssen speichelecht sein und dürfen im
-22
-23
-24
-25
-26
-
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
-Eingefügt durch Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-Ursprünglich 2. Abschn. des 6. Kap. Fassung gemäss Ziff. I der V vom 27. März 2002, in
-Kraft seit 1. Mai 2002 (AS 2002 669).
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
-SR 813.01
-
-11
-
-817.04
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 standardisierten Lässigkeitstest höchstens folgende Mengen toxischer Stoffe abgeben (Grenzwerte):27
 –
 
@@ -813,9 +821,18 @@ Art. 32
 Wasserfarben
 
 Wasserfarben dürfen, bezogen auf das Gewicht der unbehandelten Probe (vor allfälliger Extraktion von Fett, Öl oder ähnlichen Substanzen), im standardisierten Lässigkeitstest höchstens folgende Mengen toxischer Stoffe abgeben (Grenzwerte):28
+
+26
+27
+28
+
+12
+
 –
 
 Antimon
+
+60 mg/kg
 
 –
 
@@ -834,6 +851,14 @@ Barium
 Blei
 
 90 mg/kg
+
+SR 813.01
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
+Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
+
+817.04
+
+Gebrauchsgegenstände
 
 –
 
@@ -857,34 +882,19 @@ Quecksilber
 
 Summe aromatischer Amine, als Anilin
 bestimmt, mit Ausnahme der nachfolgend
-nannten
-
-–
-
-27
-28
-
-12
-
-60 mg/kg
+genannten
 
 50 mg/kg
-ge-
+
+–
 
 Summe von Benzidin, 2-Aminoaphtalin,
 4-Aminobiphenyl und andere biologisch gleich
 wirkende Amine
 
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
-Fassung gemäss Ziff. I der V vom 19. Dez. 1997 (AS 1998 144).
-
 5 mg/kg
 
-Gebrauchsgegenstände
-
 Art. 3329
-
-817.04
 
 Minen, Kreiden
 
@@ -915,32 +925,13 @@ Kerzen und ähnliche Gegenstände
 
 Kerzen, Räucherstäbchen und ähnliche Gegenstände dürfen beim Verbrennungsprozess Stoffe oder Stoffgemische nur in Mengen freisetzen, welche die Gesundheit
 nicht gefährden.
-Art. 36
-
-Streichhölzchen
-
-1 Es ist verboten, Streichhölzchen mit weissem Phosphor an Konsumentinnen oder
-
-Konsumenten abzugeben.
-2 Streichhölzchen
-
-dürfen nur in Verpackungen, Paketen und Schachteln verkauft
-werden, auf welchen die Firma der Herstellerin oder des Herstellers oder ihre eingetragene Marke angegeben ist.
-
-3 Die
-
-mit den Zündhölzchen unmittelbar in Berührung gelangende Verpackung
-(Schachtel, Umschlag der Abreissstreichhölzchen usw.) muss aus widerstandsfähigem Material hergestellt sein und den nötigen Schutz gewährleisten. Die Bestimmungen der Vorschriften der Anlage 1 zur Transportverordnung vom 5. November
-198631 bleiben vorbehalten.
 
 29
 30
-31
 
 Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 669).
 Ursprünglich Kap. 6.
-SR 742.401
 
 13
 
@@ -948,13 +939,28 @@ SR 742.401
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+Art. 36
+
+Streichhölzchen
+
+1 Es ist verboten, Streichhölzchen mit weissem Phosphor an Konsumentinnen oder
+
+Konsumenten abzugeben.
+2 Streichhölzchen dürfen nur in Verpackungen, Paketen und Schachteln verkauft
+
+werden, auf welchen die Firma der Herstellerin oder des Herstellers oder ihre eingetragene Marke angegeben ist.
+3 Die
+
+mit den Zündhölzchen unmittelbar in Berührung gelangende Verpackung
+(Schachtel, Umschlag der Abreissstreichhölzchen usw.) muss aus widerstandsfähigem Material hergestellt sein und den nötigen Schutz gewährleisten. Die Bestimmungen der Vorschriften der Anlage 1 zur Transportverordnung vom 5. November
+198631 bleiben vorbehalten.
+
 Art. 37
 
 Scherzartikel
 
-1 Scherzartikel
+1 Scherzartikel oder zu ähnlichen Zwecken bestimmte Gegenstände dürfen keine
 
-oder zu ähnlichen Zwecken bestimmte Gegenstände dürfen keine
 Stoffe in Mengen, welche die Gesundheit gefährden, enthalten. Verboten sind
 namentlich:
 a.
@@ -993,19 +999,24 @@ h.
 Flüchtige Ester der Bromessigsäure: Methylbromacetat, Ethylbromacetat,
 Propylbromacetat, Butylbromacetat.
 
-2 Gegenstände,
+2 Gegenstände, bei denen aufgrund ihrer Form, ihres Geruches, ihres Aussehens
 
-bei denen aufgrund ihrer Form, ihres Geruches, ihres Aussehens
-usw. vorhersehbar ist, dass sie insbesondere von Kindern, mit Lebensmitteln verwechselt werden und deshalb gelutscht oder geschluckt werden und dadurch die Gesundheit gefährden können, sind verboten.
+usw. vorhersehbar ist, dass sie insbesondere von Kindern, mit Lebensmitteln verwechselt werden und deshalb gelutscht oder geschluckt werden und dadurch die
+Gesundheit gefährden können, sind verboten.
+
+31
+
+14
+
+SR 742.401
+
+Gebrauchsgegenstände
+
+817.04
 
 8. Kapitel:32 Meldewesen
 Art. 38
 Die kantonalen Vollzugsbehörden melden dem Bundesamt die von ihnen vorgenommenen Beanstandungen von Gebrauchsgegenständen, wenn:
-
-32
-
-14
-
 a.
 
 eine akute Gesundheitsgefährdung besteht; oder
@@ -1014,12 +1025,6 @@ b.
 
 die beanstandeten Gebrauchsgegenstände an eine unbestimmte Zahl von
 Konsumentinnen oder Konsumenten abgegeben worden sind und die Bevölkerung mehrerer Kantone gefährdet ist.
-
-Ursprünglich Kap. 7.
-
-Gebrauchsgegenstände
-
-817.04
 
 9. Kapitel:33 Schlussbestimmungen
 Art. 39
@@ -1030,9 +1035,12 @@ Art. 39
 
 stellt, gekennzeichnet, abgepackt oder importiert werden. Sie können noch bis zum
 30. Juni 1998 an Konsumentinnen oder Konsumenten abgegeben werden.
-2 Für die vom EDI für Gebrauchsgegenstände festgelegten Höchstmengen von Mi-
+2 Für
 
-kroorganismen (Art. 2 Abs. 2) gelten abweichend von Absatz 1 die vom EDI festgelegten Übergangsbestimmungen.
+die vom EDI für Gebrauchsgegenstände festgelegten Höchstmengen von
+Mikroorganismen (Art. 2 Abs. 2) gelten abweichend von Absatz 1 die vom EDI
+festgelegten Übergangsbestimmungen.
+
 3 Bewilligungen, welche nach altem Recht unbefristet erteilt worden sind, müssen
 
 bis zum 30. Juni 1998 erneuert werden. Bis zu diesem Zeitpunkt nicht erneuerte
@@ -1047,22 +1055,15 @@ Schlussbestimmung der Änderung vom 19. Dezember 199734
 Gebrauchsgegenstände dürfen noch bis zum 31. Dezember 1999 nach bisherigem
 Recht (Fassung vom 1. März 199535) an Konsumentinnen und Konsumenten abgegeben werden.
 
-Schlussbestimmung der Änderung vom 27. März 200236
-1 Gebrauchsgegenstände dürfen noch bis zum 30. April 2004 nach bisherigem Recht
-
-hergestellt, abgepackt, gekennzeichnet, importiert und an Konsumentinnen und
-Konsumenten abgegeben werden.
-2 Keine Übergangsfrist gilt für Artikel 28 Absatz 4.
-
+32
 33
 34
 35
-36
 
+Ursprünglich Kap. 7.
 Ursprünglich Kap. 8.
 AS 1998 144
 AS 1995 1643
-AS 2002 669
 
 15
 
@@ -1070,56 +1071,80 @@ AS 2002 669
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+Schlussbestimmung der Änderung vom 27. März 200236
+1 Gebrauchsgegenstände dürfen noch bis zum 30. April 2004 nach bisherigem Recht
+
+hergestellt, abgepackt, gekennzeichnet, importiert und an Konsumentinnen und
+Konsumenten abgegeben werden.
+2 Keine Übergangsfrist gilt für Artikel 28 Absatz 4.
+
+Schlussbestimmung der Änderung vom 15. Dezember 200337
+Textilerzeugnisse, die Altfasern enthalten und aromatische Amine vom Färben
+dieser Altfasern freisetzen können, dürfen noch bis zum 31. Dezember 2004 an
+Konsumentinnen und Konsumenten abgegeben werden, sofern das Textilerzeugnis
+nicht mehr als 70 mg aromatische Amine pro Kilogramm enthält (Grenzwert).
+
+36
+37
+
+16
+
+AS 2002 669
+AS 2004 1111
+
+817.04
+
+Gebrauchsgegenstände
+
 Anhang 1
 
-Liste der Departementsverordnungen, die gestützt auf Delegationsbestimmungen in dieser Verordnung erlassen werden
+Liste der Departementsverordnungen, die gestützt auf
+Delegationsbestimmungen in dieser Verordnung erlassen werden
 
-37
 38
 39
 40
 41
 42
 43
-
-16
+44
 
 a.
 
 Zu Artikel 2 Absatz 2:
 die Verordnung über die hygienisch-mikrobiologischen Anforderungen an
-Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal37
+Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal38
 
 b.
 
 Zu Artikel 11 Absatz 1:
-die Verordnung über Materialien und Gegenstände aus Kunststoff38
+die Verordnung über Materialien und Gegenstände aus Kunststoff39
 
 c.
 
 Zu Artikel 15 Absatz 1:
-die Verordnung über Zellglasfolien39
+die Verordnung über Zellglasfolien40
 
 d.
 
 Zu Artikel 22:
-die Verordnung über kosmetische Mittel40
+die Verordnung über kosmetische Mittel41
 
 e.
 
 Zu Artikel 26 Absatz 2:
 die Verordnung über die Beurteilung und Kennzeichnung der Brennbarkeit
-von textilen Materialien41
+von textilen Materialien42
 
 f.
 
 Zu Artikel 27 Absatz 3:
-die Verordnung über die Sicherheit von Spielzeug42
+die Verordnung über die Sicherheit von Spielzeug43
 
 g.
 
 Zu Artikel 34 Absatz 2:
-die Verordnung über Druckgaspackungen43
+die Verordnung über Druckgaspackungen44
 
 SR 817.051
 SR 817.041.1
@@ -1129,17 +1154,21 @@ SR 817.043.1
 SR 817.044.1
 SR 817.045.1
 
+17
+
 817.04
 
-Gebrauchsgegenstände
+Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 244
+Anhang 245
 (Art. 21 Abs. 3)
 
 Beispielhafte Liste der nach Gruppen geordneten
 kosmetischen Mittel
 
-44
+45
+
+18
 
 –
 
@@ -1238,17 +1267,15 @@ Insektenrepellentien
 Fassung gemäss Ziff. II der V vom 27. März 2002, in Kraft seit 1. Mai 2002
 (AS 2002 669).
 
-17
-
 817.04
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Gebrauchsgegenstände
 
-Anhang 345
+Anhang 346
 (Art. 26a)
 
-A. Gebrauchsgegenstände, die keine Azofarbstoffe nach Artikel 26a
-enthalten dürfen:
+A. Gebrauchsgegenstände, die keine Azofarbstoffe nach Art. 26a
+enthalten dürfen
 Textil- und Ledererzeugnisse, die mit dem menschlichen Körper direkt und längere
 Zeit in Berührung kommen können, wie:
 a.
@@ -1267,9 +1294,9 @@ Textil- und Lederspielwaren und Spielwaren mit Textil- oder Lederkleidung;
 
 d.
 
-Teppiche (ausgenommen handgefertigte Orientteppiche).
+Garne und Gewebe, die zur Abgabe an die Konsumentinnen und Konsumenten bestimmt sind.
 
-B. Liste der aromatischen Amine nach Artikel 26a
+B. Liste der aromatischen Amine nach Art. 26a
 LaufNummer
 
 CASNummer
@@ -1299,8 +1326,6 @@ StoffName
 97-56-3
 
 612-042-00-2
-612-022-00-3
-611-006-00-3
 
 202-199-1
 202-441-6
@@ -1317,14 +1342,39 @@ StoffName
 615-05-4
 101-77-9
 
-6121-051-00-1
+10
+
+Biphenyl-4-ylamin
+4-Aminobiphenyl
+Xenylamin
+Benzidin
+4-Chlor-o-toluidin
+2-Naphtylamin
+o-Aminoazotoluol
+4-Amino-2’,3-dimethylazobezol
+4-o-Tolylazo-o-toluidin
+5-Nitro-o-toluidin
+4-Chloranilin
+4-Methoxy-m-phenylendiamin
+4,4’-Methylendianilin
+4,4’-Diaminodiphenlymethan
+3,3’-Dichlorbenzidin
+3,3’-Dichlorbiphenyl4,4’-ylendiaminen
+3,3’-Dimethoxybenzidin
+o-Dianisidin
+3,3’-Dimethylbenzidin
+4,4’-Bi-o-Toluidin
+4,4’-Methylendi-o-toluidin
+
+612-022-00-3
+611-006-00-3
+
+612-051-00-1
 
 202-765-8
 203-401-0
 210-406-1
 202-974-4
-
-10
 
 91-94-1
 
@@ -1356,38 +1406,18 @@ StoffName
 
 212-658-8
 
-Biphenyl-4-ylamin
-4-Aminobiphenyl
-Xenylamin
-Benzidin
-4-Chlor-o-toluidin
-2-Naphtylamin
-o-Aminoazotoluol
-4-Amino-2’’,3-dimethylazobezol
-4-o-Tolylazo-o-toluidin
-5-Nitro-o-toluidin
-4-Chloranilin
-4-Methoxy-m-phenylendiamin
-4,4’’-Methylendianilin
-4,4’’-Diaminodiphenlymethan
-3,3’’-Dichlorbenzidin
-3,3’’-Dichlorbiphenyl4.4’’ylendiaminen
-3,3’’-Dimethoxybenzidin
-o-Dianisidin
-3,3’’-Dimethylbenzidin
-4,4’’-Bi-o-Toluidin
-4,4’’-Methylendi-o-toluidin
+46
 
-45
+612-137-00-9
 
-18
+Fassung gemäss Ziff. II der V vom 12. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 1111).
 
-Fassung gemäss Ziff. II der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 669).
+19
 
 817.04
 
-Gebrauchsgegenstände
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 LaufNummer
 
@@ -1417,6 +1447,23 @@ CASNummer
 137-17-7
 90-04-0
 
+612-099-00-3
+612-035-00-4
+
+202-453-1
+205-282-0
+201-963-1
+
+22
+
+60-09-3
+
+611-008-00-4
+
+200-453-6
+
+20
+
 IndexNummer
 
 EGNummer
@@ -1427,16 +1474,17 @@ StoffName
 
 6-Methoxy-m-toluidin
 p-Cresidin
-4,4’’-Methylen-bis-(2-chloranilin)
-2,2,’’-Dichlor-4,4’’methylendianilin
-4,4’’-Oxydianilin
-4,4’’-Thiodianilin
+4,4’-Methylen-bis-(2-chloranilin)
+2,2’-Dichlor-4,4’-methylendianilin
+4,4’-Oxydianilin
+4,4’-Thiodianilin
 o-Toluidin
 2-Aminotoluol
 4-Methyl-m-phenylendiamin
 2,4,5-Trimethylanilin
 o-Anisidin
 2-Methoxyanilin
+4-Aminoazobenzol
 
 612-078-00-9
 
@@ -1447,18 +1495,3 @@ o-Anisidin
 202-977-0
 205-307-9
 202-429-0
-
-612-099-00-3
-612-0354-00-4
-
-202-453-1
-205-282-0
-201-963-12
-
-19
-
-817.04
-
-20
-
-Lebensmittelpolizei und Gebrauchsgegenstände
