@@ -5,35 +5,34 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4892_4892_4892"
 title: "Verordnung 1 vom 20. Oktober 1995 über Luftfahrzeug-Unterhaltsbetriebe (VJAR-145)"
 short: "VJAR-145"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4892_4892_4892/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4892_4892_4892-20001001-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4892_4892_4892/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4892_4892_4892-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Luftfahrzeug-Unterhaltsbetriebe
+Verordnung 1
+über die Luftfahrzeug-Unterhaltsbetriebe1
 
 748.127.3
 
 (VJAR-145)
-vom 20. Oktober 1995 (Stand am 10. Oktober 2000)
+vom 20. Oktober 1995 (Stand am 6. April 2004)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation,1
+Kommunikation,2
 gestützt auf die Artikel 6a, 57 und 58 des Luftfahrtgesetzes
-vom 21. Dezember 19482 (LFG)
+vom 21. Dezember 19483 (LFG)
 und die Artikel 21, 24–26 und 138a der Luftfahrtverordnung
-vom 14. November 19733,
+vom 14. November 19734,
 verordnet:
-
 Art. 1
 
 Geltungsbereich
 
 1 Diese Verordnung gilt für Betriebe, die in der Schweiz nach den entsprechenden
 
-von den Joint Aviation Authorities (JAA)4 erlassenen technischen Vorschriften
-(JAR 145)5 Unterhaltsarbeiten an Luftfahrzeugen oder Luftfahrzeugteilen durchführen.
+von den Joint Aviation Authorities (JAA)5 erlassenen technischen Vorschriften (JAR
+145)6 Unterhaltsarbeiten an Luftfahrzeugen oder Luftfahrzeugteilen durchführen.
 2 Diese Verordnung gilt auch auf dem Flughafen Basel-Mülhausen für Unterhaltsbe-
 
 triebe, die einen vom Bundesamt für Zivilluftfahrt (Bundesamt) ausgestellten Unterhaltsbetriebsausweis besitzen.
@@ -57,20 +56,20 @@ Unterhaltsbetriebsausweis
 1 Betriebe, die gemäss JAR 145 Unterhaltsarbeiten an Luftfahrzeugen und Luftfahr-
 
 zeugteilen ausführen und bescheinigen wollen, bedürfen eines Unterhaltsbetriebsausweises.
-2 Erteilung, Erneuerung und Erweiterung von Unterhaltsbetriebsausweisen richten
 
-sich nach JAR 145.
 AS 1995 4892
 1
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Anhang 2 Ziff. 2 der V 2 vom 19. März 2004 über LuftfahrzeugUnterhaltsbetriebe (SR 748.127.4).
 2
-SR 748.0
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 3
-SR 748.01
+SR 748.0
 4
+SR 748.01
+5
 Adresse: Joint Aviation Authorities, Saturnusstraat 8–10, P. O. Box 3000,
 2130 KA Hoofddorp, Netherlands
-5
+6
 Joint Aviation Requirements on Approved Maintenance Organisations
 
 1
@@ -79,9 +78,12 @@ Joint Aviation Requirements on Approved Maintenance Organisations
 
 Luftfahrt
 
-3 JAR 145 kann beim Bundesamt6 eingesehen und bei der zuständigen Stelle der
-JAA7 gegen Entgelt bezogen werden. JAR 145 wird nicht in der Amtlichen Sammlung publiziert und nicht übersetzt.
+2 Erteilung, Erneuerung und Erweiterung von Unterhaltsbetriebsausweisen richten
 
+sich nach JAR 145.
+3 JAR 145 kann beim Bundesamt7 eingesehen und bei der zuständigen Stelle der
+
+JAA8 gegen Entgelt bezogen werden. JAR 145 wird nicht in der Amtlichen Sammlung publiziert und nicht übersetzt.
 Art. 3
 
 Unterhaltsbetriebe im Ausland
@@ -96,14 +98,16 @@ Die Rechte und Pflichten des Inhabers eines Unterhaltsbetriebsausweises richten
 sich nach JAR 145.
 Art. 5
 
-Berechtigungen des Personals8
+Berechtigungen des Personals9
 
 1 Ein angemessener Anteil des betriebseigenen Unterhaltspersonals muss berechtigt
 
 sein, Unterhaltsbescheinigungen auszustellen.
-2 Die Berechtigungen richten sich nach der Verordnung vom 25. August 20009 über
+2 Die Berechtigungen richten sich nach der Verordnung vom 25. August 200010 über
 
-das Lizenzwesen für Luftfahrzeug-Unterhaltspersonal (VJAR-66) und nach der Verordnung vom 25. August 200010 über das Luftfahrzeug-Unterhaltspersonal (VUP).11
+das Lizenzwesen für Luftfahrzeug-Unterhaltspersonal (VJAR-66) und nach der
+Verordnung vom 25. August 200011 über das Luftfahrzeug-Unterhaltspersonal
+(VUP).12
 Art. 6
 
 Technische Mitteilungen
@@ -118,19 +122,14 @@ werden.
 
 im Anhang zu dieser Verordnung aufgeführt. Es wird vom Bundesamt periodisch
 nachgeführt.
-Art. 7
 
-Gültigkeit des Unterhaltsbetriebsausweises
-
-Der Unterhaltsbetriebsausweis ist unbefristet gültig. In besonderen Fällen kann das
-Bundesamt die Geltungsdauer befristen.
-6
 7
-
 8
+
 9
 10
 11
+12
 
 2
 
@@ -139,18 +138,22 @@ Adresse: IHS Aviation Information, 15 Inverness Way Est, Englewood, CO 80112. US
 (http://www.ihsaviation.com)
 Bezugsadresse in der Schweiz: Technischer Fachbuch-Vertrieb AG, Spitalstrasse 12,
 2501 Biel (www.tfv.ch)
-Fassung gemäss Art. 7 Ziff. 1 der V vom 25. Aug. 2000 über das Lizenzwesen für
-Luftfahrzeug-Unterhaltspersonal, in Kraft seit 1. Okt. 2000 (SR 748.127.22).
+Fassung gemäss Art. 7 Ziff. 1 der V vom 25. Aug. 2000 über das Lizenzwesen für Luftfahrzeug-Unterhaltspersonal, in Kraft seit 1. Okt. 2000 (SR 748.127.22).
 SR 748.127.22
 SR 748.127.2
-Fassung gemäss Art. 7 Ziff. 1 der V vom 25. Aug. 2000 über das Lizenzwesen für
-Luftfahrzeug-Unterhaltspersonal, in Kraft seit 1. Okt. 2000 (SR 748.127.22)
+Fassung gemäss Art. 7 Ziff. 1 der V vom 25. Aug. 2000 über das Lizenzwesen für Luftfahrzeug-Unterhaltspersonal, in Kraft seit 1. Okt. 2000 (SR 748.127.22)
 
-Luftfahrzeug-Unterhaltsbetriebe
+Luftfahrzeug-Unterhaltsbetriebe – V1
 
-Art. 8
+Art. 7
 
 748.127.3
+
+Gültigkeit des Unterhaltsbetriebsausweises
+
+Der Unterhaltsbetriebsausweis ist unbefristet gültig. In besonderen Fällen kann das
+Bundesamt die Geltungsdauer befristen.
+Art. 8
 
 Entzug oder Einschränkungen
 
@@ -177,7 +180,7 @@ Art. 9
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 8. Juli 198512 über die Luftfahrzeug-Unterhaltsbetriebe und
+Die Verordnung vom 8. Juli 198513 über die Luftfahrzeug-Unterhaltsbetriebe und
 das Unterhaltspersonal wird wie folgt geändert:
 Titel
 ...
@@ -190,10 +193,7 @@ Art. 2, sechster und siebter Begriff
 In dieser Verordnung bedeuten:
 JAA (Joint Aviation Authorities): Aufgehoben
 JAR (Joint Aviation Requirements): Aufgehoben
-Art. 3–22 sowie 24
-Aufgehoben
-
-12
+13
 
 [AS 1985 1548, 1993 2311, 1995 123 4892 Art. 9. AS 2000 2412 Art. 30]
 
@@ -203,6 +203,8 @@ Aufgehoben
 
 Luftfahrt
 
+Art. 3–22 sowie 24
+Aufgehoben
 Art. 56 Abs. 1 und 3
 ...
 Art. 10
@@ -215,7 +217,7 @@ Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
 748.127.3
 
-Luftfahrzeug-Unterhaltsbetriebe
+Luftfahrzeug-Unterhaltsbetriebe – V1
 
 Anhang
 (Art. 6)
