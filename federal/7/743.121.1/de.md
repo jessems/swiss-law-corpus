@@ -1,0 +1,22 @@
+---
+jurisdiction: "CH"
+sr: "743.121.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/1987/902_902_902"
+title: "Verordnung vom 11. April 1986 über die Sicherheitsanforderungen an Umlaufbahnen mit kuppelbaren Klemmen (Umlaufbahnverordnung)"
+lang: "de"
+version: "2004-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/902_902_902/20040515/de/xml/fedlex-data-admin-ch-eli-cc-1987-902_902_902-20040515-de-xml-5.xml"
+format: "akn"
+---
+
+743.121.1
+
+Verordnung <br>über die Sicherheitsanforderungen an Umlaufbahnen mit kuppelbaren Klemmen
+
+(Umlaufbahnverordnung)[^1]
+
+vom 11. April 1986 (Stand am 15. Mai 2004)
+
+In Kraft getreten am 1. Mai 1986
+
+[^1]: Der Text dieser Verordnung wird in der AS nicht veröffentlicht (AS 1987 902; 2004 3027). Er kann beim Bundesamt für Bauten und Logistik (BBL), Vertrieb Publikationen, 3003 Bern (www.bundespublikationen.admin.ch) bezogen oder im Internet über www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV > Umlaufbahnverordnung eingesehen werden.
