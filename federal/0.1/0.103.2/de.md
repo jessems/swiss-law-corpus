@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2003-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20031105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20031105-de-pdf-a.pdf"
+version: "2004-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20040123/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20040123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 25. November 2003)
+(Stand am 16. März 2004)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -89,7 +89,8 @@ worden ist, die in amtlicher Eigenschaft gehandelt haben;
 b)
 
 dafür Sorge zu tragen, dass jeder, der eine solche Beschwerde erhebt, sein
-Recht durch das zuständige Gerichts-, Verwaltungs- oder Gesetzgebungsorgan oder durch eine andere, nach den Rechtsvorschriften des Staates zuständige Stelle feststellen lassen kann, und den gerichtlichen Rechtsschutz auszubauen;
+Recht durch das zuständige Gerichts-, Verwaltungs- oder Gesetzgebungsorgan oder durch eine andere, nach den Rechtsvorschriften des Staates zuständige Stelle feststellen lassen kann, und den gerichtlichen Rechtsschutz
+auszubauen;
 
 c)
 
@@ -134,7 +135,8 @@ Teil III
 Art. 6
 (1) Jeder Mensch hat ein angeborenes Recht auf Leben. Dieses Recht ist gesetzlich
 zu schützen. Niemand darf willkürlich seines Lebens beraubt werden.
-(2) In Staaten, in denen die Todesstrafe nicht abgeschafft worden ist, darf ein Todesurteil nur für schwerste Verbrechen auf Grund von Gesetzen verhängt werden,
+(2) In Staaten, in denen die Todesstrafe nicht abgeschafft worden ist, darf ein
+Todesurteil nur für schwerste Verbrechen auf Grund von Gesetzen verhängt werden,
 die zur Zeit der Begehung der Tat in Kraft waren und die den Bestimmungen dieses
 Paktes und der Konvention über die Verhütung und Bestrafung des Völkermordes
 nicht widersprechen. Diese Strafe darf nur auf Grund eines von einem zuständigen
@@ -697,7 +699,8 @@ einsetzen. Die Kommission stellt den beteiligten Vertragsstaaten ihre guten
 
 Menschenrechte und Grundfreiheiten
 
-Dienste zur Verfügung, um auf der Grundlage der Achtung dieses Paktes eine gütliche Regelung der Sache herbeizuführen.
+Dienste zur Verfügung, um auf der Grundlage der Achtung dieses Paktes
+eine gütliche Regelung der Sache herbeizuführen.
 b)
 
 Die Kommission besteht aus fünf mit Einverständnis der beteiligten Vertragsstaaten ernannten Personen. Können sich die beteiligten Vertragsstaaten
@@ -740,16 +743,15 @@ nimmt die Kommission in ihren Bericht ihre Feststellungen zu allen für den
 Streit zwischen den beteiligten Vertragsstaaten erheblichen Sachfragen sowie ihre Ansichten über Möglichkeiten einer gütlichen Regelung auf. Der
 Bericht enthält auch die schriftlichen Stellungnahmen der beteiligten Vertragsstaaten und ein Protokoll über ihre mündlichen Stellungnahmen;
 
-d)
-
-wenn der Bericht der Kommission gemäss Buchstabe c vorgelegt wird, teilen die beteiligten Vertragsstaaten dem Vorsitzenden des Ausschusses inner-
-
 Bürgerliche und politische Rechte
+
+d)
 
 0.103.2
 
-halb von drei Monaten nach Erhalt des Berichts mit, ob sie mit dem Inhalt
+wenn der Bericht der Kommission gemäss Buchstabe c vorgelegt wird, teilen die beteiligten Vertragsstaaten dem Vorsitzenden des Ausschusses innerhalb von drei Monaten nach Erhalt des Berichts mit, ob sie mit dem Inhalt
 des Kommissionsberichts einverstanden sind.
+
 (8) Die Bestimmungen dieses Artikels lassen die in Artikel 41 vorgesehenen Aufgaben des Ausschusses unberührt.
 (9) Die beteiligten Vertragsstaaten tragen gleichermassen alle Ausgaben der Kommissionsglieder auf der Grundlage von Voranschlägen, die der Generalsekretär der
 Vereinten Nationen erstellt.
@@ -857,7 +859,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich des Paktes am 5. November 2003
+Geltungsbereich des Paktes am 23. Januar 2004
 Vertragsstaaten
 
 Ratifikation
@@ -893,7 +895,7 @@ China
 Macau*
 Costa Rica
 Côte d'Ivoire
-Dänemark*
+Dänemark* **
 Deutschland*
 Dominica
 Dominikanische Republik
@@ -903,7 +905,7 @@ El Salvador
 Eritrea
 Estland
 Finnland*
-Frankreich*
+Frankreich* **
 Gabun
 Gambia*
 
@@ -1108,10 +1110,10 @@ Iran
 Irland*
 Island*
 Israel*
-Italien*
+Italien* **
 Jamaika
 Japan*
-Jemen*
+Jemen
 Jordanien
 Kambodscha
 Kamerun
@@ -1361,7 +1363,7 @@ Niger
 7. März
 Nigeria
 29. Juli
-Norwegen*
+Norwegen
 13. September
 Österreich*
 10. September
@@ -1375,7 +1377,7 @@ Peru*
 Philippinen*
 Polen*
 18. März
-Portugal*
+Portugal* **
 15. Juni
 Ruanda
 16. April
@@ -1387,6 +1389,7 @@ Sambia
 10. April
 San Marino
 18. Oktober
+St. Vincent und die Grenadinen 9. November
 Schweden*
 6. Dezember
 Schweiz*
@@ -1401,7 +1404,7 @@ Sierra Leone
 23. August
 Simbabwe*
 13. Mai
-Slowakei*
+Slowakei* **
 28. Mai
 Slowenien*
 6. Juli
@@ -1411,7 +1414,6 @@ Spanien*
 27. April
 Sri Lanka*
 11. Juni
-St. Vincent und die Grenadinen 9. November
 Südafrika*
 10. Dezember
 Sudan
@@ -1437,7 +1439,7 @@ In-Kraft-Treten
 1978
 1986 B
 1993 B
-1972
+1972 B
 1978
 1977
 1992 B
@@ -1450,6 +1452,7 @@ In-Kraft-Treten
 1973
 1984 B
 1985 B
+1981 B
 1971
 1992 B
 1978
@@ -1462,7 +1465,6 @@ In-Kraft-Treten
 1990 B
 1977
 1980 B
-1981 B
 1998
 1986 B
 1976 B
@@ -1495,6 +1497,7 @@ In-Kraft-Treten
 23. März
 10. Juli
 18. Januar
+9. Februar
 23. März
 18. September
 13. Mai
@@ -1507,7 +1510,6 @@ In-Kraft-Treten
 24. April
 27. Juli
 11. September
-9. Februar
 10. März
 18. Juni
 28. März
@@ -1540,6 +1542,7 @@ In-Kraft-Treten
 1976
 1984
 1986
+1982
 1976
 1992
 1978
@@ -1552,7 +1555,6 @@ In-Kraft-Treten
 1990
 1977
 1980
-1982
 1999
 1986
 1977
@@ -1575,6 +1577,8 @@ Tansania
 11. Juni
 Thailand*
 29. Oktober
+Timor-Leste
+18. September
 Togo
 24. Mai
 Trinidad und Tobago*
@@ -1585,14 +1589,16 @@ Tschechische Republik
 22. Februar
 Tunesien*
 18. März
+Türkei*
+23. September
 Turkmenistan
 1. Mai
 Uganda
 21. Juni
 Ukraine*
 12. November
-Ungarn*
 17. Januar
+Ungarn*
 Uruguay
 1. April
 Usbekistan
@@ -1601,20 +1607,20 @@ Venezuela*
 10. Mai
 Vereinigte Staaten*
 8. Juni
+Vereinigtes Königreich* **
 20. Mai
-Vereinigtes Königreich*
+20. Mai
 Bermudas*
-20. Mai
 Britische Jungferninseln*
 20. Mai
-20. Mai
 Falklandinseln*
-Gibraltar*
 20. Mai
+20. Mai
+Gibraltar*
 Guernsey*
 20. Mai
-20. Mai
 Insel Man*
+20. Mai
 Jersey*
 20. Mai
 Kaimaninseln*
@@ -1629,13 +1635,14 @@ Cunha)*
 20. Mai
 Turks- und Caicosinseln*
 20. Mai
-Vietnam*
+Vietnam
 24. September
 Zentralafrikanische Republik
 8. Mai
-Zypern
+Zypern**
 2. April
 *
+**
 
 In-Kraft-Treten
 
@@ -1643,11 +1650,13 @@ In-Kraft-Treten
 1999 B
 1976 B
 1996 B
+2003 B
 1984 B
 1978 B
 1995 B
 1993 N
 1969
+2003
 1997 B
 1995 B
 1973
@@ -1671,11 +1680,13 @@ In-Kraft-Treten
 4. April
 11. September
 29. Januar
+18. Dezember
 24. August
 21. März
 9. September
 1. Januar
 23. März
+23. Dezember
 1. August
 21. September
 23. März
@@ -1699,11 +1710,13 @@ In-Kraft-Treten
 1999
 1976
 1997
+2003
 1984
 1979
 1995
 1993
 1976
+2003
 1997
 1995
 1976
@@ -1747,6 +1760,8 @@ In-Kraft-Treten
 1981
 1976
 
+Vorbehalte und Erklärungen siehe hiernach.
+Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden, mit Ausnahme der Schweiz, in
 der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
 Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
@@ -1788,8 +1803,7 @@ ist eine auf die Rechtsanwendung beschränkte richterliche Prüfung, die kassato
 Artikel 14 Absatz 5:
 Vorbehalten bleibt die Bundesgesetzgebung über die Organisation der Rechtspflege
 im Gebiete des Strafrechts, wenn sie im Fall der erstinstanzlichen Beurteilung durch
-das höchste Gericht eine Ausnahme vom Recht vorsieht, einen Schuldspruch oder
-eine Verurteilung von einer höheren Instanz überprüfen zu lassen.
+
 6
 
 24
@@ -1800,6 +1814,8 @@ Bürgerliche und politische Rechte
 
 0.103.2
 
+das höchste Gericht eine Ausnahme vom Recht vorsieht, einen Schuldspruch oder
+eine Verurteilung von einer höheren Instanz überprüfen zu lassen.
 Artikel 20:
 Die Schweiz behält sich vor, keine neuen Vorkehren zum Verbot der Kriegspropaganda zu ergreifen, wie es von Artikel 20 Paragraph 1 vorgeschrieben ist.
 Artikel 25 Buchstabe b:
