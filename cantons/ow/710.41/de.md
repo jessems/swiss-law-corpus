@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "710.41"
-title: "Regierungsratsbeschluss über die Anpassung des kantonalen Richtplans (Umnutzung Flugplätze Kägiswil und Alpnach)"
+title: "Regierungsratsbeschluss über die Anpassung des kantonalen Richtplans"
 lang: "de"
-version: "2001-01-16"
-source: "https://www.lexfind.ch/tolv/68946/de"
+version: "2001-03-15"
+source: "https://www.lexfind.ch/tolv/68947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13471"
 format: "pdf"
 ---
@@ -12,7 +12,6 @@ format: "pdf"
 710.41
 Regierungsratsbeschluss
 über die Anpassung des kantonalen Richtplans
-(Umnutzung Flugplätze Kägiswil und Alpnach)
 vom 16. Januar 20011
 
 Der Regierungsrat des Kantons Obwalden,
