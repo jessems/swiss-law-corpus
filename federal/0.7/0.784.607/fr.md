@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convention du 3 septembre 1976 portant création de l'Organisation internationale de télécommunications mobiles par satellites (avec ac. d'exploitation et annexes)"
 lang: "fr"
-version: "1997-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/19970626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-19970626-fr-pdf-a.pdf"
+version: "2001-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20010731/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20010731-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,41 +15,48 @@ Texte original
 
 Convention
 portant création de l’Organisation internationale
-de télécommunications maritimes par satellites
-(INMARSAT)
+de télécommunications mobiles par satellites1
 Conclue à Londres le 3 septembre 1976
-Approuvée par l’Assemblée fédérale le 16 décembre 19881
+Approuvée par l’Assemblée fédérale le 16 décembre 19882
 Instrument d’adhésion déposé par la Suisse le 17 mai 1989
 Entrée en vigueur pour la Suisse le 17 mai 1989
 
-(Etat le 25 février 2003)
+(Etat le 8 novembre 2002)
 
 Les Etats Parties à la présente Convention,
 considérant le principe énoncé dans la résolution 1721 (XVI) de l’Assemblée générale des Nations Unies, selon lequel les nations du monde doivent pouvoir communiquer dès que possible au moyen de satellites sur une base mondiale et non discriminatoire,
 considérant les dispositions pertinentes du Traité sur les principes régissant les
-activités des Etats en matière d’exploration et d’utilisation de l’espace extra-atmosphérique, y compris la lune et les autres corps célestes, conclu le 27 janvier 19672,
+activités des Etats en matière d’exploration et d’utilisation de l’espace extra-atmosphérique, y compris la lune et les autres corps célestes, conclu le 27 janvier 19673,
 notamment l’article premier qui affirme que l’espace extra-atmosphérique doit être
 utilisé pour le bien et dans l’intérêt de tous les pays,
-tenant compte du fait que le commerce mondial est tributaire des transports par mer,
-par air et par terre,3
-conscients de la possibilité d’améliorer considérablement le système maritime de
-détresse et de sécurité et la liaison entre les navires, entre les navires et leurs compagnies, ainsi qu’entre les équipages ou les passagers à bord et les personnes à terre en
-utilisant des satellites,
-résolus, à cet effet, à fournir pour le bien des navires de tous les pays, en recourant à
-la technique de télécommunications spatiales la plus avancée et la plus appropriée,
-les moyens les plus efficaces et les plus économiques dans toute la mesure compatible avec l’utilisation la plus efficace et la plus équitable du spectre des fréquences
-radioélectriques et des orbites de satellites,
-reconnaissant qu’un système maritime à satellites comprend aussi bien les stations
-terriennes mobiles et les stations terriennes à terre que le secteur spatial,
-
+résolus à cet effet, à continuer à fournir pour le bien des utilisateurs de télécommunications de tous les pays, en recourant à la technique de télécommunications spatiales la plus avancée et la plus appropriée, les moyens les plus efficaces et les plus
+économiques dans toute la mesure compatible avec l’utilisation la plus efficace et la
+plus équitable de spectre des fréquences radioélectriques et des orbites de satellites,
+reconnaissant que l’Organisation internationale de télécommunications mobiles par
+satellites a, conformément à son objectif d’origine, créé un système mondial de
+communications mobiles par satellite pour les communications maritimes, notamment des moyens permettant les communications de détresse et de sécurité, qui sont
+spécifiées dans la Convention internationale de 19744 pour la sauvegarde de la vie
+humaine en mer, avec ses modifications, et dans le Règlement des radiocommunications5 tel que stipulé dans la Constitution6 et la Convention de l’Union internationale
+des télécommunications7, avec ses modifications, comme répondant à certaines
+exigences de radiocommunications du Système mondial de détresse et de sécurité en
+mer (SMDSM);
 RO 1989 1926
 1
-Art. 1 al. 1 de l’AF du 16 déc. 1988 (RO 1989 1925)
+La présente convention, ainsi que son annexe et son accord d’exploitation, a été mise à
+jour selon les Amendements de l’Assemblée d’inmarsat du 16 oct. 1985, du 19 janv. 1989
+(RO 2007 3365) et du 24 avril 1998, en vigueur depuis le 31 juillet 2001 (RO 2007 3937).
 2
-RS 0.790
+Art. 1 al. 1 de l’AF du 16 déc. 1988 (RO 1989 1925)
 3
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
+RS 0.790
+4
+RS 0.747.363.33
+5
+RS 0.784.403.1
+6
+RS 0.784.01
+7
+RS 0.784.02
 
 1
 
@@ -57,8 +64,27 @@ en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
 
 Télécommunications
 
-déclarant qu’un système maritime à satellites doit être également ouvert aux communications aéronautiques et mobiles terrestres, ainsi qu’aux communications dans
-les eaux ne faisant pas partie du milieu marin, pour le bien de tous les pays,4
+rappelant que l’Organisation avait élargi son objectif d’origine en mettant en place
+des communications aéronautiques et mobiles terrestres, ainsi que des communications aéronautiques par satellites pour la gestion du trafic aérien et du contrôle
+opérationnel des aéronefs (services de sécurité aéronautique), et qu’elle met en place
+également des services de radiorepérage;
+reconnaissant que l’augmentation de la concurrence sur le marché des services de
+communications mobiles par satellite a rendu nécessaire que le système à satellites
+d’Inmarsat fonctionne par l’intermédiaire de la Société telle que définie à l’art. 1 afin
+de pouvoir rester viable du point de vue commercial et assurer ainsi, comme principe
+de base, la continuité des services de communications maritimes par satellite de
+détresse et de sécurité pour le Système mondial de détresse et de sécurité en mer
+(SMDSM);
+ayant l’intention que la Société observe certains autres principes de base, notamment
+de ne pas effectuer de discrimination sur la base de la nationalité, de mener des
+activités orientées exclusivement vers des objectifs pacifiques, de viser à desservir
+toutes les régions où il existe un besoin de communications mobiles par satellite, et
+de garantir le principe de concurrence loyale;
+notant que la Société fonctionnera selon des principes financiers et économiques
+sains, compte tenu des principes commerciaux généralement reconnus;
+affirmant qu’un contrôle intergouvernemental est nécessaire pour assurer que la
+Société remplit les obligations de prestataire de services pour le Système mondial de
+détresse et de sécurité en mer (SMDSM) et respecte les autres principes de base;
 sont convenus de ce qui suit:
 Art. 1
 
@@ -67,242 +93,88 @@ Définitions
 Aux fins de la présente Convention:
 a)
 
-l’expression «Accord d’exploitation» désigne l’Accord d’exploitation relatif
-à l’Organisation internationale de télécommunications maritimes par satellites (INMARSAT), y compris son Annexe;
+Le terme «l’Organisation» désigne l’organisation intergouvernementale établie conformément aux dispositions de l’art. 2.
 
 b)
 
-le terme «Partie» désigne un Etat à l’égard duquel la présente Convention est
-entrée en vigueur;
+Le terme «la Société» désigne la ou les structures commerciales constituées
+en application du droit national et par l’intermédiaire desquelles fonctionne
+le système à satellites d’Inmarsat.
 
 c)
 
-le terme «Signataire» désigne soit une Partie, soit un organisme désigné
-conformément au par. 3) de l’art. 2, à l’égard de qui l’Accord d’exploitation
-est entré en vigueur;
+Le terme «Partie» désigne un Etat à l’égard duquel la présente Convention
+est entrée en vigueur.
 
 d)
 
-l’expression «secteur spatial» désigne les satellites, ainsi que les installations
-et équipements de poursuite, de télémesure, de télécommande, de contrôle et
-de surveillance et les installations et équipements connexes, nécessaires au
-fonctionnement de ces satellites;
+L’expression «Accord de services publics» désigne l’Accord mis en application par l’Organisation et la Société, comme indiqué au par. 1 de l’art. 4.
 
 e)
 
-l’expression «secteur spatial d’INMARSAT» désigne le secteur spatial dont
-INMARSAT est propriétaire ou locataire;
-
-f)5 le terme «navire» désigne un bâtiment de quelque type que ce soit, exploité
-en milieu marin ou dans les eaux ne faisant pas partie du milieu marin et englobe, entre autres, les engins à portance dynamique, les engins submersibles, les engins flottants et les plates-formes non ancrées de manière permanente;
-g)
-
-le terme «biens» comprend tout élément à l’égard duquel un droit de propriété peut être exercé, y compris tout droit contractuel;
-
-h)6 le terme «aéronef» désigne tout appareil pouvant se soutenir dans l’atmosphère grâce à des réactions de l’air autres que les réactions de l’air sur la
-surface de la terre;
-i)7
-
-4
-
-5
-6
-7
-
-2
-
-le terme «station terrienne mobile» désigne une station terrienne du service
-mobile par satellites destinée à être utilisée lorsqu’elle est en mouvement, ou
-pendant des haltes en des points non déterminés;
-
-Introduit par l’Assemblée d’INMARSAT le 16 oct. 1985. Nouvelle teneur selon les
-Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989, en vigueur pour la Suisse
-depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Introduit par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le
-13 oct. 1989.
-Introduit par les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989, en
-vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-0.784.607
-
-INMARSAT
-
-j)8
+«SMDSM» désigne le Système mondial de détresse et de sécurité en mer, tel
+qu’établi par l’Organisation maritime internationale.
 
 Art. 2
 
-le terme «station terrienne terrestre» désigne une station terrienne du service
-fixe par satellites ou, dans certains cas, du service mobile par satellites, située en un point déterminé du sol ou à l’intérieur d’une zone déterminée au
-sol et destinée à assurer la liaison de connexion du service mobile par satellites.
-Création d’INMARSAT
+Création de l’Organisation
 
-1) L’Organisation internationale de télécommunications maritimes par satellites
-(INMARSAT), ci-après dénommée «l’Organisation», est créée par les présentes.
-2) L’Accord d’exploitation conclu conformément aux dispositions de la présente
-Convention est ouvert à la signature en même temps que celle-ci.
-3) Chaque Partie signe l’Accord d’exploitation ou désigne un organisme compétent,
-public ou privé, soumis à la juridiction de cette Partie, qui signe l’Accord d’exploitation.
-4) Les administrations et organismes de télécommunications peuvent, en conformité
-avec le droit national applicable, négocier et conclure directement les accords de
-trafic appropriés portant sur l’utilisation qu’ils feront des installations de télécommunications fournies en vertu de la présente Convention et de l’Accord d’exploitation, ainsi que sur les services destinés au public, les installations, la répartition des
-recettes et les dispositions commerciales qui s’y rapportent.
+L’Organisation internationale de télécommunications mobiles par satellites, ci-après
+dénommée «l’Organisation», est créée par les présentes.
+2
+
+Organisation internationale de télécommunications mobiles par satellites
+
 Art. 3
+
+0.784.607
 
 Objectif
 
-1. L’objectif de l’Organisation est de mettre en place le secteur spatial nécessaire
-pour améliorer les communications maritimes et, dans la mesure du possible, les
-communications aéronautiques et mobiles terrestres, ainsi qu’aux communications
-dans les eaux ne faisant pas partie du milieu marin, contribuant ainsi à améliorer les
-communications de détresse et les communications pour la sauvegarde de la vie
-humaine, les communications pour les services de la circulation aérienne, ainsi que
-l’efficacité et la gestion des transports par mer, par air et par terre, les services
-maritimes, aéronautiques et autres services mobiles de correspondance publique et
-les possibilités de radiorepérage.9
-2. L’Organisation vise à desservir toutes les zones dans lesquelles le besoin de
-communications maritimes, aéronautiques et autres communications mobiles se fait
-sentir.10
-3) L’Organisation exerce ses activités à des fins pacifiques exclusivement.
-
-8
-9
-10
-
-Introduit par les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989, en
-vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-3
-
-0.784.607
-Art. 4
-
-Télécommunications
-
-Rapports entre une Partie et son organisme désigné
-
-Lorsqu’un Signataire est un organisme désigné par une Partie:
+L’objectif de l’Organisation consiste à veiller à ce que les principes de base énoncés
+dans le présent article soient respectés par la Société, notamment:
 a)
 
-les rapports entre la Partie et le Signataire sont régis par le droit national applicable;
+assurer la prestation continue des services mondiaux de communications par
+satellite de détresse et de sécurité en mer, notamment ceux qui sont précisés
+dans la Convention internationale de 1974 pour la sauvegarde de la vie
+humaine en mer, avec ses modifications, et dans le Règlement des radiocommunications tel que stipulé dans la Constitution et la Convention de
+l’Union internationale des télécommunications, avec ses modifications,
+concernant le SMDSM;
 
 b)
 
-la Partie établit les directives et instructions appropriées et conformes à son
-droit national, pour faire en sorte que le Signataire s’acquitte de ses responsabilités;
+assurer les services sans aucune discrimination sur la base de la nationalité;
 
 c)
 
-la Partie est dégagée de toute obligation au titre de l’Accord d’exploitation.
-Toutefois, la Partie veille à ce que le Signataire s’acquitte de ses obligations
-au sein de l’Organisation sans violer les engagements que la Partie a acceptés en vertu de la présente Convention ou d’accords internationaux connexes;
+exercer ses activités à des fins pacifiques exclusivement;
 
 d)
 
-si le Signataire se retire ou s’il est mis fin à sa qualité de Membre, la Partie
-agit conformément aux dispositions du par. 3) de l’art. 29 ou du par. 6) de
-l’art. 30.
+desservir toutes les zones dans lesquelles le besoin de communications
+mobiles par satellite se fait sentir, compte dûment tenu des régions rurales et
+isolées des pays en développement;
 
+e)
+
+fonctionner selon les principes de la concurrence loyale, tout en respectant
+les lois et réglementations applicables.
+
+Art. 4
+
+Mise en œuvre des principes de base
+
+1) L’Organisation, avec l’approbation de l’Assemblée, met en application un
+Accord de services publics avec la Société et conclut tout autre accord nécessaire
+pou permettre à l’Organisation de contrôler et de faire respecter par la Société les
+principes de base visés à l’art. 3, ainsi que de mettre en œuvre toute autre disposition
+de la présente Convention.
+2) Toute Partie sur le territoire de laquelle le siège de la Société est implanté, prend
+toute mesure appropriée conformément à sa législation nationale, nécessaire pour
+permettre à la Société de continuer à fournir des services SMDSM, et respecter les
+autres principes de base visés à l’art. 3.
 Art. 5
-
-Principes de financement et de gestion de l’Organisation
-
-1) Le financement de l’Organisation est assuré par les contributions des Signataires.
-Chaque Signataire a, dans l’Organisation, un intérêt financier proportionnel à sa part
-d’investissement qui est déterminée conformément aux dispositions de l’Accord
-d’exploitation.
-2) Chaque Signataire contribue aux besoins en capital de l’Organisation et reçoit le
-remboursement et la rémunération du capital conformément aux dispositions de
-l’Accord d’exploitation.
-3) L’Organisation est gérée sur une saine base économique et financière, conformément aux principes agréés en matière commerciale.
-Art. 6
-
-Mise en place du secteur spatial
-
-L’Organisation peut être propriétaire ou locataire du secteur spatial.
-Art. 7
-
-Accès au secteur spatial
-
-1. Le secteur spatial d’INMARSAT est ouvert aux navires et aux aéronefs de toutes
-les nations et aux stations terriennes mobiles à terre suivant des conditions à fixer
-par le Conseil. En fixant ces conditions, le Conseil ne doit pas discriminer entre
-navires, entre aéronefs ou entre stations terriennes mobiles à terre pour des raisons
-de nationalité.11
-
-11
-
-4
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-0.784.607
-
-INMARSAT
-
-2. Le Conseil peut autoriser l’accès au secteur spatial d’INMARSAT de stations
-terriennes situées sur des structures exploitées en milieu marin, autres que les navires, et de stations terriennes mobiles situées sur des points fixes du sol, à condition et
-tant que l’exploitation de ces stations terriennes ne risque pas d’entraver de façon
-sensible la fourniture des services mobiles par satellites.12
-3. Les stations terriennes terrestres communiquant par le secteur spatial
-d’INMARSAT doivent être situées sur un territoire terrestre placé sous la juridiction
-d’une Partie et les Parties ou des organismes relevant de leur juridiction doivent en
-avoir l’entière propriété. Le Conseil peut autoriser une dérogation à cette règle s’il
-estime que ce serait dans l’intérêt de l’Organisation.13
-4. L’utilisation du secteur spatial d’INMARSAT par des stations terriennes mobiles
-situées dans les limites d’un territoire terrestre placé sous la juridiction d’un Etat est
-soumise aux règles applicables aux radiocommunications de cet Etat et ne doit pas
-porter préjudice à la sécurité de cet Etat.14
-Art. 8
-
-Autres secteurs spatiaux
-
-1) Les Parties notifient à l’Organisation, le cas échéant, qu’elles se proposent ou que
-toute personne relevant de leur juridiction se propose de prendre des dispositions
-pour utiliser ou mettre en service, individuellement ou conjointement, des installations d’un secteur spatial distinct pour répondre à certains des objectifs maritimes du
-secteur spatial d’INMARSAT, ou à tous ses objectifs maritimes, afin d’en garantir la
-compatibilité sur le plan technique avec le système INMARSAT et d’éviter que
-celui-ci ne subisse de préjudices économiques importants.15
-2) Le Conseil exprime ses vues sous la forme d’une recommandation de caractère
-non obligatoire relative à la compatibilité technique et fait part de ses vues à l’Assemblée en ce qui concerne les préjudices économiques.
-3) L’Assemblée exprime son opinion, sous forme de recommandations de caractère
-non obligatoire, dans un délai de neuf mois à compter de la date à laquelle la procédure prévue dans le présent article a été engagée. L’Assemblée peut être convoquée
-en session extraordinaire à cette fin.
-4) Les notifications prévues au par. 1), y compris la communication des renseignements techniques pertinents, et les consultations ultérieures avec l’Organisation
-tiennent compte des dispositions pertinentes du Règlement des radiocommunications
-de l’Union internationale des télécommunications.
-
-12
-13
-14
-15
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Introduit par les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989, en
-vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
-
-5
-
-0.784.607
-
-Télécommunications
-
-5) Les dispositions du présent article ne s’appliquent pas à la mise en place, à
-l’acquisition, à l’utilisation ou à la poursuite de l’utilisation d’installations d’un
-secteur spatial distinct à des fins de sécurité nationale, ou qui avaient fait l’objet
-d’un contrat, qui avaient été mises en place, acquises ou utilisées avant l’entrée en
-vigueur de la présente Convention.
-Art. 9
 
 Structure
 
@@ -313,20 +185,27 @@ l’Assemblée;
 
 b)
 
-le Conseil;
+un Secrétariat dirigé par un Directeur.
 
-c)
-
-l’Organe directeur placé sous l’autorité d’un Directeur général.
-
-Art. 10
+Art. 6
 
 Assemblée – Composition et réunions
 
 1) L’Assemblée se compose de toutes les Parties.
 2) L’Assemblée se réunit tous les deux ans en session ordinaire. Des sessions extraordinaires sont convoquées à la demande d’un tiers des Parties ou à la demande du
-Conseil.
-Art. 11
+Directeur, ou selon les dispositions figurant dans le règlement intérieur de
+l’Assemblée.
+
+3
+
+0.784.607
+
+Télécommunications
+
+3) Toutes les Parties sont en droit d’assister et de participer aux réunions de
+l’Assemblée indépendamment du lieu où elles se tiennent . Les dispositions arrêtées
+avec le pays hôte doivent être compatibles avec ces obligations.
+Art. 7
 
 Assemblée – Procédure
 
@@ -340,738 +219,162 @@ procédure ou de fond est prise par le Président. Cette décision peut être an
 un vote à la majorité des deux tiers des Parties présentes et votantes.
 4) Pour toute réunion de l’Assemblée, le quorum est constitué par la majorité des
 Parties.
-Art. 12
+Art. 8
 
 Assemblée – Fonctions
 
-1) L’Assemblée a les fonctions suivantes:
+L’Assemblée a les fonctions suivantes:
+
+4
+
+a)
+
+elle étudie et examine les buts, la politique générale et les objectifs à long
+terme de l’Organisation et les activités de la Société qui portent sur les principes de base énoncés à l’art. 3, compte tenu de toute recommandation de la
+Société à leur sujet;
+
+b)
+
+elle prend toutes les mesures et décide de toutes les procédures nécessaires
+pour veiller à ce que la Société respecte les principes de base, conformément
+aux dispositions de l’art. 4, notamment l’approbation de la conclusion, de la
+modification et de la résiliation de l’Accord de services publics conformément aux dispositions du paragraphe 1 de l’art. 4;
+
+c)
+
+elle décide de toute question concernant les relations officielles entre
+l’Organisation et les Etats, qu’ils soient Parties ou non, et les organisations
+internationales;
+
+d)
+
+elle décide de tout amendement à la présente Convention en vertu de
+l’art. 18 ci-après;
+
+e)
+
+elle nomme un Directeur conformément à l’art. 9 et elle est habilitée à
+congédier le Directeur; et
+
+f)
+
+elle exerce toute autre fonction lui incombant en vertu de l’un quelconque
+des autres articles de la présente Convention.
+
+Organisation internationale de télécommunications mobiles par satellites
+
+Art. 9
+
+0.784.607
+
+Secrétariat
+
+1) Le mandat du Directeur est de quatre ans, ou de toute autre durée telle que décidée par l’Assemblée.
+2) Le Directeur est le représentant légal de l’Organisation et le chef du Secrétariat;
+il est responsable devant l’Assemblée et agit sous l’autorité de celle-ci.
+3) Le Directeur détermine, en fonction des conseils et des instructions de l’Assemblée, la structure, les effectifs et les conditions normales d’emploi des fonctionnaires
+et employés, consultants et autres conseillers du Secrétariat, et nomme le personnel
+du Secrétariat.
+4) Lors de la nomination du Directeur et des autres membres du personnel du Secrétariat, c’est la nécessité d’assurer le plus haut degré d’intégrité, de compétence et
+d’efficacité qui l’emporte sur les autres considérations.
+5) L’Organisation conclut, avec toute Partie sur le territoire de laquelle l’Organisation établit son Secrétariat, un accord devant être approuvé par l’Assemblée concernant toutes les installations, privilèges et immunités de l’Organisation, de son Directeur et des autres fonctionnaires, et des représentants des Parties lorsque ces derniers
+se trouvent sur le territoire du pays hôte, aux fins de l’exercice de leurs fonctions.
+Cet accord prend fin si le Secrétariat quitte le territoire du pays hôte.
+6) Toutes les Parties autres que celles ayant conclu un accord conformément au
+par. 5 concluent un Protocole sur les privilèges et immunités de l’Organisation, de
+son Directeur, de son personnel, des experts exécutant des missions pour l’Organisation et des représentants des Parties pendant qu’ils se trouvent sur le territoire
+des Parties dans le but d’exercer leurs fonctions. Ce Protocole est indépendant de la
+présente Convention et stipule les conditions dans lesquelles il cesse d’avoir effet.
+Art. 10
+
+Dépenses
+
+1) L’Organisation prend, dans l’Accord de services publics, toutes dispositions pour
+que soient à la charge de la Société les dépenses afférentes aux coûts suivants:
+a)
+
+établissement et fonctionnement du Secrétariat;
+
+b)
+
+tenue des sessions de l’Assemblée,
+
+c)
+
+application des mesures prises par l’Organisation en vertu de l’art. 4 afin de
+s’assurer que la Société observe les principes de base.
+
+2) Chaque Partie fait face à ses propres frais de représentation aux réunions de
+l’Assemblée.
+
+5
+
+0.784.607
+Art. 11
+
+Télécommunications
+
+Responsabilité
+
+Une Partie n’est pas, en tant que telle, responsable des actes et obligations de
+l’Organisation ou de la Société, si ce n’est en ce qui concerne les non-Parties ou les
+personnes physiques ou morales qu’elle pourrait représenter, et uniquement dans la
+mesure où cette responsabilité peut découler de traités en vigueur entre la Partie et la
+non-Partie intéressée. Toutefois, les dispositions qui précèdent n’interdisent pas à
+une Partie qui est tenue en vertu d’un tel traité d’indemniser une non-Partie ou une
+personne physique ou morale qu’elle représente, d’invoquer les droits pouvant
+découler dudit traité à l’égard de toute autre Partie.
+Art. 12
+
+Personnalité juridique
+
+L’Organisation a la personnalité juridique. Aux fins de l’exercice des fonctions qui
+lui incombent, elle est habilitée notamment à passer des contrats, acquérir, donner à
+bail, détenir et céder des biens meubles et immeubles, ainsi qu’ester en justice et
+conclure des accords avec des Etats ou des organisations internationales.
+Art. 13
+
+Relations avec les autres organisations internationales
+
+L’Organisation collabore avec l’Organisation des Nations Unies, ses organes qui
+traitent des utilisations pacifiques de l’espace extra atmosphérique et des zones
+océaniques, et ses institutions spécialisées, ainsi qu’avec d’autres organisations
+internationales, sur des questions d’intérêt commun.
+Art. 14
+
+Retrait
+
+Toute Partie peut, par notification écrite adressée au Dépositaire, se retirer volontairement de l’Organisation à tout moment, ce retrait prenant effet dès que le dépositaire aura reçu ladite notification.
+Art. 15
+
+Règlement des différends
+
+Tout différend entre des Parties, ou entre des Parties et l’Organisation, à propos de
+toute question découlant de la présente Convention doit être réglé par négociation
+entre les Parties intéressées . Si, dans un délai d’un an, à compter de la date à
+laquelle l’une quelconque des Parties a demandé un règlement, celui-ci n’est pas
+intervenu, et les Parties au différend n’ont pas accepté soit:
 
 6
 
 a)
 
-elle étudie et examine les activités, les buts, la politique générale et les objectifs à long terme de l’Organisation; elle exprime ses vues et présente des
-recommandations à ce sujet au Conseil;
+dans le cas de différend entre Partie, de le soumettre à la Cour internationale
+de justice; ou
 
 b)
 
-elle veille à ce que les activités de l’Organisation soient compatibles avec la
-présente Convention et avec les buts et les principes de la Charte des Nations
-Unies ainsi qu’avec tout autre traité par lequel l’Organisation décide d’être
-liée;
+dans le cas d’autres différends, de le soumettre à d’autres procédures de
+règlement des différends, le différend peut, si les Parties y consentent, être
+soumis à l’arbitrage conformément à l’annexe de la présente Convention.
 
-0.784.607
-
-INMARSAT
-
-c)16 elle autorise, sur recommandation du Conseil, la mise en place d’installations additionnelles du secteur spatial ayant pour objectif particulier ou
-primordial d’assurer des services de radiorepérage, de détresse ou de sécurité. Toutefois, les installations du secteur spatial mises en place pour assurer
-des services maritimes et aéronautiques et d’autres services mobiles de correspondance publique peuvent être utilisées sans cette autorisation pour les
-télécommunications à des fins de détresse, de sécurité et de radiorepérage;
-d)
-
-elle adopte les décisions qu’appellent d’autres recommandations du Conseil
-et exprime ses vues sur les rapports du Conseil;
-
-e)
-
-elle élit quatre représentants au Conseil conformément aux dispositions de
-l’al. b) du par. 1) de l’art. 13;
-
-f)
-
-elle décide des questions touchant aux rapports officiels entre l’Organisation
-et les Etats, qu’ils soient Parties ou non, et les organisations internationales;
-
-g)
-
-elle adopte les décisions concernant tout amendement à la présente Convention ou à l’Accord d’exploitation, respectivement en application des art. 34
-de la Convention et XVIII de l’Accord d’exploitation;
-
-h)
-
-elle étudie la question de savoir s’il y a lieu de mettre fin à la qualité de
-Membre conformément aux dispositions de l’art. 30 et prend une décision à
-cet égard;
-
-i)
-
-elle exerce toute autre fonction lui incombant en vertu de l’un quelconque
-des autres articles de la présente Convention ou de l’Accord d’exploitation.
-
-2) Dans l’exécution de ses fonctions, l’Assemblée tient compte de toutes recommandations pertinentes du Conseil.
-Art. 13
-
-Conseil – Composition
-
-1) Le Conseil est composé de vingt-deux représentants des Signataires comme suit:
-
-16
-
-a)
-
-dix-huit représentants des Signataires ou groupes de Signataires non représentés par ailleurs étant convenus d’être représentés en tant que groupe, qui
-ont les parts d’investissement les plus élevées de l’Organisation. Si un
-groupe de Signataires et un Signataire ont des parts d’investissement égales,
-ce dernier a priorité. Si, du fait que deux Signataires ou plus ont des parts
-d’investissement égales, le nombre de représentants au Conseil excède
-vingt-deux, ces Signataires sont néanmoins tous représentés à titre exceptionnel;
-
-b)
-
-quatre représentants des Signataires non représentés par ailleurs au Conseil,
-élus par l’Assemblée, indépendamment de leurs parts d’investissement, de
-manière à garantir le respect du principe d’une représentation géographique
-équitable, compte dûment tenu des intérêts des pays en voie de développement. Tout Signataire élu pour représenter une région géographique représente chaque Signataire de la région géographique qui est convenue d’être
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-7
-
-0.784.607
-
-Télécommunications
-
-ainsi représentée et qui n’est pas représentée par ailleurs au Conseil. Une
-élection prend effet à compter de la première réunion du Conseil qui suit
-l’élection et reste valable jusqu’à la session ordinaire suivante de l’Assemblée.
-2) L’insuffisance du nombre de représentants au Conseil, due à une vacance qui n’a
-pu être encore pourvue, n’invalide pas la composition du Conseil.
-Art. 14
-
-Conseil – Procédure
-
-1) Le Conseil se réunit aussi souvent qu’il peut être nécessaire à la bonne exécution
-de ses fonctions, mais au moins trois fois par an.
-2) Le Conseil s’efforce de prendre ses décisions à l’unanimité. A défaut d’accord
-unanime, les décisions sont prises de la manière suivante: toute décision portant sur
-des questions de fond est prise à la majorité des représentants siégeant au Conseil, si
-cette majorité dispose au moins des deux tiers du total des voix pondérées de tous les
-Signataires et groupes de Signataires représentés au Conseil. Toute décision portant
-sur des questions de procédure est prise à la majorité simple des représentants présents et votants, chacun disposant d’une voix. Tout différend sur le point de savoir si
-une question donnée est une question de procédure ou de fond fait l’objet d’une
-décision du Président du Conseil. Cette décision peut être annulée par un vote à la
-majorité des deux tiers des représentants présents et votants, chacun disposant d’une
-voix. Le Conseil peut adopter une procédure de vote différente pour l’élection des
-membres de son bureau.
-3) a)
-
-Chaque représentant dispose d’une pondération des voix équivalant à la part
-ou aux parts d’investissement qu’il représente. Toutefois, aucun représentant
-ne peut utiliser, au nom d’un Signataire, plus de 25 % du total des voix pondérées de l’Organisation, si ce n’est conformément aux dispositions prévues
-à l’al. b) iv) ci-dessous.
-
-b)
-
-Nonobstant les dispositions des par. 9), 10) et 12) de l’art. V de l’Accord
-d’exploitation,
-i) si un Signataire représenté au Conseil a droit, en vertu de sa part d’investissement, à une pondération des voix excédant 25 % du total des
-voix pondérées de l’Organisation, il peut offrir aux autres Signataires
-une partie ou la totalité de sa part d’investissement qui excède lesdits
-25 %;
-ii) les autres Signataires peuvent notifier à l’Organisation qu’ils sont disposés à accepter une partie ou la totalité de cette part d’investissement
-excédentaire. Si le total des montants notifiés à l’Organisation n’excède
-pas le montant disponible pour répartition, le Conseil doit répartir ce
-dernier entre les Signataires conformément aux montants notifiés. Si le
-total des montants notifiés excède le montant disponible pour répartition, le Conseil doit répartir ce dernier conformément aux modalités
-dont les Signataires ayant soumis une notification peuvent convenir, ou,
-faute d’un accord à cet égard, en proportion des montants notifiés;
-
-8
-
-0.784.607
-
-INMARSAT
-
-iii) une telle répartition doit être faite par le Conseil au moment de chaque
-détermination des parts d’investissement effectuée conformément à
-l’art. V de l’Accord d’exploitation. Aucune répartition ne doit porter la
-part d’investissement d’un quelconque des Signataires au-delà de 25 %;
-iv) dans la mesure où la part d’investissement du Signataire qui excède
-25 % et qui est offerte pour répartition n’est pas répartie conformément
-à la procédure énoncée dans le présent paragraphe, la pondération des
-voix du représentant du Signataire peut excéder 25 %.
-c)
-
-Dans la mesure où un Signataire décide de ne pas offrir sa part d’investissement excédentaire aux autres Signataires, la pondération des voix correspondante de ce Signataire qui excède 25 % doit être répartie également entre
-tous les autres représentants au Conseil.
-
-4) Pour toute réunion du Conseil, le quorum est constitué par la majorité des représentants siégeant au Conseil, si cette majorité représente au moins les deux tiers du
-total des voix pondérées de tous les Signataires et groupes de Signataires représentés
-au Conseil.
-Art. 15
-
-Conseil – fonctions
-
-Le Conseil est chargé, en tenant dûment compte des opinions et recommandations de
-l’Assemblée, de fournir le secteur spatial nécessaire pour réaliser les objectifs de
-l’Organisation de la façon la plus économique et la plus efficace conformément aux
-dispositions de la présente Convention et de l’Accord d’exploitation. Afin de
-s’acquitter de ces responsabilités, le Conseil a les pouvoirs nécessaires pour exercer
-toutes les fonctions appropriées, y compris les suivantes:
-a)17 il détermine les besoins en matière de télécommunications maritimes, aéronautiques et autres télécommunications mobiles par satellites et il adopte les
-politiques, les plans, les programmes, les procédures et les mesures concernant la conception, la mise au point, la construction, la mise en place,
-l’acquisition par voie d’achat ou de bail, l’exploitation, l’entretien et
-l’utilisation du secteur spatial d’INMARSAT, y compris la passation de
-marchés en vue d’assurer tous services nécessaires de lancement afin de répondre à ces besoins;
-b)
-
-il adopte et met en oeuvre des dispositions relatives à la gestion invitant le
-Directeur général à passer des contrats pour l’exécution des fonctions techniques et d’exploitation lorsque l’Organisation y a avantage;
-
-c)18 il adopte les critères et procédures d’approbation des stations terriennes terrestres, des stations terriennes mobiles et des stations terriennes de structures
-en milieu marin devant avoir accès au secteur spatial d’INMARSAT, ainsi
-que de vérification et de surveillance du fonctionnement des stations terriennes qui ont accès à ce secteur et en font usage. Dans le cas des stations ter17
-18
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-9
-
-0.784.607
-
-Télécommunications
-
-riennes mobiles, les critères doivent être suffisamment précis pour que les
-autorités nationales chargées de la délivrance des licences d’exploitation
-puissent les utiliser à leur gré, en vue de l’approbation par type;
-d)
-
-il soumet des recommandations à l’Assemblée conformément aux dispositions de l’al. c) du par. 1) de l’art. 12;
-
-e)
-
-il soumet à l’Assemblée des rapports périodiques sur les activités de l’Organisation et notamment sur les questions financières;
-
-f)
-
-il adopte les procédures et règles régissant la passation des marchés ainsi que
-les conditions des marchés et approuve ceux-ci conformément aux dispositions de la présente Convention et de l’Accord d’exploitation;
-
-g)
-
-il adopte la politique à suivre en matière financière; il approuve le Règlement financier, le budget annuel et les états financiers annuels; il détermine
-périodiquement les redevances d’utilisation du secteur spatial d’INMARSAT et il prend des décisions concernant toutes autres questions financières,
-y compris les parts d’investissement et la limitation du capital, conformément aux dispositions de la présente Convention et de l’Accord d’exploitation;
-
-h)19 il arrête les dispositions à prendre pour la consultation sur une base permanente d’organismes agréés par le Conseil comme représentant les propriétaires de navires, les exploitants d’aéronefs et les transporteurs terrestres, le
-personnel des transports maritimes, aéronautiques et terrestres et d’autres
-usagers des télécommunications maritimes et aéronautiques et autres télécommunications mobiles;
-i)
-
-il désigne un arbitre dans les cas où l’Organisation est partie à une procédure
-d’arbitrage;
-
-j)
-
-il exerce toute autre fonction qui lui est conférée aux termes de l’un quelconque des autres articles de la présente Convention ou de l’Accord d’exploitation ainsi que toute autre fonction appropriée pour atteindre les buts de
-l’Organisation.
+Organisation internationale de télécommunications mobiles par satellites
 
 Art. 16
 
-Organe directeur
-
-1) Le Directeur général est choisi par le Conseil parmi les candidats présentés par
-les Parties ou les Signataires par l’intermédiaire des Parties, sous réserve de confirmation par les Parties. Le Dépositaire notifie immédiatement aux Parties la nomination du Directeur général. La nomination est confirmée, à moins que plus d’un tiers
-des Parties n’informent le Dépositaire par écrit, dans un délai de soixante jours à
-compter de la notification, qu’ils s’y opposent. Le Directeur général peut prendre ses
-fonctions dès qu’il a été procédé à sa nomination et en attendant que celle-si soit
-confirmée.
-
-19
-
-10
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
 0.784.607
 
-INMARSAT
-
-2) Le mandat du Directeur général est de six ans. Toutefois, le Conseil peut mettre
-fin aux fonctions du Directeur général de sa propre autorité. Le Conseil rend compte
-à l’Assemblée des raisons qui ont motivé sa décision.
-3) Le Directeur général est le plus haut fonctionnaire et le représentant légal de
-l’Organisation; il est responsable devant le Conseil et agit sous l’autorité de celui-ci.
-4) La structure, les effectifs et les conditions types d’emploi des fonctionnaires,
-employés, consultants et autres conseillers de l’Organe directeur sont approuvés par
-le Conseil.
-5) Le Directeur général nomme les membres de l’Organe directeur. La nomination
-des hauts fonctionnaires qui font directement rapport au Directeur général est approuvée par le Conseil.
-6) La considération dominante en matière de nomination du Directeur général et des
-autres fonctionnaires de l’Organe directeur doit être la nécessité d’assurer à l’Organisation les services de personnes qui possèdent les plus hautes qualités de travail, de
-compétence et d’intégrité.
-Art. 17
-
-Représentation aux réunions
-
-Toutes les Parties et tous les Signataires qui sont en droit, en vertu de la présente
-Convention ou de l’Accord d’exploitation, d’assister et/ou de participer aux réunions
-de l’Organisation doivent être autorisés à assister et/ou à participer à ces réunions
-ainsi qu’à toute autre réunion tenue sous les auspices de l’Organisation, indépendamment du lieu où elles se tiennent. Les dispositions arrêtées avec le pays hôte
-doivent être compatibles avec ces obligations.
-Art. 18
-
-Dépenses afférentes aux réunions
-
-1) Chaque Partie, ainsi que chaque Signataire, fait face à ses propres frais de représentation lors des réunions de l’Organisation.
-2) Les dépenses afférentes à ces réunions sont considérées comme faisant partie des
-dépenses administratives de l’Organisation; toutefois, l’Organisation ne tient aucune
-réunion hors du siège, à moins que l’hôte éventuel n’accepte d’assumer les dépenses
-supplémentaires en cause.
-Art. 19
-
-Fixation des redevances d’utilisation
-
-1) Le Conseil fixe les unités de mesure applicables aux diverses catégories d’utilisation du secteur spatial d’INMARSAT et fixe les taux des redevances d’utilisation
-dudit secteur. Ces redevances ont pour but de procurer à l’Organisation des recettes
-suffisantes pour couvrir ses dépenses d’exploitation, d’entretien et d’administration,
-pour constituer le fonds de roulement que le Conseil peut juger nécessaire, pour
-amortir les investissements effectués par les Signataires et pour verser les sommes
-dues au titre de la rémunération du capital conformément aux dispositions de
-l’Accord d’exploitation.
-2) Les mêmes taux de redevances d’utilisation sont applicables à tous les Signataires pour chaque catégorie d’utilisation.
-11
-
-0.784.607
-
-Télécommunications
-
-3) Pour les organismes autres que les Signataires, qui sont autorisés à utiliser le
-secteur spatial d’INMARSAT conformément aux dispositions de l’art. 7, le Conseil
-peut fixer des taux de redevances d’utilisation différents de ceux qui sont applicables
-aux Signataires. Les mêmes taux sont applicables aux organismes susvisés pour
-chaque catégorie d’utilisation.
-Art. 20
-
-Passation des marchés
-
-1) La politique du Conseil en matière de passation des marchés est de nature à
-encourager, dans l’intérêt de l’Organisation, une concurrence à l’échelle mondiale
-dans la fourniture des biens et des services. A cette fin:
-a)
-
-les biens et les prestations de services nécessaires à l’Organisation, qu’il
-s’agisse d’un achat ou d’un bail, sont obtenus par attribution de contrats, à la
-suite d’appels d’offres internationaux publics;
-
-b)
-
-les contrats sont attribués aux soumissionnaires qui offrent la meilleure conjugaison de qualité et de prix et des délais de livraison optimaux;
-
-c)
-
-s’il existe plusieurs offres qui présentent des conjugaisons comparables de
-qualité et de prix et des délais de livraison optimaux, le Conseil attribue le
-contrat de manière à donner effet à la politique de passation des marchés exposée ci-dessus.
-
-2) Dans les cas suivants, il peut y avoir dispense de recourir aux appels d’offres
-internationaux publics, conformément aux procédures adoptées par le Conseil, à
-condition que, ce faisant, le Conseil encourage, conformément aux intérêts de l’Organisation, une concurrence à l’échelle mondiale dans la fourniture des biens et des
-services:
-
-12
-
-a)
-
-la valeur estimative du contrat ne dépasse pas 50 000 dollars des Etats-Unis
-et, par suite de l’application d’une telle dispense, l’attribution du contrat ne
-met pas le contractant dans une position telle qu’elle porte atteinte ultérieurement à l’exécution effective par le Conseil de la politique de passation des
-marchés exposée ci-dessus. Dans la mesure où des fluctuations des prix
-mondiaux reflétées dans les indices de prix pertinents le justifient, le Conseil
-peut réviser la limite financière;
-
-b)
-
-la passation d’un marché est requise d’urgence pour faire face à une situation
-exceptionnelle;
-
-c)
-
-il existe une seule source d’approvisionnement répondant aux spécifications
-nécessaires pour faire face aux besoins de l’Organisation, ou le nombre des
-sources d’approvisionnement est si limité qu’il ne serait ni possible ni de
-l’intérêt de l’Organisation d’engager les dépenses et de consacrer le temps
-nécessaire au lancement d’un appel d’offre international public, sous réserve
-qu’au cas où il existerait plus d’une source d’approvisionnement, elles aient
-la possibilité de présenter des soumissions sur un pied d’égalité;
-
-0.784.607
-
-INMARSAT
-
-d)
-
-les besoins sont d’une nature administrative telle qu’il ne serait ni pratique ni
-possible de recourir à la procédure des appels d’offres internationaux publics;
-
-e)
-
-la passation d’un marché est destinée à des prestations de services en personnel.
-
-Art. 21
-
-Inventions et renseignements techniques
-
-1) Dans le cadre de tous travaux effectués par elle ou en son nom et à ses frais,
-l’Organisation acquiert sur les inventions et renseignements techniques les droits
-nécessaires dans l’intérêt commun de l’Organisation et des Signataires en tant que
-tels, et uniquement ces droits. Dans le cas de travaux effectués sous contrat, ces
-droits sont obtenus à titre non exclusif.
-2) Aux fins du par. 1), l’Organisation, tenant compte de ses principes et de ses
-objectifs ainsi que des pratiques industrielles généralement admises, s’assure pour
-elle-même, dans le cadre des travaux comportant une part importante d’étude, de
-recherche ou de mise au point:
-a)
-
-le droit d’avoir communication sans redevance de toutes les inventions et de
-tous les renseignements techniques résultant de ces travaux;
-
-b)20 le droit de communiquer et de faire communiquer ces inventions et ces renseignements techniques aux Parties, aux Signataires et à toutes autres personnes relevant de la juridiction de toute Partie, ainsi que le droit d’utiliser,
-d’autoriser ou de faire autoriser des Parties, des Signataires et de telles autres
-personnes à utiliser ces inventions et renseignements techniques sans redevance relativement au secteur spatial d’INMARSAT et à toute station terrienne mobile ou station terrienne terrestre fonctionnant en liaison avec celui-ci.
-3) Dans le cas de travaux effectués sous contrat, le contractant conserve la propriété
-des droits aux inventions et renseignements techniques résultant de ce contrat.
-4) L’Organisation s’assure également pour elle-même le droit, selon des modalités
-et à des conditions équitables et raisonnables, d’utiliser et de faire utiliser les inventions et les renseignements techniques directement utilisés dans l’exécution de
-travaux effectués en son nom mais non compris parmi ceux envisagés au paragraphe
-2), dans la mesure où cette utilisation est nécessaire à la reconstitution ou à la modification de tout produit effectivement livré en vertu d’un contrat financé par l’Organisation et dans la mesure où la personne qui a exécuté ces travaux est habilitée à
-accorder ces droits.
-5) Le Conseil peut, dans des cas particuliers, accorder une dérogation aux principes
-stipulés à l’al. b) du par. 2) et au par. 4) lorsque, au cours des négociations, il est
-démontré au Conseil que l’absence d’une telle dérogation nuirait à l’intérêt de
-l’Organisation.
-
-20
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-13
-
-0.784.607
-
-Télécommunications
-
-6) Le Conseil peut également, dans des cas particuliers, lorsque des circonstances
-exceptionnelles le justifient, accorder une dérogation au principe stipulé au par. 3)
-lorsque toutes les conditions suivantes sont remplies:
-a)
-
-quand il est démontré au Conseil que l’absence d’une telle dérogation nuirait
-à l’intérêt de l’Organisation;
-
-b)
-
-quand le Conseil décide que l’Organisation doit être en mesure de s’assurer
-que les brevets sont protégés dans tout pays;
-
-c)
-
-lorsque et dans la mesure où le contractant n’est ni à même ni désireux d’assurer une telle protection pendant la durée requise.
-
-7) En ce qui concerne les inventions et renseignements techniques sur lesquels elle a
-acquis des droits autrement qu’en vertu du par. 2), l’Organisation, dans la mesure où
-elle est habilitée à le faire, doit sur demande:
-a)
-
-communiquer ou faire communiquer lesdites inventions et lesdits renseignements techniques à toute Partie ou à tout Signataire, sous réserve du remboursement de tout paiement effectué par elle ou exigé d’elle dans l’exercice
-dudit droit de communication;
-
-b)
-
-faire bénéficier toute Partie ou tout Signataire du droit de communiquer ou
-de faire communiquer lesdites inventions et lesdits renseignements techniques à toutes autres personnes relevant de la juridiction de toute Partie ainsi
-que le droit de les utiliser et d’autoriser ou de faire autoriser ces personnes à
-les utiliser:
-i)21 sans redevance relativement au secteur spatial d’INMARSAT ou à toute
-autre station terrienne terrestre ou station terrienne mobile fonctionnant
-en liaison avec celui-ci;
-ii) à toute autre fin, selon des modalités et à des conditions équitables et
-raisonnables définies entre les Signataires ou d’autres personnes relevant de la juridiction de toute Partie et l’Organisation ou le propriétaire
-desdites inventions et desdits renseignements techniques ou tous autres
-organismes ou personnes autorisés ayant une part de la propriété desdites inventions et desdits renseignements techniques et sous réserve du
-remboursement de tout paiement effectué par l’Organisation ou exigé
-d’elle dans l’exercice desdits droits.
-
-8) La communication et l’utilisation de toutes les inventions et de tous les renseignements techniques sur lesquels l’Organisation a acquis tous droits s’effectuent, de
-par leurs modalités et conditions, sans discrimination à l’égard de tous les Signataires ou d’autres personnes relevant de la juridiction de toute Partie.
-9) Aucune des dispositions du présent article ne saurait empêcher l’Organisation de
-passer, si cela est souhaitable, des marchés avec des personnes assujetties aux lois et
-règlements nationaux relatifs à la communication de renseignements techniques.
-
-21
-
-14
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-0.784.607
-
-INMARSAT
-
-Art. 22
-
-Responsabilité
-
-Une Partie n’est pas responsable en tant que telle des actes et obligations de l’Organisation si ce n’est dans ses relations avec des non-Parties ou avec les personnes
-physiques ou morales qu’elle représente et uniquement dans la mesure où cette
-responsabilité peut découler de traités en vigueur entre la Partie et la non-Partie
-intéressée. Toutefois, les dispositions qui précèdent n’interdisent pas à une Partie qui
-est tenue, en vertu d’un tel traité, d’indemniser une non-Partie ou une personne
-physique ou morale qu’elle représente d’invoquer les droits pouvant découler dudit
-traité à l’égard de toute autre Partie.
-Art. 23
-
-Coûts exclus
-
-Les impôts sur le revenu au titre des sommes versées par l’Organisation à tout Signataire ne font pas partie des dépenses de l’Organisation.
-Art. 24
-
-Vérification des comptes
-
-Les comptes de l’Organisation sont vérifiés chaque année par un Commissaire aux
-comptes indépendant nommé par le Conseil. Toute Partie ou tout Signataire a droit
-d’accès aux comptes de l’Organisation.
-Art. 25
-
-Personnalité juridique
-
-L’Organisation a la personnalité juridique; elle est, en outre, responsable de ses actes
-et de ses obligations. Aux fins de l’exercice des fonctions qui lui incombent, elle
-peut notamment passer des contrats, acquérir, prendre à bail, détenir et céder des
-biens meubles et immeubles ainsi qu’ester en justice et conclure des accords avec
-des Etats ou des organisations internationales.
-Art. 26
-
-Privilèges et immunités
-
-1) Dans le cadre des activités autorisées par la présente Convention, l’Organisation
-et ses biens sont exonérés, par tous les Etats Parties à la Convention, de tout impôt
-national sur le revenu et impôt direct national sur les biens et de tous droits de
-douane sur les satellites de télécommunications ainsi que sur les éléments et les
-pièces desdits satellites qui doivent être lancés en vue de leur utilisation dans le
-secteur spatial d’INMARSAT. Chaque Partie s’engage à agir au mieux pour faire
-accorder, conformément à la procédure nationale applicable, toutes autres exonérations d’impôts sur les revenus et d’impôts directs sur les biens, ainsi que des droits
-de douane, jugées souhaitables, en gardant présent à l’esprit le caractère spécifique
-de l’Organisation.
-2) Tous les Signataires agissant en cette qualité, à l’exception du Signataire désigné
-par la Partie sur le territoire de laquelle le siège est situé, sont exonérés de l’impôt
-national sur le revenu au titre des sommes versées par l’Organisation dans le territoire de ladite Partie.
-
-15
-
-0.784.607
-
-Télécommunications
-
-3) a)
-
-Aussitôt que possible après l’entrée en vigueur de la présente Convention,
-l’Organisation conclut avec toute Partie dans le territoire de laquelle elle établit son siège, d’autres bureaux ou d’autres installations, un accord qui sera
-négocié par le Conseil et approuvé par l’Assemblée, relatif aux privilèges et
-immunités de l’Organisation, de son Directeur général, de son personnel, des
-experts exécutant des missions pour l’Organisation et des représentants des
-Parties et Signataires pendant qu’ils se trouvent sur le territoire du Gouvernement hôte dans le but d’exercer leurs fonctions.
-
-b)
-
-Cet accord est indépendant de la présente Convention et cesse d’avoir effet
-par accord entre le Gouvernement hôte et l’Organisation, ou si le siège de
-l’Organisation est transféré hors du territoire du Gouvernement hôte.
-
-4) Aussitôt que possible après l’entrée en vigueur de la présente Convention, toutes
-les Parties autres que celles ayant conclu un accord conformément au par. 3)
-concluent un Protocole sur les privilèges et immunités de l’Organisation, de son
-Directeur général, de son personnel, des experts exécutant des missions pour l’Organisation et des représentants des Parties et Signataires pendant qu’ils se trouvent sur
-le territoire des Parties dans le but d’exercer leurs fonctions. Ce Protocole est indépendant de la présente Convention et stipule les conditions dans lesquelles il cesse
-d’avoir effet.
-Art. 2722
-
-Relations avec les autres organisations internationales
-
-L’Organisation collabore avec l’Organisation des Nations Unies, ses organes qui
-traitent des utilisations pacifiques de l’espace extra-atmosphérique et de l’océan et
-ses institutions spécialisées, ainsi qu’avec d’autres organisations internationales, sur
-les questions d’intérêt commun. L’Organisation doit tenir compte notamment des
-normes internationales, règles, résolutions, procédures et recommandations pertinentes de l’Organisation maritime internationale et de l’Organisation de l’Aviation
-civile internationale. L’Organisation respecte les dispositions pertinentes de la
-Convention internationale des télécommunications et les règles qui en découlent et
-tient compte, lors de la conception, de la mise au point, de la construction et de la
-mise en place du secteur spatial d’INMARSAT, ainsi que dans les procédures établies en vue de réglementer l’exploitation du secteur spatial d’INMARSAT et des
-stations terriennes, des résolutions, des recommandations et des procédures pertinentes adoptées par les organes de l’Union internationale des télécommunications.
-Art. 28
-
-Notification à l’Union internationale des télécommunications
-
-A la demande de l’Organisation, la Partie sur le territoire de laquelle est situé le
-siège de l’Organisation coordonne les fréquences à utiliser pour le secteur spatial et,
-au nom de chaque Partie qui y consent, notifie à l’Union internationale des télécommunications les fréquences à utiliser à cette fin et lui communique d’autres
-renseignements, ainsi qu’il est prévu dans le Règlement des radiocommunications
-annexé à la Convention internationale des télécommunications.
-
-22
-
-16
-
-Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
-
-0.784.607
-
-INMARSAT
-
-Art. 29
-
-Retrait
-
-1) Toute Partie ou tout Signataire peuvent, par notification écrite adressée au Dépositaire, se retirer volontairement de l’Organisation à tout moment. Lorsqu’il a été
-décidé en vertu de la législation nationale applicable qu’un Signataire peut se retirer,
-le retrait du Signataire est notifié par écrit au Dépositaire par la Partie qui l’a désigné
-et la notification emporte acceptation du retrait par la Partie. Le retrait d’une Partie,
-agissant en cette qualité, entraîne le retrait simultané de tout Signataire désigné par
-la Partie ou de la Partie en sa qualité de Signataire, selon le cas.
-2) Dès la réception par le Dépositaire de la notification d’une décision de retrait, la
-Partie qui la notifie et tout Signataire qu’elle a désigné, ou le Signataire pour le
-compte duquel la notification est donnée, selon le cas, cessent d’avoir tout droit de
-représentation et de vote au sein des organes de l’Organisation quels qu’ils soient, et
-ils n’acquièrent aucune obligation après réception de la notification. Le Signataire
-qui se retire reste toutefois tenu, à moins que le Conseil n’en décide autrement en
-application de l’art. XIII de l’Accord d’exploitation, de verser sa part des contributions au capital nécessaires pour faire face aux engagements contractuels expressément autorisés par l’Organisation avant la réception de la notification et aux responsabilités découlant d’actes ou d’omissions qui ont précédé ladite réception. Sauf en
-ce qui concerne ces contributions au capital et les dispositions de l’art. 31 de la
-présente Convention et de l’art. XVI de l’Accord d’exploitation, le retrait prend
-effet, et la présente Convention et/ou l’Accord d’exploitation cessent d’être en
-vigueur à l’égard de la Partie et/ou du Signataire qui se retire, trois mois après la
-date de réception par le Dépositaire de la notification mentionnée au par. 1).
-3) Si un Signataire se retire, la Partie qui l’a désigné désigne, avant la date à laquelle le retrait prend effet et à compter de cette date, un nouveau Signataire ou
-assume la qualité de Signataire, conformément aux dispositions du par. 4) du présent
-article, ou se retire. Si, à cette date, la Partie n’a pris aucune mesure à cet effet, elle
-est considérée comme s’étant retirée à compter de cette même date. Tout nouveau
-Signataire assume toutes les obligations non satisfaites du Signataire précédent en ce
-qui concerne les contributions au capital et l’obligation de verser sa quote-part des
-contributions au capital nécessaires pour faire face aux engagements contractuels
-expressément autorisés par l’Organisation après la date de la réception de la notification et aux responsabilités découlant d’actes ou d’omissions qui ont suivi cette date.
-4) Si, pour quelque raison que ce soit, une Partie désire se substituer au Signataire
-qu’elle a désigné, ou désire désigner un nouveau Signataire, elle doit notifier par
-écrit sa décision au Dépositaire. L’Accord d’exploitation entre en vigueur à l’égard
-du nouveau Signataire et cesse de l’être à l’égard du Signataire précédent dès que le
-nouveau Signataire assume toutes les obligations non satisfaites du Signataire précédent, telles qu’elles sont spécifiées dans la dernière phrase du par. 3), et signe
-l’Accord d’exploitation.
-Art. 30
-
-Suspension et retrait obligatoire
-
-1) Un an au moins après la date à laquelle l’Organe directeur a reçu une notification
-écrite l’informant qu’apparemment une Partie a manqué à l’une quelconque des
-obligations qui lui incombent aux termes de la présente Convention, l’Assemblée,
-17
-
-0.784.607
-
-Télécommunications
-
-après avoir examiné toute observation présentée par ladite Partie, peut décider, si
-elle constate qu’il y a eu effectivement manquement à une obligation et que ce
-manquement compromet le bon fonctionnement de l’Organisation, que la Partie
-n’est plus Membre de l’Organisation. La Convention cesse d’être en vigueur à
-l’égard de la Partie considérée à partir de la date de cette décision ou de toute autre
-date ultérieure que l’Assemblée peut fixer. L’Assemblée peut être convoquée en
-session extraordinaire à cette fin. Le retrait obligatoire entraîne le retrait simultané
-de tout Signataire désigné par la Partie ou de la Partie en sa qualité de Signataire,
-selon le cas. L’Accord d’exploitation cesse d’être en vigueur à l’égard du Signataire
-à la date à laquelle la présente Convention cesse d’être en vigueur à l’égard de la
-Partie intéressée, sauf en ce qui concerne les contributions au capital nécessaires
-pour faire face aux engagements contractuels expressément autorisés par l’Organisation avant ce retrait et aux responsabilités découlant d’actes ou d’omissions qui ont
-précédé celui-ci, et sauf en ce qui concerne les dispositions de l’art. 31 de la présente
-Convention et de l’art. XVI de l’Accord d’exploitation.
-2) Si un Signataire, agissant en cette qualité, manque à l’une quelconque des obligations qui lui incombent aux termes de la présente Convention ou de l’Accord
-d’exploitation, autres que les obligations imposées par le par. 1) de l’art. III de
-l’Accord d’exploitation, et s’il n’a pas remédié audit manquement dans les trois
-mois qui suivent la notification écrite qui lui est faite d’une résolution du Conseil
-prenant note dudit manquement, le Conseil peut, après examen des observations
-présentées par le Signataire et, le cas échéant, par la Partie intéressée, suspendre les
-droits du Signataire défaillant. Si, à l’issue d’un délai supplémentaire de trois mois et
-après examen des observations présentées par le Signataire et, le cas échéant, par la
-Partie, le Conseil constate qu’il n’a pas été remédié audit manquement, l’Assemblée
-peut décider, sur la recommandation du Conseil, de retirer au Signataire la qualité de
-Membre. Le retrait prend effet à la date de cette décision et l’Accord d’exploitation
-cesse d’être en vigueur à l’égard du Signataire à compter de cette date.
-3) Si un Signataire omet de payer toute somme dont il est redevable conformément
-au par. 1) de l’art. III de l’Accord d’exploitation, dans les quatre mois qui suivent
-l’échéance, les droits du Signataire en vertu de la présente Convention et de
-l’Accord d’exploitation sont automatiquement suspendus. Si, dans les trois mois qui
-suivent la suspension, le Signataire n’a pas versé toutes les sommes dues ou si la
-Partie qui l’a désigné n’a pas effectué une substitution conformément au par. 4) de
-l’art. 29, le Conseil, après examen de toute observation présentée par le Signataire
-ou par la Partie qui l’a désigné, peut décider de retirer au Signataire sa qualité de
-Membre. A compter de la date de la décision, l’Accord d’exploitation cesse d’être en
-vigueur à l’égard du Signataire.
-4) Pendant la période de suspension des droits d’un Signataire en vertu des par. 2)
-ou 3), le Signataire continue d’assumer toute obligation d’un Signataire découlant de
-la présente convention et de l’Accord d’exploitation.
-5) Un Signataire n’assume aucune obligation après qu’on lui a retiré la qualité de
-Membre, sous réserve de l’obligation qui lui revient de verser sa part des contributions au capital nécessaires pour faire face aux engagements contractuels expressément autorisés avant qu’on lui ait retiré la qualité de Membre et aux responsabilités
-découlant d’actes ou d’omissions qui ont précédé ce retrait, et sauf en ce qui
-18
-
-0.784.607
-
-INMARSAT
-
-concerne les dispositions de l’art. 31 de la présente Convention et de l’art. XVI de
-l’Accord d’exploitation.
-6) Si l’on retire la qualité de Membre à un Signataire, la Partie qui l’a désigné
-désigne un nouveau Signataire ou assume la qualité de Signataire conformément aux
-dispositions du par. 4) de l’art. 29, ou se retire dans un délai de trois mois à partir de
-la date de ce retrait et à compter de cette date. Si, à l’expiration de ce délai, la Partie
-n’a pris aucune mesure à cet effet, elle est considérée comme s’étant retirée à la date
-du retrait et la présente Convention cesse d’être en vigueur à son égard à compter de
-cette date.
-7) Chaque fois que la présente Convention cesse d’être en vigueur à l’égard d’une
-Partie, tout règlement financier entre l’Organisation et tout Signataire désigné par
-cette Partie ou la Partie en sa qualité de Signataire doit être effectué conformément
-aux dispositions de l’art. XIII de l’Accord d’exploitation.
-Art. 31
-
-Règlement des différends
-
-1) Tout différend entre des Parties, ou entre des Parties et l’Organisation, ayant trait
-aux droits et obligations découlant de la présente Convention doit être réglé par voie
-de négociation entre les parties intéressées. Si, dans un délai d’un an à compter de la
-date à laquelle l’une quelconque des parties a demandé un règlement, celui-ci n’est
-pas intervenu, et si les parties au différend n’ont pas accepté de soumettre le différend à la Cour internationale de Justice ou n’ont pas approuvé une autre procédure
-de règlement, le différend peut, si les parties y consentent être soumis à l’arbitrage
-conformément à l’Annexe de la présente Convention. Une décision arbitrale au sujet
-d’un différend entre Parties, ou entre Parties et l’Organisation, ne saurait porter
-atteinte à une décision prise par l’Assemblée en application du par. 1) de l’art. 30,
-aux termes de laquelle la Convention cesse d’être en vigueur pour une Partie.
-2) A moins qu’il n’en soit convenu autrement, tout différend survenant entre
-l’Organisation et une ou plusieurs Parties en vertu d’accords qui les lient est, à la
-demande de l’une quelconque des parties au différend, soumis à l’arbitrage conformément à l’Annexe de la présente Convention, s’il n’a pas été résolu par voie de
-négociation dans un délai d’un an à compter de la date à laquelle l’une quelconque
-des parties a demandé un règlement.
-3) Tout différend entre une ou plusieurs Parties et un ou plusieurs Signataires,
-agissant en cette qualité, au sujet des droits et obligations découlant de la présente
-Convention ou de l’Accord d’exploitation peut être soumis à l’arbitrage conformément à l’Annexe de la présente Convention, à condition que la Partie ou les Parties
-et le Signataire ou les Signataires en cause y consentent.
-4) Les dispositions du présent article continuent de s’appliquer à une Partie ou à un
-Signataire qui ont cessé de l’être en ce qui concerne les différends relatifs aux droits
-et obligations découlant du fait qu’ils ont été Partie ou Signataire de la présente
-Convention.
-
-19
-
-0.784.607
-Art. 32
-
-Télécommunications
-
-Signature et ratification
+Consentement à être lié
 
 1) La présente Convention reste ouverte à la signature à Londres jusqu’à son entrée
 en vigueur; elle demeure ensuite ouverte à l’adhésion. Tous les Etats peuvent devenir Parties à la présente Convention par:
@@ -1091,16 +394,8 @@ adhésion.
 
 2) La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
 dépôt de l’instrument approprié auprès du Dépositaire.
-3) Lorsqu’il devient Partie à la présente Convention ou à tout moment après cette
-date, un Etat peut faire connaître, par notification écrite adressée au Dépositaire,
-quels sont les registres maritimes, les aéronefs et les stations terriennes mobiles à
-terre relevant de son autorité et les stations terriennes terrestres placées sous sa
-juridiction auxquels la Convention s’applique.23
-4) Aucun Etat ne devient Partie à la présente Convention avant d’avoir signé
-l’Accord d’exploitation ou avant que l’organisme qu’il a désigné n’ait signé ledit
-Accord.
-5) Il ne peut être formulé de réserves à la présente Convention ou à l’Accord d’exploitation.
-Art. 33
+3) Aucune réserve ne peut être faite à la présente Convention.
+Art. 17
 
 Entrée en vigueur
 
@@ -1113,43 +408,34 @@ en vigueur dans un délai de trente-six mois après la date à laquelle elle a �
 3) Pour un Etat qui a déposé un instrument de ratification, d’acceptation, d’approbation de la présente Convention ou d’adhésion à celle-ci après la date de son entrée en
 vigueur, la ratification, l’acceptation, l’approbation ou l’adhésion prend effet à la
 date du dépôt de l’instrument.
-Art. 34
+Art. 18
 
 Amendements
 
-1) Toute Partie peut proposer des amendements à la présente Convention. Les
-projets d’amendements sont soumis à l’Organe directeur qui en informe les autres
-Parties et les autres Signataires. Un préavis de trois mois doit s’écouler avant que le
-projet d’amendement ne soit examiné par le Conseil qui saisit l’Assemblée de ses
-23
+1) Des amendements à la présente Convention peuvent être proposés par tout Partie,
+et sont diffusés par le Directeur à toutes les autres Parties et à la Société.
+L’Assemblée n’étudie l’amendement qu’après un délai de six mois, compte tenu de
+toute recommandation faite par la Société. Dans un cas particulier, l’Assemblée
+peut, en vertu d’une décision sur le fond, diminuer cette période de trois mois au
+plus.
+2) S’il est adopté par l’Assemblée, l’amendement entre en vigueur cent vingt jours
+après réception par le Dépositaire des notifications d’acceptation de cet amendement
+par les deux tiers des Etats qui à la date de son adoption par l’amendement devient
+obligatoire pour les Parties qui l’ont accepté. Pour tout autre Etat Partie au moment
+de l’adoption de l’amendement par l’Assemblée, ledit amendement a force obligatoire le jour où le dépositaire reçoit sa notification d’acceptation.
 
-20
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
+7
 
 0.784.607
+Art. 19
 
-INMARSAT
-
-vues dans un délai de six mois après la date de diffusion du projet. L’Assemblée
-n’étudie le projet qu’à l’issue d’un délai de six mois en tenant compte des vues
-exprimées par le Conseil. L’Assemblée peut, dans un cas particulier, réduire la durée
-de cette période par une décision prise conformément à la procédure prévue pour les
-questions de fond.
-2) S’il est adopté par l’Assemblée, l’amendement entre en vigueur cent vingt
-jours après réception par le Dépositaire de la notification d’acceptation de cet
-amendement par les deux tiers des Etats qui, à la date de son adoption par l’Assemblée, étaient des Parties et représentaient au moins les deux tiers du total des
-parts d’investissement. Lorsqu’il entre en vigueur, l’amendement devient obligatoire pour toutes les Parties et tous les Signataires, y compris ceux qui ne l’ont pas
-accepté.
-Art. 35
+Télécommunications
 
 Dépositaire
 
 1) Le Secrétaire général de l’Organisation maritime internationale est le Dépositaire
-de la présente Convention.24
-2) Le Dépositaire informe au plus tôt tous les Etats qui signent la Convention ou qui
-y adhèrent et tous les Signataires:
+de la présente Convention.
+2) Le dépositaire informe au plus tôt toutes les Parties:
 a)
 
 de toute signature de la Convention;
@@ -1165,7 +451,8 @@ de l’entrée en vigueur de la Convention;
 
 d)
 
-de l’adoption de tout amendement à la Convention et de son entrée en vigueur;
+de l’adoption d’un amendement quelconque à la Convention et de son entrée
+en vigueur;
 
 e)
 
@@ -1173,29 +460,14 @@ de toute notification de retrait;
 
 f)
 
-de toute suspension et de tout retrait obligatoire;
+des autres modifications et communications ayant trait à la présente Convention.
 
-g)
-
-des autres notifications et communications ayant trait à la présente Convention.
-
-3) Lors de l’entrée en vigueur de la Convention, le Dépositaire en transmet une
-copie certifiée conforme au Secrétariat de l’Organisation des Nations Unies pour
-enregistrement et publication, conformément aux dispositions de l’Art. 102 de la
-Charte des Nations Unies.
+3) Lors de l’entrée en vigueur d’un amendement à la Convention, le Dépositaire en
+transmet une copie certifiée conforme au Secrétariat de l’Organisation des Nations
+Unies pour enregistrement et publication, conformément aux dispositions de
+l’art. 102 de la Charte des Nations Unies8.
 En foi de quoi, les soussignés, dûment autorisés par leurs Gouvernements respectifs,
 ont signé la présente Convention.
-
-24
-
-Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
-
-21
-
-0.784.607
-
-Télécommunications
-
 Fait à Londres ce trois septembre mil neuf cent soixante-seize en langues anglaise,
 espagnole, française et russe, tous les textes faisant également foi, en un seul exemplaire qui est déposé auprès du Dépositaire qui en adresse une copie certifiée
 conforme au Gouvernement de chacun des Etats qui ont été invités à participer à la
@@ -1204,32 +476,35 @@ satellites et au Gouvernement de tout autre Etat qui signe la Convention ou qui 
 adhère.
 (Suivent les signatures)
 
-22
+8
 
-INMARSAT
+8
+
+RS 0.120
+
+Organisation internationale de télécommunications mobiles par satellites
 
 0.784.607
 Annexe
 
 Procédures à suivre pour le règlement des différends
-visés à l’art. 31 de la Convention et à l’art. XVI
-de l’Accord d’exploitation
+visés à l’art. 15 de la Convention
 Art. 1
-Les différends susceptibles de règlement en application de l’art. 31 de la Convention
-ou de l’art. XVI de l’Accord d’exploitation sont soumis à un tribunal arbitral composé de trois membres.
+Les différends susceptibles de règlement en application de l’art. 15 de la Convention
+sont soumis à un tribunal arbitral composé de trois membres.
 Art. 2
 Tout demandeur ou groupe de demandeurs qui désire soumettre un différend à
-l’arbitrage adresse à chaque défendeur et à l’Organe directeur un dossier contenant:
+l’arbitrage adresse à chaque défendeur et au Secrétariat un dossier contenant:
 a)
 
 une description complète du différend, les raisons pour lesquelles chaque
-défendeur est requis de participer à l’arbitrage et les mesures demandées;
+défendeur est requis de participer à l’arbitrage, et les mesures demandées;
 
 b)
 
 les raisons pour lesquelles l’objet du différend relève de la compétence du
-tribunal et les raisons pour lesquelles ce tribunal doit faire droit à la demande
-présentée s’il se prononce en faveur de la partie demanderesse;
+tribunal et les raisons pour lesquelles ce tribunal peut faire droit à la
+demande présentée s’il se prononce en faveur de la partie demanderesse;
 
 c)
 
@@ -1238,37 +513,37 @@ un exposé expliquant pourquoi la partie demanderesse n’a pu régler le diffé
 d)
 
 la preuve de l’accord ou du consentement des parties lorsque celui-ci est une
-condition de recours à la procédure d’arbitrage;
+condition du recours à la procédure d’arbitrage;
 
 e)
 
 le nom de la personne désignée par la partie demanderesse pour siéger au
 tribunal.
 
-L’Organe directeur distribue sans délai un exemplaire du dossier à chacune des
-Parties et à chacun des Signataires.
+Le Secrétariat distribue sans délai un exemplaire du dossier à chacune des Parties.
 Art. 3
 1) Dans les soixante jours qui suivent la date de réception des exemplaires du dossier visé à l’art. 2 par tous les défendeurs, ceux-ci désignent collectivement une
-personne pour siéger au tribunal. Dans le même délai, les défendeurs peuvent,
-conjointement ou individuellement, fournir à chaque partie et à l’Organe directeur
-un document contenant leur réponse, individuelle ou collective, aux exposés visés à
+personne pour siéger au tribunal. Dans ce même délai, les défendeurs peuvent,
+conjointement ou individuellement, fournir à chaque partie et au Secrétariat un
+document contenant leur réponse, individuelle ou collective, aux exposés visés à
 l’art. 2, et comprenant toute demande reconventionnelle découlant de l’objet du
 différend.
 2) Dans les trente jours qui suivent leur désignation, les deux membres du tribunal
 s’entendent pour choisir un troisième arbitre. Celui-ci n’a pas la même nationalité
 qu’une partie au différend, ne réside pas sur le territoire de l’une des parties et n’est
 au service d’aucune d’entre elles.
+3) Si l’une ou l’autre partie omet de désigner un arbitre dans les délais prévus ou si
+le troisième arbitre n’est pas nommé dans les délais prévus, le Président de la Cour
+internationale de Justice ou, s’il en est empêché ou a la même nationalité qu’une
+partie au différend, le Vice-président ou, s’il en est empêché ou a la même nationali-
 
-23
+9
 
 0.784.607
 
 Télécommunications
 
-3) Si l’une ou l’autre partie omet de désigner un arbitre dans les délais prévus ou si
-le troisième arbitre n’est pas nommé dans les délais prévus, le Président de la Cour
-internationale de Justice ou, s’il en est empêché ou a la même nationalité qu’une
-partie au différend, le Vice-président ou, s’il en est empêché ou a la même nationalité qu’une partie, le juge le plus ancien qui n’a pas la même nationalité que l’une
+té qu’une partie, le juge le plus ancien qui n’a pas la même nationalité que l’une
 quelconque des parties au différend peut, sur la demande de l’une ou l’autre partie,
 nommer un arbitre ou des arbitres, selon les cas.
 4) Le troisième arbitre assume les fonctions de président du tribunal.
@@ -1294,9 +569,10 @@ membres du tribunal restés en fonctions peuvent, à la demande de l’une des p
 continuer la procédure et statuer.
 Art. 5
 1) Le tribunal décide de la date et du lieu de ses séances.
-2) Les débats ont lieu à huis clos et tous les documents et pièces présentés au tribunal sont confidentiels. Toutefois, peuvent assister aux débats et avoir communication
-de tous documents et pièces présentés, l’Organisation et toute Partie ayant désigné
-un Signataire qui est partie au différend. Lorsque l’Organisation est partie à la procédure, toutes les Parties et tous les Signataires peuvent y assister et avoir communication de tous documents et pièces présentés.
+2) Les débats ont lieu à huis clos et tous les documents et pièces présentés au tribunal sont confidentiels. Toutefois, l’Organisation peut assister aux débats et avoir
+communication de tous documents et pièces présentés. Lorsque l’Organisation est
+partie à la procédure, toutes les Parties peuvent y assister et avoir communication de
+tous documents et pièces présentés.
 3) En cas de désaccord au sujet de la compétence du tribunal, le tribunal examine
 cette question en priorité.
 4) La procédure se déroule par écrit et chaque partie est habilitée à présenter des
@@ -1305,30 +581,31 @@ tribunal le juge opportun, des arguments peuvent être présentés verbalement e
 témoins entendus.
 5) La procédure commence par la présentation du mémoire de la partie demanderesse, qui contient ses arguments, les faits s’y rapportant avec preuves à l’appui et
 les principes juridiques invoqués. Le mémoire de la partie demanderesse est suivi du
-24
-
-INMARSAT
-
-0.784.607
-
 contre-mémoire de la partie défenderesse. La partie demanderesse peut présenter une
 réplique au contre-mémoire de la partie défenderesse, qui peut présenter une
 contre-réplique. Des plaidoiries additionnelles ne sont présentées que si le tribunal
 l’estime nécessaire.
+
+10
+
+Organisation internationale de télécommunications mobiles par satellites
+
+0.784.607
+
 6) Le tribunal connaît des demandes reconventionnelles découlant directement de
 l’objet du différend et statue sur ces demandes, si elles relèvent de sa compétence
-telle que définie à l’art. 31 de la Convention et à l’art. XVI de l’Accord d’exploitation.
+telle que définie à l’art. 15 de la Convention.
 7) Si, au cours de la procédure, les parties parviennent à un accord, le tribunal
 consigne celui-ci sous forme d’une décision rendue avec le consentement des parties.
-8) A tout moment de la procédure, le tribunal peut clore celle-ci s’il décide que le
-différend dépasse les limites de sa compétence telle que définie à l’art. 31 de la
-Convention et à l’art. XVI de l’Accord d’exploitation.
+8) A tout moment de la procédure, le tribunal peut clore celle-ci s’il décide que les
+différends dépassent les limites de sa compétence telle que définie à l’art. 15 de la
+Convention.
 9) Les délibérations du tribunal sont secrètes.
 10) Les décisions du tribunal sont rendues et motivées par écrit. Elles doivent être
 approuvées par au moins deux membres du tribunal. Un membre en désaccord avec
 la décision rendue peut présenter son opinion par écrit séparément.
-11) Le tribunal communique sa décision à l’Organe directeur qui la fait connaître à
-toutes les Parties et à tous les Signataires.
+11) Le tribunal communique sa décision au Secrétariat qui la fait connaître à toutes
+les Parties.
 12) Le tribunal peut adopter les règles de procédure complémentaire nécessaires au
 déroulement de l’arbitrage; ces règles doivent être compatibles avec celles qui sont
 établies par la présente Annexe.
@@ -1337,44 +614,41 @@ Si une partie n’agit pas, l’autre partie peut demander au tribunal de se pro
 la base du mémoire qu’elle a présenté. Avant de statuer, le tribunal s’assure que
 l’affaire relève de sa compétence et qu’elle est fondée en fait et en droit.
 Art. 7
-1) Toute Partie dont le Signataire désigné est partie à un différend a le droit d’intervenir et de devenir elle aussi partie à l’affaire. Cette intervention doit être notifiée
-par écrit au tribunal et aux autres parties au différend.
-2) Toute autre Partie, tout Signataire ou l’Organisation peut demander au tribunal
-l’autorisation d’intervenir et de devenir également partie au différend. Le tribunal
-fait droit à la demande s’il établit que le demandeur a un intérêt fondamental dans
-l’affaire.
+Toute Partie ou l’Organisation peut demander au tribunal l’autorisation d’intervenir
+et de devenir également partie au différend. Le tribunal fait droit à la demande s’il
+établit que le demandeur a un intérêt fondamental dans l’affaire.
 Art. 8
 Le tribunal peut nommer des experts pour l’assister, à la demande d’une partie au
 différend ou de sa propre initiative.
-
-25
+Art. 9
+Chaque Partie et l’Organisation fournissent tous les renseignements que le tribunal, à
+la demande d’une partie au différend ou de sa propre initiative, juge nécessaires au
+déroulement de la procédure et au règlement du différend.
+Art. 10
+En attendant de statuer, le tribunal peut indiquer toutes mesures conservatoires qu’il
+juge nécessaires pour sauvegarder les droits respectifs des parties au différend.
+11
 
 0.784.607
 
 Télécommunications
 
-Art. 9
-Chaque Partie, chaque Signataire et l’Organisation fournissent tous les renseignements que le tribunal, à la demande d’une partie au différend ou de sa propre initiative, juge nécessaires au déroulement de la procédure et au règlement du différend.
-Art. 10
-En attendant de statuer, le tribunal peut indiquer toutes mesures conservatoires qu’il
-juge nécessaires pour sauvegarder les droits respectifs des parties au différend.
 Art. 11
 1) La décision du tribunal, prise en conformité du droit international, est fondée sur:
 a)
 
-la Convention et l’Accord d’exploitation;
+la Convention;
 
 b)
 
 les principes de droit généralement admis.
 
 2) La décision du tribunal, y compris tout règlement à l’amiable entre les parties au
-différend en application du par. 7) de l’art. 5 de la présente Annexe, a force obligatoire pour toutes les parties qui doivent s’y conformer de bonne foi. Lorsque
-l’Organisation est partie à un différend et que le tribunal juge qu’une décision prise
-par un quelconque organe de l’Organisation est nulle et non avenue parce qu’elle
-n’est autorisée ni par la Convention, ni par l’Accord d’exploitation ou parce qu’elle
-n’est pas conforme à ces derniers, la décision du tribunal a force obligatoire pour
-toutes les Parties et tous les Signataires.
+différend en application du par. 7 de l’art. 5, a force obligatoire pour toutes les
+parties qui doivent s’y conformer de bonne foi. Lorsque l’Organisation est partie à
+un différend et que le tribunal juge qu’une décision prise par l’un des organes quelconques de l’Organisation est nulle et non avenue parce qu’elle n’est pas autorisée
+par la Convention, ou parce qu’elle n’est pas conforme à cette dernière, la décision
+du tribunal a force obligatoire pour toutes les Parties.
 3) Si un désaccord intervient sur la signification ou la portée de la décision, le
 tribunal qui l’a rendue l’interprète à la demande de toute partie au différend.
 Art. 12
@@ -1383,11 +657,11 @@ sont répartis de façon égale de part et d’autre. Lorsqu’il y a plus d’u
 plus d’un défendeur, le tribunal répartit les dépens qui leur incombent entre demandeurs ou défendeurs. Lorsque l’Organisation est partie à un différend, les dépens
 afférents à l’arbitrage qui lui incombent sont considérés comme une dépense administrative de l’Organisation.
 
-26
+12
+
+Organisation internationale de télécommunications mobiles par satellites
 
 0.784.607
-
-INMARSAT
 
 Accord d’exploitation
 
@@ -1434,7 +708,7 @@ de sa part d’investissement et reçoit le remboursement et la rémunération d
 dans les conditions fixées par le Conseil conformément aux dispositions de la
 Convention et du présent Accord.
 
-27
+13
 
 0.784.607
 
@@ -1487,9 +761,9 @@ est divisée en deux parts égales, une part correspondant à la station terrien
 et une part correspondant au territoire. La part correspondant au navire ou à
 l’aéronef ou à la station terrienne mobile à terre dont provient le trafic ou à destina-
 
-28
+14
 
-INMARSAT
+Organisation internationale de télécommunications mobiles par satellites
 
 0.784.607
 
@@ -1499,7 +773,7 @@ correspondant au territoire du pays dont provient le trafic ou à destination du
 est effectué est affectée au Signataire désigné par la Partie correspondant au territoire dont le trafic provient ou à destination duquel il est effectué. Toutefois, lorsque
 pour un Signataire donné, le rapport entre les parts correspondant à la station terrienne mobile et les parts correspondant au territoire est supérieur à 20:1, ce Signataire se voit affecter, après en avoir fait la demande au Conseil, une utilisation équivalant à deux fois la part correspondant au territoire ou à une part d’investissement
 de 0,1 pour cent, si celle-ci est plus élevée. Aux fins du présent paragraphe, on
-considère comme des navires les structures exploitées en milieu marin pour lesquelles le Conseil a autorisé l’accès au secteur spatial d’INMARSAT.25
+considère comme des navires les structures exploitées en milieu marin pour lesquelles le Conseil a autorisé l’accès au secteur spatial d’INMARSAT.
 3) Avant de déterminer les parts d’investissement sur la base de l’utilisation
 conformément aux par. 1), 2) et 4), on établit la part d’investissement de chaque
 Signataire conformément à l’Annexe du présent Accord.
@@ -1533,20 +807,15 @@ Signataires sont réajustées dans la proportion que leurs parts d’investissem
 dispositions du par. 8) ne sont pas augmentées.
 8) Nonobstant toutes dispositions du présent article, aucun Signataire ne doit avoir
 une part d’investissement inférieure à 0,05 % du total des parts d’investissement.
+9) Dans toute nouvelle détermination des parts d’investissement, la part d’un Signataire ne peut être augmentée en une seule fois de plus de 50 % de sa valeur initiale,
+ni être diminuée de plus de 50 % de sa valeur courante.
 
-25
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-29
+15
 
 0.784.607
 
 Télécommunications
 
-9) Dans toute nouvelle détermination des parts d’investissement, la part d’un Signataire ne peut être augmentée en une seule fois de plus de 50 % de sa valeur initiale,
-ni être diminuée de plus de 50 % de sa valeur courante.
 10) Après application des par. 2) et 9), les parts d’investissement non attribuées de
 ce fait sont libérées et réparties par le Conseil entre les Signataires désireux
 d’augmenter leurs parts d’investissement. Cette attribution complémentaire ne doit
@@ -1569,7 +838,7 @@ ladite évaluation la différence, s’il y en a une, entre la nouvelle part d�
 de chaque Signataire et sa part d’investissement antérieure à cette détermination.
 2) Ladite évaluation est faite de la façon suivante:
 
-30
+16
 
 a)
 
@@ -1589,14 +858,13 @@ l’excès de paiements effectués par l’Organisation, au titre de la rémuné
 du capital depuis l’entrée en vigueur du présent Accord jusqu’à la date à laquelle l’évaluation prend effet, par rapport au montant cumulé des sommes
 dues en vertu du présent Accord, aux taux de rémunération du capital en vigueur au cours des périodes pendant lesquelles les taux pertinents, fixés par
 le Conseil en vertu de l’art. VIII, étaient applicables. Aux fins d’évaluer la
-somme représentant toute insuffisance ou tout excès de paiement, la rémuné-
+somme représentant toute insuffisance ou tout excès de paiement, la rémunération exigible est calculée mensuellement et se rapporte au montant net des
+éléments visés à l’al. a).
+
+Organisation internationale de télécommunications mobiles par satellites
 
 0.784.607
 
-INMARSAT
-
-ration exigible est calculée mensuellement et se rapporte au montant net des
-éléments visés à l’al. a).
 3) Les paiements dus par les Signataires ou à ces derniers conformément au présent
 article sont effectués au plus tard à la date fixée par le Conseil. Un intérêt calculé à
 un taux fixé par le Conseil est ajouté après cette date à toute somme non réglée.
@@ -1649,7 +917,7 @@ au versement cumulatif, au bénéfice des Signataires, au prorata de leurs parts
 d’investissement respectives, du solde disponible à titre de rémunération du
 capital.
 
-31
+17
 
 0.784.607
 
@@ -1701,11 +969,11 @@ au prorata de leurs parts d’investissement à la date à laquelle la responsab
 naissance, nonobstant toute limitation du capital prévue à l’art. IV ou instituée en
 application de cet article.
 
-32
+18
+
+Organisation internationale de télécommunications mobiles par satellites
 
 0.784.607
-
-INMARSAT
 
 2) Si un Signataire, en tant que tel, est tenu en vertu d’un jugement définitif rendu
 par un tribunal compétent ou d’un compromis adopté ou approuvé par le Conseil de
@@ -1750,7 +1018,7 @@ a)
 de la somme à verser par l’Organisation au Signataire, cette somme étant obtenue en multipliant la part d’investissement du Signataire à la date à laquelle le retrait volontaire ou obligatoire prend effet par le montant fixé à
 l’issue d’une évaluation effectuée conformément à l’article VI à ladite date;
 
-33
+19
 
 0.784.607
 
@@ -1796,16 +1064,16 @@ le Signataire désigné par la Partie sur le territoire de laquelle la station t
 terrestre est ou doit être située, ou par la Partie ou le Signataire désigné par la Partie
 sous l’autorité de laquelle la station terrienne mobile ou la station terrienne située sur
 une structure exploitée en milieu marin obtient sa licence ou, dans le cas de stations
-terriennes terrestres et de stations terriennes mobiles situées sur un territoire, un
-navire, un aéronef ou dans une station terrienne sur une structure exploitée en milieu
 
-34
+20
+
+Organisation internationale de télécommunications mobiles par satellites
 
 0.784.607
 
-INMARSAT
-
-marin qui n’est pas sous la juridiction d’une Partie, par un organisme de télécommunications autorisé.26
+terriennes terrestres et de stations terriennes mobiles situées sur un territoire, un
+navire, un aéronef ou dans une station terrienne sur une structure exploitée en milieu
+marin qui n’est pas sous la juridiction d’une Partie, par un organisme de télécommunications autorisé.
 3) Chaque demandeur d’approbation visé au par. 2) assume vis-à-vis de l’Organisation, en ce qui concerne les stations terriennes pour lesquelles il a présenté une
 demande, la responsabilité de faire respecter les procédures et normes prévues par
 l’Organisation à moins que, dans le cas où un Signataire a présenté la demande, la
@@ -1844,12 +1112,7 @@ de l’une des parties au différend, dans un délai d’un an à compter de la 
 ce qui concerne les différends relatifs aux droits et obligations découlant du fait qu’il
 a été Signataire du présent Accord.
 
-26
-
-Nouvelle teneur selon les Amendements de l'Assemblée d'INMARSAT du 19 janv. 1989,
-en vigueur pour la Suisse depuis le 26 juin 1997 (RO 2007 3365).
-
-35
+21
 
 0.784.607
 Art. XVII
@@ -1861,7 +1124,8 @@ Entrée en vigueur
 1) Le présent Accord entre en vigueur à l’égard d’un Signataire à la date à laquelle
 la Convention entre en vigueur à l’égard de la Partie intéressée, conformément à
 l’art. 33 de la Convention.
-2) L’Accord reste en vigueur aussi longtemps que la Convention.
+2) Le présent Accord est résilié au cas où la Convention cesse d’être en vigueur, ou
+encore si des amendements à la Convention stipulant la suppression de toute référence à l’Accord d’exploitation sont auparavant entrés en vigueur.
 Art. XVIII
 
 Amendements
@@ -1885,13 +1149,11 @@ Art. XIX
 Dépositaire
 
 1) Le Secrétaire général de l’Organisation maritime internationale est le Dépositaire
-du présent Accord.27
+du présent Accord.
 2) Le Dépositaire informe au plus tôt tous les Etats qui signent la Convention ou qui
 y adhèrent et tous les Signataires:
 
-27
-
-36
+22
 
 a)
 
@@ -1917,9 +1179,7 @@ f)
 
 des autres notifications et communications ayant trait au présent Accord.
 
-Modifié par l’Assemblée d’INMARSAT le 16 oct. 1985, entré en vigueur le 13 oct. 1989.
-
-INMARSAT
+Organisation internationale de télécommunications mobiles par satellites
 
 0.784.607
 
@@ -1936,7 +1196,7 @@ satellites, au Gouvernement de tout autre Etat qui signe la Convention ou qui y
 adhère et à chaque Signataire.
 (Suivent les signatures)
 
-37
+23
 
 0.784.607
 
@@ -1984,7 +1244,7 @@ Algérie
 Egypte
 Ghana
 
-38
+24
 
 17,00
 12,00
@@ -2023,15 +1283,15 @@ Ghana
 0,05
 0,05
 
-0.784.607
-
-INMARSAT
+Organisation internationale de télécommunications mobiles par satellites
 
 Irak
 République-unie du Cameroun
 Thaïlande
 Turquie
 Total
+
+0.784.607
 
 0,05
 0,05
@@ -2076,7 +1336,7 @@ f) Lorsqu’une nouvelle Partie devient Membre de l’Organisation ou lorsqu’u
 Partie se retire de l’Organisation ou que sa qualité de membre lui est retirée, les parts
 d’investissement de tous les Signataires sont déterminées en réajustant proportionnellement les parts d’investissement initiales de tous les Signataires de telle sorte
 que la somme de toutes les parts d’investissement représente 100 %.
-39
+25
 
 0.784.607
 
@@ -2167,7 +1427,7 @@ France
 12 juillet
 18 octobre
 
-40
+26
 
 Entrée en vigueur
 
@@ -2276,9 +1536,7 @@ Entrée en vigueur
 1979
 1979
 
-0.784.607
-
-INMARSAT
+Organisation internationale de télécommunications mobiles par satellites
 
 Etats parties
 
@@ -2288,8 +1546,6 @@ Déclaration de
 succession (S)
 Signature sans réserve
 de ratification (Si)
-
-Entrée en vigueur
 
 Gabon
 Ghana
@@ -2420,6 +1676,10 @@ Roumanie
 1992 S
 1990 A
 
+0.784.607
+
+Entrée en vigueur
+
 28 décembre
 11 juillet
 16 juillet
@@ -2505,7 +1765,7 @@ Roumanie
 1987
 1993
 1990
-41
+27
 
 0.784.607
 
@@ -2622,4 +1882,4 @@ Le Royaume-Uni a déclaré que la convention s’applique aux registres maritime
 britanniques qui englobent les navires enregistrés dans les ports d’enregistrement du
 Royaume-Uni, de Hong-Kong et des Bermudes.
 
-42
+28
