@@ -4,8 +4,8 @@ sr: "818.123.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324"
 title: "Ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20020101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et de sérologie
 
 818.123.1
 
-du 26 juin 1996 (Etat le 28 décembre 2001)
+du 26 juin 1996 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 5 de la loi du 18 décembre 19701 sur les épidémies;
@@ -35,17 +35,18 @@ microbiologie et de sérologie.
 
 a.
 
-l’Office fédéral de la santé publique (OFSP), pour ce qui est des reconnaissances de laboratoires au sens de l’art. 5, al. 1, de la loi du 18 décembre
-1970 sur les épidémies3;
+l’Office fédéral de la santé publique (OFSP), pour ce qui est des reconnaissances de laboratoires au sens de l’art. 5, al. 1, de la loi du 18 décembre 1970
+sur les épidémies;
 
 b.
 
-l’Institut suisse des produits thérapeutiques (institut), pour ce qui est des
-autorisations de laboratoires au sens de l’art. 5, al. 1bis, de la loi du 18 décembre 1970 sur les épidémies.4
+l’Institut suisse des produits thérapeutiques (institut), pour ce qui est des autorisations de laboratoires au sens de l’art. 5, al. 1bis, de la loi du 18 décembre 1970 sur les épidémies.3
 
-2 Elle ne s’applique pas aux laboratoires qui effectuent des analyses concernant exclusivement les soins de base visés à l’art. 62 de l’ordonnance du 27 juin 19955 sur
+2 Elle ne s’applique pas aux laboratoires qui effectuent des analyses concernant ex-
+
+clusivement les soins de base visés à l’art. 62 de l’ordonnance du 27 juin 19954 sur
 l’assurance-maladie, à moins que ces analyses n’impliquent des activités soumises à
-autorisation visées à l’art. 5, al. 1bis, de la loi du 18 décembre 19706 sur les épidémies.
+autorisation visées à l’art. 5, al. 1bis, de la loi du 18 décembre 1970 sur les épidémies.
 
 RO 1996 2324
 1
@@ -53,14 +54,10 @@ RS 818.101
 2
 RS 611.010
 3
-RS 818.101
-4
 Introduit par le ch. II 11 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3294).
-5
+4
 RS 832.102
-6
-RS 818.101
 
 1
 
@@ -121,11 +118,10 @@ suisse ou bénéficiant d’une formation analogue; ou
 b.
 
 de laborantin en biologie titulaire d’un certificat fédéral de capacité au sens
-de la loi fédérale du 19 avril 19787 sur la formation professionnelle ou bénéficiant d’une formation analogue.
+de la loi fédérale du 19 avril 19785 sur la formation professionnelle ou bénéficiant d’une formation analogue.
 
-2 La moitié au moins du personnel effectuant des analyses doit disposer d’une expé-
+2 La moitié au moins du personnel effectuant des analyses doit disposer d’une expérience professionnelle d’une année au moins dans le domaine correspondant.
 
-rience professionnelle d’une année au moins dans le domaine correspondant.
 Art. 5
 
 Locaux et équipement
@@ -135,11 +131,14 @@ Locaux et équipement
 des installations nécessaires.
 2 Il doit être séparé des zones où s’exercent d’autres activités.
 
-7
+5
 
 2
 
-RS 412.10
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1,
+1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
+annexe ch. I 1]. Voir actuellement la LF du 13 déc. 2002 (RS 412.10).
 
 Laboratoires de microbiologie et de sérologie
 
@@ -154,23 +153,27 @@ Art. 6
 Bonnes pratiques de laboratoire de microbiologie et de sérologie,
 contrôle de la qualité et conservation des documents
 
-1 Les analyses doivent être effectuées conformément aux Bonnes pratiques de laboratoire de microbiologie et de sérologie. Sont réputées Bonnes pratiques les dispositions figurant aux annexes 1 ou 2.
+1 Les analyses doivent être effectuées conformément aux Bonnes pratiques de labo-
+
+ratoire de microbiologie et de sérologie. Sont réputées Bonnes pratiques les dispositions figurant aux annexes 1 ou 2.
 2 Les laboratoires doivent se soumettre à un contrôle externe de qualité. Ils doivent
 
 conserver les résultats de ce contrôle au moins cinq ans et les mettre à la disposition
-de l'autorité fédérale compétente8, sur demande.
-3 Les documents concernant le contrôle interne de qualité, les procès-verbaux de laboratoire et les rapports d’analyses doivent être conservés au moins deux ans. Le
-délai de conservation est de 20 ans pour les procès-verbaux de laboratoire et les rapports d’analyses du domaine de la transfusion.
+de l’autorité fédérale compétente6, sur demande.
+3 Les documents concernant le contrôle interne de qualité, les procès-verbaux de la-
 
+boratoire et les rapports d’analyses doivent être conservés au moins deux ans. Le
+délai de conservation est de 20 ans pour les procès-verbaux de laboratoire et les rapports d’analyses du domaine de la transfusion.
 Art. 7
 
 Déclarations
 
 1 Les laboratoires sont tenus de communiquer les résultats de leurs analyses confor-
 
-mément à l’ordonnance du 13 janvier 1999 sur la déclaration9.10
-2 Ils communiquent à l'autorité fédérale compétente tout changement d’adresse ou de
-locaux et tout changement de chef de laboratoire, avec les indications nécessaires
+mément à l’ordonnance du 13 janvier 1999 sur la déclaration7.8
+2 Ils communiquent à l’autorité fédérale compétente tout changement d’adresse ou
+
+de locaux et tout changement de chef de laboratoire, avec les indications nécessaires
 concernant la formation du successeur.
 
 Section 4
@@ -183,17 +186,17 @@ Demande d’autorisation ou de reconnaissance
 
 1 La demande d’autorisation d’un laboratoire doit être présentée à l’institut. La de-
 
-mande de reconnaissance d’un laboratoire doit être présentée au canton d’implantation.11
-2 La demande doit comprendre:12
+mande de reconnaissance d’un laboratoire doit être présentée au canton d’implantation.9
+2 La demande doit comprendre:10
 
 a.
 
-8
+6
 
+7
+8
 9
 10
-11
-12
 
 des indications sur la formation du chef de laboratoire;
 
@@ -201,17 +204,16 @@ Nouvelle expression selon le ch. II 11 de l’O du 17 oct. 2001, en vigueur depu
 1er janv. 2002 (RO 2001 3294). Il a été tenu compte de cette modification dans tout le
 présent texte.
 RS RS 818.141.1
-Nouvelle teneur selon le ch. II 11 de l'O du 17 oct. 2001, en vigueur depuis le
+Nouvelle teneur selon le ch. II 11 de l’O du 17 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3294).
-Nouvelle teneur selon le ch. II 11 de l'O du 17 oct. 2001, en vigueur depuis le
+Nouvelle teneur selon le ch. II 11 de l’O du 17 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3294).
-Nouvelle teneur selon le ch. II 11 de l'O du 17 oct. 2001, en vigueur depuis le
+Nouvelle teneur selon le ch. II 11 de l’O du 17 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3294).
 
 3
 
 818.123.1
-
 b.
 
 Lutte contre les maladies
@@ -231,23 +233,23 @@ une liste des analyses prévues.
 4 L’autorité fédérale compétente examine la demande et la proposition du canton et
 
 vérifie par une inspection si les conditions requises pour l’autorisation ou la reconnaissance sont remplies. L’autorité cantonale compétente peut participer à l’inspection. L’autorité fédérale compétente peut déléguer l’inspection au canton ou à des
-tiers.13
+tiers.11
 Art. 9
 
 Recours à des experts
 
-L'autorité fédérale compétente peut recourir à des experts pour examiner les demandes. Ces experts sont soumis aux dispositions en vigueur relatives au secret professionnel et à l’obligation de témoigner applicables aux fonctionnaires fédéraux. Le
+L’autorité fédérale compétente peut recourir à des experts pour examiner les demandes. Ces experts sont soumis aux dispositions en vigueur relatives au secret professionnel et à l’obligation de témoigner applicables aux fonctionnaires fédéraux. Le
 Département fédéral de l’intérieur est l’autorité supérieure compétente au sens de
-l’art. 320, ch. 2, du code pénal suisse14.
+l’art. 320, ch. 2, du code pénal suisse12.
 Art. 10
 
 Autorisation et reconnaissance
 
-1 L'autorité fédérale compétente accorde l’autorisation
+1 L’autorité fédérale compétente accorde l’autorisation ou la reconnaissance pour
 
-ou la reconnaissance pour
 cinq ans au maximum. Elle décide si la reconnaissance est accordée de manière générale ou seulement pour certains domaines spécialisés. Ni l’autorisation ni la reconnaissance ne sont transmissibles.
 2 La demande de renouvellement de l’autorisation ou de la reconnaissance doit être
+
 présentée au plus tard six mois avant son expiration. Elle doit être accompagnée de
 toutes les données concernant les modifications intervenues au plan de la direction,
 du personnel, des locaux, des installations et de l’exploitation du laboratoire.
@@ -258,15 +260,17 @@ Art. 11
 
 Vérification de l’autorisation ou de la reconnaissance
 
-1 L'autorité fédérale compétente contrôle à intervalles réguliers si les conditions liées
+1 L’autorité
 
-à l’autorisation ou à la reconnaissance sont remplies.
-2 A cet effet, elle peut effectuer des inspections. L’art. 8, al. 4, est applicable par
+fédérale compétente contrôle à intervalles réguliers si les conditions
+liées à l’autorisation ou à la reconnaissance sont remplies.
 
-analogie.
+2 A cet effet, elle peut effectuer des inspections. L’art. 8, al. 4, est applicable par ana-
 
-13
-14
+logie.
+
+11
+12
 
 4
 
@@ -282,7 +286,7 @@ Art. 12
 
 Retrait, révocation ou modification
 
-1 L'autorité fédérale compétente peut retirer l’autorisation ou révoquer la reconnais-
+1 L’autorité fédérale compétente peut retirer l’autorisation ou révoquer la reconnais-
 
 sance:
 a.
@@ -310,13 +314,13 @@ Art. 13
 
 Publications
 
-Les autorités fédérales compétentes publient une fois par année, la liste des laboratoires autorisés ou reconnus et de leurs chefs.15 Toute modification intervenant au
+Les autorités fédérales compétentes publient une fois par année, la liste des laboratoires autorisés ou reconnus et de leurs chefs.13 Toute modification intervenant au
 cours de l’année sera publiée sans délai.
 Art. 14
 
 Information du canton
 
-L'autorité fédérale compétente informe le canton de toutes les autorisations ou reconnaissances de laboratoires ainsi que de tous les refus, modifications et retraits ou
+L’autorité fédérale compétente informe le canton de toutes les autorisations ou reconnaissances de laboratoires ainsi que de tous les refus, modifications et retraits ou
 révocations d’autorisation ou de reconnaissance.
 
 Section 6
@@ -330,11 +334,13 @@ Calcul des émoluments
 1 Les émoluments sont calculés d’après le tarif fixé à l’art. 16, en fonction du temps
 
 investi et compte tenu des connaissances spéciales requises.
-2 Pour les prestations qui ne sont pas expressément mentionnées à l’art. 16,
+2 Pour
+
+les prestations qui ne sont pas expressément mentionnées à l’art. 16,
 l’émolument est calculé en fonction du temps investi. Le tarif horaire correspond au
 coût moyen d’une unité de travail dans l’administration générale de la Confédération, calculé par l’Administration fédérale des finances.
 
-15
+13
 
 Nouvelle teneur selon le ch. II 11 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv.
 2002 (RO 2001 3294).
@@ -342,14 +348,13 @@ Nouvelle teneur selon le ch. II 11 de l’O du 17 oct. 2001, en vigueur depuis l
 5
 
 818.123.1
-
 Art. 16
 
 Lutte contre les maladies
 
 Montants des émoluments
 
-L'autorité fédérale compétente perçoit les émoluments suivants:
+L’autorité fédérale compétente perçoit les émoluments suivants:
 Francs
 
 a.
@@ -377,7 +382,8 @@ les honoraires fixés par les dispositions sur les commissions extra-parlementai
 
 b.
 
-les frais occasionnés par la recherche de preuves, par les études scientifiques, par les contrôles particuliers ou par la réunion de documents;
+les frais occasionnés par la recherche de preuves, par les études scientifiques,
+par les contrôles particuliers ou par la réunion de documents;
 
 c.
 
@@ -391,30 +397,29 @@ Art. 18
 
 Disposition pénale
 
-Conformément à l’art. 35 de la loi du 18 décembre 197016 sur les épidémies, sera
-puni celui qui, intentionnellement ou par négligence, aura contrevenu aux dispositions des art. 6 ou 7.
+Conformément à l’art. 35 de la loi du 18 décembre 1970 sur les épidémies, sera puni
+celui qui, intentionnellement ou par négligence, aura contrevenu aux dispositions des
+art. 6 ou 7.
 Art. 19
 
 Modification des annexes
 
 Le Département fédéral de l’intérieur peut adapter l’annexe 2 de la présente ordonnance à l’évolution sur le plan technique. Il procède aux adaptations qui pourraient
 constituer des obstacles techniques au commerce après entente avec le Département
-fédéral de l’économie17.
+fédéral de l’économie14.
 Art. 20
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 17 juin 197418 sur les laboratoires d’analyses microbiologiques et
+L’ordonnance du 17 juin 197415 sur les laboratoires d’analyses microbiologiques et
 sérologiques est abrogée.
 
-16
-17
-18
+14
+15
 
 6
 
-RS 818.101
-Nouvelle dénomination selon le ch. I de l'ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon le ch. I de l’ACF du 19 déc. 1997 (non publié).
 [RO 1974 1099, 1991 370 annexe ch. 11]
 
 Laboratoires de microbiologie et de sérologie
@@ -427,13 +432,13 @@ Dispositions transitoires
 
 1 Les reconnaissances accordées selon le droit en vigueur restent valables jusqu’au
 
-31 juillet 2001. L'al. 3 est réservé.
+31 juillet 2001. L’al. 3 est réservé.
 2 Les laboratoires universitaires et les laboratoires officiels qui leur sont équivalents
-
 sont réputés reconnus jusqu’au 31 juillet 2001 sans qu’une procédure de reconnaissance soit nécessaire.
-3 Les laboratoires soumis à autorisation doivent présenter leur demande d’autorisation jusqu’au 31 janvier 1997. Si la formation du chef de laboratoire n’est pas conforme aux exigences de la présente ordonnance, l’OFSP peut accorder un délai de
-trois ans au maximum pour qu’elle le soit.
+3 Les laboratoires soumis à autorisation doivent présenter leur demande d’autorisa-
 
+tion jusqu’au 31 janvier 1997. Si la formation du chef de laboratoire n’est pas conforme aux exigences de la présente ordonnance, l’OFSP peut accorder un délai de
+trois ans au maximum pour qu’elle le soit.
 Art. 22
 
 Entrée en vigueur
@@ -446,7 +451,7 @@ La présente ordonnance entre en vigueur le 1er août 1996.
 
 Lutte contre les maladies
 
-Annexe 119
+Annexe 116
 (art. 6)
 
 Bonnes pratiques de laboratoire de microbiologie
@@ -455,15 +460,17 @@ et de sérologie
 
 Introduction
 
-Les Bonnes pratiques de laboratoire de microbiologie et de sérologie doivent permettre aux laboratoires de travailler selon des règles de base et des normes mesurables identiques. Elles servent de base à l'autorité fédérale compétente pour
+Les Bonnes pratiques de laboratoire de microbiologie et de sérologie doivent permettre aux laboratoires de travailler selon des règles de base et des normes mesurables identiques. Elles servent de base à l’autorité fédérale compétente pour
 l’autorisation et la reconnaissance des laboratoires visés à l’art. 1 de l’ordonnance.
 Les Bonnes pratiques de laboratoire de microbiologie et de sérologie sont fondées
-sur les normes européennes EN 45001 et EAL-G18 et tiennent compte des «critères
-de fonctionnement des laboratoires d’analyses médicales» (CFLAM) de l’Union
-suisse de la médecine de laboratoire (USML).
-Pour le surplus, les directives de la CNA sur la prévention des maladies professionnelles dans les laboratoires de diagnostic microbiologique sont applicables.
+sur les normes européennes EN ISO/IEC 17025 et le document de l’European
+co-operation for Accreditation EA-04/10, et tiennent compte des «critères de fonctionnement des laboratoires d’analyses médicales» (CFLAM) de l’Union suisse de la
+médecine de laboratoire (USML).
+Pour le surplus, les directives de la SUVA sur la prévention des maladies professionnelles dans les laboratoires de diagnostic microbiologique sont applicables.
 Les laboratoires pratiquant le diagnostic du VIH doivent appliquer le concept du test
 VIH de l’OFSP.
+Les laboratoires qui analysent le coronavirus du SRAS ou d’autres agents pathogènes représentant une menace aiguë pour la santé de la population suisse doivent appliquer le concept de test SRAS élaboré par l’OFSP ou de nouveaux concepts de test
+élaborés par l’OFSP pour d’autres agents pathogènes.
 
 2
 21
@@ -473,7 +480,7 @@ Direction
 
 Le chef du laboratoire exerce la surveillance directe sur le laboratoire. La suppléance
 doit être réglée dans chaque laboratoire.
-Si le chef de laboratoire dirige plus d'un laboratoire, il doit tenir un registre de ses
+Si le chef de laboratoire dirige plus d’un laboratoire, il doit tenir un registre de ses
 temps de présence et de son activité dans chaque laboratoire.
 
 211
@@ -482,21 +489,22 @@ Responsabilités
 
 Le chef de laboratoire est responsable de la conformité de l’équipement, des appareils et des réactifs, de même que du personnel. Il est responsable de la qualité des
 résultats des analyses.
-Il est permis de déléguer des fonctions du chef de laboratoire uniquement à des personnes ayant les qualités professionnelles requises.
-Le chef de laboratoire est tenu au secret professionnel pour toutes les informations
-dont il a connaissance dans l’exercice de sa profession.
-19
+16
 
 8
 
-Mise à jour selon le ch. II 11 de l'O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3294).
+Mise à jour selon le ch. II 11 de l’O du 17 oct. 2001 (RO 2001 3294) et le ch. I de l'O du
+15 déc. 2003 (RO 2003 4835).
 
 Laboratoires de microbiologie et de sérologie
 
-212
-
 818.123.1
+
+Il est permis de déléguer des fonctions du chef de laboratoire uniquement à des personnes ayant les qualités professionnelles requises.
+Le chef de laboratoire est tenu au secret professionnel pour toutes les informations
+dont il a connaissance dans l’exercice de sa profession.
+
+212
 
 Formation continue
 
@@ -529,15 +537,14 @@ c.
 
 de l’application des instructions du manuel d’assurance de qualité.
 
-Le personnel est soumis au secret professionnel pour toutes les informations dont il
-a connaissance dans l’accomplissement de ses tâches.
+Le personnel est soumis au secret professionnel pour toutes les informations dont il a
+connaissance dans l’accomplissement de ses tâches.
 
 223
 
 Mise au courant
 
-Les nouveaux collaborateurs doivent recevoir lors de leur entrée en fonction une
-information complète sur le système d’assurance de qualité.
+Les nouveaux collaborateurs doivent recevoir lors de leur entrée en fonction une information complète sur le système d’assurance de qualité.
 Ils doivent également recevoir une description précise de leur poste de travail et de
 leurs responsabilités. Les méthodes qu’ils utiliseront sous surveillance et celles sans
 surveillance seront fixées après évaluation de leur compétence.
@@ -549,17 +556,17 @@ Formation continue
 
 Le chef de laboratoire doit vérifier régulièrement les qualifications des collaborateurs. Il doit leur offrir la formation continue nécessaire à l’accomplissement de
 leurs tâches.
-Le chef de laboratoire est responsable de la formation continue des collaborateurs et
-de son attestation par écrit.
-
 9
 
 818.123.1
 
+Lutte contre les maladies
+
+Le chef de laboratoire est responsable de la formation continue des collaborateurs et
+de son attestation par écrit.
+
 3
 31
-
-Lutte contre les maladies
 
 Equipement et matériaux
 Locaux
@@ -580,8 +587,8 @@ Sécurité
 L’accès aux locaux est réservé aux personnes autorisées.
 Les postes de travail où l’on utilise des agents radioactifs doivent être délimités.
 Des mesures de prévention des infections doivent être prises lors de l’aménagement
-des postes de travail. L’évacuation des réactifs et des échantillons doit être réglée
-par écrit et connue de tous les collaborateurs.
+des postes de travail. L’évacuation des réactifs et des échantillons doit être réglée par
+écrit et connue de tous les collaborateurs.
 
 33
 
@@ -663,8 +670,7 @@ L’échantillon primaire et les échantillons secondaires qui en proviennent se
 
 Lutte contre les maladies
 
-Des instructions doivent être fixées pour le prélèvement, l’identification, la documentation, la conservation, le transport et la manière de traiter les résidus des
-échantillons.
+Des instructions doivent être fixées pour le prélèvement, l’identification, la documentation, la conservation, le transport et la manière de traiter les résidus des échantillons.
 
 433
 
@@ -678,8 +684,7 @@ Traitement des données
 
 Seules les personnes autorisées ont accès aux données. Toute modification de programme ou de système ainsi que toute panne doit être documentée.
 Les supports de données (supports électroniques, microfilms, etc.) pour le stockage
-et l’archivage doivent être protégés contre la destruction et les dommages. Des dispositions doivent être prises afin qu’il soit possible d’effectuer en tout temps des
-tirages sur papier.
+et l’archivage doivent être protégés contre la destruction et les dommages. Des dispositions doivent être prises afin qu’il soit possible d’effectuer en tout temps des tirages sur papier.
 
 45
 451
@@ -689,7 +694,7 @@ Réactifs et matériel consommable
 
 La qualité des réactifs et du matériel consommable doit être garantie.
 Les réactifs, les milieux de culture, les matériels de contrôle de qualité, les calibrateurs et le matériel consommable doivent être étiquetés avec les indications indispensables, date de réception et de péremption, et conservés correctement. Un protocole de ces indications doit être tenu pour chaque système d’analyse.
-Pour les diagnostics de maladies infectieuses, seules peuvent être utilisées des trousses d’analyse conformes à l’ordonnance du 24 février 199320 concernant les trousses
+Pour les diagnostics de maladies infectieuses, seules peuvent être utilisées des trousses d’analyse conformes à l’ordonnance du 24 février 199317 concernant les trousses
 de diagnostic in vitro.
 
 451.1
@@ -703,7 +708,7 @@ leur fonctionnement irréprochables par un certificat. Un contrôle supplémenta
 qualité est facultatif; celui-ci devrait se faire au moins lors de résultats d’analyse
 douteux.
 
-20
+17
 
 12
 
@@ -765,9 +770,7 @@ La calibration et son contrôle doivent être effectués selon les instructions 
 Le type, le nombre, la concentration, les limites de tolérance et la fréquence de la
 calibration doivent être précisés. La calibration sera si possible effectuée par rapport
 à un matériel ou à une méthode de référence.
-Un contrôle de calibration sera en outre effectué si un nouveau lot de réactifs est
-utilisé, si des travaux d’entretien importants ont été effectués ou si le contrôle de
-qualité l’exige, mais tous les six mois au moins.
+Un contrôle de calibration sera en outre effectué si un nouveau lot de réactifs est utilisé, si des travaux d’entretien importants ont été effectués ou si le contrôle de qualité l’exige, mais tous les six mois au moins.
 Un protocole de la calibration et de son contrôle sera tenu pour chaque système
 d’analyse.
 Les diluteurs, les distributeurs, les pipetteurs et les anses doivent être contrôlés régulièrement quant à leur constance volumique.
@@ -798,8 +801,7 @@ prendre lorsque l’échantillon ne satisfait pas aux exigences;
 – les calibrateurs, la calibration et leur contrôle;
 – le matériel et les procédures de contrôle;
 – des instructions détaillées pour le travail, le calcul et l’interprétation;
-– les limites analytiques (domaine utile) et les mesures à prendre en cas de
-dépassement;
+– les limites analytiques (domaine utile) et les mesures à prendre en cas de dépassement;
 – les limites de plausibilité biologique, les valeurs usuelles, les domaines d’alerte
 clinique et les mesures à prendre en cas de dépassement des limites;
 – les interférences analytiques et biologiques;
@@ -840,11 +842,13 @@ grossesse doivent faire l’objet d’une réglementation particulière.
 Hygiène et sécurité personnelles
 
 – Le port de vêtements de protection, gants, lunettes, etc., doit être réglé en
-fonction des exigences de l’activité en question.
+tion des exigences de l’activité en question.
+
+fonc-
+
 – Il est interdit de pipetter à la bouche.
 – Il est interdit de manger et de boire dans les laboratoires. Le dépôt de nourriture
-et de boissons, de médicaments personnels, etc., est interdit dans la zone des
-laboratoires.
+et de boissons, de médicaments personnels, etc., est interdit dans la zone des laboratoires.
 
 463.2
 
@@ -888,9 +892,7 @@ Le laboratoire doit s’assurer que les limites de tolérance ne seront pas fran
 chaque série de contrôles d’échantillons de patients on joindra des échantillons de
 contrôle qui devront également passer par toutes les étapes analytiques. Les résultats
 des échantillons de contrôle seront vérifiés en fonction des limites fixées avant que
-les résultats des échantillons des patients ne soient communiqués. En outre, une
-analyse de tendance de la précision et de l’exactitude des systèmes d’analyses sera
-effectuée chaque mois.
+les résultats des échantillons des patients ne soient communiqués. En outre, une analyse de tendance de la précision et de l’exactitude des systèmes d’analyses sera effectuée chaque mois.
 Un protocole du contrôle de qualité analytique sera tenu pour chaque système
 d’analyse.
 Il est indispensable de tenir une collection de souches (références) pour les contrôles
@@ -986,18 +988,21 @@ d’assurance de qualité.
 Laboratoires de microbiologie et de sérologie
 
 818.123.1
-
-Annexe 2
+Annexe 218
 (art. 6)
 
 Bonnes pratiques de laboratoire de microbiologie et de sérologie
-Norme européenne SN EN 45001: 1990 (Critères généraux concernant le fonctionnement de laboratoires d’essais) et EAL-G18 1995 (Accréditation pour les laboratoires de microbiologie)21.
+Norme européenne EN ISO/IEC 17025: 2000 (Prescriptions générales concernant la
+compétence des laboratoires d’étalonnage et d’essais) et document EA-04/10: 2002
+(Accreditation for Microbiological Laboratories)19.
 
-21
+18
+19
 
-Ces normes peuvent être consultées à l’Office fédéral de la santé publique, 3001 Berne.
-On peut les commander à l’Association Suisse de Normalisation, Kirchweg 4, case
-postale, 8032 Zurich.
+Mise à jour selon le ch. I de l'O du 15 déc. 2003 (RO 2003 4835).
+Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques
+(Swissmedic), Erlachstrasse, 3000 Berne 9. Elles peuvent être commandées à
+l’Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthur.
 
 19
 
