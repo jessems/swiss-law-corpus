@@ -4,23 +4,22 @@ sr: "0.192.030"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/772_769_797"
 title: "Statut du Conseil de l'Europe du 5 mai 1949"
 lang: "fr"
-version: "1999-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/19990427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-772_769_797-19990427-fr-pdf-a.pdf"
+version: "2001-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20010125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20010125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Statut du Conseil de l’Europe
-
 0.192.030
 
+Statut du Conseil de l’Europe
 Adopté à Londres le 5 mai 1949
 Approuvé par l’Assemblée fédérale le 19 mars 19631
 Instrument d’adhésion déposé par la Suisse le 6 mai 1963
 Entré en vigueur pour la Suisse le 6 mai 1963
 
-(Etat le 19 mars 2002)
+(Etat le 18 janvier 2005)
 
 Les Gouvernements du Royaume de Belgique, du Royaume de Danemark,
 de la République française, de la République irlandaise, de la République italienne,
@@ -49,7 +48,6 @@ Art. 1
 (a) Le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses
 Membres afin de sauvegarder et de promouvoir les idéaux et les principes qui sont
 leur patrimoine commun et de favoriser leur progrès économique et social.
-(b) Ce but sera poursuivi au moyen des organes du Conseil, par l’examen des questions d’intérêt commun, par la conclusion d’accords et par l’adoption d’une action
 RO 1963 769; FF 1963 I 109
 1
 RO 1963 767
@@ -60,6 +58,7 @@ RO 1963 767
 
 Organisations internationales
 
+(b) Ce but sera poursuivi au moyen des organes du Conseil, par l’examen des questions d’intérêt commun, par la conclusion d’accords et par l’adoption d’une action
 commune dans les domaines économique, social, culturel, scientifique, juridique et
 administratif, ainsi que par la sauvegarde et le développement des droits de l’homme
 et des libertés fondamentales.
@@ -162,6 +161,13 @@ l’Europe. Il prend, à cette fin, les règlements financier et administratif n
 Art. 17
 Le Comité des Ministres peut constituer, à toutes fins qu’il jugera désirables, des
 comités ou commissions de caractère consultatif ou technique.
+
+4
+
+Statut du Conseil de l’Europe
+
+0.192.030
+
 Art. 18
 Le Comité des Ministres adopte son règlement intérieur qui détermine notamment:
 (i)
@@ -171,12 +177,6 @@ le quorum;
 (ii) le mode de désignation du Président et la durée de ses fonctions;
 (iii) la procédure à suivre pour l’établissement de l’ordre du jour ainsi que pour
 le dépôt des propositions aux fins de résolutions; et
-4
-
-Statut du Conseil de l’Europe
-
-0.192.030
-
 (iv) les conditions dans lesquelles est notifiée la désignation des suppléants, effectuée conformément à l’article 14.
 Art. 19
 Lors de chacune des sessions de l’Assemblée Consultative, le Comité des Ministres
@@ -194,8 +194,8 @@ les recommandations relevant de l’article 15 (b);
 (iv) les questions relevant de l’article 33;
 (v) les recommandations concernant des amendements aux articles 1 (d), 7, 15,
 20 et 22; et
-(vi) toute autre question qu’en raison de son importance le Comité déciderait,
-par une résolution prise dans les conditions prévues au paragraphe (d) cidessous, de soumettre à la règle de l’unanimité.
+(vi) toute autre question qu’en raison de son importance le Comité déciderait, par
+une résolution prise dans les conditions prévues au paragraphe (d) ci-dessous, de soumettre à la règle de l’unanimité.
 (b) Les questions relevant du règlement intérieur ou des règlements financier et administratif peuvent faire l’objet d’une décision à la majorité simple des représentants
 ayant le droit de siéger au Comité.
 (c) Les résolutions du Comité prises en application des articles 4 et 5 sont prises à la
@@ -205,6 +205,13 @@ représentants ayant le droit de siéger toutes les autres résolutions du Comit
 règlement intérieur, les règlements financier et administratif, les recommandations
 relatives à l’amendement des articles du présent Statut non mentionnés au paragraphe (a) (v) ci-dessus, et la détermination, en cas de doute, du paragraphe du présent
 article qu’il convient d’appliquer.
+
+5
+
+0.192.030
+
+Organisations internationales
+
 Art. 21
 (a) Sauf décision contraire du Comité des Ministres, ses réunions se tiennent:
 (i)
@@ -214,13 +221,6 @@ Art. 21
 (ii) au siège du Conseil.
 (b) Le Comité est juge des informations à publier sur les discussions tenues a huis
 clos et sur leurs conclusions.
-
-5
-
-0.192.030
-
-Organisations internationales
-
 (c) Le Comité se réunit obligatoirement avant l’ouverture des sessions de l’Assemblée Consultative et au début de ces sessions; il se réunit, en outre, toutes les fois
 qu’il l’estime utile.
 
@@ -238,15 +238,11 @@ quelques-uns d’entre eux.
 (c) Le Président de l’Assemblée décide, en cas de doute, si une question soulevée en
 cours de session rentre dans l’ordre du jour de l’Assemblée.
 Art. 24
-L’Assemblée Consultative peut, en tenant compte des dispositions de l’article 38
-(d),constituer des comités ou commission chargés d’examiner toutes questions de sa
+L’Assemblée Consultative peut, en tenant compte des dispositions de l’article 38 (d),
+constituer des comités ou commission chargés d’examiner toutes questions de sa
 compétence, telle qu’elle est définie à l’article 23, de lui présenter des rapports,
 d’étudier les affaires inscrites à son ordre du jour et de formuler des avis sur toute
 question de procédure.
-Art. 25
-(a) L’Assemblée Consultative est composée de Représentants de chaque Membre,
-élus par son Parlement ou désignés selon une procédure fixée par celui-ci, sous réserve toutefois que le gouvernement de tout Membre puisse procéder à des nominations complémentaires quand le Parlement n’est pas en session et n’a pas établi la
-procédure à suivre dans ce cas. Tout représentant doit avoir la nationalité du Mem-
 
 2
 
@@ -258,10 +254,14 @@ Article amendé en mai 1951.
 
 Statut du Conseil de l’Europe
 
-bre qu’il représente. Il ne peut être en même temps membre du Comité des Ministres.3
+Art. 25
+(a) L’Assemblée Consultative est composée de Représentants de chaque Membre,
+élus par son Parlement ou désignés selon une procédure fixée par celui-ci, sous réserve toutefois que le gouvernement de tout Membre puisse procéder à des nominations complémentaires quand le Parlement n’est pas en session et n’a pas établi la
+procédure à suivre dans ce cas. Tout représentant doit avoir la nationalité du Membre qu’il représente. Il ne peut être en même temps membre du Comité des Ministres.3
 Le mandat des représentants ainsi désignés prend effet à l’ouverture de la session
-ordinaire suivant leur désignation; il n’expire qu’à l’ouverture de la session ordinaire suivante ou d’une session ordinaire ultérieure, sauf le droit des Membres de
-procéder à de nouvelles désignations à la suite d’élections parlementaires.
+ordinaire suivant leur désignation; il n’expire qu’à l’ouverture de la session ordinaire
+suivante ou d’une session ordinaire ultérieure, sauf le droit des Membres de procéder
+à de nouvelles désignations à la suite d’élections parlementaires.
 Si un Membre pourvoit aux sièges devenus vacants par suite de décès ou de démission ou procède à de nouvelles désignations à la suite d’élections parlementaires, le
 mandat des nouveaux représentants prend effet à la première réunion de l’Assemblée
 suivant leur désignation.
@@ -275,15 +275,37 @@ Les membres ont droit au nombre de sièges suivants:
 Albanie
 Allemagne
 Andorre
+Arménie
 Autriche
+Azerbaïdjan
 Belgique
+Bosnie et Herzégovine
 Bulgarie
-Chypre
 Croatie
+Chypre
 Danemark
 Espagne
 Estonie
 Finlande
+3
+4
+
+4
+18
+2
+4
+6
+6
+7
+5
+6
+5
+3
+5
+12
+3
+5
+
 France
 Géorgie
 Grèce
@@ -294,37 +316,38 @@ Italie
 Lettonie
 Liechtenstein
 Lituanie
-3
-4
-
-4
-18
-2
-6
-7
-6
-3
-5
-5
-12
-3
-5
-18
-5
-7
-7
-4
-3
-18
-3
-2
-4
-
 Luxembourg
 Malte
 Moldova
-Pays-Bas
+Monaco
 Norvège
+
+18
+5
+7
+7
+4
+3
+18
+3
+2
+4
+3
+3
+5
+2
+5
+
+Nouvelle teneur approuvée par le Comité des Ministres et l’Assemblée consultative le
+18 sept. 1970, en vigueur pour la Suisse depuis le 14 oct. 1970 (RO 1971 67).
+Nouvelle teneur approuvée par le Comité des Ministres les 7 nov. 2000/2 sept. 2004 et
+par l’Assemblée parlementaire les 28 juin 2000/27 avril 2004, en vigueur pour la Suisse
+depuis les 25 janv. 2001/5 oct. 2004 (RO 2005 105).
+
+7
+
+0.192.030
+Pays-Bas
 Pologne
 Portugal
 République tchèque
@@ -332,8 +355,20 @@ République tchèque
 de Macédoine»
 Roumanie
 Royaume-Uni de GrandeBretagne et d’Irlande du Nord
+
+Organisations internationales
+
+7
+12
+7
+7
+3
+10
+18
+
 Russie
 Saint-Marin
+Serbie et Monténégro
 Slovaquie
 Slovénie
 Suède
@@ -341,37 +376,15 @@ Suisse
 Turquie
 Ukraine
 
-3
-3
-5
-7
-5
-12
-7
-7
-3
-10
-18
 18
 2
+7
 5
 3
 6
 6
 12
 12
-
-Nouvelle teneur approuvée par le Comité des Ministres et l’Assemblée consultative le 18
-sept. 1970, en vigueur pour la Suisse depuis le 14 oct. 1970 (RO 1971 67).
-Nouvelle teneur approuvée par le Comité des Ministres le 24 mars 1999 et par
-l’Assemblée parlementaire le 27 janv. 1999, en vigueur pour la Suisse depuis le
-27 avril 1999 (RO 2002 374).
-
-7
-
-0.192.030
-
-Organisations internationales
 
 Art. 275
 Les conditions dans lesquelles le Comité des Ministres peut être représenté collectivement aux débats de l’Assemblée Consultative, celle dans lesquelles les représentants au Comité et leurs suppléants peuvent, à titre individuel, prendre la parole devant elle seront soumises aux dispositions appropriées du Règlement intérieur, arrêtées par le Comité, après consultation de l’Assemblée.
@@ -399,12 +412,6 @@ de faire des recommandations au Comités des Ministres;
 
 (ii) de proposer au Comité les questions à inscrire à l’ordre du jour de l’Assemblée;
 (iii) de créer des comités ou commissions;
-iv) de fixer la date d’ouverture des sessions;
-(v) de déterminer la majorité requise pour les résolutions ne relevant pas des alinéas (i) à (iv) ci-dessus ou de fixer, en cas de doute, la règle de majorité convenable, sont prises à la majorité des deux tiers des voix exprimées.
-Art. 30
-Les résolutions de l’Assemblée Consultative portant sur les questions relatives à son
-mode de fonctionnement, notamment l’élection des membres du Bureau, la désigna-
-
 5
 
 8
@@ -415,7 +422,11 @@ Statut du Conseil de l’Europe
 
 0.192.030
 
-tion des membres des comités et commissions et l’adoption du règlement intérieur,
+iv) de fixer la date d’ouverture des sessions;
+(v) de déterminer la majorité requise pour les résolutions ne relevant pas des alinéas (i) à (iv) ci-dessus ou de fixer, en cas de doute, la règle de majorité convenable, sont prises à la majorité des deux tiers des voix exprimées.
+Art. 30
+Les résolutions de l’Assemblée Consultative portant sur les questions relatives à son
+mode de fonctionnement, notamment l’élection des membres du Bureau, la désignation des membres des comités et commissions et l’adoption du règlement intérieur,
 sont prises à la majorité que fixera l’Assemblée par application de l’article 29 (v).
 Art. 31
 Les débats concernant les propositions à adresser au Comité des Ministres pour
@@ -439,11 +450,6 @@ Art. 35
 Les débats de l’Assemblée Consultative sont publics, à moins qu’elle n’en décide
 autrement.
 
-Chapitre VI
-Secrétariat
-Art. 36
-(a) Le Secrétariat est composé du Secrétaire Général, d’un Secrétaire Général Adjoint, et du personnel nécessaire.
-(b) Le Secrétaire Général et le Secrétaire Général Adjoint sont nommés par l’Assemblée Consultative sur recommandation du Comité des Ministres.
 6
 
 Article amendé en mai 1951.
@@ -454,6 +460,11 @@ Article amendé en mai 1951.
 
 Organisations internationales
 
+Chapitre VI
+Secrétariat
+Art. 36
+(a) Le Secrétariat est composé du Secrétaire Général, d’un Secrétaire Général Adjoint, et du personnel nécessaire.
+(b) Le Secrétaire Général et le Secrétaire Général Adjoint sont nommés par l’Assemblée Consultative sur recommandation du Comité des Ministres.
 (c) Les autres membres du Secrétariat sont nommés par le Secrétaire Général, conformément au règlement administratif.
 (d) Aucun membre du Secrétariat ne peut détenir un emploi rémunéré par un Gouvernement, être membre de l’Assemblée Consultative ou d’un Parlement national,
 ou remplir des occupations incompatibles avec ses devoirs.
@@ -468,13 +479,20 @@ ceux-ci dans l’exercice de leurs fonctions.
 Art. 37
 (a) Le Secrétariat est installé au siège du Conseil.
 (b) Le Secrétaire Général est responsable de l’activité du Secrétariat devant le Comité des Ministres. Il fournit notamment à l’Assemblée Consultative, sous réserve
-des dispositions de l’article 38 (d),les services administratifs et autres dont elle peut
+des dispositions de l’article 38 (d), les services administratifs et autres dont elle peut
 avoir besoin.
 
 Chapitre VII
 Financement
 Art. 38
 (a) Chaque Membre assume les frais de sa propre représentation au Comité des Ministres et à l’Assemblée Consultative.
+
+10
+
+Statut du Conseil de l’Europe
+
+0.192.030
+
 (b) Les dépenses du Secrétariat et toutes autres dépenses communes sont réparties
 entre tous les Membres dans les proportions fixées par le Comité selon le chiffre de
 la population de chacun des Membres.
@@ -484,13 +502,6 @@ conditions fixées par le règlement financier, à l’approbation du Comité.
 (d) Le Secrétaire Général soumet au Comité les demandes de l’Assemblée de nature
 à entraîner des dépenses excédant le montant des crédits déjà inscrits au budget pour
 l’Assemblée et ses travaux.
-
-10
-
-Statut du Conseil de l’Europe
-
-0.192.030
-
 (e)7 Le Secrétaire Général soumet également au Comité des Ministres une évaluation
 des dépenses qu’implique l’exécution de chacune des recommandations présentées
 au Comité. Une résolution dont l’exécution entraîne des dépenses supplémentaires
@@ -498,9 +509,8 @@ n’est considérée comme adoptée par le Comité des Ministres que lorsque cel
 approuvé les prévisions de dépenses supplémentaires correspondantes.
 Art. 39
 Le Secrétaire Général notifie chaque année aux Gouvernements des Membres le
-montant de leur contribution. Les contributions sont réputées exigibles au jour
-même de cette notification; elles doivent être acquittées entre les mains du Secrétaire
-Général dans le délai maximum de six mois.
+montant de leur contribution. Les contributions sont réputées exigibles au jour même
+de cette notification; elles doivent être acquittées entre les mains du Secrétaire Général dans le délai maximum de six mois.
 
 Chapitre VIII
 Privilèges et Immunités
@@ -514,15 +524,6 @@ l’Assemblée, de ses comités ou commissions.
 donner plein effet aux dispositions du paragraphe (a) ci-dessus. A cette fin, le Comité des Ministres recommandera aux Gouvernements des Membres la conclusion d’un
 Accord définissant les privilèges et immunités reconnus sur leurs territoires. En outre, un Accord particulier sera conclu avec le Gouvernement de la République française qui définira les privilèges et immunités dont jouira le Conseil à son siège.
 
-Chapitre IX
-Amendements
-Art. 41
-(a) Des propositions d’amendement au présent Statut peuvent être faites au Comité
-des Ministres ou, dans les conditions prévues à l’article 23, à l’Assemblée Consultative.
-(b) Le Comité recommandera et fera incorporer dans un Protocole les amendements
-au Statut qu’il juge désirables.
-(c) Tout protocole d’amendement entrera en vigueur lorsqu’il aura été signé et ratifié
-par les deux tiers des Membres.
 7
 
 Introduite en mai 1951.
@@ -533,6 +534,15 @@ Introduite en mai 1951.
 
 Organisations internationales
 
+Chapitre IX
+Amendements
+Art. 41
+(a) Des propositions d’amendement au présent Statut peuvent être faites au Comité
+des Ministres ou, dans les conditions prévues à l’article 23, à l’Assemblée Consultative.
+(b) Le Comité recommandera et fera incorporer dans un Protocole les amendements
+au Statut qu’il juge désirables.
+(c) Tout protocole d’amendement entrera en vigueur lorsqu’il aura été signé et ratifié
+par les deux tiers des Membres.
 (d) Nonobstant les dispositions des paragraphes précédents du présent article, les
 amendements aux articles 23 à 35, 38 et 39, qui auront été approuvés par le Comité
 et l’Assemblée, entreront en vigueur à la date du procès-verbal ad hoc établi par le
@@ -549,9 +559,6 @@ l’Europe à cette date.
 (c) Par la suite, tout autre signataire deviendra Partie au présent Statut à la date du
 dépôt de son instrument de ratification.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Statut.
-Fait à Londres, le 5 mai 1949, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire, qui sera déposé dans les archives du Gouvernement du Royaume-Uni, lequel remettra des copies certifiées conformes aux autres
-Gouvernements signataires.
-(Suivent les signatures)
 
 12
 
@@ -559,17 +566,24 @@ Gouvernements signataires.
 
 Statut du Conseil de l’Europe
 
-Champ d’application du statut le 19 juin 2001
+Fait à Londres, le 5 mai 1949, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire, qui sera déposé dans les archives du Gouvernement du Royaume-Uni, lequel remettra des copies certifiées conformes aux autres
+Gouvernements signataires.
+(Suivent les signatures)
+
+Champ d’application du Statut le 5 novembre 2004
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Allemagne
 Albanie
+Allemagne
 Andorre
+Arménie
 Autriche
+Azerbaïdjan
 Belgique
+Bosnie et Herzégovine
 Bulgarie
 Chypre
 Croatie
@@ -579,7 +593,6 @@ Estonie
 Finlande
 France
 Géorgie
-Grande-Bretagne
 Grèce
 Hongrie
 Irlande
@@ -592,26 +605,19 @@ Luxembourg
 Macédoine
 Malte
 Moldova
+Monaco
 Norvège
 Pays-Bas
 Pologne
-Portugal
-Roumanie
-Russie
-Saint-Marin
-Slovaquie
-Slovénie
-Suède
-Suisse
-République tchèque
-Turquie
-Ukraine
 
 13 juillet
 13 juillet
 10 novembre
+25 janvier
 16 avril
+25 janvier
 8 août
+24 avril
 7 mai
 24 mai
 6 novembre
@@ -621,7 +627,6 @@ Ukraine
 5 mai
 4 août
 27 avril
-26 juillet
 28 novembre
 6 novembre
 2 août
@@ -634,28 +639,21 @@ Ukraine
 9 novembre
 29 avril
 13 juillet
+5 octobre
 30 juillet
 5 août
 26 novembre
-22 septembre
-7 octobre
-28 février
-16 novembre
-30 juin
-14 mai
-20 juillet
-6 mai
-30 juin
-13 avril
-9 novembre
 
 Entrée en vigueur
 
-1950 A
 1995 A
+1950 A
 1994 A
+2001 A
 1956 A
+2001 A
 1949
+2002 A
 1992 A
 1961 A
 1996 A
@@ -665,7 +663,6 @@ Entrée en vigueur
 1989 A
 1949
 1999 A
-1949
 1974 A
 1990 A
 1949
@@ -678,26 +675,19 @@ Entrée en vigueur
 1995 A
 1965 A
 1995 A
+2004 A
 1949
 1949
 1991 A
-1976 A
-1993 A
-1996 A
-1988 A
-1993 A
-1993 A
-1949
-1963 A
-1993 A
-1950 A
-1995 A
 
 13 juillet
 13 juillet
 10 novembre
+25 janvier
 16 avril
+25 janvier
 8 août
+24 avril
 7 mai
 24 mai
 6 novembre
@@ -707,7 +697,6 @@ Entrée en vigueur
 5 mai
 4 août
 27 avril
-3 août
 28 novembre
 6 novembre
 3 août
@@ -720,26 +709,19 @@ Entrée en vigueur
 9 novembre
 29 avril
 13 juillet
+5 octobre
 3 août
 5 août
 26 novembre
-22 septembre
-7 octobre
-28 février
-16 novembre
-30 juin
-14 mai
-3 août
-6 mai
-30 juin
-13 avril
-9 novembre
 
-1950
 1995
+1950
 1994
+2001
 1956
+2001
 1949
+2002
 1992
 1961
 1996
@@ -749,7 +731,6 @@ Entrée en vigueur
 1989
 1949
 1999
-1949
 1974
 1990
 1949
@@ -762,25 +743,91 @@ Entrée en vigueur
 1995
 1965
 1995
+2004
 1949
 1949
 1991
-1976
-1993
-1996
-1988
-1993
-1993
-1949
-1963
-1993
-1950
-1995
-
 13
 
 0.192.030
 
+Organisations internationales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Saint-Marin
+Serbie-et-Monténégro
+Slovaquie
+Slovénie
+Suède
+Suisse
+Turquie
+Ukraine
+
+22 septembre
+30 juin
+7 octobre
+26 juillet
+28 février
+16 novembre
+3 avril
+30 juin
+14 mai
+20 juillet
+6 mai
+13 avril
+9 novembre
+
 14
 
-Organisations internationales
+Entrée en vigueur
+
+1976 A
+1993 A
+1993 A
+1949
+1996 A
+1988 A
+2003 A
+1993 A
+1993 A
+1949
+1963 A
+1950 A
+1995 A
+
+22 septembre
+30 juin
+7 octobre
+3 août
+28 février
+16 novembre
+3 avril
+30 juin
+14 mai
+3 août
+6 mai
+13 avril
+9 novembre
+
+1976
+1993
+1993
+1949
+1996
+1988
+2003
+1993
+1993
+1949
+1963
+1950
+1995
