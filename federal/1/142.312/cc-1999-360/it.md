@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordinanza 2 dell' 11 agosto 1999 sull'asilo relativa alle questioni finanziarie (Ordinanza 2 sull'asilo, OAsi 2)"
 short: "OAsi 2"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20000301-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alle questioni finanziarie
 142.312
 
 (Ordinanza 2 sull’asilo, OAsi 2)
-dell’11 agosto 1999 (Stato 21 marzo 2000)
+dell’11 agosto 1999 (Stato 23 gennaio 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (legge),
@@ -793,18 +793,18 @@ bisognose di protezione non titolari di un permesso di dimora
 1 La Confederazione rimborsa ai Cantoni le spese per l’assistenza medica necessaria
 
 in modo forfettario, sempreché l’assunzione dei costi non avvenga in base all’articolo 28.
-2 L’Ufficio federale fissa la somma forfettaria per persone minorenni e maggiorenni per
+2 L’Ufficio federale fissa le somme forfettarie giornaliere per minorenni, giovani
+adulti e maggiorenni per ogni Cantone alla fine di ogni anno per l’anno civile seguente.14 Il calcolo si fonda su:
 
-ogni Cantone alla fine di ogni anno per l’anno civile seguente. Il calcolo si fonda su:
 a.
 
-i premi medi dell’assicurazione obbligatoria delle cure medico-sanitarie (ordinanza del 28 ottobre 199814 sui premi medi cantonali dell’assicurazione
+i premi medi dell’assicurazione obbligatoria delle cure medico-sanitarie (ordinanza del 28 ottobre 199815 sui premi medi cantonali dell’assicurazione
 delle cure medico-sanitarie per il calcolo delle prestazioni complementari)
 stabiliti dal Dipartimento federale dell’interno per l’anno civile seguente;
 
 b.
 
-gli importi integrali della franchigia minima e delle aliquote percentuali giusta l’articolo 64 della legge federale del 18 marzo 199415 sull’assicurazione
+gli importi integrali della franchigia minima e delle aliquote percentuali giusta l’articolo 64 della legge federale del 18 marzo 199416 sull’assicurazione
 malattie (LAMal).
 
 3 Fintanto che la Confederazione rimborsa ai Cantoni i premi delle casse malati se-
@@ -817,28 +817,32 @@ statuto di rifugiato o in cui in quanto bisognose di protezione hanno diritto d�
 protezione non titolari di un permesso di dimora, i Cantoni limitano la scelta dell’assicuratore e dei fornitori di prestazioni, segnatamente nei casi in cui tra le assicurazioni e i fornitori di prestazioni sono state concluse convenzioni ai sensi degli articoli 42 capoverso 2 e 62 LAMal. I Cantoni prendono le misure adeguate allo scopo
 di garantire la qualità dell’offerta. Per il resto, è applicabile per analogia l’articolo 41
 capoverso 4 LAMal.
+5 Se un Cantone ha limitato la scelta dell’assicuratore e dei fornitori di prestazioni
 
+conformemente al capoverso 4, la Confederazione gli rimborsa la somma forfettaria
 14
 15
+16
 
-RS 831.309.1
+Nuovo testo del per. giusta il n. I dell’O del 4 dic. 2000 (RU 2001 113).
+[RU 1998 2921]
 RS 832.10
 
 13
 
 142.312
 
-Art. 27
-
 Cittadinanza. Domicilio. Dimora
+
+giornaliera per tutti i giorni dei mesi iniziati per tutte le categorie d’età. Inoltre, invece della somma forfettaria per giovani adulti, il Cantone riceve quella per maggiorenni.17
+Art. 27
 
 Rifugiati e persone bisognose di protezione titolari di un permesso
 di dimora
 
 1 Per rifugiati e persone bisognose di protezione titolari di un permesso di dimora,
 l’Ufficio federale rimborsa ai Cantoni gli importi integrali della franchigia minima e
-delle aliquote percentuali ai sensi dell’articolo 64 LAMal16. I premi
-dell’assicurazione obbligatoria delle cure medico-sanitarie non sono presi a carico.
+delle aliquote percentuali ai sensi dell’articolo 64 LAMal18. I premi dell’assicurazione obbligatoria delle cure medico-sanitarie non sono presi a carico.
 2 I costi dell’ulteriore assistenza medica necessaria sono rimborsati giusta l’articolo 28.
 
 Art. 28
@@ -857,18 +861,24 @@ le necessarie prestazioni mediche in natura;
 b.
 
 la formazione speciale secondo l’articolo 19 della legge sull’assicurazione
-per l’invalidità17 (LAI);
+per l’invalidità19 (LAI);
 
 c.
 
-l’assistenza di minorenni grandi invalidi ai sensi dell’articolo 20 della legge
-sull’assicurazione per l’invalidità (LAI);
+l’assistenza di minorenni grandi invalidi ai sensi dell’articolo LAI;
 
 d.
 
 le necessarie cure dentarie nonché gli onorari per i dentisti di fiducia.
 
 2 Non sono considerati rimborsabili segnatamente i costi per:
+
+17
+18
+19
+20
+
+14
 
 a.
 
@@ -888,7 +898,7 @@ sociali in questione;
 d.
 
 differenze tariffali in seguito a cure effettuate in un altro Cantone giusta
-l’articolo 41 capoverso 3 LAMal18;
+l’articolo 41 capoverso 3 LAMal20;
 
 e.
 
@@ -898,19 +908,7 @@ f.
 
 trasporti di salme e cerimonie funebri.
 
-3 Le spese per le prestazioni secondo il capoverso 1 lettere a-c sono rimborsate sol-
-
-tanto nel caso in cui sarebbero prese a carico in virtù delle disposizioni legali in
-materia di assicurazione malattie e invalidità e se l’interessato ne ha diritto.
-4 L’Ufficio federale fissa gli standard applicabili al rimborso delle spese per le cure
-dentarie di cui al capoverso 1 lettera d. L’Ufficio federale designa per ogni Cantone
-
-16
-17
-18
-
-14
-
+Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2001 113).
 RS 831.10
 RS 831.20
 RS 831.10
@@ -919,13 +917,19 @@ RS 831.10
 
 O 2 sull’asilo
 
+3 Le spese per le prestazioni secondo il capoverso 1 lettere a-c sono rimborsate sol-
+
+tanto nel caso in cui sarebbero prese a carico in virtù delle disposizioni legali in
+materia di assicurazione malattie e invalidità e se l’interessato ne ha diritto.
+4 L’Ufficio federale fissa gli standard applicabili al rimborso delle spese per le cure
+dentarie di cui al capoverso 1 lettera d. L’Ufficio federale designa per ogni Cantone
 almeno un dentista di fiducia dopo aver consultato i Cantoni e l’organizzazione
 professionale.
 5 I Cantoni decidono circa la necessità e l’opportunità della cura dentaria. Se le
 spese di cura superano l’importo di 2000 franchi per caso singolo, i Cantoni richiedono il parere dello specialista designato conformemente al capoverso 4 o del dentista scolastico. L’Ufficio federale rimborsa ai Cantoni i costi derivanti dagli onorari
 per i pareri, anche se le spese di cura sono inferiori a 2000 franchi.
 6 L’Ufficio federale rimborsa le spese relative alla visita sanitaria di confine giusta
-l’articolo 33 della legge del 18 dicembre 197019 sulle epidemie per i richiedenti
+l’articolo 33 della legge del 18 dicembre 197021 sulle epidemie per i richiedenti
 l’asilo, le persone bisognose di protezione e i rifugiati. La procedura di conteggio è
 retta dalle istruzioni dell’Ufficio federale.
 
@@ -938,52 +942,51 @@ Spese di servizio sociale per richiedenti l’asilo e persone bisognose
 di protezione non titolari di un permesso di dimora
 
 1
-
 La Confederazione rimborsa trimestralmente a ogni Cantone per l’assistenza sociale di richiedenti l’asilo e persone bisognose di protezione senza permesso di dimora un sussidio di base di 75 000 franchi e un importo K secondo la formula
 y
 K=B×Z ×
 W
 100
+
 Nella formula s’intendono:
 B =
 Z =
 W=
 
 importo di base di 21 306 576 franchi;
-numero di nuovi richiedenti l’asilo e di nuove persone bisognose di
-protezione, calcolato in base alle nuove entrate registrate nell’AUPER, al
-termine del trimestre in questione e dei tre trimestri precedenti;
+numero di nuovi richiedenti l’asilo e di nuove persone bisognose di protezione, calcolato in base alle nuove entrate registrate nell’AUPER, al termine
+del trimestre in questione e dei tre trimestri precedenti;
 previsione di base di 22 000 nuove entrate;
 
-Y = chiave di ripartizione determinante giusta l’articolo 27 della legge.20
+Y = chiave di ripartizione determinante giusta l’articolo 27 della legge.22
 2 Se il numero delle nuove entrate per trimestre (Z) scende al di sotto di 22 000,
 l’importo di base (B) non subisce variazioni fintantoché le nuove entrate trimestrali
 non raggiungano l’80 per cento della previsione di base (W). La formula in questo
 caso è:
-K=B × y
-100
-.21
-3 Se il numero delle nuove entrate per trimestre (Z) scende sotto l’80 per cento della
-previsione di base (W) di 22 000 unità, l’importo di base (B) per tale trimestre è
-proporzionalmente decurtato. La formula in questo caso è:
 
-19
-20
 21
+22
 
 RS 818.101
-Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
 Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
 
 15
 
 142.312
+K=B × y
+100
 
 Cittadinanza. Domicilio. Dimora
 
+.23
+
+3 Se il numero delle nuove entrate per trimestre (Z) scende sotto l’80 per cento della
+previsione di base (W) di 22 000 unità, l’importo di base (B) per tale trimestre è
+proporzionalmente decurtato. La formula in questo caso è:
+
 K = B × (Z+0,2W) × y
 W
-100 .22
+100 .24
 4 L’importo di base (B) giusta il capoverso 1 nonché il sussidio di base sono adeguati annualmente all’indice salariale (salario nominale dei prestatori d’opera; base
 1939 = 100 in per cento).
 5 L’Ufficio federale partecipa al perfezionamento professionale specifico del personale di soccorso. A tal fine esso preventiva l’1 per cento dell’importo annuale (K)
@@ -991,7 +994,7 @@ giusta il capoverso 1.
 6 In situazioni straordinarie l’Ufficio federale può ridurre i sussidi per le spese di
 
 servizio sociale. È segnatamente il caso se le nuove entrate superano le 42 000
-unità.23
+unità.25
 Art. 30
 
 Spese amministrative per richiedenti l’asilo e persone bisognose
@@ -1017,6 +1020,20 @@ Spese di servizio sociale e di amministrazione per rifugiati
 
 sociale e amministrazione a favore dei rifugiati fino al rilascio del permesso di domicilio, ma al più tardi fino al giorno in cui nasce un diritto in virtù dell’articolo 60
 capoverso 2 della legge, un importo K secondo la formula:
+23
+24
+25
+
+16
+
+Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
+Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
+Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
+
+142.312
+
+O 2 sull’asilo
+
 K=
 
 (O+P)
@@ -1028,18 +1045,6 @@ K=
 Nella formula s’intendono:
 M = numero di rifugiati l’ultimo giorno del trimestre precedente secondo il Registro centrale degli stranieri (RCS);
 N = numero di rifugiati l’ultimo giorno del trimestre secondo il RCS;
-22
-23
-
-16
-
-Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
-Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
-
-142.312
-
-O 2 sull’asilo
-
 O = numero dei rifugiati ammessi provvisoriamente e recensiti l’ultimo giorno del
 trimestre precedente secondo l’AUPER;
 P = numero dei rifugiati ammessi provvisoriamente e recensiti l’ultimo giorno del
@@ -1085,7 +1090,13 @@ b.
 
 il prezzo di costo e le spese accessorie per l’acquisto di terreni.
 
+17
+
+142.312
+
 Art. 35
+
+Cittadinanza. Domicilio. Dimora
 
 Spese di costruzione e d’acquisto
 
@@ -1104,14 +1115,9 @@ c.
 i lavori di progettazione e gli esborsi per la preparazione della realizzazione,
 nonché le spese della procedura per il permesso di costruzione e per le tasse
 d’allacciamento, nella misura in cui, secondo i regolamenti determinanti in
-17
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 materia di emolumenti, in caso di agevolazione le stesse non possano essere
 condonate;
+
 d.
 
 la costruzione, l’ampliamento o la trasformazione degli immobili, a eccezione delle spese di ripristino;
@@ -1160,8 +1166,16 @@ Servizio cantonale di coordinamento.
 2 Il Servizio cantonale di coordinamento esamina se i documenti allegati alla domanda sono completi, valuta se il progetto è realizzabile dal profilo giuridico e politico e, sulla base di una concezione cantonale sull’alloggio, decide se la domanda
 dev’essere trasmessa all’Ufficio federale.
 3 Le spese sopravvenute prima di ottenere la garanzia dell’Ufficio federale sono rimborsate integralmente o in parte soltanto se sono date circostanze particolari.
-4 Importanti modifiche del progetto devono essere immediatamente notificate e motivate all’Ufficio federale.
 
+18
+
+142.312
+
+O 2 sull’asilo
+
+4 Importanti modifiche del progetto devono essere immediatamente notificate e mo-
+
+tivate all’Ufficio federale.
 Art. 38
 
 Assegnazione dell’indennizzo
@@ -1171,13 +1185,7 @@ Assegnazione dell’indennizzo
 principi di necessità, opportunità ed economicità.
 2 Nella decisione di assegnazione, esso menziona la base giuridica nonché il genere
 
-e l’ammontare del finanziamento. Stabilisce la limitazione temporale dell’assegna18
-
-142.312
-
-O 2 sull’asilo
-
-zione, la durata della destinazione dell’alloggio nonché le modalità di rimborso secondo l’articolo 40.
+e l’ammontare del finanziamento. Stabilisce la limitazione temporale dell’assegnazione, la durata della destinazione dell’alloggio nonché le modalità di rimborso secondo l’articolo 40.
 3 Il mutamento di destinazione o l’alienazione di alloggi finanziati secondo l’articolo 33 vanno notificati senza indugio per scritto all’Ufficio federale indicandone i
 motivi. In questo caso i rimborsi ancora dovuti ai sensi dell’articolo 40 sono immediatamente esigibili.
 
@@ -1210,6 +1218,12 @@ teggi trimestrali conformemente al titolo terzo.
 
 Esso fissa le esigenze minime in materia di rimborso.
 
+19
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 Capitolo 4: Altri sussidi
 Sezione 1: Programmi d’occupazione e di formazione
 (art. 91 cpv. 1)
@@ -1223,15 +1237,8 @@ In generale
 gnose di protezione non titolari di un permesso di dimora sono nell’interesse della
 comunità e non hanno scopo lucrativo. Essi ampliano le competenze sociali e professionali e devono contrastare gli effetti negativi della mancanza d’impiego e
 d’occupazione.
-
-19
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 2 Ai partecipanti può essere concesso un indennizzo. Esso non deve rappresentare un
-salario determinante ai sensi dell’articolo 5 della LAVS24.
+salario determinante ai sensi dell’articolo 5 della LAVS26.
 
 Art. 42
 
@@ -1265,7 +1272,18 @@ prendono a carico persone traumatizzate.
 2 Il sussidio della Confederazione si prefigge in particolare di promuovere l’attività
 didattica e di ricerca nell’ambito dell’assistenza speciale alle persone traumatizzate.
 La concessione di un sussidio federale presuppone che, ai sensi delle disposizioni
-della LAMal25, il beneficiario sia autorizzato a fornire prestazioni nelle relative istituzioni.
+
+26
+
+20
+
+RS 831.10
+
+142.312
+
+O 2 sull’asilo
+
+della LAMal27, il beneficiario sia autorizzato a fornire prestazioni nelle relative istituzioni.
 
 Sezione 3: Integrazione
 (art. 91 cpv. 4)
@@ -1273,19 +1291,6 @@ Sezione 3: Integrazione
 Art. 45
 1 L’Ufficio federale partecipa alle spese di progetti d’integrazione sociale, professionale e culturale dei rifugiati e delle persone bisognose di protezione titolari di un
 permesso di dimora, sempreché la loro situazione particolare richieda siffatte misure
-
-24
-25
-
-20
-
-RS 831.10
-RS 832.10
-
-142.312
-
-O 2 sull’asilo
-
 e la Confederazione sia tenuta a rimborsare le spese per queste persone secondo
 l’articolo 88 capoversi 2 e 3 della legge. Non sussiste diritto alcuno al versamento di
 sussidi federali.
@@ -1313,31 +1318,33 @@ Contratto
 
 Nell’ambito delle disposizioni seguenti, il Dipartimento conclude un contratto
 scritto con i Cantoni i cui impiegati preparano, sotto la direzione dell’Ufficio federale, le decisioni ai sensi degli articoli 32 a 40 della legge.
+
+27
+
+RS 832.10
+
+21
+
+142.312
+
 Art. 47
+
+Cittadinanza. Domicilio. Dimora
 
 Premesse
 
 1 Gli impiegati cantonali devono dedicare alla preparazione delle decisioni almeno il
 
 50 per cento di un posto a tempo pieno.
-2 Per quanto concerne le prestazioni gli impiegati devono adempiere le stesse esi-
-
-genze del personale federale.
+2 Per quanto concerne le prestazioni gli impiegati devono adempiere le stesse esigenze del personale federale.
 3 L’Ufficio federale ha facoltà di impartire istruzioni agli impiegati cantonali per
 
 quanto concerne la preparazione delle decisioni in materia d’asilo nonché la formazione e il perfezionamento professionale degli stessi.
 4 Il Dipartimento decide in merito agli strumenti informatici da usare.
 5 L’Ufficio federale fornisce ai Cantoni le informazioni necessarie alla preparazione
-
 delle decisioni in materia d’asilo e ne disciplina l’utilizzazione.
 
-21
-
-142.312
-
 Art. 48
-
-Cittadinanza. Domicilio. Dimora
 
 Spese
 
@@ -1390,6 +1397,13 @@ i dati relativi agli oneri salariali previsti per ogni posto.
 2 L’Ufficio federale stende un progetto di contratto che sottopone per parere al Can-
 
 tone.
+
+22
+
+142.312
+
+O 2 sull’asilo
+
 3 Se il Dipartimento ha approvato il contratto e il Cantone lo accetta, l’Ufficio fede-
 
 rale decide in merito all’assegnazione delle spese rimborsabili.
@@ -1404,12 +1418,6 @@ Conteggio
 
 istruzioni dell’Ufficio federale.
 2 L’Ufficio federale garantisce ogni trimestre pagamenti parziali di un importo minimo pari all’80 per cento delle spese previste.
-
-22
-
-142.312
-
-O 2 sull’asilo
 
 Sezione 5: Collaborazione internazionale
 (art. 91 cpv. 7)
@@ -1445,6 +1453,12 @@ nonché nell’ottica dei benefici futuri. Per quanto attiene a domande di sussi
 l’attuazione di progetti internazionali, l’Ufficio federale esamina inoltre se è sufficientemente garantito un finanziamento del progetto da parte di terzi e se è garantita
 una gestione professionale del progetto.
 
+23
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 Capitolo 5: Spese d’entrata e partenza
 (art. 92)
 
@@ -1462,12 +1476,6 @@ singole persone accolte su richiesta dell’ACNUR;
 c.
 
 persone bisognose di protezione che si trovano all’estero, ai sensi dell’articolo 68 della legge.
-
-23
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
 
 Sezione 2: Spese di partenza
 Art. 54
@@ -1504,6 +1512,13 @@ negli articoli 57 a 60. Se non è previsto un importo forfettario, sono rimborsa
 spese effettive.
 2 È esclusa ogni assunzione di spese che superino i limiti fissati negli articoli 57
 a 60. La deroga a questa norma in circostanze straordinarie necessita dell’approvazione preventiva dell’Ufficio federale.
+
+24
+
+142.312
+
+O 2 sull’asilo
+
 3 In ogni caso occorre optare per la variante più vantaggiosa purché essa sia ade-
 
 guata alle circostanze (stato di salute, disposizioni applicabili per il transito attraverso Stati terzi e disposizioni per l’ammissione nel Paese di destinazione).
@@ -1512,9 +1527,6 @@ Art. 57
 Acquisizione di documenti di viaggio
 
 La Confederazione rimborsa:
-
-24
-
 a.
 
 le spese per il rilascio dei necessari documenti di viaggio da parte delle rappresentanze consolari estere; è unicamente rimborsato il documento ottenibile più rapidamente;
@@ -1526,10 +1538,6 @@ classe) per un unico viaggio non accompagnato dello straniero dal suo luogo
 di domicilio fino alla più vicina rappresentanza consolare competente del
 pertinente Stato situata sul territorio svizzero, sempreché gli sia richiesto di
 comparire personalmente.
-
-142.312
-
-O 2 sull’asilo
 
 Art. 58
 
@@ -1567,6 +1575,12 @@ la partenza, l’Ufficio federale non rimborsa le spese per il trasporto. Le spe
 di trasferta nel Paese di destinazione non sono di regola a carico dell’Ufficio
 federale;
 
+25
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 b.
 
 il viatico fino all’importo di 200 franchi per persona adulta e di 50 franchi
@@ -1590,16 +1604,9 @@ forfettario di 300 franchi al giorno e per accompagnatore quale contributo alle 
 per i pasti, l’alloggio e altri esborsi. Non sono rimborsati i salari nonché eventuali
 tasse o indennità per la scorta.
 2 Se l’Ufficio federale autorizza una scorta medica, rimborsa un importo forfettario
-
 di 600 franchi al giorno e per accompagnatore quale indennizzo.
 
-25
-
-142.312
-
 Art. 61
-
-Cittadinanza. Domicilio. Dimora
 
 Controllo
 
@@ -1625,20 +1632,22 @@ processo di reintegrazione delle persone che fanno ritorno.
 3 L’aiuto al ritorno è concesso una tantum. Se i beneficiari non partono o rientrano
 in Svizzera, essi devono rimborsare gli importi versati.
 
+26
+
+142.312
+
+O 2 sull’asilo
+
 Art. 63
 
 Beneficiari
 
-Beneficiari delle prestazioni d’aiuto al ritorno sono persone le cui condizioni di residenza sono regolate ai sensi della legge o delle disposizioni sull’ammissione provvisoria della LDDS26.
+Beneficiari delle prestazioni d’aiuto al ritorno sono persone le cui condizioni di residenza sono regolate ai sensi della legge o delle disposizioni sull’ammissione provvisoria della LDDS28.
 Art. 64
 
 Limitazioni
 
 1 Sono escluse da ogni forma di aiuto al ritorno le persone:
-
-26
-
-26
 
 a.
 
@@ -1657,12 +1666,6 @@ che si sono comportate in modo palesemente abusivo, segnatamente se essi:
 2. rifiutano di informare il competente servizio sulla loro situazione economica o se non lo autorizzano ad assumere informazioni;
 3. non accettano un impiego ragionevole;
 4. impiegano illecitamente le prestazioni assistenziali.
-
-RS 142.20
-
-142.312
-
-O 2 sull’asilo
 
 2 Prestazioni dell’aiuto al ritorno possono essere fornite soltanto a persone il cui
 termine di partenza fissato dalla Confederazione non sia scaduto.
@@ -1692,6 +1695,17 @@ forniscono agli interessati consulenze in vista del ritorno.
 
 sociale e professionale dei partecipanti e sono improntati alla reintegrazione nel
 Paese d’origine o di provenienza.
+
+28
+
+RS 142.20
+
+27
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 3 I progetti concernenti il ritorno finalizzati ad attività imprenditoriali sono specifi-
 
 camente improntati alle esigenze di formazione delle persone che, dopo il loro ritorno, intendono esercitare un’attività lucrativa indipendente nell’ambito di una
@@ -1704,7 +1718,6 @@ Competenze
 
 gare tali compiti a terzi.
 2 I servizi designati dai Cantoni sono competenti per i consultori per il ritorno di cui
-
 all’articolo 66 capoverso 1; sono gli unici interlocutori dell’Ufficio federale.
 3 I servizi di coordinamento cantonali sono competenti per i progetti finalizzati al
 
@@ -1721,15 +1734,9 @@ Sussidi federali
 1 Nell’ambito del credito accordato annualmente dal Parlamento, l’Ufficio federale
 
 versa sussidi federali sotto forma di una somma forfettaria ai consultori per il ritorno
-27
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 giusta l’articolo 66 capoverso 1. Per il calcolo della somma forfettaria è di regola
 determinante la chiave di riparto di cui all’articolo 21 dell’ordinanza 1 sull’asilo
-dell’11 agosto 199927. Ai Cantoni con un’aliquota di ripartizione fino all’1,6 per
+dell’11 agosto 199929. Ai Cantoni con un’aliquota di ripartizione fino all’1,6 per
 cento è concesso un importo forfettario minimo che permetta la gestione di un consultorio per il ritorno.
 2 Su domanda, l’Ufficio federale può versare sussidi federali sotto forma di una
 
@@ -1751,9 +1758,21 @@ Procedura
 
 federali per progetti in Svizzera. L’Ufficio federale esamina le domande nell’ottica
 dell’efficacia e dell’opportunità e fissa le priorità.
-2 Se le premesse sono adempiute, l’Ufficio federale fissa il sussidio federale. La garanzia di sussidi federali è limitata al massimo ad un anno. Essa può essere subordinata a condizioni e oneri.
-3 Le decisioni in merito alla garanzia di sussidi federali sono notificate alle competenti autorità cantonali.
 
+29
+
+28
+
+RS 142.311
+
+142.312
+
+O 2 sull’asilo
+
+2 Se le premesse sono adempiute, l’Ufficio federale fissa il sussidio federale. La garanzia di sussidi federali è limitata al massimo ad un anno. Essa può essere subordinata a condizioni e oneri.
+3 Le decisioni in merito alla garanzia di sussidi federali sono notificate alle compe-
+
+tenti autorità cantonali.
 Art. 70
 
 Versamento
@@ -1776,16 +1795,6 @@ In generale
 1 I progetti all’estero incoraggiano il ritorno e l’integrazione duratura di determinati
 
 gruppi di persone nel Paese d’origine, di provenienza o in uno Stato terzo e sono
-27
-
-28
-
-RS 142.311
-
-142.312
-
-O 2 sull’asilo
-
 limitati nel tempo. Singole parti di siffatti progetti possono anche svolgersi prima
 della partenza delle persone interessate.
 2 I progetti all’estero possono comprendere in particolare una o più delle seguenti
@@ -1814,6 +1823,12 @@ progetti di cui all’articolo 71.
 
 affari esteri pianifica e attua i progetti all’estero. A tale scopo agisce d’intesa con
 l’Ufficio federale.
+
+29
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
 
 Sezione 4: Aiuto individuale al ritorno
 (art. 93 cpv. 1 lett. c)
@@ -1848,13 +1863,7 @@ escluse prestazioni d’aiuto a tempo indeterminato.
 2 L’aiuto individuale al ritorno può anche essere fornito in forma di medicinali o di
 
 erogazione di un importo forfettario per prestazioni mediche.
-29
-
-142.312
-
 Art. 76
-
-Cittadinanza. Domicilio. Dimora
 
 Emigrazione verso uno Stato terzo
 
@@ -1879,13 +1888,22 @@ Versamento
 1 Se la domanda è approvata, è possibile a partire da tale momento versare al mas-
 
 simo un terzo dell’importo forfettario dell’aiuto al ritorno per facilitare la preparazione della partenza, in particolare l’invio del bagaglio o l’acquisto di materiale.
+
+30
+
+142.312
+
+O 2 sull’asilo
+
 L’importo residuo è versato soltanto quando la partenza è avvenuta regolarmente e
 in modo controllato.
 2 L’Ufficio federale può versare sussidi di aiuto individuale al ritorno negli aeroporti
 
 internazionali di Zurigo-Kloten e Ginevra-Cointrin o nel Paese di destinazione e
 delegare tale compito a terzi.
-3 Le disposizioni esecutive sul versamento degli importi e sul rimborso alle competenti autorità cantonali sono disciplinate in un’istruzione dell’Ufficio federale.
+3 Le disposizioni esecutive sul versamento degli importi e sul rimborso alle compe-
+
+tenti autorità cantonali sono disciplinate in un’istruzione dell’Ufficio federale.
 
 Capitolo 7:
 Sussidi a istituzioni di soccorso per la partecipazione all’audizione
@@ -1898,19 +1916,9 @@ Compiti delle istituzioni di soccorso
 1 L’Organizzazione svizzera di aiuto ai rifugiati (OSAR) è responsabile del coordi-
 
 namento e dell’esecuzione dei compiti che sono attribuiti alle organizzazioni di
-aiuto ai rifugiati autorizzate (istituzioni di soccorso) di cui all’articolo 24 dell’ordinanza 1 sull’asilo dell’11 agosto 199928.
+aiuto ai rifugiati autorizzate (istituzioni di soccorso) di cui all’articolo 24 dell’ordinanza 1 sull’asilo dell’11 agosto 199930.
 2 Le istituzioni di soccorso sono competenti in merito all’assunzione, all’istruzione e
 al controllo dei loro rappresentanti.
-
-28
-
-30
-
-RS 142.311
-
-142.312
-
-O 2 sull’asilo
 
 Art. 80
 
@@ -1927,6 +1935,16 @@ personale e del posto di lavoro. L’Ufficio federale fissa il sussidio forfetta
 
 capoverso 2. L’Ufficio federale controlla i conteggi e ordina il pagamento.
 
+30
+
+RS 142.311
+
+31
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 Titolo 4: Disposizioni finali
 (art. 121)
 
@@ -1934,7 +1952,7 @@ Art. 81
 
 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 22 maggio 199129 sull’asilo è abrogata.
+L’ordinanza 2 del 22 maggio 199131 sull’asilo è abrogata.
 Art. 82
 
 Disposizioni transitorie
@@ -1952,9 +1970,7 @@ capoversi 2 e 3. Se i rimborsi effettuati superano tale importo, la differenza n
 viene versata.
 3 Sino all’entrata in vigore degli articoli 41 a 43 si applica il diritto anteriore. L’Ufficio federale può concludere accordi a titolo sperimentale con singoli Cantoni ai
 sensi degli articoli 41 a 43.
-4 Gli importi forfettari ai sensi degli articoli 21 capoverso 2, 29 capoverso 4, 30 ca-
-
-poverso 3, 31 capoverso 1 sono adeguati la prima volta il 1° gennaio 2001.
+4 Gli importi forfettari ai sensi degli articoli 21 capoverso 2, 29 capoverso 4, 30 capoverso 3, 31 capoverso 1 sono adeguati la prima volta il 1° gennaio 2001.
 5 La somma forfettaria per spese di collocamento per richiedenti l’asilo e persone
 
 bisognose di protezione non titolari di un permesso di dimora ai sensi dell’articolo
@@ -1963,17 +1979,6 @@ e a franchi 11,85 al giorno dal 1° gennaio 2001 al 31 dicembre 2001.
 6 L’importo forfettario relativo alla locazione ai sensi dell’articolo 24 capoverso 2
 lettera a ammonta, per richiedenti l’asilo e persone bisognose di protezione non titolari di un permesso di dimora, allo stato dell’interesse ipotecario per vecchie ipoteche di primo rango praticato dalla Banca cantonale di Berna del 3¾ per cento e
 allo stato dell’indice nazionale dei prezzi al consumo di 104,4 fino al 31 dicembre
-
-29
-
-[RU 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
-
-31
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 2000, a franchi 8,80 e dal 1° gennaio 2001 fino al 31 dicembre 2001 a franchi 8,60.
 L’adeguamento è retto dall’articolo 24 capoverso 2 lettera a.
 7 La somma forfettaria per le altre spese ai sensi dell’articolo 24 capoverso 2 lettera
@@ -1985,6 +1990,17 @@ capoverso 2 lettera b.
 trasferimento delle competenze alla rispettiva istituzione di soccorso e, in seguito, al
 rispettivo Cantone. L’erogazione dei sussidi federali alle istituzioni di soccorso fino
 al trasferimento delle competenze è retta dal diritto anteriore a meno che esse non
+
+31
+
+32
+
+[RU 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
+
+142.312
+
+O 2 sull’asilo
+
 chiedano per scritto entro il 31 dicembre 1999 all’Ufficio federale il rimborso conformemente al nuovo diritto.
 9 La Confederazione continua ad assumersi le pertinenti spese ai sensi dell’articolo 2
 
@@ -2017,4 +2033,10 @@ Entrata in vigore
 41 a 43.
 2 Gli articoli 41 a 43 entrano in vigore il 1° gennaio 2001.
 
-32
+33
+
+142.312
+
+34
+
+Cittadinanza. Domicilio. Dimora

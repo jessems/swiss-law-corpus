@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2)"
 short: "OA 2"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20000301-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au financement
 142.312
 
 (Ordonnance 2 sur l’asile, OA 2)
-du 11 août 1999 (Etat le 21 mars 2000)
+du 11 août 1999 (Etat le 23 janvier 2001)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (loi)
@@ -180,8 +180,7 @@ les frais de départ et d’exécution selon les art. 54 à 61;
 b.
 
 les frais de procédure de recours devant la Commission suisse de recours en
-matière d’asile ou devant le Département fédéral de justice et police
-(département) restés non couverts;
+matière d’asile ou devant le Département fédéral de justice et police (département) restés non couverts;
 
 RS 220
 
@@ -490,18 +489,16 @@ d.
 
 signature;
 
+e.
+
+procuration en cas de désignation d’un mandataire.
 RS 142.20
 
 142.312
 
 O 2 sur l’asile
 
-e.
-
-procuration en cas de désignation d’un mandataire.
-
 3 Aux termes de l’art. 99 de la loi, l’office fédéral est habilité à vérifier l’identité
-
 fournie au sens de l’al. 2, let. c.
 
 Titre 3: Subventions fédérales
@@ -717,8 +714,7 @@ Neuchâtel
 94.1
 80.0
 
-en
-pourcentage
+en pourcentage
 
 Nidwald
 Obwald
@@ -802,19 +798,19 @@ Requérants d’asile, personnes admises à titre provisoire et personnes
 
 caux qui doivent être nécessairement administrés, dans la mesure où leur prise en
 charge n’est pas régie par l’art. 28.
-2 A la fin de l’année, l’office fédéral fixe pour l’année civile suivante les forfaits attribués à chaque canton pour les mineurs et les adultes. Les forfaits calculés sur la
-base
+2 A la fin de chaque année, l’office fédéral fixe pour l’année civile suivante les forfaits journaliers attribués à chaque canton pour les mineurs, les jeunes adultes et les
+adultes. Les forfaits sont calculés sur la base:14
 
 a.
 
 des primes moyennes de l’assurance obligatoire des soins fixées pour
-l’année suivante par le Département fédéral de l’intérieur (ordonnance du 28
-octobre 1998 relative aux primes moyennes cantonales pour l’assurance
-obligatoire des soins pour l'année 199914);
+l’année suivante par le Département fédéral de l’intérieur (O du 28 oct. 1998
+relative aux primes moyennes cantonales pour l’assurance obligatoire des
+soins pour l’année 199915);
 
 b.
 
-du total du montant de la franchise minimale et des participations conformément à l’art. 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie15 (LAMal);
+du total du montant de la franchise minimale et des participations conformément à l’art. 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie16 (LAMal);
 
 3 Aussi longtemps que la Confédération, en application de l’al. 2, rembourse aux
 cantons les primes d’assurance-maladie, le droit des requérants d’asile, des personnes admises à titre provisoire et des personnes à protéger ne possédant pas
@@ -827,27 +823,30 @@ titre provisoire et des personnes à protéger ne possédant pas d’autorisatio
 de choisir leur assureur et leur fournisseur de prestations, notamment dans les cas où
 des conventions ont été conclues aux termes de l’art. 42, al. 2, et de l’art. 62, LAMal, entre assureurs et fournisseurs de prestations. Les cantons sont tenus de prendre les mesures propres à assurer la qualité de l’offre. Pour le reste, l’art. 41, al. 4,
 LAMal est applicable par analogie.
-
-14
+5 La Confédération verse au canton qui a restreint le choix de l’assureur et des fournisseurs de prestations conformément à l’al. 4 l’intégralité du forfait journalier pen14
 15
+16
 
-RS 831.309.1
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2001 113).
+[RO 1998 2921]. Voir actuellement l'O du 25 oct. 2000 (RS 831.309.1).
 RS 832.10
 
 13
 
 142.312
 
-Art. 27
-
 Droit de cité. Etablissement. Séjour
+
+dant les mois entamés, quelle que soit la catégorie d’âge. En outre, le canton perçoit
+le forfait journalier pour adultes en lieu et place de celui pour jeunes adultes.17
+Art. 27
 
 Réfugiés et personnes à protéger qui bénéficient d’une autorisation
 de séjour
 
 1 Pour les réfugiés et les personnes à protéger qui bénéficient d’une autorisation de
 séjour, l’office fédéral rembourse aux cantons la totalité du montant de la franchise
-minimale et de la participation conformément à l’art. 64 LAMal16. Les primes de
+minimale et de la participation conformément à l’art. 64 LAMal18. Les primes de
 l’assurance obligatoire des soins ne sont pas prises en charge.
 2 Les frais que nécessite la prise en charge des soins médicaux supplémentaires sont
 
@@ -867,7 +866,7 @@ les soins médicaux spéciaux indispensables;
 
 b.
 
-les écoles spécialisées visées à l’art. 19 LAI17;
+les écoles spécialisées visées à l’art. 19 LAI19;
 
 c.
 
@@ -878,6 +877,13 @@ d.
 les soins dentaires nécessaires, ainsi que les honoraires des dentistes-conseils.
 
 2 Les dépenses suivantes ne sont pas remboursables:
+
+17
+18
+19
+20
+
+14
 
 a.
 
@@ -895,7 +901,7 @@ Les coûts induits par des fournisseurs de prestations non admis par les assuran
 d.
 
 Les différences de tarifs liés à la poursuite d’un traitement dans un autre
-canton en vertu de l’art. 41, al. 3, LAMal18;
+canton en vertu de l’art. 41, al. 3, LAMal20;
 
 e.
 
@@ -905,16 +911,7 @@ f.
 
 Les transports de cadavres et les inhumations.
 
-3 Les frais des prestations visés à l’al. 1, let. a à c, ne sont remboursés que s’ils sont
-assumés conformément aux dispositions de la législation en matière d’assurancemaladie et d’assurance-invalidité et si l’intéressé a droit aux allocations.
-4 L’office fédéral fixe les barèmes applicables au remboursement des soins dentaires
-
-énoncés à l’al. 1, let. d. Après consultation des cantons et des organisations profes16
-17
-18
-
-14
-
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2001 113).
 RS 832.10
 RS 831.20
 RS 832.10
@@ -923,7 +920,11 @@ RS 832.10
 
 O 2 sur l’asile
 
-sionnelles concernées, l’office fédéral désigne au moins un dentiste-conseil par
+3 Les frais des prestations visés à l’al. 1, let. a à c, ne sont remboursés que s’ils sont
+assumés conformément aux dispositions de la législation en matière d’assurancemaladie et d’assurance-invalidité et si l’intéressé a droit aux allocations.
+4 L’office fédéral fixe les barèmes applicables au remboursement des soins dentaires
+
+énoncés à l’al. 1, let. d. Après consultation des cantons et des organisations professionnelles concernées, l’office fédéral désigne au moins un dentiste-conseil par
 canton.
 5 Les cantons décident de la nécessité et de l’opportunité des soins dentaires. Les
 cantons demandent l’avis du spécialiste désigné à l’al. 4 ou d’un dentiste scolaire si
@@ -932,7 +933,7 @@ le montant des honoraires d’expertise versés au dentiste même si les frais d
 6 L’office fédéral rembourse pour les requérants d’asile, les personnes à protéger et
 
 les réfugiés, les frais générés par le contrôle sanitaire à la frontière en vertu de l’art.
-33 de la loi du 18 décembre 1970 sur les épidémies19. La procédure à suivre en matière de décompte se fonde sur les directives de l’office fédéral.
+33 de la loi du 18 décembre 1970 sur les épidémies21. La procédure à suivre en matière de décompte se fonde sur les directives de l’office fédéral.
 
 Chapitre 2: Frais d’encadrement et d’administration
 (art. 88 et 89)
@@ -955,21 +956,15 @@ Z = nombre de nouveaux requérants d’asile et de nouvelles personnes à proté
 calculé d’après les arrivées enregistrées dans l’AUPER à la fin du trimestre en
 question et des trois trimestres précédents;
 W = base de 22 000 arrivées;
-Y = clé de répartition déterminante au sens de l’art. 27 de la loi.20
+Y = clé de répartition déterminante au sens de l’art. 27 de la loi.22
 2 Si le nombre trimestriel des arrivées (Z) tombe au-dessous de 22 000, le montant
+initial (B) restera inchangé tant que le nombre trimestriel des arrivées n’est pas inférieur à 80 % du chiffre de base (W). Dans ce cas, l’équation sera la suivante:
 
-initial (B) restera inchangé tant que le nombre trimestriel des arrivées n’est pas
-inférieur à 80 % du chiffre de base (W). Dans ce cas, l’équation sera la suivante:
-K=B x y
-100. 21
-
-19
-20
 21
+22
 
 RS 818.101
-Nouvelle teneur selon le ch. I de l'O du 16 fév. 2000 (RO 2000 662).
-Nouvelle teneur selon le ch. I de l'O du 16 fév. 2000 (RO 2000 662).
+Nouvelle teneur selon le ch. I de l’O du 16 fév. 2000 (RO 2000 662).
 
 15
 
@@ -977,13 +972,14 @@ Nouvelle teneur selon le ch. I de l'O du 16 fév. 2000 (RO 2000 662).
 
 Droit de cité. Etablissement. Séjour
 
+K=B x y
+100. 23
 3 Si le nombre trimestriel des arrivées (Z) tombe au-dessous de 80 % du chiffre de
+base (W), le montant initial (B) alloué pour le trimestre en question sera réduit proportionnellement. Dans ce cas, l’équation sera alors la suivante:
 
-base (W), le montant initial (B) alloué pour le trimestre en question sera réduit
-proportionnellement. Dans ce cas, l’équation sera alors la suivante:
 K = B x (Z+0,2W) x y
 W
-100. 22
+100. 24
 4 Le montant initial (B) fixé à l’al.1, ainsi que la contribution de base sont adaptés
 chaque année à l’indice des salaires (gain nominal des employés sur la base de 1939
 = 100 en %).
@@ -991,8 +987,7 @@ chaque année à l’indice des salaires (gain nominal des employés sur la base
 l’al. 1.
 6 Dans des situations extraordinaires, l’office fédéral peut réduire les contributions
 
-aux frais d’encadrement, notamment lorsque le nombre des nouveaux arrivants,
-calculé conformément à l'al. 1, est supérieur à 42 000.23
+aux frais d’encadrement, notamment lorsque le nombre des nouveaux arrivants, calculé conformément à l’al. 1, est supérieur à 42 000.25
 Art. 30
 
 Frais d’administration pour requérants d’asile et personnes à protéger ne possédant pas d’autorisation de séjour
@@ -1022,24 +1017,26 @@ Frais d’encadrement et d’administration pour les réfugiés
 1 Pour les frais d’administration et d’encadrement des réfugiés, la Confédération
 verse aux cantons, jusqu’au jour où les intéressés obtiennent une autorisation
 d’établissement ou, au plus tard, jusqu’au jour où ils y ont droit conformément à
-l’art. 60, al. 2, de la loi, un montant K par trimestre calculé sur la base de l’équation
-suivante:
 
-22
 23
+24
+25
 
 16
 
-Nouvelle teneur selon le ch. I de l'O du 16 fév. 2000 (RO 2000 662).
-Nouvelle teneur selon le ch. I de l'O du 16 fév. 2000 (RO 2000 662).
+Nouvelle teneur selon le ch. I de l’O du 16 fév. 2000 (RO 2000 662).
+Nouvelle teneur selon le ch. I de l’O du 16 fév. 2000 (RO 2000 662).
+Nouvelle teneur selon le ch. I de l’O du 16 fév. 2000 (RO 2000 662).
 
 142.312
 
 O 2 sur l’asile
 
+l’art. 60, al. 2, de la loi, un montant K par trimestre calculé sur la base de l’équation
+suivante:
 K=
 
-( M + N ) (O + P)
+( M + N ) ( O + P)
 +
 × Fr. 565.70
 2
@@ -1100,7 +1097,6 @@ les frais d’acquisition et de construction;
 b.
 
 le prix de revient et les frais accessoires lors de l’acquisition de terrains.
-
 17
 
 142.312
@@ -1138,9 +1134,7 @@ l’exclusion des frais de remise en état;
 e.
 
 les équipements d’exploitation et d’installation, pour autant qu’ils ne se
-confondent pas avec l’équipement de départ, l’encadrement ou
-l’administration et ne fassent pas l’objet d’une indemnisation conformément
-à l’art. 24;
+confondent pas avec l’équipement de départ, l’encadrement ou l’administration et ne fassent pas l’objet d’une indemnisation conformément à l’art. 24;
 
 f.
 
@@ -1180,7 +1174,8 @@ Dépôt des demandes de financement
 1 Les demandes de financement de logement doivent être présentées au bureau can-
 
 tonal de coordination.
-2 Le bureau cantonal de coordination examine si la demande comprend tous les documents nécessaires, évalue sur les plans juridique et politique la faisabilité du pro-
+2 Le bureau cantonal de coordination examine si la demande comprend tous les documents nécessaires, évalue sur les plans juridique et politique la faisabilité du projet et décide, en se fondant sur une approche cantonale de l’hébergement, s’il y a
+lieu de transmettre la demande à l’office fédéral.
 
 18
 
@@ -1188,8 +1183,6 @@ tonal de coordination.
 
 O 2 sur l’asile
 
-jet et décide, en se fondant sur une approche cantonale de l’hébergement, s’il y a
-lieu de transmettre la demande à l’office fédéral.
 3 Les frais occasionnés avant d’obtenir la garantie de l’office fédéral ne sont partiel-
 
 lement ou complètement remboursés que si des circonstances particulières peuvent
@@ -1204,10 +1197,7 @@ Garantie de remboursement
 1 L’office fédéral traite chaque demande en fonction de son degré d’urgence et ap-
 
 plique lors de l’examen les principes de la nécessité, de l’opportunité et de la rentabilité du projet.
-2 Dans sa décision d’octroi, l’office précise la base légale ainsi que le type
-d’indemnité et le montant à rembourser. En application de l’art. 40, il fixe le délai de
-la garantie, la durée de l’affectation de l’hébergement, ainsi que les modalités de
-remboursement.
+2 Dans sa décision d’octroi, l’office précise la base légale ainsi que le type d’indemnité et le montant à rembourser. En application de l’art. 40, il fixe le délai de la garantie, la durée de l’affectation de l’hébergement, ainsi que les modalités de remboursement.
 3 Le bénéficiaire des indemnités est tenu de notifier sans retard à l’office fédéral, en
 
 exposant les motifs par écrit, une éventuelle désaffectation ou aliénation des logements financés conformément à l’art. 33. Dans ce cas, les remboursements qui doivent encore être versés conformément à l’art. 40 deviennent immédiatement exigibles.
@@ -1239,13 +1229,14 @@ cours.
 2 Les remboursements échelonnés seront portés pour chaque canton aux décomptes
 
 trimestriels mentionnés au titre 3.
+3 L’office fédéral peut convenir avec les cantons d’autres modalités de rembourse-
+
+ment. Il fixe les exigences minimales.
 19
 
 142.312
 
 Droit de cité. Etablissement. Séjour
-
-3 L’office fédéral peut convenir avec les cantons d’autres modalités de remboursement. Il fixe les exigences minimales.
 
 Chapitre 4: Autres subventions
 Section 1: Programmes d’occupation et de formation
@@ -1260,17 +1251,15 @@ Généralités
 sonnes à protéger ne possédant pas d’autorisation de séjour sont d’utilité publique et
 n’ont pas de but lucratif. Ils facilitent l’intégration sociale et le développement professionnel; de plus, ils contrebalancent les effets défavorables de l’absence d’activité
 lucrative ou d’occupation.
-2 Une indemnité peut être allouée aux participants. Elle ne doit en aucun cas constituer un salaire déterminant au sens de l’art. 5 LAVS24.
+2 Une indemnité peut être allouée aux participants. Elle ne doit en aucun cas constituer un salaire déterminant au sens de l’art. 5 LAVS26.
 
 Art. 42
 
 Compétence
 
-1 Les
+1 Les cantons peuvent déléguer à des tiers la réalisation des programmes d’occupa-
 
-cantons peuvent déléguer à des tiers la réalisation des programmes
-d’occupation et de formation.
-
+tion et de formation.
 2 L’office fédéral peut déléguer les tâches liées aux programmes d’occupation et de
 formation à des tiers, notamment à l’organisation faîtière des œuvres d’entraide autorisées.
 
@@ -1287,7 +1276,14 @@ contrats de prestations conclus entre les cantons et l’office fédéral.
 pas d’autorisation de séjour. A la fin de l’année, cette somme est adaptée pour
 l’année civile suivante à l’indice suisse des prix à la consommation.
 
-24
+Section 2:
+Installations destinées aux personnes victimes de traumatismes
+(art. 91, al. 3)
+
+Art. 44
+1 L’office fédéral peut verser une subvention annuelle pour les frais liés aux installations destinées au traitement de personnes victimes de traumatismes.
+2 La contribution de la Confédération a notamment pour objet d’encourager l’enseignement et la recherche dans le domaine de l’encadrement spécialisé de personnes
+26
 
 20
 
@@ -1297,18 +1293,9 @@ RS 831.10
 
 O 2 sur l’asile
 
-Section 2:
-Installations destinées aux personnes victimes de traumatismes
-(art. 91, al. 3)
-
-Art. 44
-1 L’office fédéral peut verser une subvention annuelle pour les frais liés aux installations destinées au traitement de personnes victimes de traumatismes.
-2 La
-
-contribution de la Confédération a notamment pour objet d’encourager
-l’enseignement et la recherche dans le domaine de l’encadrement spécialisé de personnes victimes de traumatismes. Le versement de la subvention fédérale implique
-qu’aux termes des dispositions de la LAMal25, le bénéficiaire soit autorisé à fournir
-des prestations dans les installations concernées.
+victimes de traumatismes. Le versement de la subvention fédérale implique qu’aux
+termes des dispositions de la LAMal27, le bénéficiaire soit autorisé à fournir des
+prestations dans les installations concernées.
 
 Section 3:
 
@@ -1334,17 +1321,8 @@ dûment motivée en indiquant qu’un recours peut être interjeté dans les 30 
 
 professionnelle, telles que les charges salariales, les allocations d’initiation au travail, les mesures de perfectionnement, de recyclage et d’insertion. L’art. 22, al. 1,
 demeure réservé.
-25
-
-RS 832.10
-
-21
-
-142.312
 
 Section 4:
-
-Droit de cité. Etablissement. Séjour
 
 Préparation des décisions par les cantons
 (art. 31 et 91, al. 6)
@@ -1355,7 +1333,17 @@ Contrat
 
 Le département conclut, dans le cadre des dispositions ci-après, un contrat écrit avec
 les cantons dans lesquels des employés préparent, sous la direction de l’office fédéral, des décisions aux termes des art. 32 à 40 de la loi.
+27
+
+RS 832.10
+
+21
+
+142.312
+
 Art. 47
+
+Droit de cité. Etablissement. Séjour
 
 Conditions
 
@@ -1382,8 +1370,7 @@ les frais engendrés par les employés soumis au régime cantonal des rémunéra
 
 b.
 
-un forfait spécial pour frais administratifs équivalant à 40 % des coûts remboursés conformément à la let. a, à titre d’indemnisation des coûts supplémentaires d’infrastructure concernant le personnel, les locaux et
-l’exploitation.
+un forfait spécial pour frais administratifs équivalant à 40 % des coûts remboursés conformément à la let. a, à titre d’indemnisation des coûts supplémentaires d’infrastructure concernant le personnel, les locaux et l’exploitation.
 
 2 La Confédération assume en outre:
 
@@ -1404,13 +1391,8 @@ Procédure
 
 documents suivants:
 a.
-22
 
 le projet;
-
-142.312
-
-O 2 sur l’asile
 
 b.
 
@@ -1424,6 +1406,13 @@ les indications sur les charges salariales prévues pour chaque poste.
 2 L’office fédéral établit un projet de contrat qu’il soumet au canton pour avis.
 3 Une fois le contrat approuvé par le département et le canton, l’office fédéral rend
 une décision sur la garantie des frais remboursables.
+
+22
+
+142.312
+
+O 2 sur l’asile
+
 4 Le contrat peut être révoqué par les deux parties, par écrit, dans un délai de six
 mois, au 30 juin et au 31 décembre.
 
@@ -1471,14 +1460,14 @@ Art. 52
 Examen de la demande par l’office fédéral
 
 L’office fédéral examine la demande sous l’angle de sa nécessité, de son opportunité
-et de son utilité. S’agissant de subventions allouées pour des projets de portée in23
+et de son utilité. S’agissant de subventions allouées pour des projets de portée internationale, il s’assure en outre qu’un financement suffisant est garanti par des tiers
+et veille à une gestion professionnelle du projet.
+
+23
 
 142.312
 
 Droit de cité. Etablissement. Séjour
-
-ternationale, il s’assure en outre qu’un financement suffisant est garanti par des tiers
-et veille à une gestion professionnelle du projet.
 
 Chapitre 5: Frais d’entrée et de départ
 (art. 92)
@@ -1517,8 +1506,7 @@ Examen de l’indigence
 
 1 Le canton examine si l’étranger est indigent au moment de l’organisation du dé-
 
-part. Il doit notamment tenir compte du revenu professionnel, du patrimoine disponible (comptes bancaires, caisse de pension, garantie de loyer, indemnités de chômage, etc.). Toutefois, cet examen sera succinct s’il n’y a pas de source
-d’information tangible.
+part. Il doit notamment tenir compte du revenu professionnel, du patrimoine disponible (comptes bancaires, caisse de pension, garantie de loyer, indemnités de chômage, etc.). Toutefois, cet examen sera succinct s’il n’y a pas de source d’information tangible.
 2 L’étranger doit régler lui-même ses frais de départ avec les moyens dont il dispose.
 Quelle que soit sa situation financière, il recevra un montant correspondant au viatique prévu à l’art. 59, al. 1, let. b.
 
@@ -1530,6 +1518,8 @@ Etendue
 
 60 de la présente ordonnance sont remboursés par la Confédération. Si aucun forfait
 n’est prévu, seuls les frais effectifs sont remboursés.
+2 Toute prise en charge qui ne s’inscrit pas dans les limites prévues aux art. 57 à 60
+de la présente ordonnance est exclue. Une dérogation à cette règle dans des circonstances exceptionnelles requiert l’accord préalable de l’office fédéral.
 
 24
 
@@ -1537,8 +1527,6 @@ n’est prévu, seuls les frais effectifs sont remboursés.
 
 O 2 sur l’asile
 
-2 Toute prise en charge qui ne s’inscrit pas dans les limites prévues aux art. 57 à 60
-de la présente ordonnance est exclue. Une dérogation à cette règle dans des circonstances exceptionnelles requiert l’accord préalable de l’office fédéral.
 3 Dans tous les cas, il y a lieu de retenir la solution la plus avantageuse financièrement, pour autant qu’elle soit adaptée aux circonstances (état de santé, prescriptions
 applicables pour le transit dans des pays tiers et pour l’admission dans le pays de
 destination).
@@ -1597,6 +1585,8 @@ le trajet par la voie la plus économique et la plus rationnelle entre le domici
 ou de provenance, ou un port international ou une gare principale de son
 Etat d’origine ou de provenance. Si la personne concernée ne se présente pas
 au jour prévu de son départ, l’office fédéral ne rembourse aucun frais de
+voyage. L’office fédéral ne prend pas à sa charge, en règle générale, les frais
+de transfert dans le pays de destination;
 
 25
 
@@ -1604,8 +1594,6 @@ au jour prévu de son départ, l’office fédéral ne rembourse aucun frais de
 
 Droit de cité. Etablissement. Séjour
 
-voyage. L’office fédéral ne prend pas à sa charge, en règle générale, les frais
-de transfert dans le pays de destination;
 b.
 
 un viatique jusqu’à concurrence de 200 francs par adulte et de 50 francs par
@@ -1670,7 +1658,7 @@ Bénéficiaires
 
 Les bénéficiaires des prestations fournies à titre d’aide au retour sont des personnes
 dont les conditions de séjour sont réglées par la loi ou par les dispositions de la
-LSEE26 sur l’admission provisoire.
+LSEE28 sur l’admission provisoire.
 Art. 64
 
 Limitations
@@ -1724,7 +1712,7 @@ tant sur le retour et l’aide à ce dernier à l’intention des autorités can
 institutions privées intéressées; ils fournissent également aux intéressés des conseils
 en vue de leur retour.
 
-26
+28
 
 RS 142.20
 
@@ -1764,7 +1752,7 @@ Subventions fédérales
 
 al. 1, des subventions fédérales sous forme forfaitaire, dans le cadre du crédit annuel
 approuvé par le Parlement. Le forfait est calculé en principe sur la base de la clé de
-répartition figurant à l’art. 21 de l’ordonnance 1 du 11 août 1999 sur l’asile27. Les
+répartition figurant à l’art. 21 de l’ordonnance 1 du 11 août 1999 sur l’asile29. Les
 cantons dont le quota est de 1,6 % ou moins reçoivent un montant forfaitaire minimal qui permet l’exploitation d’un bureau de conseil en vue du retour.
 2 L’office fédéral peut, sur demande, verser aux bureaux cantonaux de coordination
 des subventions fédérales sous forme forfaitaire pour des projets en vue du retour
@@ -1776,7 +1764,7 @@ l’autorisation des autorités compétentes sur le marché du travail.
 fédéral peut, sur demande, prendre à sa charge les frais de formation excédant le
 forfait. Il définit la nature et le montant des frais à rembourser en sus.
 
-27
+29
 
 28
 
@@ -1945,10 +1933,10 @@ Missions des œuvres d’entraide
 
 l’exécution des missions qui ont été déléguées aux organisations d’aide aux réfugiés
 autorisées (œuvres d’entraide) en vertu de l’art. 24 de l’ordonnance 1 du 11 août
-1999 sur l’asile28.
-2 Les œuvres d’entraide sont responsables du recrutement, de la formation et du
-suivi de leurs représentants.
+1999 sur l’asile30.
+2 Les œuvres d’entraide sont responsables du recrutement, de la formation et du sui-
 
+vi de leurs représentants.
 Art. 80
 
 Indemnisation
@@ -1961,7 +1949,7 @@ fixe le montant du forfait.
 celui accordé au personnel de la Confédération.
 3 L’OSAR facture tous les trimestres à l’office fédéral les indemnités forfaitaires visées à l’al. 2. L’office vérifie le décompte et ordonne le versement du forfait.
 
-28
+30
 
 RS 142.311
 
@@ -1980,7 +1968,7 @@ Art. 81
 
 Abrogation du droit actuel
 
-L’ordonnance 2 du 22 mai 1991 sur l’asile 29 est abrogée.
+L’ordonnance 2 du 22 mai 1991 sur l’asile 31 est abrogée.
 Art. 82
 
 Dispositions transitoires
@@ -2000,12 +1988,9 @@ pour la première fois le 1er janvier 2001.
 à protéger ne possédant pas d’autorisation de séjour aux termes de l’art. 24, al. 1, let.
 a, se monte à 12.05 francs jusqu’au 31 décembre 2000 et à 11.85 francs du 1er janvier 2001 au 31 décembre 2001.
 6 Pour les requérants d’asile et les personnes à protéger sans autorisation de séjour,
-le forfait d’hébergement énoncé à l’art. 24, al. 2, let. a, se monte à 8.80 francs
-jusqu’au 31 décembre 2000 et à 8.60 francs du 1er janvier 2001 au 31 décembre
-2001, le taux hypothécaire pour ancienne hypothèque de premier rang de la Banque
-Cantonale Bernoise s’élevant à 3 ¾ % et l’indice suisse des prix à la consommation
-étant de 104.4 points. L’ajustement se fera selon les dispositions de l’art. 24, al. 2,
-let. a.
+le forfait d’hébergement énoncé à l’art. 24, al. 2, let. a, se monte à 8.80 francs jusqu’au 31 décembre 2000 et à 8.60 francs du 1er janvier 2001 au 31 décembre 2001,
+le taux hypothécaire pour ancienne hypothèque de premier rang de la Banque Cantonale Bernoise s’élevant à 3 ¾ % et l’indice suisse des prix à la consommation étant
+de 104.4 points. L’ajustement se fera selon les dispositions de l’art. 24, al. 2, let. a.
 7 Pour les requérants d’asile et les personnes à protéger ne possédant pas
 d’autorisation de séjour, le forfait relatif aux autres frais visés à l’art. 24, al. 2, let. b,
 se monte à 3.25 francs jusqu’au 31 décembre 2001, l’indice suisse des prix à la consommation étant de 104.4 points. L’adaptation se fera selon les dispositions de l’art.
@@ -2015,7 +2000,8 @@ se monte à 3.25 francs jusqu’au 31 décembre 2001, l’indice suisse des prix
 d’encadrement et d’administration pour les réfugiés visé à l’art. 31 est accordé au
 prorata à l’œuvre d’entraide concernée, puis au canton concerné. Jusqu’au changement de compétences, l’octroi des subventions fédérales aux œuvres d’entraide est
 régi par l’ancien droit, à moins que ces dernières ne fassent parvenir, jusqu’au
-29
+
+31
 
 32
 

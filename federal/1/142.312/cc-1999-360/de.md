@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20000301-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2
 142.312
 
 (Asylverordnung 2, AsylV 2)
-vom 11. August 1999 (Stand am 21. März 2000)
+vom 11. August 1999 (Stand am 23. Januar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (Gesetz),
@@ -81,6 +81,7 @@ Abrechnungsverfahren
 dungen binnen 90 Tagen nach Ablauf des Quartals periodengerecht und gesamthaft
 in Rechnung. Einnahmen und Ausgaben sind getrennt voneinander ohne gegenseitige Verrechnung in voller Höhe auszuweisen (Bruttodarstellung).
 2 Das Bundesamt begleicht die Rechnung binnen 60 Tagen. Sämtliche Zahlungen
+
 werden ausschliesslich auf die Kontokorrente der Kantone bei der Eidgenössischen
 Finanzverwaltung angewiesen. Rückforderungen seitens des Bundes werden mit laufenden oder künftigen Abrechnungen der Kantone verrechnet.
 
@@ -91,8 +92,8 @@ Geltendmachung der Kinderzulagen
 
 1 Macht die asylsuchende Person einen Anspruch auf Kinderzulagen nach Artikel 84
 
-des Gesetzes geltend, so hat sie diesen entsprechend den kantonalen Vorschriften bei
-jedem Stellenantritt anzumelden.
+des Gesetzes geltend, so hat sie diesen entsprechend den kantonalen Vorschriften
+bei jedem Stellenantritt anzumelden.
 2 Um die Auszahlung von Kinderzulagen zu erwirken, hat die berechtigte Person
 den zuständigen Familienausgleichskassen, Abrechnungsstellen oder den von der
 Anschlusspflicht an eine Familienausgleichskasse befreiten Arbeitgeberinnen und
@@ -141,9 +142,7 @@ Art. 8
 Persönlicher Geltungsbereich
 (Art. 85–87 und 115–118)
 
-1 Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung unterliegen un-
-
-abhängig von ihrem Alter der Sicherheitsleistungs- und Rückerstattungspflicht.
+1 Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung unterliegen unabhängig von ihrem Alter der Sicherheitsleistungs- und Rückerstattungspflicht.
 2 Als
 
 Arbeitgeber gelten alle Personen, auf welche die Strafbestimmungen des
@@ -192,6 +191,7 @@ d.
 
 einer Pauschale an die übrigen Fürsorgekosten von 40 Franken pro Tag und
 Person.
+Dabei gilt die Vermutung, dass jede Person während 210 Tagen und Eheleute sowie ihre Kinder, welche kein eigenes Sicherheitskonto haben, zu-
 
 SR 220
 
@@ -201,7 +201,7 @@ SR 220
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Dabei gilt die Vermutung, dass jede Person während 210 Tagen und Eheleute sowie ihre Kinder, welche kein eigenes Sicherheitskonto haben, zusammen nicht mehr als 630 Tage vollumfänglich unterstützt worden sind.
+sammen nicht mehr als 630 Tage vollumfänglich unterstützt worden sind.
 Das Bundesamt überprüft diese Vermutungen, wenn:
 1. die Kontoinhaberinnen und -inhaber nachweisen, dass die Bedürftigkeit
 von Einzelpersonen weniger als 210 Tage und jene von Eheleuten sowie ihren Kindern zusammen weniger als 630 Tage gedauert hat oder
@@ -234,7 +234,16 @@ Absatz 3 des Gesetzes beauftragten Dritten, die Asylrekurskommission und der Bes
 
 tigen Kosten nach Artikel 9. Die Abtretung oder Pfändung der geleisteten Sicherheiten sowie allfälliger Guthaben ist ausgeschlossen.
 
-6
+2. Abschnitt: Sicherheitsleistungen aus Erwerbseinkommen
+Art. 11
+
+Vornahme und Überweisung der Lohnabzüge
+(Art. 86 Abs. 3)
+
+1 Die Arbeitgeberinnen und Arbeitgeber bringen 10 Prozent des Erwerbseinkom-
+
+mens bei jeder Lohnzahlung in Abzug. Sie überweisen den Betrag in der Regel
+quartalsweise auf das Sicherheitskonto. Vorbehalten bleiben abweichende Anord6
 7
 
 4
@@ -246,16 +255,7 @@ Asylverordnung 2
 
 142.312
 
-2. Abschnitt: Sicherheitsleistungen aus Erwerbseinkommen
-Art. 11
-
-Vornahme und Überweisung der Lohnabzüge
-(Art. 86 Abs. 3)
-
-1 Die Arbeitgeberinnen und Arbeitgeber bringen 10 Prozent des Erwerbseinkom-
-
-mens bei jeder Lohnzahlung in Abzug. Sie überweisen den Betrag in der Regel
-quartalsweise auf das Sicherheitskonto. Vorbehalten bleiben abweichende Anordnungen des Bundesamtes. Bei der Erteilung oder Verlängerung der Bewilligung zur
+nungen des Bundesamtes. Bei der Erteilung oder Verlängerung der Bewilligung zur
 vorläufigen Erwerbstätigkeit weist die kantonale Behörde auf diese Pflicht hin.
 2 Als Erwerbseinkommen gilt grundsätzlich der massgebende Lohn nach Artikel 5
 
@@ -285,8 +285,15 @@ betragen. Der Zinssatz beträgt 0,5 Prozent je Kalendermonat oder im Falle einer
 Betreibung 6 Prozent pro Jahr.
 6 Forderungen gegenüber Arbeitgeberinnen und Arbeitgebern verjähren zehn Jahre
 
-nach Entstehung des Anspruchs. Der Anspruch entsteht mit Ablauf der Zahlungsfrist. Die Verjährung wird unterbrochen durch jede behördliche Handlung, insbesondere durch Mahnung, Schuldbetreibung und Forderungseingabe im Konkurs sowie durch Anerkennung der Forderung von Seiten der Arbeitgebenden, insbesondere
-durch Zins- und Abschlagszahlungen.
+nach Entstehung des Anspruchs. Der Anspruch entsteht mit Ablauf der Zahlungsfrist. Die Verjährung wird unterbrochen durch jede behördliche Handlung, insbesondere durch Mahnung, Schuldbetreibung und Forderungseingabe im Konkurs sowie durch Anerkennung der Forderung von Seiten der Arbeitgebenden, insbesondere durch Zins- und Abschlagszahlungen.
+Art. 12
+
+Kontoauszüge
+(Art. 86 Abs. 6)
+
+1 Die Kontoinhaberinnen und -inhaber haben das Recht, beim vom Bundesamt mit
+
+der Kontiführung beauftragten Dritten einen Kontoauszug zu verlangen. Dem Gesuch ist eine Kopie des Ausländerausweises beizulegen. Die Zustellung von Kontoauszügen erfolgt ausschliesslich an die Kontoinhaberinnen und -inhaber und frühestens nach Ablauf der Zahlungsfrist nach Artikel 11 Absatz 4.
 
 8
 9
@@ -300,21 +307,12 @@ SR 831.20
 
 142.312
 
-Art. 12
-
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Kontoauszüge
-(Art. 86 Abs. 6)
+2 Das Bundesamt kann den Kontoinhaberinnen und -inhabern die Kontoauszüge
 
-1 Die Kontoinhaberinnen und -inhaber haben das Recht, beim vom Bundesamt mit
-
-der Kontiführung beauftragten Dritten einen Kontoauszug zu verlangen. Dem Gesuch ist eine Kopie des Ausländerausweises beizulegen. Die Zustellung von Kontoauszügen erfolgt ausschliesslich an die Kontoinhaberinnen und -inhaber und frühestens nach Ablauf der Zahlungsfrist nach Artikel 11 Absatz 4.
-2 Das Bundesamt kann den Kontoinhaberinnen
-
-und -inhabern die Kontoauszüge
-zwecks Überprüfung der korrekten Vornahme und Überweisung der Lohnabzüge periodisch zustellen.
-
+zwecks Überprüfung der korrekten Vornahme und Überweisung der Lohnabzüge
+periodisch zustellen.
 3 Die Kontoinhaberinnen und -inhaber sind verpflichtet, die ihnen zugestellten
 Kontoauszüge auf ihre Richtigkeit und Vollständigkeit hin zu überprüfen.
 4 Kontoinhaberinnen und -inhaber, welche die Richtigkeit oder die Vollständigkeit
@@ -332,11 +330,6 @@ Verwaltungsrechtliche Massnahmen
 
 Widerhandlungen der Arbeitgeberinnen und Arbeitgeber gegen Artikel 11 werden
 durch das Bundesamt sanktioniert, namentlich durch:
-
-11
-
-6
-
 a.
 
 Verkürzung des Überweisungsrhythmus nach Artikel 11 Absatz 1;
@@ -349,12 +342,6 @@ Meldung an die zuständige kantonale Bewilligungsbehörde zwecks Einleitung von 
 c.
 
 Verzeigung nach den Strafbestimmungen des 10. Kapitels des Gesetzes.
-
-SR 823.21
-
-Asylverordnung 2
-
-142.312
 
 3. Abschnitt: Vermögenswertabnahmen
 (Art. 86 Abs. 4)
@@ -369,6 +356,16 @@ zer Franken auf das Sicherheitskonto zu überweisen.
 3 Der Betrag nach Artikel 86 Absatz 4 Buchstabe b des Gesetzes beträgt 1000 Fran-
 
 ken.
+
+11
+
+6
+
+SR 823.21
+
+Asylverordnung 2
+
+142.312
 
 4. Abschnitt: Abrechnungs- und Befreiungsverfahren
 Art. 15
@@ -406,13 +403,7 @@ Saldo des Sicherheitskontos den bis dahin bekannten rückerstattungspflichtigen 
 
 satz 2 des Gesetzes Anspruch auf eine Aufenthaltsbewilligung haben, gilt Absatz 1
 sinngemäss. Ein allfälliges Guthaben wird für die Deckung der nach Artikel 9 Absatz 3 rückerstattungspflichtigen Kosten herangezogen. Der Pauschalbetrag nach
-Artikel 9 Absatz 3 Buchstabe d reduziert sich um die Hälfte. Ergibt die Zwischenab7
-
-142.312
-
-Bürgerrecht. Niederlassung und Aufenthalt
-
-rechnung kein Guthaben zu Gunsten der Kontoinhaberinnen und -inhaber, gilt die
+Artikel 9 Absatz 3 Buchstabe d reduziert sich um die Hälfte. Ergibt die Zwischenabrechnung kein Guthaben zu Gunsten der Kontoinhaberinnen und -inhaber, gilt die
 Zwischenabrechnung als Schlussabrechnung nach Artikel 17 Absatz 2.
 Art. 17
 
@@ -424,6 +415,13 @@ Abrechnung des Sicherheitskontos
 verlassen müssen, einen Auszug ihres Sicherheitskontos zu. Dabei weist es auf die
 Bestimmungen über die Festsetzung der rückerstattungspflichtigen Kosten nach Artikel 9 und auf die Überprüfungspflicht nach Artikel 12 Absätze 3–5 hin. Die sicherheitsleistungspflichtige Person hat den Auszug auf Richtigkeit und Vollständigkeit
 zu überprüfen und dem Bundesamt Meldung zu erstatten.
+
+7
+
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
+
 2 Sicherheitsleistungspflichtige Personen, welche die Tatbestände nach Artikel 87
 
 Absatz 1 des Gesetzes erfüllen, sowie Schutzbedürftige, welchen gestützt auf das
@@ -472,17 +470,6 @@ Anspruch auf Auszahlung
 1 Der Anspruch auf Auszahlung entsteht im Zeitpunkt der Erfüllung der Tatbestände
 
 von Artikel 87 Absatz 1 des Gesetzes.
-
-12
-
-8
-
-SR 142.20
-
-Asylverordnung 2
-
-142.312
-
 2 Der Anspruch muss schriftlich in einer Amtssprache geltend gemacht werden und
 
 mindestens nachstehende Angaben enthalten:
@@ -508,8 +495,17 @@ e.
 Vollmacht bei Vertretungsverhältnis.
 
 3 Die Identität nach Absatz 2 Buchstabe c kann das Bundesamt nach Artikel 99 des
-
 Gesetzes überprüfen.
+
+12
+
+8
+
+SR 142.20
+
+Asylverordnung 2
+
+142.312
 
 3. Titel: Bundesbeiträge
 1. Kapitel: Fürsorgekosten
@@ -520,13 +516,12 @@ Art. 20
 Bund die Kosten vom Tag der Gesuchseinreichung an bis längstens zum Tag, an
 dem die Wegweisung zu vollziehen ist oder an dem sie Anspruch auf eine Aufenthaltsbewilligung haben, namentlich bei Heirat.
 2 Für Schutzbedürftige mit Aufenthaltsbewilligung vergütet der Bund die Hälfte der
-
 Kosten bis zur Erteilung der Niederlassungsbewilligung oder längstens bis zum
 Zeitpunkt, in dem eine solche nach Artikel 74 Absatz 3 des Gesetzes erteilt werden
 könnte.
-3 Für Flüchtlinge vergütet
+3 Für Flüchtlinge vergütet der Bund
 
-der Bund die Kosten vom Tag der Anerkennung als
+die Kosten vom Tag der Anerkennung als
 Flüchtling an bis zum Tag, an dem sie eine Niederlassungsbewilligung erhalten oder
 nach Artikel 60 Absatz 2 des Gesetzes einen Anspruch darauf haben.
 
@@ -545,13 +540,7 @@ a.
 
 Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung 16 Franken pro Tag und Person;
 
-9
-
-142.312
-
 b.
-
-Bürgerrecht. Niederlassung und Aufenthalt
 
 Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung 20 Franken
 pro Tag und Person.
@@ -563,11 +552,22 @@ lenderjahr dem Landesindex der Konsumentenpreise an.
 
 ausgehende besondere Bedürfnisse von Flüchtlingen und Schutzbedürftigen mit
 Aufenthaltsbewilligung eine Pauschale von 1 Franken pro Tag und Person. Die Anpassung dieser Pauschale erfolgt nach Absatz 3.
-5 Für Personen im Strafvollzug, in der Untersuchungs-, Vorbereitungs- und Ausschaffungshaft vergütet der Bund den Kantonen die Pauschale nach Absatz 2 nicht.
-6 Bei einem Spitalaufenthalt wird die Pauschale vom einunddreissigsten Tag an
+5 Für Personen im Strafvollzug, in der Untersuchungs-, Vorbereitungs- und Aus-
+
+schaffungshaft vergütet der Bund den Kantonen die Pauschale nach Absatz 2 nicht.
+6 Bei einem Spitalaufenthalt wird die Pauschale vom einunddreissigsten
+
+Tag an
+
 nicht mehr vergütet.
 
+9
+
+142.312
+
 Art. 22
+
+Bürgerrecht. Niederlassung und Aufenthalt
 
 Einmalige Starthilfen für Flüchtlinge
 (Art. 82, 88 Abs. 3, 89)
@@ -592,9 +592,6 @@ Kostenübernahme in Spezialfällen
 1 Der
 
 Bund vergütet die Fürsorgeleistungen auch nach Erteilung der Niederlassungsbewilligung für Flüchtlinge, die:
-
-10
-
 a.
 
 im Rahmen des Sonderprogramms für Behinderte, welches das Hochkommissariat der Vereinten Nationen für die Flüchtlinge (UNHCR) durchführt,
@@ -610,20 +607,26 @@ c.
 
 als allein stehende Kinder oder unbegleitete Jugendliche in der Schweiz aufgenommen werden, und zwar bis sie volljährig sind oder bis zum ordentlichen Abschluss der Erstausbildung, längstens aber bis zum 25. Altersjahr.
 
-Asylverordnung 2
-
-142.312
-
 2 Bei Flüchtlingen, die vor dem Inkrafttreten des Abkommens vom 28. Juli 195113
 
-über die Rechtsstellung der Flüchtlinge aufgenommen worden sind, beteiligt sich der
-Bund an der Fürsorge im Rahmen der bisherigen Vereinbarungen.
+über die Rechtsstellung der Flüchtlinge aufgenommen worden sind, beteiligt sich
+der Bund an der Fürsorge im Rahmen der bisherigen Vereinbarungen.
 3 Betagte nach Absatz 1 Buchstabe b sind Personen, die das 60. Altersjahr über-
 
 schritten haben.
 4 Das Bundesamt stellt mit dem Asylentscheid fest, ob Flüchtlinge einer der aufge-
 
 führten Kategorien angehören.
+
+13
+
+10
+
+SR 0.142.30
+
+Asylverordnung 2
+
+142.312
 
 3. Abschnitt: Unterbringungskosten
 Art. 24
@@ -652,39 +655,35 @@ Pauschale für die übrigen Kosten wie Neben- und Wiederinstandstellungskosten.
 2 Das Bundesamt passt jeweils Ende des Jahres die Unterbringungspauschale für das
 
 folgende Kalenderjahr nach den folgenden Grundsätzen an:
-
-13
-
 a.
 
 Die Mietpreispauschale beträgt bei einem Hypothekarzinssatz für Althypotheken im ersten Rang der Berner Kantonalbank von 33/4 Prozent und bei einem Stand des Landesindexes der Konsumentenpreise von 104.4 Punkten
-(Indexstand: 31. Mai 1999) 8.40 Franken für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung und 11.25 Franken für Flüchtlinge und
-Schutzbedürftige mit Aufenthaltsbewilligung. Massgebend für die Anpassung ist der Stand des Hypothekarzinssatzes und des Landesindexes für
-Konsumentenpreise Ende Oktober des laufenden Jahres. Hat die Berner
+(Indexstand: 31. Mai 1999) 8.40 Franken für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung und 11.25 Franken für Flüchtlinge
+und Schutzbedürftige mit Aufenthaltsbewilligung. Massgebend für die
+Anpassung ist der Stand des Hypothekarzinssatzes und des Landesindexes
+für Konsumentenpreise Ende Oktober des laufenden Jahres. Hat die Berner
 Kantonalbank bis Ende Oktober bereits eine Anpassung des Hypothekarzinssatzes auf einen späteren Zeitpunkt angekündigt, so gilt dieser Zinssatz.
 Für die Anpassung der Mietpreispauschale werden Veränderungen des Hypothekarzinssatzes zu 50 Prozent und des Landesindexes der Konsumentenpreise zu 40 Prozent berücksichtigt.
 
 b.
 
 Die Pauschale für die übrigen Kosten beträgt bei einem Stand des Landesindexes der Konsumentenpreise von 104.4 Punkten (Indexstand: 31. Mai
+1999) 3.20 Franken für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung und 1.55 Franken für Flüchtlinge und Schutzbedürftige mit
+Aufenthaltsbewilligung. Massgebend für die Anpassung ist der Stand des
+Landesindexes für Konsumentenpreise Ende Oktober des laufenden Jahres.
+Die Veränderung wird voll berücksichtigt.
 
-SR 0.142.30
+c.
+
+Bei wesentlichen Veränderungen auf dem Liegenschaftsmarkt kann das
+Bundesamt die Mietpreispauschale nach Buchstabe a diesen Veränderungen
+anpassen. Es kann dazu die Baufachorgane des Bundes beiziehen.
 
 11
 
 142.312
 
 Bürgerrecht. Niederlassung und Aufenthalt
-
-1999) 3.20 Franken für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung und 1.55 Franken für Flüchtlinge und Schutzbedürftige mit
-Aufenthaltsbewilligung. Massgebend für die Anpassung ist der Stand des
-Landesindexes für Konsumentenpreise Ende Oktober des laufenden Jahres.
-Die Veränderung wird voll berücksichtigt.
-c.
-
-Bei wesentlichen Veränderungen auf dem Liegenschaftsmarkt kann das
-Bundesamt die Mietpreispauschale nach Buchstabe a diesen Veränderungen
-anpassen. Es kann dazu die Baufachorgane des Bundes beiziehen.
 
 3 Die Mietpreispauschalen nach Absatz 2 Buchstabe a werden wie folgt kantonal abgestuft:
 
@@ -761,8 +760,8 @@ Versicherungseinrichtungen oder anderen Kostenträgern ganz oder teilweise zu
 übernehmen sind, vergütet der Bund den Kantonen zusätzlich zu den Leistungen
 nach den Artikeln 21, 24 und 26–28 eine Pauschale. Sie beträgt beim Stand des
 Landesindexes der Konsumentenpreise von 104.4 Punkten (Indexstand: 31. Mai
-1999) 45 Franken pro Person und Aufenthaltstag. Das Bundesamt passt jeweils Ende
-des Jahres die Pauschale für das folgende Kalenderjahr diesem Index an.
+1999) 45 Franken pro Person und Aufenthaltstag. Das Bundesamt passt jeweils
+Ende des Jahres die Pauschale für das folgende Kalenderjahr diesem Index an.
 2 Die Pauschale nach Absatz 1 wird auch vergütet, wenn:
 
 12
@@ -777,16 +776,16 @@ b.
 betagte Flüchtlinge oder Schutzbedürftige mit Aufenthaltsbewilligung aus
 anderen Gründen dauernd der Hilfe Dritter bedürfen; und
 
-Asylverordnung 2
-
 c.
-
-142.312
 
 die Lage dieser Personen eine besondere Unterbringung erfordert, die nicht
 nach den Artikeln 21 und 24 pauschal abgegolten werden kann, namentlich
 wenn die Betreuung und Unterbringung dieser Personen nicht Angehörigen
 zugemutet oder ein Pflegeverhältnis errichtet werden kann.
+
+Asylverordnung 2
+
+142.312
 
 4. Abschnitt: Gesundheitskosten
 Art. 26
@@ -798,20 +797,19 @@ ohne Aufenthaltsbewilligung
 1 Der Bund vergütet den Kantonen die Kosten für die notwendige medizinische Ver-
 
 sorgung pauschal, soweit die Kostenübernahme nicht nach Artikel 28 erfolgt.
-2 Das Bundesamt setzt die Pauschalen für minderjährige und erwachsene Personen
+2 Das Bundesamt setzt die Tagespauschalen für Minderjährige, junge Erwachsene
 
-pro Kanton jeweils Ende Jahr für das folgende Kalenderjahr fest. Die Festsetzung erfolgt auf Grund:
+und Erwachsene pro Kanton jeweils Ende Jahr für das nachfolgende Kalenderjahr
+fest. Die Festsetzung erfolgt auf Grund:14
 a.
 
-der vom Eidgenössischen Departement des Innern für das nachfolgende Kalenderjahr festgelegten Durchschnittsprämien der obligatorischen Krankenpflegeversicherung (Verordnung vom 28. Oktober 199814 über die kantonalen Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen);
+der vom Eidgenössischen Departement des Innern für das nachfolgende Kalenderjahr festgelegten Durchschnittsprämien der obligatorischen Krankenpflegeversicherung (Verordnung vom 28. Oktober 199815 über die kantonalen Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen);
 
 b.
 
-der vollen Beträge der Mindestfranchise und der Selbstbehalte nach Artikel 64 des Bundesgesetzes vom 18. März 199415 über die Krankenversicherung (KVG).
+der vollen Beträge der Mindestfranchise und der Selbstbehalte nach Artikel 64 des Bundesgesetzes vom 18. März 199416 über die Krankenversicherung (KVG).
 
-3 Solange der Bund den Kantonen die Krankenkassenprämien nach Absatz 2 vergü-
-
-tet, ist der Anspruch von Asylsuchenden, vorläufig Aufgenommenen und Schutzbedürftigen ohne Aufenthaltsbewilligung auf Prämienverbilligungsbeiträge nach Artikel 65 KVG sistiert. Der Anspruch lebt in dem Zeitpunkt auf, in dem diese Personen
+3 Solange der Bund den Kantonen die Krankenkassenprämien nach Absatz 2 vergütet, ist der Anspruch von Asylsuchenden, vorläufig Aufgenommenen und Schutzbedürftigen ohne Aufenthaltsbewilligung auf Prämienverbilligungsbeiträge nach Artikel 65 KVG sistiert. Der Anspruch lebt in dem Zeitpunkt auf, in dem diese Personen
 als Flüchtlinge anerkannt werden oder als Schutzbedürftige einen Anspruch auf eine
 Aufenthaltsbewilligung haben.
 4 Die Kantone schränken für Asylsuchende, vorläufig Aufgenommene und Schutz-
@@ -820,6 +818,10 @@ bedürftige ohne Aufenthaltsbewilligung die Wahl des Versicherers und der Leistu
 Leistungserbringern Vereinbarungen nach den Artikeln 42 Absatz 2 und 62 KVG
 abgeschlossen worden sind. Die Kantone haben die geeigneten Massnahmen zu ergreifen, um die Qualität des Leistungsangebotes sicherzustellen. Im Übrigen gilt
 Artikel 41 Absatz 4 KVG sinngemäss.
+5 Hat ein Kanton die Wahl des Versicherers und der Leistungserbringer nach Absatz
+4 eingeschränkt, so vergütet ihm der Bund die Tagespauschale für angebrochene
+Monate bei allen Alterskategorien vollumfänglich. Zudem erhält der Kanton anstelle
+der Tagespauschale für junge Erwachsene die Tagespauschale für Erwachsene.17
 Art. 27
 
 Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung
@@ -831,9 +833,13 @@ Bundesamt den Kantonen die vollen Beträge der Mindestfranchise und der Selbst-
 
 14
 15
+16
+17
 
-SR 831.309.1
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 113).
+[AS 1998 2921]
 SR 832.10
+Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2001 113).
 
 13
 
@@ -841,7 +847,7 @@ SR 832.10
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-behalte nach Artikel 64 KVG16. Die Prämien der obligatorischen Krankenpflegeversicherung werden nicht übernommen.
+behalte nach Artikel 64 KVG18. Die Prämien der obligatorischen Krankenpflegeversicherung werden nicht übernommen.
 2 Die Kosten der weiteren notwendigen medizinischen Versorgung werden nach Artikel 28 vergütet.
 
 Art. 28
@@ -858,7 +864,7 @@ medizinisch notwendige Sachleistungen;
 
 b.
 
-Sonderschulung nach Artikel 19 des IVG17;
+Sonderschulung nach Artikel 19 des IVG19;
 
 c.
 
@@ -885,7 +891,7 @@ Leistungen eines Leistungserbringers, der von den jeweiligen Sozialversicherunge
 d.
 
 Tarifdifferenzen infolge ausserkantonaler Behandlungen nach Artikel 41
-Absatz 3 KVG18;
+Absatz 3 KVG20;
 
 e.
 
@@ -908,9 +914,9 @@ eine Vertrauenszahnärztin oder einen Vertrauenszahnarzt.
 
 medizinischen Behandlung. Übersteigen die Behandlungskosten pro Fall den Betrag
 von 2000 Franken, so holen die Kantone die Stellungnahme der nach Absatz 4 bezeichneten Fachperson oder der Schulzahnärztin oder des Schulzahnarztes ein. Das
-16
-17
 18
+19
+20
 
 14
 
@@ -927,7 +933,7 @@ auch dann, wenn die Behandlungskosten weniger als 2000 Franken betragen.
 6 Das Bundesamt vergütet für Asylsuchende, Schutzbedürftige und Flüchtlinge die
 
 Kosten der grenzsanitarischen Untersuchung nach Artikel 33 des Epidemiengesetzes
-vom 18. Dezember 197019. Das Abrechnungsverfahren richtet sich nach den
+vom 18. Dezember 197021. Das Abrechnungsverfahren richtet sich nach den
 Weisungen des Bundesamtes.
 
 2. Kapitel: Betreuungs- und Verwaltungskosten
@@ -957,29 +963,28 @@ Basisbetrag von 21 306 576 Franken;
 Anzahl der Neuzugänge an Asylsuchenden und Schutzbedürftigen errechnet
 aus den vom AUPER ausgewiesenen Neuzugängen am Ende des auszuzahlenden Quartals sowie der drei vorangehenden Quartale;
 Basis von 22 000 Neuzugängen;
-massgebender Verteilschlüssel nach Artikel 27 des Gesetzes.20
+massgebender Verteilschlüssel nach Artikel 27 des Gesetzes.22
 
-2 Sinken die Quartalszugänge (Z) unter 22 000, so bleibt der Basisbetrag (B) unver-
-
-ändert, bis die Quartalszugänge 80 Prozent der Basis (W) erreichen. Die Formel
+2 Sinken die Quartalszugänge (Z) unter 22 000, so bleibt der Basisbetrag (B) unverändert, bis die Quartalszugänge 80 Prozent der Basis (W) erreichen. Die Formel
 lautet in diesem Fall:
+
 K=B x
 
 y
-100. 21
+100. 23
 
 3 Sinken die Quartalszugänge (Z) unter 80 Prozent der Basis (W) von 22 000, so
-
 wird für dieses Quartal der Basisbetrag (B) so weit gekürzt, wie die Neuzugänge 80
 Prozent der Basis (W) unterschreiten. Die Formel lautet in diesem Fall:
+
 K = B x (Z+0,2W) x y
 W
-100. 22
+100. 24
 
-19
-20
 21
 22
+23
+24
 
 SR 818.101
 Fassung gemäss Ziff. I der V vom 16. Feb. 2000 (AS 2000 662).
@@ -1001,7 +1006,7 @@ Absatz 1.
 6 In ausserordentlichen Lagen kann das Bundesamt die Beiträge an die Betreuungs-
 
 kosten kürzen. So namentlich wenn die nach Absatz 1 errechneten Neuzugänge
-42 000 übersteigen.23
+42 000 übersteigen.25
 Art. 30
 
 Verwaltungskosten für Asylsuchende und Schutzbedürftige
@@ -1046,7 +1051,7 @@ N = Anzahl Flüchtlinge am letzten Tag des Quartals, gestützt auf das ZAR;
 O = Anzahl der vorläufig aufgenommenen Flüchtlinge am letzten Tag des vorangegangenen Quartals, gestützt auf das AUPER;
 P = Anzahl der vorläufig aufgenommenen Flüchtlinge am letzten Tag des Quartals, gestützt auf das AUPER.
 
-23
+25
 
 16
 
@@ -1214,7 +1219,9 @@ Rückerstattung
 1 Gewährte Bundesbeiträge zur Finanzierung von Unterkünften sind zu verzinsen
 
 und während der festgesetzten Dauer der Zweckbindung in gleichen Raten zurückzuerstatten. Der Zinssatz für das folgende Jahr richtet sich nach dem am 1. Dezember des laufenden Jahres publizierten Renditesatzes des Swiss-Bond-Index für Bundesanleihen.
-2 Die ratenweisen Rückerstattungen werden pro Kanton gesamthaft mit den quartalsweisen Abrechnungen nach dem 3. Titel verrechnet.
+2 Die ratenweisen Rückerstattungen werden pro Kanton gesamthaft mit den quar-
+
+talsweisen Abrechnungen nach dem 3. Titel verrechnet.
 3 Das Bundesamt kann mit den Kantonen abweichende Rückzahlungsmodalitäten
 
 vereinbaren. Es setzt die Mindestanforderungen für die Rückzahlung fest.
@@ -1235,9 +1242,9 @@ den negativen Folgen der Erwerbs- oder Beschäftigungslosigkeit entgegen.
 2 Den
 
 Teilnehmerinnen und Teilnehmern kann eine Entschädigung ausgerichtet
-werden. Diese darf keinen massgebenden Lohn nach Artikel 5 des AHVG24 darstellen.
+werden. Diese darf keinen massgebenden Lohn nach Artikel 5 des AHVG26 darstellen.
 
-24
+26
 
 SR 831.10
 
@@ -1264,7 +1271,6 @@ Bundesbeiträge
 1 Das
 
 Bundesamt kann den Kantonen für Beschäftigungs- und Ausbildungsprogramme Bundesbeiträge ausrichten.
-
 2 Die Ausrichtung der Bundesbeiträge erfolgt ausschliesslich auf Grund von Leistungsvereinbarungen zwischen den Kantonen und dem Bundesamt.
 3 Der maximale Bundesbeitrag beträgt 1 Franken pro Tag für sämtliche fürsorgeab-
 
@@ -1281,7 +1287,7 @@ Behandlung traumatisierter Personen ausrichten.
 2 Der Beitrag des Bundes bezweckt namentlich die Förderung der Lehr- und For-
 
 schungstätigkeit auf dem Gebiet der speziellen Betreuung traumatisierter Personen.
-Die Ausrichtung eines Bundesbeitrages setzt die Zulassung der Leistungserbringerinnen und Leistungserbringer in den entsprechenden Einrichtung nach den Bestimmungen des KVG25.
+Die Ausrichtung eines Bundesbeitrages setzt die Zulassung der Leistungserbringerinnen und Leistungserbringer in den entsprechenden Einrichtung nach den Bestimmungen des KVG27.
 
 3. Abschnitt: Integration
 (Art. 91 Abs. 4)
@@ -1291,7 +1297,7 @@ Art. 45
 
 sozialen, beruflichen und kulturellen Eingliederung von Flüchtlingen und Schutzbedürftigen mit Aufenthaltsbewilligung, soweit deren besondere Lage solche Massnahmen erfordert und der Bund für diese Personen nach Artikel 88 Absätze 2 und 3
 des Gesetzes kostenerstattungspflichtig ist. Auf die Ausrichtung von Bundesbeiträgen besteht kein Rechtsanspruch.
-25
+27
 
 20
 
@@ -1307,8 +1313,7 @@ Personen periodisch erheben und setzt die Prioritätenordnung für die Ausrichtu
 der Bundesbeiträge nach Anhörung der Eidgenössischen Kommissionen für Flüchtlingsfragen (EKF) und Ausländerfragen (EKA) fest.
 3 Das Bundesamt kann die Koordination und Finanzierung der Projekttätigkeiten mit
 
-einem Leistungsauftrag Dritten übertragen, namentlich der Dachorganisation der zugelassenen Hilfswerke oder einer besonderen Koordinationsstelle. Für die Abgeltung
-der damit verbundenen Aufwendungen gilt Artikel 80 sinngemäss.
+einem Leistungsauftrag Dritten übertragen, namentlich der Dachorganisation der zugelassenen Hilfswerke oder einer besonderen Koordinationsstelle. Für die Abgeltung der damit verbundenen Aufwendungen gilt Artikel 80 sinngemäss.
 4 Die nach Absatz 3 beauftragte Stelle erlässt ein Reglement über die Modalitäten
 
 der Projektfinanzierung, welches vom Bundesamt zu genehmigen ist. Lehnt sie ein
@@ -1372,8 +1377,8 @@ personellen, räumlichen und betrieblichen Infrastruktur.
 a.
 
 die Kosten für die Beschaffung, die Inbetriebnahme, den Betrieb und die
-Wartung von Informatiksystemen sowie für die Datenübertragung, soweit
-sie für die Vorbereitung von Asylentscheiden notwendig sind;
+Wartung von Informatiksystemen sowie für die Datenübertragung, soweit sie
+für die Vorbereitung von Asylentscheiden notwendig sind;
 
 b.
 
@@ -1429,13 +1434,14 @@ Bundesbeiträge
 1 Das Bundesamt entschädigt das UNHCR pauschal für die Mitwirkung im Rahmen
 
 des Flughafenverfahrens nach Artikel 23 Absatz 3 des Gesetzes.
-2 Das Bundesamt kann Beiträge ausrichten an:
 
 22
 
 Asylverordnung 2
 
 142.312
+
+2 Das Bundesamt kann Beiträge ausrichten an:
 
 a.
 
@@ -1487,16 +1493,17 @@ Zuständigkeit
 
 Kosten, welche durch die Ausreise aus der Schweiz der in Artikel 92 Absatz 2 des
 Gesetzes erwähnten Personengruppen entstehen.
-2 Die Vergütungen im Rahmen dieser Verordnung können nur von den kantonalen
 
-Fremdenpolizei- oder Fürsorgebehörden verlangt werden.
 23
 
 142.312
 
-Art. 55
-
 Bürgerrecht. Niederlassung und Aufenthalt
+
+2 Die Vergütungen im Rahmen dieser Verordnung können nur von den kantonalen
+
+Fremdenpolizei- oder Fürsorgebehörden verlangt werden.
+Art. 55
 
 Überprüfung der Mittellosigkeit
 
@@ -1518,6 +1525,7 @@ Umfang
 
 vorgesehenen Handlungen und Leistungen entstehen. Ist kein Pauschalbetrag vorgesehen, so werden die tatsächlichen Kosten vergütet.
 2 Ausgeschlossen ist jede Übernahme von Kosten, welche die in den Artikeln 57–60
+
 festgesetzten Grenzen überschreiten. Liegen ausserordentliche Gründe vor, bleibt
 die vorgängige Zustimmung des Bundesamtes vorbehalten.
 3 In allen Fällen ist die kostengünstigste Variante zu wählen, sofern sie den Umstän-
@@ -1554,14 +1562,14 @@ a.
 
 Zuführung der ausländischen Person von ihrem Wohnort zu der nächstgelegenen zuständigen konsularischen Vertretung auf Schweizerischem Hoheitsgebiet einen Pauschalbetrag von 200 Franken zur Deckung der Kosten für
 Reise, Mahlzeiten und andere Aufwendungen; dieser Betrag wird auf
-50 Franken reduziert, wenn die Zuführung im gleichen Kanton erfolgt. Finden am gleichen Tag mehrere Zuführungen statt, wird die Pauschale nur
-einmal ausgerichtet;
 
 Asylverordnung 2
 
-b.
-
 142.312
+
+50 Franken reduziert, wenn die Zuführung im gleichen Kanton erfolgt. Finden am gleichen Tag mehrere Zuführungen statt, wird die Pauschale nur
+einmal ausgerichtet;
+b.
 
 Einsatz von Dolmetscherinnen und Dolmetschern oder von Expertinnen und
 Experten; der zu verrechnende Betrag entspricht den geltenden Tarifen für
@@ -1581,7 +1589,8 @@ Vergütbare Ausreisekosten
 a.
 
 eine kostengünstige und zweckdienliche Verbindung zwischen dem schweizerischen Wohnort und einem internationalen Flughafen im Heimat- oder Herkunftsstaat bzw. einem internationalen Hafen oder einem Hauptbahnhof im
-Heimat- oder Herkunftsstaat. Bei Nichterscheinen zum Ausreisetermin vergütet das Bundesamt keine Transportkosten. Die Kosten für den Transfer im Bestimmungsland werden vom Bundesamt in der Regel nicht übernommen;
+Heimat- oder Herkunftsstaat. Bei Nichterscheinen zum Ausreisetermin vergütet
+das Bundesamt keine Transportkosten. Die Kosten für den Transfer im Bestimmungsland werden vom Bundesamt in der Regel nicht übernommen;
 
 b.
 
@@ -1592,8 +1601,8 @@ Franken pro Familie;
 c.
 
 die Beförderung des Gepäcks, sofern keine Rückkehrhilfe gewährt wurde,
-bis zum Betrag von 200 Franken pro erwachsene Person und von 50 Franken
-pro Kind, höchstens jedoch bis zu einem Betrag von 500 Franken pro Familie.
+bis zum Betrag von 200 Franken pro erwachsene Person und von 50 Franken pro Kind, höchstens jedoch bis zu einem Betrag von 500 Franken pro
+Familie.
 
 2 Das Bundesamt regelt die Modalitäten der Bestellung von Reisebilletten und der
 
@@ -1617,16 +1626,17 @@ Kontrolle
 1 Das Bundesamt prüft die Vergütungsanträge. Sofern erforderlich, kann es zusätzli-
 
 che Angaben oder Belege anfordern.
-2 Bei ungenügender Organisation der Ausreise oder Nichtbeachtung der vorliegen-
-
-den Vorschriften verweigert das Bundesamt eine vollumfängliche oder teilweise
-Vergütung.
 
 25
 
 142.312
 
 Bürgerrecht. Niederlassung und Aufenthalt
+
+2 Bei ungenügender Organisation der Ausreise oder Nichtbeachtung der vorliegen-
+
+den Vorschriften verweigert das Bundesamt eine vollumfängliche oder teilweise
+Vergütung.
 
 6. Kapitel: Rückkehrhilfe und Wiedereingliederung
 (Art. 93)
@@ -1650,7 +1660,7 @@ Art. 63
 Begünstigte
 
 Begünstigte von Rückkehrhilfeleistungen sind Personen, deren Anwesenheitsverhältnis nach dem Gesetz oder nach den Bestimmungen der vorläufigen Aufnahme
-des ANAG26 geregelt ist.
+des ANAG28 geregelt ist.
 Art. 64
 
 Einschränkungen
@@ -1678,13 +1688,8 @@ sie:
 2 Leistungen der Rückkehrhilfe können nur an Personen erbracht werden, deren vom
 
 Bund angesetzte Ausreisefrist nicht abgelaufen ist.
-3 Der Bezug von Leistungen der Rückkehrhilfe darf keine Verzögerung der Ausreise
 
-bewirken.
-4 Personen, die offensichtlich über genügend finanzielle Mittel oder umfangreiche
-Vermögenswerte verfügen, erhalten keine individuelle Rückkehrhilfe.
-
-26
+28
 
 26
 
@@ -1693,6 +1698,13 @@ SR 142.20
 Asylverordnung 2
 
 142.312
+
+3 Der Bezug von Leistungen der Rückkehrhilfe darf keine Verzögerung der Ausreise
+
+bewirken.
+4 Personen, die offensichtlich über genügend finanzielle Mittel oder umfangreiche
+
+Vermögenswerte verfügen, erhalten keine individuelle Rückkehrhilfe.
 
 2. Abschnitt: Rückkehrorientierte Projekte in der Schweiz
 (Art. 93 Abs. 1 Bst. a)
@@ -1715,9 +1727,10 @@ Institutionen und führen individuelle Rückkehrberatungen für Begünstigte dur
 2 Ausbildungsorientierte Rückkehrprojekte erweitern die soziale und berufliche
 Kompetenz der teilnehmenden Personen und sind auf die Wiedereingliederung im
 Heimat- oder Herkunftsstaat ausgerichtet.
-3 Unternehmerisch orientierte Rückkehrprojekte sind spezifisch auf die Ausbildungsbedürfnisse von Personen ausgerichtet, die nach ihrer Rückkehr eine selbständige Erwerbstätigkeit im Rahmen eines Gewerbebetriebs ausüben und Arbeitsplätze
-schaffen wollen.
+3 Unternehmerisch
 
+orientierte Rückkehrprojekte sind spezifisch auf die Ausbildungsbedürfnisse von Personen ausgerichtet, die nach ihrer Rückkehr eine selbständige Erwerbstätigkeit im Rahmen eines Gewerbebetriebs ausüben und Arbeitsplätze
+schaffen wollen.
 Art. 67
 
 Zuständigkeiten
@@ -1742,20 +1755,15 @@ Bundesbeiträge
 1 Das Bundesamt richtet Bundesbeiträge für Rückkehrberatungsstellen nach Arti-
 
 kel 66 Absatz 1 im Rahmen des jährlich vom Parlament bewilligten Kredites in
-Form einer Pauschale aus. Für die Berechnung der Pauschale ist grundsätzlich der
-Verteilschlüssel nach Artikel 21 der Asylverordnung 1 vom 11. August 199927
-massgebend. Den Kantonen mit einer Verteilquote von bis und mit 1,6 Prozent wird
-
-27
-
-SR 142.311
-
 27
 
 142.312
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
+Form einer Pauschale aus. Für die Berechnung der Pauschale ist grundsätzlich der
+Verteilschlüssel nach Artikel 21 der Asylverordnung 1 vom 11. August 199929
+massgebend. Den Kantonen mit einer Verteilquote von bis und mit 1,6 Prozent wird
 ein Mindestpauschalbetrag ausgerichtet, der den Betrieb einer minimalen Rückkehrberatungsstelle ermöglichen soll.
 2 Das Bundesamt kann den kantonalen Koordinationsstellen für rückkehrorientierte
 
@@ -1795,6 +1803,16 @@ ende ausbezahlt.
 gramm- oder Projektdurchführung festgesetzt. Das Bundesamt veranlasst danach die
 Überweisung der Restzahlung.
 
+29
+
+28
+
+SR 142.311
+
+Asylverordnung 2
+
+142.312
+
 3. Abschnitt: Projekte im Ausland
 (Art. 93 Abs. 1 Bst. b)
 
@@ -1810,16 +1828,9 @@ der betreffenden Personen stattfinden.
 2 Projekte im Ausland können insbesondere eine oder mehrere der folgenden Mass-
 
 nahmen zu Gunsten der Rückkehrenden umfassen:
-28
-
-Asylverordnung 2
-
-142.312
-
 a.
 
-die Vorbereitung, Organisation und Begleitung der Rückreise sowie die Erleichterung der Ein- und der Weiterreise im Heimat-, Herkunfts- oder
-Drittstaat;
+die Vorbereitung, Organisation und Begleitung der Rückreise sowie die Erleichterung der Ein- und der Weiterreise im Heimat-, Herkunfts- oder Drittstaat;
 
 b.
 
@@ -1859,24 +1870,24 @@ von der Anzahl der Familienangehörigen und von den ungefähren Wiedereinrichtun
 der Schweiz können ebenfalls berücksichtigt werden.
 2 Das Bundesamt legt den Pauschalbetrag in einer Weisung fest.
 
-Art. 75
-
-Medizinische Behandlung
-
-1 Sind besonders teure medizinische Behandlungen im Ausland unerlässlich, so kann
-
-das Bundesamt für eine Behandlungsdauer von maximal sechs Monaten besondere
-Hilfen ausrichten. Für medizinisch unerlässliche Behandlungen, insbesondere wenn
-eine endgültige Heilung erreicht werden kann, kann die Behandlungsdauer verlängert werden. Hilfeleistungen auf unbestimmte Zeit sind jedoch ausgeschlossen.
-2 Individuelle Rückkehrhilfe kann auch in Form von Medikamenten oder der Ausrichtung einer Pauschale für medizinische Leistungen ausgerichtet werden.
-
 29
 
 142.312
 
-Art. 76
+Art. 75
 
 Bürgerrecht. Niederlassung und Aufenthalt
+
+Medizinische Behandlung
+
+1 Sind
+
+besonders teure medizinische Behandlungen im Ausland unerlässlich, so
+kann das Bundesamt für eine Behandlungsdauer von maximal sechs Monaten
+besondere Hilfen ausrichten. Für medizinisch unerlässliche Behandlungen, insbesondere wenn eine endgültige Heilung erreicht werden kann, kann die Behandlungsdauer verlängert werden. Hilfeleistungen auf unbestimmte Zeit sind jedoch ausgeschlossen.
+2 Individuelle Rückkehrhilfe kann auch in Form von Medikamenten oder der Ausrichtung einer Pauschale für medizinische Leistungen ausgerichtet werden.
+
+Art. 76
 
 Auswanderung in einen Drittstaat
 
@@ -1889,9 +1900,10 @@ Zuständigkeit
 1 Die zuständigen kantonalen Stellen entscheiden auf Gesuch hin selbstständig über
 
 die Gewährung einer individuellen Rückkehrhilfe im Rahmen dieser Verordnung.
-2 Die zuständigen kantonalen Stellen prüfen, ob die Voraussetzungen für die Gewährung von individueller Rückkehrhilfe erfüllt sind und kein Ausschlussgrund vorliegt.
-Das Bundesamt kann im Einzelfall Ausnahmen festlegen.
+2 Die zuständigen kantonalen Stellen prüfen, ob die Voraussetzungen für die Ge-
 
+währung von individueller Rückkehrhilfe erfüllt sind und kein Ausschlussgrund
+vorliegt. Das Bundesamt kann im Einzelfall Ausnahmen festlegen.
 Art. 78
 
 Auszahlung
@@ -1910,6 +1922,12 @@ und diese Aufgabe Dritten übertragen.
 Rückvergütung an die zuständigen kantonalen Behörden werden in einer Weisung
 des Bundesamtes geregelt.
 
+30
+
+142.312
+
+Asylverordnung 2
+
 7. Kapitel:
 Beiträge an Hilfswerke für die Mitwirkung bei der Anhörung
 (Art. 30 und 94)
@@ -1921,20 +1939,11 @@ Aufgaben der Hilfswerke
 1 Die Schweizerische Flüchtlingshilfe (SFH) ist zuständig für die Koordination und
 
 Sicherstellung der Aufgaben, die den zugelassenen Flüchtlingshilfsorganisationen
-(Hilfswerke) nach Artikel 24 der Asylverordnung 1 vom 11. August 199928 übertragen sind.
-2 Die Hilfswerke sind zuständig für die Rekrutierung, die Instruktion und die Kontrolle ihrer Vertretungen.
+(Hilfswerke) nach Artikel 24 der Asylverordnung 1 vom 11. August 199930 übertragen sind.
+2 Die Hilfswerke sind zuständig für die Rekrutierung, die Instruktion und die Kon-
 
-28
-
-30
-
-SR 142.311
-
-Asylverordnung 2
-
+trolle ihrer Vertretungen.
 Art. 80
-
-142.312
 
 Entschädigung
 
@@ -1957,34 +1966,22 @@ Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 2 vom 22. Mai 199129 wird aufgehoben.
+Die Asylverordnung 2 vom 22. Mai 199131 wird aufgehoben.
 Art. 82
 
 Übergangsbestimmungen
 
 1 Die Artikel 8–19 gelten für alle hängigen Verfahren, in denen das Bundesamt die
 
-Schlussabrechnung oder Zwischenabrechnung nach den Artikeln 16 Absatz 1 und 17
-Absatz 2 nach dem Inkrafttreten dieser Verordnung zu veranlassen hat.
+Schlussabrechnung oder Zwischenabrechnung nach den Artikeln 16 Absatz 1 und
+17 Absatz 2 nach dem Inkrafttreten dieser Verordnung zu veranlassen hat.
 2 Fürsorgekosten, die asylsuchende, vorläufig aufgenommene oder schutzbedürftige
-
 Personen im Zeitpunkt der Erteilung oder Verlängerung einer Bewilligung zur vorläufigen Aufnahme einer Erwerbstätigkeit nach Artikel 11 Absatz 1 bereits zurückerstattet haben, werden vom Betrag nach Artikel 9 Absätze 2 und 3 in Abzug gebracht. Übersteigen die geleisteten Rückerstattungen diesen Betrag, wird die Differenz nicht ausbezahlt.
-3 Bis zum Inkrafttreten der Artikel 41–43 findet das alte Recht Anwendung. Das
 
-Bundesamt kann mit einzelnen Kantonen Vereinbarungen im Sinne eines Pilotversuches nach Artikel 41–43 abschliessen.
-4 Die Pauschalen nach den Artikeln 21 Absatz 2, 29 Absatz 4, 30 Absatz 3, 31 Ab-
+30
+31
 
-satz 1 werden erstmals auf den 1. Januar 2001 angepasst.
-5 Die Unterbringungspauschale für Asylsuchende und Schutzbedürftige ohne Auf-
-
-enthaltsbewilligung nach Artikel 24 Absatz 1 Buchstabe a beträgt bis zum 31. Dezember 2000 12.05 Franken pro Tag und vom 1. Januar 2001 bis 31. Dezember 2001
-11.85 Franken pro Tag.
-6 Die Mietpreispauschale nach Artikel 24 Absatz 2 Buchstabe a beträgt für Asylsu-
-
-chende und Schutzbedürftige ohne Aufenthaltsbewilligung bei einem Hypothekarzinssatz für Althypotheken im ersten Rang der Berner Kantonalbank von 3¾ Prozent
-
-29
-
+SR 142.311
 [AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
 
 31
@@ -1993,14 +1990,27 @@ chende und Schutzbedürftige ohne Aufenthaltsbewilligung bei einem Hypothekarzin
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-und bei einem Stand des Landesindexes der Konsumentenpreise von 104.4 Punkten
-bis zum 31. Dezember 2000 8.80 Franken und vom 1. Januar 2001 bis 31. Dezember
-2001 8.60 Franken. Die Anpassung richtet sich nach Artikel 24 Absatz 2 Buchstabe
-a.
-7 Die Pauschale für die übrigen Kosten nach Artikel 24 Absatz 2 Buchstabe b beträgt
-für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung bei einem
-Stand des Landesindexes der Konsumentenpreis von 104.4 Punkten bis zum
+3 Bis zum Inkrafttreten der Artikel 41–43 findet das alte Recht Anwendung. Das
+
+Bundesamt kann mit einzelnen Kantonen Vereinbarungen im Sinne eines Pilotversuches nach Artikel 41–43 abschliessen.
+4 Die Pauschalen nach den Artikeln 21 Absatz 2, 29 Absatz 4, 30 Absatz 3, 31 Absatz 1 werden erstmals auf den 1. Januar 2001 angepasst.
+5 Die Unterbringungspauschale für Asylsuchende und Schutzbedürftige ohne Auf-
+
+enthaltsbewilligung nach Artikel 24 Absatz 1 Buchstabe a beträgt bis zum 31. Dezember 2000 12.05 Franken pro Tag und vom 1. Januar 2001 bis 31. Dezember
+2001 11.85 Franken pro Tag.
+6 Die Mietpreispauschale nach Artikel 24 Absatz 2 Buchstabe a beträgt für Asylsu-
+
+chende und Schutzbedürftige ohne Aufenthaltsbewilligung bei einem Hypothekarzinssatz für Althypotheken im ersten Rang der Berner Kantonalbank von 3¾ Prozent und bei einem Stand des Landesindexes der Konsumentenpreise von 104.4
+Punkten bis zum 31. Dezember 2000 8.80 Franken und vom 1. Januar 2001 bis
+31. Dezember 2001 8.60 Franken. Die Anpassung richtet sich nach Artikel 24
+Absatz 2 Buchstabe a.
+7 Die Pauschale für die übrigen Kosten nach
+
+Artikel 24 Absatz 2 Buchstabe b
+beträgt für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung bei
+einem Stand des Landesindexes der Konsumentenpreis von 104.4 Punkten bis zum
 31. Dezember 2001 3.25 Franken. Die Anpassung richtet sich nach Artikel 24 Absatz 2 Buchstabe b.
+
 8 Der Pauschalbeitrag an die Betreuungs- und Verwaltungskosten für die Flücht-
 
 lingsbetreuung nach Artikel 31 wird bis zum Zuständigkeitswechsel dem jeweiligen
@@ -2023,6 +2033,12 @@ quartalsweise zu verrechnenden Raten fest.
 
 von Erwerb von Bauland die in der Zusicherungsverfügung festgelegten Gestehungs- und Nebenkosten für den Landerwerb erhöht um die Differenz zwischen dem
 Stand des Landesindexes der Konsumentenpreise im Zeitpunkt der Zusicherungsverfügung und demjenigen im Zeitpunkt des Inkrafttretens dieser Verordnung.
+32
+
+Asylverordnung 2
+
+142.312
+
 13 Für die Integrationsprojekte nach Artikel 45 sowie für die Beschäftigungspro-
 
 gramme nach Artikel 91 Absatz 4 des Gesetzes, die vor Inkrafttreten dieser Verordnung bewilligt worden sind, gilt die ergangene Zusicherung bis Ende 1999.
@@ -2035,4 +2051,10 @@ Inkrafttreten
 Kraft.
 2 Die Artikel 41–43 treten am 1. Januar 2001 in Kraft.
 
-32
+33
+
+142.312
+
+34
+
+Bürgerrecht. Niederlassung und Aufenthalt
