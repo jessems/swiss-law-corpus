@@ -1,0 +1,53 @@
+---
+jurisdiction: "VD"
+number: "172.752"
+title: "DÉCRET créant le compte spécial intitulé «Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics»"
+lang: "fr"
+version: "1988-01-26"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b6f3e396-82df-460e-8a03-9f2c613e0411/html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21150"
+format: "portal-html"
+---
+
+DÉCRET
+
+créant le compte spécial intitulé "Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics "
+
+(DVLA)
+
+du 24 novembre 1987
+
+LE GRAND CONSEIL DU CANTON DE VAUD
+
+vu le projet de décret présenté par le Conseil d'Etat
+
+décrète
+
+###### Art. 1[^1]
+
+<sup>1</sup> Un compte spécial est ouvert au bilan de l'Etat pour l'achat de tous les véhicules lourds et spéciaux de l'Administration cantonale et le matériel du Département des travaux publics.
+
+###### Art. 2[^2]
+
+<sup>1</sup> Des amortissements sont prévus chaque année au budget des départements intéressés pour l'achat des véhicules lourds et spéciaux mis à leur disposition, ainsi que du matériel du Département des travaux publics.
+
+<sup>2</sup> Le produit de la vente des véhicules et du matériel usagé sera porté au crédit de ce compte.
+
+###### Art. 3[^3]
+
+<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du Département des travaux publics, les acquisitions prévues par le présent décret.
+
+<sup>2</sup> Celles-ci ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédant 5 500 000 francs sans une nouvelle décision du Grand Conseil.
+
+###### Art. 4
+
+<sup>1</sup> Le décret du 30 novembre 1981 autorisant la création d'un compte spécial intitulé «Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics» est abrogé.
+
+###### Art. 5
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+
+[^1]: Historique: Modif. 1 du 17.12.2008 (Modification Art. 1; entrée en vigueur au 01.01.2009)
+[^2]: Historique: Modif. 1 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 3 du 10.03.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026)
+[^3]: Historique: Modif. 1 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 2 du 17.01.2017 (Modification Al. 1,2; entrée en vigueur au 31.01.2017) / Modif. 3 du 10.03.2026 (Modification Al. 1-2; entrée en vigueur au 01.06.2026)
+[^4]: Voir l'organigramme de l'Etat de Vaud
