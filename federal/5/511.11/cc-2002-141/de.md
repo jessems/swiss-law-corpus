@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Verordnung vom 10. April 2002 über die Rekrutierung (VREK)"
 short: "VREK"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20020501-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 511.11
 
 (VREK)
-vom 10. April 2002 (Stand am 7. Mai 2002)
+vom 10. April 2002 (Stand am 30. Dezember 2003)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3 Absatz 3, 8 Absätze 1 und 2, 16 Absatz 2, 41 Absatz 3,
-120 Absatz 1, 144 Absatz 1, 148h und 150 Absatz 1 des Militärgesetzes
+gestützt auf die Artikel 3 Absatz 3, 8 Absätze 1 und 2, 16 Absatz 2, 41 Absatz 3, 120
+Absatz 1, 144 Absatz 1, 148h und 150 Absatz 1 des Militärgesetzes
 vom 3. Februar 19951 (MG),
 Artikel 19 Absatz 1 und 70 Absatz 1 des Zivilschutzgesetzes vom 17. Juni 19942
 sowie Artikel 79 Absatz 1 des Zivildienstgesetzes vom 6. Oktober 19953
@@ -62,7 +62,9 @@ AS 2002 723
 1
 SR 510.10
 2
-SR 520.1
+[AS 1994 2626, 1995 1227 Anhang Ziff. 9, 1996 1445 Anhang Ziff. 14. AS 2003 4187
+Art. 76 Ziff. 1 ]. Heute: das Bevölkerungs- und Zivilschutzgesetz vom 4. Okt. 2002
+(SR 520.1).
 3
 SR 824.0
 4
@@ -73,7 +75,6 @@ SR 513.52
 1
 
 511.11
-
 Art. 2
 
 Wehrpflicht
@@ -106,7 +107,8 @@ Zulassung zum Zivildienst ermöglichen;
 
 f.
 
-das grundsätzliche Potenzial für Kaderfunktionen in der Armee bzw. im Zivilschutz ermitteln;
+das grundsätzliche Potenzial für Kaderfunktionen in der Armee bzw. im
+Zivilschutz ermitteln;
 
 g.
 
@@ -138,8 +140,7 @@ Vororientierung
 
 Jahr, in dem sie ihr 16. Altersjahr vollenden, durch die Kantone über die Pflichten
 und Möglichkeiten betreffend die Dienstleistung in der Armee, im Zivildienst, im
-Zivilschutz und im Rotkreuzdienst sowie über die vordienstliche Ausbildung
-schriftlich vororientiert.
+Zivilschutz und im Rotkreuzdienst sowie über die vordienstliche Ausbildung schriftlich vororientiert.
 2 Die Gemeinden liefern den Kantonen die für die Adressierung notwendigen Perso-
 
 nendaten unentgeltlich.
@@ -213,6 +214,7 @@ die Wunschdaten der Teilnehmer und Teilnehmerinnen für die Rekrutierungstage un
 2. Abschnitt: Anmeldung von Freiwilligen
 Art. 7
 1 Personen, die freiwillig sich zum Militärdienst melden oder die Schutzdienstpflicht
+
 übernehmen wollen, reichen beim Kreiskommando bzw. bei dem für den Zivilschutz
 zuständigen Amt ihres Wonhnsitzkantons eine schriftliche Anmeldung ein.
 2 Über die Annahme der Anmeldung entscheidet:
@@ -279,8 +281,9 @@ Verschiebung der Teilnahme an den Rekrutierungstagen
 1 Gesuche um Verschiebung der Teilnahme an den Rekrutierungstagen sind an das
 
 Kreiskommando des Wohnortkantons zu richten.
-2 Mit der Bewilligung eines Verschiebungsgesuches ist der neue Zeitpunkt der Teilnahme festzulegen.
+2 Mit der Bewilligung eines Verschiebungsgesuches ist der neue Zeitpunkt der Teil-
 
+nahme festzulegen.
 Art. 10
 
 Dauer und Anrechnung
@@ -385,13 +388,12 @@ dienst aber den Anforderungen an den Schutzdienst genügt, ist schutzdiensttaugl
 denjenigen an den Schutzdienst genügt.
 4 Die Beurteilung der medizinischen Tauglichkeit für den Militärdienst oder Schutz-
 
-dienst richtet sich nach der Verordnung vom 9. September 19986 über die medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit bzw. die Verordnung
-vom 19. Oktober 19947 über die ärztliche Beurteilung der Schutzdienstpflichtigen.
+dienst richtet sich nach der Verordnung vom 9. September 19986 über die
+medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit bzw. nach
+
 6
-7
 
 SR 511.12
-SR 522.5
 
 5
 
@@ -399,6 +401,7 @@ SR 522.5
 
 Wehrpflicht
 
+der Verordnung vom 5. Dezember 20037 über die ärztliche Beurteilung der Schutzdienstpflichtigen.8
 Art. 14
 
 Zuteilung der Stellungspflichtigen
@@ -432,35 +435,49 @@ der Bedarf der Armee;
 
 d.
 
-die Interessen der stellungspflichtigen Person, soweit möglich.
+die Interessen der stellungspflichtigen Person, soweit möglich;
 
+e.9 die Fähigkeiten, die die stellungspflichtige Person in Kursen der vordienstlichen Ausbildung erlangt hat, soweit möglich.
 2 Die Zuteilung erfolgt aufgrund eines Rekrutierungsgesprächs zwischen der stel-
 
 lungspflichtigen Person und einem Vertreter des Rekrutierungszentrums, in dem die
 Möglichkeiten betreffend Zuteilung aufgrund der Zuteilungskriterien besprochen
 werden.
-3 Die Zuteilung sowie Beginn und Ort der Ausbildung werden der stellungspflichtigen Person unmittelbar im Anschluss an das Rekrutierungsgespräch schriftlich mitgeteilt.
-4 Die Zuteilung in eine Funktion des Zivilschutzes richtet sich nach dem Zivilschutzgesetz vom 17. Juni 1994 und seinen Ausführungsbestimmungen.
+3 Die Zuteilung sowie Beginn und Ort der Ausbildung werden der stellungspflichti-
+
+gen Person unmittelbar im Anschluss an das Rekrutierungsgespräch schriftlich mitgeteilt.
+4 Die Zuteilung in eine Funktion des Zivilschutzes richtet sich nach dem Zivil-
+
+schutzgesetz vom 17. Juni 1994 und seinen Ausführungsbestimmungen.
+
+7
+8
+9
+
+6
+
+SR 522.1
+Fassung gemäss Art. 24 der V vom 5. Dez. 2003 über die ärztliche Beurteilung der
+Schutzdienstpflichtigen (AS 2003 5179).
+Eingefügt durch Art. 9 Ziff. 1 der V vom 26. Nov. 2003 über die vordienstliche
+Ausbildung, in Kraft seit 1. Jan. 2004 (SR 512.15).
+
+511.11
+
+Rekrutierung
 
 4. Abschnitt: Aufgebot für die Rekrutenschule
 Art. 16
 1 Das Aufgebot für die Rekrutenschule erfolgt durch die UG Pers A.
 2 Gesuche um Verschiebung der Rekrutenschule sind an das Kreiskommando des
+
 Wohnortkantons zu richten.
-3 Über die Bewilligung der Verschiebung entscheidet die UG Pers A. Mit der Bewilligung ist der neue Zeitpunkt der Rekrutenschule festzulegen.
+3 Über die Bewilligung der Verschiebung entscheidet die UG Pers A. Mit der Be-
+
+willigung ist der neue Zeitpunkt der Rekrutenschule festzulegen.
 4 Im Übrigen gelten für die Verschiebung der Rekrutenschule die Vorschriften der
 
-Ausbildungsdienstverordnung vom 20. September 19998.
-
-8
-
-6
-
-SR 512.21
-
-511.11
-
-Rekrutierung
+Ausbildungsdienstverordnung vom 20. September 199910.
 
 3. Kapitel: Waffenloser Militärdienst aus Gewissensgründen
 1. Abschnitt: Gesuchstellung
@@ -486,6 +503,8 @@ dienst leisten zu wollen. Sie legen die persönlichen Gründe dar, welche sie zu
 Gewissensentscheid gegen den bewaffneten Militärdienst geführt haben.
 2 Sie legen dem Gesuch bei:
 
+10
+
 a.
 
 einen ausführlichen Lebenslauf;
@@ -504,7 +523,16 @@ Berichte, in denen Vertreterinnen oder Vertreter staatlicher oder kirchlicher
 Instanzen, religiöser Gemeinschaften oder andere Personen, die sie persönlich kennen, die Haltung des Gesuchstellers darstellen und aus ihrer Sicht
 würdigen;
 
+[AS 1999 2903, 2001 190 2197 Anhang Ziff. II 7, 2002 723 Anhang 2 Ziff. 4. AS 2003
+4609 Art. 84 Bst. a]. Heute: die V vom 19. November 2003 über die Militärdienstpflicht
+(SR 512.21).
+
+7
+
+511.11
 e.
+
+Wehrpflicht
 
 einen Führungsbericht des Kommandanten, unter dem sie den letzten Militärdienst geleistet haben.
 
@@ -516,13 +544,9 @@ Wirkungen des Gesuchs
 
 von der ausserdienstlichen Schiesspflicht dispensiert, bis über das Gesuch rechtskräftig entschieden ist. Die Inspektionspflicht bleibt jedoch bestehen.
 2 Die kontrollführende Behörde ordnet die Dispensation von der Schiesspflicht an.
-3 Wer sein Gesuch zu spät oder während eines Militärdienstes einreicht, ist zum Militärdienst mit der Waffe verpflichtet, bis dem Gesuch stattgegeben wird.
+3 Wer sein Gesuch zu spät oder während eines Militärdienstes einreicht, ist zum
 
-7
-
-511.11
-
-Wehrpflicht
+Militärdienst mit der Waffe verpflichtet, bis dem Gesuch stattgegeben wird.
 
 2. Abschnitt: Behandlung des Gesuches
 Art. 20
@@ -553,12 +577,12 @@ Verfahren
 1 Das
 
 Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom
-20. Dezember 19689, soweit diese Verordnung keine besonderen Bestimmungen
+20. Dezember 196811, soweit diese Verordnung keine besonderen Bestimmungen
 enthält.
-2 Die
 
-Bewilligungsinstanz hört die Gesuchsteller an. Sie kann zusätzliche Auskünfte, Unterlagen und Berichte einholen.
+2 Die Bewilligungsinstanz hört die Gesuchsteller an. Sie kann zusätzliche Auskünfte,
 
+Unterlagen und Berichte einholen.
 3 Die Gesuchsteller müssen vor der Bewilligungsinstanz persönlich erscheinen. Sie
 
 können sich von einem Beistand begleiten lassen.
@@ -566,26 +590,13 @@ können sich von einem Beistand begleiten lassen.
 
 nicht anstelle der Gesuchsteller intervenieren.
 5 Das Bewilligungs- und das Beschwerdeverfahren vor dem VBS sind kostenlos. Es
-werden keine Parteientschädigungen ausgerichtet.
-6 Die Bewilligungsinstanz eröffnet ihren Entscheid den Gesuchstellern
 
-mündlich
+werden keine Parteientschädigungen ausgerichtet.
+6 Die Bewilligungsinstanz eröffnet ihren Entscheid den Gesuchstellern mündlich
 
 und schriftlich mit einer kurzen Begründung.
-Art. 22
 
-Beschwerde
-
-1 Der
-
-Entscheid kann innert 30 Tagen seit der schriftlichen Eröffnung mit Beschwerde an das VBS weitergezogen werden.
-2 Das VBS setzt eine Fachkommission zur Instruktion der Beschwerden ein.
-3 Es ernennt die Mitglieder auf Vorschlag der kantonalen Militärbehörden auf eine
-
-Dauer von vier Jahren.
-4 Der Beschwerdeentscheid ist endgültig.
-
-9
+11
 
 8
 
@@ -594,6 +605,20 @@ SR 172.021
 511.11
 
 Rekrutierung
+
+Art. 22
+
+Beschwerde
+
+1 Der
+
+Entscheid kann innert 30 Tagen seit der schriftlichen Eröffnung mit Beschwerde an das VBS weitergezogen werden.
+
+2 Das VBS setzt eine Fachkommission zur Instruktion der Beschwerden ein.
+3 Es ernennt die Mitglieder auf Vorschlag der kantonalen Militärbehörden auf eine
+
+Dauer von vier Jahren.
+4 Der Beschwerdeentscheid ist endgültig.
 
 3. Abschnitt: Wirkungen der Bewilligung
 Art. 23
@@ -608,9 +633,9 @@ Ausbildung an Waffen
 1 Waffenlose Militärdienstpflichtige werden nicht für den Einsatz oder den Unterhalt
 
 von Waffen ausgebildet.
-2 Zur Abwendung von Gefährdungen werden sie jedoch in der Sicherung der Waf-
+2 Zur Abwendung von Gefährdungen werden sie jedoch in der Sicherung der Waffen
 
-fen ausgebildet.
+ausgebildet.
 Art. 25
 
 Nachträgliche Bewaffnung
@@ -645,6 +670,11 @@ ihre Psyche;
 e.
 
 ihre soziale Kompetenz.
+9
+
+511.11
+
+Wehrpflicht
 
 2 Das VBS regelt die Inhalte der Prüfungen und Untersuchungen. Es kann weitere
 
@@ -657,73 +687,75 @@ Prüfungen und Untersuchungen nach Absatz 1 teilnehmen lassen.
 
 denen die Kandidaten und Kandidatinnen persönlich erscheinen müssen, gelten als
 Ausbildungsdienst; ausgenommen hiervon ist die Eignungsababklärung als Zeitkader.
-
-9
-
-511.11
-
-Wehrpflicht
-
 5 Die für die Ermittlung der Eignung für den Friedensförderungsdienst erforderli-
 
 chen Tage gelten nicht als Ausbildungsdienst oder Zivildienst.
 
 5. Kapitel: Datenbearbeitung
 Art. 27
-1 Die Datenbearbeitung für die Rekrutierung der Stellungspflichtigen und für Kaderfunktionen der Armee stützt sich auf das Personal-Informations-System der Armee.
+1 Die Datenbearbeitung für die Rekrutierung der Stellungspflichtigen und für Kader-
+
+funktionen der Armee stützt sich auf das Personal-Informations-System der Armee.
 2 Die Datenbearbeitung im Einzelnen wird in der Verordnung vom 7. Dezember
 
-199810 über das militärische Kontrollwesen und in der Verordnung vom 19. Oktober
-199411 über das Kontrollwesen im Zivilschutz geregelt.
+199812 über das militärische Kontrollwesen und in der Verordnung vom 19. Oktober
+199413 über das Kontrollwesen im Zivilschutz geregelt.
 3 Die Datenbearbeitung für die Rekrutierung für den Friedensförderungsdienst wird
 
 geregelt in der:
 a.
 
-Verordnung vom 24. April 199612 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten;
+Verordnung vom 24. April 199614 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten;
 
 b.
 
-Verordnung vom 26. Februar 199713 über den Friedensförderungsdienst.
+Verordnung vom 26. Februar 199715 über den Friedensförderungsdienst.
 
-4 Die
+4 Für
 
-Datenbearbeitung für den Zivilschutz wird in der Verordnung vom
-19. Oktober 1994 über das Kontrollwesen im Zivilschutz geregelt.
+die Bearbeitung der sanitätsdienstlichen Daten der Schutzdienstpflichtigen
+gelten die Bestimmungen in der Verordnung vom 9. September 199816 über die
+medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit.17
+
+12
+13
+14
+15
+16
+17
+
+10
+
+SR 511.22
+[AS 1994 2688, 1998 2678. AS 2003 5147 Art. 42 Bst. g]. Heute: die Zivilschutzverordnung vom 5. Dez. 2003 (SR 520.11).
+SR 172.221.104.4
+SR 172.221.104.41
+SR 511.12
+Fassung gemäss Art. 24 der V vom 5. Dez. 2003 über die ärztliche Beurteilung der
+Schutzdienstpflichtigen (AS 2003 5179).
+
+511.11
+
+Rekrutierung
 
 6. Kapitel: Schlussbestimmungen
 Art. 28
 
 Vollzug
 
-1 Das VBS führt die Rekrutierungen durch und regelt den Vollzug. Es kann die Re-
+1 Das VBS führt die Rekrutierungen durch und regelt den Vollzug. Es kann die
 
-krutierungsorgane mit dem Erlass von Weisungen beauftragen.
+Rekrutierungsorgane mit dem Erlass von Weisungen beauftragen.
 2 Es regelt insbesondere den Übergang vom bisherigen System der Aushebung zum
 
 neuen System der Rekrutierung nach dieser Verordnung bis zur vollen operativen
 Verfügbarkeit der Rekrutierungszentren.
-3 Für die Belange des Zivildienstes hat der Vollzug im Einvernehmen mit dem zuständigen Departement zu erfolgen.
+3 Für die Belange des Zivildienstes hat der Vollzug im Einvernehmen mit dem zu-
+
+ständigen Departement zu erfolgen.
 4 Die Kantone sorgen für die Aufnahme der Stellungspflichtigen in die Militärkon-
 
 trolle. Sie führen die Vororientierung und den Orientierungstag für die Stellungspflichtigen durch und bieten diese zu den Rekrutierungstagen auf.
-
-10
-11
-12
-13
-
-10
-
-SR 511.22
-SR 521.5
-SR 172.221.104.4
-SR 172.221.104.41
-
-511.11
-
-Rekrutierung
-
 Art. 29
 
 Aufhebung und Änderung bisherigen Rechts
@@ -732,11 +764,11 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 17. August 199414 über die Aushebung der Stellungspflichtigen;
+die Verordnung vom 17. August 199418 über die Aushebung der Stellungspflichtigen;
 
 b.
 
-die Verordnung vom 16. September 199615 über den waffenlosen Militärdienst aus Gewissensgründen.
+die Verordnung vom 16. September 199619 über den waffenlosen Militärdienst aus Gewissensgründen.
 
 2 Die Änderungen bisherigen Rechts finden sich im Anhang 2.
 
@@ -746,11 +778,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2002 in Kraft.
 
-14
-15
+18
+19
 
 [AS 1994 2446, 1996 2676 Art. 14 3270, 1999 2893, 2000 1227 Anhang Ziff. II 12]
-
 [AS 1996 2676]
 
 11
@@ -768,8 +799,6 @@ Nr.
 Standort
 
 Sprache
-
-Einzugsgebiet
 
 1
 
@@ -834,6 +863,8 @@ Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden
 
 Italienisch
 
+Einzugsgebiet
+
 511.11
 
 Rekrutierung
@@ -844,18 +875,18 @@ Anhang 2
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Organisationsverordnung vom 13. Dezember 199916
+1. Organisationsverordnung vom 13. Dezember 199920
 für das Eidgenössische Departement für Verteidigung,
 Bevölkerungsschutz und Sport (OV-VBS)
 Art. 7 Bst. a Ziff. 1
 ...
 
-2. Verordnung vom 21. Oktober 198717 über die Förderung
+2. Verordnung vom 21. Oktober 198721 über die Förderung
 von Turnen und Sport
 Art. 35 Abs. 2
 ...
 
-3. Verordnung vom 9. September 199818 über die medizinische
+3. Verordnung vom 9. September 199822 über die medizinische
 Beurteilung der Diensttauglichkeit und Dienstfähigkeit
 Art. 9 Abs. 2 und 3
 ...
@@ -865,12 +896,12 @@ Art. 16 Abs. 1 Bst. a und b Einleitungssatz
 ...
 Art. 18 Abs. 1 zweiter Satz
 ...
+20
+21
+22
 
-16
-17
-18
-
-SR 172.214.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 2000 330, 2001 124 Art. 12 Ziff. 1, 2002 723 Anhang 2 Ziff. 1 1453, 2003 237.
+AS 2003 1808 Art. 17 Abs. 1].
 SR 415.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 511.12. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
@@ -893,7 +924,7 @@ Art. 41
 Anhang 2 Bst. A Ziff. 2 und 3, B Ziff. 2-5, C Ziff. 2-4 und 6
 Aufgehoben
 
-4. Verordnung vom 20. September 199919
+4. Verordnung vom 20. September 199923
 über die Dauer der Militärdienstpflicht, die Ausbildungsdienste sowie
 die Beförderungen und Mutationen in der Armee
 Art. 2 Abs. 1 Bst. b
@@ -905,11 +936,12 @@ Art. 45 Abs. 2 Bst. d
 Art. 60 Abs. 1–4
 ...
 
-19
+23
 
 14
 
-SR 512.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[AS 1999 2903, 2001 190 2197 Anhang Ziff. II 7, 2002 723 Anhang 2 Ziff. 4. AS 2003
+4609 Art. 84 Bst. a].
 
 Rekrutierung
 
@@ -923,30 +955,31 @@ Anhang 7
 Ziff. 1 Spalten 3, 4, 5 und 7
 ...
 
-5. Verordnung vom 16. November 199420 über die Organisation
+5. Verordnung vom 16. November 199424 über die Organisation
 der Armee (VOA)
 Art. 12 Abs. 3
 ...
 Art. 35 Abs. 2 Bst. f
 ...
 
-6. Verordnung vom 19. Oktober 199421 über den Zivilschutz
+6. Verordnung vom 19. Oktober 199425 über den Zivilschutz
 Art. 19b
 ...
 Art. 19c
 ...
 
-7. Verordnung vom 10. November 199322 über die Militärversicherung
+7. Verordnung vom 10. November 199326 über die Militärversicherung
 (MVV)
 Art. 28 Abs. 1
 ...
+24
+25
+26
 
-20
-21
-22
-
-SR 513.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 520.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[AS 1995 706, 1996 163 Ziff. I – III, 2000 85 2860, 2001 3333. AS 2003 4731 Art. 8
+Bst. a]
+[AS 1994 2646, 1997 2779 Ziff. II 33 2833 Art. 67, 1998 2677, 1999 4 Art. 28 Abs. 1.
+AS 2003 5147 Art. 42 Bst. a]
 SR 833.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 15
@@ -955,7 +988,7 @@ SR 833.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Wehrpflicht
 
-8. Verordnung vom 24. Dezember 195923 zur Erwerbsersatzordnung
+8. Verordnung vom 24. Dezember 195927 zur Erwerbsersatzordnung
 (EOV)
 Gliederungstitel vor Art. 12b
 
@@ -966,7 +999,7 @@ Rekrutierungstage
 
 ...
 
-23
+27
 
 16
 
