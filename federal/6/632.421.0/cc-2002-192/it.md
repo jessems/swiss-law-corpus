@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordinanza dell' 8 marzo 2002 sulle aliquote di dazio per le merci nel traffico con l'AELS e la CE (Ordinanza sul libero scambio)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20050101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ con l’AELS e la CE
 632.421.0
 
 (Ordinanza sul libero scambio)
-dell’8 marzo 2002 (Stato 14 dicembre 2004)
+dell’8 marzo 2002 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure economiche
@@ -84,7 +84,8 @@ alle concessioni reciproche su taluni prodotti agricoli (con allegato);
 f.
 
 Scambio di lettere del 30 giugno 199610 tra la Svizzera e la Commissione
-delle Comunità europee relativo alle consultazioni, svoltesi nel quadro dell’OMC tra la Svizzera e la Comunità europea;
+delle Comunità europee relativo alle consultazioni, svoltesi nel quadro
+dell’OMC tra la Svizzera e la Comunità europea;
 
 g.
 
@@ -93,9 +94,7 @@ Svizzera sul commercio di prodotti agricoli;
 
 h.
 
-Accordo del 17 marzo 200012 sotto forma di scambio di lettere tra la Confederazione Svizzera da un lato e la Comunità europea dall’altro relativo al
-Protocollo n. 2 sull’Accordo tra la Confederazione Svizzera e la Comunità
-economica europea;
+...12
 
 i.
 
@@ -125,6 +124,10 @@ to (contingenti doganali) sono indicate all’allegato 2.
 2 La proposta di sdoganamento di merci che fanno parte di contingenti doganali
 
 conformemente all’allegato 2 deve essere effettuata per via elettronica. Fanno eccezione le merci dei contingenti 117 e 118.
+3 D’intesa con l’Ufficio federale dell’agricoltura, l’Amministrazione federale delle
+
+dogane può concedere deroghe allo sdoganamento elettronico, ad esempio nel caso
+di piccoli invii e importazioni occasionali.
 
 9
 10
@@ -138,20 +141,16 @@ conformemente all’allegato 2 deve essere effettuata per via elettronica. Fanno
 RS 0.632.401.813
 FF 1997 II 592
 FF 1999 5582
-FF 2000 4332
+Abrogata dal n. I dell’O del 22 dic. 2004, con effetto dal 1° feb. 2005 (RU 2005 569).
 FF 2001 4435
 Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4599).
 
 O sul libero scambio
 
-632.421.0
-
-3 D’intesa con l’Ufficio federale dell’agricoltura, l’Amministrazione federale delle
-
-dogane può concedere deroghe allo sdoganamento elettronico, ad esempio nel caso
-di piccoli invii e importazioni occasionali.
 Art. 415
+
+632.421.0
 
 Attribuzione delle quote di contingente doganale
 
@@ -164,9 +163,9 @@ merci dei contingenti 117 e 118.
 
 2 Le quote dei contingenti doganali 101, 102, 104–112, 115, 116, 119–124, 126,
 
-129, 132–135 e 140–142 sono attribuite soltanto se una quota del contingente è stata
-previamente attribuita in virtù dell’ordinanza del 7 dicembre 199816 sulle importazioni agricole (OIAgr) e delle regolamentazioni di mercato ai sensi della legislazione
-in materia di agricoltura.
+129, 132–133 e 140–142 sono attribuite se una quota del contingente è stata previamente attribuita in virtù dell’Ordinanza sulle importazioni agricole del 7 dicembre
+199816 (OIAgr) e delle regolamentazioni di mercato ai sensi della legislazione in
+materia di agricoltura.17
 3 All’esaurimento
 
 di un contingente doganale di cui all’allegato 4 dell’OIAgr,
@@ -176,7 +175,7 @@ dell’allegato 2, fino all’esaurimento di tale contingente.
 
 2 Le quote dei contingenti doganali 101 e 102 sono vendute all’asta secondo le
 
-disposizioni degli articoli 11–20 OIAgr e dell’ordinanza del 7 dicembre 199817 sul
+disposizioni degli articoli 11–20 OIAgr e dell’ordinanza del 7 dicembre 199818 sul
 bestiame da macello.
 3 Le quote del contingente doganale 201 sono attribuite secondo l’ordine di accetta-
 
@@ -186,7 +185,7 @@ zione delle dichiarazioni nell’ambito dello sdoganamento elettronico.
 delle domande.
 5 Le quote dei contingenti doganali 104–105 sono attribuite secondo le disposizioni
 
-dell’ordinanza del 7 dicembre 199818 concernente l’importazione e l’esportazione di
+dell’ordinanza del 7 dicembre 199819 concernente l’importazione e l’esportazione di
 verdura, frutta e prodotti della floricoltura.
 6 Le quote dei contingenti doganali 106–112 sono attribuite secondo l’ordine di
 
@@ -200,14 +199,20 @@ accettazione delle dichiarazioni nell’ambito dello sdoganamento elettronico.
 9 Le quote del contingente doganale 32 sono attribuite secondo l’ordine di entrata
 
 delle domande.
+10 Le quote dei contingenti doganali 117–118 sono attribuite secondo l’ordine di
+
+accettazione delle dichiarazioni d’importazione.
 15
 16
 17
 18
+19
 
 Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4599).
 RS 916.01
+Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
+(RU 2005 569).
 [RU 1999 111, 2000 401, 2001 314 2091 allegato n. 18 2880, 2002 3495.
 RU 2003 5473 art. 29]. Vedi ora l’O del 26 nov. 2003 (RS 916.341)
 RS 916.121.10
@@ -215,19 +220,15 @@ RS 916.121.10
 3
 
 632.421.0
+Art. 5
 
 Tariffe doganali
-
-10 Le quote dei contingenti doganali 117–118 sono attribuite secondo l’ordine di
-accettazione delle dichiarazioni d’importazione.
-
-Art. 5
 
 Sdoganamento con restituzione
 
 1 Per l’importazione di merci dei contingenti doganali 117 e 118, i dazi sono riscossi
 
-in base all’allegato 1 alla legge del 9 ottobre 1986 sulla tariffa doganale.19
+in base all’allegato 1 alla legge del 9 ottobre 1986 sulla tariffa doganale.20
 2 L’Amministrazione federale delle dogane attribuisce le quote di contingente doga-
 
 nale su domanda, ad importazione avvenuta.
@@ -238,25 +239,25 @@ attribuito proporzionalmente alle domande entrate quel giorno.
 
 dogane, corredate dei certificati di sdoganamento in originale e dei giustificativi
 necessari al più tardi entro tre mesi dalla scadenza del periodo di contingentamento.
-Le domande presentate oltre il termine non saranno prese in considerazione.20
+Le domande presentate oltre il termine non saranno prese in considerazione.21
 5 L’Amministrazione
 
 federale delle dogane restituisce i dazi d’importazione ai
 titolari di quote del contingente doganale.
-Art. 5a21
+Art. 5a22
 
 Preferenza doganale in base all’utilizzo della merce
 
 Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
 merce, si applicano le disposizioni dell’articolo 40 dell’ordinanza del 10 luglio
-192622 alla legge sulle dogane.
-Art. 623
+192623 alla legge sulle dogane.
+Art. 624
 
 Pubblicazione dell’esaurimento dei contingenti doganali
 
 In caso di modifica, la Direzione generale delle dogane pubblica quotidianamente
 per via elettronica a titolo informativo le variazioni dello stato di esaurimento dei
-contingenti doganali 101, 102, 105–112, 119–153 e 201.
+contingenti doganali n. 101, 102, 105–112, 117–150 e 201.
 
 Sezione 3: Esportazione
 Art. 7
@@ -267,12 +268,15 @@ Dazi d’esportazione
 
 – o in uno Stato membro dell’AELS o in altri Stati con i quali sono stati conclusi
 accordi di libero scambio – utilizzate, che fruiscono del trattamento preferenziale
-
-19
+giusta l’articolo 7 dell’Accordo del 22 luglio 197225 tra la Confederazione Svizzera
+e la Comunità economica europea, si applicano le aliquote fissate nella colonna
+«Aliquota di dazio CE» dell’allegato 3 alla presente ordinanza.
 20
 21
 22
 23
+24
+25
 
 4
 
@@ -282,25 +286,25 @@ Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 200
 (RU 2004 4599).
 Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4599).
 RS 631.01
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4599).
+Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
+(RU 2005 569).
+RS 0.632.401
 
 O sul libero scambio
 
 632.421.0
 
-giusta l’articolo 7 dell’Accordo del 22 luglio 197224 tra la Confederazione Svizzera
-e la Comunità economica europea, si applicano le aliquote fissate nella colonna
-«Aliquota di dazio CE» dell’allegato 3 alla presente ordinanza.
 2 Per le merci che sono esportate negli Stati membri dell’Associazione europea di
 
 libero scambio per essere quivi utilizzate, che fruiscono del trattamento preferenziale
-giusta l’articolo 8 della Convenzione del 4 gennaio 196025 istitutiva dell’Associazione europea di libero scambio, si applicano le aliquote fissate nella colonna «Aliquota di dazio AELS» dell’allegato 3 alla presente ordinanza.
+giusta l’articolo 8 della Convenzione del 4 gennaio 196026 istitutiva dell’Associazione europea di libero scambio, si applicano le aliquote fissate nella colonna «Aliquota di dazio AELS» dell’allegato 3 alla presente ordinanza.
 Art. 8
 
 Misure protezionistiche all’esportazione
 
-D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale dell’economia può sospendere le aliquote preferenziali di cui all’allegato 3 o subordinare l’esportazione delle merci a certe condizioni o oneri al fine di evitare che, riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o
+D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale
+dell’economia può sospendere le aliquote preferenziali di cui all’allegato 3 o subordinare l’esportazione delle merci a certe condizioni o oneri al fine di evitare che,
+riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o
 all’Associazione di libero scambio o in Paesi con i quali non sono stati conclusi
 accordi di libero scambio, siano elusi i dazi della tariffa d’esportazione svizzera
 applicabili per i Paesi in questione.
@@ -318,16 +322,14 @@ ridotte o non ha accordato sovvenzioni per l’esportazione delle merci in quest
 2 Le merci di altre voci di tariffa all’allegato 1 sono ammesse alle aliquote di dazio
 
 preferenziali, qualora adempiano le condizioni concernenti l’origine del Protocollo
-n. 326 relativo all’Accordo tra Confederazione Svizzera e Comunità economica
+n. 327 relativo all’Accordo tra Confederazione Svizzera e Comunità economica
 europea oppure quelle contenute nell’allegato B alla Convenzione del 4 gennaio
-196027 istitutiva dell’Associazione europea di libero scambio.
+196028 istitutiva dell’Associazione europea di libero scambio.
 
-24
-25
 26
 27
+28
 
-RS 0.632.401
 RS 0.632.31
 RS 0.632.401.3
 RS 0.632.31
@@ -339,7 +341,7 @@ RS 0.632.31
 Tariffe doganali
 
 Sezione 5: Disposizioni finali
-Art. 1028
+Art. 1029
 
 Esecuzione
 
@@ -352,15 +354,15 @@ Abrogazione del diritto previgente
 Sono abrogate:
 a.
 
-l’ordinanza del 7 dicembre 199829 concernente la ripartizione del contingente doganale degli alimenti per cani e gatti nel traffico con la Comunità europea;
+l’ordinanza del 7 dicembre 199830 concernente la ripartizione del contingente doganale degli alimenti per cani e gatti nel traffico con la Comunità europea;
 
 b.
 
-l’ordinanza del 20 dicembre 200030 concernente i tributi doganali per determinati prodotti nel traffico con la Comunità europea;
+l’ordinanza del 20 dicembre 200031 concernente i tributi doganali per determinati prodotti nel traffico con la Comunità europea;
 
 c.
 
-l’ordinanza del 18 ottobre 198931 sulle aliquote di dazio per le merci nel traffico con l’AELS e le CE (ordinanza sul libero scambio).
+l’ordinanza del 18 ottobre 198932 sulle aliquote di dazio per le merci nel traffico con l’AELS e le CE (ordinanza sul libero scambio).
 
 Art. 12
 
@@ -369,15 +371,15 @@ Entrata in vigore e disposizioni transitorie
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° giugno 2002.
 2 Il DFE stabilisce in un secondo tempo l’entrata in vigore dei contingenti doganali
 
-101 e 102.32
+101 e 102.33
 3 Il DFE fissa i quantitativi dei contingenti pro rata temporis:
 
-28
 29
 30
 31
-
 32
+
+33
 
 6
 
@@ -399,14 +401,14 @@ Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 200
 n. 9 5215 n. II 5453, 1996 1673 n. I e II 1974 2683 3058 allegato n. 3, 1997 209 900 1545
 2150, 1998 106 857 1592 art. 3 1758 2630 2833, 1999 314 art. 6 592 687 749 1514 art. 3
 1720 n. I e II 1770, 2000 1018, 2001 1577 2091 allegato n. 11]
-Tali contingenti messi in vigore il 1° gen. 2005 dall'O del DFE del 18 nov. 2004 (RU
+Tali contingenti messi in vigore il 1° gen. 2005 dall’O del DFE del 18 nov. 2004 (RU
 2004 4971) hanno ora un nuovo testo.
 
 O sul libero scambio
 
 632.421.0
 
-Disposizioni finali della modificazione del 18 agosto 200433
+Disposizioni finali della modificazione del 18 agosto 200434
 1 I quantitativi dei contingenti doganali 119–153 per il periodo dal 1° maggio al
 
 31 dicembre 2004 sono stabiliti nell’allegato 4.
@@ -418,7 +420,7 @@ restituzione dei dazi doganali versati.
 3 Dal 1° maggio al 31 dicembre 2004 le quote dei contingenti doganali 119–124,
 
 126, 129, 132–135 e 140–142 sono attribuite se una quota del contingente è stata
-previamente attribuita in virtù dell’OIAgr34 e delle regolamentazioni di mercato ai
+previamente attribuita in virtù dell’OIAgr35 e delle regolamentazioni di mercato ai
 sensi della legislazione in materia di agricoltura.
 4 Le domande di restituzione dei dazi versati sulle merci importate dal 1° maggio al
 
@@ -428,8 +430,8 @@ sensi della legislazione in materia di agricoltura.
 
 viene attribuita proporzionalmente alle domande inoltrate il giorno stesso.
 
-33
 34
+35
 
 RU 2004 4599 4602
 RS 916.01
@@ -440,8 +442,25 @@ RS 916.01
 
 Tariffe doganali
 
-Allegato 135
-Voce di tariffa36
+Allegato 136
+I testi relativi alle voci elencate nella colonna «Voce di tariffa» possono essere
+consultati nella Tariffa generale svizzera (pubblicata su Internet al sito
+www.dogana.admin.ch) oppure nella Tariffa doganale elettronica (pubblicata su
+Internet al sito www.tares.ch).
+Nelle tabelle che seguono si utilizzano le abbreviazioni seguenti
+cd
+
+numero del contingente doganale: aliquota preferenziale nell’ambito di una
+quantità annua fissata nel contingente doganale come da numerazione giusta
+l’allegato 2 risp. l’allegato 4.
+
+em
+
+elemento mobile, per merci provenienti dalla CE aliquota in fr. per 100 kg
+massa netta, per merci provenienti dall’AELS aliquota in fr. per 100 kg peso
+lordo
+
+Voce di tariffa
 
 Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
@@ -450,7 +469,7 @@ applicabile
 0101. 1011
 9091
 9095
-0106. ex 1900[1]
+0106. 1900
 0204. 1010
 2210
 2310
@@ -467,17 +486,21 @@ applicabile
 3400
 3691
 0208. 1000
-ex 4000[2]
+4000
 9010
-0210. ex 1191[3]
-ex 1991[4]
-ex 2010[5]
+0210. 1191
+1991
+2010
 0301. 1000/
 0307. 9900
-0403. 1010
-1020
-0406. 1010/9099
-0407. ex 0010[7]
+36
+[37]
+[38]
+[39]
+[40]
+[41]
+
+8
 
 Per gli Stati AELS
 Tariffa normale
@@ -486,83 +509,51 @@ meno
 applicabile
 
 esente
-cd37 119: esente
+cd 119: esente
 
-cd 120: 15.–
-cd 121: 15.–
-cd 122: 15.–
-cd 123: 15.–
-cd 124: 15.–
+cd 120: 15.00
+cd 121: 15.00
+cd 122: 15.00
+cd 123: 15.00
+cd 124: 15.00
 cd 125: 9.50
-cd 126: 15.–
-cd 127: 11.–
-cd 128: esente
-cd 101: esente
-cd 101: esente
-cd 102: esente
-em38
-100.—
-cd 129: 47.–
+cd 126: 15.00
+cd 127: 11.00
 
-esente
 esente
 
 Tariffa normale
 meno
 
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-9.—
+10.00
+
+[37]
+
+10.00
+10.00
+10.00
+10.00
+10.00
+10.00
+10.00
+9.00
+
+[38]
+
+cd 128: esente
+[39]
+[40]
+[41]
 
 esente
 
-esente
-em
-100.—
-cd 201: esente[6]
-
-[1]
-[2]
-[3]
-[4]
-[5]
-[6]
-[7]
-
-animali da pelliccia
-carne di balena
-prosciutti e loro pezzi, non disossati
-prosciutti e loro pezzi, disossati
-secche
-attualmente senza provvedimenti di gestione
-uova di volatili, in guscio, per il consumo, fresche, conservate o cotte
-
-35
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 18 ago. 2004, in vigore dal 1° mag. 2004
-(RU 2004 4599).
-Per i testi concernenti le voci elencate nella colonna «Voce di tariffa» vedasi RS 632.10
-allegato, rispettivamente la Tariffa generale svizzera (pubblicata su Internet sotto
-www.dogana.admin.ch) oppure la Tariffa doganale svizzera D 3 (ottenibile presso la
-Direzione generale delle dogane, 3003 Berna).
-cd = contingente doganale: aliquota preferenziale nell’ambito di una quantità annua
-fissata nel contingente doganale come da numerazione giusta l’allegato 2 risp.
-l’allegato 4.
-em = elemento mobile
-
-36
-
-37
-
-38
-
-8
+Nuovo testo giusta il n. II cpv. 1 dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
+(RU 2005 569).
+ex 0106.1900: animali da pelliccia = esente
+ex 0208.4000: carne di balena = esente
+ex 0210.1191: prosciutti e loro pezzi, non disossati, cd 101 = esente
+ex 0210.1991: prosciutti e loro pezzi, disossati, cd 101 = esente
+ex 0210.2010: secche, cd 102 = esente
 
 632.421.0
 
@@ -574,14 +565,23 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
-0409. ex 0000[8]
-ex 0000[9]
+0403. 1010
+1020
+9031
+9041
+9049
+9061
+9072
+9079
+0405. 2011
+2091
+0406. 1010/9099
+0407. 0010
+0409. 0000
 0501. 0000/
 0503. 0090
-0504. 0031
-0039/0090
-0505. 1010
-1090
+0504. 0031/0090
+0505. 1010/1090
 9019/
 0508. 0010
 0508. 0099/
@@ -606,24 +606,23 @@ ex 0000[9]
 0020
 0030
 0090
-0703. 1011
-1013
-1020
-1021
-1030
-1031
-1040
-1041
-1050
-1051
-1060
-1061
-1070
-1071
-1080
-2000
-[8]
-[9]
+0703. 1011/1013
+1020/1021
+1030/1031
+1040/1041
+1050/1051
+1060/1061
+
+em
+em
+em
+em
+em
+em
+em
+em
+em
+em
 
 Per gli Stati AELS
 Tariffa normale
@@ -634,18 +633,31 @@ applicabile
 Tariffa normale
 meno
 
-cd 130: 8.–
-cd 131: 26.–
+em
+em
+em
+em
+em
+em
+em
+em
+[42]
 
-cd 103: esente
+[43]
+[44]
+
+esente
+esente
 
 esente
 esente
 esente
-esente
-esente
+
 esente
 
+esente
+
+esente
 esente
 cd 104: esente
 esente
@@ -660,6 +672,10 @@ cd 105: esente
 cd 105: esente
 esente
 esente
+
+esente
+esente
+
 cd 106: esente
 cd 106: esente
 cd 106: esente
@@ -671,19 +687,7 @@ esente
 esente
 esente
 esente
-esente
-esente
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 esente
 esente
 esente
@@ -697,8 +701,13 @@ esente
 esente
 esente
 
-miele d’acacia
-altro miele naturale, diverso da quello d’acacia
+[42]
+[43]
+
+0406.1010/9099: cd 201 = esente (attualmente senza provvedimenti di gestione)
+ex 0407.0010: uova di volatili, in guscio, per il consumo, fresche, conservate o cotte, cd
+129 = fr. 47.00
+[44] 0409.0000: miele d’acacia, cd 130 = fr. 8.00; altro, cd 131 = fr. 26.00
 
 9
 
@@ -712,6 +721,8 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+1070/1071
+1080/2000
 0705. 1111
 1120
 1191
@@ -728,20 +739,19 @@ applicabile
 6012
 9050
 0710. 4000
-ex 8090[10]
-0711. ex 2000[11]
-9000
-ex 9000[12]
+8090
+0711. 2000
+9010
+9090
 0712. 2000
-ex 9081/
-9089[14]
+9081/9089
 0713. 1011
 1019
 2019
 0802. 2190
 2290
 5000
-ex 9090[15]
+9090
 0805. 1000/2000
 5000
 0807. 1100/1900
@@ -752,54 +762,62 @@ ex 9090[15]
 1011
 2011
 5000
-[10]
-[11]
-[12]
-[14]
-[15]
-
-10
+0811. 1000
+2090
+[45]
+[46]
+[47]
+[48]
+[49]
 
 Per gli Stati AELS
 Tariffa normale
 meno
 
+applicabile
+
+Tariffa normale
+meno
+
+esente
+esente
+esente
+esente
+esente
+
 cd 107: esente
-
-esente
-esente
-esente
-
 cd 108: esente
 
 esente
 esente
 esente
 
-cd 132: 5.–
-cd 133: 5.–
+cd 132: 5.00
+cd 133: 5.00
 cd 134: 3.50
 cd 109: esente
 esente
 esente
 2.50
-cd 135: 5.–
+cd 135: 5.00
 cd 110: esente
-em
 esente
 
 esente
-em
 esente
 
+[45]
+
+[46]
+
+esente
 cd 136: esente
-3.–
 cd 137: esente
-
 cd 139: esente
 esente
 esente
-esente
+[48]
+
 esente
 esente
 cd 111: esente
@@ -810,25 +828,31 @@ cd 141: esente
 cd 142: esente
 esente
 
-funghi
-nere
-granoturco dolce
-aglio non mescolato
-pinoli
-
-applicabile
-
-3.–
 esente
+[47]
+
 cd 138: 0.90
 esente
 esente
-esente
+
+[48]
+
 esente
 esente
 
-Tariffa normale
-meno
+[49]
+[50]
+
+ex 0710.8090: funghi = esente
+ex 0711.2000: nere = esente
+ex 0712.9081/9089: aglio non mescolato = esente
+ex 0802.9090: pinoli = esente
+ex 0811.1000: senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore
+lavorazione, cd 143 = fr. 10.00
+[50] ex 0811.2090: senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore
+lavorazione, cd 144 = fr. 10.00
+
+10
 
 632.421.0
 
@@ -840,97 +864,79 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
-0811. ex 1000[16]
-ex 2090[17]
 9010
 9090
-0904. 1100
-1200
-2010
+0901. 1100/
+0903. 0000
+0904. 1100/2010
 2090
 0910. 2000
-1001. 9040
+1001. 9039
+9040
 1005. 9030
 1207. 5091/5099
-1209. 1090
-2100/2600
+1209. 1090/2600
 2919
 2980/9100
 9999
 1212. 2090
 9919
 9998
-1301. 1000/
-1302. 1400
-ex 1900[18]
-2011/2090
-ex 3100/
-3900[19]
+1301. 1000/9090
+1302. 1100/3900
 1401. 1000/
-1404. 1000
-2010/2090
+1404. 2090
 9090
-1501. ex 0018/
-0019[20]
-ex 0028/
-0029[20]
-1502. ex 0091/
-0099[20]
+1501. 0018/0019
+0028/0029
+1502. 0091/0099
 1504. 1010
 1098/1099
 2091/2099
 3091/3099
 1505. 0019
 0099
-[16]
-[17]
-[18]
-[19]
-[20]
+1506. 0091/0099
+1509. 1091
+1099
+9091
+9099
+1510. 0091/0099
+1515. 9021
+9028/9029
+1516. 1010
+1091/1099
+2010
+[51]
+[52]
+[53]
+[54]
+[55]
+[56]
 
 Per gli Stati AELS
 Tariffa normale
 meno
-
-cd 143: 10.–
-cd 144: 10.–
-cd 145: esente
-cd 146: esente
-
-cd 147: esente
-esente
-
-esente
-
-esente
 
 applicabile
 
 Tariffa normale
 meno
 
+cd 145: esente
+cd 146: esente
+esente
+cd 147: esente
+esente
+
 esente
 esente
-esente
-esente
+cd 148: 0.60[51]
 cd 148: 0.60
 cd 149: 0.50
 
 esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+
 esente
 esente
 esente
@@ -942,11 +948,54 @@ esente
 esente
 esente
 
-senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione
-senza aggiunta di zuccheri o di altri dolcificanti, sfusi, per l’ulteriore lavorazione
-oleoresina di vaniglia
-merci di queste voci, modificate chimicamente
-merci per usi tecnici
+esente
+esente
+
+esente
+esente
+
+esente
+esente
+
+esente
+esente
+esente
+esente
+esente
+esente
+
+esente
+
+54.55
+77.75
+54.55
+77.75
+
+[52]
+[52]
+[52]
+
+[52]
+
+[53]
+
+esente
+[56]
+
+12.00
+[54]
+
+[55]
+56
+
+ex 1001.9039: per l’alimentazione di animali nelle aziende biologiche
+ex 1501.0018/0019, 0028/0029; 1502.0091/0099; 1506.0091/0099: per usi tecnici =
+esente
+ex 1510.0091/0099: oli estratti da residui di olive mediante prodotti chimici, per usi
+tecnici = esente
+ex 1516.1010: fabbricati esclusivamente con pesci o mammiferi marini = fr. 35.00
+ex 1516.1091/1099: fabbricati esclusivamente con pesci o mammiferi marini = esente
+ex 1516.2010: olio di ricino idrogenato («opal-wax») = esente
 
 11
 
@@ -960,34 +1009,28 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
-1506. ex 0091/
-0099[20]
-1509. 1091
-1099
-9091
-9099
-1510. 0091/
-0099[21]
-1515. 9021
-9028
-9029
-1516. ex 1010[22]
-ex 1091/
-1099[22]
-ex 2010[23]
-ex 2091[23]
-ex 2099[23]
+2092
+2097
+1517. 1062
+1067
+1072
+1077
+1082
+1087
+1092
+1097
+9020
+9062
+9067
 1518. 0081
 0089
-0098
-ex 0098[24]
-0099
-ex 0099[24]
-1520. 0000
-1521. 1010/
+0092
+0093
+0097
+1520. 0000/
 1522. 0000
 1602. 2010
-1603. ex 0000[25]
+1603. 0000
 1604. 1100/
 1605. 9000
 1702. 5000
@@ -1000,15 +1043,35 @@ ex 0099[24]
 1805. 0000
 1806. 1010/1020
 2011/2019
-2091/9029
-[20]
-[21]
-[22]
-[23]
-[24]
-[25]
+2071/9069
+1901. 1011/9096
+9099
+1902. 1110/4090
+1903. 0000
+1904. 1010
+1090
+2000
+3000
+9010
+9020
+9090
+1905. 1010/4029
+[57]
 
-12
+esente
+esente
+em
+em
+em
+em
+em
+em
+em
+em
+esente
+em
+em
+esente
 
 Per gli Stati AELS
 Tariffa normale
@@ -1016,47 +1079,28 @@ meno
 
 applicabile
 
+esente
+esente
+
+esente
+esente
+esente
+
+esente
+
 Tariffa normale
 meno
 
-esente
-54.55
-77.75
-54.55
-77.75
-
-esente
-esente
-esente
-esente
-
-esente
-esente
-esente
-
-esente
-esente
-esente
-esente
+5.00
+40.00
 
 esente
 esente
 
-12.—
-35.–
-
-5.—
-40.—
+[57]
 
 esente
 esente
-esente
-esente
-esente
-
-esente
-esente
-em
 em
 em
 em
@@ -1069,18 +1113,51 @@ em
 em
 esente
 em
+
 esente
 em
 em
 em
+em
+esente
+em
+esente
+em
+em
+em
+em
+em
+esente
 
-merci per usi tecnici
-oli estratti da residui di olive mediante prodotti chimici, per usi tecnici
-fabbricati esclusivamente con pesci o mammiferi marini
-olio di ricino idrogenato («opal-wax»)
-linossina
-estratti di carne di balena, estratti e sughi di crostacei, molluschi o di altri invertebrati
-acquatici, sughi di pesci
+esente
+em
+em
+em
+em
+esente
+em
+esente
+em
+esente
+em
+em
+em
+esente
+
+em
+
+em
+
+[58]
+
+[58]
+
+ex 1603.0000: estratti di carne di balena, estratti e sughi di crostacei, molluschi o di altri
+invertebrati acquatici, sughi di pesci = esente
+[58] 1904.9090: cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti
+simili = fr. 4.80; altri = em
+
+12
 
 632.421.0
 
@@ -1092,83 +1169,55 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
-1901. 1011/1022
-2081/2082
-ex 2081/
-2082[26]
-2083
-2091/2092
-ex 2091/
-2092[26]
-2093/2099
-9021/9022
-9031/9037
-9041/9047
-9081/9082
-ex 9081/
-9082[26]
-9089
-9091/9092
-ex 9091/
-9092[26]
-9093/9096
-9099
-1902. 1100/4090
-1903. 0000
-1904. 1010
-1090
-2000
-3000
-9020
-ex 9090[27]
-ex 9090[28]
-1905. 1010/4029
 9025/9039
 9040
-1905. 9091/9095
+9071/9079
+9081/9089
 2001. 9020
 2002. 1010
 1020
 9010
-ex 9010[29]
 9021
 9029
-[26]
-[27]
-[28]
-[29]
+2003. 1000
+2004. 1012
+1014
+1092
+1094
+2004. 9013
+9018
+9043
+9049
+2005. 2011/2012
+6010/6090
+7010/7090
+8000
+9011
+9040
+2006. 0020
+2007. 1000/9929
+2008. 1110
+1190
+3090
+5010
+5090
+7010/7090
+9100
+9998
+2009. 3919
+3920
+2101. 1100
+1211
+1219
+1291
+[59]
 
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-esente
-em
-1.80
-em
-18.—
-em
-110.—
-esente
-4.80
-em
-em
-em
-esente
-em
-em
-2.50
-4.50
-esente
-esente
-esente
+[60]
+[61]
+[62]
+[63]
+[64]
+[65]
 
 Per gli Stati AELS
 Tariffa normale
@@ -1176,47 +1225,99 @@ meno
 
 applicabile
 
+em
+esente
+em
+em
+esente
+2.50
+4.50
+esente
+esente
+esente
+cd 150: esente
+em
+em
+em
+em
+esente
+
+em
+esente
+em
+em
+esente
+
+esente
+
+esente
+
+em
+esente
+esente
+esente
+
+em
+
+[60]
+[61]
+
+[62]
+[63]
+
+esente
+esente
+em
+[64]
+
+esente
+10.00
+15.00
+esente
+esente
+esente
+6.00
+
 Tariffa normale
 meno
 
-em
-em
-em
-em
-em
-em
-em
-em
+[59]
+
+esente
 em
 em
 em
 em
 esente
-em
-1.80
-em
-esente
-em
-110.—
-esente
-4.80
-em
-em
-em
-esente
-em
-em
 
 esente
 esente
+em
 
-prodotti di queste voci in recipienti non eccedenti 2 kg
-cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili
-altri
-polpe, puré e concentrati di pomodori, in recipienti ermeticamente chiusi, il cui tenore in
-estratto secco è di 25 % in peso o più, composti di pomodori e acqua, anche con aggiunta
-di sale o di altre sostanze di conservazione o di condimento; polpe, puré o concentrati di
-pomodori, in recipienti non ermeticamente chiusi
+esente
+
+[65]
+
+esente
+em
+esente
+em
+
+esente
+em
+esente
+em
+
+ex 2002.9010: polpe, puré e concentrati di pomodori, in recipienti ermeticamente chiusi,
+il cui tenore in estratto secco è di 25 % in peso o più, composti di pomodori e acqua,
+anche con aggiunta di sale o di altre sostanze di conservazione o di condimento; polpe,
+puré o concentrati di pomodori, in recipienti non ermeticamente chiusi = esente
+ex 2004.9018: carciofi = fr. 17.50
+ex 2004.9049: carciofi = fr. 24.50
+ex 2005.9011: capperi e carciofi = fr. 17.50
+ex 2005.9040: capperi e carciofi = fr. 24.50
+ex 2008.1190: arachidi tostate = esente
+ex 2009.3920: concentrati = fr. 14.00
 
 13
 
@@ -1230,37 +1331,15 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
-2003. 1000
-2004. 9013
-ex 9018[30]
-9043
-ex 9049[30]
-2005. 2011/2012
-6010/6090
-7010/7090
-8000
-ex 9011[31]
-ex 9040[31]
-2008. 1110
-3090
-5010
-5090
-7010/7090
-9100
-9998
-2009. ex 3119[32]
-ex 3919[32]
-ex 3120[32]
-ex 3920[32]
-2101. 1100/1210
-1290
-2010
-2090
-ex 3000[33]
-ex 3000[34]
-ex 3000[35]
+1299
+2011
+2019
+2091
+2099
+3000
 2102. 1099
 2019
+2029
 3000
 2103. 1000
 2000
@@ -1269,49 +1348,66 @@ ex 3000[35]
 3019
 9000
 2104. 1000
-ex 2000[36]
-[30]
-[31]
-[32]
-[33]
-[34]
-[35]
-[36]
+2000
+2105. 0010/0053
+2106. 1011
+1019
+9010
+9021/9023
+9024
+9029
+9030
+9040
+9050
+9060/9096
+9099
+2201. 1000/9000
+2202. 1000
+9031
+9032
+9090
+2203. 0010/0039
+2204. 2121
+2150
 
-14
-
-cd 150: esente
-em
-17.50
-em
-24.50
-em
-esente
-esente
-esente
-17.50
-24.50
-em
-esente
-10.—
-15.—
-esente
-esente
-em
-6.–
-6.–
-14.–
-14.–
-em
-em
-1.60
-29.–
-4.—
-esente
-esente
+[66]
+[67]
 
 esente
+em
 esente
+em
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+em
+em
+em
+esente
+esente
+em
+esente
+esente
+esente
+esente
+em
+em
+esente
+esente
+esente
+esente
+esente
+[69]
+[70]
 
 Per gli Stati AELS
 Tariffa normale
@@ -1322,41 +1418,59 @@ applicabile
 Tariffa normale
 meno
 
-em
-em
-em
+esente
+esente
 esente
 em
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+[66]
 
 em
-
-170.—
-em
-esente
 em
 esente
 esente
-29.–
+em
 esente
 esente
 esente
 esente
+em
+em
 esente
 esente
 esente
-esente
-esente
+[67]
+[68]
+
 esente
 esente
 
-carciofi
-capperi e carciofi
-concentrati
-cicoria torrefatta, suoi estratti, essenze e concentrati
-prodotti di questa voce, esclusa la cicoria torrefatta, i suoi estratti, essenze e concentrati:
-interi o spezzettati
-altri
-prodotti di questa voce tranne quelli contenenti carne o frattaglie
+ex 2104.2000: prodotti di questa voce tranne quelli contenenti carne o frattaglie = esente
+ex 2202.9031: succo di pesche, di mirtilli, di more e di ribes, diluiti con acqua, aventi
+tenore in succo naturale del 60 % o meno, nonché il succo di ribes nero diluito con acqua,
+con tenore in succo naturale di 35 % o meno = fr. 4.00
+[68] ex 2202.9032: succo di pesche, di mirtilli, di more e di ribes, diluiti con acqua, aventi
+tenore in succo naturale del 60 % o meno, nonché il succo di ribes nero diluito con acqua,
+con tenore in succo naturale di 35 % o meno = fr. 7.00
+[69] ex 2204.2121, 2921/2922: Retsina (vino bianco greco), nei limiti del cd 116 e secondo la
+descrizione e nell’ambito dell’allegato 2 = esente
+[70] ex 2204.2150:
+– Porto, nei limiti del cd 115 e secondo la descrizione e nell’ambito dell’allegato 2 =
+esente
+
+14
 
 632.421.0
 
@@ -1368,141 +1482,15 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
-2105. ex 0000[37]
-ex 0000[38]
-2106. 1011
-1019
-9010
-9021/9023
-9024
-9029
-9030
-9040
-9081/9096
-9099
-2201. 1000/9000
-2202. 1000
-ex 9031[39]
-ex 9032[39]
-9090
-2203. 0010
-0020
-0031
-0039
-2204. ex 2121[40]
-ex 2150[41]
-ex 2150[42]
-ex 2921/
-2922[40]
-ex 2950[43]
+2921/2922
+2950
 2205. 1010/9020
-2207. 1000
-2000
-[37]
-[38]
-[39]
-
-[40]
-[41]
-[42]
-[43]
-
-47.50
-em
-esente
-em
-esente
-20.—
-em
-em
-esente
-cd 113: esente,
-altri: 2.–
-cd 114: esente,
-altri: 2.–
-6.—
-3.50
-6.—
-8.—
-cd 116: esente
-cd 115: esente
-8.50
-cd 116: esente
-8.50
-esente
-cd 151: esente
-cd 152: esente
-
-Per gli Stati AELS
-Tariffa normale
-meno
-
-applicabile
-
-Tariffa normale
-meno
-
-47.50
-10.–
-em
-esente
-esente
-em
-esente
-esente
-esente
-esente
-em
-esente
-esente
-esente
-4.–
-7.–
-esente
-esente
-esente
-esente
-esente
-
-esente
-esente
-esente
-
-contenenti cacao
-altri, senza materie grasse
-succo di pesche, di mirtilli, di more e di ribes, diluiti con acqua, aventi tenore in succo
-naturale del 60 % o meno, nonché il succo di ribes nero diluito con acqua, con tenore in
-succo naturale di 35 % o meno
-Retsina (vino bianco greco), secondo la descrizione e nell’ambito del’Allegato 2
-Porto, secondo la descrizione e nell’ambito del’Allegato 2
-altri vini dolci, specialità e mistelle (riguarda solo i prodotti ai sensi dell’Allegato 7
-dell’accordo)
-riguarda solo i prodotti ai sensi dell’Allegato 7 dell’accordo
-
-15
-
-632.421.0
-
-Voce di tariffa
-
-Tariffe doganali
-
-Aliquota di dazio preferenziale in fr. per 100 kg lordi
-Per gli Stati CE
-applicabile
-
-2208. 2011
-2021
-4010
-4020
-5019
-5029
-6020
-7000
-ex 7000[44]
-9021/9022
+2207. 1000/2000
+2208. 2011/7000
+9021
+9022
 9099
-ex 9099[45]
+2209. 0000
 2301. 1090
 2010
 2090
@@ -1517,41 +1505,25 @@ ex 9099[45]
 9100/9930
 2501. 0010/
 2905. 4200
-4300/4400
-4500
-4910/5990
+4300
+4400/5990
 2906. 1110/
 3301. 9010
 9090
-ex 9090[46]
 3302. 1000
-ex 1000[47]
 9000
 3303. 0000/
 3407. 0000
-3501. ex 9010/
-9090[48]
-[44]
-[45]
-[46]
-[47]
-
-[48]
-
-16
-
-cd 153: esente
-45.–
-45.–
-
-cd 32: esente
-cd 117: esente
-cd 118: esente
-esente
-em
-esente
-esente
-esente
+3501. 1010/1090
+9011
+9019
+9091
+9099
+3502. 1110
+1190
+1910
+1990
+2000
 
 Per gli Stati AELS
 Tariffa normale
@@ -1562,6 +1534,23 @@ applicabile
 Tariffa normale
 meno
 
+69
+[71]
+
+esente
+esente
+esente
+
+[72]
+[73]
+
+esente
+esente
+
+cd 32: esente
+cd 117: esente
+cd 118: esente
+
 esente
 esente
 esente
@@ -1580,12 +1569,15 @@ esente
 esente
 esente
 esente
-esente
-esente
-esente
+
 esente
 em
 esente
+
+esente
+em
+esente
+
 esente
 esente
 esente
@@ -1593,45 +1585,55 @@ esente
 
 esente
 esente
-
-esente
-
-esente
-
 esente
 esente
 
-zuccherati o contenenti uova
-liquori ed altre bevande spiritose zuccherate, e contenenti uova
-diversi dalle oleoresine di estrazione della liquirizia e del luppolo
-altre preparazioni, diverse da quelle utilizzate nell’industria delle bevande aventi tutte
-le sostanze aromatiche caratteristiche di una bevanda e un tenore alcolico eccedente
-0,5 % vol.
-Colle di caseina
+esente
+em
+esente
+em
+esente
+em
+
+esente
+em
+esente
+em
+esente
+em
+
+esente
+
+80.00
+80.00
+80.00
+80.00
+
+– altri vini dolci, specialità e mistelle = fr. 8.50 (riguarda solo i prodotti ai sensi
+dell’allegato 7 dell’accordo)
+[71] ex 2204.2950: = fr. 8.50 (riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo)
+[72] 1. .... 2005 – 31. .... 2006 = 27.30;
+1. .... 2006 – 31. .... 2007 = 13.70;
+1. .... 2007 = esente
+[73] 1. .... 2005 – 31. .... 2006 = 46.70;
+1. .... 2006 – 31. .... 2007 = 23.30;
+1. .... 2007 = esente
+
+15
 
 632.421.0
 
-O sul libero scambio
-
 Voce di tariffa
+
+Tariffe doganali
 
 Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
-3502. 1110
-1190
-1910
-1990
-2000
 9000
 3503. 0000/
 3504. 0000
-3505. ex 1010[49]
-ex 1010[50]
-1090
-2010
-2090
 3506. 1000/9190
 9910
 9990
@@ -1652,44 +1654,50 @@ ex 1010[50]
 9091
 9098
 3825. 1000/6900
+9010
 9090
 3901. 1000/
-4421. 9000
-4501. 1000/9090
-4502. 0000/
-5212. 2500
+5215 2500
 5301. 1000/3000
 5302. 1000/9000
 5303. 1000/
 9706. 0000
-[49]
-[50]
+
+16
 
 Per gli Stati AELS
 Tariffa normale
 meno
 
-esente
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
 applicabile
 
-6.—
-1.20
-1.20
-6.—
+esente
+
+esente
+
+esente
+esente
+esente
+esente
+
+esente
+esente
+esente
+esente
+
+esente
+esente
 
 4.50
 
 esente
+esente
+esente
+
+esente
+
+esente
+esente
 
 esente
 esente
@@ -1698,28 +1706,13 @@ esente
 esente
 esente
 esente
-esente
-esente
-esente
-
-esente
-
-esente
-esente
-esente
-esente
-
-1.50
-2.—
 
 esente
 esente
 esente
 esente
 esente
-
 esente
-
 esente
 esente
 
@@ -1736,33 +1729,16 @@ esente
 Tariffa normale
 meno
 
-80.—
-80.—
-80.—
-80.—
-
-6.—
-1.20
-1.20
-6.—
-
 4.50
-5.—
-–.50
-–.50
-1.50
-2.—
-
-amidi esterificati o eterificati
-altri
-
-17
+5.00
+0.50
+0.50
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio
 
-Allegato 239
+Allegato 274
 (art. 2)
 Numero del Voce di tariffa
 contingente
@@ -1772,15 +1748,13 @@ doganale
 101
 
 102
-103
 104
 
 105
 
 106
-39
 
-18
+74
 
 2309.1021/
 1029
@@ -1797,9 +1771,6 @@ ex 0210.1991 Prosciutti e loro pezzi, disossati, di animali
 della specie suina, escluso il cinghiale, salati o
 in salamoia, secchi o affumicati
 ex 0210.2010 Carni di animali della specie bovina, secche
-0505.1090
-Piume e penne delle specie utilizzate per
-l’imbottitura; calugine, non gregge, lavate
 Portinnesto di frutta a granella (ottenuto con
 semi o da moltiplicazione vegetativa):
 0602.2011
@@ -1848,6 +1819,9 @@ dal 1° maggio al 25 ottobre
 0603.1059
 – altri
 Pomodori, freschi o refrigerati
+0702.0010
+– pomodori ciliegia (cherry): dal 21 ottobre al
+30 aprile
 
 Contingente
 doganale,
@@ -1858,19 +1832,20 @@ tonnellate nette
 1000 t
 
 200 t
-13,2 t
 60 000 pezzi
 
 1 000 t
 
 10 000 t
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4599).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 18 ago. 2004 (RU 2004 4599). Aggiornato dal
+n. II cpv. 2 dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005 (RU 2005 569).
+
+17
 
 632.421.0
 
-O sul libero scambio
+Tariffe doganali
 
 Numero del Voce di tariffa
 contingente
@@ -1878,7 +1853,7 @@ doganale
 
 Designazione della merce
 
-0702.0010
+0702.0020
 
 107
 108
@@ -1887,8 +1862,6 @@ Designazione della merce
 111
 
 112
-113
-114
 115
 116
 
@@ -1901,10 +1874,11 @@ Designazione della merce
 123
 124
 125
+126
+127
 
-– pomodori ciliegia (cherry): dal 21 ottobre al
-30 aprile
-0702.0020
+18
+
 – pomodori peretti (di forma allungata):
 dal 21 ottobre al 30 aprile
 0702.0030
@@ -1934,12 +1908,6 @@ al 30 giugno
 al 30 giugno
 0810.1010
 Fragole, fresche: dal 1° settembre al 14 maggio
-2202.1000
-Acque comprese le acque minerali e le acque
-gassate, con aggiunta di zuccheri o di altri
-dolcificanti o aromatizzate
-2202.9090
-Altre bevande non alcoliche
 2204.2150
 Porto (secondo designazione [1]), in recipienti
 di capacità non eccedente 2 l
@@ -1973,6 +1941,12 @@ Anatre, non tagliate in pezzi, congelate
 0207.3400
 Fegati grassi di anatre, oche o di faraone,
 freschi o refrigerati
+0207.3691
+Pezzi e frattaglie di anatre, oche o di faraone,
+esclusi i fegati grassi, congelati
+0208.1000
+Carni e frattaglie commestibili di conigli o di
+lepri, fresche, refrigerate o congelate
 
 Contingente
 doganale,
@@ -1985,8 +1959,6 @@ tonnellate nette
 2 000 t
 
 10 000 t
-38,5 mio litri
-14,3 mio litri
 100 000 litri
 50 000 litri
 
@@ -1999,26 +1971,18 @@ tonnellate nette
 600 t
 700 t
 20 t
-
-19
+100 t
+1 700 t
 
 632.421.0
 
-Tariffe doganali
+O sul libero scambio
 
 Numero del Voce di tariffa
 contingente
 doganale
 
 Designazione della merce
-
-126
-
-0207.3691
-
-127
-
-0208.1000
 
 128
 
@@ -2078,10 +2042,10 @@ ex 0811.1000
 
 ex 0811.2090
 
-Pezzi e frattaglie di anatre, oche o di faraone,
-esclusi i fegati grassi, congelati
-Carni e frattaglie commestibili di conigli o di
-lepri, fresche, refrigerate o congelate
+145
+
+0811.9010
+
 Carni e frattaglie commestibili di selvaggina,
 escluse le lepri e i cinghiali, fresche, refrigerate
 o congelate
@@ -2121,15 +2085,14 @@ Lamponi, more di rovo o di gelso, morelamponi, ribes a grappoli e uva spina, anc
 cotti in acqua o al vapore, congelati, senza
 aggiunta di zuccheri o di altri dolcificanti,
 sfusi, per l’ulteriore lavorazione
-
-20
+Mirtilli, anche cotti in acqua o al vapore,
+congelati, anche con aggiunta di zuccheri o di
+altri dolcificanti
 
 Contingente
 doganale,
 tonnellate nette
 
-100 t
-1 700 t
 100 t
 150 t
 200 t
@@ -2149,96 +2112,68 @@ tonnellate nette
 1 000 t
 1 000 t
 
+200 t
+
+19
+
 632.421.0
 
-O sul libero scambio
+Tariffe doganali
 
 Numero del Voce di tariffa
 contingente
 doganale
 
-Designazione della merce
-
-145
-
-0811.9010
-
 146
 
-0811.9090
-
 147
-
-0904.2090
-
 148
-
-1001.9040
 
 149
 150
-
-1005.9030
-2003.1000
-
-151
-
-2207.1000
-
-152
-
-2207.2000
-
-153
-
-2208.6020
-
 201
+[1]
+[2]
 
-0406.1010/
-0406.9099
+20
 
-Mirtilli, anche cotti in acqua o al vapore,
-congelati, anche con aggiunta di zuccheri o di
-altri dolcificanti
+0811.9090
+
+Designazione della merce
+
 Frutta, escluse fragole, lamponi, more di rovo o
 di gelso, more-lamponi, ribes a grappoli e uva
 spina, mirtilli e frutta tropicali, anche cotte in
 acqua o al vapore, congelate, anche con
 aggiunta di zuccheri o di altri dolcificanti
+0904.2090
 Pimenti (del genere Capsicum o del genere
 Pimenta), essiccati o tritati o polverizzati
-Frumento (grano) e frumento segalato
-(escluso il frumento duro), denaturati, per
-l’alimentazione di animali
+Frumento (grano) e frumento segalato (escluso
+il grano duro):
+ex 1001.9039 – per l’alimentazione di animali nelle aziende
+biologiche
+1001.9040 – per l’alimentazione di animali
+1005.9030
 Granoturco, per l’alimentazione di animali
+2003.1000
 Funghi del genere Agaricus, preparati o conservati, ma non nell’aceto o nell’acido acetico
-Alcole etilico non denaturato con titolo
-alcolometrico volumico di 80 % vol o più
-Alcole etilico e acquaviti, denaturati, di
-qualsiasi titolo
-Vodka, in recipienti di capacità non eccedente
-2l
+0406.1010/
 Formaggi e latticini, importati nei limiti del
+0406.9099
 contingente doganale AELS esente da dazio
-
-[1]
-[2]
 
 Contingente
 doganale,
 tonnellate nette
 
-200 t
 1 000 t
 
 150 t
-50 000 t
+50 000 t nette
+
 13 000 t
 1 700 t
-5 000 t
-2 000 t
-500 t
 60 t
 
 Designazione: Per «Porto» s’intende un vino di qualità proveniente dalla zona geografica
@@ -2246,11 +2181,9 @@ di produzione di Porto in Portogallo secondo l’ordinanza (CEE) n. 823/87.
 Designazione: Per «Retsina» si intende un vino da tavola secondo le prescrizioni di
 norma comuni (art. 17 e allegato I dell’ordinanza (CEE) n. 822/87).
 
-21
-
 632.421.0
 
-Tariffe doganali
+O sul libero scambio
 
 Allegato 3
 (art. 7)
@@ -2266,8 +2199,6 @@ d’esportazione*
 35
 36
 *
-
-22
 
 Aliquota di dazio
 
@@ -2332,8 +2263,6 @@ esente
 esente
 esente
 
-RS 632.10 Allegato
-
 37
 38
 41
@@ -2343,11 +2272,15 @@ RS 632.10 Allegato
 45
 46
 
+RS 632.10 Allegato
+
+21
+
 632.421.0
 
-O sul libero scambio
+Tariffe doganali
 
-Allegato 440
+Allegato 475
 Numero del Voce di tariffa
 contingente
 doganale
@@ -2374,7 +2307,9 @@ doganale
 137
 138
 
-40
+75
+
+22
 
 0101.9095
 
@@ -2467,11 +2402,9 @@ tonnellate nette
 Introdotto dal n. II cpv. 2 dell’O del 18 ago. 2004, in vigore dal 1° mag. 2004 con effetto
 sino al 31 dic. 2004 (RU 2004 4599). Vedi anche le disp. fin. alla fine di questo testo.
 
-23
-
 632.421.0
 
-Tariffe doganali
+O sul libero scambio
 
 Numero del Voce di tariffa
 contingente
@@ -2494,8 +2427,6 @@ doganale
 151
 152
 153
-
-24
 
 0713.1019
 
@@ -2569,3 +2500,11 @@ tonnellate nette
 3 333 t
 1 333 t
 333 t
+
+23
+
+632.421.0
+
+24
+
+Tariffe doganali
