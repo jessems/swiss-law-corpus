@@ -4,8 +4,8 @@ sr: "170.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498"
 title: "Verordnung vom 30. Dezember 1958 zum Verantwortlichkeitsgesetz"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ zum Verantwortlichkeitsgesetz1
 
 170.321
 
-vom 30. Dezember 1958 (Stand am 19. Dezember 2000)
+vom 30. Dezember 1958 (Stand am 18. September 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Verantwortlichkeitsgesetzes
 (im folgenden Gesetz genannt)2
-und Artikel 4 des Bundesgesetzes vom 4. Oktober 19743 über Massnahmen
-zur Verbesserung des Bundeshaushaltes,4
+und Artikel 4 des Bundesgesetzes vom 4. Oktober 19743
+über Massnahmen zur Verbesserung des Bundeshaushaltes,4
 verordnet:
 
 I. Haftung für Schaden
@@ -43,15 +43,15 @@ Sachverhalt ereignet hat.7
 
 AS 1958 1421
 1
-Fassung gemäss Ziff. I der V vom 12. Febr. 1986, in Kraft seit 1. April 1986 (AS 1986
-354).
+Fassung gemäss Ziff. I der V vom 12. Febr. 1986, in Kraft seit 1. April 1986
+(AS 1986 354).
 2
 SR 170.32
 3
 SR 611.010
 4
-Fassung gemäss Ziff. I der V vom 12. Febr. 1986, in Kraft seit 1. April 1986 (AS 1986
-354).
+Fassung gemäss Ziff. I der V vom 12. Febr. 1986, in Kraft seit 1. April 1986
+(AS 1986 354).
 5
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
@@ -69,14 +69,12 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 
 Amtseid und Verantwortlichkeit
 
-2 Die
+2 Die Eidgenössische Zollverwaltung ist in ihrem Geschäftsbereich zuständig für
 
-Eidgenössische Zollverwaltung ist in ihrem Geschäftsbereich zuständig für
 Verfügungen über Ansprüche unter 10 000 Franken.
+3 Verfügungen nach Artikel 10 Absatz 1 und Artikel 19 Absatz 3 des Gesetzes un-
 
-3 Verfügungen nach Artikel 10 Absatz 1 und Artikel 19 Absatz 3 des Gesetzes
-unterliegen der Beschwerde an die Rekurskommission für die Staatshaftung.8
-
+terliegen der Beschwerde an die Rekurskommission für die Staatshaftung.8
 Art. 3
 1 Zu Begehren auf Schadenersatz und Genugtuung gegen den Bund aus der Amtstä-
 
@@ -85,20 +83,18 @@ hat der Bundesrat innert drei Monaten seit der Geltendmachung schriftlich Stellu
 zu nehmen (Art. 10 Abs. 2 des Gesetzes); das Eidgenössische Finanzdepartement bereitet die Stellungnahme vor.9
 1bis Sofern der Bundesrat einen Anspruch nur teilweise anerkennt, hat er genau anzugeben, in welchem Umfange das Begehren anerkannt wird.10
 2 Mit der Stellungnahme ist dem Ansprecher, dessen Begehren ganz oder teilweise
-
 abgelehnt wird, mitzuteilen, dass die Frist zur Einreichung einer Klage beim Bundesgericht bei Folge der Verwirkung sechs Monate seit Empfang der Stellungnahme
 beträgt (Art. 20 Abs. 3 des Gesetzes).
+
 Art. 411
 Sobald ein Begehren auf Schadenersatz oder Genugtuung gegen den Bund eingegangen ist, hat die nach Artikel 2 oder 3 Absatz 1 zuständige Behörde dem Beamten,
 auf den ein Rückgriff in Frage kommen kann, von diesem Begehren sofort Kenntnis
 zu geben.
 Art. 512
-1 Über den Rückgriff auf einen Beamten (Art. 7 des Gesetzes) und über die Haftung
+1 Über den Rückgriff auf einen Angestellten (Art. 7 des Gesetzes) und über die Haf-
 
-eines Beamten für einen Schaden (Art. 8 des Gesetzes) erlassen die nach dem Beamtengesetz13 und den ergänzenden Erlassen zuständigen Behörden eine Verfügung.
-2 Die Verfügung unterliegt der Beschwerde an die Eidgenössische Personalrekurs-
-
-kommission.
+tung eines Angestellten für einen Schaden (Art. 8 des Gesetzes) erlässt die nach dem
+Bundespersonalgesetz vom 24. März 200013 (BPG) und den Ausführungsbestimmungen zuständige Stelle eine Verfügung.14
 8
 9
 
@@ -109,6 +105,7 @@ kommission.
 12
 
 13
+14
 
 2
 
@@ -126,67 +123,66 @@ Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. 
 Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
 (SR 173.51).
-SR 172.221.10
+SR 172.220.1
+Fassung gemäss Anhang Ziff. II 2 der Inkraftsetzungsverordnung BPG für
+die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2).
 
 V zum Verantwortlichkeitsgesetz
 
 170.321
 
-3 Über die Erhebung der verwaltungsrechtlichen Klage für streitige Schadenersatzansprüche des Bundes im Sinne von Artikel 8 des Gesetzes gegen Personen im Sinne
+2 Die Verfügung unterliegt der Beschwerde an die Eidgenössische Personalrekurs-
+
+kommission.
+3 Über die Erhebung der verwaltungsrechtlichen Klage für streitige Schadenersatzan-
+
+sprüche des Bundes im Sinne von Artikel 8 des Gesetzes gegen Personen im Sinne
 von Artikel 1 Absatz 1 Buchstaben a–c des Gesetzes und für streitige Regressansprüche des Bundes im Sinne von Artikel 7 des Gesetzes gegen solche Personen befindet die Behörde, welcher die Person angehört oder angehörte.
+4 Soll ein Angestellter belangt werden, so ist ihm dies schriftlich und unter Angabe
 
-4
-
-Soll der Beamte belangt werden, so ist ihm dies schriftlich und unter Angabe der
-Gründe mitzuteilen. Dem Beamten ist Einsicht in die Akten zu gewähren. Ferner ist
-ihm eine angemessene Frist zur schriftlichen Stellungnahme anzusetzen.
+der Gründe mitzuteilen. Dem Angestellten ist Einsicht in die Akten zu gewähren.
+Ferner ist ihm eine angemessene Frist zur schriftlichen Stellungnahme anzusetzen.15
 Art. 6
 1 In den Verfahren nach Artikel 10 Absatz 2 des Gesetzes wird der Bund vor dem
 
-Bundesgericht durch das Eidgenössische Finanzdepartement vertreten.14
+Bundesgericht durch das Eidgenössische Finanzdepartement vertreten.16
 2 In besonderen Fällen kann der Bund im Einvernehmen mit dem Eidgenössischen
 
-Finanzdepartement durch eine andere Behörde vertreten werden.15
-3 ...16
+Finanzdepartement durch eine andere Behörde vertreten werden.17
+3 ...18
 
 II. Strafrechtliche Verantwortlichkeit
-Art. 7
-1 Der Entscheid über die Ermächtigung zur Strafverfolgung von Beamten (Art. 15
+Art. 719
+1 Zuständig zum Entscheid über die Ermächtigung zur Strafverfolgung (Art. 15 des
 
-des Gesetzes) wird für Beamte, die unterhalb der Überklasse nach Beamtengesetz
-vom 30. Juni 192717 eingereiht sind, an die Bundesanwaltschaft delegiert. Diese holt
+Gesetzes) von Angestellten, die in Artikel 2 Absatz 1 der Bundespersonalverordnung
+vom 3. Juli 200120 (BPV) nicht erwähnt sind, ist die Bundesanwaltschaft. Diese holt
 vor dem Entscheid die Stellungnahme der Amtsleitung oder der entsprechenden
 Oberbehörde ein. Die Bundesanwaltschaft stellt dem Eidgenössischen Justiz- und
 Polizeidepartement Antrag, wenn:
 
-14
-
 15
-
 16
+
 17
+
 18
+19
+20
 
 a.
 
-in der Überklasse eingereihte Chefbeamte betroffen sind;
+Angestellte nach Artikel 2 Absatz 1 BPV betroffen sind;
 
 b.
 
-Personen nach Artikel 1 Absatz 1 Buchstaben d und f des Gesetzes betroffen
-sind;
+Personen nach Artikel 1 Buchstaben d und f des Gesetzes betroffen sind;
 
 c.
 
 das Ermittlungsverfahren durch die Bundesanwaltschaft durchgeführt werden soll;
-
-d.
-
-die Ermächtigung verweigert werden soll;
-
-e.
-
-es die besondere Bedeutung des Falles erfordert.18
+Fassung gemäss Anhang Ziff. II 2 der Inkraftsetzungsverordnung BPG für
+die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2).
 Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 üner Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
 (SR 173.51)
@@ -194,25 +190,31 @@ Fassung gemäss Anhang Ziff. 2 der V vom 3. Febr. 1993 üner Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
 (SR 173.51)
 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2847).
-SR 172.221.10
-Fassung gemäss Anhang Ziff. II 4 der Organisationsverordnung EJPD vom 17. Nov.
-1999, in Kraft seit 1. Jan. 2000 (SR 172.213.1).
+Fassung gemäss Anhang Ziff. II 2 der Inkraftsetzungsverordnung BPG für
+die Bundesverwaltung vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.111.2).
+SR 172.220.111.3
 
 3
 
 170.321
 
+d.
+
+die Ermächtigung verweigert werden soll;
+
+e.
+
+es die besondere Bedeutung des Falles erfordert.
+
 Amtseid und Verantwortlichkeit
 
-2 Wenn bei einem politischen Delikt eines Beamten der Bundesrat gemäss Artikel
+2 Wenn bei einem politischen Delikt eines Angestellten der Bundesrat nach Arti-
 
-105 des Bundesstrafrechtspflegegesetzes19 die Strafverfolgung beschliesst, so gilt
-auch die Ermächtigung des Eidgenössischen Justiz- und Polizeidepartements nach
-Verantwortlichkeitsgesetz als erteilt.
-Art. 7a20
+kel 105 des Bundesstrafrechtspflegegesetzes vom 15. Juni 193421 die Strafverfolgung beschliesst, so gilt auch die Ermächtigung des Eidgenössischen Justiz- und Polizeidepartements nach Verantwortlichkeitsgesetz als erteilt.
+Art. 7a22
 Wer mutwillig ein Verfahren nach Artikel 7 veranlasst hat, kann verpflichtet werden,
 die dem Bund erwachsenen Kosten ganz oder teilweise zu ersetzen. Für die Festsetzung der Kosten gilt sinngemäss Artikel 13 der Verordnung vom 10. September
-196921 über Kosten und Entschädigungen im Verwaltungsverfahren.
+196923 über Kosten und Entschädigungen im Verwaltungsverfahren.
 
 III. Schlussbestimmungen
 Art. 8
@@ -221,38 +223,38 @@ Art. 8
 
 insbesondere:
 
-19
-20
 21
 22
 23
 24
 25
+26
+27
 
 4
 
 a.
 
-die Artikel 21, 23 Absatz 3 und 36 Absatz 5 der Verordnung vom 26. September 195222 über das Dienstverhältnis der Beamten der allgemeinen Bundesverwaltung (Beamtenordnung I);
+die Artikel 21, 23 Absatz 3 und 36 Absatz 5 der Verordnung vom 26. September 195224 über das Dienstverhältnis der Beamten der allgemeinen Bundesverwaltung (Beamtenordnung I);
 
 b.
 
-die Artikel 17, 18 Absatz 3 und 29 Absatz 4 der Verordnung vom 26. September 195223 über das Dienstverhältnis der Beamten der Schweizerischen
+die Artikel 17, 18 Absatz 3 und 29 Absatz 4 der Verordnung vom 26. September 195225 über das Dienstverhältnis der Beamten der Schweizerischen
 Bundesbahnen (Beamtenordnung II);
 
 c.
 
 die Artikel 28, 29, 32 Absatz 2 und 41 der Verordnung vom 26. September
-195224 über das Dienstverhältnis der Angestellten der allgemeinen Bundesverwaltung (Angestelltenordnung);
+195226 über das Dienstverhältnis der Angestellten der allgemeinen Bundesverwaltung (Angestelltenordnung);
 
 d.
 
 die Artikel 29, 30, 33 Absatz 2 und 42 der Verordnung vom 28. Dezember
-195025 über das Dienstverhältnis der Arbeiter der allgemeinen Bundesverwaltung (Arbeiterordnung).
+195027 über das Dienstverhältnis der Arbeiter der allgemeinen Bundesverwaltung (Arbeiterordnung).
 
 SR 312.0
-Eingefügt durch Ziff. I der V vom 12. Febr. 1986, in Kraft seit 1. April 1986 (AS 1986
-354).
+Eingefügt durch Ziff. I der V vom 12. Febr. 1986, in Kraft seit 1. April 1986
+(AS 1986 354).
 SR 172.041.0
 [AS 1952 659 822, 1956 776, 1958 239. AS 1959 1103 Art. 83 Abs. 1]
 [AS 1952 700 822, 1956 779, 1958 240. AS 1959 1147 Art. 71 Abs. 1]
