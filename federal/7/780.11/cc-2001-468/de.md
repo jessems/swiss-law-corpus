@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Verordnung vom 31. Oktober 2001 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040501-de-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Post- und Fernmeldeverkehrs
 780.11
 
 (VÜPF)
-vom 31. Oktober 2001 (Stand am 20. April 2004)
+vom 31. Oktober 2001 (Stand am 13. Juli 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17 des Bundesgesetzes vom 6. Oktober 20001 betreffend die
@@ -151,12 +151,15 @@ Post- und Fernmeldeverkehr - V
 
 o.
 
-Art. 3
-
 780.11
 
 IMEI-Nummer: Internationale Nummer zur Identifizierung eines Gerätes der
-Mobiltelefonie (International Mobile Equipment Identity).
+Mobiltelefonie (International Mobile Equipment Identity);
+
+p.3 Prepaid-SIM-Karte: SIM-Karte, bei welcher die Kundenbeziehung für
+Mobiltelefone nicht über ein Abonnementsverhältnis aufgenommen wird.
+Art. 3
+
 Dienst
 
 1 Der Dienst ist dem Eidgenössischen Departement für Umwelt, Verkehr, Energie
@@ -217,6 +220,11 @@ zusätzlichen Vorkehren zum Schutz der Persönlichkeit umgehend, schriftlich mit
 
 3
 
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3383).
+
+3
+
 780.11
 
 Überwachung
@@ -271,14 +279,14 @@ Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-19933 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Verordnung vom 23. Februar 20004 über die Informatik und Telekommunikation in der
+19934 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Verordnung vom 23. Februar 20005 über die Informatik und Telekommunikation in der
 Bundesverwaltung.
 2 Die Anbieterinnen von Post- oder Fernmeldediensten folgen den Anweisungen des
 
 Dienstes für die Datensicherheit bezüglich der Übertragung der Überwachungsdaten.
 
-3
 4
+5
 
 4
 
@@ -301,7 +309,7 @@ Einstellung der Überwachung.
 2 Er vernichtet die Daten aus der Geschäftskontrolle ein Jahr nach Einstellung der
 
 Überwachung.
-3 Der Artikel 962 des Obligationenrechts5 und die Gesetzgebung über die Archivie-
+3 Der Artikel 962 des Obligationenrechts6 und die Gesetzgebung über die Archivie-
 
 rung bleiben vorbehalten.
 
@@ -356,7 +364,7 @@ Art. 12
 
 Folgende Überwachungstypen können angeordnet werden:
 
-5
+6
 
 a.
 
@@ -676,7 +684,27 @@ Verfügung stehen.
 5 Die Anbieterinnen von Fernmeldediensten übernehmen die Kosten der Infrastruk-
 
 tur, die sie für die Behandlung der Auskunftsgesuche brauchen; der Dienst übernimmt die Installations- und Betriebskosten für das Vermittlungssystem.
+Art. 19a7
+
+Erfassung von Personendaten beim Verkauf
+von Prepaid-SIM-Karten
+
+Die Anbieterinnen von Fernmeldediensten müssen sicherstellen, dass beim Verkauf
+von Prepaid-SIM-Karten die Personalien der Kundinnen und Kunden (Name, Vorname, Adresse, Geburtsdatum) anhand eines gültigen Reisepasses, einer Identitätskarte oder eines anderen für den Grenzübertritt in die Schweiz zulässigen Reisedokumentes erfasst werden. Ausserdem sind die Art des Ausweises und die
+Ausweisnummer zu erfassen.
+
+7
+
+10
+
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3383).
+
+Post- und Fernmeldeverkehr - V
+
 Art. 20
+
+780.11
 
 Benützung des Vermittlungssystems
 
@@ -686,9 +714,6 @@ für die Benutzung des Vermittlungssystems vorgesehen sind.
 2 Der Dienst erteilt die Zugriffsbewilligungen an diese Personen, wenn eine genü-
 
 gende Benutzungsfrequenz zu erwarten ist:
-
-10
-
 a.
 
 zur Bestimmung der zu überwachenden Anschlüsse und Personen;
@@ -701,11 +726,7 @@ c.
 
 zur Erledigung von Verwaltungsstrafsachen.
 
-Post- und Fernmeldeverkehr - V
-
 Art. 21
-
-780.11
 
 Protokollierung
 
@@ -756,6 +777,11 @@ BÜPF unterstehen: einen Vermerk über diese Besonderheit;
 e
 
 die Straftat, die mit der Überwachung aufgeklärt werden soll;
+11
+
+780.11
+
+Überwachung
 
 f.
 
@@ -769,12 +795,6 @@ die angeordneten Überwachungstypen, inklusiv:
 3. die Bewilligung einer Direktschaltung,
 4. die Anträge von zusätzlichen Vorkehren zum Schutz nicht beteiligter
 Benützerinnen und Benützer;
-
-11
-
-780.11
-
-Überwachung
 
 h.
 
@@ -826,22 +846,23 @@ Internet-Anbieterin für Kunden betriebene Mailbox ausgehenden E-Mails
 (Echtzeit-Überwachung):
 1. das Datum und die Zeit des Versands von der Mailbox,
 2. den Inhalt,
-3. die Kopf-Informationen,
-4. die Anhänge;
+
+Post- und Fernmeldeverkehr - V
+
+3.
+4.
+
+780.11
+
+die Kopf-Informationen,
+die Anhänge;
 
 e.
 
 die Bereitstellung und die simultane oder periodische Übertragung von Listen, mit den folgenden Kommunikationsparametern aus der Echtzeit-Überwachung der E-Mails, die von einer E-Mail-Adresse über die von der Internet-Anbieterin für Kunden betriebene E-Mail-Einrichtung versandt wurden:
 1. das Datum und die Zeit des Versandes,
 2. die Umschlaginformationen gemäss SMTP-Protokoll,
-
-Post- und Fernmeldeverkehr - V
-
-3.
-
-780.11
-
-die IP-Adresse des Senders oder der sendenden und empfangenden
+3. die IP-Adresse des Senders oder der sendenden und empfangenden
 E-Mail-Einrichtung;
 
 f.
@@ -888,7 +909,12 @@ die technischen und organisatorischen Massnahmen für die Durchführung
 der Überwachung, wenn nötig im Einvernehmen mit der anordnenden
 Behörde;
 
+13
+
+780.11
 b.
+
+Überwachung
 
 die zu verwendenden Datenträger, die Art und Weise der Echtzeitübermittlung und die zulässigen Datenformate nach Anhörung der Internet-Anbieterin.
 
@@ -898,13 +924,6 @@ von Berufsgeheimnisträgerinnen und –trägern betrifft, ohne dass spezielle Vo
 Dienst den E-Mail-Verkehr auf und benachrichtigt die Genehmigungsbehörde.
 3 Die Internet-Anbieterinnen melden dem Dienst die Ausführung der angeordneten
 Massnahmen.
-
-13
-
-780.11
-
-Überwachung
-
 4 Ist infolge technischer oder anderer Pannen eine Internet-Anbieterin vorüberge-
 
 hend nicht in der Lage, ihre Pflichten bei Echtzeit-Überwachungen oder zum Vollzug neuer Überwachungsanordnungen wahrzunehmen, muss sie es dem Dienst
@@ -944,16 +963,19 @@ Auskünfte über Internet-Teilnehmerinnen und -Teilnehmer
 zuständige Internet-Anbieterin meldet dem Dienst auf Anfrage folgende
 
 Daten:
+a.
 
 14
 
-a.
-
 bei fest zugeteilten IP-Adressen: die Art des Anschlusses und das Datum der
 Inbetriebsetzung, den Namen, die Adresse und, sofern bekannt, den Beruf
+
+Post- und Fernmeldeverkehr - V
+
+780.11
+
 der Teilnehmerin oder des Teilnehmers, sowie weitere IP-Adressen, die die
 Internet-Anbieterin dieser zugeteilt hat;
-
 b.
 
 bei EDV-Systemen: sofern verfügbar, zusätzlich die Domainnamen und weitere Adressierungselemente unter denen diese der Internet-Anbieterin
@@ -964,10 +986,6 @@ c.
 bei E-Mail-Adressen, sofern sie auf zur Nutzung durch Kunden bestimmten
 E-Mail-Einrichtungen der Internet-Anbieter eingerichtet sind: soweit diese
 Daten bekannt sind, den Namen, die Adresse und den Beruf der Teilnehmerin oder des Teilnehmers.
-
-Post- und Fernmeldeverkehr - V
-
-780.11
 
 2 Der Dienst sucht über die öffentlich zugänglichen Datenbanken die zuständige
 
@@ -1005,7 +1023,19 @@ Art. 30
 
 Gebühren und Entschädigungen
 
-1-2 ...6
+1–2 ...8
+
+8
+
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und
+Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
+
+15
+
+780.11
+
+Überwachung
+
 3 Die anordnende Behörde kann vom Dienst verlangen, dass er ihr die zu erwarten-
 
 den Kosten für eine bestimmte Überwachung mitteilt.
@@ -1019,17 +1049,6 @@ Rechnung für die gesamten erbrachten Dienstleistungen.
 2 Die Anbieterinnen von Post- oder Fernmeldediensten übermitteln dem Dienst ihre
 
 Abrechnungen spätestens zwei Monate nach Abschluss der Überwachung.
-
-6
-
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
-
-15
-
-780.11
-
-Überwachung
-
 Art. 32
 
 Rechtsschutz
@@ -1064,12 +1083,15 @@ Absatz 2 erwähnt sind;
 
 e.
 
-...7
+...9
 
-1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzel-
-
-heiten der einzelnen Überwachungstypen.8
+1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzelheiten der einzelnen Überwachungstypen.10
 2 Er legt Form und Inhalt folgender Formulare fest:
+
+9
+10
+
+16
 
 a.
 
@@ -1086,6 +1108,13 @@ c.
 die durch die Behörden nach Artikel 14 Absatz 2 BÜPF zu verwendenden
 Formulare, um vom Dienst die Auskünfte nach den Artikeln 22 und 27 einzuholen.
 
+Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+
+Post- und Fernmeldeverkehr - V
+
+780.11
+
 3 Das Departement räumt den Anbieterinnen von Post- und Fernmeldediensten beim
 
 Erlass von technischen Vorschriften angemessene Übergangsfristen für die Umsetzung ein.
@@ -1093,28 +1122,13 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 19979 über den Dienst für die Überwachung des
+Die Verordnung vom 1. Dezember 199711 über den Dienst für die Überwachung des
 Post- und Fernmeldeverkehrs wird aufgehoben.
-
-7
-8
-9
-
-16
-
-Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-[AS 1997 3022]
-
-Post- und Fernmeldeverkehr - V
-
 Art. 35
-
-780.11
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199710 über Fernmeldedienste wird wie folgt
+Die Verordnung vom 6. Oktober 199712 über Fernmeldedienste wird wie folgt
 geändert:
 Art. 50 Abs. 1
 ...
@@ -1145,25 +1159,14 @@ von Anbieterinnen, die diese Daten schon zwischen dem 1. April 2003 und dem
 Mehrkosten werden nicht auf die anordnenden Behörden überwälzt. Es kann mit
 einer Anbieterin einen späteren Beginn der Datenübertragung vereinbaren. Dieser
 richtet sich nach den technischen Möglichkeiten der Anbieterin und kann spätestens
-auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.11
-5 Die Internet-Anbieterinnen übertragen vom 1. April 2003 an die Daten aus jeder
-
-Überwachung dem Dienst. Vorher müssen sie die Auskünfte nach Artikel 14 BÜPF
-erteilen und vorhandene Verkehrsdaten des E-Mail-Verkehrs übermitteln.
-6 ...12
-
-Art. 37
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-10
+auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.13
 11
 12
+13
 
+[AS 1997 3022]
 [AS 1997 2833, 2000 1044. AS 2001 2759 Art. 83]
 Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
 
 17
 
@@ -1171,10 +1174,50 @@ Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschä
 
 Überwachung
 
-Anhang13
+5 Die Internet-Anbieterinnen übertragen vom 1. April 2003 an die Daten aus jeder
 
-13
+Überwachung dem Dienst. Vorher müssen sie die Auskünfte nach Artikel 14 BÜPF
+erteilen und vorhandene Verkehrsdaten des E-Mail-Verkehrs übermitteln.
+6 ...14
+
+Art. 36a15
+
+Übergangsbestimmung zur Änderung vom 23. Juni 2004
+
+Anbieterinnen von Fernmeldediensten müssen von ihren Kundinnen und Kunden,
+deren Prepaid-SIM-Karte nach dem 1. November 2002 in Betrieb genommen worden ist, bis zum 31. Oktober 2004 die Daten nach Artikel 19a erfassen. Nach Ablauf
+dieser Frist sind die Nummern der nicht registrierten Kundinnen und Kunden ausser
+Betrieb zu nehmen.
+Art. 37
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+14
+15
 
 18
 
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und
+Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3383).
+
+Post- und Fernmeldeverkehr - V
+
+780.11
+Anhang16
+
+16
+
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und
+Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
+
+19
+
+780.11
+
+20
+
+Überwachung
