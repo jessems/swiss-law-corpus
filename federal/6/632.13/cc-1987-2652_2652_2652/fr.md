@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20020101-fr-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20030401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 11 décembre 2001)
+du 4 novembre 1987 (Etat le 25 mars 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2, al. 2, de la loi du 9 octobre 19861 sur le tarif des douanes,
@@ -355,9 +355,9 @@ de tare
 1 1702.6010
 10 1702.6021
 5 1702.6022/6028
-1 1702.9011/9029
+1 1702.9011/9028
 10 1702.9031
-10 1702.9032/9039
+10 1702.9032/9038
 5 1703.1010/1704.9093
 1 1803.1000/2000
 

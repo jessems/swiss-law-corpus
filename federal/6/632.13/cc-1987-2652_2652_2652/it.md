@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordinanza del 4 novembre 1987 sulla tara"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20020101-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza
 sulla tara
-del 4 novembre 1987 (Stato 11 dicembre 2001)
+del 4 novembre 1987 (Stato 25 marzo 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 2 della legge del 9 ottobre 19861
@@ -27,8 +27,8 @@ Definizioni
 1 Il peso lordo (massa lorda) è costituito dal peso effettivo (massa netta) della merce
 
 e da quello degli imballaggi, della riempitura e dei supporti sui quali la merce è presentata.2
-2 Il peso netto risulta dal peso effettivo (massa netta) della merce, dal peso dei supporti e da quello degli involucri immediati. Non è compreso il peso degli imballaggi
-il cui unico o precipuo scopo è di proteggere la merce durante il trasporto.3
+2 Il peso netto risulta dal peso effettivo (massa netta) della merce, dal peso dei
+supporti e da quello degli involucri immediati. Non è compreso il peso degli imballaggi il cui unico o precipuo scopo è di proteggere la merce durante il trasporto.3
 3 È reputata tara la differenza tra il peso lordo e il peso netto.
 4 La tara addizionale è il supplemento di peso in per cento del peso netto (aliquota di
 
@@ -52,14 +52,14 @@ RU 1987 2652
 1
 RS 632.10
 2
-Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-2981).
+Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2981).
 3
-Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-2981).
+Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2981).
 4
-Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-2981).
+Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2981).
 
 1
 
@@ -82,7 +82,8 @@ b.
 le merci importate nel traffico viaggiatori in piccole quantità.
 
 2 I seguenti invii possono essere sdoganati secondo il peso netto o il peso effettivo,
-senza la tara addizionale, anche se sono sottoposti al controllo doganale col loro imballaggio:
+senza la tara addizionale, anche se sono sottoposti al controllo doganale col loro
+imballaggio:
 
 a.
 
@@ -127,17 +128,18 @@ Aliquote di tara
 1 Le aliquote di tara addizionale, espresse in per cento del peso netto, sono indicate
 
 nell’allegato.
-2 Il Dipartimento federale delle finanze può modificare le aliquote di tara o completare l’allegato qualora si rivelasse necessario in seguito a cambiamenti nel modo dell’imballaggio delle merci oppure per evitare abusi e ingiustizie.
+2 Il Dipartimento federale delle finanze può modificare le aliquote di tara o completare l’allegato qualora si rivelasse necessario in seguito a cambiamenti nel modo
+dell’imballaggio delle merci oppure per evitare abusi e ingiustizie.
 
 5
 6
 
 2
 
-Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-2981).
-Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-2981).
+Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2981).
+Nuovo testo giusta il n. I dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2981).
 
 Ordinanza sulla tara
 
@@ -430,8 +432,8 @@ di tara
 1
 5
 
-Nuovo testo giusta il n. II dell'O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-2981).
+Nuovo testo giusta il n. II dell’O del 17 ott. 2001 (RU 2001 2981). Aggiornato dal n. 2
+dell'all. all'O del 26 feb. 2003, in vigore dal 1° apr. 2003 (RU 2003 529).
 
 4
 5
@@ -454,9 +456,9 @@ Voce di tariffa
 1702.6010
 1702.6021
 1702.6022/6028
-1702.9011/9029
+1702.9011/9028
 1702.9031
-1702.9032/9039
+1702.9032/9038
 1703.1010/1704.9093
 1803.1000/2000
 1805.0000/1901.1011
@@ -2250,7 +2252,7 @@ Di pietre naturali = 0%; altri = 5 %
 Prodotti delle voci 6911.1010 – 6914.9099, in carri completi, in compartimenti di carri,
 in contenitori, impacchettati, collocati alla rinfusa nella paglia o in lana di legno oppure
 imballati in scatole di 12: tara add. 5 % della massa lorda.
-Prodotti delle voci 7010.1000/9030, 7010.9092/9099, 7013.1000/9900, 7014.0000 et
+Prodotti delle voci 7010.1000/9030, 7010.9092/9099, 7013.1000/9900, 7014.0000 e
 7017.1000/9000, in carri completi, in compartimenti di carri, in contenitori,
 impacchettati, collocati alla rinfusa nella paglia o in lana di legno oppure imballati in
 scatole di 12: tara add. 5 % della massa lorda.
