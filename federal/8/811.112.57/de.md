@@ -4,8 +4,8 @@ sr: "811.112.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/386"
 title: "Verordnung vom 4. Oktober 2001 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Teilstudienganges Pharmazeutische Wissenschaften an der Universität Freiburg"
 lang: "de"
-version: "2001-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/386/20011004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-386-20011004-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/386/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-386-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Erprobung eines besonderen Ausbildungs- und
 Prüfungsmodells des Teilstudienganges Pharmazeutische
 Wissenschaften an der Universität Freiburg
-vom 4. Oktober 2001 (Stand am 6. November 2001)
+vom 4. Oktober 2001 (Stand am 23. September 2003)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung vom
@@ -38,7 +38,9 @@ Geltungsbereich
 zie der Universität und umfasst die ersten beiden Studienjahre (Grundstudium) des
 gesamthaft fünfjährigen Studienganges in Pharmazeutischen Wissenschaften und
 des eidgenössischen Diploms für Apothekerinnen und Apotheker.
-2 Soweit diese Verordnung nicht davon abweicht, gelten die Bestimmungen der
+2 Soweit diese Verordnung nicht davon abweicht, gelten
+
+die Bestimmungen der
 
 AMV.
 
@@ -77,7 +79,8 @@ Art. 5
 
 Information der Studierenden
 
-Die Universität gibt den Studierenden zu Beginn des Studienjahres schriftlich bekannt:
+Die Universität gibt den Studierenden zu Beginn des Studienjahres schriftlich
+bekannt:
 a.
 
 die für die Prüfungen massgebenden Lerninhalte;
@@ -116,7 +119,6 @@ den Anforderungen nach Absatz 1 nicht genügen.
 3 Der Leitende Ausschuss entscheidet über die Prüfungszulassung oder den Entzug
 
 einer bereits erteilten Zulassungsbewilligung.
-
 Art. 7
 
 Examinatorinnen und Examinatoren; Bewertung
@@ -124,20 +126,21 @@ Examinatorinnen und Examinatoren; Bewertung
 1 Als Examinatorinnen und Examinatoren werden Personen beigezogen, die an der
 
 Lehre im Rahmen des Modells mitgewirkt haben. Der Leitende Ausschuss bezeichnet die Examinatorinnen und Examinatoren auf Vorschlag der Universität.
-2 Für die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein
+2 Für die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein Exa-
 
-Examinator allein verantwortlich. Mündliche und praktische Prüfungen werden von
+minator allein verantwortlich. Mündliche und praktische Prüfungen werden von
 zwei Examinatorinnen oder Examinatoren abgenommen und bewertet.
-3 Bei mündlichen Prüfungen ist zusätzlich eine Prüfungsvorsitzende oder ein Prü-
 
-fungsvorsitzender (Ortspräsident/in, Stellvertreter/in) anwesend. Praktische Prüfun2
+2
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des
 Teilstudienganges Pharmazeutische Wissenschaften an der Universität Freiburg
 
 811.112.57
 
-gen werden nach Möglichkeit von einer oder einem Prüfungsvorsitzenden beaufsichtigt.
+3 Bei mündlichen Prüfungen ist zusätzlich eine Prüfungsvorsitzende oder ein Prü-
+
+fungsvorsitzender (Ortspräsident/in, Stellvertreter/in) anwesend. Praktische Prüfungen werden nach Möglichkeit von einer oder einem Prüfungsvorsitzenden beaufsichtigt.
 Art. 8
 
 Notengebung
@@ -147,17 +150,18 @@ Art. 9
 
 Bekanntgabe der Prüfungsresultate
 
-1 Die Universität teilt der Ortspräsidentin oder dem Ortspräsidenten die Prüfungsre-
+1 Die Universität teilt der Ortspräsidentin oder dem Ortspräsidenten die Prüfungs-
 
-sultate mit.
+resultate mit.
 2 Die Ortspräsidentin oder der Ortspräsident teilt das Ergebnis jeder Gesamtprüfung
-den Studierenden mittels Verfügung mit.
 
+den Studierenden mittels Verfügung mit.
 Art. 10
 
 Promotion
 
-Wer die Gesamtprüfung des jeweiligen Studienjahres bestanden hat, wird zum nächsten Studienjahr zugelassen.
+Wer die Gesamtprüfung des jeweiligen Studienjahres bestanden hat, wird zum
+nächsten Studienjahr zugelassen.
 Art. 11
 
 Endgültiger Ausschluss
@@ -169,13 +173,15 @@ Art. 12
 
 Inhalt und Zulassung
 
-1 Nach dem ersten Studienjahr wird die erste, nach dem zweiten Studienjahr die
+1 Die erste und die zweite Vorprüfung finden während und/oder am Ende des ent-
 
-zweite Vordiplomprüfung durchgeführt.
+sprechenden Studienjahres statt.2
 2 Die erste und die zweite Vordiplomprüfung umfassen je vier Einzelprüfungen, die
 
 aus einer oder mehreren Teilprüfungen bestehen.
 3 Zur zweiten Vordiplomprüfung wird zugelassen, wer:
+
+2
 
 a.
 
@@ -185,21 +191,25 @@ b.
 
 eine Famulatur von mindestens sechs Wochen Dauer absolviert hat.
 
+Fassung gemäss Anhang Ziff. 3 der V des EDI vom 3. Sept. 2003 über die Erprobung
+eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang
+Pharmazeutische Wissenschaften der Abteilung Pharmazie der Universität Genf und
+für das eidgenössische Diplom für Apothekerinnen und Apotheker (SR 811.112.55).
+
+3
+
+811.112.57
+
 Art. 13
+
+Medizinalpersonen
 
 Ergebnis und Wiederholung
 
 1 Für jede Einzelprüfung wird eine Hauptnote erteilt, berechnet aus dem gewichteten
 
 Mittel der Teilnoten für die darin enthaltenen Teilprüfungen und auf eine halbe Note
-gerundet.
-
-3
-
-811.112.57
-
-Medizinalpersonen
-
+gerundet. Die Teilprüfungen können in Schritten von Zehntelsnoten bewertet werden.3
 2 Die erste und die zweite Vordiplomprüfung sind nicht bestanden, wenn mehr als
 
 zwei Hauptnoten unter 4 oder eine Hauptnote unter 3 liegt.
@@ -215,7 +225,7 @@ Art. 15
 
 Entschädigung für Freipraktizierende
 
-Freipraktizierende Apothekerinnen und Apotheker erhalten auf die Entschädigungen, die in der Verordnung vom 12. November 19842 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen
+Freipraktizierende Apothekerinnen und Apotheker erhalten auf die Entschädigungen, die in der Verordnung vom 12. November 19844 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen
 Zuschlag von 200 Prozent.
 
 6. Abschnitt: Schlussbestimmungen
@@ -241,6 +251,23 @@ zweiten Studienjahres ab 2002/2003.
 
 durchgeführt, wenn im selben Jahr parallel dazu die entsprechende Prüfung nach
 dem Modell durchgeführt wird.
+3
+
+4
+
+4
+
+Fassung gemäss Anhang Ziff. 3 der V des EDI vom 3. Sept. 2003 über die Erprobung
+eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang
+Pharmazeutische Wissenschaften der Abteilung Pharmazie der Universität Genf und
+für das eidgenössische Diplom für Apothekerinnen und Apotheker (SR 811.112.55).
+SR 811.112.11
+
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des
+Teilstudienganges Pharmazeutische Wissenschaften an der Universität Freiburg
+
+811.112.57
+
 3 Die Prüfungen nach bisherigem Recht werden letztmals wie folgt durchgeführt:
 
 a.
@@ -258,19 +285,7 @@ pharmazeutische Grundfächerprüfung
 4 Über die Studienfortsetzung nach dem Modell entscheidet der Leitende Ausschuss
 
 auf Vorschlag der Universität.
-
-2
-
-4
-
-SR 811.112.11
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des
-Teilstudienganges Pharmazeutische Wissenschaften an der Universität Freiburg
-
 Art. 19
-
-811.112.57
 
 Inkrafttreten
 

@@ -4,8 +4,8 @@ sr: "811.112.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/386"
 title: "Ordonnance du 4 octobre 2001 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens pour le premier cycle d'études en sciences pharmaceutiques à l'Université de Fribourg"
 lang: "fr"
-version: "2001-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/386/20011004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-386-20011004-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/386/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-386-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur l’expérimentation d’un modèle spécial d’enseignement
 et d’examens pour le premier cycle d’études en sciences
 pharmaceutiques à l’Université de Fribourg
-du 4 octobre 2001 (Etat le 6 novembre 2001)
+du 4 octobre 2001 (Etat le 23 septembre 2003)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant
@@ -128,9 +128,7 @@ dans le cadre du modèle. Ils sont nommés par le Comité directeur, sur proposi
 l’Université.
 2 Les épreuve écrites sont évaluées par un seul examinateur. Les épreuves orales et
 les épreuves pratiques sont dirigées et évaluées par deux examinateurs.
-3 Le
-
-président de la commission d’examens (président local ou suppléant du
+3 Le président de la commission d’examens (président local ou suppléant du
 président local) assiste aux examens oraux. Les épreuves pratiques sont, si possible,
 supervisées par le président de la commission d’examens.
 
@@ -174,13 +172,15 @@ Art. 12
 
 Contenu et admission
 
-1 Le premier examen propédeutique a lieu à la fin de la première année d’études, le
+1 Les premier et second examens propédeutiques ont lieu pendant et/ou à la fin de
 
-second à la fin de la deuxième.
+l’année d’études correspondante.2
 2 Les premier et second examens propédeutiques comprennent chacun quatre épreu-
 
 ves composées d’une ou de plusieurs parties.
 3 Pour être admis à se présenter au second examen propédeutique, le candidat doit:
+
+2
 
 a.
 
@@ -191,22 +191,28 @@ b.
 
 avoir accompli un stage d’au moins six semaines.
 
-Art. 13
-
-Résultats et répétition
-
-1 Chaque épreuve est sanctionnée par une note principale, obtenue en faisant la
-
-moyenne pondérée des notes des différentes parties de l’épreuve, arrondie au demipoint.
-2 Les premier et second examens propédeutiques ne sont pas réussis si plus de deux
-
-notes principales sont inférieures à 4 ou si une note principale est inférieure à 3.
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du DFI du 3 sept. 2003 sur
+l'expérimentation d'un modèle spécial d'enseignement et d'examens applicable au cursus
+en sciences pharmaceutiques de la Section de pharmacie de l'Université de Genève et au
+diplôme fédéral de pharmacien (RS 811.112.55).
 
 3
 
 811.112.57
 
+Art. 13
+
 Professions sanitaires
+
+Résultats et répétition
+
+1 Chaque
+
+épreuve est sanctionnée par une note principale correspondant à la
+moyenne pondérée des notes des parties qu’elle comprend, arrondie à une deminote. Les différentes parties peuvent faire l'objet d'une notation au dixième de point.3
+2 Les premier et second examens propédeutiques ne sont pas réussis si plus de deux
+
+notes principales sont inférieures à 4 ou si une note principale est inférieure à 3.
 
 Section 5
 
@@ -224,7 +230,7 @@ Indemnisation des praticiens libéraux
 
 Les praticiens libéraux reçoivent un supplément de 200 % sur les indemnité fixées
 aux art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et indemnités
-relatives aux examens fédéraux des professions médicales 2.
+relatives aux examens fédéraux des professions médicales 4.
 
 Section 6
 
@@ -249,10 +255,26 @@ Dispositions transitoires
 
 deuxième année dès 2002/2003.
 2 L’Université peut organiser une seule session annuelle d’examens comme prévu
-
 par l’ancien règlement, sous réserve que, parallèlement, l’examen équivalent ait lieu
 selon le modèle au cours de la même année.
 3 Les derniers examens régis par l’ancien règlement auront lieu:
+
+3
+
+4
+
+4
+
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du DFI du 3 sept. 2003 sur
+l'expérimentation d'un modèle spécial d'enseignement et d'examens applicable au cursus
+en sciences pharmaceutiques de la Section de pharmacie de l'Université de Genève et au
+diplôme fédéral de pharmacien (RS 811.112.55).
+RS 811.112.11
+
+Expérimentation d'un modèle spécial d'enseignement et d'examens
+en sciences pharmaceutiques à l'Université de Fribourg
+
+811.112.57
 
 a.
 
@@ -275,8 +297,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 4 octobre 2001.
 
-2
+5
 
-4
+811.112.57
 
-RS 811.112.11
+6
+
+Professions sanitaires
