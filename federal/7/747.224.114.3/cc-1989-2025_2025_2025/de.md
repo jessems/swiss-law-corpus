@@ -4,8 +4,8 @@ sr: "747.224.114.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025"
 title: "Vorschriften vom 19. Mai 1989 für den Einbau und die Funktionsprüfung von Navigationsradaranlagen und Wendeanzeigern in der Rheinschifffahrt"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2025_2025_2025-20030401-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2025_2025_2025-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -33,7 +33,8 @@ Navigationsradaranlagen im Sinne dieser Vorschriften.
 
 Zulassung der Geräte
 
-Für die Radarfahrt auf dem Rhein dürfen nur Geräte eingebaut werden, die eine Zulassung nach den geltenden Vorschriften der Zentralkommission für die Rheinschifffahrt besitzen und die eine Zulassungsnummer tragen.
+Für die Radarfahrt auf dem Rhein dürfen nur Geräte eingebaut werden, die eine
+Zulassung nach den geltenden Vorschriften der Zentralkommission für die Rheinschifffahrt besitzen und die eine Zulassungsnummer tragen.
 § 34
 
 Anerkannte Fachfirmen
@@ -245,13 +246,26 @@ Bescheinigung über Einbau und Funktion
 
 Nach erfolgreicher Prüfung gemäss § 8 stellt die zuständige Behörde oder die anerkannte Fachfirma eine Bescheinigung nach anliegendem Muster (Anlage) aus. Diese
 Bescheinigung ist ständig an Bord mitzuführen. Bei Nichterfüllung der Prüfbedingungen wird eine Mängelliste ausgestellt. Eine eventuell noch vorhandene Bescheinigung wird eingezogen bzw. durch die anerkannte Fachfirma der zuständigen Behörde übersandt.
+§ 1112
+
+Anordnungen vorübergehender Art
+
+Die Zentralkommission für die Rheinschifffahrt kann Anordnungen vorübergehender
+Art beschliessen, wenn es zur Anpassung an die technische Entwicklung der Binnenschifffahrt notwendig erscheint, in dringenden Fällen Abweichungen von diesen
+Vorschriften zuzulassen oder Versuche, durch die die Sicherheit und Leichtigkeit
+des Schiffsverkehrs nicht beeinträchtigt werden, zu ermöglichen. Die Anordnungen
+sind von der zuständigen Behörde zu veröffentlichen und gelten höchstens drei Jahre. Sie werden in allen Rheinuferstaaten und Belgien gleichzeitig in Kraft gesetzt
+und unter der gleichen Voraussetzung aufgehoben.
 
 11
+12
 
 4
 
 Eingefügt durch Ziff. I der V des UVEK vom 7. Juni 2002, in Kraft seit 1. April 2003
 (AS 2003 472).
+Eingefügt durch Ziff. I der V des UVEK vom 29. Jan. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 378).
 
 Navigationsradaranlagen und Wendeanzeiger.
 Einbau und Funktionsprüfung
@@ -261,7 +275,7 @@ Einbau und Funktionsprüfung
 II
 Übergangsbestimmungen
 1. Für Fahrzeuge, die am 1. Januar 1990 mit einer Radaranlage und Wendeanzeiger
-nach Beschluss 1969-II-1812 ausgerüstet sind, gelten nur die §§ 8 und 9 dieser Vorschriften und zwar ab 1. Januar 1995. Spätestens am 1. Januar 1995 müssen jedoch
+nach Beschluss 1969-II-1813 ausgerüstet sind, gelten nur die §§ 8 und 9 dieser Vorschriften und zwar ab 1. Januar 1995. Spätestens am 1. Januar 1995 müssen jedoch
 diese Fahrzeuge im Besitz der Bescheinigung nach § 9 sein.
 2. Fahrzeuge, die mit Typen von Navigationsradaranlagen und Wendeanzeigern ausgerüstet sind, deren Zulassung künftig nicht verlängert wird oder entzogen wird,
 dürfen die an Bord eingebauten Geräte weiter verwenden unter der Voraussetzung,
@@ -270,7 +284,7 @@ dass die Bestimmungen der §§ 8 und 9 dieser Vorschriften eingehalten sind.
 III
 Diese Vorschriften treten am 1. Januar 1990 in Kraft.
 
-12
+13
 
 [AS 1974 1263 1273, AS 1989 2031 Art. 3 Bst. a und b]
 
