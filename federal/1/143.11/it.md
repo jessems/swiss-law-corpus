@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordinanza del 20 settembre 2002 sui documenti d'identità dei cittadini svizzeri (Ordinanza sui documenti d'identità, ODI)"
 short: "ODI"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030101-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui documenti d’identità dei cittadini svizzeri
 143.11
 
 (Ordinanza sui documenti d’identità, ODI)
-del 20 settembre 2002 (Stato 15 ottobre 2002)
+del 20 settembre 2002 (Stato 29 luglio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 3, 4 capoverso 3, 5 capoverso 2, 9 e 15 della legge
@@ -125,15 +125,18 @@ c.
 tre anni, alle persone che al momento della domanda non hanno ancora
 compiuto 3 anni.
 
-2 Il passaporto provvisorio è rilasciato per la durata del soggiorno all’estero, even-
+2 Il
 
-tualmente per la durata richiesta dal paese di soggiorno, in ogni caso però per un
-massimo di 12 mesi.
+passaporto provvisorio è rilasciato per la durata del soggiorno all’estero,
+eventualmente per la durata richiesta dal paese di soggiorno, in ogni caso però per
+un massimo di 12 mesi.
 3 In caso di perdita nell’arco di cinque anni di tre o più documenti d’identità dello
 stesso tipo, la validità del nuovo documento d’identità è limitata a 2 anni, sempre
 che la persona dia motivo di ritenere che non si tratti di un abuso.
 4 La validità di un documento d’identità non è prorogabile.
-5 Se per un lungo periodo non è possibile produrre nuovi passaporti, i passaporti ancora validi possono essere prorogati di 3 anni al massimo e i passaporti provvisori
+5 Se per un lungo periodo non è possibile produrre nuovi passaporti, i passaporti
+
+ancora validi possono essere prorogati di 3 anni al massimo e i passaporti provvisori
 possono essere rilasciati per 3 anni. Il Dipartimento disciplina i dettagli.
 
 Capitolo 2: Richiesta, rilascio, perdita e restituzione
@@ -163,10 +166,12 @@ Passaporti provvisori
 
 per ragioni di tempo questo non fosse possibile, il passaporto provvisorio può essere
 richiesto direttamente all’autorità di rilascio.
-2 Le persone che presentano una notifica di perdita di un documento d’identità oppure il cui documento d’identità scade prima della fine del viaggio possono, in casi
-urgenti, chiedere un passaporto provvisorio all’autorità competente del loro luogo di
-dimora attuale. Previa intesa con la competente autorità richiedente, l’autorità del
-luogo di dimora può accettare anche la domanda di un passaporto ordinario (art. 6).
+2 Le persone che presentano una notifica di perdita di un documento d’identità
+oppure il cui documento d’identità scade prima della fine del viaggio possono, in
+casi urgenti, chiedere un passaporto provvisorio all’autorità competente del loro
+luogo di dimora attuale. Previa intesa con la competente autorità richiedente,
+l’autorità del luogo di dimora può accettare anche la domanda di un passaporto
+ordinario (art. 6).
 3 Non è ammesso chiedere documenti d’identità ordinari in un aeroporto.
 
 Art. 8
@@ -212,19 +217,20 @@ dei due.
 2 Se le circostanze non permettono di presumerlo con certezza, il consenso dell’altro
 
 genitore va richiesto.
+
+3
+
+143.11
+
 Art. 12
+
+Cittadinanza. Domicilio. Dimora
 
 Compilazione del modulo di richiesta
 
 1 L’autorità richiedente compila il modulo di richiesta in base alle indicazioni del
 
 registro delle famiglie, o del registro elettronico dello stato civile, e lo firma.
-3
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
-
 2 In Svizzera queste indicazioni possono essere dedotte anche dall’atto d’origine o
 dal registro degli abitanti, tenuto in base agli atti d’origine.
 3 All’estero è determinante il registro d’immatricolazione.
@@ -244,9 +250,14 @@ Art. 14
 
 Contenuto del documento d’identità
 
-1 Il nome ufficiale è quello indicato nel registro delle famiglie.
+1 Il nome di cui all’articolo 2 capoverso 1 lettera a LDI è quello indicato nel registro
+
+delle famiglie o nel registro elettronico dello stato civile. La persona richiedente può
+tuttavia domandare l’iscrizione del proprio cognome d’affinità.2
 2 Se ha più luoghi d’origine, la persona richiedente può scegliere liberamente quale
-iscrivere nel documento d’identità. L’autorità richiedente registra nel sistema d’informazione per documenti d’identità (ISA) al massimo tre ulteriori luoghi d’origine.
+iscrivere nel documento d’identità. L’autorità richiedente registra nel sistema
+d’informazione per documenti d’identità (ISA) al massimo tre ulteriori luoghi
+d’origine.
 3 La statura dei bambini di età inferiore a 14 anni non è indicata. Tale indicazione
 
 può pure essere omessa per le persone permanentemente in sedia a rotelle.
@@ -258,8 +269,22 @@ scrivere non firmano il modulo di richiesta.
 renderla verosimile. Chi intende iscrivere un nome d’arte deve dimostrare di essere
 generalmente noto nella società con questo nome. La decisione su questa richiesta
 spetta all’autorità di rilascio.
-6 Sulla carta d’identità non sono possibili iscrizioni aggiuntive particolari di cui
-all’articolo 2 capoversi 4 e 5 LDI .
+6 Sulla carta d’identità non sono possibili iscrizioni aggiuntive particolari secondo
+
+l’articolo 2 capoverso 4 e 5 LDI, fatta salva quella concernente il cognome
+d’affinità.3
+
+2
+3
+
+4
+
+Nuovo testo giusta il n. I dell’O del 2 lug. 2003 (RU 2003 2195).
+Nuovo testo giusta il n. I dell’O del 2 lug. 2003 (RU 2003 2195).
+
+Documenti d’identità - O
+
+143.11
 
 Sezione 3: Procedura di rilascio
 Art. 15
@@ -273,13 +298,6 @@ Controllo e registrazione dei dati figuranti nei documenti d’identità
 
 1 L’autorità di rilascio controlla la completezza delle richieste e la qualità della foto.
 2 Essa registra i dati in ISA. I dati e in particolare la cittadinanza svizzera sono verificati in base al registro delle famiglie o con il registro elettronico dello stato civile.
-
-4
-
-Documenti d’identità - O
-
-143.11
-
 3 Se non è possibile effettuare il controllo mediante il registro elettronico dello stato
 civile, in caso di dubbio sull’esattezza dei dati personali l’autorità di rilascio procede a un confronto con le informazioni contenute nel registro delle famiglie.
 
@@ -307,16 +325,17 @@ d.
 
 esiste un altro motivo di rifiuto secondo l’articolo 6 LDI.
 
-2 Per l’esame di cui al capoverso 1 lettere b-d essa si basa su ISA e sul sistema in-
+2 Per l’esame di cui al capoverso 1 lettere b-d essa si basa su ISA e sul sistema
 
-formatizzato di ricerca RIPOL.
+informatizzato di ricerca RIPOL.
 3 Essa notifica alla persona richiedente un’eventuale decisione di rifiuto con l’indicazione dei rimedi giuridici. L’autorità richiedente è informata del diniego.
 
 Art. 18
 
 Preparazione dei passaporti provvisori
 
-I passaporti provvisori sono preparati dall’autorità di rilascio e consegnati alla persona richiedente.
+I passaporti provvisori sono preparati dall’autorità di rilascio e consegnati alla
+persona richiedente.
 Art. 19
 
 Conservazione del modulo di richiesta
@@ -327,6 +346,12 @@ distrugge.
 2 Se la decisione su una richiesta dipende dall’esito di una causa, il modulo corri-
 
 spondente è conservato fino alla pronuncia.
+
+5
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 Sezione 4: Passaporti sostitutivi
 Art. 20
@@ -348,11 +373,6 @@ presso un’autorità di rilascio.
 2 L’autorità può eccezionalmente permettere un altro tipo di deposito, sempre che
 
 sia esclusa ogni possibilità di abuso.
-5
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
 
 Sezione 5: Perdita
 Art. 22
@@ -371,8 +391,9 @@ polizia locale dal suo titolare.
 2 Gli Svizzeri all’estero che perdono un documento d’identità all’estero lo notificano
 a una rappresentanza diplomatica o consolare. Questa notifica la perdita all’Ufficio
 federale per l’iscrizione nella ricerca d’oggetti RIPOL.
-3 Gli Svizzeri che soggiornano temporaneamente all’estero e non vi richiedono alcun documento d’identità sostitutivo, dopo il rientro in Svizzera notificano inoltre la
-perdita del documento d’identità a un ufficio di polizia svizzero.
+3 Gli Svizzeri che soggiornano temporaneamente all’estero e non vi richiedono
+alcun documento d’identità sostitutivo, dopo il rientro in Svizzera notificano inoltre
+la perdita del documento d’identità a un ufficio di polizia svizzero.
 4 Chi
 
 richiede un documento d’identità sostitutivo deve presentare la denuncia
@@ -395,6 +416,12 @@ Non possono più essere utilizzati.
 2 I documenti d’identità ritrovati vanno consegnati a un’autorità di rilascio. Questa
 informa la polizia.
 
+6
+
+Documenti d’identità - O
+
+143.11
+
 Sezione 6: Restituzione e annullamento
 Art. 25
 
@@ -404,17 +431,13 @@ Principio
 
 richiesta per il nuovo documento. Questa lo rende inservibile prima di trasmettere la
 richiesta.
-2 Se al momento della richiesta il vecchio documento d’identità non può essere consegnato, perché ad esempio serve ancora per un atto giuridico, lo scambio dei documenti d’identità può essere effettuato da un’altra autorità, come un ufficio di stato
-civile o un tribunale.
+2 Se al momento della richiesta il vecchio documento d’identità non può essere
+consegnato, perché ad esempio serve ancora per un atto giuridico, lo scambio dei
+documenti d’identità può essere effettuato da un’altra autorità, come un ufficio di
+stato civile o un tribunale.
 3 Su richiesta e se non siano da temere abusi, il documento d’identità reso inservibile può essere lasciato al titolare o, se di una persona deceduta, al parente.
 
-6
-
-Documenti d’identità - O
-
 Art. 26
-
-143.11
 
 Restituzione dei passaporti provvisori
 
@@ -431,9 +454,17 @@ Art. 27
 all’indirizzo di consegna indicato sul modulo della richiesta.
 2 Il Dipartimento federale degli affari esteri (DFAE) può emanare disposizioni derogatorie per la consegna di documenti d’identità all’estero.
 3 I documenti d’identità non consegnabili o non ritirati sono rimessi all’autorità di
-rilascio. Questa li conserva per 12 mesi dalla data di consegna dopo di che li distrugge.
+rilascio. Questa li conserva per 12 mesi dalla data di consegna dopo di che li
+distrugge.
 4 Il destinatario verifica subito che il documento d’identità consegnatogli non sia
-difettoso né danneggiato. Il servizio preposto alla stesura rende espressamente attento il destinatario sull’obbligo di procedere a tale verifica.
+difettoso né danneggiato. Il servizio preposto alla stesura rende espressamente
+attento il destinatario sull’obbligo di procedere a tale verifica.
+
+7
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 Capitolo 3: Elaborazione e protezione dei dati
 Sezione 1: Disposizioni generali
@@ -476,13 +507,7 @@ h.
 
 amministrare i documenti in bianco e i documenti campione.
 
-7
-
-143.11
-
 Art. 29
-
-Cittadinanza. Domicilio. Dimora
 
 Contenuto
 
@@ -491,7 +516,8 @@ Contenuto
 in base alla LDI, nonché dati amministrativi e altri dati.
 2 Per impedire abusi e il rilascio multiplo non autorizzato, i dati delle persone a cui
 
-non è ancora stato rilasciato alcun documento d’identità secondo la LDI possono essere elaborati in relazione:
+non è ancora stato rilasciato alcun documento d’identità secondo la LDI possono
+essere elaborati in relazione:
 a.
 
 al blocco del documento d’identità;
@@ -524,7 +550,13 @@ disciplinati nell’allegato 1.
 2 La consultazione dei dati ISA per la verifica dell’identità avviene esclusivamente
 mediante il numero del documento d’identità da controllare.
 
+8
+
+Documenti d’identità - O
+
 Art. 31
+
+143.11
 
 Comunicazione dei dati per scopi amministrativi
 
@@ -534,12 +566,14 @@ Art. 32
 
 Comunicazione dei dati per la registrazione delle notifiche di perdita
 
-1 Gli uffici cantonali registrano le perdite dei documenti d’identità nel sistema in-
+1 Gli
 
-formatizzato di ricerca RIPOL.
+uffici cantonali registrano le perdite dei documenti d’identità nel sistema
+informatizzato di ricerca RIPOL.
 2 ISA mette a disposizione un’interfaccia affinché gli uffici cantonali possano trasfe-
 
-rire da ISA al loro sistema cantonale i dati di cui hanno bisogno per preparare la registrazione RIPOL.
+rire da ISA al loro sistema cantonale i dati di cui hanno bisogno per preparare la
+registrazione RIPOL.
 Art. 33
 
 Comunicazione dei dati all’estero
@@ -553,12 +587,6 @@ Elaborazione dati off line
 1 Se non è possibile una trasmissione on line dei dati, l’Ufficio federale decide in
 
 merito ad altre possibilità per la registrazione dei dati in ISA.
-8
-
-Documenti d’identità - O
-
-143.11
-
 2 Se sopraggiungono difficoltà presso le rappresentanze all’estero, in particolare per
 
 l’elaborazione elettronica dei dati, l’Ufficio federale stabilisce una regolamentazione
@@ -570,9 +598,10 @@ Rettifica e riunione dei dati
 1 L’autorità di rilascio rettifica i dati supplementari di cui all’articolo 11 capoverso 1
 
 LDI.
-2 Se, a causa di un cambiamento del nome, in ISA la medesima persona figura su re-
+2 Se, a causa di un cambiamento del nome, in ISA la medesima persona figura su
 
-cord diversi, questi vengono riuniti dall’autorità di rilascio in maniera tale che la loro connessione sia visibile.
+record diversi, questi vengono riuniti dall’autorità di rilascio in maniera tale che la
+loro connessione sia visibile.
 3 Se il cambiamento di nome è dovuto ad adozione o cambiamento di sesso le registrazioni non sono riunite.
 
 Art. 36
@@ -585,7 +614,14 @@ no elaborati conformemente alle prescrizioni.
 2 Ogni persona che elabora dati personali deve accertarsi che i dati che immette nel
 
 sistema o che comunica alle autorità competenti siano completi, esatti e aggiornati.
+
+9
+
+143.11
+
 Art. 37
+
+Cittadinanza. Domicilio. Dimora
 
 Archiviazione e distruzione dei dati
 
@@ -611,14 +647,7 @@ Art. 39
 Cifratura
 
 La trasmissione dei dati è effettuata interamente in forma cifrata.
-
-9
-
-143.11
-
 Art. 40
-
-Cittadinanza. Domicilio. Dimora
 
 Verbalizzazione
 
@@ -630,6 +659,7 @@ Art. 41
 Vigilanza della Confederazione
 
 1 L’Ufficio federale vigila sull’elaborazione dei dati personali da parte di uffici terzi.
+
 Coordina la sua attività con le autorità coinvolte in ISA.
 2 Emana un regolamento per gli utenti.
 3 Sorveglia il rispetto della presente ordinanza e delle istruzioni emanate in base ad
@@ -646,7 +676,15 @@ suo riguardo.
 2 L’informazione è data per scritto ed è gratuita. Comprende tutti i dati memorizzati
 
 nel sistema d’informazione sul richiedente.
-3 Per rifiutare, limitare o differire l’informazione è applicabile l’articolo 9 della legge del 19 giugno 19922 sulla protezione dei dati.
+
+10
+
+Documenti d’identità - O
+
+143.11
+
+3 Per rifiutare, limitare o differire l’informazione è applicabile l’articolo 9 della
+legge del 19 giugno 19924 sulla protezione dei dati.
 4 Chiunque può esigere che i dati inesatti sul suo conto siano rettificati.
 
 Art. 43
@@ -654,7 +692,7 @@ Art. 43
 Altri diritti delle persone interessate
 
 Gli altri diritti delle persone interessate sono retti dall’articolo 25 della legge del
-19 giugno 19923 sulla protezione dei dati.
+19 giugno 19925 sulla protezione dei dati.
 
 Sezione 5: Ripartizione dei costi tra Confederazione e Cantoni
 Art. 44
@@ -664,21 +702,10 @@ ne dei dati dal computer centrale a un raccordo centrale (distributore principal
 capoluogo cantonale.
 2 I Cantoni assumono i costi d’istallazione e di gestione per la distribuzione capillare
 sul loro territorio.
+3 I Cantoni e le altre autorità collegate a ISA assumono i costi d’acquisto e di
 
-2
-3
-
-10
-
-RS 235.1
-RS 235.1
-
-Documenti d’identità - O
-
-143.11
-
-3 I Cantoni e le altre autorità collegate a ISA assumono i costi d’acquisto e di gestione dei loro apparecchi, sempre che questi non siano parte integrante dei pacchetti
-d’equipaggiamento prefinanziati dalla Confederazione.
+gestione dei loro apparecchi, sempre che questi non siano parte integrante dei
+pacchetti d’equipaggiamento prefinanziati dalla Confederazione.
 
 Capitolo 4: Emolumenti
 Art. 45
@@ -693,6 +720,9 @@ Emolumenti per altre prestazioni
 
 1 Per le seguenti altre prestazioni sono riscossi emolumenti:
 
+4
+5
+
 a.
 
 iscrizioni aggiuntive giusta l’articolo 2 capoverso 4 LDI;
@@ -706,6 +736,15 @@ festivo legale;
 c.
 
 rilascio di passaporti provvisori in un aeroporto.
+
+RS 235.1
+RS 235.1
+
+11
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 2 Per le seguenti altre prestazioni possono essere riscossi emolumenti:
 
@@ -750,12 +789,6 @@ di costo variabili del materiale e dei salari, secondo l’indice usuale nel ram
 
 2 Gli emolumenti sono arrotondati ai cinque franchi superiori o inferiori.
 
-11
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
-
 Art. 49
 
 Spese
@@ -793,7 +826,14 @@ il servizio.
 
 DFAE può emanare disposizioni derogatorie. Le rappresentanze stabiliscono il corso
 del cambio secondo le istruzioni del DFAE.
+
+12
+
+Documenti d’identità - O
+
 Art. 51
+
+143.11
 
 Rimborso spese nel caso di documenti d’identità rifiutati
 
@@ -804,10 +844,9 @@ Art. 52
 
 Assunzione delle spese nel caso di errori e ritardi
 
-1 Se la persona richiedente riceve un documento d’identità errato, incompleto o ro-
+1 Se la persona richiedente riceve un documento d’identità errato, incompleto o
 
-vinato, le viene gratuitamente fornito un documento d’identità sostitutivo se segnala
-il difetto entro 10 giorni dal ricevimento.
+rovinato, le viene gratuitamente fornito un documento d’identità sostitutivo se segnala il difetto entro 10 giorni dal ricevimento.
 2 In Svizzera il termine di consegna del documento d’identità è di 15 giorni lavorati-
 
 vi dalla richiesta. All’estero il termine di consegna è di 40 giorni lavorativi dal ricevimento della richiesta. La rappresentanza all’estero può fissare in singoli casi un
@@ -820,13 +859,8 @@ d’identità. Se il tempo per ricevere un documento d’identità ordinario non
 
 consegna incombe al servizio preposto alla stesura, l’autorità richiedente o l’autorità
 di rilascio gli consegnano i documenti che giustificano la stesura gratuita del documento d’identità.
-12
-
-Documenti d’identità - O
-
-143.11
-
-5 In caso di divergenza fra l’autorità di rilascio e il servizio preposto alla stesura decide l’Ufficio federale.
+5 In caso di divergenza fra l’autorità di rilascio e il servizio preposto alla stesura
+decide l’Ufficio federale.
 
 Art. 53
 
@@ -841,9 +875,16 @@ Art. 54
 
 so conformemente al diritto cantonale. Le decisioni cantonali di ultima istanza sono
 impugnabili con ricorso di diritto amministrativo dinanzi al Tribunale federale.
-2 L’autorità di decisione per i documenti d’identità richiesti all’estero è l’Ufficio federale.
+2 L’autorità di decisione per i documenti d’identità richiesti all’estero è l’Ufficio
+federale.
 3 I rimedi giuridici sono disciplinati dalle disposizioni generali sull’amministrazione
 della giustizia federale.
+
+13
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 Capitolo 6: Passaporti diplomatici e di servizio
 Art. 55
@@ -884,12 +925,6 @@ all’estero nell’ambito di una commissione parlamentare.
 durata limitata o illimitata.
 3 Il DFAE disciplina i dettagli.
 
-13
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
-
 Art. 56
 
 Particolarità
@@ -914,8 +949,14 @@ Esecuzione
 d’identità le istruzioni necessarie all’esecuzione della presente ordinanza.
 3 Esso emana istruzioni per l’utilizzo di ISA e per la sicurezza dei dati. Stabilisce le
 esigenze che le istallazioni tecniche per la trasmissione dei dati devono soddisfare.
-A tal fine si basa in particolare sulle raccomandazioni dell’organo di strategia informatica della Confederazione.
 
+14
+
+Documenti d’identità - O
+
+143.11
+
+A tal fine si basa in particolare sulle raccomandazioni dell’organo di strategia informatica della Confederazione.
 Art. 59
 
 Abrogazione del diritto previgente
@@ -923,51 +964,57 @@ Abrogazione del diritto previgente
 Le seguenti ordinanze sono abrogate:
 1.
 
-Ordinanza del 17 luglio 19594 concernente il passaporto svizzero;
+Ordinanza del 17 luglio 19596 concernente il passaporto svizzero;
 
 2.
 
-Ordinanza del 18 maggio 19945 relativa alla carta d’identità svizzera.
+Ordinanza del 18 maggio 19947 relativa alla carta d’identità svizzera.
 
 Art. 60
 
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 27 ottobre 1999 6 sugli emolumenti in materia di stato civile
+1. Ordinanza del 27 ottobre 1999 8 sugli emolumenti in materia di stato civile
 Allegato 1, n. 2.1
 ...
 Allegato 4, n. 3.1–3.1.2
 Abrogati
-
-4
-5
-6
-
-14
-
-[RU 1959 583, 1969 81 n. II lett. C n. 1]
-[RU 1994 1412]
-RS 172.042.110. La modificazione qui apresso è stata inserita nel testo menzionato.
-
-Documenti d’identità - O
-
-143.11
-
-2. Ordinanza del 17 novembre 1999 7 sull’organizzazione
+2. Ordinanza del 17 novembre 1999 9 sull’organizzazione
 del Dipartimento federale di giustizia e polizia
 Art. 11 cpv. 4
 ...
 
-3. Ordinanza RIPOL del 19 giugno 1995 8
+3. Ordinanza RIPOL del 19 giugno 1995 10
 Art. 3 cpv. 3 lett. i
 ...
 
-4. Ordinanza del 30 gennaio 19859 sulle tasse delle rappresentanze
+4. Ordinanza del 30 gennaio 198511 sulle tasse delle rappresentanze
 diplomatiche e consolari svizzere
 Art. 14
 Abrogato
+
+6
+7
+8
+9
+10
+11
+
+[RU 1959 583, 1969 81 n. II lett. C n. 1]
+[RU 1994 1412]
+RS 172.042.110. La modificazione qui apresso è stata inserita nel testo menzionato.
+RS 172.213.1. La modificazione qui apresso è stata inserita nel testo menzionato.
+RS 172.213.61. La modificazione qui apresso è stata inserita nel testo menzionato.
+RS 191.11
+
+15
+
+143.11
+
 Art. 61
+
+Cittadinanza. Domicilio. Dimora
 
 Disposizioni transitorie
 
@@ -979,6 +1026,17 @@ no essere registrate in ISA.
 banca dati della Confederazione sulla carta d’identità 95 e il loro registro cantonale,
 fintantoché vi si trovano registrazioni su documenti d’identità validi. A questo scopo
 possono comparare i dati ISA con il loro registro valido.
+Art. 61bis12
+
+Nuovo documento d’identità con cognome d’affinità
+
+1 Chi ha ricevuto o ordinato un documento d’identità sul quale non figuri il cogno-
+
+me d’affinità può chiedere, a un prezzo ridotto della quota della Confederazione
+(quota per la produzione e quota della Confederazione in senso stretto; allegato 3),
+un documento d’identità nuovo sul quale figuri detto cognome. La presente disposizione non si applica ai passaporti provvisori.
+2 La presente regolamentazione vige fino al 31 luglio 2004.
+
 Art. 62
 
 Entrata in vigore
@@ -986,21 +1044,17 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° ottobre 2002.
 2 Gli articoli 59 e 60 entrano in vigore il 1° gennaio 2003.
 
-7
-8
-9
+12
 
-RS 172.213.1. La modificazione qui apresso è stata inserita nel testo menzionato.
-RS 172.213.61. La modificazione qui apresso è stata inserita nel testo menzionato.
-RS 191.11
+16
 
-15
+Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2195).
 
 143.11
 
-Cittadinanza. Domicilio. Dimora
+Documenti d’identità - O
 
-Allegato 1
+Allegato 113
 (art. 30 cpv.1)
 
 Autorizzazione per l’elaborazione o la consultazione
@@ -1022,7 +1076,8 @@ Uff. pol. CID chiarimenti
 Uff. pol perdita
 
 Cognome ufficiale,
-art. 2 cpv. 1 lett. a LDI
+art. 2 cpv. 1 lett. a LDI, o
+cognome d’affinità
 
 E
 
@@ -1318,6 +1373,71 @@ A
 
 E
 
+S. stesura
+
+DFAE A. int. rilascio
+
+Terzi
+
+DFAE A. est. rilascio
+
+Cantoni
+
+UFP Pol
+
+Confederazione
+
+UFP doc. id.
+
+Nome del campo dei dati
+
+Record doc. d’id.
++ banca dati
+I. Dati del documento
+d’identità
+
+13
+
+Aggiornato dal n. II dell’O del 2 lug. 2003 (RU 2003 2195).
+
+17
+
+143.11
+
+Nome del campo dei dati
+
+Confederazione
+
+UFP doc. id.
+
+UFP Pol
+
+DFAE A. est. rilascio
+
+DFAE A. int. rilascio
+
+DFAE int. UPP
+
+DFAE est. UPP
+
+CGCF
+
+Cant. A. rilascio
+
+Cant. UPP
+
+Uff. pol. CID chiarimenti
+
+Uff. pol perdita
+
+S. stesura
+
+Cittadinanza. Domicilio. Dimora
+
+Cantoni
+
+Terzi
+
 Numero del documento,
 lett. m
 
@@ -1369,67 +1489,6 @@ A
 
 A
 
-S. stesura
-
-DFAE A. int. rilascio
-
-Terzi
-
-DFAE A. est. rilascio
-
-Cantoni
-
-UFP Pol
-
-Confederazione
-
-UFP doc. id.
-
-Nome del campo dei dati
-
-Record doc. d’id.
-+ banca dati
-I. Dati del documento
-d’identità
-
-16
-
-143.11
-
-Nome del campo dei dati
-
-Confederazione
-
-UFP doc. id.
-
-UFP Pol
-
-DFAE A. est. rilascio
-
-DFAE A. int. rilascio
-
-DFAE int. UPP
-
-DFAE est. UPP
-
-CGCF
-
-Cant. A. rilascio
-
-Cant. UPP
-
-Uff. pol. CID chiarimenti
-
-Uff. pol perdita
-
-S. stesura
-
-Documenti d’identità - O
-
-Cantoni
-
-Terzi
-
 Zona leggibile elettronicamente, art. 2 cpv. 2 LDI
 
 E
@@ -1453,8 +1512,6 @@ E
 A
 
 A
-
-E
 
 Limitazione della validità,
 cpv. 3
@@ -1800,35 +1857,71 @@ A
 
 A
 
-Misure di protezione di mino- E
-renni o interdetti, lett. g
-
-A
-
-E
-
-E
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
 II. Dati supplementari nella
 banca dati
 
-17
+18
+
+E
 
 143.11
+
+Documenti d’identità - O
+
+CGCF
+
+Cant. A. rilascio
+
+Cant. UPP
+
+Uff. pol. CID chiarimenti
+
+Uff. pol perdita
+
+A
+
+E
+
+E
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+Firma/e del rappresentante
+E
+legale per documenti intestati
+a minorenni, lett. h
+
+A
+
+E
+
+E
+
+E
+
+E
+
+A
+
+E
+
+E
+
+A
+
+A
 
 Perdita e revoca della cittadi- E
 nanza, lett. i
@@ -1845,6 +1938,10 @@ E
 
 E
 
+A
+
+E
+
 E
 
 Particolarità dei documenti
@@ -1854,38 +1951,16 @@ consolari, lett. j (campo particolare)
 
 S. stesura
 
-E
-
-Uff. pol perdita
-
-E
-
-Uff. pol. CID chiarimenti
-
-E
-
-Cant. UPP
-
-E
-
-Cant. A. rilascio
-
 DFAE est. UPP
 
-A
+Misure di protezione di mino- E
+renni o interdetti, lett. g
 
-Terzi
-
-CGCF
+UFP doc. id.
 
 DFAE int. UPP
 
-Firma/e del rappresentante
-E
-legale per documenti intestati
-a minorenni, lett. h
-
-UFP doc. id.
+Terzi
 
 DFAE A. int. rilascio
 
@@ -1899,23 +1974,7 @@ UFP Pol
 
 Nome del campo dei dati
 
-Cittadinanza. Domicilio. Dimora
-
-A
-
-E
-
-E
-
-A
-
-A
-
 K
-
-E
-
-A
 
 Abbreviazioni
 UFP doc.id.
@@ -1959,6 +2018,11 @@ Cant A. di rilascio
 
 Autorità cantonale di rilascio per passaporti ordinari
 (art. 12 cpv. 1 lett. b LDI)
+19
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 Cant. UPP
 
@@ -1968,12 +2032,6 @@ Uff. pol. CID-chiarimenti
 
 Uffici di polizia designati dai Cantoni per chiarimenti
 sull’identità
-
-18
-
-Documenti d’identità - O
-
-143.11
 
 Uff. pol perdita
 
@@ -1985,11 +2043,11 @@ S. stesura
 Servizio preposto alla stesura dei documenti d’identità
 ordinari (art. 12 cpv. 1 lett. c LDI)
 
-19
+20
 
 143.11
 
-Cittadinanza. Domicilio. Dimora
+Documenti d’identità - O
 
 Allegato 2
 (art. 47)
@@ -2050,9 +2108,6 @@ rilascio di un passaporto provvisorio in un aeroporto
 c.
 
 Supplementi facoltativi (giusta il capoverso 2)
-
-20
-
 a.
 
 per particolari verifiche in relazione al rilascio di un documento d’identità ordinario o di un passaporto provvisorio
@@ -2081,9 +2136,11 @@ richiesta di documenti e trasmissione di documenti
 secondo i costi
 effettivi
 
+21
+
 143.11
 
-Documenti d’identità - O
+Cittadinanza. Domicilio. Dimora
 
 Allegato 3
 (art. 53 cpv. 2)
@@ -2151,10 +2208,4 @@ Pass. provv.
 
 70.—
 
-21
-
-143.11
-
 22
-
-Cittadinanza. Domicilio. Dimora
