@@ -4,15 +4,15 @@ sr: "919.117.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/57"
 title: "Ordonnance du 7 décembre 1998 sur les interprofessions et les organisations de producteurs"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/57/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-57-20020101-fr-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/57/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-57-20021101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 919.117.72
 Ordonnance
 sur les interprofessions et les organisations de producteurs
-du 7 décembre 1998 (Etat le 28 décembre 2001)
+du 7 décembre 1998 (Etat le 19 novembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi fédérale du 29 avril 1998 sur l’agriculture1
@@ -134,9 +134,7 @@ e.
 
 l’adaptation de la production et de l’offre aux exigences du marché.
 
-1bis Elle peut également étendre l’obligation d’observer les accords sur le finance-
-
-ment des mesures d’entraide.7
+1bis Elle peut également étendre l’obligation d’observer les accords sur le financement des mesures d’entraide.7
 2 Les mesures relatives à l’adaptation de la production et de l’offre aux exigences du
 marché se limitent:
 
@@ -230,9 +228,9 @@ Introduit par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2
 (RO 2001 3574).
 Introduit par le ch. I de l’O du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO
 2000 2239).
-Nouvelle teneur selon le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3574).
-Introduite par le ch. I de l'O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+Introduite par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3574).
 
 3
@@ -306,7 +304,7 @@ producteurs au sens de l’art. 2, est habilitée à percevoir auprès des non-m
 contributions suivantes:
 a.
 
-1 ct./kg de lait commercialisé au maximum pour les mesures prévues au
+2 ct./kg de lait commercialisé au maximum pour les mesures prévues au
 ch. 2.1.;
 
 b.
@@ -359,8 +357,8 @@ e.
 les mesures portant sur plusieurs branches prises en collaboration avec
 Agro-Marketing Suisse AMS.
 
-Introduite par le ch. II de l’O du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3574).
+Introduite par le ch. II de l’O du 7 nov. 2001 (RO 2001 3574). Mise à jour selon le ch. I
+de l'O du 30 sept. 2002, en vigueur depuis le 1er nov. 2002 (RO 2002 3577).
 
 5
 
