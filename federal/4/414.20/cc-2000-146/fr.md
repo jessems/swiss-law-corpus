@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Loi fédérale du 8 octobre 1999 sur l'aide aux universités et la coopération dans le domaine des hautes écoles (Loi sur l'aide aux universités, LAU)"
 short: "LAU"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20000401-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine des hautes écoles
 414.20
 
 (Loi sur l’aide aux universités, LAU)
-du 8 octobre 1999 (Etat le 18 avril 2000)
+du 8 octobre 1999 (Etat le 28 janvier 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 63 et 64 de la Constitution fédérale1;
@@ -75,10 +75,6 @@ c.
 
 faciliter le passage des étudiants entre les hautes écoles universitaires;
 
-d.
-
-faciliter l’assurance qualité;
-
 RO 2000 948
 RS 101
 FF 1999 271
@@ -92,9 +88,13 @@ RS 414.23
 
 414.20
 
-e.
-
 Haute école
+
+d.
+
+faciliter l’assurance qualité;
+
+e.
 
 assurer la comparabilité des coûts, des prestations et des filières d’études.
 
@@ -157,24 +157,23 @@ c.
 de deux représentants des cantons non universitaires.
 
 3 La convention de coopération fixe les principes du règlement, les modalités de la
-
 prise de décision et la répartition des charges financières.
+
+2
+
+Aide aux universités - Loi
+
 Art. 6
+
+414.20
 
 Attributions
 
 1 La convention
 
-compétente pour:
-
-2
-
 de coopération peut déclarer la Conférence universitaire suisse
 
-Aide aux universités - Loi
-
-414.20
-
+compétente pour:
 a.
 
 édicter des directives sur la durée normale des études et la reconnaissance
@@ -239,13 +238,6 @@ l’organisation et le financement.
 4 La Confédération assume au maximum 50 % des dépenses liées à la surveillance de
 
 l’assurance qualité et à l’accréditation qui donnent droit à une subvention.
-Art. 8
-
-Coopération avec l’organe commun des directions
-des hautes écoles universitaires
-
-La Conférence universitaire suisse collabore avec l’organe commun des instances
-dirigeantes des hautes écoles universitaires.
 
 3
 
@@ -253,6 +245,13 @@ dirigeantes des hautes écoles universitaires.
 
 Haute école
 
+Art. 8
+
+Coopération avec l’organe commun des directions
+des hautes écoles universitaires
+
+La Conférence universitaire suisse collabore avec l’organe commun des instances
+dirigeantes des hautes écoles universitaires.
 Art. 9
 
 Collaboration avec les instances nationales du domaine
@@ -327,6 +326,10 @@ b.
 adhèrent à la répartition des tâches proposée par la Conférence universitaire
 suisse;
 
+Aide aux universités - Loi
+
+414.20
+
 c.
 
 appliquent le principe de la reconnaissance mutuelle des unités de cours;
@@ -340,11 +343,7 @@ e.
 
 fournissent les données statistiques nécessaires en matière d’éducation.
 
-Aide aux universités - Loi
-
 Art. 12
-
-414.20
 
 Procédure
 
@@ -377,8 +376,7 @@ contributions supplémentaires liées à des projets.
 
 2 Elle peut allouer des aides financières à des institutions communes des hautes
 
-écoles universitaires lorsque celles-ci assument des tâches d’intérêt national. Ces
-aides représentent au plus 50 % des charges d’exploitation.
+écoles universitaires lorsque celles-ci assument des tâches d’intérêt national. Ces aides représentent au plus 50 % des charges d’exploitation.
 3 L’Assemblée fédérale autorise:
 
 a.
@@ -404,7 +402,13 @@ taires et aux institutions universitaires ayant droit aux subventions une subven
 de base au titre de participation à la couverture des frais de fonctionnement.
 2 Elle prévoit chaque année une enveloppe financière à cet effet.
 
+5
+
+414.20
+
 Art. 15
+
+Haute école
 
 Calcul de la subvention
 
@@ -417,13 +421,6 @@ de la fréquentation de certaines disciplines universitaires par les étudiants.
 3 Les subventions versées pour la recherche sont calculées notamment en fonction
 des prestations en matière de recherche et des fonds de tiers (Fonds national suisse
 de la recherche scientifique, projets de l’Union européenne, Commission pour la
-
-5
-
-414.20
-
-Haute école
-
 technologie et l’innovation ainsi que de fonds privés et d’autres fonds publics) obtenus par l’université ou l’institution.
 4 10 % au plus de l’enveloppe financière sont alloués en fonction de la proportion
 
@@ -443,12 +440,23 @@ Dispositions d’exécution
 calcul et définit le poids relatif des critères d’allocation.
 2 Il consulte la Conférence universitaire suisse.
 
-Art. 17
+Art. 174
 
 Contributions forfaitaires allouées aux institutions
 
-Le Conseil fédéral peut conclure des contrats de prestations avec les institutions
-ayant droit à des subventions et leur allouer une contribution forfaitaire pour la couverture de leurs frais en lieu et place d’une subvention au sens de l’art. 15. La contribution ne peut excéder 45 % des frais d’exploitation effectifs.
+Le Groupement de la science et de la recherche peut conclure des contrats de prestations avec les institutions ayant droit à des subventions et leur allouer une contribution forfaitaire pour la couverture de leurs frais en lieu et place d’une subvention
+au sens de l’art. 15. La contribution ne peut excéder 45 % des frais d’exploitation
+effectifs.
+
+4
+
+6
+
+Nouvelle teneur selon le ch. II 3 de l'annexe à la LF du 22 mars 2002 sur l'adaptation des
+dispositions du droit fédéral en matière d'organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
+
+Aide aux universités - Loi
 
 Section 4
 
@@ -458,9 +466,11 @@ Art. 18
 
 Principes
 
-1 Dans les limites des crédits ouverts, des contributions aux investissements sont
+414.20
 
-allouées pour l’enseignement, la recherche et d’autres services dans les universités.
+1 Dans les limites des crédits ouverts, des contributions aux investissements sont al-
+
+louées pour l’enseignement, la recherche et d’autres services dans les universités.
 2 Les contributions sont versées pour:
 
 a.
@@ -480,11 +490,8 @@ s’agit d’une institution ayant droit aux subventions.
 5 Ne donnent pas droit à une contribution, en particulier:
 
 a.
-6
 
 l’acquisition et l’équipement de terrains;
-
-Aide aux universités - Loi
 
 b.
 
@@ -496,8 +503,6 @@ les taxes, les amortissements et les intérêts.
 
 Art. 19
 
-414.20
-
 Calcul et versement des contributions
 
 1 Le Conseil fédéral règle le calcul des dépenses donnant droit à une contribution. Il
@@ -505,10 +510,15 @@ Calcul et versement des contributions
 peut prévoir un mode de calcul forfaitaire pour chaque type d’investissement. Pour
 les constructions, les taux maximaux sont fixés par mètre carré de surface utile.
 2 Il règle les modalités de versement.
-3 Le Département fédéral de l'intérieur (département) statue sur les demandes de
-
+3 Le Département fédéral de l’intérieur (département) statue sur les demandes de
 contributions. Il peut déléguer cette compétence à l’office compétent si le montant
 ne dépasse pas 5 millions de francs.
+
+7
+
+414.20
+
+Haute école
 
 Section 5
 
@@ -555,17 +565,16 @@ la participation à des programmes internationaux.
 
 2 Il tient compte des compétences des cantons et veille à leurs intérêts.
 3 Il consulte les cantons, la Conférence universitaire suisse et les instances dirigeantes des hautes écoles universitaires concernées avant de conclure un accord.
-
-7
-
-414.20
-
-Haute école
-
 4 Il consulte également les étudiants sur les questions importantes.
 5 Il peut déléguer au département la compétence de conclure des accords quand ils
 sont de nature purement technique.
 6 L’Assemblée fédérale vote les crédits par voie d’arrêté fédéral simple.
+
+8
+
+Aide aux universités - Loi
+
+414.20
 
 Chapitre 5
 Section 1
@@ -582,12 +591,12 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 22 mars 1991 sur l’aide aux universités4 est abrogée.
+La loi fédérale du 22 mars 1991 sur l’aide aux universités5 est abrogée.
 Art. 25
 
 Modification du droit en vigueur
 
-La loi fédérale du 9 octobre 1992 sur la statistique fédérale5 est modifiée comme
+La loi fédérale du 9 octobre 1992 sur la statistique fédérale6 est modifiée comme
 suit:
 Art. 10, al. 3ter
 ...
@@ -614,32 +623,34 @@ Calcul des subventions de base
 1 Le mode de calcul des subventions de base prévu par la présente loi est appliqué de
 
 manière progressive.
-
-4
-5
-
-8
-
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
-RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Aide aux universités - Loi
-
-414.20
-
 2 La première année, 25 % de la subvention de base, la deuxième année 50 %, la
 
 troisième année 75 % et la quatrième année 100 % sont versés conformément à
 l’art. 15. La fraction restante est répartie entre les ayants droit conformément aux
-art. 5 et 6 de la loi fédérale du 22 mars 1991 sur l’aide aux universités6.
+art. 5 et 6 de la loi fédérale du 22 mars 1991 sur l’aide aux universités7.
+
+5
+6
+7
+
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
+RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
+
+9
+
+414.20
+
 Art. 28
+
+Haute école
 
 Investissements en cours
 
-Les investissements décidés de bonne foi par un canton universitaire avant l'entrée
+Les investissements décidés de bonne foi par un canton universitaire avant l’entrée
 en vigueur de la présente loi, en vertu d’un décret voté par un parlement cantonal,
 sont subventionnés pour les années 2000 à 2002 conformément à la loi du 22 mars
-1991 sur l’aide aux universités7.
+1991 sur l’aide aux universités8.
 
 Section 3
 
@@ -650,20 +661,12 @@ Art. 29
 2 Elle a effet jusqu’au 31 décembre 2007.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er avril 20008
+Date de l’entrée en vigueur: 1er avril 20009
 
-6
-7
 8
-
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
-[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
-ACF du 13 mars 2000 (RO 2000 957)
-
 9
-
-414.20
 
 10
 
-Haute école
+[RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
+ACF du 13 mars 2000 (RO 2000 957)

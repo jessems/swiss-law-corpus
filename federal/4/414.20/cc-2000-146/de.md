@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Förderung der Universitäten und über die Zusammenarbeit im Hochschulbereich (Universitätsförderungsgesetz, UFG)"
 short: "UFG"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20000401-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und über die Zusammenarbeit im Hochschulbereich
 414.20
 
 (Universitätsförderungsgesetz, UFG)
-vom 8. Oktober 1999 (Stand am 18. April 2000)
+vom 8. Oktober 1999 (Stand am 28. Januar 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 63 und 64 der Bundesverfassung1,
@@ -300,8 +300,7 @@ ihre Eingliederung in eine bestehende Universität nicht zweckmässig ist.
 
 a.
 
-qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz
-anerkannt sind;
+qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz anerkannt sind;
 
 b.
 
@@ -415,21 +414,16 @@ Art. 16
 
 Ausführungsbestimmungen
 
-1 Der Bundesrat erlässt die Ausführungsbestimmungen. Er
+1 Der Bundesrat erlässt die Ausführungsbestimmungen. Er legt die notwendigen Be-
 
-legt die notwendigen
-Berechnungsgrundlagen sowie die Gewichtung der Bemessungskriterien fest.
-
+rechnungsgrundlagen sowie die Gewichtung der Bemessungskriterien fest.
 2 Er hört die Schweizerische Universitätskonferenz an.
 
-Art. 17
+Art. 174
 
 Feste Beiträge an Institutionen
 
-Der Bundesrat kann mit beitragsberechtigten Institutionen Leistungsverträge
-abschliessen und ihnen an Stelle von Beiträgen nach Artikel 15 feste Beträge an den
-Betriebsaufwand ausrichten. Dieser Betrag darf 45 Prozent der tatsächlichen
-Betriebsaufwendungen nicht übersteigen.
+Die Gruppe für Wissenschaft und Forschung kann mit beitragsberechtigten Institutionen Leistungsverträge abschliessen und ihnen an Stelle von Beiträgen nach Artikel 15 feste Beträge an den Betriebsaufwand ausrichten. Dieser Betrag darf 45 Prozent der tatsächlichen Betriebsaufwendungen nicht übersteigen.
 
 4. Abschnitt: Investitionsbeiträge
 Art. 18
@@ -453,16 +447,21 @@ im Einzelfall 300 000 Franken übersteigen.
 3 Beiträge werden gewährt an Vorhaben, die wirtschaftlich sind und die Erforder-
 
 nisse der Arbeitsteilung und Zusammenarbeit unter den Hochschulen erfüllen.
-4 Der vom Bund finanzierte Anteil beträgt höchstens 30 bis 55 Prozent der Aufwen-
-
-dungen, je nach Finanzkraft der Universitätskantone; für beitragsberechtigte Institutionen beträgt er höchstens 45 Prozent.
+4
 
 6
+
+Fassung gemäss Anh. Ziff. II 3 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
+188; BBl 2001 3845).
 
 Universitätsförderungsgesetz
 
 414.20
 
+4 Der vom Bund finanzierte Anteil beträgt höchstens 30 bis 55 Prozent der Aufwen-
+
+dungen, je nach Finanzkraft der Universitätskantone; für beitragsberechtigte Institutionen beträgt er höchstens 45 Prozent.
 5 Nicht beitragsberechtigt sind insbesondere:
 
 a.
@@ -525,23 +524,20 @@ die Förderung der grenzüberschreitenden Mobilität;
 c.
 
 die Beteiligung an internationalen Förderungsprogrammen.
-
-2 Er nimmt Rücksicht auf die Zuständigkeiten der Kantone und wahrt deren Interes-
-
-sen.
-
 7
 
 414.20
 
 Hochschule
 
+2 Er nimmt Rücksicht auf die Zuständigkeiten der Kantone und wahrt deren Interes-
+
+sen.
 3 Er hört die Kantone, die Schweizerische Universitätskonferenz und die Leitungen
 
 der betroffenen universitären Hochschulen vor dem Vertragsschluss an.
 4 Zu wichtigen Fragen hört er auch die Studierenden an.
 5 Er kann seine Vertragsschlusskompetenz an das Departement delegieren, wenn ein
-
 solches Abkommen ausschliesslich fachtechnische Bestimmungen enthält.
 6 Die Bundesversammlung bewilligt dafür mit einfachem Bundesbeschluss die Kre-
 
@@ -558,12 +554,12 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Das Hochschulförderungsgesetz vom 22. März 19914 wird aufgehoben.
+Das Hochschulförderungsgesetz vom 22. März 19915 wird aufgehoben.
 Art. 25
 
 Änderung bisherigen Rechts
 
-Das Bundesstatistikgesetz vom 9. Oktober 19925 wird wie folgt geändert:
+Das Bundesstatistikgesetz vom 9. Oktober 19926 wird wie folgt geändert:
 Art. 10 Abs. 3ter
 ...
 
@@ -573,18 +569,15 @@ Art. 26
 Entstehung und Auflösung der Schweizerischen
 Universitätskonferenz
 
-1 Die
+1 Die Schweizerische Universitätskonferenz erfüllt ihre Aufgaben, sobald und solan-
 
-Schweizerische Universitätskonferenz erfüllt ihre Aufgaben, sobald und
-solange mehr als die Hälfte der möglichen Vertragspartner auf Seiten der Kantone
-dem Vertragswerk beigetreten sind.
-
+ge mehr als die Hälfte der möglichen Vertragspartner auf Seiten der Kantone dem
+Vertragswerk beigetreten sind.
 2 Wenn die Schweizerische Universitätskonferenz ihre Aufgaben nicht aufnehmen
-
 oder erfüllen kann, trifft der Bundesrat Massnahmen für die Ausrichtung der Finanzhilfen.
 
-4
 5
+6
 
 8
 
@@ -602,15 +595,14 @@ Berechnung der Grundbeiträge
 1 Die Einführung der Berechnungsart nach diesem Gesetz erfolgt schrittweise.
 2 Im ersten Jahr werden 25 Prozent, im zweiten Jahr 50 Prozent, im dritten Jahr
 
-75 Prozent und im vierten 100 Prozent der Grundbeiträge nach Artikel 15 ausgerichtet. Der verbleibende Betrag wird nach den Artikeln 5 und 6 des Hochschulförderungsgesetzes vom 22. März 19916 verteilt.
+75 Prozent und im vierten 100 Prozent der Grundbeiträge nach Artikel 15 ausgerichtet. Der verbleibende Betrag wird nach den Artikeln 5 und 6 des Hochschulförderungsgesetzes vom 22. März 19917 verteilt.
 Art. 28
 
 Laufende Investitionen
 
-Die Verpflichtungen, die ein Universitätskanton vor der Inkraftsetzung dieses
-Gesetzes nach Treu und Glauben gestützt auf einen von einem kantonalen Parlament
+Die Verpflichtungen, die ein Universitätskanton vor der Inkraftsetzung dieses Gesetzes nach Treu und Glauben gestützt auf einen von einem kantonalen Parlament
 verabschiedeten Erlass eingegangen ist, werden in den Jahren 2000 bis 2002 nach
-dem Hochschulförderungsgesetz vom 22. März 19917 subventioniert.
+dem Hochschulförderungsgesetz vom 22. März 19918 subventioniert.
 
 3. Abschnitt: Referendum, Inkrafttreten und Geltungsdauer
 Art. 29
@@ -618,11 +610,11 @@ Art. 29
 2 Das Gesetz gilt bis zum 31. Dezember 2007.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 20008
+Datum des Inkrafttretens: 1. April 20009
 
-6
 7
 8
+9
 
 [AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
 [AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
