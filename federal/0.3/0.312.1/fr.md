@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20020701-fr-pdf-a.pdf"
+version: "2004-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20040607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20040607-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 12 octobre 2001
 Entré en vigueur pour la Suisse le 1er juillet 2002
 
-(Etat le 3 décembre 2002)
+(Etat le 24 août 2004)
 
 Préambule
 Les Etats Parties au présent Statut,
@@ -48,12 +48,11 @@ déterminés, à ces fins et dans l’intérêt des générations présentes et 
 une cour pénale internationale permanente et indépendante reliée au système des
 Nations Unies, ayant compétence à l’égard des crimes les plus graves qui touchent
 l’ensemble de la communauté internationale,
-
 RO 2002 3743; FF 2001 359
 1
 Art. 1 al. 1 de l’AF du 22 juin 2001 (RO 2002 3741)
 2
-RS 0.120; FF 2001 1170
+RS 0.120
 
 1
 
@@ -136,7 +135,7 @@ Le crime d’agression.
 2. La Cour exercera sa compétence à l’égard du crime d’agression quand une disposition aura été adoptée conformément aux art. 121 et 123, qui définira ce crime et
 fixera les conditions de l’exercice de la compétence de la Cour à son égard. Cette
 disposition devra être compatible avec les dispositions pertinentes de la Charte des
-Nations Unies3.
+Nations Unies.
 Art. 6
 
 Crime de génocide
@@ -154,8 +153,7 @@ Atteinte grave à l’intégrité physique ou mentale de membres du groupe;
 
 c)
 
-Soumission intentionnelle du groupe à des conditions d’existence devant
-entraîner sa destruction physique totale ou partielle;
+Soumission intentionnelle du groupe à des conditions d’existence devant entraîner sa destruction physique totale ou partielle;
 
 d)
 
@@ -172,9 +170,6 @@ Crimes contre l’humanité
 1. Aux fins du présent Statut, on entend par crime contre l’humanité l’un quelconque des actes ci-après lorsqu’il est commis dans le cadre d’une attaque généralisée
 ou systématique lancée contre toute population civile et en connaissance de cette
 attaque:
-
-3
-
 a)
 
 Meurtre;
@@ -191,15 +186,7 @@ d)
 
 Déportation ou transfert forcé de population;
 
-RS 0.120; FF 2001 1170
-
-3
-
-0.312.1
-
 e)
-
-Répression de certains délits
 
 Emprisonnement ou autre forme de privation grave de liberté physique en
 violation des dispositions fondamentales du droit international;
@@ -207,6 +194,11 @@ violation des dispositions fondamentales du droit international;
 f)
 
 Torture;
+3
+
+0.312.1
+
+Répression de certains délits
 
 g)
 
@@ -217,9 +209,8 @@ h)
 
 Persécution de tout groupe ou de toute collectivité identifiable pour des motifs d’ordre politique, racial, national, ethnique, culturel, religieux ou sexiste
 au sens du par. 3, ou en fonction d’autres critères universellement reconnus
-comme inadmissibles en droit international, en corrélation avec tout acte
-visé dans le présent paragraphe ou tout crime relevant de la compétence de
-la Cour;
+comme inadmissibles en droit international, en corrélation avec tout acte visé dans le présent paragraphe ou tout crime relevant de la compétence de la
+Cour;
 
 i)
 
@@ -232,8 +223,7 @@ Crime d’apartheid;
 k)
 
 Autres actes inhumains de caractère analogue causant intentionnellement de
-grandes souffrances ou des atteintes graves à l’intégrité physique ou à la
-santé physique ou mentale.
+grandes souffrances ou des atteintes graves à l’intégrité physique ou à la santé physique ou mentale.
 
 2. Aux fins du par. 1:
 
@@ -273,15 +263,15 @@ la douleur ou aux souffrances résultant uniquement de sanctions légales, inhé
 f)
 
 Par «grossesse forcée», on entend la détention illégale d’une femme mise
-enceinte de force, dans l’intention de modifier la composition ethnique
-d’une population ou de commettre d’autres violations graves du droit inter-
+enceinte de force, dans l’intention de modifier la composition ethnique d’une
+population ou de commettre d’autres violations graves du droit international.
+Cette définition ne peut en aucune manière s’interpréter comme ayant une
+incidence sur les lois nationales relatives à la grossesse;
 
 Cour pénale internationale - Statut de Rome
 
 0.312.1
 
-national. Cette définition ne peut en aucune manière s’interpréter comme
-ayant une incidence sur les lois nationales relatives à la grossesse;
 g)
 
 Par «persécution», on entend le déni intentionnel et grave de droits fondamentaux en violation du droit international, pour des motifs liés à l’identité
@@ -313,42 +303,37 @@ partie d’une série de crimes analogues commis sur une grande échelle.
 2. Aux fins du Statut, on entend par «crimes de guerre»:
 a)
 
-4
+3
 
-Les infractions graves aux Conventions de Genève du 12 août 19494, à savoir l’un quelconque des actes ci-après lorsqu’ils visent des personnes ou
+Les infractions graves aux Conventions de Genève du 12 août 19493, à savoir l’un quelconque des actes ci-après lorsqu’ils visent des personnes ou
 des biens protégés par les dispositions des Conventions de Genève:
 i)
 L’homicide intentionnel;
-ii) La torture ou les traitements inhumains, y compris les expériences
-biologiques;
-iii) Le fait de causer intentionnellement de grandes souffrances ou de
-porter gravement atteinte à l’intégrité physique ou à la santé;
+ii) La torture ou les traitements inhumains, y compris les expériences biologiques;
+iii) Le fait de causer intentionnellement de grandes souffrances ou de porter gravement atteinte à l’intégrité physique ou à la santé;
 iv) La destruction et l’appropriation de biens, non justifiées par des nécessités militaires et exécutées sur une grande échelle de façon illicite et
 arbitraire;
 v)
 Le fait de contraindre un prisonnier de guerre ou une personne protégée à servir dans les forces d’une puissance ennemie;
 vi) Le fait de priver intentionnellement un prisonnier de guerre ou toute
 autre personne protégée de son droit d’être jugé régulièrement et impartialement;
+vii) La déportation ou le transfert illégal ou la détention illégale;
+viii) La prise d’otages;
 
 RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
 5
 
 0.312.1
-
-Répression de certains délits
-
-vii) La déportation ou le transfert illégal ou la détention illégale;
-viii) La prise d’otages;
 b)
-
-5
 
 6
 
+Répression de certains délits
+
 Les autres violations graves des lois et coutumes applicables aux conflits
-armés internationaux dans le cadre établi du droit international, à savoir,
-l’un quelconque des actes ci-après:
+armés internationaux dans le cadre établi du droit international, à savoir, l’un
+quelconque des actes ci-après:
 i)
 Le fait de diriger intentionnellement des attaques contre la population
 civile en tant que telle ou contre des civils qui ne participent pas directement aux hostilités;
@@ -357,7 +342,7 @@ caractère civil, c’est-à-dire des biens qui ne sont pas des objectifs milita
 iii) Le fait de diriger intentionnellement des attaques contre le personnel,
 les installations, le matériel, les unités ou les véhicules employés dans
 le cadre d’une mission d’aide humanitaire ou de maintien de la paix
-conformément à la Charte des Nations Unies5, pour autant qu’ils aient
+conformément à la Charte des Nations Unies, pour autant qu’ils aient
 droit à la protection que le droit international des conflits armés garantit aux civils et aux biens de caractère civil;
 iv) Le fait de lancer intentionnellement une attaque en sachant qu’elle
 causera incidemment des pertes en vies humaines dans la population
@@ -365,38 +350,31 @@ civile, des blessures aux personnes civiles, des dommages aux biens de
 caractère civil ou des dommages étendus, durables et graves à l’environnement naturel qui seraient manifestement excessifs par rapport à
 l’ensemble de l’avantage militaire concret et direct attendu;
 v)
-Le fait d’attaquer ou de bombarder, par quelque moyen que ce soit,
-des villes, villages, habitations ou bâtiments qui ne sont pas défendus
-et qui ne sont pas des objectifs militaires;
+Le fait d’attaquer ou de bombarder, par quelque moyen que ce soit, des
+villes, villages, habitations ou bâtiments qui ne sont pas défendus et
+qui ne sont pas des objectifs militaires;
 vi) Le fait de tuer ou de blesser un combattant qui, ayant déposé les armes
 ou n’ayant plus de moyens de se défendre, s’est rendu à discrétion;
 vii) Le fait d’utiliser indûment le pavillon parlementaire, le drapeau ou les
 insignes militaires et l’uniforme de l’ennemi ou de l’Organisation des
 Nations Unies, ainsi que les signes distinctifs prévus par les Conventions de Genève, et, ce faisant, de causer la perte de vies humaines ou
 des blessures graves;
-viii) Le transfert, direct ou indirect, par une puissance occupante d’une
-partie de sa population civile, dans le territoire qu’elle occupe, ou la
-déportation ou le transfert à l’intérieur ou hors du territoire occupé de
-la totalité ou d’une partie de la population de ce territoire;
+viii) Le transfert, direct ou indirect, par une puissance occupante d’une partie de sa population civile, dans le territoire qu’elle occupe, ou la déportation ou le transfert à l’intérieur ou hors du territoire occupé de la
+totalité ou d’une partie de la population de ce territoire;
 ix) Le fait de diriger intentionnellement des attaques contre des bâtiments
 consacrés à la religion, à l’enseignement, à l’art, à la science ou à
 l’action caritative, des monuments historiques, des hôpitaux et des
 lieux où des malades ou des blessés sont rassemblés, à condition qu’ils
 ne soient pas des objectifs militaires;
-
-RS 0.120; FF 2001 1170
+x)
+Le fait de soumettre des personnes d’une partie adverse tombées en
+son pouvoir à des mutilations ou à des expériences médicales ou scientifiques quelles qu’elles soient qui ne sont ni motivées par un traitement médical, dentaire ou hospitalier, ni effectuées dans l’intérêt de
 
 Cour pénale internationale - Statut de Rome
 
 0.312.1
 
-x)
-
-Le fait de soumettre des personnes d’une partie adverse tombées en
-son pouvoir à des mutilations ou à des expériences médicales ou
-scientifiques quelles qu’elles soient qui ne sont ni motivées par un
-traitement médical, dentaire ou hospitalier, ni effectuées dans l’intérêt
-de ces personnes, et qui entraînent la mort de celles-ci ou mettent sérieusement en danger leur santé;
+ces personnes, et qui entraînent la mort de celles-ci ou mettent sérieusement en danger leur santé;
 xi) Le fait de tuer ou de blesser par traîtrise des individus appartenant à la
 nation ou à l’armée ennemie;
 xii) Le fait de déclarer qu’il ne sera pas fait de quartier;
@@ -405,9 +383,9 @@ où ces destructions ou saisies seraient impérieusement commandées
 par les nécessités de la guerre;
 xiv) Le fait de déclarer éteints, suspendus ou non recevables en justice les
 droits et actions des nationaux de la partie adverse;
-xv) Le fait pour un belligérant de contraindre les nationaux de la partie
-adverse à prendre part aux opérations de guerre dirigées contre leur
-pays, même s’ils étaient au service de ce belligérant avant le commencement de la guerre;
+xv) Le fait pour un belligérant de contraindre les nationaux de la partie adverse à prendre part aux opérations de guerre dirigées contre leur pays,
+même s’ils étaient au service de ce belligérant avant le commencement
+de la guerre;
 xvi) Le pillage d’une ville ou d’une localité, même prise d’assaut;
 xvii) Le fait d’employer du poison ou des armes empoisonnées;
 xviii) Le fait d’employer des gaz asphyxiants, toxiques ou similaires, ainsi
@@ -429,6 +407,7 @@ xxiii) Le fait d’utiliser la présence d’un civil ou d’une autre personne 
 la cible d’opérations militaires;
 xxiv) Le fait de diriger intentionnellement des attaques contre les bâtiments,
 le matériel, les unités et les moyens de transport sanitaires, et le personnel utilisant, conformément au droit international, les signes distinctifs prévus par les Conventions de Genève;
+
 7
 
 0.312.1
@@ -607,7 +586,7 @@ b)
 
 Si une situation dans laquelle un ou plusieurs de ces crimes paraissent avoir
 été commis est déférée au Procureur par le Conseil de sécurité agissant en
-vertu du chap. VII de la Charte des Nations Unies6; ou
+vertu du chap. VII de la Charte des Nations Unies; ou
 
 c)
 
@@ -637,10 +616,8 @@ l’accompagnent, qu’il existe une base raisonnable pour ouvrir une enquête e
 l’affaire semble relever de la compétence de la Cour, la Chambre préliminaire donne
 son autorisation, sans préjudice des décisions que la Cour prendra ultérieurement en
 matière de compétence et de recevabilité.
-
-6
-
-RS 0.120; FF 2001 1170
+5. Une réponse négative de la Chambre préliminaire n’empêche pas le Procureur de
+présenter par la suite une nouvelle demande en se fondant sur des faits ou des éléments de preuve nouveaux ayant trait à la même situation.
 
 11
 
@@ -648,8 +625,6 @@ RS 0.120; FF 2001 1170
 
 Répression de certains délits
 
-5. Une réponse négative de la Chambre préliminaire n’empêche pas le Procureur de
-présenter par la suite une nouvelle demande en se fondant sur des faits ou des éléments de preuve nouveaux ayant trait à la même situation.
 6. Si, après l’examen préliminaire visé aux par. 1 et 2, le Procureur conclut que les
 renseignements qui lui ont été soumis ne constituent pas une base raisonnable pour
 l’ouverture d’une enquête, il en avise ceux qui les lui ont fournis. Il ne lui est pas
@@ -662,7 +637,7 @@ Sursis à enquêter ou à poursuivre
 Aucune enquête ni aucune poursuite ne peuvent être engagées ni menées en vertu du
 présent Statut pendant les douze mois qui suivent la date à laquelle le Conseil de
 sécurité a fait une demande en ce sens à la Cour dans une résolution adoptée en
-vertu du chap. VII de la Charte des Nations Unies7; la demande peut être renouvelée
+vertu du chap. VII de la Charte des Nations Unies; la demande peut être renouvelée
 par le Conseil dans les mêmes conditions.
 Art. 17
 
@@ -694,11 +669,6 @@ L’affaire n’est pas suffisamment grave pour que la Cour y donne suite.
 2. Pour déterminer s’il y a manque de volonté de l’Etat dans un cas d’espèce, la
 Cour considère l’existence, eu égard aux garanties d’un procès équitable reconnues
 par le droit international, de l’une ou de plusieurs des circonstances suivantes:
-
-7
-
-12
-
 a)
 
 La procédure a été ou est engagée ou la décision de l’Etat a été prise dans le
@@ -709,19 +679,19 @@ b)
 
 La procédure a subi un retard injustifié qui, dans les circonstances, est incompatible avec l’intention de traduire en justice la personne concernée;
 
-RS 0.120; FF 2001 1170
-
-Cour pénale internationale - Statut de Rome
-
 c)
-
-0.312.1
 
 La procédure n’a pas été ou n’est pas menée de manière indépendante ou
 impartiale mais d’une manière qui, dans les circonstances, est incompatible
 avec l’intention de traduire en justice la personne concernée.
 
 3. Pour déterminer s’il y a incapacité de l’Etat dans un cas d’espèce, la Cour considère si l’Etat est incapable, en raison de l’effondrement de la totalité ou d’une partie
+12
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 substantielle de son propre appareil judiciaire ou de l’indisponibilité de celui-ci, de
 se saisir de l’accusé, de réunir les éléments de preuve et les témoignages nécessaires
 ou de mener autrement à bien la procédure.
@@ -732,40 +702,40 @@ Décision préliminaire sur la recevabilité
 1. Lorsqu’une situation a été déférée à la Cour comme le prévoit l’art. 13, al. a), et
 que le Procureur a déterminé qu’il y aurait une base raisonnable pour ouvrir une enquête, ou lorsque le Procureur a ouvert une enquête au titre des art. 13, par. c), et 15,
 le Procureur le notifie à tous les Etats Parties et aux Etats qui, selon les renseignements disponibles, auraient normalement compétence à l’égard des crimes dont il
-s’agit. Il peut le faire à titre confidentiel et, quand il juge que cela est nécessaire
-pour protéger des personnes, prévenir la destruction d’éléments de preuve ou empêcher la fuite de personnes, il peut restreindre l’étendue des renseignements qu’il
-communique aux Etats.
+s’agit. Il peut le faire à titre confidentiel et, quand il juge que cela est nécessaire pour
+protéger des personnes, prévenir la destruction d’éléments de preuve ou empêcher la
+fuite de personnes, il peut restreindre l’étendue des renseignements qu’il communique aux Etats.
 2. Dans le mois qui suit la réception de cette notification, un Etat peut informer la
-Cour qu’il ouvre ou a ouvert une enquête sur ses ressortissants ou d’autres personnes sous sa juridiction pour des actes criminels qui pourraient être constitutifs des
-crimes visés à l’art. 5 et qui ont un rapport avec les renseignements notifiés aux
-Etats. Si l’Etat le lui demande, le Procureur lui défère le soin de l’enquête sur ces
-personnes, à moins que la Chambre préliminaire ne l’autorise, sur sa demande, à
-faire enquête lui-même.
+Cour qu’il ouvre ou a ouvert une enquête sur ses ressortissants ou d’autres personnes
+sous sa juridiction pour des actes criminels qui pourraient être constitutifs des crimes
+visés à l’art. 5 et qui ont un rapport avec les renseignements notifiés aux Etats. Si
+l’Etat le lui demande, le Procureur lui défère le soin de l’enquête sur ces personnes,
+à moins que la Chambre préliminaire ne l’autorise, sur sa demande, à faire enquête
+lui-même.
 3. Ce sursis à enquêter peut être réexaminé par le Procureur six mois après avoir été
 décidé, ou à tout moment où il se sera produit un changement notable de circonstances découlant du manque de volonté ou de l’incapacité de l’Etat de mener véritablement à bien l’enquête.
 4. L’Etat intéressé ou le Procureur peut relever appel devant la Chambre d’appel de
 la décision de la Chambre préliminaire, comme le prévoit l’art. 82. Cet appel peut
 être examiné selon une procédure accélérée.
-5. Lorsqu’il sursoit à enquêter comme prévu au par. 2, le Procureur peut demander
-à l’Etat concerné de lui rendre régulièrement compte des progrès de son enquête et,
-le cas échéant, des poursuites engagées par la suite. Les Etats Parties répondent à ces
+5. Lorsqu’il sursoit à enquêter comme prévu au par. 2, le Procureur peut demander à
+l’Etat concerné de lui rendre régulièrement compte des progrès de son enquête et, le
+cas échéant, des poursuites engagées par la suite. Les Etats Parties répondent à ces
 demandes sans retard injustifié.
 6. En attendant la décision de la Chambre préliminaire, ou à tout moment après
 avoir décidé de surseoir à son enquête comme le prévoit le présent article, le Procureur peut, à titre exceptionnel, demander à la Chambre préliminaire l’autorisation de
 prendre les mesures d’enquête nécessaires pour préserver des éléments de preuve
 dans le cas où l’occasion de recueillir des éléments de preuve importants ne se représentera pas ou s’il y a un risque appréciable que ces éléments de preuve ne soient
 plus disponibles par la suite.
+7. L’Etat qui a contesté une décision de la Chambre préliminaire en vertu du présent
+article peut contester la recevabilité d’une affaire au regard de l’art. 19 en invoquant
+des faits nouveaux ou un changement de circonstances notables.
 
 13
 
 0.312.1
+Art. 19
 
 Répression de certains délits
-
-7. L’Etat qui a contesté une décision de la Chambre préliminaire en vertu du présent
-article peut contester la recevabilité d’une affaire au regard de l’art. 19 en invoquant
-des faits nouveaux ou un changement de circonstances notables.
-Art. 19
 
 Contestations de la compétence de la Cour ou de la recevabilité
 d’une affaire
@@ -813,19 +783,19 @@ b)
 De recueillir la déposition ou le témoignage d’un témoin ou de mener à bien
 les opérations de rassemblement et d’examen des éléments de preuve commencées avant que l’exception ait été soulevée;
 
-Cour pénale internationale - Statut de Rome
-
 c)
-
-0.312.1
 
 D’empêcher, en coopération avec les Etats concernés, la fuite des personnes
 contre lesquelles le Procureur a déjà requis un mandat d’arrêt conformément
 à l’art. 58.
 
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 9. Une exception n’entache en rien la validité de toute action du Procureur ou de
-toute ordonnance rendue ou de tout mandat délivré par la Cour avant que
-l’exception ait été soulevée.
+toute ordonnance rendue ou de tout mandat délivré par la Cour avant que l’exception
+ait été soulevée.
 10. Quand la Cour a jugé une affaire irrecevable au regard de l’art. 17, le Procureur
 peut lui demander de reconsidérer sa décision s’il est certain que des faits nouvellement apparus infirment les raisons pour lesquelles l’affaire avait été jugée irrecevable en vertu de l’art. 17.
 11. Si, eu égard aux questions visées à l’art. 17, le Procureur sursoit à enquêter, il
@@ -835,9 +805,9 @@ Art. 20
 
 Ne bis in idem
 
-1. Sauf disposition contraire du présent Statut, nul ne peut être jugé par la Cour
-pour des actes constitutifs de crimes pour lesquels il a déjà été condamné ou acquitté
-par elle.
+1. Sauf disposition contraire du présent Statut, nul ne peut être jugé par la Cour pour
+des actes constitutifs de crimes pour lesquels il a déjà été condamné ou acquitté par
+elle.
 2. Nul ne peut être jugé par une autre juridiction pour un crime visé à l’art. 5 pour
 lequel il a déjà été condamné ou acquitté par la Cour.
 3. Quiconque a été jugé par une autre juridiction pour un comportement tombant
@@ -874,15 +844,16 @@ c)
 A défaut, les principes généraux du droit dégagés par la Cour à partir des
 lois nationales représentant les différents systèmes juridiques du monde, y
 compris, selon qu’il convient, les lois nationales des Etats sous la juridiction
+desquels tomberait normalement le crime, si ces principes ne sont pas incompatibles avec le présent Statut ni avec le droit international et les règles
+et normes internationales reconnues.
 15
 
 0.312.1
 
 Répression de certains délits
 
-desquels tomberait normalement le crime, si ces principes ne sont pas incompatibles avec le présent Statut ni avec le droit international et les règles
-et normes internationales reconnues.
-2. La Cour peut appliquer les principes et règles de droit tels qu’elle les a interprétés dans ses décisions antérieures.
+2. La Cour peut appliquer les principes et règles de droit tels qu’elle les a interprétés
+dans ses décisions antérieures.
 3. L’application et l’interprétation du droit prévues au présent article doivent être
 compatibles avec les droits de l’homme internationalement reconnus et exemptes de
 toute discrimination fondée sur des considérations telles que l’appartenance à l’un
@@ -922,6 +893,8 @@ Responsabilité pénale individuelle
 1. La Cour est compétente à l’égard des personnes physiques en vertu du présent
 Statut.
 2. Quiconque commet un crime relevant de la compétence de la Cour est individuellement responsable et peut être puni conformément au présent Statut.
+3. Aux termes du présent Statut, une personne est pénalement responsable et peut
+être punie pour un crime relevant de la compétence de la Cour si:
 
 16
 
@@ -929,13 +902,10 @@ Cour pénale internationale - Statut de Rome
 
 0.312.1
 
-3. Aux termes du présent Statut, une personne est pénalement responsable et peut
-être punie pour un crime relevant de la compétence de la Cour si:
 a)
 
 Elle commet un tel crime, que ce soit individuellement, conjointement avec
-une autre personne ou par l’intermédiaire d’une autre personne, que cette
-autre personne soit ou non pénalement responsable;
+une autre personne ou par l’intermédiaire d’une autre personne, que cette autre personne soit ou non pénalement responsable;
 
 b)
 
@@ -962,8 +932,7 @@ ce crime;
 
 e)
 
-S’agissant du crime de génocide, elle incite directement et publiquement
-autrui à le commettre;
+S’agissant du crime de génocide, elle incite directement et publiquement autrui à le commettre;
 
 f)
 
@@ -990,15 +959,14 @@ fondée sur la qualité officielle. En particulier, la qualité officielle de ch
 de gouvernement, de membre d’un gouvernement ou d’un parlement, de représentant élu ou d’agent d’un Etat, n’exonère en aucun cas de la responsabilité pénale au
 regard du présent Statut, pas plus qu’elle ne constitue en tant que telle un motif de
 réduction de la peine.
-
+2. Les immunités ou règles de procédure spéciales qui peuvent s’attacher à la qualité officielle d’une personne, en vertu du droit interne ou du droit international,
+n’empêchent pas la Cour d’exercer sa compétence à l’égard de cette personne.
 17
 
 0.312.1
 
 Répression de certains délits
 
-2. Les immunités ou règles de procédure spéciales qui peuvent s’attacher à la qualité officielle d’une personne, en vertu du droit interne ou du droit international,
-n’empêchent pas la Cour d’exercer sa compétence à l’égard de cette personne.
 Art. 28
 
 Responsabilité des chefs militaires et autres supérieurs hiérarchiques
@@ -1042,22 +1010,21 @@ Art. 30
 
 Elément psychologique
 
-1. Sauf disposition contraire, nul n’est pénalement responsable et ne peut être puni
-à raison d’un crime relevant de la compétence de la Cour que si l’élément matériel
-du crime est commis avec intention et connaissance.
-
-18
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
+1. Sauf disposition contraire, nul n’est pénalement responsable et ne peut être puni à
+raison d’un crime relevant de la compétence de la Cour que si l’élément matériel du
+crime est commis avec intention et connaissance.
 2. Il y a intention au sens du présent article lorsque:
 a)
 
+18
+
 Relativement à un comportement, une personne entend adopter ce comportement;
 
+Cour pénale internationale - Statut de Rome
+
 b)
+
+0.312.1
 
 Relativement à une conséquence, une personne entend causer cette conséquence ou est consciente que celle-ci adviendra dans le cours normal des
 événements.
@@ -1079,11 +1046,11 @@ faculté de comprendre le caractère délictueux ou la nature de son comportemen
 
 b)
 
-Elle était dans un état d’intoxication qui la privait de la faculté de comprendre le caractère délictueux ou la nature de son comportement, ou de maîtriser celui-ci pour le conformer aux exigences de la loi, à moins qu’elle ne se
-soit volontairement intoxiquée dans des circonstances telles qu’elle savait
-que, du fait de son intoxication, elle risquait d’adopter un comportement
-constituant un crime relevant de la compétence de la Cour, ou qu’elle n’ait
-tenu aucun compte de ce risque;
+Elle était dans un état d’intoxication qui la privait de la faculté de comprendre le caractère délictueux ou la nature de son comportement, ou de maîtriser
+celui-ci pour le conformer aux exigences de la loi, à moins qu’elle ne se soit
+volontairement intoxiquée dans des circonstances telles qu’elle savait que,
+du fait de son intoxication, elle risquait d’adopter un comportement constituant un crime relevant de la compétence de la Cour, ou qu’elle n’ait tenu
+aucun compte de ce risque;
 
 c)
 
@@ -1106,15 +1073,16 @@ eu l’intention de causer un dommage plus grand que celui qu’elle cherchait �
 i) Soit exercée par d’autres personnes;
 ii) Soit constituée par d’autres circonstances indépendantes de sa volonté.
 
+2. La Cour se prononce sur la question de savoir si les motifs d’exonération de la
+responsabilité pénale prévus dans le présent Statut sont applicables au cas dont elle
+est saisie.
+
 19
 
 0.312.1
 
 Répression de certains délits
 
-2. La Cour se prononce sur la question de savoir si les motifs d’exonération de la
-responsabilité pénale prévus dans le présent Statut sont applicables au cas dont elle
-est saisie.
 3. Lors du procès, la Cour peut prendre en considération un motif d’exonération
 autre que ceux qui sont prévus au par. 1, si ce motif découle du droit applicable indiqué à l’art. 21. La procédure d’examen de ce motif d’exonération est fixée dans le
 Règlement de procédure et de preuve.
@@ -1156,17 +1124,13 @@ Art. 34
 Organes de la Cour
 
 Les organes de la Cour sont les suivants:
-
-20
-
 a)
 
 La Présidence;
 
 b)
 
-Une Section des appels, une Section de première instance et une Section
-préliminaire;
+Une Section des appels, une Section de première instance et une Section préliminaire;
 
 c)
 
@@ -1176,16 +1140,18 @@ d)
 
 Le Greffe.
 
-Cour pénale internationale - Statut de Rome
-
 Art. 35
-
-0.312.1
 
 Exercice des fonctions des juges
 
 1. Tous les juges sont élus en tant que membres à plein temps de la Cour et sont
 disponibles pour exercer leurs fonctions à plein temps dès que commence leur mandat.
+20
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 2. Les juges qui composent la Présidence exercent leurs fonctions à plein temps dès
 leur élection.
 3. La Présidence peut, en fonction de la charge de travail de la Cour et en consultation avec les autres juges, décider périodiquement de la mesure dans laquelle ceux-ci
@@ -1217,8 +1183,6 @@ i)
 
 ii)
 
-3. a)
-
 Quand la proposition d’augmenter le nombre des juges a été adoptée
 conformément à l’al. b), l’élection des juges supplémentaires a lieu à la
 réunion suivante de l’Assemblée des Etats Parties, conformément aux
@@ -1229,8 +1193,19 @@ le justifie, de réduire le nombre des juges, mais pas en deçà du nombre
 fixé au par. 1. La proposition est examinée selon la procédure établie
 aux al. a) et b). Si elle est adoptée, le nombre des juges diminue progressivement à mesure que le mandat des juges en exercice vient à expiration, et ainsi jusqu’à ce que le nombre prévu soit atteint.
 
+3. a)
+
 Les juges sont choisis parmi des personnes jouissant d’une haute considération morale, connues pour leur impartialité et leur intégrité et réunissant les
 conditions requises dans leurs Etats respectifs pour l’exercice des plus hautes fonctions judiciaires.
+
+b)
+
+Tout candidat à un siège à la Cour doit:
+i) Avoir une compétence reconnue dans les domaines du droit pénal et de
+la procédure pénale ainsi que l’expérience nécessaire du procès pénal,
+que ce soit en qualité de juge, de procureur ou d’avocat, ou en toute autre qualité similaire; ou
+ii) Avoir une compétence reconnue dans des domaines pertinents du droit
+international, tels que le droit international humanitaire et les droits de
 
 21
 
@@ -1238,18 +1213,8 @@ conditions requises dans leurs Etats respectifs pour l’exercice des plus haute
 
 Répression de certains délits
 
-b)
-
-Tout candidat à un siège à la Cour doit:
-i) Avoir une compétence reconnue dans les domaines du droit pénal et de
-la procédure pénale ainsi que l’expérience nécessaire du procès pénal,
-que ce soit en qualité de juge, de procureur ou d’avocat, ou en toute
-autre qualité similaire; ou
-ii) Avoir une compétence reconnue dans des domaines pertinents du droit
-international, tels que le droit international humanitaire et les droits de
 l’homme, ainsi qu’une grande expérience dans une profession juridique
 qui présente un intérêt pour le travail judiciaire de la Cour;
-
 c)
 
 Tout candidat à un siège à la Cour doit avoir une excellente connaissance et
@@ -1294,18 +1259,11 @@ de la liste B. Les élections suivantes sont organisées de manière à mainteni
 proportion entre les juges élus sur l’une et l’autre listes.
 6. a)
 
-22
-
 Les juges sont élus au scrutin secret lors d’une réunion de l’Assemblée des
 Etats Parties convoquée à cet effet en vertu de l’art. 112. Sous réserve du
-par. 7, sont élus les 18 candidats ayant obtenu le nombre de voix le plus
-élevé et la majorité des deux tiers des Etats Parties présents et votants.
-
-Cour pénale internationale - Statut de Rome
+par. 7, sont élus les 18 candidats ayant obtenu le nombre de voix le plus élevé et la majorité des deux tiers des Etats Parties présents et votants.
 
 b)
-
-0.312.1
 
 S’il reste des sièges à pourvoir à l’issue du premier tour de scrutin, il est
 procédé à des scrutins successifs conformément à la procédure établie à
@@ -1316,12 +1274,18 @@ celui qui peut être considéré comme le ressortissant de plus d’un Etat est 
 ressortissant de l’Etat où il exerce habituellement ses droits civils et politiques.
 8. a)
 
+22
+
 Dans le choix des juges, les Etats Parties tiennent compte de la nécessité
 d’assurer, dans la composition de la Cour:
 i) La représentation des principaux systèmes juridiques du monde;
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 ii) Une représentation géographique équitable; et
 iii) Une représentation équitable des hommes et des femmes;
-
 b)
 
 Les Etats Parties tiennent également compte de la nécessité d’assurer la présence de juges spécialisés dans certaines matières, y compris, mais sans s’y
@@ -1358,19 +1322,13 @@ Art. 38
 
 La Présidence
 
-1. Le Président et les Premier et Second Vice-Présidents sont élus à la majorité absolue des juges. Ils sont élus pour trois ans, ou jusqu’à l’expiration de leur mandat
-de juge si celui-ci prend fin avant trois ans. Ils sont rééligibles une fois.
+1. Le Président et les Premier et Second Vice-Présidents sont élus à la majorité absolue des juges. Ils sont élus pour trois ans, ou jusqu’à l’expiration de leur mandat de
+juge si celui-ci prend fin avant trois ans. Ils sont rééligibles une fois.
 2. Le Premier Vice-Président remplace le Président lorsque celui-ci est empêché ou
-récusé. Le second Vice-Président remplace le Président lorsque celui-ci et le Premier Vice-Président sont tous deux empêchés ou récusés.
-
-23
-
-0.312.1
-
-Répression de certains délits
-
-3. Le Président, le Premier Vice-Président et le Second Vice-Président composent
-la Présidence, laquelle est chargée:
+récusé. Le second Vice-Président remplace le Président lorsque celui-ci et le Premier
+Vice-Président sont tous deux empêchés ou récusés.
+3. Le Président, le Premier Vice-Président et le Second Vice-Président composent la
+Présidence, laquelle est chargée:
 a)
 
 De la bonne administration de la Cour, à l’exception du Bureau du Procureur; et
@@ -1381,6 +1339,13 @@ Des autres fonctions qui lui sont conférées conformément au présent Statut.
 
 4. Dans l’exercice des attributions visées au par. 3, al. a), la Présidence agit en coordination avec le Procureur, dont elle recherche l’accord pour toutes les questions
 d’intérêt commun.
+
+23
+
+0.312.1
+
+Répression de certains délits
+
 Art. 39
 
 Les Chambres
@@ -1402,6 +1367,15 @@ b)
 
 i)
 
+La Chambre d’appel est composée de tous les juges de la Section des
+appels;
+ii) Les fonctions de la Chambre de première instance sont exercées par
+trois juges de la Section de première instance;
+iii) Les fonctions de la Chambre préliminaire sont exercées soit par trois
+juges de la Section préliminaire soit par un seul juge de cette Section
+conformément au présent Statut et au Règlement de procédure et de
+preuve;
+
 c)
 
 Aucune disposition du présent paragraphe n’interdit la constitution simultanée de plus d’une chambre de première instance ou chambre préliminaire
@@ -1418,21 +1392,6 @@ b)
 Les juges affectés à la Section des appels y siègent pendant toute la durée de
 leur mandat.
 
-24
-
-La Chambre d’appel est composée de tous les juges de la Section des
-appels;
-ii) Les fonctions de la Chambre de première instance sont exercées par
-trois juges de la Section de première instance;
-iii) Les fonctions de la Chambre préliminaire sont exercées soit par trois
-juges de la Section préliminaire soit par un seul juge de cette Section
-conformément au présent Statut et au Règlement de procédure et de
-preuve;
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 4. Les juges affectés à la Section des appels siègent exclusivement dans cette Section. Aucune disposition du présent article n’interdit toutefois l’affectation provisoire de juges de la Section de première instance à la Section préliminaire, ou inversement, si la Présidence estime que le travail de la Cour l’exige, étant entendu qu’un
 juge qui a participé à la phase préliminaire d’une affaire n’est en aucun cas autorisé
 à siéger à la Chambre de première instance saisie de cette affaire.
@@ -1445,9 +1404,15 @@ Indépendance des juges
 fonctions judiciaires ou faire douter de leur indépendance.
 3. Les juges tenus d’exercer leurs fonctions à plein temps au siège de la Cour ne
 doivent se livrer à aucune autre activité de caractère professionnel.
+24
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 4. Toute question qui soulève l’application des par. 2 et 3 est tranchée à la majorité
-absolue des juges. Un juge ne participe pas à la décision portant sur une question
-qui le concerne.
+absolue des juges. Un juge ne participe pas à la décision portant sur une question qui
+le concerne.
 Art. 41
 
 Décharge et récusation des juges
@@ -1460,8 +1425,7 @@ de preuve.
 Un juge ne peut participer au règlement d’aucune affaire dans laquelle son
 impartialité pourrait raisonnablement être mise en doute pour un motif quelconque. Un juge est récusé pour une affaire conformément au présent paragraphe notamment s’il est intervenu auparavant, à quelque titre que ce soit,
 dans cette affaire devant la Cour ou dans une affaire pénale connexe au niveau national dans laquelle la personne faisant l’objet de l’enquête ou des
-poursuites était impliquée. Un juge peut aussi être récusé pour les autres
-motifs prévus par le Règlement de procédure et de preuve.
+poursuites était impliquée. Un juge peut aussi être récusé pour les autres motifs prévus par le Règlement de procédure et de preuve.
 
 b)
 
@@ -1481,18 +1445,11 @@ Le Bureau du Procureur
 1. Le Bureau du Procureur agit indépendamment en tant qu’organe distinct au sein
 de la Cour. Il est chargé de recevoir les communications et tout renseignement dûment étayé concernant les crimes relevant de la compétence de la Cour, de les examiner, de conduire les enquêtes et de soutenir l’accusation devant la Cour. Ses
 membres ne sollicitent ni n’acceptent d’instructions d’aucune source extérieure.
-
-25
-
-0.312.1
-
-Répression de certains délits
-
 2. Le Bureau est dirigé par le Procureur. Celui-ci a toute autorité sur la gestion et
-l’administration du Bureau, y compris le personnel, les installations et les autres ressources. Le Procureur est secondé par un ou plusieurs procureurs adjoints, habilités
-à procéder à tous les actes que le présent Statut requiert du Procureur. Le Procureur
-et les procureurs adjoints sont de nationalités différentes. Ils exercent leurs fonctions
-à plein temps.
+l’administration du Bureau, y compris le personnel, les installations et les autres ressources. Le Procureur est secondé par un ou plusieurs procureurs adjoints, habilités à
+procéder à tous les actes que le présent Statut requiert du Procureur. Le Procureur et
+les procureurs adjoints sont de nationalités différentes. Ils exercent leurs fonctions à
+plein temps.
 3. Le Procureur et les procureurs adjoints doivent jouir d’une haute considération
 morale et avoir de solides compétences et une grande expérience pratique en matière
 de poursuites ou de procès dans des affaires pénales. Ils doivent avoir une excellente
@@ -1501,12 +1458,19 @@ Cour.
 4. Le Procureur est élu au scrutin secret par l’Assemblée des Etats Parties, à la majorité absolue des membres de celle-ci. Les procureurs adjoints sont élus de la même
 façon sur une liste de candidats présentée par le Procureur. Le Procureur présente
 trois candidats pour chaque poste de procureur adjoint à pourvoir. À moins qu’il ne
+25
+
+0.312.1
+
+Répression de certains délits
+
 soit décidé d’un mandat plus court au moment de leur élection, le Procureur et les
 procureurs adjoints exercent leurs fonctions pendant neuf ans et ne sont pas rééligibles.
 5. Ni le Procureur ni les procureurs adjoints n’exercent d’activité risquant d’être
 incompatible avec leurs fonctions en matière de poursuites ou de faire douter de leur
 indépendance. Ils ne se livrent à aucune autre activité de caractère professionnel.
-6. La Présidence peut décharger, à sa demande, le Procureur ou un procureur adjoint de ses fonctions dans une affaire déterminée.
+6. La Présidence peut décharger, à sa demande, le Procureur ou un procureur adjoint
+de ses fonctions dans une affaire déterminée.
 7. Ni le Procureur, ni les procureurs adjoints ne peuvent participer au règlement
 d’une affaire dans laquelle leur impartialité pourrait être raisonnablement mise en
 doute pour un motif quelconque. Ils sont récusés pour une affaire conformément au
@@ -1528,14 +1492,7 @@ ses observations sur la question.
 9. Le Procureur nomme des conseillers qui sont des spécialistes du droit relatif à
 certaines questions, y compris, mais sans s’y limiter, celles des violences sexuelles,
 des violences à motivation sexiste et des violences contre les enfants.
-
-26
-
-Cour pénale internationale - Statut de Rome
-
 Art. 43
-
-0.312.1
 
 Le Greffe
 
@@ -1550,6 +1507,12 @@ et d’une grande compétence, ayant une excellente connaissance et une pratique
 compte des recommandations éventuelles de l’Assemblée des Etats Parties. Si le besoin s’en fait sentir, ils élisent de la même manière un greffier adjoint sur recommandation du Greffier.
 5. Le Greffier est élu pour cinq ans, est rééligible une fois et exerce ses fonctions à
 plein temps. Le Greffier adjoint est élu pour cinq ans ou pour un mandat plus court,
+26
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 selon ce qui peut être décidé à la majorité absolue des juges; il est appelé à exercer
 ses fonctions selon les exigences du service.
 6. Le Greffier crée, au sein du Greffe, une division d’aide aux victimes et aux témoins. Cette division est chargée, en consultation avec le Bureau du Procureur, de
@@ -1568,13 +1531,6 @@ l’art. 36, par. 8.
 3. Le Greffier, en accord avec la Présidence et le Procureur, propose le Statut du
 personnel, qui comprend les conditions de nomination, de rémunération et de cessation de fonctions. Le Statut du personnel est approuvé par l’Assemblée des Etats
 Parties.
-
-27
-
-0.312.1
-
-Répression de certains délits
-
 4. La Cour peut, dans des circonstances exceptionnelles, avoir recours à l’expertise
 de personnel mis à sa disposition à titre gracieux par des Etats Parties, des organisations intergouvernementales ou des organisations non gouvernementales pour aider
 tout organe de la Cour dans ses travaux. Le Procureur peut accepter un tel personnel
@@ -1600,7 +1556,12 @@ a)
 Il est établi qu’il a commis une faute lourde ou un manquement grave aux
 devoirs que lui impose le présent Statut, selon ce qui est prévu dans le Règlement de procédure et de preuve; ou
 
+27
+
+0.312.1
 b)
+
+Répression de certains délits
 
 Il se trouve dans l’incapacité d’exercer ses fonctions, telles que les définit le
 présent Statut.
@@ -1621,21 +1582,14 @@ c)
 Dans le cas d’un procureur adjoint, à la majorité absolue des Etats Parties
 sur recommandation du Procureur.
 
-3. La décision concernant la perte de fonctions du Greffier ou du Greffier adjoint
-est prise à la majorité absolue des juges.
+3. La décision concernant la perte de fonctions du Greffier ou du Greffier adjoint est
+prise à la majorité absolue des juges.
 4. Un juge, un procureur, un procureur adjoint, un greffier ou un greffier adjoint
 dont le comportement ou l’aptitude à exercer les fonctions prévues par le présent
 Statut sont contestés en vertu du présent article a toute latitude pour produire et recevoir des éléments de preuve et pour faire valoir ses arguments conformément au
 Règlement de procédure et de preuve. Il ne participe pas autrement à l’examen de la
 question.
-
-28
-
-Cour pénale internationale - Statut de Rome
-
 Art. 47
-
-0.312.1
 
 Sanctions disciplinaires
 
@@ -1660,7 +1614,13 @@ Cour, conformément à l’accord sur les privilèges et immunités de la Cour.
 5. Les privilèges et immunités peuvent être levés:
 a)
 
+28
+
 Dans le cas d’un juge ou du Procureur, par décision prise à la majorité absolue des juges;
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
 
 b)
 
@@ -1689,17 +1649,11 @@ Langues officielles et langues de travail
 français et le russe. Les arrêts de la Cour ainsi que les autres décisions réglant des
 questions fondamentales qui lui sont soumises sont publiés dans les langues officielles. La Présidence détermine, au regard des critères fixés par le Règlement de
 procédure et de preuve, quelles décisions peuvent être considérées aux fins du présent paragraphe comme réglant des questions fondamentales.
-
-29
-
-0.312.1
-
-Répression de certains délits
-
 2. Les langues de travail de la Cour sont l’anglais et le français. Le Règlement de
 procédure et de preuve définit les cas dans lesquels d’autres langues officielles peuvent être employées comme langues de travail.
-3. A la demande d’une partie à une procédure ou d’un Etat autorisé à intervenir
-dans une procédure, la Cour autorise l’emploi par cette partie ou cet Etat d’une langue autre que l’anglais ou le français si elle l’estime justifié.
+3. A la demande d’une partie à une procédure ou d’un Etat autorisé à intervenir dans
+une procédure, la Cour autorise l’emploi par cette partie ou cet Etat d’une langue
+autre que l’anglais ou le français si elle l’estime justifié.
 Art. 51
 
 Règlement de procédure et de preuve
@@ -1728,7 +1682,13 @@ les juges peuvent, à la majorité des deux tiers, établir des règles provisoi
 s’appliquent jusqu’à ce que l’Assemblée des Etats Parties, à sa réunion ordinaire ou
 extraordinaire suivante, les adopte, les modifie ou les rejette.
 4. Le Règlement de procédure et de preuve, les amendements s’y rapportant et les
-règles provisoires sont conformes aux dispositions du présent Statut. Les amendements au Règlement de procédure et de preuve ainsi que les règles provisoires ne
+règles provisoires sont conformes aux dispositions du présent Statut. Les amende29
+
+0.312.1
+
+Répression de certains délits
+
+ments au Règlement de procédure et de preuve ainsi que les règles provisoires ne
 s’appliquent pas rétroactivement au préjudice de la personne qui fait l’objet d’une
 enquête, de poursuites ou d’une condamnation.
 5. En cas de conflit entre le Statut et le Règlement de procédure et de preuve, le
@@ -1747,12 +1707,6 @@ leur adoption, à moins que les juges n’en décident autrement. Ils sont commu
 immédiatement après leur adoption aux Etats Parties, pour observation. Ils restent en
 vigueur si la majorité des Etats Parties n’y fait pas objection dans les six mois.
 
-30
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 Chapitre V Enquête et poursuites
 Art. 53
 
@@ -1763,9 +1717,9 @@ ouvre une enquête, à moins qu’il ne conclue qu’il n’y a pas de base rais
 poursuivre en vertu du présent Statut. Pour prendre sa décision, le Procureur examine:
 a)
 
-Si les renseignements en sa possession fournissent une base raisonnable
-pour croire qu’un crime relevant de la compétence de la Cour a été ou est en
-voie d’être commis;
+Si les renseignements en sa possession fournissent une base raisonnable pour
+croire qu’un crime relevant de la compétence de la Cour a été ou est en voie
+d’être commis;
 
 b)
 
@@ -1781,6 +1735,9 @@ S’il ou elle conclut qu’il n’y a pas de base raisonnable pour poursuivre e
 conclusion est fondée exclusivement sur les considérations visées à l’al. c), le Procureur en informe la Chambre préliminaire.
 2. Si, après enquête, le Procureur conclut qu’il n’y a pas de base suffisante pour
 engager des poursuites:
+
+30
+
 a)
 
 Parce qu’il n’y a pas de base suffisante, en droit ou en fait, pour demander
@@ -1790,14 +1747,19 @@ b)
 
 Parce que l’affaire est irrecevable au regard de l’art. 17; ou
 
+Cour pénale internationale - Statut de Rome
+
 c)
+
+0.312.1
 
 Parce que poursuivre ne servirait pas les intérêts de la justice, compte tenu
 de toutes les circonstances, y compris la gravité du crime, les intérêts des
 victimes, l’âge ou le handicap de l’auteur présumé et son rôle dans le crime
 allégué;
 
-il ou elle informe de sa conclusion et des raisons qui l’ont motivée la Chambre préliminaire et l’Etat qui lui a déféré la situation conformément à l’art. 14, ou le Conseil de sécurité s’il s’agit d’une situation visée à l’art. 13, par. b).
+il ou elle informe de sa conclusion et des raisons qui l’ont motivée la Chambre préliminaire et l’Etat qui lui a déféré la situation conformément à l’art. 14, ou le Conseil
+de sécurité s’il s’agit d’une situation visée à l’art. 13, par. b).
 3. a)
 
 A la demande de l’Etat qui a déféré la situation conformément à l’art. 14, ou
@@ -1814,13 +1776,7 @@ la Chambre préliminaire.
 
 4. Le Procureur peut à tout moment reconsidérer sa décision d’ouvrir ou non une
 enquête ou d’engager ou non des poursuites à la lumière de faits ou de renseignements nouveaux.
-31
-
-0.312.1
-
 Art. 54
-
-Répression de certains délits
 
 Devoirs et pouvoirs du Procureur en matière d’enquêtes
 
@@ -1834,10 +1790,8 @@ b)
 
 Prend les mesures propres à assurer l’efficacité des enquêtes et des poursuites visant des crimes relevant de la compétence de la Cour. Ce faisant, il a
 égard aux intérêts et à la situation personnelle des victimes et des témoins, y
-compris leur âge, leur sexe, tel que défini à l’art. 7, par. 3, et leur état de
-santé; il tient également compte de la nature du crime, en particulier lorsque
-celui-ci comporte des violences sexuelles, des violences à caractère sexiste
-ou des violences contre des enfants; et
+compris leur âge, leur sexe, tel que défini à l’art. 7, par. 3, et leur état de santé; il tient également compte de la nature du crime, en particulier lorsque celui-ci comporte des violences sexuelles, des violences à caractère sexiste ou
+des violences contre des enfants; et
 
 c)
 
@@ -1854,17 +1808,19 @@ Avec l’autorisation de la Chambre préliminaire en vertu de l’art. 57, par. 
 al. d).
 
 3. Le Procureur peut:
-
-32
-
 a)
 
 Recueillir et examiner des éléments de preuve;
 
+31
+
+0.312.1
+
+Répression de certains délits
+
 b)
 
-Convoquer et interroger des personnes faisant l’objet d’une enquête, des
-victimes et des témoins;
+Convoquer et interroger des personnes faisant l’objet d’une enquête, des victimes et des témoins;
 
 c)
 
@@ -1886,11 +1842,7 @@ f)
 
 Prendre, ou demander que soient prises, des mesures nécessaires pour assurer la confidentialité des renseignements recueillis, la protection des personnes ou la préservation des éléments de preuve.
 
-Cour pénale internationale - Statut de Rome
-
 Art. 55
-
-0.312.1
 
 Droits des personnes dans le cadre d’une enquête
 
@@ -1916,11 +1868,13 @@ d)
 Ne peut être arrêtée ou détenue arbitrairement; elle ne peut être privée de sa
 liberté si ce n’est pour les motifs et selon les procédures prévus dans le présent Statut.
 
-2. Lorsqu’il y a des motifs de croire qu’une personne a commis un crime relevant
-de la compétence de la Cour et que cette personne doit être interrogée, soit par le
-Procureur soit par les autorités nationales en vertu d’une demande faite au titre du
+2. Lorsqu’il y a des motifs de croire qu’une personne a commis un crime relevant de
+la compétence de la Cour et que cette personne doit être interrogée, soit par le Procureur soit par les autorités nationales en vertu d’une demande faite au titre du
 chap. IX, cette personne a de plus les droits suivants, dont elle est informée avant
 d’être interrogée:
+
+32
+
 a)
 
 Etre informée avant d’être interrogée qu’il y a des raisons de croire qu’elle a
@@ -1936,13 +1890,15 @@ Etre assistée par le défenseur de son choix ou, si elle n’en a pas, par un d
 sans avoir dans ce cas à verser de rémunération si elle n’en a pas les moyens;
 et
 
-d)
+Cour pénale internationale - Statut de Rome
 
-Etre interrogée en présence de son conseil, à moins qu’elle n’ait renoncé
-volontairement à son droit d’être assistée d’un conseil.
+d)
 
 Art. 56
 
+0.312.1
+
+Etre interrogée en présence de son conseil, à moins qu’elle n’ait renoncé volontairement à son droit d’être assistée d’un conseil.
 Rôle de la Chambre préliminaire dans le cas où l’occasion d’obtenir
 des renseignements ne se présentera plus
 
@@ -1963,12 +1919,6 @@ c)
 Sauf ordonnance contraire de la Chambre préliminaire, le Procureur informe
 également de la circonstance visée à l’al. a) la personne qui a été arrêtée ou a
 comparu sur citation délivrée dans le cadre de l’enquête, afin que cette personne puisse être entendue.
-
-33
-
-0.312.1
-
-Répression de certains délits
 
 2. Les mesures visées au par. 1, al. b), peuvent consister:
 a)
@@ -2003,8 +1953,7 @@ A prendre toute autre mesure nécessaire pour recueillir ou préserver les élé
 3. a)
 
 Lorsque le Procureur n’a pas demandé les mesures visées au présent article
-mais que la Chambre préliminaire est d’avis que ces mesures sont nécessaires pour préserver des éléments de preuve qu’elle juge essentiels pour la
-défense au cours du procès, elle consulte le Procureur pour savoir si celui-ci
+mais que la Chambre préliminaire est d’avis que ces mesures sont nécessaires pour préserver des éléments de preuve qu’elle juge essentiels pour la défense au cours du procès, elle consulte le Procureur pour savoir si celui-ci
 avait de bonnes raisons de ne pas demander les mesures en question. Si,
 après consultation, elle conclut que le fait de ne pas avoir demandé ces mesures n’est pas justifié, elle peut prendre des mesures de sa propre initiative.
 
@@ -2013,6 +1962,11 @@ b)
 Le Procureur peut faire appel de la décision de la Chambre préliminaire
 d’agir de sa propre initiative en vertu du présent paragraphe. Cet appel est
 examiné selon une procédure accélérée.
+33
+
+0.312.1
+
+Répression de certains délits
 
 4. L’admissibilité des éléments de preuve préservés ou recueillis aux fins du procès
 en application du présent article, ou de l’enregistrement de ces éléments de preuve,
@@ -2035,14 +1989,11 @@ Dans tous les autres cas, un seul juge de la Chambre préliminaire peut exercer 
 Règlement de procédure et de preuve ou décision contraire de la Chambre
 préliminaire prise à la majorité.
 
-34
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 3. Indépendamment des autres fonctions qui lui sont conférées en vertu du présent
 Statut, la Chambre préliminaire peut:
+
+34
+
 a)
 
 Sur requête du Procureur, rendre les ordonnances et délivrer les mandats qui
@@ -2057,8 +2008,9 @@ qui peuvent être nécessaires pour aider la personne à préparer sa défense;
 
 c)
 
-En cas de besoin, assurer la protection et le respect de la vie privée des victimes et des témoins, la préservation des preuves, la protection des personnes qui ont été arrêtées ou ont comparu sur citation, ainsi que la protection
-des renseignements touchant la sécurité nationale;
+En cas de besoin, assurer la protection et le respect de la vie privée des victimes et des témoins, la préservation des preuves, la protection des personnes
+qui ont été arrêtées ou ont comparu sur citation, ainsi que la protection des
+renseignements touchant la sécurité nationale;
 
 d)
 
@@ -2079,7 +2031,11 @@ droits des parties concernées, comme prévu dans le présent Statut et dans le
 Règlement de procédure et de preuve, pour qu’ils prennent des mesures conservatoires aux fins de confiscation, en particulier dans l’intérêt supérieur
 des victimes.
 
+Cour pénale internationale - Statut de Rome
+
 Art. 58
+
+0.312.1
 
 Délivrance par la Chambre préliminaire d’un mandat d’arrêt ou
 d’une citation à comparaître
@@ -2101,12 +2057,6 @@ Cour, ni n’en compromettra le déroulement; ou
 iii) Le cas échéant, qu’elle ne poursuivra pas l’exécution du crime dont il
 s’agit ou d’un crime connexe relevant de la compétence de la Cour et se
 produisant dans les mêmes circonstances.
-
-35
-
-0.312.1
-
-Répression de certains délits
 
 2. La requête du Procureur contient les éléments suivants:
 a)
@@ -2138,8 +2088,7 @@ Le nom de la personne visée et tous autres éléments utiles d’identification
 
 b)
 
-Une référence précise au crime relevant de la compétence de la Cour qui
-justifie l’arrestation; et
+Une référence précise au crime relevant de la compétence de la Cour qui justifie l’arrestation; et
 
 c)
 
@@ -2154,6 +2103,12 @@ crimes.
 7. Le Procureur peut demander à la Chambre préliminaire de délivrer une citation à
 comparaître au lieu d’un mandat d’arrêt. Si la Chambre préliminaire est convaincue
 qu’il y a des motifs raisonnables de croire que la personne a commis le crime qui lui
+35
+
+0.312.1
+
+Répression de certains délits
+
 est imputé et qu’une citation à comparaître suffit à garantir qu’elle se présentera devant la Cour, elle délivre la citation, avec ou sans conditions restrictives de liberté
 (autres que la détention) si la législation nationale le prévoit. La citation contient les
 éléments suivants:
@@ -2182,12 +2137,6 @@ Procédure d’arrestation dans l’Etat de détention
 1. L’Etat Partie qui a reçu une demande d’arrestation provisoire ou d’arrestation et
 de remise prend immédiatement des mesures pour faire arrêter la personne dont il
 s’agit conformément à sa législation et aux dispositions du chap. IX.
-36
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 2. Toute personne arrêtée est déférée aussitôt à l’autorité judiciaire compétente de
 l’Etat de détention qui vérifie, conformément à la législation de cet Etat:
 a)
@@ -2215,11 +2164,19 @@ empêcher l’évasion de la personne.
 6. Si la mise en liberté provisoire est accordée, la Chambre préliminaire peut demander des rapports périodiques sur le régime de la liberté provisoire.
 7. Une fois ordonnée la remise par l’Etat de détention, la personne est livrée à la
 Cour aussitôt que possible.
+
+36
+
+Cour pénale internationale - Statut de Rome
+
 Art. 60
+
+0.312.1
 
 Procédure initiale devant la Cour
 
-1. Dès que la personne est remise à la Cour ou dès qu’elle comparaît devant celleci, volontairement ou sur citation, la Chambre préliminaire vérifie qu’elle a été informée des crimes qui lui sont imputés et des droits que lui reconnaît le présent
+1. Dès que la personne est remise à la Cour ou dès qu’elle comparaît devant celle-ci,
+volontairement ou sur citation, la Chambre préliminaire vérifie qu’elle a été informée des crimes qui lui sont imputés et des droits que lui reconnaît le présent
 Statut, y compris le droit de demander sa mise en liberté provisoire en attendant
 d’être jugée.
 2. La personne visée par un mandat d’arrêt peut demander sa mise en liberté provisoire en attendant d’être jugée. Si la Chambre préliminaire est convaincue que les
@@ -2228,13 +2185,6 @@ détention. Sinon, la Chambre préliminaire la met en liberté, avec ou sans con
 3. La Chambre préliminaire réexamine périodiquement sa décision de mise en liberté ou de maintien en détention. Elle peut le faire à tout moment à la demande du
 Procureur ou de l’intéressé. Elle peut alors modifier sa décision concernant la détention, la mise en liberté ou les conditions de celle-ci si elle est convaincue que
 l’évolution des circonstances le justifie.
-
-37
-
-0.312.1
-
-Répression de certains délits
-
 4. La Chambre préliminaire s’assure que la détention avant le procès ne se prolonge
 pas de manière excessive à cause d’un retard injustifiable imputable au Procureur. Si
 un tel retard se produit, la Cour examine la possibilité de mettre l’intéressé en liberté, avec ou sans conditions.
@@ -2265,6 +2215,13 @@ pour confirmer ces charges.
 
 Dans ces cas, la personne est représentée par un conseil lorsque la Chambre préliminaire juge que cela sert les intérêts de la justice.
 3. Dans un délai raisonnable avant l’audience, la personne:
+
+37
+
+0.312.1
+
+Répression de certains délits
+
 a)
 
 Reçoit notification écrite des charges sur lesquelles le Procureur entend se
@@ -2283,13 +2240,6 @@ le Procureur informe la Chambre préliminaire des motifs de ce retrait.
 5. A l’audience, le Procureur étaye chacune des charges avec des éléments de
 preuve suffisants pour établir l’existence de motifs substantiels de croire que la personne a commis le crime qui lui est imputé. Il peut se fonder sur des éléments de
 preuve sous forme de documents ou de résumés et n’est pas tenu de faire comparaître les témoins qui doivent déposer au procès.
-
-38
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 6. A l’audience, la personne peut:
 a)
 
@@ -2330,6 +2280,12 @@ au Procureur de demander ultérieurement la confirmation de cette charge s’il 
 sa demande d’éléments de preuve supplémentaires.
 9. Après confirmation des charges et avant que le procès ne commence, le Procureur peut modifier les charges avec l’autorisation de la Chambre préliminaire et
 après que l’accusé en a été avisé. Si le Procureur entend ajouter des charges supplémentaires ou substituer aux charges des charges plus graves, une audience doit se
+38
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 tenir conformément au présent article pour confirmer les charges nouvelles. Après
 l’ouverture du procès, le Procureur peut retirer les charges avec l’autorisation de la
 Chambre de première instance.
@@ -2337,12 +2293,6 @@ Chambre de première instance.
 11. Dès que les charges ont été confirmées conformément au présent article, la Présidence constitue une chambre de première instance qui, sous réserve du par. 9 et de
 l’art. 64, par. 4, conduit la phase suivante de la procédure et peut remplir à cette fin
 toute fonction de la Chambre préliminaire utile en l’espèce.
-
-39
-
-0.312.1
-
-Répression de certains délits
 
 Chapitre VI Le procès
 Art. 62
@@ -2384,6 +2334,11 @@ Détermine la langue ou les langues du procès; et
 c)
 
 Sous réserve de toutes autres dispositions applicables du présent Statut, assure la divulgation de documents ou de renseignements encore non divulgués, suffisamment tôt avant l’ouverture du procès pour permettre une préparation suffisante de celui-ci.
+39
+
+0.312.1
+
+Répression de certains délits
 
 4. La Chambre de première instance peut, si cela est nécessaire pour assurer son
 fonctionnement efficace et équitable, soumettre des questions préliminaires à la
@@ -2393,19 +2348,14 @@ jonction ou la disjonction, selon le cas, des charges portées contre plusieurs 
 6. Dans l’exercice de ses fonctions avant ou pendant un procès, la Chambre de première instance peut, si besoin est:
 a)
 
-40
-
 Assumer toutes les fonctions de la Chambre préliminaire visées à l’art. 61,
 par. 11;
 
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 b)
 
-Ordonner la comparution des témoins et leur audition ainsi que la production de documents et d’autres éléments de preuve, en obtenant au besoin
-l’aide des Etats selon les dispositions du présent Statut;
+Ordonner la comparution des témoins et leur audition ainsi que la production
+de documents et d’autres éléments de preuve, en obtenant au besoin l’aide
+des Etats selon les dispositions du présent Statut;
 
 c)
 
@@ -2453,7 +2403,14 @@ b)
 Prendre toute mesure nécessaire pour assurer l’ordre à l’audience.
 
 10. La Chambre de première instance veille à ce que le Greffier établisse et conserve un procès-verbal intégral du procès relatant fidèlement les débats.
+
+40
+
+Cour pénale internationale - Statut de Rome
+
 Art. 65
+
+0.312.1
 
 Procédure en cas d’aveu de culpabilité
 
@@ -2473,14 +2430,9 @@ Si l’aveu de culpabilité est étayé par les faits de la cause tels qu’ils 
 i) Des charges présentées par le Procureur et admises par l’accusé;
 ii) De toutes pièces présentées par le Procureur qui accompagnent les
 charges et que l’accusé accepte; et
-41
-
-0.312.1
-
-Répression de certains délits
-
 iii) De tous autres éléments de preuve, tels que les témoignages, présentés
 par le Procureur ou l’accusé.
+
 2. Si la Chambre de première instance est convaincue que les conditions visées au
 par. 1 sont réunies, elle considère que l’aveu de culpabilité, accompagné de toutes
 les preuves complémentaires présentées, établit tous les éléments constitutifs du
@@ -2509,18 +2461,22 @@ Présomption d’innocence
 
 1. Toute personne est présumée innocente jusqu’à ce que sa culpabilité ait été établie devant la Cour conformément au droit applicable.
 2. Il incombe au Procureur de prouver la culpabilité de l’accusé.
+
+41
+
+0.312.1
+
+Répression de certains délits
+
 3. Pour condamner l’accusé, la Cour doit être convaincue de sa culpabilité au-delà
 de tout doute raisonnable.
 Art. 67
 
 Droits de l’accusé
 
-1. Lors de l’examen des charges portées contre lui, l’accusé a droit à ce que sa
-cause soit entendue publiquement, compte tenu des dispositions du présent Statut,
-équitablement et de façon impartiale. Il a droit, en pleine égalité, au moins aux garanties suivantes:
-
-42
-
+1. Lors de l’examen des charges portées contre lui, l’accusé a droit à ce que sa cause
+soit entendue publiquement, compte tenu des dispositions du présent Statut, équitablement et de façon impartiale. Il a droit, en pleine égalité, au moins aux garanties
+suivantes:
 a)
 
 Etre informé dans le plus court délai et de façon détaillée de la nature, de la
@@ -2532,10 +2488,6 @@ b)
 Disposer du temps et des facilités nécessaires à la préparation de sa défense
 et communiquer librement et confidentiellement avec le conseil de son
 choix;
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
 
 c)
 
@@ -2579,7 +2531,14 @@ de la réfutation.
 
 2. Outre toute autre communication prévue par le présent Statut, le Procureur communique à la défense, dès que cela est possible, les éléments de preuve en sa possession ou à sa disposition dont il estime qu’ils disculpent l’accusé ou tendent à le disculper ou à atténuer sa culpabilité, ou sont de nature à entamer la crédibilité des
 éléments de preuve à charge. En cas de doute quant à l’application du présent paragraphe, la Cour tranche.
+
+42
+
+Cour pénale internationale - Statut de Rome
+
 Art. 68
+
+0.312.1
 
 Protection et participation au procès des victimes et des témoins
 
@@ -2592,12 +2551,6 @@ mesures ne doivent être ni préjudiciables ni contraires aux droits de la défe
 exigences d’un procès équitable et impartial.
 2. Par exception au principe de la publicité des débats énoncé à l’art. 67, les Chambres de la Cour peuvent, pour protéger les victimes et les témoins ou un accusé, ordonner le huis clos pour une partie quelconque de la procédure ou permettre que les
 dépositions soient recueillies par des moyens électroniques ou autres moyens spéciaux. Ces mesures sont appliquées en particulier à l’égard d’une victime de violences sexuelles ou d’un enfant qui est victime ou témoin, à moins que la Cour n’en
-43
-
-0.312.1
-
-Répression de certains délits
-
 décide autrement compte tenu de toutes les circonstances, en particulier des vues de
 la victime ou du témoin.
 3. Lorsque les intérêts personnels des victimes sont concernés, la Cour permet que
@@ -2621,6 +2574,12 @@ Preuve
 1. Avant de déposer, chaque témoin, conformément au Règlement de procédure et
 de preuve, prend l’engagement de dire la vérité.
 2. Les témoins sont entendus en personne lors d’une audience, sous réserve des mesures prévues à l’art. 68 ou dans le Règlement de procédure et de preuve. La Cour
+43
+
+0.312.1
+
+Répression de certains délits
+
 peut également autoriser un témoin à présenter une déposition orale ou un enregistrement vidéo ou audio, et à présenter des documents ou des transcriptions écrites,
 sous réserve des dispositions du présent Statut et conformément au Règlement de
 procédure et de preuve. Ces mesures ne doivent être ni préjudiciables ni contraires
@@ -2634,13 +2593,6 @@ notamment de la valeur probante de cet élément de preuve et de la possibilité
 nuise à l’équité du procès ou à une évaluation équitable de la déposition d’un témoin.
 5. La Cour respecte les règles de confidentialité telles qu’elles sont énoncées dans le
 Règlement de procédure et de preuve.
-
-44
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 6. La Cour n’exige pas la preuve des faits qui sont notoires, mais en dresse le constat judiciaire.
 7. Les éléments de preuve obtenus par un moyen violant le présent Statut ou les
 droits de l’homme internationalement reconnus ne sont pas admissibles:
@@ -2662,6 +2614,9 @@ Atteintes à l’administration de la justice
 
 1. La Cour a compétence pour connaître des atteintes suivantes à son administration
 de la justice lorsqu’elles sont commises intentionnellement:
+
+44
+
 a)
 
 Faux témoignage d’une personne qui a pris l’engagement de dire la vérité en
@@ -2682,6 +2637,10 @@ Intimidation d’un membre ou agent de la Cour, entrave à son action ou trafic
 d’influence afin de l’amener, par la contrainte ou la persuasion, à ne pas
 exercer ses fonctions ou à ne pas les exercer comme il convient;
 
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 e)
 
 Représailles contre un membre ou un agent de la Cour en raison des fonctions exercées par celui-ci ou par un autre membre ou agent;
@@ -2701,22 +2660,16 @@ pouvant excéder cinq années, ou une amende prévue dans le Règlement de proc�
 
 Les Etats Parties étendent les dispositions de leur droit pénal qui répriment
 les atteintes à l’intégrité de leurs procédures d’enquête ou de leur système
-judiciaire aux atteintes à l’administration de la justice en vertu du présent
-article commises sur leur territoire, ou par l’un de leurs ressortissants;
-
-45
-
-0.312.1
+judiciaire aux atteintes à l’administration de la justice en vertu du présent article commises sur leur territoire, ou par l’un de leurs ressortissants;
 
 b)
-
-Art. 71
-
-Répression de certains délits
 
 A la demande de la Cour, un Etat Partie saisit ses autorités compétentes aux
 fins de poursuites chaque fois qu’il le juge approprié. Ces autorités traitent
 les dossiers dont il s’agit avec diligence, en y consacrant les moyens nécessaires à une action efficace.
+
+Art. 71
+
 Sanctions en cas d’inconduite à l’audience
 
 1. La Cour peut sanctionner l’inconduite à l’audience, y compris la perturbation de
@@ -2737,6 +2690,13 @@ procédure, où une telle divulgation peut être en cause.
 fournir des renseignements ou des éléments de preuve a refusé de le faire ou en a
 référé à l’Etat au motif que leur divulgation porterait atteinte aux intérêts d’un Etat
 en matière de sécurité nationale et lorsque cet Etat confirme qu’à son avis la divulgation de ces renseignements porterait atteinte aux intérêts de sa sécurité nationale.
+
+45
+
+0.312.1
+
+Répression de certains délits
+
 3. Aucune disposition du présent article ne porte atteinte aux normes de confidentialité applicables en vertu de l’art. 54, par. 3, al. e) et f), ni à l’application de
 l’art. 73.
 4. Si un Etat apprend que des renseignements ou des documents de l’Etat sont ou
@@ -2748,24 +2708,17 @@ intérêts de sa sécurité nationale, il prend, en liaison avec le Procureur, l
 Chambre préliminaire ou la Chambre de première instance, selon le cas, toutes les
 mesures raisonnablement possibles pour trouver une solution par la concertation.
 Ces mesures peuvent notamment consister à:
-
-46
-
 a)
 
 Modifier ou préciser la demande;
 
 b)
 
-Faire trancher par la Cour la question de la pertinence des renseignements
-ou éléments de preuve demandés, ou la question de savoir si les éléments de
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
+Faire trancher par la Cour la question de la pertinence des renseignements ou
+éléments de preuve demandés, ou la question de savoir si les éléments de
 preuve, quoique pertinents, pourraient être ou ont été obtenus d’une source
 autre que l’Etat requis;
+
 c)
 
 Obtenir les renseignements ou éléments de preuve d’une autre source ou
@@ -2777,8 +2730,8 @@ Trouver un accord sur les conditions auxquelles l’assistance pourrait être
 fournie, notamment par la communication de résumés ou de versions corrigées, l’imposition de restrictions à la divulgation, le recours à une procédure
 à huis clos ou ex parte, ou l’application d’autres mesures de protection autorisées par le Statut ou le Règlement de procédure et de preuve.
 
-6. Lorsque toutes les mesures raisonnablement possibles ont été prises pour régler
-la question par la concertation et que l’Etat estime qu’il n’existe ni moyens ni conditions qui lui permettraient de communiquer ou de divulguer les renseignements ou
+6. Lorsque toutes les mesures raisonnablement possibles ont été prises pour régler la
+question par la concertation et que l’Etat estime qu’il n’existe ni moyens ni conditions qui lui permettraient de communiquer ou de divulguer les renseignements ou
 les documents sans porter atteinte aux intérêts de sa sécurité nationale, il en avise le
 Procureur ou la Cour en indiquant les raisons précises qui l’ont conduit à cette conclusion, à moins qu’un énoncé précis de ces raisons ne porte nécessairement en soi
 atteinte aux intérêts de l’Etat en matière de sécurité nationale.
@@ -2787,6 +2740,8 @@ nécessaires pour l’établissement de la culpabilité ou de l’innocence de l
 peut prendre les mesures ci-après:
 a)
 
+46
+
 Lorsque la divulgation des renseignements ou du document est sollicitée
 dans le cadre d’une demande de coopération au titre du chap. IX ou dans les
 circonstances décrites au par. 2, et que l’Etat a invoqué le motif de refus visé
@@ -2794,27 +2749,26 @@ circonstances décrites au par. 2, et que l’Etat a invoqué le motif de refus 
 i) La Cour peut, avant de tirer la conclusion visée au par. 7, al. a) ii), demander la tenue de consultations supplémentaires aux fins d’examiner
 les observations de l’Etat, y compris, le cas échéant, la tenue
 d’audiences à huis clos et ex parte;
-ii) Si la Cour conclut qu’en invoquant le motif de refus énoncé à l’art. 93,
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
+ii)
+
+Si la Cour conclut qu’en invoquant le motif de refus énoncé à l’art. 93,
 par. 4, dans les circonstances de l’espèce, l’Etat requis n’agit pas conformément aux obligations qui lui incombent en vertu du présent Statut,
 elle peut renvoyer l’affaire conformément à l’art. 87, par. 7, en précisant les raisons qui motivent sa conclusion; et
 iii) La Cour peut tirer toute conclusion qu’elle estime appropriée en
 l’espèce, lorsqu’elle juge l’accusé, quant à l’existence ou la non-existence d’un fait; ou
-
 b)
+
+Art. 73
 
 Dans toutes les autres circonstances:
 i) Ordonner la divulgation; ou
 ii) Dans la mesure où elle n’ordonne pas la divulgation, tirer toute conclusion qu’elle estime appropriée en l’espèce, lorsqu’elle juge l’accusé,
 quant à l’existence ou la non-existence d’un fait.
-
-47
-
-0.312.1
-
-Art. 73
-
-Répression de certains délits
-
 Renseignements ou documents émanant de tiers
 
 Si un Etat Partie est requis par la Cour de fournir un document ou un renseignement
@@ -2843,6 +2797,12 @@ prennent à la majorité.
 5. La décision est présentée par écrit. Elle contient l’exposé complet et motivé des
 constatations de la Chambre de première instance sur les preuves et les conclusions.
 Il n’est prononcé qu’une seule décision. S’il n’y pas unanimité, la décision contient
+47
+
+0.312.1
+
+Répression de certains délits
+
 les vues de la majorité et de la minorité. Il est donné lecture de la décision ou de son
 résumé en audience publique.
 Art. 75
@@ -2857,13 +2817,6 @@ des circonstances exceptionnelles, déterminer dans sa décision l’ampleur du 
 la réparation qu’il convient d’accorder aux victimes ou à leurs ayants droit. Cette
 réparation peut prendre notamment la forme de la restitution, de l’indemnisation ou
 de la réhabilitation.
-
-48
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 Le cas échéant, la Cour peut décider que l’indemnité accordée à titre de réparation
 est versée par l’intermédiaire du fonds visé à l’art. 79.
 3. Avant de rendre une ordonnance en vertu du présent article, la Cour peut solliciter, et prend en considération, les observations de la personne condamnée, des victimes, des autres personnes intéressées ou des Etats intéressés, et les observations
@@ -2889,6 +2842,13 @@ conclusions et de tous nouveaux éléments de preuve pertinents pour la fixation
 peine conformément au Règlement de procédure et de preuve.
 3. Lorsque le par. 2 s’applique, la Chambre de première instance entend les observations prévues à l’art. 75 au cours de l’audience supplémentaire visée au par. 2 et,
 au besoin, au cours de toute nouvelle audience.
+
+48
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 4. La sentence est prononcée en audience publique et, lorsque cela est possible, en
 présence de l’accusé.
 
@@ -2908,12 +2868,6 @@ b)
 
 Une peine d’emprisonnement à perpétuité, si l’extrême gravité du crime et la
 situation personnelle du condamné le justifient.
-
-49
-
-0.312.1
-
-Répression de certains délits
 
 2. A la peine d’emprisonnement, la Cour peut ajouter:
 a)
@@ -2947,7 +2901,13 @@ victimes de crimes relevant de la compétence de la Cour et de leurs familles.
 2. La Cour peut ordonner que le produit des amendes et tout autre bien confisqué
 soient versés au fonds.
 3. Le fonds est géré selon les principes fixés par l’Assemblée des Etats Parties.
+
+49
+
+0.312.1
 Art. 80
+
+Répression de certains délits
 
 Le Statut, l’application des peines par les Etats et le droit national
 
@@ -2965,16 +2925,10 @@ Appel d’une décision sur la culpabilité ou la peine
 d’une décision rendue en vertu de l’art. 74 selon les modalités suivantes:
 a)
 
-50
-
 Le Procureur peut interjeter appel pour l’un des motifs suivants:
 i) Vice de procédure;
 ii) Erreur de fait;
 iii) Erreur de droit;
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
 
 b)
 
@@ -3009,32 +2963,35 @@ A moins que la Chambre de première instance n’en décide autrement, la person
 b)
 
 Lorsque la durée de la détention dépasse la durée de la peine prononcée, la
-personne reconnue coupable est mise en liberté; toutefois, si le Procureur
-fait également appel, la libération peut être subordonnée aux conditions
-énoncées à l’al. c) ci-après;
+personne reconnue coupable est mise en liberté; toutefois, si le Procureur fait
+également appel, la libération peut être subordonnée aux conditions énoncées à l’al. c) ci-après;
 
 c)
 
 En cas d’acquittement, l’accusé est immédiatement mis en liberté, sous réserve des conditions suivantes:
-i) Dans des circonstances exceptionnelles, et en fonction, notamment, du
+
+50
+
+Cour pénale internationale - Statut de Rome
+
+i)
+
+ii)
+
+0.312.1
+
+Dans des circonstances exceptionnelles, et en fonction, notamment, du
 risque d’évasion, de la gravité de l’infraction et des chances de voir
 l’appel aboutir, la Chambre de première instance peut, à la demande du
 Procureur, ordonner le maintien en détention de l’accusé pendant la
 procédure d’appel;
-ii) La décision rendue par la Chambre de première instance en vertu du
+La décision rendue par la Chambre de première instance en vertu du
 sous-al. c) i) est susceptible d’appel conformément au Règlement de
 procédure et de preuve.
 
 4. Sous réserve des dispositions du par. 3, al. a) et b), il est sursis à l’exécution de la
 décision sur la culpabilité ou la peine durant le délai consenti pour le recours en appel et durant la procédure d’appel.
-
-51
-
-0.312.1
-
 Art. 82
-
-Répression de certains délits
 
 Appel d’autres décisions
 
@@ -3076,6 +3033,12 @@ d’appel a tous les pouvoirs de la Chambre de première instance.
 2. Si la Chambre d’appel conclut que la procédure faisant l’objet de l’appel est viciée au point de porter atteinte à la régularité de la décision ou de la condamnation,
 ou que la décision ou la condamnation faisant l’objet de l’appel est sérieusement
 entachée d’une erreur de fait ou de droit, elle peut:
+51
+
+0.312.1
+
+Répression de certains délits
+
 a)
 
 Annuler ou modifier la décision ou la condamnation; ou
@@ -3090,12 +3053,6 @@ trancher. Lorsque seule la personne condamnée, ou le Procureur en son nom, a in
 son détriment.
 3. Si, dans le cadre de l’appel d’une condamnation, la Chambre d’appel constate
 que la peine est disproportionnée par rapport au crime, elle peut la modifier conformément au chap. VII.
-52
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 4. L’arrêt de la Chambre d’appel est adopté à la majorité des juges et rendu en audience publique. Il est motivé. Lorsqu’il n’y a pas unanimité, il contient les vues de
 la majorité et de la minorité, mais un juge peut présenter une opinion individuelle ou
 une opinion dissidente sur une question de droit.
@@ -3130,6 +3087,9 @@ l’art. 46.
 
 2. La Chambre d’appel rejette la requête si elle la juge infondée. Si elle estime que
 la requête est fondée sur des motifs valables, elle peut, selon ce qui convient:
+
+52
+
 a)
 
 Réunir à nouveau la Chambre de première instance qui a rendu le jugement
@@ -3139,7 +3099,11 @@ b)
 
 Constituer une nouvelle chambre de première instance; ou
 
+Cour pénale internationale - Statut de Rome
+
 c)
+
+0.312.1
 
 Rester saisie de l’affaire,
 
@@ -3155,12 +3119,6 @@ réparation.
 nouveau ou nouvellement révélé prouve qu’il s’est produit une erreur judiciaire, la
 personne qui a subi une peine en raison de cette condamnation est indemnisée conformément à la loi, à moins qu’il ne soit prouvé que la non-révélation en temps utile
 du fait inconnu lui est imputable en tout ou partie.
-53
-
-0.312.1
-
-Répression de certains délits
-
 3. Dans des circonstances exceptionnelles, si la Cour constate, au vu de faits probants, qu’une erreur judiciaire grave et manifeste a été commise, elle peut, à sa discrétion, accorder une indemnité conforme aux critères énoncés dans le Règlement de
 procédure et de preuve à une personne qui avait été placée en détention et a été libérée à la suite d’un acquittement définitif ou parce qu’il a été mis fin aux poursuites
 pour ce motif.
@@ -3178,8 +3136,7 @@ Art. 87
 Demandes de coopération: dispositions générales
 La Cour est habilitée à adresser des demandes de coopération aux Etats Parties. Ces demandes sont transmises par la voie diplomatique ou toute autre
 voie appropriée que chaque Etat Partie choisit au moment de la ratification,
-de l’acceptation ou de l’approbation du présent Statut ou de l'adhésion à
-celui-ci.
+de l’acceptation ou de l’approbation du présent Statut ou de l’adhésion à celui-ci.
 Toute modification ultérieure du choix de la voie de transmission est faite
 par chaque Etat Partie conformément au Règlement de procédure et de
 preuve.
@@ -3190,7 +3147,13 @@ S’il y a lieu, et sans préjudice des dispositions de l’al. a), les demandes
 criminelle (INTERPOL) ou par toute organisation régionale compétente.
 
 2. Les demandes de coopération et les pièces justificatives y afférentes sont soit rédigées dans une langue officielle de l’Etat requis ou accompagnées d’une traduction
-dans cette langue, soit rédigées dans l’une des langues de travail de la Cour ou accompagnées d’une traduction dans l’une de ces langues, selon le choix fait par l’Etat
+dans cette langue, soit rédigées dans l’une des langues de travail de la Cour ou ac53
+
+0.312.1
+
+Répression de certains délits
+
+compagnées d’une traduction dans l’une de ces langues, selon le choix fait par l’Etat
 requis au moment de la ratification, de l’acceptation ou de l’approbation du présent
 Statut ou de l’adhésion à celui-ci.
 Toute modification ultérieure de ce choix est faite conformément au Règlement de
@@ -3200,13 +3163,6 @@ des pièces justificatives y afférentes, sauf dans la mesure où leur divulgati
 4. En ce qui concerne les demandes d’assistance présentées au titre du présent chapitre, la Cour peut prendre, notamment en matière de protection des renseignements,
 les mesures qui peuvent être nécessaires pour garantir la sécurité et le bien-être physique ou psychologique des victimes, des témoins potentiels et des membres de leur
 famille. La Cour peut demander que tout renseignement fourni au titre du présent
-
-54
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 chapitre soit communiqué et traité de telle sorte que soient préservés la sécurité et le
 bien-être physique ou psychologique des victimes, des témoins potentiels et des
 membres de leur famille.
@@ -3239,25 +3195,27 @@ Art. 89
 Remise de certaines personnes à la Cour
 
 1. La Cour peut présenter à tout Etat sur le territoire duquel une personne est susceptible de se trouver une demande, accompagnée des pièces justificatives indiquées
-à l’art. 91, tendant à ce que cette personne soit arrêtée et lui soit remise, et sollicite
-la coopération de cet Etat pour l’arrestation et la remise de la personne. Les Etats
+à l’art. 91, tendant à ce que cette personne soit arrêtée et lui soit remise, et sollicite la
+54
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
+coopération de cet Etat pour l’arrestation et la remise de la personne. Les Etats
 Parties répondent à toute demande d’arrestation et de remise conformément aux dispositions du présent chapitre et aux procédures prévues par leur législation nationale.
 2. Lorsque la personne dont la remise est sollicitée saisit une juridiction nationale
 d’une contestation fondée sur le principe ne bis in idem, comme prévu à l’art. 20,
 l’Etat requis consulte immédiatement la Cour pour savoir s’il y a eu en l’espèce une
 décision sur la recevabilité. S’il a été décidé que l’affaire est recevable, l’Etat requis
-donne suite à la demande. Si la décision sur la recevabilité est pendante, l’Etat requis peut différer l’exécution de la demande jusqu’à ce que la Cour ait statué.
+donne suite à la demande. Si la décision sur la recevabilité est pendante, l’Etat requis
+peut différer l’exécution de la demande jusqu’à ce que la Cour ait statué.
 3. a)
 
 Les Etats Parties autorisent le transport à travers leur territoire, conformément aux procédures prévues par leur législation nationale, de toute personne transférée à la Cour par un autre Etat, sauf dans le cas où le transit par
 leur territoire gênerait ou retarderait la remise.
-55
-
-0.312.1
 
 b)
-
-Répression de certains délits
 
 Une demande de transit est transmise par la Cour conformément à l’art. 87.
 Elle contient:
@@ -3284,9 +3242,9 @@ effectif du transit. Toutefois, la détention au titre du présent alinéa ne pe
 prolonger au-delà de 96 heures après l’atterrissage imprévu si la demande
 n’est pas reçue dans ce délai.
 
-4. Si la personne réclamée fait l’objet de poursuites ou exécute une peine dans
-l’Etat requis pour un crime différent de celui pour lequel sa remise à la Cour est demandée, cet Etat, après avoir décidé d’accéder à la demande de la Cour, consulte
-celle-ci.
+4. Si la personne réclamée fait l’objet de poursuites ou exécute une peine dans l’Etat
+requis pour un crime différent de celui pour lequel sa remise à la Cour est demandée,
+cet Etat, après avoir décidé d’accéder à la demande de la Cour, consulte celle-ci.
 Art. 90
 
 Demandes concurrentes
@@ -3297,6 +3255,13 @@ personne pour le même comportement, qui constitue la base du crime pour lequel 
 Cour demande la remise de cette personne, il en avise la Cour et l’Etat requérant.
 2. Lorsque l’Etat requérant est un Etat Partie, l’Etat requis donne la priorité à la
 demande de la Cour:
+
+55
+
+0.312.1
+
+Répression de certains délits
+
 a)
 
 Si la Cour a décidé, en application des art. 18 ou 19, que l’affaire que concerne la demande de remise est recevable en tenant compte de l’enquête menée ou des poursuites engagées par l’Etat requérant en relation avec la demande d’extradition de celui-ci; ou
@@ -3311,14 +3276,9 @@ s’il le souhaite, commencer à instruire la demande d’extradition de l’Eta
 en attendant que la Cour se prononce comme prévu à l’al. b). Il n’extrade pas la personne tant que la Cour n’a pas jugé l’affaire irrecevable. La Cour se prononce selon
 une procédure accélérée.
 4. Si l’Etat requérant est un Etat non partie au présent Statut, l’Etat requis, s’il n’est
-pas tenu par une obligation internationale d’extrader l’intéressé vers l’Etat requérant, donne la priorité à la demande de remise de la Cour, si celle-ci a jugé que
-l’affaire était recevable.
-56
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
+pas tenu par une obligation internationale d’extrader l’intéressé vers l’Etat requérant,
+donne la priorité à la demande de remise de la Cour, si celle-ci a jugé que l’affaire
+était recevable.
 5. Quand une affaire relevant du par. 4 n’a pas été jugée recevable par la Cour,
 l’Etat requis peut, s’il le souhaite, commencer à instruire la demande d’extradition
 de l’Etat requérant.
@@ -3337,13 +3297,13 @@ personne réclamée; et
 
 c)
 
-La possibilité que la Cour et l’Etat requérant parviennent ultérieurement à
-un accord concernant la remise de cette personne.
+La possibilité que la Cour et l’Etat requérant parviennent ultérieurement à un
+accord concernant la remise de cette personne.
 
 7. Si un Etat Partie reçoit de la Cour une demande de remise et reçoit par ailleurs
 d’un autre Etat une demande d’extradition de la même personne pour un comportement différent de celui qui constitue le crime pour lequel la Cour demande la remise:
-a) L’Etat requis donne la priorité à la demande de la Cour s’il n’est pas tenu
-par une obligation internationale d’extrader la personne vers l’Etat requérant;
+a) L’Etat requis donne la priorité à la demande de la Cour s’il n’est pas tenu par
+une obligation internationale d’extrader la personne vers l’Etat requérant;
 b) S’il est tenu par une obligation internationale d’extrader la personne vers
 l’Etat requérant, l’Etat requis soit remet cette personne à la Cour soit
 l’extrade vers l’Etat requérant. Dans son choix, il tient compte de toutes les
@@ -3352,7 +3312,13 @@ mais accorde une importance particulière à la nature et à la gravité relativ
 du comportement en cause.
 8. Lorsqu’à la suite d’une notification reçue en application du présent article, la
 Cour a jugé une affaire irrecevable et que l’extradition vers l’Etat requérant est ultérieurement refusée, l’Etat requis avise la Cour de cette décision.
+56
+
+Cour pénale internationale - Statut de Rome
+
 Art. 91
+
+0.312.1
 
 Contenu de la demande d’arrestation et de remise
 
@@ -3371,13 +3337,7 @@ b)
 
 Une copie du mandat d’arrêt; et
 
-57
-
-0.312.1
-
 c)
-
-Répression de certains délits
 
 Les documents, déclarations et renseignements qui peuvent être exigés dans
 l’Etat requis pour procéder à la remise; toutefois, les exigences de l’Etat requis ne doivent pas être plus lourdes dans ce cas que dans celui des demandes d’extradition présentées en application de traités ou arrangements conclus entre l’Etat requis et d’autres Etats et devraient même, si possible, l’être
@@ -3419,6 +3379,11 @@ a)
 
 Le signalement de la personne recherchée, suffisant pour l’identifier, et des
 renseignements sur le lieu où elle se trouve probablement;
+57
+
+0.312.1
+
+Répression de certains délits
 
 b)
 
@@ -3438,13 +3403,6 @@ Une déclaration indiquant qu’une demande de remise de la personne recherchée
 3. Une personne provisoirement arrêtée peut être remise en liberté si l’Etat requis
 n’a pas reçu la demande de remise et les pièces justificatives visées à l’art. 91 dans
 le délai prescrit par le Règlement de procédure et de preuve. Toutefois, cette personne peut consentir à être remise avant l’expiration de ce délai si la législation de
-
-58
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 l’Etat requis le permet. Dans ce cas, l’Etat requis procède aussitôt que possible à sa
 remise à la Cour.
 4. La mise en liberté de la personne recherchée prévu au par. 3, est sans préjudice
@@ -3457,6 +3415,9 @@ Autres formes de coopération
 1. Les Etats Parties font droit, conformément aux dispositions du présent chapitre et
 aux procédures prévues par leur législation nationale, aux demandes d’assistance de
 la Cour liées à une enquête ou à des poursuites et concernant:
+
+58
+
 a)
 
 L’identification d’une personne, le lieu où elle se trouve ou la localisation de
@@ -3504,6 +3465,10 @@ j)
 La protection des victimes et des témoins et la préservation des éléments de
 preuve;
 
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 k)
 
 L’identification, la localisation, le gel ou la saisie du produit des crimes, des
@@ -3519,13 +3484,7 @@ elle l’assurance qu’il ne sera ni poursuivi, ni détenu, ni soumis par elle 
 son départ de l’Etat requis.
 3. Si l’exécution d’une mesure particulière d’assistance décrite dans une demande
 présentée en vertu du par. 1 est interdite dans l’Etat requis en vertu d’un principe
-juridique fondamental d’application générale, ledit Etat engage sans tarder des con59
-
-0.312.1
-
-Répression de certains délits
-
-sultations avec la Cour pour tenter de régler la question. Au cours de ces consultations, il est envisagé d’apporter l’assistance demandée sous une autre forme ou sous
+juridique fondamental d’application générale, ledit Etat engage sans tarder des consultations avec la Cour pour tenter de régler la question. Au cours de ces consultations, il est envisagé d’apporter l’assistance demandée sous une autre forme ou sous
 certaines conditions. Si la question n’est pas réglée à l’issue des consultations, la
 Cour modifie la demande.
 4. Conformément à l’art. 72, un Etat Partie ne peut rejeter, totalement ou partiellement, une demande d’assistance de la Cour que si cette demande a pour objet la
@@ -3559,34 +3518,29 @@ b)
 
 L’Etat requis peut au besoin communiquer des documents ou des renseignements au Procureur à titre confidentiel. Le Procureur ne peut alors les
 utiliser que pour recueillir des éléments de preuve nouveaux.
+59
 
+0.312.1
 c)
+
+9. a)
+
+Répression de certains délits
 
 L’Etat requis peut, soit d’office, soit à la demande du Procureur, autoriser
 par la suite la divulgation de ces documents ou renseignements. Ceux-ci
 peuvent alors être utilisés comme moyen de preuve conformément aux dispositions des chap. V et VI et au Règlement de procédure et de preuve.
-
-9. a)
-
 i)
 
 ii)
-
-60
+b)
 
 Si un Etat Partie reçoit, d’une part, de la Cour et, d’autre part, d’un autre Etat dans le cadre d’une obligation internationale, des demandes
 concurrentes ayant un autre objet que la remise ou l’extradition, il
 s’efforce, en consultation avec la Cour et cet autre Etat, de faire droit
-aux deux demandes, au besoin en différant l’une ou l’autre ou en la
-subordonnant à certaines conditions.
+aux deux demandes, au besoin en différant l’une ou l’autre ou en la subordonnant à certaines conditions.
 A défaut, la concurrence des demandes est résolue conformément aux
 principes établis à l’art. 90.
-
-Cour pénale internationale - Statut de Rome
-
-b)
-
-0.312.1
 
 Toutefois, lorsque la demande de la Cour concerne des renseignements, des
 biens ou des personnes qui se trouvent sous l’autorité d’un Etat tiers ou
@@ -3616,9 +3570,9 @@ preuve fournis par un témoin ou par un expert se fait conformément aux disposi
 
 c)
 
-La Cour peut, dans les conditions énoncées au présent paragraphe, faire
-droit à une demande d’assistance émanant d’un Etat qui n’est pas partie au
-présent Statut.
+La Cour peut, dans les conditions énoncées au présent paragraphe, faire droit
+à une demande d’assistance émanant d’un Etat qui n’est pas partie au présent
+Statut.
 
 Art. 94
 
@@ -3630,19 +3584,18 @@ l’enquête ou des poursuites en cours dans une affaire différente de celle à
 rapporte la demande, l’Etat requis peut surseoir à l’exécution de celle-ci pendant un
 temps fixé d’un commun accord avec la Cour. Toutefois, ce sursis ne dure pas plus
 qu’il n’est nécessaire pour mener à bien l’enquête ou les poursuites en question dans
+60
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 l’Etat requis. Avant de décider de surseoir à l’exécution de la demande, l’Etat requis
 examine si l’assistance peut être fournie immédiatement sous certaines conditions.
 2. Si la décision est prise de surseoir à l’exécution de la demande en application du
 par. 1, le Procureur peut toutefois demander l’adoption de mesures pour préserver
 les éléments de preuve en vertu de l’art. 93, par. 1, al. j).
-
-61
-
-0.312.1
-
 Art. 95
-
-Répression de certains délits
 
 Sursis à l’exécution d’une demande en raison d’une exception
 d’irrecevabilité
@@ -3693,7 +3646,13 @@ fournie.
 générale, soit à propos d’une question particulière, des consultations sur les conditions prévues par sa législation qui pourraient s’appliquer comme prévu au par. 2,
 al. e). Lors de ces consultations, l’Etat Partie informe la Cour des exigences particulières de sa législation.
 4. Les dispositions du présent article s’appliquent aussi, le cas échéant, à une demande d’assistance adressée à la Cour.
+
+61
+
+0.312.1
 Art. 97
+
+Répression de certains délits
 
 Consultations
 
@@ -3701,13 +3660,6 @@ Lorsqu’un Etat Partie est saisi d’une demande au titre du présent chapitre 
 qu’elle soulève des difficultés qui pourraient en gêner ou en empêcher l’exécution, il
 consulte la Cour sans tarder en vue de régler la question. Ces difficultés peuvent
 prendre notamment les formes suivantes:
-
-62
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
 a)
 
 Les informations ne sont pas suffisantes pour donner suite à la demande;
@@ -3742,26 +3694,26 @@ Art. 99
 Exécution des demandes présentées au titre des art. 93 et 96
 
 1. L’Etat requis donne suite aux demandes d’assistance conformément à la procédure prévue par sa législation et, à moins que cette législation ne l’interdise, de la
-manière précisée dans la demande, y compris en appliquant toute procédure indiquée dans celle-ci ou en autorisant les personnes qu’elle précise à être présentes et à
+manière précisée dans la demande, y compris en appliquant toute procédure indiquée
+dans celle-ci ou en autorisant les personnes qu’elle précise à être présentes et à
 participer à l’exécution de la demande.
-2. En cas de demande urgente, les documents ou éléments de preuve produits pour
-y répondre sont, à la requête de la Cour, envoyés d’urgence.
+2. En cas de demande urgente, les documents ou éléments de preuve produits pour y
+répondre sont, à la requête de la Cour, envoyés d’urgence.
 3. Les réponses de l’Etat requis sont communiquées dans leur langue et sous leur
 forme originales.
 4. Sans préjudice des autres articles du présent chapitre, lorsque cela est nécessaire
 pour exécuter efficacement une demande à laquelle il peut être donné suite sans recourir à des mesures de contrainte, notamment lorsqu’il s’agit d’entendre ou de faire
 déposer une personne agissant de son plein gré, y compris hors de la présence des
 autorités de l’Etat partie requis quand cela est déterminant pour la bonne exécution
-de la demande, ou lorsqu’il s’agit d’inspecter un site public ou un autre lieu public
-sans le modifier, le Procureur peut réaliser l’objet de la demande directement sur le
-territoire de l’Etat, selon les modalités suivantes:
+62
 
-63
+Cour pénale internationale - Statut de Rome
 
 0.312.1
 
-Répression de certains délits
-
+de la demande, ou lorsqu’il s’agit d’inspecter un site public ou un autre lieu public
+sans le modifier, le Procureur peut réaliser l’objet de la demande directement sur le
+territoire de l’Etat, selon les modalités suivantes:
 a)
 
 Lorsque l’Etat requis est l’Etat sur le territoire duquel il est allégué que le
@@ -3777,8 +3729,8 @@ raisonnables que cet Etat a éventuellement fait valoir. Lorsque l’Etat requis
 constate que l’exécution d’une demande relevant du présent alinéa soulève
 des difficultés, il consulte aussitôt la Cour en vue d’y remédier.
 
-5. Les dispositions autorisant la personne entendue ou interrogée par la Cour au
-titre de l’art. 72 à invoquer les restrictions prévues pour empêcher la divulgation
+5. Les dispositions autorisant la personne entendue ou interrogée par la Cour au titre
+de l’art. 72 à invoquer les restrictions prévues pour empêcher la divulgation
 d’informations confidentielles touchant à la sécurité nationale s’appliquent également à l’exécution des demandes d’assistance relevant du présent article.
 Art. 100
 
@@ -3824,15 +3776,16 @@ Règle de la spécialité
 
 1. Une personne remise à la Cour en application du présent Statut ne peut être poursuivie, punie ou détenue à raison de comportements antérieurs à sa remise, à moins
 que ceux-ci ne soient constitutifs des crimes pour lesquels elle a été remise.
-2. La Cour peut solliciter de l’Etat qui lui a remis une personne une dérogation aux
-conditions posées au par. 1. Elle fournit au besoin des renseignements supplémentaires conformément à l’art. 91. Les Etats Parties sont habilités à accorder une dérogation à la Cour et doivent s’efforcer de le faire.
-64
 
-Cour pénale internationale - Statut de Rome
-
-Art. 102
+63
 
 0.312.1
+
+Répression de certains délits
+
+2. La Cour peut solliciter de l’Etat qui lui a remis une personne une dérogation aux
+conditions posées au par. 1. Elle fournit au besoin des renseignements supplémentaires conformément à l’art. 91. Les Etats Parties sont habilités à accorder une dérogation à la Cour et doivent s’efforcer de le faire.
+Art. 102
 
 Emploi des termes
 
@@ -3879,6 +3832,9 @@ l’Etat chargé de l’exécution et procède conformément à l’art. 104, pa
 
 3. Quand elle exerce son pouvoir de désignation conformément au par. 1, la Cour
 prend en considération:
+
+64
+
 a)
 
 Le principe selon lequel les Etats Parties doivent partager la responsabilité
@@ -3894,6 +3850,10 @@ c)
 
 Les vues de la personne condamnée;
 
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 d)
 
 La nationalité de la personne condamnée;
@@ -3902,12 +3862,6 @@ e)
 
 Toute autre circonstance relative au crime, à la situation de la personne condamnée ou à l’exécution effective de la peine, susceptible de guider le choix
 de l’Etat chargé de l’exécution.
-
-65
-
-0.312.1
-
-Répression de certains délits
 
 4. Si aucun Etat n’est désigné comme prévu au par. 1, la peine d’emprisonnement
 est accomplie dans un établissement pénitentiaire fourni par l’Etat hôte, dans les
@@ -3951,15 +3905,14 @@ chargé de l’exécution, dans un autre Etat qui accepte ou est tenu de l’acc
 dans un autre Etat qui accepte de l’accueillir en réponse au souhait qu’elle a formulé
 d’être transférée dans cet Etat, à moins que l’Etat chargé de l’exécution n’autorise
 cette personne à demeurer sur son territoire.
-2. Les dépenses afférentes au transfèrement du condamné dans un autre Etat en application du par. 1 sont supportées par la Cour si aucun Etat ne les prend à sa
-charge.
 
-66
-
-Cour pénale internationale - Statut de Rome
+65
 
 0.312.1
 
+Répression de certains délits
+
+2. Les dépenses afférentes au transfèrement du condamné dans un autre Etat en application du par. 1 sont supportées par la Cour si aucun Etat ne les prend à sa charge.
 3. Sous réserve des dispositions de l’art. 108, l’Etat de détention peut également, en
 application de sa législation, extrader ou remettre de quelque autre manière la personne à un Etat qui a demandé son extradition ou sa remise aux fins de jugement ou
 d’exécution d’une peine.
@@ -4000,15 +3953,15 @@ après avoir entendu le condamné.
 3. Lorsque la personne a purgé les deux tiers de sa peine ou accompli 25 années
 d’emprisonnement dans le cas d’une condamnation à perpétuité, la Cour réexamine
 la peine pour déterminer s’il y a lieu de la réduire. Elle ne procède pas à ce réexamen avant ce terme.
-4. Lors du réexamen prévu au par. 3, la Cour peut réduire la peine si elle constate
-qu’une ou plusieurs des conditions suivantes sont réalisées:
 
-67
+66
+
+Cour pénale internationale - Statut de Rome
 
 0.312.1
 
-Répression de certains délits
-
+4. Lors du réexamen prévu au par. 3, la Cour peut réduire la peine si elle constate
+qu’une ou plusieurs des conditions suivantes sont réalisées:
 a)
 
 La personne a, dès le début et de façon continue, manifesté sa volonté de
@@ -4033,8 +3986,9 @@ Art. 111
 Evasion
 
 Si un condamné s’évade de son lieu de détention et fuit l’Etat chargé de l’exécution
-de la peine, cet Etat peut, après avoir consulté la Cour, demander à l’Etat dans lequel se trouve le condamné de le lui remettre en application des accords bilatéraux
-ou multilatéraux en vigueur, ou demander à la Cour de solliciter la remise de cette
+de la peine, cet Etat peut, après avoir consulté la Cour, demander à l’Etat dans lequel
+se trouve le condamné de le lui remettre en application des accords bilatéraux ou
+multilatéraux en vigueur, ou demander à la Cour de solliciter la remise de cette
 personne au titre du chap. IX. Lorsque la Cour sollicite la remise d’une personne,
 elle peut demander que cette personne soit livrée à l’Etat dans lequel elle accomplissait sa peine ou à un autre Etat qu’elle désigne.
 
@@ -4048,9 +4002,6 @@ Partie y dispose d’un représentant, qui peut être secondé par des suppléan
 conseillers. Les autres Etats qui ont signé le présent Statut ou l’Acte final peuvent y
 siéger à titre d’observateurs.
 2. L’Assemblée:
-
-68
-
 a)
 
 Examine et adopte, s’il y a lieu, les recommandations de la Commission préparatoire;
@@ -4068,14 +4019,15 @@ prend les mesures qu’ils appellent;
 d)
 
 Examine et arrête le budget de la Cour;
+67
+
+0.312.1
+
+Répression de certains délits
 
 e)
 
 Décide s’il y a lieu, conformément à l’art. 36, de modifier le nombre des juges;
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
 
 f)
 
@@ -4128,14 +4080,14 @@ années complètes écoulées. L’Assemblée peut néanmoins autoriser cet Etat
 10. Les langues officielles et les langues de travail de l’Assemblée des Etats Parties
 sont celles de l’Assemblée générale des Nations Unies.
 
-69
+68
 
-0.312.1
-
-Répression de certains délits
+Cour pénale internationale - Statut de Rome
 
 Chapitre XII
 Art. 113
+
+0.312.1
 
 Financement
 Règlement financier et règle de gestion financière
@@ -4191,14 +4143,14 @@ Vérification annuelle des comptes
 Les rapports, livres et comptes de la Cour, y compris ses états financiers annuels,
 sont vérifiés chaque année par un contrôleur indépendant.
 
-70
+69
 
-Cour pénale internationale - Statut de Rome
+0.312.1
+
+Répression de certains délits
 
 Chapitre XIII
 Art. 119
-
-0.312.1
 
 Clauses finales
 
@@ -4229,7 +4181,8 @@ Parties.
 Etats Parties, à la réunion suivante, décide, à la majorité de ses membres présents et
 votants, de se saisir ou non de la proposition. L’Assemblée peut traiter cette proposition elle-même ou convoquer une conférence de révision si la question soulevée le
 justifie.
-3. L’adoption d’un amendement lors d’une réunion de l’Assemblée des Etats Parties ou d’une conférence de révision requiert, s’il n’est pas possible de parvenir à un
+3. L’adoption d’un amendement lors d’une réunion de l’Assemblée des Etats Parties
+ou d’une conférence de révision requiert, s’il n’est pas possible de parvenir à un
 consensus, la majorité des deux tiers des Etats Parties.
 4. Sous réserve des dispositions du par. 5, un amendement entre en vigueur à
 l’égard de tous les Etats Parties un an après que les sept huitièmes d’entre eux ont
@@ -4242,11 +4195,11 @@ d’un Etat Partie qui n’a pas accepté l’amendement ou sur le territoire de
 Statut avec effet immédiat, nonobstant l’art. 127, par. 1, mais sous réserve de
 l’art. 127, par. 2, en donnant notification de son retrait au plus tard un an après
 l’entrée en vigueur de cet amendement.
-71
+70
+
+Cour pénale internationale - Statut de Rome
 
 0.312.1
-
-Répression de certains délits
 
 7. Le Secrétaire général de l’Organisation des Nations Unies communique à tous les
 Etats Parties les amendements adoptés lors d’une réunion de l’Assemblée des Etats
@@ -4290,13 +4243,12 @@ commis sur son territoire ou par ses ressortissants. Il peut à tout moment reti
 déclaration. Les dispositions du présent article seront réexaminées à la conférence de
 révision convoquée conformément à l’art. 123, par. 1.
 
-72
-
-Cour pénale internationale - Statut de Rome
-
-Art. 125
+71
 
 0.312.1
+Art. 125
+
+Répression de certains délits
 
 Signature, ratification, acceptation, approbation ou adhésion
 
@@ -4342,36 +4294,38 @@ L’original du présent Statut, dont les textes anglais, arabe, chinois, espagn
 l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous
 les Etats.
 
+72
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
+En foi de quoi, les soussignés, à ce dûment autorisés par leur gouvernement respectif, ont signé le présent Statut.
+Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vingt-dixhuit.
+(Suivent les signatures)
+
 73
 
 0.312.1
 
 Répression de certains délits
 
-En foi de quoi les soussignés, à ce dûment autorisés par leur gouvernement respectif,
-ont signé le présent Statut.
-Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vingt-dixhuit.
-(Suivent les signatures)
-
-74
-
-0.312.1
-
-Cour pénale internationale - Statut de Rome
-
-Champ d’application du Statut le 1er septembre 2002
+Champ d’application du statut le 7 juin 2004
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
-Allemagne*
+Albanie
+Allemagne* **
 Andorre*
-Antigua et Barbuda
+Antigua-et-Barbuda
 Argentine*
 Australie*
 Autriche*
+Barbade
 Belgique*
 Belize*
 Bénin
@@ -4380,42 +4334,41 @@ Bosnie et Herzégovine
 Botswana
 Brésil*
 Bulgarie
+Burkina Faso
 Cambodge
 Canada
 Chypre*
 Colombie*
+Congo (Brazzaville)
 Congo (Kinshasa)*
+Corée (Sud)
 Costa Rica
-Croatie
+Croatie*
 Danemark* a
+Djibouti
 Dominique
 Equateur
 Espagne*
 Estonie*
 Fidji
-Finlande*
+Finlande* **
 France*
 Gabon
 Gambie*
+Géorgie*
 Ghana
-Grèce
-Honduras
-Hongrie*
-Irlande
-Islande
-Italie
-Jordanie*
-Lesotho
-Lettonie*
-Liechtenstein*
+Grèce*
 
+10 février
 27 novembre
+31 janvier
 11 décembre
 30 avril
 18 juin
 8 février
 1er juillet
 28 décembre
+10 décembre
 28 juin
 5 avril
 22 janvier
@@ -4424,14 +4377,18 @@ Liechtenstein*
 8 septembre
 20 juin
 11 avril
+16 avril
 11 avril
 7 juillet
 7 mars
 5 août
+3 mai
 11 avril
+13 novembre
 7 juin
 21 mai
 21 juin
+5 novembre
 12 février
 5 février
 24 octobre
@@ -4441,43 +4398,44 @@ Liechtenstein*
 9 juin
 20 septembre
 28 juin
+5 septembre
 20 décembre
 15 mai
-1er juillet
-30 novembre
-11 avril
-25 mai
-26 juillet
-11 avril
-6 septembre
-28 juin
-2 octobre
+
+74
 
 Entrée en vigueur
 
+2003 A
 2000
+2003
 2000
 2001
 2001
 2001
 2002
 2000
+2002
 2000
-2000
-2002
-2002
-2002
 2000
 2002
 2002
 2002
 2000
 2002
+2002
+2004
+2002
+2000
+2002
+2002
+2004
 2002
 2002
 2001
 2001
 2001
+2002
 2001 A
 2002
 2000
@@ -4487,25 +4445,20 @@ Entrée en vigueur
 2000
 2000
 2002
+2003
 1999
 2002
-2002
-2001
-2002
-2000
-1999
-2002
-2000
-2002
-2001
 
+1er mai
 1er juillet
+1er mai
 1er juillet
 1er juillet
 1er juillet
 1er juillet
 1er septembre
 1er juillet
+1er mars
 1er juillet
 1er juillet
 1er juillet
@@ -4513,16 +4466,224 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er septembre
+1er juillet
 1er juillet
 1er juillet
 1er juillet
 1er juillet
 1er novembre
+1er août
+1er juillet
+1er février
+1er juillet
+1er juillet
+1er juillet
+1er février
 1er juillet
 1er juillet
 1er juillet
 1er juillet
 1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er septembre
+1er décembre
+1er juillet
+1er août
+
+2003
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2004
+2002
+2002
+2002
+2002
+2004
+2002
+2003
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+
+0.312.1
+
+Cour pénale internationale - Statut de Rome
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Guinée
+14 juillet
+1er juillet
+Honduras*
+Hongrie*
+30 novembre
+Iles Marshall*
+7 décembre
+Irlande
+11 avril
+Islande*
+25 mai
+Italie*
+26 juillet
+11 avril
+Jordanie*
+Lesotho*
+6 septembre
+Lettonie*
+28 juin
+2 octobre
+Liechtenstein*
+Lituanie*
+12 mai
+Luxembourg*
+8 septembre
+6 mars
+Macédoine*
+Malawi
+19 septembre
+Mali*
+16 août
+29 novembre
+Malte*
+Maurice
+5 mars
+Mongolie
+11 avril
+25 juin
+Namibie*
+Nauru
+12 novembre
+Niger
+11 avril
+Nigéria
+27 septembre
+Norvège*
+16 février
+Nouvelle-Zélande* b
+7 septembre
+Ouganda
+14 juin
+Panama
+21 mars
+Paraguay
+14 mai
+Pays-Bas* **
+17 juillet
+Antilles néerlandaises
+17 juillet
+Aruba
+17 juillet
+Pérou*
+10 novembre
+Pologne*
+12 novembre
+Portugal*
+5 février
+République centrafricaine
+3 octobre
+Roumanie*
+11 avril
+Royaume-Uni*
+4 octobre
+Saint-Marin
+13 mai
+Saint-Vincent-et-les Grenadines 3 décembre
+Samoa*
+16 septembre
+Sénégal
+2 février
+Serbie-et-Monténégro
+6 septembre
+Sierra Leone*
+15 septembre
+Slovaquie*
+11 avril
+Slovénie
+31 décembre
+
+Entrée en vigueur
+
+2003
+2002
+2001
+2000
+2002
+2000
+1999
+2002
+2000
+2002
+2001
+2003
+2000
+2002
+2002
+2000
+2002
+2002
+2002
+2002
+2001
+2002
+2001
+2000
+2000
+2002
+2002
+2001
+2001
+2001
+2001
+2001
+2001
+2002
+2001
+2002
+2001
+1999
+2002 A
+2002
+1999
+2001
+2000
+2002
+2001
+
+1er octobre
+1er septembre
 1er juillet
 1er juillet
 1er juillet
@@ -4533,6 +4694,19 @@ Entrée en vigueur
 1er septembre
 1er juillet
 1er août
+1er juillet
+1er juillet
+1er décembre
+1er juillet
+1er février
+1er juillet
+1er juillet
+1er septembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
 1er septembre
 1er juillet
 1er juillet
@@ -4540,9 +4714,37 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er juillet
-1er septembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er mars
+1er décembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
 1er juillet
 
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2003
 2002
 2002
 2002
@@ -4564,22 +4766,7 @@ Entrée en vigueur
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
+2003
 2002
 2002
 2002
@@ -4597,170 +4784,53 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Luxembourg
-Macédoine
-Mali
-Marshall, Iles
-Maurice
-Mongolie
-Namibie
-Nauru
-Niger
-Nigéria
-Norvège*
-Nouvelle-Zélande* b
-Ouganda
-Panama
-Paraguay
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou
-Pologne*
-Portugal*
-République centrafricaine
-Roumanie*
-Royaume-Uni*
-Saint-Marin
-Sénégal
-Sierra Leone
-Slovaquie*
-Slovénie
-Suède*
+Suède* **
 Suisse*
 Tadjikistan
 Tanzanie
+Timor-Leste
 Trinité-et-Tobago
 Uruguay*
 Venezuela
-Yougoslavie
+Zambie
 
-8 septembre
-6 mars
-16 août
-7 décembre
-5 mars
-11 avril
-25 juin
-12 novembre
-11 avril
-27 septembre
-16 février
-7 septembre
-14 juin
-21 mars
-14 mai
-17 juillet
-17 juillet
-17 juillet
-10 novembre
-12 novembre
-5 février
-3 octobre
-11 avril
-4 octobre
-13 mai
-2 février
-15 septembre
-11 avril
-31 décembre
 28 juin
 12 octobre
 5 mai
 20 août
+6 septembre
 6 avril
 28 juin
 7 juin
-6 septembre
+13 novembre
 
 *
+**
+
 a
 b
 
-76
-
 Entrée en vigueur
 
-2000
-2002
-2000
-2000
-2002
-2002
-2002
-2001
-2002
-2001
-2000
-2000
-2002
-2002
-2001
-2001
-2001
-2001
-2001
-2001
-2002
-2001
-2002
-2001
-1999
-1999
-2000
-2002
-2001
 2001
 2001
 2000
 2002
+2002 A
 1999
 2002
 2000
-2001
+2002
 
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er septembre
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er septembre
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
 1er juillet
 1er juillet
 1er juillet
 1er novembre
+1er décembre
 1er juillet
 1er septembre
 1er juillet
-1er juillet
-
-Déclarations, voir ci-après.
-Le Statut ne s’applique pas aux îles Féroé.
-La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement
-néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
+1er février
 
 2002
 2002
@@ -4770,469 +4840,51 @@ néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositai
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
+2003
+
+Réserves et déclarations, voir ci-après.
+Objections, voir ci-après.
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+Le Statut ne s'applique pas aux îles Féroé.
+La présente ratification ne s'appliquera aux Tokélaou que lorsque le Gouvernement néozélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite d'une
+consultation appropriée avec ce territoire.
+
+Déclarations en vertu des par. 1 et 2 de l’art. 87
+Suisse4
+Les demandes de coopération émanant de la Cour en vertu de l’art. 87, par. 1, al. a)
+du Statut sont transmises au Service central de coopération avec la Cour de l’Office
+fédéral de la justice.
+Les langues officielles au sens de l’art. 87, par. 2 du Statut sont l’allemand, le français et l’italien.
+La Cour peut notifier ses décisions et autres actes de procédure ou documents directement à leur destinataire en Suisse par voie postale. La citation à comparaître
+devant la Cour en qualité de témoin ou d’expert doit être accompagnée de la disposition du Règlement de procédure et de preuve de la Cour concernant l’auto-incrimination; cette disposition doit être remise à la personne concernée dans une langue
+qu’elle est à même de comprendre.
+
+4
+
+76
+
+Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
 
 Cour pénale internationale - Statut de Rome
 
 0.312.1
 
-Déclarations en vertu des par. 1 et 2 de l’art. 87
-Allemagne
-La République fédérale d’Allemagne déclare, conformément au par. 1 de l’art. 87 du
-Statut, que les demandes de la Cour peuvent aussi être transmises directement au
-Ministère fédéral de la justice ou à un organisme désigné par ce dernier dans une
-affaire particulière. Les demandes adressées à la Cour peuvent être transmises directement à celle-ci par le Ministère fédéral de la justice ou, avec l’accord de ce dernier, par tout autre organisme compétent.
-La République fédérale d’Allemagne déclare en outre, en application du par. 2 de
-l’art. 87 du Statut, que les demandes de coopération adressées à l’Allemagne ainsi
-que les pièces justificatives y afférentes doivent être accompagnées d’une traduction
-en allemand.
-Andorre
-En ce qui concerne l’art. 87, par. 1 du Statut, la Principauté d’Andorre déclare que
-toutes les demandes de coopération adressées par la Cour, conformément au
-chap. IX du Statut, doivent être transmises par la voie diplomatique.
-En ce qui concerne l’art. 87, par. 2 du Statut, la Principauté d’Andorre déclare que
-toutes les demandes de coopération et les documents de support qu’elle recevra de la
-Cour devront être rédigés, conformément à l’art. 50 du Statut établissant comme
-langues officielles de la Cour l’anglais, l’arabe, l’espagnol, le français, le russe et le
-chinois, en langue française ou espagnole, ou accompagnées, s’il y a lieu, d’une traduction dans l’une de ces langues.
-Argentine
-En ce qui concerne le par. 2 de l’art. 87 du Statut, la République argentine déclare
-que les demandes de coopération émanant de la Cour et les pièces justificatives y
-afférentes devront être rédigées en espagnol ou accompagnées d’une traduction en
-langue espagnole.
-Autriche
-En application de l’art. 87, par. 2 du Statut, la République d’Autriche déclare que
-les demandes de coopération et les pièces justificatives y afférentes seront soit rédigées dans la langue allemande ou accompagnées d’une traduction dans la langue
-allemande.
-Belgique
-Se référant à l’art. 87, par. 1 du Statut, le Royaume de Belgique déclare que le Ministère de la Justice est l’autorité compétente pour la réception des demandes de
-coopération.
-Se référant à l’art. 87, par. 2, le Royaume de Belgique déclare que les demandes de
-coopération de la Cour et les pièces justificatives y afférentes seront rédigées dans
-une langue officielle du Royaume.
+Déclarations en vertu de l’art. 103, par. 1
+Suisse5
+Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en
+charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
+
+5
+
+Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
 
 77
 
 0.312.1
 
-Répression de certains délits
-
-Belize
-En application de l’art. 87, par. 1 a) du Statut, Belize déclare que toutes les demandes formulées en vertu du chap. IX doivent être acheminées par la voie diplomatique.
-Brésil
-En ce qui concerne le par. 2 de l’art. 87 dudit Statut, la République fédérative du
-Brésil déclare que la langue officielle est le portugais et que toutes les demandes de
-coopération ainsi que toutes les pièces justificatives y afférentes reçues de la Cour
-doivent être rédigées en portugais ou accompagnées d’une traduction dans cette langue.
-Chypre
-1. Conformément au par. 1 de l’art. 87 du Statut, la République de Chypre déclare
-que les demandes de la Cour peuvent aussi être adressées directement au Ministère
-de la justice et de l’ordre public.
-2. Conformément au par. 2 de l’art. 87 du Statut, la République de Chypre déclare
-que les demandes de coopération de la Cour et les pièces justificatives doivent aussi
-lui être adressées en anglais, qui est l’une des langues de travail de la Cour.
-Colombie
-Conformément au par. 1 a) et à l’al. 1 du par. 2 de l’art. 87 du Statut, le Gouvernement colombien déclare que les demandes de coopération ou d’entraide doivent être
-transmises par la voie diplomatique et être rédigées en espagnol et accompagnées
-d’une traduction dans cette langue.
-Congo (Kinshasa)
-Conformément à la disposition de l’art. 87, par. 1, al. a) du Statut, les demandes de
-coopération émanant de la Cour sont transmises au Parquet Général de la République Démocratique du Congo.
-Pour toute demande de coopération au sens de l’art. 87, par. 2 du Statut, le français
-est la langue officielle.
-Danemark
-Conformément aux dispositions du par. 1 de l’art. 87 du Statut, le Danemark déclare
-que les demandes émanant de la Cour sont transmises soit par la voie diplomatique
-soit directement au Ministère de la justice, qui est l’autorité habilitée à recevoir ces
-demandes.
-Conformément aux dispositions du par. 2 de l’art. 87 du Statut, le Danemark déclare
-que les demandes de coopération émanant de la Cour et les pièces justificatives y
-afférentes sont rédigées soit en danois, langue officielle du Danemark, soit en anglais, l’une des langues de travail de la Cour.
-
 78
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
-Espagne
-En ce qui concerne le par. 1 de l’art. 87 du Statut, le Royaume d’Espagne déclare
-que, sans préjudice des compétences du Ministère des affaires étrangères, le Ministère de la justice sera l’autorité compétente pour recevoir les demandes de coopération formulées par la Cour ainsi que celles qui s’adresseront à la Cour.
-En ce qui concerne le par. 2 de l’art. 87 du Statut, le Royaume d’Espagne déclare
-que les demandes de coopération qui lui seront adressées par la Cour et les pièces
-justificatives y afférentes devront être rédigées en espagnol ou accompagnées d’une
-traduction dans cette langue.
-Estonie
-Conformément au par. 1 de l’art. 87 du Statut, la République d’Estonie déclare que
-les demandes émanant de la Cour doivent être transmises soit par la voie diplomatique soit directement au Cabinet du Procureur public, qui est l’autorité compétente
-pour les recevoir.
-Conformément au par. 2 de l’art. 87 du Statut, la République d’Estonie déclare que
-les demandes émanant de la Cour, ainsi que leurs pièces justificatives, doivent être
-soumises soit en estonien, qui est la langue officielle de la République d’Estonie,
-soit en anglais, qui est l’une des langues de travail de la Cour.
-Finlande
-Conformément à l’al. a) du par. 1 de l’art. 87 du Statut, la République de Finlande
-déclare que les demandes de coopération seront transmises soit par la voie diplomatique soit directement au Ministère de la justice, qui est l’autorité compétente pour
-les recevoir. La Cour peut aussi, si nécessaire, entrer directement en contact avec
-d’autres autorités compétentes de la Finlande. S’agissant des demandes de remise, la
-seule autorité compétente est le Ministère de la justice.
-Conformément au par. 2 de l’art. 87 du Statut, la République de Finlande déclare
-que les demandes émanant de la Cour et les pièces justificatives y afférentes doivent
-être rédigées soit en finnois soit en suédois, les langues officielles de Finlande, ou en
-anglais qui est l’une des langues de travail de la Cour.
-France
-En application de l’art. 87, par. 2 du Statut, la République française déclare que les
-demandes de coopération et les pièces justificatives y afférentes qui lui seront adressées par la Cour devront être rédigées en langue française.
-Gambie
-En application du par. 1 de l’art. 87 du Statut, la République de Gambie déclare que
-les demandes émanant de la Cour doivent lui être transmises par la voie diplomatique ou être directement adressées au Cabinet du Procureur général et au Ministère
-de la justice, qui est l’autorité compétente pour recevoir ces demandes.
-
-79
-
-0.312.1
-
-Répression de certains délits
-
-En application du par. 2 de l’art. 87, la République de Gambie déclare que les demandes émanant de la Cour et toutes pièces justificatives y afférentes doivent être
-rédigées dans la langue anglaise, qui est l’une des langues de travail de la Cour et la
-langue officielle de la République de Gambie.
-Hongrie
-Les demandes de coopération émanant de la Cour sont transmises au Gouvernement
-hongrois par la voie diplomatique. Ces demandes et les pièces justificatives y afférentes sont rédigées en anglais.
-Lettonie
-En application du par. 2 de l’art. 87 du Statut, la République de Lettonie déclare que
-les demandes de coopération et les pièces justificatives y afférentes doivent être rédigées en letton ou accompagnées d’une traduction dans cette langue.
-Liechtenstein
-Les demandes adressées par la Cour en application du par. 1 a) de l’art. 87 du Statut
-sont transmises à l’autorité centrale pour la coopération avec la Cour, à savoir le
-Ministère de la justice du Gouvernement de la Principauté du Liechtenstein.
-En application du par. 1 a) de l’art. 87 du Statut, la Cour peut signifier ses décisions
-et autres pièces ou documents directement par la poste à des destinataires dans la
-Principauté du Liechtenstein. Une assignation à comparaître devant la Cour en tant
-que témoin ou expert sera accompagnée par l’article du Règlement de procédure et
-de preuve établissant le droit de ne pas témoigner contre soi-même. Cet article sera
-communiqué à l’intéressé dans une langue qu’il comprend.
-L’allemand est la langue officielle au sens du par. 2 de l’art. 87 du Statut. Les demandes de coopération et les pièces justificatives y afférentes seront présentées dans
-la langue officielle de la Principauté du Liechtenstein, l’allemand ou traduites en
-allemand.
-Norvège
-1. En ce qui concerne l’al. a) du par. 1 de l’art. 87, le Royaume de Norvège déclare
-par les présentes que le Ministère royal de la justice est la voie appropriée pour
-transmettre les demandes adressées par la Cour.
-2. En ce qui concerne le par. 2 de l’art. 87, le Royaume de Norvège déclare par les
-présentes que les demandes émanant de la Cour et les pièces justificatives y afférentes seront rédigées en anglais, qui est une des langues de travail de la Cour.
-Pologne
-En application du par. 2 de l’art. 87 du Statut, la République de Pologne déclare que
-les demandes de coopération présentées par la Cour et les pièces justificatives y afférentes doivent être rédigées en polonais.
-
-80
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
-Portugal
-En ce qui concerne le par. 2 de l’art. 87 du Statut, la République portugaise déclare
-que toute demande de coopération et toutes pièces justificatives y afférentes émanant
-de la Cour doivent être rédigées en langue portugaise ou accompagnées d’une traduction.
-Roumanie
-1. En ce qui concerne le par. 1 a) de l’art. 87 du Statut, le Ministère de la justice
-roumain est l’autorité compétente pour recevoir les demandes de la Cour, les transmettre immédiatement aux organes judiciaires roumains compétents et communiquer
-les documents appropriés à la Cour.
-2. En ce qui concerne le par. 2 de l’art. 87 du Statut, les demandes de la Cour et les
-pièces justificatives y afférentes seront transmises en anglais ou accompagnées
-d’une traduction officielle dans cette langue.
-Royaume-Uni
-Le Royaume-Uni déclare, conformément au par. 2 de l’art. 87 du Statut, que les demandes de coopération émanant de la Cour et les pièces justificatives y afférentes
-doivent être rédigées en anglais.
-Slovaquie
-En application du par. 2 de l’art. 87 du Statut, la République slovaque déclare que
-les demandes de coopération adressées par la Cour et les pièces justificatives y afférentes doivent être soumises en anglais qui est l’une des langues de travail de la
-Cour et accompagnées d’une traduction en slovaque, langue officielle de la République slovaque.
-Suède
-S’agissant du par. 1 de l’art. 87 du Statut, le Royaume de Suède déclare que toutes
-les demandes de coopération de la Cour en vertu du chap. IX du Statut sont à transmettre par l’intermédiaire du Ministère suédois de la justice.
-S’agissant du par. 2 de l’art. 87 du Statut, le Royaume de Suède déclare que toutes
-les demandes de coopération et les pièces justificatives y afférentes qu’il recevra de
-la Cour doivent être rédigées en anglais ou en suédois, ou accompagnées le cas
-échéant d’une traduction dans l’une de ces deux langues.
-Suisse8
-Les demandes de coopération émanant de la Cour en vertu de l’art. 87, par. 1, al. a)
-du Statut sont transmises au Service central de coopération avec la Cour de l’Office
-fédéral de la justice.
-Les langues officielles au sens de l’art. 87, par. 2 du Statut sont l’allemand, le français et l’italien.
-
-8
-
-Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
-
-81
-
-0.312.1
-
-Répression de certains délits
-
-La Cour peut notifier ses décisions et autres actes de procédure ou documents directement à leur destinataire en Suisse par voie postale. La citation à comparaître
-devant la Cour en qualité de témoin ou d’expert doit être accompagnée de la disposition du Règlement de procédure et de preuve de la Cour concernant l’auto-incrimination; cette disposition doit être remise à la personne concernée dans une langue
-qu’elle est à même de comprendre.
-Uruguay
-Conformément aux dispositions du par. 2 de l’art. 87 du Statut, le Gouvernement de
-la République orientale de l’Uruguay souhaite informer le Secrétaire général que les
-demandes de coopération et les pièces justificatives y afférentes devront être rédigées en espagnol ou être accompagnées d’une traduction dans cette langue.
-
-Déclarations en vertu de l’art. 103, par. 1
-Andorre
-En ce qui concerne l’art. 103, par. 1, al. a) et b) du Statut, la Principauté d’Andorre
-déclare qu’elle serait disposée, s’il y avait lieu, à recevoir des personnes de nationalité andorrane condamnées par la Cour, à condition que la peine imposée soit exécutée conformément à la législation andorrane sur la durée maximum des peines.
-Espagne
-L’Espagne déclare que, le moment venu, elle sera disposée à recevoir des personnes
-condamnées par la Cour, à condition que la durée de la peine prononcée n’excède
-pas la durée de la peine maximale prévue par la législation espagnole.
-Liechtenstein
-Conformément au par. 1 de l’art. 103 du Statut, la Principauté du Liechtenstein se
-déclare disposée à recevoir des personnes condamnées à une peine d’emprisonnement par la Cour, aux fins de l’exécution de la sentence, si ces personnes sont des
-citoyens du Liechtenstein ou si leur résidence habituelle se trouve dans la Principauté du Liechtenstein.
-Slovaquie
-Conformément à l’al. b) par. 1 de l’art. 103 du Statut, la République slovaque déclare qu’elle serait disposée à recevoir, le cas échéant, des personnes condamnées
-par la Cour, s’il s’agit de ressortissants slovaques ou si elles bénéficient de la résidence permanente sur son territoire, aux fins de l’exécution de la peine
-d’emprisonnement et que dans le même temps elle appliquera le principe de la conversion de la condamnation imposée par la Cour.
-
-82
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
-Suisse9
-Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en
-charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
-
-Autres déclarations
-Australie
-Le Gouvernement australien, ayant examiné le Statut, le ratifie aujourd’hui par la
-présente, pour et au nom de l’Australie, en faisant la déclaration suivante, dont les
-termes ont pleinement effet selon la législation australienne, et qui n’a pas caractère
-de réserve:
-L’Australie prend note qu’une affaire est jugée irrecevable par la Cour lorsqu’elle
-fait l’objet d’une enquête ou de poursuites de la part d’un Etat. L’Australie réaffirme
-la primauté de sa compétence pénale en ce qui concerne les crimes relevant de la
-compétence de la Cour. Pour permettre à l’Australie d’exercer sa compétence efficacement, et en s’acquittant pleinement des obligations qui lui incombent en vertu du
-Statut, nul ne sera remis à la Cour par l’Australie tant que celle-ci n’aura pas eu
-toute possibilité pour mener une enquête ou conduire des poursuites au sujet de tout
-crime allégué. A cette fin, le texte australien d’application du Statut dispose que nul
-ne peut être remis à la Cour sauf si le Procureur général délivre un certificat autorisant cette remise. La législation australienne dispose en outre que nul ne peut être
-arrêté en vertu d’un mandat d’arrêt émis par la Cour si le Procureur général n’a pas
-délivré de certificat.
-L’Australie déclare également qu’elle considère que les infractions visées aux art. 6,
-7 et 8 seront interprétées et considérées d’une manière conforme à celles dont elles
-le sont selon le droit interne australien.
-Belgique
-Déclaration concernant l’art. 31, par. 1 c):
-En vertu de l’art. 21, par. 1 b) du Statut et eu égard aux règles du droit international
-humanitaire auxquelles il ne peut être dérogé, le Gouvernement belge considère que
-l’art. 31, par. 1 c) du Statut ne peut être appliqué et interprété qu’en conformité avec
-ces règles.
-Colombie
-1. Aucune disposition du Statut relatif à l’exercice des compétences de la Cour
-n’empêche l’Etat colombien de proclamer une amnistie, d’accorder une remise de
-peine ou une commutation de peine ou d’accorder une grâce judiciaire pour des délits politiques, dès lors que cette mesure est conforme à la Constitution et aux principes et normes de droit international acceptés par la Colombie.
-
-9
-
-Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
-
-83
-
-0.312.1
-
-Répression de certains délits
-
-La Colombie déclare que les normes énoncées dans le Statut doivent être appliquées
-et interprétées conformément aux dispositions du droit international humanitaire et
-qu’en conséquence, aucune disposition du Statut ne saurait porter atteinte aux droits
-et obligations sanctionnés par le droit international humanitaire, en particulier les
-droits et obligations énoncés à l’art. 3 commun aux quatre Conventions de Genève10
-et dans les Protocoles I11 et II12 se rapportant auxdites conventions.
-De même, au cas où un Colombien ferait l’objet d’une enquête et de poursuites devant la Cour pénale internationale, l’interprétation et l’application du Statut devront
-être conformes aux principes et normes du droit international humanitaire et du droit
-international des droits de l’homme.
-2. En ce qui concerne le par. 2 b) de l’art. 61 et le par. 1 d) de l’art. 67 du Statut, la
-Colombie déclare qu’il est de l’intérêt de la justice que les droits de la défense soient
-garantis pleinement aux ressortissants colombiens, en particulier le droit de se faire
-assister par un avocat pendant les phases de l’enquête et du procès devant la Cour.
-3. En ce qui concerne le par. 3 de l’art. 17 du Statut, la Colombie déclare que le mot
-«autrement» utilisé dans le passage en question pour déterminer s’il y a incapacité
-de l’Etat de mener véritablement à bien l’enquête ou les poursuites se rapporte à
-l’absence évidente des conditions objectives requises pour mener à bien les poursuites.
-4. Tenant compte du fait que le Statut vise exclusivement l’exercice de la compétence complémentaire attribuée à la Cour et la coopération des autorités nationales
-avec la Cour, la Colombie déclare qu’aucune des dispositions du Statut ne modifie
-le droit interne appliqué par les autorités judiciaires colombiennes dans l’exercice
-des compétences nationales qui leur sont reconnues sur le territoire de la République
-de Colombie.
-5 usage de la faculté que lui reconnaît l’art. 124 du Statut et se conformant aux
-conditions énoncées par cet article, le Gouvernement colombien déclare qu’il
-n’accepte pas la compétence de la Cour en ce qui concerne la catégorie de crimes
-visée à l’art. 8 lorsqu’il est allégué qu’un de ces crimes a été commis par des ressortissants colombiens ou sur le territoire colombien.
-France
-Déclarations interprétatives:
-1. Les dispositions du Statut ne font pas obstacle à l’exercice par la France de son
-droit naturel de légitime défense, et ce conformément à l’art. 51 de la Charte des
-Nations Unies13.
-2. Les dispositions de l’art. 8 du Statut, en particulier celles du par. 2 b), concernent
-exclusivement les armements classiques et ne sauraient ni réglementer ni interdire
-l’emploi éventuel de l’arme nucléaire ni porter préjudice aux autres règles du droit
-international applicables à d’autres armes, nécessaires à l’exercice par la France de
-10
-11
-12
-13
-
-84
-
-RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
-RS 0.518.521
-RS 0.518.522
-RS 0.120; FF 2001 1170
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
-son droit naturel de légitime défense, à moins que l’arme nucléaire ou ces autres armes ne fassent l’objet dans l’avenir d’une interdiction générale et ne soient inscrites
-dans une annexe au Statut, par voie d’amendement adopté selon les dispositions des
-art. 121 et 123.
-3. Le Gouvernement de la République française considère que l’expression «conflit
-armé» dans l’art. 8, par. 2 b) et c), d’elle-même et dans son contexte, indique une
-situation d’un genre qui ne comprend pas la commission de crimes ordinaires, y
-compris les actes de terrorisme, qu’ils soient collectifs ou isolés.
-4. La situation à laquelle les dispositions de l’art. 8, par. 2 b) xxiii) du Statut font
-référence ne fait pas obstacle au lancement par la France d’attaques contre des objectifs considérés comme des objectifs militaires en vertu du droit international humanitaire.
-5. Le Gouvernement de la République française déclare que l’expression «avantage
-militaire» à l’art. 8, par. 2 b) iv) désigne l’avantage attendu de l’ensemble de
-l’attaque et non de parties isolées ou particulières de l’attaque.
-6. Le Gouvernement de la République française déclare qu’une zone spécifique
-peut être considérée comme un «objectif militaire», tel qu’évoqué dans l’ensemble
-du par. 2 b) de l’art. 8, si, à cause de sa situation ou de sa nature, de son utilisation
-ou de son emplacement, sa destruction totale ou partielle, sa capture ou sa neutralisation, compte tenu des circonstances du moment, offre un avantage militaire décisif.
-Le Gouvernement de la République française considère que les dispositions de
-l’art. 8, par. 2 b) ii) et v) ne visent pas les éventuels dommages collatéraux résultant
-des attaques dirigées contre des objectifs militaires.
-7. Le Gouvernement de la République française considère que le risque de dommages à l’environnement naturel résultant de l’utilisation des méthodes et moyens de
-guerre, tel qu’il découle des dispositions de l’art. 8, par. 2 b) iv), doit être analysé
-objectivement sur la base de l’information disponible au moment où il est apprécié.
-Déclaration en application de l’art. 124:
-En application de l’art. 124 du Statut, la République française déclare qu’elle
-n’accepte pas la compétence de la Cour en ce qui concerne la catégorie de crimes
-visée à l’art. 8 lorsqu’il est allégué qu’un crime a été commis sur son territoire ou
-par ses ressortissants.
-Jordanie
-Déclaration interprétative:
-Le Gouvernement du Royaume hachémite de Jordanie déclare par la présente
-qu’aucune disposition de sa loi nationale, y compris la Constitution, n’est incompatible avec le Statut. Ainsi, il interprète cette loi nationale comme donnant pleine application au Statut et autorisant l’exercice de la compétence pertinente qui en découle.
-
-85
-
-0.312.1
-
-Répression de certains délits
-
-Nouvelle-Zélande
-1. Le Gouvernement néo-zélandais note que la plupart des crimes de guerre énumérés à l’art. 8 du Statut, notamment ceux visés à l’art. 8, par. 2 b) i) à v) et 2 e) i) à iv)
-(qui concernent diverses sortes d’attaques menées contre des objectifs civils), ne
-mentionnent pas le type d’armes utilisées pour commettre chacun de ces crimes. Le
-Gouvernement néo-zélandais rappelle que le principe fondamental qui sous-tend le
-droit international humanitaire est d’atténuer et limiter la cruauté de la guerre pour
-des raisons humanitaires et que, cette branche du droit ne se limitant pas aux armes
-du temps passé, a évolué et continue de le faire pour rester en prise sur le monde
-actuel. Par conséquent, le Gouvernement néo-zélandais estime qu’il ne serait pas
-conforme aux principes du droit international humanitaire de prétendre restreindre la
-portée de l’art. 8, notamment de son par. 2 b), à des cas impliquant uniquement
-l’utilisation d’armes classiques.
-2. Le Gouvernement néo-zélandais est conforté dans cette opinion par l’avis consultatif de la Cour internationale de Justice concernant la licéité de la menace ou de
-l’emploi d’armes nucléaires (1996) et appelle l’attention notamment sur le par. 86
-de l’avis, où la Cour déclare que conclure que le droit humanitaire ne s’applique pas
-à de telles armes «méconnaîtrait la nature intrinsèquement humanitaire des principes
-juridiques en jeu, qui imprègnent tout le droit des conflits armés et s’appliquent à
-toutes les formes de guerre et à toutes les armes, celles du passé, comme celles du
-présent et de l’avenir.»
-3. Le Gouvernement néo-zélandais note aussi que le droit international humanitaire
-s’applique aussi bien à l’Etat agresseur qu’à l’Etat qui se défend et que la question
-de son application à un cas particulier n’est pas subordonnée au point de savoir si un
-pays se trouve ou non en état de légitime défense. À cet égard, il renvoie aux par. 40
-à 42 de l’avis consultatif dans l’affaire des armes nucléaires.
-Portugal
-La République portugaise déclare son intention d’exercer sa compétence de juridiction, dans le respect de la législation pénale portugaise, à l’égard de toute personne
-trouvée sur le territoire portugais, qui est poursuivie du chef des crimes visés au
-par. 1 de l’art. 5 du Statut.
-Royaume-Uni
-Le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord interprète l’expression
-«cadre établi du droit international», utilisée aux al. b) et e) du par. 2 de l’art. 8,
-comme comprenant le droit international coutumier, conformément à la pratique des
-Etats et à l’opinio juris. Dans ce contexte, le Royaume-Uni réaffirme les vues qu’il a
-exprimées, entre autres, dans les déclarations qu’il a faites le 8 juin 1977 à l'occasion
-de la ratification des instruments de droit international pertinents, notamment le
-Protocole additionnel aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux14 (Protocole I) et appelle
-l’attention de la Cour sur ces vues.
-
-14
-
-86
-
-RS 0.518.521
-
-Cour pénale internationale - Statut de Rome
-
-0.312.1
-
-Suède
-À l’occasion du dépôt de son instrument de ratification du Statut, et s’agissant des
-crimes de guerre visés à l’art. 8 du Statut, qui a trait aux méthodes de guerre, le
-Gouvernement du Royaume de Suède tient à rappeler l’avis consultatif de la Cour
-internationale de Justice en date du 8 juillet 1996 sur la licéité de la menace ou de
-l’utilisation des armes nucléaires, et en particulier les par. 85 à 87, où la Cour dit
-qu’il ne peut y avoir de doutes sur l’applicabilité du droit humanitaire aux armes
-nucléaires.
-Uruguay
-En sa qualité d’Etat partie au Statut, la République orientale de l’Uruguay veillera à
-l’application dudit Statut en exerçant pleinement les pouvoirs qui appartiennent à
-l’Etat en vertu de ses différentes compétences et en respectant strictement l’ordre
-constitutionnel de la République.
-Conformément aux dispositions du chap. IX du Statut, intitulé «Coopération internationale et assistance judiciaire», le pouvoir exécutif présentera au pouvoir législatif, dans un délai de six mois, un projet de loi visant à l’établissement des procédures
-d’application du Statut.
-
-87
-
-0.312.1
-
-88
 
 Répression de certains délits
