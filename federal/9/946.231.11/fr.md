@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2003-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030829-fr-pdf-a.pdf"
+version: "2003-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030923-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 9 septembre 2003)
+du 29 novembre 2002 (Etat le 30 septembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -71,7 +71,6 @@ s’il est clairement reconnaissable que le certificat appartient à l’envoi.
 2 Les autorités douanières informent le Secrétariat d’Etat à l’économie (seco) de
 
 toute irrégularité.
-
 RO 2002 4357
 1
 RS 946.231
@@ -122,8 +121,8 @@ si les diamants bruts ont été envoyés en Suisse par un participant.
 
 3 Les autorités douanières informent le seco de toute irrégularité.
 4 Les certificats suisses peuvent être retirés auprès du seco contre un émolument de
-50 francs.
 
+50 francs.
 Art. 5
 
 Importation et exportation temporaires
@@ -231,45 +230,43 @@ Afrique du Sud
 Angola
 Arménie
 Australie
-Bélarus*
+Bélarus
 Botswana
 Canada
 Chine
 Communauté européenne
-Congo*
+Congo
 Corée du Sud
 Côte d’Ivoire
-Croatie**
+Croatie
 Emirats arabes unis
 Etats-Unis d’Amérique
 Guinée
-Guyana*
-Hongrie*
+Guyana
+Hongrie
 Inde
 Israël
 
 Japon
 Laos
 Lesotho
-Liban*
+Liban
 Maurice
 Namibie
-Pologne*
+Pologne
 République centrafricaine
 République démocratique du Congo
 Russie
 Sierra Leone
-Slovénie*
+Slovénie
 Sri Lanka
 Suisse
 Tanzanie
 Thaïlande
 Ukraine
-Venezuela*
+Venezuela
+Vietnam
 Zimbabwe
-
-* Nouveaux participants depuis le 21 mai 2003.
-** Nouveaux participants depuis le 28 août 2003.
 
 Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
@@ -278,4 +275,5 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mise à
-jour selon le ch. I de l'O du DFE du 28 août 2003 (RO 2003 3260).
+jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260) et du 22 sept. 2003
+(RO 2003 3493).

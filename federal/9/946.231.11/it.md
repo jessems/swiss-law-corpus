@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2003-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030829/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030829-it-pdf-a.pdf"
+version: "2003-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030923-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 9 settembre 2003)
+del 29 novembre 2002 (Stato 30 settembre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -87,9 +87,9 @@ RS 632.10 Allegato
 
 Commercio con l’estero
 
-2 Le autorità doganali notificano le irregolarità al Segretariato di Stato dell’eco-
+2 Le autorità doganali notificano le irregolarità al Segretariato di Stato dell’economia
+(Seco).
 
-nomia (Seco).
 Art. 4
 1
 
@@ -126,8 +126,8 @@ i diamanti grezzi sono stati forniti in Svizzera da un partecipante.
 
 3 Le autorità doganali notificano le irregolarità al Seco.
 4 I certificati svizzeri sono ottenibili presso il Seco contro pagamento di una tassa di
-50 franchi.
 
+50 franchi.
 Art. 5
 
 Importazioni ed esportazioni temporanee
@@ -152,6 +152,7 @@ Uffici doganali competenti
 
 aeroporti di Basilea, Ginevra e Zurigo.
 2 D’intesa con il Seco la Direzione generale delle dogane può dichiarare competenti
+
 per lo sdoganamento altri uffici doganali.
 
 2
@@ -172,10 +173,9 @@ Art. 10
 Controlli
 
 1 Il Seco esegue i controlli. Può ordinare sequestri o confische.
-2I
-
-controlli al confine sono di competenza dell’Amministrazione federale delle
+2 I controlli al confine sono di competenza dell’Amministrazione federale delle
 dogane.
+
 Art. 11
 
 Disposizioni penali
@@ -230,35 +230,33 @@ Elenco dei partecipanti
 Angola
 Armenia
 Australia
-Belarus*
+Belarus
 Botswana
 Canada
 Cina
 Comunità europea
-Congo*
+Congo
 Costa d’Avorio
-Croazia**
+Croazia
 Emirati arabi uniti
 Giappone
 Guinea
-Guyana*
+Guyana
 India
 Israele
 Laos
 Lesotho
-Libano*
-*
-**
+Libano
 
 Mauritius
 Namibia
-Polonia*
+Polonia
 Repubblica del Centrafrica
 Repubblica democratica del Congo
 Repubblica di Corea
 Russia
 Sierra Leone
-Slovenia*
+Slovenia
 Sri Lanka
 Stati Uniti d’America
 Sudafrica
@@ -266,12 +264,10 @@ Svizzera
 Tailandia
 Tanzania
 Ucraina
-Ungheria*
-Venezuela*
+Ungheria
+Venezuela
+Vietnam
 Zimbabwe
-
-Nuovi partecipanti dal 21 maggio 2003
-Nuovo partecipante dal 28 agosto 2003
 
 Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
@@ -280,4 +276,5 @@ Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 4
 
 Nuovo testo giusta il n. 1 dell’O del DFE del 20 mag. 2003 (RU 2003 1200). Aggiornato
-dal n. I dell’O del DFE del 28 ago. 2003 (RU 2003 3260).
+dal n. I dell’O del DFE del 28 ago. 2003 (RU 2003 3260) e del 22 set. 2003 (RU 2003
+3493).
