@@ -4,8 +4,8 @@ sr: "811.114"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/599"
 title: "Règlement du 26 mars 2002 du Comité de la formation postgrade pour les professions médicales"
 lang: "fr"
-version: "2002-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/599/20020924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-599-20020924-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/599/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-599-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour les professions médicales
 
 811.114
 
-du 26 mars 2002 (Etat le 10 décembre 2002)
+du 26 mars 2002 (Etat le 22 décembre 2003)
 Approuvé par le DFI le 24 septembre 2002
 
 Le Comité de la formation postgrade pour les professions médicales,
@@ -67,7 +67,6 @@ RS 811.11
 1
 
 811.114
-
 Art. 2
 
 Professions sanitaires
@@ -84,10 +83,8 @@ a.
 
 d’un représentant de la Conférence des directeurs cantonaux des affaires sanitaires (CDS);
 
-b.
-
-de deux représentants de la Confédération (Office fédéral des affaires sociales, OFAS, et Office fédéral de la santé publique, OFSP);
-
+b.2 de deux représentants de la Confédération, l’un issu du domaine des professions médicales universitaires, l’autre du domaine des assurances maladie et
+accidents (Office fédéral de la santé publique, OFSP);
 c.
 
 d’un délégué du Comité directeur pour les examens fédéraux des professions
@@ -117,6 +114,8 @@ Secrétariat
 
 du Comité directeur.
 2 Il est notamment chargé des tâches suivantes:
+
+2
 
 2
 
@@ -152,6 +151,11 @@ h.
 
 préparation des séances et rédaction des procès-verbaux;
 
+Nouvelle teneur selon le ch. I de l'O du CFP du 25 nov. 2003, approuvé par le DFI
+le 27 nov. 2003 et en vigueur depuis le 1er janv. 2004 (RO 2003 4791).
+
+Comité de la formation postgrade pour les professions médicales. Règlement
+
 i.
 
 tenue des registres et documentation;
@@ -159,8 +163,6 @@ tenue des registres et documentation;
 j.
 
 comptabilité.
-
-Comité de la formation postgrade pour les professions médicales. Règlement
 
 Art. 5
 
@@ -172,8 +174,8 @@ Préparation des séances
 
 des points à l’ordre du jour et les dossiers.
 2 Les dossiers doivent être en général remis aux membres quinze jours avant la
-séance.
 
+séance.
 Art. 6
 
 Sous-commissions
@@ -198,7 +200,7 @@ Art. 8
 Procédure
 
 La procédure devant le CFP est régie par la loi fédérale du 20 décembre 1968 sur la
-procédure administrative2.
+procédure administrative3.
 Art. 9
 
 Types de décision
@@ -216,15 +218,13 @@ sous-commissions.
 4 Les sous-commissions ou l’assemblée plénière peuvent aussi arrêter des décisions
 
 par voie de circulation.
-
-2
+3
 
 RS 172.021
 
 3
 
 811.114
-
 Art. 10
 
 Professions sanitaires

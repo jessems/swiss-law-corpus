@@ -4,16 +4,15 @@ sr: "811.114"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/599"
 title: "Geschäftsreglement vom 26. März 2002 für den Weiterbildungsausschuss für medizinische Berufe"
 lang: "de"
-version: "2002-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/599/20020924/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-599-20020924-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/599/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-599-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 811.114
 Geschäftsreglement
 für den Weiterbildungsausschuss für medizinische Berufe
-vom 26. März 2002 (Stand am 10. Dezember 2002)
-
+vom 26. März 2002 (Stand am 22. Dezember 2003)
 vom EDI genehmigt am 24. September 2002
 
 Der Weiterbildungsausschuss für medizinische Berufe,
@@ -49,8 +48,8 @@ dabei auch Probleme und Verbesserungsmassnahmen betreffend die Weiterbildung auf
 
 e.
 
-Er schlägt den Trägerorganisationen eines akkreditierten Weiterbildungsprogrammes Massnahmen zur Erhöhung der Qualität der Weiterbildung vor
-unter besonderer Berücksichtigung der Fortbildungspflicht (Art. 18 FMPG).
+Er schlägt den Trägerorganisationen eines akkreditierten Weiterbildungsprogrammes Massnahmen zur Erhöhung der Qualität der Weiterbildung vor unter besonderer Berücksichtigung der Fortbildungspflicht (Art. 18
+FMPG).
 
 Art. 2
 
@@ -59,8 +58,6 @@ Zusammensetzung
 1 Der WA besteht inklusive dessen Präsidentin oder Präsidenten aus elf nebenamtli-
 
 chen Mitgliedern.
-2 Die Präsidentin oder der Präsident des WA wird vom Bundesrat bestimmt.
-
 AS 2002 3892
 1
 SR 811.11
@@ -71,6 +68,7 @@ SR 811.11
 
 Medizinalpersonen
 
+2 Die Präsidentin oder der Präsident des WA wird vom Bundesrat bestimmt.
 3 Der WA ist neben der Präsidentin oder dem Präsidenten wie folgt zusammen-
 
 gesetzt:
@@ -78,10 +76,8 @@ a.
 
 eine Vertreterin bzw. ein Vertreter der Schweizerischen Sanitätsdirektorenkonferenz (SDK);
 
-b.
-
-zwei Vertreterinnen bzw. zwei Vertreter des Bundes (Bundesamt für Sozialversicherung, BSV und Bundesamt für Gesundheit, BAG);
-
+b.2 zwei Vertreterinnen bzw. zwei Vertreter des Bundes, je eine bzw. einer aus
+den Bereichen universitäre Medizinalberufe sowie Kranken- und Unfallversicherung (Bundesamt für Gesundheit, BAG);
 c.
 
 eine Delegierte bzw. ein Delegierter des Leitenden Ausschusses für die eidgenössischen Medizinalprüfungen (Leitender Ausschuss);
@@ -101,16 +97,21 @@ Art. 3
 Arbeitsverteilung
 
 1 Die Präsidentin oder der Präsident verteilt die Geschäfte.
-2 Die Mitglieder erstatten dem WA Bericht und stellen Antrag in den ihnen zugeteilten Geschäften.
+2 Die Mitglieder erstatten dem WA Bericht und stellen Antrag in den ihnen zugeteil-
 
+ten Geschäften.
 Art. 4
 
 Geschäftsstelle
 
-1 Die Geschäftsstelle des WA ist beim BAG angesiedelt und arbeitet eng mit der Ge-
+1 Die Geschäftsstelle des WA ist beim BAG angesiedelt und arbeitet eng mit der
 
-schäftsstelle des Leitenden Ausschusses zusammen.
+Geschäftsstelle des Leitenden Ausschusses zusammen.
 2 Sie hat insbesondere folgende Aufgaben:
+
+2
+
+2
 
 a.
 
@@ -152,22 +153,25 @@ j.
 
 Rechnungswesen.
 
-Art. 5
-
-Vorbereitung der Sitzungen
-
-1 Die Geschäftsstelle bereitet im Auftrage der Präsidentin bzw. des Präsidenten Sit-
-
-zungseinladung, Traktandenliste und Unterlagen vor.
-2 Diese sind den Mitgliedern in der Regel vierzehn Tage vor der Sitzung zuzustellen.
-
-2
+Fassung gemäss Ziff. I der V des WA vom 25. Nov. 2003, vom EDI genehmigt am
+27. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4791).
 
 Weiterbildungsausschuss für medizinische Berufe
 
-Art. 6
+Art. 5
 
 811.114
+
+Vorbereitung der Sitzungen
+
+1 Die
+
+Geschäftsstelle bereitet im Auftrage der Präsidentin bzw. des Präsidenten
+Sitzungseinladung, Traktandenliste und Unterlagen vor.
+
+2 Diese sind den Mitgliedern in der Regel vierzehn Tage vor der Sitzung zuzustellen.
+
+Art. 6
 
 Subkommissionen
 
@@ -191,16 +195,16 @@ Art. 8
 Verfahrensablauf
 
 Das Verfahren vor dem WA richtet sich nach dem Bundesgesetz vom 20. Dezember
-19682 über das Verwaltungsverfahren.
+19683 über das Verwaltungsverfahren.
 Art. 9
 
 Arten der Beschlussfassung
 
-1 Die Präsidentin bzw. der Präsident kann alleine über die Anerkennung von Wei-
+1 Die Präsidentin bzw. der Präsident kann alleine über die Anerkennung von Weiter-
 
-terbildungstiteln gemäss den einschlägigen EG-Richtlinien entscheiden. Zudem
-kann die Präsidentin oder der Präsident Entscheide, die keinen Aufschub dulden,
-mit einer Präsidialverfügung erledigen.
+bildungstiteln gemäss den einschlägigen EG-Richtlinien entscheiden. Zudem kann
+die Präsidentin oder der Präsident Entscheide, die keinen Aufschub dulden, mit einer
+Präsidialverfügung erledigen.
 2 Entscheide über die Anerkennung von im Ausland absolvierten Weiterbildungs-
 
 perioden sowie über die Anerkennung von Weiterbildungstiteln die nicht in den EGRichtlinien enthalten sind, werden in der Regel von Subkommissionen gefällt.
@@ -215,13 +219,8 @@ Abstimmungen
 1 Im WA entscheidet die Mehrheit der abgegebenen Stimmen, die Präsidentin bzw.
 
 der Präsident entscheidet mit und hat überdies den Stichentscheid;
-2 Der WA ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist.
-3 Die Verhandlungen des WA sind weder partei- noch publikumsöffentlich.
-4 Bei Zirkulationsabstimmungen kann ein Mitglied bei der Präsidentin bzw. beim
 
-Präsidenten eine mündliche Beratung im WA verlangen.
-
-2
+3
 
 SR 172.021
 
@@ -229,9 +228,16 @@ SR 172.021
 
 811.114
 
-Art. 11
-
 Medizinalpersonen
+
+2 Der WA ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder an-
+
+wesend ist.
+3 Die Verhandlungen des WA sind weder partei- noch publikumsöffentlich.
+4 Bei Zirkulationsabstimmungen kann ein Mitglied bei der Präsidentin bzw. beim
+
+Präsidenten eine mündliche Beratung im WA verlangen.
+Art. 11
 
 Eröffnung von Entscheiden
 

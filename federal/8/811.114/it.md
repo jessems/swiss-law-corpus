@@ -4,8 +4,8 @@ sr: "811.114"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/599"
 title: "Regolamento del 26 marzo 2002 per il Comitato di perfezionamento per le professioni mediche"
 lang: "it"
-version: "2002-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/599/20020924/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-599-20020924-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/599/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-599-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 per il Comitato di perfezionamento per le professioni
 mediche
-del 26 marzo 2002 (Stato 10 dicembre 2002)
+del 26 marzo 2002 (Stato 22 dicembre 2003)
 Approvato dal DFI il 24 settembre 2002
 
 Il Comitato di perfezionamento per le professioni mediche,
@@ -78,11 +78,9 @@ a.
 un rappresentante della Conferenza dei direttori cantonali della sanità
 (CDS);
 
-b.
-
-due rappresentanti della Confederazione (Ufficio federale delle assicurazioni
-sociali, UFAS, e Ufficio federale della sanità pubblica, UFSP);
-
+b.2 due rappresentanti della Confederazione, di cui uno proveniente dal settore
+delle professioni mediche universitarie e l’altro da quello dell’assicurazione
+malattie e infortuni (Ufficio federale della sanità pubblica, UFSP);
 c.
 
 un delegato della Giunta direttiva degli esami federali per le professioni
@@ -103,9 +101,10 @@ Art. 3
 Suddivisione del lavoro
 
 1 Il presidente distribuisce gli incarti.
-2 I membri rendono conto al Comitato e presentano una proposta per quanto
-concerne gli incarti loro assegnati.
+2I
 
+membri rendono conto al Comitato e presentano una proposta per quanto
+concerne gli incarti loro assegnati.
 Art. 4
 
 Organo di gestione
@@ -114,7 +113,12 @@ Organo di gestione
 
 di gestione del Comitato ha sede presso l’UFSP e lavora in stretta
 collaborazione con l’organo di gestione della Giunta direttiva.
+
 2 In particolare è incaricato di:
+
+2
+
+2
 
 a.
 
@@ -156,7 +160,14 @@ j.
 
 tenere la contabilità.
 
+Nuovo testo giusta il n. I dell’O del Comitato del 25 nov. 2003, approvata dal DFI il 27
+nov. 2003 ed in vigore dal 1° gen. 2004 (RU 2003 4791).
+
+Comitato di perfezionamento per le professioni mediche. Regolamento
+
 Art. 5
+
+811.114
 
 Preparazione delle sedute
 
@@ -164,15 +175,9 @@ Preparazione delle sedute
 
 documentazione.
 2 La convocazione, l’ordine del giorno e la documentazione devono essere fatti
+
 pervenire ai membri di regola quattordici giorni prima della seduta.
-
-2
-
-Comitato di perfezionamento per le professioni mediche. Regolamento
-
 Art. 6
-
-811.114
 
 Sottocommissioni
 
@@ -199,8 +204,8 @@ Art. 8
 
 Procedura
 
-La procedura cui è soggetto il Comitato è retta dalla legge federale del 20 dicembre
-19682 sulla procedura amministrativa.
+La procedura cui è soggetto il Comitato è retta dalla legge federale del
+20 dicembre 19683 sulla procedura amministrativa.
 Art. 9
 
 Tipi di deliberazione
@@ -212,16 +217,24 @@ perfezionamento secondo le pertinenti direttive CE. Il presidente può inoltre
 prendere decisioni che non possono essere rinviate sotto forma di decisioni
 presidenziali.
 
-2 Le
+2 Le decisioni sul riconoscimento di periodi di perfezionamento frequentati all’estero
 
-decisioni sul riconoscimento di periodi di perfezionamento frequentati
-all’estero nonché sul riconoscimento di titoli di perfezionamento non contemplati
-dalle direttive CE di regola sono prese dalle sottocommissioni.
+nonché sul riconoscimento di titoli di perfezionamento non contemplati dalle direttive CE di regola sono prese dalle sottocommissioni.
 3 Le rimanenti decisioni sono prese dall’assemblea plenaria.
-4 Le sottocommissioni o l’assemblea plenaria possono decidere per circolazione de-
+4 Le sottocommissioni o l’assemblea plenaria possono decidere per circolazione
 
-gli atti.
+degli atti.
+
+3
+
+RS 172.021
+
+3
+
+811.114
 Art. 10
+
+Professioni sanitarie
 
 Decisioni
 
@@ -235,17 +248,7 @@ suoi membri.
 4 In caso di decisioni per circolazione degli atti un membro può esigere dal
 presidente una deliberazione orale in seno al Comitato.
 
-2
-
-RS 172.021
-
-3
-
-811.114
-
 Art. 11
-
-Professioni sanitarie
 
 Notifica delle decisioni
 
@@ -253,7 +256,9 @@ Notifica delle decisioni
 
 Comitato notifica le sue decisioni alle parti per scritto in una delle lingue
 ufficiali.
+
 2 Le sue decisioni devono essere sottoscritte dal presidente del Comitato o dalla
+
 pertinente sottocommissione.
 
 Sezione 3: Entrata in vigore
