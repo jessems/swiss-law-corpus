@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Verordnung vom 23. Juni 1999 über Massnahmen gegenüber bestimmten Personen aus der ehemaligen Bundesrepublik Jugoslawien"
 lang: "de"
-version: "2000-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20001011/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20001011-de-pdf-a.pdf"
+version: "2000-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20001128/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20001128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ der Bundesrepublik Jugoslawien
 
 946.207
 
-vom 23. Juni 19991 (Stand am 7. November 2000)
+vom 23. Juni 19991 (Stand am 16. Januar 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 102 Ziffer 8 der Bundesverfassung2,
+gestützt auf Artikel 102 Ziffer 8 der Bundesverfassung2,3
 verordnet:
 
 Art. 1
@@ -33,49 +33,41 @@ rial an die Bundesrepublik Jugoslawien ist verboten. Als Rüstungsmaterial gilt 
 und die Vermittlung von Gütern nach Anhang 1, die zur internen Repression oder für terroristische Zwecke benützt werden können, an die Bundesrepublik Jugoslawien.
 3 Die Absätze 1 und 2 gelten nur so weit, als nicht das Güterkontrollgesetz vom
 
-13. Dezember 19963 sowie das Kriegsmaterialgesetz vom 13. Dezember 19964 und
+13. Dezember 19964 sowie das Kriegsmaterialgesetz vom 13. Dezember 19965 und
 deren Ausführungsverordnungen anwendbar sind.
-Art. 2
+Art. 26
 
 Sperrung von Geldern und Zahlungsverkehr
 
-1 Gesperrt sind die Gelder:
+1 Gesperrt sind Gelder der in Anhang 2 erwähnten natürlichen Personen.
+2 Es ist verboten, Personen nach Absatz 1 Gelder zu überweisen oder direkt oder
 
-a.
+indirekt zur Verfügung zu stellen.
+3 Das Staatssekretariat für Wirtschaft (seco) kann Zahlungen von Geldern, die unter
 
-der Regierung der Bundesrepublik Jugoslawien;
+die Absätze 1 oder 2 fallen, zu humanitären Zwecken gestatten.
+Art. 37
+Art. 4
 
-b.
+Begriffsbestimmungen
 
-der Regierung der Republik Serbien;
-
-c.
-
-der juristischen Personen, wo immer sie ihren Sitz haben oder tätig sind, die
-von den in den Buchstaben a und b genannten Behörden direkt oder indirekt
-kontrolliert werden;
-
-d.
-
-der natürlichen Personen, die im Namen der Regierung der Bundesrepublik
-Jugoslawien oder der Regierung der Republik Serbien tätig sind oder mutmasslich tätig sind, einschliesslich derjenigen nach Anhang 2.
-
-2 Es ist verboten, den in Absatz 1 Buchstabe d erwähnten natürlichen Personen
-
-Gelder zu überweisen oder sonstwie direkt oder indirekt zur Verfügung zu stellen.5
-
+In dieser Verordnung bedeuten:
 AS 1999 2224
 Inkraftsetzung durch Präsidialbeschluss vom 15. Juli 1999
-[BS I 3]
+[BS I 3]. Der genannten Bestimmung entspricht Art. 184 Abs. 3 der BV vom
+18. April 1999 (SR 101).
+3
+Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+4
 SR 946.202
+5
 SR 514.51
+6
+Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+7
 Fassung gemäss Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-
 1
 2
-3
-4
-5
 
 1
 
@@ -83,76 +75,7 @@ Fassung gemäss Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
 
 Aussenhandel
 
-2bis Den
-
-in Absatz 1 Buchstaben a - c erwähnten Regierungen und juristischen
-Personen können ab dem 11. Oktober 2000 Gelder überwiesen oder sonstwie direkt
-oder indirekt zur Verfügung gestellt werden, sofern diese auf speziell zu diesem
-Zweck errichtete Konten bezahlt werden.6
-3 Von den Bestimmungen der Absätze 1 und 2 sind ausgenommen:
-
-a.
-
-die Deckung der laufenden Kosten, einschliesslich der Gehälter für örtliches
-Personal der diplomatischen Missionen, der Ständigen Vertretungen und der
-Konsulate der Regierung der Bundesrepublik Jugoslawien in der Schweiz;
-
-b.
-
-normale Lohn-, Gehalts- und Mietzahlungen, sofern diese Zahlungen auf
-Konten bei Banken oder Finanzinstituten in der Schweiz erfolgen;
-
-c.
-
-Zahlungen von Steuern, Pflichtversicherungsprämien sowie Gebühren von
-öffentlichen Versorgungsbetrieben, einschliesslich Telekommunikations-,
-Gas-, Wasser-, und Stromdienstleistungen in der Schweiz;
-
-d.
-
-die Überweisung von Sozialversicherungs- und Vorsorgeleistungen an natürliche Personen, die in der Bundesrepublik Jugoslawien ansässig sind, sowie andere Zahlungen zur Wahrung von Ansprüchen im Bereich der Sozialversicherungen;
-
-e.
-
-Zahlungen für Demokratisierungsprojekte oder humanitäre Massnahmen;
-
-f.
-
-Zahlungen im üblichen Umfang für wesentliche Transitleistungen der Regierung der Bundesrepublik Jugoslawien oder der Regierung der Republik Serbien.
-
-4 Zahlungen aus gesperrten Konten und Übertragungen aus gesperrten Vermögens-
-
-werten können zum Schutze schweizerischer Interessen ausnahmsweise bewilligt
-werden. Das Staatssekretariat für Wirtschaft (seco) entscheidet nach Rücksprache
-mit den zuständigen Stellen des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartementes über solche Ausnahmen.
-Art. 3 7
-Art. 4
-
-Begriffsbestimmungen
-
-In dieser Verordnung bedeuten:
-
-6
-7
-
-2
-
-a.
-
-Regierung der Bundesrepublik Jugoslawien: die Regierung der Bundesrepublik Jugoslawien, einschliesslich deren Behörden, Stellen und Organe sowie Gesellschaften, Unternehmungen, Einrichtungen und Körperschaften,
-die Eigentum dieser Regierung sind oder von ihr kontrolliert werden;
-
-b.
-
-Regierung der Republik Serbien: die Regierung der Republik Serbien, einschliesslich deren Behörden, Stellen und Organe sowie Gesellschaften, Unternehmungen, Einrichtungen und Körperschaften, die Eigentum dieser Regierung sind oder von ihr kontrolliert werden;
-
-Eingefügt durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-
-Massnahmen gegenüber der Bundesrepublik Jugoslawien
-
-946.207
-
+a.-b. ...8
 c.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
@@ -170,24 +93,19 @@ Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung ode
 
 e.
 
-Kontrolle juristischer Personen: das Recht, die Mehrheit der Mitglieder des
-Verwaltungs-, Leitungs- oder Aufsichtsorgans zu bestellen; die Tatsache,
-allein durch die Ausübung seiner Stimmrechte die Mehrheit der Mitglieder
-des Verwaltungs-, Leitungs- oder Aufsichtsorgans für das laufende oder das
-vorhergehende Geschäftsjahr bestellt zu haben; die alleinige Verfügung über
-die Mehrheit der Stimmrechte der Aktionäre oder Teilhaber auf Grund einer
-Vereinbarung mit anderen Aktionären oder Teilhabern; das Recht oder die
-Befugnis, einen beherrschenden Einfluss auf Grund eines Vertrages oder einer in der Gründungsurkunde oder der Satzung niedergelegten Bestimmung
-auszuüben; das Recht, alle oder einen Teil der Vermögenswerte zu verwenden.
+...9
 
-Art. 58
-Art. 6
+Art. 510
+Art. 611
 
-Meldepflichten
+Meldepflicht
 
-1 - 2...9
-3 Personen, welche Gelder halten oder verwalten, von denen anzunehmen ist, dass
-sie unter die Sperre nach Artikel 2 Absatz 1 fallen, müssen diese dem seco unverzüglich melden. Die Meldungen haben die Namen der Begünstigten sowie Gegenstand und Höhe der gesperrten Gelder zu enthalten.
+1 Natürliche
+
+und juristische Personen wie Banken, Finanzinstitute oder Versicherungen, welche Gelder halten oder verwalten, von denen auzunehmen ist, dass
+sie unter die Sperre nach Artikel 2 Absatz 1 fallen, müssen diese dem seco unverzüglich melden.
+2 Die Meldungen haben die Namen der Begünstigten sowie Gegenstand und Höhe
+der gesperrten Gelder zu enthalten.
 
 Art. 7
 
@@ -199,30 +117,35 @@ Haft oder Busse bis zu 500 000 Franken bestraft.
 2 Bei Fahrlässigkeit beträgt die Busse bis zu 50 000 Franken.
 3 Der Versuch ist strafbar.
 4 Die Strafverfolgung verjährt in fünf Jahren.
-
-8
-9
-
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-
-3
-
-946.207
-
-Aussenhandel
-
-5 Das Verwaltungsstrafrechtsgesetz10 findet Anwendung. Verstösse werden unter
+5 Das Verwaltungsstrafrechtsgesetz12 findet Anwendung. Verstösse werden unter
 
 Vorbehalt von Artikel 21 Absätze 1 und 3 dieses Gesetzes vom seco verfolgt und
 beurteilt.
 6 Das seco kann Güter nach Artikel 1 sowie Transportmittel, welche diese Güter
 
 befördern, beschlagnahmen oder einziehen.
-7 Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes11, des
+8
+9
+10
+11
+12
 
-Kriegsmaterialgesetzes vom 13. Dezember 199612 oder des Güterkontrollgesetzes
-vom 13. Dezember 199613 vor, so gelten, vorbehältlich der Widerhandlungen gegen
+2
+
+Aufgehoben durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+Aufgehoben durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+SR 313.0
+
+Massnahmen gegenüber der Bundesrepublik Jugoslawien
+
+946.207
+
+7 Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes13, des
+
+Kriegsmaterialgesetzes vom 13. Dezember 199614 oder des Güterkontrollgesetzes
+vom 13. Dezember 199615 vor, so gelten, vorbehältlich der Widerhandlungen gegen
 die Meldepflichten nach Artikel 6, ausschliesslich die Strafbestimmungen des betreffenden Gesetzes.
 Art. 8
 
@@ -255,14 +178,6 @@ der Vereinten Nationen
 
 können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
 Artikel 8 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:
-
-10
-11
-12
-13
-
-4
-
 a.
 
 die Daten im Zusammenhang mit der Verhütung oder Verfolgung von strafbaren Handlungen benötigt;
@@ -276,15 +191,6 @@ c.
 bestätigt, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht ausgeschlossen wäre; das
 seco entscheidet im Einvernehmen mit dem Bundesamt für Polizeiwesen;
 
-SR 313.0
-SR 631.0
-SR 514.51
-SR 946.202
-
-Massnahmen gegenüber der Bundesrepublik Jugoslawien
-
-946.207
-
 d.
 
 zusichert, dass die Daten ausschliesslich für Massnahmen nach dieser Verordnung verwendet und nicht weitergeleitet werden; und
@@ -293,10 +199,26 @@ e.
 
 Gegenrecht hält.
 
-2 Das Rechtshilfegesetz14 bleibt vorbehalten. Embargoverletzungen gelten nicht als
+2 Das Rechtshilfegesetz16 bleibt vorbehalten. Embargoverletzungen gelten nicht als
 
 währungs-, handels- oder wirtschaftspolitische Delikte im Sinne von Artikel 3 Absatz 3 des Rechtshilfegesetzes.
+13
+14
+15
+16
+
+SR 631.0
+SR 514.51
+SR 946.202
+SR 351.1
+
+3
+
+946.207
+
 Art. 10
+
+Aussenhandel
 
 Verwendung von Daten
 
@@ -307,8 +229,8 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Juli 199815 über Massnahmen gegenüber der Bundesrepublik Jugoslawien wird aufgehoben.
-Art. 11a16
+Die Verordnung vom 1. Juli 199817 über Massnahmen gegenüber der Bundesrepublik Jugoslawien wird aufgehoben.
+Art. 11a18
 
 Nachführung der Anhänge
 
@@ -316,23 +238,26 @@ Das Eidgenössische Volkswirtschaftsdepartement kann die Anhänge 1 und 2 nach
 Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten sowie dem Eidgenössischen Justiz- und Polizeidepartement nachführen.
 Art. 12
 
-Inkrafttreten
+Inkrafttreten und Geltungsdauer19
 
-Diese Verordnung tritt am 16. Juli 1999 um 12 Uhr in Kraft.
+1 Diese Verordnung tritt am 16. Juli 1999 um 12 Uhr in Kraft.
+2 Sie gilt bis zum 28. November 2002.20
 
-14
-15
-16
+17
+18
+19
+20
 
-SR 351.1
+4
+
 [AS 1998 1845 2696, 1999 1793]
 Eingefügt durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
 
-5
+Massnahmen gegenüber der Bundesrepublik Jugoslawien
 
 946.207
-
-Aussenhandel
 
 Anhang 1
 (Art. 1 Abs. 2)
@@ -394,11 +319,11 @@ Angreifern unter Strom gesetzt zu werden, sowie speziell für diesen Zweck
 ausgelegte oder angepasste Bauteile
 20. Akustikgeräte, die nach Angaben des Herstellers oder Lieferanten zur Niederschlagung von Aufständen geeignet sind, sowie speziell hierfür ausgelegte Bauteile
 
-6
-
-Massnahmen gegenüber der Bundesrepublik Jugoslawien
+5
 
 946.207
+
+Aussenhandel
 
 21. Fussschellen, Fussketten, Fesseln und Elektroschockgürtel, die speziell für
 die Fesselung von Menschen ausgelegt sind
@@ -429,38 +354,33 @@ durch elektrische oder sonstige Mittel ausgelegt sind, einschliesslich Zündvorr
 31. Software, die speziell für die aufgeführten Gegenstände entwickelt wurde,
 und Technologie, die für die aufgeführten Gegenstände erforderlich ist
 
+6
+
+Massnahmen gegenüber der Bundesrepublik Jugoslawien
+
+946.207
+
+Anhang 221
+(Art. 2 Abs. 1)
+
+21
+
+Der Text dieses Anhangs wird in der AS nicht veröffentlicht (siehe: AS 2001 110).
+Separatdrucke des Anhangs sind bei des Eidgenössischen Drucksachen- und
+Materialzentrale (EDMZ), 3003 Bern, erhältlich. Der Anhang ist auch im Internet
+(http://www.seco-admin.ch) abrufbar.
+Verbindlich ist die gedruckte Fassung.
+
 7
 
 946.207
 
 Aussenhandel
 
-Anhang 217
-(Art. 2, Abs. 1, Bst. d)
+Anhang 322
 
-17
+22
 
 8
 
-Der Text dieses Anhangs wird in der AS nicht veröffentlicht (siehe AS 2000 2589).
-Separatdrucke sind bei der EDMZ, 3003 Bern, erhältlich.
-Der Text ist auch im Internet (http://www.seco-admin.ch) abrufbar. Verbindlich ist einzig
-die gedruckte Fassung.
-
-Massnahmen gegenüber der Bundesrepublik Jugoslawien
-
-946.207
-
-Anhang 318
-
-18
-
 Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-
-9
-
-946.207
-
-10
-
-Aussenhandel

@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Ordinanza del 23 giugno 1999 che istituisce provvedimenti nei confronti di determinate persone della ex Repubblica federale di Jugoslavia"
 lang: "it"
-version: "2000-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20001011/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20001011-it-pdf-a.pdf"
+version: "2000-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20001128/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20001128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ della Repubblica federale di Jugoslavia
 
 946.207
 
-del 23 giugno 19991 (Stato 7 novembre 2000)
+del 23 giugno 19991 (Stato 16 gennaio 2001)
 
 Il Consiglio federale svizzero,
-visto l’articolo 102 numero 8 della Costituzione federale2,
+visto l’articolo 102 numero 8 della Costituzione federale2,3
 ordina:
 
 Art. 1
@@ -32,48 +32,36 @@ armi e munizioni, veicoli militari e beni d’equipaggiamento militari, nonché 
 2 Sono vietati anche la fornitura, la vendita e la mediazione, a destinazione della Re-
 
 pubblica federale di Jugoslavia, dei beni enumerati nell’allegato 1 che possono essere utilizzati per la repressione interna o per scopi terroristici.
-3 I capoversi 1 e 2 si applicano soltanto in quanto la legge del 13 dicembre 19963 sul
+3 I capoversi 1 e 2 si applicano soltanto in quanto la legge del 13 dicembre 19964 sul
 
-controllo dei beni a duplice impiego e la legge federale del 13 dicembre 19964 sul
+controllo dei beni a duplice impiego e la legge federale del 13 dicembre 19965 sul
 materiale bellico nonché le loro ordinanze d’applicazione non siano applicabili.
-Art. 2
+Art. 26
 
 Blocco degli averi e del traffico dei pagamenti
 
-1 Gli averi appartenenti alle autorità e alle persone seguenti sono bloccati:
-
-a.
-
-il governo della Repubblica federale di Jugoslavia;
-
-b.
-
-il governo della Repubblica di Serbia;
-
-c.
-
-le persone giuridiche che sono direttamente o indirettamente controllate dalle autorità menzionate nelle lettere a e b, indipendentemente da dove abbiano la sede o dove esercitino la loro attività;
-
-d.
-
-le persone fisiche che agiscono o sono presunte agire in nome del governo
-della Repubblica federale di Jugoslavia o del governo della Repubblica di
-Serbia, comprese quelle menzionate nell’allegato 2.
-
+1 Gli averi appartenenti alle persone fisiche menzionate nell’allegato 2 sono bloccati:
 2 È vietato fornire o mettere direttamente o indirettamente a disposizione fondi alle
 
-persone fisiche menzionate nel capoverso 1 lettera d.5
+persone di cui al capoverso 1.
+3 Il Segretariato di Stato dell’economia (Seco) può, per ragioni umanitarie, autoriz-
+
+zare pagamenti di fondi rientranti nel campo d’applicazione dei capoversi 1 o 2.
+
 RU 1999 2224
 1
 Entrata in vigore per decisione presidenziale del 15 luglio 1999
 2
-[CS 1 3]
+[CS 1 3]. A questa disposizione corrisponde ora l’art. 184 cpv. 3 della Cost. federale del
+18 apr. 1999 (RS 101).
 3
-RS 946.202
+Nuovo testo giusta il n. I dell’O del 27 nov. 2000 (RU 2001 110).
 4
-RS 514.51
+RS 946.202
 5
-Nuovo testo giusta il n. I dell’O del 10 ott. 2000 (RU 2000 2589).
+RS 514.51
+6
+Nuovo testo giusta il n. I dell’O del 27 nov. 2000 (RU 2001 110).
 
 1
 
@@ -81,76 +69,13 @@ Nuovo testo giusta il n. I dell’O del 10 ott. 2000 (RU 2000 2589).
 
 Commercio con l’estero
 
-2bis A partire dall’11 ottobre 2000 è permesso fornire o mettere direttamente o indirettamente a disposizione fondi ai governi e alle persone giuridiche menzionate nel
-capoverso 1 lettere a - c, a condizione che tali fondi siano versati su conti aperti appositamente a tale scopo.6
-3
-
-Non sono soggetti alle disposizioni di cui ai capoversi 1-2:
-a.
-
-la copertura delle spese correnti, compresi gli stipendi del personale locale
-delle missioni diplomatiche, delle rappresentanze permanenti o dei consolati
-del governo della Repubblica federale di Jugoslavia in Svizzera;
-
-b.
-
-il pagamento regolare di salari, di remunerazioni e di pigioni, nella misura in
-cui questi pagamenti sono effettuati su conti aperti presso banche o istituti
-finanziari in Svizzera;
-
-c.
-
-il pagamento, in Svizzera, di imposte, di premi di assicurazioni obbligatorie
-e di emolumenti per servizi di pubblica utilità, compresi i servizi di telecomunicazione, del gas, dell’acqua e dell’elettricità;
-
-d.
-
-il trasferimento di prestazioni di sicurezza sociale o di previdenza a persone
-fisiche residenti nella Repubblica federale di Jugoslavia, nonché altri versamenti intesi a tutelare diritti nel settore delle assicurazioni sociali;
-
-e.
-
-i pagamenti destinati a progetti di democratizzazione o attività umanitarie;
-
-f.
-
-i pagamenti entro i limiti abituali per prestazioni di transito essenziali fornite
-dai governi della Repubblica federale di Jugoslavia o della Repubblica di
-Serbia.
-
-4
-
-Prelievi da conti bloccati e trasferimenti di valori patrimoniali bloccati possono essere eccezionalmente autorizzati se servono a proteggere interessi svizzeri. Il Segretariato di Stato dell’economia (seco) si pronuncia su queste eccezioni dopo aver
-consultato i servizi competenti del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
 Art. 37
-
 Art. 4
 
 Definizioni
 
 Ai sensi della presente ordinanza valgono le seguenti definizioni:
-
-6
-7
-
-2
-
-a.
-
-governo della Repubblica federale di Jugoslavia: il governo della Repubblica federale di Jugoslavia, comprese le autorità, i servizi e organismi, le società, imprese, istituzioni e corporazioni di sua proprietà o sotto il suo controllo;
-
-b.
-
-governo della Repubblica di Serbia: il governo della Repubblica di Serbia,
-comprese le autorità, i servizi e organismi, le società, le imprese, le istituzioni e corporazioni di sua proprietà o sotto il suo controllo;
-
-Introdotto dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
-Abrogato dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
-
-Provvedimenti nei confronti della Repubblica federale di Jugoslavia
-
-946.207
-
+a. e b. 8 ...
 c.
 
 averi, rispettivamente fondi o capitali: valori patrimoniali, compresi denaro
@@ -163,25 +88,18 @@ d.
 
 blocco degli averi: impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli istituti finanziari;
 
-e.
-
-controllo delle persone giuridiche: il diritto di nominare la maggioranza dei
-membri degli organi di gestione, di direzione o di sorveglianza; il fatto di
-aver nominato, unicamente esercitando i propri diritti di voto, la maggioranza dei membri degli organi di gestione, di direzione o di sorveglianza dell’esercizio in corso o dell’esercizio precedente; la libera disposizione della
-maggioranza dei diritti di voto degli azionisti o dei partecipanti in virtù di un
-accordo concluso con altri azionisti o partecipanti; il diritto o il potere di
-esercitare un’influenza dominante in virtù di un contratto o di una disposizione iscritta nell’atto di fondazione o negli statuti; il diritto di utilizzare in
-tutto o in parte i valori patrimoniali.
-
-Art. 58
-Art. 6
+e. 9 ...
+Art. 510
+Art. 611
 
 Dichiarazioni obbligatorie
 
-1e29
-3 Chiunque detiene o gestisce averi soggetti al blocco degli averi di cui all'articolo 2
+1 Le persone fisiche e le persone giuridiche quali banche, istituti finanziari e compa-
 
-capoverso 1 deve dichiararli senza indugio al seco. Nella dichiarazione devono figurare il nome del beneficiario, l'oggetto e l'importo degli averi bloccati.
+gnie di assicurazione che detengono o amministrano averi presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al Seco.
+2 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
+averi bloccati.
+
 Art. 7
 
 Disposizioni penali
@@ -193,29 +111,36 @@ nito con l’arresto o con la multa fino a 500 000 franchi.
 3 Il tentativo è punibile.
 4 L’azione penale si prescrive in cinque anni.
 
+7
 8
 9
+10
+11
+
+2
 
 Abrogato dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
-Abrogati dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
+Abrogate dal n. I dell’O del 27 nov. 2000 (RU 2001 110).
+Abrogata dal n. I dell’O del 27 nov. 2000 (RU 2001 110).
+Abrogato dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2000 (RU 2001 110).
 
-3
+Provvedimenti nei confronti della Repubblica federale di Jugoslavia
 
 946.207
 
-Commercio con l’estero
-
-5 La legge federale del 22 marzo 197410 sul diritto penale amministrativo è applicabile. Il seco è incaricato di perseguire e giudicare le infrazioni, fatto salvo l’articolo
+5 La legge federale del 22 marzo 197412 sul diritto penale amministrativo è applicabile. Il seco è incaricato di perseguire e giudicare le infrazioni, fatto salvo l’articolo
 21 capoversi 1 e 3 della suddetta legge.
 6 Il seco può sequestrare o confiscare le merci di cui all’articolo 1 nonché i veicoli o
 
 altri mezzi impiegati per il trasporto delle stesse.
 7 Se vi è violazione simultanea delle disposizioni della presente ordinanza e di quel-
 
-le della legge federale del 1° ottobre 192511 sulle dogane, della legge federale del 13
-dicembre 199612 sul materiale bellico o della legge del 13 dicembre 199613 sul controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni penali
-della legge in questione, fatte salve le infrazioni alle dichiarazioni obbligatorie di cui
-all’articolo 6 della presente ordinanza.
+le della legge federale del 1° ottobre 192513 sulle dogane, della legge federale del
+13 dicembre 199614 sul materiale bellico o della legge del 13 dicembre 199615 sul
+controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni
+penali della legge in questione, fatte salve le infrazioni alle dichiarazioni
+obbligatorie di cui all’articolo 6 della presente ordinanza.
 Art. 8
 
 Collaborazione con le autorità estere e con le Nazioni Unite
@@ -248,12 +173,10 @@ Unite
 guimento penale possono parimenti fornire informazioni alle autorità estere competenti o alle Nazioni Unite, conformemente all’articolo 8 capoverso 2, se il servizio
 richiedente:
 
-10
-11
 12
 13
-
-4
+14
+15
 
 a.
 
@@ -273,9 +196,11 @@ RS 631.0
 RS 514.51
 RS 946.202
 
-Provvedimenti nei confronti della Repubblica federale di Jugoslavia
+3
 
 946.207
+
+Commercio con l’estero
 
 d.
 
@@ -286,7 +211,7 @@ e.
 
 garantisce la reciprocità.
 
-2 La legge del 20 marzo 198114 sull’assistenza in materia penale rimane salva. Le
+2 La legge del 20 marzo 198116 sull’assistenza in materia penale rimane salva. Le
 
 violazioni dell’embargo non costituiscono infrazioni a provvedimenti monetari, economici o commerciali ai sensi dell’articolo 3 capoverso 3 di questa legge.
 Art. 10
@@ -299,8 +224,8 @@ Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 1° luglio 199815 che istituisce provvedimenti nei confronti della Repubblica federale di Jugoslavia è abrogata.
-Art. 11a16
+L’ordinanza del 1° luglio 199817 che istituisce provvedimenti nei confronti della Repubblica federale di Jugoslavia è abrogata.
+Art. 11a18
 
 Adattamento degli allegati
 
@@ -309,23 +234,28 @@ federale degli affari esteri e del Dipartimento federale di giustizia e polizia,
 gli allegati 1 e 2.
 Art. 12
 
-Entrata in vigore
+Entrata in vigore e durata di validità19
 
-La presente ordinanza entra in vigore il 16 luglio 1999 alle ore dodici.
+1 La presente ordinanza entra in vigore il 16 luglio 1999 alle ore dodici.
+2 Essa ha effetto sino al 28 novembre 2002.20
 
-14
-15
 16
+17
+18
+19
+20
+
+4
 
 RS 351.1
 [RU 1998 1845 2696, 1999 1793]
 Introdotto dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2000 (RU 2001 110).
+Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2001 110).
 
-5
+Provvedimenti nei confronti della Repubblica federale di Jugoslavia
 
 946.207
-
-Commercio con l’estero
 
 Allegato 1
 (art. 1 cpv. 2)
@@ -366,11 +296,11 @@ del fornitore, sono idonei alla lotta antisommossa, nonché loro componenti
 appositamente concepiti
 21. Ceppi, catene, manette e cinture che somministrano scosse elettriche, appositamente concepiti per incatenare le persone
 
-6
-
-Provvedimenti nei confronti della Repubblica federale di Jugoslavia
+5
 
 946.207
+
+Commercio con l’estero
 
 22. Apparecchi portatili appositamente concepiti o modificati per la lotta antisommossa o l’autodifesa emananti sostanze inabilitanti (p. es. gas lacrimogeni o gas irritanti), nonché loro componenti appositamente concepiti
 23. Apparecchi portatili appositamente concepiti o modificati per la lotta antisommossa o l’autodifesa e che provocano uno choc elettrico (compresi bastoni elettrici, scudi elettrici, pistole a effetto stordente e pistole “taser”),
@@ -397,37 +327,31 @@ munizioni
 30. Apparecchi per la visione notturna e a immagine termica e tubi intensificatori di immagine o sensori a stato solido per tale scopo
 31. Software appositamente progettato per gli oggetti elencati e tecnologie necessarie per gli oggetti elencati
 
+6
+
+Provvedimenti nei confronti della Repubblica federale di Jugoslavia
+
+946.207
+
+Allegato 221
+(art. 2 cpv. 1 lett. d)
+
+21
+
+Non pubblicato nella RU, il testo di questo allegato non figura nella presente Raccolta
+(vedi RU 2001 110). Copie possono essere ottenute presso l’EDMZ, 3003 Berna.
+L’allegato può inoltre essere consultato al seguente indirizzo Internet: http://www.secoadmin.ch. Fa fede unicamente la versione stampata.
+
 7
 
 946.207
 
 Commercio con l’estero
 
-Allegato 217
-(art. 2 cpv. 1 lett. d)
+Allegato 322
 
-17
+22
 
 8
 
-Non pubblicato nella RU, il testo di questo allegato non figura nella presente Raccolta
-(vedi RU 2000 2589).Copie possono essere ottenute presso l’EDMZ, 3003 Berna.
-L'allegato può inoltre essere consultato al seguente indirizzo Internet: http://www.secoadmin.ch. Fa fede unicamente la versione stampata.
-
-Provvedimenti nei confronti della Repubblica federale di Jugoslavia
-
-946.207
-
-Allegato 318
-
-18
-
 Abrogato dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
-
-9
-
-946.207
-
-10
-
-Commercio con l’estero
