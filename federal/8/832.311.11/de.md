@@ -4,8 +4,8 @@ sr: "832.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/791_787_815"
 title: "Verordnung vom 13. September 1963 über die Unfallverhütung beim Graben- und Schachtbau sowie bei ähnlichen Arbeiten"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/791_787_815/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-791_787_815-20000101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/791_787_815/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-791_787_815-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ sowie bei ähnlichen Arbeiten
 
 832.311.11
 
-vom 13. September 1963 (Stand am 25. Januar 2000)
+vom 13. September 1963 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 131 des Bundesgesetzes vom 13. Juni 1911 1 über die Krankenund Unfallversicherung,
+gestützt auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 19811 über
+die Unfallversicherung (UVG),2
 verordnet:
 
 I. Allgemeine Bestimmungen
@@ -29,36 +30,38 @@ und Vorbehalte
 
 1 Diese Verordnung findet Anwendung auf Graben- und Schachtbau-
 
-ten sowie ähnliche Arbeiten, soweit sie durch Betriebe ausgeführt
-werden, die der obligatorischen Unfallversicherung gemäss Bundesgesetz vom 13. Juni 19112 über die Kranken- und Unfallversicherung
-unterstellt sind.
-2 Vorbehalten sind die dieser Verordnung nicht widersprechenden si-
+ten sowie ähnliche Arbeiten, die durch Betriebe nach Artikel 81 UVG
+ausgeführt werden.3
+2 Vorbehalten sind die dieser Verordnung nicht widersprechenden
+sicherheits- und baupolizeilichen Vorschriften der Kantone und Gemeinden.
 
-cherheits- und baupolizeilichen Vorschriften der Kantone und Gemeinden.
 Art. 2
 Allgemeines
 
 1 Bei Graben- und Schachtbauten sowie Arbeiten in engen Schlitzen
 
 zwischen Grundmauern, Lagerbehältern usw. und Erdwänden müssen
-alle Massnahmen getroffen werden, die notwendig sind, um die Sicherheit der Arbeiter zu gewährleisten.
-2 Der Aufenthalt von Personen in Gräben und Schächten, die nicht den
+alle Massnahmen getroffen werden, die notwendig sind, um die
+Sicherheit der Arbeiter zu gewährleisten.
+2 Der Aufenthalt von Personen in Gräben und Schächten, die nicht
 
-nachstehenden Bedingungen entsprechen, ist verboten.
+den nachstehenden Bedingungen entsprechen, ist verboten.
 Art. 3
 Hebezeuge
 
-1 ...3
+1 ...4
+2 Werden in Gräben und Schächten motorisch angetriebene Hebezeuge eingesetzt, so sind Massnahmen zu treffen, die eine Kollision
 
 AS 1963 791
 1
-[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2, 1977 2249 Ziff.
-I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990
-1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511. AS 1995 1328
-Anhang Ziff. 1]. Siehe heute Art. 83 des Unfallversicherungsgesetzes (SR 832.20).
+SR 832.20
 2
-Siehe heute das Unfallversicherungs-gesetz (SR 832.20).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3923).
 3
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3923).
+4
 Aufgehoben durch Art. 23 der Kranverordnung vom 27. Sept. 1999 (SR 832.312.15).
 
 1
@@ -67,11 +70,8 @@ Aufgehoben durch Art. 23 der Kranverordnung vom 27. Sept. 1999 (SR 832.312.15).
 
 Verhütung von Betriebsunfällen
 
-2 Werden
-
-in Gräben und Schächten motorisch angetriebene Hebezeuge eingesetzt, so sind Massnahmen zu treffen, die eine Kollision
-des Fördergutes mit Spriesselementen, Steigleitern, Treppen usw. sicher verhindern (Trennwände, Führungen u. dgl.).
-
+des Fördergutes mit Spriesselementen, Steigleitern, Treppen usw.
+sicher verhindern (Trennwände, Führungen u. dgl.).
 3 Ketten, Draht- und Hanfseile dürfen nur in betriebssicherem Zustan-
 
 de verwendet werden.
@@ -103,45 +103,45 @@ Vorkehrung der notwendigen Schutzmassnahmen zu benachrichtigen.
 Art. 7
 Sprengarbeiten
 
-1 Die Handhabung von Sprengstoffen und Zündmitteln sowie die Aus-
+1 Die
 
-führung von Sprengungen darf nur Personen übertragen werden, die
-mit diesen Arbeiten vertraut sind und die Vorschriften der Verordnung vom 24. Dezember 19544 über die Unfallverhütung bei Sprengarbeiten kennen.
+Handhabung von Sprengstoffen und Zündmitteln sowie die
+Ausführung von Sprengungen darf nur Personen übertragen werden,
+die mit diesen Arbeiten vertraut sind und die Vorschriften der Sprengstoffverordnung vom 27. November 20005 kennen.6
 2 Nach erfolgten Sprengungen sind vor Wiederaufnahme der Arbeiten
-
 vorhandene Spriessungen sorgfältig zu kontrollieren und wenn nötig
 wieder instand zu stellen.
-
-4
-
-2
-
-[AS 1955 1. SR 941.411 Art. 90]. Heute: die Vorschriften der Sprengstoffverordnung
-vom 26. März 1980 (SR 941.411).
-
-Graben- und Schachtbau sowie ähnliche Arbeiten
-
-832.311.11
 
 Art. 8
 Transport und
 Schüttgerüste,
 Verbindungsstege
 
-1 Transport-
+5
+6
 
-und Schüttgerüste sowie Verbindungsstege müssen die
+2
+
+1 Transport- und Schüttgerüste sowie Verbindungsstege müssen die
+
 der Belastung entsprechende Festigkeit aufweisen und gut versteift
 sein.
 
-2 Gerüste
+SR 941.411
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3923).
 
-für Karren- oder Karrettentransporte sowie Verbindungsstege müssen mit geschlossenem Bretterbelag von wenigstens 60 cm
+Graben- und Schachtbau sowie ähnliche Arbeiten
+
+832.311.11
+
+2 Gerüste für Karren- oder Karrettentransporte sowie Verbindungs-
+
+stege müssen mit geschlossenem Bretterbelag von wenigstens 60 cm
 Breite erstellt werden. Wenn die Gerüste höher als 2 m über Boden
 liegen, sind ausserdem an den Sturzseiten Schutzlehnen und, soweit
 unter dem Gerüst gearbeitet oder zirkuliert wird, Bordbretter anzubringen. Bei Schüttgerüsten können Geländer und Bordbretter an den
 Kippseiten weggelassen werden.
-
 3 Bei
 
 Transportgerüsten mit Rollbahngeleisen muss zwischen den
@@ -169,9 +169,9 @@ letztere in die Holme eingelassen sind, oder wenn auf andere Weise
 dafür gesorgt ist, dass die Nägel nur als Befestigungsmittel, nicht aber
 als Tragorgane wirken müssen.
 3 In Schächten von über 10 m Tiefe sind Leitern mit Rückenschutz zu
-
 verwenden. Wo die Platzverhältnisse den Einbau eines Rückenschutzes nicht ermöglichen, sind die Arbeiter beim Auf- und Abstieg gegen
 Absturz zu sichern.
+
 Art. 11
 Kopfschutz
 
@@ -183,6 +183,12 @@ Schutzhelme zu tragen.
 2 Der Betriebsinhaber hat dem Personal zweckmässige Schutzhelme
 
 zur Verfügung zu stellen.
+Art. 12
+Augenschutz
+
+1 Bei allen die Augen gefährdenden Arbeiten sind geeignete Schutz-
+
+brillen zu tragen.
 
 3
 
@@ -190,12 +196,6 @@ zur Verfügung zu stellen.
 
 Verhütung von Betriebsunfällen
 
-Art. 12
-Augenschutz
-
-1 Bei allen die Augen gefährdenden Arbeiten sind geeignete Schutz-
-
-brillen zu tragen.
 2 Der Betriebsinhaber hat dem Personal zweckmässige Schutzbrillen
 
 zur Verfügung zu stellen und für deren guten Unterhalt zu sorgen.
@@ -221,7 +221,6 @@ Art. 14
 Böschungsneigungen
 
 1 Gräben und Schächte, die nicht senkrecht ausgehoben und gemäss
-
 Artikel 19 verspriesst werden, sind mit einer der Standfestigkeit des
 Materials angepassten Neigung abzuböschen.
 2 Unter Vorbehalt von Absatz 3 sind die folgenden Wandneigungen
@@ -270,11 +269,9 @@ Art. 16
 Deponie des
 Aushubmaterials
 
-1 Das Aushubmaterial ist so zu deponieren, dass die Arbeiter
+1 Das Aushubmaterial ist so zu deponieren, dass die Arbeiter nicht
 
-nicht
 durch herabfallende Steine, Erdschollen usw. gefährdet werden können.
-
 2 Die Grabenränder sollen auf eine Breite von mindestens 30 cm von
 
 Aushubmaterial frei gehalten werden.
@@ -285,8 +282,7 @@ Anlieferung des
 Spriessmaterials
 
 Der Betriebsinhaber oder sein die Arbeiten leitender Stellvertreter hat
-dafür zu sorgen, dass geeignetes Spriessmaterial rechtzeitig und in
-genügender Menge auf der Arbeitsstelle zur Verfügung steht.
+dafür zu sorgen, dass geeignetes Spriessmaterial rechtzeitig und in genügender Menge auf der Arbeitsstelle zur Verfügung steht.
 Art. 18
 
 Erstellung
@@ -294,7 +290,6 @@ der Spriessung
 
 Für die Erstellung der Spriessungen sind die Regeln der Baukunde
 massgebend.
-Art. 19
 
 Notwendigkeit
 und Einbau von
@@ -302,6 +297,7 @@ Verspriessungen
 
 1 Für den Einbau von Verspriessungen gelten folgende Bestimmun-
 
+Art. 19
 gen:
 a.
 
@@ -314,13 +310,14 @@ Zwischenräume von höchstens 20 cm aufweisen. Rollige oder
 fliessende Schichten sind lückenlos zu verspriessen.
 aa. Bei Handaushub ist mit dem Einbau der Spriessung beim
 Überschreiten der Tiefe von 1,5 m zu beginnen. Die Verspriessung ist entsprechend der fortschreitenden Vertiefung laufend zu ergänzen.
-bb. Bei mechanischem Aushub kann der Einbau der Verspriessung nachträglich erfolgen, wenn sich dabei keine
+
 5
 
 832.311.11
 
 Verhütung von Betriebsunfällen
 
+bb. Bei mechanischem Aushub kann der Einbau der Verspriessung nachträglich erfolgen, wenn sich dabei keine
 Arbeiter in ungesicherten Grabenteilen auf halten müssen.
 b.
 
@@ -364,8 +361,8 @@ Die Grabenbreiten können gegenüber den Bestimmungen von
 Artikel 13 um je 10 cm verringert werden.
 
 2 Wo jedoch die Verhältnisse es erfordern, ist eine Spriessung gemäss
-
 Artikel 19 einzubauen und die Grabenbreite gemäss Artikel 13 einzuhalten.
+
 Art. 21
 Ausfüllen
 der Hohlräume
@@ -386,18 +383,16 @@ Erdmaterial
 Wenn das Bodenmaterial infolge von Witterungseinflüssen gefroren
 ist, darf die in Artikel 14 vorgeschriebene Böschungsneigung nicht
 überschritten bzw. die in Artikel 19 verlangte Spriessung nicht reduziert oder weggelassen werden.
-Art. 23
 
 Entfernen der
 Spriesswände
 
-1 Das Entfernen von
+1 Das Entfernen von Spriessungen muss in jedem Fall so erfolgen,
 
-Spriessungen muss in jedem Fall so erfolgen,
+Art. 23
 dass die damit beschäftigten Arbeiter nicht durch Materialeinstürze
 gefährdet werden. Die Materialeinfüllung oder Ausmauerung muss der
 Entfernung der Spriessung unmittelbar nachfolgen.
-
 2 Liegen Verhältnisse vor, bei denen das Wegnehmen der Spriessung
 
 mit Gefahr für die Arbeiter verbunden ist, so darf diese beim Einfüllen
@@ -455,8 +450,8 @@ rizontale Laschen abzusteifen.
 
 Aussteifungen wie Longarinen oder Rahmen sind
 durchgehend abzustützen oder aufzuhängen.
-Art. 28
 
+Art. 28
 Spriesskonstruktionen
 
 1 Fertig zusammengebaute Spriesskonstruktionen, deren Wände nicht
@@ -483,41 +478,44 @@ dieser Verordnung angeschaffte Metallspriesse, deren Abmessungen
 den Bestimmungen von Artikel 25 nicht entsprechen, dürfen noch
 während längstens zehn Jahren nach Inkrafttreten dieser Verordnung
 verwendet werden, sofern sie sich in einwandfreiem Zustande befinden.
-Art. 30
+Art. 307
 
 Ausnahmebestimmung
+
+7
 
 8
 
 Die Schweizerische Unfallversicherungsanstalt kann in besonderen
 Fällen Ausnahmen von den Vorschriften dieser Verordnung gestatten
 oder andere als die in der Verordnung vorgeschriebenen Massnahmen
-anordnen; diese Anordnungen gelten als Weisungen, gegen welche die
-Beschwerde an das Bundesamt für Sozialversicherung zulässig ist, das
-als erste Rekursinstanz entscheidet.
+anordnen.
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3923).
 
 Graben- und Schachtbau sowie ähnliche Arbeiten
 
 832.311.11
 
-Art. 31
+Art. 318
 Strafen und
 Zwangsmassnahmen
 
-Zuwiderhandlungen gegen die in dieser Verordnung enthaltenen Vorschriften unterliegen den Zwangsmassnahmen der Artikel 66 und 103
-des Bundesgesetzes vom 13. Juni 19115 über die Kranken- und Unfallversicherung.
+Zuwiderhandlungen gegen die in dieser Verordnung enthaltenen Vorschriften unterliegen den Strafen und Zwangsmassnahmen der Artikel 92, 112 und 113 UVG.
 Art. 32
 
 Inkrafttreten
 
-5
-6
+8
+9
 
-Diese Verordnung tritt am 1. September 1963 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung vom 20. Juni 1947 6 betreffend
+Diese Verordnung tritt am 1. September 1963 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung vom 20. Juni 19479 betreffend
 Verhütung von Unfällen bei der Anlage von Gräben für Kanalisationen, Gas-, Wasser- und Kabelleitungen, Drainagen, Fundamente usw.
 aufgehoben.
 
-Heute: der Art. 92, 112 und 113 des Unfallversicherungsgesetzes (SR 832.20).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3923).
 [BS 8 433]
 
 9
