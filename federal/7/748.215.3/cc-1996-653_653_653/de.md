@@ -5,37 +5,37 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/653_653_653"
 title: "Verordnung des UVEK vom 10. Januar 1996 über die Emissionen von Luftfahrzeugen (VEL)"
 short: "VEL"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/653_653_653/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-653_653_653-20000701-de-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/653_653_653/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-653_653_653-20021001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Emissionen von Luftfahrzeugen
+Verordnung des UVEK
+über die Emissionen von Luftfahrzeugen1
 
 748.215.3
 
 (VEL)
-vom 10. Januar 1996 (Stand am 4. Juli 1996)
+vom 10. Januar 1996 (Stand am 19. November 2002)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie
-und Kommunikation1,
-gestützt auf Artikel 58 Absatz 2 des Luftfahrtgesetzes vom 21. Dezember 19482,
-Artikel 13 der Luftfahrtverordnung vom 14. November 19733
-sowie Artikel 3 der Lärmschutzverordnung vom 15. Dezember 19864,5
+und Kommunikation2,
+gestützt auf Artikel 58 Absatz 2 des Luftfahrtgesetzes vom 21. Dezember 19483,
+Artikel 13 der Luftfahrtverordnung vom 14. November 19734
+sowie Artikel 3 der Lärmschutzverordnung vom 15. Dezember 19865,6
 verordnet:
 
 Art. 1
 
 Grundsatz
 
-1 Luftfahrzeuge mit motorischem Antrieb, die zur Eintragung in das Luftfahrzeugre-
+1 Luftfahrzeuge mit motorischem Antrieb, die zur Eintragung in das Luftfahrzeug-
 
-gister angemeldet werden, müssen die in dieser Verordnung festgelegten Emissionsgrenzwerte einhalten.
+register angemeldet werden, müssen die in dieser Verordnung festgelegten Emissionsgrenzwerte einhalten.
 2 Der
 
 Flugplatzhalter kann den Betrieb eines ausländischen Luftfahrzeuges einschränken, wenn dieses die schweizerischen Emissionsgrenzwerte nicht einhält und
-länger als sechs Monate auf dem Flugplatz stationiert ist.6
+länger als sechs Monate auf dem Flugplatz stationiert ist.7
 
 Art. 2
 
@@ -68,23 +68,25 @@ historische Luftfahrzeuge.
 
 AS 1996 653
 1
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Ziff. I der V des UVEK vom 23. Okt. 2002 (AS 2002 3569).
 2
-SR 748.0
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 3
-SR 748.01
+SR 748.0
 4
-SR 814.41
+SR 748.01
 5
-Fassung gemäss Ziff. I der V des UVEK vom 23. Juni 2000 (AS 2000 1659).
+SR 814.41
 6
+Fassung gemäss Ziff. I der V des UVEK vom 23. Juni 2000 (AS 2000 1659).
+7
 Fassung gemäss Ziff. I der V des UVEK vom 23. Juni 2000 (AS 2000 1659).
 
 1
 
 748.215.3
 
-Art. 47
+Art. 48
 
 Luftfahrt
 
@@ -102,9 +104,9 @@ Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 5. Oktober 19848 über die Emissionen von Luftfahrzeugen
+Die Verordnung vom 5. Oktober 19849 über die Emissionen von Luftfahrzeugen
 wird aufgehoben.
-Art. 79
+Art. 710
 
 Übergangsbestimmung
 
@@ -115,9 +117,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 1996 in Kraft.
 
-7
 8
 9
+10
 
 2
 
@@ -129,66 +131,71 @@ Emissionen von Luftfahrzeugen
 
 748.215.3
 
-Anhang10
+Anhang11
 (Art. 2)
 
 Emissionsgrenzwerte und Prüfverfahren (nach Art. 2)
 Die Quellenangaben (Band, Kapitel, Appendix) beziehen sich auf Anhang 16 zum
-Übereinkommen vom 7. Dezember 194411 über die internationale Zivilluftfahrt
-(Protection de l'environnement), Band I (Bruit des aéronefs) bis und mit Nachtrag
-Nr. 6 vom 19. Juli 1999 und Band II (Emissions des moteurs d'aviation) bis und mit
-Nachtrag Nr. 4 vom 19. Juli 1999. Der Anhang kann beim Bundesamt in französischer und englischer Sprache eingesehen werden.
+Übereinkommen vom 7. Dezember 194412 über die internationale Zivilluftfahrt
+(Protection de l’environnement), Band I (Bruit des aéronefs) bis und mit Nachtrag
+Nr. 7 vom 29. Oktober 2001 und Band II (Emissions des moteurs d’aviation) bis
+und mit Nachtrag Nr. 4 vom 19. Juli 1999. Der Anhang kann beim Bundesamt in
+französischer und englischer Sprache eingesehen werden.
 1
 
 Fluglärm (Band I)
 
 11
 
-Für Flugzeuge mit Strahlantrieb sowie für propellerbetriebene Flugzeuge
-mit einem höchstzulässigen Abfluggewicht von 8619 kg und mehr gilt
-Kapitel 3, Ziffern 3.2–3.7.
+Für Flugzeuge mit Strahlantrieb sowie für propellergetriebene Flugzeuge mit
+einem höchstzulässigen Abfluggewicht von mehr als 8618 kg, für welche
+das Gesuch für die Zulassung des Prototypen vor dem 1. Januar 2006
+akzeptiert wurde, gilt Kapitel 3, Ziffern 3.2–3.7.
 
 12
 
-Für propellerbetriebene Flugzeuge mit einem höchstzulässigen Abfluggewicht bis und mit 8618 kg und deren Folgemuster sowie für Motorsegler
-gilt Kapitel 10, Ziffern 10.2–10.6.
-
-121
-
-Bei Lärmprüfungen nach Kapitel 10 werden in Abweichung von Ziffer
-10.4 die Grenzwerte wie folgt festgesetzt: 68 dB(A) für Flugzeuge bis und
-mit 500 kg, 85 dB(A) für Flugzeuge mit einem Abfluggewicht von 1500 kg
-und mehr, dazwischen lineare Variation.
-
-122
-
-Die Referenzflughöhe über dem Mikrophon ist auf höchstens 450 m
-begrenzt.
+Für Flugzeuge mit Strahlantrieb sowie für propellergetriebene Flugzeuge mit
+einem höchstzulässigen Abfluggewicht von mehr als 8618 kg, für welche
+das Gesuch für die Zulassung des Prototypen am oder nach dem 1. Januar.
+2006 akzeptiert wurde, gilt Kapitel 4, Ziffern 4.1–4.7
 
 13
 
-Für Helikopter gilt Kapitel 8, Ziffern 8.1–8.7.
+Für propellergetriebene Flugzeuge mit einem höchstzulässigen Abfluggewicht bis und mit 8618 kg und deren Folgemuster sowie für Motorsegler
+gilt Kapitel 10, Ziffern 10.2–10.6.
 
 131
 
-In Abweichung von Ziffer 8.4 werden jedoch die dort festgelegten Grenzwerte generell um 3 EPNdB herabgesetzt.
+Bei Lärmprüfungen nach Kapitel 10 werden in Abweichung von Ziffer 10.4
+die Grenzwerte wie folgt festgesetzt: 68 dB(A) für Flugzeuge bis und mit
+500 kg, 85 dB(A) für Flugzeuge mit einem Abfluggewicht von 1500 kg und
+mehr, dazwischen lineare Variation.
 
 132
 
-Für Helikopter mit einem Höchstabfluggewicht bis und mit 2730 kg wird
-auch anerkannt: Kapitel 11, Ziffern 11.2–11.6.
+Die Referenzflughöhe über dem Mikrophon ist auf höchstens 450 m begrenzt.
+
+14
+
+Für Helikopter gilt Kapitel 8, Ziffern 8.1–8.7.
+
+141
+
+Für Helikopter mit einem Höchstabfluggewicht bis und mit 3175 kg wird
+auch anerkannt: Kapitel 11, Ziffern 11.1–11.6.
 
 2
 
 Triebwerkemissionen (Band II)
-Für Strahltriebwerke für Unterschall-Flugzeuge gilt Teil III, Kapitel 2,
-Ziffern 2.1 – 2.4.
+Für Strahltriebwerke für Unterschall-Flugzeuge gilt Teil III, Kapitel 2, Ziffern 2.1–2.4.
 
-10
 11
+12
 
-Fassung gemäss Ziff. II der V des UVEK vom 23. Juni 2000 (AS 2000 1659).
-SR 0.748.0. Die Anhänge sind in der AS nicht veröffentlicht.
+Fassung gemäss Ziff. II der V des UVEK vom 23. Okt. 2002 (AS 2002 3569).
+SR 0.748.0 – Die Anhänge sind in der AS nicht veröffentlicht. Die Texte dieser Anhänge
+und Änderungen können beim Bundesamt für Zivilluftfahrt eingesehen oder bezogen
+werden (siehe: AS 1999 2691 2692).
 
 3
 
