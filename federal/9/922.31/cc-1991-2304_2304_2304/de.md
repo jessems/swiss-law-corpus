@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Verordnung vom 30. September 1991 über die eidgenössischen Jagdbanngebiete (VEJ)"
 short: "VEJ"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20030101-de-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20030501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 922.31
 
 (VEJ)
-vom 30. September 1991 (Stand am 24. Dezember 2002)
+vom 30. September 1991 (Stand am 29. April 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -37,9 +37,9 @@ Art. 2
 Bezeichnung
 
 1 Banngebiete sind die im Anhang 1 aufgezählten Objekte.
-2 Das Bundesinventar der eidgenössischen Jagdbanngebiete (Inventar) enthält für je-
+2 Das Bundesinventar der eidgenössischen Jagdbanngebiete (Inventar) enthält für
 
-des Banngebiet:
+jedes Banngebiet:
 a.
 
 eine kartographische Darstellung des Perimeters und eine Beschreibung des
@@ -120,8 +120,9 @@ d.
 Das Tragen, Aufbewahren und die Verwendung von Waffen und Fallen ist
 verboten. Die Kantone können für Personen, die innerhalb des Banngebiets
 wohnen und für Gebiete mit partiellem Schutz, Ausnahmen gestatten. Auf
-Wegen und Strassen dürfen Jagdberechtigte während der Jagd und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiess- und Inspektionspflicht) das Banngebiet mit ungeladenen Waffen durchqueren. Die
-Verwendung von Fallen und Waffen durch Organe der Wildhut ist gestattet.
+Wegen und Strassen dürfen Jagdberechtigte während der Jagd und Militärdienstpflichtige zur Erfüllung ihrer Wehrpflicht (Dienst-, Schiess- und
+Inspektionspflicht) das Banngebiet mit ungeladenen Waffen durchqueren.
+Die Verwendung von Fallen und Waffen durch Organe der Wildhut ist gestattet.
 
 e.
 
@@ -209,7 +210,8 @@ keit über die Banngebiete.
 6
 
 SR 172.010
-Eingefügt durch Ziff. II 20 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 20 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 3
 
@@ -424,9 +426,9 @@ Art. 15
 
 Wildschäden
 
-1 Der Bund vergütet den Kantonen je nach ihrer Finanzkraft 30–50 Prozent der Ko-
+1 Der Bund vergütet den Kantonen je nach ihrer Finanzkraft 30–50 Prozent der
 
-sten für die Entschädigung von Wildschäden, die in einem Banngebiet oder innerhalb eines nach Artikel 2 Absatz 2 Buchstabe d bezeichneten Wildschadenperimeters
+Kosten für die Entschädigung von Wildschäden, die in einem Banngebiet oder innerhalb eines nach Artikel 2 Absatz 2 Buchstabe d bezeichneten Wildschadenperimeters
 entstanden sind.
 2 Der Bund kann sich an Aufwendungen zur Verhütung von Schäden mit 30–50 Pro-
 
@@ -541,4 +543,4 @@ Bundesinventar der eidgenössischen Jagdbanngebiete8
 
 Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS
 veröffentlicht. Es kann beim BBL, Vertrieb Publikationen, 3003 Bern, bezogen werden
-(siehe AS 1994 1902, 2000 2119, 2002 4340 4341).
+(siehe AS 1994 1902, 2000 2119, 2002 4340 4341, 2003 863).
