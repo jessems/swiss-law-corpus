@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/56"
 title: "Ordonnance du 11 décembre 2000 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20030701-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 11 décembre 2000 (Etat le 22 juillet 2003)
+du 11 décembre 2000 (Etat le 21 octobre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -76,11 +76,11 @@ RS 172.010
 2
 RS 172.010.1
 3
-Introduit par l’art. 19 de l’O du 28 mai 2003 concernant les prestations de conseil
-fournies en interne par des cadres expérimentés, en vigueur depuis le 1er juillet 2003
+Introduit par l’art. 19 de l’O du 28 mai 2003 concernant les prestations de conseil fournies
+en interne par des cadres expérimentés, en vigueur depuis le 1er juillet 2003
 (RS 172.010.421).
 4
-Introduite par le ch. I de l'O du 25 juin 2003 (RO 2003 2122).
+Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
 
 1
 
@@ -191,7 +191,7 @@ Art. 4
 
 Tâches particulières
 
-Le département instruit des recours dirigés contre des décisions du Département fédéral de justice et police qui ne se fondent pas sur le droit du personnel de la Confédération (art. 75, al. 2, de la loi du 20 déc. 1968 sur la procédure administrative6).
+Le département instruit des recours dirigés contre des décisions du Département fédéral de justice et police qui ne se fondent pas sur le droit du personnel de la Confédération (art. 75, al. 2, de la LF du 20 déc. 1968 sur la procédure administrative6).
 Art. 5
 
 Délégation de compétences
@@ -209,7 +209,6 @@ conducteur aux unités administratives du département pour l’accomplissement 
 leurs tâches et pour l’exercice de leurs compétences, telles qu’elles sont fixées dans
 la législation fédérale.8
 2 Dans le cadre de leurs tâches et des objectifs de politique extérieure de la Suisse,
-
 les unités administratives défendent les intérêts du pays en collaboration avec le
 DFAE, le DFE (affaires économiques extérieures) et, si nécessaire, d’autres départements et leurs unités administratives.
 
@@ -235,7 +234,8 @@ Art. 7
 
 Objectifs et fonctions
 
-Le Secrétariat général (SG) assume les fonctions définies à l’art. 42 LOGA et les tâches principales suivantes:
+Le Secrétariat général (SG) assume les fonctions définies à l’art. 42 LOGA et les
+tâches principales suivantes:
 a.
 
 soutenir le chef du département ainsi que les unités administratives rattachées au département;
@@ -260,16 +260,42 @@ e.
 assurer l’élaboration et l’application de la législation ainsi que les activités
 de conseil juridique au niveau du département.
 
-Art. 8
+Art. 89
 
-Unité de stratégie informatique de la Confédération
+Unité de stratégie informatique de la Confédération (USIC)
 
-1 Les tâches de l’Unité de stratégie informatique de la Confédération (USIC) sont
+1 L’unité stratégique de la Confédération (USIC) assume en particulier les tâches
 
-définies par l’ordonnance du 23 février 2000 sur l’informatique dans l’administration fédérale (OIAF)9 et par les directives du Conseil fédéral à ce sujet.
-2 L’USIC représente la Confédération auprès des organisations traitant des questions
+suivantes:
+a.
 
-de stratégie informatique.
+elle élabore et communique les stratégies, les architectures, les normes et les
+méthodes en ce qui concerne l’utilisation des technologies de l’information
+et de la communication (TIC);
+
+b.
+
+elle initialise et coordonne les stratégies et les mesures en matière de sûreté
+de l’information en Suisse.
+
+2 Dans son domaine d’activité, elle collabore avec les cantons, des organisations, les
+milieux économiques et des partenaires étrangers et représente la Confédération au
+sein des organisations concernées.
+3 Les tâches de l’USIC en tant qu’organe d’état-major du Conseil de l’informatique
+de la Confédération sont définies par l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale10.
+4 L’USIC nomme les responsables de la sécurité informatique de la Confédération.
+
+9
+10
+
+4
+
+Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 26 sept. 2003 sur l’informatique
+dans l’administration fédérale (RS 172.010.58).
+RS 172.010.58
+
+Organisation du DFF
 
 Section 2
 
@@ -279,11 +305,9 @@ Art. 9
 
 Objectifs et fonctions
 
+172.215.1
+
 1 L’Administration fédérale des finances (AFF) poursuit les objectifs suivants:
-
-9
-
-4
 
 a.
 
@@ -296,12 +320,6 @@ veiller à l’emploi économe et efficace des moyens financiers et intervenir
 dans la préparation du budget et du plan financier de la Confédération ainsi
 que sur les affaires du Conseil fédéral préparées par la Chancellerie fédérale
 et les départements et ayant des répercussions financières;
-
-RS 172.010.58
-
-Organisation du DFF
-
-172.215.1
 
 c.
 
@@ -346,13 +364,15 @@ effectuer les emprunts et les placements de la Confédération;
 b.
 
 élaborer et exécuter les actes normatifs en matière de péréquation financière
-entre Confédération et cantons10 et établir les statistiques budgétaires;
+entre Confédération et cantons11 et établir les statistiques budgétaires;
 
 c.
 
 assurer le contact entre la Confédération et la Banque nationale suisse.
 
 2 Sont subordonnés à l’AFF:
+
+11
 
 a.
 
@@ -362,6 +382,14 @@ b.
 
 la Caisse fédérale de compensation;
 
+RS 613.1, 613.11, 613.12, 613.13, 613.14
+
+5
+
+172.215.1
+
+Chancellerie fédérale et départements fédéraux
+
 c.
 
 la Caisse suisse de compensation;
@@ -370,9 +398,8 @@ d.
 
 l’Office AI pour les assurés résidant à l’étranger.
 
-3 L’organisation et les tâches des services mentionnés à l’al. 2 font l’objet d’une ré-
+3 L’organisation et les tâches des services mentionnés à l’al. 2 font l’objet d’une réglementation spéciale.
 
-glementation spéciale.
 Art. 11
 
 Dispositions particulières
@@ -381,21 +408,9 @@ Dispositions particulières
 
 paiements de l’administration fédérale. Elle édicte les prescriptions requises en la
 matière.
-2 La comptabilité selon l’al. 1 comprend également la comptabilité d’exploitation,
-en particulier celle des unités administratives gérées par mandats de prestations
-(art. 38a de la LF du 6 oct. 1989 sur les finances de la Confédération11).
-
-10
-11
-
-RS 613.1, 613.11, 613.12, 613.13, 613.14
-RS 611.0
-
-5
-
-172.215.1
-
-Chancellerie fédérale et départements fédéraux
+2 La comptabilité selon l’al. 1 comprend également la comptabilité d’exploitation, en
+particulier celle des unités administratives gérées par mandats de prestations
+(art. 38a de la LF du 6 oct. 1989 sur les finances de la Confédération12).
 
 Section 3
 
@@ -431,6 +446,10 @@ les méthodes de travail économiques.
 
 2 Dans ce cadre, l’OFPER exerce en particulier les fonctions suivantes:
 
+12
+
+6
+
 a.
 
 élaborer la législation relative au personnel et la politique du personnel de la
@@ -444,21 +463,21 @@ c.
 
 coordonner les contacts avec les partenaires sociaux.
 
-3 L’unité d’organisation des consultants seniors est rattachée administrativement à
+RS 611.0
 
+Organisation du DFF
+
+172.215.1
+
+3 L’unité d’organisation des consultants seniors est rattachée administrativement à
 l’OFPER conformément à l’ordonnance du 28 mai 2003 concernant les prestations
-de conseil fournies en interne par des cadres expérimentés de l’administration fédérale12.13
+de conseil fournies en interne par des cadres expérimentés de l’administration fédérale13.14
+
 Art. 13
 
 Tâches particulières
 
 L’OFPER assume les tâches particulières suivantes:
-
-12
-13
-
-6
-
 a.
 
 coordonner les intérêts de la Confédération en tant qu’employeur;
@@ -478,17 +497,8 @@ d.
 
 offrir un soutien aux départements et à la Chancellerie fédérale en mettant à
 leur disposition des instruments de politique du personnel, offrir des cours et
-
-RS 172.010.421
-Introduit par l’art. 19 de l’O du 28 mai 2003 concernant les prestations de conseil
-fournies en interne par des cadres expérimentés, en vigueur depuis le 1er juillet 2003
-(RS 172.010.421).
-
-Organisation du DFF
-
-172.215.1
-
 des conseils en matière de politique, de gestion et d’organisation du personnel ainsi qu’assurer l’information du personnel;
+
 e.
 
 promouvoir au sein de l’administration fédérale l’égalité entre femmes et
@@ -498,7 +508,7 @@ f.
 
 offrir un service de consultation sociale pour le personnel fédéral.
 
-Section 414
+Section 415
 
 ...
 
@@ -514,6 +524,11 @@ Objectifs et fonctions
 
 1 L’Administration fédérale des contributions (AFC) poursuit les objectifs suivants:
 
+13
+14
+
+15
+
 a.
 
 encaisser, pour le compte de la Confédération, la majeure partie des recettes
@@ -523,8 +538,20 @@ b.
 
 assurer la perception équitable et efficace des impôts fédéraux relevant de sa
 compétence et veiller, en collaboration avec les cantons, à l’harmonisation
-formelle des impôts directs de la Confédération, des cantons et des communes.
 
+RS 172.010.421
+Introduit par l’art. 19 de l’O du 28 mai 2003 concernant les prestations de conseil fournies
+en interne par des cadres expérimentés, en vigueur depuis le 1er juillet 2003
+(RS 172.010.421).
+Abrogée par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
+
+7
+
+172.215.1
+
+Chancellerie fédérale et départements fédéraux
+
+formelle des impôts directs de la Confédération, des cantons et des communes.
 2 L’AFC élabore les bases d’une législation fiscale efficace, en prenant en considération les impératifs de la politique économique et budgétaire.
 3 Elle veille à instaurer un climat fiscal favorable.
 
@@ -534,8 +561,6 @@ Tâches particulières
 
 L’AFC assume les tâches particulières suivantes:
 a.
-
-14
 
 négocier et faire appliquer les conventions internationales visant à éviter la
 double imposition;
@@ -547,14 +572,6 @@ s’occuper des affaires fiscales internationales;
 c.
 
 recueillir de la documentation concernant les régimes fiscaux suisse et étrangers et élaborer les statistiques relatives à la fiscalité suisse.
-
-Abrogée par le ch. I de l'O du 25 juin 2003 (RO 2003 2122).
-
-7
-
-172.215.1
-
-Chancellerie fédérale et départements fédéraux
 
 Section 6
 
@@ -601,72 +618,110 @@ Arrondissements de douane
 1 Le territoire suisse est divisé en arrondissements subordonnés à l’AFD.
 2 La délimitation des arrondissements relève de la compétence du département.
 
-Section 7
-Office fédéral de l’informatique et de la télécommunication
-Art. 21
-
-Objectifs et fonctions
-
-1 L’Office fédéral de l’informatique et de la télécommunication (OFIT) poursuit les
-
-objectifs suivants:
-a.
-
-axer son offre de prestations sur les besoins des bénéficiaires (clients);
-
-b.
-
-assurer la sécurité requise des infrastructures et des données informatiques;
-
-c.
-
-employer les moyens disponibles de façon économe et efficace;
-
-d.
-
-assurer la transparence des coûts et fournir des prestations informatiques à
-des conditions concurrentielles.
-
-2 Dans ce cadre, il exerce en particulier les fonctions suivantes:
-
 8
-
-a.
-
-prendre en considération l’évolution des technologies sur le marché;
-
-b.
-
-entretenir les contacts avec les clients, l’USIC, les autres fournisseurs de
-prestations, les fabricants, les vendeurs et les cantons;
-
-c.
-
-représenter la Confédération et le département auprès des organisations concernées par les questions de prestations informatiques.
 
 Organisation du DFF
 
-Art. 22
-
 172.215.1
 
-Tâches particulières
+Section 7
+Office fédéral de l’informatique et de la télécommunication
+Art. 2116
 
-1 Les tâches de l’OFIT sont définies dans l’OIAF15 et dans les directives du Conseil
+Objectifs
 
-fédéral à ce sujet.
-2 L’OFIT assume en particulier les tâches suivantes:
-
+L’Office fédéral de l’informatique et de la télécommunication (OFIT) poursuit les
+objectifs suivants:
 a.
 
-fournir les prestations intéressant l’ensemble des départements;
+fournir des prestations dans les domaines de l’informatique et de la télécommunication pour soutenir l’exécution des tâches de l’administration fédérale;
 
 b.
 
-fournir les prestations destinées au DFF et à la Chancellerie fédérale.
+axer son offre de prestations sur les besoins des bénéficiaires (clients);
 
-3 Pour remplir la tâche prévue à l’al. 2, let. a, l’OFIT exploite des centres de compétence informatiques, en particulier pour les questions liées au logiciel SAP et à
-Internet.
+c.
+
+assurer la sécurité requise des infrastructures et des données informatiques;
+
+d.
+
+employer les moyens disponibles de façon économe et efficace;
+
+e.
+
+assurer la transparence des coûts et fournir ses prestations à des conditions
+concurrentielles.
+
+Art. 2217
+
+Tâches particulières
+
+1 L’OFIT assume en particulier les tâches suivantes:
+
+a.
+
+planifier, mettre à disposition, exploiter et entretenir les transmissions de
+sons et de données dans le domaine civil;
+
+b.
+
+planifier, mettre à disposition, exploiter et entretenir les applications interdépartementales;
+
+c.
+
+planifier, conceptualiser, réaliser et exploiter les centres de compétence informatiques pour l’ensemble des prestations de service, notamment dans les
+domaines SAP et Internet;
+
+d.
+
+organiser des cours d’informatique;
+
+e.
+
+assurer l’interopérabilité technique de la bureautique dans l’ensemble de
+l’administration fédérale;
+
+f.
+
+fournir des prestations interdépartementales dans le domaine de la sécurité
+opérationnelle;
+
+g.
+
+prévenir les catastrophes et exploiter les centres de calcul de secours de
+haute et moyenne disponibilité pour l’ensemble de l’administration fédérale.
+
+h.
+
+représenter la Confédération au sein des organisations qui traitent des questions de fourniture de prestations.
+
+2 Il est le fournisseur interne de prestations pour le département et la Chancellerie
+
+fédérale.
+
+16
+17
+
+Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 26 sept. 2003 sur l’informatique
+dans l’administration fédérale (RS 172.010.58).
+Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 26 sept. 2003 sur l’informatique
+dans l’administration fédérale (RS 172.010.58).
+
+9
+
+172.215.1
+
+Chancellerie fédérale et départements fédéraux
+
+3 Il peut également proposer ses services aux cantons et à des institutions proches de
+
+l’administration qui poursuivent un but d’intérêt public.
+4 Dans son domaine, il collabore avec les services informatiques des cantons et
+d’autres administrations publiques.
+5 S’il est prouvé qu’une solution plus rentable existe (meilleur rapport qualité-prix)
+ou si une nouvelle prestation interdépartementale est introduite, le Conseil de
+l’informatique de la Confédération peut en confier l’exécution à un autre fournisseur.
 
 Section 8
 
@@ -715,27 +770,25 @@ Art. 24
 Tâches particulières
 
 Les tâches particulières assumées par l’OFCL sont définies dans l’ordonnance du
-14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération16.
+14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération18.
 
-15
-16
+18
 
-RS 172.010.58
+10
+
 RS 172.010.21
 
-9
+Organisation du DFF
 
-172.215.1
-
-Chancellerie fédérale et départements fédéraux
-
-Section 917
+Section 919
 
 Office fédéral des assurances privées
 
 Art. 24a
 
 Objectifs et fonctions
+
+172.215.1
 
 1 En tant qu’autorité compétente de la Confédération pour les questions relevant des
 
@@ -778,9 +831,7 @@ Tâches particulières
 
 Outre ces fonctions centrales, l’OFAP accomplit les tâches suivantes:
 
-17
-
-10
+19
 
 a.
 
@@ -793,7 +844,8 @@ contrats dans le domaine des assurances privées.
 
 c.
 
-compiler les arrêts des tribunaux suisses dans des contestations de droit privé en matière de surveillance et en assurer périodiquement la publication;
+compiler les arrêts des tribunaux suisses dans des contestations de droit privé
+en matière de surveillance et en assurer périodiquement la publication;
 
 d.
 
@@ -802,7 +854,11 @@ surveillance des assurances et participer à l’élaboration de critères inter
 
 Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
 
-Organisation du DFF
+11
+
+172.215.1
+
+Chancellerie fédérale et départements fédéraux
 
 Chapitre 3
 Section 1
@@ -813,8 +869,6 @@ Régie fédérale des alcools
 Art. 25
 
 Objectifs et fonctions
-
-172.215.1
 
 1 La Régie fédérale des alcools (RFA) poursuit les objectifs suivants:
 
@@ -832,8 +886,7 @@ favorables à la concurrence et compatibles avec les intérêts de l’économie
 
 a.
 
-prendre en considération les questions liées à la politique de la santé, en
-particulier à la protection de la jeunesse;
+prendre en considération les questions liées à la politique de la santé, en particulier à la protection de la jeunesse;
 
 b.
 
@@ -877,7 +930,11 @@ Objectifs et fonctions
 1 Le Contrôle fédéral des finances (CDF) est l’organe suprême de la Confédération
 
 en matière de surveillance financière. Il accomplit ses tâches de manière autonome
-et indépendante dans les limites des prescriptions légales. Par sa fonction de contrôle et de conseil, il assiste:
+et indépendante dans les limites des prescriptions légales. Par sa fonction de contrôle
+et de conseil, il assiste:
+
+12
+
 a.
 
 le Conseil fédéral dans l’exercice de sa surveillance de l’administration fédérale;
@@ -886,17 +943,16 @@ b.
 
 le Parlement dans l’exercice de sa haute surveillance de l’administration et
 de la justice fédérales.
-11
+
+Organisation du DFF
 
 172.215.1
 
-Chancellerie fédérale et départements fédéraux
-
 2 En examinant l’ensemble de la gestion financière lors de toutes les phases de
+
 l’exécution du budget, le CDF veille, dans le domaine qui lui est attribué par la loi, à
 ce que la gestion des finances réponde aux critères de la régularité, de la légalité et
 de la rentabilité.
-
 Art. 29
 
 Dispositions particulières
@@ -908,32 +964,34 @@ Section 3
 Commission fédérale des banques
 
 Art. 30
-La Commission fédérale des banques (CFB) surveille de manière autonome, conformément aux lois spéciales en vigueur18, les banques, les bourses, les négociants
+La Commission fédérale des banques (CFB) surveille de manière autonome, conformément aux lois spéciales en vigueur20, les banques, les bourses, les négociants
 en valeurs mobilières, la publication des participations importantes, les offres publiques d’acquisition, les fonds de placement et les lettres de gage.
 
-Section 419
+Section 421
 
 Caisse fédérale de pensions PUBLICA
 
 Art. 30a
 1 La caisse fédérale de pensions PUBLICA gère la prévoyance sociale de ses mem-
 
-bres selon la loi du 23 juin 2000 sur la CFP20.
+bres selon la loi du 23 juin 2000 sur la CFP22.
 2 Elle remplit les tâches que lui confie le Conseil fédéral en vertu de l’art. 8, al. 4, de
 
 la loi du 23 juin 2000 sur la CFP.
 
-18
-19
 20
-
-12
+21
+22
 
 RS 211.423.4, 951.31, 952.0, 954.1
 Introduite par le ch. I de l’O du 25 juin 2003 (RO 2003 2122).
 RS 172.222.0
 
-Organisation du DFF
+13
+
+172.215.1
+
+Chancellerie fédérale et départements fédéraux
 
 Chapitre 4
 
@@ -943,8 +1001,6 @@ Art. 31
 
 Règlement d’organisation
 
-172.215.1
-
 Le département édicte un règlement d’organisation, conformément à l’art. 29
 OLOGA.
 Art. 32
@@ -953,57 +1009,59 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-21
-
-22
 23
+
 24
 25
 26
 27
 28
 29
+30
+31
+
+14
 
 a.
 
-l’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements et des offices21;
+l’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements et des offices23;
 
 b.
 
-l’ordonnance du 16 février 1983 concernant les modifications d’actes législatifs en rapport avec la réorganisation de l’administration fédérale22;
+l’ordonnance du 16 février 1983 concernant les modifications d’actes législatifs en rapport avec la réorganisation de l’administration fédérale24;
 
 c.
 
-l’ordonnance du 28 mars 1990 sur la délégation de compétences23;
+l’ordonnance du 28 mars 1990 sur la délégation de compétences25;
 
 d.
 
 l’arrêté du Conseil fédéral du 13 octobre 1951 retirant aux services de
-l’administration la compétence d’édicter des dispositions ayant force obligatoire générale24;
+l’administration la compétence d’édicter des dispositions ayant force obligatoire générale26;
 
 e.
 
 l’arrêté du Conseil fédéral du 30 octobre 1975 concernant l’organisation de
-la Caisse fédérale d’assurance au sein du Département fédéral des finances et
-des douanes25;
+la Caisse fédérale d’assurance au sein du Département fédéral des finances
+et des douanes27;
 
 f.
 
-l’arrêté du Conseil fédéral du 2 avril 1969 sur l’organisation de l’Administration fédérale des contributions26;
+l’arrêté du Conseil fédéral du 2 avril 1969 sur l’organisation de l’Administration fédérale des contributions28;
 
 g.
 
 l’ordonnance du 8 novembre 1946 sur l’organisation de l’Administration des
-douanes27;
+douanes29;
 
 h.
 
-l’ordonnance du 31 août 1994 relative à la répartition des arrondissements
-de douane28;
+l’ordonnance du 31 août 1994 relative à la répartition des arrondissements de
+douane30;
 
 i.
 
-l’ordonnance du 21 août 1962 sur les normes de construction29.
+l’ordonnance du 21 août 1962 sur les normes de construction31.
 
 [RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366 art.
 31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3 291
@@ -1018,25 +1076,23 @@ annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1]
 [RO 1994 2068]
 [RO 1962 941, 1997 2779 ch. II 40]
 
-13
-
-172.215.1
+Organisation du DFF
 
 Art. 33
 
-Chancellerie fédérale et départements fédéraux
+172.215.1
 
 Modification du droit en vigueur
 
 Les actes législatifs ci-après sont modifiés comme suit:
 1. Ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration 30
+de l’administration 32
 Annexe
 ...
-2. Ordonnance du 11 juin 1990 sur les finances de la Confédération31
+2. Ordonnance du 11 juin 1990 sur les finances de la Confédération33
 Art. 14, al. 2
 ...
-3. Ordonnance du 10 juillet 1926 relative à la loi sur les douanes32
+3. Ordonnance du 10 juillet 1926 relative à la loi sur les douanes34
 Art. 3, al. 2, 2bis et 2ter
 ...
 Art. 34
@@ -1045,13 +1101,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2001.
 
-30
-31
 32
-
-14
+33
+34
 
 RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 611.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 631.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
+
+15
+
+172.215.1
+
+16
+
+Chancellerie fédérale et départements fédéraux
