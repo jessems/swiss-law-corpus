@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/727_727_727"
 title: "Verordnung des VBS vom 19. Dezember 1994 über die Organisation der Armee (VOA-VBS)"
 short: "VOA-VBS"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des VBS1 über die Organisation der Armee
 513.111
 
 (VOA-VBS)
-vom 19. Dezember 1994 (Stand am 25. Januar 2000)
+vom 19. Dezember 1994 (Stand am 19. Dezember 2000)
 
 Das Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf die Artikel 4 Absatz 2, 5 Absatz 3, 9 Absatz 2, 12 Absatz 2, 16, 18
@@ -102,9 +102,9 @@ Personalbedarf für den Einsatz
 Personalbedarf der Formationen ist auf einen 16-Stunden-Einsatz innert
 24 Stunden auszurichten.
 
-2 Für die Stäbe der
+2 Für die
 
-Grossen Verbände, für den Nachrichten- und Übermittlungsdienst sowie für Teile der Festungstruppen, der Flieger- und Fliegerabwehrtruppen
+Stäbe der Grossen Verbände, für den Nachrichten- und Übermittlungsdienst sowie für Teile der Festungstruppen, der Flieger- und Fliegerabwehrtruppen
 und der Sanitätstruppen ist er für einen Einsatz von 24 Stunden zu bemessen.
 Art. 7
 
@@ -171,9 +171,7 @@ b.
 
 nach der Einreihung in die Kommandoordnung.
 
-3 Ergänzend zu den Kriterien nach Absatz 2 kann die Bedeutung der Funktion be-
-
-rücksichtigt werden.
+3 Ergänzend zu den Kriterien nach Absatz 2 kann die Bedeutung der Funktion berücksichtigt werden.
 4 Ausnahmsweise
 
 kann Offizieren und Unteroffizieren eine Funktion übertragen
@@ -282,7 +280,7 @@ wohnen oder arbeiten.
 die Betriebsstofformationen eingeteilt.
 3 Militärdienstpflichtige Spezialisten des Bundesamtes für Betriebe des Heeres und
 
-der Gruppe Rüstung sind in Funktionen der Versorgungstruppen oder der Materialtruppen einzuteilen. 7
+der Gruppe Rüstung sind in Funktionen der Versorgungstruppen oder der Materialtruppen einzuteilen.7
 
 5
 6
@@ -440,7 +438,7 @@ Art. 22
 Sollbestandestabellen des Dienstpersonals
 
 Die Funktionen für das Dienstpersonal der Personalreserve (Art. 21 Bst. a VOA)
-werden in den Sollbestandestabellen der Personalreserve (Anhang 6 15) festgelegt.16
+werden in den Sollbestandestabellen der Personalreserve (Anhang 615) festgelegt.16
 Art. 23
 
 Eigenverantwortlichkeit der Truppe
@@ -504,7 +502,7 @@ Neueinteilungen und Versetzungen
 
 1 Die Untergruppe Personelles der Armee im Generalstab bestimmt in Zusammen-
 
-arbeit mit den zuständigen militärischen Stellen von Bund und Kantonen: 19
+arbeit mit den zuständigen militärischen Stellen von Bund und Kantonen:19
 a.
 
 den Ausgleich der Bestände unter allen Formationen der Armee, namentlich
@@ -644,11 +642,11 @@ Aufgehoben durch Ziff. I der V des VBS vom 30. Nov. 1999 (AS 2000 92).
 
 Organisation der Armee
 
-Anhänge 30
+Anhänge30
 
 30
 
 10
 
 Die Anhänge 1–6 und ihre Änd. werden in der AS nicht veröffentlicht (siehe AS 1995
-727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92).
+727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861).
