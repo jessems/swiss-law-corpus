@@ -4,8 +4,8 @@ sr: "0.748.127.192.00"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/277"
 title: "Accord du 20 novembre 1992 entre la Confédération suisse et le Gouvernement de Brunéi Darussalam relatif au trafic aérien de lignes (avec annexe)"
 lang: "fr"
-version: "1997-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/277/19970423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-277-19970423-fr-pdf-a.pdf"
+version: "2001-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/277/20010702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-277-20010702-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ relatif au trafic aérien de lignes
 Conclu le 20 novembre 1992
 Entré en vigueur par échange de notes le 23 avril 1997
 
-(Etat le 31 juillet 2001)
+(Etat le 3 décembre 2002)
 
 La Confédération suisse
 et
@@ -156,7 +156,7 @@ c.
 
 aux exigences d’une exploitation économique des services convenus.
 
-5. Aucune Partie contractante n’aura le droit de restreindre unilatéralement l'exploitation de l’entreprise désignée de l’autre Partie contractante, sauf selon les termes du
+5. Aucune Partie contractante n’aura le droit de restreindre unilatéralement l’exploitation de l’entreprise désignée de l’autre Partie contractante, sauf selon les termes du
 présent Accord ou à des conditions uniformes telles que les prévoit la Convention.
 Art. 4
 
@@ -197,13 +197,13 @@ dirigés contre la sécurité de l’aviation civile4, signée à Montréal le 2
 1971 et du Protocole additionnel pour la répression des actes illicites de violence
 dans les aéroports servant à l’aviation civile internationale5, signé à Montréal le
 24 février 1988.
-2. Les Parties contractantes s’accordent mutuellement, sur demande, toute l'assistance nécessaire pour prévenir les actes de capture illicite d’aéronefs civils et autres
+2. Les Parties contractantes s’accordent mutuellement, sur demande, toute l’assistance nécessaire pour prévenir les actes de capture illicite d’aéronefs civils et autres
 actes illicites dirigés contre la sécurité de ces aéronefs, de leurs passagers et de leurs
 équipages, des aéroports et des installations et services de navigation aérienne, ainsi
 que toute autre menace pour la sûreté de l’aviation civile.
 3. Les Parties contractantes, dans leurs rapports mutuels, se conforment aux dispositions relatives à la sûreté de l’aviation qui ont été établies par l’Organisation de
 l’aviation civile internationale et qui sont désignées comme Annexes à la Convention, dans la mesure où ces dispositions s’appliquent aux Parties contractantes; elles
-exigent des exploitants d’aéronefs immatriculés par elles, ou des exploitants d'aéronefs qui ont le siège principal de leur exploitation ou leur résidence permanente sur
+exigent des exploitants d’aéronefs immatriculés par elles, ou des exploitants d’aéronefs qui ont le siège principal de leur exploitation ou leur résidence permanente sur
 leur territoire, et des exploitants d’aéroports situés sur leur territoire, qu’ils se conforment à ces dispositions relatives à la sûreté de l’aviation.
 4. Chaque Partie contractante convient que ces exploitants d’aéronefs peuvent être
 tenus d’observer les dispositions relatives à la sûreté de l’aviation dont il est question au ch. 3 du présent article et que l’autre Partie contractante prescrit pour
@@ -243,7 +243,7 @@ Désignation et autorisation d’exploitation
 aérien pour exploiter les services convenus. Cette désignation fera l’objet d’une notification écrite entre les autorités aéronautiques des deux Parties contractantes.
 2. Sous réserve des dispositions des ch. 3 et 4 du présent article, les autorités aéronautiques qui ont reçu la notification de désignation accorderont sans délai à
 l’entreprise désignée par l’autre Partie contractante l’autorisation d’exploitation nécessaire.
-3. Les autorités aéronautiques d’une Partie contractante pourront exiger que l'entreprise désignée par l’autre Partie contractante prouve qu’elle est à même de satisfaire
+3. Les autorités aéronautiques d’une Partie contractante pourront exiger que l’entreprise désignée par l’autre Partie contractante prouve qu’elle est à même de satisfaire
 aux conditions prescrites par les lois et règlements normalement appliqués par lesdites autorités, qui régissent l’exploitation des services aériens internationaux, conformément aux dispositions de la Convention.
 4. Chaque Partie contractante aura le droit de refuser d’accorder l’autorisation
 d’exploitation prévue au ch. 2 du présent article ou d’imposer telles conditions qui
@@ -372,8 +372,7 @@ Art. 12
 Conversion et transfert des recettes
 
 Chaque entreprise désignée aura le droit de convertir et de transférer dans son pays,
-au taux officiel, les excédents de recettes sur les dépenses locales en raison du transport de passagers, bagages, marchandises et envois postaux. Si le service des paiements entre les Parties contractantes est réglé par un accord spécial, celui-ci sera
-applicable.
+au taux officiel, les excédents de recettes sur les dépenses locales en raison du transport de passagers, bagages, marchandises et envois postaux. Si le service des paiements entre les Parties contractantes est réglé par un accord spécial, celui-ci sera applicable.
 
 7
 
@@ -470,7 +469,7 @@ Modifications
 1. Si l’une des Parties contractantes juge souhaitable de modifier une disposition
 quelconque du présent Accord, une telle modification, si elle est agréée entre les
 Parties contractantes, sera appliquée provisoirement dès le jour de sa signature et
-entrera en vigueur dès que les Parties contractantes se seront notifié l'accomplissement de leurs formalités constitutionnelles.
+entrera en vigueur dès que les Parties contractantes se seront notifié l’accomplissement de leurs formalités constitutionnelles.
 
 9
 
@@ -535,58 +534,73 @@ Dato Mahawangsa Haji Sulaiman
 
 Aviation
 
-Annexe
+Annexe6
+Traduction7
 
 Tableaux de routes
 Tableau I
 Routes sur lesquelles l’entreprise désignée par la Suisse peut exploiter des services
 aériens:
-Points de départ:
+Points de départ
 
-Points intermédiaires:
+Points intermédiaires
 
-Points au
-Brunéi Darussalam:
+Points au Brunei
 
-Points au-delà du
-Brunéi Darussalam:
+Points au-delà du Brunei
 
 Points en Suisse
 
-Trois points
+Trois Points
 
-Un point
-
-–
-
-Tableau II
-Routes sur lesquelles l’entreprise désignée par le Brunéi Darussalam peut exploiter
-des services aériens:
-Points de départ:
-
-Points intermédiaires:
-
-Points en Suisse:
-
-Points au-delà de la Suisse:
-
-Points en
-Brunéi Darussalam
+Un Point
 
 Deux points
 
-Un point
+Tableau II
+Routes sur lesquelles l’entreprise désignée par le Brunei peut exploiter des services
+aériens:
+Points de départ
 
-Un point en Europe
+Points intermédiaires
 
-Notes:
-1. Des points intermédiaires et des points au-delà sur les routes spécifiées peuvent, à
-la convenance des entreprises désignées, ne pas être desservis lors de tous les vols
-ou de certains d’entre eux.
-2. Chaque entreprise désignée peut terminer n’importe lequel des services convenus
-sur le territoire de l’autre Partie contractante.
-3. Chaque entreprise désignée peut desservir des points intermédiaires et des points
-au-delà non spécifiés à l’Annexe du présent Accord, à condition qu’il ne soit pas
-exercé de droits de trafic entre ces points et le territoire de l’autre Partie contractante.
+Points en Suisse
+
+Points au-delà de la Suisse
+
+Points au Brunei
+
+Trois Points
+
+Points
+
+Deux points en
+Europe
+
+Notes
+
+6
+7
 
 12
+
+1.
+
+Des points intermédiaires et des points au-delà sur les routes spécifiées
+peuvent, à la convenance des entreprises désignées, ne pas être desservis lors
+de tous les vols ou de certains d’entre eux.
+
+2.
+
+Chaque entreprise désignée peut terminer n’importe lequel des services
+convenus sur le territoire de l’autre Partie contractante.
+
+3.
+
+Chaque entreprise désignée peut desservir des points intermédiaires et des
+points au-delà non spécifiés dans l’Annexe du présent Accord, à condition
+qu’il ne soit pas exercé de droits de trafic entre ces points et le territoire de
+l’autre Partie contractante.
+
+Nouvelle teneur selon l'échange de notes du 2 juillet 2001 (RO 2002 3841).
+Traduction du texte original anglais.
