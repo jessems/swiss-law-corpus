@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/20"
 title: "Verordnung vom 21. November 2001 über das informatisierte Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/20/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-20-20030101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/20/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-20-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Bundesamt für Polizei
 361.2
 
 (IPAS-Verordnung)
-vom 21. November 2001 (Stand am 24. Dezember 2002)
+vom 21. November 2001 (Stand am 28. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 351octies Absatz 8 des Strafgesetzbuches1 (StGB),
@@ -47,7 +47,8 @@ sowie Daten zu bearbeiten, die die Personenidentifikation, die Nachforschung nac
 
 c.
 
-die Dossiers nachzuführen, den Arbeitsablauf zu organisieren und Statistiken zu erstellen.
+die Dossiers nachzuführen, den Arbeitsablauf zu organisieren und Statistiken
+zu erstellen.
 
 Art. 3
 
@@ -74,7 +75,6 @@ SR 311.0
 1
 
 361.2
-
 Art. 4
 
 Polizeikoordination und Dienstleistungen
@@ -95,8 +95,9 @@ Dossierzugriff und Angaben über die Aktenausleihe gespeichert;
 
 c.
 
-Geschäfte; darin werden die Kategorie des Dossiers gemäss Artikel 5 Absatz 1, der Stand der Arbeit und Angaben über die mit der Bearbeitung des
-Dossiers betraute Person gespeichert.
+Geschäfte; darin werden die Kategorie des Dossiers gemäss Artikel 5
+Absatz 1, der Stand der Arbeit und Angaben über die mit der Bearbeitung
+des Dossiers betraute Person gespeichert.
 
 d.
 
@@ -164,7 +165,8 @@ Personalien der Personen, deren Daten das Bundesamt bearbeitet;
 
 b.
 
-Bezeichnungen der Dienststellen des Bundesamtes, in welchen über eine bestimmte Person Daten bearbeitet werden;
+Bezeichnungen der Dienststellen des Bundesamtes, in welchen über eine
+bestimmte Person Daten bearbeitet werden;
 
 c.
 
@@ -259,9 +261,8 @@ Art. 11
 Weitergabe von Daten
 
 Vorbehaltlich der gesetzlichen Bestimmungen über erkennungsdienstliche Daten,
-Interpol, die Nachforschung nach vermissten Personen und Ausweise kann das Bundesamt in speziellen Fällen und im Rahmen der Amtshilfe aus dem IPAS stammende
-Daten an folgende Behörden weitergeben, sofern sie diese Daten zur Erfüllung ihrer
-gesetzlichen Pflichten benötigen:
+Interpol, die Nachforschung nach vermissten Personen und Ausweise kann das Bundesamt in speziellen Fällen und im Rahmen der Amtshilfe aus dem IPAS stammende Daten an folgende Behörden weitergeben, sofern sie diese Daten zur Erfüllung
+ihrer gesetzlichen Pflichten benötigen:
 a.
 
 die Polizei- oder Strafverfolgungsbehörden des Bundes, der Kantone und
@@ -271,16 +272,23 @@ b.
 
 die Nationalen Zentralbüros Interpol und das Generalsekretariat Interpol;
 
-c.
+c.6 die Dienste des Bundesamtes für Migration, die für die Identifikation von
+Flüchtlingen und Schutzbedürftigen sowie für die Erfüllung der Aufgaben
+laut Bundesgesetz vom 26. März 19317 über Aufenthalt und Niederlassung
+der Ausländer und laut Bürgerrechtsgesetz vom 29. September 19528
+zuständig sind;
 
-der für die Identifikation von Flüchtlingen und Schutzbedürftigen zuständige
-Dienst des Bundesamtes für Flüchtlinge;
+5
+6
+7
+8
+9
+
+4
 
 d.
 
-die für die Erfüllung der Aufgaben laut Bundesgesetz vom 26. März 19316
-über Aufenthalt und Niederlassung der Ausländer und das Bürgerrechtsgesetz vom 29. September 19527 zuständigen Dienste des Bundesamtes für
-Ausländerfragen;
+...9
 
 e.
 
@@ -296,7 +304,19 @@ g.
 die für die Erteilung von Visa zuständigen schweizerischen Vertretungen im
 Ausland.
 
+SR 120
+Fassung gemäss Anhang Ziff. 10 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
+SR 142.20
+SR 141.0
+Aufgehoben durch Anhang Ziff. 10 der V vom 3. Nov. 2004, mit Wirkung seit
+1. Jan. 2005 (AS 2004 4813).
+
+IPAS-Verordnung
+
 Art. 12
+
+361.2
 
 Weitere Bestimmungen zur Weitergabe von Daten
 
@@ -304,21 +324,6 @@ Weitere Bestimmungen zur Weitergabe von Daten
 
 ten. Das Bundesamt darf Daten über Asylsuchende, anerkannte Flüchtlinge und vorläufig Aufgenommene nach Rücksprache mit dem zuständigen Bundesamt an die in
 Artikel 11 aufgeführten ausländischen Behörden weitergeben.
-
-5
-6
-7
-
-4
-
-SR 120
-SR 142.20
-SR 141.0
-
-IPAS-Verordnung
-
-361.2
-
 2 Das Bundesamt verweigert eine Weitergabe von Daten aus dem IPAS, wenn über-
 
 wiegende öffentliche oder private Interessen entgegenstehen. Nicht zur Weitergabe
@@ -344,13 +349,12 @@ Rechte der Betroffenen
 
 1 Jede Person kann vom Bundesamt Auskünfte betreffend Daten verlangen, die über
 
-sie im Hauptsystem gespeichert sind, und deren Berichtigung oder Löschung verlangen. Bei Anfragen über eine vermisste Person können auch die Angehörigen der
-vermissten Person im Sinne von Artikel 110 Absatz 1 StGB dieses Recht ausüben.
+sie im Hauptsystem gespeichert sind, und deren Berichtigung oder Löschung verlangen. Bei Anfragen über eine vermisste Person können auch die Angehörigen der vermissten Person im Sinne von Artikel 110 Absatz 1 StGB dieses Recht ausüben.
 2 Das Recht auf Einsicht, Berichtigung oder Löschung von Daten richtet sich nach
 
-den Bestimmungen des Bundesgesetzes vom 19. Juni 19928 über den Datenschutz
-(DSG). Für Daten, die durch Interpol vermittelt wurden, bleibt Artikel 13 der Verordnung vom 1. Dezember 19869 über das Nationale Zentralbüro Schweiz vorbehalten. Für den Eintrag von Daten, die in die Zuständigkeit der BKP fallen, in den
-Index bleibt Artikel 14 ZentG10 vorbehalten.
+den Bestimmungen des Bundesgesetzes vom 19. Juni 199210 über den Datenschutz
+(DSG). Für Daten, die durch Interpol vermittelt wurden, bleibt Artikel 13 der Verordnung vom 1. Dezember 198611 über das Nationale Zentralbüro Schweiz vorbehalten. Für den Eintrag von Daten, die in die Zuständigkeit der BKP fallen, in den
+Index bleibt Artikel 14 ZentG12 vorbehalten.
 Art. 14
 
 Aufsicht und Verantwortlichkeit
@@ -358,15 +362,10 @@ Aufsicht und Verantwortlichkeit
 1 Das Bundesamt trägt die Verantwortung für das IPAS. Es erlässt ein Reglement
 
 zur Bearbeitung der im IPAS gespeicherten Daten.
-2 Das Bundesamt bestellt einen Kontrolldienst. Dieser regelt den Zugriff auf das
 
-IPAS, koordiniert Daten des Index und stellt sicher, dass diese nach Rücksprache
-mit den für die Erfassung Verantwortlichen verändert oder gelöscht werden.
-3 Das Informatik Service-Center des Departements für Justiz und Polizei (Departement) stellt die für den Betrieb des IPAS erforderlichen Informatikmittel.
-
-8
-9
 10
+11
+12
 
 SR 235.1
 SR 351.21
@@ -376,38 +375,50 @@ SR 360
 
 361.2
 
-Art. 15
-
 Polizeikoordination und Dienstleistungen
+
+2 Das Bundesamt bestellt einen Kontrolldienst. Dieser regelt den Zugriff auf das
+
+IPAS, koordiniert Daten des Index und stellt sicher, dass diese nach Rücksprache
+mit den für die Erfassung Verantwortlichen verändert oder gelöscht werden.
+3 Das Informatik Service-Center des Departements für Justiz und Polizei (Departe-
+
+ment) stellt die für den Betrieb des IPAS erforderlichen Informatikmittel.
+Art. 15
 
 Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gilt die Bundesinformatikverordnung
-vom 23. Februar 200011.
+vom 23. Februar 200013.
 Art. 16
 
 Aufbewahrungsdauer
 
-1 Die im Hauptsystem gespeicherten Daten, die einen Bezug aufweisen zu den im
+1 Die
 
-Automatischen Fingerabdruck-Identifizierungssystem (V vom 21. Nov. 200112 über
-die Bearbeitung erkennungsdienstlicher Daten; AFIS) gespeicherten Daten oder zu
-den im DNA-Profil-Informationssystem (EDNA-Verordnung vom 31. Mai 200013)
+im Hauptsystem gespeicherten Daten, die einen Bezug aufweisen zu den
+im Automatischen Fingerabdruck-Identifizierungssystem (V vom 21. Nov. 200114
+über die Bearbeitung erkennungsdienstlicher Daten) gespeicherten Daten oder zu
+den im DNA-Profil-Informationssystem (DNA-Profil-Gesetz vom 20. Juni 200315)
 gespeicherten DNA-Profilen, werden gleichzeitig mit den entsprechenden, in diesen
-Informationssystemen abgelegten Daten gelöscht.
-2 Bei der Löschung der DNA-Profile werden auch alle anderen, im IPAS aufbe-
+Informationssystemen abgelegten Daten gelöscht.16
 
-wahrten Daten der betroffenen Person gelöscht, wenn sich kein weiteres erkennungsdienstliches Material auf dieselbe Person bezieht. Können die weiteren im
+2 Bei
+
+der Löschung der DNA-Profile werden auch alle anderen, im IPAS aufbewahrten Daten der betroffenen Person gelöscht, wenn sich kein weiteres erkennungsdienstliches Material auf dieselbe Person bezieht. Können die weiteren im
 IPAS gespeicherten Daten nicht gelöscht werden, so ist gleichzeitig mit der
 Löschung des DNA-Profils auch der Vermerk über das Bestehen eines solchen Profils im IPAS zu löschen.
+
 3 Die Prozesskontrollnummer wird gelöscht, wenn über die Person beim Bund keine
 
 erkennungsdienstlichen Daten mehr aufbewahrt werden.
 4 Die in den Kategorien Nachforschung nach vermissten Personen und Identitäts-
 
 ausweise gespeicherten Daten werden nach 15 Jahren gelöscht.
-5 Die anderen im Hauptsystem gespeicherten Daten werden nach zehn Jahren gelöscht.
+5 Die
 
+anderen im Hauptsystem gespeicherten Daten werden nach zehn Jahren
+gelöscht.
 Art. 17
 
 Protokollierung
@@ -420,23 +431,27 @@ Archivierung
 1 Das Bundesamt bietet dem Bundesarchiv nicht länger benötigte oder zur Löschung
 
 bestimmte Daten und die dazugehörigen Unterlagen zur Archivierung an.
-2 Vom Bundesarchiv als nicht archivwürdig bezeichnete Daten und Unterlagen wer-
 
-den vernichtet.
-
-11
-12
 13
+14
+15
+16
 
 6
 
-SR 172.010.58
+[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Heute: die V vom 26. Sept. 2003
+(SR 172.010.58).
 SR 361.3
-SR 361.1
+SR 363
+Fassung gemäss Art. 21 der DNA-Profil-Verordnung vom 3. Dez. 2004 (SR 363.1).
 
 IPAS-Verordnung
 
 361.2
+
+2 Vom Bundesarchiv als nicht archivwürdig bezeichnete Daten und Unterlagen wer-
+
+den vernichtet.
 
 4. Abschnitt: Schlussbestimmungen
 Art. 19
@@ -444,10 +459,10 @@ Art. 19
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 31. Mai 200014 über das DNA-Profil-Informationssystem
+1. Verordnung vom 31. Mai 200017 über das DNA-Profil-Informationssystem
 Art. 22
 Aufgehoben
-2. Verordnung vom 16. März 199815 über die Meldestelle für Geldwäscherei
+2. Verordnung vom 16. März 199818 über die Meldestelle für Geldwäscherei
 Art. 3 Abs. 1 Bst. c
 ...
 Art. 20
@@ -456,11 +471,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-14
-15
+17
+18
 
 SR 361.1
-SR 955.23. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1998 905, 2000 1227 Anhang Ziff. II 18 1369 Art. 30 Ziff. 2, 2002 96 Art. 30 4362,
+2003 3687 Anhang Ziff. II 6. AS 2004 4181 Art. 30].
 
 7
 
@@ -468,12 +484,12 @@ SR 955.23. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Polizeikoordination und Dienstleistungen
 
-Anhang 116
+Anhang 119
 (Art. 4 Abs. 2)
 
 Datenkatalog
 Hauptsystem
-A. Kategorie AFIS
+A. Kategorie AFIS und DNA
 Stämme natürlicher Personen
 1.
 
@@ -521,11 +537,12 @@ Heimatort
 (besondere Kennzeichen, Grösse, Augen-, Haut- und Haarfarbe)
 17. Aliasname(n) und Kennzeichen
 Stämme juristischer Personen
-1.
 
-16
+19
 
 8
+
+1.
 
 Nummer
 
@@ -545,8 +562,8 @@ Staatsangehörigkeit
 
 Rechtsform
 
-Bereinigt durch Ziff. II 1 der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4174).
+Bereinigt durch Ziff. II 1 der V vom 29. Nov. 2002 (AS 2002 4174) und Art. 21 der
+DNA-Profil-Verordnung vom 3. Dez. 2004 (SR 363.1).
 
 IPAS-Verordnung
 
@@ -686,7 +703,7 @@ Prozesskontrollnummer (Fingerabdrücke und/oder DNA)
 
 2.
 
-Bestehende DNA-Profile in CODIS
+Bestehende DNA-Profile im Informationssystem
 
 3.
 
@@ -708,6 +725,15 @@ Massnahmen
 
 Besondere Bemerkungen
 
+8.
+
+Löschinformationen
+
+9.
+
+Tatbezogene Informationen
+
+10. Administrative Angaben
 B. Kategorie Interpol
 Stämme natürlicher Personen
 1.
@@ -755,14 +781,13 @@ Heimatort
 16. Signalement
 (besondere Kennzeichen, Grösse, Augen-, Haut- und Haarfarbe)
 17. Aliasname(n) und Kennzeichen
-18. Lebenspartner
-
 10
 
 IPAS-Verordnung
 
 361.2
 
+18. Lebenspartner
 Stämme juristischer Personen
 1.
 
@@ -879,6 +904,12 @@ Geschäftsdatum
 
 Erfassungsdatum und verantwortliche Person
 
+11
+
+361.2
+
+Polizeikoordination und Dienstleistungen
+
 5.
 
 Meldungsbehörde
@@ -886,11 +917,6 @@ Meldungsbehörde
 6.
 
 Grund der Meldung
-11
-
-361.2
-
-Polizeikoordination und Dienstleistungen
 
 7.
 
@@ -924,14 +950,9 @@ Besondere Bemerkungen
 
 13
 
-17
+20
 
 A
-A
-A
-
-A
-
 A
 
 A
@@ -952,16 +973,12 @@ G
 
 G
 
-G
-
 –
 –
 
 A
 G
 –
-
-A
 
 A
 
@@ -980,7 +997,6 @@ Abteilungschef Einsatz
 und Planung
 Kommissariat allgemeine
 Kriminalität
-Einsatzleitstelle
 
 Bundeskriminalpolizei
 
@@ -994,11 +1010,11 @@ A
 
 Geschäftsinhalt
 
-Kategorie Interpol
-Geschäfte
-
 Stämme
 
+Geschäfte
+
+Kategorie Interpol
 Dossiers
 
 Kategorie AFIS
@@ -1024,8 +1040,6 @@ A
 
 A
 
-A
-
 G
 –
 
@@ -1046,8 +1060,6 @@ A
 
 A
 
-A
-
 G
 –
 
@@ -1056,8 +1068,6 @@ A
 G
 
 Geschäfte
-
-A
 
 A
 
@@ -1072,7 +1082,7 @@ A
 
 Geschäftsinhalt
 
-Anhang 217
+Anhang 220
 (Art. 9 Abs. 2)
 
 361.2
@@ -1098,10 +1108,6 @@ G
 Lage- und Berichtszentrum G
 Abteilung Infomanagement G
 und Zentralstellen
-Abteilung Operationen
-G
-Sektion Open Source
-G
 
 Dienst für Analyse und Prävention
 
@@ -1120,41 +1126,33 @@ Geschäftsinhalt
 –
 –
 –
-–
-–
 
-–
-–
-
-G
-–
-–
-G
-G
-G
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
+A
 G
 –
 –
 –
 –
 –
-
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+A
+G
+–
+–
+G
+G
+G
 –
 –
 –
@@ -1172,13 +1170,11 @@ G
 –
 
 G
+G
 –
 
 G
 G
-
-G
-G
 G
 G
 G
@@ -1189,24 +1185,27 @@ G
 G
 G
 
+A
 G
 G
 G
 G
 G
 G
-
-Kategorie Interpol
-Geschäfte
 
 Stämme
 
+Geschäfte
+
+Kategorie Interpol
 Dossiers
 
 Kategorie AFIS
 
 Stämme
 
+Einsatzleitstelle
+A
 Abteilung Koordination
 G
 JANUS Kontrolldienst
@@ -1224,9 +1223,6 @@ Polizeikoordination und Dienstleistungen
 
 –
 –
-
-–
-–
 –
 –
 –
@@ -1237,6 +1233,7 @@ Polizeikoordination und Dienstleistungen
 –
 –
 
+A
 G
 G
 G
@@ -1248,9 +1245,6 @@ Dossiers
 
 –
 –
-
-–
-–
 –
 –
 –
@@ -1261,6 +1255,7 @@ Dossiers
 –
 –
 
+A
 G
 G
 G
@@ -1272,9 +1267,6 @@ Geschäfte
 
 –
 –
-
-–
-–
 –
 –
 –
@@ -1285,6 +1277,7 @@ Geschäfte
 –
 –
 
+A
 G
 G
 –
@@ -1301,32 +1294,6 @@ Geschäftsinhalt
 Geschäftsinhalt
 
 G
-
-A
-G
-G
-A
-
-G
-G
-
-–
-
-–
-
-–
-
-–
-
-–
-
-G
-
-A
-–
-–
-A
-
 –
 –
 
@@ -1343,6 +1310,33 @@ A
 –
 
 –
+–
+
+–
+
+G
+
+A
+–
+–
+A
+
+–
+–
+
+G
+G
+
+A
+G
+G
+A
+
+–
+–
+
+G
+G
 
 –
 
@@ -1358,7 +1352,8 @@ G
 –
 –
 
-G
+–
+–
 
 G
 
@@ -1374,11 +1369,14 @@ A
 G
 G
 
-Kategorie Interpol
-Geschäfte
+G
+G
 
 Stämme
 
+Geschäfte
+
+Kategorie Interpol
 Dossiers
 
 Kategorie AFIS
@@ -1392,9 +1390,6 @@ und Sicherheit (DIAS)
 Kommissariat Sicherheit G
 Magistraten und
 ausländische Vertretungen
-Kommissariat Sicherheit G
-ausländische Besucher
-und Luftfahrt
 
 Bundessicherheitsdienst
 
@@ -1409,6 +1404,8 @@ Kontrolldienst IPAS
 
 Support
 
+Abteilung Operationen
+Sektion Open Source
 Intelligence (OSINT)
 Sektion Zentralstellen
 Sektion Voranalyse
@@ -1421,14 +1418,15 @@ IPAS-Verordnung
 
 –
 
-–
-
 G
 
 A
 –
 –
 A
+
+–
+–
 
 –
 –
@@ -1439,14 +1437,15 @@ Dossiers
 
 –
 
-–
-
 G
 
 A
 –
 –
 A
+
+–
+–
 
 –
 –
@@ -1457,14 +1456,15 @@ Geschäfte
 
 –
 
-–
-
 G
 
 A
 –
 –
 A
+
+–
+–
 
 –
 –
@@ -1477,6 +1477,14 @@ Geschäftsinhalt
 
 G
 
+G
+
+–
+
+–
+
+–
+
 –
 
 –
@@ -1485,11 +1493,13 @@ G
 
 G
 
-Kategorie Interpol
-Geschäfte
+G
 
 Stämme
 
+Geschäfte
+
+Kategorie Interpol
 Dossiers
 
 Kategorie AFIS
@@ -1516,9 +1526,15 @@ Sektion Auslieferung
 
 BJ
 
+Kommissariat Sicherheit
+ausländische Besucher
+und Luftfahrt
+
 Dienst
 
 Polizeikoordination und Dienstleistungen
+
+–
 
 –
 
@@ -1530,7 +1546,11 @@ Dossiers
 
 –
 
+–
+
 Geschäfte
+
+–
 
 –
 
