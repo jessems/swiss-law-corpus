@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Concordato intercantonale del 23 ottobre 1998 concernente l'eliminazione degli ostacoli tecnici al commercio (CIOTC)"
 short: "CIOTC"
 lang: "it"
-version: "2003-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031104-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ al commercio
 946.513
 
 (CIOTC)
-del 23 ottobre 1998 (Stato 4 novembre 2003)
+del 23 ottobre 1998 (Stato 1° giugno 2004)
 
 Sezione 1: Disposizioni generali
 Art. 1
@@ -274,7 +274,6 @@ membri, mediante pubblicazione della loro adesione nel medesimo organo.
 Adottato dalla Conferenza dei Governi cantonali a Berna il 23 ottobre 1998.
 
 Adesioni
-(Stato 04 novembre 2003)
 Cantoni
 
 Data dell’adesione
@@ -301,6 +300,7 @@ Grigioni
 Argovia
 Turgovia
 Ticino
+Vaud
 Vallese
 Neuchâtel
 Ginevra
@@ -326,6 +326,7 @@ Giura
 27.06.2000
 02.03.2003
 05.11.2001
+01.05.2004
 10.07.2003
 07.01.2003
 25.07.2001
@@ -351,19 +352,22 @@ Giura
 04.02.2003
 08.04.20037
 04.02.2003
-28.10.20038
-08.04.20039
+01.06.20048
+28.10.20039
+08.04.200310
 04.02.2003
-04.11.2003 10
+04.11.200311
 
 6
 7
 8
 9
 10
+11
 
 RU 2003 786 1270
 RU 2003 625
+RU 2004 2733
 RU 2003 3773
 RU 2003 625
 RU 2003 3885
