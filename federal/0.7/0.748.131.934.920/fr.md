@@ -5,7 +5,7 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225"
 title: "Échange de notes des 12/29 février 1996 constituant l'avenant n<sup>o</sup> 3 de l'annexe II (cahier des charges) de la convention franco-suisse du 4 juillet 1949 relative à la construction et à l'exploitation de l'aéroport de Bâle-Mulhouse à Blotzheim"
 lang: "fr"
 version: "1996-02-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225/19960228/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1225_1225_1225-19960228-fr-xml-6.xml"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225/19960229/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1225_1225_1225-19960229-fr-xml.xml"
 format: "akn"
 ---
 
