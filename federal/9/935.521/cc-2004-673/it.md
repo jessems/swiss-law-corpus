@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Ordinanza del 24 settembre 2004 sul gioco d'azzardo e le case da gioco (Ordinanza sulle case da gioco, OCG)"
 short: "OCG"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20040101-it-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20041101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
