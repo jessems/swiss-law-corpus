@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Ordonnance du 26 novembre 2003 relative à la déclaration de produits agricoles issus de modes de production interdits en Suisse (Ordonnance agricole sur la déclaration, OAgrD)"
 short: "OAgrD"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de modes de production interdits en Suisse
 916.51
 
 (Ordonnance agricole sur la déclaration, OAgrD)
-du 26 novembre 2003 (Etat le 22 décembre 2003)
+du 26 novembre 2003 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 1, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -94,7 +94,8 @@ Déclaration obligatoire
 1 Les produits et les préparations importés visés à l’art. 1 doivent être déclarés
 
 conformément aux art. 3 à 5, lorsqu’ils sont remis au consommateur final, à moins
-que le vendeur puisse prouver qu’ils ne sont pas issus d’un mode de production interdit en Suisse.
+que le vendeur puisse prouver qu’ils ne sont pas issus d’un mode de production
+interdit en Suisse.
 2 Est également assujettie à la déclaration obligatoire la remise de produits ou de
 
 préparations dans des établissements communautaires tels que les cafés-restaurants,
@@ -188,7 +189,8 @@ Liste des pays
 
 1 L’Office fédéral de l’agriculture (office) établit la liste des pays où l’interdiction
 
-légale des modes de production est équivalente à celle de la Suisse (art. 2, al. 3), interdiction accompagnée d’un programme de surveillance.
+légale des modes de production est équivalente à celle de la Suisse (art. 2, al. 3),
+interdiction accompagnée d’un programme de surveillance.
 2 Un pays est inscrit sur cette liste à sa demande. La demande doit être accompagnée
 
 de toute la documentation nécessaire.
@@ -208,21 +210,19 @@ RS 817.02
 3
 
 916.51
+Art. 8
 
 Agriculture
 
-Art. 8
-
-Preuve de l’équivalence des interdictions concernant le mode de production, sur la base de directives de production
+Preuve de l’équivalence des interdictions concernant le mode
+de production, sur la base de directives de production
 
 1 La preuve de l’équivalence des interdictions concernant le mode de production, sur
 
 la base de directives de production, est fournie si:
-a.
-
-l’importateur dispose d’une décision exécutoire visée à l’art. 9, al. 3, laquelle
-reconnaît l’interdiction d’un mode de production comme équivalente;
-
+a.7 l’importateur dispose d’une décision exécutoire visée à l’art. 9, al. 3, laquelle
+reconnaît l’équivalence d’une directive de production relevant du droit privé
+quant à l’interdiction concernée d’un mode de production;
 b.
 
 toute marchandise importée est accompagnée de l’attestation délivrée par
@@ -231,7 +231,7 @@ l’organisme de certification; et
 c.
 
 le flux de marchandises par lot au sens de l’art. 27 de l’ordonnance du
-1er mars 1995 sur les denrées alimentaires7 est traçable.
+1er mars 1995 sur les denrées alimentaires8 est traçable.
 
 2 L’attestation de l’organisme de certification doit contenir notamment le nom des
 
@@ -250,14 +250,11 @@ elles contiennent une interdiction d’un mode de production qui soit équivalen
 
 b.
 
-le respect des directives de production est garanti par le programme de
-certification d’un organisme de certification à l’échelon de la production;
+le respect des directives de production est garanti par le programme de certification d’un organisme de certification à l’échelon de la production;
 
 c.
 
-un organisme de certification contrôle la séparation des flux de
-marchandises aux échelons de la transformation et de la commercialisation;
-et
+un organisme de certification contrôle la séparation des flux de marchandises aux échelons de la transformation et de la commercialisation; et
 
 d.
 
@@ -276,9 +273,12 @@ d’une reconsidération ou d’une révocation.
 nouvelle demande.
 
 7
+8
 
 4
 
+Nouvelle teneur selon le ch. I de l'O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4927).
 RS 817.02
 
 Ordonnance agricole sur la déclaration
@@ -289,10 +289,10 @@ Art. 10
 
 Publication
 
-1 L’office établit périodiquement une liste des produits qui ne sont pas assujettis à la
+1 L’office établit périodiquement une liste des produits qui, en vertu de la reconnais-
 
-déclaration obligatoire, car issus de lignes de production prévoyant des interdictions
-concernant le mode de production, équivalentes à celles en vigueur en Suisse.
+sance des directives de production relevant du droit privé, sont reconnus comme
+équivalents quant à l’interdiction d’un mode de production.9
 2 Cette liste mentionne notamment l’importateur, le produit, le pays de production de
 la matière première et l’entreprise de production.
 3 L’office est libre de choisir la forme de la publication.
@@ -304,7 +304,7 @@ Organismes de certification
 Pour le domaine spécifique concerné, les organismes de certification doivent être:
 a.
 
-accrédités en Suisse en vertu de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation8;
+accrédités en Suisse en vertu de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation10;
 
 b.
 
@@ -330,9 +330,10 @@ de certification doivent satisfaire
 
 Les organismes de certification doivent:
 
-8
 9
 10
+11
+12
 
 a.
 
@@ -347,9 +348,11 @@ personnes doivent connaître la législation suisse pertinente;
 
 c.
 
-garantir que les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données9 et celles de l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données10 sont observées;
+garantir que les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données11 et celles de l’ordonnance du 14 juin 1993 relative à la loi
+fédérale sur la protection des données12 sont observées;
 
+Nouvelle teneur selon le ch. I de l'O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4927).
 RS 946.512
 RS 235.1
 RS 235.11
@@ -386,7 +389,7 @@ Art. 15
 Abrogation du droit en vigueur
 
 L’ordonnance du 3 novembre 1999 relative à la déclaration de produits agricoles
-issus de modes de production interdits en Suisse11 est abrogée.
+issus de modes de production interdits en Suisse13 est abrogée.
 Art. 16
 
 Dispositions transitoires
@@ -405,7 +408,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-11
+13
 
 6
 

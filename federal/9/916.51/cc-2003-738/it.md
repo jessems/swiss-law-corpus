@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Ordinanza del 26 novembre 2003 concernente la dichiarazione di prodotti agricoli ottenuti mediante metodi vietati in Svizzera (Ordinanza sulle dichiarazioni agricole, ODAgr)"
 short: "ODAgr"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ ottenuti mediante metodi vietati in Svizzera
 916.51
 
 (Ordinanza sulle dichiarazioni agricole, ODAgr)
-del 26 novembre 2003 (Stato 22 dicembre 2003)
+del 26 novembre 2003 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 1 e 177 delle legge federale del 29 aprile 19981
@@ -30,10 +30,9 @@ Art. 1
 
 a.
 
-carne ai sensi dell’articolo 118 dell’ordinanza del 1° marzo 19952 sulle
-derrate alimentari di animali della specie equina, bovina, ovina, caprina e
-suina (senza i cinghiali), di conigli domestici, di volatili domestici (senza le
-galline ovaiole) e di selvaggina d’allevamento biungulata;
+carne ai sensi dell’articolo 118 dell’ordinanza del 1° marzo 19952 sulle derrate alimentari di animali della specie equina, bovina, ovina, caprina e suina
+(senza i cinghiali), di conigli domestici, di volatili domestici (senza le galline
+ovaiole) e di selvaggina d’allevamento biungulata;
 
 b.
 
@@ -87,7 +86,7 @@ Obbligo di dichiarazione
 
 1 I prodotti e le preparazioni importati di cui all’articolo 1 devono essere dichiarati
 
-conformemente agli articoli 3-5 all’atto della consegna ai consumatori finali, eccetto
+conformemente agli articoli 3–5 all’atto della consegna ai consumatori finali, eccetto
 che il venditore possa provare che il prodotto o la preparazione non è stato ottenuto
 mediante metodi di produzione vietati in Svizzera.
 2 Sottostà parimenti all’obbligo di dichiarazione la consegna di prodotti e prepara-
@@ -125,8 +124,7 @@ Art. 4
 
 Dichiarazione delle uova
 
-Le uova e le loro preparazioni devono essere dichiarate mediante la menzione
-«proveniente da allevamento in batteria non autorizzato in Svizzera».
+Le uova e le loro preparazioni devono essere dichiarate mediante la menzione «proveniente da allevamento in batteria non autorizzato in Svizzera».
 
 3
 4
@@ -149,9 +147,8 @@ Forma della dichiarazione
 nanza del 1° marzo 19955 sulle derrate alimentari.
 2 In caso di prodotti agricoli, prodotti carnei e preparazioni preimballati, la dichiara-
 
-zione deve essere apposta su ogni imballaggio o etichetta. In caso di prodotti e
-preparazioni non imballati, la dichiarazione deve essere esposta dove tali prodotti
-sono offerti.
+zione deve essere apposta su ogni imballaggio o etichetta. In caso di prodotti e preparazioni non imballati, la dichiarazione deve essere esposta dove tali prodotti sono
+offerti.
 3 Nelle strutture come gli esercizi pubblici, gli ospedali o gli impianti di ristorazione
 collettiva, la dichiarazione deve di norma avvenire per scritto. In caso di difficoltà
 temporanea e a breve scadenza nell’approvvigionamento di un prodotto agricolo, di
@@ -174,8 +171,7 @@ metodo di produzione della materia prima corrispondente; ed
 b.
 
 è possibile ricostruire completamente il flusso delle merci mediante le partite
-ai sensi dell’articolo 27 dell’ordinanza del 1° marzo 19956 sulle derrate
-alimentari.
+ai sensi dell’articolo 27 dell’ordinanza del 1° marzo 19956 sulle derrate alimentari.
 
 Art. 7
 
@@ -183,8 +179,7 @@ Elenco dei Paesi
 
 1 L’Ufficio federale dell’agricoltura (Ufficio federale) determina in un elenco (elen-
 
-co dei Paesi) i Paesi in cui vige per legge un divieto di metodi di produzione equivalente a quello menzionato nell’articolo 2 capoverso 1 e che dispongono di un
-programma di vigilanza.
+co dei Paesi) i Paesi in cui vige per legge un divieto di metodi di produzione equivalente a quello menzionato nell’articolo 2 capoverso 1 e che dispongono di un programma di vigilanza.
 2 Un Paese è ammesso nell’elenco dei Paesi su domanda. Alla domanda devono
 
 essere allegati tutti i documenti necessari.
@@ -205,22 +200,17 @@ RS 817.02
 3
 
 916.51
+Art. 8
 
 Agricoltura
-
-Art. 8
 
 Prova dell’equivalenza di divieti di metodi di produzione
 in base alle direttive di produzione
 
 1 La prova dell’equivalenza di un divieto di metodi di produzione è fornita se:
 
-a.
-
-l’importatore dispone di una decisione secondo l’articolo 9 capoverso 3
-passata in giudicato che riconosce l’equivalenza del divieto di un metodo di
-produzione;
-
+a.7 l’importatore dispone di una decisione secondo l’articolo 9 capoverso 3 passata in giudicato che riconosce una direttiva di produzione di diritto privato
+come equivalente al rispettivo divieto di un metodo di produzione;
 b.
 
 ogni spedizione di merci importate è accompagnata da un certificato rilasciato in originale dall’ente di certificazione; e
@@ -228,8 +218,7 @@ ogni spedizione di merci importate è accompagnata da un certificato rilasciato 
 c.
 
 è possibile ricostruire completamente il flusso delle merci mediante le partite
-ai sensi dell’articolo 27 dell’ordinanza del 1° marzo 19957 sulle derrate
-alimentari.
+ai sensi dell’articolo 27 dell’ordinanza del 1° marzo 19958 sulle derrate alimentari.
 
 2 Il
 
@@ -260,9 +249,7 @@ fase di trasformazione sia nella fase di commercializzazione; e
 
 d.
 
-un ente di certificazione ha emesso una dichiarazione di equivalenza; il
-rapporto secondo l’articolo 13 lettera d costituisce il fondamento della
-dichiarazione di equivalenza.
+un ente di certificazione ha emesso una dichiarazione di equivalenza; il rapporto secondo l’articolo 13 lettera d costituisce il fondamento della dichiarazione di equivalenza.
 
 2 La domanda di riconoscimento di una direttiva di produzione è presentata dall’im-
 
@@ -274,9 +261,12 @@ riesame e la revoca.
 5 Scaduta la validità della decisione occorre presentare una nuova domanda.
 
 7
+8
 
 4
 
+Nuovo testo giusta il n. I dell'O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4927).
 RS 817.02
 
 Dichiarazioni agricole
@@ -287,10 +277,10 @@ Art. 10
 
 Pubblicazione
 
-1 L’Ufficio federale allestisce periodicamente un elenco dei prodotti che, considerata
+1 L’Ufficio federale allestisce periodicamente un elenco dei prodotti riconosciuti
 
-la loro provenienza da linee di produzione che prevedono divieti equivalenti di
-metodi di produzione, non sottostanno all’obbligo di dichiarazione.
+sulla base del riconoscimento delle direttive di produzione di diritto privato come
+equivalenti al divieto di un metodo di produzione.9
 2 L’elenco menziona in particolare l’importatore, il prodotto, il Paese di produzione
 
 della materia prima e l’azienda produttrice.
@@ -303,7 +293,7 @@ Enti di certificazione
 Per il settore specifico interessato, gli enti di certificazione devono essere:
 a.
 
-accreditati in Svizzera in base all’ordinanza del 17 giugno 19968 sull’accreditamento e sulla designazione;
+accreditati in Svizzera in base all’ordinanza del 17 giugno 199610 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -318,19 +308,19 @@ Art. 12
 
 Enti di certificazione esteri
 
-Considerando i requisiti stabiliti a livello internazionale e sentito l’organismo
-svizzero di accreditamento, l’Ufficio federale riconosce gli enti di certificazione
-esteri che provano di possedere una qualificazione equivalente a quella richiesta in
-Svizzera. Devono provare in particolare di conoscere la legislazione svizzera richiesta in materia.
+Considerando i requisiti stabiliti a livello internazionale e sentito l’organismo svizzero di accreditamento, l’Ufficio federale riconosce gli enti di certificazione esteri
+che provano di possedere una qualificazione equivalente a quella richiesta in Svizzera. Devono provare in particolare di conoscere la legislazione svizzera richiesta in
+materia.
 Art. 13
 
 Ulteriori requisiti posti agli enti di certificazione
 
 Gli enti di certificazione devono:
 
-8
 9
 10
+11
+12
 
 a.
 
@@ -344,10 +334,11 @@ della legislazione svizzera in materia;
 
 c.
 
-garantire che siano rispettate le disposizioni della legge federale del
-19 giugno 19929 sulla protezione dei dati nonché l’ordinanza del
-14 giugno 199310 sulla protezione dei dati;
+garantire che siano rispettate le disposizioni della legge federale del 19 giugno 199211 sulla protezione dei dati nonché l’ordinanza del 14 giugno
+199312 sulla protezione dei dati;
 
+Nuovo testo giusta il n. I dell'O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4927).
 RS 946.512
 RS 235.1
 RS 235.11
@@ -374,14 +365,12 @@ Art. 14
 
 Esecuzione
 
-Le autorità cantonali preposte al controllo delle derrate alimentari applicano la
-presente ordinanza secondo la legislazione sulle derrate alimentari, sempre che il
-compito non sia stato affidato all’Ufficio federale.
+Le autorità cantonali preposte al controllo delle derrate alimentari applicano la presente ordinanza secondo la legislazione sulle derrate alimentari, sempre che il compito non sia stato affidato all’Ufficio federale.
 Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 3 novembre 199911 concernente la dichiarazione di prodotti agricoli
+L’ordinanza del 3 novembre 199913 concernente la dichiarazione di prodotti agricoli
 ottenuti mediante metodi vietati in Svizzera è abrogata.
 Art. 16
 
@@ -404,7 +393,7 @@ Entrata in vigore
 
 La presente modifica entra in vigore il 1° gennaio 2004.
 
-11
+13
 
 6
 
