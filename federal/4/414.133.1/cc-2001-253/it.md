@@ -4,19 +4,19 @@ sr: "414.133.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/253"
 title: "Ordinanza del 16 dicembre 2000 sul dottorato conferito dal Politecnico federale di Zurigo (Ordinanza sul dottorato del PF di Zurigo)"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20030101-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.133.1
 Ordinanza
 sul dottorato conferito dal Politecnico federale di Zurigo
-(Ordinanza sul dottorato del PFZ)
-del 16 dicembre 2000 (Stato 28 gennaio 2003)
+(Ordinanza sul dottorato del PF di Zurigo1)
+del 16 dicembre 2000 (Stato 29 giugno 2004)
 
 La Direzione del Politecnico federale di Zurigo,
-visto l’articolo 28 capoverso 4 lettera a della legge del 4 ottobre 19911 sui PF,
+visto l’articolo 28 capoverso 4 lettera a della legge del 4 ottobre 19912 sui PF,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -25,57 +25,61 @@ Art. 1
 Ambito di applicazione
 
 La presente ordinanza determina le condizioni, la procedura e le autorità competenti
-per il conferimento del dottorato da parte del Politecnico federale di Zurigo (PFZ).
+per il conferimento del dottorato da parte del Politecnico federale di Zurigo (PF di
+Zurigo).
 Art. 2
 
 Dottorati
 
-1 Il PFZ conferisce:
+1 Il PF di Zurigo conferisce:
 
 a.
 
-dottorati ordinari che attestano l’idoneità a dedicarsi a lavori di ricerca
-scientifica di alto livello in base a un lavoro personale e originale;
+dottorati ordinari che attestano l’idoneità a dedicarsi a lavori di ricerca scientifica di alto livello in base a un lavoro personale e originale;
 
 b.
 
 dottorati onorari quale riconoscimento a persone che hanno reso eminenti
 servizi alla scienza.
 
-2 Il PFZ pubblica i nomi delle persone a cui conferisce il titolo di dottore.
+2 Il PF di Zurigo pubblica i nomi delle persone a cui conferisce il titolo di dottore.
 
-Art. 32
+Art. 33
 
 Titoli di dottore
 
-1 Il PFZ conferisce il seguente titolo di dottore: «dottore in scienze (dr. sc. ETH Zu-
+1 Il PF di Zurigo conferisce il seguente titolo di dottore: «dottore in scienze (dr. sc.
 
-rigo)».
+ETH Zurigo)».
 2 I dottori onorari ricevono il titolo menzionato nel capoverso 1; è aggiunta la men-
 
 zione «a titolo onorario» o «honoris causa».
 
 RU 2001 1665
 1
-RS 414.110
+Nuova espr. giusta il n. I dell’O della Direzione del PF di Zurigo del 18 mag. 2004
+(RU 2004 2963). Di detta modifica é stato tenuto conto in tutto il presente testo.
 2
-Nuovo testo giusta il n. I dell’O della Direzione del PFZ, del 3 dic. 2002 (RU 2003 209).
+RS 414.110
+3
+Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo, del 3 dic. 2002
+(RU 2003 209).
 
 1
 
 414.133.1
-
 Art. 4
 
 Scuola universitaria
 
 Dottorato pluridisciplinare
 
-1 Il PFZ offre la possibilità di preparare un dottorato in una sola disciplina o un
+1 Il PF di Zurigo offre la possibilità di preparare un dottorato in una sola disciplina o
 
-dottorato pluridisciplinare.
+un dottorato pluridisciplinare.
 2 Su proposta del Comitato di dottorato del dipartimento responsabile, il rettore
-determina quale dei titoli di cui all’articolo 3 capoverso 1 debba essere conferito.3
+
+determina quale dei titoli di cui all’articolo 3 capoverso 1 debba essere conferito.4
 3 Il dipartimento in cui è iscritto il candidato è responsabile dell’intera procedura
 
 decisionale.
@@ -101,7 +105,7 @@ a.
 
 i titolari di un diploma conferito da un PF, i titolari del diploma federale di
 farmacista, come pure i titolari di un diploma finale in scienze dell’ingegneria o naturali conferito da un’università svizzera ai sensi dell’articolo 11
-capoverso 1 della legge dell’8 ottobre 19994 sull’aiuto alle università o da
+capoverso 1 della legge dell’8 ottobre 19995 sull’aiuto alle università o da
 una scuola superiore con cui sia stata conclusa una convenzione a tal riguardo;
 
 b.
@@ -112,7 +116,7 @@ studi;
 
 c.
 
-i titolari di un altro diploma universitario riconosciuto dal PFZ;
+i titolari di un altro diploma universitario riconosciuto dal PF di Zurigo;
 
 d.
 
@@ -122,24 +126,27 @@ Art. 7
 
 Condizioni
 
-1 Le persone interessate devono proporre la loro candidatura a un professore nomi-
+1 Le persone interessate devono proporre la loro candidatura a un professore ai sensi
 
-nato oppure a un professore titolare o a un libero docente impiegati principalmente
-al PFZ. L’apertura della procedura di ammissione presuppone l’impegno scritto
-dell’insegnante di dirigere il lavoro di dottorato. Le persone che assumono tale
-compito sono designate in seguito «direttore di tesi».
-3
+dell’articolo 1, capoverso 1, dell’ordinanza sui professori dei PF del 18 settembre
+20036 oppure a un professore titolare o a un libero docente impiegati principalmente
 4
+5
+6
 
 2
 
-Il presente capoverso è attualmente privo d'oggetto.
+Il presente cap. è attualmente privo d’oggetto.
 RS 414.20
+RS 172.220.113.40
 
-Dottorato conferito dal PFZ
+Dottorato conferito dal PF di Zurigo
 
 414.133.1
 
+al PF di Zurigo o a un professore borsista FNS7.8 L’apertura della procedura di
+ammissione presuppone l’impegno scritto dell’insegnante di dirigere il lavoro di
+dottorato. Le persone che assumono tale compito sono designate in seguito «direttore di tesi».
 2 Nel caso di un dottorato pluridisciplinare, l’apertura della procedura d’ammissione
 
 è subordinata all’impegno scritto dell’insegnante e di un correlatore di assumere la
@@ -152,7 +159,9 @@ Candidatura
 1 I richiedenti presentano una domanda scritta al rettorato. Quest’ultimo determina
 
 gli allegati necessari e trasmette, insieme con il suo parere, la candidatura al dipartimento indicato dal direttore di tesi.
-2 Il Comitato di dottorato esamina le candidature e formula le sue proposte all’intenzione del capo di dipartimento, dopo aver consultato il direttore di tesi.
+2 Il Comitato di dottorato esamina le candidature e formula le sue proposte all’inten-
+
+zione del capo di dipartimento, dopo aver consultato il direttore di tesi.
 3 Il capo di dipartimento propone al rettore di approvare o di respingere la candida-
 
 tura.
@@ -163,6 +172,7 @@ sua proposta le conclusioni degli altri dipartimenti interessati.
 5 Le candidature delle persone menzionate nell’articolo 6 lettera a sono ammesse
 senza ulteriori condizioni.
 6 Le candidature delle persone menzionate nell’articolo 6 lettera b sono, di regola,
+
 ammesse senza ulteriori condizioni.
 7 Per quanto concerne le candidature delle persone menzionate nell’articolo 6 lette-
 
@@ -179,6 +189,19 @@ Immatricolazione e iscrizione
 Se la candidatura è accettata, i richiedenti possono immatricolarsi e iscriversi al
 dottorato.
 
+7
+8
+
+Cattedra finanziata dal Fondo Nazionale Svizzero.
+Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 18 mag. 2004
+(RU 2004 2963 3189).
+
+3
+
+414.133.1
+
+Scuola universitaria
+
 Sezione 2: Ammissione alla tesi
 Art. 10
 
@@ -192,17 +215,10 @@ obblighi che ad essi incombono.
 
 essere terminata, di regola, entro un termine di tre anni dall’ammissione alla tesi.
 3 Il piano di ricerca viene presentato al Comitato di dottorato.
-
-3
-
-414.133.1
-
-Scuola universitaria
-
 4 Il piano di ricerca deve essere elaborato, di regola, entro sei mesi dall’iscrizione e,
+
 di regola, entro dodici mesi se l’iscrizione è stata subordinata a condizioni ulteriori.
 Una proroga di tali termini soggiace all’approvazione del Comitato di dottorato.
-
 Art. 11
 
 Condizioni d’ammissione ulteriori
@@ -212,9 +228,9 @@ Condizioni d’ammissione ulteriori
 caso, un termine non superiore, di regola, a un anno.
 2 Il rettorato determina se sono state adempiute le condizioni ulteriori.
 3 I candidati che non hanno superato gli esami loro imposi a titolo di condizioni
+
 ulteriori, possono, con l’accordo del direttore di tesi, ripeterli una volta entro il
 termine di sei mesi.
-
 Art. 12
 
 Decisione d’ammissione
@@ -233,7 +249,9 @@ se sono state adempiute le condizioni ulteriori d’ammissione.
 
 dipartimenti possono fissare ulteriori condizioni generali d’ammissione, se
 approvate dal rettore.
+
 3 Il rettore decide, su proposta del capo del dipartimento, circa l’ammissione alla
+
 preparazione della tesi.
 
 Sezione 3: Tesi di dottorato
@@ -243,30 +261,35 @@ Soggetto della tesi
 
 1 Il soggetto della tesi dev’essere tratto in modo preponderante da un ambito d’inse-
 
-gnamento o di ricerca del PFZ e può essere pluridisciplinare.
-2 Le tesi pluridisciplinari devono essere strettamente connesse con le scienze tecniche, le scienze naturali, la matematica o l’architettura.
+gnamento o di ricerca del PF di Zurigo e può essere pluridisciplinare.
+2 Le tesi pluridisciplinari devono essere strettamente connesse con le scienze tecni-
+
+che, le scienze naturali, la matematica o l’architettura.
+
+4
+
+Dottorato conferito dal PF di Zurigo
 
 Art. 14
 
+414.133.1
+
 Direzione della tesi e assistenza
 
-1 I lavori sono diretti, di regola, da un professore nominato del PFZ.
-2 Liberi docenti e professori titolari impiegati in via principale al PFZ possono
-anch’essi dirigere lavori di tesi, ma abbisognano al riguardo dell’autorizzazione del
-capo di dipartimento interessato.
+1 I lavori sono diretti, di regola, da un professore ai sensi dell’articolo 1, capover-
+
+so 1, dell’ordinanza sui professori dei PF del 18 settembre 20039 o da un professore
+borsista FNS10.11
+2 Liberi docenti e professori titolari impiegati in via principale al PF di Zurigo pos-
+
+sono anch’essi dirigere lavori di tesi, ma abbisognano al riguardo dell’autorizzazione
+del capo di dipartimento interessato.
 3 Il direttore di tesi designa, ove occorra, una o più persone incaricate di assistere i
 
 candidati.
 4 Su proposta del direttore di tesi, il Comitato di dottorato designa, di regola, al più
 
 tardi un anno prima della conclusione prevista della tesi, un correlatore, e ne
-
-4
-
-Dottorato conferito dal PFZ
-
-414.133.1
-
 informa il rettore. Durante la preparazione della tesi possono essere designati
 ulteriori periti.
 5 Il candidato presenta ogni anno, se da lui desiderato o se richiesto dal direttore di
@@ -277,9 +300,9 @@ Art. 15
 
 Realizzazione della tesi
 
-1 Di regola, la tesi dev’essere realizzata nel PFZ o in uno istituto di ricerca del set-
+1 Di regola, la tesi dev’essere realizzata nel PF di Zurigo o in uno istituto di ricerca
 
-tore dei PF.
+del settore dei PF.
 2 Se la realizzazione lo esige e le condizioni necessarie sono adempiute, i lavori pos-
 
 sono aver luogo, in parte o interamente, fuori del settore dei PF. Tale deroga va
@@ -299,7 +322,22 @@ Incapacità del direttore di tesi di adempiere la propria funzione
 
 Se il direttore di tesi diviene incapace di adempiere la propria funzione, il capo di
 dipartimento provvede, nella misura del possibile, affinché il candidato possa proseguire la tesi.
+
+9
+10
+11
+
+RS 172.220.113.40
+Cattedra finanziata dal Fondo Nazionale Svizzero.
+Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 18 mag. 2004
+(RU 2004 2963 3189).
+
+5
+
+414.133.1
 Art. 18
+
+Scuola universitaria
 
 Lingua
 
@@ -320,33 +358,32 @@ Scopo
 
 Gli studi di dottorato devono garantire ai candidati di perfezionarsi nell’ambito in
 cui si situa la loro tesi e in altri ambiti.
-
-5
-
-414.133.1
-
 Art. 20
-
-Scuola universitaria
 
 Esigenze
 
 1 Le attività svolte a titolo di perfezionamento sono espresse in unità di credito.
-2 Un credito corrisponde all’attività necessaria per seguire un insegnamento di
+2 Un
+
+credito corrisponde all’attività necessaria per seguire un insegnamento di
 un’ora per settimana durante un semestre. Il credito è accordato soltanto se siano
 provate prestazioni proprie del candidato.
+
 3 I candidati devono dimostrare d’aver conseguito almeno dodici crediti. Per coloro
+
 che terminano la tesi in meno di tre anni, il numero necessario di crediti viene
 ridotto in proporzione.
 4 Almeno un terzo dei crediti richiesti dev’essere conseguito in ambiti diversi da
+
 quello in cui si situa la tesi.
 5 Ove la tesi sia realizzata fuori del settore dei PF, il capo di dipartimento determina,
+
 su proposta del direttore di tesi, le esigenze degli studi di dottorato.
 6 Su proposta del direttore di tesi, il capo di dipartimento decide sul computo delle
-prestazioni fornite dai candidati fuori del programma d’insegnamento degli studi di
-dottorato. La partecipazione attiva in seno ad organi o gruppi di lavoro del PFZ può
-essere computata.
 
+prestazioni fornite dai candidati fuori del programma d’insegnamento degli studi di
+dottorato. La partecipazione attiva in seno ad organi o gruppi di lavoro del PF di
+Zurigo può essere computata.
 Art. 21
 
 Programmi d’insegnamento
@@ -357,7 +394,14 @@ nano il loro programma d’insegnamento per gli studi di dottorato e lo pubblica
 2 I dipartimenti strutturano il loro insegnamento per gli studi di dottorato in unità di
 
 credito.
+
+6
+
+Dottorato conferito dal PF di Zurigo
+
 Art. 22
+
+414.133.1
 
 Disposizioni dettagliate
 
@@ -371,8 +415,6 @@ Commissione esaminatrice
 
 1 La commissione esaminatrice comprende:
 
-6
-
 a.
 
 un presidente designato dal capo di dipartimento in cui è iscritto il candidato;
@@ -385,10 +427,6 @@ c.
 
 i correlatori, tra cui le persone incaricate di seguire i lavori di tesi;
 
-Dottorato conferito dal PFZ
-
-414.133.1
-
 d.
 
 una persona indipendente, in qualità di perito, ove esista un rapporto di
@@ -399,8 +437,9 @@ e.
 inoltre, quando si tratti di una tesi pluridisciplinare, i capi degli ulteriori
 dipartimenti interessati o i loro supplenti.
 
-2 Almeno uno dei relatori o dei correlatori dev’essere professore nominato del PFZ.
+2 Almeno uno dei relatori o dei correlatori dev’essere professore nominato del PF di
 
+Zurigo.
 Art. 24
 
 Esame di dottorato
@@ -412,9 +451,9 @@ ha luogo davanti alla commissione esaminatrice.
 2 La conferenza di dipartimento determina in quale misura l’esame è accessibile al
 
 pubblico.
-3 L’esame ha luogo al più tardi dopo sei anni dall’immatricolazione del candidato.
+3 L’esame ha luogo al più tardi dopo sei anni dall’immatricolazione del candidato. In
 
-In casi eccezionali, il rettore può accordare una proroga del termine, su domanda del
+casi eccezionali, il rettore può accordare una proroga del termine, su domanda del
 dipartimento.
 Art. 25
 
@@ -425,10 +464,16 @@ Valutazione della tesi e dell’esame orale
 esprimono il proprio parere sulla tesi e lo trasmettono al dipartimento prima
 dell’esame.
 2 La commissione esaminatrice valuta sia la tesi di dottorato che l’esame orale e
+
 decide se le due prove siano state superate o no; essa trasmette un rapporto alle
 conferenze di dipartimento interessate.
 
+7
+
+414.133.1
 Art. 26
+
+Scuola universitaria
 
 Conferimento del diploma di dottore
 
@@ -452,14 +497,7 @@ possono ripetere tale esame una volta, entro il termine di sei mesi. Se la tesi 
 rifiutata, il candidato può rimaneggiarla una volta. Il capo di dipartimento fissa,
 d’accordo con il direttore di tesi, il termine entro il quale dev’essere presentata la
 nuova versione.
-
-7
-
-414.133.1
-
 Art. 28
-
-Scuola universitaria
 
 Diploma di dottore
 
@@ -469,9 +507,9 @@ a.
 
 il nome del diplomato;
 
-b.
+b.12
 
-il titolo di dottore;5
+il titolo di dottore;
 
 c.
 
@@ -479,11 +517,12 @@ le firme del rettore e del capo di dipartimento;
 
 d.
 
-il sigillo del PFZ.
+il sigillo del PF di Zurigo.
 
-2 Il diploma di dottore è rilasciato a nome del PFZ e conferito al suo titolare nel
+2 Il diploma di dottore è rilasciato a nome del PF di Zurigo e conferito al suo titolare
 
-corso della prima cerimonia di dottorato successiva alla consegna del numero richiesto di esemplari della tesi.
+nel corso della prima cerimonia di dottorato successiva alla consegna del numero
+richiesto di esemplari della tesi.
 Art. 29
 
 Diritto di portare il titolo di dottore
@@ -496,6 +535,17 @@ Tassa
 
 Per il dottorato ordinario è prelevata una tassa.
 
+12
+
+8
+
+Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo, del 3 dic. 2002
+(RU 2003 209).
+
+Dottorato conferito dal PF di Zurigo
+
+414.133.1
+
 Capitolo 3: Diritti immateriali
 Art. 31
 
@@ -506,9 +556,10 @@ Diritti d’autore
 
 conferenza di studio.
 3 I contratti conclusi con terzi, quali i contratti di ricerca, non possono contenere
+
 clausole che differiscano indebitamente la pubblicazione della tesi o che addirittura
 la escludano.
-4 Il PFZ può consegnare riassunti o copie di tesi a enti scientifici o pubblici.
+4 Il PF di Zurigo può consegnare riassunti o copie di tesi a enti scientifici o pubblici.
 
 Art. 32
 
@@ -517,23 +568,13 @@ Invenzioni
 I diritti in materia d’invenzione nel quadro della tesi soggiacciono alle disposizioni
 concernenti il rapporto di servizio se l’invenzione è stata fatta durante il servizio.
 
-5
-
-8
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFZ, del 3 dic. 2002 (RU 2003 209).
-
-Dottorato conferito dal PFZ
-
-414.133.1
-
 Capitolo 4: Dottorato onorario
 Art. 33
-1 Il PFZ conferisce il dottorato onorario su proposta unanime dei professori ordinari
-e straordinari, e dei professori assistenti di un dipartimento, se la conferenza dei capi
-di dipartimento vi abbia aderito a maggioranza semplice. Le votazioni sono segrete;
-sono consentite le astensioni.
+1 Il PF di Zurigo conferisce il dottorato onorario su proposta unanime dei professori
 
+ordinari e straordinari, e dei professori assistenti di un dipartimento, se la conferenza
+dei capi di dipartimento vi abbia aderito a maggioranza semplice. Le votazioni sono
+segrete; sono consentite le astensioni.
 2 La procedura concernente il conferimento del dottorato onorario è regolata in
 
 modo più particolareggiato in una direttiva del rettore.
@@ -547,6 +588,12 @@ Art. 34
 
 con ricorso amministrativo
 2 Autorità di ricorso è il Consiglio dei PF.
+
+9
+
+414.133.1
+
+Scuola universitaria
 
 Capitolo 6: Disposizioni finali
 Art. 35
@@ -577,7 +624,8 @@ il dottorato pluridisciplinare;
 
 f.
 
-la direzione di tesi da parte di professori che hanno lasciato il PFZ o emeriti.
+la direzione di tesi da parte di professori che hanno lasciato il PF di Zurigo o
+emeriti.
 
 2 Il rettore determina le condizioni di nomina dei direttori di tesi, dei relatori e dei
 
@@ -585,18 +633,11 @@ correlatori.
 3 Il rettore regola la consegna di copie di tesi o di riassunti di tesi a istituti scientifici
 
 e a enti pubblici.
-
-9
-
-414.133.1
-
 Art. 36
-
-Scuola universitaria
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 13 novembre 19916 sul dottorato del PFZ è abrogata.
+L’ordinanza del 13 novembre 199113 sul dottorato del PFZ è abrogata.
 Art. 37
 
 Disposizioni transitorie
@@ -607,7 +648,7 @@ Disposizioni transitorie
 in vigore le decisioni d’ammissione emanate secondo il diritto
 
 previgente.
-Art. 37a7
+Art. 37a14
 
 Disposizione transitoria della modifica del 3 dicembre 2002
 
@@ -620,10 +661,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 200l.
 
-6
-7
+13
+14
 
 10
 
 [RU 1991 2567]
-Introdotto dal n. I dell’O della Direzione del PFZ, del 3 dic. 2002 (RU 2003 209).
+Introdotto dal n. I dell’O della Direzione del PF di Zurigo, del 3 dic. 2002 (RU 2003 209).
