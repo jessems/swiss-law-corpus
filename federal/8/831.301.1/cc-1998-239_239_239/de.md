@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/239_239_239"
 title: "Verordnung vom 29. Dezember 1997 über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV)"
 short: "ELKV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/239_239_239/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-239_239_239-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/239_239_239/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-239_239_239-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Vergütung von Krankheits- und
 Behinderungskosten bei den Ergänzungsleistungen
 (ELKV)
-vom 29. Dezember 1997 (Stand am 9. Dezember 2003)
+vom 29. Dezember 1997 (Stand am 28. Dezember 2004)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 19 der Verordnung vom 15. Januar 19711 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV),
@@ -118,8 +118,8 @@ niedriger ist.
 
 2
 
-Fassung gemäss Ziff. I der V vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4299).
+Fassung gemäss Ziff. I der V vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4299).
 SR 831.30
 
 Vergütung von Krankheits- und Behinderungskosten
@@ -132,8 +132,9 @@ Art. 6
 
 Kostenbeteiligung
 
-Die Beteiligung nach Artikel 64 des Bundesgesetzes über die Krankenversicherung5
-(KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
+Die Beteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 19945 über die
+Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische
+Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
 Art. 76
 
 Versicherung mit wählbaren Franchisen
@@ -178,8 +179,8 @@ nach Artikel 6 ein angemessener Betrag für den Lebensunterhalt abgezogen.
 8
 
 SR 832.10
-Fassung gemäss Ziff. I der V vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4299).
+Fassung gemäss Ziff. I der V vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4299).
 SR 832.102
 Zu beziehen bei der SUVA, Schweizerische Unfallversicherungsanstalt, Abt. Medizinaltarife, Postfach 4358, 6002 Luzern
 
@@ -196,9 +197,10 @@ Kosten von Erholungskuren
 
 senen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder
 Spital durchgeführt wurde.
-2 Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital in An-
+2 Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital in
 
-wendung von Artikel 5 Absatz 3 Buchstabe a ELG9 begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
+Anwendung von Artikel 5 Absatz 3 Buchstabe a ELG9 begrenzt, so gilt diese
+Begrenzung sinngemäss auch für Erholungskuren.
 Art. 12
 
 Kosten bei vorübergehendem Aufenthalt in einem Heilbad
@@ -322,11 +324,11 @@ b.
 
 bei Heimaufenthalt mit EL-Berechnung nach Artikel 3b Absatz 2 ELG14.
 
-Eingefügt durch Ziff. I der V vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4299). Für Abs. 2 siehe auch die SchlB am Schluss der genannten V.
+Eingefügt durch Ziff. I der V vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4299). Für Abs. 2 siehe auch die SchlB am Schluss der genannten V.
 SR 832.102
-Eingefügt durch Ziff. I der V vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
-4299).
+Eingefügt durch Ziff. I der V vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4299).
 SR 831.30
 
 5
@@ -358,7 +360,8 @@ Anspruch
 
 Buchstabe e ELG15 Anspruch auf die Vergütung der Anschaffungskosten oder auf
 die leihweise Abgabe der im Anhang aufgeführten Hilfsmittel oder Hilfsgeräte
-(Pflegehilfsgeräte und Behandlungsgeräte). Die im Anhang mit einem Stern (*) bezeichneten Hilfsmittel und Hilfsgeräte werden nur leihweise abgegeben.
+(Pflegehilfsgeräte und Behandlungsgeräte). Die im Anhang mit einem Stern (*)
+bezeichneten Hilfsmittel und Hilfsgeräte werden nur leihweise abgegeben.
 2 Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in
 
 Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
@@ -376,20 +379,15 @@ an welche die AHV einen Kostenbeitrag geleistet hat.
 eines chirurgischen Eingriffes eingesetzt werden.
 4 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
 
-aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden. Die Pflegehilfs- und Behandlungsgeräte nach Abschnitt II des Anhanges werden nur für die Hauspflege leihweise abgegeben.
+aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden. Die Pflegehilfs- und Behandlungsgeräte nach Abschnitt II des
+Anhanges werden nur für die Hauspflege leihweise abgegeben.
 5 Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des
 
 Hilfsmittels einfach und zweckmässig ist.
 6 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchs-
 
 trainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-Art. 17
 
-Abklärung
-
-1 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder des-
-
-sen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheinigung
 15
 16
 
@@ -400,15 +398,21 @@ SR 831.135.1
 
 Vergütung von Krankheits- und Behinderungskosten
 
+Art. 17
+
 831.301.1
 
+Abklärung
+
+1 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder des-
+
+sen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheinigung
 eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 2 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes von
 
 einem von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannten Experten bescheinigt sein.
-3 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 3d Absatz
+3 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 3d Absatz 1 Buchstabe e ELG17.
 
-1 Buchstabe e ELG17.
 Art. 18
 
 Abgabe aus IV-Depots und Rücknahme
@@ -433,23 +437,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-Schlussbestimmung der Änderung vom 17. November 200320
-1 Die Kantone haben die Stelle nach Artikel 13a Absatz 2 innerhalb eines Jahres
-nach Inkrafttreten dieser Verordnungsänderung zu bezeichnen.
-2 Solange die Stelle nicht bezeichnet ist, findet Artikel 13a Absatz 2 keine Anwen-
-
-dung.
-
 17
 18
 19
-20
 
 SR 831.30
 Aufgehoben durch Ziff. I der V des EDI vom 11. Sept. 2002 (AS 2002 3728).
 [AS 1971 218, 1978 1391, 1982 1545, 1983 18, 1984 261, 1986 1208, 1988 96,
 1990 1089, 1992 286, 1993 1266, 1996 38]
-AS 2003 4299
 
 7
 
@@ -457,7 +452,26 @@ AS 2003 4299
 
 Ergänzungsleistungen zur AHV und IV
 
-Anhang21
+Schlussbestimmung der Änderung vom 17. November 200320
+1 Die Kantone haben die Stelle nach Artikel 13a Absatz 2 bis Ende Juni 2005 zu
+bezeichnen.21
+2 Solange die Stelle nicht bezeichnet ist, findet Artikel 13a Absatz 2 keine Anwen-
+
+dung.
+
+20
+21
+
+8
+
+AS 2003 4299
+Fassung gemäss Ziff. I der V des EDI vom 13. Dez. 2004 (AS 2004 5399).
+
+831.301.1
+
+Vergütung von Krankheits- und Behinderungskosten
+
+Anhang22
 (Art. 16 Abs. 1)
 
 Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte
@@ -521,18 +535,18 @@ Elektrische Schreibmaschinen
 sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche
 Schreibmaschine bedienen kann.
 
-21
-
-8
+22
 
 Bereinigt gemäss Ziff. I der V des EDI vom 16. Dez. 1999, in Kraft seit 1. Febr. 2000
 (AS 2000 81).
 
-Vergütung von Krankheits- und Behinderungskosten
+9
+
+831.301.1
 
 16.02*
 
-831.301.1
+Ergänzungsleistungen zur AHV und IV
 
 Automatische Schreibgeräte
 sofern ein Versicherter wegen Lähmung sprech- und schreibunfähig ist und
@@ -599,12 +613,6 @@ Aufzugständer (Bettgalgen)
 
 *
 
-Leihweise abzugebende Geräte
-
-9
-
-831.301.1
-
 10
 
-Ergänzungsleistungen zur AHV und IV
+Leihweise abzugebende Geräte

@@ -4,8 +4,8 @@ sr: "831.301.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/239_239_239"
 title: "Ordinanza del 29 dicembre 1997 sul rimborso delle spese di malattia e delle spese dovute all'invalidità in materia di prestazioni complementari (OMPC)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/239_239_239/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-239_239_239-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/239_239_239/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-239_239_239-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di prestazioni complementari
 831.301.1
 
 (OMPC)
-del 29 dicembre 1997 (Stato 9 dicembre 2003)
+del 29 dicembre 1997 (Stato 28 dicembre 2004)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 19 dell’ordinanza del 15 gennaio 19711 sulle prestazioni
@@ -59,6 +59,10 @@ condizioni menzionate negli articoli 2a–2d della legge federale del 19 marzo
 19652 sulle prestazioni complementari all’assicurazione per la vecchiaia, i
 superstiti e l’invalidità (LPC); e
 
+c.
+
+il termine di carenza previsto nell’articolo 2 capoverso 2 LPC era adempito.
+
 RU 1998 239
 1
 RS 831.301
@@ -68,13 +72,9 @@ RS 831.30
 1
 
 831.301.1
-c.
+Art. 33
 
 Prestazioni complementari all’AVS e AI
-
-il termine di carenza previsto nell’articolo 2 capoverso 2 LPC era adempito.
-
-Art. 33
 
 Relazione con le prestazioni di altre assicurazioni
 
@@ -113,9 +113,9 @@ rimborsate.
 
 rie durante un soggiorno fuori dalla Svizzera o se i provvedimenti sanitari indicati
 erano eseguibili solo all’estero.
-3 Le spese di balneoterapia e di soggiorni di convalescenza all’estero non sono
+3 Le spese di balneoterapia e di soggiorni di convalescenza all’estero non sono rim-
 
-rimborsate.
+borsate.
 4 Allorché un mezzo ausiliario non consegnato in prestito è acquistato all’estero è
 
 determinante il prezzo previsto in Svizzera se chiaramente inferiore.
@@ -125,7 +125,7 @@ determinante il prezzo previsto in Svizzera se chiaramente inferiore.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 17 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 17 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4299).
 RS 831.30
 
@@ -148,9 +148,8 @@ Art. 76
 Assicurazione con franchigie opzionali
 
 Se una persona opta per un’assicurazione con una franchigia più elevata ai sensi
-dell’articolo 93 dell’ordinanza del 27 giugno 19957 sull’assicurazione malattia
-(OAMal), il rimborso della partecipazione ai costi ammonta a 1000 franchi al
-massimo all’anno.
+dell’articolo 93 dell’ordinanza del 27 giugno 19957 sull’assicurazione malattia (OAMal), il rimborso della partecipazione ai costi ammonta a 1000 franchi al massimo
+all’anno.
 Art. 8
 
 Spese per trattamenti dentari
@@ -184,7 +183,7 @@ forfettaria annua di 2100 franchi.
 8
 
 RS 832.10
-Nuovo testo giusta il n. I dell'O del 17 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 17 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4299).
 RS 832.102
 Ottenibile presso l’INSAI, Divisione delle tariffe mediche, casella postale 4358,
@@ -257,7 +256,7 @@ zione sono limitate a un massimo di 25 franchi l’ora.
 4
 
 RS 831.30
-Abrogato dal n. I dell'O del 17 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4299).
+Abrogato dal n. I dell’O del 17 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4299).
 
 Rimborso delle spese
 
@@ -269,10 +268,9 @@ Spese per il personale di cura assunto direttamente
 
 1 Le spese per il personale di cura assunto direttamente sono rimborsate ai benefi-
 
-ciari di un assegno per grandi invalidi di grado medio o elevato che vivono a
-domicilio fino a concorrenza delle spese di cura e di assistenza che non possono
-essere prese in carico da un’organizzazione Spitex riconosciuta ai sensi
-dell’articolo 51 OAMal12.
+ciari di un assegno per grandi invalidi di grado medio o elevato che vivono a domicilio fino a concorrenza delle spese di cura e di assistenza che non possono essere
+prese in carico da un’organizzazione Spitex riconosciuta ai sensi dell’articolo 51
+OAMal12.
 2 Un organo designato dal cantone determina sia la parte delle cure e dell’assistenza
 
 che non può, in un caso concreto, essere presa in carico da un’organizzazione Spitex
@@ -311,8 +309,7 @@ la persona invalida vi ha soggiornato per più di cinque ore al giorno; e
 
 b.
 
-la struttura diurna è gestita da un servizio pubblico o privato di utilità
-pubblica.
+la struttura diurna è gestita da un servizio pubblico o privato di utilità pubblica.
 
 2 Le spese conteggiate sono limitate a un massimo di 45 franchi per ogni giorno che
 
@@ -332,10 +329,10 @@ b.
 
 in caso di soggiorno in un istituto con calcolo della PC ai sensi dell’articolo 3b capoverso 2 LPC14.
 
-Introdotto dal n. I dell'O del 17 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4299).
+Introdotto dal n. I dell’O del 17 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4299).
 Per il cpv. 2 vedi anche le disp. fin. di detta modificazione alla fine del presente testo.
 RS 832.102
-Introdotto dal n. I dell'O del 17 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4299).
+Introdotto dal n. I dell’O del 17 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4299).
 RS 831.30
 
 5
@@ -352,9 +349,7 @@ Spese di trasporto
 Svizzera e se sono state provocate da un’urgenza o da uno spostamento indispensabile.
 2 Sono rimborsate anche le spese comprovate di trasporto fino al luogo del tratta-
 
-mento medico più vicino. Si assumono le spese corrispondenti alle tariffe dei
-trasporti pubblici per il percorso più diretto. Se l’impedimento obbliga la persona
-assicurata a ricorrere a un altro mezzo di trasporto, le spese relative sono rimborsate.
+mento medico più vicino. Si assumono le spese corrispondenti alle tariffe dei trasporti pubblici per il percorso più diretto. Se l’impedimento obbliga la persona assicurata a ricorrere a un altro mezzo di trasporto, le spese relative sono rimborsate.
 3 Le strutture diurne ai sensi dell’articolo 14 sono parificati ai luoghi di trattamento
 
 medico ai sensi del capoverso 2.
@@ -369,10 +364,9 @@ Diritto
 ni complementari hanno diritto al rimborso delle spese d’acquisto o alla consegna in
 prestito dei mezzi ausiliari e degli apparecchi ausiliari (apparecchi di trattamento e di
 cura) elencati in allegato. I mezzi ausiliari e gli apparecchi ausiliari designati in allegato da un asterisco (*) sono consegnati solamente in prestito.
-2I
+2 I beneficiari di prestazioni complementari hanno inoltre diritto a un rimborso cor-
 
-beneficiari di prestazioni complementari hanno inoltre diritto a un rimborso
-corrispondente a un terzo del sussidio erogato dall’AVS per i mezzi ausiliari:
+rispondente a un terzo del sussidio erogato dall’AVS per i mezzi ausiliari:
 a.
 
 che figurano nell’allegato dell’ordinanza del 28 agosto 197816 sulla consegna di mezzi ausiliari da parte dell’assicurazione per la vecchiaia (OMAV);
@@ -449,23 +443,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-Disposizione finale della modificazione del 17 novembre 200320
-1 I Cantoni devono designare l’organo ai sensi dell’articolo 13a capoverso 2 entro un
-
-anno dall’entrata in vigore della modifica dell’ordinanza.
-2 Fintanto che l’organo non è ancora stato designato, l’articolo 13a capoverso 2 non
-
-è applicabile.
 17
 18
 19
-20
 
 RS 831.30
 Abrogato dal n. I dell’O del DFI dell’11 set. 2002 (RU 2002 3728).
 [RU 1971 218, 1978 1391, 1982 1545, 1983 18, 1984 261, 1986 1208, 1988 96,
 1990 1089, 1992 286, 1993 1266, 1996 38]
-RU 2003 4299
 
 7
 
@@ -473,7 +458,27 @@ RU 2003 4299
 
 Prestazioni complementari all’AVS e AI
 
-Allegato21
+Disposizione finale della modificazione del 17 novembre 200320
+1 I Cantoni devono designare l’organo ai sensi dell’articolo 13a capoverso 2 entro
+
+fine giugno 2005.21
+2 Fintanto che l’organo non è ancora stato designato, l’articolo 13a capoverso 2 non
+
+è applicabile.
+
+20
+21
+
+8
+
+RU 2003 4299
+Nuovo testo giusta il n. I dell'O del DFI del 13 dic. 2004 (RU 2004 5399).
+
+831.301.1
+
+Rimborso delle spese
+
+Allegato22
 (art. 16 cpv. 1)
 
 Lista dei mezzi ausiliari e degli apparecchi di trattamento
@@ -524,16 +529,16 @@ Mezzi ausiliari per stabilire contatti con l’ambiente
 fornite agli assicurati che, a causa di paralisi o di altre infermità degli arti
 superiori, non possono né scrivere a mano, né con una macchina per scrivere
 ordinaria
-21
-
-8
+22
 
 Aggiornato giusta il n. I dell’O del DFI del 16 dic. 1999, in vigore dal 1° feb. 2000
 (RU 2000 81).
 
-Rimborso delle spese
+9
 
 831.301.1
+
+Prestazioni complementari all’AVS e AI
 
 16.02* Macchine automatiche per scrivere
 se l’assicurato non è in grado né di parlare né di scrivere a causa di paralisi e
@@ -588,12 +593,6 @@ Potenze (collegate al letto d’ospedale)
 
 *
 
-Apparecchi consegnati in prestito
-
-9
-
-831.301.1
-
 10
 
-Prestazioni complementari all’AVS e AI
+Apparecchi consegnati in prestito
