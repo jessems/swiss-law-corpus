@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20010801-de-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20011101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20011101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 der Eidgenössischen Kommunikationskommission
 betreffend das Fernmeldegesetz
-vom 17. November 1997 (Stand am 10. Juli 2001)
+vom 17. November 1997 (Stand am 9. Oktober 2001)
 
 Die Eidgenössische Kommunikationskommission,
 gestützt auf die Artikel 5 Absatz 2 und 28 Absatz 4 des Fernmeldegesetzes
@@ -132,9 +132,7 @@ Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom
 Satz eingefügt durch Ziff. I der V der Eidgenössischen Kommunikationskommission vom
 26. Sept. 2000, in Kraft seit 1. Nov. 2000 (AS 2000 2489).
 Aufgehoben durch Ziff. I der V der Eidgenössischen Kommunikationskommission vom
-13. Dez. 1999 (AS 1999 3588). Fassung gemäss Ziff. I der V der Eidgenössischen
-Kommunikationskommission vom 26. Sept. 2000, in Kraft seit 1. Nov. 2000
-(AS 2000 2489).
+13. Dez. 1999 (AS 1999 3588). Fassung gemäss Ziff. I der V der Eidgenössischen Kommunikationskommission vom 26. Sept. 2000, in Kraft seit 1. Nov. 2000 (AS 2000 2489).
 
 V betreffend das Fernmeldegesetz
 
@@ -196,8 +194,8 @@ Die Verpflichtung zur Sicherstellung der vorbestimmten freien Wahl der Dienstanb
 für internationale Verbindungen wird vorläufig suspendiert. Sie wird unter
 Berücksichtigung der technischen Entwicklung und der internationalen Harmonisierung
 zu einem späteren Zeitpunkt wieder eingeführt werden (Fussnote eingefügt durch Ziff. I
-der V der Eidg. Kommunikationskommission vom 9. Nov. 1998, in Kraft
-seit 1. Jan. 1999 – AS 1998 3017).
+der V der Eidg. Kommunikationskommission vom 9. Nov. 1998, in Kraft seit
+1. Jan. 1999 – AS 1998 3017).
 
 3
 
@@ -277,7 +275,7 @@ Anhänge10
 
 Anhang 1
 
-Technische und administrative Vorschriften für die Nummernportabilität zwischen Fernmeldedienstanbieterinnen (Ausgabe 4)
+Technische und administrative Vorschriften für die Nummernportabilität zwischen Fernmeldedienstanbieterinnen (Ausgabe 5)
 
 Anhang 2
 
@@ -291,4 +289,4 @@ der Dienstanbieterin für nationale und internationale Verbindungen
 
 Der Text der Anhänge und ihrer Änderungen wird in der AS und SR nicht publiziert.
 Er kann bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44,
-Postfach 1003, 2501 Biel (siehe AS 2001 1652).
+Postfach 1003, 2501 Biel (siehe AS 2001 1652 2432).

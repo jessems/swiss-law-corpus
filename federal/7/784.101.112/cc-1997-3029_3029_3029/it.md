@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20010801-it-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20011101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20011101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la legge sulle telecomunicazioni
 
 784.101.112
 
-del 17 novembre 1997 (Stato 10 luglio 2001)
+del 17 novembre 1997 (Stato 9 ottobre 2001)
 
 La Commissione federale delle comunicazioni,
 visti gli articoli 5 capoverso 2 e 28 capoverso 4 della legge del 30 aprile 19971
@@ -121,7 +121,6 @@ Svizzera ad eccezione dei numeri telefonici con indicativo interurbano 01.4
 
 alla tariffazione e all’istradamento delle comunicazioni a destinazione dei numeri
 trasferiti geograficamente.5
-
 3
 4
 5
@@ -133,7 +132,9 @@ Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazio
 Per. introdotto dal n. I dell’O della Commissione federale delle comunicazioni
 del 26 set. 2000, in vigore dal 1° nov. 2000 (RU 2000 2489).
 Abrogato dal n. I dell’O della Commissione federale delle comunicazioni del
-13 dic. 1999 (RU 1999 3588). Nuovo testo giusta il n. I dell’O della Commissione federale delle comunicazioni del 26 set. 2000, in vigore dal 1° nov. 2000 (RU 2000 2489).
+13 dic. 1999 (RU 1999 3588). Nuovo testo giusta il n. I dell’O della Commissione
+federale delle comunicazioni del 26 set. 2000, in vigore dal 1° nov. 2000
+(RU 2000 2489).
 
 O della Commissione concernente la LTC
 
@@ -262,16 +263,16 @@ Appendici9
 
 Appendice 1: Prescrizioni tecniche e amministrative concernenti la portabilità dei
 numeri tra fornitori di servizi di telecomunicazione
-(4a edizione)
+(5a edizione)
 Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta
 del fornitore di collegamenti nazionali e internazionali
 (4a edizione)
 
 9
 
-Il testo delle appendici modificate non è pubblicato nella RU. Può essere chiesto
-all’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella postale 1003,
-2501 Bienne (vedi RU 2001 1652).
+Il testo delle appendici modificate non è pubblicato né nella RU né nella RS. Può essere
+ottenuto presso l'Ufficio federale delle comunicazioni, rue de l’Avenir 44,
+casella postale 1003, 2501 Bienne (vedi RU 2001 1652 2432).
 
 5
 
