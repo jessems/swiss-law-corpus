@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Ordonnance du DETEC du 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de fer et par installation à câbles (RSD)"
 short: "RSD"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20010701-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dangereuses par chemin de fer (RSD)
 
 742.401.6
 
-du 3 décembre 1996 (Etat le 3 juillet 2001)
+du 3 décembre 1996 (Etat le 11 mars 2003)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication1,
@@ -51,7 +51,7 @@ Art. 3
 
 Instructions, exceptions
 
-1 L'OFT peut édicter des instructions pour l’application de la présente ordonnance et
+1 L’OFT peut édicter des instructions pour l’application de la présente ordonnance et
 
 autoriser, pour des raisons impérieuses, des dérogations à certaines dispositions, à
 condition qu’il n’en résulte pas une aggravation des risques présentés par le transport en cause.
@@ -86,159 +86,151 @@ La présente ordonnance entre en vigueur le 1er janvier 1997.
 
 2
 
-742.401.6
-
 Transport des marchandises dangereuses
 
+742.401.6
+
 Annexe6
-(art. 1er, 2e al.)
+(art. 1er, al. 2)
 
 Prescriptions dérogeant au RID
-Prescriptions RID
+Numéros des prescriptions RID
 
-Prescriptions dérogeant pour le transport des marchandises
-dangereuses par chemin de fer (RSD) en trafic national
+Prescriptions dérogatoires pour le transport de marchandises dangereuses
+par chemin de fer (RSD) en trafic national
 
-Marginal 2 (2)
+1.1.3
 
-Voir article 31, 1er alinéa, lettre b, de la loi fédérale du
-4 octobre 19857 sur le transport public.
-Aux fins de cet alinéa, le Cargo Rapide est considéré
-comme colis express.
-Voir article 7, 1er alinéa, lettre a, de l’ordonnance du
-5 novembre 19868 sur le transport public.
-Aux fins de ce marginal, le Cargo Rapide est considéré
-comme colis express.
-Les véhicules routiers remis au transport en trafic ferroutage ainsi que leur contenu doivent répondre aux conditions de l’ordonnance du 17 avril 19859 relative au transport des marchandises dangereuses par route (SDR).
-Pour la désignation de la marchandise dans la lettre de
-voiture, il peut être procédé de la manière suivante:
-A l’exception des matières de la classe 7, une désignation
-générale est admise pour autant qu’une liste (p. ex. bulletin
-de livraison ou document de transport routier), contenant
-les indications prescrites au chapitre C de chaque classe,
-soit annexée à la lettre de voiture. La désignation générale
-doit être complétée par l’abréviation «RSD» et le renvoi
-«voir liste annexée» (p. ex. «produits chimiques, RSD,
-voir liste annexée»).
-Il n’y a pas lieu d’apposer une croix dans la lettre de voiture.
-Marginal 101a
 Les objets énumérés ci-après:
-– nos 0378, 0044, Amorces à percussion des 35° et 47°;
-– nos 0339, 0012, Cartouches à projectile inerte pour
-armes des 37° et 47°;
-– nos 0338, 0014, Cartouches à blanc pour armes des 37°
-et 47°;
-– nos 0379, 0055, Douilles de cartouches vides amorcées
-des 37° et 47°,
-ne sont pas soumis aux prescriptions du chapitre 2 «Conditions de transport», si les conditions suivantes sont remplies:
+– ONU 0378, ONU 0044, amorces à percussion;
+– ONU 0339, ONU 0012, cartouches à projection inerte
+pour armes;
+– ONU 0338, ONU 0014, cartouches à blanc pour armes;
+– ONU 0379, ONU 0055, douilles de cartouches vides
+amorcées
+ne sont pas soumis aux dispositions 1.3, 5.3, 7.2, 7.5.11
+CW1 du RID pour autant que les conditions suivantes sont
+remplies:
+1. Ces objets ne doivent être classés sous les dénominations
+précitées qu’avec l’accord de l’autorité compétente.
+2. Les objets doivent être emballés selon le tableau A du
+chapitre 3.2 RID, colonnes 8, 9a et 9b et conformément
+aux precriptions applicables à chaque cas. Les dispositions
+générales d’emballage sous 4.1.1.1, 4.1.1.2, 4.1.1.5 ainsi
+que les dispositions particulières sous 4.1.5.2, 4.1.5.10
+à 4.1.5.14 doivent être respectées.
+3. La masse maximale admissible est de 10 kg par colis et
+de 50 kg par envoi.
+Les véhicules routiers convoyés par ferroutage et leur
+contenu doivent satisfaire les exigences de l’ordonnance du
+17 avril 1985 relative au transport des marchandises
+dangereuses par route (SDR)7.
+Les récipients destinés à la plongée sous-marine contenant
+des gaz du code de classification 1A und 1O (RID
+2.2.2.1.2 et 2.2.2.1.3) doivent subir un examen visuel tous
+les deux ans et demi et un examen périodique complet tous
+les cinq ans.
+Les examens périodiques des récipients en matériau
+composite pour des gaz des groupes A, O et F doivent être
+effectués tous les cinq ans.
 
-Marginal 2 (3)
-Marginal 2 (4)
-Marginal 12
-Marginal 15 (2)
+1.1.4.4
 
-Chapitre C des classes,
-à l’exclusion de la classe 7
-
-Aucune prescription
+4.1.4.1 P200 (9)
 
 6
 7
-8
-9
 
-Mise à jour selon le ch. I de l’O du DETEC du 25 nov. 1998, en vigueur depuis le 1er
-janv. 1999 (RO 1999 778).
-RS 742.40
-RS 742.401
+Nouvelle teneur selon le ch. I de l’O du DETEC du 24 janv. 2003 (RO 2003 392).
 RS 741.621
 
 3
 
 742.401.6
 
-Prescriptions RID
-
 Chemins de fer
 
-Prescriptions dérogeant pour le transport des marchandises
-dangereuses par chemin de fer (RSD) en trafic national
+Numéros des prescriptions RID
 
-1.
+Prescriptions dérogatoires pour le transport de marchandises dangereuses
+par chemin de fer (RSD) en trafic national
 
-Marginal 217 (2)
+5.4.1.1.1
 
-Appendice VI:
-Aucune prescription
+La procédure suivante est aussi admise pour désigner la
+marchandise dans la lettre de voiture:
+à l’exception des substances et objets de la classe 7, on
+peut utiliser un terme collectif ad hoc, pour autant qu’une
+liste (p. ex. bulletin de livraison, ou document de bord pour
+transport routier) accompagne la lettre de voiture. Cette
+liste contiendra les indications prescrites selon 5.4.1.1.1
+RID. Il faudra compléter le terme collectif par l’abréviation
+«RSD» et le renvoi «cf. liste annexée» (p. ex. «produits
+chimiques RSD, cf. liste annexée»). Il n’y a plus besoin de
+faire une croix dans la lettre de voiture.
+Dispositions transitoires
+Les conteneurs-citernes homologués selon les prescriptions
+de l’al. 1.2.8.5 de l’annexe X, valables jusqu’au
+31 décembre 1987, pour transporter des substances
+déterminées peuvent encore être utilisés comme grands
+récipients pour vrac (GRV) pour acheminer ces substances;
+ils doivent cependant correspondre aux prescriptions
+suivantes du RID: 6.5.1.5, 6.5.1.6.4, 6.5.1.6.5 et 6.5.4.14.
+Les dispositifs pour la récupération des gaz pendant le
+remplissage et la vidange des wagons-citernes, citernes
+amovibles, conteneurs-citernes et citernes mobiles,
+wagons-batteries et CGEM (voir sous 4.3.2.3.3 RID) sont
+considérés comme un équipement de service du réservoir.
+L’étanchéité par rapport aux gaz doit être vérifiée par
+l’autorité compétente lors du premier contrôle, des
+contrôles périodiques et des contrôles de l’équipement.
+Vu cet alinéa, les marchandises convoyées par Rail Express
+sont considérées comme des colis express.
+Dispositions complémentaires:
+Prescriptions relatives au transport naval de marchandises
+dangereuses:
+Les dispositions suivantes s’appliquent au transport des
+marchandises dangereuses par bateau:
+1. Bateaux à passagers
+Les prescriptions no 7.6 et 7.1.7 RID sont applicables par
+analogie.
+Il est interdit de transporter par bateau à passagers des
+substances et objets spécifiés par le RID et ne pouvant être
+convoyés que par des trains marchandises.
+Il est interdit d’entreposer des substances et des objets
+spécifiés par le RID dans les espaces accessibles aux
+passagers.
+2. Ferry-boats
+Sur les lignes Horgen–Meilen et Beckenried–Gersau, le
+transport par ferry-boat des véhicules moteurs et de leurs
+remorques est soumis à la condition suivante: ces véhicules
+et moyens de transport (y compris leur cargaison) doivent
+satisfaire aux prescriptions en vigueur relatives au transport
+de marchandises dangereuses sur les routes ouvertes aux
+véhicules à moteurs.
 
-Alinéa 1.1.4.1 appendice X
+6
 
-Alinéa 1.1.4.1 appendice XI
+6.8.2.4.3
 
-Aucune prescription
+7.6 et 7.1.7
+Pas de prescriptions
 
 4
 
-Les objets ne doivent être classés sous les dénominations précitées qu’avec l’accord de l’autorité compétente.
-2.
-Les objets doivent être emballés selon le marginal
-101, tableau 1, colonnes 4 et 5, et la description dans
-chaque cas du marginal 103, 3e alinéa, tableau 2, et
-4e alinéa, tableau 3. Les conditions générales d’emballage du marginal 102, 1er, 2e, 8e à 10e et 12e alinéas, ainsi que celles du marginal 1500, 1er, 2e et 5e
-alinéas, doivent être respectées.
-3.
-La masse maximale admissible est de 10 kg par colis
-et de 50 kg par envoi.
-Les récipients destinés à la plongée sous-marine contenant
-des gaz du 1°A doivent subir tous les deux ans et demi un
-examen visuel et tous les cinq ans un examen périodique
-complet.
-Mesures transitoires
-Les conteneurs-citernes agréés pour le transport de certaines matières selon les dispositions de l’alinéa 1.2.8.5 de
-l’appendice X, en vigueur jusqu’au 31 décembre 1987,
-peuvent encore être utilisés comme grands récipients pour
-vrac (GRV) pour le transport de ces matières, à condition
-qu’ils satisfassent aux dispositions des marginaux 1621,
-1662 et 1663.
-Les dispositifs pour la récupération des gaz pendant le
-remplissage et la vidange des conteneurs-citernes (voir al.
-1.7.5, première phrase) sont considérés comme un équipement de service du réservoir. L’étanchéité par rapport au
-gaz doit être vérifiée par l’autorité compétente lors du contrôle initial et des contrôles périodiques des conteneursciternes.
-Les dispositifs pour la récupération des gaz pendant le
-remplissage et la vidange des wagons-citernes (voir al.
-1.7.4, première phrase) sont considérés comme un équipement de service du réservoir. L’étanchéité par rapport au
-gaz doit être vérifiée par l’autorité compétente lors du contrôle initial et des contrôles périodiques des wagons-citernes.
-Appendice XII
-Prescriptions sur le transport de marchandises dangereuses
-par bateaux:
-Les prescriptions suivantes sont applicables pour le transport de marchandises dangereuses par bateaux:
-
 Transport des marchandises dangereuses
 
-Prescriptions RID
+Numéros des prescriptions RID
 
 742.401.6
 
-Prescriptions dérogeant pour le transport des marchandises
-dangereuses par chemin de fer (RSD) en trafic national
+Prescriptions dérogatoires pour le transport de marchandises dangereuses
+par chemin de fer (RSD) en trafic national
 
-1. Bateaux à passagers
-Les prescriptions du marginal 2, 3e alinéa, et du marginal
-12 du RID/RSD sont applicables par analogie.
-Les matières et les objets du RSD qui ne peuvent être
-transportés que par des trains marchandises, ne sont pas
-admis au transport par bateaux servant au transport des
-personnes.
-Les matières et objets du RSD ne doivent pas être chargés
-dans des locaux accessibles aux passagers.
-2. Ferry-boats
-Sur les parcours ferry de Horgen-Meilen et BeckenriedGersau, Les véhicules et leurs remorques ou d’autres
-moyens de transport peuvent être remis au transport sur
-des ferry-boats à la condition suivante: ces véhicules et
-moyens de transport (chargement inclus) doivent répondre
-aux prescriptions en vigueur relatives au transport des
-marchandises dangereuses sur les routes ouvertes à ces
-véhicules.
+3. Transport de phosgène ONU 1076
+Le transport de phosgène par wagons-citernes ou par
+conteneurs dépassant 1000 kg de contenu net sera interdit
+dès le 1er janvier 2004.
 
 5
 
