@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/316"
 title: "Ordinanza generale del 10 agosto 1999 sul riscontro degli studi al Politecnico federale di Losanna (Ordinanza sul riscontro degli studi al PFL)"
 lang: "it"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/316/20011101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-316-20011101-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/316/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-316-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ al Politecnico federale di Losanna
 414.132.2
 
 (Ordinanza sul riscontro degli studi al PFL)
-del 10 agosto 1999 (Stato 12 marzo 2002)
+del 10 agosto 1999 (Stato 19 novembre 2002)
 
 La Direzione del Politecnico federale di Losanna,
 visto l’articolo 28 capoverso 4 lettera a della legge federale del 4 ottobre 19911 sui
@@ -111,9 +111,7 @@ durante una sessione d’esami.
 
 stre o l’anno e da un riscontro eseguito durante una sessione d’esami è assimilata a
 una disciplina d’esame.
-5 Nel 2° ciclo, una disciplina detta di diploma è una disciplina con esami che si svolgono in autunno in presenza di un esperto esterno. L’interrogazione è orale, a meno
-che sia stata concessa una deroga dal direttore degli affari accademici. La nota assegnata alla disciplina di diploma può tener conto della nota ottenuta sulla base di un
-riscontro continuo.
+5 ...3
 
 Art. 5
 
@@ -126,6 +124,8 @@ stesso tempo puntuale e continuo.
 
 a.
 
+3
+
 2
 
 nel 1° ciclo:
@@ -133,16 +133,21 @@ nel 1° ciclo:
 studio, ognuno dei quali relativo a dieci discipline d’esame al massimo
 e a discipline di semestre;
 
-O sul riscontro degli studi al PFL
+Abrogato dal n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002 2759).
 
-b.
+O sul riscontro degli studi al PFL
 
 414.132.2
 
-nel 2° ciclo:
-– un esame di ammissione al lavoro pratico di diploma relativo a tutte le
-discipline oggetto di riscontro nel 2° ciclo;
-– un lavoro pratico di diploma.
+b.4 nel 2o ciclo:
+–
+
+un esame di ammissione al lavoro pratico di diploma relativo a tutte le
+discipline oggetto di riscontro nel 2o ciclo. L’esame di diploma può essere sostituito con l’ottenimento di crediti del 2o ciclo;
+
+–
+
+un lavoro pratico di diploma.
 
 Sezione 3: Disposizioni generali comuni per il 1° e il 2° ciclo
 Art. 6
@@ -161,37 +166,39 @@ Sessioni d’esami, iscrizione e ritiro
 
 in estate e in autunno. Di regola, queste sessioni hanno luogo fuori dei semestri di
 corso.
-2 Il direttore degli affari accademici organizza gli esami. Egli fissa le date delle ses-
+2 Il decano delle risorse accademiche organizza gli esami. Egli fissa le date delle ses-
 
 sioni, le modalità d’iscrizione e gli orari degli esami, che porta a conoscenza degli
-interessati.
+interessati.5
 3 Il direttore degli affari accademici comunica il periodo d’iscrizione agli esami e la
 
 data limite per il ritiro delle candidature.
-Art. 83
+Art. 86
 
 Interruzione degli esami e assenza
 
-1 Le iscrizioni degli studenti alle diverse prove di una sessione diventano definitive
-
-dieci giorni prima dell’inizio della medesima e lo studente non può più modificarle.
-Vengono presi in considerazione solo i risultati ottenuti nel quadro delle prove alle
-quali lo studente si era iscritto definitivamente.
-2 Dopo l’inizio della sessione, lo studente può interrompere gli esami solo per un
+1 Dopo l’inizio della sessione, lo studente può interrompere gli esami solo per un
 
 motivo importante debitamente giustificato, segnatamente una malattia o un infortunio attestati da un certificato medico. Egli è tenuto ad avvisare immediatamente il
-direttore degli affari accademici e a presentargli i documenti giustificativi necessari
-nei tre giorni successivi al sopraggiungere dell’impedimento.
-3 Il direttore degli affari accademici decide sulla validità del motivo addotto.
-4 Le note nelle discipline per le quali l’esame è già stato sostenuto sono considerate
-acquisite se il direttore degli affari accademici reputa giustificata l’interruzione.
-5 Il fatto di non terminare un esame equivale a una bocciatura.
-6 Lo studente che, senza un motivo importante debitamente giustificato, non si pre-
+decano delle risorse accademiche e a presentargli i documenti giustificativi necessari
+nei tre giorni successivi al sopraggiungere dell’impedimento.7
+2 Il decano delle risorse accademiche decide sulla validità del motivo addotto.8
 
-senta a una prova alla quale era iscritto riceve la nota zero.
-3
+4
+5
+6
+7
+8
 
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL dell’8 ott. 2001 (RU 2002 310).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
 
 3
 
@@ -199,14 +206,21 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL dell’8 ott. 2001 (
 
 Scuola universitaria
 
+3 Le note nelle discipline per le quali l’esame è già stato sostenuto sono considerate
+acquisite se il decano delle risorse accademiche reputa giustificata l’interruzione.9
+4 ...10
+5 Il fatto di non terminare un esame equivale a una bocciatura.
+6 Lo studente che, senza un motivo importante debitamente giustificato, non si pre-
+
+senta a una prova alla quale era iscritto riceve la nota zero.
 7 L’invocazione di motivi personali o la presentazione di un certificato medico dopo
 la sessione non giustificano l’annullamento di una nota.
 
-Art. 9
+Art. 911
 
 Lingua degli esami
 
-Gli esami si svolgono in francese. Il direttore degli affari accademici può accordare
+Gli esami si svolgono in francese. Il vicepresidente dell’insegnamento può accordare
 deroghe.
 Art. 10
 
@@ -214,15 +228,20 @@ Insegnanti
 
 1 L’insegnante interroga lo studente sulle materie da lui insegnate. In caso d’impe-
 
-dimento, il direttore degli affari accademici designa un sostituto.
+dimento, il direttore di sezione designa un sostituto.12
 2 Se la presente ordinanza e i regolamenti di applicazione del riscontro degli studi
+
 non dispongono altrimenti, gli insegnanti:
-
-a.
-
-danno ai dipartimenti le informazioni necessarie sulle loro materie d’insegnamento, affinché siano pubblicate nel libretto dei corsi;
-
+a.13 danno alle sezioni le informazioni necessarie sulle loro materie d’insegnamento, affinché siano pubblicate nel libretto dei corsi;
 b.
+
+9
+10
+11
+12
+13
+
+4
 
 informano gli studenti sul contenuto delle materie e sullo svolgimento delle
 interrogazioni;
@@ -244,15 +263,30 @@ f.
 conservano durante sei mesi gli appunti presi durante le interrogazioni orali e
 le prove scritte; questo termine è prolungato in caso di ricorso.
 
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Abrogato dal n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002 2759, 3628).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+
+O sul riscontro degli studi al PFL
+
 Art. 11
+
+414.132.2
 
 Esperti
 
-1 Per l’interrogazione orale nelle discipline d’esame diverse da quelle di diploma, il
+1 Per l’interrogazione orale nelle discipline d’esame il direttore di sezione designa un
 
-direttore degli affari accademici designa un esperto del PFL, su proposta dell’insegnante e d’intesa con il capo del dipartimento o il capo del consiglio della sezione.
-2 Per le discipline di diploma e per il lavoro pratico di diploma, il direttore degli affari accademici designa un esperto esterno, su proposta dell’insegnante e d’intesa
-con il capo del dipartimento o il capo del consiglio della sezione.
+esperto del PFL.14
+2 Per il lavoro pratico di diploma l’insegnante designa un esperto esterno, d’intesa
+
+con il direttore di sezione.15
 3 L’esperto prende appunti durante l’interrogazione orale; la conferenza delle note e,
 all’occorrenza, le autorità di ricorso, hanno la facoltà di domandare queste informazioni. L’esperto vigila sul corretto svolgimento dell’interrogazione e funge da osservatore e da conciliatore; può, su invito dell’insegnante, partecipare all’assegnazione
 delle note.
@@ -264,16 +298,9 @@ Consultazione dei lavori
 1 Lo studente può consultare presso l’insegnante i suoi lavori per un periodo di sei
 
 mesi dopo l’esame.
-
-4
-
-O sul riscontro degli studi al PFL
-
-414.132.2
-
 2 La consultazione dei lavori è regolata dall’articolo 26 della legge federale sulla
-procedura amministrativa4.
 
+procedura amministrativa16.
 Art. 13
 
 Commissioni d’esame
@@ -286,22 +313,43 @@ studente.
 
 gli assistenti e gli incaricati di corsi che abbiano partecipato all’insegnamento, come
 pure altri professori.
-Art. 14
+Art. 1417
 
 Conferenza delle note
 
 Una conferenza delle note viene organizzata per ogni sessione. Essa si compone del
-presidente della commissione d’insegnamento del PFL, che la presiede, del presidente della commissione d’insegnamento del dipartimento o della sezione, del direttore degli affari accademici e del capo del servizio accademico. I membri della
-conferenza delle note possono farsi sostituire dai loro supplenti.
+decano del 1o e 2o ciclo, che la presiede, del direttore di sezione e del capo del servizio accademico. Il vicepresidente dell’insegnamento è invitato permanente alle sedute della conferenza. I membri della conferenza delle note possono farsi sostituire
+dai loro supplenti.
+
+14
+15
+16
+17
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+RS 172.021
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+
+5
+
+414.132.2
+
 Art. 15
+
+Scuola universitaria
 
 Ammissione a semestri superiori
 
-1 Per poter iscriversi al 3° o al 5° semestre, lo studente deve aver superato l’esame
+1 Per poter iscriversi al 3o o al 5o semestre, lo studente deve aver superato rispetti-
 
-propedeutico I o II. Lo studente ammesso a presentarsi alla sessione di primavera
-conformemente all’articolo 21 capoverso 2 può essere autorizzato a seguire l’insegnamento del semestre invernale superiore previo consenso del direttore degli affari
-accademici.
+vamente l’esame propedeutico I o l’esame propedeutico II. Lo studente ammesso a
+presentarsi alla sessione di primavera conformemente all’articolo 21 capoverso 2 può
+essere autorizzato a seguire l’insegnamento del semestre invernale superiore previo
+consenso del vicepresidente dell’insegnamento.18
 2 In caso di insuccesso alla sessione di primavera, lo studente non può continuare il
 
 programma del semestre estivo superiore.
@@ -314,37 +362,25 @@ Frode
 non meritata.
 2 La frode, la partecipazione alla frode o il tentativo di frode sono sanzionati dall’or-
 
-dinanza del 17 settembre 19865 sulla disciplina nel Politecnico federale di Losanna.
+dinanza del 17 settembre 198619 sulla disciplina nel Politecnico federale di Losanna.
 Art. 17
 
 Comunicazione dei risultati
 
-1 Il direttore degli affari accademici notifica agli studenti la decisione relativa al su-
+1 Il vicepresidente dell’insegnamento notifica agli studenti la decisione relativa al
 
-peramento o all’insuccesso degli esami o del lavoro pratico di diploma.
+superamento o all’insuccesso degli esami o del lavoro pratico di diploma.20
 2 La decisione menziona le note ottenute e i crediti acquisiti nel 2° ciclo.
-
-4
-5
-
-RS 172.021
-RS 414.138.2
-
-5
-
-414.132.2
 
 Art. 18
 
-Scuola universitaria
-
 Domanda di nuova valutazione e ricorso amministrativo
 
-1 La decisione presa dal direttore degli affari accademici in virtù della presente ordi-
+1 La decisione presa dal vicepresidente dell’insegnamento in virtù della presente
 
-nanza può essere oggetto di una domanda di nuova valutazione nei dieci giorni seguenti la notifica.
+ordinanza può essere oggetto di una domanda di nuova valutazione nei dieci giorni
+seguenti la notifica.21
 2 Essa può altresì essere oggetto di un ricorso amministrativo presso il Consiglio dei
-
 Politecnici federali nei 30 giorni seguenti la notifica.
 3 I termini previsti nei capoversi 1 e 2 decorrono simultaneamente.
 
@@ -356,9 +392,28 @@ Regolamenti di applicazione del riscontro degli studi
 I regolamenti di applicazione pubblicati dalla direzione del PFL definiscono:
 a.
 
+18
+19
+20
+21
+
+6
+
 le discipline di semestre e d’esame;
 
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+RS 414.138.2
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+
+O sul riscontro degli studi al PFL
+
 b.
+
+414.132.2
 
 la natura del riscontro delle discipline d’esame (scritto, orale o discussione di
 un “mémoire”);
@@ -371,11 +426,11 @@ d.
 
 le condizioni per il superamento.
 
-Art. 20
+Art. 2022
 
 Libretti dei corsi
 
-I libretti dei corsi pubblicati dai dipartimenti specificano il contenuto di ogni materia.
+I libretti dei corsi pubblicati dalle sezioni specificano il contenuto di ogni materia.
 Art. 21
 
 Sessioni d’esami
@@ -386,23 +441,16 @@ l’altra in autunno. Lo studente sceglie la sessione alla quale desidera presen
 disciplina d’esame; deve però aver presentato la totalità delle discipline d’esame alla
 fine della sessione di autunno.
 2 Ove, per motivi importanti e debitamente giustificati, quali malattia, infortunio o
-servizio militare, lo studente sia nell’impossibilità di presentarsi alla sessione d’estate o alla sessione di autunno, il direttore degli affari accademici può autorizzarlo a
-presentarsi a una sessione straordinaria organizzata in primavera.
 
+servizio militare, lo studente sia nell’impossibilità di presentarsi alla sessione
+d’estate o alla sessione di autunno, il vicepresidente dell’insegnamento può autorizzarlo a presentarsi a una sessione straordinaria organizzata in primavera.23
 Art. 22
 
 Medie
 
 Le medie definite nei regolamenti di applicazione sono calcolate ponderando ogni
 nota col relativo coefficiente.
-
-6
-
-O sul riscontro degli studi al PFL
-
 Art. 23
-
-414.132.2
 
 Condizioni per il superamento
 
@@ -416,24 +464,39 @@ Art. 24
 
 Ripetizione
 
-1 Lo studente che non ha superato uno degli esami propedeutici può ripeterlo una
+1 Lo studente che non ha superato uno degli esami propedeutici può ripeterlo una se-
 
-seconda e ultima volta entro un anno.
-2 Se lo studente è in grado di giustificare un impedimento importante, il direttore
+conda e ultima volta entro un anno.
+2 Se lo studente è in grado di giustificare un impedimento importante, il vicepresi-
 
-degli affari accademici può eccezionalmente prolungare tale termine.
+dente dell’insegnamento può eccezionalmente prolungare tale termine.24
+
+22
+23
+24
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+
+7
+
+414.132.2
+
+Scuola universitaria
+
 3 I regolamenti di applicazione del riscontro degli studi possono prevedere che una
 media sufficiente nel gruppo delle discipline d’esame o in quello delle discipline di
 semestre rimanga acquisita in caso di ripetizione.
-4 Ove una nota o una media pari o superiore a 4 sia una condizione per il supera-
-
-mento dell’esame nelle discipline di semestre e tale condizione non sia adempiuta, lo
+4 Ove una nota o una media pari o superiore a 4 sia una condizione per il superamento dell’esame nelle discipline di semestre e tale condizione non sia adempiuta, lo
 studente è tenuto a seguire nuovamente le discipline di semestre ripetendo l’anno di
 studio.
 5 In caso di modificazione del piano di studio e del regolamento di applicazione, lo
-
 studente che ripete è tenuto a conformarsi alle disposizioni in vigore, a meno che il
-direttore degli affari accademici non disponga condizioni di ripetizione particolari.
+vicepresidente dell’insegnamento non disponga condizioni di ripetizione particolari.25
 
 Capitolo 3:
 2° ciclo - esame di ammissione al lavoro pratico di diploma
@@ -444,38 +507,50 @@ Crediti
 1 A ogni disciplina del 2° ciclo è associato un certo numero di crediti, corrispondente
 
 a un volume di lavoro medio stimato per la disciplina in questione.
-2 I piani di studio sono concepiti in modo da permettere agli studenti di acquisire 60
+2 I piani di studio sono concepiti in modo da permettere agli studenti di acquisire
 
-crediti in un anno.
+60 crediti in un anno.
 3 Ogni disciplina è oggetto di un riscontro con nota alla fine di un semestre o di un
 
-anno. I crediti sono attribuiti allorché la nota ottenuta nella disciplina è pari o superiore a 4.
+anno. I crediti sono attribuiti allorché la nota ottenuta nella disciplina è pari o superiore a 4 o se la media ottenuta per un blocco comprendente più discipline è pari o
+superiore a 4.26
 4 Se le condizioni per il superamento non sono state adempiute, le discipline valutate
 
 con note inferiori a 4 possono essere ripresentate secondo l’articolo 33.
-
-7
-
-414.132.2
-
 Art. 26
-
-Scuola universitaria
 
 Blocchi
 
 1 Un blocco raggruppa più discipline. Per ogni blocco la totalità dei crediti è accor-
 
 data a condizione che la media di tale blocco, calcolata ponderando ogni nota per il
-numero di crediti corrispondenti, sia pari o superiore a 4.6
+numero di crediti corrispondenti, sia pari o superiore a 4.27
 2 Se per un blocco non sono date le condizioni per l’attribuzione della totalità dei
 corrispettivi crediti, le discipline in cui la nota sia inferiore a 4 possono essere ripresentate secondo l’articolo 33. I crediti corrispondenti alle discipline in cui la nota sia
 pari o superiore a 4 rimangono acquisiti.
 3 Una disciplina deve fare parte di un solo blocco.
+
+25
+26
+27
+
+8
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2000, in vigore dal
+1° ott. 2000 (RU 2000 2857).
+
+O sul riscontro degli studi al PFL
+
+414.132.2
+
 4 Il numero di blocchi per il 2° ciclo è limitato a sei.
 5 La media deve essere raggiunta in ogni singolo blocco. Non può essere applicata
 
-alcuna compensazione tra le medie ottenute nei blocchi.7
+alcuna compensazione tra le medie ottenute nei blocchi.28
 Art. 27
 
 Condizioni per il superamento
@@ -485,13 +560,12 @@ Condizioni per il superamento
 dente ha acquisito 120 crediti e siano adempiute le condizioni supplementari fissate
 dal regolamento di applicazione della sezione interessata.
 2 I piani di studio sono strutturati in modo da permettere il conseguimento di 120
+
 crediti in due anni. La durata del 2° ciclo non può superare quattro anni; il numero di
 crediti minimo da conseguire sull’arco di due anni è di 60.
 3 La media generale è calcolata ponderando ogni nota per il numero di crediti corrispondenti. Deve essere pari o superiore a 4.
 4 I crediti ottenuti nell’ambito di un programma di mobilità riconosciuto dalla direzione del PFL sono considerati acquisiti.
-5 La durata del 2° ciclo della sezione Sistemi di comunicazione è di due anni e
-mezzo. Il numero di crediti necessari per presentarsi al lavoro pratico di diploma è
-fissato nel regolamento di applicazione del riscontro degli studi della sezione.
+5 La durata del 2° ciclo della sezione Sistemi di comunicazione è di due anni e mezzo. Il numero di crediti necessari per presentarsi al lavoro pratico di diploma è fissato nel regolamento di applicazione del riscontro degli studi della sezione.
 
 Art. 28
 
@@ -500,26 +574,14 @@ Discipline preliminari
 Sono dette preliminari le discipline per le quali è necessario conseguire i crediti per
 poter seguire altre materie. Le discipline preliminari sono definite nei regolamenti di
 applicazione del riscontro degli studi e nei libretti dei corsi.
-
-6
-7
-
-8
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2000, in vigore dal
-1° ott. 2000 (RU 2000 2857).
-Introdotto dal n. I dell’O della Direzione del PFL del 21 mag. 2001, in vigore dal 1° ott.
-2001 (RU 2001 2408).
-
-O sul riscontro degli studi al PFL
-
 Art. 29
-
-414.132.2
 
 Regolamento di applicazione del riscontro degli studi
 
 I regolamenti di applicazione emanati dalla direzione del PFL stabiliscono:
+
+28
+
 a.
 
 le discipline d’esame, le discipline di semestre e le discipline di diploma;
@@ -548,11 +610,20 @@ g.
 
 le condizioni per il superamento.
 
+Introdotto dal n. I dell’O della Direzione del PFL del 21 mag. 2001, in vigore dal 1° ott.
+2001 (RU 2001 2408).
+
+9
+
+414.132.2
+
 Art. 30
+
+Scuola universitaria
 
 Libretti dei corsi
 
-I libretti dei corsi pubblicati dai dipartimenti specificano:
+I libretti dei corsi pubblicati dalle sezioni specificano:29
 a.
 
 il contenuto di ogni materia;
@@ -566,16 +637,16 @@ c.
 
 le condizioni connesse alle discipline preliminari.
 
-Art. 31
+Art. 3130
 
 Natura del riscontro
 
 1 Se i regolamenti di applicazione del riscontro degli studi non prevedono altrimenti,
 
-il consiglio di dipartimento o il consiglio di sezione stabiliscono la natura del riscontro delle discipline d’esame e la comunicano agli studenti all’inizio di ogni semestre.
-2 Questi elementi sono comunicati dal direttore degli affari accademici negli orari
+il consiglio di sezione stabilisce la natura del riscontro delle discipline d’esame e la
+comunica agli studenti all’inizio di ogni semestre.
+2 Questi elementi sono comunicati dal servizio accademico negli orari degli esami.
 
-degli esami.
 Art. 32
 
 Sessioni d’esami
@@ -592,25 +663,27 @@ Ripetizione
 stessa sessione ordinaria. È possibile organizzare a titolo eccezionale una seduta di
 recupero in conformità dell’articolo 34.
 2 Lo studente che ha fallito due volte in una disciplina opzionale può presentarne una
-nuova con il consenso del presidente della commissione d’insegnamento della sezione interessata.
-
-9
-
-414.132.2
+nuova con il consenso del direttore della sezione interessata.31
 
 Art. 34
-
-Scuola universitaria
 
 Recupero
 
 1 Lo studente che ha fallito in due discipline al massimo può partecipare a una ses-
 
-sione di recupero organizzata dal presidente della commissione d’insegnamento della
-sezione interessata:
+sione di recupero organizzata dal direttore della sezione interessata:32
+
+29
+30
+31
+32
+33
+
+10
+
 a.
 
-...8
+...33
 
 b.
 
@@ -619,6 +692,20 @@ se non ha ottenuto 60 crediti al termine di due anni;
 c.
 
 se non ha ottenuto 120 crediti al termine di quattro anni;
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Abrogata dal n. I dell’O della Direzione del PFL del 22 mag. 2000 (RU 2000 2857).
+
+O sul riscontro degli studi al PFL
+
+414.132.2
 
 d.
 
@@ -637,16 +724,17 @@ se ha fallito nelle discipline di diploma.
 2 L’esame in una disciplina può essere ripetuto una sola volta durante una seduta di
 
 recupero.
-3 Il presidente della commissione d’insegnamento propone alla conferenza delle note
-le discipline che possono essere riesaminate in sede di recupero.
+3 Il direttore di sezione propone alla conferenza delle note le discipline che possono
+
+essere riesaminate in sede di recupero.34
 
 Capitolo 4: Lavoro pratico di diploma
-Art. 35
+Art. 3535
 
 Ammissione al lavoro pratico di diploma
 
-Per poter iscriversi al lavoro pratico di diploma, lo studente deve aver superato il
-corrispettivo esame di ammissione. Su proposta del dipartimento interessato, il direttore degli affari accademici può accordare deroghe.
+Prima di potersi iscrivere al lavoro pratico di diploma, lo studente deve soddisfare le
+condizioni previste. Su proposta del direttore della sezione interessata, il vicepresidente dell’insegnamento può accordare deroghe.
 Art. 36
 
 Svolgimento
@@ -655,10 +743,9 @@ Svolgimento
 2 Il lavoro pratico di diploma sfocia in un “mémoire” che lo studente presenta oral-
 
 mente. L’argomento è fissato o approvato dal docente che ne assume la direzione.
-3 Su domanda dello studente, il capo del dipartimento o il presidente del consiglio di
+3 Su domanda dello studente, il direttore di sezione può affidare la direzione del la-
 
-sezione può affidare la direzione del lavoro pratico di diploma a un docente di un
-altro dipartimento o a un collaboratore scientifico.
+voro pratico di diploma a un docente di un’altra sezione o a un collaboratore scientifico.36
 4 Se la redazione del “mémoire” è reputata insufficiente, il docente può esigere che
 
 lo studente lo rielabori entro le due settimane successive alla presentazione orale.
@@ -668,23 +755,31 @@ Condizioni per il superamento
 
 Il lavoro pratico di diploma è considerato superato se lo studente ha ottenuto una
 nota pari o superiore a 4.
-8
 
-10
+34
+35
+36
 
-Abrogata dal n. I dell’O della Direzione del PFL del 22 mag. 2000 (RU 2000 2857).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
+
+11
 
 414.132.2
 
-O sul riscontro degli studi al PFL
-
 Art. 38
+
+Scuola universitaria
 
 Ripetizione
 
-1 In caso di non superamento, può essere presentato un nuovo lavoro pratico di di-
+1 In caso di non superamento, può essere presentato un nuovo lavoro pratico di
 
-ploma.
+diploma.
 2 Una seconda bocciatura comporta l’eliminazione.
 
 Art. 39
@@ -703,8 +798,7 @@ lavoro pratico di diploma riceve, oltre alla decisione menzionata nell’articol
 diploma munito del sigillo del PFL.
 2 Il diploma menziona il nome del diplomato, il titolo rilasciato e l’indicazione di un
 
-eventuale orientamento speciale; esso reca la firma del presidente del PFL, del vicepresidente e direttore della formazione del PFL, e del capo del dipartimento o del
-presidente del consiglio della sezione interessata.
+eventuale orientamento speciale; esso reca la firma del presidente del PFL, del vicepresidente dell’insegnamento del PFL e del direttore della sezione interessata.37
 3 Lo studente diplomato è autorizzato a portare uno dei titoli seguenti:
 
 in genio civile
@@ -721,7 +815,10 @@ in informatica
 in materiali
 in architettura
 
-9
+37
+38
+
+12
 
 ingegnere civile (ing. civ. dipl. PF)
 ingegnere del genio rurale (ing. gen. rur. dipl. PF)
@@ -732,44 +829,46 @@ ingegnere in sistemi di comunicazione
 (ing. sist. com. dipl. PF)
 ingegnere fisico (ing. fis. dipl. PF)
 ingegnere chimico (ing. chim. dipl. PF)
-chimico (chim. dipl. PF)9
+chimico (chim. dipl. PF)38
 ingegnere matematico (ing. mat. dipl. PF)
 ingegnere informatico (ing. inf. dipl. PF)
 ingegnere in scienze dei materiali
 (ing. sc. mat. dipl. PF)
 architetto (arch. dipl. PF)
 
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002
+2759).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 21 mag. 2001, in vigore dal
 1° ott. 2001 (RU 2001 2408).
 
-11
+O sul riscontro degli studi al PFL
 
 414.132.2
-
-Scuola universitaria
 
 Capitolo 5: Disposizioni finali
 Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza generale del 16 giugno 199710 sul riscontro degli studi al Politecnico
+L’ordinanza generale del 16 giugno 199739 sul riscontro degli studi al Politecnico
 federale di Losanna è abrogata.
-Art. 42
-
-Disposizione transitoria
-
-Gli studenti che si presentano alla sessione straordinaria degli esami propedeutici
-della primavera 1999 e quelli che compiono il lavoro pratico di diploma nell’anno
-accademico 1998-1999 sono valutati con note fino a 10 e media di 6.
+Art. 4240
 Art. 43
 
 Entrata in vigore
 
 La presente ordinanza entra il 15 agosto 1999.
 
-10
-
-12
+39
+40
 
 Non pubblicate nella RU.
+Abrogato dal n. I dell’O della Direzione del PFL del 1° lug. 2002 (RU 2002 2759).
+
+13
+
+414.132.2
+
+14
+
+Scuola universitaria
