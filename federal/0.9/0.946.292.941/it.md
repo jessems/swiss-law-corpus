@@ -4,39 +4,39 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accordo commerciale del 30 marzo 1954 tra la Confederazione Svizzera e la Repubblica di Cuba"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20030101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.946.292.941
+
 Accordo commerciale
 fra la Confederazione Svizzera e la
 Repubblica di Cuba
-
-0.946.292.941
-
 Concluso il 30 marzo 1954
 Data dell’entrata in vigore: 14 aprile 1954
 
-(Stato 12 agosto 2003)
+(Stato 31 agosto 2004)
 
 Il Governo della Confederazione Svizzera
 e il Governo della Repubblica di Cuba,
-animati dal desiderio di rafforzare in vincoli di tradizionale amicizia esistenti tra i
-due Paesi mediante il principio della parità di trattamento incondizionata a illimitata,
+animati dal desiderio di rafforzare in vincoli di tradizionale amicizia esistenti tra i due
+Paesi mediante il principio della parità di trattamento incondizionata a illimitata,
 hanno convenuto di fondare le loro relazioni commerciali sulle basi seguenti:
-
 Art. I
 1. Le Alte Parti Contraenti s’impegnano a concedersi reciprocamente il trattamento
-incondizionato e illimitato della nazione più favorita per tutto quanto concerne i dazi
-e sopraddazi, le tasse consolari e ogni altro diritto o tassa che sono o potrebbero essere riscossi all’atto dell’importazione e dell’esportazione di merci, per il modo di
-riscossione di siffatti diritti e tasse come pure per le prescrizioni e modalità relative
-alle operazioni di sdoganamento.
-2. Le Alte Parti Contraenti convengono di concedersi reciprocamente un trattamento non meno favorevole di quello concesso a terzi Stati per tutto quanto potrebbe concernere l’assegnazione di divise straniere per le operazioni commerciali e
-l’amministrazione di contingenti per il controllo quantitativo delle importazioni e
-del cambio.
+incondizionato e illimitato della nazione più favorita per tutto quanto concerne i dazi e
+sopraddazi, le tasse consolari e ogni altro diritto o tassa che sono o potrebbero essere
+riscossi all’atto dell’importazione e dell’esportazione di merci, per il modo di riscossione di siffatti diritti e tasse come pure per le prescrizioni e modalità relative alle
+operazioni di sdoganamento.
+2. Le Alte Parti Contraenti convengono di concedersi reciprocamente un trattamento
+non meno favorevole di quello concesso a terzi Stati per tutto quanto potrebbe
+concernere l’assegnazione di divise straniere per le operazioni commerciali e
+l’amministrazione di contingenti per il controllo quantitativo delle importazioni e del
+cambio.
 Art. II
 In applicazione delle disposizioni dell’articolo I del presente Accordo, qualsiasi
 vantaggio, privilegio o esenzione concesso da una delle Alte Parti Contraenti per le
@@ -59,9 +59,8 @@ Nonostante le disposizioni degli articoli I et II del presente Accordo, il tratt
 della nazione più favorita non sarà applicabile:
 a.
 
-ai vantaggi che una delle Alte Parti Contraenti concede o concederà a un
-qualsiasi Stato limitrofo per facilitare il traffico di confine o il traffico tra
-zone di confine determinate e designate come tali nei trattati che vi si riferiscono;
+ai vantaggi che una delle Alte Parti Contraenti concede o concederà a un qualsiasi Stato limitrofo per facilitare il traffico di confine o il traffico tra zone di
+confine determinate e designate come tali nei trattati che vi si riferiscono;
 
 b.
 
@@ -80,16 +79,15 @@ Le disposizioni del presente Accordo saranno applicabili al Principato del Liech
 doganale2.
 Art. V
 Per quanto concerne le tasse o i diritti, i regolamenti e le modalità applicabili al
-transito, ciascuna delle Alte Parti Contraenti concederà nel traffico delle merci in
-transito provenienti dell’altra Alta Parte Contraente o destinate a essa un trattamento
-non meno favorevole di quello che è concesso nel traffico di merci in transito
+transito, ciascuna delle Alte Parti Contraenti concederà nel traffico delle merci in transito provenienti dell’altra Alta Parte Contraente o destinate a essa un trattamento non
+meno favorevole di quello che è concesso nel traffico di merci in transito
 provenienti da un terzo Stato o destinate a esso.
 Art. VI
 Per quanto la legislazione fiscale in vigore alla data della firma del presente Accordo
 non vi se opponga, ciascuna Alta Parte Contraente si impegna a non riscuotere per i
 prodotti importati dal territorio dell’altra Alta Parte Contraente tasse o altre imposte
-interne di qualsiasi natura superiori a quelle riscosse direttamente o indirettamente
-per i prodotti analoghi d’origine nazionale.
+interne di qualsiasi natura superiori a quelle riscosse direttamente o indirettamente per
+i prodotti analoghi d’origine nazionale.
 Art. VII
 Il Governo di ciascuna Alta Parte Contraente esaminerà con benevolenza qualsiasi
 domanda che il Governo dell’altra Alta Parte Contraente potesse sottoporgli circa
@@ -106,14 +104,16 @@ RS 0.631.112.514
 Acc. con Cuba
 
 Art. VIII
-1. Il presente Accordo entra in vigore 15 giorni dopo la data della sua firma e rimane in vigore fino al 31 dicembre 19563, a meno che sia disdetto prima di questa data
+1. Il presente Accordo entra in vigore 15 giorni dopo la data della sua firma e rimane
+in vigore fino al 31 dicembre 19563, a meno che sia disdetto prima di questa data
 conformemente alle disposizioni del numero 3 del presente articolo.
 2. Il presente Accordo sarà ratificato conformemente alle leggi costituzionali delle
-Alte Parti Contraenti e lo scambio degli strumenti di ratificazione sarà fatto
-all’Avana.
-3. Soltanto il fatto che una delle Alte Parti Contraenti non osserva più le disposizioni del presente Accordo permetterebbe all’altra Alta Parte Contraente di disdirlo,
+Alte Parti Contraenti e lo scambio degli strumenti di ratificazione sarà fatto all’Avana.
+3. Soltanto il fatto che una delle Alte Parti Contraenti non osserva più le disposizioni
+del presente Accordo permetterebbe all’altra Alta Parte Contraente di disdirlo,
 mediante preavviso di 90 giorni.
-In fede di che, i sottoscritti, debitamente autorizzati dai loro rispettivi Governi, hanno firmato il presente Accordo e vi hanno apposto i loro sigilli.
+In fede di che, i sottoscritti, debitamente autorizzati dai loro rispettivi Governi, hanno
+firmato il presente Accordo e vi hanno apposto i loro sigilli.
 Fatto all’Avana, il 30 marzo 1954, in quattro esemplari originali, dei quali due nella
 lingua francese e due nella lingua spagnola, entrambi i testi facendo parimente fede.
 
@@ -129,8 +129,8 @@ Miguel Angel Campa
 
 3
 
-La validità è stata prorogata fino al 31 dic. 2003 dallo scambio di lettere
-del 30 dic. 2002 (RU 2003 2569).
+La validità é stata prorogata, fino al 31 dic. 2004, mediante scambio di lettere del
+31 dic. 2003 (RU 2004 4025).
 
 3
 

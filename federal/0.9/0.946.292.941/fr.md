@@ -4,23 +4,22 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accord commercial du 30 mars 1954 entre la Confédération Suisse et la République de Cuba"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
+0.946.292.941
+
 Accord commercial
 entre la Confédération Suisse
 et la République de Cuba
-
-0.946.292.941
-
 Conclu le 30 mars 1954
 Entrée en vigueur le 14 avril 1954
 
-(Etat le 12 août 2003)
+(Etat le 31 août 2004)
 
 Le Gouvernement de la Confédération Suisse
 et le Gouvernement de la République de Cuba,
@@ -28,7 +27,6 @@ animés du désir de renforcer les liens de traditionnelle amitié existant entr
 pays moyennant le principe de l’égalité de traitement sous forme inconditionnelle et
 illimitée,
 ont convenu d’établir leurs relations commerciales sur les bases suivantes:
-
 Art. I
 1. Les Hautes Parties Contractantes s’engagent à s’accorder réciproquement le traitement inconditionnel et illimité de la nation la plus favorisée pour tout ce qui concerne les droits de douane avec leurs surtaxes, droits consulaires et autres droits et
 taxes de tous genres qui sont ou pourraient être appliqués lors de l’importation et de
@@ -57,10 +55,9 @@ Nonobstant les dispositions des articles I et II du présent accord, le traiteme
 nation la plus favorisée ne s’applique pas:
 a.
 
-Aux avantages que l’une des Hautes Parties Contractantes confère ou
-conférera à un pays voisin quelconque pour faciliter le trafic frontalier ou le
-trafic entre zones frontières déterminées et désignées comme telles dans les
-traités qui s’y rapportent.
+Aux avantages que l’une des Hautes Parties Contractantes confère ou conférera à un pays voisin quelconque pour faciliter le trafic frontalier ou le trafic
+entre zones frontières déterminées et désignées comme telles dans les traités
+qui s’y rapportent.
 
 b.
 
@@ -77,19 +74,19 @@ tous les domaines régis par le présent accord.
 Art. IV
 Les dispositions du présent accord seront applicables à la principauté de Liechtenstein aussi longtemps que celles-ci sera liée à la Suisse par un traité d’union douanière1.
 Art. V
-En ce qui concerne tous les droits ou impôts, tous les règlements et toutes les formalités applicables au transit, chacune des Hautes Parties Contractantes accordera
-au trafic de marchandises en transit provenant de ou destinées à l’autre Haute Partie
+En ce qui concerne tous les droits ou impôts, tous les règlements et toutes les formalités applicables au transit, chacune des Hautes Parties Contractantes accordera au
+trafic de marchandises en transit provenant de ou destinées à l’autre Haute Partie
 Contractante un traitement non moins favorable que celui qui est octroyé au trafic de
 marchandises en transit provenant d’un pays tiers ou destinées à ce dernier.
 Art. VI
 Dans la mesure où cela n’est pas contraire à la législation fiscale en vigueur à la date
-de la signature du présent accord, chacune des Hautes Parties Contractantes s’engage à ne pas appliquer aux produits importés du territoire de l’autre Haute Partie
+de la signature du présent accord, chacune des Hautes Parties Contractantes s’engage
+à ne pas appliquer aux produits importés du territoire de l’autre Haute Partie
 Contractante des taxes ou autres impôts intérieurs quelconques qui seraient supérieurs à ceux touchant directement ou indirectement les produits similaires d’origine
 nationale.
 Art. VII
 Le Gouvernement de chacune des Hautes Parties Contractantes examinera avec
 bienveillance toute demande que le Gouvernement de l’autre Haute Partie Contractante pourrait lui soumettre, se rapportant à l’application des clauses du présent accord.
-
 1
 
 2
@@ -126,8 +123,8 @@ de la République de Cuba:
 
 2
 
-Prorogé en dernier lieu jusqu’au 31 déc. 2003 par l’échange de lettres du
-30 déc. 2002 (RO 2003 2569).
+Prorogé en dernier lieu jusqu’au 31 déc. 2004 par l’échange de lettres du
+31 déc. 2003 (RO 2004 4025).
 
 3
 
