@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/169"
 title: "Ordinanza della CFB del 24 gennaio 2001 sui fondi d'investimento (OFI-CFB)"
 short: "OFI-CFB"
 lang: "it"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20010501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20010501-it-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20050401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui fondi d’investimento
 951.311.1
 
 (OFI-CFB)
-del 24 gennaio 2001 (Stato 1° maggio 2001)
+del 24 gennaio 2001 (Stato 22 marzo 2005)
 
 La Commissione federale delle banche (CFB),
 visti gli articoli 43 capoverso 2 e 53 capoverso 4 della legge federale del 18 marzo
@@ -32,32 +32,37 @@ Art. 1
 
 Definizioni
 
-1 Giusta l’articolo 36 OFI, sono considerati strumenti finanziari derivati (derivati) i
+1 Giusta l’articolo 36 OFI, sono considerati strumenti finanziari derivati (derivati) gli
 
-contratti finanziari il cui valore dipende dal prezzo di valori mobiliari, ai sensi dell’articolo 32 capoverso 1 della legge, o da tassi di riferimento quali tassi d’interesse,
-corsi di divise e indici.
-2 Significato dei termini utilizzati in questa sezione:
+strumenti il cui valore dipende da investimenti ai sensi dell’articolo 31 capoverso 1
+lettere a–e OFI, da indici finanziari, da tassi d’interesse, da tassi di cambio o da
+valute.3
+2 Ai fini della presente sezione si intende per:4
 
-a.
-
-Forma basilare di derivato:
-1. derivati quali
-– opzioni call o put su un’azione, un basket di azioni, un indice
-azionario, un future su azione o indice azionario, uno swap su
-azioni, un’obbligazione, un tasso d’interesse, un indice su obbligazioni o su tassi d’interesse, un future su tassi d’interesse o uno
-swap su tassi d’interesse, una divisa, un future su divise o uno
-swap su divise,
-– Swap su azioni, su tassi d’interesse o su divise,
-– Forward o future su un’azione, un basket di azioni o un indice
-azionario, un’obbligazione, un indice obbligazionario o un indice
-su tassi d’interesse, una divisa,
-– Forward Rate Agreement (operazione a termine su tassi d’interesse).
+a.5 Forma basilare di derivato:
+1. derivati quali:
+– opzioni call o put su un’azione, su un basket di azioni, su un indice
+azionario, su un future su azione o su un indice azionario, su uno
+swap su azioni, su un’obbligazione, su un tasso d’interesse, su un
+indice obbligazionario o di tassi d’interesse, su un future su tassi
+d’interesse o uno swap su tassi d’interesse, su un tasso di cambio,
+su un future su valuta o uno swap su valuta, su un credit default
+swap;
 
 RU 2001 1130
 1
 RS 951.31
 2
 RS 951.311
+3
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+4
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+5
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
 1
 
@@ -65,19 +70,24 @@ RS 951.311
 
 Credito
 
+–
+
 2.
 
-La forma basilare di derivato può essere
-– standardizzata o non standardizzata (personalizzata),
+swaps su azioni, su tassi d’interesse o su valute, nonché credit
+default swaps o total return swaps;
+– forward o future su un’azione, su un basket di azioni o un indice
+azionario, un’obbligazione, un indice obbligazionario o un indice
+su tassi d’interesse, su una divisa;
+– Forward Rate Agreement (operazione a termine su tassi
+d’interesse).
+La forma basilare di derivato può essere:
+– standardizzata o non standardizzata (personalizzata);
 – una cartavalore (warrant) o un diritto valore,
-– negoziata in borsa oppure su un altro mercato regolamentato e accessibile al pubblico, o fuori borsa (OTC, over-the-counter).
+– negoziata in borsa oppure su un altro mercato regolamentato e accessibile al pubblico, o conclusa fuori borsa (OTC, over-thecounter);
 
-2
-
-b.
-
-Valore base: valore mobiliare o tasso di riferimento da cui deriva lo strumento derivato.
-
+b.6 Valore base: investimento, indice finanziario, tasso d’interesse, tasso di
+cambio o valuta da cui risulta lo strumento derivato.
 c.
 
 Combinazione: combinazione di più forme basilari di derivati il cui valore
@@ -88,33 +98,51 @@ d.
 Derivati esotici: derivati il cui funzionamento non può essere descritto né da
 una forma basilare di derivati, né da una combinazione.
 
-e.
+e.7 Posizione in derivati a riduzione d’impegno: posizione in derivati il cui
+effetto economico è paragonabile alla vendita di un valore base (p. es. vendita di un’opzione call, vendita di un future, acquisto di un’opzione put, scambio del pagamento dell’interesse fisso contro il pagamento dell’ interesse
+variabile [swap di tassi d’interesse], o conclusione di un credit default swap
+in qualità di destinatario della garanzia).
+f.8
 
-Posizione in derivati a riduzione d’impegno: posizione il cui effetto sul piano economico è paragonabile alla vendita di un valore base (p. es. vendita di
-un’opzione call, vendita di un future, acquisto di un’opzione put o parte
-«pay» di uno swap).
-
-f.
-
-Posizione in derivati ad aumento d’impegno: posizione il cui effetto sul piano economico equivale all’acquisto di un valore base (p. es. acquisto di
-un’opzione call, acquisto di un future, vendita di un’opzione put o parte «receive» di uno swap).
+Posizione in derivati ad aumento d’impegno: posizione in derivati il cui
+effetto economico è paragonabile all’acquisto di un valore base (p. es. acquisto di un’opzione call, acquisto di un future, vendita di un’opzione put,
+scambio del pagamento dell’interesse variabile contro il pagamento
+dell’interesse fisso [swap di tassi d’interesse], o conclusione di un credit
+default swap in qualità di garante).
 
 g.
 
-Derivati simmetrici: derivati il cui potenziale di guadagno e di perdita è
-identico (p. es. future).
+Derivati simmetrici: derivati il cui potenziale di guadagno e di perdita è identico (p. es. future).
 
-h.
+h.9 Derivati asimmetrici: derivati il cui potenziale di guadagno e di perdita non è
+identico (p. es. opzioni o credit default swap). In caso di asimmetria positiva,
+il potenziale di guadagno è maggiore (p. es. opzioni call o put acquistate,
+oppure destinatario della garanzia in un credit default swap); in caso di
+6
+7
+8
+9
 
-Derivati asimmetrici: derivati il cui potenziale di guadagno e di perdita non è
-identico (p. es. opzioni). In caso di asimmetria positiva, il potenziale di guadagno è maggiore (p. es. opzioni call o put acquistate); in caso di asimmetria
-negativa, è maggiore il potenziale di perdita (p. es. opzioni call o put vendute).
+2
 
-i.
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
-Forward: operazione a termine non standardizzata e negoziata fuori borsa, le
-cui fluttuazioni di prezzo sono compensate solamente al momento del pareggio o della scadenza.
+Fondi d'investimento - O della CFB
 
+951.311.1
+
+asimmetria negativa, è maggiore il potenziale di perdita (p. es. opzioni call o
+put vendute, oppure garante in un credit default swap).
+i.10 Forward: operazione a termine non standardizzata e conclusa fuori borsa
+(OTC), le cui fluttuazioni di prezzo sono compensate solamente al momento
+del pareggio o della scadenza.
 j.
 
 Future: operazione a termine standardizzata, negoziata in borsa o su un altro
@@ -122,28 +150,25 @@ mercato regolamentato e accessibile al pubblico, il cui valore di mercato è
 determinato quotidianamente e le cui fluttuazioni di valore sono compensate
 giornalmente (mark-to-market).
 
-k.
-
-Swap: accordo sullo scambio di pagamenti a determinate scadenze future.
-L’entità dei singoli pagamenti è concordata definitivamente o fatta dipendere
-dal prezzo di un valore base o di più valori base. I pagamenti in uscita sono
-denominati parte «pay» mentre i pagamenti in entrata sono denominati parte
-«receive» di uno swap. La parte «pay» di una parte corrisponde alla parte
-«receive» della controparte e viceversa.
-
+k.11 Swap: accordo sullo scambio di pagamenti a determinate scadenze future o
+in caso di evento creditizio. L’entità dei singoli pagamenti è concordata definitivamente o fatta dipendere dal prezzo di un valore base o di più valori
+base.
 l.
 
 Derivati su tassi d’interesse: derivati su un’obbligazione, su un tasso d’interesse o un indice sui tassi, ecc.
 
-Fondi d’investimento - O della CFB
-
-951.311.1
-
+lbis.12 Derivato creditizio: accordo mediante il quale una parte (destinatario della
+protezione) trasferisce il rischio di credito a una controparte (garante).
 m. Valore contrattuale: corrisponde
 1. per uno swap, al prodotto fra il valore nominale del valore base e il
 moltiplicatore,
 2. per tutti gli altri derivati, al prodotto fra il valore venale del valore base
 e il moltiplicatore.
+
+10
+11
+12
+
 n.
 
 Moltiplicatore: numero di valori base contenuti in un contratto di derivati
@@ -151,7 +176,8 @@ Moltiplicatore: numero di valori base contenuti in un contratto di derivati
 
 o.
 
-Liquidità sintetica: valori base il cui rischio di mercato è coperto da una posizione in derivati simmetrica e a riduzione d’impegno.
+Liquidità sintetica: valori base il cui rischio di mercato è coperto da una
+posizione in derivati simmetrica e a riduzione d’impegno.
 
 p.
 
@@ -169,19 +195,30 @@ r.
 Fuori borsa (OTC, Over The Counter): operazioni fuori borsa o su un altro
 mercato regolamentato e accessibile al pubblico.
 
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Introdotta dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+3
+
+951.311.1
 Art. 2
+
+Credito
 
 Principi
 
-1 I derivati possono essere utilizzati unicamente nell’ambito dell’amministrazione
+1 I derivati possono essere utilizzati unicamente nell’ambito della gestione efficace
 
-ordinaria del patrimonio del fondo e per coprire i rischi valutari.
+del patrimonio del fondo.13
 2 L’utilizzo di derivati è ammesso unicamente se:
 
 a.
 
-i suoi effetti economici non comportano una modifica del carattere d’investimento illustrato nel regolamento del fondo stesso e nel prospetto, e ciò
-anche in presenza di situazioni di mercato eccezionali;
+i suoi effetti economici non comportano una modifica del carattere d’investimento illustrato nel regolamento del fondo stesso e nel prospetto, e ciò anche in presenza di situazioni di mercato eccezionali;
 
 b.
 
@@ -214,22 +251,22 @@ c.
 dispongono di mezzi tecnici ausiliari che garantiscono un utilizzo regolamentare.
 
 2 La direzione fissa in una direttiva interna le norme per l’utilizzo dei derivati. Tale
+
 direttiva dovrà essere aggiornata almeno una volta l’anno.
-
-3
-
-951.311.1
-
-Credito
-
 3 Per quanto la struttura e l’attività della direzione lo esigano, la direttiva interna
+
 regolamenta i punti seguenti:
+
+13
+14
+
+4
 
 a.
 
 Organizzazione:
 1. organizzazione della struttura e dei processi esecutivi,
-2. sistema interno di controllo (SIC),
+2.14 sistema di controllo interno (SCI) e compliance,
 3. istruzione, sorveglianza e controllo dei mandatari,
 4. procedura d’autorizzazione della direttiva;
 
@@ -244,30 +281,53 @@ c.
 
 Politica del rischio:
 1. derivati che possono essere utilizzati,
-2. esigenze nei confronti delle controparti,
-3. esigenze in materia di liquidità dei mercati,
-4. differenze fra la durata e/o la valuta dei mezzi monetari, da un lato, e
-delle posizioni in derivati, dall’altro, ai sensi dell’articolo 10 capoverso 3,
-5. controllo della «modified duration» e del rischio di deviazioni non parallele della curva dei rendimenti,
-6. esigenze sul piano della correlazione in caso di utilizzo di prodotti basket o indicizzati, come pure di derivati su tassi d’interesse;
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
+Fondi d'investimento - O della CFB
+
+2.
+3.
+4.
+5.
+6.
 d.
+
+951.311.1
+
+esigenze nei confronti delle controparti,
+esigenze in materia di liquidità dei mercati,
+differenze fra la durata e/o la valuta dei mezzi monetari, da un lato, e
+delle posizioni in derivati, dall’altro, ai sensi dell’articolo 10 capoverso 3,
+controllo della «modified duration» e del rischio di deviazioni non
+parallele della curva dei rendimenti,
+esigenze sul piano della correlazione in caso di utilizzo di prodotti basket o indicizzati, come pure di derivati su tassi d’interesse;
 
 Esecuzione e valutazione:
 1. documentazione delle operazioni,
 2. modelli di valutazione da utilizzare,
 3. fornitori di dati e dati da utilizzare.
 
-Art. 4
+Art. 415
 
 Pubblicità
 
-1 Nel regolamento e nel prospetto del fondo d’investimento sono descritti i derivati
+1 Nel regolamento e nel prospetto del fondo in valori mobiliari sono descritti i deri-
 
-che possono essere utilizzati per l’attuazione della politica d’investimento.
-2 Qualora l’utilizzo di derivati comporti rischi maggiori rispetto agli investimenti
+vati che possono essere utilizzati per l’attuazione della politica d’investimento.
+2 Il prospetto e il prospetto semplificato indicano se i derivati possono essere utiliz-
 
-diretti, o se tale utilizzo riveste una particolare importanza per la politica d’investimento, i rispettivi rischi devono essere resi pubblici.
+zati per ridurre o per aumentare l’impegno. Il prospetto deve inoltre illustrare in che
+modo il loro utilizzo incide sul profilo di rischio del fondo in valori mobiliari.
+3 Se un fondo in valori mobiliari può, per l’utilizzo di derivati, presentare un’elevata
+
+volatilità, detta caratteristica deve essere posta in particolare rilievo nel prospetto,
+nel prospetto semplificato e nei documenti pubblicitari.
+4 Se derivati creditizi possono essere utilizzati, i loro rischi specifici devono essere
+
+menzionati nel prospetto e nel prospetto semplificato.
 Art. 5
 
 Conclusione
@@ -278,26 +338,33 @@ mercato regolamentato, accessibile al pubblico.
 2 Le operazioni fuori borsa sono consentite qualora siano adempiuti i presupposti di
 
 cui agli articoli 6 e 7.
+Art. 616
 
-4
+Operazioni fuori borsa (OTC)
 
-Fondi d’investimento - O della CFB
+1 Le operazioni fuori borsa (OTC) possono essere concluse unicamente sulla base di
 
-Art. 6
+un contratto quadro standardizzato che risponda agli standard internazionali vigenti.
+2 La controparte deve:
+
+15
+16
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+5
 
 951.311.1
 
-Operazioni fuori borsa
-
-1 Le operazioni fuori borsa possono essere concluse unicamente sulla base di un
-
-contratto quadro standardizzato che risponda agli standard internazionali vigenti.
-2 La controparte deve:
+Credito
 
 a.
 
 essere un istituto bancario o finanziario specializzato in questo genere di
-operazioni;
+operazioni e soggetto a vigilanza;
 
 b.
 
@@ -307,24 +374,24 @@ c.
 
 adempiere i requisiti di solvibilità di cui all’articolo 7 capoverso 1.
 
-3 Qualora per un derivato negoziato fuori borsa non sia disponibile un prezzo di
+3 Un derivato fuori borsa (OTC) deve essere valutato quotidianamente in modo
 
-mercato
+affidabile e verificabile, e deve poter essere alienato, liquidato o chiuso con
+un’operazione di compensazione in ogni momento al valore venale.
+4 Qualora per un derivato concluso fuori borsa (OTC) non sia disponibile un prezzo
+
+di mercato:
 a.
 
-deve essere possibile determinarne in modo trasparente il prezzo al momento
-dell’acquisto e della vendita nonché per ogni giorno di valutazione;
+il prezzo deve essere determinabile in ogni momento partendo dal valore
+venale dei valori base, applicando modelli di valutazione adeguati e riconosciuti dalla prassi;
 
 b.
 
-il prezzo deve essere determinabile in ogni momento partendo dal valore venale dei valori base, applicando modelli di valutazione adeguati e riconosciuti dalla prassi;
+prima di una conclusione devono essere raccolte le offerte concrete di almeno due possibili controparti e deve essere accettata l’offerta più vantaggiosa
+tenendo conto della solvibilità, della distribuzione del rischio e della prestazione di servizi della controparte stessa; e
 
 c.
-
-prima di una conclusione devono essere raccolte le offerte concrete di almeno due possibili controparti e deve essere accettata l’offerta più vantaggiosa tenendo conto della solvibilità, della distribuzione del rischio e della
-prestazione di servizi della controparte stessa; e
-
-d.
 
 la conclusione dell’operazione e la definizione del prezzo vanno documentate.
 
@@ -353,17 +420,10 @@ agenzie riconosciute dalla CFB, sarà determinante il rating più basso.
 
 sto, le posizioni ancora aperte dovranno essere pareggiate entro un termine adeguato
 e salvaguardando gli interessi dell’investitore.
-4 I requisiti di cui al capoverso 1 non sono applicabili alla banca depositaria del fon-
+4 I requisiti di cui al capoverso 1 non sono applicabili alla banca depositaria del
 
-do d’investimento.
-
-5
-
-951.311.1
-
+fondo d’investimento.
 Art. 8
-
-Credito
 
 Posizioni in derivati a riduzione d’impegno:
 
@@ -372,22 +432,32 @@ Posizioni in derivati a riduzione d’impegno:
 se:
 a.
 
+6
+
 gli impegni assunti sono costantemente coperti dai valori base sottostanti ai
 derivati; e
 
-b.
+Fondi d'investimento - O della CFB
 
-la direzione del fondo può disporre in ogni momento e illimitatamente dei
-valori base e questi ultimi non sono oggetto né di operazioni di prestito di
-valori mobiliari, né di operazioni di pensione.
+951.311.1
 
-2 Le posizioni in derivati a riduzione d’impegno su un indice o su un basket di valori
-possono essere accettate unicamente se esiste una stretta correlazione fra la composizione dell’indice o del basket e la composizione dei valori base di copertura.
-3 Posizioni in derivati a riduzione d’impegno su tassi d’interesse possono essere accettate unicamente se:
+b.17 la direzione del fondo può disporre in ogni momento e illimitatamente dei
+valori base. Questi ultimi non devono essere oggetto né di operazioni di prestito di valori mobiliari, né di operazioni di pensione, fatta eccezione per i
+derivati su un tasso di cambio o su una valuta.
+1bis I valori base possono essere utilizzati contemporaneamente a copertura di più
+posizioni in derivati a riduzione d’impegno, se tali posizioni comportano un rischio
+di mercato, di credito o di valuta e se si fondano sui medesimi valori di base.18
+2 Le posizioni in derivati a riduzione d’impegno su un indice, quale un indice azio-
 
+nario o creditizio, o su un basket, quale un basket azionario o un basket di crediti,
+possono essere accettate unicamente se esiste una stretta correlazione fra la composizione dell’indice o del basket e la composizione dei valori base di copertura.19
+3 Posizioni in derivati a riduzione d’impegno su tassi d’interesse possono essere ac-
+
+cettate unicamente se:
 a.
 
-fra i valori base dei derivati su tassi d’interesse e il portafoglio obbligazionario di copertura esiste una stretta correlazione per quanto concerne solvibilità e durata;
+fra i valori base dei derivati su tassi d’interesse e il portafoglio obbligazionario di copertura esiste una stretta correlazione per quanto concerne solvibilità
+e durata;
 
 b.
 
@@ -406,36 +476,54 @@ Copertura delle posizioni in derivati a riduzione d’impegno
 1 Le posizioni in derivati a riduzione d’impegno su azioni e altri titoli o diritti di
 
 partecipazione sono coperte se la quantità di valori base corrisponde:
-a.
-
-per opzioni call, future e forward venduti e per swap (parte «pay»): al prodotto del numero di contratti per il moltiplicatore;
-
+a.20 per opzioni call, future e forward venduti e per swap: al prodotto del numero
+di contratti per il moltiplicatore;
 b.
 
-per opzioni put acquistate: al prodotto del numero di contratti per il moltiplicatore e per il coefficiente delta. Qualora il delta non sia calcolato, si applica un valore delta di un’unità.
+per opzioni put acquistate: al prodotto del numero di contratti per il moltiplicatore e per il coefficiente delta. Qualora il delta non sia calcolato, si
+applica un valore delta di un’unità.
 
-2 Le posizioni in derivati a riduzione d’impegno su indici azionari, basket azionari e
-divise sono coperte se il valore venale dei valori base corrisponde:
+2 Le posizioni in derivati a riduzione d’impegno su indici azionari, basket azionari,
 
+tassi di cambio e valute sono coperte se il valore venale dei valori base corrisponde:
 a.
 
-per opzioni call, future, forward venduti e per swap (parte «pay»): al prodotto del numero di contratti per il valore contrattuale;
+17
+18
+19
+20
 
+per opzioni call, future e forward venduti, nonché per swap: al prodotto del
+numero di contratti per il valore contrattuale;
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Introdotto dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+7
+
+951.311.1
 b.
+
+Credito
 
 per opzioni put acquistate: al prodotto del numero di contratti per il valore
 contrattuale e per il delta. Qualora il delta non sia calcolato, si applica un
-valore delta di un’unità.
+valore delta di un’unità.21
 
-3 Per la copertura di posizioni in derivati a riduzione d’impegno su tassi d’interesse
-si applicano per analogia le disposizioni di cui ai capoversi 1 o 2.
-4 Le posizioni in derivati su tassi d’interesse a riduzione d’impegno non devono essere totalmente coperte dai valori base se:
+Per la copertura di posizioni in derivati a riduzione d’impegno su derivati su tassi
+d’interesse o su derivati creditizi si applicano per analogia le disposizioni di cui ai
+capoversi 1 o 2.22
 
-6
+3
 
-Fondi d’investimento - O della CFB
-
-951.311.1
+4 Le posizioni in derivati su tassi d’interesse a riduzione d’impegno non devono
+essere totalmente coperte dai valori base se:
 
 a.
 
@@ -493,9 +581,29 @@ nell’ambito dei limiti massimi previsti dalla legge e dal regolamento.
 
 vati ad aumento d’impegno, dall’altro, sono differenti, si deve tenere debito conto
 dei rischi ivi connessi.
-4 La somma di tutte le posizioni in derivati ad aumento d’impegno, calcolata secondo le modalità previste all’articolo 17 capoverso 1, non deve mai eccedere il 49
-per cento del patrimonio totale del fondo.
+4 ... 23
 
+21
+22
+23
+
+8
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
+
+951.311.1
+
+5 I mezzi monetari possono essere utilizzati contemporaneamente a copertura di più
+
+posizioni in derivati ad aumento d’impegno, se tali posizioni comportano un rischio
+di mercato o di credito e se si fondano sui medesimi valori di base.24
 Art. 11
 
 Copertura delle posizioni in derivati ad aumento d’impegno
@@ -517,24 +625,23 @@ c.
 
 per i forward acquistati: al prodotto del numero di contratti per il moltiplicatore e per il corso a termine pagato al momento della conclusione dell’operazione;
 
-7
-
-951.311.1
-
-Credito
-
-d.
-
-per gli swap (parte «receive»): al prodotto del numero di contratti per il valore contrattuale;
-
+d.25 per gli swap: al prodotto del numero di contratti per il valore contrattuale;
 e.
 
 per le opzioni put vendute: al prodotto del numero di contratti per il moltiplicatore e per il prezzo d’esercizio.
 
-2 Per la copertura delle posizioni in derivati ad aumento d’impegno su tassi d’interesse si applicano per analogia le disposizioni di cui al capoverso 1.
-3 Le posizioni in derivati ad aumento d’impegno su tassi d’interesse non devono es-
+2 Per la copertura delle posizioni in derivati ad aumento d’impegno su derivati su
 
-sere totalmente coperte da mezzi monetari se:
+tassi d’interesse o su derivati creditizi si applicano per analogia le disposizioni di cui
+al capoverso 1.26
+3 Le posizioni in derivati ad aumento d’impegno su tassi d’interesse non devono
+
+essere totalmente coperte da mezzi monetari se:
+
+24
+25
+26
+
 a.
 
 sono appositamente create allo scopo di aumentare la modified duration di
@@ -551,15 +658,31 @@ la modified duration del portafoglio obbligazionario, compresi i derivati su
 tassi d’interesse utilizzati, non supera mai l’8 per cento. Il regolamento del
 fondo può stabilire un valore più alto o più basso.
 
+Introdotto dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+9
+
+951.311.1
 Art. 12
 
-Derivati su divise
+Credito
 
-1 La parte a riduzione d’impegno di un derivato su divise deve essere coperta giusta
+Derivati su tassi di cambio e valute27
 
-l’articolo 9 capoverso 2.
-2 Gli investimenti o la detenzione di liquidità di cui all’articolo 32 OFI devono essere ammessi, a norma di regolamento del fondo, nella valuta della parte ad aumento
-d’impegno.
+1 La parte a riduzione d’impegno di un derivato su un tasso di cambio o su una
+
+valuta deve essere coperta conformemente all’articolo 9 capoverso 2.28
+2 Gli
+
+investimenti o la detenzione di liquidità di cui all’articolo 32 OFI devono
+essere ammessi, a norma di regolamento del fondo, nella valuta della parte ad
+aumento d’impegno.
+
 3 Transazioni su altre valute sono consentite unicamente se:
 
 a.
@@ -575,6 +698,21 @@ c.
 non si generano, nell’insieme, spese supplementari rispetto a una transazione
 diretta.
 
+Art. 12a29
+
+Derivati creditizi
+
+1 Un derivato creditizio ad aumento d’impegno non è considerato una fideiussione ai
+
+sensi dell’articolo 35 capoverso 2 OFI.
+2 Il debitore di riferimento di un derivato creditizio deve avere in essere titoli di
+
+partecipazione, titoli di credito o diritti di credito che sono negoziati in borsa o su un
+altro mercato regolamentato e accessibile al pubblico.
+3 Una Credit Linked Note è autorizzata quale investimento, se il corrispondente
+
+derivato creditizio è ammissibile ai sensi della presente ordinanza. Se un versamento
+supplementare è esigibile alla scadenza, esso deve essere coperto da mezzi monetari.
 Art. 13
 
 Combinazioni
@@ -586,7 +724,11 @@ già soddisfano le condizioni della presente ordinanza.
 
 stantemente fra zero e meno uno, è consentito derogare nel modo seguente al capoverso 1:
 
-8
+27
+28
+29
+
+10
 
 a.
 
@@ -599,7 +741,14 @@ b.
 Le posizioni in derivati ad aumento d’impegno di una combinazione non
 devono essere coperte da mezzi monetari.
 
-Fondi d’investimento - O della CFB
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Introdotto dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
 
 951.311.1
 
@@ -617,17 +766,20 @@ prendere in considerazione unicamente quella che presenta il prodotto più
 elevato risultante dal numero di contratti e dal valore contrattuale con questo
 prodotto, moltiplicato per -1.
 
-3 Se il delta di una combinazione sulla totalità dei prezzi dei valori base oscilla costantemente fra zero e uno, è consentito derogare nel modo seguente al capoverso 1:
+3 Se il delta di una combinazione sulla totalità dei prezzi dei valori base oscilla
 
+costantemente fra zero e uno, è consentito derogare nel modo seguente al capoverso
+1:
 a.
 
-Le posizioni in derivati a riduzione d’impegno di una combinazione non devono essere coperte dai valori base.
+Le posizioni in derivati a riduzione d’impegno di una combinazione non
+devono essere coperte dai valori base.
 
 b.
 
-Delle posizioni in derivati ad aumento d’impegno di una combinazione, deve essere coperta da mezzi monetari solamente la forma basilare di derivati
-con il più alto prezzo d’esercizio. Al riguardo si calcola un delta pari
-all’unità.
+Delle posizioni in derivati ad aumento d’impegno di una combinazione, deve
+essere coperta da mezzi monetari solamente la forma basilare di derivati con
+il più alto prezzo d’esercizio. Al riguardo si calcola un delta pari all’unità.
 
 c.
 
@@ -680,10 +832,9 @@ b.
 
 essere preso in considerazione, ai fini dell’osservanza dei limiti minimi regolamentari di cui all’articolo 17 capoverso 2.
 
-9
+11
 
 951.311.1
-
 Art. 15
 
 Credito
@@ -697,9 +848,9 @@ questa ordinanza.
 2 Per un’obbligazione a opzione, la rispettiva opzione (warrant) deve essere trattata
 
 come un derivato secondo le disposizioni della presente ordinanza.
-3 Se al momento della conversione di un’obbligazione convertibile è esigibile un
+3 Se, per un’obbligazione convertibile, un versamento supplementare è esigibile al
 
-pagamento supplementare, quest’ultimo deve essere coperto con mezzi monetari.
+momento della conversione, esso deve essere coperto da mezzi monetari.30
 4 I prodotti strutturati sono da considerare alla stregua di combinazioni o di derivati
 
 esotici secondo le disposizioni della presente ordinanza.
@@ -707,65 +858,63 @@ Art. 16
 
 Direttive generali di conteggio
 
-1 Ai fini dell’osservanza delle limitazioni d’investimento legali e regolamentari (li-
+1 Ai
 
-miti massimi e limiti minimi) si devono considerare:
+fini dell’osservanza delle limitazioni d’investimento legali e regolamentari
+(limiti massimi e limiti minimi) si devono considerare:
 a.
 
 gli investimenti ai sensi dell’articolo 31 OFI;
 
-b.
-
-le liquidità, ai sensi dell’articolo 32 OFI, che non sono depositate presso la
-banca depositaria;
-
+b.31 le liquidità ai sensi dell’articolo 32 OFI;
 c.
 
 i derivati;
 
-d.
-
-i crediti nei confronti delle parti a delle operazioni su derivati.
-
+d.32 i crediti nei confronti delle parti risultanti da operazioni fuori borsa (OTC).
 2 Se una limitazione d’investimento viene trascesa nel suo massimo a seguito di variazioni di mercato o di modifiche del patrimonio del fondo, trova applicazione
 l’articolo 29 capoverso 2 OFI.
 3 Se, a seguito di variazioni di mercato o di modifiche del patrimonio del fondo, una
 
 limitazione d’investimento viene trascesa nel suo minimo, trova applicazione per
 analogia l’articolo 29 capoverso 2 OFI.
-4 Se, a seguito di una variazione del delta, una limitazione d’investimento viene trascesa nel suo minimo o nel suo massimo, la situazione regolamentare dovrà essere
-ripristinata entro il termine di un giorno feriale bancario.
+4 Se, a seguito di una variazione del delta, una limitazione d’investimento viene
 
+trascesa nel suo minimo o nel suo massimo, la situazione regolamentare dovrà essere
+ripristinata entro il termine di un giorno feriale bancario.
 Art. 17
 
 Conteggio di derivati
 
-1 Ai
+1 Ai fini dell’osservanza dei limiti massimi legali e regolamentari, in particolare
 
-fini dell’osservanza dei limiti massimi legali e regolamentari, in particolare
 delle direttive sulla distribuzione del rischio, i derivati devono essere considerati
 come segue:
+a.33 per future e forward acquistati o swap (parte ad aumento d’impegno): il prodotto del numero di contratti per il valore contrattuale;
 
-10
+30
+31
+32
 
-a.
+12
 
-per future e forward acquistati o swap (parte «receive»): il prodotto del numero di contratti per il valore contrattuale;
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
-b.
+Fondi d'investimento - O della CFB
 
-per future e forward venduti o swap (parte «pay»): il prodotto del numero di
-contratti (negativo) per il valore contrattuale;
+951.311.1
 
+b.34 per future e forward venduti o swap (parte a riduzione d’impegno): il prodotto del numero di contratti (negativo) per il valore contrattuale;
 c.
 
 per opzioni call acquistate: il prodotto del numero di contratti per il valore
 contrattuale e per il delta. Qualora non si calcoli il delta, si applica un valore
 delta di un’unità;
-
-Fondi d’investimento - O della CFB
-
-951.311.1
 
 d.
 
@@ -783,17 +932,10 @@ per opzioni put vendute: il prodotto del numero di contratti per il valore
 contrattuale.
 
 2 Ai fini dell’osservanza dei limiti minimi regolamentari, i derivati devono essere
+
 considerati come segue:
-
-a.
-
-per future e forward acquistati o swap (parte «receive»): il prodotto del numero di contratti per il valore contrattuale;
-
-b.
-
-per future e forward venduti o swap (parte «pay»): il prodotto del numero di
-contratti (negativo) per il valore contrattuale;
-
+a.35 per future e forward acquistati o swap (parte ad aumento d’impegno): il prodotto del numero di contratti per il valore contrattuale;
+b.36 per future e forward venduti o swap (parte a riduzione d’impegno): il prodotto del numero di contratti (negativo) per il valore contrattuale;
 c.
 
 per opzioni call acquistate: il prodotto del numero di contratti per il valore
@@ -802,8 +944,7 @@ considerate;
 
 d.
 
-per opzioni call vendute: il prodotto del numero di contratti per il valore
-contrattuale e per meno uno;
+per opzioni call vendute: il prodotto del numero di contratti per il valore contrattuale e per meno uno;
 
 e.
 
@@ -825,34 +966,34 @@ Conteggio dei crediti nei confronti delle controparti
 1 I crediti nei confronti delle controparti relativi a operazioni su derivati vanno cal-
 
 colati sulla base dei valori di rimpiazzo attuali.
-2 I valori di rimpiazzo positivi o negativi relativi a operazioni su derivati con la me-
 
-desima controparte possono essere compensati se con tale controparte è stato stipulato un accordo di compensazione (netting) che adempie i presupposti dell’articolo
-12f dell’ordinanza del 17 maggio 19723 sulle banche e casse di risparmio.
-3 I crediti da operazioni su derivati esistenti nei confronti di un ufficio centrale di
+33
+34
+35
+36
 
-clearing di una borsa, o di un altro mercato regolamentato, accessibile al pubblico,
-non devono essere considerati se:
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
-3
-
-a.
-
-esso è soggetto a una vigilanza adeguata; e
-
-b.
-
-i contratti e la copertura sono sottoposti a una valutazione giornaliera ai corsi di mercato con perequazione quotidiana dei margini.
-
-RS 952.02
-
-11
+13
 
 951.311.1
 
-Art. 19
-
 Credito
+
+2 I valori di rimpiazzo positivi o negativi relativi a operazioni su derivati con la me-
+
+desima controparte possono essere compensati se con tale controparte è stato stipulato un accordo di compensazione (netting) che adempie i presupposti dell’articolo
+12f dell’ordinanza del 17 maggio 197237 sulle banche e casse di risparmio.
+3 ... 38
+
+Art. 19
 
 Pareggio
 
@@ -863,40 +1004,59 @@ sussiste alcun obbligo di copertura ai sensi degli articoli 9 e 11 ed esse non d
 essere considerate nelle limitazioni d’investimento legali e regolamentari.
 2 Per la controparte di tali derivati restano validi gli articoli 16-18.
 
-Art. 20
+Art. 2039
 
 Valutazione
 
 1 I derivati negoziati in borsa o su un altro mercato regolamentato e accessibile al
 
-pubblico, come pure i derivati negoziati fuori borsa, per i quali sono disponibili i
-prezzi di mercato, sono valutati ai corsi attuali pagati sul mercato principale. I corsi
-devono provenire da una fonte esterna indipendente dalla direzione del fundo e dei
-suoi mandatari, specializzata in questo genere di operazioni.
-2 Se per i derivati non sono disponibili i corsi attuali o se per i derivati negoziati fuo-
+pubblico, come pure i derivati conclusi fuori borsa (OTC), per i quali sono disponibili i prezzi di mercato, sono valutati ai corsi attuali pagati sul mercato principale. I
+corsi devono provenire da una fonte esterna indipendente dalla direzione del fondo e
+dai suoi mandatari, specializzata in questo genere di operazioni.
+2 Se per i derivati non sono disponibili i corsi attuali o se per i derivati conclusi fuori
 
-ri borsa non sono ottenibili i prezzi di mercato, essi devono essere valutati, mediante
-modelli di valutazione adeguati e generalmente riconosciuti, facendo riferimento al
-valore venale dei valori base sottostanti ai derivati. Le valutazioni devono essere
-documentate e verificabili in ogni momento.
+borsa (OTC) non sono ottenibili i prezzi di mercato, essi devono essere valutati,
+mediante modelli di valutazione adeguati e generalmente riconosciuti, facendo
+riferimento al valore venale dei valori base sottostanti ai derivati. Le valutazioni
+devono essere documentate e verificabili in ogni momento.
 
 Sezione 2: Prestito di valori mobiliari («securities lending»)
-Art. 21
+Art. 2140
 
 Definizione
 
-Ai sensi della presente sezione, prestito di valori mobiliari significa: negozio giuridico simile al mutuo con il quale la direzione del fondo, in quanto mutuante, si obbliga a trasferire temporaneamente al mutuatario la proprietà di determinati valori
+Ai sensi della presente sezione, prestito di valori mobiliari significa: negozio giuridico simile al mutuo con il quale la direzione del fondo, in quanto mutuante, si
+obbliga a trasferire temporaneamente al mutuatario la proprietà di determinati valori
 mobiliari, mentre il mutuatario si obbliga a restituire al mutuante valori mobiliari
-della stessa specie (genere di titoli e valore), quantità e qualità e a trasferirgli durante
-il prestito i redditi maturati.
+identici per genere (numero di valore), quantità e qualità e a trasferirgli i redditi
+maturati durante il prestito.
+
+37
+38
+39
+40
+
+14
+
+RS 952.02
+Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
+
 Art. 22
+
+951.311.1
 
 Principi
 
-1 La direzione del fondo può prestare valori mobiliari a un mutuatario a proprio no-
+1 La direzione del fondo può prestare valori mobiliari a un mutuatario a proprio
 
-me e per proprio conto («principal») o dare il mandato a un intermediario di mettere
-a disposizione di un mutuatario i valori mobiliari, sia fiduciariamente per rappresentanza indiretta («agent»), sia per rappresentanza diretta («finder»), nel rispetto
+nome e per proprio conto («principal») o dare il mandato a un intermediario di mettere a disposizione di un mutuatario i valori mobiliari, sia fiduciariamente per rappresentanza indiretta («agent»), sia per rappresentanza diretta («finder»), nel rispetto
 delle disposizioni della presente sezione.
 2 La direzione del fondo stipula con ogni mutuatario o con ogni intermediario, un
 
@@ -904,21 +1064,14 @@ contratto quadro standardizzato concernente il prestito di valori mobiliari.
 3 La direzione fissa in una direttiva interna le norme per il prestito di valori mobi-
 
 liari. Tale direttiva dovrà essere aggiornata almeno una volta l’anno.
-
-12
-
-Fondi d’investimento - O della CFB
-
 Art. 23
-
-951.311.1
 
 Mutuatari e intermediari ammessi
 
 1 La direzione del fondo effettua le operazioni di prestito solamente con mutuatari,
 
 rispettivamente intermediari, di prim’ordine specializzati in tale genere di operazioni, come banche, broker e compagnie di assicurazione, nonché con organizzazioni di clearing di valori mobiliari riconosciute che garantiscano un’esecuzione
-ineccepibile dei prestiti di valori mobiliari..
+ineccepibile dei prestiti di valori mobiliari.
 2 La
 
 direzione del fondo necessita del consenso della banca depositaria qualora
@@ -932,9 +1085,11 @@ Valori mobiliari che possono essere oggetto di prestito
 1 La direzione può dare in prestito tutti i generi di valori mobiliari di cui all’arti-
 
 colo 32 capoverso 1 della legge.
-2 La direzione non può, durante la durata delle operazioni, prestare quei valori mo-
+2 La direzione non può, durante la durata delle operazioni, prestare quei valori mobi-
 
-biliari che costituiscono i valori base di strumenti finanziari derivati di qualsiasi genere o che sono stati accettati nell’ambito di reverse repo.
+liari che costituiscono i valori base di strumenti finanziari derivati o che sono stati
+accettati nell’ambito di reverse repo. I valori mobiliari che servono a copertura di
+derivati su un tasso di cambio o su una valuta non sono considerati vincolati.41
 Art. 25
 
 Condizioni e termini di disdetta
@@ -943,33 +1098,40 @@ La disdetta della singola operazione nonché del contratto quadro standardizzato
 un prestito di valori mobiliari deve essere possibile in ogni momento. Qualora sia
 stato convenuto un termine di disdetta, la sua durata non può superare i 10 giorni
 feriali bancari.
-Art. 26
+
+41
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+15
+
+951.311.1
+Art. 2642
+
+Credito
 
 Estensione e durata
 
-1 Se la direzione deve rispettare un termine di disdetta prima di poter di nuovo di-
+1 Se la direzione deve rispettare un termine di disdetta prima di poter di nuovo
 
-sporre giuridicamente dei valori mobiliari prestati, essa non può prestare più del 50
-per cento di ogni categoria di valori mobiliari (valori) che possono essere oggetto di
-un prestito. In questo caso, la durata effettiva del prestito di valori mobiliari è limitata a 30 giorni civili.
-2 Per contro, se il mutuatario o l’intermediario garantiscono contrattualmente alla
-direzione che, il giorno feriale stesso o quello successivo, essa potrà di nuovo disporre giuridicamente dei valori mobiliari prestati, per ogni genere di titolo (valori)
-la direzione potrà prestare l’intera consistenza che può essere data in prestito. In
-questo caso, la durata effettiva del prestito di valori mobiliari è illimitata.
+disporre giuridicamente dei valori mobiliari prestati, essa non può prestare più del
+50 per cento di ogni genere di valori mobiliari (numero di valore) che possono
+essere oggetto di un prestito. In questo caso, la durata effettiva del prestito di valori
+mobiliari è limitata a 30 giorni civili.
+2 Se il mutuatario o l’intermediario garantisce contrattualmente alla direzione che, il
 
+giorno feriale stesso o quello successivo, essa potrà di nuovo disporre giuridicamente dei valori mobiliari prestati, tutti i valori mobiliari dello stesso genere (numero di
+valore) potranno essere oggetto di prestito. In questo caso, la durata effettiva del
+prestito di valori mobiliari è illimitata.
 Art. 27
 
 Contenuto minimo del contratto quadro standardizzato
 
-1 Il contratto quadro standardizzato deve adempiere agli standard internazionali vi-
+1 Il
 
-genti.
-
-13
-
-951.311.1
-
-Credito
+contratto quadro standardizzato deve adempiere agli standard internazionali
+vigenti.
 
 2 Nel contratto quadro standardizzato vanno indicati sia i fondi d’investimento, i cui
 
@@ -978,6 +1140,12 @@ esclusi dalle operazioni di prestito.
 3 Nel contratto quadro standardizzato stipulato con il mutuatario o con l’interme-
 
 diario, la direzione del fondo conviene che:
+
+42
+43
+
+16
+
 a.
 
 a garanzia del diritto di restituzione, egli deve dare in pegno o cedere in proprietà garanzie a favore della direzione;
@@ -997,8 +1165,8 @@ egli è responsabile nei confronti della direzione del fondo:
 1. del pagamento puntuale e integrale dei redditi conseguiti durante il periodo del prestito,
 2. dell’esercizio di altri diritti, come ad esempio i diritti di conversione e i
 diritti di opzione, e
-3. della restituzione, conformemente al contratto, dei valori mobiliari della
-stessa specie, qualità e quantità;
+3.43 della restituzione, conformemente al contratto, dei valori mobiliari
+identici per genere (numero di valore), qualità e quantità;
 
 e.
 
@@ -1010,7 +1178,16 @@ f.
 è escluso il rischio di compensazione dei valori mobiliari prestati con crediti
 del mutuatario o dell’intermediario.
 
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
+
 Art. 28
+
+951.311.1
 
 Garanzie
 
@@ -1022,7 +1199,8 @@ liquidità;
 
 b.
 
-valori mobiliari a interesse fisso o variabile della Confederazione, dei Cantoni e dei Comuni;
+valori mobiliari a interesse fisso o variabile della Confederazione, dei
+Cantoni e dei Comuni;
 
 c.
 
@@ -1041,19 +1219,12 @@ che aderisce al Trattato sullo Spazio Economico Europeo o negli Stati Uniti
 d’America (USA), e che sono state emesse da società figuranti in un indice
 rappresentativo di valori ad alta capitalizzazione.
 
-2 Qualora un emittente, un garante o una banca terza disponga di più rating attribuiti
+2 Qualora un emittente, rispettivamente i valori mobiliari trasferiti come garanzia, un
+garante o una banca terza disponga di più rating attribuiti da diverse agenzie riconosciute dalla CFB, sarà determinante il rating più basso.44
+3
 
-da diverse agenzie riconosciute dalla CFB, sarà determinante il rating più basso.
-
-14
-
-Fondi d’investimento - O della CFB
-
-951.311.1
-
-3 Se il rating di un emittente, di un garante o di una banca terza scende al di sotto del
-
-rating minimo necessario, devono essere date nuove garanzie che adempiano i requisiti, a meno che l’operazione non venga immediatamente disdetta.
+Se questo rating scende al di sotto del rating minimo necessario, devono essere date
+nuove garanzie che adempiano i requisiti, a meno che l’operazione non venga immediatamente disdetta.45
 4 Le azioni possono essere accettate in garanzia soltanto se sono giornalmente valu-
 
 tabili e facilmente negoziabili. Esse possono essere accettate unicamente al valore
@@ -1062,8 +1233,7 @@ della volatilità dell’azione e deve essere almeno pari al 15 per cento.
 5 La direzione non può prestare, costituire a sua volta in pegno o vendere le garanzie
 
 che le sono state date in pegno o cedute in proprietà, né utilizzarle nell’ambito di
-operazioni di pensione o a copertura di impegni in strumenti finanziari derivati di
-qualsivoglia genere.
+operazioni di pensione o a copertura di impegni in strumenti finanziari derivati.46
 6 La direzione deve essere in grado di attribuire eventuali pretese, rimaste scoperte
 
 dopo la realizzazione delle garanzie, a quei fondi d’investimento i cui valori mobiliari sono stati oggetto delle corrispondenti operazioni di prestito.
@@ -1073,6 +1243,23 @@ Obblighi particolari della banca depositaria
 
 Per l’esecuzione dei prestiti di valori mobiliari, la banca depositaria deve adempiere
 i seguenti obblighi:
+44
+45
+46
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+17
+
+951.311.1
+
+Credito
+
 a.
 
 Informa periodicamente la direzione del fondo sulle operazioni di prestito
@@ -1087,21 +1274,20 @@ c.
 Provvede a garantire un’esecuzione sicura e conforme al contratto dei prestiti di valori mobiliari verificando in particolare che le garanzie adempiano i
 requisiti.
 
-d.
-
-Anche durante le operazioni di prestito, compie gli atti di amministrazione
+d.47 Anche durante le operazioni di prestito, compie gli atti di amministrazione
 previsti dal regolamento di deposito ed esercita tutti i diritti collegati con i
-valori mobiliari prestati.
-
+valori mobiliari prestati, nella misura in cui non sono stati ceduti conformemente al contratto quadro.
 Art. 30
 
 Inventario, conto patrimoniale, computo sulle limitazioni
 d’investimento
 
 1 I valori mobiliari prestati devono essere tenuti nell’inventario del patrimonio del
+
 fondo con l’indicazione «prestati» e continuare ad essere presi in considerazione
 come sempre nel conto patrimoniale.
 2 Ai fini dell’osservanza delle limitazioni d’investimento legali e regolamentari, i
+
 valori mobiliari prestati devono sempre essere considerati.
 
 Sezione 3: Pensione di valori mobiliari («repo, reverse repo»)
@@ -1109,27 +1295,24 @@ Art. 31
 
 Definizioni
 
-Significato dei termini utilizzati in questa sezione:
-
-15
-
-951.311.1
-
-Credito
-
+Ai fini della presente sezione si intende per:48
 a.
 
 Operazioni di pensione: termine generico per repo o per sale and repurchase
 agreement nonché, come operazione inversa, per reverse repo o reverse sale
 and repurchase agreement.
 
-b.
-
-Repo: negozio giuridico che indica la vendita di valori mobiliari da parte del
+b.49 Repo: negozio giuridico che indica la vendita di valori mobiliari da parte del
 cedente al cessionario, vincolata al contestuale riacquisto di valori mobiliari
-della stessa specie (genere di titoli e valore), quantità e qualità, ad una data
-futura definita o non definita. Durante l’operazione di pensione, il cessionario deve trasferire al cedente i redditi conseguiti. Il rischio di corso dei valori
-mobiliari rimane presso il cedente.
+identici per genere (numero di valore), quantità e qualità, ad una data futura
+definita o non definita. Durante l’operazione di pensione, il cessionario deve
+trasferire al cedente i redditi conseguiti. Il rischio di corso dei valori mobiliari rimane presso il cedente.
+
+47
+48
+49
+
+18
 
 c.
 
@@ -1137,9 +1320,21 @@ Reverse repo: operazione di repo nell’ottica della controparte (cessionario).
 
 d.
 
-Interesse repo: differenza fra il prezzo di vendita e quello d’acquisto di valori mobiliari.
+Interesse repo: differenza fra il prezzo di vendita e quello d’acquisto di
+valori mobiliari.
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
 
 Art. 32
+
+951.311.1
 
 Principi
 
@@ -1151,9 +1346,8 @@ rispetto delle disposizioni della presente sezione.
 2 La direzione del fondo stipula con ogni controparte, rispettivamente con ogni in-
 
 termediario, un contratto quadro standardizzato concernente le operazioni di pensione di valori mobiliari.
-3 La direzione fissa in una direttiva interna le norme per la pensione di valori mobi-
+3 La direzione fissa in una direttiva interna le norme per la pensione di valori mobiliari. Tale direttiva dovrà essere aggiornata almeno una volta l’anno.
 
-liari. Tale direttiva dovrà essere aggiornata almeno una volta l’anno.
 Art. 33
 
 Controparti e intermediari ammessi
@@ -1165,28 +1359,22 @@ ineccepibile delle operazioni di pensione.
 2 La
 
 direzione del fondo necessita del consenso della banca depositaria qualora
-quest’ultima non partecipi alle operazioni di pensione né in qualità di controparte,
-né di intermediario. La banca depositaria può rifiutare il proprio consenso unicamente nel caso in cui essa non possa espletare le sue funzioni legali e contrattuali di
-regolamento, deposito, informazione e controllo.
+quest’ultima non partecipi alle operazioni di pensione né in qualità di controparte, né
+di intermediario. La banca depositaria può rifiutare il proprio consenso unicamente
+nel caso in cui essa non possa espletare le sue funzioni legali e contrattuali di regolamento, deposito, informazione e controllo.
 Art. 34
 
 Valori mobiliari che possono essere oggetto di repo
 
-1 La direzione può utilizzare per le operazioni di repo tutti i generi di valori mobi-
+1 La direzione può utilizzare per le operazioni di repo tutti i generi di valori mobiliari
 
-liari di cui all’articolo 32 capoverso 1 della legge.
-2 La direzione non può, durante la validità di tali operazioni, utilizzare per opera-
+di cui all’articolo 32 capoverso 1 della legge.
+2 La direzione non può, durante la validità di tali operazioni, utilizzare per operazio-
 
-zioni di repo quei valori mobiliari che costituiscono i valori base di strumenti finan-
-
-16
-
-Fondi d’investimento - O della CFB
-
-951.311.1
-
-ziari derivati di ogni genere o che sono stati prestati o accettati nell’ambito di reverse
-repo.
+ni di repo quei valori mobiliari che costituiscono i valori base di strumenti finanziari
+derivati o che sono stati prestati o accettati nell’ambito di reverse repo. I valori
+mobiliari che servono a copertura su un tasso di cambio o su una valuta non sono
+considerati vincolati.50
 Art. 35
 
 Ammissibilità di reverse repo
@@ -1196,19 +1384,32 @@ Ammissibilità di reverse repo
 unicamente i seguenti valori mobiliari:
 a.
 
-valori mobiliari a interesse fisso o variabile della Confederazione, dei Cantoni e dei Comuni;
+50
 
+valori mobiliari a interesse fisso o variabile della Confederazione, dei
+Cantoni e dei Comuni;
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+19
+
+951.311.1
 b.
+
+Credito
 
 valori mobiliari a interesse fisso o variabile, cui un’agenzia di rating riconosciuta dalla CFB ha attribuito un rating corrente a lungo termine di almeno
 «A-», «A3» o equivalente.
 
-2 Qualora un emittente o un garante disponga di più rating attribuiti da diverse agen-
+2 Qualora un emittente, rispettivamente i valori mobiliari acquisiti, o un garante
 
-zie riconosciute dalla CFB, sarà determinante il rating più basso.
-3 Se il rating di un emittente o di un garante scende al di sotto del minimo richiesto,
+disponga di più rating attribuiti da diverse agenzie riconosciute dalla CFB, sarà
+determinante il rating più basso.51
+3 Se questo rating scende al di sotto del minimo richiesto, il reverse repo deve essere
 
-il reverse repo deve essere disdetto entro un adeguato termine di tempo salvaguardando gli interessi dell’investitore.
+disdetto entro un adeguato termine di tempo salvaguardando gli interessi
+dell’investitore.52
 4 Le
 
 operazioni di reverse repo sono ammesse unicamente al fine di mantenere
@@ -1216,7 +1417,7 @@ un’adeguata liquidità del fondo d’investimento.
 
 5 La direzione non può prestare o vendere i valori mobiliari ricevuti in relazione a
 
-operazioni di reverse repo, né utilizzarli a copertura di impegni risultanti da strumenti finanziari derivati di qualsivoglia genere.
+operazioni di reverse repo, né utilizzarli a copertura di impegni risultanti da strumenti finanziari derivati.53
 Art. 36
 
 Condizioni e termini di disdetta
@@ -1224,34 +1425,53 @@ Condizioni e termini di disdetta
 La disdetta della singola operazione nonché del contratto quadro standardizzato relativi alla pensione di valori mobiliari, deve essere possibile in ogni momento.
 Qualora sia stato convenuto un termine di disdetta, la sua durata non può superare i
 10 giorni feriali bancari.
-Art. 37
+Art. 3754
 
 Estensione e durata del repo
 
-1 Se prima di poter di nuovo disporre giuridicamente dei valori mobiliari dati in pen-
+1 Se prima di poter di nuovo disporre giuridicamente dei valori mobiliari dati in
 
-sione, la direzione deve osservare un termine di disdetta, per ogni genere di titolo
-(valori) essa non può utilizzare per operazioni di repo più del 50 per cento di ogni
-categoria di valori mobiliari che può essere oggetto di repo. In questo caso, la durata
-effettiva del repo è limitata a 30 giorni civili.
-2 Per contro, se la controparte o l’intermediario garantiscono contrattualmente alla
+pensione, la direzione deve osservare un termine di disdetta, per un genere di titoli
+(numero di valore) essa non può utilizzare per operazioni di repo più del 50 per
+cento di ogni categoria di valori mobiliari che può essere oggetto di repo. In questo
+caso, la durata effettiva del repo è limitata a 30 giorni civili.
+2
+
+Per contro, se la controparte o l’intermediario garantiscono contrattualmente alla
 direzione che, il giorno bancario feriale stesso o quello successivo, essa potrà di
-nuovo disporre giuridicamente dei valori mobiliari dati in pensione, per ogni genere
-di titolo (valori) la direzione potrà utilizzare per operazioni di repo l’intera consistenza che può essere oggetto di operazioni di repo. In questo caso, la durata effettiva del repo è illimitata.
+nuovo disporre giuridicamente dei valori mobiliari dati in pensione, per un genere di
+titoli (numero di valore) la direzione potrà utilizzare per operazioni di repo l’intera
+consistenza che può essere oggetto di operazioni di repo. In questo caso, la durata
+effettiva del repo è illimitata.
 
-17
+51
+52
+53
+54
 
-951.311.1
+20
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
 
 Art. 38
 
-Credito
+951.311.1
 
 Garanzia dei crediti in denaro e in titoli
 
-1 A garanzia dei crediti in denaro e in titoli connessi a operazioni di pensione, i cre-
+1 A garanzia dei crediti in denaro e in titoli connessi a operazioni di pensione, i
 
-diti e gli impegni devono essere quotidianamente valutati al corso di mercato corrente tenendo conto degli interessi pro rata e dei redditi conseguiti spettanti al cedente. La differenza va compensata giornalmente (mark-to-market).
+crediti e gli impegni devono essere quotidianamente valutati al corso di mercato corrente tenendo conto degli interessi pro rata e dei redditi conseguiti spettanti al
+cedente. La differenza va compensata giornalmente (mark-to-market).
 2 La compensazione deve essere in denaro o in valori mobiliari. Per quanto concerne
 
 il genere e la qualità, i valori mobiliari devono essere comparabili a quelli utilizzati
@@ -1273,10 +1493,13 @@ diario, la direzione del fondo conviene che:
 a.
 
 il cessionario è responsabile nei confronti del cedente:
-1. del pagamento puntuale e integrale dei redditi conseguiti durante il periodo della pensione nonché delle prestazioni di compensazione da versare secondo l’articolo 38,
+1. del pagamento puntuale e integrale dei redditi conseguiti durante il
+periodo della pensione nonché delle prestazioni di compensazione da
+versare secondo l’articolo 38,
 2. dell’esercizio di altri diritti, come ad esempio i diritti di conversione e i
 diritti di opzione, e
-3. della restituzione, conforme al contratto, dei valori mobiliari della stessa specie, qualità e quantità.
+3.55 della restituzione, conforme al contratto, dei valori mobiliari identici
+per genere (numero di valore), qualità e quantità.
 
 b.
 
@@ -1296,43 +1519,47 @@ Obblighi particolari della banca depositaria
 
 Nell’espletamento delle operazioni di pensione, la banca depositaria deve adempiere
 ai seguenti obblighi particolari:
-
-18
-
 a.
+
+55
 
 Provvede a un’esecuzione, sicura e conforme al contratto, dell’operazione di
 pensione.
 
-b.
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
-Provvede alla compensazione giornaliera in denaro o in valori mobiliari
-delle variazioni di valore dei valori mobiliari utilizzati nell’operazione di
-pensione (mark-to-market).
-
-Fondi d’investimento - O della CFB
-
-c.
-
-Art. 41
+21
 
 951.311.1
+b.
 
-Anche durante le operazioni di pensione, compie gli atti di amministrazione
+Credito
+
+Provvede alla compensazione giornaliera in denaro o in valori mobiliari delle variazioni di valore dei valori mobiliari utilizzati nell’operazione di pensione (mark-to-market).
+
+c.56 Anche durante le operazioni di pensione, compie gli atti di amministrazione
 previsti dal regolamento di deposito ed esercita tutti i diritti collegati con i
-valori mobiliari utilizzati per l’operazione di pensione.
+valori mobiliari utilizzati per l’operazione di pensione, nella misura in cui
+non sono stati ceduti conformemente al contratto quadro.
+Art. 41
+
 Assunzione di crediti tramite repo
 
 1 La
 
 conclusione di operazioni di repo equivale per il fondo d’investimento a
 un’assunzione di crediti ai sensi dell’articolo 34 capoverso 2 OFI.
+
 2 Gli impegni in denaro relativi a operazioni di repo devono ottemperare, unitamente
 
-agli eventuali altri crediti assunti, alle limitazioni giuridiche e regolamentari in materia di assunzione di crediti.
-3 Se la direzione del fondo utilizza i fondi, ottenuti con la conclusione di
-un’operazione repo, per assumere valori mobiliari della stessa specie, qualità, solvibilità dell’emittente e durata tramite la conclusione di un reverse repo, ciò non costituisce un’assunzione di credito.
+agli eventuali altri crediti assunti, alle limitazioni giuridiche e regolamentari in
+materia di assunzione di crediti.
+3 Se
 
+la direzione del fondo utilizza i fondi, ottenuti con la conclusione di
+un’operazione repo, per assumere valori mobiliari della stessa specie, qualità, solvibilità dell’emittente e durata tramite la conclusione di un reverse repo, ciò non
+costituisce un’assunzione di credito.
 Art. 42
 
 Delimitazione dei reverse repo rispetto alla concessione di crediti
@@ -1352,9 +1579,9 @@ Computo sulle limitazioni d’investimento
 valori mobiliari venduti mediante un’operazione di repo devono essere come sempre
 considerati.
 2 Ai fini dell’osservanza delle limitazioni d’investimento legali e regolamentari, i
+
 crediti in denaro acquisiti mediante un’operazione di reverse repo devono essere
 considerati.
-
 Art. 44
 
 Inventario, conto patrimoniale e conto economico
@@ -1365,26 +1592,29 @@ trimonio del fondo con l’indicazione «pensione» e sempre inclusi nel conto p
 2 Gli impegni in denaro conseguenti a operazioni di repo devono figurare, nel conto
 
 patrimoniale, sotto la posta «Impegni da operazioni di pensione» al valore che gli è
-attribuito al momento del conteggio, partendo dal presupposto di un sviluppo lineare
-del valore.
-3 Per le operazioni di repo, l’interesse del repo deve essere contabilizzato negli «In-
+56
 
-teressi passivi» del conto economico.
-4 I valori mobiliari acquistati tramite reverse repo non vanno inclusi né nell’inven-
+22
 
-tario del patrimonio del fondo, né nel conto patrimoniale.
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
-19
+Fondi d'investimento - O della CFB
 
 951.311.1
 
-Credito
+attribuito al momento del conteggio, partendo dal presupposto di uno sviluppo
+lineare del valore.
+3 Per le operazioni di repo, l’interesse del repo deve essere contabilizzato negli «Interessi passivi» del conto economico.
+4 I valori mobiliari acquistati tramite reverse repo non vanno inclusi né nell’inven-
 
-5 I crediti in denaro conseguenti a operazioni di repo devono figurare, nel conto pa-
+tario del patrimonio del fondo, né nel conto patrimoniale.
+5 I crediti in denaro conseguenti a operazioni di repo devono figurare, nel conto
 
-trimoniale, sotto la posta «Crediti da operazioni di pensione» al valore che gli è attribuito al momento del conteggio, partendo dal presupposto di un sviluppo lineare
+patrimoniale, sotto la posta «Crediti da operazioni di pensione» al valore che gli è attribuito al momento del conteggio, partendo dal presupposto di un sviluppo lineare
 del valore.
 6 Per le operazioni di reverse repo, l’interesse repo deve essere contabilizzato nei
+
 «Redditi dei reverse repo» del conto economico.
 
 Capitolo 2: Altri fondi d’investimento
@@ -1396,7 +1626,10 @@ Derivati, prestiti di valori mobiliari e operazioni di pensione
 
 prestiti di valori mobiliari (art. 21 segg.) e alle operazioni di pensione (art. 31 segg.)
 sono applicabili per analogia anche agli altri fondi d’investimento.
-2 In singoli casi motivati, l’autorità di vigilanza può ammettere eccezioni a tali prescrizioni.
+2 In
+
+singoli casi motivati, l’autorità di vigilanza può ammettere eccezioni a tali
+prescrizioni.
 
 Titolo 2: Contabilità e conto annuale
 Capitolo 1: Contabilità
@@ -1413,30 +1646,33 @@ fondo d’investimento.
 
 comprese le operazioni fuori bilancio, subito dopo la conclusione del contratto,
 conformemente ai principi di una contabilità regolare.
-3 La direzione registra queste transazioni in modo che l’ufficio di revisione e
+3 La
+
+direzione registra queste transazioni in modo che l’ufficio di revisione e
 l’autorità di vigilanza possano ricostituirle e verificarle.
+
 4 Essa garantisce che i valori base vincolati a operazioni su strumenti finanziari deri-
 
 vati, al prestito di valori mobiliari e a operazioni di pensione siano riconoscibili.
 5 Essa presenta il conto patrimoniale e il conto economico secondo il principio del
 
 giorno di chiusura del conto.
-6 Gli attivi e i passivi nonché i redditi e le uscite non possono, salvo prescrizioni
+23
 
+951.311.1
+
+Credito
+
+6 Gli attivi e i passivi nonché i redditi e le uscite non possono, salvo prescrizioni
 particolari, essere compensati.
+
 Art. 47
 
 Struttura minima dei piani contabili
 
 Entro i limiti delle disposizioni dell’articolo 46, la direzione è libera di organizzare i
 piani contabili. Questi devono tuttavia contenere almeno le voci previste negli articoli 48-50.
-20
-
-Fondi d’investimento - O della CFB
-
 Art. 48
-
-951.311.1
 
 Fondi in valori mobiliari
 
@@ -1444,8 +1680,11 @@ I piani contabili dei fondi in valori mobiliari contengono almeno le seguenti vo
 1.
 1.1
 1.2
-1.3
-1.4
+1.357
+
+1.3.2
+1.3.3
+1.458
 1.5
 1.6
 1.7
@@ -1453,9 +1692,14 @@ I piani contabili dei fondi in valori mobiliari contengono almeno le seguenti vo
 Attivi
 Strumenti del mercato monetario
 Crediti da operazioni di pensione
-Valori mobiliari (compresi i valori mobiliari prestati e dati in pensione)
-Altre carte valori e diritti valori
-Altri diritti equiparati ai valori mobiliari
+Valori mobiliari (compresi i valori mobiliari prestati e dati in pensione),
+suddivisi in:
+Obbligazioni, obbligazioni convertibili, obbligazioni a opzione,
+nonché altri titoli e diritti di credito
+Azioni e altri titoli e diritti di partecipazione
+Quote di altri fondi di investimento
+Altri investimenti
+...59
 Strumenti finanziari derivati
 Utile e perdite di capitale realizzati, accumulati (saldo debitore)
 
@@ -1494,6 +1738,26 @@ Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
 Utile e perdite di capitale realizzati (saldo creditore)
 
 5.
+
+Uscite
+
+1.3.1
+
+57
+58
+59
+
+24
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
+
 5.1
 5.2
 5.3
@@ -1501,8 +1765,10 @@ Utile e perdite di capitale realizzati (saldo creditore)
 5.5
 5.6
 5.7
+Art. 49
 
-Uscite
+951.311.1
+
 Interessi passivi
 Spese di revisione
 Rimunerazioni regolamentari alla direzione del fondo
@@ -1510,13 +1776,11 @@ Rimunerazioni regolamentari alla banca depositaria
 Altre uscite
 Redditi pagati ai partecipanti uscenti, al momento del riscatto
 Utile e perdite di capitale realizzati (saldo debitore)
-
-Art. 49
-
 Altri fondi d’investimento
 
-La struttura minima dei piani contabili per i fondi in valori mobiliari (art. 48) è applicabile per analogia agli altri fondi. Questi includono nei loro piani contabili anche
-gli investimenti per loro ammissibili (art. 43 OFI).
+La struttura minima dei piani contabili per i fondi in valori mobiliari (art. 48) è
+applicabile per analogia agli altri fondi. Questi includono nei loro piani contabili
+anche gli investimenti per loro ammissibili (art. 43 OFI).
 Art. 50
 
 Fondi immobiliari (comprese le società immobiliari)
@@ -1526,16 +1790,6 @@ Fondi immobiliari (comprese le società immobiliari)
 1.
 1.1
 1.2
-
-Attivi
-Valori mobiliari a breve termine a interesse fisso
-Immobili, suddivisi in:
-21
-
-951.311.1
-
-Credito
-
 1.2.1
 1.2.2
 1.2.3
@@ -1543,6 +1797,9 @@ Credito
 1.4
 1.5
 
+Attivi
+Valori mobiliari a breve termine a interesse fisso
+Immobili, suddivisi in:
 Terreni edificabili (compresi gli stabili da demolire)
 Edifici in costruzione (compreso il terreno)
 Costruzioni finite (compreso il terreno)
@@ -1574,13 +1831,6 @@ Utile riportato
 
 3.
 3.1
-3.2
-3.3
-3.4
-3.5
-3.6
-3.7
-3.8
 
 Redditi
 Entrate degli investimenti in valori mobiliari a breve termine a interesse
@@ -1593,6 +1843,17 @@ Altri redditi
 Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
 Utile e perdite di capitale realizzati (saldo creditore)
 
+3.2
+3.3
+3.4
+3.5
+3.6
+3.7
+3.8
+
+25
+
+951.311.1
 4.
 4.1
 4.2
@@ -1608,6 +1869,8 @@ Utile e perdite di capitale realizzati (saldo creditore)
 4.12
 4.13
 4.14
+
+Credito
 
 Uscite
 Interessi ipotecari (compresi gli interessi di prestiti garantiti da ipoteca)
@@ -1625,15 +1888,10 @@ Altre uscite
 Redditi pagati ai partecipanti uscenti, al momento del riscatto
 Utile e perdite di capitale realizzati (saldo debitore)
 
-2 I piani contabili delle società immobiliari devono essere allestiti in modo da garantire il rendiconto consolidato del fondo immobiliare (art. 66 OFI).
-
-22
-
-Fondi d’investimento - O della CFB
+2 I piani contabili delle società immobiliari devono essere allestiti in modo da
+garantire il rendiconto consolidato del fondo immobiliare (art. 66 OFI).
 
 Art. 51
-
-951.311.1
 
 Unità di conto
 
@@ -1650,8 +1908,8 @@ vestimenti sono iscritti al prezzo di costo (comprese le spese accessorie).
 
 quello corrispondente al valore contabile degli attivi di detta società, non è necessaria una valorizzazione contabile dell’attivo della società immobiliare.
 3 Nel conto economico non sono ammessi né la rivalutazione degli investimenti, né
-il loro ammortamento, salvo per:
 
+il loro ammortamento, salvo per:
 a.
 
 le azioni gratuite che possono essere rivalutate fino ad un massimo determinato dal corso in vigore alla fine dell’anno contabile;
@@ -1665,7 +1923,8 @@ venale stimato;
 
 c.
 
-gli ammortamenti adeguati alle circostanze sugli immobili, compresi gli accessori.
+gli ammortamenti adeguati alle circostanze sugli immobili, compresi gli
+accessori.
 
 Art. 53
 
@@ -1674,6 +1933,11 @@ Controllo delle quote e dei certificati
 1 La banca depositaria registra l’emissione e il riscatto di quote (comprese le fra-
 
 zioni) in un giornale, nel quale iscrive i seguenti dati:
+
+26
+
+Fondi d'investimento - O della CFB
+
 a.
 
 la data dell’emissione, rispettivamente del riscatto;
@@ -1681,6 +1945,8 @@ la data dell’emissione, rispettivamente del riscatto;
 b.
 
 il numero delle quote emesse, rispettivamente riscattate;
+
+951.311.1
 
 c.
 
@@ -1712,29 +1978,24 @@ dell’investitore.
 3 La banca depositaria tiene separatamente in un altro giornale una distinta delle
 
 emissioni e dei riscatti di certificati di quote materiali.
-
-23
-
-951.311.1
-
 Art. 54
-
-Credito
 
 Utile e perdite di capitale
 
 1 La direzione gira, durante l’anno contabile, gli utili e le perdite derivanti dall’alie-
 
 nazione di averi e diritti sul conto «Utili e perdite realizzati» del conto economico.
-2 Essa addebita a questo conto l’ammontare delle prestazioni direttamente in rapporto con la vendita (commissioni di vendita versate agli intermediari, commissioni
-regolamentari alla direzione del fondo, provvigioni, tasse, ecc.).
-3 Essa trasferisce il saldo del conto, prima della chiusura, al conto di bilancio «Utili
+2 Essa addebita a questo conto l’ammontare delle prestazioni direttamente in rap-
 
-e perdite di capitali realizzati accumulati».
+porto con la vendita (commissioni di vendita versate agli intermediari, commissioni
+regolamentari alla direzione del fondo, provvigioni, tasse, ecc.).
+3 Essa trasferisce il saldo del conto, prima della chiusura, al conto di bilancio «Utili e
+
+perdite di capitali realizzati accumulati».
 4 Se effettua ripartizioni di utile mediante prelievo dal conto di bilancio «Utili e per-
 
 dite di capitale realizzati accumulati», menziona nell’elenco concernente l’utilizzo
-del risultato economico (art.70 OFI) in che misura l’utile di capitale destinato alla
+del risultato economico (art. 70 OFI) in che misura l’utile di capitale destinato alla
 distribuzione proviene da precedenti esercizi contabili.
 
 Capitolo 2: Conto annuale
@@ -1742,9 +2003,9 @@ Art. 55
 
 Struttura minima del conto patrimoniale ed economico
 
-La direzione pubblica il conto patrimoniale al valore venale e il conto economico
-nel rapporto annuale e semestrale. Essi devono contenere almeno le posizioni di cui
-agli articoli 56-58.
+La direzione pubblica il conto patrimoniale al valore venale e il conto economico nel
+rapporto annuale e semestrale. Essi devono contenere almeno le posizioni di cui agli
+articoli 56-58.
 Art. 56
 
 Fondi in valori mobiliari
@@ -1753,27 +2014,41 @@ Il conto patrimoniale e il conto economico dei fondi in valori mobiliari conteng
 almeno le seguenti posizioni:
 1.
 1.1
+
+Conto patrimoniale
+Averi bancari (compresi gli investimenti fiduciari presso banche terze),
+suddivisi in
+27
+
+951.311.1
 1.1.1
 1.1.2
 1.2
 1.3
-1.4
-1.5
+1.460
+
+Credito
+
+1.4.2
+1.4.3
+1.561
 1.6
 1.7
 1.8
 1.9
 
-Conto patrimoniale
-Averi bancari (compresi gli investimenti fiduciari presso banche terze),
-suddivisi in
 Averi bancari a vista
 Averi bancari a termine
 Strumenti del mercato monetario
 Crediti da operazioni di pensione
-Valori mobiliari (compresi i valori mobiliari prestati e dati in pensione)
-Altre carte valori e diritti valori
-Altri diritti equiparati ai valori mobiliari
+Valori mobiliari (compresi i valori mobiliari prestati e dati in pensione),
+suddivisi in:
+Obbligazioni, obbligazioni convertibili, obbligazioni a opzione,
+nonché altri titoli e diritti di credito
+Azioni e altri titoli e diritti di partecipazione
+Quote di altri fondi di investimento
+Altri investimenti
+...62
 Strumenti finanziari derivati
 Altri valori patrimoniali
 Patrimonio globale del fondo
@@ -1791,9 +2066,7 @@ Patrimonio netto del fondo
 Numero di quote in circolazione
 Valore d’inventario di ogni quota
 
-24
-
-Fondi d’investimento - O della CFB
+1.4.1
 
 2.
 2.1
@@ -1803,15 +2076,12 @@ Fondi d’investimento - O della CFB
 2.5
 2.6
 2.7
-3.
-3.1
-3.2
-3.3
-3.4
-3.4.1
-3.4.2
 
-951.311.1
+60
+61
+62
+
+28
 
 Informazioni supplementari
 Indicazioni sul volume dei contratti sugli strumenti finanziari derivati,
@@ -1831,8 +2101,26 @@ l’esercizio, mediante il prestito di valori mobiliari
 Indicazioni sul genere e sulla quantità dei valori mobiliari dati in pensione
 alla data del bilancio.
 
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+(RU 2005 1449).
+
+Fondi d'investimento - O della CFB
+
+3.
+3.1
+3.2
+3.3
+3.463
+3.4.1
+
+951.311.1
+
 3.4.3
-3.5
+3.564
 3.6
 3.7
 3.8
@@ -1842,13 +2130,14 @@ Conto economico
 Redditi degli averi bancari
 Redditi degli strumenti del mercato monetario
 Redditi dei reverse repo
-Redditi dei valori mobiliari, suddivisi in
-Obbligazioni, obbligazioni convertibili, prestiti a opzione
-Azioni e altri titoli di partecipazione, compresi i redditi dalle azioni
+Redditi dei valori mobiliari, suddivisi in:
+Obbligazioni, obbligazioni convertibili, obbligazioni a opzione,
+nonché altri titoli e diritti di credito
+Azioni e altri titoli e diritti di partecipazione, compresi i redditi delle azioni
 gratuite
-Quote di altri fondi d’investimento
-Redditi da altre carte valori e diritti valori
-Redditi da altri diritti equiparati ai valori mobiliari
+Quote di altri fondi di investimento
+Redditi di altri investimenti
+...65
 Altri redditi
 Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
 Totale dei redditi
@@ -1878,21 +2167,35 @@ Risultato economico
 Utile e perdite di capitale non realizzati
 Risultato economico globale
 
-25
-
-951.311.1
+3.4.2
 
 Art. 57
-
-Credito
 
 Altri fondi d’investimento
 
 Le prescrizioni concernenti la struttura minima del conto patrimoniale e del conto
 economico (comprese le operazioni fuori bilancio) per i fondi in valori mobiliari
 (articolo 56) sono applicabili per analogia agli altri fondi. Questi includono nel loro
-conto patrimoniale e nel loro conto economico anche gli investimenti per loro ammissibili (art. 43 OFI).
+conto patrimoniale e nel loro conto economico anche gli investimenti per loro
+ammissibili (art. 43 OFI).
+
+63
+64
+65
+
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Abrogato dal n. I dell'O della CFB del 24 nov. 2004, con effetto dal 1° apr. 2005
+(RU 2005 1449).
+
+29
+
+951.311.1
 Art. 58
+
+Credito
 
 Fondi immobiliari
 
@@ -1960,6 +2263,7 @@ Numero delle quote disdette per la fine dell’esercizio successivo.
 3.4
 3.5
 3.6
+3.7
 
 Conto economico
 Redditi degli averi postali e degli averi bancari
@@ -1968,15 +2272,6 @@ Pigioni
 Interessi per il periodo d’avviamento, portati all’attivo
 Altri redditi
 Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
-
-26
-
-Fondi d’investimento - O della CFB
-
-951.311.1
-
-3.7
-
 Totale dei redditi
 
 3.8
@@ -1984,6 +2279,18 @@ Totale dei redditi
 3.10
 3.11
 3.11.1
+
+meno:
+Interessi ipotecari (compresi gli interessi di prestiti garantiti da ipoteca)
+Alti interessi passivi
+Manutenzione e riparazioni
+Amministrazione di immobili, suddivisa in:
+spese per immobili
+
+30
+
+Fondi d'investimento - O della CFB
+
 3.11.2
 3.12
 3.13
@@ -1999,12 +2306,8 @@ Totale dei redditi
 3.23
 3.24
 
-meno:
-Interessi ipotecari (compresi gli interessi di prestiti garantiti da ipoteca)
-Alti interessi passivi
-Manutenzione e riparazioni
-Amministrazione di immobili, suddivisa in:
-spese per immobili
+951.311.1
+
 spese d’amministrazione
 Spese di stima e di revisione
 Ammortamenti su immobili
@@ -2036,6 +2339,7 @@ Esecuzione
 
 legge, conformemente ai principi riconosciuti dall’ordine professionale.
 2 Se l’ufficio di revisione constata violazioni contro la legge o il regolamento del
+
 fondo oppure irregolarità, deve darne immediata comunicazione all’autorità di vigilanza.
 3 In caso di violazioni o irregolarità di lieve entità, che non mettono in pericolo in
 
@@ -2044,24 +2348,24 @@ di vigilanza, l’ufficio di revisione può assegnare alla direzione del fondo u
 adeguato entro il quale ripristinare la regolare situazione. Se tale termine non è osservato, l’ufficio di revisione informa l’autorità di vigilanza. La regolarizzazione
 della situazione a seguito di dette violazioni o irregolarità di lieve entità, deve essere
 menzionata nel rapporto di revisione.
+4 Se la direzione del fondo è anche sottoposta a verifica da un organo di revisione
 
-27
+interno, quest’ultimo consegna i suoi rapporti all’ufficio di revisione esterna. Per
+quanto possibile, i doppi controlli nella revisione devono essere evitati.
+Art. 61
+
+Revisione intermedia
+
+1 L’ufficio
+
+di revisione deve effettuare, senza preavviso, almeno una revisione
+intermedia l’anno.
+31
 
 951.311.1
 
 Credito
 
-4 Se la direzione del fondo è anche sottoposta a verifica da un organo di revisione
-interno, quest’ultimo consegna i suoi rapporti all’ufficio di revisione esterna. Per
-quanto possibile, i doppi controlli nella revisione devono essere evitati.
-
-Art. 61
-
-Revisione intermedia
-
-1 L’ufficio di revisione deve effettuare, senza preavviso, almeno una revisione in-
-
-termedia l’anno.
 2 Esso deve in particolare verificare se:
 
 a.
@@ -2114,13 +2418,11 @@ Revisione presso la banca depositaria
 
 depositaria osserva gli obblighi che le incombono conformemente alla legge, alle
 ordinanze e al regolamento del fondo.
-2 Nel suo rapporto l’ufficio di revisione della banca depositaria si pronuncia sull’osservanza delle condizioni per l’autorizzazione quale banca depositaria e segnatamente su:
+2 Nel suo rapporto l’ufficio di revisione della banca depositaria si pronuncia sull’os-
 
-28
+servanza delle condizioni per l’autorizzazione quale banca depositaria e segnatamente su:
 
-Fondi d’investimento - O della CFB
-
-951.311.1
+32
 
 a.
 
@@ -2136,10 +2438,14 @@ c.
 
 le persone della banca depositaria responsabili per le attività inerenti al fondo (art. 17 LFI; art. 19 OFI);
 
+Fondi d'investimento - O della CFB
+
+951.311.1
+
 d.
 
 l’adeguatezza dell’organizzazione dell’amministrazione dei depositi (art. 19
-LFI, art. 44 lett. p dell’Ordinanza del 17 maggio 19724 sulle banche);
+LFI, art. 44 lett. p dell’Ordinanza del 17 maggio 197266 sulle banche);
 
 e.
 
@@ -2165,11 +2471,7 @@ h.
 la correttezza delle emissioni e dei riscatti delle quote del fondo (art. 19
 cpv. 3 LFI);
 
-i.
-
-la correttezza del controllo delle quote e dei certificati di quote (art. 64 OFI;
-art. 53 OFI-CFB);
-
+i.67 la correttezza del controllo delle quote e dei certificati di quote (art. 53 OFICFB);
 j.
 
 la sicurezza della custodia dei certificati non emessi (art. 19 cpv. 3 LFI);
@@ -2180,7 +2482,8 @@ il trattamento regolare delle quote dei fondi immobiliari (art. 42 LFI);
 
 l.
 
-il volume e l’esecuzione regolare degli investimenti fiduciari della banca depositaria per conto e a rischio del fondo d’investimento;
+il volume e l’esecuzione regolare degli investimenti fiduciari della banca
+depositaria per conto e a rischio del fondo d’investimento;
 
 m. l’adeguata protezione del patrimonio del fondo dal rischio di compensazione
 con opposizione di credito nei confronti della banca depositaria (art. 20
@@ -2191,24 +2494,33 @@ Collaborazione tra l’ufficio di revisione della direzione del fondo e
 l’ufficio di revisione della banca depositaria
 
 1 Se constata manchevolezze nell’organizzazione o nel controllo, violazioni della
+
 legge, delle ordinanze o del regolamento, da parte della banca depositaria, della direzione del fondo o dei loro mandatari, oppure scopre indizi tali da far supporre
 l’inosservanza di doveri, segnatamente del dovere di lealtà, da parte degli organi
 della direzione del fondo, dei suoi mandatari oppure di persone loro vicine, l’ufficio
+di revisione della banca depositaria deve informare immediatamente l’ufficio di
+revisione della direzione del fondo.
+2 L’ufficio di revisione della banca depositaria consegna annualmente all’ufficio di
 
-4
+revisione della direzione del fondo un rapporto alla data di chiusura del fondo
+
+66
+67
 
 RS 952.02
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
-29
+33
 
 951.311.1
 
 Credito
 
-di revisione della banca depositaria deve informare immediatamente l’ufficio di revisione della direzione del fondo.
-2 L’ufficio di revisione della banca depositaria consegna annualmente all’ufficio di
-revisione della direzione del fondo un rapporto alla data di chiusura del fondo d’investimento sui risultati dei controlli effettuati; le eventuali irregolarità e riserve devono essere contenute nel rapporto concernente la revisione della banca.
+d’investimento sui risultati dei controlli effettuati; le eventuali irregolarità e riserve
+devono essere contenute nel rapporto concernente la revisione della banca.
 3 L’ufficio di revisione della direzione prende in considerazione i risultati di questo
+
 rapporto nell’ambito dei propri controlli.
 4 Esso può richiedere all’ufficio di revisione della banca depositaria informazioni
 
@@ -2226,8 +2538,11 @@ Prescrizioni procedurali
 
 dell’esercizio. L’autorità di vigilanza può, per speciali motivi, prorogare o ridurre
 questo termine.
-2 L’ufficio di revisione e il revisore dirigente firmano in modo giuridicamente vincolante i rapporti di revisione.
+2 L’ufficio di revisione e il revisore dirigente firmano in modo giuridicamente vin-
+
+colante i rapporti di revisione.
 3 L’ufficio di revisione consegna i rapporti di revisione direttamente al presidente
+
 del consiglio di amministrazione della direzione del fondo e all’autorità di vigilanza.
 Consegna inoltre i rapporti di revisione sui fondi d’investimento all’ufficio di revisione e alla direzione della banca depositaria.
 4 Se un rapporto di revisione sulla direzione del fondo contiene irregolarità o riserve,
@@ -2235,28 +2550,25 @@ Consegna inoltre i rapporti di revisione sui fondi d’investimento all’uffici
 l’ufficio di revisione le comunica alla direzione e all’ufficio di revisione della banca
 depositaria.
 5 Il presidente del consiglio di amministrazione della direzione del fondo mette in
-
 circolazione presso gli altri membri del consiglio di amministrazione i rapporti di
 revisione sulla direzione e sui differenti fondi d’investimento e chiede loro di confermare per iscritto che hanno preso conoscenza del contenuto.
+
 Art. 65
 
 Contenuto
 
-1 I rapporti di revisione devono essere redatti in modo conciso, chiaro e critico. De-
+1 I rapporti di revisione devono essere redatti in modo conciso, chiaro e critico.
 
-vono contenere tutte le constatazioni essenziali per le persone destinatarie.
+Devono contenere tutte le constatazioni essenziali per le persone destinatarie.
 2 I rapporti di revisione contengono all’inizio un riassunto dei risultati della revisio-
 
 ne intermedia e di quella finale riguardo a:
+
+34
+
 a.
 
-30
-
 irregolarità e riserve con indicazione dei corrispondenti passaggi del rapporto;
-
-Fondi d’investimento - O della CFB
-
-951.311.1
 
 b.
 
@@ -2265,6 +2577,10 @@ assegnazione di termini giusta l’articolo 60 capoverso 3 e 61 capoverso 4.
 c.
 
 irregolarità o riserve, assegnazione di termini dell’anno precedente.
+
+Fondi d'investimento - O della CFB
+
+951.311.1
 
 3 L’ufficio di revisione menziona nel rapporto se ha ottenuto senza difficoltà le in-
 
@@ -2313,22 +2629,22 @@ LFI; art. 33 OFI; art. 21 e seguenti OFI-CFB);
 LFI; art. 33 OFI; .art. 31 e seguenti OFI-CFB);
 4. il divieto di vendite allo scoperto (art. 34 cpv. 2 lett. b LFI);
 5. l’assunzione di crediti (art. 34 cpv. 2 lett. c LFI; art. 34 OFI);
-6. l’aggravio del patrimonio del fondo con pegni (art. 34 cpv. 2 lett. d
-LFI; art. 35 OFI);
+6. l’aggravio del patrimonio del fondo con pegni (art. 34 cpv. 2 lett. d LFI;
+art. 35 OFI);
 7. l’ammissibilità di tecniche e strumenti d’investimento (art. 34 cpv. 2
 lett. e LFI; art. 36 OFI, art. 1 segg.);
+8. la ripartizione degli investimenti (art. 33 e 37 LFI; art. 29, 37-41 e 46
+OFI);
 
-31
+35
 
 951.311.1
 
 Credito
 
-8.
+9.
 
-la ripartizione degli investimenti (art. 33 e 37 LFI; art. 29, 37-41 e 46
-OFI);
-9. l’ammissibilità degli investimenti per gli altri fondi d’investimento
+l’ammissibilità degli investimenti per gli altri fondi d’investimento
 e l’indicazione del rischio particolare nella pubblicità (art. 35 LFI;
 art. 42, 43 e 45 OFI);
 10. l’ammissibilità degli investimenti per i fondi immobiliari (art. 36 e 40
@@ -2342,7 +2658,7 @@ istituzionali con tesoreria professionale (art. 2 cpv. 2 OFI);
 d.
 
 l’osservanza dei presupposti per la delega a terzi delle decisioni in materia di
-investimenti e di altri compiti parziali (art.11 cpv. 2 LFI);
+investimenti e di altri compiti parziali (art. 11 cpv. 2 LFI);
 
 e.
 
@@ -2390,26 +2706,20 @@ depositaria (art. 8, 15 e 21 LFI; art. 8, 18 e 21 OFI);
 m. la tenuta corretta della contabilità, in particolare:
 1. l’allestimento di un piano contabile improntato al conto annuale (art. 46
 cpv. 1);
+2. l’esistenza dei valori iscritti nel conto patrimoniale del fondo d’investimento;
+3. la proprietà della direzione del fondo per quanto concerne i valori;
+n.
+36
 
-32
+la completezza e l’esattezza :
 
-Fondi d’investimento - O della CFB
-
-2.
-3.
+Fondi d'investimento - O della CFB
 
 951.311.1
 
-l’esistenza dei valori iscritti nel conto patrimoniale del fondo d’investimento;
-la proprietà della direzione del fondo per quanto concerne i valori;
-
-n.
-
-la completezza e l’esattezza :
-1. del prospetto (art. 50 LFI; art. 77 OFI);
+1.68 del prospetto e, per i fondi in valori mobiliari, del prospetto semplificato (art. 50 LFI; art. 77 e 77a OFI),
 2. del prezzo d’emissione e del prezzo di riscatto (art. 51 LFI; art. 78
 OFI);
-
 o.
 
 l’osservanza delle disposizioni relative al rapporto annuale e a quello semestrale (art. 48 LFI; art. 67 e segg. OFI);
@@ -2427,7 +2737,9 @@ r.
 la presa d’atto del rapporto di revisione dell’anno precedente, attestata dalle
 firme dei membri del consiglio di amministrazione della direzione del fondo.
 
-2 L’ufficio di revisione apporta indicazioni supplementari oppure osservazioni complementari immediatamente dopo la tavola sinottica o, se segnalate con un rinvio, in
+2 L’ufficio di revisione apporta indicazioni supplementari oppure osservazioni com-
+
+plementari immediatamente dopo la tavola sinottica o, se segnalate con un rinvio, in
 un altro punto del rapporto di revisione.
 
 Sezione 3: Rapporto di revisione sulla direzione del fondo
@@ -2441,6 +2753,9 @@ posizioni del bilancio, del conto economico e dell’allegato nonché delle rela
 connessioni.
 2 Esso si pronuncia inoltre sulla:
 
+68
+69
+
 a.
 
 limitazione imposta alla direzione del fondo di occuparsi esclusivamente
@@ -2448,26 +2763,32 @@ delle attività inerenti al fondo (art. 9 cpv. 1 LFI; art. 10 OFI);
 
 b.
 
-la razionalità e l’adeguatezza dell’organizzazione, in particolare per quanto
+razionalità e l’adeguatezza dell’organizzazione, in particolare per quanto
 riguarda:
 1. lo svolgimento dei compiti (art. 9 cpv. 4 e 11 LFI; art. 12 OFI);
-2. il sistema interno di controllo (SIC), il servizio «Compliance» e, per
-quanto esistente, la revisione interna;
+2.69 il Risk Management, il sistema di controllo interno (SCI), il servizio
+«Compliance» (art. 12 cpv. 2 OFI) e, per quanto esistente, la revisione
+interna;
 3. la separazione delle funzioni;
 4. la delega a terzi delle decisioni in materia di investimenti e di altri compiti; l’istruzione, la sorveglianza e il controllo degli incaricati (art. 11
 cpv. 2 LFI);
 5. la collaborazione fra la direzione del fondo, i suoi mandatari e la banca
 depositaria (art. 9, 11, 17 e 19 LFI);
 
-c.
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
+Nuovo testo giusta il n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
-l’osservanza delle direttive vigenti emanate dall’autorità di vigilanza;
-
-33
+37
 
 951.311.1
 
 Credito
+
+c.
+
+l’osservanza delle direttive vigenti emanate dall’autorità di vigilanza;
 
 d.
 
@@ -2517,8 +2838,8 @@ l’osservanza degli obblighi di notifica (art. 10 cpv. 2 LFI; art. 13 OFI);
 
 h.
 
-l’osservanza delle prescrizioni sui fondi propri (art. 9, cpv. 2 e 13 cpv.1 LFI;
-art. 11, 15 e 16 OFI);
+l’osservanza delle prescrizioni sui fondi propri (art. 9, cpv. 2 e 13 cpv. 1
+LFI; art. 11, 15 e 16 OFI);
 
 i.
 
@@ -2534,38 +2855,41 @@ lett. c OFI);
 
 k.
 
-l’adeguatezza delle direttive interne giusta gli articoli 3 capoverso 2, 22 capoverso 3 e 32 capoverso 3;
+l’adeguatezza delle direttive interne giusta gli articoli 3 capoverso 2, 22
+capoverso 3 e 32 capoverso 3;
 
 l.
 
 l’osservanza dei presupposti per la collaborazione con i distributori (art. 22
 OFI), segnatamente se:
-1. i distributori sono in possesso di un’autorizzazione dell’autorità di vigilanza (art. 22 cpv.1 LFI);
+1. i distributori sono in possesso di un’autorizzazione dell’autorità di
+vigilanza (art. 22 cpv. 1 LFI);
 2. sono stati conclusi contratti scritti di distribuzione (art. 22 cpv. 1 OFI);
 
 m. la pubblicazione del rapporto dell’ufficio di revisione sul rendiconto annuale
-della direzione del fondo, senza riserva (Art. 729 CO5);
-
-5
-
-34
-
+della direzione del fondo, senza riserva (Art. 729 CO70);
 n.
+
+70
+
+38
 
 la ricezione di una dichiarazione di integralità per la revisione;
 
+RS 220
+
+Fondi d'investimento - O della CFB
+
 o.
+
+951.311.1
 
 la presa d’atto del rapporto di revisione dell’anno precedente, attestata dalle
 firme dei membri del consiglio di amministrazione della direzione del fondo.
 
-RS 220
+2 L’ufficio di revisione apporta indicazioni supplementari oppure osservazioni com-
 
-Fondi d’investimento - O della CFB
-
-951.311.1
-
-2 L’ufficio di revisione apporta indicazioni supplementari oppure osservazioni complementari immediatamente dopo la tavola sinottica o, se segnalate con un rinvio, in
+plementari immediatamente dopo la tavola sinottica o, se segnalate con un rinvio, in
 un altro punto del rapporto di revisione.
 
 Titolo 4: Disposizioni finali
@@ -2573,7 +2897,7 @@ Art. 70
 
 Circolari previgenti: abrogazione
 
-L’ordinanza della CFB del 27 ottobre 19946 sui fondi d’investimento è abrogata.
+L’ordinanza della CFB del 27 ottobre 199471 sui fondi d’investimento è abrogata.
 Art. 71
 
 Disposizioni transitorie
@@ -2586,20 +2910,37 @@ zioni dei fondi e le banche depositarie devono inoltrare congiuntamente i regola
 
 nuali, revisioni e rapporti di revisione si applicano alle chiusure di conti annuali
 successive all’entrata in vigore dell’ordinanza.
+Art. 71a72
+
+Disposizioni transitorie delle modifiche del 24 novembre 2004
+
+1 Le
+
+direzioni di fondi e le banche depositarie devono, al più tardi entro il
+31 dicembre 2005, inoltrare congiuntamente all’autorità di vigilanza per approvazione i regolamenti dei fondi in valori mobiliari esistenti, adeguati alle disposizioni
+modificate.
+
+2 Le direzioni di fondi devono, entro la data d’entrata in vigore delle modifiche dei
+
+regolamenti di cui al capoverso 1, pubblicare e inoltrare all’autorità di vigilanza i
+prospetti dei fondi in valori mobiliari esistenti, adeguati alle disposizioni modificate.
 Art. 72
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2001.
 
-6
+71
+72
 
 [RU 1994 3125, 1996 711]
+Introdotto dal n. I dell'O della CFB del 24 nov. 2004, in vigore dal 1° apr. 2005
+(RU 2005 1449).
 
-35
+39
 
 951.311.1
 
-36
+40
 
 Credito
