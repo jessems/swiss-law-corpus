@@ -4,8 +4,8 @@ sr: "916.443.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/142"
 title: "Verordnung des BVET (1/01) vom 28. März 2001 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Maul- und Klauenseuche"
 lang: "de"
-version: "2001-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/142/20010402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-142-20010402-de-pdf-a.pdf"
+version: "2001-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/142/20010826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-142-20010826-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BVET (1/01)
 über vorübergehende Massnahmen an der Grenze
 zur Bekämpfung der Maul- und Klauenseuche
-vom 28. März 2001 (Stand am 10. April 2001)
+vom 28. März 2001 (Stand am 20. November 2001)
 
 Das Bundesamt für Veterinärwesen,
 gestützt auf Artikel 24 Absatz 2 des Tierseuchengesetzes vom 1. Juli 19661
@@ -31,9 +31,9 @@ Art. 2
 
 Handelswarenverkehr
 
-1 Die folgenden Erzeugnisse aus allen Mitgliedstaaten der Europäischen Union müs-
+1 Die folgenden Erzeugnisse aus Grossbritannien müssen im Handelswarenverkehr
 
-sen im Handelswarenverkehr bei der Einfuhr grenztierärztlich untersucht werden:
+bei der Einfuhr grenztierärztlich kontrolliert werden:3
 a.
 
 Fleischerzeugnisse von Klauentieren mit einem Fleischanteil von höchstens
@@ -41,7 +41,7 @@ Fleischerzeugnisse von Klauentieren mit einem Fleischanteil von höchstens
 
 b.
 
-Milch und Milchprodukte des Kapitels 4 des Zolltarifs im Anhang zum Zolltarifgesetz vom 9. Oktober 19863;
+Milch und Milchprodukte des Kapitels 4 des Zolltarifs im Anhang zum Zolltarifgesetz vom 9. Oktober 19864;
 
 c.
 
@@ -51,12 +51,6 @@ Futtermittel mit Milchanteil für landwirtschaftliche Nutztiere.
 
 vorgelegt werden. Der Inhalt des Zeugnisses wird in einer Weisung technischer Art
 festgelegt.
-Art. 3
-
-Viehtransportfahrzeuge
-
-Leere Viehtransportfahrzeuge dürfen nur in die Schweiz gelangen, wenn den Zollorganen ein amtstierärztliches Zeugnis vorgewiesen wird, welches bestätigt, dass der
-Laderaum nach dem letzten Tiertransport gereinigt und desinfiziert worden ist.
 
 AS 2001 1003
 1
@@ -64,19 +58,24 @@ SR 916.40
 2
 SR 916.443.11
 3
+Fassung gemäss Ziff. I der V des Bundesamtes für Veterinärwesen vom 17. Aug. 2001,
+(AS 2001 2739).
+4
 SR 632.10
 
 1
 
 916.443.47
 
-Art. 4
-
 Landwirtschaft
+
+Art. 35
+Art. 46
 
 Heu, Stroh, Mist, Gülle
 
-Die Einfuhr von Heu, Stroh, Mist und Gülle aus allen Mitgliedstaaten der Europäischen Union bedarf einer Bewilligung des Bundesamtes für Veterinärwesen.
+Die Einfuhr von Heu, Stroh, Mist und Gülle aus Grossbritannien bedarf einer
+Bewilligung des Bundesamtes für Veterinärwesen.
 Art. 5
 
 Einziehung
@@ -88,4 +87,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 2. April 2001 in Kraft.
 
+5
+6
+
 2
+
+Aufgehoben durch Ziff. I der V des Bundesamtes für Veterinärwesen vom 17. Aug. 2001,
+(AS 2001 2739).
+Fassung gemäss Ziff. I der V des Bundesamtes für Veterinärwesen vom 17. Aug. 2001,
+(AS 2001 2739).

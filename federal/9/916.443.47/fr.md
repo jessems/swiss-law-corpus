@@ -4,8 +4,8 @@ sr: "916.443.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/142"
 title: "Ordonnance de l'OVF (1/01) du 28 mars 2001 instituant des mesures temporaires à la frontière pour lutter contre la fièvre aphteuse"
 lang: "fr"
-version: "2001-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/142/20010402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-142-20010402-fr-pdf-a.pdf"
+version: "2001-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/142/20010826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-142-20010826-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour lutter contre la fièvre aphteuse
 
 916.443.47
 
-du 28 mars 2001 (Etat le 10 avril 2001)
+du 28 mars 2001 (Etat le 20 novembre 2001)
 
 L’Office vétérinaire fédéral,
 vu l’art. 24, al. 2, de la loi du 1er juillet 1966 sur les épizooties1;
@@ -35,8 +35,8 @@ Trafic des marchandises commerciales
 
 1 Dans le trafic des marchandises commerciales, les produits suivants en provenance
 
-de tous les pays membres de l’Union européenne doivent être soumis à un contrôle
-vétérinaire de frontière lors de l’importation:
+de Grande-Bretagne doivent être soumis à un contrôle vétérinaire de frontière lors
+de l’importation:3
 a.
 
 les produits à base de viande d’animaux à onglons ayant une part de viande
@@ -45,7 +45,7 @@ de 20 % au plus;
 b.
 
 le lait et les produits de la laiterie visés au chap. 4 du tarif douanier suisse
-dans l’annexe de la loi fédérale du 9 octobre 1986 sur le tarif des douanes3;
+dans l’annexe de la loi fédérale du 9 octobre 1986 sur le tarif des douanes4;
 
 c.
 
@@ -55,12 +55,6 @@ les aliments avec une composante lactée destinés aux animaux de ferme.
 
 marchandises visées à l’al. 1. Le contenu du certificat est fixé dans une directive
 technique.
-Art. 3
-
-Véhicules servant au transport du bétail
-
-Les véhicules vides ayant servi au transport de bétail ne peuvent entrer en Suisse
-que sur présentation aux agents de la douane d’un certificat vétérinaire officiel confirmant que le compartiment de chargement a été nettoyé et désinfecté après le dernier transport d’animaux.
 
 RO 2001 1003
 1
@@ -68,20 +62,23 @@ RS 916.40
 2
 RS 916.443.11
 3
+Nouvelle teneur selon le ch. I de l'O de l'Office vétérinaire fédéral du 17 août 2001
+(RO 2001 2739).
+4
 RS 632.10
 
 1
 
 916.443.47
 
-Art. 4
-
 Agriculture
+
+Art. 35
+Art. 46
 
 Foin, paille, fumier, purin
 
-L’importation de foin, de paille, de fumier et de purin en provenance de tous les
-pays membres de l’Union européenne est soumise à une autorisation de l’Office vétérinaire fédéral.
+L’importation de foin, de paille, de fumier et de purin en provenance de GrandeBretagne est soumise à une autorisation de l’Office vétérinaire fédéral.
 Art. 5
 
 Confiscation
@@ -94,4 +91,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 2 avril 2001.
 
+5
+6
+
 2
+
+Abrogé par le ch. I de l'O de l'Office vétérinaire fédéral du 17 août 2001 (RO 2001 2739).
+Nouvelle teneur selon le ch. I de l'O de l'Office vétérinaire fédéral du 17 août 2001
+(RO 2001 2739).
