@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Accord intercantonal du 23 octobre 1998 sur l'élimination des entraves techniques au commerce (AIETC)"
 short: "AIETC"
 lang: "fr"
-version: "2003-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031104-fr-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20040601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Accord intercantonal
 sur l’élimination des entraves techniques au commerce
 (AIETC)
-du 23 octobre 1998 (Etat le 4 novembre 2003)
+du 23 octobre 1998 (Etat le 1er juin 2004)
 
 Section 1
 
@@ -52,8 +52,7 @@ entraves techniques au commerce: les entraves aux échanges transfrontalières d
 
 b.
 
-prescriptions techniques: les règles de droit fixant des exigences, dont la
-réalisation constitue une condition de l’offre, de la mise sur le marché de la
+prescriptions techniques: les règles de droit fixant des exigences, dont la réalisation constitue une condition de l’offre, de la mise sur le marché de la
 mise en service de l’utilisation ou de l’élimination d’un produit et qui portent notamment sur:
 1. la composition, les caractéristiques, l’emballage, l’étiquetage ou le signe de conformité des produits,
 2. la production, le transport ou l’entreposage des produits,
@@ -275,9 +274,7 @@ Elimination des entraves techniques au commerce - Ac. intercantonal
 
 Adopté par la Conférence des gouvernements cantonaux à Berne, le 23 octobre
 1998.
-
-Adhésions
-(Etat le 4 novembre 2003)
+Les cantons suivants ont adhéré à l’accord intercantonal:
 Canton
 
 Date de l’adhésion
@@ -304,6 +301,7 @@ Grisons
 Argovie
 Thurgovie
 Tessin
+Vaud
 Valais
 Neuchâtel
 Genève
@@ -329,6 +327,7 @@ Jura
 27.06.2000
 02.03.2003
 05.11.2001
+01.05.2004
 10.07.2003
 07.01.2003
 25.07.2001
@@ -354,19 +353,22 @@ Jura
 04.02.2003
 08.04.20037
 04.02.2003
-28.10.20038
-08.04.20039
+01.06.20048
+28.10.20039
+08.04.200310
 04.02.2003
-04.11.200310
+04.11.200311
 
 6
 7
 8
 9
 10
+11
 
 RO 2003 786 1270
 RO 2003 625
+RO 2004 2733
 RO 2003 3773
 RO 2003 625
 RO 2003 3885
