@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2001-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20010619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20010619-fr-pdf-a.pdf"
+version: "2003-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20030624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20030624-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19931
 Instrument de ratification déposé par la Suisse le 27 janvier 1994
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(Etat le 20 novembre 2001)
+(Etat le 5 août 2003)
 
 Chapitre premier
 Objectifs
@@ -508,8 +508,7 @@ Directeur exécutif et personnel
 d’engagement.
 2. Le Directeur exécutif est le plus haut fonctionnaire de l’Organisation; il est responsable de l’exécution des tâches qui lui incombent dans l’application du présent
 Accord.
-3. Le Conseil, après avoir consulté le Directeur exécutif, nomme également tout
-autre haut fonctionnaire par un vote spécial, et fixe ses conditions d’engagement.
+3. Le Conseil, après avoir consulté le Directeur exécutif, nomme également tout autre haut fonctionnaire par un vote spécial, et fixe ses conditions d’engagement.
 4. Le Directeur exécutif nomme les autres Membres du personnel conformément
 aux règlements et décisions du Conseil.
 5. Le Conseil, conformément aux dispositions de l’article 8, adopte les règlements
@@ -849,14 +848,15 @@ Notification d’application à titre provisoire
 moment, notifier au dépositaire qu’il appliquera le présent Accord à titre provisoire,
 soit quand celui-ci entrera en vigueur conformément à l’article 40, soit, s’il est déjà
 en vigueur, à une date spécifiée.
-2. Un gouvernement qui a notifié, conformément au paragraphe 1 du présent article,
-qu’il appliquera le présent Accord quand celui-ci entrera en vigueur ou, s’il est déjà
+
 16
 
 Ac. International de 1992 sur le sucre
 
 0.916.113.1
 
+2. Un gouvernement qui a notifié, conformément au paragraphe 1 du présent article,
+qu’il appliquera le présent Accord quand celui-ci entrera en vigueur ou, s’il est déjà
 en vigueur, à une date spécifiée, est dès lors Membre à titre provisoire jusqu’à ce
 qu’il dépose son instrument de ratification, d’acceptation, d’approbation ou d’adhésion et devienne ainsi Membre.
 Art. 40
@@ -974,7 +974,6 @@ En foi de quoi, les soussignés, dûment autorisés à cet effet, ont apposé le
 sur le présent Accord aux dates indiquées.
 Fait à Genève, le vingt mars mil neuf cent quatre-vingt-douze.
 Les textes du présent Accord en langues anglaise, arabe, chinoise, espagnole, française et russe font également foi.
-
 (Suivent les signatures)
 
 5
@@ -984,9 +983,10 @@ Les textes du présent Accord en langues anglaise, arabe, chinoise, espagnole, f
 Cet accord a été prorogé jusqu’au 31 déc. 1997 par Résolution du Conseil international
 du sucre du 1er déc. 1995 (RO 1996 1116), jusqu’au 31 déc. 1999 par Résolution du
 Conseil international du sucre du 29 mai 1997 (RO 1997 2450), jusqu’au 31 déc. 2001
-par Résolution du Conseil international du sucre du 27 mai 1999 (RO 1999 2513) et
-jusqu'au 31 déc. 2003 par Résolution du Conseil international du sucre du 30 mai 2001
-(RO 2001 2746).
+par Résolution du Conseil international du sucre du 27 mai 1999 (RO 1999 2513),
+jusqu’au 31 déc. 2003 par Résolution du Conseil international du sucre du 30 mai 2001
+(RO 2001 2746) et jusqu’au 31 déc. 2005 par Résolution du Conseil international du
+sucre du 29 mai 2003 (RO 2003 2451).
 [RO 1991 454]
 
 19
@@ -1010,8 +1010,8 @@ Bolivie
 Brésil
 Bulgarie
 Cameroun
-Communauté économique européenne
 Colombie
+Communauté européenne (CE/UE/CEE)
 Congo*)
 Costa Rica*)
 Côte d’Ivoire
@@ -1019,7 +1019,7 @@ Cuba
 Egypte
 El Salvador
 Equateur
-Etats-Unis d’Amérique
+Etats-Unis
 Fédération de Russie
 Fidji
 Finlande
@@ -1054,8 +1054,8 @@ Norvège
 94
 18
 6
-332
 18
+332
 6
 6
 6
@@ -1104,7 +1104,6 @@ Thaïlande
 Turquie
 Uruguay
 Zimbabwe
-Total
 
 6
 6
@@ -1122,44 +1121,132 @@ Total
 21
 6
 8
+
+Total
+
 2000
 
 *) Ne participe pas à la Conférence des Nations Unies sur le sucre, 1992, mais est inclus en
 sa qualité de Membre de l’Organisation internationale du sucre créée en vertu de l’Accord
 international de 1987 sur le sucre
 
+Champ d’application de l’accord le 24 juin 2003
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Afrique du Sud
+Australie
+Bélarus
+Belize
+Brésil
+Colombie
+Communauté européenne
+(CE/UE/CEE)
+Corée (Sud)
+Costa Rica
+Côte d'Ivoire
+Cuba
+Egypte
+Equateur
+Ethiopie
+Fidji
+Guyana
+Honduras
+
+22 décembre
+24 décembre
+27 septembre
+24 janvier
+10 décembre
+13 décembre
+
+1992
+1992
+1993 A
+1994 A
+1996
+1996
+
+10 décembre
+10 décembre
+10 décembre
+10 décembre
+10 décembre
+13 décembre
+
+1996
+1996
+1996
+1996
+1996
+1996
+
+20 novembre
+15 avril
+11 octobre
+23 mars
+14 octobre
+20 octobre
+29 décembre
+8 août
+21 décembre
+24 décembre
+27 octobre
+
+1992
+1993
+1996 A
+1993 A
+1994
+1998 A
+1993 A
+2002 A
+1992
+1992
+1998 A
+
+10 décembre
+10 décembre
+10 décembre
+10 décembre
+10 décembre
+20 octobre
+10 décembre
+8 août
+10 décembre
+10 décembre
+27 octobre
+
+1996
+1996
+1996
+1996
+1996
+1998
+1996
+2002
+1996
+1996
+1998
 21
 
 0.916.113.1
 
 Agriculture
 
-Champ d’application de l’accord le 19 juin 2001
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Afrique du Sud
-Australie
-Belize
-Brésil
-Bélarus
-CE / CEE / UE
-Colombie
-Corée (Sud)
-Costa Rica
-Cuba
-Côte d'Ivoire
-Egypte
-Equateur
-Fidji
-Guyana
-Honduras
 Hongrie
 Inde
+Iran
 Jamaïque
-Japon
 Kenya
 Lettonie
 Malawi
@@ -1167,11 +1254,15 @@ Maurice
 Mexique
 Moldova
 Nigéria
+Pakistan
 Philippines
 République dominicaine
 Roumanie
+Russie
+Serbie-et-Monténégro
 Suisse
 Swaziland
+Tanzanie
 Thaïlande
 Trinité-et-Tobago
 Turquie
@@ -1180,26 +1271,10 @@ Vietnam
 Zambie
 Zimbabwe
 
-22 décembre
-24 décembre
-24 janvier
-10 décembre
-27 septembre
-20 novembre
-13 décembre
-15 avril
-11 octobre
-14 octobre
-23 mars
-20 octobre
-29 décembre
-21 décembre
-24 décembre
-27 octobre
 19 mars
 20 janvier
+29 avril
 23 mars
-29 décembre
 6 novembre
 7 juillet
 13 septembre
@@ -1207,11 +1282,15 @@ Zimbabwe
 16 juin
 9 juin
 19 octobre
+22 janvier
 14 novembre
 19 mars
 10 décembre
+7 janvier
+14 mai
 27 janvier
 23 décembre
+31 octobre
 8 avril
 9 septembre
 21 janvier
@@ -1220,30 +1299,12 @@ Zimbabwe
 21 juin
 14 décembre
 
-22
-
 Entrée en vigueur
 
-1992
-1992
-1994 A
-1996
-1993 A
-1992
-1996
-1993
-1996 A
-1994
-1993 A
-1998 A
-1993 A
-1992
-1992
-1998 A
 1993
 1993
+2002 A
 1993
-1992
 1995 A
 1994 A
 1993 A
@@ -1251,11 +1312,15 @@ Entrée en vigueur
 1997 A
 1998 A
 1999 A
+2002 A
 1996 A
 1998
 1999 A
+2003 A
+2002 A
 1994
 1992
+2002 A
 1993
 1993
 1998 A
@@ -1266,23 +1331,7 @@ Entrée en vigueur
 
 10 décembre
 10 décembre
-10 décembre
-10 décembre
-10 décembre
-10 décembre
-13 décembre
-10 décembre
-10 décembre
-10 décembre
-10 décembre
-20 octobre
-10 décembre
-10 décembre
-10 décembre
-27 octobre
-10 décembre
-10 décembre
-10 décembre
+29 avril
 10 décembre
 10 décembre
 10 décembre
@@ -1291,11 +1340,15 @@ Entrée en vigueur
 16 juin
 9 juin
 19 octobre
+22 janvier
 10 décembre
 19 mars
 10 décembre
+7 janvier
+14 mai
 10 décembre
 10 décembre
+31 octobre
 10 décembre
 10 décembre
 21 janvier
@@ -1304,25 +1357,18 @@ Entrée en vigueur
 21 juin
 10 décembre
 
+Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
+Argentine
+El Salvador
+Guatemala
+Panama
+Soudan
+
+22
+
 1996
 1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1998
-1996
-1996
-1996
-1998
-1996
-1996
-1996
+2002
 1996
 1996
 1996
@@ -1331,11 +1377,15 @@ Entrée en vigueur
 1997
 1998
 1999
+2002
 1996
 1998
 1999
+2003
+2002
 1996
 1996
+2002
 1996
 1996
 1998
@@ -1343,22 +1393,3 @@ Entrée en vigueur
 2000
 2000
 1996
-
-Ac. International de 1992 sur le sucre
-
-0.916.113.1
-
-Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
-Argentine
-El Salvador
-Guatemala
-Panama
-Soudan
-
-23
-
-0.916.113.1
-
-24
-
-Agriculture

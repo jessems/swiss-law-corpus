@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2001-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20010619/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20010619-de-pdf-a.pdf"
+version: "2003-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20030624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20030624-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 28. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 20. November 2001)
+(Stand am 5. August 2003)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -68,10 +68,6 @@ Im Sinne dieses Übereinkommens bedeutet
 
 «Mitglied» eine Vertragspartei dieses Übereinkommens;
 
-4.
-
-«Besondere Abstimmung» eine Abstimmung, für die eine Mehrheit von mindestens zwei Dritteln der von den anwesenden und abstimmenden Mitglie-
-
 AS 1994 1804; BBl 1993 II 365
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung
@@ -84,9 +80,12 @@ AS 1994 1803
 
 Landwirtschaft
 
-dern abgegebenen Stimmen erforderlich ist, vorausgesetzt, dass die Zahl der
+4.
+
+«Besondere Abstimmung» eine Abstimmung, für die eine Mehrheit von mindestens zwei Dritteln der von den anwesenden und abstimmenden Mitgliedern abgegebenen Stimmen erforderlich ist, vorausgesetzt, dass die Zahl der
 auf diese Weise abgegebenen Stimmen mindestens zwei Dritteln der Zahl
 der anwesenden und abstimmenden Mitglieder entspricht;
+
 5.
 
 «Abstimmung mit einfacher Mehrheit» eine Abstimmung, für die eine Mehrheit von über der Hälfte aller von den anwesenden und abstimmenden Mitgliedern abgegebenen Stimmen erforderlich ist, vorausgesetzt, dass die Zahl
@@ -130,8 +129,7 @@ von 1973, 1977, 1984 und 19873 fortgeführt wurde, bleibt zur Anwendung dieses
 Übereinkommen genannten Bestimmungen über Mitgliedschaft, Befugnisse und
 Aufgaben weiterhin tätig.
 2. Die Organisation hat ihren Sitz in London, sofern der Rat durch besondere Abstimmung nichts anderes beschliesst.
-3. Die Organisation übt ihre Tätigkeit durch den Internationalen Zuckerrat, ihren
-Exekutivausschuss sowie ihren Exekutivdirektor und ihr Personal aus.
+
 3
 
 2
@@ -140,9 +138,11 @@ AS 1991 454
 
 Internationales Zucker-Übereinkommen von 1992
 
-Art. 4
-
 0.916.113.1
+
+3. Die Organisation übt ihre Tätigkeit durch den Internationalen Zuckerrat, ihren
+Exekutivausschuss sowie ihren Exekutivdirektor und ihr Personal aus.
+Art. 4
 
 Mitgliedschaft in der Organisation
 
@@ -185,15 +185,14 @@ Beamten nicht Staatsangehörige des Gastlandes sind, sowie
 b)
 
 für die Guthaben, Einkünfte und sonstigen Vermögenswerte der Organisation.
-
-6. Wird der Sitz der Organisation in ein Land verlegt, das nicht Mitglied der Organisation ist, so hat der Rat vor der Sitzverlegung von der Regierung dieses Landes die
-schriftliche Zusicherung zu erwirken,
 3
 
 0.916.113.1
 
 Landwirtschaft
 
+6. Wird der Sitz der Organisation in ein Land verlegt, das nicht Mitglied der Organisation ist, so hat der Rat vor der Sitzverlegung von der Regierung dieses Landes die
+schriftliche Zusicherung zu erwirken,
 a)
 
 dass es so bald wie möglich mit der Organisation ein Abkommen gemäss
@@ -233,7 +232,6 @@ ohne Sitzung entscheiden kann.
 3. Der Rat führt die Unterlagen, die zur Wahrnehmung seiner Aufgaben nach diesem
 Übereinkommen erforderlich sind, sowie alle sonstigen Unterlagen, die er für
 zweckdienlich hält.
-4. Der Rat veröffentlicht einen Jahresbericht sowie weitere sachdienliche Informationen.
 
 4
 
@@ -243,9 +241,10 @@ zweckdienlich hält.
 
 Internationales Zucker-Übereinkommen von 1992
 
-Art. 9
-
 0.916.113.1
+
+4. Der Rat veröffentlicht einen Jahresbericht sowie weitere sachdienliche Informationen.
+Art. 9
 
 Präsident und Vizepräsident des Rates
 
@@ -945,7 +944,8 @@ Der arabische, englische, französische, russische und spanische Wortlaut dieses
 Verlängert vom Internationalen Zuckerrat bis 31. Dez. 1997 mit der Resolution vom
 1. Dez. 1995 (AS 1996 1116) bis 31. Dez. 1999 mit der Resolution vom 29. Mai 1997
 (AS 1997 2450) , bis 31. Dez. 2001 mit der Resolution vom 27. Mai 1999 (AS 1999
-2513) und bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746).
+2513), bis 31. Dez. 2003 mit der Resolution vom 30. Mai 2001 (AS 2001 2746) und bis
+31. Dez. 2005 mit der Resolution vom 29. Mai 2003 (AS 2003 2451).
 [AS 1991 454]
 
 19
@@ -1084,13 +1084,16 @@ wird aber als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internat
 
 Internationales Zucker-Übereinkommen von 1992
 
-Geltungsbereich des Übereinkommens am 19. Juni 2001
+Geltungsbereich des Übereinkommens am 24. Juni 2003
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+In-Kraft-Treten
+
 Ägypten
+Äthiopien
 Australien
 Belarus
 Belize
@@ -1098,14 +1101,15 @@ Brasilien
 Costa Rica
 Côte d'Ivoire
 Dominikanische Republik
-EG / EWG / EU
 Ecuador
+Europäische Gemeinschaft
+(EG/EU/EWG)
 Fidschi
 Guyana
 Honduras
 Indien
+Iran
 Jamaika
-Japan
 Kenia
 Kolumbien
 Korea (Süd-)
@@ -1114,23 +1118,26 @@ Lettland
 Malawi
 Mauritius
 Mexiko
-Moldova
+Moldau
 Nigeria
+Pakistan
 Philippinen
 Rumänien
+Russland
 Sambia
 Schweiz
+Serbien und Montenegro
 Simbabwe
 Südafrika
 Swasiland
+Tansania
 Thailand
 Trinidad und Tobago
 Türkei
 Ukraine
-Ungarn
-Vietnam
 
 20. Oktober
+8. August
 24. Dezember
 27. September
 24. Januar
@@ -1138,14 +1145,48 @@ Vietnam
 11. Oktober
 23. März
 19. März
-20. November
 29. Dezember
+
+1998 B
+2002 B
+1992
+1993 B
+1994 B
+1996
+1996 B
+1993 B
+1998
+1993 B
+
+20. Oktober
+8. August
+10. Dezember
+10. Dezember
+10. Dezember
+10. Dezember
+10. Dezember
+10. Dezember
+19. März
+10. Dezember
+
+1998
+2002
+1996
+1996
+1996
+1996
+1996
+1996
+1998
+1996
+
+20. November
 21. Dezember
 24. Dezember
 27. Oktober
 20. Januar
+29. April
 23. März
-29. Dezember
 6. November
 13. Dezember
 15. April
@@ -1156,38 +1197,29 @@ Vietnam
 16. Juni
 9. Juni
 19. Oktober
+22. Januar
 14. November
 10. Dezember
+7. Januar
 21. Juni
 27. Januar
+14. Mai
 14. Dezember
 22. Dezember
 23. Dezember
+31. Oktober
 8. April
 9. September
 21. Januar
 28. Oktober
-19. März
-16. November
 
-In-Kraft-Treten
-
-1998 B
 1992
-1993 B
-1994 B
-1996
-1996 B
-1993 B
-1998
-1992
-1993 B
 1992
 1992
 1998 B
 1993
+2002 B
 1993
-1992
 1995 B
 1996
 1993
@@ -1198,35 +1230,28 @@ In-Kraft-Treten
 1997 B
 1998 B
 1999 B
+2002 B
 1996 B
 1999 B
+2003 B
 2000
 1994
+2002 B
 1994 B
 1992
 1992
+2002 B
 1993
 1993
 1998 B
 1994 B
-1993
-2000 B
 
-20. Oktober
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-19. März
-10. Dezember
 10. Dezember
 10. Dezember
 10. Dezember
 27. Oktober
 10. Dezember
-10. Dezember
+29. April
 10. Dezember
 10. Dezember
 13. Dezember
@@ -1238,35 +1263,28 @@ In-Kraft-Treten
 16. Juni
 9. Juni
 19. Oktober
+22. Januar
 10. Dezember
 10. Dezember
+7. Januar
 21. Juni
 10. Dezember
+14. Mai
 10. Dezember
 10. Dezember
 10. Dezember
+31. Oktober
 10. Dezember
 10. Dezember
 21. Januar
 10. Dezember
-10. Dezember
-16. November
 
-1998
-1996
-1996
-1996
 1996
 1996
 1996
 1998
 1996
-1996
-1996
-1996
-1998
-1996
-1996
+2002
 1996
 1996
 1996
@@ -1278,25 +1296,45 @@ In-Kraft-Treten
 1997
 1998
 1999
+2002
 1996
 1999
+2003
 2000
 1996
+2002
 1996
 1996
 1996
+2002
 1996
 1996
 1998
 1996
-1996
-2000
-
 21
 
 0.916.113.1
 
 Landwirtschaft
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Ungarn
+Vietnam
+
+19. März
+16. November
+
+In-Kraft-Treten
+
+1993
+2000 B
+
+10. Dezember
+16. November
 
 Folgende Staaten wenden das Übereinkommen gemäss Artikel 39 vorläufig an:
 Argentinien
@@ -1306,3 +1344,6 @@ Panama
 Sudan
 
 22
+
+1996
+2000
