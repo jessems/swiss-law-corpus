@@ -4,35 +4,36 @@ sr: "0.742.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/605_627_607"
 title: "Convention du 20 octobre 1955 relative à la constitution d'«Eurofima», Société européenne pour le financement de matériel ferroviaire (avec prot. add. et prot. de signature)"
 lang: "fr"
-version: "1998-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/605_627_607/19980504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-605_627_607-19980504-fr-pdf-a.pdf"
+version: "2001-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/605_627_607/20011121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-605_627_607-20011121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
 Convention
-relative à la constitution d’«Eurofima»,
-Société européenne pour le financement
-de matériel ferroviaire
+relative à la constitution d’«Eurofima»
 
 0.742.105
 
+Société européenne pour le financement de matériel ferroviaire
 Conclue à Berne le 20 octobre 1955
 Approuvée par l’Assemblée fédérale le 22 décembre 19551
 Instrument de ratification déposé par la Suisse le 30 mars 1956
 Entrée en vigueur pour la Suisse le 22 juillet 1959
 
-(Etat le 15 mars 2005)
+(Etat le 20 août 2002)
 
 Les Gouvernements de la République Fédérale d’Allemagne, de la République
 d’Autriche, du Royaume de Belgique, du Royaume de Danemark, d’Espagne,
-de la République Française, de la République Italienne, du Grand Duché de Luxembourg, du Royaume de Norvège, du Royaume des Pays-Bas, de la République Portugaise, de Suède, de la Confédération Suisse et de la République Populaire
+de la République Française, de la République Italienne, du Grand Duché de
+Luxembourg, du Royaume de Norvège, du Royaume des Pays-Bas, de la République
+Portugaise, de Suède, de la Confédération Suisse et de la République Populaire
 Fédérative de Yougoslavie,
 considérant que le chemin de fer ne peut jouer son rôle dans l’économie générale
 que s’il est mis à même d’effectuer les investissements correspondant à un renouvellement normal et à une modernisation indispensable du matériel roulant; que les
-progrès réalisés dans la standardisation du matériel et dans son exploitation en commun trouvent leur complément logique dans l’adoption d’un mode de financement
-international des achats;
+progrès réalisés dans la standardisation du matériel et dans son exploitation en
+commun trouvent leur complément logique dans l’adoption d’un mode de financement international des achats;
 considérant qu’un tel financement est susceptible de constituer une véritable opération de consolidation des efforts techniques faits pour assurer une intégration progressive des chemins de fer sur le plan européen; que ce financement s’adapte aussi
 particulièrement bien à un matériel roulant composé d’unités standardisées dont la
 propriété peut être aisément transférée d’un pays à l’autre;
@@ -45,7 +46,9 @@ Chemins de fer de l’Etat Norvégien,
 sont convenus de constituer «Eurofima», Société européenne pour le financement de
 matériel ferroviaire (appelée ci-après la «Société»);
 considérant que, tant par sa composition que par son but, la Société présente un intérêt public et un caractère international;
-
+constatant en effet que la Société a pour but de favoriser l’équipement et
+l’exploitation, aux meilleures conditions possibles, du service public des transports
+ferroviaires des parties contractantes;
 RO 1959 627; FF 1955 II 1053
 1
 RO 1959 625
@@ -56,9 +59,6 @@ RO 1959 625
 
 Chemin de fer
 
-constatant en effet que la Société a pour but de favoriser l’équipement et
-l’exploitation, aux meilleures conditions possibles, du service public des transports
-ferroviaires des parties contractantes;
 désireux dans ces conditions d’accorder à la Société tout le soutien possible;
 reconnaissant que l’action de la Société dans les domaines économique et financier
 doit être facilitée par des mesures exceptionnelles et que la constitution et le fonctionnement de celle-ci ne doivent pas avoir pour résultat de faire supporter par les
@@ -101,13 +101,7 @@ au siège de la Société;
 aux conditions prévues pour l’admission d’une administration de chemin de
 fer comme actionnaire de la Société;
 
-Non publiés au RO.
-
-Constitution d’«Eurofima»
-
 –
-
-0.742.105
 
 à la majorité qualifiée requise dans certains cas pour les votes de
 l’Assemblée générale;
@@ -116,7 +110,13 @@ l’Assemblée générale;
 
 à l’attribution d’un droit de vote égal à tous les administrateurs;
 
+Non publiés au RO.
+
+Constitution d’«Eurofima» – Conv.
+
 –
+
+0.742.105
 
 à la garantie par les actionnaires de l’exécution des contrats de financement
 conclus par la Société (dispositions incluses respectivement dans les articles
@@ -144,16 +144,15 @@ a. Les Gouvernements accorderont à leurs administrations de chemin de fer les a
 de la Société.
 b. Les Gouvernements faciliteront l’accomplissement, par leurs administrations de
 chemin de fer, de tous les actes se rapportant aux activités de la Société.
-
+Art. 5
+a. Dans le cas où l’Etat, en vertu des dispositions nationales existantes, n’est pas
+tenu par les engagements contractés par une administration de chemin de fer de son
 3
 
 0.742.105
 
 Chemin de fer
 
-Art. 5
-a. Dans le cas où l’Etat, en vertu des dispositions nationales existantes, n’est pas
-tenu par les engagements contractés par une administration de chemin de fer de son
 pays, actionnaire de la Société, soit entièrement, soit dans la limite d’une partie de
 son patrimoine, le Gouvernement garantira les engagements contractés par cette administration de chemin de fer envers la Société.
 b. Toutefois, cette garantie n’est pas obligatoirement accordée dans le cas où ladite
@@ -161,7 +160,8 @@ administration de chemin de fer donne elle-même sa garantie principale à une a
 ferroviaire. Dans ce dernier cas, à défaut de la garantie du Gouvernement dont relève
 l’administration actionnaire, les autres Gouvernements n’assument aucune obligation de garantie.
 Art. 6
-a. Les décisions de la Société relatives à la création d’agences ou de succursales seront subordonnées à l’accord de tous les Gouvernements parties à la présente
+a. Les décisions de la Société relatives à la création d’agences ou de succursales
+seront subordonnées à l’accord de tous les Gouvernements parties à la présente
 Convention, dont une administration de chemin de fer est actionnaire de la Société.
 La procédure prévue aux paragraphes d et e de l'article 2 ci-dessus s’appliquera aux
 décisions de la Société visées au présent paragraphe.
@@ -187,7 +187,7 @@ et les autres Gouvernements parties à la présente Convention.
 
 4
 
-Constitution d’«Eurofima»
+Constitution d’«Eurofima» – Conv.
 
 0.742.105
 
@@ -205,13 +205,12 @@ Société, le Gouvernement en cause entrera en consultation avec les autres Gouv
 l’esprit des dispositions de la présente Convention et du Protocole additionnel visé
 au paragraphe c de l'article 7 ci-dessus.
 Art. 11
-a. A compter de la mise en application de la présente Convention, tout Gouvernement d’un pays européen non signataire pourra y adhérer par notification adressée au
-Gouvernement de la Suisse.
+a. A compter de la mise en application de la présente Convention, tout Gouvernement d’un pays européen non signataire pourra y adhérer par notification adressée
+au Gouvernement de la Suisse.
 b. Toutefois, l’adhésion d’un Gouvernement qui n’est pas membre de la Conférence
 Européenne des Ministres des Transports ne deviendra effective qu’avec l’accord
 unanime des Gouvernements parties à la présente Convention notifié au Gouvernement de la Suisse.
-c. L’adhésion à la présente Convention entraînera adhésion au Protocole additionnel
-visé au paragraphe c de l'article 7 ci-dessus.
+c. L’adhésion à la présente Convention entraînera adhésion au Protocole additionnel visé au paragraphe c de l'article 7 ci-dessus.
 Art. 12
 La présente Convention est conclue pour la durée de la Société.
 Art. 13
@@ -247,12 +246,11 @@ c. Les instruments de ratification seront déposés auprès du Gouvernement de l
 Suisse.
 Art. 16
 a. Nonobstant les dispositions de l’article précédent, les signataires conviennent de
-mettre en application la présente Convention à titre provisoire dans la mesure compatible avec leurs règles constitutionnelles. Au moment de la signature, chaque Gouvernement fera connaître dans quelles conditions et dans quelle mesure il mettra en
-application la présente Convention à titre provisoire.
+mettre en application la présente Convention à titre provisoire dans la mesure compatible avec leurs règles constitutionnelles. Au moment de la signature, chaque
+Gouvernement fera connaître dans quelles conditions et dans quelle mesure il mettra
+en application la présente Convention à titre provisoire.
 b. Le présent article entrera en vigueur pour tous les Gouvernements ayant signé
-la présente Convention, sous réserve de ratification ou non, lorsque le Gouvernement
-de la Suisse aura ratifié la présente Convention ainsi que le Protocole additionnel
-visé au paragraphe c de l'article 7 ci-dessus.
+la présente Convention, sous réserve de ratification ou non, lorsque le Gouvernement de la Suisse aura ratifié la présente Convention ainsi que le Protocole additionnel visé au paragraphe c de l'article 7 ci-dessus.
 Art. 17
 Dès la réception des instruments de ratification, d’adhésion ou de préavis de retrait,
 le Gouvernement de la Suisse en donnera communication à tous les Gouvernements
@@ -261,7 +259,7 @@ l’entrée en vigueur de la présente Convention.
 
 6
 
-Constitution d’«Eurofima»
+Constitution d’«Eurofima» – Conv.
 
 0.742.105
 
@@ -296,9 +294,14 @@ ferroviaire (appelée ci-après «la Société») annexés à la Convention pré
 siège de la Société sera à Bâle (Suisse);
 constatant que le Gouvernement de la Suisse est prêt à consentir des avantages particuliers en matière fiscale, en vue de la constitution et du fonctionnement de la Société;
 sont convenus de ce qui suit:
+
 Art. 1
-La Société bénéficiera en Suisse, aussi longtemps qu’elle y aura son siège, des exonérations fiscales ci-après, sans préjudice de l’application des dispositions de l'article
-7 a et b de la Convention:
+La Société bénéficiera en Suisse, aussi longtemps qu’elle y aura son siège, des exonérations fiscales ci-après, sans préjudice de l’application des dispositions de l'article 7 a et b de la Convention:
+
+3
+
+8
+
 1.
 
 Exonération des droits de timbres à l’émission des actions de la Société.
@@ -307,46 +310,34 @@ Exonération des droits de timbres à l’émission des actions de la Société.
 
 Exonération de l’impôt pour la défense nationale sur le revenu et sur le capital et les réserves, et de tout impôt fédéral direct futur qui le remplacerait.
 
-3.3 a)
-b)
-c)
+3.
 
-3
-
-8
-
-Exonération du droit de timbre à l’émission pour les titres de tout emprunt de la Société émis après le 31 mars 1993;
-Exonération de l’assujettissement au droit de négociation pour les transactions de titres de la Société effectuées après le 31 mars 1993;
-Exonération de l’impôt anticipé pour les intérêts des emprunts de la Société, qui seront mis en souscription exclusivement à l’étranger, qui ne
-seront pas admis à la cote des bourses suisses et dont le service
-d’intérêts et de remboursement se fera exclusivement par des offices
-étrangers.
-
-Nouvelle teneur selon le ch. I de la modification du 26 avril 1994, en vigueur pour la
-Suisse depuis le 4 mai 1998 (RO 2005 1291).
-
-Constitution d’«Eurofima»
-
-0.742.105
+Exonération du droit de timbre à l’émission, du droit de timbre sur les coupons3 et de l’impôt anticipé pour les titres (et intérêts) des emprunts de la
+Société, qui seront mis en souscription exclusivement à l’étranger, qui ne seront pas admis à la cote des bourses suisses et dont le service d’intérêts et de
+remboursement se fera exclusivement par des offices étrangers.
 
 4.
 
-Non perception de l’impôt anticipé sur les dividendes que la Société versera
+Non-perception de l’impôt anticipé sur les dividendes que la Société versera
 aux administrations de chemin de fer.
 
 5.
 
-Non perception du supplément à la taxe pour l’inscription au registre du
+Non-perception du supplément à la taxe pour l’inscription au registre du
 commerce.
 
+Le timbre sur les coupons n’est plus perçu (art. 71 al. 1 de la LF du 13 oct. 1965 sur
+l’impôt anticipé – RS 642.21).
+
+Constitution d’«Eurofima» – Conv.
+
 6.
+
+0.742.105
 
 Exonération de l’impôt cantonal et communal sur le revenu et sur la fortune
 de la Société dans le Canton de Bâle-Ville.
 
-7.4 Exonération, avec effet à partir du 1er janvier 1995, de la taxe suisse sur la
-valeur ajoutée, c’est-à-dire exonération de l’assujettissement mais avec le
-droit de demander le dégrèvement de l’impôt préalable.
 Art. 2
 Le présent Protocole entrera en vigueur dès sa ratification par le Gouvernement de la
 Suisse, qui donnera notification de ladite ratification aux autres Gouvernements signataires.
@@ -358,11 +349,6 @@ communiquera copie certifiée conforme à tous les Gouvernements membres de la
 Conférence Européenne des Ministres des Transports.
 (Suivent les signatures)
 
-4
-
-Introduit par le ch. I de la modification du 26 avril 1994, en vigueur pour la
-Suisse depuis le 4 mai 1998 (RO 2005 1291).
-
 9
 
 0.742.105
@@ -370,7 +356,9 @@ Suisse depuis le 4 mai 1998 (RO 2005 1291).
 Chemin de fer
 
 Protocole de signature
-Les représentants des Gouvernements signataires de la Convention relative à la constitution d’« Eurofirma», Société européenne pour le financement de matériel ferroviaire (appelée ci-après «la Convention»), signée ce jour,
+Les représentants des Gouvernements signataires de la Convention relative à la
+constitution d’« Eurofirma», Société européenne pour le financement de matériel
+ferroviaire (appelée ci-après «la Convention»), signée ce jour,
 I. Ont constaté d’un commun accord ce qui suit:
 a.
 
@@ -396,8 +384,7 @@ a.
 
 Les Gouvernements de la République Fédérale d’Allemagne, de la République d’Autriche, du Royaume de Danemark, de la République Italienne, de
 Suède et de la Confédération Suisse déclarent, en ce qui concerne l’article 5
-de la Convention, que dans leur pays l’Etat est tenu, en vertu des dispositions
-législatives existantes, par les engagements contractés par leur administration de chemin de fer participant à la constitution d’«Eurofima», au
+de la Convention, que dans leur pays l’Etat est tenu, en vertu des dispositions législatives existantes, par les engagements contractés par leur administration de chemin de fer participant à la constitution d’«Eurofima», au
 sens dudit article 5.
 
 b.
@@ -421,7 +408,7 @@ Le Gouvernement du Royaume des Pays-Bas déclare qu’il ne se considère
 pas comme lié par l’interprétation ci-dessus, donnée par le Gouvernement de
 la Confédération Suisse à l’article 9 de la Convention.
 
-Constitution d’«Eurofima»
+Constitution d’«Eurofima» – Conv.
 
 0.742.105
 
@@ -446,8 +433,9 @@ lesdites mesures seraient prises dès qu’ils auront ratifié la Convention.
 b.
 
 Les Gouvernements de la République d’Autriche, du Royaume de Danemark, d’Espagne, du Royaume de Norvège, du Royaume des Pays-Bas, de
-Suède et de la République Populaire Fédérative de Yougoslavie se sont déclarés prêts à prendre, dès qu’ils auront ratifié la Convention, à condition que
-l’article 16 de la Convention soit entré en vigueur, les mesures qui seront requises pour la mise en application de la Convention quand elle sera en vigueur, à l’exception toutefois
+Suède et de la République Populaire Fédérative de Yougoslavie se sont déclarés prêts à prendre, dès qu’ils auront ratifié la Convention, à condition
+que l’article 16 de la Convention soit entré en vigueur, les mesures qui seront requises pour la mise en application de la Convention quand elle sera en
+vigueur, à l’exception toutefois
 – pour le Gouvernement du Royaume des Pays-Bas, de l’article 5.
 En ce qui concerne cet article, le Gouvernement du Royaume des Pays-Bas
 déclare que les mesures requises par l’article 5 seront prises dès que les actions appartenant aux administrations de chemins de fer des Gouvernements
@@ -482,9 +470,9 @@ Conférence Européenne des Ministres des Transports.
 
 0.742.105
 
-Constitution d’«Eurofima»
+Constitution d’«Eurofima» – Conv.
 
-Champ d’application de la convention le 27 janvier 2005
+Champ d’application de la convention le 21 novembre 2001
 Etats parties
 
 Ratification
@@ -507,13 +495,12 @@ Macédoine
 Norvège
 Pays-Bas
 Portugal
-République tchèque
-Serbie et Monténégro
 Slovaquie
 Slovénie
 Suède
 Suisse
 Turquie
+Yougoslavie
 
 16 novembre
 6 février
@@ -532,15 +519,12 @@ Turquie
 7 mai
 28 mai
 25 juillet
-26 juillet
-18 septembre
 21 novembre
 6 mai
 21 février
 30 mars
 18 mars
-
-*
+18 septembre
 
 Entrée en vigueur
 
@@ -561,13 +545,12 @@ Entrée en vigueur
 1956
 1956
 1956
-2002 A
-1956
 2000 A
 1993 A
 1956
 1956
 1957 A
+1956
 
 22 juillet
 6 février
@@ -586,10 +569,9 @@ Entrée en vigueur
 22 juillet
 22 juillet
 22 juillet
-26 juillet
-22 juillet
 21 novembre
 6 mai
+22 juillet
 22 juillet
 22 juillet
 22 juillet
@@ -611,15 +593,14 @@ Entrée en vigueur
 1959
 1959
 1959
-2002
-1959
 2000
 1993
 1959
 1959
 1959
+1959
 
-Date d’admission comme membre de la CEMT (Conférence Européenne des Ministres
+* Date d’admission comme membre de la CEMT (Conférence Européenne des Ministres
 des Transports).
 
 13
