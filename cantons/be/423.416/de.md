@@ -1,0 +1,117 @@
+---
+jurisdiction: "BE"
+number: "423.416"
+title: "Verordnung über die regionale Kulturkonferenz Thun"
+lang: "de"
+version: "2001-08-01"
+source: "https://www.lexfind.ch/tolv/117458/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21369"
+format: "pdf"
+---
+
+423.416
+16. Mai 2001
+
+Verordnung über die regionale Kulturkonferenz Thun (RKKV Thun)
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 13c und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975 [BSG 423.11] ,
+auf Antrag der Erziehungsdirektion,
+beschliesst:
+1. Allgemeines
+Art. 1
+Regionale Kulturkonferenz Thun
+1 Die regionale Kulturkonferenz Thun (RKK Thun) besteht aus
+
+a
+b
+
+der Einwohnergemeinde Thun und den in dieser Verordnung bezeichneten beitragspflichtigen
+umliegenden Gemeinden als Finanzierungsträgern,
+den in dieser Verordnung bezeichneten Kulturinstituten.
+
+2 Der Kanton wirkt in der RKK Thun als Finanzierungsträger mit.
+
+Art. 2
+Zentrumsgemeinde
+Die Einwohnergemeinde Thun gilt als Zentrumsgemeinde im Sinne von Artikel 13c Absatz 1 Buchstabe a
+KFG [BSG 423.11] .
+Art. 3
+Organisation und Mitgliedschaft
+1 Die RKK Thun beschliesst selbständig über die ihr zur Erfüllung ihrer Aufgaben zweckmässig
+
+scheinende Organisation.
+2 Die Finanzierungsträger und die Kulturinstitute gemäss Artikel 1 Absatz 1 sind verpflichtet, der
+
+beschlossenen Organisation als Mitglieder beizutreten und die für deren Betrieb erforderlichen Mittel
+bereitzustellen.
+Art. 4
+Aufgaben
+1 Die RKK Thun nimmt für die Region Thun die Aufgaben wahr, die ihr durch das KFG zugewiesen sind,
+
+insbesondere die Ausarbeitung der Subventionsverträge gemäss Artikel 13d KFG [BSG 423.11] .
+2 Sie kann weitere Aufgaben im Interesse der Kulturförderung und -pflege in der Region Thun
+
+übernehmen.
+2. Kulturinstitute und ihre Finanzierungsträger
+Art. 5
+Bedeutende Kulturinstitute
+In der Region Thun werden nach den Bestimmungen der Artikel 13b bis 13f KFG [BSG 423.11] finanziert
+a
+b
+c
+d
+
+das Kunstmuseum Thun (Regiebetrieb der Stadt Thun),
+die Regionalbibliothek Thun (Regiebetrieb der Stadt Thun),
+die Kunstgesellschaft Thun,
+die Stiftung Schlossmuseum Thun,
+
+e
+
+die Allgemeine Orchestergesellschaft Thun.
+
+Art. 6
+Finanzierungsträger
+
+1 Verantwortliche Finanzierungsträger der in Artikel 5 genannten Kulturinstitute sind der Kanton, die
+
+Einwohnergemeinde Thun und die beitragspflichtigen umliegenden Gemeinden.
+2 Die Anteile der einzelnen Finanzierungsträger an der Finanzierung der Kulturinstitute sind in den
+
+Subventionsverträgen zu regeln.
+3. Beitragspflichtige umliegende Gemeinden
+Art. 7
+Agglomerationsgemeinden
+1 Beitragspflichtige umliegende Gemeinden sind die nach der Volkszählung 1990 vom Bundesamt für
+
+Statistik ermittelten Gemeinden der Agglomeration Thun.
+2 Agglomerationsgemeinden im Sinne von Absatz 1 sind Heimberg, Hilterfingen, Oberhofen am
+
+Thunersee, Seftigen, Spiez, Steffisburg, Thierachern, Uetendorf und Uttigen.
+Art. 8
+Weitere Gemeinden
+Weitere beitragspflichtige umliegende Gemeinden sind Aeschi bei Spiez, Amsoldingen, Blumenstein,
+Brenzikofen, Buchholterberg, Burgistein, Eriz, Fahrni, Forst, Gurzelen, Heiligenschwendi, Höfen, Homberg,
+Horrenbach-Buchen, Kienersrüti, Krattigen, Längenbühl, Niederstocken, Oberlangenegg, Oberstocken,
+Pohlern, Reutigen, Schwendibach, Sigriswil, Teuffenthal, Uebeschi, Unterlangenegg, Wachseldorn,
+Wattenwil, Wimmis und Zwieselberg.
+Art. 9
+Festlegung der Beiträge
+1 Die Beiträge der einzelnen Gemeinden sind in geeigneter Weise abzustufen und in den
+
+Subventionsverträgen festzulegen.
+2 Beitragspflichtige umliegende Gemeinden haben Anspruch auf eine angemessene Reduktion ihrer
+
+Beiträge, wenn sie sich selber wesentlich an der Finanzierung wichtiger kultureller Institutionen von
+mindestens regionaler Bedeutung im Sinne von Artikel 11 Absatz 2 KFG [BSG 423.11] beteiligen, die auf
+ihrem Gemeindegebiet domiziliert sind.
+4. Schlussbestimmung
+Art. 10
+Inkrafttreten
+Diese Verordnung tritt am 1. August 2001 in Kraft.
+Bern, 16. Mai 2001
+Im Namen des Regierungsrates
+Die Präsidentin: Andres
+Der Staatsschreiber: Nuspliger
+Anhang
+16. 5. 2001 V BAG 01–38, In Kraft am 1. 8. 2001
