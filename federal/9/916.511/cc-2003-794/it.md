@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040101-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 30 dicembre 2003)
+del 2 dicembre 2003 (Stato 22 giugno 2004)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
@@ -67,7 +67,7 @@ RS 916.51
 
 Agricoltura
 
-Allegato 1
+Allegato 12
 (art. 2)
 Paese
 
@@ -104,6 +104,12 @@ allevamento
 
 Australia
 
+Botswana
+
+2
+
+2
+
 Direttiva 96/22/CE del
 Consiglio, del 29 aprile 1996
 concernente il divieto
@@ -114,6 +120,10 @@ tireostatica e delle sostanze
 animali e che abroga le
 direttive 81/602/CEE,
 88/146/CEE e 88/299/CEE
+
+Divieto
+equiparabile per
+
 Direttiva 96/22/CE del
 Consiglio, del 29 aprile 1996
 concernente il divieto
@@ -150,27 +160,23 @@ Equini, ovini, caprini, Ormoni e ASAM
 conigli domestici,
 selvaggina da
 allevamento biungulata
-Pollame domestico
-
-Botswana
-
-2
-
-Divieto
-equiparabile per
 
 Statutory Instrument
 No. 103 of 1987
 
+Pollame domestico
+
 Ormoni
 
 Bovini, equini,
-Ormoni
 ovini, caprini, suini,
 pollame domestico,
 conigli domestici,
-selvaggina da
-allevamento biungulata
+selvaggina da allevamento biungulata
+
+Ormoni
+
+Aggiormato giusta il n. I dell'O dell'UFAG del 1° giu. 2004 (RU 2004 2977).
 
 916.511
 
@@ -196,14 +202,11 @@ Ormoni e ASAM
 
 Portaria Ministerial 51/91
 
-Equini, ovini, caprini,
-suini, pollame
-domestico, conigli
+Equini, ovini, caprini, Ormoni
+suini, pollame domestico, conigli
 domestici, selvaggina
 da allevamento
 biungulata
-
-Ormoni
 
 Ministry of agriculture and
 forests, Sofia;
@@ -213,19 +216,15 @@ List of allowed fodder additives
 Equini, ovini, caprini, Ormoni e ASAM
 faraone, oche, anatre,
 piccioni, quaglie da
-allevamento e
-selvaggina da
-allevamento biungulata
+allevamento e selvaggina da allevamento
+biungulata
 
 Bulgaria
 
-Bovini, suini, polli da
+Bovini, suini, polli da Ormoni
 ingrasso, tacchini da
-ingrasso, conigli
-domestici
+ingrasso, conigli domestici
 Canada
-
-Ormoni
 
 Canadian Food Inspection
 Agency (CFIA), «Compendium
@@ -237,10 +236,11 @@ cmibe.shtml
 
 Equini, caprini, conigli Ormoni e ASAM
 domestici, selvaggina
-da allevamento
-biungulata
+da allevamento biungulata
 Ovini, suini, pollame
 domestico
+
+Ormoni
 
 Cile
 
@@ -249,9 +249,9 @@ Resolucion No 1.856 de
 Agricola y Ganadero
 
 Equini, caprini,
-Ormoni
-selvaggina da
-allevamento biungulata
+selvaggina da allevamento biungulata
+
+ASAM
 
 Cina
 
@@ -289,8 +289,6 @@ Pollame domestico
 
 Ormoni
 
-Ormoni
-
 3
 
 916.511
@@ -302,6 +300,9 @@ Paese
 Base legale
 
 Categoria di animali
+
+Divieto
+equiparabile per
 
 Namibia
 
@@ -319,15 +320,13 @@ Nuova Zelanda
 Animal Remedies Act 1967
 
 Equini, ovini,
+selvaggina da allevamento biungulata
+
 Ormoni e ASAM
-selvaggina da
-allevamento biungulata
+
 Suini, pollame
 domestico, conigli
 domestici, caprini
-
-Divieto
-equiparabile per
 
 Ormoni
 
@@ -453,7 +452,7 @@ conigli domestici
 
 Ormoni
 
-Tailandia
+Thailandia
 
 Notification of the Ministry of
 Agriculture 2539 (A.D. 1996)
@@ -481,9 +480,14 @@ Equini, caprini,
 Ormoni e ASAM
 selvaggina da
 allevamento biungulata
+
+Uruguay
+
 Bovini, ovini, suini,
 pollame domestico,
 conigli domestici
+
+Ormoni
 
 Common decree of the Minister Bovini, ovini, suini e
 of Agriculture and Rural
@@ -493,35 +497,25 @@ produzione biologica
 of Environmental Protection
 and Water No: 82/2002. (IX. 4.)
 FVM-KvVM
-USA
-
-Center for Veterinary
-Medicine, FDA «Green Book»;
-http://dil.vetmed.vt.edu/
-NADA/NADA.cfm
 
 Ormoni e ASAM
 
-Caprini, equini,
-Ormoni e ASAM
-conigli domestici,
-selvaggina da
-allevamento biungulata
-Suini, pollame
-domestico
+Decree 915/988
+Decree 328/93
 
-Zimbabwe
+Equini
 
-Ormoni
+Ormoni e
+ASAM
 
-Control of Goods (Livestock
-Bovini, ovini, caprini,
-Hormones) Regulations 1988
-pollame domestico
-[Statutory instrument 24 of 1988]
+Decree 915/988
 
-Ormoni
-Ormoni
+Bovini, ovini, caprini, Ormoni
+suini, pollame
+domestico, conigli
+domestici, selvaggina da
+allevamento
+biungulata
 
 5
 
@@ -529,11 +523,58 @@ Ormoni
 
 Agricoltura
 
+Paese
+
+Base legale
+
+Categoria di animali
+
+USA
+
+Center for Veterinary Medicine,
+FDA «Green Book»;
+http://dil.vetmed.vt.edu/
+NADA/NADA.cfm
+
+Caprini, equini,
+Ormoni e
+conigli domestici,
+ASAM
+selvaggina da
+allevamento biungulata
+Suini,
+pollame domestico
+
+Zimbabwe
+
+6
+
+Control of Goods (Livestock
+Bovini, ovini, caprini,
+Hormones) Regulations 1988
+pollame domestico
+[Statutory instrument 24 of 1988]
+
+Divieto
+equiparabile per
+
+Ormoni
+Ormoni
+
+916.511
+
+Paesi esentati dall’obbligo di dichiarazione
+
 Allegato 2
 (art. 3)
 Paese
 
 Base legale
+
+Categoria di animali
+
+Divieto equiparabile
+per
 
 Austria
 Belgio
@@ -564,9 +605,10 @@ di tale metodo sui prodotti
 agricoli e sulle derrate
 alimentari
 
-6
+7
 
-Categoria di animali
+916.511
 
-Divieto equiparabile
-per
+8
+
+Agricoltura

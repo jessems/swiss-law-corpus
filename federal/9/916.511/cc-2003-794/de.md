@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Verordnung des BLW vom 2. Dezember 2003 über die von der Deklarationspflicht befreiten Länder nach landwirtschaftlicher Deklarationsverordnung (LDV-Länderliste)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040101-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die von der Deklarationspflicht befreiten Länder
 nach landwirtschaftlicher Deklarationsverordnung
 (LDV-Länderliste)
-vom 2. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 2. Dezember 2003 (Stand am 22. Juni 2004)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 7 Absatz 1 der landwirtschaftlichen Deklarationsverordnung
@@ -70,7 +70,7 @@ SR 916.51
 
 Landwirtschaft
 
-Anhang 1
+Anhang 12
 (Art. 2)
 Land
 
@@ -188,6 +188,10 @@ Zucht-Schalenwild
 
 2
 
+2
+
+Bereinigt gemäss Ziff. I der V des BLW vom 1. Juni 2004 (AS 2004 2977).
+
 916.511
 
 Deklarationspflicht befreiter Länder
@@ -227,7 +231,7 @@ Agricola y Ganadero
 Pferd, Ziege,
 Zucht-Schalenwild
 
-Hormone
+AML
 
 China
 
@@ -481,14 +485,32 @@ und Hausgeflügel
 aus biologischer
 Produktion
 
+Hormone
+und AML
+
+Decree 915/988
+Decree 328/93
+
+Pferd
+
+Hormone
+und AML
+
+Decree 915/988
+
+Rind, Schaf, Ziege,
+Hormone
+Schwein, Hausgeflügel,
+Hauskaninchen, ZuchtSchalenwild
+
+Uruguay
+
 USA
 
 Zimbabwe
 
 Rind, Schaf, Schwein, Hormone
 Hausgeflügel, Hauskaninchen
-Hormone
-und AML
 
 Center for Veterinary Medicine, Ziegen, Pferd,
 FDA «Green Book»;
