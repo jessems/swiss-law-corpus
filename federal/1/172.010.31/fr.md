@@ -5,37 +5,39 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Loi fédérale du 24 mars 1995 sur le statut et les tâches de l'Institut Fédéral de la Propriété Intellectuelle (LIPI)"
 short: "LIPI"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20020701-fr-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20040201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 sur le statut et les tâches
-de l’Institut fédéral de la Propriété intellectuelle
+de l’Institut Fédéral de la Propriété Intellectuelle
 
 172.010.31
 
 (LIPI)
-du 24 mars 1995 (Etat le 25 juin 2002)
+du 24 mars 1995 (Etat le 20 janvier 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les articles 64 et 85, ch. 1, de la constitution fédérale1;2
+vu les art. 64 et 85, ch. 1, de la constitution fédérale1;2
 vu le message du Conseil fédéral du 30 mai 19943,
 arrête:
 
-Section 1: Forme d’organisation et tâches
-Forme d’organisation
+Section 1
+
+Forme d’organisation et tâches
 
 Art. 1
 
-1 L’Institut fédéral de la Propriété intellectuelle (Institut) est un établissement de
+Forme d’organisation
+
+1 L’Institut Fédéral de la Propriété Intellectuelle (Institut) est un établissement de
+
 droit public de la Confédération, doté de la personnalité juridique.
-2 L’Institut est autonome dans son organisation et sa gestion;
+2 L’Institut est autonome dans son organisation et sa gestion; il tient sa propre comp-
 
-il tient sa propre
-
-comptabilité.
+tabilité.
 3 L’Institut est géré selon les principes de l’économie d’entreprise.
 
 Art. 2
@@ -45,8 +47,8 @@ Tâches
 1 L’Institut effectue les tâches suivantes:
 
 a.4 il prépare les textes législatifs relatifs aux brevets d’invention, aux designs,
-au droit d’auteur et aux droits voisins, aux topographies de produits semiconducteurs, aux marques et indications de provenance, aux armoiries publiques et autres signes publics, ainsi que les autres actes législatifs relatifs à
-la propriété intellectuelle pour autant qu’ils ne relèvent pas de la compétence
+au droit d’auteur et aux droits voisins, aux topographies de produits semiconducteurs, aux marques et indications de provenance, aux armoiries publiques et autres signes publics, ainsi que les autres actes législatifs relatifs à la
+propriété intellectuelle pour autant qu’ils ne relèvent pas de la compétence
 d’autres unités administratives de la Confédération;
 b.
 
@@ -54,15 +56,15 @@ il exécute, conformément à la législation spéciale, les actes législatifs 
 
 RO 1995 5050
 1
-[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 122 et 164,
-al. 1, let. g, de la cst. du 18 avril 1999 (RS 101).
+[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 122 et 164, al.
+1, let. g, de la cst. du 18 avril 1999 (RS 101).
 2
-Nouvelle teneur selon le ch. II 2 de l'annexe à la loi du 5 oct. 2001 sur les designs, en
+Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 5 oct. 2001 sur les designs, en
 vigueur depuis le 1er juillet 2002 (RS 232.12).
 3
 FF 1994 III 951
 4
-Nouvelle teneur selon le ch. II 2 de l'annexe à la loi du 5 oct. 2001 sur les designs, en
+Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 5 oct. 2001 sur les designs, en
 vigueur depuis le 1er juillet 2002 (RS 232.12).
 
 1
@@ -94,6 +96,7 @@ il fournit, dans le domaine relevant de sa compétence, des prestations de servi
 protection et l’état de la technique.
 
 2 Le Conseil fédéral peut attribuer d’autres tâches à l’Institut; les articles 13 à 15 sont
+
 applicables.
 3 L’Institut collabore avec l’Organisation européenne des brevets ainsi qu’avec d’au-
 
@@ -102,7 +105,10 @@ tres organisations internationales, suisses ou étrangères.
 
 ves de la Confédération.
 
-Section 2: Organes et personnel
+Section 2
+
+Organes et personnel
+
 Art. 3
 
 Organes
@@ -129,6 +135,7 @@ Conseil de l’Institut
 
 1 Le Conseil de l’Institut est composé du président et de huit autres membres.
 2 Il approuve le rapport de gestion, les comptes annuels, ainsi que le budget de
+
 l’Institut.
 3 Il soumet le règlement sur les taxes au Conseil fédéral pour approbation et les de-
 
@@ -138,11 +145,15 @@ l’Institut fournit en faveur de l’économie générale.
 
 2
 
-Institut fédéral de la Propriété intellectuelle. Statut et tâches
-
-Art. 5
+Institut Fédéral de la Propriété Intellectuelle. Statut et tâches
 
 172.010.31
+
+5 L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération5
+s’applique par analogie aux honoraires et aux autres conditions contractuelles
+convenues avec les membres du Conseil de l’Institut.6
+
+Art. 5
 
 Directeur
 
@@ -165,8 +176,8 @@ Gestion
 
 pressément attribuées au Conseil de l’Institut par l’article 4 ou l’article 8, 3e alinéa.
 2 Elle établit chaque année le rapport de gestion, les comptes annuels, ainsi que le
-budget.
 
+budget.
 Art. 8
 
 Personnel
@@ -177,16 +188,44 @@ prescriptions nécessaires.
 2 L’Institut dispose de toutes les compétences pour engager son personnel.
 3 Le Conseil de l’Institut fixe les conditions d’engagement des membres de la direc-
 
-tion.
+tion. L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération7 s’applique par analogie.8
 
-Section 3: Surveillance
+5
+6
+
+7
+8
+
+RS 172.220.1
+Introduit par le ch. I 1 de la LF du 20 juin 2003 sur la rémunération et sur d’autres conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
+les membres des organes dirigeants des entreprises et établissements de la Confédération,
+en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972 6990).
+RS 172.220.1
+Phrase introduite par le ch. I 1 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
+conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
+les membres des organes dirigeants des entreprises et établissements de la Confédération,
+en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972 6990).
+
+3
+
+172.010.31
+
+Section 3
+
+Organisation de l’administration fédérale
+
+Surveillance
+
 Art. 9
 1 L’Institut est soumis à la surveillance du Conseil fédéral.
-2 Les attributions légales du Contrôle fédéral des finances ainsi que la haute sur-
+2 Les attributions légales du Contrôle fédéral des finances ainsi que la haute surveil-
 
-veillance du Parlement sur l’administration sont réservées.
+lance du Parlement sur l’administration sont réservées.
 
-Section 4: Planification et financement
+Section 4
+
+Planification et financement
+
 Art. 10
 
 Planification
@@ -203,13 +242,8 @@ de la planification quadriennale continue;
 c.
 
 du budget annuel.
-3
-
-172.010.31
 
 Art. 11
-
-Organisation de l’administration fédérale
 
 Trésorerie
 
@@ -237,7 +271,13 @@ propriété intellectuelle, la tenue et la mise à disposition des registres, l�
 perçues par ailleurs, elles assurent la couverture des coûts inhérents à chaque domaine juridiquement protégé, et ce sur une période de quatre ans en moyenne.
 3 Le règlement des taxes de l’Institut est soumis à l’approbation du Conseil fédéral.
 
+4
+
+Institut Fédéral de la Propriété Intellectuelle. Statut et tâches
+
 Art. 14
+
+172.010.31
 
 Rémunérations des prestations de service
 
@@ -255,16 +295,10 @@ Réserves
 
 1 Les éventuels bénéfices de l’Institut sont utilisés à la constitution de réserves.
 2 Ces réserves servent notamment à financer les investissements futurs de l’Institut;
-
-elles ne doivent pas dépasser un montant correspondant raisonnablement aux besoins de l’Institut.
-
-4
-
-Institut fédéral de la Propriété intellectuelle. Statut et tâches
+elles ne doivent pas dépasser un montant correspondant raisonnablement aux besoins
+de l’Institut.
 
 Art. 17
-
-172.010.31
 
 Exemption fiscale
 
@@ -281,7 +315,10 @@ b.
 
 l’impôt anticipé et les droits de timbre.
 
-Section 5: Dispositions finales
+Section 5
+
+Dispositions finales
+
 Art. 18
 
 Droit transitoire
@@ -289,40 +326,45 @@ Droit transitoire
 1 L’Institut remplace l’Office fédéral de la propriété intellectuelle (office).
 2 Il reprend la propriété de l’inventaire de l’office.
 3 Les rapports de travail relèveront, aux conditions actuelles, du nouveau droit du
+
 personnel, au sens de l’article 8, au plus tard le 1er janvier 1997.
 4 Les taxes et les rémunérations échues avant l’entrée en vigueur du nouveau droit
-
 sont soumises à l’ancien droit.
+
+5
+
+172.010.31
 Art. 19
+
+Organisation de l’administration fédérale
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janv. 1996
+Date de l’entrée en vigueur:9 1er janv. 1996
 Art. 3 et 4, 1er, 2e et 4e al.: 15 nov. 1995
-Art. 4, 3e al. et 13, 3e al.: 1er janv. 19975
+Art. 4, 3e al. et 13, 3e al.: 1er janv. 1997
 
-5
+9
+
+6
 
 ACF du 25 oct. 1995 (RO 1995 5054)
 
-5
+Institut Fédéral de la Propriété Intellectuelle. Statut et tâches
 
 172.010.31
-
-Organisation de l’administration fédérale
-
 Annexe
 
 Modification du droit en vigueur
-1. La loi fédérale sur l’organisation de l’administration6 est modifiée comme suit:
+1. La loi fédérale sur l’organisation de l’administration10 est modifiée comme suit:
 Art. 58, 1er al., let. C
 ...
 Art. 58, 1er al., let. E
 ...
-2. La loi fédérale du 28 août 19927 sur la protection des marques est modifiée
+2. La loi fédérale du 28 août 199211 sur la protection des marques est modifiée
 comme suit:
 Art. 10, 2e et 4e al.
 2 ...
@@ -340,11 +382,9 @@ Art. 43, 2e al.
 Abrogé
 Art. 45, 2e al.
 ...
-6
+10
 
-7
-
-6
+11
 
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
 1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
@@ -352,11 +392,13 @@ Art. 45, 2e al.
 ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
 RS 232.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-Institut fédéral de la Propriété intellectuelle. Statut et tâches
+7
 
 172.010.31
 
-3. La loi fédérale du 30 mars 19008 sur les dessins et modèles industriels est modifiée comme suit:
+Organisation de l’administration fédérale
+
+3. La loi fédérale du 30 mars 190012 sur les dessins et modèles industriels est modifiée comme suit:
 Art. 10, 1er et 2e al.
 1 ...
 2 Abrogé
@@ -365,7 +407,7 @@ Art. 15, 2e al., ch. 2
 ...
 Art. 22, 2e al.
 Abrogé
-4. La loi fédérale du 25 juin 19549 sur les brevets d’invention est modifiée comme
+4. La loi fédérale du 25 juin 195413 sur les brevets d’invention est modifiée comme
 suit:
 Art. 41
 ...
@@ -377,17 +419,11 @@ Art. 49, 3e et 4e al., art. 55a, art. 59a, 2e al., art. 96, al. 1bis, art. 97, l
 art. 98, 2e al., art. 105, 2e al., et art. 119
 Abrogés
 
+12
+13
+
 8
-9
 
 [RS 2 866; RO 1956 861 art. 1er, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288
 annexe ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. II]
 RS 232.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-7
-
-172.010.31
-
-8
-
-Organisation de l’administration fédérale
