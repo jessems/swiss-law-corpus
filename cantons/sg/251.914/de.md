@@ -1,0 +1,57 @@
+---
+jurisdiction: "SG"
+number: "251.914"
+title: "Kantonsratsbeschluss über den Kantonsbeitrag an den Bau des Polysportiven Zentrums Ostschweiz in St.Gallen"
+lang: "de"
+version: "2004-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/251.914/versions/418/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/14013"
+format: "lexwork"
+---
+
+251.914
+
+Kantonsratsbeschluss<br>über den Kantonsbeitrag an den Bau des Polysportiven Zentrums Ostschweiz in St.Gallen
+
+vom 01.04.2004 (Stand 01.04.2004)
+
+Der Kantonsrat des Kantons St.Gallen
+
+hat von der Botschaft der Regierung vom 7. Oktober 2003 Kenntnis genommen und
+
+erlässt
+
+als Beschluss:[^1]
+
+###### Ziff. 1
+
+<sup>1</sup> Der Kanton leistet der politischen Gemeinde St.Gallen an den Bau des Polysportiven Zentrums Ostschweiz in der Stadt St.Gallen einen Beitrag von 15 Mio. Franken. Davon trägt der Sport-Toto-Fonds 3 Mio. Franken.
+
+###### Ziff. 2
+
+<sup>1</sup> Der Kanton beteiligt sich an den teuerungsbedingten Mehrkosten anteilmässig.
+
+###### Ziff. 3
+
+<sup>1</sup> Der Kantonsbeitrag wird der Investitionsrechnung belastet und ab dem Jahr 2005 innert zehn Jahren abgeschrieben.
+
+###### Ziff. 4
+
+<sup>1</sup> Dieser Erlass untersteht dem fakultativen Finanzreferendum.[^2]
+
+nGS 39–58
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 39–58 | 01.04.2004 | 01.04.2004 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 01.04.2004 | 01.04.2004 | Erlass | Grunderlass | 39–58 |
+
+[^1]: Vom Kantonsrat erlassen am 17. Februar 2004, nach unbenützter Referendumsfrist rechtsgültig geworden am 1. April 2004; in Vollzug ab 1. April 2004.
+[^2]: Art. 7RIG, sGS 125.1.
