@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordonnance du 26 novembre 2003 sur le marché des ufs (Ordonnance sur les ufs, OO)"
 short: "OO"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20040701-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le marché des œufs
 916.371
 
 (Ordonnance sur les œufs, OO)
-du 26 novembre 2003 (Etat le 29 juin 2004)
+du 26 novembre 2003 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -27,9 +27,10 @@ Section 1
 
 Champ d’application
 
-Art. 1
-La présente ordonnance concerne les œufs d’oiseaux en coquille (œufs de consommation et œufs de fabrication) ainsi que les produits à base d’œufs séchés et autres
-que séchés figurant sous les numéros du tarif douanier indiqués en annexe.
+Art. 13
+La présente ordonnance s’applique aux œufs d’oiseaux en coquille ainsi qu’aux
+produits à base d’œufs séchés et autres que séchés figurant sous les numéros du tarif
+douanier4 indiqués en annexe.
 
 Section 2
 
@@ -44,9 +45,9 @@ Importation d’œufs de consommation et d’œufs de fabrication
 partiels œufs de consommation et œufs de fabrication sont attribuées dans l’ordre de
 réception des déclarations d’importation.
 2 Les œufs de consommation qui ne proviennent pas de poules «Gallus domesticus»
+
 peuvent être importés au taux du contingent (TC) sans être imputés au contingent
 tarifaire.
-
 Art. 3
 
 Importation de produits à base d’œufs
@@ -59,6 +60,11 @@ RO 2003 4947
 RS 910.1
 2
 RS 817.0
+3
+Nouvelle teneur selon le ch. I de l'O du 10 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4923).
+4
+RS 632.10 annexe
 
 1
 
@@ -74,19 +80,19 @@ Marché et colportage
 imputés au contingent tarifaire partiel, au maximum 50 kilos brut d’œufs de consommation par personne et par jour de marché, provenant des zones frontalières, et
 importés par la route pour le marché et le colportage.
 2 Les œufs de consommation provenant des zones franches de Haute-Savoie et du
-Pays de Gex qui, dans le cadre du règlement relatif à l’arbitrage de Territet, sont importés en franchise, ne nécessitent pas de PGI et ne sont pas imputés au contingent
-tarifaire partiel.
+
+Pays de Gex qui, dans le cadre du règlement relatif à l’arbitrage de Territet, sont
+importés en franchise, ne nécessitent pas de PGI et ne sont pas imputés au contingent tarifaire partiel.
 3 L’Administration fédérale des douanes est chargée de l’exécution de ces disposi-
 
 tions.
-
 Art. 5
 
 Dispositions réversales pour les œufs de fabrication
 
 Les œufs de fabrication importés au TC doivent être transformés en produits à base
 d’œufs, preuves à l’appui. Concernant les importations, les dispositions réversales
-figurant à l’art. 18 de la loi fédérale du 1er octobre 1925 sur les douanes3 sont applicables par analogie.
+figurant à l’art. 18 de la loi fédérale du 1er octobre 1925 sur les douanes5 sont applicables par analogie.
 
 Section 3
 
@@ -97,27 +103,25 @@ Art. 6
 
 étrangers avant leur importation. Une exception est admise pour les œufs à couver,
 pour les œufs que le producteur vend directement au consommateur et pour les œufs
-entièrement teints.4
-2 L’estampillage
-
-comprend le nom complet ou abrégé correctement du pays
+entièrement teints.6
+2 L’estampillage comprend le nom complet ou abrégé correctement du pays
 d’origine, en lettres latines d’au moins 2 mm de hauteur. Seul le code d’abréviation
 ISO 2 conforme au registre des pays pour la statistique du commerce extérieur dans
-le tarif d’usage5, tel qu’il figure dans la version du 1er janvier 2004, est autorisé.
+le tarif d’usage7, tel qu’il figure dans la version du 1er janvier 2004, est autorisé.
 3 La mise en œuvre de ces dispositions est régie par la législation sur les denrées
 
 alimentaires. Elle incombe à l’Administration fédérale des douanes dans le cadre des
 formalités douanières et aux autorités cantonales chargées du contrôle des denrées
 alimentaires dans les autres cas.
 
-3
-4
 5
+6
+7
 
 2
 
 RS 631.0
-Nouvelle teneur selon le ch. I de l'O du 23 juin 2004 (RO 2004 3061).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004 (RO 2004 3061).
 Le tarif d’usage peut être obtenu auprès de la Direction générale des douanes,
 Monbijoustrasse 40, 3003 Berne.
 
@@ -139,11 +143,12 @@ pour des campagnes d’œufs cassés et de ventes à prix réduits en faveur des
 consommation suisses lorsque l’offre de ceux-ci est excédentaire pour des raisons
 saisonnières.
 2 Peuvent prendre part aux campagnes les personnes physiques et morales ainsi que
-les communautés de personnes qui ont leur domicile ou leur siège social en Suisse.
 
+les communautés de personnes qui ont leur domicile ou leur siège social en Suisse.
 3 Après consultation des milieux concernés, l’Office fédéral de l’agriculture (office)
 
-décide du montant de la contribution, de la durée de la campagne, de la quantité minimale pour les œufs cassés ou les ventes à prix réduits et de la procédure
+décide du montant de la contribution, de la durée de la campagne, de la quantité
+minimale pour les œufs cassés ou les ventes à prix réduits et de la procédure
 d’attribution. Il publie la campagne dans la Feuille officielle suisse du commerce.
 4 Les contributions ne doivent pas dépasser un tiers de la valeur marchande que le
 
@@ -154,14 +159,15 @@ Contribution à l’investissement
 
 1 Sur demande, les producteurs ayant droit à des paiements directs conformément à
 
-l’art. 2 de l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)6, et
+l’art. 2 de l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)8, et
 satisfaisant aux exigences prévues au titre 3a de ladite ordonnance, touchent une
 contribution à l’investissement pour la transformation ou la construction d’un poulailler. Cette contribution est allouée uniquement pour les poulaillers destinés aux
 poules pondeuses, poulettes, jeunes coqs et poussins (à l’exception des poulets de
-chair), ainsi qu’aux poules et coqs d’élevage (souches ponte et engraissement).7
+chair), ainsi qu’aux poules et coqs d’élevage (souches ponte et engraissement).9
 2 Les producteurs ne touchent pas de contribution à l’investissement si la capacité du
+
 poulailler est inférieure à une unité de gros bétail (UGB) et si un crédit d’investissement a été accordé pour sa transformation ou sa construction, conformément à
-l’ordonnance du 7 décembre 1998 sur les améliorations structurelles8.
+l’ordonnance du 7 décembre 1998 sur les améliorations structurelles10.
 3 La contribution à l’investissement s’élève à 600 francs par UGB, mais équivaut au
 
 maximum à la moitié des coûts de construction.
@@ -174,12 +180,12 @@ partir du 1er octobre 2006, il ne sera plus possible de présenter des demandes.
 de construction et 50 % après l’achèvement du projet. Le requérant doit prouver à
 l’office, par une attestation écrite de l’autorité communale compétente, que les travaux de construction ont commencé et que le projet est achevé.
 
-6
-7
 8
+9
+10
 
 RS 910.13
-Nouvelle teneur selon le ch. I de l'O du 23 juin 2004 (RO 2004 3061).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004 (RO 2004 3061).
 RS 913.1
 
 3
@@ -206,22 +212,21 @@ Dispositions transitoires
 
 de la formation, de la vulgarisation et de l’information peuvent faire l’objet d’une
 participation financière jusqu’au 31 décembre 2004, à condition que les contrats correspondants aient été conclus avec l’office avant le 1er janvier 2004.
-
 2 Les œufs de poules «Gallus domesticus» peuvent être estampillés selon le droit en
-vigueur jusqu’au 30 juin 2004.
 
+vigueur jusqu’au 30 juin 2004.
 Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur le marché des œufs9 est abrogée.
+L’ordonnance du 7 décembre 1998 sur le marché des œufs11 est abrogée.
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-9
+11
 
 4
 
@@ -234,7 +239,7 @@ Marché des œufs
 Annexe
 (art. 1)
 Numéro du tarif
-douanier10
+douanier
 
 Désignation de la marchandise
 
@@ -252,10 +257,6 @@ vapeur, moulés, congelés ou autrement conservés, additionnés de
 sucre ou d’autres édulcorants
 3502.1110, 1190, ovalbumine, à des fins non techniques
 1910, 1990
-
-10
-
-RS 632.10 annexe
 
 5
 
