@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordonnance du 8 septembre 1999 relative à la loi fédérale sur l'archivage (Ordonnance sur l'archivage, OLAr)"
 short: "OLAr"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20030101-fr-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20031101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’archivage
 152.11
 
 (Ordonnance sur l’archivage, OLAr)
-du 8 septembre 1999 (Etat le 14 janvier 2003)
+du 8 septembre 1999 (Etat le 14 octobre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi fédérale du 26 juin 19981 sur l’archivage (loi, LAr),
@@ -32,10 +32,13 @@ Objet
 
 1 La présente ordonnance règle les droits et les obligations des services entrant dans
 
-le champ d’application de la loi qui sont tenus de proposer leurs documents aux Archives fédérales et qui archivent eux-mêmes leurs documents, les droits et les obligations des Archives fédérales, l’accès aux archives et l’utilisation des archives à des
-fins commerciales.
-2 Sauf disposition contraire dans la suite du texte, les présentes dispositions s’appliquent par analogie aux services qui archivent eux-mêmes leurs documents.
+le champ d’application de la loi qui sont tenus de proposer leurs documents aux
+Archives fédérales et qui archivent eux-mêmes leurs documents, les droits et les
+obligations des Archives fédérales, l’accès aux archives et l’utilisation des archives à
+des fins commerciales.
+2 Sauf disposition contraire dans la suite du texte, les présentes dispositions s’appli-
 
+quent par analogie aux services qui archivent eux-mêmes leurs documents.
 Art. 2
 
 Champ d’application
@@ -43,15 +46,15 @@ Champ d’application
 
 1 Entrent dans le champ d’application de la présente ordonnance l’Assemblée fédé-
 
-rale, le Conseil fédéral, les Services du Parlement et la Banque nationale suisse, ainsi que les organes fédéraux mentionnés à l’annexe 1, visés à l’art. 1, al. 1, let. b à d
-et g, de la loi.
+rale, le Conseil fédéral, les Services du Parlement et la Banque nationale suisse, ainsi
+que les organes fédéraux mentionnés à l’annexe 1, visés à l’art. 1, al. 1, let. b à d et
+g, de la loi.
 2 Les établissements fédéraux autonomes et les institutions fédérales similaires visés
-
 à l’art. 1, al. 1, let. e, de la loi, auxquels s’applique la présente ordonnance, sont
 mentionnés à l’annexe 2.
-3 Les personnes de droit public ou de droit privé visées à l’art. 1, al. 1, let. h, de la
-loi sont, en particulier, les personnes ou les institutions auxquelles sont déléguées
-des compétences relevant de la souveraineté de l’Etat, notamment des compétences
+3 Les personnes de droit public ou de droit privé visées à l’art. 1, al. 1, let. h, de la loi
+sont, en particulier, les personnes ou les institutions auxquelles sont déléguées des
+compétences relevant de la souveraineté de l’Etat, notamment des compétences
 décisionnelles, ou qui, dans l’exercice de leurs tâches d’exécution, sont soumises à
 la surveillance directe et complète de la Confédération. Le Département fédéral de
 l’intérieur (département) désigne ces personnes et ces institutions dans une ordonnance.
@@ -74,9 +77,12 @@ Art. 3
 Vérification de l’activité
 (Art. 2, al. 2, art. 5, al. 2 et 3, LAr)
 
-1 Les services tenus de proposer leurs documents aux Archives fédérales veillent à ce
-que ces documents permettent de vérifier ultérieurement leurs activités et d’en rendre compte. Ils prennent les mesures organisationnelles, administratives et techniques nécessaires à la constitution et à la gestion de documents archivables.
+1 Les services tenus de proposer leurs documents aux Archives fédérales veillent à
+
+ce que ces documents permettent de vérifier ultérieurement leurs activités et d’en
+rendre compte. Ils prennent les mesures organisationnelles, administratives et techniques nécessaires à la constitution et à la gestion de documents archivables.
 2 En outre, les services fédéraux visés à l’art. 1, al. 1, let. b, c et e, de la loi sont
+
 soumis aux Instructions du Département fédéral de l’intérieur du 13 juillet 19992
 concernant la gestion des documents dans l’administration fédérale.
 
@@ -97,10 +103,11 @@ plus de manière fréquente et régulière, l’échéance étant toutefois de d
 l’ajout du dernier document au dossier.
 2 Les Archives fédérales peuvent prolonger le délai fixé à l’al. 1 si le service tenu de
 leur proposer ses documents peut justifier qu’il en a encore besoin.
-3 Certains types de documents sont proposés voire versés aux Archives fédérales
+3
+
+Certains types de documents sont proposés voire versés aux Archives fédérales
 immédiatement après qu’ils ont été établis ou signés; les traités internationaux passent par la Direction du droit international public. Les Archives fédérales règlent les
 détails de cette prise en charge dans des instructions.
-
 Art. 5
 
 Modalités de l’obligation de proposer les documents et du versement
@@ -111,13 +118,10 @@ des documents
 
 parer de telle manière que l’on puisse, sans surcroît de travail, les évaluer et, si on
 les a désignés comme ayant une valeur archivistique, les archiver.
-2 Le service tenu de proposer ses documents aux Archives fédérales indique les do-
+2 Le service tenu de proposer ses documents aux Archives fédérales indique les
 
-cuments qui ont une valeur archivistique du point de vue juridique et administratif.
-3 Les cas où des délais de protection particuliers en application de l’art. 12 de la loi
+documents qui ont une valeur archivistique du point de vue juridique et administratif.
 
-sont nécessaires doivent être signalés dès le moment où les documents sont proposés
-aux Archives fédérales.
 2
 
 2
@@ -128,9 +132,11 @@ FF 1999 4988
 
 O sur l’archivage
 
-4
+3 Les cas où des délais de protection particuliers en application de l’art. 12 de la loi
+sont nécessaires doivent être signalés dès le moment où les documents sont proposés
+aux Archives fédérales.
+4 Les Archives fédérales règlent dans des instructions les détails de l’obligation de
 
-Les Archives fédérales règlent dans des instructions les détails de l’obligation de
 proposer les documents et du versement des documents.
 Art. 6
 
@@ -139,7 +145,8 @@ Détermination de la valeur archivistique
 
 1 Les Archives fédérales décident si les documents proposés doivent être archivés
 
-durablement, en tenant compte des propositions du service tenu de proposer ses documents. Elles évaluent les documents proposés en fonction de critères historiques
+durablement, en tenant compte des propositions du service tenu de proposer ses
+documents. Elles évaluent les documents proposés en fonction de critères historiques
 et archivistiques.
 2 Si la valeur archivistique de certains documents fait l’objet d’un désaccord entre
 les Archives fédérales et le service tenu de proposer ses documents, les documents
@@ -163,17 +170,22 @@ Archivage autonome
 institutions fédérales similaires mentionnés à l’annexe 2, archivent eux-mêmes leurs
 documents.
 2 Les autres personnes de droit public ou de droit privé, visées à l’art. 1, al. 1, let. h,
+
 de la loi et à l’art. 2, al. 3, de la présente ordonnance, pour autant qu’elles effectuent
-des tâches d’exécution que la Confédération leur a déléguées, et les commissions fédérales de recours et d’arbitrage visées à l’art. 1, al. 1, let. d, de la loi et mentionnées
-à l’annexe 1, indiquent aux Archives fédérales si elles veulent archiver elles-mêmes
-leurs documents.
+des tâches d’exécution que la Confédération leur a déléguées, le Tribunal pénal fédéral et les commissions fédérales de recours et d’arbitrage visées à l’art. 1, al. 1, let. d,
+de la loi et mentionnées à l’annexe 1, indiquent aux Archives fédérales s’ils veulent
+archiver eux-mêmes leurs documents.3
 3 Les Archives fédérales leur accordent l’archivage autonome au sens de l’al. 2 si les
+
 conditions requises à l’art. 8, al. 1 sont réunies.
 4 Les services mentionnés à l’al. 2 qui n’archivent pas eux-mêmes leurs documents
 sont tenus de les proposer aux Archives fédérales. Ces dernières peuvent leur facturer les coûts d’archivage.
-5 Par analogie avec les services fédéraux, les services qui archivent eux-mêmes leurs
-documents veillent, dans leur domaine de compétences, à ce que leurs documents
-permettent de vérifier ultérieurement leurs activités et d’en rendre compte.
+
+3
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
+de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er nov. 2003
+(RS 172.220.117).
 
 3
 
@@ -181,23 +193,28 @@ permettent de vérifier ultérieurement leurs activités et d’en rendre compte
 
 Droits fondamentaux
 
+5 Par analogie avec les services fédéraux, les services qui archivent eux-mêmes leurs
+documents veillent, dans leur domaine de compétences, à ce que leurs documents
+permettent de vérifier ultérieurement leurs activités et d’en rendre compte.
+
 Art. 8
 
 Garantie d’une pratique uniforme d’archivage
 (Art. 4, al. 3 à 5, LAr)
 
 1 Les services qui archivent eux-mêmes leurs documents et qui sont visés à l’art. 1,
+
 al. 1, let. d, e et h, de la loi concluent un accord avec les Archives fédérales sur la
 constitution, la prise en charge, la conservation et la communication de leurs documents. Ils prévoient les ressources nécessaires en personnel, en locaux et en moyens
 financiers.
 2 Les Archives fédérales peuvent visiter les bureaux des archives courantes ou les
 
-services chargés de la gestion des informations des organes qui archivent eux-mêmes
-leurs documents et contrôler l’état des documents qui y sont conservés.
+services chargés de la gestion des informations des organes qui archivent euxmêmes leurs documents et contrôler l’état des documents qui y sont conservés.
 3 Les Archives fédérales peuvent révoquer l’archivage autonome ou en demander la
 révocation si l’obligation d’archivage n’est pas respectée ou ne l’est pas conformément aux principes de la loi.
-4 En cas de révocation, les coûts occasionnés par la reprise des documents, leur archivage et la réparation d’éventuels dommages sont à la charge du service producteur.
+4 En cas de révocation, les coûts occasionnés par la reprise des documents, leur
 
+archivage et la réparation d’éventuels dommages sont à la charge du service producteur.
 Art. 9
 
 Obligation d’établir un contrat pour les activités exercées en vertu
@@ -210,14 +227,17 @@ sera convenu avec les Archives fédérales.
 
 Chapitre 3
 Section 1
-Art. 10
 
 Accès aux archives
 Généralités
+
+Art. 10
+
 Principes
 (Art. 9, 11 et 12 LAr)
 
 1 Toute personne a le droit de consulter les archives de la Confédération après
+
 l’expiration des délais de protection visés aux art. 9, 11 et 12 de la loi.
 2 Le droit de consulter les archives comprend en particulier:
 
@@ -235,15 +255,15 @@ c.
 
 la reproduction photographique, photomécanique ou numérique des documents, sous réserve de restrictions liées à leur conservation;
 
+152.11
+
+O sur l’archivage
+
 d.
 
 la reproduction et l’exploitation des informations recueillies, sous réserve
 des dispositions relatives à la protection de la personnalité, en particulier de
 celles de la protection des données.
-
-152.11
-
-O sur l’archivage
 
 Art. 11
 
@@ -251,8 +271,11 @@ Emoluments
 (Art. 24, al. 1, LAr)
 
 1 Les prestations de base des Archives fédérales, telles que l’aide à l’identification et
+
 à la consultation des documents, sont gratuites pour autant qu’elles soient compatibles avec une gestion administrative rationnelle.
-2 Les prestations supplémentaires, p. ex. la reproduction de documents, sont facturées selon le temps et le matériel qu’elles ont requis.
+2 Les prestations supplémentaires, p. ex. la reproduction de documents, sont factu-
+
+rées selon le temps et le matériel qu’elles ont requis.
 3 Le département édicte une ordonnance sur les émoluments.
 
 Art. 12
@@ -266,59 +289,69 @@ instruments de recherche sont librement accessibles pour rendre possible
 l’identification des archives. A cette fin, les Archives fédérales peuvent les élaborer
 et les publier.
 2 Les instruments de recherche sont des inventaires, des listes, des index, des fichiers
+
 conventionnels, des fichiers numériques et d’autres moyens qui permettent l’accès
 aux archives en les énumérant ou en les décrivant.
-3 Les instruments de recherche qui, en tant que tels, contiennent des données personnelles sensibles ou des profils de la personnalité ne peuvent être publiés qu’après
+3 Les instruments de recherche qui, en tant que tels, contiennent des données per-
+
+sonnelles sensibles ou des profils de la personnalité ne peuvent être publiés qu’après
 l’expiration du délai de protection. Avant l’expiration du délai de protection, une
 publication n’est possible qu’aux conditions figurant aux art. 11 et 13 de la loi.
 
 Section 2
-Art. 13
 
 Délais de protection
+
+Art. 13
+
 Calcul du délai de protection
 (Art. 10 LAr)
 
 1 En règle générale, le délai de protection vaut pour l’ensemble d’un dossier ou
+
 d’une affaire.
 2 Le délai de protection se calcule à partir de l’année du document le plus récent. Les
 documents versés ultérieurement au dossier ou à l’affaire qui ne contiennent pas
 d’informations essentielles relatives à son déroulement ne sont pas pris en compte
 dans le calcul du délai de protection.
-3 L’autorité compétente peut autoriser la consultation de dossiers ou d’affaires encore soumis au délai de protection:
+3 L’autorité compétente peut autoriser la consultation de dossiers ou d’affaires
+encore soumis au délai de protection:
 
 a.
 
 si l’essentiel de la recherche porte sur des documents dont la date se situe en
 dehors du délai de protection; ou
 
-b.
-
-si la critique contextuelle des sources requiert la consultation de l’ensemble
-des documents.
-
 5
 
 152.11
 
+b.
+
 Droits fondamentaux
+
+si la critique contextuelle des sources requiert la consultation de l’ensemble
+des documents.
 
 Art. 14
 
 Délai de protection prolongé
 (Art. 11 et 12 LAr)
 
-1 Les archives classées selon des noms de personnes et contenant des données personnelles sensibles ou des profils de la personnalité sont soumises au délai de protection prolongé, fixé à 50 ans d’après l’art. 11 de la loi. Ce délai peut être raccourci
+1 Les archives classées selon des noms de personnes et contenant des données per-
+
+sonnelles sensibles ou des profils de la personnalité sont soumises au délai de protection prolongé, fixé à 50 ans d’après l’art. 11 de la loi. Ce délai peut être raccourci
 dans un cas particulier en vertu des art. 11 et 13 de la loi, ou prolongé conformément
 à l’art. 12, al. 2, de la loi.
 2 Si un intérêt public ou privé prépondérant, digne de protection, s’oppose à la con-
 
-sultation par des tiers, le délai de protection ordinaire visé à l’art. 9 de la loi peut
-être prolongé pour certaines catégories d’archives ou dans un cas particulier. Le délai de protection prolongé est, pour les catégories d’archives, en règle générale de 50
-ans au total.
+sultation par des tiers, le délai de protection ordinaire visé à l’art. 9 de la loi peut être
+prolongé pour certaines catégories d’archives ou dans un cas particulier. Le délai de
+protection prolongé est, pour les catégories d’archives, en règle générale de 50 ans
+au total.
 3 Un intérêt public prépondérant, digne de protection, s’oppose à la consultation
-lorsque celle-ci est susceptible:
 
+lorsque celle-ci est susceptible:
 a.
 
 de mettre en danger la sécurité intérieure ou extérieure de la Confédération;
@@ -343,9 +376,11 @@ et peut être librement consultée. L’annexe mise à jour est publiée chaque 
 le Recueil officiel.
 
 Section 3
-Art. 15
 
 Requête adressée aux autorités
+
+Art. 15
+
 Demandes de consultation; généralités
 (Art. 9, 11, 12 et 13 LAr)
 
@@ -353,6 +388,7 @@ Demandes de consultation; généralités
 2 Les demandes de consultation pendant le délai de protection doivent être motivées
 par écrit.
 3 Les demandes de consultation des documents encore soumis au délai de protection
+
 doivent prouver, le cas échéant, que les documents avaient été accessibles au public,
 pour autant que l’accès public ne soit pas réglé par une loi.
 
@@ -379,7 +415,8 @@ b.
 
 que la personne concernée est décédée depuis au moins trois ans.
 
-2 Si la recherche ne porte pas expressément sur des personnes, il suffit que la demande soit assortie d’une déclaration écrite appropriée.
+2 Si la recherche ne porte pas expressément sur des personnes, il suffit que la
+demande soit assortie d’une déclaration écrite appropriée.
 
 Section 4
 
@@ -389,7 +426,8 @@ Art. 17
 
 Droit de décision
 
-L’autorité compétente décide, dans le cadre des dispositions de la loi et de la présente ordonnance, de l’accès à tous les documents qu’elle a produits ou qu’elle a reçus.
+L’autorité compétente décide, dans le cadre des dispositions de la loi et de la présente ordonnance, de l’accès à tous les documents qu’elle a produits ou qu’elle a
+reçus.
 Art. 18
 
 Autorisation de consulter pendant les délais de protection
@@ -398,9 +436,8 @@ Autorisation de consulter pendant les délais de protection
 1 L’autorité compétente autorise la consultation pendant le délai de protection si les
 
 documents concernés, qu’ils portent sur des faits ou sur des personnes, avaient été
-accessibles au public avant l’expiration du délai de protection, sous réserve
-qu’aucun nouvel intérêt public ou privé prépondérant, digne de protection, ne s’y
-oppose.
+accessibles au public avant l’expiration du délai de protection, sous réserve qu’aucun
+nouvel intérêt public ou privé prépondérant, digne de protection, ne s’y oppose.
 2 L’autorité compétente autorise la consultation pendant le délai de protection prolongé prévu à l’art. 11, al. 1 et 2, de la loi si les conditions prévues à l’art. 16, al. 1
 sont remplies.
 3 L’autorité compétente peut, à la demande des Archives fédérales, autoriser la con-
@@ -435,23 +472,29 @@ Charges et conditions
 (Art. 13, al. 2 et 3, LAr)
 
 1 Pendant les délais de protection, l’autorité de décision peut assortir la consultation
+
 de charges et de conditions; elle peut en particulier interdire l’exploitation de certaines parties de dossiers ou exiger que les données soient rendues anonymes.
 2 Les Archives fédérales peuvent exiger de la personne qui consulte les archives une
+
 déclaration écrite confirmant qu’elle a pris connaissance des charges et des conditions.
 3 Dans des cas particuliers, l’autorité peut exiger que le texte lui soit présenté avant
 la publication.
 
 Section 5
-Art. 20
 
 Protection des données; procédure
+
+Art. 20
+
 Droit d’obtenir des renseignements
 (Art. 15, al. 1 et 2, LAr)
 
 1 Toute personne peut demander des renseignements sur des données archivées qui
+
 la concernent et qui sont conservées aux Archives fédérales ou dans les services qui
 archivent eux-mêmes leurs documents.
 2 Avant de communiquer ces renseignements, le service compétent vérifie l’identité
+
 du requérant et décide de la légitimité de la demande visée à l’al. 1.
 3 Une demande de renseignements n’est pas recevable si les données ne sont plus
 classées selon le nom de la personne concernée ou si la communication des renseignements est incompatible avec une gestion administrative rationnelle.
@@ -463,9 +506,10 @@ Art. 21
 Contestation
 (Art. 15, al. 3, LAr)
 
-1 Si une personne concernée apprend que des données qu’elle considère comme in-
+1 Si une personne concernée apprend que des données qu’elle considère comme
 
-exactes se trouvent dans des documents archivés, elle peut en faire mentionner le caractère inexact, mais ne peut en exiger la rectification.
+inexactes se trouvent dans des documents archivés, elle peut en faire mentionner le
+caractère inexact, mais ne peut en exiger la rectification.
 2 La contestation est déposée par écrit auprès du service où la consultation a eu lieu.
 
 Elle indiquera explicitement qu’il s’agit d’une contestation et elle mentionnera le
@@ -488,7 +532,8 @@ de communiquer des renseignements
 
 rant sera entendu. A sa demande, une décision sujette à recours sera rendue.
 2 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
-administrative3. La procédure de l’art. 15, al. 1, de la loi est réservée.
+
+administrative4. La procédure de l’art. 15, al. 1, de la loi est réservée.
 
 Chapitre 4
 
@@ -531,15 +576,17 @@ si les droits d’utilisation des autres utilisateurs ne s’en trouvent pas res
 
 3 Les Archives fédérales peuvent renoncer à demander une indemnité lorsque les
 
-droits d’utilisation sont concédés à une institution ou à une personne à but non lucratif.
+droits d’utilisation sont concédés à une institution ou à une personne à but non
+lucratif.
 4 L’autorisation peut être assortie de charges et de conditions.
 5 L’approbation des Archives fédérales est nécessaire pour l’utilisation à des fins
+
 commerciales des archives des services qui archivent eux-mêmes leurs documents.
 6 La procédure est régie par les dispositions de la loi fédérale du 20 décembre 1968
-sur la procédure administrative4.
 
-3
+sur la procédure administrative5.
 4
+5
 
 RS 172.021
 RS 172.021
@@ -566,21 +613,21 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-1 Le Règlement du 15 juillet 19665 pour les archives fédérales est abrogé.
-2 L’art. 15 de l’ordonnance du 14 juin 19936 relative à la loi fédérale sur la protec-
+1 Le Règlement du 15 juillet 19666 pour les archives fédérales est abrogé.
+2 L’art. 15 de l’ordonnance du 14 juin 19937 relative à la loi fédérale sur la protec-
 
 tion des données est abrogé.
 Art. 27
 
 Modifications du droit en vigueur
 
-1. L’ordonnance du 10 décembre 19907 sur la classification et le traitement d’informations de l’administration civile est modifiée comme suit:
+1. L’ordonnance du 10 décembre 19908 sur la classification et le traitement d’informations de l’administration civile est modifiée comme suit:
 Art. 20
 ...
-2. L’ordonnance du 14 juin 19938 relative à la loi fédérale sur la protection des données est modifiée comme suit:
+2. L’ordonnance du 14 juin 19939 relative à la loi fédérale sur la protection des données est modifiée comme suit:
 Art. 27
 ...
-3. L’ordonnance du 1er mai 19909 concernant la protection des informations militaires est modifiée comme suit:
+3. L’ordonnance du 1er mai 199010 concernant la protection des informations militaires est modifiée comme suit:
 Art. 15
 ...
 Art. 28
@@ -588,12 +635,11 @@ Art. 28
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
-
-5
 6
 7
 8
 9
+10
 
 10
 
@@ -607,13 +653,13 @@ RS 510.411. La modification mentionnée ci-dessous est insérée dans ladite ord
 
 O sur l’archivage
 
-Annexe 110
+Annexe 111
 (Art. 2, al. 1)
 
 Liste des organes fédéraux
 (Art. 1, al. 1, let. b à d, LAr)
 a. Unités administratives de l’administration fédérale centrale:
-Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration11.
+Selon l’annexe de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration12.
 b. Unités administratives de l’administration fédérale décentralisée:
 Chancellerie fédérale
 –
@@ -660,8 +706,8 @@ Commission de la concurrence
 Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication
 
-10
 11
+12
 
 –
 
@@ -768,7 +814,7 @@ Commission fédérale de recours en matière de formation et de perfectionnement
 
 Département fédéral de justice et police
 
-12
+13
 
 12
 
@@ -782,9 +828,9 @@ Commission de recours en matière de surveillance des assurances privées
 
 –
 
-Commission suisse de recours en matière d’asile12
+Commission suisse de recours en matière d’asile13
 
-L’art. 22 de l'O du 18 déc. 1991 concernant la Commission suisse de recours en matière
+L’art. 21 de l’O du 11 août 1999 concernant la Commission suisse de recours en matière
 d’asile est réservé (RS 142.317).
 
 O sur l’archivage
@@ -873,7 +919,7 @@ Autorité indépendante d’examen des plaintes en matière de radio-télévisio
 
 Droits fondamentaux
 
-Annexe 213
+Annexe 214
 (art. 2, al. 2)
 
 Liste des établissements fédéraux autonomes et des institutions
@@ -923,7 +969,7 @@ Swissmedic, Institut suisse des produits thérapeutiques
 b. Sont soumis à l’obligation de proposer leurs documents aux Archives
 fédérales:
 
-13
+14
 
 14
 
@@ -942,7 +988,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2002, en vigueur depui
 
 O sur l’archivage
 
-Annexe 314
+Annexe 315
 (art. 14, al. 5)
 
 Liste des archives soumises à un délai de protection prolongé
@@ -955,7 +1001,9 @@ et 14, al. 5, OLAr.
 ⇒
 
 Le Département fédéral de l’intérieur peut modifier ou compléter cette liste. La
-dernière version de la liste est conservée aux Archives fédérales et peut être librement consultée. L’annexe mise à jour est publiée chaque année dans le Recueil officiel.
+dernière version de la liste est conservée aux Archives fédérales et peut être
+librement consultée. L’annexe mise à jour est publiée chaque année dans le
+Recueil officiel.
 
 Cote du fonds
 
@@ -987,7 +1035,7 @@ E 1050.8
 
 Geschäftsprüfungskommissionen der
 Eidg. Räte
-Militärkommissionen der Eidg. Räte17
+Militärkommissionen der Eidg. Räte18
 
 E 1060.1
 1993/119
@@ -997,19 +1045,19 @@ Parlamentarische Untersuchungskommission EJPD
 E 1003 (–)
 E 1005 (–)
 
-14
 15
 16
 17
+18
 
 Remarques
 
 Délai de protection illimité;
 ne vaut que pour les listes de
-signatures15.
+signatures16.
 Délai de protection illimité;
 ne vaut que pour les listes de
-signatures 16.
+signatures17.
 
 50 ans; vaut pour autant que
 les documents correspondants
@@ -1017,15 +1065,17 @@ contenus dans les fonds du
 DDPS soient soumis au délai
 de protection prolongé.
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 30 nov. 2002, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2003 2).
 Selon les art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1).
 Selon les art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1).
-Sous réserve de l’art. 27, al. 2, du R du Conseil national du 22 juin 1990 (RS 171.13) et
-de l’art. 20, al. 2, du R du Conseil des Etats du 24 sept. 1986 (RS 171.14), qui prévoient
-que les procès-verbaux des commissions relatifs à des actes législatifs sont disponibles
-après le vote final, et s’il y a lieu après l’expiration du délai référendaire ou une votation
-populaire, à des fins de recherches scientifiques ou d’application du droit.
+Sous réserve de l’art. 27, al. 2, du R du Conseil national du 22 juin 1990 [RO 1990 954]
+et de l’art. 20, al. 2, du R du Conseil des Etats du 24 sept. 1986 [RO 1987 2], qui
+prévoyaient que les procès-verbaux des commissions relatifs à des actes législatifs sont
+disponibles après le vote final, et s’il y a lieu après l’expiration du délai référendaire ou
+une votation populaire, à des fins de recherches scientifiques ou d’application du droit.
+Voir actuellement l’art. 7 de l’O du 3 oct. 2003 sur l’administration du Parlement
+(RS 171.115).
 
 15
 
@@ -1080,30 +1130,31 @@ les USA et le Japon, soumis à
 un délai de protection prolongé
 supérieur à 50 ans.
 50 ans; sauf les accords internationaux, par ex. avec la
-Grande-Bretagne, les USA et le
-Japon, soumis à un délai de
+Grande-Bretagne, les USA et
+le Japon, soumis à un délai de
 protection prolongé supérieur
 à 50 ans.
 50 ans; sauf les accords internationaux, par ex. avec la
-Grande-Bretagne, les USA et le
-Japon, soumis à un délai de
+Grande-Bretagne, les USA et
+le Japon, soumis à un délai de
 protection prolongé supérieur
 à 50 ans.
 50 ans; sauf les accords internationaux, par ex. avec la
-Grande-Bretagne, les USA et le
-Japon, soumis à un délai de
+Grande-Bretagne, les USA et
+le Japon, soumis à un délai de
 protection prolongé supérieur
 à 50 ans.
 50 ans; ne vaut que pour les
 documents produits dans
-l’exercice de mandats de représentation des intérêts étrangers
-(depuis 1966 classés sous la
-référence 82), sauf les accords
-internationaux, par ex. avec la
-Grande-Bretagne, les USA et le
-Japon, soumis à un délai de
-protection prolongé supérieur
-à 50 ans.
+l’exercice de mandats de
+représentation des intérêts
+étrangers (depuis 1966 classés
+sous la référence 82), sauf les
+accords internationaux, par ex.
+avec la Grande-Bretagne, les
+USA et le Japon, soumis à un
+délai de protection prolongé
+supérieur à 50 ans.
 50 ans; ne vaut que pour les
 documents concernant des
 installations classifiées. Selon
@@ -1208,6 +1259,11 @@ E 4324 (A)
 E 4326 (A)
 E 4327 (A)
 
+E 4380 (B)
+1990/96
+
+Bundesamt für Geistiges Eigentum
+
 50 ans; ne vaut que pour les
 documents de la Confédération
 établis pour assurer la
@@ -1224,6 +1280,8 @@ protection de l’Etat.
 50 ans; ne vaut que pour les
 documents de la Confédération
 établis pour assurer la protection de l’Etat.
+50 ans; ne vaut que pour les
+requêtes de réintégration.
 
 17
 
@@ -1237,58 +1295,7 @@ Désignation officielle du fonds
 
 Remarques
 
-E 4380 (B)
-1990/96
 E 4800.3
-
-Bundesamt für Geistiges Eigentum
-
-50 ans; ne vaut que pour les
-requêtes de réintégration.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents de la Confédération
-établis pour assurer la
-protection de l’Etat.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires18.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires.
 
 Handakten Bundesanwalt
 Rudolf Gerber
@@ -1325,7 +1332,65 @@ E 5461 (B)
 Kommando der Flieger- und Fliegerabwehrtruppen:
 Führung und Einsatz
 
-18
+E 5462 (A)
+1995/94
+
+Flieger- und Fliegerabwehrnachrichtendienst
+
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents de la Confédération
+établis pour assurer la
+protection de l’Etat.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires19.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
+
+19
 
 18
 
@@ -1340,11 +1405,6 @@ Cote du fonds
 Désignation officielle du fonds
 
 Remarques
-
-E 5462 (A)
-1995/94
-
-Flieger- und Fliegerabwehrnachrichtendienst
 
 E 5465 (B) et (C)
 
@@ -1395,14 +1455,6 @@ al. 2, de l’ordonnance du
 1er mai 1990 concernant la
 protection des informations
 militaires.
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires.
 50 ans; selon la durée
 d’utilisation de l’installation,
 un délai de protection prolongé
@@ -1434,6 +1486,23 @@ E 5563
 Militärische Sicherheitsdienste
 Stab der Gruppe für Generalstabsdienste:
 Projekt 26
+Untergruppe Nachrichtendienst und
+Abwehr im Generalstab
+Zentralstelle für Organisationsfragen
+der Bundesverwaltung:
+Betrieblich-organisatorische Baufragen
+
+E 5564
+E 6501 (–)
+1988/160
+
+50 ans; ne vaut que pour les
+documents concernant des
+installations classifiées. Selon
+la durée d’utilisation de
+l’installation, un délai de
+protection prolongé supérieur
+à 50 ans sera fixé.
 
 19
 
@@ -1445,16 +1514,7 @@ Cote du fonds
 
 Désignation officielle du fonds
 
-E 5564
-
-Untergruppe Nachrichtendienst und
-Abwehr im Generalstab
-Zentralstelle für Organisationsfragen
-der Bundesverwaltung:
-Betrieblich-organisatorische Baufragen
-
-E 6501 (–)
-1988/160
+Remarques
 
 E 8170 (D)
 
@@ -1476,17 +1536,6 @@ E 9500.222
 Aktenkommission Kinder der Landstrasse
 Aktenkommission Kinder der Landstrasse
 
-20
-
-Remarques
-
-50 ans; ne vaut que pour les
-documents concernant des
-installations classifiées. Selon
-la durée d’utilisation de
-l’installation, un délai de
-protection prolongé supérieur
-à 50 ans sera fixé.
 50 ans; ne vaut que pour la
 référence 33 barrages et
 mesures d’économie de guerre
@@ -1496,4 +1545,7 @@ calculs d’ondes de submersion.
 dossiers de cas particuliers des
 personnes concernées.
 100 ans
+
+20
+
 100 ans
