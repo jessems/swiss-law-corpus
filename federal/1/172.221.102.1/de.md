@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098"
 title: "Beamtenordnung (2) vom 15. März 1993 (BO 2)"
 short: "BO 2"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1098_1098_1098-20000101-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1098_1098_1098-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Beamtenordnung 2
 172.221.102.1
 
 (BO 2)1
-vom 15. März 1993 (Stand am 8. Februar 2000)
+vom 15. März 1993 (Stand am 18. April 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Beamtengesetz (BtG)2
-und auf die Artikel 42 Absatz 2 und 59 des Verwaltungsorganisationsgesetzes 3,
+und auf die Artikel 42 Absatz 2 und 59 des Verwaltungsorganisationsgesetzes3,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -51,11 +51,11 @@ Beamtenordnung
 Beamtengesetz
 Eidgenössisches Finanzdepartement
 Erwerbsersatzordnung
-Generaldirektion der Post und SBB 5
+Generaldirektion der Post und SBB5
 Invalidenversicherung
 Bundesrechtspflegegesetz6
 Pensions- und Hilfskasse der SBB
-Pensionskasse des Bundes 8
+Pensionskasse des Bundes8
 Die Schweizerische Post9
 Schweizerische Bundesbahnen
 
@@ -115,10 +115,20 @@ Ausführungsvorschriften sind die Betriebe.
 3 Die Betriebe können im Rahmen von Ausführungsvorschriften einzelne Aufgaben
 
 und Kompetenzen an nachgeordnete Dienststellen delegieren.
+Art. 2a14
+
+Gesamtarbeitsvertrag
+
+Die Schweizerischen Bundesbahnen sind, gestützt auf Artikel 15 Absatz 2 des
+Bundesgesetzes vom 20. März 199815 über die Schweizerischen Bundesbahnen,
+ermächtigt, mit ihren Personalverbänden einen Gesamtarbeitsvertrag abzuschliessen.
+Darin dürfen sie die Bestimmungen über die Dienstverhältnisse des Bundespersonals
+ändern oder ergänzen. Der Gesamtarbeitsvertrag tritt frühestens am 1. Januar 2001 in
+Kraft.
 Art. 3
 
 Öffentliche Ausschreibung
-(Art. 3)14
+(Art. 3)16
 
 1 Als öffentliche Ausschreibung eines Amtes gelten Publikationen in Organen, die
 
@@ -127,18 +137,6 @@ zugänglich sind.
 2 Besondere Wahlerfordernisse sind in der öffentlichen Ausschreibung aufzuführen.
 
 Für die Bewerbung ist eine angemessene Frist einzuräumen.
-3 Grundsätzlich ist jedes unbesetzte Amt auszuschreiben. Die Betriebe regeln
-
-die
-Ausschreibung im einzelnen sowie die Ausnahmen von der Pflicht zur Ausschreibung.15
-
-Art. 4
-
-Wahlerfordernisse
-(Art. 4)
-
-Die Betriebe setzen die Wahlerfordernisse für die einzelnen Ämter ihres Bereiches
-fest. Im übrigen gelten die in Artikel 14 Absatz 2 erwähnten Vorschriften.
 
 10
 11
@@ -146,6 +144,7 @@ fest. Im übrigen gelten die in Artikel 14 Absatz 2 erwähnten Vorschriften.
 13
 14
 15
+16
 
 2
 
@@ -154,29 +153,42 @@ SR 832.20
 SR 172.021
 Ausdruck gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 2). Diese Änd. ist im ganzen
 Erlass berücksichtigt.
+Eingefügt durch Ziff. I der V vom 16. Febr. 2000, in Kraft seit 1. April 2000 (AS 2000
+947).
+SR 742.31
 Die Hinweise bei den Sachüberschriften beziehen sich auf die entsprechenden Artikel im
 BtG.
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
 
 Beamtenordnung 2
 
-Art. 5
-
 172.221.102.1
 
-Wahl16
+3 Grundsätzlich ist jedes unbesetzte Amt auszuschreiben. Die Betriebe regeln
+
+die
+Ausschreibung im einzelnen sowie die Ausnahmen von der Pflicht zur Ausschreibung.17
+
+Art. 4
+
+Wahlerfordernisse
+(Art. 4)
+
+Die Betriebe setzen die Wahlerfordernisse für die einzelnen Ämter ihres Bereiches
+fest. Im übrigen gelten die in Artikel 14 Absatz 2 erwähnten Vorschriften.
+Art. 5
+
+Wahl18
 (Art. 5)
 
 1 Dem
 
 Beamten wird die Wahl schriftlich mitgeteilt. Dabei sind das Amt, der
-Dienstort, der Zeitpunkt des Amtsantritts, die Lohnklasse, die Bezüge, der Beschäftigungsgrad sowie besondere Verpflichtungen und Vereinbarungen aufzuführen. 17
+Dienstort, der Zeitpunkt des Amtsantritts, die Lohnklasse, die Bezüge, der Beschäftigungsgrad sowie besondere Verpflichtungen und Vereinbarungen aufzuführen.19
 
 2 Bei der Erstwahl erhält der Beamte das Beamtengesetz, die Beamtenordnung 2 und
 
-die Verordnung vom 24. August 199418 über die Pensionskasse des Bundes (PKBStatuten) bzw. die Statuten vom 18. August 199419 der Pensions- und Hilfskasse der
-Schweizerischen Bundesbahnen (PHK-Statuten). 20
+die Verordnung vom 24. August 199420 über die Pensionskasse des Bundes (PKBStatuten) bzw. die Statuten vom 18. August 199421 der Pensions- und Hilfskasse der
+Schweizerischen Bundesbahnen (PHK-Statuten).22
 3 Die
 
 Wiederwahl nach Artikel 57 BtG erfolgt durch eine Allgemeinverfügung.
@@ -197,6 +209,31 @@ Dienstort, Wohnsitz, Zivilstand; Meldepflicht
 1 Als Dienstort gilt der Ort, der dem Beamten von der Wahlbehörde angewiesen
 
 wird.
+
+17
+18
+19
+20
+21
+22
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+SR 172.222.1
+SR 172.222.2
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+
+3
+
+172.221.102.1
+
+Bundespersonal
+
 2 Die Ermächtigung zum Wohnen ausserhalb des Dienstortes gilt für das schweize-
 
 rische Staatsgebiet unter Vorbehalt von Absatz 3 als erteilt.
@@ -208,32 +245,8 @@ Dienstort oder in dessen Umgebung vorschreiben.
 
 in Betracht fallenden Verhältnisse sowie seine Wohnadresse und seine Einteilung in
 der Armee, im Zivildienst oder im Zivilschutz anzugeben und jede Änderung sofort
-zu melden.21
-
-16
-17
-18
-19
-20
-21
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-SR 172.222.1
-SR 172.222.2
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
-
-3
-
-172.221.102.1
-
+zu melden.23
 Art. 8
-
-Bundespersonal
 
 Versetzung im Amt, Zuweisung einer andern Tätigkeit
 (Art. 9)
@@ -241,7 +254,7 @@ Versetzung im Amt, Zuweisung einer andern Tätigkeit
 1 Die Versetzung oder die Zuweisung einer andern Tätigkeit ist dem Beamten früh-
 
 zeitig anzukündigen und wird, sofern keine einvernehmliche Lösung gefunden wird,
-verfügt.22
+verfügt.24
 2 Im Einvernehmen mit dem Beamten kann ihm die Wahlbehörde auch aus Gründen
 
 der Aus- und Weiterbildung oder der Kaderentwicklung eine andere Tätigkeit zuweisen.
@@ -258,7 +271,7 @@ a.
 
 b.
 
-weniger als 41, mindestens aber 20½ Stunden für teilzeitbeschäftigte Beamte.23
+weniger als 41, mindestens aber 20½ Stunden für teilzeitbeschäftigte Beamte.25
 
 2 Wo besondere Verhältnisse eine längere Arbeitszeit erfordern, können die Betriebe
 
@@ -274,11 +287,25 @@ b.
 die Normzeiten nach Absatz 1 Buchstabe a bis zu 5 Prozent überschreiten
 kann.
 
-4 Reisezeiten bei Dienstreisen im Inland, sowie Gänge oder Fahrten zu einem aus-
-
-wärtigen Arbeitsort oder von dort zurück und von einer Arbeitsstelle zur andern
+4 Reisezeiten bei Dienstreisen im Inland, sowie Gänge oder Fahrten zu einem auswärtigen Arbeitsort oder von dort zurück und von einer Arbeitsstelle zur andern
 gelten als Arbeitszeit. Die Betriebe ordnen die Begrenzung des Zeitausgleichs bei
 Dienstreisen im Inland und die Anrechnung der Reisezeiten bei Auslandsdienstreisen.
+
+23
+24
+25
+
+4
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 21. Dez. 1994, in Kraft seit 1. Juni 1995 (AS 1995 5).
+
+Beamtenordnung 2
+
+172.221.102.1
+
 5 Der Beamte erhält für den Dienst zwischen 20 und 24 Uhr einen Zeitzuschlag von
 
 10 Prozent.
@@ -294,22 +321,9 @@ spruch auf Zuschläge nach Artikel 61 Absatz 4 haben.
 8 Für weitere Arbeiten unter erschwerten Bedingungen können besondere arbeits-
 
 zeitliche Erleichterungen gewährt werden. Die Betriebe ordnen die Einzelheiten.
-22
-23
+9 Für die dem AZG26 unterstellten Beamten gelten in bezug auf die Absätze 2–4 die
 
-4
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-Fassung gemäss Ziff. I der V vom 21. Dez. 1994, in Kraft seit 1. Juni 1995 (AS 1995 5).
-
-Beamtenordnung 2
-
-172.221.102.1
-
-9 Für die dem AZG24 unterstellten Beamten gelten in bezug auf die Absätze 2–4 die
-Bestimmungen dieses Gesetzes und der Verordnung vom 26. Januar 1972 25 zum Arbeitszeitgesetz (AZGV).
-
+Bestimmungen dieses Gesetzes und der Verordnung vom 26. Januar 197227 zum Arbeitszeitgesetz (AZGV).
 Art. 10
 
 Schichtung der Arbeitszeit
@@ -323,7 +337,7 @@ ordnet.
 
 regeln die Betriebe den Ausgleich grundsätzlich innerhalb eines Jahres.
 4 Die von den Betrieben gewährten Kurzpausen gelten als Arbeitszeit.
-5 Für die dem AZG26 unterstellten Beamten gelten die Bestimmungen dieses Gesetzes und der AZGV27 .
+5 Für die dem AZG28 unterstellten Beamten gelten die Bestimmungen dieses Gesetzes und der AZGV29 .
 6 Zuständig für die Schichtung der Arbeitszeit nach den Absätzen 1–5 sind die Be-
 
 triebe; sie haben das Personal anzuhören.
@@ -339,17 +353,8 @@ als zwei Stunden im Tag ist mit dem teilzeitbeschäftigten Beamten zu vereinbare
 2 Mehrarbeit liegt vor, wenn der teilzeitbeschäftigte Beamte innerhalb der ordent-
 
 lichen Sollarbeitszeit von 8,4 Stunden im Tag oder von 42 Stunden pro Woche
-(Post) bzw. von 8,2 Stunden im Tag oder von 41 Stunden pro Woche (SBB) gelegentlich mehr als die vereinbarte Arbeitsleistung zu erbringen hat. Wird Arbeitszeit
-angeordnet, die über diese Sollarbeitszeiten hinausgeht, so gilt sie als Überzeit. 28
-3 Überzeitarbeit
+(Post) bzw. von 8,2 Stunden im Tag oder von 41 Stunden pro Woche (SBB) gele-
 
-liegt vor, wenn mehr als 8,4 Stunden im Tag oder mehr als
-42 Stunden in der Woche (Post) bzw. mehr als 8,2 Stunden im Tag oder mehr als
-41 Stunden in der Woche (SBB) oder wenn an einem arbeitsfreien Tag gearbeitet
-werden muss.29
-
-24
-25
 26
 27
 28
@@ -359,8 +364,6 @@ SR 822.21
 SR 822.211
 SR 822.21
 SR 822.211
-Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
-Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
 
 5
 
@@ -368,29 +371,34 @@ Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
 
 Bundespersonal
 
+gentlich mehr als die vereinbarte Arbeitsleistung zu erbringen hat. Wird Arbeitszeit
+angeordnet, die über diese Sollarbeitszeiten hinausgeht, so gilt sie als Überzeit.30
+3 Überzeitarbeit liegt vor, wenn mehr als 8,4 Stunden im Tag oder mehr als
+42 Stunden in der Woche (Post) bzw. mehr als 8,2 Stunden im Tag oder mehr als
+41 Stunden in der Woche (SBB) oder wenn an einem arbeitsfreien Tag gearbeitet
+werden muss.31
 4 Die Arbeitszeit, die Mehrarbeit und die Überzeitarbeit zusammen dürfen, ausge-
 
 nommen in Einzelfällen, eine Tagesleistung von 10,4 Stunden (Post) bzw. von 10,2
-Stunden (SBB) nicht überschreiten. 30
+Stunden (SBB) nicht überschreiten.32
 5 Mehrarbeit und Überzeitarbeit sind in der Regel durch Freizeit von gleicher Dauer
-
 auszugleichen. Ist der Ausgleich innerhalb eines angemessenen Zeitraumes nicht
 möglich, so erhält der Beamte eine Barvergütung. Diese beträgt für Mehrarbeit 100
 Prozent der auf die Stunde umgerechneten Bezüge. Für Überzeitarbeit richtet sich
-die Barvergütung nach Artikel 63. Der Zeitpunkt des Ausgleichs bzw. die Barvergütung sind mit dem Beamten zu vereinbaren.31
-6 ...32
-7 Für die dem AZG33 unterstellten Beamten gelten die Bestimmungen dieses Geset-
+die Barvergütung nach Artikel 63. Der Zeitpunkt des Ausgleichs bzw. die Barvergütung sind mit dem Beamten zu vereinbaren.33
+6 ...34
+7 Für die dem AZG35 unterstellten Beamten gelten die Bestimmungen dieses Geset-
 
-zes und der AZGV34.
+zes und der AZGV36.
 Art. 12
 
 Ruhetage
 (Art. 10)
 
-1 Der Beamte hat Anspruch auf 63 Ruhetage je Kalenderjahr.35
+1 Der Beamte hat Anspruch auf 63 Ruhetage je Kalenderjahr.37
 2 Als Ruhetage gelten die Sonntage, Neujahr, Auffahrt, der Bundesfeiertag, Weih-
 
-nachten und die übrigen am Dienstort üblichen Feiertage, welche auf einen Arbeitstag fallen.36
+nachten und die übrigen am Dienstort üblichen Feiertage, welche auf einen Arbeitstag fallen.38
 2bis Ergeben sich nach Absatz 2:
 
 a.
@@ -400,15 +408,11 @@ fehlenden Ruhetage, die in der Regel frei verfügbar sind;
 
 b.
 
-mehr als 63 Sonn- und Feiertage, so ordnen die Betriebe den Ausgleich. 37
+mehr als 63 Sonn- und Feiertage, so ordnen die Betriebe den Ausgleich.39
 
 3 Am Nachmittag vor in Absatz 2 genannten ganzen Feiertagen wird die ordentliche
 
 Arbeitszeit um eine Stunde herabgesetzt.
-4 Bei Diensteintritt oder -austritt im Laufe des Kalenderjahres hat der Beamte An-
-
-spruch auf die der Dienstzeit entsprechende Anzahl frei verfügbarer Ruhetage.38
-5 Die Betriebe ordnen:
 
 30
 31
@@ -419,8 +423,30 @@ spruch auf die der Dienstzeit entsprechende Anzahl frei verfügbarer Ruhetage.38
 36
 37
 38
+39
 
 6
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
+Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
+Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5079).
+SR 822.21
+SR 822.211
+Fassung gemäss Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
+Fassung gemäss Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
+Eingefügt durch Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
+
+Beamtenordnung 2
+
+172.221.102.1
+
+4 Bei Diensteintritt oder -austritt im Laufe des Kalenderjahres hat der Beamte An-
+
+spruch auf die der Dienstzeit entsprechende Anzahl frei verfügbarer Ruhetage.40
+5 Die Betriebe ordnen:
 
 a.
 
@@ -435,29 +461,14 @@ c.
 
 die Berechnung des Anspruchs auf Ruhetage bei Dienstabwesenheit;
 
-Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5079).
-SR 822.21
-SR 822.211
-Fassung gemäss Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
-Fassung gemäss Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
-Eingefügt durch Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
-Fassung gemäss Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
-
-Beamtenordnung 2
-
 d.
-
-172.221.102.1
 
 die Schliessung von Dienststellen unmittelbar vor oder nach Feiertagen,
 wobei die ausfallende Arbeitszeit voll auszugleichen ist.
 
-6 Für die dem AZG39 unterstellten Beamten gelten in bezug auf die Absätze 2–5 die
-Bestimmungen dieses Gesetzes und der AZGV40.41
+6 Für die dem AZG41 unterstellten Beamten gelten in bezug auf die Absätze 2–5 die
 
+Bestimmungen dieses Gesetzes und der AZGV42.43
 Art. 13
 
 Ausbildung im Dienst
@@ -483,31 +494,21 @@ hat, die einem höher eingereihten Amt entsprechen.
 2 Massgebend
 
 sind die in Ausführung der Verordnung Ämterklassifikation vom
-15. Dezember 198842 von den Betrieben aufgestellten Vorschriften über Wahlerfordernisse und Beförderungsbedingungen.
+15. Dezember 198844 von den Betrieben aufgestellten Vorschriften über Wahlerfordernisse und Beförderungsbedingungen.
 Art. 15
 
 Bekleidung öffentlicher Ämter
 (Art. 14)
 
 1 Die Betriebe ordnen die Zuständigkeit für die Ermächtigung.
-2 Die Ermächtigung ist nicht erforderlich, wenn dem Beamten ein öffentliches Amt
 
-übertragen wird, zu dessen Übernahme eine bundesrechtliche Vorschrift verpflichtet,
-oder wenn er in einen Stimmausschuss oder ein Wahlbüro gewählt wird.
-3 In der Ermächtigung sind die Bedingungen aufzuführen, die daran geknüpft wer-
-
-den. Wird die Ermächtigung verweigert, eingeschränkt oder zurückgezogen, so sind
-dem Beamten die Gründe dafür mitzuteilen.
-4 Muss der Beamte für die Ausübung des öffentlichen Amtes den Dienst aussetzen,
-
-so hat er rechtzeitig um Urlaub nachzusuchen. Der Urlaub ist zu bewilligen, wenn
-und soweit der Dienst die Abwesenheit erlaubt. Wo die Beanspruchung fünfzehn Ta-
-
-39
 40
 41
 42
+43
+44
 
+Fassung gemäss Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
 SR 822.21
 SR 822.211
 Fassung gemäss Ziff. I der V vom 21. Dez. 1994 (AS 1995 5).
@@ -519,7 +520,18 @@ SR 172.221.111.1
 
 Bundespersonal
 
-ge jährlich übersteigt, bestimmen die Betriebe, ob und in welchem Umfang ein Abzug am Lohn43, den Ruhetagen oder den Ferien vorzunehmen ist.
+2 Die Ermächtigung ist nicht erforderlich, wenn dem Beamten ein öffentliches Amt
+
+übertragen wird, zu dessen Übernahme eine bundesrechtliche Vorschrift verpflichtet,
+oder wenn er in einen Stimmausschuss oder ein Wahlbüro gewählt wird.
+3 In der Ermächtigung sind die Bedingungen aufzuführen, die daran geknüpft wer-
+
+den. Wird die Ermächtigung verweigert, eingeschränkt oder zurückgezogen, so sind
+dem Beamten die Gründe dafür mitzuteilen.
+4 Muss der Beamte für die Ausübung des öffentlichen Amtes den Dienst aussetzen,
+
+so hat er rechtzeitig um Urlaub nachzusuchen. Der Urlaub ist zu bewilligen, wenn
+und soweit der Dienst die Abwesenheit erlaubt. Wo die Beanspruchung fünfzehn Tage jährlich übersteigt, bestimmen die Betriebe, ob und in welchem Umfang ein Abzug am Lohn45, den Ruhetagen oder den Ferien vorzunehmen ist.
 Art. 16
 
 Nebenbeschäftigungen
@@ -562,6 +574,10 @@ dem Grundsatz der Selbsthilfe ihren Mitgliedern wirtschaftliche Erleichterung ve
 
 3 Die Ermächtigung darf erteilt werden:
 
+45
+
+8
+
 a.
 
 wenn keine Unvereinbarkeit besteht und zwischen den dienstlichen Interessen und den Interessen im Zusammenhang mit der Nebenbeschäfti-gung
@@ -571,32 +587,29 @@ b.
 
 zur Leitung einer Erwerbsgesellschaft, wenn:
 1. der Beamte zu der Erwerbsgesellschaft noch durch andere als finanzielle Beziehungen in einem besonders engen Verhältnis steht, und
-2. die personellen Verhältnisse der Erwerbsgesellschaft die Mitarbeit des
-Beamten in der Leitung als notwendig erscheinen lassen;
-
-c.
-
-zu Nebenbeschäftigungen, die einem Erwerbszweck dienen, wenn vorbehältlich Buchstabe a der Betrieb einem teilzeitbeschäftigten Beamten keine Vollzeitbeschäftigung bieten kann.
-
-Art. 17
-
-Abgabepflicht
-(Art. 15 Abs. 4)
-
-1 Der Beamte, der eine Nebenbeschäftigung ausschliesslich aufgrund seiner dienst-
-
-lichen Stellung oder seiner dienstlichen Aufgaben ausübt, muss der vorgesetzten
-43
-
-8
 
 Ausdruck gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 Beamtenordnung 2
 
+2.
+c.
+
+Art. 17
+
 172.221.102.1
 
+die personellen Verhältnisse der Erwerbsgesellschaft die Mitarbeit des
+Beamten in der Leitung als notwendig erscheinen lassen;
+
+zu Nebenbeschäftigungen, die einem Erwerbszweck dienen, wenn vorbehältlich Buchstabe a der Betrieb einem teilzeitbeschäftigten Beamten keine Vollzeitbeschäftigung bieten kann.
+Abgabepflicht
+(Art. 15 Abs. 4)
+
+1 Der Beamte, der eine Nebenbeschäftigung ausschliesslich aufgrund seiner dienst-
+
+lichen Stellung oder seiner dienstlichen Aufgaben ausübt, muss der vorgesetzten
 Dienststelle alle notwendigen Angaben über das Einkommen aus der Nebenbeschäftigung liefern.
 2 Erreicht der Beamte mit dieser Nebenbeschäftigung und seinem Lohn nach Arti-
 
@@ -641,7 +654,13 @@ Mietwohnungen
 
 Überlassen die Betriebe dem Beamten eine Wohnung, die nicht als Dienstwohnung
 gilt, so ist hierüber ein privatrechtlicher Mietvertrag abzuschliessen.
+9
+
+172.221.102.1
+
 Art. 21
+
+Bundespersonal
 
 Dienstkleider
 (Art. 18)
@@ -661,29 +680,23 @@ c.
 die Kleider im Dienst in besonderem Mass der Verunreinigung, Abnützung
 oder Beschädigung unterliegen.
 
-9
-
-172.221.102.1
-
-Bundespersonal
-
 2 Unter den in Absatz 1 Buchstaben b und c genannten Voraussetzungen kann, wenn
 
 es die Verhältnisse erfordern, an Stelle der Dienstkleider eine Entschädigung ausgerichtet werden.
-Art. 2244
+Art. 2246
 
 Betriebliche Vergünstigungen
 (Art. 19)
 
 Die Betriebe regeln die Gewährung von betrieblichen Vergünstigungen, wie Fahrvergünstigungen und Vorzugsleistungen anderer Art je für ihren Bereich.
-Art. 2345
+Art. 2347
 
 Beamte mit Dienstort im Ausland
 (Art. 20 a)
 
 Die Betriebe regeln die Besonderheiten des Dienstverhältnisses von Beamten mit
 Dienstort im Ausland (ohne Grenzzone). Wo dies angezeigt erscheint, können dabei
-die Grundsätze der BO 3 vom 29. Dezember 196446 angewandt werden.
+die Grundsätze der BO 3 vom 29. Dezember 196448 angewandt werden.
 Art. 24
 
 Verbot der Annahme von Geschenken
@@ -699,7 +712,24 @@ dem Empfänger einen besondern, ihm sonst nicht zukommenden Vorzug zu verschaffe
 
 und Aufmerksamkeiten haben, fallen nicht unter Absatz 1. Wo die Art des Dienstes
 oder die Unabhängigkeit des Beamten es erfordern, können die Betriebe die Annahme auch solcher Zuwendungen untersagen.
+
+46
+47
+48
+
+10
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+SR 172.221.103
+
+Beamtenordnung 2
+
 Art. 25
+
+172.221.102.1
 
 Zeugnispflicht
 (Art. 28)
@@ -713,29 +743,13 @@ Punkte bezeichnen, über die der Beamte einvernommen werden soll. Die Ermächtig
 3 Zuständig für die Ermächtigung zur Äusserung sind die Betriebe.
 4 Artikel 28 BtG und die Absätze 1–3 hievor gelten sinngemäss für die Aktenedition.
 
-44
-45
-46
-
-10
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-SR 172.221.103
-
-Beamtenordnung 2
-
 Art. 26
-
-172.221.102.1
 
 Haftung für verursachten Schaden
 
 Die Haftung des Beamten für Schaden, den er den Betrieben, dem Bund oder einem
 Dritten zufügt, sowie das Verfahren zur Geltendmachung dieses Schadens richten
-sich nach dem Verantwortlichkeitsgesetz47.
+sich nach dem Verantwortlichkeitsgesetz49.
 
 2. Abschnitt: Disziplinarordnung
 Art. 27
@@ -759,7 +773,7 @@ deckung des disziplinwidrigen Verhaltens, auf alle Fälle drei Jahre nach der le
 Verletzung der Dienstpflicht. Die Verjährung ruht, solange wegen des nämlichen
 Tatbestandes ein Strafverfahren durchgeführt wird oder solange über Rechtsmittel
 noch nicht entschieden ist, die im Disziplinarverfahren ergriffen wurden (Art. 22
-Abs. 2 und 3 des Verantwortlichkeitsgesetzes48 .
+Abs. 2 und 3 des Verantwortlichkeitsgesetzes50 .
 Art. 28
 
 Anwendung von Disziplinarmassnahmen
@@ -768,6 +782,19 @@ Anwendung von Disziplinarmassnahmen
 1 Wird der Beamte im Amt rückversetzt und übersteigt sein Lohn den Höchstbetrag
 
 des neuen Amtes, so ist sie wenigstens auf diesen Höchstbetrag herabzusetzen.
+
+49
+50
+
+SR 170.32
+SR 170.32
+
+11
+
+172.221.102.1
+
+Bundespersonal
+
 2 Der Lohn kann, im Rahmen der für das Amt massgebenden Ansätze, dauernd, auf
 
 Amtsdauer oder auf kürzere Frist herabgesetzt werden. Nach Ablauf der Frist hat der
@@ -778,20 +805,7 @@ ordentliche Lohnerhöhung verfügt werden. In der Disziplinarverfügung ist zu b
 4 Die Bussen fallen, wo vorhanden, in die Kasse einer Wohlfahrtseinrichtung des
 
 jeweiligen Betriebes, sonst in die PKB bzw. PHK.
-
-47
-48
-
-SR 170.32
-SR 170.32
-
-11
-
-172.221.102.1
-
 Art. 29
-
-Bundespersonal
 
 Versetzung in das provisorische Dienstverhältnis
 (Art. 31 Abs. 5)
@@ -801,17 +815,14 @@ Versetzung in das provisorische Dienstverhältnis
 wenn die Entlassung angezeigt wäre, aber berücksichtigenswerte Gründe für die
 weitere Verwendung im Dienst auf Zusehen hin sprechen. Diese Massnahme ist
 spätestens nach zwei Jahren zu überprüfen.
-2 Mit
-
-der Versetzung in das provisorische Dienstverhältnis fällt die Garantie der
+2 Mit der Versetzung in das provisorische Dienstverhältnis fällt die Garantie der
 Amtsdauer und des gesetzlichen Lohnes weg. Solange dieses Dienstverhältnis dauert, werden die ordentlichen und die realen Lohnerhöhungen nicht gewährt. Soweit
 die Wahlbehörde nicht ausdrücklich etwas anderes bestimmt, gelten im übrigen für
 das provisorische Dienstverhältnis sinngemäss die Bestimmungen über das Beamtenverhältnis.
-
 3 Die Wahlbehörde kann das provisorische Dienstverhältnis durch schriftliche Vor-
 
 anzeige auf 30 Tage auflösen oder, wenn wichtige Gründe vorliegen, sofort aufheben. In jedem Fall ist dem Betroffenen schriftlich mitzuteilen, ob die Massnahme im
-Sinne der PKB49 - bzw. PHK-Statuten50 als Entlassung aus eigenem Verschulden
+Sinne der PKB51 - bzw. PHK-Statuten52 als Entlassung aus eigenem Verschulden
 gelte.
 Art. 30
 
@@ -828,23 +839,9 @@ nur geringfügige Verletzungen der Dienstpflicht in Frage stehen.
 3 Die Betriebe bestimmen, wer die Disziplinaruntersuchung einleitet und durchführt.
 
 Mit Disziplinaruntersuchungen können auch ausserhalb des Betriebes stehende Personen betraut werden.
-Art. 31
 
-Verteidigung des Beschuldigten
-(Art. 32)
-
-1 Betrachtet die zuständige Disziplinarinstanz die Untersuchung als abgeschlossen,
-
-so setzt sie den Beschuldigten vom Ergebnis in Kenntnis. Gleichzeitig teilt sie ihm
-mit, wo er oder gegebenenfalls sein Bevollmächtigter die Akten einsehen kann, auf
-welche die Disziplinarverfügung gestützt werden soll. Für die Einsichtnahme ist eine
-ausreichende Frist anzusetzen.
-2 Innert der angesetzten Frist kann sich der Beschuldigte zum Tatbestand und zur
-
-Schuldfrage äussern sowie eine Ergänzung der Untersuchung beantragen. Über einen
-solchen Antrag entscheidet die zuständige Disziplinarinstanz.
-49
-50
+51
+52
 
 12
 
@@ -853,11 +850,25 @@ SR 172.222.2
 
 Beamtenordnung 2
 
+Art. 31
+
 172.221.102.1
 
-3 Wird eine Ergänzung der Untersuchung angeordnet, so ist dem Beschuldigten oder
+Verteidigung des Beschuldigten
+(Art. 32)
 
+1 Betrachtet die zuständige Disziplinarinstanz die Untersuchung als abgeschlossen,
+so setzt sie den Beschuldigten vom Ergebnis in Kenntnis. Gleichzeitig teilt sie ihm
+mit, wo er oder gegebenenfalls sein Bevollmächtigter die Akten einsehen kann, auf
+welche die Disziplinarverfügung gestützt werden soll. Für die Einsichtnahme ist eine
+ausreichende Frist anzusetzen.
+2 Innert der angesetzten Frist kann sich der Beschuldigte zum Tatbestand und zur
+
+Schuldfrage äussern sowie eine Ergänzung der Untersuchung beantragen. Über einen
+solchen Antrag entscheidet die zuständige Disziplinarinstanz.
+3 Wird eine Ergänzung der Untersuchung angeordnet, so ist dem Beschuldigten oder
 gegebenenfalls seinem Bevollmächtigten zum Zweck der Stellungnahme vom Ergebnis Kenntnis zu geben.
+
 Art. 32
 
 Disziplinarverfügung
@@ -872,13 +883,13 @@ Vertreter bis zum Ablauf der Beschwerdefrist die Akten einsehen kann.
 3 Die Disziplinarinstanz kann einer allfälligen Beschwerde gegen eine andere Dis-
 
 ziplinarmassnahme als die Busse die aufschiebende Wirkung entziehen (Art. 55
-Abs. 2 VwVG51).
+Abs. 2 VwVG53).
 Art. 33
 
 Übrige Vorschriften für das erstinstanzliche Verfahren
 
-Das erstinstanzliche Disziplinarverfahren bestimmt sich im übrigen nach den allgemeinen Vorschriften über das Verwaltungsverfahren (Art. 7 ff. VwVG52 ).
-Art. 3453
+Das erstinstanzliche Disziplinarverfahren bestimmt sich im übrigen nach den allgemeinen Vorschriften über das Verwaltungsverfahren (Art. 7 ff. VwVG54 ).
+Art. 3455
 
 Erstinstanzliche Disziplinarbehörden
 (Art. 33)
@@ -887,35 +898,20 @@ Erstinstanzliche Disziplinarbehörden
 2 Disziplinarmassnahmen gegen Generaldirektoren Post und SBB werden durch das
 
 UVEK verfügt.
-Art. 3554
+Art. 3556
 
 Beschwerdeverfahren
 (Art. 33)
 
 Das Beschwerdeverfahren richtet sich nach Artikel 91.
-Art. 36 - 3755
-Art. 38
 
-Ergänzende Bestimmungen für das Beschwerdeverfahren56
-
-1 Die
-
-Beschwerdeinstanz bringt dem Beschwerdeführer die Vernehmlassung der
-Vorinstanz zur Kenntnis und gibt ihm Gelegenheit zur Stellungnahme. Gegebenenfalls macht sie ihn auf das Recht aufmerksam, die Beschwerde durch die Disziplinarkommission begutachten zu lassen (Art. 60 Abs. 1 BtG).57
-
-51
-52
 53
 54
 55
 56
-57
 
 SR 172.021
 SR 172.021
-Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
-Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
-Aufgehoben durch Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
 Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
 Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
 
@@ -925,10 +921,20 @@ Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
 
 Bundespersonal
 
+Art. 36 - 3757
+Art. 38
+
+Ergänzende Bestimmungen für das Beschwerdeverfahren58
+
+1 Die
+
+Beschwerdeinstanz bringt dem Beschwerdeführer die Vernehmlassung der
+Vorinstanz zur Kenntnis und gibt ihm Gelegenheit zur Stellungnahme. Gegebenenfalls macht sie ihn auf das Recht aufmerksam, die Beschwerde durch die Disziplinarkommission begutachten zu lassen (Art. 60 Abs. 1 BtG).59
+
 2 Die Beschwerdeinstanz lässt, soweit nötig, die Untersuchung ergänzen. Dabei ist
 
 Artikel 31 Absatz 3 anzuwenden.
-3 Entscheidet sie nicht endgültig, so gilt Artikel 32 Absatz 2.58
+3 Entscheidet sie nicht endgültig, so gilt Artikel 32 Absatz 2.60
 
 Art. 39
 
@@ -946,13 +952,13 @@ entheben.
 3 Ist
 
 nach Auffassung der Bundesanwaltschaft das Strafverfahren einzuleiten, so
-stellt sie in diesem Sinne Antrag an das Eidgenössische Justiz- und Polizeidepartement. Das weitere Verfahren richtet sich nach dem Verantwortlichkeitsgesetz59.
+stellt sie in diesem Sinne Antrag an das Eidgenössische Justiz- und Polizeidepartement. Das weitere Verfahren richtet sich nach dem Verantwortlichkeitsgesetz61.
 
 3. Abschnitt: Bezüge der Beamten
 Art. 40
 
 Überschreiten des Lohnhöchstbetrages
-(Art. 36 Abs. 3 und 4)60
+(Art. 36 Abs. 3 und 4)62
 
 1 Der Lohnhöchstbetrag kann für die Gewinnung oder die Erhaltung einer hervorra-
 
@@ -960,9 +966,32 @@ genden Arbeitskraft überschritten werden.
 2 Zuständig für die Gewährung eines Zuschlages zum Höchstbetrag des Lohnes sind
 
 der Bundesrat und der Verwaltungsrat der Post bzw. der SBB, soweit sie Wahlbehörde sind, und die GD Post bzw. die GD SBB in den übrigen Fällen.
-3 ...61
+3 ...63
+
+57
+58
+59
+60
+61
+62
+63
+
+14
+
+Aufgehoben durch Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
+Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
+Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
+Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
+SR 170.32
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5079).
+
+Beamtenordnung 2
 
 Art. 41
+
+172.221.102.1
 
 Ortszuschlag
 (Art. 37)
@@ -973,29 +1002,10 @@ Ortszuschlag
 EFD reiht die Dienstorte, für die ein Anspruch auf Ortszuschlag besteht
 aufgrund der in Artikel 37 Absatz 1 BtG genannten Merkmale in 13 Stufen ein. Die
 Beträge sind für die Post im Anhang zur Beamtenordnung (1) vom 10. November
-195962 (BO 1) aufgeführt. Die SBB erstellen einen eigenen Anhang. Die
-
-58
-59
-60
-61
-62
-
-14
-
-Fassung gemäss Ziff. I der V vom 26. Jan. 1994 (AS 1994 273).
-SR 170.32
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5079).
-SR 172.221.101
-
-Beamtenordnung 2
-
-172.221.102.1
-
+195964 (BO 1) aufgeführt. Die SBB erstellen einen eigenen Anhang. Die
 massgebenden Beträge werden von den Betrieben für ihren Bereich in geeigneter
-Weise veröffentlicht.63
+Weise veröffentlicht.65
+
 3 Der Beamte erhält grundsätzlich den für den Dienstort massgebenden Ortszuschlag.
 
 Ist der Ortszuschlag für den Wohnort höher als derjenige für den Dienstort, so hat
@@ -1008,8 +1018,8 @@ Sonderzuschlag
 1 Der Sonderzuschlag beträgt im Jahr höchstens 2500 Franken (Index 119,0 Punkte).
 2 Die Betriebe können im Rahmen von Artikel 37 Absatz 2 BtG einen Sonderzu-
 
-schlag ausrichten.64
-Art. 4365
+schlag ausrichten.66
+Art. 4367
 
 Anfangslohn
 (Art. 39)
@@ -1020,7 +1030,7 @@ Fähigkeiten, das Lebensalter sowie die Arbeitsmarktlage angemessen berücksicht
 Der Mindestbetrag der massgebenden Lohnklasse kann unterschritten werden.
 2 Die Betriebe erlassen Richtlinien.
 
-Art. 4466
+Art. 4468
 
 Ordentliche Lohnerhöhung
 (Art. 40)
@@ -1031,21 +1041,14 @@ Leistung erforderlich. Die ordentliche Lohnerhöhung ist leistungsabhängig zu g
 Mindest- und dem Höchstbetrag der Lohnklasse, in welcher der Beamte am Ende
 eines Kalenderjahres eingereiht ist. Sie kann auf einen Zwölftel reduziert oder auf
 einen Sechstel erhöht werden. Die Betriebe erlassen dazu Richtlinien.
-2 Die ordentliche Lohnerhöhung wird anteilmässig gekürzt, wenn der Beamte nicht
 
-ein ganzes Kalenderjahr im Dienst stand oder länger als 30 Tage oder einen Monat
-ohne Lohn beurlaubt war.
-3 Wird der Beamte auf den 1. Januar befördert, so hat er auf die ordentliche Lohner-
-
-höhung nur soweit Anspruch, als der Höchstbetrag der Lohnklasse, in welcher er vor
-der Beförderung eingereiht war, nicht überschritten wird.
-4 Die Betriebe regeln die Einzelheiten.
-
-63
 64
 65
 66
+67
+68
 
+SR 172.221.101
 Fassung gemäss Ziff. I der V vom 18. Dez. 1996 (AS 1997 301).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
@@ -1058,9 +1061,19 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 
 
 172.221.102.1
 
-Art. 4567
-
 Bundespersonal
+
+2 Die ordentliche Lohnerhöhung wird anteilmässig gekürzt, wenn der Beamte nicht
+
+ein ganzes Kalenderjahr im Dienst stand oder länger als 30 Tage oder einen Monat
+ohne Lohn beurlaubt war.
+3 Wird der Beamte auf den 1. Januar befördert, so hat er auf die ordentliche Lohner-
+
+höhung nur soweit Anspruch, als der Höchstbetrag der Lohnklasse, in welcher er vor
+der Beförderung eingereiht war, nicht überschritten wird.
+4 Die Betriebe regeln die Einzelheiten.
+
+Art. 4569
 
 Ausserordentliche Lohnerhöhung
 
@@ -1068,7 +1081,7 @@ Ausserordentliche Lohnerhöhung
 
 entspricht, die Höchstgrenze der neuen Klasse vorbehalten, in der Regel einem
 Sechstel des Unterschiedes zwischen dem Mindest- und dem Höchstbetrag der neuen
-Klasse.68
+Klasse.70
 2 Die Beträge nach Absatz 1 können überschritten werden, wenn sich sonst offen-
 
 sichtlich ein zu niedriger Lohn ergibt oder wenn es um die Erhaltung einer hervorragenden Arbeitskraft geht.
@@ -1098,9 +1111,26 @@ Auslandszulage
 Auslandszulage. Diese richtet sich nach Artikel 37 BtG und Artikel 41 dieser Verordnung; sie soll überdies den mit dem Aufenthalt des Beamten und seiner Familie
 im Ausland verbundenen besondern Auslagen Rechnung tragen.
 2 Das EFD ordnet den Anspruch nach Absatz 1.
-3 Die übrigen Auslandszulagen bestimmen die Betriebe.69
+3 Die übrigen Auslandszulagen bestimmen die Betriebe.71
+
+69
+70
+71
+
+16
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+
+Beamtenordnung 2
 
 Art. 47
+
+172.221.102.1
 
 Sozialzulagen
 (Art. 43, 43a)
@@ -1117,24 +1147,7 @@ Heirats– und Geburtszulage
 Trauung.
 2 Der bei freiwilliger Auflösung des Dienstverhältnisses oder bei verschuldeter Ent-
 
-lassung vor Vollendung von fünf Dienstjahren zurückzuzahlende Teil der Heiratszu67
-68
-69
-
-16
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1995
-5079).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-
-Beamtenordnung 2
-
-172.221.102.1
-
-lage entspricht für jedes fehlende Dienstjahr bis zu fünf Jahren einem Fünftel;
+lassung vor Vollendung von fünf Dienstjahren zurückzuzahlende Teil der Heiratszulage entspricht für jedes fehlende Dienstjahr bis zu fünf Jahren einem Fünftel;
 Bruchteile eines Jahres gelten als fehlendes Dienstjahr.
 3 Massgebend für den Anspruch auf Heirats- oder Geburtszulage ist der Beschäfti-
 
@@ -1146,13 +1159,13 @@ die Geburtszulage im Ausmass des Beschäftigungsgrades vor der Herabsetzung ausg
 Art. 49
 
 Familienzulage
-(Art. 43 Abs. 3 und 4)70
+(Art. 43 Abs. 3 und 4)72
 
 1 Erfüllen beide im gemeinsamen Haushalt lebenden Elternteile die Anspruchsvor-
 
 aussetzungen nach Artikel 43 Absatz 3 BtG, so wird die Familienzulage nur einmal
 ausgerichtet. Die Anspruchsberechtigten vereinbaren, wer von ihnen die Zulage
-bezieht.71
+bezieht.73
 2 Der Beamte hat auch Anspruch auf die Familienzulage, wenn ihm für ein Kind
 
 wegen des Doppelbezugsverbotes keine Kinderzulage ausgerichtet wird, er diese
@@ -1160,25 +1173,15 @@ aber beanspruchen könnte.
 3 Die Familienzulage wird nicht gekürzt, wenn aufgrund von Artikel 50 Absatz 3
 
 oder 54 Absatz 1 nur Anspruch auf eine halbe Kinderzulage besteht. Sie wird ebenfalls ungekürzt ausgerichtet, wenn der Anspruch auf Kinderzulage während eines
-Ausbildungsunterbruchs nach Artikel 51 Absatz 2 vorübergehend entfällt. 72
+Ausbildungsunterbruchs nach Artikel 51 Absatz 2 vorübergehend entfällt.74
 4 Die Voraussetzung der Invalidität (Art. 43 Abs. 3 Bst. b BtG) gilt als erfüllt, wenn
 
 Anspruch auf eine volle Invalidenrente besteht.
-5 Entfällt zufolge Ablebens des Kindes der Anspruch auf Kinderzulage, so wird die
 
-Familienzulage im Sinne von Artikel 43 Absatz 4 BtG noch für weitere sechs Monate ausgerichtet, auch wenn grundsätzlich kein Anspruch mehr besteht. 73
-6 Eine Unterstützungspflicht (Art. 43 Abs. 3 Bst. c BtG) erfüllt, wer gegenüber Ver-
-
-wandten in auf- oder absteigender Linie sowie gegenüber Geschwistern wegen Bedürftigkeit von Gesetzes wegen zu Unterstützungsleistungen verpflichtet ist und regelmässig Beiträge leistet. Die Notwendigkeit der Unterstützung muss von einer
-zuständigen Amtsstelle bestätigt sein.
-
-70
-71
 72
 73
+74
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
@@ -1192,8 +1195,14 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 
 
 Bundespersonal
 
-7 ...74
-8 ...75
+5 Entfällt zufolge Ablebens des Kindes der Anspruch auf Kinderzulage, so wird die
+Familienzulage im Sinne von Artikel 43 Absatz 4 BtG noch für weitere sechs Monate ausgerichtet, auch wenn grundsätzlich kein Anspruch mehr besteht.75
+6 Eine Unterstützungspflicht (Art. 43 Abs. 3 Bst. c BtG) erfüllt, wer gegenüber Ver-
+
+wandten in auf- oder absteigender Linie sowie gegenüber Geschwistern wegen Bedürftigkeit von Gesetzes wegen zu Unterstützungsleistungen verpflichtet ist und regelmässig Beiträge leistet. Die Notwendigkeit der Unterstützung muss von einer
+zuständigen Amtsstelle bestätigt sein.
+7 ...76
+8 ...77
 
 Art. 50
 
@@ -1213,7 +1222,6 @@ Stief- und Pflegekinder sowie verwandte Kinder, die er zu dauernder Pflege
 und Erziehung aufgenommen hat.
 
 2 Für Kinder zwischen dem vollendeten 18. und 25. Altersjahr, die erwerbsunfähig
-
 sind oder in Ausbildung stehen, erhält der Beamte die Kinderzulage auch dann,
 wenn sie sich nicht in seiner Obhut befinden.
 3 Der Beamte hat zudem Anspruch auf eine Kinderzulage, wenn er aufgrund einer
@@ -1230,6 +1238,13 @@ Anspruch auf Kinderzulagen während der Ausbildung
 1 Als Ausbildung gelten Beschäftigungen, die der systematischen Vorbereitung auf
 
 eine zukünftige Erwerbstätigkeit dienen und mindestens einen Monat dauern. Darunter fallen namentlich:
+
+75
+76
+77
+
+18
+
 a.
 
 Lehr- und Weiterbildungsverhältnisse;
@@ -1244,6 +1259,15 @@ c.
 Praktika, die Voraussetzung oder Bestandteil einer Berufsausbildung oder
 eines Studiums sind.
 
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Aufgehoben durch Ziff. I der V vom 18. Dez. 1996 (AS 1997 301).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5079).
+
+Beamtenordnung 2
+
+172.221.102.1
+
 2 Die Ausbildung gilt als unterbrochen und der Anspruch auf Zulage entfällt:
 
 a.
@@ -1253,24 +1277,9 @@ Zulassungsbedingungen nicht bei der nächsten Gelegenheit angetreten wird;
 kann die folgende Stufe nicht innerhalb von sechs Monaten angetreten
 werden, so entfällt der Anspruch auf die Zulage ab dem siebenten Monat;
 
-b.76 während der Rekrutenschule, während Beförderungsdiensten und während
+b.78 während der Rekrutenschule, während Beförderungsdiensten und während
 des Zivildienstes. Besteht unmittelbar vor und nach solchen Dienst-abwesenheiten Anspruch auf eine Kinderzulage, entfällt für je 30 Entschädigungstage
-
-74
-75
-76
-
-18
-
-Aufgehoben durch Ziff. I der V vom 18. Dez. 1996 (AS 1997 301).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5079).
-Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
-
-Beamtenordnung 2
-
-172.221.102.1
-
-nach dem Bundesgesetz vom 25. September 195277 über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz pro Kalenderjahr eine monatliche Zulage. Bruchteile von 30 Tagen werden nicht
+nach dem Bundesgesetz vom 25. September 195279 über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz pro Kalenderjahr eine monatliche Zulage. Bruchteile von 30 Tagen werden nicht
 berücksichtigt;
 c.
 
@@ -1299,13 +1308,23 @@ Art. 53
 Anspruch auf Kinderzulagen bei Erwerbsunfähigkeit
 (Art. 43a Abs. 3 Bst. a)
 
-1 Als erwerbsunfähig gilt ein Kind, das von der IV-Kommission für voll erwerbsun-
-
-fähig erklärt worden ist.
+1 Als erwerbsunfähig gilt ein Kind, das von der IV-Kommission für voll erwerbsunfähig erklärt worden ist.
 2 Übersteigt das Einkommen die Grenzbeträge nach Artikel 54 Absatz 1, wird der
-
 Anspruch auf die Zulage gekürzt oder er entfällt.
+
+78
+79
+
+Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
+SR 834.1
+
+19
+
+172.221.102.1
+
 Art. 54
+
+Bundespersonal
 
 Einkommensgrenzen für Kinderzulagen
 (Art. 43a Abs. 2 und 3 Bst. a)
@@ -1320,30 +1339,11 @@ auf die halbe Zulage.
 2 Das monatliche Einkommen wird wie folgt ermittelt:
 
 a.
-77
 
 Anzurechnen sind:
-SR 834.1
-
-19
-
-172.221.102.1
-
-1.
-
-2.
-3.
-
-4.
-5.
-6.
-b.
-
-Bundespersonal
-
-Bruttolohn einschliesslich Teuerungsausgleich und Anteil 13. Monatslohn sowie zum voraus zugesicherte Beträge wie Gratifikationen, Naturalgaben, Trinkgelder und dergleichen;
-Beiträge des Arbeitgebers an Unterkunft und Verpflegung;
-die vom Arbeitgeber gewährte freie Unterkunft und Verpflegung, die
+1. Bruttolohn einschliesslich Teuerungsausgleich und Anteil 13. Monatslohn sowie zum voraus zugesicherte Beträge wie Gratifikationen, Naturalgaben, Trinkgelder und dergleichen;
+2. Beiträge des Arbeitgebers an Unterkunft und Verpflegung;
+3. die vom Arbeitgeber gewährte freie Unterkunft und Verpflegung, die
 wie folgt anzurechnen ist:
 – Morgenessen
 2 Franken,
@@ -1351,9 +1351,11 @@ wie folgt anzurechnen ist:
 5 Franken,
 – Übernachten
 4 Franken,
-Leistungen der ALV;
-Krankenlohn und Krankengeld;
-Invalidenrenten und Taggelder der IV einschliesslich Eingliederungszuschlag.
+4. Leistungen der ALV;
+5. Krankenlohn und Krankengeld;
+6. Invalidenrenten und Taggelder der IV einschliesslich Eingliederungszuschlag.
+
+b.
 
 Abgezogen werden:
 1. Vertragliche Schul-, Kurs- oder Lehrgelder ohne Prüfungskosten, verteilt auf jene Ausbildungs- und Lehrzeit, für welche sie zu entrichten
@@ -1374,12 +1376,18 @@ Kinderzulage geben, liegen vor, wenn er nachweist, dass er anderswo keine Kinder
 Obhut hat:
 a.
 
+20
+
 für dessen Unterhalt er aufkommt und
+
+172.221.102.1
+
+Beamtenordnung 2
 
 b.
 
 das keinen Anspruch auf eine Halb- oder Vollwaisenrente der AHV/IV oder
-nach UVG78 hat.
+nach UVG80 hat.
 
 Art. 56
 
@@ -1388,17 +1396,6 @@ Zahlung der Kinderzulage an Dritte
 
 Macht der Beamte die dem Kinde zustehende Zulage nicht geltend oder verwendet er
 sie nicht für den Unterhalt des Kindes, so kann die vom Betrieb als zuständig bezeichnete Dienststelle die Zulage direkt dem Kind, der Obhutsperson oder einer Behörde ausrichten lassen.
-
-78
-
-20
-
-SR 832.20
-
-172.221.102.1
-
-Beamtenordnung 2
-
 Art. 57
 
 Meldepflicht
@@ -1478,15 +1475,10 @@ senheitszeiten zählen am Tag der Rückreise ab 6.30 Uhr.
 ohne Arbeitszeitregelung nach festem Dienstplan (z. B. gleitende Arbeitszeit) wird die Vergütung für Hauptmahlzeiten ausgerichtet, wenn aufgrund der
 Abfahrts- oder Ankunftszeit Anspruch darauf besteht und während der Abwesenheit
 eine Essenspause von mindestens 0,75 Stunden notiert wird. Aus dem freiwilligen
-Verzicht auf eine solche Pause und damit auf eine Vergütung für eine Hauptmahlzeit
-kann kein Anspruch auf eine Vergütung für Nebenauslagen abgeleitet werden.
 
-6 Tragen die Betriebe, der Bund oder im Hinblick auf die dienstliche Stellung des
+80
 
-Beamten ein Dritter die Kosten der Mahlzeit oder des Übernachtens, so hat der Beamte keinen Anspruch auf die Vergütung für die Mahlzeit; an Stelle der Vergütung
-für das Übernachten wird eine Vergütung für Nebenauslagen ausgerichtet. Der weitergehende Anspruch auf Vergütung für Nebenauslagen richtet sich nach den Abwesenheitszeiten und den tatsächlich ausgerichteten Vergütungen für Mahlzeiten und
-Übernachten. Die Übernahme der Kosten durch die Betriebe, den Bund oder einen
-Dritten gilt als tatsächlich ausgerichtete Vergütung.
+SR 832.20
 
 21
 
@@ -1494,13 +1486,21 @@ Dritten gilt als tatsächlich ausgerichtete Vergütung.
 
 Bundespersonal
 
+Verzicht auf eine solche Pause und damit auf eine Vergütung für eine Hauptmahlzeit
+kann kein Anspruch auf eine Vergütung für Nebenauslagen abgeleitet werden.
+6 Tragen die Betriebe, der Bund oder im Hinblick auf die dienstliche Stellung des
+
+Beamten ein Dritter die Kosten der Mahlzeit oder des Übernachtens, so hat der Beamte keinen Anspruch auf die Vergütung für die Mahlzeit; an Stelle der Vergütung
+für das Übernachten wird eine Vergütung für Nebenauslagen ausgerichtet. Der weitergehende Anspruch auf Vergütung für Nebenauslagen richtet sich nach den Abwesenheitszeiten und den tatsächlich ausgerichteten Vergütungen für Mahlzeiten und
+Übernachten. Die Übernahme der Kosten durch die Betriebe, den Bund oder einen
+Dritten gilt als tatsächlich ausgerichtete Vergütung.
 7 Erwachsen dem Beamten am Dienst- oder Wohnort infolge ausserordentlicher Be-
 
 anspruchung, Teilnahme an Beratungen, Sitzungen usw. Mehrauslagen für Mahlzeiten, so hat er Anspruch auf die entsprechende Vergütung gemäss Absatz 2.
 8 Die Betriebe ordnen die dienstliche Benützung privater Fahrzeuge.
 9 Die Betriebe regeln den Anspruch auf Vergütungen in Fällen, wo vom Absatz 2
 
-abweichende Vergütungsansätze angezeigt sind, namentlich:79
+abweichende Vergütungsansätze angezeigt sind, namentlich:81
 a.
 
 für länger dauernde Einsätze am nämlichen Ort ausserhalb des Dienst- oder
@@ -1544,6 +1544,17 @@ teilweise ersetzt werden.
 3 Ist der Beamte aus berücksichtigenswerten Gründen gezwungen, seinen bisherigen
 
 Wohnort vorübergehend beizubehalten, so kann ihm für eine begrenzte Zeit ein angemessener Beitrag an die damit verbundenen Mehrauslagen bewilligt werden.
+81
+
+22
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+
+Beamtenordnung 2
+
+172.221.102.1
+
 4 Die Betriebe ordnen den Anspruch, den Umfang und die Zuständigkeit für ihren
 
 Bereich. Sie erlassen Weisungen, unter welchen Voraussetzungen und in welchem
@@ -1557,18 +1568,6 @@ Vergütung bei unregelmässiger Schichtung der Arbeitszeit
 1 Eine Vergütung bei unregelmässiger Schichtung der Arbeitszeit wird ausgerichtet,
 
 wenn:
-
-79
-
-22
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-
-Beamtenordnung 2
-
-172.221.102.1
-
 a.
 
 der Beamte den Dienst in der Zeit von 6 bis 6.30 Uhr (einschliesslich)
@@ -1614,29 +1613,19 @@ Vergütung für Sonntagsdienst wird für Arbeitsleistungen am Sonntag, an
 Neujahr, an Auffahrt, am Bundesfeiertag und an Weihnachten sowie an fünf weiteren vom EFD bezeichneten Feiertagen ausgerichtet. Sie beträgt unter Vorbehalt von
 Absatz 4 für jede Arbeitsstunde ein Drittel des auf die Stunde umgerechneten
 Höchstlohnes der Klasse, in welcher der Beamte eingereiht ist, mindestens jedoch
-der 4. Klasse. Für die Ermittlung der vergütungsberechtigten Stunden sind die Arbeitszeiten je Dienstschicht zusammenzuzählen und auf volle Stunden aufzurunden.80
+der 4. Klasse. Für die Ermittlung der vergütungsberechtigten Stunden sind die Arbeitszeiten je Dienstschicht zusammenzuzählen und auf volle Stunden aufzurunden.82
+
 2 Die
 
 Vergütung für Nachtdienst wird für die Zeit zwischen 20 und 6 Uhr, am
 Samstag ab 18 Uhr, ausgerichtet. Sie beträgt unter Vorbehalt von Absatz 4 für jede
 Stunde 5.80 Franken. Für die Ermittlung der vergütungsberechtigten Stunden sind
-die in die Zeit zwischen 20 und 6 Uhr, am Samstag ab 18 Uhr, fallenden Arbeitszeiten und Pausen je Dienstschicht zusammenzuzählen und auf volle Stunden aufzurunden. Bei Pausen von mehr als drei Stunden werden nur drei Stunden berücksichtigt.
+die in die Zeit zwischen 20 und 6 Uhr, am Samstag ab 18 Uhr, fallenden Arbeitszei-
 
-3 Beamten, die im öffentlichen Verkehrsmittel, im Privatfahrzeug oder als Beifahrer
-
-ohne Arbeitsleistung in Dienstfahrzeugen Dienstfahrten ausführen, wird in der Regel
-keine Vergütung ausgerichtet. Diese Regelung gilt nicht für Beamte, die dem AZG81
-unterstellt sind.
-4 ...82
-
-80
-81
 82
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
-SR 822.21
-Aufgehoben durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 2).
 
 23
 
@@ -1644,6 +1633,13 @@ Aufgehoben durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 2).
 
 Bundespersonal
 
+ten und Pausen je Dienstschicht zusammenzuzählen und auf volle Stunden aufzurunden. Bei Pausen von mehr als drei Stunden werden nur drei Stunden berücksichtigt.
+3 Beamten, die im öffentlichen Verkehrsmittel, im Privatfahrzeug oder als Beifahrer
+
+ohne Arbeitsleistung in Dienstfahrzeugen Dienstfahrten ausführen, wird in der Regel
+keine Vergütung ausgerichtet. Diese Regelung gilt nicht für Beamte, die dem AZG83
+unterstellt sind.
+4 ...84
 5 Die Betriebe umschreiben den Kreis der anspruchsberechtigten Beamten und ord-
 
 nen Sonderfälle.
@@ -1668,7 +1664,7 @@ Art. 64
 Vergütung für ausserordentliche Anforderungen
 (Art. 44 Abs. 1 Bst. f)
 
-Die Betriebe legen die Vergütungen für ausserordentliche Anforderungen fest. ... 83
+Die Betriebe legen die Vergütungen für ausserordentliche Anforderungen fest. ...85
 Art. 65
 
 Vergütung für Stellvertretung in einem höher eingereihten Amt
@@ -1679,20 +1675,31 @@ Vergütung für Stellvertretung in einem höher eingereihten Amt
 auf eine Vergütung. Ein Anspruch besteht nicht, wenn die Beschäftigung im höhern
 Amt zum Pflichtenkreis des Beamten gehört oder wenn sie an ihn keine wesentlich
 höhern Anforderungen stellt oder seiner Ausbildung dient.
-2 Die Betriebe regeln die Einzelheiten. 84
-
-Art. 66
-
-Prämien
-(Art. 44 Abs. 2)
-
-1 Prämien und Belohnungen können namentlich bewilligt werden für:85
+2 Die Betriebe regeln die Einzelheiten.86
 
 83
 84
 85
+86
 
 24
+
+SR 822.21
+Aufgehoben durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 2).
+Satz aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+
+Beamtenordnung 2
+
+Art. 66
+
+172.221.102.1
+
+Prämien
+(Art. 44 Abs. 2)
+
+1 Prämien und Belohnungen können namentlich bewilligt werden für:87
 
 a.
 
@@ -1703,17 +1710,7 @@ b.
 
 Verhütung von dienstlichen Unfällen oder Schäden;
 
-Satz aufgehoben durch Ziff. I der V vom 18. Okt. 1995 (AS 1995 5079).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-
-Beamtenordnung 2
-
 c.
-
-172.221.102.1
 
 Entdeckung missbräuchlicher Benützung eidgenössischer Betriebe und
 Anstalten.
@@ -1724,7 +1721,7 @@ werden. Der Beamte behält jedoch mindestens den Anspruch auf die seinem Amt
 entsprechenden Lohn; der Orts- und Sonderzuschlag sowie die Zulagen werden unabhängig hievon ausgerichtet. Die Prämie wird auch während der Ferien, nicht aber
 bei Dienstaussetzungen aus andern Gründen oder zeitweiligen Arbeiten, für die
 keine Prämie ausgesetzt ist, ausgerichtet.
-Art. 6786
+Art. 6788
 
 Auszeichnung hervorragender persönlicher Leistungen
 (Art. 44 Abs. 1bis)
@@ -1742,7 +1739,7 @@ erhöhung nach Artikel 40 BtG werden dem Beamten nicht gewährt, dessen Leistung
 2 Zuständig ist die Wahlbehörde; wo der Bundesrat Wahlbehörde ist, entscheidet an
 
 seiner Stelle das UVEK.
-3 Die zuständige Stelle führt das Verfahren nach dem VwVG87 durch und eröffnet
+3 Die zuständige Stelle führt das Verfahren nach dem VwVG89 durch und eröffnet
 
 dem Beamten die Verfügung schriftlich unter Angabe der Gründe und des Rechtsmittels.
 4 Mit
@@ -1754,7 +1751,24 @@ ganze ordentliche Lohnerhöhung nicht gewährt.
 
 Artikel 40 BtG beziehungsweise der realen Erhöhung nach Artikel 36 BtG. Jede
 weitere Nichtgewährung muss neu verfügt werden.
+
+87
+88
+89
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+SR 172.021
+
+25
+
+172.221.102.1
+
 Art. 69
+
+Bundespersonal
 
 Auszahlung des 13. Monatslohnes
 (Art. 45 Abs. 3)
@@ -1771,23 +1785,9 @@ der Anspruch für den Monat Dezember: im Dezember.
 
 Wer vor dem Monat November aus dem Betrieb ausscheidet, erhält den Anspruch
 anteilmässig mit dem letzten Monatslohn ausbezahlt.
-
-86
-87
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-SR 172.021
-
-25
-
-172.221.102.1
-
-Bundespersonal
-
 1bis
 Von Regelungen nach Absatz 1 kann in begründeten Fällen abgewichen
-werden. 88
+werden. 90
 2 Dienstein- und -austritt sowie Lohnerhöhungen und -kürzungen im Laufe des Jah-
 
 res werden bei der Ermittlung des Anspruches berücksichtigt.
@@ -1802,7 +1802,7 @@ Auszahlung der Bezüge
 
 Die Bezüge werden auf ein Konto des Beamten oder auf dessen Begehren in anderer
 Weise bargeldlos ausbezahlt.
-Art. 7189
+Art. 7191
 
 Bekanntgabe der Bezüge
 (Art. 45 Abs. 3bis)
@@ -1819,22 +1819,13 @@ Der Beamte, dessen Lohn aufgrund von Artikel 45 Absatz 4 BtG festgesetzt ist, er
 ausländischen Grenzzonen, und die ungekürzten Sozialzulagen.
 Art. 73
 
-Lohnanspruch bei Dienstaussetzung wegen Krankheit oder Unfalls90
+Lohnanspruch bei Dienstaussetzung wegen Krankheit oder Unfalls92
 (Art. 45 Abs. 5 Bst. a und b)
 
 1 Bei Dienstaussetzung wegen Krankheit oder Unfalls hat der Beamte unter Vorbe-
 
 halt der Absätze 2–7 Anspruch auf Besoldung, Orts- und Sonderzuschlag sowie
-Auslands-, Familien- und Kinderzulagen. Liegen die für eine Dienstaussetzung vorgeschriebenen ärztlichen Bescheinigungen nicht vor, so kann die Besoldung nach erfolgloser Mahnung gekürzt oder entzogen werden.
-2 Dauert die Dienstaussetzung länger als ein Jahr, so wird der Lohn um die Hälfte
-
-gekürzt; die Summe aus gekürztem Lohn, ungekürztem Orts- und Sonderzuschlag
-sowie ungekürzten Auslands-, Familien- und Kinderzulagen darf nicht geringer sein
-als die Leistungen aus obligatorischer Unfallversicherung oder als die Leistungen,
-auf die der Beamte bei Invalidität nach den Artikeln 39–41 der PKB91 - bzw. PHK92
-88
-89
-90
+Auslands-, Familien- und Kinderzulagen. Liegen die für eine Dienstaussetzung vor90
 91
 92
 
@@ -1845,24 +1836,26 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 
 5079).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
-SR 172.222.1
-SR 172.222.2
 
 Beamtenordnung 2
 
 172.221.102.1
 
+geschriebenen ärztlichen Bescheinigungen nicht vor, so kann die Besoldung nach erfolgloser Mahnung gekürzt oder entzogen werden.
+2 Dauert die Dienstaussetzung länger als ein Jahr, so wird der Lohn um die Hälfte
+gekürzt; die Summe aus gekürztem Lohn, ungekürztem Orts- und Sonderzuschlag
+sowie ungekürzten Auslands-, Familien- und Kinderzulagen darf nicht geringer sein
+als die Leistungen aus obligatorischer Unfallversicherung oder als die Leistungen,
+auf die der Beamte bei Invalidität nach den Artikeln 39–41 der PKB93 - bzw. PHK94
 -Statuten Anspruch hätte. Eine wenigstens hälftige Wiederaufnahme des Dienstes
 während mindestens drei Monaten unterbricht die Dienstaussetzung; eine geringere
-Dienstleistung unterbricht die Dienstaussetzung nur, wenn die erneute Dienstaussetzung nach ärztlichem Zeugnis nicht die nämliche Ursache hat.93
+Dienstleistung unterbricht die Dienstaussetzung nur, wenn die erneute Dienstaussetzung nach ärztlichem Zeugnis nicht die nämliche Ursache hat.95
 3 Die Kürzung nach Absatz 2 unterbleibt, wenn der Beamte den Dienst infolge eines
 
-Berufsunfalles (Art. 7 Abs. 1 UVG94) oder einer einem solchen gleichzusetzenden
+Berufsunfalles (Art. 7 Abs. 1 UVG96) oder einer einem solchen gleichzusetzenden
 Berufskrankheit (Art. 9 UVG) aussetzt. Sie kann wegen anderer berücksichtigenswerter Gründe unterbleiben. Über das Vorliegen solcher Gründe entscheiden die
 Betriebe.
-4 Wird der Dienst wenigstens zur Hälfte wieder aufgenommen, so wird die unge-
-
-kürzte Besoldung ausgerichtet; in den übrigen Fällen wird der Besoldungsanteil, für
+4 Wird der Dienst wenigstens zur Hälfte wieder aufgenommen, so wird die ungekürzte Besoldung ausgerichtet; in den übrigen Fällen wird der Besoldungsanteil, für
 den eine Dienstleistung nicht erbracht wird, gemäss Absatz 2 gekürzt.
 5 Der Anspruch ist zu kürzen oder zu entziehen, wenn der Beamte die Krankheit oder
 
@@ -1870,7 +1863,7 @@ den Unfall absichtlich oder grobfahrlässig herbeigeführt oder sich bewusst ein
 aussergewöhnlichen Gefahr oder einem Wagnis ausgesetzt hat. Der Anspruch kann
 bei Ausübung eines Verbrechens oder Vergehens gekürzt oder verweigert werden.
 Massgebend sind die Grundsätze von Artikel 37 und 39 UVG und Artikel 65 des
-Bundesgesetzes vom 19. Juni 1992 95 über die Militärversicherung.
+Bundesgesetzes vom 19. Juni 199297 über die Militärversicherung.
 6 Auf den Anspruch nach den Absätzen 1 und 2 werden Taggeldleistungen der Mili-
 
 tärversicherung, der SUVA oder einer andern obligatorischen Unfallversicherung
@@ -1882,52 +1875,50 @@ nur der Anspruch des Beamten, höchstens aber die Hälfte der Ehepaar-Rente ange
 kürzen, wenn sich der Beamte auf Kosten der Militärversicherung, der SUVA oder
 einer andern obligatorischen Unfallversicherung oder der IV in einer Heilanstalt
 aufhält. Bei Aufenthalt auf Kosten des Betriebes ist Artikel 17 Absatz 2 UVG massgebend. Der Anspruch ist ferner im Ausmass der Beiträge zu kürzen, die der Beamte
-infolge der Leistungen der Militärversicherung, der SUVA oder einer andern obligatorischen Unfallversicherung oder der IV nicht an die AHV/IV/EO/ALV und SUVA
-zu entrichten hat. 96
-
 93
 94
 95
 96
+97
 
+SR 172.222.1
+SR 172.222.2
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
 SR 832.20
 SR 833.1
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
 
 27
 
 172.221.102.1
 
-Art. 74
-
 Bundespersonal
 
+infolge der Leistungen der Militärversicherung, der SUVA oder einer andern obligatorischen Unfallversicherung oder der IV nicht an die AHV/IV/EO/ALV und SUVA
+zu entrichten hat.98
+Art. 74
+
 Lohnanspruch bei Dienstaussetzung wegen obligatorischen
-Dienstes97
+Dienstes99
 (Art. 45 Abs. 5 Bst. a)
 
 1 Bei Dienstaussetzungen wegen obligatorischen schweizerischen Militär- und Zivil-
 
 dienstes hat der Beamte unter Vorbehalt der Absätze 2 und 3 Anspruch auf die
-ungekürzten Bezüge.98
-2 Löst der Beamte das Dienstverhältnis freiwillig auf oder wird es vom Betrieb auf-
-
-grund eines Verschuldens des Beamten aufgelöst, so hat der Beamte ein Viertel des
+ungekürzten Bezüge.100
+2 Löst der Beamte das Dienstverhältnis freiwillig auf oder wird es vom Betrieb aufgrund eines Verschuldens des Beamten aufgelöst, so hat der Beamte ein Viertel des
 in den zwölf Monaten vor dem Austritt aufgrund von Absatz 1 bezogenen Lohnes,
 des Orts- und des Sonderzuschlages sowie der Auslandszulage zurückzuzahlen, sofern er nicht fünf Jahre im Dienst des Betriebes oder des Bundes gestanden hat. Für
 jedes vollendete Dienstjahr wird auf ein Fünftel der Rückzahlung verzichtet. Die
 während Wiederholungskursen bzw. Zivilschutzdiensten bezogenen Leistungen nach
-Absatz 1 sind nicht zurückzuzahlen. 99
+Absatz 1 sind nicht zurückzuzahlen.101
 3 Leistet der Beamte den Dienst
 
 freiwillig, muss er eine im obligatorischen oder
 freiwilligen Dienst auferlegte Arreststrafe ausserhalb des Dienstes verbüssen oder
 würde der Betrieb durch die Auszahlung der vollen Besoldung missbräuchlich in
 Anspruch genommen, so kann der Anspruch auf Besoldung gekürzt oder entzogen
-werden.100
+werden.102
 
 4 Bei Erkrankung oder Unfall im obligatorischen Dienst richtet sich der Anspruch
 
@@ -1936,41 +1927,46 @@ Art. 75
 
 Anrechnung von Leistungen der Militärversicherung, der SUVA, der
 IV und von Fürsorgeleistungen des Betriebes oder des Bundes bei
-Berufsunfällen auf den Lohn101
+Berufsunfällen auf den Lohn103
 (Art. 45 Abs. 5 Bst. b)
 
 1 Hat der Beamte Anspruch auf Leistungen der Militärversicherung, auf Invaliden-
 
 renten der SUVA oder einer andern obligatorischen Unfallversicherung, auf Leistungen der IV oder auf Fürsorgeleistungen nach Artikel 77, so werden sie nach den
-Absätzen 2–6 auf seinen Lohn angerechnet. 102
+Absätzen 2–6 auf seinen Lohn angerechnet.104
+98
+99
+100
+101
+102
+103
+104
+
+28
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5079).
+
+Beamtenordnung 2
+
+172.221.102.1
+
 2 Auf den Lohn werden Leistungen nach Absatz 1 nicht angerechnet, wenn der Be-
 
 amte nach wie vor in der Lage ist, sein bisheriges oder ein anderes, gleichwertiges
 Amt uneingeschränkt auszuüben und wenn sein Invaliditätsgrad nicht mehr als
 15 Prozent beträgt. Bei höherem Invaliditätsgrad wird dem Beamten die Leistung bis
 15 Prozent nicht, ab 15 Prozent zur Hälfte angerechnet. Die Anrechnung kann
-
-97
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-98
-Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
-99
-Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-100 Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1997 232).
-101 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-102 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5079).
-
-28
-
-Beamtenordnung 2
-
-172.221.102.1
-
 ausnahmsweise, bei Vorliegen besonderer Verhältnisse, ermässigt oder erhöht werden.
 3 Auf den Lohn werden Leistungen nach Absatz 1 angerechnet, wenn der Beamte
 
@@ -1996,7 +1992,7 @@ men mit dem Lohn den massgebenden Verdienst nach Artikel 77 Absatz 5 nicht
 Betriebe.
 Art. 76
 
-Lohnnachgenuss103
+Lohnnachgenuss105
 (Art. 47)
 
 1 Als Hinterlassene im Sinne von Artikel 47 BtG gelten der Ehegatte, Blutsverwand-
@@ -2008,17 +2004,17 @@ Betrieben bezeichnet.
 2 Erhalten der Beamte oder seine Hinterlassenen von einer Pensionskasse des Bun-
 
 des oder von der AHV an Stelle der Rente eine Abfindung, so ist Artikel 47 Absatz 3
-BtG sinngemäss anzuwenden.104
+BtG sinngemäss anzuwenden.106
 3 Gesuche um Bewilligung eines Lohnnachgenusses nach Artikel 47 Absatz 2 BtG
 
 sind bei der Dienststelle einzureichen, wo der Beamte zuletzt im Dienst gestanden
 hat.
 
-103
+105
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
-104 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+106 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
 
 29
@@ -2034,7 +2030,7 @@ Fürsorge bei Berufsunfällen
 
 1 Bei Körperverletzung, Invalidität oder Tod als Folge eines Berufsunfalles (Art. 7
 
-Abs. 1 UVG105) oder bei Schädigung infolge einer einem Berufsunfall gleichzustellenden Berufskrankheit (Art. 9 UVG) entsteht Anspruch auf folgende Leistungen:
+Abs. 1 UVG107) oder bei Schädigung infolge einer einem Berufsunfall gleichzustellenden Berufskrankheit (Art. 9 UVG) entsteht Anspruch auf folgende Leistungen:
 a.
 
 für den Invaliden:
@@ -2043,8 +2039,8 @@ nach Absatz 5 massgebenden Verdienstes;
 2. bei teilweiser Erwerbsunfähigkeit der dem Invaliditätsgrad nach UVG
 entsprechende Anteil;
 
-b.106 für den überlebenden Ehegatten und die Waisen eine aufgrund der Artikel
-35–37 der PKB107 - bzw. PHK-Statuten108 und des massgebenden Verdienstes berechnete Rente; die Vollwaisenrenten betragen indessen für ein
+b.108 für den überlebenden Ehegatten und die Waisen eine aufgrund der Artikel
+35–37 der PKB109 - bzw. PHK-Statuten110 und des massgebenden Verdienstes berechnete Rente; die Vollwaisenrenten betragen indessen für ein
 Kind 35 Prozent und für zwei Kinder 50 Prozent des massgebenden Verdienstes. Heiratet der überlebende Ehegatte wieder, so kann er die Abfindung
 nach Artikel 34 Absatz 4 der PKB- bzw. PHK-Statuten verlangen;
 c.
@@ -2072,19 +2068,19 @@ Ansprüchen nach Absatz 1 den massgebenden Jahresverdienst übersteigen.
 Nicht angerechnet wird der Teil der Waisenrenten, der die Kinderzulage
 übersteigt.
 
-d.109 Erzielte Einkommen aus teilweise oder ganz wiederhergestellter Arbeitsfähigkeit werden sinngemäss nach Artikel 20 Absatz 1 Buchstabe c der PKBbzw. PHK-Statuten angerechnet.
+d.111 Erzielte Einkommen aus teilweise oder ganz wiederhergestellter Arbeitsfähigkeit werden sinngemäss nach Artikel 20 Absatz 1 Buchstabe c der PKBbzw. PHK-Statuten angerechnet.
 3 Hat der Verunfallte oder haben seine Hinterlassenen den Unfall absichtlich herbei-
 
 geführt, so besteht kein Anspruch auf die in diesem Artikel bezeichneten Leistungen.
-105
-106
+107
+108
 
 SR 832.20
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
-107 SR 172.222.1
-108 SR 172.222.2
-109 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+109 SR 172.222.1
+110 SR 172.222.2
+111 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
 
 30
@@ -2103,7 +2099,7 @@ ist ungültig.
 
 entgangener mutmasslicher Jahresverdienst zu gelten hat und setzen die Leistungen
 im Rahmen der Absätze 1–3 fest.
-Art. 78110
+Art. 78112
 
 Fürsorge bei Nichtberufsunfällen
 
@@ -2142,7 +2138,7 @@ Ferien
 
 1 Der Beamte hat je Kalenderjahr Anspruch auf Ferien von:
 
-110
+112
 
 Aufgehoben durch Anhang Ziff. 9 der V vom 27. Juni 1995 über die
 Krankenversicherung (SR 832.102). Eingefügt durch Ziff. I der V vom 18. Dez. 1996 (AS
@@ -2292,11 +2288,11 @@ Beurteilung verlangen und sich verbeiständen lassen.
 d.
 
 Die Betriebe können das Beurteilungssystem frei gestalten (inkl. Ausnahmen
-von Bst. b).111
+von Bst. b).113
 
 3 Die Betriebe regeln die Zuständigkeit für das Ausstellen der Dienstzeugnisse.
 
-111
+113
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
@@ -2322,7 +2318,7 @@ Art. 84
 
 Will der Beamte von einem Betrieb in den andern oder in die allgemeine Bundesverwaltung übertreten, so hat er ordnungsgemäss um die Entlassung aus dem
 Dienstverhältnis nachzusuchen.
-Art. 85112
+Art. 85114
 
 Auflösung des Dienstverhältnisses infolge Aufhebung des Amtes
 (Art. 54)
@@ -2338,7 +2334,7 @@ Will die Wahlbehörde das Dienstverhältnis aus einem wichtigen Grund vor Ablauf
 der Amtsdauer umgestalten oder auflösen, so ist dem Beamten Gelegenheit zu geben,
 sich über den Tatbestand und gegebenenfalls die Frage des Verschuldens zu äussern.
 Im Falle der Entlassung teilt sie ihm schriftlich mit, ob die Auflösung des
-Dienstverhältnisses im Sinne der PKB113 - bzw. PHK-Statuten114 als Entlassung aus
+Dienstverhältnisses im Sinne der PKB115 - bzw. PHK-Statuten116 als Entlassung aus
 eigenem Verschulden des Beamten gelte.
 Art. 87
 
@@ -2348,12 +2344,12 @@ nicht wiedergewählt oder entlassen werden
 
 Die Betriebe setzen die Leistungen fest und entscheiden auch darüber, ob eine wiederkehrende Leistung wegen veränderter Verhältnisse neu festzusetzen oder einzustellen ist. Sie ordnen das Verfahren.
 
-112
+114
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
-113 SR 172.222.1
-114 SR 172.222.2
+115 SR 172.222.1
+116 SR 172.222.2
 
 34
 
@@ -2367,9 +2363,9 @@ Nichtwiederwahl
 (Art. 57)
 
 Will die Wahlbehörde das Dienstverhältnis nicht erneuern, so hat sie dem Beamten
-schriftlich mitzuteilen, ob die Massnahme im Sinne der PKB115 - bzw. PHK-Statuten116 als Nichtwiederwahl aus eigenem Verschulden des Betroffenen gelte.
+schriftlich mitzuteilen, ob die Massnahme im Sinne der PKB117 - bzw. PHK-Statuten118 als Nichtwiederwahl aus eigenem Verschulden des Betroffenen gelte.
 
-7. Abschnitt:117 Rechtsschutz
+7. Abschnitt:119 Rechtsschutz
 Art. 89
 
 Erstinstanzlich zuständige Behörde
@@ -2382,12 +2378,11 @@ Dienstverhältnisses erstinstanzlich zuständig sind.
 
 ren SBB betreffen, werden erstinstanzlich durch das UVEK erlassen, sofern das
 Bundesrecht nicht die Wahlbehörde als zuständig bezeichnet.
-3 In
-
-Streitigkeiten mit einer Pensionskasse über Leistungen, Beiträge und andere
+3 In Streitigkeiten mit einer Pensionskasse über Leistungen, Beiträge und andere
 Ansprüche aus der Personalvorsorge entscheidet erstinstanzlich das kantonale Versicherungsgericht am schweizerischen Sitz oder Wohnsitz der beklagten Partei oder
-am schweizerischen Dienstort des Beamten (Art. 73 des BG vom 25. Juni 1982118
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge - BVG). 119
+am schweizerischen Dienstort des Beamten (Art. 73 des BG vom 25. Juni 1982120
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge - BVG).121
+
 Art. 90
 
 Erstinstanzliches Verfahren
@@ -2412,11 +2407,11 @@ den allgemeinen Bestimmungen über die Bundesrechtspflege.
 kann gegen erstinstanzliche Verfügungen der Generaldirektion Post und SBB beim
 UVEK Beschwerde erhoben werden. Dieses entscheidet endgültig.
 
-115
-116
 117
 118
 119
+120
+121
 
 SR 172.222.1
 SR 172.222.2
@@ -2434,7 +2429,7 @@ Bundespersonal
 3 Beschwerdeentscheide der Generaldirektion Post und SBB, die nicht der Verwal-
 
 tungsgerichtsbeschwerde an das Bundesgericht unterliegen, sind endgültig. Die Betriebe können für diese Fälle zwei Beschwerdeinstanzen vorsehen.
-Art. 91a120
+Art. 91a122
 
 Paritätische Beschwerdeinstanz
 (Art. 61)
@@ -2459,10 +2454,10 @@ Handlung her, für die das Strafrecht eine längere Verjährungsfrist vorsieht, 
 diese Frist.
 3 Die Verjährung für Ansprüche aus der Haftung für Schaden bestimmt sich nach
 
-dem Bundesrecht über die Verantwortlichkeit (Art. 20, 21 und 23 des Verantwortlichkeitsgesetzes121), für Ansprüche aus der Personalvorsorge nach dem Bundesrecht über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (Art. 41
-BVG122).
+dem Bundesrecht über die Verantwortlichkeit (Art. 20, 21 und 23 des Verantwortlichkeitsgesetzes123), für Ansprüche aus der Personalvorsorge nach dem Bundesrecht über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (Art. 41
+BVG124).
 
-8. Abschnitt: Dienstverhältnis des Personals ohne Beamtenstatus 123
+8. Abschnitt: Dienstverhältnis des Personals ohne Beamtenstatus125
 Art. 93
 (Art. 62)
 
@@ -2470,13 +2465,13 @@ Die Betriebe erlassen im Einvernehmen mit dem EFD die Vorschriften über das
 Dienstverhältnis des Personals, das nicht dem BtG unterstellt ist. Das EFD bezeichnet jene Dienstverhältnisse, für welche die Vorschriften ohne seine Genehmigung
 erlassen werden können.
 
-120
+122
 
 Eingefügt durch Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
-121 SR 170.32
-122 SR 831.40
-123 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+123 SR 170.32
+124 SR 831.40
+125 Fassung gemäss Ziff. I der V vom 18. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
 5079).
 
 36
@@ -2529,9 +2524,9 @@ Art. 98
 
 Aufhebung bisherigen Rechts
 
-Die Beamtenordnung (2) vom 10. November 1959124 wird aufgehoben.
+Die Beamtenordnung (2) vom 10. November 1959126 wird aufgehoben.
 
-124
+126
 
 [AS 1959 1147, 1962 284 1232, 1964 602, 1968 119 1662, 1971 81, 1973 141, 1974 3,
 1980 24, 1982 941, 1984 398 1286, 1986 195 2093, 1987 952, 1988 16, 1989 15 1219,
@@ -2552,7 +2547,7 @@ sich vor dem 1. Januar 1984 ereignet haben, oder für Berufskrankheiten, die vor
 Art. 100 Inkrafttreten
 Diese Verordnung tritt am 1. April 1993 in Kraft.
 
-Schlussbestimmungen vom 20. Dezember 1999125
+Schlussbestimmungen vom 20. Dezember 1999127
 Abweichende Regelungen im Lohnbereich für das Jahr 2000
 1 Die Post ist ermächtigt, in ihrem Bereich den Teuerungsausgleich, die Kürzung der
 
@@ -2563,7 +2558,7 @@ auf Grund des Verhandlungsergebnisses mit den Personalverbänden selber zu regel
 Die vor dem 1. Juni 2000 gültigen Ansätze für die Vergütung für Sonntagsdienst
 bleiben unverändert.
 
-125
+127
 
 38
 
