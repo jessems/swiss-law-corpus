@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)"
 short: "OSCPT"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040401-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et télécommunication
 780.11
 
 (OSCPT)
-du 31 octobre 2001 (Etat le 23 mars 2004)
+du 31 octobre 2001 (Etat le 20 avril 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 17 de la loi fédérale du 6 octobre 2000 sur la surveillance de la
@@ -301,7 +301,7 @@ instructions du service pour les questions de sécurité des données liées à 
 4
 
 RS 235.11
-[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l'O du 26 sept. 2003
+[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
 (RS 172.010.58)
 
 Postes et télécommunications - O
@@ -1040,35 +1040,7 @@ Art. 30
 
 Emoluments et indemnités
 
-1 Les émoluments facturés aux autorités ayant ordonné une surveillance et les parts
-
-des émoluments qui sont versées aux fournisseurs de service postaux ou de télécommunication à titre d’indemnités pour les frais occasionnés, sont fixés en annexe.
-2 Les émoluments comprennent:
-
-a.
-
-les émoluments portant sur les prestations administratives du service pour
-l’exécution de la surveillance (constitution du dossier);
-
-b.
-
-les émoluments forfaitaires perçus pour certaines prestations;
-
-c.
-
-les émoluments proportionnels au temps de travail perçus pour les prestations accomplies durant les heures de service;
-
-d.
-
-les émoluments supplémentaires perçus pour les prestations qui doivent être
-accomplies hors des heures de service.
-
-15
-
-780.11
-
-Mesures de surveillance
-
+1 et 2 ...6
 3 Les autorités qui ordonnent une surveillance peuvent demander au service de leur
 
 communiquer le montant prévisible des émoluments exigibles pour la surveillance
@@ -1083,6 +1055,17 @@ prestations fournies à l’autorité ayant ordonné la surveillance.
 2 Les fournisseurs de services postaux ou de télécommunication font parvenir au
 
 service leurs décomptes deux mois au plus tard après la levée de la surveillance.
+6
+
+Abrogés par l'art. 7 de l'O du 7 avril 2004 sur les émoluments et les indemnités en matière
+de surveillance de la correspondance par poste et télécommunication (RS 780.115.1).
+
+15
+
+780.11
+
+Mesures de surveillance
+
 Art. 32
 
 Voies de droit
@@ -1121,17 +1104,12 @@ au besoin, les indications techniques supplémentaires visées à l’art. 15, a
 
 e.
 
-...6
+...7
 
 1bis Le service règle dans des directives les détails techniques et administratifs rela-
 
-tifs à la mise en œuvre de chaque type de surveillance.7
+tifs à la mise en œuvre de chaque type de surveillance.8
 2 Il fixe la forme et le contenu des formulaires suivants:
-
-6
-7
-
-16
 
 a.
 
@@ -1147,12 +1125,6 @@ c.
 
 les formulaires que les autorités mentionnées à l’art. 14, al. 2, LSCPT doivent utiliser pour demander au service les renseignements visés aux art. 22 et
 27.
-Abrogée par le ch. I de l'O du 12 mars 2004 (RO 2004 1431).
-Introduit par le ch. I de l'O du 12 mars 2004 (RO 2004 1431).
-
-Postes et télécommunications - O
-
-780.11
 
 3 Lorsqu’il édicte les instructions techniques visées à l’al. 1, let. e, le département
 
@@ -1162,12 +1134,27 @@ Art. 34
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1997 sur le service de surveillance de la correspondance postale et des télécommunications8 est abrogée.
+L’ordonnance du 1er décembre 1997 sur le service de surveillance de la correspondance postale et des télécommunications9 est abrogée.
+
+7
+8
+9
+
+16
+
+Abrogée par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
+Introduit par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
+[RO 1997 3022]
+
+Postes et télécommunications - O
+
 Art. 35
+
+780.11
 
 Modification du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur les services de télécommunication9 est modifiée comme suit:
+L’ordonnance du 6 octobre 1997 sur les services de télécommunication10 est modifiée comme suit:
 Art. 50, al. 1
 ...
 Art. 36
@@ -1197,149 +1184,46 @@ département peut augmenter de manière appropriée la part des émoluments des
 fournisseurs qui appliquent déjà les nouvelles exigences entre le 1er avril 2003 et le
 1er avril 2004; les frais supplémentaires ne sont pas répercutés sur les autorités ayant
 ordonné la surveillance. Il peut convenir avec un fournisseur de reporter la transmission des données selon les nouvelles exigences. Ce report dépend des capacités
-
-8
-9
-
-[RO 1997 3022]
-[RO 1997 2833, 2000 1044. RO 2001 2759 art. 83]
-
-17
-
-780.11
-
-Mesures de surveillance
-
 techniques du fournisseur; les nouvelles exigences doivent être satisfaites au plus
-tard au moment où les centres régionaux sont supprimés.10
+tard au moment où les centres régionaux sont supprimés.11
 5 Dès le 1er avril 2003, les fournisseurs d’accès à Internet transmettent au service les
 
 données recueillies lors de chaque surveillance. Auparavant, ils sont tenus de fournir
 les renseignements visés à l’art. 14 LSCPT et de transmettre les données relatives au
 trafic dont ils sont en possession.
-6 L’ordonnance du DETEC du 21 juin 2000 sur les émoluments et les indemnités en
-matière de surveillance de la correspondance postale et des télécommunications11
-reste applicable aux surveillances visées à l’al. 2.
+6 ...12
 
+10
+11
+12
+
+[RO 1997 2833, 2000 1044. RO 2001 2759 art. 83]
+Nouvelle teneur selon le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
+Abrogé par l'art. 7 de l'O du 7 avril 2004 sur les émoluments et les indemnités en matière
+de surveillance de la correspondance par poste et télécommunication (RS 780.115.1).
+
+17
+
+780.11
 Art. 37
+
+Mesures de surveillance
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-10
-11
-
 18
-
-Nouvelle teneur selon le ch. I de l'O du 12 mars 2004 (RO 2004 1431).
-RS 780.115.1
-
-780.11
 
 Postes et télécommunications - O
 
-Annexe
-(art. 30, al. 1)
+780.11
+Annexe13
 
-Surveillance des accès à Internet: émoluments et indemnités
-Emoluments
-en francs
+13
 
-Tâches
-administratives
-
-Surveillance
-
-la constitution d’un dossier par le service est
-facturée de la manière suivante:
-surveillance en temps réel
-information rétroactive
-renseignements sur les usagers d’Internet
-connexion et déconnexion du dispositif de
-surveillance, par cas
-exécution de la surveillance indépendamment
-de la quantité, forfait par jour et par case
-postale électronique
-connexion et déconnexion du dispositif de
-surveillance, par cas
-exécution de la surveillance indépendamment
-de la quantité, forfait par jour et par case
-postale électronique
-
-Indemnités
-en francs
-
-200
-100
-50
-
-500
-
-350
-
-80
-
-60
-
-500
-
-350
-
-240
-
-200
-
-connexion et déconnexion du dispositif de
-surveillance, par cas
-
-400
-
-300
-
-mise à disposition des données, par case
-postale électronique et par jour (forfait indépendant du nombre de paramètres demandés)
-
-60
-
-40
-
-Surveillance rétroactive de la correspondance par
-e-mails
-art. 24, let. h
-
-de un jour à six mois
-
-750
-
-750
-
-Information rétroactive sur les connexions à Internet
-(login)
-art. 24, let. f et g
-
-de un jour à six mois
-
-250
-
-250
-
-60
-
-40
-
-art. 24, let. a
-art. 24, let. d
-
-Paramètres de
-communication
-actuels
-art. 24, let. b et e
-
-Renseignements sur par demande
-les usagers
-d’Internet
-Art. 27
+Abrogée par l'art. 7 de l'O du 7 avril 2004 sur les émoluments et les indemnités en matière
+de surveillance de la correspondance par poste et télécommunication (RS 780.115.1).
 
 19
 
