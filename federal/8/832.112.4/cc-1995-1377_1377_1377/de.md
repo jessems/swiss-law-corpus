@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377"
 title: "Verordnung vom 12. April 1995 über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK)"
 short: "VPVK"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ format: "pdf"
 Verordnung
 über die Beiträge des Bundes
 zur Prämienverbilligung in der Krankenversicherung
-vom 12. April 1995 (Stand am 23. Januar 2001)
+(VPVK)1
+vom 12. April 1995 (Stand am 25. September 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 66 und 96 des Bundesgesetzes über die Krankenversicherung
-(Gesetz)1,
+(Gesetz)2,
 verordnet:
 
 Art. 1
@@ -37,7 +38,7 @@ samten Bundesbeitrages aufgrund des Verteilungsschlüssels nach Artikel 3.
 2 Die von den Kantonen aus eigenen Mitteln zu erbringenden Beiträge werden auf-
 
 grund der Höchstbeträge nach Absatz 1 festgesetzt.
-Art. 32
+Art. 33
 
 Verteilungsschlüssel
 
@@ -50,34 +51,31 @@ Index der Finanzkraft des Kantons [IFK];
 
 b.
 
-Index der durchschnittlichen Prämien der obligatorischen Krankenpflegeversicherung (Prämienindex) des Kantons [P];
+...4
 
 c.
 
 mittlere Wohnbevölkerung des Kantons in Tausend [Bev];
 
-d.
-
-gesamter Bundesbeitrag in Millionen Franken [B], davon
-65 Prozent für die Verteilung nach Finanzkraft [B(FK)] und
-35 Prozent für die Verteilung nach Prämienindex [B(P)];
-
+d.5 gesamter Bundesbeitrag in Millionen Franken (B);
 e.
 
 gesamter Kantonsbeitrag in Millionen Franken [K];
 
-f.
-
-Korrekturfaktor [a], um den sich verändernden Verhältnissen zwischen dem
-nach Finanzkraft zu verteilenden gesamten Bundes- und Kantonsbeitrag
-Rechnung zu tragen [a = 2 * K/B (FK)];
-
 AS 1995 1377
 1
-SR 832.10
+Abkürzung eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2314).
 2
-Fassung gemäss Ziff. I der V vom 17. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-1978).
+SR 832.10
+3
+Fassung gemäss Ziff. I der V vom 17. Juni 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 1978).
+4
+Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 2314).
+5
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2314).
 
 1
 
@@ -85,36 +83,29 @@ Fassung gemäss Ziff. I der V vom 17. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 
 
 Krankenversicherung
 
+f.
+
+Korrekturfaktor [a], um den sich verändernden Verhältnissen zwischen dem
+nach Finanzkraft zu verteilenden gesamten Bundes- und Kantonsbeitrag
+Rechnung zu tragen [a = 2 * K/B (FK)];
+
 g.
 
 durchschnittlicher schweizerischer Pro-Kopf-Beitrag von Bund und Kantonen nach Finanzkraft [D];
 
-h.
+h.6 Konstante, die für die Berechnung der Anteile jeweils so festgelegt wird,
+dass die resultierende Summe der Anteile aller Kantone genau dem zu verteilenden Bundesbeitrag entspricht (k).
+2 Der gesamte Bundesbeitrag (B) wird nach dem folgenden Schlüssel unter die Kan-
 
-Konstanten, die für die Berechnung der Anteile jeweils so festgelegt werden,
-dass die resultierende Summe der Anteile aller Kantone genau dem zu verteilenden Bundesbeitrag entspricht [k,f].
-
-2 Der
-
-gesamte Bundesbeitrag [B] wird nach dem folgenden Schlüssel unter die
-Kantone verteilt:
-a.
-
-Anteil je Kanton an B (P) in Fr. = (0.8 * (P-100) + 100) * Bev * B (P)*f;
-
-b.
-
-Anteil je Kanton an B (FK) in Fr. = 2,71828
-(FK) * Bev * k.
-
-(a * IFK * – 0.00503) * B
-
+tone verteilt:
+Anteil je Kanton an B (FK) in Fr. = 2,71828 (a * IFK * – 0.00503) * B (FK)
+* Bev * k.7
 3 Die Kantone ergänzen die Bundesbeiträge aus eigenen Mitteln mindestens in dem
 
 Masse, bis die Pro-Kopf-Beiträge von Bund und Kantonen [D] in jedem Kanton die
 gleiche Höhe erreichen, nach folgender Formel:
 Komplementärleistung des Kantons = (D * Bev * 1000) – Anteil des Kantons an B (FK).
-Art. 43
+Art. 48
 
 Berechnungsgrundlagen
 
@@ -123,11 +114,9 @@ Berechnungsgrundlagen
 die mittlere Wohnbevölkerung massgebend.
 2 Die Finanzkraft der Kantone ergibt sich aus den Indexzahlen für die entsprechen-
 
-den Jahre, wie sie nach den Artikeln 2–4 des Bundesgesetzes vom 19. Juni 19594
+den Jahre, wie sie nach den Artikeln 2–4 des Bundesgesetzes vom 19. Juni 19599
 über den Finanzausgleich unter den Kantonen ermittelt worden ist.
-3 Der Prämienindex in den Kantonen ergibt sich aus den kantonalen Durchschnittsprämien. Diese werden aus dem gewogenen Mittel der Prämien von Versicherern
-ermittelt, die zusammen in der Regel mindestens zwei Drittel der Versicherten pro
-Kanton umfassen. Massgebend ist jeweils die höchste Prämie pro Kanton und Versicherer für Erwachsene.
+3 ...10
 4 Das Bundesamt für Sozialversicherung (BSV) veröffentlicht in Zusammenarbeit
 
 mit der Eidgenössischen Finanzverwaltung jeweils im April die Höchst- bzw. Mindestbeträge der Bundes- bzw. Kantonsbeiträge für das folgende Jahr. In den Jahren,
@@ -140,22 +129,30 @@ Antrag auf Bundesbeiträge
 1 Die Kantone haben dem BSV jeweils bis zum 31. Januar eine Aufstellung der für
 
 das laufende Jahr vorgesehenen Verbilligungsbeiträge auf dem dafür bestimmten
-Formular einzureichen. Sie geben dem BSV die kantonalrechtlichen Bestimmungen
-bekannt, nach denen diese Beiträge ausgerichtet werden.
 
-3
-4
+6
+7
+8
+9
+10
 
 2
 
-Fassung gemäss Ziff. I der V vom 17. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-1978).
+Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2314).
+Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1508).
+Fassung gemäss Ziff. I der V vom 17. Juni 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 1978).
 SR 613.1
+Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 2314).
 
 Beiträge des Bundes zur Prämienverbilligung
 
 832.112.4
 
+Formular einzureichen. Sie geben dem BSV die kantonalrechtlichen Bestimmungen
+bekannt, nach denen diese Beiträge ausgerichtet werden.
 2 Kantone, welche die von ihnen zu übernehmenden Beiträge nach Artikel 66 Ab-
 
 satz 5 des Gesetzes kürzen, haben dem BSV den entsprechenden Prozentsatz der
@@ -191,7 +188,7 @@ Formular, welches insbesondere Angaben bezüglich Anzahl, Geschlecht, Alter, Ein
 
 Gemeinden überlassen, haben die Abrechnungen der Gemeinden zu überprüfen und
 zuhanden des BSV nach dessen Weisungen zusammenzufassen.
-Art. 7a5
+Art. 7a11
 
 Übertrag von Differenzbeträgen
 
@@ -210,8 +207,7 @@ Kontrolle
 1 Mit der Abrechnung ist ein Revisionsbericht einzureichen, der Auskunft gibt über
 
 den Zeitpunkt und den Umfang der vorgenommenen Revision, die gemachten Feststellungen und die daraus zu ziehenden Schlüsse. Das BSV kann von den Revisionsstellen ergänzende Berichte verlangen.
-
-5
+11
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 2000 (AS 2001 141).
 
@@ -223,19 +219,18 @@ Krankenversicherung
 
 2 Das BSV prüft im Sinne des Artikels 25 des Subventionsgesetzes vom 5. Oktober
 
-19906, ob die Bundesbeiträge gesetzeskonform verwendet werden.
-3 Die
-
-Kantone haben dem BSV nach Artikel 11 des Subventionsgesetzes vom
+199012, ob die Bundesbeiträge gesetzeskonform verwendet werden.
+3 Die Kantone haben dem BSV nach Artikel 11 des Subventionsgesetzes vom
 5. Oktober 1990 alle erforderlichen Auskünfte zu erteilen und ihm auch Einsicht in
 die Akten und den Zutritt an Ort und Stelle zu gewähren.
+
 Art. 9
 
 Rückerstattung, Kürzung und Aufschub von Beitragszahlungen
 
 1 Zu Unrecht ausbezahlte Beiträge sind nach den Artikeln 28 und 30 des Subventi-
 
-onsgesetzes vom 5. Oktober 19907 zurückzuerstatten.
+onsgesetzes vom 5. Oktober 199013 zurückzuerstatten.
 2 Ist eine Abrechnung unvollständig oder fehlerhaft oder wurden die Vorschriften
 
 des Gesetzes oder dieser Verordnung oder der darauf gestützten Weisungen nicht
@@ -252,14 +247,14 @@ Art. 11
 
 Schlussbestimmungen
 
-1 Die Verordnung vom 31. August 19928 über Beiträge an die Kantone zur Verbilli-
+1 Die Verordnung vom 31. August 199214 über Beiträge an die Kantone zur Verbil-
 
-gung der Prämien in der Krankenversicherung wird aufgehoben.
+ligung der Prämien in der Krankenversicherung wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-6
-7
-8
+12
+13
+14
 
 4
 
