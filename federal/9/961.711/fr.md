@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620"
 title: "Ordonnance du 8 septembre 1993 sur l'assurance directe autre que l'assurance sur la vie (Ordonnance sur l'assurance dommages, OAD)"
 short: "OAD"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2620_2620_2620-20010401-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2620_2620_2620/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2620_2620_2620-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,15 +17,19 @@ sur la vie
 961.711
 
 (Ordonnance sur l’assurance dommages, OAD)
-du 8 septembre 1993 (Etat le 8 mai 2001)
+du 8 septembre 1993 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
-vu l’art. 31, al. 1, de la loi du 20 mars 19921 sur l’assurance dommages;
+vu l’art. 31, al. 1, de la loi du 20 mars 1992 sur l’assurance dommages1;
 vu l’art. 9, al. 2, de la loi du 23 juin 1978 sur la surveillance des assurances2,
 arrête:
 
-Chapitre premier: Conditions de l’activité
-Section 1: Etendue de l’agrément
+Chapitre 1
+Section 1
+
+Conditions de l’activité
+Etendue de l’agrément
+
 Art. 1
 1
 
@@ -33,10 +37,10 @@ Le Département fédéral de justice et police (département) accorde l’agrém
 une ou plusieurs branches d’assurance mentionnées à l’annexe 1.
 
 2
+
 Une institution d’assurance, qui est autorisée à exercer son activité dans certaines
 branches d’assurance, peut également couvrir des risques qui relèvent d’une autre
 branche sans agrément particulier, dans la mesure où ces risques:
-
 a.
 
 sont liés au risque principal;
@@ -52,12 +56,16 @@ sont garantis par le même contrat que le risque principal.
 3
 
 Toutefois, les risques compris dans les branches d’assurance 14, 15 et 17 ne peuvent être considérés comme risques accessoires d’autres branches d’assurance.
+
 4
+
 Néanmoins, le risque compris dans la branche d’assurance 17 peut être considéré
-comme risque accessoire de la branche d’assurance 18 si les conditions du 2e alinéa
-sont remplies.
+comme risque accessoire de la branche d’assurance 18 si les conditions de l’al. 2 sont
+remplies.
+
 5
-Si les conditions de l'al. 2 sont remplies, la branche d’assurance 17 peut également
+
+Si les conditions de l’al. 2 sont remplies, la branche d’assurance 17 peut également
 être considérée comme risque accessoire lorsqu’elle concerne des litiges ou des risques qui résultent de l’utilisation de navires de mer ou qui sont en rapport avec cette
 utilisation.
 
@@ -73,7 +81,10 @@ RS 961.01
 
 Assurance privée
 
-Section 2: Institutions d’assurance suisses
+Section 2
+
+Institutions d’assurance suisses3
+
 Art. 2
 
 Capital minimum
@@ -98,76 +109,133 @@ de 0,6 à 2 millions de francs pour les branches d’assurance 17 et 18.
 Lorsque l’activité d’une institution d’assurance s’étend à plusieurs branches ou à
 plusieurs risques, n’est pris en considération pour la fixation du capital minimum à
 verser que la branche ou le risque exigeant le montant le plus élevé.
-Art. 3
+Art. 34
 
-Calcul de la marge de solvabilité
+Calcul de la marge de solvabilité exigée
 
-1
+1 La marge de solvabilité exigée est calculée à partir des primes annuelles brutes (in-
 
-La marge de solvabilité se calcule soit d’après les recettes annuelles de primes (indice des primes selon l’art. 4), soit d’après la charge moyenne des sinistres des trois
-derniers exercices (indice des sinistres selon l’art. 5). Le plus élevé des deux résultats
-est déterminant.
-2
-Lorsqu’une institution d’assurance ne couvre essentiellement que les risques de
-crédit, de tempête, de grêle ou de gel, la charge moyenne des sinistres se calcule sur
-les sept derniers exercices.
+dice des primes visé à l’art. 4) ou de la charge moyenne des sinistres pour les trois
+derniers exercices (indice des sinistres visé à l’art. 5), le plus élevé des deux montants étant déterminant.
+2 Lorsqu’une institution d’assurance ne couvre essentiellement que les risques de
 
-Art. 4
+crédit, de tempête, de grêle ou de gel, la charge moyenne des sinistres est calculée
+sur les sept derniers exercices.
+Art. 45
 
 Indice des primes
 
-1
+1 L’indice des primes est calculé sur la base des primes brutes émises et des primes
 
-Pour calculer l’indice des primes, on part du total des recettes de primes et des recettes accessoires perçues dans les affaires d’assurance directe et de réassurance du
-dernier exercice; sont déduits de ce montant les primes annulées lors de cet exercice,
-ainsi que les impôts et taxes afférant aux recettes de primes.
-2
+brutes acquises, le plus élevé des deux montants étant déterminant.
+2 Si les primes des branches 11, 12 et 13 ne peuvent pas être déterminées de manière
 
-Du résultat ainsi obtenu, on calcule et additionne 18 pour cent sur les premiers
-20 millions de francs et 16 pour cent sur le montant qui excède ce chiffre.
+précise, elles pourront l’être par des méthodes statistiques, moyennant l’accord de
+l’autorité de surveillance. Ces primes pour les branches 11, 12 et 13 sont dans tous
+les cas majorées de 50 %.
+3 L’indice des primes est obtenu comme suit:
+
+a.
 
 3
-
-L’indice des primes est obtenu en multipliant cette dernière somme par le rapport
-existant, pour le dernier exercice, entre le montant des sinistres demeurant à charge
-de l’institution d’assurance, après déduction des sinistres réassurés, et le montant
-brut des sinistres; ce rapport ne peut en aucun cas être inférieur à 0,5.
-Art. 5
-1
-
-Indice des sinistres
-
-L’indice des sinistres se calcule sur la base du total des prestations résultant des activités d’assurance directe et de réassurance versées pendant la période de référence
-visée à l’art. 3, augmenté des réserves pour sinistres en cours à la fin du dernier exercice annuel dans ces deux activités; de cette somme on déduit le montant des recours
-encaissés pendant la période de référence, ainsi que les réserves pour sinistres en
-cours en matière d’assurance directe et de réassurance au commencement de
-l’exercice précédant de deux ans le dernier exercice annuel inventorié.
+4
+5
 
 2
+
+du total des primes brutes perçues dans le cadre des affaires directes et des
+affaires de réassurance au cours du dernier exercice, accessoires compris, on
+déduit les primes annulées et les impôts et taxes afférant directement aux
+primes;
+
+Voir aussi les disp. trans. mod. 26.11.2003, avant l’annexe 1.
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
 
 Assurance dommages – O
 
 961.711
 
-2
+b.
 
-De la moyenne annuelle du montant ainsi obtenu, on calcule et additionne 26 pour
-cent sur les premiers 14 millions de francs et 23 pour cent sur le montant qui excède
-ce chiffre.
+au montant ainsi obtenu on ajoute 18 % d’une première tranche de
+80 millions de francs et 16 % de la tranche qui excède ce chiffre. Le résultat
+constitue le résultat intermédiaire;
+
+c.
+
+on multiplie ensuite ce résultat intermédiaire par le rapport existant, pour
+les trois derniers exercices, entre le montant des sinistres demeurant à la
+charge de l’institution d’assurance, après déduction des sinistres réassurés,
+et le montant brut des sinistres. Ce rapport ne peut en aucun cas être inférieur
+à 0,5.
+
+Art. 56
+
+Indice des sinistres
+
+1 L’indice des sinistres est calculé sur la base des sinistres payés au titre des affaires
+
+directes et des affaires de réassurance au cours des périodes visées à l’art. 3, augmentés des provisions pour sinistres en cours constituées à la fin du dernier exercice
+dans ces deux activités.
+2 Si les sinistres, provisions ou recours des branches 11, 12 et 13 ne peuvent pas être
+
+déterminés de manière précise, ils pourront l’être par des méthodes statistiques,
+moyennant l’accord de l’autorité de surveillance. Ces sinistres, provisions et recours
+pour les branches 11, 12 et 13 sont dans tous les cas majorés de 50 %.
+3 L’indice des sinistres est obtenu comme suit:
+
+6
+
+a.
+
+du montant final visé à l’al. 1 on déduit le montant des recours encaissés au
+cours des périodes visées à l’art. 3, ainsi que les provisions pour sinistres en
+cours constituées au début de l’exercice précédant de deux ans le dernier
+exercice inventorié, tant pour les affaires directes que pour les acceptations
+en réassurance. Si la période de référence visée à l’art. 3 est de sept ans, le
+montant à déduire sera celui des provisions pour sinistres en cours constituées au début de l’exercice précédant de six ans le dernier exercice inventorié;
+
+b.
+
+à la moyenne annuelle du montant ainsi obtenu on ajoute 26 % d’une première tranche de 56 millions de francs et 23 % de la tranche qui excède ce
+chiffre. Le résultat constitue le résultat intermédiaire;
+
+c.
+
+on multiplie ensuite ce résultat intermédiaire par le rapport existant, pour
+les trois derniers exercices, entre le montant des sinistres demeurant à la
+charge de l’institution d’assurance, après déduction des sinistres réassurés,
+et le montant brut des sinistres. Ce rapport ne peut en aucun cas être inférieur
+à 0,5.
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
 
 3
 
-L’indice des sinistres est obtenu en multipliant cette dernière somme par le rapport
-existant, pour le dernier exercice, entre le montant des sinistres demeurant à charge
-de l’institution d’assurance, après déduction des sinistres réassurés, et le montant
-brut des sinistres; ce rapport ne peut en aucun cas être inférieur à 0,5.
+961.711
+Art. 5a7
+
+Assurance privée
+
+Cas où la marge de solvabilité exigée est inférieure à celle de
+l’exercice précédent
+
+Si les calculs des art. 3 à 5 donnent une marge de solvabilité exigée inférieure à celle
+de l’exercice précédent, la marge de solvabilité désormais exigée sera au moins égale
+à celle de l’exercice précédent, multipliée par le rapport entre les provisions pour
+sinistres en cours à la fin du dernier exercice et les provisions pour sinistres en cours
+au début du dernier exercice. Dans ces calculs, les provisions sont calculées déduction faite de la réassurance, le ratio ne pouvant cependant jamais être supérieur à 1.
 Art. 6
 
 Assurance en cas de maladie
 
-Les pourcentages des art. 4, al. 2, et 5, al. 2, sont réduits à un tiers en ce qui concerne
-l’assurance-maladie gérée suivant une technique apparentée à celle de l’assurance
-sur la vie, dans la mesure où:
+Les pourcentages des art. 4, al. 2, et 5, al. 2,8 sont réduits à un tiers en ce qui
+concerne l’assurance-maladie gérée suivant une technique apparentée à celle de
+l’assurance sur la vie, dans la mesure où:
 a.
 
 les primes perçues sont calculées sur la base de tables de morbidité selon les
@@ -188,8 +256,7 @@ l’assureur ne peut dénoncer le contrat qu’avant l’échéance de la troisi
 
 e.
 
-le contrat prévoit la possibilité d’augmenter les primes ou de réduire les
-prestations, même pour les contrats en cours.
+le contrat prévoit la possibilité d’augmenter les primes ou de réduire les prestations, même pour les contrats en cours.
 
 Art. 7
 
@@ -198,204 +265,117 @@ Assistance touristique
 Pour la branche d’assurance 18, la somme des prestations d’assurance déterminante
 pour le calcul de l’indice des sinistres est le coût, pour l’entreprise, de l’intervention
 d’assistance effectuée.
-Art. 8
+Art. 89
 
 Fonds de garantie et fonds de garantie minimum
 
-1
+1 Le fonds de garantie est égal au tiers de la marge de solvabilité exigée.
+2 Il ne peut être inférieur à 3,2 millions de francs. Toutefois, s’il s’agit de risques
 
-Le fonds de garantie est égal au tiers de la marge de solvabilité.
+compris dans l’une des branches 10 à 15, il ne pourra être inférieur à 4,8 millions de
+francs.
+3 Lorsque l’activité d’une institution d’assurance s’étend à plusieurs branches ou à
 
-2
+plusieurs risques, n’est pris en considération que la branche ou le risque exigeant le
+montant le plus élevé.
+7
+8
+9
 
-Toutefois, le fonds de garantie ne peut être inférieur à:
-a.
+4
 
-2 800 000 francs si l’institution d’assurance assure les risques ou une partie
-des risques compris dans la branche d’assurance 14 et que le montant annuel
-des primes émises dans cette branche pour chacun des trois derniers exercices ait dépassé 5 millions de francs ou quatre pour cent du montant global
-des primes émises par l’institution d’assurance;
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
+Actuellement "des art. 4 al. 3 let. b et 5 al. 3 let. b".
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
 
-b.
+Assurance dommages – O
 
-800 000 francs si l’institution d’assurance assure les risques ou une partie
-des risques compris dans l’une des branches d’assurance 10 à 14, dans la
-mesure où les conditions énoncées à la lettre a ne sont pas remplies, ou dans
-la branche 15;
-
-c.
-
-600 000 francs si l’institution d’assurance assure les risques ou une partie
-des risques compris dans l’une des branches d’assurance 1 à 8, 16 ou 18;
-3
+Art. 8a10
 
 961.711
 
-d.
+Adaptation des montants
 
-Assurance privée
+1 Les montants visés aux art. 4, al. 3, let. b, 5, al. 3, let. b, et 8, al. 2, sont adaptés à
 
-400 000 francs si l’institution d’assurance assure les risques ou une partie
-des risques compris dans la branche d’assurance 9 ou 17.
+l’augmentation de l’indice suisse des prix à la consommation au début de l’année
+suivante si cet indice a augmenté de 5 % ou plus depuis la dernière adaptation .
+2 Ils sont augmentés du pourcentage de variation de l’indice suisse des prix à la
 
-3
-Lorsque l’activité d’une institution d’assurance s’étend à plusieurs branches ou à
-plusieurs risques, n’est pris en considération que la branche ou le risque exigeant le
-montant le plus élevé.
-4
+consommation et arrondis au multiple de 100 000 francs supérieur.
+3 L’autorité de surveillance fait procéder à l’adaptation des montants.
 
-Lorsqu’une institution d’assurance doit porter son fonds de garantie à 2 800 000
-francs en vertu de la lettre a de l'al. 2, les délais suivants lui sont accordés:
-a.
+Art. 911
 
-trois ans pour porter le fonds à 2 000 000 de francs;
+Marge de solvabilité disponible; dispositions générales
 
-b.
+1 Les institutions d’assurance sont tenues de détenir en permanence une marge de
 
-cinq ans pour porter le fonds à 2 400 000 francs;
+solvabilité disponible qui sera, en fonction de l’ensemble de leurs activités, au moins
+égale aux montants visés aux art. 3 à 7.
+2 La marge de solvabilité disponible comprend les fonds propres de l’institution
 
-c.
-
-sept ans pour porter le fonds à 2 800 000 francs.
-
-5
-
-Les délais mentionnés à l'al. 4 courent dès que les conditions mentionnées à la let. a
-de l'al. 2 sont remplies.
-Art. 93
-
-Fonds propres pouvant être pris en compte; dispositions générales
-
-1
-
-Les fonds propres pouvant être pris en compte pour la couverture de la marge de
-solvabilité sont en particulier:
+d’assurance, déduction faite des éléments incorporels, des actions propres qu’elle
+détient directement et du report de pertes. Les fonds propres pouvant être pris en
+compte sont en particulier:
 a.
 
 le capital versé;
 
 b.
 
-la moitié de la partie non versée du capital, à condition que la partie versée
-atteigne 25 % du montant nominal du capital;
+un éventuel capital de bons de participation;
 
 c.
 
-un éventuel capital de bons de participation;
+les réserves légales, statutaires et libres;
 
 d.
 
-les réserves légales, statutaires et libres;
+le fonds d’organisation;
 
 e.
 
-le fonds d’organisation;
+le report de bénéfices, déduction faite des dividendes à verser.
 
-f.
+3 Sur demande justifiée de l’institution d’assurance, l’autorité de surveillance peut
 
-le report de bénéfices;
+autoriser la prise en compte comme fonds propres des éléments suivants:
 
-g.
+10
+11
+
+a.
+
+la moitié de la partie non versée du capital, à condition que la partie versée
+atteigne 25 % du montant nominal du capital, jusqu’à concurrence de 50 %
+du montant le plus bas de la marge de solvabilité disponible ou de la marge
+de solvabilité exigée;
+
+b.
+
+pour les sociétés coopératives, la moitié des versements supplémentaires qui
+peuvent être exigés des sociétaires au cours d’un exercice annuel, mais au
+maximum 50 % du montant le plus bas de la marge de solvabilité disponible
+ou de la marge de solvabilité exigée;
+
+c.
 
 les réserves constituées pour des engagements et des pertes ultérieurs qui,
 manifestement, ne se rapportent pas à une seule affaire déterminée;
 
-h.
+d.
 
-pour les papiers-valeurs, le montant résultant de la valeur boursière après déduction de la valeur au bilan; la preuve de la différence doit être fournie à
-l’OFAP;
+les plus-values latentes nettes provenant de la sous-évaluation d’éléments
+d’actif et n’ayant pas de caractère exceptionnel. Toutefois, au moins 50 % de
+la marge de solvabilité exigée doivent être couverts par d’autres fonds propres;
 
-i.
-
-pour les sociétés coopératives, la moitié des versements supplémentaires qui
-peuvent être exigés des sociétaires au cours d’un exercice annuel, mais au
-maximum 50 % de la marge de solvabilité;
-
-j.
-
-les actions préférentielles cumulatives et les emprunts subordonnés, pour
-autant que les conditions de l’art. 9a, al. 1 et 2, soient remplies;
-
-k.
-
-les titres à durée indéterminée et autres instruments, pour autant que les conditions de l’art. 9a, al. 3, soient remplies.
-
-2
-Lorsqu’il s’agit de mutuelles, le fonds initial effectif versé additionné des comptes
-de sociétaires peut être pris en compte à la place du capital versé prévu à l’al. 1, let.
-a, à condition que les statuts contiennent les dispositions suivantes:
-
-3
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001 (RO 2001 1286).
-
-Assurance dommages – O
-
-961.711
-
-a.
-
-des paiements ne peuvent être réalisés à partir de ces comptes en faveur des
-membres que si cela n’a pas pour effet de faire descendre la marge de solvabilité au-dessous du niveau requis ou, après la dissolution de l’institution, si
-toutes les autres dettes de l’institution ont été payées;
-
-b.
-
-l’OFAP est averti au moins un mois à l’avance de tout paiement effectué à
-d’autres fins que la résiliation individuelle de l’affiliation et peut l’interdire
-pendant ce délai;
-
-c.
-
-les dispositions des statuts visées aux let. a et b ne peuvent être modifiées
-qu’avec l’assentiment de l’OFAP.
-
-3
-Sur demande de l’institution d’assurance, l’OFAP peut aussi prendre en compte les
-réserves latentes résultant de la sous-évaluation des actifs si ces réserves n’ont pas un
-caractère exceptionnel et que les autorités de surveillance des Etats membres de la
-Communauté européenne où l’institution d’assurance exerce son activité y consentent.
-
-Art. 9a4
-
-Fonds propres pouvant être pris en compte; dispositions particulières
-
-1
-
-Les actions préférentielles cumulatives et les emprunts subordonnés peuvent être
-pris en compte jusqu’à concurrence de 50 % de la marge de solvabilité ; au maximum 25 % de ces actions et emprunts pris en compte peuvent consister en emprunts
-subordonnés à échéance fixe ou en actions préférentielles cumulatives à durée déterminée. La condition de cette prise en compte est qu’en cas de faillite ou de liquidation de l’institution d’assurance, il existe des accords contraignants aux termes
-desquels les emprunts subordonnés ou les actions préférentielles occupent un rang
-inférieur par rapport aux créances de tous les autres créanciers et ne seront remboursés qu’après règlement de toutes les autres dettes en cours à ce moment.
-2
-
-4
-
-Les emprunts subordonnés sont soumis en outre aux conditions suivantes:
-a.
-
-seuls les fonds effectivement versés sont pris en compte;
-
-b.
-
-l’échéance initiale des emprunts à échéance fixe doit être fixée à cinq ans au
-moins. Au plus tard un an avant l’échéance, l’institution d’assurance soumet
-à l’OFAP, pour approbation, un plan indiquant comment la marge de solvabilité sera maintenue ou amenée au niveau voulu à l’échéance, à moins que
-le montant d’emprunt entrant dans la composition de la marge de solvabilité
-n’ait été progressivement abaissé, et ce, au cours des cinq dernières années
-au moins avant l’échéance. L’OFAP peut autoriser le remboursement anticipé de ces fonds à condition que la demande ait été faite par l’institution
-d’assurance émettrice et que sa marge de solvabilité ne descende pas au-dessous du niveau requis;
-
-c.
-
-les emprunts sans échéance fixe ne sont remboursables que moyennant un
-préavis de cinq ans, à moins qu’ils ne soient plus considérés comme une
-composante de la marge de solvabilité ou que l’accord préalable de l’OFAP
-soit formellement requis pour leur remboursement anticipé. Dans ce dernier
-cas, l’institution d’assurance informe l’OFAP au moins six mois avant la
-Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1286).
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
 
 5
 
@@ -403,47 +383,183 @@ Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1286).
 
 Assurance privée
 
-date de remboursement prévue, en indiquant la marge de solvabilité effective
-et requise avant et après ce remboursement. L’OFAP n’autorise le remboursement que si la marge de solvabilité de l’institution d’assurance ne risque
-pas de descendre au-dessous du niveau requis;
-d.
-
-le contrat de prêt ne doit pas comporter de clause prévoyant un remboursement anticipé dans des circonstances déterminées autres que la liquidation de
-l’institution d’assurance;
-
 e.
 
-le contrat de prêt ne peut être modifié qu’avec l’assentiment de l’OFAP.
+les emprunts subordonnés, pour autant que les conditions de l’art. 9a, al. 1
+à 5, soient remplies;
 
-3
+f.
 
-Les titres à durée indéterminée et autres instruments remplissant les conditions cidessous, y compris les actions préférentielles cumulatives autres que celles mentionnées à l’al. 1, peuvent être pris en compte jusqu’à concurrence de 50 % de la marge
-de solvabilité pour le total de ces titres et des emprunts subordonnés mentionnés aux
-al. 1 et 2:
+les titres à durée indéterminée et autres instruments, pour autant que les conditions de l’art. 9a, al. 6, soient remplies.
+
+4 Pour les institutions d’assurance qui escomptent ou qui réduisent leurs provisions
+
+techniques pour tenir compte du produit de leurs placements, la marge de solvabilité
+disponible sera diminuée de la différence entre les provisions techniques avant escompte ou déduction et les provisions techniques après escompte ou déduction. Cet
+ajustement sera effectué pour tous les risques, à l’exception des risques des branches 1 et 2.
+5 Les fonds propres pouvant être pris en compte pour la couverture du fonds de ga-
+
+rantie minimum sont les fonds propres visés aux al. 2, 4 et, avec l’accord de
+l’autorité de surveillance, les fonds propres visés à l’al. 3, let. c à f.
+Art. 9a12
+
+Marge de solvabilité disponible; dispositions particulières
+
+1 Les emprunts subordonnés peuvent être pris en compte jusqu’à concurrence de
+
+50 % du montant le plus bas de la marge de solvabilité disponible ou de la marge de
+solvabilité exigée; seuls les fonds effectivement versés seront pris en compte. La
+condition de cette prise en compte est qu’en cas de faillite ou de liquidation de
+l’institution d’assurance, il existe des accords contraignants aux termes desquels les
+emprunts subordonnés occupent un rang inférieur par rapport aux créances de tous
+les autres créanciers et ne seront remboursés qu’après règlement de toutes les autres
+dettes en cours à ce moment.
+2 Le contrat de prêt ne doit pas comporter de clause prévoyant un remboursement
+anticipé dans des circonstances déterminées autres que la liquidation de l’institution
+d’assurance. Le contrat de prêt ne peut être modifié qu’avec l’assentiment de
+l’autorité de surveillance.
+3 Les emprunts subordonnés à échéance fixe ne peuvent être pris en compte qu’à
+
+concurrence de 25 % du total des emprunts subordonnés pris en compte.
+4 L’échéance initiale des emprunts subordonnés à échéance fixe doit être fixée à cinq
+
+ans au moins. A moins que le montant de l’emprunt entrant dans la composition de la
+marge de solvabilité disponible n’ait été progressivement abaissé, et ce, au cours des
+cinq dernières années au moins avant l’échéance, l’institution d’assurance soumettra
+au plus tard un an avant l’échéance à l’autorité de surveillance, pour approbation, un
+plan indiquant comment la marge de solvabilité disponible sera maintenue ou amenée au niveau voulu à l’échéance. L’autorité de surveillance pourra autoriser le remboursement anticipé de ces fonds à condition que la demande en ait été faite par
+l’institution d’assurance émettrice et que sa marge de solvabilité disponible ne descende pas au-dessous du niveau requis.
+
+12
+
+6
+
+Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1286). Nouvelle teneur selon le ch. I
+de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4999).
+
+Assurance dommages – O
+
+961.711
+
+5 Les emprunts subordonnés sans échéance fixe ne sont remboursables que moyen-
+
+nant un préavis de cinq ans, à moins qu’ils ne soient plus considérés comme une
+composante de la marge de solvabilité disponible ou que l’accord préalable de
+l’autorité de surveillance soit formellement requis pour leur remboursement anticipé.
+Dans ce dernier cas, l’institution d’assurance informera l’autorité de surveillance au
+moins six mois avant la date de remboursement prévue, en indiquant le montant de la
+marge de solvabilité disponible et de la marge de solvabilité exigée avant et après ce
+remboursement. L’autorité de surveillance n’autorisera le remboursement que si la
+marge de solvabilité disponible de l’institution d’assurance ne risque pas de descendre au-dessous du niveau requis.
+6 Les titres à durée indéterminée et autres instruments peuvent être pris en compte
+
+jusqu’à concurrence de 50 % du montant le plus bas de la marge de solvabilité disponible ou de la marge de solvabilité exigée pour le total de ces titres et instruments
+et des emprunts subordonnés mentionnés aux al. 1 à 5:
 a.
 
-ils ne peuvent pas être remboursés à l’initiative du porteur ou sans l’accord
-préalable de l’OFAP;
+s’ils ne peuvent être remboursés à l’initiative du porteur ou sans l’accord préalable de l’autorité de surveillance;
 
 b.
 
-pour un emprunt, le contrat d’émission donne à l’institution d’assurance la
+si, pour un emprunt, le contrat d’émission donne à l’institution d’assurance la
 possibilité de différer le paiement des intérêts;
 
 c.
 
-les créances du prêteur sur l’institution d’assurance sont entièrement subordonnées à celles de tous les créanciers non subordonnés;
+si les créances du prêteur sur l’institution d’assurance sont entièrement
+subordonnées à celles de tous les créanciers non subordonnés;
 
 d.
 
-les documents régissant l’émission des titres prévoient que les pertes peuvent
-être absorbées grâce à la dette et aux intérêts non versés, sans que cela empêche l’institution d’assurance de poursuivre ses activités;
+si les documents régissant l’émission des titres prévoient que les pertes puissent être absorbées grâce à la dette et aux intérêts non versés, sans que cela
+empêche l’institution d’assurance de poursuivre ses activités; et
 
 e.
 
-il n’est tenu compte que des montants effectivement versés.
+s’il n’est tenu compte que des montants effectivement versés.
+
+Art. 9b13
+
+Contrôle de la marge de solvabilité disponible
+
+1 L’institution d’assurance désigne un organe interne qu’elle charge de contrôler sa
+
+solvabilité. Celui-ci établit à la fin de chaque semestre un rapport et le présente à la
+direction et à l’autorité de surveillance dans un délai de trois mois au plus tard.
+2 Le rapport doit mentionner les fonds propres pris en compte ainsi que chacun des
+
+actifs qui leur sont affectés, avec l’indication de leur valeur. La marge de solvabilité
+exigée est celle qui est calculée au 31 décembre de l’exercice précédent, pour le rapport du premier semestre. La marge de solvabilité exigée est celle qui est calculée au
+31 décembre de l’exercice en cours, pour le rapport du deuxième semestre.
+
+13
+
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
+
+7
+
+961.711
+Art. 9c14
+
+Assurance privée
+
+Mesures préventives
+
+1 Lorsqu’elle juge que les droits des assurés sont menacés, l’autorité de surveillance
+
+prend les mesures préventives appropriées. Elle peut notamment:
+a.
+
+exiger de l’institution d’assurance un programme de rétablissement financier.
+Ce programme devra au moins comporter pour les trois exercices à venir,
+une description détaillée des éléments suivants, ou les justificatifs s’y rapportant:
+1. une estimation prévisionnelle des frais de gestion, notamment des frais
+généraux courants et des commissions,
+2. un plan détaillant les prévisions des recettes et des dépenses, tant pour
+les affaires directes et les acceptations en réassurance que pour les cessions en réassurance,
+3. un bilan prévisionnel,
+4. une estimation des ressources financières devant servir à la couverture
+des engagements et de la marge de solvabilité exigée,
+5. la politique générale de l’institution d’assurance en matière de réassurance;
+
+b.
+
+augmenter la marge de solvabilité exigée de l’institution d’assurance lorsqu’elle peut s’attendre à ce que le minimum de fonds propres requis devienne rapidement insuffisant eu égard à la situation particulière de
+l’institution d’assurance concernée. Le niveau de la nouvelle marge de solvabilité exigée dépendra des éléments du plan de rétablissement financier
+décrits à la let. a;
+
+c.
+
+revoir à la baisse tous les fonds propres admis à constituer la marge de solvabilité disponible selon l’art. 9, notamment si la valeur de marché de ces
+éléments s’est sensiblement modifiée depuis la fin du dernier exercice;
+
+d.
+
+diminuer la réduction, fondée sur la réassurance, de la marge de solvabilité
+conformément aux art. 4, al. 3, let. c, et 5, al. 3, let. c:
+1. si le contenu ou la qualité des contrats de réassurance a subi des
+modifications sensibles depuis le dernier exercice,
+2. si les contrats de réassurance ne prévoient aucun transfert de risques, ou
+un transfert insignifiant.
+
+2 Lorsqu’elle
+
+juge que les droits des assurés sont menacés et qu’elle exige de
+l’institution d’assurance un programme de rétablissement financier, l’autorité de surveillance doit s’abstenir d’attester que celle-ci possède une marge de solvabilité suffisante.
+
+14
+
+8
+
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4999).
+
+Assurance dommages – O
 
 Art. 10
+
+961.711
 
 Fonds d’organisation
 
@@ -451,6 +567,7 @@ Fonds d’organisation
 
 L’OFAP fixe le montant du fonds d’organisation entre 20 et 50 pour cent du capital
 minimum. Il tient compte des conditions d’exploitation de l’institution d’assurance.
+
 2
 
 Le fonds d’organisation doit être constitué par des actifs réalisables à court terme.
@@ -460,17 +577,16 @@ Le fonds d’organisation doit être constitué par des actifs réalisables à c
 Le fonds d’organisation peut être affecté à des fins autres que celles prévues par la
 loi au plus tôt trois ans après avoir été constitué ou reconstitué, et seulement avec
 l’accord de l’OFAP.
+
 4
+
 L’OFAP peut, si une perte s’avère probable pour un exercice, exiger
 l’augmentation du fonds d’organisation ou sa reconstitution.
 
-6
+Section 3
 
-Assurance dommages – O
+Institutions d’assurance de pays tiers
 
-961.711
-
-Section 3: Institutions d’assurance de pays tiers
 Art. 11
 
 Actifs
@@ -489,14 +605,20 @@ Le cautionnement qui doit être constitué par les institutions d’assurance de
 tiers doit correspondre au moins à la moitié des primes encaissées en Suisse au cours
 du dernier exercice, mais au moins au huitième du fonds de garantie minimum visé à
 l’art. 8, al. 2.
+
 2
+
 Cette disposition n’est pas applicable aux branches d’assurance 4, 6 et 7. Pour ces
 branches, le cautionnement se monte au quart des primes encaissées en Suisse au
 cours du dernier exercice, mais au moins au huitième du fonds de garantie minimum
 visé à l’art. 8, al. 2.
 
-Chapitre 2: Fortune liée
-Section 1: Débit
+Chapitre 2
+Section 1
+
+Fortune liée
+Débit
+
 Art. 13
 
 Preuve de la couverture du débit
@@ -510,6 +632,12 @@ L’institution d’assurance doit tenir en permanence un inventaire des biens a
 L’institution d’assurance doit fournir à l’OFAP, dans les trois mois suivant la clôture des comptes, la preuve de la couverture par une liste sur laquelle sont énumérés
 le débit de la fortune liée et chacun des biens qui lui sont affectés, avec l’indication
 de sa valeur. L’OFAP peut en outre exiger cette preuve en tout temps.
+9
+
+961.711
+
+Assurance privée
+
 3
 
 L’OFAP vérifie la couverture du débit en règle générale une fois par année, exhaustivement ou par sondages. A cette occasion, il peut également prendre en considération les résultats d’un contrôle effectué par des organes internes de la société
@@ -520,15 +648,12 @@ Supplément au débit
 
 Le supplément prévu à l’art. 9, al. 1, let. d, de la loi du 20 mars 1992 sur l’assurance
 dommages s’élève à deux pour cent du montant constitué par les let. a à c du même
-al., mais au minimum à 100 000 francs.
+alinéa, mais au minimum à 100 000 francs.
 
-7
+Section 2
 
-961.711
+Constitution
 
-Assurance privée
-
-Section 2: Constitution
 Art. 15
 
 Biens admis
@@ -563,9 +688,7 @@ Limites
 
 Les biens mentionnés à l’art. 15 peuvent être affectés à la fortune liée dans les limites suivantes:
 
-2
-
-8
+10
 
 a.
 
@@ -588,7 +711,13 @@ les papiers-valeurs étrangers visés à l’art. 15, let. c, et les participati
 des entreprises étrangères: 25 pour cent du débit, mais au maximum 5 pour
 cent par entreprise;
 
+Assurance dommages – O
+
 e.
+
+2
+
+961.711
 
 les immeubles sis à l’étranger ainsi que les sociétés étrangères dont le but social vise uniquement l’acquisition et la vente, la location et l’affermage de
 leurs propres immeubles (sociétés immobilières): 5 pour cent du débit.
@@ -596,23 +725,20 @@ leurs propres immeubles (sociétés immobilières): 5 pour cent du débit.
 Les limites globales suivantes sont en outre applicables:
 a.
 
-placements visés à l'al. 1, let. a et b: 30 pour cent du débit;
+placements visés à l’al. 1, let. a et b: 30 pour cent du débit;
 
 b.
 
-placements visés à l'al. 1 let. c et d: 50 pour cent du débit;
+placements visés à l’al. 1 let. c et d: 50 pour cent du débit;
 
 c.
 
-placements visés à l'al. 1, let. b et d: 30 pour cent du débit.
+placements visés à l’al. 1, let. b et d: 30 pour cent du débit.
 
-Assurance dommages – O
+3 Pour les assurances libellées en monnaie étrangère, la fortune liée doit être consti-
 
-961.711
-
-3 Pour les assurances libellées en monnaie étrangère, la fortune liée doit être constituée à 80 pour cent au moins en valeurs exprimées dans cette monnaie. L’OFAP peut
+tuée à 80 pour cent au moins en valeurs exprimées dans cette monnaie. L’OFAP peut
 admettre des exceptions pour des motifs spéciaux.
-
 Art. 17
 
 Exceptions
@@ -621,16 +747,21 @@ Exceptions
 
 L’OFAP peut fixer des limites inférieures à celles qui sont prévues à l’art. 16, si
 cela est nécessaire pour garantir les prétentions des assurés.
+
 2
 
 Il peut également autoriser l’affectation à la fortune liée d’autres biens que ceux qui
 sont mentionnés à l’art. 15, à condition qu’ils soient équivalents du point de vue du
 risque, du rendement et de la liquidité.
+
 3
 
 Il peut assortir sa décision de conditions. Il tiendra compte notamment des connaissances professionnelles du personnel et de l’organisation de l’entreprise.
 
-Section 3: Evaluation
+Section 3
+
+Evaluation
+
 Art. 18
 
 Papiers-valeurs à intérêt fixe
@@ -641,22 +772,34 @@ L’institution d’assurance détermine, d’après la méthode scientifique ou
 méthode linéaire de l’Amortized Cost (méthode d’amortissement des coûts, art. 24),
 la valeur maximale d’estimation des papiers-valeurs libellés dans une monnaie donnée, portant un intérêt fixe et remboursables à une date déterminée ou selon un plan
 d’amortissement. Les titres garantis par gage immobilier sont exceptés (art. 20).
+
 2
 
 L’institution d’assurance peut évaluer à leur valeur vénale les papiers-valeurs convertibles portant un intérêt fixe. Le cas échéant, elle tient compte de façon appropriée
 du caractère incertain d’une créance.
+
 3
 
 Elle évalue les créances inscrites dans le livre de la dette de la Confédération selon
-la loi fédérale du 21 septembre 19395 sur le livre de la dette de la Confédération.
+la loi fédérale du 21 septembre 193915 sur le livre de la dette de la Confédération.
 
+15
+
+RS 612.1
+
+11
+
+961.711
 Art. 19
+
+Assurance privée
 
 Actions et papiers-valeurs similaires
 
 1
 
 L’institution d’assurance peut affecter les actions, bons de jouissance et de participation, les certificats d’option ainsi que les parts sociales et les parts de fonds de placements jusqu’à concurrence de 90 pour cent de leur valeur au cours de la bourse.
+
 2 A défaut d’une valeur au cours de la bourse, l’OFAP détermine la valeur d’affecta-
 
 tion.
@@ -668,17 +811,7 @@ L’institution d’assurance évalue les autres biens mobiliers, y compris les 
 garanties par un gage immobilier, les créances comptables et les dépôts à terme,
 compte tenu de leur sûreté et de leur rendement, à une somme qui ne peut toutefois
 dépasser leur valeur nominale.
-5
-
-RS 612.1
-
-9
-
-961.711
-
 Art. 21
-
-Assurance privée
 
 Valeurs libellées en monnaies étrangères
 
@@ -693,6 +826,7 @@ Immeubles et sociétés immobilières
 
 L’institution d’assurance affecte les immeubles qui sont sa propriété jusqu’à concurrence de 90 pour cent de leur valeur estimative. En règle générale, la valeur estimative doit correspondre à la moyenne pondérée entre le double de la valeur de
 rendement et la valeur réelle.
+
 2
 
 L’OFAP fixe la valeur d’affectation des sociétés immobilières dont plus de 50 pour
@@ -706,6 +840,7 @@ Participations dans des institutions d’assurance soumises
 1
 
 L’institution d’assurance peut affecter une participation dans une institution d’assurance soumise à la surveillance au maximum à sa valeur intrinsèque.
+
 2
 
 Si l’institution d’assurance contrôlée a son siège en Suisse ou dans un Etat de la
@@ -713,67 +848,74 @@ Communauté économique européenne, on déduit de sa valeur intrinsèque la mar
 de solvabilité dans la proportion de la participation.
 Art. 24
 
-Méthode d’amortissement des coûts
-
 1
+
+Méthode d’amortissement des coûts
 
 Pour la méthode scientifique d’amortissement des coûts, la différence entre le prix
 d’acquisition et la valeur de remboursement doit être comptabilisée à chaque bouclement du bilan, sous forme d’amortissement ou de réévaluation, de manière à ce
 que le titre conserve jusqu’à son échéance le rendement de la valeur d’acquisition
 («yield to maturity»).
-2
 
-Pour la méthode linéaire d’amortissement des coûts, la différence entre le prix d’acquisition et la valeur de remboursement doit être répartie sur la période qui reste à
-courir en sommes égales, à comptabiliser comme amortissement ou réévaluation à
-chaque bouclement du bilan.
-Art. 24a6
-
-Instruments financiers dérivés
-
-Les instruments financiers dérivés dépendant des biens affectés à la fortune liée peuvent être pris en compte de manière prudente pour l’évaluation de ces biens.
-
-6
-
-10
-
-Introduit par le ch. 3 de l’annexe à l’O du 19 nov. 1997 sur l’utilisation des instruments
-financiers dérivés, en vigueur depuis le 1er janv. 1998 (RS 961.015).
+12
 
 Assurance dommages – O
 
 961.711
 
-Section 4: Conservation des biens
+2
+
+Pour la méthode linéaire d’amortissement des coûts, la différence entre le prix d’acquisition et la valeur de remboursement doit être répartie sur la période qui reste à
+courir en sommes égales, à comptabiliser comme amortissement ou réévaluation à
+chaque bouclement du bilan.
+Art. 24a16
+
+Instruments financiers dérivés
+
+Les instruments financiers dérivés dépendant des biens affectés à la fortune liée peuvent être pris en compte de manière prudente pour l’évaluation de ces biens.
+
+Section 4
+
+Conservation des biens
+
 Art. 25
 1
 
 Les biens affectés à la fortune liée doivent, dans la mesure où cela est conforme à
 leur nature, être conservés soit au siège de l’institution d’assurance, soit au siège entretenu en Suisse pour l’ensemble de ses affaires suisses (conservation par l’institution d’assurance), soit encore par un dépositaire.
+
 2
 
 Les biens affectés à la fortune liée conservés par l’institution d’assurance ellemême doivent être séparés des autres biens et marqués comme tels. En cas de conservation dans un trésor, il suffit de les placer dans des compartiments différents.
+
 3
 
 Les biens conservés par un dépositaire doivent être marqués par celui-ci, selon les
 directives de l’institution d’assurance, comme éléments de la fortune liée et figurer
 comme tels sur les relevés de dépôts.
 
-Chapitre 3: Partie du plan d’exploitation soumise à approbation
+Chapitre 3
+
+Partie du plan d’exploitation soumise à approbation
+
 Art. 26
 1
+
 Tous les éléments mentionnés à l’art. 8, al. 1, let. a à e et g, de la loi du 23 juin
 1978 sur la surveillance des assurances appartiennent à la partie du plan
 d’exploitation soumise à approbation.
+
 2
 
 Les tarifs et conditions générales d’assurance utilisés en Suisse sont également
 soumis à approbation s’ils concernent:
 
-3
+16
+17
 
 a.
 
-l’ensemble des risques relatifs à l’assurance sur la vie selon l’annexe de l’ordonnance du 29 novembre 19937 sur l’assurance-vie;
+l’ensemble des risques relatifs à l’assurance sur la vie selon l’annexe de l’ordonnance du 29 novembre 199317 sur l’assurance-vie;
 
 b.
 
@@ -781,32 +923,29 @@ l’ensemble des risques relatifs à l’assurance-maladie et à l’assurance-m
 complémentaire y compris l’assurance en cas d’invalidité au sens de la let. A
 ch. 2 de l’annexe 1;
 
-c.
-
-les risques relatifs aux dommages dus à des événements naturels qui doivent
-être assurés en vertu de l’ordonnance du 18 novembre 19928 sur l’assurance
-des dommages dus à des événements naturels.9
-
-...10
-
-7
-8
-9
-10
-
+Introduit par le ch. 3 de l’annexe à l’O du 19 nov. 1997 sur l’utilisation des instruments
+financiers dérivés, en vigueur depuis le 1er janv. 1998 (RS 961.015).
 RS 961.611
-RS 961.27
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5690).
-Abrogé par le ch. I de l’O du 22 nov. 1995 (RO 1995 5690).
 
-11
+13
 
 961.711
+c.
+
+3
 
 Assurance privée
 
-Chapitre 4: Dispositions finales
+les risques relatifs aux dommages dus à des événements naturels qui doivent
+être assurés en vertu de l’ordonnance du 18 novembre 199218 sur l’assurance
+des dommages dus à des événements naturels.19
+
+...20
+
+Chapitre 4
+
+Dispositions finales
+
 Art. 27
 
 Disposition transitoire
@@ -819,13 +958,30 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1993.
 
-12
+Dispositions transitoires de la modification du 26 novembre 200321
+L’autorité de surveillance peut, sur demande justifiée, accorder aux institutions
+d’assurance un délai de deux ans à compter de l’entrée en vigueur de la modification
+du 26 novembre 2003 relative à la marge de solvabilité et au fonds de garantie pour
+qu’elles s’adaptent aux nouvelles exigences (art. 4 à 9).
+
+18
+19
+20
+21
+
+14
+
+RS 961.27
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5690).
+Abrogé par le ch. I de l’O du 22 nov. 1995 (RO 1995 5690).
+RO 2003 4999
 
 961.711
 
 Assurance dommages – O
 
-Annexe 111
+Annexe 122
 (art. 1er, 1er al., et 27)
 
 Classification des branches d’assurance soumises à la loi
@@ -876,8 +1032,8 @@ Tout dommage subi par:
 
 Marchandises transportées (y compris les marchandises, bagages et tous
 autres biens)
-Tout dommage subi par les marchandises transportées ou bagages, quel
-que soit le moyen de transport
+Tout dommage subi par les marchandises transportées ou bagages, quel que
+soit le moyen de transport
 
 8
 
@@ -886,19 +1042,19 @@ Tout dommage subi par des biens (autres que les biens compris dans les
 branches 3, 4, 5, 6 et 7) lorsqu’il est causé par:
 – un incendie
 – une explosion
-– une tempête
-– des éléments naturels autres que la tempête
 
-11
+22
 
-Mise à jour selon le ch. II de l'O du 9 mars 2001 (RO 2001 1286).
+Mise à jour selon le ch. II de l’O du 9 mars 2001 (RO 2001 1286).
 
-13
+15
 
 961.711
 
 Assurance privée
 
+– une tempête
+– des éléments naturels autres que la tempête
 – l’énergie nucléaire
 – un affaissement ou un glissement de terrain
 9
@@ -960,29 +1116,28 @@ Pertes pécuniaires diverses
 – pertes de loyers ou de revenus
 – pertes commerciales indirectes autres que celles mentionnées
 précédemment
+
+16
+
+Assurance dommages – O
+
+961.711
+
 – pertes pécuniaires non commerciales
 – autres pertes pécuniaires
-
 17
 
 Protection juridique
 Protection juridique
 
-14
-
-Assurance dommages – O
-
 18
-
-961.711
 
 Assistance
 Assistance aux personnes en difficulté au cours de déplacements ou
 d’absences du domicile ou du lieu de résidence permanente
 
 B. Appellations communes
-Plusieurs branches et risques mentionnés à l’article premier peuvent être réunis sous
-les appellations communes suivantes:
+Plusieurs branches et risques mentionnés à l’art. 1 peuvent être réunis sous les appellations communes suivantes:
 –
 
 Accidents et maladie
@@ -1018,7 +1173,7 @@ branches 10, 11, 12 et 13
 Crédit et caution
 branches 14 et 15
 
-15
+17
 
 961.711
 
@@ -1059,7 +1214,7 @@ Assurances spéciales
 4, 6 et 7
 3 et 5
 
-16
+18
 
 9
 
