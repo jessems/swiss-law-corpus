@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Concordato intercantonale del 23 ottobre 1998 concernente l'eliminazione degli ostacoli tecnici al commercio (CIOTC)"
 short: "CIOTC"
 lang: "it"
-version: "2003-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031028/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031028-it-pdf-a.pdf"
+version: "2003-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031104-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ al commercio
 946.513
 
 (CIOTC)
-del 23 ottobre 1998 (Stato 28 ottobre 2003)
+del 23 ottobre 1998 (Stato 4 novembre 2003)
 
 Sezione 1: Disposizioni generali
 Art. 1
@@ -35,9 +35,7 @@ la cooperazione fra i Cantoni;
 
 b.
 
-l’organizzazione dell’autorità intercantonale per gli ostacoli tecnici al
-commercio (autorità intercantonale), come pure i suoi compiti e le sue
-competenze;
+l’organizzazione dell’autorità intercantonale per gli ostacoli tecnici al commercio (autorità intercantonale), come pure i suoi compiti e le sue competenze;
 
 c.
 
@@ -53,8 +51,7 @@ a.
 ostacoli tecnici al commercio: gli ostacoli allo scambio transfrontaliero di
 prodotti che risultano da prescrizioni o norme tecniche divergenti,
 dall’applicazione divergente di tali prescrizioni o norme, o dal mancato
-riconoscimento segnatamente di esami, di valutazioni della conformità,
-registrazioni o di omologazioni;1
+riconoscimento segnatamente di esami, di valutazioni della conformità, registrazioni o di omologazioni;1
 
 b.
 
@@ -76,7 +73,6 @@ Art. 3 lett. b LOTC
 1
 
 946.513
-
 c.
 
 Commercio estero
@@ -166,7 +162,6 @@ Art. 6
 rendono necessaire per eliminare ostacoli tecnici al commercio, sempre che queste
 non siano di competenza della Confederazione.
 2 Essa tiene conto delle norme internazionali armonizzate. Tuttavia, può tener conto
-
 di eventuali differenze di condizioni geografiche o climatiche o di abitudini di vita,
 nonché dei diversi livelli di protezione esistenti fra i Cantoni e i Comuni.
 3 Le presenti prescrizioni sono vincolanti per i Cantoni.
@@ -193,10 +188,11 @@ Art. 8
 Direttive nell’ambito dell’immissione in commercio
 di prodotti da costruzione
 
-1 L’autorità intercantonale può emanare direttive d’esecuzione nell’ambito
+1 L’autorità
+
+intercantonale può emanare direttive d’esecuzione nell’ambito
 dell’immissione in commercio di prodotti da costruzione, in particolare per quanto
 riguarda:
-
 a.
 
 i prodotti che hanno implicazioni minori per la salute e la sicurezza4;
@@ -213,8 +209,9 @@ i prodotti che sono destinati a un’applicazione specifica unica5.
 
 Art. 4 (5) della Direttiva sui prodotti da costruzione (direttiva 89/106/CEE relativa al
 ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli
-Stati membri concernenti i prodotti da costruzione; GUCE L 40 del 12.2.1989, p. 12, modificata dalla direttiva 93/68/CEE del Consiglio del 22.7.1993 (GUCE L 220 del
-30.8.1993, p.1)
+Stati membri concernenti i prodotti da costruzione; GUCE L 40 del 12 feb.1989, p. 12,
+modificata dalla direttiva 93/68/CEE del Consiglio del 22 lug.1993 (GUCE L 220 del
+30 ago.1993, p.1)
 Dichiarazione n. 2 del verbale della direttiva sui prodotti da costruzione.
 
 3
@@ -227,7 +224,9 @@ Sezione 5:
 Prescrizioni intercantonali concernenti l’immissione in commercio di
 prodotti
 Art. 9
-1 L’autorità intercantonale emana prescrizioni concernenti l’immissione in commercio di prodotti, sempre che queste non siano di competenza della Confederazione
+1 L’autorità intercantonale emana prescrizioni concernenti l’immissione in commer-
+
+cio di prodotti, sempre che queste non siano di competenza della Confederazione
 oppure la Confederazione non abbia emanato prescrizioni in questo settore e queste
 si rendano necessarie per eliminare ostacoli tecnici al commercio fra i Cantoni o fra i
 Cantoni e gli Stati esteri.
@@ -255,6 +254,7 @@ Adesione e denuncia
 
 intercantonale che ne informa la Confederazione.
 2 Sino all’entrata in vigore del concordato, queste comunicazioni devono essere date
+
 nell’ambito della Conferenza dei Governi cantonali.
 3 La denuncia diviene effettiva alla fine del terzo anno civile che la segue.
 
@@ -274,7 +274,7 @@ membri, mediante pubblicazione della loro adesione nel medesimo organo.
 Adottato dalla Conferenza dei Governi cantonali a Berna il 23 ottobre 1998.
 
 Adesioni
-(Stato 10 ottobre 2003)
+(Stato 04 novembre 2003)
 Cantoni
 
 Data dell’adesione
@@ -304,6 +304,7 @@ Ticino
 Vallese
 Neuchâtel
 Ginevra
+Giura
 
 23.11.2001
 13.09.2000
@@ -328,6 +329,7 @@ Ginevra
 10.07.2003
 07.01.2003
 25.07.2001
+01.07.2003
 
 04.02.2003
 04.02.2003
@@ -335,7 +337,7 @@ Ginevra
 04.02.2003
 04.02.2003
 04.02.2003
-22.04.2003 6
+22.04.20036
 04.02.2003
 04.02.2003
 04.02.2003
@@ -347,21 +349,24 @@ Ginevra
 04.02.2003
 04.02.2003
 04.02.2003
-08.04.2003 7
+08.04.20037
 04.02.2003
-28.10.2003 8
-08.04.2003 9
+28.10.20038
+08.04.20039
 04.02.2003
+04.11.2003 10
 
 6
 7
 8
 9
+10
 
 RU 2003 786 1270
 RU 2003 625
 RU 2003 3773
 RU 2003 625
+RU 2003 3885
 
 5
 

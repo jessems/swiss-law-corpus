@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Accord intercantonal du 23 octobre 1998 sur l'élimination des entraves techniques au commerce (AIETC)"
 short: "AIETC"
 lang: "fr"
-version: "2003-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031028/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031028-fr-pdf-a.pdf"
+version: "2003-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031104-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Accord intercantonal
 sur l’élimination des entraves techniques au commerce
 (AIETC)
-du 23 octobre 1998 (Etat le 28 octobre 2003)
+du 23 octobre 1998 (Etat le 4 novembre 2003)
 
 Section 1
 
@@ -62,15 +62,14 @@ ou la procédure d’obtention du signe de conformité.2
 
 RO 2003 270
 1
-Art. 3, let. a, de la LF du 6 oct. 1995 sur les entraves techniques au commerce (LETC), en
-vigueur depuis le 1er juillet 1996 (RS 946.51).
+Art. 3, let. a, de la LF du 6 oct. 1995 sur les entraves techniques au commerce (LETC),
+en vigueur depuis le 1er juillet 1996 (RS 946.51).
 2
 Art. 3, let. b, LETC.
 
 1
 
 946.513
-
 c.
 
 Commerce extérieur
@@ -162,9 +161,9 @@ Art. 6
 1 Dans la mesure où elles ne relèvent pas de la compétence de la Confédération,
 
 l’autorité intercantonale édicte des directives sur les exigences en matière d’ouvrages qui s’avèrent nécessaires pour l’élimination des entraves techniques au commerce.
-2 Elle tient compte des normes internationales harmonisées. Cependant, elle peut te-
+2 Elle tient compte des normes internationales harmonisées. Cependant, elle peut
 
-nir compte des différences éventuelles de conditions géographiques ou climatiques
+tenir compte des différences éventuelles de conditions géographiques ou climatiques
 ou de mode de vie ainsi que des différences éventuelles de niveau de protection
 existant entre les cantons et les communes.
 3 Ces prescriptions sont obligatoires pour les cantons.
@@ -190,9 +189,9 @@ Art. 8
 Directives dans le domaine de la mise sur le marché
 des produits de construction
 
-1 L’autorité intercantonale peut arrêter des directives d’exécution dans le domaine
-de la mise sur le marché des produits de construction, en particulier en ce qui concerne
+1 L’autorité intercantonale peut arrêter des directives d’exécution dans le domaine de
 
+la mise sur le marché des produits de construction, en particulier en ce qui concerne
 a.
 
 les produits qui ne jouent qu’un rôle mineur en matière de santé et de sécurité4;
@@ -257,6 +256,7 @@ Adhésion et dénonciation
 
 tercantonale qui en informera la Confédération.
 2 Jusqu’à l’entrée en vigueur de l’accord, ces communications doivent être faites à la
+
 Conférence des gouvernements cantonaux.
 3 La dénonciation devient effective à la fin de la troisième année civile qui la suit.
 
@@ -264,10 +264,8 @@ Art. 13
 
 Entrée en vigueur
 
-Le présent accord entrera en vigueur dès que dix-huit cantons au moins y auront
-adhéré et qu’il aura été publié dans le Recueil officiel des lois fédérales; pour les
-cantons qui y adhérent plus tard, l’accord entrera en vigueur avec la publication de
-leur adhésion dans le Recueil officiel des lois fédérales.
+Le présent accord entrera en vigueur dès que dix-huit cantons au moins y auront adhéré et qu’il aura été publié dans le Recueil officiel des lois fédérales; pour les cantons qui y adhérent plus tard, l’accord entrera en vigueur avec la publication de leur
+adhésion dans le Recueil officiel des lois fédérales.
 
 4
 
@@ -279,7 +277,7 @@ Adopté par la Conférence des gouvernements cantonaux à Berne, le 23 octobre
 1998.
 
 Adhésions
-(Etat le 28 octobre 2003)
+(Etat le 4 novembre 2003)
 Canton
 
 Date de l’adhésion
@@ -309,6 +307,7 @@ Tessin
 Valais
 Neuchâtel
 Genève
+Jura
 
 23.11.2001
 13.09.2000
@@ -333,6 +332,7 @@ Genève
 10.07.2003
 07.01.2003
 25.07.2001
+01.07.2003
 
 04.02.2003
 04.02.2003
@@ -357,16 +357,19 @@ Genève
 28.10.20038
 08.04.20039
 04.02.2003
+04.11.200310
 
 6
 7
 8
 9
+10
 
 RO 2003 786 1270
 RO 2003 625
 RO 2003 3773
 RO 2003 625
+RO 2003 3885
 
 5
 
