@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Bundesgesetz vom 14. März 1958 über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz, VG)"
 short: "VG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20010101-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sowie seiner Behördemitglieder und Beamten
 170.32
 
 (Verantwortlichkeitsgesetz)
-vom 14. März 1958 (Stand am 5. Dezember 2000)
+vom 14. März 1958 (Stand am 22. Juli 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 117 der Bundesverfassung1;2
@@ -26,9 +26,9 @@ beschliesst:
 
 I. Abschnitt: Geltungsbereich
 Art. 1
-1 Den
+1 Den Bestimmungen dieses Gesetzes unterstehen alle Personen, denen die Aus-
 
-Bestimmungen dieses Gesetzes unterstehen alle Personen, denen die Ausübung eines öffentlichen Amtes des Bundes übertragen ist, nämlich:
+übung eines öffentlichen Amtes des Bundes übertragen ist, nämlich:
 a.
 
 die Mitglieder des National- und des Ständerates;
@@ -37,10 +37,7 @@ b.
 
 die Mitglieder des Bundesrates und der Bundeskanzler;
 
-c.
-
-die Mitglieder und Ersatzmänner des Bundesgerichtes sowie des Eidgenössischen Versicherungsgerichtes;
-
+c.4 die Mitglieder und Ersatzmitglieder des Bundesgerichts und des Eidgenössischen Versicherungsgerichts sowie die Mitglieder des Bundesstrafgerichts;
 d.
 
 die Mitglieder und Ersatzmänner von Behörden und Kommissionen des
@@ -58,10 +55,6 @@ Aufgaben des Bundes betraut sind.
 2 Ausgenommen sind die Angehörigen der Armee mit Bezug auf ihre militärische
 
 Stellung und ihre dienstlichen Pflichten.
-Art. 2
-1 Soweit dieses Gesetz nicht besondere Vorschriften enthält, gelten die Bestimmun-
-
-gen über die Beamten auch für alle übrigen in Artikel 1 genannten Personen.
 
 AS 1958 1413
 1
@@ -72,6 +65,9 @@ Fassung gemäss Anhang Ziff. 2 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 20
 (AS 2000 273 277; BBl 1999 4809 5979).
 3
 BBl 1956 I 1393
+4
+Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. Aug. 2003 (SR 173.71).
 
 1
 
@@ -79,11 +75,13 @@ BBl 1956 I 1393
 
 Amtseid und Verantwortlichkeit
 
-2 Für die in der Bundesversammlung oder in ihren Kommissionen abgegebenen Vo-
+Art. 2
+1 Soweit dieses Gesetz nicht besondere Vorschriften enthält, gelten die Bestimmun-
 
-ten können die Mitglieder des National- und des Ständerates sowie des Bundesrates
-nicht verantwortlich gemacht werden.
-3 Im übrigen bleiben die Bestimmungen des Bundesgesetzes vom 26. März 19344
+gen über die Beamten auch für alle übrigen in Artikel 1 genannten Personen.
+2 Für die in der Bundesversammlung oder in ihren Kommissionen abgegebenen
+Voten können die Mitglieder des National- und des Ständerates sowie des Bundesrates nicht verantwortlich gemacht werden.
+3 Im übrigen bleiben die Bestimmungen des Bundesgesetzes vom 26. März 19345
 
 über die politischen und polizeilichen Garantien zugunsten der Eidgenossenschaft
 vorbehalten.
@@ -92,15 +90,16 @@ II. Abschnitt: Die Haftung für Schaden
 Art. 3
 1 Für den Schaden, den ein Beamter in Ausübung seiner amtlichen Tätigkeit Dritten
 
-widerrechtlich zufügt, haftet der Bund ohne Rücksicht auf das Verschulden des Beamten.
+widerrechtlich zufügt, haftet der Bund ohne Rücksicht auf das Verschulden des
+Beamten.
 2 Bei Tatbeständen, welche unter die Haftpflichtbestimmungen anderer Erlasse fal-
 
 len, richtet sich die Haftung des Bundes nach jenen besonderen Bestimmungen.
 3 Gegenüber dem Fehlbaren steht dem Geschädigten kein Anspruch zu.
 4 Sobald ein Dritter vom Bund Schadenersatz begehrt, hat der Bund den Beamten,
-
 gegen den ein Rückgriff in Frage kommen kann, sofort zu benachrichtigen.
-Art. 45
+
+Art. 46
 Hat der Geschädigte in die schädigende Handlung eingewilligt oder haben Umstände, für die er einstehen muss, auf die Entstehung oder Verschlimmerung des Schadens eingewirkt, so kann die zuständige Behörde die Ersatzpflicht ermässigen oder
 gänzlich von ihr entbinden.
 Art. 5
@@ -111,12 +110,10 @@ namentlich auch für die Kosten der versuchten Heilung und für die Nachteile de
 Arbeitsunfähigkeit Ersatz geleistet werden. Haben andere Personen durch die Tötung
 ihren Versorger verloren, so ist auch für diesen Schaden Ersatz zu leisten.
 2 Körperverletzung gibt dem Verletzten Anspruch auf Ersatz der Kosten sowie auf
-
 Entschädigung für die Nachteile gänzlicher oder teilweiser Arbeitsunfähigkeit, unter
 Berücksichtigung der Erschwerung des wirtschaftlichen Fortkommens.
-
-4
 5
+6
 
 2
 
@@ -132,17 +129,17 @@ Verantwortlichkeitsgesetz
 3 Sind im Zeitpunkt des Entscheides die Folgen der Verletzung nicht mit hinreichen-
 
 der Sicherheit festzustellen, so kann die zuständige Behörde bis auf zwei Jahre, vom
-Tage des Entscheides an gerechnet, eine Änderung vorbehalten.6
+Tage des Entscheides an gerechnet, eine Änderung vorbehalten.7
 Art. 6
 1 Bei Tötung eines Menschen oder Körperverletzung kann die zuständige Behörde
 
 unter Würdigung der besonderen Umstände, sofern den Beamten ein Verschulden
-trifft, dem Verletzten oder den Angehörigen des Getöteten eine angemessene Geldsumme als Genugtuung zusprechen.7
+trifft, dem Verletzten oder den Angehörigen des Getöteten eine angemessene Geldsumme als Genugtuung zusprechen.8
 2 Wer in seiner Persönlichkeit widerrechtlich verletzt wird, hat bei Verschulden des
 
 Beamten Anspruch auf Leistung einer Geldsumme als Genugtuung, sofern die
 Schwere der Verletzung es rechtfertigt und diese nicht anders wiedergutgemacht
-worden ist.8
+worden ist.9
 Art. 7
 Hat der Bund Ersatz geleistet, so steht ihm der Rückgriff auf den Beamten zu, der
 den Schaden vorsätzlich oder grobfahrlässig verschuldet hat, und zwar auch nach
@@ -153,19 +150,19 @@ grobfahrlässige Verletzung seiner Dienstpflicht unmittelbar zufügt.
 Art. 9
 1 Auf die Ansprüche des Bundes gemäss den Artikeln 7 und 8 sind im übrigen die
 
-Bestimmungen des Obligationenrechts9 über die Entstehung von Obligationen durch
-unerlaubte Handlungen entsprechend anwendbar.
+Bestimmungen des Obligationenrechts10 über die Entstehung von Obligationen
+durch unerlaubte Handlungen entsprechend anwendbar.
 2 Haben mehrere Beamte den Schaden gemeinsam verschuldet, so haften sie dem
 
 Bund in Abweichung von Artikel 50 des Obligationenrechts lediglich anteilmässig
 nach der Grösse des Verschuldens.
 
-6
-
 7
 
 8
+
 9
+10
 
 Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
@@ -173,8 +170,8 @@ Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. 
 Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
 (SR 173.51).
-Fassung gemäss Ziff. II 2 des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984
-778 782; BBl 1982 II 636).
+Fassung gemäss Ziff. II 2 des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985
+(AS 1984 778 782; BBl 1982 II 636).
 SR 220
 
 3
@@ -183,19 +180,17 @@ SR 220
 
 Amtseid und Verantwortlichkeit
 
-Art. 1010
+Art. 1011
 1 Über streitige Ansprüche des Bundes oder gegen den Bund erlässt die zuständige
 
-Behörde eine Verfügung. Die Verfügung unterliegt der Beschwerde an die zuständige eidgenössische Rekurskommission im Sinne des Verwaltungsverfahrensgesetzes vom 20. Dezember 196811 und in letzter Instanz der Verwaltungsgerichtsbeschwerde an das Bundesgericht.12
+Behörde eine Verfügung. Die Verfügung unterliegt der Beschwerde an die zuständige eidgenössische Rekurskommission im Sinne des Verwaltungsverfahrensgesetzes vom 20. Dezember 196812 und in letzter Instanz der Verwaltungsgerichtsbeschwerde an das Bundesgericht.13
 2 Über streitige Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit
-von Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c urteilt das Bundesgericht als einzige Instanz im Sinne der Artikel 116 ff. des Bundesrechtspflegegesetzes
-vom 16. Dezember 194313. Die Klage gegen den Bund kann beim Bundesgericht erhoben werden, wenn die zuständige Behörde zum Anspruch innert dreier Monate
+von Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–c urteilt das Bundesgericht als einzige Instanz im Sinne der Artikel 116 ff. des Bundesrechtspflegegesetzes vom 16. Dezember 194314. Die Klage gegen den Bund kann beim Bundesgericht
+erhoben werden, wenn die zuständige Behörde zum Anspruch innert dreier Monate
 seit seiner Geltendmachung nicht oder ablehnend Stellung genommen hat.
 
 Art. 11
-1 Soweit der Bund als Subjekt des Zivilrechts auftritt, haftet er nach dessen Bestim-
-
-mungen.
+1 Soweit der Bund als Subjekt des Zivilrechts auftritt, haftet er nach dessen Bestimmungen.
 2 Auch in diesen Fällen steht dem Geschädigten kein Anspruch gegenüber dem fehl-
 
 baren Beamten zu.
@@ -208,18 +203,17 @@ kann nicht in einem Verantwortlichkeitsverfahren überprüft werden.
 III. Abschnitt: Die strafrechtliche Verantwortlichkeit
 Art. 13
 1 Für die strafrechtliche Verfolgung von Beamten wegen Verbrechen und Vergehen,
-
 die sie in ihrer amtlichen Stellung verübt haben, gelten die besonderen bundesrechtlichen Vorschriften.
 2 Auf Beamte, die der Militärgerichtsbarkeit unterstehen, sind die Bestimmungen des
-Militärstrafgesetzesvom 13. Juni 192714 und der Militärstrafgerichtsordnung vom
-28. Juni 188915 anzuwenden.
+Militärstrafgesetzesvom 13. Juni 192715 und der Militärstrafgerichtsordnung vom
+28. Juni 188916 anzuwenden.
 
-10
 11
 12
 13
 14
 15
+16
 
 4
 
@@ -249,44 +243,49 @@ oder zu verweigern sei.
 3 Richtet sich das Verfahren gegen ein Mitglied des National- oder des Ständerates,
 
 so kommt die Priorität demjenigen Rate zu, dem das Mitglied angehört.
-4 Stimmen beide Räte darin überein, dass die Ermächtigung zu erteilen ist, so be-
+4 Stimmen
 
-schliessen sie, soweit ein von der Bundesversammlung gewähltes Behördemitglied
+beide Räte darin überein, dass die Ermächtigung zu erteilen ist, so
+beschliessen sie, soweit ein von der Bundesversammlung gewähltes Behördemitglied
 oder eine Magistratsperson beschuldigt ist, auch über die vorläufige Einstellung im
 Amte.
 5 Wo es nach den Umständen des Falles gerechtfertigt erscheint, kann der Beschul-
 
-digte auch dann dem Bundesgericht überwiesen werden, wenn die strafbare Handlung der kantonalen Gerichtsbarkeit untersteht.
-6 Wird die Ermächtigung zur Strafverfolgung erteilt und der Fall dem Bundesgericht
+digte auch dann dem Bundesstrafgericht überwiesen werden, wenn die strafbare
+Handlung der kantonalen Gerichtsbarkeit untersteht.17
+6 Wird die Ermächtigung zur Strafverfolgung erteilt und der Fall dem Bundesstraf-
 
-überwiesen, so hat die Vereinigte Bundesversammlung einen ausserordentlichen
-Bundesanwalt zu bezeichnen.
-Art. 14bis 16
-1 Eine Ermächtigung ist insbesondere erforderlich, wenn zur Verfolgung oder Ver-
-
-hinderung einer strafbaren Handlung das Post- oder das Fernmeldegeheimnis nach
-Artikel 321ter des Strafgesetzbuches17 gegenüber einer der in Artikel 14 genannten
-Personen aufgehoben werden soll.18 Die Ermächtigung ist stets erforderlich, wenn
+gericht überwiesen, so hat die Vereinigte Bundesversammlung einen ausserordentlichen Bundesanwalt zu bezeichnen.18
+Art. 14bis 19
+1 Eine Ermächtigung ist insbesondere erforderlich, wenn zur Verfolgung oder Verhinderung einer strafbaren Handlung das Post- oder das Fernmeldegeheimnis nach
+Artikel 321ter des Strafgesetzbuches20 gegenüber einer der in Artikel 14 genannten
+Personen aufgehoben werden soll.21 Die Ermächtigung ist stets erforderlich, wenn
 mit Massnahmen gegen eine dieser Personen ein Dritter überwacht werden soll, mit
 dem sie auf Grund ihres Amtes in Beziehung steht.
 2 Über Erteilung oder Verweigerung der Ermächtigung entscheidet in diesen Fällen
 
-eine Kommission, die aus den Präsidenten und den Vizepräsidenten beider Räte besteht. Wenn nicht mindestens drei Kommissionsmitglieder zustimmen, ist die Ermächtigung verweigert.
+eine Kommission, die aus den Präsidenten und den Vizepräsidenten beider Räte
+besteht. Wenn nicht mindestens drei Kommissionsmitglieder zustimmen, ist die
+Ermächtigung verweigert.
 3 Die Verhandlungen und Beschlüsse der Kommission sind geheim.
-4 Die vorstehenden Bestimmungen sind ebenfalls anwendbar, wenn für eine erste
-
-Abklärung des Sachverhalts oder zur Beweissicherung andere Massnahmen der Ermittlung oder Strafuntersuchung gegen eine der in Artikel 14 genannten Personen
-16
 
 17
 18
+19
 
+20
+21
+
+Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. Aug. 2003 (SR 173.71).
+Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. Aug. 2003 (SR 173.71).
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1972 über die Änderung von Bestimmungen
 betreffend das Post-, Telefon- und Telegrafengeheimnis und die Immunität, in Kraft seit
 1. Juli 1973 (AS 1973 925 928; BBl 1971 II 369 481).
 SR 311.0
-Fassung gemäss Anhang Ziff. 2 des Postgesetzes vom 30. April 1997, in Kraft seit 1. Jan.
-1998 (SR 783.0).
+Fassung gemäss Anhang Ziff. 2 des Postgesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (SR 783.0).
 
 5
 
@@ -294,51 +293,50 @@ Fassung gemäss Anhang Ziff. 2 des Postgesetzes vom 30. April 1997, in Kraft sei
 
 Amtseid und Verantwortlichkeit
 
-notwendig sind. Sobald die von der Kommission bewilligten Massnahmen durchgeführt sind, ist die Ermächtigung der eidgenössischen Räte zur Strafverfolgung einzuholen, es sei denn, das Verfahren werde eingestellt. Eine Verhaftung ist ohne Ermächtigung der eidgenössischen Räte unzulässig.
-Art. 14ter 19
+4 Die vorstehenden Bestimmungen sind ebenfalls anwendbar, wenn für eine erste
+
+Abklärung des Sachverhalts oder zur Beweissicherung andere Massnahmen der
+Ermittlung oder Strafuntersuchung gegen eine der in Artikel 14 genannten Personen
+notwendig sind. Sobald die von der Kommission bewilligten Massnahmen durchgeführt sind, ist die Ermächtigung der eidgenössischen Räte zur Strafverfolgung einzuholen, es sei denn, das Verfahren werde eingestellt. Eine Verhaftung ist ohne
+Ermächtigung der eidgenössischen Räte unzulässig.
+Art. 14ter 22
 Ist streitig, ob die Ermächtigung erforderlich sei, so entscheiden die eidgenössischen
 Räte, im Falle von Artikel 14bis die Kommission.
 Art. 15
 1 Die Strafverfolgung von Beamten wegen strafbarer Handlungen, die sich auf ihre
-
 amtliche Tätigkeit oder Stellung beziehen, ausgenommen wegen Widerhandlungen
-im Strassenverkehr, bedarf einer Ermächtigung des Eidgenössischen Justiz- und Polizeidepartements. Diese Ermächtigung erteilt für das Personal der Parlamentsdienste
-die Verwaltungsdelegation der Bundesversammlung, für das Personal des Bundesgerichts die Verwaltungskommission des Bundesgerichts und für das Personal des Eidgenössischen Versicherungsgerichts die Verwaltungskommission des Eidgenössischen Versicherungsgerichts.20
-2 Kantonale Strafverfolgungsbehörden, bei denen solche Fälle angezeigt werden, ha-
-
-ben unverzüglich um diese Ermächtigung nachzusuchen und dringliche sichernde
+im Strassenverkehr, bedarf einer Ermächtigung des Eidgenössischen Justiz- und
+Polizeidepartements. Diese Ermächtigung erteilt für das Personal der Parlamentsdienste die Verwaltungsdelegation der Bundesversammlung, für das Personal des
+Bundesgerichts und des Eidgenössischen Versicherungsgerichts die Verwaltungskommission des jeweiligen Gerichts und für das Personal des Bundesstrafgerichts
+die Gerichtsleitung des Bundesstrafgerichts.23
+2 Kantonale Strafverfolgungsbehörden, bei denen solche Fälle angezeigt werden,
+haben unverzüglich um diese Ermächtigung nachzusuchen und dringliche sichernde
 Massnahmen zu treffen.
-3 Erscheinen ein Straftatbestand und die gesetzlichen Voraussetzungen der Strafver-
-
-folgung als erfüllt, so darf die Ermächtigung nur in leichten Fällen verweigert werden und sofern die Tat nach allen Umständen durch eine disziplinarische Massnahme21 des Fehlbaren als genügend geahndet erscheint.
+3 Erscheinen ein Straftatbestand und die gesetzlichen Voraussetzungen der Strafverfolgung als erfüllt, so darf die Ermächtigung nur in leichten Fällen verweigert werden und sofern die Tat nach allen Umständen durch eine disziplinarische Massnahme24 des Fehlbaren als genügend geahndet erscheint.
 4 Der Entscheid, durch den die Ermächtigung erteilt wird, ist endgültig.
-5
+5 Gegen die Verweigerung der Ermächtigung ist die Verwaltungsgerichtsbeschwerde
 
-Gegen die Verweigerung der Ermächtigung ist die Verwaltungsgerichtsbeschwerde
 an das Bundesgericht zulässig. Wird die Ermächtigung durch die Verwaltungskommission des Bundesgerichts verweigert, so ist die Verwaltungsgerichtsbeschwerde an
-das Eidgenössische Versicherungsgericht zulässig.22
-
-5bis
-
-Das Bundesgericht und das Eidgenössische Versicherungsgericht können auch
-die Angemessenheit des Entscheides überprüfen. Die Beschwerde steht dem Ver-
-
-19
-
-20
-21
+das Eidgenössische Versicherungsgericht zulässig.25
 
 22
+
+23
+
+24
+
+25
 
 6
 
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1972 über die Änderung von Bestimmungen
 betreffend das Post-, Telefon- und Telegrafengeheimnis und die Immunität, in Kraft seit
 1. Juli 1973 (AS 1973 925 928; BBl 1971 II 369 481).
-Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999, in Kraft seit 1.
-Jan. 2000 (AS 2000 273 277; BBl 1999 4809 5979).
-Ausdruck gemäss Ziff. 1 des Anhangs zum BG vom 19. Dez. 1986, in Kraft seit 1. Juli
-1987 (AS 1987 932 939; BBl 1986 II 313). Diese Änderung ist im ganzen Erlass
+Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 (AS 2000 273;
+BBl 1999 4809 5979). Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom
+4. Okt. 2002, in Kraft seit 1. Aug. 2003 (SR 173.71).
+Ausdruck gemäss Ziff. 1 des Anhangs zum BG vom 19. Dez. 1986, in Kraft seit
+1. Juli 1987 (AS 1987 932 939; BBl 1986 II 313). Diese Änderung ist im ganzen Erlass
 berücksichtigt.
 Fassung gemäss Anhang Ziff. 2 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 273 277; BBl 1999 4809 5979).
@@ -347,11 +345,10 @@ Verantwortlichkeitsgesetz
 
 170.32
 
-letzten, der Bestrafung des Beamten verlangt, sowie dem öffentlichen Ankläger des
-Begehungskantons zu.23
-6 Artikel 105 des Bundesstrafrechtspflegegesetzes vom 15. Juni 193424 und Artikel
+5bis ...26
+6 Artikel 105 des Bundesstrafrechtspflegegesetzes vom 15. Juni 193427 und Artikel
 
-65 des Geschäftsverkehrsgesetzes vom 23. Mai 196225 bleiben vorbehalten.26
+65 des Geschäftsverkehrsgesetzes vom 23. Mai 196228 bleiben vorbehalten.29
 Art. 16
 1 Begeht ein Beamter eine strafbare Handlung gegen die Amtspflicht, so ist er dem
 
@@ -359,7 +356,7 @@ schweizerischen Gesetz auch dann unterworfen, wenn die Tat im Ausland begangen
 wird.
 2 Begeht ein Beamter im Ausland eine andere strafbare Handlung die sich auf seine
 
-amtliche Tätigkeit oder Stellung bezieht, so ist er, wenn die Tat auch am Begehungsorte strafbar ist, dem schweizerischen Gesetz unterworfen; in diesem Falle findet jedoch Artikel 6 Ziffer 2 des Strafgesetzbuches27 entsprechende Anwendung.
+amtliche Tätigkeit oder Stellung bezieht, so ist er, wenn die Tat auch am Begehungsorte strafbar ist, dem schweizerischen Gesetz unterworfen; in diesem Falle findet jedoch Artikel 6 Ziffer 2 des Strafgesetzbuches30 entsprechende Anwendung.
 3 Artikel 4 des Strafgesetzbuches bleibt vorbehalten.
 
 IV. Abschnitt: Die disziplinarische Verantwortlichkeit
@@ -375,18 +372,20 @@ eine disziplinarische Massnahme nicht berührt.
 verfahren durchgeführt, so ist in der Regel der Entscheid über die disziplinarische
 Massnahme bis nach Beendigung des Strafverfahrens auszusetzen.
 
-23
-24
-25
 26
-27
 
-Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 273 277; BBl 1999 4809 5979).
+27
+28
+29
+30
+
+Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 (AS 2000 273; BBl 1999 4809
+5979). Aufgehoben durch Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002
+(SR 173.71).
 SR 312.0
 SR 171.11
-Fassung gemäss Ziff. II des BG vom 6. Okt. 1995, in Kraft seit 1. März 1996 (AS 1996
-2868 2869; BBl 1994 II 1409, 1995 II 1358).
+Fassung gemäss Ziff. II des BG vom 6. Okt. 1995, in Kraft seit 1. März 1996
+(AS 1996 2868 2869; BBl 1994 II 1409, 1995 II 1358).
 SR 311.0
 
 7
@@ -396,32 +395,36 @@ SR 311.0
 Amtseid und Verantwortlichkeit
 
 V. Abschnitt:
-Die Verantwortlichkeit der mit Aufgaben des Bundes betrauten
-besonderen Organisationen und ihres Personals
+Die Verantwortlichkeit der mit Aufgaben des Bundes betrauten besonderen Organisationen und ihres Personals
 Art. 19
 1 Fügt ein Organ oder ein Angestellter einer mit öffentlichrechtlichen Aufgaben des
 
-Bundes betrauten und ausserhalb der ordentlichen Bundesverwaltung stehenden Organisation in Ausübung der mit diesen Aufgaben verbundenen Tätigkeit Dritten oder
-dem Bund widerrechtlich Schaden zu, so sind folgende Bestimmungen anwendbar:
+Bundes betrauten und ausserhalb der ordentlichen Bundesverwaltung stehenden
+Organisation in Ausübung der mit diesen Aufgaben verbundenen Tätigkeit Dritten
+oder dem Bund widerrechtlich Schaden zu, so sind folgende Bestimmungen
+anwendbar:
 a.
 
-Für den einem Dritten zugefügten Schaden haftet dem Geschädigten die Organisation nach den Artikeln 3–6. Soweit die Organisation die geschuldete
+Für den einem Dritten zugefügten Schaden haftet dem Geschädigten die
+Organisation nach den Artikeln 3–6. Soweit die Organisation die geschuldete
 Entschädigung nicht zu leisten vermag, haftet der Bund dem Geschädigten
 für den ungedeckten Betrag. Der Rückgriff des Bundes und der Organisation
-gegenüber dem fehlbaren Organ oder Angestellten richtet sich nach den Artikeln 7 und 9.
+gegenüber dem fehlbaren Organ oder Angestellten richtet sich nach den
+Artikeln 7 und 9.
 
 b.
 
 Für den dem Bund zugefügten Schaden haften primär die fehlbaren Organe
-oder Angestellten und subsidiär die Organisation. Artikel 8 und 9 sind anwendbar.
+oder Angestellten und subsidiär die Organisation. Artikel 8 und 9 sind
+anwendbar.
 
 2 Auf die strafrechtliche Verantwortlichkeit finden die Artikel 13 ff. entsprechend
-
 Anwendung.
-3 Über streitige Ansprüche von Dritten oder des Bundes gegen die Organisation so-
+3 Über streitige Ansprüche von Dritten oder des Bundes gegen die Organisation
 
-wie der Organisation gegen fehlbare Organe oder Angestellte erlässt die Organisation eine Verfügung. Diese unterliegt der Beschwerde an die zuständige eidgenössische Rekurskommission nach dem Verwaltungsverfahrensgesetz und in letzter Instanz der Verwaltungsgerichtsbeschwerde an das Bundesgericht.28 Das Beschwerdeverfahren richtet sich nach dem Bundesrechtspflegegesetz vom 16. Dezember
-194329.30
+sowie der Organisation gegen fehlbare Organe oder Angestellte erlässt die Organisation eine Verfügung. Diese unterliegt der Beschwerde an die zuständige eidgenössische Rekurskommission nach dem Verwaltungsverfahrensgesetz und in letzter
+Instanz der Verwaltungsgerichtsbeschwerde an das Bundesgericht.31 Das Beschwerdeverfahren richtet sich nach dem Bundesrechtspflegegesetz vom 16. Dezember
+194332.33
 
 VI. Abschnitt: Verjährung und Verwirkung
 Art. 20
@@ -431,9 +434,9 @@ auf Schadenersatz oder Genugtuung nicht innert eines Jahres seit Kenntnis des
 Schadens einreicht, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
 
-28
-29
-30
+31
+32
+33
 
 8
 
@@ -447,12 +450,12 @@ Verantwortlichkeitsgesetz
 
 170.32
 
-2 Das Begehren ist dem Eidgenössischen Finanzdepartement31 einzureichen.
-3 Bestreitet in den Fällen nach Artikel 10 Absatz 2 der Bund den Anspruch oder er-
+2 Das Begehren ist dem Eidgenössischen Finanzdepartement34 einzureichen.
+3 Bestreitet in den Fällen nach Artikel 10 Absatz 2 der Bund den Anspruch oder
+erhält der Geschädigte innert dreier Monate keine Stellungnahme, so hat dieser
+innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.35
 
-hält der Geschädigte innert dreier Monate keine Stellungnahme, so hat dieser innert
-weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.32
-Art. 2133
+Art. 2136
 Der Rückgriffsanspruch des Bundes gegen einen Beamten verjährt innert eines Jahres seit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht des Bundes, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
 Art. 22
@@ -473,15 +476,14 @@ Art. 23
 Schadenersatzanspruch des Bundes gegenüber einem Beamten aus Amtspflichtverletzung (Art. 8 und 19) verjährt innert eines Jahres, nachdem die zur Geltendmachung des Anspruches zuständige Dienststelle oder Behörde vom Schaden
 Kenntnis erhalten hat, jedenfalls in fünf Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
-
 2 Wird jedoch der Schadenersatzanspruch aus einer strafbaren Handlung hergeleitet,
 
 für die das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für ihn.
 
-31
+34
 
-32
-33
+35
+36
 
 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
 Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
@@ -520,7 +522,6 @@ Beamten sind als Gesuche um Stellungnahme zum Anspruch im Sinne von Artikel
 10 Absatz 2 zu behandeln; sie sind von Amtes wegen der zuständigen Stelle zu
 übermitteln.
 4 Ist jedoch über ein solches Ermächtigungsgesuch schon entschieden, so ist der Fall
-
 nach altem Recht zu erledigen.
 5 Im übrigen gilt für die Verantwortlichkeit der Beamten und für den Rückgriff des
 
@@ -529,38 +530,39 @@ Art. 27
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle widersprechenden
 Bestimmungen aufgehoben, so insbesondere:
 
-34
-35
-36
+37
+38
 
 10
 
 a.
 
-das Bundesgesetz vom 9. Dezember 185034 über die Verantwortlichkeit der
+das Bundesgesetz vom 9. Dezember 185037 über die Verantwortlichkeit der
 eidgenössischen Behörden und Beamten;
 
 b.
 
-Artikel 91 des Bundesgesetzes vom 5. April 191035 betreffend das schweizerische Postwesen;
+Artikel 91 des Bundesgesetzes vom 5. April 191038 betreffend das schweizerische Postwesen;
 
-c.
-
-die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 192736 über das
-Dienstverhältnis der Bundesbeamten.
 [BS 1 462]
 [BS 7 745, 8 281 Art. 128 Ziff. 3; AS 1997 2452 Art. 69 Ziff. 1. AS 1961 17 Art. 19
 Bst. b]
-SR 172.221.10. Art. 36 erhielt seither eine neue Fassung.
 
 Verantwortlichkeitsgesetz
 
+c.
+
 170.32
 
-Datum des Inkrafttretens: 1. Januar 195937
+die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 192739 über das
+Dienstverhältnis der Bundesbeamten.
 
-37
+Datum des Inkrafttretens: 1. Januar 195940
 
+39
+40
+
+SR 172.221.10. Art. 36 erhielt seither eine neue Fassung.
 BRB vom 18. Juli 1958 (AS 1958 1420)
 
 11
