@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/706_706_706"
 title: "Verordnung vom 16. November 1994 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Verordnung
 513.11
 
 (VOA)
-vom 16. November 1994 (Stand am 25. Januar 2000)
+vom 16. November 1994 (Stand am 19. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 6, 60 Absatz 3, 95 Absatz 3, 104 Absatz 3, 150
 Absatz 1 und 151 Absätze 1 und 2 des Militärgesetzes1 (MG)
-und auf Artikel 9 der Armeeorganisation vom 3. Februar 1995 2 (AO),3
+und auf Artikel 9 der Armeeorganisation vom 3. Februar 19952 (AO),3
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -219,8 +219,8 @@ von eidgenössischen Angehörigen der Armee (Spezialisten) in kantonale
 Formationen ändert nichts an der Bezeichnung als kantonale Truppe.
 
 2 Im Rahmen der Grundsätze nach Absatz 1 ist mit den betroffenen Kantonen eine
-
 einvernehmliche Lösung zu suchen.
+
 Art. 7
 
 Gemischte Formationen
@@ -325,7 +325,7 @@ welche Funktionen Angehörige des Rotkreuzdienstes eingeteilt werden können.
 
 angehende weibliche Angehörige der Armee vorgesehenen Aushebung möglich.7
 
-5. Kapitel: Führungsgehilfen, Spezialisten und Fachoffiziere 8
+5. Kapitel: Führungsgehilfen, Spezialisten und Fachoffiziere8
 Art. 13
 
 Führungsgehilfen
@@ -655,7 +655,7 @@ Art. 24
 
 Verfahren
 
-Das Verfahren für den Vollzug richtet sich nach den Bestimmungen über das militärische Kontrollwesen15 und über die Mutationen in der Armee 16.
+Das Verfahren für den Vollzug richtet sich nach den Bestimmungen über das militärische Kontrollwesen15 und über die Mutationen in der Armee16.
 Art. 2517
 
 13
@@ -667,7 +667,7 @@ Art. 2517
 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 85).
 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 85).
 SR 511.22
-SR 512.51
+[AS 1995 290, 1996 399, 1997 347, 1998 1866]
 Aufgehoben durch Ziff. I der V vom 24. Nov. 1999 (AS 2000 85).
 
 9
@@ -805,7 +805,7 @@ b.
 
 Organisation der Armee
 
-der Oberauditor. 24
+der Oberauditor.24
 
 4 Zugeteilte und Zugewiesene werden für die Ausbildung dem Oberauditor, einem
 
@@ -827,7 +827,7 @@ für die Zugeteilten und Zugewiesenen sinngemäss.26
 urlauben, werden für die Zugeteilten und die Zugewiesenen von derjenigen Verwaltungsstelle wahrgenommen, der diese zugeordnet sind.
 3 Die Kantone führen für die Zugeteilten und Zugewiesenen keine Korpskontrolle
 
-und keine Kontrolle über den Wehrpflichtersatz. 27
+und keine Kontrolle über den Wehrpflichtersatz.27
 4 Die Zuteilung und Zuweisung von Personen nach Artikel 27 bewirkt keine Daten-
 
 erfassung im Personal-Informations-System der Armee (PISA).
@@ -1140,9 +1140,10 @@ auch für das PISA.
 
 in vier zentralen Datenbanken (Truppengattungen, Formationstypen,
 Einheiten, Verwaltungsstellen) folgende anonymen Daten der Armee bearbeitet:
-a.
 
 16
+
+a.
 
 Einheitsdaten, insbesondere Einheitstexte und -nummern;
 
@@ -1214,8 +1215,8 @@ Art. 47
 Allgemeine Bestimmung
 
 Die allgemeinen Datenschutz- und Datensicherheitsbestimmungen des Bundes sind
-anwendbar; insbesondere gelten das Bundesgesetz vom 19. Juni 1992 37 über den
-Datenschutz und dessen Ausführungsbestimmungen, die Informationsschutzverordnung vom 1. Mai 1990 38 sowie die weiteren Informationsschutzvorschriften.
+anwendbar; insbesondere gelten das Bundesgesetz vom 19. Juni 199237 über den
+Datenschutz und dessen Ausführungsbestimmungen, die Informationsschutzverordnung vom 1. Mai 199038 sowie die weiteren Informationsschutzvorschriften.
 
 37
 38
@@ -1296,7 +1297,7 @@ die Verordnung vom 3. Juli 198544 über den Militärischen Frauendienst
 (VMFD).
 
 3. Abschnitt: Übergangsbestimmungen
-Art. 53 - 55 45
+Art. 53 - 5545
 Art. 56
 
 Militärischer Frauendienst
@@ -1344,7 +1345,7 @@ Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS
 
 Organisation der Armee
 
-Art. 58 - 59 47
+Art. 58 - 5947
 Art. 60
 
 Freiwillige nach altem Recht
@@ -1484,8 +1485,8 @@ Kontrollführung zugewiesen ist.
 
 Korpstruppen:
 
-Formationen oder Truppen, die dem Korpskommando
-direkt unterstehen.
+Formationen oder Truppen, die dem
+Korpskommando direkt unterstehen.
 
 Landesverteidigungsdienst:
 
@@ -1528,11 +1529,18 @@ seiner Aufgaben in der Gesamtverteidigung.
 
 Truppeneinheit:
 
-Armeestabsteil, Kompanie, Batterie, Kolonne, Staffel.
+Armeestabsteil, Kompanie, Batterie, Kolonne,
+Staffel.
 
 Truppengattung:
 
 Organisationselement, das Rekrutenschulen durchführt.
+
+22
+
+513.11
+
+Verordnung
 
 Truppenkörper:
 (Verbandstyp)
@@ -1542,13 +1550,7 @@ Bataillon, Abteilung, Geschwader,
 Luftwaffenunterhaltsdienst,
 Luftwaffenbetriebsgruppe.
 
-22
-
-Verordnung
-
 verwaltende Stelle:
-
-513.11
 
 Untergruppe Personelles der Armee oder eine zivile
 Behörde mit militärischen Aufgaben, denen nach
@@ -1571,10 +1573,11 @@ Sollbestandesplatzes übernehmen.
 
 Organisation der Armee
 
-Anhang 2 49
+Anhang 249
 
 49
 
 24
 
-Dieser Anhang und seine Änd. sind in der AS nicht veröffentlicht (siehe AS 2000 85).
+Dieser Anhang und seine Änd. sind in der AS nicht veröffentlicht (siehe AS 2000 85
+2860).

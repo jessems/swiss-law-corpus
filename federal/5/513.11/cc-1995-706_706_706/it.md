@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/706_706_706"
 title: "Ordinanza del 16 novembre 1994 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20000101-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,51 +16,50 @@ sull’organizzazione dell’esercito
 513.11
 
 (OOE)
-del 16 novembre 1994 (Stato 25 gennaio 2000)
+del 16 novembre 1994 (Stato 19 dicembre 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 6, 60 capoverso 3, 95 capoverso 3, 104 capoverso 3,
-150 capoverso 1 e 151 capoversi 1 e 2 della legge militare del 3 febbraio 1995 1
+150 capoverso 1 e 151 capoversi 1 e 2 della legge militare del 3 febbraio 19951
 (LM);
-nonché l'articolo 9 dell'organizzazione dell'esercito del 3 febbraio 1995 2 (OEs),3
+nonché l’articolo 9 dell’organizzazione dell’esercito del 3 febbraio 19952 (OEs),3
 ordina:
 
 Capitolo 1: Disposizioni generali
 Art. 1
 
-Scopo e campo d'applicazione
+Scopo e campo d’applicazione
 
-1 La presente ordinanza regola i principi, le competenze e i compiti nell'ambito del-
+1 La presente ordinanza regola i principi, le competenze e i compiti nell’ambito del-
 
-l'organizzazione dell'esercito.
+l’organizzazione dell’esercito.
 2 Sono fatte salve disposizioni particolari per gli stati maggiori del Consiglio federa-
 
-le, lo stato maggiore dell'esercito, le formazioni di professionisti, la giustizia militare
-e le formazioni per operazioni di mantenimento della pace.
+le, lo stato maggiore dell’esercito, le formazioni di professionisti, la giustizia militare e le formazioni per operazioni di mantenimento della pace.
 Art. 2
 
 Definizioni
 
-I termini utilizzati nella presente ordinanza sono definiti nell'appendice 1.
+I termini utilizzati nella presente ordinanza sono definiti nell’appendice 1.
 Art. 3
 
 Principi organizzativi generali
 
 1È
 
-ammesso scostarsi dal principio dell'organizzazione conforme alla missione
-(art. 1 OEs4) soltanto se sono interessate formazioni puramente d'istruzione.
+ammesso scostarsi dal principio dell’organizzazione conforme alla missione
+(art. 1 OEs4) soltanto se sono interessate formazioni puramente d’istruzione.
 
 2 Per tutte le disposizioni organizzative sono applicabili i seguenti principi:
 
 a.
 
-la legalità, l'opportunità e l'efficienza della struttura e del comando devono
+la legalità, l’opportunità e l’efficienza della struttura e del comando devono
 essere garantite;
 
 b.
 
-la struttura e l'ordinamento del comando devono essere semplici, chiari e
+la struttura e l’ordinamento del comando devono essere semplici, chiari e
 comprensibili;
 
 RU 1995 706
@@ -69,10 +68,10 @@ RS 510.10
 2
 RS 513.1
 3
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
 4
-Nuova espressione giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
+Nuova espressione giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
 1996 163). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 1
@@ -89,11 +88,10 @@ minori affinché possano dedicarsi alla loro attività essenziale;
 d.
 
 formazioni e altre unità organizzative nonché funzioni possono essere create
-unicamente se per loro esiste un chiaro concetto d'impiego, se sono a disposizione i mezzi necessari in personale e materiale e se l'istruzione è assicurata.
+unicamente se per loro esiste un chiaro concetto d’impiego, se sono a disposizione i mezzi necessari in personale e materiale e se l’istruzione è assicurata.
 
-3 La struttura e l'organizzazione di
+3 La struttura e l’organizzazione di una formazione possono essere modificate al
 
-una formazione possono essere modificate al
 massimo ogni quattro anni, a meno che motivi importanti e impellenti giustifichino
 una modificazione.
 Art. 4
@@ -109,15 +107,15 @@ deve esistere una funzione corrispondente;
 
 b.
 
-l'effettivo necessario5 della formazione non deve essere già stato raggiunto;
+l’effettivo necessario5 della formazione non deve essere già stato raggiunto;
 
 c.
 
-nel limite del possibile, devono essere tenute in considerazione le conoscenze acquisite nella vita civile e nell'esercito.
+nel limite del possibile, devono essere tenute in considerazione le conoscenze acquisite nella vita civile e nell’esercito.
 
 2 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 
-sport (DDPS) 6 regola le incorporazioni in dettaglio.
+sport (DDPS)6 regola le incorporazioni in dettaglio.
 
 Capitolo 2: Grandi Unità, corpi di truppa e formazioni
 Art. 5
@@ -127,7 +125,7 @@ e delle formazioni
 
 1 La struttura delle Grandi Unità e il numero dei corpi di truppa e delle formazioni
 
-sono regolati nell'appendice 2 7. Essa stabilisce:
+sono regolati nell’appendice 27. Essa stabilisce:
 
 5
 6
@@ -143,19 +141,19 @@ nonché i corpi di truppa ad esse subordinate;
 b.
 
 il numero dei corpi di truppa e delle formazioni federali e chi deve eseguire
-l'amministrazione e la tenuta del controllo;
+l’amministrazione e la tenuta del controllo;
 
 c.
 
 il numero dei corpi di truppa e delle formazioni cantonali, da quale Cantone
-devono essere messi a disposizione nonché chi deve eseguire l'amministrazione e la tenuta del controllo;
+devono essere messi a disposizione nonché chi deve eseguire l’amministrazione e la tenuta del controllo;
 
 d.
 
 la designazione delle Grandi Unità, dei corpi di truppa e delle formazioni
 nella lingua ufficiale determinata dalla loro composizione linguistica;
 
-Nuova espressione giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU
+Nuova espressione giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU
 2000 85). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Non pubblicato nella RU.
@@ -169,7 +167,7 @@ e.
 i numeri delle formazioni e i segni convenzionali (rappresentazione grafica)
 delle Grandi Unità, dei corpi di truppa e delle formazioni.
 
-2 Il DDPS può procedere alle seguenti modificazioni dell'appendice 2:
+2 Il DDPS può procedere alle seguenti modificazioni dell’appendice 2:
 
 a.
 
@@ -177,7 +175,7 @@ sopprimere, riunire corpi di truppa o formazioni federali e cambiarne la denomin
 
 b.
 
-modificare l'attribuzione amministrativa e della tenuta del controllo nonché i
+modificare l’attribuzione amministrativa e della tenuta del controllo nonché i
 numeri delle formazioni dei corpi di truppa e delle formazioni federali;
 
 c.
@@ -189,9 +187,8 @@ struttura.
 
 a.
 
-le subordinazioni particolari delle truppe d'armata e delle truppe di corpo
-nonché di brigate per l'istruzione e per la trattazione di questioni concernenti
-il personale;
+le subordinazioni particolari delle truppe d’armata e delle truppe di corpo
+nonché di brigate per l’istruzione e per la trattazione di questioni concernenti il personale;
 
 b.
 
@@ -212,26 +209,24 @@ dei reclutati annualmente in un Cantone, il 40 per cento al massimo può essere 
 
 b.
 
-con l'inserimento di giovani nei corpi di truppa e nelle formazioni cantonali
+con l’inserimento di giovani nei corpi di truppa e nelle formazioni cantonali
 devono essere in primo luogo assicurati la costituzione e il mantenimento
 dei tradizionali battaglioni cantonali di fucilieri, di fucilieri di montagna, di
-carabinieri e di carabinieri di montagna. Corpi di truppa e formazioni cantonali al di fuori dell'Arma della fanteria possono essere costituiti o mantenuti
+carabinieri e di carabinieri di montagna. Corpi di truppa e formazioni cantonali al di fuori dell’Arma della fanteria possono essere costituiti o mantenuti
 unicamente se ciò è possibile per tutti i Cantoni;
 
 c.
 
 corpi di truppa e formazioni cantonali possono essere costituiti soltanto se è
-opportuno in rapporto all'impiego e all'equipaggiamento e se i quadri necessari possono essere forniti dai Cantoni;
+opportuno in rapporto all’impiego e all’equipaggiamento e se i quadri necessari possono essere forniti dai Cantoni;
 
 d.
 
-l'incorporazione di singoli militari provenienti da altri Cantoni o di militari
+l’incorporazione di singoli militari provenienti da altri Cantoni o di militari
 federali (specialisti) in formazioni cantonali non influisce sulla designazione
 di truppa cantonale.
 
-2 Nell'ambito dei principi giusta il capoverso 1, occorre cercare una soluzione con-
-
-sensuale con i Cantoni interessati.
+2 Nell’ambito dei principi giusta il capoverso 1, occorre cercare una soluzione consensuale con i Cantoni interessati.
 
 3
 
@@ -255,9 +250,7 @@ possibile in base al numero dei giovani a disposizione (art. 6 cpv. 1 lett. a);
 
 b.
 
-la Confederazione mette a disposizione lo stato maggiore del corpo di
-truppa, la compagnia di stato maggiore, la compagnia d'ordigni filoguidati
-anticarro, la compagnia pesante e altre unità che appaiono una sola volta nel
+la Confederazione mette a disposizione lo stato maggiore del corpo di truppa, la compagnia di stato maggiore, la compagnia d’ordigni filoguidati anticarro, la compagnia pesante e altre unità che appaiono una sola volta nel
 corpo di truppa nonché eventualmente compagnie miste di fucilieri e di carabinieri, o di fucilieri di montagna e di carabinieri di montagna.
 
 2 Per formazioni miste di altre Armi e servizi ausiliari, è applicabile per analogia il
@@ -267,7 +260,7 @@ Art. 8
 
 Potere di disposizione dei Cantoni
 
-1 Per il servizio d'ordine, i Cantoni dispongono esclusivamente dei corpi di truppa e
+1 Per il servizio d’ordine, i Cantoni dispongono esclusivamente dei corpi di truppa e
 
 delle formazioni da loro messi a disposizione.
 2 Con la promulgazione del servizio di difesa nazionale cade il potere dei Cantoni di
@@ -279,8 +272,8 @@ Compiti amministrativi speciali dei Cantoni
 
 1 Le formazioni federali sono assegnate ai Cantoni per il disbrigo di compiti ammi-
 
-nistrativi, segnatamente compiti nell'ambito delle ispezioni e del tiro obbligatorio.
-2 L'assegnazione avviene da parte del DDPS.
+nistrativi, segnatamente compiti nell’ambito delle ispezioni e del tiro obbligatorio.
+2 L’assegnazione avviene da parte del DDPS.
 
 Capitolo 4: Militari donne
 Art. 10
@@ -289,13 +282,13 @@ Posizione giuridica e obbligo di prestare servizio militare
 
 1 Le disposizioni della presente ordinanza sono applicabili anche ai militari donne.
 2 Le Svizzere abili al servizio che sono disposte ad assumere la funzione prevista per
-loro diventano soggette all'obbligo di prestare servizio militare.
+loro diventano soggette all’obbligo di prestare servizio militare.
 
 Art. 11
 
 Incorporazione
 
-I militari donne sono attribuiti alle Armi e ai servizi ausiliari giusta l'articolo 4 dell'OEs. Sono applicabili i seguenti principi:
+I militari donne sono attribuiti alle Armi e ai servizi ausiliari giusta l’articolo 4 dell’OEs. Sono applicabili i seguenti principi:
 a.
 
 4
@@ -309,8 +302,8 @@ O
 
 b.
 
-devono esistere possibilità per l'istruzione tecnica, eventualmente anche per
-l'istruzione fondamentale del soldato, unitamente ai militari uomini;
+devono esistere possibilità per l’istruzione tecnica, eventualmente anche per
+l’istruzione fondamentale del soldato, unitamente ai militari uomini;
 
 c. 8 l’incorporazione in una funzione che comporti l’impiego personale di armi è
 ammessa soltanto quando il previsto impiego di armi serve per l’autodifesa o
@@ -325,15 +318,13 @@ Personale del Servizio della Croce Rossa
 1 Le disposizioni del presente capitolo sono applicabili per analogia anche al perso-
 
 nale del Servizio della Croce Rossa, sempreché il diritto federale non preveda regolamentazioni particolari.
-2 Il DDPS stabilisce in modo definitivo, nelle tabelle dell'effettivo regolamentare
+2 Il DDPS stabilisce in modo definitivo, nelle tabelle dell’effettivo regolamentare
 
 (art. 17 cpv. 1), in quali funzioni può essere incorporato il personale del Servizio
 della Croce Rossa.
-3 Un passaggio dal Servizio della Croce Rossa nell’esercito è possibile soltanto at-
+3 Un passaggio dal Servizio della Croce Rossa nell’esercito è possibile soltanto attraverso il reclutamento ordinario previsto per i futuri militari donne.9
 
-traverso il reclutamento ordinario previsto per i futuri militari donne. 9
-
-Capitolo 5: Aiuti di comando, specialisti e ufficiali specialisti 10
+Capitolo 5: Aiuti di comando, specialisti e ufficiali specialisti10
 Art. 13
 
 Aiuti di comando
@@ -351,24 +342,21 @@ Art. 15
 
 Incorporazione e impiego degli ufficiali di stato maggiore generale
 
-1 Dopo il compimento dei servizi d'istruzione prescritti, i futuri ufficiali
+1 Dopo il compimento dei servizi d’istruzione prescritti, i futuri ufficiali di stato
 
-di stato
 maggiore generale sono accolti nel Corpo degli ufficiali di stato maggiore generale.
-Di regola, essi vi rimangono fino al proscioglimento dall'obbligo di prestare servizio
+Di regola, essi vi rimangono fino al proscioglimento dall’obbligo di prestare servizio
 militare.
+2 Per principio, essi sono incorporati negli stati maggiori delle Grandi Unità in qualità di aiuti di comando.
 
-2 Per principio, essi sono incorporati negli stati maggiori delle Grandi Unità in qua-
-
-lità di aiuti di comando.
 8
 9
 10
 
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
-Introdotto dal n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 85).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 85).
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
 
 5
@@ -385,9 +373,9 @@ Art. 16
 Incorporazione e impiego degli ulteriori aiuti di comando
 e degli specialisti
 
-Il DDPS determina l'incorporazione e l'impiego degli ulteriori aiuti di comando e
-degli specialisti mediante l'emanazione delle tabelle dell'effettivo regolamentare (art.
-17 cpv. 1).
+Il DDPS determina l’incorporazione e l’impiego degli ulteriori aiuti di comando e
+degli specialisti mediante l’emanazione delle tabelle dell’effettivo regolamentare
+(art. 17 cpv. 1).
 Art. 16a11
 
 Ufficiali specialisti
@@ -452,8 +440,8 @@ stati maggiori del Consiglio federale e della riserva di personale.
 
 6
 
-Introdotto dal n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996 163).
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Introdotto dal n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996 163).
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
 
 513.11
@@ -467,9 +455,9 @@ Art. 17
 Effettivo regolamentare ed effettivo necessario dei corpi di truppa
 e delle formazioni
 
-1 Le funzioni esistenti nell’esercito figurano nelle tabelle dell’effettivo regolamentare
+1 Le funzioni esistenti nell’esercito figurano nelle tabelle dell’effettivo regolamenta-
 
-dei corpi di truppa e delle formazioni.
+re dei corpi di truppa e delle formazioni.
 2 Le funzioni esaurientemente menzionate nelle tabelle dell’effettivo regolamentare
 
 devono essere occupate, nel limite del possibile, con il numero di militari previsto
@@ -498,15 +486,15 @@ Art. 19
 
 Effettivo reale delle formazioni
 
-L'effettivo reale di una determinata formazione risulta dal totale delle persone soggette all'obbligo di prestare servizio militare incorporate in detta formazione; esso
-dev'essere regolarmente adattato al corrispondente effettivo necessario della formazione.
+L’effettivo reale di una determinata formazione risulta dal totale delle persone soggette all’obbligo di prestare servizio militare incorporate in detta formazione; esso
+dev’essere regolarmente adattato al corrispondente effettivo necessario della formazione.
 
 Capitolo 7: Riserva di personale
 Art. 20
 
 Incorporazione nella riserva di personale
 
-1 I militari che non sono o non sono più incorporati in formazioni dell'esercito ven-
+1 I militari che non sono o non sono più incorporati in formazioni dell’esercito ven-
 
 gono incorporati nella riserva di personale. Fanno eccezione a questa regola i membri degli stati maggiori del Consiglio federale.
 2 Nella riserva di personale sono segnatamente incorporati i militari che:
@@ -525,7 +513,7 @@ incorporati in una nuova formazione o funzione;
 
 c.
 
-hanno assolto totalmente il loro obbligo di prestare servizio, sempreché l'effettivo necessario della formazione nella quale sono incorporati non risulti
+hanno assolto totalmente il loro obbligo di prestare servizio, sempreché l’effettivo necessario della formazione nella quale sono incorporati non risulti
 insufficiente;
 
 d.
@@ -541,24 +529,25 @@ impiegati regolarmente come insegnanti in scuole e corsi militari;
 f.
 
 in virtù delle loro conoscenze, della loro attività professionale o delle loro
-attitudini particolari sono impiegati regolarmente come personale d'esercizio
+attitudini particolari sono impiegati regolarmente come personale d’esercizio
 o di manutenzione in scuole e corsi;
 
 g.
 
 quali medici, in virtù della loro attività professionale e della loro idoneità a
-prestare servizio, sono impiegati regolarmente per il reclutamento o l'esercizio di stazioni di depistaggio;
+prestare servizio, sono impiegati regolarmente per il reclutamento o l’esercizio di stazioni di depistaggio;
 
 h.
 
 in virtù delle loro conoscenze, della loro attività professionale o della loro
 idoneità al servizio sono impiegati regolarmente come personale ausiliario
-nell'amministrazione militare e nelle sue aziende;
+nell’amministrazione militare e nelle sue aziende;
 
 i.
 
-in seguito a congedo per l'estero si trovano ininterrottamente all'estero da più
-di tre anni civili e, in caso di mobilitazione generale dell'esercito, non devono entrare in servizio;
+in seguito a congedo per l’estero si trovano ininterrottamente all’estero da
+più di tre anni civili e, in caso di mobilitazione generale dell’esercito, non
+devono entrare in servizio;
 
 k.
 
@@ -566,12 +555,12 @@ k.
 
 l.
 
-come militari donne, incluso il personale del Servizio della Croce Rossa,
-sono esonerati dall'obbligo di prestare servizio senza peraltro essere prosciolti dall'obbligo di prestare servizio militare.
+come militari donne, incluso il personale del Servizio della Croce Rossa, sono esonerati dall’obbligo di prestare servizio senza peraltro essere prosciolti
+dall’obbligo di prestare servizio militare.
 
 3 Di regola, i militari uomini possono essere incorporati nella riserva di personale
 
-unicamente se l'effettivo necessario delle formazioni è garantito.
+unicamente se l’effettivo necessario delle formazioni è garantito.
 Art. 21
 
 Struttura della riserva di personale
@@ -586,13 +575,13 @@ a.
 8
 
 del personale di servizio:
-1. insegnanti (militari giusta l'art. 20 cpv. 2 lett. a, b, e),
-2. personale per la manutenzione (militari giusta l'art. 20 cpv. 2 lett. a, b,
+1. insegnanti (militari giusta l’art. 20 cpv. 2 lett. a, b, e),
+2. personale per la manutenzione (militari giusta l’art. 20 cpv. 2 lett. a, b,
 f, h),
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
 RS 519.2
-Abrogata dal n. I dell'O del 24 nov. 1999 (RU 2000 85).
+Abrogata dal n. I dell’O del 24 nov. 1999 (RU 2000 85).
 
 513.11
 
@@ -605,7 +594,7 @@ b.
 personale d’esercizio (militari giusta l’art. 20 cpv. 2 lett. a, b, f, g, h),
 personale amministrativo (militari giusta l’art. 20 cpv. 2 lett. a, b, h);
 
-di militari giusta l'articolo 20 capoverso 2 lettere a–d ed i–l, che non possono più essere chiamati a servizi d'istruzione.
+di militari giusta l’articolo 20 capoverso 2 lettere a–d ed i–l, che non possono più essere chiamati a servizi d’istruzione.
 
 Art. 22
 
@@ -614,11 +603,11 @@ del personale di servizio
 
 1 Le funzioni del personale di servizio della riserva di personale i cui membri de-
 
-vono compiere servizi d'istruzione sono indicate nelle tabelle dell'effettivo regolamentare. Dette tabelle sono allestite dal DDPS.
+vono compiere servizi d’istruzione sono indicate nelle tabelle dell’effettivo regolamentare. Dette tabelle sono allestite dal DDPS.
 2 Il personale di servizio può comprendere al massimo 30’000 membri della riserva
 
 di personale.15
-3 Le funzioni indicate nelle tabelle dell'effettivo regolamentare possono essere oc-
+3 Le funzioni indicate nelle tabelle dell’effettivo regolamentare possono essere oc-
 
 cupate unicamente con il numero di militari previsto.
 4 Nella riserva di personale non è creata alcuna riserva di mobilitazione.
@@ -653,15 +642,13 @@ c.
 Cantone:
 il Cantone di Berna.
 
-2 In caso di divergenze sull’attribuzione di militari all’interno della riserva di perso-
-
-nale, decide il Grpes d’intesa con gli organi interessati.
+2 In caso di divergenze sull’attribuzione di militari all’interno della riserva di personale, decide il Grpes d’intesa con gli organi interessati.
 15
 16
 
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
 
 9
@@ -674,7 +661,8 @@ Art. 24
 
 Procedura
 
-La procedura per l’esecuzione si fonda sulle disposizioni dell’OC PISA17 e dell’ordinanza del 21 dicembre 1981 18 sulle promozioni e le mutazioni nell’esercito.
+La procedura per l’esecuzione si fonda sulle disposizioni dell’OC PISA17 e
+dell’ordinanza del 21 dicembre 198118 sulle promozioni e le mutazioni nell’esercito.
 Art. 2519
 
 Capitolo 8: Attribuzione e assegnazione di persone all’esercito
@@ -687,10 +675,10 @@ Scopo e definizione
 
 servizio militare o escluse dal prestare servizio militare possono avvenire unicamente se per determinati funzioni o compiti nell’esercito non vi sono, o non in numero sufficiente, persone adatte soggette all’obbligo di prestare servizio militare.
 2 Le persone secondo l’articolo 27 sono incorporate in funzioni indicate nelle tabelle
-
 dell’effettivo regolamentare dell’esercito (attribuzioni), oppure, senza occupare un
 posto dell’effettivo regolamentare, sono assegnate all’esercito per il disbrigo di altri
 compiti (assegnazioni).
+
 Art. 27
 
 Presupposti per l’attribuzione e l’assegnazione
@@ -703,9 +691,9 @@ gli Svizzeri che si mettono volontariamente a disposizione e che non sono
 soggetti all’obbligo di prestare servizio di protezione;
 
 b.20 le Svizzere che si mettono volontariamente a disposizione e:
-1. non sono già soggette all'obbligo di prestare servizio militare (art. 3
+1. non sono già soggette all’obbligo di prestare servizio militare (art. 3
 LM) o servizio di protezione civile,
-2. sono indispensabili all'esercito;
+2. sono indispensabili all’esercito;
 c.
 
 17
@@ -716,15 +704,15 @@ c.
 10
 
 gli Svizzeri che dopo la promulgazione del servizio di difesa nazionale non
-sono ancora soggetti all'obbligo militare, e:
+sono ancora soggetti all’obbligo militare, e:
 1. si mettono a disposizione volontariamente,
-2. sono assolutamente necessari all'esercito per il servizio di difesa nazionale,
-3. non sono soggetti all'obbligo di prestare servizio di protezione;
+2. sono assolutamente necessari all’esercito per il servizio di difesa nazionale,
+3. non sono soggetti all’obbligo di prestare servizio di protezione;
 
 RS 511.22
-RS 512.51
+[RU 1995 290, 1996 399, 1997 347, 1998 1866]
 Abrogato dal n. I dell’O del 24 nov. 1999 (RU 2000 85).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
 
 513.11
@@ -752,7 +740,7 @@ Posizione giuridica
 
 1 Gli attribuiti e gli assegnati hanno gli stessi diritti e obblighi degli altri militari; essi
 
-sono segnatamente soggetti all'obbligo di prestare servizio militare.
+sono segnatamente soggetti all’obbligo di prestare servizio militare.
 2 Essi sono soggetti agli obblighi fuori dal servizio soltanto se sono equipaggiati in
 
 modo corrispondente.
@@ -764,31 +752,31 @@ alcun comando, non possono essere nominati ufficiali specialisti e non ricevono 
 
 statuto. In servizio attivo portano inoltre il bracciale federale. Il personale sanitario
 porta il bracciale con il segno di protezione della Croce Rossa nonché una targhetta
-di riconoscimento e una carta d'identità speciale con il segno di protezione.
+di riconoscimento e una carta d’identità speciale con il segno di protezione.
 
 Sezione 2: Procedura
 Art. 29
 
 Competenze
 
-1 Il cancelliere della Confederazione, il direttore dell'Ufficio centrale della difesa e i
+1 Il cancelliere della Confederazione, il direttore dell’Ufficio centrale della difesa e i
 
 segretari generali del Dipartimento di giustizia e polizia e del Dipartimento federale
-dell'interno decidono le attribuzioni e le assegnazioni agli stati maggiori del Consiglio federale e provvedono inoltre all'istruzione di queste persone.
-2 Le attribuzioni e le assegnazioni all'esercito sono decise:
+dell’interno decidono le attribuzioni e le assegnazioni agli stati maggiori del Consiglio federale e provvedono inoltre all’istruzione di queste persone.
+2 Le attribuzioni e le assegnazioni all’esercito sono decise:
 
 21
 22
 23
 24
 
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
-Abrogato dal n. I dell'O del 24 nov. 19990 (RU 2000 85).
+Abrogato dal n. I dell’O del 24 nov. 19990 (RU 2000 85).
 
 11
 
@@ -809,9 +797,9 @@ dal comando dell’esercito, su proposta dei comandanti delle Grandi Unità;
 
 b.
 
-dall'uditore in capo. 26
+dall’uditore in capo.26
 
-4 Le persone attribuite o assegnate sono subordinate, per l'istruzione, all'uditore in
+4 Le persone attribuite o assegnate sono subordinate, per l’istruzione, all’uditore in
 
 capo, a un ufficio federale o a un gruppo e a una Grande Unità in caso di servizio
 attivo; è fatto salvo il capoverso 1.27
@@ -819,26 +807,23 @@ Art. 30
 
 Attribuzione o assegnazione a formazioni o funzioni
 
-In occasione dell'attribuzione o dell'assegnazione a formazioni o funzioni e della
+In occasione dell’attribuzione o dell’assegnazione a formazioni o funzioni e della
 determinazione dei compiti, occorre tener conto delle attitudini fisiche, psichiche e
-professionali nonché di un'eventuale istruzione militare.
+professionali nonché di un’eventuale istruzione militare.
 Art. 31
 
 Obbligo di notificazione e controlli
 
-1 Le disposizioni sull'obbligo di notificazione delle persone soggette all'obbligo mi-
+1 Le disposizioni sull’obbligo di notificazione delle persone soggette all’obbligo mi-
 
-litare (art. 27 LM) sono applicabili per analogia agli attribuiti e agli assegnati. 28
-2 L'amministrazione e la tenuta del controllo, compresi i controlli dei congedi per
-
-l'estero, degli assegnati e degli attribuiti, sono effettuati dall'organo amministrativo
+litare (art. 27 LM) sono applicabili per analogia agli attribuiti e agli assegnati.28
+2 L’amministrazione e la tenuta del controllo, compresi i controlli dei congedi per
+l’estero, degli assegnati e degli attribuiti, sono effettuati dall’organo amministrativo
 cui sono subordinati.
 3 Per gli attribuiti e gli assegnati, i Cantoni non tengono alcun controllo di corpo né
 
-alcun controllo sulla tassa d’esenzione dall’obbligo militare. 29
-4 L'assegnazione e l'attribuzione di persone giusta l'articolo 27 non comporta alcuna
-
-registrazione di dati nel sistema di gestione del personale dell'esercito (PISA).
+alcun controllo sulla tassa d’esenzione dall’obbligo militare.29
+4 L’assegnazione e l’attribuzione di persone giusta l’articolo 27 non comporta alcuna registrazione di dati nel sistema di gestione del personale dell’esercito (PISA).
 
 25
 26
@@ -848,15 +833,15 @@ registrazione di dati nel sistema di gestione del personale dell'esercito (PISA)
 
 12
 
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
 
 513.11
@@ -886,22 +871,22 @@ Art. 33
 
 Scopo della gestione
 
-La gestione dell'effettivo del personale ha lo scopo di:
+La gestione dell’effettivo del personale ha lo scopo di:
 a.
 
-garantire una copertura possibilmente ottimale dell'effettivo necessario dei
-corpi di truppa e delle formazioni nell'esercito;
+garantire una copertura possibilmente ottimale dell’effettivo necessario dei
+corpi di truppa e delle formazioni nell’esercito;
 
 b.
 
 compensare le diminuzioni e altre mutazioni negli effettivi del personale
-grazie a un rilevamento rapido e completo e mediante adeguate misure in
-caso di bisogno di giovani o per mezzo di nuove incorporazioni e trasferimenti (equilibrare l'effettivo);
+grazie a un rilevamento rapido e completo e mediante adeguate misure in caso di bisogno di giovani o per mezzo di nuove incorporazioni e trasferimenti
+(equilibrare l’effettivo);
 
 c.
 
 sfruttare in modo ottimale le conoscenze acquisite dai militari sia nella vita
-civile sia nell'esercito.
+civile sia nell’esercito.
 
 Sezione 2: Compiti e organi competenti
 Art. 34
@@ -915,17 +900,17 @@ Aggruppamento dello stato maggiore generale
 
 1 Lo Stato maggiore generale sorveglia la pianificazione e la gestione degli effettivi
 
-del personale dell'esercito.30
-2 Il Gruppo del personale dell'esercito dello Stato maggiore generale (Gr Pers Es)
+del personale dell’esercito.30
+2 Il Gruppo del personale dell’esercito dello Stato maggiore generale (Gr Pers Es)
 
-pianifica e gestisce gli effettivi del personale dell'esercito; esso svolge segnatamente
+pianifica e gestisce gli effettivi del personale dell’esercito; esso svolge segnatamente
 i seguenti compiti:31
 30
 31
 
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
 
 13
@@ -966,7 +951,6 @@ Uffici incaricati dell’amministrazione e della tenuta del controllo
 sorvegliano anche gli effettivi del personale delle formazioni loro assegnate per
 l’amministrazione e per la tenuta del controllo.
 2 Gli uffici incaricati dell’amministrazione e della tenuta del controllo eseguono le
-
 decisioni del Gruppo del personale dell’esercito34 in materia di pianificazione e di
 gestione.
 
@@ -979,7 +963,7 @@ Principi
 
 1 I dati raccolti e utilizzati per assolvere il compito, stabilito dalla legge, di equili-
 
-brare gli effettivi (art. 95 cpv. 5 LM), possono essere trattati unicamente nella misura in cui ciò è necessario per la pianificazione e la gestione degli effettivi del personale dell'esercito.35
+brare gli effettivi (art. 95 cpv. 5 LM), possono essere trattati unicamente nella misura in cui ciò è necessario per la pianificazione e la gestione degli effettivi del personale dell’esercito.35
 
 32
 33
@@ -988,13 +972,13 @@ brare gli effettivi (art. 95 cpv. 5 LM), possono essere trattati unicamente nell
 
 14
 
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuova espressione giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
+Nuova espressione giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
 1996 163). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
 
 513.11
@@ -1004,20 +988,20 @@ O
 2 Sempreché i dati personali non siano assolutamente necessari per la gestione degli
 effettivi, vengono raccolti e utilizzati dati anonimi.
 3 I dati personali devono in primo luogo essere ricavati dal PISA.
-4 Gli uffici competenti per la pianificazione e la gestione degli effettivi dell'esercito
-
+4 Gli uffici competenti per la pianificazione e la gestione degli effettivi dell’esercito
 non acquisiscono da sé dati personali per tali scopi né tengono collezioni permanenti
 di dati personali.
+
 Art. 38
 
 Dati dal PISA
 
 1 Nel
 
-Sistema di condotta e d'informazione per l'organizzazione dell'esercito
-(FISAO; art 44) sono messi a disposizione del Gr Pers Es tutti i dati del PISA, elaborabili unicamente in modo anonimo, per la pianificazione e la gestione degli effettivi del personale dell'esercito (art. 32 e 33), nonché per l'adempimento dei suoi
-compiti giusta l'articolo 35 mediante una procedura di richiamo (p. es. trasferimento
-elettronico di dati). Con il PISA vengono inoltre effettuate analisi. 36
+Sistema di condotta e d’informazione per l’organizzazione dell’esercito
+(FISAO; art 44) sono messi a disposizione del Gr Pers Es tutti i dati del PISA, elaborabili unicamente in modo anonimo, per la pianificazione e la gestione degli effettivi del personale dell’esercito (art. 32 e 33), nonché per l’adempimento dei suoi
+compiti giusta l’articolo 35 mediante una procedura di richiamo (p. es. trasferimento
+elettronico di dati). Con il PISA vengono inoltre effettuate analisi.36
 2 Per gli scopi secondo il capoverso 1, invece dei dati anonimi possono essere trattati
 dati personali dal PISA se questi contengono unicamente le indicazioni seguenti:
 
@@ -1034,9 +1018,11 @@ Art. 39
 
 Dati da altre collezioni di dati di organi federali
 
-1 Il Gruppo del personale dell'esercito può procurarsi dati anonimi da altre collezioni
+1 Il Gruppo del personale dell’esercito può procurarsi dati anonimi da altre collezio-
 
-di dati di organi federali, per l'esecuzione dei compiti indicati all'articolo 35, e registrarli nel FISAO (art. 44), se la pianificazione e la gestione degli effettivi del personale lo esigono.
+ni di dati di organi federali, per l’esecuzione dei compiti indicati all’articolo 35, e
+registrarli nel FISAO (art. 44), se la pianificazione e la gestione degli effettivi del
+personale lo esigono.
 2 I dati personali da tali collezioni di dati possono essere acquisiti unicamente se:
 
 a.
@@ -1056,11 +1042,11 @@ trasferimento elettronico di dati).
 37
 38
 
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
 
 15
@@ -1071,7 +1057,7 @@ Organizzazione dell’esercito
 
 4 Il trattamento dei dati per la pianificazione e la gestione degli effettivi del perso-
 
-nale dell'esercito sottostà alle stesse disposizioni legali sulla protezione dei dati valide per il trattamento da parte dei rispettivi detentori della collezione di dati.
+nale dell’esercito sottostà alle stesse disposizioni legali sulla protezione dei dati valide per il trattamento da parte dei rispettivi detentori della collezione di dati.
 5 Detti dati personali devono essere resi anonimi o distrutti il più tardi due anni dopo
 
 il ricevimento.
@@ -1082,24 +1068,24 @@ Comunicazione di dati
 1 I dati personali provenienti da altre collezioni di dati di organi federali, trattati per
 
 la pianificazione e la gestione, possono essere comunicati unicamente al PISA e agli
-organi incaricati dell'amministrazione e della tenuta del controllo, a condizione che:
+organi incaricati dell’amministrazione e della tenuta del controllo, a condizione che:
 a.
 
-esista una base legale per la comunicazione di detti dati da parte delle persone interessate al PISA o agli uffici incaricati dell'amministrazione e della
+esista una base legale per la comunicazione di detti dati da parte delle persone interessate al PISA o agli uffici incaricati dell’amministrazione e della
 tenuta del controllo;
 
 b.
 
-il PISA o gli uffici incaricati dell'amministrazione e della tenuta del controllo abbiano bisogno di questi dati per svolgere il loro compito legale.
+il PISA o gli uffici incaricati dell’amministrazione e della tenuta del controllo abbiano bisogno di questi dati per svolgere il loro compito legale.
 
 2 I dati anonimi e le analisi possono essere comunicati ad altri organi per lo svolgi-
 
 mento dei loro compiti, se sono rispettate le prescrizioni generali sulla tutela del segreto.
 Art. 41
 
-Diritto all'informazione
+Diritto all’informazione
 
-Affinché le persone interessate possano far valere il proprio diritto all'informazione,
+Affinché le persone interessate possano far valere il proprio diritto all’informazione,
 devono essere loro comunicati, su richiesta, i detentori delle collezioni di dati dalle
 quali sono stati ricavati i dati che le concernono.
 
@@ -1107,13 +1093,13 @@ Sezione 4:
 Sistemi per la pianificazione e la gestione degli effettivi del personale
 Art. 42
 
-Banche centrali di dati per la condotta dell'esercito
+Banche centrali di dati per la condotta dell’esercito
 
-1 Le banche centrali di dati per la condotta dell'esercito (ZDA) mettono a disposi-
+1 Le banche centrali di dati per la condotta dell’esercito (ZDA) mettono a disposi-
 
 zione dati di base alle truppe e alle unità amministrative del DDPS allacciate nonché
-ai sistemi di condotta dell'esercito.
-2 Sono trattati i seguenti dati di base anonimi dell'esercito:
+ai sistemi di condotta dell’esercito.
+2 Sono trattati i seguenti dati di base anonimi dell’esercito:
 
 16
 
@@ -1128,7 +1114,7 @@ dati sui tipi di formazioni, segnatamente funzioni, gradi, effettivi regolamenta
 c.
 
 dati sulle unità, segnatamente codice linguistico, uffici incaricati della tenuta
-del controllo e dell'amministrazione, Cantoni competenti per compiti particolari;
+del controllo e dell’amministrazione, Cantoni competenti per compiti particolari;
 
 d.
 
@@ -1148,14 +1134,14 @@ Banca di dati delle truppe
 
 1 La banca di dati delle truppe (TRPB) è lo strumento di base, di controllo, di infor-
 
-mazione e di lavoro per gli organi del DDPS incaricati dell'amministrazione che vi
+mazione e di lavoro per gli organi del DDPS incaricati dell’amministrazione che vi
 sono collegati, segnatamente anche per il PISA.
-2 I seguenti dati anonimi dell'esercito sono trattati in quattro banche centrali di dati
+2 I seguenti dati anonimi dell’esercito sono trattati in quattro banche centrali di dati
+(Armi, tipi di formazioni, unità, organi incaricati dell’amministrazione):
 
-(Armi, tipi di formazioni, unità, organi incaricati dell'amministrazione):
 a.
 
-dati sulle unità, segnatamente denominazioni e numeri d'unità;
+dati sulle unità, segnatamente denominazioni e numeri d’unità;
 
 b.
 
@@ -1166,25 +1152,25 @@ c.
 
 dati che si riferiscono alle unità, segnatamente codici concernenti prestazioni
 di servizio, lingua, impiego, organi incaricati della tenuta del controllo e
-dell'amministrazione, Cantoni competenti per l'adempimento di compiti particolari e dati di base della mobilitazione.
+dell’amministrazione, Cantoni competenti per l’adempimento di compiti particolari e dati di base della mobilitazione.
 
 Art. 44
 
-Sistema di condotta e d'informazione per l'organizzazione
-dell'esercito
+Sistema di condotta e d’informazione per l’organizzazione
+dell’esercito
 
 1 Nel FISAO sono raccolti e trattati, sulla base dei dati e delle analisi ricavati dal PISA (art. 38), dalle ZDA e da altre collezioni di dati di organi federali (altre collezioni di dati; art. 39), tutti i dati necessari alla pianificazione e alla gestione.
 2 Sono segnatamente registrati e trattati i seguenti dati:
 
 a.
 
-dati concernenti gli effettivi regolamentari di tutte le formazioni dell'esercito,
-dati dell'esercito e della riserva di personale;
+dati concernenti gli effettivi regolamentari di tutte le formazioni
+dell’esercito, dati dell’esercito e della riserva di personale;
 
 b.
 
-dati delle ZDA e del PISA e loro analisi per la compensazione tra l'effettivo
-reale, regolamentare e necessario (nuove incorporazioni e trasferimenti necessari per ragioni d'effettivo);
+dati delle ZDA e del PISA e loro analisi per la compensazione tra l’effettivo
+reale, regolamentare e necessario (nuove incorporazioni e trasferimenti necessari per ragioni d’effettivo);
 
 c.
 
@@ -1194,13 +1180,13 @@ d.
 
 dati delle ZDA e dati personali del PISA (art. 38 cpv. 2) e da altre collezioni
 di dati (art. 39 cpv. 2) per sfruttare le conoscenze dei militari acquisite nella
-vita civile e nell'esercito (nuove incorporazioni e trasferimenti di specialisti).
+vita civile e nell’esercito (nuove incorporazioni e trasferimenti di specialisti).
 
 Art. 45
 
 Titolare delle banche di dati
 
-Il Gruppo del personale dell'esercito è titolare delle collezioni di dati ZDA, TRPB e
+Il Gruppo del personale dell’esercito è titolare delle collezioni di dati ZDA, TRPB e
 FISAO.
 
 17
@@ -1224,15 +1210,15 @@ Art. 47
 
 Disposizioni generali
 
-Sono applicabili le disposizioni generali della Confederazione sulla protezione e sicurezza dei dati, segnatamente la legge federale del 18 giugno 199239 sulla protezione dei dati e le sue disposizioni d'esecuzione, l'ordinanza del 1° maggio 199040
-sulla protezione d'informazioni militari, nonché le ulteriori prescrizioni sulla protezione delle informazioni.
+Sono applicabili le disposizioni generali della Confederazione sulla protezione e sicurezza dei dati, segnatamente la legge federale del 18 giugno 199239 sulla protezione dei dati e le sue disposizioni d’esecuzione, l’ordinanza del 1° maggio 199040
+sulla protezione d’informazioni militari, nonché le ulteriori prescrizioni sulla protezione delle informazioni.
 Art. 4841
 
 Misure di sicurezza
 
 I servizi informatici competenti del DDPS e dello Stato maggiore generale emanano
-istruzioni sulle misure di sicurezza in materia di costruzioni, d'organizzazione e di
-tecnica segnatamente contro l'accesso non autorizzato a dati e collezioni di dati,
+istruzioni sulle misure di sicurezza in materia di costruzioni, d’organizzazione e di
+tecnica segnatamente contro l’accesso non autorizzato a dati e collezioni di dati,
 nonché il trattamento non autorizzato di dati.
 Art. 49
 
@@ -1240,20 +1226,20 @@ Controllo
 
 Gli incaricati della protezione dei dati del DDPS e dello Stato maggiore generale42
 controllano periodicamente mediante sondaggi il trattamento dei dati personali nel
-FISAO e vigilano sull'osservanza delle disposizioni sulla comunicazione e sullo
+FISAO e vigilano sull’osservanza delle disposizioni sulla comunicazione e sullo
 scambio. A tale scopo essi possono prendere visione dei dati e dei sistemi.
 Art. 50
 
 Responsabilità e vigilanza
 
-1 Il capo del Gruppo del personale dell'esercito è responsabile per le ZDA, il TRPB e
+1 Il capo del Gruppo del personale dell’esercito è responsabile per le ZDA, il TRPB
 
-il FISAO.
+e il FISAO.
 2 I servizi informatici competenti del DDPS e dello Stato maggiore generale sono
 
-responsabili della manutenzione tecnica e della sicurezza nonché dell'osservanza del
-diritto d'accesso.
-3 Il Capo dello stato maggiore generale esercita l'alta vigilanza.
+responsabili della manutenzione tecnica e della sicurezza nonché dell’osservanza del
+diritto d’accesso.
+3 Il Capo dello stato maggiore generale esercita l’alta vigilanza.
 
 39
 40
@@ -1264,9 +1250,9 @@ diritto d'accesso.
 
 RS 235.1
 RS 510.411
-Nuovo testo giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
+Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1996
 163).
-Nuova espressione giusta il n. I dell'O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
+Nuova espressione giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU
 1996 163). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 513.11
@@ -1277,9 +1263,7 @@ Capitolo 10: Disposizioni finali
 Sezione 1: Esecuzione
 Art. 51
 1 Il DDPS emana le disposizioni d’esecuzione necessarie.
-2 Il DDPS è incaricato dell’esecuzione della presente ordinanza; la Cancelleria fede-
-
-rale e il Dipartimento federale di giustizia e polizia sono competenti per l’esecuzione
+2 Il DDPS è incaricato dell’esecuzione della presente ordinanza; la Cancelleria federale e il Dipartimento federale di giustizia e polizia sono competenti per l’esecuzione
 nell’ambito degli stati maggiori del Consiglio federale.43
 
 Sezione 2: Diritto previgente: abrogazione
@@ -1287,16 +1271,16 @@ Art. 52
 Sono abrogati:
 a.
 
-il decreto del Consiglio federale del 28 marzo 196144 sull'organizzazione
+il decreto del Consiglio federale del 28 marzo 196144 sull’organizzazione
 degli stati maggiori e delle truppe (OSMT 61);
 
 b.
 
-l'ordine di battaglia del Consiglio federale 45;
+l’ordine di battaglia del Consiglio federale45;
 
 c.
 
-l'ordinanza del 3 luglio 1985 46 sul Servizio militare femminile (OSMF).
+l’ordinanza del 3 luglio 198546 sul Servizio militare femminile (OSMF).
 
 Sezione 3: Disposizioni transitorie
 Art. 53 a 5547
@@ -1304,12 +1288,12 @@ Art. 56
 
 Servizio militare femminile
 
-I militari donne che si sono annunciati per il Servizio militare femminile prima dell'entrata in vigore della presente ordinanza e che in base a una dichiarazione persole
+I militari donne che si sono annunciati per il Servizio militare femminile prima dell’entrata in vigore della presente ordinanza e che in base a una dichiarazione persole
 scritta non desiderano essere assoggettati alla nuova posizione giuridica (cap. 4) rimangono di principio assoggettati alle pertinenti disposizioni del vecchio diritto fino
-al loro proscioglimento dall'obbligo militare.
+al loro proscioglimento dall’obbligo militare.
 Art. 56a48
 
-Passaggio dal Servizio della Croce Rossa nell'esercito
+Passaggio dal Servizio della Croce Rossa nell’esercito
 
 1 I membri del Servizio della Croce Rossa che prima dell’entrata in vigore dell’ar-
 
@@ -1322,13 +1306,13 @@ ticolo 12 capoverso 3 hanno già prestato servizio militare, possono, entro un a
 47
 48
 
-Nuovo testo giusta il n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
 [RU 1993 2040; RS 510.104.4 art. 12 n. 1]
 Non pubblicato nella RU.
 [RU 1985 1072, 1991 64 2593]
-Abrogati dal n. I dell'O del 24 nov. 1999 (RU 2000 85).
-Introdotto dal n. I dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 85).
+Abrogati dal n. I dell’O del 24 nov. 1999 (RU 2000 85).
+Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 85).
 
 19
 
@@ -1338,11 +1322,10 @@ Organizzazione dell’esercito
 
 massimo dall’entrata in vigore, presentare una domanda per il passaggio nell’esercito.
 2 Un passaggio è possibile soltanto in casi giustificati e, per principio, unicamente
-
 quando i membri del Servizio della Croce Rossa hanno prestato, prima del passaggio, tutti i servizi richiesti a un militare donna per la sua funzione o il suo grado.
 3 Il Gruppo del personale dell’esercito dello Stato maggiore generale decide sulle
-
 domande e sul computo dei servizi prestati nel Servizio della Croce Rossa.
+
 Art. 57
 
 Sostituzione delle TRPB con le ZDA
@@ -1355,14 +1338,13 @@ Art. 60
 Volontari secondo il vecchio diritto
 
 I volontari, che secondo il vecchio diritto erano assegnati al servizio complementare,
-sono assunti come assegnati nel nuovo statuto, se in base a una dichiarazione personale scritta accettano di assoggettarsi al nuovo diritto; in caso contrario saranno prosciolti alla fine dell'anno seguente.
+sono assunti come assegnati nel nuovo statuto, se in base a una dichiarazione personale scritta accettano di assoggettarsi al nuovo diritto; in caso contrario saranno prosciolti alla fine dell’anno seguente.
 
 Sezione 4: Entrata in vigore
 Art. 61
-1 Eccettuata la Sezione X (Mobilitazione) dell'appendice 250, la presente ordinanza
-
+1 Eccettuata la Sezione X (Mobilitazione) dell’appendice 250, la presente ordinanza
 entra in vigore il 1° gennaio 1995.
-2 La Sezione X (Mobilitazione) dell'appendice 2 entra in vigore il 1° gennaio 1997.
+2 La Sezione X (Mobilitazione) dell’appendice 2 entra in vigore il 1° gennaio 1997.
 
 49
 50
@@ -1428,9 +1410,7 @@ ore, può essere chiamata e impiegata in compiti di
 protezione e guardia nonché per l’aiuto in caso di
 catastrofe.
 
-Formazione di professionisti: formazione costituita da agenti della Confederazione;
-Corpo della guardia delle fortificazioni e Squadra di
-vigilanza.
+Formazione di professionisti: formazione costituita da agenti della Confederazione; Corpo della guardia delle fortificazioni e Squadra di vigilanza.
 Formazione federale:
 
 formazione messa a disposizione dalla Confederazione.
@@ -1456,7 +1436,7 @@ civile con compiti militari a cui, secondo la legge
 
 51
 
-Nuovo testo giusta il n. II dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
+Nuovo testo giusta il n. II dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000
 85).
 
 21
@@ -1465,7 +1445,7 @@ Nuovo testo giusta il n. II dell'O del 24 nov. 1999, in vigore dal 1° gen. 2000
 
 Organizzazione dell’esercito
 
-militare, l'organizzazione dell’esercito o l’organizzazione dell’amministrazione, è assegnata
+militare, l’organizzazione dell’esercito o l’organizzazione dell’amministrazione, è assegnata
 un’Arma, un servizio ausiliario, lo Stato maggiore
 generale, il Servizio della Croce Rossa, la riserva di
 personale oppure una funzione secondo l’organizzazione dei corpi di truppa e delle formazioni per
@@ -1492,8 +1472,7 @@ del Consiglio federale.
 
 Servizio attivo:
 
-comprende il servizio di difesa nazionale e il servizio
-d’ordine.
+comprende il servizio di difesa nazionale e il servizio d’ordine.
 
 Servizio ausiliario:
 
@@ -1586,4 +1565,4 @@ Appendice 252
 
 24
 
-Questa appendice e le sue mod. non sono pubblicate nella RS (vedi RU 2000 85).
+Questa appendice e le sue mod. non sono pubblicate nella RS (vedi RU 2000 85 2860).
