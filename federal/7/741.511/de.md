@@ -5,15 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20030101-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-741.511
 Verordnung
 über die Typengenehmigung von
 Strassenfahrzeugen
+
+741.511
+
 (TGV)
 vom 19. Juni 1995 (Stand am 24. Dezember 2002)
 
@@ -43,6 +45,11 @@ Begriffe
 Im Sinne dieser Verordnung gelten als:
 a.5 Typ: das Muster, das der Genehmigung serienmässig hergestellter Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände oder Schutzvorrichtungen zugrunde liegt; ein Typ kann in Varianten
 und Versionen unterteilt sein;
+b.
+
+Typengenehmigung: die amtliche Bestätigung der Übereinstimmung eines
+Typs mit den einschlägigen technischen Anforderungen und seiner Eignung
+zum vorgesehenen Gebrauch;
 
 AS 1995 3997
 1
@@ -52,8 +59,8 @@ SR 941.210
 3
 SR 941.242
 4
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen
+Text vorgenommen.
 5
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 
@@ -62,12 +69,6 @@ Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 741.511
 
 Strassenverkehr
-
-b.
-
-Typengenehmigung: die amtliche Bestätigung der Übereinstimmung eines
-Typs mit den einschlägigen technischen Anforderungen und seiner Eignung
-zum vorgesehenen Gebrauch;
 
 c.
 
@@ -81,9 +82,8 @@ ECE-Recht erteilte Typengenehmigung eines Fahrzeugsystems, Fahrzeugteils, Ausrü
 
 e.
 
-EG-Übereinstimmungsbescheinigung: die vom Hersteller ausgestellte
-Bestätigung, dass ein einzelnes Fahrzeug mit einer EG-Gesamtgenehmigung
-in jeder Hinsicht übereinstimmt;
+EG-Übereinstimmungsbescheinigung: die vom Hersteller ausgestellte Bestätigung, dass ein einzelnes Fahrzeug mit einer EG-Gesamtgenehmigung in
+jeder Hinsicht übereinstimmt;
 
 f.6
 
@@ -118,25 +118,27 @@ Art. 3
 Geltungsbereich
 
 1 Der Typengenehmigung unterliegen die im Anhang 1 aufgeführten Gegenstände.
+2 Auf Antrag können auch für weitere Gegenstände Typengenehmigungen erteilt
+
+werden.9
 
 6
 7
 8
+9
 
 2
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 
 Typengenehmigung von Strassenfahrzeugen
 
-741.511
-
-2 Auf Antrag können auch für weitere Gegenstände Typengenehmigungen erteilt
-
-werden.9
 Art. 4
+
+741.511
 
 Befreiung von der Typengenehmigung
 
@@ -164,9 +166,7 @@ hen der Einzelprüfung13 bei der zuständigen kantonalen Zulassungsstelle.
 
 Ausrüstungsgegenstände und Schutzvorrichtungen, die über ein
 EG-, ECE- oder OECD-Konformitätszeichen verfügen, sind von der schweizerischen Typengenehmigung befreit.
-6 Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen mit anderen
-ausländischen oder internationalen Konformitätszeichen sind von der Typengenehmigung befreit, sofern die Konformitätszeichen aufgrund von Vorschriften erteilt
-wurden, die vom Bundesamt als mit den schweizerischen Vorschriften mindestens
+6 Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen mit anderen ausländischen oder internationalen Konformitätszeichen sind von der Typengenehmigung befreit, sofern die Konformitätszeichen aufgrund von Vorschriften erteilt wurden, die vom Bundesamt als mit den schweizerischen Vorschriften mindestens
 gleichwertig anerkannt sind.14
 
 Art. 515
@@ -174,8 +174,15 @@ Art. 515
 Zuständigkeit
 
 Die Zuständigkeit für die Erteilung einer Typengenehmigung ist in Anhang 2 Ziffer 1 geregelt.
+Art. 6
 
-9
+Inhaber oder Inhaberin der Typengenehmigung für Fahrzeuge und
+Fahrgestelle
+
+1 Inhaber oder Inhaberin der Typengenehmigung ist, wer die Typengenehmigung
+
+erlangt oder wer nachweist (beispielsweise mit einer EG-Übereinstimmungsbescheinigung), dass die Fahrzeuge oder Fahrgestelle, die er oder sie in Verkehr bringen
+
 10
 11
 12
@@ -183,7 +190,6 @@ Die Zuständigkeit für die Erteilung einer Typengenehmigung ist in Anhang 2 Zif
 14
 15
 
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
@@ -197,15 +203,8 @@ Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 
 741.511
 
-Art. 6
-
 Strassenverkehr
 
-Inhaber oder Inhaberin der Typengenehmigung für Fahrzeuge und
-Fahrgestelle
-
-1 Inhaber oder Inhaberin der Typengenehmigung ist, wer die Typengenehmigung
-erlangt oder wer nachweist (beispielsweise mit einer EG-Übereinstimmungsbescheinigung), dass die Fahrzeuge oder Fahrgestelle, die er oder sie in Verkehr bringen
 will, mit dem genehmigten Typ übereinstimmen, und sich beim Bundesamt registrieren lässt.
 2 Eine Typengenehmigung wird nur an Personen mit Wohn- oder Geschäftssitz in
 
@@ -344,8 +343,7 @@ durchführen lässt, welche die Anforderungen der harmonisierten Normen
 über den Betrieb von Prüflaboratorien (EN 45001)23 erfüllt oder von der
 zuständigen Behörde des jeweiligen Landes bevollmächtigt ist;
 b.24 der Hersteller oder die Herstellerin eine systematische innerbetriebliche
-Qualitätskontrolle durchführt (z.B. belegt mit ISO 9001 bzw. EN 29001
-Zertifizierung); und
+Qualitätskontrolle durchführt (z.B. belegt mit ISO 9001 bzw. EN 29001 Zertifizierung); und
 c.
 
 das Bundesamt Zugriff auf die Prüfdaten und -ergebnisse hat.
@@ -441,7 +439,7 @@ Anbringen der Ladung verantwortlich.
 3 Fahrzeuge, Fahrgestelle und Fahrzeugsysteme sind von einer Person vorzuführen,
 
 die über die technische Beschaffenheit und die Ausrüstung Auskunft erteilen kann.
-... 32.
+...32.
 Art. 2133
 
 Ort der technischen Prüfung
@@ -510,8 +508,7 @@ den Konformitätsüberprüfungen anordnen.
 2 Die Konformitätsüberprüfung wird von der zuständigen Prüfstelle durchgeführt.
 3 Die Kosten der Konformitätsüberprüfung sowie der sich daraus ergebenden Mass-
 
-nahmen trägt der Inhaber oder die Inhaberin der Typengenehmigung. Liegt eine
-ausländische Typengenehmigung vor, ist der Importeur kostenpflichtig.36
+nahmen trägt der Inhaber oder die Inhaberin der Typengenehmigung. Liegt eine ausländische Typengenehmigung vor, ist der Importeur kostenpflichtig.36
 
 34
 35
@@ -883,9 +880,9 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
 14
 
-741.511
-
 Typengenehmigung von Strassenfahrzeugen
+
+741.511
 
 Anhang 145
 (Art. 3)
@@ -912,7 +909,9 @@ den militärischen Strassenverkehr (VMSV);
 und Befreiungen stehen;
 – landwirtschaftliche Anhänger;
 – Motoreinachser und ihre Anhänger;
-– Motorhandwagen.
+– Motorhandwagen;
+– Leicht-Motorfahrräder;
+– Invalidenfahrstühle mit elektrischem Antrieb und einer Höchstgeschwindigkeit bis 10 km/h.
 
 2
 
@@ -926,11 +925,28 @@ Lichter
 – automatische Licht-Ein- und Umschaltgeräte;
 – Vorrichtungen für Blendschutz und zur Änderung der Lichtwirkung;
 – vorgeschriebene Rückstrahler.
+
+45
+
+46
+
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
+der V vom 6. Sept. 2000 (AS 2000 2291), Ziff. I der V vom 3. Juli 2002 (AS 2002 3309),
+Ziff. II der V vom 21. Aug. 2002 (AS 2002 3310) und Art. 29 Abs. 2 Ziff. 5 der V vom
+29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse, in Kraft seit
+1. Jan. 2003 (SR 741.621).
+SR 510.710
+
+15
+
+741.511
+
+Strassenverkehr
+
 Ausgenommen sind:
 – Lichter, Lichtmaschinen und Rückstrahler von Fahrrädern;
 – Arbeitslichter;
 – Suchlampen nach Artikel 110 Absatz 3 Buchstabe a VTS47.
-
 2.2
 
 Signalvorrichtungen
@@ -938,32 +954,12 @@ Signalvorrichtungen
 – Richtungsblinker;
 – obligatorische und fakultative akustische Warnvorrichtungen.
 
-45
-
-46
-47
-
-Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
-der V vom 6. Sept. 2000 (AS 2000 2291), Ziff. II der V vom 21. Aug. 2002 (AS 2002
-3310) und Art. 29 Abs. 2 Ziff. 5 der V vom 29. Nov. 2002 über die Beförderung
-gefährlicher Güter auf der Strasse, in Kraft seit 1. Jan. 2003 (SR 741.621).
-SR 510.710
-SR 741.41
-
-15
-
-741.511
-
 2.3
-
-16
-
-Strassenverkehr
 
 Weitere Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände sowie
 Schutzvorrichtungen für Fahrzeugbenützer
-– Fahrtschreiber nach Artikel 100 und Restwegschreiber nach
-Artikel 101 VTS;
+– Fahrtschreiber nach Artikel 100 und Restwegschreiber nach Artikel 101
+VTS;
 – Einlageblätter für Fahrtschreiber;
 – Sicherheitsgurten von Motorwagen;
 – Verankerungen für Sicherheitsgurten;
@@ -974,12 +970,18 @@ Artikel 101 VTS;
 dem Fahrzeug typengenehmigt sind;
 – Ersatzkatalysatoren (Austauschkatalysatoren), die nicht bereits mit dem
 Fahrzeug typengenehmigt sind;
-– Gasbehälter inkl. Ventilen, Sicherheitseinrichtungen und Befestigungen für den Fahrzeugbetrieb;
-– Sicherheitskabinen, Sicherheitsrahmen und Sicherheitsbügel
-(Umsturzvorrichtungen) an landwirtschaftlichen Motorfahrzeugen;
+– Gasbehälter inkl. Ventilen, Sicherheitseinrichtungen und Befestigungen
+für den Fahrzeugbetrieb;
+– Sicherheitskabinen, Sicherheitsrahmen und Sicherheitsbügel (Umsturzvorrichtungen) an landwirtschaftlichen Motorfahrzeugen;
 – Gleitschutzvorrichtungen, die als Schneeketten anerkannt sind;
 – Kindersitze und Kinderrückhaltevorrichtungen;
 – Funkfernbedienungen.
+
+47
+
+16
+
+SR 741.41
 
 741.511
 
@@ -1011,14 +1013,12 @@ Zukunftstrasse 44
 
 Funkfernbedienungen
 
-Eidgenössisches Gefahrengut
-inspektorat (EGI) oder Verein für
+Eidgenössisches Gefahrengutinspektorat (EGI) oder Verein für
 technische Inspektionen (SVTI)
 Richtistrasse 15
 8304 Wallisellen
 
-Gasbehälter inkl. Ventilen, Sicherheitsein
-richtungen und Befestigungen für den Fahrzeugbetrieb
+Gasbehälter inkl. Ventilen, Sicherheitseinrichtungen und Befestigungen für den Fahrzeugbetrieb
 
 Eidgenössische Forschungsanstalt
 für Agrarwirtschaft und
@@ -1033,6 +1033,17 @@ Bundesgasse 20
 3001 Bern
 
 Vorgeschriebene Feuerlöscher
+
+48
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 6. Sept. 2000 (AS 2000 2291). Bereinigt
+gemäss Ziff. II der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3310).
+
+17
+
+741.511
+
+Strassenverkehr
 
 2. Prüfstellen
 Prüfstellen
@@ -1050,23 +1061,6 @@ von einer anderen Stelle geprüft werden, sowie
 Prüfungen nach Artikel 41 Absätze 4 und 5
 VTS49
 
-48
-49
-
-Fassung gemäss Ziff. II Abs. 1 der V vom 6. Sept. 2000 (AS 2000 2291). Bereinigt
-gemäss Ziff. II der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3310).
-SR 741.41
-
-17
-
-741.511
-
-Strassenverkehr
-
-Prüfstellen
-
-Zuständig für:
-
 Bundesamt für Kommunikation
 (BAKOM)
 Zukunftstrasse 44
@@ -1080,8 +1074,9 @@ Lindenweg 50
 3084 Wabern
 
 Lichter, Rückstrahler und Signalvorrichtungen
-sowie Geschwindigkeitsbegrenzer, Fahrtschreiber, Restwegschreiber und Funktionsprüfungen
-von Einlageblättern für Fahrtschreiber
+sowie Geschwindigkeitsbegrenzer, Fahrtschreiber, Restwegschreiber und
+Funktionsprüfungen von Einlageblättern für
+Fahrtschreiber
 
 Eidgenössische Materialprüfungsund Forschungsanstalt (EMPA)
 Überlandstrasse 129
@@ -1097,9 +1092,8 @@ Papiertechnische Prüfung von Einlageblättern
 für Fahrtschreiber, statische Prüfung von
 Sicherheitsgurten sowie Prüfung von Schutzhelmen für Motorrad- und Motorfahrradfahrer
 
-Eidgenössisches GefahrengutinGasbehälter inkl. Ventilen, Sicherheitsein
-spektorat (EGI) oder
-richtungen und Befestigungen für den FahrVerein für technische Inspektionen zeugbetrieb
+Eidgenössisches GefahrengutinGasbehälter inkl. Ventilen, Sicherheitseinrichspektorat (EGI) oder
+tungen und Befestigungen für den FahrzeugVerein für technische Inspektionen betrieb
 (SVTI)
 Richtistrasse 15
 8304 Wallisellen
@@ -1111,7 +1105,21 @@ Abgasprüfstelle
 Gwerdtstrasse 5
 2560 Nidau
 
+49
+
+18
+
+SR 741.41
+
 Motorleistungsmessungen, Abgas- und Rauchprüfungen
+
+Typengenehmigung von Strassenfahrzeugen
+
+741.511
+
+Prüfstellen
+
+Zuständig für:
 
 ECO SWISS
 Geschäftsstelle und Inspektorat
@@ -1135,16 +1143,6 @@ Bundesgasse 20
 3001 Bern
 
 Vorgeschriebene Feuerlöscher
-
-18
-
-Typengenehmigung von Strassenfahrzeugen
-
-Prüfstellen
-
-741.511
-
-Zuständig für:
 
 Verein zur Förderung der
 Notbestecke für Fahrzeuge, die in Tanks
@@ -1198,14 +1196,11 @@ Gebühren
 Gebühren für die Typengenehmigung von Fahrzeugen und
 Fahrgestellen
 Die Gebühr beträgt für:
-
 Franken
 
 1.1
 
 die administrative Verarbeitung der Unterlagen
-
-200.––
 
 1.2
 
@@ -1233,12 +1228,12 @@ Genehmigung
 
 3
 
-Zusatzgebühren für die Typengenehmigung von
-Fahrzeugen und Fahrgestellen
+Zusatzgebühren für die Typengenehmigung von Fahrzeugen
+und Fahrgestellen
+
+200.––
+
 Die Zusatzgebühr beträgt je immatrikuliertes Fahrzeug:
-
-Franken
-
 3.1
 
 Motorwagen
@@ -1254,35 +1249,17 @@ Anhänger, Motorräder und übrige Motorfahrzeuge
 3.3
 
 Motorfahrräder
-Als Zahlungsnachweis für die Zusatzgebühr für Motorfahrzeuge und Anhänger dient eine Kontrollmarke, die der Inhaber
-oder die Inhaberin der Typengenehmigung auf den Prüfberichten für Fahrzeuge aufkleben muss. Prüfberichte ohne
-Kontrollmarken werden zurückgewiesen. Die Zusatzgebühr für
-Motorfahrräder wird von der Genehmigungsstelle beim Inhaber
-oder bei der Inhaberin der Typengenehmigung aufgrund von
-Verzeichnissen erhoben. Das Bundesamt kann in die Zolldeklaration Einsicht nehmen.
+Als Zahlungsnachweis für die Zusatzgebühr für Motorfahrzeuge
+und Anhänger dient eine Kontrollmarke, die der Inhaber oder die
+Inhaberin der Typengenehmigung auf den Prüfberichten für
+Fahrzeuge aufkleben muss. Prüfberichte ohne Kontrollmarken
+werden zurückgewiesen. Die Zusatzgebühr für Motorfahrräder
+wird von der Genehmigungsstelle beim Inhaber oder bei der
+Inhaberin der Typengenehmigung aufgrund von Verzeichnissen
+erhoben. Das Bundesamt kann in die Zolldeklaration Einsicht
+nehmen.
 
 1.50
-
-4
-
-Gebühren für die Genehmigungen von Fahrzeugteilen
-Fahrzeugsystemen, Ausrüstungsgegenständen und
-Schutzvorrichtungen
-Die Gebühr beträgt für:
-
-Franken
-
-4.1
-
-Typengenehmigungen mit nationaler Gültigkeit
-
-100.––
-
-4.2
-
-Typengenehmigungen mit internationaler Gültigkeit
-
-300.––
 
 50
 
@@ -1295,6 +1272,26 @@ seit 1. Jan. 2003 (AS 2002 3310).
 741.511
 
 Typengenehmigung von Strassenfahrzeugen
+
+4
+
+Gebühren für die Genehmigungen von Fahrzeugteilen
+Fahrzeugsystemen, Ausrüstungsgegenständen und
+Schutzvorrichtungen
+Die Gebühr beträgt für:
+Franken
+
+4.1
+
+Typengenehmigungen mit nationaler Gültigkeit
+
+100.—
+
+4.2
+
+Typengenehmigungen mit internationaler Gültigkeit
+
+300.—
 
 5
 
@@ -1311,70 +1308,70 @@ und gilt für Aufwendungen, die nicht dem üblichen Prüfungsumfang entsprechen.
 7
 
 Gebühren für die Befreiung von der Typengenehmigung
-Die Gebühr beträgt je Fahrzeug nach Art. 4 Abs. 2 und 3:
-
-Franken
+Die Gebühr beträgt je Fahrzeug nach Artikel 4 Absätze 2 und 3:
 
 7.1
 
 für schwere Transport- und Arbeitsmotorwagen
 
-150.––
+150.—
 
 7.2
 
 für leichte Transport- und Arbeitsmotorwagen
 
-100.––
+100.—
 
 7.3
 
 für übrige Fahrzeuge
 
-75.––
+75.—
 
 8
 
 Übrige Gebühren
 Die Gebühr beträgt für:
+Franken
 
 8.1
 
-Franken
+8.2
 
 Abgabe von Formularen auf CD-ROM:
 Pro CD mit Adressverwaltung
+
+30.—
+
 Pro Up-Date
 
-30––.
-20––.
-
-8.2
+20.—
 
 Abgabe von Emissions- und Treibstoffverbrauchsdaten auf Liste oder EDV-Trägern
 Pro Liste oder Träger je nach Datenumfang
 
-20––. bis 100––.
-
 8.3
-
-Typengenehmigungsdaten CD-ROM
-Grundgebühr für das Vorbereiten der Datenbank
-Pro CD je nach Datenumfang
-
-Nach Zeitaufwand
-120––. bis 600––.
-
-Datensätze des kompletten TARGA auf CD-ROM
-an kantonale Behörde pro Jahr (inkl. 6 Up-Dates)
-
-150––.
 
 8.4
 8.5
 
-Spezielle Auswertungen auf Listen oder
-Datenträgern
+20.— bis 100.—
+
+Typengenehmigungsdaten CD-ROM
+Grundgebühr für das Vorbereiten der Datenbank
+
+Nach Zeitaufwand
+
+Pro CD je nach Datenumfang
+
+120.— bis 600.—
+
+Datensätze des kompletten TARGA auf CD-ROM
+an kantonale Behörde pro Jahr (inkl. 6 Up-Dates)
+
+150.—
+
+Spezielle Auswertungen auf Listen oder Datenträgern
 
 Nach Zeitaufwand
 
@@ -1428,16 +1425,32 @@ B. Übrige Anmeldungen für Fahrzeuge mit EG-Teilgenehmigungen,
 Konformitätserklärungen, Genehmigungen nach ausländischem oder
 internationalem Recht
 1
+
+Allgemeine Angaben nach Anhang 556
+
 1.1
+
+Fabrikmarke
+
 1.2
+
+Typenbezeichnung
+
 1.3
+
+Technische Bezeichnung
+
 1.4
+
+EG-Fahrzeugklasse
+
 1.5
-1.6
+
+Hersteller und Montageland
+
 51
 
 52
-
 53
 54
 55
@@ -1445,13 +1458,6 @@ internationalem Recht
 
 22
 
-Allgemeine Angaben nach Anhang 556
-Fabrikmarke
-Typenbezeichnung
-Technische Bezeichnung
-EG-Fahrzeugklasse
-Hersteller und Montageland
-Gesuchsteller/Gesuchstellerin
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
 der V vom 6. Sept. 2000 (AS 2000 2291) und Ziff. II der V vom 21. Aug. 2002, in Kraft
 seit 1. Jan. 2003 (AS 2002 3310).
@@ -1465,217 +1471,337 @@ Das Formular kann beim Bundesamt für Strassen, Bereich Typengenehmigung,
 
 Typengenehmigung von Strassenfahrzeugen
 
-1.7
-1.8
-
-1.9
-1.10
-1.11
-1.12
-1.13
-1.14
-2
-2.1
-2.2
-2.3
-2.4
-2.5
-2.6
-2.7
-
-2.8
-2.9
-2.10
-2.11
-2.12
-2.13
-2.14
-2.15
-
 741.511
 
+1.6
+
+Gesuchsteller/Gesuchstellerin
+
+1.7
+
 Herstellergarantie für das Gesamtgewicht
+
+1.8
+
 Räder und Reifen inkl. allfälliger Varianten (für die nicht in den ETRTONormenblättern oder Reifenhandbüchern aufgeführten Reifen ist eine
 Garantie des Reifenherstellers erforderlich)
+
+1.9
+
 Bildprospekte oder Foto (Ansicht von vorne, seitlich und hinten)
+
+1.10
+
 Masszeichnung über die Hauptabmessungen
+
+1.11
+
 Allfällige Ausführungsvarianten
+
+1.12
+
 Masszeichnung über die Anbringung sämtlicher Lichter (Höhe ab Boden,
 seitlicher Abstand)
+
+1.13
+
 Änderungen und Ergänzungen, die vom Hersteller oder Importeur für die
 Schweiz vorgenommen werden
+
+1.14
+
 In besonderen Fällen weitere Unterlagen
+
+2
+
 Weitere Angaben für Personenwagen, Gesellschaftswagen,
-Transportmotorwagen
-Aufschlüsselung der Typenbezeichnung sowie der Fahrgestellnummer
-und der Motoridentifikation
-Motordaten wie Bauart, Zylinderinhalt, Bohrung, Hub, Verdichtung,
-Treibstoffart, Aufladung etc.
+Transport-motorwagen
+
+2.1
+
+Aufschlüsselung der Typenbezeichnung sowie der Fahrgestellnummer und
+der Motoridentifikation
+
+2.2
+
+Motordaten wie Bauart, Zylinderinhalt, Bohrung, Hub, Verdichtung, Treibstoffart, Aufladung etc.
+
+2.3
+
 Motorleistungs- und Drehmomentdiagramm mit der Bezeichnung des
 Motortyps und der Messnorm
+
+2.4
+
 Angaben über die Fahrzeugentstörung nach Anhang 12 VTS
+
+2.5
+
 Masszeichnungen der Auspuffanlage und Schema des Ansaugsystems
+
+2.6
+
 Kraftübertragung: Getriebe- und Achsübersetzungen, Kupplung, Höchstgeschwindigkeit
-Schemazeichnung der Betriebs-, Hilfs- und Feststellbremsanlage mit
-Angaben der Übersetzungen und der wirksamen Bremsflächen oder
-EG-Teilgenehmigung nach Anhang 7 VTS
-Zeichnung oder Beschreibung der Aufhängung, Federung, Lenkung,
-Treibstofftank (Anzahl, Werkstoff, Inhalt)
-Nachweis einer Sicherheitsgurtenverankerungsprüfung nach Anhang 2
-VTS
+
+2.7
+
+Schemazeichnung der Betriebs-, Hilfs- und Feststellbremsanlage mit Angaben der Übersetzungen und der wirksamen Bremsflächen oder EG-Teilgenehmigung nach Anhang 7 VTS
+
+2.8
+
+Zeichnung oder Beschreibung der Aufhängung, Federung, Lenkung, Treibstofftank (Anzahl, Werkstoff, Inhalt)
+
+2.9
+
+Nachweis einer Sicherheitsgurtenverankerungsprüfung nach Anhang 2 VTS
+
+2.10
+
 Nachweis einer Geräuschprüfung nach Anhang 6 VTS
+
+2.11
+
 Nachweis einer Abgasprüfung nach Anhang 5 VTS
+
+2.12
+
 Nachweis einer Rauchprüfung bei Dieselmotoren nach Anhang 5 VTS
-Nachweis einer Treibstoffverbrauchsmessung nach Artikel 97 Absätze 4
-und 5 VTS bei Personenwagen der Klasse M1
+
+2.13
+
+Nachweis einer Treibstoffverbrauchsmessung nach Artikel 97 Absätze 4 und
+5 VTS bei Personenwagen der Klasse M1
+
+2.14
+
 Angaben zum Abgaswartungsdokument
-Nachweis der Zulassung von Funkfernbedienungen nach Artikel 85
-Absatz 3 VTS
 
 23
 
 741.511
 
-3
-3.1
-
-3.2
-3.3
-3.4
-
-3.5
-3.6
-3.7
-3.8
-
-3.9
-3.10
-3.11
-4
-4.1
-4.2
-4.3
-4.4
-4.5
-4.6
-4.7
-4.8
-
-4.9
-
-24
-
 Strassenverkehr
 
-Weitere Angaben für Motorräder, Motorfahrräder, Leicht-, Kleinund dreirädrige Motorfahrzeuge
+2.15
+
+Nachweis der Zulassung von Funkfernbedienungen nach Artikel 85 Absatz 3 VTS
+
+3
+
+Weitere Angaben für Motorräder, Motorfahrräder, Leicht-,
+Klein- und dreirädrige Motorfahrzeuge
+
+3.1
+
 Eignungserklärung des Herstellers über den Betrieb des Fahrzeuges mit
 einem Seitenwagen oder Anhänger mit den entsprechenden zulässigen
 Gesamtgewichten oder Anhängelasten
-Aufschlüsselung der Typenbezeichnung sowie der Fahrgestellnummer
-und der Motoridentifikation
-Motordaten wie Bauart, Zylinderinhalt, Bohrung, Hub, Verdichtung,
-Treibstoffart, Aufladung etc.
-Motorleistungs- und Drehmomentdiagramm mit Bezeichnung des Motortyps und der Messnorm
+
+3.2
+
+Aufschlüsselung der Typenbezeichnung sowie der Fahrgestellnummer und
+der Motoridentifikation
+
+3.3
+
+Motordaten wie Bauart, Zylinderinhalt, Bohrung, Hub, Verdichtung, Treibstoffart, Aufladung etc.
+
+3.4
+
+Motorleistungs- und Drehmomentdiagramm mit Bezeichnung des Motortyps
+und der Messnorm
 Motorfahrräder mit Motorleistungsdiagramm der EMPA-Dübendorf
+
+3.5
+
 Angaben über die Fahrzeugentstörung nach Anhang 12 VTS
+
+3.6
+
 Masszeichnungen der Auspuffanlage und Schema des Ansaugsystems
+
+3.7
+
 Kraftübertragung: Getriebe- und Achsübersetzungen, Kupplung, Höchstgeschwindigkeit
-Schemazeichnung der Betriebs-, Hilfs- und Feststellbremsanlage mit
-Angaben der Übersetzungen und der wirksamen Bremsflächen oder
-EG-Teilgenehmigung nach Anhang 7 VTS
-Zeichnung oder Beschreibung der Aufhängung, Federung, Lenkung,
-Treibstofftank (Anzahl, Werkstoff, Inhalt)
+
+3.8
+
+Schemazeichnung der Betriebs-, Hilfs- und Feststellbremsanlage mit Angaben der Übersetzungen und der wirksamen Bremsflächen oder EG-Teilgenehmigung nach Anhang 7 VTS
+
+3.9
+
+Zeichnung oder Beschreibung der Aufhängung, Federung, Lenkung, Treibstofftank (Anzahl, Werkstoff, Inhalt)
+
+3.10
+
 Nachweis einer Geräuschprüfung nach Anhang 6 VTS
+
+3.11
+
 Nachweis einer Abgasprüfung nach Anhang 5 VTS
-Weitere Angaben für Arbeitsmotorwagen, Motorkarren und landwirtschaftliche Traktoren
-Garantie für das zulässige Gesamtzugsgewicht oder für die zulässige
-gebremste und ungebremste Anhängelast
-Aufschlüsselung der Typenbezeichnung sowie der Fahrgestellnummer
-und der Motoridentifikation
-Motordaten wie Bauart, Zylinderinhalt, Bohrung, Hub, Verdichtung,
-Treibstoffart, Aufladung etc.
-Motorleistungs- und Drehmomentdiagramm mit Bezeichnung des Motortyps und der Messnorm
+
+4
+
+Weitere Angaben für Arbeitsmotorwagen, Motorkarren und
+landwirtschaftliche Traktoren
+
+4.1
+
+Garantie für das zulässige Gesamtzugsgewicht oder für die zulässige gebremste und ungebremste Anhängelast
+
+4.2
+
+Aufschlüsselung der Typenbezeichnung sowie der Fahrgestellnummer und
+der Motoridentifikation
+
+4.3
+
+Motordaten wie Bauart, Zylinderinhalt, Bohrung, Hub, Verdichtung, Treibstoffart, Aufladung etc.
+
+4.4
+
+Motorleistungs- und Drehmomentdiagramm mit Bezeichnung des Motortyps
+und der Messnorm
+
+4.5
+
 Angaben über die Fahrzeugentstörung nach Anhang 12 VTS
+
+4.6
+
 Masszeichnungen der Auspuffanlage und Schema des Ansaugsystems
+
+4.7
+
 Kraftübertragung: Getriebe- und Achsübersetzungen, Kupplung, Höchstgeschwindigkeit
-Schemazeichnung der Betriebs-, Hilfs- und Feststellbremsanlage mit
-Angaben der Übersetzungen und der wirksamen Bremsflächen oder
-EG-Teilgenehmigung nach Anhang 7 VTS
-Zeichnung oder Beschreibung der Aufhängung, Federung, Lenkung,
-Treibstofftank (Anzahl, Werkstoff, Inhalt)
+
+24
 
 Typengenehmigung von Strassenfahrzeugen
 
-4.10
-4.11
-4.12
-4.13
-4.14
-5
-5.1
-5.2
-5.3
-5.4
-5.5
-
-5.6
-5.7
-6
-6.1
-6.2
-6.3
-
-6.4
-6.5
-6.6
-6.7
-
 741.511
 
+4.8
+
+Schemazeichnung der Betriebs-, Hilfs- und Feststellbremsanlage mit Angaben der Übersetzungen und der wirksamen Bremsflächen oder EG-Teilgenehmigung nach Anhang 7 VTS
+
+4.9
+
+Zeichnung oder Beschreibung der Aufhängung, Federung, Lenkung, Treibstofftank (Anzahl, Werkstoff, Inhalt)
+
+4.10
+
 Nachweis für Sicherheits-Bügel, -Rahmen oder -Kabine bei landwirtschaftlichen Fahrzeugen nach Artikel 153 VTS
+
+4.11
+
 Nachweis einer Geräuschprüfung nach Anhang 6 VTS
+
+4.12
+
 Nachweis einer Rauchprüfung bei Dieselmotoren nach Anhang 5 VTS
-Nachweis einer Abgasprüfung nach Anhang 5 VTS (ausgenommen
-Motorkarren und landwirtschaftliche Traktoren)
-Angaben zum Abgaswartungsdokument bei Selbstzündungsmotoren
-(ausgenommen landwirtschaftliche Arbeitskarren)
+
+4.13
+
+Nachweis einer Abgasprüfung nach Anhang 5 VTS (ausgenommen Motorkarren und landwirtschaftliche Traktoren)
+
+4.14
+
+Angaben zum Abgaswartungsdokument bei Selbstzündungsmotoren (ausgenommen landwirtschaftliche Arbeitskarren)
+
+5
+
 Weitere Angaben für Anhänger
+
+5.1
+
 Garantie der Tragkraft der Achsen
+
+5.2
+
 Stützlast und Zugkraft der Deichsel, der Zuggabel und der Anhängevorrichtung (Kugel/Öse) sowie allfälliger Auflaufvorrichtungen
+
+5.3
+
 Zulässige Höchstgeschwindigkeit
+
+5.4
+
 Aufschlüsselung der Typenbezeichnung sowie der Fahrgestellnummer
+
+5.5
+
 Schemazeichnung der Betriebs-, Feststellbremsanlage mit Angaben der
-Übersetzungen und der wirksamen Bremsflächen oder EG-Teilgenehmigung nach Anhang 2 VTS
+Übersetzungen und der wirksamen Bremsflächen oder EG-Teilgenehmigung
+nach Anhang 2 VTS
+
+5.6
+
 Zeichnung oder Beschreibung der Federung
-Nachweis einer Abgasprüfung bei aufgebauten Arbeitsmotoren nach
-Anhang 5 VTS
+
+5.7
+
+Nachweis einer Abgasprüfung bei aufgebauten Arbeitsmotoren nach Anhang 5 VTS
+
+6
+
 Elektrofahrzeuge
+
+6.1
+
 Motorleistung: Diagramm der Dauerleistung
+
+6.2
+
 Kraftübertragung: Getriebe- und Achsübersetzungen, Kupplung, Höchstgeschwindigkeit
-Schemazeichnung der Betriebs-, Hilfs- und Feststellbremsanlage mit
-Angaben der Übersetzungen und der wirksamen Bremsflächen oder
-EG-Teilgenehmigung nach Anhang 7 VTS
+
+6.3
+
+Schemazeichnung der Betriebs-, Hilfs- und Feststellbremsanlage mit Angaben der Übersetzungen und der wirksamen Bremsflächen oder EG-Teilgenehmigung nach Anhang 7 VTS
+
+6.4
+
 Zeichnung oder Beschreibung der Aufhängung, Federung, Lenkung
+
+6.5
+
 Nachweis einer Sicherheitsgurten- und Gurtenverankerungsprüfung nach
 Anhang 2 VTS
+
+6.6
+
 Nachweis einer Geräuschprüfung nach Anhang 6 VTS
-Nachweis über die elektrische Sicherheit der Bestimmungen der NEV
-nach Artikel 51 VTS
 
-C. Zusätzliche Dokumente
-Die Genehmigungsstelle kann zusätzliche Angaben und Dokumente verlangen,
-wenn diese zur Klarstellung oder zum Erstellen der schweizerischen Typengenehmigung erforderlich sind.
+6.7
 
+Nachweis über die elektrische Sicherheit der Bestimmungen der NEV nach
+Artikel 51 VTS
 25
 
 741.511
 
 Strassenverkehr
 
+C. Zusätzliche Dokumente
+Die Genehmigungsstelle kann zusätzliche Angaben und Dokumente verlangen,
+wenn diese zur Klarstellung oder zum Erstellen der schweizerischen Typengenehmigung erforderlich sind.
+
+26
+
+Typengenehmigung von Strassenfahrzeugen
+
+741.511
+
 Anhang 557
 
 57
 
-26
-
 Aufgehoben durch Ziff. II al. 3 der V vom 6. Sept. 2000 (AS 2000 2291).
+
+27
+
+741.511
+
+28
+
+Strassenverkehr
