@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Verordnung vom 7. Dezember 1998 über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20020101-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von landwirtschaftlichen Daten
 919.117.71
 
 (Landwirtschaftliche Datenverordnung)
-vom 7. Dezember 1998 (Stand am 28. Dezember 2001)
+vom 7. Dezember 1998 (Stand am 21. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 Absatz 1 und 185 Absätze 2 und 3
@@ -64,7 +64,7 @@ a.
 
 die vom Bundesamt für Landwirtschaft (Bundesamt) bezeichneten Daten zur
 Betriebsfläche, zum Tierbestand und zu den Arbeitskräften von Betrieben
-(Betriebsstrukturdaten), welche die Norm des Bundesamtes für Statistik be-
+(Betriebsstrukturdaten), welche die Norm des Bundesamtes für Statistik
 
 AS 1999 540
 1
@@ -78,7 +78,7 @@ SR 431.01
 
 Landwirtschaft
 
-treffend die Minimalbetriebsgrösse erfüllen; die Daten sind im Anhang 2
+betreffend die Minimalbetriebsgrösse erfüllen; die Daten sind im Anhang 2
 (Nummern I bis VI) aufgeführt;
 b.3 Daten, die dem Vollzug des Landwirtschaftsgesetzes dienen, insbesondere
 Daten für die Gewährung von Beiträgen (Anhang 2, Nummer VIII bis XVII)
@@ -86,7 +86,8 @@ sowie die Administration der Milchkontingentierung (Anhang 2, Nummer VII);
 c.
 
 Daten für die Realisierung der Erhebungen nach der Verordnung vom 30.
-Juni 19934 über die Durchführung von statistischen Erhebungen des Bundes, im Rahmen ihrer Mitwirkungspflicht;
+Juni 19934 über die Durchführung von statistischen Erhebungen des Bundes,
+im Rahmen ihrer Mitwirkungspflicht;
 
 d.5 Daten, für die Strukturverbesserungsmassnahmen und die Betriebshilfe als
 soziale Begleitmassnahme (Anhang 2, Nummer XX und XXI).
@@ -103,23 +104,21 @@ b.
 Daten über die Erträge der Apfel- und Birnenkulturen der Schweiz nach der
 Verordnung über die Durchführung von statistischen Erhebungen des Bundes (Anhang 2, Nummer XVIII).
 
-4 Die Administrationsstellen Milchkontingentierung (ASMK) erheben die Milchkontingentierungsdaten sämtlicher Produzenten. Die Daten sind im Anhang 2
-(Nummer VII) aufgeführt.
+4 Die Administrationsstellen Milchkontingentierung (ASMK) erheben die Milchkontingentierungsdaten sämtlicher Produzenten. Die Daten sind im Anhang 2 (Nummer
+VII) aufgeführt.
 5 Die
 
 Administrationsstelle Milchbeihilfen (ASMB) erhebt die Daten über die
 Milchverwertung. Die Daten sind in Anhang 3 (Nummern I bis IX) aufgeführt.
 6 Die akkreditierten Zertifizierungsstellen (ZSBIO) nach Artikel 28 der Bio-Verordnung vom 22. September 19976 erheben die Daten über die kontrollierten Produktions-, Aufbereitungs- und Einfuhrunternehmen. Die Daten sind in Anhang 3
 (Nummer X) aufgeführt.
-7 Die akkreditierten Zertifizierungsstellen (ZSAOP) nach Artikel 18 der GUB/GGA-
+7 Die akkreditierten Zertifizierungsstellen (ZSAOP) nach Artikel 18 der GUB/GGAVerordnung vom 28. Mai 19977 erheben die Daten über die Produktions-, Aufbereitungs- und Veredelungsbetriebe. Für die ZSAOP gelten die Artikel 4 und 7 nicht.
 
-Verordnung vom 28. Mai 19977 erheben die Daten über die Produktions-, Aufbereitungs- und Veredelungsbetriebe. Für die ZSAOP gelten die Artikel 4 und 7 nicht.
 Art. 3
 
 Delegation der Erhebung
 
 Die Kantone und die ASMK können die Erhebungen den Gemeinden oder geeigneten Organisationen übertragen, sofern der Datenschutz gewährleistet ist.
-
 3
 4
 5
@@ -180,7 +179,9 @@ und vom Bundesamt für Statistik genehmigt werden.
 
 von ihnen elektronisch erfasst, so müssen die Fragebogen oder der Datenkatalog
 vom Bundesamt genehmigt werden.
-5 Die ZSBIO können dem Bundesamt die geeignetste Form der Erhebung vor-schlagen, welches diese zu genehmigen hat.
+5 Die ZSBIO können dem Bundesamt die geeignetste Form der Erhebung vorschla-
+
+gen, welches diese zu genehmigen hat.
 6 Die Kantone können anstelle von Fragebogen Flächen- oder Tierregister benutzen,
 
 sofern die darin enthaltenen Daten die Fragen in den Fragebogen vollständig und
@@ -235,7 +236,8 @@ Sömmerung;
 
 b.
 
-bei den Handelsbetrieben, die Milch und Milchprodukte exportieren, wöchentlich, jedoch spätestens innert 30 Tagen nach Abwicklung eines Exportes.
+bei den Handelsbetrieben, die Milch und Milchprodukte exportieren,
+wöchentlich, jedoch spätestens innert 30 Tagen nach Abwicklung eines Exportes.
 
 5 Die Daten nach Artikel 2 Absatz 6 werden nach Bedarf erhoben.
 6 Die Daten nach Artikel 2 Absatz 1 Buchstabe d werden für die Behandlung der
@@ -245,20 +247,20 @@ Art. 6
 
 Betriebe mit mehreren Produktionsstätten
 
-Betriebe, die aus mehreren Produktionsstätten bestehen, die geografisch voneinander getrennt sind und bezüglich Arbeitskräften sowie Viehbeständen voneinander
-unabhängig geführt werden, müssen die Daten der einzelnen Produktionsstätten
-ausweisen.
+Betriebe, die aus mehreren Produktionsstätten bestehen, die geografisch voneinander
+getrennt sind und bezüglich Arbeitskräften sowie Viehbeständen voneinander unabhängig geführt werden, müssen die Daten der einzelnen Produktionsstätten ausweisen.
 
 2. Abschnitt: Erfassung der erhobenen Daten
 Art. 7
 
 Umfang und Zuständigkeit
 
-1 Die Erfassung der erhobenen Daten umfasst die Vollständigkeitskontrolle, die Ve-
+1 Die
 
-rifikation und die Korrektur der Daten, sowie deren Aufnahme auf elektronische Datenträger. Der Verzicht auf die Aufnahme auf elektronische Datenträger kann vom
-Bundesamt auf Antrag für die Daten nach Artikel 2 den Absätzen 1 Buchstaben c
-und d sowie 6 genehmigt werden.10
+Erfassung der erhobenen Daten umfasst die Vollständigkeitskontrolle, die
+Ve-rifikation und die Korrektur der Daten, sowie deren Aufnahme auf elektronische
+Datenträger. Der Verzicht auf die Aufnahme auf elektronische Datenträger kann
+vom Bundesamt auf Antrag für die Daten nach Artikel 2 den Absätzen 1 Buchstaben c und d sowie 6 genehmigt werden.10
 2 Die Erhebungsorgane erfassen die von ihnen erhobenen Daten.
 3 Die Modalitäten der Erfassung der Daten nach Artikel 2 Absatz 1 Buchstabe c
 
@@ -293,7 +295,8 @@ Weiterleitung der erfassten Daten
 
 1 Die Daten nach Artikel 2 Absatz 1 Buchstabe a sind von den Kantonen zusammen
 
-mit den aktuellen Daten des Adressregisters jährlich bis spätestens am 30. September an das Bundesamt für Statistik weiter zu leiten. Provisorische Daten müssen gekennzeichnet werden.
+mit den aktuellen Daten des Adressregisters jährlich bis spätestens am 30. September an das Bundesamt für Statistik weiter zu leiten. Provisorische Daten müssen
+gekennzeichnet werden.
 2 Die Daten nach Artikel 2 Absätze 1 Buchstabe b und 5 sind an das Bundesamt
 
 weiter zu leiten. Die Daten nach Artikel 2 Absatz 1 Buchstabe c sind an das Bundesamt und das Bundesamt für Statistik weiterzuleiten. Diese setzen die Abgabetermine
@@ -311,7 +314,8 @@ Art. 10
 
 Aufbewahrung des Erhebungsmaterials
 
-Die Erhebungsorgane bewahren das Erhebungsmaterial während fünf Jahren an einem sicheren Ort auf.
+Die Erhebungsorgane bewahren das Erhebungsmaterial während fünf Jahren an
+einem sicheren Ort auf.
 Art. 11
 
 Verantwortung für die Informationssysteme
@@ -336,11 +340,10 @@ Daten nach vorgängiger Prüfung in seine Informationssysteme ein.
 2 Es ist zuständig für die Mutation der eingelesenen Daten und informiert die zu-
 
 ständigen Erhebungsorgane über Änderungen.
-
 11
 
-Fassung gemäss Anhang Ziff. II 16 der Bundesinformatikverordnung vom 23. Febr.
-2000, in Kraft seit 1. April 2000 (SR 172.010.58).
+Fassung gemäss Anhang Ziff. II 16 der Bundesinformatikverordnung vom 23. Febr. 2000,
+in Kraft seit 1. April 2000 (SR 172.010.58).
 
 5
 
@@ -397,20 +400,20 @@ Evaluation bestehender und Vorbereitung neuer Massnahmen.
 
 2 Die ASMB verwendet die Daten des Informationssystems zur Erfüllung der im
 
-Leistungsauftrag (Art. 18 der Verordnung vom 7. Dezember 199812 über Zielpreis,
-Zulagen und Beihilfen im Milchbereich) festgehaltenen Aufgaben.
+Leistungsauftrag (Art. 18 der V vom 7. Dez. 199812 über Zielpreis, Zulagen und
+Beihilfen im Milchbereich) festgehaltenen Aufgaben.
 Art. 15
 
 Bekanntgabe der Daten13
 
 1 Das Bundesamt kann weitergeben:
 
+a.
+
 12
 13
 
 6
-
-a.
 
 an das Bundesamt für Statistik: sämtliche Daten der Informationssysteme
 mit Ausnahme der Daten zu den Strukturverbesserungsmassnahmen und
@@ -418,22 +421,22 @@ Betriebshilfen (Anhang 2, Nummer XX und XXI) und Daten über den Ertrag und die 
 Schweiz sowie Daten über die Kernobstbuchführung (Anhang 2, Nummern
 XVIII und XIX) für die Durchführung des Mehrjahresprogramms der statistischen Tätigkeiten;
 
-b.
-
-an das Ernährungsamt: Daten zur Betriebsidentifikation, zum Tierbestand,
-zur Sömmerung, zu den Anbauflächen, zu den Arbeitskräften und zur
-
-SR 942.350.2
+SR 916.350.2
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 646).
 
 Landwirtschaftliche Datenverordnung
 
+b.
+
 919.117.71
 
+an das Ernährungsamt14: Daten zur Betriebsidentifikation, zum Tierbestand,
+zur Sömmerung, zu den Anbauflächen, zu den Arbeitskräften und zur
 Milchkontingentierung (Anhang 2, Nummern I und III–VII) sowie Daten
 über die Milchbeihilfen (Anhang 3, Nummern I bis IX) und die Lagerhaltung von Obst und Obstprodukten (Anhang 2, Nummer XIX) für die Planung der Ernährungssicherung;
-c.14 an die Eidgenössische Alkoholverwaltung: Daten zur Betriebsidentifikation,
+
+c.15 an die Eidgenössische Alkoholverwaltung: Daten zur Betriebsidentifikation,
 zur Personenidentifikation, zum Tierbestand, zu den Anbauflächen inkl.
 Rebflächen in Steil- und Terrassenlagen, Hochstamm-Feldobstbäumen und
 zu den Arbeitskräften (Anhang 2, Nummern I bis III, V, VI und IX) für die
@@ -446,10 +449,15 @@ an die Oberzolldirektion: Daten zur Betriebsidentifikation, zur Personenidentifi
 Daten über exportierte Milch und Milchprodukte (Anhang 3, Nummern I, II
 und IX) für den Massnahmenvollzug Milchbeihilfen;
 
-e. 15 an das Bundesamt für Umwelt, Wald und Landschaft: Daten zur Betriebsidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen und
-zu den Auszahlungsdaten (Anhang 2, Nummern I, III–V, IX, XI, XIII–
-XVII) sowie der Lagerhaltung von Obst und Obstprodukten für die
-Evaluation bestehender und die Vorbereitung neuer Massnahmen;
+e. 16 an das Bundesamt für Umwelt, Wald und Landschaft: Daten zur Betriebsidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen und
+zu den Auszahlungsdaten (Anhang 2, Nummern I, III–V, IX, XI, XIII–XVII)
+sowie der Lagerhaltung von Obst und Obstprodukten für die Evaluation bestehender und die Vorbereitung neuer Massnahmen;
+
+14
+15
+16
+17
+
 f.
 
 an das Bundesamt für Veterinärwesen, an das Institut für Viruskrankheiten
@@ -460,7 +468,7 @@ Sömmerung (Anhang 2, Nummern I–IV) für veterinärrechtliche Massnahmen;
 g.
 
 an das Bundesamt für Sozialversicherung: Daten zur Betriebsidentifikation
-und zur Personenidentifikation (Anhang 2, Nummern I und II) für den Vollzug des Bundesgesetzes vom 20. Juni 195216 über die Familienzulagen in
+und zur Personenidentifikation (Anhang 2, Nummern I und II) für den Vollzug des Bundesgesetzes vom 20. Juni 195217 über die Familienzulagen in
 der Landwirtschaft;
 
 h.
@@ -474,21 +482,12 @@ i.
 an die eidgenössischen landwirtschaftlichen Forschungsanstalten: sämtliche
 Daten des Informationssystems, ausgenommen die Daten zur Personenidentifikation (Anhang 2, Nummer II), zu Forschungszwecken;
 
-j. 17 an die kantonalen Landwirtschaftsämter: Daten zur Betriebsidentifikation,
-zur Personenidentifikation und zur Milchkontingentierung (Anhang 2,
-Teil 1, Nummern I, II und VII) für den Vollzug der Direktzahlungen sowie
-14
-15
-16
-17
-
+Heute: Bundesamt für wirtschaftliche Landesversorgung, Bereich Ernährung.
 Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3554).
 Fassung gemäss Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
 (AS 2000 646).
 SR 836.1
-Eingefügt durch Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
-(AS 2000 646).
 
 7
 
@@ -496,9 +495,12 @@ Eingefügt durch Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
 
 Landwirtschaft
 
-Daten zum Bestand Obstkulturen (Anhang 2, Teil 1, Nummer XVIII) für
-den Vollzug obstwirtschaftlicher Massnahmen;
-k.18 an die ZSBIO: Daten zur Betriebsidentifikation, zur Personenidentifikation,
+j. 18 an die kantonalen Landwirtschaftsämter: Daten zur Betriebsidentifikation,
+zur Personenidentifikation und zur Milchkontingentierung (Anhang 2,
+Teil 1, Nummern I, II und VII) für den Vollzug der Direktzahlungen sowie
+Daten zum Bestand Obstkulturen (Anhang 2, Teil 1, Nummer XVIII) für den
+Vollzug obstwirtschaftlicher Massnahmen;
+k.19 an die ZSBIO: Daten zur Betriebsidentifikation, zur Personenidentifikation,
 zum Tierbestand, zu den Anbauflächen, zur Milchkontingentierung, zu den
 Öko-Ausgleichsflächen, zur Auszahlung von Öko-Beiträgen und Sömmerungbeiträgen (Anhang 2, Teil 1, Nummern I–V, VII, IX, XI und XVI) für
 den Vollzug der Kontrolle von Bio-Betrieben.
@@ -529,14 +531,14 @@ Art. 18
 
 Berichtigung falscher Daten
 
-Unrichtige Daten sind von den zuständigen Erhebungs- oder Bundesorganen zu berichtigen.
-Art. 1919
+Unrichtige Daten sind von den zuständigen Erhebungs- oder Bundesorganen zu
+berichtigen.
+Art. 1920
 
 Datensicherheit
 
 Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
-199320 zum Bundesgesetz über den Datenschutz und des Abschnitts über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200021.
-
+199321 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200322.
 18
 19
 20
@@ -544,12 +546,13 @@ Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
 
 8
 
+Eingefügt durch Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
+(AS 2000 646).
 Eingefügt durch Ziff. I der V vom 31. Mai 2000, in Kraft seit 1. Juli 2000 (AS 2000
 1492).
-Fassung gemäss Anhang Ziff. II 16 der Bundesinformatikverordnung vom 23. Febr.
-2000, in Kraft seit 1. April 2000 (SR 172.010.58).
+Fassung gemäss Anhang Ziff. II 5 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
 SR 235.11
-SR 172.010.58
 
 Landwirtschaftliche Datenverordnung
 
@@ -560,9 +563,9 @@ Art. 20
 
 Vollzug
 
-1 Das Bundesamt vollzieht diese Verordnung, soweit nicht andere Stellen damit be-
+1 Das Bundesamt vollzieht diese Verordnung, soweit nicht andere Stellen damit
 
-auftragt sind.
+beauftragt sind.
 2 Es beaufsichtigt die Erhebungsorgane.
 3 Kosten für Massnahmen, welche infolge falscher oder fehlender Angaben anfallen,
 gehen zu Lasten der Verursacher.
@@ -572,6 +575,10 @@ Art. 21
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+
+22
+
+SR 172.010.58
 
 9
 
@@ -606,14 +613,14 @@ Bundesamt für Statistik
 Bundesamt für Landwirtschaft
 Bundesamt für Umwelt, Wald und Landschaft
 Bundesamt für Veterinärwesen
-Ernährungsamt
+Ernährungsamt23
 Eidgenössische Alkoholverwaltung
 Eidgenössische landwirtschaftliche Forschungsanstalten
 Institut für Viruskrankheiten und Immunprophylaxe
 Kantonale Landwirtschaftsämter
 Kantonale Veterinärämter
 Oberzolldirektion
-akkreditierte Zertifizierungsstellen nach Artikel 28 der BioVerordnung vom 22. September 199722
+akkreditierte Zertifizierungsstellen nach Artikel 28 der BioVerordnung vom 22. September 199724
 
 2
 
@@ -621,7 +628,8 @@ Datenweitergabe an andere Systeme
 
 BUR-AGR
 
-Betriebs- und Unternehmensregister des primären Wirtschaftssektors: Informationssystem, das unter der Verantwortung des BFS geführt wird.
+Betriebs- und Unternehmensregister des primären Wirtschaftssektors: Informationssystem, das unter der Verantwortung des BFS
+geführt wird.
 
 BFSZählungen
 
@@ -658,10 +666,12 @@ C
 Datenempfänger: Beschaffung der Daten mittels Datenträgertausch
 (Floppydisks, Magnetbänder, Kassetten, Papierlisten oder Formulare) oder elektronischem Mailing
 
-22
+23
+24
 
 10
 
+Heute: Bundesamt für wirtschaftliche Landesversorgung, Bereich Ernährung.
 SR 910.18
 
 Landwirtschaftliche Datenverordnung
@@ -697,20 +707,21 @@ Landwirtschaftliche Nutzfläche
 
 12
 
-23
+25
 
 II
 
 Personennummer
 Name, Adresse der Person
 Telefonnummer
-Jahrgang des Bewirtschafters bzw. der Bewirtschafterin oder Gründungsjahr
-des Unternehmens
+Personenidentifikation
+Jahrgang des Bewirtschafters
+bzw. der Bewirtschafterin
+oder Gründungsjahr des
+Unternehmens
 Beruf
 Rechtsform
 Funktion
-
-Personenidentifikation
 
 BLW
 
@@ -828,7 +839,8 @@ Angrenzendes Zuchtgebiet BetriebsidentifikationsGebiet (Tal/Berggebiet)
 daten
 Produktionsrichtung
 Betriebstyp
-Betriebswirtschaftliche Ausrichtung
+Betriebswirtschaftliche
+Ausrichtung
 Wirtschaftliche Tätigkeit
 
 Beschreibung Inhalt
@@ -990,7 +1002,7 @@ C
 
 ZSBIO
 
-Anhang 223
+Anhang 225
 
 919.117.71
 
@@ -1444,20 +1456,23 @@ Anzahl Betriebsleiter
 Anzahl Betriebsleiterin
 (ohne Haushaltarbeiten)
 Anzahl Ehegatte oder übrige Arbeitskräfte gemäss
-BFSmännliche mitarbeitende
-Basisformular und Bei- Zählungen
+männliche mitarbeitende
+Basisformular und
 Familienmitglieder
-tragsgesuch
+Beitragsgesuch
 Anzahl Ehegattin oder
-(Anzahl beschäftigte Per- FAT
-übrige weibliche mitarbei- sonen aufgeteilt nach
-ESSA
+(Anzahl beschäftigte
+übrige weibliche mitarbei- Personen aufgeteilt nach
 tende Familienmitglieder
 Beschäftigungsgrad)
 (ohne Haushaltarbeiten)
 Anzahl männliche familienfremde Arbeitskräfte
 Anzahl weibliche familienfremde Arbeitskräfte (ohne
 Haushaltarbeiten)
+FAT
+ESSA
+
+BFSZählungen
 
 Dauerkulturen, aufgeteilt
 Flächenangaben gemäss
@@ -1465,7 +1480,8 @@ nach Kulturen
 Kulturen in geschütztem
 Fragebogen
 ESSA
-Anbau, aufgeteilt nach Kulturen
+Anbau, aufgeteilt nach
+Kulturen
 Weitere Flächen innerhalb
 OZD
 der LN, aufgeteilt nach Kulturen (Streueland, Torfland,
@@ -1957,7 +1973,8 @@ Beitragskategorien
 – Hochstamm-Feldobstbäume
 (1 Stück = 1 Are)
 – Total Flächen beitragsberechtigte Elemente (I)
-Nicht beitragsberechtigte, aber Oeko-Ausgleichsflächen FAT
+Nicht beitragsberechtigte, aber
+Oeko-Ausgleichsflächen FAT
 anrechenbare Öko-Ausgleichsflächen
 – Extensiv genutzte Weiden
 – Waldweiden
@@ -1973,7 +1990,8 @@ und -wälle
 – Trockenmauer
 – Unbefestigte, natürliche
 Wege
-– Rebflächen mit hoher Artenvielfalt
+– Rebflächen mit hoher
+Artenvielfalt
 
 –
 
@@ -2656,7 +2674,8 @@ Sömmerungs- und Hirtenbetrieben
 – Kühe auf angrenzenden
 Gemeinschaftsweiden
 – Zuchtstiere über einjährig,
-Mutter-, Ammen- und Galtkühe
+Mutter-, Ammen- und
+Galtkühe
 
 –
 
@@ -3207,7 +3226,8 @@ Betriebshilfe
 Betriebshilfedaten
 
 Betriebsdaten
-Daten für StrukturverbesTechnische Beschreibung serungen
+Daten für StrukturverbesTechnische Beschreibung
+serungen
 bez. Verbesserungsart
 Gesamtinvestitionskosten
 Beitragsberechtigte Kosten
@@ -3256,7 +3276,7 @@ ZSBIO
 
 23
 
-24
+26
 
 ESSA
 
@@ -3447,7 +3467,7 @@ ASMK ASMB OZD
 
 ZSBIO
 
-Anhang 324
+Anhang 326
 
 919.117.71
 
