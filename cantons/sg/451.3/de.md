@@ -1,0 +1,72 @@
+---
+jurisdiction: "SG"
+number: "451.3"
+title: "Grossratsbeschluss über die kantonale Notrufzentrale"
+lang: "de"
+version: "1994-04-07"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.3/versions/39/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/14715"
+format: "lexwork"
+---
+
+451.3
+
+Grossratsbeschluss<br>über die kantonale Notrufzentrale
+
+vom 07.04.1994 (Stand 07.04.1994)
+
+Der Grosse Rat des Kantons St.Gallen
+
+hat von der Botschaft des Regierungsrates vom 17. August 1993[^1] Kenntnis genommen und
+
+beschliesst:[^2]
+
+###### Ziff. 1
+
+<sup>1</sup> Das Projekt für Errichtung und Betrieb einer kantonalen Notrufzentrale sowie der Kostenvoranschlag von Fr. 5 550 300.– für die Errichtung der kantonalen Notrufzentrale werden genehmigt.
+
+###### Ziff. 2
+
+<sup>1</sup> Zur Deckung der Kosten wird ein Kredit von Fr. 4 052 520.– gewährt.
+
+<sup>2</sup> Der Kredit wird dem Vorschusskonto «Verwaltungsliegenschaften mit einer zehnjährigen Tilgungsfrist 1995 bis 2004» belastet.
+
+###### Ziff. 3
+
+<sup>1</sup> Der Regierungsrat wird ermächtigt, im Rahmen des Kostenvoranschlags Änderungen des Projektes zu beschliessen, soweit sie aus betrieblichen oder technischen Gründen notwendig sind und das Gesamtprojekt dadurch nicht wesentlich umgestaltet wird.
+
+###### Ziff. 4
+
+<sup>1</sup> Über Nachtragskredite für Mehrkosten, die auf die Teuerung oder auf ausserordentliche, nicht voraussehbare Umstände zurückzuführen sind, beschliesst der Grosse Rat endgültig.
+
+###### Ziff. 5
+
+<sup>1</sup> Dieser Beschluss untersteht dem fakultativen Finanzreferendum.[^3]
+
+Landammann und Regierungsrat des Kantons St.Gallen
+
+erklären:[^4]
+
+Der Grossratsbeschluss über die kantonale Notrufzentrale ist am 7. April 1994 rechtsgültig geworden, nachdem innert der Referendumsfrist vom 7. März 1994 bis 6. April 1994 kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.[^5]
+
+Der Grossratsbeschluss wird ab 7. April 1994 angewendet.
+
+nGS 29–24
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 29–24 | 07.04.1994 | 07.04.1994 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 07.04.1994 | 07.04.1994 | Erlass | Grunderlass | 29–24 |
+
+[^1]: ABl 1993, 1841.
+[^2]: Vom Grossen Rat erlassen am 23. Februar 1994; nach unbenützter Referendumsfrist rechtsgültig geworden am 7. April 1994; in Vollzug ab 7. April 1994.
+[^3]: Art. 7 Abs. 1 RIG, sGS 125.1.
+[^4]: ABl 1994, 759.
+[^5]: Referendumsvorlage siehe ABl 1994, 452.
