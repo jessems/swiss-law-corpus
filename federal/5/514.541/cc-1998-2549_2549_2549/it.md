@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549"
 title: "Ordinanza del 21 settembre 1998 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20020301-it-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20020801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle armi, gli accessori di armi e le munizioni
 514.541
 
 (Ordinanza sulle armi, OArm)
-del 21 settembre 1998 (Stato 12 marzo 2002)
+del 21 settembre 1998 (Stato 27 agosto 2002)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19971 sulle armi (LArm, legge);
@@ -1480,9 +1480,9 @@ Introdotto dal n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2
 RS 514.511. Le modificazioni qui appresso sono inserite nell’O menzionata.
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
 
-Armi, accessori di armi e munizioni - O
-
 514.541
+
+Armi, accessori di armi e munizioni - O
 
 Allegato90
 (art. 35)
@@ -1576,7 +1576,8 @@ patente di commercio di armi
 150.–
 350.–
 
-Introdotto dal n. II dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 319).
+Introdotto dal n. II dell’O del 21 nov. 2001 (RU 2002 319). Aggiornato dal n. I
+dell’O del 26 giu. 2002, in vigore dal 1 ago. 2002 (RU 2002 2671).
 
 23
 
@@ -1618,6 +1619,40 @@ di armi o munizioni
 
 m. autorizzazione d’importazione di armi e munizioni per agenti
 di scorta (art. 25a)
+
+50.–
+
+n.
+
+esame di omologazione (senza i costi effetivi secondo
+fatturazione dell’organo abilitato a eseguire l’esame)
+
+200.–
+
+o.
+
+autorizzazione per munizione vietata (art. 17 cpv. 3)
+
+50.–
+
+p.
+
+autorizzazione dell’Ufficio centrale Armi a cittadini
+di determinati Stati (art. 9 cpv. 2)
+
+50.–
+
+q.
+
+permesso quadro a compagnie di navigazione aerea estere
+(art. 30 cpv. 3)
+
+500.–
+
+r.
+
+permesso di porto di armi al personale di compagnie
+di navigazione aerea estere (art. 30 cpv. 4)
 
 50.–
 
