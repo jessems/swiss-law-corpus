@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/316"
 title: "Allgemeine Verordnung vom 10. August 1999 über die Studienkontrolle an der Eidgenössischen Technischen Hochschule Lausanne (Verordnung über die Studienkontrolle an der ETHL)"
 lang: "de"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/316/20011101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-316-20011101-de-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/316/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-316-20020701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Allgemeine Verordnung
 über die Studienkontrolle an der
 Eidgenössischen Technischen Hochschule Lausanne
 (Verordnung über die Studienkontrolle an der ETHL)
-vom 10. August 1999 (Stand am 12. März 2002)
+vom 10. August 1999 (Stand am 19. November 2002)
 
 Die Direktion der Eidgenössischen Technischen Hochschule Lausanne,
 gestützt auf Artikel 28 Absatz 4 Buchstabe a des ETH-Gesetzes vom
@@ -56,7 +56,8 @@ die Prüfungen im Rahmen des Vorstudiums zum Doktorat und des Doktoratsstudiums;
 
 e.
 
-die Prüfungen zum Erwerb des höheren Lehrdiploms in angewandter Mathematik oder eines gleichartigen Diploms.
+die Prüfungen zum Erwerb des höheren Lehrdiploms in angewandter
+Mathematik oder eines gleichartigen Diploms.
 
 3 Sofern die Direktion der ETHL keine abweichenden Vorschriften erlassen hat,
 
@@ -115,10 +116,7 @@ Studienjahrs benotet wird.
 benotet wird.
 4 Ein Fach, dessen Note sich gleichzeitig aus einer Kontrolle im Verlauf des Semesters oder Studienjahres und aus einer Kontrolle im Rahmen einer Prüfungssession
 ergibt, wird einem Prüfungsfach gleichgestellt.
-5 Im 3. und 4. Studienjahr gilt ein Fach als Diplomfach, wenn im Herbst in Gegenwart eines externen Experten eine Prüfung darüber abgelegt wird. Die Befragung
-findet mündlich statt, sofern der akademische Direktor keine Abweichung von dieser
-Regel gewährt hat. Für die Note, mit der das Bestehen eines Diplomfaches bestätigt
-wird, kann die Note aus einer laufenden Kontrolle mit berücksichtigt werden.
+5 ...3
 
 Art. 5
 
@@ -127,25 +125,27 @@ Prüfungen
 1 Eine Prüfung besteht aus einer Reihe von Fachprüfungen in den Fächern, die einer
 
 punktuellen oder laufenden oder einer sowohl punktuellen als auch laufenden Kontrolle unterliegen.
+2 Die Prüfungen umfassen:
+
+3
 
 2
 
+Aufgehoben durch Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+
 Verordnung über die Studienkontrolle an der ETHL
 
-414.132.2
-
-2 Die Prüfungen umfassen:
-
 a.
+
+414.132.2
 
 im 1. und 2. Studienjahr:
 – zwei Vordiplomprüfungen am Ende des zweiten und des vierten Studiensemesters über je maximal zehn Prüfungsfächer und über Semesterfächer;
 
-b.
-
-im 3. und 4. Studienjahr:
+b.4 im 3. und 4. Studienjahr:
 – eine Zulassungsprüfung zur praktischen Diplomarbeit, die sich auf alle
-Fächer erstreckt, die im 3. und 4. Studienjahr einer Kontrolle unterliegen;
+Fächer erstreckt, die im 3. und 4. Studienjahr einer Kontrolle unterliegen; die Diplomprüfung kann durch die Erlangung der Krediteinheiten
+des 3. und 4. Studienjahrs ersetzt werden;
 – eine praktische Diplomarbeit.
 
 3. Abschnitt:
@@ -164,29 +164,32 @@ Prüfungssitzungen, Anmeldung und Rückzug
 1 Die ETHL setzt drei Prüfungssessionen pro Studienjahr an: im Frühjahr, im Som-
 
 mer und im Herbst. Diese Sessionen finden in der Regel ausserhalb der Kurssemester statt.
-2 Der akademische Direktor organisiert die Prüfungen, legt die Sessionsdaten, die
+2 Der Dekan für akademische Ressourcen organisiert die Prüfungen, legt die Sessi-
 
-Anmeldebedingungen und den Zeitplan fest und gibt sie den Interessierten bekannt.
+onsdaten, die Anmeldebedingungen und den Zeitplan fest und teilt sie den Interessierten mit.5
 3 Er oder sie gibt die Anmeldefrist für die Prüfungen sowie den äussersten Termin
 
 für einen allfälligen Rückzug bekannt.
-Art. 83
+Art. 86
 
 Unterbruch der Prüfungen und Fernbleiben
 
-1 Zehn Tage vor Beginn eines Prüfungszeitraums gelten die Einschreibungen der
-
-Studierenden für die verschiedenen Prüfungen in besagtem Zeitraum als definitiv
-und können von den Studierenden nicht mehr geändert werden. In Betracht gezogen
-werden einzig die Ergebnisse, die ihm Rahmen von Prüfungen erzielt wurden, für
-welche die Studierenden definitiv eingeschrieben waren.
-2 Nach Beginn des Prüfungszeitraums können die Studierenden die Prüfungen nur
+1 Nach Beginn der Prüfungssession können die Studierenden die Prüfungen nur
 
 noch aus triftigen und hinreichend gerechtfertigten Gründen abbrechen, namentlich
-im Falle einer Krankheit oder eines Unfalls, die durch ärztliches Zeugnis nachgewiesen sind. In diesem Fall haben die Studierenden unverzüglich den Dekan für
-3
+im Falle einer Krankheit oder eines Unfalls, die durch ärztliches Zeugnis nachzuweisen sind. In diesem Fall haben die Studierenden unverzüglich den Dekan für
+akademische Ressourcen zu benachrichtigen und ihm spätestens drei Tage nach dem
+Auftreten des Beweggrundes, der zum Prüfungsabbruch führte, die notwendigen
+Belege zu unterbreiten.7
+4
+5
+6
+7
 
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
 Fassung gemäss Ziff. I der V der Direktion ETHL vom 8. Okt. 2001 (AS 2002 310).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
 
 3
 
@@ -194,41 +197,46 @@ Fassung gemäss Ziff. I der V der Direktion ETHL vom 8. Okt. 2001 (AS 2002 310).
 
 Hochschule
 
-akademische Angelegenheiten zu benachrichtigen und ihm spätestens drei Tage
-nach dem Auftreten des Beweggrundes, der zum Prüfungsabbruch führte, die notwendigen Belege zu unterbreiten.
-3 Der Dekan für akademische Angelegenheiten entscheidet über die Zulässigkeit des
+2 Der Dekan für akademische Ressourcen entscheidet über die Zulässigkeit der an-
 
-angeführten Beweggrundes.
-4 Die Noten in den bereits geprüften Fächern behalten ihre Gültigkeit, wenn der De-
+geführten Beweggründe.8
+3 Die Noten in den bereits geprüften Fächern behalten ihre Gültigkeit, wenn der De-
 
-kan für akademische Angelegenheiten den Prüfungsabbruch als gerechtfertigt erachtet.
+kan für akademische Ressourcen den Prüfungsabbruch als gerechtfertigt erachtet.9
+4 ...10
 5 Das nicht Beenden einer Prüfung gilt als Scheitern.
 6 Studierende, die ohne triftigen und hinreichend belegten Grund nicht zu einer
+
 Prüfung erscheinen, zu der sie angemeldet waren, erhalten die Note Null.
 7 Die Berufung auf persönliche Gründe oder die nachträgliche Einreichung eines
 
 Arztzeugnisses nach Abschluss des Prüfungszeitraums rechtfertigt in keinem Fall die
 Annullierung einer Note.
-Art. 9
+Art. 911
 
 Prüfungssprache
 
-Die Prüfungen werden in Französisch abgehalten. Der akademische Direktor kann
-Abweichungen gewähren.
+Die Prüfungen werden in Französisch abgehalten. Der Vizepräsident für den Bereich Lehre kann Abweichungen gewähren.
 Art. 10
 
 Dozenten
 
 1 Die Dozenten befragen die Studierenden über den Stoff, den sie lehren. Bei Ver-
 
-hinderung bezeichnet der akademische Direktor einen Stellvertreter.
-2 Sofern die vorliegende Verordnung und die Vollzugsreglemente über die Studien-
+hinderung bezeichnet der Abteilungsleiter einen Stellvertreter.12
+2 Sofern die vorliegende Verordnung und die Vollzugsreglemente über die Studienkontrolle nichts anderes bestimmen, haben die Dozenten folgende Aufgabe :
 
-kontrolle nichts anderes bestimmen, haben die Dozenten folgende Aufgabe :
-a.
-
-sie geben den Departementen die nötigen Informationen über ihren Stoff,
+a.13 sie geben den Abteilungen die nötigen Informationen über ihre Lehrinhalte,
 damit diese im Katalog der Lehrveranstaltungen veröffentlicht werden können;
+
+8
+9
+10
+11
+12
+13
+
+4
 
 b.
 
@@ -253,25 +261,28 @@ sie bewahren ihre Notizen aus mündlichen Befragungen sowie aus der
 schriftlichen Arbeit während sechs Monaten auf, bei Rekurs wird diese Frist
 verlängert.
 
-Art. 11
-
-Experten
-
-1 Für die mündliche Befragung in Prüfungsfächern, die nicht Diplomprüfungsfächer
-
-sind, bestimmt der akademische Direktor auf Vorschlag des Dozenten und im Ein-
-
-4
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Aufgehoben durch Ziff. I der V der Direktion ETHL vom 1. Juli 2002
+(AS 2002 2759 3628).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
 
 Verordnung über die Studienkontrolle an der ETHL
 
+Art. 11
+
 414.132.2
 
-vernehmen mit dem Departementsvorsteher oder dem Vorsteher des Abteilungsrates
-einen Experten der ETHL.
-2 Für die Diplomfächer und für die praktische Diplomarbeit bestimmt der akademi-
+Experten
 
-sche Direktor auf Vorschlag des Dozenten und im Einvernehmen mit dem Departementsvorsteher oder dem Vorsteher des Abteilungsrates einen externen Experten.
+1 Für die mündliche Befragung in den Prüfungsfächern bestimmt der Abteilungslei-
+
+ter einen Experten der ETHL.14
+2 Für die praktische Diplomarbeit bestimmt der Dozent im Einvernehmen mit dem
+
+Abteilungsleiter einen externen Experten.15
 3 Der Experte macht sich während der mündlichen Befragung Notizen; diese Noti-
 
 zen können von der Notenkonferenz und gegebenenfalls von den Rekursbehörden
@@ -285,7 +296,7 @@ Einsichtnahme in die Arbeiten
 beiten beim Dozenten einsehen.
 2 Die Einsichtnahme in die Prüfungsarbeiten richtet sich nach Artikel 26 des Ver-
 
-waltungsverfahrensgesetzes4.
+waltungsverfahrensgesetzes16.
 Art. 13
 
 Prüfungskommissionen
@@ -298,37 +309,44 @@ durch den Kandidaten.
 
 aus den Assistenten und Lehrbeauftragten, die am Unterricht beteiligt waren, sowie
 aus weiteren Professoren bestehen.
-Art. 14
+Art. 1417
 
 Notenkonferenz
 
 Für jede Prüfungssession findet eine Notenkonferenz statt. Sie setzt sich aus dem
-Präsidenten der Lehrkommission der ETHL (Vorsitz), dem Präsidenten der Unterrichtskommission des Departementes oder der Abteilung, aus dem akademischen Direktor und dem Leiter des akademischen Dienstes zusammen. Die Mitglieder der
-Notenkonferenz können sich vertreten lassen.
+Dekan des 1. und 2. sowie des 3. und 4. Studienjahres (Vorsitz), dem Abteilungsleiter und dem Leiter des akademischen Dienstes zusammen. Der Vizepräsident für
+den Bereich Lehre ist ein ständig geladener Gast. Die Mitglieder der Notenkonferenz können sich vertreten lassen.
 Art. 15
 
 Zulassung zu den oberen Semestern
 
-1 Um sich für das 3. oder 5. Semester einschreiben zu können, müssen die Studie-
+1 Um sich für das 3. oder das 5. Semester einschreiben zu können, müssen die Stu-
 
-renden das Vordiplom I bzw. II bestanden haben. Studierenden Genehmigung, ihre
-nach Prüfung Artikel 21 Absatz 2 in der Frühjahrssession abzulegen, so kann ihm in
-Einvernehmen mit dem Direktor für akademische Dienste die Erlaubnis zum Besuch
-des höheren Wintersemesters erteilt werden.
-2 Studierende, die die Prüfung in der Frühjahrssession nicht bestehen, dürfen das
+dierenden das Vordiplom I bzw. II bestanden haben. Studierenden, welche nach
+Artikel 21 Absatz 2 die Genehmigung erhalten haben, ihre Prüfung in der Frühjahrs-
 
-Studienprogramm des höheren Wintersemesters nicht fortsetzen.
-4
+14
+15
+16
+17
 
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
 SR 172.021
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
 
 5
 
 414.132.2
 
-Art. 16
-
 Hochschule
+
+session abzulegen, kann im Einvernehmen mit dem Vizepräsidenten für den Bereich
+Lehre die Erlaubnis zum Besuch des höheren Wintersemesters erteilt werden.18
+2 Studierende, die die Prüfung in der Frühjahrssession nicht bestehen, dürfen das
+
+Studienprogramm des höheren Wintersemesters nicht fortsetzen.
+Art. 16
 
 Betrug
 
@@ -336,26 +354,28 @@ Betrug
 
 wertung zu erlangen.
 2 Der Betrug, die Mitwirkung am Betrug oder der Betrugsversuch werden nach der
-Diziplinarordnung ETHL vom 17. September 19865 bestraft.
+Diziplinarordnung ETHL vom 17. September 198619 bestraft.
 
 Art. 17
 
 Mitteilung der Prüfungsergebnisse
 
-1 Der akademische Direktor eröffnet den Studierenden in Form den Entscheid über
+1 Der Vizepräsident
 
-Bestehen oder Nichtbestehen der Prüfungen oder der praktischen Diplomarbeit.
-2 Die Verfügung enthält die erzielten Noten und Krediteinheiten für das 3. und
+für den Bereich Lehre teilt den Studierenden den Entscheid
+über Bestehen oder Nichtbestehen der Prüfungen oder der praktischen Diplomarbeit
+mit. 20
+2 Die Verfügung enthält die erzielten Noten und Krediteinheiten für das 3. und 4.
 
-4. Studienjahr.
+Studienjahr.
 Art. 18
 
 Antrag für eine erneute Beurteilung und Administrativrekurs
 
-1 Die Studierenden
+1 Die Studierenden können gestützt auf die vorliegende Verordnung innerhalb von
 
-können gestützt auf die vorliegende Verordnung innerhalb von
-zehn Tagen seit Eröffnung der Verfügung des akademischen Direktors eine Neubewertung verlangen.
+zehn Tagen nach der Eröffnung der Verfügung des Vizepräsidenten für den Bereich
+Lehre eine Neubewertung verlangen.21
 2
 
 Gegen die Verfügung kann auch beim Rat der Eidgenössischen Technischen
@@ -369,6 +389,14 @@ Art. 19
 Vollzugsreglemente über die Studienkontrolle
 
 Die von der Direktion der ETHL veröffentlichten Vollzugsreglemente definieren:
+
+18
+19
+20
+21
+
+6
+
 a.
 
 die Semesterfächer und die Prüfungsfächer;
@@ -376,6 +404,15 @@ die Semesterfächer und die Prüfungsfächer;
 b.
 
 die Art der Kontrolle bei Prüfungsfächern (schriftlich, mündlich oder Erläutern einer schriftlichen Arbeit);
+
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+SR 414.138.2
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+
+414.132.2
+
+Verordnung über die Studienkontrolle an der ETHL
 
 c.
 
@@ -385,22 +422,12 @@ d.
 
 die Bedingungen für ein Bestehen der Prüfung.
 
-Art. 20
+Art. 2022
 
 Veranstaltungsverzeichnisse
 
-Die von den Departementen veröffentlichten Kataloge der Veranstaltungsverzeichnisse geben Aufschluss über den Inhalt des jeweiligen Lehrstoffes.
-
-5
-
-6
-
-SR 414.138.2
-
-414.132.2
-
-Verordnung über die Studienkontrolle an der ETHL
-
+Die von den Abteilungen veröffentlichten Kataloge der Veranstaltungsverzeichnisse
+geben Aufschluss über die jeweiligen Lehrinhalte.
 Art. 21
 
 Prüfungssessionen
@@ -413,7 +440,8 @@ Herbstsession müssen sie jedoch die Prüfung in sämtlichen Prüfungsfächern a
 2 Können Studierende aus wichtigen und hinreichend belegten Gründen wie Krank-
 
 heit, Unfall oder Militärdienst nicht in der Sommer- oder Herbstsession zur Prüfung
-erscheinen, so kann ihnen der akademische Direktor erlauben, sich für eine ausserordentliche Session im Frühjahr anzumelden.
+erscheinen, so kann ihnen der Vizepräsident für den Bereich Lehre erlauben, sich für
+eine ausserordentliche Session im Frühjahr anzumelden.23
 Art. 22
 
 Notendurchschnittswerte
@@ -440,27 +468,33 @@ haben, können diese in-
 nerhalb eines Jahres einmal wiederholen.
 2 Für Studierende, die einen wichtigen Verhinderungsgrund geltend machen und
 
-entsprechend belegen, kann der akademische Direktor diese Frist ausnahmsweise
-verlängern.
+entsprechend belegen, kann der Vizepräsident für den Bereich Lehre diese Frist ausnahmsweise verlängern.24
 3 Die Vollzugsreglemente über die Studienkontrolle können bestimmen, dass im Fall
 
 der Wiederholung eine genügende Durchschnittsnote in der Gruppe der Prüfungsfächer oder der Semesterfächer erhalten bleibt.
-4 Wird für das Bestehen der Prüfung eine Note beziehungsweise eine Durchschnitts-
+22
+23
+24
 
-note von mindestens 4 in den Semesterfächern verlangt und ist diese Bedingung
-nicht erfüllt, so muss der oder die Studierende das Studienjahr wiederholen und die
-Semesterfächer erneut belegen.
-5 Im Falle einer Änderung des Studienplanes und des Vollzugsreglementes müssen
-
-Studierende, die ein Studienjahr wiederholen, sich an die geltenden Bestimmungen
-halten, sofern der akademische Direktor keine besonderen Bedingungen für die
-Wiederholung des Studienjahres verfügt.
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
 
 7
 
 414.132.2
 
 Hochschule
+
+4 Wird für das Bestehen der Prüfung eine Note beziehungsweise eine Durchschnitts-
+
+note von mindestens 4 in den Semesterfächern verlangt und ist diese Bedingung
+nicht erfüllt, so muss der oder die Studierende das Studienjahr wiederholen und die
+Semesterfächer erneut belegen.
+5 Im Falle einer Änderung des Studienplanes und des Vollzugsreglements müssen
+
+Studierende, die ein Studienjahr wiederholen, sich an die geltenden Bestimmungen
+halten, sofern der Vizepräsident für den Bereich Lehre keine besonderen Bedingungen für die Wiederholung des Studienjahres verfügt.25
 
 3. Kapitel:
 3. und 4. Studienjahr – Prüfung für die Zulassung zur praktischen
@@ -476,10 +510,10 @@ entsprechen.
 2 Die Studienpläne sind so angelegt, dass sie es den Studierenden ermöglichen, im
 
 Laufe eines Jahres 60 Krediteinheiten zu erreichen.
-3 In jedem Fach wird am Ende eines Semesters oder am Ende eines Jahres eine Kon-
+3 In jedem Fach wird am Ende eines Semesters oder am Ende eines Jahres eine
 
-trolle mit Notengebung durchgeführt. Die Krediteinheiten werden erteilt, falls die im
-betreffenden Fach erzielte Note mindestens 4 beträgt.
+Kontrolle mit Notengebung durchgeführt. Die Krediteinheiten werden erteilt, falls
+die im betreffenden Fach erzielte Note mindestens 4 beträgt, oder der Notendurchschnitt in einem Block, der mehrere Fächer umfasst, mindestens 4 beträgt.26
 4 Sind die Bedingungen für das Bestehen nicht erfüllt, können die Fächer mit einer
 
 Note von weniger als 4 nach Artikel 33 wiederholt werden.
@@ -489,7 +523,7 @@ Blöcke
 
 1 Ein Block umfasst mehrere Fächer. Für jeden Block wird die Gesamtheit der Stu-
 
-dienleistungen (Credits) gewährt, wenn der Durchschnitt der in diesem Block erreichten Noten, nach der entsprechenden Anzahl Studienleistungen gewichtet, mindestens 4 beträgt.6
+dienleistungen (Credits) gewährt, wenn der Durchschnitt der in diesem Block erreichten Noten, nach der entsprechenden Anzahl Studienleistungen gewichtet, mindestens 4 beträgt.27
 2 Studierende, die die Bedingungen für die Erteilung sämtlicher Krediteinheiten für
 
 einen Block nicht erfüllen, können die Fächer mit einer Note von weniger als 4 nach
@@ -498,9 +532,24 @@ Artikel 33 wiederholen. Die Krediteinheiten für die Fächer, in denen die Note 
 4 Für das ganze 3. und 4. Studienjahr beschränkt sich die Anzahl der Blöcke auf
 
 sechs.
+25
+26
+27
+
+8
+
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 22. Mai 2000, in Kraft seit
+1. Okt. 2000 (AS 2000 2857).
+
+Verordnung über die Studienkontrolle an der ETHL
+
+414.132.2
+
 5 In jedem Block muss der Durchschnitt erreicht werden. Das Kompensieren zwi-
 
-schen den Notendurchschnitten aus mehreren Blöcken ist nicht zulässig.7
+schen den Notendurchschnitten aus mehreren Blöcken ist nicht zulässig.28
 Art. 27
 
 Bedingungen für das Bestehen der Prüfungen
@@ -512,25 +561,11 @@ Voraussetzungen nach dem Vollzugsreglement der betreffenden Abteilung erfüllt.
 2 Die Studienpläne sind so angelegt, dass die Studierenden innerhalb von zwei Jahr-
 
 en 120 Krediteinheiten erzielen können. Das 3. und 4. Studienjahr darf nicht länger
-
-6
-7
-
-8
-
-Fassung gemäss Ziff. I der V der Schulleitung der ETHL vom 22. Mai 2000, in Kraft seit
-1. Okt. 2000 (AS 2000 2857).
-Eingefügt durch Ziff. I der V der Direktion der ETHL vom 21. Mai 2001, in Kraft seit
-1. Okt. 2001 (AS 2001 2408).
-
-Verordnung über die Studienkontrolle an der ETHL
-
-414.132.2
-
 als vier Jahre dauern, und innerhalb von zwei Jahren müssen die Studierenden mindestens 60 Krediteinheiten erzielen.
 3 Die allgemeine Durchschnittsnote wird errechnet, indem jede Note anhand der An-
 
-zahl der entsprechenden Krediteinheiten gewichtet wird. Sie muss mindestens 4 betragen.
+zahl der entsprechenden Krediteinheiten gewichtet wird. Sie muss mindestens 4
+betragen.
 4 Die Krediteinheiten im Rahmen eines von der Schuldirektion anerkannten Mobili-
 
 tätsprogrammes werden angerechnet.
@@ -550,6 +585,9 @@ Art. 29
 Vollzugsreglemente zur Studienkontrolle
 
 Die von der ETHL herausgegebenen Vollzugsreglemente definieren :
+
+28
+
 a.
 
 die Prüfungsfächer, die Semesterfächer und die Diplomfächer;
@@ -579,11 +617,20 @@ g.
 
 die Voraussetzungen für ein Bestehen der Prüfungen.
 
+Eingefügt durch Ziff. I der V der Direktion der ETHL vom 21. Mai 2001, in Kraft seit
+1. Okt. 2001 (AS 2001 2408).
+
+9
+
+414.132.2
+
 Art. 30
+
+Hochschule
 
 Veranstaltungsverzeichnisse
 
-Die von den Departementen herausgegebenen Veranstaltungsverzeichnisse enthalten:
+Die von den Abteilungen herausgegebenen Veranstaltungsverzeichnisse enthalten:29
 a.
 
 den Inhalt jedes Lehrganges;
@@ -596,23 +643,16 @@ c.
 
 die Vorbedingungen.
 
-9
-
-414.132.2
-
-Art. 31
-
-Hochschule
+Art. 3130
 
 Art der Kontrolle
 
 1 Sofern die Vollzugsreglemente zur Studienkontrolle keine anderweitigen Bestim-
 
-mungen enthalten, legt der Departementsrat oder der Abteilungsrat die Art der Kontrolle in den Prüfungsfächern fest und teilt diese den Studierenden zu Beginn jedes
-Semesters mit.
-2 Diese Angaben werden vom akademischen Direktor in den Prüfungsstundenplänen
-mitgeteilt.
+mungen enthalten, legt der Abteilungsrat die Art der Kontrolle in den Prüfungsfächern fest und teilt diese den Studierenden zu Beginn jedes Semesters mit.
+2 Der akademische Dienst veröffentlicht diese Angaben im Rahmen der Prüfungs-
 
+stundenpläne.
 Art. 32
 
 Prüfungssessionen
@@ -625,19 +665,32 @@ Wiederholung
 
 1 Ein Fach kann nur einmal, und zwar im darauffolgenden Jahr und während dersel-
 
-ben ordentlichen Session, wiederholt werden. Ausnahmsweise kann gestützt auf Artikel 34 eine Wiederholungssession gewährt werden.
-2 Bestehen Studierenden zweimal die Prüfung in einem Wahlfach nicht, so können
+ben ordentlichen Session, wiederholt werden. Ausnahmsweise kann gestützt auf
+Artikel 34 eine Wiederholungssession gewährt werden.
+2 Studierende, die zwei Mal die Prüfung in einem Wahlfach nicht bestehen, können
 
-sie im Einvernehmen mit dem Präsidenten der Unterrichtskommission der betreffenden Abteilung die Prüfung in einem neuen Wahlfach ablegen.
+die Prüfung im Einvernehmen mit dem betreffenden Abteilungsleiter in einem neuen
+Wahlfach ablegen.31
 Art. 34
 
 Wiederholungssession
 
-1 Studierende, die die Prüfungen in maximal zwei Fächern nicht bestanden haben,
+1 Studierende, welche die Prüfungen in maximal zwei Fächern nicht bestanden ha-
 
-können sie an einer vom Präsidenten der Unterrichtskommission der betreffenden
-Abteilung organisierten Wiederholungssession teilnehmen, falls sie :
-a.8 ...
+ben, können an einer vom betreffenden Abteilungsleiter organisierten Wiederholungssession teilnehmen, falls sie:32
+
+29
+30
+31
+32
+33
+
+10
+
+a.
+
+... 33
+
 b.
 
 innerhalb von zwei Jahren nicht 60 Krediteinheiten erzielt;
@@ -646,28 +699,10 @@ c.
 
 innerhalb von vier Jahren nicht 120 Krediteinheiten erzielt;
 
-d.
-
-am Ende des 3. oder des 4. Studienjahres wiederholt, sofern im Vollzugsreglement eine jährliche Promovierung festgelegt ist;
-
-e.
-
-die im Vollzugsreglement geforderte Mindestzahl an Krediteinheiten nicht
-erreichthaben, um die Prüfung in den Diplomfächern abzulegen;
-
-f.
-
-in den Diplomfächern nicht bestanden.
-
-2 In einer Wiederholungssession kann ein Fach höchstens einmal geprüft werden.
-3 Der Präsident der Unterrichtskommission schlägt an der Notenkonferenz die Fä-
-
-cher vor, deren Prüfung in einer Wiederholungssession wiederholt werden kann.
-
-8
-
-10
-
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
 Aufgehoben durch Ziff. I der V der Schulleitung der ETHL vom 22. Mai 2000
 (AS 2000 2857).
 
@@ -675,13 +710,31 @@ Verordnung über die Studienkontrolle an der ETHL
 
 414.132.2
 
+d.
+
+am Ende des 3. oder des 4. Studienjahres wiederholt, sofern im Vollzugsreglement eine jährliche Promovierung festgelegt ist;
+
+e.
+
+die im Vollzugsreglement geforderte Mindestzahl an Krediteinheiten nicht
+erreicht haben, um die Prüfung in den Diplomfächern abzulegen;
+
+f.
+
+in den Diplomfächern nicht bestanden.
+
+2 In einer Wiederholungssession kann ein Fach höchstens einmal geprüft werden.
+3 Der Abteilungsleiter schlägt an der Notenkonferenz die Fächer vor, die in einer
+
+Wiederholungssession erneut geprüft werden sollen.34
+
 4. Kapitel: Praktische Diplomarbeit
-Art. 35
+Art. 3535
 
 Zulassung zur praktischen Diplomarbeit
 
-Für die Anmeldung zur praktischen Diplomarbeit müssen die Studierenden die entsprechende Zulassungsprüfung bestanden haben. Auf Vorschlag des betreffenden
-Departementes kann der akademische Direktor Abweichungen bewilligen.
+Für die Anmeldung zur praktischen Diplomarbeit müssen die Studierenden die vorgeschriebenen Bedingungen erfüllen. Auf Vorschlag des Leiters der zuständigen
+Abteilung kann der Vizepräsident für den Bereich Lehre Abweichungen bewilligen.
 Art. 36
 
 Ablauf
@@ -691,10 +744,9 @@ Ablauf
 
 che Arbeit und erläutern sie mündlich. Das Thema wird vom Dozenten bestimmt
 oder genehmigt, der die Diplomarbeit betreut.
-3 Auf Gesuch des oder der Studierenden kann der Vorsteher des zuständigen De-
+3 Auf Gesuch des oder der Studierenden kann der Abteilungsleiter die Leitung der
 
-partementes beziehungsweise der Präsident des Abteilungsrates die Leitung der
-praktischen Diplomarbeit einem Dozenten eines anderen Departementes oder an einen wissenschaftlichen Mitarbeiter übertragen.
+praktischen Diplomarbeit einem Dozenten einer anderen Abteilung oder einem wissenschaftlichen Mitarbeiter übertragen.36
 4 Im Falle einer ungenügenden Abfassung der schriftlichen Arbeit kann der Dozent
 
 verlangen, dass die Arbeit innerhalb von zwei Wochen nach der mündlichen Erläuterung verbessert wird.
@@ -705,7 +757,22 @@ der Diplomarbeit
 
 Die praktische Diplomarbeit gilt als erfolgreich abgeschlossen, wenn der oder die
 Studierende mindestens die Note 4 erzielt hat.
+
+34
+35
+36
+
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+
+11
+
+414.132.2
+
 Art. 38
+
+Hochschule
 
 Wiederholung
 
@@ -727,17 +794,11 @@ Diplom und Titel
 praktischen Diplomarbeit und die
 praktische Diplomarbeit bestanden haben, erhalten zusätzlich zur in Artikel 17 erwähnten Verfügung eine Diplomurkunde mit dem Siegel der ETHL.
 
-2 Die Diplomurkunde enthält den Namen des oder der Diplomierten, den erteilten
-Titel und eine allfällige Ausbildungsrichtung; sie ist vom Präsidenten der ETHL,
-vom Vizepräsidenten und Direktor für den Bereich Lehre der ETHL sowie vom
+2 Die Diplomurkunde enthält den Namen des oder der Diplomierten, den verliehe-
 
-11
-
-414.132.2
-
-Hochschule
-
-Departementsvorsteher oder dem Präsidenten des betreffenden Abteilungsrates unterzeichnet .
+nen Titel und eine allfällige Ausbildungsrichtung; sie wird vom Präsidenten der
+ETHL, vom Vizepräsidenten für den Bereich Lehre der ETHL und vom betreffenden
+Abteilungsleiter unterzeichnet.37
 3 Der oder die Diplomierte ist befugt, einen der nachstehenden Titel zu tragen:
 
 im Bauingenieurwesen
@@ -768,7 +829,8 @@ Elektroingenieurin oder Elektroingenieur
 im Gebiet
 Kommunikationssysteme
 
-Kommunikationssystemingenieurin oder Ingenieur (Dipl. Kom.-Syst.-Ing. ETHL)
+Kommunikationssystemingenieurin oder
+Ingenieur (Dipl. Kom.-Syst.-Ing. ETHL)
 
 in Physik
 
@@ -779,11 +841,24 @@ in Chemie
 
 Chemieingenieurin oder Chemieingenieur
 (Dipl. Chem.-Ing. ETHL)
+Chemikerin oder Chemiker
+(Dipl. Chem. ETHL)38
+
+37
+38
+
+12
+
+Fassung gemäss Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
+Fassung gemäss Ziff. I der V der Direktion der ETHL vom 21. Mai 2001, in Kraft seit
+1. Okt. 2001 (AS 2001 2408).
+
+Verordnung über die Studienkontrolle an der ETHL
+
+414.132.2
 
 in Mathematik
 
-Chemikerin oder Chemiker (Dipl. Chem.
-ETHL)9
 Mathematikingenieurin oder Mathematikingenieur (Dipl. Math.-Ing.ETHL)
 
 in Informatik
@@ -804,34 +879,20 @@ Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Allgemeine Verordnung vom 16. Juni 199710 über die Studienkontrolle an der
+Die Allgemeine Verordnung vom 16. Juni 199739 über die Studienkontrolle an der
 Eidgenössischen Technischen Hochschule Lausanne wird aufgehoben.
-
-9
-10
-
-12
-
-Fassung gemäss Ziff. I der V der Direktion der ETHL vom 21. Mai 2001, in Kraft seit
-1. Okt. 2001 (AS 2001 2408).
-In der AS nicht veröffentlicht.
-
-Verordnung über die Studienkontrolle an der ETHL
-
-Art. 42
-
-414.132.2
-
-Übergangsbestimmung
-
-Die Studierenden, die die Vordiplomprüfungen an der ausserordentlichen Frühjahrssession 1999 ablegen, und die Studierenden, die ihre praktische Diplomarbeit im
-Laufe des Studienjahres 1998–1999 abschliessen, werden anhand einer Notenskala
-von 10 benotet, wobei der Durchschnitt 6 ist.
+Art. 4240
 Art. 43
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. August 1999 in Kraft.
+
+39
+40
+
+In der AS nicht veröffentlicht.
+Aufgehoben durch Ziff. I der V der Direktion ETHL vom 1. Juli 2002 (AS 2002 2759).
 
 13
 
