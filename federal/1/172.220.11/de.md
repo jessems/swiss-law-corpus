@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 27. März 2001)
+vom 20. Dezember 2000 (Stand am 28. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -31,7 +31,7 @@ Gegenstand und Geltungsbereich
 Fachstellen Ausführungsbestimmungen erlassen (Art. 37 BPG) oder Gesamtarbeitsverträge abschliessen (Art. 38 BPG).
 2 Der personelle und zeitliche Geltungsbereich der Rahmenverordnung BPG richtet
 
-sich nach den Inkraftsetzungsbestimmungen des Bundesrates zum BPG.
+sich nach den Inkraftsetzungsbestimmungen des Bundesrates zum BPG.2
 Art. 2
 
 Arbeitgeber
@@ -53,24 +53,29 @@ Art. 3
 Controlling
 (Art. 4 und 5 BPG)
 
-1 Die Arbeitgeber konkretisieren die Ziele nach Artikel 4 BPG in Ausführungsbe-
+1 Die Arbeitgeber konkretisieren die Ziele nach Artikel 4 BPG in Ausführungs-
 
-stimmungen (Art. 37 BPG) oder Gesamtarbeitsverträgen (Art. 38 BPG).
-2
-
-Sie leiten aus den Zielen konkrete Massnahmen und Instrumente ab, die eine nachhaltige, transparente und verbindliche Personalpolitik gewährleisten, ihre Konkurrenzfähigkeit auf dem Arbeitsmarkt fördern und die Marktfähigkeit ihrer Mitarbeiterinnen und Mitarbeiter unterstützen.
+bestimmungen (Art. 37 BPG) oder Gesamtarbeitsverträgen (Art. 38 BPG).
 
 AS 2001 912
 1
 SR 172.220.1
+2
+Datum des Inkrafttretens für die SBB: 1. Jan. 2001 (Art. 1 Abs. 1 der V
+vom 20. Dez. 2000 – SR 172.220.112), für die Bundesverwaltung, die dezentralisierten
+Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen,
+das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1
+der V vom 3. Juli 2001 – SR 172.220.111.2 - und vom 21. Nov. 2001 - SR 172.220.116).
 
 1
 
 172.220.11
 
-Art. 4
-
 Bundespersonal
+
+2 Sie leiten aus den Zielen konkrete Massnahmen und Instrumente ab, die eine nachhaltige, transparente und verbindliche Personalpolitik gewährleisten, ihre Konkurrenzfähigkeit auf dem Arbeitsmarkt fördern und die Marktfähigkeit ihrer Mitarbeiterinnen und Mitarbeiter unterstützen.
+
+Art. 4
 
 Reporting
 (Art. 4 und 5 BPG)
@@ -102,10 +107,11 @@ b.
 
 die im Personalbereich geplanten und die tatsächlich eingetretenen Veränderungen.
 
-3
+3 Das
 
-Das Eidgenössische Finanzdepartement (EFD) kann weitere personalpolitische
+Eidgenössische Finanzdepartement (EFD) kann weitere personalpolitische
 Kenndaten verlangen.
+
 4 Bericht erstatten:
 
 a.
@@ -125,7 +131,8 @@ Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
 
 d.
 
-die mit Verwaltungsaufgaben betrauten Organisationen und Dritten dem Departement, dem sie fachlich zugeordnet sind, beziehungsweise der Bundeskanzlei.
+die mit Verwaltungsaufgaben betrauten Organisationen und Dritten dem
+Departement, dem sie fachlich zugeordnet sind, beziehungsweise der Bundeskanzlei.
 
 5 Die Departemente und die Bundeskanzlei liefern dem Eidgenössischen Personal-
 
@@ -135,24 +142,20 @@ strategieorientiert aus und schafft Bezüge zur Entwicklung in Wirtschaft und Ge
 nach Artikel 5 Absatz 1 BPG Bericht. Er integriert in diesen Bericht auch die mit
 den parlamentarischen Aufsichtskommissionen vereinbarten Angaben über den Personalbereich des Bundesgerichts und der Parlamentsdienste.
 
+2
+
+Rahmenverordnung
+
 Art. 5
+
+172.220.11
 
 Dem Obligationenrecht unterstelltes Personal
 (Art. 6 Abs. 5 und 6 BPG)
 
 1 Die Arbeitgeber können ihr Aushilfspersonal, ihre Praktikantinnen und Praktikan-
 
-ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht2 unterstellen.
-2
-
-2
-
-SR 220
-
-Rahmenverordnung
-
-172.220.11
-
+ten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht3 unterstellen.
 2 Sie können ferner das Personal, das sie im Ausland rekrutieren und einsetzen, dem
 
 Obligationenrecht unterstellen, sofern das am Einsatzort geltende Recht das erlaubt.
@@ -191,11 +194,12 @@ Art. 7
 Lohn
 (Art. 15 Abs. 2 BPG)
 
-1
+1 Der Lohn für 18-jährige vollzeitbeschäftigte Angestellte ohne abgeschlossene Be-
 
-Der Lohn für 18-jährige vollzeitbeschäftigte Angestellte ohne abgeschlossene
-Berufslehre beträgt mindestens 38 000 Franken brutto im Jahr.
+rufslehre beträgt mindestens 38 000 Franken brutto im Jahr.
 2 Die Arbeitgeber können diesen Betrag wie folgt kürzen:
+
+3
 
 a.
 
@@ -205,32 +209,26 @@ b.
 
 um höchstens 50 Prozent für die Angestellten während ihrer im Bundesdienst absolvierten Ausbildung.
 
-Art. 8
-
-Arbeitszeit und Ferien
-(Art. 17 BPG)
-
-1
-
-Die Höchstarbeitszeit richtet sich nach dem Arbeitszeitgesetz vom 8. Oktober
-19713 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
-19644 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 20005 zum Arbeitsgesetz.
-
-3
-4
-5
-
-SR 822.21
-SR 822.11
-SR 822.111
+SR 220
 
 3
 
 172.220.11
 
+Art. 8
+
 Bundespersonal
 
-2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts6.
+Arbeitszeit und Ferien
+(Art. 17 BPG)
+
+1 Die
+
+Höchstarbeitszeit richtet sich nach dem Arbeitszeitgesetz vom 8. Oktober
+19714 beziehungsweise nach den Artikeln 9 ff. des Arbeitsgesetzes vom 13. März
+19645 und den Artikeln 22 ff. der Verordnung 1 vom 10. Mai 20006 zum Arbeitsgesetz.
+
+2 Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts7.
 
 Art. 9
 
@@ -286,8 +284,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
+4
+5
 6
+7
 
 4
 
+SR 822.21
+SR 822.11
+SR 822.111
 SR 220
