@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Verordnung vom 26. November 2003 über den Eiermarkt (Eierverordnung, EiV)"
 short: "EiV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20040701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.371
 
 (Eierverordnung, EiV)
-vom 26. November 2003 (Stand am 29. Juni 2004)
+vom 26. November 2003 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -26,9 +26,9 @@ und auf Artikel 21 Absatz 2 des Lebensmittelgesetzes vom 9. Oktober 19922
 verordnet:
 
 1. Abschnitt: Geltungsbereich
-Art. 1
-Diese Verordnung gilt für Vogeleier in der Schale (Konsum- und Verarbeitungseier), Eiprodukte getrocknet und Eiprodukte andere als getrocknet der im Anhang
-aufgeführten Zolltarifnummern.
+Art. 13
+Diese Verordnung gilt für Vogeleier in der Schale, Eiprodukte getrocknet und
+Eiprodukte andere als getrocknet der im Anhang aufgeführten Zolltarifnummern4.
 
 2. Abschnitt: Einfuhr
 Art. 2
@@ -53,6 +53,11 @@ AS 2003 4947
 SR 910.1
 2
 SR 817.0
+3
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4923).
+4
+SR 632.10 Anhang
 
 1
 
@@ -79,7 +84,7 @@ Art. 5
 Reversbestimmungen für Verarbeitungseier
 
 Die zum KZA eingeführten Verarbeitungseier müssen nachweisbar zu Eiprodukten
-verarbeitet werden. Für die Einfuhren gelten die Reversbestimmungen von Artikel 18 des Zollgesetzes vom 1. Oktober 19253 analog.
+verarbeitet werden. Für die Einfuhren gelten die Reversbestimmungen von Artikel 18 des Zollgesetzes vom 1. Oktober 19255 analog.
 
 3. Abschnitt:
 Kennzeichnung bei Eiern von Hühnern «Gallus domesticus»
@@ -88,19 +93,20 @@ Art. 6
 
 Einfuhr einzeln gestempelt sein. Davon ausgenommen sind Bruteier und Eier, die
 direkt von Produzentinnen oder von Produzenten an die Endkonsumentin oder an
-den Endkonsumenten verkauft werden, sowie Eier, die vollständig gefärbt sind.4
+den Endkonsumenten verkauft werden, sowie Eier, die vollständig gefärbt sind.6
+2 Die Stempelung muss den Namen des Herkunftslandes aufweisen, ausgeschriebe-
 
-2 Die Stempelung muss den Namen des Herkunftslandes aufweisen, ausgeschriebenen oder in verständlicher Form abgekürzt in mindestens 2 mm hohen lateinischen
-Buchstaben. Als Abkürzung ist ausschliesslich der ISO 2-Code gemäss dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif5 in der Fassung vom
+nen oder in verständlicher Form abgekürzt in mindestens 2 mm hohen lateinischen
+Buchstaben. Als Abkürzung ist ausschliesslich der ISO 2-Code gemäss dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif7 in der Fassung vom
 1. Januar 2004 zugelassen.
 3 Der Vollzug dieser Bestimmungen richtet sich nach der Lebensmittelgesetzgebung.
 
 Die Eidgenössische Zollverwaltung vollzieht sie im Rahmen der Zollabfertigung,
 die kantonalen Lebensmittelkontrollbehörden in den übrigen Fällen.
 
-3
-4
 5
+6
+7
 
 2
 
@@ -121,7 +127,9 @@ Beiträge an Verwertungsmassnahmen
 1 Für Aufschlags- und Verbilligungsaktionen von Schweizer Konsumeiern können
 
 im Rahmen der bewilligten Kredite bei saisonalem Überangebot Beiträge ausgerichtet werden.
-2 An den Aktionen können alle natürlichen und juristischen Personen sowie Personengemeinschaften teilnehmen, die in der Schweiz Wohnsitz oder Sitz haben.
+2 An den Aktionen können alle natürlichen und juristischen Personen sowie Perso-
+
+nengemeinschaften teilnehmen, die in der Schweiz Wohnsitz oder Sitz haben.
 3 Das Bundesamt für Landwirtschaft (Bundesamt) entscheidet nach Anhören der
 
 interessierten Kreise über die Beitragshöhe, die Dauer der Aktion, die Mindesteingabemenge für aufgeschlagene oder verbilligte Konsumeier und das Zuteilungsverfahren. Es schreibt die Aktion im Schweizerischen Handelsamtsblatt aus.
@@ -134,15 +142,16 @@ Investitionsbeitrag
 
 1 Auf Gesuch hin erhalten Produzentinnen und Produzenten, welche nach Artikel 2
 
-der Direktzahlungsverordnung vom 7. Dezember 19986 (DZV) zum Bezug von
+der Direktzahlungsverordnung vom 7. Dezember 19988 (DZV) zum Bezug von
 Direktzahlungen berechtigt sind und die Anforderungen des Titels 3a der DZV
 erfüllen, einen Investitionsbeitrag für den Um- und Neubau eines Stalls. Er wird
 ausschliesslich für Ställe mit Legehennen, Junghennen, Junghähnen, Küken (ohne
-Mastpoulets), Zuchthennen und Zuchthähne (Lege- und Mastlinien) ausgerichtet.7
+Mastpoulets), Zuchthennen und Zuchthähne (Lege- und Mastlinien) ausgerichtet.9
 2 Kein
 
 Investitionsbeitrag wird ausgerichtet für Ställe unter 1 Grossvieheinheit
-(GVE) und wenn für den Um- oder Neubau Investitionskredite nach der Strukturverbesserungsverordnung vom 7. Dezember 19988 gewährt wurden.
+(GVE) und wenn für den Um- oder Neubau Investitionskredite nach der Strukturverbesserungsverordnung vom 7. Dezember 199810 gewährt wurden.
+
 3 Der Investitionsbeitrag beträgt 600 Franken pro GVE, jedoch insgesamt höchstens
 
 die Hälfte der Baukosten.
@@ -151,14 +160,15 @@ die Hälfte der Baukosten.
 Gesuch muss vor Baubeginn mit dem dafür vorgesehenen Formular und
 sachdienlichen Hinweisen beim Bundesamt eingereicht werden. Ab dem 1. Oktober
 2006 können keine Gesuche mehr eingereicht werden.
+
 5 Das Bundesamt bezahlt 50 Prozent des Investitionsbeitrages nach Baubeginn und
 
 50 Prozent nach Abschluss des Bauprojektes. Die Gesuchstellerin oder der Gesuchsteller muss den Baubeginn und den Abschluss des Bauprojektes dem Bundesamt
 mittels schriftlicher Bestätigung der zuständigen Gemeindebehörde nachweisen.
 
-6
-7
 8
+9
+10
 
 SR 910.13
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3061).
@@ -187,6 +197,7 @@ Versuche beim Geflügel und die Verbreitung der entsprechenden
 Ergebnisse bei der Bildung und Beratung sowie durch Information können bis zum
 31. Dezember 2004 mitfinanziert werden, sofern die entsprechenden Verträge mit
 dem Bundesamt vor dem 1. Januar 2004 abgeschlossen wurden.
+
 2 Eier von Hühnern «Gallus domesticus» können bis zum 30. Juni 2004 nach bishe-
 
 rigem Recht gestempelt werden.
@@ -194,14 +205,14 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19989 über den Eiermarkt wird aufgehoben.
+Die Verordnung vom 7. Dezember 199811 über den Eiermarkt wird aufgehoben.
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-9
+11
 
 4
 
@@ -213,7 +224,7 @@ Eierverordnung
 
 Anhang
 (Art. 1)
-Tarifnummer10
+Tarifnummer
 
 Warenbezeichnung
 
@@ -231,10 +242,6 @@ gekocht, geformt, gefroren oder in anderer Weise haltbar
 gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen.
 3502.1110, 1190, Eieralbumin, zu anderen als technischen Zwecken
 1910, 1990
-
-10
-
-SR 632.10 Anhang
 
 5
 
