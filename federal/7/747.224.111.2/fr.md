@@ -4,8 +4,8 @@ sr: "747.224.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936"
 title: "Règlement de police pour la navigation du Rhin"
 lang: "fr"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20011001-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
