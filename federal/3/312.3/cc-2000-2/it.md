@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/2"
 title: "Ordinanza del 1° dicembre 1999 concernente la comunicazione di decisioni penali cantonali (Ordinanza sulla comunicazione)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20000101-it-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20001001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ penali cantonali
 312.3
 
 (Ordinanza sulla comunicazione)
-del 1° dicembre 1999 (Stato 11 gennaio 2000)
+del 1° dicembre 1999 (Stato 29 agosto 2000)
 
 Il Consiglio federale svizzero,
-visto l’articolo 265 capoverso 1 della legge federale del 15 giugno 1934 1
+visto l’articolo 265 capoverso 1 della legge federale del 15 giugno 19341
 sulla procedura penale (PP),
 ordina:
 
@@ -28,7 +28,7 @@ Art. 1
 Disposizioni del Codice penale
 
 Le autorità cantonali comunicano tutte le sentenze, decisioni amministrative di carattere penale e dichiarazioni di non doversi procedere emanate in applicazione delle
-seguenti disposizioni del Codice penale (CP) 2:
+seguenti disposizioni del Codice penale (CP)2:
 1. articoli 111 e seguenti (reati contro la vita e l’integrità della persona, se attengono a impianti elettrici): comunicazione all’Ispettorato federale degli
 impianti a corrente forte;
 2. articoli 111 e seguenti (reati contro la vita e l’integrità della persona, se attengono ai trasporti pubblici): comunicazione all’Ufficio federale dei trasporti;
@@ -61,8 +61,11 @@ Procedura penale federale
 
 8. articolo 237 (soltanto perturbamento della circolazione aerea pubblica):
 comunicazione all’Ufficio federale dell’aviazione civile;
-9. articolo 238 (perturbamento del servizio ferroviario): comunicazione all’Ufficio federale dei trasporti;
-10. articolo 239 (perturbamento di pubblici servizi, se attiene alle imprese di trasporto): comunicazione all’Ufficio federale dei trasporti;
+9.3 articolo 238 (perturbamento del servizio ferroviario): comunicazione all’Ufficio federale dei trasporti e all’Ufficio d’inchiesta conformemente all’articolo 15 della legge del 20 dicembre 1957 sulle ferrovie (RS 742.101);
+10.4 articolo 239 (perturbamento di pubblici servizi): comunicazione all’Ufficio
+federale dei trasporti e all’Ufficio d’inchiesta conformemente all’articolo 15
+della legge del 20 dicembre 1957 sulle ferrovie, per quanto esso concerna
+imprese di trasporto;
 11. articoli 258, 259, 260, 260ter, 261 e 261bis (pubblica intimidazione, pubblica
 istigazione a un crimine o alla violenza, sommossa, organizzazione criminale, perturbamento della libertà di credenza e di culto, discriminazione razziale): comunicazione all’Ufficio federale di polizia;
 12. articoli 305bis e 305ter (riciclaggio di denaro, carente diligenza in operazioni
@@ -77,7 +80,7 @@ Disposizioni della legge sulla responsabilità
 
 Le autorità cantonali comunicano al Ministero pubblico della Confederazione tutte
 le sentenze, decisioni amministrative di carattere penale e dichiarazioni di non doversi procedere relative a reati commessi da rappresentanti della Confederazione ai
-sensi degli articoli 14, 14 bis e 15 della legge del 14 marzo 1958 sulla responsabilità 3.
+sensi degli articoli 14, 14bis e 15 della legge del 14 marzo 1958 sulla responsabilità5.
 Art. 3
 
 Altre prescrizioni di diritto federale
@@ -90,22 +93,31 @@ stranieri (RS 142.20): comunicazione all’Ufficio federale degli stranieri;
 all’Ufficio federale dei rifugiati;
 3. legge del 9 ottobre 1992 sul diritto d’autore (RS 231.1): comunicazione
 all’Istituto federale della proprietà intellettuale;
-4. legge del 9 ottobre 1992 sulle topografie (RS 231.2): comunicazione
-all’Istituto federale della proprietà intellettuale;
-5. legge del 28 agosto 1992 sulla protezione dei marchi (RS 232.11): comunicazione all’Istituto federale della proprietà intellettuale;
 
 3
+4
+5
 
 2
 
+Nuovo testo giusta il n. II 1 dell’all. all’O del 28 giu. 2000 concernente le inchieste sugli
+infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
+Nuovo testo giusta il n. II 1 dell'all. all'O del 28 giu. 2000 concernente le inchieste sugli
+infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
 RS 170.32
 
 O sulla comunicazione
 
 312.3
 
-6. legge federale del 30 marzo 1900 sui disegni e modelli industriali
+4. legge del 9 ottobre 1992 sulle topografie (RS 231.2): comunicazione
+all’Istituto federale della proprietà intellettuale;
+5. legge del 28 agosto 1992 sulla protezione dei marchi (RS 232.11): comunicazione all’Istituto federale della proprietà intellettuale;
+6.
+
+legge federale del 30 marzo 1900 sui disegni e modelli industriali
 (RS 232.12): comunicazione all’Istituto federale della proprietà intellettuale;
+
 7. legge federale del 5 giugno 1931 per la protezione degli stemmi pubblici e di
 altri segni pubblici (RS 232.21): comunicazione all’Istituto federale della
 proprietà intellettuale;
@@ -135,9 +147,6 @@ all’Ufficio federale della sanità pubblica;
 all’Ufficio federale della sanità pubblica;
 19. legge del 13 marzo 1964 sul lavoro (RS 822.11): comunicazione al Segretariato di Stato dell’economia;
 20. legge federale del 20 marzo 1981 sul lavoro a domicilio (RS 822.31): comunicazione al Segretariato di Stato dell’economia;
-21. legge del 6 ottobre 1989 sul collocamento (RS 823.11): comunicazione al
-Segretariato di Stato dell’economia;
-22. legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40): comunicazione all’Ufficio federale delle assicurazioni sociali;
 
 3
 
@@ -145,6 +154,9 @@ Segretariato di Stato dell’economia;
 
 Procedura penale federale
 
+21. legge del 6 ottobre 1989 sul collocamento (RS 823.11): comunicazione al
+Segretariato di Stato dell’economia;
+22. legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40): comunicazione all’Ufficio federale delle assicurazioni sociali;
 23. legge del 25 giugno 1982 sull’assicurazione contro la disoccupazione
 (RS 837.0): comunicazione al Segretariato di Stato dell’economia;
 24. legge del 1° luglio 1966 sulle epizoozie (RS 916.40): comunicazione all’Ufficio federale di veterinaria;
@@ -174,26 +186,34 @@ Comunicazione delle decisioni
 
 Le decisioni penali devono essere trasmesse in copia integrale, immediatamente e
 senza spese all’ufficio dell’amministrazione federale cui spetta il caso.
+
+4
+
+O sulla comunicazione
+
 Art. 6
+
+312.3
 
 Disposizioni finali
 
 1 Alle decisioni penali emanate dopo il 1° gennaio 2000 sulla base di atti normativi
 
-menzionati nell’ordinanza del 28 novembre 1994 4 sulla comunicazione e modificati
+menzionati nell’ordinanza del 28 novembre 19946 sulla comunicazione e modificati
 durante la sua validità si applica il diritto previgente.
 2 La presente ordinanza entra in vigore il 1° gennaio 2000 con effetto sino al 31 di-
 
 cembre 2004.
-4
 
-4
+6
 
 [RU 1995 92 1211, 1996 1861 art. 9, 1997 808 art. 9]
 
-O sulla comunicazione
+5
 
 312.3
+
+Procedura penale federale
 
 Allegato
 
@@ -228,11 +248,11 @@ capoverso 3 (RS 531);
 i superstiti, articolo 90 capoverso 2 LAVS (RS 831.10);
 15. legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità, articolo 70 (RS 831.20), in combinazione con l’articolo 90 capoverso 2 LAVS;
 
-5
+6
+
+O sulla comunicazione
 
 312.3
-
-Procedura penale federale
 
 16. legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, articolo 16 capoverso 3
 (RS 831.30), in combinazione con l’articolo 90 capoverso 2 LAVS;
@@ -250,4 +270,10 @@ capoverso 3 (RS 943.1);
 22. legge federale del 26 settembre 1958 concernente la garanzia dei rischi delle
 esportazioni, articolo 16 capoverso 5 (RS 946.11).
 
-6
+7
+
+312.3
+
+8
+
+Procedura penale federale
