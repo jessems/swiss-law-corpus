@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Ordonnance du 23 juin 1999 instituant des mesures à l'encontre de certaines personnes originaires de l'ancienne République fédérale de Yougoslavie"
 lang: "fr"
-version: "2001-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20011220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20011220-fr-pdf-a.pdf"
+version: "2002-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20021129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20021129-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République fédérale de Yougoslavie
 
 946.207
 
-du 23 juin 19991 (Etat le 12 février 2002)
+du 23 juin 19991 (Etat le 10 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 102, ch. 8, de la constitution2,3
@@ -56,7 +56,7 @@ Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 4
-Abrogé par le ch. I de l'O du 19 déc. 2001 (RO 2002 238).
+Abrogé par le ch. I de l’O du 19 déc. 2001 (RO 2002 238).
 5
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 6
@@ -135,7 +135,7 @@ Abrogée par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 RS 313.0
-Abrogés par le ch. I de l'O du 19 déc. 2001 (RO 2002 238).
+Abrogés par le ch. I de l’O du 19 déc. 2001 (RO 2002 238).
 
 Mesures à l'encontre de la République fédérale de Yougoslavie
 
@@ -228,7 +228,7 @@ Art. 12
 Entrée en vigueur et durée de validité16
 
 1 La présente ordonnance entre en vigueur le 16 juillet 1999, à 12 heures.
-2 Elle a effet jusqu’au 28 novembre 2002.17
+2 Elle a effet jusqu’au 31 décembre 2002.17
 
 15
 16
@@ -237,9 +237,10 @@ Entrée en vigueur et durée de validité16
 4
 
 Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589). Nouvelle teneur selon le
-ch. I de l'O du 19 déc. 2001 (RO 2002 238).
+ch. I de l’O du 19 déc. 2001 (RO 2002 238).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
-Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2001 110). Nouvelle teneur selon le ch.
+I de l’O du 20 nov. 2002 (RO 2002 3963).
 
 Mesures à l'encontre de la République fédérale de Yougoslavie
 
@@ -249,7 +250,7 @@ Annexe 118
 
 18
 
-Abrogée par le ch. II de l'O du 19 déc. 2001 (RO 2002 238).
+Abrogée par le ch. II de l’O du 19 déc. 2001 (RO 2002 238).
 
 5
 
@@ -326,7 +327,7 @@ République du Monténégro, le 13 juin 1953
 
 6
 
-Nouvelle teneur selon le ch. II de l'O du 19 déc. 2001 (RO 2002 238).
+Nouvelle teneur selon le ch. II de l’O du 19 déc. 2001 (RO 2002 238).
 
 Mesures à l'encontre de la République fédérale de Yougoslavie
 

@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Ordinanza del 23 giugno 1999 che istituisce provvedimenti nei confronti di determinate persone della ex Repubblica federale di Jugoslavia"
 lang: "it"
-version: "2001-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20011220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20011220-it-pdf-a.pdf"
+version: "2002-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20021129/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20021129-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica federale di Jugoslavia
 
 946.207
 
-del 23 giugno 19991 (Stato 12 febbraio 2002)
+del 23 giugno 19991 (Stato 10 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 102 numero 8 della Costituzione federale2,3
@@ -43,10 +43,13 @@ a. e b. 7 ...
 c.
 
 averi, rispettivamente fondi o capitali: valori patrimoniali, compresi denaro
-contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di debito,
-certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da
-valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o
-altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti che attestino la detenzione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di
+pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di
+debito, certificati azionari, obbligazioni, titoli di credito, opzioni,
+obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o
+plusvalori generati da valori patrimoniali; crediti, diritti a compensazione,
+garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico,
+contratti di assicurazione, documenti che attestino la detenzione di quote di
 
 RU 1999 2224
 1
@@ -71,9 +74,13 @@ Abrogate dal n. I dell’O del 27 nov. 2000 (RU 2001 110).
 
 Commercio con l’estero
 
+fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento
+delle esportazioni;
 d.
 
-blocco degli averi: impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli istituti finanziari;
+blocco degli averi: impedimento di ogni atto che permetta la gestione o
+l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
+istituti finanziari;
 
 e.
 
@@ -84,9 +91,11 @@ Art. 610
 
 Dichiarazioni obbligatorie
 
-1 Le persone fisiche e le persone giuridiche quali banche, istituti finanziari e compa-
+1 Le
 
-gnie di assicurazione che detengono o amministrano averi presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al Seco.
+persone fisiche e le persone giuridiche quali banche, istituti finanziari e
+compagnie di assicurazione che detengono o amministrano averi presumibilmente
+rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al Seco.
 2 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
 averi bloccati.
 
@@ -94,14 +103,16 @@ Art. 7
 
 Disposizioni penali
 
-1 Chiunque viola intenzionalmente una disposizione della presente ordinanza è pu-
+1 Chiunque
 
-nito con l’arresto o con la multa fino a 500 000 franchi.
+viola intenzionalmente una disposizione della presente ordinanza è
+punito con l’arresto o con la multa fino a 500 000 franchi.
 2 In caso di infrazione colposa la multa non supera 50 000 franchi.
 3 Il tentativo è punibile.
 4 L’azione penale si prescrive in cinque anni.
-5 La legge federale del 22 marzo 197411 sul diritto penale amministrativo è applicabile. Il seco è incaricato di perseguire e giudicare le infrazioni, fatto salvo l’articolo
-21 capoversi 1 e 3 della suddetta legge.
+5 La legge federale del 22 marzo 197411 sul diritto penale amministrativo è
+applicabile. Il seco è incaricato di perseguire e giudicare le infrazioni, fatto salvo
+l’articolo 21 capoversi 1 e 3 della suddetta legge.
 6 e 7 ...12
 
 Art. 8
@@ -110,12 +121,12 @@ Collaborazione con le autorità estere e con le Nazioni Unite
 
 1 Le autorità competenti in materia di esecuzione, controllo, prevenzione e perse-
 
-guimento penale possono collaborare con le autorità estere competenti e con le Nazioni Unite.
-2 Esse possono in particolare chiedere alle autorità estere e alle Nazioni Unite la tra-
+guimento penale possono collaborare con le autorità estere competenti e con le
+Nazioni Unite.
+2 Esse possono in particolare chiedere alle autorità estere e alle Nazioni Unite la
 
-smissione delle informazioni necessarie. A tale scopo possono fornire loro indicazioni concernenti la natura, la quantità, il luogo di destinazione e di utilizzazione, lo
+trasmissione delle informazioni necessarie. A tale scopo possono fornire loro indicazioni concernenti la natura, la quantità, il luogo di destinazione e di utilizzazione, lo
 scopo dell’utilizzazione, i destinatari delle merci, degli elementi costitutivi e delle
-tecnologie, nonché indicazioni concernenti le persone che hanno preso parte alla loro fabbricazione, fornitura o mediazione, se l’autorità estera o le Nazioni Unite:
 8
 9
 10
@@ -134,6 +145,7 @@ Provvedimenti nei confronti della Repubblica federale di Jugoslavia
 
 946.207
 
+tecnologie, nonché indicazioni concernenti le persone che hanno preso parte alla loro fabbricazione, fornitura o mediazione, se l’autorità estera o le Nazioni Unite:
 a.
 
 sono vincolate dal segreto d’ufficio;
@@ -163,12 +175,14 @@ b.
 c.
 
 conferma che le informazioni ottenute saranno utilizzate in un procedimento
-penale soltanto se l’assistenza giudiziaria internazionale non è esclusa; il seco decide d’intesa con l’Ufficio federale di polizia;
+penale soltanto se l’assistenza giudiziaria internazionale non è esclusa; il
+seco decide d’intesa con l’Ufficio federale di polizia;
 
 d.
 
 garantisce che le informazioni ottenute saranno utilizzate esclusivamente per
-provvedimenti conformemente alla presente ordinanza e non saranno trasmesse a terzi; e
+provvedimenti conformemente alla presente ordinanza e non saranno
+trasmesse a terzi; e
 
 e.
 
@@ -182,7 +196,9 @@ Art. 10
 Utilizzazione delle informazioni
 
 Le autorità svizzere possono utilizzare le informazioni ottenute soltanto ai fini
-dell’esecuzione della presente ordinanza. È fatta salva l’utilizzazione di tali informazioni nell’ambito di un altro procedimento penale, purché elementi concreti permettano di presumere che esse apportino chiarimenti in questo procedimento.
+dell’esecuzione della presente ordinanza. È fatta salva l’utilizzazione di tali
+informazioni nell’ambito di un altro procedimento penale, purché elementi concreti
+permettano di presumere che esse apportino chiarimenti in questo procedimento.
 Art. 11
 
 Diritto previgente: abrogazione
@@ -213,7 +229,7 @@ Art. 12
 Entrata in vigore e durata di validità16
 
 1 La presente ordinanza entra in vigore il 16 luglio 1999 alle ore dodici.
-2 Essa ha effetto sino al 28 novembre 2002.17
+2 Essa ha effetto sino al 31 dicembre 2002.17
 
 15
 16
@@ -224,7 +240,8 @@ Entrata in vigore e durata di validità16
 Introdotto dal n. I dell’O del 10 ott. 2000 (RU 2000 2589). Nuovo testo giusta il n. I
 dell’O del DATEC del 19 dic. 2001 (RU 2002 238).
 Nuovo testo giusta il n. I dell’O del 27 nov. 2000 (RU 2001 110).
-Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2001 110).
+Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2001 110). Nuovo testo giusta il n. I
+dell’O del 20 nov. 2001 (RU 2002 3963).
 
 Provvedimenti nei confronti della Repubblica federale di Jugoslavia
 
