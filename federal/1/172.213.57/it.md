@@ -4,8 +4,8 @@ sr: "172.213.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2346_2346_2346"
 title: "Ordinanza del 1<sup>o</sup> dicembre 1986 sul Servizio d'identificazione"
 lang: "it"
-version: "2000-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2346_2346_2346/20000615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2346_2346_2346-20000615-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2346_2346_2346/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2346_2346_2346-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul Servizio d’identificazione1
 
 172.213.57
 
-del 1° dicembre 1986 (Stato 6 giugno 2000)
+del 1° dicembre 1986 (Stato 28 dicembre 2000)
 
 Il Consiglio federale svizzero
 visto l’articolo 351septies del Codice penale svizzero2 (CP),3
@@ -25,25 +25,23 @@ Art. 1
 
 Competenza e compiti5
 
-1 Il Servizio d’identificazione si compone della Sezione d’identificazione dell’Ufficio federale di polizia, della Sezione d’identificazione dell’Ufficio federale dei rifugiati e del Servizio della Segreteria generale del Dipartimento di giustizia e polizia
-che gestisce il Sistema automatico d’identificazione delle impronte digitali (AFIS).
-Gestisce schedari di dati segnaletici (impronte digitali, impronte palmari, indizi scoperti sul luogo del reato, fotografie, segnalazioni).6
+1 Il Servizio d’identificazione si compone del Servizio che gestisce il Sistema automatico d’identificazione delle impronte digitali (AFIS), del Servizio d’identificazione dell’Ufficio federale di polizia nonché della Sezione d’identificazione dell’Ufficio
+federale dei rifugiati.6 Gestisce schedari di dati segnaletici (impronte digitali, impronte palmari, indizi scoperti sul luogo del reato, fotografie, segnalazioni).7
 2 I dati servono all’identificazione di persone e cadaveri. A tal fine e su richiesta di
 
 autorità penali inquirenti svizzere o estere, il Servizio d’identificazione confronta i
 dati da loro forniti con quelli dei propri schedari.
 3 Per adempiere i propri compiti, il Servizio d’identificazione si avvale di AFIS ed è
 collegato all’Indice centrale delle pratiche (ZAN) nonché al Sistema automatizzato
-di registrazione delle persone (AUPER).7
+di registrazione delle persone (AUPER).8
 
-Art. 28
+Art. 29
 
 Responsabilità e sorveglianza
 
-1 La Segreteria generale del Dipartimento federale di giustizia e polizia, l’Ufficio
+1 L’Ufficio federale di polizia e l’Ufficio federale dei rifugiati sono responsabili del
 
-federale di polizia e l’Ufficio federale dei rifugiati sono responsabili del Servizio
-d’identificazione.
+Servizio d’identificazione.10
 2 I consulenti per la protezione dei dati delle autorità responsabili sorvegliano l’ela-
 
 borazione di dati personali da parte del Servizio d’identificazione. Sorvegliano inoltre l’elaborazione dei dati personali in ZAN e AUPER.
@@ -61,11 +59,15 @@ Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
 5
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
 6
-Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2949).
 7
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
 8
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
+9
+Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
+10
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2949).
 
 1
 
@@ -82,17 +84,17 @@ Acquisizione di dati segnaletici
 penali inquirenti svizzere ed estere, conformemente alla legislazione determinante.
 2 Nel caso di procedimenti condotti secondo la legge federale sulla procedura pe-
 
-nale9, il Servizio d’identificazione può essere incaricato della raccolta dei dati.10
+nale11, il Servizio d’identificazione può essere incaricato della raccolta dei dati.12
 Art. 4
 
 Informazioni segnaletiche
 
-1 Il Servizio d'identificazione confronta le impronte digitali e gli indizi scoperti sui
+1 Il Servizio d’identificazione confronta le impronte digitali e gli indizi scoperti sui
 
 luoghi dei delitti che gli sono sottoposti dalle autorità penali inquirenti svizzere ed
 estere, con i dati dei propri schedari. Le impronte digitali e gli indizi scoperti sui
-luoghi dei delitti possono essere trasmessi elettronicamente.11
-2 Il Servizio d'identificazione comunica i risultati soltanto alle autorità interessate.12
+luoghi dei delitti possono essere trasmessi elettronicamente.13
+2 Il Servizio d’identificazione comunica i risultati soltanto alle autorità interessate.14
 3 Esso informa le autorità richiedenti sulla presenza di dati specifici nei propri sche-
 
 dari e su domanda li mette a loro disposizione.
@@ -101,7 +103,7 @@ Art. 5
 Distruzione del materiale segnaletico
 
 Le schede dattiloscopiche, le fotografie segnaletiche e le segnalazioni sono distrutte:
-a.13 al momento della radiazione dei dati corrispondenti contenuti in AFIS, ZAN
+a.15 al momento della radiazione dei dati corrispondenti contenuti in AFIS, ZAN
 e AUPER;
 b.
 
@@ -118,19 +120,19 @@ Gestione
 scoperti sui luoghi dei reati, il Servizio d’identificazione utilizza il sistema automatico di identificazione delle impronte digitali (AFIS).
 2 Esso inserisce i dati in AFIS ed esegue i necessari confronti.
 
-9
-10
 11
 12
 13
+14
+15
 
 2
 
 RS 312.0
 Nuovo testo giusta il n. 6 dell’all. dell’O del 19 ago. 1992 sull’incorporazione dell’Ufficio
 centrale di polizia nell’ufficio federale di polizia [RU 1992 1618].
-Nuovo testo giusta il n. I dell'O del 2 dic. 1996 (RU 1996 3099).
-Nuovo testo giusta il n. I dell'O del 2 dic. 1996 (RU 1996 3099).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3099).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3099).
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
 
 Servizio d’identificazione dell’Ufficio federale di polizia
@@ -177,7 +179,7 @@ dati di persone o cadaveri sconosciuti o noti sotto falsa identità;
 d.
 
 impronte digitali di richiedenti asilo, rilevate ad uso dell’Ufficio federale dei
-rifugiati14 conformemente alla legislazione in materia.
+rifugiati16 conformemente alla legislazione in materia.
 
 2 Non sono registrati i dati delle persone le cui impronte digitali sono state rilevate
 
@@ -188,7 +190,7 @@ Radiazione di dati contenuti in AFIS
 
 1 I dati inseriti in AFIS sono radiati:
 
-a.15 su richiesta dell'autorità che li aveva forniti;
+a.17 su richiesta dell’autorità che li aveva forniti;
 b.
 
 non appena la persona implicata raggiunge 80 anni;
@@ -208,14 +210,14 @@ durata di memorizzazione. Allo spirare di tale durata, il Servizio d’identific
 invita ad esprimersi per scritto sul loro impiego ulteriore.
 3 I dati radiati sono distrutti e non possono più essere ricostituiti.
 
-14
+16
 
-15
+17
 
 Nuova denominazione giusta il n. I 5 dell’O del 1° ott. 1990 che modifica taluni atti
 regolamentari connessi con la creazione dell’Ufficio federale dei rifugiati (RU 1990
 1591).
-Nuovo testo giusta il n. I dell'O del 2 dic. 1996 (RU 1996 3099).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3099).
 
 3
 
@@ -224,40 +226,44 @@ Nuovo testo giusta il n. I dell'O del 2 dic. 1996 (RU 1996 3099).
 Cancelleria federale e Dipartimenti federali
 
 Sezione 3: Indice centrale delle pratiche (ZAN)
-Art. 1016
+Art. 1018
 
 Parti interessate e scopo
 
 1 Unitamente al Servizio d’identificazione, allo ZAN sono collegate la Sezione In-
 
-terpol e la Centrale di annuncio e di trasmissione dell’Ufficio federale di polizia.17
+terpol e la Centrale di annuncio e di trasmissione dell’Ufficio federale di polizia.19
 2 ZAN dà informazioni sui dati e sulle pratiche elaborati dai servizi interessati.
 
 Art. 11
 
 Utenti
 
-1 Gli utenti ZAN sono i funzionari dei servizi interessati;18 a loro compete la memo-
+1 Gli utenti ZAN sono i funzionari dei servizi interessati;20 a loro compete la memo-
 
 rizzazione, la modifica e la radiazione dei dati.
-2 I funzionari delle Divisioni Servizi speciali e Uffici centrali, delle Sezioni Estradi-
+2 I funzionari della Polizia criminale federale, della Divisione Servizi, della Sezione
 
-zione e Assistenza giudiziaria internazionale e del Servizio Registratura dell’Ufficio
-federale di polizia, nonché quelli del Ministero pubblico della Confederazione possono consultare i dati memorizzati nello ZAN purché l’esecuzione di compiti loro
-affidati lo richieda.19
-3 I dati contenuti in ZAN non sono comunicabili; è riservato l’articolo 18.
+degli stranieri e della Registratura dell’Ufficio federale di polizia come pure delle
+Sezioni Estradizione e Assistenza giudiziaria internazionale dell’Ufficio federale di
+giustizia possono consultare i dati memorizzati nello ZAN purché l’esecuzione di
+compiti loro affidati lo richieda.21
+3 Su domanda e nell’ambito dell’articolo 351octies CP, è possibile comunicare alle
 
+autorità federali preposte a compiti doganali e di polizia di frontiera se una persona è
+registrata presso il Servizio INTERPOL dell’Ufficio federale di polizia.22
 Art. 12
 
 Dati registrati in ZAN
 
 In ZAN sono inseriti:
 
-16
-17
-
 18
 19
+
+20
+21
+22
 
 4
 
@@ -310,16 +316,15 @@ Nuovo testo giusta il n. 3 dell’all. 3 all’O del 28 set. 1998 sul sistema di
 dati in materia di lotta contro la falsificazione delle monete, la tratta degli esseri umani e
 la pornografia, in vigore dal 1° nov. 1998 [RU 1998 2337].
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
-Nuovo testo giusta il n. 3 dell’all. 3 all’O del 28 set. 1998 sul sistema di trattamento dei
-dati in materia di lotta contro la falsificazione delle monete, la tratta degli esseri umani e
-la pornografia, in vigore dal 1° nov. 1998 [RU 1998 2337].
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2949).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2949).
 
 Servizio d’identificazione dell’Ufficio federale di polizia
 
 172.213.57
 
 m. dati segnaletici previsti dall’articolo 28 capoverso 2 della legge federale del
-3 ottobre 195120 sugli stupefacenti;
+3 ottobre 195123 sugli stupefacenti;
 n.
 
 motivo della segnalazione (in codice);
@@ -350,7 +355,7 @@ a.
 identificate da organi di polizia cantonali o esteri e segnalate al Servizio
 d’identificazione per confronto di dati;
 
-b.21 identificate direttamente dal Servizio d'identificazione o dall'Ufficio federale
+b.24 identificate direttamente dal Servizio d’identificazione o dall’Ufficio federale
 dei rifugiati;
 c.
 
@@ -359,7 +364,7 @@ reato, come parti lese o come testimoni, nell’ambito di procedimenti
 d’inchiesta di polizia giudiziaria condotti da autorità penali inquirenti o da
 organi di polizia svizzeri o esteri, o nell’ambito di attività preventive di polizia.
 
-Art. 13a22
+Art. 13a25
 
 Copia per evitare una doppia registrazione
 
@@ -368,32 +373,32 @@ Copia per evitare una doppia registrazione
 degli Uffici centrali e trasmessi mediante il canale dell’INTERPOL possono essere
 copiati nel sistema d’informazione degli Uffici centrali di polizia giudiziaria della
 Confederazione (JANUS). Detta funzione non è automatizzata e il testo copiato deve
-essere cancellato nel sistema ZAN.23
+essere cancellato nel sistema ZAN.26
 2 L’Ufficio federale di polizia precisa le modalità di tale operazione nel regolamento
 di trattamento dei dati.
 
 Art. 14
 
-Radiazione dei dati contenuti in ZAN24
+Radiazione dei dati contenuti in ZAN27
 
 1 I dati contenuti in ZAN che non sono in relazione con i dati dattiloscopici conte-
 
-nuti in AFIS devono essere radiati dopo 10 anni.25
-
-20
-21
-22
+nuti in AFIS devono essere radiati dopo 10 anni.28
 
 23
 24
 25
+
+26
+27
+28
 
 RS 812.121
 Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3099).
 Introdotto dal n. 3 dell’all. 3 all’O del 28 set. 1998 sul sistema di trattamento dei dati in
 materia di lotta contro la falsificazione delle monete, la tratta degli esseri umani e la
 pornografia, in vigore dal 1° nov. 1998 [RU 1998 2337].
-Nuovo testo giusta l'art. 30 n. 1 dell'O del 17 mag. 2000 sul sistema d’informazione degli
+Nuovo testo giusta l’art. 30 n. 1 dell’O del 17 mag. 2000 sul sistema d’informazione degli
 Uffici centrali di polizia giudiziaria della Confederazione (RS 360.2).
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1562).
@@ -414,11 +419,11 @@ Diritto all’informazione
 1 Chiunque può chiedere informazioni su dati che lo concernono e sono conservati
 
 presso il Servizio d’identificazione, rivolgendosi all’Ufficio federale responsabile
-per le informazioni.26
+per le informazioni.29
 2 Se i dati concernono una persona scomparsa, il diritto all’informazione compete ai
-suoi congiunti, conformemente all’articolo 110 cifra 2 del Codice penale svizzero27.
+suoi congiunti, conformemente all’articolo 110 cifra 2 del Codice penale svizzero30.
 3 Chi desidera informazioni deve inviare una domanda scritta all’Ufficio federale
-responsabile, allegando la copia di un documento ufficiale di legittimazione (passaporto, carta d’identità o licenza di condurre).28
+responsabile, allegando la copia di un documento ufficiale di legittimazione (passaporto, carta d’identità o licenza di condurre).31
 4 Se la richiesta d’informazioni concerne dati di ZAN l’articolo 18 è applicabile.
 
 Art. 16
@@ -448,9 +453,9 @@ per prova di innocenza o è stato chiuso con sentenza assolutoria.
 
 ordinato la registrazione in AFIS, i dati segnaletici saranno radiati:
 
-26
-27
-28
+29
+30
+31
 
 6
 
@@ -481,17 +486,17 @@ d.
 
 3 Il consenso di autorità estere non è necessario.
 
-Art. 1829
+Art. 1832
 
 Diritto alla consultazione, rettifica o radiazione di dati contenuti in
 ZAN
 
 Il diritto alla consultazione, rettifica o radiazione di dati contenuti in ZAN è disciplinato dal corrispondente atto legislativo in base al quale è stato eseguito il trattamento dei dati.
-Art. 1930
+Art. 1933
 
 Sezione 5: Disposizioni comuni
-Art. 2031
-Art. 2132
+Art. 2034
+Art. 2135
 
 Protezione dei dati
 
@@ -511,17 +516,17 @@ I dati erronei in seguito ad errori tecnici o di modificazione sono rettificati 
 Sezione 6: Disposizioni finali
 Art. 23
 1 Il regolamento di gestione del sistema automatico d’identificazione delle impronte
-digitali AFIS, del 7 marzo 198533 è abrogato.
+digitali AFIS, del 7 marzo 198536 è abrogato.
 2 La presente ordinanza entra in vigore il 1° gennaio 1987; essa ha effetto fino al 31
 
-dicembre 1996.34
+dicembre 1996.37
 
-29
-30
-31
 32
 33
 34
+35
+36
+37
 
 Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3099).
 Abrogato dal n. I dell’O del 2 dic. 1996 (RU 1996 3099).
@@ -537,14 +542,17 @@ protezione dei dati (RS 235.11).
 
 Cancelleria federale e Dipartimenti federali
 
-3 La sua validità è prorogata sino al 30 giugno 1998.35
+3 La sua validità è prorogata sino al 30 giugno 1998.38
 
-4 La sua validità è ulteriormente prorogata sino al 31 dicembre 2000.36
+4 La sua validità è ulteriormente prorogata sino al 31 dicembre 2000.39
+5 La sua validità è prorogata fino al 31 dicembre 2001.40
 
-35
-36
+38
+39
+40
 
 8
 
 Introdotto dal n. I dell’O del 2 dic. 1996 (RU 1996 3099).
 Introdotto dal n. I dell’O del 15 giu. 1998 (RU 1998 1562).
+Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2949).

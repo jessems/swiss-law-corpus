@@ -4,8 +4,8 @@ sr: "172.213.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2346_2346_2346"
 title: "Verordnung vom 1. Dezember 1986 über den Erkennungsdienst"
 lang: "de"
-version: "2000-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2346_2346_2346/20000615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2346_2346_2346-20000615-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2346_2346_2346/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2346_2346_2346-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 172.213.57
 
-vom 1. Dezember 1986 (Stand am 6. Juni 2000)
+vom 1. Dezember 1986 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 351septies des Strafgesetzbuches (StGB)2,3
@@ -25,25 +25,26 @@ Art. 1
 
 Zuständigkeit und Aufgaben5
 
-1 Der Erkennungsdienst des Bundesamtes für Polizeiwesen, die Sektion Identifika-
+1 Der Dienst, der das automatisierte Fingerabdruck-Identifizierungssystem (AFIS)
 
-tion des Bundesamtes für Flüchtlinge und der Dienst des Generalsekretariats des
-Eidgenössischen Justiz- und Polizeidepartements, der das Automatisierte Fingerabdruck-Identifizierungssystem (AFIS) betreut, bilden den Erkennungsdienst. Dieser
-führt Sammlungen von erkennungsdienstlichen Daten (Fingerabdrücke, Handballenabdrücke, Tatortspuren, Fotografien, Signalemente).6
+betreut, und der Erkennungsdienst des Bundesamtes für Polizei sowie die Sektion
+Identifikation des Bundesamtes für Flüchtlinge bilden den Erkennungsdienst.6 Dieser führt Sammlungen von erkennungsdienstlichen Daten (Fingerabdrücke, Handballenabdrücke, Tatortspuren, Fotografien, Signalemente).7
 2 Die Daten dienen zur Identifizierung von Personen und Leichen. Der Erkennungs-
 
 dienst vergleicht zu diesem Zweck auf Ersuchen von schweizerischen und ausländischen Strafverfolgungsbehörden die von diesen gelieferten Daten in seinen Sammlungen.
 3 Zur Erfüllung seiner Aufgaben betreibt der Erkennungsdienst das AFIS und ist am
 
 Zentralen Aktennachweis (ZAN) und am Automatisierten Personenregistratursystem
-(AUPER) angeschlossen.7
-Art. 28
+(AUPER) angeschlossen.8
+Art. 29
 
 Verantwortung und Aufsicht
 
-1 Das Generalsekretariat des Eidgenössischen Justiz- und Polizeidepartements, das
+1 Das Bundesamt für Polizei und das Bundesamt für Flüchtlinge tragen die Verant-
 
-Bundesamt für Polizeiwesen und das Bundesamt für Flüchtlinge tragen die Verantwortung für den Erkennungsdienst.
+wortung für den Erkennungsdienst.10
+2 Die Datenschutzberater der verantwortlichen Behörden beaufsichtigen die Bearbeitung von Personendaten durch den Erkennungsdienst. Sie überwachen zudem die
+Bearbeitung der Personendaten im ZAN und im AUPER.
 
 AS 1986 2346
 1
@@ -58,22 +59,23 @@ Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
 5
 Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
 6
-Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2949).
 7
 Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
 8
 Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
+9
+Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
+10
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2949).
 
 1
 
 172.213.57
 
-Bundeskanzlei und eidgenössisches Departemente
-
-2 Die Datenschutzberater der verantwortlichen Behörden beaufsichtigen die Bearbeitung von Personendaten durch den Erkennungsdienst. Sie überwachen zudem die
-Bearbeitung der Personendaten im ZAN und im AUPER.
-
 Art. 3
+
+Bundeskanzlei und eidgenössisches Departemente
 
 Beschaffung erkennungsdienstlicher Daten
 
@@ -81,9 +83,9 @@ Beschaffung erkennungsdienstlicher Daten
 
 zerische und ausländische Strafverfolgungsbehörden aufgrund des massgeblichen
 Rechts erheben.
-2 In Verfahren nach dem Bundesstrafrechtspflegegesetz9 kann der Erkennungsdienst
+2 In Verfahren nach dem Bundesstrafrechtspflegegesetz11 kann der Erkennungsdienst
 
-mit der Erhebung von Daten beauftragt werden.10
+mit der Erhebung von Daten beauftragt werden.12
 Art. 4
 
 Erkennungsdienstliche Auskünfte
@@ -92,8 +94,8 @@ Erkennungsdienstliche Auskünfte
 
 verfolgungsbehörden gelieferten Fingerabdrücke und Tatortspuren mit den Daten in
 seinen Sammlungen. Die Fingerabdrücke und Tatortspuren können elektronisch
-übermittelt werden.11
-2 Der Erkennungsdienst teilt das Ergebnis nur den betroffenen Behörden mit.12
+übermittelt werden.13
+2 Der Erkennungsdienst teilt das Ergebnis nur den betroffenen Behörden mit.14
 3 Er
 
 gibt den anfragenden Behörden Auskunft, ob bestimmte Daten in seinen
@@ -104,7 +106,7 @@ Art. 5
 Vernichtung des erkennungsdienstlichen Materials
 
 Daktyloskopische Aufzeichnungen, erkennungsdienstliche Fotografien und Signalemente werden vernichtet:
-a. 13 wenn die zugehörigen Daten im AFIS, im ZAN und im AUPER gelöscht
+a. 15 wenn die zugehörigen Daten im AFIS, im ZAN und im AUPER gelöscht
 werden;
 b.
 
@@ -119,11 +121,15 @@ Betrieb
 1 Zur zentralen Registrierung und Auswertung von Fingerabdrücken und Tatortspu-
 
 ren betreibt der Erkennungsdienst das automatisierte Fingerabdruck-Identifizierungssystem (AFIS).
-9
-10
+2 Der Erkennungsdienst speichert die Daten ins AFIS ein und führt die notwendigen
+
+Vergleiche durch.
+
 11
 12
 13
+14
+15
 
 2
 
@@ -134,14 +140,11 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3099).
 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3099).
 Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
 
-Erkennungsdienst des Bundesamtes für Polizeiwesen
+Erkennungsdienst des Bundesamtes für Polizei
+
+Art. 7
 
 172.213.57
-
-2 Der Erkennungsdienst speichert die Daten ins AFIS ein und führt die notwendigen
-
-Vergleiche durch.
-Art. 7
 
 Inhalt des AFIS
 
@@ -181,7 +184,7 @@ Daten unbekannter oder unter falscher Identität bekannter Personen und Leichen;
 
 d.
 
-zuhanden des Bundesamtes für Flüchtlinge14 Fingerabdrücke, die Asylbewerbern aufgrund der Asylgesetzgebung abgenommen wurden.
+zuhanden des Bundesamtes für Flüchtlinge16 Fingerabdrücke, die Asylbewerbern aufgrund der Asylgesetzgebung abgenommen wurden.
 
 2 Nicht aufgenommen werden die Daten von Personen, deren Fingerabdrücke man
 
@@ -192,11 +195,8 @@ Löschung der Daten im AFIS
 
 1 Die Daten im AFIS werden gelöscht:
 
-a.15 auf Verlangen der Behörde, die sie geliefert hat;
+a.17 auf Verlangen der Behörde, die sie geliefert hat;
 b.
-
-14
-15
 
 nach vollendetem 80. Altersjahr der betroffenen Person;
 
@@ -209,6 +209,13 @@ d.
 auf Gesuch der betroffenen Person, wenn die Voraussetzungen von Artikel
 17 erfüllt sind.
 
+2 Die Strafverfolgungsbehörde, die Daten zur Aufnahme ins AFIS liefert. kann die
+
+Speicherung zeitlich begrenzen. Sie wird nach Ablauf der festgelegten Zeit vom Er-
+
+16
+17
+
 Ausdruck gemäss Ziff. I 5 der V vom 1. Okt. 1990 über die Änderung von Erlassen im
 Zusammenhang mit der Schaffung eines Bundesamtes für Flüchtlinge (AS 1990 1591).
 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3099).
@@ -219,20 +226,18 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3099).
 
 Bundeskanzlei und eidgenössisches Departemente
 
-2 Die Strafverfolgungsbehörde, die Daten zur Aufnahme ins AFIS liefert. kann die
-
-Speicherung zeitlich begrenzen. Sie wird nach Ablauf der festgelegten Zeit vom Erkennungsdienst schriftlich aufgefordert, über die weitere Verwendung der Daten zu
+kennungsdienst schriftlich aufgefordert, über die weitere Verwendung der Daten zu
 entscheiden.
 3 Gelöschte Daten werden entfernt und sind nicht mehr rekonstruierbar.
 
 3. Abschnitt: Zentraler Aktennachweis (ZAN)
-Art. 1016
+Art. 1018
 
 Beteiligte und Zweck
 
 1 Der Erkennungsdienst ist zusammen mit dem Dienst INTERPOL und der Melde-
 
-und Übermittlungszentrale des Bundesamtes für Polizeiwesen am ZAN beteiligt.17
+und Übermittlungszentrale des Bundesamtes für Polizei19 am ZAN beteiligt.20
 2 Der ZAN gibt Auskunft über Daten und Akten, die von den beteiligten Dienststel-
 
 len bearbeitet werden.
@@ -240,28 +245,32 @@ Art. 11
 
 Benützer
 
-1 Benützer des ZAN sind die Beamten der beteiligten Dienststellen.18 Sie geben die
+1 Benützer des ZAN sind die Beamten der beteiligten Dienststellen.21 Sie geben die
 
 Daten ein, ändern und löschen sie.
-2 Beamte der Abteilungen Besondere Dienste und Zentralstellendienste, der Sektio-
+2 Beamte der Bundeskriminalpolizei, der Abteilung Dienste, der Sektion Ausländer-
 
-nen Auslieferung und Internationale Rechtshilfe und der Registratur des Bundesamtes für Polizeiwesen sowie der Bundesanwaltschaft können die im ZAN gespeicherten Daten abrufen, soweit sie diese zur Erfüllung ihrer Aufgaben benötigen.19
-3 Aus dem ZAN werden keine Daten bekanntgegeben. Vorbehalten ist Artikel 18.
+dienst und der Registratur des Bundesamtes für Polizei sowie der Sektionen Auslieferung und internationale Rechtshilfe des Bundesamtes für Justiz können die im
+ZAN gespeicherten Daten abrufen, soweit sie diese zur Erfüllung ihrer Aufgaben benötigen.22
+3 Bundesbehörden, die zoll- oder grenzpolizeiliche Aufgaben wahrnehmen, kann im
+Rahmen von Artikel 351octies StGB auf Anfrage bekannt gegeben werden, ob eine
+Person beim INTERPOL-Dienst des Bundesamtes für Polizei registriert ist. 23
 
 Art. 12
 
 Inhalt des ZAN
 
 Im ZAN werden gespeichert:
+a.
 
-16
-17
 18
 19
+20
+21
+22
+23
 
 4
-
-a.
 
 Name;
 
@@ -284,6 +293,16 @@ Heimatort:
 f.
 
 Geburtsort;
+Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
+Ausdruck gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2949). Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+Fassung gemäss Anhang 3 Ziff. 3 der FAMP-Verordnung vom 28. Sept. 1998, in Kraft
+seit 1. Nov. 1998 [AS 1998 2337].
+Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2949).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2949).
+
+Erkennungsdienst des Bundesamtes für Polizei
 
 g.
 
@@ -292,15 +311,6 @@ Staatsangehörigkeit;
 h.
 
 Aliasname mit Rückverweis;
-
-Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
-Fassung gemäss Anhang 3 Ziff. 3 der FAMP-Verordnung vom 28. Sept. 1998, in Kraft
-seit 1. Nov. 1998 [AS 1998 2337].
-Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
-Fassung gemäss Anhang 3 Ziff. 3 der FAMP-Verordnung vom 28. Sept. 1998, in Kraft
-seit 1. Nov. 1998 [AS 1998 2337].
-
-Erkennungsdienst des Bundesamtes für Polizeiwesen
 
 i.
 
@@ -316,7 +326,7 @@ Mikrofichenummer;
 
 172.213.57
 
-m. Daten nach Artikel 28 Absatz 2 des Bundesgesetzes vom 3. Oktober 195120
+m. Daten nach Artikel 28 Absatz 2 des Bundesgesetzes vom 3. Oktober 195124
 über die Betäubungsmittel;
 n.
 
@@ -348,13 +358,13 @@ a.
 von kantonalen oder ausländischen Polizeibehörden erkennungsdienstlich
 behandelt und an den Erkennungsdienst zum Datenvergleich gemeldet worden sind;
 
-b.21 vom Erkennungsdienst oder vom Bundesamt für Flüchtlinge selber erkennungs-dienstlich behandelt worden sind;
+b.25 vom Erkennungsdienst oder vom Bundesamt für Flüchtlinge selber erkennungsdienstlich behandelt worden sind;
 c.
 
 Im Rahmen gerichtspolizeilicher Ermittlungsverfahren oder präventiver polizeilicher Tätigkeit von in- oder ausländischen Strafverfolgungs- und Polizeibehörden den Zentralstellen oder der Sektion Interpol als Tatverdächtige,
 Geschädigte oder Zeugen gemeldet werden.
 
-Art. 13a22
+Art. 13a26
 
 Vermeidung einer doppelten Erfassung
 
@@ -362,15 +372,15 @@ Vermeidung einer doppelten Erfassung
 
 reich der Zentralstellen fallenden und über den INTERPOL-Kanal mitgeteilten Daten in das Informationssystem der kriminalpolizeilichen Zentralstellen des Bundes
 (JANUS) kopiert werden. Diese Funktion ist nicht automatisiert und der kopierte
-Text ist im System ZAN zu löschen.23
-2 Das Bundesamt für Polizeiwesen regelt im Bearbeitungsreglement diesen Vorgang
+Text ist im System ZAN zu löschen.27
+2 Das Bundesamt für Polizei regelt im Bearbeitungsreglement diesen Vorgang im
 
-im einzelnen.
+einzelnen.
 
-20
-21
-22
-23
+24
+25
+26
+27
 
 SR 812.121
 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3099).
@@ -386,10 +396,10 @@ Art. 14
 
 Bundeskanzlei und eidgenössisches Departemente
 
-Löschung der Daten im ZAN24
+Löschung der Daten im ZAN28
 
 1 Daten im ZAN, die keinen Zusammenhang mit daktyloskopischen Daten im AFIS
-haben, werden nach zehn Jahren gelöscht.25
+haben, werden nach zehn Jahren gelöscht.29
 2 Nach der Löschung von daktyloskopischen Daten im AFIS werden auch die ent-
 
 sprechenden Daten im ZAN gelöscht.
@@ -401,13 +411,13 @@ Recht auf Auskunft
 
 1 Jedermann kann vom verantwortlichen Bundesamt Auskunft über die ihn betref-
 
-fenden Daten verlangen, die beim Erkennungsdienst aufbewahrt werden.26
+fenden Daten verlangen, die beim Erkennungsdienst aufbewahrt werden.30
 2 Über die Daten vermisster Personen können die Angehörigen nach Artikel 110 Zif-
 
-fer 2 des Strafgesetzbuches27 Auskunft verlangen.
+fer 2 des Strafgesetzbuches31 Auskunft verlangen.
 3 Wer Auskunft verlangt, muss ein schriftliches Gesuch an das verantwortliche Bun-
 
-desamt richten und ein amtliches Ausweispapier (Pass, Identitätskarte, Führerausweis) beilegen.28
+desamt richten und ein amtliches Ausweispapier (Pass, Identitätskarte, Führerausweis) beilegen.32
 4 Betrifft die Auskunft Daten aus dem ZAN, so gilt Artikel 18.
 
 Art. 16
@@ -433,11 +443,11 @@ dass das Verfahren, in dem die erkennungsdienstlichen Daten erhoben wurden, wege
 
 Aufnahme ins AFIS veranlasst hat, werden die Daten gelöscht:
 
-24
-25
-26
-27
 28
+29
+30
+31
+32
 
 6
 
@@ -447,7 +457,7 @@ Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
 SR 311.0
 Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
 
-Erkennungsdienst des Bundesamtes für Polizeiwesen
+Erkennungsdienst des Bundesamtes für Polizei
 
 172.213.57
 
@@ -471,7 +481,7 @@ d.
 3 Auf die Einholung der Zustimmung einer ausländischen Behörde kann verzichtet
 
 werden.
-Art. 1829
+Art. 1833
 
 Recht auf Auskunft und auf Berichtigung oder Löschung von Daten
 im ZAN
@@ -479,11 +489,11 @@ im ZAN
 Das Recht auf Auskunft und auf Berichtigung oder Löschung von Daten im ZAN
 richtet sich nach dem entsprechenden Rechtserlass, aufgrund dessen die Bearbeitung
 der Daten erfolgt ist.
-Art. 1930
+Art. 1934
 
 5. Abschnitt: Gemeinsame Bestimmungen
-Art. 2031
-Art. 2132
+Art. 2035
+Art. 2136
 
 Datensicherung
 
@@ -501,10 +511,10 @@ Berichtigung und Vernichtung fehlerhafter Daten
 Fehlerhafte Daten, die auf einen technischen Mangel oder fehlerhafte Bearbeitung
 zurückzuführen sind, müssen berichtigt oder vernichtet werden.
 
-29
-30
-31
-32
+33
+34
+35
+36
 
 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3099).
 Aufgehoben durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3099).
@@ -519,21 +529,23 @@ Bundeskanzlei und eidgenössisches Departemente
 
 6. Abschnitt: Schlussbestimmungen
 Art. 23
-Betriebsreglement vom 7. März 198533 für das Fingerabdruck-Identifizierungssystem AFIS wird aufgehoben.
+Betriebsreglement vom 7. März 198537 für das Fingerabdruck-Identifizierungssystem AFIS wird aufgehoben.
 
 1 Das
 
 2 Diese Verordnung tritt am l. Januar 1987 in Kraft; sie gilt bis zum 31. Dezember
-1996.34 35
-3 Ihre Geltungsdauer wird bis zum 30. Juni 1998 verlängert.36
+1996.38 39
+3 Ihre Geltungsdauer wird bis zum 30. Juni 1998 verlängert.40
 
-4 Ihre Geltungsdauer wird nochmals bis zum 31. Dezember 2000 verlängert.37
+4 Ihre Geltungsdauer wird nochmals bis zum 31. Dezember 2000 verlängert.41
+5 Ihre Geltungsdauer wird bis zum 31. Dezember 2001 verlängert.42
 
-33
-34
-35
-36
 37
+38
+39
+40
+41
+42
 
 8
 
@@ -544,3 +556,4 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 1990, in Kraft seit 1. Jan. 1991 (AS 
 1879).
 Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3099).
 Eingefügt durch Ziff. I der V vom 15. Juni 1998 (AS 1998 1562).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2949).
