@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Legge federale del 4 ottobre 1974 a sostegno di provvedimenti per migliorare le finanze federali"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20040401-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -37,20 +37,14 @@ Art. 3
 Prevenzione di crisi
 
 Nell’ambito della pianificazione delle spese, il Consiglio federale prende le disposizioni necessarie per il caso di una recessione economica.
-Art. 4
-
-Emolumenti
-
-Il Consiglio federale emana disposizioni circa la riscossione di emolumenti adeguati
-per decisioni e altre prestazioni dell’Amministrazione federale.
 
 RU 1975 65
 1
 [CS 1 3; RU 1958 375]. A questa disposizione corrisponde ora l’art. 126 della Cost.
 federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta l’art. 40 n. 4 della LF del 24 mar. 2000 sul personale federale, in
-vigore dal 1° gen. 2001 per le FFS e dal 1° gen. 2002 per l’Amministrazione federale e
+Nuovo testo giusta l’art. 40 n. 4 della LF del 24 mar. 2000 sul personale federale,
+in vigore dal 1° gen. 2001 per le FFS e dal 1° gen. 2002 per l’Amministrazione federale e
 per la Posta (RS 172.220.1).
 3
 FF 1974 I 1261
@@ -69,9 +63,11 @@ dall’art. 40 n. 4 della LF del 24 mar. 2000 sul personale federale (RS 172.220
 1
 
 611.010
-Art. 4a8
 
 Gestione finanziaria
+
+Art. 48
+Art. 4a9
 
 Mandato di risparmio
 
@@ -90,53 +86,40 @@ in milioni di franchi
 l’efficienza e la legalità nel
 procedimento penale
 2. Esecuzione delle pene e delle misure
-0,5
 3. Misurazione ufficiale
 4. Aiuto allo sviluppo e aiuto ai Paesi
-62,0
 dell’Est
 5. Altri settori nell’ambito delle relazioni
-1,4
 con l’estero
 6. Settore «Esercito»
-60,0
 7. Altri settori della difesa nazionale
-5,0
 8. Istruzione, ricerca e tecnologia
-33,0
-9. Promozione dell’impiego delle tecnologie 7,0
+9. Promozione dell’impiego delle tecnologie
 dell’informazione e della comunicazione
 nelle scuole
 10. Cultura
-4,0
 11. Sport
-2,0
 12. Sanità
-6,8
 13. Prestazioni collettive dell’assicurazione
 invalidità
 14. Promozione della costruzione di
-15,0
 abitazioni
 15. Misure d’integrazione degli stranieri
 16. Costruzione delle strade nazionali
 17. Manutenzione delle strade nazionali
-20,0
 18. Strade principali
-5,0
-19. Altri contributi vincolati per opere stradali 7,5
+19. Altri contributi vincolati per opere stradali
 20. Contributi generali a favore delle strade
-20,0
-21. Separazione del traffico, miglioramenti
-tecnici e conversioni dell’esercizio
-
 8
+9
 
 2
 
 13,0
 
 28,0
+
+62,0
 
 4,0
 2,7
@@ -146,9 +129,16 @@ tecnici e conversioni dell’esercizio
 4,0
 180,0
 
+1,4
+
 6,2
 
 12,5
+
+60,0
+5,0
+33,0
+7,0
 
 90,0
 10,6
@@ -159,6 +149,10 @@ tecnici e conversioni dell’esercizio
 13,0
 211,0
 17,5
+
+4,0
+2,0
+6,8
 
 7,3
 5,2
@@ -181,15 +175,24 @@ tecnici e conversioni dell’esercizio
 18,0
 
 20,0
+
+20,0
+
+0,5
+
 15,0
 
 20,0
-25,0
+5,0
+7,5
+20,0
 
-Introdotto dal n. I 4 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998 (RU
-1999 2374 2385; FF 1999 3). Nuovo testo giusta il n. I 7 della LF del 19 dic. 2003 sul
-programma di sgravio 2003, in vigore dal 1° apr. 2004 (RU 2004 1633 1647; FF 2003
-4857).
+Abrogato dal n. I 7 della LF del 19 dic. 2003 sul programma di sgravio 2003, con effetto
+dal 1° gen. 2005 (RU 2004 1633 1647; FF 2003 4857).
+Introdotto dal n. I 4 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998
+(RU 1999 2374 2385; FF 1999 3). Nuovo testo giusta il n. I 7 della LF del 19 dic. 2003
+sul programma di sgravio 2003, in vigore dal 1° apr. 2004 (RU 2004 1633 1647;
+FF 2003 4857).
 
 611.010
 
@@ -202,6 +205,13 @@ Provvedimenti
 2006
 
 in milioni di franchi
+
+21. Separazione del traffico, miglioramenti
+tecnici e conversioni dell’esercizio
+
+15,0
+
+25,0
 
 22. Conferimenti al Fondo per i grandi
 50,0
@@ -301,16 +311,17 @@ anni 2004–2007.
 4 Nell’ambito del preventivo i contributi di cui al capoverso 1 numero 22 sono
 
 accreditati al Fondo per i grandi progetti ferroviari sino al 2009.
-5 È fatta salva la competenza dell’Assemblea federale di stabilire i crediti di paga-
-
-mento nel preventivo e nelle sue aggiunte.
 
 3
 
 611.010
-Art. 5
 
 Gestione finanziaria
+
+5 È fatta salva la competenza dell’Assemblea federale di stabilire i crediti di paga-
+
+mento nel preventivo e nelle sue aggiunte.
+Art. 5
 
 Entrata in vigore
 

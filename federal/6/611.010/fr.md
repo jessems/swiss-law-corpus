@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les finances fédérales"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20040401-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -37,19 +37,14 @@ Art. 3
 Prévention des crises
 
 Le Conseil fédéral prend, dans le cadre de la planification des dépenses, les dispositions nécessaires pour le cas d’une récession économique.
-Art. 4
-
-Emoluments
-
-Le Conseil fédéral édicte des dispositions prévoyant la perception d’émoluments
-appropriés pour les décisions et les autres prestations de l’administration fédérale.
 
 RO 1975 65
 1
 [RS 1 3; RO 1958 371]. A la disposition mentionnée correspond actuellement l’art. 126
 de la cst. du 18 avril 1999 (RS 101).
 2
-Nouvelle teneur selon l’art. 40 ch. 4 de la loi du 24 mars 2000 sur le personnel de la Confédération, en vigueur depuis le 1er janv. 2001 pour la CFF et depuis le 1er janv. 2002
+Nouvelle teneur selon l’art. 40 ch. 4 de la loi du 24 mars 2000 sur le personnel de la
+Confédération, en vigueur depuis le 1er janv. 2001 pour la CFF et depuis le 1er janv. 2002
 pour l’administration et la Poste (RS 172.220.1).
 3
 FF 1974 I 1269
@@ -69,9 +64,11 @@ par l’art. 40 ch. 4 de la loi du 24 mars 2000 sur le personnel de la Confédé
 1
 
 611.010
-Art. 4a8
 
 Gestion financière
+
+Art. 48
+Art. 4a9
 
 Efforts d’économies
 
@@ -89,51 +86,39 @@ en millions de francs
 1. mesures tendant à l’amélioration de
 l’efficacité et de la légalité dans la poursuite pénale
 2. exécution des peines et des mesures
-0,5
 3. mensuration officielle
 4. aide au développement et aide aux pays
-62,0
 de l’Est
 5. autres domaines relevant des relations
-1,4
 avec l’étranger
 6. armée
-60,0
-7. autres domaines relevant de la défense na- 5,0
-tionale
+7. autres domaines relevant de la défense
+nationale
 8. formation, recherche et technologie
-33,0
 9. encouragement de l’utilisation des
-7,0
 technologies de l’information et de la
 communication dans les écoles
 10. culture
-4,0
 11. sport
-2,0
 12. santé
-6,8
-13. prestations collectives de l’assurance-invalidité
+13. prestations collectives de l’assuranceinvalidité
 14. encouragement à la construction de
-15,0
 logements
 15. mesures d’intégration pour les étrangers
 16. construction de routes nationales
 17. entretien des routes nationales
-20,0
 18. routes principales
-5,0
-19. autres contributions au financement de
-mesures techniques en matière routière
-20. contributions générales pour les routes
 
 8
+9
 
 2
 
 13,0
 
 28,0
+
+62,0
 
 4,0
 2,7
@@ -143,9 +128,14 @@ mesures techniques en matière routière
 4,0
 180,0
 
+1,4
+
 6,2
 
 12,5
+
+60,0
+5,0
 
 90,0
 10,6
@@ -153,11 +143,18 @@ mesures techniques en matière routière
 240,0
 13,0
 
+33,0
+7,0
+
 134,0
 15,5
 
 211,0
 17,5
+
+4,0
+2,0
+6,8
 
 7,3
 5,2
@@ -179,16 +176,18 @@ mesures techniques en matière routière
 20,0
 18,0
 
-20,0
+0,5
+
+15,0
 
 20,0
+5,0
 
-7,5
-20,0
-
+Abrogé par le ch. I 7 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire
+2003, avec effet au 1er janv. 2005 (RO 2004 1633 1647; FF 2003 5091).
 Introduit par le ch. I 4 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
 (RO 1999 2374; FF 1999 3). Nouvelle teneur selon le ch. I 7 de la LF du 19 déc. 2003 sur
-le programme d'allégement budgétaire 2003, en vigueur depuis le 1er avril 2004
+le programme d’allégement budgétaire 2003, en vigueur depuis le 1er avril 2004
 (RO 2004 1633 1647; FF 2003 5091).
 
 611.010
@@ -203,10 +202,17 @@ Mesures destinées à améliorer les finances fédérales
 
 en millions de francs
 
+19. autres contributions au financement de
+7,5
+mesures techniques en matière routière
+20. contributions générales pour les routes
+20,0
 21. séparation du trafic ferroviaire et du trafic
-routier, améliorations techniques et adoption d’un autre mode de transport
-22. attributions au Fonds pour les grands pro- 50,0
-jets ferroviaires
+routier, améliorations techniques et
+adoption d’un autre mode de transport
+22. attributions au Fonds pour les grands
+50,0
+projets ferroviaires
 23. convention sur les prestations passée
 15,0
 entre la Confédération et les CFF SA
@@ -214,7 +220,8 @@ entre la Confédération et les CFF SA
 au rail
 25. transports publics; mesures à prendre selon
 la loi sur l’égalité pour les handicapés
-26. installations pour les eaux usées et les déchets
+26. installations pour les eaux usées et les
+déchets
 27. mesures diverses dans le domaine de
 6,0
 l’environnement
@@ -233,15 +240,20 @@ exportations
 50,0
 35. publications et relations publiques
 6,0
-36. autres domaines de l’administration géné- 32,7
-rale
-37. OFEFP: réductions dans les dépenses de 1,0
+36. autres domaines de l’administration
+32,7
+générale
+37. OFEFP: réductions dans les dépenses de
+1,0
 fonctionnement
-38. cours de formation aéronautique confiés à 4,0
-des tiers (intégration au DDPS)
+38. cours de formation aéronautique confiés
+4,0
+à des tiers (intégration au DDPS)
 
+20,0
 15,0
 
+20,0
 25,0
 
 125,0
@@ -300,19 +312,20 @@ des tiers (intégration au DDPS)
 transférer des crédits entre les catégories de dépenses touchées par les mesures
 d’allégement budgétaire, pour autant que ces transferts n’entraînent pas de réduction
 du total des coupes visées.
-3 Le Conseil fédéral peut transférer des crédits entre les catégories de dépenses tou-
 
-chées par les coupes prévues à l’al. 1, ch. 6, pour autant que le plafonds des dépenses
-de 15,938 milliards de francs pour les années 2004 à 2007 ne soit pas dépassé.
-4 Les montants selon l’al. 1, ch. 22, sont à nouveau crédités au Fonds pour les
-
-grands projets ferroviaires jusqu’en 2009.
 3
 
 611.010
 
 Gestion financière
 
+3 Le Conseil fédéral peut transférer des crédits entre les catégories de dépenses tou-
+
+chées par les coupes prévues à l’al. 1, ch. 6, pour autant que le plafonds des dépenses
+de 15,938 milliards de francs pour les années 2004 à 2007 ne soit pas dépassé.
+4 Les montants selon l’al. 1, ch. 22, sont à nouveau crédités au Fonds pour les grands
+
+projets ferroviaires jusqu’en 2009.
 5 La compétence de l’Assemblée fédérale de fixer les crédits de paiement dans le
 
 budget et ses suppléments est réservée.

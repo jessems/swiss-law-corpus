@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Bundesgesetz vom 4. Oktober 1974 über Massnahmen zur Verbesserung des Bundeshaushaltes"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20040401-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -28,7 +28,7 @@ Grundsatz4
 1 Zur Verbesserung des Bundeshaushaltes sind die Bundesausgaben auf das unbe-
 
 dingt Notwendige zu beschränken und auf die finanziellen Möglichkeiten des Bundes auszurichten.
-2-4 ...5
+2–4 ...5
 
 Art. 26
 Art. 2a7
@@ -38,11 +38,7 @@ Krisenverhütung
 
 Der Bundesrat trifft im Rahmen der Ausgabenplanung die nötigen Vorbereitungen
 für den Fall einer rückläufigen wirtschaftlichen Entwicklung.
-Art. 4
 
-Gebühren
-
-Der Bundesrat erlässt Bestimmungen über die Erhebung von angemessenen Gebühren für Verfügungen und Dienstleistungen der Bundesverwaltung.
 AS 1975 65
 1
 [AS 1958 362] Der genannten Bestimmung entspricht Art. 126 der BV vom
@@ -54,11 +50,11 @@ seit 1. Jan. 2001 für die SBB und 1. Jan. 2002 für die Bundesverwaltung sowie 
 3
 BBl 1974 I 1309
 4
-Fassung gemäss Ziff. I des BG vom 24. Juni 1983, in Kraft seit 1. Nov. 1983 (AS 1983
-1382 1383; BBl 1981 I 685, III 929).
+Fassung gemäss Ziff. I des BG vom 24. Juni 1983, in Kraft seit 1. Nov. 1983
+(AS 1983 1382 1383; BBl 1981 I 685, III 929).
 5
-Aufgehoben durch Ziff. I des BG vom 24. Juni 1983 (AS 1983 1382; BBl 1981 I 685, III
-929).
+Aufgehoben durch Ziff. I des BG vom 24. Juni 1983 (AS 1983 1382; BBl 1981 I 685,
+III 929).
 6
 Aufgehoben durch Art. 40 Ziff. 4 des Bundespersonalgesetzes vom 24. März 2000
 (SR 172.220.1).
@@ -70,9 +66,11 @@ Aufgehoben durch Art. 40 Ziff. 4 des Bundespersonalgesetzes vom 24. März 2000
 1
 
 611.010
-Art. 4a8
 
 Finanzhaushalt
+
+Art. 48
+Art. 4a9
 
 Sparauftrag
 
@@ -113,11 +111,9 @@ Ausländerinnen und Ausländer
 16. beim Nationalstrassenbau
 17. beim Unterhalt der Nationalstrassen
 18. bei den Hauptstrassen
-19. bei den übrigen werkgebundenen
-Beiträgen im Bereich Strasse
-20. bei den allgemeinen Strassenbeiträgen
 
 8
+9
 
 2
 
@@ -185,19 +181,15 @@ Beiträgen im Bereich Strasse
 20,0
 18,0
 
-20,0
-
-20,0
-
 0,5
 
 15,0
 
 20,0
 5,0
-7,5
-20,0
 
+Aufgehoben durch Ziff. I 7 des BG vom 19. Dez. 2003 über das Entlastungsprogramm
+2003, mit Wirkung seit 1. Jan. 2005 (AS 2004 1633 1647; BBl 2003 5615).
 Eingefügt durch Ziff. I 4 des BG vom 19. März 1999 über das Stabilisierungsprogramm
 1998 (AS 1999 2374; BBl 1999 4). Fassung gemäss Ziff. I 7 des BG vom 19. Dez. 2003
 über das Entlastungsprogramm 2003, in Kraft seit 1. April 2004 (AS 2004 1633 1647;
@@ -215,10 +207,15 @@ Massnahmen zur Verbesserung des Bundeshaushaltes
 
 in Millionen Franken
 
+19. bei den übrigen werkgebundenen
+7,5
+Beiträgen im Bereich Strasse
+20. bei den allgemeinen Strassenbeiträgen
+20,0
 21. bei der Verkehrstrennung, den technischen Verbesserungen und Umstellungen
 des Betriebs
-50,0
 22. bei den Einlagen in den Fonds für
+50,0
 Eisenbahngrossprojekte
 23. bei der Leistungsvereinbarung Bund –
 15,0
@@ -244,18 +241,21 @@ für Hotelkredit
 132,5
 34. bei den zivilen Bauten
 50,0
-35. im Bereich Publikationen und Öffentlich- 6,0
+35. im Bereich Publikationen und Öffentlich6,0
 keitsarbeit
 36. in weiteren Bereichen der allgemeinen
 32,7
 Verwaltung
-37. bei den Funktionsausgaben des BUWAL 1,0
+37. bei den Funktionsausgaben des BUWAL
+1,0
 38. bei der fliegerischen Ausbildung Dritter
 4,0
 (Integration im VBS)
 
+20,0
 15,0
 
+20,0
 25,0
 
 125,0
@@ -313,18 +313,19 @@ Verwaltung
 
 tungsmassnahmen Verschiebungen beantragen, sofern dadurch die gesamthaft
 erzielten Einsparungen nicht unterschritten werden.
-3 Der Bundesrat kann zwischen den in Absatz 1 Ziffer 6 vorgesehenen Kürzungen
 
-Verschiebungen vornehmen, sofern dadurch der Ausgabenplafond von 15,938 Milliarden Franken für die Jahre 2004–2007 nicht überschritten wird.
-4 Die Beiträge nach Absatz 1 Ziffer 22 werden im Rahmen der Budgetierung dem
-
-Finöv-Fonds bis 2009 wieder gutgeschrieben.
 3
 
 611.010
 
 Finanzhaushalt
 
+3 Der Bundesrat kann zwischen den in Absatz 1 Ziffer 6 vorgesehenen Kürzungen
+
+Verschiebungen vornehmen, sofern dadurch der Ausgabenplafond von 15,938 Milliarden Franken für die Jahre 2004–2007 nicht überschritten wird.
+4 Die Beiträge nach Absatz 1 Ziffer 22 werden im Rahmen der Budgetierung dem
+
+Finöv-Fonds bis 2009 wieder gutgeschrieben.
 5 Die Zuständigkeit der Bundesversammlung zur Festlegung der Zahlungskredite im
 
 Voranschlag und seinen Nachträgen bleibt vorbehalten.
