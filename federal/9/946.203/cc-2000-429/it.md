@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2004-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20041115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20041115-it-pdf-a.pdf"
+version: "2005-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20050302/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20050302-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 9 novembre 2004)
+del 2 ottobre 2000 (Stato 8 marzo 2005)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),3
+visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
+sanzioni internazionali (Legge sugli embarghi, LEmb),3
 ordina:
 Art. 14
 
@@ -139,10 +140,11 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-2 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione18 può,
+2 L’Ufficio
 
-in conformità con le decisioni del Consiglio di sicurezza delle Nazioni Unite o per
-tutelare interessi svizzeri, accordare deroghe.
+federale della migrazione18 può, in conformità con le decisioni del
+Consiglio di sicurezza delle Nazioni Unite o per tutelare interessi svizzeri, accordare
+deroghe.
 Art. 4b19
 
 Esecuzione del blocco delle risorse economiche
@@ -183,8 +185,8 @@ e.22 blocco delle risorse economiche: l’impedimento del loro impiego per acqui
 21
 22
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Introdotto dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
 Introdotta dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
@@ -279,12 +281,11 @@ che figurano nell’elenco sono citate a prescindere dal loro statuto politico o
 
 Nuovo testo giusta il n. II dell’O del DFE del 31 mar. 2004 (RU 2004 1721).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU (vedi anche RU 2004
-2761 4095 4551). Il testo completo dell’all. 2 nella sua ultima versione aggiornata, e le
-modifiche successive, possono essere ottenuti presso il Segretariato di Stato
+2761 4095 4551, 2005 1191). Il testo completo dell’all. 2 nella sua ultima versione aggiornata, e le modifiche successive, possono essere ottenuti presso il Segretariato di Stato
 dell’economia (Seco), Settore Politica dei controlli all’esportazione, Effingerstrasse 27,
 3003 Berna. L’all. 2 e le sue modifiche possono essere consultati anche all’indirizzo
 Internet; http://www.seco.admin.ch, accessibile tramite: Politica economica esterna,
-Sanzioni/Embarghi, Sanzioni della Svizzera
+Sanzioni/Embarghi, Sanzioni della Svizzera.
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
@@ -1297,10 +1298,14 @@ in Irbid, Jordan d) Shadi Abdallah, born 27 Sept. 1976 in Irbid e) Emad Abdekhad
 born 27 Sept. 1976 in Athamse f) Zidan Emad Abdelhadie, born 27 Sept. 1976 in
 Alhamza Low quality a.k.a.: a) (Used in Belgium) Shadi Mohammed Mostafa
 Hasan, born 27 Sept. 1976 in Beje, Iraq, address: Rue de Pavie 42, 1000 Brussels,
-Belgium b) Zidan c) Zaidan d) Al Hut (English: the shark) e) Emad Al Sitawi Nationality: Jordanian of Palestinian origin Passport no.: a) Jordanian passport no.: D
-862 663, issued in Irgid, Jordan, on 10 Aug. 1993 b) Jordanian passport no.: H 641
-183, issued in Irgid, Jordan, on 17 April 2002 c) German International travel document no.: 0770479, issued in Dortmund, Germany on 16 Feb. 1998 National identification no.: na Address: Currently in detention awaiting trial Listed on: 23 Sept.
-2003 Other information: a) Name of father: Mohamed Abdalla b) Name of mother: Jawaher Abdalla, née Almadaneie
+Belgium b) Zidan c) Zaidan d) Al Hut (English: the shark) e) Emad Al Sitawi
+Nationality: Jordanian of Palestinian origin Passport no.: a) Jordanian passport
+no.: D 862 663, issued in Irgid, Jordan, on 10 Aug. 1993 b) Jordanian passport no.:
+H 641 183, issued in Irgid, Jordan, on 17 April 2002 c) German International travel
+document no.: 0770479, issued in Dortmund, Germany on 16 Feb. 1998 National
+identification no.: na Address: Currently in detention awaiting trial Listed on:
+23 Sept. 2003 Other information: a) Name of father: Mohamed Abdalla b) Name
+of mother: Jawaher Abdalla, née Almadaneie
 4. Name: 1: ABD AL HAFIZ 2: ABD AL WAHAB 3: na 4: na
 Title: na Designation: na DOB: 7th September 1967 POB: Algeri, Algeria Good
 quality a.k.a.: a) Ferdjani Mouloud b) Rabah Di Roma Low quality a.k.a.: Mourad
