@@ -4,8 +4,8 @@ sr: "747.224.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936"
 title: "Regolamento di polizia per la navigazione sul Reno"
 lang: "it"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20020401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20020401-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per la navigazione sul Reno1
 747.224.111.2
 
 Prescrizioni temporanee
-(Stato 19 marzo 2002)
+(Stato 3 settembre 2002)
 
 L’Ufficio federale delle acque e della geologia,
 ordina2:
@@ -26,8 +26,8 @@ RS 747.224.111
 2
 Il testo delle prescrizioni temporanee e delle loro modificazioni non è pubblicato né nella
 RU, né nella RS (vedi RU 1997 675, 1998 1128 2006 2033, 1999 1188 2165 2166,
-2000 547 2118, 2001 445 447 448 2308-2310 3388 3389, 2002 366, 368, 369). Copie
-possono essere chieste all’UFCL, Distribuzione pubblicazioni, 3003 Berna.
+2000 547 2118, 2001 445 447 448 2308-2310 3388 3389, 2002 366 368 369 2721
+2722). Copie possono essere chieste all’UFCL, Distribuzione pubblicazioni, 3003 Berna.
 
 1
 

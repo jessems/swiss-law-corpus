@@ -4,8 +4,8 @@ sr: "747.224.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936"
 title: "Règlement de police pour la navigation du Rhin"
 lang: "fr"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20020401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20020401-fr-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20021001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour la navigation du Rhin1
 747.224.111.2
 
 Prescriptions temporaires
-(Etat le 19 mars 2002)
+(Etat le 3 septembre 2002)
 
 L’Office fédéral des eaux et de la géologie,
 arrête:2
@@ -26,8 +26,9 @@ RS 747.224.111
 2
 N’étant pas publiées au RO, ces prescriptions temporaires ne figurent pas dans le présent
 recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, diffusion des
-publications, 3003 Berne (voir RO 1997 675, 1998 1128 2006 2033, 1999 1188 2165
-2166, 2000 547 2118, 2001 445 447 448 2308 à 2310 3388 3389, 2002 366 368 369).
+publications, 3003 Berne (voir RO 1997 675, 1998 1128 2006 2033,
+1999 1188 2165 2166, 2000 547 2118, 2001 445 447 448 2308 à 2310 3388 3389,
+2002 366 368 369 2721 2722).
 
 1
 
