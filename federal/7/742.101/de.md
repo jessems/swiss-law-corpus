@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Eisenbahngesetz vom 20. Dezember 1957 (EBG)"
 short: "EBG"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20000101-de-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20001001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Eisenbahngesetz
 742.101
 
 (EBG)1
-vom 20. Dezember 1957 (Stand am 25. Januar 2000)
+vom 20. Dezember 1957 (Stand am 29. August 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 23, 24ter, 26, 34 Absatz 2, 36 und 64 der Bundesverfassung 2,
-nach Einsicht in die Botschaft des Bundesrates vom 3. Februar 1956 3,
+gestützt auf die Artikel 23, 24ter, 26, 34 Absatz 2, 36 und 64 der Bundesverfassung2,
+nach Einsicht in die Botschaft des Bundesrates vom 3. Februar 19563,
 beschliesst:
 
 Erster Abschnitt: Allgemeine Bestimmungen
@@ -137,8 +137,8 @@ den Unterhalt der Anlagen sowie die Führung der Stromversorgungs-,
 Betriebsleit- und Sicherheitssysteme.
 4 Die konzessionierte Eisenbahnunternehmung ist zudem berechtigt,
 auf ihrer eigenen Infrastruktur Personen und Güter zu befördern, ohne
-hiefür eine Bewilligung nach Artikel 9 einholen zu müssen. Vorbehalten bleibt das Recht, Reisende regelmässig zu befördern, das nach
-Artikel 4 des Personenbeförderungsgesetzes vom 18. Juni 1993 7 verliehen wird.
+hierfür eine Bewilligung nach Artikel 9 einholen zu müssen. Vorbehalten bleibt das Recht, Reisende regelmässig zu befördern, das nach
+Artikel 4 des Personenbeförderungsgesetzes vom 18. Juni 19937 verliehen wird.
 
 Art. 6
 2. Erteilung,
@@ -285,7 +285,9 @@ Art. 9a
 2. Gewährung
 des Netzzugangs
 
-1 Die konzessionierte Eisenbahnunternehmung gewährt den Transportunternehmungen, denen der Netzzugang bewilligt wurde, den diskriminierungsfreien Zugang zur Infrastruktur.
+1
+
+Die konzessionierte Eisenbahnunternehmung gewährt den Transportunternehmungen, denen der Netzzugang bewilligt wurde, den diskriminierungsfreien Zugang zur Infrastruktur.
 2 Bei der Gewährung des Netzzugangs hat der vertaktete Personenverkehr Vorrang. Anschlüsse innerhalb einer abgestimmten Transportkette des öffentlichen Verkehrs dürfen nicht gebrochen werden.
 3 Der Bundesrat kann Ausnahmen von der Prioritätenordnung nach
 Absatz 2 unter Berücksichtigung volkswirtschaftlicher und raumplanerischer Anliegen gewähren.
@@ -307,6 +309,7 @@ normalerweise anfallen; diese Grenzkosten werden vom Bundesamt
 für jede Streckenkategorie bestimmt. Das Entgelt trägt insbesondere
 den unterschiedlichen Kosten im Netz, der Umweltbelastung der Fahrzeuge sowie der Nachfrage Rechnung. Beim regelmässigen Personenverkehr entspricht das Entgelt den vom Bundesamt für die Streckenkategorie bestimmten Grenzkosten und dem von der Konzessionsbehörde festgelegten Anteil an den Erträgen aus dem Verkehr.
 4 Der Bundesrat legt die Grundsätze für die Bemessung fest und regelt
+
 die Veröffentlichung.
 
 5
@@ -390,9 +393,9 @@ Bundesgesetz
 
 erworbene Rechte auf Vertretung in der Verwaltung der Bahnunternehmung bleiben vorbehalten.
 Art. 1513
-1 Zur fachspezifischen Abklärung der Ursachen und Umstände von Ei-
-
 4. Unfalluntersuchungsstelle
+
+1 Zur fachspezifischen Abklärung der Ursachen und Umstände von Ei-
 
 senbahnunfällen und von Vorfällen, die zu einem Unfall hätten führen
 können, besteht eine von der Aufsichtsbehörde unabhängige Unfalluntersuchungsstelle.
@@ -415,7 +418,7 @@ obersten geschäftsleitenden Stelle sowie die zur amtlichen Verkehrsstatistik er
 
 Aufgehoben durch Ziff. I 8 des BG vom 24. März 1995 über die Sanierungsmassnahmen
 1994 (AS 1995 3517; BBl 1995 I 89). Fassung gemäss Ziff. I des BG vom 20. März 1998,
-in Kraft seit 1. Juli 2000 (AS 1998 2835, 2000 106; BBl 1997 I 909).
+in Kraft seit 1. Okt. 2000 (AS 1998 2835; SR 742.161 Anhang Ziff. II 6; BBl 1997 I 909).
 SR 312.0
 
 7
@@ -424,7 +427,7 @@ SR 312.0
 
 Eisenbahnen
 
-Vierter Abschnitt: Planung, Bau und Betrieb 15
+Vierter Abschnitt: Planung, Bau und Betrieb15
 Art. 1716
 I. Grundsätze
 
@@ -438,9 +441,9 @@ die technische Einheit und Zulassung im Eisenbahnwesen unter Berücksichtigung d
 nicht zur Behinderung des Wettbewerbes missbraucht werden.
 3 ...17
 4 Die Bahnunternehmungen sind im Rahmen der Vorschriften für den
+
 sicheren Betrieb der Bahnanlagen und Fahrzeuge verantwortlich. Sie
 haben die für einen sicheren Betrieb erforderlichen Vorschriften aufzustellen und dem Bundesamt vorzulegen.
-
 Art. 1818
 II. Plangenehmigungsverfahren
 1. Grundsatz
@@ -495,7 +498,7 @@ Bundesgesetz
 
 Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum
 und Umwelt auswirken, setzt grundsätzlich einen Sachplan nach dem
-Bundesgesetz vom 22. Juni 1979 19 über die Raumplanung voraus.
+Bundesgesetz vom 22. Juni 197919 über die Raumplanung voraus.
 
 6
 
@@ -539,6 +542,7 @@ Für andere vorbereitende Handlungen, für die Projektbereinigung
 und für die Erhärtung der Entscheidungsgrundlagen gilt das Verfahren
 nach Artikel 15 EntG24. Die Genehmigungsbehörde entscheidet über
 Einwände Dritter.
+
 19
 20
 
@@ -588,7 +592,7 @@ Kantone und Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulege
 
 3
 
-Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG 26 zur Folge.
+Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG26 zur Folge.
 
 Art. 18e27
 d. Persönliche
@@ -596,12 +600,12 @@ Anzeige
 
 Spätestens mit der öffentlichen Auflage des Gesuchs muss die Bahnunternehmung den Entschädigungsberechtigten nach Artikel 31
 EntG28 eine persönliche Anzeige über die zu enteignenden Rechte zustellen.
-Art. 18f29
 
 e. Einsprache
 
 1
 
+Art. 18f29
 Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes30
 oder des EntG31 Partei ist, kann während der Auflagefrist bei der Genehmigungsbehörde Einsprache erheben. Wer keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2
@@ -609,7 +613,6 @@ oder des EntG31 Partei ist, kann während der Auflagefrist bei der Genehmigungsb
 Innerhalb der Auflagefrist sind auch sämtliche enteignungsrechtlichen Einwände sowie Begehren um Entschädigung oder Sachleistung
 geltend zu machen. Nachträgliche Einsprachen und Begehren nach den
 Artikeln 39–41 EntG sind bei der Genehmigungsbehörde einzureichen.
-
 3
 
 25
@@ -796,8 +799,8 @@ BBl 1998 2591).
 Bundesgesetz
 
 2
-
 Liegt im Zeitpunkt der Plangenehmigung keine rechtskräftige Bewilligung des betroffenen Kantons vor, so kann die Genehmigungsbehörde den Standort für ein Zwischenlager bezeichnen und dessen Nutzung mit Bedingungen und Auflagen verbinden. Es gelten die Verfahrensbestimmungen für Eisenbahnanlagen. Der Kanton bezeichnet innerhalb von fünf Jahren die Standorte für die Entsorgung des Materials.
+
 Art. 18m39
 8. Nebenanlagen
 
@@ -838,7 +841,7 @@ Rechts zu ergreifen.
 Art. 18n40
 
 III. Freihaltung
-von Grundstükken für künftige
+von Grundstücken für künftige
 Eisenbahnanlagen
 1. Projektierungszonen
 a. Festlegung41
@@ -877,9 +880,7 @@ Angabe der Beschwerdefrist in den betreffenden Gemeinden zu veröffentlichen. Be
 Art. 18o42
 b. Wirkung
 
-1 Es dürfen keine baulichen Veränderungen in den Projektierungszo-
-
-nen vorgenommen werden, die deren Zweck widersprechen. Ausgenommen sind Vorkehren, die dem Unterhalt oder der Beseitigung von
+1 Es dürfen keine baulichen Veränderungen in den Projektierungszonen vorgenommen werden, die deren Zweck widersprechen. Ausgenommen sind Vorkehren, die dem Unterhalt oder der Beseitigung von
 Gefahren und schädlichen Einwirkungen dienen. In Ausnahmefällen
 können weitergehende Vorkehren gestattet werden, wenn der Eigentümer auf jede spätere Entschädigung des entstandenen Mehrwertes
 verzichtet.
@@ -888,16 +889,14 @@ verzichtet.
 vorbereitende Handlungen vorgenommen werden. Artikel 15 des
 EntG43 gilt sinngemäss.
 Art. 18p44
-1
-
 c. Aufhebung
 
+1
 Die Projektierungszonen fallen mit der rechtskräftigen Festlegung
 der Baulinien, spätestens aber nach fünf Jahren dahin; sie können um
 höchstens drei Jahre verlängert werden. Ist eine Projektierungszone
 hinfällig geworden, so kann eine neue Projektierungszone mit ganz
 oder teilweise gleichem Perimeter festgelegt werden.
-
 2
 
 Das Bundesamt hebt eine Projektierungszone von Amtes wegen oder
@@ -947,6 +946,7 @@ Art. 18r47
 b. Wirkung48
 
 1 Zwischen Baulinien sowie zwischen Baulinie und Bahnanlage dürfen
+
 keine baulichen Veränderungen oder sonstigen Vorkehren vorgenommen werden, die dem Zweck der Baulinie widersprechen. Ausgenommen sind Vorkehren, die dem Unterhalt oder der Beseitigung von Gefahren und schädlichen Einwirkungen dienen. In Ausnahmefällen
 können weitergehende Vorkehren gestattet werden, wenn der Eigentümer auf jede spätere Entschädigung des entstandenen Mehrwertes
 verzichtet.
@@ -993,8 +993,8 @@ Eisenbahnen
 2 Verfügungen über die Aufhebung von Baulinien sind unter Angabe
 der Beschwerdefrist in den betreffenden Gemeinden zu veröffentlichen.
 3 Ist eine Entschädigung geleistet worden, so gelten sinngemäss die
-
 Grundsätze über die ungerechtfertigte Bereicherung. Bei Handänderungen wird der neue Eigentümer rückerstattungspflichtig. Bei Streitigkeiten entscheidet die Schätzungskommission. Die Verwaltungsgerichtsbeschwerde bleibt vorbehalten.
+
 Art. 18t51
 d. Vorbehalt
 kantonalen
@@ -1003,16 +1003,18 @@ Rechts
 Im Einvernehmen mit dem Bundesamt können neben Baulinien im
 Sinne dieses Gesetzes auch solche nach kantonalem Recht festgelegt
 werden, wenn sie weitergehende Rechtswirkungen entfalten.
-Art. 18u52
+
+IV. Entschädigung. Voraussetzungen,
+Verfahren
 
 1
-IV. EntschädiKommen Eigentumsbeschränkungen nach den Artikeln 18n–18t einer
-gung. VoraussetEnteignung gleich, so sind sie voll zu entschädigen. Artikel 21 bleibt
-zungen,
-Verfahren
-vorbehalten. Für die Bemessung der Entschädigung sind die Verhältnisse
 
+Art. 18u52
+Kommen Eigentumsbeschränkungen nach den Artikeln 18n–18t einer
+Enteignung gleich, so sind sie voll zu entschädigen. Artikel 21 bleibt
+vorbehalten. Für die Bemessung der Entschädigung sind die Verhältnisse
 beim Inkrafttreten der Eigentumsbeschränkung massgebend.
+
 2
 
 Entschädigungspflichtig ist die Bahnunternehmung oder, wenn eine
@@ -1022,7 +1024,7 @@ solche fehlt, derjenige, der die Eigentumsbeschränkung erwirkt.
 
 Der Betroffene hat seine Ansprüche innerhalb von zehn Jahren nach
 Wirksamwerden der Eigentumsbeschränkung schriftlich der Bahnunternehmung anzumelden. Werden die Ansprüche ganz oder teilweise
-bestritten, so ist nach den Artikeln 57–75 EntG 53 vorzugehen.
+bestritten, so ist nach den Artikeln 57–75 EntG53 vorzugehen.
 
 4
 
@@ -1030,10 +1032,9 @@ In diesem Verfahren werden nur angemeldete Forderungen behandelt. Nachträgliche
 ausgeschlossen.
 
 5
-
 Die Entschädigung wird vom Zeitpunkt an verzinst, in dem die Eigentumsbeschränkung wirksam wird.
-Art. 18v54
 
+Art. 18v54
 V. Landumle1
 Besteht die Möglichkeit, die für ein Vorhaben erforderlichen dingligung. Zuständigkeit
 chen Rechte durch Landumlegung zu sichern, und erfolgt die Land51
@@ -1268,13 +1269,11 @@ a. Neue Kreuzungen zwischen
 Strassen
 und Bahnen
 
-1 Muss
+1 Muss ein neues, dem öffentlichen Verkehr dienendes Bahngeleise ei-
 
-ein neues, dem öffentlichen Verkehr dienendes Bahngeleise
-eine öffentliche Strasse oder eine neue öffentliche Strasse die Bahn
+ne öffentliche Strasse oder eine neue öffentliche Strasse die Bahn
 kreuzen, so trägt der Eigentümer des neuen Verkehrsweges die Kosten
 der ganzen Anlage an der Kreuzungsstelle.
-
 2 Die Benützung von Grund und Boden der Strasse oder der Bahn an
 
 der Kreuzungsstelle ist unentgeltlich.
@@ -1563,7 +1562,6 @@ Besondere Leistungen der Bahnunternehmungen für Bund, Kantone,
 Gemeinden und andere öffentliche Körperschaften und deren Anstalten und Betriebe sind, soweit dieses Gesetz nichts anderes bestimmt
 oder die Beteiligten nichts Abweichendes vereinbaren, nach den im
 kaufmännischen Verkehr geltenden Grundsätzen zu vergüten.
-Art. 42
 
 II. Landesverteidigung
 1. Bahnanlagen
@@ -1571,6 +1569,7 @@ und Fahrzeuge
 
 1 Auf Anordnung des Bundesrates sind Bahnanlagen und Einrichtun-
 
+Art. 42
 gen sowie Fahrzeuge und deren Bestand entsprechend den Bedürfnissen der militärischen und wirtschaftlichen Landesverteidigung zu erstellen, zu ergänzen und bereitzuhalten. Artikel 18 findet Anwendung.
 2 Der Bund trägt die dadurch bedingten Kosten. Erwachsen der Bahn-
 
@@ -1780,14 +1779,15 @@ Abgeltung
 Verhält sich die Unternehmung unwirtschaftlich, so kann der Bund
 nach Anhören der Kantone die von ihr im Bestellverfahren geltend
 gemachte Abgeltung kürzen:
-Art. 53
 
 V. Finanzielle
 Aufteilung
 
-89
-
 1 Die Anteile von Bund und Kantonen an der Abgeltung werden durch
+
+Art. 53
+
+89
 
 den Bundesrat festgelegt, nachdem er dazu die Kantone angehört hat.
 
@@ -1815,8 +1815,8 @@ an der Abgeltung beteiligt werden.
 5 Zur
 
 Förderung der Regionalisierung kann der Bund von den Bestimmungen dieses Artikels abweichen, wenn sich die relative finanzielle Belastung des Bundes dadurch gesamthaft nicht erhöht.
-Art. 54
 
+Art. 54
 VI. Anrechnung
 
 Die nach Artikel 51 errechneten Abgeltungsbeträge werden bei der
@@ -1825,7 +1825,7 @@ Ermittlung des kommerziellen Wertes einer Transportunternehmung
 Art. 55
 Aufgehoben
 
-Siebenter Abschnitt: Darlehen und Finanzhilfen 91
+Siebenter Abschnitt: Darlehen und Finanzhilfen91
 Art. 5692
 I. Technische
 Verbesserungen
@@ -1876,10 +1876,7 @@ bei unverschuldeter Auflösung des Dienstverhältnisses.
 
 4 Das Bundesamt kann die an Stelle der Bahn tretende Unternehmung
 
-verpflichten, die Personalfürsorgeeinrichtungen der Bahnunternehmung weiterzuführen und ihnen die im Reglement oder Statut der
-Kasse vorgeschriebenen Beiträge zu entrichten. Nach Anhörung der
-Beteiligten kann das Bundesamt den Anschluss des Personals an eine
-andere Gewähr bietende Fürsorgeeinrichtung anordnen und die Beteiligten verpflichten, ihre Beiträge an diese zu leisten.
+verpflichten, die Personalfürsorgeeinrichtungen der Bahnunternehmung weiterzuführen und ihnen die im Reglement oder Statut der Kasse vorgeschriebenen Beiträge zu entrichten. Nach Anhörung der Beteiligten kann das Bundesamt den Anschluss des Personals an eine andere Gewähr bietende Fürsorgeeinrichtung anordnen und die Beteiligten verpflichten, ihre Beiträge an diese zu leisten.
 Art. 5893
 Art. 5994
 III. Naturschäden
@@ -2001,7 +1998,7 @@ gen und den von Bund und Kantonen erbrachten finanziellen Leistungen nicht decke
 trägt diesen auf die neue Rechnung vor.
 2 Übersteigen die Erträge und die von Bund und Kantonen erbrachten
 
-finanziellen Leistungen die Gesamtaufwendungen, so bleibt den Unternehmungen ein Ertragsüberschuss zur Verfügung. Sie stellen diesen, soweit er aus abgeltungsberechtigten Sparten stammt, zur Dekkung künftiger Fehlbeträge zurück.
+finanziellen Leistungen die Gesamtaufwendungen, so bleibt den Unternehmungen ein Ertragsüberschuss zur Verfügung. Sie stellen diesen, soweit er aus abgeltungsberechtigten Sparten stammt, zur Deckung künftiger Fehlbeträge zurück.
 Art. 65104
 III. Reserve
 
@@ -2032,9 +2029,7 @@ Art. 70
 
 VII. Rechnungsprüfung
 
-1 Die Rechnungen und Bilanzen sind auf Ende des Geschäftsjahres ab-
-
-zuschliessen und von den Transportunternehmungen, die Beiträge oder
+1 Die Rechnungen und Bilanzen sind auf Ende des Geschäftsjahres abzuschliessen und von den Transportunternehmungen, die Beiträge oder
 Darlehen nach den Artikeln 49, 56 und 57 erhalten, mit den dazu gehörenden Nachweisen des Bundesamtes zur Prüfung und Genehmigung einzureichen.106 Vorbehalten bleibt die Einholung besonderer
 Nachweise über den Reinertrag und das Anlagenvermögen einzelner
 Linien, die nach der Konzession besondere Rückkaufsobjekte bilden.
@@ -2050,9 +2045,8 @@ VIII. Streitigkeiten
 1 Entsprechen die Rechnungen und Ausweise nicht den in den Arti-
 
 keln 63 und 70 genannten Vorschriften, so trifft das Bundesamt nach
-Anhörung der Transportunternehmung 109 die nötigen Verfügungen.
+Anhörung der Transportunternehmung109 die nötigen Verfügungen.
 2 Wird die Genehmigung wegen Anständen über die Verwendung des
-
 Reingewinnes versagt, so darf über den strittigen Betrag erst verfügt
 werden, wenn die Sache rechtskräftig entschieden ist.
 3 ...110
@@ -2221,14 +2215,11 @@ Strafbestimmungen und Verwaltungsmassnahmen
 Art. 88
 I. Uebertretungen
 
-1 Wer vorsätzlich oder fahrlässig diesem Gesetz sowie andern Geset-
-
-zen oder zwischenstaatlichen Vereinbarungen über das Eisenbahnwesen, den dazu erlassenen Vollzugsvorschriften, der Konzession oder
+1 Wer vorsätzlich oder fahrlässig diesem Gesetz sowie andern Gesetzen oder zwischenstaatlichen Vereinbarungen über das Eisenbahnwesen, den dazu erlassenen Vollzugsvorschriften, der Konzession oder
 einer gestützt auf diese Bestimmungen getroffenen Verfügung des
 Bundesamtes zuwiderhandelt, wird auf deren Anzeige hin mit Busse
 von 50 bis 10 000 Franken bestraft.
 2 Werden strafbare Handlungen im Geschäftsbetrieb einer juristischen
-
 Person des öffentlichen oder privaten Rechtes oder einer Handelsgesellschaft begangen, so finden die Strafbestimmungen auf die Personen Anwendung, welche für sie gehandelt haben oder hätten handeln
 sollen, unter solidarischer Mithaftung der juristischen Person oder
 Handelsgesellschaft für Busse und Kosten.
@@ -2296,7 +2287,7 @@ der Konzession
 1 Ist die Konzession nach Artikel 8 oder 90 dieses Gesetzes aufgeho-
 
 ben, so richtet sich die Zwangsliquidation der Bahnunternehmung
-nach den Bestimmungen des Schuldbetreibungs- und Konkursgeset zes126. Dagegen wird das gemäss Artikel 9 des Bundesgesetzes vom
+nach den Bestimmungen des Schuldbetreibungs- und Konkursgesetzes126. Dagegen wird das gemäss Artikel 9 des Bundesgesetzes vom
 25. September 1917127 über Verpfändung und Zwangsliquidation von
 Eisenbahn- und Schiffahrtsunternehmungen verpfändete Vermögen
 nach den Bestimmungen des letztgenannten Gesetzes verwertet und
@@ -2304,7 +2295,7 @@ verteilt. Im übrigen findet dessen Artikel 15 Anwendung.
 2 Das gleiche gilt für den Nachlassvertrag. Artikel 52 Ziffern 1, 3–7
 
 des Bundesgesetzes vom 25. September 1917 über die Verpfändung
-und Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen finden Anwendung.
+und Zwangsliquidation von Eisenbahn- und Schiffahrtsunternehmungen finden Anwendung.
 Art. 94
 IV. Gebühren
 
@@ -2333,7 +2324,7 @@ der Eisenbahnder dritte, sechste, siebente und neunte Abschnitt dieses Gesetzes 
 auf andere
 ten sinngemäss für die vom Bund konzessionierten SchiffahrtsunterUnternehmungen
 
-nehmungen und die von den Schweizerischen Bundesbahnen mitbetriebene Fähre Romanshorn–Friedrichshafen. 128
+nehmungen und die von den Schweizerischen Bundesbahnen mitbetriebene Fähre Romanshorn–Friedrichshafen.128
 
 2 Der sechste, der siebente und der neunte Abschnitt dieses Gesetzes
 
@@ -2341,16 +2332,15 @@ gelten auch für die konzessionierten Automobil- und Trolleybuslinien,
 soweit sie nicht ausschliesslich dem Orts- oder Ausflugsverkehr dienen.129
 2 bis Der sechste Abschnitt gilt auch für Luftseilbahnen und den Post-
 
-autodienst, der siebente auch für Luftseilbahnen. 130
+autodienst, der siebente auch für Luftseilbahnen.130
 3 Die
 
 Artikel 88, 89 und 94 finden auf Trolleybusunternehmungen
 Anwendung.
 
 4 Die Artikel 15, 88, 89 und 94 gelten sinngemäss für die vom Bund
-
 konzessionierten Luftseil- und Sesselbahnunternehmungen, Aufzüge
-und Schlittenseilbahnen. 131
+und Schlittenseilbahnen.131
 5 Soweit es zur Erzielung einheitlicher Rechtsgrundlagen für verschie-
 
 dene Arten von Verkehrsbetrieben zweckmässig erscheint, ist der
@@ -2420,7 +2410,7 @@ Artikel 111 Buchstaben c-e des Bundesgesetzes vom 16. Dezember 1943138 über die
 
 8.
 
-Artikel 9 und der letzte Satz des Artikels 11 des Bundesgesetzes vom 18. Februar 1878 139 betreffend Handhabung der
+Artikel 9 und der letzte Satz des Artikels 11 des Bundesgesetzes vom 18. Februar 1878139 betreffend Handhabung der
 Bahnpolizei;
 
 9.
@@ -2487,7 +2477,7 @@ Inkrafttreten
 und Vollzug
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt
-die Vollzugsvorschriften. Soweit dieses Gesetz Aufgaben den Kantonen zuweist, erlassen diese die notwendigen Vollzugsvorschriften. 151
+die Vollzugsvorschriften. Soweit dieses Gesetz Aufgaben den Kantonen zuweist, erlassen diese die notwendigen Vollzugsvorschriften.151
 Datum des Inkrafttretens: 1. Juli 1958152
 
 144
@@ -2517,7 +2507,7 @@ Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1
 Eisenbahnen
 
 Übergangsbestimmungen der Änderung
-vom 24. März 1995 153
+vom 24. März 1995153
 1 Die Bestimmungen dieses Gesetzes werden erstmals für das Rech-
 
 nungsjahr 1996 angewendet. Das Eidgenössische Departement für
@@ -2526,7 +2516,7 @@ der Spartengliederung gewähren. Während dieser Frist erfolgt die Abgeltung auf
 2 Für die Kantonsanteile (Prozentsätze) gelten bis längstens 1998 die
 
 aufgrund der Unternehmensrechnungen 1992 ermittelten Anteile, berichtigt um den Betrag, der mit den Sanierungsmassnahmen 1992 für
-den Bundeshaushalt 154 vorgesehen wurde.
+den Bundeshaushalt154 vorgesehen wurde.
 3 Bis zum Vorliegen einer vertraglichen Neuregelung des Leistungsan-
 
 gebots und der entsprechenden Abgeltung, längstens jedoch bis zum
@@ -2538,7 +2528,7 @@ sind die Kantonsregierungen bis längstens am 31. Dezember 1998 zum
 Abschluss von Vereinbarungen nach Artikel 51 im Rahmen des bisherigen Leistungsumfanges ermächtigt.
 
 Übergangsbestimmungen der Änderung
-vom 20. März 1998 155
+vom 20. März 1998155
 1 Bestehende Konzessionen bleiben in Kraft. Sofern die bisherige
 Konzession nichts anderes bestimmt, gilt sie bis zu ihrem Ablauf sowohl als Konzession für Bau und Betrieb der Infrastruktur wie auch
 als Konzession für die regelmässige Personenbeförderung im Sinne
@@ -2589,7 +2579,7 @@ AS 1999 3071; BBl 1998 2591
 
 Eisenbahnen
 
-Anhang 159
+Anhang159
 (Art. 18 Abs. 2 Bst. b)
 
 1. Projekte der Schweizerischen Bundesbahnen
@@ -2638,8 +2628,7 @@ Fischermätteli–Toffen
 Giesshubel–Langnau am Albis
 Glovelier–Delémont
 Unterirdische Einführung der
-Chur-Arosa-Bahn zum
-Bahnhof Chur
+Chur-Arosa-Bahn zum Bahnhof Chur
 Unterirdische Einführung der
 BD in Dietikon
 
