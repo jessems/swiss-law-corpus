@@ -3,17 +3,17 @@ jurisdiction: "LU"
 number: "590"
 title: "Verordnung über die Gemeinde- und Regionalbibliotheken"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/52204/de"
+version: "2003-07-01"
+source: "https://www.lexfind.ch/tolv/52205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9835"
 format: "pdf"
 ---
 
-Verordnung
-über die Gemeinde- und Regionalbibliotheken
+Verordnung über die Gemeinde- und Regionalbibliotheken
 vom 23. Juni 1978 *
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 57 bis, 124 und 129 des Erziehungsgesetzes vom 28. Oktober 1953 1,
+gestützt auf die §§ 57 bis, 124 und 129 des Erziehungsgesetzes vom 28. Oktober 1953 1 ,
 
 beschliesst:
 
@@ -21,108 +21,98 @@ beschliesst:
 
 Begriff
 
-Gemeinde- und Regionalbibliotheken sind allgemeine öffentliche Bibliotheken, in denen Bücher, Zeitschriften und audiovisuelle Materialien
-aus allen Wissensgebieten für Jugendliche und Erwachsene bereitgestellt, erschlossen und ausgeliehen werden.
-
+Gemeinde- und Regionalbibliotheken sind allgemeine öffentliche Bibliotheken, in denen Bücher,
+Zeitschriften und audiovisuelle Materialien aus allen Wissensgebieten für Jugendliche und Erwachsene
+bereitgestellt, erschlossen und ausgeliehen werden.
 §2
 
 Organisation
 
-Grössere Gemeinden mit über 5000 Einwohnern führen ihre Bibliotheken selbständig oder im Rahmen einer
-Regionalbibliothek.
-1
+1 Grössere Gemeinden mit über 5000 Einwohnern führen ihre Bibliotheken selbständig oder im Rahmen
 
-Kleinere Gemeinden können ihre Bibliotheken selbständig, gemeinsam mit andern Gemeinden oder durch
+einer Regionalbibliothek.
+
+2 Kleinere Gemeinden können ihre Bibliotheken selbständig, gemeinsam mit andern Gemeinden oder durch
+
 Anschluss an eine Regionalbibliothek führen.
-2
 
-3
-
-Die Gemeindebibliotheken können in Schulbibliotheken integriert werden.
+3 Die Gemeindebibliotheken können in Schulbibliotheken integriert werden.
 
 §3
 
 Regionalbibliotheken
 
-Gemeindebibliotheken grösserer Gemeinden können zu Regionalbibliotheken erklärt werden, wenn sie die
+1 Gemeindebibliotheken grösserer Gemeinden können zu Regionalbibliotheken erklärt werden, wenn sie die
+
 Aufgabe übernehmen, den Bibliotheken anderer Gemeinden des Umkreises Leihbestände zur Verfügung zu
 stellen.
-1
 
-Träger der Regionalbibliothek ist die Standortgemeinde oder eine Vereinigung der angeschlossenen
+2 Träger der Regionalbibliothek ist die Standortgemeinde oder eine Vereinigung der angeschlossenen
+
 Gemeinden.
-2
-
 §4
 
 Bibliotheksbetrieb
 
-Die Gemeinderäte vollziehen diese Verordnung und organisieren die Bibliotheken in ihren Gemeinden; sie
+1 Die Gemeinderäte vollziehen diese Verordnung und organisieren die Bibliotheken in ihren Gemeinden; sie
+
 können eine Kommission oder eine Vereinigung mit der Führung der Bibliothek beauftragen.
-1
 
-2
+2 Die Bibliotheken werden als Freihandbibliotheken geführt.
 
-Die Bibliotheken werden als Freihandbibliotheken geführt.
+3 Für Lokale, Einrichtung und Führung der Bibliotheken und für die Bücheranschaffungen sind die von der
 
-Für Lokale, Einrichtung und Führung der Bibliotheken und für die Bücheranschaffungen sind die von der
 kantonalen Kommission für Schul- und Gemeindebibliotheken aufgestellten Empfehlungen zu
 berücksichtigen.
-3
-
 §5
-1
 
 Bibliothekare
 
-Vollamtliche Bibliothekare sollen im Besitz des Diploms für den Mittleren Dienst der Vereinigung
+1 Vollamtliche Bibliothekare sollen im Besitz des Diploms für den Mittleren Dienst der Vereinigung
+
 Schweizerischer Bibliothekare oder eines gleichwertigen Ausweises sein.
-1
 
-Nebenamtliche Bibliothekare werden in Kursen der kantonalen Kommission für Schul- und
+2 Nebenamtliche Bibliothekare werden in Kursen der kantonalen Kommission für Schul- und
+
 Gemeindebibliotheken oder in erweiterten Kursen anderer Kantone ausgebildet.
-2
 
-3
-
-Periodisch stattfindende Kurse dienen der Fortbildung.
+3 Periodisch stattfindende Kurse dienen der Fortbildung.
 
 §6
-1
 
 Staatsbeiträge an die Betriebskosten 2
 
-Der Staat richtet Betriebsbeiträge nach Massgabe der bewilligten Budgetkredite aus.
+1 Der Staat richtet Betriebsbeiträge nach Massgabe der bewilligten Budgetkredite aus.
 
-Beitragsberechtigt sind die Träger der Bibliotheken, welche die in § 4 dieser Verordnung festgelegten
+2 Beitragsberechtigt sind die Träger der Bibliotheken, welche die in § 4 dieser Verordnung festgelegten
+
 Voraussetzungen erfüllen. Der Staatsbeitrag wird nur ausgerichtet, sofern der Träger der Bibliothek bzw. die
 der Bibliothek angeschlossene Gemeinde für die Anschaffung und Betreuung der Bücher und übrigen
-Medien jährlich mindestens Fr. 4.– pro Kopf der Bevölkerung aufwendet. 2
-2
+Medien jährlich mindestens Fr.4.– pro Kopf der Bevölkerung aufwendet. 2
 
-Die Gesuche um Staatsbeiträge sind zusammen mit dem Ausweis über die Mindestleistung nach Abs. 2 dem
-Erziehungsdepartement einzureichen.
-3
+3 Die Gesuche um Staatsbeiträge sind zusammen mit dem Ausweis über die Mindestleistung nach Abs. 2
 
+dem Bildungs- und Kulturdepartement 2a einzureichen.
 §7
 
 Staatsbeitrag für Bau und Ausstattung
 
-An die Aufwendungen für den Bau und die Ausstattung neuer Bibliotheken sowie die Erweiterung oder
+1 An die Aufwendungen für den Bau und die Ausstattung neuer Bibliotheken sowie die Erweiterung oder
+
 Umgestaltung bestehender Bibliotheken leistet der Kanton einen Beitrag. Die Höhe des Beitrags richtet sich
-nach § 129 Abs. 4 des Erziehungsgesetzes 3. Das Departement holt den Antrag der Kommission für Schulund Gemeindebibliotheken und der Kommission zur Begutachtung von Schulbauprojekten ein.
-1
+nach § 129 Abs. 4 des Erziehungsgesetzes 3 . Das Departement holt den Antrag der Kommission für Schulund Gemeindebibliotheken und der Kommission zur Begutachtung von Schulbauprojekten ein.
 
-Der Staatsbeitrag für Bau und Ausstattung von Bibliotheken, die von den Schulen wesentlich mitbenützt
-werden, richtet sich nach § 129 Abs. 3–5 des Erziehungsgesetzes 3.
-2
+2 Der Staatsbeitrag für Bau und Ausstattung von Bibliotheken, die von den Schulen wesentlich mitbenützt
 
+werden, richtet sich nach § 129 Abs. 3–5 des Erziehungsgesetzes 3 .
 §8
 
 Kantonale Aufsichts- und Beratungsorgane
+
 a. Kommission für Schul- und Gemeindebibliotheken
 
-Der kantonalen Kommission für Schul- und Gemeindebibliotheken obliegen, zum Zwecke der Förderung und der Koordination der Gemeindeund Regionalbibliotheken, im besonderen die folgenden Aufgaben:
+Der kantonalen Kommission für Schul- und Gemeindebibliotheken obliegen, zum Zwecke der Förderung
+und der Koordination der Gemeinde- und Regionalbibliotheken, im besonderen die folgenden Aufgaben:
 a.
 
 Beratung der Behörden in grundsätzlichen Fragen;
@@ -135,21 +125,17 @@ Veranstaltung von Aus- und Fortbildungskursen;
 d. Antragsstellung über die Verwendung des Kredites für Gemeinde- und Regionalbibliotheken;
 e.
 
-§9
+Visitation von Gemeinde- und Regionalbibliotheken 4 .
 
-Visitation von Gemeinde- und Regionalbibliotheken 4.
+§9
 
 b. Beauftragter für Schul- und Gemeindebibliotheken
 
-Der Beauftragte für Schul- und Gemeindebibliotheken fördert und beaufsichtigt die Gemeinde- und
+1 Der Beauftragte für Schul- und Gemeindebibliotheken fördert und beaufsichtigt die Gemeinde- und
+
 Regionalbibliotheken. Er führt die kantonale Beratungs- und Dokumentationsstelle für Bibliotheksfragen.
-1
 
-2
-
-2
-
-Ihm obliegen im besonderen die folgenden Aufgaben:
+2 Ihm obliegen im besonderen die folgenden Aufgaben:
 
 a.
 
@@ -173,10 +159,9 @@ g.
 
 Führung einer kantonalen Bibliotheksstatistik und Berichterstattung.
 
-Der Beauftragte ist von Amtes wegen Mitglied der kantonalen Kommission für Schul- und
-Gemeindebibliotheken.
-3
+3 Der Beauftragte ist von Amtes wegen Mitglied der kantonalen Kommission für Schul- und
 
+Gemeindebibliotheken.
 § 10
 
 Schlussbestimmung
@@ -191,6 +176,7 @@ Der Staatsschreiber: Schwegler
 
 * G 1978 71
 1 SRL Nr. 400
+2a Departementsbezeichnung 6 gemäss Organisationsgesetz vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 2 Fassung gemäss Änderung vom 10. Januar 1989, in Kraft seit dem 1. Januar 1989 (G 1989 7).
 3 SRL Nr. 400
 4 Eingefügt durch Änderung vom 10. Januar 1989, in Kraft seit dem 1. Januar 1989 (G 1989 7).
