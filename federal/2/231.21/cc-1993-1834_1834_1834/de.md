@@ -1,0 +1,361 @@
+---
+jurisdiction: "CH"
+sr: "231.21"
+eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
+title: "Verordnung vom 26. April 1993 über den Schutz von Topographien von Halbleitererzeugnissen (Topographienverordnung, ToV)"
+short: "ToV"
+lang: "de"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20020701-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Verordnung
+über den Schutz von Topographien
+von Halbleitererzeugnissen
+
+231.21
+
+(Topographienverordnung, ToV)
+vom 26. April 1993 (Stand am 28. Mai 2002)
+
+Der Schweizerische Bundesrat,
+gestützt auf die Artikel 2 Absatz 2, 12 und 18 des Topographiengesetzes vom
+9. Oktober 19921 (ToG) und auf Artikel 13 des Bundesgesetzes vom
+24. März 19952 über Statut und Aufgaben des Eidgenössischen Instituts für
+Geistiges Eigentum (IGEG),3
+verordnet:
+
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 1
+
+Zuständigkeit
+
+1 Der Vollzug der Verwaltungsaufgaben, die sich aus dem ToG ergeben, und der
+
+Vollzug dieser Verordnung sind Sache des Instituts für Geistiges Eigentum (Institut).4
+2 Ausgenommen sind der Artikel 12 ToG sowie die Artikel 16–19 dieser Verord-
+
+nung, deren Vollzug der Eidgenössischen Zollverwaltung obliegt.
+Art. 2
+
+Sprache
+
+1 Eingaben an das Institut5 müssen in einer schweizerischen Amtssprache abgefasst
+
+sein.
+2 Von Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, kann das
+
+Institut unter Ansetzung einer Frist eine Übersetzung sowie eine Bescheinigung ihrer
+Richtigkeit verlangen; werden die verlangten Unterlagen nicht beigebracht, gelten
+die Beweisurkunden als nicht eingereicht.
+
+AS 1993 1834
+1
+SR 231.2
+2
+SR 172.010.31
+3
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5156).
+4
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5156).
+5
+Ausdruck gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5156). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+1
+
+231.21
+
+Art. 36
+
+Urheberrecht
+
+Gebühren
+
+Die Gebühren, die nach dem ToG oder nach dieser Verordnung erhoben werden,
+richten sich nach der Verordnung vom 25. Oktober 19957 über die Gebühren des
+Eidgenössischen Instituts für Geistiges Eigentum.
+
+2. Abschnitt: Anmeldeverfahren
+Art. 4
+
+Mehrere Anmelder und Anmelderinnen
+
+1 Melden mehrere Personen eine Topographie an, so kann das Institut sie auffordern,
+
+eine von ihnen oder eine Drittperson als gemeinsame Vertreterin zu bezeichnen.
+2 Solange trotz Aufforderung des Institutes keine Vertreterin bezeichnet ist, gilt die
+in der Anmeldung zuerst genannte Person als Vertreterin.
+
+Art. 5
+
+Unterlagen zur Identifizierung
+
+1 Folgende Unterlagen sind zur Identifizierung und Veranschaulichung der Topogra-
+
+phie zugelassen:
+a.
+
+Zeichnungen oder Fotografien von Darstellungen (Layouts) zur Herstellung
+des Halbleitererzeugnisses;
+
+b.
+
+Zeichnungen oder Fotografien von Masken oder Maskenteilen zur Herstellung des Halbleitererzeugnisses;
+
+c.
+
+Zeichnungen oder Fotografien von einzelnen Schichten des Halbleitererzeugnisses.
+
+2 Zusätzlich können Datenträger, auf denen in digitalisierter Form Darstellungen ein-
+
+zelner Schichten von Topographien festgehalten sind, oder Computer-Ausdrucke
+davon sowie die Halbleitererzeugnisse selbst hinterlegt werden.
+3 Die Unterlagen sind im Format DIN A4 (21×29,7 cm) oder auf dieses Format
+gefaltet einzureichen. Grossflächige Zeichnungen, Pläne oder Fotografien, die nicht
+gefaltet werden können, müssen in Zeichenrollen eingereicht werden, die höchstens
+1,5 m lang und 15 cm dick sein dürfen.
+
+Art. 6
+
+Unvollständige Anmeldung
+
+1 Bei unvollständiger oder mangelhafter Anmeldung räumt das Institut dem Anmel-
+
+der oder der Anmelderin eine Frist zur Vervollständigung der Anmeldung ein.
+2 Ist
+
+der Mangel nach Ablauf der Frist nicht behoben, tritt das Institut auf die
+Anmeldung nicht ein.
+
+6
+7
+
+2
+
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5156).
+SR 232.148
+
+Topographienverordnung
+
+231.21
+
+3. Abschnitt: Das Topographienregister
+Art. 7
+
+Registerinhalt
+
+Das Institut trägt die folgenden Angaben in das Register ein:
+a.
+
+die Eintragungsnummer;
+
+b.
+
+das Anmeldedatum;
+
+c.
+
+der Name oder die Firma sowie die Adresse der anmeldenden Person oder
+deren Rechtsnachfolgerin;
+
+d.
+
+der Name und die Adresse des Herstellers oder der Herstellerin;
+
+e.
+
+die Bezeichnung der Topographie;
+
+f.
+
+das Datum und der Ort einer allfälligen ersten geschäftlichen Verbreitung der
+Topographie;
+
+g.8 das Datum der Veröffentlichung;
+h.
+
+Änderungen des gewöhnlichen Aufenthaltes oder der geschäftlichen Niederlassung der an der Topographie Berechtigten;
+
+i.
+
+Verfügungsbeschränkungen von Gerichten oder Vollstreckungsbehörden;
+
+k.
+
+das Datum der Löschung.
+
+Art. 8
+
+Aktenheft
+
+Das Institut führt für jede Topographie ein Aktenheft.
+Art. 9
+
+Fabrikations- oder Geschäftsgeheimnis
+
+1 Zu den Akten gegebene Beweisurkunden, die ein Fabrikations- oder Geschäfts-
+
+geheimnis offenbaren, werden auf Antrag ausgesondert.
+2 Unterlagen, die nach Artikel 5 zur Identifizierung dienen, dürfen nicht in ihrer
+
+Gesamtheit ausgesondert werden.
+3 Auf ausgesonderte Urkunden wird im Aktenheft hingewiesen.
+4 Über die Einsicht in ausgesonderte Urkunden entscheidet das Institut nach Anhö-
+
+rung der an der Topographie Berechtigten, die im Register eingetragen sind.
+Art. 10
+
+Bescheinigung
+
+Nach der Eintragung stellt das Institut eine entsprechende Bescheinigung aus.
+
+8
+
+Fassung gemäss Anhang Ziff. 1 der Designverordnung vom 8. März 2002, in Kraft seit
+1. Juli 2002 (SR 232.121).
+
+3
+
+231.21
+
+Art. 119
+
+Urheberrecht
+
+Veröffentlichung
+
+1 Das Institut veröffentlicht die im Register eingetragenen Angaben.
+2 Es bestimmt das Publikationsorgan.
+3 Die Veröffentlichung kann auch in elektronischer Form erfolgen.
+4 Die elektronische Veröffentlichung ist nur dann massgebend, wenn die Daten aus-
+
+schliesslich elektronisch veröffentlicht werden.
+Art. 12
+
+Änderung und Löschung von Einträgen
+
+1 Der Antrag auf Änderung von Registereintragungen (Art. 7 Bst. c, h oder i) sowie
+
+der Antrag auf vollständige oder teilweise Löschung einer eingetragenen Topographie ist schriftlich einzureichen.
+2 Für jeden Änderungsantrag muss eine vom Institut in Rechnung gestellte Gebühr
+
+bezahlt werden.10
+3 Änderungen, die auf einem vollstreckbaren Gerichtsurteil oder auf einer Vollstre-
+
+ckungsmassnahme beruhen, sowie Verfügungsbeschränkungen von Gerichten und
+Vollstreckungsbehörden werden gebührenfrei eingetragen. Es ist eine Kopie des
+Urteils mit Bescheinigung der Rechtskraft beizufügen.
+4 Änderungen werden im Aktenheft vorgemerkt, im Register eingetragen und vom
+Institut bescheinigt.
+
+Art. 13
+
+Berichtigung
+
+1 Fehlerhafte Eintragungen werden auf Antrag der an der Topographie Berechtigten
+
+unverzüglich berichtigt.
+2 Beruht der Fehler auf einem Versehen des Institutes, so erfolgt die Berichtigung
+von Amtes wegen.
+
+Art. 14
+
+Registerauszüge
+
+Das Institut erstellt auf Antrag und gegen Gebühr Auszüge aus dem Register.
+Art. 15
+
+Aufbewahrung und Rückgabe
+
+1 Das Institut bewahrt die Akten sowie die hinterlegten Datenträger und Halbleiterer-
+
+zeugnisse nach der gültigen Anmeldung während 20 Jahren auf.
+2 Werden die Datenträger und Halbleitererzeugnisse nach Ablauf der Aufbewahrungsfrist nicht zurückverlangt, kann sie das Institut auch ohne Antrag zurückschicken. Kann die Adresse der Berechtigten nicht ausfindig gemacht werden, so
+werden die hinterlegten Gegenstände zusammen mit den Akten vernichtet.
+
+9
+10
+
+4
+
+Fassung gemäss Anhang Ziff. 1 der Designverordnung vom 8. März 2002, in Kraft seit
+1. Juli 2002 (SR 232.121).
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5156).
+
+Topographienverordnung
+
+231.21
+
+4. Abschnitt: Hilfeleistung der Zollverwaltung
+Art. 1611
+
+Umfang
+
+Die Hilfeleistung der Zollverwaltung erstreckt sich auf die Ein- und Ausfuhr von
+Halbleitererzeugnissen, bei denen der Verdacht besteht, dass ihre Verbreitung gegen
+die in der Schweiz geltende Gesetzgebung über den Schutz von Topographien von
+Halbleitererzeugnissen verstösst, sowie auf die Lagerung solcher Halbleitererzeugnisse in einem Zollager.
+Art. 17
+
+Antrag auf Hilfeleistung
+
+1 Die Berechtigten müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion
+
+stellen. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden, bei dem verdächtige Halbleitererzeugnisse ein- oder ausgeführt werden sollen.12
+2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
+
+gestellt wird. Er kann erneuert werden.
+Art. 18
+
+Zurückbehalten von Halbleitererzeugnissen
+
+1 Behält das Zollamt Halbleitererzeugnisse zurück, so verwahrt es sie gegen Gebühr
+
+selbst oder gibt sie auf Kosten der Antragsteller oder der Antragstellerinnen einer
+Drittperson in Verwahrung.
+2 Die Antragsteller oder die Antragstellerinnen sind berechtigt, die zurückbehaltenen
+
+Halbleitererzeugnisse zu besichtigen. Die zur Verfügung über die Halbleitererzeugnisse Berechtigten können an der Besichtigung teilnehmen.
+3 Steht
+
+schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise
+Absatz 2bis URG fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche
+Massnahmen nicht erwirken können, so werden die Halbleitererzeugnisse sogleich
+freigegeben.13
+Art. 19
+
+Gebühren
+
+Die Gebühren für die Behandlung des Antrags auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Halbleitererzeugnisse richten sich nach der Verordnung
+vom 22. August 198414 über die Gebühren der Zollverwaltung.
+
+11
+12
+13
+14
+
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1779).
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1779).
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1779).
+SR 631.152.1
+
+5
+
+231.21
+
+5. Abschnitt: Inkrafttreten
+Art. 20
+Diese Verordnung tritt am 1. Juli 1993 in Kraft.
+
+6
+
+Urheberrecht
