@@ -1,0 +1,61 @@
+---
+jurisdiction: "SG"
+number: "714.5"
+title: "Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee"
+lang: "de"
+version: "1980-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/714.5/versions/1656/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16646"
+format: "lexwork"
+---
+
+714.5
+
+Grossratsbeschluss<br>über den Beitritt zur interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee
+
+vom 26.02.1980 (Stand 01.06.1980)
+
+Der Grosse Rat des Kantons St.Gallen
+
+hat von der Botschaft des Regierungsrates vom 15. Oktober 1979[^1] Kenntnis genommen und
+
+erlässt
+
+gestützt auf Art. 55 Ziff. 6 der Kantonsverfassung vom 16. November 1890[^2]
+
+als Beschluss:[^3]
+
+###### Art. 1
+
+<sup>1</sup> Der Kanton St.Gallen tritt der interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee in der von der Interkantonalen Schiffahrtskommission für den Zürichsee und den Walensee am 4. Oktober 1979[^4] beschlossenen Fassung bei.
+
+<sup>2</sup> Der Regierungsrat ist ermächtigt, im Namen des Kantons St.Gallen den Beitritt zu erklären.[^5]
+
+###### Art. 2
+
+<sup>1</sup> Der Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee vom 2. Februar 1965[^6] wird aufgehoben.
+
+###### Art. 3
+
+<sup>1</sup> Der Regierungsrat bestimmt den Vollzugsbeginn dieses Beschlusses.
+
+nGS 15–26
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 15–26 | 26.02.1980 | 01.06.1980 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 26.02.1980 | 01.06.1980 | Erlass | Grunderlass | 15–26 |
+
+[^1]: ABl 1979, 1629.
+[^2]: sGS 111.1.
+[^3]: In Vollzug ab 1. Juni 1980.
+[^4]: sGS 714.51.
+[^5]: Der Regierungsrat hat den Beitritt am 25. April 1980 erklärt, ABl 1980, 744.
+[^6]: nGS 3, 473 (sGS 714.5).
