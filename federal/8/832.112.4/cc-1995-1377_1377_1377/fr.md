@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377"
 title: "Ordonnance du 12 avril 1995 sur les subsides fédéraux destinés à la réduction de primes dans l'assurance-maladie (ORPM)"
 short: "ORPM"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20020101-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de primes dans l’assurance-maladie
 832.112.4
 
 (ORPM)1
-du 12 avril 1995 (Etat le 25 septembre 2001)
+du 12 avril 1995 (Etat le 14 mai 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 66 et 96 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie2 (loi),
@@ -38,14 +38,14 @@ Subsides de la Confédération et des cantons
 du subside fédéral annuel selon le mode de répartition prévu à l’art. 3.
 2 Le montant que les cantons doivent prendre eux-mêmes en charge est déterminé
 
-sur la base du montant maximal fixé d’après l’ al. 1.
+sur la base du montant maximal fixé d’après l’al. 1.
 Art. 33
 
 Mode de répartition
 
-1 Les contributions fédérales et cantonales selon l’art. 66 de la loi sont réparties
+1 Les contributions fédérales et cantonales selon l’art. 66 de la loi sont réparties en-
 
-entre les cantons d’après les éléments suivants:
+tre les cantons d’après les éléments suivants:
 a.
 
 Indice de la capacité financière du canton [ICFin.];
@@ -54,18 +54,10 @@ b.
 
 ...4
 
-c.
-
-Population résidante moyenne du canton en milliers [Pop.];
-
-d.5
-
-Contribution fédérale totale en millions de francs [CF];
-
-e.
-
-Contribution cantonale totale en millions de francs [CC];
-
+c.5 population résidante moyenne du canton en milliers (Pop.) et nombre des
+frontaliers assurés et des membres de leur famille (art. 65a, let. a, de la loi)
+du canton (Fr);
+d.6 contribution fédérale totale en millions de francs (CF);
 RO 1995 1377
 1
 Abréviation introduite par le ch. I de l’O du 3 juillet 2001, en vigueur depuis
@@ -78,14 +70,21 @@ le 1er janv. 1997 (RO 1996 1978).
 4
 Abrogée par le ch. I de l’O du 3 juillet 2001 (RO 2001 2314).
 5
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2314).
+Nouvelle teneur selon le ch. I de l'O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
+6
+Nouvelle teneur selon le ch. I de l'O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
 
 1
 
 832.112.4
 
 Assurance-maladie
+
+e.
+
+Contribution cantonale totale en millions de francs [CC];
 
 f.
 
@@ -97,55 +96,62 @@ g.
 
 Contribution moyenne suisse par habitant pour les subsides de la Confédération et des cantons calculés d’après la capacité financière [M];
 
-h.6 Constante calculée de sorte que la somme des quotes-parts de tous les cantons équivaille exactement à la contribution fédérale à répartir [c].
-2 La contribution fédérale totale [CF] est répartie entre les cantons d’après le mode
+h.7 constante calculée de sorte que la somme des quotes-parts de tous les cantons équivaille exactement à la contribution fédérale à répartir (c).
+2
 
+La contribution fédérale totale (CF) est répartie entre les cantons d’après le mode
 suivant:
-Part du canton à CF(CFin.) en francs = 2.71828(a*ICFin.*–0.00503)*
-CF(CFin.)*Pop.*c.7
-3 Chaque canton complète les contributions fédérales par ses propres ressources, de
+Part du canton à CF(Cfin.) en francs = 2.71828
+CF(CFin.) * (Pop + Fr) * c.8
 
-manière à ce que les contributions fédérale et cantonale par habitant [=M] soient au
-moins équivalentes, selon la formule suivante:
-Contribution complémentaire du canton = (M*Pop.*1000) – Part du canton
-à CF(CFin.).
-Art. 48
+(a * ICFin.* - 0.00503)
+
+*
+
+3
+
+Chaque canton complète les contributions fédérales par ses propres ressources, de
+manière à ce que les contributions fédérales et cantonales par habitant [M] soient au
+moins équivalentes dans chaque canton, selon la formule suivante:
+Contribution complémentaire du canton = (M * (Pop + Fr) * 1000) –
+Part du canton à CF(CFin.).9
+
+Art. 410
 
 Bases de calcul
 
 1 Le chiffre de la population résidante des cantons est celui du dernier relevé de la
 
 population résidante moyenne.
+1bis Le nombre des frontaliers assurés et des membres de leur famille mentionnés à
+l’art. 3, al. 1, let. c, est déterminé par les chiffres résultant de la dernière enquête auprès des assureurs selon la feuille de statistique de l’Office fédéral des assurances
+sociales (OFAS). L’OFAS communique ces chiffres à l’Administration fédérale des
+finances (AFF) par canton pour la publication des montants maximal et minimal des
+subsides fédéraux et cantonaux prévue à l’al. 4.11
 2 La capacité financière des cantons est déterminée d’après les indices des années
-correspondantes, établis selon les art. 2 à 4 de la loi fédérale du 19 juin 19599 concernant la péréquation financière entre les cantons.
-3 ...10
-4 L’Office fédéral des assurances sociales (OFAS), en collaboration avec l’Administration fédérale des finances, publie en avril de chaque année les montants maximal
-et minimal des subsides fédéraux et cantonaux pour l’année suivante. Pendant les
-années durant lesquelles la capacité financière est recalculée, ces montants sont
-applicables, à titre provisoire, jusqu’à la fixation du nouvel indice de la capacité financière.
+correspondantes, établis selon les art. 2 à 4 de la loi fédérale du 19 juin 195912 concernant la péréquation financière entre les cantons.
+3 ...13
 
-Art. 5
-
-Demande de subsides fédéraux
-
-1 Les cantons doivent soumettre à l’OFAS jusqu’au 31 janvier de chaque année, sur
-
-la formule destinée à cet effet, le relevé des subsides de réduction prévus pour
-
-6
 7
 8
 9
 10
+11
+12
+13
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2314).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2314).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
 Nouvelle teneur selon le ch. I de l’O du 17 juin 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 1978).
+Introduit par le ch. I de l'O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
 RS 613.1
 Abrogé par le ch. I de l’O du 3 juillet 2001 (RO 2001 2314).
 
@@ -154,6 +160,16 @@ dans l'assurance-maladie
 
 832.112.4
 
+4 L’OFAS, en collaboration avec l’AFF, publie en avril de chaque année les montants maximal et minimal des subsides fédéraux pour l’année suivante.14 Pendant les
+années durant lesquelles la capacité financière est recalculée, ces montants sont applicables, à titre provisoire, jusqu’à la fixation du nouvel indice de la capacité financière.
+
+Art. 5
+
+Demande de subsides fédéraux
+
+1 Les cantons doivent soumettre à l’OFAS jusqu’au 31 janvier de chaque année, sur
+
+la formule destinée à cet effet, le relevé des subsides de réduction prévus pour
 l’année en cours. Ils font connaître à l’OFAS les dispositions de droit cantonal qui
 fondent l’octroi de ces subsides.
 2 Les cantons qui diminuent, selon l’art. 66, al. 5, de la loi, la contribution à laquelle
@@ -191,7 +207,7 @@ bénéficiaires, laquelle est établie par l’OFAS après consultation des cant
 
 réduction contrôlent les décomptes des communes et en établissent un récapitulatif à
 l’intention de l’OFAS, conformément aux instructions de celui-ci.
-Art. 7a11
+Art. 7a15
 
 Report des différences de montants
 
@@ -199,6 +215,20 @@ Report des différences de montants
 
 sur l’année suivante les différences de montants entre les subsides demandés selon
 l’art. 5 et les subsides effectivement versés.
+
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
+Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 141).
+
+3
+
+832.112.4
+
+Assurance-maladie
+
 2 Seules les différences de montants dues aux écarts entre les subsides demandés et
 
 ceux effectivement versés peuvent être reportées. Ces différences peuvent s’élever
@@ -212,18 +242,7 @@ Contrôle
 
 date et l’étendue de la révision entreprise, les constatations faites et les conclusions à
 en tirer. L’OFAS peut exiger des rapports complémentaires de l’organe de révision.
-
-11
-
-Introduit par le ch. I de l’O du 11 déc. 2000 (RO 2001 141).
-
-3
-
-832.112.4
-
-Assurance-maladie
-
-2 L’OFAS s’assure, au sens de l’art. 25 de la loi du 5 octobre 199012 sur les subventions, que les subsides fédéraux sont utilisés conformément à la loi.
+2 L’OFAS s’assure, au sens de l’art. 25 de la loi du 5 octobre 199016 sur les subventions, que les subsides fédéraux sont utilisés conformément à la loi.
 3 Les cantons sont tenus de fournir à l’OFAS, selon l’art. 11 de la loi du 5 octobre
 1990 sur les subventions, tous les renseignements nécessaires; ils doivent aussi lui
 permettre de consulter les dossiers et d’accéder aux lieux.
@@ -234,7 +253,7 @@ Restitution; mesures d’ordre
 
 1 Les subsides versés à tort doivent être restitués conformément aux art. 28 et 30 de
 
-la loi du 5 octobre 199013 sur les subventions.
+la loi du 5 octobre 199017 sur les subventions.
 2 Si un décompte est incomplet ou présente des inexactitudes, ou si les dispositions
 
 de la loi ou de la présente ordonnance ou les instructions y relatives n’ont pas été
@@ -244,24 +263,73 @@ Art. 10
 
 Compétence
 
-Lorsque des assurés transfèrent leur domicile d’un canton dans un autre, le droit aux
-réductions des primes existe pour toute la durée de l’année civile selon le droit du
-canton dans lequel les assurés avaient leur domicile au 1er janvier.
-Art. 11
+1 Lorsque des assurés transfèrent leur domicile d’un canton dans un autre, le droit
 
-Dispositions finales
+aux réductions des primes existe pour toute la durée de l’année civile selon le droit
+du canton dans lequel les assurés avaient leur domicile au 1er janvier.
+2 La réglementation de l’al. 1 s’applique par analogie aux assurés mentionnés à l’art.
+65a, let. a et b, de la loi, dont le point d’attache avec un canton donné est transféré
+vers un autre canton.18
 
-1 L’ordonnance du 31 août 199214 sur les subsides aux cantons pour la réduction de
-
-cotisations dans l’assurance-maladie est abrogée.
-2 La présente ordonnance entre en vigueur le 1er janvier 1996.
-
-12
-13
-14
+16
+17
+18
 
 4
 
 RS 616.1
 RS 616.1
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
+
+Subsides fédéraux destinés à la réduction des primes
+dans l'assurance-maladie
+
+Art. 10a19
+
+832.112.4
+
+Disposition transitoire concernant la modification du 3 juillet 2001
+
+Durant les trois premières années civiles à compter de l’entrée en vigueur de la présente modification, les règles suivantes sont applicables:
+a.
+
+les chiffres du dernier recensement du Service des statistiques (Registrecentral des étrangers) de l’Office fédéral des étrangers, différenciés d’après le
+lieu de travail et l’Etat de résidence, sont déterminants pour le calcul du
+nombre des frontaliers assurés mentionné à l’art. 3, al. 1, let. c;
+
+b.
+
+pour prendre en considération les membres de la famille mentionnés à
+l’art. 3, al. 1, let. c, le nombre des frontaliers défini à la let. a est multiplié
+par le facteur 1,6;
+
+c.
+
+le nombre des frontaliers selon la let. a et des membres de leur famille selon
+la let. b qui ont le choix de s’assurer dans l’Etat de résidence ou en Suisse
+doit être multiplié par le facteur 0,15.
+
+Art. 11
+
+Dispositions finales
+
+1 L’ordonnance du 31 août 199220 sur les subsides aux cantons pour la réduction de
+
+cotisations dans l’assurance-maladie est abrogée.
+2 La présente ordonnance entre en vigueur le 1er janvier 1996.
+
+19
+20
+
+Introduit par le ch. I de l’O du 3 juillet 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 927).
 [RO 1992 1744, 1994 2477, 1995 225]
+
+5
+
+832.112.4
+
+6
+
+Assurance-maladie
