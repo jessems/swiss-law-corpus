@@ -4,8 +4,8 @@ sr: "725.116.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/695_695_695"
 title: "Ordinanza del 25 aprile 1990 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l'ordinanza contro l'inquinamento atmosferico"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/695_695_695/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-695_695_695-20000101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/695_695_695/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-695_695_695-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,20 +16,19 @@ l’inquinamento atmosferico
 
 725.116.244
 
-del 25 aprile 1990 (Stato 8 febbraio 2000)
+del 25 aprile 1990 (Stato 16 aprile 2002)
 
 Il Consiglio federale svizzero,
-visto l’articolo 25 della legge federale del 22 marzo 1985 1 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata2,
+visto l’articolo 25 della legge federale del 22 marzo 19851 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata2,
 ordina:
 
 Art. 1
 
 Scopo
 
-La presente ordinanza definisce le condizioni, la forma e l’importo dei contributi
-federali accordati ai Cantoni come partecipazione alle spese per i provvedimenti resi
+La presente ordinanza definisce le condizioni, la forma e l’importo dei contributi federali accordati ai Cantoni come partecipazione alle spese per i provvedimenti resi
 necessari dal traffico stradale e presi in virtù degli articoli 18, 27 capoverso 2, 31 e
-33 dell’ordinanza del 16 dicembre 1985 3 contro l’inquinamento atmosferico (OIAt).
+33 dell’ordinanza del 16 dicembre 19853 contro l’inquinamento atmosferico (OIAt).
 Art. 2
 
 Provvedimenti
@@ -64,9 +63,7 @@ RU 1990 695
 1
 RS 725.116.2
 2
-Nuovo tit. giusta il n. 6 lett. b dell’appendice all’O del 20 nov. 1996 sull’imposizione degli
-oli minerali (RS 641.611). Di detta modificazione è stato tenuto conto in tutto il presente
-testo.
+Nuovo tit. giusta il n. 6 lett. b dell’appendice all’O del 20 nov. 1996 sull’imposizione degli oli minerali (RS 641.611). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 3
 RS 814.318.142.1
 
@@ -84,25 +81,22 @@ Il contributo alle spese per i provvedimenti enumerati nell’articolo 2 è disc
 a.
 
 per le strade nazionali, dagli articoli 7 e 10 della legge del 22 marzo 19854
-del concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione
+del concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione
 vincolata;
 
 b.
 
 per le strade principali, dall’articolo 13 della legge del 22 marzo 1985 del
-concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione
+concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione
 vincolata;
 
 c.
 
-per le altre strade e quando provvedimenti estesi all'insieme del territorio
-concernono diverse categorie di strade, dall'articolo 50 capoverso 3 della
-legge del 7 ottobre 19835 sulla protezione dell'ambiente; l'aliquota di
-contribuzione varia a seconda della capacità finanziaria dei Cantoni fra il 40
-e il 60 per cento delle spese computabili.6 Se le spese rappresentano un onere
-particolarmente gravoso per il proprietario della strada, l’aliquota è
-aumentata al massimo fino al 10 per cento delle spese computabili. Le
-corrispondenti aliquote sono definite nell’allegato.
+per le altre strade e quando provvedimenti estesi all’insieme del territorio
+concernono diverse categorie di strade, dall’articolo 50 capoverso 3 della
+legge del 7 ottobre 19835 sulla protezione dell’ambiente; l’aliquota di contribuzione varia a seconda della capacità finanziaria dei Cantoni fra il 40 e il
+60 per cento delle spese computabili.6 Se le spese rappresentano un onere
+particolarmente gravoso per il proprietario della strada, l’aliquota è aumentata al massimo fino al 10 per cento delle spese computabili. Le corrispondenti aliquote sono definite nell’allegato.
 
 Art. 4
 
@@ -145,32 +139,31 @@ c.
 
 il calendario d’esecuzione dei provvedimenti;
 
-d.
-
-il loro costo approssimativo;
-
 RS 725.116.2
 RS 814.01
-Nuovo testo giusta il n. I dell'O del 16 giu. 1997, in vigore dal 1° ago. 1997 (RU 1997
+Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997 (RU 1997
 1586).
 
 Provvedimenti resi necessari dal traffico stradale giusta l’ordinanza
 contro l’inquinamento atmosferico
 
-e.
+d.
 
-725.116.244
+il loro costo approssimativo;
+
+e.
 
 l’importo approssimativo dei contributi federali che ne risultano.
 
+725.116.244
+
 3 I Cantoni inviano i programmi all’Ufficio federale delle strade, il quale, in colla-
 
-borazione con l’Ufficio federale dell’ambiente, delle foreste e del paesaggio, ne
-esamina l’opportunità e stabilisce se sono conformi alla presente ordinanza.
+borazione con l’Ufficio federale dell’ambiente, delle foreste e del paesaggio, ne esamina l’opportunità e stabilisce se sono conformi alla presente ordinanza.
 4 Se necessario o su richiesta dell’Ufficio federale delle strade, d’intesa con l’Ufficio
-
 federale dell’ambiente, delle foreste e del paesaggio, i Cantoni consegnano progetti
 rielaborati o completati.
+
 Art. 6
 
 Attribuzione dei crediti e registro dei contributi
@@ -184,12 +177,11 @@ dell’ambiente, delle foreste e del paesaggio e con l’Amministrazione federal
 finanze, fissa secondo la loro utilità e per ogni Cantone i crediti di pagamento che
 possono essere impiegati, per provvedimenti contro l’inquinamento atmosferico,
 nell’anno oggetto del preventivo e in quelli oggetto della pianificazione finanziaria.
-Sono determinanti le domande dei Cantoni e i mezzi disponibili in funzione del
-preventivo e del piano finanziario della Confederazione.
+Sono determinanti le domande dei Cantoni e i mezzi disponibili in funzione del preventivo e del piano finanziario della Confederazione.
 3 L’Ufficio federale delle strade tiene un compendio dei contributi accordati, che
-
 comprende la somma globale dei contributi federali, considerato il probabile rincaro
 e le scadenze.
+
 Art. 7
 
 Progetti di provvedimenti per altre strade
@@ -225,9 +217,7 @@ Assegnazione di contributi per le altre strade
 federale delle strade, d’accordo con l’Ufficio federale dell’ambiente,
 delle foreste e del paesaggio, fissa le spese computabili e accorda i contributi per i
 progetti menzionati nei programmi pluriennali.
-
 2 L’assegnazione di contributi è revocata se i lavori non hanno avuto inizio entro tre
-
 anni. Il Cantone può ripresentare il progetto.
 
 3
@@ -240,9 +230,8 @@ Lavori pubblici
 
 Sorpassi di spesa
 
-I Cantoni annunciano immediatamente all’Ufficio federale delle strade eventuali
-sorpassi di spesa e li giustificano; in caso contrario le spese supplementari non
-vengono prese in considerazione nel calcolo dei contributi.
+I Cantoni annunciano immediatamente all’Ufficio federale delle strade eventuali sorpassi di spesa e li giustificano; in caso contrario le spese supplementari non vengono
+prese in considerazione nel calcolo dei contributi.
 Art. 10
 
 Conteggio e versamento dei contributi
@@ -256,9 +245,9 @@ progetti ai quali l’Ufficio federale delle strade ha accordato un contributo.
 3 Il conteggio finale deve essere presentato entro due anni dalla realizzazione del
 
 provvedimento.
-4 Per i progetti ai quali la Confederazione versa acconti, il conteggio finale deve es-
+4 Per i progetti ai quali la Confederazione versa acconti, il conteggio finale deve
 
-sere presentato entro il termine fissato dall’Ufficio federale delle strade dopo il pagamento dell’ultima quota.
+essere presentato entro il termine fissato dall’Ufficio federale delle strade dopo il pagamento dell’ultima quota.
 Art. 117
 Art. 12
 
@@ -321,59 +310,52 @@ JU
 Aliquota
 
 46
+57
 56
 56
-56
-53
+51
 59
-50
-55
+49
+54
 40
 58
 54
-46
+45
 50
 52
+56
 57
-57
-54
+55
 55
 53
 54
-55
+54
 53
 60
 57
-49
+48
 60
 
 debole
 
 media
 
-forte
-
 30–60
 
 61–80
 
-81–110
-
-111-(218)
+forte
 
 Costo
 delle misure
 
 FR, NE, OW,
-AI, VS, JU,
-AR
+BE, VS, JU
 
-GL, BE, GR,
-LU, UR, TI
-
+GL, GR, LU,
 SZ, VD, AG,
-SH, TG,
-SG, SO
+UR, TI, AI, AR, SH, TG, SO
+SG
 
 ZG, BS, BL,
 GE, ZH, NW
@@ -390,35 +372,35 @@ milioni fr.
 
 n1
 
--
+—
 
--
+—
 
--
+—
 
 n2
 
--
+—
 
--
+—
 
--
+—
 
 n3
 
 n1
 
--
+—
 
--
+—
 
 n4
 
 n2
 
--
+—
 
--
+—
 
 n5
 
@@ -426,7 +408,7 @@ n3
 
 n1
 
--
+—
 
 n6
 
@@ -434,7 +416,7 @@ n4
 
 n2
 
--
+—
 
 n7
 
@@ -516,6 +498,10 @@ n9
 
 10
 
+81–110
+
+111-(206)
+
 n0,5
 n1,0
 n1,5
@@ -534,12 +520,13 @@ n7,5
 
 *
 
-Ordinanza del 17 novembre 1999 che stabilisce la capacità finanziaria dei Cantoni per il
-2000 e il 2001 (RS 613.11).
+O del 7 nov. 2001 che stabilisce la capacità finanziaria dei Cantoni per il 2002 e il 2003
+(RS 613.11; RU 2001 2974).
 
 8
 
-Nuovo testo giusta il n. I dell'O del 12 gen. 2000 (RU 2000 271).
+Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° gen. 2002
+(RU 2002 543).
 
 5
 

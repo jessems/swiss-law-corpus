@@ -4,8 +4,8 @@ sr: "725.116.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/695_695_695"
 title: "Ordonnance du 25 avril 1990 concernant les contributions aux frais des mesures nécessitées par le trafic routier et prises en vertu de l'ordonnance sur la protection de l'air"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/695_695_695/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-695_695_695-20000101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/695_695_695/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-695_695_695-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Ordonnance
 concernant les contributions aux frais des mesures
 nécessitées par le trafic routier et prises
 en vertu de l’ordonnance sur la protection de l’air
-du 25 avril 1990 (Etat le 8 février 2000)
+du 25 avril 1990 (Etat le 16 avril 2002)
 
 Le Conseil fédéral suisse,
-vu l’article 25 de la loi fédérale du 22 mars 1985 1 concernant l’utilisation de l'impôt
+vu l’article 25 de la loi fédérale du 22 mars 19851 concernant l’utilisation de l’impôt
 sur les huiles minérales à affectation obligatoire2,
 arrête:
 
@@ -59,16 +59,11 @@ d.
 
 Garantir l’efficacité et le respect des mesures prises.
 
-Art. 3
-
-Taux des contributions
-
-La contribution aux frais des mesures énumérées à l’article 2 est régie:
 RO 1990 695
 1
 RS 725.116.2
 2
-Nouveau terme selon le ch. 6 let. b de l'annexe à l'O du 20 nov. 1996 sur l'imposition des
+Nouveau terme selon le ch. 6 let. b de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
 huiles minérales, en vigueur depuis le 1er janv. 1997 (RS 641.611). Il a été tenu compte
 de cette modification dans tout le présent texte.
 3
@@ -78,30 +73,29 @@ RS 814.318.142.1
 
 725.116.244
 
+Art. 3
+
 Travaux publics
 
+Taux des contributions
+
+La contribution aux frais des mesures énumérées à l’article 2 est régie:
 a.
 
 Pour les routes nationales, par les articles 7 et 10 de la loi fédérale du 22
-mars 19854 concernant l'utilisation de l'impôt sur les huiles minérales à
-affectation obligatoire ;
+mars 19854 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire ;
 
 b.
 
 Pour les routes principales, par l’article 13 de la loi fédérale du 22 mars 1985
-concernant l'utilisation de l'impôt sur les huiles minérales à affectation
-obligatoire;
+concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire;
 
 c.
 
 Pour les autres routes ou lorsque les mesures concernent plusieurs catégories
-de routes, par l’article 50, 3e alinéa, de la loi du 7 octobre 19835 sur la
-protection de l’environnement; les taux des contributions sont fixés en
-fonction de la capacité financière du canton et varient de 40 à 60 pour cent
-des coûts pouvant être portés en compte.6 Si les coûts représentent une
-charge particulièrement lourde pour le propriétaire de la route, le taux est
-adapté. La majoration s’élève au plus à 10 pour cent des frais imputables.
-Les taux correspondants sont définis dans l’annexe.
+de routes, par l’article 50, 3e alinéa, de la loi du 7 octobre 19835 sur la protection de l’environnement; les taux des contributions sont fixés en fonction
+de la capacité financière du canton et varient de 40 à 60 pour cent des coûts
+pouvant être portés en compte.6 Si les coûts représentent une charge particulièrement lourde pour le propriétaire de la route, le taux est adapté. La majoration s’élève au plus à 10 pour cent des frais imputables. Les taux correspondants sont définis dans l’annexe.
 
 Art. 4
 
@@ -144,6 +138,16 @@ b.
 
 Les mesures prévues;
 
+RS 725.116.2
+RS 814.01
+Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997
+(RO 1997 1586).
+
+Mesures nécessitées par le trafic routier et
+prises en vertu de l’O sur la protection de l’air. Contributions aux frais
+
+725.116.244
+
 c.
 
 Le calendrier de l’application des mesures;
@@ -156,23 +160,13 @@ e.
 
 Le montant approximatif des contributions fédérales qui en résultent.
 
-RS 725.116.2
-RS 814.01
-Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997
-(RO 1997 1586).
-
-Mesures nécessitées par le trafic routier et
-prises en vertu de l’O sur la protection de l’air. Contributions aux frais
-
-725.116.244
-
 3 Les cantons adressent les programmes à l’Office fédéral des routes (office). Celui-
 
 ci examine, en collaboration avec l’Office fédéral de l’environnement, des forêts et
 du paysage (OFEFP), s’ils sont opportuns et conformes à la présente ordonnance.
 4 Au besoin ou à la demande de l’office, faite avec l’accord de l’OFEFP, les cantons
-
 remettent des programmes remaniés ou complétés.
+
 Art. 6
 
 Attribution des crédits et contrôle des contributions
@@ -188,8 +182,8 @@ courant et aux budgets suivants du programme pluriannuel. Sont déterminants les
 demandes des cantons ainsi que les moyens disponibles en fonction du devis et du
 plan financier de la Confédération.
 3 L’office tient un contrôle des contributions octroyées. Il y inscrit la totalité des
-
 contributions fédérales, compte tenu du renchérissement probable et des échéances.
+
 Art. 7
 
 Projets relatifs aux autres routes
@@ -224,23 +218,22 @@ Octroi des contributions pour les autres routes
 
 contributions pour les projets mentionnés dans les programmes pluriannuels.
 2 L’octroi de contributions devient caduc lorsque les travaux n’ont pas débuté dans
-
 les trois ans qui suivent. Le canton peut à nouveau présenter le projet.
+
+3
+
+725.116.244
+
 Art. 9
+
+Travaux publics
 
 Dépassements de coûts
 
 Les cantons annoncent immédiatement à l’office les dépassements de coûts et les
 justifient, faute de quoi les frais supplémentaires ne seront pas pris en compte dans le
 calcul des contributions.
-
-3
-
-725.116.244
-
 Art. 10
-
-Travaux publics
 
 Décompte et versement des contributions
 
@@ -249,10 +242,8 @@ Décompte et versement des contributions
 verse les contributions aux cantons. Si les circonstances le justifient, des acomptes
 peuvent être accordés jusqu’à concurrence de 80 pour cent des frais encourus.
 2 Le décompte et le versement des contributions ne sont exigibles que s’il s’agit de
-
 projets pour lesquels des contributions ont été octroyées par l’office.
 3 Le décompte final doit être présenté dans les deux ans à compter de la réalisation
-
 de la mesure.
 4 Lorsqu’il s’agit de projets pour lesquels la Confédération verse des contributions
 
@@ -263,13 +254,13 @@ Art. 12
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er mai 1990.
+La présente ordonnance entre en vigueur le 1er mai 1990.
 
 7
 
 4
 
-Abrogé par le ch. I de l'O du 16 juin 1997 (RO 1997 1586).
+Abrogé par le ch. I de l’O du 16 juin 1997 (RO 1997 1586).
 
 725.116.244
 
@@ -283,15 +274,15 @@ Taux de contribution pour les autres routes
 1. Taux de contribution 40 à 60%
 
 2. Majoration en cas de coûts excessifs 0 à 10%
-Indice* de la capacité financière
 
 Canton
-
-Taux
 
 Coût
 de la
 mesure
+
+Indice* de la capacité financière
+Taux
 
 mio. fr.
 
@@ -323,30 +314,30 @@ GE
 JU
 
 46
+57
 56
 56
-56
-53
+51
 59
-50
-55
+49
+54
 40
 58
 54
-46
+45
 50
 52
+56
 57
-57
-54
+55
 55
 53
 54
-55
+54
 53
 60
 57
-49
+48
 60
 
 bas
@@ -355,19 +346,23 @@ bas
 moyen
 61 à 80
 
+81 à 110
+
+élevé
+111 à
+(206)
+
 FR, NE,
-OW, AI,
-VS, JU,
-AR
+OW, VS,
+JU, BE
 
-GL, BE
-GR, LU,
-UR, TI
+GL, GR, LU,
+UR, TI, AI,
+AR, SG
 
-SZ, ,
-VD, AG,
-SH, TG,
-SG, SO
+SZ, VD,
+AG, SH,
+TG, SO
 
 ZG, BS,
 BL, GE,
@@ -509,11 +504,6 @@ ZH, NW
 
 10
 
-81 à 110
-
-élevé
-111 à (218)
-
 0,5
 1,0
 1,5
@@ -532,12 +522,12 @@ ZH, NW
 
 *
 
-O du 17 nov. 1999 fixant la capacité financière des cantons pour les années 2000 et 2001
-(RS 613.11)
+O du 7 nov. 2001 fixant la capacité financière pour les années 2002 et 2003 (RS 613.11)
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du 12 janv. 2000 (RO 2000 271).
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er janv. 2002
+(RO 2002 543).
 
 5
 

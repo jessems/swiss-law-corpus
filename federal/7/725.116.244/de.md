@@ -4,8 +4,8 @@ sr: "725.116.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/695_695_695"
 title: "Verordnung vom 25. April 1990 über Beiträge an strassenverkehrsbedingte Massnahmen gemäss Luftreinhalte-Verordnung"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/695_695_695/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-695_695_695-20000101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/695_695_695/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-695_695_695-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Massnahmen gemäss Luftreinhalte-Verordnung
 
 725.116.244
 
-vom 25. April 1990 (Stand am 8. Februar 2000)
+vom 25. April 1990 (Stand am 16. April 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 des Bundesgesetzes vom 22. März 19851 über die Verwendung der zweckgebundenen Mineralölsteuer2,
@@ -26,7 +26,7 @@ Art. 1
 Zweck
 
 Diese Verordnung bestimmt die Voraussetzungen, die Art und die Höhe der Bundesbeiträge an die Kosten der Kantone für die durch den motorisierten Strassenverkehr
-verursachten Massnahmen nach den Artikeln 18, 27 Absatz 2, 31 und 33 der Luftreinhalte-Verordnung vom 16. Dezember 1985 3 (LRV).
+verursachten Massnahmen nach den Artikeln 18, 27 Absatz 2, 31 und 33 der Luftreinhalte-Verordnung vom 16. Dezember 19853 (LRV).
 Art. 2
 
 Massnahmen
@@ -42,8 +42,7 @@ das Ermitteln des Anteils, den der motorisierte Strassenverkehr an der Luftverun
 
 b.
 
-das Abklären der baulichen, betrieblichen, verkehrslenkenden oder verkehrsbeschränkenden Massnahmen, die auf oder an bestehenden Strassen
-notwendig sind;
+das Abklären der baulichen, betrieblichen, verkehrslenkenden oder verkehrsbeschränkenden Massnahmen, die auf oder an bestehenden Strassen notwendig sind;
 
 c.
 
@@ -78,8 +77,7 @@ SR 814.318.142.1
 a.
 
 bei Nationalstrassen nach den Artikeln 7 und 10 des Bundesgesetzes vom
-22. März 19854 über die Verwendung der zweckgebundenen
-Mineralölsteuer;
+22. März 19854 über die Verwendung der zweckgebundenen Mineralölsteuer;
 
 b.
 
@@ -88,10 +86,9 @@ bei Hauptstrassen nach Artikel 13 des Bundesgesetzes vom 22. März 19855
 
 c.
 
-bei den übrigen Strassen und da, wo flächendeckende Massnahmen verschiedene Strassenkategorien betreffen, nach Artikel 50 Absatz 3 des Umweltschutzgesetzes vom 7. Oktober 19836; die Beitragssätze betragen je nach Finanzkraft der Kantone 40–60 Prozent der anrechenbaren Kosten.7 Belasten
-die Massnahmen den Strasseneigentümer besonders stark, so wird der
-Beitragssatz je nach der Belastung um höchstens 10 Prozent der
-anrechenbaren Kosten erhöht. Die entsprechenden Beitragssätze sind im
+bei den übrigen Strassen und da, wo flächendeckende Massnahmen verschiedene Strassenkategorien betreffen, nach Artikel 50 Absatz 3 des Umweltschutzgesetzes vom 7. Oktober 19836; die Beitragssätze betragen je nach
+Finanzkraft der Kantone 40–60 Prozent der anrechenbaren Kosten.7 Belasten die Massnahmen den Strasseneigentümer besonders stark, so wird
+der Beitragssatz je nach der Belastung um höchstens 10 Prozent der anrechenbaren Kosten erhöht. Die entsprechenden Beitragssätze sind im
 Anhang festgelegt.
 
 Art. 4
@@ -115,8 +112,7 @@ Mehrjahresprogramme
 1 Die Kantone erstellen Programme über die kurz- und mittelfristig vorgesehenen
 
 Massnahmen, getrennt nach National- und Hauptstrassen sowie übrigen Strassen;
-den Massnahmen an den übrigen Strassen gleichgestellt sind flächendeckende
-Massnahmen, die mehrere Strassenkategorien umfassen.
+den Massnahmen an den übrigen Strassen gleichgestellt sind flächendeckende Massnahmen, die mehrere Strassenkategorien umfassen.
 2 Die Programme enthalten Angaben über:
 
 4
@@ -158,8 +154,8 @@ Luftreinhalte-Verordnung
 725.116.244
 
 3 Die Kantone reichen die Programme dem Bundesamt für Strassen8 ein. Dieses prüft
-zusammen mit dem Bundesamt für Umwelt, Wald und Landschaft, ob sie
-zweckmässig sind und den Bestimmungen dieser Verordnung entsprechen.
+
+zusammen mit dem Bundesamt für Umwelt, Wald und Landschaft, ob sie zweckmässig sind und den Bestimmungen dieser Verordnung entsprechen.
 4 Bei Bedarf oder auf Ersuchen des Bundesamtes für Strassen, im Einvernehmen mit
 
 dem Bundesamt für Umwelt, Wald und Landschaft, reichen die Kantone überarbeitete oder ergänzte Programme ein.
@@ -172,7 +168,8 @@ Zuteilung der Kredite und Beitragsverzeichnis
 entsprechenden Kreditverfahren zu berücksichtigen.
 2 Für die übrigen Strassen legt das Bundesamt für Strassen im Einvernehmen mit
 
-dem Bundesamt für Umwelt, Wald und Landschaft und der Eidgenössischen Finanzverwaltung nach Massgabe der Zweckmässigkeit für jeden Kanton die Zahlungskredite fest, die im Voranschlagsjahr und in den Planungsjahren für Luftreinhaltemassnahmen eingesetzt werden können. Massgebend sind die Eingaben der
+dem Bundesamt für Umwelt, Wald und Landschaft und der Eidgenössischen
+Finanzverwaltung nach Massgabe der Zweckmässigkeit für jeden Kanton die Zahlungskredite fest, die im Voranschlagsjahr und in den Planungsjahren für Luftreinhaltemassnahmen eingesetzt werden können. Massgebend sind die Eingaben der
 Kantone sowie die Mittel, die nach Voranschlag und Finanzplan des Bundes zur
 Verfügung stehen.
 3 Das Bundesamt für Strassen führt eine Übersicht über die zugesicherten Beiträge.
@@ -276,7 +273,7 @@ Aufgehoben durch Ziff. I der V vom 16. Juni 1997 (AS 1997 1586).
 Strassenverkehrsbedingte Massnahmen gemäss
 Luftreinhalte-Verordnung
 
-Anhang 10
+Anhang10
 (Art. 3 Bst. c)
 
 Beitragssätze für die übrigen Strassen
@@ -322,30 +319,30 @@ GE
 JU
 
 46
+57
 56
 56
-56
-53
+51
 59
-50
-55
+49
+54
 40
 58
 54
-46
+45
 50
 52
+56
 57
-57
-54
+55
 55
 53
 54
-55
+54
 53
 60
 57
-49
+48
 60
 
 schwach
@@ -358,20 +355,13 @@ stark
 
 61–80
 
-81–110
-
-111–(218)
-
 FR, NE, OW,
-AI, VS, JU,
-AR
+BE, VS, JU,
 
-GL, BE, GR,
-LU, UR, TI
-
-SZ, VD,
-AG, SH, TG,
-SG, SO
+GL, GR, LU, SZ, VD,
+UR, TI, AR, AI AG, SH, TG,
+SG
+SO
 
 ZG, BS, BL,
 GE, ZH, NW
@@ -512,6 +502,10 @@ GE, ZH, NW
 
 10
 
+81–110
+
+111–(206)
+
 00,5
 01,0
 01,5
@@ -530,12 +524,13 @@ GE, ZH, NW
 
 *
 
+V vom 7. Nov. 2001 über die Festsetzung der Finanzkraft der Kantone für die Jahre 2002
+und 2003 (SR 613.11; AS 2001 2974)
+
 10
 
-V vom 17. Nov. 1999 über die Festsetzung der Finanzkraft der Kantone für die Jahre 2000
-und 2001 (SR 613.11; AS 1999 3545)
-
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 271).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit dem 1. Jan. 2002
+(AS 2002 543).
 
 5
 
