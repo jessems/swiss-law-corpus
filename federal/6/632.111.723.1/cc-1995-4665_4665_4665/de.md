@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20020401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20020401-de-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20020701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 26. März 2002)
+vom 26. Oktober 1995 (Stand am 25. Juni 2002)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951
@@ -27,7 +27,13 @@ Art. 12
 Ausfuhrbeitragsansätze
 
 Die Ausfuhrbeitragsansätze für folgende landwirtschaftliche Grundstoffe betragen:
-Zolltarifnummera
+Zolltarifnummer
+
+Ansatz je 100 kg
+Eigengewicht
+Fr.
+
+Zolltarifnummer
 
 Ansatz je 100 kg
 Eigengewicht
@@ -38,9 +44,20 @@ ex
 2010/2090
 3020
 
-20.70
-31.30b
-277.20b
+21.30
+31.50a
+279.—a
+
+0408.1110/1190
+1910/1990
+9110/9190
+ex
+9910/9990
+
+215.15
+82.95c
+156.73
+43.23
 
 ex 0402.1000
 ex
@@ -54,50 +71,33 @@ ex
 ex
 9110/9910
 
-361.70
-438.—
-417.60c
-720.60
-151.60
-144.50c
-
-Zolltarifnummer
-
-Ansatz je 100 kg
-Eigengewicht
-Fr.
-
-0408.1110/1190
-1910/1990
-9110/9190
-ex
-9910/9990
-
-215.15
-82.95d
-156.73
-43.23
+367.90
+444.20
+437.30b
+729.60
+153.80
+151.40b
 
 1101.0029
 
-98.40
+94.70
 
 1102.1029
 
-98.40
+94.70
 
 1103.1199
 1919
 
-98.40
-98.40
+94.70
+94.70
 
 ex 1104.1919
 ex
 2919
 
-98.40
-98.40
+94.70
+94.70
 
 ex
 
@@ -107,37 +107,36 @@ ex
 1091/1099
 ex
 9010/9090
+
 a
+
 b
-
 c
-d
 
-1083.—
-748.— b
-780.80
+1094.20
+755.20a
+794.40
 
-SR 632.10 Anhang
 Zur Herstellung von Speiseeis:
 ex 0401.2010/2090
 ex 0401.3020
 ex 0405.1091/1099
 Bei Importverzicht
 Zur Herstellung von Mayonnaise, Salatsaucen oder ähnlichen Produkten
-im Sinne der Art. 114–117 der Lebensmittelverordnung
+im Sinne der Art. 114–117 der Lebensmittelverordnung (RS 817.02).
 
 Ansatz
-–––.—
-–––.—
-578.—
+—.—
+—.—
+585.20
 1.05
 
 AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 19. Febr. 2002 (AS 2002 340). Bereinigt
-gemäss Ziff. I der V des EFD vom 13. März 2002 (AS 2002 418).
+Fassung gemäss Ziff. I der V des EFD vom 22. Mai 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1477).
 
 1
 
@@ -145,26 +144,31 @@ gemäss Ziff. I der V des EFD vom 13. März 2002 (AS 2002 418).
 
 Schweizerischer Zolltarif
 
-Zolltarifnummera
+Zolltarifnummer
+
+ex
+ex
+
+d
+e
+f
+g
 
 Ansatz je 100 kg
 Eigengewicht
 Fr.
 
-ex 1104 3089
-ex
 3089
-
-91.80e
-63.10f
-
+3089
 1701.1100
 1200
 9999
 
-40.40g
-40.40g
-40.20g
+91.30d
+62.90e
+40.40f
+40.40f
+40.20f
 
 1702.1100/1900
 1100/1900
@@ -177,22 +181,16 @@ ex
 3048
 4019
 
-14.65g
-15.95g,h
-18.89g
+14.65f
+15.95f, g
+18.89f
 —.—
-15.40g
-40.40g
-18.89g
-27.01g
-11.—g
-40.40g
-
-a
-e
-f
-g
-h
+15.40f
+40.40f
+18.89f
+27.01f
+11.—f
+40.40f
 
 Zolltarifnummer
 
@@ -211,28 +209,27 @@ Fr.
 9032
 9039
 
-53.55g
-27.01g
-18.89g
-53.55g
-11.—g
-40.40g
-18.89g
-53.55g
-27.01g
-11.—g
+53.55f
+27.01f
+18.89f
+53.55f
+11.—f
+40.40f
+18.89f
+53.55f
+27.01f
+11.—f
 
 1703.1010
 1090
 9010
 9099
 
-53.55g
-10.50g
-53.55g
-10.50g
+53.55f
+10.50f
+53.55f
+10.50f
 
-SR 632.10 Anhang
 Für Waren der Tarif-Nr. 1904.10
 Für andere Waren der Kap. 15–22
 Für Waren, die zu einem reduzierten Zollansatz eingeführt worden sind, gilt der reduzierte
