@@ -1,0 +1,223 @@
+---
+jurisdiction: "AG"
+number: "997.100"
+title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
+lang: "de"
+version: "1981-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.100/versions/793/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1115"
+format: "lexwork"
+---
+
+997.100
+
+Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt
+
+Vom 07.05.1980 (Stand 01.04.1981)
+
+Der Grosse Rat des Kantons Aargau,
+
+gestützt auf Art. 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^1] sowie die Art. 25, 77 Abs. 3 und 96 Abs. 1 der Staatsverfassung[^2],
+
+beschliesst:
+
+###### § 1 Inhalt
+
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Binnenschifffahrt, die Beschränkungen der Schifffahrt sowie die Besteuerung der Schiffe.
+
+<sup>2</sup> Für die Benutzung der öffentlichen Gewässer durch Schiffe, insbesondere für das Stationieren, sowie für die Erstellung und den Unterhalt von Anlagen für das Stationieren von Schiffen gelten das Gesetz über die Nutzung und den Schutz der öffentlichen Gewässer vom 22. März 1954[^3] sowie das Baugesetz vom 2. Februar 1971[^4].
+
+###### § 2 Wassern und Anlegen
+
+<sup>1</sup> Schiffe dürfen nur dort ins Wasser gesetzt werden oder anlegen, wo die Ufer sowie die Pflanzen- und Tierwelt nicht beeinträchtigt werden.
+
+###### § 3 Immatrikulation
+
+<sup>1</sup> Für die Immatrikulation eines Schiffes auf einem bestimmten öffentlichen Gewässer ist der Nachweis eines bewilligten Standplatzes auf oder an diesem Gewässer erforderlich.
+
+<sup>2</sup> Schiffe ohne Standplatz auf oder an einem öffentlichen Gewässer werden als Wanderboote immatrikuliert.
+
+###### § 4 Allgemeine Zulassungsbeschränkungen
+
+<sup>1</sup> Nicht zum Verkehr zugelassen werden:
+
+- a) Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie;
+- b) Amphibienfahrzeuge, Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper;
+- c) bewegliche Flosse
+
+<sup>2</sup> Der Regierungsrat regelt die Ausnahmen insbesondere für Güterschiffe, Schiffe der öffentlichen Dienste, Strand- und Flussflosse ohne Aufbauten, schwimmende Geräte für Arbeiten auf dem Wasser, Weidlinge sowie die Zulassung von Schiffen mit bisher in der Kleinschifffahrt nicht üblichen oder neuen Antriebsanlagen oder Bauarten.
+
+###### § 5 Zulassung auf dem Hallwilersee
+
+<sup>1</sup> Auf dem Hallwilersee ist die Zahl der Schiffe mit Verbrennungsmotoren und der Segelschiffe begrenzt.
+
+<sup>2</sup> Es werden zugelassen:
+
+- a) Schiffe mit Standplatz auf oder am See:
+  -  480 Schiffe mit Verbrennungsmotoren,
+  -  720 Segelschiffe;
+- b) Schiffe ohne Standplatz auf oder am See: 80 in der Schweiz immatrikulierte Segelschiffe ohne Verbrennungsmotoren;
+- c) Segelschiffe ohne Standplatz auf oder am See und ohne Verbrennungsmotoren für Segelregatten; der Regierungsrat kann die Zulassung beschränken;
+- d) Schiffe der Bootsbauer und der gewerbemässigen Händler, die einen Kollektiv-Ausweis besitzen;
+- e) Schiffe der Berufsfischer sowie Schiffe für Forschungszwecke und für öffentliche Dienste.
+
+<sup>3</sup> Der Regierungsrat kann die Zahl der Ruderboote und der Schiffe mit elektrischem Antrieb beschränken. Er kann die Zahl der Segelschiffe erhöhen und die Kontingente neu festlegen, wenn die Zahl der Schiffe mit Verbrennungsmotoren abnimmt.
+
+<sup>4</sup> Als Standplatznachweis gilt auch der Standort eines Schiffes in einer Ufergemeinde, sofern der Halter dort seinen Wohnsitz hat.
+
+<sup>5</sup> Für die Erteilung der Bewilligung ist die Reihenfolge der Anmeldung massgebend. Die Gültigkeitsdauer der Zulassungsbewilligung für Schiffe ohne Standplatz beträgt in der Regel drei Monate. Der Regierungsrat regelt das Zulassungsverfahren.
+
+###### § 6 Fahren mit Wasserski
+
+<sup>1</sup> Das Fahren mit Wasserski ist untersagt. Der Regierungsrat regelt die Ausnahmen.
+
+###### § 7 Verkehrsbeschränkungen auf dem Hallwilersee
+
+<sup>1</sup> Auf dem Hallwilersee dürfen Schiffe mit Verbrennungsmotoren vom Sonnenuntergang bis Sonnenaufgang nicht verkehren. Der Regierungsrat regelt die Ausnahmen für die Berufsfischer.
+
+<sup>2</sup> Die Höchstgeschwindigkeit für Motorboote beträgt in der Uferzone von 300 m 10 km/h und ausserhalb dieser Zone 20 km/h.
+
+###### § 8 Rettungspflicht, Rettungsdienst
+
+<sup>1</sup> Sind auf einem Gewässer Menschen in Gefahr oder verletzt, so hat auch jeder unbeteiligte Schiffsführer zu helfen, soweit es zumutbar ist und das eigene Schiff nicht gefährdet wird.
+
+<sup>2</sup> Der Regierungsrat regelt die Organisation des Rettungsdienstes auf dem Hallwilersee mit den Ufergemeinden und geeigneten privaten Institutionen.
+
+<sup>3</sup> Zur Deckung der Kosten des Rettungsdienstes kann der Regierungsrat für Schiffe mit Standort auf oder am Hallwilersee Kostenbeiträge erheben.
+
+###### § 9 Übrige Beschränkungen
+
+<sup>1</sup> Soweit es der Ufer-, Landschafts- oder Immissionsschutz oder die Sicherheit des Wasserverkehrs erfordern, erlässt der Regierungsrat Verkehrs- oder Zulassungsbeschränkungen.
+
+<sup>2</sup> Er kann zu diesem Zwecke
+
+- a) Kleinseen, Seegebiete und Flussstrecken bezeichnen, die mit immatrikulierten Schiffen nicht befahren werden dürfen;
+- b) die Zulassung von kennzeichnungs- und immatrikulationspflichtigen Schiffen auf Flussstrecken und Stauseen ausschliessen oder beschränken;
+- c) den Verkehr mit nicht kennzeichnungspflichtigen Schiffen, wie Paddelbooten, Kajaks, Windsurfern, Strand- und ähnlichen kleinen Vergnügungsbooten, beschränken;
+- d) Höchstgeschwindigkeiten für Motorboote festlegen;
+- e) die Anzahl der nautischen Veranstaltungen beschränken.
+
+###### § 10 Fahr- und Segelschulen
+
+<sup>1</sup> Für den gewerbsmässigen Betrieb von Fahr- und Segelschulen jeder Art bedarf es einer Bewilligung. Der Regierungsrat legt die Anforderungen fest.
+
+###### § 11 Kleinschifffahrt auf dem Rhein
+
+<sup>1</sup> Der Regierungsrat erlässt zu den internationalen Vereinbarungen über den Rhein ergänzende oder abweichende Vorschriften für die Kleinschifffahrt, soweit nicht der Bundesrat zuständig ist.
+
+###### § 12 Interkantonale Vereinbarungen
+
+<sup>1</sup> Der Regierungsrat ist zum Abschluss von interkantonalen Vereinbarungen über die Schifffahrt ermächtigt.
+
+###### § 13 Steuerpflicht
+
+<sup>1</sup> Die Halter von Schiffen mit Standort im Kanton haben eine Steuer zu entrichten.
+
+###### § 14 Ausnahmen
+
+<sup>1</sup> Von der Steuer sind befreit:
+
+- a) Schiffe des Bundes,
+- b) auf Grund einer eidgenössischen Konzession betriebene Schiffe,
+- c) in der internationalen Rheinschifffahrt verwendete Schiffe,
+- d) Ruderboote,
+- e) nicht kennzeichnungs- und immatrikulationspflichtige Schiffe, wie Paddelboote, Kajaks, Windsurfer, Strand- und ähnliche kleine Vergnügungsboote.
+
+###### § 15 Steuertarif
+
+<sup>1</sup> Die jährliche Steuer beträgt:
+
+- a) für Motorschiffe:
+  -  Grundtarif
+  -  Zuschlag je kW-Motorenleistung
+- b) für Segelschiffe:
+  -  bis 5 m Länge
+  -  bis 6 m Länge
+  -  bis 7 m Länge
+  -  bis 8 m Länge
+  -  bis 9 m Länge
+  -  über 9 m Länge
+  -  Zuschlag je kW-Motorenleistung
+- c) für Güterschiffe, je Tonne Nutzlast
+- d) für Schiffe mit Kollektiv-Schiffsausweisen
+
+<sup>2</sup> Für Schiffe mit Elektromotoren sind keine Zuschläge für die Motorenleistung zu entrichten.
+
+<sup>3</sup> Für Schiffe ohne Standplatz auf oder an einem öffentlichen Gewässer, ausgenommen die Schiffe mit Standplatz in einer Ufergemeinde des Hallwilersees, ist die Hälfte des Ansatzes zu entrichten.
+
+###### § 16 Steuerperiode
+
+<sup>1</sup> Die Steuerperiode ist das Kalenderjahr.
+
+<sup>2</sup> Die Hälfte der Verkehrssteuer wird geschuldet, wenn die Inverkehrsetzung nach dem 31. Juli oder die Ausserverkehrsetzung vor dem 1. August erfolgt.
+
+###### § 17 Ergänzende Vorschriften für den Steuerbezug
+
+<sup>1</sup> Der Regierungsrat erlässt ergänzende Vorschriften, namentlich über die Berechnungsgrundlagen, die Ermässigung, den Bezug, die Fälligkeit, die Verrechnung und Rückerstattung sowie die Verwirkung.
+
+###### § 18 Hafengebühren
+
+<sup>1</sup> Die Gebühren für den Betrieb von Hafen- und Umschlagsanlagen setzt der Regierungsrat fest. Bemessungsgrundlage ist das Gewicht der Umschlagsgüter. Der Ansatz pro Tonne darf Fr. 10.– nicht übersteigen.
+
+###### § 19 Inkraftsetzung und Vollzug
+
+<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt und ist in der Gesetzessammlung zu publizieren. Der Regierungsrat erlässt die Ausführungsbestimmungen und setzt die Verwaltungs- und Prüfungsgebühren fest.
+
+###### § 20 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es sind aufgehoben:
+
+- a) § 96 Abs. 2 des Baugesetzes vom 2. Februar 1971[^5],
+- b) das Dekret über die Schiffahrt auf den öffentlichen Gewässern des Kantons vom 16. Januar 1973[^6],
+- c) die Verordnung vom 30. April 1973 zum Dekret über die Schiffahrt auf den öffentlichen Gewässern des Kantons[^7],
+- d) die interkantonale Verordnung über die Kleinschiffahrt auf der Rheinstrecke Rheinfelden–Basel vom 8. Dezember 1969, 26. Februar und 24. März 1970[^8],
+- e) das Dekret über die Schiffahrt für die Rheinstrecke von Rheinfelden bis zur zürcherischen Kantonsgrenze vom 31. Oktober 1972[^9],
+- f) das Dekret über das Wasserskifahren unterhalb Rheinfelden vom 23. November 1977[^10].
+
+###### § 21 Übergangsrecht
+
+<sup>1</sup> Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes immatrikulierten Schiffe werden die Steuern erstmals nach Ablauf der nach altem Recht erteilten Betriebsbewilligungen erhoben. Nach altem Recht bezahlte Gebühren werden nicht zurückerstattet.
+
+<sup>2</sup> Allen im Zeitpunkt des Inkrafttretens dieses Gesetzes auf dem Hallwilersee immatrikulierten Schiffen wird die Zulassungsbewilligung gemäss § 5 erteilt.
+
+<sup>3</sup> Die zur Immatrikulation auf dem Hallwilersee angemeldeten Schiffe werden am Tage nach dem Inkrafttreten dieses Gesetzes gemäss § 5 zugelassen. Reicht das Kontingent für die Berücksichtigungen aller Anmeldungen nicht aus, so entscheidet das Los. Das Los bestimmt auch die Reihenfolge der Eintragung der nicht berücksichtigten Halter in die Warteliste.
+
+Aarau, den 7. Mai 1980
+
+Präsident des Grossen Rates
+
+Müller
+
+Staatsschreiber
+
+Sieber
+
+*Angenommen in der Volksabstimmung vom 28. September 1980.*
+
+*Inkrafttreten: 1. April 1981*[^11]
+
+Bd. 10 S. 314
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 07.05.1980 | 01.04.1981 | Erlass | Erstfassung | Bd. 10 S. 314 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.05.1980 | 01.04.1981 | Erstfassung | Bd. 10 S. 314 |
+
+[^1]: SR 747.201
+[^2]: AGS Bd. 1 S. 1; denn genannten Bestimmungen entsprechen heute die §§ 45 und 117 Abs. 1 der Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
+[^3]: SAR 763.200
+[^4]: AGS Bd. 8 S. 125; heute: Gesetz über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993, in Kraft seit 1. April 1994 (SAR 713.100).
+[^5]: AGS Bd. 8 S. 125; aufgehoben (AGS Bd. 14 S. 365)
+[^6]: AGS Bd. 8 S. 545; Bd. 9 S. 112; Bd. 10 S. 135
+[^7]: AGS Bd. 8 S. 551
+[^8]: AGS Bd. 7 S. 416
+[^9]: AGS Bd. 8 S. 334
+[^10]: AGS Bd. 9 S. 464
+[^11]: RRB vom 26. Januar 1981 (AGS Bd. 10 S. 320).
