@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Ordinanza del 21 ottobre 1987 sul promovimento della ginnastica e dello sport (Ordinanza sul promovimento dello sport)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20050101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul promovimento della ginnastica e dello sport
 415.01
 
 (Ordinanza sul promovimento dello sport)1
-del 21 ottobre 1987 (Stato 23 novembre 2004)
+del 21 ottobre 1987 (Stato 25 gennaio 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 2 della legge federale del 17 marzo 19722
@@ -828,8 +828,7 @@ Art. 29
 attrezzature destinate alla formazione sportiva sempre che:
 a.
 
-le attrezzature rispondano a un bisogno d’importanza nazionale, sia
-nell’aspetto tecnico sia per quanto concerne la pianificazione e il funzionamento;
+le attrezzature rispondano a un bisogno d’importanza nazionale, sia nell’aspetto tecnico sia per quanto concerne la pianificazione e il funzionamento;
 
 b.
 
@@ -1037,66 +1036,84 @@ titolari e di rincalzo.
 
 dello sport. Può pubblicare manuali d’insegnamento e, in casi speciali, mettere allenatori a disposizione dello sport di punta nonché collaborare sul piano tecnico con i
 centri sportivi regionali.
-Art. 37
+Art. 3734
 
-Studi di diploma nello sport34
+Cicli di studi universitari professionali nel campo dello sport
 
-1 L’UFSPO (sez. SFSM) organizza, nel quadro del ciclo federale di studi universitari
+1 L’UFSPO offre per il tramite dell’unità organizzativa Scuola universitaria federale
 
-professionali, studi di diploma triennali per formare specialisti nei diversi settori
-dello sport. 35
-2 L’UFSPO (sez. SFSM) può rilasciare un brevetto di specializzazione in una disci-
+dello sport Macolin (SUFSM), cicli di studi universitari bachelor e master nel campo
+dello sport. Esso può collaborare a questo scopo con altre università.
+2 In ogni ciclo di studi sono proposti diversi moduli. Il numero di punti di credito
 
-plina sportiva specifica alle persone che:
+attribuiti per il superamento di ogni modulo è stabilito secondo il sistema ECTS
+(European Credit Transfer System). Un punto di credito ECTS corrisponde a un
+volume di studio pari a 25–30 ore. Sono segnatamente compresi in questo tempo
+indicativo i lavori preparatori, i colloqui nel quadro dei corsi, l’ulteriore elaborazione
+della materia e la preparazione degli esami.
+3 Il Dipartimento disciplina l’ammissione ai cicli di studi, i loro contenuti, le condi-
+
+zioni di ottenimento dei diplomi, la durata degli studi e le agevolazioni di ammissione e di studio per gli sportivi di élite riconosciuti. Esso è responsabile dell’accreditamento e può emanare direttive in merito.
+4 Agli studenti diplomati possono essere conferiti i seguenti titoli protetti:
+
 a.
 
-dispongono di un diploma di una federazione sportiva privata che le abilita
-ad esercitare un’attività di formazione nella disciplina in questione; e
-
-b. 36 hanno concluso almeno il primo anno degli studi di cui al capoverso 1 e hanno superato il primo esame propedeutico.37
-3 Il Dipartimento disciplina l’ammissione agli studi di diploma, il contenuto dell’in-
-
-segnamento e gli esami. 38
-4 Agli studenti della scuola universitaria professionale (SUP) che terminano con suc-
-
-cesso gli studi di diploma nello sport, sono conferiti i titoli protetti seguenti:
-a.
-
-maestro di sport SUP;
+«Bachelor of Science Scuola universitaria federale dello sport Macolin»;
 
 b.
 
-manager sportivo SUP.39
+«Master of Science Scuola universitaria federale dello sport Macolin»;
 
-5 Al titolo protetto è consentito aggiungere la menzione «diplomato». Il titolo può
-
-anche essere completato con l’indicazione della specializzazione.40
+5 Il titolo è completato con l’indicazione delle seguenti specializzazioni:
 
 33
 34
-35
-36
-37
-38
-39
-40
 
 16
 
+a.
+
+«in sport ed educazione» («in Sport and Education»);
+
+b.
+
+«in sport e promozione della salute» («in Sport and Health Promotion»);
+
+c.
+
+«in sport di competizione» («in Competitive Sports»);
+
+d.
+
+«in management dello sport» («in Sports Management»).
+
 Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Nuovo testo giusta il n. I dell’O del 18 ott. 1995 (RU 1995 4424).
-Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Introdotto dal n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Introdotto dal n. I dell’O del 13 mag. 1998 (RU 1998 1472).
+Nuovo testo giusta il n. I dell’O del 12 gen. 2005 (RU 2005 257).
 
 Promovimento dello sport
 
-Art. 38
-
 415.01
+
+6 L’attuale titolo di «maestro di sport SUP» rimane protetto. I «maestri di sport SUP»
+
+sono autorizzati ad avvalersi del titolo di «Bachelor of Science Scuola universitaria
+federale dello sport Macolin».
+Art. 37a35
+
+Brevetto di specializzazione
+
+L’UFSPO può rilasciare un brevetto di specializzazione in una determinata disciplina
+sportiva alle persone che:
+a.
+
+dispongono di un diploma di una federazione sportiva privata che le abilita a
+esercitare un’attività formativa nella disciplina in questione; e
+
+b.
+
+hanno ottenuto almeno 60 punti di credito nel ciclo di studi di bachelor.
+
+Art. 38
 
 Compiti di documentazione, di consulenza e di assistenza
 
@@ -1109,7 +1126,7 @@ Tasse e emolumenti
 Il Dipartimento emana un regolamento delle trasse e degli emolumenti per le prestazioni dell’UFSPO.
 
 Capitolo 8: Commissione federale dello sport
-Art. 4041
+Art. 4036
 
 Composizione, nomine e subordinazione
 
@@ -1117,33 +1134,26 @@ Composizione, nomine e subordinazione
 
 formazione, della ricerca, dell’AOS e delle federazioni sportive, dell’esercito come
 anche di altre personalità competenti.
-2 Il Dipartimento nomina il presidente e i membri della CFS. ...42
+2 Il Dipartimento nomina il presidente e i membri della CFS. ...37
 3 La CFS è direttamente subordinata al capo del Dipartimento.
 
 Art. 41
 
 Compiti quale organo tecnico
 
-1 La CFS43, in qualità di organo tecnico della Confederazione, assume i compiti
+1 La CFS38, in qualità di organo tecnico della Confederazione, assume i compiti
 
 seguenti:
 a.
 
+35
+36
+37
+38
+
 presta consulenza al Dipartimento in tutti i problemi fondamentali riguardanti la ginnastica e gli sport;
 
-b.
-
-segue l’evoluzione della ginnastica e degli sport in Svizzera e all’estero, partecipa ai lavori delle organizzazioni nazionali e internazionali specializzate e
-sostiene i congressi nazionali e internazionali indetti in Svizzera.
-
-2 La CFS svolge il suo compito consultivo per incarico del Dipartimento oppure
-
-secondo il proprio apprezzamento. Il Dipartimento la consulta prima di ogni decisione importante.
-
-41
-42
-43
-
+Introdotto dal n. I dell’O del 12 gen. 2005 (RU 2005 257).
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3018).
 Per. abrogato dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
@@ -1153,27 +1163,35 @@ Nuova denominazione giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° 
 17
 
 415.01
-Art. 4244
+b.
 
 Ginnastica e sport
 
+segue l’evoluzione della ginnastica e degli sport in Svizzera e all’estero, partecipa ai lavori delle organizzazioni nazionali e internazionali specializzate e
+sostiene i congressi nazionali e internazionali indetti in Svizzera.
+
+2 La CFS svolge il suo compito consultivo per incarico del Dipartimento oppure
+
+secondo il proprio apprezzamento. Il Dipartimento la consulta prima di ogni decisione importante.
+Art. 4239
+
 Compiti della CFS quale organo di sorveglianza della Divisione
 SFSM e della Scuola universitaria professionale federale dello
-sport45
+sport40
 
 1 La CFS esercita la sorveglianza sulla Divisione SFSM, segnatamente per quanto
 
-riguarda la Scuola universitaria professionale federale dello sport.46 Effettua presso
+riguarda la Scuola universitaria professionale federale dello sport.41 Effettua presso
 quest’ultima visite periodiche e si fa informare sulle pratiche importanti.
 2 La CFS deve essere consultata per le questioni fondamentali riguardanti l’organiz-
 
-zazione e gli incarichi e presenta un resoconto al Dipartimento.47
-Art. 4348
+zazione e gli incarichi e presenta un resoconto al Dipartimento.42
+Art. 4343
 
 Sorveglianza su G+S
 
 1 La CFS si accerta del buon andamento di G+S.
-2 Essa nomina un delegato che fa regolarmente rapporto alla Commissione.49
+2 Essa nomina un delegato che fa regolarmente rapporto alla Commissione.44
 
 Art. 44
 
@@ -1181,38 +1199,26 @@ Alta vigilanza esercitata in materia di formazione d’insegnanti
 d’educazione fisica
 
 La CFS coordina e sorveglia la formazione degli insegnanti d’educazione fisica
-giusta l’ordinanza del 21 ottobre 198750 sulla preparazione dei maestri di ginnastica
+giusta l’ordinanza del 21 ottobre 198745 sulla preparazione dei maestri di ginnastica
 e di sport nelle università.
-Art. 4551
+Art. 4546
 
 Alta vigilanza sull’educazione fisica nelle scuole professionali
 
 1 Unitamente all’Ufficio federale della formazione professionale e della tecnologia,
 
 la CFS esercita l’alta vigilanza sull’educazione fisica nelle scuole professionali.
-2 A tale scopo, la CFS può nominare un delegato che le fa regolarmente rapporto.52
+2 A tale scopo, la CFS può nominare un delegato che le fa regolarmente rapporto.47
 
-Art. 46
-
-Compiti riguardanti l’educazione fisica nella scuola elementare
-e media
-
-1 La CFS pubblica documenti didattici e organizza periodicamente la CRCEFS.53
-2 Coordina
-
-la formazione degli insegnanti incaricati dell’educazione fisica nelle
-scuole elementari.
-
+39
+40
+41
+42
+43
 44
 45
 46
 47
-48
-49
-50
-51
-52
-53
 
 18
 
@@ -1227,12 +1233,21 @@ Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 RS 415.023
 Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3018).
 
 Promovimento dello sport
 
+Art. 46
+
 415.01
+
+Compiti riguardanti l’educazione fisica nella scuola elementare
+e media
+
+1 La CFS pubblica documenti didattici e organizza periodicamente la CRCEFS.48
+2 Coordina
+
+la formazione degli insegnanti incaricati dell’educazione fisica nelle
+scuole elementari.
 
 3 Sorveglia
 
@@ -1245,7 +1260,7 @@ Coordinamento della ricerca scientifica in materia di sport
 
 La CFS coordina la ricerca scientifica in materia di sport e collabora specialmente
 con la Conferenza universitaria svizzera.
-Art. 4854
+Art. 4849
 
 Organizzazione
 
@@ -1273,54 +1288,58 @@ davanti al Dipartimento entro 30 giorni dalla notifica.
 
 come anche contro disposizioni cantonali di ultima istanza sono applicate le disposizioni generali sulla giurisdizione federale amministrativa.
 
+48
+49
+
+Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
+(RU 1996 3018).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
+
+19
+
+415.01
+
+Ginnastica e sport
+
 Capitolo 10: Disposizioni finali
 Art. 50
 
 Abrogazione del diritto anteriore
 
 Sono abrogate:
-
-54
-55
-56
-57
-
 1.
 
-l’ordinanza del 26 giugno 197255 concernente la legge federale che promuove la ginnastica e lo sport;
+l’ordinanza del 26 giugno 197250 concernente la legge federale che promuove la ginnastica e lo sport;
 
 2.
 
-l’ordinanza del DMF del 21 dicembre 197256 concernente l’educazione fisica
+l’ordinanza del DMF del 21 dicembre 197251 concernente l’educazione fisica
 nella scuola;
 
 3.
 
-l’ordinanza del 20 dicembre 197257 sui sussidi alle attrezzature per l’educazione sportiva;
+l’ordinanza del 20 dicembre 197252 sui sussidi alle attrezzature per l’educazione sportiva;
 
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
-[RU 1972 1181, 1976 1403 art. 18, 1977 2273 n. I 51, 1983 1055 art. 3 lett. a]
-[RU 1973 323, 1978 38, 1983 1055 art. 15 cpv. 2 lett. a]
-[RU 1973 185, 1977 2273 n. I 52, 1983 1055 art. 3 lett. b]
-
-19
-
-415.01
 4.
+
+l’ordinanza del DMF del 27 febbraio 197353 concernente le domande di sussidi per gli impianti di ginnastica e sport.
 
 Art. 51
 
-Ginnastica e sport
-
-l’ordinanza del DMF del 27 febbraio 197358 concernente le domande di sussidi per gli impianti di ginnastica e sport.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1988.
 
-58
+50
+51
+52
+53
 
 20
 
+[RU 1972 1181, 1976 1403 art. 18, 1977 2273 n. I 51, 1983 1055 art. 3 lett. a]
+[RU 1973 323, 1978 38, 1983 1055 art. 15 cpv. 2 lett. a]
+[RU 1973 185, 1977 2273 n. I 52, 1983 1055 art. 3 lett. b]
 [RU 1976 505, 1978 39, 1983 1055 art. 15 cpv. 2 lett. f]
 
 70.00
@@ -1448,7 +1467,7 @@ CA/CS
 
 21
 
-Allegato 159
+Allegato 154
 (Art. 23b–23e)
 
 Introdotto dall’O del 6 nov. 2002 (RU 2002 4003). Nuovo testo giusta il n. II dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4593).
@@ -1457,7 +1476,7 @@ massimo
 
 Giorno di campo
 
-59
+54
 
 Categoria
 massimo
@@ -1942,13 +1961,13 @@ CA
 
 Promovimento dello sport
 
-Allegato 260
+Allegato 255
 (Art. 23f)
 
 Indennità per guide alpine patentate titolari
 di un riconoscimento G+S
 
-60
+55
 
 1.
 
@@ -1970,7 +1989,7 @@ Introdotto dall’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4003).
 
 Ginnastica e sport
 
-Allegato 361
+Allegato 356
 (Art. 23h)
 
 Indennità per la formazione dei quadri
@@ -2010,7 +2029,7 @@ I partecipanti hanno diritto:
 
 2.2
 
-61
+56
 
 26
 
@@ -2076,12 +2095,12 @@ direzione e del personale del corso con i mezzi di trasporto pubblici.
 
 Ginnastica e sport
 
-Allegato 462
+Allegato 457
 (Art. 23i)
 
 Indennità per le commissioni consultive
 
-62
+57
 
 28
 
@@ -2109,7 +2128,7 @@ Introdotto dall’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4003).
 
 Promovimento dello sport
 
-Allegato 563
+Allegato 558
 (Art. 23j)
 
 Indennità forfettaria per le federazioni
@@ -2122,7 +2141,7 @@ franchi
 
 2.
 
-63
+58
 
 a.
 
