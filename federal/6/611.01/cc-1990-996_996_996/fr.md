@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/996_996_996"
 title: "Ordonnance du 11 juin 1990 sur les finances de la Confédération (OFC)"
 short: "OFC"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000101-fr-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ sur les finances de la Confédération
 611.01
 
 (OFC)
-du 11 juin 1990 (Etat le 1er février 2000)
+
+du 11 juin 1990 (Etat le 16 mai 2000)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 6 octobre 1989 1 sur les finances de la Confédération (LFC),
+vu la loi fédérale du 6 octobre 19891 sur les finances de la Confédération (LFC),
 arrête:
 
 Chapitre premier: Principes régissant la tenue des comptes
@@ -59,8 +60,8 @@ Spécialité
 que du plan comptable et, lorsque cela paraît indiqué, par mesure et selon leur affectation. L’Administration des finances peut accorder des dérogations dans les cas
 d’espèce.
 2 Les crédits ouverts ne peuvent être affectés qu’aux dépenses pour lesquelles ils ont
-
 été votés.
+
 RO 1990 996
 1
 RS 611.0
@@ -104,7 +105,7 @@ excéder le montant maximum fixé dans les instructions de l’Administration de
 Chapitre 2: Compte d’Etat
 Section 1: Plan comptable général
 Art. 6
-(art. 39, 2 e al. LFC)
+(art. 39, 2e al. LFC)
 La structure du plan comptable (plan comptable général) se conforme dans les grandes lignes à l’aperçu général annexé à la présente ordonnance. L’Administration des
 finances en fixe les détails selon les impératifs de la gestion financière.
 
@@ -139,7 +140,6 @@ Recettes
 
 vier au crédit du compte ancien.
 2 L’Administration des finances édicte, en accord avec le Contrôle des finances, les
-
 instructions régissant la comptabilisation des différents groupes de recettes.
 3 Le remboursement de dépenses faites durant des exercices antérieurs est compta-
 
@@ -152,14 +152,11 @@ Art. 9
 Inventaires
 
 1 Il est tenu un inventaire matériel et un inventaire comptable.
-2 L’inventaire matériel est la liste de tous les biens meubles et immeubles apparte-
-
-nant à la Confédération.
-3 L’inventaire comptable enregistre la valeur
-
-des immeubles, des réserves et des
+2 L’inventaire matériel est la liste de tous les biens meubles et immeubles appartenant à la Confédération.
+3 L’inventaire comptable enregistre la valeur des immeubles, des réserves et des
 stocks à la date de clôture du bilan. Il n’est pas tenu d’inventaire comptable des
 biens meubles capitalisés.
+
 Art. 10
 
 Biens meubles et immeubles
@@ -215,8 +212,8 @@ Gestion financière
 nent tous un inventaire des biens meubles. En règle générale, il n’est pas tenu d’inventaire des biens meubles de peu de valeur. Les unités administratives contrôlent
 les stocks et consignent les lieux où ils sont entreposés. L’Administration des finances édicte les instructions requises à cet effet.
 3 L’Office fédéral des constructions et de la logistique4 tient l’inventaire centralisé
-
 des ordinateurs et autres matériels de bureautique, programmes compris.
+
 Art. 12
 
 Evaluation du patrimoine financier
@@ -246,10 +243,8 @@ penses d’investissements, sans les contributions à des investissements, de la
 d’autre part, de l’inscription au passif des recettes d’investissements ainsi que de la
 diminution, par des amortissements et des réévaluations, de la valeur des immobilisations.
 2 L’amortissement annuel direct opéré sur la valeur résiduelle des immeubles s’élève
-
 à 5 pour cent. Les terrains ne sont pas amortis.
 3 L’amortissement annuel direct opéré sur la valeur résiduelle des biens meubles, des
-
 équipements, des véhicules et des outillages s’élève à 25 pour cent.
 4 Les stocks et les réserves ne sont pas amortis en règle générale. L’Administration
 
@@ -279,7 +274,7 @@ Section 4: Libéralités
 Art. 14
 1 Le Département fédéral des finances accepte ou refuse les libéralités (successions,
 
-legs ou donations) assorties de conditions strictes ou de lourdes charges. 6
+legs ou donations) assorties de conditions strictes ou de lourdes charges.6
 2 Pour les libéralités qui ne ressortissent pas au Département fédéral des finances ou
 
 qui sont réglées par une autre loi, la décision appartient:7
@@ -291,7 +286,6 @@ services qui lui sont subordonnés.
 
 3 ...9
 4 Lorsqu’il s’agit d’une libéralité pure et simple ou que l’affectation prévue ne peut
-
 plus être réalisée, l’organe compétent statue sur l’utilisation des fonds.
 
 Chapitre 3: Budget
@@ -338,7 +332,7 @@ Gestion financière
 
 Evaluation et justification des crédits sollicités
 et des recettes budgétées
-(art. 16, 1 er al., LFC)
+(art. 16, 1er al., LFC)
 
 En matière de crédits de paiement et d’engagement ainsi que de recettes, l’unité administrative est tenue:
 a.
@@ -365,7 +359,7 @@ de crédit.
 Art. 17
 
 Examen des demandes budgétaires
-(art. 34, 2 e al., LFC)
+(art. 34, 2e al., LFC)
 
 1 L’Administration des finances examine les demandes budgétaires des unités admi-
 
@@ -381,20 +375,19 @@ possible avant l’élaboration du projet de message.
 Art. 18
 
 Bases légales et blocage de crédits votés
-(art. 16, 2 e al. LFC)
+(art. 16, 2e al. LFC)
 
 1 L’établissement du projet de budget est régi par les bases légales en vigueur au
-
 moment de son adoption par le Conseil fédéral.
 2 Les dépenses destinées à de nouveaux projets encore dépourvus de base légale,
-
 mais dont on peut d’ores et déjà déterminer l’incidence financière sur l’exercice
 budgétaire, sont également portées au budget. Les crédits demeurent toutefois bloqués jusqu’à l’entrée en vigueur de la base légale. Ils feront l’objet d’un relevé ad
 hoc inséré dans le message sur le budget.
+
 Art. 19
 
 Prestations entre unités administratives
-(art. 15, 3 e al., LFC)
+(art. 15, 3e al., LFC)
 
 L’Administration des finances peut autoriser des exceptions à l’interdiction de payer
 les prestations entre unités administratives. Elle en informe le Contrôle des finances.
@@ -409,7 +402,7 @@ Section 2: Crédits de paiement
 Art. 20
 
 Crédit de paiement et crédit budgétaire
-(art. 15, 1 er al., LFC)
+(art. 15, 1er al., LFC)
 
 1 Le crédit de paiement autorise l’unité administrative à effectuer durant l’exercice
 budgétaire, à la charge d’un article donné, des paiements aux fins indiquées et jusqu’à concurrence du montant voté.
@@ -428,17 +421,19 @@ vote du budget.
 à la session d’été (premier supplément) ou à la session d’hiver (second supplément).
 Les dépassements de crédits au sens de l’article 23 sont réservés.
 3 Avec l’assentiment de la Délégation des finances, le Conseil fédéral autorise les
-
 paiements urgents (crédit provisoire ordinaire). Exceptionnellement et en cas d’extrême urgence, il peut statuer sans en référer (crédit provisoire urgent).
+
 Art. 22
 
 Report de crédits
-(art. 17, 2 e al., LFC)
+(art. 17, 2e al., LFC)
 
-1 Les crédits reportés sont soumis aux Chambres fédérales à la faveur des suppléments budgétaires. Ils peuvent faire l’objet, au besoin, de crédits provisoires.
+1 Les crédits reportés sont soumis aux Chambres fédérales à la faveur des supplé-
+
+ments budgétaires. Ils peuvent faire l’objet, au besoin, de crédits provisoires.
 2 Si la rallonge nécessaire est supérieure au solde non utilisé de l’exercice précédent,
-il y a lieu de solliciter un crédit supplémentaire pour la totalité du montant.
 
+il y a lieu de solliciter un crédit supplémentaire pour la totalité du montant.
 Art. 23
 
 Dépassement de crédits
@@ -448,8 +443,8 @@ Dépassement de crédits
 ter, en cas d’impérieuse nécessité, postérieurement à l’adoption du message sur le
 second supplément budgétaire.
 2 Ils sont soumis à l’approbation ultérieure des Chambres fédérales en même temps
-
 que le compte d’Etat.
+
 Art. 24
 
 Procédure applicable aux crédits supplémentaires, aux reports de
@@ -461,16 +456,15 @@ crédits et aux dépassements de crédits
 crédit budgétaire ne suffit pas à financer une dépense inéluctable,
 l’unité administrative sollicite sans tarder un crédit supplémentaire, un report de
 crédit ou un dépassement de crédit.
+2 Il n’est ouvert de crédits provisoires ordinaires que si le paiement ne peut attendre
 
-7
+jusqu’au vote des crédits supplémentaires. Il n’est ouvert de crédits provisoires ur7
 
 611.01
 
 Gestion financière
 
-2 Il n’est ouvert de crédits provisoires ordinaires que si le paiement ne peut attendre
-
-jusqu’au vote des crédits supplémentaires. Il n’est ouvert de crédits provisoires urgents que si le paiement ne peut attendre l’agrément de la Délégation des finances.
+gents que si le paiement ne peut attendre l’agrément de la Délégation des finances.
 L’urgence doit être dûment justifiée dans la requête.
 3 Le crédit sera dûment justifié dans la requête qui fera en outre état des principales
 
@@ -500,7 +494,6 @@ Crédits budgétaires et paiements de biens meubles
 
 taire dépasse 100 000 francs figurent en règle générale dans les dépenses d’investissements.10 L’Administration des finances peut, d’entente avec le Contrôle des finances, édicter des dérogations quant aux limites des investissements engages pour certaines dépenses.
 2 Les paiements doivent être comptabilisés indépendamment du prix unitaire des
-
 biens, au débit de l’article pour lequel les fonds ont été accordés.
 
 Chapitre 4: Planification financière
@@ -511,10 +504,6 @@ Art. 27
 Compétences et procédure
 
 1 Le Conseil fédéral définit les principes présidant:
-
-10
-
-8
 
 a.
 
@@ -527,6 +516,14 @@ A la révision de la planification financière durant la législature;
 c.
 
 A l’établissement des perspectives budgétaires afférentes aux années subséquentes.
+
+2 Les unités administratives évaluent les recettes et les dépenses consécutives à la
+
+planification des tâches qui sont les leurs.
+10
+
+8
+
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204). Voir aussi la disp.
 fin. de cette modification à la fin de la présente ordonnance.
 
@@ -534,14 +531,11 @@ fin. de cette modification à la fin de la présente ordonnance.
 
 Ordonnance
 
-2 Les unités administratives évaluent les recettes et les dépenses consécutives à la
-
-planification des tâches qui sont les leurs.
 3 L’Administration des finances examine les requêtes des unités administratives sous
-
 l’angle des principes définis dans la loi et des directives régissant la planification financière. Elle n’apportera des correctifs d’une certaine importance qu’avec l’accord
 de l’unité administrative concernée. Lorsque l’Administration des finances et l’unité
 administrative ne parviennent pas à s’entendre, c’est au Conseil fédéral qu’il appartient de trancher.
+
 Art. 28
 
 Coordination avec les Grandes lignes de la politique
@@ -558,12 +552,9 @@ Définitions
 (art. 25 et 31 LFC)
 
 1 Le crédit d’engagement autorise à engager, pour un projet unique ou un groupe de
-
 projets similaires, des dépenses jusqu’à concurrence du plafond voté.
 2 Le crédit additionnel complète un crédit d’engagement jugé insuffisant.
-3 Le crédit d’ouvrage est un crédit d’engagement destiné à des projets de construc-
-
-tion, des achats de biens-fonds ou des acquisitions de matériel bien définis.
+3 Le crédit d’ouvrage est un crédit d’engagement destiné à des projets de construction, des achats de biens-fonds ou des acquisitions de matériel bien définis.
 4 Le crédit de programme est un crédit d’engagement qui peut prendre la forme d’un
 
 crédit d’ensemble ou d’un crédit-cadre.
@@ -571,6 +562,7 @@ crédit d’ensemble ou d’un crédit-cadre.
 
 lement.
 6 Le transfert de crédit est le pouvoir conféré expressément au Conseil fédéral, en
+
 vertu d’un arrêté fédéral, de modifier quelque peu la répartition des crédits d’engagement à l’intérieur d’un crédit d’ensemble.
 7 Le crédit-cadre est un crédit d’engagement assorti d’un pouvoir de délégation; le
 
@@ -578,7 +570,6 @@ Conseil fédéral ou l’unité administrative peut, dans les limites des object
 par le Parlement, libérer des crédit d’engagement opérationnels jusqu’à concurrence
 du crédit-cadre voté.
 8 Le crédit annuel d’engagement est l’autorisation donnée par la voie du budget
-
 d’accorder pendant l’exercice budgétaire certaines prestations financière jusqu’à
 concurrence du crédit voté.
 
@@ -604,9 +595,9 @@ destinés à l’acquisition de biens-fonds ou à des constructions12, et par l�
 du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la
 Confédération13.14
 2 A défaut de dispositions en la matière, l’Administration des finances détermine,
-
 après avoir entendu l’unité administrative concernée, si les conditions requises pour
 un crédit d’engagement sont réunies et elle décide de la procédure à suivre.
+
 Art. 31
 
 Listes d’ouvrages et ouverture de crédits
@@ -629,11 +620,8 @@ Crédits additionnels
 doivent être sollicités sans retard, c’est-à-dire avant que les dépenses ne soient engagées. Les paiements ne sauraient en aucun cas dépasser le crédit d’engagement
 initial.
 2 Les crédits additionnels sont votés en règle générale selon la même procédure que
-
 celle qui est appliquée au crédit d’engagement initial.
-3 Si l’exécution ou la poursuite d’un projet ne souffre aucun retard, le Conseil fédé-
-
-ral, avec l’assentiment de la Délégation des finances, peut autoriser l’engagement de
+3 Si l’exécution ou la poursuite d’un projet ne souffre aucun retard, le Conseil fédéral, avec l’assentiment de la Délégation des finances, peut autoriser l’engagement de
 la dépense avant que le crédit additionnel ne soit ouvert. Il ne pourra se dispenser de
 cet agrément qu’à titre exceptionnel et dans les cas d’extrême urgence, à savoir lorsque l’engagement de la dépense ne peut attendre la décision de la Délégation des finances. Le Conseil fédéral requerra ultérieurement, suivant la procédure ordinaire,
 l’approbation des Chambres fédérales.
@@ -677,14 +665,11 @@ Chapitre 6: Gestion des finances
 Art. 34
 
 Service de caisse
-(art. 35, 1 er al., LFC)
+(art. 35, 1er al., LFC)
 
-1 L’Administration des finances autorise les unités administratives à tenir leurs pro-
-
-pres caisses si le fonctionnement normal du service l’exige. Elle accorde les avances
+1 L’Administration des finances autorise les unités administratives à tenir leurs propres caisses si le fonctionnement normal du service l’exige. Elle accorde les avances
 de caisse indispensables.
 2 L’encaisse est limitée au strict nécessaire; toutes les espèces sont conservées à
-
 l’abri dans une caisse.
 3 Les coffres-forts de la Confédération ne contiendront aucun bien privé; réserve est
 
@@ -693,7 +678,7 @@ Confédération ainsi que des biens confiés aux représentations suisses à l�
 Art. 35
 
 Service des paiements
-(art. 35, 1 er al., LFC)
+(art. 35, 1er al., LFC)
 
 1 La Division de caisse et de comptabilité assure la totalité du service des paiements
 
@@ -704,10 +689,9 @@ nis d’une double signature. Ceux qui proviennent des offices au bénéfice d�
 Art. 36
 
 Comptabilité de la Confédération
-(art. 35, 1 er al., LFC)
+(art. 35, 1er al., LFC)
 
 1 La Division de caisse et de comptabilité tient le compte d’Etat selon le système de
-
 la comptabilité en partie double.
 2 Toutes les dispositions ressortissant à la technique comptable sont du ressort de
 
@@ -724,29 +708,28 @@ Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 Gestion financière
 
 3 La Division de caisse et de comptabilité conserve les pièces comptables pendant
-
 dix ans.
+
 Art. 37
 
 Comptabilité des unités administratives
-(art. 35, 1 er 4e al. LFC)
+(art. 35, 1er 4e al. LFC)
 
-1 Les unités administratives regroupent au moins une fois par mois les pièces comptables pour chaque article et pour chaque compte séparément en vue d’établir les ordonnances qu’elles transmettent à l’Administration des finances.16
+1 Les unités administratives regroupent au moins une fois par mois les pièces comp-
+
+tables pour chaque article et pour chaque compte séparément en vue d’établir les ordonnances qu’elles transmettent à l’Administration des finances.16
 2 Le Contrôle des finances vérifie les ordonnances par échantillonnage avant leur
 
 paiement et leur comptabilisation par l’Administration des finances. Il indique les
 articles de dépenses et les comptes du bilan, ainsi que les délais dans lesquels les
-unités administratives doivent lui retourner les pièces comptables. 17
+unités administratives doivent lui retourner les pièces comptables.17
 3 Les unités administratives tiennent leur comptabilité sur la base des ordonnances
-
 de paiement ainsi que des avis et pièces comptables selon le système de l’enregistrement direct.
-4 Les unités
-
-administratives conservent en règle générale comptabilités et pièces
+4 Les unités administratives conservent en règle générale comptabilités et pièces
 comptables pendant cinq ans. Cette durée de conservation s’étend à six ans pour les
 unités administratives dont les prestations sont assujetties à la taxe sur la valeur
 ajoutée. Celles qui sont autorisées à donner directement des ordres de paiement à la
-poste et aux banques doivent conserver les documents y relatifs durant dix ans. 18
+poste et aux banques doivent conserver les documents y relatifs durant dix ans.18
 
 Art. 38
 
@@ -758,23 +741,13 @@ les ordonnances de paiement et à viser les pièces comptables. En règle géné
 ordonnances de paiement sont signées par une autre personne que celle qui répond
 de l’exactitude des pièces comptables.
 2 Le chef d’une unité administrative directement subordonné au chef du département
-
 peut viser lui-même les pièces comptables relatives aux paiements qui doivent lui
 être faits.
-3 La signature électronique est valable. L’Administration des finances édicte, d’en-
-
-tente avec l’Office fédéral de l’informatique et de la télécommunication19 et le Contrôle des finances, des instructions sur les exigences techniques requises.
+3 La signature électronique est valable. L’Administration des finances édicte, en accord avec l’Unité de stratégie informatique de la Confédération et le Contrôle des
+finances, des instructions sur les exigences techniques requises.19
 4 Les noms et signatures des fonctionnaires compétents au sens du présent article
 
 doivent être communiqués à l’administration des finances.20
-Art. 39
-
-Ordonnances de paiement et pièces comptables; responsabilité
-
-1 Par
-
-son visa, le fonctionnaire compétent se porte garant de la régularité et de
-l’exactitude de la pièce comptable.
 
 16
 17
@@ -787,16 +760,23 @@ l’exactitude de la pièce comptable.
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. II 13 de l'annexe à l'O du 23 fév. 2000 sur l'informatique
+dans l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 1995 (RO 1995 3204).
 
 611.01
 
 Ordonnance
 
-2 Par sa signature, le fonctionnaire compétent se porte garant de la régularité des or-
+Art. 39
 
-donnances de paiement. A défaut de pièces comptables, il répond également de leur
+Ordonnances de paiement et pièces comptables; responsabilité
+
+1 Par
+
+son visa, le fonctionnaire compétent se porte garant de la régularité et de
+l’exactitude de la pièce comptable.
+2 Par sa signature, le fonctionnaire compétent se porte garant de la régularité des ordonnances de paiement. A défaut de pièces comptables, il répond également de leur
 exactitude.
 3 Le fonctionnaire qui signe les formules accompagnant les ordonnances de paiement destinées aux supports informatiques se porte garant de leur régularité. A défaut de pièces comptables, il répond également de leur exactitude.
 
@@ -847,6 +827,11 @@ Dépôts en espèces;
 b.
 
 Cautionnements solidaires;
+13
+
+611.01
+
+Gestion financière
 
 c.
 
@@ -859,28 +844,22 @@ Reconnaissances de dette ou de cédules hypothécaires;
 e.
 
 Polices d’assurance sur la vie ayant une valeur de rachat;
-13
-
-611.01
 
 f.
-
-Gestion financière
 
 Obligations cotées, libellées en francs, de débiteurs suisses, ainsi que d’obligations de caisse émises par des banques suisses.
 
 3 L’Administration des finances peut autoriser d’autres formes de sûretés.
 4 La demande de sûretés émanera de l’unité administrative dont relève l’opération.
 5 L’Administration des finances édicte des instructions sur les exigences formelles
-
 afférentes à la constitution et à la gestion des sûretés.
+
 Art. 43a21
 
 Prise en charge du risque et règlement du sinistre
-(art. 34, 1 er al., LFC)
+(art. 34, 1er al., LFC)
 
 1 En principe, la Confédération assume le risque pour les dommages causés à son
-
 patrimoine et supporte en principe les conséquences de son activité.
 2 Le Département fédéral des finances édicte des instructions sur:
 
@@ -908,58 +887,48 @@ Art. 44
 Service central d’encaissement
 (art 35 5e al., LFC)
 
-1 L’Administration des finances gère le Service central d’encaissement qui est char-
-
-gé de recouvrer les créances par la voie judiciaire et de réaliser les actes de défaut de
+1 L’Administration des finances gère le Service central d’encaissement qui est chargé de recouvrer les créances par la voie judiciaire et de réaliser les actes de défaut de
 biens.
-2 Lorsque la mise en demeure reste sans effet, l’unité administrative charge le Ser-
+2 Lorsque la mise en demeure reste sans effet, l’unité administrative charge le Service central d’encaissement de recouvrer la créance en lui remettant à cet effet l’ensemble du dossier.
+3 L’Administration des finances édicte les instructions requises et décide de l’amortissement des créances irrécouvrables et des actes de défaut de biens.
 
-vice central d’encaissement de recouvrer la créance en lui remettant à cet effet l’ensemble du dossier.
-3 L’Administration des finances édicte les instructions requises et décide de l’amor-
-
-tissement des créances irrécouvrables et des actes de défaut de biens.
-Art. 45
-
-Mesures relevant du droit de la poursuite
-(art. 35, 5 e al. LFC)
-
-1 Lorsque la Confédération fait l’objet de poursuites, les unités administratives pren-
-
-nent des mesures urgentes. Elles font notamment opposition. En accord avec l’Administration des finances, elles peuvent engager des poursuites en vue de recouvrer
-les créances de la Confédération.
 21
 22
 
 14
 
 Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3043).
-Introduit par l'art. 32 ch. 1 de l'O du 6 déc. 1999 sur le domaine des E PF (RS 414.110.3).
+Introduit par l'art. 32 ch. 1 de l'O du 6 déc. 1999 sur le domaine des EPF (RS 414.110.3).
 
 611.01
 
 Ordonnance
 
-2 Pour le reste, les mesures afférentes aux poursuites engagées en faveur de la Con-
+Art. 45
 
-fédération ou contre elle incombent à l’Administration des finances.
+Mesures relevant du droit de la poursuite
+(art. 35, 5e al. LFC)
+
+1 Lorsque la Confédération fait l’objet de poursuites, les unités administratives pren-
+
+nent des mesures urgentes. Elles font notamment opposition. En accord avec l’Administration des finances, elles peuvent engager des poursuites en vue de recouvrer
+les créances de la Confédération.
+2 Pour le reste, les mesures afférentes aux poursuites engagées en faveur de la Confédération ou contre elle incombent à l’Administration des finances.
+
 Art. 46
 
 Collecte et rémunération des fonds
-(art. 35, 1 er 2e et 3e al. LFC)
+(art. 35, 1er 2e et 3e al. LFC)
 
-1 L’Administration des finances assure les ressources de trésorerie de la Confédéra-
-
-tion.
+1 L’Administration des finances assure les ressources de trésorerie de la Confédération.
 2 Elle fixe les taux d’intérêt applicables aux fonds spéciaux et aux autres avoirs pla-
 
 cés auprès de la Confédération, à moins qu’ils ne soient fixés par voie législative,
-réglementaire ou contractuelle. Elle tient compte, ce faisant, de l’état du marché
-ainsi que de la nature et de la durée des avoirs.
+réglementaire ou contractuelle. Elle tient compte, ce faisant, de l’état du marché ainsi que de la nature et de la durée des avoirs.
 Art. 46a23
 
-Prêts et avances à des entreprises et à des établissements de la
-Confédération
-(art. 35, 2 e al., LFC)
+Prêts et avances à des entreprises et à des établissements de la Confédération
+(art. 35, 2e al., LFC)
 
 1 Les prêts et avances accordés à des entreprises et à des établissements de la Con-
 
@@ -985,11 +954,20 @@ long terme).
 
 trimoine financier. Les autres prêts et avances alloués à des entreprises et à des établissements de la Confédération sont imputés au compte financier.
 3 L’Administration des finances examine périodiquement si les conditions requises
-
 pour l’octroi des prêts et avances à long terme sont encore remplies.
 4 Elle édicte les instructions ad hoc.
 
+23
+
+Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3043).
+
+15
+
+611.01
+
 Art. 47
+
+Gestion financière
 
 Caisse d’épargne du personnel fédéral
 (art 35, 1er, 2e et 3e al, LFC)
@@ -1000,18 +978,7 @@ caisse d’épargne à l’intention du personnel de l’administration généra
 2 Le Département fédéral des finances édicte un règlement régissant la caisse d’épar-
 
 gne.
-
-23
-
-Introduit par le ch. I de l’O du 25 nov. 1996 (RO 1996 3043).
-
-15
-
-611.01
-
 Art. 48
-
-Gestion financière
 
 Créances périmées
 
@@ -1021,11 +988,10 @@ pons d’intérêts périmés d’emprunts fédéraux s’il a été empêché, 
 fautif, de sauvegarder ses droits dans les délais impartis ou s’il a omis de le faire par
 manque excusable d’expérience.
 2 Les titres et les coupons d’intérêts seront produits par le titulaire qui devra rendre
-
 vraisemblable sa qualité de propriétaire.
 3 Les titres devront toutefois être encaissés dans les vingt ans, les coupons d’intérêts
-
 dans les dix ans, qui suivent l’échéance.
+
 Art. 49
 
 Produit des placements
@@ -1036,7 +1002,7 @@ d’intérêts pour couvrir des dépenses.
 Art. 50
 
 Placements à l’étranger
-(art. 36, 1 e al., LFC)
+(art. 36, 1e al., LFC)
 
 1 L’Administration des finances peut placer des fonds en créances portant sur un
 montant fixe, notamment sous forme d’avoirs bancaires, d’emprunts obligataires
@@ -1058,24 +1024,23 @@ c.
 De banques, de sociétés financières et d’entreprises industrielles de première
 catégorie.
 
-3 Sont autorisés les placements sous forme de fonds en obligations, pour autant
-qu’ils soient faits auprès des débiteurs visés au 2 e alinéa.
-4 Les fonds placés à l’étranger ne sauraient excéder en moyenne 30 pour cent de la
-totalité des placements. Cette limite peut être dépassée dans des cas particuliers en
-rapport avec des mesures visant à couvrir des risques de change.24
+3 Sont
 
-24
+autorisés les placements sous forme de fonds en obligations, pour autant
+qu’ils soient faits auprès des débiteurs visés au 2e alinéa.
 
 16
-
-Phrase introduite par le ch. I de l’O du 25 nov. 1996 (RO 1996 3043).
 
 611.01
 
 Ordonnance
 
+4 Les fonds placés à l’étranger ne sauraient excéder en moyenne 30 pour cent de la
+totalité des placements. Cette limite peut être dépassée dans des cas particuliers en
+rapport avec des mesures visant à couvrir des risques de change.24
+
 Chapitre 7: ...
-Art. 51 et 52 25
+Art. 51 et 5225
 
 Chapitre 8: Dispositions finales
 Art. 53
@@ -1087,24 +1052,26 @@ Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 15 janvier 1986 26 sur les finances de la Confédération est abrogée.
+L’ordonnance du 15 janvier 198626 sur les finances de la Confédération est abrogée.
 Art. 55
 
 Disposition transitoire et entrée en vigueur
 
 1 Le compte d’Etat 1990 sera établi selon l’ancien droit.
-2 La présente ordonnance entre en vigueur le 1 er juillet 1990.
+2 La présente ordonnance entre en vigueur le 1er juillet 1990.
 
-Disposition finale de la modification du 27 juin 1995 27
+Disposition finale de la modification du 27 juin 199527
 La délimitation des dépenses d’investissement s’opérera, pour le budget 1996 et
 pour le compte d’Etat 1996, selon les dispositions actuelles de l’article 26,
 1er alinéa.28
 
+24
 25
 26
 27
 28
 
+Phrase introduite par le ch. I de l’O du 25 nov. 1996 (RO 1996 3043).
 Abrogés par le ch. 4 de l’annexe à l’O du 13 janv. 1993 sur le domaine des EPF
 [RO 1993 820].
 [RO 1986 154]

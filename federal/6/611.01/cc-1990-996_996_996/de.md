@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/996_996_996"
 title: "Finanzhaushaltverordnung vom 11. Juni 1990 (FHV)"
 short: "FHV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000101-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 611.01
 
 (FHV)
-vom 11. Juni 1990 (Stand am 1. Februar 2000)
+vom 11. Juni 1990 (Stand am 16. Mai 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 6. Oktober 19891 über den eidgenössischen
@@ -160,11 +160,9 @@ Art. 10
 
 Immobilien und Mobilien
 
-1 Im Verzeichnis
+1 Im Verzeichnis der Immobilien werden alle Grundstücke, Bauten und Anlagen (in-
 
-der Immobilien werden alle Grundstücke, Bauten und Anlagen
-(inbegriffen selbständige und dauernde Rechte an Grundstücken, Bergwerke, Miteigentumsanteile an Grundstücken, Fahrnisbauten und militärische Anlagen) aufgeführt.
-
+begriffen selbständige und dauernde Rechte an Grundstücken, Bergwerke, Miteigentumsanteile an Grundstücken, Fahrnisbauten und militärische Anlagen) aufgeführt.
 2 Im Verzeichnis der Mobilien werden aufgeführt:
 
 a.
@@ -199,18 +197,18 @@ Führung der Sachinventare
 1 Die Finanzverwaltung führt das zentrale Inventar über die Immobilien. Sie kann
 
 andere Verwaltungseinheiten beauftragen, ein eigenes Inventar zu führen.
+2 Alle Ämter, Dienste und Anstalten führen ein Inventar über die Mobilien. Mobilien
 
-3
+mit einem geringen Sachwert werden in der Regel nicht inventarisiert. Die Verwal3
 
 611.01
 
 Finanzhaushalt
 
-2 Alle Ämter, Dienste und Anstalten führen ein Inventar über die Mobilien. Mobilien
+tungseinheiten überprüfen die Bestände und halten die Standorte fest. Die Finanzverwaltung erlässt die erforderlichen Weisungen.
+3 Das Bundesamt für Bauten und Logistik4 führt das zentrale Inventar für EDV-An-
 
-mit einem geringen Sachwert werden in der Regel nicht inventarisiert. Die Verwaltungseinheiten überprüfen die Bestände und halten die Standorte fest. Die Finanzverwaltung erlässt die erforderlichen Weisungen.
-3 Das Bundesamt für Bauten und Logistik4 führt das zentrale Inventar für EDV-Anlagen und Büromatik, inbegriffen Programme.
-
+lagen und Büromatik, inbegriffen Programme.
 Art. 12
 
 Bewertung des Finanzvermögens
@@ -270,7 +268,7 @@ Art. 14
 1 Das Eidgenössiche Finanzdepartement entscheidet über die Annahme oder Ableh-
 
 nung von Erbschaften, Vermächtnissen und Schenkungen (Zuwendungen), die mit
-wesentlichen Bedingungen oder Auflagen verbunden sind. 6
+wesentlichen Bedingungen oder Auflagen verbunden sind.6
 2 Über Zuwendungen, für die nicht das Eidgenössische Finanzdepartement zuständig
 
 oder eine andere gesetzliche Regelung vorgesehen ist, entscheidet:7
@@ -282,7 +280,6 @@ in den übrigen Fällen das Departement, in dessen Aufgabenbereich die Zuwendung
 
 3 ...9
 4 Fehlt eine Zweckbestimmung oder lässt sich diese nicht mehr verwirklichen, so
-
 entscheidet die zur Annahme zuständige Stelle über die Verwendung der Mittel.
 
 Drittes Kapitel: Voranschlag
@@ -399,7 +396,9 @@ Art. 20
 Zahlungs- und Voranschlagskredit
 (Art. 15 Abs. 1 FHG)
 
-1 Der Zahlungskredit ermächtigt die Verwaltungseinheit, Zahlungen für den angegebenen Zweck und innerhalb des bewilligten Betrages während des Rechnungsjahres
+1 Der Zahlungskredit ermächtigt die Verwaltungseinheit, Zahlungen für den angege-
+
+benen Zweck und innerhalb des bewilligten Betrages während des Rechnungsjahres
 zulasten einer bestimmten Rubrik zu leisten.
 2 Der Voranschlagskredit ist ein mit dem Voranschlag bewilligter Zahlungskredit.
 
@@ -422,12 +421,10 @@ Art. 22
 Kreditübertragung
 (Art. 17 Abs. 2 FHG)
 
-1 Kreditübertragungen werden den eidgenössischen Räten zusammen mit den Nach-
-
-trägen unterbreitet. Sie können wenn nötig bevorschusst werden.
+1 Kreditübertragungen werden den eidgenössischen Räten zusammen mit den Nachträgen unterbreitet. Sie können wenn nötig bevorschusst werden.
 2 Übersteigt der Mehrbedarf den im Vorjahr nicht beanspruchten Kreditrest, so ist
-
 für den ganzen Betrag ein Nachtragskredit zu beantragen.
+
 Art. 23
 
 Kreditüberschreitung
@@ -554,9 +551,7 @@ Begriffe
 1 Der Verpflichtungskredit gibt die Ermächtigung, für ein bestimmtes Vorhaben oder
 eine Gruppe gleichartiger Vorhaben bis zum bewilligten Höchstbetrag finanzielle
 Verpflichtungen einzugehen.
-2 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredi-
-
-tes.
+2 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredites.
 3 Der Objektkredit ist ein Verpflichtungskredit für bestimmte Bauvorhaben, Liegen-
 
 schaftskäufe oder Materialbeschaffungen.
@@ -607,10 +602,9 @@ Objektverzeichnisse, Kreditfreigaben
 1 Zusammen mit dem Begehren um einen Gesamtkredit muss ein detailliertes Ob-
 
 jektverzeichnis nach einem von der Finanzverwaltung festgelegten Schema eingereicht werden.
-2 Über Kreditfreigaben aus den im Objektverzeichnis für unvorhergesehene Vorha-
-
-ben enthaltenen Pauschalbeträgen entscheiden die Departemente, sofern in der Kreditbewilligung nicht ausdrücklich der Bundesrat für zuständig erklärt wurde. Die
+2 Über Kreditfreigaben aus den im Objektverzeichnis für unvorhergesehene Vorhaben enthaltenen Pauschalbeträgen entscheiden die Departemente, sofern in der Kreditbewilligung nicht ausdrücklich der Bundesrat für zuständig erklärt wurde. Die
 Departemente können die Zuständigkeit auf nachgeordnete Stellen übertragen.
+
 Art. 32
 
 Zusatzkredite
@@ -690,7 +684,7 @@ Rechnungswesen abgewickelt. Die Finanzverwaltung kann Ausnahmen bewilligen.
 
 2 Alle Zahlungsaufträge müssen von der Finanzverwaltung mit Doppelunterschrift
 
-unterzeichnet werden. Dienststellen mit einer Ausnahmebewilligung der Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei den Auslandvertretungen genügt die Einzelunterschrift. 16
+unterzeichnet werden. Dienststellen mit einer Ausnahmebewilligung der Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei den Auslandvertretungen genügt die Einzelunterschrift.16
 Art. 36
 
 Buchhaltung des Bundes
@@ -700,9 +694,7 @@ Buchhaltung des Bundes
 
 System der doppelten Buchhaltung.
 2 Die Finanzverwaltung trifft die buchungstechnischen Anordnungen.
-3 Die Abteilung Kassen- und Rechnungswesen bewahrt die Buchungsbelege wäh-
-
-rend zehn Jahren auf.
+3 Die Abteilung Kassen- und Rechnungswesen bewahrt die Buchungsbelege während zehn Jahren auf.
 
 16
 
@@ -734,7 +726,7 @@ Buchungsanzeigen und der Belege nach dem System der direkten Kontenführung.
 
 Verwaltungseinheiten, deren Leistungen der Mehrwertsteuer unterliegen, bewahren
 die Belege während sechs Jahren auf. Verwaltungseinheiten, die ermächtigt sind, der
-Post und den Banken direkte Zahlungsaufträge zu erteilen, bewahren die entsprechenden Zahlungsunterlagen während zehn Jahren auf. 19
+Post und den Banken direkte Zahlungsaufträge zu erteilen, bewahren die entsprechenden Zahlungsunterlagen während zehn Jahren auf.19
 Art. 38
 
 Anweisungen und Rechnungsbelege; Zuständigkeit
@@ -749,7 +741,8 @@ Anweisung identisch sein.
 zu seinen Gunsten selber unterzeichnen, wenn er einem Departementsvorsteher direkt untersteht.
 3 Die elektronische Unterschrift ist gültig. Die Finanzverwaltung erlässt im Einver-
 
-nehmen mit dem Bundesamt für Informatik und Telekommunikation20 und der Finanzkontrolle Weisungen über die technischen Anforderungen.
+nehmen mit dem Informatikstrategieorgan Bund und der Finanzkontrolle Weisungen
+über die technischen Anforderungen.20
 4 Namen und Unterschriften der Zeichnungsberechtigten sind der Finanzverwaltung
 
 mitzuteilen.21
@@ -765,7 +758,6 @@ Richtigkeit verantwortlich.
 2 Der Unterzeichner der Anweisung ist für deren formelle Richtigkeit verantwortlich.
 
 Liegen keine Rechnungsbelege vor, so ist er auch für die materielle Richtigkeit verantwortlich.
-
 17
 18
 19
@@ -777,7 +769,8 @@ Liegen keine Rechnungsbelege vor, so ist er auch für die materielle Richtigkeit
 Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
 Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
 Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Anhang Ziff. II 13 der Bundesinformatikverordnung vom 23. Febr. 2000,
+in Kraft seit 1. April 2000 (SR 172.010.58).
 Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
 
 611.01
@@ -1059,7 +1052,7 @@ lich bei Schuldnern im Sinne von Absatz 2 angelegt werden.
 überschreiten. Im Zusammenhang mit Massnahmen zur Absicherung gegen Wechselkursrisiken kann in besonderen Fällen die Limite für Anlagen im Ausland überschritten werden.25
 
 Siebentes Kapitel: ...
-Art. 51–52 26
+Art. 51–5226
 
 Achtes Kapitel: Schlussbestimmungen
 Art. 53
@@ -1084,7 +1077,7 @@ Art. 54
 
 Aufhebung bisherigen Rechts
 
-Die Finanzhaushaltverordnung vom 15. Januar 1986 27 wird aufgehoben.
+Die Finanzhaushaltverordnung vom 15. Januar 198627 wird aufgehoben.
 Art. 55
 
 Übergangsbestimmung und Inkrafttreten
@@ -1110,108 +1103,99 @@ AS 1990 996
 
 17
 
-611.01
-
-Finanzhaushalt
-
-Anhang
-(Art. 6)
-
-Kontenrahmen des Bundes (Hauptgruppen)
-Bestandesrechnung
-
-Verwaltungsrechnung
-Finanzrechnung
-
-1 Aktiven
-Finanzvermögen
-
-2 Passiven
-
-Ausgaben
-
-Erfolgsrechnung
-
-Einnahmen
-
-7 Aufwand
-
-8
-
-80 Einnahmenüberschuss der Finanzrechnung
-
-Fremdkapital
-
-3 Laufende Ausgaben
-
-5 Laufende Einnahmen
-
-10 Flüssige Mittel
-
-20 Laufende
-Verpflichtungen
-
-30 Personalausgaben
-
-50 Fiskaleinnahmen
-
-70 Ausgabenüberschuss
-der Finanzrechnung
-
-11 Guthaben
-
-21 Kurzfristige
-Schulden
-
-31 Sachausgaben
-
-51 Regalien und
-Konzessionen
-
-71 Abschreibungen auf
-dem Finanzvermögen
-
-12 Anlagen
-
-22 Mittel- und langfristige Schulden
-
-32 Rüstungsausgaben
-
-52 Vermögenserträge
-
-72 Abschreibungen auf
-dem Verwaltungsvermögen
-
-13 Transitorische Aktiven
-Verwaltungsvermögen
-14 Investitionsgüter
-
-23 Verpflichtungen für
-Sonderrechnungen
-
-33 Passivzinsen
-
-53 Entgelte
-
-24 Rückstellungen
-
 34 Kantonsanteile an
 Bundeseinnahmen
 
-54 Einnahmenüberschuss EVK
+24 Rückstellungen
+
+18
 
 15 Darlehen
 
 25 Transitorische Passiven
 
+33 Passivzinsen
+
+23 Verpflichtungen für
+Sonderrechnungen
+
+13 Transitorische Aktiven
+Verwaltungsvermögen
+14 Investitionsgüter
+
+12 Anlagen
+
 35 Entschädigungen an
 Gemeinwesen
 
-18
+32 Rüstungsausgaben
+
+31 Sachausgaben
+
+21 Kurzfristige
+Schulden
+22 Mittel- und langfristige Schulden
+
+11 Guthaben
+
+30 Personalausgaben
+
+3 Laufende Ausgaben
+
+Ausgaben
+
+20 Laufende
+Verpflichtungen
+
+Fremdkapital
+
+2 Passiven
+
+Finanzrechnung
+
+Verwaltungsrechnung
+
+10 Flüssige Mittel
+
+Finanzvermögen
+
+1 Aktiven
+
+Bestandesrechnung
+
+Kontenrahmen des Bundes (Hauptgruppen)
+
+Finanzhaushalt
+
+54 Einnahmenüberschuss EVK
+
+53 Entgelte
+
+51 Regalien und
+Konzessionen
+52 Vermögenserträge
+
+50 Fiskaleinnahmen
+
+5 Laufende Einnahmen
+
+Einnahmen
 
 74 Abgang von Investitionsgütern
 (Passivierung)
 75 Abgang von Darlehen und Beteiligungen (Passivierung)
+
+71 Abschreibungen auf
+dem Finanzvermögen
+72 Abschreibungen auf
+dem Verwaltungsvermögen
+
+70 Ausgabenüberschuss
+der Finanzrechnung
+
+7 Aufwand
+
+Erfolgsrechnung
 
 Ertrag
 
@@ -1219,21 +1203,41 @@ Ertrag
 (Aktivierung)
 85 Zuwachs von Darlehen und Beteiligungen (Aktivierung)
 
+80 Einnahmenüberschuss der Finanzrechnung
+
+8
+
+Anhang
+(Art. 6)
+
 611.01
 
-Verordnung
+19
 
-16 Beteiligungen
+(95) Ordnungskonten
 
-17 Übrige aktivierte
-Ausgaben
 (18) Spezialfinanzierungen
 (19) Bilanzfehlbetrag
 
-Wertberichtigungen
-26 Vorsorgliche Wertbe- 36 Beiträge an laufende
-richtigungen auf DarAusgaben
-lehen
+17 Übrige aktivierte
+Ausgaben
+
+16 Beteiligungen
+
+1 Aktiven
+
+Bestandesrechnung
+
+Verordnung
+
+Ausgaben
+
+(96) Ordnungskonten
+
+Einnahmenüberschuss
+
+46 Investitionsbeiträge
+
 27 Vorsorgliche Wertbe- 4 Investitionsausgaben
 richtigungen auf
 Beteiligungen
@@ -1241,15 +1245,18 @@ Beteiligungen
 rungen
 (29) Eigenkapital
 42 Darlehen und Beteiligungen
-46 Investitionsbeiträge
 
-(95) Ordnungskonten
+Wertberichtigungen
+26 Vorsorgliche Wertbe- 36 Beiträge an laufende
+richtigungen auf DarAusgaben
+lehen
 
-(96) Ordnungskonten
+2 Passiven
 
-Einnahmenüberschuss
+Finanzrechnung
 
-6 Investitionseinnahmen
+Verwaltungsrechnung
+
 60 Veräusserung von
 Investitionsgütern
 62 Rückzahlung von
@@ -1258,23 +1265,9 @@ Darlehen und Beteiligungen
 Investitionsbeiträgen
 Ausgabenüberschuss
 
-76 Einlagen in Sonderrechnung Eidgenössische Versicheungskasse
-77 Einlagen in Rückstellungen
+6 Investitionseinnahmen
 
-78 Einlagen in Spezialfinanzierungen
-
-87 Entnahmen aus
-Rückstellungen
-
-79 Übriger Aufwand
-
-88 Entnahmen aus
-Spezialfinanzierungen
-89 Übriger Ertrag
-
-Reinertrag
-
-Reinaufwand
+Einnahmen
 
 Abschluss
 9 Abschluss
@@ -1282,10 +1275,36 @@ Abschluss
 91 Erfolgsrechnung
 92 Bilanz
 
-19
+Reinertrag
+
+79 Übriger Aufwand
+
+78 Einlagen in Spezialfinanzierungen
+
+76 Einlagen in Sonderrechnung Eidgenössische Versicheungskasse
+77 Einlagen in Rückstellungen
+
+7 Aufwand
+
+Erfolgsrechnung
+
+Ertrag
+
+Reinaufwand
+
+88 Entnahmen aus
+Spezialfinanzierungen
+89 Übriger Ertrag
+
+87 Entnahmen aus
+Rückstellungen
+
+8
 
 611.01
 
 20
 
 Finanzhaushalt
+
+611.01
