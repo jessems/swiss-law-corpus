@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée (OLTVA)"
 short: "OLTVA"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20020101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur la TVA
 641.201
 
 (OLTVA)
-du 29 mars 2000 (Etat le 28 décembre 2001)
+du 29 mars 2000 (Etat le 16 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (LTVA;
@@ -47,8 +47,9 @@ c.
 l’octroi des droits d’accès notamment aux réseaux fixes, aux réseaux mobiles, à la communication par satellite, à la télévision par câble, à Internet et à
 d’autres réseaux d’informations.
 
-2 Ne sont pas considérées comme des prestations de services en matière de télécommunications toutes les autres prestations, notamment:
+2 Ne sont pas considérées comme des prestations de services en matière de télécom-
 
+munications toutes les autres prestations, notamment:
 a.
 
 la simple mise à disposition d’installations ou de parties d’installations désignées précisément et destinées à l’usage exclusif du locataire pour la transmission de données;
@@ -82,6 +83,7 @@ Notion de traitement médical
 sures et d’autres troubles corporels ou mentaux de l’être humain, de même que
 l’exercice d’une activité servant à prévenir les maladies et les troubles de la santé de
 l’être humain.
+
 2 Sont assimilés aux traitements médicaux:
 
 a.
@@ -136,6 +138,7 @@ Condition pour qu’une personne soit reconnue comme dispensatrice
 de traitements médicaux
 
 1 Seuls sont exclus du champ de l’impôt les traitements médicaux dispensés par une
+
 personne qui est détentrice de l’autorisation cantonale de pratiquer à titre indépen-
 
 2
@@ -146,8 +149,8 @@ Ordonnance relative à la loi sur la TVA
 
 dant la profession ou qui est autorisée à exercer la médecine conformément à la législation cantonale.
 2 Sont réputés exercer une profession du secteur de la santé au sens de la présente
-disposition, notamment:
 
+disposition, notamment:
 a.
 
 les médecins;
@@ -209,8 +212,11 @@ Facturation
 1 Chaque prestation partielle fournie doit figurer séparément sur la facture, sauf en
 
 cas de facturation de forfaits conventionnels.
+
 2 La description des prestations partielles doit faire ressortir de manière concluante
+
 qu’il s’agit d’un traitement médical.
+
 3 Si les conditions énoncées aux al. 1 et 2 ne sont pas remplies, les prestations par-
 
 tielles qui sont imposables doivent être estimées dans les limites du pouvoir d’appréciation.
@@ -221,7 +227,9 @@ Prestations culturelles
 (art. 18, ch. 14 et 16, LTVA)
 
 Art. 5
-1 Sont réputées artistes exécutants au sens de l’art. 18, ch. 14, let. b, de la loi les personnes physiques visées à l’art. 33, al. 1, de la loi fédérale du 9 octobre 1992 sur le
+1 Sont réputées artistes exécutants au sens de l’art. 18, ch. 14, let. b, de la loi les per-
+
+sonnes physiques visées à l’art. 33, al. 1, de la loi fédérale du 9 octobre 1992 sur le
 droit d’auteur et les droits voisins2, pour autant que leurs prestations de services
 
 2
@@ -236,6 +244,7 @@ Impôts
 
 culturelles soient fournies directement au public ou soient vues ou entendues directement par lui.
 2 Sont réputés créateurs au sens de l’art. 18, ch. 16, de la loi les créateurs d’œuvres
+
 telles qu’elles sont définies à l’art. 2 de la loi fédérale du 9 octobre 1992 sur le droit
 d’auteur et les droits voisins, pour autant qu’ils fournissent des prestations culturelles.
 
@@ -286,7 +295,6 @@ gare d’arrivée situées l’une et l’autre à l’étranger.
 soit supérieur au montant de la TVA qui n’est pas due en raison de l’exonération de
 l’impôt.
 3 Aucune exonération de l’impôt n’est accordée pour la vente de titres de transport
-
 forfaitaires, notamment d’abonnements généraux et d’abonnements demi-tarif, qui
 sont utilisés en tout ou en partie lors de transports exonérés de l’impôt.
 
@@ -303,9 +311,12 @@ Contributions ne faisant pas partie de la contre-prestation
 
 Art. 8
 1 Les contributions visées à l’art. 33, al. 6, let. b ou c, de la loi ne font pas partie de
+
 la contre-prestation lorsqu’elles ne sont pas versées dans le cadre d’un échange de
 prestations.
+
 2 Il n’y a pas échange de prestations si celui qui verse la contribution n’exige aucune
+
 contrepartie déterminée du bénéficiaire, mais verse les contributions uniquement
 dans le but d’inciter le bénéficiaire à adopter un comportement déterminé qui serve
 les intérêts de la politique économique, scientifique et sociale ou analogues de celui
@@ -313,7 +324,6 @@ qui verse la contribution. L’octroi de la contribution peut être lié à des 
 à des objectifs à remplir dans le cadre de mandats de prestations et peut comporter
 pour le bénéficiaire l’obligation de rendre des comptes sur son activité. Il n’y a pas
 échange de prestations, notamment:
-
 a.
 
 si celui qui verse la contribution ne fait que soutenir une activité du bénéficiaire, l’encourager ou favoriser son maintien;
@@ -334,13 +344,13 @@ eau, le traitement des eaux usées et la gestion des déchets
 (art. 33, al. 6, let. d, LTVA)
 
 Art. 9
-1 Les exploitants des établissements qui assurent l’approvisionnement en eau, le
-traitement des eaux usées et la gestion des déchets doivent inclure dans le prix de
-leurs prestations les taxes cantonales qui leur ont été facturées par des fonds pour
+1 Les exploitants des établissements qui assurent l’approvisionnement en eau, le trai-
+
+tement des eaux usées et la gestion des déchets doivent inclure dans le prix de leurs
+prestations les taxes cantonales qui leur ont été facturées par des fonds pour
 l’approvisionnement en eau, le traitement des eaux usées ou la gestion des déchets.
 Sous réserve des conditions fixées à l’art. 33, al. 6, let. d, de la loi, ils peuvent déduire ces taxes de la contre-prestation dans leur décompte d’impôt. On tiendra
 compte du fait que:
-
 a.
 
 le fonds ne reverse pas toutes les taxes encaissées et que
@@ -360,6 +370,7 @@ Impôts
 2 L’Administration fédérale des contributions fixe pour chaque fonds les pourcenta-
 
 ges de la déduction applicable à chaque établissement affilié.
+
 3 S’agissant des contributions versées par ces fonds, la disposition concernant les
 subventions figurant à l’art. 38, al. 8, de la loi est applicable.
 
@@ -375,6 +386,7 @@ Bien usagé
 1 Est réputé bien mobilier usagé identifiable (bien usagé) tout bien dont les éléments
 
 ne sont pas dissociés et qui est réutilisable en l’état ou après remise en état.
+
 2 Ne sont pas des biens usagés les métaux précieux des numéros 7106 à 7112 du tarif
 douanier3 ni les pierres précieuses des numéros 7102 à 7105 du tarif douanier.
 
@@ -447,8 +459,9 @@ b.
 les collections et pièces de collections de zoologie, de botanique, de minéralogie ou d’anatomie, ou présentant un intérêt historique, archéologique,
 paléontologique, ethnographique ou numismatique.
 
-3 Sont réputés antiquités les biens, autres que les objets d’art et les pièces de collection, ayant plus de 100 ans d’âge.
+3 Sont réputés antiquités les biens, autres que les objets d’art et les pièces de collec-
 
+tion, ayant plus de 100 ans d’âge.
 Art. 12
 
 Base de calcul
@@ -457,13 +470,14 @@ Base de calcul
 
 rence entre le prix d’achat et le prix de vente. Si le prix d’achat est supérieur au prix
 de vente, aucun impôt n’est dû ni mis en compte.
+
 2 Est réputée prix de vente au sens de l’al. 1 la contre-prestation conformément à
 l’art. 33, al. 2, de la loi.
 3 L’art. 33, al. 2, de la loi s’applique par analogie au prix d’achat. Si le revendeur
+
 importe des biens usagés, des objets d’art, des pièces de collection ou des antiquités,
 est réputée prix d’achat la valeur sur laquelle est prélevé l’impôt à l’importation
 (art. 76 de la loi), augmentée de l’impôt lui-même.
-
 Art. 13
 
 Imposition de la marge en cas d’acquisition de biens à un prix global
@@ -473,19 +487,22 @@ Imposition de la marge en cas d’acquisition de biens à un prix global
 biens usagés, des objets d’art, des pièces de collection ou des antiquités à un prix
 global. Dans ce cas, il doit appliquer l’imposition de la marge à la vente de tous les
 biens acquis au prix global.
+
 2 Les contre-prestations provenant de la revente de biens qui ont été acquis à un prix
+
 global doivent être déclarées dans la période de décompte durant laquelle elles ont
 été réalisées, mais elles ne doivent pas être imposées tant qu’elles ne dépassent pas
 ce prix global; les contre-prestations qui proviennent de la revente de tels biens et
 qui dépassent le prix global sont soumises à l’impôt.
-3 L’Administration fédérale des contributions peut accorder des facilités aux assujettis dont le chiffre d’affaires imposable ne dépasse pas 500 000 francs par an et qui
+3 L’Administration fédérale des contributions peut accorder des facilités aux assu-
+
+jettis dont le chiffre d’affaires imposable ne dépasse pas 500 000 francs par an et qui
 réalisent principalement des opérations pour lesquelles l’imposition de la marge est
 autorisée.
 
 7
 
 641.201
-
 Art. 14
 
 Impôts
@@ -554,18 +571,19 @@ constater l’assujettissement de personnes, d’établissements, de sociétés 
 collectivités de personnes (données et informations concernant le nom, la
 forme juridique, l’inscription au registre du commerce, la date de naissance
 ou de fondation, l’adresse, le domicile ou le siège social, le lieu d’origine, le
-genre d’activité commerciale, les chiffres d’affaires réalisés ou prévisibles, la
-date d’inscription et de radiation);
+genre d’activité commerciale, les chiffres d’affaires réalisés ou prévisibles,
+la date d’inscription et de radiation);
 
 b.
 
 constater les chiffres d’affaires imposables et pour déterminer et vérifier
-l’impôt dû et l’impôt préalable déductible qui en résultent (données et informations provenant des livres comptables, des pièces justificatives, des
+l’impôt dû et l’impôt préalable déductible qui en résultent (données et in-
 
 Ordonnance relative à la loi sur la TVA
 
 641.201
 
+formations provenant des livres comptables, des pièces justificatives, des
 papiers d’affaires et autres documents, des décomptes d’impôt et de la correspondance commerciale);
 c.
 
@@ -577,16 +595,16 @@ correspondance commerciale);
 d.
 
 vérifier l’exonération de l’impôt des opérations qui sont soumises à l’impôt
-en vertu de la loi ou qui sont imposables en raison de l’option (données et
-informations provenant des papiers d’affaires et des pièces justificatives,
-notamment des preuves d’importation ou d’exportation ainsi que des preuves concernant le lieu de la prestation);
+en vertu de la loi ou qui sont imposables en raison de l’option (données et informations provenant des papiers d’affaires et des pièces justificatives, notamment des preuves d’importation ou d’exportation ainsi que des preuves
+concernant le lieu de la prestation);
 
 e.
 
 garantir le recouvrement des montants de l’impôt dus par les assujettis et par
-les personnes solidairement responsables (données et informations concernant les procédures de poursuite, de faillite ou de séquestre, concernant
-l’état de la fortune, notamment les liquidités, les comptes postaux ou bancaires, les papiers-valeurs, les immeubles et autres valeurs mobilières, ainsi que
-les successions indivises);
+les personnes solidairement responsables (données et informations concernant les procédures de poursuite, de faillite ou de séquestre, concernant l’état
+de la fortune, notamment les liquidités, les comptes postaux ou bancaires, les
+papiers-valeurs, les immeubles et autres valeurs mobilières, ainsi que les
+successions indivises);
 
 f.
 
@@ -599,40 +617,39 @@ g.
 faire les statistiques nécessaires à la perception de l’impôt (données et informations d’ordre économique).
 
 2 Elle peut établir et conserver électroniquement ou de façon analogue les données et
+
 les informations qu’elle obtient ou rassemble elle-même ou qu’elle reçoit de parties
 à une procédure, de tiers ou d’autorités, à condition qu’elles puissent être lisibles en
 tout temps et qu’elles ne puissent être modifiées.
-3 Les données et les informations visées à l’al. 1 qui sont conservées électronique-
 
-ment ou de façon analogue par l’Administration fédérale des contributions ont la
+3 Les données et les informations visées à l’al. 1 qui sont conservées électroniquement ou de façon analogue par l’Administration fédérale des contributions ont la
 même force probante que les enregistrements qui sont lisibles sans moyen auxiliaire.
 4 Les réglementations légales spéciales qui exigent la présentation ou la conservation
+
 de données et informations sous une forme particulière sont réservées.
+
 5 Le traitement des données et des informations est régi par la loi fédérale du 19 juin
 
 1992 sur la protection des données4 et par l’ordonnance du 14 juin 1993 relative à la
 loi fédérale sur la protection des données5. Les dispositions dérogatoires de la loi
-fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée6, de la loi fédérale du 20 décembre 1968 sur la procédure administrative7 et de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif8 priment, en particulier en ce qui concerne la collecte de données.
+fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée, de la loi fédérale du 20 décembre 1968 sur la procédure administrative6 et de la loi fédérale du
+
 4
 5
 6
-7
-8
 
 RS 235.1
 RS 235.11
-RS 641.20
 RS 172.021
-RS 313.0
 
 9
 
 641.201
 
-Art. 17
-
 Impôts
+
+22 mars 1974 sur le droit pénal administratif7 priment, en particulier en ce qui concerne la collecte de données.
+Art. 17
 
 Organisation et exploitation
 
@@ -644,12 +661,12 @@ Accès, autorisation de traitement et sécurité des données
 
 1 Seuls les collaborateurs de l’Administration fédérale des contributions ou le per-
 
-sonnel spécialisé placé sous son contrôle peuvent traiter, dans le cadre de l’exécution des tâches fixées par la loi, les données contenues dans la banque de données
+sonnel spécialisé placé sous son contrôle peuvent traiter, dans le cadre de l’exécution
+des tâches fixées par la loi, les données contenues dans la banque de données
 d’adresses et dans la banque de données juridiques.
 2 En ce qui concerne la garantie de la sécurité des données, l’ordonnance du 10 juin
 1991 concernant la protection des applications et des systèmes informatiques dans
-l’administration fédérale9, les directives y relatives de l’Office fédéral de l’informatique et des télécommunications et l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données10 sont applicables.
+l’administration fédérale8, les directives y relatives de l’Office fédéral de l’informatique et des télécommunications et l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données9 sont applicables.
 
 Art. 19
 
@@ -658,13 +675,35 @@ Durée de conservation, effacement et archivage des données
 1 Sous réserve des al. 2 et 3, les données et les informations doivent être conservées
 
 au plus tard jusqu’au terme des délais fixés à l’art. 58, al. 2, de la loi.
+
 2 Les données et les informations qui sont en rapport avec l’instruction ou la con-
 
 duite d’une procédure pendante doivent toujours être conservées jusqu’au règlement
 définitif de cette procédure, y compris jusqu’au recouvrement de l’impôt et à
 l’exécution de sanctions.
-3 Avant d’effacer des données et des informations, l’obligation de proposer les documents aux Archives fédérales doit être respectée, conformément à l’art. 6 de la loi
-fédérale du 26 juin 1998 sur l’archivage11.
+3 Avant d’effacer des données et des informations, l’obligation de proposer les do-
+
+cuments aux Archives fédérales doit être respectée, conformément à l’art. 6 de la loi
+fédérale du 26 juin 1998 sur l’archivage10.
+
+7
+8
+
+9
+10
+
+10
+
+RS 313.0
+[RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 ch. II 1. RO 2000 1227 annexe ch. I 2].
+Voir actuellement l’O du 23 fév. 2000 sur l’informatique dans l’administration fédérale
+(RS 172.010.58).
+RS 235.11
+RS 152.1
+
+Ordonnance relative à la loi sur la TVA
+
+641.201
 
 Section 9
 Dégrèvement de la TVA pour les missions diplomatiques, les missions
@@ -680,30 +719,12 @@ Droit au dégrèvement de l’impôt
 
 a.
 
-9
-
-10
-11
-
-10
-
 les missions diplomatiques, les missions permanentes, les postes consulaires
 et les organisations internationales (institutions bénéficiaires);
-[RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 ch. II 1. RO 2000 1227 annexe ch. I 2].
-Voir actuellement l’O du 23 fév. 2000 sur l’informatique dans l’administration fédérale
-(RS 172.010.58).
-RS 235.11
-RS 152.1
-
-Ordonnance relative à la loi sur la TVA
 
 b.
 
-641.201
-
-les agents diplomatiques, les fonctionnaires consulaires et les hauts fonctionnaires des organisations internationales (personnes bénéficiaires). Y ont
-également droit les membres de la famille des personnes désignées, admis au
-titre du regroupement familial, à condition qu’ils jouissent du même statut
+les agents diplomatiques, les fonctionnaires consulaires et les hauts fonctionnaires des organisations internationales (personnes bénéficiaires). Y ont également droit les membres de la famille des personnes désignées, admis au titre du regroupement familial, à condition qu’ils jouissent du même statut
 diplomatique.
 
 2 Les ressortissants suisses n’ont pas droit au dégrèvement de l’impôt.
@@ -756,7 +777,13 @@ les missions spéciales à Genève.
 3 Sont réputés hauts fonctionnaires des organisations internationales les fonctionnai-
 
 res de ces organisations qui jouissent en Suisse du statut diplomatique.
+
+11
+
+641.201
 Art. 22
+
+Impôts
 
 Exonération de l’impôt
 
@@ -773,22 +800,18 @@ l’acquisition de prestations de services d’entreprises ayant leur siège à
 l’étranger par des institutions et des personnes bénéficiaires.
 
 2 L’exonération de l’impôt n’est applicable qu’aux livraisons et aux prestations de
-
 services faites:
+
 a.
 
 à des personnes bénéficiaires, à condition qu’elles soient destinées exclusivement à leur usage personnel;
-11
-
-641.201
 
 b.
 
+à des institutions bénéficiaires, à condition qu’elles soient destinées exclusivement à leur usage officiel.
+
 Art. 23
 
-Impôts
-
-à des institutions bénéficiaires, à condition qu’elles soient destinées exclusivement à leur usage officiel.
 Conditions de l’exonération de l’impôt
 
 1 Une institution bénéficiaire qui veut faire valoir l’exonération de l’impôt doit,
@@ -802,12 +825,13 @@ d’impôt. Elle doit remettre au fournisseur de prestations la formule officiel
 par elle et, lors de chaque acquisition de biens ou de prestations de services, justifier
 de sa qualité au moyen de la carte de légitimation délivrée par l’autorité fédérale
 compétente.
-3 L’exonération de l’impôt visée à l’art. 22, al. 1, let. a, peut uniquement être accordée si le prix d’achat effectif des biens et des prestations de services mentionnés
+3 L’exonération de l’impôt visée à l’art. 22, al. 1, let. a, peut uniquement être accor-
+
+dée si le prix d’achat effectif des biens et des prestations de services mentionnés
 dans la facture ou dans un document équivalent s’élève au total à 100 francs au
 moins (impôt inclus). Ce montant minimum ne s’applique ni aux prestations de services en matière de télécommunications au sens de l’art. 1 ni aux livraisons d’eau
 amenée par des conduites, ni aux livraisons de gaz et d’électricité par des entreprises
 de distribution.
-
 Art. 24
 
 Remboursement de l’impôt
@@ -817,30 +841,31 @@ Remboursement de l’impôt
 peut exceptionnellement rembourser les montants de l’impôt déjà payé pour lequel il
 existe un droit à l’exonération; elle peut à cet effet, après entente avec le Département fédéral des affaires étrangères, percevoir des frais de traitement.
 2 Pour le remboursement de l’impôt, l’art. 23, al. 3, est applicable par analogie.
-3 Une institution bénéficiaire peut présenter au maximum deux demandes de rem-
-
-boursement par année civile au moyen de la formule officielle de l’Administration
+3 Une institution bénéficiaire peut présenter au maximum deux demandes de remboursement par année civile au moyen de la formule officielle de l’Administration
 fédérale des contributions.
-4 Les personnes bénéficiaires peuvent présenter au maximum une demande de rem-
 
-boursement par année civile. Les demandes des personnes bénéficiaires doivent être
-groupées par l’institution à laquelle elles appartiennent en vue d’un envoi annuel
-unique.
-5 L’Administration fédérale des contributions peut, après entente avec le Département fédéral des affaires étrangères, fixer un montant remboursable minimum par
-demande. Aucun intérêt rémunératoire ne sera versé sur les montants remboursés.
-
-Art. 25
-
-Obligation de conserver les documents
-
-L’assujetti doit conserver tous les originaux des formules officielles utilisées avec
-les autres pièces justificatives, en vertu de l’art. 58, al. 2, de la loi. En ce qui con12
+12
 
 Ordonnance relative à la loi sur la TVA
 
 641.201
 
-cerne les formules officielles transmises et conservées électroniquement, les dispositions des art. 43 à 45 sont applicables par analogie.
+4 Les personnes bénéficiaires peuvent présenter au maximum une demande de rem-
+
+boursement par année civile. Les demandes des personnes bénéficiaires doivent être
+groupées par l’institution à laquelle elles appartiennent en vue d’un envoi annuel
+unique.
+
+5 L’Administration fédérale des contributions peut, après entente avec le Départe-
+
+ment fédéral des affaires étrangères, fixer un montant remboursable minimum par
+demande. Aucun intérêt rémunératoire ne sera versé sur les montants remboursés.
+Art. 25
+
+Obligation de conserver les documents
+
+L’assujetti doit conserver tous les originaux des formules officielles utilisées avec
+les autres pièces justificatives, en vertu de l’art. 58, al. 2, de la loi. En ce qui concerne les formules officielles transmises et conservées électroniquement, les dispositions des art. 43 à 45 sont applicables par analogie.
 Art. 26
 
 Déduction de l’impôt préalable
@@ -859,9 +884,35 @@ pas recouvrable, il est dû par l’assujetti, dans la mesure où celui-ci a com
 faute. Lors de l’acquisition de prestations de services d’entreprises ayant leur siège à
 l’étranger, les institutions et les personnes bénéficiaires ont l’obligation de payer
 l’impôt après coup.
-2 Les Conventions de Vienne du 18 avril 1961 sur les relations diplomatiques12 et du
+2 Les Conventions de Vienne du 18 avril 1961 sur les relations diplomatiques11 et du
 
-24 avril 1963 sur les relations consulaires13 ainsi que les accords de siège sont réservés.
+24 avril 1963 sur les relations consulaires12 ainsi que les accords de siège sont réservés.
+Art. 27a13
+
+Option pour l’imposition d’opérations exclues du champ de l’impôt
+
+L’Administration fédérale des contributions peut autoriser l’option pour l’imposition
+des opérations mentionnées à l’art. 18, ch. 20 et 21, de la loi (sans la valeur du sol)
+s’il est établi qu’elles sont fournies à des institutions bénéficiaires au sens de
+l’art. 20, al. 1, let. a, en relation avec l’art. 21, al. 1 et 2, assujetties en Suisse ou non,
+à condition qu’il s’agisse de locaux administratifs, notamment des bureaux, des sal11
+12
+13
+
+RS 0.191.01
+RS 0.191.02
+Introduit par le ch. I de l'O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4353).
+
+13
+
+641.201
+
+Impôts
+
+les de conférences, des dépôts et des places de parking, ou de la résidence du chef
+d’une mission diplomatique, d’une mission permanente ou d’un poste consulaire. Au
+surplus, l’art. 26 de la loi s’applique.
 
 Section 10
 Remboursement de la TVA à des destinataires dont le domicile
@@ -874,12 +925,8 @@ Ayants droit
 
 1 A droit au remboursement de l’impôt quiconque importe des biens ou se fait four-
 
-nir sur le territoire suisse, à titre onéreux, des prestations des genres désignés aux
-art. 6 et 7 de la loi et qui, en outre:
-
-12
-13
-
+nir sur le territoire suisse, à titre onéreux, des prestations des genres désignés aux art.
+6 et 7 de la loi et qui, en outre:
 a.
 
 a son domicile ou son siège social à l’étranger, le lieu d’exploitation d’un
@@ -895,15 +942,6 @@ c.
 prouve sa qualité d’entrepreneur dans le pays où il a son domicile ou son
 siège social.
 
-RS 0.191.01
-RS 0.191.02
-
-13
-
-641.201
-
-Impôts
-
 2 Le droit au remboursement de l’impôt demeure lorsque le requérant:
 
 a.
@@ -916,9 +954,9 @@ b.
 ne fournit que des prestations de services pour lesquelles le destinataire doit
 acquitter l’impôt en vertu des art. 10, let. a, et 24 de la loi.
 
-3 Le remboursement de l’impôt suppose en outre que le pays du domicile ou du
+3 Le remboursement de l’impôt suppose en outre que le pays du domicile ou du siège
 
-siège social du requérant accorde la réciprocité.
+social du requérant accorde la réciprocité.
 Art. 29
 
 Etendue du remboursement de l’impôt
@@ -933,8 +971,18 @@ d’affaires soumis à l’impôt et à d’autres fins, le remboursement doit �
 pas justifiée par l’usage commercial au sens de l’art. 38, al. 2, de la loi. Pour les
 prestations qui, en vertu de l’art. 38, al. 5, de la loi, ne donnent droit qu’à la déduction de 50 % de l’impôt préalable, le remboursement de l’impôt payé n’est accordé
 que dans cette proportion.
-4 Les agences de voyages ayant leur siège à l’étranger n’ont pas droit au remboursement de l’impôt qui leur a été facturé sur le territoire suisse lors de l’acquisition de
+
+14
+
+Ordonnance relative à la loi sur la TVA
+
+641.201
+
+4 Les agences de voyages ayant leur siège à l’étranger n’ont pas droit au rembourse-
+
+ment de l’impôt qui leur a été facturé sur le territoire suisse lors de l’acquisition de
 biens et de prestations de services qu’elles refacturent comme tels à leurs clients.
+
 5 Les montants de l’impôt remboursables ne sont restitués que si leur somme atteint
 
 au moins 500 francs par année civile.
@@ -952,16 +1000,12 @@ Procédure
 
 fédérale des contributions, avec les documents nécessaires établis conformément à
 l’art. 37 de la loi.
+
 2 Le requérant désignera un représentant ayant son domicile ou son siège social en
+
 Suisse.
 
-14
-
-Ordonnance relative à la loi sur la TVA
-
 Section 11
-
-641.201
 
 Imprimés et médicaments
 (art. 90, al. 2, let. c, LTVA)
@@ -996,7 +1040,12 @@ portant un titre permanent, une numérotation continue, l’indication de la dat
 mode de parution, et ayant pour but d’informer ou de divertir.
 2 Ne sont pas réputés journaux et revues les imprimés servant à des fins publicitaires.
 
+15
+
+641.201
 Art. 34
+
+Impôts
 
 Fins publicitaires
 
@@ -1009,33 +1058,11 @@ Sont réputés médicaments au sens de l’art. 36, al. 1, let. a, ch. 8, de la 
 a.14 les médicaments prêts à l’emploi et les prémélanges pour aliments médicamenteux à usage vétérinaire classés dans les catégories de remise A à D;
 abis.15 les médicaments prêts à l’emploi au sens de l’art. 9, al. 2, let. b et c de la
 loi du 15 décembre 2000 sur les produits thérapeutiques16;
-b.17 les médicaments homéopathiques et anthroposophiques prêts à l’emploi
-dans la mesure où ils correspondent à la législation sur les produits thérapeutiques;
-
-14
-15
-16
-17
-
-Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-Introduite par le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3294).
-RS 812.21
-Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-
-15
-
-641.201
-
-Impôts
-
+b.17 les médicaments homéopathiques et anthroposophiques prêts à l’emploi dans
+la mesure où ils correspondent à la législation sur les produits thérapeutiques;
 c.
 
-les préparations magistrales, au sens strict, de la médecine classique ou
-complémentaire, qui sont utilisées pour prévenir, diagnostiquer (in vivo) ou
-traiter des maladies de l’homme ou des animaux;
+les préparations magistrales, au sens strict, de la médecine classique ou complémentaire, qui sont utilisées pour prévenir, diagnostiquer (in vivo) ou traiter des maladies de l’homme ou des animaux;
 
 d.
 
@@ -1069,8 +1096,30 @@ Exonération de l’impôt
 
 a.
 
+14
+15
+16
+17
+18
+19
+
+16
+
 les monnaies d’or émises par des Etats, des numéros 7118.9010 et
 9705.0000 du tarif douanier19;
+Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Introduite par le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3294).
+RS 812.21
+Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Abrogée par le ch. II 4 de l’O du 17 oct. 2001 (RO 2001 3294).
+RS 632.10 annexe
+
+Ordonnance relative à la loi sur la TVA
+
+641.201
 
 b.
 
@@ -1099,19 +1148,7 @@ L’impôt grevant les livraisons et les importations de biens ainsi que les pre
 de services, affectées à des opérations et à des importations au sens de l’art. 36, est
 déductible au titre de l’impôt préalable.
 
-18
-19
-
-16
-
-Abrogée par le ch. II 4 de l'O du 17 oct. 2001 (RO 2001 3294).
-RS 632.10 annexe
-
-Ordonnance relative à la loi sur la TVA
-
 Section 13
-
-641.201
 
 Report du paiement de l’impôt
 (art. 90, al. 2, let. e, LTVA)
@@ -1125,11 +1162,14 @@ Report du paiement de l’impôt à l’importation
 l’impôt dû sur l’importation de biens, mais déclarer celui-ci dans les décomptes
 d’impôt périodiques remis à l’Administration fédérale des contributions et le déduire
 au titre de l’impôt préalable, doit obtenir une autorisation.
-2 L’autorisation est délivrée par l’Administration fédérale des contributions.
-3 S’il est douteux que les conditions du report de l’impôt à l’importation soient remplies, l’Administration fédérale des douanes prélève l’impôt.
-4 L’Administration fédérale des contributions règle l’exécution après entente avec
-l’Administration fédérale des douanes.
 
+2 L’autorisation est délivrée par l’Administration fédérale des contributions.
+3 S’il est douteux que les conditions du report de l’impôt à l’importation soient rem-
+
+plies, l’Administration fédérale des douanes prélève l’impôt.
+4 L’Administration fédérale des contributions règle l’exécution après entente avec
+
+l’Administration fédérale des douanes.
 Art. 39
 
 Conditions de la délivrance de l’autorisation
@@ -1155,17 +1195,22 @@ d.
 
 qu’il indique régulièrement dans les décomptes d’impôt périodiques remis à
 l’Administration fédérale des contributions des excédents de l’impôt préalable dépassant 50 000 francs par année qui proviennent d’importations et
+17
+
+641.201
+
+Impôts
+
 d’exportations de biens au sens de la let. b et qui résultent du paiement de
 l’impôt à l’importation à l’Administration fédérale des douanes;
-
 e.
 
 qu’il offre toutes les garanties quant au bon déroulement de la procédure et
 qu’il n’a pas enfreint les prescriptions fiscales.
 
 2 L’autorisation peut être subordonnée à la fourniture de sûretés destinées à couvrir
-
 les prétentions présumées.
+
 Art. 40
 
 Disparition des conditions de l’autorisation
@@ -1181,29 +1226,24 @@ Retrait de l’autorisation
 déroulement de la procédure ou s’il a enfreint les prescriptions fiscales. Dans les cas
 de peu de gravité, le maintien de l’autorisation peut être subordonné à la fourniture
 de sûretés destinées à couvrir les prétentions présumées.
-17
+2 Aucune nouvelle autorisation ne pourra être accordée dans les cinq ans qui suivront
 
-641.201
-
-Impôts
-
-2 Aucune nouvelle autorisation ne pourra être accordée dans les cinq ans qui sui-
-
-vront la fin de l’année au cours de laquelle un retrait sera entré en force.
+la fin de l’année au cours de laquelle un retrait sera entré en force.
 Art. 42
 
 Non-perception de l’impôt sur les opérations réalisées sur
 le territoire suisse
 
 1 Dans la mesure où, après avoir été importés, les biens visés à l’art. 39, al. 1, let. b,
+
 sont façonnés ou transformés sur le territoire suisse, l’assujetti peut être autorisé à
 livrer lesdits biens façonnés ou transformés à d’autres assujettis sans leur facturer
 l’impôt.
 2 Les art. 39, 40 et 41 sont applicables par analogie.
 
 Section 14
-Transmission et conservation électronique de données et d’informations
-par des tiers
+Transmission et conservation électronique de données et
+d’informations par des tiers
 (art. 90, al. 2, let. h, LTVA)
 
 Art. 43
@@ -1214,6 +1254,9 @@ Force probante
 
 ment ou de façon analogue et qui sont pertinentes pour la déduction de l’impôt préalable, pour la perception ou pour le recouvrement de l’impôt ont la même force
 probante que celles qui sont lisibles sans moyen auxiliaire, pour autant que les conditions suivantes soient remplies:
+
+18
+
 a.
 
 preuve de l’origine;
@@ -1222,7 +1265,11 @@ b.
 
 preuve de l’intégrité;
 
+Ordonnance relative à la loi sur la TVA
+
 c.
+
+641.201
 
 incontestabilité de l’envoi et de la réception.
 
@@ -1241,14 +1288,8 @@ garantir que ces données et ces informations puissent être lisibles en tout te
 fédérale des contributions d’accéder directement aux données conservées électroniquement ou de façon analogue.
 2 En ce qui concerne la tenue et la conservation par un moyen électronique ou de
 façon analogue des livres comptables, des pièces comptables et de la correspondance
-
-18
-
-Ordonnance relative à la loi sur la TVA
-
-641.201
-
 commerciale, les prescriptions de l’art. 957 du code des obligations (CO)20 sont applicables par analogie.
+
 Art. 45
 
 Dispositions d’exécution
@@ -1266,6 +1307,12 @@ Art. 46
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+20
+21
+22
+23
+
 a.
 
 l’ordonnance du 26 juin 1995 relative au dégrèvement de la taxe sur la valeur ajoutée pour les missions diplomatiques, les missions permanentes, les
@@ -1279,6 +1326,16 @@ des destinataires dont le domicile ou le siège social est à l’étranger22;
 c.
 
 l’ordonnance du 14 décembre 1994 relative à la délimitation des biens imposables au taux réduit23;
+RS 220
+[RO 1995 2888]
+[RO 1994 3162]
+[RO 1994 3164]
+
+19
+
+641.201
+
+Impôts
 
 d.
 
@@ -1296,34 +1353,19 @@ Disposition transitoire
 
 Jusqu’à l’entrée en vigueur des dispositions d’exécution du département sur la
 transmission et sur la conservation électronique de données et d’informations, les
-assujettis n’ont pas le droit de transmettre, de recevoir ni de conserver exclusivement par un moyen électronique ou de façon analogue les pièces comptables qui
-sont pertinentes pour la déduction de l’impôt préalable, pour la perception ou pour
-le recouvrement de l’impôt.
-
-20
-21
-22
-23
-24
-25
-
-RS 220
-[RO 1995 2888]
-[RO 1994 3162]
-[RO 1994 3164]
-[RO 1994 3166]
-[RO 1994 3168]
-
-19
-
-641.201
+assujettis n’ont pas le droit de transmettre, de recevoir ni de conserver exclusivement
+par un moyen électronique ou de façon analogue les pièces comptables qui sont pertinentes pour la déduction de l’impôt préalable, pour la perception ou pour le recouvrement de l’impôt.
 
 Art. 48
-
-Impôts
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
+24
+25
+
 20
+
+[RO 1994 3166]
+[RO 1994 3168]
