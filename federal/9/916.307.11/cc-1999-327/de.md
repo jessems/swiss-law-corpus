@@ -4,8 +4,8 @@ sr: "916.307.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/327"
 title: "Verordnung des BLW vom 16. Juni 1999 über die GVO-Futtermittelliste"
 lang: "de"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/327/19990701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-327-19990701-de-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/327/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-327-20000901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,17 +14,17 @@ Verordnung des BLW
 
 916.307.11
 
-vom 16. Juni 1999 (Stand am 17. August 1999)
+vom 16. Juni 1999 (Stand am 15. August 2000)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 6 Absatz 3 der Futtermittel-Verordnung vom 26. Mai 19991,
 verordnet:
+
 Art. 1
 
 Liste der zugelassenen Ausgangsprodukte und Einzelfuttermittel
 
-Die zugelassenen gentechnisch veränderten Ausgangsprodukte und Einzelfuttermittel
-sind in der Liste im Anhang aufgeführt.
+Die zugelassenen gentechnisch veränderten Ausgangsprodukte und Einzelfuttermittel sind in der Liste im Anhang aufgeführt.
 Art. 2
 
 Inkrafttreten
@@ -42,7 +42,7 @@ SR 916.307
 
 Landwirtschaft
 
-Anhang
+Anhang2
 (Art. 1)
 
 Liste der zugelassenen gentechnisch veränderten
@@ -60,6 +60,10 @@ Mais (Bt 176) (Novartis)
 alle
 
 Mais (Bt 11) (Novartis)
+
+alle
+
+Mais (MON810) (Monsanto)
 
 alle
 
@@ -89,3 +93,8 @@ oder in Kanada zugelassen sind
 Sojakuchen
 
 2
+
+2
+
+Bereinigt gemäss Ziff. I der V des BLW vom 27. Juli 2000, in Kraft seit 1. Sept. 2000
+(AS 2000 2037).
