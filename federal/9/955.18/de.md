@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2297_2297_2297"
 title: "Verordnung vom 20. August 1998 über das Register der Kontrollstelle für die Bekämpfung der Geldwäscherei (RegV-GwG)"
 short: "RegV-GwG"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2297_2297_2297/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2297_2297_2297-20000401-de-pdf-a.pdf"
+version: "2001-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2297_2297_2297/20010915/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2297_2297_2297-20010915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für die Bekämpfung der Geldwäscherei
 955.18
 
 (RegV-GwG)
-vom 20. August 1998 (Stand am 16. Mai 2000)
+vom 20. August 1998 (Stand am 4. September 2001)
 
 Die Kontrollstelle für die Bekämpfung der Geldwäscherei (Kontrollstelle),
 gestützt auf die Artikel 18 und 41 des Geldwäschereigesetzes vom
@@ -30,7 +30,7 @@ Gegenstand
 
 Diese Verordnung regelt den Betrieb und die Benützung des im GwG vorgesehenen
 Registers über die Finanzintermediäre und die Selbstregulierungsorganisationen
-(Register) durch die Kontrollstelle .
+(Register) durch die Kontrollstelle.
 Art. 2
 
 Zweck
@@ -262,17 +262,22 @@ Art. 7
 
 Weitergabe von Daten
 
-1 Die Kontrollstelle kann einer Drittperson auf Verlangen bekannt geben, ob ein Fi-
+1 Die Kontrollstelle kann einer Drittperson auf Verlangen bekannt geben, ob ein
 
-nanzintermediär über eine Bewilligung nach Artikel 14 GwG verfügt oder ob er einer Selbstregulierungsorganisation angeschlossen ist.
+Finanzintermediär über eine Bewilligung nach Artikel 14 GwG verfügt oder ob er
+einer Selbstregulierungsorganisation angeschlossen ist. Sie kann die Namen und
+Adressen der Finanzintermediäre, die über eine Bewilligung nach Artikel 14 GwG
+verfügen oder einer Selbstregulierungsorganisation angeschlossen sind, durch ein
+elektronisches Abrufverfahren (Internet) zugänglich machen.4
 2 Sie kann die Liste der anerkannten Selbstregulierungsorganisationen jederzeit weitergeben.
 3 Sie kann der Meldestelle und den spezialgesetzlichen Aufsichtsbehörden Daten aus
 
 dem Register weitergeben.
 4 Sie kann den Strafverfolgungsbehörden des Bundes und der Kantone im Rahmen
 
-der Amtshilfe und der Einhaltung von Artikel 19 des Datenschutzgesetzes vom 19.
-Juni 19924 Daten weitergeben. Sie gibt keine Daten weiter, namentlich wenn die ersuchende Behörde die Auskünfte direkt beim Betroffenen anfordern kann.
+der Amtshilfe und der Einhaltung von Artikel 19 des Datenschutzgesetzes vom
+19. Juni 19925 Daten weitergeben. Sie gibt keine Daten weiter, namentlich wenn die
+ersuchende Behörde die Auskünfte direkt beim Betroffenen anfordern kann.
 5 Sie kann zudem ausländischen Finanzmarktaufsichtsbehörden Daten aus dem Re-
 
 gister weitergeben, wenn die Voraussetzungen nach Artikel 31 Absätze 2 und 3
@@ -296,24 +301,34 @@ digkeit und über deren Aktualität informiert werden. Sie dürfen die Daten nur
 denjenigen Zweck gebrauchen, für den sie ihnen weitergegeben wurden. Sie müssen
 über die Nutzungsbeschränkungen und darüber, dass die Kontrollstelle das Recht
 hat, Auskunft über die Nutzung der Daten zu verlangen, informiert werden.
-Art. 9
 
-Chiffrierung
-
-Werden Daten aus dem Register elektronisch übermittelt, so müssen sie vollständig
-chiffriert werden.
+4
+5
 
 4
 
-4
-
+Zweiter Satz eingefügt durch Ziff. I der V der Kontrollstelle vom 12. Juli 2001, in Kraft
+seit 15. Sept. 2001 (AS 2001 2144).
 SR 235.1
 
 Register der Kontrollstelle
 
-Art. 10
-
 955.18
+
+4 Vorbehalten bleibt die Weitergabe im Abrufverfahren nach Artikel 7 Absatz 1
+
+zweiter Satz.6
+Art. 9
+
+Chiffrierung
+
+1 Werden Daten aus dem Register elektronisch übermittelt, so müssen sie vollständig
+
+chiffriert werden.
+2 Vorbehalten bleibt die Weitergabe im Abrufverfahren nach Artikel 7 Absatz 1
+
+zweiter Satz.7
+Art. 10
 
 Verweigerung der Weitergabe von Daten
 
@@ -338,25 +353,26 @@ Löschung der Daten
 
 Nach Ablauf der Frist gemäss Artikel 11 muss ein Datenblock vollständig gelöscht
 werden.
-Art. 135
+Art. 138
 
 Datensicherheit und automatische Protokollierung
 
 Zur Gewährleistung der Datensicherheit und zur automatischen Protokollierung der
-Datenbearbeitung gelten die Verordnung vom 14. Juni 19936 zum Bundesgesetz
-über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 20007.
-Art. 14
+Datenbearbeitung gelten die Verordnung vom 14. Juni 19939 zum Bundesgesetz
+über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200010.
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
-
-5
 6
 7
+8
+9
+10
 
-Fassung gemäss Anhang Ziff. II 17 der Bundesinformatikverordnung vom 23. Febr.
-2000, in Kraft seit 1. April 2000 (SR 172.010.58).
+Eingefügt durch Ziff. I der V der Kontrollstelle vom 12. Juli 2001, in Kraft
+seit 15. Sept. 2001 (AS 2001 2144).
+Eingefügt durch Ziff. I der V der Kontrollstelle vom 12. Juli 2001, in Kraft
+seit 15. Sept. 2001 (AS 2001 2144).
+Fassung gemäss Anhang Ziff. II 17 der Bundesinformatikverordnung
+vom 23. Febr. 2000, in Kraft seit 1. April 2000 (SR 172.010.58).
 SR 235.11
 SR 172.010.58
 
@@ -364,6 +380,12 @@ SR 172.010.58
 
 955.18
 
-6
+Art. 14
 
 Geldwäscherei
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
+
+6
