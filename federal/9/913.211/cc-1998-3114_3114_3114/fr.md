@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3114_3114_3114"
 title: "Ordonnance de l'OFAG du 7 décembre 1998 sur l'échelonnement des taux forfaitaires de l'aide à l'investissement (OFOR)"
 short: "OFOR"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3114_3114_3114/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3114_3114_3114-20000101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3114_3114_3114/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3114_3114_3114-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ de l’aide à l’investissement
 913.211
 
 (OFOR)
-du 7 décembre 1998 (Etat le 1er février 2000)
+du 7 décembre 1998 (Etat le 28 décembre 2001)
 
 L’Office fédéral de l’agriculture,
-vu les art. 19, al. 4, 43, al. 5 et 46, al. 5, de l’ordonnance du 7 décembre 1998 1 sur
+vu les art. 19, al. 4, 43, al. 5 et 46, al. 5, de l’ordonnance du 7 décembre 19981 sur
 les améliorations structurelles,
 arrête:
 
@@ -48,22 +48,24 @@ b.
 conformément au taux moyen des zones concernées, lorsque la part de la
 surface agricole utile située dans différentes zones représente un à deux tiers.
 
-Art. 3
+Art. 32
 
 Aide à l’investissement maximale par exploitation
 
-L’aide à l’investissement allouée pour les bâtiments d’exploitation est plafonnée à
+1 L’aide à l’investissement allouée pour les bâtiments d’exploitation est plafonnée à
+
 40 unités de gros bétail (UGB) par exploitation. Pour les bâtiments communautaires
-(communautés d’exploitation et d’élevage et communautés similaires), elle est limitée à 80 UGB, un maximum de 40 UGB étant imputable par membre.
-Art. 4
+(communautés d’exploitation et d’élevage et communautés similaires), la contribution est limitée à 80 UGB, un maximum de 40 UGB étant imputable par membre.
+2 En ce qui concerne les bâtiments communautaires dépassant la limite de 80 UGB,
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1 er janvier 1999.
+les UGB supplémentaires imputables donnent droit, dans toutes les zones, à l’octroi
+de crédits d’investissements fixés comme suit:
 
 RO 1998 3114
 1
 RS 913.1
+2
+Nouvelle teneur selon le ch. I de l'O de l'OFAG du 5 déc. 2001 (RO 2001 3545).
 
 1
 
@@ -71,7 +73,30 @@ RS 913.1
 
 Agriculture
 
-Annexe2
+a.
+
+pour les animaux consommant des fourrages grossiers, la moitié du forfait
+applicable à la région de plaine, sans la zone des collines, selon le tableau
+C. 2 à l’annexe;
+
+b.
+
+pour les porcs et la volaille, la moitié des forfaits prévus au tableau E à
+l’annexe.
+
+Art. 4
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1999.
+
+2
+
+Echelonnement des taux forfaitaires de l'aide à l'investissement
+
+913.211
+
+Annexe3
 (art. 1)
 
 Taux forfaitaires de l’aide à l’investissement
@@ -90,14 +115,14 @@ Catégorie 3
 1.20–2.19
 ≥2.20
 
-50 000
-90 000
-130 000
+60 000
+120 000
+150 000
 
 Les unités de main-d’œuvre standard sont calculées conformément à l’art. 3 de
-l’ordonnance du 7 décembre 19983 sur la terminologie agricole.
+l’ordonnance du 7 décembre 19984 sur la terminologie agricole.
 L’aide initiale de la catégorie 1 n’est accordée que dans les régions visées à l’art. 89,
-al. 2, de la loi sur l’agriculture 4.
+al. 2, de la loi du 29 avril 1998 sur l’agriculture5.
 
 B. Crédits d’investissements alloués pour les maisons d’habitation
 Elément
@@ -123,19 +148,20 @@ Logement des parents (Stöckli)
 
 Les taux sont réduits de moitié pour les entreprises exploitées à titre accessoire répondant aux conditions de l’art. 89, al. 2, de la loi sur l’agriculture.
 
-2
 3
 4
+5
 
-2
-
-Mise à jour selon le ch. I de l'O de l'OFAG du 23 déc. 1999 (RO 2000 238).
+Mise à jour selon le ch. I de l’O de l’OFAG du 23 déc. 1999 (RO 2000 238) et le ch. II de
+l'O de l'OFAG du 5 déc. 2001 (RO 2001 3545).
 RS 910.91
 RS 910.1
 
+3
+
 913.211
 
-Echelonnement des taux forfaitaires de l'aide à l'investissement
+Agriculture
 
 C. Aide à l’investissement accordée pour les bâtiments d’exploitation
 destinés aux animaux consommant des fourrages grossiers
@@ -155,7 +181,7 @@ collines exclue montagne I
 Zones de montagne
 II à IV
 
-Construction de bâtiments d’exploitation ou transformation équiv alente
+Construction de bâtiments d’exploitation ou transformation équivalente
 Construction
 
 Forfait de
@@ -260,6 +286,8 @@ dont contribution fédérale
 Fosse à purin et fumière
 dont contribution fédérale
 
+4
+
 30
 
 40
@@ -274,11 +302,10 @@ m3
 60
 
 22.50–26.50 30.00–25.50
-3
 
 913.211
 
-Agriculture
+Echelonnement des taux forfaitaires de l'aide à l'investissement
 
 Contributions fédérale et cantonale en francs
 dont contribution fédérale, selon la capacité financière du
@@ -327,7 +354,7 @@ collines exclue montagne I
 Zones de montagne
 II à IV
 
-Construction de bâtiments d’exploitation ou transformation équiv alente
+Construction de bâtiments d’exploitation ou transformation équivalente
 Construction
 Construction SST
 
@@ -395,16 +422,19 @@ m3
 
 Construction d’éléments
 
-4
+5
 
 913.211
 
-Echelonnement des taux forfaitaires de l'aide à l'investissement
+Agriculture
 
 C. 3 Dispositions s’appliquant aux contributions et aux crédits d’investissements
-a. s’agissant de la construction d’éléments et des transformations, la somme
+a.
+
+s’agissant de la construction d’éléments et des transformations, la somme
 des forfaits partiels ne peut en aucun cas dépasser le forfait accordé pour un
 bâtiment d’exploitation neuf.
+
 b.
 
 les taux sont réduits de 40% pour les bergeries, sauf celles destinées aux
@@ -418,85 +448,77 @@ exploitations qui ne gardent pas d’animaux consommant des fourrages grossiers.
 D. Aide à l’investissement accordée pour les bâtiments alpestres
 Elément, partie de bâtiment, unité
 
-Contributions fédérale et
-cantonale en francs
+Contributions fédérale
+et cantonale en francs
 
-Crédit d’investissement en
-francs
+Crédit d’investissement en francs
 
 dont contribution fédérale, selon
 la capacité financière du canton
 
-Chalet d’alpage (habitation); jeune
-bétail et 59 vaches au maximum
+Chalet d’alpage (habitation);
+jeune bétail et 59 vaches au maximum
+dont contribution fédérale
 
 40 000
 
+Chalet d’alpage (habitation); dès 60 vaches
 dont contribution fédérale
-
-20 000–23 530
-
-Chalet d’alpage (habitation); dès
-60 vaches
 
 60 000
-
-dont contribution fédérale
-
 30 000–35 300
 
-Locaux et installations destinés à la
-1 200
-fabrication et au stockage de fromage,
-par vache laitière
+35 000
+
+20 000–23 530
+60 000
+
+Locaux et installations destinés à la fabrication
+et au stockage de fromage, par vache laitière 1200
+dont contribution fédérale
+600–710
+
+1500
+
+Etable, y compris fosse à purin et fumière,
+par UGB
 dont contribution fédérale
 
-600– 710
+1000
+500–590
 
-Etable, y compris fumière et fosse à
-purin, par UGB
-
-1 000
-
-dont contribution fédérale
-
-500– 590
+1200
 
 Porcherie, y compris fosse à purin et
-fumière, par place de porc à l’engrais
-(PPE)
-
-350
-
+fumière,par place de porc à l’engrais (PPE)
 dont contribution fédérale
 
-175– 210
+350
+175–210
 
-30 000
+300
 
-50 000
+Dispositions s’appliquant aux aides à l’investissement pour bâtiments alpestres:
+Une aide est accordée au maximum pour une place de porc à l’engrais par vache
+laitière.
+Les montants maximums par UGB fixés aux art. 19, al. 2, let. b (contribution
+fédérale de 2200 à 2600 francs) et 46, al. 2, let. c (crédit d’investissement de
+3000 francs) de l’ordonnance du 7 décembre 1998 sur les améliorations structurelles6 ne peuvent pas être dépassés.
 
-1 000
+6
 
-800
+6
 
-250
-
-5
+RS 913.1
 
 913.211
 
-Agriculture
-
-Dispositions s’appliquant aux contributions et aux crédits d’investissements
-Une aide maximale d’une place de porc à l’engrais est accordée par vache laitière.
-Les montants maximums fixés aux art. 19, al. 2, let. b et 46, al. 2, let. c, de
-l’ordonnance du 7 décembre 19985 sur les améliorations structurelles ne peuvent pas
-être dépassés.
+Echelonnement des taux forfaitaires de l'aide à l'investissement
 
 E. Crédits d’investissements accordés pour les bâtiments d’exploitation
 destinés aux porcs et à la volaille
-Construction de l’étable, des locaux destinés au stockage des fourrages, de la fosse à purin et de la fumière
+Construction de l’étable, des locaux destinés au stockage des fourrages,
+de la fosse à purin et de la fumière
 Espèce
 
 Unité
@@ -510,10 +532,6 @@ SST, par unité en francs
 
 Truies d’élevage, y compris
 porcelets et part du verrat
-Porcs à l’engrais
-Poules pondeuses
-Volaille d’élevage et
-d’engraissement
 
 Place
 
@@ -521,20 +539,35 @@ Place
 
 2550
 
+Porcs à l’engrais
+
 Place
-100 places
-100 places
 
 260
-3000
-1400
 
 300
-3550
-1650
 
-5
+Poules pondeuses
 
-6
+100 places
 
-RS 913.1
+3500
+
+4200
+
+Volaille d’élevage et
+d’engraissement
+
+100 places
+
+1700
+
+2000
+
+7
+
+913.211
+
+8
+
+Agriculture
