@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/485_485_485"
 title: "Ordonnance de l'Office fédéral de la communication du 9 décembre 1997 sur les installations de télécommunication"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/485_485_485/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-485_485_485-20000501-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/485_485_485/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-485_485_485-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 9 décembre 1997 (Etat le 25 avril 2000)
+du 9 décembre 1997 (Etat le 28 décembre 2000)
 
 L’Office fédéral de la communication,
 vu l’article 31, 2e et 5e alinéas, de la loi du 30 avril 19971 sur les télécommunications (LTC);
@@ -137,49 +137,55 @@ Art. 1b6
 
 Informations à l’usager
 
-1 Les informations accompagnant les installations de radiocommunication doivent
+1 Les installations de télécommunication doivent être accompagnées des informa-
 
-indiquer:
+tions sur l’usage auquel elles sont destinées.7
+1bis Les informations accompagnant les installations de radiocommunication doivent
+
+en outre indiquer:
 a.
 
 sur l’emballage au moins, que l’installation peut être exploitée en Suisse;
 
 b.
 
-dans le mode d’emploi, sur l’emballage ou sur l’installation, que l’exploitation de l’installation est soumise, le cas échéant, à des restrictions, à concession ou à autorisation.
+dans le mode d’emploi, sur l’emballage ou sur l’installation, que l’exploitation de l’installation est soumise, le cas échéant, à des restrictions, à concession ou à autorisation.8
 
 2 Il doit ressortir des informations accompagnant les installations terminales de télécommunication à quelles interfaces des réseaux de télécommunication elles peuvent
 être raccordées.
-3 Les informations mentionnées aux al. 1 et 2 doivent être mises en évidence.
-4
+3 Les informations mentionnées aux al. 1, 1bis et 2 doivent être mises en évidence.9
+4 Elles doivent être rédigées dans les langues officielles de la Suisse.
 
-Elles doivent être rédigées dans les langues officielles de la Suisse.
+6
+7
+8
+9
+
+2
+
+Introduit par le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
+Introduit par le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
+
+Installations de télécommunications - O de l’OFCOM
 
 Art. 2
+
+784.101.21
 
 Numéro d’identification
 
 1
 
 La représentation graphique du numéro d’identification de l’organisme responsable
-de l’évaluation de la conformité ou de l’homologation est la suivante:7
+de l’évaluation de la conformité ou de l’homologation est la suivante:10
 a.
-6
-7
-
-2
 
 pour l’homologation:
-
-Introduit par le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
-
-Installations de télécommunications - O de l’OFCOM
-
-784.101.21
-
 BAKOM yy.iiii.A.B.
-b.8 pour la procédure de contrôle interne de la fabrication plus essais spécifiques
+
+b.11 pour la procédure de contrôle interne de la fabrication plus essais spécifiques
 (annexe III OIT), à la condition que les séries d’essais radio essentielles
 aient été choisies par l’organisme, pour la procédure du dossier de construction technique (annexe IV OIT) et pour la procédure d’assurance qualité
 complète (annexe V OIT) :
@@ -187,59 +193,63 @@ complète (annexe V OIT) :
 BAKOM X
 2. pour les autres organismes d’évaluation de la conformité :
 SAS-aaaa X
-c....9
+c.
+
+...12
+
 2
 
-Dans les représentations graphiques mentionnées au 1er alinéa, les chiffres et lettres
-ont la signification suivante:
+Dans les représentations graphiques mentionnées à l’al. 1, les chiffres et lettres ont
+la signification suivante:13
 a.
 
 SAS-aaaa: numéro d’accréditation délivré par le Service d’accréditation
 suisse;
 
-b.10 yy. : les deux derniers chiffres de l’année où le certificat d’homologation a
+b.14 yy. : les deux derniers chiffres de l’année où le certificat d’homologation a
 été délivré par l’organisme d’évaluation de la conformité (al. 1, let. a);
-c.11 iiii : numéro individuel à quatre chiffres attribué à un type d’installation de
+c.15 iiii : numéro individuel à quatre chiffres attribué à un type d’installation de
 télécommunication (al. 1, let. a) ;
-d.
-
-A.: catégorie à laquelle appartient l’installation de télécommunication, selon
-la liste figurant à l’annexe 2 (1er al., let. a et b);
-
-e.
-
-B.:
+d.16 A.: catégorie à laquelle appartient l’installation de télécommunication, selon
+la liste figurant à l’annexe 2 (al. 1, let. a);
+e.17 B.:
 1. N, si l’installation peut directement être reliée à celles d’un fournisseur
-de services destinés au public (1er al., let. a et b), ou
+de services destinés au public (al. 1., let. a), ou
 2. P, si l’installation ne peut être qu’indirectement reliée à celles d’un
-fournisseur de services destinés au public (1er al., let. a et b);
-
-f.12 X :
+fournisseur de services destinés au public (al 1, let. a);
+f.18 X :
 1. III en cas de procédure de contrôle interne de la fabrication plus essais
 spécifiques (al. 1, let. b) ;
-2. IV en cas de procédure du dossier de construction technique (al. 1, let.
-b) ;
-3. V en cas de procédure d’assurance qualité complète (al. 1, let. b) ;
-
-8
-9
 10
 11
 12
+13
+14
+15
+16
+17
+18
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
-Abrogée par le ch. I de l'O de l'OFCOM du 17 avril 2000 (RO 2000 1077).
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 17 avril 2000 (RO 2000 1077).
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 17 avril 2000 (RO 2000 1077).
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 17 avril 2000 (RO 2000 1077).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
+Abrogée par le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
 
 3
 
 784.101.21
 
-Art. 2a13
-
 Télécommunications
+
+2. IV en cas de procédure du dossier de construction technique (al. 1, let.
+b) ;
+3. V en cas de procédure d’assurance qualité complète (al. 1, let. b) ;
+Art. 2a19
 
 Identificateurs de catégories
 
@@ -263,19 +273,19 @@ Remise d’installations de télécommunication
 
 Les installations de télécommunication visées à l’article 20, 1er alinéa, lettre a, OIT
 ne peuvent être remises contre quittance qu’à des autorités militaires, à des organismes de la protection civile et à d’autres organismes agissant dans des situations extraordinaires (art. 31, 5e al., LTC).
-2
+2 Les installations émettrices pour radioamateurs qui sont mises en place et ex-
 
-Les installations de télécommunication visées à l’article 20, 1er alinéa, lettres e et f,
-OIT peuvent être remises uniquement:
+ploitées dans la gamme de fréquences inférieure à 30 MHz, ainsi que celles qui peuvent, dans la gamme de fréquences supérieure à 30 MHz, être mises en place et exploitées exclusivement sur des fréquences assignées aux radioamateurs, peuvent être
+remises uniquement:
 a.
 
-aux titulaires d’une concession de radioamateur au sens de l’article 23 de
-l’ordonnance du 6 octobre 199714 sur la gestion des fréquences et les concessions de radiocommunication, contre quittance et présentation de ladite
+aux titulaires d’une concession de radioamateur au sens de l’art. 23 de
+l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication20, contre quittance et présentation de ladite
 concession;
 
 b.
 
-aux commerçants, contre quittance.
+aux commerçants, contre quittance.21
 
 3
 
@@ -285,9 +295,24 @@ Elle ne doit pas être signée lorsque les installations sont envoyées par la p
 4
 
 Quiconque remet une installation de télécommunication mentionnée aux 1er et
-2e alinéas doit conserver la quittance pendant deux années.
+2 alinéas doit conserver la quittance pendant deux années.
+e
+
+19
+20
+21
+
+4
+
+Introduit par le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
+RS 784.102.1
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
+
+Installations de télécommunications - O de l’OFCOM
 
 Art. 4
+
+784.101.21
 
 Disposition applicable en cas de modification des normes techniques
 
@@ -299,36 +324,34 @@ le marché sur la base des anciennes normes techniques si elle a fait l’objet 
 procédure d’évaluation de la conformité dans le délai d’une année à compter de
 l’entrée en vigueur de la modification.
 2
-
 Les installations qui sont basées sur les anciennes normes techniques et qui font
 l’objet d’une demande d’évaluation de la conformité pendante à l’échéance du délai
 prévu au 1er alinéa pourront encore être offertes et mises sur le marché si la demande
-13
-14
-
-4
-
-Introduit par le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
-RS 784.102.1
-
-Installations de télécommunications - O de l’OFCOM
-
-784.101.21
-
 déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
+
+Art. 4a22
+
+Disposition applicable en cas d’application d’exigences essentielles
+additionnelles
+
+Lorsque l’office décide que des exigences essentielles additionnelles au sens des
+art. 3, al. 3, et 31a OIT sont applicables, les installations de télécommunication concernées peuvent, sauf disposition contraire, encore être offertes et mises sur le marché sans satisfaire aux nouvelles exigences essentielles pendant un délai d’un an à
+compter de l’entrée en vigueur de la décision.
 Art. 5
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’Office fédéral de la communication du 1er mai 199215 sur les spécifications techniques concernant les installations d’usagers est abrogée.
+L’ordonnance de l’Office fédéral de la communication du 1er mai 199223 sur les spécifications techniques concernant les installations d’usagers est abrogée.
 Art. 6
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-15
+22
+23
 
+Introduit par le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
 [RO 1992 1114, 1993 3352, 1995 218 3051, 1996 608 1521, 1997 1680]
 
 5
@@ -337,7 +360,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1998.
 
 Télécommunications
 
-Annexe 116
+Annexe 124
 (art. 1, al. 1)
 
 Exigences essentielles applicables au sens des art. 3, al. 3, et 31a
@@ -349,17 +372,17 @@ Exigence(s) essentielle(s) applicable(s)
 
 ---
 
-16
+24
 
 6
 
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 17 avril 2000 (RO 2000 1077).
-
-784.101.21
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077).
 
 Installations de télécommunications - O de l’OFCOM
 
-Annexe 1a*17
+784.101.21
+
+Annexe 1a*25
 (art. 1, al. 2)
 
 Interfaces prescrites selon l’art. 4a, al. 1, OIT
@@ -385,9 +408,10 @@ bande de 9 kHz à 25 MHz (électromagnétique) et de 9 kHz
 à 30 MHz (inductif) sur des fréquences collectives.
 R0007 Prescriptions techniques concernant l’interface des installa- Aéronautique
 tions de radiocommunication de sécurité aérienne opérant NAV / COM
-dans la bande de 108 MHz à 137 MHz, ainsi que d'autres (AM)
+dans la bande de 108 MHz à 137 MHz, ainsi que d’autres (AM)
 installations de radiocommunication opérant dans la bande
-de 30 MHz à 1000 MHz, exploitées en modulation d'amplitude.
+de 30 MHz à 1000 MHz, exploitées en modulation
+d’amplitude.
 R0011 Prescriptions techniques concernant l’interface des installa- Radar
 tions radar.
 R0015 Prescriptions techniques concernant l’interface des installa- PMR Data
@@ -396,14 +420,14 @@ bande de 30 MHz à 1000 MHz du service mobile terrestre
 sur des fréquences exclusives ou communes.
 R0016 Prescriptions techniques concernant l’interface des installa- Liaison dirigée
 tions de radiocommunication à faisceaux hertziens opérant 1,5 GHz
-avec un petit nombre de canaux dans la bande de 1,5 GHz.
 
 * Le texte des prescriptions techniques n’est pas publié au RO. Il peut être obtenu auprès
 du Centre d’information suisse sur les règles techniques (switec), Mühlebachstrasse 54,
 8008 Zurich, ou auprès de Protelecom, Laupenstrasse 18a, 3001 Berne.
-17
+25
 
-Introduite par le ch. I de l'O de l'OFCOM du 17 avril 2000 (RO 2000 1077).
+Introduite par le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1077). Mise à jour
+selon le ch. II de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3017).
 
 7
 
@@ -417,11 +441,12 @@ Télécommunications
 
 Mot clé
 
+avec un petit nombre de canaux dans la bande de 1,5 GHz.
 R0017 Prescriptions techniques concernant l’interface des installa- Liaison dirigée
 tions de radiocommunication à faisceaux hertziens opérant 23-38 GHz
 dans la bande de 23 GHz à 38 GHz.
 R0018 Prescriptions techniques concernant l’interface des équipe- Avalanches
-ments de radiolocalisation des victimes d'avalanches.
+ments de radiolocalisation des victimes d’avalanches.
 R0019 Prescriptions techniques concernant l’interface des équipe- SRD
 ments de radiocommunication à faible portée, destinés à la 25-1000 MHz
 transmission de données ou de la parole et opérant dans la
@@ -430,7 +455,7 @@ R0020 Prescriptions techniques concernant l’interface des systèmes On-site pa
 de recherche de personnes sur site, opérant sur des fréquences collectives, dans la bande de 16 kHz à 150 kHz (installations inductives) ou dans la bande de 25 MHz à 470 MHz
 (installations HF).
 R0023 Prescriptions techniques concernant l’interface des récep- TELEPAGE
-teurs d'appel des services mobiles terrestres opérant dans la
+teurs d’appel des services mobiles terrestres opérant dans la
 bande de 30 MHz à 1000 MHz.
 R0024 Prescriptions techniques concernant l’interface des stations ERMES
 de base opérant dans le réseau de radiocommunication
@@ -524,7 +549,7 @@ Télécommunications
 Mot clé
 
 R0054 Prescriptions techniques concernant l’interface pour réseaux RLAN
-locaux d'entreprise sans fils (RLANs) opérant à 2,4 GHz en
+locaux d’entreprise sans fils (RLANs) opérant à 2,4 GHz en
 CDMA pour les systèmes de données à large bande.
 R0055 Prescriptions techniques concernant l’interface des réémet- PMR
 teurs de radiocommunication professionnelle (PMR).
@@ -538,6 +563,19 @@ tions de radiocommunication à faisceaux hertziens pointmultipoint dans la bande
 R0059 Prescriptions techniques concernant l’interface des installa- Avertisseur de
 tions radar avertisseur de distance opérant dans la bande de distance
 76 GHz à 77 GHz.
+R0061 Prescriptions techniques concernant l’interface pour réseaux RLAN
+locaux d’entreprise sans fils (RLANs) opérant à 5 et 17 GHz 5 / 17 GHz
+en modulation à spectre étalé pour les systèmes de données HIPERLAN
+à large bande.
+R0062 Prescriptions techniques concernant l’interface des installa- TETRA
+tions avec accès TETRA opérant dans une bande de frécivil
+quence supérieure à 400 MHz pour des services publics et
+privés à usage professionnel.
+R0063 Prescriptions techniques concernant l’interface des installa- Radioamateur
+tions pour radioamateurs disponibles dans le commerce.
+R0064 Prescriptions techniques concernant l’interface des installa- RTTT
+tions de radiocommunication prévues pour les systèmes
+d’information routière.
 R0703 Prescriptions techniques concernant l’interface des appareils EPIRB
 de radiocommunication opérant sur 406,025 MHz pour les
 "Emergency Position Indicating Radio Beacons (EPIRBs)".
@@ -547,6 +585,19 @@ R0705 Prescriptions techniques concernant l’interface des appareils EPIRB
 de radiocommunication opérant sur 121,5 MHz et 243 MHz
 pour les "Emergency Position Indicating Radio Beacons
 (EPIRBs)".
+
+10
+
+Installations de télécommunications - O de l’OFCOM
+
+No
+
+Titre du document
+
+784.101.21
+
+Mot clé
+
 R0718 Prescriptions techniques concernant l’interface des installa- Vidéotions mobiles portables destinées à la vidéo-transmission
 transmission
 des reportages.
@@ -562,19 +613,6 @@ GHz.
 R0726 Prescriptions techniques concernant l’interface des installa- Maritime radio
 tions de radiotéléphonie du service mobile maritime opérant OM / OC
 sur les ondes moyennes et courtes.
-
-10
-
-Installations de télécommunications - O de l’OFCOM
-
-No
-
-Titre du document
-
-784.101.21
-
-Mot clé
-
 R0727 Prescriptions techniques concernant l’interface des répéti- Liaison dirigée
 teurs opérant sur les réseaux hertziens dans la bande de fré- 1,5 GHz
 quences 1,5 GHz.
@@ -584,7 +622,7 @@ R0729 Prescriptions techniques concernant l’interface des stations Aéronautiq
 terrestres du service mobile aéronautique utilisées dans la NAV / COM
 bande VHF (118 MHz - 137 MHz) avec une modulation
 (AM)
-d'amplitude et un espacement entre canaux de 8,33 kHz.
+d’amplitude et un espacement entre canaux de 8,33 kHz.
 R1006 Prescriptions techniques concernant l’interface aérienne des DECT
 installations de télécommunication DECT (Digital Enhanced Cordless Telecommunications) (2e édition).
 R1007 Prescriptions techniques concernant l’interface des récep- ERMES
@@ -600,18 +638,6 @@ terriennes mobiles de communications par satellite à faible
 débit de données (LMES) opérant dans les bandes de fréquences de 1,5 / 1,6 GHz.
 R1027 Prescriptions techniques concernant l’interface des stations LMES
 terriennes mobiles de communications par satellite à faible
-débit de données (LMES) opérant dans les bandes de fréquences de 11 / 12 / 14 GHz.
-R1028 Prescriptions techniques concernant l’interface des termi- VSAT
-naux à très petite ouverture (VSAT) opérant dans les bandes
-de fréquences de 11 / 12 / 14 GHz.
-R1030 Prescriptions techniques concernant l’interface des stations SNG
-terriennes transportables de retransmission d'informations
-par satellite (SNG TES) opérant dans les bandes de fréquences de 11-12 / 13-14 GHz.
-R1031 Prescriptions techniques concernant l’interface des stations GSM1800
-mobiles destinées à être utilisées avec les réseaux publics de Phase 2
-télécommunications cellulaires numériques phase II fonctionnant dans la bande GSM 1800 (2e édition).
-R1035 Prescriptions techniques concernant l’interface des installa- TETRA
-tions avec accès TETRA aux services d'urgence.
 11
 
 784.101.21
@@ -624,6 +650,18 @@ Télécommunications
 
 Mot clé
 
+débit de données (LMES) opérant dans les bandes de fréquences de 11 / 12 / 14 GHz.
+R1028 Prescriptions techniques concernant l’interface des termi- VSAT
+naux à très petite ouverture (VSAT) opérant dans les bandes
+de fréquences de 11 / 12 / 14 GHz.
+R1030 Prescriptions techniques concernant l’interface des stations SNG
+terriennes transportables de retransmission d’informations
+par satellite (SNG TES) opérant dans les bandes de fréquences de 11-12 / 13-14 GHz.
+R1031 Prescriptions techniques concernant l’interface des stations GSM1800
+mobiles destinées à être utilisées avec les réseaux publics de Phase 2
+télécommunications cellulaires numériques phase II fonctionnant dans la bande GSM 1800 (2e édition).
+R1035 Prescriptions techniques concernant l’interface des installa- TETRA
+tions avec accès TETRA aux services d’urgence.
 R1041 Prescriptions techniques concernant l’interface des stations S-PCN
 terriennes mobiles (MES) pour réseaux de communications
 personnelles par satellite (S-PCN), y compris les stations
