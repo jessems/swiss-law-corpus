@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021001-fr-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 8 octobre 2002)
+du 7 décembre 1998 (Etat le 29 octobre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -6467,9 +6467,9 @@ beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch.
 de l’OFAG du 18 sept. 2000 (RO 2000 2378), du 17 oct. 2000 (RO 2000 2580), du
 6 nov. 2000 (RO 2000 2926), le ch. I al. 2 de l’O du 10 janv. 2001 (RO 2001 299),
 le ch. I de l’O du DFE du 18 mai 2001 (RO 2001 1474), le ch. 14 de l’annexe à l’O du
-3 juillet 2001 (RO 2001 2091), le ch. II al. 1 de l'O du 21 sept. 2001 (RO 2001 2583),
-le ch. I de l'O du DFE du 1er mai 2002 (RO 2002 934), le ch. I de l'O du 8 mars 2002
-(RO 2002 1482) et le ch. II de l'O du 26 juin 2002 (RO 2002 1789).
+3 juillet 2001 (RO 2001 2091), le ch. II al. 1 de l'O du 21 sept. 2001 (RO 2001 2583), le
+ch. I de l'O du 8 mars 2002 (RO 2002 1482), le ch. II de l'O du 26 juin 2002 (RO 2002
+1789) et le ch. I de l'O du DFE du 14 oct. 2002 (RO 2002 3353).
 
 916.01
 
@@ -7212,8 +7212,8 @@ Agriculture
 
 7. Organisation de marché: pommes de terre, y compris plants
 de pommes de terre et produits à base de pommes de terre
-Numéro
-du contingent
+Numéro du
+contingent
 tarifaire
 
 Désignation de la marchandise
@@ -7235,13 +7235,13 @@ tarifaire
 
 14
 
-Pommes de terre, y compris plants de pommes
-de terre et produits à base de pommes de terre,
-dont:
-Pommes de terre, y compris plants de pommes
-de terre
+Pommes de terre, y compris plants de pommes de
+terre et produits à base de pommes de terre, dont:
+Pommes de terre, y compris plants de pommes de
+terre
 Augmentation temporaire du contingent tarifaire
 pour 200221
+Produits à base de pommes de terre
 
 0701. 1010
 9010
@@ -7270,21 +7270,17 @@ pour 200221
 14.1.1
 14.2
 
-Produits à base de pommes de terre
+2 000
+4 000
 
-[1]
-
-Les indications qui s’écartent du tarif général sont imprimées en caractères
-italiques gras
+[1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
+gras
 
 21
 
-Valable à partir du 3 mai 2002
-
 48
 
-2 500
-4 000
+Valable à partir du 1er novembre 2002.
 
 916.01
 

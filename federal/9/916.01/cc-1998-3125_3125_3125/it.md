@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021001-it-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 8 ottobre 2002)
+del 7 dicembre 1998 (Stato 29 ottobre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -76,10 +76,9 @@ Sdoganamento elettronico
 1 Lo sdoganamento dei prodotti agricoli importati deve avvenire mediante elabora-
 
 zione dati elettronica.
-2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può con-
-
-cedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
+2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può concedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
 importazioni occasionali.
+
 Art. 4
 
 Invii
@@ -192,7 +191,6 @@ Condizione generale per l’attribuzione di quote di contingente
 doganale
 
 1 Le quote di contingente doganale possono essere attribuite a persone con domicilio
-
 o sede sul territorio doganale svizzero.
 2 Per l’attribuzione di una quota di contingente doganale è necessario un PGI.
 
@@ -209,10 +207,10 @@ alla quota di contingente doganale del titolare.
 
 avente diritto a una quota di contingente doganale che importa il prodotto agricolo.
 4 Nell’attribuzione di quote di contingente doganale in funzione delle importazioni
-
 (cifre comparative d’importazione) e nell’attribuzione in funzione dell’ordine di
 entrata delle domande di permesso (sempreché siano previste limitazioni) il quantitativo importato è addebitato alla persona sulla base del cui PGI doveva essere
 importato il prodotto agricolo, conformemente al capoverso 3.
+
 Art. 15
 
 Pubblicazione
@@ -323,20 +321,16 @@ Art. 21
 1 La prestazione all’interno del Paese è il ritiro di prodotti agricoli svizzeri dello
 
 stesso tipo, di qualità commerciale, durante un periodo prestabilito.
-2 Una prestazione all’interno del Paese può essere fatta valere solo se i prodotti agri-
-
-coli sono acquistati e pagati direttamente al produttore. Le eccezioni al ritiro diretto
+2 Una prestazione all’interno del Paese può essere fatta valere solo se i prodotti agricoli sono acquistati e pagati direttamente al produttore. Le eccezioni al ritiro diretto
 presso il produttore sono disciplinate nelle ordinanze concernenti l’importazione di
 prodotti specifici.
 3 Le esigenze qualitative sono rispettate quando i prodotti agricoli corrispondono ai
-
 criteri qualitativi formulati dalle ditte o delle organizzazioni che l’Ufficio federale ha
 incaricato della vigilanza.
 4 Un prodotto agricolo indigeno può essere oggetto una sola volta di una prestazione
 
 all’interno del Paese.
 5 Se l’importazione all’ADC è vincolata alla condizione che il titolare della quota di
-
 contingente doganale fornisca una prestazione all’interno del Paese entro una determinata quantità ed entro il periodo di contingentamento, l’importatore ha la possibilità di continuare ad importare prodotti agricoli all’ADC, anche se il contingente
 doganale è già esaminato.
 
@@ -1977,8 +1971,8 @@ per
 7.00 29.4
 5.00 21.0
 1.20 85.7
-0.00
 –
+0.00
 5.00 96.2
 7.00 31.8
 5.00 25.5
@@ -6409,6 +6403,7 @@ doganale
 [1]
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+
 32
 
 40
@@ -6416,12 +6411,11 @@ doganale
 Aggiornato giusta l’art. 8 dell’O dell’UFAG del 30 marzo 1999 concernente
 l’importazione di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628),
 il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del
-17 ott. 2000 (RU 2000 2580), il n. I dell’O dell’UFAG del 6 nov. 2000 (RU 2000 2926),
-il n. I cpv. 2 dell’O del 10 gen. 2001 (RU 2001 299), il n. I dell’O del DFE del
-18 mag. 2001 (RU 2001 1474), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091),
-il n. II cpv. 1 dell’O del 21 set. 2001 (RU 2001 2583), il n. I dell’O del 1° mag. 2002
-(RU 2002 934), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482) e il n. II dell’O del
-26 giu. 2002 (RU 2002 1789).
+17 ott. 2000 (RU 2000 2580), del 6 nov. 2000 (RU 2000 2926), il n. I cpv. 2 dell’O del
+10 gen. 2001 (RU 2001 299), il n. I dell’O del DFE del 18 mag. 2001 (RU 2001 1474), il
+n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
+(RU 2001 2583), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482), il n. II dell’O del
+26 giu. 2002 (RU 2002 1789) e il n. I dell’O del DFE del 14 ott. 2002 (RU 2002 3353).
 
 916.01
 
@@ -6662,6 +6656,10 @@ doganale
 
 05.713
 
+05.72
+
+05.73
+
 di cui carne della specie bovina dei
 numeri 05.711, 05.712 e 05.713
 delle voci seguenti:
@@ -6671,14 +6669,6 @@ del GATT, cfr. allegato 19 del
 Protocollo di Ginevra (1979),
 RS 0.632.231.53
 di cui carne del cosiddetto US-StyleBeef
-[b] quantità minima
-di cui carne della specie bovina della
-qualità «high grade», conforme alle
-disposizioni dell’Ufficio federale
-dell’agricoltura delle voci seguenti:
-
-[c] quantità minima
-di cui il rimanente:
 
 2000
 [a]
@@ -6709,14 +6699,6 @@ di cui il rimanente:
 
 –
 
-4500
-[d]
-
-4000
-[e]
-
-05.72
-
 di cui carne ovina delle voci
 seguenti:
 
@@ -6735,7 +6717,8 @@ seguenti:
 4210
 4310
 
-05.73
+4500
+[d]
 
 [d] quantità minima
 di cui carne equina delle voci
@@ -6743,6 +6726,18 @@ seguenti:
 [e] quantità minima
 
 0205. 0010
+
+4000
+[e]
+
+[b] quantità minima
+di cui carne della specie bovina della
+qualità «high grade», conforme alle
+disposizioni dell’Ufficio federale
+dell’agricoltura delle voci seguenti:
+
+[c] quantità minima
+di cui il rimanente:
 
 43
 
@@ -6989,20 +6984,13 @@ Latticini diversi
 
 1000
 
-ex 0406.
-ex
-
-9051
-9059
-
-2624
-[7]
-
 (tonnellate)
 
 07.4
 07.41
-
+07.41.1
+07.41.2
+07.41.3
 07.42
 
 Burro
@@ -7015,14 +7003,6 @@ Aumento temporaneo del
 contingente doganale per il 2000
 altre materie grasse del latte
 
-07.5
-
-«Contingente Fontal»
-
-07.41.1
-07.41.2
-07.41.3
-
 [4]
 200
 [5]
@@ -7034,12 +7014,12 @@ altre materie grasse del latte
 
 916.01
 
+Agricoltura
+
 Numero del
 contingente
 doganale
 [1]
-
-Agricoltura
 
 Prodotto
 
@@ -7050,29 +7030,25 @@ tariffa
 
 [1]
 
+07.5
+
+«Contingente Fontal»
+
 Contingente
 doganale
 (tonnellate)
 [1]
 
-Compreso nel contingente doganale
-preferenziale n. 121 di 5000 t secondo
-l’ordinanza dell’8 marzo 2002 concernente
-l’importazione e l’esportazione di formaggio
-tra la Svizzera e la Comunità europea,
-RS 632.110.411
-07.6
+ex 0406.
+ex
 
-Altri latticini
+9051
+9059
+
+2624
+[7]
 
 0401.
-0402.
-
-0403.
-
-0404.
-
-0406.
 
 3010
 3020
@@ -7117,6 +7093,24 @@ Altri latticini
 9099
 
 [8]
+
+Compreso nel contingente doganale
+preferenziale n. 121 di 5000 t secondo
+l’ordinanza dell’8 marzo 2002 concernente
+l’importazione e l’esportazione di formaggio
+tra la Svizzera e la Comunità europea,
+RS 632.110.411
+07.6
+
+Altri latticini
+
+0402.
+
+0403.
+
+0404.
+
+0406.
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] Escluse le voci 0401.1090, 2090; 0402.2119, 2919; 0403.1010; 0403.1099, 9049, 9059,
@@ -7264,10 +7258,11 @@ Agricoltura
 
 7. Disciplinamento del mercato: patate, comprese patate
 da semina e prodotti a base di patate
-Numero
-Prodotto
-del contingente
+Numero del
+contingente
 doganale
+
+Prodotto
 
 Voce/i
 di tariffa
@@ -7286,9 +7281,8 @@ doganale
 
 14
 
-Patate, comprese patate da semina e
-prodotti a base di patate
-di cui:
+Patate, comprese patate da semina e prodotti
+a base di patate, di cui:
 Patate, comprese patate da semina
 
 0701. 1010
@@ -7318,16 +7312,14 @@ Patate, comprese patate da semina
 14.1.1
 14.2
 
-[1]
-
 Aumento temporaneo del contingente doganale
 per il 200233
 Prodotti a base di patate
 
-2 500
+2 000
 4 000
 
-In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 8. Disciplinamento del mercato: ortaggi e legumi
 Numero del
@@ -7356,7 +7348,7 @@ Ortaggi o legumi
 
 48
 
-Valido dal 3 maggio 2002.
+valido dal 1° novembre 2002
 
 Contingente
 doganale
@@ -7374,6 +7366,7 @@ doganale
 1011
 1013
 1020
+1021
 
 166.076
 [2]
@@ -7405,7 +7398,6 @@ doganale
 (tonnellate)
 [1]
 
-1021
 1030
 1031
 1040
@@ -7460,6 +7452,7 @@ doganale
 1930
 1931
 1940
+1941
 
 49
 
@@ -7494,7 +7487,6 @@ doganale
 (tonnellate)
 [1]
 
-1941
 1950
 1951
 1990
@@ -7548,6 +7540,7 @@ doganale
 1020
 1021
 2010
+2021
 
 916.01
 
@@ -7574,7 +7567,6 @@ doganale
 (tonnellate)
 [1]
 
-2021
 2028
 2031
 2038
