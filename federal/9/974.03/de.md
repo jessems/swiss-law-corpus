@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/415"
 title: "Verordnung vom 24. Oktober 2001 über die Katastrophenhilfe im Ausland (VKA)"
 short: "VKA"
 lang: "de"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/415/20011101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-415-20011101-de-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/415/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-415-20040801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Verordnung
 974.03
 
 (VKA)
-vom 24. Oktober 2001 (Stand am 20. November 2001)
+vom 24. Oktober 2001 (Stand am 27. Juli 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 15 des Bundesgesetzes vom 19. März 19761 über die
-internationale Entwicklungszusammenarbeit und humanitäre Hilfe
-und Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19952 (Militärgesetz)
-sowie Artikel 70 des Zivilschutzgesetzes vom 17. Juni 19943 (Zivilschutzgesetz),
+gestützt auf Artikel 15 des Bundesgesetzes vom 19. März 19761
+über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe,
+auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 19952 (Militärgesetz)
+sowie auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
+vom 4. Oktober 20023,4
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -60,7 +61,8 @@ b.
 Grenzregionen:
 
 die an die Schweiz angrenzenden Bundesländer
-(Bundesrepublik Deutschland und Republik Österreich), Departemente (Französische Republik), Provinzen (Italienische Republik) und das Fürstentum
+(Bundesrepublik Deutschland und Republik Österreich), Departemente (Französische Republik),
+Provinzen (Italienische Republik) und das Fürstentum
 Liechtenstein;
 
 c.
@@ -69,12 +71,6 @@ Einsatzstaat:
 
 derjenige Staat, in dem die Hilfe geleistet wird;
 
-d.
-
-Mittel:
-
-die Gesamtheit der zur Verfügung stehenden Hilfsmannschaften, inkl. Ausrüstung, Hilfsgüter und Versorgungsgüter.
-
 AS 2001 2740
 1
 SR 974.0
@@ -82,15 +78,25 @@ SR 974.0
 SR 510.10
 3
 SR 520.1
+4
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
 
 1
 
 974.03
 
+d.
+
 Art. 3
 
 Internationale wirtschaftliche und technische Zusammenarbeit
 
+Mittel:
+
+die Gesamtheit der zur Verfügung stehenden
+Hilfsmannschaften, inkl. Ausrüstung, Hilfsgüter und
+Versorgungsgüter.
 Voraussetzung und Zuständigkeit
 
 1 Katastrophenhilfe kann geleistet werden:
@@ -112,8 +118,8 @@ wenn ein schweizerisches Hilfsangebot angenommen wird.
 gen sind das Eidgenössische Departement für auswärtige Angelegenheiten (EDA)
 und in den Grenzregionen auch die Kantonsregierungen zuständig.
 3 Die zuständigen Behörden der Grenzkantone informieren das EDA umgehend über
-Hilfsersuchen und -angebote sowie über Hilfeleistungen der Kantone in den Grenzregionen.
 
+Hilfsersuchen und -angebote sowie über Hilfeleistungen der Kantone in den Grenzregionen.
 Art. 4
 
 Unparteilichkeit und Neutralität
@@ -148,20 +154,22 @@ Art. 7
 
 Ziviles Instrument des Bundes
 
-1 Das zivile Instrument des Bundes für die Katastrophenhilfe im Ausland ist die Ab-
+1 Das zivile Instrument des Bundes für die Katastrophenhilfe im Ausland ist der
 
-teilung Humanitäre Hilfe und Schweizerisches Korps für humanitäre Hilfe (SKH)
-der Direktion für Entwicklung und Zusammenarbeit. Die Abteilung leistet Einsätze
-selbstständig und unterstützt internationale und schweizerische humanitäre Partnerorganisationen. Sie bietet ihre Hilfe territorial unbeschränkt in den Bereichen Prävention, Rettung, Überleben und Wiederaufbau an.
-2 Der Delegierte für humanitäre Hilfe und Chef SKH (Delegierter) verfügt über das
-
-SKH und weitere besondere Mittel. Dazu gehört namentlich die Rettungskette
+Bereich Humanitäre Hilfe und Schweizerisches Korps für humanitäre Hilfe (SKH)
+der Direktion für Entwicklung und Zusammenarbeit. Der Bereich leistet Einsätze
+selbständig und unterstützt internationale und schweizerische Partnerorganisationen.
 2
 
 Katastrophenhilfe im Ausland
 
 974.03
 
+Er bietet seine Hilfe territorial unbeschränkt in den Bereichen Prävention, Rettung,
+Überleben und Wiederaufbau an.5
+2 Der Delegierte für humanitäre Hilfe und Chef SKH (Delegierter) verfügt über das
+
+SKH und weitere besondere Mittel. Dazu gehört namentlich die Rettungskette
 Schweiz, welche im Falle von Zerstörungen in der Ortung, Rettung und Erstversorgung von Verschütteten spezialisiert ist.
 3 Angehörige der Armee können in der Rettungskette Schweiz als Freiwillige einge-
 
@@ -172,14 +180,18 @@ Armeemittel
 
 1 Auf Antrag des Delegierten können Armeemittel im Ausland für Rettungs- und
 
-Überlebensmassnahmen eingesetzt werden. Über weiter gehende Massnahmen entscheidet der Bundesrat.
+Überlebensmassnahmen eingesetzt werden. Über weiter gehende Massnahmen
+entscheidet der Bundesrat.
+1bis Angehörige der Armee, welche die Rekrutenschule bestanden haben, können
+durch den Führungsstab der Armee (FST A) in den Freiwilligen Pool für humanitäre
+Hilfeleistungen der Armee aufgenommen werden. Der FST A ordnet die Pikettstellung an und entscheidet über das Aufgebot zu Einsätzen.6
 2 Grenzüberschreitende Spontanhilfe kann nur vom Eidgenössischen Departement
 
 für Verteidigung, Bevölkerungsschutz und Sport (VBS) im Einvernehmen mit dem
 EDA angeordnet werden.
-3 Der Führungsstab des Generalstabschefs / Koordinations- und Leitstelle Katastro-
+3 Der FST A entscheidet über die Ausrüstung der Angehörigen der Armee. Angehö-
 
-phenhilfe des VBS (GSC/KLK-VBS) entscheidet über die Ausrüstung der Angehörigen der Armee. Angehörige der Armee sind grundsätzlich unbewaffnet.
+rige der Armee sind grundsätzlich unbewaffnet.7
 Art. 9
 
 Mittel der Grenzkantone und ihrer Gemeinden
@@ -190,10 +202,30 @@ der zuständigen Behörden des Einsatzstaates und nach Massgabe des kantonalen
 Rechts und der zwischen der Schweiz und ihren Nachbarn getroffenen Katastrophenhilfeabkommen in den Grenzregionen eingesetzt werden.
 2 Mittel des Zivilschutzes können im Ausland für Rettungs-, Schutz-, Hilfe- und
 
-Betreuungsmassnahmen in den Grenzregionen eingesetzt werden. Über eine weitergehende Verwendung entscheidet die für das Aufgebot zuständige Behörde.
+Betreuungsmassnahmen in den Grenzregionen eingesetzt werden.8
 3 Ausserhalb der Grenzregionen können Mittel des Zivilschutzes im Rahmen des
 
 SKH oder der Rettungskette Schweiz unter deren Leitung eingesetzt werden.
+
+5
+6
+7
+8
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+
+3
+
+974.03
+
+Internationale wirtschaftliche und technische Zusammenarbeit
 
 3. Abschnitt: Verfahren
 Art. 10
@@ -202,37 +234,32 @@ Einsatzentscheid und Aufgebot
 
 1 Über Katastrophenhilfeeinsätze des Bundes entscheidet der Delegierte. Er kann
 
-beim Führungsstab GSC/KLK-VBS, beim Bundesamt für Zivilschutz und bei weiteren Bundesbehörden den Einsatz verfügbarer Mittel beantragen.
+beim FST A, beim Bundesamt für Bevölkerungsschutz und bei weiteren Bundesbehörden den Einsatz verfügbarer Mittel beantragen.9
 2 Über Einsätze von Armeeformationen entscheidet der Bundesrat auf Antrag des
 
 VBS und des EDA.
-3 Für Einsätze mit der Rettungskette Schweiz stellt der Führungsstab GSC/KLK-
+3 Für Einsätze mit der Rettungskette Schweiz stellt der FST A dem Delegierten die
 
-VBS dem Delegierten die verfügbaren Mittel der Armee direkt zur Verfügung.
-4 Über Einsätze von Zivilschutzformationen in den Grenzregionen entscheiden der
+verfügbaren Mittel der Armee direkt zur Verfügung.10
+4 Über Einsätze von Zivilschutzformationen in den Grenzregionen entscheidet der
 
-Bundesrat, die Grenzkantone oder deren Gemeinden.
-
-3
-
-974.03
-
+Bundesrat.11
 Art. 11
-
-Internationale wirtschaftliche und technische Zusammenarbeit
 
 Leitung und Führung
 
 1 Der Delegierte bezeichnet eine Einsatzleiterin oder einen Einsatzleiter. Die Ein-
 
 satzleiterin oder der Einsatzleiter leitet und koordiniert alle schweizerischen Hilfsmannschaften vor Ort.
-2 Der vom Generalstab bezeichnete militärische Kontingentskommandant und der
+2 Der vom FST A bezeichnete militärische Kontingentskommandant und der Leiter
 
-Leiter der Zivilschutzformationen werden der Einsatzleiterin oder dem Einsatzleiter
-zur Zusammenarbeit vor Ort zugewiesen. Sie tragen die Verantwortung für die Führung der Truppe bzw. der Zivilschutzformationen.
+der Zivilschutzformationen werden der Einsatzleiterin oder dem Einsatzleiter zur
+Zusammenarbeit vor Ort zugewiesen. Sie tragen die Verantwortung für die Führung
+der Truppe bzw. der Zivilschutzformationen.12
 3 Werden in den Grenzregionen nur Mittel der Grenzkantone und ihrer Gemeinden
-eingesetzt, leiten und koordinieren die kantonalen Behörden oder eine von ihnen bezeichnete Einsatzleiterin bzw. von ihnen bezeichneter Einsatzleiter die Hilfeleistung.
 
+eingesetzt, leiten und koordinieren die kantonalen Behörden oder eine von ihnen
+bezeichnete Einsatzleiterin bzw. von ihnen bezeichneter Einsatzleiter die Hilfeleistung.
 Art. 12
 
 Einsatzverantwortung
@@ -241,9 +268,30 @@ Einsatzverantwortung
 
 Bundesmitteln und kantonalen Mitteln ist der Delegierte verantwortlich.
 2 Werden nur Mittel der Grenzkantone oder deren Gemeinden eingesetzt, so sind die
+
 für den Entscheid und das Aufgebot zuständigen Behörden für den Einsatz verantwortlich.
 
+9
+10
+11
+12
+
+4
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+
+Katastrophenhilfe im Ausland
+
 Art. 13
+
+974.03
 
 Gesamtleitung und Koordination
 
@@ -255,70 +303,75 @@ den des Einsatzstaates oder der sie unterstützenden internationalen Organisatio
 staates und der ihn unterstützenden internationalen Organisationen sowie mit denjenigen anderer unterstützender Staaten koordiniert.
 
 4. Abschnitt: Gemeinsame Bestimmungen
-Art. 14
+Art. 1413
 
 Status
 
-Die Hilfsmannschaften sind für die Dauer des Einsatzes der Gesetzgebung des Einsatzstaates unterstellt. Vorbehalten bleiben internationale Abkommen mit dem Einsatzstaat.
+Die Hilfsmannschaften sind für die Dauer des Einsatzes der Gesetzgebung des
+Transit- oder Einsatzstaates unterstellt. Vorbehalten bleiben abweichende Bestimmungen anwendbarer internationaler Abkommen.
 Art. 15
 
 Ausbildung und Leistungsstandards
 
 Bund und Kantone sorgen dafür, dass Ausbildung, Leistungsvermögen und Spezialgeräte ihrer Hilfsmannschaften den international anerkannten Standards entsprechen.
-
-4
-
-Katastrophenhilfe im Ausland
-
 Art. 16
-
-974.03
 
 Einsatzkosten
 
 1 Die Katastrophenhilfe wird unentgeltlich geleistet. Vorbehalten bleiben Regelun-
 
 gen internationaler Abkommen.
-2 Die Kosten für die schweizerische Katastrophenhilfe im Ausland werden vom auf-
+2 Die Kosten für die schweizerische Katastrophenhilfe im Ausland werden vom
 
-bietenden Gemeinwesen getragen.
+aufbietenden Gemeinwesen getragen.
 3 Die Departemente des Bundes tragen die Kosten für den Einsatz ihrer Mittel.
 
-Art. 17
+Art. 1714
 
 Schadenersatz
 
 Soweit sich aus den internationalen Abkommen nichts anderes ergibt, haftet der
-Bund für Schäden, die Angehörige des SKH, des Zivilschutzes oder der Armee Dritten zufügen, nach den Bestimmungen des Verantwortlichkeitsgesetzes vom
-14. März 19584, des Zivilschutzgesetzes oder des Militärgesetzes.
+Bund für Schäden, die Angehörige des SKH, des Zivilschutzes oder der Armee
+Dritten zufügen, nach den Bestimmungen des Verantwortlichkeitsgesetzes vom
+14. März 195815, des Bevölkerungs- und Zivilschutzgesetzes vom 4. Oktober 2002
+oder des Militärgesetzes.
+
+13
+14
+15
+
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3549).
+SR 170.32
+
+5
+
+974.03
+
+Internationale wirtschaftliche und technische Zusammenarbeit
 
 5. Abschnitt: Schlussbestimmungen
 Art. 18
 
 Vollzug
 
-Die an der Katastrophenhilfe im Ausland beteiligten Departemente des Bundes vollziehen diese Verordnung.
+Die an der Katastrophenhilfe im Ausland beteiligten Departemente des Bundes
+vollziehen diese Verordnung.
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. Dezember 19855 über den Einsatz Angehöriger der Luftschutztruppen für die Katastrophenhilfe im Ausland wird aufgehoben.
+Die Verordnung vom 2. Dezember 198516 über den Einsatz Angehöriger der Luftschutztruppen für die Katastrophenhilfe im Ausland wird aufgehoben.
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2001 in Kraft.
 
-4
-5
-
-SR 170.32
-[AS 1985 1872, 1987 1138]
-
-5
-
-974.03
+16
 
 6
 
-Internationale wirtschaftliche und technische Zusammenarbeit
+[AS 1985 1872, 1987 1138]
