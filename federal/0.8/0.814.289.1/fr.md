@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocole de 1973 du 2 novembre 1973 sur l'intervention en haute mer en cas de pollution par des substances autres que les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20030827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20030827-fr-pdf-a.pdf"
+version: "2004-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20040622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20040622-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 9 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 14 mars 1988
 
-(Etat le 7 octobre 2003)
+(Etat le 22 juin 2004)
 
 Les Parties au présent protocole,
 étant parties à la Convention internationale sur l’intervention en haute mer en cas
@@ -34,7 +34,6 @@ l’Organisation3 intergouvernementale consultative de la navigation maritime a 
 ses travaux relatifs aux différents aspects de la pollution par des substances autres
 que les hydrocarbures,
 sont convenues de ce qui suit:
-
 Art. 1
 1. Les Parties au présent Protocole peuvent prendre en haute mer les mesures nécessaires pour prévenir, atténuer ou éliminer les dangers graves et imminents que présentent pour leurs côtes ou intérêts connexes une pollution ou une menace de pollution par des substances autres que les hydrocarbures à la suite d’un accident de mer
 ou des actions afférentes à un tel accident, susceptibles selon toute vraisemblance
@@ -46,8 +45,7 @@ Art. 3 let. b de l’AF du 9 mars 1987 (RO 1988 1240)
 2
 RS 0.814.289
 3
-Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime
-Internationale.»
+Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime Internationale.»
 
 0.814.289.1
 
@@ -85,7 +83,7 @@ liste est soumis à l’Organisation qui le communique à tous les Membres de
 l’Organisation et à toutes les Parties au présent Protocole trois mois au moins avant
 son examen par l’organe compétent.
 3. Les Parties au présent Protocole, qu’elles soient ou non membres de
-l'Organisation, sont admises à participer aux délibérations de l’organe compétent.
+l’Organisation, sont admises à participer aux délibérations de l’organe compétent.
 4. Les amendements sont adoptés à la majorité des deux tiers des seules Parties au
 présent Protocole présentes et votantes.
 5. Tout amendement adopté en vertu du paragraphe 4 ci-dessus est communiqué par
@@ -468,7 +466,7 @@ Tunisie
 4 mai
 Vanuatu
 14 septembre
-Yémen (Sana'a)
+Yémen (Sana’a)
 6 mars
 *
 
@@ -592,216 +590,70 @@ janvier 1986, à Aruba.
 Pollution par des substances autres que les hydrocarbures
 
 0.814.289.1
+Annexe5
 
-Annexe
+Liste des substances mentionnées au paragraphe 2 a) de
+l’article premier du Protocole de 1973 sur l’intervention
+Tous les produits ci-après sont soumis au Protocole de 1973 sur l’intervention s’ils
+sont transportés à bord d’un navire en tant que cargaison ou s’ils sont des résidus
+desdits produits précédemment transportés:
 
-Liste de substances établie par le comité de la protection
-du milieu marin de l’Organisation conformément à l’alinéa a)
-du paragraphe 2 de l’article premier
-l. Hydrocarbures suivants
-(lorsqu’ils sont transportés en vrac):
-Asphalte (bitume)
-Bases pour mélanges
-Asphalte pour étanchéité
-Bitume direct
-Hydrocarbures
-Huile clarifiée
-Mélanges contenant du pétrole brut
-Bitume routier
-Produits à caractère aromatique
-(à l’exclusion des huiles végétales)
-Bases pour mélanges
-Huile minérale
-Huile d’imprégnation
-Huile à broches (spindle)
-Huile turbine
-Gas oils atmosphériques
-Directs
-Séparation flash
-Distillats paraffineux
-Gas oil de craquage
-Bases pour carburants
-Alkylats pour carburants
-Réformats
-Polymère pour essence
-Essences
-Condensats
-Carburant auto
-Essence aviation
-Carburéacteurs
-JP–1(Kerosine)
-
- Suivant
-JP–3
-
-JP–4
- spécifications
-JP–5 (Kerosine, Heavy)  américaines
-
-Turbo fuel
-
-Essence minérale (White Spirit)
+5
+6
+7
 
-Naphta
-Solvant léger
-Solvant lourd
-Coupe étroite
-2. Substances nocives:
-Acétate de fentine (sec)
-Acétone
-Acide butyrique
-Acide cacodylique
-Acide chromique
-Acide cyanhydrique
-Acide fluorhydrique
-(solution aqueuse à 40%)
-Acide fluosilicique
-Acide nitrique (90%)
-Acide phosphorique
-Acroléine
-Acrylate de butyle normal
-Acrylonitrile
-Alcool méthylique
-Aldrine
-Ammoniac
-(solution aqueuse à 28 %)
-Anhydride acétique
-Aniline
-Antimoine, composés d’
-Arsenicaux, composés
-Atrazine
-Azinphos méthyl (Guthion)
-Azoture de baryum
-Benzène
-Benzidine
-Béryllium en poudre
-Bichlorure d’éthylène
-Biphéniles polyhalogénés
-Bromoacétate d’éthyle
-Brome
-Bromure de cyanogène
-Cadmium (composés de)
-Carbaryl (Sevin)
+1.
+
+Hydrocarbures tels que définis à l’Annexe I de la Convention internationale
+de 1973 pour la prévention de la pollution par les navires, telle que modifiée
+par le Protocole de 1978 y relatif6 (MARPOL 73/78), tel que modifié, lorsqu’ils sont transportés en vrac, y compris ceux qui sont énumérés à l’appendice I, à l’exception du pétrole brut, du fuel-oil, de l’huile diesel et de l’huile
+de graissage, lesquels sont visés par la Convention de 1969 sur l’intervention7;
+
+2.
+
+Substances liquides nocives telles que définies à l’Annexe II de MARPOL
+73/78, tel que modifié, lorsqu’elles sont transportées en vrac, et identifiées:
+1. comme étant des produits appartenant aux catégories de pollution A
+ou B dans:
+1. le chap. 17 du Recueil international de règles sur les transporteurs
+de produits chimiques (Recueil IBC); ou
+2. les listes 1 à 4 des circulaires de la série MEPC.2 diffusées chaque
+année en décembre; ou
+2. dans la liste composite des profils de risques du GESAMP diffusées
+périodiquement sous forme de circulaire BLG, avec soit:
+1. un «2» dans la colonne B et «XX» dans la colonne E; soit
+2. «XXX» dans la colonne E;
+
+3.
+
+Substances nuisibles en colis, telles que définies à l’Annexe III de MARPOL
+73/78, tel que modifié, et ayant été identifiées comme étant des polluants
+marins présentant des risques graves (PP) dans le Code maritime international des marchandises dangereuses (Code IMDG) ou répondant aux critères
+définissant de tels polluants qui sont spécifiés dans le Code IMDG;
+
+4.
+
+Matières radioactives transportées dans des colis du type B, ou type C ou en
+tant que matières fissiles ou sous couvert d’arrangement spéciaux, qui sont
+visées par les dispositions relatives à la classe 7 du Code IMDG; et
+
+5.
+
+Gaz liquéfiés qui sont énumérées dans le chap. 19 du Recueil international
+de règles relatives à la construction et à l’équipement des navires transportant des gaz liquéfiés en vrac, 1983 (Recueil IGC), tel que modifié, lorsqu’ils
+sont transportés en vrac, et produits pour lesquels l’Administration et les
+administrations portuaires intéressées ont prescrit des conditions de transport
+préliminaires appropriées en application du par. 1.1.6 du Recueil IGC.
+
+Nouvelle teneur selon la résolution du 11 oct. 2002, en vigueur depuis le 22 juin 2004
+(RO 2007 3955).
+RS 0.814.288.2
+RS 0.814.289
+
 9
 
 0.814.289.1
 
-Chloracétone
-Chloracétophénone
-Chlordane
-Chlorhydrate d’aniline
-Chlorhydrines (brutes)
-Chloroforme
-Chloropiorine
-Chlorure de cyanogène
-Chlorure de méthylène
-Coque du levant (solide)
-Cuivre (composés du)
-Cupriéthylènediamine
-Crésols
-Cyanhydrine d’acétone
-Cyanure (composés du)
-Cyanure de baryum
-Cyanure de bromobenzyle
-D.D.T
-Dichloranilines
-Dichlorobenzènes
-Dieldrine
-Di-isocyanate de toluylène
-Diméthoate (Cygon)
-Diméthylamine
-(solution aqueuse à 40%)
-Dinitranilines
-Dinitrochlorobenzène
-4,6-Dinitro-orthocrésol
-Dinitrophénols
-Endosulphan (Thiodan)
-Endrine
-Epichlorhydrine
-Ethyl parathion
-Heptachlore
-Hexachlorobenzène
-Hexachlorure de benzène
-(isomères) (Lindane)
-Isoprène
-Isothiocyanate d’allyle
-Lindane (Gammexane, BHC)
-Malathion
-Mélasses
-Mercaptan amylique
-Mercuriels, composés
-Monochlorhydrine du glycol
-(2-Chloréthanol)
-Naphtaline (fondue)
-
 10
-
-Protection de l'équilibre écologique
-
-Naphtylthiourée
-Oleum
-Oxyde de baryum
-Paraquat
-Parathion
-Pentachiorophénate de sodium
-(solution)
-Phénol
-Phosphate d’ammonium
-Phosphate de tricrésyle
-Phosphore (élémentaire)
-Phosphure d’aluminium
-Plomb (composés du)
-Styrène
-Sulfure de carbone
-2,4,5–T
-Tétrachlorure de carbone
-Tétraphosphate hexaéthylique
-Toluène
-Toxaphène
-3. Gaz liquéfiés
-(Lorsqu’ils sont transportés en vrac):
-Acétaldéhyde
-Acide chiorhydrique, anhydre
-Acide fluorhydrique, anhydre
-Ammoniac, anhydre
-Anhydride sulfureux
-Bromure de méthyle
-Butadiène
-Butane
-Butane/Propane (mélanges de)
-Butylènes (Butènes)
-Chlore
-Chlorure d’éthyle
-Chlorure de méthyle
-Chlorure de vinyle
-Diméthylamine
-Ethane
-Ethylène
-Méthane (gaz naturel liquéfié)
-Méthyle acétylène et propadiène
-(mélange de)
-Oxyde d’éthylène
-Propane
-Propylène
-
-Pollution par des substances autres que les hydrocarbures
-
-0.814.289.1
-
-4. Matières radioactives:
-Matières radioactives, y compris notamment les éléments et les composés dont les
-isotopes sont soumis aux dispositions de la section 835 du Règlement de transport
-des matières radioactives (Edition révisée de 1973, publiée par l’Agence internationale de l’énergie atomique), qui peuvent être entreposées ou transportées sous forme
-de matières en colis de type A, en colis de type B, sous forme de matières fissiles ou
-de matières transportées au titre d’arrangements spéciaux, telles que
-60Co 137Cs 226Ra
-
-239Pu 235U
-
-11
-
-0.814.289.1
-
-12
 
 Protection de l'équilibre écologique
