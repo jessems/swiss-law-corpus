@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/237"
 title: "Loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale internationale (LCPI)"
 short: "LCPI"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20020701-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la coopération avec la Cour pénale internationale
 351.6
 
 (LCPI)
-du 22 juin 2001 (Etat le 2 juillet 2002)
+du 22 juin 2001 (Etat le 22 juillet 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123, al. 1, de la Constitution1,
@@ -56,6 +56,22 @@ Droit applicable
 La coopération avec la Cour est assurée exclusivement selon les dispositions de la
 présente loi et du Statut4.
 
+RO 2002 1493
+1
+RS 101
+2
+FF 2001 359
+3
+RS 0.312.1
+4
+RS 0.312.1
+
+1
+
+351.6
+
+Entraide judiciaire
+
 Chapitre 2
 Section 1
 
@@ -69,23 +85,6 @@ Service central
 1 L’Office fédéral de la justice institue un service central chargé de la coopération
 
 avec la Cour.
-
-RO 2002 1493
-1
-RS 101
-2
-FF 2001 359
-3
-RS 0.312.1; FF 2001 561
-4
-RS 0.312.1; FF 2001 561
-
-1
-
-351.6
-
-Entraide judiciaire
-
 2 Le service central a notamment les attributions suivantes:
 
 a.
@@ -118,8 +117,7 @@ la Cour, conformément à l’art. 70, par. 4, let. b, du Statut5;
 
 g.
 
-décider, à la demande de la Cour, de prendre en charge l’exécution des
-peines;
+décider, à la demande de la Cour, de prendre en charge l’exécution des peines;
 
 h.
 
@@ -130,6 +128,12 @@ Art. 4
 Consultations
 
 Le service central consulte la Cour conformément à l’art. 97 du Statut6, en particulier dans les cas où l’exécution de la demande:
+
+5
+6
+
+2
+
 a.
 
 contreviendrait à un principe juridique fondamental d’application générale
@@ -148,7 +152,14 @@ d.
 
 violerait l’immunité des Etats ou l’immunité diplomatique (art. 98 en relation avec l’art. 27 du Statut).
 
+RS 0.312.1
+RS 0.312.1
+
+Coopération avec la Cour pénale internationale
+
 Art. 5
+
+351.6
 
 Autorités chargées de l’exécution
 
@@ -167,14 +178,8 @@ Immunités
 
 fédéral statue sur les questions d’immunité, au sens de l’art. 98 en relation avec
 l’art. 27 du Statut7, qui surgissent lors de l’exécution d’une demande.
-
-2
-
-Coopération avec la Cour pénale internationale
-
-351.6
-
 2 Dans les cas visés à l’al. 1, le département peut ordonner une arrestation ou
+
 d’autres mesures provisoires.
 
 Section 2
@@ -207,6 +212,18 @@ et les informations qu’une autorité suisse de poursuite pénale a recueillis 
 besoins de sa propre enquête, si cette transmission permet l’ouverture d’une poursuite pénale ou facilite le déroulement d’une enquête en cours.
 2 Il n’y a pas de voie de recours contre la transmission.
 
+7
+8
+
+RS 0.312.1
+RS 0.312.1
+
+3
+
+351.6
+
+Entraide judiciaire
+
 Art. 9
 
 Renvoi d’une situation à la Cour
@@ -227,31 +244,13 @@ Forme et transmission des demandes de la Cour
 1 Les demandes de la Cour doivent revêtir la forme écrite. Le service central est
 
 habilité à les recevoir directement des organes de la Cour.
-
-5
-6
-7
-8
-9
-
-RS 0.312.1; FF 2001 561
-RS 0.312.1; FF 2001 561
-RS 0.312.1; FF 2001 561
-RS 0.312.1; FF 2001 561
-RS 0.312.1; FF 2001 561
-
-3
-
-351.6
-
-Entraide judiciaire
-
 2 Si elles ne sont pas rédigées en français, en allemand ou en italien, les demandes et
+
 les pièces justificatives doivent être accompagnées d’une traduction certifiée conforme dans l’une de ces langues.
 3 A condition d’être confirmées ultérieurement par la voie ordinaire, les demandes
+
 de mesures provisoires, de recherches ou d’arrestation et les demandes faites en cas
 d’urgence peuvent:
-
 a.
 
 être transmises par l’organisation internationale de police criminelle (OIPCInterpol), ou
@@ -268,21 +267,29 @@ Art. 11
 
 Demandes émanant de la Suisse
 
-1 Les
+1 Les autorités cantonales et fédérales de poursuite pénale peuvent requérir la coopé-
 
-autorités cantonales et fédérales de poursuite pénale peuvent requérir la
-coopération de la Cour dans les cas de crime grave. Le service central transmet les
-demandes à la Cour.
-
+ration de la Cour dans les cas de crime grave. Le service central transmet les demandes à la Cour.
 2 Si les pièces justificatives ne sont pas rédigées en français ou en anglais, elles doi-
 
 vent être accompagnées d’une traduction dans l’une de ces langues. Au demeurant,
 les exigences auxquelles doivent satisfaire les demandes de la Cour s’appliquent par
 analogie aux demandes émanant de la Suisse.
 3 Les autorités suisses sont tenues de respecter les conditions dont la Cour assortit
+
 l’exécution de la demande.
 
+9
+
+4
+
+RS 0.312.1
+
+Coopération avec la Cour pénale internationale
+
 Art. 12
+
+351.6
 
 Frais
 
@@ -320,19 +327,9 @@ d’une demande.
 2 Les autorités fédérales et cantonales ne se facturent entre elles aucun émolument ni
 
 aucune indemnité pour le travail découlant de l’exécution des demandes de la Cour.
-10
+3 Les frais liés à une détention ordonnée par le service central et, le cas échéant, ceux
 
-4
-
-RS 0.312.1; FF 2001 561
-
-Coopération avec la Cour pénale internationale
-
-351.6
-
-3 Les frais liés à une détention ordonnée par le service central et, le cas échéant,
-
-ceux résultant de la désignation d’un défenseur d’office sont à la charge de la Confédération. Ils sont calculés en fonction des barèmes appliqués par la Cour pour
+résultant de la désignation d’un défenseur d’office sont à la charge de la Confédération. Ils sont calculés en fonction des barèmes appliqués par la Cour pour
 l’indemnisation de l’Etat hôte (art. 3, par. 1, du Statut).
 
 Section 4
@@ -349,14 +346,23 @@ les mesures qui en découlent, sans procéder à l’audition de celui-ci.
 2 Une autorisation n’est pas requise lorsque le détenu doit transiter par la Suisse en
 
 avion, sans escale.
-3 En cas d’atterrissage imprévu, la personne transportée doit être placée en déten-
+3 En cas d’atterrissage imprévu, la personne transportée doit être placée en détention.
 
-tion. Dans un tel cas, le service central enjoint immédiatement à la Cour de présenter
-une demande de transit. Si la demande n’est pas reçue dans les 96 heures à compter
-de l’arrestation, la personne concernée doit être libérée. Si la demande de transit
-parvient ultérieurement au service central, la personne transportée peut faire l’objet
+Dans un tel cas, le service central enjoint immédiatement à la Cour de présenter une
+demande de transit. Si la demande n’est pas reçue dans les 96 heures à compter de
+l’arrestation, la personne concernée doit être libérée. Si la demande de transit parvient ultérieurement au service central, la personne transportée peut faire l’objet
 d’une nouvelle arrestation et son transit peut être autorisé.
 4 L’autorisation de transit n’est pas sujette à recours.
+
+10
+
+RS 0.312.1
+
+5
+
+351.6
+
+Entraide judiciaire
 
 Art. 14
 
@@ -370,8 +376,8 @@ demande d’extradition de la même personne, le service central tranche en appl
 un autre objet que la remise ou l’extradition, le service central tranche en application
 de l’art. 93, par. 9, du Statut.
 3 Si le service central a donné la priorité à la demande de l’Etat requérant et que
-
 celle-ci est rejetée par la suite, il en avise immédiatement la Cour.
+
 Art. 15
 
 Indemnisation
@@ -382,18 +388,8 @@ mes d’une détention injustifiée ou d’autres dommages s’appliquent par an
 procédure menée en Suisse, conformément à la présente loi et sur demande de la
 Cour, à l’encontre de la personne poursuivie.
 2 L’indemnité peut être réduite ou son octroi refusé lorsque la personne poursuivie a
+
 causé par sa faute l’enquête ou la détention ou qu’elle a entravé ou prolongé témérairement la procédure.
-
-11
-
-RS 0.312.1; FF 2001 561
-
-5
-
-351.6
-
-Entraide judiciaire
-
 3 L’indemnité due pour la détention subie en Suisse à des fins de remise peut égale-
 
 ment être réduite lorsque la Cour:
@@ -425,9 +421,24 @@ catives que l’infraction relève de la compétence de la Cour.
 
 art. 17 à 19 du Statut13, le service central peut ajourner l’exécution de la demande
 jusqu’à ce qu’elle ait statué.
-3 Lorsqu’un Suisse est remis à la Cour, le service central demande à celle-ci de le
-rapatrier à l’issue de la procédure.
 
+11
+12
+13
+
+6
+
+RS 0.312.1
+RS 0.312.1
+RS 0.312.1
+
+Coopération avec la Cour pénale internationale
+
+351.6
+
+3 Lorsqu’un Suisse est remis à la Cour, le service central demande à celle-ci de le
+
+rapatrier à l’issue de la procédure.
 Art. 17
 
 Contenu de la demande et pièces justificatives
@@ -467,18 +478,6 @@ du temps déjà accompli et du temps restant à accomplir.
 
 3 La demande doit être accompagnée:
 
-12
-13
-
-6
-
-RS 0.312.1; FF 2001 561
-RS 0.312.1; FF 2001 561
-
-Coopération avec la Cour pénale internationale
-
-351.6
-
 a.
 
 d’un exposé succinct des faits essentiels, qui permette de les apprécier sous
@@ -497,6 +496,8 @@ Art. 18
 Recherche, arrestation et saisie
 
 1 La demande de recherche et d’arrestation contient:
+
+14
 
 a.
 
@@ -518,14 +519,24 @@ d.
 
 une déclaration indiquant qu’une demande de remise de la personne recherchée suivra.
 
+RS 0.312.1
+
+7
+
+351.6
+
+Entraide judiciaire
+
 2 Une fois qu’il a accepté la demande, le service central engage les recherches et
 
 ordonne l’arrestation et, au besoin, la fouille de la personne concernée.
 3 Lors de l’arrestation, les objets et valeurs qui peuvent servir d’éléments de preuve
+
 dans le cadre de la procédure ouverte par la Cour ou qui sont en rapport avec
 l’infraction sont saisis.
-4 Le service central est avisé de l’arrestation et de la saisie. Il en informe immédiatement la Cour et l’invite à présenter une demande de remise.
+4 Le service central est avisé de l’arrestation et de la saisie. Il en informe immédia-
 
+tement la Cour et l’invite à présenter une demande de remise.
 Art. 19
 
 Mandat d’arrêt aux fins de remise
@@ -550,19 +561,7 @@ défenseur.
 circonstances le justifient, le service central peut, après en avoir informé la Cour et
 avoir pleinement pris en considération les recommandations de celle-ci, ordonner
 d’autres mesures de sûreté en lieu et place de la détention.
-
-14
-
-RS 0.312.1; FF 2001 561
-
-7
-
-351.6
-
-Entraide judiciaire
-
 3 Lors de la notification du mandat d’arrêt aux fins de remise, l’autorité chargée de
-
 l’exécution vérifie si la personne poursuivie est bien celle visée par la demande. Elle
 lui énonce les conditions de la remise et de la remise simplifiée (art. 23). Elle entend
 brièvement la personne poursuivie sur sa situation personnelle et lui demande si elle
@@ -570,10 +569,10 @@ a des objections à l’exécution du mandat d’arrêt aux fins de remise ou à
 dans l’affirmative, de quels motifs elle se prévaut; son défenseur peut participer à
 cette audition.
 4 Le mandat d’arrêt aux fins de remise peut faire l’objet d’un recours au Tribunal
-fédéral dans un délai de dix jours à compter de la notification écrite. Les art. 214 et
-suivants de la loi fédérale du 15 juin 1934 sur la procédure pénale15 sont applicables
-par analogie.
 
+pénal fédéral dans un délai de dix jours à compter de la notification écrite.15 Les
+art. 214 et suivants de la loi fédérale du 15 juin 1934 sur la procédure pénale16 sont
+applicables par analogie.
 Art. 20
 
 Détention aux fins de remise
@@ -587,9 +586,22 @@ la procédure lorsque les circonstances le justifient. La personne poursuivie pe
 tout temps présenter une demande de mise en liberté. Avant de statuer, le service
 central avise la Cour et prend pleinement en considération les recommandations de
 celle-ci. La décision du service central peut faire l’objet d’un recours au Tribunal
-fédéral dans un délai de dix jours à compter de la notification écrite. Les art. 214 et
-suivants de la loi fédérale du 15 juin 1934 sur la procédure pénale16 sont applicables
-par analogie.
+15
+16
+
+8
+
+Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+RS 312.0
+
+Coopération avec la Cour pénale internationale
+
+351.6
+
+pénal fédéral dans un délai de dix jours à compter de la notification écrite.17 Les
+art. 214 et suivants de la loi fédérale du 15 juin 1934 sur la procédure pénale18 sont
+applicables par analogie.
 3 Si la personne poursuivie se trouve déjà en détention provisoire ou purge une
 
 peine, le mandat d’arrêt aux fins de remise produit notamment, sous réserve
@@ -606,8 +618,7 @@ central;
 
 c.
 
-les droits de visite sont accordés et le contrôle de la correspondance est
-exercé en accord avec le service central.
+les droits de visite sont accordés et le contrôle de la correspondance est exercé en accord avec le service central.
 
 Art. 21
 
@@ -620,25 +631,12 @@ central ordonne l’élargissement au plus tard 60 jours après l’arrestation.
 
 peine, le délai prévu à l’al. 1 commence à courir au moment où l’incarcération a lieu
 en vue de la remise.
-
-15
-16
-
-8
-
-RS 312.0
-RS 312.0
-
-Coopération avec la Cour pénale internationale
-
-351.6
-
 3 La personne élargie conformément à l’al. 1 peut être arrêtée de nouveau et remise à
 la Cour lorsque la demande et les pièces justificatives parviennent ultérieurement à
 l’autorité compétente.
 4 Au demeurant, l’élargissement est régi par les art. 53 à 60 de la loi fédérale du
 
-15 juin 1934 sur la procédure pénale17.
+15 juin 1934 sur la procédure pénale19.
 
 Section 3
 
@@ -652,7 +650,12 @@ Droit d’être entendu
 
 poursuivie et, le cas échéant, à son défenseur.
 2 L’autorité chargée de l’exécution informe la personne poursuivie des conditions de
+
 la remise et de la remise simplifiée; elle l’informe également de son droit:
+
+17
+18
+19
 
 a.
 
@@ -664,11 +667,22 @@ de se faire assister par un défenseur de son choix ou, si elle n’en a pas, de
 faire désigner un défenseur d’office par le service central et, le cas échéant,
 de bénéficier de l’assistance judiciaire.
 
+Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la LF du 4 oct. 2002 sur le
+Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
+RS 312.0
+RS 312.0
+
+9
+
+351.6
+
+Entraide judiciaire
+
 3 L’autorité chargée de l’exécution entend brièvement la personne poursuivie sur sa
+
 situation personnelle et lui demande si elle a des objections à la remise et dans
 l’affirmative, de quels motifs elle se prévaut. Le défenseur de celle-ci peut participer
 à cette audition.
-
 Art. 23
 
 Remise simplifiée
@@ -678,6 +692,7 @@ Remise simplifiée
 autorise le transfert de la personne poursuivie si celle-ci accepte de renoncer à la
 procédure de remise, selon un procès-verbal dressé par une autorité judiciaire.
 2 Lorsqu’il l’estime nécessaire à l’octroi de l’autorisation, le service central peut
+
 demander à la Cour de lui transmettre les pièces mentionnées à l’art. 17.
 3 La personne poursuivie peut révoquer son agrément au sens de l’al. 1 tant que le
 
@@ -692,19 +707,9 @@ saisis sont soumis à l’autorisation du service central.
 2 Si la personne poursuivie ou le service central conteste la compétence de la Cour,
 
 l’octroi de l’autorisation est ajourné jusqu’à ce que la Cour ait rendu sa décision.
-3 Si un tiers acquéreur de bonne foi, une autorité ou un lésé ayant sa résidence
+3 Si un tiers acquéreur de bonne foi, une autorité ou un lésé ayant sa résidence habi-
 
-habituelle en Suisse fait valoir des droits sur des objets ou valeurs saisis qui peuvent
-17
-
-RS 312.0
-
-9
-
-351.6
-
-Entraide judiciaire
-
+tuelle en Suisse fait valoir des droits sur des objets ou valeurs saisis qui peuvent
 servir d’éléments de preuve, ces objets et valeurs ne sont transmis à la Cour que si
 cette dernière donne la garantie de les restituer gratuitement à l’issue de la procédure
 devant elle.
@@ -716,8 +721,8 @@ Exécution
 
 nécessaires après entente avec la Cour.
 2 Le service central peut différer l’exécution de la remise d’une durée convenue avec
-la Cour, lorsque la personne à remettre est poursuivie en Suisse pour d’autres
-infractions ou se trouve en détention.
+
+la Cour, lorsque la personne à remettre est poursuivie en Suisse pour d’autres infractions ou se trouve en détention.
 3 Si la remise est refusée, le service central lève la détention aux fins de remise.
 
 Art. 26
@@ -728,6 +733,9 @@ Transfèrement temporaire
 
 transfèrement temporaire de la personne poursuivie s’il a pu s’assurer en consultant
 la Cour:
+
+10
+
 a.
 
 de la durée pendant laquelle elle sera retenue auprès de la Cour;
@@ -740,20 +748,24 @@ c.
 
 de la procédure à laquelle la durée de la détention sera imputée;
 
+Coopération avec la Cour pénale internationale
+
 d.
+
+351.6
 
 que la personne concernée sera renvoyée à l’issue de la procédure à la
 demande du service central.
 
 2 Tant que le service central n’a pas décidé de la remise, la personne poursuivie ne
-peut être transférée que si elle y consent.
 
+peut être transférée que si elle y consent.
 Art. 27
 
 Principe de la spécialité
 
-La Cour peut poursuivre, punir ou détenir une personne qui lui est remise à raison
-de l’ensemble des comportements qui relèvent de sa compétence.
+La Cour peut poursuivre, punir ou détenir une personne qui lui est remise à raison de
+l’ensemble des comportements qui relèvent de sa compétence.
 Art. 28
 
 Frais
@@ -774,16 +786,10 @@ Principe
 
 demande et des pièces justificatives que les faits relèvent de la compétence de cette
 dernière.
-10
-
-Coopération avec la Cour pénale internationale
-
-351.6
-
 2 Lorsque la Cour examine une contestation de sa compétence selon les art. 17 à 19
-du Statut18, le service central peut ajourner l’exécution de la demande jusqu’à ce
-qu’elle ait statué, sans préjudice des mesures provisoires.
 
+du Statut20, le service central peut ajourner l’exécution de la demande jusqu’à ce
+qu’elle ait statué, sans préjudice des mesures provisoires.
 Art. 30
 
 Formes de coopération
@@ -791,6 +797,9 @@ Formes de coopération
 La coopération au sens du présent chapitre peut comprendre tout acte de procédure
 non interdit par la législation suisse, qui facilite l’enquête et la poursuite pénale
 relatives à des infractions relevant de la compétence de la Cour ou permet la récupération du produit de telles infractions, notamment:
+
+20
+
 a.
 
 l’identification de personnes non inculpées, la détermination du lieu où elles
@@ -812,6 +821,13 @@ la notification de documents, y compris les pièces de procédure;
 e.
 
 le transfèrement temporaire de détenus au sens de l’art. 39;
+RS 0.312.1
+
+11
+
+351.6
+
+Entraide judiciaire
 
 f.
 
@@ -846,22 +862,12 @@ Mesures provisoires
 
 provisoires en vue de maintenir la situation existante, de protéger des intérêts juridiques menacés ou de préserver des éléments de preuve.
 2 S’il y a péril en la demeure, le service central peut également ordonner des mesures
+
 provisoires dès que la Cour lui annonce la présentation d’une demande, lorsqu’il
 dispose des renseignements suffisants pour examiner si toutes les conditions sont
 remplies. Il lève les mesures si la Cour ne présente pas la demande dans le délai
 imparti par le service central.
-
-18
-
-RS 0.312.1; FF 2001 561
-
-11
-
-351.6
-
 Art. 32
-
-Entraide judiciaire
 
 Respect des règles de procédure indiquées par la Cour
 
@@ -869,7 +875,7 @@ A la demande expresse de la Cour, les demandes sont exécutées en les formes re
 a.
 
 les déclarations des témoins et experts sont confirmées dans la forme prévue
-par le Statut19 ou par le Règlement de procédure et de preuve de la Cour;
+par le Statut21 ou par le Règlement de procédure et de preuve de la Cour;
 
 b.
 
@@ -878,9 +884,7 @@ tribunal peuvent être prises en considération;
 
 c.
 
-des mesures peuvent être prises afin d’assurer la sécurité ou le bien-être
-physique et psychique des victimes, des éventuels témoins et de leurs
-proches;
+des mesures peuvent être prises afin d’assurer la sécurité ou le bien-être physique et psychique des victimes, des éventuels témoins et de leurs proches;
 
 d.
 
@@ -896,12 +900,21 @@ de preuve que la Suisse lui a communiqués et requiert l’accord de cette derni
 service central:
 a.
 
+21
+
+12
+
 donne suite à la demande selon les dispositions du présent chapitre, si celleci a trait à une infraction qui relève de la compétence de la Cour;
+RS 0.312.1
+
+Coopération avec la Cour pénale internationale
 
 b.
 
+351.6
+
 mène une procédure conformément à la loi fédérale du 20 mars 1981 sur
-l’entraide internationale en matière pénale20, lorsqu’il s’agit d’un crime
+l’entraide internationale en matière pénale22, lorsqu’il s’agit d’un crime
 grave au regard du droit interne de l’Etat requérant.
 
 Section 2
@@ -917,12 +930,6 @@ parle parfaitement, elle bénéficie de l’aide d’un interprète compétent e
 traductions que rendent nécessaires les exigences de l’équité.
 2 La personne interrogée peut refuser de déposer:
 
-19
-20
-21
-
-12
-
 a.
 
 dans le cas où sa déposition porterait préjudice à elle-même ou à l’une des
@@ -932,20 +939,12 @@ Cour, ou reviendrait à un aveu de culpabilité, ou
 b.
 
 afin d’empêcher la divulgation d’informations confidentielles touchant à la
-sécurité nationale au sens de l’art. 72 du Statut21.
-
-RS 0.312.1; FF 2001 561
-RS 351.1
-RS 0.312.1; FF 2001 561
-
-Coopération avec la Cour pénale internationale
-
-351.6
+sécurité nationale au sens de l’art. 72 du Statut23.
 
 3 Elle doit être informée de ses droits au sens de l’al. 2 avant l’interrogatoire.
 4 Si la personne interrogée fait valoir l’un des motifs mentionnés à l’al. 2, le service
-central statue sur l’admissibilité de l’interrogatoire.
 
+central statue sur l’admissibilité de l’interrogatoire.
 Art. 35
 
 Interrogatoire d’une personne soupçonnée de crime
@@ -974,17 +973,26 @@ d.
 le droit d’être interrogée en présence de son défenseur, à moins qu’elle n’ait
 délibérément renoncé à son droit de se faire assister.
 
-2 Avant d’être interrogée, la personne soupçonnée doit être informée des
-
-droits
+2 Avant d’être interrogée, la personne soupçonnée doit être informée des droits
 
 qu’elle a en vertu de l’al. 1.
+
+22
+23
+
+RS 351.1
+RS 0.312.1
+
+13
+
+351.6
 Art. 36
+
+Entraide judiciaire
 
 Notification des actes de procédure
 
-La Cour peut notifier ses décisions et autres actes de procédure ou documents
-directement à leur destinataire en Suisse par la voie postale.
+La Cour peut notifier ses décisions et autres actes de procédure ou documents directement à leur destinataire en Suisse par la voie postale.
 Art. 37
 
 Citation à comparaître
@@ -996,7 +1004,8 @@ concernant l’auto-incrimination. Cette disposition doit être remise à la per
 concernée dans une langue qu’elle est à même de comprendre.
 2 La personne citée à comparaître n’est pas tenue de donner suite à la citation. Le
 
-service central requiert de la Cour la garantie écrite que le témoin ou l’expert se verra accorder un sauf-conduit, lorsqu’une demande en ce sens a été présentée.
+service central requiert de la Cour la garantie écrite que le témoin ou l’expert se
+verra accorder un sauf-conduit, lorsqu’une demande en ce sens a été présentée.
 Art. 38
 
 Actes d’instruction sur territoire suisse
@@ -1004,20 +1013,11 @@ Actes d’instruction sur territoire suisse
 1 Le service central peut autoriser le procureur, si celui-ci en fait la demande, à pro-
 
 céder sur le territoire suisse à des actes d’instruction au sens de l’art. 99, par. 4, du
-Statut22.
-2 Il en avise les autorités qui, selon le droit suisse, seraient compétentes pour procéder auxdits actes.
+Statut24.
+2 Il en avise les autorités qui, selon le droit suisse, seraient compétentes pour procé-
 
-22
-
-RS 0.312.1; FF 2001 561
-
-13
-
-351.6
-
+der auxdits actes.
 Art. 39
-
-Entraide judiciaire
 
 Transfèrement temporaire de détenus
 
@@ -1037,16 +1037,27 @@ Transmission d’éléments de preuve
 1 Les objets, documents ou valeurs saisis à titre probatoire, ainsi que les dossiers et
 
 décisions, sont transmis à la Cour, à sa demande.
-2 Si un tiers acquéreur de bonne foi, une autorité ou un lésé ayant sa résidence
+2 Si un tiers acquéreur de bonne foi, une autorité ou un lésé ayant sa résidence habi-
 
-habituelle en Suisse fait valoir des droits sur des objets, documents ou valeurs visés
-à l’al. 1, ils ne sont transmis à la Cour que si cette dernière donne la garantie de les
+tuelle en Suisse fait valoir des droits sur des objets, documents ou valeurs visés à
+l’al. 1, ils ne sont transmis à la Cour que si cette dernière donne la garantie de les
 restituer gratuitement à l’issue de la procédure devant elle.
 3 La transmission des objets, documents ou valeurs peut être reportée aussi long-
 
 temps qu’ils sont nécessaires à une procédure pénale pendante en Suisse si, après
 consultation, la Cour y consent.
+
+24
+
+14
+
+RS 0.312.1
+
+Coopération avec la Cour pénale internationale
+
 Art. 41
+
+351.6
 
 Transmission à des fins de confiscation, d’affectation au Fonds
 au profit des victimes ou de restitution
@@ -1054,7 +1065,7 @@ au profit des victimes ou de restitution
 1 A la demande de la Cour, les objets ou valeurs saisis à titre conservatoire peuvent
 
 lui être transmis en tout temps en vue de confiscation, d’affectation au Fonds au
-profit des victimes (art. 79 du Statut23) ou de restitution aux ayants droit.
+profit des victimes (art. 79 du Statut25) ou de restitution aux ayants droit.
 2 Les objets ou valeurs visés à l’al. 1 comprennent:
 
 a.
@@ -1072,14 +1083,9 @@ les dons et autres avantages qui ont servi ou devaient servir à décider ou à
 récompenser l’auteur de l’infraction, ainsi que leur valeur de remplacement.
 
 3 Les objets ou valeurs saisis le demeurent jusqu’à ce qu’ils aient été transmis à la
-
 Cour ou jusqu’à ce que celle-ci ait communiqué au service central qu’elle renonce à
 leur transmission.
 4 Ils peuvent être retenus en Suisse:
-
-23
-
-14
 
 a.
 
@@ -1088,12 +1094,6 @@ si le lésé a sa résidence habituelle en Suisse et qu’ils doivent lui être 
 b.
 
 si une autorité fait valoir des droits sur eux;
-
-RS 0.312.1; FF 2001 561
-
-Coopération avec la Cour pénale internationale
-
-351.6
 
 c.
 
@@ -1107,11 +1107,23 @@ d.
 s’ils sont nécessaires à une procédure pénale pendante en Suisse ou qu’ils
 sont susceptibles d’être confisqués en Suisse.
 
-5 Les prétentions élevées par un ayant droit au sens de l’al. 4 entraînent la suspension de la transmission des objets ou valeurs à la Cour jusqu’à droit connu. Les
+5 Les prétentions élevées par un ayant droit au sens de l’al. 4 entraînent la suspen-
+
+sion de la transmission des objets ou valeurs à la Cour jusqu’à droit connu. Les
 objets ou valeurs litigieux ne peuvent être remis à l’ayant droit que:
 a. si la Cour y consent;
 b. si, dans le cas visé à l’al. 4, let. b, l’autorité y consent, ou
 c. si le bien-fondé de la prétention est reconnu par une autorité suisse.
+
+25
+
+RS 0.312.1
+
+15
+
+351.6
+
+Entraide judiciaire
 
 Section 3
 
@@ -1149,8 +1161,8 @@ le cas échéant, l’exposé des motifs et l’explication détaillée des proc
 ou des conditions à respecter.
 
 2 Si une demande ne répond pas aux conditions prévues à l’al. 1, le service central
-peut exiger qu’elle soit corrigée ou complétée, sans préjudice des mesures provisoires.
 
+peut exiger qu’elle soit corrigée ou complétée, sans préjudice des mesures provisoires.
 Art. 43
 
 Entrée en matière et exécution
@@ -1161,14 +1173,8 @@ sommairement motivée, non sujette à recours. Il désigne l’autorité fédér
 canton chargé de l’exécution et ordonne les actes admissibles dans le cadre de la
 coopération.
 2 Si l’exécution immédiate de la demande devait nuire au bon déroulement d’une
+
 enquête ou d’une poursuite pénale en cours en Suisse dans une affaire différente de
-
-15
-
-351.6
-
-Entraide judiciaire
-
 celle à laquelle se rapporte la demande, le service central peut différer l’exécution de
 celle-ci d’une durée convenue avec la Cour.
 Art. 44
@@ -1177,15 +1183,22 @@ Sécurité nationale
 
 1 Si le service central a de sérieuses raisons de penser que l’exécution de la demande
 
-pourrait porter atteinte à la sécurité nationale, il en informe immédiatement le
-département.
+pourrait porter atteinte à la sécurité nationale, il en informe immédiatement le département.
 2 Dans les cas visés à l’al. 1, le département peut suspendre tout acte nécessaire à
 
 l’exécution de la demande.
-3 Sur proposition du département, le Conseil fédéral refuse la demande de coopération de la Cour, s’il estime que l’octroi de la coopération peut porter atteinte à la
+3 Sur proposition du département, le Conseil fédéral refuse la demande de coopéra-
+
+tion de la Cour, s’il estime que l’octroi de la coopération peut porter atteinte à la
 sécurité nationale.
 
+16
+
+Coopération avec la Cour pénale internationale
+
 Art. 45
+
+351.6
 
 Notification des décisions
 
@@ -1194,8 +1207,8 @@ Notification des décisions
 personnes ayant qualité pour recourir selon l’art. 50, qui ont leur domicile ou un
 domicile de notification en Suisse.
 2 Le droit à la notification s’éteint lorsque la décision de clôture de la procédure est
-exécutoire.
 
+exécutoire.
 Art. 46
 
 Participation à la procédure et consultation du dossier
@@ -1204,6 +1217,7 @@ Participation à la procédure et consultation du dossier
 
 per à la procédure et consulter le dossier.
 2 Les droits visés à l’al. 1 peuvent être limités si nécessaire:
+
 a.
 
 lorsque l’intérêt de la procédure menée devant la Cour l’exige;
@@ -1225,10 +1239,10 @@ e.
 lorsque l’intérêt d’une procédure conduite en Suisse l’exige.
 
 3 Le détenteur de documents a le droit d’informer son mandant de l’existence de la
+
 demande et de tous les faits en rapport avec elle, à moins que le service central ne
 l’ait, à titre exceptionnel ou à la demande de la Cour, expressément interdit, sous la
-menace des sanctions prévues à l’art. 292 du code pénal24.
-
+menace des sanctions prévues à l’art. 292 du code pénal26.
 Art. 47
 
 Procédure simplifiée
@@ -1236,28 +1250,30 @@ Procédure simplifiée
 1 Les personnes ayant qualité pour recourir selon l’art. 50, notamment les détenteurs
 
 d’objets, de documents, de renseignements ou de valeurs, peuvent, jusqu’à la clôture
-
-24
-
-16
-
-RS 311.0
-
-Coopération avec la Cour pénale internationale
-
-351.6
-
 de la procédure, accepter que ces derniers soient transmis à la Cour. Leur consentement est irrévocable.
-2 Si toutes les personnes visées à l’al. 1 donnent leur consentement, l’autorité chargée de l’exécution le constate par écrit et le communique au service central. Celui-ci
-clôt la procédure sans rendre de décision de clôture.
-3 Si la transmission ne concerne qu’une partie des objets, documents, renseignements ou valeurs requis, la procédure ordinaire se poursuit pour le surplus.
+2 Si toutes les personnes visées à l’al. 1 donnent leur consentement, l’autorité char-
 
+gée de l’exécution le constate par écrit et le communique au service central. Celui-ci
+clôt la procédure sans rendre de décision de clôture.
+3 Si la transmission ne concerne qu’une partie des objets, documents, renseigne-
+
+ments ou valeurs requis, la procédure ordinaire se poursuit pour le surplus.
 Art. 48
 
 Décision de clôture
 
 Lorsque le service central estime avoir traité la demande en totalité ou en partie, il
 rend une décision motivée sur l’octroi et la portée de la coopération.
+
+26
+
+RS 311.0
+
+17
+
+351.6
+
+Entraide judiciaire
 
 Section 4
 
@@ -1300,35 +1316,32 @@ Motifs et délai de recours
 l’abus du pouvoir d’appréciation.
 2 Si le recourant fait valoir des motifs que la Cour est seule habilitée à apprécier en
 
-vertu des dispositions du Statut25, le service central transmet à la Cour le mémoire
+vertu des dispositions du Statut27, le service central transmet à la Cour le mémoire
 de recours, dans la mesure où celle-ci n’a pas encore statué.
 3 Le délai de recours contre la décision de clôture est de dix jours à compter de la
+
 notification de la décision.
 4 L’ayant droit qui intervient dans une procédure pendante ne peut plus recourir
+
 contre une décision de clôture entrée en force.
-
-25
-
-RS 0.312.1; FF 2001 561
-
-17
-
-351.6
-
-Entraide judiciaire
-
 Art. 52
 
 Effet suspensif
 
 1 Le recours a un effet suspensif.
-2 En cas d’urgence au sens de l’art. 99, par. 2, du Statut26, le service central peut
-
+2 En cas d’urgence au sens de l’art. 99, par. 2, du Statut28, le service central peut
 demander au Tribunal fédéral d’annuler l’effet suspensif.
-3 Le Tribunal
+3 Le Tribunal fédéral peut assortir sa décision d’annuler l’effet suspensif de la condition prévue à l’art. 93, par. 8, let. b, du Statut.
 
-fédéral peut assortir sa décision d’annuler l’effet suspensif de la
-condition prévue à l’art. 93, par. 8, let. b, du Statut.
+27
+28
+
+18
+
+RS 0.312.1
+RS 0.312.1
+
+Coopération avec la Cour pénale internationale
 
 Chapitre 5
 Section 1
@@ -1339,6 +1352,8 @@ Décisions pénales
 Art. 53
 
 Conditions
+
+351.6
 
 1 A la demande de la Cour, la Suisse peut prendre en charge l’exécution d’une déci-
 
@@ -1353,18 +1368,22 @@ réside habituellement en Suisse.
 
 2 La Suisse peut également assurer le recouvrement des amendes infligées par la
 
-Cour, si la personne condamnée, tout en résidant habituellement à l’étranger,
-dispose de valeurs en Suisse.
+Cour, si la personne condamnée, tout en résidant habituellement à l’étranger, dispose
+de valeurs en Suisse.
 Art. 54
 
 Décision sur la demande de la Cour de prendre en charge l’exécution
 d’une peine privative de liberté
 
-1 Le service central statue sur la demande de la Cour de prendre en charge
+1 Le
+
+service central statue sur la demande de la Cour de prendre en charge
 l’exécution d’une peine privative de liberté, après avoir consulté l’autorité chargée
 de l’exécution de la peine.
-2 S’il accepte la demande, il en informe la Cour et lui communique toutes les informations pertinentes relatives à l’exécution de la peine.
 
+2 S’il accepte la demande, il en informe la Cour et lui communique toutes les infor-
+
+mations pertinentes relatives à l’exécution de la peine.
 Art. 55
 
 Exécution de la peine privative de liberté
@@ -1380,31 +1399,28 @@ pertinentes relatives à l’exécution de la peine. La Cour peut à tout moment
 l’un de ses membres de contrôler sur place les conditions de détention et de
 s’entretenir sans témoin avec le condamné.
 4 Les communications entre le condamné et la Cour sont confidentielles.
-26
-
-18
-
-RS 0.312.1; FF 2001 561
-
-Coopération avec la Cour pénale internationale
 
 Art. 56
 
-351.6
-
 Requêtes du condamné
 
-Si le condamné dépose une demande de mise en liberté conditionnelle, un recours
-en grâce ou un pourvoi en appel ou en révision, sa requête est transmise au service
+Si le condamné dépose une demande de mise en liberté conditionnelle, un recours en
+grâce ou un pourvoi en appel ou en révision, sa requête est transmise au service
 central. Celui-ci la communique immédiatement à la Cour, avec tous les documents
 pertinents.
+
+19
+
+351.6
 Art. 57
+
+Entraide judiciaire
 
 Frais
 
 1 Les frais liés au transport du condamné ainsi que les frais visés à l’art. 100, par. 1,
 
-let. c à e, du Statut27 sont à la charge de la Cour.
+let. c à e, du Statut29 sont à la charge de la Cour.
 2 La Confédération supporte les autres frais afférents à l’exécution de la peine. Les
 
 coûts de la détention sont calculés selon le barème convenu pour l’exécution des
@@ -1416,7 +1432,7 @@ Ordonnances de confiscation
 
 Art. 58
 L’art. 41 s’applique par analogie à l’exécution des ordonnances de confiscation,
-lorsque la Cour, en application des art. 75 ou 79 du Statut28, a déjà décidé d’affecter
+lorsque la Cour, en application des art. 75 ou 79 du Statut30, a déjà décidé d’affecter
 les objets ou valeurs et demande à la Suisse de procéder aux mesures d’exécution
 nécessaires.
 
@@ -1430,34 +1446,33 @@ Modification du droit en vigueur
 
 Le droit en vigueur est modifié comme suit:
 1. Loi fédérale du 20 mars 1981 sur l’entraide internationale
-en matière pénale29
+en matière pénale31
 Préambule
 ...
 Art. 1, al. 1, phrase introductive
 ...
 
-27
-28
 29
+30
+31
 
-RS 0.312.1; FF 2001 561
-RS 0.312.1; FF 2001 561
+20
+
+RS 0.312.1
+RS 0.312.1
 RS 351.1. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 
-19
+Coopération avec la Cour pénale internationale
 
 351.6
 
-Entraide judiciaire
-
 2. Arrêté fédéral du 21 décembre 1995 relatif à la coopération avec
 les tribunaux internationaux chargés de poursuivre les violations graves
-du droit international humanitaire30
+du droit international humanitaire32
 Préambule
 ...
 Art. 34, al. 4
 ...
-
 Art. 60
 
 Référendum et entrée en vigueur
@@ -1465,12 +1480,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 200231
+Date de l’entrée en vigueur: 1er juillet 200233
 
-30
-31
-
-20
+32
+33
 
 RS 351.20. Les dispositions mentionnées ci-dessous sont insérées dans ledit arrêté.
 ACF du 4 fév. 2002 (RO 2002 1512).
+
+21
+
+351.6
+
+22
+
+Entraide judiciaire
