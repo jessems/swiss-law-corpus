@@ -1,0 +1,72 @@
+---
+jurisdiction: "VS"
+number: "818.301"
+title: "Beschluss betreffend den Betrieb von «Sauna» und andern Wannenbäder"
+lang: "fr"
+version: "1969-03-12"
+source: "https://www.lexfind.ch/tolv/97890/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19204"
+format: "pdf"
+---
+
+818.301
+-1-
+
+Arrêté
+concernant l'exploitation de «saunas» ou autres
+bains hygiéniques
+du 12 mars 1969
+Le Conseil d'Etat du canton du Valais
+vu l'article 57 de la loi sur la santé publique du 18 novembre 1961;
+le Conseil de santé entendu;
+sur proposition du Département de la santé publique,
+arrête:
+Article premier
+Autorisation
+L'autorisation d'exploiter une «sauna» ou d'autres bains hygiéniques reconnus
+par l'usage est à requérir auprès du Service de la santé publique.
+Art. 2
+Conditions
+Cette autorisation est accordée aux conditions suivantes:
+a) les locaux doivent être agréés par le Service de la santé publique et
+répondre aux exigences usuelles en la matière;
+b) les plans d'installation, les projet de transformation doivent être soumis
+avant le début des travaux au Service de la santé publique;
+c) avant l'ouverture il sera procédé à une inspection définitive des locaux par
+le Service de la santé publique.
+Art. 3
+Personnel
+Le personnel affecté à l'exploitation de bains concernés par le présent
+règlement doit donner toutes garanties de compétence et de moralité. Il devra
+notamment être apte à donner des soins de premiers secours.
+Art. 4
+Contrôle
+Le Service de la santé publique peut en tout temps procéder, sans préavis, aux
+inspections qu'il juge nécessaires.
+Art. 5
+Emoluments
+Il est perçu les émoluments suivants:
+a) autorisation d'ouverture
+b) autorisation de transformer les locaux
+c) contrôle des locaux et installations
+
+100 francs
+100 francs
+50 francs
+
+Art. 6
+Généralités
+Les infractions au présent règlement seront poursuivies et réprimées
+conformément aux dispositions de la loi sur la santé publique du 18 novembre
+1961.
+
+818.301
+-2Art. 7
+Entrée en vigueur
+Le présent arrêté entre en vigueur dès sa publication dans le Bulletin officiel.
+Ainsi arrêté en Conseil d'Etat, à Sion, le 12 mars 1969, pour être inséré dans le
+Bulletin officiel.
+Le président du Conseil d'Etat: W. Loretan
+Le chancelier d'Etat: N. Roten
+
+Powered by TCPDF (www.tcpdf.org)
