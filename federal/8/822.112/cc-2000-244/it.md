@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20000801-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ concernente la legge sul lavoro
 (OLL 2)
 (Disposizioni speciali per determinate categorie di aziende
 e di lavoratori)
-del 10 maggio 2000 (Stato 27 giugno 2000)
+del 10 maggio 2000 (Stato 29 giugno 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 27 della legge del 13 marzo 19641 sul lavoro (legge),
@@ -31,16 +31,15 @@ Oggetto
 
 La presente ordinanza definisce le possibili deroghe alle prescrizioni legali in materia di durata del lavoro e del riposo in caso di condizioni particolari giusta l’articolo
 27 capoverso 1 della legge e designa le categorie di aziende o i gruppi di lavoratori
-ai quali si applicano tali deroghe. Essa designa per ogni categoria di aziende o
-gruppo di lavoratori l’entità delle deroghe.
+ai quali si applicano tali deroghe. Essa designa per ogni categoria di aziende o gruppo di lavoratori l’entità delle deroghe.
 Art. 2
 
 Piccole aziende artigianali
 
 1 Sono considerate piccole aziende artigianali
 
-(art. 27 cpv. 1bis della legge) le
-aziende nelle quali, oltre al datore di lavoro, sono occupate non più di quattro persone indipendentemente dal loro grado d’occupazione.
+(art. 27 cpv. 1bis della legge) le aziende nelle quali, oltre al datore di lavoro, sono occupate non più di quattro persone
+indipendentemente dal loro grado d’occupazione.
 2 Vi è necessità (art. 27 cpv. 1bis della legge) se:
 
 a.
@@ -78,12 +77,16 @@ Esenzione dall’obbligo d’autorizzazione per il lavoro notturno
 e il lavoro domenicale nonché per il lavoro continuo
 
 1 Il datore di lavoro può, senza autorizzazione ufficiale, occupare integralmente o
-parzialmente lavoratori durante la notte.
-2 Il datore di lavoro può, senza autorizzazione ufficiale, occupare integralmente o
-parzialmente lavoratori la domenica.
-3 Il datore di lavoro può, senza autorizzazione ufficiale, occupare lavoratori nel la-
 
-voro continuo.
+parzialmente lavoratori durante la notte.
+
+2 Il datore di lavoro può, senza autorizzazione ufficiale, occupare integralmente o
+
+parzialmente lavoratori la domenica.
+
+3 Il datore di lavoro può, senza autorizzazione ufficiale, occupare lavoratori nel
+
+lavoro continuo.
 Art. 5
 
 Prolungamento della durata del lavoro giornaliero per il lavoro
@@ -110,22 +113,33 @@ Art. 8
 
 Lavoro straordinario effettuato la domenica
 
-Il lavoro straordinario ai sensi dell’articolo 12 capoverso 1 della legge può essere
+1 Il lavoro straordinario ai sensi dell’articolo 12 capoverso 1 della legge può essere
+
 effettuato la domenica. Il lavoro straordinario effettuato la domenica è compensato
 con un congedo di uguale durata nel corso delle 14 settimane successive.
+
+2 Il lavoro straordinario ai sensi dell’articolo 12 capoverso 1 della legge può essere
+
+effettuato la domenica. Il lavoro straordinario effettuato la domenica è compensato
+con un congedo di uguale durata nel corso delle 26 settimane successive.3
+
+3
+
+2
+
+Introdotto dal n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+Ordinanza 2 concernente la legge sul lavoro
+
 Art. 9
+
+822.112
 
 Riduzione della durata del riposo giornaliero
 
 Il riposo giornaliero di lavoratori adulti può essere ridotto fino a nove ore, a condizione che nella media di due settimane sia di 12 ore.
-
-2
-
-Ordinanza 2 concernente la legge sul lavoro
-
 Art. 10
-
-822.112
 
 Durata del lavoro notturno
 
@@ -140,14 +154,12 @@ sibilità di riposarsi, esso non può eccedere, per un lavoratore adulto, una du
 giornaliera di 10 ore in uno spazio di 12 ore, pause incluse. A tale proposito occorre
 accordare al lavoratore un riposo giornaliero di 12 ore.
 3 In caso di lavoro notturno che inizia dopo le 04.00 o finisce prima delle 01.00, la
-
 durata del lavoro giornaliero è compresa in uno spazio di 17 ore al massimo. Se il
-lavoro giornaliero inizia prima delle 05.00 o termina dopo le 24.00, la durata minima del riposo giornaliero è di almeno 12 ore nella media di una settimana civile.
-In questo caso, la durata del riposo giornaliero fra due periodi di lavoro è di almeno
+lavoro giornaliero inizia prima delle 05.00 o termina dopo le 24.00, la durata minima
+del riposo giornaliero è di almeno 12 ore nella media di una settimana civile. In
+questo caso, la durata del riposo giornaliero fra due periodi di lavoro è di almeno
 8 ore.
-4 In caso di lavoro notturno, la durata del lavoro giornaliero può ammontare al mas-
-
-simo a 11 ore in uno spazio di 13 ore a condizione che non superi nove ore nella
+4 In caso di lavoro notturno, la durata del lavoro giornaliero può ammontare al massimo a 11 ore in uno spazio di 13 ore a condizione che non superi nove ore nella
 media di una settimana civile.
 5 Il lavoro notturno non alternato a un lavoro diurno può essere svolto per un mas-
 
@@ -166,37 +178,36 @@ Numero di domeniche libere
 1 Il lavoratore beneficia di almeno 26 domeniche libere per anno civile. Esse pos-
 
 sono essere ripartite in modo irregolare nel corso dell’anno. Nel corso di un trimestre civile deve essere tuttavia garantita almeno una domenica libera.
-2 Il lavoratore beneficia di almeno 12 domeniche libere per anno civile. Esse pos-
-
-sono essere ripartite in modo irregolare nel corso dell’anno. Nelle settimane senza
+2 Il lavoratore beneficia di almeno 12 domeniche libere per anno civile. Esse possono essere ripartite in modo irregolare nel corso dell’anno. Nelle settimane senza
 domenica libera deve essere tuttavia accordato immediatamente dopo il riposo giornaliero un riposo settimanale di 36 ore consecutive.
 3 Se il lavoratore beneficia della settimana di cinque giorni nella media dell’anno
+
 civile, il numero delle domeniche libere può essere ridotto a quattro. Esse possono
 essere ripartite in modo irregolare nel corso dell’anno.
 
+3
+
+822.112
 Art. 13
+
+Tutela dei lavoratori
 
 Riposo compensativo per il lavoro effettuato nei giorni festivi
 
 Il riposo compensativo per il lavoro effettuato nei giorni festivi può essere accordato
 in blocco per un anno civile.
-
-3
-
-822.112
-
 Art. 14
-
-Tutela dei lavoratori
 
 Semigiornata libera settimanale
 
 1 La semigiornata libera settimanale può essere accordata in forma cumulata per un
 
 periodo di otto settimane al massimo.
+
 2 La semigiornata libera settimanale può essere accordata in forma cumulata per un
 
 periodo di 12 settimane al massimo nelle aziende soggette a forti fluttuazioni stagionali.
+
 3 La semigiornata libera settimanale può essere ridotta da otto a sei ore consecutive.
 
 Essa deve essere accordata il mattino fino alle 12.00 o il pomeriggio a partire dalle
@@ -210,19 +221,21 @@ Istituti ospedalieri e cliniche
 
 1 Agli istituti ospedalieri e alle cliniche e ai lavoratori in essi occupati si applicano
 
-l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8, 9, 10 capoverso 2 e 12 capoverso 2.
+l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 2,
+9, 10 capoverso 2 e 12 capoverso 2.4
 2 Gli istituti ospedalieri e le cliniche sono aziende dirette da un medico per malati,
-puerpere e lattanti, infortunati e convalescenti.
 
+puerpere e lattanti, infortunati e convalescenti.
 Art. 16
 
 Case e internati
 
 1 Alle case e agli internati e ai lavoratori in essi occupati per assistere gli ospiti si
 
-applicano l’articolo 4, per tutta la notte e tutta la domenica, nonché gli articoli 8, 9,
-10 capoverso 2, 12 capoverso 2 e 14 capoverso 1.
+applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8
+capoverso 1, 9, 10 capoverso 2, 12 capoverso 2 e 14 capoverso 1.5
 2 Sono considerati case e internati gli ospizi per bambini, le case di educazione, le
+
 case per apprendisti, le case di formazione e di preparazione professionale, le case
 per anziani, le case di cura, i cronicari, i ricoveri e gli asili per bisognosi.
 
@@ -234,7 +247,22 @@ Aziende per le cure a domicilio
 
 svolgere i compiti di cura e assistenza si applica l’articolo 4 per tutta la notte e tutta
 la domenica.
-2 Sono considerate aziende per le cure a domicilio le aziende che offrono servizi extraospedalieri di cura e assistenza alle persone che ne hanno bisogno.
+4
+5
+
+4
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+Ordinanza 2 concernente la legge sul lavoro
+
+822.112
+
+2 Sono considerate aziende per le cure a domicilio le aziende che offrono servizi
+extraospedalieri di cura e assistenza alle persone che ne hanno bisogno.
 
 Art. 18
 
@@ -243,29 +271,29 @@ Studi medici, dentistici e veterinari
 Agli studi medici, dentistici e veterinari e alle persone in essi occupate, si applica
 l’articolo 4 per tutta la notte e tutta la domenica, sempreché si tratti di garantire il
 servizio di pronto soccorso.
-
-4
-
-Ordinanza 2 concernente la legge sul lavoro
-
 Art. 19
-
-822.112
 
 Farmacie
 
 Alle farmacie e alle persone in esse occupate per la preparazione e la vendita di medicinali si applica l’articolo 4 per tutta la notte e tutta la domenica, sempreché si
 tratti di garantire il servizio delle urgenze.
+Art. 19a6
+
+Laboratori medici
+
+Ai laboratori medici e ai lavoratori in essi occupati si applicano l’articolo 4 per tutta
+la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 2, 9, 10 capoverso 2
+e 12 capoverso 2.
 Art. 20
 
 Aziende di pompe funebri
 
-1 Alle aziende di pompe funebri e ai lavoratori in esse occupati si applica all’artico-
+1 Alle aziende di pompe funebri e ai lavoratori in esse occupati si applicano l’arti-
 
-lo 4, per tutta la notte e tutta la domenica, e l’articolo 8, sempreché il lavoro notturno e domenicale siano necessari per attività improrogabili.
-2 Sono considerate aziende di pompe funebri le aziende che si occupano delle for-
+colo 4 per tutta la notte e tutta la domenica e l’articolo 8 capoverso 1, sempreché il
+lavoro notturno e domenicale sia necessario per attività improrogabili.7
+2 Sono considerate aziende di pompe funebri le aziende che si occupano delle formalità e delle operazioni necessarie in caso di decesso.
 
-malità e delle operazioni necessarie in caso di decesso.
 Art. 21
 
 Cliniche per animali
@@ -273,38 +301,27 @@ Cliniche per animali
 1 Alle cliniche per animali e ai lavoratori in esse occupati per assistere e curare gli
 
 animali si applica l’articolo 4 per tutta la notte e tutta la domenica.
-2 Sono considerate cliniche per animali gli stabilimenti veterinari o simili che of-
+2 Sono
 
-frono assistenza medica agli animali malati, bisognosi di cure o vittime di incidenti.
-Art. 22
+considerate cliniche per animali gli stabilimenti veterinari o simili che
+offrono assistenza medica agli animali malati, bisognosi di cure o vittime di incidenti.
+Art. 228
 
 Giardini e parchi zoologici nonché rifugi per animali
 
-Ai giardini e parchi zoologici, ai rifugi per animali e ai lavoratori in essi occupati
-per sorvegliare e curare gli animali, nonché per la manutenzione degli impianti e il
-servizio alla cassa, si applicano l’articolo 4 capoverso 1, per tutta la notte per le attività di sorveglianza, e il capoverso 2 per tutta la domenica, nonché gli articoli 8 e 12
-capoverso 2.
-Art. 23
+Ai giardini e parchi zoologici, ai rifugi per animali e ai lavoratori in essi occupati per
+sorvegliare e curare gli animali, nonché per la manutenzione degli impianti e il
+servizio alla cassa, si applicano l’articolo 4 capoverso 1 per tutta la notte per le
+6
+7
+8
 
-Alberghi, ristoranti e caffè
-
-1 Agli alberghi, ristoranti e caffè e ai lavoratori in essi occupati per il servizio alla
-
-clientela si applicano l’articolo 4, per tutta la notte e tutta la domenica, nonché gli
-articoli 8, 11, 12 capoverso 3, 13 e 14 capoversi 2 e 3.
-2 Ai lavoratori con responsabilità di educazione o di assistenza ai sensi dell’artico-
-
-lo 36 della legge è applicabile l’articolo 12 capoverso 2 invece dell’articolo 12 capoverso 3.
-3 Sono considerati alberghi, ristoranti e caffè le aziende che alloggiano persone a
-
-pagamento o che servono pasti o bevande sul posto.
-Art. 24
-
-Case da gioco
-
-1 Alle case da gioco e ai lavoratori in esse occupati si applicano l’articolo 4 per tutta
-
-la notte e tutta la domenica e l’articolo 12 capoverso 1.
+Introdotto dal n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
 
 5
 
@@ -312,8 +329,34 @@ la notte e tutta la domenica e l’articolo 12 capoverso 1.
 
 Tutela dei lavoratori
 
+attività di sorveglianza e il capoverso 2 per tutta la domenica, nonché gli articoli 8
+capoverso 1 e 12 capoverso 2.
+Art. 23
+
+Alberghi, ristoranti e caffè
+
+1 Agli alberghi, ristoranti e caffè e ai lavoratori in essi occupati per il servizio alla
+
+clientela si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli
+articoli 8 capoverso 1, 11, 12 capoverso 3, 13 e 14 capoversi 2 e 3.9
+2 Ai lavoratori con responsabilità di educazione o di assistenza ai sensi dell’artico-
+
+lo 36 della legge è applicabile l’articolo 12 capoverso 2 invece dell’articolo
+12 capoverso 3.
+3 Sono considerati alberghi, ristoranti e caffè le aziende che alloggiano persone a
+
+pagamento o che servono pasti o bevande sul posto.
+Art. 24
+
+Case da gioco
+
+1 Alle case da gioco e ai lavoratori in esse occupati si applicano l’articolo 4 per
+
+tutta la notte e tutta la domenica, nonché gli articoli 12 capoverso 2, 13 e 14 capoversi 2 e 3.10
+
 2 Sono considerate case da gioco le aziende titolari di una concessione d’esercizio in
-conformità alla legge federale del 18 dicembre 19983 sulle case da gioco.
+
+conformità alla legge federale del 18 dicembre 199811 sulle case da gioco.
 
 Art. 25
 
@@ -321,7 +364,9 @@ Aziende delle regioni turistiche
 
 1 Alle aziende delle regioni turistiche, rispondenti ai bisogni specifici dei turisti, e
 
-alle persone in esse occupate per il servizio alla clientela si applicano durante la stagione l’articolo 4 capoverso 2, per tutta la domenica, nonché gli articoli 8, 12 capoverso 1 e 14 capoverso 1.
+alle persone in esse occupate per il servizio alla clientela si applicano durante la
+stagione l’articolo 4 capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 1 e 14 capoverso 1.12
+
 2 Sono considerate aziende delle regione turistiche le aziende situate in località che
 
 offrono cure, sport, escursioni e soggiorni di riposo per le quali il turismo è particolarmente importante e soggiace a forti fluttuazioni stagionali.
@@ -329,49 +374,93 @@ Art. 26
 
 Chioschi e aziende al servizio dei viaggiatori
 
-1 Ai chioschi situati lungo le strade e nelle piazze pubbliche si applicano gli arti-
+1 Ai chioschi situati lungo le strade e nelle piazze pubbliche si applicano gli artico-
 
-coli 4 capoverso 2, per tutta la domenica, nonché gli articoli 8, 12 capoverso 1 e 14
-capoverso 1.
+li 4 capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 1 e 14 capoverso 1.13
+
+9
+10
+11
+12
+13
+
+6
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+RS 935.52
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+Ordinanza 2 concernente la legge sul lavoro
+
+822.112
+
 2 Ai chioschi e alle aziende al servizio dei viaggiatori e alle persone in essi occupate
-per il servizio dei viaggiatori si applicano l’articolo 4 capoverso 1, per la notte fino
-alle 01.00 e capoverso 2 per tutta la domenica, nonché gli articoli 8, 12 capoverso 2
-e 14 capoverso 1.
+per il servizio dei viaggiatori si applicano l’articolo 4 capoverso 1 per la notte fino
+alle 01.00 e il capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1,
+12 capoverso 2 e 14 capoverso 1.14
 3 Sono considerati chioschi i piccoli punti vendita e gli spacci la cui offerta consiste
 
 soprattutto in pubblicazioni della stampa scritta, dolciumi, tabacchi, souvenir e cibi
 da consumare sul posto o in viaggio.
 4 Sono considerate aziende al servizio dei viaggiatori i punti vendita e le aziende che
+
 offrono servizi nelle stazioni, negli aeroporti, nelle stazioni dei trasporti pubblici e
 nelle località di confine nonché le stazioni di servizio situate nelle aree di sosta
 lungo le autostrade e le strade principali con traffico intenso, i cui prodotti o servizi
 offerti rispondono principalmente ai bisogni specifici dei viaggiatori.
-
 Art. 27
 
 Panetterie, pasticcerie e confetterie
 
-1 Alle panetterie, pasticcerie e confetterie e ai panettieri, pasticceri e confettieri in
+1 Alle panetterie, pasticcerie e confetterie e ai lavoratori in esse occupati per la
 
-esse occupati per la produzione di articoli di panetteria, pasticceria e confetteria si
-applicano l’articolo 4, per tutta la notte durante due giorni alla settimana, per gli altri
-giorni a partire dalle 01.00 e per tutta la domenica, nonché gli articoli 10 capoverso 4, 11, 12 capoverso 2 e 13.
-2 Ai negozi delle panetterie, pasticcerie e confetterie e al personale di vendita in essi
+produzione di articoli di panetteria, pasticceria e confetteria si applicano l’articolo 4
+per tutta la notte durante due giorni alla settimana, per gli altri giorni a partire dalle
+01.00 e per tutta la domenica, nonché gli articoli 10 capoversi 4 e 5, 11, 12 capoverso 2 e 13.15
+2 Ai negozi delle panetterie, pasticcerie e confetterie e al personale di vendita
+
+in essi
 occupato si applicano l’articolo 4 capoverso 2 per tutta la domenica, nonché gli articoli 12 capoverso 2 e 13.
 3 Sono considerate panetterie, pasticcerie e confetterie le aziende che producono
-
 articoli di panetteria, pasticceria e confetteria nonché i relativi negozi, purché vendano prevalentemente gli articoli di propria produzione.
-3
 
-6
+Art. 27a16
 
-RS 935.52
+Aziende di trasformazione della carne
 
-Ordinanza 2 concernente la legge sul lavoro
+1 Alle aziende di trasformazione della carne e ai lavoratori in esse occupati per la
 
-Art. 28
+trasformazione della carne nonché per il suo imballaggio e il suo immagazzinamento
+si applicano l’articolo 4 per la notte a partire dalle 02.00 durante due giorni alla
+settimana, per gli altri giorni a partire dalle 04.00 e per la domenica a partire dalle
+17.00, nonché gli articoli 12 capoverso 1, 13 e 14 capoverso 1.
+2 Per aziende di trasformazione della carne si intendono aziende che si occupano
+principalmente di produzione, trasformazione, valorizzazione della carne e della
+preparazione di prodotti a base di carne.
+
+14
+15
+16
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Introdotto dal n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+7
 
 822.112
+Art. 28
+
+Tutela dei lavoratori
 
 Aziende di trasformazione del latte
 
@@ -387,7 +476,8 @@ Art. 29
 
 Negozi di fiori
 
-Ai negozi di fiori del commercio al dettaglio e ai lavoratori in essi occupati si applica l’articolo 4 capoverso 2 per tutta la domenica.
+Ai negozi di fiori del commercio al dettaglio e ai lavoratori in essi occupati si
+applica l’articolo 4 capoverso 2 per tutta la domenica.
 Art. 30
 
 Redazioni di giornali e di riviste nonché agenzie d’informazioni
@@ -395,27 +485,30 @@ e agenzie fotografiche
 
 1 Alle redazioni di giornali e di riviste nonché alle agenzie d’informazioni e agenzie
 
-fotografiche e ai lavoratori in esse occupati si applicano l’articolo 4, per tutta la
-notte e tutta la domenica, nonché gli articoli 8, 11, 12 capoverso 1 e 13, sempreché
-il lavoro notturno e domenicale siano necessari per garantire l’attualità.
+fotografiche e ai lavoratori in esse occupati si applicano l’articolo 4 per tutta la notte
+e tutta la domenica, nonché gli articoli 8 capoverso 1, 11, 12 capoverso 1 e 13,
+sempreché il lavoro notturno e domenicale siano necessari per garantire l’attualità.17
+
 2 Ai lavoratori occupati nell’ambito della redazione sportiva, è applicabile l’artico-
 
 lo 12 capoverso 2 invece dell’articolo 12 capoverso 1.
 3 Sono considerate redazioni di giornali e riviste nonché agenzie d’informazioni e
 
-agenzie fotografiche le aziende che ricevono, trattano, trasmettono o diffondono informazioni o materiale visivo.
+agenzie fotografiche le aziende che ricevono, trattano, trasmettono o diffondono
+informazioni o materiale visivo.
 Art. 31
 
 Aziende di radiodiffusione e di televisione
 
 1 Alle aziende di radiodiffusione e di televisione e alle persone in esse occupate per
 
-preparare, produrre, registrare e diffondere le trasmissioni si applicano l’articolo 4,
-per tutta la notte e tutta la domenica, nonché gli articoli 5, 6, 7, 9, 10 capoverso 3,
-11, 12 capoverso 1 e 13.
-2 Gli articoli 6 e 7 sono applicabili soltanto ai lavoratori occupati senza interruzione
+preparare, produrre, registrare e diffondere le trasmissioni si applicano l’articolo 4
+per tutta la notte e tutta la domenica, nonché gli articoli 5, 6, 7, 8 capoverso 1, 9, 10
+capoverso 3, 11, 12 capoverso 1 e 13.18
 
-in produzioni di lunga durata.
+2 Gli articoli 6, 7 e 8 capoverso 1 sono applicabili soltanto ai lavoratori occupati in
+
+produzioni di lunga durata senza interruzione.19
 3 Ai lavoratori impiegati per la preparazione, la produzione, la registrazione e la
 
 diffusione di manifestazioni sportive è applicabile l’articolo 12 capoverso 2 invece
@@ -423,23 +516,36 @@ dell’articolo 12 capoverso 1.
 4 Sono considerate aziende di radiodiffusione e di televisione le aziende che prepa-
 
 rano, producono, registrano e diffondono trasmissioni radiofoniche o televisive.
+
+17
+18
+19
+
+8
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+Ordinanza 2 concernente la legge sul lavoro
+
 Art. 32
+
+822.112
 
 Aziende di telecomunicazione
 
 1 Alle
 
 aziende di telecomunicazione e alle persone in esse occupate si applica
-l’articolo 4 per tutta la notte e tutta la domenica, sempreché il lavoro notturno e domenicale siano necessari per il funzionamento dei servizi di telecomunicazione offerti.
-7
+l’articolo 4 per tutta la notte e tutta la domenica, sempreché il lavoro notturno e
+domenicale siano necessari per il funzionamento dei servizi di telecomunicazione
+offerti.
+2 Sono considerate aziende di telecomunicazione le aziende in concessione che gestiscono impianti atti a fornire servizi di telecomunicazione.
 
-822.112
-
-Tutela dei lavoratori
-
-2 Sono considerate aziende di telecomunicazione le aziende in concessione che ge-
-
-stiscono impianti atti a fornire servizi di telecomunicazione.
 Art. 33
 
 Centrali telefoniche
@@ -451,8 +557,8 @@ tutta la notte e tutta la domenica nonché per il lavoro continuo.
 
 servizi esclusivamente telefonici, forniscono servizi commerciali come il telemarketing e la vendita di merci e prestazioni.
 3 Sono considerate centrali telefoniche le aziende che forniscono telefonicamente
-informazioni, ricevono e trasmettono chiamate e ordini mediante una centrale.
 
+informazioni, ricevono e trasmettono chiamate e ordini mediante una centrale.
 Art. 34
 
 Banche, commercio di valori mobiliari, borse e loro società fondate
@@ -462,18 +568,39 @@ Ai lavoratori occupati nelle banche, nel commercio di valori mobiliari, nelle bo
 nelle loro società fondate in comune si applica l’articolo 4 per tutta la notte e per i
 giorni festivi legali che cadono in un giorno lavorativo, sempreché il lavoro notturno
 e festivo siano necessari per garantire senza interruzione il funzionamento dei sistemi del traffico dei pagamenti, del commercio di valori mobiliari e degli svolgimenti delle transazioni internazionali.
-Art. 35
+Art. 3520
 
 Teatri permanenti
 
 1 Ai teatri permanenti e alle persone in essi impiegate per la creazione artistica di
 
-spettacoli si applicano l’articolo 4, per la notte fino alle 01.00 e per tutta la domenica, nonché gli articoli 11, 12 capoverso 2 e 13.
-2 Alle persone impiegate per le attività necessarie agli spettacoli nonché per il servi-
+spettacoli si applicano l’articolo 4 per la notte fino alle 01.00 e per tutta la domenica,
+nonché gli articoli 11, 12 capoversi 1 o 2, 13, 14 capoverso 2 e, per la preparazione
+delle prime, l’articolo 7.
+2 Alle persone impiegate per le attività necessarie agli spettacoli nonché per il servizio e l’assistenza agli spettatori si applicano l’articolo 4 per la notte fino alle 01.00 e
+per tutta la domenica, nonché gli articoli 10 capoverso 3, 12 capoversi 1 o 2, 13, 14
+capoverso 2 e, per la preparazione delle prime l’articolo 7.
+3 Alle persone impiegate per la creazione tecnico-artistica di spettacoli si applicano
 
-zio e l’assistenza agli spettatori si applicano l’articolo 4, per la notte fino alle 01.00
-e per tutta la domenica, nonché gli articoli 10 capoverso 3, 11, 12 capoverso 2 e 13.
-3 Sono considerate aziende di teatro le aziende che organizzano spettacoli di teatro,
+l’articolo 4 per la notte fino alle 01.00 e per tutta la domenica, nonché gli articoli 5,
+9, 12 capoversi 1 o 2, 13, 14 capoverso 2 e, per la preparazione delle prime,
+l’articolo 7. Il riposo giornaliero non può essere ridotto prima o dopo un prolungamento del lavoro diurno e serale di cui all’articolo 5.
+20
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+9
+
+822.112
+
+Tutela dei lavoratori
+
+4 Alle persone di cui ai capoversi 1, 2 e 3 impiegate in tournée o in rappresentazioni
+
+fuori sede si applica l’articolo 4 capoverso 1 per la notte fino alle 03.00.
+
+5 Sono considerate teatri permanenti le aziende che organizzano spettacoli di teatro,
 
 d’opera, d’operetta, di balletto e commedie musicali.
 Art. 36
@@ -489,24 +616,14 @@ Sale da cinema
 Alle sale da cinema che proiettano pellicole cinematografiche a titolo professionale e
 ai lavoratori in esse occupati si applicano l’articolo 4, per la notte fino alle 02.00 e
 per tutta la domenica, nonché l’articolo 12 capoverso 2.
-
-8
-
-Ordinanza 2 concernente la legge sul lavoro
-
 Art. 38
-
-822.112
 
 Circhi
 
-1 Ai circhi e ai lavoratori in essi occupati si applicano l’articolo 4, per tutta la notte e
+1 Ai circhi e ai lavoratori in essi occupati si applicano l’articolo 4 per tutta la notte e
 
-tutta la domenica, nonché gli articoli 8, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14
-capoverso 1.
-2 Gli articoli 4 capoverso 1 e 10 capoverso 3
-
-sono applicabili soltanto qualora il
+tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.21
+2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 lavoro notturno sia necessario per montare e smontare le tende, per curare gli animali e per effettuare gli spostamenti.
 3 Sono considerate circhi le aziende che, dietro remunerazione, intrattengono il pub-
 
@@ -519,6 +636,7 @@ Aziende dello spettacolo viaggiante
 
 e ai lavoratori in esse occupati si applicano l’articolo 4 capoverso 2, per tutta la domenica, nonché gli articoli 12 capoverso
 2 e 13.
+
 2 Sono considerate aziende dello spettacolo viaggiante le aziende che, in occasione
 
 di kermesse, di mercati o di manifestazioni analoghe offrono, dietro remunerazione,
@@ -531,37 +649,43 @@ Impianti sportivi e per il tempo libero
 1 Ai lavoratori occupati nella manutenzione di impianti sportivi e per il tempo libero
 
 e nel servizio, nell’assistenza e nell’istruzione della clientela si applicano l’articolo 4
-per tutta la notte e tutta la domenica, nonché gli articoli 8, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.
-2 Gli articoli 4 capoverso 1 e 10 capoverso 3
 
-sono applicabili soltanto qualora il
+21
+
+10
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+Ordinanza 2 concernente la legge sul lavoro
+
+822.112
+
+per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.22
+2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 lavoro notturno sia necessario per la manutenzione degli impianti.
+
 Art. 41
 
 Impianti di risalita
 
 1 Agli impianti di risalita e ai lavoratori in essi occupati per l’esercizio e la manuten-
 
-zione si applicano l’articolo 4, per tutta la notte e tutta la domenica, nonché gli articoli 8, 12 capoverso 2, 13 e 14 capoverso 1.
-2 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia necessario per la manutenzione degli impianti.
+zione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.23
+2 L’articolo 4 capoverso 1
+
+è applicabile soltanto qualora il lavoro notturno sia necessario per la manutenzione degli impianti.
 3 Sono considerate impianti di risalita le aziende che non sono titolari di una conces-
 
 sione federale e che gestiscono impianti per il trasporto di persone.
-Art. 42
+Art. 4224
 
 Campeggi
 
 Ai campeggi e ai lavoratori in essi occupati per l’esercizio e la manutenzione degli
 impianti nonché per il servizio e l’assistenza alla clientela si applicano l’articolo 4
-capoverso 2, per tutta la domenica, nonché gli articoli 8, 9, 12 capoverso 2, 13 e 14
-capoverso 1.
-9
-
-822.112
-
+capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 12 capoverso 2, 13 e 14 capoverso 1.
 Art. 43
-
-Tutela dei lavoratori
 
 Aziende per conferenze, congressi e fiere
 
@@ -569,19 +693,37 @@ Aziende per conferenze, congressi e fiere
 
 zio e l’assistenza ai visitatori e per la manutenzione si applicano l’articolo 4 per tutta
 la notte e tutta la domenica, nonché gli articoli 12 capoverso 1 e 13.
-2 Alle aziende per fiere e ai lavoratori in esse occupati per il montaggio e lo smontaggio, per il servizio agli stand e alle casse nonché per la manutenzione si applicano
+2 Alle aziende per fiere e ai lavoratori in esse occupati per il montaggio e lo smon-
+
+taggio, per il servizio agli stand e alle casse nonché per la manutenzione si applicano
 l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 7, 12 capoverso 1 e 13.
 3 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia neces-
 
 sario per il montaggio e lo smontaggio delle installazioni e degli stand nonché per la
 manutenzione.
-4 Sono considerate aziende per conferenze e congressi le aziende che organizzano
 
+4 Sono considerate aziende per conferenze e congressi le aziende che organizzano
 manifestazioni d’informazione politica, culturale o scientifica.
 5 Sono considerate aziende per fiere le aziende che organizzano manifestazioni per
 espositori che presentano e vendono i loro prodotti.
 
+22
+23
+24
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+11
+
+822.112
 Art. 44
+
+Tutela dei lavoratori
 
 Musei e aziende d’esposizione
 
@@ -589,15 +731,13 @@ Musei e aziende d’esposizione
 
 alla cassa, agli stand di vendita e al guardaroba, per le visite guidate, la sorveglianza
 e la manutenzione tecnica si applicano l’articolo 4 capoverso 2 per tutta la domenica, nonché gli articoli 12 capoverso 2 e 13.
-2 Sono considerati musei e aziende d’esposizione le aziende che organizzano esposi-
+2 Sono considerati musei e aziende d’esposizione le aziende che organizzano esposizioni culturali.
 
-zioni culturali.
-Art. 45
+Art. 4525
 
 Personale di sorveglianza e di guardia
 
-Ai lavoratori incaricati di compiti di sorveglianza e di guardia si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 6, 8, 9, 10 capoversi 1 e
-5, 12 capoverso 2 e 13.
+Ai lavoratori incaricati di compiti di sorveglianza e di guardia si applicano l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 6, 8 capoverso 1, 9, 10 capoversi 4 e 5, 12 capoverso 2 e 13.
 Art. 46
 
 Aziende del settore automobilistico
@@ -612,13 +752,11 @@ Personale a terra della navigazione aerea
 1 Al personale a terra della navigazione aerea si applicano l’articolo 4, per tutta la
 
 notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 5, 10 capoverso 3, 12 capoverso 1 e 13.
-2 Gli articoli 5 e 10 capoverso 3 si applicano soltanto per evitare o eliminare perturbazioni nei servizi di volo.
+2 Gli articoli 5 e 10 capoverso 3
 
-10
+bazioni nei servizi di volo.
 
-Ordinanza 2 concernente la legge sul lavoro
-
-822.112
+si applicano soltanto per evitare o eliminare pertur-
 
 3 Per personale a terra della navigazione aerea si intendono i lavoratori che forni-
 
@@ -629,10 +767,23 @@ Aziende di costruzione e di manutenzione di impianti ferroviari
 
 Alle aziende di costruzione e di manutenzione di impianti ferroviari e ai lavoratori in
 esse occupati nei lavori di manutenzione e di rinnovamento di impianti ferroviari si
-applica l’articolo 4 per tutta la notte e tutta la domenica sempreché il lavoro notturno e domenicale, segnatamente agli impianti delle linee ferroviarie e di approvvigionamento in energia elettrica nonché ai dispositivi per il comando e la sicurezza
+applica l’articolo 4 per tutta la notte e tutta la domenica sempreché il lavoro notturno
+e domenicale, segnatamente agli impianti delle linee ferroviarie e di approvvigionamento in energia elettrica nonché ai dispositivi per il comando e la sicurezza
 della circolazione ferroviaria, sia necessario per garantire il buon funzionamento dei
 servizi ferroviari.
+
+25
+
+12
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+Ordinanza 2 concernente la legge sul lavoro
+
 Art. 49
+
+822.112
 
 Aziende d’approvvigionamento in energia e acqua
 
@@ -669,41 +820,53 @@ Art. 52
 
 Aziende per la trasformazione di prodotti agricoli
 
-1 Alle aziende
+1 Alle aziende per la trasformazione di prodotti agricoli e ai lavoratori in esse occu-
 
-per la trasformazione di prodotti agricoli e ai lavoratori in esse occupati si applicano l’articolo 4, per tutta la notte e tutta la domenica, nonché gli articoli 5, 8, 9, 10 capoverso 1, 11, 12 capoverso 1, 13 e 14 capoverso 2, purché una
-trasformazione immediata sia necessaria per evitare un notevole deterioramento
-della qualità dei prodotti.
-2 Gli articoli 5, 8, 9, 10 capoverso 1 e 11 sono applicabili soltanto durante i periodi
+pati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1, 11, 12 capoverso 1, 13 e 14 capoverso 2,
+purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.26
+2 Gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1 e 11 sono applicabili soltanto
 
-della raccolta per evitare un deperimento dei prodotti.
-11
+durante i periodi della raccolta per evitare un deperimento dei prodotti.27
+
+3 Sono considerate aziende per la trasformazione di prodotti agricoli le aziende che
+
+preparano, immagazzinano, trasformano, tengono in conto deposito o distribuiscono
+prodotti vegetali come frutta, verdura, patate, funghi commestibili o fiori recisi.
+
+26
+27
+
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+Nuovo testo giusta il n. I dell'O del 18 mag. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3045).
+
+13
 
 822.112
 
 Tutela dei lavoratori
-
-3 Sono considerate aziende per la trasformazione di prodotti agricoli le aziende che
-preparano, immagazzinano, trasformano, tengono in conto deposito o distribuiscono
-prodotti vegetali come frutta, verdura, patate, funghi commestibili o fiori recisi.
 
 Sezione 4: Disposizioni finali
 Art. 53
 
 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 14 gennaio 19664 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate categorie di aziende o di lavoratori) è abrogata.
+L’ordinanza 2 del 14 gennaio 196628 per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate categorie di aziende o di lavoratori) è abrogata.
 Art. 54
 
 Disposizione transitoria
 
-1 Le aziende che per introdurre la modifica del 20 marzo 19985 della legge e la pre-
+1 Le aziende che per introdurre la modifica del 20 marzo 199829 della legge e la pre-
 
 sente ordinanza devono procedere a importanti adeguamenti organizzativi o contrattuali, riguardanti i contratti collettivi di lavoro, i manuali o i regolamenti aziendali, le certificazioni ISO, gli orari e i piani di lavoro a squadre, hanno tempo fino al
 31 gennaio 2001 a partire dall’entrata in vigore della modifica del 20 marzo 1998
 della legge e della presente ordinanza per l’attuazione all’interno dell’azienda, purché gli adeguamenti non siano realizzabili al momento dell’entrata in vigore.
-2 Al momento dell'attuazione, le modifiche del 20 marzo 1998 della legge e della
+
+2 Al momento dell’attuazione, le modifiche del 20 marzo 1998 della legge e della
+
 presente ordinanza possono essere introdotte nelle aziende soltanto integralmente.
+
 3 Durante il periodo transitorio continua a essere applicato il diritto anteriore.
 
 Art. 55
@@ -712,10 +875,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2000.
 
-4
-5
+28
+29
 
-12
+14
 
 [RU 1966 119]
 RU 2000 1569
