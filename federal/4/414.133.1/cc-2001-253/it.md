@@ -4,8 +4,8 @@ sr: "414.133.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/253"
 title: "Ordinanza del 16 dicembre 2000 sul dottorato conferito dal Politecnico federale di Zurigo (Ordinanza sul dottorato del PF di Zurigo)"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20040601-it-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20050301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sul dottorato conferito dal Politecnico federale di Zurigo
 (Ordinanza sul dottorato del PF di Zurigo1)
-del 16 dicembre 2000 (Stato 29 giugno 2004)
+del 16 dicembre 2000 (Stato 1° marzo 2005)
 
 La Direzione del Politecnico federale di Zurigo,
 visto l’articolo 28 capoverso 4 lettera a della legge del 4 ottobre 19912 sui PF,
@@ -86,13 +86,26 @@ decisionale.
 4 Gli altri dipartimenti interessati devono essere integrati nella procedura decisionale
 
 e devono essere rappresentati negli organi competenti.
-Art. 5
+Art. 55
 
 Comitato di dottorato
 
-Ogni dipartimento istituisce un Comitato di dottorato, composto di almeno tre
-professori nominati. Questi sono nominati dalla conferenza del dipartimento per un
-periodo di due anni e sono rieleggibili.
+1 Ogni dipartimento istituisce un Comitato di dottorato composto di almeno tre pro-
+
+fessori.
+2 Sono professori ai sensi della presente ordinanza:
+
+a.
+
+i professori ai sensi dell’articolo 1 capoverso 1 dell’ordinanza del 18 settembre 20036 sul corpo professorale dei PF;
+
+b.
+
+i professori borsisti FNS7.
+
+3 I membri del Comitato di dottorato sono nominati dalla conferenza del dipartimen-
+
+to per un periodo di due anni e sono rieleggibili.
 
 Capitolo 2: Dottorato ordinario
 Sezione 1: Candidatura, iscrizione e immatricolazione
@@ -101,11 +114,20 @@ Art. 6
 Requisiti di base
 
 Possono chiedere l’iscrizione come candidato al dottorato:
+
+4
+5
+6
+7
+8
+
+2
+
 a.
 
 i titolari di un diploma conferito da un PF, i titolari del diploma federale di
 farmacista, come pure i titolari di un diploma finale in scienze dell’ingegneria o naturali conferito da un’università svizzera ai sensi dell’articolo 11
-capoverso 1 della legge dell’8 ottobre 19995 sull’aiuto alle università o da
+capoverso 1 della legge dell’8 ottobre 19998 sull’aiuto alle università o da
 una scuola superiore con cui sia stata conclusa una convenzione a tal riguardo;
 
 b.
@@ -114,6 +136,17 @@ i titolari di un diploma universitario il cui livello corrisponda a quello di un
 PF per quanto concerne il programma, l’estensione e l’importanza degli
 studi;
 
+Il presente cap. è attualmente privo d’oggetto.
+Nuovo testo giusta il n. I dell'O della Direzione del PF di Zurigo, del 1° feb. 2005, in
+vigore dal 1° mar. 2005 (RU 2005 1099).
+RS 172.220.113.40
+Cattedra finanziata dal Fondo nazionale svizzero.
+RS 414.20
+
+Dottorato conferito dal PF di Zurigo
+
+414.133.1
+
 c.
 
 i titolari di un altro diploma universitario riconosciuto dal PF di Zurigo;
@@ -121,37 +154,38 @@ i titolari di un altro diploma universitario riconosciuto dal PF di Zurigo;
 d.
 
 le persone dotate di qualificazioni speciali ed eminenti.
-
-Art. 7
-
 Condizioni
 
-1 Le persone interessate devono proporre la loro candidatura a un professore ai sensi
+Art. 79
 
-dell’articolo 1, capoverso 1, dell’ordinanza sui professori dei PF del 18 settembre
-20036 oppure a un professore titolare o a un libero docente impiegati principalmente
-4
-5
-6
+1 Le persone interessate devono proporre la loro candidatura:
 
-2
+a.
 
-Il presente cap. è attualmente privo d’oggetto.
-RS 414.20
-RS 172.220.113.40
+a un professore;
 
-Dottorato conferito dal PF di Zurigo
+b.
 
-414.133.1
+a un professore titolare o a un libero docente impiegati principalmente al PF
+di Zurigo.
 
-al PF di Zurigo o a un professore borsista FNS7.8 L’apertura della procedura di
-ammissione presuppone l’impegno scritto dell’insegnante di dirigere il lavoro di
-dottorato. Le persone che assumono tale compito sono designate in seguito «direttore di tesi».
-2 Nel caso di un dottorato pluridisciplinare, l’apertura della procedura d’ammissione
+2 L’apertura
 
-è subordinata all’impegno scritto dell’insegnante e di un correlatore di assumere la
-direzione della tesi, come pure alla presentazione di un piano generale dei lavori di
-tesi.
+della procedura d’ammissione presuppone l’impegno scritto di un
+insegnante ai sensi del capoverso 1 di dirigere il lavoro di dottorato (direttore di
+tesi).
+
+3 Nel caso di un dottorato pluridisciplinare, l’apertura della procedura d’ammissione
+
+è subordinata:
+a.
+
+all’impegno scritto di un direttore di tesi e di un correlatore;
+
+b.
+
+alla presentazione di un piano generale del lavoro di dottorato.
+
 Art. 8
 
 Candidatura
@@ -182,25 +216,22 @@ le ulteriori condizioni d’ammissione che i candidati devono adempiere.
 8 Il rettore determina in ogni singolo caso, su proposta del capo di dipartimento, le
 
 condizioni d’ammissione.
+9
+
+Nuovo testo giusta il n. I dell'O della Direzione del PF di Zurigo, del 1° feb. 2005, in
+vigore dal 1° mar. 2005 (RU 2005 1099).
+
+3
+
+414.133.1
 Art. 9
+
+Scuola universitaria
 
 Immatricolazione e iscrizione
 
 Se la candidatura è accettata, i richiedenti possono immatricolarsi e iscriversi al
 dottorato.
-
-7
-8
-
-Cattedra finanziata dal Fondo Nazionale Svizzero.
-Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 18 mag. 2004
-(RU 2004 2963 3189).
-
-3
-
-414.133.1
-
-Scuola universitaria
 
 Sezione 2: Ammissione alla tesi
 Art. 10
@@ -254,6 +285,12 @@ approvate dal rettore.
 
 preparazione della tesi.
 
+4
+
+Dottorato conferito dal PF di Zurigo
+
+414.133.1
+
 Sezione 3: Tesi di dottorato
 Art. 13
 
@@ -265,21 +302,11 @@ gnamento o di ricerca del PF di Zurigo e può essere pluridisciplinare.
 2 Le tesi pluridisciplinari devono essere strettamente connesse con le scienze tecni-
 
 che, le scienze naturali, la matematica o l’architettura.
-
-4
-
-Dottorato conferito dal PF di Zurigo
-
 Art. 14
-
-414.133.1
 
 Direzione della tesi e assistenza
 
-1 I lavori sono diretti, di regola, da un professore ai sensi dell’articolo 1, capover-
-
-so 1, dell’ordinanza sui professori dei PF del 18 settembre 20039 o da un professore
-borsista FNS10.11
+1 Il lavoro di dottorato è diretto, di regola, da un professore.10
 2 Liberi docenti e professori titolari impiegati in via principale al PF di Zurigo pos-
 
 sono anch’essi dirigere lavori di tesi, ma abbisognano al riguardo dell’autorizzazione
@@ -316,28 +343,24 @@ Divergenze di opinioni
 
 Il capo di dipartimento si sforza di appianare disaccordi profondi tra il direttore di
 tesi e i candidati. Ove non possa essere raggiunto un accordo, decide il rettore.
+
+10
+
+Nuovo testo giusta il n. I dell'O della Direzione del PF di Zurigo, del 1° feb. 2005, in
+vigore dal 1° mar. 2005 (RU 2005 1099).
+
+5
+
+414.133.1
 Art. 17
+
+Scuola universitaria
 
 Incapacità del direttore di tesi di adempiere la propria funzione
 
 Se il direttore di tesi diviene incapace di adempiere la propria funzione, il capo di
 dipartimento provvede, nella misura del possibile, affinché il candidato possa proseguire la tesi.
-
-9
-10
-11
-
-RS 172.220.113.40
-Cattedra finanziata dal Fondo Nazionale Svizzero.
-Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 18 mag. 2004
-(RU 2004 2963 3189).
-
-5
-
-414.133.1
 Art. 18
-
-Scuola universitaria
 
 Lingua
 
@@ -391,17 +414,17 @@ Programmi d’insegnamento
 1 I dipartimenti, in particolare quello di scienze umane, sociali e politiche, determi-
 
 nano il loro programma d’insegnamento per gli studi di dottorato e lo pubblicano.
-2 I dipartimenti strutturano il loro insegnamento per gli studi di dottorato in unità di
-
-credito.
 
 6
 
 Dottorato conferito dal PF di Zurigo
 
-Art. 22
-
 414.133.1
+
+2 I dipartimenti strutturano il loro insegnamento per gli studi di dottorato in unità di
+
+credito.
+Art. 22
 
 Disposizioni dettagliate
 
@@ -437,9 +460,9 @@ e.
 inoltre, quando si tratti di una tesi pluridisciplinare, i capi degli ulteriori
 dipartimenti interessati o i loro supplenti.
 
-2 Almeno uno dei relatori o dei correlatori dev’essere professore nominato del PF di
+2 Se il direttore di tesi non è un professore, almeno uno dei correlatori dev’essere
 
-Zurigo.
+professore.11
 Art. 24
 
 Esame di dottorato
@@ -463,17 +486,23 @@ Valutazione della tesi e dell’esame orale
 
 esprimono il proprio parere sulla tesi e lo trasmettono al dipartimento prima
 dell’esame.
-2 La commissione esaminatrice valuta sia la tesi di dottorato che l’esame orale e
 
-decide se le due prove siano state superate o no; essa trasmette un rapporto alle
-conferenze di dipartimento interessate.
+11
+
+Nuovo testo giusta il n. I dell'O della Direzione del PF di Zurigo, del 1° feb. 2005, in
+vigore dal 1° mar. 2005 (RU 2005 1099).
 
 7
 
 414.133.1
-Art. 26
 
 Scuola universitaria
+
+2 La commissione esaminatrice valuta sia la tesi di dottorato che l’esame orale e
+
+decide se le due prove siano state superate o no; essa trasmette un rapporto alle
+conferenze di dipartimento interessate.
+Art. 26
 
 Conferimento del diploma di dottore
 
@@ -534,13 +563,12 @@ Art. 30
 Tassa
 
 Per il dottorato ordinario è prelevata una tassa.
-
 12
 
 8
 
-Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo, del 3 dic. 2002
-(RU 2003 209).
+Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo, del 3 dic. 2002, in
+vigore dal 1° mar. 2005 (RU 2003 209).
 
 Dottorato conferito dal PF di Zurigo
 
@@ -587,7 +615,12 @@ Art. 34
 1 Le decisioni emanate in virtù della presente ordinanza possono essere impugnate
 
 con ricorso amministrativo
-2 Autorità di ricorso è il Consiglio dei PF.
+2 L’autorità di ricorso è la Commissione di ricorso dei PF.13
+
+13
+
+Nuovo testo giusta il n. I dell'O della Direzione del PF di Zurigo, del 1° feb. 2005, in
+vigore dal 1° mar. 2005 (RU 2005 1099).
 
 9
 
@@ -637,7 +670,7 @@ Art. 36
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 13 novembre 199113 sul dottorato del PFZ è abrogata.
+L’ordinanza del 13 novembre 199114 sul dottorato del PFZ è abrogata.
 Art. 37
 
 Disposizioni transitorie
@@ -648,7 +681,7 @@ Disposizioni transitorie
 in vigore le decisioni d’ammissione emanate secondo il diritto
 
 previgente.
-Art. 37a14
+Art. 37a15
 
 Disposizione transitoria della modifica del 3 dicembre 2002
 
@@ -661,8 +694,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 200l.
 
-13
 14
+15
 
 10
 

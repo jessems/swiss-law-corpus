@@ -4,8 +4,8 @@ sr: "414.133.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/253"
 title: "Verordnung vom 16. Dezember 2000 über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich (Doktoratsverordnung ETH Zürich)"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20040601-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/253/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-253-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Technischen Hochschule Zürich
 414.133.1
 
 (Doktoratsverordnung ETH Zürich1)
-vom 16. Dezember 2000 (Stand am 22. Juni 2004)
+vom 16. Dezember 2000 (Stand am 1. März 2005)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Zürich,
 gestützt auf Artikel 28 Absatz 4 Buchstabe a des ETH-Gesetzes
@@ -89,11 +89,27 @@ führend, in welchem der oder die Doktorierende eingeschrieben ist.
 4 Die weiteren beteiligten Departemente sind in sämtliche Entscheidungsverfahren
 
 mit einzubeziehen und müssen in den entsprechenden Gremien vertreten sein.
-Art. 5
+Art. 55
 
 Doktoratsausschuss
 
-Jedes Departement bildet einen Doktoratsausschuss, der aus mindestens drei gewählten Professoren und Professorinnen besteht. Er wird von der Departementskonferenz für eine Dauer von zwei Jahren gewählt. Die Wiederwahl ist zulässig.
+1 Jedes Departement bildet einen Doktoratsausschuss, der aus mindestens drei Pro-
+
+fessorinnen oder Professoren besteht.
+2 Professorinnen und Professoren im Sinne dieser Verordnung sind:
+
+a.
+
+Professoren und Professorinnen im Sinne von Artikel 1 Absatz 1 der Professorenverordnung ETH vom 18. September 20036;
+
+b.
+
+SNF-Förderungsprofessoren und -professorinnen7.
+
+3
+
+Der Doktoratsausschuss wird von der Departementskonferenz für die Dauer von
+zwei Jahren gewählt. Die Wiederwahl ist zulässig.
 
 2. Kapitel: Ordentliche Promotion
 1. Abschnitt: Bewerbung, Einschreibung und Immatrikulation
@@ -102,15 +118,35 @@ Art. 6
 Grundanforderungen
 
 Um das Doktorat an der ETH Zürich können sich bewerben:
+
+4
+5
+6
+7
+8
+
+2
+
 a.
 
 Inhaber und Inhaberinnen eines ETH-Diploms, des eidgenössischen Apothekerdiploms sowie eines ingenieur- oder naturwissenschaftlichen Abschlussdiploms einer schweizerischen Universität im Sinne von Artikel 11 Absatz 1
-des Universitätsförderungsgesetzes vom 8. Oktober 19995 oder einer Hochschule, mit der ein entsprechendes Abkommen geschlossen wurde;
+des Universitätsförderungsgesetzes vom 8. Oktober 19998 oder einer Hochschule, mit der ein entsprechendes Abkommen geschlossen wurde;
 
 b.
 
 Inhaber und Inhaberinnen eines universitären Hochschuldiploms, das einem
 ETH-Diplom nach Inhalt, Umfang und Bedeutung gleichwertig ist;
+
+Dieser Absatz ist heute gegenstandslos.
+Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 1. Febr. 2005,
+in Kraft seit 1. März 2005 (AS 2005 1099).
+SR 172.220.113.40
+Vom Schweizerischen Nationalfonds finanzierte Professur.
+SR 414.20
+
+Doktoratsverordnung ETH Zürich
+
+414.133.1
 
 c.
 
@@ -121,37 +157,36 @@ d.
 
 Kandidatinnen und Kandidaten mit speziellen, herausragenden Qualifikationen.
 
-Art. 7
+Art. 79
 
-Voraussetzung
+Voraussetzungen
 
-1 Interessenten und Interessentinnen haben sich bei einem Professor beziehungs-
+1 Interessenten und Interessentinnen haben sich zu bewerben bei:
 
-weise einer Professorin im Sinne von Artikel 1 Absatz 1 der Professorenverordnung
-ETH vom 18. September 20036, bei einem hauptamtlich an der ETH Zürich tätigen
-4
-5
-6
+a.
 
-2
+einem Professor oder einer Professorin;
 
-Dieser Absatz ist heute gegenstandslos.
-SR 414.20
-SR 172.220.113.40
+b.
 
-Doktoratsverordnung ETH Zürich
+einem Titularprofessor, einer Titularprofessorin, einem Privatdozenten oder
+einer Privatodozentin, der oder die an der ETH Zürich hauptamtlich tätig ist.
 
-414.133.1
+2 Voraussetzung für die Einleitung des Aufnahmeverfahrens ist, dass eine Person
 
-Titularprofessor oder Privatdozenten beziehungsweise einer hauptamtlich an der
-ETH Zürich tätigen Titularprofessorin oder Privatdozentin oder bei einem SNFFörderungsprofessor7 beziehungsweise einer SNF-Förderungsprofessorin zu bewerben.8 Die schriftliche Zusage, die Doktorarbeit zu leiten, ist Voraussetzung für die
-Einleitung des Aufnahmeverfahrens. Personen, die eine solche Begleitfunktion
-wahrnehmen, werden im Folgenden als Leiter oder Leiterin der Doktorarbeit bezeichnet.
-2 Bei einem disziplinenübergreifenden Doktorat sind die schriftliche Zusage eines
+nach Absatz 1 schriftlich zusagt, die Doktorarbeit zu leiten (Leiter oder Leiterin).
+3 Bei einem disziplinenübergreifenden Doktorat sind Voraussetzungen für die Ein-
 
-Leiters oder einer Leiterin und eines Korreferenten oder einer Korreferentin, die
-Doktorarbeit zu leiten, sowie die Vorlage eines Konzepts der geplanten Doktorarbeit
-Voraussetzungen für die Einleitung des Aufnahmeverfahrens.
+leitung des Aufnahmeverfahrens:
+a.
+
+die schriftliche Zusage eines Leiters oder einer Leiterin sowie eines
+Korreferenten oder einer Korreferentin;
+
+b.
+
+die Vorlage eines Konzepts der geplanten Doktorarbeit.
+
 Art. 8
 
 Aufnahmeverfahren
@@ -180,26 +215,24 @@ ohne weitere Zulassungsbedingungen aufgenommen.
 7 Für Kandidaten und Kandidatinnen nach Artikel 6 Buchstabe c und d oder aus-
 
 nahmsweise Buchstabe b überprüft der Doktoratsausschuss die wissenschaftliche
+9
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 1. Febr. 2005,
+in Kraft seit 1. März 2005 (AS 2005 1099).
+
+3
+
+414.133.1
+
+Hochschule
+
 Qualifikation anhand des persönlichen Dossiers und schlägt im Einvernehmen mit
 dem Leiter oder der Leiterin die zu erfüllenden weiteren Zulassungsbedingungen
 vor.
 8 Der Rektor bzw. die Rektorin legt auf Antrag des Departementsvorstehers oder der
 
 Departementsvorsteherin die individuellen Zulassungsbedingungen fest.
-
-7
-8
-
-Vom Schweizerischen Nationalfonds finanzierte Professur.
-Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 18. Mai 2004
-(AS 2004 2963).
-
-3
-
-414.133.1
 Art. 9
-
-Hochschule
 
 Immatrikulation und Einschreibung
 
@@ -254,15 +287,15 @@ und die im Rahmen des Aufnahmeverfahrens auferlegten weiteren Zulassungsbedingun
 Departemente können weitere allgemein geltende Zulassungsbedingungen
 festlegen, die der Rektor bzw. die Rektorin genehmigt.
 
-3 Der Rektor bzw. die Rektorin entscheidet auf Antrag des Departementsvorstehers
-
-über die Zulassung zum Promotionsverfahren.
-
 4
 
 Doktoratsverordnung ETH Zürich
 
 414.133.1
+
+3 Der Rektor bzw. die Rektorin entscheidet auf Antrag des Departementsvorstehers
+
+über die Zulassung zum Promotionsverfahren.
 
 3. Abschnitt: Doktorarbeit
 Art. 13
@@ -282,11 +315,9 @@ Art. 14
 
 Leitung und Betreuung der Doktorarbeit
 
-1 Die Doktorarbeit wird in der Regel von einem Professor beziehungsweise einer
+1 Die Doktorarbeit wird in der Regel von einem Professor oder einer Professorin
 
-Professorin im Sinne von Artikel 1 Absatz 1 der Professorenverordnung ETH vom
-18. September 20039 oder von einem SNF-Förderungsprofessor10 beziehungsweise
-einer SNF-Förderungsprofessorin geleitet.11
+geleitet.10
 2 Hauptamtlich an der ETH Zürich tätige Privatdozenten oder Privatdozentinnen und
 
 Titularprofessoren oder Titularprofessorinnen können Doktorarbeiten leiten. Sie
@@ -315,15 +346,10 @@ stalt des ETH-Bereichs auszuführen.
 aussetzungen gegeben sind, können die Arbeiten teilweise oder ganz ausserhalb des
 ETH-Bereiches durchgeführt werden. Dies ist im Forschungsplan zu begründen und
 vom Departement zu genehmigen.
-
-9
 10
-11
 
-SR 172.220.113.40
-Vom Schweizerischen Nationalfonds finanzierte Professur.
-Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 18. Mai 2004
-(AS 2004 2963).
+Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 1. Febr. 2005,
+in Kraft seit 1. März 2005 (AS 2005 1099).
 
 5
 
@@ -448,10 +474,14 @@ e.
 zudem den Vorstehern oder Vorsteherinnen der weiteren beteiligten Departemente oder deren Stellvertreter oder Stellvertreterinnen, soweit es sich um
 disziplinenübergreifende Doktorate handelt.
 
-2 Mindestens ein Referent oder eine Referentin bzw. ein Korreferent oder eine Kor-
+2 Ist der Leiter oder die Leiterin nicht Professor beziehungsweise Professorin, so
 
-referentin muss ein an der ETH Zürich gewählter Professor oder eine an der ETH
-Zürich gewählte Professorin sein.
+muss mindestens ein Korreferent oder eine Korreferentin Professor beziehungsweise
+Professorin sein.11
+11
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 1. Febr. 2005,
+in Kraft seit 1. März 2005 (AS 2005 1099).
 
 7
 
@@ -474,9 +504,10 @@ Art. 25
 
 Beurteilung der Doktorarbeit und mündliche Prüfung
 
-1 Referent und Korreferent erstellen je ein schriftliches Gutachten über die Doktor-
+1 Der Referent oder die Referentin und der Korreferent oder die Korreferentin erstel-
 
-arbeit und reichen dieses dem Departement vor der Prüfung ein.
+len je ein schriftliches Gutachten über die Doktorarbeit und reichen dieses dem
+Departement vor der Prüfung ein.12
 2 Die Prüfungskommission bewertet sowohl die Doktorarbeit als auch die mündliche
 
 Prüfung als bestanden oder nicht bestanden und erstattet den betreffenden Departementskonferenzen Bericht.
@@ -503,7 +534,19 @@ Wiederholung
 Doktorierende, denen das Doktordiplom wegen ungenügender Doktorprüfung verweigert worden ist, können diese innerhalb von sechs Monaten einmal wiederholen.
 Wurde die Doktorarbeit abgelehnt, kann diese einmal überarbeitet werden. Der Departementsvorsteher oder die Departementsvorsteherin legt in Absprache mit dem
 Leiter oder der Leiterin die Frist für die Überarbeitung fest.
+
+12
+
+8
+
+Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 1. Febr. 2005,
+in Kraft seit 1. März 2005 (AS 2005 1099).
+
+Doktoratsverordnung ETH Zürich
+
 Art. 28
+
+414.133.1
 
 Ausfertigung des Doktordiploms
 
@@ -511,15 +554,9 @@ Ausfertigung des Doktordiploms
 
 a.
 
-8
-
 den Namen des oder der Doktorierten;
 
-Doktoratsverordnung ETH Zürich
-
-414.133.1
-
-b.12 den Doktortitel;
+b.13 den Doktortitel;
 c.
 
 die Unterschriften des Rektors bzw. der Rektorin und der Departementsvorsteher oder der Departementsvorsteherinnen;
@@ -568,7 +605,7 @@ Erfindungen
 Die Rechte an einer Erfindung im Rahmen der Doktorarbeit richten sich nach dem
 Personalrecht, sofern diese bei der Dienstausübung gemacht wurde.
 
-12
+13
 
 Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 3. Dez. 2002
 (AS 2003 209).
@@ -598,7 +635,7 @@ Art. 34
 1 Verfügungen, die aufgrund dieser Verordnung erlassen worden sind, können mit
 
 Verwaltungsbeschwerde angefochten werden.
-2 Beschwerdeinstanz ist der ETH-Rat.
+2 Beschwerdeinstanz ist die ETH-Beschwerdekomission.14
 
 6. Kapitel: Schlussbestimmungen
 Art. 35
@@ -635,21 +672,26 @@ die Leitung von Dissertationen nach Austritt oder Emeritierung.
 2 Der Rektor bzw. die Rektorin regelt die Voraussetzungen für die Bezeichnung der
 
 Leiter oder Leiterinnen und der Referenten oder Referentinnen und der Korreferenten oder Korreferentinnen.
-3 Der Rektor bzw. die Rektorin regelt die Abgabe von Kurzfassungen oder Kopien
 
-der Doktorarbeit an wissenschaftliche und öffentliche Einrichtungen.
+14
 
 10
 
-Doktoratsverordnung ETH Zürich
+Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 1. Febr. 2005,
+in Kraft seit 1. März 2005 (AS 2005 1099).
 
-Art. 36
+Doktoratsverordnung ETH Zürich
 
 414.133.1
 
+3 Der Rektor bzw. die Rektorin regelt die Abgabe von Kurzfassungen oder Kopien
+
+der Doktorarbeit an wissenschaftliche und öffentliche Einrichtungen.
+Art. 36
+
 Aufhebung bisherigen Rechts
 
-Die Doktoratsverordnung ETHZ vom 13. November 199113 wird aufgehoben.
+Die Doktoratsverordnung ETHZ vom 13. November 199115 wird aufgehoben.
 Art. 37
 
 Übergangsbestimmungen
@@ -659,7 +701,7 @@ Art. 37
 herige Recht.
 2 Nach dem bisherigen Recht erlassene Zulassungsverfügungen bleiben gültig.
 
-Art. 37a14
+Art. 37a16
 
 Übergangsbestimmung zur Änderung vom 3. Dezember 2002
 
@@ -672,8 +714,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2001 in Kraft.
 
-13
-14
+15
+16
 
 [AS 1991 2567]
 Eingefügt durch Ziff. I der V der Schulleitung der ETH Zürich vom 3. Dez. 2002
