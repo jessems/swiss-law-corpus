@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 lang: "it"
-version: "1995-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/19950101/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-19950101-it-pdf-a.pdf"
+version: "1997-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/19970201/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-19970201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Codice penale svizzero
 
 311.0
 
-del 21 dicembre 1937 (Stato il 1° gennaio 1995)
+del 21 dicembre 1937 (Stato il 14° gennaio 1997)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64bis della Costituzione federale©f_RS_1011);
@@ -1995,7 +1995,7 @@ l’interessato ha compiuto i ventidue anni.
 
 1)
 Sintanto tale casa non sia istituita, l’autorità d’esecuzione può
-trasferire l’adolescente in uno stabilimento previsto negli art. 37, 39 o 100 bis del presente
+trasferire l’adolescente in uno stabilimento previsto negli art. 37, 39 o 100bis del presente
 Codice (art. 7 dell’O (1) del 13 nov. 1973 sul CP - RS 311.01).
 ©f_NUOVO_
 2)
@@ -3090,14 +3090,8 @@ Sfruttamento
 della conoscenza
 di fatti confidenziali
 
-2.nViolazione
-del segreto di
-fabbrica o commerciale
-
-3.nCrimini o
-delitti nel fallimento e nell'esecuzione per
-debiti. Bancarotta fraudolenta e
-frode nel pignoramento
+Manipolazione
+dei corsi
 
 Art. 161
 1. Chiunque, in qualità di membro del consiglio d’amministrazione,
@@ -3123,29 +3117,34 @@ numeri 1 a 3 si applicano alle due società.
 conoscenza di un fatto confidenziale concerna certificati di quota, altri
 titoli, effetti contabili o opzioni corrispondenti di una società
 cooperativa o di una società straniera.
-Art. 162
-Chiunque rivela un segreto di fabbrica o commerciale, che aveva per
-legge o per contratto l’obbligo di custodire,
-chiunque trae profitto per sè o per altri da questa rivelazione ,
-è punito, a querela di parte, con la detenzione o con la multa.
-Art. 163
-1.nIl debitore che, in danno dei suoi creditori, diminuisce fittiziamente
-il proprio attivo, in particolare
-distrae o occulta valori patrimoniali,
+Art. 161bis©f_INO_971)
+Chiunque, nell'intento di influenzare notevolmente il corso di un valore
+mobiliare trattato in una borsa svizzera e per procacciare a sé stesso o a
+terzi un indebito profitto
+diffonde in malafede informazioni che inducono in errore oppure
+effettua acquisti o vendite di siffatti valori mobiliari direttamente o
+indirettamente per conto della medesima persona o di persone unite a
+questo scopo,
+è punito con la detenzione o con la multa.
+
+©f_INO_97
+
+1)
+Introdotto dall'art. 46 della LF del 24 mar. 1995 sulle borse e il
+commercio di valori mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
 
 53
 
 311.0
 
-Codice penale svizzero
+2.nViolazione
+del segreto di
+fabbrica o commerciale
 
-simula debiti,
-riconosce debiti fittizi oppure incita un terzo a farli valere,
-è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro
-di lui un attestato di carenza di beni, con la reclusione sino a cinque anni
-o con la detenzione.
-2.nNelle stesse condizioni, è punito con la detenzione il terzo che
-compie tali atti in danno dei creditori.
+3.nCrimini o
+delitti nel fallimento e nell'esecuzione per
+debiti. Bancarotta fraudolenta e
+frode nel pignoramento
 
 Diminuzione
 dell'attivo in
@@ -3155,6 +3154,24 @@ Cattiva gestione
 
 54
 
+Codice penale svizzero
+
+Art. 162
+Chiunque rivela un segreto di fabbrica o commerciale, che aveva per
+legge o per contratto l’obbligo di custodire,
+chiunque trae profitto per sè o per altri da questa rivelazione ,
+è punito, a querela di parte, con la detenzione o con la multa.
+Art. 163
+1.nIl debitore che, in danno dei suoi creditori, diminuisce fittiziamente
+il proprio attivo, in particolare
+distrae o occulta valori patrimoniali,
+simula debiti,
+riconosce debiti fittizi oppure incita un terzo a farli valere,
+è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro
+di lui un attestato di carenza di beni, con la reclusione sino a cinque anni
+o con la detenzione.
+2.nNelle stesse condizioni, è punito con la detenzione il terzo che
+compie tali atti in danno dei creditori.
 Art. 164
 1.nIl debitore che, in danno dei suoi creditori, diminuisce il proprio
 attivo in quanto
@@ -3175,6 +3192,11 @@ concessi o utilizzati con leggerezza, svendita di valori patrimoniali,
 grave negligenza nell'esercizio della sua professione o nell'amministrazione dei suoi beni,
 cagiona o aggrava il proprio eccessivo indebitamento, cagiona la propria
 insolvenza o aggrava la sua situazione conoscendo la propria insolvenza,
+
+311.0
+
+Codice penale svizzero
+
 è punito, se viene dichiarato il suo fallimento o se viene rilasciato contro
 di lui un attestato di carenza di beni, con la detenzione sino a cinque
 anni.
@@ -3186,26 +3208,11 @@ Non ha diritto di querela il creditore che ha indotto il debitore a contrarre
 debiti alla leggera, a fare spese sproporzionate o speculazioni avventate,
 ovvero che l’ha sfruttato in modo usurario.
 
-311.0
-
-Codice penale svizzero
-
 Omissione della
 contabilità
 
 Favori concessi
 ad un creditore
-
-Corruzione
-nell'esecuzione
-forzata
-
-Distrazione di
-valori patrimoniali sottoposti a
-procedimento
-giudiziale
-
-©f_RS_281
 
 Art. 166
 Il debitore che viola il dovere impostogli dalla legge di tenere regolarmente e conservare i libri di commercio e di allestire un bilancio in
@@ -3223,6 +3230,11 @@ pagamento diversi dagli usuali, garantisce un debito con mezzi propri
 senza essere obbligato, è punito con la detenzione, se viene dichiarato il
 suo fallimento o se contro di lui viene rilasciato un attestato di carenza
 di beni.
+
+Corruzione
+nell'esecuzione
+forzata
+
 Art. 168
 1 Chiunque concede o promette vantaggi particolari a un creditore o al
 suo rappresentante, per ottenerne il voto nell'adunanza dei creditori o
@@ -3232,13 +3244,8 @@ del fallimento, a un membro dell'amministrazione, al commissario o al
 liquidatore per influenzarne le decisioni, è punito con la detenzione.
 3 È punito con la stessa pena chi si è fatto accordare o promettere tali
 vantaggi.
-Art. 169
-Chiunque arbitrariamente dispone in danno dei creditori di valori patrimoniali
-pignorati o sequestrati,
-compresi in un inventario della procedura di esecuzione in via di pignoramento o in via di fallimento, ovvero della procedura di ritenzione,
-appartenenti al patrimonio ceduto mediante un concordato con abbandono dell'attivo, oppure
-deteriora, distrugge, svaluta o rende inservibili tali valori patrimoniali,
-è punito con la detenzione.
+
+©f_RS_281
 
 1)
 
@@ -3247,6 +3254,11 @@ RS 281.1
 55
 
 311.0
+
+Distrazione di
+valori patrimoniali sottoposti a
+procedimento
+giudiziale
 
 Conseguimento
 fraudolento di
@@ -3258,16 +3270,15 @@ giudiziale
 
 Revoca del fallimento
 
-4.nDisposizioni
-generali. Persone
-giuridiche e società
-
-©f_RS_281
-
-56
-
 Codice penale svizzero
 
+Art. 169
+Chiunque arbitrariamente dispone in danno dei creditori di valori patrimoniali
+pignorati o sequestrati,
+compresi in un inventario della procedura di esecuzione in via di pignoramento o in via di fallimento, ovvero della procedura di ritenzione,
+appartenenti al patrimonio ceduto mediante un concordato con abbandono dell'attivo, oppure
+deteriora, distrugge, svaluta o rende inservibili tali valori patrimoniali,
+è punito con la detenzione.
 Art. 170
 Il debitore che, allo scopo di ottenere una moratoria o l’omologazione
 di un concordato giudiziale, induce in errore sulla propria situazione
@@ -3293,6 +3304,22 @@ il debitore o il terzo ai sensi degli articoli 163 numero 2 e 164 numero 2
 ha fornito particolari sforzi economici, facilitando in tal modo la
 conclusione del concordato.
 Art. 172
+
+4.nDisposizioni
+generali. Persone
+©f_RS_281
+1)
+giuridiche
+e società
+
+56
+
+RS 281.1
+
+Codice penale svizzero
+
+311.0
+
 Chi ha agito in qualità
 di organo di una persona giuridica o di membro di un tale organo,
 di collaboratore di una persona giuridica o di una società nella quale
@@ -3302,15 +3329,6 @@ esserne organo, membro di un organo o collaboratore,
 è punibile secondo le disposizioni del presente titolo, anche se le circostanze personali che hanno per effetto di fondare o aggravare la pena
 sono realizzate solo nei confronti della persona giuridica o della società
 in questione.
-
-1)
-
-RS 281.1
-
-Codice penale svizzero
-
-311.0
-
 Art. 172bis
 In tutti i casi in cui nel presente titolo è comminata esclusivamente una
 pena privativa della libertà, il giudice può infliggere, oltre a questa, la
@@ -3348,13 +3366,6 @@ multa.
 divulgato cose vere oppure prova di avere avuto seri motivi di considerarle vere in buona fede.
 3. Il colpevole non è ammesso a fare la prova della verità ed è punibile
 se le imputazioni sono state proferite o divulgate senza che siano
-giustificate dall’interesse pubblico o da altro motivo sufficiente, prevalentemente nell’intento di fare della maldicenza, in particolare quando
-si riferiscono alla vita privata o alla vita di famiglia.
-4. Se il colpevole ritratta come non vero quanto ha detto, può essere
-punito con pena attenuata od andare esente da ogni pena.
-5. Se il colpevole non ha fatto la prova della verità delle sue imputazioni
-o se le stesse erano contrarie alla verità o se il colpevole
-le ha ritrattate, il giudice ne dà atto nella sentenza o in altro documento.
 
 ©f_NUOVO_
 
@@ -3370,6 +3381,16 @@ Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 
 311.0
 
+Codice penale svizzero
+
+giustificate dall’interesse pubblico o da altro motivo sufficiente, prevalentemente nell’intento di fare della maldicenza, in particolare quando
+si riferiscono alla vita privata o alla vita di famiglia.
+4. Se il colpevole ritratta come non vero quanto ha detto, può essere
+punito con pena attenuata od andare esente da ogni pena.
+5. Se il colpevole non ha fatto la prova della verità delle sue imputazioni
+o se le stesse erano contrarie alla verità o se il colpevole
+le ha ritrattate, il giudice ne dà atto nella sentenza o in altro documento.
+
 Calunnia
 
 Diffamazione
@@ -3382,7 +3403,7 @@ comune
 
 Ingiuria
 
-Codice penale svizzero
+58
 
 Art. 174
 1. Chiunque, comunicando con un terzo e sapendo di dire cosa non vera,
@@ -3414,17 +3435,15 @@ detenzione fino a tre mesi o con la multa.
 sconveniente, il giudice può mandar esente da pena il colpevole.
 3 Se all’ingiuria si è immediatamente risposto con ingiuria o con vie di
 fatto, il giudice può mandar esenti da pena le parti o una di esse.
-Art. 178
-1 Per i delitti contro l’onore, l’azione penale si prescrive in due anni.
-2 Per l’estinzione del diritto di querela vale l’articolo 29.
-
-Prescrizione
-
-58
 
 Codice penale svizzero
 
 311.0
+
+Art. 178
+1 Per i delitti contro l’onore, l’azione penale si prescrive in due anni.
+2 Per l’estinzione del diritto di querela vale l’articolo 29.
+Prescrizione
 
 Art. 179
 Chiunque, senza averne il diritto, apre uno scritto o un involto chiuso
@@ -3446,12 +3465,6 @@ Registrazione
 clandestina di
 conversazioni
 
-Violazione della
-sfera segreta o
-privata mediante
-apparecchi di
-presa d’immagini
-
 Art. 179bis©f_INTROD2)
 Chiunque ascolta, con un apparecchio d’intercettazione, o registra, su
 un supporto del suono, una conversazione, estranea non pubblica senza
@@ -3468,7 +3481,33 @@ chiunque conserva, sfrutta o rende accessibile a un terzo una registrazione che 
 il capoverso 1,
 è punito, a querela di parte, con la detenzione sino ad un anno o con la
 multa.
-Art. 179quater2)
+Art. 179quater©f_INTROD1)
+
+Violazione della
+sfera segreta o
+privata mediante
+apparecchi di
+presa d’immagini
+©f_NUOVO_
+
+1)
+Nuovo testo giusta il n. I della LF del 20 dic. 1968, in vigore dal 1°
+mag. 1969 (RU 1969 327 330; FF 1968 I 427).
+©f_INTROD
+2)
+Introdotto dal n. I della LF del 20 dic. 1968, in vigore dal 1° mag.
+1969 (RU 1969 327 330; FF 1968 I 427).
+©f_INTROD
+1)
+Introdotto dal n. I della LF del 20 dic. 1968, in vigore dal 1° mag.
+1969 (RU 1969 327 330; FF 1968 I 427).
+
+59
+
+311.0
+
+Codice penale svizzero
+
 Chiunque, con un apparecchio da presa, osserva o fissa su un supporto
 d’immagini un fatto rientrante nella sfera segreta oppure un fatto, non
 osservabile senz’altro da ognuno, rientrante nella sfera privata d’una
@@ -3481,20 +3520,6 @@ che sa o deve presumere eseguita mediante un reato secondo il
 capoverso 1,
 è punito, a querela di parte, con la detenzione o con la multa.
 
-©f_NUOVO_
-
-1)
-Nuovo testo giusta il n. I della LF del 20 dic. 1968, in vigore dal 1°
-mag. 1969 (RU 1969 327 330; FF 1968 I 427).
-©f_INTROD
-2)
-Introdotto dal n. I della LF del 20 dic. 1968, in vigore dal 1° mag.
-1969 (RU 1969 327 330; FF 1968 I 427).
-
-59
-
-311.0
-
 Atti non punibili
 
 Messa in circolazione e propaganda di apparecchi di ascolto,
@@ -3502,16 +3527,7 @@ di registrazione
 del suono e delle
 immagini
 
-Abuso del telefono
-
-Sorveglianza
-ufficiale
-
-©f_INTROD
-
-Codice penale svizzero
-
-Art. 179quinquies©f_INTROD1)
+Art. 179quinquies1)
 Non è punibile in virtù degli articoli 179bis capoverso 1, e 179ter capoverso 1,
 chiunque ascolta o registra su un supporto del suono, mediante una
 stazione telefonica o un’attrezzatura accessoria autorizzate dall’Azienda
@@ -3534,25 +3550,14 @@ per impedirla.
 Se il terzo è una persona giuridica, una società in nome collettivo o in
 accomandita o una ditta individuale, il capoverso 1 è applicabile a
 coloro che hanno agito o avrebbero dovuto agire per essa.
-Art. 179septies1)
-Chiunque, per malizia o per celia, abusa d’un impianto telefonico soggetto alla privativa dei telefoni per inquietare od importunare un terzo è
-punito, a querela di parte, con l’arresto o la multa.
-Art. 179octies©f_INTROD2)
-1 Non è punibile colui che, nell’esercizio di esplicite attribuzioni legali,
-ordina la sorveglianza ufficiale della corrispondenza postale e del
-traffico delle telecomunicazioni di una persona, ovvero si avvale di
-apparecchi tecnici di sorveglianza (art. 179bis segg.), purché chieda
-senza indugio l’approvazione del giudice competente.
+Art. 179septies©f_INTROD1)
+
+Abuso del telefono
+©f_INTROD
 
 1)
 Introdotto dal n. I della LF del 20 dic. 1968, in vigore dal 1° mag.
 1969 (RU 1969 327 330; FF 1968 I 427).
-©f_INTROD
-2)
-Introdotto dal n. VII della LF del 23 mar. 1979 sulla protezione della
-sfera segreta personale (RU 1979 1170; FF 1976 I 479, II 1545). Nuovo testo giusta il n. 6
-dell’all. della L del 21 giu. 1991 sulle telecomunicazioni, in vigore dal 1° mag. 1992 (RS
-784.10).
 
 60
 
@@ -3560,13 +3565,25 @@ Codice penale svizzero
 
 311.0
 
-2 L’approvazione può essere data per reprimere o prevenire un crimine
+Chiunque, per malizia o per celia, abusa d’un impianto telefonico soggetto alla privativa dei telefoni per inquietare od importunare un terzo è
+punito, a querela di parte, con l’arresto o la multa.
 
+Sorveglianza
+ufficiale
+
+Art. 179octies©f_INTROD2)
+1 Non è punibile colui che, nell’esercizio di esplicite attribuzioni legali,
+ordina la sorveglianza ufficiale della corrispondenza postale e del
+traffico delle telecomunicazioni di una persona, ovvero si avvale di
+apparecchi tecnici di sorveglianza (art. 179bis segg.), purché chieda
+senza indugio l’approvazione del giudice competente.
+2 L’approvazione può essere data per reprimere o prevenire un crimine
 o un delitto la cui gravità o particolarità giustifichi l’intervento.
-Art. 179novies©f_INTRO_1)
+Art. 179novies©f_INTRO_3)
 Chiunque sottrae da una collezione dati personali degni di particolare
 protezione o profili della personalità non liberamente accessibili è
 punito, a querela di parte, con la detenzione o con la multa.
+
 Sottrazione di
 dati personali
 
@@ -3582,38 +3599,31 @@ Art. 181
 Chiunque, usando violenza o minaccia di grave danno contro una persona, o intralciando in altro modo la libertà d’agire di lei, la costringe a
 fare, omettere o tollerare un atto, è punito con la detenzione o con la
 multa.
-Art. 182©f_ABROGA2)
+Art. 182©f_ABROGA1)
+Art. 183©f_NUOVO_2)
 
-Sequestro di
-persona e rapimento
+©f_INTROD
+2)
+Sequestro
+di
+Introdotto dal n. VII della LF del 23 mar. 1979 sulla protezione della
+persona
+e rapisfera
+segreta personale (RU 1979 1170; FF 1976 I 479, II 1545). Nuovo testo giusta il n. 6
+mento
 
-Circostanze
-aggravanti
-
-Art. 183©f_NUOVO_3)
-1. Chiunque indebitamente arresta o tiene sequestrata una persona o la
-priva in altro modo della libertà personale,
-chiunque rapisce una persona con violenza, inganno o minaccia,
-è punito con la reclusione sino a cinque anni o con la detenzione.
-2. Parimenti è punito chiunque rapisce una persona incapace di discernimento, inetta a resistere o minore di sedici anni.
-Art. 1843)
-Il sequestro di persona ed il rapimento sono puniti con la reclusione se
-il colpevole ha cercato di ottenere un riscatto,
-ha trattato la vittima con crudeltà,
-la privazione della libertà è durata più di dieci giorni o
-la salute della vittima è stata seriamente esposta a pericolo.
-
+dell’all. della L del 21 giu. 1991 sulle telecomunicazioni, in vigore dal 1° mag. 1992 (RS
+784.10).
 ©f_INTRO_
-
-1)
+3)
 Introdotto dal n. 4 dell’all. della LF del 19 giu. 1993 sulla protezione
 dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
 ©f_ABROGA
-2)
+1)
 Abrogato dal n. I della LF del 9 ott. 1981 (RU 1982 1530; FF 1980 I
 1032).
 ©f_NUOVO_
-3)
+2)
 Nuovo testo giusta il n. I della LF del 9 ott. 1981, in vigore dal 1° ott.
 1982 (RU 1982 1530 1534; FF 1980 I 1032).
 
@@ -3621,15 +3631,32 @@ Nuovo testo giusta il n. I della LF del 9 ott. 1981, in vigore dal 1° ott.
 
 311.0
 
+Codice penale svizzero
+
+1. Chiunque indebitamente arresta o tiene sequestrata una persona o la
+priva in altro modo della libertà personale,
+chiunque rapisce una persona con violenza, inganno o minaccia,
+è punito con la reclusione sino a cinque anni o con la detenzione.
+2. Parimenti è punito chiunque rapisce una persona incapace di discernimento, inetta a resistere o minore di sedici anni.
+
+Circostanze
+aggravanti
+
 Presa
 d’ostaggio
 
 Violazione
 di domicilio
 
-Codice penale svizzero
+62
 
-Art. 185©f_NUOVO_1)
+Art. 1842)
+Il sequestro di persona ed il rapimento sono puniti con la reclusione se
+il colpevole ha cercato di ottenere un riscatto,
+ha trattato la vittima con crudeltà,
+la privazione della libertà è durata più di dieci giorni o
+la salute della vittima è stata seriamente esposta a pericolo.
+Art. 1852)
 1. Chiunque sequestra o rapisce una persona o comunque se ne impadronisce per costringere un terzo a fare, omettere o tollerare un atto,
 chiunque per costringere un terzo, sfrutta una tal situazione creata da
 altri,
@@ -3651,7 +3678,11 @@ cantiere, oppure vi si trattiene contro l’ingiunzione d’uscirne fatta da chi
 ne ha diritto, è punito, a querela di parte, con la detenzione o con la
 multa.
 
-Titolo quinto:©f_NUOVO_2) Dei reati contro l’integrità sessuale
+Codice penale svizzero
+
+311.0
+
+Titolo quinto:©f_NUOVO_1) Dei reati contro l’integrità sessuale
 
 1. Esposizione
 a pericolo dello
@@ -3660,7 +3691,16 @@ minorenni.
 Atti sessuali
 con fanciulli
 
-©f_NUOVO_
+Atti sessuali
+con persone
+dipendenti
+
+2. Offese alla
+libertà ed
+all’onore
+sessuali.
+Coazione
+sessuale
 
 Art. 187
 1. Chiunque compie un atto sessuale con una persona minore di sedici
@@ -3674,39 +3714,9 @@ non eccede i tre anni.
 anni venti e sussistono circostanze particolari o se la vittima ha contratto
 matrimonio con lui, l’autorità competente può prescindere dal
 procedimento penale, dal rinvio a giudizio o dalla punizione.
-
-1)
-Nuovo testo giusta il n. I della LF del 9 ott. 1981, in vigore dal 1° ott.
-1982 (RU 1982 1530 1534; FF 1980 I 1032).
-©f_NUOVO_
-2)
-Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1°
-ott. 1992 (RU 1992 1670 1677; FF 1985 II 901).
-
-62
-
-Codice penale svizzero
-
-311.0
-
 4. La pena è della detenzione se il colpevole ha agito ritenendo erroneamente che la vittima avesse almeno sedici anni, benché usando la
 dovuta cautela gli fosse possibile evitare l’errore.
 5. L’azione penale si prescrive in cinque anni.
-
-Atti sessuali
-con persone
-dipendenti
-
-2. Offese alla
-libertà ed
-all’onore
-sessuali.
-Coazione
-sessuale
-
-Violenza
-carnale
-
 Art. 188
 1. Chiunque, profittando di rapporti di educazione, di fiducia, di lavoro
 o comunque di dipendenza, compie un atto sessuale con un minorenne
@@ -3723,24 +3733,27 @@ con la detenzione.
 lei, la coazione sessuale è punita solo a querela di parte. Il diritto di
 querela si estingue decorsi sei mesi. L’articolo 28 capoverso 4 non è
 applicabile.
-3 Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di
-un’arma pericolosa o di un altro oggetto pericoloso, la pena è della
-reclusione non inferiore a tre anni. In ogni caso l’atto è perseguito
-d’ufficio.
-Art. 190
-1 Chiunque costringe una persona di sesso femminile a subire la congiunzione carnale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è
-punito con la reclusione sino a dieci anni.
-2 Se l’autore è il coniuge della vittima e vive in comunione di vita con
-lei, la violenza carnale è punita solo a querela di parte. Il diritto di
-querela si estingue decorsi sei mesi. L’articolo 28 capoverso 4 non è
-applicabile.
-3 Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di
-un’arma pericolosa o di un altro oggetto pericoloso, la pena e della
-reclusione non inferiore a tre anni. In ogni caso l’atto è perseguito
-d’ufficio.
+
+©f_NUOVO_
+
+1)
+Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1°
+ott. 1992 (RU 1992 1670 1677; FF 1985 II 901).
+
 63
 
 311.0
+
+Codice penale svizzero
+
+3 Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di
+
+un’arma pericolosa o di un altro oggetto pericoloso, la pena è della
+reclusione non inferiore a tre anni. In ogni caso l’atto è perseguito
+d’ufficio.
+
+Violenza
+carnale
 
 Atti sessuali
 con persone
@@ -3758,15 +3771,17 @@ Sfruttamento
 dello stato di
 bisogno
 
-Esibizionismo
-
-3. Sfruttamento
-di atti sessuali.
-Promovimento
-della prostituzione
-
-Codice penale svizzero
-
+Art. 190
+1 Chiunque costringe una persona di sesso femminile a subire la congiunzione carnale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è
+punito con la reclusione sino a dieci anni.
+2 Se l’autore è il coniuge della vittima e vive in comunione di vita con
+lei, la violenza carnale è punita solo a querela di parte. Il diritto di
+querela si estingue decorsi sei mesi. L’articolo 28 capoverso 4 non è
+applicabile.
+3 Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di
+un’arma pericolosa o di un altro oggetto pericoloso, la pena e della
+reclusione non inferiore a tre anni. In ogni caso l’atto è perseguito
+d’ufficio.
 Art. 191
 Chiunque, conoscendone e sfruttandone lo stato, si congiunge carnalmente o compie un atto analogo alla congiunzione carnale o un altro atto
 sessuale con una persona incapace di discernimento od inetta a resistere,
@@ -3786,11 +3801,31 @@ a subire un atto sessuale, è punito con la detenzione.
 competente può prescindere dal procedimento penale, dal rinvio a
 giudizio o dalla punizione.
 Art. 194
+
+Esibizionismo
+64
+
+Codice penale svizzero
+
+311.0
+
 1 Chiunque compie un atto esibizionistico è punito, a querela di parte,
+
 con la detenzione sino a sei mesi o con la multa.
 2 Se il colpevole si sottopone a trattamento medico, il procedimento
 penale può essere sospeso. Esso sarà ripreso se il colpevole si sarà
 sottratto al trattamento.
+
+3. Sfruttamento
+di atti sessuali.
+Promovimento
+della prostituzione
+
+Tratta di
+esseri umani
+
+4. Pornografia
+
 Art. 195
 Chiunque sospinge alla prostituzione un minorenne,
 chiunque, profittando di un rapporto di dipendenza o per trarne un
@@ -3802,32 +3837,12 @@ prostituzione,
 chiunque mantiene una persona nella prostituzione,
 è punito con la reclusione sino a dieci anni o con la detenzione.
 Art. 196
-
-Tratta di
-64 umani
-esseri
-
-Codice penale svizzero
-
-311.0
-
-1 Chiunque,
-
-per favorire l’altrui libidine, esercita la tratta di esseri
+1 Chiunque, per favorire l’altrui libidine, esercita la tratta di esseri
 umani, è punito con la reclusione o con la detenzione non inferiore a sei
 mesi.
 2 Chiunque compie atti preparatori per la tratta di esseri umani, è punito
 con la reclusione sino a cinque anni o con la detenzione.
 3 In tutti i casi, il colpevole è inoltre punito con la multa.
-
-4. Pornografia
-
-5. Contravvenzioni contro l’integrità sessuale.
-Molestie sessuali
-
-Esercizio illecito
-della prostituzione
-
 Art. 197
 1. Chiunque offre, mostra, lascia o rende accessibili a una persona minore di sedici anni, scritti, registrazioni sonore o visive, immagini o altri
 oggetti o rappresentazioni pornografici, o li diffonde per mezzo della
@@ -3844,9 +3859,25 @@ fanciulli, animali, escrementi umani o atti violenti, è punito con la detenzion
 Gli oggetti sono confiscati.
 4. Se il colpevole ha agito per fine di lucro, la pena è della detenzione e
 della multa.
+65
+
+311.0
+
+Codice penale svizzero
+
 5. Gli oggetti o rappresentazioni a tenore dei numeri 1–3 non sono
 considerati pornografici se hanno un valore culturale o scientifico degno
 di protezione.
+
+5. Contravvenzioni contro l’integrità sessuale.
+Molestie sessuali
+
+Esercizio illecito
+della prostituzione
+
+6. Reato
+collettivo
+
 Art. 198
 Chiunque causa scandalo compiendo un atto sessuale in presenza di una
 persona che non se lo aspettava,
@@ -3856,16 +3887,6 @@ molesta sessualmente una persona,
 Art. 199
 Chiunque infrange le prescrizioni cantonali su il luogo, il tempo o le
 modalità dell’esercizio della prostituzione, nonché contro molesti fenomeni concomitanti, è punito con l’arresto o con la multa.
-
-65
-
-311.0
-
-Codice penale svizzero
-
-6. Reato
-collettivo
-
 Art. 200
 Se un reato previsto nel presente titolo è stato commesso insieme da più
 persone, il giudice può aumentare la pena sino a una volta e mezzo
@@ -3877,21 +3898,39 @@ Titolo sesto: Dei crimini o dei delitti contro la famiglia
 
 Incesto
 
+©f_QUESTI
+
 Art. 213©f_NUOVO_2)
 1 Chiunque compie la congiunzione carnale con un proprio ascendente
 o discendente o con un fratello o sorella germano, consanguineo o
 uterino, è punito con la detenzione.
 2 Il minorenne va esente da pena se e stato sedotto.
 3 L’azione penale si prescrive in due anni.
-Art. 214©f_ABROGA3)
+
+1)
+Questi articoli (salvo l’art. 211) sono sostituiti dagli articoli 195 a 199
+(cfr. commento nel n. 23 del messaggio – FF 1985 II 901). L’articolo 211 è semplicemente
+stralciato.
+©f_NUOVO_
+2)
+Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1°
+gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
+
+66
+
+311.0
+
+Codice penale svizzero
+
+Art. 214©f_ABROGA1)
 
 Bigamia
 
-Art. 2152)
+Art. 215©f_NUOVO_2)
 Chiunque contrae matrimonio essendo già coniugato,
 chiunque contrae matrimonio con una persona coniugata,
 è punito con la detenzione.
-Art. 2163)
+Art. 2161)
 
 Trascuranza
 degli obblighi di
@@ -3903,41 +3942,20 @@ diritto di famiglia, benché abbia o possa avere i mezzi per farlo, è punito,
 a querela di parte, con la detenzione.
 2 Il diritto di querela spetta anche alle autorità e ai servizi designati dai
 Cantoni. Va esercitato salvaguardando gli interessi della famiglia.
-Art. 2183)
-
-©f_QUESTI
-
-1)
-Questi articoli (salvo l’art. 211) sono sostituiti dagli articoli 195 a 199
-(cfr. commento nel n. 23 del messaggio – FF 1985 II 901). L’articolo 211 è semplicemente
-stralciato.
-©f_NUOVO_
-2)
-Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1°
-gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
-©f_ABROGA
-3)
-Abrogato dal n. I della LF del 23 giu. 1989 (RU 1989 2449; FF 1985
-II 901).
-
-66
-
-Codice penale svizzero
+Art. 2181)
 
 Violazione
 del dovere
 d’assistenza o
 educazione
 
-311.0
-
-Art. 219©f_NUOVO_1)
+Art. 2192)
 1 Chiunque viola o trascura il suo dovere d’assistenza o educazione
 verso un minorenne e in tal modo ne espone a pericolo lo sviluppo fisico
 o psichico, è punito con la detenzione.
 2 Se il colpevole ha agito per negligenza, invece della detenzione può
 essere pronunciata la multa.
-Art. 2201)
+Art. 2202)
 Chiunque sottrae o si rifiuta di restituire un minorenne alla persona che
 esercita l’autorità parentale o la tutela, è punito, a querela di parte, con
 la detenzione o con la multa.
@@ -3949,21 +3967,44 @@ Titolo settimo:
 Dei crimini o dei delitti di comune pericolo
 
 Incendio intenzionale
+©f_ABROGA
+
+II 901).
+
+Art. 221
+1 Chiunque cagiona intenzionalmente un incendio, se dal fatto deriva
+danno alla cosa altrui o pericolo per la incolumità pubblica, è punito con
+la reclusione.
+
+1)
+
+Abrogato dal n. I della LF del 23 giu. 1989 (RU 1989 2449; FF 1985
+
+©f_NUOVO_
+
+2)
+Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1°
+gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
+
+67
+
+311.0
+
+Codice penale svizzero
+
+2 La
+
+pena è della reclusione non inferiore a tre anni se il
+colpevole mette scientemente in pericolo la vita o l’integrità delle
+persone.
+3 Se dall’incendio è derivato soltanto un danno di lieve importanza, può
+essere pronunciata la detenzione.
 
 Incendio
 colposo
 
 Esplosione
 
-Art. 221
-1 Chiunque cagiona intenzionalmente un incendio, se dal fatto deriva
-danno alla cosa altrui o pericolo per la incolumità pubblica, è punito con
-la reclusione.
-2 La pena è della reclusione non inferiore a tre anni se il
-colpevole mette scientemente in pericolo la vita o l’integrità delle
-persone.
-3 Se dall’incendio è derivato soltanto un danno di lieve importanza, può
-essere pronunciata la detenzione.
 Art. 222
 1 Chiunque per negligenza cagiona un incendio, se dal fatto deriva
 danno alla cosa altrui o pericolo per la incolumità pubblica, è punito con
@@ -3975,19 +4016,6 @@ Art. 223
 l’integrità delle persone o l’altrui proprietà, è punito con la reclusione.
 Se ne è derivato soltanto un danno di lieve importanza, può essere
 pronunciata la detenzione.
-
-©f_NUOVO_
-
-1)
-Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1°
-gen. 1990 (RU 1989 2449 2456; FF 1985 II 901).
-
-67
-
-311.0
-
-Codice penale svizzero
-
 2. La pena è della detenzione o della multa se il colpevole ha agito per
 negligenza.
 
@@ -4013,6 +4041,9 @@ Art. 225
 negligenza, mette in pericolo con materie esplosive o gas velenosi la
 vita o l’integrità delle persone o la proprietà altrui è punito con la detenzione sino a cinque anni.
 2 Nei casi poco gravi può essere pronunciata la multa.
+Art. 226
+1 Chiunque fabbrica materie esplosive o gas velenosi, sapendo o dovendo presumere che sono destinati ad uso delittuoso, è punito con la
+reclusione sino a dieci anni o con la detenzione non inferiore a sei mesi.
 
 Fabbricazione,
 occultamento e
@@ -4021,15 +4052,14 @@ materie
 esplosive o
 gas velenosi
 
-Inondazione.
-Franamento
-
 68
 
-Art. 226
-1 Chiunque fabbrica materie esplosive o gas velenosi, sapendo o dovendo presumere che sono destinati ad uso delittuoso, è punito con la
-reclusione sino a dieci anni o con la detenzione non inferiore a sei mesi.
+Codice penale svizzero
+
+311.0
+
 2 Chiunque si procura, consegna ad altri, riceve da altri, custodisce,
+
 nasconde o trasporta materie esplosive, gas velenosi o sostanze destinate
 alla loro fabbricazione, è punito, se sa o deve presumere che sono
 destinati ad uso delittuoso, con la reclusione sino a cinque anni o con la
@@ -4038,17 +4068,9 @@ detenzione non inferiore ad un mese.
 uso delittuoso di materie esplosive o di gas velenosi, gli dà istruzioni
 per la loro fabbricazione, è punito con la reclusione sino a cinque anni
 o con la detenzione non inferiore ad un mese.
-Art. 227
-1. Chiunque intenzionalmente cagiona un’inondazione o il crollo di una
-costruzione o un franamento e mette con ciò scientemente in pericolo la
-vita o l’integrità delle persone o la proprietà altrui, è punito con la
-reclusione.
-Se ne è derivato soltanto un danno di lieve importanza, può essere
-pronunciata la detenzione.
-2. La pena è della detenzione o della multa se il colpevole ha agito per
-negligenza.
 
-Codice penale svizzero
+Inondazione.
+Franamento
 
 Danneggiamento
 d’impianti elettrici, di opere
@@ -4060,13 +4082,15 @@ Violazione delle
 regole dell’arte
 edilizia
 
-Rimozione od
-omissione di
-apparecchi
-protettivi
-
-311.0
-
+Art. 227
+1. Chiunque intenzionalmente cagiona un’inondazione o il crollo di una
+costruzione o un franamento e mette con ciò scientemente in pericolo la
+vita o l’integrità delle persone o la proprietà altrui, è punito con la
+reclusione.
+Se ne è derivato soltanto un danno di lieve importanza, può essere
+pronunciata la detenzione.
+2. La pena è della detenzione o della multa se il colpevole ha agito per
+negligenza.
 Art. 228
 1. Chiunque intenzionalmente distrugge o guasta impianti elettrici,
 opere idrauliche, in ispecie argini, dighe, traverse, chiuse,
@@ -4085,6 +4109,18 @@ detenzione e con la multa.
 dell’arte, la pena è della detenzione o della multa.
 Art. 230
 1. Chiunque intenzionalmente guasta, distrugge, rimuove, rende altrimenti inservibili o mette fuori uso apparecchi destinati a prevenire gli
+
+Rimozione od
+omissione di
+apparecchi
+protettivi
+
+69
+
+311.0
+
+Codice penale svizzero
+
 infortuni in una fabbrica o in un’altra azienda, ovvero gl’infortuni che
 possono esser cagionati da macchine,
 chiunque, contrariamente alle norme applicabili, omette di collocare tali
@@ -4093,12 +4129,6 @@ e mette con ciò scientemente in pericolo la vita o l’integrità delle persone
 è punito con la detenzione e con la multa.
 2. La pena è della detenzione e della multa se il colpevole ha agito per
 negligenza.
-
-69
-
-311.0
-
-Codice penale svizzero
 
 Titolo ottavo:
 Dei crimini o dei delitti contro la salute pubblica
@@ -4115,9 +4145,6 @@ di parassiti pericolosi
 
 Inquinamento di
 acque potabili
-
-Fabbricazione di
-foraggi nocivi
 
 70
 
@@ -4145,21 +4172,27 @@ Art. 234
 l’acqua potabile destinata alle persone o agli animali domestici, è punito
 con la reclusione sino a cinque anni o con la detenzione non inferiore ad
 un mese.
+
+Codice penale svizzero
+
+311.0
+
 2 La pena è della detenzione o della multa se il colpevole ha agito per
+
 negligenza.
+
+Fabbricazione di
+foraggi nocivi
+
 Art. 235
 1. Chiunque intenzionalmente manipola o fabbrica foraggi naturali od
 artificiali destinati agli animali domestici in modo da metterne in pericolo la salute, è punito con la detenzione o con la multa.
 Se il colpevole fa mestiere di tale manipolazione o fabbricazione, la
 pena è della detenzione non inferiore ad un mese e della multa. La
 sentenza di condanna è resa pubblica.
-
-Codice penale svizzero
-
-311.0
-
 2. La pena è della multa se il colpevole ha agito per negligenza.
 3. I prodotti sono confiscati. Essi possono essere resi innocui o distrutti.
+
 Art. 236
 1 Chiunque intenzionalmente importa, tiene in deposito, mette in
 vendita o in circolazione foraggi naturali od artificiali ch’egli sa essere
@@ -4179,10 +4212,6 @@ della circolazione pubblica
 Perturbamento
 del servizio ferroviario
 
-Perturbamento
-di pubblici
-servizi
-
 Art. 237
 1. Chiunque intenzionalmente impedisce, perturba o pone in pericolo la
 circolazione pubblica, in modo particolare la circolazione sulle strade,
@@ -4198,9 +4227,22 @@ servizio delle strade ferrate e mette con ciò scientemente in pericolo la
 vita o l’integrità delle persone o la proprietà altrui, in modo particolare
 chiunque cagiona il pericolo di un deviamento o di uno scontro di treni,
 è punito con la reclusione o con la detenzione.
+
+71
+
+311.0
+
+Codice penale svizzero
+
 2 La pena è della detenzione o della multa se il colpevole ha agito per
+
 negligenza e messo in grave pericolo la vita o l’integrità delle persone o
 la proprietà altrui.
+
+Perturbamento
+di pubblici
+servizi
+
 Art. 239
 1. Chiunque intenzionalmente impedisce, perturba o mette in pericolo
 l’esercizio di un’impresa pubblica di comunicazione, in modo particolare
@@ -4209,12 +4251,6 @@ chiunque intenzionalmente impedisce, perturba o mette in pericolo
 l’esercizio di uno stabilimento o di un impianto che fornisce al pubblico
 acqua, luce, forza o calore,
 è punito con la detenzione.
-71
-
-311.0
-
-Codice penale svizzero
-
 2. La pena è della detenzione o della multa se il colpevole ha agito per
 negligenza.
 
@@ -4229,10 +4265,6 @@ Alterazione
 di monete
 
 Messa in circolazione di monete false
-
-Diminuzione
-di valore delle
-monete
 
 72
 
@@ -4256,17 +4288,12 @@ reclusione sino a tre anni o con la detenzione.
 2 Se il colpevole o il suo mandante o il suo rappresentante ha ricevuto le
 monete o i biglietti di banca come genuini o inalterati, la pena è della
 detenzione o della multa.
-Art. 243
-1. Chiunque scema il valore delle monete, tosandole, limandole, sottoponendole a processi chimici o in altro modo, al fine di metterle in
-circolazione come intatte, è punito con la detenzione o con la multa.
-Se il colpevole scema per mestiere il valore delle monete, la pena è della
-reclusione sino a tre anni o della detenzione non inferiore ad un mese.
-2. Chiunque mette in circolazione come intatte monete scemate di
-valore, è punito con la detenzione o con la multa.
-Se il colpevole, il suo mandante o il suo rappresentante ha ricevuto le
-monete come intatte, la pena è della multa.
 
 Codice penale svizzero
+
+Diminuzione
+di valore delle
+monete
 
 Importazione,
 acquisto e
@@ -4281,13 +4308,17 @@ Falsificazione
 di marche
 ufficiali
 
-Strumenti per
-la falsificazione
-e uso illegittimo
-di strumenti
-
 311.0
 
+Art. 243
+1. Chiunque scema il valore delle monete, tosandole, limandole, sottoponendole a processi chimici o in altro modo, al fine di metterle in
+circolazione come intatte, è punito con la detenzione o con la multa.
+Se il colpevole scema per mestiere il valore delle monete, la pena è della
+reclusione sino a tre anni o della detenzione non inferiore ad un mese.
+2. Chiunque mette in circolazione come intatte monete scemate di
+valore, è punito con la detenzione o con la multa.
+Se il colpevole, il suo mandante o il suo rappresentante ha ricevuto le
+monete come intatte, la pena è della multa.
 Art. 244
 1 Chiunque importa, acquista o tiene in deposito monete, carta moneta
 o biglietti di banca contraffatti od alterati o monete scemate di valore, al
@@ -4314,6 +4345,24 @@ controllo dei lavori d’oro e d’argento, i bolli degli ispettori delle carni,
 marche dell’Amministrazione delle dogane,
 chiunque usa come genuini od inalterati segni di detto genere contraffatti od alterati,
 è punito con la detenzione o con la multa.
+
+73
+
+311.0
+
+Strumenti per
+la falsificazione
+e uso illegittimo
+di strumenti
+
+Falsificazione
+dei pesi e
+delle misure
+
+Confisca
+
+Codice penale svizzero
+
 Art. 247
 Chiunque, al fine di farne uso indebito, fabbrica o si procura strumenti
 per la contraffazione o l’alterazione di monete, carta moneta, biglietti di
@@ -4325,23 +4374,9 @@ Art. 248
 Chiunque, a scopo di frode nel commercio e nelle relazioni d’affari,
 appone una falsa bollatura a misure, pesi, bilance od altri strumenti di
 misura od altera la bollatura esistente,
-
-Falsificazione
-dei pesi e
-delle misure
-
-73
-
-311.0
-
-Codice penale svizzero
-
 altera misure, pesi, bilance od altri strumenti di misura bollati,
 usa misure, pesi, bilance od altri strumenti di misura falsi od alterati,
 è punito con la reclusione sino a cinque anni o con la detenzione.
-
-Confisca
-
 Art. 249
 Le monete contraffatte, alterate o scemate di valore, la cartamoneta
 contraffatta od alterata, i biglietti di banca, i valori di bollo e le marche
@@ -4357,9 +4392,6 @@ di valore esteri
 Falsità in
 documenti
 
-Falsità in
-certificati
-
 ©f_NT_94_
 
 Titolo undecimo: Della falsità in atti
@@ -4374,13 +4406,6 @@ o fa uso, a scopo d’inganno, di un tale documento,
 è punito con la reclusione sino a cinque anni o con la detenzione.
 2. Nei casi di esigua gravità, può essere pronunciata la detenzione o la
 multa.
-Art. 2521)
-Chiunque, al fine di migliorare la situazione propria o altrui,
-contraffà od altera carte di legittimazione, certificati, attestati,
-fa uso, a scopo di inganno, di un atto di questa natura contraffatto od
-alterato da un terzo,
-abusa, a scopo di inganno, di uno scritto di questa natura,
-è punito con la detenzione o con la multa.
 
 1)
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1°
@@ -4389,6 +4414,9 @@ gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 74
 
 Codice penale svizzero
+
+Falsità in
+certificati
 
 Conseguimento
 fraudolento di
@@ -4399,6 +4427,13 @@ di documento
 
 311.0
 
+Art. 2521)
+Chiunque, al fine di migliorare la situazione propria o altrui,
+contraffà od altera carte di legittimazione, certificati, attestati,
+fa uso, a scopo di inganno, di un atto di questa natura contraffatto od
+alterato da un terzo,
+abusa, a scopo di inganno, di uno scritto di questa natura,
+è punito con la detenzione o con la multa.
 Art. 253
 Chiunque, usando inganno, induce un funzionario o un pubblico ufficiale ad attestare in un documento pubblico, contrariamente alla verità,
 un fatto d’importanza giuridica, in ispecie ad autenticare una firma falsa
@@ -4475,7 +4510,7 @@ punito con la detenzione o con la multa.
 2 Il compartecipe va esente da pena se, accettando l’intimazione fattagli
 dall’autorità, desiste dall’azione senza aver commesso violenze né
 istigato a commetterne.
-Art. 260bis©f_INTROD3)
+Art. 260bis©f_INTROD1)
 1 È punito con la reclusione sino a cinque anni o con la detenzione
 chiunque prende, conformemente ad un piano, concrete disposizioni
 tecniche o organizzative la cui natura ed estensione mostrano ch’egli si
@@ -4483,7 +4518,7 @@ accinge a commettere uno dei seguenti reati:
 Art. 111 Omicidio intenzionale
 Art. 112 Assassinio
 Art. 122 Lesioni gravi
-Art. 139 Rapina©f_ART_144)
+Art. 139 Rapina©f_ART_142)
 Art. 183 Sequestro di persona e rapimento
 Art. 185 Presa d’ostaggio
 Art. 221 Incendio intenzionale
@@ -4497,11 +4532,11 @@ gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 Nuovo testo giusta il n. I della LF del 9 ott. 1981, in vigore dal 1° ott.
 1982 (RU 1982 1530 1534; FF 1980 I 1032).
 ©f_INTROD
-3)
+1)
 Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982
 (RU 1982 1530 1534; FF 1980 I 1032).
 ©f_ART_14
-4)
+2)
 All'art. 139 corrisponde ora l'art. 140.
 
 76
@@ -4526,7 +4561,7 @@ culto
 Discriminazione
 razziale
 
-Art. 260ter©f_IN_TO_1)
+Art. 260ter©f_IN_TO_3)
 1.nChiunque partecipa a un'organizzazione che tiene segreti la struttura
 e i suoi componenti e che ha lo scopo di commettere atti di violenza
 criminali o di arricchirsi con mezzi criminali,
@@ -4544,7 +4579,7 @@ chiunque con malanimo impedisce, perturba o schernisce pubblicamente un atto di 
 chiunque profana con malanimo un luogo od un oggetto destinati ad un
 culto o ad un atto di culto garantiti dalla Costituzione,
 è punito con la detenzione sino a sei mesi o con la multa.
-Art. 261bis©f_IN_TO_2)
+Art. 261bis©f_IN_TO_1)
 Chiunque incita pubblicamente all'odio o alla discriminazione contro
 una persona o un gruppo di persone per la loro razza, etnia o religione;
 chiunque propaga pubblicamente un'ideologia intesa a discreditare o
@@ -4558,11 +4593,11 @@ o cerca di giustificare il genocidio o altri crimini contro l'umanità;
 
 ©f_IN_TO_
 
-1)
+3)
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° ago 1994
 (RU 1994 1614 1618; FF 1993 III 193).
 ©f_IN_TO_
-2)
+1)
 Introdotto dall'art. 1 della LF del 18 giu. 1993, in vigore dal 1° gen.
 1995 (RU 1994 2887 2889; FF 1992 II 217).
 
@@ -4659,11 +4694,11 @@ Art. 266
 a menomare ovvero ad esporre a pericolo l’indipendenza della Confederazione,
 a provocare l’ingerenza di uno Stato estero negli affari della Confederazione in modo da mettere in pericolo l’indipendenza della Confederazione,
 è punito con la reclusione o con la detenzione da uno a cinque anni.
-2.©f_NUOVO_1) Chiunque tiene intelligenze col governo di uno Stato
+2.©f_NUOVO_4) Chiunque tiene intelligenze col governo di uno Stato
 estero o con agenti di esso allo scopo di provocare una guerra contro la
 Confederazione, è punito con la reclusione non inferiore a tre anni.
 Nei casi gravi, può essere pronunciata la reclusione perpetua.
-Art. 266bis ©f_INTROD2)
+Art. 266bis ©f_INTROD1)
 1 Chiunque, nell’intento di provocare o di sostenere imprese o mene
 dell’estero contro la sicurezza della Svizzera, entra in rapporto con uno
 Stato estero, con partiti esteri o con altre organizzazioni all’estero, o con
@@ -4680,14 +4715,17 @@ intavola con un Governo estero negoziati a danno della Confederazione,
 è punito con la reclusione o con la detenzione da uno a cinque anni.
 2. La pena è della detenzione o della multa se il colpevole ha agito per
 negligenza.
+Art. 268
 
+Rimozione di
+termini di confine pubblici
 ©f_NUOVO_
 
-1)
+4)
 Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 1951 (RU 1951 1 16; FF 1949 613).
 ©f_INTROD
-2)
+1)
 Introdotto dal n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951
 (RU 1951 1 16; FF 1949 613).
 
@@ -4695,19 +4733,14 @@ Introdotto dal n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951
 
 311.0
 
-Rimozione di
-termini di confine pubblici
-
 Codice penale svizzero
 
-Art. 268
 Chiunque sopprime, rimuove, rende irriconoscibili, altera o colloca
 falsamente un termine od altro contrassegno del confine della Confederazione, d’un Cantone o d’un Comune è punito con la reclusione
 sino a cinque anni o con la detenzione.
-Art. 269©f_NUOVO_1)
+Art. 269©f_NUOVO_2)
 Chiunque penetra sul territorio svizzero contrariamente al diritto delle
 genti è punito con la reclusione o con la detenzione.
-
 Violazione della
 sovranità territoriale svizzera
 
@@ -4727,7 +4760,7 @@ Art. 270
 Chiunque per malevolenza rimuove, danneggia o con atti oltraggia un
 emblema di sovranità svizzero esposto da una autorità, in modo particolare lo stemma o la bandiera della Confederazione o di un Cantone, è
 punito con la detenzione o con la multa.
-Art. 271©f_NUOVO_2)
+Art. 271©f_NUOVO_1)
 1. Chiunque, senza esservi autorizzato, compie sul territorio svizzero
 per conto di uno Stato estero atti che spettano a poteri pubblici;
 chiunque compie siffatti atti per conto di un partito estero o di un’altra
@@ -4739,7 +4772,7 @@ persona per consegnarla ad un’autorità, ad un partito o ad una organizzazione
 integrità personale, è punito con la reclusione.
 3. Chiunque prepara un tale ratto, è punito con la reclusione o con la
 detenzione.
-Art. 2722)
+Art. 2721)
 1. Chiunque, a profitto di uno Stato estero, o di un partito estero o di
 un’altra organizzazione dell’estero, e a pregiudizio della Svizzera o dei
 suoi attinenti, abitanti o delle sue organizzazioni, esercita un servizio di
@@ -4747,12 +4780,14 @@ spionaggio politico od organizza un servizio siffatto,
 chiunque arruola persone per servizi siffatti o li favorisce,
 è punito con la detenzione.
 2. Nei casi gravi, il giudice pronuncia la reclusione. È in modo particolare considerato come caso grave incitare ad azioni ovvero dare false
+informazioni atte a compromettere la sicurezza interna o esterna della
+Confederazione.
 
-1)
+2)
 Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 1951 (RU 1951 1 16; FF 1949 613). Vedi anche RU 57 1408.
 ©f_NUOVO_
-2)
+1)
 Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 1951 (RU 1951 1 16; FF 1949 613).
 
@@ -4760,16 +4795,13 @@ Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 
 Codice penale svizzero
 
-311.0
-
-informazioni atte a compromettere la sicurezza interna o esterna della
-Confederazione.
-
 Spionaggio
 economico
 
 Spionaggio
 militare
+
+311.0
 
 Art. 273
 Chiunque cerca di scoprire un segreto di fabbricazione o di affari per
@@ -4813,6 +4845,7 @@ svolge un’attività diretta a compiere atti puniti negli articoli 265, 266,
 chiunque aderisce a una tale associazione o partecipa alle sue mene,
 chiunque promuove la costituzione di una tale associazione o ne segue
 le istruzioni,
+è punito con la detenzione.
 
 ©f_NUOVO_
 
@@ -4834,10 +4867,6 @@ Introdotto dal n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951
 
 311.0
 
-Codice penale svizzero
-
-è punito con la detenzione.
-
 4. Attentati contro la sicurezza
 militare.
 Provocazione ed
@@ -4848,6 +4877,8 @@ obblighi militari
 Falsificazione
 d’ordini o di
 istruzioni
+
+Codice penale svizzero
 
 Art. 276
 1. Chiunque pubblicamente provoca alla disobbedienza agli ordini
@@ -4896,18 +4927,17 @@ Chiunque, con violenza o minaccia di grave danno, impedisce ad un
 elettore d’esercitare il diritto di voto o di firmare una domanda di referendum o d’iniziativa,
 chiunque, con violenza o minaccia di grave danno, costringe un elettore
 ad esercitare uno di questi diritti o ad esercitarlo in un senso determinato,
+è punito con la detenzione o con la multa.
 
 Codice penale svizzero
-
-311.0
-
-è punito con la detenzione o con la multa.
 
 Corruzione elettorale
 
 Frode elettorale
 
 Incetta di voti
+
+311.0
 
 Art. 281
 Chiunque offre, promette, dà o procura ad un elettore un dono od altro
@@ -4940,8 +4970,6 @@ singoli elettori, è punito con la detenzione o con la multa.
 Violazione del
 segreto del voto
 
-Art. 284©f_ABROGA2)
-
 Privazione dei
 diritti civici
 
@@ -4950,16 +4978,14 @@ diritti civici
 1)
 Introdotto dall’art. 88 n. 1 della LF del 17 dic. 1976 sui diritti politici,
 in vigore dal 1° lug. 1978 (RS 161.1).
-©f_ABROGA
-2)
-Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777; FF 1965
-I 474).
 
 83
 
 311.0
 
 Codice penale svizzero
+
+Art. 284©f_ABROGA2)
 
 Titolo quindicesimo:
 Dei reati contro la pubblica autorità
@@ -4978,7 +5004,7 @@ Corruzione
 attiva
 
 Art. 285
-1.©f_NUOVO_1) Chiunque con violenza o minaccia impedisce ad una
+1.©f_NUOVO_3) Chiunque con violenza o minaccia impedisce ad una
 autorità, a un membro di un’autorità o ad un funzionario di compiere un
 atto che entra nelle loro attribuzioni, oppure li costringe ad un tale atto
 o mentre lo adempiono commette contro di loro vie di fatto, è punito
@@ -4988,7 +5014,7 @@ partecipa è punito con la detenzione.
 I compartecipi che hanno commesso atti di violenza contro le persone o
 le cose, sono puniti con la reclusione sino a tre anni o con la detenzione
 non inferiore ad un mese.
-Art. 2861)
+Art. 286©f_NUOVO_1)
 Chiunque impedisce ad una autorità, a un membro di un’autorità o ad
 un funzionario di procedere ad un atto che entra nelle loro attribuzioni,
 è punito con la detenzione sino ad un mese o con la multa.
@@ -5007,18 +5033,23 @@ Chiunque sottrae cose requisite o sequestrate dall’autorità, è punito con
 la detenzione o con la multa.
 
 Sottrazione di
-cose requisite
+cose
+requisite
+©f_ABROGA
 o sequestrate
 
-Art. 290
-Chiunque rompe, rimuove o rende inefficace un segno ufficiale in modo
-particolare un sigillo ufficiale apposto dall’autorità per rinchiudere od
-identificare una cosa, è punito con la detenzione o con la multa.
-
-Rottura di sigilli
+I 474).
 
 ©f_NUOVO_
 
+2)
+
+Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777; FF 1965
+
+3)
+Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
+1951 (RU 1951 1 16; FF 1949 613).
+©f_NUOVO_
 1)
 Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 1951 (RU 1951 1 16; FF 1949 613).
@@ -5027,10 +5058,32 @@ Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 
 Codice penale svizzero
 
+311.0
+
+Art. 290
+Chiunque rompe, rimuove o rende inefficace un segno ufficiale in modo
+particolare un sigillo ufficiale apposto dall’autorità per rinchiudere od
+identificare una cosa, è punito con la detenzione o con la multa.
+Rottura di sigilli
+
 Violazione
 del bando
 
-311.0
+Disobbedienza
+a decisioni
+dell’autorità
+
+Pubblicazione
+di deliberazioni
+ufficiali segrete
+
+Violazione della
+interdizione di
+esercitare una
+professione
+
+Violazione del
+divieto di frequentare osterie
 
 Art. 291
 1 Chiunque contravviene ad un decreto d’espulsione dal territorio della
@@ -5041,15 +5094,6 @@ Art. 292
 Chiunque non ottempera ad una decisione a lui intimata da una autorità
 competente o da un funzionario competente sotto comminatoria della
 pena prevista nel presente articolo, è punito con l’arresto o con la multa.
-
-Disobbedienza
-a decisioni
-dell’autorità
-
-Pubblicazione
-di deliberazioni
-ufficiali segrete
-
 Art. 293
 1 Chiunque, senza averne diritto, rende pubblici in tutto o in parte atti,
 istruttorie o deliberazioni di un’autorità, dichiarati segreti in virtù di una
@@ -5060,15 +5104,6 @@ Art. 294
 Chiunque esercita una professione, un’industria od un commercio, il cui
 esercizio gli fu interdetto da sentenza penale, è punito con l’arresto o
 con la multa.
-
-Violazione della
-interdizione di
-esercitare una
-professione
-
-Violazione del
-divieto di frequentare osterie
-
 Art. 295
 Chiunque contravviene al divieto di frequentare osterie, pronunciato
 contro di lui dal giudice,
@@ -5076,32 +5111,18 @@ chiunque, come oste, potendo sapere che una persona non può frequentare osterie
 le fa somministrare bevande alcooliche,
 è punito con l’arresto o con la multa.
 
-Titolo sedicesimo:
-Dei crimini o dei delitti che compromettono le relazioni
-con gli Stati esteri
-
-Oltraggio ad uno
-Stato estero
-
-Art. 296©f_NUOVO_1)
-Chiunque pubblicamente offende uno Stato estero nella persona del suo
-capo, nel suo Governo ovvero nella persona di uno dei suoi agenti
-diplomatici o di uno dei suoi delegati ufficiali a una conferenza diplomatica riunita nella Svizzera o di uno dei suoi rappresentanti ufficiali
-
-©f_NUOVO_
-
-1)
-Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
-1951 (RU 1951 1 16; FF 1949 613).
-
 85
 
 311.0
 
 Codice penale svizzero
 
-presso un’istituzione internazionale o una sua organizzazione con sede
-o riunita nella Svizzera, è punito con la detenzione o con la multa.
+Titolo sedicesimo:
+Dei crimini o dei delitti che compromettono le relazioni
+con gli Stati esteri
+
+Oltraggio ad uno
+Stato estero
 
 Oltraggi a istituzioni internazionali
 
@@ -5116,11 +5137,13 @@ Atti di ostilità
 contro un belligerante o contro
 truppe straniere
 
-Spionaggio
-in danno di
-Stati esteri
-
-Art. 297©f_NUOVO_1)
+Art. 296©f_NUOVO_1)
+Chiunque pubblicamente offende uno Stato estero nella persona del suo
+capo, nel suo Governo ovvero nella persona di uno dei suoi agenti
+diplomatici o di uno dei suoi delegati ufficiali a una conferenza diplomatica riunita nella Svizzera o di uno dei suoi rappresentanti ufficiali
+presso un’istituzione internazionale o una sua organizzazione con sede
+o riunita nella Svizzera, è punito con la detenzione o con la multa.
+Art. 2971)
 Chiunque pubblicamente offende un’istituzione internazionale o una
 sua organizzazione con sede o riunita in Svizzera nella persona di uno
 dei suoi rappresentanti ufficiali è punito con la detenzione o con la
@@ -5144,19 +5167,9 @@ chiunque intraprende atti di ostilità contro le truppe straniere ammesse
 nella Svizzera,
 è punito con la reclusione o con la detenzione.
 Art. 301
-1. Chiunque, nel territorio della Svizzera, raccoglie informazioni militari per conto di uno Stato estero in danno di un altro Stato estero, ovvero
-organizza un servizio siffatto,
-chiunque arruola persone per servizi siffatti o li favorisce, è punito con
-la detenzione o con la multa.
-2. La corrispondenza ed il materiale sono confiscati.
-Art. 302©f_NUOVO_1)
 
 ©f_NUOVO_
 
-1)
-Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
-1951 (RU 1951 1 16; FF 1949 613).
-©f_NUOVO_
 1)
 Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 1951 (RU 1951 1 16; FF 1949 613).
@@ -5165,12 +5178,21 @@ Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 
 Codice penale svizzero
 
-311.0
-
-1 I crimini e i delitti previsti nel presente titolo non sono perseguiti che
+Spionaggio
+in danno di
+Stati esteri
 
 Procedimento
 
+311.0
+
+1. Chiunque, nel territorio della Svizzera, raccoglie informazioni militari per conto di uno Stato estero in danno di un altro Stato estero, ovvero
+organizza un servizio siffatto,
+chiunque arruola persone per servizi siffatti o li favorisce, è punito con
+la detenzione o con la multa.
+2. La corrispondenza ed il materiale sono confiscati.
+Art. 302©f_NUOVO_1)
+1 I crimini e i delitti previsti nel presente titolo non sono perseguiti che
 su risoluzione del Consiglio federale.
 2 Il Consiglio federale non ordina il procedimento che a richiesta del
 Governo dello Stato estero nei casi previsti nell’articolo 296 e a richiesta
@@ -5190,8 +5212,6 @@ mendace
 Sviamento della
 giustizia
 
-Favoreggiamento
-
 Art. 303
 1. Chiunque denuncia all’autorità come colpevole di un crimine o di un
 delitto una persona che egli sa innocente, per provocare contro di essa
@@ -5207,39 +5227,42 @@ chiunque falsamente incolpa, presso l’autorità, sé medesimo di un atto
 punibile,
 è punito con la detenzione o con la multa.
 2. Nei casi di esigua gravità il giudice può prescindere da ogni pena.
-Art. 305
-1 Chiunque sottrae una persona ad atti di procedimento penale od alla
-esecuzione di una pena o di una delle misure previste negli articoli 42 a
-44 e 100bis, è punito con la detenzione.©f_NUOVO_2)
-1bis È parimente punibile chi sottrae ad atti di procedimento penale esteri
-od alla esecuzione all’estero di una pena privativa della libertà o di una
 
 ©f_NUOVO_
 
-2)
-Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
-lug. 1971 (RU 1971 777 808; FF 1965 I 474).
+1)
+Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
+1951 (RU 1951 1 16; FF 1949 613).
 
 87
 
 311.0
 
-Codice penale svizzero
-
-misura di sicurezza una persona perseguita o condannata all’estero per
-un crimine menzionato nell’articolo 75bis.©f_INTROD1)
-2 Se fra il colpevole e la persona favoreggiata esistono relazioni così
-strette da rendere scusabile la sua condotta, il giudice può prescindere
-da ogni pena.
+Favoreggiamento
 
 Riciclaggio
 di denaro
 
 Carente diligenza in operazioni finanziarie
 e diritto di comunicazione©f_
-NT_94_3)
+NT_94_2)
 
-Art. 305bis©f_INTROD2)
+©f_NUOVO_
+
+Codice penale svizzero
+
+Art. 305
+1 Chiunque sottrae una persona ad atti di procedimento penale od alla
+esecuzione di una pena o di una delle misure previste negli articoli 42 a
+44 e 100bis, è punito con la detenzione.©f_NUOVO_1)
+1bis È parimente punibile chi sottrae ad atti di procedimento penale esteri
+od alla esecuzione all’estero di una pena privativa della libertà o di una
+misura di sicurezza una persona perseguita o condannata all’estero per
+un crimine menzionato nell’articolo 75bis.©f_INTROD2)
+2 Se fra il colpevole e la persona favoreggiata esistono relazioni così
+strette da rendere scusabile la sua condotta, il giudice può prescindere
+da ogni pena.
+Art. 305bis©f_INTROD3)
 1. Chiunque compie un atto suscettibile di vanificare l’accertamento
 dell’origine, il ritrovamento o la confisca di valori patrimoniali sapendo
 o dovendo presumere che provengono da un crimine, è punito con la
@@ -5254,32 +5277,29 @@ c. realizza una grossa cifra d’affari o un guadagno considerevole
 facendo mestiere del riciclaggio.
 3. L’autore è punibile anche se l’atto principale è stato commesso
 all’estero, purché costituisca reato anche nel luogo in cui è stato compiuto.
-Art. 305ter2)
+Art. 305ter©f_INTROD1)
 1 Chiunque, a titolo professionale, accetta, prende in custodia, aiuta a
 collocare o a trasferire valori patrimoniali altrui senza accertarsi, con la
-diligenza richiesta dalle circostanze, dell’identità dell’avente economicamente diritto, è punito con la detenzione fino a un anno, con
-l’arresto o con la multa.
-2.Le persone menzionate nel capoverso 1 hanno il diritto di comunicare
-gli indizi che permettono alle autorità svizzere preposte al perseguimento penale e alle autorità federali designate dalla legge di sospettare che valori patrimoniali provengono da un crimine.©f_IN_TO_4)
-Art. 306
-
-©f_INTROD
 
 1)
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
+lug. 1971 (RU 1971 777 808; FF 1965 I 474).
+©f_INTROD
+2)
 Introdotto dal n. I della LF del 9 ott. 1981, in vigore dal 1° ott. 1982
 (RU 1982 1530 1534; FF 1980 I 1032).
 ©f_INTROD
-2)
+3)
+Introdotto dal n. I della LF del 23 mar. 1990, in vigore dal 1° ago.
+1990 (RU 1990 1077 1078; FF 1989 II 837).
+©f_INTROD
+1)
 Introdotto dal n. I della LF del 23 mar. 1990, in vigore dal 1° ago.
 1990 (RU 1990 1077 1078; FF 1989 II 837).
 ©f_NT_94_
-3)
+2)
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1°
 ago 1994 (RU 1994 1614 1618; FF 1993 III 193).
-©f_IN_TO_
-4)
-Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° ago 1994
-(RU 1994 1614 1618; FF 1993 III 193).
 
 88
 
@@ -5287,7 +5307,10 @@ Codice penale svizzero
 
 311.0
 
-1 Chiunque, dopo essere stato avvertito dal giudice dell’obbligo di dire
+diligenza richiesta dalle circostanze, dell’identità dell’avente economicamente diritto, è punito con la detenzione fino a un anno, con
+l’arresto o con la multa.
+2.Le persone menzionate nel capoverso 1 hanno il diritto di comunicare
+gli indizi che permettono alle autorità svizzere preposte al perseguimento penale e alle autorità federali designate dalla legge di sospettare che valori patrimoniali provengono da un crimine.©f_IN_TO_3)
 
 Dichiarazione
 falsa di una parte
@@ -5301,11 +5324,8 @@ interpretazione
 Attenuazione
 di pene
 
-Cause amministrative
-
-Liberazione
-di detenuti
-
+Art. 306
+1 Chiunque, dopo essere stato avvertito dal giudice dell’obbligo di dire
 la verità e delle conseguenze penali in cui può incorrere, fa, come parte
 in una causa civile, sui fatti della contestazione una falsa dichiarazione
 che costituisce un mezzo di prova, è punito con la reclusione sino a tre
@@ -5333,6 +5353,27 @@ esposto a procedimento penale sé medesimo o un prossimo congiunto,
 il giudice può attenuare la pena secondo il suo libero apprezzamento
 (art. 66).
 Art. 309
+
+©f_IN_TO_
+
+3)
+Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° ago 1994
+(RU 1994 1614 1618; FF 1993 III 193).
+
+89
+
+311.0
+
+Cause amministrative
+
+Liberazione
+di detenuti
+
+Ammutinamento
+di detenuti
+
+Codice penale svizzero
+
 Gli articoli 306 a 308 si applicano anche alla procedura davanti ai tribunali amministrativi, davanti agli arbitri e davanti alle autorità e ai
 funzionari dell’amministrazione, ai quali compete il diritto di assumere
 testimoni.
@@ -5342,20 +5383,9 @@ arrestata, detenuta o collocata in uno stabilimento per decisione
 dell’autorità, o le presta aiuto nell’evasione, è punito con la detenzione.
 2. Se il reato è commesso da un assembramento di persone, chiunque vi
 partecipa è punito con la detenzione.
-
-89
-
-311.0
-
-Codice penale svizzero
-
 I compartecipi, che hanno commesso atti di violenza contro le persone
 o le cose, sono puniti con la reclusione sino a tre anni o con la detenzione
 non inferiore ad un mese.
-
-Ammutinamento
-di detenuti
-
 Art. 311
 1. I detenuti o le persone collocate in uno stabilimento per decisione
 dell’autorità, che si assembrano
@@ -5377,9 +5407,7 @@ autorità
 
 Concussione
 
-Infedeltà nella
-gestione
-pubblica
+90
 
 Art. 312
 I membri di una autorità od i funzionari, che abusano dei poteri della
@@ -5388,6 +5416,26 @@ recar danno ad altri, sono puniti con la reclusione sino a cinque anni o
 con la detenzione.
 Art. 313
 Il funzionario che per fine di lucro riscuote tasse, emolumenti od indennità non dovuti o eccedenti la tariffa legale, è punito con la detenzione o con la multa.
+
+Codice penale svizzero
+
+Infedeltà nella
+gestione
+pubblica
+
+Corruzione
+passiva
+
+Accettazione
+di doni
+
+Falsità in atti
+formati da
+pubblici ufficiali
+o funzionari
+
+311.0
+
 Art. 314©f_NT_94_1)
 I membri di un'autorità o i funzionari che, al fine di procurare a sè o ad
 altri un indebito profitto, recano danno in un negozio giuridico agli
@@ -5395,22 +5443,7 @@ interessi pubblici che essi dovevano salvaguardare, sono puniti con la
 reclusione sino a cinque anni o con la detenzione. Con la pena privativa
 della libertà è cumulata la multa.
 Art. 315
-
-©f_NT_94_
-1)
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1°
-Corruzione
-passiva
-gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
-
-90
-
-Codice penale svizzero
-
-311.0
-
 1 I membri di un’autorità, i funzionari, le persone chiamate a rendere
-
 giustizia, gli arbitri, i periti, traduttori od interpreti delegati dall’autorità,
 i quali per compiere un atto contrario ai loro doveri d’ufficio anticipatamente domandano, accettano o si fanno promettere un dono od
 altro indebito profitto, sono puniti con la reclusione sino a tre anni o con
@@ -5418,10 +5451,6 @@ la detenzione.
 2 Se per effetto della corruzione il colpevole ha violato i suoi doveri
 d’ufficio, la pena è della reclusione sino a cinque anni o della detenzione
 non inferiore ad un mese.
-
-Accettazione
-di doni
-
 Art. 316
 I membri di un’autorità, i funzionari, le persone chiamate a rendere
 giustizia, gli arbitri, i periti, traduttori od interpreti delegati dall’autorità,
@@ -5429,12 +5458,6 @@ i quali per compiere un atto del loro ufficio non contrario ai loro doveri
 anticipatamente domandano, accettano o si fanno promettere un dono
 od altro indebito profitto, sono puniti con la detenzione sino a sei mesi
 o con la multa.
-
-Falsità in atti
-formati da
-pubblici ufficiali
-o funzionari
-
 Art. 317©f_NT_94_1)
 1. I funzionari o i pubblici ufficiali che intenzionalmente formano un atto
 falso od alterano un atto vero, oppure abusano dell’altrui firma autentica o
@@ -5445,13 +5468,28 @@ in ispecie autenticano una firma falsa o una copia non conforme
 all’originale,
 sono puniti con la reclusione sino a cinque anni o con la detenzione .
 2. La pena è della multa se il colpevole ha agito per negligenza.
-
-Falso certificato
-medico
-
 Art. 318
 1. I medici, i dentisti, i veterinari e le levatrici che intenzionalmente
 rilasciano un certificato contrario alla verità, il quale sia destinato ad
+
+©f_NT_94_
+Falso
+certificato 1)
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1°
+medico
+gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
+©f_NT_94_
+1)
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1°
+
+gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
+
+91
+
+311.0
+
+Codice penale svizzero
+
 essere prodotto all’autorità od a conseguire un indebito profitto o sia atto
 a ledere importanti e legittimi interessi di terzi, sono puniti con la
 detenzione o con la multa.
@@ -5461,21 +5499,6 @@ promettere una ricompensa speciale, la pena è della detenzione.
 
 Aiuto alla evasione di detenuti
 
-Art. 319
-Il funzionario che presta aiuto alla evasione di un arrestato, di un detenuto o di altra persona collocata in uno stabilimento per ordine
-dell’autorità o che lo lascia evadere, è punito con la reclusione sino a tre
-anni o con la detenzione.
-
-©f_NT_94_
-
-1)
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1°
-gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
-
-91
-
-311.0
-
 Violazione
 del segreto
 d’ufficio
@@ -5483,14 +5506,14 @@ d’ufficio
 Violazione del
 segreto professionale
 
-Segreto professionale in materia di ricerca
-medica
-
 ©f_RS_220
-©f_INTRO_
 
-Codice penale svizzero
+92
 
+Art. 319
+Il funzionario che presta aiuto alla evasione di un arrestato, di un detenuto o di altra persona collocata in uno stabilimento per ordine
+dell’autorità o che lo lascia evadere, è punito con la reclusione sino a tre
+anni o con la detenzione.
 Art. 320
 1. Chiunque rivela un segreto, che gli è confidato nella sua qualità di
 membro di una autorità o di funzionario o di cui ha notizia per la sua
@@ -5516,6 +5539,21 @@ segreto, dall’autorità superiore o dall’autorità di vigilanza.
 3. Rimangono riservate le disposizioni della legislazione federale e
 cantonale sull’obbligo di dare informazioni all’autorità o di testimoniare
 in giudizio.
+
+1)
+
+RS 220
+
+Codice penale svizzero
+
+Segreto professionale in materia di ricerca
+medica
+
+Contravvenzioni
+di stampa
+
+311.0
+
 Art. 321bis©f_INTRO_2)
 1 Chiunque rivela in modo illecito un segreto del quale ha avuto notizia
 nell’esercizio della sua attività di ricerca nel settore della medicina o
@@ -5529,31 +5567,13 @@ a. la ricerca non può essere effettuata con dati anonimizzati;
 b. è impossibile o particolarmente difficile ottenere il consenso
 dell’interessato, e
 c. l’interesse della ricerca prevale su quello della segretezza.
-1)
-2)
-
-RS 220
-Introdotto dal n. 4 dell’all. della LF del 19 giu. 1993 sulla protezione
-dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
-
-92
-
-311.0
-
-Codice penale svizzero
-
 4 La Commissione vincola l’autorizzazione ad oneri per garantire la
-
 protezione dei dati. Essa pubblica l’autorizzazione.
 5 La Commissione può accordare autorizzazioni generali o prevedere
 altre semplificazioni se nessun interesse degno di protezione degli interessati sia compromesso e se i dati personali sono anonimizzati
 all’inizio della ricerca.
 6 La Commissione non è vincolata a istruzioni.
 7 Il Consiglio federale nomina il presidente e i membri della Commissione. Esso ne regola l’organizzazione e la procedura.
-
-Contravvenzioni
-di stampa
-
 Art. 322
 1. Sugli stampati, che non servono esclusivamente ai bisogni del
 commercio o dell’industria, ovvero alle relazioni di società o di famiglia, deve essere indicato il nome dell’editore e dello stampatore e il
@@ -5568,34 +5588,11 @@ del giornale o periodico deve essere indicato un redattore responsabile.
 Se mancano tali indicazioni o se il direttore designato come responsabile
 è un’interposta persona, l’editore è punito con la multa.
 
-Titolo diciannovesimo:
-Delle contravvenzioni a disposizioni del diritto federale
+©f_INTRO_
 
-Inosservanza
-da parte del
-debitore di
-norme della
-procedura di
-esecuzione e
-di fallimento
-
-©f_RS_281
-
-Art. 323
-Sono puniti con l’arresto sino a quattordici giorni o con la multa:
-1. il debitore che, avvisato nelle forme di legge, non assiste e non si
-fa rappresentare ad un pignoramento o ad una compilazione di
-inventario (art. 91, 163 e 317e LEF©f_RS_2811));
-2. il debitore che non indica, sino a concorrenza di quanto sia necessario per un sufficiente pignoramento o per l’esecuzione di un
-sequestro, tutti i suoi beni, compresi quelli che non sono in suo
-possesso, come pure i suoi crediti e diritti verso i terzi (art. 91 e
-275 della detta legge1));
-3. il debitore che, all’atto della compilazione di un inventario, non
-indica tutti i suoi beni, compresi quelli che non sono in suo possesso, come pure i suoi crediti e diritti verso i terzi (art. 163 e 317e
-della detta legge1));
-1)
-
-RS 281.1
+2)
+Introdotto dal n. 4 dell’all. della LF del 19 giu. 1993 sulla protezione
+dei dati, in vigore dal 1° lug. 1993 (RS 235.1).
 
 93
 
@@ -5603,37 +5600,89 @@ RS 281.1
 
 Codice penale svizzero
 
-4.
-5.
+Titolo diciannovesimo:
+Delle contravvenzioni a disposizioni del diritto federale
 
-Inosservanza
-da parte di
-terzi di norme
+Inosservanza da
+parte del
+debitore di
+norme della
+procedura di
+esecuzione e
+fallimento
+
+Inosservanza da
+parte di terzi di
+norme della
+procedura di
+esecuzione e
+fallimento e
 della procedura
-di esecuzione
-e di fallimento
+concordataria
+
+©f_NT_95_
+
+Art. 323©f_NT_95_1)
+Sono puniti con l'arresto o con la multa:
+1. il debitore che, avvisato nelle forme di legge, non assiste e non si
+fa rappresentare ad un pignoramento o a una compilazione
+d'inventario (art. 91 cpv. 1 n. 1, 163 cpv. 2, 345 cpv. 1
+LEF©f_RS_2812));
+2. il debitore che non indica, sino a concorrenza di quanto sia
+necessario per un sufficiente pignoramento o per l'esecuzione di un
+sequestro, tutti i suoi beni, compresi quelli che non sono in suo
+possesso, come pure i suoi crediti e diritti verso terzi (art. 91 cpv.
+1 n. 2, 275 LEF);
+3. il debitore che, all'atto della compilazione di un inventario, non
+indica tutti i suoi beni, compresi quelli che non sono in suo
+possesso, come pure i suoi crediti e diritti verso terzi (art. 163 cpv.
+2, 345 cpv. 1 LEF);
+4. il fallito che non indica all'ufficio dei fallimenti tutti i suoi beni e
+non li mette a disposizione di esso (art. 222 cpv. 1 LEF);
+5. il fallito che, senza esserne stato espressamente dispensato, non sta
+a disposizione dell'amministrazione durante la procedura di
+fallimento (art. 229 cpv. 1 LEF).
+Art. 324©f_NT_95_1)
+Sono puniti con la multa:
+1. la persona adulta che, essendo convissuta col fallito, morto o latitante,
+non indica all'ufficio dei fallimenti tutti i beni del debitore e non li mette
+a disposizione di esso (art. 222 cpv. 2 LEF©f_RS_2812));
+2. chi non notifica i suoi debiti verso il fallito entro il termine per le
+notificazioni (art. 232 cpv. 2 n. 3 LEF);
+3. chi non mette a disposizione dell'ufficio dei fallimenti, entro il
+termine per le notificazioni, gli oggetti del fallito che egli detiene
+a titolo di pegno o per altro titolo (art. 232 cpv. 2 n. 4 LEF);
+4. chi, scaduto il termine di realizzazione, non consegna ai liquidatori
+oggetti del fallito che detiene a titolo di creditore pignoratizio (art.
+324 cpv. 2 LEF);
+5. il terzo che non ottempera al dovere di informare e di mettere a
+disposizione giusta gli articoli 57a capoverso 1, 91 capoverso 4,
+163 capoverso 2, 222 capoverso 4 e 345 capoverso 1 della legge
+federale sulla esecuzione e sul fallimento.
+
+1)
+Nuovo testo giusta il n. 8 dell'all. della LF del 16 dic. 1994, in vigore
+dal 1° gen. 1997 (RU 1995 1227 1304; FF 1991 III 1).
+©f_RS_281
+2)
+RS 281.1
+©f_NT_95_
+1)
+Nuovo testo giusta il n. 8 dell'all. della LF del 16 dic. 1994, in vigore
+dal 1° gen. 1997 (RU 1995 1227 1304; FF 1991 III 1).
+©f_RS_281
+2)
+RS 281.1
+
+94
+
+Codice penale svizzero
 
 Inosservanza
 delle norme legali sulla contabilità
 
-il fallito che non indica all’ufficio dei fallimenti tutti i suoi beni e non li
-mette a disposizione di esso quantunque l’ufficio lo abbia avvertito di
-questo suo dovere (art. 222 cpv. 1 della detta legge©f_RS_2811));
-il fallito che, senza esserne stato espressamente dispensato, non sta
-a disposizione dell’amministrazione durante la procedura di
-fallimento (art. 229 della detta legge1)).
+311.0
 
-Art. 324
-Sono puniti con la multa:
-1. la persona adulta che, essendo convissuta col fallito, morto o latitante,
-non indica all’ufficio dei fallimenti tutti i beni del debitore e non li mette
-a disposizione di esso quantunque l’ufficio l’abbia avvertita di questo
-suo dovere (art. 222 cpv. 2 LEF1));
-2. chi, nonostante l’ingiunzione fatta dall’ufficio dei fallimenti, non
-notifica i suoi debiti verso il fallito entro il termine per le notificazioni (art. 232 cpv. 2 n. 3 della detta legge1));
-3. chi, nonostante l’ingiunzione fatta dall’ufficio dei fallimenti, non
-mette a disposizione dell’ufficio, entro il termine per le notificazioni, gli oggetti del fallito, ch’egli detiene a titolo di pegno o per
-altro titolo (art. 232 cpv. 2 n. 4 della detta legge1)).
 Art. 325
 Chiunque intenzionalmente o per negligenza non ottempera all’obbligo
 imposto dalla legge di tenere regolarmente i libri di commercio,
@@ -5641,41 +5690,35 @@ chiunque intenzionalmente o per negligenza non ottempera all’obbligo
 imposto dalla legge di conservare i libri di commercio, le lettere ed i
 telegrammi d’affari,
 è punito con l’arresto o con la multa.
-
-Art. 325bis©f_INTROD2)
+Art. 325bis©f_INTROD3)
 Chiunque, minacciando svantaggi, segnatamente lo scioglimento successivo del rapporto di locazione, impedisce o tenta di impedire il conduttore a contestare pigioni od altre pretese del locatore,
+
 Infrazioni alle
-chiunque dà la disdetta al conduttore poiché questi tutela o intende
 disposizioni sulla
 protezione dei
-tutelare i diritti spettantigli in virtù del Codice delle
-conduttori di lo©f_RS_2203),
-cali d’abitazione obbligazioni
+conduttori di locali d’abitazione
 e commerciali
+
+©f_INTROD
+
+3)
+Introdotto dal n. II art. 4 della LF del 15 dic. 1989 che modifica il CO
+(locazione e affitto), in vigore dal 1° lug. 1990 (RS 220 in fine, disp. fin. tit. VIII e VIIIbis).
+
+95
+
+311.0
+
+Codice penale svizzero
+
+chiunque dà la disdetta al conduttore poiché questi tutela o intende
+tutelare i diritti spettantigli in virtù del Codice delle
+obbligazioni©f_RS_2201),
 chiunque impone o tenta di imporre illecitamente pigioni o altre pretese
 dopo il fallimento di un esperimento di conciliazione o dopo una
 decisione giudiziale,
 è punito, a querela del conduttore, con l’arresto o con la multa.
-©f_RS_281
-©f_INTROD
-
-1)
-2)
-
-RS 281.1
-Introdotto dal n. II art. 4 della LF del 15 dic. 1989 che modifica il CO
-(locazione e affitto), in vigore dal 1° lug. 1990 (RS 220 in fine, disp. fin. tit. VIII e VIIIbis).
-©f_RS_220
-3)
-RS 220
-
-94
-
-Codice penale svizzero
-
-311.0
-
-Art. 326©f_NT_94_1)
+Art. 326©f_NT_94_2)
 Chi ha agito in qualità
 di organo di una persona giuridica o di membro di un tale organo,
 di collaboratore di una persona giuridica o di una società nella quale
@@ -5694,11 +5737,10 @@ nei confronti della persona giuridica o della società in questione.
 dell’articolo
 325bis
 
-Contravvenzioni
-alle disposizioni
-sulle ditte commerciali
+©f_RS_220
+©f_NT_94_
 
-Art. 326bis©f_INTROD2)
+Art. 326bis©f_INTROD3)
 1 Se una delle infrazioni previste nell’articolo 325bis è commessa nella gestione degli affari di una persona giuridica, di una società in nome collettivo
 o in accomandita o di una ditta individuale, o altrimenti nell’esercizio di
 incombenze d’affari o di servizio per terze persone, le disposizioni penali si
@@ -5710,38 +5752,25 @@ in accomandita, una ditta individuale o una comunità di persone senza
 personalità giuridica, il capoverso 2 si applica agli organi, ai membri
 degli organi, ai soci preposti alla gestione, alle persone effettivamente
 dirigenti o ai liquidatori colpevoli.
-Art. 326ter©f_IN_TO_3)
-Chiunque utilizza per un'azienda iscritta nel registro di commercio una
-denominazione non conforme a quella iscritta a registro e tale da indurre
-in errore,
-chiunque utilizza per un'azienda non iscritta nel registro di commercio
-una denominazione fallace,
-chiunque, senza autorizzazione, utilizza per un'azienda iscritta o non
-iscritta nel registro di commercio una denominazione nazionale, territoriale o regionale,
-chiunque suscita l'impressione che un'azienda straniera non iscritta nel
-registro di commercio abbia la sede o una succursale in Svizzera,
-
-©f_NT_94_
 
 1)
+2)
+
+RS 220
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1°
 gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 ©f_INTROD
-2)
+3)
 Introdotto dal n. II art. 4 della LF del 15 dic. 1989 che modifica il CO
 (locazione e affitto), in vigore dal 1° lug. 1990 (RS 220 in fine, disp. fin. tit. VIII e VIIIbis).
-©f_IN_TO_
-3)
-Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
-(RU 1994 2290 2308; FF 1991 II 797).
 
-95
-
-311.0
+96
 
 Codice penale svizzero
 
-è punito con l'arresto o con la multa.
+Contravvenzioni
+alle disposizioni
+sulle ditte commerciali
 
 False informazioni da parte di
 istituzioni di
@@ -5755,7 +5784,20 @@ e valori di bollo
 ufficiali senza
 fine di falsificazione
 
-Art. 326quater©f_IN_TO_1)
+311.0
+
+Art. 326ter©f_IN_TO_1)
+Chiunque utilizza per un'azienda iscritta nel registro di commercio una
+denominazione non conforme a quella iscritta a registro e tale da indurre
+in errore,
+chiunque utilizza per un'azienda non iscritta nel registro di commercio
+una denominazione fallace,
+chiunque, senza autorizzazione, utilizza per un'azienda iscritta o non
+iscritta nel registro di commercio una denominazione nazionale, territoriale o regionale,
+chiunque suscita l'impressione che un'azienda straniera non iscritta nel
+registro di commercio abbia la sede o una succursale in Svizzera,
+è punito con l'arresto o con la multa.
+Art. 326quater1)
 Chiunque, tenuto legalmente nella sua qualità di organo di un istituto di
 previdenza in favore del personale a informare i beneficiari e le autorità
 di sorveglianza, viola quest'obbligo o fornisce informazioni inveritiere,
@@ -5776,16 +5818,6 @@ chiunque importa, mette in vendita o in circolazione siffatte riproduzioni o imi
 2 ha agito per negligenza.
 3.nLe riproduzioni e le imitazioni, oppure le stampe che le contengono,
 sono confiscate.
-Art. 328
-1. Chiunque contraffà segni di valore postali svizzeri od esteri per
-metterli in circolazione come imitazioni, senza apporre a ciascuno di
-essi un contrassegno che indichi la contraffazione,
-
-Contraffazione
-di segni di
-valore postali
-senza fine di
-falsificazione
 
 ©f_IN_TO_
 
@@ -5797,15 +5829,15 @@ Introdotto dal n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1°
 gen. 1995 (RU 1994 2290 2308; FF 1991 II 797).
 
-96
-
-Codice penale svizzero
+97
 
 311.0
 
-chiunque importa, mette in vendita od in circolazione tali contraffazioni,
-è punito con l’arresto o con la multa.
-2.©f_NUOVO_1) Le contraffazioni sono confiscate.
+Contraffazione
+di segni di
+valore postali
+senza fine di
+falsificazione
 
 Violazione di
 segreti militari
@@ -5821,6 +5853,17 @@ militare
 Omessa notificazione del rinvenimento di
 cose smarrite
 
+©f_NUOVO_
+
+Codice penale svizzero
+
+Art. 328
+1. Chiunque contraffà segni di valore postali svizzeri od esteri per
+metterli in circolazione come imitazioni, senza apporre a ciascuno di
+essi un contrassegno che indichi la contraffazione,
+chiunque importa, mette in vendita od in circolazione tali contraffazioni,
+è punito con l’arresto o con la multa.
+2.©f_NUOVO_1) Le contraffazioni sono confiscate.
 Art. 329
 1. Chiunque indebitamente
 penetra in uno stabilimento od in altro luogo, il cui accesso è proibito
@@ -5841,24 +5884,6 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2 e
 dall’articolo 725 capoverso 1 del Codice civile©f_RS_2102) per una cosa
 che ha trovata o che è venuta in suo potere, è punito con la multa.
 
-Libro terzo:
-Dell’attuazione e dell’applicazione del Codice penale
-Titolo primo:
-Della relazione del presente Codice con altre leggi della
-Confederazione e con le leggi dei Cantoni
-
-Art. 333
-1 Le disposizioni generali del presente Codice si applicano ai reati
-previsti da altre leggi federali, in quanto queste non contengano disposizioni sulla materia.
-1. Leggi federali.
-2 Le disposizioni generali sui crimini e sui delitti si applicano ai reati, a cui
-Applicazione
-della parte gene- altre leggi federali comminano una pena privativa della libertà personale
-rale ad altre leggi
-federali
-
-©f_NUOVO_
-
 1)
 Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 1951 (RU 1951 1 16; FF 1949 613).
@@ -5866,12 +5891,25 @@ Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
 2)
 RS 210
 
-97
-
-311.0
+98
 
 Codice penale svizzero
 
+311.0
+
+Libro terzo:
+Dell’attuazione e dell’applicazione del Codice penale
+Titolo primo:
+Della relazione del presente Codice con altre leggi della
+Confederazione e con le leggi dei Cantoni
+Art. 333
+1 Le disposizioni generali del presente Codice si applicano ai reati
+previsti da altre leggi federali, in quanto queste non contengano disposizioni sulla materia.
+1. Leggi federali.
+2 Le disposizioni generali sui crimini e sui delitti si applicano ai reati, a cui
+Applicazione
+della parte generale ad altre leggi altre leggi federali comminano una pena privativa della libertà personale
+federali
 superiore ai tre mesi; negli altri casi si applicano le disposizioni generali sulle
 contravvenzioni sostituendo l’arresto alla detenzione.
 3 Le contravvenzioni previste da altre leggi federali sono punibili anche
@@ -5879,9 +5917,7 @@ quando sono dovute a negligenza, purché non risulti dalla disposizione
 applicabile che la contravvenzione è punita solo se è commessa
 intenzionalmente.
 4 La grazia è in tutti i casi regolata dalle disposizioni del presente Codice.
-Art. 334
-Se in una disposizione di diritto federale è fatto riferimento a norme
-abrogate dal presente Codice, il riferimento si applica alle corrispondenti disposizioni del Codice stesso.
+
 Riferimento a
 disposizioni
 abrogate
@@ -5891,6 +5927,9 @@ cantonali.
 Diritto penale di
 polizia, amministrativo e fiscale
 
+Art. 334
+Se in una disposizione di diritto federale è fatto riferimento a norme
+abrogate dal presente Codice, il riferimento si applica alle corrispondenti disposizioni del Codice stesso.
 Art. 335
 1. Ai Cantoni rimane riservata la legislazione sulle contravvenzioni di
 polizia, che non sono regolate dalla legislazione federale.
@@ -5907,26 +5946,21 @@ sentenze penali
 pronunciate
 prima dell’attuazione del Codice
 
-98
-
 Art. 336
 L’esecuzione di sentenze, che sono state pronunciate secondo leggi
 penali anteriori, soggiace alle seguenti restrizioni:
 a. se il presente Codice non punisce il fatto, per il quale è stata pronunciata la condanna, la pena non può più essere eseguita;
-b. nessuna condanna alla pena di morte può essere eseguita dopo
-l’attuazione del Codice; la pena di morte è convertita d’ufficio
-nella reclusione perpetua;
-c. se un detenuto, condannato prima dell’attuazione del presente
-Codice a pene privative della libertà personale in diversi Cantoni o
-da diversi tribunali dello stesso Cantone, deve ancora scontare, al
-momento dell’attuazione stessa, più di cinque anni delle pene
-inflitte, il Tribunale federale, a richiesta del condannato, fissa una
-pena unica in conformità all’articolo 68. Il Tribunale federale incarica un Cantone della esecuzione di questa pena ed impone secondo il suo libero apprezzamento ai Cantoni che ne rimangono
-esonerati, un contributo alle spese;
-d. se un detenuto che al momento dell’attuazione del presente Codice
-sconta la sua pena è riconosciuto colpevole di un altro crimine o
+
+99
+
+311.0
 
 Codice penale svizzero
+
+b.
+c.
+
+d.
 
 e.
 
@@ -5938,8 +5972,20 @@ Reati punibili
 a querela di
 parte
 
-311.0
+100
 
+nessuna condanna alla pena di morte può essere eseguita dopo
+l’attuazione del Codice; la pena di morte è convertita d’ufficio
+nella reclusione perpetua;
+se un detenuto, condannato prima dell’attuazione del presente
+Codice a pene privative della libertà personale in diversi Cantoni o
+da diversi tribunali dello stesso Cantone, deve ancora scontare, al
+momento dell’attuazione stessa, più di cinque anni delle pene
+inflitte, il Tribunale federale, a richiesta del condannato, fissa una
+pena unica in conformità all’articolo 68. Il Tribunale federale incarica un Cantone della esecuzione di questa pena ed impone secondo il suo libero apprezzamento ai Cantoni che ne rimangono
+esonerati, un contributo alle spese;
+se un detenuto che al momento dell’attuazione del presente Codice
+sconta la sua pena è riconosciuto colpevole di un altro crimine o
 delitto punibile con pena privativa della libertà personale e
 commesso prima dell’attuazione stessa, il giudice che pronuncia la
 condanna fissa una pena unica e computa il carcere scontato in base
@@ -5965,18 +6011,17 @@ commesso.
 2. Se il presente Codice richiede la querela per punire un reato che,
 secondo la legge anteriore era perseguibile d’ufficio, il termine per la
 presentazione della querela decorre dall’attuazione del Codice.
+
+Codice penale svizzero
+
+311.0
+
 Se il procedimento fosse già introdotto, esso non continuerà che a
 querela di parte.
 3. Se il presente Codice dispone che si deve perseguire d’ufficio un
 reato, il quale secondo la legge anteriore era punibile solo a querela di
 parte, il reato commesso prima dell’attuazione del Codice è punibile
 solo a querela di parte.
-
-99
-
-311.0
-
-Codice penale svizzero
 
 Titolo terzo:
 Della giurisdizione federale e della giurisdizione
@@ -5985,10 +6030,6 @@ cantonale
 1. Giurisdizione
 federale.
 Limiti
-
-Assise federali
-
-©f_NUOVO_
 
 Art. 340
 1.©f_NUOVO_1) Sono sottoposti alla giurisdizione federale:
@@ -6017,13 +6058,8 @@ a 331; i crimini e i delitti politici che sono causa o conseguenza di torbidi
 tali da rendere necessario un intervento federale armato.
 2. Sono riservate le disposizioni contenute in leggi federali speciali
 concernenti la competenza del Tribunale federale.
-Art. 341
-Il Tribunale federale giudica col concorso di giurati:
-a. i casi di alto tradimento contro la Confederazione (art. 265);
-b.©f_NUOVO_5)
-i casi di rivolta o di violenza contro le autorità
-federali;
-c. i crimini e i delitti previsti negli articoli 299 e 300;
+
+©f_NUOVO_
 
 1)
 Nuovo testo giusta il n. I della LF del 9 ott. 1981, in vigore dal 1° ott.
@@ -6038,32 +6074,36 @@ Agli art. 187 e 188 corrispondono ora gli art. 189 e 190.
 4)
 Agli art. 137, 139 a 141, 143 a 145 corrispondono ora gli art. 137 a
 141, 144 e 160. Gli art. 138 e 142 sono stati sostituiti dall'art. 172ter.
-©f_NUOVO_
-5)
-Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
-1951 (RU 1951 1 16; FF 1949 613).
 
-100
-
-Codice penale svizzero
-
-d.
-e.
+101
 
 311.0
 
-i crimini e i delitti politici che sono causa o conseguenza di torbidi
-tali da rendere necessario un intervento federale armato;
-i casi in cui un’autorità federale deferisce alle Assise federali i
-funzionari da essa nominati.
+Assise federali
 
+Codice penale svizzero
+
+Art. 341
+Il Tribunale federale giudica col concorso di giurati:
+a. i casi di alto tradimento contro la Confederazione (art. 265);
+b.©f_NUOVO_1)
+i casi di rivolta o di violenza contro le autorità
+federali;
+c. i crimini e i delitti previsti negli articoli 299 e 300;
+d. i crimini e i delitti politici che sono causa o conseguenza di torbidi
+tali da rendere necessario un intervento federale armato;
+e. i casi in cui un’autorità federale deferisce alle Assise federali i
+funzionari da essa nominati.
 Art. 342
 La Corte penale federale conosce delle cause penali che soggiacciono
 alla giurisdizione penale della Confederazione e non sono deferite dal
 presente Codice alle Assise federali.
+
 Corte penale
 federale
 
+Art. 343
+I reati previsti nel presente Codice che non soggiacciono alla giurisdizione federale sono perseguiti e giudicati dalle autorità cantonali secondo le disposizioni di procedura delle leggi cantonali.
 2. Giurisdizione
 cantonale
 
@@ -6071,8 +6111,8 @@ cantonale
 reati o di leggi
 penali
 
-Art. 343
-I reati previsti nel presente Codice che non soggiacciono alla giurisdizione federale sono perseguiti e giudicati dalle autorità cantonali secondo le disposizioni di procedura delle leggi cantonali.
+©f_NUOVO_
+
 Art. 344
 1. Se alcuno è accusato di più reati, di cui gli uni soggiacciono alla Corte
 penale federale, gli altri alla giurisdizione cantonale, il Consiglio
@@ -6089,6 +6129,16 @@ Ciò vale anche per il caso che il reato cada sotto la sanzione di più
 disposizioni penali, di cui le une devono essere applicate dalle Assise
 federali, le altre dalla Corte penale federale o dal giudice cantonale.
 
+1)
+Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
+1951 (RU 1951 1 16; FF 1949 613).
+
+102
+
+Codice penale svizzero
+
+311.0
+
 Titolo quarto:
 Delle autorità cantonali
 Della loro competenza per materia e per territorio
@@ -6096,24 +6146,6 @@ Dell’assistenza fra le autorità
 
 1. Competenza
 per materia
-
-Art. 345
-1. I Cantoni designano le autorità, a cui sono devoluti il procedimento
-ed il giudizio per i reati previsti nel presente Codice, che soggiacciono
-alla giurisdizione cantonale.
-Il giudizio sulle contravvenzioni può essere deferito ad una autorità
-amministrativa.
-2. I Cantoni designano le autorità competenti per eseguire le decisioni
-del giudice intese all’internamento, alla cura o al ricovero dei
-
-101
-
-311.0
-
-Codice penale svizzero
-
-delinquenti irresponsabili o di responsabilità scemata, ovvero per far
-cessare siffatte misure.
 
 2. Competenza
 per ragione di
@@ -6124,12 +6156,16 @@ del reato
 Foro in materia
 di stampa
 
-Foro per i reati
-commessi
-all’estero
-
-©f_NUOVO_
-
+Art. 345
+1. I Cantoni designano le autorità, a cui sono devoluti il procedimento
+ed il giudizio per i reati previsti nel presente Codice, che soggiacciono
+alla giurisdizione cantonale.
+Il giudizio sulle contravvenzioni può essere deferito ad una autorità
+amministrativa.
+2. I Cantoni designano le autorità competenti per eseguire le decisioni
+del giudice intese all’internamento, alla cura o al ricovero dei
+delinquenti irresponsabili o di responsabilità scemata, ovvero per far
+cessare siffatte misure.
 Art. 346©f_NUOVO_1)
 1 Per il procedimento ed il giudizio di un reato sono competenti le autorità del luogo in cui esso fu compiuto. Se nella Svizzera trovasi
 soltanto il luogo in cui si è verificato o doveva verificarsi l’evento, sono
@@ -6150,9 +6186,34 @@ del luogo in cui lo scritto fu stampato.
 in cui lo stampato venne diffuso. Se la diffusione è avvenuta in più
 luoghi, sono competenti le autorità del luogo in cui fu compiuto il primo
 atto d’istruzione.
+
+©f_NUOVO_
+
+1)
+Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
+1951 (RU 1951 1 16; FF 1949 613). Vedi anche RU 57 1408.
+
+103
+
+311.0
+
+Codice penale svizzero
+
 4 Se il colpevole non può essere tradotto davanti al tribunale di uno di
+
 questi luoghi, perché il Cantone della sua dimora ne rifiuta la consegna,
 sono competenti le autorità del luogo di dimora.
+
+Foro per i reati
+commessi
+all’estero
+
+Foro per i compartecipi
+
+Foro in caso
+di concorso
+di reati
+
 Art. 348
 1 Se il reato è stato commesso all’estero o se non si può determinare il
 luogo in cui fu commesso, sono competenti le autorità del luogo in cui
@@ -6164,36 +6225,6 @@ del luogo dove egli fu arrestato.
 sono competenti le autorità del Cantone che ha provocato la
 estradizione. In questo caso, il Governo cantonale designa l’autorità a
 cui spetta la competenza locale.
-
-1)
-Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
-1951 (RU 1951 1 16; FF 1949 613). Vedi anche RU 57 1408.
-
-102
-
-Codice penale svizzero
-
-Foro per i compartecipi
-
-Foro in caso
-di concorso
-di reati
-
-Contestazioni
-sul foro
-
-2a. Assistenza
-in materia di
-polizia.
-a. Sistema di
-ricerca informatizzato di polizia
-(RIPOL)
-
-©f_VEDI_A
-©f_INTRO_
-
-311.0
-
 Art. 349
 1 L’autorità competente per il procedimento e il giudizio contro l’autore
 principale è competente anche per il procedimento e il giudizio contro
@@ -6213,7 +6244,30 @@ condannato, una pena unica.
 Art. 351
 Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il Tribunale federale designa il Cantone cui spetta il diritto e il
 dovere di perseguire e di giudicare.©f_VEDI_A1)
-Art. 351bis©f_INTRO_2)
+
+Contestazioni
+sul foro
+
+©f_VEDI_A
+
+104
+
+1)
+
+Vedi atresì l’art. 264 PP (RS 312.0).
+
+Codice penale svizzero
+
+2a. Assistenza
+in materia di
+polizia.
+a. Sistema di
+ricerca informatizzato di polizia
+(RIPOL)
+
+311.0
+
+Art. 351bis©f_INTRO_1)
 1 La Confederazione gestisce, insieme ai Cantoni, un sistema di ricerca
 informatizzato di persone e oggetti (RIPOL), allo scopo di assistere le
 autorità federali e cantonali nell’adempimento dei compiti legali
@@ -6224,30 +6278,13 @@ b. internamento di persone in caso di misure tutorie o di privazione
 della libertà a fini assistenziali;
 c. ricerca della dimora delle persone scomparse;
 d. controllo delle misure d’allontanamento nei confronti di stranieri
-ai sensi della legge federale del 26 marzo 1931©f_RS_1423)
+ai sensi della legge federale del 26 marzo 1931©f_RS_1422)
 concernente la dimora e il domicilio degli stranieri;
 e. comunicazione di disconoscimenti di licenze di condurre straniere;
 f. ricerca della dimora dei conducenti dei veicoli a motore senza
 protezione assicurativa;
 g. ricerca di veicoli e oggetti perduti o rubati.
-1)
-2)
-
-Vedi atresì l’art. 264 PP (RS 312.0).
-Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1988 1992; FF 1990 III 1001).
-©f_RS_142
-3)
-RS 142.20
-
-103
-
-311.0
-
-Codice penale svizzero
-
 2 Nell’ambito previsto dal capoverso 1, le autorità seguenti possono
-
 diffondere segnalazioni tramite il RIPOL:
 a. Ufficio federale di polizia;
 b. Ministero pubblico della Confederazione;
@@ -6268,19 +6305,45 @@ e. organi d’INTERPOL;
 f. uffici della circolazione stradale;
 g. autorità cantonali di polizia degli stranieri;
 h. altre autorità giudiziarie e amministrative.
+
+©f_INTRO_
+
+1)
+Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1988 1992; FF 1990 III 1001).
+©f_RS_142
+2)
+RS 142.20
+
+105
+
+311.0
+
+Codice penale svizzero
+
 4 Il Consiglio federale:
-a. disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, il genere dei dati raccolti e la durata di conservazione dei dati e la collaborazione con i Cantoni;
-b. designa le autorità che possono introdurre direttamente dati nel
-RIPOL, quelle che possono consultarlo direttamente e quelle cui i
-dati possono essere di caso in caso comunicati;
-c. disciplina i diritti procedurali delle persone interessate, in particolare la consultazione dei dati nonché la loro rettifica, archiviazione
-e distruzione.
+
+a.
+b.
+c.
 
 b. Collaborazione con
 INTERPOL.
 Competenza
 
+Compiti
+
+Protezione
+dei dati
+
 ©f_INTRO_
+
+disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, il genere dei dati raccolti e la durata di conservazione dei dati e la collaborazione con i Cantoni;
+designa le autorità che possono introdurre direttamente dati nel
+RIPOL, quelle che possono consultarlo direttamente e quelle cui i
+dati possono essere di caso in caso comunicati;
+disciplina i diritti procedurali delle persone interessate, in particolare la consultazione dei dati nonché la loro rettifica, archiviazione
+e distruzione.
 
 Art. 351ter©f_INTRO_1)
 1 L’Ufficio federale di polizia©f_TESTO_2) assume i compiti di ufficio
@@ -6290,26 +6353,6 @@ internazionale di polizia criminale (INTERPOL).
 federali e cantonali preposte al perseguimento penale, da un canto, e gli
 uffici centrali nazionali di altri Stati e il Segretariato generale di
 INTERPOL.
-
-1)
-Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1988 1992; FF 1990 III 1001).
-©f_TESTO_
-2)
-Testo rettificato dalla Commissione di redazione dell’Assemblea
-federale (art. 33 LRC).
-
-104
-
-Codice penale svizzero
-
-Compiti
-
-Protezione
-dei dati
-
-311.0
-
 Art. 351quater1)
 1 L’Ufficio federale di polizia2) trasmette le informazioni di polizia
 criminale destinate al perseguimento di reati e all’esecuzione di pene e
@@ -6319,64 +6362,65 @@ circostanze concrete, si può prevedere con grande probabilità che sarà
 commesso un crimine o un delitto.
 3 Esso può trasmettere informazioni destinate alla ricerca di persone
 scomparse o all’identificazione di sconosciuti.
-4 Onde prevenire o chiarire reati l’Ufficio federale di polizia©f_TESTO_1)
-può ricevere informazioni da privati o fornire informazioni a privati, se
-ciò è nell’interesse dell’interessato, se questi ha dato il suo consenso o
-se le circostanze permettono di presumerlo.
-Art. 351quinquies©f_INTRO_2)
+4 Onde prevenire o chiarire reati l’Ufficio federale di polizia2) può
+ricevere informazioni da privati o fornire informazioni a privati, se ciò
+è nell’interesse dell’interessato, se questi ha dato il suo consenso o se le
+circostanze permettono di presumerlo.
+Art. 351quinquies1)
 1 Lo scambio di informazioni di polizia criminale è retto dai principi
 della legge federale del 20 marzo 1981©f_RS_3513) sull’assistenza
 internazionale in materia penale nonché dagli statuti e regolamenti
 d’INTERPOL dichiarati applicabili dal Consiglio federale.
-2 La legge federale del 19 giugno 1992©f_RS_2354) sulla protezione dei
+
+1)
+Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1988 1992; FF 1990 III 1001).
+©f_TESTO_
+2)
+Testo rettificato dalla Commissione di redazione dell’Assemblea
+federale (art. 33 LRC).
+©f_RS_351
+3)
+RS 351.1
+
+106
+
+Codice penale svizzero
+
+311.0
+
+2 La legge federale del 19 giugno 1992©f_RS_2351) sulla protezione dei
+
 dati regge lo scambio d’informazioni destinate alla ricerca di persone
 scomparse e all’identificazione di sconosciuti e per scopi
 amministrativi.
-3 L’Ufficio federale di polizia1) può trasmettere informazioni direttamente agli uffici centrali nazionali di altri Stati, se lo Stato destinatario
-soggiace alle prescrizioni d’INTERPOL in materia di protezione dei
-dati.
-Art. 351sexies2)
+3 L’Ufficio federale di polizia©f_TESTO_2) può trasmettere informazioni
+direttamente agli uffici centrali nazionali di altri Stati, se lo Stato
+destinatario soggiace alle prescrizioni d’INTERPOL in materia di
+protezione dei dati.
+Art. 351sexies©f_INTRO_3)
 La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
-
 Aiuti finanziari
 e indennità
 
 c. Collaborazione a scopo
 d’identificazione
 di persone
+
+3. Assistenza
+fra le autorità.
+Obbligo dei
+Cantoni
+
+©f_RS_235
 ©f_TESTO_
 
-Art. 351septies2)
+Art. 351septies3)
 1 L’Ufficio centrale svizzero di polizia registra e memorizza i dati segnaletici rilevati e trasmessigli da autorità cantonali, federali o straniere
 nel quadro di perseguimenti penali o nello svolgimento di altri compiti
 legali. Esso confronta tra loro tali dati, allo scopo di identificare una
 persona ricercata o sconosciuta.
-1)
-
-federale (art. 33 LRC).
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea
-
-©f_INTRO_
-
-2)
-Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1988 1992; FF 1990 III 1001).
-©f_RS_351
-3)
-RS 351.1
-©f_RS_235
-4)
-RS 235.1
-
-105
-
-311.0
-
-Codice penale svizzero
-
 2 Esso comunica il risultato di tali lavori all’autorità richiedente, alle
-
 autorità preposte al perseguimento penale che svolgono un’inchiesta
 contro la stessa persona nonché alle altre autorità che devono conoscere
 l’identità di questa persona per lo svolgimento dei loro compiti legali.
@@ -6385,20 +6429,6 @@ a. disciplina le modalità, segnatamente la responsabilità del trattamento dei 
 procedurali nonché la durata di conservazione dei dati e la collaborazione con i Cantoni;
 b. designa le autorità competenti per la consultazione, la rettifica e la
 distruzione dei dati.
-
-3. Assistenza
-fra le autorità.
-Obbligo dei
-Cantoni
-
-Procedura
-
-Gratuità
-
-©f_RS_312
-
-106
-
 Art. 352
 1 Nelle cause penali in cui è applicabile il presente Codice o altra legge
 federale, la Confederazione e i Cantoni, come pure i Cantoni tra di loro,
@@ -6406,11 +6436,44 @@ sono obbligati a prestarsi assistenza. In modo particolare, gli ordini
 d’arresto e di comparizione forzata devono, in queste cause, essere
 eseguiti in tutta la Svizzera.
 2 Un Cantone può rifiutare ad un altro Cantone la consegna di un imputato o di un condannato solo quando la causa si riferisca ad un crimine
+
+1)
+2)
+
+federale (art. 33 LRC).
+
+RS 235.1
+Testo rettificato dalla Commissione di redazione dell’Assemblea
+
+©f_INTRO_
+
+3)
+Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1988 1992; FF 1990 III 1001).
+
+107
+
+311.0
+
+Codice penale svizzero
+
 o ad un delitto politico o di stampa. Se ne rifiuta la consegna, il Cantone
 è obbligato ad assumere esso stesso l’incarico del giudizio.
 3 In caso di consegna di un imputato, questi non può dal Cantone richiedente essere perseguito né per un crimine o delitto politico o di
 stampa, né per una contravvenzione di diritto cantonale, salvo che la
 consegna sia stata concessa per uno di questi reati.
+
+Procedura
+
+Gratuità
+
+Atti procedurali
+in altri Cantoni
+
+©f_RS_312
+
+108
+
 Art. 353
 1 Le relazioni in materia d’assistenza hanno luogo direttamente fra
 autorità ed autorità.
@@ -6423,25 +6486,8 @@ Art. 354
 deve rimborsare le spese per perizie scientifiche o tecniche.
 2 È riservato l’articolo 27 capoverso 1 della legge federale del 15 giugno
 1934©f_RS_3121) sulla procedura penale.
-1)
-
-RS 312.0. Ora: art. 27bis.
-
-Codice penale svizzero
-
-311.0
-
 3 La parte alla quale sono addossate le spese deve, nella stessa misura,
-
 sopportare le spese d’assistenza, comprese quelle che il Cantone richiedente non è obbligato a rifondere.
-
-Atti procedurali
-in altri Cantoni
-
-Inseguimento
-
-Contestazioni
-
 Art. 355
 1 Un’autorità d’istruzione od un tribunale non può eseguire atti procedurali
 sul territorio di un altro Cantone senza il consenso dell’autorità competente
@@ -6454,13 +6500,26 @@ mezzo della posta. I testimoni possono chiedere una congrua anticipazione delle 
 4 I testimoni e i periti citati in un altro Cantone sono obbligati a comparire.
 5 Decreti e sentenze come anche ordini e mandati penali possono essere
 notificati alle persone residenti in un altro Cantone conformemente alle
+1)
+
+RS 312.0. Ora: art. 27bis.
+
+311.0
+
+Codice penale svizzero
+
 prescrizioni in materia di atti giudiziali stabilite nella legislazione
 federale sul servizio delle poste, anche se una esplicita dichiarazione
 d’accettazione da parte dell’imputato è richiesta per chiudere il
 procedimento penale senza interrogatorio dell’imputato ovvero senza il
 giudizio di un tribunale. La sottoscrizione dell’attestazione di ricevuta
 da rimandare al mittente non equivale a dichiarazione d’accettazione da
-parte del destinatario.©f_INTROD2)
+parte del destinatario.©f_INTROD1)
+
+Inseguimento
+
+Contestazioni
+
 Art. 356
 1 Gli agenti della polizia hanno diritto in casi urgenti di inseguire e di arrestare
 sul territorio di un altro Cantone un imputato od un condannato.
@@ -6474,26 +6533,14 @@ circa l’assistenza sono decise dal Tribunale federale. Finché la decisione
 non sia emanata, devono essere mantenute le misure di sicurezza
 ordinate.
 
-©f_INTROD
-
-2)
-Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 777 808; FF 1965 I 474).
-
-107
-
-311.0
-
-Codice penale svizzero
-
-Art. 358©f_NUOVO_1)
+Art. 358©f_NUOVO_2)
 L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3
 sono stati fabbricati all’estero o importati, ne informa immediatamente
 l’ufficio centrale per la repressione della pornografia, istituito presso il
 Avviso in caso di Ministero pubblico della Confederazione.
 pornografia
 
-Titolo quartobis:©f_INTROD2)
+Titolo quartobis:©f_INTROD3)
 Dell’avviso concernente i reati commessi contro minorenni
 Art. 358bis
 Se nell’ambito di un procedimento inerente a un reato commesso contro un
@@ -6501,10 +6548,36 @@ minorenne l’autorità competente accerta che sono necessari ulteriori provvedi
 Obbligo d’avviso
 
 Art. 358ter
+©f_INTROD
+
+1)
+
+Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
+
+(RU
+1971 777 808; FF 1965 I 474).
+Diritto
+d’avviso
+©f_NUOVO_
+2)
+Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1°
+
+ott. 1992 (Ru 1992 1670 1677; FF 1985 II 901).
+3)
+Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2449 2456; FF 1985 II 901).
+
+©f_INTROD
+
+109
+
+311.0
+
+Codice penale svizzero
+
 Se è stato commesso un reato contro un minorenne, le persone tenute al
 segreto d’ufficio o professionale (art. 320 e 321) hanno il diritto,
 nell’interesse del minorenne, di avvisarne le autorità di tutela.
-Diritto d’avviso
 
 Titolo quinto: Del casellario giudiziale
 
@@ -6512,6 +6585,13 @@ Autorità
 
 Iscrizioni
 
+Misure e pene
+per adolescenti
+
+Comunicazione
+dei fatti che
+devono essere
+iscritti
 ©f_NUOVO_
 
 Art. 359
@@ -6529,33 +6609,7 @@ c. le comunicazioni provenienti dall’estero circa condanne pronunciate all’e
 presente Codice;
 d. la menzione che una condanna è stata pronunciata col beneficio
 della sospensione condizionale della pena;
-
-1)
-Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1°
-ott. 1992 (Ru 1992 1670 1677; FF 1985 II 901).
-©f_INTROD
-2)
-Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2449 2456; FF 1985 II 901).
-
-108
-
-Codice penale svizzero
-
-e.
-
-Misure e pene
-per adolescenti
-
-Comunicazione
-dei fatti che
-devono essere
-iscritti
-
-311.0
-
-i fatti che rendono necessaria la modificazione di iscrizioni esistenti.
-
+e. i fatti che rendono necessaria la modificazione di iscrizioni esistenti.
 Art. 361©f_NUOVO_1)
 Nel casellario giudiziale devono pure essere iscritte le misure ordinate
 e le pene pronunciate contro adolescenti che hanno commesso
@@ -6567,7 +6621,17 @@ Art. 362
 2 L’Ufficio iscrive nel casellario centrale tali fatti e li comunica al
 Cantone o allo Stato di attinenza del condannato.
 
-Art. 363©f_NUOVO_2)
+1)
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
+lug. 1971 (RU 1971 777 808; FF 1965 I 474).
+
+110
+
+Codice penale svizzero
+
+311.0
+
+Art. 363©f_NUOVO_1)
 1 Ad ogni autorità, giudiziaria od altra, della Confederazione, dei
 Cantoni o dei Comuni deve, a richiesta, essere rilasciato un estratto
 ufficiale del casellario.
@@ -6585,37 +6649,14 @@ persona, sulla quale si domanda l’informazione, è imputata nel processo
 o deve subire una pena o se una procedura di riabilitazione o di cancellazione è in corso. Un'iscrizione cancellata va parimente comunicata alle
 autorità amministrative competenti per il rilascio e la revoca della
 licenza di condurre conformemente agli articoli 14 e 16 della legge
-federale del 19 dicembre 1958©f_RS_7411) sulla circolazione
-stradale.©f_NUOVO_2)
-
-©f_NUOVO_
-
-1)
-Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
-lug. 1971 (RU 1971 777 808; FF 1965 I 474).
-©f_NUOVO_
-2)
-Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
-1951 (RU 1951 1 16; FF 1949 613).
-©f_RS_741
-1)
-RS 741.01
-©f_NUOVO_
-2)
-Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
-lug. 1971 (RU 1971 777 808; FF 1965 I 474).
-
-109
-
-311.0
+federale del 19 dicembre 1958©f_RS_7412) sulla circolazione
+stradale.©f_NUOVO_3)
 
 Comunicazione
 di inchieste
 penali in corso
 
-Codice penale svizzero
-
-Art. 363bis©f_INTRO_3)
+Art. 363bis©f_INTRO_4)
 1 L’Ufficio centrale svizzero di polizia memorizza per la durata di due
 anni le domande d’estratti del casellario giudiziale inoltrate dalle autorità giudiziarie penali federali e cantonali. Esso rileva:
 a. l’autorità richiedente;
@@ -6631,54 +6672,66 @@ polizia i proscioglimenti e le decisioni di non doversi procedere, in
 merito ai quali era stata inoltrata domanda d’estratto del casellario
 giudiziale giusta il capoverso 1. L’Ufficio centrale svizzero di polizia
 distrugge quindi i dati registrati giusta il capoverso 1.
+
+©f_NUOVO_
+
+1)
+Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen.
+1951 (RU 1951 1 16; FF 1949 613).
+©f_RS_741
+2)
+RS 741.01
+©f_NUOVO_
+3)
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
+lug. 1971 (RU 1971 777 808; FF 1965 I 474).
+©f_INTRO_
+4)
+Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1988 1992; FF 1990 III 1001).
+
+111
+
+311.0
+
+Codice penale svizzero
+
 4 Il Consiglio federale:
-a. disciplina le modalità, segnatamente la responsabilità in materia di
+
+a.
+b.
+
+disciplina le modalità, segnatamente la responsabilità in materia di
 trattamento dei dati, i diritti procedurali delle persone interessate e
 la collaborazione con i Cantoni;
-b. designa le autorità competenti per la consultazione, la rettifica e la
+designa le autorità competenti per la consultazione, la rettifica e la
 distruzione dei dati.
+
 Art. 364
 Il Consiglio federale emana mediante ordinanza le norme complementari sul casellario giudiziale. Esso ne determina i formulari.
-
 Norme esecutive
 
 Procedura delle
 autorità penali
 cantonali
 
-©f_INTRO_
-
-Titolo sesto: Della procedura
-Art. 365
-1 La procedura davanti alle autorità cantonali è fissata dai Cantoni.
-2 Sono riservate le disposizioni del presente Codice e quelle della legge
-federale del 15 giugno 1934©f_RS_3124) sulla procedura penale
-concernenti la procedura dei tribunali cantonali e il ricorso per
-cassazione contro sentenze pronunciate dai tribunali cantonali in
-applicazione di leggi penali federali.
-
-3)
-Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1988 1992; FF 1990 III 1001).
-©f_RS_312
-4)
-RS 312.0
-
-110
-
-Codice penale svizzero
-
 Immunità parlamentare.
 Procedimento
 penale contro
 membri delle autorità superiori
 
-311.0
-
+Titolo sesto: Della procedura
+Art. 365
+1 La procedura davanti alle autorità cantonali è fissata dai Cantoni.
+2 Sono riservate le disposizioni del presente Codice e quelle della legge
+federale del 15 giugno 1934©f_RS_3121) sulla procedura penale
+concernenti la procedura dei tribunali cantonali e il ricorso per
+cassazione contro sentenze pronunciate dai tribunali cantonali in
+applicazione di leggi penali federali.
 Art. 366
-1 Rimangono in vigore le disposizioni della legge federale del 9 dicembre 1850©f__CS_1_1) sulla responsabilità delle autorità e dei
+1 Rimangono in vigore le disposizioni della legge federale del 9 dicembre 1850©f__CS_1_2) sulla responsabilità delle autorità e dei
 funzionari della Confederazione e quelle della legge federale del 26
-marzo 1934©f_RS_1702) sulle garanzie politiche e di polizia in favore della
+marzo 1934©f_RS_1703) sulle garanzie politiche e di polizia in favore della
 Confederazione.
 2 I Cantoni conservano il diritto di emanare disposizioni:
 a. che tolgono o limitano la responsabilità penale dei membri delle
@@ -6688,19 +6741,37 @@ b. che subordinano il procedimento penale per crimini o delitti commessi nell’
 amministrative e giudiziarie superiori cantonali all’autorizzazione
 preliminare di una autorità non giudiziaria, e deferiscono in tali casi
 il giudizio ad una autorità speciale.
-
-Procedura per le
-contravvenzioni
-
 Art. 367
 Le contravvenzioni previste nel presente Codice od in altre leggi federali, se soggiacciono alla giurisdizione cantonale, sono perseguite e
+
+Procedura per le
+©f_RS_312
+contravvenzioni
+©f__CS_1_
+
+1)
+2)
+
+RS 312.0
+[CS 1 431. RS 170.32 art. 27 lett. a]. Ora: le disposizioni della LF del
+14 mar. 1958 sulla responsabilità (RS 170.32).
+©f_RS_170
+3)
+RS 170.21
+
+112
+
+Codice penale svizzero
+
+311.0
+
 giudicate secondo la procedura istituita dal Cantone per le contravvenzioni.
 
 Spese
 
-Art. 368©f_NUOVO_3)
+Art. 368©f_NUOVO_1)
 I Cantoni determinano, con riserva dei doveri di assistenza tra i parenti
-(art. 328 CC©f_RS_2104)), chi deve sopportare le spese di esecuzione delle
+(art. 328 CC©f_RS_2102)), chi deve sopportare le spese di esecuzione delle
 pene e delle misure, quando né il condannato, né, se è minorenne, i suoi
 genitori possono pagarle.
 
@@ -6710,52 +6781,24 @@ Art. 369
 I Cantoni designano le autorità competenti per il trattamento dei fanciulli e degli adolescenti.
 Autorità
 
-Art. 370©f_NUOVO_1)
-
-©f__CS_1_
-1)
-[CS 1 431. RS 170.32 art. 27 lett. a]. Ora: le disposizioni della LF del
-Cooperazione
-14 mar. 1958 sulla responsabilità (RS 170.32).
-privata
-©f_RS_170
-2)
-RS 170.21
-©f_NUOVO_
-3)
-Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
-
-lug. 1971 (RU 1971 777 808; FF 1965 I 474).
-4)
-RS 210
-1)
-Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
-gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
-
-©f_RS_210
-©f_NUOVO_
-
-111
-
-311.0
-
-Codice penale svizzero
-
+Art. 370©f_NUOVO_3)
 Per l’esecuzione dell’educazione vigilata e del patronato, possono essere
 chiamate a cooperare associazioni private e singole persone idonee.
+
+Cooperazione
+privata
+
+Art. 371
+1 La procedura da seguire in confronto dei fanciulli e degli adolescenti
+è fissata dai Cantoni.
+2 ...©f_ABROGA4)
 
 Procedura
 
 Competenza
 per luogo
 
-Spese
-
-Art. 371
-1 La procedura da seguire in confronto dei fanciulli e degli adolescenti
-è fissata dai Cantoni.
-2 ...©f_ABROGA2)
-Art. 3721)
+Art. 3723)
 1. Per il procedimento contro fanciulli ed adolescenti sono competenti le
 autorità del domicilio o, se il fanciullo o l’adolescente risiede permanentemente in altro luogo, le autorità del luogo di dimora. Le contravvenzioni sono
 perseguite nel luogo dove sono state commesse.
@@ -6767,52 +6810,48 @@ Consiglio federale.
 svizzera può prescindere dal procedimento penale, se l’autorità competente
 dello Stato in cui l’agente dimora permanentemente ha già avviato un
 procedimento per questo reato o si dichiara disposta ad avviarlo.
+
+©f_NUOVO_
+
+1)
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
+lug. 1971 (RU 1971 777 808; FF 1965 I 474).
+©f_RS_210
+2)
+RS 210
+©f_NUOVO_
+3)
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
+gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
+©f_ABROGA
+4)
+Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777 808, 1973
+1840; FF 1965 I 474).
+
+113
+
+311.0
+
+Codice penale svizzero
+
 L’autorità svizzera competente secondo il numero 1 può, a richiesta
 dell’autorità straniera, assumere parimente il giudizio di fanciulli e
 adolescenti che hanno commesso un reato all’estero, sempreché siano
 svizzeri o domiciliati in Svizzera o dimorino permanentemente in
 Svizzera. L’autorità svizzera applica esclusivamente il diritto svizzero.
-Art. 3731)
+
+Spese
+
+Art. 373©f_NUOVO_1)
 Riservati gli obblighi di assistenza tra i parenti, i Cantoni determinano
 chi deve sopportare le spese per le misure e le pene pronunciate contro
 fanciulli e adolescenti in quanto eccedano i mezzi di cui dispongono il
-figlio o i suoi genitori (art. 284 CC©f_RS_2103)).
+figlio o i suoi genitori (art. 284 CC©f_RS_2102)).
 
 Titolo ottavo: Dell’esecuzione delle pene. Del patronato
 
 1. In generale.
 Obbligo di eseguire le sentenze
-
-©f_ABROGA
-
-Art. 374
-1 I Cantoni eseguiscono le sentenze pronunciate dai loro tribunali penali
-in applicazione del presente Codice. Essi sono obbligati ad eseguire,
-mediante rifusione delle spese, le sentenze delle autorità penali della
-Confederazione.
-
-2)
-
-1840; FF 1965 I 474).
-
-©f_RS_210
-
-112
-
-3)
-
-Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777 808, 1973
-RS 210. Ora: art. 293.
-
-Codice penale svizzero
-
-311.0
-
-2 Sono
-
-parificate alle sentenze le decisioni in materia penale delle
-autorità di polizia o di altre autorità competenti ed i decreti delle autorità
-di accusa.
 
 Computo del
 carcere preventivo
@@ -6820,29 +6859,69 @@ carcere preventivo
 2. Peculio.
 Norma
 
-Impiego durante
-la privazione
-della libertà
-
-Impiego dopo
-la liberazione
-
+Art. 374
+1 I Cantoni eseguiscono le sentenze pronunciate dai loro tribunali penali
+in applicazione del presente Codice. Essi sono obbligati ad eseguire,
+mediante rifusione delle spese, le sentenze delle autorità penali della
+Confederazione.
+2 Sono parificate alle sentenze le decisioni in materia penale delle
+autorità di polizia o di altre autorità competenti ed i decreti delle autorità
+di accusa.
 Art. 375
 1 Nella pena privativa della libertà personale deve essere computato per
 intero il carcere che il condannato scontò dal momento in cui fu
 pronunciata la sentenza definitiva al momento in cui fu iniziata
 l’esecuzione della pena.
 2 Se il condannato ha interposto ricorso temerario, il carcere scontato in
-questo frattempo non è computato.©f_NUOVO_1)
-Art. 3761)
+questo frattempo non è computato.©f_NUOVO_3)
+Art. 3763)
 A tutte le persone, di buona condotta e di soddisfacente laboriosità,
 collocate in uno stabilimento in virtù del presente Codice, dev’essere
 assegnata una parte del guadagno, il cui importo sarà determinato dal
 Cantone.
 Art. 377
+
+©f_NUOVO_
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
+Impiego
+durante 1)
+la privazione
+gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
+della
+libertà
+©f_RS_210
+2)
+RS 210. Ora: art. 293.
+©f_NUOVO_
+3)
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
+
+lug. 1971 (RU 1971 777 808; FF 1965 I 474).
+
+114
+
+Codice penale svizzero
+
+311.0
+
 1 Durante la privazione della libertà, il peculio è accreditato al detenuto.
-2 Il regolamento dello stabilimento determina se e in quale misura possono, durante la privazione della libertà, essere fatti dei prelevamenti sul
+2 Il regolamento dello stabilimento determina se e in quale misura pos-
+
+sono, durante la privazione della libertà, essere fatti dei prelevamenti sul
 peculio in favore del detenuto o della sua famiglia.
+
+Impiego dopo
+la liberazione
+
+3. Patronato
+
+4. Multe.
+Spese. Confisca.
+Devoluzioni allo
+Stato.
+Risarcimento dei
+danni. Esecuzione
+
 Art. 378
 1 Al momento della liberazione, la direzione dello stabilimento dispone,
 secondo il suo libero apprezzamento, se il peculio deve essere in tutto
@@ -6852,30 +6931,6 @@ all’autorità tutoria o all’autorità d’assistenza pubblica perché sia ad
 possono essere né oppignorate, né sequestrate, né comprese in una
 massa di fallimento. È nulla ogni cessione o costituzione in pegno del
 credito dipendente dal peculio.
-
-©f_NUOVO_
-
-1)
-Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
-lug. 1971 (RU 1971 777 808; FF 1965 I 474).
-
-113
-
-311.0
-
-3. Patronato
-
-4. Multe.
-Spese. Confisca.
-Devoluzioni
-allo Stato. Risarcimento dei
-danni. Esecuzione
-
-Disposizione
-del ricavo
-
-Codice penale svizzero
-
 Art. 379©f_NUOVO_1)
 1. I Cantoni devono organizzare il patronato per i casi previsti dalla
 legge. Essi possono incaricare del patronato anche associazioni private
@@ -6900,6 +6955,26 @@ od altri profitti allo Stato e il risarcimento dei danni.
 2 Sono parificate alle sentenze le decisioni in materia penale delle
 autorità di polizia o di altre autorità competenti ed i decreti delle autorità
 di accusa.
+
+©f_NUOVO_
+
+1)
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
+lug. 1971 (RU 1971 777 808; FF 1965 I 474).
+©f_COMMA_
+2)
+Comma introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1°
+gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
+
+115
+
+311.0
+
+Disposizione
+del ricavo
+
+Codice penale svizzero
+
 Art. 381
 1 I Cantoni dispongono circa il ricavo delle multe, le confische e le devoluzioni allo Stato che sono pronunciate in applicazione del presente Codice.
 2 Nelle cause giudicate dalle Assise federali o dalla Corte penale
@@ -6910,25 +6985,6 @@ Titolo nono: Degli stabilimenti
 1. Stabilimenti.
 Obbligo dei
 Cantoni di istituirli
-©f_NUOVO_
-
-Art. 3821)
-1 I Cantoni devono provvedere affinché siano disponibili gli stabilimenti
-corrispondenti alle norme del presente Codice.
-2 I Cantoni possono conchiudere intese per l’istituzione in comune di
-questi stabilimenti.
-
-1)
-Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
-lug. 1971 (RU 1971 777 808; FF 1965 I 474).
-©f_COMMA_
-2)
-Comma introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1°
-gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
-
-114
-
-Codice penale svizzero
 
 Obblighi dei
 Cantoni per
@@ -6937,8 +6993,11 @@ l’esercizio
 Stabilimenti
 privati
 
-311.0
-
+Art. 382©f_NUOVO_1)
+1 I Cantoni devono provvedere affinché siano disponibili gli stabilimenti
+corrispondenti alle norme del presente Codice.
+2 I Cantoni possono conchiudere intese per l’istituzione in comune di
+questi stabilimenti.
 Art. 383
 1 I Cantoni devono provvedere che i regolamenti e l’esercizio degli
 stabilimenti siano conformi alle norme del presente Codice. Devono
@@ -6947,7 +7006,7 @@ possano farvi un tirocinio.
 2 Essi possono conchiudere intese per l’esercizio in comune di questi
 stabilimenti; possono anche assicurarsi il diritto di usare stabilimenti
 d’altri Cantoni.
-Art. 384©f_NUOVO_1)
+Art. 3841)
 I Cantoni possono conchiudere intese con stabilimenti privati, purché
 quest’ultimi adempiano alle condizioni richieste dal presente Codice
 circa il collocamento in asili per alcolizzati, in altre case di salute e di
@@ -6955,54 +7014,47 @@ custodia, in stabilimenti aperti per internati, in case per l’affidamento
 transitorio dei detenuti liberati condizionalmente o prossimi alla liberazione, in case di educazione per fanciulli e per adolescenti, in centri di
 osservazione, in case di educazione per adolescenti particolarmente
 difficili e in case di educazione al lavoro per le donne.
-Art. 385©f_NUOVO_2)
+Art. 385©f_NUOVO_1)
 I Cantoni devono provvedere affinché siano disponibili locali o stabilimenti adatti alla carcerazione degli adolescenti (art. 95).
 
 2. Locali e
 stabilimenti
 per la carcerazione di
 adolescenti
-3. 4.
-
-5. Vigilanza
-cantonale
-
-Art. 386 a 390©f_ABROGA3)
-Art. 3912)
-I Cantoni sottopongono ad una adeguata vigilanza, segnatamente anche
-medica, l’esecuzione di misure di educazione e di sicurezza in
-stabilimenti privati nonché l’educazione vigilata e l’affidamento a una
-famiglia (art. 84 e 91).
-Art. 392
-Il Consiglio federale vigila all’osservanza delle disposizioni del presente Codice, nonché delle leggi e dei regolamenti destinati ad assicurarne l’applicazione (art. 102 n. 2 Cost.©f_RS_1014)).
-
-6. Vigilanza
-superiore
-della Confederazione
 ©f_NUOVO_
 
 1)
 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
 lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 ©f_NUOVO_
-2)
+1)
 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
 gen. 1974 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
-©f_ABROGA
-3)
-Abrogati dall’art. 7 cpv. 2 della LF del 6 ott. 1966 sui sussidi federali
-agli stabilimenti penitenziari e alle case di educazione [RU 1967 32].
-©f_RS_101
-4)
-RS 101
 
-115
-
-311.0
+116
 
 Codice penale svizzero
 
-Art. 393©f_ABROGA1)
+311.0
+
+Art. 386 a 390©f_ABROGA2)
+3. 4.
+
+5. Vigilanza
+cantonale
+
+Art. 3911)
+I Cantoni sottopongono ad una adeguata vigilanza, segnatamente anche
+medica, l’esecuzione di misure di educazione e di sicurezza in
+stabilimenti privati nonché l’educazione vigilata e l’affidamento a una
+famiglia (art. 84 e 91).
+Art. 392
+Il Consiglio federale vigila all’osservanza delle disposizioni del presente Codice, nonché delle leggi e dei regolamenti destinati ad assicurarne l’applicazione (art. 102 n. 2 Cost.©f_RS_1013)).
+
+6. Vigilanza
+superiore
+della Confederazione
+
 7. Disposizioni
 transitorie
 
@@ -7012,7 +7064,7 @@ Competenza
 Domanda
 di grazia
 
-Effetti
+Art. 393©f_ABROGA4)
 
 Titolo decimo: Della grazia. Della revisione
 Art. 394
@@ -7033,31 +7085,38 @@ promuovere d’ufficio la procedura per la grazia.
 3 L’autorità che pronuncia sulla grazia può decidere che una domanda
 respinta non deve essere ripresentata prima che sia trascorso un termine
 determinato.
-Art. 396
-1 Per effetto della grazia tutte le pene pronunciate con sentenza definitiva possono essere condonate totalmente o parzialmente oppure commutate in pene meno gravi.
-2 Il decreto di grazia ne determina i limiti.
+
+©f_ABROGA
+
+2)
+Abrogati dall’art. 7 cpv. 2 della LF del 6 ott. 1966 sui sussidi federali
+agli stabilimenti penitenziari e alle case di educazione [RU 1967 32].
+©f_RS_101
+3)
+RS 101
+©f_ABROGA
+4)
+Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777; FF 1965
+I 474).
+
+117
+
+311.0
+
+Effetti
 
 2. Revisione
 
+Codice penale svizzero
+
+Art. 396
+1 Per effetto della grazia tutte le pene pronunciate con sentenza definitiva possono essere condonate totalmente o parzialmente oppure commutate in pene meno gravi.
+2 Il decreto di grazia ne determina i limiti.
 Art. 397
 I Cantoni devono prevedere la revisione del processo a favore del
 condannato contro sentenze pronunciate in applicazione del presente
 Codice o di altre leggi federali, quando esistano fatti o mezzi di prova
 rilevanti che non erano noti al tribunale nel primo processo.
-
-©f_ABROGA
-
-1)
-
-I 474).
-
-116
-
-Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777; FF 1965
-
-Codice penale svizzero
-
-311.0
 
 Titolo undecimo: Disposizioni completive e finali©f_NUOVO_1)
 
@@ -7065,6 +7124,8 @@ Competenza
 del Consiglio
 federale a
 emanare disposizioni completive
+
+©f_NUOVO_
 
 Art. 397bis©f_INTROD2)
 1 Il Consiglio federale, uditi i Cantoni, è autorizzato a emanare disposizioni completive circa:
@@ -7091,23 +7152,6 @@ i. il lavoro negli stabilimenti e il riposo notturno;
 k. l’abbigliamento e il vitto negli stabilimenti;
 l. le visite e la corrispondenza epistolare;
 m. la rimunerazione del lavoro e l’impiego del tempo libero.
-2 Il Consiglio federale, su proposta dell’autorità cantonale competente,
-può emanare disposizioni speciali circa la separazione degli stabilimenti
-per donne.
-3 Il Consiglio federale, su proposta dell’autorità cantonale competente,
-può emanare disposizioni speciali circa la separazione degli stabilimenti
-del Cantone del Ticino.
-4 Il Consiglio federale, nell’intento di promuovere l’evoluzione dei
-metodi impiegati nel campo dell’esecuzione delle pene e delle misure
-può, in via sperimentale, permettere per un tempo determinato forme
-d’esecuzione non previste dal presente Codice.
-Art. 398
-1 Con l’attuazione del presente Codice sono abrogate tutte le disposizioni delle leggi penali federali contrarie allo stesso.
-
-Abrogazione di
-©f_NUOVO_
-diritto
-federale
 
 1)
 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1°
@@ -7117,28 +7161,31 @@ lug. 1971 (RU 1971 777 808; FF 1965 I 474).
 Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
 
-117
-
-311.0
+118
 
 Codice penale svizzero
 
+311.0
+
+2 Il Consiglio federale, su proposta dell’autorità cantonale competente,
+
+può emanare disposizioni speciali circa la separazione degli stabilimenti
+per donne.
+3 Il Consiglio federale, su proposta dell’autorità cantonale competente,
+può emanare disposizioni speciali circa la separazione degli stabilimenti
+del Cantone del Ticino.
+4 Il Consiglio federale, nell’intento di promuovere l’evoluzione dei
+metodi impiegati nel campo dell’esecuzione delle pene e delle misure
+può, in via sperimentale, permettere per un tempo determinato forme
+d’esecuzione non previste dal presente Codice.
+
+Abrogazione di
+diritto federale
+
+Art. 398
+1 Con l’attuazione del presente Codice sono abrogate tutte le disposizioni delle leggi penali federali contrarie allo stesso.
 2 Sono in ispecie abrogati:
-
-a.
-
-b.
-
-c.
-d.
-e.
-f.
-g.
-h.
-
-©f__RU_II
-
-il Codice penale federale del 4 febbraio 1853©f__RU_II1); la legge
+a. il Codice penale federale del 4 febbraio 1853©f__RU_II1); la legge
 federale del 30 luglio 1859©f__RU_VI2) sugli arruolamenti e sull’entrata
 in servizio militare estero; il decreto federale del 5 giugno
 1902©f__RU_193) concernente la revisione dell’articolo 67 del Codice
@@ -7146,7 +7193,7 @@ penale federale; la legge federale del 30 marzo 1906©f__RU_224) che
 completa il Codice penale federale in quanto riguarda i delitti anarchici;
 la legge dell’8 ottobre 1936©f__RU_535) per reprimere fatti diretti a
 menomare l’indipendenza della Confederazione;
-la legge federale del 24 luglio 1852©f__RU_II6) sulla estradizione di
+b. la legge federale del 24 luglio 1852©f__RU_II6) sulla estradizione di
 delinquenti od imputati; la legge federale del 2 febbraio
 1872©f__RU_X_7) in complemento della legge d’estradizione; il
 concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai
@@ -7154,20 +7201,13 @@ connotati, processure, arresti ed estradizioni di delinquenti o
 accusati, alle spese che ne risultano, agli interrogatori ed alla
 avocazione di testimoni in affari criminali, ed alla restituzione
 degli effetti rubati;
-l’articolo 25 numero 3 della legge federale dell’11 aprile
-1889©f_RS_2818) sulla esecuzione e sul fallimento;
-la legge federale del 1° luglio 1922©f__RU_389) concernente la
+c. l’articolo 25 numero 3 della legge federale dell’11 aprile
+1889©f_RS_2811) sulla esecuzione e sul fallimento;
+d. la legge federale del 1° luglio 1922©f__RU_382) concernente la
 commutazione della multa in prigionia e tutte le disposizioni delle
 altre leggi federali concernenti la commutazione delle multe;
-gli articoli 55 a 59 della legge federale del 24 giugno 1902©f_RS_73410)
-concernente gli impianti elettrici a corrente forte e a corrente debole;
-gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della legge
-federale dell’8 dicembre 1905©f_RS_81711) sul commercio delle
-derrate alimentari e degli oggetti d’uso e consumo;
-gli articoli 30 a 32 della legge federale del 24 giugno
-1909©f__CS_1012) sui pesi e sulle misure;
-gli articoli 66 a 71 della legge federale del 7 aprile 1921©f__CS_6_13)
-sulla Banca Nazionale Svizzera;
+
+©f__RU_II
 
 1)
 [RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 7
@@ -7191,109 +7231,11 @@ sulla Banca Nazionale Svizzera;
 7)
 [RU X 672]
 ©f_RS_281
-8)
+1)
 RS 281.1
 ©f__RU_38
-9)
-[RU 38 527]
-©f_RS_734
-10)
-RS 734.0. Gli art. 55 a 57 hanno ora un nuovo testo.
-©f_RS_817
-11)
-RS 817.0
-©f__CS_10
-12)
-[CS 10 3. RU 1949 II 1564, 1958 613. RS 941.20 art. 28]. Nei testi
-ted. e franc., art. 30 e 32.
-©f__CS_6_
-13)
-[CS 6 77. RS 951.11 art. 70]
-
-118
-
-Codice penale svizzero
-
-311.0
-
-i.
-
-nell’articolo 38 capoverso 3 della legge federale del 14 ottobre
-1922©f__CS_7_14) sulla corrispondenza telegrafica e telefonica, le
-parole «e dei Cantoni»;
-k. nella legge federale del 2 ottobre 1924©f_RS_7831) sul servizio delle
-poste: l’articolo 56 capoverso 1; l’articolo 58 in quanto concerne i
-segni di valore postali; l’articolo 62 numero 1 capoverso 4;
-nell’articolo 63, le parole «e dei Cantoni»;
-l. la legge federale del 19 dicembre 1924©f__RU_412) concernente
-l’uso delittuoso di materie esplosive e di gas velenosi;
-m. la legge federale del 30 settembre 1925©f__RU_423) concernente la
-repressione della tratta delle donne e dei fanciulli e la repressione
-della circolazione e del traffico delle pubblicazioni oscene;
-n. gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno
-1931©f__CS_6_4) sulle monete;
-o. gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2©f_ORA_275),
-71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi 1, 2 e 4, 327 a
-330 e 335 a 338 della legge federale del 15 giugno 1934©f_RS_3126)
-sulla procedura penale;
-p. gli articoli 1 a 7 del decreto federale del 21 giugno 1935©f__RU_517)
-per garantire la sicurezza della Confederazione.
-
-Modificazione
-di disposizioni
-delle leggi
-federali
-
-Art. 399
-Con l’attuazione del presente Codice, le disposizioni qui appresso della
-legislazione federale sono modificate come segue:
-a. l’articolo 3 numero 15 della legge federale del 22 gennaio
-1892©f__CS_3_8) sull’estradizione agli Stati stranieri sarà del tenore
-seguente:
-...
-b. negli articoli 39, 40 e 41 della legge federale dell’8 dicembre
-1905©f_RS_8179) sul commercio delle derrate alimentari e degli
-oggetti d’uso e consumo, la pena privativa della libertà sarà la pena
-dell’arresto;
-c. l’articolo 11 ultimo capoverso della legge federale del 2 ottobre
-1924©f__CS_4_10) sui prodotti stupefacenti sarà del tenore seguente:
-...
-
-©f__CS_7_
-
-14)
-[CS 7 813; RU 1970 706 n. II 2, 1979 1170 n.V; RS 313.0 all. n. 18,
-784.40 art. 75 n. 1 lett. a e 2. RS 784.10 art. 62 n. 1]
-©f_RS_783
-1)
-RS 783.0. Ora, gli art. 58, 62 e 63 hanno un nuovo testo.
-©f__RU_41
 2)
-[RU 41 228]
-©f__RU_42
-3)
-[RU 42 9]
-©f__CS_6_
-4)
-[CS 6 53. RU 1953 213 art. 19]
-©f_ORA_27
-5)
-Ora: art. 27bis.
-©f_RS_312
-6)
-RS 312.0. Ora, gli art. 71 e 72 hanno un nuovo testo.
-©f__RU_51
-7)
-[RU 51 583. RS 173.110 art. 169]
-©f__CS_3_
-8)
-[CS 3 481. RS 351.1 art. 109 cpv. 1]
-©f_RS_817
-9)
-RS 817.0
-©f__CS_4_
-10)
-[CS 4 439. RS 812.121 art. 37 cpv. 2]
+[RU 38 527]
 
 119
 
@@ -7301,25 +7243,97 @@ RS 817.0
 
 Codice penale svizzero
 
-d.
+e.
 
+gli articoli 55 a 59 della legge federale del 24 giugno 1902©f_RS_7343)
+concernente gli impianti elettrici a corrente forte e a corrente debole;
+f. gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della legge
+federale dell’8 dicembre 1905©f_RU_8174) sul commercio delle
+derrate alimentari e degli oggetti d’uso e consumo;
+g. gli articoli 30 a 32 della legge federale del 24 giugno
+1909©f__CS_105) sui pesi e sulle misure;
+h. gli articoli 66 a 71 della legge federale del 7 aprile 1921©f__CS_6_6)
+sulla Banca Nazionale Svizzera;
+i. nell’articolo 38 capoverso 3 della legge federale del 14 ottobre
+1922©f__CS_7_7) sulla corrispondenza telegrafica e telefonica, le
+parole «e dei Cantoni»;
+k. nella legge federale del 2 ottobre 1924©f_RS_7838) sul servizio delle
+poste: l’articolo 56 capoverso 1; l’articolo 58 in quanto concerne i
+segni di valore postali; l’articolo 62 numero 1 capoverso 4;
+nell’articolo 63, le parole «e dei Cantoni»;
+l. la legge federale del 19 dicembre 1924©f__RU_419) concernente
+l’uso delittuoso di materie esplosive e di gas velenosi;
+m. la legge federale del 30 settembre 1925©f__RU_4210) concernente la
+repressione della tratta delle donne e dei fanciulli e la repressione
+della circolazione e del traffico delle pubblicazioni oscene;
+n. gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno
+1931©f__CS_6_11) sulle monete;
+o. gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso
+2©f_ORA_2712), 71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi
+1, 2 e 4, 327 a 330 e 335 a 338 della legge federale del 15 giugno
+1934©f_RS_31213) sulla procedura penale;
+p. gli articoli 1 a 7 del decreto federale del 21 giugno 1935©f__RU_511)
+per garantire la sicurezza della Confederazione.
+Art. 399
+Con l’attuazione del presente Codice, le disposizioni qui appresso della
+legislazione federale sono modificate come segue:
+Modificazione
+di disposizioni
+©f_RS_734
+delle
+leggi
+federali
+©f_RU_817
+
+3)
+4)
+
+RS 734.0. Gli art. 55 a 57 hanno ora un nuovo testo.
+[CS 4 463; RU 1979 1758, 1985 1992 n. I 1,1991 362 n. II 404. RS
+817.0 art. 58 let. a]Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari (RS 817.0).
+©f__CS_10
+5)
+[CS 10 3. RU 1949 II 1564, 1958 613. RS 941.20 art. 28]. Nei testi
+ted. e franc., art. 30 e 32.
+©f__CS_6_
+6)
+[CS 6 77. RS 951.11 art. 70]
+©f__CS_7_
+7)
+[CS 7 813; RU 1970 706 n. II 2, 1979 1170 n.V; RS 313.0 all. n. 18,
+784.40 art. 75 n. 1 lett. a e 2. RS 784.10 art. 62 n. 1]
+©f_RS_783
+8)
+RS 783.0. Ora, gli art. 58, 62 e 63 hanno un nuovo testo.
+©f__RU_41
+9)
+[RU 41 228]
+©f__RU_42
+10)
+[RU 42 9]
+©f__CS_6_
+11)
+[CS 6 53. RU 1953 213 art. 19]
+©f_ORA_27
+12)
+Ora: art. 27bis.
 ©f_RS_312
-©f_TESTO_
+13)
+RS 312.0. Ora, gli art. 71 e 72 hanno un nuovo testo.
+©f__RU_51
+1)
+[RU 51 583. RS 173.110 art. 169]
 
 120
 
-11)
-12)
-
-l’articolo 262 capoverso 3 della legge federale del 15 giugno
-1934©f_RS_31211) sulla procedura penale sarà del tenore seguente:
-...©f_TESTO_12)
-
-RS 312.0
-Testo inserito nella L menzionata.
-
 Codice penale svizzero
 
+a.
+
+b.
+
+c.
+d.
 e.
 
 Abrogazione di
@@ -7331,34 +7345,85 @@ protezione della
 sfera segreta
 personale
 
+©f__CS_3_
+©f_RU_817
+
 311.0
 
+l’articolo 3 numero 15 della legge federale del 22 gennaio
+1892©f__CS_3_2) sull’estradizione agli Stati stranieri sarà del tenore
+seguente:
+...
+negli articoli 39, 40 e 41 della legge federale dell’8 dicembre
+1905©f_RU_8173) sul commercio delle derrate alimentari e degli
+oggetti d’uso e consumo, la pena privativa della libertà sarà la pena
+dell’arresto;
+l’articolo 11 ultimo capoverso della legge federale del 2 ottobre
+1924©f__CS_4_4) sui prodotti stupefacenti sarà del tenore seguente:
+...
+l’articolo 262 capoverso 3 della legge federale del 15 giugno
+1934©f_RS_3125) sulla procedura penale sarà del tenore seguente:
+...©f_TESTO_6)
 l’articolo 263 capoverso 3 della legge federale del 15 giugno
-1934©f_RS_3121) sulla procedura penale sarà del tenore seguente:
-...©f_TESTO_2)
+19345) sulla procedura penale sarà del tenore seguente:
+...6)
 
 Art. 400
 1 Con l’attuazione del presente Codice sono abrogate le leggi penali dei
 Cantoni.
 2 Sono però riservate le disposizioni di diritto penale dei Cantoni sopra
 materie che il presente Codice ha espressamente riservate alla legislazione cantonale.
-Art. 400bis©f_INTROD3)
+Art. 400bis©f_INTROD7)
 1. Ciascun Cantone designa un’autorità giudiziaria unica per approvare
 le misure di sorveglianza di cui all’articolo 179octies.
 2. Nel triennio successivo all’entrata in vigore dell’articolo 179octies
-©f_QUESTO4), gli organi istruttori cantonali possono, fermi i presupposti
-dell’articolo 66 della legge federale sulla procedura penale1) , ordinare
+©f_QUESTO8), gli organi istruttori cantonali possono, fermi i presupposti
+dell’articolo 66 della legge federale sulla procedura penale5) , ordinare
 la sorveglianza ufficiale della corrispondenza postale, telefonica e
-telegrafica©f_ORA__D5) di determinate persone o avvalersi di apparecchi
+telegrafica©f_ORA__D1) di determinate persone o avvalersi di apparecchi
 tecnici di sorveglianza fintanto che il diritto cantonale non contenga un
 esplicito fondamento legale a tenore del presente Codice.
+
+2)
+3)
+
+[CS 3 481. RS 351.1 art. 109 cpv. 1]
+[CS 4 463; RU 1979 1758, 1985 1992 n. I 1,1991 362 n. II 404. RS
+817.0 art. 58 let. a]Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari (RS 817.0).
+©f__CS_4_
+4)
+[CS 4 439. RS 812.121 art. 37 cpv. 2]
+©f_RS_312
+5)
+RS 312.0
+©f_TESTO_
+6)
+Testo inserito nella L menzionata.
+©f_INTROD
+7)
+Introdotto dal n. VII della LF del 23 mar. 1979 sulla protezione della
+sfera segreta personale, in vigore dal 1° ott. 1979 (RU 1979 1170 1179; FF 1976 I 479, II
+1545).
+©f_QUESTO
+8)
+Questo articolo è entrato in vigore il 1° ott. 1979.
+©f_ORA__D
+1)
+Ora: della corrispondenza postale e delle telecomunicazioni.
+
+121
+
+311.0
+
+Codice penale svizzero
+
 Il direttore cantonale di polizia può ordinare tali misure anche al fine di
 impedire un reato che giustifichi l’intervento, qualora determinate circostanze
 facciano presumere che si stia preparando un reato di tal tipo.
 Funge d’autorità giudiziaria competente per l’approvazione il presidente della Camera d’accusa cantonale ovvero, se non vi è una speciale
 camera d’accusa, il presidente del tribunale supremo.
 La procedura è retta per analogia dagli articoli 66bis, 66ter e 66quater
-capoverso 1©f_ORA___6) della legge federale sulla procedura penale.
+capoverso 1©f_ORA___2) della legge federale sulla procedura penale.
 
 Attuazione del
 Codice
@@ -7367,48 +7432,18 @@ Art. 401
 1 Il presente Codice entra in vigore il 1° gennaio 1942.
 2 Prima del 31 dicembre 1940 i Cantoni devono sottoporre all’approvazione del Consiglio federale le necessarie leggi di applicazione. Se un
 Cantone lascia trascorrere invano questo termine, il Consiglio federale
-
-©f_RS_312
-©f_TESTO_
-©f_INTROD
-
-1)
-2)
-3)
-
-RS 312.0
-Testo inserito nella L menzionata.
-Introdotto dal n. VII della LF del 23 mar. 1979 sulla protezione della
-sfera segreta personale, in vigore dal 1° ott. 1979 (RU 1979 1170 1179; FF 1976 I 479, II
-1545).
-©f_QUESTO
-4)
-Questo articolo è entrato in vigore il 1° ott. 1979.
-©f_ORA__D
-5)
-Ora: della corrispondenza postale e delle telecomunicazioni.
-©f_ORA___
-6)
-Ora: «e 66quinquies».
-
-121
-
-311.0
-
-Codice penale svizzero
-
 emana provvisoriamente, invece del Cantone i regolamenti necessari e
 ne informa l’Assemblea federale.
 
 Disposizioni finali della modificazione del 18 marzo
-1971©f_LF_DEL1)
+1971©f_LF_DEL3)
 II
-La riforma degli stabilimenti, resa necessaria dalla presente legge1) ,
+La riforma degli stabilimenti, resa necessaria dalla presente legge3) ,
 deve essere eseguita dai Cantoni il più presto possibile, e in ogni caso
 entro dieci anni dall’entrata in vigore delle disposizioni modificate. Per
 gli istituti di cui all’articolo 93ter CP, il termine è di dodici anni al
 massimo. Il Consiglio federale prenderà le disposizioni necessarie per il
-periodo transitorio.©f_NUOVO_2)
+periodo transitorio.©f_NUOVO_4)
 III
 1. Il rapporto tra le nuove disposizioni e il diritto vigente si determina
 secondo le norme sancite negli articoli 336 lettera e, 337 e 338.
@@ -7417,36 +7452,50 @@ uno stabilimento chiuso d’educazione al lavoro.
 3. Gli effetti che la legislazione federale e cantonale connetteva finora
 alla privazione dei diritti civici non valgono in materia di ineleggibilità
 (art. 51).
-L’articolo 1 della legge federale del 29 aprile 1920©f_RS_2843) sugli
+
+©f_ORA___
+©f_LF_DEL
+
+2)
+3)
+
+Ora: «e 66quinquies».
+LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808;
+FF 1965 I 474) e, per gli art. 49 n. 4 cma 2, 82 a 99, 370, 372, 373, 379 n. 1 cma 2, 385 e 391,
+dal 1° gen. 1974 (RU 1973 1840).
+©f_NUOVO_
+4)
+Nuovo testo giusta il n. I del DF del 7 ott. 1983, in vigore fino al 31
+dic. 1985 (RU 1983 1346; FF 1983 III 309).
+
+122
+
+311.0
+
+Codice penale svizzero
+
+L’articolo 1 della legge federale del 29 aprile 1920©f_RU_2841) sugli
 effetti di diritto pubblico del pignoramento infruttuoso e del fallimento
 è modificato come segue:
-...©f_TESTO_4)
+...©f_TESTO_2)
 Gli effetti delle privazioni dei diritti civici pronunciate in sentenze
 anteriori cessano con l’entrata in vigore della presente legge in quanto
 non concernono l’eleggibilità a membro di un’autorità o a un pubblico
 ufficio.
 4. L’articolo 241 capoverso 1 della legge federale del 15 giugno
-1934©f_RS_3125) sulla procedura penale è modificato come segue:
-...4)
+1934©f_RS_3123) sulla procedura penale è modificato come segue:
+...2)
 
-©f_LF_DEL
+©f_RU_284
+©f_TESTO_
+©f_RS_312
 
 1)
-LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808;
-FF 1965 I 474) e, per gli art. 49 n. 4 cma 2, 82 a 99, 370, 372, 373, 379 n. 1 cma 2, 385 e 391,
-dal 1° gen. 1974 (RU 1973 1840).
-©f_NUOVO_
 2)
-Nuovo testo giusta il n. I del DF del 7 ott. 1983, in vigore fino al 31
-dic. 1985 (RU 1983 1346; FF 1983 III 309).
-©f_RS_284
 3)
-RS 284.1
-©f_TESTO_
-4)
+
+[CS 3 70, 1971 n. III 3, 1986 II 4. RU 1995 1227 all. n. 7]
 Testo inserito nella L menzionata.
-©f_RS_312
-5)
 RS 312.0
 
-122
+123
