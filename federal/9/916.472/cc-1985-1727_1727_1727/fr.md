@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20020101-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,20 @@ par l’Office vétérinaire fédéral
 916.472
 
 (OEVET)
-du 30 octobre 1985 (Etat le 4 septembre 2001)
+du 30 octobre 1985 (Etat le 18 juin 2002)
 
 Le Conseil fédéral suisse,
-vu l’art. 5 de la loi fédérale du 9 mars 19781 sur la protection des animaux;
+vu l’art. 5 de la loi fédérale du 9 mars 1978 sur la protection des animaux1;
 vu l’art. 45, al. 2 de la loi du 9 octobre 1992 sur les denrées alimentaires2;3
-vu l’art. 56 de la loi du 1er juillet 19664 sur les épizooties;
-vu l’art. 4 de la loi fédérale du 4 octobre 19745 instituant des mesures destinées
-à améliorer les finances fédérales,
+vu l’art. 56 de la loi du 1er juillet 1966 sur les épizooties4;
+vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
+à améliorer les finances fédérales5,
+vu l’art. 65, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques6,
+vu l’annexe 11 de l’Accord du 21 juin 1999 entre la Communauté européenne et la
+Confédération suisse relatif aux échanges de produits agricoles7,8
 arrête:
 
-Chapitre premier: Dispositions générales
+Chapitre 1: Dispositions générales
 Art. 1
 
 Champ d’application
@@ -34,24 +37,12 @@ Champ d’application
 1 La présente ordonnance fixe les émoluments des prestations de services, y compris
 
 des décisions, de l’Office vétérinaire fédéral (Office fédéral) dans les domaines régis
-par:6
+par:9
 a.
 
-La loi fédérale du 9 mars 19787 sur la protection des animaux;
+la loi fédérale du 9 mars 1978 sur la protection des animaux;
 
-b.8
-
-La loi du 9 octobre 19929 sur les denrées alimentaires;
-
-c.
-
-La loi du 1er juillet 196610 sur les épizooties;
-
-d.
-
-La convention du 3 mars 197311 sur le commerce international des espèces
-de faune et de flore sauvages menacées d’extinction (convention sur la conservation des espèces) et l’ordonnance du 19 août 198112 sur la conservation
-des espèces.
+b.10 la loi du 9 octobre 1992 sur les denrées alimentaires;
 
 RO 1985 1727
 1
@@ -66,21 +57,18 @@ RS 916.40
 5
 RS 611.010
 6
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 1er mars 1995 sur l’hygiène des
-viandes, en vigueur depuis le 1er juillet 1995 (RS 817.190).
+RS 812.21
 7
-RS 455
+RS 0.916.026.81; FF 1999 5540
 8
+Nouvelle teneur des 5e et 6e phrases selon le ch. I de l'O du 8 mars 2002, en vigueur
+depuis le 1er juin 2002 (RO 2002 1422).
+9
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 1er mars 1995 sur l’hygiène des
 viandes, en vigueur depuis le 1er juillet 1995 (RS 817.190).
-9
-RS 817.0
 10
-RS 916.40
-11
-RS 0.453
-12
-RS 453
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 1er mars 1995 sur l’hygiène des
+viandes, en vigueur depuis le 1er juillet 1995 (RS 817.190).
 
 1
 
@@ -88,21 +76,31 @@ RS 453
 
 Agriculture
 
+c.
+
+la loi du 1er juillet 1966 sur les épizooties;
+
+d.
+
+la convention du 3 mars 1973 sur le commerce international des espèces de
+faune et de flore sauvages menacées d’extinction11 (convention sur la conservation des espèces) et l’ordonnance du 19 août 1981 sur la conservation
+des espèces12.
+
 2 Les frais et indemnités perçus en procédure pénale administrative sont régis par
 
-l’ordonnance du 25 novembre 197413 sur les frais et indemnités en procédure pénale
-administrative.
+l’ordonnance du 25 novembre 1974 sur les frais et indemnités en procédure pénale
+administrative13.
 3 Les frais et indemnités perçus en procédure d’opposition en première instance et en
 
-procédure de recours sont régis par l’ordonnance du 10 septembre 196914 sur les
-frais et indemnités en procédure administrative.
+procédure de recours sont régis par l’ordonnance du 10 septembre 1969 sur les frais
+et indemnités en procédure administrative14.
 Art. 2
 
 Régime des émoluments
 
-1 Est tenu d’acquitter un émolument celui qui sollicite une prestation au sens de l’ar-
+1 Est tenu d’acquitter un émolument celui qui sollicite une prestation au sens de
 
-ticle premier.
+l’art. 1.
 2 Si l’émolument requis pour une prestation est à la charge de plusieurs personnes,
 
 celles-ci en répondent solidairement.
@@ -129,68 +127,70 @@ Un émolument d’écritures de 10 francs par page peut être perçu en plus.
 3 L’émolument selon le temps consacré est calculé d’après un salaire horaire de
 140 francs.15
 
-Art. 5
-
-Supplément d’émolument
-
-1 L’Office fédéral peut percevoir un supplément allant jusqu’à 50 % de l’émolument
-
-si:
-
+11
+12
 13
 14
 15
 
 2
 
-a.
-
-Sur demande, la prestation est effectuée d’urgence ou en dehors des heures
-normales de travail;
-
-b.
-
-La prestation requiert une somme de travail sortant de l’ordinaire ou présente des difficultés particulières;
-
-c.
-
-La prestation présente un intérêt financier particulier pour le requérant.
-
+RS 0.453
+RS 453
 RS 313.32
 RS 172.041.0
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 28 mars 2001 (RO 2001 1337).
 
 Emoluments perçus par l'Office vétérinaire fédéral
 
+Art. 5
+
 916.472
 
-2 Pour les visites vétérinaires à la frontière effectuées en dehors des heures d’ouverture des bureaux de douane prévues pour le dédouanement des marchandises commerciales, il est prélevé, à titre de supplément, en plus de l’émolument forfaitaire
+Supplément d’émolument
+
+1 L’Office fédéral peut percevoir un supplément allant jusqu’à 50 % de l’émolument
+
+si:
+a.
+
+sur demande, la prestation est effectuée d’urgence ou en dehors des heures
+normales de travail;
+
+b.
+
+la prestation requiert une somme de travail sortant de l’ordinaire ou présente
+des difficultés particulières;
+
+c.
+
+la prestation présente un intérêt financier particulier pour le requérant.
+
+2 Pour les visites vétérinaires à la frontière effectuées en dehors des heures d’ouver-
+
+ture des bureaux de douane prévues pour le dédouanement des marchandises commerciales, il est prélevé, à titre de supplément, en plus de l’émolument forfaitaire
 d’après le tarif du chap. 2, l’émolument calculé en fonction du temps consacré et les
 frais de déplacement.
-
 Art. 6
 
 Débours
 
 Les débours comprennent les frais supplémentaires afférents à une prestation donnée, notamment:
-a.
-
-Les honoraires au sens de l’ordonnance du 1er octobre 197316 sur les indemnités versées aux membres des commissions, aux experts et aux personnes
-chargées d’assumer un autre mandat;
-
+a.16 les honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des
+commissions extraparlementaires17;
 b.
 
-Les frais occasionnés par l’administration de la preuve, par des expertises
+les frais occasionnés par l’administration de la preuve, par des expertises
 scientifiques, par des examens spéciaux ou par la réunion de matériel ou de
 documentation;
 
 c.
 
-Les frais de déplacement et de transport;
+les frais de déplacement et de transport;
 
 d.
 
-Les frais pour des examens exécutés dans les laboratoires de l’Office fédéral
+les frais pour des examens exécutés dans les laboratoires de l’Office fédéral
 ou confiés à d’autres laboratoires.
 
 Art. 7
@@ -205,7 +205,21 @@ Avance
 
 L’Office fédéral peut, pour de justes motifs (p. ex. domicile à l’étranger, retards dans
 les paiements), exiger de l’assujetti une avance appropriée.
+
+16
+17
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+RS 172.311
+
+3
+
+916.472
+
 Art. 9
+
+Agriculture
 
 Décision d’émolument
 
@@ -216,29 +230,16 @@ prestation a été fournie.
 
 15 à 18) d’après les prescriptions en vigueur pour la douane. Les art. 11 et 12 ne
 sont pas applicables.
-
-16
-
-[RO 1973 1559, 1989 50, 1996 518 art. 72 ch. 2. RO 1996 1651 art. 21 let. b]. Voir
-actuellement l’O du DFF du 12 déc. 1996 sur les indemnités journalières et sur les autres
-indemnités versées aux membres des commissions extrapartementaires (RS 172.311).
-
-3
-
-916.472
-
 Art. 10
-
-Agriculture
 
 Voies de droit
 
 1 La décision d’émolument peut faire l’objet d’un recours devant la Commission de
 
-recours DFE17 18. Les dispositions de la procédure administrative fédérale sont applicables.
+recours DFE18 19. Les dispositions de la procédure administrative fédérale sont applicables.
 2 Si un émolument perçu par le bureau de douane (art. 9, al. 2) est attaqué en même
 
-temps que les droits perçus par la douane ou que le recours ne concerne qu’une erreur de calcul, la compétence et la procédure sont régies par l’art. 109 de la loi fédérale du 1er octobre 1925 sur les douanes19.
+temps que les droits perçus par la douane ou que le recours ne concerne qu’une erreur de calcul, la compétence et la procédure sont régies par l’art. 109 de la loi fédérale du 1er octobre 1925 sur les douanes20.
 Art. 11
 
 Echéance
@@ -247,11 +248,11 @@ Echéance
 
 a.
 
-Dès la notification à l’assujetti;
+dès la notification à l’assujetti;
 
 b.
 
-Si la décision est attaquée, dès l’entrée en force de la décision sur recours.
+si la décision est attaquée, dès l’entrée en force de la décision sur recours.
 
 2 Le délai de paiement est en règle générale de 30 jours dès l’échéance.
 3 Un intérêt de retard de 5 % est perçu à compter de l’échéance du délai de paiement.
@@ -275,21 +276,10 @@ Perception des émoluments
 que le supplément d’émolument (art. 5, al. 2) sont perçus en règle générale par le
 bureau de douane, d’après les prescriptions en vigueur pour la douane, en même
 temps que l’émolument pour la visite vétérinaire à la frontière.
-3 Les émoluments jusqu’à concurrence de 200 francs peuvent être perçus contre
-remboursement.
-
-Art. 14
-
-Remise d’émoluments, remboursement
-
-1 Si l’assujetti est dans le besoin, lors d’importations dans des buts scientifiques ou
-
-pour d’autres motifs importants, l’Office fédéral peut décider une réduction ou une
-remise de l’émolument.
-17
 18
-
 19
+
+20
 
 4
 
@@ -303,100 +293,77 @@ Emoluments perçus par l'Office vétérinaire fédéral
 
 916.472
 
+3 Les émoluments jusqu’à concurrence de 200 francs peuvent être perçus contre
+remboursement.
+
+Art. 14
+
+Remise d’émoluments, remboursement
+
+1 Si l’assujetti est dans le besoin, lors d’importations dans des buts scientifiques ou
+
+pour d’autres motifs importants, l’Office fédéral peut décider une réduction ou une
+remise de l’émolument.
 2 Sur demande motivée de l’assujetti (p. ex. si, pour cause de défauts, un envoi est
 réexporté par la suite), il peut rembourser une partie ou, exceptionnellement, la totalité de l’émolument de visite vétérinaire à la frontière.
 
 Chapitre 2: Tarif des émoluments
 Section 1: Visites vétérinaires à la frontière
-Art. 1520
+Art. 1521
 
 Importation
 
-Les émoluments pour les visites vétérinaires à la frontière lors de l’importation sont
-calculés d’après le tarif ci-après, l’émolument minimum étant de 10 francs par envoi:
-Numéro du tarif
-douanier21
+Les émoluments pour les visites vétérinaires de frontière lors de l’importation sont
+calculés d’après le tarif figurant dans l’annexe.
+Art. 1622
 
-0101. 1011/9098
-0102. 1010/9099
-0103. 1010/9290
-0104. 1010/2090
-0105. 1100/9900
+Transit
 
-0106.
-1100
-1200
-ex
+1 Il n’est pas perçu d’émoluments pour les visites vétérinaires de frontière auxquelles
 
-1900
+sont soumis des animaux en transit en provenance ou à destination de la Communauté européenne ou de la Norvège.
+2 Les émoluments pour les visites vétérinaires de frontière auxquelles sont soumis
+les animaux en transit en provenance ou à destination d’autres pays sont fixés
+comme suit:
 
-2000
-
-Désignation de la marchandise
-
-Emolument
+Envois comprenant:
 Fr.
 
-a. Animaux vivants
-Chevaux, ânes, mulets et bardots, vivants
-Animaux vivants de l’espèce bovine
-Animaux vivants de l’espèce porcine
-Animaux vivants des espèces ovine ou caprine
-Coqs, poules, canards, oies, dindons, dindes et
-pintades, vivants, des espèces domestiques:
-– destinées à la boucherie
-– autres
-Autres animaux vivants:
-– mammifères:
-– – primates:
-– – baleines, dauphins et marsouins (mammifères
-de l’ordre des cétacés); lamantins et dugongs
-(mammifères de l’ordre des siréniens):
-– – autres:
-– – – lapins
-mais au maximum par envoi Fr. 100.–
-– – – autres rongeurs, à l’exception des souris et
-des rats, des cobayes et des hamsters
-– – – autres
-– reptiles (y compris les serpents et les tortues de
-mer):
-– – tortues, crocodiles et sphénodons:
-– – – tortues des marais et tortues terrestres
-méditerranéennes
-– – – autres
-
-Par pièce
-30.––
-16.––
-9.––
-5.––
-
-– – autres
-
-20
+a.
 
 21
+22
 
-Par 100 kg brut
-4.––
-25.––
-par pièce
-5.–
-5.–
+jusqu’à 25 animaux des espèces équine et bovine ou
+jusqu’à 50 animaux des espèces ovine, caprine et porcine:
+les mêmes montants que pour les examens lors de
+l’importation, mais au plus par envoi:
 
-5.–
-–.50
-5.–
-par pièce
-–.50
-2.–
-par 100 kg brut
 50.–
 
-Nouvelle teneur selon le ch. I de l’O du 15 janv. 1997 (RO 1997 499). Mis à jour selon
-le ch. 4 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575) et le ch. 19 de l’annexe à l’O
-du 3 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).
-RS 632.10 annexe
+b.
+
+plus de 25 animaux des espèces équine et bovine
+
+par pièce 2.–
+
+c.
+
+plus de 50 animaux des espèces ovine, caprine et porcine
+
+par pièce 1.–
+
+d.
+
+d’autres animaux: les mêmes montants que pour les
+examens lors de l’importation, mais au plus
+
+par envoi 30.–
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
 
 5
 
@@ -404,665 +371,103 @@ RS 632.10 annexe
 
 Agriculture
 
-Numéro du tarif
-douanier21
-
-3100
-3200
-
-ex
-
-3910
-3990
-9000
-
-Désignation de la marchandise
-
-Emolument
-Fr.
-
-– oiseaux:
-– – oiseaux de proie
-– – Psittaciformes (y compris les perroquets,
-perruches, aras et cacatoès)
-– – autres:
-
-par pièce
-2.–
-5.–
-
-– – – gibier à plume
-– – – autres, à l’exclusion des canaris:
-– – – – oiseaux chanteurs
-– – – – autres
-– autres:
-– – reines d’abeilles
-– – ruches habitées
-– – autres:
-– – – grenouilles pour la consommation humaine
-– – – autres
-
-0301. 9100/9990
-ex 0306. 2100/2900
-ex 0307. 1000/2100,
-3100, 4100,
-5100, 6000,
-9100
-
-Poissons (cyclostomes compris), vivants
-Crustacés, vivants, comestibles
-Mollusques et invertébrés aquatiques autres que
-crustacés et mollusques, vivants, comestibles
-
-ex 9508. 0000
-
-Animaux vivants de cirques et de ménagerie:
-– animaux des nos 0101/0104 et gros animaux du
-no 0106.0090
-
-5.–
-par 100 kg brut
-25.–
-par pièce
-–.50
-2.–
-5.–
-par ruche
-5.–
-par 100 kg brut
-4.–
-50.–
-Par 100 kg brut
-1.––
-4.––
-4.––
-
-Par pièce
-
-– autres animaux
-0201. 1011/3099
-0202. 1011/3099
-0203. 1110/2999
-0204. 1010/5090
-0205. 0010/0090
-0206. 1011/9090
-0207. 1110/3699
-0208. 1000/9080
-
-6
-
-b. Viandes et préparations de viande
-Viandes des animaux de l’espèce bovine, fraîches
-ou réfrigérées
-Viandes des animaux de l’espèce bovine, congelées
-Viandes des animaux de l’espèce porcine, fraîches,
-réfrigérées ou congelées
-Viandes des animaux des espèces ovine ou caprine,
-fraîches, réfrigérées ou congelées
-Viandes des animaux des espèces chevaline, asine
-ou mulassière, fraîches, réfrigérées ou congelées
-Abats comestibles des animaux des espèces bovine,
-porcine, ovine, caprine, chevaline, asine ou mulassière, frais, réfrigérés ou congelés
-Viandes et abats comestibles des volailles du
-no 0105, frais, réfrigérés ou congelés
-Autres viandes et abats comestibles, frais, réfrigérés
-ou congelés
-
-3.––
-Par 100 kg brut
-3.––
-4.––
-4.––
-4.––
-4.––
-4.––
-4.––
-4.––
-4.––
-
-Emoluments perçus par l'Office vétérinaire fédéral
-
-916.472
-
-Numéro du tarif
-douanier21
-
-Désignation de la marchandise
-
-Emolument
-Fr.
-
-ex 0209. 0011/0020
-
-Lard sans parties maigres, graisse de porc et graisse
-de volailles non fondues ni autrement extraites,
-frais, réfrigérés, congelés, salés ou en saumure,
-séchés ou fumés, pour l’alimentation humaine
-
-0210. 1110/9990
-
-Viandes et abats comestibles, salés ou en saumure,
-séchés ou fumés; farines et poudres, comestibles, de
-viandes ou d’abats
-Poissons frais ou réfrigérés, à l’exception des filets
-de poissons et autre chair de poissons du no 0304
-Poissons congelés, à l’exception des filets de
-poissons et autre chair de poissons du no 0304
-Filets de poissons et autre chair de poissons (même
-hachée), frais, réfrigérés ou congelés
-Poissons séchés, salés ou en saumure; poissons
-fumés, même cuits avant ou pendant le fumage;
-farines, poudres et agglomérés sous forme de
-pellets, de poisson, propres à l’alimentation
-humaine
-
-0302. 1100/7000
-0303. 1000/8000
-0304. 1010/9090
-0305. 1000/6990
-
-ex 0306. 1100/190021 Crustacés, même décortiqués, frais, réfrigérés,
-0306. 00/2900
-congelés, séchés, salés ou en saumure; crustacés non
-décortiqués, cuits à l’eau ou à la vapeur, même
-réfrigérés, congelés, séchés, salés ou en saumure;
-farines, poudres et agglomérés sous forme de
-pellets, de crustacés, propres à l’alimentation
-humaine
-ex 0307. 1000/9900 Mollusques, même séparés de leur coquille, frais,
-réfrigérés, congelés, séchés, salés ou en saumure;
-invertébrés aquatiques autres que les crustacés et
-mollusques, vivants, frais, réfrigérés, congelés,
-séchés, salés ou en saumure; farines, poudres et
-agglomérés sous forme de pellets d’invertébrés
-aquatiques autres que les crustacés, propres à
-l’alimentation humaine
-ex 0504. 0031/0090 Boyaux, vessies et estomacs d’animaux, entiers ou
-en morceaux, autres que ceux de poissons, destinés
-à servir d’enveloppes à saucisses
-ex 1502. 0091/0099 Graisses des animaux des espèces bovine, ovine ou
-caprine, brutes (non fondues)
-1601. 0011/0049 Saucisses, saucissons et produits similaires, de
-viande, d’abats ou de sang; préparations alimentaires à base de ces produits
-1602. 2010/9089 Autres préparations et conserves de viandes, d’abats
-ou de sang
-1604. 1100/3000 Préparations et conserves de poissons; caviar et ses
-succédanés préparés à partir d’œufs de poisson
-1605. 1000/9000 Crustacés, mollusques et autres invertébrés aquatiques, préparés ou conservés
-
-4.––
-
-Par 100 kg brut
-4.––
-4.––
-4.––
-4.––
-4.––
-
-4.––
-
-4.––
-
-4.––
-4.––
-4.––
-4.––
-4.––
-4.––
-
-7
-
-916.472
-
-Agriculture
-
-Numéro du tarif
-douanier21
-
-Désignation de la marchandise
-
-ex 1902. 2000
-
-Pâtes alimentaires farcies (même cuites ou autrement préparées), d’une teneur en poids de viande de
-plus de 20 %
-Préparations pour sauces et sauces préparées;
-condiments et assaisonnements, composés: avec une
-teneur en poids de viande supérieure à 20 pour cent
-
-ex 2103. 1000/2000,
-9000
-
-ex 2104. 1000/2000
-
-ex 3002. 1000
-ex 4206. 9000
-
-Préparations pour soupes, potages ou bouillons;
-soupes, potages ou bouillons préparés; préparations
-alimentaires composites homogénéisées
-(à l’exclusion des aliments diététiques et des aliments pour enfants), d’une teneur en poids de
-viande de plus de 20 %
-Plasma sanguin animal comestible
-Ouvrages en boyaux, baudruches, vessies ou
-tendons: destinés à servir d’enveloppes à saucisses
-
-ex 0407. 0010/0090
-
-c. Semences animales, embryons, œufs
-œufs à couver de volailles de rente ou d’ornement
-
-0511. 1010/1090
-ex 0511. 9990
-
-Semence de taureaux
-Autres semences animales
-
-ex
-
-Ovules non fécondés et ovules fécondés (embryons)
-de vertébrés
-
-9990
-
-ex 0511. 9190
-
-ex 0209. 0011/0020
-
-ex 0504. 0010/0090
-
-0505. 9011
-
-8
-
-œufs de poissons, impropres à la consommation
-humaine
-d. Aliments pour animaux
-Lard sans parties maigres, graisse de porc et graisse
-de volailles non fondues ni autrement extraites,
-frais, réfrigérés, congelés, salés ou en saumure,
-séchés ou fumés, à l’exclusion des aliments pour
-animaux d’aquarium:
-– pour l’affouragement des animaux de ferme ou
-l’élevage professionnel de poissons
-– pour nourrir d’autres animaux
-Boyaux, vessies et estomacs d’autres animaux que
-les poissons, entiers ou en parties, crus:
-– pour l’affouragement d’animaux de ferme ou
-l’élevage professionnel de poissons
-– pour nourrir d’autres animaux
-Poudres et déchets de plumes ou de parties de plumes
-
-Emolument
-Fr.
-
-4.––
-4.––
-Par 100 kg brut
-4.––
-
-4.––
-4.––
-
-20.––
-Par 1000 unités
-d’application
-10.––
-10.––
-Par 10 œufs
-10.––
-Par 100 kg brut
-20.––
-
-–.10
-1.––
-–.10
-1.––
-–.10
-
-Emoluments perçus par l'Office vétérinaire fédéral
-
-916.472
-
-Numéro du tarif
-douanier21
-
-Désignation de la marchandise
-
-Emolument
-Fr.
-
-ex 0506. 1000/9000
-
-Os et cornillons, bruts, dégraissés, simplement
-préparés (mais non découpés en forme), acidulés ou
-dégélatinés, pour la préparation de poudre d’os;
-poudre et déchets de ces matières
-Coquillages vides concassés, poudres et déchets de
-coquillages vides
-
-0508. 0010
-
-0508. 0091
-ex 0508. 0099
-ex 0511. 9110/9919
-
-1501. 0012/0013
-1502. 1503.0010
-0011/0019
-1505. 1010, 9010
-1506. 0011/0019
-ex 1516. 1010
-ex 1517. 1010, 9010
-ex 1518. 0098
-ex 1522. 0000
-2301. 1011/1019,
-2010
-
-Carapaces de crevettes, même moulues
-Coquillages vides destinés au concassage ou à la
-pulvérisation
-Produits d’origine animale, non dénommés ni compris ailleurs; animaux morts et parties de ceux-ci
-des numéros de tarif 0101 à 0105, autres animaux à
-onglons, gibier à plume ainsi qu’animaux du chapitre 03, impropres à l’alimentation humaine; à
-l’exclusion des aliments pour animaux d’aquarium
-ainsi que des souris, des rats et de leurs parties:
-– pour l’affouragement des animaux de ferme ou
-l’élevage professionnel de poissons
-– pour nourrir d’autres animaux
-Graisses et huiles et leurs fractions (y compris huile
-de saindoux, oléo-stéarine, oléo-margarine et huile
-de suif, graisse de suint et substances grasses
-dérivées, y compris la lanoline) de mammifères;
-préparations à base de telles graisses, huiles,
-fractions et autres; résidus de la préparation de telles
-graisses, huiles, fractions et autres
-
-Farines, poudres et agglomérés sous forme de
-pellets, de viandes, d’abats, de poissons ou de crustacés, de mollusques ou d’autres invertébrés aquatiques, impropres à l’alimentation humaine, cretons
-ex 2309 (sans 2309. Aliments pour animaux, contenant de la viande des
-9030, 9049, produits à base de viande ou de la graisse provenant
-9082)
-de mammifères, à l’exclusion des aliments pour
-animaux d’aquarium:
-– pour l’affouragement des animaux de ferme ou
-pour la pisciculture professionnelle
-– pour l’alimentation d’autres animaux
-ex 4205. 0090
-Jouets à ronger pour chiens, en peaux d’animaux à
-onglons non tannées, sans additifs
-
-ex 0504. 0010/0090
-
-e. Substances diverses pouvant être les vecteurs
-d’agents épizootiques
-Produits bruts (sans traitement thermique),
-à l’exclusion des caillettes utilisées pour l’extraction
-de la présure
-
-–.10
-
-–.10
-Par 100 kg brut
-–.10
-–.10
-
-–.10
-1.––
-–.10
-
-–.10
-
-–.10
-1.––
-1.––
-
-–.10
-
-9
-
-916.472
-
-Numéro du tarif
-douanier21
-
-Agriculture
-
-Désignation de la marchandise
-
-ex 0511. 9990
-
-Produits d’origine animale, non dénommés ni compris ailleurs, animaux morts et parties de ceux-ci des
-numéros de tarif 0101 à 0105 ainsi que d’autres
-animaux à onglons et du gibier à plume (animaux
-morts et parties de ceux-ci destinés à d’autres buts
-que l’alimentation d’animaux), à l’exclusion des
-souris, des rats, des cobayes, des hamsters, des
-canaris ainsi que des parties de ceux-ci
-ex 0502 1000/9000 Peaux, fourrures, soies, crins, laine, os, sabots,
-ex 0503 0010/0090 onglons, cornes, trophées d’animaux à onglons et
-ex 0505 1010, 9019/ d’espèce équine ainsi que dépouilles d’oiseaux,
-9090
-plumes, bruts
-ex 0506. 1000/9000
-ex 0507. 9000
-ex 4101. 1000/4000
-ex 4102. 1000/2900
-ex 4103. 1000/9000
-ex 4301. 2000/3000,
-6000/9000
-ex 5101. 1100/1900
-ex 5102. 1000/2000
-ex 5103. 1000/3000
-ex 0510. 0000
-Substances animales utilisées pour la préparation de
-produits pharmaceutiques
-ex 3002. 1000, 3000/ Produits immunobiologiques à usage vétérinaire
-9000
-ex 3002. 9000
-
-Germes pathogènes pour les animaux,
-mais au plus par envoi
-
-f. Contrôles de marchandises requis par la Convention sur la conservation des espèces
-ex 1504. 3010/3099 Graisses et huiles et leurs fractions, de baleine,
-même raffinées mais non chimiquement modifiées
-(à l’exclusion de l’huile de foie médicinale)
-ex 1521. 9010/9020 Blanc de baleine (spermaceti)
-ex 4101. 1000/4000 Peaux brutes de bovins ou d’équidés, à l’exclusion
-de celles d’animaux domestiques
-ex 4102. 1000/2900 Peaux brutes d’ovins, à l’exclusion de celles
-d’animaux domestiques
-ex 4103. 1000/9000 Autres peaux brutes, à l’exclusion de celles
-d’animaux domestiques
-ex 4301. 2000, 6000/ Pelleteries brutes, à l’exclusion de celles d’agneaux,
-9000
-chèvres, cabris, lapins, visons, ratons-laveurs,
-myopotames, rats musqués, castors, renards
-communs, renards d’élevage et cervidés européens
-
-10
-
-Emolument
-Fr.
-
-Par 100 kg brut
-–.10
-
-–.10
-
-–.10
-20.––
-Par kg
-10.––
-50.––
-Par 100 kg brut
-4.––
-4.––
-4.––
-4.––
-4.––
-4.––
-
-Emoluments perçus par l'Office vétérinaire fédéral
-
-916.472
-
-Numéro du tarif
-douanier21
-
-Emolument
-Fr.
-
-Désignation de la marchandise
-
-Autres marchandises qui, d’après l’ordonnance du
-16 juin 197522 sur les contrôles dans le cadre de la
-convention sur la conservation des espèces, sont
-soumises à la visite vétérinaire à la frontière
-
-Art. 1623
-
-Par 100 kg brut
-13.––
-
-Transit
-
-Les émoluments pour les visites vétérinaires à la frontière d’animaux en transit se
-montent à:
-Fr.
-
-a.
-
-b.
-
-Art. 17
-
-Envois comprenant jusqu’à 25 animaux des espèces équine et bovine ou jusqu’à 50 animaux des espèces ovine, caprine et porcine,
-les mêmes montants que pour les examens lors de l’importation,
-mais au plus par envoi
-Envois comprenant
-plus de 25 animaux des espèces équine et bovine
-plus de 50 animaux des espèces ovine, caprine et
-porcine
-autres animaux:
-les mêmes montants que pour les examens lors de
-l’importation, mais au plus
-
-50.—
-
-par pièce
-
-2.—
-
-par pièce
-
-1.—
-
-par wagon
-
-30.—
+3 Pour la visite vétérinaire de frontière à laquelle sont soumis les animaux qui, pro-
+
+venant d’autres pays, entrent en Suisse par voie aérienne et sont ensuite transportés
+par voie terrestre vers la Communauté européenne ou vers la Norvège, les émoluments fixés à l’al. 2 sont applicables.
+Art. 1723
 
 Exportation
 
-Les émoluments pour les visites vétérinaires à la frontière lors de l’exportation se
-montent à:
+1 Il n’est pas perçu d’émoluments pour les visites vétérinaires de frontière auxquelles
+
+sont soumis des animaux et des marchandises exportés vers la Communauté européenne ou la Norvège.
+2 Les émoluments pour la visite vétérinaire de frontière à laquelle sont soumis les
+
+animaux exportés vers d’autres pays sont fixés comme suit:
+Envois comprenant:
 Fr.
 
-a.24 Envois comprenant jusqu’à 25 animaux des espèces équine et bovine ou jusqu’à 50 animaux des espèces ovine, caprine et porcine,
-les mêmes montants que pour les examens lors de l’importation,
-mais au plus par envoi
-
-50.—
-
-b.25 Envois comprenant
-plus de 25 animaux des espèces équine et bovine
-
-22
-23
-
-24
-
-25
-
-par pièce
-
-2.—
-
-RS 453.1
-Nouvelle teneur selon l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation,
-le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis
-le 1er juin 1988 (RS 916.443.11).
-Nouvelle teneur selon l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation,
-le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis
-le 1er juin 1988 (RS 916.443.11).
-Nouvelle teneur selon l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation,
-le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis
-le 1er juin 1988 (RS 916.443.11).
-
-11
-
-916.472
-
-Agriculture
-
-Fr.
-
-plus de 50 animaux des espèces ovine, caprine et
-porcine
-autres animaux:
-les mêmes montants que pour les examens lors de
-l’importation, mais au plus
-c.
-
-Viande fraîche ou surgelée d’animaux des espèces
-équine, bovine, ovine, caprine et porcine
-(0201/0206 et ex 020926
-mais au maximum par envoi
-
-Art. 18
-
-par pièce
-
-1.—
-
-par wagon
-
-30.—
-
-par 100 kg
-
-4.—
-50.—
-
-Estivage, hivernage, pacage journalier
-
-1 Les émoluments pour la visite vétérinaire à la frontière lors de la réimportation ou
-
-lors du pacage journalier, lors du premier passage de la frontière, se montent à:
 a.
+
+jusqu’à 25 animaux des espèces équine et bovine ou jusqu’à 50 animaux des espèces ovine, caprine et porcine:
+les mêmes montants que pour les examens lors de
+l’importation, mais au plus par envoi:
 
 b.
 
-Pour des troupeaux entiers ou des animaux isolés qui sont ramenés
-prématurément en Suisse par suite de maladie ou d’accident:
-animaux des espèces équine et bovine,
-par pièce
-animaux des espèces ovine, caprine et porcine,
-par pièce
+plus de 25 animaux des espèces équine et bovine
 
-Fr.
+par pièce 2.–
 
-3.—
-1.50
+c.
 
-Pour les autres animaux isolés, les émoluments selon l’article 15.
+plus de 50 animaux des espèces ovine, caprine et porcine
 
-2 Sont réservées, les dérogations concernant les émoluments contenues dans l’arran-
+par pièce 1.–
 
-gement du 23 octobre 191227 entre la Suisse et la France pour le pacage sur les pâturages situés des deux côtés de la frontière ainsi que dans la convention du 2 juillet
-195328 entre l’Italie et la Suisse relative au trafic de frontière et au pacage.
+d.
 
-Section 2: Autorisation d’importation, de transit et d’exportation
+d’autres animaux: les mêmes montants que pour les
+examens lors de l’importation, mais au plus
+
+par envoi 30.–
+
+50.–
+
+3 Pour la visite vétérinaire de frontière lors de l’exportation des animaux et des mar-
+
+chandises dont l’exportation est soumise à autorisation au sens de l’art. 5, let. a à d,
+de l’ordonnance du 19 août 1981 sur la conservation des espèces24, les émoluments
+fixés à l’art. 15 sont applicables.
+4 Les émoluments pour l’exportation de viande vers d’autres pays que les pays
+membres de la Communauté européenne ou la Norvège se montent, pour la viande
+fraîche, réfrigérée ou congelée des animaux des espèces équine, bovine, ovine, caprine et porcine (numéros du tarif douanier25 0201/0206 et ex 0209), à 4 francs par
+100 kg, mais au plus à 50 francs par envoi.
+
+Art. 1826
+
+Estivage et hivernage, pacage journalier
+
+Les émoluments pour les visites vétérinaires de frontière concernant des animaux
+des espèces bovine, ovine, caprine et porcine se montent à 16 francs par ensemble
+d’1 à 9 animaux et à 1 fr. 60 par animal supplémentaire, mais à 160 francs au plus
+pour des troupeaux entiers:
+a.
+23
+24
+25
+26
+
+6
+
+lors de la réimportation d’animaux suisses après l’estivage ou l’hivernage;
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+
+RS 453
+RS 632.10 annexe
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+
+916.472
+
+Emoluments perçus par l'Office vétérinaire fédéral
+
+b.
+
+lors de l’importation d’animaux étrangers en vue de l’estivage ou de
+l’hivernage;
+
+c.
+
+par année pour le pacage journalier des animaux suisses et étrangers (à acquitter lors du premier passage de la frontière).
+
+Section 2:
+
+Autorisation d’importation, de transit et d’exportation
+
 Art. 19
 Fr.
 1 Les émoluments pour les autorisations d’importation
@@ -1071,36 +476,16 @@ se montent à
 
 10.— à 50.—
 
-2 Les émoluments pour l’agrément comme importateur profes-
+2 Les émoluments pour l’agrément comme importateur
 
-sionnel de viande et de préparations de viande ou pour des autorisations de longue durée selon l’art. 7, al. 3, de l’ordonnance du
-19 août 198129 sur la conservation des espèces se montent à
+professionnel de viande et de préparations de viande ou pour des
+autorisations de longue durée selon l’art. 7, al. 3, de l’ordonnance
+du 19 août 1981 sur la conservation des espèces27 se montent à
 3 Les émoluments pour les autorisations de transit se montent à
 
-26
-27
-28
-29
-30
-
-12
-
-30.—30
+30.—28
 10.— à 30.—
 
-Nouveaux numéros selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis
-le 1er janv. 1988 (RO 1987 2531).
-RS 0.916.443.934.91
-RS 0.631.256.945.41
-RS 453
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 1988, en vigueur depuis le 1er janv. 1989
-(RO 1988 1881).
-
-916.472
-
-Emoluments perçus par l'Office vétérinaire fédéral
-
-Fr.
 4 Les émoluments pour les permis d’exportation et les certificats
 
 de réexportation se montent à
@@ -1120,57 +505,65 @@ tion concernant des systèmes de stabulation et des aménagements d’étables:
 Fr.
 
 a.
-b.
-c.
-d.
 
-Un émolument de base pour des autorisations qui
+un émolument de base pour des autorisations qui
 peuvent être délivrées sans examens particuliers
 
-20.— à 50.—
+b.
 
-Un émolument pour des examens supplémentaires ne dépassant pas un demi-jour, sans visite d’exploitation
+un émolument pour des examens supplémentaires ne
+dépassant pas un demi-jour, sans visite d’exploitation
 
 100.—
 
-Un émolument pour des examens supplémentaires ne dépassant pas un demi-jour, avec visite d’exploitation
+un émolument pour des examens supplémentaires ne
+dépassant pas un demi-jour, avec visite d’exploitation
 
 150.—
 
-Un émolument pour des examens supplémentaires, par jour,
+un émolument pour des examens supplémentaires, par jour,
 avec ou sans visite d’exploitation
 
 350.—
 
-2 Les débours ci-après sont facturés en plus des émoluments:
-
-31
-32
-
-a.
-
-Les débours pour nuitées en cas de visites d’exploitations de plusieurs jours
-d’après le règlement des fonctionnaires (1) du 10 novembre 195931;
-
-b.
-
-Les débours pour matériel;
-
 c.
+d.
 
-Les débours pour l’examen pratique s’il y a lieu (art. 28, 2e al., de l’O du
-27 mai 198132 sur la protection des animaux).
+27
+28
 
-RS 172.221.101
-RS 455.1
+20.— à 50.—
 
-13
+RS 453
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 1988, en vigueur depuis le 1er janv. 1989
+(RO 1988 1881).
+
+7
 
 916.472
 
 Agriculture
 
-Section 3a:33 Approbation des plans d’abattoirs
+2 Les débours ci-après sont facturés en plus des émoluments:
+
+a.
+
+les débours pour nuitées en cas de visites d’exploitations de plusieurs jours
+d’après le règlement des fonctionnaires (1) du 10 novembre 195929;
+
+b.
+
+les débours pour matériel;
+
+c.
+
+les débours pour l’examen pratique s’il y a lieu (art. 28, 2e al., de l’O du
+27 mai 1981 sur la protection des animaux30).
+
+Section 3a:31
+
+Approbation des plans d’abattoirs
+
 Art. 20a
 1 L’Office fédéral perçoit pour l’approbation des plans d’abattoirs les émoluments et
 débours suivants:
@@ -1178,20 +571,23 @@ Fr.
 
 a.
 
-Pour l’examen des documents accompagnant les demandes de constructions nouvelles, un émolument de
-base de
+pour l’examen des documents accompagnant les
+demandes de constructions nouvelles, un émolument
+de base de
 
 200.–– à 1000.––
 
 b.
 
-Pour l’examen des documents accompagnant les demandes de transformation, un émolument de base de
+pour l’examen des documents accompagnant les
+demandes de transformation, un émolument de base
+de
 
 100.–– à 1000.––
 
 c.
 
-Pour l’approbation des plans
+pour l’approbation des plans
 
 100.–– à 500.––
 
@@ -1199,155 +595,110 @@ Pour l’approbation des plans
 
 en dehors de la procédure d’approbation.
 
-Section 4:
-Contrôles en vue de l’exportation de viandes et de préparations
-de viande34
-Art. 21
+29
 
-Agrément d’entreprises d’exportation35
+30
+31
 
-1 L’Office fédéral perçoit les émoluments et débours ci-après pour l’agrément, en
+8
 
-tant qu’entreprise d’exportation, d’un abattoir, d’un établissement de découpe ou de
-transformation ou d’un entrepôt frigorifique ainsi que pour leur contrôle:36
-Fr.
-
-a.
-
-Un émolument de base pour l’agrément:
-
-b.37 Un émolument de base pour le contrôle et le renouvellement de l’agrément:
-c.
-
-33
-34
-
-35
-
-36
-
-37
-
-14
-
-Un émolument par visite d’entreprise dans un
-1. Abattoir avec établissement de découpe et de
-transformation:
-
-100.— à 300.—
-50.— à 150.—
-300.—
-
+[RO 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320,
+1974 1, 1976 2699, 1977 1413 ch. I et II 2155, 1979 1287, 1982 938, 1984 394 1285,
+1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145
+1380 1642, 1992 3, 1993 820 annexe ch. 1 1565 art. 13 al. 1 2812, 1994 2 269 364,
+1995 3 3867 annexe ch. 8 5067, 1997 230 299, 1998 726, 2000 419 annexe ch. 1 2953.
+RO 2001 2197 annexe ch. I 2]
+RS 455.1
 Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
 en vigueur depuis le 1er juillet 1995 (RS 817.190).
-Nouvelle teneur selon l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation,
-le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis
-le 1er juin 1988 (RS 916.443.11).
-Introduit par l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation, le transit et
-l’exportation d’animaux et de produits animaux, en vigueur depuis le 1er juin 1988
-(RS 916.443.11).
-Nouvelle teneur selon l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation,
-le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis
-le 1er juin 1988 (RS 916.443.11).
-Nouvelle teneur selon l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation,
-le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis
-le 1er juin 1988 (RS 916.443.11).
 
 916.472
 
 Emoluments perçus par l'Office vétérinaire fédéral
 
-2.
-3.
-4.
-5.
+Section 4:
+Contrôles en vue de l’exportation d’animaux et de produits animaux32
+Art. 21
 
-Abattoir avec établissement de découpe:
-Etablissement de découpe et de transformation:
-Abattoir:
-Etablissement de découpe, de transformation ou
+Agrément d’entreprises d’exportation33
+
+1 L’Office fédéral perçoit les émoluments et débours ci-après pour l’agrément des
+
+entreprises d’exportation ainsi que pour leur contrôle:34
+Fr.
+
+a.
+
+un émolument de base pour l’agrément:
+
+100.— à 300.—
+
+b.35 un émolument de base pour le contrôle et le renouvellement de l’agrément:
+c.
+
+un émolument par visite d’entreprise dans un
+1. abattoir avec établissement de découpe et de
+transformation:
+2. abattoir avec établissement de découpe:
+3. établissement de découpe et de transformation:
+4. abattoir:
+5. établissement de découpe, de transformation ou
 entrepôt frigorifique:
+6.36 entreprise au sens de l’art. 297, al. 1, let. a, de
+l’ordonnance du 27 juin 1995 sur les épizooties37
+(exploitations, centres d’insémination, entreprises
+d’élimination, marchés de bétail ou manifestations
+semblables):
 
+50.— à 150.—
+300.—
 250.—
 200.—
 200.—
 150.—
 
-d.38 Les débours pour la confection du sceau officiel du vétérinaire de contrôle.
+150.—
+
+d.38 les débours pour la confection du sceau officiel du vétérinaire de contrôle
+d’exportation.
 2 Des débours et un émolument calculé en fonction du temps consacré sont perçus
 pour:
 
-a.
+32
+33
 
-L’agrément accordé à d’autres entreprises d’exportation;
+34
+35
 
-b.
-
-L’activité consultative indépendante de la procédure d’agrément ou de contrôle;
-
-c.
-
-Le prélèvement d’échantillons et les examens de laboratoire en relation avec
-l’agrément.39
-
-Art. 21a40
-
-Prestations de service de l’office fédéral et des vétérinaires de contrôle
-
-1 Pour ses prestations de service, l’office fédéral perçoit les émoluments ci-après:
-Fr.
-
-a.
-
-Vérification de conditions d’importation et de textes de
-certificats:
-
-20.— à 100.—
-
-b.
-
-Légalisation de certificats:
-
-10.— à
-
-c.
-
-Emolument en fonction du temps consacré ainsi que les débours pour
-1. L’examen de plans de construction;
-2. Les examens systématiques de marchandises.
-
-20.—
-
-2 Pour les prestations de service du vétérinaire de contrôle dans l’entreprise d’exportation, l’office fédéral perçoit les émoluments ci-après:
-Fr.
-
+36
+37
 38
 
-39
-40
-
 a.
 
-Etablissement d’un certificat:
-
-15.— à 30.—
+l’agrément accordé à d’autres entreprises d’exportation;
 
 b.
 
-Prélèvement d’échantillons:
+l’activité consultative indépendante de la procédure d’agrément ou de contrôle;
 
-10.— à 20.—
-
-Nouvelle teneur selon l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation,
-le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis
-le 1er juin 1988 (RS 916.443.11).
-Nouvelle teneur selon le ch. II de l’O du 15 août 1990, en vigueur depuis le 1er oct. 1990
-(RO 1990 1357).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
 Introduit par l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation, le transit et
 l’exportation d’animaux et de produits animaux, en vigueur depuis le 1er juin 1988
 (RS 916.443.11).
+Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Nouvelle teneur selon l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis
+le 1er juin 1988 (RS 916.443.11).
+Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+RS 916.401
+Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
 
-15
+9
 
 916.472
 
@@ -1355,117 +706,211 @@ c.
 
 Agriculture
 
-Emolument en fonction du temps consacré ainsi que les débours pour:
-1. Les contrôles de matière première, de production et d’expédition, avec
-établissement de procès-verbaux ad hoc;
-2. La surveillance de l’hygiène dans l’exploitation;
-3. Les examens de laboratoire.
+le prélèvement d’échantillons et les examens de laboratoire en relation avec
+l’agrément.39
 
-Section 5: Contrôle de produits immunobiologiques
-Art. 22
+Art. 21a40
+
+Prestations de l’Office fédéral et des vétérinaires de contrôle
+d’exportation41
+
+1 Pour ses prestations de service, l’Office fédéral perçoit les émoluments ci-après:
 Fr.
-1 Les émoluments pour l’examen en vue de l’admission et de
 
-700.— à 3000.—
-
-l’enregistrement de produits immunobiologiques se montent à
-2 Les émoluments pour le contrôle d’un lot de fabrication se
-
-montent à:
 a.
 
-Sérums, préparations d’immunoglobuline:
-
-250.— à 500.—
+vérification de conditions d’importation et de textes de cer- 20.— à 100.—
+tificats:
 
 b.
 
-Vaccins, produits de diagnostics:
+légalisation de certificats:
 
-400.— à 1000.—
+c.
 
-3 Les
+Emolument en fonction du temps consacré ainsi que les débours pour
+1. l’examen de plans de construction;
+2. les examens systématiques de marchandises.
 
-débours pour l’acquisition et la détention d’animaux d’expérience, à
-l’exclusion des rongeurs de laboratoire, sont facturés en plus.
+10.— à
+
+20.—
+
+2 L’Office
+
+fédéral perçoit pour les prestations fournies par les vétérinaires de
+contrôle d’exportation les émoluments suivants:42
+Fr.
+
+a.
+
+établissement d’un certificat:
+
+15.— à 30.—
+
+b.
+
+prélèvement d’échantillons:
+
+10.— à 20.—
+
+c.
+
+Emolument en fonction du temps consacré ainsi que les débours pour:
+1. les contrôles de matière première, de production et d’expédition, avec
+établissement de procès-verbaux ad hoc;
+2. la surveillance de l’hygiène dans l’exploitation;
+3.43 les prélèvements d’échantillons et les examens de laboratoire;
+4.44 les examens cliniques d’animaux et la récolte de données relatives à la
+situation épizootique.
+
+3 En cas d’exportation d’animaux, les vétérinaires de contrôle d’exportation prélèvent les émoluments fixés à l’al. 2 directement auprès des détenteurs d’animaux.45
+
+39
+40
+
+41
+42
+43
+44
+45
+
+10
+
+Nouvelle teneur selon le ch. II de l’O du 15 août 1990, en vigueur depuis le 1er oct. 1990
+(RO 1990 1357).
+Introduit par l’art. 89 ch. 6 de l’O du 20 avril 1988 concernant l’importation, le transit et
+l’exportation d’animaux et de produits animaux, en vigueur depuis le 1er juin 1988
+(RS 916.443.11).
+Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Nouvelle teneur selon le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Introduit par le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Introduit par le ch. I de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+
+916.472
+
+Emoluments perçus par l'Office vétérinaire fédéral
+
+Section 5:46 Contrôle des produits immunologiques
+Art. 22
+1 Les émoluments pour l’examen et le contrôle des produits immunologiques au sens
+
+de la législation sur les produits thérapeutiques et de la législation sur les épizooties
+oscillent:
+Fr.
+
+a.
+
+dans le cas d’une demande de nouvelle autorisation
+d’un produit
+
+entre 1500.– et
+10 000.–
+
+b.
+
+dans le cas d’une demande de renouvellement
+périodique de l’autorisation ou d’une demande de
+modification d’une autorisation existante
+
+entre 200.– et 3000.–
+
+dans le cas du contrôle d’un lot de production
+
+entre 400.– et 3000.–
+
+c.
+
+2 Les débours pour l’acquisition et la détention d’animaux d’expérience sont facturés à part.
 
 Section 6:
 Travaux exécutés par le Service de diagnostic des maladies des poissons
 Art. 23
 1 Les émoluments pour les prestations du Service de diagnostic des maladies des
+
 poissons se montent à:
 Fr.
 
 a.
 
-Autopsie avec examen parasitologique:
+autopsie avec examen parasitologique:
 
 25.—
 
 b.
 
-Examen bactériologique:
+examen bactériologique:
 
 15.—
 
 c.
 
-Examen histologique:
+examen histologique:
 
 15.—
-30.—
 
 d.
 
-Sérologie virale:
+sérologie virale:
+
+30.—
 
 e.
 
-Isolement du virus:
+isolement du virus:
 
 80.—
 
 f.
 
-Examen chimique d’échantillons d’eau:
+examen chimique d’échantillons d’eau:
 
 10.—
 
 g.
 
-Examen d’échantillons d’eau avec test sur animaux:
+examen d’échantillons d’eau avec test sur animaux:
 pour le premier échantillon:
 pour chacun des suivants:
 
 80.—
 40.—
 
-Visites d’exploitations et de cours d’eau:
+visites d’exploitations et de cours d’eau:
 par demi journée:
 
 200.—
 
 h.
 
-16
+46
 
-Emoluments perçus par l'Office vétérinaire fédéral
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+
+11
 
 916.472
+
+Agriculture
 
 2 Pour l’établissement de rapports et d’expertises, l’émolument est perçu en fonction
 du temps consacré; en plus, il est facturé un émolument d’écritures de 10 francs par
 page.
 
 Section 7:
-Indemnités à verser par les cantons à la Commission fédérale
-pour les expériences sur animaux
-Art. 24
-D’après l’ordonnance du 1er octobre 197341 sur les indemnités versées aux membres
-des commissions, aux experts et aux personnes chargées d’assumer un autre mandat,
-les cantons indemnisent les membres de commission auxquels il font appel conformément à l’article 19 de la loi fédérale du 9 mars 197842 sur la protection des animaux.
 
-Section 8:43
+...
+
+Art. 2447
+
+Section 8:48
 Examen des organes chargés du contrôle de l’hygiène des viandes
 Art. 24a
 1 Pour les examens auxquels sont soumis les organes chargés du contrôle de l’hygiène des viandes, l’Office fédéral perçoit les émoluments suivants:
@@ -1501,50 +946,1491 @@ Art. 25
 Abrogation du droit en vigueur
 
 Sont abrogés:
+
+47
+48
+49
+50
+
+12
+
 1.
 
-41
-
-42
-43
-44
-
-L’ordonnance du 13 juin 197744 concernant les taxes perçues par l’Office
-vétérinaire fédéral;
-
-[RO 1973 1559, 1989 50, 1996 518 art. 72 ch. 2. RO 1996 1651 art. 21 let. b]. Voir
-actuellement l’O du DFF du 12 déc. 1996 sur les indemnités journalières et sur les autres
-indemnités versées aux membres des commissions extrapartementaires (RS 172.311).
-RS 455
-Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes, en
-vigueur depuis le 1er juillet 1995 (RS 817.190).
-[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
-
-17
-
-916.472
+l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral49;
 
 2.
 
+le tarif des taxes du 1er avril 1972 pour les visites vétérinaires à la frontière
+concernant le bétail d’estivage et d’hivernage exporté temporairement en
+République fédérale d’Allemagne ou en Autriche50.
+
+Abrogé par le ch. I de l'O du 8 mars 2002 (RO 2002 1422).
+Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes, en
+vigueur depuis le 1er juillet 1995 (RS 817.190).
+[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
+[RO 1972 791]
+
+Emoluments perçus par l'Office vétérinaire fédéral
+
 Art. 26
 
-Agriculture
+916.472
 
-Le tarif des taxes du 1er avril 197245 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement
-en République fédérale d’Allemagne ou en Autriche.
 Disposition transitoire
 
-L’ordonnance du 13 juin 197746 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du 13 juin 197751 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1986.
 
-45
-46
+51
+
+[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
+
+13
+
+14
+
+52
+
+1100
+1200
+
+24.—
+24.—
+
+24.—
+24.—
+
+—
+—
+
+280.—
+280.—
+
+—
+280.—
+280.—
+280.—
+280.—
+
+Introduite par le ch. II de l'O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1422).
+
+0106.
+
+– destinées à la boucherie
+– autres
+Autres animaux vivants:
+– mammifères:
+– – primates
+– – baleines, dauphins et marsouins (mammifères de
+l’ordre des cétacés), lamantins et dudongs
+(mammifères de l’ordre des siréniens)
+
+a. Animaux vivants
+Chevaux, ânes, mulets et bardots, vivants
+—
+Animaux vivants de l’espèce bovine, à l’exclusion des veaux 24.—
+Veaux vivants
+24.—
+Animaux vivants de l’espèce porcine
+24.—
+Animaux vivants des espèces ovine ou caprine
+24.—
+Coqs, poules, canards, oies, dindons, dindes et pintades,
+vivants, des espèces domestiques:
+
+5.—
+5.—
+
+par pièce
+
+—.40
+—.40
+
+par 100 kg
+brut
+
+—
+2.—
+—.40
+—.40
+—.40
+
+Par pièce
+
+24.—
+24.—
+
+24.—
+24.—
+
+24.—
+24.—
+24.—
+24.—
+24.—
+
+5.—
+5.—
+
+par pièce
+
+4.—
+25.—
+
+par 100 kg
+brut
+
+24.—
+16.—
+16.—
+9.—
+5.—
+
+Par pièce
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+0101. 1101/9098
+ex 0102. 1010/9099
+ex 0102. 1010/9099
+0103. 1010/9290
+0104. 1010/2090
+0105. 1100/9900
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+
+Annexe52
+(art. 15)
+
+916.472
+
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+Désignation de la marchandise
+
+Numéro du tarif douanier
+
+Emoluments pour les visites vétérinaires de frontière lors de l’importation
+
+Agriculture
+
+15
+
+ex
+ex
+ex
+
+1900
+2000
+
+ex
+
+3990
+3990
+9000
+
+3910
+
+3100
+3200
+
+– – chiens
+– – lapins
+– – rongeurs, à l’exclusion des souris et des rats
+destinés à des laboratoires ou à l’alimentation des
+animaux, des cobayes et des hamsters dorés
+– – autres mammifères
+– reptiles (y compris les serpents et les tortues de mer):
+– – tortues, crocodiles et sphénodons
+
+1900
+1900
+1900
+
+ex
+ex
+ex
+
+– – oiseaux chanteurs
+– – autres oiseaux
+– autres animaux:
+– – grenouilles pour la consommation humaine
+– – autres amphibies
+
+– – gibier à plumes
+
+– – autres reptiles
+– oiseaux:
+– – oiseaux de proie
+– – psittaciformes (y compris les perroquets, perruches,
+aras et cacatoès)
+
+Désignation de la marchandise
+
+Numéro du tarif douanier
+
+Emoluments perçus par l'Office vétérinaire fédéral
+
+—
+—
+280.—
+—
+
+24.—
+24.—
+
+280.—
+
+—
+—
+
+24.—
+24.—
+
+24.—
+
+24.—
+24.—
+
+—
+
+—
+
+24.—
+
+24.—
+
+—
+
+24.—
+
+280.—
+280.—
+—
+
+—.40
+50.—
+
+par 100 kg brut
+
+—.50
+2.—
+
+par pièce
+
+—.40
+
+par 100 kg
+brut
+
+2.—
+5.—
+
+Par pièce
+
+50.—
+
+par 100 kg
+brut
+
+—.50
+
+5.—
+
+—.40
+—.40
+—.50
+
+24.—
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+24.—
+24.—
+
+4.—
+50.—
+
+par 100 kg brut
+
+—.50
+2.—
+
+par pièce
+
+25.—
+
+par 100 kg
+brut
+
+2.—
+5.—
+
+Par pièce
+
+50.—
+
+par 100 kg
+brut
+
+—.50
+
+5.—
+
+5.—
+5.—
+—.50
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+24.—
+24.—
+24.—
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+916.472
+
+– – ruches habitées, reines d’abeilles
+(même accompagnées d’ouvrières)
+
+Désignation de la marchandise
+
+16
+
+0202. 1011/3099
+0203. 1110/2999
+
+0201. 1011/3099
+
+b. Viandes et produits à base de viande
+pour l’alimentation humaine
+Viandes des animaux de l’espèce bovine, fraîches ou
+réfrigérées
+Viandes des animaux de l’espèce bovine, congelées
+Viandes des animaux de l’espèce porcine, fraîches,
+réfrigérées ou congelées
+
+– autres animaux
+
+Poissons (cyclostomes compris), vivants
+Crustacés, vivants, pour l’alimentation humaine, crustacés
+d’eau douce pour d’autres usages que l’alimentation humaine
+ex 0307. 1000/2100, Mollusques et invertébrés aquatiques autres que crustacés
+3100, 4100, et mollusques, vivants, comestibles
+5100, 6000,
+9100
+ex 9508. 1000/9000 Animaux vivants de cirques et de ménagerie:
+– animaux des nos 0101/0104 et gros animaux du
+no 0106.1100/1900
+
+0301. 9100/9990
+ex 0306. 2100/2900
+
+Numéro du tarif douanier
+
+Agriculture
+
+—
+
+24.—
+
+48.—
+48.—
+
+48.—
+
+560.—
+560.—
+
+560.—
+
+—
+
+280.—
+
+24.—
+
+24.—
+
+280.—
+280.—
+
+280.—
+
+24.—
+24.—
+
+24.—
+
+—.56
+—.56
+
+—.56
+
+3.—
+
+Par 100 kg
+brut
+
+3.—
+
+par pièce
+
+—.40
+
+—.40
+—.40
+
+par 100 kg
+brut
+
+—.40
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+4.—
+4.—
+
+4.—
+
+3.—
+
+Par 100 kg
+brut
+
+3.—
+
+par pièce
+
+4.—
+
+1.—
+4.—
+
+par 100 kg
+brut
+
+5.—
+
+par ruche ou
+par reine
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+par ruche ou
+par reine
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+916.472
+
+17
+
+0305. 1000/6990
+
+0304. 1010/9090
+
+0303. 1100/8000
+
+0302. 1100/7000
+
+0210. 1110/9990
+
+ex 0209. 0011/0020
+
+0208. 1000/9080
+
+0207. 1110/3699
+
+0206. 1011/9090
+
+0205. 0010/0090
+
+0204. 1010/5090
+
+Numéro du tarif douanier
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+560.—
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+
+916.472
+
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+Viandes des animaux des espèces ovine ou caprine,
+48.—
+fraîches, réfrigérées ou congelées
+Viandes des animaux des espèces chevaline, asine ou
+48.—
+mulassière, fraîches, réfrigérées ou congelées
+Abats comestibles des animaux des espèces bovine, porcine, 48.—
+ovine, caprine, chevaline, asine ou mulassière, frais, réfrigérés ou congelés
+Viandes et abats comestibles des volailles du no 0105, frais, 48.—
+réfrigérés ou congelés
+Autres viandes et abats comestibles, frais, réfrigérés ou
+48.—
+congelés
+Lard sans parties maigres, graisse de porc et graisse de
+48.—
+volailles non fondues ni autrement extraites, frais, réfrigérés,
+congelés, salés ou en saumure, séchés ou fumés
+Viandes et abats comestibles, salés ou en saumure, séchés
+48.—
+ou fumés; farines et poudres, comestibles, de viandes ou
+d’abats
+Poissons frais ou réfrigérés, à l’exception des filets de
+48.—
+poissons et autre chair de poissons du no 0304
+Poissons congelés, à l’exception des filets de poissons et
+48.—
+autre chair de poissons du no 0304
+Filets de poissons et autre chair de poissons (même hachée), 48.—
+frais, réfrigérés ou congelés
+Poissons séchés, salés ou en saumure; poissons fumés,
+48.—
+même cuits avant ou pendant le fumage; farines, poudres
+et agglomérés sous forme de pellets, de poisson, propres à
+l’alimentation humaine
+
+Désignation de la marchandise
+
+Emoluments perçus par l'Office vétérinaire fédéral
 
 18
 
-[RO 1972 791]
-[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
+1605. 1000/9000
+
+1604. 1100/3000
+
+1602. 2010/9089
+
+1601. 0011/0049
+
+ex 0506. 1000/9000
+ex 1502. 0091/0099
+
+ex 0504. 0031/0090
+
+ex 0307. 1000/9900
+
+Crustacés, même décortiqués, frais, réfrigérés, congelés,
+48.—
+séchés, salés ou en saumure; crustacés non décortiqués, cuits
+à l’eau ou à la vapeur, même réfrigérés, congelés, séchés,
+salés ou en saumure; farines, poudres et agglomérés sous
+forme de pellets, de crustacés, propres à l’alimentation
+humaine
+Mollusques, même séparés de leur coquille, frais, réfrigérés, 48.—
+congelés, séchés, salés ou en saumure; invertébrés aquatiques autres que les crustacés et mollusques, frais, réfrigérés,
+congelés, séchés, salés ou en saumure; farines, poudres et
+agglomérés sous forme de pellets d’invertébrés aquatiques
+autres que les crustacés, propres à l’alimentation humaine
+Boyaux, vessies et estomacs d’animaux, entiers ou en
+48.—
+morceaux, autres que ceux de poissons, destinés à servir
+d’enveloppes à saucisses ou propres à l’alimentation humaine
+Os et autres
+48.—
+Graisses des animaux des espèces bovine, ovine ou caprine, 48.—
+brutes (non fondues)
+Saucisses, saucissons et produits similaires, de viande,
+48.—
+d’abats ou de sang; préparations alimentaires à base de ces
+produits
+Autres préparations et conserves de viandes, d’abats ou de 48.—
+sang
+Préparations et conserves de poissons; caviar et ses
+48.—
+succédanés préparés à partir d’œufs de poisson
+Crustacés, mollusques et autres invertébrés aquatiques,
+48.—
+préparés ou conservés
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+0306. 1100/1900
+ex 0306. 2100/2900
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+
+916.472
+
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+Désignation de la marchandise
+
+Numéro du tarif douanier
+
+Agriculture
+
+Pâtes alimentaires farcies (même cuites ou autrement
+préparées), d’une teneur en poids de viande de plus de
+20 pour cent
+Préparations pour sauces et sauces préparées; condiments
+et assaisonnements, composés: d’une teneur en poids de
+viande de plus de 20 pour cent
+Préparations pour soupes, potages ou bouillons; soupes,
+potages ou bouillons préparés: d’une teneur en poids de
+viande de plus de 20 pour cent, excepté les aliments pour
+enfants ou pour usages diététiques
+Plasma sanguin animal
+Ouvrages en boyaux, baudruches, vessies ou tendons:
+destinés à servir d’enveloppes à saucisses
+
+ex 1902. 2000
+
+Ovules non fécondés et ovules fécondés (embryons) de
+vertébrés
+
+ex
+
+19
+
+ex 0511. 9190
+
+Oeufs de poissons, impropres à la consommation humaine
+
+Semence de taureaux
+Autres semences animales
+
+0511. 1010/1090
+ex 0511. 9990
+
+9990
+
+c. Semences animales, embryons, œufs
+Oeufs à couver de volailles de rente ou d’ornement
+
+ex 0407. 0010/0090
+
+ex 3002. 1000
+ex 4206. 9000
+
+ex 2104. 1000
+
+ex 2103. 1000/2000,
+9000
+
+Désignation de la marchandise
+
+Numéro du tarif douanier
+
+Emoluments perçus par l'Office vétérinaire fédéral
+
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+48.—
+48.—
+
+48.—
+
+48.—
+
+280.—
+
+280.—
+
+280.—
+280.—
+
+280.—
+
+560.—
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+—.40
+
+par 100 kg
+brut
+
+—.04
+
+par œuf
+
+—.40
+—.40
+
+par 1000 unités
+d’application
+
+—.56
+
+—.56
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+20.—
+
+par 100 kg
+brut
+
+1.—
+
+par œuf
+
+10.—
+10.—
+
+par 1000 unités
+d’application
+
+20.—
+
+4.—
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+48.—
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+916.472
+
+20
+
+1501. 0012/0013,
+0022/0023
+1502. 0011/0019
+1503. 0010
+1505. 0011, 0091
+ex 1506. 0011/0019
+ex 1516. 1010
+1517. 1010, 9010
+
+0508. 0091
+ex 0508. 0099
+ex 0511. 9110/9919
+
+ex 0508. 0010
+
+0505. 9011
+ex 0506. 1000/9000
+
+ex 0504. 0010/0090
+
+ex 0209. 0011/0020
+
+Numéro du tarif douanier
+
+Agriculture
+
+—
+
+—
+—
+—
+
+—
+
+—
+—
+
+—
+
+—.25
+
+—.25
+—.25
+—.25
+
+—.25
+
+—.25
+—.25
+
+—.25
+
+—.25
+
+24.—
+
+24.—
+24.—
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+—.25
+
+—.25
+—.25
+—.25
+
+—.25
+
+—.25
+—.25
+
+—.25
+
+—.25
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+—
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+d. Aliments pour animaux, à l’exclusion
+des aliments pour animaux d’aquarium
+Lard sans parties maigres, graisse de porc et graisse de vo- 24.—
+lailles non fondues ni autrement extraites, frais, réfrigérés,
+congelés, salés ou en saumure, séchés ou fumés
+Boyaux, vessies et estomacs d’autres animaux que les pois- 24.—
+sons, entiers ou en parties, crus
+Poudres et déchets de plumes ou de parties de plumes
+24.—
+Os et cornillons, bruts, dégraissés, simplement préparés
+24.—
+(mais non découpés en forme), acidulés ou dégélatinés;
+poudre et déchets de ces matières
+Coquillages vides concassés, poudres et déchets de
+24.—
+coquillages vides
+Carapaces de crevettes, même moulues
+24.—
+Coquillages vides
+24.—
+Produits d’origine animale, non dénommés ni compris
+24.—
+ailleurs; animaux morts et parties de ceux-ci des numéros
+de tarif 0101 à 0105, autres animaux à onglons, gibier à
+plume ainsi qu’animaux du chapitre 03 ainsi que des souris,
+des rats et de leurs parties
+Graisses et huiles et leurs fractions (y compris huile de
+24.—
+stéarine, huile de saindoux, oléo-stéarine, oléo-margarine et
+huile de suif, graisse de suint et substances grasses dérivées,
+y compris la lanoline); préparations à base de telles graisses,
+huiles, fractions et autres; résidus de la préparation de telles
+graisses, huiles, fractions et autres
+
+Désignation de la marchandise
+
+916.472
+
+Gélatine de bœuf
+24.—
+Jouets à ronger pour chiens, en peaux d’animaux à onglons 24.—
+non tannées, sans additifs
+
+21
+
+—.25
+—.25
+
+—.25
+
+—
+
+—
+
+—.25
+—.25
+
+—.25
+
+—
+
+—
+—
+
+—
+
+—.25
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+—.25
+
+—.25
+
+—.25
+
+—.25
+—.25
+
+—.25
+
+—.25
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+—
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+
+916.472
+
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+Farines, poudres et agglomérés sous forme de pellets, de
+24.—
+viandes, d’abats, de poissons ou de crustacés, de mollusques
+ou d’autres invertébrés aquatiques, impropres à
+l’alimentation humaine, cretons
+Aliments pour animaux contenant des constituants d’origine 24.—
+animale (autres que constituants provenant du lait)
+
+Désignation de la marchandise
+
+e. Substances diverses pouvant être les vecteurs d’agents
+épizootiques
+ex 0504. 0010/0090 Produits bruts (sans traitement thermique), hormis la poudre 24.—
+de caillette pour la fabrication de fromage
+ex 0511. 9990
+Produits d’origine animale, non dénommés ni compris
+24.—
+ailleurs; animaux morts et parties de ceux-ci, des numéros
+de tarif 0101 à 0105 ainsi que d’autres animaux à onglons
+et du gibier à plume (animaux morts et parties de ceux-ci
+destinés à d’autres buts que l’alimentation d’animaux), à
+l’exclusion des souris, des rats, des cobayes, des hamsters
+dorés, des canaris ainsi que des parties de ceux-ci
+ex 0502. 1000/9000 Peaux, fourrures, soies, crins, laine, os, sabots, onglons,
+24.—
+ex 0503. 0010/0090 cornes, trophées d’animaux à onglons et d’espèce équine
+ex 0505. 1010, 9019/ ainsi que dépouilles d’oiseaux, plumes, bruts
+9090
+ex 0506. 1000/9000
+ex 0507. 1000/9000
+
+ex 2309. 1010/1099,
+9011/9020,
+9041/9090
+ex 3503. 0000
+ex 4205. 0090
+
+1518. 0098
+ex 1522. 0000
+2301. 1011/1019,
+2010
+
+Numéro du tarif douanier
+
+Emoluments perçus par l'Office vétérinaire fédéral
+
+Désignation de la marchandise
+
+22
+
+—.25
+20.—
+1000.—
+—.25
+
+—.25
+
+—
+—
+—
+
+—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+—.25
+
+1000.—
+—.25
+
+20.—
+
+—.25
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+—
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+
+916.472
+
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+ex 4101. 2000/9000
+ex 4102. 1000/2900
+ex 4103. 1000/9000
+ex 4301. 3000, 6000/
+9000
+ex 5101. 1100/1990
+ex 5102. 1100/2000
+ex 5103. 1000/3000
+ex 0510. 0000
+Substances animales utilisées pour la préparation de produits 24.—
+pharmaceutiques
+ex 3002. 1000, 3000/ Produits immunologiques à usage vétérinaire
+24.—
+9000
+ex 3002. 9000
+Germes pathogènes pour les animaux
+24.—
+ex 1501. 0018, 0019, Graisses et huiles et leurs fractions (y compris huile de
+24.—
+0028/0029 stéarine, huile de saindoux, oléo-stéarine, oléo-margarine et
+ex 1502. 0091/0099 huile de suif, graisse de suint et substances grasses dérivées,
+ex 1503. 0091/0099 y compris la lanoline); préparations à base de telles graisses,
+ex 1505. 0019, 0099 huiles, fractions et autres; résidus de la préparation de telles
+ex 1506. 0091/0099 graisses, huiles, fractions et autres
+ex 1516. 1091/1099
+ex 1517. 1061/1099,
+9061/9099
+ex 1518. 0099
+ex 1522. 0000
+ex 0502. 1000/9000 Déchets animaux destinés à l’élimination
+24—
+ex 0504. 0039/0090
+ex 0505. 9019/9090
+ex 0506. 1000/9000
+ex 0507. 1000/9000
+ex 0508. 0010, 0099
+ex 0511. 9190, 9990
+
+Numéro du tarif douanier
+
+Agriculture
+
+23
+
+53
+
+RS 453.1
+
+ex 4301. 6000/9000
+
+ex 4103. 1000/9000
+
+ex 4102. 1000/2900
+
+ex 1521. 9010/9020
+ex 4101. 2000/9000
+
+ex 1504. 3010/3099
+
+Numéro du tarif douanier
+
+5.—
+
+13.—
+
+—
+
+5.—
+
+5.—
+
+5.—
+5.—
+
+—
+
+—
+
+—
+
+—
+—
+
+5.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+13.—
+
+5.—
+
+5.—
+
+5.—
+
+5.—
+5.—
+
+5.—
+
+Emolument mini- Emolument par
+mal par envoi
+unité
+
+—
+
+Provenance: autres pays
+
+Provenance: Communauté européenne et Norvège
+
+916.472
+
+Emolument mini- Emolument maxi- Emolument par
+mal par envoi
+mal par envoi
+unité
+
+f. Contrôles de marchandises requis par la Convention
+sur la conservation des espèces
+Graisses et huiles et leurs fractions, de baleine, même
+24.—
+raffinées mais non chimiquement modifiées (à l’exclusion
+de l’huile de foie médicinale)
+Blanc de baleine (spermaceti)
+24.—
+Peaux brutes de bovins ou d’équidés, à l’exclusion de celles 24.—
+d’animaux domestiques
+Peaux brutes d’ovins, à l’exclusion de celles d’animaux
+24.—
+domestiques
+Autres peaux brutes, à l’exclusion de celles d’animaux
+24.—
+domestiques
+Pelleteries brutes, à l’exclusion de celles d’agneaux, chèvres, 24.—
+cabris, lapins, visons, ratons-laveurs, myopotames, rats
+musqués, castors, renards communs, renards d’élevage et
+cervidés européens
+Autres marchandises qui, d’après l’ordonnance du 16 juin 24.—
+1975 sur les contrôles dans le cadre de la convention sur
+la conservation des espèces53, sont soumises à la visite
+vétérinaire à la frontière
+
+Désignation de la marchandise
+
+Emoluments perçus par l'Office vétérinaire fédéral
+
+916.472
+
+24
+
+Agriculture
