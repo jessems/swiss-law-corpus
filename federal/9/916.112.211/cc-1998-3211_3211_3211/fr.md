@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordonnance du 7 décembre 1998 sur la fixation de droits de douane et sur l'importation de céréales, de matières fourragères, de paille et de marchandises dont les déchets de transformation servent à l'alimentation des animaux (Ordonnance sur l'importation de céréales et de matières fourragères)"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20030801-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,13 +18,12 @@ de céréales, de matières fourragères, de paille
 et de marchandises dont les déchets de transformation
 servent à l’alimentation des animaux
 (Ordonnance sur l’importation de céréales et de matières fourragères)1
-du 7 décembre 1998 (Etat le 22 juillet 2003)
+du 7 décembre 1998 (Etat le 30 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)2;
 vu l’art. 18, al. 2, de la loi fédérale 1er octobre 1925 sur les douanes3,
 arrête:
-
 Art. 1
 
 Fixation des droits de douane
@@ -45,8 +44,8 @@ pour les marchandises dont les déchets de transformation servent à l’aliment
 des animaux.
 
 2 Simultanément à l’adaptation des droits de douane selon l’al. 1, le Département
-fédéral des finances fixe les droits de revers.
 
+fédéral des finances fixe les droits de revers.
 Art. 2
 
 Importation de céréales secondaires destinées à l’alimentation
@@ -100,17 +99,20 @@ s’engagent à utiliser pour l’alimentation humaine au moins 15 % de l’avoi
 et de l’orge comestibles et au moins 45 % du maïs comestible.
 
 3 L’office se prononce par voie de décision sur les requêtes concernant le droit
-d’importer.
 
+d’importer.
 Art. 2a7
 
 Contingent tarifaire de blé dur
 
 1 La répartition du contingent tarifaire no 26 (blé dur) n’est pas réglementée.
-2 Seules ont le droit d’importer du blé dur au taux du contingent, les personnes morales et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur
+2 Seules ont le droit d’importer du blé dur au taux du contingent, les personnes mo-
+
+rales et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur
 l’approvisionnement du pays8, disposent d’un permis général d’importation délivré
 par la réservesuisse.9
 3 Le blé dur importé au taux du contingent doit servir à fabriquer en moyenne, au
+
 cours d’un trimestre civil, au moins 64 % de produits de la mouture. Ces derniers
 doivent être utilisés comme semoule de cuisine pour l’alimentation de l’homme ou
 comme fins finots pour la fabrication de pâtes alimentaires; les fins finots doivent
@@ -135,7 +137,7 @@ Introduite par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv.
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
 (RO 2001 326).
 RS 531
-Nouvelle teneur selon le ch. 11 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
 
 Importation de semences de céréales et de matières fourragères
@@ -154,10 +156,9 @@ mise aux enchères.
 et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement
 du pays11, sont titulaires d’un permis général d’importation délivré par la réservesuisse.12
 3 L’office peut mettre aux enchères le contingent tarifaire en plusieurs tranches,
-échelonnées dans le temps.
-4 La part de contingent tarifaire attribuée à un enchérisseur se monte au maximum à
 
-20 % de la quantité du contingent tarifaire misée.
+échelonnées dans le temps.
+4 ...13
 5 L’office fixe la période durant laquelle le blé panifiable attribué peut être importé.
 
 Art. 3
@@ -194,21 +195,23 @@ Paiement ultérieur de droits de douane
 
 1 Les marchandises figurant dans l’annexe 1 de l’ordonnance générale du 7 décem-
 
-bre 1998 sur l’importation de produits agricoles13 qui ne sont pas déclarées comme
+bre 1998 sur l’importation de produits agricoles14 qui ne sont pas déclarées comme
 étant destinées à l’alimentation des animaux lors du dédouanement peuvent être utilisées pour l’affouragement de ces derniers, en moyenne d’une année civile, à raison
 de 10 kg au maximum pour 100 kg brut de marchandise; sont exclus, les produits
-transformés pour lesquels le DFE a fixé des valeurs de rendement. Si la quantité
+transformés pour lesquels le Département fédéral de l’économie (DFE) a fixé des
 
 10
 11
 12
 13
+14
 
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
 (RO 2001 326).
 RS 531
-Nouvelle teneur selon le ch. 11 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
 matière d’approvisionnement économique du pays (RS 531.12).
+Abrogé par le ch. I de l'O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5417).
 RS 916.01
 
 3
@@ -217,20 +220,25 @@ RS 916.01
 
 Agriculture
 
-maximale est dépassée, les droits de douane prévus doivent être payés sur la différence.
+valeurs de rendement. Si la quantité maximale est dépassée, les droits de douane
+prévus doivent être payés sur la différence.
 1bis L’entreprise qui ne respecte pas les rendements prévus à l’art. 2, al. 2, let. f et à
-l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur le rendement minimal au taux hors contingent applicable au moment de la naissance de l’obligation de
-payer la somme due à titre de droits de douane. Si ce moment ne peut être déterminé, on prélève alors les droits de douane les plus élevés applicables au cours du
-trimestre civil concerné.14
+
+l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur le rendement minimal
+au taux hors contingent applicable au moment de la naissance de l’obligation de
+payer la somme due à titre de droits de douane. Si ce moment ne peut être déterminé,
+on prélève alors les droits de douane les plus élevés applicables au cours du trimestre
+civil concerné.15
 1ter L’entreprise qui ne respecte pas, pour des raisons qualitatives, les rendements
+
 prévus à l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur la différence
 par rapport au rendement minimal, numéro de tarif 1101.0031, au taux applicable au
 moment de la naissance de l’obligation de payer la somme due à titre de droits de
 douane. Si ce moment ne peut être déterminé, on prélève alors les droits de douane
-les plus élevés applicables au cours du trimestre civil concerné.15
+les plus élevés applicables au cours du trimestre civil concerné.16
 2 L’Administration fédérale des douanes décide du paiement ultérieur sur la base des
-avis des entreprises de transformation ou des contrôles qu’elle y a effectués.
 
+avis des entreprises de transformation ou des contrôles qu’elle y a effectués.
 Art. 5
 
 Réserve pour paiement ultérieur
@@ -245,9 +253,9 @@ Exécution
 
 n’en dispose pas autrement.
 2 L’exécution de l’ordonnance du DFE du 7 décembre 1998 sur le régime douanier
-préférentiel accordé aux aliments pour animaux et aux oléagineux16 incombe à
-l’Administration fédérale des douanes.
 
+préférentiel accordé aux aliments pour animaux et aux oléagineux17 incombe à
+l’Administration fédérale des douanes.
 Art. 7
 
 Disposition transitoire
@@ -255,9 +263,9 @@ Disposition transitoire
 En ce qui concerne les marchandises dédouanées, entreposées comme réserves obligatoires avant le 1er juillet 1995, les suppléments de prix non acquittés doivent l’être
 au moment de la réduction. Le montant est calculé selon les droits de douane applicables à la date de la réduction.
 
-14
 15
 16
+17
 
 4
 
@@ -269,7 +277,7 @@ RS 916.112.231
 
 Importation de semences de céréales et de matières fourragères
 
-Art. 7a17
+Art. 7a18
 
 916.112.211
 
@@ -283,7 +291,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-17
+18
 
 Introduit par le ch. I de l’O du 15 juin 2001 (RO 2001 1658).
 
@@ -293,7 +301,7 @@ Introduit par le ch. I de l’O du 15 juin 2001 (RO 2001 1658).
 
 Agriculture
 
-Annexe18
+Annexe19
 (art. 1, al. 1, 3, al. 1 et 2)
 
 Produits relevant de l’ordonnance
@@ -306,8 +314,8 @@ Désignation de la marchandise
 0508.
 0091 – – carapaces de crevettes, même moulues, pour l’alimentation des animaux
 0511.
-Produits d’origine animale, non dénommés ni compris ailleurs; animaux
-morts des chapitres 1 ou 3, impropres à l’alimentation humaine:
+Produits d’origine animale, non dénommés ni compris ailleurs; animaux morts
+des chapitres 1 ou 3, impropres à l’alimentation humaine:
 – – produits de poissons ou de crustacés, mollusques ou autres invertébrés
 aquatiques; animaux morts du chapitre 3:
 9110 – – – petits poissons (à l’exclusion des poissons frais, salés ou congelés),
@@ -348,7 +356,7 @@ Wilczek:
 3111 – – – – pour l’alimentation des animaux
 3112 – – – – pour usages techniques
 3113 – – – – pour la fabrication de la bière
-18
+19
 
 6
 
@@ -447,7 +455,9 @@ Numéro du tarif
 5081
 5092
 0901.
+
 9011
+
 1001.
 1011
 1021
@@ -996,6 +1006,7 @@ d’huile
 – décortiquées:
 0040 – – pour l’alimentation des animaux, autres que celles pour la fabrication
 d’huile
+– – pour la fabrication d’huile:
 
 15
 
@@ -1007,7 +1018,6 @@ Agriculture
 
 Désignation de la marchandise
 
-– – pour la fabrication d’huile:
 0041 – – – pour l’alimentation des animaux
 – – – pour la fabrication d’huile comestible:
 0053 – – – – par extraction
@@ -1064,6 +1074,8 @@ d’huile
 – graines de moutarde:
 5010 – – pour l’alimentation des animaux, autres que celles pour la fabrication
 d’huile
+– – pour la fabrication d’huile:
+5021 – – – pour l’alimentation des animaux
 
 16
 
@@ -1075,8 +1087,6 @@ Numéro du tarif
 
 Désignation de la marchandise
 
-– – pour la fabrication d’huile:
-5021 – – – pour l’alimentation des animaux
 – – – pour la fabrication d’huile comestible:
 5023 – – – – par extraction
 5024 – – – – par pressage
@@ -1138,6 +1148,8 @@ ex
 Farines de graines ou de fruits oléagineux, autres que la farine de moutarde:
 – de fèves de soja:
 1010 – – pour l’alimentation des animaux
+– autres:
+9010 – – pour l’alimentation des animaux
 
 17
 
@@ -1145,29 +1157,55 @@ Farines de graines ou de fruits oléagineux, autres que la farine de moutarde:
 
 Numéro du tarif
 
+1209.
+1010
+
+2911
+2912
+
+9911
+9912
+9991
+1212.
+
+1091
+2010
+9110
+9911
+9991
+1213.
+0091
+0099
+1214.
+
+1010
+9011
+9019
+1404.
+
+18
+
+9010
+
 Agriculture
 
 Désignation de la marchandise
 
-– autres:
-9010 – – pour l’alimentation des animaux
-1209.
 Graines, fruits et spores à ensemencer:
 – graines de betteraves à sucre:
-1010 – – pour l’alimentation des animaux
+– – pour l’alimentation des animaux
 – graines fourragères, autres que les graines de betteraves:
 – – autres:
 – – – de vesces et de lupins:
-2911 – – – – pour l’alimentation des animaux
-2912 – – – – pour usages techniques
+– – – – pour l’alimentation des animaux
+– – – – pour usages techniques
 – autres:
 – – autres:
 – – – graines de tamarins:
-9911 – – – – pour l’alimentation des animaux
-9912 – – – – pour usages techniques
+– – – – pour l’alimentation des animaux
+– – – – pour usages techniques
 – – – autres:
-9991 – – – – pour l’alimentation des animaux
-1212.
+– – – – pour l’alimentation des animaux
 Caroubes, algues, betteraves à sucre et cannes à sucre, fraîches ou sèches,
 réfrigérées, congelées ou sèches, même pulvérisées; noyaux et amandes de
 fruits et autres produits végétaux (y compris les racines de chicorée non
@@ -1175,38 +1213,33 @@ torréfiées de la variété Cichorium intybus sativum) servant principalement �
 l’alimentation humaine, non dénommés ni compris ailleurs:
 – caroubes, y compris les graines de caroubes:
 – – autres:
-1091 – – – pour l’alimentation des animaux
+– – – pour l’alimentation des animaux
 – algues:
-2010 – – farines pour l’alimentation des animaux
+– – farines pour l’alimentation des animaux
 – autres:
 – – betteraves à sucre:
-9110 – – – pour l’alimentation des animaux
+– – – pour l’alimentation des animaux
 – – autres:
 – – – racines de chicorée, séchées:
-9911 – – – – pour l’alimentation des animaux
+– – – – pour l’alimentation des animaux
 – – – autres:
-9991 – – – – pour l’alimentation des animaux
-1213.
+– – – – pour l’alimentation des animaux
 Pailles et balles de céréales brutes, même hachées, moulues, pressées ou agglomérées sous forme de pellets:
 – autres:
-0091 – – pailles, non travaillées
-0099 – – autres
-1214.
+– – pailles, non travaillées
+– – autres
 Rutabagas, betteraves fourragères, racines fourragères, foin, luzerne, trèfle,
 sainfoin, choux fourragers, lupins, vesces et produits fourragers similaires,
 même agglomérés sous forme de pellets:
 – farine et agglomérés sous forme de pellets de luzerne:
-1010 – – pour l’alimentation des animaux
+– – pour l’alimentation des animaux
 – autres:
 – – pour l’alimentation des animaux:
-9011 – – – foin, brut
-9019 – – – autres
-1404.
+– – – foin, brut
+– – – autres
 Produits végétaux non dénommés ni compris ailleurs:
-9010 – – noyaux de dattes, leurs produits et déchets ainsi que les brisures de
+– – noyaux de dattes, leurs produits et déchets ainsi que les brisures de
 guarée pour l’alimentation des animaux
-
-18
 
 Importation de semences de céréales et de matières fourragères
 
@@ -1332,6 +1365,8 @@ Numéro du tarif
 
 1110
 
+1911
+
 20
 
 Agriculture
@@ -1391,6 +1426,7 @@ même raffinées, mais non chimiquement modifiées:
 – – autres:
 – – – fractions ayant un point de fusion situé au-dessus de celui de l’huile de
 coco (coprah):
+– – – – pour l’alimentation des animaux
 
 Importation de semences de céréales et de matières fourragères
 
@@ -1400,7 +1436,6 @@ Numéro du tarif
 
 Désignation de la marchandise
 
-1911 – – – – pour l’alimentation des animaux
 – – – autres:
 1991 – – – – pour l’alimentation des animaux
 – huiles de palmiste ou de babassu et leurs fractions:
@@ -1555,7 +1590,9 @@ Numéro du tarif
 1703.
 9091
 1802.
+
 0010
+
 1905.
 
 9021
@@ -1701,15 +1738,15 @@ sucrerie:
 – – pour l’alimentation des animaux
 – drêches et déchets de brasserie ou de distillerie:
 – – pour l’alimentation des animaux
-Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme
-de pellets, de l’extraction de l’huile de soja:
+Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de
+pellets, de l’extraction de l’huile de soja:
 – pour l’alimentation des animaux
-Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme
-de pellets, de l’extraction de l’huile d’arachide:
+Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de
+pellets, de l’extraction de l’huile d’arachide:
 – pour l’alimentation des animaux
-Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme
-de pellets, de l’extraction de graisses ou huiles végétales, autres que ceux des
-nos 2304 ou 2305:
+Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme de
+pellets, de l’extraction de graisses ou huiles végétales, autres que ceux des nos
+2304 ou 2305:
 – de coton:
 – – pour l’alimentation des animaux
 – de lin:
