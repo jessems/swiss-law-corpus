@@ -1,133 +1,234 @@
 ---
 jurisdiction: "BS"
 number: "340.250"
-title: "Vereinbarung der nordwestschweizerischen Kantone über die regionale Durchführung von Inspektionen in Betrieben und Unternehmen, die Arzneimittel herstellen oder mit solchen Grosshandel betreiben"
+title: "Vereinbarung der nordwestschweizerischen Kantone über die Führung eines regionalen Heilmittelinspektorates"
 lang: "de"
-version: "1974-03-08"
-source: "https://www.lexfind.ch/tolv/18059/de"
+version: "2003-07-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.250/versions/4551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4227"
-format: "pdf"
+format: "lexwork"
 ---
 
-Inspektionen in pharmazeutischen Betrieben: Interkant. Vereinbarung
-
 340.250
 
-Vereinbarung der nordwestschweizerischen Kantone
-über die regionale Durchführung von Inspektionen
-in Betrieben und Unternehmen, die Arzneimittel herstellen
-oder mit solchen Grosshandel betreiben
-Vom 30. Oktober / 31. Juli / 24. September 1973 /
-14. Februar / 8. März 19741)
-Die Regierungen der Kantone Bern, Solothurn, Basel-Stadt, BaselLandschaft und Aargau, gestützt auf die Vereinbarung vom 21. Januar
-1972 über die gegenseitige Information und Zusammenarbeit der nordwestschweizerischen Kantone2) sowie in Ausführung von Art. 3 Abs. 2
-und 3 der Interkantonalen Vereinbarung vom 3. Juni 1971 über die
-Kontrolle der Heilmittel3), schliessen folgende Vereinbarung:
-§ 1. Zur Durchführung von Inspektionen in Betrieben und Unternehmen, die Arzneimittel herstellen oder mit solchen Grosshandel betreiben, wird im Gebiet der Kantone Bern, Solothurn, Basel-Stadt, Basel-Landschaft und Aargau eine gemeinsame regionale Fachstelle mit
-Sitz in Basel geschaffen.
-§ 2. Die regionale Fachstelle besorgt für die Vereinbarungskantone
-die in der Interkantonalen Vereinbarung über die Kontrolle der Heilmittel und den Vollzugserlassen vorgeschriebenen Betriebsinspektionen nach den Richtlinien der Interkantonalen Kontrollstelle für Heilmittel (IKS) betreffend die Herstellung von Arzneimitteln und den
-Grosshandel mit solchen. Sie handelt in ihrem Aufgabenbereich selbständig.
-§ 3. Die regionale Fachstelle wird von einem vollamtlich angestellten
-Fachmann mit abgeschlossenem Hochschulstudium (Apotheker, Chemiker, Naturwissenschafter) geleitet. Ihm ist das erforderliche administrative Personal beigegeben. In besonderen Fällen kann der Leiter der
-regionalen Fachstelle zusätzlich entsprechend ausgebildete Inspektoren oder Fachspezialisten beiziehen.
-§ 4. Die Inspektionstätigkeit der regionalen Fachstelle erstreckt sich
-auf Betriebe und Unternehmen, die Arzneimittel inkl. Tierarzneimittel
-herstellen oder mit solchen Grosshandel betreiben. Unter die Tierarzneimittel fallen auch die Medizinalfutter sowie die nicht verwendungsfertigen Arzneistoffe, Vormischungen und Konzentrate, die zum Einmischen in Futtermittel bestimmt sind.
+Vereinbarung der nordwestschweizerischen Kantone über die Führung eines regionalen Heilmittelinspektorates
 
-1)
+Vom 16. Juli 2003 (Stand 16. Juli 2003)
 
-Hier erstmals publiziert.
-Diese Vereinbarung ist ersetzt worden durch die Vereinbarung über die Nordwestschweizer Regierungskonferenz vom 11. 6. 2004 (SG 118.400).
-3)
-Diese Vereinbarung ist aufgehoben. Massgebend ist jetzt das Heilmittelgesetz
-vom 15. 12. 2000 (SR 812.21).
-2)
+Die Regierungen der Kantone Bern, Luzern, Solothum, Basel-Stadt, Basel-Landschaft und Aargau schliessen in Ausführung von Art. 60 Abs. 3 des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (Heilmittelgesetz, HMG)[^1] folgende Vereinbarung:
 
-1
-1. 1. 2006 72
+# I. Allgemeines
 
-340.250
+###### § 1 Name, rechtliche Natur, Sitz
 
-Heilmittelkontrolle / Gifte
+<sup>1</sup> Die Vereinbarungskantone betreiben ein Heilmittelinspektorat unter dem Namen „Regionales Heilmittelinspektorat der Nordwestschweiz" (RHI, im Folgenden ,Inspektorat' genannt).
 
-2
+<sup>2</sup> Das Inspektorat ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Es ist in seiner Organisation und Betriebsführung selbständig.
 
-Die Inspektionstätigkeit umfasst Basisinspektionen, arzneiformspezifische und produktenspezifische Inspektionen. Die Basisinspektionen sind periodisch zu wiederholen, in der Regel alle vier Jahre. Die
-übrigen Inspektionen werden von Fall zu Fall auf Anforderung eines
-Kantons, der IKS oder der Firmen durchgeführt.
-3
-Die regionale Fachstelle orientiert die zuständige kantonale Sanitätsdirektion über vorgesehene Inspektionen und erstattet über deren Ergebnis zuhanden dieser Direktion, der IKS und der inspizierten Betriebe und Unternehmen einen Inspektionsbericht.
-4
-Die regionale Fachstelle unterstützt die IKS bei der Durchführung
-von Inspektionen, welche diese aufgrund von Art. 13 Abs. 5 der Interkantonalen Vereinbarung über die Kontrolle der Heilmittel durchführt.
-§ 5. Aufgrund ihrer Inspektionstätigkeit stellt die regionale Fachstelle der zuständigen kantonalen Sanitätsdirektion Antrag:
-a) zu Bewilligungsgesuchen betreffend Herstellung von oder Grosshandel mit Arzneimitteln gemäss § 4 Abs. 1;
-b) betreffend Einschränkung oder Entzug von Herstellungs- oder
-Grosshandelsbewilligungen;
-c) betreffend Anordnung von Massnahmen zur Behebung unzulänglicher Zustände in den inspizierten Betrieben und Unternehmungen sowie betreffend Kontrolle ihrer Durchführung.
-§ 6. Die regionale Fachstelle untersteht der Oberaufsicht der regionalen Konferenz der Sanitätsdirektoren der Vereinbarungskantone.
-2
-Die Konferenz ist für folgende Belange zuständig:
-a) Erlass des Betriebsreglementes und des Pflichtenheftes des Leiters der regionalen Fachstelle;
-b) Antragstellung für die Wahl des Leiters der Fachstelle;
-c) Erlass des Gebührentarifs für Inspektionen;
-d) Genehmigung von Stellenplan, Budget, Jahresrechnung und Jahresbericht der regionalen Fachstelle.
-3
-Als fachtechnische Oberinstanz ist für die regionale Fachstelle die
-IKS zuständig.
-4
-Die regionale Fachstelle ist administrativ dem Sanitätsdepartement
-des Kantons Basel-Stadt angegliedert.
-5
-Die Wahl des Leiters und des administrativen Personals erfolgt durch
-die zuständigen Organe des Kantons Basel-Stadt.
-§ 7. Für die Dienstverhältnisse des Personals der regionalen Fachstelle, inbesondere hinsichtlich Lohn, Fürsorgeleistungen und Zugehörigkeit zur staatlichen Pensions-, Witwen- und Waisenkasse, gelten die
-entsprechenden beamtenrechtlichen Erlasse des Kantons Basel-Stadt.
-§ 8. Der Betriebskostenüberschuss der regionalen Fachstelle wird
-von den Vereinbarungskantonen gemeinsam getragen. Hievon werden
-2
-/3 nach Inanspruchnahme und 1/3 nach Einwohnerzahl der Kantone verrechnet.
+<sup>3</sup> Es kann zur Erfüllung einzelner Aufgaben Dritte beiziehen.
 
-2
+<sup>4</sup> Sitz des Inspektorats ist Basel-Stadt.
 
-Inspektionen in pharmazeutischen Betrieben: Interkant. Vereinbarung
+###### § 2 Zweck und Aufgaben
 
-340.250
+<sup>1</sup> Das RHI ist ein Inspektorat der Kantone im Sinne von Art. 60 Abs. 3 HMG und erfüllt zu diesem Zweck die Anforderungen des nationalen und des für die Schweiz massgebenden internationalen Rechts.
 
-§ 9. Diese Vereinbarung tritt mit der Unterzeichnung in Kraft. Vorbehalten bleibt eine vom Staatsrecht eines Vereinbarungskantons allenfalls geforderte parlamentarische Genehmigung.
-2
-Die Vereinbarung kann jeweils auf Ende einer zweijährigen Periode
-unter Einhaltung einer Kündigungsfrist von einem Jahr gekündigt werden, erstmals auf den 31. Dezember 1975.
-Basel, den 30. Oktober 1973
+<sup>2</sup> Das Inspektorat erfüllt die folgenden Aufgaben:
+
+- a) Inspektion von Firmen und Institutionen, die Tätigkeiten im Heilmittelbereich durchführen, welche der Bewilligungspflicht von Swissmedic unterstehen.
+- b) Inspektion von Firmen oder Institutionen, die Tätigkeiten im Heilmittelbereich durchführen, welche der Bewilligungspflicht der Kantone unterstehen, sofern diese Aufgabe durch den jeweiligen Vereinbarungskanton an das Inspektorat übertragen wurde.
+- c) Inspektion von Firmen oder Institutionen, gestützt auf andere Rechtsgrundlagen, sofern die entsprechende Aufgabe durch den jeweiligen Vereinbarungskanton an das Inspektorat übertragen wurde.
+- d) Inspektionen und Erbringen weiterer Dienstleistungen für Kantone, einzelne Behörden oder Private auf Vereinbarung und gegen kostendeckende Entschädigung. Aufträge können auch aus Nichtvereinbarungskantonen erteilt werden.
+
+<sup>3</sup> Aufträge oder Arbeiten nach § 2 Abs. 2 lit. c und d müssen vom Inspektoratsrat bewilligt werden.
+
+<sup>4</sup> Gestützt auf Art. 58 HMG stellt das Inspektorat auf Grund der durchgeführten Inspektionen Antrag an Swissmedic oder an den zuständigen Kanton auf Erteilung, Erweiterung, Einschränkung, Änderung oder Entzug von pharmazeutischen Bewilligungen oder auf Anordnung anderer Verwaltungsmassnahmen.
+
+# II. Organe und Zuständigkeiten
+
+###### § 3 Organe
+
+<sup>1</sup> Organe des Inspektorats sind:
+
+- a) Inspektoratsrat;
+- b) die Inspektoratsleiterin oder der Inspektoratsleiter;
+- c) die Revisionsstelle.
+
+<sup>2</sup> Jeder Kanton entsendet eine Vertreterin oder einen Vertreter in den Inspektoratsrat. Die Sanitätsdirektorenkonferenz Nordwestschweiz (SDK NWCH)[^2] bestimmt die Präsidentin oder den Präsidenten aus deren Mitte.
+
+<sup>3</sup> Die Amtsperiode der Inspektoratsratsmitglieder beträgt vier Jahre.
+
+<sup>4</sup> Die SDK NWCH[^3] hat jedoch beim Vorliegen wichtiger Gründe ein jederzeitiges Abberufungsrecht.
+
+<sup>5</sup> Die SDK NWCH[^4] ernennt die Inspektoratsleiterin oder den Inspektoratsleiter.
+
+<sup>6</sup> Die SDK NWCH[^5] bezeichnet die Revisionsstelle. Die Revisorinnen und Revisoren müssen vom Inspektoratsrat und den Gesundheitsdepartementen der Vereinbarungskantone unabhängig sein.
+
+###### § 4 Zuständigkeiten
+
+<sup>1</sup> Der Inspektoratsrat:
+
+- a) bringt die Interessen des Inspektorats gegenüber der SDK NWCH[^6] ein;
+- b) überwacht die Erfüllung der gesetzlichen und vertraglichen Aufgaben;
+- c) bewilligt die Übernahme von Aufträgen oder Arbeiten nach § 2 Abs. 2 lit. c und d;
+- d) stellt der SDK NWCH[^7] Antrag auf die Höhe der Zuschüsse der Vereinbarungskantone;
+- e) übernimmt regelmässig oder auf Wunsch zuhanden der SDK NWCH[^8] das Reporting;
+- f) erfüllt weitere Aufgaben, die ihm die SDK NWCH[^9] zuweist.
+
+<sup>2</sup> Die Inspektoratsleiterin oder der Inspektoratsleiter:
+
+- a) führt das Inspektorat in administrativer und fachlicher Hinsicht;
+- b) ist dem Inspektoratsrat gegenüber für die Geschäftsführung verantwortlich und berichtet diesem regelmässig sowie bei besonderen Vorkommnissen;
+- c) vertritt das Inspektorat gegen aussen.
+
+<sup>3</sup> Die Revisionsstelle erfüllt die Aufgaben und Anforderungen analog den Art. 728, 729, 729b Abs. 1 und 730 des Schweizerischen Obligationenrechts. Insbesondere:
+
+- a) prüft sie, ob die Buchführung und die Jahresrechnung sowie der Antrag über die Verwendung des Bilanzgewinnes Gesetz und Geschäftsreglement entsprechen;
+- b) berichtet sie dem Inspektoratsrat und der SDK NWCH[^10] schriftlich über das Ergebnis ihrer Prüfung.
+
+###### § 5 Aufsicht
+
+<sup>1</sup> Das Inspektorat untersteht der Aufsicht der SDK NWCH[^11].
+
+<sup>2</sup> Die Konferenz ist für folgende Belange zuständig:
+
+- a) Genehmigung des Geschäftsreglementes und des Pflichtenheftes der Inspektoratsleiterin oder des Inspektoratsleiters;
+- b) Genehmigung des Gebührentarifs für Inspektionen;
+- c) Genehmigung von Budget, Jahresrechnung und Jahresbericht des Inspektorats;
+- d) Abberufung von Mitgliedern des Inspektoratsrats.
+
+# III. Personal
+
+###### § 6 Anstellungsverhältnis
+
+<sup>1</sup> Das Inspektorat stellt sein Personal öffentlich-rechtlich an. Es gelten die Bestimmungen des Schweizerischen Obligationenrechts analog.
+
+<sup>2</sup> Die Grundsätze des Anstellungsverhältnisses befinden sich im Geschäftsreglement.
+
+<sup>3</sup> Bei Rechtsstreitigkeiten gilt das öffentliche Verfahrensrecht des Sitzkantons.
+
+<sup>4</sup> Zur Wahrung von Geheimnissen und der Vertrauenswürdigkeit unterstehen die Mitarbeitenden des Inspektorates den Art. 312-317 und 320 des Schweizerischen Strafgesetzbuches.
+
+###### § 7 Berufliche Vorsorge und Lohnadministration
+
+<sup>1</sup> Der Inspektoratsrat ist frei, die berufliche Vorsorge über kantonale oder private Institutionen sicherzustellen.
+
+<sup>2</sup> Die Lohnadministration kann an kantonale oder private Leistungserbringer übertragen werden.
+
+# IV. Finanzierung und Haftung
+
+###### § 8 Finanzierung
+
+<sup>1</sup> Die volle Selbstfinanzierung ist anzustreben.
+
+<sup>2</sup> Der Betriebskostenüberschuss des Inspektorats wird von den Vereinbarungskantonen gemeinsam getragen. Hievon werden ⅔ nach Inanspruchnahme und ⅓ nach Einwohnerzahl der Kantone (gemäss BFS) verrechnet.
+
+<sup>3</sup> Reserven aus einem allfälligen Gewinn dienen zur Finanzierung künftiger Investitionen und zur Deckung allfälliger späterer Verluste.
+
+###### § 9 Haftung
+
+<sup>1</sup> Das Inspektorat haftet für seine Verbindlichkeiten und verfügt zu diesen Zweck über eine Haftpflichtversicherung. Subsidiär haften alle Vereinbarungskantone gemeinsam gemäss § 8 Abs. 2 hievor.
+
+<sup>2</sup> Sowohl das Inspektorat als auch die Kantone können bei vorsätzlichem oder grobfahrlässigem Handeln Rückgriff auf die fehlbare Person nehmen.
+
+# V. Schlussbestimmungen
+
+###### § 10 Beitritt zur Vereinbarung
+
+<sup>1</sup> Mit Zustimmung der Regierungen der Vereinbarungskantone können weitere Kantone der Vereinbarung beitreten.
+
+<sup>2</sup> Der Beitritt zur Vereinbarung wird gegenüber der SDK NWCH[^12] erklärt.
+
+###### § 11 Austritt aus der Vereinbarung
+
+<sup>1</sup> Der Austritt eines Kantons kann jederzeit auf das Ende des der Kündigung folgenden Kalenderjahres gegenüber der SDK NWCH[^13] erklärt werden.
+
+###### § 12 Abänderung der Vereinbarung
+
+<sup>1</sup> Die Abänderung der Vereinbarung steht vorbehältlich kantonaler Delegationsverbote in der Kompetenz der Kantonsregierungen.
+
+###### § 13 Inkrafttreten
+
+<sup>1</sup> Diese Vereinbarung tritt mit der Unterzeichnung durch alle Kantone in Kraft. Vorbehalten bleibt eine vom Staatsrecht eines Vereinbarungskantons allenfalls geforderte parlamentarische Genehmigung oder Volksabstimmung.
+
+###### § 14 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Vereinbarung der nordwestschweizerischen Kantone über die regionale Durchführung von Inspektionen in Betrieben und Unternehmen, die Arzneimittel herstellen oder mit solchen Grosshandel betreiben vom 30. Oktober / 31. Juli / 24. September 1973 / 14. Februar / 8. März 1974 wird aufgehoben.
+
+<sup>2</sup> Der Vertrag zwischen der Regionalen Fachstelle für Heilmittelkontrolle der Kantone AG, BL, BS, BE und SO und dem Sanitätsdepartement des Kantons Luzern vom 17. Oktober / 24. Oktober 1990 wird aufgehoben.
+
+Bern, den 16. 7. 2003
 
 Im Namen des Regierungsrates
-Der Präsident: Wyss
-Der Staatsschreiber: Frei
 
-Aarau, den 24. September 1973
+Der Präsident: Urs Gasche
 
-Im Namen des Regierungsrates
-Der Landammann: Ursprung
-Der Staatsschreiber: Suter
+Der Staatsschreiber: i. V. Renato Krähenbühl
 
-Liestal, den 31. Juli 1973
+Luzern, den 14. 2. 2003
 
 Im Namen des Regierungsrates
-Der Präsident: Lejeune
-Der Landschreiber i.V.: Bischoff
 
-Bern, den 14. Februar 1974
+Der Schultheiss: Margrit Fischer
 
-Im Namen des Regierungsrates
-Der Präsident: Jaberg
-Der Staatsschreiber: Josi
+Der Staatsschreiber: Viktor Baumeler
 
-Solothurn, den 8. März 1974
+Solothurn, den 19. 11. 2002
 
 Im Namen des Regierungsrates
-Der Landammann: Erzer
-Der Staatsschreiber: Egger
 
-3
-1. 1. 2006 72
+Der Landammann: Rolf Ritschard
+
+Der Staatschreiber: Konrad Schwaller
+
+Basel, den 15. 10. 2002
+
+Im Namen des Regierungsrates
+
+Der Präsident: Carlo Conti
+
+Der Staatsschreiber: Robert Heuss
+
+Liestal, den 10. 12. 2002
+
+Im Namen des Regierungsrates
+
+Die Präsidentin: Elsbeth Schneider-Kenel
+
+Der Landschreiber: Walter Mundschin
+
+Aarau, den 19. 6. 2003
+
+Im Namen des Regierungsrates
+
+Der Landamman: Peter Beyeler
+
+Der Staatsschreiber: Marc Pfirter
+
+00.00.0000
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.07.2003 | 16.07.2003 | Erlass | Erstfassung | 00.00.0000 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.07.2003 | 16.07.2003 | Erstfassung | 00.00.0000 |
+
+[^1]: SR 812.21.
+[^2]: Jetzt: Gesundheitsdirektorenkonferenz der Nordwestschweiz (GDK NWCH).
+[^3]: Jetzt: GDK NWCH.
+[^4]: Jetzt: GDK NWCH.
+[^5]: Jetzt: GDK NWCH.
+[^6]: Jetzt: GDK NWCH.
+[^7]: Jetzt: GDK NWCH.
+[^8]: Jetzt: GDK NWCH.
+[^9]: Jetzt: GDK NWCH.
+[^10]: Jetzt: GDK NWCH.
+[^11]: Jetzt: GDK NWCH.
+[^12]: Jetzt: GDK NWCH.
+[^13]: Jetzt: GDK NWCH.
