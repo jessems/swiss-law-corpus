@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20020101-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zolltarifgesetz
 632.10
 
 (ZTG)
-vom 9. Oktober 1986 (Stand am 9. Oktober 2001)
+vom 9. Oktober 1986 (Stand am 25. März 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 28 und 29 der Bundesverfassung1,
@@ -77,7 +77,8 @@ Gebrauchstarif
 
 1 Wenn es die Interessen der schweizerischen Volkswirtschaft erfordern, kann der
 
-Bundesrat Abkommen über Zollansätze vorläufig anwenden und die sich daraus ergebenden Zollansätze vorläufig in Kraft setzen. Ebenso kann er Zollansätze vorläufig in Kraft setzen, die sich aus Abkommen ergeben, die der Bundesrat nach Artikel 2 des Bundesgesetzes vom 25. Juni 19824 über aussenwirtschaftliche Massnahmen vorläufig anwenden kann.
+Bundesrat Abkommen über Zollansätze vorläufig anwenden und die sich daraus
+ergebenden Zollansätze vorläufig in Kraft setzen. Ebenso kann er Zollansätze vorläufig in Kraft setzen, die sich aus Abkommen ergeben, die der Bundesrat nach Artikel 2 des Bundesgesetzes vom 25. Juni 19824 über aussenwirtschaftliche Massnahmen vorläufig anwenden kann.
 2 Der Bundesrat kann Zollansätze, die sich im Verhältnis zu den in Zollverträgen gesenkten Ansätzen als überhöht erweisen, entsprechend herabsetzen.
 3 Wenn es die Interessen der schweizerischen Volkswirtschaft erfordern, kann der
 Bundesrat auch unabhängig von Zollverträgen nach Anhören der Zollexpertenkommission:
@@ -141,19 +142,19 @@ Werden durch ausländische Massnahmen oder ausserordentliche Verhältnisse im
 Ausland die Aussenhandelsbeziehungen der Schweiz derart beeinflusst, dass wesentliche schweizerische Wirtschaftsinteressen beeinträchtigt werden, kann der Bundesrat, für solange als es die Umstände erfordern, die in Betracht kommenden Zollansätze abändern oder, soweit Zollfreiheit besteht, Zölle einführen sowie andere geeignete Massnahmen treffen.
 
 4. Abschnitt:7 Aussenhandelsstatistik
-Art. 8
+Art. 88
 Über die Ein-, Aus- und Durchfuhr von Waren über die schweizerische Zollgrenze
 wird eine Statistik (Aussenhandelsstatistik) geführt.
 
-5. Abschnitt:8
+5. Abschnitt:9
 Änderungen des Generaltarifs durch den Bundesrat aufgrund
-internationaler Vereinbarungen9
-Art. 910
+internationaler Vereinbarungen10
+Art. 911
 
-Änderungen im Rahmen des Harmonisierten Systems11
+Änderungen im Rahmen des Harmonisierten Systems12
 
 1 Der Bundesrat ist ermächtigt, die vom Rat über die Zusammenarbeit auf dem Gebiete des Zollwesens nach Artikel 16 des Internationalen Übereinkommens vom
-14. Juni 198312 über das Harmonisierte System zur Bezeichnung und Codierung der
+14. Juni 198313 über das Harmonisierte System zur Bezeichnung und Codierung der
 Waren empfohlenen Änderungen anzunehmen und den Generaltarif anzupassen.
 2 Er kann gemäss Artikel 3 Absatz 1 Buchstabe c dieses Übereinkommens Tariflinien
 des Generaltarifs im Gebrauchstarif als statistische Linien führen, soweit dadurch
@@ -165,9 +166,11 @@ keine Änderung der Zollbelastung eintritt.
 10
 11
 12
+13
 
 Ursprünglich 5. Abschn. Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit
 1. Juli 1995 (AS 1995 1826 1828; BBl 1994 IV 950).
+Ursprünglich Art. 10.
 Ursprünglich 6. Abschn.
 Fassung gemäss Ziff. I des BG vom 30. April 1997, in Kraft seit 1. Okt. 1997
 (AS 1997 2236 2237; BBl 1997 II 1).
@@ -182,13 +185,13 @@ SR 0.632.11
 
 Schweizerischer Zolltarif
 
-Art. 9a13
+Art. 9a14
 
 Änderungen im Rahmen der WTO
 
-Der Bundesrat ist ermächtigt, den Generaltarif vorläufig zu ändern, wenn eine Änderung der Liste LIX-Schweiz-Liechtenstein14 provisorisch angewendet wird.
+Der Bundesrat ist ermächtigt, den Generaltarif vorläufig zu ändern, wenn eine Änderung der Liste LIX-Schweiz-Liechtenstein15 provisorisch angewendet wird.
 
-6. Abschnitt:15
+6. Abschnitt:16
 Anwendung internationaler Abkommen im Agrarbereich
 Art. 10
 
@@ -202,10 +205,10 @@ festsetzen; er nimmt dabei Rücksicht auf die anderen Wirtschaftszweige.
 
 scheidungsgrundlage für die Festsetzung der Zollansätze notwendigen Daten bezüglich Importmengen und -preise landwirtschaftlicher Erzeugnisse.
 3 Erfordern die Marktverhältnisse häufige Anpassungen, so kann der Bundesrat diese
-Kompetenz dem Eidgenössischen Volkswirtschaftsdepartement übertragen.16
+Kompetenz dem Eidgenössischen Volkswirtschaftsdepartement übertragen.17
 4 Unter Vorbehalt von Artikel 13 Absatz 1 Buchstaben c und d dieses Gesetzes wer-
 
-den in den Artikeln 20–22 des Landwirtschaftsgesetzes17 folgende Grundsätze und
+den in den Artikeln 20–22 des Landwirtschaftsgesetzes18 folgende Grundsätze und
 Zuständigkeiten geregelt:
 a.
 
@@ -218,7 +221,7 @@ Zollkontingente;
 
 c.
 
-die Festlegung, Änderung und Verteilung von Zollkontingenten nach Artikel 4 Absatz 3 Buchstabe c für landwirtschaftliche Erzeugnisse.18
+die Festlegung, Änderung und Verteilung von Zollkontingenten nach Artikel 4 Absatz 3 Buchstabe c für landwirtschaftliche Erzeugnisse.19
 
 Art. 11
 
@@ -228,13 +231,13 @@ Schutzklauseln
 
 kann der Bundesrat die Ansätze des Generaltarifs für landwirtschaftliche Erzeugnisse
 vorübergehend erhöhen.
-13
 14
-
 15
+
 16
 17
 18
+19
 
 4
 
@@ -262,7 +265,7 @@ Zolltarifgesetz
 Eidgenössische Volkswirtschaftsdepartement kann für die Anwendung der
 preislichen und mengenmässigen Schutzklauseln eine beratende Kommission einsetzen.
 
-7. Abschnitt:19
+7. Abschnitt:20
 Berichterstattung, Genehmigung und Änderung des Zolltarifs
 Art. 12
 
@@ -284,7 +287,7 @@ a.
 
 er Abkommen vorläufig anwendet (Art. 4 Abs. 1);
 
-b.20 Massnahmen nach den Artikeln 4–7 und 9a oder nach dem 6. Abschnitt getroffen werden;
+b.21 Massnahmen nach den Artikeln 4–7 und 9a oder nach dem 6. Abschnitt getroffen werden;
 c.
 
 Schwellenpreise neu festgesetzt werden;
@@ -298,16 +301,16 @@ Zollkontingentsmengen oder die zeitlichen Aufteilungen neu festgesetzt werden.
 nahmen, soweit diese nicht bereits aufgehoben worden sind, in Kraft bleiben, ergänzt
 oder geändert werden sollen.
 
-8. Abschnitt:21 Schlussbestimmungen
+8. Abschnitt:22 Schlussbestimmungen
 Art. 14
 
 Zollexpertenkommission
 
 Der Bundesrat bestellt eine Zollexpertenkommission als beratendes Organ.
 
-19
 20
 21
+22
 
 Ursprünglich 4. Abschn. Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit
 1. Juli 1995 (AS 1995 1826 1828; BBl 1994 IV 950).
@@ -337,7 +340,7 @@ Art. 16
 1 Der Bundesrat passt die Bestimmungen der Bundesgesetzgebung, die Zolltarif-
 
 nummern nennen, dem Generaltarif dieses Gesetzes an und setzt die geänderten Bestimmungen gleichzeitig mit diesem Gesetz in Kraft.
-2 Das Zolltarifgesetz vom 19. Juni 195922 wird aufgehoben.
+2 Das Zolltarifgesetz vom 19. Juni 195923 wird aufgehoben.
 
 Art. 17
 
@@ -346,15 +349,15 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198823
+Datum des Inkrafttretens: 1. Januar 198824
 
-Schlussbestimmung24
+Schlussbestimmung25
 Der Bundesrat wird ermächtigt, im Generaltarif die Anpassungen vorzunehmen, welche aus dem Wegfall der Denaturierung von Brotgetreide im Zusammenhang mit der
 Aufhebung des Getreidegesetzes notwendig werden.
 
-22
 23
 24
+25
 
 6
 
@@ -369,9 +372,9 @@ Zolltarifgesetz
 
 Anhänge 1 und 2
 
-Generaltarif25
+Generaltarif26
 
-25
+26
 
 Dieser Tarif und seine Änderungen werden nicht mehr in der AS veröffentlicht und er ist
 daher in der vorliegenden Sammlung nicht enthalten. Für den heutigen Stand dieses
@@ -379,12 +382,12 @@ Tarifs, siehe AS 1987 1876 2311, 1988 1067, 1989 139 Art. 1 1124 Art. 1 1214 238
 Art. 1, 1991 1599 Art. 1, 1992 1232 Art. 1, 1993 955 Anhang 2004 Art. 1, 1994 1430
 Art. 1 1634 Ziff. I 9 2785 Art. 1, 1995 1829 4932 Art. 1, 2 5366, 1996 3310 Art. 1,
 1997 2236 Ziff. II 2632 2633 2831, 1998 1592 Art. 1, 1999 314 Art. 1 1514 Art. 1 1709
-Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 Abs. 2; SR 641.51 Anhang Ziff. 1,
-641.61 Anhang 2 Ziff. 3. Sonderdrucke können bei der EDMZ, Sektion Bewirtschaftung,
-3003 Bern, bezogen werden. Ausserdem kann der aktuelle Stand des Generaltarifs bei der
-Oberzolldirektion, 3003 Bern, eingesehen und bezogen werden. Die Änderungen werden
-ebenfalls in den gestützt auf Art. 15 Abs. 2 dieses Gesetzes herausgegebenen Gebrauchszolltarif (D. 3) übernommen, der auf den 1. Jan. 2000 von der Oberzolldirektion,
-3003 Bern, neu publiziert wird und dort eingesehen und bezogen werden kann.
+Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 Abs. 2, 2002 3643, 2003 529 Art. 1;
+SR 641.51 Anhang Ziff. 1, 641.61 Anhang 2 Ziff. 3. Der Text dieser Änderungen kann
+bei der Oberzolldirektion, 3003 Bern, eingesehen werden. Ausserdem werden sie in den
+Generaltarif aufgenommen, der im Internet unter www.zoll.admin.ch publiziert wird.
+Die Änderungen werden ebenfalls in den gestützt auf Art. 15 Abs. 2 dieses Gesetzes herausgegebenen Gebrauchszolltarif (D.3) übernommen, der auf den 1. Jan. 2002 von der
+Oberzolldirektion neu publiziert wird und bei ihr eingesehen und bezogen werden kann.
 
 7
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20020101-fr-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20030401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le tarif des douanes
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 9 octobre 2001)
+du 9 octobre 1986 (Etat le 25 mars 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 28 et 29 de la constitution fédérale1;
@@ -120,16 +120,7 @@ justifie plus.
 
 tation en franchise des marchandises qui figurent dans le tarif d’exportation
 
-Section 3
-
-Mesures extraordinaires
-
-Art. 6
-
-Détresse générale
-
-Le Conseil fédéral peut ordonner des facilités douanières temporaires voire, à titre
-exceptionnel, la franchise douanière, dans des circonstances extraordinaires, notam4
+4
 5
 6
 
@@ -143,9 +134,18 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er
 
 Tarif des douanes – LF
 
+Section 3
+
+Mesures extraordinaires
+
+Art. 6
+
+Détresse générale
+
 632.10
 
-ment en cas de dévastations, de disette ou de renchérissement des denrées alimentaires et des produits de première nécessité.
+Le Conseil fédéral peut ordonner des facilités douanières temporaires voire, à titre
+exceptionnel, la franchise douanière, dans des circonstances extraordinaires, notamment en cas de dévastations, de disette ou de renchérissement des denrées alimentaires et des produits de première nécessité.
 Art. 7
 
 Conditions extraordinaires dans les relations avec l’étranger
@@ -157,25 +157,21 @@ de droits les marchandises qui en sont exemptes ou prendre toute autre mesure qu
 lui paraît opportune.
 
 Section 47 8 Statistique du commerce extérieur
-Art. 89 10
+Art. 89
 L’importation, l’exportation et le transit des marchandises à travers la ligne suisse
 des douanes font l’objet d’une statistique (statistique du commerce extérieur).
 
-Section 511
+Section 510
 Modifications du tarif général des douanes décidées
-par le Conseil fédéral sur la base de conventions internationales12
-Art. 913
+par le Conseil fédéral sur la base de conventions internationales11
+Art. 912
 
-Modifications dans le contexte du Système harmonisé14
+Modifications dans le contexte du Système harmonisé13
 
 1 Le Conseil fédéral est autorisé à accepter les amendements recommandés par le
 
-Conseil de coopération douanière en vertu de l’art. 16 de la Convention internationale du 14 juin 198315 sur le Système harmonisé de désignation et de codification
+Conseil de coopération douanière en vertu de l’art. 16 de la Convention internationale du 14 juin 198314 sur le Système harmonisé de désignation et de codification
 des marchandises et à adapter le tarif général en conséquence.
-2 Le Conseil fédéral peut, conformément à l’art. 3, al. 1, let. c, de ladite Convention,
-
-désigner des lignes tarifaires du tarif général comme lignes statistiques dans le tarif
-d’usage, dans la mesure où cela n’entraîne aucune modification de la charge douanière.
 
 7
 8
@@ -185,14 +181,11 @@ d’usage, dans la mesure où cela n’entraîne aucune modification de la charg
 12
 13
 14
-15
 
 Anciennement section 5.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
 le 1er juillet 1995 (RO 1995 1826 1828; FF 1994 IV 995).
 Anciennement art. 10.
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis
-le 1er juillet 1995 (RO 1995 1826 1828; FF 1994 IV 995).
 Anciennement section 6.
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis
 le 1er octobre 1997 (RO 1997 2236 2237; FF 1997 II 1).
@@ -207,13 +200,17 @@ RS 0.632.11
 
 Tarif douanier
 
-Art. 9a16
+2 Le Conseil fédéral peut, conformément à l’art. 3, al. 1, let. c, de ladite Convention,
+
+désigner des lignes tarifaires du tarif général comme lignes statistiques dans le tarif
+d’usage, dans la mesure où cela n’entraîne aucune modification de la charge douanière.
+Art. 9a15
 
 Modifications convenues dans le cadre de l’OMC
 
-Le Conseil fédéral est habilité à modifier temporairement le tarif général des douanes lorsqu’une modification de la liste LIX-Suisse-Liechtenstein17 s’applique provisoirement.
+Le Conseil fédéral est habilité à modifier temporairement le tarif général des douanes lorsqu’une modification de la liste LIX-Suisse-Liechtenstein16 s’applique provisoirement.
 
-Section 618
+Section 617
 Application d’accords internationaux dans le secteur agricole
 Art. 10
 
@@ -226,17 +223,17 @@ peut, dans le cadre du tarif général, fixer les taux du droit grevant les prod
 sont indispensables pour fixer le taux du droit.
 3 Si la situation sur les marchés exige de fréquentes adaptations, le Conseil fédéral
 
-peut déléguer cette compétence au Département fédéral de l’économie.19
+peut déléguer cette compétence au Département fédéral de l’économie.18
 4 Sous réserve de l’art. 13, al. 1, let. c et d, de la présente loi, les art. 20 à 22 de la loi
-sur l’agriculture20 règlent les principes et compétences suivants:
+sur l’agriculture19 règlent les principes et compétences suivants:
 
+15
 16
-17
 
+17
 18
 19
 20
-21
 
 4
 
@@ -252,7 +249,7 @@ l’annexe 2;
 c.
 
 fixation, modification et répartition des contingents tarifaires de produits
-agricoles prévus à l’art. 4, al. 3, let. c.21
+agricoles prévus à l’art. 4, al. 3, let. c.20
 
 Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er octobre 1997
 (RO 1997 2236 2237; FF 1997 II 1).
@@ -280,24 +277,24 @@ Clauses de sauvegarde
 
 naux relatifs au secteur agricole, le Conseil fédéral peut majorer temporairement les
 taux du tarif général pour des produits agricoles.
-2 Dans les cas urgents, le Département fédéral de l’économie22 décide.
+2 Dans les cas urgents, le Département fédéral de l’économie21 décide.
 3 Le Département fédéral de l’économie peut instituer une commission consultative
 
 pour l’application des clauses de sauvegarde en matière de prix et de quantités.
 
-Section 723
+Section 722
 Rapport, approbation et modification du tarif des douanes
-Art. 1224
+Art. 1223
 
 Modification du tarif général
 
 1 Lorsque, en vertu de l’art. 3, le Conseil fédéral augmente des taux isolés du tarif
 
-général, il propose simultanément une modification de la loi.25
+général, il propose simultanément une modification de la loi.24
 2 Les ordonnances portant augmentation du taux du tarif général sont valables jusqu’à l’entrée en vigueur de la modification de la loi qui les remplace ou jusqu’à la
 date du rejet de cette modification par l’Assemblée fédérale ou par le peuple.
 
-Art. 1326 27
+Art. 1325 26
 
 Application temporaire d’accords et d’autres mesures
 
@@ -307,7 +304,7 @@ a.
 
 Il applique temporairement des accords (art. 4, al. 1);
 
-b.28 Des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
+b.27 Des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
 c.
 
 Des prix-seuils sont nouvellement fixés;
@@ -321,13 +318,13 @@ temps sont nouvellement fixées.
 
 qu’elles ne sont pas déjà abrogées, doivent rester en vigueur, être complétées ou modifiées.
 
+21
 22
 23
 24
 25
 26
 27
-28
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
@@ -347,7 +344,7 @@ le 1er oct. 1997 (RO 1997 2236 2237; FF 1997 II 1).
 
 Tarif douanier
 
-Section 829
+Section 828
 
 Dispositions finales
 
@@ -372,7 +369,7 @@ Modification et abrogation du droit en vigueur
 1 Le Conseil fédéral adapte au tarif général annexé à la présente loi les dispositions
 
 de la législation fédérale citant des positions tarifaires et met en vigueur ces modifications en même temps que la présente loi.
-2 La loi du 19 juin 195930 sur le tarif est abrogée.
+2 La loi du 19 juin 195929 sur le tarif est abrogée.
 
 Art. 17
 
@@ -381,17 +378,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198831
+Date de l’entrée en vigueur: 1er janvier 198830
 
-Disposition finale32
+Disposition finale31
 Le Conseil fédéral est autorisé à procéder aux adaptations du Tarif général liées à la
 suppression de la dénaturation de blé panifiable consécutive à l’abrogation de la loi
 sur le blé.
 
+28
 29
 30
 31
-32
 
 6
 
@@ -407,9 +404,9 @@ Tarif des douanes – LF
 
 Annexes 1 et 2
 
-Tarif des douanes suisses33
+Tarif des douanes suisses32
 
-33
+32
 
 N’est plus publié au RS (art. 8 al. 2 de l’O du 15 avril 1987 sur les publications
 officielles – RS 170.512.1). Pour l’état actuel de ce tarif, voir RO 1987 1876 2311,
@@ -417,13 +414,13 @@ officielles – RS 170.512.1). Pour l’état actuel de ce tarif, voir RO 1987 1
 1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634 ch. I 9 2785 art. 1, 1995 1829
 art. 1 4932 art. 1 et 2 5366 art. 1, , 1996 3310 art. 1, 1997 2236 2632 art. 1 2633
 art. 1 2831 art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1,
-2001 2091 art. 1 2409 art. 1 al. 2; RS 641.51 annexe ch. 1, 641.61 annexe 2 ch. 3.
-Des tirés à part peuvent être obtenus auprès de l’EDMZ, Section Gestion, 3003 Berne.
-Le tarif général dans son état actuel peut néanmoins être consulté et acquis auprès de la
-Direction générale des douanes, 3003 Berne.
+2001 2091 art. 1 2409 art. 1 al. 2, 2002 3643, 2003 529 art. 1; RS 641.51 annexe ch. 1,
+641.61 annexe 2 ch. 3.
+Le texte de ces modifications peut être consulté auprès de la Direction générale des douanes, 3003 Berne. En outre, ces modifications sont reprises dans le tarif général qui est
+disponible sous le lien Internet www.douane.admin.ch.
 Les modifications seront également insérées dans le tarif d’usage (D.3), édité en vertu de
-l’art. 15 al. 2, du présent texte qui sera publié le 1er janv. 2000 par la Direction générale
-des douanes, 3003 Berne, où il pourra être consulté et acquis.
+l’art. 15 al. 2, du présent texte qui sera publié le 1er janv. 2002 par la Direction générale
+des douanes, 3003 Berne, où il pourra être consulté et commandé.
 
 7
 
