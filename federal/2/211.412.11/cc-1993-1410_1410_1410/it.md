@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410"
 title: "Legge federale del 4 ottobre 1991 sul diritto fondiario rurale (LDFR)"
 short: "LDFR"
 lang: "it"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20000901-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1410_1410_1410-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sul diritto fondiario rurale
 211.412.11
 
 (LDFR)
-del 4 ottobre 1991 (Stato 22 agosto 2000)
+del 4 ottobre 1991 (Stato 3 ottobre 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 22ter, 31octies e 64 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 19 ottobre 19882,3
+visti gli articoli 22ter, 31octies e 64 della Costituzione federale1;2
+visto il messaggio del Consiglio federale del 19 ottobre 19883,
 decreta:
 
 Titolo primo: Disposizioni generali
@@ -60,13 +60,13 @@ la divisione di aziende agricole e il frazionamento di fondi agricoli.
 
 RU 1993 1410
 1
-[CS 1 3; RU 1969 1265, 1996 2502). Alle disposizioni citate corrispondono ora gli art.
+[CS 1 3; RU 1969 1265, 1996 2502). A queste disposizioni corrispondono ora gli art.
 26, 36, 104 e 122 della Cost. federale del 18 apr. 1999 (RS 101).
 2
-FF 1988 III 821
+Nuovo testo giusta il n. 3 dell'all. alla LF del 24 mar. 2000 sul foro, in vigore dal 1° gen.
+2001 (RS 272).
 3
-Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998
-3009 3011; FF 1996 IV 1).
+FF 1988 III 821
 
 1
 
@@ -81,9 +81,7 @@ Campo d’applicazione generale
 
 1 La presente legge si applica ai fondi agricoli isolati o facenti parte di un’azienda
 
-agricola, ubicati fuori di una zona edificabile ai sensi della legge federale del 22
-giugno 19794 sulla pianificazione del territorio e di cui sia lecita un’utilizzazione
-agricola.
+agricola, ubicati fuori di una zona edificabile ai sensi della legge federale del 22 giugno 19794 sulla pianificazione del territorio e di cui sia lecita un’utilizzazione agricola.
 2 La presente legge si applica inoltre:
 
 a.
@@ -366,11 +364,9 @@ Art. 17
 
 Imputazione sulla quota ereditaria
 
-1 L'azienda
+1 L'azienda agricola è imputata per il valore di reddito sulla quota ereditaria del-
 
-agricola è imputata per il valore di reddito sulla quota ereditaria
-dell'erede coltivatore diretto.
-
+l'erede coltivatore diretto.
 2 Le pertinenze sono imputate per il valore d'uso e l'azienda accessoria non agricola
 
 per il valore venale.
@@ -468,8 +464,7 @@ Garanzia della coltivazione diretta; diritto di compera
 
 1 Se, entro il termine di dieci anni, l'erede o il suo discendente cui l'azienda è stata
 
-trasferita cessa definitivamente la coltivazione diretta, ogni coerede che intende riprendere la coltivazione diretta e ne sembra idoneo ha un diritto di compera
-sull'azienda.
+trasferita cessa definitivamente la coltivazione diretta, ogni coerede che intende riprendere la coltivazione diretta e ne sembra idoneo ha un diritto di compera sull'azienda.
 2 L'erede nei confronti del quale è esercitato il diritto di compera ha diritto al prezzo
 
 per il quale l'azienda è stata imputata sulla sua quota nella divisione della successione. Egli ha inoltre diritto a indennizzo per le spese che hanno aumentato il valore
@@ -524,8 +519,7 @@ ogni discendente non erede;
 
 b.
 
-ogni fratello o sorella o figlio loro non erede che, in caso di vendita
-dell'azienda, potrebbe far valere un diritto di prelazione.
+ogni fratello o sorella o figlio loro non erede che, in caso di vendita dell'azienda, potrebbe far valere un diritto di prelazione.
 
 2 L'articolo 11 capoverso 3 si applica per analogia.
 
@@ -558,7 +552,7 @@ Diritto fondiario rurale
 
 211.412.11
 
-3 Se l'ereditando ha discendenti minorenni, il diritto di compera non può essere eser-
+3 Se l’ereditando ha discendenti minorenni, il diritto di compera non può essere eser-
 
 citato sino a quando non sia stabilito se un discendente può riprendere la coltivazione diretta.
 Art. 27
@@ -738,9 +732,8 @@ partire dal momento dell'annotazione.
 registro fondiario avvisa dell'annotazione il proprietario.
 4 L'iscrizione provvisoria decade se il coerede non chiede l'iscrizione definitiva del
 
-diritto di pegno entro tre mesi da quando ha avuto notizia dell'alienazione
-dell'azienda o del fondo. Per altro, si applicano le disposizioni del Codice civile9
-(CC) sul diritto di pegno degli artigiani e degli imprenditori.
+diritto di pegno entro tre mesi da quando ha avuto notizia dell'alienazione dell'azienda o del fondo. Per altro, si applicano le disposizioni del Codice civile9 (CC)
+sul diritto di pegno degli artigiani e degli imprenditori.
 Art. 35
 
 Soppressione o modificazione del diritto all'utile
@@ -998,7 +991,7 @@ L'affittuario non può rinunciare al diritto di prelazione legale prima che sopr
 
 Sezione 4: Diritto di prelazione sulle quote di comproprietà
 Art. 49
-1 In caso d'alienazione di una quota di comproprietà su un'azienda agricola, hanno,
+1 In caso d’alienazione di una quota di comproprietà su un'azienda agricola, hanno,
 nell'ordine seguente, un diritto di prelazione:
 
 1.
@@ -1246,18 +1239,20 @@ b.
 
 allo scopo di correggere i confini (art. 57) o di rettificarli in caso di costruzione di un'opera;
 
+Diritto fondiario rurale
+
+211.412.11
+
 c.
 
 in seguito ad espropriazione o a una vendita a trattative private se il venditore è minacciato d'espropriazione;
 
-Diritto fondiario rurale
-
 d.
+
+nell'ambito di un'esecuzione forzata.
+
 Art. 60
 
-211.412.11
-
-nell’ambito di un’esecuzione forzata.
 Autorizzazioni eccezionali
 
 1 L'autorità cantonale competente ad accordare l'autorizzazione permette eccezioni ai
@@ -1292,6 +1287,8 @@ di fondi o parti di fondi;
 h.23 dev’essere adempiuto un compito pubblico o di interesse pubblico.
 2 L’autorità permette inoltre un’eccezione al divieto di divisione materiale se:
 
+a.
+
 18
 19
 20
@@ -1299,15 +1296,8 @@ h.23 dev’essere adempiuto un compito pubblico o di interesse pubblico.
 22
 23
 
-a.
-
 la divisione materiale serve essenzialmente a migliorare strutturalmente altre
 aziende agricole;
-
-b.
-
-nessun parente titolare di un diritto di prelazione o di un diritto all’attribuzione intende riprendere l’azienda agricola per la coltivazione diretta e
-
 Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998
 3009 3011; FF 1996 IV 1).
 Introdotta dal n. II della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042
@@ -1326,8 +1316,12 @@ Introdotta dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999 (RU 1
 
 Disposizioni di complemento e d’applicazione del CC
 
+b.
+
+nessun parente titolare di un diritto di prelazione o di un diritto all’attribuzione intende riprendere l’azienda agricola per la coltivazione diretta e
 nessun’altra persona che potrebbe chiedere l’attribuzione nella divisione
 successoria (art. 11 cpv. 2) vuole riprendere integralmente l’azienda per affittarla; e
+
 c.
 
 il coniuge che ha gestito l’azienda con il proprietario acconsente alla divisione materiale.24
@@ -1357,7 +1351,7 @@ per successione e attribuzione ereditaria;
 
 b.
 
-da parte di un discedente, del coniuge, dei genitori o di un fratello o sorella,
+da parte di un discendente, del coniuge, dei genitori o di un fratello o sorella,
 o di un figlio loro, dell'alienante;
 
 c.
@@ -1402,18 +1396,17 @@ c.
 
 ...25
 
-d.
-
-il fondo da acquistare è ubicato fuori del raggio d'esercizio dell'azienda
-dell'acquierente secondo l'uso locale.
-
 Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 3009
 3011; FF 1996 IV 1).
 Abrogata dal n. I della LF del 26 giu. 1998 (RU 1998 3009; FF 1996 IV 1).
 
 Diritto fondiario rurale
 
+d.
+
 211.412.11
+
+il fondo da acquistare è ubicato fuori del raggio d'esercizio dell'azienda dell'acquierente secondo l'uso locale.
 
 2 Il motivo di rifiuto di cui al capoverso 1 lettera b non è pertinente se l’azienda o il
 
@@ -1438,10 +1431,8 @@ c.
 l'acquisto è operato in vista dell'estrazione di risorse minerarie, ammessa
 dalla legislazione in materia di pianificazione del territorio, e la superficie
 non eccede quella ragionevolmente necessaria all'impresa come riserva di
-materie prime o come sostituzione reale per una superficie nella zona d'estrazione, per quindici anni al massimo. Il terreno che, entro quindici anni
-dall'acquisto, non è utilizzato secondo la destinazione prevista dev'essere
-alienato conformemente alle disposizioni della presente legge. Lo stesso vale
-a ricoltivazione avvenuta;
+materie prime o come sostituzione reale per una superficie nella zona d'estrazione, per quindici anni al massimo. Il terreno che, entro quindici anni dall'acquisto, non è utilizzato secondo la destinazione prevista dev'essere alienato conformemente alle disposizioni della presente legge. Lo stesso vale a
+ricoltivazione avvenuta;
 
 d.
 
@@ -1461,22 +1452,17 @@ g.29 un creditore che detiene un diritto di pegno sull’azienda o sul fondo acq
 2 L'autorizzazione può essere subordinata ad oneri.
 
 Art. 65
-
-Acquisto da parte dell'ente pubblico
-
 1 L'acquisto
 
+Acquisto da parte dell'ente pubblico
 da parte dell'ente pubblico o di suoi stabilimenti dev'essere autoriz-
 
 zato se:
-a.
 
 26
 27
 28
 29
-
-occorre per adempiere un compito pubblico previsto nei piani della legislazione in materia di pianificazione del territorio;
 
 Introdotto dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999 (RU 1998 3009
 3011; FF 1996 IV 1).
@@ -1490,9 +1476,13 @@ Introdotta dal n. I della LF del 26 giu. 1998, in vigore dal 1° gen. 1999 (RU 1
 
 211.412.11
 
-b.
-
 Disposizioni di complemento e d’applicazione del CC
+
+a.
+
+occorre per adempiere un compito pubblico previsto nei piani della legislazione in materia di pianificazione del territorio;
+
+b.
 
 serve come sostituzione reale nella costruzione di un’opera prevista nei piani
 della legislazione in materia di pianificazione del territorio e una legge federale o cantonale prescrive o consente la prestazione di sostituzioni reali.
@@ -1512,8 +1502,7 @@ Incanto forzato
 
 1 In caso di incanto forzato, l'aggiudicatario deve produrre l'autorizzazione o deposi-
 
-tare i costi per un nuovo incanto e richiedere l'autorizzazione entro dieci giorni
-dall'aggiudicazione.
+tare i costi per un nuovo incanto e richiedere l'autorizzazione entro dieci giorni dall'aggiudicazione.
 2 Se l'aggiudicatario non chiede l'autorizzazione o se questa è rifiutata, l'autorità pre-
 
 posta all'incanto revoca l'aggiudicazione e ordina una nuova asta.
@@ -1540,11 +1529,9 @@ Revoca dell'autorizzazione
 1 L'autorità competente ad accordare l'autorizzazione revoca la sua decisione se l'ac-
 
 quirente l'ha conseguita fornendo informazioni false.
-2 La
+2 La decisione non è più revocabile quando siano trascorsi più di dieci anni dal-
 
-decisione non è più revocabile quando siano trascorsi più di dieci anni
-dall'iscrizione del negozio giuridico nel registro fondiario.
-
+l'iscrizione del negozio giuridico nel registro fondiario.
 30
 
 22
@@ -1650,13 +1637,11 @@ aiuti per la conduzione aziendale agricola;
 d.
 
 i diritti di pegno immobiliare per mutui che la Confederazione o i Cantoni
-accordano o garantiscono in virtù della legislazione che promuove la costruzione di abitazioni, in quanto le abitazioni siano utilizzate per i bisogni
-dell'esercizio;
+accordano o garantiscono in virtù della legislazione che promuove la costruzione di abitazioni, in quanto le abitazioni siano utilizzate per i bisogni dell'esercizio;
 
 e.
 
-i diritti di pegno immobiliare in forma di ipoteche per garantire il diritto
-all'utile, dei coeredi e dell'alienante.
+i diritti di pegno immobiliare in forma di ipoteche per garantire il diritto all'utile, dei coeredi e dell'alienante.
 
 2 Le iscrizioni provvisorie di ipoteche legali giusta gli articoli 837 e 961 capoverso 1
 
@@ -1842,16 +1827,7 @@ del registro fondiario assegna un termine di 30 giorni per proporre
 l'istanza di decisione sull'obbligo d'autorizzazione o di rilascio dell'autorizzazione
 medesima. Respinge la notificazione se il termine è trascorso infruttuosamente o se
 l'autorizzazione è stata rifiutata.
-Art. 82
-
-Azioni civili, foro
-
-1 Le
-
-azioni volte al trasferimento della proprietà di aziende o fondi agricoli e
-all'iscrizione o radiazione di diritti di pegno immobiliari su fondi agricoli possono
-essere proposte anche al giudice del luogo di situazione della cosa.
-2 L'articolo 538 del Codice civile36 si applica alle azioni di diritto successorio.
+Art. 8236
 
 Art. 83
 
@@ -1872,9 +1848,6 @@ Decisione d'accertamento
 
 Chi ha un interesse degno di protezione può in particolare far accertare dall'autorità
 competente ad accordare l'autorizzazione se:
-
-36
-
 a.
 
 un'azienda agricola o un fondo agricolo soggiace al divieto di divisione materiale, al divieto di frazionamento, alla procedura d'autorizzazione o al limite dell'aggravio;
@@ -1883,23 +1856,24 @@ b.
 
 l'acquisto di un'azienda agricola o di un fondo agricolo può essere autorizzato.
 
-RS 210
+Art. 85
+
+Modificazione di un piano d'utilizzazione
+
+Se, in una procedura d'esame di un piano d'utilizzazione ai sensi dell'articolo 21 capoverso 2 della legge federale del 22 giugno 197937 sulla pianificazione del territorio, è coinvolta anche un'azienda agricola o un fondo agricolo, un processo pendente
+o una procedura in corso possono, a richiesta di un partecipante, essere sospesi fino
+alla nuova determinazione della zona d'utilizzazione, ma al massimo per cinque anni.
+36
+37
+
+Abrogato dal n. 3 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
+RS 700
 
 27
 
 211.412.11
 
-Art. 85
-
 Disposizioni di complemento e d’applicazione del CC
-
-Modificazione di un piano d’utilizzazione
-
-Se, in una procedura d’esame di un piano d’utilizzazione ai sensi dell’articolo 21 capoverso 2 della legge federale del 22 giugno 197937 sulla pianificazione del
-territorio, è coinvolta anche un'azienda agricola o un fondo agricolo, un processo
-pendente o una procedura in corso possono, a richiesta di un partecipante, essere
-sospesi fino alla nuova determinazione della zona d'utilizzazione, ma al massimo per
-cinque anni.
 
 Sezione 2: Disposizioni speciali
 Art. 86
@@ -1950,16 +1924,6 @@ cambiamento di destinazione o per altra causa analoga.
 
 4 L'autorità comunica al proprietario, al proponente e all'ufficiale del registro fondiario il valore di reddito.
 
-37
-
-28
-
-RS 700
-
-Diritto fondiario rurale
-
-211.412.11
-
 Capitolo 2: Protezione giuridica
 Art. 88
 
@@ -1971,7 +1935,14 @@ impugnate entro 30 giorni davanti all'autorità cantonale di ricorso (art. 90 le
 2 Le decisioni cantonali d'ultima istanza vanno comunicate al Dipartimento federale
 
 di giustizia e polizia.
+
+28
+
+Diritto fondiario rurale
+
 Art. 89
+
+211.412.11
 
 Ricorso di diritto amministrativo al Tribunale federale
 
@@ -2021,6 +1992,10 @@ Competenza della Confederazione
 2 Gli atti legislativi cantonali fondati sulla presente legge sottostanno all'approva-
 
 zione della Confederazione.
+3 Il Dipartimento federale di giustizia e polizia decide del riconoscimento delle so-
+
+cietà cooperative e fondazioni di diritto privato come pure delle istituzioni cantonali
+ai sensi dell'articolo 79.
 
 38
 
@@ -2031,11 +2006,6 @@ RS 173.110
 211.412.11
 
 Disposizioni di complemento e d’applicazione del CC
-
-3 Il Dipartimento federale di giustizia e polizia decide del riconoscimento delle so-
-
-cietà cooperative e fondazioni di diritto privato come pure delle istituzioni cantonali
-ai sensi dell'articolo 79.
 
 Capitolo 2: Modificazione e abrogazione del diritto federale
 Art. 92
@@ -2062,7 +2032,10 @@ Art. 798a
 Art. 848
 ...
 2. Il Codice delle obbligazioni40 è modificato come segue:
-
+Art. 218
+...
+Art. 218bis - 218quinquies
+Abrogati
 39
 40
 
@@ -2075,10 +2048,6 @@ Diritto fondiario rurale
 
 211.412.11
 
-Art. 218
-...
-Art. 218bis - 218quinquies
-Abrogati
 3. La legge federale del 4 ottobre 198541 sull'affitto agricolo è modificata come segue:
 Art. 51 cpv. 1
 ...
@@ -2110,7 +2079,12 @@ sione; se la divisione non è chiesta entro l'anno che segue l'entrata in vigore
 presente legge, è applicabile soltanto il nuovo diritto.
 2 La proprietà collettiva (proprietà comune o comproprietà) costituita per contratto è
 sciolta secondo il diritto anteriore se tale scioglimento è chiesto entro l'anno che segue l'entrata in vigore della presente legge.
+3 Un diritto legale o convenzionale all'utile, che esiste già al momento dell'entrata in
 
+vigore della presente legge, resta valido anche nel nuovo diritto. Salvo convenzione
+contraria, scadenza e computo sono tuttavia retti dal diritto in vigore al momento
+dell'alienazione. L'inclusione di un fondo agricolo in una zona edificabile (art. 29
+cpv. 1 lett. c) si ha per alienazione soltanto se la decisione d'azzonamento è posteriore all'entrata in vigore della presente legge.
 41
 42
 
@@ -2133,12 +2107,6 @@ allegato n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 n. I 2, 1996 2588 alle
 
 Disposizioni di complemento e d’applicazione del CC
 
-3 Un diritto legale o convenzionale all'utile, che esiste già al momento dell'entrata in
-
-vigore della presente legge, resta valido anche nel nuovo diritto. Salvo convenzione
-contraria, scadenza e computo sono tuttavia retti dal diritto in vigore al momento
-dell'alienazione. L'inclusione di un fondo agricolo in una zona edificabile (art. 29
-cpv. 1 lett. c) si ha per alienazione soltanto se la decisione d'azzonamento è posteriore all'entrata in vigore della presente legge.
 4 Il diritto di prelazione su aziende e fondi agricoli è retto dal nuovo diritto, se il caso
 di prelazione è sopraggiunto dopo l'entrata in vigore della presente legge.
 
