@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050301-de-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20050401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 8. März 2005)
+vom 7. Dezember 1998 (Stand am 5. April 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -318,22 +318,15 @@ bezahlt worden ist.14
 3 Die Zahlungsfrist beträgt, vorbehältlich von Absatz 2, 60 Tage nach Rechtskraft
 
 des Zuschlags.
-4 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll ist auch zulässig,
 
-wenn dem Bundesamt vor der Einfuhr eine Bankgarantie oder andere, nach Artikel 43 der Finanzhaushaltverordnung vom 11. Juni 199015 gestattete Garantie zugestellt worden ist. Die Sicherstellung muss dem Zuschlagspreis entsprechen.16
 12
 13
 14
-15
-16
 
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 3055).
 SR 632.110.411
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5397).
-SR 611.01
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2005
 (AS 2003 5397).
 
 5
@@ -342,6 +335,11 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2005
 
 Landwirtschaft
 
+4 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll ist auch zulässig,
+
+wenn dem Bundesamt vor der Einfuhr eine Bankgarantie oder andere, nach
+Artikel 43 der Finanzhaushaltverordnung vom 11. Juni 199015 gestattete Garantie
+zugestellt worden ist. Die Sicherstellung muss dem Zuschlagspreis entsprechen.16
 5 Ausnahmen sind in den marktordnungsspezifischen Produkteverordnungen gere-
 
 gelt.17
@@ -375,10 +373,15 @@ im Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche
 Erzeugnisse bei der Einfuhr stets der KZA, auch wenn das Zollkontingent bereits
 ausgenützt ist.
 
+15
+16
 17
 
 6
 
+SR 611.01
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2005
+(AS 2003 5397).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5397).
 
@@ -496,9 +499,9 @@ KZA zugelassen.
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 384).
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
-in Kraft seit 1. März 2002 (RS 631.251.1).
+in Kraft seit 1. März 2002 (SR 631.251.1).
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
-in Kraft seit 1. März 2002 (RS 631.251.1).
+in Kraft seit 1. März 2002 (SR 631.251.1).
 
 Agrareinfuhrverordnung
 
@@ -585,19 +588,6 @@ fehlenden statistischen Grundlagen pro Tarifnummer können Daten von landwirtsch
 
 Erzeugnisse Rechnung zu tragen, können für diese Produkte kürzere Bemessungszeiträume verwendet werden.
 
-6. Kapitel: Schlussbestimmungen
-Art. 34
-
-Vollzug
-
-1 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
-
-beauftragt sind.
-2 Die Eidgenössische Zollverwaltung vollzieht diese Verordnung an der Grenze und
-
-stellt dem Bundesamt die Daten über die eingeführten Mengen landwirtschaftlicher
-Erzeugnisse zur Verfügung.
-
 26
 27
 
@@ -611,6 +601,18 @@ Agrareinfuhrverordnung
 
 916.01
 
+6. Kapitel: Schlussbestimmungen
+Art. 34
+
+Vollzug
+
+1 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
+
+beauftragt sind.
+2 Die Eidgenössische Zollverwaltung vollzieht diese Verordnung an der Grenze und
+
+stellt dem Bundesamt die Daten über die eingeführten Mengen landwirtschaftlicher
+Erzeugnisse zur Verfügung.
 Art. 3528
 Art. 35a29
 Art. 36
@@ -704,7 +706,7 @@ der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom 23. Juni 2004
 (AS 2004 3055), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des
 Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit
 Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503) und Ziff. I der V des BLW vom
-22. Febr. 2005 (AS 2005 1187).
+23. März 2005 (AS 2005 1593).
 
 916.01
 
@@ -1822,23 +1824,22 @@ Tarif-Nr. Zollansatz
 1008.9061
 1102.1011
 1102.3012
-1102.9031
 
 22
 
 16.00
 15.00
-21.00 *
+19.00 *
 4.85
-21.00 *
+19.00 *
 0.35
-2.00 *
-20.00 *
+1.80 *
+18.00 *
 4.85
-20.00 *
+18.00 *
 0.35
-2.00 *
-21.00 *
+1.80 *
+19.00 *
 4.85
 10.00
 10.00
@@ -1850,18 +1851,17 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-3.25 *
+3.25
 45.90
 10.00
 8.00
-17.00 *
+15.00 *
 0.35
 0.95
 28.35
 25.00
 32.00
 15.00
-30.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1901,44 +1901,42 @@ Tarif-Nr. Zollansatz
 1008.9071
 1102.1031
 1102.3021
-1103.1111
 
 14.00
-21.00 *
-2.10 *
-21.00 *
+19.00 *
+1.90 *
+19.00 *
 4.85
-20.00 *
+18.00 *
 1.25
-2.00 *
-20.00 *
+1.80 *
+18.00 *
 4.85
-20.00 *
+18.00 *
 0.35
-2.10 *
+1.90 *
 21.00
-14.00
-10.00
+11.40 *
+8.15 *
 8.00
 15.00
-25.00
-25.00
+23.00 *
+23.00 *
 27.00
 12.00
 24.00
-2.35 *
+2.35
 49.00
-24.00 *
+22.00 *
 0.95
 3.35
-0.50 *
+0.45 *
 0.95
 16.00
 28.00
 0.75
 29.00
 15.00
-4.85
 
 Tarif-Nr. Zollansatz
 [1]
@@ -1978,44 +1976,42 @@ Tarif-Nr. Zollansatz
 1101.0012
 1102.2012
 1102.9012
-1103.1112
 
 0.00
-24.00 *
+22.00 *
 1.25
-2.10 *
-20.00 *
+1.90 *
+18.00 *
 4.85
-20.00 *
+18.00 *
 1.25
-2.00 *
-20.00 *
+1.80 *
+18.00 *
 4.85
-20.00 *
+18.00 *
 0.35
 20.00
 13.00
 13.00
 15.00
 1.00
-2.50
-2.50
+2.30 *
+2.30 *
 2.70
 0.70
 3.60
 45.90
 0.85
-2.40 *
+2.20 *
 7.00
 12.00
 0.95
 3.00
 0.50
 2.80
-30.00
-26.00 *
+28.00 *
+24.00 *
 31.00
-30.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2055,24 +2051,23 @@ Tarif-Nr. Zollansatz
 1101.0031
 1102.2021
 1102.9021
-1103.1191
 
 15.00
-24.00 *
-21.00 *
+22.00 *
+19.00 *
 0.35
-2.00 *
-20.00 *
+1.80 *
+18.00 *
 4.85
-20.00 *
+18.00 *
 1.25
-2.00 *
-20.00 *
+1.80 *
+18.00 *
 4.85
-21.00 *
+19.00 *
 18.00
-14.00
-10.00
+11.40 *
+8.15 *
 15.00
 11.90
 46.00
@@ -2080,8 +2075,8 @@ Tarif-Nr. Zollansatz
 56.50
 5.50
 48.00
-13.00 *
-6.00 *
+13.00
+5.50 *
 0.95
 3.35
 0.95
@@ -2089,10 +2084,9 @@ Tarif-Nr. Zollansatz
 0.10
 62.00
 0.95
-27.00
-26.00 *
+25.00 *
+24.00 *
 30.00
-38.00
 
 916.01
 
@@ -2101,6 +2095,7 @@ Agrareinfuhrverordnung
 Tarif-Nr. Zollansatz
 [1]
 
+1102.9031
 1103.1192
 1103.1912
 1103.1932
@@ -2156,68 +2151,68 @@ Tarif-Nr. Zollansatz
 1214.1010
 1501.0012
 1502.0011
-1504.1091
 
 30.00
+28.00 *
 33.00
 16.00
-30.00
+28.00 *
 33.00
-30.00
+28.00 *
 37.00
-29.00 *
+27.00 *
 8.00
 33.00
 96.65
 23.00
 23.00
-0.00 *
-0.00 *
+0.00
+0.00
 10.35
 10.35
 10.35
-19.00
-2.45
+16.00 *
+0.10 *
 0.10
 0.10
 57.55
 0.10
 0.10
 43.45
-1.35
-1.35
-54.75
-1.35
-1.35
-54.75
-2.15
-2.15
-61.30
+0.10 *
+0.10 *
+53.60 *
+0.10 *
+0.10 *
+53.60 *
+1.10 *
+1.10 *
+60.20 *
 2.40
 2.40
 21.80
-1.75
-1.75
-66.65
-2.50
-2.50
-31.25
-1.90
-1.90
-45.40
-1.60
-1.60
+0.10 *
+0.10 *
+65.15 *
+0.10 *
+0.10 *
+29.00 *
+0.10 *
+0.10 *
+43.45 *
+0.10 *
+0.10 *
 14.00
 24.00
 17.00
 12.00
 0.00
 0.00
-0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1103.1111
 1103.1310
 1103.1921
 1103.1991
@@ -2273,8 +2268,8 @@ Tarif-Nr. Zollansatz
 1214.9011
 1501.0013
 1502.0012
-1504.2010
 
+4.85
 4.85
 10.35
 10.35
@@ -2288,53 +2283,53 @@ Tarif-Nr. Zollansatz
 31.00
 17.00
 22.00
-20.00
-22.00
+18.00 *
+20.00 *
 0.00
 3.00
 5.00
-2.55
-2.55
+0.10 *
+0.10 *
 51.70
 19.00
 0.10
 83.95
 0.00
 0.10
-54.75
-14.00 *
-1.15
-54.75
-14.00 *
-1.15
-60.90
-10.00 *
-2.10
+53.60 *
+14.00
+0.10 *
+53.60 *
+14.00
+0.10 *
+60.00 *
+10.00
+1.10 *
 63.25
 6.00
 0.10
-66.65
+65.15 *
 15.00
-1.45
-31.25
+0.10 *
+29.00 *
 6.00
-2.20
-59.55
+0.10 *
+57.90 *
 13.00
-1.90
-74.15
-21.00
+0.10 *
+72.80 *
+18.00 *
 1.40
 4.00
 19.00
 9.00
 21.00
 0.00
-0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1103.1112
 1103.1320
 1103.1922
 1103.1993
@@ -2390,68 +2385,68 @@ Tarif-Nr. Zollansatz
 1214.9019
 1501.0022
 1502.0019
-1504.3010
 
-29.00 *
-26.00 *
+28.00 *
+27.00 *
+26.00
 33.00
 33.00
-29.00 *
-32.00
-29.00 *
 29.00
 32.00
+29.00
+27.00 *
+32.00
 74.10
-35.00
+33.00 *
 18.00
-0.00 *
-0.00 *
+0.00
+0.00
 10.35
 6.35
 6.35
 10.35
-27.05
-1.90
+24.70 *
+1.60 *
 44.35
 0.10
 0.10
 78.15
 0.10
 0.10
-47.60
-1.25
-1.25
-47.60
-1.25
-1.25
-52.30
-2.30
-2.30
+46.35 *
+0.10 *
+0.10 *
+46.35 *
+0.10 *
+0.10 *
+51.25 *
+1.20 *
+1.20 *
 56.20
 0.10
 0.10
-59.55
-1.60
-1.60
-24.20
-2.35
-2.35
-52.50
-2.05
-2.05
-67.05
-21.00
+57.90 *
+0.10 *
+0.10 *
+21.80 *
+0.10 *
+0.10 *
+50.70 *
+0.10 *
+0.10 *
+65.55 *
+18.00 *
 22.00
 8.00
 0.00
 9.00
 0.00
 21.00
-0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1103.1191
 1103.1911
 1103.1931
 1103.2011
@@ -2507,8 +2502,8 @@ Tarif-Nr. Zollansatz
 1404.9010
 1501.0023
 1503.0010
-1505.0011
 
+38.00
 38.00
 4.85
 37.00
@@ -2520,14 +2515,14 @@ Tarif-Nr. Zollansatz
 10.35
 42.85
 10.35
-23.00 *
-19.00
-21.00
+21.00 *
+17.00 *
+19.00 *
 0.00
 0.00
 5.00
 6.00
-21.35
+18.90 *
 17.00
 0.10
 62.65
@@ -2535,28 +2530,28 @@ Tarif-Nr. Zollansatz
 0.10
 50.70
 6.00
-1.25
-61.85
+0.10 *
+60.80 *
 6.00
-1.25
-61.85
-4.00 *
-1.90
-68.45
+0.10 *
+60.80 *
+4.00
+1.00 *
+67.45 *
 9.00
 2.20
 29.00
 17.00
-1.60
-73.75
+0.10 *
+72.40 *
 4.00
-2.35
-38.35
+0.10 *
+36.25 *
 13.00
-1.75
-52.50
+0.10 *
+50.70 *
 19.00
-1.45
+0.10 *
 9.00
 2.20
 13.00
@@ -2564,7 +2559,6 @@ Tarif-Nr. Zollansatz
 8.00
 21.00
 20.00
-0.00
 
 23
 
@@ -2575,6 +2569,7 @@ Landwirtschaft
 Tarif-Nr. Zollansatz
 [1]
 
+1504.1091
 1505.0091
 1507.1010
 1508.9011
@@ -2587,7 +2582,7 @@ Tarif-Nr. Zollansatz
 1515.4010
 1515.9021
 1517.1010
-1518.0093
+1518.0098
 1702.6022
 1905.9021
 2103.3011
@@ -2602,6 +2597,7 @@ Tarif-Nr. Zollansatz
 2309.9082
 3809.1010
 
+0.00
 19.00
 0.00
 40.00
@@ -2618,20 +2614,21 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 18.00
-21.00
-21.00
+19.00 *
+19.00 *
 0.00
-8.00
-9.00
-12.00
+12.00 *
+4.00 *
+10.00 *
 17.00
-13.00
+8.00 *
 20.00
 31.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1504.2010
 1506.0011
 1507.9011
 1508.9091
@@ -2660,6 +2657,7 @@ Tarif-Nr. Zollansatz
 3823.1110
 
 0.00
+0.00
 45.00
 16.00
 4.00
@@ -2676,10 +2674,10 @@ Tarif-Nr. Zollansatz
 0.00
 27.00
 17.00
-21.00
+19.00 *
 23.00
-16.00
-17.00
+13.00 *
+15.00 *
 17.00
 5.00
 20.00
@@ -2689,6 +2687,7 @@ Tarif-Nr. Zollansatz
 Tarif-Nr. Zollansatz
 [1]
 
+1504.3010
 1506.0012
 1507.9091
 1509.1010
@@ -2716,6 +2715,7 @@ Tarif-Nr. Zollansatz
 3505.1010
 3823.1210
 
+0.00
 13.00
 21.00
 0.00
@@ -2733,10 +2733,10 @@ Tarif-Nr. Zollansatz
 0.00
 27.00
 17.00
-21.00
+19.00 *
 0.00
 10.00
-15.00
+12.00 *
 16.00
 14.00
 0.00
@@ -2746,6 +2746,7 @@ Tarif-Nr. Zollansatz
 Tarif-Nr. Zollansatz
 [1]
 
+1505.0011
 1506.0019
 1508.1010
 1509.9010
@@ -2773,10 +2774,11 @@ Tarif-Nr. Zollansatz
 3505.2010
 3823.1910
 
+0.00
 34.00
 0.00
 16.00
-11.00 *
+11.00
 0.00
 16.50
 0.00
@@ -2789,11 +2791,11 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-21.00
-21.00
+19.00 *
+19.00 *
 18.00
 1.00
-15.00
+12.00 *
 2.00
 14.00
 172.00
