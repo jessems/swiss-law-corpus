@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Interkantonale Vereinbarung vom 23. Oktober 1998 zum Abbau technischer Handelshemmnisse (IVTH)"
 short: "IVTH"
 lang: "de"
-version: "2003-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031028/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031028-de-pdf-a.pdf"
+version: "2003-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031104-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Abbau technischer Handelshemmnisse
 946.513
 
 (IVTH)
-vom 23. Oktober 1998 (Stand am 28. Oktober 2003)
+vom 23. Oktober 1998 (Stand am 4. November 2003)
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -73,7 +73,6 @@ Art. 3 Bst. b THG.
 1
 
 946.513
-
 c.
 
 Aussenhandel
@@ -92,11 +91,11 @@ Organisation
 Technische Handelshemmnisse gebildet, das sich mittels einer Geschäftsordnung
 selbst organisiert.
 2 Jede Kantonsregierung der an der Vereinbarung teilnehmenden Kantone delegiert
-aus ihrer Mitte ein Mitglied in dieses Interkantonale Organ.
-3 Das
 
-Interkantonale Organ kann für die Vorbereitung und den Vollzug seiner
-Geschäfte
+aus ihrer Mitte ein Mitglied in dieses Interkantonale Organ.
+3 Das Interkantonale Organ kann für die Vorbereitung und den Vollzug seiner Ge-
+
+schäfte
 a.
 
 einen leitenden Ausschuss;
@@ -110,9 +109,10 @@ c.
 ständige oder nichtständige Fachkommissionen
 
 bezeichnen.
-4 Das Interkantonale Organ regelt deren Aufgaben und Kompetenzen in einem
-Organisationsreglement.
+4 Das
 
+Interkantonale Organ regelt deren Aufgaben und Kompetenzen in einem
+Organisationsreglement.
 Art. 4
 
 Aufgaben und Kompetenzen
@@ -158,6 +158,7 @@ Abbau technischer Handelshemmnisse – Interkant. Vereinbarung
 Interkantonale Vorschriften betreffend Anforderungen an Bauwerke
 Art. 6
 1 Das Interkantonale Organ erlässt Vorschriften über Anforderungen an Bauwerke,
+
 soweit der Erlass dieser Vorschriften nicht in den Kompetenzbereich des Bundes
 fällt und es sich zum Abbau technischer Handelshemmnisse als notwendig erweist.
 2 Es berücksichtigt international harmonisierte Normen. Unterschiedlichen Bedin-
@@ -219,10 +220,13 @@ Aussenhandel
 5. Abschnitt:
 Interkantonale Vorschriften über das Inverkehrbringen von Produkten
 Art. 9
-1 Das Interkantonale Organ erlässt Vorschriften über das Inverkehrbringen von
+1 Das
+
+Interkantonale Organ erlässt Vorschriften über das Inverkehrbringen von
 Produkten, soweit der Bund nicht zuständig ist oder er keine Regelungen erlassen
 hat und es sich zum Abbau technischer Handelshemmnisse zwischen den Kantonen
 oder zwischen den Kantonen und dem Ausland als notwendig erweist.
+
 2 Es kann dabei auf international harmonisierte technische Normen verweisen.
 3 Diese Vorschriften sind für die Kantone verbindlich.
 
@@ -247,6 +251,7 @@ Beitritt und Austritt
 
 Organ gegenüber zu erklären, das diesen dem Bund mitteilt.
 2 Bis zum Inkrafttreten der Vereinbarung hat die Mitteilung an die Konferenz der
+
 Kantonsregierungen zu erfolgen.
 3 Der Austritt tritt in Kraft auf Ende des dritten der Austrittserklärung folgenden
 
@@ -268,7 +273,7 @@ Von der Konferenz der Kantonsregierungen beschlossen in Bern am 23. Oktober
 1998.
 
 Beitritte
-(Stand 28. Oktober 2003)
+(Stand 4. November 2003)
 Kanton
 
 Datum des Beitrittes
@@ -298,6 +303,7 @@ Tessin
 Wallis
 Neuenburg
 Genf
+Jura
 
 23.11.2001
 13.09.2000
@@ -322,6 +328,7 @@ Genf
 10.07.2003
 07.01.2003
 25.07.2001
+01.07.2003
 
 04.02.2003
 04.02.2003
@@ -346,16 +353,19 @@ Genf
 28.10.20038
 08.04.20039
 04.02.2003
+04.11.200310
 
 6
 7
 8
 9
+10
 
 AS 2003 786 1270
 AS 2003 625
 AS 2003 3773
 AS 2003 625
+AS 2003 3885
 
 5
 
