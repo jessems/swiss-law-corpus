@@ -3,407 +3,305 @@ jurisdiction: "ZG"
 number: "223.2"
 title: "Kreisschreiben des Obergerichtes und der Justiz- und Polizeidirektion des Kantons Zug an die Urkundspersonen zur Einführung des Gesetzes vom 3. Juni 1946 über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen"
 lang: "de"
-version: "1946-12-10"
-source: "https://www.lexfind.ch/tolv/114485/de"
+version: "1947-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/223.2/versions/912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21058"
-format: "pdf"
+format: "lexwork"
 ---
 
 223.2
 
-Kreisschreiben
-des Obergerichtes und der Justiz- und Polizeidirektion1)
-des Kantons Zug an die Urkundspersonen
-zur Einführung des Gesetzes vom 3. Juni 1946
-über die öffentliche Beurkundung und die Beglaubigung
-in Zivilsachen2)
-vom 10. Dezember 19463)
+Kreisschreiben des Obergerichtes und der Justiz- und Polizeidirektion[^1] des Kantons Zug an die Urkundspersonen zur Einführung des Gesetzes vom 3. Juni 1946 über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen[^2]
+
+Vom 10. Dezember 1946 (Stand 1. Januar 1947)
+
 Sehr geehrte Herren!
-Wir beehren uns, Sie durch das vorliegende Kreisschreiben auf die wichtigsten Neuerungen des Gesetzes über die öffentliche Beurkundung und die
-Beglaubigung in Zivilsachen vom 3. Juni 1946 aufmerksam zu machen.*)
-Gemäss Regierungsratsbeschluss vom 3. August 19464) tritt das Gesetz auf
-den 1. Januar 1947 in Kraft.
 
-A. Urkundspersonen
-1) In Anlehnung an das bisherige Recht kommt die Eigenschaft einer Urkundsperson den Gemeindeschreibern5), dem Grundbuchverwalter und den
-Rechtsanwälten zu (§ 1). Die bisherige Beurkundungsbefugnis der Gerichtskanzlei gemäss § 15 Ziff. 1 EG ZGB fällt weg (§ 35 lit. a).
-2) Nach wie vor ist der Gemeindeschreiber die einzige Urkundsperson
-mit umfassender Zuständigkeit (§ 4). Eine Einschränkung ist nur insofern
-vorhanden, als die Zuständigkeit der Gemeindeschreiber zur öffentlichen
-Bezeichnung gemäss § 11 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS
-153.1)
-2)
-BGS 223.1
-3)
-GS 15 Anh.
-*)
-Soweit im Kreisschreiben Gesetzesbestimmungen ohne Hinweis zitiert werden, handelt es sich um das erwähnte Gesetz.
-4)
-GS 15, 398
-5)
-Begriff im ganzen Kreisschreiben der Terminologie des Gemeindegesetzes vom 4. Sept. 1980 angepasst.
-1)
+Wir beehren uns, Sie durch das vorliegende Kreisschreiben auf die wichtigsten Neuerungen des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946 aufmerksam zu machen.[^3]
 
-1
-2. A. – 1. 4. 2010 – 10
+Gemäss Regierungsratsbeschluss vom 3. August 1946 tritt das Gesetz auf den 1. Januar 1947 in Kraft.
 
-223.2
-Beurkundung von Verträgen über dingliche Rechte nur dann gegeben ist,
-wenn die Liegenschaft, auf die sich der Vertrag bezieht, ganz oder teilweise
-im Gebiet der Gemeinde liegt, deren Schreiber er ist. Liegt der Vertragsgegenstand teilweise im Gebiet einer andern Gemeinde, ist seine Zuständigkeit ebenfalls gegeben, doch hat er von Amtes wegen je ein Vertragsexemplar
-der Gemeindekanzlei der andern beteiligten Gemeinde zur Kenntnisnahme
-zuzustellen (§ 4 Abs. 2).
-3) Gegenüber dem bisherigen Recht ist die Zuständigkeit der Stellvertreter der Gemeindeschreiber (der ordentlichen wie der ausserordentlichen) eingeschränkt (§ 5 Abs. 1). Diese sind von Gesetzes wegen nur in den Fällen zur
-öffentlichen Beurkundung zuständig, die eine Eintragung oder Änderung im
-Zivilstandsregister verlangen, sowie für öffentliche letztwillige Verfügungen
-und Verträge über dingliche Rechte.
-Die Stellvertreter haben jedoch die Möglichkeit, die gleiche Beurkundungsbefugnis wie die Gemeindeschreiber zu erlangen. Hiezu bedürfen sie
-einer Ermächtigung der Justiz- und Polizeidirektion1). Diese Ermächtigung
-setzt einen entsprechenden Antrag des Gemeinderates und das erfolgreiche
-Bestehen einer Prüfung über hinreichende theoretische und praktische Kenntnisse im Beurkundungsrecht voraus; die allgemeine Beurkundungsbefugnis
-beginnt mit dem Tage der Bekanntmachung im Amtsblatt (§ 5 Abs. 2 und 3).
-4) Beim Grundbuchverwalter und dessen Stellvertreter wurde die Beurkundungsbefugnis dahin erweitert, dass diese Amtsträger allgemein Verträge
-über dingliche Rechte beurkunden können (§ 6 Abs. 1). Für die Beurkundung
-von Verträgen betreffend Eigentumsübertragung bedürfen sie jedoch im Einzelfall einer Ermächtigung des Gemeindepräsidenten jener Gemeinde, deren
-Gemeindeschreiber zur Beurkundung sachlich zuständig wäre (§ 6 Abs. 2).
-Wenn also im Einzelfall der Gemeindeschreiber und dessen Stellvertreter
-nicht amten können, kann die Beurkundung dem Grundbuchverwalter übertragen werden, wodurch sich die Ernennung eines ausserordentlichen Stellvertreters erübrigt.
-Die gleiche Beurkundungsbefugnis wie dem Grundbuchverwalter steht
-während der Dauer der Bereinigung dem Bereinigungsbeamten zu (§ 6 Abs. 3).
-5) Eine wesentliche Erweiterung hat die Zuständigkeit der Rechtsanwälte erfahren. Ihre Zuständigkeit ist nach der Enumerationsmethode geregelt,
-indem § 7 die Fälle ihrer Zuständigkeit abschliessend aufzählt. Abgesehen
-von den wichtigen Ausnahmen der Beurkundung von Verträgen über dingliche Rechte und in Zivilstandssachen, können sie in fast allen Fällen als
-Urkundspersonen tätig sein.
-Neu ist die Bestimmung, dass die Rechtsanwälte zur Beurkundung einer
-ausdrücklichen Ermächtigung des Obergerichtes bedürfen (§ 2). Diese wird
-jedoch auf Gesuch hin beim Vorliegen der gesetzlichen Erfordernisse, auf die
-1)
+# 1. Urkundspersonen
 
-2
+###### Ziff. 1
 
-Bezeichnung gemäss § 11 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+<sup>1</sup> In Anlehnung an das bisherige Recht kommt die Eigenschaft einer Urkundsperson den Gemeindeschreibern[^4], dem Grundbuchverwalter und den Rechtsanwälten zu (§ 1). Die bisherige Beurkundungsbefugnis der Gerichtskanzlei gemäss § 15 Ziff. 1 EG ZGB fällt weg (§ 35 lit. a).
 
-223.2
-hier nicht näher eingetreten werden soll, ohne weiteres erteilt. Die Beurkundungsbefugnis beginnt mit dem Tage der Bekanntmachung dieser Ermächtigung im Amtsblatt.
-6) Was die örtliche Zuständigkeit betrifft, können alle Urkundspersonen,
-auch die gemeindlichen, im ganzen Kantonsgebiet Beurkundungen vornehmen. Nicht zulässig ist dagegen die Vornahme von Beurkundungen ausserhalb des Kantons Zug (§ 3).
+###### Ziff. 2
 
-B. Allgemeine Vorschriften für die Urkundspersonen
-7) Die Ausstandsgründe werden für alle Urkundspersonen und die bei der
-Beurkundung mitwirkenden Zeugen und Übersetzer einheitlich geregelt
-(§ 8), immerhin unter Vorbehalt der Bestimmungen des Bundeszivilrechts,
-z.B. Art. 503 ZGB.
-Diese Vorschriften kommen also auch für jene Urkundspersonen, deren
-Beurkundungsbefugnis mit einem Amt verbunden ist, zur Anwendung, soweit
-diese in ihrer Eigenschaft als Urkundspersonen handeln. Diese Beamten
-haben demnach verschiedene Ausstandsvorschriften zu beachten, je nachdem
-sie ihre gewöhnlichen Amtsgeschäfte erledigen, oder aber als Urkundspersonen tätig sind.
-Die Verletzung der Ausstandsgründe hat nicht etwa die Nichtigkeit, sondern lediglich die Anfechtbarkeit der öffentlichen Beurkundung zur Folge,
-worüber die Gerichte nach freiem Ermessen entscheiden (§ 9).
-8) Die gesetzliche Schweigepflicht der Urkundspersonen bezieht sich auf
-die ganze Beurkundungstätigkeit (§ 10). Sie gilt also auch für die Gemeindeschreiber mit Bezug auf die Verträge über Liegenschaften.
-9) Die zivilrechtliche Verantwortlichkeit der Urkundspersonen ist verschieden je nach ihrer rechtlichen Stellung (§ 11). Bei den Urkundspersonen,
-deren Beurkundungsbefugnis mit einem Amt verbunden ist, kommt das kantonale Verantwortlichkeitsgesetz1) zur Anwendung, bei den Rechtsanwälten
-das Obligationenrecht2).
-10) Die Aufsichtsbehörden üben die Disziplinargewalt über die Urkundspersonen aus; es sind dies das Obergericht für die Rechtsanwälte, die Justizund Polizeidirektion3) für die übrigen Urkundspersonen (§§ 12 und 32).
-Als Disziplinarmassnahme kommt neben Verweis und Ordnungsbusse
-auch der vorübergehende oder dauernde Entzug der Beurkundungsbefugnis
-in Betracht.
-BGS 154.11
-SR 220
-3)
-Bezeichnung gemäss § 11 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-1)
-2)
+<sup>1</sup> Nach wie vor ist der Gemeindeschreiber die einzige Urkundsperson mit umfassender Zuständigkeit (§ 4). Eine Einschränkung ist nur insofern vorhanden, als die Zuständigkeit der Gemeindeschreiber zur öffentlichen Beurkundung von Verträgen über dingliche Rechte nur dann gegeben ist, wenn die Liegenschaft, auf die sich der Vertrag bezieht, ganz oder teilweise im Gebiet der Gemeinde liegt, deren Schreiber er ist. Liegt der Vertragsgegenstand teilweise im Gebiet einer andern Gemeinde, ist seine Zuständigkeit ebenfalls gegeben, doch hat er von Amtes wegen je ein Vertragsexemplar der Gemeindekanzlei der andern beteiligten Gemeinde zur Kenntnisnahme zuzustellen (§ 4 Abs. 2).
 
-3
-2. A. – 1. 4. 2010 – 10
+###### Ziff. 3
 
-223.2
-C. Das Beurkundungsverfahren
-11) Das Beurkundungsverfahren ist je nach dem Gegenstand verschieden. Das Gesetz unterscheidet zwei Verfahren, die getrennt zu behandeln
-sind, nämlich a) für die Beurkundung von Willenserklärungen und b) für die
-Beurkundung der übrigen Rechtshandlungen. Unter c) werden die besonderen Vorschriften besprochen.
+<sup>1</sup> Gegenüber dem bisherigen Recht ist die Zuständigkeit der Stellvertreter der Gemeindeschreiber (der ordentlichen wie der ausserordentlichen) eingeschränkt (§ 5 Abs. 1). Diese sind von Gesetzes wegen nur in den Fällen zur öffentlichen Beurkundung zuständig, die eine Eintragung oder Änderung im Zivilstandsregister verlangen, sowie für öffentliche letztwillige Verfügungen und Verträge über dingliche Rechte.
 
-a) Die Beurkundung von Willenserklärungen
-12) Dieses Verfahren kommt bei der Beurkundung von Willenserklärungen zur Anwendung, seien diese einseitig (z.B. Errichtung einer Stiftung oder
-eines Testamentes), zweiseitig (Verträge aller Art) oder mehrseitig (z.B. Simultangründung einer Aktiengesellschaft).
-13) Die Urkundsperson hat sich zunächst über die Identität und die
-Handlungsfähigkeit der Personen, deren Willenserklärungen verurkundet
-werden sollen, zu vergewissern (§ 13).
-Sie ist dafür verantwortlich, dass die Willenserklärungen tatsächlich von
-den in der Urkunde genannten Personen stammen. Es ist selbstverständlich,
-dass die Personen, deren Willenserklärungen verurkundet werden sollen, in
-der Urkunde eindeutig bezeichnet werden müssen; es empfiehlt sich, Name,
-Vorname, Geburtsjahr, Bürgerort und Wohnort anzugeben. Kennt die Urkundsperson die zur Beurkundung erschienenen Personen nicht, hat sie Identitätsausweise zu verlangen. Es ist zweckmässig, in der Urkunde anzugeben,
-ob die Parteien der Urkundsperson persönlich bekannt sind, wenn nicht, wie
-sie sich ausgewiesen haben.
-Die gleiche Prüfungspflicht besteht mit Bezug auf die Handlungsfähigkeit
-der Parteien, d.h. die Mündigkeit und die Urteilsfähigkeit. Kennt die Urkundsperson eine Partei nicht persönlich, soll sie ein Handlungsfähigkeitszeugnis verlangen. Die Beurkundung ist zu verweigern, wenn die Urkundsperson die Überzeugung gewinnt, eine Partei sei nicht urteilsfähig. Bestehen
-lediglich Zweifel hinsichtlich der Urteilsfähigkeit, so ist die Beurkundung auf
-Verlangen der Parteien trotzdem vorzunehmen; doch soll dieser Umstand im
-Schlussverbal vermerkt werden (§ 13 Abs. 2).
-Zur Prüfung der Handlungsfähigkeit gehört gegebenenfalls auch die Prüfung besonderer Fähigkeiten, wie der Testierfähigkeit und der Bürgschaftsfähigkeit. Bei der Bürgschaft ist besonders auf die eventuell nötige schriftliche
-Zustimmung des Ehegatten hinzuweisen (Art. 494 Abs. 1 OR).
-14) Wenn die Parteien nicht selbst vor der Urkundsperson erscheinen,
-sondern sich durch Bevollmächtigte vertreten lassen, sind auch die Vollmachten zu prüfen. Für die Vollmacht genügt die einfache Schriftlichkeit, ausser
-4
+<sup>2</sup> Die Stellvertreter haben jedoch die Möglichkeit, die gleiche Beurkundungsbefugnis wie die Gemeindeschreiber zu erlangen. Hiezu bedürfen sie einer Ermächtigung der Justiz- und Polizeidirektion[^5]. Diese Ermächtigung setzt einen entsprechenden Antrag des Gemeinderates und das erfolgreiche Bestehen einer Prüfung über hinreichende theoretische und praktische Kenntnisse im Beurkundungsrecht voraus; die allgemeine Beurkundungsbefugnis beginnt mit dem Tage der Bekanntmachung im Amtsblatt (§ 5 Abs. 2 und 3).
 
-223.2
-bei der Vollmacht zur Eingehung einer Bürgschaft, die in der Form der öffentlichen Beurkundung vorliegen muss, sofern die Bürgschaft im gegebenen
-Fall der öffentlichen Beurkundung bedarf (Art. 493 Abs. 6 OR).
-Die Unterschrift des Vollmachtgebers soll amtlich beglaubigt sein, sofern
-sie der Urkundsperson nicht persönlich bekannt ist.
-Wird der Wortlaut der Vollmacht nicht in die Urkunde aufgenommen, hat
-die Urkundsperson die Vollmacht im Original oder in beglaubigter Abschrift
-bei dem von ihr aufbewahrten Exemplar der Urkunde ebenfalls aufzubewahren, da die Vollmacht einen wesentlichen Bestandteil der Urkunde bildet.
-15) Bei den Handelsgesellschaften, Genossenschaften und andern im
-Handelsregister eingetragenen juristischen Personen hat die Urkundsperson
-einen Auszug aus dem Handelsregister zu verlangen, der über den Zweck der
-Gesellschaft und die Zeichnungsberechtigung Aufschluss erteilt. Liegt das zu
-beurkundende Geschäft ausserhalb des Zweckes der Gesellschaft, ist die Zustimmung sämtlicher Gesellschafter bzw. ein entsprechender Beschluss des
-zuständigen Organs beizubringen.
-Bei den nicht im Handelsregister eingetragenen juristischen Personen
-(keiner Eintragung bedürfen die öffentlich-rechtlichen Körperschaften und
-Anstalten, die Vereine, die nicht wirtschaftliche Zwecke verfolgen, die kirchlichen Stiftungen und die Familienstiftungen, vgl. Art. 52 Abs. 2 ZGB) ist
-vorerst zu prüfen, ob sie als juristische Personen bestehen. Die Urkundsperson hat ferner an Hand der Statuten (evtl. Gesetze oder Reglemente) und der
-Ausweise über die Bestellung der Organe zu untersuchen, ob die Vertreter der
-juristischen Person zum Abschluss des betreffenden Geschäftes befugt sind.
-Die genannten Belege oder Abschriften davon sind von der Urkundsperson aufzubewahren.
-16) Die Urkundsperson trägt weiter die Verantwortung für die Einhaltung
-der gesetzlich vorgeschriebenen Form (§ 14). Das Bundeszivilrecht kennt in
-einzelnen Fällen besondere Formvorschriften, die über das kantonale Beurkundungsrecht hinausgehen, so insbesondere bei der öffentlichen letztwilligen Verfügung (Art. 499/503 ZGB), welche Form auch für den Erbvertrag
-(Art. 512 ZGB) und den Verpfründungsvertrag (Art. 522 OR) vorgeschrieben
-ist.
-Zur Wahrung der Form gehören auch die nach Gesetz vorgeschriebenen
-behördlichen Genehmigungen. Die Urkundsperson hat die Pflicht, die
-Parteien auf die Notwendigkeit solcher Genehmigungen aufmerksam zu machen. Den Nachweis hierüber leistet sie am einfachsten und sichersten
-dadurch, dass sie die zur Gültigkeit erforderlichen Genehmigungen in der
-Urkunde aufführt.
-In diesem Zusammenhang ist auch darauf hinzuweisen, dass die Urkundsperson dafür Sorge zu tragen hat, dass die wesentlichen Elemente eines
-5
-2. A. – 1. 4. 2010 – 10
+###### Ziff. 4
 
-223.2
-Rechtsgeschäftes in der Urkunde enthalten sind. So ist z.B. bei der Bürgschaft
-die Angabe des zahlenmässig bestimmten Höchstbetrages der Haftung Gültigkeitserfordernis (Art. 493 Abs. 1 OR).
-17) Was die Erstellung der Urkunde betrifft, überlässt es § 15 den Parteien, die Urkunde durch die Urkundsperson aufstellen zu lassen oder diese
-selbst aufzusetzen. Werden die Schriftstücke der Urkundsperson fertig überbracht, ist es zweckmässig, dass die Urkundsperson durch geeignete Fragestellung prüft, ob der Parteiwille in der Urkunde richtig wiedergegeben werde, denn sie trägt auch in diesem Falle die volle Verantwortung.
-18) Der Kern des Beurkundungsverfahrens liegt bei der Beurkundung
-von Willenserklärungen in der formellen Feststellung der Urkundsperson,
-dass die Urkunde mit dem Willen der Parteien übereinstimme.
-Das Gesetz schreibt in § 16 vor, wie diese Feststellung vor sich zu gehen
-hat. Es geschieht dies in drei Phasen. Zuerst kommt das Verlesen der Urkunde durch die Urkundsperson oder das Selbstlesen der Urkunde durch die Parteien. Hierauf folgt auf Befragung der Urkundsperson die Erklärung der Parteien gegenüber der Urkundsperson, dass die Urkunde ihrem Willen entspreche. Schliesslich haben die Parteien die Übereinstimmung der Urkunde mit
-ihrem Willen durch Unterzeichnen der Urkunde zu bestätigen.
-Dieser Vorgang ist von der Urkundsperson in der sogenannten Beurkundungserklärung festzuhalten. Mit dieser Erklärung der Urkundsperson wird
-die öffentliche Beurkundung hergestellt (§ 19 Abs. 1).
-Kann eine Person weder unterschreiben noch ein Handzeichen hinsetzen,
-hat ein Zeuge mitzuwirken. Der Zeuge hat auf der Urkunde zu bestätigen,
-dass die Partei nach seiner Wahrnehmung dem Inhalt der Urkunde zugestimmt habe (§ 18).
-19) In § 19 Abs. 2 und 3 ist vorgeschrieben, was in der Beurkundungserklärung stehen muss.
-Zunächst sind zwei neue Vorschriften formeller Natur zu beachten. Der
-Name der Urkundsperson muss in der Beurkundungserklärung enthalten sein,
-die blosse Unterschrift der Urkundsperson genügt nicht. Ferner muss der
-Wille der Urkundsperson, «öffentlich zu beurkunden», aus der Erklärung der
-Urkundsperson hervorgehen, so dass für jedermann sofort erkennbar ist, dass
-eine öffentliche Beurkundung vorliegt.
-Materiell hat die Urkundsperson zu bescheinigen, dass die Urkunde dem
-ihr mitgeteilten Willen der Parteien entspreche, und dass die Urkunde von den
-Parteien unterzeichnet bzw. in Gegenwart eines Zeugen ausdrücklich genehmigt worden sei.
-20) Aus dem Gesagten ergibt sich folgendes Schema für die Beurkundungserklärung:
-6
+<sup>1</sup> Beim Grundbuchverwalter und dessen Stellvertreter wurde die Beurkundungsbefugnis dahin erweitert, dass diese Amtsträger allgemein Verträge über dingliche Rechte beurkunden können (§ 6 Abs. 1). Für die Beurkundung von Verträgen betreffend Eigentumsübertragung bedürfen sie jedoch im Einzelfall einer Ermächtigung des Gemeindepräsidenten jener Gemeinde, deren Gemeindeschreiber zur Beurkundung sachlich zuständig wäre (§ 6 Abs. 2). Wenn also im Einzelfall der Gemeindeschreiber und dessen Stellvertreter nicht amten können, kann die Beurkundung dem Grundbuchverwalter übertragen werden, wodurch sich die Ernennung eines ausserordentlichen Stellvertreters erübrigt.
 
-223.2
-«Ich, X. X. (Name und Vorname), Y. (Bezeichnung der Funktion, gestützt
-auf welche die Beurkundung vorgenommen wird), beurkunde öffentlich: Diese Urkunde entspricht dem (oder: ‹enthält den›) mir mitgeteilten Willen der
-Parteien und ist von den Parteien unterzeichnet worden.
-Ort und Datum. Stempel (Siegel).
-Unterschrift der Urkundsperson.»
-Es ist zulässig und sogar zu empfehlen, den ersten Teil der Beurkundungserklärung an den Anfang der Urkunde zu setzen, so dass der Text der
-Urkunde durch ein Einleitungs- und ein Schlussverbal eingerahmt wird, also
-nach folgendem Schema:
-«Ich, X. X., Y., beurkunde öffentlich:
-(Text der Urkunde)
-Diese Urkunde entspricht dem mir mitgeteilten Willen der Parteien und ist
-von den Parteien unterzeichnet worden.
-Ort und Datum. Stempel (Siegel).
-Unterschrift der Urkundsperson.»
+<sup>2</sup> Die gleiche Beurkundungsbefugnis wie dem Grundbuchverwalter steht während der Dauer der Bereinigung dem Bereinigungsbeamten zu (§ 6 Abs. 3).
+
+###### Ziff. 5
+
+<sup>1</sup> Eine wesentliche Erweiterung hat die Zuständigkeit der Rechtsanwälte erfahren. Ihre Zuständigkeit ist nach der Enumerationsmethode geregelt, indem § 7 die Fälle ihrer Zuständigkeit abschliessend aufzählt. Abgesehen von den wichtigen Ausnahmen der Beurkundung von Verträgen über dingliche Rechte und in Zivilstandssachen, können sie in fast allen Fällen als Urkundspersonen tätig sein.
+
+<sup>2</sup> Neu ist die Bestimmung, dass die Rechtsanwälte zur Beurkundung einer ausdrücklichen Ermächtigung des Obergerichtes bedürfen (§ 2). Diese wird jedoch auf Gesuch hin beim Vorliegen der gesetzlichen Erfordernisse, auf die hier nicht näher eingetreten werden soll, ohne weiteres erteilt. Die Beurkundungsbefugnis beginnt mit dem Tage der Bekanntmachung dieser Ermächtigung im Amtsblatt.
+
+###### Ziff. 6
+
+<sup>1</sup> Was die örtliche Zuständigkeit betrifft, können alle Urkundspersonen, auch die gemeindlichen, im ganzen Kantonsgebiet Beurkundungen vornehmen. Nicht zulässig ist dagegen die Vornahme von Beurkundungen ausserhalb des Kantons Zug (§ 3).
+
+# 2. Allgemeine Vorschriften für die Urkundspersonen
+
+###### Ziff. 7
+
+<sup>1</sup> Die Ausstandsgründe werden für alle Urkundspersonen und die bei der Beurkundung mitwirkenden Zeugen und Übersetzer einheitlich geregelt (§ 8), immerhin unter Vorbehalt der Bestimmungen des Bundeszivilrechts, z.B. Art. 503 ZGB.
+
+<sup>2</sup> Diese Vorschriften kommen also auch für jene Urkundspersonen, deren Beurkundungsbefugnis mit einem Amt verbunden ist, zur Anwendung, soweit diese in ihrer Eigenschaft als Urkundspersonen handeln. Diese Beamten haben demnach verschiedene Ausstandsvorschriften zu beachten, je nachdem sie ihre gewöhnlichen Amtsgeschäfte erledigen, oder aber als Urkundspersonentätig sind.
+
+<sup>3</sup> Die Verletzung der Ausstandsgründe hat nicht etwa die Nichtigkeit, sondern lediglich die Anfechtbarkeit der öffentlichen Beurkundung zur Folge, worüber die Gerichte nach freiem Ermessen entscheiden (§ 9).
+
+###### Ziff. 8
+
+<sup>1</sup> Die gesetzliche Schweigepflicht der Urkundspersonen bezieht sich auf die ganze Beurkundungstätigkeit (§ 10). Sie gilt also auch für die Gemeindeschreiber mit Bezug auf die Verträge über Liegenschaften.
+
+###### Ziff. 9
+
+<sup>1</sup> Die zivilrechtliche Verantwortlichkeit der Urkundspersonen ist verschieden je nach ihrer rechtlichen Stellung (§ 11). Bei den Urkundspersonen, deren Beurkundungsbefugnis mit einem Amt verbunden ist, kommt das kantonale Verantwortlichkeitsgesetz[^6] zur Anwendung, bei den Rechtsanwälten das Obligationenrecht[^7].
+
+###### Ziff. 10
+
+<sup>1</sup> Die Aufsichtsbehörden üben die Disziplinargewalt über die Urkundspersonen aus; es sind dies das Obergericht für die Rechtsanwälte, die Justiz- und Polizeidirektion[^8] für die übrigen Urkundspersonen (§§ 12 und 32).
+
+<sup>2</sup> Als Disziplinarmassnahme kommt neben Verweis und Ordnungsbusse auch der vorübergehende oder dauernde Entzug der Beurkundungsbefugnis in Betracht.
+
+# 3. Das Beurkundungsverfahren
+
+###### Ziff. 11
+
+<sup>1</sup> Das Beurkundungsverfahren ist je nach dem Gegenstand verschieden. Das Gesetz unterscheidet zwei Verfahren, die getrennt zu behandeln sind, nämlich 3.1. für die Beurkundung von Willenserklärungen und 3.2. für die Beurkundung der übrigen Rechtshandlungen. Unter 3.3. werden die besonderen Vorschriften besprochen.
+
+## 3.1. Die Beurkundung von Willenserklärungen
+
+###### Ziff. 12
+
+<sup>1</sup> Dieses Verfahren kommt bei der Beurkundung von Willenserklärungen zur Anwendung, seien diese einseitig (z.B. Errichtung einer Stiftung oder eines Testamentes), zweiseitig (Verträge aller Art) oder mehrseitig (z.B. Simultangründung einer Aktiengesellschaft).
+
+###### Ziff. 13
+
+<sup>1</sup> Die Urkundsperson hat sich zunächst über die Identität und die Handlungsfähigkeit der Personen, deren Willenserklärungen verurkundet werden sollen, zu vergewissern (§ 13).
+
+<sup>2</sup> Sie ist dafür verantwortlich, dass die Willenserklärungen tatsächlich von den in der Urkunde genannten Personen stammen. Es ist selbstverständlich, dass die Personen, deren Willenserklärungen verurkundet werden sollen, in der Urkunde eindeutig bezeichnet werden müssen; es empfiehlt sich, Name, Vorname, Geburtsjahr, Bürgerort und Wohnort anzugeben. Kennt die Urkundsperson die zur Beurkundung erschienenen Personen nicht, hat sie Identitätsausweise zu verlangen. Es ist zweckmässig, in der Urkunde anzugeben, ob die Parteien der Urkundsperson persönlich bekannt sind, wenn nicht, wie sie sich ausgewiesen haben.
+
+<sup>3</sup> Die gleiche Prüfungspflicht besteht mit Bezug auf die Handlungsfähigkeit der Parteien, d.h. die Mündigkeit und die Urteilsfähigkeit. Kennt die Urkundsperson eine Partei nicht persönlich, soll sie ein Handlungsfähigkeitszeugnis verlangen. Die Beurkundung ist zu verweigern, wenn die Urkundsperson die Überzeugung gewinnt, eine Partei sei nicht urteilsfähig. Bestehen lediglich Zweifel hinsichtlich der Urteilsfähigkeit, so ist die Beurkundung auf Verlangen der Parteien trotzdem vorzunehmen; doch soll dieser Umstand im Schluss verbal vermerkt werden (§ 13 Abs. 2).
+
+<sup>4</sup> Zur Prüfung der Handlungsfähigkeit gehört gegebenenfalls auch die Prüfung besonderer Fähigkeiten, wie der Testierfähigkeit und der Bürgschaftsfähigkeit. Bei der Bürgschaft ist besonders auf die eventuell nötige schriftliche Zustimmung des Ehegatten hinzuweisen (Art. 494 Abs. 1 OR).
+
+###### Ziff. 14
+
+<sup>1</sup> Wenn die Parteien nicht selbst vor der Urkundsperson erscheinen, sondern sich durch Bevollmächtigte vertreten lassen, sind auch die Vollmachten zu prüfen. Für die Vollmacht genügt die einfache Schriftlichkeit, ausser bei der Vollmacht zur Eingehung einer Bürgschaft, die in der Form der öffentlichen Beurkundung vorliegen muss, sofern die Bürgschaft im gegebenen Fall der öffentlichen Beurkundung bedarf (Art. 493 Abs. 6 OR).
+
+<sup>2</sup> Die Unterschrift des Vollmachtgebers soll amtlich beglaubigt sein, sofern sie der Urkundsperson nicht persönlich bekannt ist.
+
+<sup>3</sup> Wird der Wortlaut der Vollmacht nicht in die Urkunde aufgenommen, hat die Urkundsperson die Vollmacht im Original oder in beglaubigter Abschrift bei dem von ihr aufbewahrten Exemplar der Urkunde ebenfalls aufzubewahren, da die Vollmacht einen wesentlichen Bestandteil der Urkunde bildet.
+
+###### Ziff. 15
+
+<sup>1</sup> Bei den Handelsgesellschaften, Genossenschaften und andern im Handelsregister eingetragenen juristischen Personen hat die Urkundsperson einen Auszug aus dem Handelsregister zu verlangen, der über den Zweck der Gesellschaft und die Zeichnungsberechtigung Aufschluss erteilt. Liegt das zu beurkundende Geschäft ausserhalb des Zweckes der Gesellschaft, ist die Zustimmung sämtlicher Gesellschafter bzw. ein entsprechender Beschluss des zuständigen Organs beizubringen.
+
+<sup>2</sup> Bei den nicht im Handelsregister eingetragenen juristischen Personen (keiner Eintragung bedürfen die öffentlich-rechtlichen Körperschaften und Anstalten, die Vereine, die nicht wirtschaftliche Zwecke verfolgen, die kirchlichen Stiftungen und die Familienstiftungen, vgl. Art. 52 Abs. 2 ZGB) ist vorerst zu prüfen, ob sie als juristische Personen bestehen. Die Urkundsperson hat ferner an Hand der Statuten (evtl. Gesetze oder Reglemente) und der Ausweise über die Bestellung der Organe zu untersuchen, ob die Vertreter der juristischen Person zum Abschluss des betreffenden Geschäftes befugt sind.
+
+<sup>3</sup> Die genannten Belege oder Abschriften davon sind von der Urkundsperson aufzubewahren.
+
+###### Ziff. 16
+
+<sup>1</sup> Die Urkundsperson trägt weiter die Verantwortung für die Einhaltung der gesetzlich vorgeschriebenen Form (§ 14). Das Bundeszivilrecht kennt in einzelnen Fällen besondere Formvorschriften, die über das kantonale Beurkundungsrecht hinausgehen, so insbesondere bei der öffentlichen letztwilligen Verfügung (Art. 499/503 ZGB), welche Form auch für den Erbvertrag (Art. 512 ZGB) und den Verpfründungsvertrag (Art. 522 OR) vorgeschrieben ist.
+
+<sup>2</sup> Zur Wahrung der Form gehören auch die nach Gesetz vorgeschriebenen behördlichen Genehmigungen. Die Urkundsperson hat die Pflicht, die Parteien auf die Notwendigkeit solcher Genehmigungen aufmerksam zu machen. Den Nachweis hierüber leistet sie am einfachsten und sichersten dadurch, dass sie die zur Gültigkeit erforderlichen Genehmigungen in der Urkunde aufführt.
+
+<sup>3</sup> In diesem Zusammenhang ist auch darauf hinzuweisen, dass die Urkundsperson dafür Sorge zu tragen hat, dass die wesentlichen Elemente eines Rechtsgeschäftes in der Urkunde enthalten sind. So ist z.B. bei der Bürgschaft die Angabe des zahlenmässig bestimmten Höchstbetrages der Haftung Gültigkeitserfordernis (Art. 493 Abs. 1 OR).
+
+###### Ziff. 17
+
+<sup>1</sup> Was die Erstellung der Urkunde betrifft, überlässt es § 15 den Parteien, die Urkunde durch die Urkundsperson aufstellen zu lassen oder diese selbst aufzusetzen. Werden die Schriftstücke der Urkundsperson fertig überbracht, ist es zweckmässig, dass die Urkundsperson durch geeignete Fragestellung prüft, ob der Parteiwille in der Urkunde richtig wiedergegeben werde, denn sie trägt auch in diesem Falle die volle Verantwortung.
+
+###### Ziff. 18
+
+<sup>1</sup> Der Kern des Beurkundungsverfahrens liegt bei der Beurkundung von Willenserklärungen in der formellen Feststellung der Urkundsperson, dass die Urkunde mit dem Willen der Parteien übereinstimme.
+
+<sup>2</sup> Das Gesetz schreibt in § 16 vor, wie diese Feststellung vor sich zu gehen hat. Es geschieht dies in drei Phasen. Zuerst kommt das Verlesen der Urkunde durch die Urkundsperson oder das Selbstlesen der Urkunde durch die Parteien. Hierauf folgt auf Befragung der Urkundsperson die Erklärung der Parteien gegenüber der Urkundsperson, dass die Urkunde ihrem Willen entspreche. Schliesslich haben die Parteien die Übereinstimmung der Urkunde mit ihrem Willen durch Unterzeichnen der Urkunde zu bestätigen.
+
+<sup>3</sup> Dieser Vorgang ist von der Urkundsperson in der sogenannten Beurkundungserklärung festzuhalten. Mit dieser Erklärung der Urkundsperson wird die öffentliche Beurkundung hergestellt (§ 19 Abs. 1).
+
+<sup>4</sup> Kann eine Person weder unterschreiben noch ein Handzeichen hinsetzen, hat ein Zeuge mitzuwirken. Der Zeuge hat auf der Urkunde zu bestätigen, dass die Partei nach seiner Wahrnehmung dem Inhalt der Urkunde zugestimmt habe (§ 18).
+
+###### Ziff. 19
+
+<sup>1</sup> In § 19 Abs. 2 und 3 ist vorgeschrieben, was in der Beurkundungserklärung stehen muss.
+
+<sup>2</sup> Zunächst sind zwei neue Vorschriften formeller Natur zu beachten. Der Name der Urkundsperson muss in der Beurkundungserklärung enthalten sein, die blosse Unterschrift der Urkundsperson genügt nicht. Ferner muss der Wille der Urkundsperson, «öffentlich zu beurkunden», aus der Erklärung der Urkundsperson hervorgehen, so dass für jedermann sofort erkennbar ist, dass eine öffentliche Beurkundung vorliegt.
+
+<sup>3</sup> Materiell hat die Urkundsperson zu bescheinigen, dass die Urkunde dem ihr mitgeteilten Willen der Parteien entspreche, und dass die Urkunde von den Parteien unterzeichnet bzw. in Gegenwart eines Zeugen ausdrücklich genehmigt worden sei.
+
+###### Ziff. 20
+
+<sup>1</sup> Aus dem Gesagten ergibt sich folgendes Schema für die Beurkundungserklärung: «Ich, X. X. (Name und Vorname), Y. (Bezeichnung der Funktion, gestützt auf welche die Beurkundung vorgenommen wird), beurkunde öffentlich: Diese Urkunde entspricht dem (oder: «enthält den») mir mitgeteilten Willen der Parteien und ist von den Parteien unterzeichnet worden. – Ort und Datum. Stempel (Siegel). – Unterschrift der Urkundsperson.»
+
+<sup>2</sup> Es ist zulässig und sogar zu empfehlen, den ersten Teil der Beurkundungserklärung an den Anfang der Urkunde zu setzen, so dass der Text der Urkunde durch ein Einleitungs- und ein Schlussverbal eingerahmt wird, also nach folgendem Schema: «Ich, X. X.,Y., beurkunde öffentlich: – (Text der Urkunde) – Diese Urkunde entspricht dem mir mitgeteilten Willen der Parteien und ist von den Parteien unterzeichnet worden. – Ort und Datum. Stempel (Siegel). – Unterschrift der Urkundsperson.»
+
 Bei einseitigen Rechtsgeschäften ist der Text sinngemäss zu ändern.
-21) Die Beurkundungserklärung kann nach Gutfinden der Urkundsperson erweitert werden. Das angegebene Schema gibt lediglich die Minimalerfordernisse an.
-In einzelnen Fällen sieht das Gesetz selbst Erweiterungen des Schlussverbals vor. So muss gemäss § 16 Abs. 2 von der Urkundsperson angegeben werden, an welchem Tage die einzelnen Parteien unterzeichnet haben, wenn nicht
-alle Parteien gleichzeitig vor der Urkundsperson erscheinen können. Aus dieser Bestimmung ergibt sich, dass der Grundsatz der Einheit des Aktes für das
-zugerische Beurkundungsrecht nicht gilt. Trotz dieser vom Gesetz zugestandenen Erleichterung wird den Urkundspersonen empfohlen, darauf zu dringen, dass alle Beteiligten gleichzeitig zur Beurkundung erscheinen, sofern
-nicht zwingende Gründe eine Ausnahme rechtfertigen. Sind zahlreiche Personen beteiligt, kann übrigens durch Erteilung von Vollmachten der Vertragsabschluss wesentlich vereinfacht werden.
-Gemäss Bundeszivilrecht ist u. a. eine Erweiterung des Schlussverbals in
-Art. 639 OR vorgesehen, wo verlangt wird, dass die Urkundsperson bei der
-Simultangründung einer Aktiengesellschaft bescheinige, dass die in der Urkunde genannten Belege ihr und den Gründern vorgelegen haben.
-22) Bei der Beurkundung von einseitig verpflichtenden Verträgen sieht
-§ 17 vor, dass nur die verpflichtete Partei vor der Urkundsperson erscheinen
-muss, sofern die Zustimmung der berechtigten Partei schriftlich beigebracht
-wird. Da die Urkundsperson auch hier die ganze Verantwortung trägt, wird sie
-die Beurkundung bei Nichterscheinen der berechtigten Partei nur dann vor7
-2. A. – 1. 4. 2010 – 10
 
-223.2
-nehmen, wenn sie die Unterschrift der berechtigten Partei persönlich kennt,
-oder wenn sie die Urkunde dieser selbst zur Unterzeichnung zugestellt hat.
-Da die Beurkundungserklärung auch die Unterzeichnung durch die berechtigte Partei deckt, darf sie erst abgegeben werden, wenn auch die berechtigte
-Partei die Urkunde unterzeichnet hat. Hat die verpflichtete Partei nicht am
-gleichen Tage unterzeichnet, ist dieses Datum im Schlussverbal zu erwähnen
-(§ 16 Abs. 2). Diese Erleichterung ist besonders für die Beurkundung von Verträgen auf Errichtung von Grundpfandrechten von praktischer Bedeutung.
-Eine besondere Stellung nimmt kraft eidgenössischen Rechtes die Beurkundung von Bürgschaften ein. Hier begnügt sich Art. 493 Abs. 2 OR mit dem
-Erfordernis der öffentlichen Beurkundung der Bürgschaftserklärung; es muss
-also nicht der ganze Bürgschaftsvertrag beurkundet werden (selbstverständlich kann auch hier der ganze Vertrag beurkundet werden). Auch ist die Anwesenheit des Ehegatten des Bürgen bei der Beurkundung gemäss Art. 494
-Abs. 1 OR nicht notwendig.
-Wird nicht der ganze Vertrag, sondern nur die Bürgschaftserklärung beurkundet, muss dies aus dem Schlussverbal hervorgehen. Statt des Ausdruckes «Parteien» ist der Ausdruck «Bürge» oder dessen Name in das Schlussverbal einzusetzen.
-23) Die Erstellung einer Urkunde in fremder Sprache wird durch § 20
-einlässlich geregelt, so dass hier auf weitere Ausführungen verzichtet werden
-kann.
+###### Ziff. 21
 
-b) Die Beurkundung der übrigen Rechtshandlungen
-24) Mit Bezug auf die Beurkundung der übrigen Rechtshandlungen, d.h.,
-soweit es sich nicht um die Beurkundung von Willenserklärungen handelt,
-kommen die für die Beurkundung von Willenserklärungen geltenden Vorschriften sinngemäss zur Anwendung, soweit es die Natur des zu beurkundenden Rechtsgeschäftes zulässt (§ 21 Abs. 1).
-Nach diesem Verfahren wickelt sich insbesondere die Aufnahme von
-öffentlichen Urkunden über Gesellschaftsbeschlüsse ab.
-25) Was das Verfahren betrifft, bestehen hier keine besonderen Vorschriften. Es handelt sich einfach darum, dass die Urkundsperson die von ihr selbst
-gemachten Wahrnehmungen in einer Urkunde festhält und unter Angabe ihres Namens auf der Urkunde erklärt, sie beurkunde öffentlich, die Urkunde
-stimme mit den von ihr gemachten Wahrnehmungen überein (§ 21 Abs. 2).
-Das Lesen und Unterzeichnen der Urkunde durch die Parteien fällt weg, da
-gar keine Parteien vorhanden sind.
-26) Als Schema der Beurkundungserklärung ergibt sich aus § 21 Abs. 2
-das folgende:
-8
+<sup>1</sup> Die Beurkundungserklärung kann nach Gutfinden der Urkundsperson erweitert werden. Das angegebene Schema gibt lediglich die Minimalerfordernisse an.
 
-223.2
-«Ich, X. X., Y., beurkunde öffentlich, dass diese Urkunde mit den von
-mir gemachten Wahrnehmungen übereinstimmt.
-Ort und Datum. Stempel (Siegel).
-Unterschrift der Urkundsperson.»
-Auch hier gilt der frühere Hinweis, dass diese Beurkundungserklärung in
-ein Einleitungs- und Schlussverbal aufgeteilt und durch nähere Bezeichnung
-der Umstände erweitert werden kann. So kann beispielsweise die Beurkundungserklärung für die öffentliche Beurkundung von Generalversammlungsbeschlüssen lauten:
-«Ich, X. X., Y., habe heute der Generalversammlung der Z. (Bezeichnung der Firma) in … beigewohnt und folgendes Protokoll aufgenommen:
-(Text der Urkunde)
-Ich beurkunde hiermit öffentlich, dass diese Urkunde mit den von mir gemachten Wahrnehmungen übereinstimmt.
-Ort und Datum. Stempel (Siegel).
-Unterschrift der Urkundsperson.»
-c) Besondere Vorschriften
-27) An der Pflicht der Urkundspersonen, die von ihnen beurkundeten
-Verträge über dingliche Rechte direkt beim Grundbuchamt zum Eintrag anzumelden, ist nichts geändert worden (§ 22). Diese Vorschrift betrifft nur die
-Gemeindeschreiber und ihre Stellvertreter.
-28) Alle Urkundspersonen sind zur Führung eines Geschäftsprotokolles
-verpflichtet, das gemäss dem amtlichen Formular ordnungsgemäss nachzuführen ist (§ 23). Die Staatskanzlei1) wird solche Protokolle den Urkundspersonen zum Selbstkostenpreis abgeben.
-Grundsätzlich hat jede Urkundsperson ein eigenes Geschäftsprotokoll zu
-führen; auf dem Titelblatt sind die Personalien der betreffenden Urkundsperson anzugeben. Doch ist es gestattet, dass die Stellvertreter des Gemeindeschreibers das gleiche Geschäftsprotokoll benützen wie die Gemeindeschreiber, sofern sie beim Eintrag auf diesen Umstand hinweisen und den Eintrag
-unterzeichnen.
-Die Einträge in das Geschäftsprotokoll sind von der Urkundsperson fortlaufend lückenlos zu machen. Erfolgt der Eintrag durch eine Hilfsperson, hat
-die Urkundsperson jeden einzelnen Eintrag zu unterzeichnen.
-Jedes Kalenderjahr ist mit der Zählung der Geschäftsnummern neu zu beginnen, so dass die einzelnen Urkunden nach dem Schema Nr. xx/19… leicht
-1)
+<sup>2</sup> In einzelnen Fällen sieht das Gesetz selbst Erweiterungen des Schlussverbals vor. So muss gemäss § 16 Abs. 2 von der Urkundsperson angegeben werden, an welchem Tage die einzelnen Parteien unterzeichnet haben, wenn nicht alle Parteien gleichzeitig vor der Urkundsperson erscheinen können. Aus dieser Bestimmung ergibt sich, dass der Grundsatz der Einheit des Aktes für das zugerische Beurkundungsrecht nicht gilt. Trotz dieser vom Gesetz zugestandenen Erleichterung wird den Urkundspersonen empfohlen, darauf zu dringen, dass alle Beteiligten gleichzeitig zur Beurkundung erscheinen, sofern nicht zwingende Gründe eine Ausnahme rechtfertigen. Sind zahlreiche Personen beteiligt, kann übrigens durch Erteilung von Vollmachten der Vertragsabschluss wesentlich vereinfacht werden.
 
-Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+<sup>3</sup> Gemäss Bundeszivilrecht ist u. a. eine Erweiterung des Schlussverbals in Art. 639 OR vorgesehen, wo verlangt wird, dass die Urkundsperson bei der Simultangründung einer Aktiengesellschaft bescheinige, dass die in der Urkunde genannten Belege ihr und den Gründern vorgelegen haben.
 
-9
-2. A. – 1. 4. 2010 – 10
+###### Ziff. 22
 
-223.2
-zitiert werden können. Die Geschäftsnummer soll auf allen Exemplaren der
-öffentlichen Urkunde angegeben werden.
-Bei den Handänderungsverträgen kann die Gebührenkolonne leer gelassen werden, da die hier erhobene Handänderungsgebühr keine reine Gebühr
-darstellt, sondern noch den Charakter einer Steuer aufweist, worüber separat
-Rechnung geführt werden muss.
-Der Grundbuchverwalter ist von der Pflicht zur Führung eines Geschäftsprotokolles und der besonderen Aufbewahrung von Urkundenabschriften
-(darüber handelt Ziffer 29) befreit. Der Grund zu dieser Ausnahme liegt darin, dass die von ihm beurkundeten Verträge unmittelbar im Tagebuch angemeldet und als Grundbuchbelege verwendet werden. Das gleiche gilt für den
-Bereinigungsbeamten.
-29) Neben der Führung des Geschäftsprotokolles obliegt den Urkundspersonen die Pflicht, ein Exemplar jeder öffentlichen Urkunde aufzubewahren (§ 23 Abs. 2). Da in den meisten Fällen die Urkunde in mehreren Exemplaren ausgefertigt wird, wird die Aufbewahrung einer Originalausfertigung
-die Regel bilden; doch genügt eine beglaubigte Abschrift.
-Die Urkundendoppel bzw. Abschriften sind mit der Geschäftsnummer zu
-bezeichnen und geordnet abzulegen. Es empfiehlt sich, dieselben in gewissen
-Zeitabschnitten binden zu lassen.
-Hervorzuheben ist, dass die Urkundsperson von allen Beurkundungen
-Abschriften aufzubewahren hat, entgegen den bisherigen Weisungen auch
-von den Bürgschaften. Die seinerzeitige Befürchtung des Regierungsrates,
-dass die Aufbewahrung der Bürgschaftsurkunden zu einem Bürgschaftsregister führe, ist unbegründet. Einmal deshalb, weil jedermann bei verschiedenen
-Urkundspersonen in der ganzen Schweiz Bürgschaften verurkunden lassen
-kann; zudem wird die Urkundsperson infolge der Schweigepflicht daran gehindert, über die von ihr vorgenommenen Beurkundungen Aufschluss zu erteilen.
-Den Gemeindeschreibern steht die Möglichkeit offen, die Abschriften der
-Kaufverträge separat abzulegen. In diesem Fall soll ausser der fortlaufenden
-Zählung im Geschäftsprotokoll in einer besonderen Spalte auf die fortlaufende Nummer im Kaufregister hingewiesen werden.
-30) Hinsichtlich Stempel und Siegel verweisen wir auf die Bestimmungen des § 24. Wer die Beurkundungsbefugnis als Träger eines Amtes besitzt,
-hat den amtlichen Stempel zu verwenden. Die Rechtsanwälte sind in der Gestal-tung eines Stempels frei; der Stempel muss jedoch ausser dem Namen die
-Bezeichnung «Urkundsperson» und das Kantonswappen enthalten.
-31) Alle Urkundspersonen haben ihre Unterschrift nebst Abdruck des
-von ihnen verwendeten Stempels und eines allfälligen Siegels auf der Staats10
+<sup>1</sup> Bei der Beurkundung von einseitig verpflichtenden Verträgen sieht § 17 vor, dass nur die verpflichtete Partei vor der Urkundsperson erscheinen muss, sofern die Zustimmung der berechtigten Partei schriftlich beigebracht wird. Da die Urkundsperson auch hier die ganze Verantwortung trägt, wird sie die Beurkundung bei Nichterscheinen der berechtigten Partei nur dann vornehmen, wenn sie die Unterschrift der berechtigten Partei persönlich kennt, oder wenn sie die Urkunde dieser selbst zur Unterzeichnung zugestellt hat. Da die Beurkundungserklärung auch die Unterzeichnung durch die berechtigte Partei deckt, darf sie erst abgegeben werden, wenn auch die berechtigte Partei die Urkunde unterzeichnet hat. Hat die verpflichtete Partei nicht am gleichen Tage unterzeichnet, ist dieses Datum im Schlussverbal zu erwähnen (§ 16 Abs. 2). Diese Erleichterung ist besonders für die Beurkundung von Verträgen auf Errichtung von Grundpfandrechten von praktischer Bedeutung.
 
-223.2
-kanzlei1) zu hinterlegen (§ 24 Abs. 3). Dies erleichtert dem Landschreiber
-oder dessen Stellvertreter die Ausstellung von Bescheinigungen über formell
-richtige Beurkundungen nach dem Rechte des Kantons Zug gemäss § 27.
-32) Mit Bezug auf die Ausfertigung einer mehrteiligen Urkunde ist auf
-die Vorschrift aufmerksam zu machen, dass die mehreren Blätter oder Bogen
-mit einer durch das Siegel zusammengehaltenen Schnur zu heften sind. Statt
-dessen kann die Urkundsperson alle Blätter oder Bogen einzeln unterzeichnen (§ 25).
-Diese Vorschrift soll ein unbefugtes Auswechseln von Blättern oder Bogen bei einer mehrteiligen Urkunde verhindern.
-33) Die Gebühren (§ 28) für die öffentliche Beurkundung, die von den
-Amtsstellen erhoben werden dürfen, sind durch die einschlägigen Gebührentarife geregelt (Verwaltungs- bzw. Grundbuchgebührentarif)2). Für die Beurkundung durch die Rechtsanwälte wird das Obergericht eine Ergänzung des
-Anwaltstarifes3) erlassen.
-Neu ist die Vorschrift des Retentionsrechtes an den anvertrauten Urkunden und Akten bis zur Bezahlung der Gebühren und der Auslagen.
-Bei Streitigkeiten über die Höhe der Gebühren entscheidet die zuständige
-Aufsichtsbehörde.
-34) Was schliesslich die Archivierung betrifft, schreibt das Gesetz in § 23
-Abs. 4 vor, dass die Rechtsanwälte das Geschäftsprotokoll und die Urkundenabschriften nach Aufhören der Beurkundungsbefugnis dem Kantonsarchiv zu übergeben haben. Diese Bestimmung ist sachlich gerechtfertigt, da
-die Rechtsanwälte als Urkundspersonen eine amtliche Funktion ausüben.
-Die gemeindlichen Urkundspersonen haben die Geschäftsprotokolle und
-Urkundenabschriften im Archiv der Einwohnergemeinde aufzubewahren.
+<sup>2</sup> Eine besondere Stellung nimmt kraft eidgenössischen Rechtes die Beurkundung von Bürgschaften ein. Hier begnügt sich Art. 493 Abs. 2 OR mit dem Erfordernis der öffentlichen Beurkundung der Bürgschaftserklärung; es muss also nicht der ganze Bürgschaftsvertrag beurkundet werden (selbstverständlich kann auch hier der ganze Vertrag beurkundet werden). Auch ist die Anwesenheit des Ehegatten des Bürgen bei der Beurkundung gemäss Art. 494 Abs. 1 OR nicht notwendig.
 
-Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-Heute: KRB vom 11. März 1974 über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif, BGS 641.1); G vom 28. Febr. 1980 über den Gebührentarif im Grundbuchwesen (Grundbuchgebührentarif, BGS 215.35).
-3)
-Heute: V des Obergerichtes vom 29. Aug. 1972 über den Anwaltstarif (BGS 163.4); V des Obergerichts vom
-22. Jan. 1947 betr. Ergänzung des Anwaltstarifs vom 12. Dez. 1940 (BGS 163.41).
-1)
-2)
+<sup>3</sup> Wird nicht der ganze Vertrag, sondern nur die Bürgschaftserklärung beurkundet, muss dies aus dem Schlussverbal hervorgehen. Statt des Ausdruckes «Parteien» ist der Ausdruck «Bürge» oder dessen Name in das Schlussverbal einzusetzen.
 
-11
-2. A. – 1. 4. 2010 – 10
+###### Ziff. 23
 
-223.2
-D. Die Beglaubigung
-35) Alle Urkundspersonen, also neu auch die Rechtsanwälte, sind zur
-Beglaubigung in Zivilsachen zuständig (§ 29). Gegenstand der Beglaubigung
-können Unterschriften, Handzeichen, Abschriften usw. sein.
-36) Die Beglaubigung wird durch einen dem Gegenstand der Beglaubigung entsprechenden Vermerk vorgenommen, der von der Urkundsperson unter Angabe von Ort, Datum und Stempel (oder Siegel) zu unterzeichnen ist
-(§ 31 Abs. l).
-Bei der Beglaubigung von Unterschriften soll der Name und der Vorname
-der Person, deren Unterschrift beglaubigt wird, im Beglaubigungsvermerk
-angegeben werden (§ 31 Abs. 2). Es empfiehlt sich ferner, zu erwähnen, ob
-die betreffende Person der Urkundsperson persönlich bekannt ist, oder wie sie
-sich ausgewiesen hat.
-Im Gegensatz zum Verfahren bei der öffentlichen Beurkundung verlangt
-das Gesetz für die Beglaubigung weder das Aufbewahren von Abschriften
-noch die Eintragung in das Geschäftsprotokoll. Will eine Urkundsperson die
-Vornahme der Beglaubigungen auch protokollieren, steht es ihr frei, entsprechende Einträge in das Geschäftsprotokoll zu machen; aus dem Eintrag muss
-jedoch hervorgehen, dass es sich nur um eine Beglaubigung handelt.
-Genehmigen Sie, sehr geehrte Herren, den Ausdruck unserer vorzüglichen
-Hochachtung.
+<sup>1</sup> Die Erstellung einer Urkunde in fremder Sprache wird durch § 20 einlässlich geregelt, so dass hier auf weitere Ausführungen verzichtet werden kann.
+
+## 3.2. Die Beurkundung der übrigen Rechtshandlungen
+
+###### Ziff. 24
+
+<sup>1</sup> Mit Bezug auf die Beurkundung der übrigen Rechtshandlungen, d.h., soweit es sich nicht um die Beurkundung von Willenserklärungen handelt, kommen die für die Beurkundung von Willenserklärungen geltenden Vorschriften sinngemäss zur Anwendung, soweit es die Natur des zu beurkundenden Rechtsgeschäftes zulässt (§ 21 Abs. 1).
+
+<sup>2</sup> Nach diesem Verfahren wickelt sich insbesondere die Aufnahme von öffentlichen Urkunden über Gesellschaftsbeschlüsse ab.
+
+###### Ziff. 25
+
+<sup>1</sup> Was das Verfahren betrifft, bestehen hier keine besonderen Vorschriften. Es handelt sich einfach darum, dass die Urkundsperson die von ihr selbst gemachten Wahrnehmungen in einer Urkunde festhält und unter Angabe ihres Namens auf der Urkunde erklärt, sie beurkunde öffentlich, die Urkunde stimme mit den von ihr gemachten Wahrnehmungen überein (§ 21 Abs. 2). Das Lesen und Unterzeichnen der Urkunde durch die Parteien fällt weg, da gar keine Parteien vorhanden sind.
+
+###### Ziff. 26
+
+<sup>1</sup> Als Schema der Beurkundungserklärung ergibt sich aus § 21 Abs. 2 das folgende: «Ich, X. X.,Y., beurkunde öffentlich, dass diese Urkunde mit den von mir gemachten Wahrnehmungen übereinstimmt. – Ort und Datum. Stempel (Siegel). – Unterschrift der Urkundsperson.»
+
+<sup>2</sup> Auch hier gilt der frühere Hinweis, dass diese Beurkundungserklärung in ein Einleitungs- und Schlussverbal aufgeteilt und durch nähere Bezeichnung der Umstände erweitert werden kann. So kann beispielsweise die Beurkundungserklärung für die öffentliche Beurkundung von Generalversammlungsbeschlüssen lauten: «Ich, X. X., Y., habe heute der Generalversammlung der Z. (Bezeichnung der Firma) in … beigewohnt und folgendes Protokoll aufgenommen: – (Text der Urkunde) – Ich beurkunde hiermit öffentlich, dass diese Urkunde mit den von mir gemachten Wahrnehmungen übereinstimmt. – Ort und Datum. Stempel (Siegel). – Unterschrift der Urkundsperson.»
+
+## 3.3. Besondere Vorschriften
+
+###### Ziff. 27
+
+<sup>1</sup> An der Pflicht der Urkundspersonen, die von ihnen beurkundeten Verträge über dingliche Rechte direkt beim Grundbuchamt zum Eintrag anzumelden, ist nichts geändert worden (§ 22). Diese Vorschrift betrifft nur die Gemeindeschreiber und ihre Stellvertreter.
+
+###### Ziff. 28
+
+<sup>1</sup> Alle Urkundspersonen sind zur Führung eines Geschäftsprotokolles verpflichtet, das gemäss dem amtlichen Formular ordnungsgemäss nachzuführen ist (§ 23). Die Staatskanzlei[^9] wird solche Protokolle den Urkundspersonen zum Selbstkostenpreis abgeben.
+
+<sup>2</sup> Grundsätzlich hat jede Urkundsperson ein eigenes Geschäftsprotokoll zu führen; auf dem Titelblatt sind die Personalien der betreffenden Urkundsperson anzugeben. Doch ist es gestattet, dass die Stellvertreter des Gemeindeschreibers das gleiche Geschäftsprotokoll benützen wie die Gemeindeschreiber, sofern sie beim Eintrag auf diesen Umstand hinweisen und den Eintrag unterzeichnen.
+
+<sup>3</sup> Die Einträge in das Geschäftsprotokoll sind von der Urkundsperson fortlaufend lückenlos zu machen. Erfolgt der Eintrag durch eine Hilfsperson, hat die Urkundsperson jeden einzelnen Eintrag zu unterzeichnen.
+
+<sup>4</sup> Jedes Kalenderjahr ist mit der Zählung der Geschäftsnummern neu zu beginnen, so dass die einzelnen Urkunden nach dem Schema Nr. xx/19…leicht zitiert werden können. Die Geschäftsnummer soll auf allen Exemplaren der öffentlichen Urkunde angegeben werden.
+
+<sup>5</sup> Bei den Handänderungsverträgen kann die Gebührenkolonne leer gelassen werden, da die hier erhobene Handänderungsgebühr keine reine Gebühr darstellt, sondern noch den Charakter einer Steuer aufweist, worüber separat Rechnung geführt werden muss.
+
+<sup>6</sup> Der Grundbuchverwalter ist von der Pflicht zur Führung eines Geschäftsprotokolles und der besonderen Aufbewahrung von Urkundenabschriften (darüber handelt Ziffer 29) befreit. Der Grund zu dieser Ausnahme liegt darin, dass die von ihm beurkundeten Verträge unmittelbar im Tagebuch angemeldet und als Grundbuchbelege verwendet werden. Das gleiche gilt für den Bereinigungsbeamten.
+
+###### Ziff. 29
+
+<sup>1</sup> Neben der Führung des Geschäftsprotokolles obliegt den Urkundspersonen die Pflicht, ein Exemplar jeder öffentlichen Urkunde aufzubewahren (§ 23 Abs. 2). Da in den meisten Fällen die Urkunde in mehreren Exemplaren ausgefertigt wird, wird die Aufbewahrung einer Originalausfertigung die Regel bilden; doch genügt eine beglaubigte Abschrift.
+
+<sup>2</sup> Die Urkundendoppel bzw. Abschriften sind mit der Geschäftsnummer zu bezeichnen und geordnet abzulegen. Es empfiehlt sich, dieselben in gewissen Zeitabschnitten binden zu lassen.
+
+<sup>3</sup> Hervorzuheben ist, dass die Urkundsperson von allen Beurkundungen Abschriften aufzubewahren hat, entgegen den bisherigen Weisungen auch von den Bürgschaften. Die seinerzeitige Befürchtung des Regierungsrates, dass die Aufbewahrung der Bürgschaftsurkunden zu einem Bürgschaftsregister führe, ist unbegründet. Einmal deshalb, weil jedermann bei verschiedenen Urkundspersonen in der ganzen Schweiz Bürgschaften verurkunden lassen kann; zudem wird die Urkundsperson infolge der Schweigepflicht daran gehindert, über die von ihr vorgenommenen Beurkundungen Aufschluss zu erteilen.
+
+<sup>4</sup> Den Gemeindeschreibern steht die Möglichkeit offen, die Abschriften der Kaufverträge separat abzulegen. In diesem Fall soll ausser der fortlaufenden Zählung im Geschäftsprotokoll in einer besonderen Spalte auf die fortlaufende Nummer im Kaufregister hingewiesen werden.
+
+###### Ziff. 30
+
+<sup>1</sup> Hinsichtlich Stempel und Siegel verweisen wir auf die Bestimmungen des § 24. Wer die Beurkundungsbefugnis als Träger eines Amtes besitzt, hat den amtlichen Stempel zu verwenden. Die Rechtsanwälte sind in der Gestaltung eines Stempels frei; der Stempel muss jedoch ausser dem Namen die Bezeichnung «Urkundsperson» und das Kantonswappen enthalten.
+
+###### Ziff. 31
+
+<sup>1</sup> Alle Urkundspersonen haben ihre Unterschrift nebst Abdruck des von ihnen verwendeten Stempels und eines allfälligen Siegels auf der Staatskanzlei[^10] zu hinterlegen (§ 24 Abs. 3). Dies erleichtert dem Landschreiber oder dessen Stellvertreter die Ausstellung von Bescheinigungen über formell richtige Beurkundungen nach dem Rechte des Kantons Zug gemäss § 27.
+
+###### Ziff. 32
+
+<sup>1</sup> Mit Bezug auf die Ausfertigung einer mehrteiligen Urkunde ist auf die Vorschrift aufmerksam zu machen, dass die mehreren Blätter oder Bogen mit einer durch das Siegel zusammengehaltenen Schnur zu heften sind. Stattdessen kann die Urkundsperson alle Blätter oder Bogen einzeln unterzeichnen (§ 25).
+
+<sup>2</sup> Diese Vorschrift soll ein unbefugtes Auswechseln von Blättern oder Bogen bei einer mehrteiligen Urkunde verhindern.
+
+###### Ziff. 33
+
+<sup>1</sup> Die Gebühren (§ 28) für die öffentliche Beurkundung, die von den Amtsstellen erhoben werden dürfen, sind durch die einschlägigen Gebührentarife geregelt (Verwaltungs- bzw. Grundbuchgebührentarif)[^11]. Für die Beurkundung durch die Rechtsanwälte wird das Obergericht eine Ergänzung des Anwaltstarifes[^12] erlassen.
+
+<sup>2</sup> Neu ist die Vorschrift des Retentionsrechtes an den anvertrauten Urkunden und Akten bis zur Bezahlung der Gebühren und der Auslagen.
+
+<sup>3</sup> Bei Streitigkeiten über die Höhe der Gebühren entscheidet die zuständige Aufsichtsbehörde.
+
+###### Ziff. 34
+
+<sup>1</sup> Was schliesslich die Archivierung betrifft, schreibt das Gesetz in § 23 Abs. 4 vor, dass die Rechtsanwälte das Geschäftsprotokoll und die Urkundenabschriften nach Aufhören der Beurkundungsbefugnis dem Kantonsarchiv zu übergeben haben. Diese Bestimmung ist sachlich gerechtfertigt, da die Rechtsanwälte als Urkundspersonen eine amtliche Funktion ausüben.
+
+<sup>2</sup> Die gemeindlichen Urkundspersonen haben die Geschäftsprotokolle und Urkundenabschriften im Archiv der Einwohnergemeinde aufzubewahren.
+
+# 4. Die Beglaubigung
+
+###### Ziff. 35
+
+<sup>1</sup> Alle Urkundspersonen, also neu auch die Rechtsanwälte, sind zur Beglaubigung in Zivilsachen zuständig (§ 29). Gegenstand der Beglaubigung können Unterschriften, Handzeichen, Abschriften usw. sein.
+
+###### Ziff. 36
+
+<sup>1</sup> Die Beglaubigung wird durch einen dem Gegenstand der Beglaubigung entsprechenden Vermerk vorgenommen, der von der Urkundsperson unter Angabe von Ort, Datum und Stempel (oder Siegel) zu unterzeichnen ist (§ 31 Abs. 1).
+
+<sup>2</sup> Bei der Beglaubigung von Unterschriften soll der Name und der Vorname der Person, deren Unterschrift beglaubigt wird, im Beglaubigungsvermerk angegeben werden (§ 31 Abs. 2). Es empfiehlt sich ferner, zu erwähnen, ob die betreffende Person der Urkundsperson persönlich bekannt ist, oder wie sie sich ausgewiesen hat.
+
+<sup>3</sup> Im Gegensatz zum Verfahren bei der öffentlichen Beurkundung verlangt das Gesetz für die Beglaubigung weder das Aufbewahren von Abschriften noch die Eintragung in das Geschäftsprotokoll. Will eine Urkundsperson die Vornahme der Beglaubigungen auch protokollieren, steht es ihr frei, entsprechende Einträge in das Geschäftsprotokoll zu machen; aus dem Eintrag muss jedoch hervorgehen, dass es sich nur um eine Beglaubigung handelt.
+
+Genehmigen Sie, sehr geehrte Herren, den Ausdruck unserer vorzüglichen Hochachtung.
+
 Zug, den 10. Dezember 1946
+
 Für das Obergericht des Kantons Zug
-Der Präsident:
-J. Burkart
 
-Der Gerichtsschreiber:
-Dr. Schech
+Der Präsident: J. Burkart
 
-Justiz- und Polizeidirektion1) des Kantons Zug
-Dr. Rud. Schmid
-Der Regierungsrat hat am 4. Dezember 1946 das Kreisschreiben an die
-Einwohnerräte zu Handen der Einwohnerkanzleien betreffend Grundbuchgeschäfte vom 2. Dezember 19122) samt seitherigen Abänderungen mit Wirkung
-ab 1. Januar 1947 aufgehoben.
-Bezeichnung gemäss § 11 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS
-153.1).
-2)
-GS 10 Anh. (SH III, 168).
-1)
+Der Gerichtsschreiber: Dr. Schech
 
-12
+Justiz- und Polizeidirektion[^13] des Kantons Zug: Dr. Rud. Schmid
+
+Der Regierungsrat hat am 4. Dezember 1946 das Kreisschreiben an die Einwohnerräte zu Handen der Einwohnerkanzleien betreffend Grundbuchgeschäfte vom 2. Dezember 1912[^14] samt seitherigen Abänderungen mit Wirkungab 1. Januar 1947 aufgehoben.
+
+GS 15, 398
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 10.12.1946 | 01.01.1947 | Erlass | Erstfassung | GS 15, 398 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.12.1946 | 01.01.1947 | Erstfassung | GS 15, 398 |
+
+[^1]: Bezeichnung gemäss § 11 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1)
+[^2]: BGS 223.1
+[^3]: Soweit im Kreisschreiben Gesetzesbestimmungen ohne Hinweis zitiert werden, handelt es sich um das erwähnte Gesetz.
+[^4]: Begriff im ganzen Kreisschreiben der Terminologie des Gemeindegesetzes vom 4. Sept. 1980 angepasst.
+[^5]: Bezeichnung gemäss § 11 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^6]: BGS 154.11
+[^7]: SR 220
+[^8]: Bezeichnung gemäss § 11 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^9]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^10]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^11]: Heute: KRB vom 11. März 1974 über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif, BGS 641.1); G vom 28. Febr. 1980 über den Gebührentarif im Grundbuchwesen (Grundbuchgebührentarif, BGS 215.35).
+[^12]: Heute: V des Obergerichtes vom 29. Aug. 1972 über den Anwaltstarif (BGS 163.4); V des Obergerichts vom 22. Jan. 1947 betr. Ergänzung des Anwaltstarifs vom 12. Dez. 1940 (BGS 163.41).
+[^13]: Bezeichnung gemäss § 11 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^14]: GS 10 Anh. (SH III, 168).
