@@ -4,8 +4,8 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/164"
 title: "Geschäftsordnung des Rates der eidgenössischen Technischen Hochschulen vom 25. Januar 2001 (Geschäftsordnung ETH-Rat)"
 lang: "de"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20010201-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Eidgenössischen Technischen Hochschulen
 414.110.2
 
 (Geschäftsordnung ETH-Rat)
-vom 25. Januar 2001 (Stand am 1. Mai 2001)
+vom 25. Januar 2001 (Stand am 5. Februar 2002)
 
 Der ETH-Rat,
 gestützt auf Artikel 25 Absatz 1 Buchstabe i des ETH-Gesetzes
@@ -167,17 +167,15 @@ d.
 
 überträgt den ETH und den Forschungsanstalten Kredite aus den beim ETHRat eingestellten Kreditrubriken des Voranschlages;
 
-e.
-
-ernennt bzw. wählt die Bediensteten des ETH-Rates;
-
 3
 
 414.110.2
 
-f.
-
 Hochschule
+
+e.2 ist zuständig für die Begründung, Aenderung und Beendigung der Arbeitsverhältnisse der Angestellten des ETH-Rates sowie für sämtliche mit den
+Arbeitsverhältnissen zusammenhängenden Entscheide; er kann diese Befugnis an den Vizepräsidenten abtreten;
+f.
 
 entscheidet über alle Geschäfte, für die nicht nach Gesetz und Verordnung
 ein anderes Organ zuständig ist.
@@ -234,7 +232,20 @@ mentlich diejenigen, welche die Koordination betreffen.
 2 Insbesondere behandelt sie alle für die Sitzungen des ETH-Rates traktandierten
 
 Geschäfte aufgrund einer provisorischen Traktandenliste.
+
+2
+
+4
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 15. Nov. 2001, in Kraft seit 1. Jan.
+2002
+(AS 2002 205).
+
+Geschäftsordnung ETH-Rat
+
 Art. 12
+
+414.110.2
 
 Sitzungen
 
@@ -245,14 +256,7 @@ Sitzungsplan, mindestens aber vor jeder Sitzung des ETH-Rates zusammen.
 
 des ETH-Rates oder auf Antrag eines Präsidenten einer ETH oder eines Direktors
 einer Forschungsanstalt einberufen werden.
-
-4
-
-Geschäftsordnung ETH-Rat
-
 Art. 13
-
-414.110.2
 
 Weitere Zusammenkünfte
 
@@ -294,26 +298,26 @@ werden.
 
 den. Findet eine Information statt, legt er den Inhalt fest.
 
+5
+
+414.110.2
+
+Hochschule
+
 8. Abschnitt: Schlussbestimmungen
 Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung ETH-Rat vom 26. Januar 19942 wird aufgehoben.
-2
-
-[AS 1994 1421]
-
-5
-
-414.110.2
-
+Die Geschäftsordnung ETH-Rat vom 26. Januar 19943 wird aufgehoben.
 Art. 18
-
-Hochschule
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2001 in Kraft.
 
+3
+
 6
+
+[AS 1994 1421]

@@ -4,8 +4,8 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/164"
 title: "Règlement interne du Conseil des écoles polytechniques fédérales du 25 janvier 2001 (Règlement interne du Conseil des EPF)"
 lang: "fr"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20010201-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du Conseil des écoles polytechniques fédérales
 414.110.2
 
 (Règlement interne du Conseil des EPF)
-du 25 janvier 2001 (Etat le 1er mai 2001)
+du 25 janvier 2001 (Etat le 5 février 2002)
 
 Le Conseil des EPF,
 vu l’art. 25, al. 1, let. i, de la loi du 4 octobre 1991 sur les EPF1,
@@ -44,13 +44,12 @@ Préparation des séances
 1
 
 Les participants aux séances reçoivent en principe quatorze jours avant la séance
-l’ordre du jour précisant le lieu et l'heure de la séance, ainsi que les documents de
+l’ordre du jour précisant le lieu et l’heure de la séance, ainsi que les documents de
 séance.
-
 2
 
 Un raccourcissement du délai susmentionné ne peut être admis que si l’urgence
-d'une affaire l’exige.
+d’une affaire l’exige.
 
 3
 
@@ -59,9 +58,9 @@ traitées en leur présence.
 
 4
 
-L'ordre du jour est établi sur la base des affaires parvenues au stade de la décision,
+L’ordre du jour est établi sur la base des affaires parvenues au stade de la décision,
 et des propositions soumises préalablement par les membres du Conseil des EPF, les
-présidents des EPF, les directeurs des établissements de recherche et les représentants des Assemblées d'école des EPF.
+présidents des EPF, les directeurs des établissements de recherche et les représentants des Assemblées d’école des EPF.
 Art. 3
 
 Participants aux séances
@@ -84,7 +83,7 @@ Haute école
 
 2
 
-De plus, deux représentants des Assemblées d'école des EPF sont, en règle générale, invités aux séances.
+De plus, deux représentants des Assemblées d’école des EPF sont, en règle générale, invités aux séances.
 
 3
 Les affaires touchant le personnel ou relevant de la justice, de même que toute affaire qui, pour des motifs de protection de la personnalité, exige la discrétion, sont
@@ -95,13 +94,13 @@ Les nominations de professeurs sont traitées en présence des présidents des E
 
 5
 
-Pour le traitement d'affaires particulières, le président peut se faire accompagner
+Pour le traitement d’affaires particulières, le président peut se faire accompagner
 par des collaborateurs des états-majors du Conseil des EPF et par des experts.
 
 6
 
 Les présidents des EPF et les directeurs des établissements de recherche peuvent,
-avec l'accord du président et pour le traitement d'affaires particulières, se faire accompagner par des collaborateurs et, en cas d'empêchement, se faire représenter par
+avec l’accord du président et pour le traitement d’affaires particulières, se faire accompagner par des collaborateurs et, en cas d’empêchement, se faire représenter par
 un membre de leur direction.
 Art. 4
 
@@ -113,7 +112,7 @@ Les membres du Conseil des EPF ont le droit de proposition et de vote.
 
 2
 
-Les présidents des EPF, les directeurs des établissements de recherche et les représentants des Assemblées d'école ont le droit de faire des propositions, selon la compétence qui leur est attribuée par la loi ou l'ordonnance.
+Les présidents des EPF, les directeurs des établissements de recherche et les représentants des Assemblées d’école ont le droit de faire des propositions, selon la compétence qui leur est attribuée par la loi ou l’ordonnance.
 
 3
 
@@ -125,22 +124,19 @@ Ordre du jour
 
 1
 
-L'ordre du jour est approuvé au début de la séance à la majorité simple des votants.
-Des modifications quant à la succession des points figurant à l'ordre du jour ainsi
-que la suppression de points sont décidées à la majorité simple des votants.
-
+L’ordre du jour est approuvé au début de la séance à la majorité simple des votants. Des modifications quant à la succession des points figurant à l’ordre du jour
+ainsi que la suppression de points sont décidées à la majorité simple des votants.
 2
 
-La mise à l'ordre du jour d'un nouveau point requiert une proposition écrite motivée ainsi que l'accord des deux tiers des membres présents du Conseil des EPF.
-
+La mise à l’ordre du jour d’un nouveau point requiert une proposition écrite motivée ainsi que l’accord des deux tiers des membres présents du Conseil des EPF.
 3
 
 Chaque séance fait l’objet d’un procès-verbal comprenant le résumé des interventions ainsi que le libellé des propositions et des décisions.
 
 4
 
-Les membres du Conseil des EPF, les présidents des EPF et les directeurs des établissements de recherche reçoivent l'intégralité du procès-verbal. Les représentants
-des Assemblées d'école reçoivent la partie du procès-verbal relative aux affaires
+Les membres du Conseil des EPF, les présidents des EPF et les directeurs des établissements de recherche reçoivent l’intégralité du procès-verbal. Les représentants
+des Assemblées d’école reçoivent la partie du procès-verbal relative aux affaires
 traitées en leur présence (séance avec personnes invitées).
 5
 
@@ -163,9 +159,8 @@ Décisions par voie de circulation
 Art. 6
 1
 
-En cas d'urgence, le président peut, exceptionnellement, demander une décision
+En cas d’urgence, le président peut, exceptionnellement, demander une décision
 par voie de circulation. Font exception les affaires relatives à la législation, à la justice et à la planification.
-
 2
 
 La décision par voie de circulation nécessite la majorité des membres du Conseil
@@ -178,10 +173,9 @@ Décisions présidentielles
 Art. 7
 1
 
-Les décisions que le président prend en vertu d’une compétence qui lui est expressément conférée par le droit en vigueur ou en l'absence d'une délégation de compétence en faveur d’un autre organe sont rendues sous forme de décisions présidentielles.
-
+Les décisions que le président prend en vertu d’une compétence qui lui est expressément conférée par le droit en vigueur ou en l’absence d’une délégation de compétence en faveur d’un autre organe sont rendues sous forme de décisions présidentielles.
 2
-Lorsqu'il s'agit de décisions présidentielles importantes, le président informe le
+Lorsqu’il s’agit de décisions présidentielles importantes, le président informe le
 Conseil des EPF immédiatement par écrit ou lors de la séance suivante.
 
 Chapitre 4
@@ -203,7 +197,7 @@ EPF ou des établissements de recherche;
 
 b.
 
-représente le domaine des EPF et le Conseil des EPF à l'extérieur;
+représente le domaine des EPF et le Conseil des EPF à l’extérieur;
 
 c.
 
@@ -213,27 +207,30 @@ d.
 
 transfère aux EPF et établissements de recherche des crédits inscrits au budget courant du Conseil des EPF;
 
-e.
-
-nomme ou élit les employés du Conseil des EPF;
-
-f.
-
-décide de toutes les affaires qui, selon la loi et l'ordonnance, ne relèvent pas
-d'un autre organe.
-
+e.2 est responsable de la naissance, de la modification et de la résiliation des
+rapports de travail des employés du Conseil des EPF ainsi que de toutes les
+décisions qui en découlent; il peut déléguer cette compétence à son vice-président;
 2
 
-Il informe le Conseil des EPF des décisions importantes, au plus tard lors de sa
-séance suivante.
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 15 nov. 2001, en vigueur
+depuis le 1er janv. 2002 (RO 2002 205).
 
 3
 
 414.110.2
 
-Art. 9
+f.
 
 Haute école
+
+décide de toutes les affaires qui, selon la loi et l’ordonnance, ne relèvent pas
+d’un autre organe.
+
+2
+Il informe le Conseil des EPF des décisions importantes, au plus tard lors de sa
+séance suivante.
+
+Art. 9
 
 Délégué
 
@@ -271,9 +268,8 @@ Constitution et organisation
 1
 
 Participent à la Conférence présidentielle les présidents des EPF, les directeurs des
-établissements de recherche, le président, le délégué et le secrétaire général du Conseil des EPF, ainsi que la personne qui tient le procès-verbal. Les participants peuvent, lors des conférences, se faire accompagner par des collaborateurs et des experts. Les présidents des EPF et les directeurs des établissements de recherche peuvent également, en cas d'empêchement, se faire représenter par un membre de leur
+établissements de recherche, le président, le délégué et le secrétaire général du Conseil des EPF, ainsi que la personne qui tient le procès-verbal. Les participants peuvent, lors des conférences, se faire accompagner par des collaborateurs et des experts. Les présidents des EPF et les directeurs des établissements de recherche peuvent également, en cas d’empêchement, se faire représenter par un membre de leur
 direction.
-
 2
 
 La Conférence présidentielle est dirigée par le délégué du Conseil des EPF.
@@ -288,9 +284,9 @@ La Conférence présidentielle traite toutes les affaires importantes du domaine
 EPF, notamment celles concernant la coordination.
 
 2
-Elle traite en particulier toutes les affaires des séances du Conseil des EPF sur la
-base d'un ordre du jour provisoire.
 
+Elle traite en particulier toutes les affaires des séances du Conseil des EPF sur la
+base d’un ordre du jour provisoire.
 Art. 12
 
 Séances
@@ -302,25 +298,26 @@ moins avant chaque séance du Conseil des EPF.
 2
 
 Des séances extraordinaires peuvent être convoquées soit par le président ou le
-délégué du Conseil des EPF, soit sur proposition d'un président d'une EPF ou d'un
-directeur d'un établissement de recherche.
-Art. 13
-
-1
-
-Autres réunions
-
-Le président et le délégué du Conseil des EPF se réunissent en outre régulièrement
-avec les présidents des EPF et les directeurs des établissements pour des échanges
-de vues à caractère stratégique.
+délégué du Conseil des EPF, soit sur proposition d’un président d’une EPF ou d’un
+directeur d’un établissement de recherche.
 
 4
 
 Règlement interne du Conseil des EPF
 
-2
+Art. 13
 
 414.110.2
+
+Autres réunions
+
+1
+
+Le président et le délégué du Conseil des EPF se réunissent en outre régulièrement
+avec les présidents des EPF et les directeurs des établissements pour des échanges
+de vues à caractère stratégique.
+
+2
 
 Les réunions sont dirigées par le président du Conseil des EPF.
 
@@ -342,7 +339,7 @@ Etablissement de règles de droit
 
 Lorsque le Conseil des EPF édicte des règles de droit, il organise une consultation
 préalablement à leur adoption. La procédure suit les directives du Conseil fédéral
-concernant la préparation et l'exécution des affaires du Conseil fédéral.
+concernant la préparation et l’exécution des affaires du Conseil fédéral.
 Art. 15
 
 Participation
@@ -353,7 +350,7 @@ Les consultations prévues par la loi auprès des membres des établissements de
 
 2
 
-Les documents mis en consultation contiennent, s'il s'agit de décisions à prendre,
+Les documents mis en consultation contiennent, s’il s’agit de décisions à prendre,
 au moins les projets de proposition motivée et un dispositif de décision.
 
 Chapitre 7
@@ -367,11 +364,17 @@ Les personnes touchées par une décision sont dans tous les cas informées.
 
 2
 
-A moins que le Conseil des EPF n'en décide autrement, des informations sur les
+A moins que le Conseil des EPF n’en décide autrement, des informations sur les
 séances peuvent être divulguées.
 3
 
-A la fin de chaque séance, le Conseil des EPF décide d’informer ou non les médias. Dans l'affirmative, il définit la teneur de l'information.
+A la fin de chaque séance, le Conseil des EPF décide d’informer ou non les médias. Dans l’affirmative, il définit la teneur de l’information.
+
+5
+
+414.110.2
+
+Haute école
 
 Chapitre 8
 
@@ -381,21 +384,15 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-Le règlement interne du Conseil des EPF du 26 janvier 19942 est abrogé.
+Le règlement interne du Conseil des EPF du 26 janvier 19943 est abrogé.
 Art. 18
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er février 2001.
 
-2
-
-[RO 1994 1421]
-
-5
-
-414.110.2
+3
 
 6
 
-Haute école
+[RO 1994 1421]
