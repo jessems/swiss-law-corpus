@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/2"
 title: "Ordinanza del 1° dicembre 1999 concernente la comunicazione di decisioni penali cantonali (Ordinanza sulla comunicazione)"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20001001-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ penali cantonali
 312.3
 
 (Ordinanza sulla comunicazione)
-del 1° dicembre 1999 (Stato 29 agosto 2000)
+del 1° dicembre 1999 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 265 capoverso 1 della legge federale del 15 giugno 19341
@@ -45,6 +45,10 @@ purché si tratti di impianti elettrici): comunicazione all’Ispettorato federa
 degli impianti a corrente forte;
 7. articolo 231 e 234 (propagazione di malattie dell’uomo e inquinamento di
 acque potabili): comunicazione all’Ufficio federale della sanità pubblica;
+8.
+
+articolo 237 (soltanto perturbamento della circolazione aerea pubblica):
+comunicazione all’Ufficio federale dell’aviazione civile;
 
 RU 2000 2
 RS 312.0
@@ -59,8 +63,6 @@ RS 311.0
 
 Procedura penale federale
 
-8. articolo 237 (soltanto perturbamento della circolazione aerea pubblica):
-comunicazione all’Ufficio federale dell’aviazione civile;
 9.3 articolo 238 (perturbamento del servizio ferroviario): comunicazione all’Ufficio federale dei trasporti e all’Ufficio d’inchiesta conformemente all’articolo 15 della legge del 20 dicembre 1957 sulle ferrovie (RS 742.101);
 10.4 articolo 239 (perturbamento di pubblici servizi): comunicazione all’Ufficio
 federale dei trasporti e all’Ufficio d’inchiesta conformemente all’articolo 15
@@ -93,6 +95,8 @@ stranieri (RS 142.20): comunicazione all’Ufficio federale degli stranieri;
 all’Ufficio federale dei rifugiati;
 3. legge del 9 ottobre 1992 sul diritto d’autore (RS 231.1): comunicazione
 all’Istituto federale della proprietà intellettuale;
+4. legge del 9 ottobre 1992 sulle topografie (RS 231.2): comunicazione
+all’Istituto federale della proprietà intellettuale;
 
 3
 4
@@ -102,7 +106,7 @@ all’Istituto federale della proprietà intellettuale;
 
 Nuovo testo giusta il n. II 1 dell’all. all’O del 28 giu. 2000 concernente le inchieste sugli
 infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
-Nuovo testo giusta il n. II 1 dell'all. all'O del 28 giu. 2000 concernente le inchieste sugli
+Nuovo testo giusta il n. II 1 dell’all. all’O del 28 giu. 2000 concernente le inchieste sugli
 infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
 RS 170.32
 
@@ -110,14 +114,9 @@ O sulla comunicazione
 
 312.3
 
-4. legge del 9 ottobre 1992 sulle topografie (RS 231.2): comunicazione
-all’Istituto federale della proprietà intellettuale;
 5. legge del 28 agosto 1992 sulla protezione dei marchi (RS 232.11): comunicazione all’Istituto federale della proprietà intellettuale;
-6.
-
-legge federale del 30 marzo 1900 sui disegni e modelli industriali
+6. legge federale del 30 marzo 1900 sui disegni e modelli industriali
 (RS 232.12): comunicazione all’Istituto federale della proprietà intellettuale;
-
 7. legge federale del 5 giugno 1931 per la protezione degli stemmi pubblici e di
 altri segni pubblici (RS 232.21): comunicazione all’Istituto federale della
 proprietà intellettuale;
@@ -135,8 +134,7 @@ cultura;
 all’Amministrazione federale delle contribuzioni;
 13. legge del 21 giugno 1932 sull’alcool (RS 680), per quanto concernano i divieti di commercio al minuto di cui all’articolo 41: comunicazione alla Regia
 federale degli alcool;
-14. legge del 6 ottobre 1989 sulla farmacopea (RS 812.21): comunicazione
-all’Ufficio federale della sanità pubblica;
+14.6 legge del 15 dicembre 2000 sugli agenti terapeutici (RS 812.21): comunicazione all’Istituto svizzero per gli agenti terapeutici;
 15. legge del 7 ottobre 1983 sulla protezione dell’ambiente (RS 814.01): comunicazione all’Ufficio federale dell’ambiente, delle foreste e del paesaggio;
 16. legge federale del 24 gennaio 1991 sulla protezione delle acque
 (RS 814.20): comunicazione all’Ufficio federale dell’ambiente, delle foreste
@@ -147,6 +145,11 @@ all’Ufficio federale della sanità pubblica;
 all’Ufficio federale della sanità pubblica;
 19. legge del 13 marzo 1964 sul lavoro (RS 822.11): comunicazione al Segretariato di Stato dell’economia;
 20. legge federale del 20 marzo 1981 sul lavoro a domicilio (RS 822.31): comunicazione al Segretariato di Stato dell’economia;
+
+6
+
+Nuovo testo giusta il n. II 2 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
+3294).
 
 3
 
@@ -165,7 +168,7 @@ Segretariato di Stato dell’economia;
 federale dell’ambiente, delle foreste e del paesaggio;
 27. legge federale del 21 giugno 1991 sulla pesca (RS 923.0): comunicazione
 all’Ufficio federale dell’ambiente, delle foreste e del paesaggio;
-28. legge federale del 9 giugno 1977 sulla metrologia (RS 941.20): comunicazione all’Ufficio federale di metrologia;
+28. legge federale del 9 giugno 1977 sulla metrologia (RS 941.20): comunicazione all’Ufficio federale di metrologia e accreditamento7;
 29. legge del 20 giugno 1933 sul controllo dei metalli preziosi (RS 941.31): comunicazione all’Amministrazione federale delle dogane;
 30. legge federale del 25 marzo 1977 sugli esplosivi (RS 941.41): comunicazione all’Ufficio federale di polizia;
 31. legge federale dell’8 novembre 1934 sulle banche e le casse di risparmio (RS
@@ -187,7 +190,12 @@ Comunicazione delle decisioni
 Le decisioni penali devono essere trasmesse in copia integrale, immediatamente e
 senza spese all’ufficio dell’amministrazione federale cui spetta il caso.
 
+7
+
 4
+
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 O sulla comunicazione
 
@@ -199,13 +207,13 @@ Disposizioni finali
 
 1 Alle decisioni penali emanate dopo il 1° gennaio 2000 sulla base di atti normativi
 
-menzionati nell’ordinanza del 28 novembre 19946 sulla comunicazione e modificati
+menzionati nell’ordinanza del 28 novembre 19948 sulla comunicazione e modificati
 durante la sua validità si applica il diritto previgente.
 2 La presente ordinanza entra in vigore il 1° gennaio 2000 con effetto sino al 31 di-
 
 cembre 2004.
 
-6
+8
 
 [RU 1995 92 1211, 1996 1861 art. 9, 1997 808 art. 9]
 
@@ -264,11 +272,16 @@ LAVS;
 19. legge del 29 aprile 1998 sull’agricoltura, articolo 166 capoverso 4
 (RS 910.1);
 20. legge federale dell’8 giugno 1923 concernente le lotterie e le scommesse
-professionalmente organizzate, articolo 52 capoverso 1 (RS 935.51): comunicazione all’Ufficio federale di polizia;
+professionalmente organizzate, articolo 52 capoverso 1 (RS 935.51): comunicazione all’Ufficio federale di giustizia9;
 21. legge federale del 4 ottobre 1930 sui viaggiatori di commercio, articolo 17
 capoverso 3 (RS 943.1);
 22. legge federale del 26 settembre 1958 concernente la garanzia dei rischi delle
 esportazioni, articolo 16 capoverso 5 (RS 946.11).
+
+9
+
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 7
 
