@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898"
 title: "Ordinanza del 5 dicembre 1983 sulla responsabilità civile in materia nucleare (ORCN)"
 short: "ORCN"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20030101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla responsabilità civile in materia nucleare
 732.441
 
 (ORCN)
-del 5 dicembre 1983 (Stato 24 dicembre 2002)
+del 5 dicembre 1983 (Stato 12 agosto 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 11 capoversi 2 e 3, 14 capoversi 2 e 3 e 35 della legge
@@ -254,8 +254,11 @@ Istituzione e amministrazione
 mente autonomo, per la copertura dei danni nucleari (il fondo).
 2 L’Ufficio federale dell’energia gestisce il fondo. Ne pubblica i conti annui, il
 bilancio e lo stato patrimoniale.10
-3 Il fondo è sottoposto alla sorveglianza del Controllo federale delle finanze il cui
-rapporto è spedito agli obbligati al pagamento di contributi.
+3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) incarica una società di revisione indipendente dell’esame dei conti
+annui del fondo. Il rapporto di tale società è trasmesso agli obbligati al pagamento di
+contributi. È fatta salva la vigilanza finanziaria esercitata dal Controllo federale delle
+finanze conformemente alla legge del 28 giugno 196711 sul Controllo delle
+finanze.12
 
 Art. 9
 
@@ -281,7 +284,7 @@ a.
 
 le prestazioni secondo gli articoli 12 e 13 della legge;
 
-b.11 le spese amministrative, comprese le spese di liquidazione dei sinistri;
+b.13 le spese amministrative, comprese le spese di liquidazione dei sinistri;
 c.
 
 gli interessi secondo l’articolo 10 capoverso 2.
@@ -298,6 +301,23 @@ Interessi e anticipi
 
 sono rimunerabili e rimborsabili.
 
+10
+11
+12
+13
+
+4
+
+Nuovo testo giusta il n. I dell’O del 2 dic. 1985 (RU 1985 1981).
+RS 614.0
+Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 2478).
+Nuovo testo giusta il n. I dell’O del 2 dic. 1985 (RU 1985 1981).
+
+Responsabilità civile in materia nucleare – O
+
+732.441
+
 Sezione 5: Spese per provvedimenti delle autorità
 (art. 4 della legge)
 
@@ -308,19 +328,6 @@ Imputazione delle spese
 1 Mediante decisione, le spese per provvedimenti delle autorità in virtù dell’arti-
 
 colo 4 della legge sono imputate all’obbligato al pagamento.
-
-10
-11
-
-4
-
-Nuovo testo giusta il n. I dell’O del 2 dic. 1985 (RU 1985 1981).
-Nuovo testo giusta il n. I dell’O del 2 dic. 1985 (RU 1985 1981).
-
-Responsabilità civile in materia nucleare – O
-
-732.441
-
 2 La legislazione cantonale fissa le competenze e la procedura per le spese sostenute
 
 dal Cantone e i Comuni. La decisione cantonale di ultima istanza può essere impugnata con ricorso di diritto amministrativo al Tribunale federale.
@@ -343,16 +350,16 @@ Diritto previgente: abrogazioni
 
 1.
 
-L’ordinanza del 13 giugno 196012 concernente il Fondo per danni nucleari
+L’ordinanza del 13 giugno 196014 concernente il Fondo per danni nucleari
 tardivi;
 
 2.
 
-Il decreto del Consiglio federale del 19 dicembre 196013 concernente i contributi al Fondo per danni nucleari tardivi;
+Il decreto del Consiglio federale del 19 dicembre 196015 concernente i contributi al Fondo per danni nucleari tardivi;
 
 3.
 
-L’ordinanza del 30 novembre 198114 sulla copertura della responsabilità
+L’ordinanza del 30 novembre 198116 sulla copertura della responsabilità
 civile connessa con l’esercizio delle centrali nucleari.
 
 2 Il Fondo per danni nucleari tardivi essendo sciolto, i suoi attivi e passivi sono tra-
@@ -364,9 +371,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-12
-13
 14
+15
+16
 
 [RU 1960 592, 1969 81 n. II F n. 3]
 [RU 1960 1692]

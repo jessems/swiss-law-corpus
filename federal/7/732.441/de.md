@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898"
 title: "Kernenergiehaftpflichtverordnung vom 5. Dezember 1983 (KHV)"
 short: "KHV"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1898_1898_1898/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1898_1898_1898-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiehaftpflichtverordnung
 732.441
 
 (KHV)
-vom 5. Dezember 1983 (Stand am 24. Dezember 2002)
+vom 5. Dezember 1983 (Stand am 12. August 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 11 Absätze 2 und 3, 14 Absätze 2 und 3 sowie 35
@@ -127,7 +127,7 @@ a.
 
 Nuklearschäden, die durch ausserordentliche Naturvorgänge oder kriegerische Ereignisse verursacht werden;
 
-abis7.Nuklearschäden zwischen 500 Millionen und 1 Milliarde Franken, die durch
+abis7. Nuklearschäden zwischen 500 Millionen und 1 Milliarde Franken, die durch
 terroristische Gewaltakte verursacht werden, gegen die mit zumutbarem
 Aufwand ein Schutz nicht möglich ist;
 b.
@@ -185,7 +185,7 @@ für das Zwischenlager Würenlingen
 1 693 000
 1 693 000
 3 500
-241 000 8
+241 0008
 
 1bis Die Beträge der Haftpflichtigen für die Beförderung von Kernmaterialien im
 
@@ -238,9 +238,11 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981).
 Energie
 
 2 Das Bundesamt für Energie verwaltet den Fonds. Es veröffentlicht die Jahresrechnung, die Bilanz und den Vermögensausweis.11
-3 Die Eidgenössische Finanzkontrolle übt die finanzielle Aufsicht über den Fonds
+3 Das UVEK beauftragt eine unabhängige Revisionsgesellschaft mit der Prüfung der
 
-aus. Ihr Bericht wird den Beitragspflichtigen zugestellt.
+Jahresrechnung des Fonds. Deren Bericht wird den Beitragspflichtigen zugestellt.
+Die Finanzaufsicht durch die Eidgenössische Finanzkontrolle gestützt auf das
+Finanzkontrollgesetz vom 28. Juni 196712 bleibt vorbehalten.13
 Art. 9
 
 Einnahmen und Ausgaben
@@ -265,7 +267,7 @@ a.
 
 die Leistungen nach den Artikeln 12 und 13 des Gesetzes;
 
-b.12 die Verwaltungskosten einschliesslich der Kosten für die Schadenbehandlung;
+b.14 die Verwaltungskosten einschliesslich der Kosten für die Schadenbehandlung;
 c.
 
 die Zinsen nach Artikel 10 Absatz 2.
@@ -293,24 +295,29 @@ Auferlegung von Kosten
 
 dem Kostenpflichtigen durch eine Verfügung auferlegt.
 2 Für Kosten, die Kantonen oder Gemeinden entstanden sind, richten sich Zuständigkeit und Verfahren nach kantonalem Recht. Gegen den letztinstanzlichen kantonalen Entscheid ist Verwaltungsgerichtsbeschwerde an das Bundesgericht möglich.
-3 Für Kosten, die dem Bund entstanden sind, erlässt die in der Sache zuständige
-
-Bundesbehörde eine Verfügung. Das Verfahren und die Rechtsmittel richten sich
-nach den allgemeinen Vorschriften über die Bundesverwaltungsrechtspflege.
 
 11
 12
+13
+14
 
 4
 
 Fassung gemäss Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981).
+SR 614.0
+Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 2478).
 Fassung gemäss Ziff. I der V vom 2. Dez. 1985 (AS 1985 1981).
 
 Kernenergiehaftpflichtverordnung
 
-Art. 12
-
 732.441
+
+3 Für Kosten, die dem Bund entstanden sind, erlässt die in der Sache zuständige
+
+Bundesbehörde eine Verfügung. Das Verfahren und die Rechtsmittel richten sich
+nach den allgemeinen Vorschriften über die Bundesverwaltungsrechtspflege.
+Art. 12
 
 Verhältnis zur Versicherungspflicht
 
@@ -326,16 +333,16 @@ Aufhebung bisherigen Rechts
 
 1.
 
-die Verordnung vom 13. Juni 196013 über den Fonds für Atomspätschäden;
+die Verordnung vom 13. Juni 196015 über den Fonds für Atomspätschäden;
 
 2.
 
-der Bundesratsbeschluss vom 19. Dezember 196014 über die an den Fonds
+der Bundesratsbeschluss vom 19. Dezember 196016 über die an den Fonds
 für Atomspätschäden zu leistenden Beiträge;
 
 3.
 
-die Verordnung vom 30. November 198115 über die Deckung der Haftpflicht
+die Verordnung vom 30. November 198117 über die Deckung der Haftpflicht
 aus dem Betrieb von Kernkraftwerken;
 
 2 Das Vermögen des aufgelösten Fonds für Atomspätschäden wird mit dem Inkraft-
@@ -348,9 +355,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-13
-14
 15
+16
+17
 
 [AS 1960 563, 1969 77 Ziff. II Bst. F Ziff. 3]
 [AS 1960 1632]
