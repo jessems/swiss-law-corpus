@@ -4,25 +4,24 @@ sr: "0.812.121.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/802_803_802"
 title: "Einheits-Übereinkommen von 1961 über die Betäubungsmittel, abgeschlossen am 30. März 1961"
 lang: "de"
-version: "2001-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20011218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20011218-de-pdf-a.pdf"
+version: "2004-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20040315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20040315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Einheits-Übereinkommen
-von 1961 über die Betäubungsmittel2
-
 0.812.121.0
 
+Einheits-Übereinkommen
+von 1961 über die Betäubungsmittel2
 Abgeschlossen in New York am 30. März 1961
 Unterzeichnet von der Schweiz am 20. April 1961
 Von der Bundesversammlung genehmigt am 5. Dezember 19683
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Januar 1970
 In Kraft getreten für die Schweiz am 22. Februar 1970
 
-(Stand am 2. April 2002)
+(Stand am 13. Juli 2004)
 
 Präambel
 Die Vertragsparteien
@@ -43,8 +42,6 @@ kommenden internationalen Organe im Rahmen dieser Organisation zusammenzuführen
 vom Wunsche geleitet, ein für alle annehmbares internationales Übereinkommen abzuschliessen, das die Mehrzahl der bestehenden Betäubungsmittelverträge ersetzt,
 den Gebrauch von Betäubungsmitteln auf den ärztlichen und wissenschaftlichen Bedarf beschränkt sowie eine dauernde internationale Zusammenarbeit herbeiführt, um
 diese Grundsätze zu verwirklichen und diese Ziele zu erreichen;
-kommen wie folgt überein:
-
 AS 1970 802; BBl 1968 I 757
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -59,9 +56,10 @@ AS 1970 801
 
 0.812.121.0
 
-Art. 1
-
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+kommen wie folgt überein:
+Art. 1
 
 Definitionen
 
@@ -130,12 +128,12 @@ n.
 2
 
 Der Ausdruck «Herstellung» bezeichnet alle zur Erzeugung von Betäubungsmitteln (mit Ausnahme der Gewinnung) geeigneten Verfahren und
-umfasst sowohl das Reinigen von Betäubungsmitteln wie auch deren Umwandlung in andere Betäubungsmittel.
 
 Betäubungsmittel – Einheits-Übereinkommen
 
 0.812.121.0
 
+umfasst sowohl das Reinigen von Betäubungsmitteln wie auch deren Umwandlung in andere Betäubungsmittel.
 o.
 
 Der Ausdruck «medizinisches Opium» bezeichnet Opium, das die für seinen
@@ -161,9 +159,7 @@ das ein Betäubungsmittel enthält.
 
 t.
 
-Der Ausdruck «Gewinnung» bezeichnet das Isolieren, Sammeln des Opiums,
-des Kokablattes, der Cannabis und des Cannabisharzes von den Pflanzen,
-die sie hervorbringen.
+Der Ausdruck «Gewinnung» bezeichnet das Isolieren, Sammeln des Opiums, des Kokablattes, der Cannabis und des Cannabisharzes von den Pflanzen, die sie hervorbringen.
 
 u.
 
@@ -193,17 +189,16 @@ iv) sich in den Händen von Apothekern oder andern, zur Abgabe von kleinen Menge
 wissenschaftlichen Aufgaben gebührend ermächtigt sind; oder
 v) als Sonderbestände aufbewahrt werden.
 
+3
+
+0.812.121.0
 y.
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Der Ausdruck «Gebiet» bezeichnet jeden Teil eines Staates, der in bezug auf
 das System der Ein- und Ausfuhrbewilligung gemäss Artikel 31 als eine gesonderte Einheit behandelt wird. Diese Definition gilt nicht für den in den
 Artikeln 42 und 46 verwendeten Ausdruck «Gebiet».
-
-3
-
-0.812.121.0
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 2) Im Sinne dieses Übereinkommens gilt ein Betäubungsmittel als verbraucht, wenn
 es an eine Person oder ein Unternehmen für die Verteilung im kleinen, für ärztliche
@@ -215,8 +210,7 @@ Unter Kontrolle stehende Stoffe
 
 1) Abgesehen von Kontrollmassnahmen, die auf bestimmte Betäubungsmittel beschränkt sind, unterliegen die in Tabelle I aufgeführten Betäubungsmittel allen
 Kontrollmassnahmen, welche auf die unter dieses Übereinkommen fallenden Betäubungsmittel anwendbar sind, insbesondere den in den folgenden Artikeln vorgeschriebenen Massnahmen: 4 (Abs. c), 19, 20, 21, 29, 30, 31, 32, 33, 34 und 37.
-2) Die Betäubungsmittel der Tabelle II unterliegen den gleichen Kontrollmassnahmen wie die Betäubungsmittel der Tabelle I, mit Ausnahme der in Artikel 30, Absatz
-2 und 5 in bezug auf den Kleinhandel vorgesehenen Massnahmen.
+2) Die Betäubungsmittel der Tabelle II unterliegen den gleichen Kontrollmassnahmen wie die Betäubungsmittel der Tabelle I, mit Ausnahme der in Artikel 30, Absatz 2 und 5 in bezug auf den Kleinhandel vorgesehenen Massnahmen.
 3) Die nicht in der Tabelle III aufgeführten Zubereitungen unterliegen den gleichen
 Kontrollmassnahmen wie die in ihnen enthaltenen Betäubungsmittel. Ausser den
 Schätzungen (Art. 19) und Statistiken (Art. 20) über diese Betäubungsmittel sind jedoch keine weiteren erforderlich, und die Bestimmungen von Artikel 29 (Abs. 2, c)
@@ -241,10 +235,9 @@ Hinblick auf die besonders gefährlichen Eigenschaften dieser Betäubungsmittel 
 
 b.
 
-haben die Vertragsparteien, wenn sie der Meinung sind, dass dies im Hinblick auf die in ihrem Staate herrschenden Verhältnisse das geeignetste
-Mittel ist, um die Volksgesundheit zu schützen, die Gewinnung, Herstellung, Aus- und Einfuhr, den Besitz oder die Verwendung dieser Betäubungsmittel sowie den Handel damit zu verbieten; ausgenommen sind die
-Mengen, die lediglich für die medizinische und wissenschaftliche Forschung, einschliesslich klinischer Versuche, notwendig sind; derartige Versuche sind unter der unmittelbaren Aufsicht und Kontrolle der betreffenden
-Vertragsparteien oder unter der Bedingung einer solchen Aufsicht und Kontrolle durchzuführen.
+haben die Vertragsparteien, wenn sie der Meinung sind, dass dies im Hinblick auf die in ihrem Staate herrschenden Verhältnisse das geeignetste Mittel ist, um die Volksgesundheit zu schützen, die Gewinnung, Herstellung,
+Aus- und Einfuhr, den Besitz oder die Verwendung dieser Betäubungsmittel
+sowie den Handel damit zu verbieten; ausgenommen sind die Mengen, die
 
 Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
 (SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
@@ -254,6 +247,9 @@ Betäubungsmittel – Einheits-Übereinkommen
 
 0.812.121.0
 
+lediglich für die medizinische und wissenschaftliche Forschung, einschliesslich klinischer Versuche, notwendig sind; derartige Versuche sind unter der
+unmittelbaren Aufsicht und Kontrolle der betreffenden Vertragsparteien oder
+unter der Bedingung einer solchen Aufsicht und Kontrolle durchzuführen.
 6) Zusätzlich zu den für alle Betäubungsmittel der Tabelle I geltenden Kontrollmassnahmen sind für Opium die Bestimmungen der Artikel 23 und 24, für Kokablätter die Bestimmungen der Artikel 26 und 27 und für Cannabis die Bestimmungen des Artikels 28 anzuwenden.5
 7) Opiummohn, Kokastrauch, Hanfkrautpflanze, Mohnstroh und Hanfblätter sind
 den entsprechenden, in den folgenden Artikeln vorgesehenen Kontrollmassnahmen
@@ -264,8 +260,7 @@ Stoffe, die nicht unter dieses Übereinkommen fallen, aber zur unerlaubten Herst
 als medizinische oder wissenschaftliche Zwecke verwendet werden, unter der Bedingung:
 a.
 
-dass sie Massnahmen treffen, um mit Hilfe von geeigneten Denaturierungsverfahren oder auf andere Weise zu verhindern, dass die so verwendeten
-Betäubungsmittel zu Missbrauch führen oder schädliche Wirkungen (Art. 3,
+dass sie Massnahmen treffen, um mit Hilfe von geeigneten Denaturierungsverfahren oder auf andere Weise zu verhindern, dass die so verwendeten Betäubungsmittel zu Missbrauch führen oder schädliche Wirkungen (Art. 3,
 Abs. 3) hervorrufen können und die schädliche Substanz praktisch zurückgewonnen werden kann; und
 
 b.
@@ -283,15 +278,9 @@ Erhärtung alle einschlägigen Unterlagen bei.
 2) Der Generalsekretär übermittelt die Notifikation und die ihm erheblich erscheinenden Unterlagen den Vertragsparteien, der Kommission und, falls die Notifikation
 von einer Vertragspartei eingereicht wurde, der Weltgesundheitsorganisation.
 3) Betrifft die Notifikation einen nicht in der Tabelle I oder in der Tabelle II aufgeführten Stoff, so
-i)
-
 5
 
 6
-
-prüfen die Vertragsparteien im Lichte der verfügbaren Unterlagen, ob die
-Möglichkeit besteht, vorläufig alle für die Betäubungsmittel der Tabelle I
-geltenden Kontrollmassnahmen auf diesen Stoff anzuwenden;
 
 Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
 (SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
@@ -304,9 +293,15 @@ sind.
 
 0.812.121.0
 
-ii)
-
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+i)
+
+prüfen die Vertragsparteien im Lichte der verfügbaren Unterlagen, ob die
+Möglichkeit besteht, vorläufig alle für die Betäubungsmittel der Tabelle I
+geltenden Kontrollmassnahmen auf diesen Stoff anzuwenden;
+
+ii)
 
 kann die Kommission bis zu dem unter Ziffer iii vorgesehenen Entscheid beschliessen, dass die Vertragsparteien alle für die Betäubungsmittel der Tabelle I geltenden Kontrollmassnahmen vorläufig auf diesen Stoff anwenden
 sollen. Die Vertragsparteien wenden diese Massnahmen auf die betreffende
@@ -338,19 +333,19 @@ Tabelle streicht.
 
 7) Der Generalsekretär notifiziert jeden auf Grund dieses Artikels gefassten Beschluss der Kommission allen Mitgliedstaaten der Organisation der Vereinten Nationen, den Nichtmitgliedstaaten, die Vertragsparteien des vorliegenden Übereinkommens sind, der Weltgesundheitsorganisation und dem Organ. Für jede Vertragspartei tritt der Beschluss beim Empfang der oben erwähnten Notifikation in Kraft,
 und die Vertragsparteien ergreifen sodann alle in diesem Übereinkommen vorgesehenen Massnahmen.
-8) a.
 
 6
-
-Jeder Entscheid der Kommission über die Änderung einer Tabelle ist dem
-Rat zur Prüfung zu unterbreiten, wenn eine Vertragspartei dies innerhalb
-von neunzig Tagen nach Erhalt der Notifikation des Beschlusses beantragt.
-Dieser Antrag ist dem Generalsekretär zusammen mit allen Unterlagen zu
-seiner Begründung einzureichen.
 
 Betäubungsmittel – Einheits-Übereinkommen
 
 0.812.121.0
+
+8) a.
+
+Jeder Entscheid der Kommission über die Änderung einer Tabelle ist dem
+Rat zur Prüfung zu unterbreiten, wenn eine Vertragspartei dies innerhalb von
+neunzig Tagen nach Erhalt der Notifikation des Beschlusses beantragt. Dieser Antrag ist dem Generalsekretär zusammen mit allen Unterlagen zu seiner
+Begründung einzureichen.
 
 b.
 
@@ -386,8 +381,7 @@ um bei der Durchführung dieses Übereinkommens mit andern Staaten zusammenzuarb
 
 c.
 
-um unter Vorbehalt der Bestimmungen dieses Übereinkommens die Gewinnung, Herstellung, Aus- und Einfuhr, Verteilung, Verwendung und den Besitz von Betäubungsmitteln sowie den Handel damit auf ausschliesslich
-ärztliche und wissenschaftliche Zwecke zu beschränken.
+um unter Vorbehalt der Bestimmungen dieses Übereinkommens die Gewinnung, Herstellung, Aus- und Einfuhr, Verteilung, Verwendung und den Besitz von Betäubungsmitteln sowie den Handel damit auf ausschliesslich ärztliche und wissenschaftliche Zwecke zu beschränken.
 
 Art. 5
 
@@ -402,17 +396,16 @@ Art. 6
 Ausgaben der internationalen Kontrollorgane
 
 Die Ausgaben der Kommission und des Organs gehen unter den von der Generalversammlung festgelegten Bedingungen zu Lasten der Organisation der Vereinten
-Nationen. Vertragsparteien, die nicht Mitglieder der Organisation der Vereinten Nationen sind, leisten an die Kosten der internationalen Kontrollorgane Beiträge in der
-von der Generalversammlung für angemessen erachteten und nach Konsultierung
-der Regierungen dieser Vertragsparteien periodisch festgesetzten Höhe.
-
 7
 
 0.812.121.0
 
-Art. 7
-
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Nationen. Vertragsparteien, die nicht Mitglieder der Organisation der Vereinten Nationen sind, leisten an die Kosten der internationalen Kontrollorgane Beiträge in der
+von der Generalversammlung für angemessen erachteten und nach Konsultierung
+der Regierungen dieser Vertragsparteien periodisch festgesetzten Höhe.
+Art. 7
 
 Nachprüfung der Beschlüsse und Empfehlungen der Kommission
 
@@ -448,6 +441,13 @@ Art. 9
 Zusammensetzung des Organs7
 
 1) Das Organ besteht aus elf durch den Rat wie folgt gewählten Mitgliedern:
+
+7
+
+8
+
+8
+
 a.
 
 drei Mitgliedern mit medizinischer, pharmakologischer oder pharmazeutischer Erfahrung aus einer Liste von mindestens fünf Personen, die von der
@@ -456,18 +456,8 @@ Weltgesundheitsorganisation bezeichnet werden; und
 b.
 
 acht Mitgliedern aus einer Liste von Personen, die von den Mitgliedern der
-Organisation der Vereinten Nationen und von den Vertragsparteien, die
-nicht Mitglieder dieser Organisation sind, bezeichnet werden8.
-
-2) Als Mitglieder des Organs sind Personen zu ernennen, die wegen ihrer fachlichen Kenntnisse, ihrer Unparteilichkeit und Unbeteiligtheit allgemeines Vertrauen
-geniessen. Während ihrer Amtszeit dürfen sie keine Stellung bekleiden und keine
-Tätigkeit ausüben, die geeignet wäre, ihre Unparteilichkeit bei der Durchführung ihrer Aufgaben zu beeinträchtigen. Der Rat trifft in Zusammenarbeit mit dem Organ
-
-7
-
-8
-
-8
+Organisation der Vereinten Nationen und von den Vertragsparteien, die nicht
+Mitglieder dieser Organisation sind, bezeichnet werden8.
 
 Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
 (SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
@@ -480,8 +470,9 @@ Betäubungsmittel – Einheits-Übereinkommen
 
 0.812.121.0
 
-alle notwendigen Anordnungen, um dessen volle technische Unabhängigkeit bei der
-Erfüllung seiner Aufgaben sicherzustellen.
+2) Als Mitglieder des Organs sind Personen zu ernennen, die wegen ihrer fachlichen
+Kenntnisse, ihrer Unparteilichkeit und Unbeteiligtheit allgemeines Vertrauen geniessen. Während ihrer Amtszeit dürfen sie keine Stellung bekleiden und keine Tätigkeit
+ausüben, die geeignet wäre, ihre Unparteilichkeit bei der Durchführung ihrer Aufgaben zu beeinträchtigen. Der Rat trifft in Zusammenarbeit mit dem Organ alle notwendigen Anordnungen, um dessen volle technische Unabhängigkeit bei der Erfüllung seiner Aufgaben sicherzustellen.
 3) Der Rat nimmt unter Beachtung des Grundsatzes einer angemessenen geographischen Vertretung Rücksicht darauf, dass in das Organ in einem angemessenen Verhältnis Personen aufgenommen werden sollen, die über die Verhältnisse auf dem
 Gebiete der Betäubungsmittel in den Produktions-, Fabrikations- und Verbrauchsländern im Bilde sind und die Beziehungen zu solchen Ländern haben.
 4) und 5)9
@@ -506,8 +497,6 @@ Art. 11
 Geschäftsordnung des Organs
 
 1) Das Organ wählt seinen Präsidenten und die ihm für die Bildung des Büros erforderlich erscheinenden Mitglieder; es beschliesst seine Geschäftsordnung.
-2) Das Organ tritt so oft zusammen, wie dies nach seiner Auffassung zur ordnungsgemässen Erfüllung seiner Aufgaben notwendig ist; in einem Kalenderjahr tritt es
-jedoch mindestens zweimal zusammen.
 
 9
 
@@ -531,6 +520,8 @@ sind.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+2) Das Organ tritt so oft zusammen, wie dies nach seiner Auffassung zur ordnungsgemässen Erfüllung seiner Aufgaben notwendig ist; in einem Kalenderjahr tritt es
+jedoch mindestens zweimal zusammen.
 3) Das Organ ist bei Anwesenheit von mindestens sieben seiner Mitglieder beschlussfähig.12
 Art. 12
 
@@ -563,9 +554,7 @@ Handhabung des Statistikverfahrens
 statistischen Angaben einzureichen sind, und schreibt die dazu notwendigen Formulare vor.
 2) Das Organ prüft die statistischen Angaben, um zu ermitteln, ob die Vertragsparteien oder andere Staaten die Bestimmungen dieses Übereinkommens eingehalten
 haben.
-3) Das Organ kann die zusätzlichen Auskünfte verlangen, die es für notwendig erachtet, um die in den Statistiken enthaltenen Angaben zu ergänzen oder zu erläutern.
-4) Das Organ ist nicht befugt, zu den Statistiken über Betäubungsmittel, die für
-Sonderzwecke benötigt werden, Fragen zu stellen oder eine Meinung zu äussern.
+
 12
 
 13
@@ -581,9 +570,12 @@ sind.
 
 Betäubungsmittel – Einheits-Übereinkommen
 
-Art. 14
-
 0.812.121.0
+
+3) Das Organ kann die zusätzlichen Auskünfte verlangen, die es für notwendig erachtet, um die in den Statistiken enthaltenen Angaben zu ergänzen oder zu erläutern.
+4) Das Organ ist nicht befugt, zu den Statistiken über Betäubungsmittel, die für
+Sonderzwecke benötigt werden, Fragen zu stellen oder eine Meinung zu äussern.
+Art. 14
 
 Vom Organ zur Durchführung der Bestimmungen
 des Übereinkommens zu treffende Massnahmen
@@ -610,15 +602,10 @@ Stellt das Organ fest, dass die betreffende Regierung auf ein Ersuchen gemäss B
 nach Aufforderung gemäss Buchstaben b keine Abhilfemassnahmen getroffen hat, so kann es die Vertragsparteien, den Rat und die Kommission auf
 die Frage aufmerksam machen.14
 
-2) Macht das Organ die Vertragsparteien, den Rat und die Kommission gemäss Absatz 1, Buchstabe c auf eine Angelegenheit aufmerksam, so kann es, wenn es dies für
-notwendig erachtet, den Vertragsparteien empfehlen, die Einfuhr von Betäubungsmitteln aus dem betreffenden Staate oder die Ausfuhr von Betäubungsmitteln nach
-diesem Staate oder Gebiete oder gleichzeitig Ein- und Ausfuhr entweder für eine bestimmte Zeit oder bis zu dem Zeitpunkt, in dem das Organ die Lage in diesem Staate
-oder Gebiete als zufriedenstellend betrachtet, zu unterbinden. Der betroffene Staat
-hat das Recht, die Angelegenheit vor den Rat zu bringen.15
-3) Das Organ ist berechtigt, über jede unter die Bestimmungen dieses Artikels fallende Angelegenheit einen Bericht zu veröffentlichen und dem Rat zu übermitteln,
-welcher ihn an allen Vertragsparteien weiterleitet. Veröffentlicht das Organ im Bericht einen auf Grund dieses Artikels gefassten Beschluss oder auf den Beschluss
-bezügliche Angaben, so hat es auf Verlangen der betroffenen Regierung auch deren
-Auffassung zu veröffentlichen.
+2) Macht das Organ die Vertragsparteien, den Rat und die Kommission gemäss Absatz 1, Buchstabe c auf eine Angelegenheit aufmerksam, so kann es, wenn es dies
+für notwendig erachtet, den Vertragsparteien empfehlen, die Einfuhr von Betäubungsmitteln aus dem betreffenden Staate oder die Ausfuhr von Betäubungsmitteln
+nach diesem Staate oder Gebiete oder gleichzeitig Ein- und Ausfuhr entweder für
+eine bestimmte Zeit oder bis zu dem Zeitpunkt, in dem das Organ die Lage in diesem Staate oder Gebiete als zufriedenstellend betrachtet, zu unterbinden. Der betroffene Staat hat das Recht, die Angelegenheit vor den Rat zu bringen.15
 
 14
 
@@ -637,6 +624,10 @@ sind.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+3) Das Organ ist berechtigt, über jede unter die Bestimmungen dieses Artikels fallende Angelegenheit einen Bericht zu veröffentlichen und dem Rat zu übermitteln,
+welcher ihn an allen Vertragsparteien weiterleitet. Veröffentlicht das Organ im Bericht einen auf Grund dieses Artikels gefassten Beschluss oder auf den Beschluss
+bezügliche Angaben, so hat es auf Verlangen der betroffenen Regierung auch deren
+Auffassung zu veröffentlichen.
 4) Wurde ein auf Grund des vorliegenden Artikels veröffentlichter Beschluss des
 Organs nicht einstimmig gefasst, so ist auch die Auffassung der Minderheit wiederzugeben.
 5) Jeder Staat wird eingeladen, sich an den Sitzungen des Organs vertreten zu lassen, an denen eine Frage, die für ihn von unmittelbarem Interesse ist, auf Grund dieses Artikels behandelt wird.
@@ -665,13 +656,6 @@ Art. 17
 Besondere Verwaltungsstelle
 
 Die Vertragsparteien unterhalten zur Anwendung der Bestimmungen dieses Übereinkommens eine besondere Verwaltungsstelle.
-Art. 18
-
-Von den Vertragsparteien dem Generalsekretär
-zu erteilende Auskünfte
-
-1) Die Vertragsparteien erteilen dem Generalsekretär die Auskünfte, welche die
-Kommission als zur Erfüllung ihrer Aufgaben notwendig anfordert, insbesondere
 
 16
 17
@@ -686,8 +670,15 @@ sind.
 
 Betäubungsmittel – Einheits-Übereinkommen
 
+Art. 18
+
 0.812.121.0
 
+Von den Vertragsparteien dem Generalsekretär
+zu erteilende Auskünfte
+
+1) Die Vertragsparteien erteilen dem Generalsekretär die Auskünfte, welche die
+Kommission als zur Erfüllung ihrer Aufgaben notwendig anfordert, insbesondere
 a.
 
 einen Jahresbericht über die Durchführung des Übereinkommens in jedem
@@ -699,8 +690,7 @@ von Zeit zu Zeit die Texte aller zur Durchführung des vorliegenden Übereinkomm
 
 c.
 
-alle von der Kommission einverlangten nähern Auskünfte über Fälle von
-unerlaubtem Verkehr und insbesondere die Einzelheiten über jeden von
+alle von der Kommission einverlangten nähern Auskünfte über Fälle von unerlaubtem Verkehr und insbesondere die Einzelheiten über jeden von
 ihnen aufgedeckten Fall unerlaubten Verkehrs, die von Bedeutung sind, sei
 es wegen der Anhaltspunkte, die sie über Bezugsquellen für Betäubungsmittel im unerlaubten Verkehr liefern, sei es wegen der in Betracht kommenden Mengen oder wegen der im unerlaubten Verkehr angewandten Methode;
 
@@ -725,8 +715,8 @@ von Betäubungsmitteln;
 
 b.
 
-die zur Herstellung anderer Betäubungsmittel, von Zubereitungen der Tabelle III und von nicht unter dieses Übereinkommen fallenden Substanzen
-zu verwendenden Mengen von Betäubungsmitteln;
+die zur Herstellung anderer Betäubungsmittel, von Zubereitungen der Tabelle III und von nicht unter dieses Übereinkommen fallenden Substanzen zu
+verwendenden Mengen von Betäubungsmitteln;
 
 c.
 
@@ -736,18 +726,13 @@ werden;
 
 d.
 
-die Mengen von Betäubungsmitteln, die für die Äufnung der besondern Lager benötigt werden.18
+die Mengen von Betäubungsmitteln, die für die Äufnung der besondern
+Lager benötigt werden.18
 
 2) Unter Vorbehalt der in Absatz 3 von Artikel 21 vorgesehenen Abzüge besteht die
 Gesamtschätzung für jedes Gebiet und für jedes Betäubungsmittel aus der Summe
-der in den Buchstaben a, b und d des Absatzes 1 dieses Artikels bezeichneten Mengen, zuzüglich der Menge, die benötigt wird, um die am 31. Dezember des vorangegangenen Jahres vorhandenen Lager auf den Stand der Schätzung gemäss den Bestimmungen des Buchstabens c des Absatzes 1 zu bringen.19
-18
+der in den Buchstaben a, b und d des Absatzes 1 dieses Artikels bezeichneten Mengen, zuzüglich der Menge, die benötigt wird, um die am 31. Dezember des vorange18
 
-19
-
-Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
-(SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
-sind.
 Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
 (SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
 sind.
@@ -758,6 +743,7 @@ sind.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+gangenen Jahres vorhandenen Lager auf den Stand der Schätzung gemäss den Bestimmungen des Buchstabens c des Absatzes 1 zu bringen.19
 3) Jeder Staat kann im Laufe des Jahres Nachtragsschätzungen einreichen, wobei
 die sie erforderlich machenden Umstände anzugeben sind.
 4) Die Vertragsparteien haben dem Organ die zur Bestimmung der in den Schätzungen angegebenen Mengen verwendete Methode sowie allfällige Abänderungen
@@ -806,15 +792,13 @@ dem auf das Berichtsjahr folgenden 30. Juni einzureichen;
 
 b.
 
-Die Statistiken über die im Buchstaben d des Absatzes 1 bezeichneten
-Punkte sind vierteljährlich zu erstellen und dem Organ innerhalb eines Monats nach Ablauf des Vierteljahres, auf das sie sich beziehen, einzureichen.
+Die Statistiken über die im Buchstaben d des Absatzes 1 bezeichneten Punkte sind vierteljährlich zu erstellen und dem Organ innerhalb eines Monats
+nach Ablauf des Vierteljahres, auf das sie sich beziehen, einzureichen.
 
 3) Ausser den in Absatz 1 dieses Artikels genannten Angaben können die Vertragsparteien, soweit dies ihnen möglich ist, für jedes ihrer Gebiete dem Organ Angaben
 über die zur Gewinnung von Opium bebauten Flächen (in Hektaren) einreichen.
-4) Die Vertragsparteien sind nicht verpflichtet, Statistiken über Sonderbestände
-einzureichen; sie haben jedoch gesondert Statistiken über Betäubungsmittel abzugeben, die für Sonderzwecke eingeführt oder im Staat oder Gebiet selber beschafft
-wurden, sowie über die Mengen an Betäubungsmitteln, die zur Deckung des Bedarfs
-der Zivilbevölkerung aus den Sonderbeständen entnommen wurden.
+19
+
 20
 
 21
@@ -827,12 +811,19 @@ sind.
 Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
 (SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
 sind.
+Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
+(SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
+sind.
 
 Betäubungsmittel – Einheits-Übereinkommen
 
-Art. 21
-
 0.812.121.0
+
+4) Die Vertragsparteien sind nicht verpflichtet, Statistiken über Sonderbestände
+einzureichen; sie haben jedoch gesondert Statistiken über Betäubungsmittel abzugeben, die für Sonderzwecke eingeführt oder im Staat oder Gebiet selber beschafft
+wurden, sowie über die Mengen an Betäubungsmitteln, die zur Deckung des Bedarfs
+der Zivilbevölkerung aus den Sonderbeständen entnommen wurden.
+Art. 21
 
 Beschränkung der Herstellung und der Einfuhr
 
@@ -853,7 +844,8 @@ die ausgeführte Menge;
 
 d.
 
-die den Beständen zugefügte Menge, um diese auf den in der entsprechenden Schätzung vorgesehenen Stand zu bringen;
+die den Beständen zugefügte Menge, um diese auf den in der entsprechenden
+Schätzung vorgesehenen Stand zu bringen;
 
 e.
 
@@ -874,21 +866,23 @@ Artikels 19 bezeichneten Gesamtschätzung abgezogen.
 Ergibt sich aus den Statistiken über Ein- und Ausfuhren (Art. 20), dass die
 nach einem Staate oder Gebiete ausgeführte Menge die in Absatz 2 von Artikel 19 bezeichnete Gesamtschätzung für diesen Staat oder dieses Gebiet
 nach Zurechnung der als ausgeführt erklärten Mengen und nach Abzug eines
-nach Absatz 3 des vorliegenden Artikels festgestellten Überschusses übersteigt, so kann das Organ dies den Staaten, die nach seiner Auffassung davon unterrichtet werden sollten, bekannt geben.
+nach Absatz 3 des vorliegenden Artikels festgestellten Überschusses übersteigt, so kann das Organ dies den Staaten, die nach seiner Auffassung davon
+unterrichtet werden sollten, bekannt geben.
 
 b.
 
 Nach Empfang einer solchen Mitteilung dürfen die Vertragsparteien während des in Betracht kommenden Jahres keine weitere Ausfuhr des betreffenden Betäubungsmittels nach dem fraglichen Staate oder Gebiete genehmigen, ausser:
 i) in dem Falle, dass für diesen Staat oder dieses Gebiet eine Nachschätzung für die zuviel eingeführte und die benötigte zusätzliche Menge
 eingereicht wird; oder
-ii) in Ausnahmefällen, in denen die Ausfuhr nach Ansicht der Regierung
-des Ausfuhrstaates für die Krankenbehandlung unerlässlich ist.
-
 15
 
 0.812.121.0
+ii)
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+in Ausnahmefällen, in denen die Ausfuhr nach Ansicht der Regierung
+des Ausfuhrstaates für die Krankenbehandlung unerlässlich ist.
 
 Art. 21bis 22
 Art. 2223
@@ -896,8 +890,10 @@ Art. 2223
 Den Anbau betreffende Sonderbestimmung
 
 Liegen in einem Staate oder Gebiete einer Vertragspartei solche Verhältnisse vor,
-dass ihrer Ansicht nach ein Anbauverbot für den Opiummohn, den Kokastrauch
-oder die Hanfkrautpflanze die geeignetste Massnahme ist, um die öffentliche Gesundheit zu schützen sowie um zu verhindern, dass Betäubungsmittel in den ungesetzlichen Verkehr gelangen, so verbietet die betreffende Vertragspartei den Anbau.
+dass ihrer Ansicht nach ein Anbauverbot für den Opiummohn, den Kokastrauch oder
+die Hanfkrautpflanze die geeignetste Massnahme ist, um die öffentliche Gesundheit
+zu schützen sowie um zu verhindern, dass Betäubungsmittel in den ungesetzlichen
+Verkehr gelangen, so verbietet die betreffende Vertragspartei den Anbau.
 Art. 23
 
 Staatliche Opiumstellen
@@ -934,7 +930,6 @@ diese Bestimmungen beim Medizinalopium und bei den Opiumzubereitungen anzuwenden
 
 3) Die in Absatz 2 bezeichneten Verwaltungsaufgaben werden von einer einzigen
 staatlichen Stelle durchgeführt, sofern die Verfassung der betreffenden Vertragspartei dies erlaubt.
-
 22
 23
 
@@ -1031,7 +1026,8 @@ Art. 25
 Kontrolle des Mohnstrohs
 
 1) Gestattet eine Vertragspartei den Anbau von Opiummohn für andere Zwecke als
-für die Gewinnung von Opium, so trifft sie alle notwendigen Massnahmen, um sicherzustellen:
+für die Gewinnung von Opium, so trifft sie alle notwendigen Massnahmen, um
+sicherzustellen:
 a.
 
 dass aus diesem Opiummohn kein Opium gewonnen wird; und
@@ -1053,17 +1049,18 @@ Kontrollsystem an: in bezug auf den Buchstaben d des Absatzes 2 dieses Artikels 
 die dort genannte Stelle lediglich die Pflicht, die Ernte in Verwahrung zu nehmen,
 sobald sie eingebracht ist.
 2) Die Vertragsparteien sind, soweit dies möglich ist, dafür besorgt, dass die wildwachsenden Kokasträucher ausgerissen werden. Sie vernichten ungesetzlich angebaute Kokasträucher.
-Art. 27
 
-Zusätzliche Bestimmungen betreffend die Kokablätter
-
-1) Die Vertragsparteien können die Verwendung von Kokablättern für die Herstellung eines aromatischen Produktes, das kein Alkaloid enthalten darf, gestatten, und
 18
 
 Betäubungsmittel – Einheits-Übereinkommen
 
+Art. 27
+
 0.812.121.0
 
+Zusätzliche Bestimmungen betreffend die Kokablätter
+
+1) Die Vertragsparteien können die Verwendung von Kokablättern für die Herstellung eines aromatischen Produktes, das kein Alkaloid enthalten darf, gestatten, und
 sie können, soweit es für diese Verwendung notwendig ist, die Herstellung, die Einund Ausfuhr, den Besitz dieser Blätter sowie den Handel damit erlauben.
 2) Die Vertragsparteien reichen über die für die Zubereitung eines solchen aromatischen Produktes bestimmten Kokablätter gesondert Schätzungen (Art. 19) und Statistiken (Art. 20) ein. Dies ist jedoch nicht notwendig, wenn dieselben Kokablätter
 sowohl zum Ausziehen der Alkaloide wie auch der aromatischen Produkte verwendet werden und wenn dies in den Schätzungen und Statistiken angegeben wird.
@@ -1081,7 +1078,9 @@ Art. 29
 
 Herstellung
 
-1) Die Vertragsparteien unterstellen die Herstellung von Betäubungsmitteln der Lizenzpflicht, ausser wenn diese Herstellung durch eine oder mehrere staatliche Unternehmen geschieht.
+1) Die Vertragsparteien unterstellen die Herstellung von Betäubungsmitteln der
+Lizenzpflicht, ausser wenn diese Herstellung durch eine oder mehrere staatliche
+Unternehmen geschieht.
 2) Die Vertragsparteien:
 a.
 
@@ -1101,18 +1100,20 @@ Betäubungsmittel angegeben sind, die sie herstellen dürfen. Für die Zubereitu
 
 3) Die Vertragsparteien verhindern, dass sich im Besitze von BetäubungsmittelHerstellern Mengen von Betäubungsmitteln und Mohnstroh ansammeln, welche die
 für den normalen Betrieb des Unternehmens unter Berücksichtigung der Marktverhältnisse benötigten Mengen übersteigen.
-Art. 30
-1) a.
-
-Handel und Verteilung
-Die Vertragsparteien schreiben für den Handel und die Verteilung von Betäubungsmitteln Lizenzen vor, ausser wenn Handel oder Verteilung durch
-ein oder mehrere staatliche Unternehmen ausgeübt werden.
 
 19
 
 0.812.121.0
+Art. 30
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Handel und Verteilung
+
+1) a.
+
+Die Vertragsparteien schreiben für den Handel und die Verteilung von Betäubungsmitteln Lizenzen vor, ausser wenn Handel oder Verteilung durch
+ein oder mehrere staatliche Unternehmen ausgeübt werden.
 
 b.
 
@@ -1142,7 +1143,7 @@ i)
 
 ii)
 
-schreiben vor, dass Betäubungsmittel an Einzelpersonen nur auf ärzt-liche Verordnung geliefert oder abgegeben werden. Diese Bestimmung
+schreiben vor, dass Betäubungsmittel an Einzelpersonen nur auf ärztliche Verordnung geliefert oder abgegeben werden. Diese Bestimmung
 braucht nicht unbedingt auf Betäubungsmittel angewendet zu werden,
 die von Einzelpersonen in Ausübung ihrer ordnungsgemäss genehmigten therapeutischen Tätigkeit rechtmässig beschafft, verwendet abgegeben oder verordnet werden können;
 schreiben vor, falls sie dies für notwendig oder wünschenswert erachten, dass Rezepte der Betäubungsmittel der Tabelle I auf amtlichen
@@ -1156,9 +1157,6 @@ Betäubungsmittel zum Verkauf angeboten werden, die von der Weltgesundheitsorgan
 4) Hält eine Vertragspartei eine solche Massnahme für erforderlich oder wünschenswert, so schreibt sie vor, dass auf jeder Packung, die ein Betäubungsmittel
 enthält, ein deutlich sichtbarer roter Doppelstreifen anzubringen ist. Auf der äussern
 Umhüllung, in der die Packung verschickt wird, ist der rote Doppelstreifen nicht anzubringen.
-5) Die Vertragsparteien schreiben vor, dass die Aufschrift, unter der ein Betäubungsmittel in den Verkauf gelangt, den Namen des oder der darin enthaltenen Betäubungsmittel trägt sowie deren Gewicht oder den Prozentgehalt. Diese Angaben
-brauchen nicht unbedingt auf Aufschriften von Betäubungsmitteln zu stehen, die an
-Einzelpersonen aufgrund einer Magistralverschreibung abgegeben werden.
 
 20
 
@@ -1166,6 +1164,9 @@ Betäubungsmittel – Einheits-Übereinkommen
 
 0.812.121.0
 
+5) Die Vertragsparteien schreiben vor, dass die Aufschrift, unter der ein Betäubungsmittel in den Verkauf gelangt, den Namen des oder der darin enthaltenen Betäubungsmittel trägt sowie deren Gewicht oder den Prozentgehalt. Diese Angaben
+brauchen nicht unbedingt auf Aufschriften von Betäubungsmitteln zu stehen, die an
+Einzelpersonen aufgrund einer Magistralverschreibung abgegeben werden.
 6) Die Bestimmungen der Absätze 2 und 5 gelten nicht unbedingt für den Einzelhandel oder für die Detailverteilung von Betäubungsmitteln der Tabelle II.
 Art. 31
 
@@ -1221,18 +1222,17 @@ In der Einfuhrbewilligung kann die Einfuhr in mehr als einer Sendung gestattet w
 5) Vor der Erteilung einer Ausfuhrbewilligung verlangen die Vertragsparteien ein
 von den zuständigen Behörden des Einfuhrstaates oder -gebietes ausgestelltes Einfuhrzeugnis, in dem bescheinigt wird, dass die Einfuhr des oder der darin genannten
 Betäubungsmittel genehmigt ist; dieses Einfuhrzeugnis ist durch die Person oder das
-Unternehmen, welches um die Ausfuhrbewilligung ersucht, beizubringen. Die Vertragsparteien halten sich so eng wie möglich an das von der Kommission genehmigte Muster des Einfuhrzeugnisses.
-6) Jeder Sendung ist eine Abschrift der Ausfuhrbewilligung beizulegen, und die
-Regierung, welche die Ausfuhrbewilligung ausgestellt hat, übersendet eine Abschrift
-der Regierung des Einfuhrstaates oder -gebietes.
-
-21
+Unternehmen, welches um die Ausfuhrbewilligung ersucht, beizubringen. Die Ver21
 
 0.812.121.0
 
-7) a.
-
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+tragsparteien halten sich so eng wie möglich an das von der Kommission genehmigte Muster des Einfuhrzeugnisses.
+6) Jeder Sendung ist eine Abschrift der Ausfuhrbewilligung beizulegen, und die
+Regierung, welche die Ausfuhrbewilligung ausgestellt hat, übersendet eine Abschrift
+der Regierung des Einfuhrstaates oder -gebietes.
+7) a.
 
 Wurde die Einfuhr durchgeführt oder ist die für die Einfuhr festgesetzte Frist
 abgelaufen, so sendet die Regierung des Einfuhrstaates oder Einfuhrgebietes
@@ -1257,24 +1257,18 @@ Zollager hinterlegt werden kann. In diesem Falle ist in der Ausfuhrbewilligung a
 aus dem Zollager ist eine Erlaubnis der Behörden, denen das Lager untersteht, vorzuweisen; falls die Sendung für das Ausland bestimmt ist, so wird sie einer neuen
 Ausfuhr im Sinne dieses Übereinkommens gleichgestellt.
 10) Sendungen von Betäubungsmitteln, welche in das Gebiet einer Vertragspartei
-gelangen oder dieses verlassen, ohne von einer Ausfuhrbewilligung begleitet zu
-sein, werden von den zuständigen Behörden zurückgehalten.
-11) Eine Vertragspartei gestattet die Durchfuhr irgendeiner Betäubungsmittelsendung auf ihrem Gebiete in Richtung eines andern Staates nicht, gleichgültig, ob diese Sendung aus dem sie befördernden Fahrzeug ausgeladen wird oder nicht, es sei
+gelangen oder dieses verlassen, ohne von einer Ausfuhrbewilligung begleitet zu sein,
+werden von den zuständigen Behörden zurückgehalten.
+11) Eine Vertragspartei gestattet die Durchfuhr irgendeiner Betäubungsmittelsendung auf ihrem Gebiete in Richtung eines andern Staates nicht, gleichgültig, ob
+diese Sendung aus dem sie befördernden Fahrzeug ausgeladen wird oder nicht, es sei
 denn, eine Abschrift der für diese Sendung gültigen Ausfuhrbewilligung werde den
 zuständigen Behörden dieser Vertragspartei vorgelegt.
-12) Die zuständigen Behörden eines Staates oder Gebietes, durch welche die
-Durchfuhr einer Betäubungsmittelsendung gestattet wurde, treffen alle notwendigen
-Massnahmen, um zu verhindern, dass diese Sendung an eine andere als die in der sie
-begleitenden Abschrift der Ausfuhrbewilligung genannte Bestimmung gelangt, es sei
-denn, dass die Regierung des Durchfuhrstaates oder -gebietes diese Bestimmungsänderung bewilligt. Die Regierung dieses Staates oder Gebietes behandelt
+12) Die zuständigen Behörden eines Staates oder Gebietes, durch welche die Durchfuhr einer Betäubungsmittelsendung gestattet wurde, treffen alle notwendigen Massnahmen, um zu verhindern, dass diese Sendung an eine andere als die in der sie
+begleitenden Abschrift der Ausfuhrbewilligung genannte Bestimmung gelangt, es
+sei denn, dass die Regierung des Durchfuhrstaates oder -gebietes diese Bestimmungsänderung bewilligt. Die Regierung dieses Staates oder Gebietes behandelt
 dieses Gesuch um eine Bestimmungsänderung als Ausfuhr aus dem Durchfuhrstaat
 oder -gebiet nach dem neuen Bestimmungsstaat oder Bestimmungsgebiet. Wird die
 Bestimmungsänderung bewilligt, so gelten die Bestimmungen der Buchstaben a und
-b von Absatz 7 auch für das Verhältnis zwischen dem Durchfuhrstaat oder -gebiet
-und dem Staate oder Gebiete, aus dem die Sendung ursprünglich ausgeführt wurde.
-13) Eine auf der Durchfuhr oder in einem Zollager befindliche Betäubungsmittelsendung darf keiner Behandlung unterzogen werden, welche die Beschaffenheit der
-Betäubungsmittel verändert. Die Verpackung darf ohne Bewilligung der zuständigen
-Behörden nicht verändert werden.
 
 22
 
@@ -1282,6 +1276,11 @@ Betäubungsmittel – Einheits-Übereinkommen
 
 0.812.121.0
 
+b von Absatz 7 auch für das Verhältnis zwischen dem Durchfuhrstaat oder -gebiet
+und dem Staate oder Gebiete, aus dem die Sendung ursprünglich ausgeführt wurde.
+13) Eine auf der Durchfuhr oder in einem Zollager befindliche Betäubungsmittelsendung darf keiner Behandlung unterzogen werden, welche die Beschaffenheit der
+Betäubungsmittel verändert. Die Verpackung darf ohne Bewilligung der zuständigen
+Behörden nicht verändert werden.
 14) Die Bestimmungen der Absätze 11–13 über die Durchfuhr von Betäubungsmitteln durch das Gebiet einer Vertragspartei sind nicht anwendbar, wenn die betreffende Sendung auf dem Luftwege befördert wird und das Luftfahrzeug im
 Durchfuhrstaat oder -gebiet keine Landung vornimmt. Falls das Luftfahrzeug dagegen im Durchfuhrstaat oder -gebiet landet, so finden, soweit es die Umstände erfordern, die genannten Bestimmungen Anwendung.
 15) Die Bestimmungen des vorliegenden Artikels berühren diejenigen eines internationalen Vertrages, durch den die von einer Vertragspartei ausgeführte Kontrolle
@@ -1311,7 +1310,13 @@ Art. 33
 Besitz von Betäubungsmitteln
 
 Die Vertragsparteien gestatten keinen Besitz von Betäubungsmitteln ohne gesetzliche Bewilligung.
+
+23
+
+0.812.121.0
 Art. 34
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Überwachungs- und Aufsichtsmassnahmen
 
@@ -1321,13 +1326,8 @@ a.
 dass alle Personen, die aufgrund dieses Übereinkommens Lizenzen erhalten
 oder die leitende oder beaufsichtigende Stellungen in einem nach diesem
 Übereinkommen errichteten staatlichen Unternehmen innehaben, die notwendigen Eigenschaften für die wirksame und gewissenhafte Anwendung
-23
-
-0.812.121.0
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
 der zur Durchführung dieses Übereinkommens erlassenen Gesetze und Verordnungen besitzen müssen;
+
 b.
 
 dass Verwaltungsbehörden, Hersteller, Händler, Wissenschaftler, wissenschaftliche Institute und Krankenanstalten Verzeichnisse zu führen haben, in
@@ -1335,7 +1335,7 @@ welche die Mengen jedes hergestellten Betäubungsmittels und jede Handlung beim 
 sind. Diese Verzeichnisse sind für eine Zeitdauer, die nicht kürzer sein darf
 als zwei Jahre, aufzubewahren. Werden für ärztliche Verordnungen Hefte
 mit Kontrollblättern (Art. 30, Abs. 2, Buchstabe b) benützt, so sind diese
-Hefte einschliesslich der Kontrollabschnitte ebenfalls für eine Zeitpriode
+Hefte einschliesslich der Kontrollabschnitte ebenfalls für eine Zeitperiode
 aufzubewahren, die nicht kürzer sein darf als zwei Jahre.
 
 Art. 3524 25
@@ -1343,6 +1343,13 @@ Art. 3524 25
 Bekämpfung des unerlaubten Verkehrs
 
 Unter gebührender Berücksichtigung ihrer Verfassungs-, Rechts- und Verwaltungsordnung werden die Vertragsparteien:
+
+24
+
+25
+
+24
+
 a.
 
 innerstaatlich dafür besorgt sein, dass die Massnahmen zur Verhütung und
@@ -1370,20 +1377,6 @@ den Vertragsparteien bezeichneten Organen rasch zugeleitet werden; diese
 Bestimmung berührt das Recht einer Vertragspartei nicht, zu verlangen, dass
 ihr gerichtliche Schriftstücke auf diplomatischem Wege zu übermitteln
 seien.
-
-Art. 36
-
-Strafbestimmungen
-
-1) Unter Vorbehalt ihrer verfassungsrechtlichen Bestimmungen trifft jede Vertragspartei die notwendigen Massnahmen, um das gegen die Bestimmungen dieses Übereinkommens verstossende Anbauen, Gewinnen, Herstellen, Ausziehen, Zubereiten,
-Besitzen, Anbieten, Feilhalten, Verteilen, Kaufen, Verkaufen, Liefern – welcher Art
-es auch sei –, das Vermitteln, Versenden, Durchführen, Befördern, Einführen und
-24
-
-25
-
-24
-
 Für die Rechtshilfe zwischen der Schweiz und den Vereinigten Staaten von Amerika,
 siehe Art. 36 des BG vom 3. Okt. 1975 zum Staatsvertrag mit den Vereinigten Staaten
 von Amerika über gegenseitige Rechtshilfe in Strafsachen (SR 351.93).
@@ -1393,14 +1386,24 @@ sind.
 
 Betäubungsmittel – Einheits-Übereinkommen
 
+Art. 36
+
 0.812.121.0
 
+Strafbestimmungen
+
+1) Unter Vorbehalt ihrer verfassungsrechtlichen Bestimmungen trifft jede Vertragspartei die notwendigen Massnahmen, um das gegen die Bestimmungen dieses Übereinkommens verstossende Anbauen, Gewinnen, Herstellen, Ausziehen, Zubereiten,
+Besitzen, Anbieten, Feilhalten, Verteilen, Kaufen, Verkaufen, Liefern – welcher Art
+es auch sei –, das Vermitteln, Versenden, Durchführen, Befördern, Einführen und
 Ausführen von Betäubungsmitteln sowie jede der nach Ansicht der betreffenden
 Vertragspartei gegen die Bestimmungen dieses Übereinkommens verstossende sonstige Handlung mit Strafe zu bedrohen, wenn sie vorsätzlich begangen wird, sowie
 schwere Widerhandlungen angemessen zu ahnden, insbesondere mit Gefängnis oder
 andern Arten des Freiheitsentzuges.26
 2) Unter Vorbehalt der verfassungsrechtlichen Bestimmungen jeder Vertragspartei,
 ihrer Rechtsordnung und ihrer nationalen Gesetzgebung:
+
+26
+
 a.
 
 i)
@@ -1412,7 +1415,8 @@ ii) werden die vorsätzliche Teilnahme an einer dieser Widerhandlungen,
 die Vereinigung oder Abmachung zu ihrer Begehung oder der Versuch
 ihrer Begehung sowie die vorsätzlich begangenen Vorbereitungshandlungen und Finanzoperationen im Zusammenhang mit den in diesem
 Artikel bezeichneten Widerhandlungen selbst als Widerhandlungen angesehen und mit Strafen im Sinne des Absatzes 1 bedroht;
-iii) werden im Ausland ausgesprochene Verurteilungen wegen solcher Widerhandlungen bei der Feststellung des Rückfalls miteinbezogen;
+iii) werden im Ausland ausgesprochene Verurteilungen wegen solcher
+Widerhandlungen bei der Feststellung des Rückfalls miteinbezogen;
 iv) werden die oben erwähnten schweren Widerhandlungen, gleichgültig,
 ob sie von eigenen Staatsangehörigen oder Ausländern begangen wurden, von der Vertragspartei verfolgt, in deren Gebiet die Widerhandlung begangen wurden, oder von der Vertragspartei, in deren Gebiet der
 Täter sich aufhält, sofern dessen Auslieferung auf Grund der Gesetzgebung der Vertragspartei, an die das Gesuch gerichtet wurde, nicht statthaft ist und sofern der betreffende Täter noch nicht verfolgt und verurteilt worden ist.
@@ -1425,17 +1429,7 @@ von den Vertragsparteien, welche die Auslieferung nicht vom Bestehen eines
 Vertrages oder von der Gegenseitigkeit abhängig machen, als Auslieferungsfall angesehen werden, wobei jedoch gilt, dass die Auslieferung im
 Einklang mit der Gesetzgebung der Vertragspartei bewilligt wird, an die das
 Auslieferungsgesuch gerichtet ist, und dass diese berechtigt ist, die Festnahme des Täters zu verweigern oder die Auslieferung abzulehnen, wenn die
-zuständigen Behörden die Widerhandlung als nicht schwerwiegend genug
-ansehen.27
 
-3) Keine Bestimmung dieses Artikels beeinträchtigt die im Strafrecht einer Vertragspartei enthaltenen Bestimmungen über die Gerichtsbarkeit.
-26
-
-27
-
-Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
-(SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
-sind.
 Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
 (SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
 sind.
@@ -1446,6 +1440,9 @@ sind.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+zuständigen Behörden die Widerhandlung als nicht schwerwiegend genug
+ansehen.27
+3) Keine Bestimmung dieses Artikels beeinträchtigt die im Strafrecht einer Vertragspartei enthaltenen Bestimmungen über die Gerichtsbarkeit.
 4) Die Bestimmungen dieses Artikels werden in bezug auf die Gerichtsbarkeit durch
 die (für jede Vertragspartei geltende eigene) Strafgesetzgebung jeder Vertragspartei
 begrenzt.
@@ -1478,34 +1475,36 @@ als in diesem Übereinkommen vorgesehen sind, und insbesondere vorzuschreiben,
 dass für die Zubereitungen der Tabelle III oder für Betäubungsmittel der Tabelle II
 bestimmte oder alle Kontrollmassnahmen gelten, die auf Betäubungsmittel der Tabelle I anwendbar sind, insofern sie dies zum Schutze der öffentlichen Gesundheit
 als notwendig oder wünschenswert betrachtet.
-Art. 40
 
-Sprachen des Übereinkommens; Verfahren für die Unterzeichnung,
-die Ratifizierung und den Beitritt
-
-1) Das vorliegende Übereinkommen, dessen chinesischer, englischer, französischer,
-russischer und spanischer Text in gleicher Weise massgebend sind, liegt bis
-1. August 1961 zur Unterzeichnung durch alle Mitgliedstaaten der Vereinten Nationen, durch alle Nichtmitgliedstaaten, die Vertragsparteien des Statutes des Internationalen Gerichtshofes30 oder Mitglied einer Spezialorganisation der Vereinten Na-
+27
 
 28
 
 29
-30
 
 26
 
 Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
 (SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
 sind.
+Siehe jedoch die Änderung dieser Bestimmung durch das Prot. vom 25. März 1972
+(SR 0.812.121.01), durch welches nicht alle Vertragsparteien dieses Übereink. gebunden
+sind.
 Diese neue Bestimmung wurde durch das Prot. vom 25. März 1972 (SR 0.812.121.01)
 eingefügt, durch welches nicht alle Vertragsparteien dieses Übereink. gebunden sind.
-SR 0.193.501
 
 Betäubungsmittel – Einheits-Übereinkommen
 
+Art. 40
+
 0.812.121.0
 
-tionen sind, sowie durch jeden andern Staat, den der Rat einlädt, Vertragspartner zu
+Sprachen des Übereinkommens; Verfahren für die Unterzeichnung,
+die Ratifizierung und den Beitritt
+
+1) Das vorliegende Übereinkommen, dessen chinesischer, englischer, französischer,
+russischer und spanischer Text in gleicher Weise massgebend sind, liegt bis
+1. August 1961 zur Unterzeichnung durch alle Mitgliedstaaten der Vereinten Nationen, durch alle Nichtmitgliedstaaten, die Vertragsparteien des Statutes des Internationalen Gerichtshofes30 oder Mitglied einer Spezialorganisation der Vereinten Nationen sind, sowie durch jeden andern Staat, den der Rat einlädt, Vertragspartner zu
 werden, auf.
 2) Das vorliegende Übereinkommen bedarf der Ratifizierung. Die Ratifizierungsurkunden sind beim Generalsekretär zu hinterlegen.
 3) Das vorliegende Übereinkommen liegt für die in Absatz 1 bezeichneten Staaten
@@ -1531,7 +1530,17 @@ Erhalt dies dem Generalsekretär zu notifizieren. Das vorliegende Übereinkommen
 ist auf das Gebiet oder die Gebiete, die in der Notifikation erwähnt sind, vom Tage
 an anwendbar, an dem diese vom Generalsekretär empfangen wurde. In den Fällen,
 in denen keine vorhergehende Zustimmung des ausserhalb des Mutterlandes liegenden Gebietes notwendig ist, hat die betreffende Vertragspartei bei der Unterzeichnung, der Ratifizierung oder beim Eintritt das oder die Gebiete ausserhalb des Mutterlandes zu bezeichnen, auf welche das vorliegende Übereinkommen anwendbar ist.
+
+30
+
+SR 0.193.501
+
+27
+
+0.812.121.0
 Art. 43
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Gebiete im Sinne der Artikel 19, 20, 21 und 31
 
@@ -1543,19 +1552,23 @@ dass sie infolge einer untereinander errichteten Zollunion ein einziges Gebiet i
 Sinne der Artikel 19, 20, 21 und 31 bilden.
 3) Jede aufgrund von Absatz 1 oder 2 erstattete Notifikation wird am 1. Januar des
 auf das Jahr der Notifizierung folgenden Jahres wirksam.
-
-27
-
-0.812.121.0
-
 Art. 44
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Ausserkrafttreten früherer internationaler Verträge
 
 1) Mit dem Inkrafttreten des vorliegenden Übereinkommens werden dessen Bestimmungen diejenigen der nachgenannten Verträge zwischen den Vertragsparteien
 aufheben und ersetzen:
+
+31
+32
+33
+34
+35
+36
+37
+
+28
+
 a.
 
 das am 23. Januar 191231 in Den Haag unterzeichnete Internationale Opiumabkommen;
@@ -1597,27 +1610,6 @@ von 1946;
 h.
 
 das am 19. November 194837 in Paris unterzeichnete Protokoll über die internationale Kontrolle gewisser Stoffe, die vom internationalen Abkommen
-vom 13. Juli 1931 zur Beschränkung der Herstellung und zur Regelung der
-Verteilung der Betäubungsmittel, ergänzt durch das am 11. Dezember 1946
-in Lake Success unterzeichnete Protokoll, nicht erfasst werden;
-
-i.
-
-das am 23 Juni 195338 in New York unterzeichnete Protokoll zur Beschränkung und Regelung des Mohnanbaus, der Erzeugung und Verwendung von
-Opium sowie des internationalen Handels und Grosshandels damit, falls dieses Protokoll in Kraft tritt.
-
-2) Mit Inkrafttreten des vorliegenden Übereinkommens tritt Artikel 9 des am
-26. Juni 193639 in Genf unterzeichneten Abkommens zur Unterdrückung des unerlaubten Verkehrs mit Betäubungsmitteln zwischen denjenigen seiner Vertragspar31
-32
-33
-34
-35
-36
-37
-38
-39
-
-28
 
 SR 0.812.121.2
 Die Schweiz ist dieser Vereinbarung nicht beigetreten.
@@ -1626,15 +1618,23 @@ SR 0.812.121.5
 SR 0.812.121.21
 SR 0.812.121.21
 SR 0.812.121.52
-SR 0.812.121.3
-SR 0.812.121.6
 
 Betäubungsmittel – Einheits-Übereinkommen
 
 0.812.121.0
 
-teien ausser Kraft, die auch Vertragsparteien des vorliegenden Übereinkommens
-sind, und wird durch Artikel 36 Absatz 2 Buchstabe b des vorliegenden Übereinkommens ersetzt; eine solche Vertragspartei kann jedoch, nachdem sie dies dem Generalsekretär mitgeteilt hat, den genannten Artikel 9 weiterhin in Kraft belassen.
+vom 13. Juli 1931 zur Beschränkung der Herstellung und zur Regelung der
+Verteilung der Betäubungsmittel, ergänzt durch das am 11. Dezember 1946
+in Lake Success unterzeichnete Protokoll, nicht erfasst werden;
+i.
+
+das am 23 Juni 195338 in New York unterzeichnete Protokoll zur Beschränkung und Regelung des Mohnanbaus, der Erzeugung und Verwendung von
+Opium sowie des internationalen Handels und Grosshandels damit, falls dieses Protokoll in Kraft tritt.
+
+2) Mit Inkrafttreten des vorliegenden Übereinkommens tritt Artikel 9 des am
+26. Juni 193639 in Genf unterzeichneten Abkommens zur Unterdrückung des unerlaubten Verkehrs mit Betäubungsmitteln zwischen denjenigen seiner Vertragsparteien ausser Kraft, die auch Vertragsparteien des vorliegenden Übereinkommens
+sind, und wird durch Artikel 36 Absatz 2 Buchstabe b des vorliegenden Übereinkommens ersetzt; eine solche Vertragspartei kann jedoch, nachdem sie dies dem
+Generalsekretär mitgeteilt hat, den genannten Artikel 9 weiterhin in Kraft belassen.
 Art. 45
 
 Übergangsbestimmungen
@@ -1658,6 +1658,19 @@ eines Gebietes, das sie auf internationaler Ebene vertritt und das seine nach Ar
 wird sie am 1. Januar des folgenden Jahres wirksam; erhält er die Kündigung nach
 dem 1. Juli, so wird sie wirksam, wie wenn er sie im folgenden Jahr vor dem 1. Juli
 oder an diesem Tag erhalten hätte.
+
+38
+39
+
+SR 0.812.121.3
+SR 0.812.121.6
+
+29
+
+0.812.121.0
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
 3) Das vorliegende Übereinkommen tritt ausser Kraft, wenn infolge von nach den
 Bestimmungen von Absatz 1 notifizierten Kündigungen die in Artikel 41 Absatz 1
 bezeichneten Voraussetzungen für sein Inkrafttreten nicht mehr erfüllt sind.
@@ -1669,16 +1682,10 @@ Art. 47
 Rat kann beschliessen, entweder
 a.
 
-auf Grund des Artikels 62 Absatz 4 der Satzung der Vereinten Nationen eine
-Konferenz zur Prüfung des Änderungsvorschlages einzuberufen; oder
-
-29
-
-0.812.121.0
+auf Grund des Artikels 62 Absatz 4 der Satzung der Vereinten Nationen40
+eine Konferenz zur Prüfung des Änderungsvorschlages einzuberufen; oder
 
 b.
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 die Vertragsparteien anzufragen, ob sie die vorgeschlagene Änderung annehmen, und auch sie zu ersuchen, dem Rat ihre Bemerkungen zu diesem
 Vorschlag einzureichen.
@@ -1705,6 +1712,10 @@ Beitritt das Recht vorbehalten, in einem ihrer Gebiete vorübergehend folgendes 
 gestatten:
 a.
 
+40
+
+30
+
 die Verwendung von Opium zu quasimedizinischen Zwecken;
 
 b.
@@ -1720,16 +1731,19 @@ d.
 die Verwendung von Cannabis, des Cannabisharzes, der Cannabisextrakte
 und Cannabistinkturen zu nichtmedizinischen Zwecken; und
 
+SR 0.120
+
+Betäubungsmittel – Einheits-Übereinkommen
+
 e.
+
+0.812.121.0
 
 die Gewinnung, die Herstellung von unter den Buchstaben a–d bezeichneten
 Betäubungsmitteln und den Handel damit zu den unter den betreffenden
 Buchstaben genannten Zwecken.
 
 2) Für Vorbehalte nach Absatz 1 gelten folgende Einschränkungen:
-
-30
-
 a.
 
 die in Absatz 1 erwähnten Tätigkeiten dürfen nur insofern gestattet werden,
@@ -1747,10 +1761,6 @@ c.
 
 das Opiumrauchen darf nur Personen gestattet werden, die vor dem 1. Januar
 1964 zu diesem Zwecke bei den zuständigen Behörden registriert waren;
-
-Betäubungsmittel – Einheits-Übereinkommen
-
-0.812.121.0
 
 d.
 
@@ -1789,11 +1799,20 @@ ein Vorbehalt angebracht wurde, einreichen.
 Unterlässt es eine Vertragspartei, die einen Vorbehalt nach Absatz 1 angebracht hat,
 i) den in Absatz 3 Buchstabe a bezeichneten Bericht innert sechs Monaten
 nach Ablauf des Jahres, auf das sich die Auskünfte beziehen, einzureichen;
-ii) die in Absatz 3 Buchstabe b bezeichneten Schätzungen innert drei Monaten nach dem hierfür vom Organ gemäss Artikel 12 Absatz 1 festgesetzten Zeitpunkt einzureichen;
+
+31
+
+0.812.121.0
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+ii)
+
+die in Absatz 3 Buchstabe b bezeichneten Schätzungen innert drei Monaten nach dem hierfür vom Organ gemäss Artikel 12 Absatz 1 festgesetzten Zeitpunkt einzureichen;
 iii) die in Absatz 3 Buchstabe b bezeichneten Statistiken innert drei Monaten nach dem in Artikel 20 Absatz 2 vorgesehenen Zeitpunkt einzureichen;
+
 so notifiziert je nachdem das Organ oder der Generalsekretär der betreffenden Vertragspartei ihren Verzug und ersucht sie, die Auskünfte innert drei
 Monaten nach Eingang dieser Notifikation einzureichen.
-
 b.
 
 Falls die Vertragspartei innert der oben angegebenen Frist dem Ersuchen des
@@ -1802,14 +1821,7 @@ Absatz 1 angebrachte, entsprechende Vorbehalt nicht mehr rechtswirksam.
 
 5) Ein Staat, der Vorbehalte angebracht hat, kann diese jederzeit als Ganzes oder
 teilweise durch schriftliche Notifikation zurückziehen.
-
-31
-
-0.812.121.0
-
 Art. 50
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Andere Vorbehalte
 
@@ -1830,6 +1842,9 @@ Art. 51
 Notifikationen
 
 Der Generalsekretär notifiziert allen in Absatz 1 von Artikel 40 erwähnten Staaten:
+
+32
+
 a.
 
 die Unterzeichnungen, Ratifikationen und Beitritte gemäss Artikel 40;
@@ -1838,6 +1853,10 @@ b.
 
 den Tag, an dem das vorliegende Übereinkommen gemäss Artikel 41 in
 Kraft tritt;
+
+Betäubungsmittel – Einheits-Übereinkommen
+
+0.812.121.0
 
 c.
 
@@ -1853,16 +1872,10 @@ in einem Exemplar, das in den Archiven der Organisation der Vereinten Nationen
 hinterlegt wird und wovon beglaubigte Abschriften allen Mitgliedstaaten der Organisation der Vereinten Nationen und den andern in Absatz 1 von Artikel 40 bezeichneten Staaten übermittelt werden.
 (Es folgen die Unterschriften)
 
-32
-
-Betäubungsmittel – Einheits-Übereinkommen
-
-0.812.121.0
-
 Tabellen
 Die im Übereinkommen erwähnten Tabellen I–IV können von der internationalen
 Betäubungsmittelkommission geändert und ergänzt werden. Der im Zeitpunkt des
-Inkrafttretens der Übereinkunft für die Schweiz geltende Text der Tabellen I–III findet sich in der Verfügung des Eidgenössischen Gesundheitsamtes vom 1. Juli 197040
+Inkrafttretens der Übereinkunft für die Schweiz geltende Text der Tabellen I–III findet sich in der Verfügung des Eidgenössischen Gesundheitsamtes vom 1. Juli 197041
 über die Betäubungsmittel und anderen Stoffe und Präparate, die der Kontrolle des
 Bundesgesetzes über die Betäubungsmittel unterstellt sind, derjenige der Tabelle IV
 lautete wie folgt:
@@ -1873,7 +1886,7 @@ Heroin (Diacetylmorphin)
 Ketobemidon (1-Methyl-4-(3’-hydroxyphenyl)-4-propionyl-piperidin)
 Die Salze der in dieser Tabelle aufgeführten Betäubungsmittel in allen Fällen, in denen diese Salze vorkommen können.
 
-40
+41
 
 [AS 1970 778 1613, 1971 1789. AS 1975 1229 Art. 6]
 
@@ -1883,7 +1896,7 @@ Die Salze der in dieser Tabelle aufgeführten Betäubungsmittel in allen Fällen
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich des Übereinkommens am 18. Dezember 2001
+Geltungsbereich des Übereinkommens am 15. März 2004
 Vertragsstaaten
 
 Ratifikation
@@ -1892,14 +1905,14 @@ Nachfolgeerklärung (N)
 
 Afghanistan
 19. März
+Ägypten
 20. Juli
-Ägypten*
-7. April
 Algerien*
+7. April
 Antigua und Barbuda
 5. April
-10. Oktober
 Argentinien*
+10. Oktober
 Aserbaidschan
 11. Januar
 Äthiopien
@@ -1919,20 +1932,16 @@ Weihnachts-Insel
 1. Dezember
 Bahamas
 13. August
-7. Februar
-Bahrain*
-25. April
 Bangladesch*
+25. April
 Barbados
 21. Juni
-20. Februar
 Belarus*
+20. Februar
 Belgien
 17. Oktober
 Benin
 27. April
-Bolivien
-23. September
 Botswana
 27. Dezember
 Brasilien
@@ -1943,17 +1952,16 @@ Bulgarien
 25. Oktober
 Burkina Faso
 16. September
-Burundi
-18. Februar
 Chile
 7. Februar
-China*
-Hongkong
-6. Juni
-Macau
-19. Oktober
 China (Taiwan)
 12. Mai
+China*
+23. August
+Hongkonga
+6. Juni
+19. Oktober
+Macaub
 Costa Rica
 7. Mai
 Côte d’Ivoire
@@ -1968,6 +1976,12 @@ Dominikanische Republik
 26. September
 Dschibuti
 22. Februar
+Ecuador
+14. Januar
+El Salvador
+26. Februar
+Eritrea
+30. Januar
 34
 
 In-Kraft-Treten
@@ -1977,7 +1991,7 @@ In-Kraft-Treten
 1965 B
 1993 B
 1963
-1999
+1999 B
 1965 B
 1967
 1967 B
@@ -2017,60 +2031,21 @@ In-Kraft-Treten
 1967 B
 1967 B
 1975 N
-1990 B
 1975 B
 1976 N
 1964
 1969
 1962
-1976 B
 1984 B
 1964
 1987 B
 1968
 1969 B
-1993 B
 1968
-
-31. Dezember
-31. Dezember
-10. Juli
-9. März
-25. Mai
-30. November
-13. Dezember
-16. November
-13. Dezember
-23. Oktober
-26. Januar
-13. Dezember
-25. Dezember
-24. November
-16. Oktober
-20. März
-8. März
-
-1967
-1967
-1973
-1990
-1975
-1966
-1964
 1969
-1964
-1976
 1985
-1964
-1987
-1968
-1969
-1993
-1968
-
 1997
 1999
-1969
 1970
 1962 B
 1964
@@ -2078,10 +2053,28 @@ In-Kraft-Treten
 1993 B
 1972 B
 2001 B
+1964 B
+1998
+2002 B
 
+31. Dezember
+31. Dezember
+10. Juli
+25. Mai
+30. November
+13. Dezember
+16. November
+13. Dezember
+26. Januar
+13. Dezember
+25. Dezember
+24. November
+16. Oktober
+8. März
+11. Juni
+22. September
 1. Juli
 20. Dezember
-11. Juni
 6. Juni
 13. Dezember
 13. Dezember
@@ -2089,10 +2082,28 @@ In-Kraft-Treten
 24. Oktober
 26. Oktober
 24. März
+13. Dezember
+28. März
+1. März
 
+1967
+1967
+1973
+1975
+1966
+1964
+1969
+1964
+1985
+1964
+1987
+1968
+1969
+1968
+1969
+1985
 1997
 1999
-1969
 1970
 1964
 1964
@@ -2100,6 +2111,9 @@ In-Kraft-Treten
 1993
 1972
 2001
+1964
+1998
+2002
 
 0.812.121.0
 
@@ -2113,8 +2127,6 @@ Nachfolgeerklärung (N)
 
 In-Kraft-Treten
 
-Ecuador
-El Salvador
 Fidschi
 Finnland
 Frankreich*
@@ -2127,6 +2139,7 @@ Griechenland
 Guatemala
 Guinea
 Guinea-Bissau
+Guyana
 Haiti
 Honduras
 Indien*
@@ -2140,15 +2153,13 @@ Italien
 Jamaika
 Japan
 Jordanien
-Jugoslawien
 Kamerun
 Kanada
-Kapverden
 Kasachstan
 Kenia
 Kirgisistan
 Kolumbien
-Kongo (Kinshasa)
+Kongo (Brazzaville)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -2157,27 +2168,22 @@ Laos
 Lesotho
 Lettland
 Libanon
+Liberia
+Libyen
+Liechtenstein*
 
-14. Januar
-26. Februar
 1. November
 6. Juli
 19. Februar
 
-1964 B
-1998
 1971 N
 1965
 1969 B
 
-13. Dezember
-28. März
 10. Oktober
 5. August
 21. März
 
-1964
-1998
 1970
 1965
 1969
@@ -2190,6 +2196,7 @@ Libanon
 1. Dezember
 7. Oktober
 27. Oktober
+15. Juli
 29. Januar
 16. April
 13. Dezember
@@ -2203,15 +2210,13 @@ Libanon
 29. April
 13. Juli
 15. November
-12. März
 15. Januar
 11. Oktober
-24. Mai
 29. April
 13. November
 7. Oktober
 3. März
-19. November
+3. März
 13. Februar
 26. Juli
 30. August
@@ -2220,6 +2225,9 @@ Libanon
 4. November
 16. Juli
 23. April
+13. April
+27. September
+31. Oktober
 
 1969 B
 1968 B
@@ -2229,6 +2237,7 @@ Libanon
 1967
 1968 B
 1995 B
+2002 B
 1973
 1973 B
 1964
@@ -2242,15 +2251,13 @@ Libanon
 1964 B
 1964
 1962
-2001 N
 1962 B
 1961
-1990 B
 1997 B
 1964 B
 1994 B
 1975 B
-1973
+2004
 1962
 1993 N
 1962 B
@@ -2259,6 +2266,9 @@ Libanon
 1974 N
 1993 B
 1965
+1987
+1978 B
+1979
 
 21. März
 30. März
@@ -2268,6 +2278,7 @@ Libanon
 31. Dezember
 6. November
 26. November
+14. August
 28. Februar
 16. Mai
 12. Januar
@@ -2281,15 +2292,13 @@ Libanon
 13. Dezember
 13. Dezember
 13. Dezember
-27. April
 13. Dezember
 13. Dezember
-23. Juni
 29. Mai
 13. Dezember
 6. November
 2. April
-19. Dezember
+2. April
 13. Dezember
 8. Oktober
 13. Dezember
@@ -2298,6 +2307,9 @@ Libanon
 4. Oktober
 15. August
 23. Mai
+13. Mai
+27. Oktober
+30. November
 
 1969
 1968
@@ -2307,6 +2319,7 @@ Libanon
 1967
 1968
 1995
+2002
 1973
 1973
 1965
@@ -2320,15 +2333,13 @@ Libanon
 1964
 1964
 1964
-1992
 1964
 1964
-1990
 1997
 1964
 1994
 1975
-1973
+2004
 1964
 1991
 1964
@@ -2337,7 +2348,9 @@ Libanon
 1966
 1993
 1965
-
+1987
+1978
+1979
 35
 
 0.812.121.0
@@ -2350,36 +2363,30 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Liberia
-Libyen
-Liechtenstein*
 Litauen
 Luxemburg
 Madagaskar
 Malawi
 Malaysia
 Mali
-Malta
 Marokko
 Marshallinseln
-Mauretanien
 Mauritius
 Mazedonien
 Mexiko
 Mikronesien
-Moldova
+Moldau
 Monaco
 Mongolei
 Mosambik
 Myanmar*
-Nepal*
 Neuseeland
 Cook-Inseln
 Niue
 Tokelau
 Nicaragua
 Niederlande*
-Aruba
+Arubac
 Niederländische Antillen
 Niger
 Nigeria
@@ -2394,20 +2401,21 @@ Peru
 Philippinen
 Polen*
 Portugal
+Rumänien*
+Russland*
+Salomon-Inseln
+Sambia
+San Marino
+Sao Tome und Principe
 
-13. April
-27. September
-31. Oktober
 28. Februar
 27. Oktober
 20. Juni
 8. Juni
 11. Juli
 15. Dezember
-22. Februar
 4. Dezember
 9. August
-24. Oktober
 18. Juli
 13. Oktober
 18. April
@@ -2417,7 +2425,6 @@ Portugal
 6. Mai
 8. Juni
 29. Juli
-29. Juni
 26. März
 26. März
 26. März
@@ -2439,24 +2446,25 @@ Portugal
 2. Oktober
 16. März
 30. Dezember
+14. Januar
+20. Februar
+17. März
+12. August
+10. Oktober
+20. Juni
 
 36
 
 In-Kraft-Treten
 
-1987
-1978 B
-1979
 1994 B
 1972
 1974
 1965 B
 1967 B
 1964 B
-1990 B
 1961 B
 1991 B
-1989 B
 1969 N
 1993 B
 1967
@@ -2466,7 +2474,6 @@ In-Kraft-Treten
 1991 B
 1998 B
 1963
-1987 B
 1963
 1963 B
 1963 B
@@ -2488,20 +2495,21 @@ In-Kraft-Treten
 1967
 1966
 1971
+1974 B
+1964
+1982 N
+1965 B
+2000 B
+1996 B
 
-13. Mai
-27. Oktober
-30. November
 30. März
 26. November
 20. Juli
 8. Juli
 10. August
 14. Januar
-24. März
 13. Dezember
 8. September
-23. November
 12. März
 12. November
 18. Mai
@@ -2511,7 +2519,6 @@ In-Kraft-Treten
 5. Juni
 8. Juli
 13. Dezember
-29. Juli
 13. Dezember
 13. Dezember
 13. Dezember
@@ -2533,20 +2540,21 @@ In-Kraft-Treten
 1. November
 15. April
 29. Januar
+13. Februar
+13. Dezember
+7. Juli
+11. September
+9. November
+20. Juli
 
-1987
-1978
-1979
 1994
 1972
 1974
 1965
 1967
 1965
-1990
 1964
 1991
-1989
 1968
 1993
 1967
@@ -2556,7 +2564,6 @@ In-Kraft-Treten
 1991
 1998
 1964
-1987
 1964
 1964
 1964
@@ -2578,6 +2585,12 @@ In-Kraft-Treten
 1967
 1966
 1972
+1974
+1964
+1978
+1965
+2000
+1996
 
 0.812.121.0
 
@@ -2589,51 +2602,37 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Rumänien*
-14. Januar
-20. Februar
-Russland*
-Salomon-Inseln
-17. März
-Sambia
-12. August
-San Marino
-10. Oktober
-Sao Tome und Principe
-20. Juni
 Saudi-Arabien
 21. April
 Schweden
 18. Dezember
-23. Januar
 Schweiz*
+23. Januar
 Senegal
 24. Januar
+Serbien und Montenegro
+12. März
 Seychellen
 27. Februar
-Sierra Leone
-6. Juni
 Simbabwe
 1. Dezember
 Singapur
 15. März
-28. Mai
 Slowakei*
-Slowenien
-6. Juli
+28. Mai
 Somalia
 9. Juni
 Spanien
 1. März
-11. Juli
 Sri Lanka*
+11. Juli
 St. Kitts und Nevis
 9. Mai
 St. Lucia
 5. Juli
 St. Vincent und die Grenadinen 3. Dezember
-16. November
 Südafrika*
+16. November
 Sudan
 24. April
 Suriname
@@ -2650,8 +2649,8 @@ Trinidad und Tobago
 22. Juni
 Tschad
 29. Januar
-30. Dezember
 Tschechische Republik*
+30. Dezember
 Tunesien
 8. September
 Türkei
@@ -2660,45 +2659,49 @@ Turkmenistan
 21. Februar
 Uganda
 15. April
-15. April
 Ukraine*
+15. April
 24. April
 Ungarn*
-Uruguay
-31. Oktober
-Usbekistan
-24. August
 Vatikanstadt
 1. September
 Venezuela
 14. Februar
 Vereinigte Staaten
 25. Mai
+Alle Gebiete, deren internationale Beziehungen
+von den Vereinigten
+Staaten wahrgenommen
+werden
+25. Mai
+Vereinigtes Königreich
+2. September
+Anguilla
+26. Januar
+Bermudas
+26. Januar
+Britische Jungferninseln
+26. Januar
+Britisch-Guayana
+26. Januar
 
 In-Kraft-Treten
 
-1974 B
-1964
-1982 N
-1965 B
-2000 B
-1996 B
 1973 B
 1964
 1970
 1964 B
+2001 N
 1992 B
-1994 B
 1998 N
 1973 B
 1993 N
-1992 N
 1988 B
 1966
 1963 B
 1994 B
 1991 N
-2001
+2001 N
 1971 B
 1974 B
 1990 N
@@ -2715,28 +2718,19 @@ In-Kraft-Treten
 1988 B
 1964
 1964
-1975 B
-1995 B
 1970
 1969
 1967 B
 
-13. Februar
-13. Dezember
-7. Juli
-11. September
-9. November
-20. Juli
 21. Mai
 17. Januar
 22. Februar
 13. Dezember
+27. April
 28. März
-6. Juli
 18. April
 14. April
 1. Januar
-25. Juni
 9. Juli
 31. März
 13. Dezember
@@ -2759,28 +2753,19 @@ In-Kraft-Treten
 15. Mai
 13. Dezember
 13. Dezember
-30. November
-23. September
 1. Oktober
 16. März
 24. Juni
 
-1974
-1964
-1978
-1965
-2000
-1996
 1973
 1965
 1970
 1964
 1992
-1994
+1992
 1980
 1973
 1993
-1991
 1988
 1966
 1964
@@ -2803,12 +2788,30 @@ In-Kraft-Treten
 1988
 1964
 1964
-1975
-1995
 1970
 1969
 1967
 
+1967 B
+1964
+1965 B
+1965 B
+1965 B
+1965 B
+
+24. Juni
+13. Dezember
+26. Januar
+26. Januar
+26. Januar
+26. Januar
+
+1967
+1964
+1965
+1965
+1965
+1965
 37
 
 0.812.121.0
@@ -2817,15 +2820,11 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Vertragsstaaten
 
-Alle Gebiete, deren internationale Beziehungen von
-den Vereinigten Staaten
-wahrgenommen werden
-Vereinigtes Königreich
-Anguilla
-Bermudas
-Britisch-Guayana
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
 Britisch-Honduras
-Britische Jungferninseln
 Falklandinseln
 Gibraltar
 Gilbert- und Ellice-Inseln
@@ -2836,18 +2835,7 @@ Montserrat
 St. Helena
 Turks- und Caicosinseln
 Zypern
-*
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-25. Mai
-2. September
-26. Januar
-26. Januar
-26. Januar
-26. Januar
 26. Januar
 26. Januar
 26. Januar
@@ -2860,14 +2848,16 @@ Nachfolgeerklärung (N)
 26. Januar
 30. Januar
 
+*
+
+a
+
+b
+
+c
+
 In-Kraft-Treten
 
-1967 B
-1964
-1965 B
-1965 B
-1965 B
-1965 B
 1965 B
 1965 B
 1965 B
@@ -2880,12 +2870,6 @@ In-Kraft-Treten
 1965 B
 1969 B
 
-24. Juni
-13. Dezember
-26. Januar
-26. Januar
-26. Januar
-26. Januar
 26. Januar
 26. Januar
 26. Januar
@@ -2898,12 +2882,6 @@ In-Kraft-Treten
 26. Januar
 1. März
 
-1967
-1964
-1965
-1965
-1965
-1965
 1965
 1965
 1965
@@ -2917,232 +2895,33 @@ In-Kraft-Treten
 1969
 
 Vorbehalte und Erklärungen siehe hiernach.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org eingesehen werden oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden
+Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
+des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet
+Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Bis zum 19. Dez. 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung
+Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere
+Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen
+Erklärung vom 19. Okt. 1999 ist das Übereinkommen seit dem 20. Dez. 1999 auch in der
+SAR Macau anwendbar.
+Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
+betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
+der Niederlande.
 
 Vorbehalte und Erklärungen
-Ägypten
-Es versteht sich, dass die Ratifikation dieses Übereinkommens durch die Vereinigte
-Arabische Republik in keiner Weise eine Anerkennung Israels bedeutet. Im übrigen
-entsteht zwischen der Vereinigten Arabischen Republik und Israel keinerlei staatsvertragliche Beziehung.
-Algerien
-Die Algerische Demokratische Volksrepublik betrachtet sich durch die Bestimmungen von Artikel 48 Absatz 2 nicht als gebunden, welche die obligatorische Unterbreitung jeder Streitigkeit an den Internationalen Gerichtshof vorsehen.
-Die Algerische Demokratische Volksrepublik erklärt, dass in jedem Fall die Zustimmung aller betroffenen Parteien nötig ist, damit eine Streitigkeit dem Internationalen Gerichtshof unterbreitet werde.
+Schweiz
+Die Schweiz belässt Artikel 9 des am 26. Juni 19367 in Genf unterzeichneten
+Abkommens zur Unterdrückung des unerlaubten Verkehrs mit Betäubungsmitteln
+weiterhin in Kraft.
+
+7
 
 38
 
-Betäubungsmittel – Einheits-Übereinkommen
-
-0.812.121.0
-
-Argentinien
-Vorbehalt zu Artikel 48 Absatz 2: Die Argentinische Republik anerkennt die obligatorische Gerichtsbarkeit des Internationalen Gerichtshofes nicht.
-Bahrain
-Bahrain hat einen Vorbehalt zu Artikel 48 Absatz 2 angebracht.
-Bangladesch
-Der Beitritt der Regierung von Bangladesch erfolgt unter den in Artikel 49 Absatz 1
-Buchstaben a, d und e aufgeführten Vorbehalten, nach denen sich die Regierung von
-Bangladesch das Recht vorbehalten kann, in ihrem Gebiete vorübergehend folgendes zu gestatten:
-a.
-
-die Verwendung von Opium zu quasi-medizinischen Zwecken;
-
-d.
-
-die Verwendung von Cannabis, des Cannabisharzes, der Cannabisextrakte
-und Cannabistinkturen zu nichtmedizinischen Zwecken und
-
-e.
-
-die Gewinnung, die Herstellung und der Handel der unter den Buchstaben a
-und d bezeichneten Betäubungsmittel zu den nach den betreffenden Buchstaben genannten Zwecken.
-
-Belarus
-Belarus betrachtet sich nicht als gebunden durch die Bestimmungen des Artikels 12
-Absatz 2 und 3, des Artikels 13 Absatz 2, des Artikels 14 Absatz 1 und 2 und des
-Artikels 31 Absatz 1 Buchstabe b, soweit sie sich auf die Staaten beziehen, denen
-die Möglichkeit vorenthalten wird, nach Artikel 40 Vertragsstaaten zu werden.
-China
-Gleicher Vorbehalt wie Bahrain.
-Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
-bildet Hongkong eine besondere Verwaltungsregion (SAR). Der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
-seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet
-Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 19. Oktober 1999 ist das Übereinkommen
-seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-Frankreich
-Die Regierung der Französischen Republik erklärt den Beitritt, indem sie sich durch
-Artikel 44 Absatz 2 in fine gebotene Möglichkeit vorbehält, Artikel 9 des am 26. Ju-
-
-39
-
-0.812.121.0
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-ni 193641 in Genf unterzeichneten Abkommens zur Unterdrückung des unerlaubten
-Verkehrs mit Betäubungsmitteln weiterhin in Kraft zu belassen.
-Indien
-Unter den in Artikel 49 Absatz 1 Buchstaben a, b, d und e aufgeführten Vorbehalten, nach denen sich die indische Regierung das Recht vorbehalten kann, in einem
-ihrer Gebiete vorübergehend folgendes zu gestatten:
-a.
-
-die Verwendung von Opium zu quasi-medizinischen Zwecken;
-
-b.
-
-die Verwendung von Rauchopium;
-
-d.
-
-die Verwendung von Cannabis, des Cannabisharzes, der Cannabisextrakte
-und Cannabistinkturen zu nichtmedizinischen Zwecken; und
-
-e.
-
-die Gewinnung, die Herstellung von unter den Buchstaben a–d bezeichneten
-Betäubungsmitteln und den Handel damit zu den unter den betreffenden
-Buchstaben genannten Zwecken.
-
-Da die indische Regierung die Behörden Nationalchinas nicht als rechtmässige Regierung Chinas anerkennt, kann sie die Unterzeichnung des genannten Übereinkommens durch den Vertreter Nationalchinas nicht als rechtsgültige Unterzeichnung
-im Namen Chinas betrachten.
-Indonesien
-Die indonesische Regierung betrachtet sich nicht an die Bestimmung des Artikels 48
-Absatz 2 gebunden, welche die obligatorische Unterbreitung jeder Streitigkeit an
-den Internationalen Gerichtshof vorsieht, die nicht entsprechend den Bestimmungen
-von Absatz 1 beigelegt werden kann. Die indonesische Regierung ist der Ansicht,
-dass die Zustimmung aller beteiligten Parteien erforderlich ist, damit eine Streitigkeit dem Internationalen Gerichtshof unterbreitet werden kann.
-Liechtenstein
-Das Fürstentum Liechtenstein belässt Artikel 9 des am 26. Juni 193642 in Genf unterzeichneten Abkommens zur Unterdrückung des unerlaubten Verkehrs mit Betäubungsmitteln weiterhin in Kraft.
-Myanmar
-Ich unterzeichne dieses Einheits-Übereinkommen, wobei zu verstehen ist, dass der
-Staat Schan ermächtigt ist, sich das Recht vorzubehalten:
-
-41
-42
-
-40
-
-1.
-
-den Rauschgiftsüchtigen des Staates Schan zu gestatten, Opium während
-einer Übergangsperiode von zwanzig Jahren vom Zeitpunkt des Inkrafttretens dieses Übereinkommens an zu rauchen;
-
-2.
-
-zu diesem Zweck Opium zu gewinnen und herzustellen;
-
 SR 0.812.121.6
-SR 0.812.121.6
-
-Betäubungsmittel – Einheits-Übereinkommen
-
-3.
-
-0.812.121.0
-
-die Liste der Opiumraucher des Staates Schan vorzulegen, nachdem die von
-diesem Staat zu erstellende Liste per 31. Dezember 1963 abgeschlossen sein
-wird.
-
-Nepal
-Die Regierung Nepals behält sich nach Artikel 49 Absatz 1 des Übereinkommens
-das Recht vor, in ihrem Hoheitsgebiet vorübergehend folgendes zu gestatten:
-i)
-
-die Verwendung von Opium zu quasi-medizinischen Zwecken,
-
-ii)
-
-die Verwendung von Cannabis, Cannabisharz sowie Cannabisauszügen und
--tinkturen zu nichtmedizinischen Zwecken,
-
-iii) die Gewinnung und Herstellung der unter den Ziffern i und ii bezeichneten
-Suchtstoffe und den Handel damit.
-Niederlande
-Unter Berücksichtigung der Gleichheit, die vom Standpunkt des öffentlichen Rechts
-aus zwischen den Niederlanden und den Niederländischen Antillen besteht, verliert
-der in Artikel 42 dieses Übereinkommens genannte Ausdruck «ausserhalb des Mutterlandes» seinen ursprünglichen Sinn bezüglich den Niederländischen Antillen und
-wird als «nicht europäisch» bedeutend betrachtet.
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese
-Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb
-des Königreichs der Niederlande.
-Österreich
-Die Republik Österreich legt den Artikel 36 Absatz 1 wie folgt aus: Die in dieser
-Bestimmung enthaltene Verpflichtung kann auch durch Verwaltungsreglemente erfüllt werden, wenn diese eine angemessene Sanktion für die darin erwähnten Übertretungen vorsehen.
-Pakistan
-Die Regierung der Islamischen Republik Pakistan wird in einem ihrer Gebiete vorübergehend folgendes gestatten:
-i.
-
-die Verwendung von Opium zu quasi-medizinischen Zwecken;
-
-ii.
-
-die Verwendung von Cannabis, des Cannabisharzes, der Cannabisextrakte
-und Cannabistinkturen zu nichtmedizinischen Zwecken;
-
-iii. die Gewinnung, die Herstellung von unter den vorerwähnten Ziffern i und ii
-bezeichneten Betäubungsmitteln und den Handel damit.
-Papua-Neuguinea
-Nach Artikel 50 Absatz 2 bringt die Regierung von Papua-Neuguinea einen Vorbehalt in bezug auf Artikel 48 Absatz 2 an, welcher die obligatorische Unterbreitung
-einer Streitigkeit an den Internationalen Gerichtshof vorsieht.
-
-41
-
-0.812.121.0
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Polen
-Gleicher Vorbehalt wie Belarus.
-Rumänien
-a)
-
-Die Sozialistische Republik Rumänien betrachtet sich nicht an die Bestimmungen des Artikels 48 Absatz 2 gebunden, denen zufolge die Streitigkeiten
-zwischen zwei oder mehreren Vertragsparteien über die Auslegung oder
-Anwendung des Übereinkommens, die nicht durch Verhandlungen oder auf
-andere Weise beigelegt worden sind, auf Begehren einer der Vertragsparteien dem Internationalen Gerichtshof zu unterbreiten sind.
-Die Sozialistische Republik Rumänien ist der Auffassung, dass solche Streitigkeiten dem Internationalen Gerichtshof nur mit Zustimmung aller beteiligten Parteien unterbreitet werden können.
-
-b)
-
-Gleicher Vorbehalt wie Belarus.
-
-Russland
-Gleicher Vorbehalt wie Belarus.
-Schweiz
-Die Schweiz belässt Artikel 9 des am 26. Juni 193643 in Genf unterzeichneten Abkommens zur Unterdrückung des unerlaubten Verkehrs mit Betäubungsmitteln weiterhin in Kraft.
-Slowakei
-Gleicher Vorbehalt wie Belarus.
-Sri Lanka
-Die Regierung Ceylons hat dem Generalsekretär mitgeteilt, dass bezüglich Artikel
-17 des Übereinkommens die bestehende Verwaltung beibehalten wird, um die Anwendung der Bestimmungen des Übereinkommens sicherzustellen, und dass dafür
-keine «besondere Verwaltungsstelle» geschaffen wird.
-Die Regierung Ceylons fügt bei, dass diese Erklärung nicht als Vorbehalt zu betrachten sei.
-Südafrika
-Die Beitrittsurkunde enthält folgenden Vorbehalt: . . . unter Berücksichtigung des
-Vorbehalts von Artikel 48 des Übereinkommens gestützt auf Artikel 50 Absatz 2.
-Tschechische Republik
-Gleicher Vorbehalt wie Belarus.
-
-43
-
-42
-
-SR. 0.812.121.6
-
-Betäubungsmittel – Einheits-Übereinkommen
-
-0.812.121.0
-
-Ukraine
-Gleicher Vorbehalt wie Belarus.
-Ungarn
-Gleicher Vorbehalt wie Belarus.
-
-43
-
-0.812.121.0
-
-44
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
