@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Legge federale del 21 marzo 1997 sull'aiuto agli investimenti nelle regioni montane (LIM)"
 short: "LIM"
 lang: "it"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20000201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20000201-it-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20020301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sull’aiuto agli investimenti nelle regioni montane
 901.1
 
 (LIM)
-del 21 marzo 1997 (Stato 1° febbraio 2000)
+del 21 marzo 1997 (Stato 5 marzo 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22quater e 31bis capoverso 3 lettera c
 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 28 febbraio 1996 2,
+visto il messaggio del Consiglio federale del 28 febbraio 19962,
 decreta:
 
 Sezione 1: Disposizioni generali
@@ -63,15 +63,6 @@ prende le regioni elencate nell’allegato.
 2 Il Consiglio federale può, su richiesta del Cantone, autorizzare lievi modifiche del
 
 campo d’applicazione territoriale.
-Art. 3
-
-Regioni
-
-1 Sono considerati regioni ai sensi della presente legge i gruppi di Comuni:
-
-a.
-
-strettamente legati fra loro dal punto di vista geografico ed economico; e
 
 RU 1997 2995
 1
@@ -83,14 +74,23 @@ FF 1996 II 976
 1
 
 901.1
-b.
+Art. 3
 
 Sviluppo economico
+
+Regioni
+
+1 Sono considerati regioni ai sensi della presente legge i gruppi di Comuni:
+
+a.
+
+strettamente legati fra loro dal punto di vista geografico ed economico; e
+
+b.
 
 che perseguono il fine di adempiere insieme parte dei loro compiti.
 
 2 I Cantoni e i Comuni possono modificare la composizione delle regioni elencate
-
 nell’allegato.
 
 Sezione 2: Aiuto agli investimenti
@@ -132,6 +132,9 @@ Progetti e programmi sussidiati
 
 L’aiuto agli investimenti può essere concesso per singoli progetti o per programmi
 di natura infrastrutturale che:
+
+2
+
 a.
 
 promuovono la regione quale luogo di attività economica e migliorano le
@@ -151,19 +154,16 @@ d.
 
 servono al mantenimento, al rinnovamento e al potenziamento delle infrastrutture di base e sono realizzati in Comuni o parti di regioni conformemente all’articolo 17 capoverso 2 lettera c.
 
+Aiuto agli investimenti nelle regioni montane - LF
+
 Art. 7
+
+901.1
 
 Condizioni e oneri particolari
 
 La concessione di mutui di aiuto agli investimenti può, nel singolo caso, essere subordinata a condizioni e oneri.
-
-2
-
-Aiuto agli investimenti nelle regioni montane - LF
-
 Art. 8
-
-901.1
 
 Fissazione e assegnazione dei mutui di aiuto agli investimenti
 
@@ -188,9 +188,9 @@ Art. 10
 
 Termine di rimborso
 
-1 I mutui di aiuto agli investimenti devono essere rimborsati al massimo dopo 30
+1 I mutui di aiuto agli investimenti devono essere rimborsati al massimo dopo 30 an-
 
-anni. Il Cantone può prorogare l’inizio della restituzione di cinque anni al massimo.
+ni. Il Cantone può prorogare l’inizio della restituzione di cinque anni al massimo.
 2 Per determinare il termine di rimborso si tiene conto della durata di vita degli im-
 
 pianti sussidiati o delle prescrizioni sugli ammortamenti previste dai modelli contabili vigenti per gli enti pubblici.
@@ -210,23 +210,23 @@ mutui di aiuto agli investimenti.
 2 Le perdite derivanti dai mutui di aiuto agli investimenti sono per metà a carico del
 
 Cantone che ha assegnato il mutuo al beneficiario.
-3 Per evitare casi di rigore, il Consiglio federale può ridurre la responsabilità del
-
-Cantone o rinunciare a farla valere.
 
 3
 4
 
 Termine rettificato dalla Commissione di redazione dell’AF (art. 33 LRC)
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 3
 
 901.1
-Art. 13
 
 Sviluppo economico
+
+3 Per evitare casi di rigore, il Consiglio federale può ridurre la responsabilità del
+
+Cantone o rinunciare a farla valere.
+Art. 13
 
 Modalità di pagamento
 
@@ -243,7 +243,6 @@ investimenti.
 
 del 3 ottobre 19916 concernente nuovi conferimenti al Fondo d’aiuto agli investimenti nelle regioni montane. Dopo la scadenza di questo decreto, i nuovi conferimenti possono essere operati, in funzione dei bisogni e tenendo conto della situazione finanziaria della Confederazione, attraverso il preventivo ordinario.
 3 I rimborsi dei mutui di aiuto agli investimenti, gli interessi percepiti, le garanzie a
-
 carico dei Cantoni secondo l’articolo 12 capoverso 2, nonché le prestazioni di garanzia di terzi vengono accreditati al fondo.
 
 Sezione 3:
@@ -268,17 +267,14 @@ programma di sviluppo.
 
 mente. Il programma di sviluppo può essere elaborato assieme al piano direttore
 quale parte integrante di una pianificazione globale. I Cantoni disciplinano i particolari.
-4 Gli enti regionali per lo sviluppo prendono provvedimenti che consentano di sor-
-
-vegliare la realizzazione del programma di sviluppo.
-
+4 Gli enti regionali per lo sviluppo prendono provvedimenti che consentano di sorvegliare la realizzazione del programma di sviluppo.
 5
 
 6
 
 4
 
-Oggi: «Segretariato di Stato dell’economia (Seco)» (art. 5 dell’Odel 14 giu. 1999
+Oggi: «Segretariato di Stato dell’economia (Seco)» (art. 5 dell’O del 14 giu. 1999
 sull’organizzazione del Dipartimento federale dell’economia, RS 172.216.1,
 RU 2000 187 art. 9).
 FF 1991 IV 196
@@ -353,9 +349,8 @@ Determinazione e versamento
 1 I contributi di cui all’articolo 18 capoverso 1 lettere a a c sono determinati e ero-
 
 gati dai Cantoni.
-2 I contributi di cui all’articolo 18 capoverso 1 lettere d ed e sono determinati e ero-
+2 I contributi di cui all’articolo 18 capoverso 1 lettere d ed e sono determinati e erogati dall’Ufficio federale.
 
-gati dall’Ufficio federale.
 Art. 20
 
 Partecipazione dei Cantoni
@@ -375,10 +370,8 @@ Finanziamento
 
 tivo ordinario.
 2 In base ai crediti concessi iscritti a bilancio, l’Ufficio federale fissa annualmente i
-
 limiti entro i quali i Cantoni possono assegnare e erogare i contributi di cui all’articolo 18 capoverso 1 lettere a a c.
 3 Il Consiglio federale definisce la procedura e i criteri volti alla determinazione dei
-
 limiti cantonali di credito.
 4 Ogni quattro anni i Cantoni sono tenuti a giustificare l’impiego dei crediti.
 
@@ -400,16 +393,13 @@ Vigilanza della Confederazione
 1 La Confederazione vigila sull’applicazione della presente legge.
 2 Coordina le misure di politica regionale.
 3 Provvede ad armonizzare gli obiettivi delle diverse politiche settoriali con quelli
-
 della politica regionale.
 4 Provvede a valutare le misure previste dalla presente legge e ne informa le Camere
-
 federali.
 
 Sezione 5: Rimedi giuridici
 Art. 24
-Le decisioni dell’Ufficio federale, nonché le decisioni cantonali di ultima istanza
-sono impugnabili presso la Commissione di ricorso del Dipartimento federale
+Le decisioni dell’Ufficio federale, nonché le decisioni cantonali di ultima istanza sono impugnabili presso la Commissione di ricorso del Dipartimento federale
 dell’economia.
 
 6
@@ -481,19 +471,20 @@ Obersimmental-Saanenland
 Comuni: Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
 Kiesental
 Comuni: Aeschlen, Arni (BE), Biglen, Bleiken bei Oberdiessbach, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberbünigen, Oberthal, Schlosswil, Walkringen, Zäziwil.
-Schwarzwasser
-Comuni: Albligen, Englisberg, Guggisberg, Niedermuhlern, Oberbalm, Riggisberg, Rüeggisberg, Rüschegg, Rüti bei Riggisberg, Wahlern, Zimmerwald.
+
 9
 
 8
 
-Aggiornato giusta il n. I dell'O del 13 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000
-179).
+Aggiornato giusta il n. I dell’O del 13 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000
+179) e il n. I dell’O del 9 gen. 2002, in vigore dal 1° mar. 2002 (RU 2002 290).
 
 Aiuto agli investimenti nelle regioni montane - LF
 
 901.1
 
+Schwarzwasser
+Comuni: Albligen, Englisberg, Guggisberg, Niedermuhlern, Oberbalm, Riggisberg, Rüeggisberg, Rüschegg, Rüti bei Riggisberg, Wahlern, Zimmerwald.
 Trachselwald
 Comuni: Affoltern im Emmental, Auswil, Dürrenroth, Eriswil, Gondiswil, Hasle bei Burgdorf,
 Heimiswil, Huttwil, Lützelflüh, Oeschenbach, Rohrbachgraben, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE), Wynigen, Wyssachen.
@@ -524,12 +515,6 @@ Comuni: Albeuve, Avry-devant-Pont, Botterens, Broc, Bulle, Cerniat (FR), Charmey
 Gumefens, Hauteville, Jaun, La Roche, La Tour-de-Trême, Le Bry, Le Pâquier (FR), Lessoc,
 Marsens, Maules, Montbovon, Morlon, Neirivue, Pont-la-Ville, Riaz, Romanens, RueyresTreyfayes, Sâles (Gruyère), Sorens, Vaulruz, Villarbeney, Villars-sous-Mont, Villarvolard,
 Vuadens, Vuippens.
-Glâne-Veveyse
-Comuni: Attalens, Auboranges, Berlens, Besencens, Billens, Bionnens, Bossonnens, Bouloz,
-Chapelle (Glâne), Châtel-St-Denis, Chavannes-les-Forts, Ecublens (FR), Esmonts, Estévenens,
-Fiaugères, Gillarens, Granges (Veveyse), Grangettes, Grattavache, Hennens, La Joux (FR), La
-Magne, La Neirigue, Le Châtelard, Le Crêt, Les Ecasseys, Lieffrens, Lussy (FR), Massonnens,
-Mézières (FR), Montet (Glâne), Mossel, Pont (Veveyse), Porsel, Prez-vers-Siviriez, Progens,
 
 9
 
@@ -537,8 +522,14 @@ Mézières (FR), Montet (Glâne), Mossel, Pont (Veveyse), Porsel, Prez-vers-Sivi
 
 Sviluppo economico
 
+Glâne-Veveyse
+Comuni: Attalens, Auboranges, Berlens, Besencens, Billens, Bionnens, Bossonnens, Bouloz,
+Chapelle (Glâne), Châtel-St-Denis, Chavannes-les-Forts, Ecublens (FR), Esmonts, Estévenens,
+Fiaugères, Gillarens, Granges (Veveyse), Grangettes, Grattavache, Hennens, La Joux (FR), La
+Magne, La Neirigue, Le Châtelard, Le Crêt, Les Ecasseys, Lieffrens, Lussy (FR), Massonnens,
+Mézières (FR), Montet (Glâne), Mossel, Pont (Veveyse), Porsel, Prez-vers-Siviriez, Progens,
 Promasens, Remaufens, Romont, Rue, Semsales, Siviriez, Sommentier, St-Martin (FR), Ursy,
-Vauderens, Villaraboud, Villargiroud, Villariaz, Villarsiviriaux, Vuarmarens, Vuisternens-devant-Romont.
+Vauderens, Villaraboud, Villariaz, Villorsonnens, Vuarmarens, Vuisternens-devant-Romont.
 Haute-Sarine
 Comuni: Arconciel, Bonnefontaine, Ependes (FR), Essert (FR), Estavayer-le-Gibloux, Farvagny, Ferpicloz, Montévraz, Oberried (FR), Praroman, Rossens (FR), Rueyres-St-Laurent, Senèdes, Treyvaux, Villarlod, Villarsel-le-Gibloux, Vuisternens-en-Ogoz, Zénauva.
 Thal
@@ -567,12 +558,6 @@ Comuni: Almens, Andeer, Ausserferrera, Avers, Casti-Wergenstein, Cazis, Clugin, 
 Feldis/Veulden, Flerden, Fürstenau, Hinterrhein, Innerferrera, Lohn (GR), Masein, Mathon,
 Medels im Rheinwald, Mutten, Nufenen, Paspels, Patzen-Fardün, Pignia, Portein, Pratval,
 Präz, Rodels, Rongellen, Rothenbrunnen, Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers, Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
-Prättigau
-Comuni: Conters im Prättigau, Fanas, Fideris, Furna, Grüsch, Jenaz, Klosters-Serneus, Küblis,
-Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina, Valzeina.
-Schanfigg
-Comuni: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist, Praden,
-St. Peter, Tschiertschen.
 
 10
 
@@ -580,6 +565,12 @@ Aiuto agli investimenti nelle regioni montane - LF
 
 901.1
 
+Prättigau
+Comuni: Conters im Prättigau, Fanas, Fideris, Furna, Grüsch, Jenaz, Klosters-Serneus, Küblis,
+Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina, Valzeina.
+Schanfigg
+Comuni: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist, Praden,
+St. Peter, Tschiertschen.
 Mittelbünden
 Comuni: Alvaneu, Alvaschein, Bergün/Bravuogn, Bivio, Brienz/Brinzauls, Churwalden, Cunter, Filisur, Lantsch/Lenz, Malix, Marmorera, Mon, Mulegns, Parpan, Riom-Parsonz, Rona,
 Salouf, Savognin, Schmitten (GR), Stierva, Sur, Surava, Tiefencastel, Tinizong, Vaz/Obervaz,
@@ -611,12 +602,6 @@ Valli di Lugano
 Comuni: Bedano, Bidogno, Bironico, Bogno, Cagiallo, Camignolo, Certara, Cimadera, Corticiasca, Gravesano, Isone, Lopagno, Lugaggia, Medeglia, Mezzovico-Vira, Origlio, Ponte Capriasca, Rivera, Roveredo (TI), Sala Capriasca, Sigirino, Sonvico, Tesserete, Torricella-Taverne, Vaglio, Valcolla, Villa Luganese.
 Pays-d’Enhaut
 Comuni: Château-d’Oex, Rossinière, Rougemont.
-Nord Vaudois
-Comuni: Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bofflens, Bonvillars, Bretonnières,
-Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcelles-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
-Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
-Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
-Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey, Ste-
 
 11
 
@@ -624,7 +609,12 @@ Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Serg
 
 Sviluppo economico
 
-Croix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe,
+Nord Vaudois
+Comuni: Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bofflens, Bonvillars, Bretonnières,
+Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcelles-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
+Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
+Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
+Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey, SteCroix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe,
 Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains, Yvonand.
 Vallée de Joux
 Comuni: L’Abbaye, Le Chenit, Le Lieu.
@@ -648,19 +638,13 @@ Comuni: Arbaz, Ardon, Ayent, Chamoson, Conthey, Evolène, Grimisuat, Hérémence
 Agettes, Mase, Nax, Nendaz, Salins, Savièse, Sion, St-Léonard, St-Martin (VS), Vernamiège,
 Vétroz, Vex, Veysonnaz.
 Martigny
-Comuni: Bagnes, Bourg-St-Pierre, Bovernier, Charrat, Collonges, Dorénaz, Finhaut, Fully,
-Isérables, Leytron, Liddes, Martigny, Martigny-Combe, Orsières, Riddes, Saillon, Salvan, Saxon, Sembrancher, Trient, Vernayaz, Vollèges.
+Comuni: Bagnes, Bourg-St-Pierre, Bovernier, Charrat, Collonges, Dorénaz, Finhaut, Fully, Isérables, Leytron, Liddes, Martigny, Martigny-Combe, Orsières, Riddes, Saillon, Salvan, Saxon,
+Sembrancher, Trient, Vernayaz, Vollèges.
 Chablais (vallesano e vodese)
 Comuni: Aigle, Bex, Champéry, Chessel, Collombey-Muraz, Corbeyrier, Evionnaz, Gryon,
 Lavey-Morcles, Leysin, Massongex, Mex (VS), Monthey, Noville, Ollon, Ormont-Dessous,
 Ormont-Dessus, Port-Valais, Rennaz, Roche (VD), St-Gingolph, St-Maurice, Troistorrents,
 Val-d’Illiez, Vérossaz, Vionnaz, Vouvry, Yvorne.
-Centro-Giura
-Comuni: Brot-Plamboz, Cormoret, Courtelary, La Brévine, La Chaux-de-Fonds, La Chaux-duMilieu, La Ferrière, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes,
-Les Ponts-de-Martel, Mont-Tramelan, Renan (BE), Sonvilier, St-Imier, Tramelan, Villeret.
-Val-de-Travers
-Comuni: Boveresse, Buttes, Couvet, Fleurier, La Côte-aux-Fées, Les Bayards, Les Verrières,
-Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
 
 12
 
@@ -668,6 +652,12 @@ Aiuto agli investimenti nelle regioni montane - LF
 
 901.1
 
+Centro-Giura
+Comuni: Brot-Plamboz, Cormoret, Courtelary, La Brévine, La Chaux-de-Fonds, La Chaux-duMilieu, La Ferrière, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes,
+Les Ponts-de-Martel, Mont-Tramelan, Renan (BE), Sonvilier, St-Imier, Tramelan, Villeret.
+Val-de-Travers
+Comuni: Boveresse, Buttes, Couvet, Fleurier, La Côte-aux-Fées, Les Bayards, Les Verrières,
+Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
 Val-de-Ruz
 Comuni: Boudevilliers, Brot-Dessous, Cernier, Chézard-St-Martin, Coffrane, Dombresson,
 Enges, Engollon, Fenin-Vilars-Saules, Fontainemelon, Fontaines (NE), Le Pâquier (NE), Les
