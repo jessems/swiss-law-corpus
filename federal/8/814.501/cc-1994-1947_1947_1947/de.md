@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947"
 title: "Strahlenschutzverordnung vom 22. Juni 1994 (StSV)"
 short: "StSV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1947_1947_1947-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1947_1947_1947-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Strahlenschutzverordnung
 814.501
 
 (StSV)
-vom 22. Juni 1994 (Stand am 25. Januar 2000)
+vom 22. Juni 1994 (Stand am 19. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 1 des Strahlenschutzgesetzes (StSG)
-vom 22. März 1991 1,
+vom 22. März 19911,
 verordnet:
 
 1. Kapitel:
@@ -169,45 +169,52 @@ sichtsbehörden im Rahmen ihrer Möglichkeiten zur Durchführung von Forschungsa
 3 Die
 
 Aufsichtsbehörden sprechen sich untereinander ab, bevor sie einen Forschungsauftrag vergeben.
-Art. 9
+Art. 96
 
-Kommission für Strahlenschutz
+Kommission für Strahlenschutz und Überwachung
+der Radioaktivität
 
-1 Die Kommission für Strahlenschutz (EKS) ist beratendes Organ des Bundesrates,
+1 Die Kommission für Strahlenschutz und Überwachung der Radioaktivität (KSR)
 
-des Eidgenössischen Departements des Innern (EDI), des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK)6, der interessierten Ämter sowie der Schweizerischen Unfallversicherungsanstalt (Suva7) für
-Fragen des Strahlenschutzes.
-2 Sie äussert sich namentlich:
+ist beratendes Organ des Bundesrates, des Eidgenössischen Departements des Innern
+(EDI), des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK), des Departements für Verteidigung, Bevölkerungsschutz und
+Sport (VBS), der interessierten Ämter sowie der Schweizerischen Unfallversicherungsanstalt (Suva) für Fragen des Strahlenschutzes.
+2 Sie äussert sich namentlich zur:
 
 a.
 
-zur Auslegung und Auswertung internationaler Empfehlungen auf dem Gebiet des Strahlenschutzes im Hinblick auf ihre Anwendung in der Schweiz;
+Auslegung und Auswertung internationaler Empfehlungen auf dem Gebiet
+des Strahlenschutzes im Hinblick auf ihre Anwendung in der Schweiz;
 
 b.
 
-zur Erarbeitung und Weiterentwicklung einheitlicher Grundsätze für die Anwendung der Strahlenschutzvorschriften.
+Erarbeitung und Weiterentwicklung einheitlicher Grundsätze für die Anwendung der Strahlenschutzvorschriften;
 
-3 Die EKS ist administrativ dem Bundesamt für Gesundheitswesen (BAG) angeglie-
+c.
 
-dert.
-4 Das EDI erlässt das Kommissionsreglement.
+Radioaktivität in der Umwelt, zu den Ergebnissen der Überwachung, ihrer
+Interpretation und den daraus für die Bevölkerung resultierenden Strahlendosen.
+
+3 Sie orientiert die Öffentlichkeit regelmässig über die Situation des Strahlenschut-
+
+zes in der Schweiz.
+4 Sie ist administrativ dem Bundesamt für Gesundheit (BAG) angegliedert.
 
 5
 6
-7
 
 Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-Ausdruck gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit. 1. Jan. 2000
-(AS 2000 107). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2894).
 
 3
 
 814.501
 
 Strahlenschutz
+
+5 Das EDI erlässt das Kommissionsreglement.
 
 2. Kapitel: Sachkunde, Sachverständige, Aus- und Fortbildung
 1. Abschnitt: Grundsatz
@@ -308,7 +315,7 @@ eine angemessene praktische Ausbildung in einem Spital.
 
 2 Wird der Inhalt der Ausbildung nach Absatz 1 Buchstabe c bereits im Rahmen der
 
-Facharztausbildung FMH vermittelt, so kann das BAG den Arzt von einer zusätzlichen Ausbildung dispensieren. 8
+Facharztausbildung FMH vermittelt, so kann das BAG den Arzt von einer zusätzlichen Ausbildung dispensieren.7
 Art. 13
 
 Diagnostik und Therapie mit offenen radioaktiven Strahlenquellen
@@ -340,11 +347,9 @@ Art. 14
 
 Tierärzte
 
-1 Als
+1 Als Nachweis der notwendigen Sachkunde für tiermedizinische Anwendungen io-
 
-Nachweis der notwendigen Sachkunde für tiermedizinische Anwendungen
-ionisierender Strahlen gilt das eidgenössische Diplom für Tierärzte.
-
+nisierender Strahlen gilt das eidgenössische Diplom für Tierärzte.
 2 Für die Tätigkeit als Sachverständiger bleibt Artikel 18 vorbehalten.
 
 Art. 15
@@ -354,7 +359,7 @@ Medizinisches Personal
 Die folgenden Berufsgruppen müssen den Nachweis der notwendigen Sachkunde
 durch eine vom BAG anerkannte Ausbildung im Strahlenschutz mit Prüfung erbringen:
 
-8
+7
 
 a.
 
@@ -383,7 +388,7 @@ Strahlenschutz
 
 c.
 
-...9
+...8
 
 d.
 
@@ -434,7 +439,7 @@ verfügen.
 oder nach Artikel 13 einen vom BAG anerkannten Kurs absolviert haben sowie Chiropraktoren und Zahnpraktiker mit einer vom BAG anerkannten Ausbildung nach
 Artikel 11 Absätze 1 und 3, gelten in ihrem Tätigkeitsbereich als Sachverständige.
 
-9
+8
 
 6
 
@@ -454,7 +459,7 @@ Art. 19
 Aus- und Fortbildungskurse
 
 1 Die Aufsichtsbehörden und das PSI führen bei Bedarf Strahlenschutzkurse durch.
-2 Das EDI und das UVEK können andere Stellen oder Institutionen mit der Durch-
+2 Das EDI und das UVEK9 können andere Stellen oder Institutionen mit der Durch-
 
 führung von Strahlenschutzkursen beauftragen.
 Art. 20
@@ -494,8 +499,11 @@ Anerkennung einer ausländischen Ausbildung
 
 Die Aufsichtsbehörde anerkennt eine ausländische Ausbildung, wenn sie der Ausbildung nach den Artikeln 11–16 und 18 gleichwertig ist.
 
+9
 10
 
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
 
@@ -850,7 +858,7 @@ so ist sie unter ärztliche Kontrolle zu stellen.
 2 Der Arzt teilt das Ergebnis seiner Untersuchung mit einem Antrag über die zu tref-
 
 fenden Massnahmen dem Betroffenen und der Aufsichtsbehörde mit. Er informiert
-die Suva, wenn es sich um einen Arbeitnehmer handelt.
+die Suva11, wenn es sich um einen Arbeitnehmer handelt.
 3 Der Arzt gibt der Aufsichtsbehörde dabei bekannt:
 
 a.
@@ -872,6 +880,18 @@ beruflich strahlenexponiert ist.
 5 Die Aufsichtsbehörde trifft die erforderlichen Massnahmen bei Personen, die in
 
 keinem Arbeitsverhältnis stehen. Sie kann einen befristeten oder dauernden Arbeitsausschluss verfügen.
+
+11
+
+12
+
+Ausdruck gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit. 1. Jan. 2000
+(AS 2000 107). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+814.501
+
+Verordnung
+
 Art. 40
 
 Aussergewöhnliche Strahlenexpositionen
@@ -880,13 +900,6 @@ Aussergewöhnliche Strahlenexpositionen
 
 fällen nach Artikel 97 überschritten werden, wenn dies zum Schutz der Bevölkerung
 und insbesondere zur Rettung von Menschenleben erforderlich ist.
-
-12
-
-814.501
-
-Verordnung
-
 2 Für Personen, die nach Artikel 120 verpflichtet sind, gelten die Werte von Artikel
 
 121 Absatz 1.
@@ -929,24 +942,20 @@ gen beruflich strahlenexponierten Personen von anerkannten Personendosimetrieste
 4 Er muss der Suva die für die Durchführung der arbeitsmedizinischen Vorsorge
 
 notwendigen Betriebs-, Personen- und Dosimetriedaten zur Verfügung stellen.
-Art. 44
-
-Dosimetrie bei nichtberuflich strahlenexponierten Personen 11
-
-1 Die Strahlenexposition von nichtberuflich strahlenexponierten Personen wird im
-
-Rahmen der Überwachung der Immissionsgrenzwerte nach Artikel 102 oder durch
-11
-
-Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 107).
 
 13
 
 814.501
 
+Art. 44
+
 Strahlenschutz
 
+Dosimetrie bei nichtberuflich strahlenexponierten Personen12
+
+1 Die Strahlenexposition von nichtberuflich strahlenexponierten Personen wird im
+
+Rahmen der Überwachung der Immissionsgrenzwerte nach Artikel 102 oder durch
 Modellrechnungen ermittelt. In Einzelfällen kann die Strahlenexposition auch individuell ermittelt werden.
 2 Für nichtberuflich strahlenexponierte Personen innerhalb eines Betriebes legt die
 
@@ -975,7 +984,7 @@ Die Personendosimetriestelle muss in der Schweiz liegen, über eine geeignete Or
 c.
 
 Das Messsystem muss dem Stand der Technik entsprechen und an nationale
-oder internationale Normale angeschlossen sein (Rückverfolgbarkeit12).
+oder internationale Normale angeschlossen sein (Rückverfolgbarkeit13).
 
 3 Ist eine Personendosimetriestelle für diese Tätigkeit akkreditiert, so gilt die Ver-
 
@@ -994,22 +1003,25 @@ durch das Eidgenössische Amt für Messwesen (EAM) festgelegt und durch eine von
 ihm anerkannte Stelle überprüft.
 3 Die Anerkennung ist fünf Jahre gültig.
 
-Art. 47
-
-Anerkennende Behörden
-
-1 Zuständig für die Anerkennung sind:
-
 12
+13
 
 14
 
+Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 107).
 Ausdruck gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit. 1. Jan. 2000
 (AS 2000 107). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 814.501
 
 Verordnung
+
+Art. 47
+
+Anerkennende Behörden
+
+1 Zuständig für die Anerkennung sind:
 
 a.
 
@@ -1373,15 +1385,12 @@ Strahlenschutz
 
 3 Werden
 
-nichtmedizinische Anlagen oder Bestrahlungseinheiten für die
-Grobstrukturanalyse von Materialien ohne feste Abschirmung oder ausserhalb von
-Bestrahlungsräumen betrieben, so muss das Bedienungspersonal zusätzlich zum persönlichen Dosimeter ein mit einer Warnvorrichtung versehenes Strahlenmessgerät
+nichtmedizinische Anlagen oder Bestrahlungseinheiten für die Grobstrukturanalyse von Materialien ohne feste Abschirmung oder ausserhalb von Bestrahlungsräumen betrieben, so muss das Bedienungspersonal zusätzlich zum persönlichen Dosimeter ein mit einer Warnvorrichtung versehenes Strahlenmessgerät
 zur Verfügung haben.
-
 4 Wenn Lage und Dimensionen von Abschirmungen verändert werden können oder
-
 wenn Abschrankungen zur Abgrenzung einer kontrollierten Zone zu errichten sind,
 muss zur Messung von Ortsdosisleistungen mindestens ein geeignetes, direkt ablesbares Strahlenmessgerät bei der Anlage zur Verfügung stehen.
+
 Art. 64
 
 Prüfung und Eichung von Strahlenmessgeräten
@@ -1503,8 +1512,7 @@ Typ B: Eine Aktivität von 1 bis zu 10 000 Bewilligungsgrenzen nach Anhang 3 Spa
 
 c.
 
-Typ A: Eine Aktivität von 1 Bewilligungsgrenze bis zu einer oberen
-Grenze, welche im Bewilligungsverfahren festgelegt wird.
+Typ A: Eine Aktivität von 1 Bewilligungsgrenze bis zu einer oberen Grenze, welche im Bewilligungsverfahren festgelegt wird.
 
 4 Für Tätigkeiten ohne Inhalationsgefahr kann die Aufsichtsbehörde im Einzelfall
 
@@ -1585,8 +1593,7 @@ stände fest.
 sig auf ihren Zustand prüfen und über die Prüfungen Buch führen.
 Art. 74
 
-Medizinische Anlagen und medizinische Einrichtungen mit
-geschlossenen radioaktiven Strahlenquellen
+Medizinische Anlagen und medizinische Einrichtungen mit geschlossenen radioaktiven Strahlenquellen
 
 1 Der Bewilligungsinhaber muss dafür sorgen, dass vor der ersten Anwendung einer
 
@@ -1603,12 +1610,12 @@ durchgeführt werden.
 
 und die dosisbestimmenden Elemente mindestens jährlich sowie nach jeder Änderung einer Komponente, welche die Dosisleistung beeinflussen kann, überprüft werden. Die Überprüfung der dosisbestimmenden Elemente muss unter Aufsicht eines
 Medizinphysikers mit Fachanerkennung in medizinischer Strahlenphysik der
-Schweizerischen Gesellschaft für Strahlenbiologie und medizinische Physik oder einer anderen gleichwertigen Ausbildung erfolgen.13
+Schweizerischen Gesellschaft für Strahlenbiologie und medizinische Physik oder einer anderen gleichwertigen Ausbildung erfolgen.14
 5 Der Bewilligungsinhaber muss für den Betrieb von medizinischen Beschleuniger-
 
 anlagen und medizinischen Bestrahlungseinheiten sowie für die Dosimetrie bei der
 
-13
+14
 
 Fassung des Satzes gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
@@ -1666,7 +1673,7 @@ Art. 77
 
 Transport innerhalb des Betriebsareals
 
-Das EDI und das UVEK legen fest, welchen Anforderungen die Transportverpakkung von radioaktiven Strahlenquellen genügen muss, die innerhalb des Betriebsareals transportiert werden.
+Das EDI und das UVEK legen fest, welchen Anforderungen die Transportverpackung von radioaktiven Strahlenquellen genügen muss, die innerhalb des Betriebsareals transportiert werden.
 
 24
 
@@ -1701,7 +1708,7 @@ d.
 die Nummer der Bewilligung des Empfängers oder Absenders in der
 Schweiz.
 
-3 Für die Einlagerung in ein Zollager bedarf es einer Einzelbewilligung. Diese muss
+3 Für die Einlagerung in ein Zolllager bedarf es einer Einzelbewilligung. Diese muss
 
 dem Zollamt vorgelegt werden.
 
@@ -1749,9 +1756,10 @@ ziehen, wenn diese von der Aufsichtsbehörde anerkannt sind.
 
 Strahlenschutz
 
-4 Die Bewilligungs- oder Aufsichtsbehörde kann verlangen, dass vor der Betriebsaufnahme meteorologische Gutachten erstellt und Nullpegelmessungen durchgeführt
-werden.
+4 Die Bewilligungs- oder Aufsichtsbehörde kann verlangen, dass vor der Betriebs-
 
+aufnahme meteorologische Gutachten erstellt und Nullpegelmessungen durchgeführt
+werden.
 Art. 82
 
 Abgabe fester Abfälle
@@ -1766,8 +1774,8 @@ Verbrennung von Abfällen in Betrieben
 1 Biologische oder organisch-chemische radioaktive Abfälle können im Betrieb, in
 
 welchem sie anfallen, oder in anderen bewilligten Betrieben verbrannt werden, wenn
-diese über eine geeignete Abfallverbrennungsanlage nach den Vorschriften der Luftreinhalteverordnung vom 16. Dezember 198514 und der Technischen Verordnung
-vom 10. Dezember 199015 über Abfälle verfügen.
+diese über eine geeignete Abfallverbrennungsanlage nach den Vorschriften der Luftreinhalteverordnung vom 16. Dezember 198515 und der Technischen Verordnung
+vom 10. Dezember 199016 über Abfälle verfügen.
 2 Die Abfälle dürfen nur die Radionuklide H-3, C-14 oder S-35 enthalten. In be-
 
 gründeten Fällen können Abfälle, die andere Radionuklide enthalten, mit Zustimmung der Aufsichtsbehörde verbrannt werden.
@@ -1794,8 +1802,8 @@ Abfälle mit kurzer Halbwertszeit
 
 weniger enthalten, müssen in den Betrieben, in welchen sie anfallen, gelagert werden, bis ihre Aktivität soweit abgefallen ist, dass sie nicht mehr unter den Geltungsbereich nach Artikel 1 fallen oder die bewilligte Abgaberate nach Artikel 80 unterschreiten.
 
-14
 15
+16
 
 26
 
@@ -1806,11 +1814,9 @@ SR 814.600
 
 Verordnung
 
-2 Die
+2 Die Aktivität muss unmittelbar vor der Beseitigung der Abfälle in geeigneter Wei-
 
-Aktivität muss unmittelbar vor der Beseitigung der Abfälle in geeigneter
-Weise kontrolliert werden.
-
+se kontrolliert werden.
 3 Der Bewilligungsinhaber muss dafür sorgen, dass Etiketten, Gefahrenzeichen oder
 
 sonstige Aufschriften, die auf Radioaktivität hinweisen, nach dem Abklingen der
@@ -1829,14 +1835,14 @@ b.
 flüssige radioaktive Abfälle in feste Form überzuführen.
 
 3. Abschnitt: Ablieferung
-Art. 8716
+Art. 8717
 
 Ablieferungspflichtige radioaktive Abfälle
 
 1 Radioaktive Abfälle, die nicht als Folge der Nutzung von Kernenergie entstehen,
 
-müssen nach ihrer allfälligen Behandlung im Betrieb an die Sammelstelle des Bundes abgeliefert werden.17
-1bis Die Sammelstelle des Bundes ist das PSI.18
+müssen nach ihrer allfälligen Behandlung im Betrieb an die Sammelstelle des Bundes abgeliefert werden.18
+1bis Die Sammelstelle des Bundes ist das PSI.19
 2 Von einer Ablieferung an das PSI sind ausgenommen:
 
 a.
@@ -1850,7 +1856,7 @@ radioaktive Abfälle mit kurzer Halbwertszeit nach Artikel 85.
 3 Das EDI regelt die technischen Einzelheiten für die Behandlung der ablieferungs-
 
 pflichtigen radioaktiven Abfälle.
-Art. 87a19
+Art. 87a20
 
 Aufgaben des PSI
 
@@ -1860,10 +1866,10 @@ der Freigabe durch die Aufsichtsbehörde die Abfälle entgegen, stapelt sie, kon
 Dritte beiziehen.
 2 Das PSI hat ein angemessenes Qualitätssicherungsprogramm anzuwenden.
 
-16
 17
 18
 19
+20
 
 Fassung gemäss Ziff. I der V vom 3. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2129).
@@ -1878,7 +1884,7 @@ Eingefügt durch Ziff. I der V vom 3. Juni 1996, in Kraft seit 1. Aug. 1996
 
 814.501
 
-Art. 87b20
+Art. 87b21
 
 Strahlenschutz
 
@@ -1931,7 +1937,7 @@ Delegation an das UVEK
 
 Das UVEK erlässt die nötigen Bestimmungen über die Konditionierung, Zwischenlagerung und Beseitigung.
 
-20
+21
 
 28
 
@@ -2145,9 +2151,9 @@ Information über den Störfall
 
 Die Aufsichtsbehörde sorgt dafür, dass die betroffenen Personen und Kantone sowie
 die Bevölkerung über radiologische oder technische Störfälle rechtzeitig informiert
-werden. Artikel 16 der Verordnung vom 26. Juni 199121 über die Einsatzorganisation bei erhöhter Radioaktivität (VEOR) bleibt vorbehalten.
+werden. Artikel 16 der Verordnung vom 26. Juni 199122 über die Einsatzorganisation bei erhöhter Radioaktivität (VEOR) bleibt vorbehalten.
 
-21
+22
 
 SR 732.32
 
@@ -2160,6 +2166,7 @@ Strahlenschutz
 3. Abschnitt: Notfallschutz in der Umgebung von Betrieben
 Art. 101
 1 Die Bewilligungsbehörde legt für Betriebe, bei denen infolge eines Störfalls der
+
 Dosisgrenzwert nach Artikel 37 überschritten werden kann, im Einzelfall fest, in
 welchem Umfang sie sich an der Vorbereitung und Durchführung von Notfallschutzmassnahmen in ihrer Umgebung beteiligen oder solche Massnahmen selber
 treffen müssen.
@@ -2170,7 +2177,7 @@ dienste bei der Vorbereitung von Notfallschutzmassnahmen bei und informiert sie
 3 Für die Warnung und Alarmierung sowie die Vorbereitung und Durchführung von
 
 Schutzmassnahmen für den Fall erhöhter Radioaktivität in der Umgebung von
-Kernanlagen gilt die Notfallschutzverordnung vom 28. November 198322.
+Kernanlagen gilt die Notfallschutzverordnung vom 28. November 198323.
 
 8. Kapitel: Überwachung der Umwelt und der Lebensmittel
 1. Abschnitt: Überwachung der Umwelt
@@ -2196,8 +2203,7 @@ Immissionsüberwachung durch den Betrieb
 1 Die
 
 Bewilligungsbehörde kann den Bewilligungsinhaber dazu verpflichten, die
-Immissionen radioaktiver Stoffe und die Direktstrahlung aus seinem Betrieb
-messtechnisch zu überwachen und die Resultate der Aufsichtsbehörde zu melden.
+Immissionen radioaktiver Stoffe und die Direktstrahlung aus seinem Betrieb messtechnisch zu überwachen und die Resultate der Aufsichtsbehörde zu melden.
 
 2 Der Bewilligungsinhaber kann für Überwachungsmessungen externe Stellen bei-
 
@@ -2209,7 +2215,7 @@ Art. 104
 1 Das BAG überwacht die ionisierende Strahlung und die Radioaktivität in der Um-
 
 welt.
-22
+23
 
 32
 
@@ -2249,34 +2255,14 @@ zur Verfügung.
 
 der Überwachung und die daraus für die Bevölkerung resultierenden Strahlendosen.
 Es veröffentlicht den Bericht.
-Art. 107
-
-Kommission für die Überwachung der Radioaktivität
-
-1 Die Kommission für die Überwachung der Radioaktivität (KUeR) ist beratendes
-
-Organ des Bundesrates, des EDI und des UVEK.
-2 Sie äussert sich namentlich zur Radioaktivität in der Umwelt, zu den Ergebnissen
-
-der Überwachung, ihrer Interpretation und den daraus für die Bevölkerung resultierenden Strahlendosen.
-3 Das BAG stellt der KUeR die aus der Überwachung anfallenden Daten regelmässig
-
-zur Verfügung.
-4 Die KUeR ist administrativ dem EDI angegliedert.
-5 Das EDI erlässt das Kommissionsreglement.
-
-33
-
-814.501
-
-Strahlenschutz
+Art. 10724
 
 2. Abschnitt: Überwachung der Lebensmittel
 Art. 108
 
 Grenz- und Toleranzwerte für Radionuklide in Lebensmitteln
 
-Für Radionuklide in Lebensmitteln gelten die in der Fremd- und Inhaltsstoffverordnung vom 27. Februar 1986 23 festgelegten Grenz- und Toleranzwerte.
+Für Radionuklide in Lebensmitteln gelten die in der Fremd- und Inhaltsstoffverordnung vom 27. Februar 198625 festgelegten Grenz- und Toleranzwerte.
 Art. 109
 
 Information
@@ -2287,6 +2273,20 @@ fest, so informieren sie das BAG.
 2 Das BAG informiert die Kontrollorgane über die bei ihm eingehenden Meldungen
 
 nach Absatz 1.
+
+24
+25
+
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 2894).
+[AS 1986 647, 1987 1288, 1988 1235 1342, 1989 1197, 1990 1094, 1991 1878,
+1994 2051 Art. 2. AS 1995 2893 Art. 6 Bst. a]. Siehe heute die V vom 26. Juni 1995
+über Fremd- und Inhaltsstoffe in Lebensmitteln (SR 817.021.23).
+
+33
+
+814.501
+
+Strahlenschutz
 
 3. Abschnitt: Erhöhte Radonkonzentrationen
 Art. 110
@@ -2322,22 +2322,9 @@ Messung dem Betroffenen mitgeteilt wird.
 4 Als
 
 Betroffene gelten Personen, bei denen Anhaltspunkte bestehen, dass die
-Grenzwerte infolge Aufenthalts in Räumen oder Bereichen nach Artikel 110 über-
-
-23
-
-34
-
-[AS 1986 647, 1987 1288, 1988 1235 1342, 1989 1197, 1990 1094, 1991 1878,
-1994 2051 Art. 2. SR 817.021.23 Art. 6 Bst. a]. Siehe heute die V vom 26. Juni 1995
-über Fremd- und Inhaltsstoffe in Lebensmitteln (SR 817.021.23).
-
-814.501
-
-Verordnung
-
-schritten sind. Dies gilt insbesondere für Personen, die sich in Gebieten mit erhöhten
+Grenzwerte infolge Aufenthalts in Räumen oder Bereichen nach Artikel 110 überschritten sind. Dies gilt insbesondere für Personen, die sich in Gebieten mit erhöhten
 Radongaskonzentrationen nach Artikel 115 aufhalten.
+
 5 Die Benützer von Gebäuden müssen die Räume für Messungen zugänglich ma-
 
 chen.
@@ -2357,6 +2344,13 @@ eine von ihm anerkannte Stelle überprüft.
 3 Die Messstellen sind verpflichtet, die Resultate der Messungen der zuständigen
 
 kantonalen Stelle mitzuteilen.
+
+34
+
+814.501
+
+Verordnung
+
 Art. 113
 
 Schutzmassnahmen
@@ -2372,7 +2366,8 @@ Sanierungen eine Frist von längstens drei Jahren nach der Dringlichkeit des Ein
 4 Vorbehalten
 
 bleiben Sanierungsmassnahmen, welche durch die Suva nach dem
-Unfallversicherungsgesetz24 getroffen werden.
+Bundesgesetz vom 20. März 198126 über die Unfallversicherung getroffen werden.
+
 Art. 114
 
 Bauvorschriften
@@ -2392,21 +2387,9 @@ Radongebiete
 1 Die Kantone sorgen dafür, dass auf ihrem Gebiet eine genügende Anzahl von Mes-
 
 sungen durchgeführt wird.
-24
+2 Sie bestimmen die Gebiete mit erhöhten Radongaskonzentrationen und passen die-
 
-SR 832.20
-
-35
-
-814.501
-
-Strahlenschutz
-
-2 Sie
-
-bestimmen die Gebiete mit erhöhten Radongaskonzentrationen und passen
-diese aufgrund der Daten der Messungen laufend an.
-
+se aufgrund der Daten der Messungen laufend an.
 3 Die Kantone sorgen dafür, dass in Gebieten mit erhöhten Radongaskonzentratio-
 
 nen in einer genügenden Anzahl von Wohn-, Aufenthalts- und Arbeitsräumen in öffentlichen Gebäuden Messungen durchgeführt werden.
@@ -2425,6 +2408,17 @@ fenden Sanierungsmassnahmen fest für Räume, in denen der Grenzwert nach Artike
 
 führen sind, entsprechend der Dringlichkeit des Einzelfalls und der wirtschaftlichen
 Tragbarkeit.
+
+26
+
+SR 832.20
+
+35
+
+814.501
+
+Strahlenschutz
+
 3 Die Sanierungsmassnahmen müssen bis spätestens 20 Jahre nach dem Inkrafttreten
 
 dieser Verordnung durchgeführt sein.
@@ -2445,8 +2439,6 @@ Fach- und Informationsstelle Radon
 
 1 Das BAG betreibt eine Fach- und Informationsstelle Radon.
 2 Es nimmt dabei folgende Aufgaben wahr:
-
-36
 
 a.
 
@@ -2480,10 +2472,6 @@ g.
 es gibt den Kantonen regelmässig einen Überblick über die ihm nach Artikel
 115 gemeldeten Radongebiete.
 
-814.501
-
-Verordnung
-
 3 Das BAG stellt den Kantonen auf Gesuch die bisher gesammelten Messdaten zur
 
 Verfügung.
@@ -2494,7 +2482,17 @@ Verfügung.
 Art. 119
 Für Ereignisse, die eine Gefährdung der Bevölkerung durch erhöhte Radioaktivität
 hervorrufen können, gilt zusätzlich zu den Bestimmungen dieser Verordnung die
-VEOR25.
+VEOR27.
+
+27
+
+36
+
+SR 732.32
+
+814.501
+
+Verordnung
 
 2. Abschnitt: Verpflichtete Personen und Unternehmungen
 Art. 120
@@ -2542,17 +2540,7 @@ von mehr als 50 mSv, beim Einsatz zur Rettung von Menschenleben von mehr als
 250 mSv akkumulieren.
 2 Hat eine verpflichtete Person eine effektive Dosis von mehr als 250 mSv erhalten,
 
-so ist sie unter ärztliche Kontrolle zu stellen. Der untersuchende Arzt teilt das Er25
-
-SR 732.32
-
-37
-
-814.501
-
-Strahlenschutz
-
-gebnis der Untersuchung mit Antrag bezüglich der zu treffenden Massnahmen der
+so ist sie unter ärztliche Kontrolle zu stellen. Der untersuchende Arzt teilt das Ergebnis der Untersuchung mit Antrag bezüglich der zu treffenden Massnahmen der
 betroffenen Person und dem BAG mit. Er informiert die Suva, wenn es sich um einen Arbeitnehmer handelt.
 3 Die Bekanntgabe der Daten durch den Arzt richtet sich nach Artikel 39 Absatz 3.
 4 Die Strahlenexposition der verpflichteten Personen ist in angemessenen Zeitab-
@@ -2567,8 +2555,20 @@ Ausrüstung
 
 1 Die Einsatzorganisation bei erhöhter Radioaktivität (EOR) sowie die nach Arti-
 
-kel 2 der VEOR26 zur Zusammenarbeit verpflichteten Organe des Bundes und der
-Kantone veranlassen, dass die verpflichteten Personen über die für die Wahrnehmung ihrer Aufgabe und zum Schutz ihrer Gesundheit erforderliche Ausrüstung
+kel 2 der VEOR28 zur Zusammenarbeit verpflichteten Organe des Bundes und der
+Kantone veranlassen, dass die verpflichteten Personen über die für die Wahrneh-
+
+28
+
+SR 732.32
+
+37
+
+814.501
+
+Strahlenschutz
+
+mung ihrer Aufgabe und zum Schutz ihrer Gesundheit erforderliche Ausrüstung
 verfügen.
 2 Zur erforderlichen Ausrüstung gehören insbesondere:
 
@@ -2584,7 +2584,7 @@ Art. 123
 
 Instruktion und Ausbildung
 
-1 Die EOR sowie die nach Artikel 2 der VEOR27 zur Zusammenarbeit verpflichteten
+1 Die EOR sowie die nach Artikel 2 der VEOR29 zur Zusammenarbeit verpflichteten
 
 Organe des Bundes und der Kantone veranlassen, dass die verpflichteten Personen
 vor der Ausübung ihrer Aufgabe angemessen instruiert und über die Gefahren, die
@@ -2606,27 +2606,15 @@ Arbeits- und Messmethoden im Einsatzfall.
 3 Die verpflichteten Personen können zu Übungen aufgeboten werden.
 
 Art. 124
-1 Bei
 
 Versicherungsschutz und Entschädigung
+
+1 Bei
 
 erhöhter Radioaktivität sind die verpflichteten Personen gegen Unfall und
 Krankheit versichert. Sofern die obligatorische Unfallversicherung und die bisherigen privaten Versicherungen keine genügende Deckung gewährleisten, garantiert
 der Bund die Leistungen entsprechend den Bestimmungen des Bundesgesetzes vom
-
-26
-27
-
-38
-
-SR 732.32
-SR 732.32
-
-814.501
-
-Verordnung
-
-19. Juni 199228 über die Militärversicherung. Für den Vollzug kann soweit erforderlich das Bundesamt für Militärversicherung beigezogen werden.
+19. Juni 199230 über die Militärversicherung. Für den Vollzug kann soweit erforderlich das Bundesamt für Militärversicherung beigezogen werden.
 2 Entstehen den verpflichteten Personen und Unternehmungen aus ihrer Tätigkeit
 
 ungedeckte Kosten, so werden sie dafür durch den Bund entschädigt. Das EDI legt
@@ -2639,27 +2627,51 @@ Art. 125
 Bewilligungspflicht
 
 1 Die Bewilligungspflicht richtet sich nach Artikel 28 StSG.
+
+29
+30
+
+38
+
+SR 732.32
+SR 833.1
+
+814.501
+
+Verordnung
+
 2 Der Bewilligungspflicht untersteht auch, wer Personen in einem anderen Betrieb
 
-als seinem eigenen als beruflich strahlenexponierte Personen einsetzt. 29
+als seinem eigenen als beruflich strahlenexponierte Personen einsetzt.31
 3 Von der Bewilligungspflicht sind ausgenommen:
 
-a.30 Tätigkeiten mit radioaktiven Stoffen, deren gehandhabte oder täglich umgesetzte Aktivität die Bewilligungsgrenze nach Anhang 3 Spalte 10 nicht überschreitet;
+a.32 Tätigkeiten mit radioaktiven Stoffen, deren gehandhabte oder täglich umgesetzte Aktivität die Bewilligungsgrenze nach Anhang 3 Spalte 10 nicht überschreitet;
 b.
 
 der Umgang mit Strahlenquellen, die nach Artikel 128 zugelassen worden
 sind, mit Ausnahme des Vertreibens;
 
-c.31 das Vertreiben, Verwenden, Lagern, Transportieren, Beseitigen, Ein-, Ausund Durchführen von fertigen Uhren mit radioaktiven Stoffen, wenn sie den
-ISO-Normen 3157 und 416832 entsprechen, sowie von höchstens 1000
-Uhrenbestandteilen mit radioaktiver Leuchtfarbe;
-d.33 das Transportieren von freigestellten Versandstücken nach den Blättern 1–4,
-Klasse 7, ADR34/SDR35, RID/RSD36, LTrR37, Verordnung vom 10. Januar
-197338 über Beförderung gefährlicher Güter zur See, ADNR39.
+c.33 das Vertreiben, Verwenden, Lagern, Transportieren, Beseitigen, Ein-, Ausund Durchführen von fertigen Uhren mit radioaktiven Stoffen, wenn sie den
+ISO-Normen 3157 und 416834 entsprechen, sowie von höchstens 1000 Uhrenbestandteilen mit radioaktiver Leuchtfarbe;
+d.35 das Transportieren von freigestellten Versandstücken nach den Blättern 1–4,
+Klasse 7, ADR36/SDR37, RID/RSD38, LTrR39, Verordnung vom 10. Januar
+197340 über Beförderung gefährlicher Güter zur See, ADNR41.
+Art. 126
 
-28
-29
-30
+Erteilung und Befristung der Bewilligung
+
+1 Gesuche um Erteilung einer Bewilligung sind zusammen mit den erforderlichen
+
+Unterlagen bei der zuständigen Bewilligungsbehörde einzureichen.
+2 Die Bewilligungsbehörde befristet die Bewilligung auf maximal zehn Jahre.
+3 Die Bewilligung für die Ein- oder Ausfuhr von radioaktiven Strahlenquellen, deren
+
+Aktivität die Bewilligungsgrenze um mehr als das 10 000 000-fache übersteigt, wird
+nur für die einzelne Ein- oder Ausfuhr erteilt.
+4 Die Bewilligungsbehörde teilt ihren Entscheid den betroffenen Kantonen, der Auf-
+
+sichtsbehörde und bei Betrieben, die dem Arbeitsgesetz42 unterstehen, auch dem zuständigen Eidgenössischen Arbeitsinspektorat mit.
+
 31
 32
 33
@@ -2669,8 +2681,10 @@ Klasse 7, ADR34/SDR35, RID/RSD36, LTrR37, Verordnung vom 10. Januar
 37
 38
 39
+40
+41
+42
 
-SR 833.1
 Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
 Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
@@ -2686,50 +2700,36 @@ SR 742.401.6
 SR 748.411
 SR 747.354.3
 SR 747.224.141.1
+SR 822.11
 
 39
 
 814.501
 
-Art. 126
+Art. 127
 
 Strahlenschutz
 
-Erteilung und Befristung der Bewilligung
-
-1 Gesuche um Erteilung einer Bewilligung sind zusammen mit den erforderlichen
-
-Unterlagen bei der zuständigen Bewilligungsbehörde einzureichen.
-2 Die Bewilligungsbehörde befristet die Bewilligung auf maximal zehn Jahre.
-3 Die Bewilligung für die Ein- oder Ausfuhr von radioaktiven Strahlenquellen, deren
-
-Aktivität die Bewilligungsgrenze um mehr als das 10 000 000-fache übersteigt, wird
-nur für die einzelne Ein- oder Ausfuhr erteilt.
-4 Die Bewilligungsbehörde teilt ihren Entscheid den betroffenen Kantonen, der Auf-
-
-sichtsbehörde und bei Betrieben, die dem Arbeitsgesetz40 unterstehen, auch dem zuständigen Eidgenössischen Arbeitsinspektorat mit.
-Art. 127
-
 Bewilligungsbehörden
 
-1 Das Bundesamt für Energiewirtschaft (BEW) ist Bewilligungsbehörde für:
+1 Das Bundesamt für Energie43 (BEW) ist Bewilligungsbehörde für:
 
 a.
 
 Tätigkeiten in Kernanlagen;
 
-b.41 Tätigkeiten in der Sammelstelle des Bundes;
+b.44 Tätigkeiten in der Sammelstelle des Bundes;
 c.
 
-...42
+...45
 
 d.
 
 Versuche mit radioaktiven Stoffen im Rahmen von vorbereitenden Handlungen nach Artikel 10 Absatz 2 des Bundesbeschlusses vom 6. Oktober
-197843 zum Atomgesetz;
+197846 zum Atomgesetz;
 
-e.44 die Ein- bzw. Ausfuhr radioaktiver Stoffe für oder aus Kernanlagen;
-f.45 den Transport radioaktiver Stoffe von und zu Kernanlagen.
+e.47 die Ein- bzw. Ausfuhr radioaktiver Stoffe für oder aus Kernanlagen;
+f.48 den Transport radioaktiver Stoffe von und zu Kernanlagen.
 2 In allen übrigen Fällen ist das BAG die Bewilligungsbehörde.
 
 2. Abschnitt: Zulassungen
@@ -2742,36 +2742,12 @@ Voraussetzungen
 wenn:
 a.
 
-40
-41
-42
-43
-44
-45
-
-40
-
 durch konstruktive Massnahmen verhindert wird, dass Personen unzulässig
 strahlenexponiert oder radioaktiv kontaminiert werden;
 
-SR 822.11
-Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Juli 2000
-(AS 2000 107).
-Aufgehoben durch Ziff. II 2 der V vom 15. Nov. 1995 (AS 1995 4959).
-SR 732.01
-Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 107).
-Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 107).
-
-814.501
-
-Verordnung
-
 b.
 
-die gegebenenfalls notwendige Beseitigung als radioaktiver Abfall nach
-Ende der Gebrauchsdauer gewährleistet ist;
+die gegebenenfalls notwendige Beseitigung als radioaktiver Abfall nach Ende der Gebrauchsdauer gewährleistet ist;
 
 c.
 
@@ -2787,6 +2763,30 @@ Typenprüfung
 
 Das BAG unterzieht die für eine Zulassung vorgesehenen Anlagen und radioaktiven
 Strahlenquellen einer Typenprüfung. Es kann dafür andere Stellen beiziehen.
+
+43
+44
+45
+46
+47
+48
+
+40
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Juli 2000
+(AS 2000 107).
+Aufgehoben durch Ziff. II 2 der V vom 15. Nov. 1995 (AS 1995 4959).
+SR 732.01
+Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 107).
+Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 107).
+
+814.501
+
+Verordnung
+
 Art. 130
 
 Wirkungen der Zulassung
@@ -2835,15 +2835,7 @@ Organisatorische Pflichten
 und Schutzmassnahmen erteilen und deren Einhaltung überwachen.
 2 Er hält schriftlich die Kompetenzen der verschiedenen Linienvorgesetzten und der
 
-Sachverständigen für den Strahlenschutz sowie jener Personen fest, die mit Strah-
-
-41
-
-814.501
-
-Strahlenschutz
-
-lenquellen umgehen. Er erteilt den Sachverständigen die Kompetenz, einzugreifen,
+Sachverständigen für den Strahlenschutz sowie jener Personen fest, die mit Strahlenquellen umgehen. Er erteilt den Sachverständigen die Kompetenz, einzugreifen,
 wenn dies aus Schutzgründen erforderlich ist.
 3 Er muss dafür sorgen, dass alle in seinem Betrieb tätigen Personen über die Gefah-
 
@@ -2859,6 +2851,13 @@ Meldepflicht
 1 Der Bewilligungsinhaber muss der Aufsichtsbehörde Änderungen vor ihrer Vor-
 
 nahme melden, insbesondere:
+
+41
+
+814.501
+
+Strahlenschutz
+
 a.
 
 Änderungen der Anlageleistung, der baulichen und konstruktiven Gegebenheiten und der Strahlrichtung;
@@ -2891,9 +2890,6 @@ gungsgrenze nach Anhang 3 Spalte 10 überschreitet, muss darüber Buch führen.
 3 Wer Strahlenquellen vertreibt, muss der Bewilligungsbehörde auf Jahresende wie
 
 folgt Bericht erstatten:
-
-42
-
 a.
 
 die Bezeichnung der Radionuklide sowie ihrer chemischen und physikalischen Form;
@@ -2914,10 +2910,6 @@ e.
 
 die Adressen der inländischen Bezüger sowie die Aktivität der einzelnen bezogenen Radionuklide.
 
-814.501
-
-Verordnung
-
 4 Für alle anderen Formen des Umgangs wird die Buchführung und Berichterstat-
 
 tung im Einzelfall in der Bewilligung geregelt.
@@ -2928,14 +2920,20 @@ Sorgfaltspflicht des Vertreibers
 Der Vertreiber darf Anlagen oder radioaktive Strahlenquellen, deren Aktivität die
 Bewilligungsgrenze nach Anhang 3 Spalte 10 überschreitet, im Inland nur an Betriebe oder Personen weitergeben, die eine entsprechende Bewilligung besitzen.
 
+42
+
+814.501
+
+Verordnung
+
 4. Abschnitt: Aufsicht
 Art. 136
 
 Aufsichtsbehörden
 
-1 Für die Aufsicht über den Personen- und Umgebungsschutz sind das BAG, die
+1 Für die Aufsicht über den Personen- und Umgebungsschutz sind das BAG, die Su-
 
-Suva und die HSK zuständig.
+va und die HSK zuständig.
 2 Das BAG beaufsichtigt die Betriebe, bei denen vor allem die Öffentlichkeit ge-
 
 schützt werden muss, insbesondere die medizinischen Betriebe und die Institute für
@@ -2952,14 +2950,14 @@ die Kernanlagen;
 
 b.
 
-die vorbereitenden Handlungen nach Artikel 10 Absatz 2 des Bundesbeschlusses vom 6. Oktober 1978 46 zum Atomgesetz;
+die vorbereitenden Handlungen nach Artikel 10 Absatz 2 des Bundesbeschlusses vom 6. Oktober 197849 zum Atomgesetz;
 
 c.
 
-...47
+...50
 
-d.48 die Sammelstelle des Bundes für radioaktive Abfälle;
-e.49 den Empfang bzw. Versand radioaktiver Stoffe in oder aus Kernanlagen.
+d.51 die Sammelstelle des Bundes für radioaktive Abfälle;
+e.52 den Empfang bzw. Versand radioaktiver Stoffe in oder aus Kernanlagen.
 5 Bei Unklarheit über die Zuständigkeit sprechen sich die Aufsichtsbehörden gegen-
 
 seitig ab.
@@ -2967,29 +2965,9 @@ seitig ab.
 
 ber seine organisatorischen Pflichten nach Artikel 132 einhält, wenn er über ein von
 einer akkreditierten Stelle zertifiziertes Qualitätssicherungssystem verfügt.
-
-46
-47
-48
-49
-
-SR 732.01
-Aufgehoben durch Ziff. I der V vom 17. Nov. 1999 (AS 2000 107).
-Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Juli 2000
-(AS 2000 107).
-Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 107).
-
-43
-
-814.501
-
 Art. 137
 
-Strahlenschutz
-
-Kontrolle von medizinischen Anlagen und medizinischen
-Einrichtungen mit geschlossenen radioaktiven Strahlenquellen
+Kontrolle von medizinischen Anlagen und medizinischen Einrichtungen mit geschlossenen radioaktiven Strahlenquellen
 
 1 Die erste Strahlenschutzkontrolle einer medizinischen Anlage oder medizinischen
 
@@ -3002,16 +2980,32 @@ Arzt-, Zahnarzt- und Tierarztpraxen sowie Praxen von Chiropraktoren und Zahnprak
 
 praxen sowie Praxen von Chiropraktoren und Zahnpraktikern eine Wartung nach
 Artikel 74 Absatz 3 durchführen, mit einer Nachkontrolle beauftragen.
+49
+50
+51
+52
+
+SR 732.01
+Aufgehoben durch Ziff. I der V vom 17. Nov. 1999 (AS 2000 107).
+Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Juli 2000
+(AS 2000 107).
+Eingefügt durch Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 107).
+
+43
+
+814.501
+
 Art. 138
+
+Strahlenschutz
 
 Kontrolle von Ein-, Aus- und Durchfuhr
 
 1 Für die Kontrolle der Ein-, Aus- und Durchfuhr von radioaktiven Strahlenquellen
 
 erlässt die Oberzolldirektion im Einvernehmen mit dem BAG und dem BEW Weisungen.
-2 Die Zollämter stellen dem BAG von jeder Zolldeklaration nach Artikel 78 Ab-
-
-satz 2 eine Kopie bzw. eine Meldung zu. Bei der Einlagerung in ein Zollager löschen sie die Einzelbewilligung und stellen sie dem BAG zu.
+2 Die Zollämter stellen dem BAG von jeder Zolldeklaration nach Artikel 78 Absatz 2 eine Kopie bzw. eine Meldung zu. Bei der Einlagerung in ein Zolllager löschen sie die Einzelbewilligung und stellen sie dem BAG zu.
 3 Die Zollämter überprüfen im Rahmen ihrer Kontrollen bei der Ein- und Durchfuhr,
 
 ob für den Transport eine Bewilligung des BAG vorliegt.
@@ -3032,14 +3026,9 @@ ohne Zustimmung der Aufsichtsbehörde radioaktive Stoffe mit inaktiven
 Materialien mischt einzig zum Zweck, diese Verordnung nicht anwendbar
 zu machen (Art. 3 Abs. 1);
 
-b.50 eine Tätigkeit ausübt, die eine Gefährdung durch ionisierende Strahlen mit
+b.53 eine Tätigkeit ausübt, die eine Gefährdung durch ionisierende Strahlen mit
 sich bringen kann, ohne dafür über die nach den Artikeln 10–18 geforderte
 Ausbildung zu verfügen;
-
-50
-
-44
-
 c.
 
 Radiopharmazeutika ohne Zulassung des BAG in den Verkehr bringt oder
@@ -3048,13 +3037,6 @@ am Menschen anwendet (Art. 30 Abs. 1);
 d.
 
 die von ihm vermutete oder festgestellte Überschreitung eines Dosisgrenzwerts nicht sofort der Aufsichtsbehörde meldet (Art. 38);
-
-Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 107).
-
-814.501
-
-Verordnung
 
 e.
 
@@ -3077,6 +3059,11 @@ bei der Ausübung einer Tätigkeit einen Störfall verursacht.
 2 Mit Haft oder Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich oder
 
 fahrlässig:
+
+53
+
+44
+
 a.
 
 Aufgaben nicht übernimmt, die ihm nach Artikel 20 Absatz 2 Buchstabe b
@@ -3087,6 +3074,13 @@ b.
 unentschuldigt nicht an Übungen teilnimmt, zu denen er nach Artikel 123
 Absatz 3 aufgeboten wurde.
 
+Fassung gemäss Ziff. I der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 107).
+
+814.501
+
+Verordnung
+
 Art. 140
 
 Aufhebung und Änderung bisherigen Rechts
@@ -3095,21 +3089,19 @@ Aufhebung und Änderung bisherigen Rechts
 
 1.
 
-die Verordnung vom 30. Juni 1976 51 über den Strahlenschutz;
+die Verordnung vom 30. Juni 197654 über den Strahlenschutz;
 
 2.
 
-die Dosimetrieverordnung vom 11. November 198152;
+die Dosimetrieverordnung vom 11. November 198155;
 
 3.
 
-die Verordnung vom 30. August 197853 über Aus- und Weiterbildung im
+die Verordnung vom 30. August 197856 über Aus- und Weiterbildung im
 Strahlenschutz.
 
-Verordnung vom 19. Dezember 198354 über die Unfallverhütung wird wie
+2 Die Verordnung vom 19. Dezember 198357 über die Unfallverhütung wird wie
 folgt geändert:
-
-2 Die
 
 Art. 78 Abs. 3
 Aufgehoben
@@ -3120,12 +3112,6 @@ Art. 141
 1 Ärzte, Zahnärzte und Tierärzte gelten ohne eine Ausbildung nach Artikel 18 Ab-
 
 satz 2 als Sachverständige:
-
-51
-52
-53
-54
-
 a.
 
 längstens bis zum 30. September 2004, wenn sie beim Inkrafttreten dieser
@@ -3137,20 +3123,7 @@ b.
 längstens bis zum 30. September 1997, wenn sie nach dem Inkrafttreten dieser Verordnung eine Bewilligung für Anwendungen nach den Artikeln 11
 und 14 erhalten.
 
-[AS 1976 1573, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 Art. 21 Ziff. 4,
-1988 1561; SR 732.32 Art. 22 Ziff. 2]
-[AS 1981 1872]
-[AS 1978 1404]
-SR 832.30
-
-45
-
-814.501
-
-Strahlenschutz
-
 2 Ärzte und Tierärzte, die beim Inkrafttreten dieser Verordnung Anwendungen nach
-
 den Artikeln 11 Absatz 2 sowie 12–14 durchführen und dafür nicht über die in diesen Bestimmungen verlangte Sachkunde verfügen, müssen diese bis zum
 30. September 2004 nachweisen.
 3 Nach bisherigem Recht erteilte Zulassungen von Radiopharmazeutika bleiben gül-
@@ -3166,15 +3139,32 @@ Strahlenquellen müssen den Artikeln 59 und 60 spätestens ab dem 1. Oktober 200
 entsprechen.
 
 6 Die Durchleuchtung darf mit bewilligten Anlagen ohne Bildverstärker und ohne
-
 automatischer Dosisleistungsregulierung bis längstens zum 30. September 1996
 durchgeführt werden.
+
+54
+55
+56
+57
+
+[AS 1976 1573, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 Art. 21 Ziff. 4,
+1988 1561, 1991 1459 Art. 22 Ziff. 2]
+[AS 1981 1872]
+[AS 1978 1404]
+SR 832.30
+
+45
+
+814.501
+
+Strahlenschutz
+
 7 Reihenuntersuchungen
 
 dürfen mit bewilligten Anlagen mit Schirmbildverfahren
 ohne Bildverstärker bis längstens zum 30. September 1999 durchgeführt werden.
 Für Thorax-Reihenuntersuchungen mit Bildverstärker- und Speicherfoliensystemen
-gilt Artikel 27 Absatz 1.55
+gilt Artikel 27 Absatz 1.58
 
 8 Nach bisherigem Recht erteilte unbefristete Bewilligungen, Anerkennungen nach
 
@@ -3211,7 +3201,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1994 in Kraft.
 
-55
+58
 
 46
 
@@ -3222,7 +3212,7 @@ Verordnung
 
 814.501
 
-Anhang 1 56
+Anhang 159
 (Art. 4)
 
 Begriffsbestimmungen
@@ -3249,7 +3239,7 @@ Becquerel (Bq)
 Einheit für die Aktivität eines Radionuklids. 1 Bq = 1 Zerfall pro Sekunde. Das
 Becquerel ersetzt die frühere Einheit Curie (Ci). (1 Ci = 3,7×1010 Bq).
 
-56
+59
 
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
@@ -3305,7 +3295,7 @@ Neutronen, mit Energie
 20
 
 – unter 10 keV
-– 10 keV bis100 keV
+– 10 keV bis 100 keV
 – 100 keV bis 2 MeV
 – 2 MeV bis 20 MeV
 – über 20 MeV
@@ -3323,7 +3313,7 @@ Wichtungsfaktoren für Gewebe
 Gewebe oder Organ
 
 Wichtungsfaktoren
-für Gewebe, w T
+für Gewebe, wT
 
 Gonaden
 Knochenmark (rot)
@@ -3364,7 +3354,7 @@ Strahlung;
 
 b.
 
-die Grösse H'(0,07) (Richtungs-Äquivalentdosis) bei Strahlung geringer
+die Grösse H’(0,07) (Richtungs-Äquivalentdosis) bei Strahlung geringer
 Eindringtiefe.
 
 Dosis, Personen-Tiefendosis Hp(10) [Kurzbezeichnung Hp]
@@ -3384,8 +3374,8 @@ Strahlenschutz
 suchungen und durchleuchtungsgestützte Interventionen zählen ebenfalls dazu.
 Nicht als dosisintensive diagnostische Anwendungen gelten Durchleuchtungen der
 peripheren Extremitäten inklusive Ellbogen resp. inklusive oberes Sprunggelenk.
-Dosis, Richtungs-Äquivalentdosis H'(0,07)
-Die Richtungs-Äquivalentdosis H'(0,07) am interessierenden Punkt im tatsächlichen
+Dosis, Richtungs-Äquivalentdosis H’(0,07)
+Die Richtungs-Äquivalentdosis H’(0,07) am interessierenden Punkt im tatsächlichen
 Strahlungsfeld ist die Äquivalentdosis im zugehörigen aufgeweiteten Strahlungsfeld
 auf einem festgelegten Radius der ICRU-Kugel in der Tiefe 0,07 mm.
 Dosimeter
@@ -3394,7 +3384,7 @@ Eichung
 Amtliche Prüfung und Bestätigung, dass ein einzelnes Strahlenmessgerät (Messmittel) den gesetzlichen Vorschriften entspricht.
 Einfuhr/Ausfuhr
 Als Ein- oder Ausfuhr gilt die definitive wie die vorübergehende Ein- oder Ausfuhr.
-Als Einfuhr gilt auch die Einlagerung in ein Zollager.
+Als Einfuhr gilt auch die Einlagerung in ein Zolllager.
 Gegenstände des täglichen Gebrauchs
 Gegenstände wie Wäsche und Kleidungsstücke, Mobiliar, Haushalteinrichtungen
 und ähnliches, jedoch ohne Baumaterialien.
@@ -3534,8 +3524,7 @@ die Sicherheit einer Anlage oder eines Gegenstandes beeinträchtigt wird
 
 b.
 
-das zu einer Überschreitung eines Immissionsgrenzwerts oder des Dosisgrenzwerts für nichtberuflich strahlenexponierte Personen führen kann
-(radiologischer Störfall); oder
+das zu einer Überschreitung eines Immissionsgrenzwerts oder des Dosisgrenzwerts für nichtberuflich strahlenexponierte Personen führen kann (radiologischer Störfall); oder
 
 c.
 
@@ -3562,22 +3551,9 @@ Kontamination verursachen können.
 Summenregel
 Regel zur Überprüfung der Einhaltung von Aktivitätsgrenzwerten bei Nuklidgemischen. Dabei werden die verschiedenen Nuklide entsprechend ihrer Gefährdung gewichtet. Wenn die folgenden Ungleichungen erfüllt sind, so liegen die Gemische
 unter der Freigrenze bzw. unter dem Richtwert für die Oberflächenkontamination.
-a1
-a
-a
-+ 2 +L+ n <1
-LE1 LE 2
-LE n
 a1,a2,...an: spezifische Aktivitäten der Nuklide 1, 2, ... n in Bq/kg.
-LE1,LE2,...LEn: Freigrenzen der Nuklide 1, 2, ... n in Bq/kg gemäss Anhang 3
-Spalte 9
-c1
-c
-c
-+ 2 +L+ n <1
-CS1 CS 2
-CS n
-c1,c2,...cn: Kontaminationswerte der Nuklide 1, 2, ... n in Bq/cm 2
+LE1,LE2,...LEn: Freigrenzen der Nuklide 1, 2, ... n in Bq/kg gemäss Anhang 3 Spalte 9
+c1,c2,...cn: Kontaminationswerte der Nuklide 1, 2, ... n in Bq/cm2
 CS1,CS2,...CSn: Richtwert für die Oberflächenkontamination der Nuklide 1, 2, ... n
 in Bq/cm2 gemäss Anhang 3, Spalte 12
 Triagemessung
@@ -3590,19 +3566,18 @@ parasitäre Strahlung vollständig umschliesst und derart abschirmt, dass die Or
 Stunde gesenkt wird und an allen zugänglichen Stellen die für nichtberuflich strahlenexponierte Personen geltenden Dosisgrenzwerte nicht überschritten werden können.
 Wartung
 Sicherstellung der Funktionalität und Sicherheit einer Einrichtung durch vorbeugende Massnahmen und Durchführung einer Zustandsprüfung.
-
-54
-
-Verordnung
-
-814.501
-
 Zone, kontrollierte
 Kontrollierte Zonen sind:
 a.
 
+54
+
 Arbeitsbereiche für den Umgang mit offenen radioaktiven Strahlenquellen
 nach Art. 69;
+
+Verordnung
+
+814.501
 
 b.
 
@@ -3638,7 +3613,7 @@ Erfüllung vorgegebener Erfordernisse.
 
 Strahlenschutz
 
-Anhang 2 57
+Anhang 260
 (Art. 1 Abs. 1 und 2 Abs. 1)
 
 Geltungsbereich
@@ -3668,10 +3643,9 @@ Dosisleistung
 Feste Stoffe
 
 Ortsdosisleistung in
-10 cm von der
-Oberfläche nach Abzug
-des Untergrundes:
-0,1 µSv pro Stunde
+10 cm von der Oberfläche nach Abzug des
+Untergrundes: 0,1 µSv
+pro Stunde
 
 Feste Stoffe
 
@@ -3696,8 +3670,7 @@ Freigrenze nach
 Anhang 3 Spalte 9
 1/300 Richtwert nach
 
-Gase und Luft
-(inklusive Radon)
+Gase und Luft (inklusive Radon)
 
 Anhang 3 Spalte 11
 
@@ -3705,24 +3678,20 @@ Lebensmittel
 
 Toleranz-, respektive
 Grenzwerte nach der
-Verordnung über
-Fremd- und
-Inhaltsstoffe in
-Lebensmitteln58
+Verordnung des EDI
+vom 26. Juni 199561
+über Fremd- und Inhaltsstoffe in Lebensmitteln
 
 Gegenstände des
 täglichen Gebrauchs
 
 1% der Freigrenze
 Freigrenze nach
-nach Anhang 3
-Anhang 3 Spalte 9
-Spalte 9 für künstlich
-hergestellte
-Radionuklide
+nach Anhang 3 Spal- Anhang 3 Spalte 9
+te 9 für künstlich hergestellte Radionuklide
 
-57
-58
+60
+61
 
 56
 
@@ -3775,10 +3744,9 @@ Dosisleistung
 Feste Abfälle
 
 Ortsdosisleistung in
-10 cm von der
-Oberfläche nach Abzug
-des Untergrundes:
-0,1 µSv pro Stunde
+10 cm von der Oberfläche nach Abzug des
+Untergrundes: 0,1 µSv
+pro Stunde
 
 Feste Abfälle
 
@@ -3790,119 +3758,28 @@ Flüssige Abfälle
 Freigrenze nach
 Anhang 3 Spalte 9
 
-100fache Freigrenze
-nach Anhang 3
-Spalte 9 pro Monat
-
 Abwässer
 
 1% der Freigrenze
+100fache Freigrenze
 nach Anhang 3
-Spalte 9 (im
-Wochenmittel im
-Abwasser
+nach Anhang 3
+Spalte 9 (im Wochen- Spalte 9 pro Monat
+mittel im Abwasser
 des Arbeitsbereichs)
+
+Gasförmige Abfälle,
+eingeschlossen
 
 100fache Freigrenze
 nach Anhang 3
 Spalte 9 pro Monat
-
-Gasförmige Abfälle,
-eingeschlossen
 
 Bewilligungsgrenze
 nach Anhang 3
 Spalte 10
 
 57
-
-814.501
-
-Strahlenschutz
-
-Anhang 3 59
-
-Daten für den operationellen Strahlenschutz
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
-
-LE
-LA
-Bq
-Bq/kg
-bzw. LEabs
-Bq
-
-CA
-Bq/m3
-
-CS
-Instabiles
-Bq/cm2 Tochternuklid
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-H-3
-H-3, HTO
-H-3, Gas [7]
-Be-7
-Be-10
-C-11
-C-11 Monoxyd
-C-11 Dioxyd
-C-14
-C-14 Monoxyd
-C-14 Dioxyd
-N-13
-O-15
-F-18
-Na-22
-Na-24
-Mg-28 / Al-28
-Al-26
 
 12.35 a
 12.35 a
@@ -3921,11 +3798,47 @@ Al-26
 2.602 a
 15 h
 20.91 h
-7.16 E5 a
 
-β−
-β−
-β−
+H-3
+H-3, HTO
+H-3, Gas [7]
+Be-7
+Be-10
+C-11
+C-11 Monoxyd
+C-11 Dioxyd
+C-14
+C-14 Monoxyd
+C-14 Dioxyd
+N-13
+O-15
+F-18
+Na-22
+Na-24
+Mg-28 / Al-28
+
+58
+
+2.8 E-11
+1.1 E-09
+2.4 E-11
+1.2 E-12
+2.2 E-12
+5.8 E-10
+8.0 E-13
+6.5 E-12
+
+4.9 E-11
+3.2 E-09
+4.3 E-10
+2.2 E-09
+
+9.3 E-11
+2.0 E-09
+5.3 E-10
+1.7 E-09
+
+β
 ε, γ
 β−
 ε, β +
@@ -3940,7 +3853,6 @@ Al-26
 ε, β +, γ
 β −, γ
 β −, γ
-ε, β +, γ
 
 4.1 E-11
 1.8 E-11
@@ -3954,8 +3866,50 @@ Al-26
 8.0 E-13
 6.5 E-12
 
+β−
+β−
+−
 4.2 E-11
 1.8 E-11
+
+5
+
+4
+
+3
+
+eing
+Sv/Bq
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+<1
+<1
+<1
+<1
+2000
+1000
+200
+1000
+1000
+2000
+2000
+1000
+2000
+
+<0.001
+0.160
+0.161
+0.160
+0.330
+0.506
+0.529
+
+7
 
 <0.001
 <0.001
@@ -3964,12 +3918,18 @@ Al-26
 <0.001
 0.160
 
-<1
-<1
-<1
-<1
-2000
-1000
+6
+
+8
+
+1.7
+1.7
+1.7
+1.6
+1.9
+3.1
+
+0.3
 
 <0.1
 <0.1
@@ -3978,40 +3938,33 @@ Al-26
 1.6
 1.7
 
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
+
+Beurteilungsgrössen
+
 2 E+05
-6 E+05
-
-<0.001
-
-200
-
-0.3
+3 E+03
+2 E+04
+5 E+03
 
 2 E+04
 
-0.160
-0.161
-0.160
-0.330
-0.506
-0.529
-0.382
+4 E+05
+9 E+03
+4 E+05
 
-1000
-1000
-2000
-2000
-1000
-2000
-1000
+2 E+05
+6 E+05
 
-1.7
-1.7
-1.7
-1.6
-1.9
-3.1
-1.5
+9
 
 1 E+08
 3 E+08
@@ -4030,7 +3983,15 @@ Al-26
 3 E+06
 9 E+06
 3 E+06
-4 E+05
+
+10
+
+LE
+LA
+Bq
+Bq/kg
+bzw. LEabs
+Bq
 
 2 E+05
 5 E+05
@@ -4049,158 +4010,63 @@ Al-26
 4 E+03
 3 E+04
 6 E+03
-4 E+02
 
-59
-
-58
-
-9.3 E-11
-2.0 E-09
-5.3 E-10
-1.7 E-09
-1.4 E-08
-
-2.8 E-11
-1.1 E-09
-2.4 E-11
-1.2 E-12
-2.2 E-12
-5.8 E-10
-8.0 E-13
-6.5 E-12
-
-4.9 E-11
-3.2 E-09
-4.3 E-10
-2.2 E-09
-3.5 E-09
-
-7
-
-8
-
-Fassung gemäss Ziff. II der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 107).
-
-4 E+05
-9 E+03
-4 E+05
-
-2 E+05
-3 E+03
-2 E+04
-5 E+03
-3 E+03
-
-13
-
-1000
-1000
-1000
-3
-3
-30
-3
-3
-3
-3
-3
-3
-3
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
-
-LE
-LA
-Bq/kg
-Bq
-bzw. LEabs
-Bq
+11
 
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3
+3
+3
+3
+3
+3
+
+30
+
+1000
+3
+3
+
+1000
+1000
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+Anhang 362
+
+814.501
+
+Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 2000 107). Bereinigt gemäss Ziff. II der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2894).
 
 2
 
-3
+1
 
-4
+62
 
-5
+Halbwertszeit
 
-6
+Nuklid
 
-9
+Daten für den operationellen Strahlenschutz
 
-10
+Strahlenschutz
 
-11
+2
 
-12
-
-Si-31
-Si-32
-P-30
-P-32
-P-33
-S-35 (anorg.)
-S-35 (org.)
-Cl-36
-Cl-38
-Cl-39
-Ar-37
-Ar-39
-Ar-41
-K-38
-K-40
-K-42
-K-43
-K-44
-K-45
-Ca-41
-Ca-45
-Ca-47
-Sc-43
-Sc-44
-Sc-44m
-Sc-46
-
+7.16 E5 a
 157.3 m
 450 a
 2.499 m
@@ -4226,8 +4092,92 @@ Sc-46
 3.891 h
 3.927 h
 58.6 h
-83.83 d
 
+1
+
+Al-26
+Si-31
+Si-32
+P-30
+P-32
+P-33
+S-35 (anorg.)
+S-35 (org.)
+Cl-36
+Cl-38
+Cl-39
+Ar-37
+Ar-39
+Ar-41
+K-38
+K-40
+K-42
+K-43
+K-44
+K-45
+Ca-41
+Ca-45
+Ca-47
+Sc-43
+Sc-44
+Sc-44m
+
+59
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+3.5 E-09
+1.6 E-10
+5.6 E-10
+2.4 E-09
+2.4 E-10
+1.9 E-10
+7.7 E-10
+9.3 E-10
+1.2 E-10
+8.5 E-11
+
+6.2 E-09
+4.3 E-10
+2.5 E-10
+8.4 E-11
+5.4 E-11
+2.9 E-10
+7.6 E-10
+1.6 E-09
+1.9 E-10
+3.5 E-10
+2.4 E-09
+
+1.4 E-08
+1.1 E-10
+5.5 E-08
+
+2.9 E-09
+1.3 E-09
+1.1 E-09
+1.2 E-10
+5.1 E-09
+7.3 E-11
+7.6 E-11
+
+3.0 E-09
+2.0 E-10
+2.6 E-10
+3.7 E-11
+2.8 E-11
+1.9 E-10
+2.3 E-09
+2.1 E-09
+1.8 E-10
+3.0 E-10
+2.0 E-09
+
+ε, β +, γ
 β −, γ
 β−
 ε, β +, γ
@@ -4253,95 +4203,23 @@ Sc-46
 ε, β +, γ
 ε, β +, γ
 ε, γ
-β −, γ
 
-1.1 E-10
-5.5 E-08
+5
 
-1.6 E-10
-5.6 E-10
+4
 
-6 E+04
-2 E+04
+3
 
-5 E+07
-9 E+04
+eing
+Sv/Bq
 
-1 E+05
-3 E+01
+einh
+Sv/Bq
 
-2.9 E-09
-1.3 E-09
-1.1 E-09
-1.2 E-10
-5.1 E-09
-7.3 E-11
-7.6 E-11
+Zerfallsart/
+Strahlenart
 
-2.4 E-09
-2.4 E-10
-1.9 E-10
-7.7 E-10
-9.3 E-10
-1.2 E-10
-8.5 E-11
-
-4 E+03
-4 E+04
-5 E+04
-1 E+04
-1 E+04
-8 E+04
-1 E+05
-
-2 E+06
-4 E+06
-5 E+06
-4 E+07
-1 E+06
-7 E+07
-7 E+07
-1 E+14
-3 E+10
-5 E+07
-
-2 E+03
-1 E+04
-1 E+04
-7 E+04
-1 E+03
-4 E+04 [3]
-2 E+05
-1 E+11
-7 E+06 [4]
-5 E+04
-
-3.0 E-09
-2.0 E-10
-2.6 E-10
-3.7 E-11
-2.8 E-11
-1.9 E-10
-2.3 E-09
-2.1 E-09
-1.8 E-10
-3.0 E-10
-2.0 E-09
-4.8 E-09
-
-6.2 E-09
-4.3 E-10
-2.5 E-10
-8.4 E-11
-5.4 E-11
-2.9 E-10
-7.6 E-10
-1.6 E-09
-1.9 E-10
-3.5 E-10
-2.4 E-09
-1.5 E-09
-
+0.382
 <0.001
 <0.001
 0.371
@@ -4367,53 +4245,12 @@ Sc-46
 0.174
 0.324
 0.045
-0.299
 
-2 E+03
-2 E+04
-4 E+04
-1 E+05
-2 E+05
-3 E+04
-1 E+04
-6 E+03
-5 E+04
-3 E+04
-4 E+03
-7 E+03
-
-2 E+06
-3 E+07
-2 E+07
-1 E+08
-2 E+08
-3 E+07
-2 E+06
-2 E+06
-3 E+07
-2 E+07
-3 E+06
-1 E+06
-
-3 E+03
-2 E+04
-4 E+04
-3 E+05
-5 E+05
-3 E+04
-5 E+03
-4 E+03
-1 E+05
-7 E+04
-4 E+03
-1 E+03
-
-59
+6
 
 7
 
-8
-
+1000
 1000
 500
 900
@@ -4439,8 +4276,10 @@ Sc-46
 1000
 1000
 200
-1000
 
+8
+
+1.5
 1.6
 0.6
 1.7
@@ -4466,56 +4305,6 @@ Sc-46
 1.4
 1.7
 0.2
-1.2
-
-13
-
-3
-3→ P-32
-3
-3
-10
-30
-30
-3
-3
-3→ Ar-39
-
-3
-3
-3
-3
-3
-3
-300
-10
-3→ Sc-47
-3
-3
-3→ Sc-44 [6]
-3
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -4527,6 +4316,63 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+2 E+03
+2 E+04
+4 E+04
+1 E+05
+2 E+05
+3 E+04
+1 E+04
+6 E+03
+5 E+04
+3 E+04
+4 E+03
+
+4 E+03
+4 E+04
+5 E+04
+1 E+04
+1 E+04
+8 E+04
+1 E+05
+
+3 E+03
+6 E+04
+2 E+04
+
+9
+
+2 E+06
+3 E+07
+2 E+07
+1 E+08
+2 E+08
+3 E+07
+2 E+06
+2 E+06
+3 E+07
+2 E+07
+3 E+06
+
+2 E+06
+4 E+06
+5 E+06
+4 E+07
+1 E+06
+7 E+07
+7 E+07
+1 E+14
+3 E+10
+5 E+07
+
+4 E+05
+5 E+07
+9 E+04
+
+10
+
 LE
 LA
 Bq/kg
@@ -4534,231 +4380,79 @@ Bq
 bzw. LEabs
 Bq
 
+3 E+03
+2 E+04
+4 E+04
+3 E+05
+5 E+05
+3 E+04
+5 E+03
+4 E+03
+1 E+05
+7 E+04
+4 E+03
+
+2 E+03
+1 E+04
+1 E+04
+7 E+04
+1 E+03
+4 E+04 [3]
+2 E+05
+1 E+11
+7 E+06 [4]
+5 E+04
+
+4 E+02
+1 E+05
+3 E+01
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3
+3
+3
+3
+3
+3
+300
+10
+3 → Sc-47
+3
+3
+3 → Sc-44 [6]
+
+3
+3
+3 → P-32
+3
+3
+10
+30
+30
+3
+3
+3 → Ar-39
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-7.3 E-10
-1.6 E-09
-6.1 E-11
-7.2 E-08
-1.5 E-10
-5.0 E-11
-2.7 E-09
-2.6 E-11
-2.5 E-10
-5.9 E-11
-3.6 E-11
-6.8 E-11
-1.8 E-09
-5.0 E-11
-3.6 E-11
-1.2 E-09
-2.0 E-10
-9.5 E-10
-9.2 E-10
-3.2 E-09
-3.3 E-07
-8.3 E-10
-4.9 E-09
-6.0 E-10
-1.7 E-09
-1.7 E-11
-1.7 E-08
-
-5.4 E-10
-1.7 E-09
-8.2 E-11
-5.8 E-09
-1.5 E-10
-6.3 E-11
-2.0 E-09
-1.8 E-11
-2.0 E-10
-6.1 E-11
-3.8 E-11
-9.3 E-11
-1.8 E-09
-6.9 E-11
-3.0 E-11
-7.1 E-10
-2.5 E-10
-1.4 E-09
-3.3 E-10
-1.8 E-09
-1.1 E-07
-1.1 E-09
-2.5 E-09
-2.1 E-10
-7.4 E-10
-2.4 E-11
-3.4 E-09
-
-0.017
-0.495
-0.001
-0.026
-0.136
-0.156
-0.432
-<0.001
-0.071
-0.166
-0.005
-0.159
-0.510
-0.389
-<0.001
-0.126
-0.275
-0.116
-<0.001
-0.175
-<0.001
-0.302
-0.485
-0.021
-0.147
-<0.001
-0.366
-
-2 E+04
-6 E+03
-1 E+05
-2 E+03
-7 E+04
-2 E+05
-5 E+03
-6 E+05
-5 E+04
-2 E+05
-3 E+05
-1 E+05
-6 E+03
-1 E+05
-3 E+05
-1 E+04
-4 E+04
-7 E+03
-3 E+04
-6 E+03
-9 E+01
-9 E+03
-4 E+03
-5 E+04
-1 E+04
-4 E+05
-3 E+03
-
-7 E+06
-3 E+06
-8 E+07
-7 E+04
-3 E+07
-1 E+08
-2 E+06
-2 E+08
-2 E+07
-8 E+07
-1 E+08
-7 E+07
-3 E+06
-1 E+08
-1 E+08
-4 E+06
-3 E+07
-5 E+06
-5 E+06
-2 E+06
-2 E+04
-6 E+06
-1 E+06
-8 E+06
-3 E+06
-3 E+08
-9 E+04
-
-1 E+04
-7 E+03
-3 E+05
-3 E+02
-2 E+05
-4 E+05
-3 E+03
-9 E+04
-3 E+04
-1 E+05
-2 E+05
-1 E+05
-5 E+03
-2 E+05
-2 E+05
-7 E+03
-4 E+04
-9 E+03
-9 E+03
-3 E+03
-3 E+01
-1 E+04
-2 E+03
-1 E+04
-5 E+03
-5 E+05
-5 E+02
-
-Sc-47
-Sc-48
-Sc-49
-Ti-44
-Ti-45
-V-47
-V-48
-V-49
-Cr-48
-Cr-49
-Cr-51
-Mn-51
-Mn-52
-Mn-52m
-Mn-53
-Mn-54
-Mn-56
-Fe-52
-Fe-55
-Fe-59
-Fe-60
-Co-55
-Co-56
-Co-57
-Co-58
-Co-58m
-Co-60
-
-60
-
+83.83 d
 3.351 d
 43.7 h
 57.4 m
@@ -4783,10 +4477,74 @@ Co-60
 17.54 h
 78.76 d
 270.9 d
-70.80 d
-9.15 h
-5.271 a
 
+1
+
+Sc-46
+Sc-47
+Sc-48
+Sc-49
+Ti-44
+Ti-45
+V-47
+V-48
+V-49
+Cr-48
+Cr-49
+Cr-51
+Mn-51
+Mn-52
+Mn-52m
+Mn-53
+Mn-54
+Mn-56
+Fe-52
+Fe-55
+Fe-59
+Fe-60
+Co-55
+Co-56
+Co-57
+
+60
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4
+
+4.8 E-09
+7.3 E-10
+1.6 E-09
+6.1 E-11
+7.2 E-08
+1.5 E-10
+5.0 E-11
+2.7 E-09
+2.6 E-11
+2.5 E-10
+5.9 E-11
+3.6 E-11
+6.8 E-11
+1.8 E-09
+5.0 E-11
+3.6 E-11
+1.2 E-09
+2.0 E-10
+9.5 E-10
+9.2 E-10
+3.2 E-09
+3.3 E-07
+8.3 E-10
+4.9 E-09
+6.0 E-10
+
+3
+
+β −, γ
 β −, γ
 β −, γ
 −
@@ -4813,14 +4571,75 @@ Co-60
 ε, β +, γ
 ε, β +, γ
 ε, γ
-ε, β +, γ
-γ
-β −, γ
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+1.5 E-09
+5.4 E-10
+1.7 E-09
+8.2 E-11
+5.8 E-09
+1.5 E-10
+6.3 E-11
+2.0 E-09
+1.8 E-11
+2.0 E-10
+6.1 E-11
+3.8 E-11
+9.3 E-11
+1.8 E-09
+6.9 E-11
+3.0 E-11
+7.1 E-10
+2.5 E-10
+1.4 E-09
+3.3 E-10
+1.8 E-09
+1.1 E-07
+1.1 E-09
+2.5 E-09
+2.1 E-10
+
+5
+
+eing
+Sv/Bq
+
+0.299
+0.017
+0.495
+0.001
+0.026
+0.136
+0.156
+0.432
+<0.001
+0.071
+0.166
+0.005
+0.159
+0.510
+0.389
+<0.001
+0.126
+0.275
+0.116
+<0.001
+0.175
+<0.001
+0.302
+0.485
+0.021
+
+6
 
 7
 
-8
-
+1000
 1000
 2000
 1000
@@ -4845,10 +4664,10 @@ Co-60
 1000
 300
 100
-300
-10
-1000
 
+8
+
+1.2
 1.3
 1.7
 1.6
@@ -4873,61 +4692,6 @@ Co-60
 1.4
 0.6
 0.1
-0.3
-<0.1
-1.1
-
-13
-
-3
-3
-3
-30→ Sc-44 [6]
-3
-3
-3
-100
-100→ V-48 [6]
-3→ V-49
-100
-3→ Cr-51
-10
-3→ Mn-52
-1000
-100
-3
-3→ Mn-52m [6]
-300
-3
-3→ Co-60m
-3→ Fe-55
-10
-100
-30
-1000→ Co-58 [6]
-3
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -4939,6 +4703,64 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+7 E+03
+2 E+04
+6 E+03
+1 E+05
+2 E+03
+7 E+04
+2 E+05
+5 E+03
+6 E+05
+5 E+04
+2 E+05
+3 E+05
+1 E+05
+6 E+03
+1 E+05
+3 E+05
+1 E+04
+4 E+04
+7 E+03
+3 E+04
+6 E+03
+9 E+01
+9 E+03
+4 E+03
+5 E+04
+
+9
+
+1 E+06
+7 E+06
+3 E+06
+8 E+07
+7 E+04
+3 E+07
+1 E+08
+2 E+06
+2 E+08
+2 E+07
+8 E+07
+1 E+08
+7 E+07
+3 E+06
+1 E+08
+1 E+08
+4 E+06
+3 E+07
+5 E+06
+5 E+06
+2 E+06
+2 E+04
+6 E+06
+1 E+06
+8 E+06
+
+10
+
 LE
 LA
 Bq/kg
@@ -4946,203 +4768,79 @@ Bq
 bzw. LEabs
 Bq
 
+1 E+03
+1 E+04
+7 E+03
+3 E+05
+3 E+02
+2 E+05
+4 E+05
+3 E+03
+9 E+04
+3 E+04
+1 E+05
+2 E+05
+1 E+05
+5 E+03
+2 E+05
+2 E+05
+7 E+03
+4 E+04
+9 E+03
+9 E+03
+3 E+03
+3 E+01
+1 E+04
+2 E+03
+1 E+04
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3
+3
+3
+3
+30 → Sc-44 [6]
+3
+3
+3
+100
+100 → V-48 [6]
+3 → V-49
+100
+3 → Cr-51
+10
+3 → Mn-52
+1000
+100
+3
+3 → Mn-52m [6]
+300
+3
+3 → Co-60m
+3 → Fe-55
+10
+100
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
-2
-
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-1.7 E-12
-7.4 E-11
-4.7 E-11
-8.6 E-10
-8.7 E-10
-6.3 E-11
-1.5 E-10
-1.8 E-10
-3.0 E-09
-7.0 E-11
-1.2 E-10
-1.2 E-10
-3.4 E-10
-9.4 E-10
-7.9 E-11
-3.9 E-09
-3.1 E-11
-3.3 E-10
-2.4 E-10
-1.4 E-09
-3.7 E-11
-1.2 E-09
-1.9 E-10
-1.0 E-10
-3.1 E-11
-1.1 E-09
-2.6 E-10
-
-0.001
-0.017
-0.436
-0.260
-0.278
-<0.001
-<0.001
-0.081
-0.039
-0.596
-0.128
-0.030
-0.018
-0.319
-0.175
-0.086
-<0.001
-0.067
-0.240
-0.026
-0.183
-0.877
-0.025
-0.149
-0.001
-0.386
-0.052
-
-6 E+06
-1 E+05
-2 E+05
-1 E+04
-1 E+04
-2 E+05
-7 E+04
-6 E+04
-3 E+03
-1 E+05
-8 E+04
-8 E+04
-3 E+04
-1 E+04
-1 E+05
-3 E+03
-3 E+05
-3 E+04
-4 E+04
-7 E+03
-3 E+05
-8 E+03
-5 E+04
-1 E+05
-3 E+05
-9 E+03
-4 E+04
-
-4 E+09
-7 E+07
-1 E+08
-5 E+06
-7 E+06
-2 E+07
-1 E+07
-4 E+07
-3 E+06
-8 E+07
-4 E+07
-3 E+07
-9 E+06
-8 E+06
-8 E+07
-2 E+06
-1 E+08
-2 E+07
-2 E+07
-3 E+06
-2 E+08
-7 E+06
-2 E+07
-6 E+07
-2 E+08
-6 E+06
-3 E+07
-
-7 E+06
-1 E+05
-2 E+05
-9 E+03
-1 E+04
-4 E+04
-2 E+04
-6 E+04
-4 E+03
-1 E+05
-7 E+04
-6 E+04
-1 E+04
-1 E+04
-1 E+05
-3 E+03
-2 E+05
-3 E+04
-3 E+04
-6 E+03
-3 E+05
-1 E+04
-3 E+04
-1 E+05
-3 E+05
-1 E+04
-4 E+04
-
-Co-60m
-Co-61
-Co-62m
-Ni-56
-Ni-57
-Ni-59
-Ni-63
-Ni-65
-Ni-66 / Cu-66
-Cu-60
-Cu-61
-Cu-64
-Cu-67
-Zn-62 / Cu-62
-Zn-63
-Zn-65
-Zn-69
-Zn-69m
-Zn-71m
-Zn-72
-Ga-65
-Ga-66
-Ga-67
-Ga-68
-Ga-70
-Ga-72
-Ga-73
-
-61
-
+70.80 d
+9.15 h
+5.271 a
 10.47 m
 1.65 h
 13.91 m
@@ -5165,18 +4863,67 @@ Ga-73
 46.5 h
 15.2 m
 9.40 h
-78.26 h
-68.0 m
-21.15 m
-14.1 h
-4.91 h
 
-β −, γ
-β −, γ
+Co-58
+Co-58m
+Co-60
+Co-60m
+Co-61
+Co-62m
+Ni-56
+Ni-57
+Ni-59
+Ni-63
+Ni-65
+Ni-66 / Cu-66
+Cu-60
+Cu-61
+Cu-64
+Cu-67
+Zn-62 / Cu-62
+Zn-63
+Zn-65
+Zn-69
+Zn-69m
+Zn-71m
+Zn-72
+Ga-65
+Ga-66
+
+61
+
+AS 2000 934
+
+2
+
+1
+
+63
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+4
+
+3
+
+ε, β , γ
+1.7 E-09
+γ
+1.7 E-11
 −
-
+1.7 E-08
+β ,γ
+−
+β ,γ
 1.2 E-12
+−
+β ,γ
 7.5 E-11
+−
 β ,γ
 3.7 E-11
 ε, γ
@@ -5204,8 +4951,8 @@ Ga-73
 6.6 E-10
 ε, β +, γ
 6.1 E-11
-ε, β +, γ
 2.8 E-09
+ε, β +, γ
 −
 4.3 E-11
 β ,γ
@@ -5216,31 +4963,87 @@ Ga-73
 β ,γ
 2.4 E-10
 −
-1.5 E-09
 β ,γ
+1.5 E-09
 +
 ε, β , γ
 2.9 E-11
 +
 7.1 E-10
 ε, β , γ
-ε, γ
-2.8 E-10
+
 +
-ε, β , γ
-8.1 E-11
-−
-2.6 E-11
-ε, β , γ
-β −, γ
-8.4 E-10
-2.0 E-10
-β −, γ
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+7.4 E-10
+2.4 E-11
+3.4 E-09
+1.7 E-12
+7.4 E-11
+4.7 E-11
+8.6 E-10
+8.7 E-10
+6.3 E-11
+1.5 E-10
+1.8 E-10
+3.0 E-09
+7.0 E-11
+1.2 E-10
+1.2 E-10
+3.4 E-10
+9.4 E-10
+7.9 E-11
+3.9 E-09
+3.1 E-11
+3.3 E-10
+2.4 E-10
+1.4 E-09
+3.7 E-11
+1.2 E-09
+
+5
+
+eing
+Sv/Bq
+
+0.147
+<0.001
+0.366
+0.001
+0.017
+0.436
+0.260
+0.278
+<0.001
+<0.001
+0.081
+0.039
+0.596
+0.128
+0.030
+0.018
+0.319
+0.175
+0.086
+<0.001
+0.067
+0.240
+0.026
+0.183
+0.877
+
+6
 
 7
 
-8
-
+300
+10
+1000
 20
 1000
 1000
@@ -5263,12 +5066,12 @@ Ga-73
 900
 1000
 600
-30
-1000
-1000
-1000
-1000
 
+8
+
+0.3
+<0.1
+1.1
 <0.1
 1.6
 1.8
@@ -5291,63 +5094,6 @@ Ga-73
 0.9
 1.6
 1.1
-0.3
-1.5
-1.6
-1.7
-1.6
-
-13
-
-300→ Co-60 [6]
-3
-3
-30→ Co-56 [6]
-10→ Co-57
-1000
-1000
-3
-3
-3
-3
-10
-3
-3
-3
-30
-3
-3→ Zn-69
-3
-3→ Ga-72 [6]
-3→ Zn-65
-3
-30
-3
-3
-3
-3
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -5359,6 +5105,38 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+10
+
+1 E+04 3 E+06
+4 E+05 3 E+08
+1 E+0363 9 E+04
+6 E+06 4 E+09
+1 E+05 7 E+07
+2 E+05 1 E+08
+1 E+04 5 E+06
+1 E+04 7 E+06
+2 E+05 2 E+07
+7 E+04 1 E+07
+6 E+04 4 E+07
+3 E+03 3 E+06
+1 E+05 8 E+07
+8 E+04 4 E+07
+8 E+04 3 E+07
+3 E+04 9 E+06
+1 E+04 8 E+06
+1 E+05 8 E+07
+3 E+03 2 E+06
+3 E+05 1 E+08
+3 E+04 2 E+07
+4 E+04 2 E+07
+7 E+03 3 E+06
+3 E+05 2 E+08
+8 E+03 7 E+06
+
+9
+
 LE
 LA
 Bq/kg
@@ -5366,61 +5144,83 @@ Bq
 bzw. LEabs
 Bq
 
+5 E+03
+5 E+05
+5 E+02
+7 E+06
+1 E+05
+2 E+05
+9 E+03
+1 E+04
+4 E+04
+2 E+04
+6 E+04
+4 E+03
+1 E+05
+7 E+04
+6 E+04
+1 E+04
+1 E+04
+1 E+05
+3 E+03
+2 E+05
+3 E+04
+3 E+04
+6 E+03
+3 E+05
+1 E+04
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+30
+1000→ Co-58 [6]
+3
+300→ Co-60 [6]
+3
+3
+30 → Co-56 [6]
+10 → Co-57
+1000
+1000
+3
+3
+3
+3
+10
+3
+3
+3
+30
+3
+3 → Zn-69
+3
+3 → Ga-72 [6]
+3 → Zn-65
+3
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Ge-66
-Ge-67
-Ge-68
-Ge-69
-Ge-71
-Ge-75
-Ge-77
-Ge-78
-As-69
-As-70
-As-71
-As-72
-As-73
-As-74
-As-76
-As-77
-As-78
-Se-70
-Se-73
-Se-73m
-Se-75
-Se-79
-Se-81
-Se-81m
-Se-83
-Br-74
-Br-74m
-
+78.26 h
+68.0 m
+21.15 m
+14.1 h
+4.91 h
 2.27 h
 18.7 m
 288d
@@ -5444,11 +5244,62 @@ Br-74m
 119.8 d
 6.5 E4 a
 18.5 m
-57.25 m
-22.5 m
-25.3 m
-41.5 m
 
+1
+
+Ga-67
+Ga-68
+Ga-70
+Ga-72
+Ga-73
+Ge-66
+Ge-67
+Ge-68
+Ge-69
+Ge-71
+Ge-75
+Ge-77
+Ge-78
+As-69
+As-70
+As-71
+As-72
+As-73
+As-74
+As-76
+As-77
+As-78
+Se-70
+Se-73
+Se-73m
+Se-75
+Se-79
+Se-81
+
+62
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4
+
+3
+
+ε, γ
+2.8 E-10
+ε, β +, γ
+8.1 E-11
+−
+ε, β , γ
+2.6 E-11
+β −, γ
+8.4 E-10
+−
+β ,γ
+2.0 E-10
 ε, β +, γ
 1.3 E-10
 ε, β +, γ
@@ -5470,8 +5321,8 @@ Br-74m
 1.4 E-10
 ε, β +, γ
 3.5 E-11
-ε, β +, γ
 1.2 E-10
+ε, β +, γ
 ε, β +, γ
 5.0 E-10
 +
@@ -5483,17 +5334,17 @@ Br-74m
 −
 ε, β , β , γ 1.8 E-09
 −
-β ,γ
 9.2 E-10
+β ,γ
 β −, γ
 4.2 E-10
 −
-1.4 E-10
 β ,γ
+1.4 E-10
 ε, β +, γ
 1.2 E-10
-ε, β +, γ
 2.4 E-10
+ε, β +, γ
 2.7 E-11
 ε, β +, γ
 ε, γ
@@ -5504,18 +5355,18 @@ Br-74m
 −
 β ,γ
 2.4 E-11
-−
-β ,γ
-6.8 E-11
-−
-5.3 E-11
-β ,γ
-+
-ε, β , γ
-6.8 E-11
-1.1 E-10
-ε, β +, γ
 
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+1.9 E-10
+1.0 E-10
+3.1 E-11
+1.1 E-09
+2.6 E-10
 1.0 E-10
 6.5 E-11
 1.3 E-09
@@ -5539,11 +5390,17 @@ Br-74m
 2.6 E-09
 2.9 E-09
 2.7 E-11
-5.9 E-11
-5.1 E-11
-8.4 E-11
-1.4 E-10
 
+5
+
+eing
+Sv/Bq
+
+0.025
+0.149
+0.001
+0.386
+0.052
 0.108
 0.407
 <0.001
@@ -5567,101 +5424,16 @@ Br-74m
 0.064
 <0.001
 0.002
-0.004
-0.362
-1.022
-1.347
 
-1 E+05
-2 E+05
-8 E+03
-4 E+04
-8 E+05
-2 E+05
-3 E+04
-8 E+04
-2 E+05
-8 E+04
-2 E+04
-6 E+03
-4 E+04
-8 E+03
-6 E+03
-3 E+04
-5 E+04
-7 E+04
-3 E+04
-2 E+05
-4 E+03
-3 E+03
-4 E+05
-2 E+05
-2 E+05
-1 E+05
-7 E+04
-
-4 E+07
-1 E+08
-6 E+05
-1 E+07
-5 E+08
-9 E+07
-1 E+07
-4 E+07
-1 E+08
-4 E+07
-1 E+07
-4 E+06
-8 E+06
-3 E+06
-5 E+06
-1 E+07
-4 E+07
-4 E+07
-2 E+07
-2 E+08
-3 E+06
-2 E+06
-2 E+08
-7 E+07
-9 E+07
-7 E+07
-5 E+07
-
-6 E+04
-2 E+05
-1 E+03
-2 E+04
-8 E+05
-2 E+05
-2 E+04
-6 E+04
-2 E+05
-7 E+04
-2 E+04
-6 E+03
-1 E+04
-5 E+03
-9 E+03
-2 E+04
-6 E+04
-7 E+04
-3 E+04
-3 E+05
-5 E+03
-3 E+03
-3 E+05
-1 E+05
-2 E+05
-1 E+05
-8 E+04
-
-62
+6
 
 7
 
-8
-
+30
+1000
+1000
+1000
+1000
 400
 1000
 10
@@ -5685,11 +5457,14 @@ Br-74m
 80
 200
 1000
-100
-1000
-1000
-900
 
+8
+
+0.3
+1.5
+1.6
+1.7
+1.6
 0.5
 1.7
 <0.1
@@ -5713,62 +5488,6 @@ Br-74m
 0.1
 0.4
 1.6
-1.1
-1.7
-1.8
-1.8
-
-13
-
-10→ Ga-66 [6]
-3→ Ga-67
-3→ Ga-68 [6]
-10
-1000
-3
-3
-3→ As-78 [6]
-3→ Ge-69
-3
-10→ Ge-71
-3
-300
-3
-3
-3
-3
-3→ As-70 [6]
-3→ As-73
-10→ Se-73
-30
-10
-3
-3→ Se-81
-3→ Br-83
-3
-3
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -5780,6 +5499,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+5 E+04
+1 E+05
+3 E+05
+9 E+03
+4 E+04
+1 E+05
+2 E+05
+8 E+03
+4 E+04
+8 E+05
+2 E+05
+3 E+04
+8 E+04
+2 E+05
+8 E+04
+2 E+04
+6 E+03
+4 E+04
+8 E+03
+6 E+03
+3 E+04
+5 E+04
+7 E+04
+3 E+04
+2 E+05
+4 E+03
+3 E+03
+4 E+05
+
+9
+
+2 E+07
+6 E+07
+2 E+08
+6 E+06
+3 E+07
+4 E+07
+1 E+08
+6 E+05
+1 E+07
+5 E+08
+9 E+07
+1 E+07
+4 E+07
+1 E+08
+4 E+07
+1 E+07
+4 E+06
+8 E+06
+3 E+06
+5 E+06
+1 E+07
+4 E+07
+4 E+07
+2 E+07
+2 E+08
+3 E+06
+2 E+06
+2 E+08
+
+10
+
 LE
 LA
 Bq/kg
@@ -5787,33 +5570,232 @@ Bq
 bzw. LEabs
 Bq
 
+3 E+04
+1 E+05
+3 E+05
+1 E+04
+4 E+04
+6 E+04
+2 E+05
+1 E+03
+2 E+04
+8 E+05
+2 E+05
+2 E+04
+6 E+04
+2 E+05
+7 E+04
+2 E+04
+6 E+03
+1 E+04
+5 E+03
+9 E+03
+2 E+04
+6 E+04
+7 E+04
+3 E+04
+3 E+05
+5 E+03
+3 E+03
+3 E+05
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+30
+3
+3
+3
+3
+10 → Ga-66 [6]
+3 → Ga-67
+3→ Ga-68 [6]
+10
+1000
+3
+3
+3 → As-78 [6]
+3 → Ge-69
+3
+10 → Ge-71
+3
+300
+3
+3
+3
+3
+3 → As-70 [6]
+3 → As-73
+10 → Se-73
+30
+10
+3
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
+57.25 m
+22.5 m
+25.3 m
+41.5 m
+98 m
+16.2 h
+56 h
+17.4 m
+4.42 h
+35.30 h
+2.39 h
+31.80 m
+35.04 h
+2.1 E5 a
+1.83 h
+10.72 a
+4.48 h
+76.3 m
+2.84 h
+3.18 m
+22.9 m
+4.58 h
+32 m
+6.2 h
+86.2 d
+32.77 d
+18.66 d
+4.7 E10 a
+
+1
+
+Se-81m
+Se-83
+Br-74
+Br-74m
+Br-75
+Br-76
+Br-77
+Br-80
+Br-80m
+Br-82
+Br-83
+Br-84
+Kr-79
+Kr-81
+Kr-83m
+Kr-85
+Kr-85m
+Kr-87
+Kr-88
+Kr-89
+Rb-79
+Rb-81
+Rb-81m
+Rb-82m
+Rb-83
+Rb-84
+Rb-86
+Rb-87
+
+63
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
 
 4
 
-5
+3
 
-6
+6.8 E-11
+β ,γ
+5.3 E-11
+ε, β +, γ
+6.8 E-11
+ε, β +, γ
+1.1 E-10
+ε, β +, γ
+8.5 E-11
++
+ε, β , γ
+5.8 E-10
++
+ε, β , γ
+1.3 E-10
++
+−
+ε, β , β , γ 1.7 E-11
+γ
+1.0 E-10
+β −, γ
+8.8 E-10
+−
+β ,γ
+6.7 E-11
+−
+β ,γ
+6.2 E-11
+ε, β +, γ
+ε, γ
+γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+ε, β +, γ
+3.0 E-11
+ε, β +, γ
+6.8 E-11
+γ
+1.3 E-11
++
+ε, β , γ
+2.2 E-10
+ε, γ
+1.0 E-09
+ε, β +, β −, γ 1.5 E-09
+−
+β ,γ
+1.3 E-09
+β−
+7.6 E-10
 
-9
+β −, γ
+−
 
-10
+einh
+Sv/Bq
 
-11
+Zerfallsart/
+Strahlenart
 
-12
+5.0 E-11
+5.4 E-11
+9.7 E-12
+1.3 E-10
+1.9 E-09
+2.8 E-09
+2.8 E-09
+1.5 E-09
 
+5.9 E-11
+5.1 E-11
+8.4 E-11
+1.4 E-10
 7.9 E-11
 4.6 E-10
 9.6 E-11
@@ -5823,6 +5805,15 @@ Bq/cm2 Tochternuklid
 4.3 E-11
 8.8 E-11
 
+5
+
+eing
+Sv/Bq
+
+0.004
+0.362
+1.022
+1.347
 0.189
 0.503
 0.051
@@ -5847,11 +5838,96 @@ Bq/cm2 Tochternuklid
 0.141
 0.014
 <0.001
-2.314
-0.659
-1.750
-0.247
 
+6
+
+7
+
+100
+1000
+1000
+900
+900
+700
+60
+1000
+10
+1000
+1000
+1000
+100
+8
+3
+1000
+1000
+1000
+1000
+900
+2000
+1000
+5
+400
+20
+400
+1000
+1000
+
+8
+
+1.1
+1.7
+1.8
+1.8
+1.3
+1.1
+0.1
+1.5
+<0.1
+1.4
+1.5
+1.7
+0.2
+<0.1
+<0.1
+1.5
+1.4
+1.7
+1.5
+1.8
+2.1
+1.2
+0.3
+0.6
+<0.1
+0.6
+1.6
+1.2
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
+
+Beurteilungsgrössen
+
+2 E+05
+2 E+05
+1 E+06
+8 E+04
+5 E+03
+4 E+03
+4 E+03
+7 E+03
+
+2 E+05
+2 E+05
+1 E+05
+7 E+04
 1 E+05
 2 E+04
 1 E+05
@@ -5861,6 +5937,21 @@ Bq/cm2 Tochternuklid
 2 E+05
 1 E+05
 
+9
+
+11
+
+CA
+Bq/m3
+
+7 E+07
+1 E+05
+9 E+07
+2 E+05
+7 E+07
+1 E+05
+5 E+07
+8 E+04
 6 E+07
 1 E+05
 9 E+06
@@ -5908,277 +5999,8 @@ Bq/cm2 Tochternuklid
 6 E+03
 7 E+06
 1 E+04
-2 E+08
-3 E+05
-2 E+08
-3 E+05
-2 E+07
-4 E+04
-8 E+07
-1 E+05
 
-Br-75
-Br-76
-Br-77
-Br-80
-Br-80m
-Br-82
-Br-83
-Br-84
-Kr-79
-Kr-81
-Kr-83m
-Kr-85
-Kr-85m
-Kr-87
-Kr-88
-Kr-89
-Rb-79
-Rb-81
-Rb-81m
-Rb-82m
-Rb-83
-Rb-84
-Rb-86
-Rb-87
-Rb-88
-Rb-89
-Sr-80 / Rb-80
-Sr-81
-
-63
-
-98 m
-16.2 h
-56 h
-17.4 m
-4.42 h
-35.30 h
-2.39 h
-31.80 m
-35.04 h
-2.1 E5 a
-1.83 h
-10.72 a
-4.48 h
-76.3 m
-2.84 h
-3.18 m
-22.9 m
-4.58 h
-32 m
-6.2 h
-86.2 d
-32.77 d
-18.66 d
-4.7 E10 a
-17.8 m
-15.2 m
-100m
-25.5 m
-
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-+
-−
-
-8.5 E-11
-5.8 E-10
-1.3 E-10
-ε, β , β , γ 1.7 E-11
-γ
-1.0 E-10
-β −, γ
-8.8 E-10
-−
-β ,γ
-6.7 E-11
-−
-β ,γ
-6.2 E-11
-ε, β +, γ
-ε, γ
-γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-ε, β +, γ
-3.0 E-11
-ε, β +, γ
-6.8 E-11
-γ
-1.3 E-11
-+
-ε, β , γ
-2.2 E-10
-ε, γ
-1.0 E-09
-ε, β +, β −, γ 1.5 E-09
-−
-β ,γ
-1.3 E-09
-β−
-7.6 E-10
-−
-2.8 E-11
-β ,γ
-β −, γ
-2.5 E-11
-ε, β +, γ
-2.1 E-10
-ε, β +, γ
-6.1 E-11
-
-5.0 E-11
-5.4 E-11
-9.7 E-12
-1.3 E-10
-1.9 E-09
-2.8 E-09
-2.8 E-09
-1.5 E-09
-9.0 E-11
-4.7 E-11
-3.5 E-10
-7.8 E-11
-
-7
-
-8
-
-900
-700
-60
-1000
 10
-1000
-1000
-1000
-100
-8
-3
-1000
-1000
-1000
-1000
-900
-2000
-1000
-5
-400
-20
-400
-1000
-1000
-900
-1000
-900
-1000
-
-1.3
-1.1
-0.1
-1.5
-<0.1
-1.4
-1.5
-1.7
-0.2
-<0.1
-<0.1
-1.5
-1.4
-1.7
-1.5
-1.8
-2.1
-1.2
-0.3
-0.6
-<0.1
-0.6
-1.6
-1.2
-1.7
-1.8
-1.7
-1.6
-
-2 E+05
-2 E+05
-1 E+06
-8 E+04
-5 E+03
-4 E+03
-4 E+03
-7 E+03
-1 E+05
-2 E+05
-3 E+04
-1 E+05
-
-13
-
-3→ Se-75
-3
-100
-3
-3→ Br-80
-3
-3
-3
-
-→ Kr-85
-→ Rb-87
-→ Rb-88 [6]
-→ Rb-89 [6]
-3→ Kr-79
-3→ Kr-81
-30→ Rb-81 [6]
-10
-100
-10
-3
-3
-3
-3→ Sr-89
-3
-3→ Rb-81 [6]
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
 
 LE
 LA
@@ -6187,238 +6009,51 @@ Bq
 bzw. LEabs
 Bq
 
-CA
-Bq/m3
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+→ Kr-85
+→ Rb-87
+→ Rb-88 [6]
+→ Rb-89 [6]
+3 → Kr-79
+3 → Kr-81
+30 → Rb-81 [6]
+10
+100
+10
+3
+3
+
+3 → Se-81
+3 → Br-83
+3
+3
+3 → Se-75
+3
+100
+3
+3 → Br-80
+3
+3
+3
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-7.7 E-09
-4.9 E-10
-6.4 E-10
-7.4 E-12
-3.5 E-11
-5.6 E-09
-7.7 E-08
-5.7 E-10
-3.4 E-10
-8.1 E-10
-4.9 E-11
-5.3 E-10
-3.3 E-09
-1.7 E-09
-1.3 E-10
-6.1 E-09
-1.5 E-11
-2.8 E-10
-6.0 E-10
-4.6 E-11
-2.6 E-11
-7.0 E-10
-4.1 E-09
-7.5 E-10
-2.9 E-08
-4.2 E-09
-1.4 E-09
-5.0 E-11
-
-6.1 E-09
-5.8 E-10
-5.6 E-10
-6.1 E-12
-3.3 E-11
-2.6 E-09
-2.8 E-08
-7.6 E-10
-4.9 E-10
-9.6 E-10
-5.6 E-11
-5.5 E-10
-1.3 E-09
-2.7 E-09
-1.7 E-10
-2.4 E-09
-1.1 E-11
-4.9 E-10
-1.2 E-09
-8.1 E-11
-4.6 E-11
-8.6 E-10
-3.3 E-10
-7.9 E-10
-2.8 E-10
-8.8 E-10
-2.1 E-09
-6.3 E-11
-
-0.434
-0.127
-0.086
-0.035
-0.053
-<0.001
-<0.001
-0.117
-0.194
-0.515
-0.034
-0.080
-0.380
-0.007
-0.098
-0.001
-0.082
-0.546
-0.098
-1.111
-1.219
-0.069
-0.076
-0.182
-<0.001
-0.112
-0.027
-0.719
-
-2 E+03
-2 E+04
-2 E+04
-2 E+06
-3 E+05
-4 E+03
-4 E+02
-1 E+04
-2 E+04
-1 E+04
-2 E+05
-2 E+04
-8 E+03
-4 E+03
-6 E+04
-4 E+03
-9 E+05
-2 E+04
-8 E+03
-1 E+05
-2 E+05
-1 E+04
-3 E+04
-1 E+04
-4 E+04
-1 E+04
-5 E+03
-2 E+05
-
-6 E+05
-1 E+07
-8 E+06
-7 E+08
-1 E+08
-9 E+05
-6 E+04
-9 E+06
-1 E+07
-6 E+06
-1 E+08
-9 E+06
-2 E+06
-3 E+06
-4 E+07
-8 E+05
-3 E+08
-2 E+07
-8 E+06
-1 E+08
-2 E+08
-7 E+06
-1 E+06
-7 E+06
-2 E+05
-1 E+06
-4 E+06
-1 E+08
-
-1 E+03
-2 E+04
-1 E+04
-1 E+06
-2 E+05
-1 E+03
-1 E+02
-1 E+04
-2 E+04
-1 E+04
-2 E+05
-2 E+04
-3 E+03
-5 E+03
-6 E+04
-1 E+03
-6 E+05
-3 E+04
-1 E+04
-2 E+05
-3 E+05
-1 E+04
-2 E+03
-1 E+04
-3 E+02
-2 E+03
-6 E+03
-2 E+05
-
-Sr-82 / Rb-82
-Sr-83
-Sr-85
-Sr-85m
-Sr-87m
-Sr-89
-Sr-90
-Sr-91
-Sr-92
-Y-86
-Y-86m
-Y-87
-Y-88
-Y-90
-Y-90m
-Y-91
-Y-91m
-Y-92
-Y-93
-Y-94
-Y-95
-Zr-86
-Zr-88
-Zr-89
-Zr-93
-Zr-95
-Zr-97
-Nb-88
-
-64
-
+17.8 m
+15.2 m
+100m
+25.5 m
 25.0 d
 32.4 h
 64.84 d
@@ -6443,15 +6078,87 @@ Nb-88
 16.5 h
 83.4 d
 78.43 h
-1.53 E6 a
-63.98 d
-16.90 h
-14.3 m
 
+1
+
+Rb-88
+Rb-89
+Sr-80 / Rb-80
+Sr-81
+Sr-82 / Rb-82
+Sr-83
+Sr-85
+Sr-85m
+Sr-87m
+Sr-89
+Sr-90
+Sr-91
+Sr-92
+Y-86
+Y-86m
+Y-87
+Y-88
+Y-90
+Y-90m
+Y-91
+Y-91m
+Y-92
+Y-93
+Y-94
+Y-95
+Zr-86
+Zr-88
+Zr-89
+
+64
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4
+
+2.8 E-11
+2.5 E-11
+2.1 E-10
+6.1 E-11
+7.7 E-09
+4.9 E-10
+6.4 E-10
+7.4 E-12
+3.5 E-11
+5.6 E-09
+7.7 E-08
+5.7 E-10
+3.4 E-10
+8.1 E-10
+4.9 E-11
+5.3 E-10
+3.3 E-09
+1.7 E-09
+1.3 E-10
+6.1 E-09
+1.5 E-11
+2.8 E-10
+6.0 E-10
+4.6 E-11
+2.6 E-11
+7.0 E-10
+4.1 E-09
+7.5 E-10
+
+3
+
+β −, γ
+−
+
+β ,γ
 ε, β +, γ
-+
-
-ε, β , γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
 ε, γ
 ε, γ
 ε, γ
@@ -6474,15 +6181,84 @@ Nb-88
 ε, γ
 ε, γ
 ε, β +, γ
-β−
-β −, γ
-β −, γ
-ε, β +, γ
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+9.0 E-11
+4.7 E-11
+3.5 E-10
+7.8 E-11
+6.1 E-09
+5.8 E-10
+5.6 E-10
+6.1 E-12
+3.3 E-11
+2.6 E-09
+2.8 E-08
+7.6 E-10
+4.9 E-10
+9.6 E-10
+5.6 E-11
+5.5 E-10
+1.3 E-09
+2.7 E-09
+1.7 E-10
+2.4 E-09
+1.1 E-11
+4.9 E-10
+1.2 E-09
+8.1 E-11
+4.6 E-11
+8.6 E-10
+3.3 E-10
+7.9 E-10
+
+5
+
+eing
+Sv/Bq
+
+2.314
+0.659
+1.750
+0.247
+0.434
+0.127
+0.086
+0.035
+0.053
+<0.001
+<0.001
+0.117
+0.194
+0.515
+0.034
+0.080
+0.380
+0.007
+0.098
+0.001
+0.082
+0.546
+0.098
+1.111
+1.219
+0.069
+0.076
+0.182
+
+6
 
 7
 
-8
-
+900
+1000
+900
+1000
 900
 400
 20
@@ -6507,11 +6283,13 @@ Nb-88
 100
 50
 400
-<1
-1000
-1000
-1000
 
+8
+
+1.7
+1.8
+1.7
+1.6
 1.6
 0.5
 0.1
@@ -6536,63 +6314,6 @@ Nb-88
 0.1
 0.1
 0.5
-<0.1
-1.1
-1.6
-1.8
-
-13
-
-3
-10→ Rb-83
-100
-100→ Sr-85
-30→ Rb-87
-3
-3→ Y-90 [6]
-3→ Y-91m, Y-91
-3→ Y-92 [6]
-10
-30→ Y-86 [6]
-100
-30
-3
-30→ Y-90
-3
-30→ Y-91
-3
-3→ Zr-93
-3
-3→ Zr-95 [6]
-30→ Y-86 [6]
-100→ Y-88 [6]
-10
-100→ Nb-93m
-3→ Nb-95 [6]
-3→ Nb-97
-3→ Zr-88
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -6604,6 +6325,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+1 E+05
+2 E+05
+3 E+04
+1 E+05
+2 E+03
+2 E+04
+2 E+04
+2 E+06
+3 E+05
+4 E+03
+4 E+02
+1 E+04
+2 E+04
+1 E+04
+2 E+05
+2 E+04
+8 E+03
+4 E+03
+6 E+04
+4 E+03
+9 E+05
+2 E+04
+8 E+03
+1 E+05
+2 E+05
+1 E+04
+3 E+04
+1 E+04
+
+9
+
+2 E+08
+2 E+08
+2 E+07
+8 E+07
+6 E+05
+1 E+07
+8 E+06
+7 E+08
+1 E+08
+9 E+05
+6 E+04
+9 E+06
+1 E+07
+6 E+06
+1 E+08
+9 E+06
+2 E+06
+3 E+06
+4 E+07
+8 E+05
+3 E+08
+2 E+07
+8 E+06
+1 E+08
+2 E+08
+7 E+06
+1 E+06
+7 E+06
+
+10
+
 LE
 LA
 Bq/kg
@@ -6611,290 +6396,88 @@ Bq
 bzw. LEabs
 Bq
 
+3 E+05
+3 E+05
+4 E+04
+1 E+05
+1 E+03
+2 E+04
+1 E+04
+1 E+06
+2 E+05
+1 E+03
+1 E+02
+1 E+04
+2 E+04
+1 E+04
+2 E+05
+2 E+04
+3 E+03
+5 E+03
+6 E+04
+1 E+03
+6 E+05
+3 E+04
+1 E+04
+2 E+05
+3 E+05
+1 E+04
+2 E+03
+1 E+04
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3
+3 → Sr-89
+3
+3 → Rb-81 [6]
+3
+10 → Rb-83
+100
+100 → Sr-85
+30 → Rb-87
+3
+3 → Y-90 [6]
+3 → Y-91m, Y-91
+3 → Y-92 [6]
+10
+30 → Y-86 [6]
+100
+30
+3
+30 → Y-90
+3
+30 → Y-91
+3
+3 → Zr-93
+3
+3 → Zr-95 [6]
+30 → Y-86 [6]
+100 → Y-88 [6]
+10
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-1.2 E-10
-1.9 E-10
-1.1 E-09
-4.1 E-09
-2.3 E-09
-5.9 E-10
-8.6 E-10
-2.5 E-08
-1.3 E-09
-8.5 E-10
-9.7 E-10
-7.2 E-11
-9.9 E-11
-5.6 E-10
-1.4 E-09
-3.0 E-10
-1.1 E-09
-4.5 E-11
-6.5 E-11
-3.1 E-11
-2.2 E-10
-8.0 E-11
-1.8 E-10
-8.6 E-10
-1.0 E-09
-1.1 E-11
-1.6 E-10
-2.7 E-09
-
-1.4 E-10
-3.0 E-10
-1.2 E-09
-6.4 E-11
-6.3 E-10
-6.0 E-10
-1.2 E-10
-1.7 E-09
-5.8 E-10
-5.6 E-10
-1.1 E-09
-6.8 E-11
-1.1 E-10
-6.2 E-10
-2.6 E-09
-2.8 E-10
-1.2 E-09
-4.2 E-11
-4.9 E-11
-2.4 E-11
-1.8 E-10
-1.1 E-10
-1.6 E-10
-6.2 E-10
-1.1 E-09
-1.3 E-11
-8.3 E-11
-6.6 E-10
-
-0.306
-0.392
-0.574
-
-900
-700
-2000
-
-1.5
-1.3
-1.9
-
-0.003
-0.237
-0.116
-0.021
-0.372
-0.099
-0.393
-0.147
-0.016
-0.330
-0.024
-0.196
-0.222
-0.098
-0.414
-0.285
-0.135
-0.117
-0.388
-0.016
-0.017
-0.014
-
-<1
-1000
-100
-2000
-1000
-1000
-1000
-1000
-4
-800
-1000
-1000
-20
-300
-200
-700
-20
-100
-40
-3
-4
-30
-
-<0.1
-1.5
-0.3
-1.4
-1.6
-1.6
-1.8
-1.4
-<0.1
-0.8
-1.6
-1.7
-0.1
-0.4
-0.4
-1.3
-0.1
-0.1
-0.2
-<0.1
-<0.1
-0.7
-
-7 E+04
-3 E+04
-8 E+03
-2 E+05
-2 E+04
-2 E+04
-8 E+04
-6 E+03
-2 E+04
-2 E+04
-9 E+03
-1 E+05
-9 E+04
-2 E+04
-4 E+03
-4 E+04
-8 E+03
-2 E+05
-2 E+05
-4 E+05
-6 E+04
-9 E+04
-6 E+04
-2 E+04
-9 E+03
-8 E+05
-1 E+05
-2 E+04
-
-4 E+07
-3 E+07
-5 E+06
-1 E+06
-2 E+06
-8 E+06
-6 E+06
-2 E+05
-4 E+06
-6 E+06
-5 E+06
-7 E+07
-5 E+07
-9 E+06
-4 E+06
-2 E+07
-5 E+06
-1 E+08
-8 E+07
-2 E+08
-2 E+07
-6 E+07
-3 E+07
-6 E+06
-5 E+06
-5 E+08
-3 E+07
-2 E+06
-
-7 E+04
-4 E+04
-8 E+03
-2 E+03
-4 E+03
-1 E+04
-1 E+04
-3 E+02
-6 E+03
-1 E+04
-9 E+03
-1 E+05
-8 E+04
-1 E+04
-6 E+03
-3 E+04
-8 E+03
-2 E+05
-1 E+05
-3 E+05
-4 E+04
-1 E+05
-5 E+04
-1 E+04
-8 E+03
-8 E+05
-5 E+04
-3 E+03
-
-Nb-89-1 [2]
-Nb-89-2 [2]
-Nb-90
-Nb-91
-Nb-91m
-Nb-92m
-Nb-93m
-Nb-94
-Nb-95
-Nb-95m
-Nb-96
-Nb-97
-Nb-98
-Mo-90
-Mo-93
-Mo-93m
-Mo-99
-Mo-101
-Tc-93
-Tc-93m
-Tc-94
-Tc-94m
-Tc-95
-Tc-95m
-Tc-96
-Tc-96m
-Tc-97
-Tc-97m
-
-65
-
+1.53 E6 a
+63.98 d
+16.90 h
+14.3 m
 66 m
 122 m
 14.60 h
@@ -6919,16 +6502,88 @@ Tc-97m
 52 m
 20.0 h
 61 d
-4.28 d
-51.5 m
-2.6 E6 a
-87 d
 
+1
+
+Zr-93
+Zr-95
+Zr-97
+Nb-88
+Nb-89-1 [2]
+Nb-89-2 [2]
+Nb-90
+Nb-91
+Nb-91m
+Nb-92m
+Nb-93m
+Nb-94
+Nb-95
+Nb-95m
+Nb-96
+Nb-97
+Nb-98
+Mo-90
+Mo-93
+Mo-93m
+Mo-99
+Mo-101
+Tc-93
+Tc-93m
+Tc-94
+Tc-94m
+Tc-95
+Tc-95m
+
+65
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+4
+
+2.9 E-08
+4.2 E-09
+1.4 E-09
+5.0 E-11
+1.2 E-10
+1.9 E-10
+1.1 E-09
+4.1 E-09
+2.3 E-09
+5.9 E-10
+8.6 E-10
+2.5 E-08
+1.3 E-09
+8.5 E-10
+9.7 E-10
+7.2 E-11
+9.9 E-11
+5.6 E-10
+1.4 E-09
+3.0 E-10
+1.1 E-09
+4.5 E-11
+6.5 E-11
+3.1 E-11
+2.2 E-10
+8.0 E-11
+1.8 E-10
+8.6 E-10
+
+3
+
+β−
+β −, γ
+−
+
+β ,γ
 ε, β +, γ
 ε, β +, γ
-+
-
-ε, β , γ
+ε, β +, γ
+ε, β +, γ
 ε
 ε, γ
 β +, γ
@@ -6950,65 +6605,133 @@ Tc-97m
 ε, β +, γ
 ε, γ
 ε, β +, γ
-ε, γ
-ε, γ
-ε
-γ
-
-7
-
-8
-
-13
-
-3→ Zr-89
-3→ Zr-89
-3
-
-1000
-3
-30
-3→ Nb-95 [6]
-3
-3
-3
-3→ Nb-90 [6]
-300
-10→ Mo-93
-3→ Tc-99m, Tc-99
-3→ Tc-101
-100→ Mo-93
-10→ Tc-93, Mo-93
-10
-3
-100
-30→ Tc-95
-30
-1000→ Tc-96
-1000
-10→ Tc-97
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
 
 einh
 Sv/Bq
 
+Zerfallsart/
+Strahlenart
+
+2.8 E-10
+8.8 E-10
+2.1 E-09
+6.3 E-11
+1.4 E-10
+3.0 E-10
+1.2 E-09
+6.4 E-11
+6.3 E-10
+6.0 E-10
+1.2 E-10
+1.7 E-09
+5.8 E-10
+5.6 E-10
+1.1 E-09
+6.8 E-11
+1.1 E-10
+6.2 E-10
+2.6 E-09
+2.8 E-10
+1.2 E-09
+4.2 E-11
+4.9 E-11
+2.4 E-11
+1.8 E-10
+1.1 E-10
+1.6 E-10
+6.2 E-10
+
+5
+
 eing
 Sv/Bq
+
+<1
+1000
+1000
+1000
+900
+700
+2000
+
+<1
+1000
+100
+2000
+1000
+1000
+1000
+1000
+4
+800
+1000
+1000
+20
+300
+200
+700
+20
+100
+
+0.003
+0.237
+0.116
+0.021
+0.372
+0.099
+0.393
+0.147
+0.016
+0.330
+0.024
+0.196
+0.222
+0.098
+0.414
+0.285
+0.135
+0.117
+
+7
+
+<0.001
+0.112
+0.027
+0.719
+0.306
+0.392
+0.574
+
+6
+
+8
+
+<0.1
+1.5
+0.3
+1.4
+1.6
+1.6
+1.8
+1.4
+<0.1
+0.8
+1.6
+1.7
+0.1
+0.4
+0.4
+1.3
+0.1
+0.1
+
+<0.1
+1.1
+1.6
+1.8
+1.5
+1.3
+1.9
 
 h10
 h0,07
@@ -7020,6 +6743,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+4 E+04
+1 E+04
+5 E+03
+2 E+05
+7 E+04
+3 E+04
+8 E+03
+2 E+05
+2 E+04
+2 E+04
+8 E+04
+6 E+03
+2 E+04
+2 E+04
+9 E+03
+1 E+05
+9 E+04
+2 E+04
+4 E+03
+4 E+04
+8 E+03
+2 E+05
+2 E+05
+4 E+05
+6 E+04
+9 E+04
+6 E+04
+2 E+04
+
+9
+
+2 E+05
+1 E+06
+4 E+06
+1 E+08
+4 E+07
+3 E+07
+5 E+06
+1 E+06
+2 E+06
+8 E+06
+6 E+06
+2 E+05
+4 E+06
+6 E+06
+5 E+06
+7 E+07
+5 E+07
+9 E+06
+4 E+06
+2 E+07
+5 E+06
+1 E+08
+8 E+07
+2 E+08
+2 E+07
+6 E+07
+3 E+07
+6 E+06
+
+10
+
 LE
 LA
 Bq/kg
@@ -7027,203 +6814,86 @@ Bq
 bzw. LEabs
 Bq
 
+3 E+02
+2 E+03
+6 E+03
+2 E+05
+7 E+04
+4 E+04
+8 E+03
+2 E+03
+4 E+03
+1 E+04
+1 E+04
+3 E+02
+6 E+03
+1 E+04
+9 E+03
+1 E+05
+8 E+04
+1 E+04
+6 E+03
+3 E+04
+8 E+03
+2 E+05
+1 E+05
+3 E+05
+4 E+04
+1 E+05
+5 E+04
+1 E+04
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+1000
+3
+30
+3 → Nb-95 [6]
+3
+3
+3
+3 → Nb-90 [6]
+300
+10 → Mo-93
+3 → Tc-99m, Tc-99
+3 → Tc-101
+100 → Mo-93
+10 → Tc-93, Mo-93
+10
+3
+100
+30 → Tc-95
+
+100→ Nb-93m
+3 → Nb-95 [6]
+3 → Nb-97
+3 → Zr-88
+3 → Zr-89
+3 → Zr-89
+3
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-2.3 E-09
-7.8 E-10
-2.2 E-11
-1.9 E-11
-8.1 E-11
-9.4 E-11
-1.5 E-10
-7.3 E-10
-2.6 E-10
-7.0 E-09
-5.1 E-10
-6.6 E-11
-7.1 E-10
-5.5 E-10
-2.2 E-10
-2.6 E-09
-1.2 E-09
-3.8 E-12
-3.7 E-10
-1.6 E-10
-2.4 E-11
-9.4 E-10
-9.4 E-11
-1.9 E-10
-3.7 E-11
-5.5 E-10
-4.0 E-11
-
-0.215
-<0.001
-0.022
-0.055
-1.219
-0.100
-0.055
-0.073
-0.119
-0.357
-0.115
-0.122
-0.392
-0.062
-0.066
-0.339
-0.085
-0.002
-0.013
-0.436
-0.051
-0.050
-0.081
-0.019
-<0.001
-0.010
-0.546
-
-4 E+03
-1 E+04
-5 E+05
-5 E+05
-1 E+05
-1 E+05
-7 E+04
-1 E+04
-4 E+04
-1 E+03
-2 E+04
-2 E+05
-1 E+04
-2 E+04
-5 E+04
-4 E+03
-8 E+03
-3 E+06
-3 E+04
-6 E+04
-4 E+05
-1 E+04
-1 E+05
-5 E+04
-3 E+05
-2 E+04
-3 E+05
-
-8 E+05
-2 E+06
-2 E+08
-2 E+08
-1 E+08
-7 E+07
-3 E+07
-2 E+06
-2 E+07
-1 E+05
-6 E+06
-7 E+07
-8 E+06
-2 E+06
-2 E+07
-6 E+05
-1 E+06
-2 E+09
-1 E+07
-3 E+07
-2 E+08
-5 E+06
-5 E+07
-2 E+07
-2 E+07
-1 E+07
-2 E+08
-
-1 E+03
-3 E+03
-3 E+05
-4 E+05
-2 E+05
-1 E+05
-5 E+04
-4 E+03
-3 E+04
-2 E+02
-9 E+03
-1 E+05
-1 E+04
-3 E+03
-3 E+04
-9 E+02
-2 E+03
-3 E+06
-2 E+04
-4 E+04
-3 E+05
-9 E+03
-8 E+04
-3 E+04
-3 E+04
-2 E+04
-3 E+05
-
-Tc-98
-Tc-99
-Tc-99m
-Tc-101
-Tc-104
-Ru-94
-Ru-97
-Ru-103
-Ru-105
-Ru-106 / Rh-106
-Rh-99
-Rh-99m
-Rh-100
-Rh-101
-Rh-101m
-Rh-102
-Rh-102m
-Rh-103m
-Rh-105
-Rh-106m
-Rh-107
-Pd-100
-Pd-101
-Pd-103
-Pd-107
-Pd-109
-Ag-102
-
-66
-
+4.28 d
+51.5 m
+2.6 E6 a
+87 d
 4.2 E6 a
 2.13 E5 a
 6.02 h
@@ -7248,20 +6918,69 @@ Ag-102
 3.63 d
 8.27 h
 16.96 d
-6.5 E6 a
-13.427 h
-12.9 m
 
-β −, γ
+1
+
+Tc-96
+Tc-96m
+Tc-97
+Tc-97m
+Tc-98
+Tc-99
+Tc-99m
+Tc-101
+Tc-104
+Ru-94
+Ru-97
+Ru-103
+Ru-105
+Ru-106 / Rh-106
+Rh-99
+Rh-99m
+Rh-100
+Rh-101
+Rh-101m
+Rh-102
+Rh-102m
+Rh-103m
+Rh-105
+Rh-106m
+Rh-107
+Pd-100
+Pd-101
+Pd-103
+
+66
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4
+
+3
+
+ε, γ
+1.0 E-09
+ε, γ
+1.1 E-11
+ε
+1.6 E-10
+γ
+2.7 E-09
 −
-
+β ,γ
 6.1 E-09
+−
 β
 3.2 E-09
 γ
 2.9 E-11
-β −, γ
+−
 2.1 E-11
+β ,γ
 −
 β ,γ
 4.8 E-11
@@ -7288,8 +7007,8 @@ Ag-102
 ε, γ
 2.7 E-10
 +
-ε, β , γ
 9.0 E-09
+ε, β , γ
 +
 −
 ε, β , β , γ 4.2 E-09
@@ -7301,26 +7020,92 @@ Ag-102
 1.9 E-10
 β ,γ
 −
-β ,γ
 2.8 E-11
+β ,γ
 ε, γ
 9.7 E-10
 ε, β +, γ
 1.0 E-10
 ε, γ
 3.0 E-10
-β−
-2.9 E-10
-−
-β ,γ
-5.0 E-10
-ε, β +, γ
-3.2 E-11
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+1.1 E-09
+1.3 E-11
+8.3 E-11
+6.6 E-10
+2.3 E-09
+7.8 E-10
+2.2 E-11
+1.9 E-11
+8.1 E-11
+9.4 E-11
+1.5 E-10
+7.3 E-10
+2.6 E-10
+7.0 E-09
+5.1 E-10
+6.6 E-11
+7.1 E-10
+5.5 E-10
+2.2 E-10
+2.6 E-09
+1.2 E-09
+3.8 E-12
+3.7 E-10
+1.6 E-10
+2.4 E-11
+9.4 E-10
+9.4 E-11
+1.9 E-10
+
+5
+
+eing
+Sv/Bq
+
+0.388
+0.016
+0.017
+0.014
+0.215
+<0.001
+0.022
+0.055
+1.219
+0.100
+0.055
+0.073
+0.119
+0.357
+0.115
+0.122
+0.392
+0.062
+0.066
+0.339
+0.085
+0.002
+0.013
+0.436
+0.051
+0.050
+0.081
+0.019
+
+6
 
 7
 
-8
-
+40
+3
+4
+30
 2000
 1000
 300
@@ -7345,10 +7130,13 @@ Ag-102
 20
 100
 3
-<1
-1000
-800
 
+8
+
+0.2
+<0.1
+<0.1
+0.7
 1.5
 1.1
 0.2
@@ -7373,61 +7161,6 @@ Ag-102
 0.1
 0.2
 <0.1
-<0.1
-2.0
-1.4
-
-13
-
-3
-3
-30→ Tc-99
-3
-3
-100→ Tc-94
-100→ Tc-97
-10
-3→ Rh-105
-3
-30
-30
-30
-10
-30→ Rh-101
-30
-10→ Rh-102
-1000
-3
-3
-3→ Pd-107
-100→ Rh-100 [6]
-30→ Rh-101m
-300→ Rh-103m
-1000
-3
-3
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -7439,6 +7172,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+9 E+03
+8 E+05
+1 E+05
+2 E+04
+4 E+03
+1 E+04
+5 E+05
+5 E+05
+1 E+05
+1 E+05
+7 E+04
+1 E+04
+4 E+04
+1 E+03
+2 E+04
+2 E+05
+1 E+04
+2 E+04
+5 E+04
+4 E+03
+8 E+03
+3 E+06
+3 E+04
+6 E+04
+4 E+05
+1 E+04
+1 E+05
+5 E+04
+
+9
+
+5 E+06
+5 E+08
+3 E+07
+2 E+06
+8 E+05
+2 E+06
+2 E+08
+2 E+08
+1 E+08
+7 E+07
+3 E+07
+2 E+06
+2 E+07
+1 E+05
+6 E+06
+7 E+07
+8 E+06
+2 E+06
+2 E+07
+6 E+05
+1 E+06
+2 E+09
+1 E+07
+3 E+07
+2 E+08
+5 E+06
+5 E+07
+2 E+07
+
+10
+
 LE
 LA
 Bq/kg
@@ -7446,178 +7243,94 @@ Bq
 bzw. LEabs
 Bq
 
+8 E+03
+8 E+05
+5 E+04
+3 E+03
+1 E+03
+3 E+03
+3 E+05
+4 E+05
+2 E+05
+1 E+05
+5 E+04
+4 E+03
+3 E+04
+2 E+02
+9 E+03
+1 E+05
+1 E+04
+3 E+03
+3 E+04
+9 E+02
+2 E+03
+3 E+06
+2 E+04
+4 E+04
+3 E+05
+9 E+03
+8 E+04
+3 E+04
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+30
+1000 → Tc-96
+1000
+10 → Tc-97
+3
+3
+30 → Tc-99
+3
+3
+100 → Tc-94
+100 → Tc-97
+10
+3 → Rh-105
+3
+30
+30
+30
+10
+30 → Rh-101
+30
+10 → Rh-102
+1000
+3
+3
+3 → Pd-107
+100 → Rh-100 [6]
+30 → Rh-101m
+300 → Rh-103m
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
+1
 
-4
+67
 
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-4.3 E-11
-6.0 E-11
-5.4 E-11
-4.7 E-10
-3.2 E-11
-1.5 E-09
-2.3 E-09
-2.8 E-09
-1.3 E-09
-4.3 E-10
-6.0 E-11
-5.8 E-11
-6.2 E-11
-2.0 E-09
-2.5 E-08
-2.3 E-08
-1.4 E-09
-3.3 E-09
-2.8 E-10
-2.8 E-10
-6.6 E-11
-2.4 E-10
-1.0 E-10
-2.9 E-10
-1.0 E-11
-2.8 E-11
-4.1 E-09
-3.2 E-08
-
-0.125
-0.410
-0.188
-0.102
-0.117
-0.435
-0.263
-0.409
-0.004
-0.640
-0.181
-0.062
-0.030
-0.027
-<0.001
-<0.001
-0.037
-0.003
-0.158
-0.282
-0.117
-0.468
-0.238
-0.082
-0.047
-0.047
-0.023
-<0.001
-
-2 E+05
-2 E+05
-2 E+05
-2 E+04
-3 E+05
-7 E+03
-4 E+03
-4 E+03
-8 E+03
-2 E+04
-2 E+05
-2 E+05
-2 E+05
-5 E+03
-4 E+02
-4 E+02
-7 E+03
-3 E+03
-4 E+04
-4 E+04
-2 E+05
-4 E+04
-1 E+05
-3 E+04
-1 E+06
-4 E+05
-2 E+03
-3 E+02
-
-1 E+08
-7 E+07
-1 E+08
-6 E+06
-2 E+08
-3 E+06
-3 E+05
-7 E+05
-3 E+06
-2 E+07
-1 E+08
-8 E+07
-5 E+07
-5 E+05
-4 E+04
-4 E+04
-4 E+06
-8 E+05
-2 E+07
-2 E+07
-7 E+07
-2 E+07
-6 E+07
-2 E+07
-4 E+08
-2 E+08
-5 E+05
-1 E+04
-
-2 E+05
-1 E+05
-2 E+05
-1 E+04
-3 E+05
-5 E+03
-4 E+02
-1 E+03
-5 E+03
-3 E+04
-2 E+05
-1 E+05
-8 E+04
-9 E+02
-6 E+01
-6 E+01
-6 E+03
-1 E+03
-3 E+04
-3 E+04
-1 E+05
-3 E+04
-1 E+05
-3 E+04
-6 E+05
-3 E+05
-8 E+02
-2 E+01
-
+Pd-107
+6.5 E6 a
+Pd-109
+13.427 h
+Ag-102
+12.9 m
 Ag-103
 65.7 m
 Ag-104
@@ -7666,24 +7379,33 @@ In-111
 2.83 d
 In-112
 14.4 m
-In-113m
-1.658 h
-In-114m / In-114 49.51 d
-In-115
-5.1 E14 a
 
-67
+Halbwertszeit
 
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-+
+Nuklid
 
+Verordnung
+
+4
+
+3
+
+2.9 E-10
+β ,γ
+5.0 E-10
+ε, β +, γ
+3.2 E-11
+ε, β +, γ
 4.5 E-11
+ε, β +, γ
 7.1 E-11
++
+ε, β , γ
 4.5 E-11
++
+ε, β , γ
 8.0 E-10
++
 ε, β , γ
 2.7 E-11
 ε, γ
@@ -7712,8 +7434,8 @@ In-115
 β
 1.4 E-07
 −
-β
 1.3 E-07
+β
 1.3 E-09
 β −, γ
 −
@@ -7723,8 +7445,8 @@ In-115
 β ,γ
 2.5 E-10
 −
-3.2 E-10
 β ,γ
+3.2 E-10
 ε, β +, γ
 7.3 E-11
 2.5 E-10
@@ -7736,17 +7458,86 @@ In-115
 +
 −
 ε, β , β , γ 1.3 E-11
-γ
-3.2 E-11
-ε, β +, β −, γ 1.1 E-08
+
+β−
 −
-β
-4.5 E-07
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+3.7 E-11
+5.5 E-10
+4.0 E-11
+4.3 E-11
+6.0 E-11
+5.4 E-11
+4.7 E-10
+3.2 E-11
+1.5 E-09
+2.3 E-09
+2.8 E-09
+1.3 E-09
+4.3 E-10
+6.0 E-11
+5.8 E-11
+6.2 E-11
+2.0 E-09
+2.5 E-08
+2.3 E-08
+1.4 E-09
+3.3 E-09
+2.8 E-10
+2.8 E-10
+6.6 E-11
+2.4 E-10
+1.0 E-10
+2.9 E-10
+1.0 E-11
+
+5
+
+eing
+Sv/Bq
+
+<0.001
+0.010
+0.546
+0.125
+0.410
+0.188
+0.102
+0.117
+0.435
+0.263
+0.409
+0.004
+0.640
+0.181
+0.062
+0.030
+0.027
+<0.001
+<0.001
+0.037
+0.003
+0.158
+0.282
+0.117
+0.468
+0.238
+0.082
+0.047
+
+6
 
 7
 
-8
-
+<1
+1000
+800
 500
 300
 400
@@ -7772,10 +7563,12 @@ In-115
 700
 400
 900
-500
-3000
-1000
 
+8
+
+<0.1
+2.0
+1.4
 0.8
 0.5
 0.8
@@ -7801,62 +7594,6 @@ In-115
 1.1
 0.3
 1.0
-0.6
-3.2
-1.3
-
-13
-
-10→ Pd-103
-10
-10→ Ag-104 [6]
-100
-10
-30
-30
-10
-3
-3
-3→ Cd-115, Cd-115m
-100→ Ag-104 [6]
-10
-10
-10
-3
-3→ In-115
-3→ In-115
-3→ In-117m, In-117
-3→ In-117, In-117m
-30→ Cd-109
-30
-3
-10
-10
-10
-3
-3
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -7868,6 +7605,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+3 E+05
+2 E+04
+3 E+05
+2 E+05
+2 E+05
+2 E+05
+2 E+04
+3 E+05
+7 E+03
+4 E+03
+4 E+03
+8 E+03
+2 E+04
+2 E+05
+2 E+05
+2 E+05
+5 E+03
+4 E+02
+4 E+02
+7 E+03
+3 E+03
+4 E+04
+4 E+04
+2 E+05
+4 E+04
+1 E+05
+3 E+04
+1 E+06
+
+9
+
+2 E+07
+1 E+07
+2 E+08
+1 E+08
+7 E+07
+1 E+08
+6 E+06
+2 E+08
+3 E+06
+3 E+05
+7 E+05
+3 E+06
+2 E+07
+1 E+08
+8 E+07
+5 E+07
+5 E+05
+4 E+04
+4 E+04
+4 E+06
+8 E+05
+2 E+07
+2 E+07
+7 E+07
+2 E+07
+6 E+07
+2 E+07
+4 E+08
+
+10
+
 LE
 LA
 Bq/kg
@@ -7875,238 +7676,87 @@ Bq
 bzw. LEabs
 Bq
 
+3 E+04
+2 E+04
+3 E+05
+2 E+05
+1 E+05
+2 E+05
+1 E+04
+3 E+05
+5 E+03
+4 E+02
+1 E+03
+5 E+03
+3 E+04
+2 E+05
+1 E+05
+8 E+04
+9 E+02
+6 E+01
+6 E+01
+6 E+03
+1 E+03
+3 E+04
+3 E+04
+1 E+05
+3 E+04
+1 E+05
+3 E+04
+6 E+05
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+1000
+3
+3
+10 → Pd-103
+10
+10 → Ag-104 [6]
+100
+10
+30
+30
+10
+3
+3
+3 → Cd-115, Cd-115m
+100 → Ag-104 [6]
+10
+10
+10
+3
+3 → In-115
+3 → In-115
+3 → In-117m, In-117
+3 → In-117, In-117m
+30 → Cd-109
+30
+3
+10
+10
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-8.7 E-11
-8.0 E-11
-4.8 E-11
-1.1 E-10
-2.9 E-11
-2.6 E-10
-2.2 E-11
-1.9 E-09
-2.2 E-09
-1.5 E-09
-2.8 E-10
-3.3 E-09
-5.6 E-09
-4.4 E-11
-2.8 E-09
-1.8 E-08
-2.0 E-10
-1.5 E-10
-2.3 E-11
-2.3 E-11
-8.5 E-11
-2.7 E-11
-2.3 E-10
-5.9 E-11
-1.2 E-11
-1.3 E-09
-1.2 E-09
-4.7 E-09
-
-8.6 E-11
-6.4 E-11
-3.1 E-11
-1.2 E-10
-4.7 E-11
-3.5 E-10
-2.3 E-11
-7.3 E-10
-7.1 E-10
-3.4 E-10
-2.3 E-10
-3.8 E-10
-2.1 E-09
-3.8 E-11
-3.1 E-09
-4.7 E-09
-2.0 E-10
-1.5 E-10
-2.4 E-11
-2.6 E-11
-6.7 E-11
-1.8 E-11
-2.1 E-10
-8.1 E-11
-1.4 E-11
-1.2 E-09
-1.7 E-09
-2.5 E-09
-
-0.033
-0.356
-0.109
-0.019
-0.033
-0.064
-0.087
-0.019
-0.038
-0.011
-<0.001
-0.004
-0.001
-0.024
-0.053
-0.017
-0.313
-0.138
-0.151
-0.321
-0.487
-0.045
-0.411
-0.022
-0.079
-0.386
-0.068
-0.261
-
-1 E+05
-2 E+05
-3 E+05
-8 E+04
-2 E+05
-3 E+04
-4 E+05
-1 E+04
-1 E+04
-3 E+04
-4 E+04
-3 E+04
-5 E+03
-3 E+05
-3 E+03
-2 E+03
-5 E+04
-7 E+04
-4 E+05
-4 E+05
-1 E+05
-6 E+05
-5 E+04
-1 E+05
-7 E+05
-8 E+03
-6 E+03
-4 E+03
-
-6 E+07
-6 E+07
-1 E+08
-5 E+07
-2 E+08
-2 E+07
-2 E+08
-3 E+06
-2 E+06
-3 E+06
-2 E+07
-2 E+06
-9 E+05
-1 E+08
-2 E+06
-3 E+05
-3 E+07
-3 E+07
-2 E+08
-2 E+08
-6 E+07
-2 E+08
-2 E+07
-8 E+07
-4 E+08
-4 E+06
-4 E+06
-1 E+06
-
-1 E+05
-1 E+05
-2 E+05
-8 E+04
-3 E+05
-3 E+04
-4 E+05
-4 E+03
-4 E+03
-6 E+03
-3 E+04
-3 E+03
-1 E+03
-2 E+05
-3 E+03
-5 E+02
-4 E+04
-6 E+04
-4 E+05
-4 E+05
-1 E+05
-3 E+05
-4 E+04
-1 E+05
-7 E+05
-6 E+03
-7 E+03
-2 E+03
-
-In-115m
-In-116m
-In-117
-In-117m
-In-119m / In-119
-Sn-110
-Sn-111
-Sn-113
-Sn-117m
-Sn-119m
-Sn-121
-Sn-121m
-Sn-123
-Sn-123m
-Sn-125
-Sn-126
-Sn-127
-Sn-128
-Sb-115
-Sb-116
-Sb-116m
-Sb-117
-Sb-118m
-Sb-119
-Sb-120-1 [2]
-Sb-120-2 [2]
-Sb-122
-Sb-124
-
-68
-
+1.658 h
+49.51 d
+5.1 E14 a
 4.486 h
 54.15 m
 43.8 m
@@ -8132,45 +7782,197 @@ Sb-124
 5.00 h
 38.1 h
 15.89 m
-5.76 d
-2.70 d
-60.20 d
 
-β −, γ
-β −, γ
-β −, γ
-β −, γ
+1
+
+In-113m
+In-114m / In-114
+In-115
+In-115m
+In-116m
+In-117
+In-117m
+In-119m / In-119
+Sn-110
+Sn-111
+Sn-113
+Sn-117m
+Sn-119m
+Sn-121
+Sn-121m
+Sn-123
+Sn-123m
+Sn-125
+Sn-126
+Sn-127
+Sn-128
+Sb-115
+Sb-116
+Sb-116m
+Sb-117
+Sb-118m
+Sb-119
+Sb-120-1 [2]
+
+68
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4
+
+3
+
+γ
+3.2 E-11
+ε, β +, β −, γ 1.1 E-08
 −
-
+β
+4.5 E-07
+β −, γ
+8.7 E-11
+−
 β ,γ
+8.0 E-11
+−
+β ,γ
+4.8 E-11
+−
+β ,γ
+1.1 E-10
+−
+β ,γ
+2.9 E-11
 ε, γ
+2.6 E-10
 ε, β +, γ
+2.2 E-11
 ε, γ
+1.9 E-09
 γ
+2.2 E-09
 γ
-β−
+1.5 E-09
+−
+β
+2.8 E-10
+−
+β ,γ
+3.3 E-09
 β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
+5.6 E-09
+−
+β ,γ
+4.4 E-11
+−
+β ,γ
+2.8 E-09
+−
+1.8 E-08
+β ,γ
+−
+2.0 E-10
+β ,γ
+−
+β ,γ
+1.5 E-10
 ε, β +, γ
+2.3 E-11
 ε, β +, γ
+2.3 E-11
+8.5 E-11
 ε, β +, γ
-ε, β +, γ
-ε, β +, γ
++
+2.7 E-11
+ε, β , γ
++
+ε, β , γ
+2.3 E-10
 ε, γ
-ε, β +, γ
-ε, γ
-ε, β −, γ
-β −, γ
+5.9 E-11
++
+ε, β , γ
+1.2 E-11
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+2.8 E-11
+4.1 E-09
+3.2 E-08
+8.6 E-11
+6.4 E-11
+3.1 E-11
+1.2 E-10
+4.7 E-11
+3.5 E-10
+2.3 E-11
+7.3 E-10
+7.1 E-10
+3.4 E-10
+2.3 E-10
+3.8 E-10
+2.1 E-09
+3.8 E-11
+3.1 E-09
+4.7 E-09
+2.0 E-10
+1.5 E-10
+2.4 E-11
+2.6 E-11
+6.7 E-11
+1.8 E-11
+2.1 E-10
+8.1 E-11
+1.4 E-11
+
+5
+
+eing
+Sv/Bq
+
+0.047
+0.023
+<0.001
+0.033
+0.356
+0.109
+0.019
+0.033
+0.064
+0.087
+0.019
+0.038
+0.011
+<0.001
+0.004
+0.001
+0.024
+0.053
+0.017
+0.313
+0.138
+0.151
+0.321
+0.487
+0.045
+0.411
+0.022
+0.079
+
+6
 
 7
 
-8
-
+500
+3000
+1000
 900
 1000
 2000
@@ -8196,10 +7998,12 @@ Sb-124
 200
 3
 500
-400
-1000
-1000
 
+8
+
+0.6
+3.2
+1.3
 1.0
 1.7
 1.8
@@ -8225,62 +8029,6 @@ Sb-124
 0.3
 <0.1
 0.7
-0.4
-1.6
-1.5
-
-13
-
-10→ In-115
-3
-3
-3→ In-117 [6]
-3
-100→ In-110S [6]
-10→ In-111
-100→ In-113m
-3
-300
-3
-30→ Sn-121
-3
-3
-3→ Sb-125
-3→ Sb-126 [6]
-3→ Sb-127 [6]
-3→ Sb-128S [6]
-10
-10
-10
-10
-30
-1000
-10
-10
-3
-3
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -8292,6 +8040,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+4 E+05
+2 E+03
+3 E+02
+1 E+05
+2 E+05
+3 E+05
+8 E+04
+2 E+05
+3 E+04
+4 E+05
+1 E+04
+1 E+04
+3 E+04
+4 E+04
+3 E+04
+5 E+03
+3 E+05
+3 E+03
+2 E+03
+5 E+04
+7 E+04
+4 E+05
+4 E+05
+1 E+05
+6 E+05
+5 E+04
+1 E+05
+7 E+05
+
+9
+
+2 E+08
+5 E+05
+1 E+04
+6 E+07
+6 E+07
+1 E+08
+5 E+07
+2 E+08
+2 E+07
+2 E+08
+3 E+06
+2 E+06
+3 E+06
+2 E+07
+2 E+06
+9 E+05
+1 E+08
+2 E+06
+3 E+05
+3 E+07
+3 E+07
+2 E+08
+2 E+08
+6 E+07
+2 E+08
+2 E+07
+8 E+07
+4 E+08
+
+10
+
 LE
 LA
 Bq/kg
@@ -8299,62 +8111,87 @@ Bq
 bzw. LEabs
 Bq
 
+3 E+05
+8 E+02
+2 E+01
+1 E+05
+1 E+05
+2 E+05
+8 E+04
+3 E+05
+3 E+04
+4 E+05
+4 E+03
+4 E+03
+6 E+03
+3 E+04
+3 E+03
+1 E+03
+2 E+05
+3 E+03
+5 E+02
+4 E+04
+6 E+04
+4 E+05
+4 E+05
+1 E+05
+3 E+05
+4 E+04
+1 E+05
+7 E+05
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+10
+3
+3
+10 → In-115
+3
+3
+3 → In-117 [6]
+3
+100 → In-110S [6]
+10 → In-111
+100 → In-113m
+3
+300
+3
+30 → Sn-121
+3
+3
+3 → Sb-125
+3 → Sb-126 [6]
+3 → Sb-127 [6]
+3 → Sb-128S [6]
+10
+10
+10
+10
+30
+1000
+10
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Sb-124m-2 [2]
-Sb-125
-Sb-126
-Sb-126m
-Sb-127
-Sb-128S [2]
-Sb-128L [2]
-Sb-129
-Sb-130
-Sb-131
-Te-116
-Te-119m
-Te-121
-Te-121m
-Te-123
-Te-123m
-Te-125m
-Te-127
-Te-127m
-Te-129
-Te-129m
-Te-131
-Te-131m
-Te-132
-Te-133
-Te-133m
-Te-134
-I-120
-
+5.76 d
+2.70 d
+60.20 d
 20.2 m
 2.77 a
 12.4 d
@@ -8381,38 +8218,55 @@ I-120
 78.2 h
 12.45 m
 55.4 m
-41.8 m
-81.0 m
 
-γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-ε, γ
-ε, β +, γ
-ε, γ
-ε, γ
-ε
-γ
-γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-β −,γ
-ε, β +, γ
+1
 
+Sb-120-2 [2]
+Sb-122
+Sb-124
+Sb-124m-2 [2]
+Sb-125
+Sb-126
+Sb-126m
+Sb-127
+Sb-128S [2]
+Sb-128L [2]
+Sb-129
+Sb-130
+Sb-131
+Te-116
+Te-119m
+Te-121
+Te-121m
+Te-123
+Te-123m
+Te-125m
+Te-127
+Te-127m
+Te-129
+Te-129m
+Te-131
+Te-131m
+Te-132
+Te-133
+Te-133m
+
+69
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+einh
+Sv/Bq
+
+4
+
+1.3 E-09
+1.2 E-09
+4.7 E-09
 8.3 E-12
 3.3 E-09
 3.2 E-09
@@ -8439,9 +8293,44 @@ I-120
 3.0 E-09
 4.4 E-11
 1.9 E-10
-1.1 E-10
-1.9 E-10
 
+Zerfallsart/
+Strahlenart
+
+3
+
+ε, γ
+ε, β −, γ
+β −, γ
+γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+ε, γ
+ε, β +, γ
+ε, γ
+ε, γ
+ε
+γ
+γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+1.2 E-09
+1.7 E-09
+2.5 E-09
 8.0 E-12
 1.1 E-09
 2.4 E-09
@@ -8468,21 +8357,15 @@ I-120
 3.7 E-09
 7.2 E-11
 2.8 E-10
-1.1 E-10
-3.4 E-10
 
-<0.001
-0.076
-0.434
-0.239
-0.106
-0.313
-0.472
-0.212
-0.505
-0.278
-0.033
+5
 
+eing
+Sv/Bq
+
+400
+1000
+1000
 <1
 700
 1000
@@ -8494,18 +8377,20 @@ I-120
 2000
 1000
 8
-
-<0.1
-0.7
-1.5
-1.5
-1.6
-1.8
-1.8
-1.6
-2.1
-1.7
-0.2
+20
+200
+2
+400
+500
+1000
+40
+1000
+600
+2000
+2000
+700
+1000
+1000
 
 0.104
 0.043
@@ -8521,25 +8406,27 @@ I-120
 0.050
 0.151
 0.344
-0.142
-1.155
 
-20
-200
-2
-400
-500
-1000
-40
-1000
-600
-2000
-2000
-700
-1000
-1000
-2000
-800
+7
+
+0.386
+0.068
+0.261
+<0.001
+0.076
+0.434
+0.239
+0.106
+0.313
+0.472
+0.212
+0.505
+0.278
+0.033
+
+6
+
+8
 
 0.1
 0.4
@@ -8555,9 +8442,37 @@ I-120
 0.7
 1.7
 1.8
-1.7
-1.5
 
+0.4
+1.6
+1.5
+<0.1
+0.7
+1.5
+1.5
+1.6
+1.8
+1.8
+1.6
+2.1
+1.7
+0.2
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
+
+Beurteilungsgrössen
+
+8 E+03
+6 E+03
+4 E+03
 1 E+06
 9 E+03
 4 E+03
@@ -8584,9 +8499,12 @@ I-120
 3 E+03
 1 E+05
 4 E+04
-9 E+04
-3 E+04
 
+9
+
+4 E+06
+4 E+06
+1 E+06
 6 E+08
 2 E+06
 2 E+06
@@ -8613,9 +8531,19 @@ I-120
 2 E+06
 1 E+08
 3 E+07
-5 E+07
-3 E+07
 
+10
+
+LE
+LA
+Bq/kg
+Bq
+bzw. LEabs
+Bq
+
+6 E+03
+7 E+03
+2 E+03
 1 E+06
 3 E+03
 3 E+03
@@ -8642,262 +8570,59 @@ I-120
 3 E+03
 2 E+05
 4 E+04
-8 E+04
-4 E+04
 
-69
-
-7
-
-8
-
-13
-
-100→ Sb-124 [6]
-10→ Te-125m
-3
-3→ Sb-126 [6]
-3→ Te-127, Te-127m
-3
-3
-3→ Te-129, Te-129m
-3
-3→ Te-131, Te-131m
-10→ Sb-116 [6]
-10
-100
-10→ Te-121 [6]
-300
-10→ Te-123
-3
-3
-10→ Te-127
-3→ I-129
-3→ Te-129
-3→ I-131
-3→ I-131, Te-131
-10→ I-132 [6]
-3→ I-133
-3→ I-133, Te-133
-3→ I-134 [6]
-3
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
-
-LE
-LA
-Bq/kg
-Bq
-bzw. LEabs
-Bq
+11
 
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+10
+3
+3
+100→ Sb-124 [6]
+10 → Te-125m
+3
+3 → Sb-126 [6]
+3 → Te-127, Te-127m
+3
+3
+3 → Te-129, Te-129m
+3
+3 → Te-131, Te-131m
+10 → Sb-116 [6]
+10
+100
+10 → Te-121 [6]
+300
+10 → Te-123
+3
+3
+10 → Te-127
+3 → I-129
+3 → Te-129
+3 → I-131
+3 → I-131, Te-131
+10 → I-132 [6]
+3 → I-133
+3 → I-133, Te-133
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-2.1 E-10
-8.2 E-11
-2.1 E-10
-1.3 E-08
-1.5 E-08
-2.9 E-08
-4.6 E-11
-1.1 E-07
-2.0 E-09
-2.2 E-08
-2.9 E-10
-2.2 E-10
-4.3 E-09
-1.1 E-10
-9.3 E-10
-
-1.108
-0.077
-0.043
-0.170
-0.033
-0.078
-0.016
-0.016
-0.325
-0.062
-0.338
-0.055
-0.093
-0.385
-0.223
-0.284
-0.107
-0.060
-0.059
-0.030
-0.012
-0.016
-0.016
-0.040
-0.069
-1.167
-0.166
-0.114
-
-5 E+04
-1 E+05
-5 E+04
-8 E+02
-7 E+02
-3 E+02
-2 E+05
-9 E+01
-5 E+03
-5 E+02
-3 E+04
-5 E+04
-2 E+03
-9 E+04
-1 E+04
-
-4 E+07
-1 E+08
-5 E+07
-8 E+05
-7 E+05
-4 E+05
-2 E+08
-1 E+05
-5 E+06
-5 E+05
-3 E+07
-5 E+07
-2 E+06
-6 E+07
-1 E+07
-7 E+07
-1 E+08
-3 E+08
-3 E+08
-4 E+09
-9 E+09
-2 E+09
-2 E+09
-3 E+08
-2 E+08
-3 E+08
-6 E+07
-2 E+08
-
-6 E+04
-2 E+05
-8 E+04
-1 E+03
-1 E+03
-6 E+02
-4 E+05
-2 E+02
-9 E+03
-8 E+02
-4 E+04
-8 E+04
-4 E+03
-1 E+05
-2 E+04
-7 E+04
-1 E+05
-3 E+05
-3 E+05
-4 E+06
-9 E+06
-2 E+06
-2 E+06
-3 E+05
-2 E+05
-3 E+05
-6 E+04
-4 E+05
-
-I-120m
-I-121
-I-123
-I-124
-I-125
-I-126
-I-128
-I-129
-I-130
-I-131
-I-132
-I-132m
-I-133
-I-134
-I-135
-Xe-122 / I-122
-Xe-123
-Xe-125
-Xe-127
-Xe-129m
-Xe-131m
-Xe-133
-Xe-133m
-Xe-135
-Xe-135m
-Xe-137
-Xe-138
-Cs-125
-
-70
-
+41.8 m
+81.0 m
 53 m
 2.12 h
 13.2 h
@@ -8924,20 +8649,63 @@ Cs-125
 9.09 h
 15.29 m
 3.83 m
-14.17 m
-45 m
 
+1
+
+Te-134
+I-120
+I-120m
+I-121
+I-123
+I-124
+I-125
+I-126
+I-128
+I-129
+I-130
+I-131
+I-132
+I-132m
+I-133
+I-134
+I-135
+Xe-122 / I-122
+Xe-123
+Xe-125
+Xe-127
+Xe-129m
+Xe-131m
+Xe-133
+Xe-133m
+Xe-135
+Xe-135m
+Xe-137
+
+70
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4
+
+3
+
+β ,γ
+1.1 E-10
 ε, β +, γ
-+
-
+1.9 E-10
+ε, β +, γ
 1.4 E-10
-ε, β , γ
+ε, β +, γ
 3.9 E-11
 ε, γ
 1.1 E-10
 +
-ε, β , γ
 6.3 E-09
+ε, β , γ
 ε, γ
 7.3 E-09
 ε, β +, β −, γ 1.4 E-08
@@ -8977,16 +8745,73 @@ Cs-125
 β −, γ
 β −, γ
 β −, γ
-β −, γ
-ε, β +, γ
-2.3 E-11
 
-3.5 E-11
+−
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+1.1 E-10
+3.4 E-10
+2.1 E-10
+8.2 E-11
+2.1 E-10
+1.3 E-08
+1.5 E-08
+2.9 E-08
+4.6 E-11
+1.1 E-07
+2.0 E-09
+2.2 E-08
+2.9 E-10
+2.2 E-10
+4.3 E-09
+1.1 E-10
+9.3 E-10
+
+5
+
+eing
+Sv/Bq
+
+0.142
+1.155
+1.108
+0.077
+0.043
+0.170
+0.033
+0.078
+0.016
+0.016
+0.325
+0.062
+0.338
+0.055
+0.093
+0.385
+0.223
+0.284
+0.107
+0.060
+0.059
+0.030
+0.012
+0.016
+0.016
+0.040
+0.069
+1.167
+
+6
 
 7
 
-8
-
+2000
+800
 800
 400
 400
@@ -9013,9 +8838,11 @@ Cs-125
 2000
 200
 2
-1000
-500
 
+8
+
+1.7
+1.5
 1.7
 0.4
 0.3
@@ -9042,58 +8869,6 @@ Cs-125
 1.6
 0.4
 1.7
-1.7
-0.7
-
-3 E+05
-
-13
-
-3
-10→ Te-121
-10→ Te-123
-10
-10
-3
-3
-1→ Xe-129
-3
-3→ Xe-131m
-3
-10→ I-132 [6]
-3→ Xe-133, Xe-133m
-3
-3→ Xe-135, Xe-135m
-→ I-123
-→ I-125
-
-→ Xe-133
-→ Cs-135
-→ Cs-135
-→ Cs-138 [6]
-10→ Xe-125
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -9105,6 +8880,59 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+9 E+04
+3 E+04
+5 E+04
+1 E+05
+5 E+04
+8 E+02
+7 E+02
+3 E+02
+2 E+05
+9 E+01
+5 E+03
+5 E+02
+3 E+04
+5 E+04
+2 E+03
+9 E+04
+1 E+04
+
+9
+
+5 E+07
+3 E+07
+4 E+07
+1 E+08
+5 E+07
+8 E+05
+7 E+05
+4 E+05
+2 E+08
+1 E+05
+5 E+06
+5 E+05
+3 E+07
+5 E+07
+2 E+06
+6 E+07
+1 E+07
+7 E+07
+1 E+08
+3 E+08
+3 E+08
+4 E+09
+9 E+09
+2 E+09
+2 E+09
+3 E+08
+2 E+08
+3 E+08
+
+10
+
 LE
 LA
 Bq/kg
@@ -9112,33 +8940,224 @@ Bq
 bzw. LEabs
 Bq
 
+8 E+04
+4 E+04
+6 E+04
+2 E+05
+8 E+04
+1 E+03
+1 E+03
+6 E+02
+4 E+05
+2 E+02
+9 E+03
+8 E+02
+4 E+04
+8 E+04
+4 E+03
+1 E+05
+2 E+04
+7 E+04
+1 E+05
+3 E+05
+3 E+05
+4 E+06
+9 E+06
+2 E+06
+2 E+06
+3 E+05
+2 E+05
+3 E+05
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+→ Xe-133
+→ Cs-135
+→ Cs-135
+
+→ I-123
+→ I-125
+
+3 → I-134 [6]
+3
+3
+10 → Te-121
+10 → Te-123
+10
+10
+3
+3
+1 → Xe-129
+3
+3 → Xe-131m
+3
+10 → I-132 [6]
+3 → Xe-133, Xe-133m
+3
+3 → Xe-135, Xe-135m
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
+1
+
+71
+
+Xe-138
+14.17 m
+Cs-125
+45 m
+Cs-127
+6.25 h
+Cs-129
+32.06 h
+Cs-130
+29.9 m
+Cs-131
+9.69 d
+Cs-132
+6.475 d
+Cs-134
+2.062 a
+Cs-134m
+2.90 h
+Cs-135
+2.3 E6 a
+Cs-135m
+53 m
+Cs-136
+13.1 d
+Cs-137 / Ba-137m 30.0 a
+Cs-138
+32.2 m
+Ba-126 / Cs-126 96.5 m
+Ba-128 / Cs-128 2.43 d
+Ba-131
+11.8 d
+Ba-131m
+14.6 m
+Ba-133
+10.74 a
+Ba-133m
+38.9 h
+Ba-135m
+28.7 h
+Ba-139
+82.7 m
+Ba-140
+12.74 d
+Ba-141
+18.27 m
+Ba-142
+10.6 m
+La-131
+59 m
+La-132
+4.8 h
+La-135
+19.5 h
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
 
 4
 
-5
+3
 
-6
+β ,γ
+ε, β +, γ
+2.3 E-11
+ε, β +, γ
+4.0 E-11
++
+ε, β , γ
+8.1 E-11
++
+ε, β , γ
+1.5 E-11
+ε
+4.5 E-11
++
+−
+ε, β , β , γ 3.8 E-10
+−
+ε, β , γ
+9.6 E-09
+γ
+2.6 E-11
+−
+β
+9.9 E-10
+γ
+2.4 E-11
+1.9 E-09
+β −, γ
+−
+β ,γ
+6.7 E-09
+−
+β ,γ
+4.6 E-11
+ε, β +, γ
+1.2 E-10
+ε, β +, γ
+1.3 E-09
+ε, β +, γ
+3.5 E-10
+γ
+6.4 E-12
+ε, γ
+1.8 E-09
+γ
+2.8 E-10
+γ
+2.3 E-10
+−
+β ,γ
+5.5 E-11
+−
+β ,γ
+1.6 E-09
+−
+3.5 E-11
+β ,γ
+−
+2.7 E-11
+β ,γ
+ε, β +, γ
+3.6 E-11
+ε, β +, γ
+2.8 E-10
+ε, β +, γ
+2.5 E-11
 
-9
+−
 
-10
+einh
+Sv/Bq
 
-11
+Zerfallsart/
+Strahlenart
 
-12
-
+3.5 E-11
 2.4 E-11
 6.0 E-11
 2.8 E-11
@@ -9165,9 +9184,14 @@ Bq/cm2 Tochternuklid
 3.5 E-11
 3.9 E-10
 3.0 E-11
-8.1 E-11
-1.1 E-09
 
+5
+
+eing
+Sv/Bq
+
+0.166
+0.114
 0.079
 0.063
 0.087
@@ -9194,225 +9218,13 @@ Bq/cm2 Tochternuklid
 0.116
 0.379
 0.017
-0.014
-0.185
 
-4 E+05
-2 E+05
-4 E+05
-2 E+05
-2 E+04
-5 E+02
-5 E+05
-5 E+03
-5 E+05
-3 E+03
-8 E+02
-1 E+05
-4 E+04
-4 E+03
-2 E+04
-2 E+06
-1 E+04
-2 E+04
-2 E+04
-8 E+04
-4 E+03
-1 E+05
-3 E+05
-3 E+05
-3 E+04
-3 E+05
-1 E+05
-9 E+03
-
-1 E+08
-6 E+07
-3 E+08
-1 E+08
-1 E+07
-5 E+05
-2 E+08
-5 E+06
-2 E+08
-3 E+06
-7 E+05
-1 E+08
-4 E+07
-4 E+06
-1 E+07
-8 E+08
-3 E+06
-2 E+07
-2 E+07
-9 E+07
-3 E+06
-1 E+08
-2 E+08
-1 E+08
-2 E+07
-2 E+08
-5 E+05
-3 E+04
-
-2 E+05
-1 E+05
-6 E+05
-2 E+05
-2 E+04
-9 E+02
-3 E+05
-8 E+03
-3 E+05
-4 E+03
-1 E+03
-2 E+05
-7 E+04
-6 E+03
-2 E+04
-1 E+06
-5 E+03
-3 E+04
-4 E+04
-2 E+05
-5 E+03
-2 E+05
-3 E+05
-2 E+05
-3 E+04
-3 E+05
-8 E+02
-5 E+01
-
-Cs-127
-Cs-129
-Cs-130
-Cs-131
-Cs-132
-Cs-134
-Cs-134m
-Cs-135
-Cs-135m
-Cs-136
-Cs-137 / Ba-137m
-Cs-138
-Ba-126 / Cs-126
-Ba-128 / Cs-128
-Ba-131
-Ba-131m
-Ba-133
-Ba-133m
-Ba-135m
-Ba-139
-Ba-140
-Ba-141
-Ba-142
-La-131
-La-132
-La-135
-La-137
-La-138
-
-71
-
-ε, β +, γ
-ε, β +, γ
-+
-
-6.25 h
-4.0 E-11
-32.06 h
-8.1 E-11
-29.9 m
-ε, β , γ
-1.5 E-11
-9.69 d
-ε
-4.5 E-11
-+
-−
-6.475 d
-ε, β , β , γ 3.8 E-10
-−
-2.062 a
-ε, β , γ
-9.6 E-09
-2.90 h
-γ
-2.6 E-11
-−
-9.9 E-10
-2.3 E6 a β
-53 m
-γ
-2.4 E-11
-13.1 d
-β −, γ
-1.9 E-09
-−
-30.0 a
-β ,γ
-6.7 E-09
-−
-32.2 m
-β ,γ
-4.6 E-11
-96.5 m
-ε, β +, γ
-1.2 E-10
-2.43 d
-ε, β +, γ
-1.3 E-09
-11.8 d
-ε, β +, γ
-3.5 E-10
-14.6 m
-γ
-6.4 E-12
-10.74 a
-ε, γ
-1.8 E-09
-38.9 h
-γ
-2.8 E-10
-28.7 h
-γ
-2.3 E-10
-−
-82.7 m
-β ,γ
-5.5 E-11
-−
-12.74 d
-β ,γ
-1.6 E-09
-−
-3.5 E-11
-18.27 m β , γ
-−
-10.6 m
-β ,γ
-2.7 E-11
-59 m
-ε, β +, γ
-3.6 E-11
-2.8 E-10
-4.8 h
-ε, β +, γ
-19.5 h
-ε, β +, γ
-2.5 E-11
-6 E4 a
-ε
-1.0 E-08
-−
-1.35E11 a ε, β , γ
-1.8 E-07
+6
 
 7
 
-8
-
+1000
+500
 100
 30
 500
@@ -9439,9 +9251,11 @@ La-138
 400
 400
 2
-2
-400
 
+8
+
+1.7
+0.7
 0.2
 <0.1
 0.8
@@ -9468,61 +9282,6 @@ La-138
 0.6
 0.8
 <0.1
-<0.1
-0.4
-
-13
-
-30→ Xe-127
-100
-10
-1000
-100
-3
-3→ Cs-134 [6]
-10
-30→ Cs-135
-3
-3
-3
-3
-3
-10→ Cs-131
-10→ Ba-131
-30
-3→ Ba-133
-3
-3
-3→ La-140 [6]
-3→ La-141
-3→ La-142 [6]
-10→ Ba-131
-10
-1000
-1000
-10
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -9534,6 +9293,69 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+3 E+05
+4 E+05
+2 E+05
+4 E+05
+2 E+05
+2 E+04
+5 E+02
+5 E+05
+5 E+03
+5 E+05
+3 E+03
+8 E+02
+1 E+05
+4 E+04
+4 E+03
+2 E+04
+2 E+06
+1 E+04
+2 E+04
+2 E+04
+8 E+04
+4 E+03
+1 E+05
+3 E+05
+3 E+05
+3 E+04
+3 E+05
+
+9
+
+6 E+07
+2 E+08
+1 E+08
+6 E+07
+3 E+08
+1 E+08
+1 E+07
+5 E+05
+2 E+08
+5 E+06
+2 E+08
+3 E+06
+7 E+05
+1 E+08
+4 E+07
+4 E+06
+1 E+07
+8 E+08
+3 E+06
+2 E+07
+2 E+07
+9 E+07
+3 E+06
+1 E+08
+2 E+08
+1 E+08
+2 E+07
+2 E+08
+
+10
+
 LE
 LA
 Bq/kg
@@ -9541,33 +9363,165 @@ Bq
 bzw. LEabs
 Bq
 
+6 E+04
+4 E+05
+2 E+05
+1 E+05
+6 E+05
+2 E+05
+2 E+04
+9 E+02
+3 E+05
+8 E+03
+3 E+05
+4 E+03
+1 E+03
+2 E+05
+7 E+04
+6 E+03
+2 E+04
+1 E+06
+5 E+03
+3 E+04
+4 E+04
+2 E+05
+5 E+03
+2 E+05
+3 E+05
+2 E+05
+3 E+04
+3 E+05
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+→ Cs-138 [6]
+10 → Xe-125
+30 → Xe-127
+100
+10
+1000
+100
+3
+3 → Cs-134 [6]
+10
+30 → Cs-135
+3
+3
+3
+3
+3
+10 → Cs-131
+10 → Ba-131
+30
+3 → Ba-133
+3
+3
+3 → La-140 [6]
+3 → La-141
+3 → La-142 [6]
+10 → Ba-131
+10
+1000
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
-2
+72
 
-3
+6 E4 a
+ε
+1.35E11 a ε, β −, γ
+40.272 h β −, γ
+3.93 h
+β −, γ
+92.5 m
+β −, γ
+14.23 m β −, γ
+72.0 h
+ε, β +, γ
+17.6 h
+ε, β +, γ
+9.0 h
+ε, γ
+34.4 h
+ε, γ
+137.66 d ε, γ
+32.501 d β − ,γ
+33.0 h
+β −, γ
+284.3 d
+β −, γ
+13.1 m
+ε, β +, γ
+76.6 m
+ε, β +, γ
+2.1 h
+ε, β +, γ
+4.51 h
+ε, β +, γ
+19.13 h
+ε, β −, γ
+14.6 m
+γ
+13.56 d
+β −, γ
+17.28 m β −, γ
+5.98 h
+β −, γ
+13.6 m
+β −, γ
+50.65 m ε, β +, γ
+5.04 h
+ε, β +, γ
+29.7 m
+ε, β +, γ
+5.5 h
+ε, β +, γ
 
-4
+La-137
+La-138
+La-140
+La-141
+La-142
+La-143
+Ce-134 / La-134
+Ce-135
+Ce-137
+Ce-137m
+Ce-139
+Ce-141
+Ce-143
+Ce-144 / Pr-144m
+Pr-136
+Pr-137
+Pr-138m
+Pr-139
+Pr-142
+Pr-142m
+Pr-143
+Pr-144
+Pr-145
+Pr-147
+Nd-136
+Nd-138 / Pr-138
+Nd-139
+Nd-139m
 
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
+1.0 E-08
+1.8 E-07
 1.5 E-09
 2.2 E-10
 1.5 E-10
@@ -9594,9 +9548,29 @@ Bq/cm2 Tochternuklid
 3.8 E-10
 1.7 E-11
 2.5 E-10
-2.0 E-09
-8.8 E-12
 
+4
+
+3
+
+2
+
+1
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+8.1 E-11
+1.1 E-09
 2.0 E-09
 3.6 E-10
 1.8 E-10
@@ -9623,9 +9597,14 @@ Bq/cm2 Tochternuklid
 6.4 E-10
 2.0 E-11
 2.5 E-10
-2.8 E-09
-8.3 E-12
 
+5
+
+eing
+Sv/Bq
+
+0.014
+0.185
 0.332
 0.016
 0.490
@@ -9653,6 +9632,12 @@ Bq/cm2 Tochternuklid
 0.070
 0.246
 
+6
+
+7
+
+2
+400
 1000
 1000
 1000
@@ -9680,6 +9665,10 @@ Bq/cm2 Tochternuklid
 300
 500
 
+8
+
+<0.1
+0.4
 1.8
 1.6
 1.8
@@ -9707,12 +9696,20 @@ Bq/cm2 Tochternuklid
 0.4
 0.6
 
-0.021
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
 
-50
+Beurteilungsgrössen
 
-0.1
-
+1 E+05
+9 E+03
 5 E+03
 3 E+04
 6 E+04
@@ -9739,9 +9736,11 @@ Bq/cm2 Tochternuklid
 2 E+04
 5 E+05
 4 E+04
-4 E+03
-1 E+06
 
+9
+
+5 E+05
+3 E+04
 3 E+06
 2 E+07
 3 E+07
@@ -9768,9 +9767,18 @@ Bq/cm2 Tochternuklid
 1 E+07
 3 E+08
 2 E+07
-3 E+06
-6 E+08
 
+10
+
+LE
+LA
+Bq/kg
+Bq
+bzw. LEabs
+Bq
+
+8 E+02
+5 E+01
 6 E+03
 4 E+04
 6 E+04
@@ -9797,346 +9805,109 @@ Bq/cm2 Tochternuklid
 2 E+04
 5 E+05
 3 E+04
-4 E+03
-9 E+05
 
-La-140
-La-141
-La-142
-La-143
-Ce-134 / La-134
-Ce-135
-Ce-137
-Ce-137m
-Ce-139
-Ce-141
-Ce-143
-Ce-144 / Pr-144m
-Pr-136
-Pr-137
-Pr-138m
-Pr-139
-Pr-142
-Pr-142m
-Pr-143
-Pr-144
-Pr-145
-Pr-147
-Nd-136
-Nd-138 / Pr-138
-Nd-139
-Nd-139m
-Nd-140
-Nd-141
+11
 
-72
+CA
+Bq/m3
 
-40.272 h
-3.93 h
-92.5 m
-14.23 m
-72.0 h
-17.6 h
-9.0 h
-34.4 h
-137.66 d
-32.501 d
-33.0 h
-284.3 d
-13.1 m
-76.6 m
-2.1 h
-4.51 h
-19.13 h
-14.6 m
-13.56 d
-17.28 m
-5.98 h
-13.6 m
-50.65 m
-5.04 h
-29.7 m
-5.5 h
-3.37 d
-2.49 h
+Freigrenze Bewilligungs- Richtwerte
+grenze
 
-β −, γ
-β −, γ
-β −, γ
-−
+12
 
-β ,γ
-ε, β +, γ
-ε, β +, γ
-ε, γ
-ε, γ
-ε, γ
-β − ,γ
-β −, γ
-β −, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β −, γ
-γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε
-ε, β +, γ
-
-7
-
-8
-
-13
-
-3
-3→ Ce-141
-3
-3→ Ce-143
+1000
 10
-3→ La-135
+3
+3 → Ce-141
+3
+3 → Ce-143
+10
+3 → La-135
 1000→ La-137
-3→ Ce-137, La-137
+3 → Ce-137, La-137
 10
 3
-3→ Pr-143
-10→ Pr-144
+3 → Pr-143
+10 → Pr-144
 3
-10→ Ce-137
+10 → Ce-137
 10
-30→ Ce-139
+30 → Ce-139
 3
 10→ Pr-142
 3
 3
 3
-3→ Nd-147
-30→ Pr-136 [6]
+3 → Nd-147
+30 → Pr-136 [6]
 3
-10→ Pr-139
-10→ Pr-139, Nd-139
-3
-100
+10 → Pr-139
+10 → Pr-139, Nd-139
 
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
-
-LE
-LA
-Bq/kg
-Bq
-bzw. LEabs
-Bq
-
-CA
-Bq/m3
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
-2
+73
 
-3
+3.37 d
+ε
+2.49 h
+ε, β +, γ
+10.98 d
+β −, γ
+1.73 h
+β −, γ
+12.44 m β − ,γ
+20.90 m ε, β +, γ
+265 d
+ε, γ
+363 d
+ε, γ
+17.7 a
+ε, γ
+2020 d
+ε, β −, γ
+2.6234 a β −, γ
+5.37 d
+β −, γ
+41.3 d
+β −, γ
+53.08 h
+β −, γ
+2.68 h
+β −, γ
+28.4 h
+β −, γ
+10.2 m
+ε, β +, γ
+22.6 m
+ε, β +, γ
+72.49 m ε, β +, γ
+340 d
+ε, γ
+1.03 E8 a α
+1.06E11 a α
+90 a
+β −, γ
+46.7 h
+β −, γ
+22.1 m
+β −, γ
+9.4 h
+β −, γ
+5.94 d
+ε, β +, γ
+4.61 d
+ε, β +, γ
 
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-1.1 E-09
-1.2 E-10
-3.0 E-11
-3.6 E-11
-2.3 E-10
-9.7 E-10
-1.1 E-10
-9.0 E-10
-2.6 E-10
-2.7 E-09
-1.8 E-09
-9.9 E-10
-2.6 E-10
-7.3 E-10
-3.9 E-11
-6.5 E-11
-1.9 E-10
-2.1 E-10
-5.4 E-08
-4.9 E-08
-9.8 E-11
-7.4 E-10
-2.9 E-11
-2.5 E-10
-7.5 E-10
-1.3 E-09
-4.4 E-10
-1.3 E-09
-
-0.027
-0.063
-0.137
-0.137
-0.057
-0.248
-0.013
-0.122
-<0.001
-0.091
-0.306
-0.002
-0.226
-0.052
-0.287
-0.338
-0.752
-0.026
-<0.001
-<0.001
-<0.001
-0.016
-0.019
-0.022
-0.217
-0.375
-0.085
-0.327
-
-9 E+03
-8 E+04
-3 E+05
-3 E+05
-4 E+04
-1 E+04
-9 E+04
-1 E+04
-4 E+04
-4 E+03
-6 E+03
-1 E+04
-4 E+04
-1 E+04
-3 E+05
-2 E+05
-5 E+04
-5 E+04
-2 E+02
-2 E+02
-1 E+05
-1 E+04
-3 E+05
-4 E+04
-1 E+04
-8 E+03
-2 E+04
-8 E+03
-
-2 E+06
-4 E+07
-2 E+08
-2 E+08
-5 E+06
-9 E+05
-2 E+06
-4 E+05
-1 E+06
-2 E+06
-1 E+06
-6 E+06
-2 E+07
-8 E+06
-2 E+08
-9 E+07
-5 E+07
-5 E+06
-7 E+02
-8 E+02
-2 E+06
-7 E+06
-2 E+08
-2 E+07
-7 E+06
-4 E+06
-5 E+06
-2 E+06
-
-4 E+03
-6 E+04
-3 E+05
-3 E+05
-9 E+03
-2 E+03
-3 E+03
-6 E+02
-2 E+03
-4 E+03
-2 E+03
-1 E+04
-4 E+04
-1 E+04
-3 E+05
-1 E+05
-8 E+04
-8 E+03
-1 E+00
-1 E+00
-3 E+03
-1 E+04
-3 E+05
-3 E+04
-1 E+04
-7 E+03
-8 E+03
-4 E+03
-
+Nd-140
+Nd-141
 Nd-147
 Nd-149
 Nd-151
@@ -10163,105 +9934,123 @@ Sm-155
 Sm-156
 Eu-145
 Eu-146
-Eu-147
-Eu-148
 
-73
-
-β −, γ
-β −, γ
-−
-
-10.98 d
+2.0 E-09
+8.8 E-12
 2.1 E-09
-1.73 h
 1.3 E-10
-12.44 m β ,γ
 2.9 E-11
-20.90 m ε, β +, γ
 2.5 E-11
-265 d
-ε, γ
 9.6 E-10
-363 d
-ε, γ
 5.4 E-09
-17.7 a
-ε, γ
 2.4 E-09
-−
-2020 d
-ε, β , γ
 1.3 E-08
-−
-2.6234 a β , γ
 3.5 E-09
-5.37 d
-β −, γ
 2.2 E-09
-−
-41.3 d
-β ,γ
 4.3 E-09
-−
-53.08 h
-β ,γ
 8.2 E-10
-−
-2.68 h
-β ,γ
 2.1 E-10
-−
-28.4 h
-β ,γ
 6.4 E-10
-10.2 m
-ε, β +, γ
 2.7 E-11
-22.6 m
-ε, β +, γ
 5.6 E-11
 1.1 E-10
-72.49 m ε, β +, γ
-340 d
-ε, γ
 1.1 E-09
-1.03 E8 a α
 6.7 E-06
-1.06E11 a α
 6.1 E-06
-−
-90 a
-β ,γ
 2.6 E-09
-−
 6.8 E-10
-46.7 h
-β ,γ
-−
-22.1 m
-β ,γ
 2.8 E-11
-−
-9.4 h
-β ,γ
 2.8 E-10
-5.94 d
-ε, β +, γ
 7.3 E-10
-4.61 d
-ε, β +, γ
 1.2 E-09
-24 d
-α, ε, β +, γ 1.0 E-09
-+
-54.5 d
-α, ε, β , γ 2.3 E-09
+
+4
+
+3
+
+2
+
+1
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+2.8 E-09
+8.3 E-12
+1.1 E-09
+1.2 E-10
+3.0 E-11
+3.6 E-11
+2.3 E-10
+9.7 E-10
+1.1 E-10
+9.0 E-10
+2.6 E-10
+2.7 E-09
+1.8 E-09
+9.9 E-10
+2.6 E-10
+7.3 E-10
+3.9 E-11
+6.5 E-11
+1.9 E-10
+2.1 E-10
+5.4 E-08
+4.9 E-08
+9.8 E-11
+7.4 E-10
+2.9 E-11
+2.5 E-10
+7.5 E-10
+1.3 E-09
+
+5
+
+eing
+Sv/Bq
+
+0.021
+0.027
+0.063
+0.137
+0.137
+0.057
+0.248
+0.013
+0.122
+<0.001
+0.091
+0.306
+0.002
+0.226
+0.052
+0.287
+0.338
+0.752
+0.026
+<0.001
+<0.001
+<0.001
+0.016
+0.019
+0.022
+0.217
+0.375
+
+6
 
 7
 
-8
-
+50
 1000
 2000
 1000
@@ -10288,9 +10077,10 @@ Eu-148
 1000
 60
 100
-300
-70
 
+8
+
+0.1
 1.5
 1.8
 1.7
@@ -10317,61 +10107,6 @@ Eu-148
 1.4
 0.2
 0.3
-0.3
-0.2
-
-13
-
-3→ Pm-147
-3→ Pm-149
-3→ Pm-151
-10→ Nd-141, Nd-141m
-300
-100
-1000
-10→ Sm-146
-10→ Sm-147
-3
-3→ Sm-148
-3
-3
-3→ Sm-151
-10→ Pm-141 [6]
-3→ Pm-141, Sm-141
-3
-100→ Pm-145
-1
-1
-100
-3
-3→ Eu-155
-3→ Eu-156 [6]
-30→ Sm-145
-30→ Sm-146
-30→ Sm-147, Pm-143
-30→ Pm-144
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -10383,6 +10118,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+4 E+03
+1 E+06
+9 E+03
+8 E+04
+3 E+05
+3 E+05
+4 E+04
+1 E+04
+9 E+04
+1 E+04
+4 E+04
+4 E+03
+6 E+03
+1 E+04
+4 E+04
+1 E+04
+3 E+05
+2 E+05
+5 E+04
+5 E+04
+2 E+02
+2 E+02
+1 E+05
+1 E+04
+3 E+05
+4 E+04
+1 E+04
+8 E+03
+
+9
+
+3 E+06
+6 E+08
+2 E+06
+4 E+07
+2 E+08
+2 E+08
+5 E+06
+9 E+05
+2 E+06
+4 E+05
+1 E+06
+2 E+06
+1 E+06
+6 E+06
+2 E+07
+8 E+06
+2 E+08
+9 E+07
+5 E+07
+5 E+06
+7 E+02
+8 E+02
+2 E+06
+7 E+06
+2 E+08
+2 E+07
+7 E+06
+4 E+06
+
+10
+
 LE
 LA
 Bq/kg
@@ -10390,62 +10189,88 @@ Bq
 bzw. LEabs
 Bq
 
+4 E+03
+9 E+05
+4 E+03
+6 E+04
+3 E+05
+3 E+05
+9 E+03
+2 E+03
+3 E+03
+6 E+02
+2 E+03
+4 E+03
+2 E+03
+1 E+04
+4 E+04
+1 E+04
+3 E+05
+1 E+05
+8 E+04
+8 E+03
+1 E+00
+1 E+00
+3 E+03
+1 E+04
+3 E+05
+3 E+04
+1 E+04
+7 E+03
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3
+100
+3 → Pm-147
+3 → Pm-149
+3 → Pm-151
+10 → Nd-141, Nd-141m
+300
+100
+1000
+10 → Sm-146
+10 → Sm-147
+3
+3 → Sm-148
+3
+3
+3 → Sm-151
+10 → Pm-141 [6]
+3 → Pm-141, Sm-141
+3
+100→ Pm-145
+1
+1
+100
+3
+3 → Eu-155
+3 → Eu-156 [6]
+30 → Sm-145
+30 → Sm-146
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
-2
+74
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Eu-149
-Eu-150-1
-Eu-150-2
-Eu-152
-Eu-152m
-Eu-154
-Eu-155
-Eu-156
-Eu-157
-Eu-158
-Gd-145
-Gd-146
-Gd-147
-Gd-148
-Gd-149
-Gd-151
-Gd-152
-Gd-153
-Gd-159
-Tb-147
-Tb-149
-Tb-150
-Tb-151
-Tb-153
-Tb-154
-Tb-155
-Tb-156
-Tb-156m-1 [2]
-
+24 d
+1.0 E-09
+54.5 d
+α, ε, β , γ 2.3 E-09
 93.1 d
 ε, γ
 2.3 E-10
@@ -10520,19 +10345,67 @@ Tb-156m-1 [2]
 2.34 d
 ε, β , γ
 2.4 E-10
-6.0 E-10
 21.4 h
 ε, β +, γ
+6.0 E-10
 5.32 d
 ε, γ
 2.5 E-10
-5.34 d
-ε, γ
-1.4 E-09
-5.0 h
-γ
-1.3 E-10
 
+Eu-147
+Eu-148
+Eu-149
+Eu-150-1
+Eu-150-2
+Eu-152
+Eu-152m
+Eu-154
+Eu-155
+Eu-156
+Eu-157
+Eu-158
+Gd-145
+Gd-146
+Gd-147
+Gd-148
+Gd-149
+Gd-151
+Gd-152
+Gd-153
+Gd-159
+Tb-147
+Tb-149
+Tb-150
+Tb-151
+Tb-153
+Tb-154
+Tb-155
+
+4
+
+α, ε, β +, γ
++
+
+3
+
+2
+
+1
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4.4 E-10
+1.3 E-09
 1.0 E-10
 3.8 E-10
 1.3 E-09
@@ -10559,9 +10432,14 @@ Tb-156m-1 [2]
 2.5 E-10
 6.5 E-10
 2.1 E-10
-1.2 E-09
-8.1 E-11
 
+5
+
+eing
+Sv/Bq
+
+0.085
+0.327
 0.018
 0.008
 0.238
@@ -10588,9 +10466,85 @@ Tb-156m-1 [2]
 0.045
 0.313
 0.031
-0.277
-0.001
 
+6
+
+7
+
+300
+70
+20
+1000
+100
+700
+900
+2000
+200
+1000
+1000
+1000
+500
+600
+400
+<1
+400
+200
+<1
+30
+1000
+400
+400
+400
+400
+100
+400
+200
+
+8
+
+0.3
+0.2
+<0.1
+1.4
+0.2
+0.8
+1.3
+1.8
+0.3
+1.5
+1.6
+1.8
+0.9
+0.9
+0.4
+<0.1
+0.6
+0.2
+<0.1
+0.1
+1.5
+0.8
+0.6
+0.8
+0.6
+0.1
+0.6
+0.2
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
+
+Beurteilungsgrössen
+
+2 E+04
+8 E+03
 1 E+05
 3 E+04
 8 E+03
@@ -10617,9 +10571,18 @@ Tb-156m-1 [2]
 4 E+04
 2 E+04
 5 E+04
-8 E+03
-1 E+05
 
+9
+
+11
+
+CA
+Bq/m3
+
+5 E+06
+8 E+03
+2 E+06
+4 E+03
 2 E+07
 4 E+04
 2 E+07
@@ -10670,137 +10633,8 @@ Tb-156m-1 [2]
 1 E+04
 2 E+07
 3 E+04
-4 E+06
-6 E+03
-4 E+07
-6 E+04
 
-74
-
-7
-
-8
-
-20
-1000
-100
-700
-900
-2000
-200
-1000
-1000
-1000
-500
-600
-400
-<1
-400
-200
-<1
-30
-1000
-400
-400
-400
-400
-100
-400
-200
-500
-8
-
-<0.1
-1.4
-0.2
-0.8
-1.3
-1.8
-0.3
-1.5
-1.6
-1.8
-0.9
-0.9
-0.4
-<0.1
-0.6
-0.2
-<0.1
-0.1
-1.5
-0.8
-0.6
-0.8
-0.6
-0.1
-0.6
-0.2
-0.8
-0.6
-
-13
-
-300
-3
-30
-10→ Gd-152
-3→ Gd-152
-3
-30
-3
-3
-3
-10→ Eu-145 [6]
-10→ Eu-146 [6]
-10→ Eu-147
-1
-10→ Eu-149
-30→ Sm-147
-1
-30
-3
-10→ Gd-147 [6]
-10→ Gd-149, Eu-145
 10
-10→ Gd-151, Eu-147
-30→ Gd-153
-10
-30
-10
-10→ Tb-156 [6]
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
 
 LE
 LA
@@ -10809,61 +10643,52 @@ Bq
 bzw. LEabs
 Bq
 
-CA
-Bq/m3
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+30 → Sm-147, Pm-143
+30 → Pm-144
+300
+3
+30
+10 → Gd-152
+3 → Gd-152
+3
+30
+3
+3
+3
+10 → Eu-145 [6]
+10 → Eu-146 [6]
+10 → Eu-147
+1
+10 → Eu-149
+30 → Sm-147
+1
+30
+3
+10 → Gd-147 [6]
+10 → Gd-149, Eu-145
+10
+10 → Gd-151, Eu-147
+30 → Gd-153
+10
+30
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Tb-156m-2 [2]
-Tb-157
-Tb-158
-Tb-160
-Tb-161
-Dy-155
-Dy-157
-Dy-159
-Dy-165
-Dy-166
-Ho-155
-Ho-157
-Ho-159
-Ho-161
-Ho-162
-Ho-162m
-Ho-164
-Ho-164m
-Ho-166
-Ho-166m
-Ho-167
-Er-161
-Er-165
-Er-169
-Er-171
-Er-172
-Tm-162
-
+5.34 d
+5.0 h
 24.4 h
 150 a
 150 a
@@ -10890,36 +10715,53 @@ Tm-162
 9.3 d
 7.52 h
 49.3 h
-21.7 m
 
-γ
-ε, γ
-ε, β −, γ
-β −, γ
-β −, γ
-ε, β +, γ
-ε, γ
-ε, γ
-β −, γ
-β −, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, γ
-ε, β +, γ
-ε, γ
-ε, β −, γ
-γ
-β −, γ
-β −, γ
-β −, γ
-ε, β +, γ
-ε
-β −, γ
-β −, γ
-β −, γ
-ε, β +, γ
+1
 
+Tb-156
+Tb-156m-1 [2]
+Tb-156m-2 [2]
+Tb-157
+Tb-158
+Tb-160
+Tb-161
+Dy-155
+Dy-157
+Dy-159
+Dy-165
+Dy-166
+Ho-155
+Ho-157
+Ho-159
+Ho-161
+Ho-162
+Ho-162m
+Ho-164
+Ho-164m
+Ho-166
+Ho-166m
+Ho-167
+Er-161
+Er-165
+Er-169
+Er-171
+Er-172
+
+75
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+einh
+Sv/Bq
+
+4
+
+1.4 E-09
+1.3 E-10
 2.3 E-10
 7.9 E-10
 3.0 E-08
@@ -10946,8 +10788,42 @@ Tm-162
 9.2 E-10
 3.0 E-10
 1.2 E-09
-2.7 E-11
 
+Zerfallsart/
+Strahlenart
+
+3
+
+ε, γ
+γ
+γ
+ε, γ
+ε, β −, γ
+β −, γ
+β −, γ
+ε, β +, γ
+ε, γ
+ε, γ
+β −, γ
+β −, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, γ
+ε, β +, γ
+ε, γ
+ε, β −, γ
+γ
+β −, γ
+β −, γ
+β −, γ
+ε, β +, γ
+ε
+β −, γ
+β −, γ
+β −, γ
+1.2 E-09
+8.1 E-11
 1.7 E-10
 3.4 E-11
 1.1 E-09
@@ -10974,8 +10850,14 @@ Tm-162
 3.7 E-10
 3.6 E-10
 1.0 E-09
-2.9 E-11
 
+5
+
+eing
+Sv/Bq
+
+0.277
+0.001
 0.007
 0.001
 0.127
@@ -11002,98 +10884,13 @@ Tm-162
 <0.001
 0.064
 0.084
-0.261
 
-6 E+04
-3 E+05
-9 E+03
-6 E+03
-1 E+04
-8 E+04
-2 E+05
-1 E+05
-9 E+04
-6 E+03
-3 E+05
-2 E+06
-1 E+06
-8 E+05
-3 E+06
-4 E+05
-1 E+06
-6 E+05
-7 E+03
-5 E+03
-1 E+05
-1 E+05
-5 E+05
-3 E+04
-3 E+04
-1 E+04
-3 E+05
-
-2 E+07
-6 E+06
-2 E+05
-9 E+05
-4 E+06
-4 E+07
-9 E+07
-2 E+07
-6 E+07
-3 E+06
-2 E+08
-7 E+08
-5 E+08
-5 E+08
-1 E+09
-2 E+08
-4 E+08
-3 E+08
-6 E+06
-6 E+04
-5 E+07
-6 E+07
-4 E+08
-5 E+06
-2 E+07
-4 E+06
-2 E+08
-
-4 E+04
-1 E+04
-3 E+02
-2 E+03
-7 E+03
-7 E+04
-2 E+05
-3 E+04
-1 E+05
-5 E+03
-3 E+05
-1 E+06
-8 E+05
-8 E+05
-2 E+06
-3 E+05
-6 E+05
-5 E+05
-1 E+04
-1 E+02
-8 E+04
-1 E+05
-6 E+05
-9 E+03
-3 E+04
-7 E+03
-3 E+05
-
-75
+6
 
 7
 
+500
 8
-
 4
 6
 400
@@ -11120,8 +10917,11 @@ Tm-162
 1000
 2000
 1000
-300
 
+8
+
+0.8
+0.6
 <0.1
 <0.1
 0.6
@@ -11148,59 +10948,6 @@ Tm-162
 1.0
 1.9
 1.0
-0.9
-
-13
-
-1000
-1000
-10
-3
-3
-30→ Tb-155
-100→ Tb-157
-1000
-3
-3→ Ho-166
-10→ Dy-155
-30→ Dy-157
-30→ Dy-159
-300
-30
-30→ Ho-162
-10
-300→ Ho-164
-3
-10
-3
-10→ Ho-161
-1000
-10
-3→ Tm-171
-10→ Tm-172
-10
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -11212,6 +10959,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+8 E+03
+1 E+05
+6 E+04
+3 E+05
+9 E+03
+6 E+03
+1 E+04
+8 E+04
+2 E+05
+1 E+05
+9 E+04
+6 E+03
+3 E+05
+2 E+06
+1 E+06
+8 E+05
+3 E+06
+4 E+05
+1 E+06
+6 E+05
+7 E+03
+5 E+03
+1 E+05
+1 E+05
+5 E+05
+3 E+04
+3 E+04
+1 E+04
+
+9
+
+4 E+06
+4 E+07
+2 E+07
+6 E+06
+2 E+05
+9 E+05
+4 E+06
+4 E+07
+9 E+07
+2 E+07
+6 E+07
+3 E+06
+2 E+08
+7 E+08
+5 E+08
+5 E+08
+1 E+09
+2 E+08
+4 E+08
+3 E+08
+6 E+06
+6 E+04
+5 E+07
+6 E+07
+4 E+08
+5 E+06
+2 E+07
+4 E+06
+
+10
+
 LE
 LA
 Bq/kg
@@ -11219,242 +11030,88 @@ Bq
 bzw. LEabs
 Bq
 
+6 E+03
+6 E+04
+4 E+04
+1 E+04
+3 E+02
+2 E+03
+7 E+03
+7 E+04
+2 E+05
+3 E+04
+1 E+05
+5 E+03
+3 E+05
+1 E+06
+8 E+05
+8 E+05
+2 E+06
+3 E+05
+6 E+05
+5 E+05
+1 E+04
+1 E+02
+8 E+04
+1 E+05
+6 E+05
+9 E+03
+3 E+04
+7 E+03
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+10
+10 → Tb-156 [6]
+1000
+1000
+10
+3
+3
+30 → Tb-155
+100 → Tb-157
+1000
+3
+3 → Ho-166
+10 → Dy-155
+30 → Dy-157
+30 → Dy-159
+300
+30
+30 → Ho-162
+10
+300→ Ho-164
+3
+10
+3
+10 → Ho-161
+1000
+10
+3 → Tm-171
+10 → Tm-172
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-2.8 E-10
-1.0 E-09
-5.2 E-09
-9.1 E-10
-1.4 E-09
-2.6 E-10
-3.1 E-11
-2.3 E-11
-9.5 E-10
-9.5 E-12
-2.4 E-09
-7.0 E-10
-9.4 E-11
-1.1 E-10
-4.9 E-10
-9.5 E-10
-9.3 E-10
-1.8 E-09
-1.5 E-09
-2.9 E-09
-2.6 E-09
-4.6 E-08
-1.6 E-10
-1.1 E-09
-1.2 E-08
-4.1 E-11
-5.6 E-11
-1.6 E-10
-
-2.8 E-10
-5.6 E-10
-1.3 E-09
-1.1 E-10
-1.7 E-09
-3.1 E-10
-2.7 E-11
-2.3 E-11
-9.5 E-10
-6.7 E-12
-7.1 E-10
-4.4 E-10
-9.7 E-11
-1.2 E-10
-4.6 E-10
-9.9 E-10
-6.7 E-10
-1.3 E-09
-2.6 E-10
-2.7 E-10
-5.3 E-10
-1.8 E-09
-1.7 E-10
-5.3 E-10
-1.7 E-09
-4.7 E-11
-3.8 E-11
-2.1 E-10
-
-0.270
-0.029
-0.001
-<0.001
-0.069
-0.063
-0.160
-0.027
-0.022
-0.053
-0.061
-0.007
-0.028
-0.006
-0.154
-0.281
-0.115
-0.283
-0.028
-0.024
-0.015
-0.081
-0.003
-0.006
-0.166
-0.022
-0.182
-0.005
-
-4 E+04
-2 E+04
-8 E+03
-9 E+04
-6 E+03
-3 E+04
-4 E+05
-4 E+05
-1 E+04
-1 E+06
-1 E+04
-2 E+04
-1 E+05
-8 E+04
-2 E+04
-1 E+04
-1 E+04
-8 E+03
-4 E+04
-4 E+04
-2 E+04
-6 E+03
-6 E+04
-2 E+04
-6 E+03
-2 E+05
-3 E+05
-5 E+04
-
-2 E+07
-5 E+06
-1 E+06
-5 E+06
-4 E+06
-2 E+07
-2 E+08
-2 E+08
-5 E+06
-5 E+08
-2 E+06
-7 E+06
-5 E+07
-5 E+07
-1 E+07
-5 E+06
-5 E+06
-3 E+06
-3 E+06
-2 E+06
-2 E+06
-1 E+05
-3 E+07
-5 E+06
-4 E+05
-1 E+08
-9 E+07
-3 E+07
-
-3 E+04
-8 E+03
-2 E+03
-9 E+03
-6 E+03
-3 E+04
-3 E+05
-4 E+05
-9 E+03
-9 E+05
-3 E+03
-1 E+04
-9 E+04
-8 E+04
-2 E+04
-9 E+03
-9 E+03
-5 E+03
-6 E+03
-3 E+03
-3 E+03
-2 E+02
-5 E+04
-8 E+03
-7 E+02
-2 E+05
-1 E+05
-5 E+04
-
-Tm-166
-Tm-167
-Tm-170
-Tm-171
-Tm-172
-Tm-173
-Tm-175
-Yb-162
-Yb-166
-Yb-167
-Yb-169
-Yb-175
-Yb-177
-Yb-178
-Lu-169
-Lu-170
-Lu-171
-Lu-172
-Lu-173
-Lu-174
-Lu-174m
-Lu-176
-Lu-176m
-Lu-177
-Lu-177m
-Lu-178
-Lu-178m
-Lu-179
+814.501
 
 76
 
-+
-
+21.7 m
+ε, β +, γ
 7.70 h
-ε, β , γ
+ε, β +, γ
 9.24 d
 ε, γ
 128.6 d
@@ -11506,13 +11163,153 @@ Lu-179
 β −, γ
 22.7 m
 β −, γ
-4.59 h
-β −, γ
+
+Tm-162
+Tm-166
+Tm-167
+Tm-170
+Tm-171
+Tm-172
+Tm-173
+Tm-175
+Yb-162
+Yb-166
+Yb-167
+Yb-169
+Yb-175
+Yb-177
+Yb-178
+Lu-169
+Lu-170
+Lu-171
+Lu-172
+Lu-173
+Lu-174
+Lu-174m
+Lu-176
+Lu-176m
+Lu-177
+Lu-177m
+Lu-178
+Lu-178m
+
+2.7 E-11
+2.8 E-10
+1.0 E-09
+5.2 E-09
+9.1 E-10
+1.4 E-09
+2.6 E-10
+3.1 E-11
+2.3 E-11
+9.5 E-10
+9.5 E-12
+2.4 E-09
+7.0 E-10
+9.4 E-11
+1.1 E-10
+4.9 E-10
+9.5 E-10
+9.3 E-10
+1.8 E-09
+1.5 E-09
+2.9 E-09
+2.6 E-09
+4.6 E-08
+1.6 E-10
+1.1 E-09
+1.2 E-08
+4.1 E-11
+5.6 E-11
+
+4
+
+3
+
+2
+
+1
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+2.9 E-11
+2.8 E-10
+5.6 E-10
+1.3 E-09
+1.1 E-10
+1.7 E-09
+3.1 E-10
+2.7 E-11
+2.3 E-11
+9.5 E-10
+6.7 E-12
+7.1 E-10
+4.4 E-10
+9.7 E-11
+1.2 E-10
+4.6 E-10
+9.9 E-10
+6.7 E-10
+1.3 E-09
+2.6 E-10
+2.7 E-10
+5.3 E-10
+1.8 E-09
+1.7 E-10
+5.3 E-10
+1.7 E-09
+4.7 E-11
+3.8 E-11
+
+5
+
+eing
+Sv/Bq
+
+0.261
+0.270
+0.029
+0.001
+<0.001
+0.069
+0.063
+0.160
+0.027
+0.022
+0.053
+0.061
+0.007
+0.028
+0.006
+0.154
+0.281
+0.115
+0.283
+0.028
+0.024
+0.015
+0.081
+0.003
+0.006
+0.166
+0.022
+0.182
+
+6
 
 7
 
-8
-
+300
 200
 2000
 1000
@@ -11540,8 +11337,10 @@ Lu-179
 2000
 1000
 2000
-1000
 
+8
+
+0.9
 0.4
 1.1
 1.6
@@ -11569,60 +11368,6 @@ Lu-179
 2.6
 1.8
 2.8
-1.6
-
-13
-
-10
-3
-3
-1000
-3
-3
-3→ Yb-175
-100→ Tm-162 [6]
-100→ Tm-166 [6]
-10→ Tm-167
-10
-3
-3→ Lu-177
-3→ Lu-178
-30→ Yb-169
-10
-100
-10
-100
-100
-300→ Lu-174
-3
-3
-3
-3→ Lu-177
-3
-3
-3
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -11634,6 +11379,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+3 E+05
+4 E+04
+2 E+04
+8 E+03
+9 E+04
+6 E+03
+3 E+04
+4 E+05
+4 E+05
+1 E+04
+1 E+06
+1 E+04
+2 E+04
+1 E+05
+8 E+04
+2 E+04
+1 E+04
+1 E+04
+8 E+03
+4 E+04
+4 E+04
+2 E+04
+6 E+03
+6 E+04
+2 E+04
+6 E+03
+2 E+05
+3 E+05
+
+9
+
+2 E+08
+2 E+07
+5 E+06
+1 E+06
+5 E+06
+4 E+06
+2 E+07
+2 E+08
+2 E+08
+5 E+06
+5 E+08
+2 E+06
+7 E+06
+5 E+07
+5 E+07
+1 E+07
+5 E+06
+5 E+06
+3 E+06
+3 E+06
+2 E+06
+2 E+06
+1 E+05
+3 E+07
+5 E+06
+4 E+05
+1 E+08
+9 E+07
+
+10
+
 LE
 LA
 Bq/kg
@@ -11641,62 +11450,85 @@ Bq
 bzw. LEabs
 Bq
 
+3 E+05
+3 E+04
+8 E+03
+2 E+03
+9 E+03
+6 E+03
+3 E+04
+3 E+05
+4 E+05
+9 E+03
+9 E+05
+3 E+03
+1 E+04
+9 E+04
+8 E+04
+2 E+04
+9 E+03
+9 E+03
+5 E+03
+6 E+03
+3 E+03
+3 E+03
+2 E+02
+5 E+04
+8 E+03
+7 E+02
+2 E+05
+1 E+05
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+10
+10
+3
+3
+1000
+3
+3
+3 → Yb-175
+100 → Tm-162 [6]
+100 → Tm-166 [6]
+10 → Tm-167
+10
+3
+3 → Lu-177
+3 → Lu-178
+30 → Yb-169
+10
+100
+10
+100
+100
+300→ Lu-174
+3
+3
+3
+3 → Lu-177
+3
+3
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Hf-170
-Hf-172
-Hf-173
-Hf-175
-Hf-177m
-Hf-178m
-Hf-179m
-Hf-180m
-Hf-181
-Hf-182
-Hf-182m
-Hf-183
-Hf-184
-Ta-172
-Ta-173
-Ta-174
-Ta-175
-Ta-176
-Ta-177
-Ta-178-1 [2]
-Ta-178-2 [2]
-Ta-179
-Ta-180
-Ta-180m
-Ta-182
-Ta-182m
-Ta-183
-Ta-184
-
+4.59 h
 16.01 h
 1.87 a
 24.0 h
@@ -11708,6 +11540,7 @@ Ta-184
 42.4 d
 9 E6 a
 61.5 m
+
 64 m
 4.12 h
 36.8 m
@@ -11723,20 +11556,94 @@ Ta-184
 8.1 h
 115.0 d
 15.84 m
-5.1 d
-8.7 h
 
-ε, γ
-ε, γ
-ε, β +, γ
-ε, γ
-γ
-γ
-γ
-γ
-β −, γ
-β −, γ
-β −, γ
+1
+
+Lu-179
+Hf-170
+Hf-172
+Hf-173
+Hf-175
+Hf-177m
+Hf-178m
+Hf-179m
+Hf-180m
+Hf-181
+Hf-182
+Hf-182m
+
+Hf-183
+Hf-184
+Ta-172
+Ta-173
+Ta-174
+Ta-175
+Ta-176
+Ta-177
+Ta-178-1 [2]
+Ta-178-2 [2]
+Ta-179
+Ta-180
+Ta-180m
+Ta-182
+Ta-182m
+
+77
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+4
+
+3
+
+7.3 E-11
+5.2 E-10
+5.3 E-11
+1.9 E-10
+5.7 E-11
+2.1 E-10
+3.1 E-10
+1.1 E-10
+7.8 E-11
+6.5 E-11
+8.4 E-10
+5.4 E-11
+1.5 E-09
+1.2 E-11
+
+1.6 E-10
+4.3 E-10
+3.7 E-08
+2.2 E-10
+8.8 E-10
+1.5 E-10
+3.1 E-07
+3.2 E-09
+2.0 E-10
+4.1 E-09
+3.6 E-07
+7.1 E-11
+
+8.3 E-11
+4.5 E-10
+5.7 E-11
+1.6 E-10
+6.6 E-11
+2.0 E-10
+3.3 E-10
+1.3 E-10
+
+1.1 E-10
+2.9 E-10
+1.4 E-08
+6.2 E-11
+7.4 E-09
+3.6 E-11
+
 β −, γ
 β −, γ
 ε, β +, γ
@@ -11752,29 +11659,8 @@ Ta-184
 ε, β −, γ
 β −, γ
 γ
-β −, γ
-β −, γ
 
-4.3 E-10
-3.7 E-08
-2.2 E-10
-8.8 E-10
-1.5 E-10
-3.1 E-07
-3.2 E-09
-2.0 E-10
-4.1 E-09
-3.6 E-07
-7.1 E-11
-8.3 E-11
-4.5 E-10
-5.7 E-11
-1.6 E-10
-6.6 E-11
-2.0 E-10
-3.3 E-10
-1.3 E-10
-
+2.1 E-10
 4.8 E-10
 1.0 E-09
 2.3 E-10
@@ -11786,104 +11672,33 @@ Ta-184
 1.1 E-09
 3.0 E-09
 4.2 E-11
-7.3 E-11
-5.2 E-10
-5.3 E-11
-1.9 E-10
-5.7 E-11
-2.1 E-10
-3.1 E-10
-1.1 E-10
 
-2 E+04
-1 E+04
-4 E+04
-2 E+04
-1 E+05
-2 E+03
-8 E+03
-6 E+04
-9 E+03
-3 E+03
-2 E+05
-1 E+05
-2 E+04
-2 E+05
-5 E+04
-2 E+05
-5 E+04
-3 E+04
-9 E+04
+5
 
-1 E+07
-1 E+05
-2 E+07
-6 E+06
-3 E+07
-2 E+04
-2 E+06
-3 E+07
-1 E+06
-1 E+04
-7 E+07
-6 E+07
-1 E+07
-9 E+07
-3 E+07
-8 E+07
-3 E+07
-2 E+07
-4 E+07
+eing
+Sv/Bq
 
-2 E+04
-2 E+02
-4 E+04
-9 E+03
-6 E+04
-3 E+01
-3 E+03
-4 E+04
-2 E+03
-2 E+01
-1 E+05
-1 E+05
-2 E+04
-1 E+05
-5 E+04
-1 E+05
-4 E+04
-3 E+04
-6 E+04
+β ,γ
+ε, γ
+ε, γ
+ε, β +, γ
+ε, γ
+γ
+γ
+γ
+γ
+β −, γ
+β −, γ
+β −, γ
 
-1.1 E-10
-2.9 E-10
-1.4 E-08
-6.2 E-11
-7.4 E-09
-3.6 E-11
-2.0 E-09
-6.3 E-10
+−
 
-7.8 E-11
-6.5 E-11
-8.4 E-10
-5.4 E-11
-1.5 E-09
-1.2 E-11
-1.3 E-09
-6.8 E-10
+einh
+Sv/Bq
 
-0.091
-0.030
-0.071
-0.065
-0.370
-0.378
-0.149
-0.166
-0.089
-0.039
-0.150
+Zerfallsart/
+Strahlenart
+
 0.116
 0.043
 0.244
@@ -11899,53 +11714,24 @@ Ta-184
 0.011
 0.194
 0.044
-0.051
-0.247
 
-1 E+05
-2 E+05
-1 E+04
-2 E+05
-7 E+03
-8 E+05
-8 E+03
-1 E+04
+0.005
+0.091
+0.030
+0.071
+0.065
+0.370
+0.378
+0.149
+0.166
+0.089
+0.039
+0.150
 
-5 E+07
-2 E+07
-4 E+05
-8 E+07
-7 E+05
-1 E+08
-3 E+06
-8 E+06
-
-8 E+04
-3 E+04
-6 E+02
-1 E+05
-1 E+03
-2 E+05
-4 E+03
-1 E+04
-
-77
+6
 
 7
 
-8
-
-200
-100
-300
-200
-4000
-2000
-1000
-700
-2000
-500
-1000
 1000
 2000
 700
@@ -11961,20 +11747,22 @@ Ta-184
 200
 1000
 3000
-2000
-2000
 
-0.3
-0.1
-0.3
-0.2
-4.5
-2.1
-1.6
-1.1
-1.9
-0.6
-1.8
+1000
+200
+100
+300
+200
+4000
+2000
+1000
+700
+2000
+500
+1000
+
+8
+
 1.6
 2.2
 1.5
@@ -11990,61 +11778,19 @@ Ta-184
 0.4
 1.8
 2.7
-2.3
-2.8
 
-13
-
-30→ Lu-170 [6]
-100→ Lu-172 [6]
-30→ Lu-173
-30
-1
-3
-3
-3
-3
-10→ Ta-182 [6]
-3→ Ta-182 [6], Hf-182
-3→ Ta-183
-3→ Ta-184
-3→ Hf-172 [6]
-10→ Hf-173
-3→ Hf-174
-30→ Hf-175
-10
-30
-30
-3
-1000
-10
-10
-3
-3→ Ta-182 [6]
-3
-3
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
+1.6
+0.3
+0.1
+0.3
+0.2
+4.5
+2.1
+1.6
+1.1
+1.9
+0.6
+1.8
 
 h10
 h0,07
@@ -12056,6 +11802,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+1 E+05
+2 E+05
+1 E+04
+2 E+05
+7 E+03
+8 E+05
+
+1 E+05
+2 E+04
+2 E+05
+5 E+04
+2 E+05
+5 E+04
+3 E+04
+9 E+04
+
+5 E+04
+2 E+04
+1 E+04
+4 E+04
+2 E+04
+1 E+05
+2 E+03
+8 E+03
+6 E+04
+9 E+03
+3 E+03
+2 E+05
+
+9
+
+5 E+07
+2 E+07
+4 E+05
+8 E+07
+7 E+05
+1 E+08
+
+6 E+07
+1 E+07
+9 E+07
+3 E+07
+8 E+07
+3 E+07
+2 E+07
+4 E+07
+
+3 E+07
+1 E+07
+1 E+05
+2 E+07
+6 E+06
+3 E+07
+2 E+04
+2 E+06
+3 E+07
+1 E+06
+1 E+04
+7 E+07
+
+10
+
 LE
 LA
 Bq/kg
@@ -12063,296 +11873,85 @@ Bq
 bzw. LEabs
 Bq
 
+8 E+04
+3 E+04
+6 E+02
+1 E+05
+1 E+03
+2 E+05
+
+1 E+05
+2 E+04
+1 E+05
+5 E+04
+1 E+05
+4 E+04
+3 E+04
+6 E+04
+
+5 E+04
+2 E+04
+2 E+02
+4 E+04
+9 E+03
+6 E+04
+3 E+01
+3 E+03
+4 E+04
+2 E+03
+2 E+01
+1 E+05
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3
+30 → Lu-170 [6]
+100 → Lu-172 [6]
+30 → Lu-173
+30
+1
+3
+3
+3
+3
+10 → Ta-182 [6]
+3 → Ta-182 [6], Hf182
+3 → Ta-183
+3 → Ta-184
+3 → Hf-172 [6]
+10 → Hf-173
+3 → Hf-174
+30 → Hf-175
+10
+30
+30
+3
+1000
+10
+10
+3
+3 → Ta-182 [6]
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-7.2 E-11
-3.1 E-11
-7.6 E-11
-4.6 E-11
-1.2 E-10
-1.8 E-12
-4.3 E-11
-2.2 E-10
-3.3 E-10
-8.4 E-10
-2.2 E-11
-2.4 E-11
-3.7 E-10
-3.0 E-10
-1.7 E-09
-1.8 E-09
-1.8 E-09
-4.8 E-09
-1.2 E-09
-7.9 E-09
-4.6 E-12
-7.4 E-10
-2.0 E-11
-6.0 E-10
-2.5 E-11
-1.0 E-10
-5.2 E-10
-1.4 E-09
-
-6.8 E-11
-3.3 E-11
-1.1 E-10
-6.1 E-11
-2.5 E-10
-3.3 E-12
-8.2 E-11
-5.0 E-10
-7.1 E-10
-2.3 E-09
-2.2 E-11
-2.5 E-11
-4.2 E-10
-2.7 E-10
-1.4 E-09
-7.6 E-10
-1.0 E-09
-1.5 E-09
-1.5 E-09
-2.2 E-09
-5.1 E-12
-1.4 E-09
-3.0 E-11
-7.8 E-10
-1.7 E-11
-8.9 E-11
-5.6 E-10
-5.1 E-10
-
-0.033
-0.252
-0.036
-0.140
-0.024
-0.019
-0.009
-<0.001
-0.075
-<0.001
-0.100
-0.256
-0.124
-0.282
-0.177
-
-2000
-2000
-20
-300
-20
-10
-7
-1000
-2000
-1000
-300
-700
-500
-900
-80
-
-2.3
-2.5
-0.1
-0.4
-0.2
-<0.1
-<0.1
-1.1
-1.6
-1.0
-0.8
-1.6
-0.6
-1.7
-0.6
-
-0.138
-0.063
-0.004
-0.004
-<0.001
-0.010
-0.016
-0.011
-0.199
-0.186
-0.071
-0.112
-
-300
-300
-2000
-10
-<1
-1000
-40
-2000
-300
-400
-100
-40
-
-0.6
-0.8
-1.6
-0.1
-<0.1
-1.8
-0.2
-1.6
-1.0
-0.6
-0.2
-0.1
-
-1 E+05
-3 E+05
-9 E+04
-2 E+05
-4 E+04
-3 E+06
-1 E+05
-2 E+04
-1 E+04
-4 E+03
-5 E+05
-4 E+05
-2 E+04
-4 E+04
-7 E+03
-1 E+04
-1 E+04
-7 E+03
-7 E+03
-5 E+03
-2 E+06
-7 E+03
-3 E+05
-1 E+04
-6 E+05
-1 E+05
-2 E+04
-2 E+04
-
-7 E+07
-2 E+08
-7 E+07
-1 E+08
-4 E+07
-3 E+09
-1 E+08
-2 E+07
-2 E+07
-6 E+06
-2 E+08
-2 E+08
-1 E+07
-2 E+07
-3 E+06
-3 E+06
-3 E+06
-1 E+06
-4 E+06
-6 E+05
-1 E+09
-7 E+06
-3 E+08
-8 E+06
-2 E+08
-5 E+07
-1 E+07
-4 E+06
-
-1 E+05
-3 E+05
-1 E+05
-2 E+05
-7 E+04
-5 E+06
-2 E+05
-4 E+04
-3 E+04
-1 E+04
-4 E+05
-3 E+05
-2 E+04
-3 E+04
-5 E+03
-5 E+03
-5 E+03
-2 E+03
-7 E+03
-1 E+03
-2 E+06
-1 E+04
-4 E+05
-1 E+04
-3 E+05
-8 E+04
-2 E+04
-6 E+03
-
-Ta-185
-Ta-186
-W-176
-W-177
-W-178 / Ta-178-1
-W-179
-W-181
-W-185
-W-187
-W-188
-Re-177
-Re-178
-Re-181
-Re-182-1 [2]
-Re-182-2 [2]
-Re-183
-Re-184
-Re-184m
-Re-186
-Re-186m
-Re-187
-Re-188
-Re-188m
-Re-189
-Os-180 / Re-180
-Os-181
-Os-182
-Os-185
-
-78
-
+5.1 d
+8.7 h
 49 m
 10.5 m
 2.3 h
@@ -12379,9 +11978,81 @@ Os-185
 24.3 h
 22 m
 105 m
-22 h
-94 d
 
+1
+
+Ta-183
+Ta-184
+Ta-185
+Ta-186
+W-176
+W-177
+W-178 / Ta-178-1
+W-179
+W-181
+W-185
+W-187
+W-188
+Re-177
+Re-178
+Re-181
+Re-182-1 [2]
+Re-182-2 [2]
+Re-183
+Re-184
+Re-184m
+Re-186
+Re-186m
+Re-187
+Re-188
+Re-188m
+Re-189
+Os-180 / Re-180
+Os-181
+
+78
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4
+
+2.0 E-09
+6.3 E-10
+7.2 E-11
+3.1 E-11
+7.6 E-11
+4.6 E-11
+1.2 E-10
+1.8 E-12
+4.3 E-11
+2.2 E-10
+3.3 E-10
+8.4 E-10
+2.2 E-11
+2.4 E-11
+3.7 E-10
+3.0 E-10
+1.7 E-09
+1.8 E-09
+1.8 E-09
+4.8 E-09
+1.2 E-09
+7.9 E-09
+4.6 E-12
+7.4 E-10
+2.0 E-11
+6.0 E-10
+2.5 E-11
+1.0 E-10
+
+3
+
+β −, γ
+β −, γ
 β −, γ
 −
 
@@ -12410,65 +12081,138 @@ Os-185
 β −, γ
 ε, β +, γ
 ε, β +, γ
-ε, γ
-ε, γ
-
-7
-
-8
-
-13
-
-3→ W-185
-3
-30→ Ta-176 [6]
-10→ Ta-177
-30
-300→ Ta-179
-1000
-3
-3→ Re-187
-10→ Re-188
-10→ W-177 [6]
-3→ W-178
-10→ W-181
-3
-10
-10
-10
-10→ Re-184 [6]
-3
-100→ Re-186
-100
-3
-30→ Re-188
-3→ Os-189m
-10
-10→ Re-181 [6]
-30→ Re-182-1 [6]
-100
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
 
 einh
 Sv/Bq
 
+Zerfallsart/
+Strahlenart
+
+1.3 E-09
+6.8 E-10
+6.8 E-11
+3.3 E-11
+1.1 E-10
+6.1 E-11
+2.5 E-10
+3.3 E-12
+8.2 E-11
+5.0 E-10
+7.1 E-10
+2.3 E-09
+2.2 E-11
+2.5 E-11
+4.2 E-10
+2.7 E-10
+1.4 E-09
+7.6 E-10
+1.0 E-09
+1.5 E-09
+1.5 E-09
+2.2 E-09
+5.1 E-12
+1.4 E-09
+3.0 E-11
+7.8 E-10
+1.7 E-11
+8.9 E-11
+
+5
+
 eing
 Sv/Bq
+
+2000
+2000
+2000
+2000
+20
+300
+20
+10
+7
+1000
+2000
+1000
+300
+700
+500
+900
+80
+300
+300
+2000
+10
+<1
+1000
+40
+2000
+300
+400
+
+0.138
+0.063
+0.004
+0.004
+<0.001
+0.010
+0.016
+0.011
+0.199
+0.186
+
+7
+
+0.051
+0.247
+0.033
+0.252
+0.036
+0.140
+0.024
+0.019
+0.009
+<0.001
+0.075
+<0.001
+0.100
+0.256
+0.124
+0.282
+0.177
+
+6
+
+8
+
+0.6
+0.8
+1.6
+0.1
+<0.1
+1.8
+0.2
+1.6
+1.0
+0.6
+
+2.3
+2.8
+2.3
+2.5
+0.1
+0.4
+0.2
+<0.1
+<0.1
+1.1
+1.6
+1.0
+0.8
+1.6
+0.6
+1.7
+0.6
 
 h10
 h0,07
@@ -12480,6 +12224,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+8 E+03
+1 E+04
+1 E+05
+3 E+05
+9 E+04
+2 E+05
+4 E+04
+3 E+06
+1 E+05
+2 E+04
+1 E+04
+4 E+03
+5 E+05
+4 E+05
+2 E+04
+4 E+04
+7 E+03
+1 E+04
+1 E+04
+7 E+03
+7 E+03
+5 E+03
+2 E+06
+7 E+03
+3 E+05
+1 E+04
+6 E+05
+1 E+05
+
+9
+
+3 E+06
+8 E+06
+7 E+07
+2 E+08
+7 E+07
+1 E+08
+4 E+07
+3 E+09
+1 E+08
+2 E+07
+2 E+07
+6 E+06
+2 E+08
+2 E+08
+1 E+07
+2 E+07
+3 E+06
+3 E+06
+3 E+06
+1 E+06
+4 E+06
+6 E+05
+1 E+09
+7 E+06
+3 E+08
+8 E+06
+2 E+08
+5 E+07
+
+10
+
 LE
 LA
 Bq/kg
@@ -12487,58 +12295,86 @@ Bq
 bzw. LEabs
 Bq
 
+4 E+03
+1 E+04
+1 E+05
+3 E+05
+1 E+05
+2 E+05
+7 E+04
+5 E+06
+2 E+05
+4 E+04
+3 E+04
+1 E+04
+4 E+05
+3 E+05
+2 E+04
+3 E+04
+5 E+03
+5 E+03
+5 E+03
+2 E+03
+7 E+03
+1 E+03
+2 E+06
+1 E+04
+4 E+05
+1 E+04
+3 E+05
+8 E+04
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3
+3
+3 → W-185
+3
+30 → Ta-176 [6]
+10 → Ta-177
+30
+300→ Ta-179
+1000
+3
+3 → Re-187
+10→ Re-188
+10 → W-177 [6]
+3 → W-178
+10 → W-181
+3
+10
+10
+10
+10 → Re-184 [6]
+3
+100 → Re-186
+100
+3
+30 → Re-188
+3 → Os-189m
+10
+10 → Re-181 [6]
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Os-189m
-Os-191
-Os-191m
-Os-193
-Os-194
-Ir-182
-Ir-184
-Ir-185
-Ir-186-1 [2]
-Ir-186-2 [2]
-Ir-187
-Ir-188
-Ir-189
-Ir-190
-Ir-190m-1 [2]
-Ir-190m-2 [2]
-Ir-192
-Ir-192m
-Ir-193m
-Ir-194
-Ir-194m
-Ir-195
-Ir-195m
-Pt-186
-
+22 h
+94 d
 6.0 h
 15.4 d
 13.03 h
@@ -12564,31 +12400,54 @@ Pt-186
 3.8 h
 2.0 h
 
-γ
-β −, γ
-γ
-β −, γ
-β −, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, γ
-ε, β +, γ
-ε, γ
-ε, γ
-ε, γ
-γ
-ε, β −, γ
-γ
-γ
-β −, γ
-β −, γ
-β −, γ
-β −, γ
-α, ε, γ
+10.2 d
 
+1
+
+Os-182
+Os-185
+Os-189m
+Os-191
+Os-191m
+Os-193
+Os-194
+Ir-182
+Ir-184
+Ir-185
+Ir-186-1 [2]
+Ir-186-2 [2]
+Ir-187
+Ir-188
+Ir-189
+Ir-190
+Ir-190m-1 [2]
+Ir-190m-2 [2]
+Ir-192
+Ir-192m
+Ir-193m
+Ir-194
+Ir-194m
+Ir-195
+Ir-195m
+Pt-186
+
+Pt-188
+
+79
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+einh
+Sv/Bq
+
+4
+
+5.2 E-10
+1.4 E-09
 7.9 E-12
 1.5 E-09
 1.4 E-10
@@ -12614,6 +12473,45 @@ Pt-186
 2.4 E-10
 6.6 E-11
 
+6.3 E-10
+
+Zerfallsart/
+Strahlenart
+
+3
+
+ε, γ
+ε, γ
+γ
+β −, γ
+γ
+β −, γ
+β −, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, γ
+ε, β +, γ
+ε, γ
+ε, γ
+ε, γ
+γ
+ε, β −, γ
+γ
+γ
+β −, γ
+β −, γ
+β −, γ
+β −, γ
+α, ε, γ
+
+ε, γ
+7.6 E-10
+
+5.6 E-10
+5.1 E-10
 1.8 E-11
 5.7 E-10
 9.6 E-11
@@ -12639,25 +12537,28 @@ Pt-186
 2.1 E-10
 9.3 E-11
 
-<0.001
-0.015
-0.002
-0.012
-0.001
-0.584
-0.296
-0.091
-0.152
-0.243
-0.059
-0.223
-0.016
-0.228
-0.247
-<0.001
-0.131
-0.025
+5
 
+eing
+Sv/Bq
+
+800
+
+1000
+1000
+1000
+2000
+20
+
+0.017
+0.367
+0.012
+0.073
+0.115
+0.035
+
+100
+40
 5
 400
 5
@@ -12677,6 +12578,43 @@ Pt-186
 2000
 2
 
+7
+
+0.071
+0.112
+<0.001
+0.015
+0.002
+0.012
+0.001
+0.584
+0.296
+0.091
+0.152
+0.243
+0.059
+0.223
+0.016
+0.228
+0.247
+<0.001
+0.131
+0.025
+
+6
+
+8
+
+0.8
+
+1.6
+1.5
+1.7
+2.6
+0.1
+
+0.2
+0.1
 <0.1
 0.4
 0.1
@@ -12696,24 +12634,22 @@ Pt-186
 1.6
 <0.1
 
-0.017
-0.367
-0.012
-0.073
-0.115
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
 
-1000
-1000
-1000
-2000
-20
+Beurteilungsgrössen
 
-1.6
-1.5
-1.7
-2.6
-0.1
+1 E+04
 
+2 E+04
+2 E+04
 6 E+05
 2 E+04
 1 E+05
@@ -12739,6 +12675,12 @@ Pt-186
 5 E+04
 1 E+05
 
+9
+
+8 E+06
+
+1 E+07
+4 E+06
 6 E+08
 3 E+06
 4 E+07
@@ -12764,6 +12706,19 @@ Pt-186
 2 E+07
 8 E+07
 
+10
+
+LE
+LA
+Bq/kg
+Bq
+bzw. LEabs
+Bq
+
+1 E+04
+
+2 E+04
+6 E+03
 1 E+06
 6 E+03
 6 E+04
@@ -12789,177 +12744,57 @@ Pt-186
 3 E+04
 1 E+05
 
-Pt-188
-Pt-189
-Pt-190
+11
 
-10.2 d
-ε, γ
-10.87 h
-ε, β +, γ
-6.1 E11 a α
+CA
+Bq/m3
 
-6.3 E-10
-7.3 E-11
-2.3 E-07
+Freigrenze Bewilligungs- Richtwerte
+grenze
 
-7.6 E-10
-1.2 E-10
-8.2 E-09
+12
 
-0.035
-0.054
-
-800
-200
-
-0.8
-0.2
-
-1 E+04
-8 E+04
-1 E+03
-
-8 E+06
-7 E+07
-2 E+04
-
-1 E+04
-1 E+05
-4 E+01
-
-79
-
-7
-
-8
-
-13
-
+30 → Re-182-1 [6]
+100
 1000
 10
-100→ Os-191
+100 → Os-191
 3
-30→ Ir-194
-3→ Os-182
+30 → Ir-194
+3 → Os-182
 3
-10→ Os-185 [6]
+10 → Os-185 [6]
 10
 10
 30
 10
 100
 3
-10→ Ir-190
+10 → Ir-190
 100→ Ir-190 [6]
 3
-300→ Ir-192 [6]
+300 → Ir-192 [6]
 100
 3
 3
 3
-3→ Ir-195
-100→ Ir-186-1 [6],
+3 → Ir-195
+100 → Ir-186-1 [6],
 Os-182
-10→ Ir-188 [6]
-30→ Ir-189
-3
+10 → Ir-188 [6]
 
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
-
-LE
-LA
-Bq/kg
-Bq
-bzw. LEabs
-Bq
-
-CA
-Bq/m3
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Pt-191
-Pt-193
-Pt-193m
-Pt-195m
-Pt-197
-Pt-197m
-Pt-199
-Pt-200
-Au-193
-Au-194
-Au-195
-Au-196
-Au-198
-Au-198m
-Au-199
-Au-200
-Au-200m
-Au-201
-Hg-193
-Hg-193m
-Hg-194
-Hg-195
-Hg-195m
-Hg-197
-Hg-197m
-Hg-199m
-Hg-203
-Tl-194
-
+10.87 h
+6.1 E11 a
 2.8 d
 50 a
 4.33 d
@@ -12986,9 +12821,48 @@ Tl-194
 64.1 h
 23.8 h
 42.6 m
-46.60 d
-33 m
 
+1
+
+Pt-189
+Pt-190
+Pt-191
+Pt-193
+Pt-193m
+Pt-195m
+Pt-197
+Pt-197m
+Pt-199
+Pt-200
+Au-193
+Au-194
+Au-195
+Au-196
+Au-198
+Au-198m
+Au-199
+Au-200
+Au-200m
+Au-201
+Hg-193
+Hg-193m
+Hg-194
+Hg-195
+Hg-195m
+Hg-197
+Hg-197m
+Hg-199m
+
+80
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+ε, β , γ
+α
 ε, γ
 ε
 γ
@@ -13015,9 +12889,9 @@ Tl-194
 ε, γ
 ε, γ
 γ
-β −, γ
-ε, γ
 
+7.3 E-11
+2.3 E-07
 1.9 E-10
 2.7 E-11
 2.1 E-10
@@ -13044,9 +12918,21 @@ Tl-194
 2.8 E-10
 6.6 E-10
 5.2 E-11
-1.9 E-09
-8.9 E-12
 
+4
+
+3
+
++
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+1.2 E-10
+8.2 E-09
 3.4 E-10
 3.1 E-11
 4.5 E-10
@@ -13073,21 +12959,13 @@ Tl-194
 2.3 E-10
 4.7 E-10
 3.1 E-11
-1.9 E-09
-8.1 E-12
 
-0.053
-0.001
-0.003
-0.016
-0.005
-0.015
-0.031
-0.011
-0.029
-0.157
-0.017
+5
 
+eing
+Sv/Bq
+
+200
 200
 4
 2000
@@ -13099,36 +12977,6 @@ Tl-194
 400
 200
 40
-
-0.3
-<0.1
-1.8
-2.1
-1.5
-1.6
-1.7
-1.5
-0.5
-0.2
-0.2
-
-0.065
-0.094
-0.015
-0.044
-0.323
-0.008
-0.037
-0.162
-0.001
-0.034
-0.037
-0.014
-0.017
-0.032
-0.039
-0.125
-
 1000
 3000
 2000
@@ -13143,8 +12991,40 @@ Tl-194
 20
 3000
 2000
-800
-90
+
+0.053
+0.001
+0.003
+0.016
+0.005
+0.015
+0.031
+0.011
+0.029
+0.157
+0.017
+0.065
+0.094
+0.015
+0.044
+0.323
+0.008
+0.037
+0.162
+0.001
+0.034
+0.037
+0.014
+0.017
+0.032
+
+7
+
+0.054
+
+6
+
+8
 
 1.6
 3.9
@@ -13160,9 +13040,35 @@ Tl-194
 0.1
 2.7
 2.3
-0.9
-0.1
 
+0.3
+<0.1
+1.8
+2.1
+1.5
+1.6
+1.7
+1.5
+0.5
+0.2
+0.2
+
+0.2
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
+
+Beurteilungsgrössen
+
+8 E+04
+1 E+03
 3 E+04
 3 E+05
 2 E+04
@@ -13189,9 +13095,11 @@ Tl-194
 4 E+04
 2 E+04
 3 E+05
-5 E+03
-1 E+06
 
+9
+
+7 E+07
+2 E+04
 3 E+07
 2 E+08
 2 E+07
@@ -13218,9 +13126,18 @@ Tl-194
 2 E+07
 8 E+06
 1 E+08
-3 E+06
-6 E+08
 
+10
+
+LE
+LA
+Bq/kg
+Bq
+bzw. LEabs
+Bq
+
+1 E+05
+4 E+01
 4 E+04
 3 E+05
 4 E+04
@@ -13247,317 +13164,58 @@ Tl-194
 3 E+04
 1 E+04
 2 E+05
-4 E+03
-9 E+05
 
-80
-
-7
-
-8
-
-13
-
-30
-1000
-3→ Pt-193
-3
-3
-3→ Pt-197
-3→ Au-199
-3→ Au-200
-10→ Pt-193
-30
-30
-10
-3
-1→ Au-198
-3
-3
-3→ Au-200
-3
-3→ Au-193
-10→ Hg-193
-3→ Au-194 [6]
-100→ Au-195
-3→ Hg-195, Au-195
-100
-3→ Hg-197
-3
-10
-30→ Hg-194
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
-
-LE
-LA
-Bq/kg
-Bq
-bzw. LEabs
-Bq
+11
 
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+30 → Ir-189
+3
+30
+1000
+3 → Pt-193
+3
+3
+3 → Pt-197
+3 → Au-199
+3 → Au-200
+10 → Pt-193
+30
+30
+10
+3
+1 → Au-198
+3
+3
+3 → Au-200
+3
+3 → Au-193
+10 → Hg-193
+3 → Au-194 [6]
+100 → Au-195
+3 → Hg-195, Au-195
+100
+3 → Hg-197
+3
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-3.6 E-11
-3.0 E-11
-2.7 E-11
-1.2 E-10
-7.3 E-11
-3.7 E-11
-2.5 E-10
-7.6 E-11
-3.1 E-10
-6.2 E-10
-
-4.0 E-11
-2.7 E-11
-2.3 E-11
-7.3 E-11
-5.4 E-11
-2.6 E-11
-2.0 E-10
-9.5 E-11
-4.5 E-10
-1.3 E-09
-
-3 E+05
-4 E+05
-4 E+05
-1 E+05
-2 E+05
-4 E+05
-5 E+04
-1 E+05
-2 E+04
-8 E+03
-
-1 E+08
-2 E+08
-2 E+08
-4 E+07
-7 E+07
-1 E+08
-2 E+07
-7 E+07
-2 E+07
-8 E+06
-
-2 E+05
-3 E+05
-3 E+05
-7 E+04
-1 E+05
-2 E+05
-3 E+04
-1 E+05
-3 E+04
-1 E+04
-
-3.0 E-11
-8.7 E-11
-4.8 E-11
-2.6 E-10
-1.2 E-10
-1.4 E-08
-1.2 E-10
-1.6 E-10
-4.1 E-10
-3.2 E-11
-1.1 E-06
-5.6 E-09
-3.3 E-08
-4.8 E-09
-5.6 E-11
-1.1 E-10
-1.0 E-10
-
-2.9 E-11
-1.0 E-10
-5.4 E-11
-4.0 E-10
-1.6 E-10
-8.7 E-09
-1.3 E-10
-2.4 E-10
-2.8 E-10
-5.7 E-11
-6.8 E-07
-1.8 E-10
-5.9 E-09
-1.4 E-10
-5.1 E-11
-1.2 E-10
-8.9 E-11
-
-0.368
-0.159
-0.065
-0.280
-0.188
-0.042
-0.198
-0.018
-0.077
-<0.001
-0.296
-0.254
-0.073
-0.218
-0.037
-0.120
-0.001
-0.310
-0.054
-0.001
-<0.001
-0.003
-0.016
-0.025
-0.041
-0.371
-0.205
-0.367
-
-3 E+05
-1 E+05
-2 E+05
-3 E+04
-6 E+04
-1 E+03
-8 E+04
-4 E+04
-4 E+04
-2 E+05
-1 E+01
-6 E+04
-2 E+03
-7 E+04
-2 E+05
-8 E+04
-1 E+05
-
-2 E+08
-6 E+07
-1 E+08
-2 E+07
-4 E+07
-4 E+05
-4 E+07
-3 E+07
-1 E+07
-2 E+08
-5 E+03
-9 E+05
-2 E+05
-1 E+06
-9 E+07
-5 E+07
-5 E+07
-
-3 E+05
-1 E+05
-2 E+05
-3 E+04
-7 E+04
-6 E+02
-7 E+04
-5 E+04
-2 E+04
-3 E+05
-8 E+00
-1 E+03
-3 E+02
-2 E+03
-1 E+05
-8 E+04
-8 E+04
-
-Tl-194m
-Tl-195
-Tl-197
-Tl-198
-Tl-198m
-Tl-199
-Tl-200
-Tl-201
-Tl-202
-Tl-204
-Tl-209
-Pb-195m
-Pb-198
-Pb-199
-Pb-200
-Pb-201
-Pb-202
-Pb-202m
-Pb-203
-Pb-205
-Pb-209
-Pb-210
-Pb-211 / Bi-211
-Pb-212
-Pb-214
-Bi-200
-Bi-201
-Bi-202
-
-81
-
+46.60 d
+33 m
 32.8 m
 1.16 h
 2.84 h
@@ -13584,18 +13242,55 @@ Bi-202
 10.64 h
 26.8 m
 36.4 m
-108 m
-1.67 h
 
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-ε, β +, γ
-+
+1
 
-ε, β , γ
+Hg-203
+Tl-194
+Tl-194m
+Tl-195
+Tl-197
+Tl-198
+Tl-198m
+Tl-199
+Tl-200
+Tl-201
+Tl-202
+Tl-204
+Tl-209
+Pb-195m
+Pb-198
+Pb-199
+Pb-200
+Pb-201
+Pb-202
+Pb-202m
+Pb-203
+Pb-205
+Pb-209
+Pb-210
+Pb-211 / Bi-211
+Pb-212
+Pb-214
+Bi-200
+
+81
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+β ,γ
+ε, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
 ε, γ
 ε, β +, γ
 ε, β −
@@ -13615,13 +13310,115 @@ Bi-202
 β −, γ
 β −, γ
 ε, β +, γ
-ε, γ
-ε, β +, γ
+1.9 E-09
+8.1 E-12
+4.0 E-11
+2.7 E-11
+2.3 E-11
+7.3 E-11
+5.4 E-11
+2.6 E-11
+2.0 E-10
+9.5 E-11
+4.5 E-10
+1.3 E-09
+2.9 E-11
+1.0 E-10
+5.4 E-11
+4.0 E-10
+1.6 E-10
+8.7 E-09
+1.3 E-10
+2.4 E-10
+2.8 E-10
+5.7 E-11
+6.8 E-07
+1.8 E-10
+5.9 E-09
+1.4 E-10
+5.1 E-11
+
+3.0 E-11
+8.7 E-11
+4.8 E-11
+2.6 E-10
+1.2 E-10
+1.4 E-08
+1.2 E-10
+1.6 E-10
+4.1 E-10
+3.2 E-11
+1.1 E-06
+5.6 E-09
+3.3 E-08
+4.8 E-09
+5.6 E-11
+
+5
+
+eing
+Sv/Bq
+
+1.9 E-09
+8.9 E-12
+3.6 E-11
+3.0 E-11
+2.7 E-11
+1.2 E-10
+7.3 E-11
+3.7 E-11
+2.5 E-10
+7.6 E-11
+3.1 E-10
+6.2 E-10
+
+4
+
+3
+
+−
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+0.039
+0.125
+0.368
+0.159
+0.065
+0.280
+0.188
+0.042
+0.198
+0.018
+0.077
+<0.001
+0.296
+0.254
+0.073
+0.218
+0.037
+0.120
+0.001
+0.310
+0.054
+0.001
+<0.001
+0.003
+0.016
+0.025
+0.041
+0.371
+
+6
 
 7
 
-8
-
+800
+90
 700
 200
 300
@@ -13648,9 +13445,11 @@ Bi-202
 2000
 2000
 600
-500
-500
 
+8
+
+0.9
+0.1
 1.3
 0.3
 0.3
@@ -13677,61 +13476,6 @@ Bi-202
 1.8
 1.9
 0.7
-0.8
-0.6
-
-13
-
-3→ Hg-194
-30→ Hg-195
-30→ Hg-197
-30
-3→ Tl-198 [6]
-10
-30
-30
-100
-3→ Pb-204
-3→ Pb-209
-3→ Tl-195 [6]
-10→ Tl-198 [6]
-30→ Tl-199
-10→ Tl-200 [6]
-30→ Tl-201
-10→ Tl-202
-10→ Pb-202, Tl-202
-10
-300
-3
-0.3→ Bi-210
-3
-3→ Bi-212 [6]
-3→ Bi-214 [6]
-10→ Pb-200
-10→ Pb-201 [6]
-10→ Pb-202
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -13743,6 +13487,70 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+3 E+05
+1 E+05
+2 E+05
+3 E+04
+6 E+04
+1 E+03
+8 E+04
+4 E+04
+4 E+04
+2 E+05
+1 E+01
+6 E+04
+2 E+03
+7 E+04
+2 E+05
+
+5 E+03
+1 E+06
+3 E+05
+4 E+05
+4 E+05
+1 E+05
+2 E+05
+4 E+05
+5 E+04
+1 E+05
+2 E+04
+8 E+03
+
+9
+
+2 E+08
+6 E+07
+1 E+08
+2 E+07
+4 E+07
+4 E+05
+4 E+07
+3 E+07
+1 E+07
+2 E+08
+5 E+03
+9 E+05
+2 E+05
+1 E+06
+9 E+07
+
+3 E+06
+6 E+08
+1 E+08
+2 E+08
+2 E+08
+4 E+07
+7 E+07
+1 E+08
+2 E+07
+7 E+07
+2 E+07
+8 E+06
+
+10
+
 LE
 LA
 Bq/kg
@@ -13750,61 +13558,168 @@ Bq
 bzw. LEabs
 Bq
 
+3 E+05
+1 E+05
+2 E+05
+3 E+04
+7 E+04
+6 E+02
+7 E+04
+5 E+04
+2 E+04
+3 E+05
+8 E+00
+1 E+03
+3 E+02
+2 E+03
+1 E+05
+
+4 E+03
+9 E+05
+2 E+05
+3 E+05
+3 E+05
+7 E+04
+1 E+05
+2 E+05
+3 E+04
+1 E+05
+3 E+04
+1 E+04
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+10
+30 → Hg-194
+3 → Hg-194
+30 → Hg-195
+30 → Hg-197
+30
+3 → Tl-198 [6]
+10
+30
+30
+100
+3 → Pb-204
+3 → Pb-209
+3 → Tl-195 [6]
+10 → Tl-198 [6]
+30 → Tl-199
+10 → Tl-200 [6]
+30 → Tl-201
+10 → Tl-202
+10 → Pb-202, Tl-202
+10
+300
+3
+0.3 → Bi-210
+3
+3 → Bi-212 [6]
+3 → Bi-214 [6]
+10 → Pb-200
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
-2
+82
 
-3
+19.9 m
+36.7 m
+1.80 h
+8.8 d
+350 m
+2.898 a
+102 a
+138.38 d
+1.80 h
+7.214 h
+55.6 s
+3.8235 d
+14.4 m
+21.8 m
 
-4
+4.1 E-08
 
-5
+α, β −, γ
 
-6
+45.65 m
 
-9
+β ,γ
+2.1 E-08
+ε, β +, γ
+6.1 E-11
+α, ε, β + ,γ 8.9 E-11
+α, ε, γ
+3.7 E-07
+ε, β +, γ
+1.5 E-10
+α, ε, γ
+2.4 E-06
+α, ε, γ
+2.4 E-06
+α, γ
+2.2 E-06
+α, ε, γ
+1.9 E-09
+α, ε, γ
+1.1 E-07
+α, γ
+α, γ
+β−
+2.1 E-08
+β −, γ
+1.3 E-09
 
-10
+−
 
-11
+1.1 E-10
+1.0 E-10
+4.5 E-10
+1.0 E-09
+2.1 E-09
+3.2 E-09
+4.0 E-09
+6.0 E-08
+2.1 E-06
+3.9 E-08
 
-12
+ε, γ
+ε, β +, γ
+ε, β +, γ
+ε, β +, γ
+ε, γ
+ε, β +, γ
+ε, γ
+β−
+α, γ
+α, β −, γ
 
-1 E+07
-5 E+06
-2 E+06
-2 E+06
-1 E+06
-8 E+04
-2 E+03
-1 E+05
+108 m
+1.67 h
+11.76 h
+15.31 d
+6.243 d
+38 a
+3.68 E5 a
+5.012 d
+3.0 E6 a
+60.55 m
 
-2 E+04
-8 E+03
-4 E+03
-3 E+03
-2 E+03
-1 E+02
-4 E+00
-2 E+02
-
-10→ Pb-203
-30→ Pb-205
-10
-30
-10
-3→ Po-210
-10→ Tl-206
-3
-3
-
+Bi-201
+Bi-202
 Bi-203
 Bi-205
 Bi-206
@@ -13830,135 +13745,29 @@ Rn-220
 Rn-222
 Fr-222
 Fr-223
-Ra-223
 
-82
+4
 
-ε, β +, γ
-+
+3
 
-7
+2
 
-8
+1
 
-11.76 h
-15.31 d
-6.243 d
-38 a
-3.68 E5 a
-5.012 d
-3.0 E6 a
-60.55 m
+einh
+Sv/Bq
 
-ε, β , γ
-ε, γ
-ε, β +, γ
-ε, γ
-β−
-α, γ
-α, β −, γ
+Zerfallsart/
+Strahlenart
 
-4.5 E-10
-1.0 E-09
-2.1 E-09
-3.2 E-09
-4.0 E-09
-6.0 E-08
-2.1 E-06
-3.9 E-08
+Halbwertszeit
 
-4.8 E-10
-9.0 E-10
-1.9 E-09
-1.3 E-09
-1.4 E-09
-1.3 E-09
-1.5 E-08
-2.6 E-10
+Nuklid
 
-0.310
-0.239
-0.487
-0.233
+Strahlenschutz
 
-200
-100
-600
-100
-
-0.4
-0.2
-1.0
-0.3
-
-<0.001
-0.042
-0.180
-
-1000
-500
-1000
-
-1.6
-0.4
-1.7
-
-2 E+04
-1 E+04
-5 E+03
-8 E+03
-7 E+03
-8 E+03
-7 E+02
-4 E+04
-
-45.65 m
-
-α, β −, γ
-
-4.1 E-08
-
-2.0 E-10
-
-0.027
-
-1000
-
-1.6
-
-5 E+04
-
-1 E+05
-
-2 E+02
-
-β ,γ
-2.1 E-08
-ε, β +, γ
-6.1 E-11
-α, ε, β + ,γ 8.9 E-11
-α, ε, γ
-3.7 E-07
-ε, β +, γ
-1.5 E-10
-α, ε, γ
-2.4 E-06
-α, ε, γ
-2.4 E-06
-α, γ
-2.2 E-06
-α, ε, γ
-1.9 E-09
-α, ε, γ
-1.7 E-07
-α, γ
-α, γ
-β−
-2.1 E-08
-1.3 E-09
-β −, γ
-α, γ
-5.7 E-06
+7.1 E-10
+2.3 E-09
 
 1.1 E-10
 5.2 E-11
@@ -13971,33 +13780,28 @@ Ra-223
 2.3 E-10
 1.1 E-08
 
-0.239
-0.245
-0.233
+2.0 E-10
+
+1.2 E-10
+8.9 E-11
+4.8 E-10
+9.0 E-10
+1.9 E-09
+1.3 E-09
+1.4 E-09
+1.3 E-09
+1.5 E-08
+2.6 E-10
+
+5
+
+eing
+Sv/Bq
 
 1000
 1000
 200
-
-1.7
-1.0
-0.3
-
-0.201
-
 200
-
-0.3
-
-<0.001
-0.198
-0.008
-<0.001
-<0.001
-0.001
-0.017
-0.024
-
 <1
 500
 3
@@ -14005,7 +13809,49 @@ Ra-223
 <1
 1000
 2000
+
+0.239
+0.245
+0.233
+0.201
+<0.001
+0.198
+0.008
+<0.001
+<0.001
+0.001
+0.017
+
+1000
+
+1000
+500
+1000
+
+<0.001
+0.042
+0.180
+0.027
+
+500
+500
+200
+100
 600
+100
+
+7
+
+0.205
+0.367
+0.310
+0.239
+0.487
+0.233
+
+6
+
+8
 
 <0.1
 0.5
@@ -14014,7 +13860,40 @@ Ra-223
 <0.1
 1.6
 1.8
-0.5
+
+0.3
+
+1.7
+1.0
+0.3
+
+1.6
+
+1.6
+0.4
+1.7
+
+0.8
+0.6
+0.4
+0.2
+1.0
+0.3
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
+
+Beurteilungsgrössen
+
+1 E+04
+4 E+03
 
 9 E+04
 2 E+05
@@ -14027,6 +13906,24 @@ Ra-223
 4 E+04
 9 E+02
 
+5 E+04
+
+8 E+04
+1 E+05
+2 E+04
+1 E+04
+5 E+03
+8 E+03
+7 E+03
+8 E+03
+7 E+02
+4 E+04
+
+9
+
+2 E+05
+4 E+06
+
 2 E+05
 8 E+07
 6 E+07
@@ -14036,15 +13933,29 @@ Ra-223
 2 E+03
 2 E+03
 3 E+06
-3 E+04
+5 E+04
 
-1 E+04
-4 E+03
-1 E+02
+1 E+05
 
-2 E+05
-4 E+06
-9 E+02
+5 E+07
+5 E+07
+1 E+07
+5 E+06
+2 E+06
+2 E+06
+1 E+06
+8 E+04
+2 E+03
+1 E+05
+
+10
+
+LE
+LA
+Bq/kg
+Bq
+bzw. LEabs
+Bq
 
 4 E+02
 1 E+05
@@ -14060,114 +13971,111 @@ Ra-223
 3 E+03
 4 E+02
 6 E+03
-1 E+00
 
-19.9 m
-36.7 m
-1.80 h
-8.8 d
-350 m
-2.898 a
-102 a
-138.38 d
-1.80 h
-7.214 h
-55.6 s
-3.8235 d
-14.4 m
-21.8 m
-11.434 d
+2 E+02
 
-−
+8 E+04
+8 E+04
+2 E+04
+8 E+03
+4 E+03
+3 E+03
+2 E+03
+1 E+02
+4 E+00
+2 E+02
 
-7.1 E-10
-2.3 E-09
-1.0 E-07
-
-13
-
-3→ Po-214 → Pb-210
-10→ Bi-203 [6]
-30→ Bi-205 [6], Pb-201
-1→ Bi-206 [6]
-30→ Bi-207 [6]
-0.3→ Bi-208
-0.3→ Pb-205
-1.0
-10→ Po-207 [6], Bi-203
-10→ Po-211, Bi-207 [6]
-→ Po-216 → Pb-212
-→ Po-218 → Pb-214
-3→ Ra-222 etc.
-3→ Ra-223
-1→ Rn-219 → Po-215
-→ Pb-211
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
-
-LE
-LA
-Bq/kg
-Bq
-bzw. LEabs
-Bq
+11
 
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3 → Po-214 → Pb-210
+10 → Bi-203 [6]
+30 → Bi-205 [6], Pb-201
+1→ Bi-206 [6]
+30 → Bi-207 [6]
+0.3→ Bi-208
+0.3→ Pb-205
+1.0
+10 → Po-207 [6], Bi-203
+10 → Po-211, Bi-207 [6]
+→ Po-216 → Pb-212
+→ Po-218 → Pb-214
+3 → Ra-222 etc.
+3 → Ra-223
+
+3
+
+10 → Pb-201 [6]
+10 → Pb-202
+10 → Pb-203
+30 → Pb-205
+10
+30
+10
+3 → Po-210
+10 → Tl-206
+3
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
-2
+2.4 E-08
+1.0 E-08
+1.1 E-06
+4.3 E-10
+3.6 E-10
+8.9 E-09
+7.0 E-08
+4.8 E-07
+2.1 E-07
+3.4 E-10
+2.2 E-07
+3.4 E-09
 
-3
+2.4 E-06
+4.8 E-06
+2.2 E-06
 
-4
+2.1 E-10
+1.7 E-06
+9.9 E-08
 
-5
+α, γ
+β −, γ
+α, γ
+α, β, γ
 
-6
+β −, γ
+β −, γ
+α, ε, γ
 
-9
+α, γ
+6.5 E-06
+α, ε, β −, γ 1.0 E-06
 
-10
+3.66 d
+14.8 d
+1600 a
+1600 a
 
-11
+42.2 m
+5.75 a
+2.9 h
 
-12
+10.0 d
+29 h
 
 Ra-224
 Ra-225
@@ -14178,129 +14086,8 @@ Ra-227
 Ra-228
 Ac-224
 
-3.66 d
-14.8 d
-1600 a
-1600 a
-
-α, γ
-β −, γ
-α, γ
-α, β, γ
-
-2.4 E-06
-4.8 E-06
-2.2 E-06
-
-6.5 E-08
-9.5 E-08
-2.8 E-07
-
-0.002
-0.007
-0.001
-0.283
-
-30
-1000
-50
-5000
-
-<0.1
-0.9
-<0.1
-5.2
-
-2 E+02
-1 E+02
-4 E+01
-4 E+01
-
-2 E+03
-1 E+03
-2 E+03
-2 E+03
-
-3 E+00
-2 E+00
-4 E+00
-4 E+00
-
-3→ Rn-220 etc.
-3→ Ac-225
-1→ Rn-222
-1
-
-42.2 m
-5.75 a
-2.9 h
-
-β −, γ
-β −, γ
-α, ε, γ
-
-2.1 E-10
-1.7 E-06
-9.9 E-08
-
-8.4 E-11
-6.7 E-07
-7.0 E-10
-
-0.038
-<0.001
-0.038
-
-2000
-<1
-100
-
-1.8
-<0.1
-0.2
-
-1 E+05
-1 E+01
-1 E+04
-
-2 E+07
-3 E+03
-5 E+04
-
-4 E+04
-5 E+00
-8 E+01
-
 Ac-225
 Ac-226
-
-10.0 d
-29 h
-
-α, γ
-6.5 E-06
-α, ε, β −, γ 1.0 E-06
-
-2.4 E-08
-1.0 E-08
-
-0.005
-0.024
-
-20
-1000
-
-0.1
-1.3
-
-4 E+02
-1 E+03
-
-8 E+02
-5 E+03
-
-1 E+00
-8 E+00
 
 Ac-227
 21.773 a α, β −, γ
@@ -14345,24 +14132,54 @@ Pa-227
 Pa-228
 22 h
 α, ε, β +, γ 5.1 E-08
-−
-Pa-230
-17.4 d
-α, ε, β , γ 5.7 E-07
 
-1.1 E-06
-4.3 E-10
-3.6 E-10
-8.9 E-09
-7.0 E-08
-4.8 E-07
-2.1 E-07
-3.4 E-10
-2.2 E-07
-3.4 E-09
+83
+
+8.4 E-11
+6.7 E-07
+7.0 E-10
+
+5.7 E-06
+
+α, γ
+
+11.434 d
+
+Ra-223
+
 4.5 E-10
 7.8 E-10
-9.2 E-10
+
+6.5 E-08
+9.5 E-08
+2.8 E-07
+
+1.0 E-07
+
+5
+
+4
+
+3
+
+2
+
+1
+
+eing
+Sv/Bq
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
 
 <0.001
 0.145
@@ -14377,7 +14194,24 @@ Pa-230
 0.355
 0.007
 0.168
-0.108
+
+0.005
+0.024
+
+0.038
+<0.001
+0.038
+
+0.002
+0.007
+0.001
+0.283
+
+0.024
+
+6
+
+7
 
 <1
 2000
@@ -14392,7 +14226,22 @@ Pa-230
 6000
 5
 400
-200
+
+20
+1000
+
+2000
+<1
+100
+
+30
+1000
+50
+5000
+
+600
+
+8
 
 <0.1
 1.8
@@ -14407,7 +14256,32 @@ Pa-230
 5.4
 <0.1
 0.9
-0.3
+
+0.1
+1.3
+
+1.8
+<0.1
+0.2
+
+<0.1
+0.9
+<0.1
+5.2
+
+0.5
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
+
+Beurteilungsgrössen
 
 9 E+00
 2 E+04
@@ -14422,7 +14296,41 @@ Pa-230
 6 E+00
 2 E+04
 1 E+04
+
+4 E+02
+1 E+03
+
+1 E+05
+1 E+01
 1 E+04
+
+2 E+02
+1 E+02
+4 E+01
+4 E+01
+
+1 E+02
+
+9
+
+1 E+00
+8 E+00
+
+4 E+04
+5 E+00
+8 E+01
+
+3 E+00
+2 E+00
+4 E+00
+4 E+00
+
+1 E+00
+
+11
+
+CA
+Bq/m3
 
 9 E+00 [5] 1 E-02
 2 E+05
@@ -14448,93 +14356,22 @@ Pa-230
 9 E+01
 1 E+05
 2 E+02
-1 E+04 [5] 1 E+01
 
-7.1 E-07
+8 E+02
+5 E+03
 
-0.020
+2 E+07
+3 E+03
+5 E+04
 
-40
+2 E+03
+1 E+03
+2 E+03
+2 E+03
 
-0.1
+9 E+02
 
-1 E+01
-
-6 E+01
-
-3→ Ac-227
-0.3→ Ac-228
-30→ Ra-224, Fr-220
-etc.
-3→ Fr-221 etc.
-3→ Th-226, Ra-226,
-Fr-222
-0.1→ Th-227, Fr-223
-3→ Th-228
-30→ Ra-222 etc.
-10→ Ra-223
-0.1→ Ra-224
-0.1→ Ra-225
-0.1→ Ra-226
-10→ Pa-231
-0.1→ Ra-228
-3→ Pa-234
-0.1
-100→ Ac-223
-10→ Th-228, Ac-224
-30→ Th-230, U-230,
-Ac-226
-0.3→ Ac-227
-
-Pa-231
-
-83
-
-3.3 E4 a
-
-α, γ
-
-8.9 E-05
-
-7
-
-8
-
-9 E-02
-
-13
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-in 1 m
-in 10 cm
-(kBq/cm2)
-Abstand
-Abstand
+10
 
 LE
 LA
@@ -14543,207 +14380,59 @@ Bq
 bzw. LEabs
 Bq
 
-CA
-Bq/m3
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3 → Ac-227
+0.3→ Ac-228
+30 → Ra-224, Fr-220
+etc.
+3 → Fr-221 etc.
+3 → Th-226, Ra-226,
+Fr-222
+0.1 → Th-227, Fr-223
+3 → Th-228
+30 → Ra-222 etc.
+10 → Ra-223
+0.1 → Ra-224
+0.1 → Ra-225
+0.1 → Ra-226
+10 → Pa-231
+0.1 → Ra-228
+3 → Pa-234
+0.1
+100 → Ac-223
+10 → Th-228, Ac-224
+
+1 → Rn-219 → Po-215
+→ Pb-211
+3 → Rn-220 etc.
+3 → Ac-225
+1 → Rn-222
+1
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
+17.4 d
 
-4
+1
 
-5
+Pa-230
 
-6
+84
 
-9
-
-10
-
-11
-
-12
-
-6.8 E-09
-3.2 E-09
-5.8 E-10
-1.2 E-05
-4.0 E-10
-2.6 E-05
-6.9 E-06
-6.8 E-06
-6.1 E-06
-6.3 E-06
-1.7 E-09
-5.7 E-06
-3.5 E-11
-8.4 E-10
-
-7.2 E-10
-8.7 E-10
-5.1 E-10
-5.5 E-08
-2.8 E-10
-3.3 E-07
-5.0 E-08
-4.9 E-08
-4.6 E-08
-4.6 E-08
-7.7 E-10
-4.4 E-08
-2.8 E-11
-1.1 E-09
-
-3.5 E-11
-3.0 E-12
-7.3 E-10
-2.7 E-10
-2.0 E-06
-3.6 E-09
-1.5 E-05
-1.7 E-09
-1.1 E-09
-1.3 E-10
-
-9.7 E-12
-2.2 E-12
-8.1 E-10
-5.3 E-11
-1.7 E-08
-1.9 E-10
-1.1 E-07
-9.1 E-10
-8.0 E-10
-8.2 E-11
-
-1 E+04
-1 E+04
-2 E+04
-2 E+02
-4 E+04
-3 E+01
-2 E+02
-2 E+02
-2 E+02
-2 E+02
-1 E+04
-2 E+02
-4 E+05
-9 E+03
-4 E+02
-1 E+06
-5 E+06
-1 E+04
-2 E+05
-6 E+02
-5 E+04
-9 E+01
-1 E+04
-1 E+04
-1 E+05
-
-7 E+05
-2 E+06
-9 E+06
-4 E+02
-1 E+07
-2 E+02
-7 E+02
-7 E+02
-8 E+02
-8 E+02
-3 E+06
-9 E+02
-1 E+08
-6 E+06
-4 E+02
-1 E+08
-2 E+09
-7 E+06
-2 E+07
-3 E+03
-1 E+06
-3 E+02
-3 E+06
-5 E+06
-4 E+07
-
-1 E+03
-3 E+03
-1 E+04
-7 E-01
-2 E+04
-3 E-01
-1 E+00
-1 E+00
-1 E+00
-1 E+00
-5 E+03
-1 E+00
-2 E+05
-1 E+04
-3 E-01
-2 E+05
-3 E+06
-1 E+04
-3 E+04
-4 E+00
-2 E+03
-6 E-01
-5 E+03
-8 E+03
-6 E+04
-
-1.8 E-08
-2.6 E-12
-
-1.6 E-10
-2.1 E-12
-
-0.151
-0.041
-0.281
-0.003
-0.032
-0.002
-0.001
-0.002
-0.028
-0.002
-0.037
-0.002
-0.012
-0.009
-0.296
-0.199
-0.022
-0.219
-0.008
-0.046
-0.013
-0.018
-0.089
-0.039
-0.225
-0.060
-0.018
-0.026
-
-6 E+04
-5 E+06
-
-3 E+05
-2 E+09
-
-5 E+02
-3 E+06
-
+Pa-231
+3.3 E4 a
 Pa-232
 1.31 d
 Pa-233
@@ -14793,20 +14482,75 @@ Np-239
 2.355 d
 Np-240
 65 m
-Np-240m
-7.4 m
-Pu-234
-8.8 h
-Pu-235
-25.3 m
 
-84
+Halbwertszeit
 
+Nuklid
+
+Strahlenschutz
+
+4
+
+3
+
+9.2 E-10
+7.1 E-07
+7.2 E-10
+8.7 E-10
+5.1 E-10
+5.5 E-08
+2.8 E-10
+3.3 E-07
+5.0 E-08
+4.9 E-08
+4.6 E-08
+4.6 E-08
+7.7 E-10
+4.4 E-08
+2.8 E-11
+1.1 E-09
+9.7 E-12
+2.2 E-12
+8.1 E-10
+5.3 E-11
+1.7 E-08
+1.9 E-10
+1.1 E-07
+9.1 E-10
+8.0 E-10
+8.2 E-11
+
+8.9 E-05
+6.8 E-09
+3.2 E-09
+5.8 E-10
+1.2 E-05
+4.0 E-10
+2.6 E-05
+6.9 E-06
+6.8 E-06
+6.1 E-06
+6.3 E-06
+1.7 E-09
+5.7 E-06
+3.5 E-11
+8.4 E-10
+
+3.5 E-11
+3.0 E-12
+7.3 E-10
+2.7 E-10
+2.0 E-06
+3.6 E-09
+1.5 E-05
+1.7 E-09
+1.1 E-09
+1.3 E-10
+
+α, γ
 β −, γ
 β −, γ
-−
-
-β ,γ
+β −, γ
 α, γ
 α, ε, γ
 α, γ
@@ -14829,14 +14573,56 @@ Pu-235
 β −, γ
 β −, γ
 β −, γ
-β −, γ
-α, ε, γ
-α, ε, γ
+
+5
+
+eing
+Sv/Bq
+
+α, ε, β , γ 5.7 E-07
+
+−
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+0.020
+0.151
+0.041
+0.281
+0.003
+0.032
+0.002
+0.001
+0.002
+0.028
+0.002
+0.037
+0.002
+0.012
+0.009
+0.296
+0.199
+0.022
+0.219
+0.008
+0.046
+0.013
+0.018
+0.089
+0.039
+0.225
+
+0.108
+
+6
 
 7
 
-8
-
+40
 1000
 2000
 2000
@@ -14862,10 +14648,12 @@ Pu-235
 1000
 2000
 3000
-1000
-6
+
+200
+
 8
 
+0.1
 1.3
 1.4
 2.9
@@ -14891,62 +14679,8 @@ Pu-235
 1.1
 2.3
 3.4
-1.6
-<0.1
-<0.1
 
-13
-
-3→ U-232
-3→ U-233
-3→ U-234
-1→ Th-226
-100→ Pa-231, Th-227
-0.3→ Th-228
-1→ Th-229
-1→ Th-230
-3→ Th-231
-1→ Th-232
-3→ Np-237
-1→ Th-234
-3→ Np-239
-→ Np-240
-1
-10→ U-232
-100→ U-233
-30→ U-234
-1000→ U-235, Pa-231
-3→ U-236, Pu-236
-10→ U-236, Pu-236
-0.3→ Pa-233
-3→ Pu-238
-3→ Pu-239
-1→ Pu-240
-3→ Pu-240
-300→ Np-234, U-230
-300→ Np-235, U-231
-
-814.501
-
-Verordnung
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
+0.3
 
 h10
 h0,07
@@ -14958,6 +14692,102 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+1 E+01
+1 E+04
+1 E+04
+2 E+04
+2 E+02
+4 E+04
+3 E+01
+2 E+02
+2 E+02
+2 E+02
+2 E+02
+1 E+04
+2 E+02
+4 E+05
+9 E+03
+4 E+02
+1 E+06
+5 E+06
+1 E+04
+2 E+05
+6 E+02
+5 E+04
+9 E+01
+1 E+04
+1 E+04
+1 E+05
+
+1 E+04
+
+9
+
+11
+
+CA
+Bq/m3
+
+6 E+01
+7 E+05
+2 E+06
+9 E+06
+4 E+02
+1 E+07
+2 E+02
+7 E+02
+7 E+02
+8 E+02
+8 E+02
+3 E+06
+9 E+02
+1 E+08
+6 E+06
+4 E+02
+1 E+08
+2 E+09
+7 E+06
+2 E+07
+3 E+03
+1 E+06
+3 E+02
+3 E+06
+5 E+06
+4 E+07
+
+9 E-02
+1 E+03
+3 E+03
+1 E+04
+7 E-01
+2 E+04
+3 E-01
+1 E+00
+1 E+00
+1 E+00
+1 E+00
+5 E+03
+1 E+00
+2 E+05
+1 E+04
+3 E-01
+2 E+05
+3 E+06
+1 E+04
+3 E+04
+4 E+00
+2 E+03
+6 E-01
+5 E+03
+8 E+03
+6 E+04
+
+1 E+04 [5] 1 E+01
+
+10
+
 LE
 LA
 Bq/kg
@@ -14965,62 +14795,53 @@ Bq
 bzw. LEabs
 Bq
 
-CA
-Bq/m3
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+30 → Th-230, U-230,
+Ac-226
+0.3 → Ac-227
+3 → U-232
+3 → U-233
+3 → U-234
+1 → Th-226
+100 → Pa-231, Th-227
+0.3 → Th-228
+1 → Th-229
+1 → Th-230
+3 → Th-231
+1 → Th-232
+3 → Np-237
+1 → Th-234
+3 → Np-239
+→ Np-240
+1
+10 → U-232
+100→ U-233
+30 → U-234
+1000 → U-235, Pa-231
+3 → U-236, Pu-236
+10 → U-236, Pu-236
+0.3 → Pa-233
+3 → Pu-238
+3 → Pu-239
+1 → Pu-240
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Pu-236
-Pu-237
-Pu-238
-Pu-239
-Pu-240
-Pu-241
-Pu-242
-Pu-243
-Pu-244 [9]
-Pu-245
-Pu-246
-Am-237
-Am-238
-Am-239
-Am-240
-Am-241
-Am-242
-Am-242m
-Am-243
-Am-244
-Am-244m
-Am-245
-Am-246
-Am-246m
-Cm-238
-Cm-240
-Cm-241
-Cm-242
-
+7.4 m
+8.8 h
+25.3 m
 2.851 a
 45.3 d
 87.74 a
@@ -15046,10 +14867,49 @@ Cm-242
 39 m
 25.0 m
 2.4 h
-27 d
-32.8 d
-162.8 d
 
+1
+
+Np-240m
+Pu-234
+Pu-235
+Pu-236
+Pu-237
+Pu-238
+Pu-239
+Pu-240
+Pu-241
+Pu-242
+Pu-243
+Pu-244 [9]
+Pu-245
+Pu-246
+Am-237
+Am-238
+Am-239
+Am-240
+Am-241
+Am-242
+Am-242m
+Am-243
+Am-244
+Am-244m
+Am-245
+Am-246
+Am-246m
+Cm-238
+
+85
+
+Halbwertszeit
+
+Nuklid
+
+Verordnung
+
+β ,γ
+α, ε, γ
+α, ε, γ
 α, γ, φ
 α, ε, γ
 α, γ, φ
@@ -15075,10 +14935,9 @@ Cm-242
 β −, γ
 β −, γ
 α, ε
-α, γ
-α, ε, γ
-α, γ, φ
 
+1.8 E-08
+2.6 E-12
 1.3 E-05
 3.0 E-10
 3.0 E-05
@@ -15104,10 +14963,21 @@ Cm-242
 1.1 E-10
 3.8 E-11
 4.8 E-09
-2.3 E-06
-2.6 E-08
-3.7 E-06
 
+4
+
+3
+
+−
+
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+1.6 E-10
+2.1 E-12
 8.6 E-08
 1.0 E-10
 2.3 E-07
@@ -15133,10 +15003,15 @@ Cm-242
 5.8 E-11
 3.4 E-11
 8.0 E-11
-7.6 E-09
-9.1 E-10
-1.2 E-08
 
+5
+
+eing
+Sv/Bq
+
+0.060
+0.018
+0.026
 0.003
 0.018
 0.002
@@ -15162,103 +15037,14 @@ Cm-242
 0.135
 0.154
 0.021
-0.003
-0.100
-0.002
 
-1 E+02
-1 E+05
-4 E+01
-4 E+01
-4 E+01
-2 E+03
-4 E+01
-1 E+05
-4 E+01
-1 E+04
-3 E+03
-6 E+05
-3 E+05
-4 E+04
-2 E+04
-5 E+01
-3 E+04
-5 E+01
-5 E+01
-2 E+04
-3 E+05
-2 E+05
-2 E+05
-3 E+05
-1 E+05
-1 E+03
-1 E+04
-8 E+02
-
-4 E+02
-2 E+07
-2 E+02
-2 E+02
-2 E+02
-9 E+03
-2 E+02
-5 E+07
-2 E+02
-8 E+06
-7 E+05
-1 E+08
-8 E+07
-2 E+07
-8 E+06
-2 E+02
-4 E+05
-2 E+02
-2 E+02
-3 E+06
-8 E+07
-7 E+07
-5 E+07
-1 E+08
-1 E+06
-2 E+03
-2 E+05
-1 E+03
-
-6 E-01
-3 E+04
-3 E-01
-3 E-01
-3 E-01
-1 E+01
-3 E-01
-8 E+04
-3 E-01
-1 E+04
-1 E+03
-2 E+05
-1 E+05
-3 E+04
-1 E+04
-3 E-01
-7 E+02
-3 E-01
-3 E-01
-6 E+03
-1 E+05
-1 E+05
-8 E+04
-2 E+05
-2 E+03
-4 E+00
-3 E+02
-2 E+00
-
-85
+6
 
 7
 
+1000
+6
 8
-
 1
 6
 <1
@@ -15284,10 +15070,12 @@ Cm-242
 4000
 1000
 7
-<1
-600
-<1
 
+8
+
+1.6
+<0.1
+<0.1
 <0.1
 <0.1
 <0.1
@@ -15313,62 +15101,6 @@ Cm-242
 4.5
 1.7
 <0.1
-<0.1
-0.7
-<0.1
-
-13
-
-1→ U-232
-300→ Np-237, U-233
-0.3→ U-234
-0.3→ U-235
-0.3→ U-236
-10→ Am-241, U-237
-0.3→ U-238
-3→ Am-243
-0.3→ U-240
-3→ Am-245
-10→ Am-246
-10→ Pu-237, Np-233
-30→ Pu-238, Np-234
-3→ Pu-239, Np-235
-30→ Pu-240, Np-236
-0.3→ Np-237
-3→ Cm-242, Pu-242
-0.3→ Am-242, Np-238
-0.3→ Np-239
-3→ Cm-244
-3→ Cm-244
-3→ Cm-245
-1→ Cm-246
-3→ Cm-246
-300→ Am-238, Pu-234
-10→ Pu-236
-10→ Am-241, Pu-237
-10→ Pu-238
-
-814.501
-
-Strahlenschutz
-
-Beurteilungsgrössen
-
-Freigrenze Bewilligungs- Richtgrenze
-grenze
-
-Nuklid
-
-Halbwertszeit
-
-Zerfallsart/
-Strahlenart
-
-einh
-Sv/Bq
-
-eing
-Sv/Bq
 
 h10
 h0,07
@@ -15380,6 +15112,68 @@ in 10 cm
 Abstand
 Abstand
 
+Beurteilungsgrössen
+
+6 E+04
+5 E+06
+1 E+02
+1 E+05
+4 E+01
+4 E+01
+4 E+01
+2 E+03
+4 E+01
+1 E+05
+4 E+01
+1 E+04
+3 E+03
+6 E+05
+3 E+05
+4 E+04
+2 E+04
+5 E+01
+3 E+04
+5 E+01
+5 E+01
+2 E+04
+3 E+05
+2 E+05
+2 E+05
+3 E+05
+1 E+05
+
+9
+
+3 E+05
+2 E+09
+4 E+02
+2 E+07
+2 E+02
+2 E+02
+2 E+02
+9 E+03
+2 E+02
+5 E+07
+2 E+02
+8 E+06
+7 E+05
+1 E+08
+8 E+07
+2 E+07
+8 E+06
+2 E+02
+4 E+05
+2 E+02
+2 E+02
+3 E+06
+8 E+07
+7 E+07
+5 E+07
+1 E+08
+1 E+06
+
+10
+
 LE
 LA
 Bq/kg
@@ -15387,61 +15181,86 @@ Bq
 bzw. LEabs
 Bq
 
+5 E+02
+3 E+06
+6 E-01
+3 E+04
+3 E-01
+3 E-01
+3 E-01
+1 E+01
+3 E-01
+8 E+04
+3 E-01
+1 E+04
+1 E+03
+2 E+05
+1 E+05
+3 E+04
+1 E+04
+3 E-01
+7 E+02
+3 E-01
+3 E-01
+6 E+03
+1 E+05
+1 E+05
+8 E+04
+2 E+05
+2 E+03
+
+11
+
 CA
 Bq/m3
+
+Freigrenze Bewilligungs- Richtwerte
+grenze
+
+12
+
+3 → Pu-240
+300 → Np-234, U-230
+300 → Np-235, U-231
+1 → U-232
+300 → Np-237, U-233
+0.3 → U-234
+0.3 → U-235
+0.3 → U-236
+10→ Am-241, U-237
+0.3 → U-238
+3 → Am-243
+0.3 → U-240
+3 → Am-245
+10 → Am-246
+10 → Pu-237, Np-233
+30 → Pu-238, Np-234
+3 → Pu-239, Np-235
+30 → Pu-240, Np-236
+0.3 → Np-237
+3 → Cm-242, Pu-242
+0.3 → Am-242, Np-238
+0.3 → Np-239
+3 → Cm-244
+3 → Cm-244
+3 → Cm-245
+1 → Cm-246
+3 → Cm-246
+300 → Am-238, Pu-234
+
+13
 
 CS
 Instabiles
 Bq/cm2 Tochternuklid
 
-1
+814.501
 
 2
 
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Cm-243
-Cm-244
-Cm-245
-Cm-246 [9]
-Cm-247
-Cm-248 [9]
-Cm-249
-Cm-250 [9]
-Bk-245
-Bk-246
-Bk-247
-Bk-249
-Bk-250
-Cf-244
-Cf-246
-Cf-248 [9]
-Cf-249
-Cf-250 [9]
-Cf-251
-Cf-252 [9]
-Cf-253
-Cf-254 [9]
-Es-250
-Es-251
-Es-253
-Es-254
-Es-254m
-
+27 d
+32.8 d
+162.8 d
 28.5 a
 18.11 a
 8500 a
@@ -15467,9 +15286,56 @@ Es-254m
 2.1 h
 33 h
 20.47 d
-275.7 d
-39.3 h
 
+1
+
+Cm-240
+Cm-241
+Cm-242
+Cm-243
+Cm-244
+Cm-245
+Cm-246 [9]
+Cm-247
+Cm-248 [9]
+Cm-249
+Cm-250 [9]
+Bk-245
+Bk-246
+Bk-247
+Bk-249
+Bk-250
+Cf-244
+Cf-246
+Cf-248 [9]
+Cf-249
+Cf-250 [9]
+Cf-251
+Cf-252 [9]
+Cf-253
+Cf-254 [9]
+Es-250
+Es-251
+Es-253
+
+86
+
+Halbwertszeit
+
+Nuklid
+
+Strahlenschutz
+
+4
+
+3
+
+α, γ
+2.3 E-06
+α, ε, γ
+2.6 E-08
+α, γ, φ
+3.7 E-06
 α, ε, γ
 2.0 E-05
 α, γ, φ
@@ -15493,8 +15359,7 @@ Es-254m
 4.6 E-10
 α, γ
 4.5 E-05
-−
-α, β , γ, φ 1.0 E-07
+α, β −, γ, φ 1.0 E-07
 −
 β ,γ
 7.1 E-10
@@ -15523,12 +15388,16 @@ Es-254m
 1.7 E-09
 α, γ, φ
 2.1 E-06
-α, γ
-6.0 E-06
-−
-α, β , γ
-3.7 E-07
 
+einh
+Sv/Bq
+
+Zerfallsart/
+Strahlenart
+
+7.6 E-09
+9.1 E-10
+1.2 E-08
 1.5 E-07
 1.2 E-07
 2.1 E-07
@@ -15554,9 +15423,15 @@ Es-254m
 2.1 E-11
 1.7 E-10
 6.1 E-09
-2.8 E-08
-4.2 E-09
 
+5
+
+eing
+Sv/Bq
+
+0.003
+0.100
+0.002
 0.033
 0.002
 0.028
@@ -15582,9 +15457,86 @@ Es-254m
 0.071
 0.028
 0.001
-0.021
-0.077
 
+6
+
+7
+
+<1
+600
+<1
+1000
+<1
+400
+<1
+100
+<1
+1000
+<1
+2000
+30
+800
+20
+1000
+<1
+<1
+<1
+200
+<1
+1000
+<1
+800
+<1
+20
+200
+1
+
+8
+
+<0.1
+0.7
+<0.1
+1.1
+<0.1
+0.4
+<0.1
+0.1
+<0.1
+1.5
+<0.1
+1.6
+0.1
+0.7
+<0.1
+1.5
+<0.1
+<0.1
+<0.1
+0.2
+<0.1
+1.8
+<0.1
+0.8
+<0.1
+0.1
+0.2
+<0.1
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+in 1 m
+in 10 cm
+(kBq/cm2)
+Abstand
+Abstand
+
+Beurteilungsgrössen
+
+1 E+03
+1 E+04
+8 E+02
 7 E+01
 8 E+01
 5 E+01
@@ -15610,9 +15562,20 @@ Es-254m
 5 E+05
 6 E+04
 2 E+03
-4 E+02
-2 E+03
 
+9
+
+11
+
+CA
+Bq/m3
+
+2 E+03
+4 E+00
+2 E+05
+3 E+02
+1 E+03
+2 E+00
 3 E+02
 4 E-01
 3 E+02
@@ -15662,124 +15625,169 @@ Es-254m
 5 E+03
 2 E+03
 4 E+00
-8 E+02
-1 E+00
-1 E+04
-2 E+01
 
-86
+10
 
-7
+LE
+LA
+Bq/kg
+Bq
+bzw. LEabs
+Bq
 
-8
+Freigrenze Bewilligungs- Richtwerte
+grenze
 
-1000
-<1
-400
-<1
-100
-<1
-1000
-<1
-2000
-30
-800
-20
-1000
-<1
-<1
-<1
-200
-<1
-1000
-<1
-800
-<1
-20
-200
-1
-6
-1000
+12
 
-1.1
-<0.1
-0.4
-<0.1
-0.1
-<0.1
-1.5
-<0.1
-1.6
-0.1
-0.7
-<0.1
-1.5
-<0.1
-<0.1
-<0.1
-0.2
-<0.1
-1.8
-<0.1
-0.8
-<0.1
-0.1
-0.2
-<0.1
-<0.1
-1.4
+10 → Pu-236
+10 → Am-241, Pu-237
+10 → Pu-238
+0.3→ Pu-239, Am-243
+0.3 → Pu-240
+0.3 → Pu-241
+0.3 → Pu-242
+0.3 → Pu-243
+0.1→ Pu-244
+3 → Bk-249
+0.03→ Pu-246, Bk-250
+3 → Cm-245, Am-241
+30 → Cm-246
+0.3 → Am-243
+100→ Cf-249, Am-245
+3 → Cf-250
+300→ Cm-240
+30 → Cm-242
+3 → Cm-244
+0.3 → Cm-245
+0.3 → Cm-246
+0.3→ Cm-247
+1 → Cm-248
+10 → Es-253, Cm-249
+0.3→ Cm-250
+100 → Cf-250
+30 → Cf-251, Bk-247
+10 → Bk-249
 
 13
 
-0.3→ Pu-239, Am-243
-0.3→ Pu-240
-0.3→ Pu-241
-0.3→ Pu-242
-0.3→ Pu-243
-0.1→ Pu-244
-3→ Bk-249
-0.03→ Pu-246, Bk-250
-3→ Cm-245, Am-241
-30→ Cm-246
-0.3→ Am-243
-100→ Cf-249, Am-245
-3→ Cf-250
-300→ Cm-240
-30→ Cm-242
-3→ Cm-244
-0.3→ Cm-245
-0.3→ Cm-246
-0.3→ Cm-247
-1→ Cm-248
-10→ Es-253, Cm-249
-0.3→ Cm-250
-100→ Cf-250
-30→ Cf-251, Bk-247
-10→ Bk-249
-3→ Bk-250
-3→ Fm-254, Bk-250
+CS
+Instabiles
+Bq/cm2 Tochternuklid
 
 814.501
 
-Verordnung
+2
 
-Beurteilungsgrössen
+275.7 d
+39.3 h
+22.7 h
+3.00 d
+3.240 h
+20.07 h
+100.5 d
+5.2 h
+55 d
 
-Freigrenze Bewilligungs- Richtgrenze
-grenze
+1
 
-Nuklid
+Es-254
+Es-254m
+Fm-252
+Fm-253
+Fm-254
+Fm-255
+Fm-257
+Md-257
+Md-258
+
+87
 
 Halbwertszeit
 
-Zerfallsart/
-Strahlenart
+Nuklid
+
+Verordnung
 
 einh
 Sv/Bq
 
+4
+
+6.0 E-06
+3.7 E-07
+2.6 E-07
+3.0 E-07
+7.7 E-08
+2.6 E-07
+5.2 E-06
+2.0 E-08
+4.4 E-06
+
+Zerfallsart/
+Strahlenart
+
+3
+
+α, γ
+α, β −, γ
+α, γ
+α, ε, γ
+α, γ
+α, γ
+α, γ
+α, ε, γ
+α, γ
+2.8 E-08
+4.2 E-09
+2.7 E-09
+9.1 E-10
+4.4 E-10
+2.5 E-09
+1.5 E-08
+1.2 E-10
+1.3 E-08
+
+5
+
 eing
 Sv/Bq
+
+0.021
+0.077
+0.002
+0.023
+0.002
+0.016
+0.032
+0.027
+0.007
+
+6
+
+7
+
+6
+1000
+<1
+200
+<1
+5
+600
+30
+2
+
+8
+
+<0.1
+1.4
+<0.1
+0.2
+<0.1
+0.1
+0.8
+<0.1
+<0.1
 
 h10
 h0,07
@@ -15791,88 +15799,10 @@ in 10 cm
 Abstand
 Abstand
 
-LE
-LA
-Bq/kg
-Bq
-bzw. LEabs
-Bq
+Beurteilungsgrössen
 
-CA
-Bq/m3
-
-CS
-Instabiles
-Bq/cm2 Tochternuklid
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-9
-
-10
-
-11
-
-12
-
-Fm-252
-Fm-253
-Fm-254
-Fm-255
-Fm-257
-Md-257
-Md-258
-
-22.7 h
-3.00 d
-3.240 h
-20.07 h
-100.5 d
-5.2 h
-55 d
-
-α, γ
-α, ε, γ
-α, γ
-α, γ
-α, γ
-α, ε, γ
-α, γ
-
-2.6 E-07
-3.0 E-07
-7.7 E-08
-2.6 E-07
-5.2 E-06
-2.0 E-08
-4.4 E-06
-
-2.7 E-09
-9.1 E-10
-4.4 E-10
-2.5 E-09
-1.5 E-08
-1.2 E-10
-1.3 E-08
-
-0.002
-0.023
-0.002
-0.016
-0.032
-0.027
-0.007
-
+4 E+02
+2 E+03
 4 E+03
 1 E+04
 2 E+04
@@ -15881,6 +15811,10 @@ Md-258
 8 E+04
 8 E+02
 
+9
+
+8 E+02
+1 E+04
 2 E+04
 2 E+04
 6 E+04
@@ -15889,6 +15823,17 @@ Md-258
 3 E+05
 1 E+03
 
+10
+
+LE
+LA
+Bq/kg
+Bq
+bzw. LEabs
+Bq
+
+1 E+00
+2 E+01
 3 E+01
 3 E+01
 1 E+02
@@ -15897,37 +15842,33 @@ Md-258
 4 E+02
 2 E+00
 
-87
+11
 
-7
+CA
+Bq/m3
 
-8
+Freigrenze Bewilligungs- Richtwerte
+grenze
 
-<1
-200
-<1
-5
-600
-30
-2
+12
 
-<0.1
-0.2
-<0.1
-0.1
-0.8
-<0.1
-<0.1
+3 → Bk-250
+3 → Fm-254, Bk-250
+30 → Cf-248
+30 → Es-253, Cf-249
+300→ Cf-250
+30→ Cf-251
+3 → Cf-253
+100→ Fm-257, Es-253
+10 → Es-254
 
 13
 
-30→ Cf-248
-30→ Es-253, Cf-249
-300→ Cf-250
-30→ Cf-251
-3→ Cf-253
-100→ Fm-257, Es-253
-10→ Es-254
+CS
+Instabiles
+Bq/cm2 Tochternuklid
+
+814.501
 
 814.501
 
@@ -15943,8 +15884,7 @@ ihre Eigenschaften sind in der Zeile des Mutternuklids integriert.
 1
 
 Radionuklid; m: metastabil. Ein Tochternuklid mit einer Halbwertszeit von
-weniger als 10 Minuten ist nach dem Schrägstrich angegeben. [2]: Zwei
-Nuklide mit gleicher Anzahl Protonen und Neutronen aber mit verschiedener
+weniger als 10 Minuten ist nach dem Schrägstrich angegeben. [2]: Zwei Nuklide mit gleicher Anzahl Protonen und Neutronen aber mit verschiedener
 Konfiguration und Halbwertszeit.
 
 2
@@ -15977,8 +15917,7 @@ angegebenen effektiven Folgedosis in Sv.
 
 Beurteilungsgrössen für externe Bestrahlung [Quelle: Petoussi et al.,
 GSF-Bericht 7/93, Forschungszentrum für Umwelt und Gesundheit
-GmbH, Neuherberg]. Falls das Tochternuklid eine Halbwertszeit von
-weniger als 10 Minuten hat, ist die Summe der Beurteilungsgrössen von
+GmbH, Neuherberg]. Falls das Tochternuklid eine Halbwertszeit von weniger als 10 Minuten hat, ist die Summe der Beurteilungsgrössen von
 Mutter und Tochter angegeben.
 
 6
@@ -16013,9 +15952,9 @@ Leabs führt zu einer effektiven Folgedosis von 10 µSv.
 
 10
 
-Bewilligungsgrenze für den täglichen Umgang. Die Werte für die Bewilligungsgrenzen sind aus Spalte 4 abgeleitet, da beim Umgang mit Radionukliden im Labor die Inhalationsgefahr dominiert. Die einmalige Inhalation
-einer Aktivität LA führt zu einer effektiven Folgedosis von 5 mSv. Der abgeleitete Wert für LA liegt in einigen Fällen unter dem Wert für LE, was nicht
-konsistent ist: Der Wert von LA wurde durch den von LE ersetzt [5].
+Bewilligungsgrenze für den täglichen Umgang. Die Werte für die Bewilligungsgrenzen sind aus Spalte 4 abgeleitet, da beim Umgang mit Radionukliden im Labor die Inhalationsgefahr dominiert. Die einmalige Inhalation einer
+Aktivität LA führt zu einer effektiven Folgedosis von 5 mSv. Der abgeleitete
+Wert für LA liegt in einigen Fällen unter dem Wert für LE, was nicht konsistent ist: Der Wert von LA wurde durch den von LE ersetzt [5].
 Für Edelgase entspricht die Bewilligungsgrenze der Aktivität eines Raums
 von 1000 m3 Inhalt und einer Konzentration CA nach Spalte 11.
 
@@ -16023,18 +15962,15 @@ von 1000 m3 Inhalt und einer Konzentration CA nach Spalte 11.
 
 Richtwert für Daueraktivität in der Luft für beruflich strahlenexponierte Personen. Der Aufenthalt in Luft mit einer Aktivitätskonzentration CA während
 40 Stunden pro Woche und 50 Wochen pro Jahr führt zu einer effektiven Folgedosis von 20 mSv.
-Für Inhalation gilt: CA [Bq/m 3] = 0,02 Sv / (e inh . 2400 m3/a).
+Für Inhalation gilt: CA [Bq/m3] = 0,02 Sv / (einh . 2400 m3/a).
 Für Edelgase führt der Aufenthalt in einer halbkugelförmigen Wolke grosser
 Ausdehnung während 40 Stunden pro Woche und 50 Wochen pro Jahr zu
 einer effektiven Dosis von 20 mSv (Gase und Edelgase: D. C. Kocher, Oak
-Ridge National Laboratory, TN Jnl. 198 1, NUREG/ CR-1918). In den meisten Fällen bezieht sich der CA-Wert auf das Mutternuklid. Die Ausnahmen,
-bei denen der CA-Wert des Tochternuklids angegeben ist, sind speziell
-gekennzeichnet. Ebenso mit der entsprechenden Fussnote gekennzeichnet sind
-Fälle, bei denen die Immersion zu einer Bestrahlung der Haut bzw. aller
-Organe führt und die Dosis durch Immersion bedeutender ist als diejenige
-durch Inhalation. [1]: Bei Kr-88 wurden die Werte des Tochternuklids für
-Immersion angegeben. [3]: Abgeleitet aus der effektiven Dosis bei Immersion.
-[4]: Abgeleitet aus der Hautdosis bei Immersion.
+Ridge National Laboratory, TN Jnl. 1981, NUREG/ CR-1918). In den meisten Fällen bezieht sich der CA-Wert auf das Mutternuklid. Die Ausnahmen,
+bei denen der CA-Wert des Tochternuklids angegeben ist, sind speziell gekennzeichnet. Ebenso mit der entsprechenden Fussnote gekennzeichnet sind
+Fälle, bei denen die Immersion zu einer Bestrahlung der Haut bzw. aller Organe führt und die Dosis durch Immersion bedeutender ist als diejenige durch
+Inhalation. [1]: Bei Kr-88 wurden die Werte des Tochternuklids für Immersion angegeben. [3]: Abgeleitet aus der effektiven Dosis bei Immersion. [4]:
+Abgeleitet aus der Hautdosis bei Immersion.
 
 12
 
@@ -16089,8 +16025,7 @@ Der Wert von LA wurde durch den von LE ersetzt (Spalte 10).
 
 [6]
 
-Der Wert h10 des Tochternuklids überschreitet 0,1 (mSv)/GBq in 1 m Abstand
-(je nachdem Tochternuklid beachten! Spalte 13).
+Der Wert h10 des Tochternuklids überschreitet 0,1 (mSv/h)/GBq in 1 m Abstand (je nachdem Tochternuklid beachten! Spalte 13).
 
 [7]
 
@@ -16115,19 +16050,149 @@ Anhang 1.
 
 90
 
-814.501
+91
 
-Verordnung
+64
 
-Anhang 4 60
+Organ
 
-Dosisfaktoren bei Einzelpersonen der Bevölkerung
-1. Inhalation
-Nuklid
+4.8 E-11
+1.1 E-10
+1.6 E-09
+7.3 E-09
+1.8 E-09
+2.8 E-09
+1.9 E-10
+6.2 E-09
+1.3 E-08
+2.2 E-09
+6.5 E-09
+3.4 E-08
+6.5 E-09
+6.0 E-09
+3.0 E-09
+2.4 E-08
+1.1 E-07
+3.0 E-08
+1.6 E-08
+5.2 E-09
+4.4 E-09
+9.9 E-11
 
-H-3, HTO
-Organ. T
-C-14 org.
+4.8 E-11
+1.1 E-10
+1.6 E-09
+6.4 E-08
+4.3 E-08
+1.4 E-08
+8.2 E-10
+2.5 E-08
+6.7 E-08
+1.2 E-08
+3.0 E-08
+1.6 E-07
+1.9 E-08
+2.4 E-08
+5.0 E-08
+1.5 E-07
+7.0 E-07
+1.7 E-07
+9.1 E-08
+2.8 E-08
+1.8 E-08
+1.4 E-09
+
+GK
+GK
+GK
+ET
+ET
+Lu
+ET
+ET
+Lu
+Lu
+ET
+Lu
+ET
+Ni
+ET
+Lu
+Lu
+Lu
+Lu
+Lu
+DD
+ET
+
+2.3 E-11
+5.5 E-11
+7.9 E-10
+2.4 E-09
+5.7 E-10
+1.1 E-09
+6.4 E-11
+2.4 E-09
+5.5 E-09
+8.5 E-10
+2.4 E-09
+1.5 E-08
+2.4 E-09
+2.5 E-09
+1.1 E-09
+9.1 E-09
+5.1 E-08
+1.1 E-08
+6.8 E-09
+2.2 E-09
+1.5 E-09
+3.4 E-11
+
+einh
+Sv/Bq
+
+Sv/Bq
+
+einh
+Sv/Bq
+
+hinh, Organ
+
+Kind (10 a)
+
+Kleinkind (1a)
+
+2.3 E-11
+5.5 E-11
+7.9 E-10
+2.0 E-08
+1.3 E-08
+6.7 E-09
+2.6 E-10
+9.1 E-09
+3.1 E-08
+4.8 E-09
+1.2 E-08
+7.3 E-08
+7.5 E-09
+9.2 E-09
+1.5 E-08
+6.3 E-08
+2.9 E-07
+6.9 E-08
+4.2 E-08
+1.3 E-08
+7.2 E-09
+4.3 E-10
+
+hinh, Organ
+Sv/Bq
+
+Fassung gemäss Ziff. III der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2894).
+
+H-3, HTO [1]
+H-3, OBT [2]
+C-14 Org.
 Na-22
 Na-24
 Sc-47
@@ -16147,124 +16212,22 @@ Zr-95
 Nb-95
 Mo-99
 Tc-99m
-Ru-103
-60
 
-91
+Nuklid
 
-Kleinkind (1a)
+1. Inhalation
 
-Kind (10 a)
+Dosisfaktoren bei Einzelpersonen der Bevölkerung
 
-Erwachsene
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-1.2 E-09
-
-4.8 E-11
-1.1 E-10
-1.6 E-09
-1.7 E-08
-7.5 E-09
-1.7 E-08
-3.3 E-09
-2.5 E-08
-6.7 E-08
-1.2 E-08
-3.0 E-08
-1.6 E-07
-1.7 E-08
-2.4 E-08
-8.9 E-09
-1.5 E-07
-7.0 E-07
-6.7 E-07
-9.1 E-08
-2.8 E-08
-2.6 E-08
-1.4 E-09
-5.3 E-08
+Verordnung
 
 GK
 GK
 GK
-KH
-Lu
-MD
-Lu
-Lu
-Lu
-Lu
+ET
 ET
 Lu
-Lu
-Ni
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-MD
 ET
-Lu
-
-3.8 E-10
-
-2.3 E-11
-5.5 E-11
-7.9 E-10
-6.9 E-09
-2.7 E-09
-5.9 E-09
-1.2 E-09
-1.1 E-08
-3.1 E-08
-4.8 E-09
-1.2 E-08
-7.3 E-08
-7.5 E-09
-9.2 E-09
-3.4 E-09
-6.3 E-08
-2.9 E-07
-2.2 E-07
-4.2 E-08
-1.3 E-08
-7.2 E-09
-4.3 E-10
-2.4 E-08
-
-GK
-GK
-GK
-KH
-Lu
-MD
-Lu
 Lu
 Lu
 Lu
@@ -16272,7 +16235,7 @@ Lu
 Lu
 Lu
 Ni
-Lu
+ET
 Lu
 Lu
 Lu
@@ -16280,40 +16243,69 @@ Lu
 Lu
 Lu
 ET
-Lu
 
-2.6 E-10
+Organ
 
 1.8 E-11
 4.1 E-11
 5.8 E-10
-3.5 E-09
-1.2 E-09
-2.5 E-09
-5.4 E-10
-6.4 E-09
+1.3 E-09
+2.7 E-10
+7.3 E-10
+3.2 E-11
+1.5 E-09
+3.7 E-09
+5.5 E-10
+1.6 E-09
+1.0 E-08
+1.6 E-09
+1.0 E-09
+6.3 E-10
+6.1 E-09
+3.6 E-08
+7.1 E-09
+4.8 E-09
+1.5 E-09
+8.9 E-10
+1.9 E-11
+
+einh
+Sv/Bq
+
+Erwachsene
+
+1.8 E-11
+4.1 E-11
+5.8 E-10
+9.2 E-09
+6.0 E-09
+5.1 E-09
+1.4 E-10
+6.3 E-09
 2.3 E-08
 3.3 E-09
 8.9 E-09
 5.2 E-08
 5.1 E-09
 5.4 E-09
-1.7 E-09
+7.0 E-09
 4.5 E-08
 2.1 E-07
-9.9 E-08
+5.0 E-08
 3.1 E-08
 9.5 E-09
 5.3 E-09
 2.1 E-10
-1.8 E-08
+
+hinh, Organ
+Sv/Bq
 
 GK
 GK
 GK
-KH
+ET
+ET
 Lu
-MD
 Lu
 Lu
 Lu
@@ -16322,7 +16314,7 @@ Lu
 Lu
 Lu
 Ni
-Lu
+ET
 Lu
 Lu
 Lu
@@ -16330,82 +16322,17 @@ Lu
 Lu
 Lu
 ET
-Lu
 
-1.9 E-08
-9.7 E-09
-2.3 E-09
-4.0 E-09
-2.6 E-10
-7.5 E-09
-2.1 E-08
-4.4 E-09
-9.0 E-09
-9.2 E-08
-1.5 E-08
-7.8 E-09
-3.8 E-09
-3.9 E-08
-4.2 E-07
-4.3 E-08
-2.4 E-08
-7.7 E-09
-6.9 E-09
-1.3 E-10
-1.3 E-08
+Organ
 
-7.4 E-09
-2.4 E-09
-5.7 E-10
-1.1 E-09
-6.6 E-11
-2.4 E-09
-5.8 E-09
-1.5 E-09
-3.1 E-09
-4.0 E-08
-3.8 E-09
-2.5 E-09
-1.1 E-09
-1.2 E-08
-1.8 E-07
-1.3 E-08
-8.3 E-09
-2.5 E-09
-1.7 E-09
-3.5 E-11
-4.2 E-09
-
-Fassung gemäss Ziff. II der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 107).
-
-5.8 E-09
-1.3 E-09
-2.7 E-10
-7.3 E-10
-3.7 E-11
-1.5 E-09
-4.0 E-09
-1.0 E-09
-2.1 E-09
-3.1 E-08
-2.2 E-09
-1.3 E-09
-6.3 E-10
-7.9 E-09
-1.6 E-07
-8.9 E-09
-5.9 E-09
-1.8 E-09
-9.9 E-10
-2.0 E-11
-3.0 E-09
+Anhang 4 64
+(Art. 44 Abs. 3)
 
 814.501
 
-Strahlenschutz
+92
 
-Nuklid
-
+Ru-103
 Ru-106
 Ag-110m
 Sn-125
@@ -16438,82 +16365,54 @@ Ra-224
 Ra-226
 Th-227
 Th-228
-Th-230
 
-92
+Nuklid
 
-Kleinkind (1a)
+Strahlenschutz
 
-Kind (10 a)
-
-Erwachsene
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-2.6 E-07
-4.6 E-08
-2.1 E-08
-8.8 E-09
-3.9 E-08
-4.2 E-08
-1.1 E-08
-1.7 E-08
-4.1 E-08
-3.8 E-08
-8.7 E-09
-2.2 E-08
-2.0 E-08
-7.2 E-08
-7.2 E-08
-1.9 E-08
-4.1 E-09
-7.0 E-08
-1.5 E-08
+8.4 E-09
 1.1 E-07
-2.9 E-08
-8.8 E-09
+2.8 E-08
+1.5 E-08
+5.7 E-09
+2.4 E-08
 1.6 E-08
-3.6 E-07
+7.3 E-09
+1.1 E-08
+2.6 E-08
+2.6 E-08
+5.8 E-09
 1.3 E-08
-1.8 E-05
-3.9 E-07
-1.8 E-05
-1.2 E-05
-3.4 E-05
-3.9 E-05
-1.8 E-04
-2.1 E-04
+2.3 E-08
+8.6 E-08
+7.2 E-08
+1.8 E-08
+3.7 E-09
+7.3 E-09
+5.2 E-09
+5.4 E-09
+2.0 E-08
+6.3 E-09
+1.1 E-08
+1.6 E-07
+8.4 E-09
+3.7 E-06
+3.0 E-07
+1.1 E-05
+8.2 E-06
+1.1 E-05
+3.0 E-05
+1.3 E-04
 
+5.3 E-08
 7.1 E-07
 1.1 E-07
-1.5 E-07
-4.7 E-08
+6.5 E-08
+2.7 E-08
 1.4 E-07
 1.0 E-07
-3.9 E-08
-8.2 E-08
+3.1 E-08
+7.4 E-08
 1.7 E-07
 1.5 E-07
 3.2 E-08
@@ -16527,27 +16426,29 @@ Organ
 5.9 E-08
 2.5 E-08
 1.1 E-07
-3.5 E-08
+4.4 E-08
 6.9 E-08
 6.5 E-07
-9.2 E-08
+4.6 E-08
 2.2 E-05
-2.9 E-06
+2.4 E-06
 8.1 E-05
 6.7 E-05
 9.1 E-05
-2.4 E-04
+2.5 E-04
 1.1 E-03
-2.6 E-04
+
+Sv/Bq
 
 Lu
 Lu
 Lu
-MD
+Lu
+DD
 Lu
 Lu
-MD
-KH
+Lu
+Lu
 Lu
 Lu
 ET
@@ -16561,7 +16462,7 @@ ET
 ET
 ET
 Lu
-MD
+ET
 Lu
 Lu
 Lu
@@ -16572,50 +16473,63 @@ Lu
 Lu
 Lu
 Lu
-KH
 
-9.1 E-08
-1.8 E-08
-5.0 E-09
-2.0 E-09
-1.3 E-08
-1.6 E-08
-3.0 E-09
-5.8 E-09
-1.4 E-08
+3.5 E-09
+4.1 E-08
 1.2 E-08
-2.0 E-09
-4.2 E-09
+5.0 E-09
+1.8 E-09
+9.6 E-09
+6.8 E-09
+2.7 E-09
+4.8 E-09
+1.1 E-08
+9.8 E-09
+1.9 E-09
+4.0 E-09
 1.1 E-08
 6.7 E-08
 1.9 E-08
 3.8 E-09
 7.9 E-10
-2.8 E-08
-4.1 E-09
-4.8 E-08
-8.6 E-09
-2.0 E-09
 5.3 E-09
-7.8 E-08
-3.6 E-09
-7.2 E-06
+2.0 E-09
+3.7 E-09
+7.6 E-09
+2.0 E-09
+4.6 E-09
+5.5 E-08
+3.2 E-09
+1.5 E-06
 1.3 E-07
-5.9 E-06
-4.4 E-06
-1.2 E-05
+4.6 E-06
+3.9 E-06
+4.9 E-06
 1.4 E-05
 5.5 E-05
-1.1 E-04
 
+Kind (10 a)
+Organ
+
+einh
+Sv/Bq
+
+hinh, Organ
+
+Kleinkind (1a)
+
+einh
+Sv/Bq
+
+2.4 E-08
 2.8 E-07
 5.1 E-08
-5.2 E-08
-1.6 E-08
+2.7 E-08
+7.5 E-09
 6.1 E-08
 4.5 E-08
 1.4 E-08
-2.7 E-08
+3.5 E-08
 7.7 E-08
 6.6 E-08
 9.8 E-09
@@ -16629,63 +16543,68 @@ KH
 1.9 E-08
 9.7 E-09
 4.8 E-08
-1.2 E-08
+1.3 E-08
 3.2 E-08
-2.6 E-06
-3.1 E-08
-8.3 E-06
-9.6 E-07
+2.6 E-07
+2.1 E-08
+1.1 E-05
+1.1 E-06
 3.5 E-05
 3.2 E-05
 3.8 E-05
-8.1 E-05
+1.2 E-04
 4.5 E-04
-2.4 E-04
+
+hinh, Organ
+Sv/Bq
 
 Lu
 Lu
 Lu
-MD
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+ET
+ET
+SD
+SD
+SD
+SD
+SD
+ET
+ET
+ET
+Lu
+ET
 Lu
 Lu
 Lu
 KH
 Lu
 Lu
-ET
-ET
-SD
-SD
-SD
-SD
-SD
-ET
-ET
-ET
-Lu
-MD
 Lu
 Lu
 Lu
 Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-KH
 
-6.6 E-08
-1.2 E-08
+Organ
+
+2.4 E-09
+2.8 E-08
+7.6 E-09
 3.1 E-09
-1.1 E-09
-8.6 E-09
-1.2 E-08
-1.9 E-09
-4.2 E-09
-9.8 E-09
-7.9 E-09
+1.0 E-09
+6.4 E-09
+4.8 E-09
+1.7 E-09
+3.4 E-09
+7.4 E-09
+6.6 E-09
 9.4 E-10
 2.0 E-09
 5.1 E-09
@@ -16693,31 +16612,36 @@ KH
 7.4 E-09
 1.5 E-09
 3.2 E-10
-2.0 E-08
-2.8 E-09
-3.9 E-08
-5.8 E-09
+6.6 E-09
+1.2 E-09
+4.6 E-09
+5.1 E-09
 1.1 E-09
-2.4 E-08
-5.3 E-08
-2.4 E-09
-5.6 E-06
+3.2 E-09
+3.6 E-08
+2.2 E-09
+1.1 E-06
 9.3 E-08
-4.3 E-06
-3.4 E-06
-9.5 E-06
+3.3 E-06
+3.0 E-06
+3.5 E-06
 1.0 E-05
 4.0 E-05
-1.0 E-04
 
+einh
+Sv/Bq
+
+Erwachsene
+
+1.8 E-08
 2.0 E-07
 3.6 E-08
-2.2 E-08
-6.8 E-09
+2.0 E-08
+5.5 E-09
 4.4 E-08
 3.2 E-08
 1.1 E-08
-1.2 E-08
+2.6 E-08
 5.6 E-08
 4.8 E-08
 4.6 E-09
@@ -16731,59 +16655,69 @@ KH
 8.8 E-09
 7.4 E-09
 3.5 E-08
-5.5 E-09
-1.7 E-08
-1.7 E-07
-1.3 E-08
-5.5 E-06
-4.2 E-07
+6.2 E-09
+2.4 E-08
+1.9 E-07
+1.5 E-08
+1.3 E-05
+7.7 E-07
 2.6 E-05
 2.5 E-05
 2.8 E-05
-3.5 E-05
+8.7 E-05
 3.3 E-04
-2.8 E-04
+
+hinh, Organ
+Sv/Bq
 
 Lu
 Lu
 Lu
-MD
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+SD
+SD
+SD
+SD
+SD
+ET
+ET
+ET
+Lu
+ET
 Lu
 Lu
 Lu
 KH
 Lu
 Lu
-ET
-Lu
-SD
-SD
-SD
-SD
-SD
-ET
-ET
-ET
-Lu
-MD
 Lu
 Lu
 Lu
 Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-KH
+
+Organ
 
 814.501
 
-Verordnung
+93
 
-Nuklid
+[1]
+[2]
 
+hinh, Organ:
+
+einh:
+
+Th-230
 Th-232
 Pa-231
 U-234
@@ -16798,58 +16732,14 @@ Pu-241
 Am-241
 Cm-242
 Cm-244
-einh:
-hinh, Organ:
 
-93
+Nuklid
 
-Kleinkind (1a)
+Verordnung
 
-Kind (10 a)
-
-Erwachsene
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-einh
-Sv/Bq
-
-hinh, Organ
-Sv/Bq
-
-Organ
-
-2.3 E-04
-2.2 E-04
-3.3 E-05
-3.0 E-05
-2.9 E-05
-9.8 E-05
-5.9 E-09
-2.0 E-04
-2.1 E-04
-2.1 E-04
-2.8 E-06
-1.8 E-04
-2.7 E-05
-1.5 E-04
-
+2.6 E-04
 3.5 E-04
-1.6 E-02
+1.0 E-02
 9.0 E-05
 8.1 E-05
 7.5 E-05
@@ -16863,9 +16753,10 @@ Organ
 1.2 E-04
 9.6 E-04
 
+KH
 Lu
 KH
-KH
+Lu
 Lu
 Lu
 KH
@@ -16878,23 +16769,25 @@ KH
 KH
 KH
 
-1.3 E-04
+1.6 E-05
+2.6 E-05
 1.5 E-04
-1.2 E-05
-1.1 E-05
-1.0 E-05
-5.0 E-05
-1.6 E-09
-1.1 E-04
-1.2 E-04
-1.2 E-04
-2.4 E-06
-1.0 E-04
-8.2 E-06
-6.1 E-05
+4.8 E-06
+4.3 E-06
+4.0 E-06
+2.2 E-05
+1.4 E-09
+4.8 E-05
+4.4 E-05
+4.8 E-05
+8.3 E-07
+4.0 E-05
+7.3 E-06
+2.7 E-05
 
+2.4 E-04
 2.6 E-04
-1.1 E-02
+7.5 E-03
 3.8 E-05
 3.4 E-05
 3.1 E-05
@@ -16908,9 +16801,13 @@ KH
 4.8 E-05
 6.4 E-04
 
+hinh, Organ
+Sv/Bq
+
 KH
 KH
 KH
+Lu
 Lu
 Lu
 KH
@@ -16923,27 +16820,36 @@ KH
 Lu
 KH
 
-1.1 E-04
+Organ
+
+1.4 E-05
+2.5 E-05
 1.4 E-04
-9.4 E-06
-8.5 E-06
-8.0 E-06
+3.5 E-06
+3.1 E-06
+2.9 E-06
+2.3 E-05
+9.3 E-10
+4.6 E-05
 5.0 E-05
-1.0 E-09
-1.1 E-04
-1.2 E-04
-1.2 E-04
-2.3 E-06
-9.6 E-05
-5.9 E-06
-5.7 E-05
+5.0 E-05
+9.0 E-07
+4.2 E-05
+5.2 E-06
+2.7 E-05
 
+einh
+Sv/Bq
+
+Erwachsene
+
+2.8 E-04
 2.9 E-04
-8.7 E-03
+6.8 E-03
 2.7 E-05
 2.4 E-05
 2.2 E-05
-1.3 E-03
+1.0 E-03
 6.3 E-09
 1.4 E-03
 1.5 E-03
@@ -16953,9 +16859,13 @@ KH
 3.5 E-05
 9.2 E-04
 
+hinh, Organ
+Sv/Bq
+
 KH
 KH
 KH
+Lu
 Lu
 Lu
 KH
@@ -16968,21 +16878,54 @@ KH
 Lu
 KH
 
+Organ
+
 Effektive Folgedosis; Integrationszeit: 50 Jahre für Erwachsene, 70 Jahre für Kinder
-Dosisfaktoren aus Richtlinie 96/29/Euratom vom 13. Mai 1996, Tabelle B, Spalten h(Alter < =1a), h(Alter 7–12a) und h(Alter > 17a)
-Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, SD: Schilddrüse, KH: Knochenhaut, MD: Magen-Darm-Trakt, ET: Extrathorakale Atemwege,
-Ut: Uterus, Lu: Lunge, Ni: Nieren)
-Dosisfaktoren aus ICRP-Publication 71, Spalten «1 Year», «10 Years» und «Adult»
+Dosisfaktoren aus ICRP-CD-ROM (AMAD = 1µm)
+Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, Go: Gonaden, KM: Knochenmark (rot), DD: Dickdarm, Lu: Lunge, Ma: Magen, Bl: Blase,
+Br: Brust, Le: Leber, SR: Speiseröhre, SD: Schilddrüse, Ha: Haut, KH: Knochenhaut, Übrige (ET: Extrathorakale Atemwege, Ut: Uterus Ni: Niere,
+Mi: Milz, ...))
+Dosisfaktoren aus ICRP-CD-ROM (AMAD = 1µm)
+In Form von verdunstetem Wasser
+Organisch gebundenes Tritium
+
+3.5 E-05
+5.0 E-05
+2.3 E-04
+1.1 E-05
+1.0 E-05
+9.4 E-06
+4.0 E-05
+4.2 E-09
+7.4 E-05
+7.7 E-05
+7.7 E-05
+9.7 E-07
+6.9 E-05
+1.8 E-05
+5.7 E-05
+
+Sv/Bq
+
+Kind (10 a)
+Organ
+
+einh
+Sv/Bq
+
+hinh, Organ
+
+Kleinkind (1a)
+
+einh
+Sv/Bq
 
 814.501
 
-Strahlenschutz
-
-2. Ingestion
-Nuklid
+94
 
 H-3, HTO
-organ. T
+H-3, OBT [2]
 C-14
 Na-22
 Na-24
@@ -17012,130 +16955,104 @@ Sb-124
 Sb-125
 Sb-127
 
-94
+Nuklid
 
-Kleinkind (1a)
+2. Ingestion
 
-Kind (10a)
-
-Erwachsene
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-6.4E-11
-1.2E-10
-1.4E-09
-2.1E-08
-3.5E-09
-6.1E-09
-3.5E-10
-5.4E-09
-3.9E-08
-2.9E-09
-7.3E-09
-5.4E-08
-3.6E-08
-2.0E-08
-3.7E-09
-3.6E-08
-2.3E-07
-2.8E-08
-8.5E-09
-4.6E-09
-5.5E-09
-2.0E-10
-7.1E-09
-8.4E-08
-2.4E-08
-3.5E-08
-1.8E-08
-2.5E-08
-1.1E-08
-1.7E-08
+Strahlenschutz
 
 4.8E-11
-1.1E-10
+1.2E-10
 1.6E-09
+1.5E-08
+2.3E-09
+3.9E-09
+2.3E-10
+3.1E-09
+1.3E-08
+1.6E-09
+4.4E-09
 2.7E-08
-6.6E-09
-4.2E-08
+1.6E-08
+1.3E-08
+2.6E-09
+1.8E-08
+7.3E-08
+1.8E-08
+5.6E-09
+3.2E-09
+3.5E-09
+1.3E-10
+4.6E-09
+4.9E-08
+1.4E-08
+2.2E-08
+1.2E-08
+1.6E-08
+6.1E-09
+1.2E-08
+
+4.8E-11
+1.6E-10
 1.9E-09
-8.6E-09
-5.0E-08
-8.1E-09
-1.9E-08
-6.4E-08
+2.8E-08
+6.7E-09
+3.0E-08
+1.4E-09
+8.3E-09
+3.5E-08
+5.6E-09
+1.4E-08
+5.1E-08
 2.2E-08
 5.1E-08
-3.7E-09
-1.4E-07
+4.0E-09
+9.2E-08
 7.3E-07
-2.1E-07
-5.2E-08
-2.4E-08
+1.4E-07
+3.4E-08
+1.6E-08
 1.6E-08
 4.7E-10
-4.5E-08
-5.3E-07
-6.3E-08
-2.5E-07
-1.4E-07
-1.5E-07
-4.1E-08
-1.3E-07
+2.9E-08
+3.3E-07
+4.6E-08
+1.8E-07
+9.1E-08
+9.6E-08
+3.3E-08
+8.4E-08
 
 GK
-GK
-GK
+Ma
+Ma
 KH
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+Ma
+DD
+DD
+DD
+DD
+DD
+DD
+DD
 KH
 Ni
-MD
+DD
+DD
 KH
-KH
-MD
-MD
-MD
+DD
+DD
+DD
 Le
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+SD
+DD
+DD
+DD
+DD
+DD
+DD
+KH
+DD
 
 2.3E-11
 5.7E-11
@@ -17168,67 +17085,86 @@ MD
 2.1E-09
 3.6E-09
 
+Kind (10a)
+Organ
+
+eing
+Sv/Bq
+
+hing, Organ
+Sv/Bq
+
+Kleinkind (1a)
+
+eing
+Sv/Bq
+
 2.3E-11
-5.5E-11
-8.0E-10
+6.7E-11
+8.9E-10
 1.1E-08
-2.5E-09
-1.4E-08
-6.9E-10
-3.9E-09
-1.6E-08
-2.6E-09
-6.8E-09
-2.4E-08
+2.1E-09
+9.0E-09
+4.5E-10
+3.3E-09
+1.2E-08
+1.8E-09
+4.9E-09
+2.0E-08
 8.9E-09
 2.2E-08
-1.6E-09
+1.5E-09
+2.7E-08
+1.0E-06
 4.2E-08
-1.1E-06
-7.0E-08
-1.6E-08
-8.1E-09
+1.1E-08
+5.6E-09
 5.5E-09
-1.6E-10
-1.4E-08
-1.6E-07
-2.2E-08
-8.5E-08
-4.6E-08
-4.6E-08
+1.4E-10
+9.2E-09
+1.0E-07
+1.7E-08
+5.2E-08
+2.7E-08
+3.0E-08
 1.3E-08
-4.5E-08
+2.5E-08
+
+hing, Organ
+Sv/Bq
 
 GK
-GK
-GK
+Ma
+Ma
 KH
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+Ma
+DD
+DD
+DD
+DD
+DD
+DD
+Le
 KH
 Ni
-MD
-MD
+DD
+DD
 KH
-MD
-MD
-MD
-Le
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+DD
+DD
+DD
+Le/Ni
+DD
+DD
+DD
+DD
+DD
+DD
+DD
+KH
+DD
+
+Organ
 
 1.8E-11
 4.2E-11
@@ -17261,73 +17197,81 @@ MD
 1.1E-09
 1.7E-09
 
+eing
+Sv/Bq
+
+Erwachsene
+
 1.8E-11
-4.1E-11
-5.8E-10
-5.6E-09
+4.7E-11
+6.3E-10
+6.3E-09
 1.2E-09
-6.1E-09
-3.1E-10
-2.2E-09
-8.4E-09
-1.4E-09
-4.0E-09
-1.2E-08
-5.5E-09
+4.1E-09
+2.1E-10
+1.8E-09
+5.8E-09
+9.4E-10
+2.8E-09
+8.7E-09
+5.4E-09
 1.4E-08
-8.2E-10
-2.2E-08
+8.3E-10
+1.4E-08
 4.1E-07
-3.0E-08
-7.8E-09
-4.0E-09
+1.9E-08
+5.1E-09
+2.8E-09
 3.1E-09
-7.7E-11
-6.6E-09
-7.2E-08
+6.7E-11
+4.3E-09
+4.5E-08
+8.5E-09
+2.4E-08
 1.2E-08
-3.7E-08
-2.0E-08
-2.2E-08
-9.1E-09
-2.0E-08
+1.4E-08
+9.0E-09
+1.2E-08
+
+hing, Organ
+Sv/Bq
 
 GK
-GK
-GK
+Ma
+Ma
 KH
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+Ma
+DD
+DD
+DD
+DD
+DD
+DD
+DD
 KH
 Ni
-MD
-MD
+Ma
+DD
 KH
-MD
-MD
-MD
+DD
+DD
+DD
 Ni
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+DD
+DD
+DD
+DD
+DD
+DD
+DD
 KH
-MD
+DD
+
+Organ
 
 814.501
 
-Verordnung
-
-Nuklid
+95
 
 Te-125m
 Te-127m
@@ -17363,109 +17307,81 @@ U-238
 Np-237
 Np-239
 
-95
+Nuklid
 
-Kleinkind (1a)
+Verordnung
 
-Kind (10a)
-
-Erwachsene
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-1.3E-08
-4.1E-08
-4.4E-08
-2.0E-08
-4.8E-08
-5.2E-08
-1.8E-07
-1.8E-07
-4.9E-08
-1.0E-08
-2.6E-08
-1.5E-08
-2.1E-08
-3.2E-08
-2.0E-08
-8.1E-09
-6.6E-08
+6.3E-09
+1.8E-08
+2.4E-08
 1.4E-08
-8.4E-06
-1.5E-08
-2.6E-05
-2.7E-06
-4.7E-06
-3.0E-07
-3.7E-06
-4.1E-06
-4.6E-06
-1.3E-05
-3.7E-07
-3.5E-07
-3.4E-07
-2.0E-06
+3.0E-08
+5.7E-08
+2.2E-07
+1.8E-07
+4.4E-08
 8.9E-09
+1.6E-08
+9.5E-09
+1.2E-08
+1.8E-08
+1.3E-08
+5.1E-09
+3.9E-08
+8.7E-09
+3.6E-06
+9.7E-09
+8.8E-06
+6.6E-07
+9.6E-07
+7.0E-08
+3.7E-07
+4.1E-07
+4.5E-07
+1.3E-06
+1.3E-07
+1.3E-07
+1.2E-07
+2.1E-07
+5.7E-09
 
-8.8E-08
+9.0E-08
 1.4E-07
-1.7E-07
+1.1E-07
 1.5E-07
-3.0E-07
-1.2E-06
+3.2E-07
+1.1E-06
 4.3E-06
 3.6E-06
 8.6E-07
 1.7E-07
-2.9E-08
-1.6E-08
-3.1E-08
-1.9E-07
-1.1E-07
-6.3E-08
-4.9E-07
-1.0E-07
+2.4E-08
+1.3E-08
+2.3E-08
+1.2E-07
+8.7E-08
+4.0E-08
+3.1E-07
+7.0E-08
 3.8E-05
-1.1E-07
+7.6E-08
 7.6E-05
 2.3E-05
 2.9E-05
-2.4E-06
+8.0E-07
 8.4E-06
 1.3E-05
 1.3E-05
-1.3E-04
+6.0E-05
 1.8E-06
 1.7E-06
 1.6E-06
-5.1E-06
-6.4E-08
+5.0E-06
+4.4E-08
 
 KH
 KH
-MD
+DD
 SD
 SD
 SD
@@ -17473,16 +17389,16 @@ SD
 SD
 SD
 SD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+DD
+DD
+DD
+DD
+DD
+DD
+DD
+DD
 KH
-MD
+DD
 Mi
 KH
 KH
@@ -17495,7 +17411,7 @@ KH
 KH
 KH
 KH
-MD
+DD
 
 1.9E-09
 5.2E-09
@@ -17521,7 +17437,7 @@ MD
 2.6E-07
 8.0E-07
 2.3E-08
-1.5E-07
+1.4E-07
 2.4E-07
 2.9E-07
 9.2E-07
@@ -17531,43 +17447,60 @@ MD
 1.1E-07
 1.7E-09
 
-2.9E-08
+Kind (10a)
+Organ
+
+eing
+Sv/Bq
+
+hing, Organ
+Sv/Bq
+
+Kleinkind (1a)
+
+eing
+Sv/Bq
+
+3.4E-08
 5.5E-08
-5.0E-08
+3.2E-08
 4.5E-08
-7.1E-08
-6.3E-07
+7.5E-08
+6.2E-07
 3.8E-06
 1.0E-06
-2.3E-07
-4.5E-08
-1.9E-08
-5.6E-09
-1.6E-08
-5.7E-08
+2.0E-07
 3.9E-08
-1.9E-08
-1.5E-07
-3.4E-08
-4.5E-05
-3.6E-08
+1.7E-08
+5.3E-09
+1.3E-08
+3.5E-08
+2.7E-08
+1.2E-08
+9.2E-08
+2.1E-08
+4.4E-05
+2.3E-08
 2.5E-05
 1.1E-05
-4.0E-05
-8.0E-07
+3.9E-05
+3.9E-07
 4.3E-06
 1.1E-05
 1.2E-05
-9.3E-05
+4.6E-05
 1.5E-06
 1.4E-06
 1.4E-06
-4.2E-06
-1.9E-08
+4.1E-06
+1.3E-08
+
+hing, Organ
+Sv/Bq
 
 KH
 KH
-MD
+DD
 SD
 SD
 SD
@@ -17575,16 +17508,16 @@ SD
 SD
 SD
 SD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+DD
+DD
+DD
+DD
+DD
+DD
+DD
+DD
 KH
-MD
+DD
 Mi
 KH
 KH
@@ -17597,7 +17530,9 @@ KH
 KH
 KH
 KH
-MD
+DD
+
+Organ
 
 8.7E-10
 2.3E-09
@@ -17633,43 +17568,51 @@ MD
 1.1E-07
 8.0E-10
 
-1.3E-08
+eing
+Sv/Bq
+
+Erwachsene
+
+2.0E-08
 3.2E-08
-2.3E-08
-1.9E-08
-2.9E-08
-3.1E-07
+1.4E-08
+1.8E-08
+3.1E-08
+3.0E-07
 2.1E-06
 4.3E-07
-8.3E-08
+8.2E-08
 1.6E-08
-2.3E-08
-3.7E-09
-1.7E-08
-2.9E-08
-1.7E-08
-8.7E-09
-6.7E-08
+2.1E-08
+3.4E-09
 1.5E-08
+1.7E-08
+1.3E-08
+5.5E-09
+4.2E-08
+9.3E-09
 2.3E-05
-1.5E-08
+1.0E-08
 1.3E-05
-1.8E-06
-1.3E-05
-3.5E-07
+1.7E-06
+1.2E-05
+8.8E-08
 2.5E-06
 1.2E-05
 1.2E-05
-7.2E-05
-7.9E-07
+3.6E-05
+7.8E-07
 7.4E-07
 7.1E-07
-5.5E-06
-8.7E-09
+5.4E-06
+6.0E-09
+
+hing, Organ
+Sv/Bq
 
 KH
 KH
-MD
+DD
 SD
 SD
 SD
@@ -17677,16 +17620,16 @@ SD
 SD
 SD
 SD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
-MD
+DD
+DD
+DD
+DD
+DD
+DD
+DD
+DD
 KH
-MD
+DD
 Ni
 KH
 KH
@@ -17699,13 +17642,19 @@ KH
 KH
 KH
 KH
-MD
+DD
+
+Organ
 
 814.501
 
-Strahlenschutz
+96
 
-Nuklid
+[2]
+
+hing, Organ:
+
+eing:
 
 Pu-238
 Pu-239
@@ -17714,56 +17663,24 @@ Pu-241
 Am-241
 Cm-242
 Cm-244
-eing:
-hing, Organ:
 
-96
+Nuklid
 
-Kleinkind (1a)
+4.0E-07
+4.2E-07
+4.2E-07
+5.7E-09
+3.7E-07
+7.6E-08
+2.9E-07
 
-Kind (10a)
-
-Erwachsene
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-eing
-Sv/Bq
-
-hing, Organ
-Sv/Bq
-
-Organ
-
-4.0E-06
-4.2E-06
-4.2E-06
-5.6E-08
-3.7E-06
-5.9E-07
-2.9E-06
-
-7.0E-06
-7.7E-06
-7.7E-06
-1.3E-07
-8.5E-06
-2.5E-06
-2.5E-05
+6.9E-06
+7.6E-06
+7.6E-06
+1.2E-07
+8.3E-06
+9.7E-07
+5.8E-06
 
 KH
 KH
@@ -17781,13 +17698,30 @@ KH
 2.4E-08
 1.4E-07
 
-6.1E-06
-6.9E-06
-6.9E-06
+Kind (10a)
+Organ
+
+eing
+Sv/Bq
+
+hing, Organ
+Sv/Bq
+
+Kleinkind (1a)
+
+eing
+Sv/Bq
+
+5.9E-06
+6.8E-06
+6.8E-06
 1.4E-07
-7.5E-06
-8.9E-07
-1.2E-05
+7.3E-06
+3.5E-07
+3.9E-06
+
+hing, Organ
+Sv/Bq
 
 KH
 KH
@@ -17796,6 +17730,8 @@ KH
 KH
 KH
 KH
+
+Organ
 
 2.3E-07
 2.5E-07
@@ -17805,13 +17741,21 @@ KH
 1.2E-08
 1.2E-07
 
-7.5E-06
-8.4E-06
-8.4E-06
-1.7E-07
-9.2E-06
-4.5E-07
-9.8E-06
+eing
+Sv/Bq
+
+Erwachsene
+
+7.4E-06
+8.2E-06
+8.2E-06
+1.6E-07
+9.0E-06
+1.9E-07
+4.9E-06
+
+hing, Organ
+Sv/Bq
 
 KH
 KH
@@ -17821,17 +17765,25 @@ KH
 KH
 KH
 
-Effektive Folgedosis; Integrationszeit: 50 Jahre für Erwachsene; 70 Jahre für Kinder
-Dosisfaktoren aus Richtlinie 96/29/Euratom vom 13. Mai 1996, Tabelle A, Spalten h(Alter < =1a), h(Alter 7–12a) und h(Alter > 17a)
-Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, SD: Schilddrüse, KH: Knochenhaut, MD: Magen-Darm-Trakt, Ut: Uterus,
-Ni: Nieren, NN: Nebennieren, Mi: Milz, Le: Leber)
-Dosisfaktoren aus ICRP-Publication 56, 67 und 69, Spalten «1 Year», «10 Years» und «Adult»
+Organ
+
+814.501
+
+Effektive Folgedosis; Integrationszeit: 50 Jahre für Erwachsene, 70 Jahre für Kinder
+Dosisfaktoren aus ICRP-CD-ROM (AMAD = 1µm)
+Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, Go: Gonaden, KM: Knochenmark (rot), DD: Dickdarm, Lu: Lunge, Ma: Magen, Bl: Blase,
+Br: Brust, Le: Leber, SR: Speiseröhre, SD: Schilddrüse, Ha: Haut, KH: Knochenhaut, Übrige(ET: Extrathorakale Atemwege, Ut: Uterus Ni: Niere,
+Mi: Milz, ...)
+Dosisfaktoren aus ICRP-CD-ROM (AMAD = 1µm)
+Organisch gebundenes Tritium
+
+Strahlenschutz
 
 814.501
 
 Verordnung
 
-Anhang 5 61
+Anhang 565
 (Art. 1 Abs. 2, 42 und 44)
 
 Methode für die Ermittlung der Strahlendosis
@@ -17844,7 +17796,7 @@ die Personen-Tiefendosis Hp(10) mit der Kurzbezeichnung Hp;
 
 a.
 
-b. die Personen-Oberflächendosis H p(0,07) mit der Kurzbezeichnung H s.
+b. die Personen-Oberflächendosis Hp(0,07) mit der Kurzbezeichnung Hs.
 Die operationellen Grössen für die Ortsdosimetrie sind
 a.
 
@@ -17852,14 +17804,14 @@ die Umgebungs-Äquivalentdosis H*(10);
 
 b.
 
-die Richtungs-Äquivalentdosis H'(0,07).
+die Richtungs-Äquivalentdosis H’(0,07).
 
 Die operationelle Grösse für die interne Bestrahlung ist die mit Standardmodellen
 und den Dosisfaktoren nach den Anhängen 3 und 4 berechnete effektive Folgedosis
 E50.
 3. Personendosen unterhalb der entsprechenden Dosisgrenzwerte
 Die Äquivalentdosis für ein Organ wird bei externer Bestrahlung der Personen-Tiefendosis Hp(10), beziehungsweise der Umgebungs-Äquivalentdosis H*(10) gleichgesetzt für alle Gewebe und Organe mit Ausnahme der Haut.
-Die Äquivalentdosis für die Haut wird bei externer Bestrahlung der Personen-Oberflächendosis Hp(0,07), resp. der Richtungs-Äquivalentdosis H'(0,07). gleichgesetzt.
+Die Äquivalentdosis für die Haut wird bei externer Bestrahlung der Personen-Oberflächendosis Hp(0,07), resp. der Richtungs-Äquivalentdosis H’(0,07). gleichgesetzt.
 Die effektive Dosis wird gleichgesetzt der Summe aus
 a.
 
@@ -17870,11 +17822,10 @@ b.
 der effektiven Folgedosis E50.
 
 4. Personendosen oberhalb der entsprechenden Dosisgrenzwerte
-Liegen die nach Ziffer 3 ermittelten Dosiswerte über den entsprechenden Grenzwerten, so sind von einem Sachverständigen in Zusammenarbeit mit der Aufsichtsbehörde die effektive Dosis oder die Organdosen für die betroffene Person mit
-Berechnungsmethoden und Dosisfaktoren nach dem Stand von Wissenschaft und
+Liegen die nach Ziffer 3 ermittelten Dosiswerte über den entsprechenden Grenzwerten, so sind von einem Sachverständigen in Zusammenarbeit mit der Aufsichtsbehörde die effektive Dosis oder die Organdosen für die betroffene Person mit Berechnungsmethoden und Dosisfaktoren nach dem Stand von Wissenschaft und
 Technik individuell zu ermitteln. Der so ermittelte Wert ist entscheidend, ob tatsächlich ein Dosisgrenzwert überschritten ist.
 
-61
+65
 
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
@@ -17897,14 +17848,14 @@ Strahlung;
 
 b.
 
-die Grösse H'(0,07) (Richtungs-Äquivalentdosis) bei Strahlung geringer
+die Grösse H’(0,07) (Richtungs-Äquivalentdosis) bei Strahlung geringer
 Eindringtiefe.
 
 814.501
 
 Verordnung
 
-Anhang 6 62
+Anhang 666
 (Art. 30 und 58)
 
 Kennzeichnung von kontrollierten Zonen
@@ -17971,7 +17922,7 @@ Gefahrenzeichen:
 
 Verhältnis der Radien: 1:1, 5:5
 
-62
+66
 
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 107).
