@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/19"
 title: "Ordinanza del 7 dicembre 1998 concernente il mercato del bestiame da macello e della carne (Ordinanza sul bestiame da macello, OBM)"
 short: "OBM"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/19/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-19-20000301-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/19/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-19-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ da macello e della carne
 916.341
 
 (Ordinanza sul bestiame da macello, OBM)
-del 7 dicembre 1998 (Stato 22 febbraio 2000)
+del 7 dicembre 1998 (Stato 13 febbraio 2001)
 
 Il Consiglio federale svizzero,
-visti gli articoli 21 capoverso 2, 23 capoverso 1, 48 capoversi 2 e 4, 49, 51 capoversi
-1 e 3 e 177 della legge sull’agricoltura 1,
+visti gli articoli 21 capoverso 2, 23 capoverso 1, 48 capoversi 2 e 4, 49, 51
+capoversi 1 e 3 e 177 della legge sull’agricoltura1,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -56,11 +56,10 @@ ispezionate di animali indigeni che, al momento della macellazione, erano di pro
 si intendono i lombi interi o, in uguale quantità, tagliati a filetti, girelli e controfiletti.2
 
 RU 1999 111
-RS 910.1
-Introdotto dal n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000 401).
-
 1
+RS 910.1
 2
+Introdotto dal n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000 401).
 
 1
 
@@ -137,7 +136,7 @@ loro applicazione e il loro controllo.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
 401).
 
 Bestiame da macello
@@ -153,13 +152,11 @@ Designazione dei mercati pubblici e dei macelli nonché
 sorveglianza dell’andamento del mercato
 
 1 L’organizzazione incaricata di cui all’articolo 34 capoverso 1 lettera b designa e
-
 organizza, d’intesa con i Cantoni e le organizzazioni contadine, i mercati pubblici
-cui assegnare animali delle specie bovina e ovina (pecore da macello, agnelli da macello e agnelli magri) al fine di sgravare il mercato.
-2 Designa, d’intesa con i partner di mercato, i macelli cui assegnare animali delle
-
-specie bovina, suina, equina (cavalli da macello e puledri) nonché capretti al fine di
-sgravare il mercato.
+cui possono essere assegnati animali della specie bovina e ovina (pecore da macello,
+agnelli da macello e agnelli magri) al fine di sgravare il mercato.4
+2 Designa, d’intesa con i partner di mercato, i macelli cui possono essere assegnati
+animali della specie bovina, suina, equina (cavalli da macello e puledri) nonché capretti al fine di sgravare il mercato.5
 3 Sorveglia costantemente l’andamento del mercato nei mercati pubblici e nei macelli.
 
 Art. 8
@@ -187,13 +184,16 @@ azioni di vendita a prezzo ridotto.
 
 2 Dopo aver sentito le cerchie interessate decide il momento, il tipo e la portata dei
 
-provvedimenti tesi a sgravare il mercato nonché l’importo dei contributi per le
-azioni d’immagazzinamento e di vendita a prezzo ridotto.
+provvedimenti tesi a sgravare il mercato nonché l’importo dei contributi per le azioni d’immagazzinamento e di vendita a prezzo ridotto.
 Art. 9
 
 Sgombero del mercato
 
 L’organizzazione incaricata conformemente all’articolo 34 capoverso 1 lettera c assegna:
+
+4
+5
+
 a.
 
 in caso di sgombero del mercato nei macelli, gli animali da macello non venduti, sulla base del peso morto conformemente alle percentuali stabilite secondo l’articolo 10 capoversi 1 e 3, ai prezzi usuali di mercato da essa rilevati;
@@ -204,21 +204,24 @@ in caso di sgombero del mercato sui mercati pubblici sorvegliati, gli animali
 non venduti liberamente, sulla base delle percentuali stabilite conformemente
 all’articolo 10 capoverso 2, ai prezzi usuali di mercato da essa rilevati.
 
-Art. 10
-
-Quote di sgombero del mercato
-
-1 In caso di sgombero del mercato nei macelli, i titolari di quote del contingente do-
-
-ganale di cui all’articolo 19 capoverso 1 lettera a numeri 1 e 3 soggiacciono all’ob-
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001
+314).
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001
+314).
 
 3
 
 916.341
 
+Art. 10
+
 Agricoltura
 
-bligo di ritiro conformemente alla loro quota per il 95 per cento degli animali da
+Quote di sgombero del mercato
+
+1 In caso di sgombero del mercato nei macelli, i titolari di quote del contingente do-
+
+ganale di cui all’articolo 19 capoverso 1 lettera a numeri 1 e 3 soggiacciono all’obbligo di ritiro conformemente alla loro quota per il 95 per cento degli animali da
 macello non venduti.
 2 I titolari di quote del contingente doganale di cui all’articolo 19 capoverso 1 lettera a
 numero 2 e lettera c numero 2 soggiacciono all’obbligo di ritiro conformemente alla
@@ -228,8 +231,8 @@ assoggettati all’obbligo di ritiro conformemente alla loro quota per il 90 per
 pecore da macello e agnelli da macello non venduti sui mercati pubblici sorvegliati.
 3 In caso di sgombero del mercato nei macelli, i titolari di quote del contingente doganale di cui all’articolo 19 capoverso 1 lettera d soggiacciono all’obbligo di ritiro, conformemente alla loro quota, per il 100 per cento degli animali da macello non venduti.
 4 Le quote di sgombero del mercato sono assegnate in percentuali ai titolari di quote
-
 del contingente doganale contemporaneamente all’assegnazione delle quote del contingente doganale.
+
 Art. 11
 
 Deposito di una garanzia per lo sgombero del mercato
@@ -238,9 +241,8 @@ Deposito di una garanzia per lo sgombero del mercato
 
 macelli, l’organizzazione incaricata può obbligare i titolari di quote del contingente
 doganale a depositare una garanzia a favore del fondo per la carne, qualora sussistano dubbi sulla loro solvibilità.
-2 L’importo della garanzia è determinato sulla base dell’entità della quota del con-
+2 L’importo della garanzia è determinato sulla base dell’entità della quota del contingente doganale e non può superare i 300 000 franchi.
 
-tingente doganale e non può superare i 300 000 franchi.
 Art. 12
 
 Azioni di immagazzinamento e di vendita a prezzo ridotto
@@ -250,24 +252,21 @@ Azioni di immagazzinamento e di vendita a prezzo ridotto
 animali delle specie bovina e suina è finanziato mediante contributi prelevati dal
 fondo per la carne.
 2 In caso di azioni di vendita a prezzo ridotto, le cosce di bestiame grosso da macello
-
 per la produzione di carne secca o le cosce di maiale per la produzione di prosciutto
 crudo e la carne da banco per la lavorazione possono essere vendute a prezzo ridotto
 mediante contributi prelevati dal fondo per la carne.
-3 I contributi di immagazzinamento sono determinati sulla base della perdita di qua-
-
-lità e di peso nonché dei costi di immagazzinamento e non possono superare di oltre
+3 I contributi di immagazzinamento sono determinati sulla base della perdita di qualità e di peso nonché dei costi di immagazzinamento e non possono superare di oltre
 un terzo il valore di mercato rappresentato dal prodotto agricolo al momento dell’immagazzinamento.
 4 L’organizzazione incaricata allestisce i documenti contabili dell’Ufficio federale e
-
 glieli trasmette.
-5 L’Ufficio federale versa i contributi ai beneficiari.
 
 4
 
 Bestiame da macello
 
 916.341
+
+5 L’Ufficio federale versa i contributi ai beneficiari.
 
 Capitolo 4: Fondo per la carne
 Art. 13
@@ -346,20 +345,19 @@ pâté, granulato di carne per la fabbricazione di minestre nonché frattaglie
 alimentari di animali delle specie bovina, suina, equina, ovina e caprina per
 l’industria di conserve di alimenti per animali e per la fabbricazione di gelatina.
 
+5
+
+916.341
+
 Art. 15
+
+Agricoltura
 
 Contingente doganale n. 6 “carne bianca”
 
 1 Il contingente doganale n. 6 “carne bianca” (prodotto sulla base di foraggio con-
 
 centrato) è suddiviso nei seguenti contingenti doganali parziali (CP):
-
-5
-
-916.341
-
-Agricoltura
-
 a.
 
 CP n. 6.1: prosciutto crudo essiccato all’aria;
@@ -376,9 +374,8 @@ d.
 
 CP n. 6.4: altro.
 
-2 Il contingente doganale “altro” è suddiviso nelle seguenti categorie di carne e pro-
+2 Il contingente doganale “altro” è suddiviso nelle seguenti categorie di carne e prodotti carnei:
 
-dotti carnei:
 a.
 
 carne di maiale in mezzene;
@@ -441,17 +438,15 @@ f.
 acquisti sui mercati pubblici sorvegliati: 100 acquisti liberi della relativa
 specie;
 
-g.
-
-lombi: 1 tonnellata di acquisti liberi di lombi disossati o con ossi.
-
 Bestiame da macello
 
+g.
 Art. 19
 
 916.341
 
-Ripartizione in funzione del tipo di prestazione all’interno del Pa ese
+lombi: 1 tonnellata di acquisti liberi di lombi disossati o con ossi.
+Ripartizione in funzione del tipo di prestazione all’interno del Paese
 
 1 Le quote del contingente doganale delle singole categorie di carne sono assegnate
 
@@ -464,8 +459,7 @@ animali indigeni della specie bovina nel periodo di calcolo,
 calcolo,
 3. per il 5 per cento secondo il quantitativo degli acquisti di lombi disossati o con ossi di animali indigeni della specie bovina nei macelli nel
 periodo di calcolo;
-b.4 per i muscoli di manzo preparati: secondo il quantitativo di muscoli di
-manzo di animali indigeni, preparati e salati nel periodo di calcolo;
+b.6 per i muscoli di manzo preparati: secondo il quantitativo di muscoli di manzo di animali indigeni, preparati e salati nel periodo di calcolo;
 c. per la carne e le frattaglie di animali della specie ovina:
 1. per il 90 per cento secondo il numero di macellazioni ispezionate di
 animali indigeni della specie ovina nel periodo di calcolo,
@@ -477,34 +471,37 @@ carne di maiali in mezzene: secondo il numero delle macellazioni ispezionate di 
 
 terno del Paese solo dal proprietario dell’animale al momento della macellazione. Il
 richiedente comunica all’organizzazione incaricata il numero delle macellazioni
-nonché i relativi pesi morti. Questi devono essere confermati dall’ispettore delle
-carni.
-3 Gli acquisti liberi possono
-
-essere fatti valere quale prestazione all’interno del
-Paese solo dall’acquirente diretto. Solo il primo acquisto libero sui mercati pubblici
+nonché i relativi pesi morti. Il numero delle macellazioni è confermato dall’ispettore
+delle carni, i pesi morti dal macello o da una persona designata dal Cantone o dal
+Comune.7
+3 Gli acquisti liberi possono essere fatti valere quale prestazione all’interno del Paese solo dall’acquirente diretto. Solo il primo acquisto libero sui mercati pubblici
 sorvegliati vale come prestazione all’interno del Paese.
 4 I muscoli di manzo preparati e salati possono essere fatti valere quale prestazione
 
 all’interno del Paese solo dal proprietario dei muscoli di manzo preparati al momento della salatura. Possono essere fatti valere come muscoli di manzo preparati e
 salati soltanto le anche, le sotto-fese e i magatelli (pesci) preparati interi. Le salature
+
+6
+7
+
+Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
+401).
+Nuovo testo del terzo per. giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar.
+2001 (RU 2001 314).
+
+7
+
+916.341
+
+Agricoltura
+
 sono notificate settimanalmente all’organizzazione incaricata, al più tardi il lunedì
 della settimana seguente la salatura.
 5 Il quantitativo di acquisti di lombi di cui al capoverso 1 lettera a numero 3 può es-
 
 sere fatto valere quale prestazione all’interno del Paese soltanto dall’acquirente diretto. Solo il primo acquisto nei macelli indigeni vale come prestazione all’interno
 del Paese.
-4
-
-Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
-401).
-
-7
-
-916.341
 Art. 20
-
-Agricoltura
 
 Domanda di quote del contingente doganale
 
@@ -512,27 +509,20 @@ Domanda di quote del contingente doganale
 
 agosto precedente l’inizio del periodo di contingentamento all’organizzazione incaricata, di cui all’articolo 34 capoverso 1 lettera d, utilizzando il formulario previsto a
 tal fine o il supporto dati autorizzato dall’Ufficio federale.
-2 L’organizzazione incaricata trasmette all’Ufficio federale i dati necessari per il cal-
+2 L’organizzazione incaricata trasmette all’Ufficio federale i dati necessari per il calcolo e l’assegnazione delle quote del contingente doganale.
 
-colo e l’assegnazione delle quote del contingente doganale.
 Art. 21
 
 Ripartizione dei contingenti doganali parziali fra le categorie
-di carne e di prodotti carnei nonché liberazione delle import azioni
+di carne e di prodotti carnei nonché liberazione delle importazioni
 
-1 L’Ufficio federale, dopo aver sentito le cerchie interessate e tenendo conto della
-
-situazione del mercato, determina periodicamente mediante decisione i quantitativi
-delle categorie di carne e di prodotti carnei o dei pezzi di carne in esse contenuti da
-importare.
+1 L’Ufficio federale, dopo aver sentito le cerchie interessate, rappresentate dalle organizzazioni incaricate dei compiti di cui all’articolo 34, e tenendo conto della situazione del mercato, determina periodicamente mediante decisione i quantitativi
+delle categorie di carne e di prodotti carnei o dei pezzi di carne in esse contenute da
+importare. 8
 2 L’Ufficio federale determina il periodo in cui i prodotti agricoli possono essere
-
 importati dai titolari di un contingente doganale conformemente all’articolo 16 rispettivamente 19 capoverso 1. Il periodo si estende al massimo a tre mesi, ad eccezione delle importazioni di carne di animali delle specie ovina, caprina e equina.
 Tale durata può eccezionalmente essere adeguatamente prolungata mediante richiesta motivata inoltrata all’Ufficio federale prima della scadenza del termine.
-3 Non appena il quantitativo assegnato è importato, ma al più tardi un mese dopo la
-
-scadenza della durata della possibilità d’importare, tutte le copie dei rispettivi sdoganamenti o una ricapitolazione degli sdoganamenti devono essere inoltrate
-all’Ufficio federale.
+3 ... 9
 
 Sezione 3:
 Assegnazione delle quote del contingente doganale per la carne
@@ -544,27 +534,28 @@ Assegnazione in funzione della prestazione all’interno del Paese
 1 Le quote del contingente doganale per la carne di pollame sono assegnate in fun-
 
 zione della prestazione all’interno del Paese.
-2 La prestazione all’interno del Paese è costituita dagli acquisti regolari, controllati e
 
-diretti di carne di pollame indigena (di seguito acquisti), in quantitativi di peso
-morto, effettuati nei macelli indigeni, comprese le frattaglie e esclusi i polli da lessare.
-3 ...5
-4 Su richiesta dell’Ufficio federale, i macelli devono documentare il prodotto della
-macellazione sulla base del peso degli animali entrati vivi.
-5 Sono considerati acquisti regolari gli acquisti effettuati almeno mensilmente.
-5
+8
+9
 
 8
 
-Abrogato dal n. I dell’O del 12 gen. 2000 (RU 2000 401).
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001
+314).
+Abrogato dal n. I dell’O del 10 gen. 2001 (RU 2001 314).
 
 Bestiame da macello
 
 916.341
 
-6 Entro il 10 di ogni mese, gli importatori devono fornire all’Ufficio federale la
-
-prova della prestazione all’interno del Paese del mese precedente.
+2 La prestazione all’interno del Paese è costituita dagli acquisti regolari, controllati e
+diretti di carne di pollame indigena (di seguito acquisti), in quantitativi di peso
+morto, effettuati nei macelli indigeni, comprese le frattaglie e esclusi i polli da lessare.
+3 ...10
+4 Su richiesta dell’Ufficio federale, i macelli devono documentare il prodotto della
+macellazione sulla base del peso degli animali entrati vivi.
+5 Sono considerati acquisti regolari gli acquisti effettuati almeno mensilmente.
+6 Entro il 10 di ogni mese, gli importatori devono fornire all’Ufficio federale la prova della prestazione all’interno del Paese del mese precedente.
 7 Le persone che desiderano utilizzare per la prima volta quote del contingente do-
 
 ganale devono fornire anticipatamente la prestazione all’interno del Paese durante
@@ -580,7 +571,6 @@ contingentamento. Gli acquisti supplementari di merce indigena, che superano la
 proporzione, non possono essere computati quale prestazione all’interno del Paese
 per il successivo periodo di contingentamento.
 2 Il Dipartimento federale dell’economia fissa annualmente la proporzione tra gli
-
 acquisti di carne di pollame indigena e la carne di pollame importata. A tal fine si
 basa sul periodo di riferimento fra il 15° e il 4° mese precedenti il periodo di contingentamento in questione.
 3 La carne di pollame sezionata e le preparazioni a base di carne di pollame sono
@@ -604,16 +594,9 @@ Svizzera.
 2 La tassa ammonta a franchi 3,15 per chilogrammo netto ed è devoluta alla Cassa
 
 generale della Confederazione.
+10
 
-Sezione 4:
-Assegnazione delle quote del contingente doganale per la carne kasher e
-per la carne halal
-Art. 26
-
-Condizioni particolari per l’assegnazione di quote
-del contingente doganale
-
-Ha diritto a quote del contingente doganale per la carne halal e per la carne kasher chi:
+Abrogato dal n. I dell’O del 12 gen. 2000 (RU 2000 401).
 
 9
 
@@ -621,14 +604,24 @@ Ha diritto a quote del contingente doganale per la carne halal e per la carne ka
 
 Agricoltura
 
+Sezione 4:
+Assegnazione delle quote del contingente doganale per la carne kasher e
+per la carne halal
+Art. 2611
+
+Condizioni particolari per l’assegnazione di quote del contingente
+
+Ha diritto a quote del contingente per la carne halal e per la carne kascher chi:
 a.
 
 si impegna a consegnare i prodotti agricoli da importare esclusivamente ai
-punti di vendita riconosciuti dall’Ufficio federale; e
+punti di vendita riconosciuti dall’Ufficio federale e prova, mediante le ordinazioni dei punti di vendita riconosciuti, che la merce risponde a un bisogno; o
 
 b.
 
-ne prova il bisogno, mediante le ordinazioni dei punti di vendita riconosciuti.
+si impegna a commercializzare la merce importata esclusivamente nei suoi
+punti di vendita riconosciuti e prova, nel mese successivo al periodo fissato
+per le importazioni, che la quantità che gli è stata assegnata risponde a un bisogno.
 
 Art. 27
 
@@ -638,25 +631,34 @@ Assegnazione delle quote del contingente doganale
 
 carne kasher di animali delle specie bovina e ovina sono assegnate conformemente
 all’ordine di deposito delle domande di permesso presso l’Ufficio federale.
-2 Il giorno in cui sono esauriti i contingenti doganali parziali, il quantitativo rima-
+2 Il giorno in cui sono esauriti i contingenti doganali parziali, il quantitativo rimanente è assegnato proporzionalmente alle domande depositate entro tale data.
 
-nente è assegnato proporzionalmente alle domande depositate entro tale data.
 Art. 28
 
 Riconoscimento dei punti di vendita
 
 L’Ufficio federale riconosce un punto di vendita se questi vende unicamente carne
 di animali abbattuti secondo prescrizioni rituali e insaccati a base di tale carne.
-Art. 29
+Art. 2912
 
 Termine d’importazione
 
-1 Le quote del contingente doganale assegnate devono essere importate e fatte per-
+Le quote del contingente doganale assegnate devono essere importate e fatte pervenire ai punti di vendita riconosciuti o commercializzate dai punti di vendita degli
+aventi diritto entro tre mesi dall’assegnazione.
 
-venire ai punti di vendita riconosciuti entro tre mesi dall’assegnazione.
-2 Non appena il quantitativo assegnato è importato, ma al più tardi un mese dopo la
+11
+12
 
-scadenza della durata della possibilità d’importare, tutte le copie dei rispettivi sdoganamenti o una ricapitolazione degli sdoganamenti devono essere inoltrate all’Ufficio federale.
+10
+
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001
+314).
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001
+314).
+
+Bestiame da macello
+
+916.341
 
 Sezione 5:
 Assegnazione delle quote del contingente doganale per la carne
@@ -667,9 +669,6 @@ Art. 30
 Contingenti doganali parziali
 
 Sono messi all’asta i seguenti contingenti doganali parziali:
-
-10
-
 a.
 
 carne secca essiccata all’aria (carne secca/bresaola);
@@ -690,11 +689,7 @@ e.
 
 insaccati.
 
-Bestiame da macello
-
 Art. 31
-
-916.341
 
 Quantitativo minimo e quota massima del contingente doganale
 
@@ -720,16 +715,25 @@ Sezione 6: Rinuncia alla ripartizione di contingenti doganali parziali
 Art. 33
 1 La ripartizione dei pâtés e dei granulati di carne per la fabbricazione industriale di
 
-minestre e salse istantanee (ex 1602.2071, ex 1602.4910, ex 1602.5091, ex
-1602.9011, ex 0210.1991, ex 0210.2010, ex 0210.9011 e ex 0210.9012), della carne
-e delle frattaglie commestibili, della farina e della polvere essiccata e commestibile
-di carne o frattaglie di pollame (ex 0210.9031/9089) e degli alimenti dietetici e per
-bambini (ex 1602.3110/3990) dei contingenti doganali parziali n. 5.7 e 6.4 non è
-disciplinata.
-2 La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per
+minestre e salse istantanee (ex 1602.2071, ex 1602.4191, ex 1602.4210, ex 1602.4910,
+ex 1602.5091, ex 1602.9011, ex 0210.1991, ex 0210.2010, ex 0210.9011 e ex
+0210.9012), della carne e delle frattaglie commestibili, della farina e della polvere essiccata e commestibile di carne e frattaglie di pollame (ex 0210.9031/9089) e degli alimenti dietetici e per bambini (ex 1602.3110/3990) dei contingenti doganali parziali n.
+5.7 e 6.4 non è disciplinata. 13
 
+13
+
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001
+314).
+
+11
+
+916.341
+
+Agricoltura
+
+2 La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per
 animali e per la fabbricazione di gelatine (ex 0206.3091, 0206.4191 e 0206.4991)
-del contingente doganale parziale n. 5.7 non è disciplinata. Le importazioni sottostanno alle disposizioni reversali di cui all’articolo 18 della legge sulle dogane 6.
+del contingente doganale parziale n. 5.7 non è disciplinata. Le importazioni sottostanno alle disposizioni reversali di cui all’articolo 18 della legge sulle dogane14.
 
 Capitolo 6: Delega di compiti
 Art. 34
@@ -742,7 +746,8 @@ a.
 
 b.
 c.
-6
+
+d.
 
 la classificazione della qualità degli animali macellati delle specie bovina,
 suina, equina, ovina e caprina nonché degli animali vivi delle specie bovina
@@ -750,20 +755,7 @@ e ovina sui mercati pubblici sorvegliati;
 la sorveglianza dei mercati pubblici per animali vivi delle specie bovina e
 ovina nonché dell’andamento del mercato nei macelli;
 l’esecuzione di provvedimenti tesi a sgravare il mercato che prevedono:
-
-RS 631.0
-
-11
-
-916.341
-
-Agricoltura
-
-1.
-
-d.
-
-lo sgombero del mercato sui mercati pubblici sorvegliati per animali
+1. lo sgombero del mercato sui mercati pubblici sorvegliati per animali
 delle specie bovina e ovina,
 2. lo sgombero del mercato nei macelli per animali delle specie bovina,
 suina e equina nonché per i capretti,
@@ -790,6 +782,17 @@ condizioni e la rimunerazione delle prestazioni pretese.
 3 I mandatari sono indipendenti, dal profilo giuridico, organizzativo e finanziario,
 dalle singole organizzazioni e imprese del settore della carne.
 4 I mandatari sottostanno alla sorveglianza dell’Ufficio federale.
+
+14
+
+12
+
+RS 631.0
+
+Bestiame da macello
+
+916.341
+
 5 Il Controllo federale delle finanze esamina annualmente se le organizzazioni inca-
 
 ricate adempiono i loro compiti in modo economico.
@@ -798,7 +801,7 @@ Art. 36
 Aggiudicazione dei mandati di prestazioni
 
 Le aggiudicazioni devono avvenire nell’ambito di una procedura libera. Sono rette
-dal capitolo 3 dell’ordinanza dell’11 dicembre 1995 7 sugli acquisti pubblici.
+dal capitolo 3 dell’ordinanza dell’11 dicembre 199515 sugli acquisti pubblici.
 
 Capitolo 7: Disposizioni finali
 Art. 37
@@ -812,17 +815,6 @@ Art. 38
 Fondo per la carne
 
 1 I mezzi dell’attuale fondo di riserva sono trasferiti al fondo per la carne.
-
-7
-
-12
-
-RS 172.056.1
-
-Bestiame da macello
-
-916.341
-
 2 Il Dipartimento federale dell’economia stipula un accordo con la Cooperativa svizzera per l’approvvigionamento con bestiame da macello e con carne (CBC) concernente il trasferimento dal fondo di riserva al fondo per la carne e i rimborsi di prestiti della Confederazione.
 
 Art. 39
@@ -846,10 +838,20 @@ sino al 31 dicembre 2000.
 
 periodo di contingentamento dal 1° luglio 2000 al 30 giugno 2001 sono ridotti proporzionalmente.
 5 Tra il 1° novembre e il 31 dicembre 2000 gli aventi diritto potranno importare,
-
 all’aliquota di dazio del contingente, nella categoria di carne e prodotti carnei denominata «carne di animali della specie ovina», solo la quantità corrispondente alla
+
+15
+
+RS 172.056.1
+
+13
+
+916.341
+
+Agricoltura
+
 media delle loro importazioni effettuate nel corso dei mesi di novembre e dicembre
-degli anni 1997, 1998 e 1999. 8
+degli anni 1997, 1998 e 1999.16
 Art. 40
 
 Disposizioni transitorie per provvedimenti tesi a sgravare il mercato
@@ -867,24 +869,8 @@ Disposizioni transitorie per le operazioni di scambio
 
 1 Fatto salvo il capoverso 2, sino al 31 dicembre 1999 le operazioni di scambio sono
 
-rette dall’ordinanza sul bestiame da macello del 22 marzo 19899. Al momento
-dell’importazione occorre pagare l’ADC conformemente all’allegato 1 dell’ordinanza del 7 dicembre 1998 10 sull’importazione di prodotti agricoli.
-
-8
-9
-10
-
-Introdotto dal n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000 401).
-[RU 1989 588, 1993 901 all. n. 27, 1995 1666 all. 3 n. 3 2050 5641, 1998 1537. RU
-1999 295 art. 3 lett. k]
-RS 916.01
-
-13
-
-916.341
-
-Agricoltura
-
+rette dall’ordinanza sul bestiame da macello del 22 marzo 198917. Al momento
+dell’importazione occorre pagare l’ADC conformemente all’allegato 1 dell’ordinanza del 7 dicembre 199818 sull’importazione di prodotti agricoli.
 2 Le operazioni di scambio per la valorizzazione possono essere autorizzate soltanto
 se la ditta trasforma e essicca, rispettivamente cuoce nella propria azienda il prodotto
 agricolo da esportare, oppure se lo fa lavorare o cuocere a fattura.
@@ -895,7 +881,7 @@ Disposizioni transitorie per la CBC
 
 1 Fatto salvo l’articolo 94 capoverso 1 lettere b, c, g e h dell’ordinanza sul bestiame
 
-da macello del 22 marzo 198911, sino al 31 dicembre 2000 i compiti della CBC sono
+da macello del 22 marzo 198919, sino al 31 dicembre 2000 i compiti della CBC sono
 retti dalla normativa vigente.
 2 La CBC fissa i prezzi di ritiro per il bestiame grosso da macello, i vitelli, le pecore da
 
@@ -910,10 +896,17 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 2 Il capitolo 2 entra in vigore il 1° gennaio 2000.
 
-11
+16
+17
+18
+19
 
 14
 
+Introdotto dal n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000 401).
+[RU 1989 588, 1993 901 all. n. 27, 1995 1666 all. 3 n. 3 2050 5641, 1998 1537. RU
+1999 295 art. 3 lett. k]
+RS 916.01
 [RU 1989 588, 1993 901 all. n. 27, 1995 1666 all. 3 n. 3 2050 5641, 1998 1537. RU
 1999 295 art. 3 lett. k]
 
@@ -979,6 +972,7 @@ salamoia, essiccate o affumicate; farine e polveri commestibili di carni o di fr
 15
 
 916.341
+
 Voce di tariffaa)
 
 Agricoltura
@@ -989,12 +983,9 @@ Designazione della merce
 nelle voci di tariffa 0101-0104 (eccettuate quelle di cinghiale e gli alimenti dietetici
 e per bambini)
 1602.2071, 2079
-Preparazioni e conserve di fegato, contenenti carni o frattaglie di animali di cui nelle voci di tariffa 0101-0104
-(eccettuate quelle di cinghiale e gli alimenti dietetici e per
-bambini)
+Preparazioni e conserve di fegato, contenenti carni o frattaglie di animali di cui nelle voci di tariffa 0101-0104 (eccettuate quelle di cinghiale e gli alimenti dietetici e per bambini)
 1602.4111/4990
-Preparazioni e conserve di animali della specie suina
-(eccettuate quelle di cinghiale)
+Preparazioni e conserve di animali della specie suina (eccettuate quelle di cinghiale)
 1602.5011/5099
 Preparazioni e conserve di animali della specie bovina
 1602.9011, 9019
