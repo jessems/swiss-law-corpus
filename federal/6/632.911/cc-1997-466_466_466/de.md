@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20030401-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,11 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 25. März 2003)
+vom 29. Januar 1997 (Stand am 23. März 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Zollpräferenzenbeschluss vom 9. Oktober 19811,
 verordnet:
-
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -29,47 +28,40 @@ Gegenstand und Geltungsbereich
 1 Für Ursprungserzeugnisse aus Entwicklungsländern nach Anhang 2 gelten die Prä-
 
 ferenz-Zollansätze nach Anhang 1.
-2 Den
+2 Den ärmsten Entwicklungsländern nach Anhang 2 Teil 2 (PMA) werden die in
 
-ärmsten Entwicklungsländern nach Anhang 2 Teil 2 (PMA) werden ab
-1. Januar 2002 die in Anhang 3 aufgeführten Zollpräferenzen gewährt. Sind die in
-Anhang 1 aufgeführten Zollpräferenzen für eine bestimmte Tarifnummer höher als
-die in Anhang 3 aufgeführten, so bleibt für die betreffende Tarifnummer die bisherige Präferenz bestehen.2
-3 Spätestens am 1. April 2004 sind für die PMA zusätzliche Zollreduktionen vorzusehen.3
+Anhang 3 aufgeführten Zollpräferenzen gewährt. Sind die in Anhang 1 aufgeführten
+Zollpräferenzen für eine bestimmte Tarifnummer höher als die in Anhang 3 aufgeführten, so bleibt für die betreffende Tarifnummer die bisherige Präferenz gemäss
+Anhang 1 bestehen.2
+3 ...3
 
 Art. 24
-
-Befristete Gewährung von Zollpräferenzen
-
-Den in Anhang 2 Teil 3 aufgeführten Ländern werden vom 1. April 2001 bis
-31. März 2004 die gleichen Zollpräferenzen wie den in Anhang 2 Teil 2 aufgeführten Ländern gewährt.
-
-AS 1997 466
-1
-SR 632.91
-2
-Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2387).
-3
-Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2387).
-4
-Fassung gemäss Ziff. I der V vom 31. Jan. 2001, in Kraft seit 1. April 2001
-(AS 2001 720).
-
-1
-
-632.911
-
 Art. 3
-
-Zollbehandlung zugunsten der Entwicklungsländer
 
 Zollkontingente
 
 1 Die Einfuhr der folgenden Ursprungserzeugnisse aus Entwicklungsländern ist im
 
 Rahmen der nachstehend aufgeführten Zollkontingente und Bedingungen zollfrei:
+
+AS 1997 466
+1
+SR 632.91
+2
+Eingefügt durch Ziff. I der V vom 27. Juni 2001 (AS 2001 2387). Fassung gemäss Ziff. I
+der V vom 5. März 2004 (AS 2004 1427).
+3
+Eingefügt durch Ziff. I der V vom 27. Juni 2001 (AS 2001 2387). Aufgehoben durch
+Ziff. I der V vom 5. März 2004 (AS 2004 1427).
+4
+Aufgehoben durch Ziff. I der V vom 5. März 2004 (AS 2004 1427).
+
+1
+
+632.911
+
+Zollbehandlung zugunsten der Entwicklungsländer
+
 Zolltarifnummer5
 
 Bezeichnung der Ware
@@ -90,9 +82,10 @@ Roh-Rohrzucker
 1203,1206
 
 Sojabohnen,
-4000
 Erdnüsse, Kopra,
 Sonnenblumensamen
+
+4000
 
 ex 1507,1508,
 1512,1513
@@ -101,21 +94,22 @@ Sojaöl, Erdnussöl,
 Sonnenblumenöl,
 Kokosöl
 
+1000
+
 nur zu Speisezwecken, nicht zur
 Raffination
-nur aus den ärmsten Entwicklungsländern (Anhang 2 Teil 2);
-nur zu Speisezwecken, roh oder
-nach Bearbeitung für den Detailverkauf bestimmt; bei Verarbeitung
-nur zur Herstellung von Öl zu
+nur aus den ärmsten Entwicklungsländern (Anhang 2 Teil 2); nur
+zu Speisezwecken, roh oder nach
+Bearbeitung für den Detailverkauf
+bestimmt; bei Verarbeitung nur zur
+Herstellung von Öl zu
 Speisezwecken in Einzelverkaufspackungen bis 5 Liter
 nur aus den ärmsten Entwicklungsländern (Anhang 2 Teil 2); nur zu
 Speisezwecken in Einzelverkaufspackungen bis 5 Liter
 
-1000
+2 Wenn die Marktverhältnisse es erfordern, kann das Eidgenössische Volkswirt-
 
-2 Wenn die Marktverhältnisse es erfordern,
-
-kann das Eidgenössische Volkswirtschaftsdepartement nach Anhören des Eidgenössischen Finanzdepartementes die
+schaftsdepartement nach Anhören des Eidgenössischen Finanzdepartementes die
 Kontingente für Waren der Zolltarifnummern 1201, 1202, 1203 und 1206 bzw.
 ex 1507, ex 1508, ex 1512 und ex 1513 ändern; die Kontingente dürfen insgesamt
 5000 Tonnen nicht überschreiten.
@@ -130,10 +124,19 @@ eines Zollkontingentsanteils einreichen. Die Zuteilung erfolgt in Form einer Gen
 Einvernehmen mit dem Eidgenössischen Finanzdepartement die Höchstmengen pro
 Importeur fest.
 2 Übersteigen die von den Importeuren beantragten Mengen die Jahresmenge eines
+
 Kontingents, so werden die Gesuche anteilsmässig berücksichtigt.
-3 Ist eine Jahresmenge nicht vollständig beansprucht worden und weist ein Importeur nach, dass er seinen Kontingentsanteil ausgeschöpft hat, so kann er ein weiteres
+3 Ist eine Jahresmenge nicht vollständig beansprucht worden und weist ein Impor-
+
+teur nach, dass er seinen Kontingentsanteil ausgeschöpft hat, so kann er ein weiteres
 Gesuch einreichen. Die zugeteilten Mengen sind bis Jahresende einzuführen.
 4 Restmengen sind nicht auf das folgende Jahr übertragbar.
+
+Art. 5
+
+Einfuhrabfertigung
+
+Für die Einfuhrabfertigung gelten die Verfahrensbestimmungen der Zollgesetzgebung.
 
 5
 6
@@ -146,14 +149,9 @@ Fassung gemäss Ziff. I der V vom 31. Jan. 2001, in Kraft seit 1. April 2001
 
 Zollpräferenzverordnung
 
-Art. 5
+Art. 5a7
 
 632.911
-
-Einfuhrabfertigung
-
-Für die Einfuhrabfertigung gelten die Verfahrensbestimmungen der Zollgesetzgebung.
-Art. 5a7
 
 Delegation der Anrufung der Schutzklausel
 
@@ -167,6 +165,7 @@ Landwirtschaft und die aussenwirtschaftspolitischen Interessen gegeneinander ab.
 die Beurteilung einer Beeinträchtigung der landwirtschaftlichen Interessen
 legen das Bundesamt für Landwirtschaft und das Staatssekretariat für Wirtschaft
 gemeinsam Kriterien fest.
+
 3 Werden die Zollpräferenzen nach Absatz 1 ausgesetzt, so gilt für die Dauer der
 
 Aussetzung in den betreffenden Tariflinien für alle PMA der Zollansatz, der für die
@@ -186,7 +185,8 @@ die Ursprungsregelnverordnung vom 17. April 19969.
 
 welches die in der Ursprungsregelnverordnung vom 17. April 1996 vorgesehene
 Verwaltungszusammenarbeit bei der Kontrolle der Ursprungszeugnisse oder bei der
-Bekämpfung betrügerischer Praktiken nicht gewährt, sämtliche Zollpräferenzen aussetzen.10
+Bekämpfung betrügerischer Praktiken nicht gewährt, sämtliche Zollpräferenzen
+aussetzen.10
 Art. 7
 
 Aufhebung und Änderung bisherigen Rechts
@@ -194,6 +194,8 @@ Aufhebung und Änderung bisherigen Rechts
 1. Die Verordnung vom 26. Mai 198211 über die Präferenz-Zollansätze zugunsten
 der Entwicklungsländer wird aufgehoben.
 2. Die Verordnung vom 18. Oktober 199512 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten wird wie folgt geändert:
+Art. 1 Abs. 2
+...
 
 7
 8
@@ -215,12 +217,9 @@ SR 632.111.723. Die hiernach aufgeführte Änd. ist eingefügt in der genannten 
 3
 
 632.911
+Art. 8
 
 Zollbehandlung zugunsten der Entwicklungsländer
-
-Art. 1 Abs. 2
-...
-Art. 8
 
 Inkrafttreten13
 
@@ -239,7 +238,6 @@ Aufgehoben durch Ziff. I der V vom 31. Jan. 2001 (AS 2001 720).
 Zollpräferenzverordnung
 
 632.911
-
 Anhang 115
 
 15
@@ -247,9 +245,9 @@ Anhang 115
 Dieser in der AS publizierte Anhang und seine Änd. werden in der SR nicht mehr
 wiedergegeben. Die darin enthaltenen Zollansätze kommen auch im Schweizerischen
 Zolltarif vor, der bei der Eidgenössischen Zollverwaltung, 3003 Bern oder beim BBL,
-Vertrieb Publikationen, 3003 Bern bezogen werden kann (siehe AS 1997 469, 1998 1592
-Art. 4, 1999 314 Art. 7 1514 Art. 4 3582 Art. 1, 2001 2091 Anhang Ziff. 12, 2003 529
-Anhang Ziff. 5).
+Vertrieb Publikationen, 3003 Bern bezogen werden kann (siehe AS 1997 469,
+1998 1592 Art. 4, 1999 314 Art. 7 1514 Art. 4 3582 Art. 1, 2001 2091 Anhang Ziff. 12,
+2003 529 Anhang Ziff. 5).
 
 5
 
@@ -262,10 +260,11 @@ Anhang 216
 Teil 1: Liste der Entwicklungsländer und -gebiete,
 denen Zollpräferenzen gewährt werden
 Europa
+Albanien
+Bosnien-Herzegowina
+
 Gibraltar
 Serbien und Montenegro
-
-Malta
 
 GUS-Staaten
 Armenien
@@ -337,8 +336,9 @@ Tansania
 
 Bereinigt gemäss Ziff. I der V vom 28. Sept. 1998 (AS 1998 2679), der V vom
 14. Juni 1999 (AS 1999 1694), der V vom 5. Okt. 1999 (AS 1999 3584), Ziff. II
-der V vom 31. Jan. 2001 (AS 2001 720), Ziff. I der V vom 21. Nov. 2001(AS 2001
-3380) und Ziff. III 2 der V vom 15. Juni 2002, in Kraft seit 1. Mai 2002 (AS 2002 740).
+der V vom 31. Jan. 2001 (AS 2001 720), Ziff. I der V vom 21. Nov. 2001(AS 2001 3380)
+Ziff. III 2 der V vom 15. Juni 2002 (AS 2002 740) und Ziff. II der V vom 5. März 2004,
+in Kraft für die Streichung von Malta seit 1. Mai 2004 (AS 2004 1427).
 
 632.911
 
@@ -489,6 +489,7 @@ Niger
 Rwanda
 Sambia
 Sao Tomé und Principe
+Senegal
 Sierra Leone
 Somalia
 Sudan
@@ -527,11 +528,6 @@ Samoa
 Tuvalu
 Vanuatu
 
-Teil 3: Länder, denen vom 1. April 2001 bis 31. März 2004
-die gleichen Zollpräferenzen wie den ärmsten
-Entwicklungsländern (PMA) gewährt werden
-Albanien
-Bosnien-Herzegowina
 Fussnoten
 a)
 Die Präferenzansätze der Kapitel 50–64 des schweizerischen Zolltarifs18
@@ -573,111 +569,114 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Anhang 319
 (Art. 1 Abs. 2)
 
-Teil 1:
-Zusätzliche Präferenzen für PMA im Agrarbereich
-ab 1. Januar 2002
+Präferenzen für PMA im Agrarbereich ab 1. April 2004
 Produkt
 
-Zolltarifkapitel
-
-Konzession für PMA ab 1.1.2002
+Konzession für PMA ab 1.4.2004
+Kapitel oder
+Nummer des Tarifs20 (im Verhältnis zum Normaltarif)**
 
 lebende Tiere und Waren tierischen
 Ursprungs
 Fleisch und geniessbare Schlachtnebenprodukte
-Fische, Krebstiere, Weichtiere und
-andere wirbellose Wassertiere
+(Fische, Krebstiere, Weichtiere und
+andere wirbellose Wassertiere)
 Milch und Milchprodukte
 
-1
-
-10 % Zollreduktion gegenüber
-Normaltarif
-10 % Zollreduktion gegenüber
-Normaltarif
-zollfrei
-
-4.01 bis 4.06
+01
+02
+03
+0401 bis 0406
 
 Vogeleier
 
-4.07 / 4.08
-
-2
-3
+0407 und 0408
 
 (natürlicher Honig und andere
-4.09 / 4.10
 geniessbare Waren tierischen
 Ursprungs)
-andere Waren tierischen Ursprungs, 5
-anderweit weder genannt noch inbegriffen
-lebende Pflanzen und Schnittblumen 6
+andere Waren tierischen Ursprungs,
+anderweit weder genannt noch
+inbegriffen
+lebende Pflanzen und Schnittblumen
+
+0409 und 0410
+
 Gemüse, Pflanzen, Wurzeln und
 Knollen zu Ernährungszwecken
 
-7
+07
 
 geniessbare Früchte, Schalen von
 Zitrusfrüchten oder Melonen
 
-8
+08
 
 (Kaffee, Tee, Mate, Gewürze)
 Getreide
 
-9
+09
 10
 
 Müllereierzeugnisse, Malz, Stärke,
 Inulin, Kleber von Weizen
-Ölsaaten und ölhaltige Früchte, verschiedene Samen und Früchte,
+Ölsaaten und ölhaltige Früchte,
+verschiedene Samen und Früchte,
 Pflanzen zum Gewerbe- und Heilgebrauch
 (Gummis, Harze und andere
 Pflanzensäfte und -auszüge)
-Flechtstoffe und andere Waren
-pflanzlichen Ursprungs
 
 11
 
 19
+20
 
 10
 
-12
+55 % Zollreduktion gegenüber
+Normaltarif
+55 % Zollreduktion gegenüber
+Normaltarif
+Zollfrei
+65 % Zollreduktion gegenüber
+Normaltarif
+55 % Zollreduktion gegenüber
+Normaltarif
+Zollfrei
 
-30 % Zollreduktion gegenüber
+05
+
+55 % Zollreduktion gegenüber
 Normaltarif
-10 % Zollreduktion gegenüber
+
+06
+
+75 % Zollreduktion gegenüber
 Normaltarif
-zollfrei
-10 % Zollreduktion gegenüber
+75 % Zollreduktion gegenüber
+Normaltarif*; ausser für Futtermittel gemäss Agrareinfuhrverordnung (AEV; SR 916.01),
+Anhang I, Ziff. 13: 55 % Reduktion
+75 % Zollreduktion gegenüber
+Normaltarif*; ausser für Futtermittel gemäss Agrareinfuhrverordnung
+(AEV; SR 916.01),
+Anhang I, Ziff. 13: 55 % Reduktion
+Zollfrei
+55 % Zollreduktion gegenüber
 Normaltarif
-50 % Zollreduktion gegenüber
+55 % Zollreduktion gegenüber
 Normaltarif
-50 % Zollreduktion gegenüber
-Normaltarif*; ausser Futtermittel gemäss blauer Liste: 10 % Reduktion**
-50 % Zollreduktion gegenüber
-Normaltarif*; ausser Futtermittel gemäss blauer Liste: 10 % Reduktion**
-zollfrei
-10 % Zollreduktion gegenüber
+55 % Zollreduktion gegenüber
 Normaltarif
-10 % Zollreduktion gegenüber
-Normaltarif
-10 % Zollreduktion gegenüber
-Normaltarif
+
+12
 
 13
 
-zollfrei
+Zollfrei
 
-14
-
-50 % Zollreduktion gegenüber
-Normaltarif
-
-Eingefügt durch Ziff. II der V vom 27. Juni 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2387).
+Eingefügt durch Ziff. II der V vom 27. Juni 2001 (AS 2001 2387). Fassung gemäss
+Ziff. II der V vom 5. März 2004 (AS 2004 1427).
+SR 632.10
 
 632.911
 
@@ -685,19 +684,16 @@ Zollpräferenzverordnung
 
 Produkt
 
-Zolltarifkapitel
+Kapitel oder
+Konzession für PMA ab 1.4.2004
+Nummer des Tarifs20 (im Verhältnis zum Normaltarif)**
+
+Flechtstoffe und andere Waren
+pflanzlichen Ursprungs
+
+14
 
 tierische Öle und Fette
-
-15.01 bis 15.06, 50 % Zollreduktion gegenüber
-15.16 (–10 10 Normaltarif; ausser Futtermittel gebis –10 99)
-mäss blauer Liste: 10 % Reduktion**
-15.07 bis 15.15, 10 % Zollreduktion gegenüber
-15.16 ( -20 10 Normaltarif
-bis 20 99)
-16.01 und 16.02 10 % Zollreduktion gegenüber
-Normaltarif
-16.03 bis 16.05 zollfrei
 
 pflanzliche Öle und Fette
 Zubereitungen von Fleisch
@@ -705,119 +701,96 @@ Zubereitungen von Fleisch
 wirbellosen Tieren)
 Zucker und Zuckerwaren
 
+75 % Zollreduktion gegenüber
+Normaltarif¸ ausser für Futtermittel
+gemäss Agrareinfuhrverordnung
+(AEV; SR 916.01), Anhang I,
+Ziff. 13: 55 % Reduktion
+1501 bis 1506,
+75 % Zollreduktion gegenüber
+1516.1010/1099 Normaltarif; ausser für Futtermittel
+gemäss Agrareinfuhrverordnung
+(AEV; SR 916.01), Anhang I,
+Ziff. 13: 55 % Reduktion
+1507 bis 1515,
+55 % Zollreduktion gegenüber
+1516.2010/2099 Normaltarif
+1601 und 1602 55 % Zollreduktion gegenüber
+Normaltarif
+1603 bis 1605
+Zollfrei
 17
 
-Kakao und Zubereitungen aus Kakao 18
-Zubereitungen auf der Grundlage von 19
+Kakao und Zubereitungen aus Kakao
+
+18
+
+Zubereitungen auf der Grundlage von
 Getreide, Mehl, Stärke und Milch;
 Backwaren
-Früchte- und Gemüsezubereitungen 20
-verschiedene Nahrungsmittelzuberei- 21
-tungen
+
+19
+
+Früchte- und Gemüsezubereitungen
+
+20
+
+verschiedene Nahrungsmittelzubereitungen
+
+21
+
 Getränke, alkoholische Getränke,
-22
 Essig
 Rückstände und Abfälle der
-23
 Nahrungsmittelindustrie
+
+22
+
 Tabak
+
+23
 
 24
 
-Konzession für PMA ab 1.1.2002
-
-50 % Zollreduktion gegenüber
-Normaltarif; ausser Futtermittel gemäss blauer Liste: 10 % Reduktion**
-50 % Zollreduktion gegenüber
+75 % Zollreduktion gegenüber
+Normaltarif; ausser für Futtermittel
+gemäss Agrareinfuhrverordnung
+(AEV; SR 916.01), Anhang I,
+Ziff. 13: 55 % Reduktion
+75 % Zollreduktion gegenüber
 Normaltarif
-50 % Zollreduktion gegenüber
+75 % Zollreduktion gegenüber
+Normaltarif; ausser für Futtermittel
+gemäss Agrareinfuhrverordnung
+(AEV; SR 916.01), Anhang I,
+Ziff. 13: 55 % Reduktion
+75 % Zollreduktion gegenüber
 Normaltarif
-50 % Zollreduktion gegenüber
-Normaltarif
-50 % Zollreduktion gegenüber
-Normaltarif
-50 % Zollreduktion gegenüber
+75 % Zollreduktion gegenüber
+Normaltarif¸ ausser für Futtermittel
+gemäss Agrareinfuhrverordnung
+(AEV; SR 916.01), Anhang I,
+Ziff. 13: 55 % Reduktion
+75 % Zollreduktion gegenüber
 Normaltarif (plus Alkoholsteuer)
-50 % Zollreduktion gegenüber
-Normaltarif; ausser Futtermittel gemäss blauer Liste: 10 % Reduktion
-50 % Zollreduktion gegenüber
+75 % Zollreduktion gegenüber
+Normaltarif; ausser für Futtermittel
+gemäss Agrareinfuhrverordnung
+(AEV; SR 916.01), Anhang I,
+Ziff. 13: 55 % Reduktion
+75 % Zollreduktion gegenüber
 Normaltarif (plus Tabaksteuer)
 
 *
 
 Für Tariflinien mit Zollkontingenten wird als Referenzgrösse der Ausserkontingentszollansatz gemäss Generaltarif angewendet.
-** Für die Länder Bosnien-Herzegowina und Albanien, die nach Art. 2 der Zollpräferenzenverordnung temporär mit den ärmsten Entwicklungsländern (PMA) gleichgestellt sind,
-gelten die neu zu gewährenden Konzessionen für die in Anhang 3 Teil 2 aufgeführten
-Tariflinien nicht.
+** Bisher in einzelnen Tariflinien gewährte höhere Konzessionen bleiben unverändert
+erhalten.
 
 11
 
 632.911
 
-Zollbehandlung zugunsten der Entwicklungsländer
-
-Teil 2:
-Den PMA gewährte Präferenzen nach Anhang 3 Teil 1,
-die für Bosnien-Herzegowina und Albanien nicht gültig sind:
-Produkt
-
-Zolltarifkapitel
-
-Kartoffeln
-Saatkartoffeln
-Veredlungskartoffeln
-Speisekartoffeln
-
-7
-
-Halbfabrikate aus Kartoffeln
-Kartoffeln, gefroren
-Gemüsemischungen gefroren
-Trockenkartoffeln
-
-7
-
-tierische Öle und Fette
-
-15
-
-Tarifnummer
-
-0701.1090
-0701.9091
-0701.9099
-0710.1090
-0710.9029
-0712.9029
-1501.0018
-1501.0019
-1501.0028
-1501.0029
-1502.0091
-1502.0099
-1503.0091
-1503.0099
-1504.1010
-1504.1098
-1504.1099
-1504.2091
-1504.2099
-1504.3091
-1504.3099
-1506.0091
-1506.0099
-1516.1091
-1516.1099
-
-Zucker und Zuckerwaren
-
-17
-1701.1100
-1701.1200
-1701.9100
-1701.9991
-
-Für die in Anhang 3 Teil 2 aufgeführten Tarifnummern gelten im Verkehr mit Bosnien-Herzegowina und Albanien weiterhin die vor dem 1. Januar 2002 gültigen
-Tarife.
-
 12
+
+Zollbehandlung zugunsten der Entwicklungsländer
