@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/340"
 title: "Ordinanza del 25 aprile 2001 concernente l'assicurazione nel piano di base della Cassa pensioni della Confederazione (OCPC 1)"
 short: "OCPC 1"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/340/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-340-20020101-it-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/340/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-340-20020801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Cassa pensioni della Confederazione
 172.222.034.1
 
 (OCPC 1)
-del 25 aprile 2001 (Stato 2 ottobre 2001)
+del 25 aprile 2001 (Stato 27 agosto 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 20 della legge federale del 23 giugno 20001
@@ -198,10 +198,9 @@ b.
 
 sono occupate prevedibilmente con regolarità o in modo durevole.
 
-2 Fra il 1° gennaio dell’anno successivo al compimento del 17° anno e il primo
+2 Fra il 1° gennaio dell’anno successivo al compimento del 17° anno e il primo gior-
 
-giorno del mese successivo al compimento del 22° anno, le persone impiegate sono
-assicurate soltanto per i rischi decesso e invalidità. Esse sono assicurate anche per la
+no del mese successivo al compimento del 22° anno, le persone impiegate sono assicurate soltanto per i rischi decesso e invalidità. Esse sono assicurate anche per la
 vecchiaia a partire dal 1° giorno del mese successivo al compimento del 22° anno.
 3 Le persone assicurate presso PUBLICA non possono assicurarvi il reddito da esse
 
@@ -348,9 +347,12 @@ Personale federale
 
 zione in funzione della sua durata di validità negli anni d’assicurazione pagati. La
 persona assicurata può aumentare il grado di occupazione medio mediante versamento di una somma di riscatto secondo l’articolo 20 capoverso 6, fino a concorrenza del grado di occupazione attuale al momento del riscatto.
-5 Per il calcolo delle aspettative di prestazioni figuranti nel certificato d’assicurazione è
-determinante l’attuale grado di occupazione anche per gli anni di assicurazione mancanti fino al compimento di 65 anni (proiezione del grado di occupazione).
+5 Per il calcolo delle aspettative di prestazioni figuranti nel certificato d’assicura-
 
+zione è determinante il grado di occupazione proiettato. Per gli anni d’assicurazione
+pagati, quest’ultimo è calcolato sulla base del grado di occupazione medio, per
+quelli futuri sulla base del grado di occupazione attuale. Per gli anni d’assicurazione
+futuri si tiene conto degli anni d’assicurazione mancanti rispetto alla durata assicurativa completa di 40 anni, ma al massimo degli anni d’assicurazione ancora possibili fino al compimento di 65 anni.14
 Art. 15
 
 Anni di assicurazione
@@ -381,6 +383,17 @@ per i rischi decesso e invalidità. Il pertinente premio rischio dev’essere pa
 lavoratore alla fine del congedo.
 4 I mesi interrotti sono arrotondati.
 
+14
+
+6
+
+Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002
+2667).
+
+Assicurazione nel piano di base della CPC
+
+172.222.034.1
+
 Capitolo 4: Contributi e riscatto
 Art. 17
 
@@ -392,11 +405,6 @@ compimento del 22° anno. È a carico per metà delle persone assicurate e per m
 del datore di lavoro ed è scaglionato in funzione dell’età. Il cambiamento di classe
 di contribuzione avviene il 1° giorno del mese successivo al raggiungimento dell’età
 corrispondente:
-
-6
-
-Assicurazione nel piano di base della CPC
-
 Classi d’età
 
 Contributi in percentuali del guadagno assicurato
@@ -410,8 +418,6 @@ Contributi in percentuali del guadagno assicurato
 15,0
 16,5
 18,0
-
-172.222.034.1
 
 2 Per le persone assicurate a partire dal 17° anno d’età secondo l’articolo 7 capo-
 
@@ -448,9 +454,16 @@ del guadagno assicurato
 sivo al raggiungimento dell’età corrispondente.
 3 In caso di aumento del guadagno assicurato, il datore di lavoro prende a carico la
 
-differenza fra l’aumento necessario del capitale di copertura e il contributo per aumento di guadagno della persona assicurata, per quanto siffatta differenza non possa
-essere finanziata mediante fondi destinati a tale scopo. Il contributo del datore di
-lavoro deve almeno essere pari all’insieme dei contributi di tutte le persone assicurate alle sue dipendenze.
+differenza fra l’aumento necessario del capitale di copertura e il contributo per
+aumento di guadagno della persona assicurata, per quanto siffatta differenza non
+possa essere finanziata mediante fondi destinati a tale scopo. Il contributo del datore
+7
+
+172.222.034.1
+
+Personale federale
+
+di lavoro deve almeno essere pari all’insieme dei contributi di tutte le persone assicurate alle sue dipendenze.
 Art. 19
 
 Pagamento dei contributi
@@ -458,15 +471,7 @@ Pagamento dei contributi
 1 I contributi secondo gli articoli 16, 17 e 18 sono dovuti dal datore di lavoro. Essi
 
 sono versati mensilmente.
-2 I contributi delle persone assicurate sono ripartiti su dodici mesi e dedotti dal sala-
-
-rio da parte del datore di lavoro.
-7
-
-172.222.034.1
-
-Personale federale
-
+2 I contributi delle persone assicurate sono ripartiti su dodici mesi e dedotti dal salario da parte del datore di lavoro.
 3 Se l’assoggettamento della persona assicurata a PUBLICA avviene prima del
 15° giorno del mese, è fatturato l’intero contributo mensile. Se l’assoggettamento
 della persona assicurata a PUBLICA avviene il quindicesimo giorno del mese o successivamente, sono dovuti i contributi a partire dal mese seguente. La presente disposizione è applicabile per analogia in caso di uscita da PUBLICA.
@@ -487,8 +492,7 @@ presenta un’offerta di acquisto all’atto dell’assoggettamento a PUBLICA.
 
 all’età al momento del versamento dell’importo. Essa ammonta per ogni anno di assicurazione all’1,5 per cento del guadagno assicurato al momento dell’assoggettamento all’assicurazione, moltiplicato per il fattore secondo l’allegato A, corrispondente all’età dell’assicurato al momento del versamento. Tuttavia può essere
 acquistato al massimo un numero ulteriore di anni di assicurazione purché, in caso
-di scioglimento del rapporto di servizio in seguito al compimento del 62° anno,
-siano raggiunti al massimo 40 anni di assicurazione.
+di scioglimento del rapporto di servizio in seguito al compimento del 62° anno, siano raggiunti al massimo 40 anni di assicurazione.
 3 L’offerta di riscatto di PUBLICA è valevole 60 giorni. Contiene i dati concernenti
 il numero di anni di assicurazione che possono essere riscattati mediante la prestazione d’uscita versata nonché la somma di riscatto massima possibile.
 4 Se la prestazione d’uscita versata dall’istituto di previdenza precedente supera i
@@ -496,20 +500,10 @@ costi di riscatto dell’insieme delle prestazioni assicurative, l’eccedenza �
 su un conto di risparmio di PUBLICA o utilizzata su richiesta della persona in
 un’altra forma ammissibile per il mantenimento della previdenza conformemente
 alla legge sul libero passaggio. Sia la prestazione d’uscita sia i versamenti personali
-sono utilizzati imperativamente in primo luogo per il riscatto conformemente al
-piano di base.
+sono utilizzati imperativamente in primo luogo per il riscatto conformemente al piano di base.
 5 Se non sono versate prestazioni d’uscita a PUBLICA o se l’importo versato dal
 precedente istituto di previdenza è insufficiente per il riscatto dell’insieme degli anni
 di assicurazione secondo il capoverso 2, le persone assicurate possono riscattare a
-spese proprie tutti gli anni di assicurazione mancanti o una parte di essi mediante
-versamento unico o rateale.
-6 Il pagamento di una somma di riscatto mancante è possibile anche successiva-
-
-mente. Per il calcolo dei costi relativi alla somma di riscatto sono determinanti l’età
-e il guadagno assicurato ai sensi del capoverso 2.
-7 Se, per le fattispecie secondo i capoversi 5 o 6, la persona assicurata opta per il
-pagamento rateale, i dettagli del pagamento sono definiti in un accordo fra
-PUBLICA e la persona assicurata. La durata massima del versamento rateale è limitata al compimento del 60° anno della persona assicurata.
 
 8
 
@@ -517,6 +511,16 @@ Assicurazione nel piano di base della CPC
 
 172.222.034.1
 
+spese proprie tutti gli anni di assicurazione mancanti o una parte di essi mediante
+versamento unico o rateale.
+6 Il pagamento di una somma di riscatto mancante è possibile anche successiva-
+
+mente. Per il calcolo dei costi relativi alla somma di riscatto sono determinanti l’età
+e il guadagno assicurato ai sensi del capoverso 2.
+7 Se, per le fattispecie secondo i capoversi 5 o 6, la persona assicurata opta per il pa-
+
+gamento rateale, i dettagli del pagamento sono definiti in un accordo fra PUBLICA
+e la persona assicurata. La durata massima del versamento rateale è limitata al compimento del 60° anno della persona assicurata.
 8 La persona assicurata può chiedere in ogni tempo la modifica o l’interruzione dei
 
 versamenti rateali, o effettuare un versamento unico. In tal caso PUBLICA allestisce
@@ -556,31 +560,30 @@ Versamento delle prestazioni di PUBLICA
 
 Svizzera designato dall’avente diritto. PUBLICA può subordinare il pagamento alla
 presentazione di un certificato di vita. Gli aventi diritto domiciliati all’estero devono
-consegnare ogni anno spontaneamente un certificato di vita a PUBLICA. Condizione di pagamento è l’invio tempestivo dell’attestato concernente il diritto alle prestazioni richiesto da PUBLICA.
-2 Le prestazioni periodiche di PUBLICA sono versate mensilmente nei primi dieci
-
-giorni del mese. È versata una prestazione completa per il mese nel corso del quale il
-diritto alla prestazione nasce o si estingue.
-
 9
 
 172.222.034.1
 
-Art. 25
-
 Personale federale
+
+consegnare ogni anno spontaneamente un certificato di vita a PUBLICA. Condizione di pagamento è l’invio tempestivo dell’attestato concernente il diritto alle prestazioni richiesto da PUBLICA.
+2 Le prestazioni periodiche di PUBLICA sono versate mensilmente nei primi dieci
+giorni del mese. È versata una prestazione completa per il mese nel corso del quale il
+diritto alla prestazione nasce o si estingue.
+
+Art. 25
 
 Adeguamento al rincaro
 
 1 PUBLICA adegua le pensioni in corso al rincaro, in funzione delle sue possibilità
 
 finanziarie. È fatto salvo l’articolo 36 capoverso 1 LPP.
-2 I datori di lavoro possono garantire totalmente o parzialmente l’adeguamento ai
+2 I datori di lavoro possono garantire totalmente o parzialmente l’adeguamento ai lo-
 
-loro beneficiari di pensioni. I datori di lavoro giusta l’articolo 3 lettere a-c della
-legge sulla CPC garantiscono al loro personale l’adeguamento al rincaro nella misura del 50 per cento. PUBLICA riserva a tale scopo una parte dei fondi provenienti
-dalle eccedenze d’interesse. La differenza è a carico del datore di lavoro per quanto
-le riserve siano insufficienti.
+ro beneficiari di pensioni. I datori di lavoro giusta l’articolo 3 lettere a-c della legge
+sulla CPC garantiscono al loro personale l’adeguamento al rincaro nella misura del
+50 per cento. PUBLICA riserva a tale scopo una parte dei fondi provenienti dalle
+eccedenze d’interesse. La differenza è a carico del datore di lavoro per quanto le riserve siano insufficienti.
 Art. 26
 
 Rapporto con le prestazioni legali
@@ -598,9 +601,9 @@ Art. 28
 
 Riduzione delle prestazioni di PUBLICA
 
-1 PUBLICA riduce le sue prestazioni in misura corrispondente qualora l’AVS/AI
+1 PUBLICA riduce le sue prestazioni in misura corrispondente qualora l’AVS/AI ri-
 
-riduca, rifiuti o revochi una prestazione in quanto l’avente diritto ha causato il decesso o l’invalidità per colpa grave o si oppone a una misura d’integrazione dell’AI.
+duca, rifiuti o revochi una prestazione in quanto l’avente diritto ha causato il decesso o l’invalidità per colpa grave o si oppone a una misura d’integrazione dell’AI.
 2 In casi particolarmente motivati, la riduzione delle prestazioni può essere tralasciata in tutto o in parte; la commissione della cassa decide in merito.
 
 Art. 29
@@ -615,8 +618,6 @@ LAINF o con prestazioni di assicurazioni sociali o di istituti di previdenza ind
 o esteri e se superano complessivamente il 100 per cento del salario di cui la persona
 assicurata è presumibilmente privata. Ai beneficiari di prestazioni d’invalidità è
 inoltre computato il reddito proveniente dall’esercizio di un’attività lucrativa. La
-riduzione delle pensioni per i superstiti è calcolata globalmente e ripartita proporzionalmente sulle pensioni interessate.
-2 Le prestazioni provenienti da assicurazioni private per le quali la persona assicurata ha pagato da sé i premi, gli assegni per grandi invalidi, i versamenti a tacitazione, i versamenti a titolo di riparazione morale, non sono conteggiate nel coordinamento.
 
 10
 
@@ -624,6 +625,10 @@ Assicurazione nel piano di base della CPC
 
 172.222.034.1
 
+riduzione delle pensioni per i superstiti è calcolata globalmente e ripartita proporzionalmente sulle pensioni interessate.
+2 Le prestazioni provenienti da assicurazioni private per le quali la persona assicu-
+
+rata ha pagato da sé i premi, gli assegni per grandi invalidi, i versamenti a tacitazione, i versamenti a titolo di riparazione morale, non sono conteggiate nel coordinamento.
 3 Le entrate dei vedovi e degli orfani ai sensi del capoverso 1 sono addizionate.
 
 Eventuali prestazioni uniche in capitale sono convertite in pensioni attuarialmente
@@ -660,10 +665,14 @@ Art. 31
 Prestazioni in caso di licenziamento senza colpa
 
 Qualora il datore di lavoro decida di sciogliere il rapporto di lavoro di una persona
-assicurata senza che vi sia colpa da parte di quest’ultima, PUBLICA può versare
-anticipatamente prestazioni di vecchiaia su richiesta del datore di lavoro, per quanto
-lo stesso prenda a carico i costi relativi. La commissione della cassa disciplina le
-modalità negli statuti.
+assicurata senza che vi sia colpa da parte di quest’ultima, PUBLICA può versare anticipatamente prestazioni di vecchiaia su richiesta del datore di lavoro, per quanto lo
+stesso prenda a carico i costi relativi. La commissione della cassa disciplina le modalità negli statuti.
+
+11
+
+172.222.034.1
+
+Personale federale
 
 Sezione 2: Prestazioni di vecchiaia
 Art. 32
@@ -671,15 +680,8 @@ Art. 32
 Importo della pensione di vecchiaia acquisita
 
 L’importo annuo della pensione di vecchiaia acquisita corrisponde all’1,5 per cento
-del guadagno assicurato per ciascun anno di assicurazione, ma non può in alcun
-caso superare il 60 per cento del guadagno assicurato. I valori intermedi sono computati proporzionalmente.
-11
-
-172.222.034.1
-
+del guadagno assicurato per ciascun anno di assicurazione, ma non può in alcun caso superare il 60 per cento del guadagno assicurato. I valori intermedi sono computati proporzionalmente.
 Art. 33
-
-Personale federale
 
 Pensione di vecchiaia; diritto e importo
 
@@ -699,8 +701,7 @@ precedente l’età di 62 anni.
 5 PUBLICA concede alla persona assicurata, fino al momento del suo pensionamento, la possibilità di riscattare totalmente o parzialmente la riduzione secondo il
 capoverso 4 mediante versamenti unici.
 6 Se la persona assicurata continua a lavorare presso il medesimo datore di lavoro
-dopo aver compiuto 65 anni, la pensione di vecchiaia può essere differita su richiesta scritta della persona assicurata. Le rate di pensione differite sono pagate al momento della cessazione tardiva del rapporto di lavoro in un importo compresi gli
-interessi.
+dopo aver compiuto 65 anni, la pensione di vecchiaia può essere differita su richiesta scritta della persona assicurata. Le rate di pensione differite sono pagate al momento della cessazione tardiva del rapporto di lavoro in un importo compresi gli interessi.
 
 Art. 34
 
@@ -721,6 +722,12 @@ Liquidazione in capitale
 dazione in capitale, per quanto la persona assicurata presenti una domanda corrispondente al più tardi entro 3 mesi prima dell’inizio del diritto alla pensione. Le
 persone assicurate coniugate necessitano del consenso scritto del loro coniuge. Se la
 persona assicurata non ha rimborsato gli eventuali prelievi anticipati a scopo di
+12
+
+Assicurazione nel piano di base della CPC
+
+172.222.034.1
+
 promozione della proprietà d’abitazioni o la parte della prestazione d’uscita trasferita in caso di divorzio, la liquidazione in capitale è ridotta nella misura del rimborso
 mancante.
 2 PUBLICA
@@ -729,14 +736,7 @@ può versare una liquidazione in capitale in luogo di pensioni se
 l’importo della pensione di vecchiaia è inferiore al 10 per cento o se l’importo della
 pensione per i figli è inferiore al 2 per cento dell’importo minimo della pensione di
 vecchiaia secondo l’articolo 34 LAVS. L’importo è calcolato secondo le basi attuariali della Cassa pensioni.
-
-12
-
-Assicurazione nel piano di base della CPC
-
 Art. 36
-
-172.222.034.1
 
 Pensione transitoria
 
@@ -786,8 +786,14 @@ pensione entro due anni dal decesso del coniuge.
 verso 1 ha diritto a un’indennità unica equivalente a tre pensioni annue. Se il diritto
 a una pensione nasce dopo che il coniuge superstite ha ricevuto l’indennità, la stessa
 è dedotta dalla pensione.
-3 Il diritto alla pensione per il coniuge superstite decorre dal decesso della persona
 
+13
+
+172.222.034.1
+
+Personale federale
+
+3 Il diritto alla pensione per il coniuge superstite decorre dal decesso della persona
 assicurata o dal giorno successivo alla cessazione del diritto della persona assicurata
 defunta al salario, alla pensione di vecchiaia o d’invalidità.
 4 Al coniuge superstite che passa a nuove nozze è versata una liquidazione in capi-
@@ -798,14 +804,7 @@ tale pari a tre pensioni annue. Il suo diritto alla pensione si estingue.
 meno dieci anni e se, in virtù della sentenza di divorzio, gli è stata attribuita una
 pensione o una liquidazione in capitale invece di una pensione vitalizia, purché la
 persona assicurata deceduta fosse assicurata secondo la LPP.
-
-13
-
-172.222.034.1
-
 Art. 38
-
-Personale federale
 
 Importo della pensione per il coniuge superstite
 
@@ -814,10 +813,7 @@ Importo della pensione per il coniuge superstite
 a.
 
 in caso di decesso di una persona assicurata attivamente:
-a due terzi della pensione di vecchiaia annua che il coniuge deceduto
-avrebbe ricevuto il primo giorno del mese successivo al compimento del 65°
-anno, per quanto il suo rapporto di lavoro e il suo ultimo salario assicurato
-fossero rimasti invariati fino a quel momento;
+a due terzi della pensione di vecchiaia annua che il coniuge deceduto avrebbe ricevuto il primo giorno del mese successivo al compimento del 65° anno, per quanto il suo rapporto di lavoro e il suo ultimo salario assicurato fossero rimasti invariati fino a quel momento;
 
 b.
 
@@ -860,6 +856,12 @@ se nessuno dei due conviventi era coniugato al momento dell’evento.
 
 sicurata deceduta abbia sostenuto almeno la metà dei costi dell’economia domestica
 comune.
+14
+
+Assicurazione nel piano di base della CPC
+
+172.222.034.1
+
 3 La convivenza dev’essere annunciata per scritto a PUBLICA in forma di un con-
 
 tratto di mutuo sostegno. Lo stesso dev’essere trasmesso a PUBLICA firmato da
@@ -870,15 +872,7 @@ tardi fino a tre mesi dopo il decesso della persona assicurata.
 
 conformemente alle premesse per il diritto a una pensione per il coniuge superstite
 secondo l’articolo 37 capoverso 1 lettera b, qualora fosse stato concluso un corrispondente contratto di mutuo sostegno.
-
-14
-
-Assicurazione nel piano di base della CPC
-
-172.222.034.1
-
-6 La durata e l’importo della pensione per il convivente superstite sono retti dalle
-disposizioni concernenti la pensione per il coniuge superstite.
+6 La durata e l’importo della pensione per il convivente superstite sono retti dalle disposizioni concernenti la pensione per il coniuge superstite.
 
 Art. 40
 
@@ -892,10 +886,10 @@ mantenimento la persona assicurata ha sopperito in parte prevalente.
 
 del diritto della persona assicurata defunta al salario, alla pensione di vecchiaia o
 d’invalidità.
-4 Il diritto a una pensione per gli orfani è dato fino a quando il figlio compie 18
+4 Il diritto a una pensione per gli orfani è dato fino a quando il figlio compie 18 an-
 
-anni. Se è provato che il figlio è ancora in fase di formazione o è invalido per due
-terzi, fino a quando egli compie 25 anni.
+ni. Se è provato che il figlio è ancora in fase di formazione o è invalido per due terzi,
+fino a quando egli compie 25 anni.
 Art. 41
 
 Importo della pensione per gli orfani
@@ -905,9 +899,9 @@ Importo della pensione per gli orfani
 a.
 
 in caso di decesso di una persona assicurata attivamente:
-a un sesto della pensione di vecchiaia annua cui la persona assicurata
-avrebbe avuto diritto il primo giorno del mese successivo al compimento del
-65° anno, per quanto il suo rapporto di lavoro e il suo ultimo salario assicurato fossero rimasti invariati fino a quel momento;
+a un sesto della pensione di vecchiaia annua cui la persona assicurata avrebbe avuto diritto il primo giorno del mese successivo al compimento del 65°
+anno, per quanto il suo rapporto di lavoro e il suo ultimo salario assicurato
+fossero rimasti invariati fino a quel momento;
 
 b.
 
@@ -915,9 +909,9 @@ in caso di decesso di una persona assicurata che beneficia di una pensione di
 vecchiaia o d’invalidità:
 a un sesto della sua pensione di vecchiaia o d’invalidità in corso.
 
-2 Gli orfani di padre e di madre nonché gli orfani il cui genitore superstite non ha
-alcun diritto a una pensione per coniuge o per persona convivente, ricevono la pensione per gli orfani doppia.
+2 Gli orfani di padre e di madre nonché gli orfani il cui genitore superstite non ha al-
 
+cun diritto a una pensione per coniuge o per persona convivente, ricevono la pensione per gli orfani doppia.
 Art. 42
 
 Liquidazione in capitale
@@ -925,6 +919,13 @@ Liquidazione in capitale
 PUBLICA può versare una liquidazione in capitale in luogo di pensioni qualora la
 pensione per il coniuge superstite ammonti a meno del 6 per cento o la pensione per
 gli orfani a meno del 2 per cento dell’importo minimo della pensione di vecchiaia
+
+15
+
+172.222.034.1
+
+Personale federale
+
 secondo l’articolo 34 LAVS. L’importo è calcolato secondo le basi attuariali della
 Cassa pensioni.
 Art. 43
@@ -934,15 +935,7 @@ Capitale garantito in caso di decesso; diritto
 1 Qualora, al decesso di una persona assicurata attivamente, non decorra alcun di-
 
 ritto a prestazioni per i superstiti, PUBLICA versa agli aventi diritto un capitale garantito in caso di decesso.
-2 Gli aventi diritto ai sensi del capoverso 1 sono, indipendentemente dal diritto ere-
-
-ditario, secondo l’ordine seguente:
-
-15
-
-172.222.034.1
-
-Personale federale
+2 Gli aventi diritto ai sensi del capoverso 1 sono, indipendentemente dal diritto ereditario, secondo l’ordine seguente:
 
 a.
 
@@ -956,10 +949,10 @@ c.
 
 i genitori.
 
-3 All’interno di un gruppo di beneficiari, il capitale garantito in caso di decesso è
+3 All’interno di un gruppo di beneficiari, il capitale garantito in caso di decesso è ri-
 
-ripartito in parti uguali. L’ordine dei beneficiari nonché la ripartizione prevista
-all’interno dei singoli gruppi possono essere modificati in ogni momento dalla persona assicurata mediante corrispondente comunicazione scritta a PUBLICA.
+partito in parti uguali. L’ordine dei beneficiari nonché la ripartizione prevista all’interno dei singoli gruppi possono essere modificati in ogni momento dalla persona
+assicurata mediante corrispondente comunicazione scritta a PUBLICA.
 4 Qualora non vi siano aventi diritto, il capitale garantito in caso di decesso è devo-
 
 luto a PUBLICA.
@@ -988,6 +981,13 @@ vincolanti per PUBLICA.
 mento in cui si estingue il diritto a una pensione dell’AI, tuttavia al più tardi il primo
 giorno del mese successivo al compimento del 65° anno della persona assicurata. A
 partire da tale data vi è il diritto a una pensione di vecchiaia giusta l’articolo 33.
+
+16
+
+Assicurazione nel piano di base della CPC
+
+172.222.034.1
+
 4 PUBLICA non paga alcuna prestazione d’invalidità finché non è stata presentata la
 decisione dell’AI.
 
@@ -999,13 +999,6 @@ Se si estinguono il diritto a una pensione dell’AI e, in conseguenza, il dirit
 pensione d’invalidità di PUBLICA, è calcolata una prestazione d’uscita sulla base
 dell’età della persona assicurata al momento della cessazione della pensione d’invalidità e sulla base del guadagno assicurato al momento dell’inizio della pensione
 d’invalidità. Il guadagno assicurato è adattato a tale scopo agli adeguamenti al rincaro della pensione d’invalidità intervenuti nel frattempo. La presente disposizione
-
-16
-
-Assicurazione nel piano di base della CPC
-
-172.222.034.1
-
 si applica per analogia in caso di invalidità parziale. È fatta salva l’invalidità professionale secondo l’articolo 48.
 Art. 47
 
@@ -1013,9 +1006,8 @@ Importo della pensione d’invalidità
 
 1 La pensione d’invalidità annua intera di PUBLICA corrisponde all’importo annuo
 
-della pensione di vecchiaia che la persona assicurata avrebbe ricevuto il primo
-giorno del mese successivo al compimento del 65° anno, per quanto il suo rapporto
-di lavoro e il suo ultimo salario assicurato fossero rimasti invariati fino a quel momento.
+della pensione di vecchiaia che la persona assicurata avrebbe ricevuto il primo giorno del mese successivo al compimento del 65° anno, per quanto il suo rapporto di
+lavoro e il suo ultimo salario assicurato fossero rimasti invariati fino a quel momento.
 2 La persona assicurata ha diritto:
 
 a.
@@ -1042,8 +1034,7 @@ Invalidità professionale; pensione di sostituzione AI
 
 contro l’invalidità professionale ulteriormente all’invalidità ai sensi dell’articolo 45.
 Siffatta dichiarazione è oggetto di un accordo contrattuale. Il datore di lavoro secondo l’articolo 3 lettera a della legge sulla CPC assicura il suo personale contro
-l’invalidità professionale. Il SM constata su domanda del datore di lavoro se vi è
-invalidità professionale. Il datore di lavoro deve fornire i documenti corrispondenti.
+l’invalidità professionale. Il SM constata su domanda del datore di lavoro se vi è invalidità professionale. Il datore di lavoro deve fornire i documenti corrispondenti.
 2 Vi è invalidità professionale qualora, per motivi di salute, una persona assicurata
 non sia più idonea all’esercizio delle sue funzioni o di altre funzioni che si possono
 ragionevolmente pretendere da lei.
@@ -1052,17 +1043,6 @@ ragionevolmente pretendere da lei.
 curata debba ridurre il suo grado di occupazione nell’esercizio delle sue funzioni o
 di altre, o qualora, per motivi di salute, la persona assicurata non possa più fornire la
 sua prestazione e per tale motivo le sia ridotto il salario.
-4 Qualora il SM constati l’esistenza di un’invalidità professionale, le persone assicurate
-
-che hanno compiuto 50 anni e che non hanno diritto a una pensione dell’AI o che
-hanno diritto soltanto a una pensione parziale dell’AI, ricevono una pensione
-d’invalidità professionale da PUBLICA. In casi speciali PUBLICA può, su domanda
-del datore di lavoro, attribuire prestazioni anche a persone assicurate più giovani. Nel
-caso in cui la Confederazione sia datore di lavoro ai sensi dell’articolo 3 lettera a della
-legge sulla CPC è necessario il consenso del Dipartimento federale delle finanze.
-5 Qualora PUBLICA versi una pensione d’invalidità ai sensi del presente articolo, ai
-
-beneficiari è versata una pensione di sostituzione dell’AI fino all’insorgenza del diritto a una pensione intera dell’AI o a una pensione di vecchiaia dell’AVS. La stessa
 
 17
 
@@ -1070,12 +1050,22 @@ beneficiari è versata una pensione di sostituzione dell’AI fino all’insorge
 
 Personale federale
 
+4 Qualora il SM constati l’esistenza di un’invalidità professionale, le persone assicurate
+
+che hanno compiuto 50 anni e che non hanno diritto a una pensione dell’AI o che hanno diritto soltanto a una pensione parziale dell’AI, ricevono una pensione d’invalidità
+professionale da PUBLICA. In casi speciali PUBLICA può, su domanda del datore di
+lavoro, attribuire prestazioni anche a persone assicurate più giovani. Nel caso in cui la
+Confederazione sia datore di lavoro ai sensi dell’articolo 3 lettera a della legge sulla
+CPC è necessario il consenso del Dipartimento federale delle finanze.
+5 Qualora PUBLICA versi una pensione d’invalidità ai sensi del presente articolo, ai
+
+beneficiari è versata una pensione di sostituzione dell’AI fino all’insorgenza del diritto a una pensione intera dell’AI o a una pensione di vecchiaia dell’AVS. La stessa
 non deve essere rimborsata dalle persone assicurate. L’articolo 36 non si applica alla
 pensione di sostituzione dell’AI.
 6 Il diritto a una pensione d’invalidità professionale e a una pensione di sostituzione
 dell’AI si estingue non appena la persona assicurata ha diritto a una pensione intera
-dell’AI o a una pensione di vecchiaia dell’AVS oppure non appena l’invalidità professionale ha cessato di esistere in base agli accertamenti del SM. Le pensioni di
-sostituzione dell’AI pagate in eccedenza devono essere restituite a PUBLICA qualora l’AI versi le sue pensioni retroattivamente.
+dell’AI o a una pensione di vecchiaia dell’AVS oppure non appena l’invalidità professionale ha cessato di esistere in base agli accertamenti del SM. Le pensioni di sostituzione dell’AI pagate in eccedenza devono essere restituite a PUBLICA qualora
+l’AI versi le sue pensioni retroattivamente.
 7 I costi delle prestazioni in caso d’invalidità professionale devono essere accreditati
 
 dal datore di lavoro a PUBLICA mediante versamento del corrispondente capitale di
@@ -1099,6 +1089,13 @@ annua intera e della pensione di sostituzione dell’AI conformemente ai capover
 dell’AI sono calcolate conformemente al capoverso 3. Il grado d’invalidità professionale corrisponde alla perdita di guadagno percentuale.
 5 In caso d’invalidità professionale parziale con grado di occupazione e salario ridotti, la pensione parziale nonché la pensione parziale di sostituzione dell’AI si calcolano conformemente al capoverso 3. Per il calcolo dell’invalidità professionale è
 determinante il guadagno assicurato precedente.
+
+18
+
+Assicurazione nel piano di base della CPC
+
+172.222.034.1
+
 6 L’importo della pensione d’invalidità professionale sommato all’importo di una
 pensione d’invalidità parziale di PUBLICA ai sensi dell’articolo 47 non può superare l’importo di una pensione intera ai sensi del capoverso 1. L’importo della pensione di sostituzione dell’AI sommato all’importo di una pensione parziale dell’AI
 non può superare l’importo della pensione di vecchiaia massima intera dell’AVS.
@@ -1109,15 +1106,9 @@ Pensione per i figli
 
 1 I beneficiari di una pensione d’invalidità o di una pensione d’invalidità professio-
 
-nale ai sensi degli articoli 45 e 48 hanno diritto a una pensione per i figli per ogni
-figlio che, qualora essi fossero decedute, avrebbe diritto a una pensione per gli or18
-
-Assicurazione nel piano di base della CPC
-
-172.222.034.1
-
-fani (art. 40). In caso d’invalidità professionale le pensioni per i figli sono finanziate
-dal datore di lavoro mediante versamento del corrispondente capitale di copertura.
+nale ai sensi degli articoli 45 e 48 hanno diritto a una pensione per i figli per ogni figlio che, qualora essi fossero decedute, avrebbe diritto a una pensione per gli orfani
+(art. 40). In caso d’invalidità professionale le pensioni per i figli sono finanziate dal
+datore di lavoro mediante versamento del corrispondente capitale di copertura.
 2 L’importo delle pensioni per i figli corrisponde per ogni figlio a un sesto della
 pensione d’invalidità e della pensione d’invalidità professionale, esclusa la pensione
 di sostituzione dell’AI.
@@ -1156,6 +1147,11 @@ comincia un’attività lucrativa indipendente e non soggiace più alla previden
 c.
 
 la prestazione d’uscita è inferiore al suo contributo annuo.
+19
+
+172.222.034.1
+
+Personale federale
 
 4 Il pagamento in contanti a persone assicurate coniugate è ammesso soltanto se il
 
@@ -1169,13 +1165,6 @@ Importo della prestazione d’uscita
 della pensione di vecchiaia acquisita al termine del rapporto di lavoro con il fattore
 del valore attuale secondo l’Allegato A, corrispondente all’età della persona assicurata. La prestazione d’uscita corrisponde al valore attuale della prestazione acquisita,
 aumentata se del caso di un eventuale saldo del conto speciale di risparmio.
-
-19
-
-172.222.034.1
-
-Personale federale
-
 2 La persona assicurata ha in ogni caso almeno diritto alle prestazioni d’entrata for-
 
 nite compresi gli interessi in ragione dell’interesse tecnico della cassa nonché ai
@@ -1199,8 +1188,8 @@ Prelievo anticipato e costituzione in pegno
 
 4 OPPA, le persone assicurate possono chiedere il prelievo anticipato delle prestazioni di PUBLICA prima della loro esigibilità, o costituire in pegno il diritto a prestazioni.
 2 Per il prelievo anticipato e per la costituzione in pegno a scopo di finanziamento
-della proprietà d’abitazioni, PUBLICA può riscuotere tasse amministrative. Le
-stesse sono disciplinate negli statuti e comunicate previamente su richiesta alle persone assicurate.
+della proprietà d’abitazioni, PUBLICA può riscuotere tasse amministrative. Le stesse sono disciplinate negli statuti e comunicate previamente su richiesta alle persone
+assicurate.
 
 Art. 55
 
@@ -1209,16 +1198,7 @@ Prelievo anticipato
 1 Le richieste di prelievi anticipati per finanziare la proprietà di un’abitazione per
 
 uso proprio sono trattate in base alla successione in cui sono state ricevute.
-2 L’importo minimo del prelievo anticipato ammonta a 20 000 franchi. Esso non
-riguarda l’acquisto di quote di partecipazione a cooperative di costruzione o di partecipazioni analoghe.
-3 Un prelievo anticipato può essere richiesto ogni cinque anni, l’ultima volta tre anni
-
-prima della data più prossima possibile d’insorgenza del diritto a prestazioni di vecchiaia (art. 33 cpv. 1).
-4 Fino a 50 anni le persone assicurate possono prelevare un importo pari al massimo
-alla loro prestazione d’uscita. Le persone assicurate di oltre 50 anni possono prelevare al massimo la prestazione d’uscita cui avrebbero avuto diritto all’età di 50 anni
-oppure la metà della prestazione d’uscita cui hanno diritto al momento del prelievo.
-5 Se fa uso di un prelievo anticipato o di una costituzione in pegno, la persona assicurata deve presentare i documenti contrattuali concernenti l’acquisto, la costruzione
-di una proprietà d’abitazione o l’ammortamento di mutui ipotecari, il regolamento,
+2 L’importo minimo del prelievo anticipato ammonta a 20 000 franchi. Esso non riguarda l’acquisto di quote di partecipazione a cooperative di costruzione o di partecipazioni analoghe.
 
 20
 
@@ -1226,10 +1206,20 @@ Assicurazione nel piano di base della CPC
 
 172.222.034.1
 
+3 Un prelievo anticipato può essere richiesto ogni cinque anni, l’ultima volta tre anni
+
+prima della data più prossima possibile d’insorgenza del diritto a prestazioni di vecchiaia (art. 33 cpv. 1).
+4 Fino a 50 anni le persone assicurate possono prelevare un importo pari al massimo
+
+alla loro prestazione d’uscita. Le persone assicurate di oltre 50 anni possono prelevare al massimo la prestazione d’uscita cui avrebbero avuto diritto all’età di 50 anni
+oppure la metà della prestazione d’uscita cui hanno diritto al momento del prelievo.
+5 Se fa uso di un prelievo anticipato o di una costituzione in pegno, la persona assi-
+
+curata deve presentare i documenti contrattuali concernenti l’acquisto, la costruzione
+di una proprietà d’abitazione o l’ammortamento di mutui ipotecari, il regolamento,
 rispettivamente il contratto di locazione o il contratto di mutuo in caso di acquisto di
 quote di partecipazione con la società per la costruzione di abitazioni e i documenti
-corrispondenti in caso di partecipazioni analoghe. Nel caso di persone assicurate
-coniugate è inoltre necessario il consenso scritto del coniuge.
+corrispondenti in caso di partecipazioni analoghe. Nel caso di persone assicurate coniugate è inoltre necessario il consenso scritto del coniuge.
 6 Per il resto si applicano le corrispondenti disposizioni legali concernenti la promo-
 
 zione di proprietà d’abitazioni mediante i fondi della previdenza professionale.
@@ -1242,10 +1232,8 @@ Calcolo del diritto alle prestazioni rimanenti
 della relazione fra l’importo prelevato anticipatamente e il valore attuale delle prestazioni acquisite al momento del versamento.
 2 La somma dei pagamenti effettuati dalla persona assicurata fino al momento del
 
-prelievo anticipato (contributi personali senza interessi e importi già pagati per il
-riscatto di anni di assicurazione compresi gli interessi) è ridotta in funzione della
-relazione fra la prestazione versata e il valore attuale delle prestazioni acquisite
-prima del versamento.
+prelievo anticipato (contributi personali senza interessi e importi già pagati per il riscatto di anni di assicurazione compresi gli interessi) è ridotta in funzione della relazione fra la prestazione versata e il valore attuale delle prestazioni acquisite prima
+del versamento.
 3 Per evitare che la copertura sia ridotta in seguito alla diminuzione delle prestazioni
 
 in caso di decesso o di invalidità, PUBLICA informa la persona assicurata sulle possibilità di un’assicurazione rischio.
@@ -1261,7 +1249,14 @@ forma rateale ai sensi dell’articolo 20 capoverso 7 è escluso.
 2 I riscatti di anni di assicurazione sono possibili soltanto fino a concorrenza di qua-
 
 rant’anni di assicurazione al massimo, tenuto conto dei prelievi anticipati.
+
+21
+
+172.222.034.1
+
 Art. 58
+
+Personale federale
 
 Costituzione in pegno
 
@@ -1275,15 +1270,7 @@ Art. 59
 Trasferimento di una quota della prestazione d’uscita in caso
 di divorzio
 
-In caso di divorzio, il trasferimento su ordine del giudice di una quota della prestazione d’uscita all’istituto di previdenza del coniuge divorziato comporta una ridu-
-
-21
-
-172.222.034.1
-
-Personale federale
-
-zione delle prestazioni assicurate. Si applicano le disposizioni corrispondenti del
+In caso di divorzio, il trasferimento su ordine del giudice di una quota della prestazione d’uscita all’istituto di previdenza del coniuge divorziato comporta una riduzione delle prestazioni assicurate. Si applicano le disposizioni corrispondenti del
 CC, della LPP e della LLP.
 Art. 60
 
@@ -1313,6 +1300,13 @@ relazioni con PUBLICA e a consegnare tutti i documenti necessari. I beneficiari 
 prestazioni d’invalidità di PUBLICA devono annunciare a PUBLICA tutti i redditi
 derivanti da altre pensioni o da attività lucrative nonché la modifica del grado
 d’invalidità.
+
+22
+
+Assicurazione nel piano di base della CPC
+
+172.222.034.1
+
 2 Le persone assicurate che fanno valere pretese presso PUBLICA sono tenute:
 
 a.
@@ -1332,15 +1326,10 @@ a sottoporsi a un esame medico se PUBLICA lo ritenesse necessario.
 3 Le spese cagionate a PUBLICA dall’inosservanza intenzionale o per grave negli-
 
 genza di questi obblighi, devono essere rimborsate dal colpevole a PUBLICA.
-4 Alle informazioni fornite al SM sono applicabili le prescrizioni in materia di protezione dei dati nell’Amministrazione federale e le disposizioni concernenti il SM
+4 Alle informazioni fornite al SM sono applicabili le prescrizioni in materia di prote-
+
+zione dei dati nell’Amministrazione federale e le disposizioni concernenti il SM
 della legislazione sul personale della Confederazione.
-
-22
-
-Assicurazione nel piano di base della CPC
-
-172.222.034.1
-
 5 Le pretese verso altre assicurazioni o persone civilmente responsabili devono es-
 
 sere annunciate spontaneamente a PUBLICA. In caso di rifiuto, PUBLICA può ridurre o sospendere il pagamento di prestazioni.
@@ -1375,7 +1364,14 @@ per le altre prestazioni della cassa esso corrisponde al tasso d’interesse tec
 4 I crediti che riguardano contributi e prestazioni periodici si prescrivono in cinque
 
 anni, i crediti che riguardano contributi e prestazioni unici in dieci anni.
+
+23
+
+172.222.034.1
+
 Art. 65
+
+Personale federale
 
 Rimedi giuridici
 
@@ -1387,12 +1383,6 @@ dai Cantoni giusta l’articolo 73 LPP.
 3 Contro le decisioni di ultima istanza delle autorità cantonali è ammissibile il ri-
 
 corso di diritto amministrativo dinanzi al Tribunale federale delle assicurazioni.
-
-23
-
-172.222.034.1
-
-Personale federale
 
 Capitolo 10: Disposizioni finali
 Sezione 1: Disposizioni transitorie
@@ -1406,8 +1396,7 @@ rite dall’attuale Cassa pensioni a PUBLICA, a partire dalla data del trasferim
 2 Se l’incapacità di lavoro accertata prima del trasferimento a PUBLICA sfocia in
 
 un’invalidità successivamente a detto trasferimento, si applicano le disposizioni
-della presente ordinanza nel caso in cui il diritto a prestazioni d’invalidità sorge
-dopo l’entrata in vigore delle presente ordinanza.
+della presente ordinanza nel caso in cui il diritto a prestazioni d’invalidità sorge dopo l’entrata in vigore delle presente ordinanza.
 Art. 67
 
 Trasferimento CPC – PUBLICA
@@ -1433,6 +1422,13 @@ Anni di assicurazione secondo il diritto previdente
 
 gente sono assunti da PUBLICA al momento del trasferimento. Per le persone assicurate che, al momento del trasferimento, non comprovano un grado di occupazione
 a tempo pieno, il grado di occupazione attuale al momento del trasferimento vale
+
+24
+
+Assicurazione nel piano di base della CPC
+
+172.222.034.1
+
 come grado di occupazione medio per gli anni di assicurazione secondo il diritto
 previgente.
 2 È fatto salvo l’articolo 72 capoverso 2.
@@ -1446,28 +1442,65 @@ secondo il diritto previgente
 
 sono trasferite a PUBLICA alla data stabilita dal Consiglio federale per quanto non
 abbiano disdetto la loro assicurazione sei mesi prima di tale data.
-
-24
-
-Assicurazione nel piano di base della CPC
-
-172.222.034.1
-
 2 Le disposizioni secondo l’articolo 66 in correlazione con l’articolo 10 si applicano
 
 per analogia alle persone assoggettate all’assicurazione facoltativa trasferite a
 PUBLICA.
-Art. 71
+Art. 7115
 
 Guadagno assicurato precedente
 
-1 Nel caso di persone assicurate che possono mantenere il loro guadagno assicurato
+1 Le persone assicurate che mantengono il loro guadagno assicurato ai sensi dell’ar-
 
-ai sensi dell’articolo 22 capoverso 1 della legge sulla CPC, l’intero guadagno assicurato è assicurato nella stessa estensione nel piano di base.
-2 Una persona assicurata che ha mantenuto il suo guadagno assicurato anteriore più
+ticolo 22 capoverso 1 della legge sulla CPC sono assicurate con l’intero guadagno
+assicurato nella stessa estensione nel piano di base.
+2 Le persone assicurate che hanno mantenuto il loro guadagno assicurato anteriore
 
-elevato giusta l’articolo 25 capoversi 2 e 3 dell’ordinanza del 24 agosto 199414 concernente la Cassa pensioni della Confederazione, è considerata nel piano di base di
-PUBLICA soltanto in funzione del guadagno assicurato attuale. La persona assicurata è assunta nel piano complementare nella misura della parte del guadagno assicurato non considerata nel piano di base.
+più elevato conformemente all’articolo 25 capoversi 2 e 3 degli Statuti della CPC
+del 24 agosto 199416 sono considerate nel piano di base di PUBLICA soltanto in
+funzione del guadagno assicurato attuale.
+3 La persona assicurata è assunta nel piano complementare nella misura della parte
+
+del guadagno assicurato non considerata nel piano di base. Se non è d’accordo, lo
+comunica a PUBLICA prima del trasferimento. In tal caso, PUBLICA le apre un
+conto speciale di risparmio in proporzione della parte del guadagno assicurato non
+considerata nel piano di base.
+4 Se la persona è assicurata nel piano complementare conformemente al capoverso 3,
+
+al pagamento dei contributi si applicano i seguenti principi:
+
+15
+16
+17
+
+a.
+
+se, prima del trasferimento a PUBLICA, si era assunta anche i contributi del
+datore di lavoro conformemente all’articolo 25 capoverso 2 degli Statuti
+della CPC, la persona assicurata versa, oltre ai propri, anche i contributi del
+datore di lavoro conformemente all’allegato 1 dell’ordinanza del 25 aprile
+200117 concernente l’assicurazione nel piano complementare della Cassa
+pensioni della Confederazione (OCPC 2);
+
+b.
+
+se, prima del trasferimento della persona assicurata a PUBLICA, il datore di
+lavoro aveva partecipato alle spese conformemente all’articolo 25 capoverso 3 degli Statuti della CPC, i contributi sono ripartiti secondo l’allegato
+1 dell’OCPC 2. Spetta al datore di lavoro applicare le deroghe all’obbligo di
+
+Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002
+2667).
+RS 172.222.1
+RS 172.222.034.2
+
+25
+
+172.222.034.1
+
+Personale federale
+
+contribuzione concordate tra la persona assicurata e il datore di lavoro prima
+del trasferimento a PUBLICA.
 Art. 72
 
 Riscatto di anni di assicurazione secondo il diritto previgente
@@ -1478,41 +1511,28 @@ il riscatto di anni di assicurazione sono convertiti al momento del trasferiment
 PUBLICA in convenzioni attuarialmente equivalenti; gli ammortamenti pagati in
 precedenza sono considerati secondo il valore attuale da trasferire giusta l’articolo 67.
 2 Gli anni di assicurazione precedenti l’età di 22 anni giusta l’articolo 27 capoverso
-2 dell’ordinanza del 24 agosto 199415 concernente la Cassa pensioni della Confederazione sono compensati con il valore attuale accreditato secondo l’articolo 67 capoverso 1. Per il calcolo della prestazione d’uscita minima giusta l’articolo 53 capoverso 2 sono considerati i contributi pagati dalla persona assicurata a partire dai 20
+2 dell’ordinanza del 24 agosto 199418 concernente la Cassa pensioni della Confederazione sono compensati con il valore attuale accreditato secondo l’articolo 67 capoverso 1. Per il calcolo della prestazione d’uscita minima giusta l’articolo 53 capoverso 2 sono considerati i contributi pagati dalla persona assicurata a partire dai 20
 anni d’età e prima dei 22.
 3 Le offerte di riscatto pendenti al momento del trasferimento a PUBLICA sono
-
 trattate ai sensi la presente ordinanza. Il termine per l’accettazione dell’offerta è di
 sei mesi al massimo.
+
 Art. 73
 
 Pensioni secondo il diritto previgente
 
 1 Le pensioni maturate in virtù del diritto previgente non subiscono alcuna modifica
 
-mediante l’entrata in vigore della presente ordinanza. Gli adeguamenti al rincaro
-sono retti dalle disposizioni della presente ordinanza.
+mediante l’entrata in vigore della presente ordinanza. Gli adeguamenti al rincaro sono retti dalle disposizioni della presente ordinanza.
 2 Le revisioni di pensioni d’invalidità in seguito a determinazione del nuovo grado
 d’invalidità sono effettuate sulla base delle disposizioni della presente ordinanza.
 
-14
-15
-
-RS 172.222.1
-RS 172.222.1
-
-25
-
-172.222.034.1
-
 Art. 74
-
-Personale federale
 
 Regimi transitori secondo il diritto previgente
 
 I diritti dei congiunti delle donne della generazione d’entrata secondo l’articolo 71
-capoverso 1 dell’ordinanza del 24 agosto 199416 concernente la Cassa pensioni della
+capoverso 1 dell’ordinanza del 24 agosto 199419 concernente la Cassa pensioni della
 Confederazione sono garantiti. In luogo del supplemento fisso subentra la pensione
 transitoria, non rimborsabile, calcolata ai sensi della presente ordinanza.
 
@@ -1520,10 +1540,12 @@ Sezione 2: Entrata in vigore
 Art. 75
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-16
+18
+19
 
 26
 
+RS 172.222.1
 RS 172.222.1
 
 172.222.034.1
@@ -1535,7 +1557,7 @@ Allegato 1
 
 Tariffa per il calcolo dei costi per il riscatto di anni di
 assicurazione, rispettivamente del valore attuale della pensione
-di vecchiaia e delle prestazioni connesse17
+di vecchiaia e delle prestazioni connesse20
 Età
 
 Fattore
@@ -1611,7 +1633,7 @@ Età
 64
 65
 
-17
+20
 
 Fattore
 
@@ -1782,14 +1804,14 @@ Le cifre delle tabelle sono state calcolate secondo i principi della CFA 2000.
 37
 38
 
-18
+21
 
 Mesi
 0
 
 Anni
 
-Ammortamento fino all’età di 60 anni18
+Ammortamento fino all’età di 60 anni21
 
 Assicurazione nel piano di base della CPC
 
@@ -2244,7 +2266,7 @@ Personale federale
 Allegato 3
 (art. 36 cpv. 2)
 
-Tariffa per il rimborso della pensione transitoria19
+Tariffa per il rimborso della pensione transitoria22
 Riduzione mensile della pensione di vecchiaia in seguito a riscossione di una pensione transitoria di 1000 franchi
 Età all’inizio
 del pagamento
@@ -2276,10 +2298,9 @@ Età al termine del pagamento
 Esempio:
 Pensione di vecchiaia mensile: 3000 franchi
 Pensione transitoria: 1200 franchi, versata dai 62 ai 65 anni
-Riduzione mensile immediata della pensione di vecchiaia a partire dall’età di 65
-anni: franchi 134.30 = 1200/1000*111.90
+Riduzione mensile immediata della pensione di vecchiaia a partire dall’età di 65 anni: franchi 134.30 = 1200/1000*111.90
 
-19
+22
 
 Le cifre delle tabelle sono state calcolate secondo i principi della CFA 2000.
 
