@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordinanza del 26 ottobre 1995 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000701-it-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20001001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 26 ottobre 1995 (Stato 13 giugno 2000)
+del 26 ottobre 1995 (Stato 19 settembre 2000)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 3 dell’ordinanza del 18 ottobre 19951 concernente i contributi
@@ -29,7 +29,7 @@ Aliquote dei contributi all’esportazione
 Le aliquote dei contributi all’esportazione dei prodotti agricoli di base indicati qui
 appresso sono le seguenti:
 Voce di tariffa
-delle dogane
+delle dogane a
 
 Aliquota per 100 kg
 peso effettivo
@@ -40,9 +40,9 @@ ex
 2010/2090
 3020
 
-016.—
-027.30 a
-239.— a
+015.60
+028.70b
+252.10b
 
 ex 0402.1000
 ex
@@ -56,12 +56,12 @@ ex
 ex
 9110/9910
 
-286.60
-369.40
-352.30 b
-644.70
-127.90
-122.— b
+275.10
+371.70
+347.50c
+590.20
+128.70
+120.30c
 
 ex 0405.1011/1019
 ex
@@ -95,17 +95,18 @@ Fr.
 
 1101.0029
 
-112.70
+111.70d
 
 1102.1029
 
-112.70
+111.70d
 
 1103.1199
+ex
 1919
 
-112.70
-112.70
+111.70d
+111.70d
 
 ex 1104.1919
 ex
@@ -115,10 +116,10 @@ ex
 ex
 3089
 
-112.70
-112.70
-96.60 c
-065.80 d
+111.70d
+111.70d
+95.40e
+065.30f
 
 1701.1100
 1200
@@ -133,24 +134,21 @@ ex
 2010
 
 014.65
-15.95 e
+15.95g
 18.89
-
-ex
 
 RU 1995 4665
 1
 RS 632.111.723
 2
-Nuovo testo giusta il n. I dell'O del DFF del 24 mag. 2000, in vigore dal 1° lug. 2000
-(RU 2000 1433).
+Nuovo testo giusta il n. I dell'O del DFF dell' 8 set. 2000 (RU 2000 2227).
 
 1
 
 632.111.723.1
 
 Voce di tariffa
-delle dogane
+delle dogane a
 
 1702.2020
 3029
@@ -163,6 +161,14 @@ delle dogane
 4029
 6010
 6021
+a
+b
+
+c
+d
+e
+f
+g
 
 Tariffa doganale svizzera
 
@@ -214,16 +220,19 @@ Fr.
 53.55
 10.50
 
-a Per la fabbricazione di gelati commestibili;
+RS 632.10 allegato
+Per la fabbricazione di gelati commestibili:
 Aliquota
 ex 0401.2010/2090
 –.—
 ex 0401.3020
 –.—
-b L’interessato rinuncia al suo diritto di importare
-c Per le merci della voce 1904.10 di tariffa
-d Per le altre merci dei capitoli 15-22
-e Allo stato di sciroppo
+L’interessato rinuncia al suo diritto di importare
+o
+Aliquota valevole a partire dal 1 novembre 2000: Fr. 100.70
+Per le merci della voce 1904.10 di tariffa
+Per le altre merci dei capitoli 15-22
+Allo stato di sciroppo
 
 Art. 2
 

@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000701-de-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20001001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 13. Juni 2000)
+vom 26. Oktober 1995 (Stand am 19. September 2000)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten,
@@ -26,7 +26,7 @@ Art. 12
 Ausfuhrbeitragsansätze
 
 Die Ausfuhrbeitragsansätze für folgende landwirtschaftliche Grundstoffe betragen:
-Zolltarifnummer
+Zolltarifnummer a
 
 Ansatz je 100 kg
 Eigengewicht
@@ -37,9 +37,9 @@ ex
 2010/2090
 3020
 
-016. —
-027.30a
-239.—a
+015.60
+028.70b
+252.10b
 
 ex 0402.1000
 ex
@@ -53,12 +53,12 @@ ex
 ex
 9110/9910
 
-286.60
-369.40
-352.30b
-644.70
-127.90
-122.—b
+275.10
+371.70
+347.50c
+590.20
+128.70
+120.30c
 
 ex 0405.1011/1019
 ex
@@ -91,17 +91,17 @@ Fr.
 
 1101.0029
 
-112.70
+111.70d
 
 1102.1029
 
-112.70
+111.70d
 
 1103.1199
 1919
 
-112.70
-112.70
+111.70d
+111.70d
 
 ex 1104.1919
 ex
@@ -111,10 +111,10 @@ ex
 ex
 3089
 
-112.70
-112.70
-96.60c
-065.80d
+111.70d
+111.70d
+95.40e
+65.30f
 
 1701.1100
 1200
@@ -129,7 +129,7 @@ ex
 2010
 
 014.65
-15.95e
+15.95g
 18.89
 
 ex
@@ -138,14 +138,13 @@ AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 24. Mai 2000, in Kraft seit 1. Juli 2000 (AS
-2000 1433).
+Fassung gemäss Ziff. I der V des EFD vom 8. Sept. 2000 (AS 2000 2227).
 
 1
 
 632.111.723.1
 
-Zolltarifnummer
+Zolltarifnummer a
 
 1702.2020
 3029
@@ -158,17 +157,21 @@ Zolltarifnummer
 4029
 6010
 6021
-a
-b
-c
-d
-e
+a.
+b.
+c.
+d.
+e.
+f.
+g.
 
 Schweizerischer Zolltarif
 
 Ansatz je 100 kg
 Eigengewicht
 Fr.
+
+Zolltarifnummer
 
 —.—
 
@@ -182,18 +185,6 @@ Fr.
 27.01
 18.89
 53.55
-
-Zur Herstellung von Speiseeis;
-ex 0401.2010/2090
-ex 0401.3020
-Bei Importverzicht
-Für Waren der Tarif-Nr. 1904.10
-Für andere Waren der Kap. 15-22
-In Sirupform
-
-Art. 2
-
-Zolltarifnummer
 
 Ansatz je 100 kg
 Eigengewicht
@@ -223,9 +214,20 @@ Fr.
 53.55
 10.50
 
+SR 632.10 Anhang
+Zur Herstellung von Speiseeis:
 Ansatz
+ex 0401.2010/2090
 0–.—
+ex 0401.3020
 0–.—
+Bei Importverzicht
+Ansatz gültig ab 1. November 2000: Fr. 100.70
+Für Waren der Tarif-Nr. 1904.10
+Für andere Waren der Kap. 15-22
+In Sirupform
+
+Art. 2
 
 Beitragsansätze bei unterschiedlichem Milchfettgehalt
 
