@@ -4,8 +4,8 @@ sr: "831.201.813"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/60"
 title: "Ordinanza del 22 dicembre 2000 sulla promozione dell'aiuto agli invalidi"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/60/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-60-20010101-it-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/60/20030501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-60-20030501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla promozione dell’aiuto agli invalidi
 
 831.201.813
 
-del 22 dicembre 2000 (Stato 13 febbraio 2001)
+del 22 dicembre 2000 (Stato 15 aprile 2003)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 106 capoverso 4, 108quater e 109 capoverso 3 dell’ordinanza del
@@ -27,8 +27,13 @@ Art. 1
 Sussidi per le spese d’esercizio ai laboratori per l’occupazione
 permanente di invalidi
 
-L’Ufficio federale delle assicurazioni sociali (Ufficio federale) regola il modo di
-calcolare i sussidi per le spese d’esercizio dei posti di lavoro decentralizzati dei laboratori conformemente all’articolo 106 capoverso 4 OAI.
+L’Ufficio federale delle assicurazioni sociali (Ufficio federale) regola il modo di calcolare i sussidi per le spese d’esercizio dei posti di lavoro decentralizzati dei
+laboratori conformemente all’articolo 106 capoverso 4 OAI.
+Art. 1a3
+
+Versamento di sussidi agli istituti tramite il Cantone
+
+L’Ufficio federale emana direttive sulla procedura di versamento di sussidi agli istituti tramite il Cantone conformemente agli articoli 104ter capoverso 2 e 107bis capoverso 2 OAI.
 Art. 2
 
 Sussidi alle associazioni centrali delle organizzazioni private
@@ -40,7 +45,8 @@ Art. 3
 Disposizione transitoria
 
 L’Ufficio federale stabilisce le condizioni per l’assegnazione del supplemento per
-l’assunzione di invalidi nelle organizzazioni per gli anni 2001-2003 e il relativo importo.
+l’assunzione di invalidi nelle organizzazioni per gli anni 2001-2003 e il relativo
+importo.
 Art. 4
 
 Entrata in vigore
@@ -52,6 +58,8 @@ RU 2001 294
 RS 831.201
 2
 RU 2000 1199
+3
+Introdotto dal n. I dell’O del DFI del 3 apr. 2003 (RU 2003 729).
 
 1
 
