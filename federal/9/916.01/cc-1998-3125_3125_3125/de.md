@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021101-de-pdf-a.pdf"
+version: "2002-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 29. Oktober 2002)
+vom 7. Dezember 1998 (Stand am 26. November 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -6205,9 +6205,9 @@ Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuh
 vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
 6. Nov. 2000 (AS 2000 2926), Ziff. I Abs. 2 der V vom 10. Jan. 2001 (AS 2001 299),
 Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 4 der V vom 3. Juli 2001
-(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), der V vom 8.
-März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789) und Ziff. I
-der V vom EVD vom 14. Okt. 2002 (AS 2002 3353).
+(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), der V vom
+8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789) und
+Ziff. I der V des EVD vom 18. Nov. 2002 (AS 2002 3671).
 
 916.01
 
@@ -6476,6 +6476,8 @@ Zollkontingentes
 
 05.713
 
+05.72
+
 davon Rindfleisch der unter 05.711,
 05.712 und 05.713 folgenden Tarifnummern:
 [a] Verpflichtung aus der Tokyo-Runde
@@ -6512,6 +6514,7 @@ davon Rest:
 3091
 0206. 1011
 2110
+davon Schaffleisch der folgenden Tarif- 0204. 1010
 
 2000
 [a]
@@ -6523,6 +6526,8 @@ davon Rest:
 [c]
 
 –
+
+4500
 
 43
 
@@ -6549,10 +6554,8 @@ Zollkontingentes
 
 [1]
 
-05.72
-
-davon Schaffleisch der folgenden Tarif- 0204. 1010
 nummern:
+
 2110
 2210
 2310
@@ -6560,12 +6563,19 @@ nummern:
 4110
 4210
 4310
-[d] im Sinne einer Mindestmenge
 
-4500
 [d]
 
+[d] im Sinne einer Mindestmenge
 05.73
+06
+06.1
+
+06.2
+06.3
+06.4
+
+44
 
 davon Pferdefleisch der folgenden Tarif- 0205. 0010
 nummern:
@@ -6609,19 +6619,11 @@ Geflügel
 0210. 9931
 9941
 9951
+9961
+9971
 
 4000
 [e]
-
-06
-06.1
-
-06.2
-06.3
-06.4
-
-44
-
 54 500
 583
 
@@ -6657,8 +6659,6 @@ Zollkontingentes
 vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
 Schlachtschweine (Freizonen)
 
-9961
-9971
 9981
 1601 0031
 1602. 3110
@@ -7011,6 +7011,10 @@ Kartoffeln, inklusive Saatkartoffeln
 9010
 0701.1010
 9010
+0701.1010
+9010
+0701.1010
+9010
 0710.1010
 9021
 0712.9021
@@ -7032,12 +7036,18 @@ Kartoffeln, inklusive Saatkartoffeln
 
 14.1
 14.1.1
+14.1.2
+14.1.3
 14.2
 
 Vorübergehende Erhöhung des Zollkontingentes für 200231
+Vorübergehende Erhöhung des Zollkontingentes für 200232
+Vorübergehende Erhöhung des Zollkontingentes für 200233
 Kartoffelprodukte
 
+2 500
 2 000
+2 200
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
@@ -7049,6 +7059,8 @@ Zollkontingentes
 15
 
 31
+32
+33
 
 48
 
@@ -7056,7 +7068,9 @@ Erzeugnis
 
 Gemüse
 
+gültig ab 3. Mai 2002
 gültig ab 1. November 2002
+gültig ab 1. Dezember 2002
 
 Tarifnummer(n)
 
@@ -7073,12 +7087,6 @@ Zollkontingentes
 0020
 0021
 0030
-0031
-0090
-0091
-0703. 1011
-1013
-1020
 
 166 076
 [2]
@@ -7102,6 +7110,12 @@ Zollkontingentes
 
 [1]
 
+0031
+0090
+0091
+0703. 1011
+1013
+1020
 1021
 1030
 1031
@@ -7150,12 +7164,6 @@ Zollkontingentes
 1121
 1191
 1198
-1910
-1911
-1920
-1921
-1930
-1931
 
 49
 
@@ -7178,6 +7186,12 @@ Zollkontingentes
 
 [1]
 
+1910
+1911
+1920
+1921
+1930
+1931
 1940
 1941
 1950
@@ -7227,12 +7241,6 @@ ex
 0030
 0031
 0040
-0041
-0050
-0708. 1010
-1011
-1020
-1021
 
 50
 
@@ -7255,6 +7263,12 @@ Zollkontingentes
 
 [1]
 
+0041
+0050
+0708. 1010
+1011
+1020
+1021
 2010
 2021
 2028
@@ -7302,13 +7316,29 @@ Zollkontingentes
 9080
 9099
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-[2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
 51
 
 916.01
 
+Nummer des
+Zollkontingentes
+
 Landwirtschaft
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
+[2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
 9. Marktordnung Tiefkühlgemüse
 Nummer des
@@ -7340,6 +7370,22 @@ Zollkontingentes
 
 Erzeugnis
 
+17
+
+Äpfel, Birnen und Quitten, frisch
+
+18
+
+Aprikosen, Kirschen, Pflaumen
+(einschliesslich Zwetschgen) und
+Schlehen, frisch
+
+19
+
+Andere Früchte, frisch
+
+52
+
 Tarifnummer(n)
 
 Umfang des
@@ -7350,10 +7396,6 @@ Zollkontingentes
 
 [1]
 
-17
-
-Äpfel, Birnen und Quitten, frisch
-
 0808. 1021
 1022
 1031
@@ -7362,23 +7404,6 @@ Zollkontingentes
 2022
 2031
 2032
-
-15 800
-[2]
-
-18
-
-Aprikosen, Kirschen, Pflaumen
-(einschliesslich Zwetschgen) und
-Schlehen, frisch
-
-16 340
-[2]
-
-19
-
-Andere Früchte, frisch
-
 0809. 1011
 1018
 1091
@@ -7404,18 +7429,12 @@ ex
 2021
 ex
 2030
-ex
-3010
-ex
-3011
-ex
-3020
 
-[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-[2] Die Überschreitung der Zollkontingentsmenge ist möglich
-[3] Ohne Produkte zur industriellen Weiterverarbeitung
+15 800
+[2]
 
-52
+16 340
+[2]
 
 13 360
 [2]
@@ -7424,6 +7443,33 @@ ex
 916.01
 
 Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
+ex
+ex
+ex
+
+3010
+3011
+3020
+
+[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+[2] Die Überschreitung der Zollkontingentsmenge ist möglich
+[3] Ohne Produkte zur industriellen Weiterverarbeitung
 
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
@@ -7490,11 +7536,6 @@ ex
 9041
 9051
 9071
-9081
-2202. 9021
-9051
-9071
-2206. 0011
 
 3100
 
@@ -7517,13 +7558,37 @@ Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)
 autonomes Zollkontingent
 
-[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-
 53
 
 916.01
 
 Landwirtschaft
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
+9081
+2202. 9021
+9051
+9071
+2206. 0011
+[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
 Nummer des
@@ -7587,6 +7652,7 @@ Tarifnummer(n)
 
 Umfang des
 Zollkontingentes (hl)
+[1]
 
 22
 
@@ -7602,11 +7668,32 @@ Traubensaft
 [2]
 
 23, 24 und 25
-(ab 1.1.2001)
 
 Wein
 
 2204. 2121
+
+1 700 000
+
+54
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes (hl)
+[1]
+
+(ab 1.1.2001)
+
 2131
 2141
 2921
@@ -7614,18 +7701,8 @@ Wein
 2931
 2932
 
-1 700 000
-
-[1]
-
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-54
-
-916.01
-
-Agrareinfuhrverordnung
 
 14. Zubereitungen der für die Tierfütterung verwendeten Art
 Nummer des
@@ -7689,7 +7766,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 532
+Anhang 534
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht für Einfuhren
@@ -7728,7 +7805,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-32
+34
 
 56
 
@@ -7764,7 +7841,7 @@ Agrareinfuhrverordnung
 
 916.01
 
-Anhang 633
+Anhang 635
 (Art. 26)
 
 Einfuhren im Reisendenverkehr
@@ -7800,7 +7877,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-33
+35
 
 insgesamt 0,5 kg
 
@@ -7826,12 +7903,12 @@ in Kraft seit 1. März 2002 (RS 631.251.1).
 
 Landwirtschaft
 
-Anhang 734
+Anhang 736
 (Art. 31)
 
 Verzeichnis der anwendbaren Gebührensätze
 im Warenverkehr mit dem Ausland
-Für Einfuhren mit Generaleinfuhrbewilligung werden folgende Löschungsgebühren35 erhoben:
+Für Einfuhren mit Generaleinfuhrbewilligung werden folgende Löschungsgebühren37 erhoben:
 Warengruppen
 
 a.
@@ -7847,8 +7924,8 @@ i.
 j.
 k.
 
-34
-35
+36
+37
 
 58
 
