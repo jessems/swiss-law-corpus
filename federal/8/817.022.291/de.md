@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337"
 title: "Verordnung des EDI vom 26. Juni 1995 über Speisepilze (Pilzverordnung, VSp)"
 short: "VSp"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3337_3337_3337-20020501-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3337_3337_3337-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,11 @@ Verordnung des EDI
 817.022.291
 
 (Pilzverordnung, VSp)
-vom 26. Juni 1995 (Stand am 7. Mai 2002)
+vom 26. Juni 1995 (Stand am 2. März 2004)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 201 der Lebensmittelverordnung vom 1. März 19952 (LMV),
 verordnet:
-
 Art. 13
 
 Positivliste und Bewilligungen
@@ -64,16 +63,16 @@ Pilze, bei denen sich die gestochenen Stellen nicht ausschneiden lassen.
 
 AS 1995 3337
 1
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
-781).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 781).
 2
 SR 817.02
 3
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
-781).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 781).
 4
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
-781).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 781).
 
 1
 
@@ -108,13 +107,14 @@ b.
 
 nicht mit anderen Zutaten vermischt werden.
 
-2 Getrocknete Pilze müssen in ihrer Art makroskopisch erkennbar bleiben. Der An-
+2 Getrocknete
 
-teil an Pilzteilen, der ein Sieb von 5 (± 0,25) mm Maschenweite passiert (Pilzbruch),
-darf 6 Massenprozent nicht überschreiten.
+Pilze müssen in ihrer Art makroskopisch erkennbar bleiben. Der
+Anteil an Pilzteilen, der ein Sieb von 5 (± 0,25) mm Maschenweite passiert (Pilzbruch), darf 6 Massenprozent nicht überschreiten.
+
 3 Der Wassergehalt von getrockneten Pilzen, mit Ausnahme der Shiitake-Pilze, darf
-folgende Werte nicht überschreiten:
 
+folgende Werte nicht überschreiten:
 a.
 
 gefriergetrocknete Pilze 6 Massenprozent
@@ -129,9 +129,11 @@ Art. 6
 
 Pilzgranulat und Pilzpulver
 
-1 Pilzgranulat und Pilzpulver dürfen nur aus Pilzen hergestellt werden, die in An-
+1 Pilzgranulat
 
-hang 1, Spalte C.1, genannt sind.
+und Pilzpulver dürfen nur aus Pilzen hergestellt werden, die in
+Anhang 1, Spalte C.1, genannt sind.
+
 2 Pilzgranulat und Pilzpulver dürfen nur nach Arten getrennt und nicht mit anderen
 
 Zutaten vermischt an Konsumentinnen oder Konsumenten abgegeben werden.
@@ -158,7 +160,8 @@ b.
 die gemäss Zusatzstoffverordnung vom 26. Juni 19956 durch das Eidgenössische Departement des Innern zugelassenen Zusatzstoffe.
 
 Aufgehoben durch Ziff. I der V vom 27. März 2002 (AS 2002 781).
-SR 817.021.22
+[AS 1995 3218, 1997 1481, 1995 530, 2000 351]. Heute: die V des EDI vom
+27. März 2002 (SR 817.021.22).
 
 817.022.291
 
@@ -177,15 +180,17 @@ Pilzpasten
 genannt sind.
 2 Die Herstellung von Pasten aus gemischten Pilzen ist verboten.
 3 Vorverpackten Pilzpasten dürfen, ausser Kochsalz und Speiseöl, keine Zutaten
-beigemischt werden, die nicht von Pilzen stammen.
 
+beigemischt werden, die nicht von Pilzen stammen.
 Art. 9
 
 Garniermassen auf Pilzbasis
 
-1 Für Garniermassen auf Pilzbasis dürfen nur Pilze verwendet werden, die in An-
+1 Für
 
-hang 1, Spalten C.3 und C.4, genannt sind.
+Garniermassen auf Pilzbasis dürfen nur Pilze verwendet werden, die in
+Anhang 1, Spalten C.3 und C.4, genannt sind.
+
 2 Die Sachbezeichnung lautet: «Garniermasse auf Basis von X» (X = Pilzart). Der
 
 Pilzanteil in der Garniermasse ist in Massenprozenten neben der Sachbezeichnung
@@ -221,23 +226,24 @@ zentrat» (X = Pilzart).
 8
 
 SR 941.281
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai
-2002 (AS 2002 781).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 27. März 2002, in Kraft seit
+1. Mai 2002 (AS 2002 781).
 
 3
 
 817.022.291
-
 Art. 11
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
 Küchenfertige Lebensmittel mit Pilzen
 
-1 Für küchenfertige Lebensmittel, die Pilze enthalten, dürfen nur kultivierte (An-
+1 Für
 
-hang 1, Spalte A) oder kontrollierte wildgewachsene (Anhang 1, Spalten B.1 und
+küchenfertige Lebensmittel, die Pilze enthalten, dürfen nur kultivierte
+(Anhang 1, Spalte A) oder kontrollierte wildgewachsene (Anhang 1, Spalten B.1 und
 C.1–C.4) Pilze verwendet werden.
+
 2 Für die Zubereitung von Pilzen für küchenfertige Lebensmittel gelten die Anforde-
 
 rungen der Artikel 2–9 sinngemäss.
@@ -256,11 +262,13 @@ a.
 
 b.
 
-«getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der Anteil an Trüffeln mindestens 1 Massenprozent, bezogen auf das Endprodukt,
-beträgt.
+«getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der
+Anteil an Trüffeln mindestens 1 Massenprozent, bezogen auf das Endprodukt, beträgt.
 
 3 Lebensmittel, deren Anteil an Trüffeln weniger als 1 Massenprozent, bezogen auf
-das Endprodukt, beträgt, dürfen nicht mit einem besonderen Hinweis auf Trüffel gekennzeichnet werden.
+
+das Endprodukt, beträgt, dürfen nicht mit einem besonderen Hinweis auf Trüffel
+gekennzeichnet werden.
 4 Als «Jus de truffes» wird der flüssige Extrakt bezeichnet, der durch das erstmalige
 
 Sterilisieren von ganzen Trüffeln oder Trüffelteilen der Arten Tuber melanosporum
@@ -315,8 +323,8 @@ Speisepilze und speisepilzhaltige Lebensmittel, die nach bisherigem Recht herges
 10
 11
 
-Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
-781).
+Fassung gemäss Ziff. I der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 781).
 Fassung gemäss Ziff. I der V des EDI vom 13. Juni 1997 (AS 1997 1483).
 AS 2002 781
 
@@ -336,17 +344,17 @@ Pilzname deutsch
 
 Agaricus
 Champignons, Egerlinge
-Sommeraestivalis (Moell.) Moell.
-arvensis Schff.: Fr.
+aestivalis (Moell.) Moell.
+Sommerarvensis Schff.: Fr.
 Schaf-, Weisser Anisaugustus Fr.
 Riesenbisporus (Lge.) Sing.
 weisser und brauner Zucht(et varietates)
 campester (L.) Fr.
 Wiesen-, Feldhaemorrhoidarius Kalchbr.:
 Grosser Wald-, BlutSchulz.
-macrosporus (Moell.:
+macrosporus (Moell.: Schff.)
 Grossporiger
-Schff.) Pilat
+Pilat
 silvaticus Schff.: Secr.
 Waldsilvicola (Vitt.) Sacc.
 Dünnfleischiger Anis-
@@ -373,39 +381,98 @@ Perlpilz
 x
 x
 
+Armillariella
+mellea (Vahl: Fr.) Karst.
+
 Hallimasch
 
 x
 
-Boletus
-aereus Bull.: Fr.
-appendiculatus Schff.
-edulis Bull.: Fr.
-erythropus (Fr.: Fr.)
-Krombholz
-mamorensis Redeuilh
-pinophilus Pilat et Dermek
-reticulatus Schff.
-Calocybe
-gambosa (Fr.) Singer
+Auricularia
+polytrichia (Mont.) Sacc.
 
-Röhrlinge
-Schwarzer Steinpilz,
-Weisser Bronzeröhrling
-Gelber Bronzeröhrling
-Herren-, Steinpilz
-Schusterpilz
+Vielhaariges Judasohr
+
 Marokkanischer
 Kiefernsteinpilz
 Sommersteinpilz
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+x
+
 Schönköpfe
 Maipilz, Mairitterling
 
+x
+
 Calvatia
-Bauchpilze
 utriformis (Bull.: Pers.) Jaap
+
+Bauchpilze
 Getäfelter Grossstäublig
-12
+
+x
 
 6
 
@@ -413,11 +480,10 @@ x
 
 x
 
-x
+Calocybe
+gambosa (Fr.) Singer
 
-x
-
-x
+12
 
 x
 
@@ -428,8 +494,12 @@ Amanita
 caesarea (Scop.: Fr.) Pers.
 rubescens Pers.: Fr.
 
-Vielhaariges Judasohr,
-Mu-Err
+appendiculatus Schff.
+edulis Bull.: Fr.
+erythropus (Fr.: Fr.) Krombholz
+mamorensis Redeuilh
+pinophilus Pilat et Dermek
+reticulatus Schff.
 
 x
 
@@ -438,8 +508,12 @@ x
 Ackerlinge, Erdschüpplinge
 Südlicher
 
-Auricularia
-polytrichia (Mont.) Sacc.
+Röhrlinge
+Schwarzer Steinpilz,
+Weisser Bronzeröhrling
+Gelber Bronzeröhrling
+Herren-, Steinpilz
+Schusterpilz
 
 x
 
@@ -449,74 +523,13 @@ x
 Agrocybe
 aegerita (Brig.) Sing.
 
-Armillariella
-mellea (Vahl: Fr.) Karst.
+Boletus
+aereus Bull.: Fr.
 
 x
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-
-Fassung gemäss Ziff. II der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
-781).
+Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 1099).
 
 817.022.291
 
@@ -528,7 +541,7 @@ Pilzname deutsch
 
 Cantharellus
 cibarius (Fr.)
-cinercus Pers.: Fr.
+cinereus Pers.: Fr.
 tubaeformis (Fr.)
 xanthopus (Pers.) Duby
 
@@ -762,7 +775,7 @@ x
 
 x
 
-Judasohr, Black Fungus
+Judasohr
 
 x
 
@@ -809,41 +822,38 @@ Watling
 pratensis (Pers.: Fr.) Murrill
 Orangepunicea (Fr.: Fr.) Kummer
 Grösster
-virginea (Wulf.: Fr.) Orten
+virginea (Wulf.: Fr.) Orten et
 Glasigweisser
-et Watling
+Watling
+
+x
+x
+x
+x
+x
+
 Hygrophorus
+Schnecklinge
 agathosmus (Fr.) Fr.
-camarophyllus
-(Alb.+Schw.: Fr.) Dumée et
-al.
+Wohlriechender
+camarophyllus (Alb.+Schw.:
+Russbrauner
+Fr.) Dumée et al.
 discoideus (Pers.: Fr.) Fr.
+Braunscheibiger
 hypothejus (Fr.: Fr.) Fr.
-marzuolus (Fr.) Bres.
+Frostmarzuolus (Fr.) Bres.
+März-, Schneepilz
 nemoreus (Pers.: Fr.) Fr.
-pudorinus (Fr.) Fr.
-pustulatus (Pers.: Fr.) Fr.
+Waldpudorinus (Fr.) Fr.
+Orangepustulatus (Pers.: Fr.) Fr.
+Schwarzpunktierter
 tephroleucus (Pers.: Fr.) Fr.
+Aschgrauer
 Kuehneromyces
 mutabilis (Schff.: Fr.)
 Sing.+Smith
 
-x
-x
-x
-x
-
-Schnecklinge
-Wohlriechender
-Russbrauner
-
-x
-x
-
-Braunscheibiger
-FrostMärz-, Schneepilz
-WaldOrangeSchwarzpunktierter
-Aschgrauer
 Stockschwämmchen
 
 Laccaria
@@ -857,26 +867,18 @@ Rötlicher, Roter
 Lactarius
 deliciosus (L.) Gray
 deterrimus Gröger
+ligniotus Fr. in Lindblad
 
 Milchlinge
 Echter, Edelreizker
 Bitterer, Fichtenreizker
+Mohrenkopf
 
 8
 
 x
-
 x
 
-x
-
-x
-x
-x
-x
-x
-x
-x
 x
 
 x
@@ -885,16 +887,32 @@ x
 x
 x
 x
-
+x
+x
 x
 x
 
 x
+
+x
+x
+x
+x
 x
 
 x
 x
+x
 
+x
+x
+x
+
+x
+x
+x
+
+x
 x
 x
 
@@ -904,7 +922,6 @@ Pilzverordnung
 
 Pilzname lateinisch
 
-ligniotus Fr. in Lindblad
 picinus Fr. ss. Quél.
 salmonicolor Heim+Lecl.
 sanguifluus Fr.
@@ -918,14 +935,12 @@ Pilzname deutsch
 
 A B.1 B.2 C.1 C.2 C.3 C.4
 
-Mohrenkopf
 Pechschwarzer
 Lachsreizker
 Blutreizker
 Halbblutreizker
 Milchbrätling
 
-x
 x
 x
 x
@@ -939,7 +954,8 @@ Shiitake-Pilz
 
 Lepista
 
-Rötelritterlinge, trichterlinge
+Rötelritterlinge,
+-trichterlinge
 Fuchsiger Trichterling
 Veilchenritterling
 Violetter Ritterling
@@ -985,15 +1001,6 @@ oreades (Bolt.: Fr.) Fr.
 Schwindlinge
 Nelken-, Feld-
 
-Melanoleuca
-brevipes (Bull.: Fr.) Pat.
-cognata (Fr.) K.+M.
-
-Weichritterlinge
-Kurzstieliger
-Frühlings-, Falber-
-
-x
 x
 x
 x
@@ -1005,9 +1012,7 @@ x
 x
 x
 x
-x
 
-x
 x
 x
 x
@@ -1021,8 +1026,8 @@ Rauhfüsse
 carpini (Schulz in Michael)
 Hainbuchpilz
 Moser: Reid
-duriusculum (Schulz.: in
-PappelFr.) Sing.
+duriusculum (Schulz.: in Fr.)
+PappelSing.
 rufum (Schff.) Kreisel
 Espenrotkappe, Kapuziner
 scabrum (Bull.: Fr.) Gray
@@ -1038,7 +1043,6 @@ x
 x
 x
 x
-x
 
 x
 x
@@ -1070,20 +1074,6 @@ x
 x
 
 x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
 x
 x
 x
@@ -1095,7 +1085,13 @@ x
 x
 
 x
+
 x
+
+x
+
+x
+
 x
 x
 x
@@ -1104,35 +1100,36 @@ x
 
 x
 x
+x
+x
+x
+
+x
+
 x
 
 9
 
 817.022.291
 
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Pilzname lateinisch
 
+Pilzname deutsch
+
+Melanoleuca
+brevipes (Bull.: Fr.) Pat.
+cognata (Fr.) K.+M.
 grammopodia (Bull.: Fr.)
 Pat.
 melaleuca (Pers.: Fr.) Murr.
 subalpina (Britz.)
 Brsky.+Stangl.
 
-Lebensmittelpolizei und Gebrauchsgegenstände
-
-Pilzname deutsch
-
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-Rillstieliger
-
-x
-
-Gemeiner
-Almen-
-
-x
-x
+Weichritterlinge
+Kurzstieliger
+Frühlings-, FalberRillstieliger
 
 Morchella
 conica Pers.
@@ -1154,6 +1151,18 @@ Klebriger Schüppling,
 Namekotakepilz,
 gezüchtetes, chinesisches,
 japanisches Stockschwämmchen
+
+A B.1 B.2 C.1 C.2 C.3 C.4
+
+x
+x
+x
+
+Gemeiner
+Almen-
+
+x
+x
 
 x
 
@@ -1189,15 +1198,32 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 Pleurotus
-Seitlinge
 cornucopiae (Paul.: Pers.)
-Rillstieliger
 Rolland
 eryngii (DC.: Fr.) Quél. ssp.
-Kräuternebrodensis (Inz.) Sacc.
+nebrodensis (Inz.) Sacc.
 ostreatus (Jacq.: Fr.)
-AusternKummer (et varietates)
+Kummer (et varietates)
+
+Seitlinge
+Rillstieliger
 
 x
 
@@ -1211,7 +1237,7 @@ x
 
 x
 
-x
+Kräuter-
 
 x
 
@@ -1225,19 +1251,7 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+Austern-
 
 x
 
@@ -1276,41 +1290,20 @@ rötliche Wurzeltrüffel
 Rhodocybe
 gemina (Fr.) Kuiper et
 Noordeloos
+Rozites
+caperatus (Pers.: Fr.) Karst.
 
-x
+10
 
 Tellerlinge, Bitterlinge
 Würziger Tellerritterling
 
-x
-
-Rozites
-caperatus (Pers.: Fr.) Karst.
-
 Zigeuner, Reifpilz
 
 x
-
-Russula
-aurea Pers.
-cyanoxantha (Schff.) Fr.
-integra (L.) Fr.
-mustelina Fr.
-olivacea (Schff.) Fr.
-vesca Fr.
-
-Täublinge
-GoldFrauenBrauner LederWieselOlivbrauner
-Fleischroter Speise-
-
-x
-x
-x
-x
-x
 x
 
-10
+x
 
 817.022.291
 
@@ -1320,9 +1313,18 @@ Pilzname lateinisch
 
 Pilzname deutsch
 
+Russula
+aurea Pers.
+cyanoxantha (Schff.) Fr.
+integra (L.) Fr.
+mustelina Fr.
+olivacea (Schff.) Fr.
+vesca Fr.
 virescens (Schff.) Fr.
 
-Gefelderter Grün-
+Täublinge
+GoldFrauenBrauner LederWieselOlivbrauner
+Fleischroter SpeiseGefelderter Grün-
 
 Sarcodon
 imbricatus (L.: Fr.) Karst.
@@ -1343,6 +1345,21 @@ A B.1 B.2 C.1 C.2 C.3 C.4
 
 x
 x
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+Porlinge
+Semmel-
 
 x
 
@@ -1357,6 +1374,14 @@ x
 Breitblättrige Glucke
 x
 Krause Glucke, Fette Henne x
+
+Stropharia
+rugosoannulata Farlow
+in Murr.
+
+Träuschlinge
+Rotbrauner Riesen-,
+Braunkappe
 
 Suillus
 bovinus (L.: Fr.) Roussel
@@ -1376,66 +1401,6 @@ Terfezia
 arenaria (Moris) Trappe
 boudieri Chat.
 pfeilii Hennings
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
 Tremella
 fuciformis Berk.
 
@@ -1452,49 +1417,6 @@ Krokodilritterling,
 Matsutake
 Schwarzfaseriger
 
-x
-x
-
-x
-
-Trüffel
-SommerHerbst-
-
-x
-
-x
-
-x
-
-Ustilago
-maydis Fr.
-
-x
-
-x
-
-Träuschlinge
-Rotbrauner Riesen-,
-Braunkappe
-
-Tuber
-aestivum Vitt.
-f. uncinatum (Chat.) Montecchi et Borelli
-albidum Pico
-(syn.: Tuber borchii Vitt.)
-brumale Vitt.
-magnatum (Pico) Vitt.
-melanosporum Vitt.
-
-x
-
-Porlinge
-Semmel-
-
-Stropharia
-rugosoannulata Farlow
-in Murr.
-
 portentosum (Fr.) Quél.
 
 x
@@ -1503,6 +1425,32 @@ x
 
 x
 x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 x
 
 x
@@ -1520,23 +1468,6 @@ x
 x
 
 x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
 x
 
 x
@@ -1552,15 +1483,27 @@ x
 x
 
 x
+x
+
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
 
 x
 
 x
 
-WinterPiemont-, AlbaPerigordMaispilz
+x
 
-x
-x
 x
 
 x
@@ -1579,6 +1522,25 @@ Pilzname lateinisch
 
 Pilzname deutsch
 
+Tuber
+aestivum Vitt.
+f. uncinatum (Chat.) Montecchi et Borelli
+albidum Pico
+(syn.: Tuber borchii Vitt.)
+brumale Vitt.
+magnatum (Pico) Vitt.
+melanosporum Vitt.
+
+Trüffel
+SommerHerbst-
+
+Ustilago
+maydis Fr.
+
+A B.1 B.2 C.1 C.2 C.3 C.4
+
+WinterPiemont-, AlbaPerigordMaispilz
+
 Verpa
 bohemica (Krombholz)
 Schroeter
@@ -1593,52 +1555,92 @@ Scheidlinge
 Reisstroh-
 
 Xerocomus
-badius (Fr.: Fr.) Kühner:
-Gilb.
-chrysenteron (Bull.) Quél.
-f. rubellus Oolbekkink
-subtomentosus (L.: Fr.)
-Quél.
-
 Filzröhrlinge
-Maronen-
-
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-RotfussBlutroter
+badius (Fr.: Fr.) Kühner:
+MaronenGilb.
+chrysenteron (Bull.) Quél.
+Rotfussf. rubellus Oolbekkink
+Blutroter
+subtomentosus (L.: Fr.) Quél.
 Ziegenlippe
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 x
@@ -1656,34 +1658,21 @@ Für den direkten Verkauf am Marktstand (Wochenmarkt) sind nur die Speisepilze d
 3.
 
 Die Spaltenbezeichnungen bedeuten:
-
-4.
-
 A
-
 Speisepilze, die kultiviert werden dürfen;
-
-B.1 und B.2
-
-Speisepilze, die frisch abgegeben werden dürfen;
-
+B.1 und B.2 Speisepilze, die frisch abgegeben werden dürfen;
 C.1
-
 Speisepilze, die getrocknet abgegeben werden dürfen;
-
 C.2
-
 Speisepilze, die tiefgekühlt abgegeben werden dürfen;
-
 C.3
-
 Speisepilze, die in Nasskonserven und Garniermassen
 abgegeben werden dürfen;
-
 C.4
-
 Speisepilze, die nur in Garniermassen abgegeben werden
 dürfen.
+
+4.
 
 Wildgewachsene frische Speisepilze, die für den Eigenkonsum geeignet
 sind, aber nicht gewerbsmässig gesammelt und verwendet werden dürfen:
@@ -1704,24 +1693,34 @@ Alle Angaben gelten als Höchstwerte in Massenprozent im Prüflos:
 Handelsform
 
 Art des Fehlers
-MineraOrganische Verkohlte
-Verschim- Madig perforierte Pilze
-lische Ver Verunreini- oder ange- melte Pilze,
-unreinigung gung1)
-kohlte Pilze von blossem
-Auge sichtbar
+Mineralische Ver
+unreinigung
+
+Organische Verkohlte
+oder angeVerunreikohlte
+nigunga)
+Pilze
+
+Verschimmelte
+Pilze, von
+blossem
+Auge
+sichtbar
+
+Madig perforierte Pilze
+
 Total
 
 davon
 schwere
-Beschädigungen2)
+Beschädigungenb)
 
 Frische Speisepilze
 – aus Kulturen stammende 0,5
 – wildgewachsene
 1
 
-83)
+8c)
 0,3
 
 –
@@ -1773,7 +1772,7 @@ Getrocknete Speisepilze
 0,5
 –
 
-–
+d)
 
 Pilzgranulat und Pilzpulver 2
 
@@ -1808,12 +1807,10 @@ inkl. Pilzpasten
 0,5
 2
 
-4)
-
-1)
-2)
-3)
-4)
+a)
+b)
+c)
+d)
 
 Verunreinigungen pflanzlicher Herkunft
 vier und mehr Einstiche pro Pilz
@@ -1822,8 +1819,10 @@ Differenz zu 15 Prozent Gesamtfehler
 
 13
 
-Fassung gemäss Ziff. II der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
-781).
+Fassung gemäss Ziff. II der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 781).
+
+–
 
 13
 

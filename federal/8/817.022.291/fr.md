@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337"
 title: "Ordonnance du DFI du 26 juin 1995 sur les champignons (Ordonnance sur les champignons, OCh)"
 short: "OCh"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3337_3337_3337-20020501-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3337_3337_3337-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,11 @@ sur les champignons1
 817.022.291
 
 (Ordonnance sur les champignons, OCh)
-du 26 juin 1995 (Etat le 7 mai 2002)
+du 26 juin 1995 (Etat le 2 mars 2004)
 
 Le Département fédéral de l’intérieur,
-vu l’article 201 de l’ordonnance du 1er mars 19952 sur les denrées alimentaires
-(ODAl),
+vu l’art. 201 de l’ordonnance du 1er mars 1995 sur les denrées alimentaires (ODAl)2,
 arrête:
-
 Art. 13
 
 Liste positive et autorisations
@@ -31,12 +29,13 @@ Liste positive et autorisations
 
 comestibles.
 2 L’Office fédéral de la santé publique (office) peut, sur demande motivée, autoriser
+
 d’autres espèces de champignons et en déterminer la forme de commercialisation.
 Les dispositions de l’art. 3, al. 3, 4 et 6 à 8 ODAl sont applicables par analogie.
 3 Le détenteur d’une autorisation doit communiquer à l’office, spontanément et sans
+
 délai, toute nouvelle connaissance concernant d’éventuels effets nocifs sur la santé
 que pourrait présenter l’espèce.
-
 Art. 24
 
 Principe
@@ -87,10 +86,10 @@ c.
 
 les champignons dont les endroits piqués ne peuvent être coupés.
 
-3 Pour le transport et pour la remise au consommateur, les champignons frais doi-
+3 Pour le transport et pour la remise au consommateur, les champignons frais doivent
 
-vent être stockés dans des récipients plats de sorte qu’ils ne soient pas endommagés
-ou salis.
+être stockés dans des récipients plats de sorte qu’ils ne soient pas endommagés ou
+salis.
 4 ... 5
 
 Art. 4
@@ -115,25 +114,20 @@ ne pas être mélangés à d’autres ingrédients.
 2 Les champignons séchés doivent rester macroscopiquement reconnaissables. La
 
 part en débris de champignons, c’est-à-dire les fragments qui passent à travers un
-tamis à mailles de 5 (±0,25) mm, ne doit pas dépasser 6 pour cent masse.
+tamis à mailles de 5 (±0,25) mm, ne doit pas dépasser 6 % masse.
 3 La teneur en eau des champignons séchés, à l’exception des champignons Shiitake,
 
 ne doit pas dépasser les valeurs suivantes:
 a.
 
-champignons lyophilisés
-
-6 pour cent masse;
+champignons lyophilisés 6 % masse;
 
 b.
 
-champignons séchés à l’air
+champignons séchés à l’air 12 % masse.
 
-12 pour cent masse.
+4 La teneur en eau des champignons Shiitake ne doit pas dépasser 13 % masse.
 
-4 La teneur en eau des champignons Shiitake ne doit pas dépasser 13 pour cent
-
-masse.
 Art. 6
 
 Granulé de champignons et poudre de champignons
@@ -142,21 +136,11 @@ Granulé de champignons et poudre de champignons
 
 qu’à partir des champignons figurant dans la colonne C.1 de l’annexe 1.
 2 Le granulé et la poudre de champignons remis au consommateur doivent provenir
+
 d’une même espèce; ils ne doivent pas être mélangés avec d’autres ingrédients.
 3 Le granulé de champignons et la poudre de champignons doivent être stockés à
 
-l’abri de l’humidité. La teneur en eau ne doit pas dépasser 9 pour cent masse.
-
-5
-
-2
-
-Abrogé par le ch. I de l'O du DFI du 27 mars 2002 (RO 2002 781).
-
-817.022.291
-
-Champignons
-
+l’abri de l’humidité. La teneur en eau ne doit pas dépasser 9 % masse.
 Art. 7
 
 Champignons en conserve
@@ -164,6 +148,17 @@ Champignons en conserve
 1 Pour le blanchiment des champignons destinés à être mis en conserve peuvent être
 
 employés:
+
+5
+
+2
+
+Abrogé par le ch. I de l’O du DFI du 27 mars 2002 (RO 2002 781).
+
+817.022.291
+
+Champignons
+
 a.
 
 le sel comestible;
@@ -171,7 +166,7 @@ le sel comestible;
 b.
 
 les additifs admis par le Département fédéral de l’intérieur, conformément à
-l’ordonnance du 26 juin 19956 sur les additifs.
+l’ordonnance du 26 juin 1995 sur les additifs6.
 
 2 Sur l’emballage des conserves contenant principalement un mélange de champi-
 
@@ -188,8 +183,8 @@ Pâtes de champignons
 figurant dans la colonne C.3 de l’annexe 1.
 2 Il est interdit de fabriquer de la pâte à partir d’un mélange de champignons.
 3 A l’exception du sel comestible et de l’huile comestible, il est interdit d’ajouter des
-ingrédients ne provenant pas de champignons aux pâtes de champignons préemballées.
 
+ingrédients ne provenant pas de champignons aux pâtes de champignons préemballées.
 Art. 9
 
 Masses à garnir à base de champignons
@@ -197,8 +192,11 @@ Masses à garnir à base de champignons
 1 Seuls les champignons figurant dans les colonnes C.3 et C.4 de l’annexe 1 peuvent
 
 être employés pour la fabrication de masses à garnir à base de champignons.
-2 La dénomination spécifique est ainsi libellée: «Masse à garnir à base de X»
+2 La
+
+dénomination spécifique est ainsi libellée: «Masse à garnir à base de X»
 (X=nom de l’espèce). La part de champignons dans la masse à garnir doit être indiquée en pour-cent masse à côté de la dénomination spécifique.
+
 3 Il est interdit de fabriquer de la masse à garnir à base de champignons à partir d’un
 
 mélange de champignons.
@@ -209,17 +207,19 @@ Extraits de champignons et concentrés de champignons
 1 Les extraits de champignons sont obtenus à l’aide d’eau de boisson ou de graisses
 
 comestibles. Ils peuvent être conservés au moyen de sel comestible.
-2 Les concentrés de champignons sont des extraits de champignons par concentra-
+2 Les concentrés de champignons sont des extraits de champignons par concentration
 
-tion jusqu’à obtention d’un liquide visqueux, avec adjonction éventuelle de sel comestible comme agent conservateur.
+jusqu’à obtention d’un liquide visqueux, avec adjonction éventuelle de sel comestible comme agent conservateur.
 3 Les poudres de concentrés de champignons sont le produit de la dessiccation d’un
 
 extrait de champignons.
+
 6
 7
 8
 
-RS 817.021.22
+[RO 1995 3218, 1997 1481, 1998 530, 2000 351. RO 2002 1201 art. 10 al. 1].
+Voir actuellement l’O du du 27 mars 2002 (RS 817.021.22).
 RS 941.281
 Nouvelle teneur de la phrase selon le ch. I de l’O du DFI du 27 mars 2002, en vigueur
 depuis le 1er mai 2002 (RO 2002 781).
@@ -230,12 +230,14 @@ depuis le 1er mai 2002 (RO 2002 781).
 
 Police des denrées alimentaires et de divers objets usuels
 
-4 Les extraits de champignons et les concentrés de champignons ne doivent être fa-
-
-briqués qu’à partir de champignons cultivés (annexe 1, colonne A) ou à partir de
+4 Les extraits de champignons et les concentrés de champignons ne doivent être
+fabriqués qu’à partir de champignons cultivés (annexe 1, colonne A) ou à partir de
 champignons sauvages contrôlés (annexe 1, colonnes B1 et B2).
-5 La teneur des extraits et des concentrés de champignons en sel comestible ne dépassera pas 20 pour cent masse; celle des poudres de concentrés de champignons 5
-pour cent masse. La teneur des poudres de concentrés de champignons en eau ne dépassera pas 9 pour cent masse.
+5 La teneur des extraits et des concentrés de champignons en sel comestible ne
+
+dépassera pas 20 % masse; celle des poudres de concentrés de champignons 5 %
+masse. La teneur des poudres de concentrés de champignons en eau ne dépassera pas
+9 % masse.
 6 La dénomination spécifique est ainsi libellée: «Extrait de X» ou «Concentré de X»
 
 (X=nom de l’espèce).
@@ -247,8 +249,8 @@ Mets pré-cuisinés, contenant des champignons
 
 être utilisés les champignons cultivés (annexe 1, colonne A) et les champignons sauvages contrôlés (annexe 1, colonnes B.1 et C.1 à C.4).
 2 La préparation des champignons destinés à entrer dans la composition d’un met
-pré-cuisiné doit satisfaire, par analogie, aux exigences des articles 2 à 9.
 
+pré-cuisiné doit satisfaire, par analogie, aux exigences des art. 2 à 9.
 Art. 12
 
 Aliments truffés, jus de truffes
@@ -257,26 +259,25 @@ Aliments truffés, jus de truffes
 
 l’annexe 1 peuvent être mis dans le commerce sous la dénomination «truffes».
 2 Les denrées alimentaires contenant des truffes doivent être étiquetées comme il
-suit:
 
+suit:
 a.
 
-«truffé» ou «avec truffes» si la part en truffes est d’au moins 3 pour cent
-masse par rapport au produit fini;
+«truffé» ou «avec truffes» si la part en truffes est d’au moins 3 % masse par
+rapport au produit fini;
 
 b.
 
-«truffé à X%» ou «avec X% de truffes» si la part en truffes est d’au moins
+«truffé à X %» ou «avec X % de truffes» si la part en truffes est d’au moins
 1 pour cent masse par rapport au produit fini.
 
-3 Les denrées alimentaires dont la teneur en truffes est inférieure à 1 pour cent masse
-
-par rapport au produit fini ne devront pas porter d’indication suggérant la présence
-de truffes.
+3 Les denrées alimentaires dont la teneur en truffes est inférieure à 1 % masse par
+rapport au produit fini ne devront pas porter d’indication suggérant la présence de
+truffes.
 4 Le «jus de truffes» est le liquide extrait par stérilisation de truffes entières ou en
 
 morceaux des espèces Tuber melanosporum ou Tuber brumale, lors de la première
-ébullition. L’adjonction de sel comestible (au maximum 5% masse), d’épices ou
+ébullition. L’adjonction de sel comestible (au maximum 5 % masse), d’épices ou
 d’eau-de-vie est autorisée.
 Art. 13
 
@@ -318,8 +319,8 @@ Dispositions finales
 
 1 Les champignons et les denrées alimentaires contenant des champignons comes-
 
-tibles peuvent être fabriqués, emballés, ou importés selon l’ancien droit jusqu’au 31
-décembre 1997. Ils peuvent être remis au consommateur selon l’ancien droit jusqu’au 31 décembre 1998.10
+tibles peuvent être fabriqués, emballés, ou importés selon l’ancien droit jusqu’au
+31 décembre 1997. Ils peuvent être remis au consommateur selon l’ancien droit jusqu’au 31 décembre 1998.10
 2 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
 Disposition transitoire de la modification du 27 mars 200211
@@ -376,7 +377,9 @@ des forêts
 silvicola (Vitt.) Sacc.
 des bois
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+A
+
+B.1 B.2 C.1 C.2 C.3 C.4
 
 x
 
@@ -413,14 +416,16 @@ pinophilus Pilat et Dermek
 reticulatus Schff.
 Calocybe
 gambosa (Fr.) Singer
+
 12
 
 6
 
 Bolet
 tête de nègre
-appendiculé
-comestible, Cèpe de Bordeaux
+Appendiculé
+comestible, Cèpe de
+Bordeaux
 à pied rouge
 de Mamora (Maroc)
 Cèpe des pins
@@ -459,8 +464,7 @@ x
 Pholiote
 du peuplier
 
-Oreille de bois poilue,
-Mu-Err
+Oreille de bois poilue
 
 x
 
@@ -535,8 +539,8 @@ x
 x
 x
 
-Nouvelle teneur selon le ch. II de l'O du DFI du 27 mars 2002, en vigueur depuis le
-1er mai 2002 (RO 2002 781).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 déc. 2003, en vigueur depuis le
+1er mai 2004 (RO 2004 1099).
 
 817.022.291
 
@@ -546,16 +550,20 @@ Nom latin
 
 Nom français
 
-Calvatia
-utriformis (Bull.: Pers.)
-Jaap
+A
 
+B.1 B.2 C.1 C.2 C.3 C.4
+
+Calvatia
 Vesse de loup
+utriformis (Bull.: Pers.) Jaap
 en forme d’outre
+
+x
 
 Cantharellus
 cibarius (Fr.)
-cinercus Pers.: Fr.
+cinereus Pers.: Fr.
 tubaeformis (Fr.)
 xanthopus (Pers.) Duby
 
@@ -604,9 +612,6 @@ Clitopilus
 prunulus (Scop.: Fr.)
 Kummer
 
-x
-
-x
 x
 x
 
@@ -704,7 +709,7 @@ Craterellus
 cornucopioides (L.: Fr.)
 Pers.
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+x
 
 x
 
@@ -749,7 +754,9 @@ glutineux
 Gomphus
 clavatus (Pers.: Fr.) Gray
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+A
+
+B.1 B.2 C.1 C.2 C.3 C.4
 
 x
 
@@ -795,44 +802,41 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
 Hirneola
 auricula-judae (Bull.: Fr.)
 Berkeley
-
-Oreille de Judas, Black
-Fungus
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
 Hydnum
 repandum L.: Fr.
 var. rufescens Fr.
 
+Oreille de Judas
 Hydne
 Pied de mouton
 Pied de mouton roux
@@ -860,27 +864,41 @@ x
 x
 
 Hygrophorus
-Hygrophore
 agathosmus (Fr.) Fr.
-à odeur agréable
 camarophyllus
-des chèvres
 (Alb.+Schw.:
 Fr.) Dumée et al.
 discoideus (Pers.: Fr.) Fr.
-discoïde
 hypothejus (Fr.: Fr.) Fr.
-à lames soufre
 marzuolus (Fr.) Bres.
-de mars
 nemoreus (Pers.: Fr.) Fr.
-des bois
 pudorinus (Fr.) Fr.
-pudibond
 pustulatus (Pers. Fr.) Fr.
-pustulé
 tephroleucus (Pers.: Fr.) Fr.
+
+Hygrophore
+à odeur agréable
+des chèvres
+
+x
+x
+
+discoïde
+à lames soufre
+de mars
+des bois
+pudibond
+pustulé
 blanc-cendré
+
+x
+x
+x
+x
+x
+x
+x
+
 Kuehneromyces
 mutabilis (Schff.: Fr.)
 Sing.+Smith
@@ -899,19 +917,9 @@ laqué
 8
 
 x
-x
 
 x
 
-x
-
-x
-x
-x
-x
-x
-x
-x
 x
 
 x
@@ -927,7 +935,7 @@ Nom latin
 
 Nom français
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+A
 
 Lactarius
 deliciosus (L.) Gray
@@ -1027,24 +1035,25 @@ rude à squames noires
 Snell
 Lentinula
 edodes (Berk.) Pegler
+Lepista
+flaccida (Sowerby: Fr.) Pat.
+irina (Fr.) Bigelow
+nuda (Fr.: Fr.) Cke.
+paneolus (Fr.) Karsten
+saeva (Fr.) Orton
+sordida (Schum.: Fr.) Sing.
 
 Shiitake
-
-Lepista
 Lépiste
-flaccida (Sowerby: Fr.) Pat.
 tachée
-irina (Fr.) Bigelow
 à odeur d’iris,
 Tricholome à odeur d’iris
-nuda (Fr.: Fr.) Cke.
 Pied bleu
-paneolus (Fr.) Karsten
 guttulée
-saeva (Fr.) Orton
 à pied violet
-sordida (Schum.: Fr.) Sing.
 sordide
+
+B.1 B.2 C.1 C.2 C.3 C.4
 
 x
 x
@@ -1148,42 +1157,34 @@ x
 
 817.022.291
 
-Police des denrées alimentaires et de divers objets usuels
-
 Nom latin
+
+Police des denrées alimentaires et de divers objets usuels
 
 Nom français
 
+A
+
+B.1 B.2 C.1 C.2 C.3 C.4
+
 Melanoleuca
-brevipes (Bull.: Fr.) Pat.
-cognata (Fr.) K.+M.
-
 Mélanoleuca
+brevipes (Bull.: Fr.) Pat.
 à pied court
+cognata (Fr.) K.+M.
 apparenté
-
-x
-x
-
-à pied strié
-
-x
-
-blanc et noir
-de montagne
-
-x
-x
-
 grammopodia (Bull.: Fr.)
+à pied strié
 Pat.
 melaleuca (Pers.: Fr.) Murr.
+blanc et noir
 subalpina (Britz.)
+de montagne
 Brsky.+Stangl.
 Morchella
 conica Pers.
 = elata Fr. (et varietates)
-esculenta (L. : Fr.) Pers.
+esculenta (L.: Fr.) Pers.
 (et varietates)
 semilibera DC.
 = gigas (Batsch: Fr.) Pers.
@@ -1198,6 +1199,12 @@ nameco (T. Ito) Ito+Imai
 Pholiote
 nameco
 nameco, cultivé
+
+Ramaria
+botrytis (Pers.: Fr.) Ricken
+
+x
+x
 
 x
 
@@ -1297,15 +1304,20 @@ Kummer (et varietates)
 Pseudoclitocybe
 cyathiformis (Bull.: Fr.)
 Sing.
-Ramaria
-botrytis (Pers.: Fr.) Ricken
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+x
+x
+x
 
 Clytocybe
 en coupe
 
-Clavaire en forme de choufleur
+Clavaire en forme de
+chou-fleur
+
+x
+
+x
 
 Rhizopogon
 roseolus (Corda) Th. Fries
@@ -1322,14 +1334,10 @@ tronqué
 
 x
 
-x
-
-x
-x
-
 Rozites
-Pholiote
 caperatus (Pers.: Fr.) Karst.
+
+Pholiote
 ridée
 
 x
@@ -1337,15 +1345,20 @@ x
 Russula
 aurea Pers.
 cyanoxantha (Schff.) Fr.
+integra (L.) Fr.
 
+Russule
+dorée
+charbonnière
+intègre
+
+x
 x
 x
 
 10
 
-Russule
-dorée
-charbonnière
+x
 
 817.022.291
 
@@ -1353,7 +1366,6 @@ Champignons
 
 Nom latin
 
-integra (L.) Fr.
 mustelina Fr.
 olivacea (Schff.) Fr.
 vesca Fr.
@@ -1363,15 +1375,15 @@ imbricatus (L.: Fr.) Karst.
 
 Nom français
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+A
 
-intègre
+B.1 B.2 C.1 C.2 C.3 C.4
+
 couleur de belette
 olivacée
 comestible
 verdoyante
 
-x
 x
 x
 x
@@ -1412,7 +1424,7 @@ brevipes Krombholz
 crispa (Wulfen in Jacquin)
 Fr.
 
-Sparasis
+Sparassis
 laminé
 crépu
 
@@ -1522,9 +1534,30 @@ matsutake Ito + Imai
 
 Tricholome
 blanche colombe
-Matsutake; champignon des
-pins japonais
+Matsutake; champignon
+des pins japonais
 prétentieux
+
+x
+x
+
+x
+
+Truffe
+d’été
+de Bourgogne
+
+x
+
+x
+
+blanche commune
+
+x
+
+d’automne
+
+x
 
 portentosum (Fr.) Quél.
 Tuber
@@ -1566,16 +1599,6 @@ x
 x
 
 x
-x
-x
-
-x
-
-x
-
-x
-
-blanche commune
 
 x
 
@@ -1585,19 +1608,9 @@ x
 
 x
 
-d’automne
-
 x
 
 x
-
-x
-
-x
-
-Truffe
-d’été
-de Bourgogne
 
 x
 
@@ -1625,7 +1638,7 @@ Verpa
 bohemica (Krombholz)
 Schroeter
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+A
 
 x
 
@@ -1653,6 +1666,8 @@ x
 à chair jaune
 multicolore
 subtomenteux
+
+B.1 B.2 C.1 C.2 C.3 C.4
 
 x
 
@@ -1771,9 +1786,11 @@ Impuretés
 minérales
 
 Impuretés
-Champiorganiques1) gnons partiellement
-ou totalement carbo
-nisés
+organiquesa
+
+Champignons partiellement
+ou totalement
+carbonisés
 
 Champignons
 moisis,
@@ -1783,8 +1800,10 @@ l’oeil nu
 Champignons véreux
 Total
 
-Dont champignons très
-avariés2)
+Dont
+champignons
+très
+avariésb
 
 Champignons frais
 – cultivés
@@ -1793,7 +1812,7 @@ Champignons frais
 0,5
 1
 
-83)
+8c
 0,3
 
 –
@@ -1849,7 +1868,7 @@ Champignons séchés
 0,5
 –
 
-4)
+d
 
 2
 
@@ -1891,10 +1910,10 @@ champignons
 
 –
 
-1)
-2)
-3)
-4)
+a
+b
+c
+d
 
 Impuretés de provenance végétale
 Au moins quatre piqûres de vers par champignon
@@ -1903,7 +1922,7 @@ Jusqu’à concurrence de 15 % de la totalité des défauts
 
 13
 
-Nouvelle teneur selon le ch. II de l'O du DFI du 27 mars 2002, en vigueur depuis le
+Nouvelle teneur selon le ch. II de l’O du DFI du 27 mars 2002, en vigueur depuis le
 1er mai 2002 (RO 2002 781).
 
 13
