@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "641.3"
 title: "Gesetz über die Beteiligung des Kantons an der interkantonalen Übereinkunft betreffend die Ausübung des Viehhandels"
 lang: "de"
-version: "1946-06-17"
-source: "https://www.lexfind.ch/tolv/78835/de"
+version: "1971-06-15"
+source: "https://www.lexfind.ch/tolv/78836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15845"
 format: "pdf"
 ---
@@ -30,9 +30,10 @@ Art. 2.9
 
 1 GS 18, 474; bGS 3, 106. Vom Grossen Rat erlassen am 16. Mai 1946;
 nach unbenützter Referendumsfrist rechtsgültig geworden am 17. Juni 1946;
-in Vollzug ab 17. Juni1946.
+in Vollzug ab 17. Juni 1946. Geändert durch Art. 27 Bst. b des
+Veterinärgesetzes vom 15. Juni 1971, nGS 7, 857 (sGS 643.1).
 2 ABl 1946, 279.
-3 sGS 111.1.
+3 Aufgehoben, nGS 25-61 (sGS 111.1).
 4 GS 17, 197.
 5 ABl 1943, 829; siehe auch Art. 1 der V über die Ausübung des
 Viehhandels, bGS 3, 116 (aufgehoben).
