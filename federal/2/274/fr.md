@@ -4,8 +4,8 @@ sr: "274"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1_1_1"
 title: "Concordat des 26 avril, 8/9 novembre 1974 sur l'entraide judiciaire en matière civile"
 lang: "fr"
-version: "1986-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1_1_1/19860101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1_1_1-19860101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1_1_1/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1_1_1-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ adopté par la Conférence des chefs des départements cantonaux de justice et p
 le 26 avril 1974, 8/9 novembre 1974
 approuvé par le Conseil fédéral le 15 avril 1975
 
-(Etat le 27 mai 2003)
+(Etat le 12 août 2003)
 
 Chapitre premier:
 Actes de procédure faits à la requête d’un autre canton
@@ -395,11 +395,15 @@ Fribourg
 Présidents des tribunaux d’arrondissement
 
 2) a)
+
+Service de la justice4
+
 b)
+
+Tribunal cantonal
+
 3)
 
-Direction de la justice
-Tribunal cantonal
 Tribunal cantonal
 
 Soleure
@@ -443,7 +447,7 @@ Gerichtspräsident
 Bâle-Campagne
 1) a)
 
-Bezirksgerichtspräsident4
+Bezirksgerichtspräsident5
 
 b)
 
@@ -461,7 +465,7 @@ Obergericht
 
 Obergericht
 
-Schaffhouse5
+Schaffhouse6
 1) a)
 b)
 
@@ -479,14 +483,14 @@ b)
 Obergericht
 
 3)
-
 4
 5
+6
 
 6
 
 Obergerichtspräsident
-
+RO 2003 2459
 RO 1977 861
 RO 1979 172
 
@@ -515,7 +519,7 @@ Kantonsgerichtspräsident
 
 Kantonsgerichtspräsident
 
-Appenzell Rh.-Int.6
+Appenzell Rh.-Int.7
 1) a)
 
 Bezirksgerichtspräsident
@@ -547,17 +551,17 @@ Bezirksgerichtspräsident
 
 2) a)
 
-Kantongerichtspräsident7
+Kantongerichtspräsident8
 
 b)
 
-Kantongerichtspräsident8
+Kantongerichtspräsident9
 
 3)
 
 Kantonsgerichtspräsident
 
-Grisons9
+Grisons10
 1) a)
 
 Bezirksgerichtspräsident
@@ -578,7 +582,7 @@ Kantonsgerichtspräsident
 
 Kantonsgerichtspräsident
 
-Argovie10
+Argovie11
 1) a)
 
 Gerichtspräsident
@@ -587,11 +591,11 @@ b)
 
 Gerichtspräsident
 
-6
 7
 8
 9
 10
+11
 
 RO 1976 2033
 RO 1977 1957
@@ -617,7 +621,7 @@ Obergericht
 
 Gerichtspräsident
 
-Thurgovie11
+Thurgovie12
 1) a)
 
 Bezirksgerichtspräsidenten
@@ -700,7 +704,7 @@ Tribunal cantonal
 Genève
 1) a)
 b)
-11
+12
 
 8
 
@@ -723,7 +727,7 @@ Tribunal de première instance
 
 Département de justice et police
 
-Jura12
+Jura13
 1)
 
 Les présidents des tribunaux de districts
@@ -753,7 +757,6 @@ Bâle-Campagne
 Schaffhouse
 Appenzell Rh.-Ext.
 
-12
 13
 14
 15
@@ -768,22 +771,23 @@ Appenzell Rh.-Ext.
 24
 25
 26
+27
 
 depuis le
-6 juin 197713
-15 janvier 199114
-9 janvier 197915
-3 avril 197916
-12 avril 197617
+6 juin 197714
+15 janvier 199115
+9 janvier 197916
+3 avril 197917
 12 avril 197618
-16 février 197619
-12 décembre 197720
-4 août 198121
-2 février 197622
-27 décembre 197623
-31 mai 197624
-6 juin 197725
-6 février 197926
+12 avril 197619
+16 février 197620
+12 décembre 197721
+4 août 198122
+2 février 197623
+27 décembre 197624
+31 mai 197625
+6 juin 197726
+6 février 197927
 12 janvier 1976
 
 RO 1979 253
@@ -820,7 +824,6 @@ Neuchâtel
 Genève
 Jura
 
-27
 28
 29
 30
@@ -830,6 +833,7 @@ Jura
 34
 35
 36
+37
 
 10
 
@@ -845,14 +849,14 @@ RO 1976 231
 RO 1979 253
 
 depuis le
-25 octobre 197627
-21 novembre 197728
-18 juillet 197829
-1er janvier 198830
-31 janvier 198931
-12 juin 199032
+25 octobre 197628
+21 novembre 197729
+18 juillet 197830
+1er janvier 198831
+31 janvier 198932
+12 juin 199033
 12 janvier 1976
-6 juin 197733
-15 mars 197634
-23 février 197635
-6 mars 197936
+6 juin 197734
+15 mars 197635
+23 février 197636
+6 mars 197937
