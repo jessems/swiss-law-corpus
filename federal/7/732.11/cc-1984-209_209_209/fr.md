@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/209_209_209"
 title: "Ordonnance du 18 janvier 1984 sur les définitions et les autorisations dans le domaine atomique (Ordonnance atomique, OA)"
 short: "OA"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/209_209_209/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-209_209_209-20010101-fr-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/209_209_209/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-209_209_209-20020301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,16 +17,20 @@ dans le domaine atomique
 732.11
 
 (Ordonnance atomique, OA) 1
-du 18 janvier 1984 (Etat le 23 janvier 2001)
+du 18 janvier 1984 (Etat le 12 mars 2002)
 
 Le Conseil fédéral suisse,
-conformément à l’article III, chiffre 2, du traité du 1er juillet 1968 2 sur la non-prolifération des armes nucléaires;
-vu les articles premier, 4, 6 et 37 de la loi fédérale du 23 décembre 1959 3 sur l’utilisation pacifique de l’énergie atomique et la protection contre les radiations (ciaprès «la loi»);
-vu l’article 3, 2e alinéa, de la loi fédérale du 1er octobre 1925 sur les douanes 4,
-vu l’article 28, lettre a, de la loi du 22 mars 19915 sur la radioprotection,6
+conformément à l’art. III, ch. 2, du traité du 1er juillet 1968 2 sur la non-prolifération
+des armes nucléaires;
+vu les art. 1, 4, 6 et 37 de la loi fédérale du 23 décembre 1959 3 sur l’utilisation pacifique de l’énergie atomique et la protection contre les radiations (ci-après «la loi»);
+vu l’art. 3, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes 4,
+vu l’art. 28, let. a, de la loi du 22 mars 19915 sur la radioprotection,6
 arrête:
 
-Section 1: Définitions
+Section 1
+
+Définitions
+
 Art. 1
 
 Combustibles nucléaires
@@ -162,9 +166,12 @@ Protection contre les radiations
 2 Sur demande de l’Office fédéral de l’énergie. l’Office fédéral de la santé publique
 
 lui communique des informations sur les autorisations données par lui ou les demandes qui lui ont été adressées, concernant des matières brutes ou des produits selon
-l’article premier, 2e alinéa, lettre b. 14
+l’art. 1, al. 2, let. b. 14
 
-Section 2: Autorisations délivrées pour la Suisse, surveillance
+Section 2
+
+Autorisations délivrées pour la Suisse, surveillance
+
 Art. 6
 
 Construction, exploitation et modification d’installations atomiques
@@ -190,9 +197,9 @@ Art. 8
 
 Obligation d’annoncer les modifications d’installations atomiques
 
-1 Le détenteur d’une autorisation doit, en application de l’article 8, 3e alinéa, de la
+1 Le détenteur d’une autorisation doit, en application de l’art. 8, al. 3, de la loi, an-
 
-loi, annoncer:
+noncer:
 
 13
 14
@@ -229,9 +236,9 @@ Energie
 
 Toute modification nécessitant une adaptation des documents de la requête.
 
-2 Les modifications selon le 1er alinéa, lettres a et b, doivent être annoncées avant
+2 Les modifications selon l’al. 1, let. a et b, doivent être annoncées avant exécution,
 
-exécution, celles qui relèvent de la lettre c au plus tard immédiatement après.
+celles qui relèvent de la let. c au plus tard immédiatement après.
 3 Les projets de modification seront annoncés à l’Office fédéral de l’énergie.
 4 En cas de doute, l’Office fédéral de l’énergie soumet l’annonce à l’autorité délivrant les autorisations. Si celle-ci juge que la loi exige une autorisation en l’espèce,
 elle rend un premier avis à ce sujet et traite ensuite l’annonce comme une demande
@@ -247,11 +254,11 @@ Art. 10
 
 Surveillance
 
-Les autorités de surveillance peuvent ordonner des mesures au sens de l’article 8, 2e
-alinéa, de la loi, pour autant qu’elles n’entraînent pas de modifications au sens de
-l’article 4, 1er alinéa, lettre a, de la loi.
+Les autorités de surveillance peuvent ordonner des mesures au sens de l’art. 8, al. 2,
+de la loi, pour autant qu’elles n’entraînent pas de modifications au sens de l’art. 4,
+al. 1, let. a, de la loi.
 
-Section 3:
+Section 3
 Importation, exportation, transit, activité d’intermédiaire,
 trafic d’entrepôt17
 Art. 1118
@@ -273,7 +280,7 @@ sortie d’entrepôt en vue du transfert à l’étranger.
 
 a.
 
-L’article 5 de la loi;
+L’art. 5 de la loi;
 
 b.
 
@@ -298,32 +305,6 @@ Définitions et autorisations dans le domaine atomique
 
 tibles nucléaires et de résidus.
 Art. 1219
-
-Réacteurs nucléaires et autres installations, équipements et matériels
-qui y sont liés
-
-1 Une autorisation est requise pour l’exportation et l’activité d’intermédiaire portant
-sur des réacteurs nucléaires et d’autres installations ainsi que sur des équipements et
-des matériels qui y sont liés selon l’annexe, appendice A.
-2 Il en va de même du transit de telles marchandises nucléaires si des mesures tech-
-
-niques nouvelles, touchant le transport, sont prises durant le passage à travers la
-Suisse. Le placement des marchandises dans un entrepôt douanier est assimilé au
-transit, de même que la sortie d’entrepôt en vue du transfert à l’étranger.
-3 L’appréciation des requêtes se fondera sur:
-
-a.
-
-L’article 5 de la loi;
-
-b.
-
-Les conventions internationales sur la coopération dans le domaine de l’utilisation pacifique de l’énergie nucléaire, pour autant que la Suisse les ait ratifiées;
-
-c.
-
-L’annexe.
-
 Art. 1320
 Art. 14 21
 
@@ -336,34 +317,13 @@ sur de la technologie au sens de l’annexe, appendice A.22
 
 a.
 
-L’article 5 de la loi;
+L’art. 5 de la loi;
 
 b.
 
 Les conventions internationales sur la coopération dans le domaine de l’utilisation pacifique de l’énergie nucléaire, pour autant que la Suisse les ait ratifiées;
 
 c. 23 L’annexe.
-
-19
-20
-21
-22
-23
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1995 (RO 1995 4959).
-Abrogé par le ch. I de l’O du 15 nov. 1995 (RO 1995 4959).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1484).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 1995 (RO 1995 4959).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1993, en vigueur depuis le 1er mars 1994
-(RO 1994 140).
-
-5
-
-732.11
-
-Energie
-
 Art. 1524
 
 Organes délivrant les autorisations
@@ -376,14 +336,42 @@ pour les autorisations selon l’article 11: l’Office fédéral de l’énergi
 
 b.
 
-pour les autorisations selon les articles 12 et 14: le Secrétariat d’Etat à l’économie (seco)25, après accord avec l’Office fédéral de l’énergie.
+... 25
 
 2 Les requêtes particulièrement importantes sur le plan politique ou économique font
 l’objet d’une décision commune de la Direction politique du Département fédéral
-des affaires étrangères, du seco et de l’Office fédéral de l’énergie. Si aucun accord
-n’est trouvé, la décision appartient au Conseil fédéral.
+des affaires étrangères, du Secrétariat d'Etat à l'économie (seco)26 et de l’Office fédéral de l’énergie. Si aucun accord n’est trouvé, la décision appartient au Conseil fédéral.
 
-Art. 16 26
+19
+20
+21
+22
+23
+24
+25
+26
+
+Abrogé par l'art. 29 de l'O du 25 juin 1997 sur le contrôle des biens, dans la teneur du
+21 nov. 2001 (RS 946.202.1).
+Abrogé par le ch. I de l’O du 15 nov. 1995 (RO 1995 4959).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1484).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 1995 (RO 1995 4959).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1993, en vigueur depuis le 1er mars 1994
+(RO 1994 140).
+Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997 (RO 1997 2128).
+Abrogée par l'art. 29 de l'O du 25 juin 1997 sur le contrôle des biens, dans la teneur du
+21 nov. 2001 (RS 946.202.1).
+Nouvelle dénomination selon l’art. 21 ch. 7 de l’O du 17 nov. 1999, en vigueur depuis le
+1er juillet 1999 (RO 2000 187).
+
+5
+
+732.11
+
+Energie
+
+Art. 16 27
 
 Requête
 
@@ -398,8 +386,7 @@ b.
 
 Les détails techniques des équipements;
 
-c. 27 La forme et la teneur de la technologie au sens de l’appendice A de l’annexe,
-partie B;
+c. 28 La forme et la teneur de la technologie au sens de l’appendice A de l’annexe;
 d.
 
 Le lieu de fabrication;
@@ -420,84 +407,103 @@ h.
 
 Le transport.
 
-2 L’Organe délivrant l’autorisation peut demander au requérant les documents sup-
+2 L’Organe délivrant l’autorisation peut demander au requérant les documents supplémentaires utiles et aux organes compétents de l’Etat destinataire, les confirmations nécessaires.29 Pour obtenir les attestations à l’étranger, il fait appel au Département des affaires étrangères.
 
-plémentaires utiles et aux organes compétents de l’Etat destinataire, les confirmations nécessaires.28 Pour obtenir les attestations à l’étranger, il fait appel au Département des affaires étrangères.
-
-24
-25
-
-26
-27
-28
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997 (RO 1997 2128).
-Nouvelle dénomination selon l’art. 21 ch. 7 de l’O du 17 nov. 1999, en vigueur depuis le
-1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1987 1484).
-Nouvelle teneur selon le ch. I de l’O du 22 déc. 1993, en vigueur depuis le 1er mars 1994
-(RO 1994 140).
-Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997 (RO 1997 2128).
-
-Définitions et autorisations dans le domaine atomique
-
-Art. 17 29
-
-732.11
+Art. 17 30
 
 Autorisation
 
-1 L’autorisation est incessible et sa validité est d’une durée limitée.30 Sur demande
+1 L’autorisation est incessible et sa validité est d’une durée limitée.31 Sur demande
 
 motivée, ce délai peut être prolongé.
 2 L’importation, l’exportation et le transit de marchandises soumises à autorisation
 ne peuvent s’opérer que par les bureaux de douane principaux.
 3 A la demande du requérant, l’Office fédéral de l’énergie étudie préalablement si
 une autorisation pourrait être octroyée en vertu de la présente section, et à quelles
-conditions.31 Cet examen anticipé ne donne aucun droit à l’autorisation. Par ailleurs,
+conditions.32 Cet examen anticipé ne donne aucun droit à l’autorisation. Par ailleurs,
 s’agissant de l’appréciation des conditions à remplir, la décision ne peut s’écarter des
 conclusions de l’examen anticipé que si la situation réelle ou juridique s’est modifiée
 dans l’intervalle ou si l’autorité a eu connaissance de faits nouveaux.
-4 L’Office fédéral de l’énergie perçoit, pour les autorisations en vertu de l’article 11
-et pour les enquêtes préalables qui y sont liées, des émoluments conformément à
-l’ordonnance du 30 septembre 1985 32 sur les émoluments dans le domaine de
-l’énergie nucléaire.33
+4 L’Office fédéral de l’énergie perçoit, pour les autorisations en vertu de l’art. 11 et
+pour les enquêtes préalables qui y sont liées, des émoluments conformément à l’ordonnance du 30 septembre 1985 33 sur les émoluments dans le domaine de l’énergie
+nucléaire.34
 
-Art. 18 34 Déclaration d’exportation et obligation de présenter des preuves
-Lorsque l’exportation des produits énumérés dans les chapitres du tarif des douanes 35 28–29, 30 (uniquement les numéros du tarif 3002.1000/9000), 34, 36–40, 54–
-56, 59, 62, 65 (uniquement le numéro du tarif 6506.1000), 68–76, 79, 81–90 et 93
-n’est pas soumise au régime de l’autorisation selon les articles 11 et 14, l’exportateur
-ou son mandataire est tenu de porter sur la déclaration d’exportation la mention
-«exempt d’autorisation». Pour tout produit exporté dans ces conditions, l’exportateur
-doit pouvoir prouver, en présentant les documents idoines (protocoles de mesure,
-documentation technique, etc.) au service habilité à délivrer les autorisations, que
-l’exemption est justifiée. Une telle preuve pourra être exigée jusqu’à cinq ans après
-le dédouanement.
-Art. 19 et 20 36
-
+27
+28
 29
 30
 31
 32
 33
 34
-35
-36
 
+6
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1987, en vigueur depuis le 1er janv. 1988
+(RO 1987 1484).
+Nouvelle teneur selon l'art. 29 de l'O du 25 juin 1997 sur le contrôle des biens, dans la
+teneur du 21 nov. 2001 (RS 946.202.1).
+Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997 (RO 1997 2128).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 1484).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 1995 (RO 1995 4959).
 Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997 (RO 1997 2128).
 RS 732.89
 Nouvelle teneur selon le ch. I de l’O du 10 sept. 1997 (RO 1997 2128).
+
+Définitions et autorisations dans le domaine atomique
+
+732.11
+
+Art. 18 35 Déclaration d’exportation et obligation de présenter des preuves
+Lorsque l’exportation des produits énumérés dans les chapitres du tarif des douanes 36 28–29, 30 (uniquement les numéros du tarif 3002.1000/9000), 34, 36–40, 54–
+56, 59, 62, 65 (uniquement le numéro du tarif 6506.1000), 68–76, 79, 81–90 et 93
+n’est pas soumise au régime de l’autorisation selon les art. 11 et 14, l’exportateur ou
+son mandataire est tenu de porter sur la déclaration d’exportation la mention
+«exempt d’autorisation». Pour tout produit exporté dans ces conditions, l’exportateur
+doit pouvoir prouver, en présentant les documents idoines (protocoles de mesure,
+documentation technique, etc.) au service habilité à délivrer les autorisations, que
+l’exemption est justifiée. Une telle preuve pourra être exigée jusqu’à cinq ans après
+le dédouanement.
+Art. 19 et 20 37
+
+Section 4 38
+
+Prétentions pécuniaires
+
+Art. 20a
+L’Office fédéral de l’énergie statue sur les indemnités prévues à l’art. 9, al. 5, et sur
+la restitution de subventions prévue à l’art. 41 de la loi. Est réservée l’action de droit
+administratif prévue à l’art. 116, let. a, de la loi fédérale d’organisation judiciaire du
+16 décembre 1943 39 pour les contestations opposant la Confédération et des cantons.
+
+Section 5 40 Dispositions finales
+Art. 2141 Modification de l’annexe
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication42 peut modifier l’annexe selon les décisions des régimes de contrôle
+à l’exportation auxquels la Suisse participe.
+
+35
+36
+37
+38
+
+39
+40
+41
+42
+
 Nouvelle teneur selon le ch. I de l’O du 22 déc. 1993, en vigueur depuis le 1er mars 1994
 (RO 1994 140).
 RS 632.10 annexe
 Abrogés par le ch. I de l’O du 22 déc. 1993 (RO 1994 140).
+Introduite par le ch. 10 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
+décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 (RS 173.51).
+RS 173.110
+Anciennement section 4.
+Introduit par le ch. I de l’O du 10 sept. 1997 (RO 1997 2128).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 7
 
@@ -505,21 +511,8 @@ Abrogés par le ch. I de l’O du 22 déc. 1993 (RO 1994 140).
 
 Energie
 
-Section 4: 37 Prétentions pécuniaires
-Art. 20a
-L’Office fédéral de l’énergie statue sur les indemnités prévues à l’article 9, 5e alinéa,
-et sur la restitution de subventions prévue à l’article 41 de la loi. Est réservée
-l’action de droit administratif prévue à l’article 116, lettre a, de la loi fédérale
-d’organisation judiciaire du 16 décembre 1943 38 pour les contestations opposant la
-Confédération et des cantons.
-
-Section 5: 39 Dispositions finales
-Art. 2140 Modification de l’annexe
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication41 peut modifier l’annexe selon les décisions des régimes de contrôle
-à l’exportation auxquels la Suisse participe.
-Art. 21a42 Abrogation du droit en vigueur
-L’ordonnance du 17 mai 1978 43 sur les définitions et les autorisations dans le domaine de l’énergie atomique, à l’exception des annexes 2 et 3 44, est abrogée.
+Art. 21a43 Abrogation du droit en vigueur
+L’ordonnance du 17 mai 1978 44 sur les définitions et les autorisations dans le domaine de l’énergie atomique, à l’exception des annexes 2 et 3 45, est abrogée.
 Art. 22
 
 Disposition transitoire
@@ -533,36 +526,23 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1 mars 1984.
 
-37
-
-38
-39
-40
-41
-42
 43
 44
+45
 
 8
 
-Introduite par le ch. 10 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
-décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
-RS 173.110
-Anciennement section 4.
-Introduit par le ch. I de l’O du 10 sept. 1997 (RO 1997 2128).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Anciennement art. 21.
 [RO 1978 767]
-Voir ci-après.L’annexe 2 est abrogée.
+Voir ci-après. L’annexe 2 est abrogée.
 
 Définitions et autorisations dans le domaine atomique
 
 732.11
 
-Annexes 1 et 2 45
+Annexes 1 et 2 46
 
-45
+46
 
 Abrogées par le ch.II de l’O du 22 déc. 1993 (RO 1994 140).
 
@@ -572,13 +552,13 @@ Abrogées par le ch.II de l’O du 22 déc. 1993 (RO 1994 140).
 
 Energie
 
-Annexe 46
+Annexe 47
 (art. 11 à 14)
 
-46
+47
 
 10
 
 Anciennement annexe 3. Le texte de l’annexe n’est publié ni dans le RO ni dans le RS.
-Des tirés à part de l’ordonnance avec l’annexe et ses modifications, peuvent être obtenus
-auprès de l’EDMZ, 3003 Berne. (Voir RO 1995 4959, 1998 1464, 2001 131).
+Des tirés à part de l’ordonnance avec l’annexe, peuvent être obtenus auprès de l’OFCL,
+Diffusion publications, 3003 Berne. (Voir RS 946.202.1 art. 29).
