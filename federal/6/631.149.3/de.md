@@ -4,19 +4,15 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Verordnung des EFD vom 19. Juni 1995 über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr"
 lang: "de"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20001101-de-pdf-a.pdf"
+version: "2002-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20020401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20020401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Gewährung von Zollbegünstigungen für
-landwirtschaftliche Rohstoffe im aktiven
-Veredlungsverkehr
-
 631.149.3
-
-vom 19. Juni 1995 (Stand am 21. November 2000)
+Verordnung
+über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr
+vom 19. Juni 1995 (Stand am 26. März 2002)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 39 Absätze 2, 4 und 5 der Verordnung vom 10. Juli 19261
@@ -57,6 +53,7 @@ Monaten oder wird im Einzelfall von der Oberzolldirektion im Rahmen dieser Zeits
 1bis Für verarbeitete Butter wird ein Zoll von 25.60 Franken je 100 kg netto Butter-
 
 fett rückerstattet.6
+
 AS 1995 3206
 1
 SR 631.01
@@ -95,15 +92,13 @@ Rohstoffmengen
 1 Die Zollrückerstattung wird nach dem Gewicht der Rohstoffe berechnet, die für die
 
 Herstellung der ausgeführten Erzeugnisse benötigt werden. Diese Mengen werden
-nach ihrem prozentualen Anteil gemäss Herstellungsformel für das ausgeführte
-Erzeugnis ermittelt.
+nach ihrem prozentualen Anteil gemäss Herstellungsformel für das ausgeführte Erzeugnis ermittelt.
 2 Entstehen bei der Fabrikation nachweisbar Verluste durch Verdunstung, so wird
 
 die Zollrückerstattung nach dem prozentualen Anteil der Grundstoffmengen im ausgeführten Erzeugnis berechnet.
-3 Auf
+3 Auf Fabrikationsverlusten, die nicht durch Verdunstung entstanden sind, wird kei-
 
-Fabrikationsverlusten, die nicht durch Verdunstung entstanden sind, wird
-keine Zollrückerstattung gewährt.
+ne Zollrückerstattung gewährt.
 Art. 4
 
 Inkrafttreten
@@ -130,14 +125,15 @@ der inländischen Waren im Sinne von Artikel 39 Absatz 2 ZV
 Warenbezeichnung
 Rohkaffe
 Fleisch für die Belieferung der Borddienst-Küchen von Fluggesellschaften
-Stotzen vom Rind (Eckstück, Unterspälte, Fisch [runder Mocken], Nuss) zur
-Herstellung von Trockenfleisch
+Stotzen vom Rind (Eckstück, Unterspälte, Fisch [runder Mocken], Nuss) zur Herstellung von Trockenfleisch
 Eier
+Weichweizen
+Ölsaaten und ölhaltige Früchte
 
 9
 
-Fassung gemäss Ziff. I der V des EFD vom 22. Sept. 2000, in Kraft seit 1. Nov. 2000
-(AS 2000 2667).
+Fassung gemäss Ziff. I der V des EFD vom 22. Sept. 2000 (AS 2000 2667). Bereinigt
+gemäss Ziff. I der V des EFD vom 12. März 2002 (AS 2002 411).
 
 3
 
