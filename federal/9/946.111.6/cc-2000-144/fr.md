@@ -4,105 +4,39 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordonnance du DFE du 15 février 2000 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2000-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000131-fr-pdf-a.pdf"
+version: "2000-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000509-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFE
 concernant le classement de pays importateurs
 dans les catégories de pays établies en relation
-avec la garantie contre les risques à l’exportation
+avec la garantie contre les risques à l'exportation
 
 946.111.6
 
-du 2 août 1999 (Etat le 16 novembre 1999)
+du 15 février 2000 (Etat le 25 juillet 2000)
 
-Le Département fédéral de l’économie,
-vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
-à l’exportation1,
+Le Département fédéral de l'économie,
+Vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
+à l'exportation1,
 arrête:
 
 Art. 1
-Le classement des pays importateurs dans les catégories de pays est modifié comme
-suit:
-Ancien classement
-
-Nouveau classement
-
-Costa Rica
-
-5
-
-4
-
-Equateur
-
-6
-
-7
-
-Ghana
-
-6
-
-5
-
-Honduras
-
-6
-
-7
-
-Jordanie
-
-5
-
-6
-
-Malte
-
-2
-
-3
-
-Oman
-
-3
-
-4
-
-Ouganda
-
-6
-
-7
-
-Pérou
-
-6
-
-5
-
-Seychelles
-
-6
-
-7
-
-Saint-Vincent-et-les-Grenadines
-
-–
-
-7
-
+Le classement des pays importateurs dans les catégories de pays s'effectue conformément à l'annexe.
 Art. 2
-Suite aux modifications sous art. 1, le classement des pays importateurs dans les catégories de pays s’effectue conformément à l’annexe.
+1 L'ordonnance du DFE du 2 août 1999 concernant le classement de pays importa-
 
-RO 1999 2738
+teurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation2 est abrogée.
+2 La présente ordonnance entre en vigueur avec effet rétroactif au 31 janvier 2000.
+
+RO 2000 941
 RS 946.111
+[RO 1999 2738]
 
 1
+2
 
 1
 
@@ -110,42 +44,26 @@ RS 946.111
 
 Commerce extérieur
 
-Art. 3
-1 L’ordonnance du DFE du 8 mars 1999 concernant le classement des pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation2 est abrogée.
-2 La présente ordonnance entre en vigueur avec effet rétroactif le 1er juillet 1999.
+Annexe3
+Pays importateur:
 
-2
+Abréviation:
 
-2
-
-[RO 1999 1536]
-
-946.111.6
-
-Classement des pays importateurs en relation avec la garantie
-contre les risques à l'exportation
-
-Annexe
-(art.2)
-
-Classement de pays importateurs dans les catégories de pays
-Pays importateur
-
-Abréviation
-
-Catégorie de pays
+Catégorie de pays:
 
 Afghanistan
-Afrique du Sud
 Albanie
+1
+Afrique du Sud
 Algérie
 Allemagne
 Angola
 Antigua-et-Barbuda
 Antilles néerlandaises
-Arabie saoudite
+Arabes saoudite
 Argentine
 Arménie
+Aruba
 Australie
 Autriche
 Azerbaïdjan
@@ -160,10 +78,11 @@ Bénin
 Bermudes
 Bhoutan
 Bolivie
-Bosnie et Herzégovine
+Bosnie-Herzégovine
 Botswana
 Brésil
-Brunéi
+1
+Brunei
 Bulgarie
 Burkina Faso
 Burundi
@@ -174,10 +93,11 @@ Cap-Vert
 Chili
 Chine
 Chypre
+Colombie
 
 AF
-ZA
 AL
+ZA
 DZ
 DE
 AO
@@ -186,6 +106,7 @@ AN
 SA
 AR
 AM
+AN
 AU
 AT
 AZ
@@ -214,18 +135,20 @@ CV
 CL
 CN
 CY
+CO
 
 7
-3
-7
-6
-1
-7
 7
 4
-3
-5
+6
+1
 7
+7
+6
+3
+6
+7
+4
 1
 1
 7
@@ -239,11 +162,11 @@ CY
 6
 4
 6
-6
+7
 7
 2
 6
-2
+1
 6
 7
 7
@@ -253,21 +176,27 @@ CY
 6
 2
 2
-3
+4
+5
 
 3
+
+2
+
+Mise à jour selon le ch. I de l'O du DFE du 5 juillet 2000, en vigueur depuis le 9 mai
+2000 (RO 2000 1887).
 
 946.111.6
 
-Commerce extérieur
+Classement des pays importateurs en relation avec la garantie
+contre les risques à l'exportation
 
-Pays importateur
+Pays importateur:
 
-Abréviation
+Abréviation:
 
-Catégorie de pays
+Catégorie de pays:
 
-Colombie
 Comores
 Congo
 Corée (Nord)
@@ -285,8 +214,10 @@ Equateur
 Erythrée
 Espagne
 Estonie
+Etats-Unis d’Amérique
 Ethiopie
 Fédération de Russie
+Fidji
 Finlande
 France
 Gabon
@@ -307,14 +238,11 @@ Haïti
 Honduras
 Hong Kong
 Hongrie
-Iles Fidji
 Iles Salomon
 Inde
 Indonésie
-Irak
 Iran
 
-CO
 KM
 CG
 KP
@@ -332,8 +260,10 @@ EC
 ER
 ES
 EE
+US
 ET
 RU
+FJ
 FI
 FR
 GA
@@ -354,19 +284,16 @@ HT
 HN
 HK
 HU
-FJ
 SB
 IN
 ID
-IQ
 IR
 
-4
 7
 7
 7
 2
-4
+3
 7
 5
 7
@@ -379,8 +306,10 @@ IR
 7
 1
 3
+1
 7
 7
+6
 1
 1
 6
@@ -400,27 +329,24 @@ IR
 7
 7
 2
+2
+6
 3
 6
-6
+5
 3
-6
-7
-6
-
-4
 
 946.111.6
 
-Classement des pays importateurs en relation avec la garantie
-contre les risques à l'exportation
+Commerce extérieur
 
-Pays importateur
+Pays importateur:
 
-Abréviation
+Abréviation:
 
-Catégorie de pays
+Catégorie de pays:
 
+Irak
 Irlande
 Islande
 Israël
@@ -434,6 +360,7 @@ Kirghizistan
 Kiribati
 Koweït
 Laos
+1
 Lesotho
 Lettonie
 Liban
@@ -442,8 +369,9 @@ Libye
 Lituanie
 Luxembourg
 Macao
-Macédoine
+Macédonie
 Madagascar
+1
 Malaisie
 Malawi
 Maldives
@@ -454,7 +382,7 @@ Martinique
 Maurice
 Mauritanie
 Mexique
-Moldova
+Moldavie
 Mongolie
 Mozambique
 Myanmar (Birmanie)
@@ -467,6 +395,7 @@ Norvège
 Nouvelle-Zélande
 Oman
 
+IQ
 IE
 IS
 IL
@@ -513,6 +442,7 @@ NO
 NZ
 OM
 
+7
 1
 1
 3
@@ -526,7 +456,7 @@ OM
 7
 3
 7
-5
+6
 4
 5
 7
@@ -536,39 +466,41 @@ OM
 2
 7
 7
-3
-7
-5
-7
-3
-4
-1
 2
 7
-4
-7
-7
-7
-7
-6
-6
-7
-7
-7
-1
-1
-4
 5
+7
+3
+4
+1
+3
+7
+3
+7
+7
+7
+7
+6
+6
+7
+7
+7
+1
+1
+4
+
+4
 
 946.111.6
 
-Commerce extérieur
+Classement des pays importateurs en relation avec la garantie
+contre les risques à l'exportation
 
-Pays importateur
+Pays importateur:
 
-Abréviation
+Abréviation:
 
-Catégorie de pays
+Catégorie de pays:
 
 Ouganda
 Ouzbékistan
@@ -585,12 +517,14 @@ Porto Rico
 Portugal
 Qatar
 République centrafricaine
-République dém. du Congo
+République démocratique du Congo
 République dominicaine
+République slovaque
 République tchèque
 Réunion
 Roumanie
 Rwanda
+Saint-Kitts-et-Nevis
 Saint-Vincent-et-les-Grenadines
 Samoa
 Sao Tomé-et-Principe
@@ -598,7 +532,6 @@ Sénégal
 Seychelles
 Sierra Leone
 Singapour
-Slovaquie
 Slovénie
 Somalie
 Soudan
@@ -611,11 +544,10 @@ Tadjikistan
 Taiwan
 Tanzanie
 Tchad
+1
 Thaïlande
 Togo
 Trinité-et-Tobago
-Tunisie
-Turkménistan
 
 UG
 UZ
@@ -634,10 +566,12 @@ QA
 CF
 CD
 DO
+SK
 CZ
 RE
 RO
 RW
+KN
 VC
 WS
 ST
@@ -645,7 +579,6 @@ SN
 SC
 SL
 SG
-SK
 SI
 SO
 SD
@@ -661,19 +594,17 @@ TD
 TH
 TG
 TT
-TN
-TM
 
 7
 7
 7
 4
 5
-5
+6
 1
 5
 3
-3
+2
 1
 2
 1
@@ -681,67 +612,67 @@ TM
 7
 7
 5
+4
 2
 1
 6
 7
+4
 7
 6
-6
+7
 6
 7
 7
 1
-4
 2
 7
 7
 5
 1
-6
 7
+6
 7
 7
 1
 7
 7
-4
-7
-3
 3
 7
-
-6
+2
+5
 
 946.111.6
 
-Classement des pays importateurs en relation avec la garantie
-contre les risques à l'exportation
+Commerce extérieur
 
-Pays importateur
+Pays importateur:
 
-Abréviation
+Abréviation:
 
-Catégorie de pays
+Catégorie de pays:
 
+Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
 Uruguay
-USA
 Vanuatu
 Venezuela
 Vietnam
 Yémen
 Yougoslavie
 Zambie
+1
 Zimbabwe
 
+TN
+TM
 TR
 TV
 UA
 UY
-US
 VU
 VE
 VN
@@ -750,23 +681,23 @@ YU
 ZM
 ZW
 
+3
+7
 5
 6
 7
-4
+3
+6
+5
+6
+7
+7
+7
+7
+
 1
-6
-5
-6
-7
-7
-7
+
 6
 
-7
-
-946.111.6
-
-8
-
-Commerce extérieur
+Ces pays ont été classés dans une catégorie différente par rapport au classement
+du 2 août 1999.
