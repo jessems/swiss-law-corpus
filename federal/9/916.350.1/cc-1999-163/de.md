@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/163"
 title: "Verordnung vom 7. Dezember 1998 über die Kontingentierung der Milchproduktion (Milchkontingentierungsverordnung, MKV)"
 short: "MKV"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20010501-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.350.1
 
 (Milchkontingentierungsverordnung, MKV)
-vom 7. Dezember 1998 (Stand am 29. Mai 2001)
+vom 7. Dezember 1998 (Stand am 28. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 1, 32 Absätze 1 und 2, 36 Absatz 2 und
@@ -268,17 +268,17 @@ Milchkontingentierungsverordnung
 
 916.350.1
 
-2 Gesuche um ein Zusatzkontingent sind mit allen Belegen bis zum 31. Dezember
+2 Gesuche um ein Zusatzkontingent sind mit allen Belegen innert 60 Tagen seit dem
 
-der vom Kanton bezeichneten Amtsstelle einzureichen. Diese leitet das Gesuch mit
-seiner Stellungnahme an die zuständige Administrationsstelle zum Entscheid weiter.
-3 Das Zusatzkontingent beträgt pro gekauftes Tier 2000 kg.12
+Zukauf der vom Kanton bezeichneten Amtsstelle einzureichen.12 Diese leitet das
+Gesuch mit seiner Stellungnahme an die zuständige Administrationsstelle zum Entscheid weiter.
+3 Das Zusatzkontingent beträgt pro gekauftes Tier 2000 kg.13
 4 Die Administrationsstelle teilt das Zusatzkontingent für das dem Zukauf folgende
 
 Milchjahr zu.
 5 Die Produzentinnen und die Produzenten, die ein Zusatzkontingent zugeteilt er-
 
-halten, müssen die Tiere aus dem Berggebiet nach dem Kauf mindestens sechs Monate auf ihrem Betrieb halten.13
+halten, müssen die Tiere aus dem Berggebiet nach dem Kauf mindestens sechs Monate auf ihrem Betrieb halten.14
 
 4. Abschnitt: Meldung von Daten
 Art. 12
@@ -311,6 +311,7 @@ gende Daten:
 12
 13
 14
+15
 
 a.
 
@@ -324,8 +325,9 @@ c.
 
 die Betriebe jener Produzentinnen und Produzenten, die den ökologischen
 Leistungsnachweis nach Artikel 16 der Direktzahlungsverordnung vom
-7. Dezember 199814 erbringen;
-
+7. Dezember 199815 erbringen;
+Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3553).
 Fassung gemäss Ziff. I der V vom 16. Mai 2001 (AS 2001 1410).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
 (AS 2001 841).
@@ -341,7 +343,7 @@ d.
 
 die Sömmerungsbetriebe jener Produzentinnen und Produzenten, welche die
 Voraussetzungen nach Artikel 6 der Sömmerungsbeitragsverordnung vom
-7. Dezember 199815 erfüllen;
+7. Dezember 199816 erfüllen;
 
 e.
 
@@ -350,7 +352,7 @@ Tal- oder Berggebiet.
 
 2 Massgebend für die landwirtschaftliche Nutzfläche und den Kuhbestand sind die
 
-Daten am Stichtag des betreffenden Milchjahres nach Artikel 5 der landwirtschaftlichen Datenverordnung vom 7. Dezember 199816.
+Daten am Stichtag des betreffenden Milchjahres nach Artikel 5 der landwirtschaftlichen Datenverordnung vom 7. Dezember 199817.
 
 5. Abschnitt: Abrechnung und Festlegung der Abgabe
 Art. 15
@@ -385,12 +387,12 @@ die sich nach Absatz 1 ergebende Menge nur mit Einwilligung der neuen Produzenti
 Nutzvieh wegen einer Tierseuche nicht verkauft werden durfte, so kann die zuständige Administrationsstelle der Produzentin oder dem Produzenten auf Gesuch hin
 gestatten, die Milch, die wegen der Verkaufssperre zuviel geliefert wurde, dem folgenden Milchjahr zuzurechnen, anstatt dafür die Abgabe zu bezahlen.
 
-15
 16
+17
 
 6
 
-[AS 1999 287. AS 2000 1105 Art. 19] Siehe heute die Sömmerungsbeitragsverordnung
+[AS 1999 287. AS 2000 1105 Art. 19]. Siehe heute die Sömmerungsbeitragsverordnung
 vom 29. März 2000 (SR 910.133).
 SR 919.117.71
 
@@ -547,7 +549,7 @@ Leistungsauftrag
 
 auftrag fest. Es regelt darin Umfang, Bedingungen und Abgeltung der verlangten
 Leistungen sowie die Verfahren.
-2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199417 über
+2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199418 über
 
 das öffentliche Beschaffungswesen im Einladungsverfahren vergeben.
 Art. 25
@@ -588,7 +590,7 @@ die auf mehreren Produktionsstätten Milch produzieren und denen bisher je Produ
 
 und Wallis, die stillgelegt waren und gestützt auf Artikel 2 Absatz 9 des Milchwirt-
 
-17
+18
 
 SR 172.056.1
 
@@ -598,9 +600,9 @@ SR 172.056.1
 
 Landwirtschaft
 
-schaftsbeschlusses vom 16. Dezember 198818 und Artikel 46 Absatz 3 der Milchkontingentierung-Talverordnung vom 26. April 199319 (MKTV) beziehungsweise
+schaftsbeschlusses vom 16. Dezember 198819 und Artikel 46 Absatz 3 der Milchkontingentierung-Talverordnung vom 26. April 199320 (MKTV) beziehungsweise
 Artikel 43 Absatz 3 der Milchkontingentierung-Bergverordnung vom 26. April
-199320 (MKBV) temporär über den dafür eingerichteten Fonds den betreffenden
+199321 (MKBV) temporär über den dafür eingerichteten Fonds den betreffenden
 Milchverbänden vermietet waren, gehen zurück an die Vermieterinnen und Vermieter und gelten ab 1. Mai 1999 wieder als stillgelegt. Kontingente, die stillgelegt
 waren und nach den gleichen Bestimmungen verkauft wurden, gelten per 1. Mai
 1999 als endgültig übertragen.
@@ -612,8 +614,8 @@ Zustimmung der Verpächterin oder des Verpächters
 
 tingent vor Ablauf des Pachtvertrages nur mit der Zustimmung der Verpächterin
 oder des Verpächters endgültig übertragen. Bei Fortsetzung der Pacht nach Artikel 8
-Absatz 1 des Bundesgesetzes vom 4. Oktober 198521 über die landwirtschaftliche
-Pacht ist die Zustimmung nicht mehr erforderlich.22
+Absatz 1 des Bundesgesetzes vom 4. Oktober 198522 über die landwirtschaftliche
+Pacht ist die Zustimmung nicht mehr erforderlich.23
 2 Für die endgültige Übertragung eines Kontingentes, das mit Pachtland übernom-
 
 men wurde, ist die Zustimmung nicht erforderlich.
@@ -623,7 +625,7 @@ Betriebszweiggemeinschaften
 
 1 Die bestehenden Verträge zur Zusammenlegung der Milchproduktion im Rahmen
 
-einer Betriebszweiggemeinschaft (Art. 4 MKTV23 und Art. 4 MKBV24) werden als
+einer Betriebszweiggemeinschaft (Art. 4 MKTV24 und Art. 4 MKBV25) werden als
 Vereinbarungen zur nicht endgültigen Übertragung des Milchkontingentes (Art. 3)
 anerkannt.
 2 Sofern nicht bereits ein Gesuch für eine Übertragung eingereicht wurde, erhebt die
@@ -639,13 +641,13 @@ Neufestsetzung für Anstaltsbetriebe
 
 in seinem Kontingent nicht enthalten ist, in der Zeit vom 1. Mai 1999 bis 30. April
 
-18
 19
 20
 21
 22
 23
 24
+25
 
 10
 
@@ -676,7 +678,7 @@ Art. 32
 Stillgelegte Kontingente
 
 Kontingente, die während der Geltungsdauer des Milchwirtschaftsbeschlusses 1988
-vom 16. Dezember 198825 stillgelegt wurden, gelten weiterhin als stillgelegt.
+vom 16. Dezember 198826 stillgelegt wurden, gelten weiterhin als stillgelegt.
 Art. 33
 
 Wiederaufnahme der Milchproduktion und Übertragung stillgelegter
@@ -720,7 +722,7 @@ Kontingentsmenge stillgelegt wurde, so kürzt die Administrationsstelle das Kont
 
 am 1. Mai 2004 noch stillgelegten Kontingente werden entzogen.
 
-25
+26
 
 [AS 1989 504, 1991 857Anhang Ziff. 31, 1992 288 Anhang Ziff. 55, 1993 325 Ziff. I 14,
 1994 1634 Ziff. I 4, 1995 2077. AS 1998 3033 Anhang Bst. m]
@@ -747,7 +749,7 @@ Art. 35
 Kontingentsabrechnung für das Milchjahr 1998/99
 
 Die Kontingente werden für das Milchjahr 1998/99 nach den Bestimmungen der
-MKTV26 und der MKBV27 abgerechnet.
+MKTV27 und der MKBV28 abgerechnet.
 Art. 36
 
 Flächenänderung zwischen Milchproduzenten
@@ -755,16 +757,16 @@ Flächenänderung zwischen Milchproduzenten
 Konnten sich die Produzentinnen und Produzenten über die kontingentsrechtlichen
 Folgen einer zwischen dem 1. Mai 1998 und dem 30. April 1999 stattgefundenen
 Flächenänderung nicht einigen, so werden die Kontingente nach den Bestimmungen
-der MKTV28 und der MKBV29 angepasst.
+der MKTV29 und der MKBV30 angepasst.
 
 9. Abschnitt: Inkrafttreten
 Art. 37
 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 
-26
 27
 28
 29
+30
 
 12
 
