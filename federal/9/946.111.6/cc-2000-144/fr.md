@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordonnance du DFE du 15 février 2000 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2001-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010720-fr-pdf-a.pdf"
+version: "2002-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20020128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20020128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ avec la garantie contre les risques à l’exportation
 
 946.111.6
 
-du 15 février 2000 (Etat le 28 août 2001)
+du 15 février 2000 (Etat le 2 avril 2002)
 
 Le Département fédéral de l’économie,
 Vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
@@ -90,7 +90,6 @@ Canada
 Cap-Vert
 Chili
 Chine
-Chypre
 
 AF
 AL
@@ -131,7 +130,6 @@ CA
 CV
 CL
 CN
-CY
 
 7
 7
@@ -142,12 +140,12 @@ CY
 7
 5
 3
-6
+7
 7
 4
 1
 1
-7
+6
 3
 3
 5
@@ -172,7 +170,6 @@ CY
 6
 2
 2
-3
 
 3
 
@@ -180,7 +177,8 @@ CY
 
 Mise à jour selon le ch. I des O du DFE du 5 juillet 2000 (RO 2000 1887), du 30 août
 2000 (RO 2000 2313), du 30 nov. 2000 (RO 2001 22), du 6 mars 2001 (RO 2001 963),
-du 15 mai 2001 (RO 2001 1522) et du 3 août 2001 (RO 2001 1976)..
+du 15 mai 2001 (RO 2001 1522), du 3 août 2001 (RO 2001 1976) et du 8 mars 2002, en
+vigueur depuis le 28 janv. 2002 (RO 2002 464).
 
 946.111.6
 
@@ -193,6 +191,7 @@ Abréviation:
 
 Catégorie de pays:
 
+Chypre
 Colombie
 Comores
 Congo
@@ -237,8 +236,8 @@ Hong Kong
 Hongrie
 Iles Salomon
 Inde
-Indonésie
 
+CY
 CO
 KM
 CG
@@ -283,8 +282,8 @@ HK
 HU
 SB
 IN
-ID
 
+3
 5
 7
 7
@@ -329,7 +328,6 @@ ID
 2
 7
 3
-6
 3
 
 946.111.6
@@ -342,6 +340,7 @@ Abréviation:
 
 Catégorie de pays:
 
+Indonésie
 Iran
 Irak
 Irlande
@@ -387,8 +386,8 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande
 
+ID
 IR
 IQ
 IE
@@ -434,8 +433,8 @@ NI
 NE
 NG
 NO
-NZ
 
+6
 4
 7
 1
@@ -456,7 +455,7 @@ NZ
 6
 7
 7
-5
+4
 1
 2
 7
@@ -480,7 +479,6 @@ NZ
 7
 7
 7
-1
 1
 
 4
@@ -496,6 +494,7 @@ Abréviation:
 
 Catégorie de pays:
 
+Nouvelle-Zélande
 Oman
 Ouganda
 Ouzbékistan
@@ -540,8 +539,8 @@ Taiwan
 Tanzanie
 Tchad
 Thaïlande
-Togo
 
+NZ
 OM
 UG
 UZ
@@ -586,8 +585,8 @@ TW
 TZ
 TD
 TH
-TG
 
+1
 3
 7
 7
@@ -632,7 +631,6 @@ TG
 7
 7
 3
-7
 5
 
 946.111.6
@@ -645,6 +643,7 @@ Abréviation:
 
 Catégorie de pays:
 
+Togo
 Trinité-et-Tobago
 Tunisie
 Turkménistan
@@ -660,6 +659,7 @@ Yougoslavie
 Zambie
 Zimbabwe
 
+TG
 TT
 TN
 TM
@@ -675,6 +675,7 @@ YU
 ZM
 ZW
 
+7
 2
 3
 7
