@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20020101-de-pdf-a.pdf"
+version: "2002-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20021201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20021201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organischen Verbindungen
 814.018
 
 (VOCV)
-vom 12. November 1997 (Stand am 27. November 2001)
+vom 12. November 1997 (Stand am 8. Oktober 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35a und 35c des Umweltschutzgesetzes
@@ -71,12 +71,14 @@ SR 814.01
 
 Schutz des ökologischen Gleichgewichts
 
-Unterstützung des Vollzugs bei, soweit nicht der Bund von der Abgabepflicht betroffen ist. Die Kantone überprüfen insbesondere die VOC-Bilanzen (Art. 10).
-2 Das Bundesamt für Umwelt, Wald und Landschaft (Bundesamt) vollzieht die Be-
+Unterstützung des Vollzugs bei, soweit nicht der Bund von der Abgabepflicht
+betroffen ist. Die Kantone überprüfen insbesondere die VOC-Bilanzen (Art. 10).
+2 Das
 
-stimmungen über die Verteilung des Abgabeertrages. Es untersucht die Wirkung der
-Abgabe auf die Luftqualität und veröffentlicht die Ergebnisse regelmässig. Die Eidgenössische Zollverwaltung stellt dem Bundesamt die dafür benötigten Unterlagen
-zur Verfügung, insbesondere die VOC-Bilanzen.
+Bundesamt für Umwelt, Wald und Landschaft (Bundesamt) vollzieht die
+Bestimmungen über die Verteilung des Abgabeertrages. Es untersucht die Wirkung
+der Abgabe auf die Luftqualität und veröffentlicht die Ergebnisse regelmässig. Die
+Eidgenössische Zollverwaltung stellt dem Bundesamt die dafür benötigten Unterlagen zur Verfügung, insbesondere die VOC-Bilanzen.
 3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
 tion (UVEK) erlässt im Einvernehmen mit dem Eidgenössischen Finanzdepartement
@@ -89,9 +91,9 @@ Fachkommission für die VOC-Lenkungsabgabe
 
 cher der Bund, die Kantone und die interessierten Kreise vertreten sind. Sie besteht
 aus höchstens zwölf Mitgliedern.2
-2 Die Fachkommission berät den Bund und die Kantone in Fragen der Lenkungsab-
+2 Die Fachkommission berät den Bund und die Kantone in Fragen der Lenkungs-
 
-gabe auf VOC, insbesondere zu Änderungen der Anhänge und zum Vollzug von
+abgabe auf VOC, insbesondere zu Änderungen der Anhänge und zum Vollzug von
 Artikel 9.
 3 Das UVEK regelt Organisation und Aufgaben der Fachkommission.
 
@@ -300,7 +302,8 @@ Art. 16
 Nachforderung der Abgabe
 
 Hat die Oberzolldirektion eine geschuldete Abgabe irrtümlich nicht oder zu niedrig
-oder einen rückerstatteten Abgabebetrag zu hoch festgesetzt, so fordert sie den Betrag innerhalb eines Jahres nach Eröffnung der Verfügung nach.
+oder einen rückerstatteten Abgabebetrag zu hoch festgesetzt, so fordert sie den
+Betrag innerhalb eines Jahres nach Eröffnung der Verfügung nach.
 Art. 17
 
 Verjährung der Abgabeforderung
@@ -406,14 +409,14 @@ Bewilligung
 
 1 Die Oberzolldirektion kann Personen eine Bewilligung zum Bezug von vorläufig
 
-abgabebefreiten VOC erteilen, wenn sie sich verpflichten, insgesamt jährlich mindestens 200 t VOC:
+abgabebefreiten VOC erteilen, wenn sie sich verpflichten, insgesamt jährlich mindestens 50 t VOC:
 a.
 
 so zu verwenden oder so zu behandeln, dass sie nicht in die Umwelt gelangen können; oder
 
 b.
 
-zu exportieren.
+zu exportieren.10
 
 1a Sie kann diese Bewilligung auch Personen erteilen, die hauptsächlich nur:
 
@@ -426,12 +429,11 @@ b.
 
 einen anderen Stoff nach Anhang 1 dieser Verordnung verwenden, wenn sie
 nachweisen, dass sie jährlich mindestens 1 Tonne dieses Stoffes verwenden
-und dass durch verfahrensbedingte chemische Umwandlung bei Verwendung dieses Stoffes im Durchschnitt höchstens 2 Prozent in die Umwelt gelangen können. 10
-
-2 Die Bewilligung kann auch Personen erteilt werden, die Grosshandel mit VOC be-
-
-treiben und einen durchschnittlichen Lagerbestand von mindestens 200 t VOC
-nachweisen.
+und dass durch verfahrensbedingte chemische Umwandlung bei Verwendung dieses Stoffes im Durchschnitt höchstens 2 Prozent in die Umwelt
+gelangen können. 11
+2 Die Bewilligung kann auch Personen erteilt werden, die Grosshandel mit VOC
+betreiben und einen durchschnittlichen Lagerbestand von mindestens 50 t VOC
+nachweisen.12
 3 Die Verpflichtung oder der Nachweis ist bei der Oberzolldirektion zu hinterlegen.
 
 Art. 22
@@ -449,16 +451,22 @@ muss die Abgabe nachbezahlt werden.
 vorläufig von der Abgabe befreiten VOC die Abgabe samt Verzugszins nachzahlen.
 4 Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC
 
-sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.11
+sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.13
 
 8
 9
 10
 11
+12
+13
 
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
+Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3117).
 Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3049).
+Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3117).
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
 7
@@ -468,19 +476,32 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 Schutz des ökologischen Gleichgewichts
 
 8. Abschnitt: Verteilung des Abgabeertrages
-Art. 23
+Art. 2314
 1 Die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz
-über die Krankenversicherung12 verteilen im Auftrag und unter Aufsicht des Bundesamtes den Abgabeertrag an die Bevölkerung. Sie werden für ihren Aufwand entschädigt. Die Verteilung eines Jahresertrags im Umfang der Einnahmen per 31. Dezember einschliesslich Zinsen erfolgt jeweils im Folgejahr. Die Erträge der Jahre
-2000 und 2001 werden zusammen im Jahr 2002 verteilt.13
-2 Die Versicherer richten den Auszahlungsbetrag bis spätestens am 31. Dezember
 
-des Auszahlungsjahres aus und informieren die Empfänger und Empfängerinnen
-über den vergüteten Betrag. Die Verteilung des Abgabeertrags erfolgt gleichmässig
-an alle am 1. Januar des Auszahlungsjahres Versicherte, die der obligatorischen
-Krankenversicherungspflicht unterstanden und Wohnsitz in der Schweiz hatten.
-3 Die Versicherer informieren das Bundesamt bis zum 30. März des Auszahlungs-
+vom 18. März 199415 über die Krankenversicherung (KVG) verteilen im Auftrag
+und unter Aufsicht des Bundesamtes den Abgabeertrag an die Bevölkerung. Der
+Abgabeertrag wird jährlich als Jahresertrag im Umfang der Einnahmen per 31. Dezember einschliesslich Zinsen verteilt. Die Verteilung erfolgt jeweils im übernächsten Jahr (Verteilungsjahr). Die Erträge der Jahre 2000 und 2001 werden zusammen
+im Jahr 2003 verteilt.
+2 Die Versicherer verteilen den Jahresertrag, indem sie ihn mit den Prämien für die
+Versicherten verrechnen. Sie informieren die Versicherten darüber anlässlich der
+Mitteilung der neuen Prämie für das Verteilungsjahr. Sie verteilen den Jahresertrag
+gleichmässig auf alle Personen, die am 1. Januar des Verteilungsjahres:
+a.
 
-jahres über die Anzahl der Empfänger und Empfängerinnen.
+der Versicherungspflicht nach dem KVG unterstehen; und
+
+b.
+
+ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
+
+3 Die Versicherer melden die Anzahl der Personen, welche die Voraussetzungen
+
+nach Absatz 2 erfüllen, bis zum 20. März des Verteilungsjahres dem Bundesamt für
+Sozialversicherung.
+4 Der Abgabeertrag wird den Versicherern jeweils bis zum 30. April des Verteilungsjahres anteilsmässig ausgerichtet. Die Versicherer werden für ihren Aufwand
+mit dem Zinsvorteil entschädigt, der ihnen durch die vorzeitige Ausrichtung ihres
+Anteils am Abgabeertrag zugute kommt.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -493,28 +514,29 @@ Art. 25
 Inkrafttreten und erstmalige Erhebung der Lenkungsabgabe
 
 1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.14
+2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.16
 
-12
-13
 14
+15
+16
 
 8
 
+Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3117).
 SR 832.10
-Satz eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
 814.018
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
-Anhang 115
+Anhang 117
 (Art. 2 Bst. a)
 
 Stoff-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.16
+Zolltarif-Nr.18
 
 2914.1100
 2707.5090
@@ -539,8 +561,8 @@ ex 2902.9099 + ex 3805.9000
 ex 2909.1999
 2909.1100
 
-15
-16
+17
+18
 *
 
 Stoff(e) / Stoffgruppe(n)
@@ -613,7 +635,7 @@ Fraktionen bis 240°C
 
 Schutz des ökologischen Gleichgewichts
 
-Zolltarif-Nr.16
+Zolltarif-Nr.18
 
 Stoff(e) / Stoffgruppe(n)
 
@@ -623,42 +645,6 @@ Diisopropylether
 (2-Isopropoxypropan)
 1,2-Dimethoxyethan
 (Ethylenglykoldimethylether, Dimethylglykol)
-
-ex 2909.1999
-ex 2909.1999
-ex 2932.9980
-ex 2909.1999
-2915.2100
-2915.2400
-
-ex 2909.4490
-ex 2909.4999
-2915.3100
-2902.6090
-ex 2915.1300
-2912.1100
-ex 2901.1099
-ex 2901.1099
-ex 2905.1990
-2915.3400
-ex 2915.3990
-ex 2902.1999 + ex 3301.9090
-ex 2902.1999 + ex 3805.9000
-ex 2902.1999 + ex 3805.9000
-2905.1190
-ex 2915.3990
-ex 2909.4290
-ex 2915.3990
-ex 2909.4999
-ex 2915.3990
-ex 2901.1099
-ex 2902.1999
-2914.1200
-ex 2915.1300
-ex 2901.1099
-
-10
-
 Dimethylether
 1,4-Dioxan (Diethylendioxid)
 Di-n-propylether (Propylether)
@@ -696,6 +682,41 @@ Methylcyclohexan
 Methylethylketon (2-Butanon, MEK)
 Methylformiat
 2-Methylpentan (i-Hexan)
+
+ex 2909.1999
+ex 2909.1999
+ex 2932.9980
+ex 2909.1999
+2915.2100
+2915.2400
+
+ex 2909.4490
+ex 2909.4999
+2915.3100
+2902.6090
+ex 2915.1300
+2912.1100
+ex 2901.1099
+ex 2901.1099
+ex 2905.1990
+2915.3400
+ex 2915.3990
+ex 2902.1999 + ex 3301.9090
+ex 2902.1999 + ex 3805.9000
+ex 2902.1999 + ex 3805.9000
+2905.1190
+ex 2915.3990
+ex 2909.4290
+ex 2915.3990
+ex 2909.4999
+ex 2915.3990
+ex 2901.1099
+ex 2902.1999
+2914.1200
+ex 2915.1300
+ex 2901.1099
+
+10
 
 CAS-Nummer
 
@@ -735,7 +756,7 @@ CAS-Nummer
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
-Zolltarif-Nr.16
+Zolltarif-Nr.18
 
 2914.1300
 2711.1390 + ex 2901.1019
@@ -850,12 +871,12 @@ Fraktionen bis 240°C
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 217
+Anhang 219
 (Art. 2 Bst. b)
 
 Produkte-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.18
+Zolltarif-Nr.20
 
 Produkt(e) / Produktegruppe(n)
 
@@ -921,8 +942,8 @@ ex 2208.
 0010
 0090
 
-17
-18
+19
+20
 
 12
 
@@ -963,16 +984,15 @@ Zolltarif-Nr.
 3000
 4100
 4200
-4300
 
 814.018
 
 Produkt(e) / Produktegruppe(n)
 
-Synthetische organische Farbstoffe, auch chemisch einheitlich; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage
-synthetischer organischer Farbstoffe; synthetische organische Erzeugnisse
-der als fluoreszierende Aufheller oder als Luminophore verwendeten Art,
-auch chemisch einheitlich:
+Synthetische organische Farbstoffe, auch chemisch einheitlich;
+in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der
+Grundlage synthetischer organischer Farbstoffe; synthetische organische
+Erzeugnisse der als fluoreszierende Aufheller oder als Luminophore verwendeten Art, auch chemisch einheitlich:
 – synthetische organische Farbstoffe und in Anmerkung 3 zu diesem
 Kapitel genannte Zubereitungen auf der Grundlage dieser Farbstoffe:
 – – Dispersionsfarbstoffe und Zubereitungen auf der Grundlage dieser
@@ -1021,8 +1041,6 @@ Cadmiumverbindungen
 – – Ultramarin und seine Zubereitungen
 – – Lithopone, andere Pigmente und Zubereitungen auf der Grundlage
 von Zinksulfid
-– – Pigmente und Zubereitungen auf der Grundlage von
-Hexacyanoferraten (Ferrocyanid oder Ferricyanid)
 
 13
 
@@ -1032,6 +1050,7 @@ Schutz des ökologischen Gleichgewichts
 
 Zolltarif-Nr.
 
+4300
 4900
 5000
 3207.
@@ -1069,6 +1088,8 @@ Zolltarif-Nr.
 
 Produkt(e) / Produktegruppe(n)
 
+– – Pigmente und Zubereitungen auf der Grundlage von
+Hexacyanoferraten (Ferrocyanid oder Ferricyanid)
 – – andere
 – anorganische Erzeugnisse der als Luminophore verwendeten Art
 Zubereitete Pigmente, zubereitete Trübungsmittel und zubereitete Farben,
@@ -1151,8 +1172,6 @@ Zolltarif-Nr.
 3000
 4100
 4900
-9010
-9090
 
 814.018
 
@@ -1161,8 +1180,10 @@ Produkt(e) / Produktegruppe(n)
 Etherische Öle (auch terpenfrei gemacht), einschliesslich fester
 (konkreter) oder absoluter; Resinoide; Extraktions-Oleoresine;
 Konzentrate etherischer Öle in Fetten, nichtflüchtigen Ölen, Wachsen oder
-ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus der Herstellung terpenfreier etherischer Öle;
-destillierte aromatische Wässer und wässerige Lösungen etherischer Öle:
+ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen;
+terpenhaltige Nebenerzeugnisse aus der Herstellung terpenfreier
+etherischer Öle; destillierte aromatische Wässer und wässerige Lösungen
+etherischer Öle:
 – andere
 – – andere
 Mischungen von Riechstoffen und Mischungen (einschliesslich
@@ -1207,9 +1228,6 @@ einschliesslich der Riechstoffe für religiöse Zeremonien:
 – – «Agarbatti» (Räucherstäbchen) und andere Riechstoffe zum
 Abbrennen
 – – andere
-– andere:
-– – Lösungen für Kontaktlinsen oder künstliche Augen
-– – andere
 
 15
 
@@ -1219,10 +1237,41 @@ Schutz des ökologischen Gleichgewichts
 
 Zolltarif-Nr.
 
-Produkt(e) / Produktegruppe(n)
-
+9010
+9090
 ex 3401.
 
+3000
+ex 3402.
+
+1110
+1190
+1210
+1290
+1310
+1390
+1900
+2000
+9000
+3403.
+
+1100
+1900
+9100
+9900
+3405.
+
+1000
+2000
+3000
+
+16
+
+Produkt(e) / Produktegruppe(n)
+
+– andere:
+– – Lösungen für Kontaktlinsen oder künstliche Augen
+– – andere
 Seifen; als Seife verwendbare organische grenzflächenaktive Erzeugnisse
 und Zubereitungen, in Stangen, Blöcken, geformten Stücken oder
 Figuren, auch Seife enthaltend; Papier, Watte, Filze, und Vliesstoffe, mit
@@ -1271,41 +1320,13 @@ bestrichen oder überzogen), ausgenommen Wachse der Nr. 3404:
 andere Holzwaren
 – Poliermittel und ähnliche Zubereitungen für Karosserien, andere als
 Poliermittel für Metalle
-– Scheuerpasten, Scheuerpulver und andere zubereitete Scheuermittel
-– andere
-
-3000
-ex 3402.
-
-1110
-1190
-1210
-1290
-1310
-1390
-1900
-2000
-9000
-3403.
-
-1100
-1900
-9100
-9900
-3405.
-
-1000
-2000
-3000
-4000
-9000
-
-16
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
 Zolltarif-Nr.
 
+4000
+9000
 3506.
 
 1000
@@ -1337,12 +1358,12 @@ Zolltarif-Nr.
 9000
 3809.
 
-1010
-
 814.018
 
 Produkt(e) / Produktegruppe(n)
 
+– Scheuerpasten, Scheuerpulver und andere zubereitete Scheuermittel
+– andere
 Zubereitete Klebstoffe, anderweit weder genannt noch inbegriffen;
 Erzeugnisse aller Art zur Verwendung als Klebstoff, in Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als 1 kg, als Klebstoff
 aufgemacht:
@@ -1395,7 +1416,6 @@ Fixieren von Farbstoffen und andere Erzeugnisse und Zubereitungen
 Textilindustrie, Papierindustrie, Lederindustrie oder in ähnlichen
 Industrien verwendeten Art, anderweit weder genannt noch inbegriffen:
 – auf der Grundlage von Stärke oder Stärkederivaten:
-– – zu Futterzwecken
 
 17
 
@@ -1405,6 +1425,7 @@ Schutz des ökologischen Gleichgewichts
 
 Zolltarif-Nr.
 
+1010
 1090
 9100
 9200
@@ -1439,6 +1460,7 @@ Zolltarif-Nr.
 
 Produkt(e) / Produktegruppe(n)
 
+– – zu Futterzwecken
 – – andere
 – andere:
 – – der in der Textilindustrie oder in ähnlichen Industrien verwendeten
@@ -1635,7 +1657,6 @@ Zolltarif-Nr.
 4010
 4090
 5000
-3910. 0000
 
 20
 
@@ -1694,12 +1715,12 @@ Aminoharze, Phenolharze und Polyurethane, in Primärformen:
 – – Erzeugnisse gemäss Listen im Teil 1b
 – – andere
 – Polyurethane
-Silicone, in Primärformen
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
 Zolltarif-Nr.
 
+3910. 0000
 3911.
 
 1010
@@ -1728,6 +1749,7 @@ Zolltarif-Nr.
 
 Produkt(e) / Produktegruppe(n)
 
+Silicone, in Primärformen
 Petroleumharze, Cumaron-Inden-Harze, Polyterpene, Polysulfide,
 Polysulfone und andere in Anmerkung 3 zu diesem Kapitel genannte
 Erzeugnisse, anderweit weder genannt noch inbegriffen, in Primärformen:
