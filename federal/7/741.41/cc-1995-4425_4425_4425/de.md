@@ -5,18 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS)"
 short: "VTS"
 lang: "de"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20020801-de-pdf-a.pdf"
+version: "2002-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20020923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20020923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnungüber die technischen Anforderungen
+Verordnung
+über die technischen Anforderungen
 an Strassenfahrzeuge
 
 741.41
 
 (VTS)
-vom 19. Juni 1995 (Stand am 23. Juli 2002)
+vom 19. Juni 1995 (Stand am 15. Oktober 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absatz 1, 9 Absätze 1 und 3, 18 Absatz 2, 25, 103
@@ -1153,7 +1154,7 @@ sind;
 c.
 
 gewerblich immatrikulierte Anhänger, an denen für Fahrten zur Bewirtschaftung eines Landwirtschaftsbetriebes (Art. 87 VRV) erforderlichen
-Doppelbereifungen, Gitterrädern oder Zustzgeräten bis zur Breite des Zugfahrzeugs vorübergehend angebracht sind.
+Doppelbereifungen, Gitterrädern oder Zusatzgeräten bis zur Breite des Zugfahrzeugs vorübergehend angebracht sind.
 
 15
 
@@ -1838,6 +1839,7 @@ Richtlinie Nr. 92/61 des Rates vom 30. Juni 1992 über die Betriebserlaubnis fü
 zweirädrige oder dreirädrige Kraftfahrzeuge.85 Vorbehalten sind Änderungen des
 Garantiegewichtes durch den Fahrzeughersteller oder die -herstellerin im Zusammenhang mit einem Modellwechsel.
 4 Erweckt eine Garantie Zweifel, so kann das ASTRA – bei Fahrzeugen, die von der
+
 Typengenehmigungspflicht befreit sind, die Zulassungsbehörde – eine Untersuchung
 durch eine vom ASTRA86 anerkannte Prüfstelle verlangen. Die anordnende Behörde
 legt in Absprache mit der Prüfstelle den erforderlichen Prüfumfang fest. Garantien,
@@ -1845,9 +1847,9 @@ welche offensichtlich zu tief angesetzt sind, werden abgelehnt. Die Garantie wir
 ebenfalls zurückgewiesen, wenn der Hersteller oder die Herstellerin sie für die
 Schweiz erheblich tiefer ansetzt als im Ausland.
 5 Liegt für ein umgebautes Fahrzeug keine Garantie nach Absatz 2 vor, so kann der
+
 Umbauer diese abgeben, wenn ein Bericht einer vom ASTRA87 anerkannten Prüfstelle die Betriebs- und Verkehrssicherheit bestätigt. Die Zulassungsbehörde legt in
 Absprache mit der Prüfstelle den erforderlichen Prüfumfang fest.
-
 Art. 42
 
 Änderung des Garantie- und Gesamtgewichts, Gewichte im Ausland
@@ -2665,7 +2667,7 @@ c.
 dem ECE-Reglement Nr. 14.115
 
 3 Die Sicherheitsgurten müssen den Anforderungen der Richtlinie Nr. 77/541 des
-Rates vom 28. Juni 1977 zur Angleichung der Rechtsvorschriften der Mitglied113
+Rates vom 28. Juni 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaa113
 114
 115
 
@@ -2679,7 +2681,7 @@ Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-staaten über Sicherheitsgurte und Haltesysteme für Kraftfahrzeuge oder des ECEReglements Nr. 16 genügen.
+ten über Sicherheitsgurte und Haltesysteme für Kraftfahrzeuge oder des ECE-Reglements Nr. 16 genügen.
 3bis Sind Beifahrerplätze mit Airbags versehen, muss die Aufschrift «Airbag» oder
 
 ein dauerhafter, jederzeit sichtbarer Hinweis vorhanden sein, der vor dem Anbringen
@@ -3316,9 +3318,9 @@ Art. 95
 
 Gewichte, Achslasten
 
-1 Das zulässige Gewicht darf, vorbehältlich der Gewichte im internationalen Ver-
+1 Das Gesamtgewicht darf, vorbehältlich der Gewichte im internationalen Verkehr,
 
-kehr, höchstens betragen:131
+höchstens betragen:131
 Tonnen
 
 a.
@@ -3446,15 +3448,29 @@ Treibstoffverbrauch
 2 Die Nutzleistung (Art. 46 Abs. 1) des Antriebsmotors muss je Tonne des Gesamtgewichtes mindestens betragen:
 
 a.140 5,0 kW bei Motorwagen und Fahrzeugkombinationen;
-b.141 4,4 kW bei Arbeitsmaschinen;
+
+135
+136
+137
+138
+139
+140
 
 50
 
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
 Technische Anforderungen an Strassenfahrzeuge
 
-c.
-
 741.41
+
+b.141 4,4 kW bei Arbeitsmaschinen;
+c.
 
 2,95 kW bei Traktorzügen.
 
@@ -3462,13 +3478,13 @@ c.
 
 zeughersteller oder von der -herstellerin vorgenommen werden oder wenn er oder
 sie erklärt, dass sich das Fahrzeug dafür eignet.
-4 An Fahrzeugen der Klasse M ist anlässlich des Typengenehmigungsverfahrens der
-1
-Treibstoffverbrauch festzustellen.
-5 Die Ermittlung des Treibstoffverbrauches richtet sich dabei nach den Bestimmun-
+4 An Fahrzeugen der Klasse M1 sind anlässlich des Typengenehmigungsverfahrens
 
-gen der Richtlinie Nr. 80/1268 des Rates vom 16. Dezember 1980 zur Angleichung
-der Rechtsvorschriften der Mitgliedstaaten über den Kraftstoffverbrauch von Kraftfahrzeugen.
+der Treibstoffverbrauch und die CO2-Emissionen festzustellen.142
+5 Die Ermittlung des Treibstoffverbrauches und der CO2-Emissionen richtet sich
+
+dabei nach den Bestimmungen der Richtlinie 80/1268/EWG des Rates vom
+16. Dezember 1980143 über die Kohlendioxidemissionen und den Kraftstoffverbrauch von Kraftfahrzeugen.144
 Art. 98
 
 Rückwärtsgang
@@ -3494,31 +3510,26 @@ b.
 
 Militärfahrzeuge;
 
-c.142 Motorwagen, die eine öffentliche Dienstleistung erbringen und ausschliesslich innerorts verkehren.
+c.145 Motorwagen, die eine öffentliche Dienstleistung erbringen und ausschliesslich innerorts verkehren.
 3 Die Regelgeschwindigkeiten richten sich nach der Richtlinie Nr. 92/6 des Rates
 
 vom 10. Februar 1992 über Einbau und Benutzung von Geschwindigkeitsbegrenzungseinrichtungen für bestimmte Kraftfahrzeugklassen in der Gemeinschaft.
 4 Prüfung, Nachprüfung und Reparatur von Geschwindigkeitsbegrenzungseinrich-
 
 tungen richten sich nach Artikel 102.
-
-135
-136
-137
-138
-139
-140
 141
 142
+143
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. III de V vom 4. Sept. 2002 (AS 2002 3005).
+ABl. L 375 vom 31.12.1980, S. 36, geändert durch die Richtlinien:
+89/491/EWG (ABI. L 238 vom 15.8. 1989, S. 43)
+93/116/EG (ABI. L 329 vom 30.12.1993, S. 39, berichtigt in ABI. L 42 vom 15.2.1994,
+S.27)
+1999/100/EG (ABI. L 334 vom 28.12.1999, S. 36).
+144 Fassung gemäss Ziff. III de V vom 4. Sept. 2002 (AS 2002 3005).
+145 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 51
 
@@ -3540,7 +3551,7 @@ Fahrzeuge, deren Führer oder Führerinnen der ARV 1 oder der ARV 2 unterstehen;
 b.
 
 andere schwere Motorwagen als nach Buchstabe a. Ausgenommen sind Arbeitsmotorwagen, Wohnmotorwagen sowie schwere Personenwagen, die
-nicht für berufsmässige Personentransporte (Art. 3 ARV 2) verwendet werden.143
+nicht für berufsmässige Personentransporte (Art. 3 ARV 2) verwendet werden.146
 
 2 Bau und Einbau von Fahrtschreibern richten sich nach der Verordnung
 Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Strassenverkehr.
@@ -3549,7 +3560,7 @@ Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Strassen
 102.
 4 Für die Anzeige der Geschwindigkeit bei Fahrtschreibern genügt ein Bereich bis
 
-120 km/h. Vorbehalten bleibt Artikel 55 Absatz 4.144
+120 km/h. Vorbehalten bleibt Artikel 55 Absatz 4.147
 Art. 101
 
 Restwegschreiber
@@ -3558,14 +3569,14 @@ Restwegschreiber
 
 und c sowie Absatz 4 ARV 2 verwendet werden, benötigen einen Restwegschreiber,
 der die Geschwindigkeit auf der zuletzt gefahrenen, wenigstens 250 m langen Strekke aufzeichnet. Anstelle des Restwegschreibers kann auch ein Fahrtschreiber nach
-Artikel 100 verwendet werden.145
+Artikel 100 verwendet werden.148
 1bis In Fahrzeugen, die nach Artikel 100 Absatz 1 Buchstabe b einen Fahrtschreiber
 
-benötigen, genügt ein Restwegschreiber.146
+benötigen, genügt ein Restwegschreiber.149
 2 Für den Bau und Einbau von Restwegschreibern gilt die Verordnung Nr. 3821/85
 
 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Strassenverkehr sinngemäss. Prüfung, Nachprüfung und Reparatur von Restwegschreibern richten sich
-nach Artikel 102.147
+nach Artikel 102.150
 3 Für die Anzeige der Geschwindigkeit bei Restwegschreibern genügt ein Bereich
 
 bis 120 km/h.
@@ -3574,11 +3585,11 @@ bis 120 km/h.
 Restwegschreibern darf die maximale Abweichung der Aufzeichnung
 ±2 Prozent von der tatsächlichen Geschwindigkeit betragen.
 
-143
-144
-145
 146
 147
+148
+149
+150
 
 52
 
@@ -3614,7 +3625,7 @@ Montagestelle versehen sein.
 dass die Plomben unverletzt sind. Fahrt- oder Restwegschreiber müssen nachgeprüft
 werden, wenn die Arbeiten die Genauigkeit der Aufzeichnungen beeinträchtigt haben. Geschwindigkeitsbegrenzungseinrichtungen müssen nachgeprüft werden, wenn
 die Arbeiten die Regelgeschwindigkeit beeinträchtigt haben.
-4 ...148
+4 ...151
 
 3. Kapitel: Bremsen
 Art. 103
@@ -3622,20 +3633,20 @@ Art. 103
 
 gen der Richtlinie Nr. 71/320 des Rates vom 26. Juli 1971 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über die Bremsanlagen bestimmter Klassen
-von Kraftfahrzeugen und deren Anhänger oder des ECE-Reglementes Nr. 13 entsprechen.149
+von Kraftfahrzeugen und deren Anhänger oder des ECE-Reglementes Nr. 13 entsprechen.152
 2 Bei Fahrzeugen, deren Unterlagen sich auf das nicht fertig karossierte Fahrzeug
 
 beziehen, muss der Umbauer oder die Umbauerin, der oder die das Fahrzeug fertigstellt, eine Bestätigung abgeben, dass anlässlich der Fertigstellung des Fahrzeuges
 die Aufbaurichtlinien des Fahrzeugherstellers oder der -herstellerin berücksichtigt
 worden sind.
-3 Die Wirkung der Bremsanlagen kann nach Anhang 7 überprüft werden.150
+3 Die Wirkung der Bremsanlagen kann nach Anhang 7 überprüft werden.153
 4 Für Bremsanlagen von Motorwagen, die nicht den Klassen M oder N angehören,
 
 gelten die Bestimmungen der Artikel 126–130.
 
-148
-149
-150
+151
+152
+153
 
 Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
@@ -3685,8 +3696,12 @@ den Anforderungen des Anhangs II der Richtlinie Nr. 70/221 des Rates vom
 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
 Behälter für flüssigen Treibstoff und den Unterfahrschutz von Kraftfahrzeugen und
 Kraftfahrzeuganhängern oder der Ziffer 7 des ECE-Reglementes Nr. 58 ausgerüstet
-sein.151
+sein.154
 5 Von Absatz 4 ausgenommen sind:
+
+154
+
+54
 
 a.
 
@@ -3705,22 +3720,17 @@ d.
 
 Militärfahrzeuge.
 
-Art. 105
-
-Windschutzscheibe, Innenraum
-
-1 Motorwagen müssen eine Windschutzscheibe haben.
-
-151
-
-54
-
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 Technische Anforderungen an Strassenfahrzeuge
 
+Art. 105
+
 741.41
 
+Windschutzscheibe, Innenraum
+
+1 Motorwagen müssen eine Windschutzscheibe haben.
 2 Bei leichten Motorwagen muss die Windschutzscheibe aus geprüftem Verbundsi-
 
 cherheitsglas (Mehrschichtensicherheitsglas) bestehen.
@@ -3734,8 +3744,8 @@ Nr. 77/649 des Rates vom 27. September 1977 zur Angleichung der Rechtsvorschrift
 5 Die Führerkabine der Lastwagen und der Personenraum bei Motorwagen zum be-
 
 rufsmässigen Personentransport müssen Schutz gegen die Witterung bieten, gelüftet
-und geheizt werden können.152 Führerkabinen mit nur einer Tür müssen einen Notausstieg nach Artikel 123 Absatz 3 haben.
-Art. 106153
+und geheizt werden können.155 Führerkabinen mit nur einer Tür müssen einen Notausstieg nach Artikel 123 Absatz 3 haben.
+Art. 106156
 
 Sicherheitsgurten, Kopfstützen
 
@@ -3746,12 +3756,12 @@ vom 28. Juni 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten üb
 Sicherheitsgurte und Haltesysteme für Kraftfahrzeuge. Für Fahrzeuge der Klasse M1
 mit besonderer Zweckbestimmung sind in Anhang XI der Richtlinie Nr. 70/156 des
 Rates vom 6. Februar 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Betriebserlaubnis für Kraftfahrzeuge und Kraftfahrzeuganhänger
-spezielle Regelungen enthalten.154
+spezielle Regelungen enthalten.157
 2 Motorwagen der Klasse M
 
 1 müssen an den vorderen äusseren Sitzen mit Kopfstüt-
 
-zen ausgerüstet sein.155
+zen ausgerüstet sein.158
 Art. 107
 
 Sitz- und Stehplätze
@@ -3763,21 +3773,15 @@ vier Plätzen eine Zwischenlehne aufweisen. Der Sitz für den Fahrzeugführer od
 die -führerin muss in der Längsrichtung verstellbar sein und ein möglichst ermüdungsfreies Fahren erlauben.
 2 Stehplätze sind nur zulässig bei Gesellschaftswagen und Kleinbussen im regionalen fahrplanmässigen Verkehr konzessionierter Transportunternehmungen sowie bei
 Motorwagen, auf denen Lade- oder Überwachungspersonal stehend mitgeführt
-werden muss.156 Im Nahverkehr kann die Zulassungsbehörde nötigenfalls auch in
 
-152
-153
-154
 155
-156
 
 Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
 (AS 1998 1188).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+156 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+157 Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-Fassung gemäss Ziff. I der V vom 27. Sept. 1999 (AS 1999 2494).
-Fassung gemäss Ziff. II 2 der V vom 22. Okt. 1997 (AS 1997 2404).
+158 Fassung gemäss Ziff. I der V vom 27. Sept. 1999 (AS 1999 2494).
 
 55
 
@@ -3785,8 +3789,9 @@ Fassung gemäss Ziff. II 2 der V vom 22. Okt. 1997 (AS 1997 2404).
 
 Strassenverkehr
 
+werden muss.159 Im Nahverkehr kann die Zulassungsbehörde nötigenfalls auch in
 anderen Fällen Stehplätze bewilligen. Bei Stehplätzen sind genügend Haltevorrichtungen anzubringen. Äussere Stehplatten müssen gleitsicher sein.
-3 Für die Bestimmung der Platzzahl von Motorwagen gilt Anhang 9.157
+3 Für die Bestimmung der Platzzahl von Motorwagen gilt Anhang 9.160
 
 Art. 108
 
@@ -3819,49 +3824,44 @@ nach der Seite wirkenden fest angebrachten Rückstrahler in zweckmässiger Anord
 3 Motorwagen ohne Batterie müssen vorn zwei Rückstrahler tragen.
 4 An Motorwagen mit über 2,10 m Breite müssen mindestens zwei von vorne und
 
-zwei von hinten sichtbare Markierlichter angebracht werden. 158
+zwei von hinten sichtbare Markierlichter angebracht werden. 161
 Art. 110
 
 Fakultative Beleuchtungsvorrichtungen
 
 1 Erlaubt sind folgende zusätzliche Einrichtungen:
 
-a.159 vorn: zwei Fernlichter (entweder fest angebracht oder in Abhängigkeit der
+a.162 vorn: zwei Fernlichter (entweder fest angebracht oder in Abhängigkeit der
 Lenkung schwenkbar), zwei Nebellichter, zwei Tagfahrlichter, zwei Markierlichter und zwei nicht dreieckige Rückstrahler; sind vier einklappbare
 Fernlichter vorhanden: zwei zusätzliche Fern- oder Abblendlichter ausschliesslich für Lichthupesignale;
-b.160 hinten:
-1. zwei Markierlichter,
-2. ein oder zwei Rückfahrlichter,
-157
-158
 
+159
+160
+161
+
+Fassung gemäss Ziff. II 2 der V vom 22. Okt. 1997 (AS 1997 2404).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-159 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-160 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
+162 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 56
 
 Technische Anforderungen an Strassenfahrzeuge
 
-3.
-4.
-5.
-6.
-
 741.41
 
-ein oder zwei Nebelschlusslichter,
-ein zusätzliches Bremslicht (Art. 75 Abs. 4) oder zwei zusätzliche, hoch
+b.163 hinten:
+1. zwei Markierlichter,
+2. ein oder zwei Rückfahrlichter,
+3. ein oder zwei Nebelschlusslichter,
+4. ein zusätzliches Bremslicht (Art. 75 Abs. 4) oder zwei zusätzliche, hoch
 angeordnete Bremslichter (Anhang 10 Ziff. 322 ist nicht anwendbar),
-zwei zusätzliche, hoch angeordnete Richtungsblinker
+5. zwei zusätzliche, hoch angeordnete Richtungsblinker
 (Anhang 10 Ziff. 21 und 322 sind nicht anwendbar),
-zwei zusätzliche, hoch angeordnete Schlusslichter, wenn keine entsprechenden Markierlichter vorhanden sind (Anhang 10 Ziff. 21 und 322
+6. zwei zusätzliche, hoch angeordnete Schlusslichter, wenn keine entsprechenden Markierlichter vorhanden sind (Anhang 10 Ziff. 21 und 322
 sind nicht anwendbar);
-
-c.161 nach der Seite wirkende Rückstrahler sowie seitliche Markierlichter; diese
+c.164 nach der Seite wirkende Rückstrahler sowie seitliche Markierlichter; diese
 können bei Fahrzeugen bis 6 m Länge mit den Richtungsblinkern mitblinken, wenn sie der Anordnung V in Ziffer 51 des Anhangs 10 entsprechen;
 d.
 
@@ -3880,9 +3880,9 @@ g.
 
 Warnblinklichter zur Kennzeichnung des Fahrzeugs;
 
-h.162 Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten
+h.165 Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten
 Heckladen oder geöffneten Hecktüren (Art. 78 Abs. 2);
-i.163 Arbeitslichter, sofern mit dem Fahrzeug Arbeiten ausgeführt werden, die
+i.166 Arbeitslichter, sofern mit dem Fahrzeug Arbeiten ausgeführt werden, die
 diese erfordern, sowie an Einsatzfahrzeugen der Feuerwehr, Polizei und Sanität.
 2 Bei einzelnen Arten von Motorwagen sind weiter erlaubt:
 
@@ -3890,23 +3890,19 @@ a.
 
 an Motorwagen, deren Länge 6,00 m und deren Breite 2,00 m nicht übersteigt: auf beiden Seiten Parklichter;
 
-b.164 an Taxis: eine nicht blendende Kennlampe sowie kleine Lichter zur Kontrolle der Taxuhr von aussen;
+b.167 an Taxis: eine nicht blendende Kennlampe sowie kleine Lichter zur Kontrolle der Taxuhr von aussen;
 c.
 
-an Gesellschaftswagen im Linienverkehr: beleuchtete Strecken- und Fahrzieltafeln;
-
-d.
-
-an Fahrzeugen von Notfallärzten (Art. 26 Abs. 4 VZV): ein Kennzeichen
-«Arzt/Notfall», «Ärztin/Notfall», «Arzt/Notfalleinsatz» oder «Ärztin/Notfalleinsatz» (Art. 78 Abs. 4);
-
-e.165 an Fahrzeugen, die der leistungsabhängigen Schwerverkehrsabgabe unterliegen: kleine, gelbe, nicht blendende und nicht blinkende Lichter zur Kontrolle des Erfassungsgerätes von aussen.
-161
-162
 163
 164
 165
+166
+167
 
+an Gesellschaftswagen im Linienverkehr: beleuchtete Strecken- und Fahrzieltafeln;
+
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
@@ -3914,21 +3910,26 @@ Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
 (AS 1998 1188).
-Eingefügt durch Ziff. I der V vom 6. März 2000 (AS 2000 1034).
 
 57
 
 741.41
 
+d.
+
 Strassenverkehr
 
-f.166 an Fahrzeugen der Klassen M2, M3, N2 und N3 zusätzlich zu den vorhandenen Rückfahrlichtern ein oder zwei nach hinten gerichtete Nebellichter,
+an Fahrzeugen von Notfallärzten (Art. 26 Abs. 4 VZV): ein Kennzeichen
+«Arzt/Notfall», «Ärztin/Notfall», «Arzt/Notfalleinsatz» oder «Ärztin/Notfalleinsatz» (Art. 78 Abs. 4);
+
+e.168 an Fahrzeugen, die der leistungsabhängigen Schwerverkehrsabgabe unterliegen: kleine, gelbe, nicht blendende und nicht blinkende Lichter zur Kontrolle des Erfassungsgerätes von aussen.
+f.169 an Fahrzeugen der Klassen M2, M3, N2 und N3 zusätzlich zu den vorhandenen Rückfahrlichtern ein oder zwei nach hinten gerichtete Nebellichter,
 wenn sie wie die Rückfahrlichter geschaltet sind und durch einen separaten
 Schalter zugeschaltet werden können.
 3 Mit Bewilligung der Zulassungsbehörde, durch Eintrag im Fahrzeugausweis, sind
 
 weiter erlaubt:
-a.167 an Fahrzeugen der Feuerwehr, Polizei und Sanität: Blaulichter, höchstens
+a.170 an Fahrzeugen der Feuerwehr, Polizei und Sanität: Blaulichter, höchstens
 zwei zusätzliche nach vorn gerichtete Blaulichtscheinwerfer, Suchlampen
 sowie auf dem Dach montierte, nach vorn und hinten sichtbare gelbe Warnblinkleuchten, die über einen separaten Schalter mit den Warnblinklichtern
 (Art. 78 Abs. 1) zusammengeschaltet sind;
@@ -3955,6 +3956,20 @@ Richtungsblinker
 
 Motorwagen müssen mit Richtungsblinkern ausgerüstet sein.
 
+168
+169
+
+Eingefügt durch Ziff. I der V vom 6. März 2000 (AS 2000 1034).
+Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+170 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
+58
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
 6. Kapitel: Weitere Anforderungen und Zusatzausrüstungen
 Art. 112
 
@@ -3971,18 +3986,6 @@ hinten mindestens 100 m weit leicht überblicken kann.
 3 Rückspiegel müssen möglichst erschütterungsfrei angebracht sein und ein verzer-
 
 rungsfreies Bild ergeben. Die Spiegelfläche muss bei leichten Motorwagen mindestens 70 cm2, bei schweren Motorwagen, wenn sie konvex ist, mindestens 150 cm2
-166
-
-Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-167 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-
-58
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
 und, wenn sie plan ist, mindestens 300 cm2 betragen. Der Krümmungsradius konvexer Spiegel darf nicht weniger als 0,80 m messen.
 4 Motorwagen der Klassen N
 
@@ -3990,7 +3993,7 @@ und, wenn sie plan ist, mindestens 300 cm2 betragen. Der Krümmungsradius konvex
 zusätzlich zu den nach Absatz 1 vorgeschriebenen Rückspiegeln, rechts mit einem
 grosswinkligen Aussenspiegel und auf der dem Lenkrad gegenüberliegenden Seite
 mit einem Anfahr- oder Rampenspiegel ausgerüstet sein. Die Anforderungen an diese Spiegel und deren Anbringung richten sich nach der Richtlinie Nr. 71/127 des
-Rates vom 1. März 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Rückspiegel an Kraftfahrzeugen oder dem ECE-Reglement Nr. 46.168
+Rates vom 1. März 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Rückspiegel an Kraftfahrzeugen oder dem ECE-Reglement Nr. 46.171
 
 Art. 113
 
@@ -4003,7 +4006,7 @@ ne Scheibenwaschanlage haben.
 
 das Beschlagen oder Vereisen der Windschutzscheibe während der Fahrt mindestens
 im Wirkungsbereich der Scheibenwischer verhindern.
-Art. 114169
+Art. 114172
 
 Unterlegkeil
 
@@ -4017,6 +4020,19 @@ Personenwagen müssen über Tür- und Zündschloss sowie über eine wirksame, au
 der Fahrt ungefährliche Diebstahlsicherung (z. B. Lenk- oder Getriebeschloss,
 Schalthebelverriegelung) verfügen. Bei Personenwagen ohne geschlossenen Aufbau
 sind Türschlösser nicht erforderlich.
+
+171
+172
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
+59
+
+741.41
+
+Strassenverkehr
+
 Art. 116
 
 Überfallwarnanlagen
@@ -4024,23 +4040,8 @@ Art. 116
 Motorwagen zum berufsmässigen Personentransport und Fahrzeuge zum Transport
 von Geld und Wertsachen dürfen mit Bewilligung der Zulassungsbehörde durch
 Eintrag im Fahrzeugausweis mit einer Alarmanlage versehen sein, die aus zwei
-Starktonhupen besteht, von denen eine einen tiefen Dauerton, die andere einen höheren unterbrochenen Ton abgibt.170 Die Lautstärke, die Frequenzen sowie die
+Starktonhupen besteht, von denen eine einen tiefen Dauerton, die andere einen höheren unterbrochenen Ton abgibt.173 Die Lautstärke, die Frequenzen sowie die
 Messbedingungen richten sich nach Anhang 11.
-
-168
-169
-170
-
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
-(AS 1998 1188).
-
-59
-
-741.41
-
-Strassenverkehr
 
 7. Kapitel: Besondere Bestimmungen für einzelne Motorwagenarten
 1. Abschnitt: Motorwagen mit beschränkter Höchstgeschwindigkeit
@@ -4055,7 +4056,7 @@ sche Eigenheiten, namentlich ungewöhnliche Lenkungen oder ungenügende
 Bremsmöglichkeiten oder fehlende Federung, dies erfordern.
 2 Motorwagen mit einer bauartbedingten oder von der Behörde beschränkten
 Höchstgeschwindigkeit von mehr als 30 km/h und weniger als 60 km/h müssen hinten gut sichtbar ein Höchstgeschwindigkeitszeichen mit der entsprechenden Zahl
-nach Anhang 4 tragen.171 Die Höchstgeschwindigkeit ist im Fahrzeugausweis einzutragen.
+nach Anhang 4 tragen.174 Die Höchstgeschwindigkeit ist im Fahrzeugausweis einzutragen.
 
 Art. 118
 
@@ -4072,13 +4073,10 @@ b.
 Reifen unterschiedlicher Bauart (Radialreifen/Diagonalreifen) an demselben
 Fahrzeug sind zulässig (Art. 58 Abs. 3).
 
-c.172 Die Betriebsbremse muss nicht als Zweikreisbremse gebaut sein. Die Betriebsbremse muss auf alle Räder wirken, kann jedoch an einer Achse vor
+c.175 Die Betriebsbremse muss nicht als Zweikreisbremse gebaut sein. Die Betriebsbremse muss auf alle Räder wirken, kann jedoch an einer Achse vor
 dem Achsdifferential angeordnet sein. Die Dauerbremse ist nicht erforderlich (Art. 103).
 
-171
-172
-
-60
+173
 
 d.
 
@@ -4093,6 +4091,17 @@ f.
 
 Fernlichter sind nicht erforderlich (Art. 109 Abs. l Bst. a).
 
+Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
+174 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+175 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
+60
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
 g.
 
 Eine Scheibenwaschanlage ist nicht erforderlich (Art. 113 Abs. 1).
@@ -4101,14 +4110,7 @@ h.
 
 Die Verbindungseinrichtung muss nicht gekennzeichnet sein (Art. 91).
 
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-
-Technische Anforderungen an Strassenfahrzeuge
-
-Art. 118a173
-
-741.41
+Art. 118a176
 
 Landwirtschaftliche Traktoren mit einer Höchstgeschwindigkeit
 bis 40 km/h (Art. 161 Abs. 1bis)
@@ -4116,7 +4118,7 @@ bis 40 km/h (Art. 161 Abs. 1bis)
 1 Für landwirtschaftliche Traktoren mit einer Höchstgeschwindigkeit von 40 km/h
 
 gelten neben den Erleichterungen von Artikel 118 auch diejenigen von Artikel 119
-Buchstaben a, d–g, i, k und p.174
+Buchstaben a, d–g, i, k und p.177
 2 Die Bestimmungen über den seitlichen Abstand der Abblend- und Nebellichter
 sowie über den Zwischenraum der Abblendlichter gelten nicht (Anh. 10 Ziff. 21 und
 23).
@@ -4128,7 +4130,7 @@ Motorwagen mit einer Höchstgeschwindigkeit bis 30 km/h
 
 Für Motorwagen, deren Höchstgeschwindigkeit 30 km/h nicht überschreiten kann,
 gelten zusätzlich zu den Erleichterungen von Artikel 118 folgende Erleichterungen:
-a.175 Das Adhäsionsgewicht darf weniger als 25 Prozent des Betriebsgewichts
+a.178 Das Adhäsionsgewicht darf weniger als 25 Prozent des Betriebsgewichts
 betragen (Art. 39 Abs. 3).
 b.
 
@@ -4153,7 +4155,7 @@ f.
 
 Die Anforderungen an die Bremsanlage richten sich nach den Artikeln 126–
 130. Die Betriebsbremse muss jedoch nur auf die Räder einer Achse wirken.
-Sie kann vor den Achsdifferentialen angeordnet sein, wenn zwei Achsen gebremst sind.176 Für die Hilfsbremse können alle mechanischen Übertragungsteile der Betriebsbremse benützt werden.
+Sie kann vor den Achsdifferentialen angeordnet sein, wenn zwei Achsen gebremst sind.179 Für die Hilfsbremse können alle mechanischen Übertragungsteile der Betriebsbremse benützt werden.
 
 g.
 
@@ -4169,6 +4171,21 @@ i.
 
 Sicherheitsgurten sind nicht erforderlich (Art. 106).
 
+176
+177
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+178 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+179 Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
+61
+
+741.41
+
+Strassenverkehr
+
 k.
 
 Die Abblendlichter müssen die Fahrbahn auf 30 m genügend beleuchten.
@@ -4178,21 +4195,6 @@ Begrenzung des Lichtbündels eine korrekte Einstellung zulässt.
 l.
 
 Bremslichter sind nicht erforderlich (Art. 75 Abs. 3).
-
-173
-174
-
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-175 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-176 Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-
-61
-
-741.41
-
-Strassenverkehr
 
 m. Die Bestimmungen über den seitlichen Abstand und den Zwischenraum der
 Abblendlichter, der Richtungsblinker und der Nebellichter (Anh. 10 Ziff. 21
@@ -4207,8 +4209,8 @@ o.
 
 Die Scheibenwischer dürfen handbetätigt sein (Art. 81).
 
-p.177 Kopfstützen sind nicht erforderlich (Art. 106 Abs. 2).
-q.178 Quer-Schwallwände sind nicht erforderlich (Art. 125 Abs. 1).
+p.180 Kopfstützen sind nicht erforderlich (Art. 106 Abs. 2).
+q.181 Quer-Schwallwände sind nicht erforderlich (Art. 125 Abs. 1).
 Art. 120
 
 Motorwagen mit einer Höchstgeschwindigkeit bis 15 km/h
@@ -4240,14 +4242,26 @@ Schulbuskennzeichnung, Innenraum
 1 Kleinbusse und Gesellschaftswagen, die für Schülertransporte verwendet werden,
 
 dürfen vorn und hinten mit dem entsprechenden Kennzeichen nach Anhang 4 versehen sein. Dieses muss verdeckt oder entfernt werden, wenn das Fahrzeug nicht für
-Schülertransporte verwendet wird.179
+Schülertransporte verwendet wird.182
 2 Durchgänge
 
 und Stehplätze müssen gleitsicher sein. Zusätzliche Sitzplätze im
 Mittelgang sind unzulässig. Die Mindesthöhe der Durchgänge beträgt:
 
-177
-178
+180
+181
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352)
+Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+182 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+
+62
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
 
 a.
 
@@ -4268,25 +4282,15 @@ Bereich über oder hinter der Hinterachse
 
 1,62 m
 
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352)
-Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-179 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
+bei Kleinbussen, ausgenommen Schulbussen
 
-62
-
-Technische Anforderungen an Strassenfahrzeuge
+1,50 m.183
 
 d.
 
-bei Kleinbussen, ausgenommen Schulbussen
+3 Der Fahrgastraum muss elektrische Beleuchtung haben. Ist er vom Führerraum ge-
 
-741.41
-
-1,50 m.180
-
-3 Der Fahrgastraum muss elektrische Beleuchtung haben. Ist er vom Führerraum getrennt, so müssen die Mitfahrenden Nothalte veranlassen können.
+trennt, so müssen die Mitfahrenden Nothalte veranlassen können.
 4 Aus den Gepäckträgern darf Gepäck auch bei starkem Bremsen nicht herunterfal-
 
 len können.
@@ -4299,9 +4303,9 @@ Gepäckgewicht
 
 sein. In Fahrzeugen mit Stehplätzen muss dem Führer oder der Führerin während
 der Fahrt freie Sicht in einem Winkel von je 90° nach rechts und links gesichert
-sein.181 Wo dies aus betrieblichen Gründen nötig ist, sind Schranken oder dergleichen anzubringen.182
+sein.184 Wo dies aus betrieblichen Gründen nötig ist, sind Schranken oder dergleichen anzubringen.185
 2 Die Zahl der erlaubten Sitz- und Stehplätze ist im Fahrzeug gut sichtbar anzugeben.
-3 ... 183
+3 ... 186
 
 Art. 123
 
@@ -4312,7 +4316,7 @@ Türen, Notausstiege, zusätzliche Ausrüstung
 rechten Seite haben. Wagen, die mehr als 26 Mitfahrerplätze aufweisen, benötigen
 zwei Türen dieser Breite, von denen sich bei Fahrzeugen für mehr als 34 Mitfahrer
 eine rechts vorn und eine rechts hinten oder in der Rückwand befinden muss.
-2 Für automatische oder ferngesteuerte Türen gilt Artikel 71 Absatz 2.184
+2 Für automatische oder ferngesteuerte Türen gilt Artikel 71 Absatz 2.187
 3 Gesellschaftswagen und Kleinbusse benötigen ausserdem für je zehn Mitfahrer-
 
 plätze einen Notausstieg mit einer lichten Weite von mindestens 0,60 m auf 0,43 m.
@@ -4320,17 +4324,16 @@ Diese Ausstiege sind deutlich zu kennzeichnen und möglichst gleichmässig auf b
 4 In Gesellschaftswagen muss eine ausreichende Bordapotheke sowie mindestens ein
 
 griffbereiter Feuerlöscher mit wenigstens 6 kg Füllung vorhanden sein.
-
-180
-181
+183
+184
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-182 Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+185 Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-183 Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-184 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+186 Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+187 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 63
 
@@ -4379,9 +4382,7 @@ Betriebsbremse
 
 1 Die Betriebsbremse muss zwei Kreise aufweisen und auf alle Räder wirken. Sie
 
-muss über eine Bedienungsvorrichtung sowie über zwei getrennte Übertragungsvorrichtungen verfügen, von denen jede mindestens zwei auf verschiedenen Fahrzeugseiten liegende Räder bremst. Das Ausfallen eines Bremskreises muss für den Fahr-
-
-64
+muss über eine Bedienungsvorrichtung sowie über zwei getrennte Übertragungsvorrichtungen verfügen, von denen jede mindestens zwei auf verschiedenen Fahrzeugseiten liegende Räder bremst. Das Ausfallen eines Bremskreises muss für den Fahr64
 
 Technische Anforderungen an Strassenfahrzeuge
 
@@ -4402,7 +4403,7 @@ müssen die Anhängerbremse mit einer Zweileitereinrichtung betätigen können. 
 Schlauchkupplungen dürfen sich nicht falsch anschliessen lassen; die Vorratsleitung
 darf keinen Absperrhahn aufweisen. Bei Betätigung durch Druckabfall ist die
 Kupplung der Bremsleitung in gelber Farbe, jene der Vorratsleitung in roter Farbe
-zu kennzeichnen.185 Die Kupplung der Vorratsleitung ist in Fahrtrichtung gesehen
+zu kennzeichnen.188 Die Kupplung der Vorratsleitung ist in Fahrtrichtung gesehen
 links anzuordnen.
 5 Wird die vorgeschriebene Bremswirkung nur mit Hilfe von Druckluft erreicht, so
 
@@ -4443,7 +4444,7 @@ Dauerbremse
 1 Arbeitsmotorwagen mit einem Gesamtgewicht von mehr als 8,00 t müssen mit ei-
 
 ner Dauerbremse versehen sein.
-185
+188
 
 Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
@@ -4514,21 +4515,21 @@ Höchstgeschwindigkeit, Ladefläche
 1 Die
 
 Zulassung von Traktoren, die den Anforderungen an landwirtschaftliche
-Traktoren entsprechen, richtet sich nach Artikel 161 Absatz 4.186
+Traktoren entsprechen, richtet sich nach Artikel 161 Absatz 4.189
 2 Die Höchstgeschwindigkeit darf im kleinsten Vorwärtsgang nicht mehr als 6 km/h
 
 betragen.
 3 Für die Anforderungen an Ladeflächen von Traktoren gilt Artikel 131 Absatz 1.
 
 Die Beschränkung von Länge und Breite der Ladefläche gilt nicht für aufgebaute
-und vom Fahrzeug angetriebene Geräte wie Ladewagen, Mistzetter und dergleichen.187
+und vom Fahrzeug angetriebene Geräte wie Ladewagen, Mistzetter und dergleichen.190
 Art. 134
 
 Nutzlast, Bremsen
 
 1 Die Nutzlast ist, ausgenommen bei landwirtschaftlichen Traktoren, auf 50 Prozent
 
-des Fahrzeugleergewichts, jedoch auf höchstens 3,00 t, beschränkt.188
+des Fahrzeugleergewichts, jedoch auf höchstens 3,00 t, beschränkt.191
 2 Traktoren mit einem Gesamtgewicht von mehr als 3,50 t müssen mit einer Dauer-
 
 bremse versehen sein. Die übrigen Anforderungen an die Bremsanlage richten sich
@@ -4573,9 +4574,9 @@ Breite:
 
 abweichende Abmessungen:
 
-186
-187
-188
+189
+190
+191
 
 a.
 
@@ -4682,7 +4683,7 @@ Kleinmotorfahrzeuge zum Sachentransport
 
 3 Die Anhängelast darf, ausgenommen bei Motorschlitten, 50 Prozent des für die
 
-Kategorieneinteilung massgebenden Fahrzeugleergewichts nicht überschreiten.189
+Kategorieneinteilung massgebenden Fahrzeugleergewichts nicht überschreiten.192
 4 Motorräder, Kleinmotorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge sowie Motorschlitten tragen hinten ein Kontrollschild.
 
 2. Kapitel: Antrieb, Räder und Reifen
@@ -4696,7 +4697,7 @@ können und ein ruckfreies Anfahren ermöglichen.
 2 Die
 
 Anforderungen von Artikel 54 Absatz 3 über das Anfahrvermögen gelten
-nicht.190
+nicht.193
 
 Art. 138
 
@@ -4706,8 +4707,8 @@ Bereifung
 
 dern, Kleinmotorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen mit einer
 Höchstgeschwindigkeit über 45 km/h an demselben Fahrzeug zulässig, wenn der
-189
-190
+192
+193
 
 68
 
@@ -4722,17 +4723,17 @@ Fahrzeughersteller oder die -herstellerin bestätigt, dass sich das Fahrzeug fü
 Mischbereifung eignet.
 2 Bei dreirädrigen Kleinmotorrädern, Leichtmotorfahrzeugen sowie bei Klein- und
 dreirädrigen Motorfahrzeugen mit einer Höchstgeschwindigkeit von nicht mehr als
-45 km/h darf die Profiltiefe der Bereifung weniger als 1,60 mm betragen.191
+45 km/h darf die Profiltiefe der Bereifung weniger als 1,60 mm betragen.194
 
 3. Kapitel: Aufbau, Innenraum
 Art. 139
 1 Verschalungen dürfen die Führung des Fahrzeugs nicht behindern.
 2 Die Anforderungen von Artikel 66 Absatz 2 zweiter Satz an den Aufbau bzw. die
 
-Kotflügel gelten nicht.192
+Kotflügel gelten nicht.195
 3 Die Sitzgelegenheiten für Führer, Führerin, Mitfahrer und Mitfahrerin müssen gut
 
-am Fahrzeugrahmen befestigt sein. Für die Bestimmung der Platzzahl wird das Personengewicht mit 75 kg inklusive Gepäck angenommen.193
+am Fahrzeugrahmen befestigt sein. Für die Bestimmung der Platzzahl wird das Personengewicht mit 75 kg inklusive Gepäck angenommen.196
 4 Bemalungen dürfen lumineszierend sein.
 
 4. Kapitel: Beleuchtung
@@ -4742,7 +4743,7 @@ Obligatorische Beleuchtungsvorrichtungen
 
 1 Folgende Lichter und Rückstrahler müssen fest angebracht sein:
 
-a.194 vorn: ein Fernlicht, ein Abblendlicht und ein Standlicht;
+a.197 vorn: ein Fernlicht, ein Abblendlicht und ein Standlicht;
 b.
 
 hinten: ein Schlusslicht, ein Bremslicht, eine Kontrollschildbeleuchtung und
@@ -4753,17 +4754,17 @@ ein nicht dreieckiger Rückstrahler.
 torräder mit Seitenwagen, benötigen je zwei der in Absatz 1 vorgeschriebenen
 Lichter und Rückstrahler, ausgenommen die Kontrollschildbeleuchtung. Zusätzliche
 Lichter nach Artikel 141 Absatz 1 Buchstaben a, c, d und e sind für diese Fahrzeuge
-nicht zulässig.195
-3 ...196
+nicht zulässig.198
+3 ...199
 4 Für die einzelnen Lichter und Rückstrahler gelten mit folgenden Ausnahmen die
 Vorschriften der Artikel 73–78 sowie des Anhangs 10:
 
-191
-192
-193
 194
 195
 196
+197
+198
+199
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
@@ -4779,7 +4780,7 @@ Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 Strassenverkehr
 
-a.197 Einzelne Lichter, ausgenommen die Kontrollschildbeleuchtung, müssen in
+a.200 Einzelne Lichter, ausgenommen die Kontrollschildbeleuchtung, müssen in
 der Längsachse des Fahrzeuges angeordnet sein.
 b.
 
@@ -4800,15 +4801,15 @@ Fakultative Beleuchtungsvorrichtungen
 
 1 Folgende Vorrichtungen sind, unter Vorbehalt der in Klammern jeweils aufge-
 
-führten Höchstzahl und unter Vorbehalt von Artikel 140 Absatz 2, zusätzlich erlaubt:198
-a.199 ein oder zwei Fern- oder Abblendlichter (insgesamt jedoch höchstens je deren zwei);
+führten Höchstzahl und unter Vorbehalt von Artikel 140 Absatz 2, zusätzlich erlaubt:201
+a.202 ein oder zwei Fern- oder Abblendlichter (insgesamt jedoch höchstens je deren zwei);
 b.
 
 eine Lichthupe (geschaltet auf Fern- oder Abblendlicht);
 
-c.200 ein oder zwei Standlichter (insgesamt jedoch höchstens deren zwei);
-d.201 ein Schlusslicht (insgesamt jedoch höchstens deren zwei);
-e.202 ein oder zwei Bremslichter (insgesamt jedoch höchstens deren zwei);
+c.203 ein oder zwei Standlichter (insgesamt jedoch höchstens deren zwei);
+d.204 ein Schlusslicht (insgesamt jedoch höchstens deren zwei);
+e.205 ein oder zwei Bremslichter (insgesamt jedoch höchstens deren zwei);
 f.
 
 Richtungsblinker;
@@ -4829,20 +4830,18 @@ k.
 
 links und rechts je ein oder zwei seitwärts wirkende, nicht dreieckige Rückstrahler, die sich nicht an den Rädern befinden dürfen;
 
-l.203 vorne ein oder zwei nicht dreieckige Rückstrahler;
-m.204hinten ein nicht dreieckiger Rückstrahler (insgesamt jedoch höchstens deren
+l.206 vorne ein oder zwei nicht dreieckige Rückstrahler;
+m.207hinten ein nicht dreieckiger Rückstrahler (insgesamt jedoch höchstens deren
 zwei);
-n.205 pro Pedal je ein nach vorne und ein nach hinten gerichteter Rückstrahler;
 
-197
-198
-199
 200
 201
 202
 203
 204
 205
+206
+207
 
 70
 
@@ -4854,13 +4853,13 @@ Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352)
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352)
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352)
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352)
 
 Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-o.206 je ein seitlicher Richtungsblinker bei Klein- und dreirädrigen Motorfahrzeugen.
+n.208 pro Pedal je ein nach vorne und ein nach hinten gerichteter Rückstrahler;
+o.209 je ein seitlicher Richtungsblinker bei Klein- und dreirädrigen Motorfahrzeugen.
 2 Mit Bewilligung der Zulassungsbehörde, durch Eintrag im Fahrzeugausweis, sind
 
 weiter erlaubt:
@@ -4876,9 +4875,9 @@ b.
 an Fahrzeugen der Polizei: eine Suchlampe und gelbe Gefahrenlichter; in
 Ausnahme von Artikel 78 Absatz 3 können die gelben Gefahrenlichter auch
 nur nach vorne gerichtet sein; die Bestimmung von Artikel 140 Absatz 4
-Buchstabe a über die Symmetrie der Lichter ist nicht anwendbar.207
+Buchstabe a über die Symmetrie der Lichter ist nicht anwendbar.210
 
-3 ...208
+3 ...211
 4 Alle weiteren am Fahrzeug angebrachten und nach aussen gerichteten Beleuchtungsvorrichtungen, insbesondere Suchlampen und Weitstrahler, sind untersagt.
 
 Art. 142
@@ -4910,10 +4909,12 @@ ersetzen.
 
 Sichtfeld nach hinten einzusehen, sind ebenfalls zulässig.
 
-206
-207
 208
+209
+210
+211
 
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352)
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352)
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
@@ -4946,10 +4947,10 @@ stellerin oder eine Garantie des Umbauers oder der Umbauerin nach Artikel 41 Abs
 sche Eigenheiten des Fahrzeuges dies erfordern.
 6 Für Fahrzeuge mit einer beschränkten Höchstgeschwindigkeit können die Erleich-
 
-terungen der Artikel 118, 119 und 120 beansprucht werden.209 Bei Fahrzeugen mit
+terungen der Artikel 118, 119 und 120 beansprucht werden.212 Bei Fahrzeugen mit
 einer auf 15 km/h beschränkten Höchstgeschwindigkeit kann auf das Abblendlicht
 nur verzichtet werden, wenn ein Standlicht vorhanden ist. Für die Kennzeichnung
-und die Eintragung der Höchstgeschwindigkeit gilt, ausgenommen bei Kleinmotorrädern und Leichtmotorfahrzeugen, Artikel 117 Absatz 2.210
+und die Eintragung der Höchstgeschwindigkeit gilt, ausgenommen bei Kleinmotorrädern und Leichtmotorfahrzeugen, Artikel 117 Absatz 2.213
 
 6. Kapitel: Besondere Bestimmungen
 1. Abschnitt: Motorräder
@@ -4974,11 +4975,11 @@ mehreren Haltegriffen bestehen.
 2 Für den Fahrer oder die Fahrerin und für den Mitfahrer oder die Mitfahrerin sind
 
 Fussrasten oder Trittbretter erforderlich.
-209
+212
 
 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-210 Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+213 Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 72
 
@@ -5001,7 +5002,7 @@ werden kann.
 b.
 
 Die mittlere Abstellstütze muss automatisch nach hinten klappen, sobald das
-Motorrad nach vorne bewegt wird.211
+Motorrad nach vorne bewegt wird.214
 
 4 Der Drehpunkt der Verbindungseinrichtung muss sich in der Längsachse des Fahrzeuges befinden.
 
@@ -5035,7 +5036,7 @@ nach Anhang 10.
 3 Die Bestimmungen von Artikel 73 Absatz 2 über Form, Symmetrie und Anbrin-
 
 gungshöhe sind für Beleuchtung und Richtungsblinker für Motorräder mit Seitenwagen nicht anwendbar.
-211
+214
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
@@ -5067,7 +5068,7 @@ und Trittbretter von zweirädrigen Kleinmotorrädern gilt Artikel 146 Absätze 1
 2.
 2 Abweichend von Artikel 146 Absatz 2 können bei zweirädrigen Kleinmotorrädern
 für den Führer oder die Führerin anstelle von Fussrasten Tretpedale vorgesehen sein.
-...212
+...215
 
 Art. 151
 
@@ -5075,7 +5076,7 @@ Beleuchtung, Abstellstütze, Verbindungseinrichtungen
 
 1 Fernlicht, Standlicht, Kontrollschildbeleuchtung, ein Kontrollicht für das Fernlicht
 
-und eine Kontrolleinrichtung der Richtungsblinker sind nicht erforderlich.213 Für
+und eine Kontrolleinrichtung der Richtungsblinker sind nicht erforderlich.216 Für
 das Schlusslicht genügt eine Leistung von 3 Watt.
 2 Für die Abstellstütze von zweirädrigen Kleinmotorrädern gilt Artikel 146 Absatz 3.
 3 Für die Verbindungseinrichtung gilt Artikel 146 Absatz 4.
@@ -5098,8 +5099,8 @@ Bremsen
 1 Dreirädrige Kleinmotorräder und Leichtmotorfahrzeuge müssen mit einer Betriebs-
 
 und Feststellbremse ausgerüstet sein. Die Betriebsbremse kann entweder aus zwei
-212
-213
+215
+216
 
 74
 
@@ -5120,13 +5121,13 @@ Beleuchtung
 
 1 Bei einer Fahrzeugbreite von mehr als 1,30 m müssen die Lichter, ausgenommen
 
-die Kontrollschildbeleuchtung, symmetrisch links und rechts angebracht werden...214
+die Kontrollschildbeleuchtung, symmetrisch links und rechts angebracht werden...217
 2 Fernlichter, Kontrollschildbeleuchtung, ein Kontrollicht für das Fernlicht und eine
 
-Kontrolleinrichtung der Richtungsblinker sind nicht erforderlich.215 Für das
+Kontrolleinrichtung der Richtungsblinker sind nicht erforderlich.218 Für das
 Schlusslicht genügt eine Leistung von 3 Watt. Bei geschlossenem Aufbau sind
 Richtungsblinker erforderlich.
-Art. 155216
+Art. 155219
 
 Sicherheitsgurten, Gurtverankerungen, Defroster und Ventilation
 
@@ -5163,9 +5164,9 @@ sowie das Prüfverfahren richten sich nach An-
 
 hang 7.
 
-214
-215
-216
+217
+218
+219
 
 Satz aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
@@ -5183,11 +5184,11 @@ Sicherheitsgurten und Gurtverankerungen
 
 1 Klein- und dreirädrige Motorfahrzeuge mit Aufbau und einem für die Kategorien-
 
-einteilung massgebenden Fahrzeugleergewicht von mehr als 0,25 t müssen mit Sicherheitsgurten versehen sein, die den Anforderungen nach Artikel 72 Absatz 3 entsprechen.217 Für mittlere Sitzplätze können auch Beckengurten verwendet werden.
+einteilung massgebenden Fahrzeugleergewicht von mehr als 0,25 t müssen mit Sicherheitsgurten versehen sein, die den Anforderungen nach Artikel 72 Absatz 3 entsprechen.220 Für mittlere Sitzplätze können auch Beckengurten verwendet werden.
 2 Für äussere Sitzplätze sind zwei untere und eine obere, für mittlere Sitzplätze sind
 
 mindestens zwei untere Gurtverankerungen erforderlich. Die Anforderungen richten
-sich nach Artikel 72 Absatz 2.218
+sich nach Artikel 72 Absatz 2.221
 Art. 159
 
 Beleuchtung
@@ -5195,7 +5196,7 @@ Beleuchtung
 Bei einer Fahrzeugbreite von mehr als 1,30 m müssen die Lichter, ausgenommen die
 Kontrollschildbeleuchtung, symmetrisch links und rechts angebracht werden. Bei
 geschlossenem Aufbau sind Richtungsblinker erforderlich. Es können ein oder zwei
-Rückfahrlichter angebracht werden.219 220
+Rückfahrlichter angebracht werden.222 223
 
 6. Abschnitt: Motorschlitten
 Art. 160
@@ -5216,15 +5217,15 @@ und Trittbretter von Motorschlitten gilt Artikel 146 Absätze 1 und 2.
 cherung genügt eine Schliesskette oder eine andere gleich sichere Schliessvorrichtung.
 5 Für die Verbindungseinrichtung gilt Artikel 146 Absatz 4.
 
-217
-218
-219
+220
+221
+222
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-220 Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+223 Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 76
 
@@ -5249,7 +5250,7 @@ Traktoren, die allen Anforderungen der Richtlinie
 Nr. 74/150 des Rates vom 4. März 1974 zur Angleichung der Rechtsvorschriften der
 Mitgliedstaaten über die Betriebserlaubnis für land- und forstwirtschaftliche Zugmaschinen auf Rädern und den darin aufgeführten Einzelrichtlinien entsprechen, dürfen
 eine Höchstgeschwindigkeit von 40 km/h erreichen. Die Messtoleranz beträgt
-3 km/h.221 222
+3 km/h.224 225
 2 Für landwirtschaftliche Motoreinachser gelten die Artikel 167–172.
 3 Kombinationsfahrzeuge sind landwirtschaftliche Motorfahrzeuge, die von einer in
 
@@ -5259,7 +5260,7 @@ sind in einem einzigen Fahrzeugausweis einzutragen. Sie unterstehen den Vorschri
 
 auch als Motorkarren (Art. 11 Abs. 2 Bst. g) bzw. als gewerbliche Traktoren zugelassen werden. Vorbehalten bleibt die Ausrüstungspflicht mit Fahrtschreibern bei
 Fahrzeugen, deren Führer oder Führerin der ARV 1 unterstehen (Art. 100 Abs. 1
-Bst. a) sowie die Bestimmung über die zulässige Nutzlast (Art. 134 Abs. 1).223
+Bst. a) sowie die Bestimmung über die zulässige Nutzlast (Art. 134 Abs. 1).226
 Art. 162
 
 Kontrollschild, Lenkung
@@ -5275,12 +5276,12 @@ der Geradeausfahrt zum Lenkeinschlag, der zur Einfahrt in einen Kreis mit einem
 Hilfskraft-Lenkungen darf die Betätigungskraft bei Ausfall der Hilfskraft
 600 N nicht überschreiten.
 
-221
+224
 
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-222 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-223 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+225 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+226 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 77
 
@@ -5296,15 +5297,15 @@ Bremsen
 
 stellbremse ausgerüstet sein. Die Bremsanlage muss den Anforderungen der Richtlinie Nr. 76/432 des Rates vom 6. April 1976 zur Angleichung der Rechtsvorschriften
 der Mitgliedstaaten über die Bremsanlagen von land- oder forstwirtschaftlichen
-Zugmaschinen auf Rädern entsprechen; bei Fahrzeugen mit einer Höchstgeschwindigkeit bis 30 km/h genügen die folgenden Mindestanforderungen.224
-2 Die Wirkung der Bremsanlagen kann nach Anhang 7 überprüft werden.225
+Zugmaschinen auf Rädern entsprechen; bei Fahrzeugen mit einer Höchstgeschwindigkeit bis 30 km/h genügen die folgenden Mindestanforderungen.227
+2 Die Wirkung der Bremsanlagen kann nach Anhang 7 überprüft werden.228
 3 Einzelradbremsen müssen miteinander verbunden werden können oder sich durch
 
 eine zusätzliche Vorrichtung gemeinsam bedienen lassen.
 4 Zugfahrzeuge mit einer bewilligten Anhängelast von mehr als 6,00 t müssen mit
 
 einem Anschluss für eine durchgehende, in Abhängigkeit von der Betriebsbremse
-des Zugfahrzeuges wirkende Anhängerbremse (Art. 208) ausgerüstet sein.226
+des Zugfahrzeuges wirkende Anhängerbremse (Art. 208) ausgerüstet sein.229
 5 Für hydraulische Anhängerbremsen gelten folgende Anforderungen:
 
 a.
@@ -5312,7 +5313,7 @@ a.
 Der Anschluss für die Betriebsbremse des Anhängers muss der Norm 5676
 der ISO entsprechen; der Stecker muss sich auf dem Zugfahrzeug befinden.
 
-b.227 Bei einer Abbremsung von 30 Prozent muss der Druck am Anschluss
+b.230 Bei einer Abbremsung von 30 Prozent muss der Druck am Anschluss
 100 bar ± 15 bar (10 000 kPa ± 1 500 kPa) betragen. Der Maximaldruck
 muss zwischen 130 bar (13 000 kPa) und 150 bar (15 000 kPa) liegen.
 6 Für pneumatische Anhängerbremsen gilt Artikel 127 Absätze 4 und 5.
@@ -5323,27 +5324,27 @@ Zusatzgeräte, Schutzeinrichtung
 
 1 Zusatzgeräte an landwirtschaftlichen Motorfahrzeugen dürfen höchstens 4,00 m
 
-vor die Mitte der Lenkvorrichtung reichen.228
+vor die Mitte der Lenkvorrichtung reichen.231
 2 Landwirtschaftliche Traktoren und Motorkarren müssen mit einer geprüften Schut-
 
 zeinrichtung, wie z. B. Sicherheitskabine, Sicherheitsrahmen oder Sicherheitsbügel,
 versehen sein, die bei Unfällen ein Überrollen des Fahrzeugs nach Möglichkeit verhindert und den Führer oder die Führerin schützt. Diese Sicherheitseinrichtungen
 müssen den im Anhang 2 aufgeführten Normen entsprechen.
 3 Von Absatz 2 ausgenommen sind umgebaute Fahrzeuge (z. B. Personenwagen,
-Lastwagen usw.) mit Original-Führerkabine und Kleinfahrzeuge mit einem Leergewicht ohne Zusatzgeräte und Führer oder Führerin von höchstens 0,60 t.229
+Lastwagen usw.) mit Original-Führerkabine und Kleinfahrzeuge mit einem Leergewicht ohne Zusatzgeräte und Führer oder Führerin von höchstens 0,60 t.232
 
-224
-225
-226
+227
+228
+229
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-227 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+230 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-228 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-229 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+231 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+232 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
 
 78
@@ -5362,7 +5363,7 @@ Nicht erforderlich ist jedoch eine Kontrollschildbeleuchtung.
 2 An landwirtschaftlichen Motorfahrzeugen, die vorne für das Mitführen von Zu-
 
 satzgeräten eingerichtet sind, dürfen zwei zusätzliche Abblendlichter in einer Anbauhöhe von höchstens 3,00 m angebracht werden, sofern jeweils gleichzeitig nur
-ein Abblendlicht-Paar leuchten kann.230
+ein Abblendlicht-Paar leuchten kann.233
 3 An landwirtschaftlichen Fahrzeugen mit einer Breite über 2,10 m müssen in Ab-
 
 weichung von Artikel 109 Absatz 4 auch dann keine Markierlichter angebracht werden, wenn die Standlichter und die Schlusslichter mehr als 0,10 m vom Fahrzeugrand entfernt sind.
@@ -5387,7 +5388,7 @@ Motorfahrzeuge müssen links und rechts aussen je einen
 Rückspiegel tragen, womit der Führer oder die Führerin die Fahrbahn seitlich neben
 dem Aufbau und nach hinten mindestens 100 m weit leicht überblicken kann. Die
 Anforderungen an Rückspiegel richten sich nach Artikel 112.
-2 Von Absatz 1 ausgenommen sind landwirtschaftliche Motorfahrzeuge, die Anhänger mit einer mehr als 2,55 m breiten Ladung ziehen (Art. 58 Abs. 5 VRV).231
+2 Von Absatz 1 ausgenommen sind landwirtschaftliche Motorfahrzeuge, die Anhänger mit einer mehr als 2,55 m breiten Ladung ziehen (Art. 58 Abs. 5 VRV).234
 3 Die Anordnung von Rückspiegeln bei mitgeführten sichthemmenden Ladungen
 
 oder Anhängern richtet sich nach Artikel 58 Absatz 5 VRV.
@@ -5395,22 +5396,22 @@ oder Anhängern richtet sich nach Artikel 58 Absatz 5 VRV.
 
 (Zugmaul) an landwirtschaftlichen Zugfahrzeugen mit einer
 bewilligten Anhängelast von mehr als 6,00 t müssen in der Längsachse nach jeder
-Seite um mindestens 90° drehbar sein.232 Ausgenommen sind Zugpendel und Zughaken.
+Seite um mindestens 90° drehbar sein.235 Ausgenommen sind Zugpendel und Zughaken.
 5 Die Geschwindigkeit kann soweit erforderlich beschränkt werden, wenn technische
 
 Eigenheiten des Fahrzeuges dies erfordern.
 6 Die Erleichterungen nach den Artikeln 118a, 119 und 120 sind gegebenenfalls an-
 
-wendbar.233
+wendbar.236
 
-230
+233
 
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-231 Fassung gemäss Ziff. II der V vom 6. Mai 1998 (AS 1998 1465).
-232 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+234 Fassung gemäss Ziff. II der V vom 6. Mai 1998 (AS 1998 1465).
+235 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-233 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+236 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 79
 
@@ -5419,11 +5420,11 @@ Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 Strassenverkehr
 
 7 Landwirtschaftliche Traktoren mit einem Leergewicht von mehr als 3,50 t sind mit
-mindestens einem leicht zugänglichen Unterlegkeil (Art. 90 Abs. 3) auszurüsten.234
+mindestens einem leicht zugänglichen Unterlegkeil (Art. 90 Abs. 3) auszurüsten.237
 
 5. Titel: Übrige Motorfahrzeuge
 1. Kapitel: Motoreinachser
-Art. 167235
+Art. 167238
 
 Kontrollschild, Vignette
 
@@ -5445,7 +5446,7 @@ mehr als 0,70 m, so ist ein Differential erforderlich.
 
 stoleranz 10 %). Beträgt sie über 15 km/h, so sind wenigstens zwei Vorwärtsgänge
 oder ein stufenloses Getriebe erforderlich.
-Art. 169236
+Art. 169239
 
 Bremsen
 
@@ -5464,9 +5465,9 @@ gilt nicht als Anhänger. Bei der Benützung einer solchen Achse dürfen keine A
 
 vern leicht bedient werden können.
 
-234
-235
-236
+237
+238
+239
 
 80
 
@@ -5590,11 +5591,11 @@ nicht;
 
 e.
 
-Es genügt eine festangebrachte Fahrradbeleuchtung nach Artikel 216 Absätze 1 und 2. Ein vorderer Rückstrahler ist nicht erforderlich.237
+Es genügt eine festangebrachte Fahrradbeleuchtung nach Artikel 216 Absätze 1 und 2. Ein vorderer Rückstrahler ist nicht erforderlich.240
 
 2 Invalidenfahrstühle dürfen mehr als zwei Räder aufweisen (Art. 177 Abs. 4); die
 
-übrigen Vorschriften für Motorfahrräder gelten sinngemäss.238
+übrigen Vorschriften für Motorfahrräder gelten sinngemäss.241
 3 Das Leergewicht des betriebsbereiten, vollausgerüsteten Fahrzeugs mit vollem
 Treibstofftank einschliesslich Luftpumpe, Gepäckträger, Abstellstütze, Werkzeug
 und sonstigem Zubehör darf 55 kg nicht übersteigen, ausgenommen bei Invalidenfahrstühlen und Motorfahrrädern mit elektrischem Antrieb. Das vom Hersteller oder
@@ -5602,11 +5603,11 @@ der Herstellerin garantierte Gesamtgewicht muss mindestens 100 kg höher sein al
 das Leergewicht.
 4 Am Rahmen sind zusätzlich die Buchstaben «CM» und das durch die Typengenehmigungsstelle erteilte Zeichen einzuschlagen. Ein nicht leicht auswechselbarer
 Teil des Motors muss ein Typenzeichen des Motors, die Angabe des Hubraumes und
-237
+240
 
 Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-238 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+241 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
 
 82
@@ -5629,10 +5630,10 @@ Antrieb, Abgas, Geräusch, Beschaffenheit von Teilen
 höchstens 0,44 kW betragen und muss hernach abfallen. Die Höchstleistung muss
 unterhalb 70 Prozent dieser Drehzahl sein und darf 0,90 kW nicht übersteigen. Bei
 Fahrzeugen mit Elektromotor darf die Dauerleistung höchstens 0,90 kW betragen; es
-gelten zusätzlich die Anforderungen von Artikel 51.239
+gelten zusätzlich die Anforderungen von Artikel 51.242
 2 Verbrennungsmotoren mit Gemischschmierung müssen für den Betrieb mit höch-
 
-stens 2 Prozent Ölbeimischung zum Treibstoff gebaut sein. Die Anforderungen betreffend Abgasemissionen richten sich nach Anhang 5, diejenigen betreffend Geräuschemissionen nach Anhang 6.240
+stens 2 Prozent Ölbeimischung zum Treibstoff gebaut sein. Die Anforderungen betreffend Abgasemissionen richten sich nach Anhang 5, diejenigen betreffend Geräuschemissionen nach Anhang 6.243
 3 Motor, Getriebe und Kraftübertragung müssen so beschaffen sein, dass eine Erhö-
 
 hung der Motorleistung und der Höchstgeschwindigkeit durch nachträgliche Eingriffe oder Auswechslung von Teilen möglichst ausgeschlossen ist.
@@ -5648,19 +5649,19 @@ Kraftübertragung, Pedalantrieb, Räder und Reifen
 1 Es sind nur automatische Kupplungen, verbunden mit einem Einganggetriebe, ei-
 
 nem stufenlosen Antriebssystem oder einem automatischen Mehrganggetriebe zulässig. Diese müssen so gebaut sein, dass ein Hochdrehen des Motors im Stand ausgeschlossen ist.
-2 ...241
+2 ...244
 3 Motorfahrräder müssen bei laufendem oder abgestelltem Motor durch Pedalantrieb
 
 mit etwa gleicher Kraft wie ein Fahrrad fortbewegt werden können. Die Länge der
 Pedalarme muss mindestens einen Viertel des Durchmessers des angetriebenen Rades betragen. Die Pedale dürfen nicht blockierbar sein und müssen sich ungefähr am
 gleichen Ort befinden wie bei gewöhnlichen Fahrrädern.
 
-239
+242
 
 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-240 Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-241 Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433).
+243 Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+244 Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433).
 
 83
 
@@ -5668,7 +5669,7 @@ Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Ok
 
 Strassenverkehr
 
-4 Motorfahrräder müssen zwei Räder aufweisen. Sie dürfen gefedert sein.242
+4 Motorfahrräder müssen zwei Räder aufweisen. Sie dürfen gefedert sein.245
 5 Der Durchmesser des vom Motor angetriebenen bereiften Rades muss – ausge-
 
 nommen bei Invalidenfahrstühlen – mindestens 0,50 m betragen.
@@ -5697,7 +5698,7 @@ Treibstoffbehälter, Abstellstütze
 1 Der Treibstoffbehälter darf höchstens 5,00 l fassen. Die Verwendung des ausge-
 
 weiteten Rahmens als Treibstofftank ist gestattet.
-2 Motorfahrräder müssen eine zentrale Abstellstütze haben.243 Diese darf den Stra-
+2 Motorfahrräder müssen eine zentrale Abstellstütze haben.246 Diese darf den Stra-
 
 ssenbelag nicht beschädigen, muss selbsttätig nach hinten aufklappen, wenn das
 Fahrzeug vom Ständer genommen wird und muss in aufgeklapptem Zustand gesichert bleiben.
@@ -5705,7 +5706,7 @@ Art. 180
 
 Beleuchtung
 
-1 Folgende Lichter und Rückstrahler müssen fest angebracht sein:244
+1 Folgende Lichter und Rückstrahler müssen fest angebracht sein:247
 
 a.
 
@@ -5715,11 +5716,11 @@ b.
 
 hinten: ein Schlusslicht und ein nicht dreieckiger Rückstrahler;
 
-c.245 nach vorne und hinten wirkende Pedalrückstrahler mit einer Leuchtfläche
+c.248 nach vorne und hinten wirkende Pedalrückstrahler mit einer Leuchtfläche
 von je mindestens 5 cm2.
 2 Folgende Beleuchtungsvorrichtungen sind zusätzlich erlaubt:
 
-242
+245
 
 a.
 
@@ -5731,10 +5732,10 @@ ein Standlicht;
 
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-243 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+246 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-244 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-245 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+247 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+248 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 84
 
@@ -5766,20 +5767,20 @@ Schlusslichter müssen den Anforderungen des ECE-Reglements Nr. 50 entsprechen.
 4 Bei Fahrrädern, die nachträglich mit einem Hilfsmotor ohne Lichtmaschine ausge-
 
 rüstet werden, genügt eine festangebrachte Fahrradbeleuchtung nach Artikel 216
-Absätze 1 und 2.246 Ein vorderer Rückstrahler ist nicht erforderlich.
+Absätze 1 und 2.249 Ein vorderer Rückstrahler ist nicht erforderlich.
 Art. 181
 
 Weitere Anforderungen und Zusatzausrüstungen
 
 1 Motorfahrräder müssen links aussen mit einem Rückspiegel mit einer Fläche von
 
-mindestens 50 cm2 ausgerüstet sein.247
+mindestens 50 cm2 ausgerüstet sein.250
 2 Die
 
 allgemeinen Vorschriften über die Funkentstörung (Art. 80 Abs. 3) gelten
 sinngemäss.
 
-3 ...248
+3 ...251
 4 Änderungen an Motorfahrrädern sind untersagt. Das Auswechseln von Fahrzeugteilen ist nur im Rahmen der typengenehmigten Ausführung zulässig. Ausgenommen
 ist der Anbau von typengenehmigten Zubehörteilen wie Lichter und Rückstrahler.
 5 Der nachträgliche Umbau von Benzin- auf Elektroantrieb an im Verkehr stehenden
@@ -5801,13 +5802,13 @@ Länge (ausgenommen Sattelanhänger)
 
 12,00
 
-246
+249
 
 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-247 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+250 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-248 Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+251 Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 85
 
@@ -5830,11 +5831,11 @@ Abstand zwischen der Mitte des Sattelzapfens und jedem beliebigen vordersten Pun
 
 2,04
 
-d.249Breite klimatisierter Fahrzeuge
+d.252Breite klimatisierter Fahrzeuge
 
 2,60
 
-e.250Breite der übrigen Anhänger
+e.253Breite der übrigen Anhänger
 
 2,55
 
@@ -5855,7 +5856,7 @@ Tonnen
 
 a.
 
-...251
+...254
 
 b.
 
@@ -5871,6 +5872,14 @@ Zentralachsanhänger)
 24,00
 
 2 Die Achsbelastung darf höchstens betragen bei:
+
+252
+253
+254
+255
+256
+
+86
 
 a.
 
@@ -5904,11 +5913,11 @@ Doppelachsen mit einem Achsabstand von 1,80 m oder mehr
 
 20,00
 
-f.252 Dreifachachsen mit Achsabständen bis zu 1,30 m
+f.255 Dreifachachsen mit Achsabständen bis zu 1,30 m
 
 21,00
 
-g.253 Dreifachachsen mit Achsabständen von über 1,30 m bis zu
+g.256 Dreifachachsen mit Achsabständen von über 1,30 m bis zu
 1,40 m
 
 24,00
@@ -5919,22 +5928,6 @@ h.
 
 Dreifachachsen mit einem Achsabstand von über 1,40 m
 
-Art. 184
-
-Stützlast und Gewichtsverteilung
-
-1 Die Achsen von Zentralachsanhängern müssen so nahe am Schwerpunkt des Fahr-
-
-zeuges angeordnet sein, dass bei gleichmässiger Belastung eine Stützlast von höch-
-
-249
-250
-251
-252
-253
-
-86
-
 Fassung gemäss Ziff. II der V vom 6. Mai 1998 (AS 1998 1465).
 Fassung gemäss Ziff. II der V vom 6. Mai 1998 (AS 1998 1465).
 Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2433).
@@ -5943,14 +5936,20 @@ Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 Technische Anforderungen an Strassenfahrzeuge
 
+Art. 184
+
 741.41
 
-stens 10 Prozent des Gesamtgewichtes des Anhängers, jedoch nicht mehr als 1,00 t,
+Stützlast und Gewichtsverteilung
+
+1 Die Achsen von Zentralachsanhängern müssen so nahe am Schwerpunkt des Fahr-
+
+zeuges angeordnet sein, dass bei gleichmässiger Belastung eine Stützlast von höchstens 10 Prozent des Gesamtgewichtes des Anhängers, jedoch nicht mehr als 1,00 t,
 auf das Zugfahrzeug übertragen wird.
 2 Von Absatz 1 ausgenommen sind landwirtschaftliche Anhänger sowie Arbeitsan-
 
-hänger, die an Lastwagen, schweren Motorkarren oder Traktoren mitgeführt werden.254 In diesen Fällen kann die höchstzulässige Stützlast bis zu 40 Prozent des Gesamtgewichtes des Anhängers betragen, bei landwirtschaftlichen Anhängern jedoch
-maximal 3,00 t.255
+hänger, die an Lastwagen, schweren Motorkarren oder Traktoren mitgeführt werden.257 In diesen Fällen kann die höchstzulässige Stützlast bis zu 40 Prozent des Gesamtgewichtes des Anhängers betragen, bei landwirtschaftlichen Anhängern jedoch
+maximal 3,00 t.258
 Art. 185
 
 Kontrollschild
@@ -5982,52 +5981,53 @@ Reifen
 
 1 Bei Anhängern müssen die Reifen für eine Geschwindigkeit von 100 km/h ausge-
 
-legt sein.256
+legt sein.259
 2 Für Anhänger, deren Höchstgeschwindigkeit beschränkt ist, sowie für Anhänger,
 
 die nur an Motorfahrzeugen mit einer beschränkten Höchstgeschwindigkeit mitgeführt werden, genügen Reifen, die für die zulässige Höchstgeschwindigkeit ausgelegt sind.
+
+257
+258
+
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+259 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
+87
+
+741.41
+
 Art. 188
+
+Strassenverkehr
 
 Lenkung
 
 Für die Lenkvorrichtungen von Anhängern gelten die Vorschriften von Artikel 64
 sinngemäss.
 
-254
-255
-
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-256 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-
-87
-
-741.41
-
-Strassenverkehr
-
 4. Kapitel: Bremsen
 Art. 189
 1 Die Bremsanlagen von Anhängern der Klasse O müssen den Anforderungen der
-Richtlinie Nr. 71/320 des Rates vom 26. Juli 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Bremsanlagen bestimmter Klassen von Kraftfahrzeugen und deren Anhänger oder des ECE-Reglementes Nr. 13 entsprechen.257
+Richtlinie Nr. 71/320 des Rates vom 26. Juli 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Bremsanlagen bestimmter Klassen von Kraftfahrzeugen und deren Anhänger oder des ECE-Reglementes Nr. 13 entsprechen.260
 2 Bei Fahrzeugen, deren Unterlagen sich auf das nicht fertig karossierte Fahrzeug
 
 beziehen, muss der Umbauer oder die Umbauerin, der oder die das Fahrzeug fertigstellt, eine Bestätigung abgeben, dass anlässlich der Fertigstellung des Fahrzeuges
 die Aufbaurichtlinien des Fahrzeugherstellers oder der -herstellerin berücksichtigt
 worden sind.
-3 Die Wirkung der Bremsanlage kann nach Anhang 7 überprüft werden.258
+3 Die Wirkung der Bremsanlage kann nach Anhang 7 überprüft werden.261
 4 Die Bremse muss selbsttätig wirken, wenn sich der Anhänger unbeabsichtigt vom
 
 Zugfahrzeug löst. Ausgenommen davon sind Anhänger, deren Gesamtgewicht 1,50 t
 nicht übersteigt und die mit einer zusätzlichen Sicherheitsverbindung nach Absatz 5
-ausgerüstet sind.259
-5 Bei Anhängern ohne Betriebsbremsanlage ist eine zusätzliche Sicherheitsverbindung (Seil, Kette) mit dem Zugfahrzeug erforderlich.260
+ausgerüstet sind.262
+5 Bei Anhängern ohne Betriebsbremsanlage ist eine zusätzliche Sicherheitsverbindung (Seil, Kette) mit dem Zugfahrzeug erforderlich.263
 6 An Anhängern der Klassen O
 
 1 und O2 können andere Bremssysteme zugelassen
 werden. Für Bremsanlagen von Anhängern, die nicht der Klasse O angehören, gelten
-die Artikel 201, 202 Absätze 1, 2 und 4 sowie 203.261
+die Artikel 201, 202 Absätze 1, 2 und 4 sowie 203.264
 
 5. Kapitel: Aufbau, Innenraum
 Art. 190
@@ -6043,15 +6043,11 @@ Seitliche Schutzvorrichtungen, hinterer Unterfahrschutz
 
 der Klassen O3 und O4 müssen mit einer seitlichen
 Schutzvorrichtung nach den Anforderungen des Anhangs der Richtlinie Nr. 89/297
-des Rates vom 13. April 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über seitliche Schutzvorrichtungen (Seitenschutz) bestimmter Kraftfahrzeuge
-und Kraftfahrzeuganhänger oder den Ziffern 6–8 des ECE-Reglements Nr. 73 ausgerüstet sein.
-2 Von Absatz 1 ausgenommen sind:
-
-257
-258
-259
 260
 261
+262
+263
+264
 
 88
 
@@ -6064,6 +6060,10 @@ Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Technische Anforderungen an Strassenfahrzeuge
 
 741.41
+
+des Rates vom 13. April 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über seitliche Schutzvorrichtungen (Seitenschutz) bestimmter Kraftfahrzeuge
+und Kraftfahrzeuganhänger oder den Ziffern 6–8 des ECE-Reglements Nr. 73 ausgerüstet sein.
+2 Von Absatz 1 ausgenommen sind:
 
 a.
 
@@ -6094,7 +6094,7 @@ f.
 
 Militärfahrzeuge;
 
-g.262 Anhänger an Motorwagen mit einer bauartbedingten Höchstgeschwindigkeit
+g.265 Anhänger an Motorwagen mit einer bauartbedingten Höchstgeschwindigkeit
 bis 30 km/h sowie landwirtschaftliche Anhänger.
 3 Anhänger der Klassen O
 
@@ -6103,12 +6103,17 @@ den Anforderungen des Anhangs II der Richtlinie Nr. 70/221 des Rates vom
 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
 Behälter für flüssigen Treibstoff und den Unterfahrschutz von Kraftfahrzeugen und
 Kraftfahrzeuganhängern oder der Ziffer 7 des ECE-Reglementes Nr. 58 ausgerüstet
-sein.263
+sein.266
 
 4 Von Absatz 3 ausgenommen sind:
 
-a.264 Anhänger an Motorwagen mit einer bauartbedingten Höchstgeschwindigkeit
+a.267 Anhänger an Motorwagen mit einer bauartbedingten Höchstgeschwindigkeit
 bis 30 km/h sowie landwirtschaftliche Anhänger;
+
+265
+266
+267
+
 b.
 
 Langmaterialanhänger;
@@ -6122,17 +6127,6 @@ d.
 
 Militärfahrzeuge.
 
-6. Kapitel: Beleuchtung
-Art. 192
-
-Obligatorische Beleuchtungsvorrichtungen
-
-1 An Anhängern müssen folgende Lichter und Rückstrahler fest angebracht sein:
-
-262
-263
-264
-
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
@@ -6143,15 +6137,22 @@ Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 Strassenverkehr
 
-a.265 nach vorn wirkend: zwei Rückstrahler an der Vorderseite des Fahrzeugs und,
+6. Kapitel: Beleuchtung
+Art. 192
+
+Obligatorische Beleuchtungsvorrichtungen
+
+1 An Anhängern müssen folgende Lichter und Rückstrahler fest angebracht sein:
+
+a.268 nach vorn wirkend: zwei Rückstrahler an der Vorderseite des Fahrzeugs und,
 wenn die Fahrzeugbreite mehr als 1,60 m beträgt, zwei Standlichter;
 b.
 
-hinten: zwei Schlusslichter, zwei Bremslichter, eine Kontrollschildbeleuchtung, sofern ein Kontrollschild erforderlich ist, und zwei dreieckige Rückstrahler.266
+hinten: zwei Schlusslichter, zwei Bremslichter, eine Kontrollschildbeleuchtung, sofern ein Kontrollschild erforderlich ist, und zwei dreieckige Rückstrahler.269
 
 2 Anhänger mit einer Breite von über 2,10 m müssen mit zwei von vorne und zwei
 
-von hinten sichtbaren Markierlichtern versehen sein.267
+von hinten sichtbaren Markierlichtern versehen sein.270
 3 Bei Anhängern mit einer Länge von über 5,00 m sind je ein seitwärts wirkender,
 
 nicht dreieckiger Rückstrahler in zweckmässiger Anordnung erforderlich.
@@ -6176,10 +6177,10 @@ Fakultative Beleuchtungsvorrichtungen
 
 1 Erlaubt sind zusätzlich folgende Vorrichtungen:
 
-a.268 zwei Brems- und zwei Standlichter, wenn sie nicht vorgeschrieben sind, sowie zwei von vorne und zwei von hinten sichtbare Markierlichter sowie
+a.271 zwei Brems- und zwei Standlichter, wenn sie nicht vorgeschrieben sind, sowie zwei von vorne und zwei von hinten sichtbare Markierlichter sowie
 seitliche Markierlichter;
 
-265
+268
 
 b.
 
@@ -6202,6 +6203,20 @@ f.
 
 Warnblinklichter;
 
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+269 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+270 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+271 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+
+90
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
 g.
 
 an Anhängern zum Personentransport im Linienverkehr: beleuchtete Strecken- und Fahrzieltafeln;
@@ -6215,21 +6230,7 @@ i.
 
 ein oder zwei Nebelschlusslichter;
 
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-266 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-267 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-268 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-
-90
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
-k.269 Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten
+k.272 Warnblinklichter zur Kennzeichnung von Hebebühnen, heruntergeklappten
 Heckladen oder geöffneten Hecktüren (Art. 78 Abs. 2);
 l.
 
@@ -6237,18 +6238,18 @@ nicht dreieckige Rückstrahler hinten, sofern sie mit einer hinteren Beleuchtung
 
 m. Arbeitslichter, sofern mit dem Fahrzeug Arbeiten ausgeführt werden, die
 diese erfordern;
-n.270 ein zusätzliches Bremslicht (Art. 75 Abs. 4) oder zwei zusätzliche, hoch angeordnete Bremslichter (Anhang 10 Ziff. 322 ist nicht anwendbar);
-o.271 zwei zusätzliche, hoch angeordnete Richtungsblinker (Anhang 10 Ziff. 21
+n.273 ein zusätzliches Bremslicht (Art. 75 Abs. 4) oder zwei zusätzliche, hoch angeordnete Bremslichter (Anhang 10 Ziff. 322 ist nicht anwendbar);
+o.274 zwei zusätzliche, hoch angeordnete Richtungsblinker (Anhang 10 Ziff. 21
 und 322 sind nicht anwendbar);
-p.272 zwei zusätzliche, hoch angeordnete Schlusslichter, wenn keine entsprechenden Markierlichter vorhanden sind (Anhang 10 Ziff. 21 und 322 sind nicht
+p.275 zwei zusätzliche, hoch angeordnete Schlusslichter, wenn keine entsprechenden Markierlichter vorhanden sind (Anhang 10 Ziff. 21 und 322 sind nicht
 anwendbar);
-q.273 an Fahrzeugen der Klassen O2, O3 und O4 zu den vorhandenen Rückfahrlichtern ein oder zwei nach hinten gerichtete Nebellichter, wenn sie wie die
+q.276 an Fahrzeugen der Klassen O2, O3 und O4 zu den vorhandenen Rückfahrlichtern ein oder zwei nach hinten gerichtete Nebellichter, wenn sie wie die
 Rückfahrlichter geschaltet sind und gesondert zugeschaltet werden können.
 2 Die hinteren Rückstrahler von Anhängern können aus retroreflektierendem Belag
 
 bestehen und müssen ein gleichseitiges Dreieck mit nach oben gerichteter Spitze
 bilden. Die Seitenlänge beträgt mindestens 0,15 m und höchstens 0,20 m; ein Mittelfeld in der Form eines Dreiecks mit einer Seitenlänge von höchstens 0,05 m kann
-nichtretroreflektierend sein.274
+nichtretroreflektierend sein.277
 3 Alle weiteren, aussen am Fahrzeug angebrachten oder nach aussen gerichteten Beleuchtungsvorrichtungen sind untersagt.
 
 Art. 194
@@ -6257,16 +6258,12 @@ Richtungsblinker
 
 Anhänger müssen an der Rückseite mit zwei Richtungsblinkern versehen sein.
 
-7. Kapitel: Weitere Anforderungen und Zusatzausrüstungen
-Art. 195
-1 Für Verbindungseinrichtungen von Sattelanhängern gilt Artikel 124.
-
-269
-270
-271
 272
 273
 274
+275
+276
+277
 
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
@@ -6286,22 +6283,25 @@ Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 Strassenverkehr
 
+7. Kapitel: Weitere Anforderungen und Zusatzausrüstungen
+Art. 195
+1 Für Verbindungseinrichtungen von Sattelanhängern gilt Artikel 124.
 2 Zentralachsanhänger, mit Ausnahme der Nachlaufachsen für Langgut, mit mehr als
 
 50 kg Deichsellast bei gleichmässiger Beladung auf das Gesamtgewicht sowie Sattelanhänger müssen eine zweckmässige, verstellbare Abstellstütze haben, wenn sie
-nicht dauerhaft mit dem Zugfahrzeug verbunden sind.275 Wenn die Kupplung und
+nicht dauerhaft mit dem Zugfahrzeug verbunden sind.278 Wenn die Kupplung und
 die Verbindung der Leitungen von solchen Anhängern selbsttätig erfolgt, müssen
 sich Abstellstützen ebenfalls selbsttätig heben.
 3 Bei einem Gesamtgewicht über 0,75 t ist mindestens ein Unterlegkeil (Art. 90
-Abs. 3) erforderlich.276
+Abs. 3) erforderlich.279
 4 Die Geschwindigkeit kann soweit erforderlich beschränkt werden, wenn technische
 
 Eigenheiten des Anhängers dies erfordern.
 5 Für Anhänger mit einer beschränkten Höchstgeschwindigkeit und für Anhänger,
 
-die nur an Zugfahrzeugen mit beschränkter Höchstgeschwindigkeit mitgeführt werden, können die Erleichterungen der Artikel 118, 119 und 120 beansprucht werden.277 Für die Kennzeichnung und die Eintragung der Höchstgeschwindigkeit bei
+die nur an Zugfahrzeugen mit beschränkter Höchstgeschwindigkeit mitgeführt werden, können die Erleichterungen der Artikel 118, 119 und 120 beansprucht werden.280 Für die Kennzeichnung und die Eintragung der Höchstgeschwindigkeit bei
 Anhängern, deren Höchstgeschwindigkeit beschränkt ist, gilt Artikel 117 Absatz 2
-sinngemäss.278
+sinngemäss.281
 
 8. Kapitel: Besondere Bestimmungen für einzelne Anhängerarten
 1. Abschnitt: Anhänger zum Personentransport
@@ -6310,6 +6310,10 @@ Art. 196
 
 oder mehrachsige Anhänger zulässig. Sie dürfen nicht breiter sein als das Zugfahrzeug.
 2 Folgende Bestimmungen sind anwendbar:
+
+278
+279
+280
 
 a.
 
@@ -6320,22 +6324,11 @@ b.
 Gesellschaftswagen und Kleinbusse: über den Innenraum (Art. 121 und 122)
 sowie über Türen, Notausstiege und zusätzliche Ausrüstung (Art. 123).
 
-2. Abschnitt: Starre Anhänger
-Art. 197
-1 Starre Anhänger an Personenwagen, Lieferwagen und Kleinbussen dürfen höch-
-
-stens l,50 m lang und nicht breiter sein als das Zugfahrzeug und ein Gesamtgewicht
-von höchstens 0,30 t aufweisen.
-
-275
-276
-277
-
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-278 Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+281 Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 92
 
@@ -6343,16 +6336,22 @@ Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
+2. Abschnitt: Starre Anhänger
+Art. 197
+1 Starre Anhänger an Personenwagen, Lieferwagen und Kleinbussen dürfen höch-
+
+stens l,50 m lang und nicht breiter sein als das Zugfahrzeug und ein Gesamtgewicht
+von höchstens 0,30 t aufweisen.
 2 Sie müssen an mindestens zwei gleich hohen Stellen mit starken Teilen des Zug-
 
-fahrzeugs verbunden und gesichert sein. Eine zusätzliche Sicherheitsverbindung279
+fahrzeugs verbunden und gesichert sein. Eine zusätzliche Sicherheitsverbindung282
 nach Artikel 189 Absatz 5 ist nicht erforderlich.
 3 Die Achse muss nicht gefedert, aber das Rad bei Anhängern mit über 1,00 m Län-
 
 ge seitlich schwenkbar sein.
 4 Stellbremse, Abstellstütze, Standlichter und vordere Rückstrahler sind nicht erfor-
 
-derlich.280 Bremslichter und Richtungsblinker können fehlen, wenn diejenigen des
+derlich.283 Bremslichter und Richtungsblinker können fehlen, wenn diejenigen des
 Zugfahrzeugs durch den Anhänger und seine Ladung nicht verdeckt werden.
 
 3. Abschnitt: Anhänger an Motorrädern, Kleinmotorrädern, Leicht-,
@@ -6363,7 +6362,7 @@ Art. 198
 hinteren Rückstrahler müssen nicht dreieckig sein.
 2 Anhänger an Kleinmotorrädern und Leichtmotorfahrzeugen benötigen keine Kon-
 
-trollschildbeleuchtung.281
+trollschildbeleuchtung.284
 3 Richtungsblinker sind nicht erforderlich, wenn das Zugfahrzeug nicht damit ausgerüstet ist und die Handzeichen des Führers oder der Führerin von hinten deutlich
 sichtbar sind.
 4 Die Verbindung zwischen Zugfahrzeug und Anhänger muss genügend stark sein
@@ -6371,6 +6370,21 @@ sichtbar sind.
 und sich nicht von selbst lösen können. Eine zusätzliche Sicherheitsverbindung
 nach Artikel 189 Absatz 5 ist nicht erforderlich. Einradanhänger dürfen keine andere
 Seitenneigung einnehmen können als das Zugfahrzeug.
+
+282
+
+Ausdruck gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+283 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+284 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+
+93
+
+741.41
+
+Strassenverkehr
 
 4. Abschnitt: Anhänger an Motoreinachsern
 Art. 199
@@ -6383,23 +6397,8 @@ Steigung anfahren kann.
 se haben, mit der die Bremsverzögerung nach Anhang 7 erreicht und das Wegrollen
 des vollbeladenen Zuges in 12 Prozent Gefälle verhindert werden kann. Anhänger
 mit einem Gesamtgewicht bis 0,15 t benötigen keine Bremse, wenn sie nur an einem
-279
-
-Ausdruck gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352). Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-280 Fassung des Satzes gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-281 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-
-93
-
-741.41
-
-Strassenverkehr
-
-Motoreinachser verwendet werden, der den ganzen Zug mit der erforderlichen Wirkung bremsen kann.282
-3 Die Anhänger brauchen kein Bremslicht.283 Bis zu einer Breite von 1,00 m müssen
+Motoreinachser verwendet werden, der den ganzen Zug mit der erforderlichen Wirkung bremsen kann.285
+3 Die Anhänger brauchen kein Bremslicht.286 Bis zu einer Breite von 1,00 m müssen
 
 sie nur ein Schlusslicht links tragen. Bei einer Breite von über 1,00 m müssen sie
 vorn mit zwei Markierlichtern ausgerüstet sein.
@@ -6431,6 +6430,18 @@ Betriebsbremse
 1 Die Betriebsbremse muss auf alle Räder wirken und durch Betätigung der Be-
 
 triebsbremse des Zugfahrzeugs wirksam werden. Sie muss gleichmässig auf alle Räder derselben Achse wirken.
+285
+286
+
+94
+
+Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
 2 Bis zu einem Gesamtgewicht von 3,50 t genügt eine Auflaufbremsanlage.
 3 Bei mehrachsigen Arbeitsanhängern kann eine auf die Räder einer Achse wirkende
 Betriebsbremse zugelassen und bei Arbeitsanhängern mit einem Gesamtgewicht bis
@@ -6441,27 +6452,15 @@ und nötigenfalls die Geschwindigkeit der Fahrzeugkombination beschränken.
 
 a.
 
-282
-283
-
-94
-
 Der Betriebsdruck am Kupplungskopf der Anhängerbremsleitung muss eine
 wirksame Bremsung des Anhängers gewährleisten.
-
-Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
 
 b.
 
 Bei Arbeitsanhängern über 5,00 t Gesamtgewicht muss die Bremse nach
 dem Zweileitersystem gebaut sein. Bei Betätigung durch Druckabfall ist die
 Kupplung der Bremsleitung in gelber Farbe, jene der Vorratsleitung in roter
-Farbe zu kennzeichnen.284 Die Kupplung der Vorratsleitung ist in Fahrtrichtung gesehen links anzuordnen.285
+Farbe zu kennzeichnen.287 Die Kupplung der Vorratsleitung ist in Fahrtrichtung gesehen links anzuordnen.288
 
 c.
 
@@ -6501,12 +6500,8 @@ technischen oder betrieblichen Gründen nicht angebracht werden können.
 schildbeleuchtung ist nicht erforderlich. Für Fahrten auf öffentlicher Strasse müssen
 tagsüber Bremslichter und Richtungsblinker angebracht werden, wenn diejenigen
 des Zugfahrzeugs nicht leicht gesehen werden können. Nachts und bei schlechter
-Witterung sind Lichter und Richtungsblinker anzubringen. Bei Anhängern der Feuerwehr und des Zivilschutzes genügt die Beleuchtung nach Artikel 30 VRV.
-4 Bei Anhängern bis 2,50 m Länge und 1,20 m Breite sind die Lichter und Richtungsblinker nicht erforderlich, wenn diejenigen des Zugfahrzeugs nicht verdeckt
-werden.
-
-284
-285
+287
+288
 
 Fassung des Satzes gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
@@ -6517,19 +6512,23 @@ Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 Strassenverkehr
 
+Witterung sind Lichter und Richtungsblinker anzubringen. Bei Anhängern der Feuerwehr und des Zivilschutzes genügt die Beleuchtung nach Artikel 30 VRV.
+4 Bei Anhängern bis 2,50 m Länge und 1,20 m Breite sind die Lichter und Richtungsblinker nicht erforderlich, wenn diejenigen des Zugfahrzeugs nicht verdeckt
+werden.
+
 6. Abschnitt: Anhänger an Motor- und Arbeitskarren
 Art. 205
 1 Auf dem Herstellerschild (Art. 44 Abs. 3) muss neben den übrigen Angaben auch
 
 das Herstellungsjahr und das Garantiegewicht vermerkt sein.
-2 ...286
+2 ...289
 3 Eine Betriebsbremse ist nur bei Anhängern mit einem Garantiegewicht von mehr
 als 3,00 t erforderlich. Diese muss gleichmässig wenigstens auf die Räder einer Achse wirken und durch Betätigung der Betriebsbremse des Zugfahrzeugs wirksam werden.
 4 Bei Anhängern nach Absatz 3 genügt bis zu einem Garantiegewicht des Anhängers
 
 von 6,00 t eine Auflaufbremse.
 5 Sicherheitsverbindungen nach Artikel 189 Absatz 5 sind nicht erforderlich.
-6 ...287
+6 ...290
 
 7. Abschnitt: Anhänger an Traktoren
 Art. 206
@@ -6540,7 +6539,22 @@ zu 30 km/h gilt Artikel 205.
 
 an Traktoren mit einer bauartbedingten Höchstgeschwindigkeit über
 30 km/h unterliegen den allgemeinen Bestimmungen für Anhänger. Vorbehalten
-bleibt Artikel 207 Absatz 5.288
+bleibt Artikel 207 Absatz 5.291
+
+289
+290
+291
+
+96
+
+Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
 
 8. Abschnitt: Landwirtschaftliche Anhänger
 Art. 207
@@ -6552,97 +6566,70 @@ Allgemeines, Kennzeichnung
 der Bewirtschaftung eines landwirtschaftlichen oder gleichgestellten Betriebes
 (Art. 86 VRV) verwendet werden. Sie verkehren mit einer Geschwindigkeit von
 höchstens 30 km/h, ausgenommen diejenigen, welche die Anforderungen für eine
-Höchstgeschwindigkeit von 40 km/h erfüllen und entsprechend zugelassen sind.289
-
-286
-287
-288
-
-Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Satz eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-289 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-
-96
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
+Höchstgeschwindigkeit von 40 km/h erfüllen und entsprechend zugelassen sind.292
 2 Auf dem Herstellerschild (Art. 44 Abs. 3) muss neben den übrigen Angaben auch
 
-das Herstellungsjahr vermerkt sein.290
+das Herstellungsjahr vermerkt sein.293
 3 Die Immatrikulationspflicht von landwirtschaftlichen Anhängern richtet sich nach
-
 Artikel 72 Absatz 1 Buchstabe c VZV.
 4 Für Anhänger an landwirtschaftlichen Motoreinachsern gilt Artikel 199. Nicht erforderlich sind jedoch vordere Markierlichter.
 5 Anhänger, die alle Vorschriften für landwirtschaftliche Anhänger erfüllen, können
 
 mit entsprechend beschränkter Höchstgeschwindigkeit und entsprechender Kennzeichnung auch gewerblich zugelassen werden mit der Auflage, dass sie nur an
 Zugfahrzeugen mit einer Höchstgeschwindigkeit von maximal 45 km/h mitgeführt
-werden dürfen.291
+werden dürfen.294
 Art. 208
 
 Bremsen, Federung und Sicherheitsverbindung
 
 1 Für Bremsen und Sicherheitsverbindungen von landwirtschaftlichen Anhängern
 
-mit einer Höchstgeschwindigkeit bis 30 km/h gilt Artikel 205 Absätze 3, 4 und 5.292
+mit einer Höchstgeschwindigkeit bis 30 km/h gilt Artikel 205 Absätze 3, 4 und 5.295
 1bis Für Bremsen und Sicherheitsverbindungen von landwirtschaftlichen Anhängern
 mit einer Höchstgeschwindigkeit von 40 km/h gelten die Artikel 201, 202 Absätze 1,
-2 und 4, 203 Absätze 1 und 2 sowie 189 Absätze 4 und 5.293
+2 und 4, 203 Absätze 1 und 2 sowie 189 Absätze 4 und 5.296
 2 Bei einachsigen landwirtschaftlichen Arbeitsanhängern kann die Feststellbremse
 
 fehlen, wenn sie wegen ihrer Bauart in einem Gefälle bis 12 Prozent nicht wegrollen
 können.
 3 Die Achsen der landwirtschaftlichen Anhänger müssen nicht gefedert sein.
 
-Art. 209
-
-Beleuchtung, Anhängerdeichsel, Verbindungseinrichtung und
-weitere Anforderungen 294
-
-1 Für Beleuchtung und Richtungsblinker von landwirtschaftlichen Transportanhängern gelten die Artikel 192, 193 und 194.295
-2 Standlichter und Kontrollschildbeleuchtung sind nicht erforderlich.296 Retroreflek-
-
-tierende Beläge mit einer Fläche von mindestens 100 cm2 können anstelle des vorderen Rückstrahlers verwendet werden.
-3 Für Beleuchtung und Richtungsblinker von landwirtschaftlichen Arbeitsanhängern
-
-gilt Artikel 204 Absätze 3 und 4.
-
-290
-291
 292
 293
-294
-295
-296
 
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+294 Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+295 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+296 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
 
 97
 
 741.41
 
+Art. 209
+
 Strassenverkehr
 
+Beleuchtung, Anhängerdeichsel, Verbindungseinrichtung und
+weitere Anforderungen 297
+
+1 Für Beleuchtung und Richtungsblinker von landwirtschaftlichen Transportanhängern gelten die Artikel 192, 193 und 194.298
+2 Standlichter und Kontrollschildbeleuchtung sind nicht erforderlich.299 Retroreflek-
+
+tierende Beläge mit einer Fläche von mindestens 100 cm2 können anstelle des vorderen Rückstrahlers verwendet werden.
+3 Für Beleuchtung und Richtungsblinker von landwirtschaftlichen Arbeitsanhängern
+
+gilt Artikel 204 Absätze 3 und 4.
 4 Die Öse der Anhängerdeichsel darf in der Längsachse nicht drehbar sein. Ausge-
 
-nommen sind spezielle Verbindungseinrichtungen zur Untenanhängung.297
+nommen sind spezielle Verbindungseinrichtungen zur Untenanhängung.300
 5 Die Verbindungseinrichtung muss nicht gekennzeichnet sein.
 6 Für landwirtschaftliche Anhänger mit einer Höchstgeschwindigkeit von 40 km/h
 
-gelten zusätzlich die Erleichterungen von Artikel 119 Buchstaben d, g und q.298
+gelten zusätzlich die Erleichterungen von Artikel 119 Buchstaben d, g und q.301
 
 9. Abschnitt: Anhänger an Fahrrädern und Motorfahrrädern
 Art. 210
@@ -6658,6 +6645,26 @@ in der Nacht hinten ein rotes oder gelbes Licht tragen.
 3 Die Anhängerachse muss hinter der Mitte der Ladefläche liegen.
 4 Anhänger sind mit einer betriebssicheren Kupplung am Zugfahrzeug schwenkbar
 zu befestigen.
+
+297
+298
+299
+300
+301
+
+98
+
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
+(AS 2000 2433).
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
 
 7. Titel: Übrige motorlose Fahrzeuge
 1. Kapitel: Tierfuhrwerke, Handwagen, Stosskarren, Handschlitten
@@ -6676,20 +6683,6 @@ sen eine wirksame, abstufbare Feststellbremse haben, welche das Fahrzeug im Gef�
 
 den Seiten möglichst weit aussen vorn je einen weissen, hinten je einen roten Rückstrahler tragen. Die Beleuchtung richtet sich nach Artikel 30 Absatz 4 VRV. Die
 Rückstrahler der Tierfuhrwerke sind gleich wie die der landwirtschaftlichen Anhänger, diejenigen der Handwagen dürfen nicht dreieckig sein und müssen eine Fläche
-
-297
-298
-
-98
-
-Satz eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
-(AS 2000 2433).
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
 von 20 cm2 aufweisen. Bei Fahrzeugen mit einer Breite bis zu 1,00 m genügt ein
 Rückstrahler hinten links oder in der Mitte.
 4 Im übrigen gilt das kantonale Recht.
@@ -6707,18 +6700,31 @@ Rückstrahler mit einer Mindestleuchtfläche von 40 cm2.
 2. Kapitel: Fahrräder
 Art. 213
 
-Allgemeines, Abmessungen, Kennzeichnung 299
+Allgemeines, Abmessungen, Kennzeichnung 302
 
 1 Fahrräder müssen den Bestimmungen der Artikel 213–218 entsprechen. Sie dürfen
 
 höchstens 1,00 m breit sein. Die Lenkstange muss 0,40–0,70 m breit sein; sie darf
-das Lenken und Treten nicht behindern.300
+das Lenken und Treten nicht behindern.303
 2 Am Rahmen des Fahrrades muss eine leicht feststellbare, individuelle Nummer
 eingeschlagen und der Name des Herstellers oder der Name der Herstellerin oder eine Marke unverwischbar aufgetragen sein.
 3 Fahrräder, ausgenommen jene des Bundes (Art. 34 Abs. 6 VVV), müssen eine gut
 
 sichtbare Vignette (Art. 34 VVV) tragen.
+
+302
+303
+
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
+99
+
+741.41
+
 Art. 214
+
+Strassenverkehr
 
 Räder, Bremsen
 
@@ -6745,19 +6751,6 @@ Rahmen, Kindersitz
 1 Rahmen, Lenkstange, Gabeln und Räder müssen genügend stark gebaut sein. Der
 
 Sattel und die Lenkstange müssen verstellt werden können.
-
-299
-300
-
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-
-99
-
-741.41
-
-Strassenverkehr
-
 2 Auf zweirädrigen Fahrrädern sind ausser einem Kindersitz (Art. 63 Abs. 3 VRV)
 
 nur so viele Sitzplätze erlaubt, wie Pedalpaare vorhanden sind.
@@ -6791,6 +6784,13 @@ Rückstrahler erlaubt.
 4 Die Pedale müssen vorn und hinten Rückstrahler mit einer Leuchtfläche von min-
 
 destens 5 cm2 tragen. Ausgenommen sind Rennpedale, Sicherheitspedale und dergleichen.
+
+100
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
 5 Anstelle der Rückstrahler können andere retroreflektierende Vorrichtungen ver-
 
 wendet werden, wenn sie in der Wirkung den Anforderungen an Rückstrahler nach
@@ -6809,12 +6809,6 @@ rerin von höchstens 11 kg, müssen eine gut hörbare Glocke aufweisen; andere
 Warnvorrichtungen sind untersagt.
 3 Fahrräder sind mit einer Diebstahlsicherung (Schloss, Schliesskabel, Schliesskette
 oder dergleichen) zu versehen.
-
-100
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
 
 4. Teil: Straf- und Schlussbestimmungen
 1. Kapitel: Strafbestimmungen
@@ -6865,6 +6859,12 @@ b.
 vorgeschriebene Angaben zur Identifikation auslöscht oder verfälscht, insbesondere betreffend die Fahrgestellnummer, die Motorenkennzeichen oder
 die Aufschriften auf Anhänger- und Sattelkupplungen;
 
+101
+
+741.41
+
+Strassenverkehr
+
 c.
 
 die in der Verordnung vorgesehenen Nachweise für Motorfahrräder oder
@@ -6899,13 +6899,8 @@ c.
 
 im Prüfbericht vorsätzlich unrichtige Angaben eintragen.
 
-101
-
-741.41
-
-Strassenverkehr
-
 4 Für Widerhandlungen in Geschäftsbetrieben durch Beauftragte und dergleichen
+
 sind die Artikel 6 und 7 VStrR anwendbar.
 
 2. Kapitel: Schlussbestimmungen
@@ -6949,7 +6944,13 @@ h.
 
 die je nach Art des Gebrechens einheitliche Ausrüstung von Invalidenfahrzeugen;
 
+102
+
+Technische Anforderungen an Strassenfahrzeuge
+
 i.
+
+741.41
 
 die Ergänzung der Maschinen- und Anhängertypen, die als landwirtschaftliche Ausnahmefahrzeuge nach Anhang 3 bewilligt werden.
 
@@ -6967,20 +6968,8 @@ Zulassungsbehörde
 1 Die Zulassungsbehörde kann für Gesellschaftswagen, die ausschliesslich im fahr-
 
 planmässigen Verkehr konzessionierter Transportunternehmungen eingesetzt werden, Ausnahmen hinsichtlich Abmessungen, Gewichte und Kreisfahrtbedingungen
-bewilligen (Art. 76 VRV).301
-301
-
-102
-
-Fassung gemäss Ziff. II 2 der V vom 22. Okt. 1997 (AS 1997 2404).
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
-2 Die Zulassungsbehörde kann Fahrzeuge, die nur im werkinternen Verkehr auf öf-
-
-fentlichen Strassen (Art. 33 VVV) verwendet werden, von den Erfordernissen dieser
+bewilligen (Art. 76 VRV).304
+2 Die Zulassungsbehörde kann Fahrzeuge, die nur im werkinternen Verkehr auf öffentlichen Strassen (Art. 33 VVV) verwendet werden, von den Erfordernissen dieser
 Verordnung befreien, wenn die Sicherheit gewahrt bleibt und Dritte nicht belästigt
 werden.
 3 Die
@@ -7011,6 +7000,17 @@ noch bis 30. September 1996 nach bisherigem Recht typengenehmigt werden. Zugelas
 
 rillten und aufgummierten Reifen gelten für alle damit ausgerüsteten Fahrzeuge ab
 1. Januar 1999.
+
+304
+
+Fassung gemäss Ziff. II 2 der V vom 22. Okt. 1997 (AS 1997 2404).
+
+103
+
+741.41
+
+Strassenverkehr
+
 5 Die Bestimmungen des Artikels 67 und des Anhangs 8 über Fahrzeuggestaltung
 
 und gefährliche Fahrzeugteile gelten für:
@@ -7041,13 +7041,6 @@ alle Fahrzeuge der Klasse M1, die ab dem 1. Oktober 1997 neu typengenehmigt werd
 8 Die Bestimmungen des Artikels 99 über Geschwindigkeitsbegrenzungseinrichtun-
 
 gen gelten für:
-
-103
-
-741.41
-
-Strassenverkehr
-
 a.
 
 Fahrzeuge, die ab 1. Januar 1996 neu in Verkehr gesetzt werden;
@@ -7082,19 +7075,26 @@ d.
 Fahrzeuge nach Artikel 100 Absatz 1 Buchstabe b, die ab 1. Oktober 1998
 neu in Verkehr gesetzt werden. Für Fahrzeuge, die bis zum 30. September
 1998 in Verkehr gesetzt werden, genügt ein Fahrtschreiber nach bisherigem
-Recht.302
+Recht.305
 
 10 Die Bestimmungen des Artikels 217 Absatz 5 über retroreflektierende Vorrich-
 
 tungen gelten für alle Fahrräder ab dem 1. Juli 1995.
-11 Für die Ziffern 211, 211.1 und 213 des Anhangs 5 gelten folgende Bestimmun-
 
-gen:
-a.
-
-302
+305
 
 104
+
+Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
+11 Für die Ziffern 211, 211.1 und 213 des Anhangs 5 gelten folgende Bestimmungen:
+
+a.
 
 Die in Ziffer 211 aufgeführte Richtlinie Nr. 70/220 des Rates vom 20. März
 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
@@ -7106,13 +7106,6 @@ in der Schweiz hergestellten Fahrzeuge der entsprechenden Fahrzeugklasse;
 2. in der Fassung der Richtlinie Nr. 94/12 des Europäischen Parlaments
 und des Rates vom 23. März 1994 für alle ab 1. Januar 1996 neu typengenehmigten und für die erstmalige Zulassung aller ab 1. Januar 1997
 eingeführten oder in der Schweiz hergestellten Fahrzeuge der entsprechenden Fahrzeugklassen.
-
-Fassung gemäss Anhang Ziff. 3 der V vom 25. März 1998, in Kraft seit 1. Mai 1998
-(AS 1998 1188).
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
 
 b.
 
@@ -7153,6 +7146,12 @@ b.
 Ziffer 111.2 für alle ab 1. Oktober 1995 neu typengenehmigten und für alle
 ab 1. Oktober 1997 eingeführten oder in der Schweiz hergestellten landwirtschaftlichen Traktoren.
 
+105
+
+741.41
+
+Strassenverkehr
+
 c.
 
 Ziffer 111.3 für alle ab 1. Oktober 1995 neu typengenehmigten und für alle
@@ -7170,13 +7169,7 @@ e.
 
 Ziffer 4 für alle ab 1. Oktober 1995 eingeführten oder in der Schweiz hergestellten Motorfahrzeuge.
 
-105
-
-741.41
-
-Strassenverkehr
-
-Art. 222a303 Übergangsbestimmungen zur Änderung vom 2. September 1998
+Art. 222a306 Übergangsbestimmungen zur Änderung vom 2. September 1998
 1 Die Bestimmungen
 
 des Artikels 45 Absatz 2 über die Lesbarkeit des hinteren
@@ -7213,6 +7206,17 @@ eingeführt oder in der Schweiz hergestellt werden.
 
 Fahrzeuge, die ab 1. Januar 1999 neu in Verkehr gesetzt werden. Für die Fahrzeuge,
 die zwischen dem 1. Januar 1988 und dem 31. Dezember 1998 neu in Verkehr gesetzt worden sind, gelten diese Bestimmungen ab 1. Oktober 1999.
+
+306
+
+106
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
 6 Die Bestimmungen des Artikels 121 Absatz 2 über die Mindesthöhen der Durch-
 
 gänge, des Artikels 140 Absatz 1 Buchstabe a über das Anbringen von Standlichtern
@@ -7224,17 +7228,9 @@ in der Schweiz hergestellt werden.
 
 gelten – soweit in den vorliegenden Übergangsbestimmungen keine anderen Fristen
 vorgesehen sind – die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
-8 Die Ziffern 111 Buchstabe b, 122 und 212 des Anhangs 5 (Rauch und Abgas) sowie die Ziffern 111.3 und 431 Buchstaben b–d des Anhangs 6 (Geräusch) gelten für
-303
+8 Die Ziffern 111 Buchstabe b, 122 und 212 des Anhangs 5 (Rauch und Abgas) so-
 
-106
-
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2352).
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
+wie die Ziffern 111.3 und 431 Buchstaben b–d des Anhangs 6 (Geräusch) gelten für
 die Fahrzeuge, die ab 1. Oktober 1999 neu typengenehmigt werden, sowie für die
 erstmalige Zulassung der Fahrzeuge, die ab 1. Oktober 2003 eingeführt oder in der
 Schweiz hergestellt werden.
@@ -7243,7 +7239,7 @@ Schweiz hergestellt werden.
 pitel 5 der Richtlinie Nr. 97/24/EG gilt hinsichtlich der Grenzwerte für die zweite
 Stufe (Anh. I Ziff. 2.2.1.1.3) für Kleinmotorräder, die ab 1. Oktober 2002 neu typengenehmigt werden, sowie für die erstmalige Zulassung von Kleinmotorrädern,
 die ab 1. Oktober 2006 eingeführt oder in der Schweiz hergestellt werden.
-Art. 222b 304 Übergangsbestimmungen zur Änderung vom 6. September 2000
+Art. 222b 307 Übergangsbestimmungen zur Änderung vom 6. September 2000
 1 Die
 
 in Artikel 103 und 189 sowie in Anhang 7 aufgeführte Richtlinie
@@ -7261,19 +7257,8 @@ Richtungsblinker und Rückstrahler) über die Sichtwinkel der Richtungsblinker g
 schwindigkeit gelten für Fahrzeuge, die ab 1. Oktober 2004 neu typengenehmigt
 werden, sowie für die erstmalige Zulassung der Fahrzeuge, die ab 1. Oktober 2005
 eingeführt oder hergestellt werden.
-5 Für die Anwendung der im Anhang 2 aufgeführten internationalen Regelungen
 
-gelten – soweit in den vorliegenden Übergangsbestimmungen keine anderen Fristen
-vorgesehen sind – die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
-6 Bereits in Verkehr stehende landwirtschaftliche Motorfahrzeuge, welche die Breite
-
-von 2,55 m nur wegen den montierten Breitreifen überschreiten, müssen bis zum
-30. September 2001 als Ausnahmefahrzeuge zugelassen werden (Anhang 3
-Ziff. 311).
-7 Die Ziffer 211a des Anhangs 5 (Rauch und Abgas) gilt für Motoren, die in oder
-
-auf Fahrzeugen verwendet werden, die ab 1. Januar 2001 neu typengenehmigt werden, sowie für die erstmalige Zulassung der Fahrzeuge, die ab 1. Oktober 2001 eingeführt oder in der Schweiz hergestellt werden.
-304
+307
 
 Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
@@ -7282,15 +7267,26 @@ Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 
 741.41
 
-Art. 222c305
-
 Strassenverkehr
+
+5 Für die Anwendung der im Anhang 2 aufgeführten internationalen Regelungen
+
+gelten – soweit in den vorliegenden Übergangsbestimmungen keine anderen Fristen
+vorgesehen sind – die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
+6 Bereits in Verkehr stehende landwirtschaftliche Motorfahrzeuge, welche die Breite
+von 2,55 m nur wegen den montierten Breitreifen überschreiten, müssen bis zum
+30. September 2001 als Ausnahmefahrzeuge zugelassen werden (Anhang 3
+Ziff. 311).
+7 Die Ziffer 211a des Anhangs 5 (Rauch und Abgas) gilt für Motoren, die in oder
+
+auf Fahrzeugen verwendet werden, die ab 1. Januar 2001 neu typengenehmigt werden, sowie für die erstmalige Zulassung der Fahrzeuge, die ab 1. Oktober 2001 eingeführt oder in der Schweiz hergestellt werden.
+Art. 222c308
 
 Übergangsbestimmung zu Artikel 7 Absatz 4
 
 1 In Abweichung von Artikel 7 Absatz 4 kann das Gesamtgewicht von Fahrzeugen,
 
-welche der Schwerverkehrsabgabeverordnung vom 6. März 2000306 unterliegen und
+welche der Schwerverkehrsabgabeverordnung vom 6. März 2000309 unterliegen und
 vor dem 1. Januar 1999 auf die antragstellende Person zugelassen worden sind, einmalig herabgesetzt werden. Das herabgesetzte Gesamtgewicht muss höher sein als
 3500 kg.
 2 Der Antrag um Herabsetzung des Gesamtgewichts hat bis zum 31. Dezember 2000
@@ -7315,8 +7311,8 @@ diesem Zeitpunkt können landwirtschaftliche Anhänger ohne Kontrollschild an
 Motorwagen mit Allradantrieb und einer bauartbedingten Höchstgeschwindigkeit
 über 30 km/h mitgeführt werden.
 
-305
-306
+308
+309
 
 108
 
@@ -7334,38 +7330,38 @@ I. Aufhebung von Verordnungen
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 27. August 1969307 über Bau und Ausrüstung der
+die Verordnung vom 27. August 1969310 über Bau und Ausrüstung der
 Strassenfahrzeuge (BAV);
 
 b.
 
-die Verordnung vom 29. September 1975308 über die Spikesreifen;
+die Verordnung vom 29. September 1975311 über die Spikesreifen;
 
 c.
 
-die Verordnung vom 1. März 1982309 über Abgase von Motorwagen mit
+die Verordnung vom 1. März 1982312 über Abgase von Motorwagen mit
 Benzinmotoren (Abgasverordnung; AGV);
 
 d.
 
-die Verordnung vom 22. Oktober 1986310 über die Abgasemissionen schwerer Motorwagen (FAV 2).
+die Verordnung vom 22. Oktober 1986313 über die Abgasemissionen schwerer Motorwagen (FAV 2).
 
 II. Änderung von Verordnungen
-1. Verordnung vom 15. August 1972311 über die Rückerstattung der TreibstoffZollabgaben an die Land- und Forstwirtschaft
+1. Verordnung vom 15. August 1972314 über die Rückerstattung der TreibstoffZollabgaben an die Land- und Forstwirtschaft
 Art. 1 Abs. 1 letzter Satz
 ...
-2. Verordnung vom 17. August 1994312 über den militärischen Strassenverkehr
+2. Verordnung vom 17. August 1994315 über den militärischen Strassenverkehr
 (VMSV)
 Art. 15 Abs. 6 erster Satz
 ...
 
-307
-
-308
-309
 310
+
 311
 312
+313
+314
+315
 
 [AS 1969 821, 1972 1577 1748, 1975 541 Ziff. II 2, 1976 2611, 1979 1922, 1981 572
 Art. 72 Ziff. 3, 1982 495 531 Ziff. II, 1983 627 Art. 88 Ziff. 1, 1984 1338, 1985 608,
@@ -7384,7 +7380,7 @@ SR 510.710. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Strassenverkehr
 
-3. Verordnung vom 22. März 1972313 über Ordnungsbussen im Strassenverkehr
+3. Verordnung vom 22. März 1972316 über Ordnungsbussen im Strassenverkehr
 (OBV)
 Anhang 1
 Ziff. 80
@@ -7395,7 +7391,7 @@ Ziff. 150
 ...
 Ziff. 161
 ...
-4. Verkehrsregelnverordnung vom 13. November 1962314 (VRV)
+4. Verkehrsregelnverordnung vom 13. November 1962317 (VRV)
 Art. 2 Abs. 4
 ...
 Art. 3a Klammerverweis
@@ -7408,12 +7404,12 @@ Art. 8 Abs. 4
 ...
 Art. 9 Abs. 2 erster Satz
 ...
-313
+316
 
 [AS 1972 738, 1979 1746, 1981 507 Ziff. II, 1985 782 1841 Ziff. IV, 1989 410 Ziff. II 1,
 1991 2534, 1994 167 Ziff. VI 214 Ziff. III 2 816 Ziff. II 1 1103 Ziff. III. AS 1996 1078
 Art. 5]
-314 SR 741.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+317 SR 741.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 110
 
@@ -7485,7 +7481,7 @@ Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-5. Signalisationsverordnung vom 5. September 1979315 (SSV)
+5. Signalisationsverordnung vom 5. September 1979318 (SSV)
 Art. 1 Abs. 2 Bst. g und 9
 ...
 Art. 17 Abs. 1
@@ -7509,7 +7505,7 @@ Art. 65 Abs. 1 erster Satz
 Art. 75 Abs. 1 erster Satz
 ...
 
-315
+318
 
 SR 741.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
@@ -7531,7 +7527,7 @@ Anhang 2, Ziff. 2 Bst. a, Signal 2.09.1, 2.10 und 2.10.1 sowie Ziff. 3, Signal 3
 2.10.1 ...
 3.011 Aufgehoben
 
-6. Verkehrsversicherungsverordnung vom 20. November 1959316 (VVV)
+6. Verkehrsversicherungsverordnung vom 20. November 1959319 (VVV)
 Art. 9 Abs. 3 zweiter Satz und 4
 ...
 Art. 11 Abs. 1 Bst. a und c
@@ -7545,7 +7541,7 @@ Art. 24 Abs. 6 erster Satz
 Art. 34 Abs. 4
 ...
 
-316
+319
 
 114
 
@@ -7565,26 +7561,26 @@ Anhang 3, Bst. A Ziff. 6
 ...
 Anhang 4, Ziff. 3.2, 4 Titel und 6 Titel
 ...
-7. Verordnung vom 22. Oktober 1986317 über die Abgasemissionen leichter
+7. Verordnung vom 22. Oktober 1986320 über die Abgasemissionen leichter
 Motorwagen (FAV 1)
 Ziff. 1.1 Einleitungssatz
 ...
-8. Verordnung vom 22. Oktober 1986318 über die Abgasemissionen von
+8. Verordnung vom 22. Oktober 1986321 über die Abgasemissionen von
 Motorrädern (FAV 3)
 1 ...
-9. Verordnung vom 22. Oktober 1986319 über die Abgasemissionen von
+9. Verordnung vom 22. Oktober 1986322 über die Abgasemissionen von
 Motorfahrrädern (FAV 4)
 Ziff. 1.1
 ...
-10. Verordnung vom 27. Oktober 1976320 über die Zulassung von Personen
+10. Verordnung vom 27. Oktober 1976323 über die Zulassung von Personen
 und Fahrzeugen zum Strassenverkehr (VZV)
 Art. 2 Abs. 2 fünfter Strich
 ...
 
-317
-318
-319
 320
+321
+322
+323
 
 SR 741.435.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 741.435.3. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
@@ -7673,7 +7669,7 @@ Anhang 4
 ...
 Anhang 7, Ziff. 11 und 31
 ...
-11. Verordnung vom 17. April 1985321 über die Beförderung gefährlicher Güter
+11. Verordnung vom 17. April 1985324 über die Beförderung gefährlicher Güter
 auf der Strasse (SDR)
 Art. 3 Bst. e
 ...
@@ -7681,7 +7677,7 @@ Art. 23 Abs. 3
 ...
 Art. 34 Abs. 4
 ...
-12. Verordnung vom 26. Oktober 1994322 über die Schwerverkehrsabgabe
+12. Verordnung vom 26. Oktober 1994325 über die Schwerverkehrsabgabe
 (Schwerverkehrsabgabe-Verordnung, SVAV)
 Art. 2
 ...
@@ -7690,8 +7686,8 @@ Art. 4 Abs. 1 Bst. l und n
 Art. 5 Abs. 3 Bst. a
 ...
 
-321
-322
+324
+325
 
 118
 
@@ -7702,11 +7698,11 @@ Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-13. Verordnung vom 26. Oktober 1994323 über die Abgabe für die Benützung
+13. Verordnung vom 26. Oktober 1994326 über die Abgabe für die Benützung
 von Nationalstrassen (Nationalstrassenabgabe-Verordnung, NSAV)
 Art. 3 Abs. 1 Bst. g und h
 ...
-14. Verordnung vom 9. Juni 1986324 über umweltgefährdende Stoffe
+14. Verordnung vom 9. Juni 1986327 über umweltgefährdende Stoffe
 (Stoffverordnung, StoV)
 Anhang 3.3
 Ziff. 32
@@ -7715,8 +7711,8 @@ Anhang 3.4
 Ziff. 22
 ...
 
-323
-324
+326
+327
 
 SR 741.72. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 814.013. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
@@ -7727,9 +7723,10 @@ SR 814.013. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Strassenverkehr
 
-Anhang 2325
+Anhang 2328
 
-Verzeichnis der ausländischen und internationalen Vorschriften
+Verzeichnis der anerkannten ausländischen und internationalen
+Vorschriften
 1
 11
 
@@ -7765,8 +7762,6 @@ ABl Nr. L 42 vom 23.2.1970, S. 1, geändert durch die Richtlinien:
 (ABl Nr. L 171 vom 30.6.1997, S. 1)
 98/14/EG
 (ABl Nr. L 91 vom 25.3.1998, S. 1)
-98/14/EG
-(ABl Nr. L 91 vom 25.3.1998, S. 1)
 berichtigt in
 (ABl Nr. L 59 vom 4.3.2000, S. 22)
 98/91/EG
@@ -7790,7 +7785,7 @@ Richtlinien:
 (ABl Nr. L 92 vom 13.4.1996, S. 23)
 1999/101/EG (ABl Nr. L 334 vom 28.12.1999, S. 41)
 
-325
+328
 
 120
 
@@ -7860,31 +7855,12 @@ ABl Nr. L 76 vom 6.4.1970, S. 23, geändert durch die Richtlinien:
 70/222/EWG Richtlinie Nr. 70/222 des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
 Anbringungsstellen und die Anbringung der amtlichen Kennzeichen an der Rückseite von Kraftfahrzeugen und Kraftfahrzeuganhängern;
 ABl Nr. L 76 vom 6.4.1970, S. 25
-70/311/EWG Richtlinie Nr. 70/311 des Rates vom 8. Juni 1970 zur
-ECE-R 79
-Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Lenkanlagen von Kraftfahrzeugen und Kraftfahrzeuganhängern;
-ABl Nr. L 133 vom 18.6.1970, S. 10, berichtigt in ABl Nr. L
 
 121
 
 741.41
 
 EG-Grundrichtlinie
-
-70/387/EWG
-
-70/388/EWG
-
-71/127/EWG
-
-71/320/EWG
-
-72/245/EWG
-
-72/306/EWG
-
-122
 
 Strassenverkehr
 
@@ -7893,24 +7869,29 @@ sowie Änderungsrichtlinien mit Publikationsdaten
 
 ECE-Regl. Nr.
 
-196 vom 3.9.1970, S. 14, geändert durch die Richtlinie:
+70/311/EWG Richtlinie Nr. 70/311 des Rates vom 8. Juni 1970 zur
+ECE-R 79
+Angleichung der Rechtsvorschriften der Mitgliedstaaten
+über die Lenkanlagen von Kraftfahrzeugen und Kraftfahrzeuganhängern;
+ABl Nr. L 133 vom 18.6.1970, S. 10, berichtigt in ABl Nr. L
+196 vom 3.9.1970, S. 14, geändert durch die Richtlinien:
 92/62/EWG (ABl Nr. L 199 vom 18.7.1992, S. 33)
 1999/7/EG
 (ABl Nr. L 40 vom 13.2.1999, S. 36)
-Richtlinie Nr. 70/387 des Rates vom 27. Juli 1970 zur
+70/387/EWG Richtlinie Nr. 70/387 des Rates vom 27. Juli 1970 zur
 ECE-R 11
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 Türen von Kraftfahrzeugen und Kraftfahrzeuganhängern;
 ABl Nr. L 176 vom 10.8.1970, S. 5
 98/90/EG
 (ABl Nr. L 337 vom 12.12.1998, S. 29)
-Richtlinie Nr. 70/388 des Rates vom 27. Juli 1970 zur AnECE-R 28
+70/388/EWG Richtlinie Nr. 70/388 des Rates vom 27. Juli 1970 zur AnECE-R 28
 gleichung der Rechtsvorschriften der Mitgliedstaaten über
 Vorrichtungen für Schallzeichen von Kraftfahrzeugen;
 ABl Nr. L 176 vom 10.8.1970, S. 12, berichtigt in ABl
 Nr. L 329 vom 25.11.1982, S. 31, geändert durch die Richtlinie:
 87/354/EWG (ABl Nr. L 192 vom 11.7.1987, S. 43)
-Richtlinie Nr. 71/127 des Rates vom 1. März 1971 zur
+71/127/EWG Richtlinie Nr. 71/127 des Rates vom 1. März 1971 zur
 ECE-R 46
 Angleichung der Rechtsvorschriften der Mitgliedstaaten
 über Rückspiegel von Kraftfahrzeugen;
@@ -7921,7 +7902,7 @@ berichtigt in
 85/205/EWG (ABl Nr. L 90 vom 29.3.1985, S. 1)
 86/562/EWG (ABl Nr. L 327 vom 22.11.1986, S. 49)
 88/321/EWG (ABl Nr. L 147 vom 14.6.1988, S. 77)
-Richtlinie Nr. 71/320 des Rates vom 26. Juli 1971 zur AnECE-R 13
+71/320/EWG Richtlinie Nr. 71/320 des Rates vom 26. Juli 1971 zur AnECE-R 13
 gleichung der Rechtsvorschriften der Mitgliedstaaten über
 ECE-R 90
 die Bremsanlagen bestimmter Klassen von Kraftfahrzeugen
@@ -7936,7 +7917,7 @@ Richtlinien:
 91/422/EWG (ABl Nr. L 233 vom 22.8.1991, S. 21)
 98/12/EG
 (ABl Nr. L 81 vom 18.3.1998, S. 1) = konsolidierte Fassung
-Richtlinie Nr. 72/245 des Rates vom 20. Juni 1972 über von ECE-R 10
+72/245/EWG Richtlinie Nr. 72/245 des Rates vom 20. Juni 1972 über von ECE-R 10
 Fahrzeugen verursachte Funkstörungen (elektromagnetische
 Verträglichkeit);
 ABl Nr. L 152 vom 6.7.1972, S. 15, geändert durch die
@@ -7944,32 +7925,12 @@ Richtlinien:
 89/491/EWG (ABl Nr. L 238 vom 15.8.1989, S. 43)
 95/54/EG
 (ABl Nr. L 266 vom 8.11.1995, S. 1)
-Richtlinie Nr. 72/306 des Rates vom 2. August 1972 zur
-ECE-R 24
-Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über Massnahmen gegen die Emission verunreinigender
-Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen;
-ABl Nr. L 190 vom 20.8.1972, S. 1, geändert durch die
-Richtlinien:
-89/491/EWG (ABl Nr. L 238 vom 15.8.1989, S. 43)
+
+122
 
 Technische Anforderungen an Strassenfahrzeuge
 
 EG-Grundrichtlinie
-
-74/60/EWG
-
-74/61/EWG
-
-74/297/EWG
-
-74/408/EWG
-
-74/483/EWG
-
-75/443/EWG
-
-76/114/EWG
 
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
@@ -7978,14 +7939,22 @@ sowie Änderungsrichtlinien mit Publikationsdaten
 
 ECE-Regl. Nr.
 
+72/306/EWG Richtlinie Nr. 72/306 des Rates vom 2. August 1972 zur
+ECE-R 24
+Angleichung der Rechtsvorschriften der Mitgliedstaaten
+über Massnahmen gegen die Emission verunreinigender
+Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen;
+ABl Nr. L 190 vom 20.8.1972, S. 1, geändert durch die
+Richtlinien:
+89/491/EWG (ABl Nr. L 238 vom 15.8.1989, S. 43)
 97/20/EG
 (ABl Nr. L 125 vom 16.5.1997, S. 21)
-Richtlinie Nr. 74/60 des Rates vom 17. Dezember 1973 zur ECE-R 21
+74/60/EWG Richtlinie Nr. 74/60 des Rates vom 17. Dezember 1973 zur ECE-R 21
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 die Innenausstattung von Kraftfahrzeugen;
 ABl Nr. L 38 vom 11.2.1974, S. 2, geändert durch die Richtlinie:
 78/632/EWG (ABl Nr. L 206 vom 29.7.1978, S. 26)
-Richtlinie Nr. 74/61 des Rates vom 17. Dezember 1973
+74/61/EWG Richtlinie Nr. 74/61 des Rates vom 17. Dezember 1973
 ECE-R 18
 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten ECE-R 97
 über die Sicherungseinrichtung gegen unbefugte Benützung
@@ -7996,14 +7965,14 @@ Richtlinie:
 (ABl Nr. L 286 vom 29.11.1995, S. 1)
 berichtigt in
 (ABl Nr. L 40 vom 13.2.98, S. 18)
-Richtlinie Nr. 74/297 des Rates vom 4. Juni 1974 zur Anglei- ECE-R 12
+74/297/EWG Richtlinie Nr. 74/297 des Rates vom 4. Juni 1974 zur Anglei- ECE-R 12
 chung der Rechtsvorschriften der Mitgliedstaaten über die Innenausstattung von Kraftfahrzeugen (Verhalten der Lenkanlage bei Unfallstössen);
 ABl Nr. L 165 vom 20.6.1974, S. 16, geändert durch die
 Richtlinie:
 91/662/EWG (ABl Nr. L 366 vom 31.12.1991, S. 1)
 berichtigt in
 (ABl Nr. L 172 vom 27.6.1992, S. 86)
-Richtlinie Nr. 74/408 des Rates vom 22. Juli 1974 zur AnECE-R 17
+74/408/EWG Richtlinie Nr. 74/408 des Rates vom 22. Juli 1974 zur AnECE-R 17
 gleichung der Rechtsvorschriften der Mitgliedstaaten über die
 Innenausstattung von Kraftfahrzeugen (Widerstandsfähigkeit
 der Sitze und ihrer Verankerungen);
@@ -8015,7 +7984,7 @@ Richtlinien:
 berichtigt in
 (ABl Nr. L 214 vom 23.8.1996, S. 27) und
 (ABl Nr. L 221 vom 31.8.1996, S. 71)
-Richtlinie Nr. 74/483 des Rates vom 17. September 1974
+74/483/EWG Richtlinie Nr. 74/483 des Rates vom 17. September 1974
 ECE-R 26
 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
 über die vorstehenden Aussenkanten bei Kraftfahrzeugen;
@@ -8023,32 +7992,12 @@ ABl Nr. L 266 vom 2.10.1974, S. 4, geändert durch die
 Richtlinien:
 79/488/EWG (ABl Nr. L 128 vom 26.5.1979, S. 1)
 87/354/EWG (ABl Nr. L 192 vom 11.7.1987, S. 43)
-Richtlinie Nr. 75/443 des Rates vom 26. Juni 1975 zur An- ECE-R 39
-gleichung der Rechtsvorschriften der Mitgliedstaaten über
-den Rückwärtsgang und das Geschwindigkeitsmessgerät in
-Kraftfahrzeugen;
-ABl Nr. L 196 vom 26.7.1975, S. 1 geändert durch die Richtlinien:
-97/39/EG
-(ABl Nr. L 177 vom 5.7.1997, S. 15)
-Richtlinie Nr. 76/114 des Rates vom 18. Dezember 1975 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Schilder, vorgeschriebene Angaben, deren Lage und Anbrin-
 
 123
 
 741.41
 
 EG-Grundrichtlinie
-
-76/115/EWG
-
-76/756/EWG
-
-76/757/EWG
-
-76/758/EWG
-
-124
 
 Strassenverkehr
 
@@ -8057,12 +8006,21 @@ sowie Änderungsrichtlinien mit Publikationsdaten
 
 ECE-Regl. Nr.
 
-gungsart an Kraftfahrzeugen und Kraftfahrzeuganhängern;
+75/443/EWG Richtlinie Nr. 75/443 des Rates vom 26. Juni 1975 zur An- ECE-R 39
+gleichung der Rechtsvorschriften der Mitgliedstaaten über
+den Rückwärtsgang und das Geschwindigkeitsmessgerät in
+Kraftfahrzeugen;
+ABl Nr. L 196 vom 26.7.1975, S. 1 geändert durch die Richtlinie:
+97/39/EG
+(ABl Nr. L 177 vom 5.7.1997, S. 15)
+76/114/EWG Richtlinie Nr. 76/114 des Rates vom 18. Dezember 1975 zur
+Angleichung der Rechtsvorschriften der Mitgliedstaaten über
+Schilder, vorgeschriebene Angaben, deren Lage und Anbringungsart an Kraftfahrzeugen und Kraftfahrzeuganhängern;
 ABl Nr. L 24 vom 30.1.1976, S. 1, berichtigt in ABl
 Nr. L 329 vom 25.11.1982, S. 31, geändert durch die Richtlinien:
 78/507/EWG (ABl Nr. L 155 vom 13.6.1978, S. 31)
 87/354/EWG (ABl Nr. L 192 vom 11.7.1987, S. 43)
-Richtlinie Nr. 76/115 des Rates vom 18. Dezember 1975 zur ECE-R 14
+76/115/EWG Richtlinie Nr. 76/115 des Rates vom 18. Dezember 1975 zur ECE-R 14
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 die Verankerungen von Sicherheitsgurten in Kraftfahrzeugen;
 ABl Nr. L 24 vom 30.1.1976, S. 6, geändert durch die Richtlinien:
@@ -8071,7 +8029,7 @@ ABl Nr. L 24 vom 30.1.1976, S. 6, geändert durch die Richtlinien:
 90/629/EWG (ABl Nr. L 341 vom 6.12.1990, S. 14)
 96/38/EG
 (ABl Nr. L 187 vom 26.7.1996, S. 95)
-Richtlinie Nr. 76/756 des Rates vom 27. Juli 1976 zur AnECE-R 48
+76/756/EWG Richtlinie Nr. 76/756 des Rates vom 27. Juli 1976 zur AnECE-R 48
 gleichung der Rechtsvorschriften der Mitgliedstaaten über
 den Anbau der Beleuchtungs- und Lichtsignaleinrichtungen
 von Kraftfahrzeugen und Kraftfahrzeuganhängern;
@@ -8092,11 +8050,33 @@ berichtigt in
 ergänzt durch technische Vorschriften:
 ECE-R 48
 (ABl Nr. L 203 vom 30.7.1997, S. 1)
-Richtlinie Nr. 76/757 des Rates vom 27. Juli 1976 zur AnECE-R 3
+76/757/EWG Richtlinie Nr. 76/757 des Rates vom 27. Juli 1976 zur AnECE-R 3
 gleichung der Rechtsvorschriften der Mitgliedstaaten über
 Rückstrahler für Kraftfahrzeugen und Kraftfahrzeuganhängern;
 ABl Nr. L 262 vom 27.9.1976, S. 32, geändert durch die
 Richtlinien:
+
+124
+
+Technische Anforderungen an Strassenfahrzeuge
+
+EG-Grundrichtlinie
+
+76/758/EWG
+
+76/759/EWG
+
+76/760/EWG
+
+76/761/EWG
+
+Titel und Publikationsdaten der Grundrichtlinie
+sowie Änderungsrichtlinien mit Publikationsdaten
+
+741.41
+
+ECE-Regl. Nr.
+
 87/354/EWG (ABl Nr. L 192 vom 11.7.1987, S. 43)
 97/29/EG
 (ABl Nr. L 171 vom 30.6.1997, S. 11)
@@ -8112,28 +8092,6 @@ Bremsleuchten, Leuchten für Tagfahrlicht und Seitenmarkierungsleuchten für Kra
 ABl Nr. L 262 vom 27.9.1976, S. 54, geändert durch die
 Richtlinien:
 87/354/EWG (ABl Nr. L 192 vom 11.7.1987, S. 43)
-
-Technische Anforderungen an Strassenfahrzeuge
-
-EG-Grundrichtlinie
-
-76/759/EWG
-
-76/760/EWG
-
-76/761/EWG
-
-76/762/EWG
-
-77/389/EWG
-
-Titel und Publikationsdaten der Grundrichtlinie
-sowie Änderungsrichtlinien mit Publikationsdaten
-
-741.41
-
-ECE-Regl. Nr.
-
 89/516/EWG (ABl Nr. L 265 vom 12.9.1989, S. 1)
 97/30/EG
 (ABl Nr. L171 vom 30.6.1997, S. 25)
@@ -8182,20 +8140,6 @@ ECE-R 98
 89/517/EWG (ABl Nr. L 265 vom 12.9.1989, S. 15)
 ECE-R 99
 1999/17/EG (ABl Nr. L 97 vom 12.4.1999, S. 45)
-Richtlinie Nr. 76/762 des Rates vom 27. Juli 1976 zur AnECE-R 19
-gleichung der Rechtsvorschriften der Mitgliedstaaten über
-Nebelscheinwerfer für Kraftfahrzeuge und über Glühlampen
-für diese Scheinwerfer;
-ABl Nr. L 262 vom 27.9.1976, S. 122, geändert durch die
-Richtlinie:
-87/354/EWG (ABl Nr. L 192 vom 11.7.1987, S. 43)
-1999/18/EG (ABl Nr. L 97 vom 12.4.1999, S. 82)
-Richtlinie Nr. 77/389 des Rates vom 17. Mai 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Abschleppeinrichtungen an Kraftfahrzeugen;
-ABl Nr. L 145 vom 13.6.1977, S. 41, geändert durch die
-Richtlinie:
-96/64/EG
-(ABl Nr. L 258 vom 11.10.1996, S. 26)
 
 125
 
@@ -8210,6 +8154,20 @@ sowie Änderungsrichtlinien mit Publikationsdaten
 
 ECE-Regl. Nr.
 
+76/762/EWG Richtlinie Nr. 76/762 des Rates vom 27. Juli 1976 zur AnECE-R 19
+gleichung der Rechtsvorschriften der Mitgliedstaaten über
+Nebelscheinwerfer für Kraftfahrzeuge und über Glühlampen
+für diese Scheinwerfer;
+ABl Nr. L 262 vom 27.9.1976, S. 122, geändert durch die
+Richtlinien:
+87/354/EWG (ABl Nr. L 192 vom 11.7.1987, S. 43)
+1999/18/EG (ABl Nr. L 97 vom 12.4.1999, S. 82)
+77/389/EWG Richtlinie Nr. 77/389 des Rates vom 17. Mai 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
+Abschleppeinrichtungen an Kraftfahrzeugen;
+ABl Nr. L 145 vom 13.6.1977, S. 41, geändert durch die
+Richtlinie:
+96/64/EG
+(ABl Nr. L 258 vom 11.10.1996, S. 26)
 77/538/EWG Richtlinie Nr. 77/538 des Rates vom 28. Juni 1977 zur An- ECE-R 38
 gleichung der Rechtsvorschriften der Mitgliedstaaten über
 Nebelschlussleuchten für Kraftfahrzeuge und Kraftfahrzeuganhänger;
@@ -8233,7 +8191,7 @@ S. 79)
 gleichung der Rechtsvorschriften der Mitgliedstaaten über
 Parkleuchten für Kraftfahrzeuge;
 ABl Nr. L 220 vom 29.8.1977, S. 83, berichtigt in ABl
-Nr. L 284 vom 10.10.1978, S. 12, geändert durch die Richtlinie:
+Nr. L 284 vom 10.10.1978, S. 12, geändert durch die Richtlinien:
 87/354/EWG (ABl Nr. L 192 vom 11.7.1987, S. 43)
 1999/16/EG (ABl Nr. L 97 vom 12.4.1999, S. 33)
 77/541/EWG Richtlinie Nr. 77/541 des Rates vom 28. Juni 1977 zur An- ECE-R 16
@@ -8241,6 +8199,32 @@ gleichung der Rechtsvorschriften der Mitgliedstaaten über
 Sicherheitsgurte und Haltesysteme für Kraftfahrzeuge;
 ABl Nr. L 220 vom 29.8.1977, S. 95, geändert durch die
 Richtlinien:
+
+126
+
+Technische Anforderungen an Strassenfahrzeuge
+
+EG-Grundrichtlinie
+
+77/649/EWG
+
+78/316/EWG
+
+78/317/EWG
+
+78/318/EWG
+
+78/548/EWG
+
+78/549/EWG
+
+Titel und Publikationsdaten der Grundrichtlinie
+sowie Änderungsrichtlinien mit Publikationsdaten
+
+741.41
+
+ECE-Regl. Nr.
+
 81/576/EWG (ABl Nr. L 209 vom 29.7.1981, S. 32)
 82/319/EWG (ABl Nr. L 139 vom 19.5.1982, S. 17)
 berichtigt in
@@ -8251,7 +8235,7 @@ berichtigt in
 (ABl Nr. L 178 vom 17.7.1996, S. 15)
 2000/3/EG
 (ABl Nr. L 53 vom 25.2.2000, S. 1)
-77/649/EWG Richtlinie Nr. 77/649 des Rates vom 27. September 1977 zur
+Richtlinie Nr. 77/649 des Rates vom 27. September 1977 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 das Sichtfeld der Fahrer von Kraftfahrzeugen;
 ABl Nr. L 267 vom 19.10.1977, S. 1, berichtigt in ABl
@@ -8260,50 +8244,50 @@ Nr. L 150 vom 6.6.1978, S. 6 und ABl Nr. L 284 vom
 81/643/EWG (ABl Nr. L 231 vom 15.8.1981, S. 41)
 88/366/EWG (ABl Nr. L 181 vom 12.7.1988, S. 40)
 90/630/EWG (ABl Nr. L 341 vom 6.12.1990, S. 20)
-78/316/EWG Richtlinie Nr. 78/316 des Rates vom 21. Dezember 1977 zur
+Richtlinie Nr. 78/316 des Rates vom 21. Dezember 1977 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-
-126
-
-Technische Anforderungen an Strassenfahrzeuge
-
-EG-Grundrichtlinie
-
-Titel und Publikationsdaten der Grundrichtlinie
-sowie Änderungsrichtlinien mit Publikationsdaten
-
-741.41
-
-ECE-Regl. Nr.
-
 die Innenausstattung der Kraftfahrzeuge (Kennzeichnung der
 Betätigungseinrichtungen, Kontrollleuchten und Anzeiger);
 ABl Nr. L 81 vom 28.3.1978, S. 3, geändert durch die Richtlinien:
 93/91/EWG (ABl Nr. L 284 vom 19.11.1993, S. 25)
 94/53/EG
 (ABl Nr. L 299 vom 22.11.1994, S. 26)
-78/317/EWG Richtlinie Nr. 78/317 des Rates vom 21. Dezember 1977 zur
+Richtlinie Nr. 78/317 des Rates vom 21. Dezember 1977 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 Entfrostungs- und Trocknungsanlagen für die verglasten
 Flächen von Kraftfahrzeugen;
 ABl Nr. L 81 vom 28.3.1978, S. 27, berichtigt in ABl
 Nr. L 194 vom 19.7.1978, S. 30
-78/318/EWG Richtlinie Nr. 78/318 des Rates vom 21. Dezember 1977 zur
+Richtlinie Nr. 78/318 des Rates vom 21. Dezember 1977 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 die Scheibenwischer und die Scheibenwascher von Kraftfahrzeugen;
 ABl Nr. L 81 vom 28.3.1978, S. 27, berichtigt in ABl
 Nr. L 194 vom 19.7.1978, S. 30, geändert durch die Richtlinie:
 94/68/EG
 (ABl Nr. L 354 vom 31.12.1994, S. 1)
-78/548/EWG Richtlinie Nr. 78/548 des Rates vom 12. Juni 1978 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
+Richtlinie Nr. 78/548 des Rates vom 12. Juni 1978 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
 Heizung des Innenraumes von Kraftfahrzeugen;
 ABl Nr. L 168 vom 26.6.1978, S. 40
-78/549/EWG Richtlinie Nr. 78/549 des Rates vom 12. Juni 1978 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
+Richtlinie Nr. 78/549 des Rates vom 12. Juni 1978 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
 Radabdeckungen von Kraftfahrzeugen;
 ABl Nr. L 168 vom 26.6.1978, S. 45, geändert durch die
 Richtlinie:
 94/78/EG
 (ABl Nr. L 354 vom 31.12.1994, S. 10)
+
+127
+
+741.41
+
+EG-Grundrichtlinie
+
+Strassenverkehr
+
+Titel und Publikationsdaten der Grundrichtlinie
+sowie Änderungsrichtlinien mit Publikationsdaten
+
+ECE-Regl. Nr.
+
 78/932/EWG Richtlinie Nr. 78/932 des Rates vom 16. Oktober 1978 zur
 ECE-R 17
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über ECE-R 25
@@ -8329,49 +8313,17 @@ zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
 ABl Nr. L 375 vom 31.12.1980, S. 46, geändert durch die
 Richtlinien:
 88/195/EWG (ABl Nr. L 92 vom 9.4.1988, S. 50)
-
-127
-
-741.41
-
-EG-Grundrichtlinie
-
-87/404/EWG
-
-88/77/EWG
-
-89/297/EWG
-
-89/336/EWG
-
-89/459/EWG
-
-91/226/EWG
-
-92/6/EWG
-
-92/21/EWG
-
-128
-
-Strassenverkehr
-
-Titel und Publikationsdaten der Grundrichtlinie
-sowie Änderungsrichtlinien mit Publikationsdaten
-
-ECE-Regl. Nr.
-
 89/491/EWG (ABl Nr. L 238 vom 15.8.1989, S. 43)
 97/21/EG
 (ABl Nr. L 125 vom 16.5.1997, S. 31)
 1999/99/EG (ABl Nr. L 334 vom 28.12.1999, S. 32)
-Richtlinie Nr. 87/404 des Rates vom 25. Juni 1987 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für einfache Druckbehälter;
+87/404/EWG Richtlinie Nr. 87/404 des Rates vom 25. Juni 1987 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für einfache Druckbehälter;
 ABl Nr. L 220 vom 8.8.1987, S. 48, berichtigt durch Abl
 Nr. L 31 vom 2.2.1990, S.46, geändert durch die Richtlinien:
 88/665/EWG (ABl Nr. L 382 vom 31.12.1988, S. 42)
 90/488/EWG (ABl Nr. L 270 vom 2.10.1990, S. 25)
 93/68/EWG (ABl Nr. L 220 vom 30.8.1993, S. 1)
-Richtlinie Nr. 88/77 des Rates vom 3. Dezember 1987 zur
+88/77/EWG Richtlinie Nr. 88/77 des Rates vom 3. Dezember 1987 zur
 ECE-R 49
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 Massnahmen gegen die Emission gasförmiger Schadstoffe
@@ -8383,31 +8335,13 @@ ABl Nr. L 36 vom 9.2.1988, S. 33, geändert durch die Richtlinien:
 96/1/EG
 (ABl Nr. L 40 vom 17.2.1996, S. 1)
 1999/96/EG (ABl Nr. L 44 vom 6.2.2000, S. 1)
-Richtlinie Nr. 89/297 des Rates vom 13. April 1989 zur An- ECE-R 73
+89/297/EWG Richtlinie Nr. 89/297 des Rates vom 13. April 1989 zur An- ECE-R 73
 gleichung der Rechtsvorschriften der Mitgliedstaaten über
 seitliche Schutzvorrichtungen (Seitenschutz) bestimmter
 Kraftfahrzeuge und Kraftfahrzeuganhänger;
 ABl Nr. L 124 vom 5.5.1989, S. 1
-Richtlinie Nr. 89/336 des Rates vom 3. Mai 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
-elektromagnetische Verträglichkeit;
-ABl Nr. L 139 vom 23.5.1989, S. 19, geändert durch die
-Richtlinien:
-92/31/EWG (ABl Nr. L 126 vom 12.5.1992, S. 11)
-93/68/EWG (ABl Nr. L 220 vom 30.8.1993, S. 1)
-Richtlinie Nr. 89/459 des Rates vom 18. Juli 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
-Profiltiefe der Reifen an bestimmten Klassen von Kraftfahrzeugen und Kraftfahrzeuganhängern;
-ABl Nr. L 226 vom 3.8.1989, S. 4
-Richtlinie Nr. 91/226 des Rates vom 27. März 1991 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Spritzschutzsysteme an bestimmten Klassen von Kraftfahrzeugen und Kraftfahrzeuganhängern;
-ABl Nr. L 103 vom 23.4.1991, S. 5
-Richtlinie Nr. 92/6 des Rates vom 10. Februar 1992 über
-Einbau und Benutzung von Geschwindigkeitsbegrenzern für
-bestimmte Kraftfahrzeugklassen in der Gemeinschaft;
-ABl Nr. L 57 vom 2.3.1992, S. 27 berichtigt in ABl Nr. L 244
-vom 30.9.1993, S.34
-Richtlinie Nr. 92/21 des Rates vom 31. März 1992 über Massen und Abmessungen von Kraftfahrzeugen der
-Klasse M1;
-ABl Nr. L 129 vom 14.5.1992, S. 1, geändert durch die
+
+128
 
 Technische Anforderungen an Strassenfahrzeuge
 
@@ -8420,9 +8354,29 @@ sowie Änderungsrichtlinien mit Publikationsdaten
 
 ECE-Regl. Nr.
 
+89/336/EWG Richtlinie Nr. 89/336 des Rates vom 3. Mai 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
+elektromagnetische Verträglichkeit;
+ABl Nr. L 139 vom 23.5.1989, S. 19, geändert durch die
+Richtlinien:
+92/31/EWG (ABl Nr. L 126 vom 12.5.1992, S. 11)
+93/68/EWG (ABl Nr. L 220 vom 30.8.1993, S. 1)
+89/459/EWG Richtlinie Nr. 89/459 des Rates vom 18. Juli 1989 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
+Profiltiefe der Reifen an bestimmten Klassen von Kraftfahrzeugen und Kraftfahrzeuganhängern;
+ABl Nr. L 226 vom 3.8.1989, S. 4
+91/226/EWG Richtlinie Nr. 91/226 des Rates vom 27. März 1991 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
+Spritzschutzsysteme an bestimmten Klassen von Kraftfahrzeugen und Kraftfahrzeuganhängern;
+ABl Nr. L 103 vom 23.4.1991, S. 5
+92/6/EWG
+Richtlinie Nr. 92/6 des Rates vom 10. Februar 1992 über
+Einbau und Benutzung von Geschwindigkeitsbegrenzern für
+bestimmte Kraftfahrzeugklassen in der Gemeinschaft;
+ABl Nr. L 57 vom 2.3.1992, S. 27 berichtigt in ABl Nr. L 244
+vom 30.9.1993, S.34
+92/21/EWG Richtlinie Nr. 92/21 des Rates vom 31. März 1992 über Massen und Abmessungen von Kraftfahrzeugen der
+Klasse M1;
+ABl Nr. L 129 vom 14.5.1992, S. 1, geändert durch die
 Richtlinie:
 95/48/EG
-
 (ABl Nr. L 233 vom 30.9.1995, S. 73)
 berichtigt in
 (ABl Nr. L 252 vom 20.10.1995, S. 27) und
@@ -8446,40 +8400,6 @@ ABl Nr. L 129 vom 14.5.1992, S. 154
 ECE-R 61
 über die vorstehenden Aussenkanten vor der Führerhausrückwand von Kraftfahrzeugen der Klasse N;
 ABl Nr. L 409 vom 31.12.1992, S. 17
-94/20/EG
-Richtlinie Nr. 94/20 des Europäischen Parlaments und des
-ECE-R 55
-Rates vom 30. Mai 1994 über mechanische Verbindungseinrichtungen von Kraftfahrzeugen und Kraftfahrzeuganhängern
-sowie ihre Anbringung an diesen Fahrzeugen;
-ABl Nr. L 195 vom 29.7.1994, S. 1
-95/28/EG
-Richtlinie Nr. 95/28 des Europäischen Parlaments und des
-ECE - R 34
-Rates vom 24. Oktober 1995 über das Brennverhalten von
-Werkstoffen der Innenausstattung bestimmter Kraftfahrzeugklassen;
-ABl Nr. L 281 vom 23.11.1995, S. 1
-96/27/EG
-Richtlinie Nr. 96/27 des Europäischen Parlaments und des
-ECE-R 95
-Rates vom 20. Mai 1996 über den Schutz der Kraftfahrzeuginsassen beim Seitenaufprall und zur Änderung der Richtlinie
-70/156/EWG;
-ABl Nr. L 169 vom 8.7.1996, S. 1, berichtigt in Abl
-Nr. L 102 vom 19.4.1997, S. 46
-96/53/EG
-Richtlinie Nr. 96/53 des Rates vom 25. Juli 1996 zur Festlegung der höchstzulässigen Abmessungen für bestimmte
-Strassenfahrzeuge im innerstaatlichen und grenzüberschreitenden Verkehr in der Gemeinschaft sowie zur Festlegung der
-höchstzulässigen Gewichte im internationalen Verkehr;
-ABl Nr. L 235 vom 17.9.1996, S.59
-96/79/EG
-Richtlinie Nr. 96/79 des Europäischen Parlaments und des
-ECE-R 94
-Rates vom 16. Dezember 1996 über den Schutz der Kraftfahrzeuginsassen beim Frontalaufprall und zur Änderung der
-Richtlinie 70/156/EWG;
-ABl Nr. L 18 vom 21.1.1997, S. 71, berichtigt in
-ABl Nr. L 83 vom 25.3.1997, S. 23
-1999/98/EG (ABl Nr. L 9 vom 13.1.2000, S. 14)
-97/27/EG
-Richtlinie Nr. 97/27 des Europäischen Parlamentes und des
 
 129
 
@@ -8489,15 +8409,39 @@ Strassenverkehr
 
 EG-Grundrichtlinie
 
-98/91/EG
-
-2000/40/EG
-
-12
-
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
 
+94/20/EG
+
+Richtlinie Nr. 94/20 des Europäischen Parlaments und des
+ECE-R 55
+Rates vom 30. Mai 1994 über mechanische Verbindungseinrichtungen von Kraftfahrzeugen und Kraftfahrzeuganhängern
+sowie ihre Anbringung an diesen Fahrzeugen;
+ABl Nr. L 195 vom 29.7.1994, S. 1
+Richtlinie Nr. 95/28 des Europäischen Parlaments und des
+ECE-R 34
+Rates vom 24. Oktober 1995 über das Brennverhalten von
+Werkstoffen der Innenausstattung bestimmter Kraftfahrzeugklassen;
+ABl Nr. L 281 vom 23.11.1995, S. 1
+Richtlinie Nr. 96/27 des Europäischen Parlaments und des
+ECE-R 95
+Rates vom 20. Mai 1996 über den Schutz der Kraftfahrzeuginsassen beim Seitenaufprall und zur Änderung der Richtlinie
+70/156/EWG;
+ABl Nr. L 169 vom 8.7.1996, S. 1, berichtigt in Abl
+Nr. L 102 vom 19.4.1997, S. 46
+Richtlinie Nr. 96/53 des Rates vom 25. Juli 1996 zur Festlegung der höchstzulässigen Abmessungen für bestimmte
+Strassenfahrzeuge im innerstaatlichen und grenzüberschreitenden Verkehr in der Gemeinschaft sowie zur Festlegung der
+höchstzulässigen Gewichte im internationalen Verkehr;
+ABl Nr. L 235 vom 17.9.1996, S.59
+Richtlinie Nr. 96/79 des Europäischen Parlaments und des
+ECE-R 94
+Rates vom 16. Dezember 1996 über den Schutz der Kraftfahrzeuginsassen beim Frontalaufprall und zur Änderung der
+Richtlinie Nr. 70/156/EWG;
+ABl Nr. L 18 vom 21.1.1997, S. 7, berichtigt in
+ABl Nr. L 83 vom 25.3.1997, S. 23
+1999/98/EG (ABl Nr. L 9 vom 13.1.2000, S. 14)
+Richtlinie Nr. 97/27 des Europäischen Parlamentes und des
 Rates vom 22. Juli 1997 über die Massen und Abmessungen
 bestimmter Klassen von Kraftfahrzeugen und Kraftfahrzeuganhängern und zur Änderung der Richtlinie 70/156/EWG;
 ABl Nr. L 233 vom 25.8.1997, S. 1
@@ -8505,12 +8449,33 @@ Richtlinie Nr. 98/91 des Rates vom 14. Dezember 1998 über
 die Kraftfahrzeuge und Kraftfahrzeuganhänger, die zur Beförderung gefährlicher Güter auf der Strasse bestimmt sind;
 ABl Nr. L 11 vom 16.1.1999, S. 25
 Richtlinie Nr. 2000/40 des Europäischen Parlaments und
+ECE-R 93
 des Rates vom 26. Juni 2000 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über den vorderen Unterfahrschutz von Kraftfahrzeugen;
 ABl Nr. L 203 vom 10.8.2000, S. 9
 
+95/28/EG
+
+96/27/EG
+
+96/53/EG
+
+96/79/EG
+
+97/27/EG
+
+98/91/EG
+
+2000/40/EG
+
+130
+
 ECE-Regl. Nr.
 
-ECE-R 93
+741.41
+
+Technische Anforderungen an Strassenfahrzeuge
+
+12
 
 EG-Recht betreffend das Kontrollgerät im Strassenverkehr
 
@@ -8554,20 +8519,7 @@ auf dem Gebiet des Strassenverkehrs vorgesehenen Einheitsformulars;
 ABl Nr. L 72 vom 25.3.1993, S. 30
 93/173/EWG Entscheidung Nr. 93/173 der Kommission vom 22. Februar 1993
 zur Festlegung des in Artikel 16 der Richtlinie 88/599 des Rates
-auf dem Gebiet des Strassenverkehrs vorgesehenen Berichtsmu-
-
-130
-
-741.41
-
-Technische Anforderungen an Strassenfahrzeuge
-
-EG-Grundrichtlinie
-
-Titel und Publikationsdaten der Grundrichtlinien, Verordnungen, Entscheidungen
-und der Änderungen mit Publikationsdaten
-
-sters;
+auf dem Gebiet des Strassenverkehrs vorgesehenen Berichtsmusters;
 ABl Nr. L 72 vom 25.3.1993, S. 33
 
 13
@@ -8578,6 +8530,8 @@ ECE-Regl. Nr.
 
 Titel der Reglemente mit Ergänzungen
 
+EG-Grundrichtlinie
+
 ECE-R 1
 
 ECE-Reglement Nr. 1 vom 8. August 1960 über einheitliche 76/761/EWG
@@ -8585,19 +8539,38 @@ Vorschriften für die Genehmigung von Motorfahrzeugscheinwerfern für asymmetris
 die mit Glühlampen der Kategorie R2 und/oder HS1 ausgerüstet sind;
 geändert durch:
 in Kraft seit:
-Änd. 011)
 18. 3.1986
-1)
-Änd. 01/Korr. 1
+Änd. 011)
+Änd. 01/Korr. 11)
 18. 3.1988
-1)
-Änd. 01/Erg. 1
+Änd. 01/Erg. 11)
 14. 5.1990
-1)
-Änd. 01/Erg. 2
+Änd. 01/Erg. 21)
 27.10.1992
-1)
-Änd. 01/Erg. 3
+
+131
+
+741.41
+
+ECE-Regl. Nr.
+
+ECE-R 2
+
+ECE-R 3
+
+ECE-R 4
+
+ECE-R 5
+
+132
+
+Strassenverkehr
+
+Titel der Reglemente mit Ergänzungen
+
+EG-Grundrichtlinie
+
+Änd. 01/Erg. 31)
 2.12.1992
 Änd. 01/Erg. 4
 14. 2.1994
@@ -8635,16 +8608,20 @@ in Kraft seit:
 Änd. 011)
 20. 3.1982
 )
+1)
 1. 7.1985
-Änd. 021)
+Änd. 02
+1)
+Änd. 02/Erg. 1
 4. 5.1991
-Änd. 02/Erg. 11)
+1)
 15. 2.1994
-Änd. 02/Erg. 21)
+Änd. 02/Erg. 2
+1)
 15. 2.1996
-Änd. 02/Erg. 31)
-18. 1.1998
+Änd. 02/Erg. 3
 Änd. 02/Erg. 4
+18. 1.1998
 5. 6.1998
 Änd. 02/Erg. 5
 1) Rev. 2 v. 22.10.1996
@@ -8653,54 +8630,29 @@ Vorschriften für die Genehmigung der Beleuchtungseinrichtungen für das hintere
 (ausgenommen Motorräder) und ihren Anhängern;
 geändert durch:
 in Kraft seit:
-
-ECE-R 2
-
-ECE-R 3
-
-ECE-R 4
-
-EG-Grundrichtlinie
-
-131
-
-741.41
-
-ECE-Regl. Nr.
-
-ECE-R 5
-
-ECE-R 6
-
-ECE-R 7
-
-132
-
-Strassenverkehr
-
-Titel der Reglemente mit Ergänzungen
-
-EG-Grundrichtlinie
-
 Änd. 00/Erg. 11)
 6. 5.1974
-Änd. 00/Erg. 21)
+1)
+Änd. 00/Erg. 2
 28. 2.1989
 )
-Änd. 00/Korr. 11
+1
+Änd. 00/Korr. 1
 7. 8.1989
 Änd. 00/Erg. 31)
 5. 5.1991
-Änd. 00/Erg. 41)
+1)
+Änd. 00/Erg. 4
 30. 8.1992
-Änd. 00/Erg. 51)
+1)
+Änd. 00/Erg. 5
 11. 2.1996
 Änd. 00/Erg. 61)
 15. 1.1997
 Änd. 00/Erg. 7
 18. 1.1998
-13. 1.2000
 Änd. 00/Erg. 8
+13. 1.2000
 1) Rev. 1 v. 7.5.1997
 ECE-Reglement Nr. 5 vom 30. September 1967 über einheit- 76/761/EWG
 liche Vorschriften für die Genehmigung der Motorfahrzeug«Sealed-Beam»-Scheinwerfer (SB-Scheinwerfer) für europäisches asymmetrisches Abblendlicht oder Fernlicht oder für
@@ -8709,10 +8661,29 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 29. 8.1982
-Änd. 021)
+1)
+Änd. 02
 6. 3.1988
-Änd. 02/Erg. 11)
+1)
+Änd. 02/Erg. 1
 28. 2.1990
+
+Technische Anforderungen an Strassenfahrzeuge
+
+ECE-Regl. Nr.
+
+ECE-R 6
+
+ECE-R 7
+
+ECE-R 8
+
+Titel der Reglemente mit Ergänzungen
+
+741.41
+
+EG-Grundrichtlinie
+
 Änd. 02/Erg. 21)
 27.10.1992
 Rev. 3/Korr. 1
@@ -8732,23 +8703,17 @@ in Kraft seit:
 1)
 Korr. 1
 24. 7.1987
-1)
-Änd. 01/Erg. 1
+Änd. 01/Erg. 11)
 25. 3.1989
-1)
-Änd. 01/Erg. 2
+Änd. 01/Erg. 21)
 28. 2.1990
-1)
-Korr.
+Korr. 1)
 10. 4.1990
-1)
-Änd. 01/Erg. 3
+Änd. 01/Erg. 31)
 5. 5.1991
-1)
-Korr. 2
+Korr. 21)
 1. 7.1992
-1)
-Änd. 01/Erg. 4
+Änd. 01/Erg. 41)
 2.12.1992
 Änd. 01/Erg. 51)
 13. 1.1993
@@ -8769,11 +8734,11 @@ in Kraft seit:
 Änd. 011)
 15. 8.1985
 1)
-2. 7.1987
 Änd. 01/Erg. 1
+2. 7.1987
 1)
-7.11.1988
 Korr. 1
+7.11.1988
 1)
 Änd. 01/Erg. 2
 24. 7.1989
@@ -8789,25 +8754,6 @@ Korr. 31)
 4. 9.1992
 Änd. 02/Erg. 2
 26. 1.1994
-
-Technische Anforderungen an Strassenfahrzeuge
-
-ECE-Regl. Nr.
-
-ECE-R 8
-
-ECE-R 10
-
-ECE-R 11
-
-ECE-R 12
-
-Titel der Reglemente mit Ergänzungen
-
-741.41
-
-EG-Grundrichtlinie
-
 Änd. 02/Erg. 2/Korr. 1
 10. 3.1995
 Änd. 02/Erg. 3
@@ -8825,34 +8771,61 @@ in Kraft seit:
 25. 1.1971
 Änd. 02
 6. 5.1974
-Änd. 031)
+1)
+Änd. 03
 12. 3.1978
+1)
+Änd. 04
 6. 7.1986
-Änd. 041)
-24. 7.1989
 Änd. 04/Erg. 11)
+24. 7.1989
+1)
+Änd. 04/Erg. 2
 28.11.1990
-Änd. 04/Erg. 21)
-27.10.1992
 Änd. 04/Erg. 31)
+27.10.1992
+1)
+Änd. 04/Erg. 4
 13. 1.1993
-Änd. 04/Erg. 41)
-9. 2.1994
 Änd. 04/Erg. 5
-1. 7.1994
+9. 2.1994
+
+133
+
+741.41
+
+ECE-Regl. Nr.
+
+ECE-R 10
+
+ECE-R 11
+
+ECE-R 12
+
+ECE-R 13
+
+134
+
+Strassenverkehr
+
+Titel der Reglemente mit Ergänzungen
+
+EG-Grundrichtlinie
+
 Änd. 04/Erg. 4/Korr. 1
-10. 3.1995
+1. 7.1994
 Rev. 3/Korr. 1
-15. 1.1997
+10. 3.1995
 Änd. 04/Erg. 6
-3. 9.1997
+15. 1.1997
 Änd. 04/Erg. 7
-25.12.1998
+3. 9.1997
 Änd. 04/Erg. 8
-14. 5.1998
+25.12.1998
 Änd. 04/Erg. 9
-2. 4.1999
+14. 5.1998
 Änd. 04/Erg. 10
+2. 4.1999
 1) Rev. 3 v. 22.1.1993
 ECE-Reglement Nr. 10 vom 1. April 1969 über einheitliche 72/245/EWG
 Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich der Funkentstörung;
@@ -8860,8 +8833,7 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 19. 3.1978
-1)
-Änd. 02
+Änd. 021)
 3. 9.1997
 Änd. 02/Korr. 1
 11. 3.1999
@@ -8902,31 +8874,10 @@ Korr. 2
 2
 Änd. 03
 24. 8.1993
-
-133
-
-741.41
-
-ECE-Regl. Nr.
-
-ECE-R 13
-
-ECE-R13-H
-
-ECE-R 14
-
-134
-
-Strassenverkehr
-
-Titel der Reglemente mit Ergänzungen
-
-EG-Grundrichtlinie
-
 Änd. 03/Erg. 1
 12.12.1996
-25.12.1997
 Änd. 03/Erg. 2
+25.12.1997
 Änd. 03/Erg. 2/Korr. 1
 23. 6.1997
 Änd. 03/Erg. 3
@@ -8940,78 +8891,102 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 29. 8.1973
-Änd. 021)
+1)
 11. 7.1974
-Änd. 031)
+Änd. 02
+1)
 4. 1.1979
-Änd. 041)
+Änd. 03
+1)
+Änd. 04
 11. 8.1981
-Änd. 051)
+1)
+Änd. 05
 26.11.1984
 Änd. 05/Erg. 11)
 1. 4.1987
-Änd. 05/Erg. 21)
+1)
+Änd. 05/Erg. 2
 5.10.1987
-Änd. 05/Erg. 31)
+1)
+Änd. 05/Erg. 3
 29. 7.1988
 Änd. 061)
 22.11.1990
+
+Technische Anforderungen an Strassenfahrzeuge
+
+ECE-Regl. Nr.
+
+Titel der Reglemente mit Ergänzungen
+
 Änd. 06/Erg. 11)
-15.11.1992
 Änd. 06/Erg. 21)
-24. 8.1993
 Änd. 071)
-18. 9.1994
-26. 3.1995
 Änd. 081)
 Änd. 08/Erg. 1
-28. 8.1996
 Änd. 09
-28. 8.1996
 Änd. 09/Erg. 1
-15. 1.1997
 Änd. 09/Erg. 2
-22. 2.1997
 Änd. 09/Korr.1
-12. 3.1997
 Änd. 09/Erg.2/Korr. 1
-12. 3.1997
 Änd. 09/Erg. 2/Korr. 2
-11.11.1998
 Änd. 09/Korr. 2
-23. 6.1997
 Rev. 3/Korr. 1
-23. 6.1997
 Änd. 09/Erg. 3
-27. 4.1998
 Änd. 09/Erg. 4
-4. 2.1999
 1) Rev. 3 v. 3.10.1996
+ECE-R13-H
+
+ECE-R 14
+
+ECE-R 16
+
+741.41
+
+EG-Grundrichtlinie
+
+15.11.1992
+24. 8.1993
+18. 9.1994
+26. 3.1995
+28. 8.1996
+28. 8.1996
+15. 1.1997
+22. 2.1997
+12. 3.1997
+12. 3.1997
+11.11.1998
+23. 6.1997
+23. 6.1997
+27. 4.1998
+4. 2.1999
+
 ECE-Reglement Nr. 13-H vom 11. Mai 1998 über einheitliche Vorschriften für die Genehmigung der Personenwagen
 hinsichtlich der Bremsen
 Geändert durch:
 in Kraft seit:
 Änd. 00/Korr. 1
 23. 6.1999
-ECE-Reglement Nr. 14 vom 1. April 1970 über einheitliche
+ECE-Reglement Nr. 14 vom 1. April 1970 über einheitliche 76/115/EWG
 Vorschriften für die Genehmigung der Motorfahrzeuge hinsichtlich der Verankerung der Sicherheitsgurte;
 geändert durch:
 in Kraft seit:
 Änd. 011)
 28. 4.1976
 1)
-10. 8.1979
 Korr. 3
+10. 8.1979
 )
 1
-22.11.1984
 Änd. 02
+22.11.1984
 1)
-29. 1.1992
 Änd. 03
+29. 1.1992
 1)
-11. 9.1992
 Änd. 03/Korr. 1
+11. 9.1992
 1)
 Änd. 02/Korr. 2
 11. 9.1992
@@ -9024,19 +8999,6 @@ Korr. 3
 Änd. 05
 4. 2.1999
 1) Rev. 2 v. 16.12.1992
-
-76/115/EWG
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
-ECE-Regl. Nr.
-
-Titel der Reglemente mit Ergänzungen
-
-ECE-R 16
-
 ECE-Reglement Nr. 16 vom 1. Dezember 1970 über einheit- 77/541/EWG
 liche Vorschriften für die Genehmigung der Sicherheitsgurte
 und Rückhaltesysteme für erwachsene Personen in Motorfahrzeugen;
@@ -9054,15 +9016,17 @@ Korr. 1
 Änd. 04
 22.12.1985
 1)
-Korr. 2
 8. 4.1988
-Änd. 04/Erg. 11)
+Korr. 2
 15. 6.1988
-Änd. 04/Erg. 21)
+Änd. 04/Erg. 11)
+1)
 26. 3.1989
+Änd. 04/Erg. 2
 Änd. 04/Erg. 31)
 20.11.1989
-Korr. 31)
+1)
+Korr. 3
 9.11.1990
 Änd. 04/Erg. 4
 4.10.1992
@@ -9072,6 +9036,29 @@ Rev. 3/Korr.1
 26. 8.1993
 Änd. 04/Erg. 6
 18.10.1995
+
+135
+
+741.41
+
+ECE-Regl. Nr.
+
+ECE-R 17
+
+ECE-R 18
+
+ECE-R 19
+
+ECE-R 20
+
+136
+
+Strassenverkehr
+
+Titel der Reglemente mit Ergänzungen
+
+EG-Grundrichtlinie
+
 Änd. 04/Erg. 7
 18. 1.1998
 Änd. 04/Erg. 8
@@ -9086,14 +9073,11 @@ geändert durch:
 in Kraft seit:
 Änd. 021)
 9. 3.1981
-1)
-Änd. 03
+Änd. 031)
 1. 5.1986
-1)
-Korr. 1
+Korr. 11)
 14.12.1987
-2)
-Änd. 04
+Änd. 042)
 28. 1.1990
 Rev. 3/Korr. 1
 11. 9.1992
@@ -9120,59 +9104,32 @@ in Kraft seit:
 Änd. 011)
 24.11.1980
 1)
-2. 5.1986
 Korr. 1
+2. 5.1986
 1)
-3. 9.1997
 Änd. 02
+3. 9.1997
 1) Rev. 2 v. 10.12.1997
 ECE-Reglement Nr. 19 vom 1. März 1971 über einheitliche 76/762/EWG
 Vorschriften für die Genehmigung der Nebelscheinwerfer für
 Motorfahrzeuge;
 geändert durch:
 in Kraft seit:
-
-ECE-R 17
-
-ECE-R 18
-
-ECE-R 19
-
-EG-Grundrichtlinie
-
-135
-
-741.41
-
-ECE-Regl. Nr.
-
-ECE-R 20
-
-ECE-R 21
-
-ECE-R 23
-
-ECE-R 24
-
-136
-
-Strassenverkehr
-
-Titel der Reglemente mit Ergänzungen
-
-EG-Grundrichtlinie
-
 Änd. 01
 18.12.1974
-Änd. 021)
+1)
+Änd. 02
 8. 5.1988
-Änd. 02/Erg. 11)
+1)
+Änd. 02/Erg. 1
 28. 2.1989
-Änd. 02/Erg. 21)
+1)
+Änd. 02/Erg. 2
 28. 2.1990
 Änd. 02/Erg. 31)
 28.11.1990
-Änd. 02/Erg. 41)
+1)
+Änd. 02/Erg. 4
 27.10.1992
 Änd. 02/Erg. 5
 16. 6.1995
@@ -9194,24 +9151,41 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 15. 8.1976
+
+Technische Anforderungen an Strassenfahrzeuge
+
+ECE-Regl. Nr.
+
+ECE-R 21
+
+ECE-R 23
+
+ECE-R 24
+
+Titel der Reglemente mit Ergänzungen
+
+741.41
+
+EG-Grundrichtlinie
+
 Änd. 021)
 3. 7.1986
 Änd. 02/Erg. 11)
 28. 2.1990
 Änd. 02/Erg. 21)
 27.10.1992
-2.12.1992
 Änd. 02/Erg. 3
-5. 3.1994
+2.12.1992
 Änd. 02/Erg. 4
+5. 3.1994
 Änd. 02/Erg. 3/Korr. 1
 1. 7.1994
-27.11.1994
 Änd. 02/Erg. 5
-10. 3.1995
+27.11.1994
 Rev. 2/Korr. 1
-25.12.1997
+10. 3.1995
 Änd. 02/Erg. 6
+25.12.1997
 1) Rev. 2 v. 28.12.1992
 ECE-Reglement Nr. 21 vom 1. Dezember 1971 über einheit- 74/60/EWG
 liche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich ihrer Innenausstattung;
@@ -9219,14 +9193,12 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 8.10.1980
-1)
-Änd. 01/Erg.1
 26. 4.1986
-1)
-Rev. 1/Korr.1
+Änd. 01/Erg.11)
 2. 9.1986
-Änd. 1/Erg. 2
+Rev. 1/Korr.11)
 18. 1.1998
+Änd. 1/Erg. 2
 1) Rev. 2 v. 12.8.1993
 ECE-Reglement Nr. 23 vom 1. Dezember 1971 über einheit- 77/539/EWG
 liche Vorschriften für die Genehmigung der Rückfahrscheinwerfer für Motorfahrzeuge und ihre Anhänger;
@@ -9238,43 +9210,23 @@ in Kraft seit:
 28. 2.1989
 Änd. 00/Erg. 2
 1)
-5. 5.1991
 Änd. 00/Erg. 3
+5. 5.1991
 1)
 1. 7.1992
 Korr. 1
 1)
 24. 9.1992
 Änd. 00/Erg. 4
-11. 2.1996
 Änd. 00/Erg. 5
+11. 2.1996
 18. 1.1998
 Änd. 00/Erg. 6
 1) Rev. 2 v. 18.12.1992
 ECE-Reglement Nr. 24 vom 1. Dezember 1971 über einheit- 72/306/EWG
 liche Vorschriften für:
 I
-die Genehmigung der Motoren mit Kompressions-
-
-Technische Anforderungen an Strassenfahrzeuge
-
-ECE-Regl. Nr.
-
-ECE-R 25
-
-ECE-R 26
-
-ECE-R 27
-
-ECE-R 28
-
-Titel der Reglemente mit Ergänzungen
-
-741.41
-
-EG-Grundrichtlinie
-
-zündung (Dieselmotoren) hinsichtlich der Emission
+die Genehmigung der Motoren mit Kompressionszündung (Dieselmotoren) hinsichtlich der Emission
 sichtbarer luftverunreinigender Stoffe;
 II die Genehmigung der Motorfahrzeuge hinsichtlich
 des Einbaus eines Motors mit Kompressionszündung
@@ -9291,9 +9243,22 @@ in Kraft seit:
 1)
 Änd. 02/Erg. 1
 15. 2.1984
-20. 4.1986
 Rev. 2/Änd. 03
+20. 4.1986
 1) Rev. 1 v. 27.5.1980
+
+137
+
+741.41
+
+Strassenverkehr
+
+ECE-Regl. Nr.
+
+Titel der Reglemente mit Ergänzungen
+
+ECE-R 25
+
 ECE-Reglement Nr. 25 vom 1. März 1972 über einheitliche 78/932/EWG
 Vorschriften für die Genehmigung von in Fahrzeugsitzen einbezogenen und von nicht einbezogenen Kopfstützen;
 geändert durch:
@@ -9304,7 +9269,8 @@ in Kraft seit:
 26. 4.1986
 Änd. 02/Erg. 1
 3. 5.1987
-Änd. 031)
+1)
+Änd. 03
 20.11.1989
 Rev. 1/Korr. 1
 11. 9.1992
@@ -9334,41 +9300,22 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 11. 9.1973
+1)
+Änd. 02
 1. 7.1977
-Änd. 021)
+1)
+Änd. 03
 3. 3.1985
-Änd. 031)
+1)
+Änd. 03/Korr. 1
 11. 9.1992
-Änd. 03/Korr. 11)
-Änd. 03/Erg. 11)
+1)
+Änd. 03/Erg. 1
 18. 1.1998
 1)Rev. 1 v. 18.01.1998
 ECE-Reglement Nr. 28 vom 15. Januar 1973 über ein70/388/EWG
 heitliche Vorschriften für die Genehmigung der akustischen
 Warnvorrichtungen und der Motorfahrzeuge hinsichtlich
-
-137
-
-741.41
-
-ECE-Regl. Nr.
-
-ECE-R 29
-
-ECE-R 30
-
-ECE-R 31
-
-ECE-R 32
-
-138
-
-Strassenverkehr
-
-Titel der Reglemente mit Ergänzungen
-
-EG-Grundrichtlinie
-
 ihrer akustischen Warnsignale;
 geändert durch:
 in Kraft seit:
@@ -9397,21 +9344,50 @@ Rev. 1/Korr.2
 27. 2.1999
 ECE-Reglement Nr. 30 vom 1. April 1974 über einheitliche 92/23/EWG
 Vorschriften für die Genehmigung der Luftreifen für Motorfahrzeuge und ihre Anhänger;
+
+ECE-R 26
+
+ECE-R 27
+
+ECE-R 28
+
+ECE-R 29
+
+ECE-R 30
+
+138
+
+EG-Grundrichtlinie
+
+Technische Anforderungen an Strassenfahrzeuge
+
+ECE-Regl. Nr.
+
+ECE-R 31
+
+ECE-R 32
+
+ECE-R 33
+
+ECE-R 34
+
+Titel der Reglemente mit Ergänzungen
+
+741.41
+
+EG-Grundrichtlinie
+
 geändert durch:
 in Kraft seit:
 Änd. 011)
 25. 9.1977
-1)
-Änd. 02
+Änd. 021)
 15. 3.1981
-1)
+Änd. 02/Erg. 11)
 5.10.1987
-Änd. 02/Erg. 1
-1)
-Änd. 02/Erg. 2
+Änd. 02/Erg. 21)
 22.11.1990
-1)
-Änd. 02/Erg. 3
+Änd. 02/Erg. 31)
 24. 9.1992
 Änd. 02/Erg. 3/Korr.11)
 23. 8.1993
@@ -9438,11 +9414,9 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 7. 2.1983
-1)
-Änd. 02
 30. 3.1988
-1)
-Änd. 02/Erg. 1
+Änd. 021)
+Änd. 02/Erg. 11)
 28. 2.1990
 Änd. 02/Erg. 21)
 27.10.1992
@@ -9466,27 +9440,6 @@ Korr. 2
 1)
 Rev. 1
 11. 9.1992
-
-Technische Anforderungen an Strassenfahrzeuge
-
-ECE-Regl. Nr.
-
-ECE-R 33
-
-ECE-R 34
-
-ECE-R 35
-
-ECE-R 36
-
-ECE-R 37
-
-Titel der Reglemente mit Ergänzungen
-
-741.41
-
-EG-Grundrichtlinie
-
 1) Rev. 1 v. 12.10.1993
 ECE-Reglement Nr. 33 vom 1. Juli 1975 über einheitliche
 Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich
@@ -9516,6 +9469,19 @@ geändert durch:
 in Kraft seit:
 Änd. 01
 18. 1.1979
+
+139
+
+741.41
+
+Strassenverkehr
+
+ECE-Regl. Nr.
+
+Titel der Reglemente mit Ergänzungen
+
+ECE-R 35
+
 ECE-Reglement Nr. 35 vom 10. November 1975 über einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge hinsichtlich der Anordnung der Pedale;
 geändert durch:
 in Kraft seit:
@@ -9528,18 +9494,20 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 8. 2.1982
-Änd. 021)
+1)
 7. 9.1986
-Änd. 031)
+Änd. 02
+1)
+Änd. 03
 14.12.1992
-10. 3.1995
 Rev. 1/Korr. 1
+10. 3.1995
 Änd. 03/Erg. 1
 4. 5.1998
-12.11.1998
 Änd. 03/Erg. 1/Korr. 1
-6. 8.1998
+12.11.1998
 Änd. 03/Erg.2
+6. 8.1998
 Rev. 1/Korr. 3
 10. 3.1999
 Änd. 03/Erg. 3
@@ -9553,38 +9521,82 @@ geändert durch:
 in Kraft seit:
 Änd. 01
 20.10.1981
-Änd. 021)
+1)
+Änd. 02
 27.10.1983
-Änd. 031)
+1)
 1. 6.1984
-Korr. 21)
+Änd. 03
+1)
 7. 4.1986
-Änd. 03/Erg. 11)
+Korr. 2
+1)
 23.10.1986
-Änd. 03/Erg. 21)
+Änd. 03/Erg. 1
+1)
 27.10.1987
-Änd. 03/Erg. 31)
+Änd. 03/Erg. 2
 30. 3.1988
-Änd. 03/Erg. 41)
+Änd. 03/Erg. 31)
+1)
 23. 7.1989
-Änd. 03/Erg. 51)
+Änd. 03/Erg. 4
+1)
 3. 8.1989
-Änd. 03/Erg. 61)
+Änd. 03/Erg. 5
+1)
 29.11.1990
-Änd. 03/Erg. 71)
+Änd. 03/Erg. 6
+1)
 5. 5.1991
-Änd. 03/Erg. 81)
+Änd. 03/Erg. 7
 6. 9.1992
-Änd. 03/Erg. 91)
+Änd. 03/Erg. 81)
+1)
 16.12.1992
+Änd. 03/Erg. 9
+23. 8.1993
+Korr. 1/Erg. 9
+5. 3.1995
+Änd. 03/Erg. 10
+11. 3.1998
+Änd. 03/Erg. 10/Korr. 1
+16. 6.1995
+Änd. 03/Erg. 11
+11. 3.1998
+Änd. 03/Erg. 11/Korr. 1
+11. 2.1996
+Änd. 03/Erg. 12
+23. 1.1997
+Änd. 03/Erg. 13
+3. 9.1997
+Änd. 03/Erg. 14
+14. 5.1998
+Änd. 03/Erg. 15
+17. 5.1999
+Änd. 03/Erg. 16
+17.11.1999
+Änd. 03/Erg. 17
+13. 1.2000
+Änd. 03/Erg. 18
+1) Rev. 2 v. 30.12.1992
+ECE-Reglement Nr. 38 vom 1. August 1978 über einheitliche 77/538/EWG
+Vorschriften für die Genehmigung von Nebelschlussleuchten
+für Motorfahrzeuge und ihre Anhänger;
 
-139
+ECE-R 36
 
-741.41
-
-ECE-Regl. Nr.
+ECE-R 37
 
 ECE-R 38
+
+140
+
+EG-Grundrichtlinie
+
+Technische Anforderungen an Strassenfahrzeuge
+
+ECE-Regl. Nr.
 
 ECE-R 39
 
@@ -9594,42 +9606,14 @@ ECE-R 43
 
 ECE-R 44
 
-140
-
-Strassenverkehr
+ECE-R 45
 
 Titel der Reglemente mit Ergänzungen
 
+741.41
+
 EG-Grundrichtlinie
 
-Korr. 1/Erg. 9
-23. 8.1993
-Änd. 03/Erg. 10
-5. 3.1995
-Änd. 03/Erg. 10/Korr. 1
-11. 3.1998
-Änd. 03/Erg. 11
-16. 6.1995
-Änd. 03/Erg. 11/Korr. 1
-11. 3.1998
-Änd. 03/Erg. 12
-11. 2.1996
-Änd. 03/Erg. 13
-23. 1.1997
-Änd. 03/Erg. 14
-3. 9.1997
-Änd. 03/Erg. 15
-14. 5.1998
-Änd. 03/Erg. 16
-17. 5.1999
-Änd. 03/Erg. 17
-17.11.1999
-Änd. 03/Erg. 18
-13. 1.2000
-1) Rev. 2 v. 30.12.1992
-ECE-Reglement Nr. 38 vom 1. August 1978 über einheitliche 77/538/EWG
-Vorschriften für die Genehmigung von Nebelschlussleuchten
-für Motorfahrzeuge und ihre Anhänger;
 geändert durch:
 in Kraft seit:
 Änd. 00/Erg. 1
@@ -9673,8 +9657,8 @@ in Kraft seit:
 31. 3.1987
 Änd. 00/Erg. 4
 13. 1.2000
-Änd. 00/Erg. 5
 6. 7.2000
+Änd. 00/Erg. 5
 1) Rev. 1 v. 24.2.1988
 ECE-Reglement Nr. 44 vom 1. Februar 1981 über einheitliche Vorschriften für die Genehmigung von Rückhaltesystemen für Kinder in Motorfahrzeugen;
 geändert durch:
@@ -9689,46 +9673,56 @@ in Kraft seit:
 8.11.1987
 Änd. 02/Erg. 2
 28. 2.1989
-
-Technische Anforderungen an Strassenfahrzeuge
-
-ECE-Regl. Nr.
-
-ECE-R 45
-
-ECE-R 46
-
-ECE-R 48
-
-Titel der Reglemente mit Ergänzungen
-
-741.41
-
-EG-Grundrichtlinie
-
 Änd. 02/Erg. 3
 29.11.1990
 Korr. 1
 11. 9.1992
 Änd. 02/Korr. 1
 11. 9.1992
-Änd. 02/Erg. 41)
+1)
+Änd. 02/Erg. 4
 26. 1.1994
-Änd. 031)
+1)
 12. 9.1995
-Änd. 03/Korr. 11)
+Änd. 03
+1)
 10. 3.1995
-Änd. 03/Korr. 21)
+Änd. 03/Korr. 1
+1)
 12. 3.1997
-Änd. 03/Erg. 11)
+Änd. 03/Korr. 2
+1)
 18. 1.1998
-Änd. 03/Korr. 31)
+Änd. 03/Erg. 1
+1)
 5.11.1997
-Änd. 03/Erg. 2
+Änd. 03/Korr. 3
 18.11.1999
+Änd. 03/Erg. 2
 1)Rev. 1 v. 5.6.1998
 ECE-Reglement Nr. 45 vom 1. Juli 1981 über einheitliche
 Vorschriften für die Genehmigung von ScheinwerferReinigungsanlagen und der Motorfahrzeuge mit Scheinwerfer-Reinigungsanlagen;
+
+141
+
+741.41
+
+ECE-Regl. Nr.
+
+ECE-R 46
+
+ECE-R 48
+
+ECE-R 49
+
+142
+
+Strassenverkehr
+
+Titel der Reglemente mit Ergänzungen
+
+EG-Grundrichtlinie
+
 geändert durch:
 in Kraft seit:
 Korr. 1
@@ -9737,8 +9731,8 @@ Korr. 1
 9. 2.1988
 Änd. 01/Erg. 1
 30.12.1990
-Änd. 01/Erg. 2
 5. 5.1991
+Änd. 01/Erg. 2
 Erg. 1/Korr.
 20. 6.1991
 Änd. 01/Korr. 1
@@ -9806,31 +9800,7 @@ Rev. 1/Korr. 1
 18.11.1999
 Änd. 02/Erg. 2
 6. 7.2000
-
-141
-
-741.41
-
-ECE-Regl. Nr.
-
-Strassenverkehr
-
-Titel der Reglemente mit Ergänzungen
-
-EG-Grundrichtlinie
-
 1) Rev. 1 v. 22.3.1994
-
-ECE-R 49
-
-ECE-R 51
-
-ECE-R 52
-
-ECE-R 54
-
-142
-
 ECE-Reglement Nr. 49 vom 15. April 1982 über einheitliche 88/77/EWG
 Vorschriften für die Genehmigung von Dieselmotoren und
 der mit einem Dieselmotor ausgerüsteten Fahrzeuge hinsichtlich der Emissionen von Schadstoffen aus dem Motor;
@@ -9842,8 +9812,8 @@ Korr. 1
 Änd. 01
 14. 5.1990
 1)
-Änd. 02
 30.12.1992
+Änd. 02
 Änd. 02 Korr. 11)
 11. 9.1992
 Änd. 02 Korr. 2
@@ -9856,10 +9826,27 @@ Korr. 1
 23. 6.1997
 Änd. 02/Erg. 1/Korr. 2
 12.11.1998
+
+Technische Anforderungen an Strassenfahrzeuge
+
+ECE-Regl. Nr.
+
+ECE-R 51
+
+ECE-R 52
+
+ECE-R 54
+
+ECE-R 55
+
+ECE-R 58
+
+Titel der Reglemente mit Ergänzungen
+
 Änd. 02/Erg. 2/Korr. 1
 12.11.1998
 1) Rev. 2 v. 12.10.1993
-ECE-Reglement Nr. 51 vom 15. Juli 1982 über einheitliche 70/157/EWG
+ECE-Reglement Nr. 51 vom 15. Juli 1982 über einheitliche
 Vorschriften für die Genehmigung von Motorfahrzeugen mit
 mindestens vier Rädern hinsichtlich ihrer Geräuschentwicklung;
 geändert durch:
@@ -9875,12 +9862,10 @@ Korr. 1
 1)
 Änd. 01/Erg. 1
 12. 9.1991
-1)
-Änd. 02
 18. 4.1995
-1)
+Änd. 021)
+Änd. 02/Erg. 11)
 5. 5.1996
-Änd. 02/Erg. 1
 Änd. 02/Korr. 1
 15.11.1996
 Änd. 02/Korr. 2
@@ -9896,10 +9881,10 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 12. 9.1995
-Änd. 01/Erg. 1
 3. 1.1998
+Änd. 01/Erg. 1
 1) Rev. 1 v. 12.9.1995
-ECE-Reglement Nr. 54 vom 1. März 1983 über einheitliche 92/23/EWG
+ECE-Reglement Nr. 54 vom 1. März 1983 über einheitliche
 Vorschriften für die Genehmigung der Luftreifen für Nutzfahrzeuge und ihre Anhänger;
 geändert durch:
 in Kraft seit:
@@ -9931,14 +9916,50 @@ Korr. 2
 1)
 Änd. 00/Erg. 8
 26.12.1996
+1)
+Änd. 00/Erg. 9
+22. 2.1997
+Rev. 1/Korr. 1
+23. 6.1997
+Änd. 00/Erg. 10
+24. 5.1998
+Änd. 00/Erg. 11
+7. 2.1999
+1) Rev. 1 v. 21. 3.1997
+ECE-Reglement Nr. 55 vom 1. März 1983 über einheitliche
+Vorschriften für die Genehmigung der Verbindungseinrichtungen von Fahrzeugkombinationen;
+geändert durch:
+in Kraft seit:
+Änd. 00/Erg. 1
+12.12.1993
+ECE-Reglement Nr. 58 vom 1. Juli 1983 über einheitliche
+Vorschriften für die Genehmigung von:
+I
+Einrichtungen für den hinteren Unterfahrschutz;
 
-Technische Anforderungen an Strassenfahrzeuge
+741.41
+
+EG-Grundrichtlinie
+
+70/157/EWG
+
+92/23/EWG
+
+94/20/EG
+
+70/221/EWG
+
+143
+
+741.41
 
 ECE-Regl. Nr.
 
-ECE-R 55
+Strassenverkehr
 
-ECE-R 58
+Titel der Reglemente mit Ergänzungen
+
+II
 
 ECE-R 59
 
@@ -9951,33 +9972,15 @@ ECE-R 66
 
 ECE-R 67
 
-Titel der Reglemente mit Ergänzungen
+ECE-R 69
 
-741.41
+ECE-R 70
+
+144
 
 EG-Grundrichtlinie
 
-Änd. 00/Erg. 91)
-22. 2.1997
-Rev. 1/Korr. 1
-23. 6.1997
-Änd. 00/Erg. 10
-24. 5.1998
-Änd. 00/Erg. 11
-7. 2.1999
-1) Rev. 1 v. 21. 3.1997
-ECE-Reglement Nr. 55 vom 1. März 1983 über einheitliche 94/20/EG
-Vorschriften für die Genehmigung der Verbindungseinrichtungen von Fahrzeugkombinationen;
-geändert durch:
-in Kraft seit:
-Änd. 00/Erg. 1
-12.12.1993
-70/221/EWG
-ECE-Reglement Nr. 58 vom 1. Juli 1983 über einheitliche
-Vorschriften für die Genehmigung von:
-I
-Einrichtungen für den hinteren Unterfahrschutz;
-II Fahrzeugen hinsichtlich der Anbringung von Einrichtungen eines genehmigten Typs für den hinteren
+Fahrzeugen hinsichtlich der Anbringung von Einrichtungen eines genehmigten Typs für den hinteren
 Unterfahrschutz;
 III Fahrzeugen hinsichtlich ihres hinteren Unterfahrschutzes;
 geändert durch:
@@ -10025,19 +10028,6 @@ in Kraft seit:
 10.11.1999
 Änd. 01
 13.11.1999
-
-143
-
-741.41
-
-Strassenverkehr
-
-ECE-Regl. Nr.
-
-Titel der Reglemente mit Ergänzungen
-
-ECE-R 69
-
 ECE-Reglement Nr. 69 vom 15. Mai 1987 über einheitliche
 Vorschriften für die Genehmigung von Tafeln zur hinteren
 Kennzeichnung bauartbedingt langsam fahrender Motorfahrzeuge und ihrer Anhänger;
@@ -10058,6 +10048,29 @@ in Kraft seit:
 27. 9.1997
 Änd. 01/Korr. 1
 12. 3.1997
+
+Technische Anforderungen an Strassenfahrzeuge
+
+ECE-Regl. Nr.
+
+ECE-R 73
+
+ECE-R 77
+
+ECE-R 79
+
+ECE-R 80
+
+ECE-R 83
+
+ECE-R 84
+
+Titel der Reglemente mit Ergänzungen
+
+741.41
+
+EG-Grundrichtlinie
+
 Änd. 01/Erg. 1
 3. 1.1998
 Änd. 01/Erg. 2
@@ -10071,14 +10084,16 @@ geändert durch:
 in Kraft seit:
 Änd. 00/Erg. 11)
 5. 5.1991
-Korr. 11)
+1)
+Korr. 1
 1. 7.1992
-Änd. 00/Erg. 21)
+1)
+Änd. 00/Erg. 2
 24. 9.1992
 Änd. 00/Erg. 3
 11. 2.1996
-27. 9.1997
 Änd. 00/Erg. 4
+27. 9.1997
 1) Erg. 1 v. 1.9.1992
 ECE-Reglement Nr. 79 vom 1. Dezember 1988 über einheit- 70/311/EWG
 liche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich ihrer Lenkanlage;
@@ -10086,16 +10101,17 @@ geändert durch:
 in Kraft seit:
 Änd. 00/Erg. 11)
 11. 2.1990
-Korr. 11)
+1)
+Korr. 1
 9.11.1990
-Änd. 00/Erg. 2
 5.12.1994
-Korr. 2
+Änd. 00/Erg. 2
 30. 6.1995
+Korr. 2
 Änd. 01
 14. 8.1995
-Änd. 01/Erg. 1
 7. 2.1999
+Änd. 01/Erg. 1
 1) Rev. 1 v. 5.2.1991
 ECE-Reglement Nr. 80 vom 23. Februar 1989 über einheitliche Vorschriften für die Genehmigung der Sitze von Gesellschaftswagen sowie dieser Fahrzeuge hinsichtlich der Widerstandsfähigkeit der Sitze und ihrer Verankerungen;
 geändert durch:
@@ -10110,61 +10126,22 @@ ECE-Reglement Nr. 83 vom 5. November 1989 über einheit- 70/220/EWG
 liche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich der Emission gasförmiger Schadstoffe aus dem Motor entsprechend den Treibstofferfordernissen des Motors;
 geändert durch:
 in Kraft seit:
-
-ECE-R 70
-
-ECE-R 73
-
-ECE-R 77
-
-ECE-R 79
-
-ECE-R 80
-
-ECE-R 83
-
-144
-
-EG-Grundrichtlinie
-
-Technische Anforderungen an Strassenfahrzeuge
-
-ECE-Regl. Nr.
-
-ECE-R 84
-
-ECE-R 85
-
-ECE-R 87
-
-ECE-R 89
-
-ECE-R 90
-
-ECE-R 91
-
-Titel der Reglemente mit Ergänzungen
-
-741.41
-
-EG-Grundrichtlinie
-
 Änd. 011)
 30.12.1992
-Änd. 01/Korr. 11)
 11. 9.1992
-Änd. 01/Korr. 2
+Änd. 01/Korr. 11)
 1. 7.1994
+Änd. 01/Korr. 2
 2. 7.1995
 Änd. 02
-Änd. 03
 7.12.1996
-Änd. 03/Erg. 1
+Änd. 03
 14. 5.1998
-Änd. 03/Erg. 1/Korr. 1
+Änd. 03/Erg. 1
 23. 6.1999
-Änd. 04
+Änd. 03/Erg. 1/Korr. 1
 13.11.1999
+Änd. 04
 10.11.1999
 Änd. 04/Korr. 1
 1) Rev. 1 v. 1.7. 1993
@@ -10172,6 +10149,19 @@ ECE-Reglement Nr. 84 vom 15. Juli 1990 über einheitliche
 Vorschriften für die Genehmigung von Motorfahrzeugen, die
 mit einem Verbrennungsmotor ausgerüstet sind, hinsichtlich
 des Treibstoffverbrauchs
+
+145
+
+741.41
+
+Strassenverkehr
+
+ECE-Regl. Nr.
+
+Titel der Reglemente mit Ergänzungen
+
+ECE-R 85
+
 ECE-Reglement Nr. 85 vom 15. September 1990 über ein80/1269/EWG
 heitliche Vorschriften für die Genehmigung von Verbrennungsmotoren oder elektrischen Antriebssystemen für den
 Antrieb von Motorfahrzeugen der Klassen M und N hinsichtlich der Messung der Nutzleistung und der höchsten DreissigMinuten-Leistung elektrischer Antriebssysteme;
@@ -10221,37 +10211,6 @@ geändert durch:
 in Kraft seit:
 Änd. 00/Erg. 1
 15. 2.1996
-
-145
-
-741.41
-
-ECE-Regl. Nr.
-
-ECE-R 93
-
-ECE-R 94
-
-ECE-R 95
-
-ECE-R 97
-
-ECE-R 98
-
-ECE-R 99
-
-ECE-R 100
-
-ECE-R 101
-
-146
-
-Strassenverkehr
-
-Titel der Reglemente mit Ergänzungen
-
-EG-Grundrichtlinie
-
 Änd. 00/Erg. 2
 21. 9.1997
 ECE-Reglement Nr. 93 vom 27. Februar 1994 über einheitli- 2000/40/EG
@@ -10261,6 +10220,31 @@ Einrichtungen für den vorderen Unterfahrschutz
 (FUPDs);
 II Fahrzeugen hinsichtlich des Anbaus einer Einrichtung eines genehmigten Typs für den vorderen Unterfahrschutz;
 III Fahrzeugen hinsichtlich ihres vorderen Unterfahrschutzes (FUP).
+
+ECE-R 87
+
+ECE-R 89
+
+ECE-R 90
+
+ECE-R 91
+
+ECE-R 93
+
+146
+
+EG-Grundrichtlinie
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
+ECE-Regl. Nr.
+
+Titel der Reglemente mit Ergänzungen
+
+ECE-R 94
+
 ECE-Reglement Nr. 94 vom 1. Oktober 1995 über einheitli- 96/79/EG
 che Vorschriften für die Genehmigung der Motorfahrzeuge
 (M1 < 2,5 t) hinsichtlich des Schutzes der Insassen bei einem
@@ -10316,12 +10300,46 @@ in Kraft seit:
 28. 6.1996
 ECE-Reglement Nr. 101 vom 1. Januar 1997 über einheitliche Vorschriften für die Genehmigung von Personenwagen
 mit Verbrennungsmotor (M1) hinsichtlich der Messung der
+Kohlendioxydemissionen und des Treibstoffverbrauches sowie über den Stromverbrauch und die Reichweite von Fahrzeugen mit elektrischem Antrieb der Klassen M1 und N1;
+geändert durch:
+in Kraft seit:
+Änd. 00/Erg. 1
+10. 8.1997
+Änd. 00/Erg. 2
+14. 5.1998
+Änd. 00/Erg. 3
+5. 2.2000
+ECE-Reglement Nr. 102 vom 13. Dezember 1996 über einheitliche Vorschriften für die Genehmigung:
+I
+einer Kurzkupplungseinrichtung
 
-Technische Anforderungen an Strassenfahrzeuge
+ECE-R 95
+
+ECE-R 97
+
+ECE-R 98
+
+ECE-R 99
+
+ECE-R 100
+
+ECE-R 101
+
+ECE-R 102
+
+EG-Grundrichtlinie
+
+147
+
+741.41
 
 ECE-Regl. Nr.
 
-ECE-R 102
+Strassenverkehr
+
+Titel der Reglemente mit Ergänzungen
+
+II
 
 ECE-R 103
 
@@ -10337,25 +10355,9 @@ ECE-R 108
 
 ECE-R 109
 
-Titel der Reglemente mit Ergänzungen
+148
 
-741.41
-
-EG-Grundrichtlinie
-
-Kohlendioxydemissionen und des Treibstoffverbrauches sowie über den Stromverbrauch und die Reichweite von Fahrzeugen mit elektrischem Antrieb der Klassen M1 und N1;
-geändert durch:
-in Kraft seit:
-Änd. 00/Erg. 1
-10. 8.1997
-Änd. 00/Erg. 2
-14. 5.1998
-Änd. 00/Erg. 3
-5. 2.2000
-ECE-Reglement Nr. 102 vom 13. Dezember 1996 über einheitliche Vorschriften für die Genehmigung:
-I
-einer Kurzkupplungseinrichtung
-II von Fahrzeugen hinsichtlich des Anbaus eines genehmigten Typs einer Kurzkupplungseinrichtung
+von Fahrzeugen hinsichtlich des Anbaus eines genehmigten Typs einer Kurzkupplungseinrichtung
 ECE-Reglement Nr. 103 vom 23. Februar 1997 über einheitliche Vorschriften für die Genehmigung von Austauschkatalysatoren
 Geändert durch:
 in Kraft seit:
@@ -10401,14 +10403,14 @@ in Kraft seit:
 Änd. 00/Korr. 1
 10. 3.1999
 
-147
+EG-Grundrichtlinie
 
-741.41
+Technische Anforderungen an Strassenfahrzeuge
 
 2
 21
 
-Strassenverkehr
+741.41
 
 Landwirtschaftliche Traktoren
 EG-Richtlinien
@@ -10417,6 +10419,8 @@ EG-Grundrichtlinie
 
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
+
+ECE-Regl. Nr.
 
 74/150/EWG Richtlinie Nr. 74/150 des Rates vom 4. März 1974 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
 Betriebserlaubnis für land- oder forstwirtschaftliche Zugmaschinen auf Rädern;
@@ -10469,18 +10473,16 @@ berichtigt in
 98/40/EG
 (ABl Nr. L 171 vom 17.6.1998, S. 28)
 
-148
+149
 
-ECE-Regl. Nr.
-
-Technische Anforderungen an Strassenfahrzeuge
+741.41
 
 EG-Grundrichtlinie
 
+Strassenverkehr
+
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
-
-741.41
 
 ECE-Regl. Nr.
 
@@ -10534,14 +10536,10 @@ berichtigt in
 Beifahrersitze von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern;
 ABl Nr. L 262 vom 27.9.1976, S. 135, geändert durch die
 Richtlinien:
-82/890/EWG (ABl Nr. L 378 vom 31.12.1982, S. 45)
-berichtigt in
-97/54/EG
-(ABl Nr. L 118 vom 6.5.1988, S. 42)
 
-149
+150
 
-741.41
+Technische Anforderungen an Strassenfahrzeuge
 
 EG-Grundrichtlinie
 
@@ -10555,15 +10553,17 @@ EG-Grundrichtlinie
 
 78/933/EWG
 
-150
-
-Strassenverkehr
-
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
 
+741.41
+
 ECE-Regl. Nr.
 
+82/890/EWG (ABl Nr. L 378 vom 31.12.1982, S. 45)
+berichtigt in
+97/54/EG
+(ABl Nr. L 118 vom 6.5.1988, S. 42)
 (ABl Nr. L 277 vom 10.10.1997, S. 24)
 1999/86/EG (ABl Nr. L 297 vom 18.11.1999, S. 22)
 Richtlinie Nr. 77/311 des Rates vom 29. März 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
@@ -10615,11 +10615,10 @@ berichtigt in
 Richtlinie Nr. 78/933 des Rates vom 17. Oktober 1978 zur
 ECE-R 86
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-den Anbau der Beleuchtungs- und Lichtsignaleinrichtungen
-für land- oder forstwirtschaftliche Zugmaschinen auf Rädern;
-ABl Nr. L 325 vom 20.11.1978, S. 16, geändert durch die
 
-Technische Anforderungen an Strassenfahrzeuge
+151
+
+741.41
 
 EG-Grundrichtlinie
 
@@ -10633,13 +10632,18 @@ EG-Grundrichtlinie
 
 86/297/EWG
 
+152
+
+Strassenverkehr
+
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
 
-741.41
-
 ECE-Regl. Nr.
 
+den Anbau der Beleuchtungs- und Lichtsignaleinrichtungen
+für land- oder forstwirtschaftliche Zugmaschinen auf Rädern;
+ABl Nr. L 325 vom 20.11.1978, S. 16, geändert durch die
 Richtlinien:
 82/890/EWG (ABl Nr. L 378 vom 31.12.1982, S. 45)
 berichtigt in
@@ -10696,44 +10700,52 @@ Richtlinien:
 (ABl Nr. L 277 vom 10.10.1997, S. 24)
 Richtlinie Nr. 86/297 des Rates vom 26. Mai 1986 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die
 Zapfwellen und ihre Schutzvorrichtungen an land- oder
-forstwirtschaftlichen Zugmaschinen auf Rädern;
-ABl Nr. L 186 vom 8.7.1986, S. 19, geändert durch die
-Richtlinie:
 
-151
-
-741.41
-
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
 EG-Grundrichtlinie
+
+86/298/EWG
+
+86/415/EWG
+
+87/402/EWG
+
+89/173/EWG
+Anh. III
+
+22
 
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
 
+741.41
+
 ECE-Regl. Nr.
 
+forstwirtschaftlichen Zugmaschinen auf Rädern;
+ABl Nr. L 186 vom 8.7.1986, S. 19, geändert durch die
+Richtlinie:
 97/54/EG
 (ABl Nr. L 277 vom 10.10.1997, S. 24)
-86/298/EWG Richtlinie Nr. 86/298 des Rates vom 26. Mai 1986 über hinten angebrachte Umsturzvorrichtungen an land- oder forstwirtschaftlichen Schmalspurzugmaschinen auf Rädern;
+Richtlinie Nr. 86/298 des Rates vom 26. Mai 1986 über hinten angebrachte Umsturzvorrichtungen an land- oder forstwirtschaftlichen Schmalspurzugmaschinen auf Rädern;
 ABl Nr. L 186 vom 8.7.1986, S. 26, geändert durch die
 Richtlinie:
 89/682/EWG (ABl Nr. L 398 vom 30.12.1989, S. 29)
 2000/19/EG (ABl Nr. L 94 vom 14.4.2000, S. 31)
-86/415/EWG Richtlinie Nr. 86/415 des Rates vom 24. Juli 1986 über Einbau, Position, Funktionsweise und Kennzeichnung der Betätigungseinrichtungen von land- oder forstwirtschaftlichen
+Richtlinie Nr. 86/415 des Rates vom 24. Juli 1986 über Einbau, Position, Funktionsweise und Kennzeichnung der Betätigungseinrichtungen von land- oder forstwirtschaftlichen
 Zugmaschinen auf Rädern;
 ABl Nr. L 240 vom 26.8.1986, S. 1, geändert durch die
 Richtlinie:
 97/54/EG
 (ABl Nr. L 277 vom 10.10.1997, S. 24)
-87/402/EWG Richtlinie Nr. 87/402 des Rates vom 25. Juni 1987 über vor
+Richtlinie Nr. 87/402 des Rates vom 25. Juni 1987 über vor
 dem Führersitz angebrachte Umsturzvorrichtungen an landund forstwirtschaftlichen Schmalspurzugmaschinen auf
 Rädern;
 ABl Nr. L 220 vom 8.8.1987, S. 1, geändert durch die Richtlinie:
 89/681/EWG (ABl Nr. L 398 vom 30.12.1989, S. 27)
 2000/22/EG (ABl Nr. L 207 vom 4.5.2000, S. 26)
-89/173/EWG Richtlinie Nr. 89/173 des Rates vom 21. Dezember 1989 zur ECE-R 43
-Anh. III
+Richtlinie Nr. 89/173 des Rates vom 21. Dezember 1989 zur ECE-R 43
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 bestimmte Bauteile und Merkmale von land- und forstwirtschaftlichen Zugmaschinen auf Rädern;
 ABl Nr. L 67 vom 10.3.1989, S. 1, geändert durch die Richtline:
@@ -10742,13 +10754,13 @@ ABl Nr. L 67 vom 10.3.1989, S. 1, geändert durch die Richtline:
 2000/1/EG
 (ABl Nr. L 21 vom 26.1.2000, S. 16)
 
-22
-
 ECE-Reglemente
 
 ECE-Regl. Nr.
 
 Titel der Reglemente mit Ergänzungen
+
+EG-Grundrichtlinie
 
 ECE-R 1
 
@@ -10762,40 +10774,24 @@ in Kraft seit:
 Änd. 011)
 18. 3.1988
 Änd. 01/Korr. 11)
-14. 5.1990
 Änd. 01/Erg. 11)
-27.10.1992
+14. 5.1990
 Änd. 01/Erg. 21)
-2.12.1992
+27.10.1992
 Änd. 01/Erg. 31)
+2.12.1992
 Änd. 01/Erg. 4
 14. 2.1994
 Änd. 01/Erg. 3/Korr. 1
 1. 7.1994
 Änd. 01/Erg. 5
 16. 6.1995
-Rev. 4/Korr. 1
-10. 3.1995
-Änd. 01/Erg. 6
-26.12.1996
-Änd. 01/Erg. 7
-30.12.1997
 
-152
-
-EG-Grundrichtlinie
-
-Technische Anforderungen an Strassenfahrzeuge
-
-ECE-Regl. Nr.
-
-Titel der Reglemente mit Ergänzungen
+153
 
 741.41
 
-EG-Grundrichtlinie
-
-1) Rev. 4 v. 21.12.1992
+ECE-Regl. Nr.
 
 ECE-R 3
 
@@ -10805,6 +10801,21 @@ ECE-R 6
 
 ECE-R 7
 
+154
+
+Strassenverkehr
+
+Titel der Reglemente mit Ergänzungen
+
+EG-Grundrichtlinie
+
+Rev. 4/Korr. 1
+10. 3.1995
+Änd. 01/Erg. 6
+26.12.1996
+Änd. 01/Erg. 7
+30.12.1997
+1) Rev. 4 v. 21.12.1992
 ECE-Reglement Nr. 3 vom 1. November 1963 über einheit- 79/532/EWG
 liche Vorschriften für die Genehmigung der Rückstrahler für
 Motorfahrzeuge und ihre Anhänger;
@@ -10818,16 +10829,14 @@ in Kraft seit:
 1)
 Änd. 02/Erg. 1
 4. 5.1991
-1)
-Änd. 02/Erg. 2
+Änd. 02/Erg. 21)
 15. 2.1994
-1)
-Änd. 02/Erg. 3
+Änd. 02/Erg. 31)
 15. 2.1996
 Änd. 02/Erg. 4
 18. 1.1998
-5. 6.1998
 Änd. 02/Erg. 5
+5. 6.1998
 1) Rev. 2 v. 22.10.1996
 ECE-Reglement Nr. 4 vom 15. April 1964 über einheitliche 79/532/EWG
 Vorschriften für die Genehmigung der Beleuchtungseinrichtungen für das hintere Kontrollschild von Motorfahrzeugen
@@ -10837,25 +10846,25 @@ in Kraft seit:
 Änd. 00/Erg. 11)
 6. 5.1974
 1)
-Änd. 00/Erg. 2
 28. 2.1989
+Änd. 00/Erg. 2
 1)
 Änd. 00/Korr 1
 7. 8.1989
-Änd. 00/Erg. 31)
 5. 5.1991
+Änd. 00/Erg. 31)
 1)
 Änd. 00/Erg. 4
 30. 8.1992
 1)
-Änd. 00/Erg. 5
 11. 2.1996
-Änd. 00/Erg. 61)
+Änd. 00/Erg. 5
 15. 1.1997
+Änd. 00/Erg. 61)
 Änd. 00/Erg. 7
 18. 1.1998
-Änd. 00/Erg. 8
 13. 1.2000
+Änd. 00/Erg. 8
 1) Rev. 1 v. 7.5. 1997
 ECE-Reglement Nr. 6 vom 15. Oktober 1967 über einheit79/532/EWG
 liche Vorschriften für die Genehmigung der Richtungsblinker für Motorfahrzeuge und ihre Anhänger;
@@ -10903,19 +10912,8 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 15. 8.1985
-1)
-Änd. 01/Erg. 1
-2. 7.1987
-1)
-Korr. 1
-7.11.1988
-1)
-Änd. 01/Erg. 2
-24. 7.1989
 
-153
-
-741.41
+Technische Anforderungen an Strassenfahrzeuge
 
 ECE-Regl. Nr.
 
@@ -10927,30 +10925,34 @@ ECE-R 23
 
 ECE-R 24
 
-154
-
-Strassenverkehr
-
 Titel der Reglemente mit Ergänzungen
+
+741.41
 
 EG-Grundrichtlinie
 
+Änd. 01/Erg. 11)
+2. 7.1987
+Korr. 11)
+7.11.1988
+Änd. 01/Erg. 21)
+24. 7.1989
 Änd. 021)
 5. 5.1991
 Änd. 02/Erg. 11)
 24. 9.1992
-1. 7.1992
 Korr. 21)
+1. 7.1992
 Korr. 31)
 4. 9.1992
-26. 1.1994
 Änd. 02/Erg. 2
-10. 3.1995
+26. 1.1994
 Änd. 02/Erg. 2/Korr. 1
+10. 3.1995
 Änd. 02/Erg. 3
 11. 2.1996
-3. 9.1997
 Änd. 02/Erg. 4
+3. 9.1997
 1) Rev. 2 v. 18.12.1992
 ECE-Reglement Nr. 10 vom 1. April 1969 über einheitliche 75/322/EWG
 Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich der Funkentstörung;
@@ -10958,14 +10960,14 @@ geändert durch:
 in Kraft seit:
 Änd. 011)
 19. 3.1978
-3. 9.1997
 Änd. 021)
-11. 3.1998
+3. 9.1997
 Änd. 02/Korr. 1
-4. 2.1999
+11. 3.1998
 Änd. 02/Erg. 1
-10.11.1999
+4. 2.1999
 Änd. 02/Korr. 2
+10.11.1999
 1) Rev. 2 v. 8.12.1997
 ECE-Reglement Nr. 19 vom 1. März 1971 über einheitliche 79/532/EWG
 Vorschriften für die Genehmigung der Nebelscheinwerfer für
@@ -10981,8 +10983,8 @@ in Kraft seit:
 Änd. 02/Erg. 1
 28. 2.1989
 1)
-Änd. 02/Erg. 2
 28. 2.1990
+Änd. 02/Erg. 2
 Änd. 02/Erg. 31)
 28.11.1990
 1)
@@ -10990,14 +10992,14 @@ in Kraft seit:
 27.10.1992
 Änd. 02/Erg. 5
 16. 6.1995
-10. 3.1995
 Rev. 3/Korr. 1
+10. 3.1995
 Änd. 02/Erg. 6
 15. 1.1997
-24. 4.1998
 Änd. 02/Erg. 7
-6. 2.1999
+24. 4.1998
 Änd. 02/Erg. 8
+6. 2.1999
 Änd. 02/Erg. 9
 23. 3.2000
 1) Rev. 3 v. 2.3.1993
@@ -11008,32 +11010,36 @@ in Kraft seit:
 Änd. 00/Erg. 11)
 22. 3.1977
 1)
-Änd. 00/Erg. 2
 28. 2.1989
+Änd. 00/Erg. 2
 1)
-Änd. 00/Erg. 3
 5. 5.1991
+Änd. 00/Erg. 3
 1)
-Korr. 1
 1. 7.1992
+Korr. 1
 1)
-Änd. 00/Erg. 4
 24. 9.1992
-Änd. 00/Erg. 5
+Änd. 00/Erg. 4
 11. 2.1996
-Änd. 02/Erg. 6
+Änd. 00/Erg. 5
 18. 1.1998
+Änd. 02/Erg. 6
 1) Rev. 2 v. 18.12.1992
 ECE-Reglement Nr. 24 vom 1. Dezember 1971 über einheit- 77/537/EWG
 liche Vorschriften für:
-I
-die Genehmigung der Motoren mit Kompressionszündung (Dieselmotoren) hinsichtlich der Emission
-sichtbarer luftverunreinigender Stoffe;
-II die Genehmigung der Motorfahrzeuge hinsichtlich
 
-Technische Anforderungen an Strassenfahrzeuge
+155
+
+741.41
 
 ECE-Regl. Nr.
+
+Strassenverkehr
+
+Titel der Reglemente mit Ergänzungen
+
+I
 
 ECE-R 28
 
@@ -11043,16 +11049,13 @@ ECE-R 43
 
 ECE-R 69
 
-ECE-R 71
-
-ECE-R 77
-
-Titel der Reglemente mit Ergänzungen
-
-741.41
+156
 
 EG-Grundrichtlinie
 
+die Genehmigung der Motoren mit Kompressionszündung (Dieselmotoren) hinsichtlich der Emission
+sichtbarer luftverunreinigender Stoffe;
+II die Genehmigung der Motorfahrzeuge hinsichtlich
 des Einbaus eines Motors mit Kompressionszündung
 (Dieselmotor) eines genehmigten Typs;
 III die Genehmigung der mit einem Motor mit Kompressionszündung (Dieselmotor) ausgerüsteten Motorfahrzeuge hinsichtlich der Emission sichtbarer luftverunreinigender Stoffe aus dem Motor;
@@ -11061,12 +11064,10 @@ geändert durch:
 in Kraft seit:
 Änd. 01
 11. 9.1973
-1)
-Änd. 02
+Änd. 021)
 11. 2.1980
-1)
+Änd. 02/Erg. 11)
 15. 2.1984
-Änd. 02/Erg. 1
 20. 4.1986
 Rev. 2/Änd. 03
 1) Rev. 1 v. 27.5.1980
@@ -11102,7 +11103,8 @@ geändert durch:
 in Kraft seit:
 Änd.00/Erg. 1
 14.10.1982
-Änd. 00/Erg. 31)
+1)
+Änd. 00/Erg. 3
 4. 4.1986
 Änd. 00/Erg. 4
 13. 1.2000
@@ -11120,42 +11122,34 @@ in Kraft seit:
 12. 3.1997
 Änd. 01/Erg. 1
 7. 2.1999
-ECE-Reglement Nr. 71 vom 1. August 1987 über einheit74/347/EWG
-liche Vorschriften für die Genehmigung von landwirtschaftlichen Traktoren hinsichtlich des Sichtfeldes für den Fahrzeugführer
-ECE-Reglement Nr. 77 vom 30. September 1988 über ein79/532/EWG
 
-155
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-Strassenverkehr
-
 ECE-Regl. Nr.
-
-ECE-R 86
-
-ECE-R 96
-
-ECE-R 106
-
-23
 
 Titel der Reglemente mit Ergänzungen
 
-EG-Grundrichtlinie
+ECE-R 71
 
+ECE-Reglement Nr. 71 vom 1. August 1987 über einheit74/347/EWG
+liche Vorschriften für die Genehmigung von landwirtschaftlichen Traktoren hinsichtlich des Sichtfeldes für den Fahrzeugführer
+ECE-Reglement Nr. 77 vom 30. September 1988 über ein79/532/EWG
 heitliche Vorschriften für die Genehmigung von Parkleuchten
 für Motorfahrzeuge;
 geändert durch:
 in Kraft seit:
 Änd. 00/Erg. 11)
 5. 5.1991
+1)
+Korr. 1
 1. 7.1992
-Korr. 11)
-Änd. 00/Erg. 21)
+1)
 24. 9.1992
-Änd. 00/Erg. 3
+Änd. 00/Erg. 2
 11. 2.1996
+Änd. 00/Erg. 3
 27. 9.1997
 Änd. 00/Erg. 4
 1) Erg. 1 v. 1.9.1992
@@ -11182,6 +11176,18 @@ geändert durch:
 in Kraft seit:
 Änd. 00/Erg. 1
 13. 1.2000
+
+ECE-R 77
+
+ECE-R 86
+
+ECE-R 96
+
+ECE-R 106
+
+23
+
+EG-Grundrichtlinie
 
 OECD-Normen
 
@@ -11210,14 +11216,14 @@ Geräusch in Ohrenhöhe des Fahrzeugführers
 86/298/EWG
 77/311/EWG
 
-156
+157
 
-Technische Anforderungen an Strassenfahrzeuge
+741.41
 
 3
 31
 
-741.41
+Strassenverkehr
 
 Motorräder, Leicht-, Klein- und dreirädrige
 Motorfahrzeuge
@@ -11276,11 +11282,9 @@ ECE-R 62
 Sicherheitseinrichtung gegen unbefugte Benützung von zweirädrigen oder dreirädrigen Kraftfahrzeugen;
 ABl Nr. L 188 vom 29.7.1993, S. 32, geändert durch die
 
-157
+158
 
-741.41
-
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
 EG-Grundrichtlinie
 
@@ -11308,8 +11312,6 @@ Kapitel 1
 Kapitel 2
 
 Kapitel 3
-
-158
 
 ABl Nr. L 188 vom 29.7.1993, S. 38, geändert durch die
 Richtlinie:
@@ -11341,6 +11343,8 @@ ABl Nr. L 65 vom 5.3.1998, S. 35
 Reifen von zweirädrigen oder dreirädrigen Kraftfahrzeugen
 und ihre Montage
 
+741.41
+
 ECE-Regl. Nr.
 
 ECE-R 53
@@ -11362,9 +11366,11 @@ ECE-R 72
 ECE-R 82
 Vorstehende Aussenkanten von zweirädrigen oder dreirädrigen Kraftfahrzeugen;
 
-Technische Anforderungen an Strassenfahrzeuge
+159
 
 741.41
+
+Strassenverkehr
 
 EG-Grundrichtlinie
 
@@ -11450,11 +11456,11 @@ in Kraft seit:
 
 ECE-R 10
 
+160
+
 ECE-Regl. Nr.
 
-159
-
-741.41
+Technische Anforderungen an Strassenfahrzeuge
 
 EG-Grundrichtlinie
 
@@ -11464,12 +11470,10 @@ ECE-R 19
 
 ECE-R 20
 
-160
-
-Strassenverkehr
-
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
+
+741.41
 
 ECE-Regl. Nr.
 
@@ -11581,7 +11585,9 @@ in Kraft seit:
 Änd. 02/Erg. 2
 27.10.1992
 
-Technische Anforderungen an Strassenfahrzeuge
+161
+
+741.41
 
 EG-Grundrichtlinie
 
@@ -11591,12 +11597,12 @@ ECE-R 28
 
 ECE-R 30
 
-ECE-R 37
+162
+
+Strassenverkehr
 
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
-
-741.41
 
 ECE-Regl. Nr.
 
@@ -11696,29 +11702,19 @@ in Kraft seit:
 13. 1.2000
 Änd. 02/Erg. 10
 1) Rev. 1 v. 22.12.1992
-ECE-Reglement Nr. 37 vom 1. Februar 1978 über einheit97/24/EG
 
-161
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
 EG-Grundrichtlinie
 
-ECE-R 38
-
-ECE-R 39
-
-ECE-R 41
-
-162
-
-Strassenverkehr
-
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
 
-ECE-Regl. Nr.
+ECE-R 37
 
+ECE-Reglement Nr. 37 vom 1. Februar 1978 über einheit97/24/EG
 liche Vorschriften für die Genehmigung von Glühlampen zur Kapitel 2
 Verwendung in genehmigten Leuchten von Motorfahrzeugen
 und ihren Anhängern;
@@ -11739,8 +11735,8 @@ Korr. 2
 Änd. 03/Erg. 1
 23.10.1986
 1)
-Änd. 03/Erg. 2
 27.10.1987
+Änd. 03/Erg. 2
 Änd. 03/Erg. 31)
 30. 3.1988
 1)
@@ -11824,23 +11820,41 @@ Geändert durch:
 in Kraft seit:
 Rev. 11)
 1. 4.1994
-5. 2.2000
-Änd. 03
-1) Rev. 1 v. 30.5.1994
 
-Technische Anforderungen an Strassenfahrzeuge
+ECE-R 38
+
+ECE-R 39
+
+ECE-R 41
+
+ECE-Regl. Nr.
+
+163
 
 741.41
 
 EG-Grundrichtlinie
 
+ECE-R 50
+
+ECE-R 53
+
+ECE-R 54
+
+ECE-R 56
+
+ECE-R 57
+
+164
+
+Strassenverkehr
+
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
 
-ECE-Regl. Nr.
-
-ECE-R 50
-
+5. 2.2000
+Änd. 03
+1) Rev. 1 v. 30.5.1994
 ECE-Reglement Nr. 50 vom 1. Juni 1982 über einheitliche
 Vorschriften für die Genehmigung der Standleuchten,
 Schlussleuchten, Bremsleuchten, Richtungsblinker und Beleuchtungseinrichtungen für das hintere Kontrollschild für
@@ -11918,23 +11932,11 @@ Korr. 2
 10. 3.1995
 ECE-Reglement Nr. 57 vom 15. Juni 1983 über einheitliche Vorschriften für die Genehmigung der Scheinwerfer
 für Motorräder und ihnen gleichgestellte Fahrzeuge;
-geändert durch:
-in Kraft seit:
-Änd. 011)
-28. 2.1989
-Änd. 01/Erg. 11)
-27.10.1992
+
+ECE-Regl. Nr.
 
 97/24/EG
 Kapitel 2
-
-ECE-R 53
-
-ECE-R 54
-
-ECE-R 56
-
-ECE-R 57
 
 93/92/EWG
 
@@ -11947,9 +11949,7 @@ Kapitel 2
 97/24/EG
 Kapitel 2
 
-163
-
-741.41
+Technische Anforderungen an Strassenfahrzeuge
 
 EG-Grundrichtlinie
 
@@ -11965,21 +11965,28 @@ ECE-R 75
 
 ECE-R 78
 
-164
-
-Strassenverkehr
-
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
 
+741.41
+
 ECE-Regl. Nr.
 
-Änd. 01/Erg. 21)
+geändert durch:
+in Kraft seit:
+28. 2.1989
+Änd. 011)
+1)
+27.10.1992
+Änd. 01/Erg. 1
+1)
 10. 3.1995
-Änd. 01/Erg. 2/Korr. 11)
+Änd. 01/Erg. 2
+1)
 10. 3.1995
-Änd. 01/Erg. 3
+Änd. 01/Erg. 2/Korr. 1
 27. 4.1998
+Änd. 01/Erg. 3
 1) Rev. 1 v. 1. 9.1995
 ECE-Reglement Nr. 60 vom 1. Juli 1984 über einheitliche
 93/29/EWG
@@ -12025,45 +12032,41 @@ in Kraft seit:
 Änd. 00/Erg. 11)
 1. 3.1994
 1)
+1. 3.1994
 Änd. 00/Erg. 2
-1. 3.1994
 1)
+1. 3.1994
 Erg. 1/Korr. 1
-1. 3.1994
 1)
+1. 3.1994
 Erg. 2/Korr. 1
-1. 3.1994
 1)
-Änd. 00/Erg. 3
 23.10.1994
+Änd. 00/Erg. 3
 1)
-Änd. 00/Erg. 4
 2. 2.1995
-Änd. 00/Erg. 51)
+Änd. 00/Erg. 4
 26. 2.1996
+Änd. 00/Erg. 51)
 1)
 26.12.1996
 Änd. 00/Erg. 6
 23. 2.1997
 Änd. 00/Erg. 71)
-Rev. 1/Korr. 1
 23. 6.1997
-Änd. 00/Erg. 8
+Rev. 1/Korr. 1
 7. 5.1998
-Änd. 00/Erg. 9
+Änd. 00/Erg. 8
 7. 2.1999
+Änd. 00/Erg. 9
 1) Rev. 1 v. 18. 3.1997
 ECE-Reglement Nr. 78 vom 15. Oktober 1988 über einheit- 93/14/EWG
 liche Vorschriften für die Genehmigung von Fahrzeugen der
 Klasse L hinsichtlich der Bremsen;
-geändert durch:
-in Kraft seit:
-Änd. 01
-22.11.1990
-Änd. 01/Korr. 1
-1. 7.1992
 
-Technische Anforderungen an Strassenfahrzeuge
+165
+
+741.41
 
 EG-Grundrichtlinie
 
@@ -12080,19 +12083,25 @@ ECE-R 92
 411
 412
 
+Strassenverkehr
+
 Titel und Publikationsdaten der Grundrichtlinie
 sowie Änderungsrichtlinien mit Publikationsdaten
 
-741.41
-
-ECE-Regl. Nr.
-
-Änd. 021)
+geändert durch:
+in Kraft seit:
+22.11.1990
+Änd. 01
+1. 7.1992
+Änd. 01/Korr. 1
+1)
 8. 1.1995
-Änd. 02/Erg. 11)
+Änd. 02
+1)
 21. 3.1995
-Änd. 02/Erg. 2
+Änd. 02/Erg. 1
 22. 2.1997
+Änd. 02/Erg. 2
 1) Erg. 2 v. 11.4.1995
 ECE-Reglement Nr. 81 vom 1. März 1989 über einheitliche 97/24/EG
 Vorschriften für die Genehmigung von Rückspiegeln für
@@ -12140,28 +12149,24 @@ geändert durch:
 in Kraft seit:
 7. 3.1975
 Änd. 011)
-24. 3.1982
 Änd. 021)
-16. 7.1983
+24. 3.1982
 Änd. 02/Erg. 11)
+16. 7.1983
 Korr. 11)
 2. 8.1983
 Korr. 21)
 9.10.1985
 Korr. 31)
 20. 8.1986
-Änd. 031)
-19. 7.1988
-Änd. 03/Erg. 11)
-5. 5.1991
-Änd. 04
-20. 3.1995
+
+166
+
+ECE-Regl. Nr.
 
 EG-Grundrichtlinie
 
-165
-
-741.41
+Technische Anforderungen an Strassenfahrzeuge
 
 ECE-Regl. Nr.
 
@@ -12175,26 +12180,28 @@ ECE-R 62
 
 ECE-R 74
 
-ECE-R 76
-
-166
-
-Strassenverkehr
-
 Titel der Reglemente mit Ergänzungen
+
+741.41
 
 EG-Grundrichtlinie
 
-Änd. 04/Korr. 1
+Änd. 031)
+19. 7.1988
+Änd. 03/Erg. 11)
+5. 5.1991
+20. 3.1995
+Änd. 04
 10. 3.1995
+Änd. 04/Korr. 1
 18. 1.1998
 Änd. 04/Erg. 1
-Änd. 04/Korr. 2
 5.11.1997
+Änd. 04/Korr. 2
 Änd. 04/Erg. 2
 13. 1.2000
-Änd. 05
 30. 6.2000
+Änd. 05
 1) Rev. 3 v. 21.12.1992
 ECE-Reglement Nr. 50 vom 1. Juni 1982 über einheitliche
 Vorschriften für die Genehmigung der Standleuchten,
@@ -12208,8 +12215,8 @@ Korr. 1
 5. 5.1991
 Korr. 21)
 1. 7.1992
-24. 9.1992
 Änd. 00/Erg. 21)
+24. 9.1992
 1) Erg. 1 v. 28.8.1992
 ECE-Reglement Nr. 56 vom 15. Juni 1983 über einheitliche
 Vorschriften für die Genehmigung der Scheinwerfer für Motorfahrräder und ihnen gleichgestellte Fahrzeuge;
@@ -12248,28 +12255,28 @@ in Kraft seit:
 9. 6.1995
 Änd. 01 nur, wenn VTS08.03.1999
 Vorschriften eingehalten sind!
-Änd. 01/Erg. 1 nur, wenn VTS18.11.2000
-Vorschriften eingehalten sind!
+Änd. 01/Erg. 1 nur, wenn
+18.11.1999
+VTS-Vorschriften eingehalten
+sind!
+
+167
+
+741.41
+
+Strassenverkehr
+
+ECE-Regl. Nr.
+
+Titel der Reglemente mit Ergänzungen
+
+ECE-R 76
+
 ECE-Reglement Nr. 76 vom 1. Juli 1988 über einheitliche
 Vorschriften für die Genehmigung von Scheinwerfern für
 Abblendlicht und Fernlicht von Motorfahrrädern;
 geändert durch:
 in Kraft seit:
-
-Technische Anforderungen an Strassenfahrzeuge
-
-ECE-Regl. Nr.
-
-ECE-R 82
-
-ECE-R 88
-
-Titel der Reglemente mit Ergänzungen
-
-741.41
-
-EG-Grundrichtlinie
-
 Korr. 1
 16. 6.1992
 ECE-Reglement Nr. 82 vom 17. März 1989 über einheitliche
@@ -12283,6 +12290,12 @@ geändert durch:
 in Kraft seit:
 Änd. 00/Korr. 1
 27. 8.1993
+
+ECE-R 82
+
+ECE-R 88
+
+EG-Grundrichtlinie
 
 42 Arbeitsmotorwagen und Arbeitsanhänger
 421 EG-Richtlinien
@@ -12299,15 +12312,15 @@ Rechtsvorschriften der Mitgliedstaaten über Massnahmen
 zur Bekämpfung der Emission von gasförmigen Schadstoffen und luftverunreinigenden Partikeln aus Verbrennungsmotoren für mobile Maschinen und Geräte;
 ABl Nr. L 59 vom 27.2.1998, S. 1
 
+168
+
 ECE-Regl. Nr.
 
-167
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-Strassenverkehr
-
-Anhang 3326
+Anhang 3329
 
 Liste der über 2,55 m breiten landwirtschaftlichen Fahrzeuge
 (Art. 27 Abs. 1)
@@ -12393,20 +12406,20 @@ Häcksler für Futterpflanzen und nachwachsende Rohstoffe
 Bodenbearbeitungsmaschinen
 Schwadmäher
 
-326
-
-168
+329
 
 Bereinigt gemäss Ziff. II der V vom 6. Mai 1998 (AS 1998 1465), der V vom
 2. Sept. 1998 (AS 1998 2352) und der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2433).
 
-Technische Anforderungen an Strassenfahrzeuge
+169
+
+741.41
 
 215
 216
 
-741.41
+Strassenverkehr
 
 Sä- und Setzmaschinen
 Ballenpressen
@@ -12448,13 +12461,13 @@ die Breite von 2,55 m nur wegen der montierten Breitreifen überschreiten.
 Die Breite des Zugfahrzeugs (Art. 38 Abs. 1bis) darf nicht überschritten
 werden.
 
-169
+170
 
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
-Anhang 4327
+Anhang 4330
 
 Zeichen und Tafeln
 1 Höchstgeschwindigkeitszeichen
@@ -12513,21 +12526,21 @@ Höhe des Symbols
 Breite des Symbols
 Strichbreite
 
-327
-
-170
+330
 
 8 cm
 6,5 cm
 6,5 cm
 0,4 cm
 
-Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352) und der V vom 6.
-Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
+Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352) , der V vom 6. Sept.
+2000 (AS 2000 2433) und I der V vom 20. Sept. 2002 (AS 2002 3176).
+
+171
 
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
+Strassenverkehr
 
 3 Zeichen für Fahrzeuge von Gehörlosen
 (Art. 92 Abs. 2)
@@ -12557,6 +12570,9 @@ Strichbreite
 (Art. 27 Abs. 1 VRV)
 Die quadratförmige Tafel ist möglichst senkrecht und gut sichtbar an der Rückseite
 des Fahrzeuges zu befestigen. Der Grund der Tafel ist von blauer, das «L» von weisser Farbe.
+
+172
+
 Masse der L-Tafel für:
 
 vierrädrige
@@ -12584,11 +12600,9 @@ Strichbreite des «L»
 
 1,5 cm
 
-171
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 6 Winkkelle
 (Art. 90 Abs. 1)
@@ -12607,27 +12621,11 @@ Seitenlänge
 Randbreite
 2 cm
 
-172
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
-8 Hintere Markierungstafeln für bestimmte Motorwagen
-(Art. 68 Abs. 3)
-Anordnung I
-
-Anordnung II
-
-Anordnung III
-
-Anordnung IV
-
 173
 
 741.41
 
-9 Hintere Markierungstafeln für Anhänger und Sattelanhänger
+8 Hintere Markierungstafeln für bestimmte Motorwagen
 (Art. 68 Abs. 3)
 Anordnung I
 
@@ -12643,9 +12641,25 @@ Strassenverkehr
 
 Technische Anforderungen an Strassenfahrzeuge
 
-10
+741.41
+
+9 Hintere Markierungstafeln für Anhänger und Sattelanhänger
+(Art. 68 Abs. 3)
+Anordnung I
+
+Anordnung II
+
+Anordnung III
+
+Anordnung IV
+
+175
 
 741.41
+
+10
+
+Strassenverkehr
 
 Heckmarkierungstafel für Fahrzeuge mit einer Höchstgeschwindigkeit
 von 30 km/h sowie Traktoren mit einer Höchstgeschwindigkeit bis
@@ -12653,14 +12667,41 @@ von 30 km/h sowie Traktoren mit einer Höchstgeschwindigkeit bis
 
 (1) rotes retroreflektierendes Material oder prismatische Rückstrahler
 (2) rotes fluoreszierendes Material
+11
 
-175
+Zeichen für S-Verkehr (Art. 1 VSV331)
+
+Das Zeichen ist möglichst senkrecht und gut sichtbar an der Vorder- und Rückseite
+des Fahrzeugs resp. der Fahrzeugkombination zu befestigen. Der Grund des quadratischen Zeichens ist rot, das «S» gelb. Die Mindestmasse betragen:
+
+S
+331
+
+176
+
+SR 741.631
+
+Seitenlänge:
+
+25 cm
+
+Höhe des «S»:
+
+2/3 Seitenlänge
+
+Breite des «S»:
+
+1/2 Seitenlänge
+
+Strichbreite des «S»:
+
+1/10 Seitenlänge
 
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
-Anhang 5328
+Anhang 5332
 
 Rauch-, Abgas- und Verdampfungsmessung
 bei Motorfahrzeugen
@@ -12710,16 +12751,16 @@ Trübungsmessung nach der Methode der freien Beschleunigung
 Die Trübungsmessung bei freier Beschleunigung für Motorwagen, Traktoren, Arbeits- und Motorkarren hat nach den Anforderungen des Anhangs IV der Richtlinie Nr. 72/306 des Rates vom 2. August 1972 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen
 gegen die Emission verunreinigender Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen, des Anhangs IV der Richtlinie Nr. 77/537 des Rates
 
-328
-
-176
+332
 
 Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352) und der V vom 6.
 Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
 
-Technische Anforderungen an Strassenfahrzeuge
+177
 
 741.41
+
+Strassenverkehr
 
 vom 28. Juni 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission verunreinigender Stoffe aus
 Dieselmotoren zum Antrieb von Fahrzeugen von land- und forstwirtschaftlichen Zugmaschinen auf Rädern oder des Anhangs 5 des ECEReglementes Nr. 24 zu erfolgen.
@@ -12758,10 +12799,12 @@ Motorwagen mit Fremd- oder Selbstzündungsmotoren müssen den Anforderungen der 
 
 211.1
 
+178
+
 a.
 
 Richtlinie Nr. 70/220 des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Verunreinigung der Luft durch Emissionen von
-Kraftfahrzeugen oder ECE-Reglement Nr. 83.
+Kraftfahrzeugen oder ECE-Reglement Nr. 83;
 
 b.
 
@@ -12783,11 +12826,8 @@ Arbeitsmotorwagen;
 d.
 
 Motorkarren;
-177
 
-741.41
-
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
 e.
 
@@ -12796,6 +12836,8 @@ Traktoren;
 f.
 
 Raupenfahrzeuge.
+
+741.41
 
 211.2
 
@@ -12862,22 +12904,22 @@ müssen dem Motor vollständig zur Verbrennung zurückgeführt werden.
 
 Die Kontrolle erfolgt, sofern keine anderen Bestimmungen gelten, durch
 
-178
-
-Technische Anforderungen an Strassenfahrzeuge
-
-741.41
-
-Augenschein. Geprüft werden die Montage und der Zustand der für die
-Rückführung der Gase und Dämpfe aus dem Kurbelgehäuse zur Verbrennung dienenden Einrichtungen und Teile, wie Leitungen, Schraubenanschlüsse, Deckel usw.
-
 179
 
 741.41
 
 Strassenverkehr
 
-Anhang 6329
+Augenschein. Geprüft werden die Montage und der Zustand der für die
+Rückführung der Gase und Dämpfe aus dem Kurbelgehäuse zur Verbrennung dienenden Einrichtungen und Teile, wie Leitungen, Schraubenanschlüsse, Deckel usw.
+
+180
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
+
+Anhang 6333
 
 Geräuschmessung
 1
@@ -12904,8 +12946,8 @@ Vorschriften des ECE-Reglements Nr. 59 entsprechen.
 
 Die folgenden Fahrzeuge sind von Ziffer 111.1 ausgenommen und müssen
 den Anforderungen der Ziffer 111.4 genügen:
-a. Arbeitsmotorwagen
-b. Motorkarren
+a. Arbeitsmotorwagen;
+b. Motorkarren;
 c. Fahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von
 nicht mehr als 25 km/h.
 
@@ -12937,15 +12979,15 @@ Ziffer 37.
 Alle übrigen Fahrzeuge müssen den Anforderungen der Ziffern 3, 42 und
 44 entsprechen.
 
-329
-
-180
+333
 
 Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352).
 
-Technische Anforderungen an Strassenfahrzeuge
+181
 
 741.41
+
+Strassenverkehr
 
 Ausgenommen sind Raupen- und eisenbereifte Fahrzeuge (z. B. Walzen)
 und Motoreinachser, die den Anforderungen nach Ziffer 112 genügen
@@ -13001,15 +13043,15 @@ erfolgt durch Schallpegel-Bewertung mit der A-Kurve (LA) bei der Anzeigegeschwin
 
 22
 
+182
+
 Die Geräte sind nach den Instruktionen des Herstellers oder der Herstellerin zu verwenden (insbesondere Temperaturbereich und Luftfeuchteempfindlichkeit). Sie müssen vor und nach jeder Messserie kalibriert werden.
 
-181
-
-741.41
+Technische Anforderungen an Strassenfahrzeuge
 
 23
 
-Strassenverkehr
+741.41
 
 Messungen der Motorendrehzahl
 Für die Bestimmung der Motorendrehzahl ist ein Drehzahlmesser der
@@ -13018,7 +13060,7 @@ Klasse 2,5 gemäss der Publikation Nr. 51 der IEC, Ausgabe 1973, zu verwenden. I
 24
 
 Messgeräte
-Die Schallpegelmesser und akustischen Kalibratoren müssen vor ihrer Inbetriebnahme und danach alle zwei Jahre von einer Eichstelle nach Artikel 16 Absatz 2 des Bundesgesetzes vom 9. Juni 1977330 über das Messwesen oder vom metas geeicht werden. Die Drehzahlmesser müssen alle
+Die Schallpegelmesser und akustischen Kalibratoren müssen vor ihrer Inbetriebnahme und danach alle zwei Jahre von einer Eichstelle nach Artikel 16 Absatz 2 des Bundesgesetzes vom 9. Juni 1977334 über das Messwesen oder vom metas geeicht werden. Die Drehzahlmesser müssen alle
 zwei Jahre vom metas auf ihre Funktionstüchtigkeit hin überprüft werden.
 
 3
@@ -13073,15 +13115,15 @@ Die Messungen sind am leeren, nur mit dem Fahrzeugführer oder mit der führerin
 Vor Beginn der Messungen muss der Motor auf seine normalen Betriebsbedingungen gebracht werden, namentlich in bezug auf Temperaturen,
 Einstellungen, Zündkerzen, Vergaser und andere Teile. Bei automatisch
 
-330
-
-182
+334
 
 SR 941.20
 
-Technische Anforderungen an Strassenfahrzeuge
+183
 
 741.41
+
+Strassenverkehr
 
 gesteuerten Lüftern darf anlässlich der Geräuschmessung nicht in die
 Schaltautomatik eingegriffen werden.
@@ -13095,20 +13137,20 @@ normalen Strassenbetrieb vorgesehene Kraftübertragung einzuschalten.
 Die Reifen müssen von einem Typ sein, der vom Hersteller oder von der
 Herstellerin üblicherweise auf diesem Fahrzeug montiert wird; der Reifendruck bzw. die Reifendrücke müssen den Anforderungen an ein unbeladenes Fahrzeug entsprechen.
 
-183
-
-741.41
-
-Strassenverkehr
-
-Abbildung 1
-Messanordnung für die Vorbeifahrtmessung
-
 184
 
 Technische Anforderungen an Strassenfahrzeuge
 
 741.41
+
+Abbildung 1
+Messanordnung für die Vorbeifahrtmessung
+
+185
+
+741.41
+
+Strassenverkehr
 
 34
 
@@ -13172,11 +13214,11 @@ der Einspritzpumpe auf 90 Prozent ihres Hubes begrenzt wird.
 
 Ist der Motorwagen mit einem automatischen Getriebe ohne manuell betätigte Vorwähleinrichtung für die Vorwärtsfahrmöglichkeiten ausgestattet,
 
-185
+186
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 so ist das Fahrzeug mit Annäherungsgeschwindigkeiten von 30, 40 und
 50 km/h zu prüfen; die Geschwindigkeit darf jedoch in keinem Fall höher
@@ -13220,13 +13262,13 @@ Geländegängen erreichbare Höchstgeschwindigkeit nicht mehr als
 Ist ein Durchschalten zwischen Gelände- und Strassenabstufungen nicht
 möglich, so werden die Geländegänge in jedem Fall für die Geräuschmessung nicht berücksichtigt.
 
-186
+187
 
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
-
 351.22
+
+Strassenverkehr
 
 Automatisches Getriebe mit manuell betätigter Vorwahl
 Bei der Prüfung muss sich der Vorwähler in der vom Hersteller oder von
@@ -13266,7 +13308,7 @@ mehr als 2 dB(A) beträgt.
 
 364
 
-Massgebend für die Beurteilung des Lärms ist der höchste gemessene
+Massgebend für die Beurteilung des Geräusches ist der höchste gemessene
 Schallpegel. Falls dieser Wert den für das zu prüfende Fahrzeug geltenden
 Grenzwert (Ziff. 37) um nicht mehr als 1 dB(A) überschreitet, ist eine
 zweite Messreihe mit je zwei Messungen durchzuführen. Pro Fahrzeugseite müssen von den zwei Messreihen drei der vier erhaltenen Messergebnisse innerhalb der vorgeschriebenen Grenzen liegen.
@@ -13291,14 +13333,14 @@ Motorfahrzeuge mit elektrischem Antrieb und einer
 Dauerleistung:
 = 4 kW
 > 4 kW
+188
 
 71
 75
-187
 
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
 Fahrzeugart/Geräuschquelle
 
@@ -13374,18 +13416,17 @@ Messgelände
 Die Messungen sind am stehenden Fahrzeug in einer Umgebung ohne
 starke Störgeräusche durchzuführen.
 
-411.2
-
-Der Messplatz muss eben sein, einen Strassenbelag aus Beton oder Asphalt aufweisen und darf nicht mit Schnee bedeckt sein. Bei Raupenfahr-
-
-188
-
-Technische Anforderungen an Strassenfahrzeuge
+189
 
 741.41
 
-zeugen, die nur auf Schnee verwendet werden, ist das Geräusch auf einem
+Strassenverkehr
+
+411.2
+
+Der Messplatz muss eben sein, einen Strassenbelag aus Beton oder Asphalt aufweisen und darf nicht mit Schnee bedeckt sein. Bei Raupenfahrzeugen, die nur auf Schnee verwendet werden, ist das Geräusch auf einem
 mit hartem Schnee bedeckten Platz zu messen.
+
 411.3
 
 Im Umkreis von 20 m um das Mikrofon dürfen keine schallreflektierenden
@@ -13456,13 +13497,14 @@ Standmessung nach der «7-Meter-Messmethode»
 Für Fahrzeuge der Ziffern 111.4 und 112 richtet sich die «7-Meter-Standmessung» nach den Ziffern 42–422.2.
 Für landwirtschaftliche Traktoren richtet sich diese Standmessung nach
 den Anforderungen des Anhangs VI der Richtlinie Nr. 74/151 des Rates
-vom 23. November 1974 zur Angleichung der Rechtsvorschriften der Mit189
+
+190
 
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
-gliedstaaten über bestimmte Bestandteile und Merkmale von land- oder
+vom 23. November 1974 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über bestimmte Bestandteile und Merkmale von land- oder
 forstwirtschaftlichen Zugmaschinen auf Rädern.
 421
 
@@ -13487,13 +13529,14 @@ Drehzahl zu messen, die der vorgeschriebenen Drehzahl am nächsten liegt.
 
 422.2
 
-190
-
 Bei Raupen- und eisenbereiften Fahrzeugen (z. B. Walzen) sowie bei Motoreinachsern ist die Geräuschmessung bei der höchsten Drehzahl der
+191
+
+741.41
+
+Strassenverkehr
+
 grössten Motornutzleistung durchzuführen.
-
-Technische Anforderungen an Strassenfahrzeuge
-
 423
 
 Grenzwerte
@@ -13505,8 +13548,6 @@ Fahrzeugart
 ≥ 150 kW
 2. Motoreinachser
 43
-
-741.41
 
 Grenzwert
 in dB(A)
@@ -13520,6 +13561,8 @@ Für Fahrzeuge der Klassen M und N sowie für Motorräder (ausgenommen Motorschl
 erfolgt eine Standmessung im Nahfeld (Ziff. 431).
 
 431
+
+192
 
 Die Anforderungen an die Standmessung im Nahfeld richten sich für:
 a.
@@ -13546,28 +13589,26 @@ d.
 Leicht-, Klein- und dreirädrige Motorfahrzeuge nach Ziffer 2.3 des
 Anhangs IV von Kapitel 9 der Richtlinie Nr. 97/24 des Europäischen Parlamentes und des Rates vom 17. Juni 1997 über bestimmte Bauteile und Merkmale von zweirädrigen oder dreirädrigen Kraftfahrzeugen.
 
-191
-
-741.41
-
-Strassenverkehr
-
-Abbildung 3
-Messanordnung für die Standmessung im Nahfeld
-
-192
-
 Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-Abbildung 4
+Abbildung 3
+Messanordnung für die Standmessung im Nahfeld
 
 193
 
 741.41
 
 Strassenverkehr
+
+Abbildung 4
+
+194
+
+Technische Anforderungen an Strassenfahrzeuge
+
+741.41
 
 Abbildung 5
 
@@ -13581,11 +13622,11 @@ Messanordnung für die Druckluftmessung
 Das Mikrofon ist in einer Höhe von 1,20 m über dem Boden und in einer
 Entfernung von 7 m rechtwinklig vom Fahrzeugrand in Fahrzeugmitte aufzustellen.
 
-194
-
-Technische Anforderungen an Strassenfahrzeuge
+195
 
 741.41
+
+Strassenverkehr
 
 Abbildung 6
 Messanordnung
@@ -13607,6 +13648,9 @@ Motor gemessen.
 
 Grenzwerte
 Der nachstehende Grenzwert darf nicht überschritten werden:
+
+196
+
 Geräuschquelle
 
 Grenzwert
@@ -13616,13 +13660,11 @@ Druckluftgeräusche
 
 72
 
-195
-
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
-Anhang 7331
+Anhang 7335
 
 Bremsen
 Prüfverfahren und Wirkvorschriften
@@ -13662,18 +13704,18 @@ Fahrzeugklasse angegebenen Geschwindigkeit vorzunehmen. Die für die
 jeweilige Klasse vorgeschriebene Mindestbremswirkung muss erreicht
 werden.
 
-331
-
-196
+335
 
 Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352) und der V vom 6.
 Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
 
-Technische Anforderungen an Strassenfahrzeuge
+197
+
+741.41
 
 13
 
-741.41
+Strassenverkehr
 
 Prüfung des Heissbremsverhaltens der Bremse (Prüfung Typ I)
 Für die Prüfung des Heissbremsverhaltens der Betriebsbremsanlage müssen – ausser bei landwirtschaftlichen Traktoren, deren Heissbremsverhalten nach Ziffer 242 geprüft wird – am beladenen Fahrzeug zehn aufeinander folgende Bremsungen aus 60 km/h (oder aus der Höchstgeschwindigkeit, falls diese kleiner ist) bis auf die halbe Ausgangsgeschwindigkeit bei
@@ -13722,13 +13764,14 @@ Prüfung der Behälter und Energiequellen
 Die Behälter und Energiequellen müssen den Prüfanforderungen der Ziffer 2 des Buchstabens A für Druckluftbremsen, der Ziffer 2 des Buchstabens B für Unterdruckbremsanlagen oder der Ziffer 2 des Buchstabens C
 für hydraulische Bremsanlagen des Anhangs IV der Richtlinie
 Nr. 71/320/EWG entsprechen.
-197
+
+198
 
 741.41
 
-17
+Technische Anforderungen an Strassenfahrzeuge
 
-Strassenverkehr
+17
 
 Prüfung der Fahrzeuge mit Auflaufbremsanlagen
 Fahrzeuge mit Auflaufbremsen müssen sich einer dynamischen Prüfung
@@ -13815,13 +13858,11 @@ Fuss
 700 N
 
 Feststellbremse
-Die Feststellbremsanlage muss, auch wenn sie mit einer anderen Bremsan-
-
-198
+Die Feststellbremsanlage muss, auch wenn sie mit einer anderen Bremsan199
 
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
+Strassenverkehr
 
 lage kombiniert ist, das beladene Fahrzeug auf einer Steigung und einem
 Gefälle von 18 Prozent im Stillstand halten können. Bei Fahrzeugen, hinter denen ein Anhänger mitgeführt werden darf, muss die Feststellbremsanlage des Zugfahrzeuges die miteinander verbundenen Fahrzeuge auf einer Neigung von 12 Prozent im Still- stand halten können.
@@ -13891,13 +13932,13 @@ beladenen, vom Zugfahrzeug getrennten Anhänger oder Sattelanhänger auf
 einer Steigung und einem Gefälle von 18 Prozent im Stillstand halten können. Die auf die Betätigungseinrichtung ausgeübte Kraft darf 600 N nicht
 übersteigen.
 
-199
+200
 
-741.41
+Technische Anforderungen an Strassenfahrzeuge
 
 223
 
-Strassenverkehr
+741.41
 
 Selbsttätige Bremse
 Die Abbremsung der selbsttätigen Bremsanlage muss im Falle eines völligen Druckverlustes in der Vorratsleitung bei einer Prüfung des vollbeladenen Fahrzeuges mindestens 13,5 Prozent betragen.
@@ -13955,12 +13996,11 @@ Klasse 4:
 
 Bremsung bei teilweise kombinierten Bremsanlagen
 Die Verzögerung muss bei der Bremsung mit der kombinierten Bremsanlage mindestens betragen für Fahrzeuge der:
-
-200
-
-Technische Anforderungen an Strassenfahrzeuge
+201
 
 741.41
+
+Strassenverkehr
 
 m/s2
 
@@ -14037,11 +14077,11 @@ Heissbremswirkung
 Für die Prüfung des Heissbremsverhaltens der Betriebsbremsanlage muss
 am beladenen Fahrzeug dreimal rasch hintereinander aus der Höchstgeschwindigkeit bis zum Stillstand abgebremst werden. Bei der unmittelbar anschliessenden Prüfung darf die Bremswirkung nicht unter
 
-201
+202
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 60 Prozent der für die kalte Bremse geltenden Werte sinken.
 243
@@ -14092,13 +14132,13 @@ für die Hilfsbremse
 Die Feststellbremse muss das Wegrollen des vollbeladenen Motorwagens
 in Steigungen und Gefällen bis 18 Prozent, des vollbeladenen Anhängerzuges in Steigungen und Gefällen bis 12 Prozent verhindern und mechanisch so gesichert werden können, dass sie sich nicht von selbst löst.
 
-202
+203
 
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
-
 32
+
+Strassenverkehr
 
 Motorfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von
 nicht mehr als 30 km/h
@@ -14169,11 +14209,12 @@ für eine Bremse
 Dauerbremse
 Dauerbremsen müssen eine mittlere Verzögerung von mindestens
 0,5 m/s2 erreichen. Dabei muss die Getriebestufe eingelegt werden, in welcher bei der Drehzahl der grössten Motornutzleistung die erreichbare Geschwindigkeit am nächsten bei 30 km/h liegt und die Motordrehzahl den
-203
+
+204
 
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
 vom
 Hersteller
@@ -14234,15 +14275,13 @@ sind.
 
 411
 
-204
-
 Für die Prüfung der Betriebsbremsanlage ist eine Bremsberechnung gemäss der Richtlinie Nr. 71/320/EWG oder des ECE Reglements Nr. 13,
-
-Technische Anforderungen an Strassenfahrzeuge
+205
 
 741.41
 
-umfassend die nachfolgenden Unterlagen, erforderlich:
+Strassenverkehr
+
 411.1
 
 Ein Schaltbild der Bremsanlage mit einer Stückliste der einzelnen Komponenten, alle Ausgangsdaten, den Rechengang, die Zuordnungsbänder, sowie die gezeichneten Reibungskurven (die Zusammenfassung benachbarter
@@ -14291,11 +14330,13 @@ Prüfverfahren
 421
 
 Sichtprüfung
+
+umfassend die nachfolgenden Unterlagen, erforderlich:
+
 Das zu prüfende Fahrzeug muss mit den Angaben der in den Unterlagen
 aufgeführten Angaben übereinstimmen. Die vorgeschriebenen Prüfanschlüsse (16 mm) müssen vorhanden und die erforderlichen Schilder für
 den automatisch lastabhängigen Bremskraftregler (ALB-Regler) müssen
 angebracht sein (Abs. 7 der Anlage zu Ziff. 1.1.4.2 des Anh. II der Richtlinie Nr. 71/320/EWG).
-
 422
 
 Funktions- und Wirkprüfung
@@ -14309,11 +14350,11 @@ Die tatsächlich vorhandenen Drücke in den Bremszylindern (pzyl) in Abhängigke
 Die Drücke in den Bremszylindern, die sich bei Ausfall einer Betätigungseinrichtung eines ALB-Reglers ergeben, müssen mit den Angaben in den
 Unterlagen übereinstimmen.
 
-205
+206
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 422.3
 
@@ -14378,13 +14419,11 @@ ABV müssen der Norm 7638 der ISO von 1985 über die Steckvorrichtungen für aut
 
 425.2
 
-Anhänger mit ABV, die mit elektrisch nicht versorgtem ABV die Vor-
-
-206
-
-Technische Anforderungen an Strassenfahrzeuge
+Anhänger mit ABV, die mit elektrisch nicht versorgtem ABV die Vor207
 
 741.41
+
+Strassenverkehr
 
 schriften bezüglich der Zuordnungsbänder und gegebenenfalls die Reibungskurven nicht erfüllen (z. B. Fahrzeuge ohne ALB), dürfen nur von
 Zugfahrzeugen gezogen werden, die mit einer Versorgungseinrichtung für
@@ -14411,11 +14450,11 @@ mit Bremsanlagen, die nicht internationalen Vorschriften entsprechen,
 kann eine Kompositionsprüfung durchgeführt und im Fahrzeugausweis ein
 entsprechender Eintrag vorgenommen werden.
 
-207
+208
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 Anhang 8
 
@@ -14474,12 +14513,11 @@ haben; ihre Enden müssen möglichst an der Karosserie anliegen.
 
 Luft- oder Regenabweiser an Seitenfenstern oder auf dem Dach müssen
 mit einem vorderen und seitlichen Rand versehen sein, der mit einem Radius von mindestens 2,5 mm zurückgebogen oder mit einer entsprechenden Kautschukeinfassung ausgeführt ist. Insektenschilder auf der Bughaube müssen aus elastischem Material bestehen.
-
-208
-
-Technische Anforderungen an Strassenfahrzeuge
+209
 
 741.41
+
+Strassenverkehr
 
 26
 
@@ -14504,13 +14542,13 @@ Lichtschirme dürfen nicht mehr als 3 cm über den vordersten Teil des Abdeckgla
 angebrachte Lichtschirme aus Metall oder anderem festem Material sind
 untersagt.
 
-209
+210
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-Strassenverkehr
-
-Anhang 9332
+Anhang 9336
 
 Massgebliche Innenabmessungen von Fahrzeugen zur Bestimmung der Platzzahl sowie zur Berechnung des Gepäckgewichts
 1
@@ -14571,20 +14609,22 @@ Kopffreiheit
 Bei landwirtschaftlichen Traktoren beträgt die freie Höhe für die Mitfahrersitze, gemessen von der unbelasteten Sitzfläche bis zur Innenseite des
 Kabinendaches oder des Schutzrahmens, mindestens 0,70 m.
 
-332
-
-210
+336
 
 Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352).
 
+211
+
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
+Strassenverkehr
 
 22
-221
 
 Sitzplatzbreite
+
+221
+
 Führersitz
 Für den Führer oder die Führerin muss in der Breite ein freier Raum von
 mindestens 0,65 m bei schweren Motorwagen, Kleinbussen und Schulbussen und mindestens 0,60 m bei den übrigen Motorwagen vorhanden
@@ -14689,11 +14729,11 @@ bei Kleinbussen
 
 0,60 m
 
-211
+212
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 241.3
 
@@ -14779,19 +14819,19 @@ ausgerüstet sind. Fahrzeuge dieser Klasse sind im Hinblick auf die Bequemlichke
 
 ...
 
+213
+
+741.41
+
 312
+
+Strassenverkehr
 
 Bei Gesellschaftswagen muss zwischen den Sitzen ein Längsgang von
 mindestens 0,24 m Breite vorhanden sein. Die Sitze dürfen jedoch nach
 der Fahrzeugmitte verschoben werden, wenn sie unbelastet leicht in ihre
-
-212
-
-741.41
-
-Technische Anforderungen an Strassenfahrzeuge
-
 ursprüngliche Lage bewegt werden können.
+
 32
 
 Belastungen
@@ -14862,12 +14902,6 @@ des unbelasteten Sitzpolsters
 
 0,50 m
 
-0,40 m
-
-0,40 m
-
-0,45 m
-
 331.2
 
 Sitzbänke für zwei oder mehr Fahrgäste
@@ -14875,6 +14909,12 @@ Sitzbänke für zwei oder mehr Fahrgäste
 331.21
 
 Breite des Sitzpolsters
+
+0,40 m
+
+0,40 m
+
+0,45 m
 
 331.22
 
@@ -14901,13 +14941,15 @@ Tiefe des Sitzkissens
 331.4
 
 Höhe des Sitzkissens
-Die Höhe des unbelasteten Sitzpolsters über dem Boden muss im Fussbereich des Fahrgastes so gross sein, dass der Abstand zwischen dem Boden und der waagrechten, den vorderen oberen Teil des Sitzpolsters tangierenden Ebene zwischen 0,40 m und 0,50 m beträgt. Im Bereich der
-213
+Die Höhe des unbelasteten Sitzpolsters über dem Boden muss im Fuss-
+
+214
 
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
+bereich des Fahrgastes so gross sein, dass der Abstand zwischen dem Boden und der waagrechten, den vorderen oberen Teil des Sitzpolsters tangierenden Ebene zwischen 0,40 m und 0,50 m beträgt. Im Bereich der
 Radverkleidungen darf dieser Abstand auf 0,35 m verringert sein.
 331.5
 
@@ -14986,14 +15028,13 @@ Rückspiegels;
 332.18
 
 der Bereich von 0,30 m vor jedem Sitz bzw. 0,225 m bei doppelstöckigen
-Gesellschaftswagen vor den auf den Radkasten quer zur Fahrtrichtung angeordneten Sitzen;
-
-214
+215
 
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
+Strassenverkehr
 
+Gesellschaftswagen vor den auf den Radkasten quer zur Fahrtrichtung angeordneten Sitzen;
 332.19
 
 jeder Teil der Fussbodenoberfläche, auf den kein Rechteck von
@@ -15033,6 +15074,8 @@ Die Gesamtzahl der Plätze (N) ist wie folgt zu berechnen:
 342
 
 343
+
+216
 
 N=A+
 
@@ -15081,13 +15124,11 @@ Q
 Bei Fahrzeugen der Klasse III beträgt der Wert S1 (für stehende Fahrgäste
 zur Verfügung stehende Fläche) 0, da nur sitzende Fahrgäste zulässig sind.
 
-215
-
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
-Anhang 10333
+Anhang 10337
 
 Lichter, Richtungsblinker und Rückstrahler
 1
@@ -15136,7 +15177,7 @@ Seitwärts wirkende
 Rückstrahler, Markierlichter sowie Warnlichter
 an Türen
 Richtungsblinker und mitblinkende Markierlichter
-Retroreflektierende Kennzeichung von Reifen
+Retroreflektierende Kennzeichnung von Reifen
 und Felgen an Fahrrädern und Motorfahrrädern
 
 rot oder gelb
@@ -15170,16 +15211,16 @@ Farbkennwerte
 gelb
 weiss
 
-Das durch die farbigen Abschlussgläser erzeugte Licht ist unter Verwendung einer vom Hersteller oder von der Herstellerin vorgesehenen Glüh333
-
-216
+Das durch die farbigen Abschlussgläser erzeugte Licht ist unter Verwendung einer vom Hersteller oder von der Herstellerin vorgesehenen Glüh337
 
 Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352) und der V vom
 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
 
+217
+
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
+Strassenverkehr
 
 lampe bei der Nennspannung zu prüfen. Das von einem Rückstrahler reflektierte, farbige Licht muss sich bei Verwendung einer weissen Lichtquelle mit einer Farbtemperatur von 2856° Kelvin ergeben. Die Farbwertanteile müssen sich im Farbdreieck der IBC innerhalb folgender Grenzen befinden:
 Weiss
@@ -15249,11 +15290,11 @@ sein.
 Bei Markier- und Parklichtern, die wegen der Bauart oder Verwendung eines Fahrzeugs nicht an den äussersten Stellen angebracht werden können,
 darf der äusserste Punkt der Leuchtfläche nicht mehr als 0,40 m vom Fahrzeugrand entfernt sein. Der Abstand von 0,40 m gilt nicht für Markier-
 
-217
+218
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 lichter an landwirtschaftlichen Motorfahrzeugen. Bei Anhängern darf der
 äusserste Rand der Leuchtfläche der Standlichter seitlich nicht weiter als
@@ -15306,6 +15347,8 @@ Richtungsblinkern
 bei Schluss- und Bremslichtern von Motorrädern, Leicht-, Klein- 0,25 m
 und dreirädrigen Motorfahrzeugen
 
+0,50 m
+
 313
 
 bei Nebel- und Nebelschlusslichtern sowie Rückstrahlern
@@ -15335,18 +15378,16 @@ Abblendlichtern von Fahrzeugen der Klasse N3G
 
 322
 
-bei Stand-, Schluss-, Brems- und Richtungsblinkern sowie bei
-seitlichen Markierlichtern
-
-218
-
-0,50 m
+bei Stand-, Schluss-, Bremslichtern- und Richtungsblinkern
+sowie bei seitlichen Markierlichtern
 
 1,50 m
 
-Technische Anforderungen an Strassenfahrzeuge
+219
 
 741.41
+
+Strassenverkehr
 
 wenn es die Form des Aufbaus erfordert
 
@@ -15442,13 +15483,13 @@ nicht mehr als 0,15 m unter dem unteren Rand der Heckscheibe befinden.
 In jedem Fall muss sich der untere Rand des zusätzlichen Bremslichtes
 über dem oberen Rand der Leuchtfläche der vorgeschriebenen Bremslichter befinden.
 
-2,10 m
+220
 
-219
+2,10 m
 
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
 4
 
@@ -15512,8 +15553,6 @@ Scheinwerferachse auf der Höhe des
 Leuchtfadens waagrecht verläuft und
 nach rechts um 15° ansteigt
 
-220
-
 Motorräder
 Zyl. Inhalt
 > 200 cm3
@@ -15530,11 +15569,13 @@ max. 1,2
 
 max. 1,2
 
+221
+
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
-
 43
+
+Strassenverkehr
 
 Stand- Schluss-, Brems-, Markier- und Parklichter sowie
 Richtungsblinker
@@ -15577,6 +15618,8 @@ nach vorn
 nach hinten
 – gemäss Anordnung IV
 1
+
+222
 
 Lichtstärke in Candela (cd)
 in der optischen Achse
@@ -15651,13 +15694,11 @@ je 25
 Sind Schluss- und Bremslichter gleicher Farbe in einer Vorrichtung vereinigt, so muss die Lichtstärke des Brems-lichtes fünfmal grösser sein als
 diejenige des Schlusslichtes.
 
-221
-
 741.41
 
-44
+Technische Anforderungen an Strassenfahrzeuge
 
-Strassenverkehr
+44
 
 Rückstrahler
 Die Rückstrahlwerte von roten Rückstrahlern müssen mindestens den in
@@ -15687,7 +15728,6 @@ Dreieckige Rückstrahler
 5
 
 ± 10°
-
 0°
 
 ± 5°
@@ -15732,13 +15772,13 @@ Der vertikale Sichtwinkel muss bei allen Fahrzeugarten beidseits der Horizontale
 genügt ein Sichtwinkel von 5° nach unten. Bei zusätzlichen, hoch angeordneten Richtungsblinkern genügt ein Sichtwinkel von 5° nach oben, sofern die Anbauhöhe mindestens 2,10 m beträgt. Bei Anordnung V der
 Ziffer 51 gelten für die mitblinkenden Markierlichter die Sichtwinkel gemäss Ziffern 61 und 62 dieses Anhangs.
 
-222
+223
 
-Technische Anforderungen an Strassenfahrzeuge
+741.41
 
 51
 
-741.41
+Strassenverkehr
 
 Motorwagen
 
@@ -15760,11 +15800,11 @@ Blinker vom vorderen
 Fahrzeugrand höchstens
 1,80 m
 
-223
+224
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 Anordnung IV
 Für alle Fahrzeuge zulässig.
@@ -15787,11 +15827,11 @@ Anordnung I
 Minimalabstand zwischen
 den Blinkern 56 cm
 
-224
-
-Technische Anforderungen an Strassenfahrzeuge
+225
 
 741.41
+
+Strassenverkehr
 
 Anordnung II
 Minimalabstand zwischen
@@ -15808,11 +15848,11 @@ Landwirtschaftliche Traktoren
 
 Anordnung I
 
-225
+226
 
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
 Anordnung II
 Der Wert von 5° für den toten Winkel der Sichtbarkeit
@@ -15828,11 +15868,11 @@ Dieser Wert kann auf 10° erhöht werden, wenn 5° nicht
 eingehalten werden können.
 d ≤ 2,60 m
 
-226
+227
 
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
+Strassenverkehr
 
 Anordnung IV
 Der Wert von 10° für die
@@ -15875,11 +15915,11 @@ vertikalen Sichtwinkel nach unten und nach oben 10° betragen.
 
 Die horizontalen Sichtwinkel müssen bei mitblinkenden seitlichen Markierlichtern der Anordnung V in Ziffer 51 entsprechen. Für vordere und
 
-227
+228
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 hintere Markierlichter müssen sie lediglich nach aussen 80° betragen. Für
 die übrigen Beleuchtungsvorrichtungen richten sich die horizontalen
@@ -15900,11 +15940,11 @@ Für Bremslichter
 
 Für das zusätzliche Bremslicht
 
-228
-
-Technische Anforderungen an Strassenfahrzeuge
+229
 
 741.41
+
+Strassenverkehr
 
 66
 
@@ -15939,11 +15979,11 @@ Die Horizontallinie der Kontrollwand muss sich auf gleicher Höhe über
 dem Boden, die Vertikallinie in gleichem seitlichem Abstand von der
 Fahrzeuglängsachse befinden wie der Glühfaden des zu prüfenden Lichtes.
 
-229
+230
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 72
 
@@ -15971,11 +16011,11 @@ Abblend- und Nebellichter
 Belastung des Fahrzeugs und Abstand der Einstellwand richten sich nach
 folgender Tabelle:
 
-230
+231
 
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
+Strassenverkehr
 
 Fahrzeugkategorie
 
@@ -16067,13 +16107,13 @@ Die Mitte des Lichtbündels muss auf der 7,50 m entfernten Einstellwand
 50 Prozent der Höhe des Lichtfadens über Boden unter der Horizontallinie
 liegen.
 
-231
+232
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
 
-Strassenverkehr
-
-Anhang 11334
+Anhang 11338
 
 Akustische Warn- und Alarmvorrichtungen
 1
@@ -16122,15 +16162,15 @@ Sie sind aus der vollgeladenen Batterie zu speisen. Bei Fahrzeugen ohne
 Batterie muss während der Messung der Motor mit etwa der Hälfte der
 Drehzahl der grössten Motorleistung drehen. Druckluftbetriebene Vorrichtungen sind beim gewöhnlichen Betriebsdruck zu messen.
 
-334
-
-232
+338
 
 Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352).
 
-Technische Anforderungen an Strassenfahrzeuge
+233
 
 741.41
+
+Strassenverkehr
 
 2
 
@@ -16214,11 +16254,11 @@ Warnvorrichtungen für Fahrzeugalarmsysteme
 
 Warnvorrichtungen, die einen Dauerton abgeben, müssen gemäss Ziffer 1
 
-233
+234
+
+Technische Anforderungen an Strassenfahrzeuge
 
 741.41
-
-Strassenverkehr
 
 geprüft sein und ein entsprechendes Prüfzeichen aufweisen.
 62
@@ -16236,13 +16276,13 @@ Für die Ermittlung des höchsten Schalldruckpegels (Lautstärke) gelten dieselb
 Für Warnvorrichtungen, die einen auf- und abschwellenden Ton abgeben,
 beträgt die Mindestlautstärke im Laborversuch (Teil I des ECE-Reglements) 100 dB(A).
 
-234
-
-Technische Anforderungen an Strassenfahrzeuge
+235
 
 741.41
 
-Anhang 12335
+Strassenverkehr
+
+Anhang 12339
 
 Fahrzeugentstörung
 1
@@ -16276,16 +16316,16 @@ Die Entstörung wird als genügend vermutet, wenn bei einer Kontrolle von
 Auge festgestellt werden kann, dass die Zündanlage mit Entstörmitteln
 gemäss Tabelle A in einer nach Tabelle B zulässigen Anordnung ausgerüstet ist.
 
-335
+339
+
+236
 
 Bereinigt gemäss Ziff. II der V vom 2. Sept. 1998 (AS 1998 2352) und der V vom
 6. Sept. 2000, in Kraft seit 15. Okt. 2000 (AS 2000 2433).
 
-235
-
 741.41
 
-Strassenverkehr
+Technische Anforderungen an Strassenfahrzeuge
 
 Tabelle A
 Entstörmittel
@@ -16344,11 +16384,11 @@ Beim Verteiler-Entstörstecker muss der Widerstand möglichst weit in den
 Verteiler-Anschlussturm hineinragen. In den Verteilerkopf eingesetzte Widerstände sind vorzuziehen. Bei Entstörmuffen in HochspannungsZündleitungen darf die freie Leitungslänge bis zum Verteilerkopf 10 mm
 nicht überschreiten.
 
-236
+237
 
 741.41
 
-Technische Anforderungen an Strassenfahrzeuge
+Strassenverkehr
 
 Tabelle B
 Zulässige Entstöranordnungen
@@ -16381,10 +16421,4 @@ B+2+3, B+D, C+2+3, C+D
 
 1 Buchstaben bedeuten «Kerzenseite», Ziffern bedeuten «Verteilerseite» gemäss Tabelle A.
 
-237
-
-741.41
-
 238
-
-Strassenverkehr
