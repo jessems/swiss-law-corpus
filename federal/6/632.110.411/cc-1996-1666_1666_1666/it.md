@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1666_1666_1666"
 title: "Ordinanza del 17 giugno 1996 concernente le aliquote di dazio del formaggio proveniente dalla Comunità europea"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1666_1666_1666/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1666_1666_1666-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1666_1666_1666/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1666_1666_1666-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dalla Comunità europea
 
 632.110.411
 
-del 17 giugno 1996 (Stato 7 novembre 2000)
+del 17 giugno 1996 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 capoverso 3 della legge sulla tariffa delle dogane1,
@@ -31,10 +31,9 @@ Art. 2
 
 Disposizioni concernenti l’origine
 
-1 Le aliquote di dazio figuranti negli allegati 1 e 2 sono applicabili soltanto alle
+1 Le aliquote di dazio figuranti negli allegati 1 e 2 sono applicabili soltanto alle mer-
 
-merci accompagnate da un titolo d’esportazione AGREX della CE. Inoltre, per i
-formaggi Manchego, Roncal e Idiazabal l’aliquota di dazio indicata viene applicata
+ci accompagnate da un titolo d’esportazione AGREX della CE. Inoltre, per i formaggi Manchego, Roncal e Idiazabal l’aliquota di dazio indicata viene applicata
 soltanto se il formaggio corrisponde alla descrizione di cui nell’allegato 3.
 2 Il titolo d’esportazione AGREX deve provare che la totalità dei latticini utilizzati
 
@@ -70,15 +69,16 @@ Tariffa doganale svizzera
 4 La durata di validità dell’allegato 2 è prorogata per le importazioni fino al 31 dicembre 2000.4
 5 La durata di validità dell’allegato 2 è prorogata per le importazioni fino al 31 di-
 
-cembre 2001.5
+cembre 2002.5
 
 4
 5
 
 2
 
-Introdotto dal n. I dell'O del 26 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1729).
-Introdotto dal n. I dell'O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2588).
+Introdotto dal n. I dell’O del 26 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1729).
+Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2588). Nuovo testo giusta il n. I
+dell'O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3341).
 
 Aliquote di dazio del formaggio proveniente dalla CE
 
@@ -145,7 +145,7 @@ fr./100 kg lordi
 
 Le richieste di rimborso relativa ai volumi sdoganati al tasso di 351.60 fr./100 kg lordi o
 456 fr./100 kg lordi nel 1996 devono essere presentate entro il 31 dicembre 1996
-all'ufficio doganale in cui avviene lo sdoganamento.
+all’ufficio doganale in cui avviene lo sdoganamento.
 
 3
 
@@ -218,40 +218,37 @@ Allegato 3
 1 Manchego
 Designazione:
 Zone di produzione:
-Forma, dimensioni,
-peso delle forme:
-Caratteristiche:
-
-Tenore in grasso
-nella sostanza secca:
-Tenore in acqua nel
-formaggio senza
-grasso (asg):
 
 Manchego
 Regione autonoma di Castilla-La Mancha (province di Albacete, Ciudad Real, Cuenca e Toledo)
-Forma cilindrica, praticamente piana. Altezza: 8-12 cm.
+Forma, dimensioni, pe- Forma cilindrica, praticamente piana. Altezza: 8-12 cm.
+so delle forme:
 Diametro: 18-22 cm. Peso delle forme: 2-3,5 kg.
+Caratteristiche:
 Crosta: dura, di colore giallo pallido o verdastro-nerastro;
 pasta soda e compatta, di colore da bianco a avorio-giallastro, che può presentare piccoli buchi ripartiti in modo irregolare. Con aroma e sapore caratteristici. Formaggio a
 pasta dura o semidura, ottenuto esclusivamente con latte
 delle pecore della razza «Manchega», crudo o pastorizzato,
 coagulato con presame naturale o altri enzimi coagulanti
 autorizzati; il latte viene riscaldato a una temperatura compresa tra i 28 e i 32°C per 45-60 minuti. Durata di maturazione minima 60 giorni.
+Tenore in grasso
 almeno 50 per cento
+nella sostanza secca:
+Tenore in acqua nel
+formaggio senza
+grasso (asg):
+
 al massimo 65 per cento
 
 2 Roncal
 Designazione:
-Zone di produzione:
-Forma, dimensioni,
-peso delle forme:
-Caratteristiche:
-
 Roncal
+Zone di produzione:
 Provincia di Navarra
-Forma cilindrica, praticamente piana. Altezza: 8-12 cm.
+Forma, dimensioni, pe- Forma cilindrica, praticamente piana. Altezza: 8-12 cm.
+so delle forme:
 Diametro: 18-22 cm. Peso delle forme: 2-3,5 kg.
+Caratteristiche:
 Formaggio con denominazione d’origine. Crosta: dura,
 di colore giallo pallido o verdastro-nerastro; pasta soda e
 compatta, di colore da bianco a avorio-giallastro, che può
@@ -280,22 +277,13 @@ al massimo 65 per cento
 3 Idiazabal
 Designazione:
 Zone di produzione:
-Forma, dimensioni,
-peso delle forme:
-Caratteristiche:
-
-Tenore in grasso
-nella sostanza secca:
-Tenore in acqua nel
-formaggio senza
-grasso (asg):
-
-6
 
 Idiazabal
 Regione di Urbia, Aralar, Urbasa, Andia e Monte San Donato nonché province di Guipuzcoa, Navarra e Alava
-Forma cilindrica leggermente bombata. Altezza: 8-12 cm.
+Forma, dimensioni, pe- Forma cilindrica leggermente bombata. Altezza: 8-12 cm.
+so delle forme:
 Diametro: 16-25 cm. Peso delle forme: 1-3 kg.
+Caratteristiche:
 Formaggio con denominazione d’origine. Crosta: dura, liscia e di colore giallo. Talvolta i formaggi vengono affumicati per una decina di giorni e la crosta assume allora un
 colore arancio-bruno. Pasta soda di colore giallo sporco,
 che può presentare piccoli buchi ripartiti in modo irregolare. Con aroma e sapore caratteristici. Formaggio a pasta
@@ -304,5 +292,12 @@ delle pecore delle razze Laxca e Carranzana, coagulato
 con presame naturale o altri enzimi coagulanti autorizzati;
 il latte viene riscaldato a una temperatura di 38°C per 8-10
 minuti. Durata di maturazione minima 60 giorni.
+Tenore in grasso
 almeno 50 per cento
+nella sostanza secca:
+Tenore in acqua nel
 al massimo 65 per cento
+formaggio senza
+grasso (asg):
+
+6
