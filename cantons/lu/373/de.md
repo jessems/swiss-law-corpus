@@ -1,0 +1,276 @@
+---
+jurisdiction: "LU"
+number: "373"
+title: "Verordnung über den Gebührenbezug im Zivilschutz"
+lang: "de"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/54275/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10202"
+format: "pdf"
+---
+
+Nr. 373
+Verordnung
+über den Gebührenbezug im Zivilschutz
+vom 24. Juni 1988 (Stand 1. Januar 2004)
+
+Der Regierungsrat des Kantons Luzern,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, und § 194
+Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 2,
+auf Antrag des Militärdepartementes, *
+beschliesst:
+
+1 Allgemeine Bestimmungen
+§ 1
+
+Zuständigkeit
+Die in der Sache zuständige Behörde erhebt für die in der Verordnung aufgeführten
+amtlichen Verrichtungen im Bereich des Zivilschutzes Gebühren.
+1
+
+§ 2
+
+Gebührenpflicht
+Wer in seinem eigenen Interesse oder durch sein Verhalten eine amtliche Verrichtung
+im Bereich des Zivilschutzes veranlasst hat, ist zur Bezahlung der Gebühren verpflichtet.
+1
+
+§ 3
+1
+
+Bemessung
+Die Bemessung der Gebühr erfolgt nach festen Ansätzen oder nach Zeitaufwand.
+
+2
+
+Wird die Gebühr nach Zeitaufwand berechnet, ist von einem Stundenansatz von 100
+Franken pro Person auszugehen. *
+
+1
+2
+
+*
+
+SRL Nr. 680
+SRL Nr. 40
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 1988 113
+
+2
+
+Nr. 373
+
+§ 4*
+
+Übrige Kosten
+Zu den Gebühren werden die Ausfertigungskosten, die Beweiskosten und die ausserordentlichen Auslagen in Rechnung gestellt. Die normalen Auslagen sind in den Gebührenansätzen pauschal enthalten.
+1
+
+2 Gebühren für Verrichtungen im Zusammenhang
+mit Schutzräumen und Schutzmassnahmen *
+§ 5*
+1
+
+Verfügung
+Für jede Verfügung wird eine Gebühr von mindestens 200 Franken erhoben.
+
+§ 6*
+
+Abnahmegebühren
+Für die Abnahme der Schutzräume beträgt die Gebühr je nach Anzahl der Schutzplätze:
+a.
+bis 25:
+Fr. 100.–
+b.
+bei 26–50:
+Fr. 120.–
+c.
+bei 51–75:
+Fr. 140.–
+d.
+bei 76–100:
+Fr. 150.–
+e.
+bei 101–150:
+Fr. 175.–
+f.
+bei 151–200:
+Fr. 200.–
+2
+Für jede Nachkontrolle wird eine Gebühr von 100 Franken erhoben.
+1
+
+§ 7*
+
+Nachkontrolle bei periodischer Schutzraumkontrolle
+Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle durch die Organe des Zivilschutzes der Gemeinden nötig wird, beträgt die
+Gebühr 100 Franken.
+1
+
+3…*
+§ 8*
+
+…
+
+§ 9*
+
+…
+
+Nr. 373
+
+3
+
+4 Übergangs- und Schlussbestimmungen
+§ 10
+
+Übergangsbestimmung
+Diese Verordnung ist auf alle Verfahren, die im Zeitpunkt des Inkrafttretens noch nicht
+abgeschlossen sind, anwendbar.
+1
+
+§ 11
+1
+
+Inkrafttreten
+Diese Verordnung tritt am 1. September 1988 in Kraft. Sie ist zu veröffentlichen.
+
+4
+
+Nr. 373
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Ingress
+§ 3 Abs. 2
+§4
+Titel 2
+§5
+§6
+§7
+Titel 3
+§8
+§9
+
+Beschlussdatum
+24.06.1988
+16.12.1997
+16.12.2003
+16.12.1997
+16.12.1997
+16.12.2003
+16.12.2003
+16.12.2003
+16.06.1995
+16.06.1995
+16.06.1995
+
+Inkrafttreten
+01.09.1988
+01.01.1998
+01.01.2004
+01.01.1998
+01.01.1998
+01.01.2004
+01.01.2004
+01.01.2004
+01.07.1995
+01.07.1995
+01.07.1995
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+Fundstelle G
+G 1988 113
+G 1997 451
+G 2003 411
+G 1997 451
+G 1997 451
+G 2003 411
+G 2003 411
+G 2003 411
+G 1995 250
+G 1995 250
+G 1995 250
+
+Nr. 373
+
+5
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+24.06.1988
+16.06.1995
+16.06.1995
+16.06.1995
+16.12.1997
+16.12.1997
+16.12.1997
+16.12.2003
+16.12.2003
+16.12.2003
+16.12.2003
+
+Inkrafttreten
+01.09.1988
+01.07.1995
+01.07.1995
+01.07.1995
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+Element
+Erlass
+Titel 3
+§8
+§9
+Ingress
+§4
+Titel 2
+§ 3 Abs. 2
+§5
+§6
+§7
+
+Änderung
+Erstfassung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 1988 113
+G 1995 250
+G 1995 250
+G 1995 250
+G 1997 451
+G 1997 451
+G 1997 451
+G 2003 411
+G 2003 411
+G 2003 411
+G 2003 411
