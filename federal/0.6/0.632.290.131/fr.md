@@ -1,0 +1,623 @@
+---
+jurisdiction: "CH"
+sr: "0.632.290.131"
+eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
+title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
+lang: "fr"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20020101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Texte original
+
+0.632.290.131
+Accord complémentaire
+à l’«Accord concernant les produits horlogers
+entre la Confédération suisse et la Communauté
+économique européenne ainsi que les Etats membres»
+Conclu le 20 juillet 1972
+Approuvé par l’Assemblée fédérale le 27 septembre 19721
+Instrument de ratification déposé par la Suisse le 21 décembre 1972
+Entré en vigueur pour la Suisse le 1er janvier 1973
+
+(Etat le 26 mars 2002)
+
+Le Conseil fédéral suisse,
+d’une part,
+Le Conseil des communautés européennes
+d’autre part,
+Considérant qu’un Accord concernant les produits horlogers entre la Confédération
+suisse et la Communauté économique européenne ainsi que ses Etats membres a été
+signé à Genève le 30 juin 19672,
+Considérant qu’il importe pour le bon fonctionnement de cet Accord de prendre des
+dispositions complémentaires,
+Considérant l’Ordonnance du Conseil fédéral suisse du 23 décembre 19713 réglant
+l’utilisation du nom «Suisse» pour les montres,
+Considérant l’étroite coopération industrielle dans le domaine horloger entre la
+Suisse et la Communauté économique européenne,
+Prenant acte de la suppression, en même temps que l’entrée en vigueur du présent
+Accord, des primes de rationalisation accordées par Ebauches S.A. et l’ASUAG et
+de l’abolition simultanée du contingent visé au point B 3 b de l’Accord précité,
+Sont convenus de ce qui suit:
+
+Art. 1
+Les réductions tarifaires prévues aux articles premier et 5 de l’Accord du 30 juin
+19674 entrent en vigueur en même temps que le présent Accord.
+Art. 2
+Afin que soit considérée comme suisse une montre dont le mouvement est de fabrication suisse pour 50% au moins de la valeur de toutes les pièces constitutives y
+compris le coût de l’assemblage en vertu de l’article 2, alinéa 2 b, de l’Ordonnance
+
+RO 1972 3373; FF 1972 II 645
+1
+RO 1972 3168
+2
+RS 0.632.290.13
+3
+RS 232.119
+4
+RS 0.632.290.13
+
+1
+
+0.632.290.131
+
+Tarifs douaniers
+
+du Conseil fédéral suisse du 23 décembre 19715 réglant l’utilisation du nom
+«Suisse» pour les montres, une procédure de certification est établie entre la Suisse
+et la Communauté selon les règles suivantes:
+1. Les ébauches de mouvements de montres fabriquées dans la Communauté dont la
+liste figure en annexe à l’Accord, ainsi que les parties réglantes et autres pièces
+constitutives de mouvements de montres fabriquées dans la Communauté et complémentaires des ébauches de fabrication suisse ou communautaire, sont considérées
+de qualité équivalente à celle des ébauches et pièces de fabrication suisse ayant des
+caractéristiques techniques comparables. Il est entendu que les montres et mouvements de montres assemblés à partir de ces ébauches et pièces doivent satisfaire aux
+exigences du contrôle technique légal en Suisse.
+2. La liste des ébauches fabriquées dans la Communauté prévue au paragraphe 1 du
+présent article sera régulièrement mise à jour selon les modalités suivantes:
+a)
+
+La demande d’inscription de nouveaux calibres d’ébauches sur la liste est
+adressée à la Chambre Suisse de l’Horlogerie par les organisations horlogères de la Communauté ou tout fabricant d’ébauches établi dans la Communauté. La requête est accompagnée d’une fiche technique décrivant le calibre
+d’ébauches. La Chambre Suisse de l’Horlogerie inscrit sans délai le ou les
+nouveaux calibres sur ladite liste. Dans les cas où l’inscription serait demandée pour un calibre d’ébauches ayant déjà été utilisé en Suisse et ayant subi
+des échecs au contrôle technique légal en Suisse, la Chambre Suisse de
+l’Horlogerie peut contester l’inscription. Dans cette éventualité, le requérant
+peut recourir à la procédure prévue au paragraphe 3 du présent article.
+
+b)
+
+Le retrait de calibres d’ébauches figurant sur la liste est communiqué à la
+Chambre Suisse de l’Horlogerie par les organisations horlogères communautaires ou par le fabricant qui en avait antérieurement demandé l’inscription.
+
+c)
+
+Dans le cas où les exigences du contrôle technique légal en Suisse ne seraient pas satisfaisantes, la Chambre Suisse de l’Horlogerie peut demander la
+radiation des calibres d’ébauches concernés figurant sur la liste et notifie
+cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
+peut recourir à la procédure prévue au paragraphe 3 du présent article dans
+un délai de deux mois.
+
+d)
+
+Toute demande portant sur la modification de la liste selon les lettres a, b et
+c ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre
+Suisse de l’Horlogerie.
+
+3. En cas de contestation de l’équivalence de la qualité, la Commission Mixte prévue à l’article 9 de l’Accord du 30 juin 19676 est saisie sans délai par toute partie
+intéressée.
+De sa propre initiative, la partie la plus diligente demande une expertise conjointe à
+l’Institut pour le contrôle officiel de la qualité dans l’industrie horlogère suisse et à
+
+5
+6
+
+2
+
+RS 232.119
+RS 0.632.290.13
+
+Produits horlogers - Ac. complémentaire avec la CEE
+
+0.632.290.131
+
+un Institut correspondant qualifié de la Communauté désigné par la partie intéressée
+de la Communauté.
+Les Instituts disposent d’un délai de trois mois pour procéder à l’expertise requise.
+En vue de cette expertise, les Instituts s’entendent pour prélever deux lots de montres ou de mouvements de montres suffisamment représentatifs et ne dépassant pas,
+en principe, chacun, 50 montres ou mouvements, l’un dans une entreprise suisse,
+l’autre dans une entreprise communautaire.
+Après contrôle de ces lots selon les normes du contrôle technique légal en Suisse, les
+Instituts comparent leurs résultats et établissent à l’intention de la Commission
+Mixte un rapport commun avec leurs conclusions et avec leurs propositions éventuelles.
+La Commission Mixte se saisit de ce rapport dès la réunion suivante.
+Art. 3
+L’Accord ainsi que la liste y annexée sont publiés dans les journaux officiels des
+Parties Contractantes et communiqués aux fabricants d’horlogerie par les organisations professionnelles intéressées.
+Les modifications de la liste annexée font l’objet des mêmes publications et communications.
+Tous les trois ans au moins, à compter de l’entrée en vigueur de l’Accord, la Commission Mixte procède à la refonte de la liste pour tenir compte des inscriptions et
+radiations intervenues entre-temps. La liste ainsi refondue fait l’objet des mêmes publications et communications.
+Tous renseignements complémentaires peuvent être obtenus auprès des organisations professionnelles intéressées.
+Art. 4
+L’Accord peut être dénoncé par chaque Partie Contractante moyennant un préavis
+de douze mois.
+Art. 5
+L’Accord sera conclu et ratifié par les Parties Contractantes en conformité de leurs
+règles constitutionnelles respectives.
+Le présent Accord entre en vigueur le 1er janvier 1973 à condition que les instruments de ratification des Parties Contractantes aient été échangés avant cette date.
+Au cas où l’échange des instruments de ratification a lieu entre le 1er janvier et le 30
+novembre 1973, l’Accord entre en vigueur le premier jour du deuxième mois suivant
+cet échange.
+
+3
+
+0.632.290.131
+
+Tarifs douaniers
+
+Fait à Bruxelles le 20 juillet 1972 en double exemplaire.
+Pour le
+Conseil fédéral suisse:
+
+Pour le Conseil
+des Communautés européennes:
+
+Raymond Probst
+
+Th. C. Hijzen
+
+4
+
+Produits horlogers - Ac. complémentaire avec la CEE
+
+0.632.290.131
+
+Annexe7
+
+Liste prévue à l’article 2
+Calibres équivalents
+Société Cattin
+63/4 ×8 C 81
+83/4 C 86–800
+83/4 C 86–810
+101/2 C 86–1000
+101/2 C 86–1010
+111/2 C 80
+111/2 C 80
+111/2 C 86–1100
+111/2 C 86–1110
+63/4×8 C 64
+63/4×8 C 64
+101/2–111/2 C 66
+101/2–111/2 C 66
+
+Quartz analogique, sans seconde
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, calendrier
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, calendrier
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, calendrier
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, calendrier
+Echappement à chevilles, sans seconde, 18 000 A/h
+Echappement à chevilles, sans seconde, calendrier, 18 000 A/h
+Echappement à chevilles, seconde au centre, 18 000 A/h
+Echappement à chevilles, seconde au centre, calendrier,
+18 000 A/h
+
+France ébauches
+51/2–63/4 FE 68 A
+63/4–8 FE 163
+63/4–8 FE 163.3
+83/4 FE 163.1
+83/4 FE 163.4
+101/2–111/2 233/68 E 21
+101/2 FE 233/72 E21
+111/2 FE 233/69 E 21
+111/2 FE 140 C
+111/2 FE 140.1 C
+111/2 FE 140.2 C
+111/2 FE 5601
+111/2 FE 5602
+111/2 FE 5606
+111/2 FE 5611
+111/2 FE 5612
+111/2 FE 5616
+13 FE 5618
+51/2–63/4 FE 5020
+51/2–63/4 FE 5120
+51/2–63/4 FE 5124
+51/2–63/4 FE 5130
+51/2–63/4 FE 5180
+51/2–63/4 FE 5184
+51/2–63/4 FE 6820
+63/4–8 FE 6120
+63/4–8 FE 6130
+63/4–8 FE 6220
+7
+
+Ancre, sans seconde, 21 600 A/h
+Ancre, sans seconde, 21 600 A/h
+Ancre, seconde au centre, 21 600 A/h
+Ancre, sans seconde, date, 21 600 A/h
+Ancre, seconde au centre, date, 21 600 A/h
+Ancre, petite seconde, 21 600 A/h
+Ancre, petite seconde, date, 21 600 A/h
+Ancre, petite seconde, date, 21 600 A/h
+Ancre, seconde au centre, 21 600 A/h
+Ancre, seconde au centre, date, 21 600 A/h
+Ancre, seconde au centre, jour et date, 21 600 A/h
+Ancre, seconde au centre, date, 21 600 A/h
+Ancre, seconde au centre, jour et date, 21 600 A/h
+Ancre, seconde au centre, date et mois, 21 600 A/h
+Ancre, automatique, seconde au centre, date, 21 600 A/h
+Ancre, automatique, seconde au centre, jour et date, 21 600 A/h
+Ancre, automatique, seconde au centre, mois et date, 21 600 A/h
+Ancre, automatique, seconde au centre, jour et date, 21 600 A/h
+Quartz analogique, sans seconde
+Quartz analogique, sans seconde
+Quartz analogique, sans minute, sans seconde, heure sur 24 h
+Quartz analogique, seconde au centre
+Quartz analogique, sans seconde, mise à l’heure électrique
+Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
+électrique
+Quartz analogique, sans seconde
+Quartz analogique, sans seconde
+Quartz analogique, seconde au centre
+Quartz analogique, sans seconde
+
+Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 mai 1994
+(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866), la
+modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999 (RO 2000 82)
+et les modifications entrées en vigueur le 1er janv. 2002 (RO 2002 81 454).
+
+5
+
+0.632.290.131
+63/4–8 FE 6230
+63/4–8 FE 6320 A
+63/4–8 FE 6380
+63/4–8 FE 6920
+63/4–8 FE 6930
+63/4–8 FE 6980
+83/4 FE 7020
+83/4 FE 7021
+83/4 FE 7022
+83/4 FE 7023
+83/4 FE 7027
+83/4 FE 7029
+83/4 FE 7037
+83/4 FE 70200
+83/4 FE 70210
+83/4 FE 70220
+83/4 FE 70290
+101/2 FE 7120
+101/2 FE 7121
+101/2 FE 7122
+101/2 FE 7123
+101/2 FE 7127
+101/2 FE 7129
+101/2 FE 71200
+101/2 FE 71210
+101/2 FE 71220
+101/2 FE 71290
+101/2 FE 7930
+101/2 FE 7931
+101/2 FE 9930
+101/2 FE 9931
+101/2 FE 10021
+101/2 FE 10030
+101/2 FE 10031
+101/2 FE 10032
+101/2 FE 10034
+101/2 FE 10060
+111/2 FE 7220
+111/2 FE 7221
+111/2 FE 7222
+111/2 FE 7223
+111/2 FE 7224
+111/2 FE 7227
+111/2 FE 7228
+111/2 FE 7229
+111/2 FE 7234
+111/2 FE 7237
+111/2 FE 11021
+111/2 FE 11030
+111/2 FE 11031
+111/2 FE 11032
+111/2 FE 11522
+111/2 FE 11536
+111/2 FE 11539
+111/2 FE 11549
+
+6
+
+Tarifs douaniers
+
+Quartz analogique, seconde au centre
+Quartz analogique, sans seconde
+Quartz analogique, sans seconde, mise à l’heure électrique
+Quartz analogique, sans seconde
+Quartz analogique, seconde au centre
+Quartz analogique, sans seconde, mise à l’heure électrique
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, date à aiguille
+Quartz analogique, seconde au centre, date et lune/soleil
+Quartz analogique, seconde au centre, date et phases de lune
+Quartz analogique, seconde au centre, date, double indication de
+l’heure (12 et 24 h)
+Quartz analogique, petite seconde
+Quartz analogique, petite seconde, date
+Quartz analogique, petite seconde, jour et date
+Quartz analogique, petite seconde, date et phases de lune
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, date à aiguille
+Quartz analogique, seconde au centre, date et lune/soleil
+Quartz analogique, seconde au centre, date et phases de lune
+Quartz analogique, petite seconde
+Quartz analogique, petite seconde, date
+Quartz analogique, petite seconde, jour et date
+Quartz analogique, petite seconde, date et phases de lune
+Quartz analogique, seconde par disque
+Quartz analogique, seconde par disque, date
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, date
+Quartz analogique, sans seconde, date
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, indication sur 24 h
+Quartz analogique, seconde au centre, alarme à aiguille
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, date à aiguille
+Quartz analogique, seconde au centre, date et deuxième fuseau
+Quartz analogique, seconde au centre, date et lune/soleil
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, date et phases de lune
+Quartz analogique, date et deuxième fuseau à aiguille
+Quartz analogique, seconde au centre, date, double indication de
+l’heure (12 et 24)
+Quartz analogique, sans seconde, date
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, jour, date et mois
+Quartz analogique, seconde au centre, jour, date et phases de lune
+Quartz analogique, seconde au centre, jour, date, mois et phases de
+lune
+
+Produits horlogers - Ac. complémentaire avec la CEE
+
+111/2 FE 11599
+13 FE 7321
+13 FE 7322
+13 FE 7328
+22,4 mm×20,5 mm
+FE 3 DA
+111/2 FE 41131
+111/2 FE 42131
+
+0.632.290.131
+
+Quartz analogique, seconde au centre, phases de lune, heure marée
+et amplitude marée
+Quartz analogique, seconde au centre, date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, sans seconde, digital avec alarme
+Ancre, automatique, seconde au centre, date, 28 800 A/h
+Ancre, automatique, seconde au centre, date, 28 800 A/h
+
+Société ISA SA
+ISA - 138/103 - 83/4’’’
+ISA 268/310, 63/4×8
+ISA 268/320, 63/4×8
+ISA K62/10 et 20/6,
+63/4×8
+ISA K62/310, 63/4×8
+ISA K62/320, 63/4×8
+ISA - K 63/302 - 13"
+ISA 369/11, 63/4×8
+ISA 389/11, 83/4
+ISA 389/31, 83/4
+ISA 389/41, 83/4
+ISA 389/81, 83/4
+ISA 307/30, 101/2
+ISA 307/40, 101/2
+ISA 307/80, 101/2
+ISA 317/30, 111/2
+ISA 317/40, 111/2
+ISA 317/80, 111/2
+ISA 8162 - 111/2’’’
+
+Quartz analogique avec seconde au centre et date Hauteur 1,95 mm sur pont.
+Quartz analogique, 2 aiguilles, électroset par poussoir latéral
+Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, électroset par poussoir latéral
+Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
+quartz analogique pour 3 aiguilles et digital (LCD)
+multifonctions dont réveil"
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles, date
+Quartz analogique, 3 aiguilles, date, jour
+Quartz analogique, 3 aiguilles, date, diurne et nocturne
+Quartz analogique, 3 aiguilles, date
+Quartz analogique, 3 aiguilles, date, jour
+Quartz analogique, 3 aiguilles, date, diurne et nocturne
+Quartz analogique, 3 aiguilles, date
+Quartz analogique, 3 aiguilles, date, jour
+Quartz analogique, 3 aiguilles, date, diurne et nocturne
+Chronographe quartz analogique avec compteurs en secondes et
+minutes par tranches de 30 minutes durant 5 heures + date par
+quantième et jour par aiguille - hauteur 4,3 mm.
+
+Société Parrenin
+51/2–63/4 HP 6553
+63/4–8 HP 6060
+63/4–8 HP 6060
+63/4–8 HP 6653
+83/4 HP 6870
+83/4 HP 6871
+101/2 HP 6881
+101/2 HP 6884
+111/2 HP 6640 B
+111/2 HP 6641 B
+111/2 HP 6641 B
+18 HP×40
+11 HP 740 D
+11 HP 741 D
+111/2 HP 1640 D
+111/2 HP 1641 D
+12 HP 2640 D
+12 HP 2641 D
+131/2 HP 3640 D
+131/2 HP 3641 D
+
+Quartz analogique, 3 aiguilles, épaisseur 2,85 mm
+Quartz analogique, sans seconde
+Quartz analogique, sans seconde, épaisseur 2,75 mm
+Quartz analogique, 3 aiguilles, épaisseur 2,85
+Quartz analogique, seconde au centre
+Quartz analogique, seconde au centre, date
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles, phase de lune
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles et date
+Ancre, petite seconde, 18 000 A/h
+Echappement à chevilles, trotteuse centrale, 18 000 A/h
+Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
+Echappement à chevilles, trotteuse centrale, 18 000 A/h
+Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
+Echappement à chevilles, trotteuse centrale, 18 000 A/h
+Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
+Echappement à chevilles, trotteuse centrale, 18 000 A/h
+Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
+
+7
+
+0.632.290.131
+
+Tarifs douaniers
+
+Hanhart GmbH
+19″ 111
+19″ 112
+19″ 115
+19″ 116
+19″ 121
+19″ 122
+19″ 125
+19″ 126
+19″ 141
+19″ 152
+19″ 164
+19″ 174
+19″ 185
+19″ 135
+19″ 137
+
+Compteur simple capacité, 15/30 min., Echap. à goupilles
+Compteur simple capacité, 15/30 min., Echap. à goupilles
+Compteur simple capacité, 15/30 min., Echap. ancre
+Compteur simple capacité, 15/30 min., Echap. ancre
+Compteur d’addition capacité, 15/30 min., Echap. à goupilles
+Compteur d’addition capacité, 15/30/60 min., Echap. à goupilles
+Compteur d’addition capacité, 15/30/60 min., Echap. ancre
+Compteur d’addition capacité, 15/30/40 min., Echap. ancre
+Compteur d’addition capacité, 15/30/60 min., Echap. à goupilles
+Compteur d’addition capacité, 30 min., Echap. à goupilles
+Compteur d’addition capacité, 5/10 min., Echap. à goupilles
+Compteur d’addition capacité, 15/30 min., Echap. à goupilles
+Compteur d’addition capacité, 30/60 min., Echap. ancre
+Compteur avec rattrapante capacité, 15/30 min., Echap. ancre
+Compteur avec rattrapante capacité, 15/30 min., Echap. ancre
+
+PUW
+33/4×6 PUW 211
+51/2×8 PUW 111
+63/4×8 PUW 900
+63/4×8 PUW 910
+51/2 PUW 500
+51/2 PUW 510
+73/4 PUW 920
+73/4 PUW 921
+73/4 PUW 922
+83/4 PUW 930
+83/4 PUW 931
+83/4 PUW 932
+101/2 PUW 241
+101/2 PUW 242
+101/2 PUW 243
+111/2 PUW 250
+111/2 PUW 251
+111/2 PUW 253
+111/2 PUW 256
+111/2 PUW 257
+111/2 PUW 258
+111/2 PUW 259
+63/4×8 PUW 300
+63/4×8 PUW 310
+111/2 PUW 255
+
+Quartz analog., ohne Sekunde, Höhe 1,90 mm
+Quartz analog., ohne Sekunde, Höhe 1,20 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Kalender, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Kalender, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Day-Date, Höhe 3,00 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Day-Date, Höhe 3,00 mm
+Quartz analog., Mittelsekunde Multifunktion, Höhe 3,50 mm
+Quartz analog., kl. Sekunde Multifunktion, Höhe 3,50 mm
+Quartz analog., kl. Sekunde Multifunktion, Höhe 3,50 mm
+Quartz analog., Mittelsekunde, Multifunktion, Höhe 3,50 mm
+Quartz analog., Mittelsekunde, Höhe 2,75 mm
+Quartz analog., ohne Sekunde, Höhe 2,75 mm
+Quartz analog., Mittelsekunde Multifunktion, Höhe 3,50 mm
+
+Glashütte
+111/2 1–10–30
+
+Ancre automatique, hauteur 4,2 mm, 22 rubis.
+
+Société Comexhor Feba
+63/4×8" 6235
+63/4×8" 62351
+73/4" 2721
+83/4" 2831
+83/4" 2821
+101/2" 2021
+111/2" 2121
+
+8
+
+quartz analogique avec seconde au centre entraînée
+à 120 pas/min. avec couple renforcé
+quartz analogique avec support rond diamètre 26,2 mm pour disque
+entraîné à 120 pas/min. avec couple renforcé
+quartz analogique sans seconde et avec date
+quartz analogique avec seconde et avec date
+quartz analogique sans seconde et avec date
+quartz analogique sans seconde et avec date
+quartz analogique sans seconde et avec date
