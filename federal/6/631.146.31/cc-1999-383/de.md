@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031101-de-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 11. November 2003)
+vom 20. September 1999 (Stand am 16. Dezember 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -211,8 +211,8 @@ vom 31. Mai 2002 (AS 2002 1473 1475), vom 27. Juni 2002 (AS 2002 1768), vom
 9. Mai 2003 (AS 2003 1194), vom 30. Mai 2003 (AS 2003 1559), vom 5. Juni 2003
 (AS 2003 1636), vom 30. Juni 2003 (AS 2003 2178), vom 29. Juli 2003 (AS 2003 2573)
 vom 31. Juli 2003 (AS 2003 2674), vom 27. Aug. 2003 (AS 2003 3241), vom 29. Aug.
-2003 (AS 2003 3367), vom 26. Sept. 2003 (AS 2003 3519) und vom 31. Okt. 2003
-(AS 2003 3979).
+2003 (AS 2003 3367), vom 26. Sept. 2003 (AS 2003 3519), vom 31. Okt. 2003
+(AS 2003 3979) und vom 28. Nov. 2003 (AS 2003 4343).
 
 3
 
@@ -660,7 +660,8 @@ Zwecken
 zu technischen
 Zwecken
 – – von anderem Getreide
-20 29 – – – von Roggen, Mengkorn oder zu technischen
+20 29 – – – von Roggen, Mengkorn oder
+zu technischen
 Triticale
 Zwecken
 20 99 – – – von anderem Getreide
@@ -721,19 +722,21 @@ gemahlen
 geschält, gerollt, geschnitten oder
 geschrotet)
 22 20 – – von Hafer
-22 20
-22 20
-
-23 90
-23 90
-
-23 90
-29 19
-29 19
-
-29 22
-29 22
-29 32
+22 20 – – von Hafer
+22 20 – – Mahlhafer, geschält, noch ca. 10 %
+ungeschälte Körner enthaltend
+23 90 – – von Mais
+23 90 – – Maisgrütze, d.h. grob gebrochene
+(geschrotete) Maiskörner, entkeimt
+und geschliffen
+23 90 – – Maiskörner geschrotet
+– – von anderem Getreide
+29 19 – – – Dinkel entspelzt (gerollt)
+29 19 – – – Weizen, Roggen, Mengkorn oder
+Triticale, geschält oder gerollt
+29 22 – – – von Hirse
+29 22 – – – von Hirse
+29 32 – – von Gerste
 
 8
 
@@ -759,65 +762,50 @@ Zwecken
 
 zur menschlichen
 Ernährung ohne Futtermittelanfall
-– – von Hafer
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
-– – Mahlhafer, geschält, noch ca.
 zur Herstellung von
-10 %
 fertigen Haferprodukten
-ungeschälte Körner enthaltend für die menschliche
+für die menschliche
 Ernährung
-– – von Mais
 zur menschlichen
 Ernährung ohne Futtermittelanfall
-– – Maisgrütze, d.h. grob gebrochene zur Herstellung von
-(geschrotete) Maiskörner,
+zur Herstellung von
 Corn-Flakes
-entkeimt
-und geschliffen
-– – Maiskörner geschrotet
-zu technischen
-Zwecken
-– – von anderem Getreide
-– – – Dinkel entspelzt (gerollt)
-zur menschlichen
-Ernährung
-– – – Weizen, Roggen, Mengkorn
-zu technischen
-oder
-Zwecken
-Triticale, geschält oder
-gerollt
-– – – von Hirse
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-– – – von Hirse
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-– – von Gerste
-zur Herstellung von
-
-10.—
-
-10.—
 
 16.20
+
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung
+zu technischen
+Zwecken
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+
+10.—
+
+10.—
+
 15.60
 —.60
 
 10.—
 4.50
-
 1.—
 110.—
 40.—
-
 4.—
 10.—
-16.20
+14.40
 
 631.146.31
 
@@ -827,29 +815,13 @@ Tarifnummer
 
 Warenbezeichnung
 
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-Nahrungsmitteln mit
-Futtermittelanfall
 29 32 – – von Gerste
 29 99 – – – von anderem Getreide
 29 99 – – – von anderem Getreide
-30 89 –
-
-Weizenkeime, ganz, gequetscht,
+30 89 – Weizenkeime, ganz, gequetscht,
 in Flocken oder gemahlen
-
-30 89 –
-
-Weizenkeime
-
-30 89 –
-
-Getreidekeime, ganz, gequetscht,
+30 89 – Weizenkeime
+30 89 – Getreidekeime, ganz, gequetscht,
 in Flocken oder gemahlen
 1107.
 Malz, auch geröstet
@@ -872,25 +844,14 @@ Malz, auch geröstet
 1108.
 Stärke
 11 90 – Weizenstärke
-11 90 –
+11 90 – Weizenstärke
+12 90 – Maisstärke
+12 90 – Maisstärke
+13 90 – Kartoffelstärke
+14 90 – Maniokstärke
+19 99 – andere Stärken
 
-Weizenstärke
-
-12 90 –
-
-Maisstärke
-
-12 90 –
-
-Maisstärke
-
-13 90 –
-
-Kartoffelstärke
-
-14 90 –
-
-Maniokstärke
+Verwendung
 
 zur menschlichen
 Ernährung ohne Futtermittelanfall
@@ -931,6 +892,12 @@ zu technischen
 Zwecken
 zu technischen
 Zwecken
+zu technischen
+Zwecken
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 10.—
 10.—
@@ -955,20 +922,32 @@ Zwecken
 1.50
 1.—
 1.—
+1.—
 
 9
 
 631.146.31
 
-Tarifnummer
-
 Zollordnung im allgemeinen
+
+Tarifnummer
 
 Warenbezeichnung
 
-19 99 – andere Stärken
+Verwendung
 
 1201.
+
+Sojabohnen
+
+zur Ölgewinnung und
+Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+zur Ölgewinnung und
+Herstellung von
+Produkten der
+Tarifnummer 2103.9000
 
 1206.
 
@@ -978,8 +957,6 @@ Warenbezeichnung
 00 24
 00 53
 00 54
-
-Sojabohnen
 
 Sonnenblumensamen
 
@@ -1024,30 +1001,13 @@ Fette und Öle und ihre Fraktionen, von
 1504.
 Lebertran
 10 91
+1506.
 
 10
 
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-zu technischen
-Zwecken
-
-1.—
-
-zur Ölgewinnung und
-Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-zur Ölgewinnung und
-Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-
-—.10
+Andere tierische Fette und Öle und ihre
+00 91 Fraktionen, auch raffiniert, aber nicht
+00 99 chemisch modifiziert
 
 als Einstreue für Ställe
 oder zur Herstellung
@@ -1059,6 +1019,12 @@ Cellulose-Azetat und
 Viskose
 zur Herstellung von
 Speisefetten
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+—.10
 
 —.10
 
@@ -1095,6 +1061,11 @@ zu Futterzwecken
 
 1.—
 
+zu technischen
+Zwecken
+
+1.—
+
 1.—
 
 1.—
@@ -1107,12 +1078,8 @@ Tarifnummer
 
 Warenbezeichnung
 
-1506.
-
-Andere tierische Fette und Öle und ihre
-00 91 Fraktionen, auch raffiniert, aber nicht
-00 99 chemisch modifiziert
 1507.
+
 Sojaöl und seine Fraktionen, halbraffi90 98 niert, aber nicht chemisch modifiziert
 10 90 – auch raffiniert
 90 18
@@ -1156,8 +1123,6 @@ Olivenöl und seine Fraktionen, auch
 
 Verwendung
 
-zu technischen
-Zwecken
 zur Herstellung von
 Speiseölen und -fetten
 zu technischen
@@ -1167,7 +1132,6 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-1.—
 139.70
 
 zur Herstellung von
