@@ -1,0 +1,261 @@
+---
+jurisdiction: "CH"
+sr: "632.111.723.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
+title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
+lang: "fr"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20000101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+sur les taux des contributions à l'exportation
+de produits agricoles de base
+
+632.111.723.1
+
+du 26 octobre 1995 (Etat le 21 décembre 1999)
+
+Le Département fédéral des finances,
+vu l’article 3 de l’ordonnance du 18 octobre 19951 réglant les contributions
+à l'exportation de produits agricoles transformés,
+arrête:
+
+Art. 12
+
+Taux des contributions à l'exportation
+
+Les taux des contributions à l'exportation des produits agricoles de base ci-après
+sont fixés comme il suit:
+Numéro du tarif
+des douanes a)
+
+Taux par 100 kg
+poids effectif
+Fr.
+
+Numéro du tarif
+des douanes
+
+Taux par 100 kg
+poids effectif
+Fr.
+
+ex 0401.1010/1090
+ex
+2010/2090
+3020
+
+19.––
+27.40 b)
+239.80 b)
+
+ex 0408.1910/1990
+9110/9190
+ex
+9910/9990
+
+82.95
+156.73
+43.23
+
+ex 0402.1000
+ex
+2111/2119
+ex
+2111/2119
+ex
+2120
+ex
+9110/9910
+ex
+9110/9910
+
+324.20
+395.70
+387.40 c)
+707.80
+137.––
+134.10 c)
+
+1101.0029
+
+118.––
+
+1102.1029
+
+118.––
+
+1103.1199
+1919
+
+118.––
+118.––
+
+ex 0405.1011/1019
+ex
+1091/1099
+ex
+9010/9090
+
+21.––
+31.50
+31.50
+
+ex 1104.1919
+ex
+2919
+ex
+3089
+ex
+3089
+
+118.––
+118.––
+101.60 d)
+66.80 e)
+
+0408.1110/1190
+
+215.15
+
+a)
+b)
+
+c)
+d)
+e)
+
+ex
+
+RS 632.10 annexe
+Pour fabriquer des glaces comestibles;
+ex 0401.2010/2090
+ex 0401.3020
+L’intéressé renonce à son droit d’importer
+Pour les marchandises du no 1904.10 du tarif
+Pour les autres marchandises relevant des chapitres 15 à 22
+
+taux
+–.––
+–.––
+
+RO 1995 4665
+1
+RS 632.111.723
+2
+Nouvelle teneur selon le ch. I de l'O du DFF du 28 oct. 1999, en vigueur depuis le 1er
+janv. 2000 (RO 1999 3133).
+
+1
+
+632.111.723.1
+
+Tarif douanier suisse
+
+Numéro du tarif
+des douanes a)
+
+f)
+
+Taux par 100 kg
+poids effectif
+Fr.
+
+1701.1100
+1200
+9999
+
+40.40
+40.40
+40.20
+
+1702.1100/1900
+1100/1900
+2010
+2020
+3029
+3032
+3038
+3042
+3048
+4019
+4021
+
+14.65
+15.95 f)
+18.89
+––.––
+15.40
+40.40
+18.89
+27.01
+11.––
+40.40
+53.55
+
+Numéro du tarif
+des douanes
+
+Taux par 100 kg
+poids effectif
+Fr.
+
+1702.4029
+6010
+6021
+6028
+9019
+9029
+9031
+9032
+9039
+
+27.01
+18.89
+53.55
+11.––
+40.40
+18.89
+53.55
+27.01
+11.––
+
+1703.1010
+1090
+9010
+9099
+
+53.55
+10.50
+53.55
+10.50
+
+A l’état de sirop
+
+Art. 2
+
+Contributions à l'exportation des produits présentant une autre
+teneur en graisse du lait
+
+Lorsque la crème fraîche, le lait entier en poudre, la crème en poudre, le lait condensé ou le beurre utilisés présentent une teneur en graisse du lait qui déroge de plus
+d'un pour cent aux teneurs indiquées à l'article premier, les contributions à l'exportation sont ajustées proportionnellement à cet écart, compte tenu des prix suisses et
+étrangers.
+Art. 3
+
+Abrogation du droit antérieur
+
+L'ordonnance du 14 mai 19763 sur les taux des contributions à l'exportation des
+produits agricoles de base est abrogée.
+Art. 4
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1 er novembre 1995.
+
+3
+
+2
+
+[RO 1976 1169, 1989 1489, 1995 4257]
