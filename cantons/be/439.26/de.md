@@ -1,0 +1,90 @@
+---
+jurisdiction: "BE"
+number: "439.26"
+title: "Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich"
+lang: "de"
+version: "2001-01-01"
+source: "https://www.lexfind.ch/tolv/112402/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20839"
+format: "pdf"
+---
+
+1
+
+439.26
+
+Regierungsratsbeschluss
+betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit
+von Bund und Kantonen im universitären Hochschulbereich
+(Zusammenarbeitsvereinbarung)
+vom 01.11.2000 (Stand 01.01.2001)
+
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 13 des Interkantonalen Konkordats vom 9. Dezember 1999
+über universitäre Koordination; Artikel 6 Absatz 1 Buchstaben a und b sowie Artikel 7 des Gesetzes vom 5. September 1996 über die Universität 1),
+auf Antrag der Erziehungsdirektion,
+beschliesst:
+Art. 1
+1
+Die Vereinbaurng über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich (Zusammenarbeitsvereinbarung) 2) wird genehmigt.
+Art. 2
+1
+Der Erziehungsdirektor, Herr Regierungsrat Mario Annoni, wird ermächtigt,
+die Vereinbarung im Namen des Regierungsrates des Kantons Bern zu unterzeichnen.
+Art. 3
+1
+Die Zusammenarbeitsvereinbarung ist in die Bernische Amtliche Gesetzessammlung aufzunehmen.
+
+Bern, 1. November 2000
+
+1)
+
+Im Namen des Regierungsrates
+Die Präsidentin: Andres
+Der Staatsschreiber: Nuspliger
+
+BSG 436.11
+BSG 439.26-1
+* Änderungstabellen am Schluss des Erlasses
+01-3
+2)
+
+439.26
+
+2
+
+Änderungstabelle - nach Beschluss
+Beschluss
+01.11.2000
+
+Inkrafttreten
+01.01.2001
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+01-3
+
+3
+
+439.26
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+01.11.2000
+
+Inkrafttreten
+01.01.2001
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+01-3
