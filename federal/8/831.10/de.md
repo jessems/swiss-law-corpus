@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)"
 short: "AHVG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20010101-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Hinterlassenenversicherung (AHVG)1
 
 831.10
 
-vom 20. Dezember 1946 (Stand am 5. Dezember 2000)
+vom 20. Dezember 1946 (Stand am 13. Februar 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34quater der Bundesverfassung2, 3
@@ -3574,11 +3574,10 @@ die Zuschüsse gemäss Artikel 69 Absatz 2 belastet werden.
 
 sinken.289
 Art. 108 Anlage und Rechnungsführung
-1 Die Aktiven des Ausgleichsfonds sind so anzulegen, dass ihre Sicherheit sowie ei-
+1 Die Aktiven des Ausgleichsfonds sind so anzulegen, dass ihre Sicherheit sowie ein
 
-ne angemessene Verzinsung gewährleistet sind. In begrenztem Rahmen ist der Erwerb von Beteiligungen an schweizerischen Unternehmen, die öffentlich Rechnung
-ablegen, zugelassen. Es sind jederzeit genügend Barmittel bereitzuhalten, um den
-Ausgleichskassen die Abrechnungssaldi zu ihren Gunsten vergüten und ihnen Vorschüsse gewähren zu können.290
+marktkonformer Ertrag gewährleistet sind. Es sind jederzeit genügend Barmittel bereitzuhalten, damit den Ausgleichskassen die Abrechnungssaldi zu ihren Gunsten
+vergütet und ihnen Vorschüsse gewährt werden können.290
 2 Die Jahresrechnung, die Bilanz und der detaillierte Vermögensausweis sind zu ver-
 
 öffentlichen.
@@ -3587,6 +3586,8 @@ Art. 109 Verwaltung
 
 Hinterlassenen- und Invalidenversicherung291 einen Verwaltungsrat von 15 Mitgliedern. Im Verwaltungsrat ist den Versicherten, den schweizerischen Wirtschaftsverbänden, den ...292 Versicherungseinrichtungen, dem Bund und den Kantonen eine
 angemessene Vertretung zu gewähren. Der Verwaltungsrat entscheidet über die Anlage der Mittel des Ausgleichsfonds, überwacht die Ausführung seiner Beschlüsse
+und legt die Rechnung ab. Er kann zur Durchführung oder Überwachung einzelner
+Geschäfte oder Arten von Geschäften Ausschüsse ernennen.
 287
 288
 289
@@ -3601,8 +3602,8 @@ Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft sei
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1968 (AS 1969 111; BBl 1968 I 602).
 Fassung gemäss Ziff. I des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973 (AS 1972
 2483; BBl 1971 II 1057).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Febr. 2001 (AS 2001
+292 293; BBl 2000 3971).
 Bezeichnung gemäss Ziff. II Bst. a des BG vom 4. Okt. 1968, in Kraft seit 1. Jan. 1969
 (AS 1969 111; BBl 1968 I 602).
 Wort gestrichen durch Ziff. 5 des Anhangs zum BG vom 25. Juni 1982 über die
@@ -3614,8 +3615,6 @@ berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40).
 
 Alters- und Hinterlassenenversicherung
 
-und legt die Rechnung ab. Er kann zur Durchführung oder Überwachung einzelner
-Geschäfte oder Arten von Geschäften Ausschüsse ernennen.
 2 Der Bundesrat erlässt ein Geschäftsreglement, das die Tätigkeit des Verwaltungsra-
 
 tes und seiner Ausschüsse, die Sekretariatsführung und den Vollzug seiner Beschlüsse regelt.
@@ -3635,27 +3634,33 @@ Art. 112295
 Vierter Abschnitt: Die fiskalische Belastung des Tabaks
 Art. 113–153296
 
-293
-
-Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Jan.
-1979 (AS 1978 391 419; BBl 1976 III 1).
-294 Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Jan.
-1979 (AS 1978 391 419; BBl 1976 III 1).
-295 Aufgehoben durch Ziff. I des BG vom 19. Dez. 1963 (AS 1964 285; BBl 1963 II 517).
-296 Aufgehoben durch Art. 46 Bst. a des BG vom 21. März 1969 über die Tabakbesteuerung
-(SR 641.31).
-
-56
-
-831.10
-
-Bundesgesetz
-
 Dritter Teil: Schlussbestimmungen
 Art. 154 Inkrafttreten und Vollzug
 1 Dieses Gesetz tritt am 1. Januar 1948 in Kraft. Der Bundesrat ist befugt, nach Auf-
 
 nahme des Gesetzes in die eidgenössische Gesetzessammlung einzelne Bestimmungen organisatorischer Natur297 schon vor dem 1. Januar 1948 in Kraft zu setzen.
+
+293
+294
+295
+296
+297
+
+56
+
+Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Jan.
+1979 (AS 1978 391 419; BBl 1976 III 1).
+Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Jan.
+1979 (AS 1978 391 419; BBl 1976 III 1).
+Aufgehoben durch Ziff. I des BG vom 19. Dez. 1963 (AS 1964 285; BBl 1963 II 517).
+Aufgehoben durch Art. 46 Bst. a des BG vom 21. März 1969 über die Tabakbesteuerung
+(SR 641.31).
+Siehe Art. 1 des BRB vom 28. Juli 1947 über Massnahmen zur Einführung der Altersund Hinterlassenenversicherung [AS 63 895].
+
+831.10
+
+Bundesgesetz
+
 2 Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiezu erforderlichen
 Verordnungen.
 
@@ -3684,20 +3689,6 @@ ist, mit dem Faktor 1,2 durch Umrechnung erhöht.
 2 Die umgerechneten Renten dürfen in keinem Falle niedriger sein als die bisherigen.
 
 Vorbehalten bleiben Kürzungen wegen Überversicherung.
-
-297
-
-Siehe Art. 1 des BRB vom 28. Juli 1947 über Massnahmen zur Einführung der Altersund Hinterlassenenversicherung [AS 63 895].
-298 Eingefügt durch Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986 (AS 1985
-2002 2004; BBl 1981 III 737).
-299 AS 1974 1589; BBl 1974 I 33
-
-57
-
-831.10
-
-Alters- und Hinterlassenenversicherung
-
 V
 
 Übergangsbestimmungen
@@ -3710,6 +3701,19 @@ Beiträge im Sinne von Artikel 101300 des Bundesgesetzes über die Alters- und H
 werden, mit deren Erstellung nach dem 1. Januar 1973 begonnen wurde. Bauten, die
 am 1. Januar 1973 bereits begonnen waren, können für die nach diesem Zeitpunkt
 erstellten Bauteile und Einrichtungen ebenfalls diese Beiträge erhalten.
+
+298
+
+Eingefügt durch Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986 (AS 1985
+2002 2004; BBl 1981 III 737).
+299 AS 1974 1589; BBl 1974 I 33
+300 Dieser Artikel ist aufgehoben.
+
+57
+
+831.10
+
+Alters- und Hinterlassenenversicherung
 
 Schlussbestimmungen der Änderung vom 24. Juni 1977301
 (9. AHV-Revision)
@@ -3744,24 +3748,6 @@ von der ersten Rentenanpassung an auch auf Fälle anzuwenden, in denen der Rente
 laufenden ordentlichen Voll- und Teilrenten werden in solche des neuen
 Rechts umgewandelt. Dabei wird das bisherige massgebende durchschnittliche Jahreseinkommen mit dem Faktor 1,10/1,05 aufgewertet.
 
-300
-301
-302
-
-Dieser Artikel ist aufgehoben.
-AS 1978 391 III 1; BBl 1976 III 1
-Diese Anpassung erfolgte auf 1. Jan. 1980 [Art. 2 der V vom 17. Sept. 1979 über die
-vollständige Inkraftsetzung der 9. AHV-Revision - AS 1979 1365].
-303 Diese Anpassung erfolgte auf 1. Jan. 1980 [Art. 2 der V vom 17. Sept. 1979 über die
-vollständige Inkraftsetzung der 9. AHV-Revision - AS 1979 1365].
-304 SR 831.30
-
-58
-
-Bundesgesetz
-
-831.10
-
 3 Die neuen ordentlichen Renten dürfen nicht niedriger sein als die bisherigen. Vor-
 
 behalten bleibt die Kürzung wegen Überversicherung nach Artikel 41 AHVG.
@@ -3773,7 +3759,25 @@ und die Berechnungsgrundlage ändern.
 
 ben fehlen, werden nur auf Antrag nach Artikel 33bis Absatz 2 AHVG an die neuen
 Ansätze von Artikel 37 Absatz 2 IVG angepasst.
+
+301
+302
+
+AS 1978 391 III 1; BBl 1976 III 1
+Diese Anpassung erfolgte auf 1. Jan. 1980 [Art. 2 der V vom 17. Sept. 1979 über die
+vollständige Inkraftsetzung der 9. AHV-Revision - AS 1979 1365].
+303 Diese Anpassung erfolgte auf 1. Jan. 1980 [Art. 2 der V vom 17. Sept. 1979 über die
+vollständige Inkraftsetzung der 9. AHV-Revision - AS 1979 1365].
+304 SR 831.30
+305 SR 831.20
+
+58
+
+Bundesgesetz
+
 c.
+
+831.10
 
 Altersgrenze der Ehefrau für den Bezug von Ehepaar-Altersrenten und
 von Zusatzrenten zur einfachen Altersrente des Mannes
@@ -3809,18 +3813,7 @@ f.
 Anwendung des neuen Artikels 30 Absätze 2 und 2bis AHVG
 
 Artikel 30 Absätze 2 und 2bis AHVG gilt für die nach seinem Inkrafttreten neu entstehenden Renten. Für die in diesem Zeitpunkt laufenden Renten gelten die bisherigen Bestimmungen weiterhin, selbst wenn die Rentenart ändert.
-
-305
-
-SR 831.20
-
-59
-
-831.10
-
 g.
-
-Alters- und Hinterlassenenversicherung
 
 Aufhebung früherer Übergangsbestimmungen
 
@@ -3830,6 +3823,20 @@ Schlussbestimmungen der Änderung vom 20. März 1981307
 1 War der verstorbene Vater durch Gerichtsurteil oder aussergerichtlichen Vergleich
 
 zur Zahlung von Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Zivilgesetzbuches308 in der vor dem 1. Januar 1978 geltenden Fassung verpflichtet, so
+306
+307
+308
+
+AS 1972 2483
+SR 832.20 Anhang Ziff. 2
+BS 2 3; AS 1972 2819
+
+59
+
+831.10
+
+Alters- und Hinterlassenenversicherung
+
 gilt dieses Kind für den Anspruch auf eine Waisenrente nach den Artikeln 25 und 26
 AHVG als Kind des Verstorbenen.
 2 Beim Inkrafttreten der geänderten Bestimmungen des AHVG laufende Waisenrenten werden nach den bisherigen Vorschriften weitergewährt.
@@ -3865,24 +3872,6 @@ rungen, und das Verfahren. Er kann die Beitrittsmöglichkeiten auf Schweizerinne
 ausdehnen, die mit einem obligatorisch versicherten Ausländer oder Staatenlosen
 verheiratet sind oder waren.310
 
-306
-307
-308
-309
-
-AS 1972 2483
-SR 832.20 Anhang Ziff. 2
-BS 2 3; AS 1972 2819
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1983, in Kraft seit 1. Jan. 1984 (AS 1984 100
-101; BBl 1983 II 157, III 1036).
-310 Siehe auch die V vom 28. Nov. 1983 (SR 831.112).
-
-60
-
-831.10
-
-Bundesgesetz
-
 Schlussbestimmungen der Änderung vom 7. Oktober 1994
 (10. AHV-Revision)311
 a. Unterstellung unter die Versicherungspflicht
@@ -3894,6 +3883,20 @@ b. Verjährung der Beiträge
 1 Artikel 16 Absatz 1 zweiter Satz gilt nur für Beiträge, welche bei Inkrafttreten die-
 
 ser Revision nicht schon verjährt waren. Für Beiträge, welche aufgrund einer Nachsteuerveranlagung festgesetzt werden, die vor Inkrafttreten dieser Gesetzesänderung
+
+309
+
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1983, in Kraft seit 1. Jan. 1984 (AS 1984 100
+101; BBl 1983 II 157, III 1036).
+310 Siehe auch die V vom 28. Nov. 1983 (SR 831.112).
+311 AS 1996 2466 Ziff. II 1; BBl 1990 II 1
+
+60
+
+831.10
+
+Bundesgesetz
+
 rechtskräftig wurde, endet die Frist nach Artikel 16 Absatz 1 zweiter Satz spätestens
 ein Jahr nach Inkrafttreten.
 2 Artikel 16 Absatz 2 erster Satz gilt für Beitragsforderungen, welche bei Inkrafttre-
@@ -3934,16 +3937,6 @@ der halben Erziehungsgutschrift für
 4 Jahre
 2 Jahre
 
-311
-
-AS 1996 2466 Ziff. II 1; BBl 1990 II 1
-
-61
-
-831.10
-
-Alters- und Hinterlassenenversicherung
-
 Die Übergangsgutschrift darf jedoch höchstens für die Anzahl der Jahre angerechnet
 werden, welche für die Festsetzung der Rentenskala der rentenberechtigten Person
 berücksichtigt werden.
@@ -3963,7 +3956,13 @@ b.
 
 Jedem Ehegatten wird die Hälfte des bisherigen für die Ehepaarrente massgebenden durchschnittlichen Jahreseinkommens angerechnet.
 
+61
+
+831.10
+
 c.
+
+Alters- und Hinterlassenenversicherung
 
 Jedem Ehegatten wird eine Übergangsgutschrift gemäss Absatz 3 angerechnet.
 
@@ -4008,14 +4007,7 @@ deren bisherige einfache Altersrente ausschliesslich aufgrund ihrer eigenen Eink
 10 Die neuen massgebenden Einkommen dürfen nicht zu tieferen Leistungen führen.
 
 Der Bundesrat erlässt dafür Berechnungsvorschriften.
-
-62
-
-Bundesgesetz
-
 d.
-
-831.10
 
 Erhöhung des Rentenalters der Frauen und Einführung des
 Rentenvorbezuges
@@ -4039,7 +4031,14 @@ vier Jahre nach Inkrafttreten nach Vollendung des 63. Altersjahres für Männer 
 Renten von Frauen, welche zwischen dem 1. Januar 2001 und dem
 31. Dezember 2009 vom Rentenvorbezug Gebrauch machen, werden um die Hälfte
 des Kürzungssatzes gemäss Artikel 40 Absatz 3 gekürzt.
+
+62
+
+Bundesgesetz
+
 e.
+
+831.10
 
 Aufhebung der Zusatzrente für die Ehefrau in der AHV
 
@@ -4078,6 +4077,15 @@ werden.
 3 Arbeitgeber, welche am 1. Januar 1997 die Renten gestützt auf Artikel 51 Absatz 2
 
 selbst an ihre Arbeitnehmer oder deren Hinterlassene ausbezahlt haben, können die
+Rentenauszahlungen auch weiterhin unter den bisherigen Voraussetzungen vornehmen.
+h.
+
+Leistungen an Angehörige von Staaten ohne
+Sozialversicherungsabkommen mit der Schweiz
+
+Artikel 18 Absatz 2 gilt auch für Versicherungsfälle, die vor dem 1. Januar 1997
+eingetreten sind, sofern die AHV-Beiträge nicht rückvergütet worden sind. Ein Anspruch auf ordentliche Renten entsteht aber frühestens im Zeitpunkt des Inkrafttretens. Artikel 18 Absatz 3 ist auf Personen anwendbar, denen noch keine AHV-Beiträge rückvergütet worden sind und deren Rückvergütungsanspruch noch nicht verjährt ist.
+
 312
 
 [AS 1992 1982, 1995 510 872 3517 Ziff. I 5]
@@ -4087,15 +4095,6 @@ selbst an ihre Arbeitnehmer oder deren Hinterlassene ausbezahlt haben, können d
 831.10
 
 Alters- und Hinterlassenenversicherung
-
-Rentenauszahlungen auch weiterhin unter den bisherigen Voraussetzungen vornehmen.
-h.
-
-Leistungen an Angehörige von Staaten ohne
-Sozialversicherungsabkommen mit der Schweiz
-
-Artikel 18 Absatz 2 gilt auch für Versicherungsfälle, die vor dem 1. Januar 1997
-eingetreten sind, sofern die AHV-Beiträge nicht rückvergütet worden sind. Ein Anspruch auf ordentliche Renten entsteht aber frühestens im Zeitpunkt des Inkrafttretens. Artikel 18 Absatz 3 ist auf Personen anwendbar, denen noch keine AHV-Beiträge rückvergütet worden sind und deren Rückvergütungsanspruch noch nicht verjährt ist.
 
 Schlussbestimmungen zur Änderung vom 19. März 1999313
 1 Der Bundesbeschluss vom 4. Oktober 1985314 über den Beitrag des Bundes und
