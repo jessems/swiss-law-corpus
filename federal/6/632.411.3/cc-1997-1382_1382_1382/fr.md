@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20040501-fr-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20041201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’établissement des preuves d’origine
 
 632.411.3
 
-du 28 mai 1997 (Etat le 4 mai 2004)
+du 28 mai 1997 (Etat le 30 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 7, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1;
@@ -282,7 +282,6 @@ Listes des accords internationaux
 17
 18
 19
-20
 
 a.
 
@@ -291,7 +290,7 @@ Convention du 4 janvier 1960 instituant l’Association Européenne de LibreEcha
 b.
 
 Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté
-économique européenne10; Protocole no 3 à l’accord11;
+économique européenne10; Protocole n° 3 à l’accord11;
 
 c.
 
@@ -299,8 +298,7 @@ Accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie; Protocole 
 
 d.
 
-Accord du 17 septembre 1992 entre les Etats de l’AELE et Israël; Protocole
-B à l’accord13;
+Accord du 17 septembre 1992 entre les Etats de l’AELE et Israël; Protocole B à l’accord13;
 
 e.
 
@@ -313,7 +311,7 @@ Accord du 29 mars 1993 entre les Etats de l’AELE et la République de Bulgarie
 g.
 
 Accord du 12 janvier 1994 entre les Gouvernements de la Suisse, du Danemark et des Iles Féroé, sur le libre-échange entre la Suisse et les Iles Féroé;
-Protocole no 3 à l’accord16;
+Protocole n° 3 à l’accord16;
 
 h.
 
@@ -331,13 +329,8 @@ Accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et
 l’OLP agissant pour le compte de l’Autorité palestinienne; Protocole B à
 l’accord19;
 
-k.
-
-Arrangement du 30 novembre 1998 sous forme d’un échange de lettres entre
-la Confédération suisse et l’Autorité palestinienne relatif au commerce des
-produits agricoles; Annexe III à l’arrangement20;
-
-Nouvelle teneur selon le ch. I de l’O du 28 avril 2004 (RO 2004 2193).
+Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er déc. 2004
+(RO 2004 4703).
 RS 0.632.31
 RS 0.632.401
 RS 0.632.401.3
@@ -349,21 +342,28 @@ RS 0.632.313.141
 RS 0.632.315.491
 RS 0.632.315.491
 FF 1999 1144
-FF 1999 1182
 
 5
 
 632.411.3
-l.
 
 Régime tarifaire selon les accords avec la CEE et la CECA
+
+k.
+
+Arrangement du 30 novembre 1998 sous forme d’un échange de lettres entre
+la Confédération suisse et l’Autorité palestinienne relatif au commerce des
+produits agricoles; Annexe III à l’arrangement20;
+
+l.
 
 Accord de libre-échange du 27 novembre 2000 entre les Etats de l’AELE et
 les Etats-Unis du Mexique; Annexe I à l’accord21;
 
 m. Accord agricole du 27 novembre 2000 entre la Confédération suisse et les
-Etats-Unis du Mexique; Annexe III à l’accord22 ;
+Etats-Unis du Mexique; Annexe III à l’accord22;
 
+20
 21
 22
 23
@@ -374,6 +374,8 @@ Etats-Unis du Mexique; Annexe III à l’accord22 ;
 28
 29
 30
+31
+32
 
 6
 
@@ -400,23 +402,33 @@ produits agricoles; Annexe III à l’arrangement26;
 r.
 
 Accord du 19 juin 2000 entre les Etats de l’AELE et la République de
-Macédoine27; Protocole B à l’accord ;
+Macédoine; Protocole B à l’accord27;
 
 s.
 
 Arrangement du 19 juin 2000 sous forme d’un échange de lettres entre la
 Confédération suisse et la République de Macédoine relatif au commerce des
-produits agricoles28; Annexe III à l’arrangement ;
+produits agricoles; Annexe III à l’arrangement28;
 
 t.
 
-Accord du 26 juin 2002 entre les Etats de l’AELE et la République de Singapore; Annexe I à l’accord29;
+Accord du 26 juin 2002 entre les Etats de l’AELE et la République de Singapour; Annexe I à l’accord29;
 
 u.
 
 Accord agricole du 26 juin 2002 entre Confédération suisse et la République
-de Singapore; Annexe I à l’accord30;
+de Singapour; Annexe I à l’accord30;
 
+v.
+
+Accord du 26 juin 2003 entre les Etats de l’AELE et la République du Chili;
+Annexe I à l’accord31;
+
+w
+
+Accord complémentaire du 26 juin 2003 sur le commerce des produits agricoles entre la Confédération suisse et la République du Chili; Annexe 3 à
+l’accord32.
+FF 1999 1182
 RS 0.632.315.631.1
 RS 0.632.315.631.11
 RS 0.632.312.911
@@ -427,3 +439,5 @@ RS 0.632.315.201.1
 RS 0.632.315.201.1
 RS 0.632.316.891.1
 RS 0.632.316.891.11
+FF 2003 6543
+FF 2003 6621
