@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordonnance du 14 novembre 1973 sur l'aviation (OSAv)"
 short: "OSAv"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20000101-fr-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20010401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur l’aviation
 748.01
 
 (OSAv)1
-du 14 novembre 1973 (Etat le 15 février 2000)
+du 14 novembre 1973 (Etat le 24 avril 2001)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 21 décembre 1948 2 sur l’aviation (loi sur l’aviation – LA), 3
+vu la loi fédérale du 21 décembre 19482 sur l’aviation (loi sur l’aviation – LA),3
 arrête:
 
 1
@@ -35,9 +35,8 @@ Art. 14
 Classement5
 
 Art. 2
-1 Sous l’aspect technique, les aéronefs sont classés par catégories selon l’annexe. 6
+1 Sous l’aspect technique, les aéronefs sont classés par catégories selon l’annexe.6
 2 Sont considérés comme aéronefs d’Etat les aéronefs affectés au service de l’armée,
-
 de la douane ou de la police de la Confédération et des cantons, ou que le Conseil
 fédéral a expressément désignés comme tels.7
 
@@ -51,12 +50,12 @@ RS 748.0
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 4
-Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
 5
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 6
-Introduit par le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1 er janv. 1995
+Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 7
 Anciennement al. 1.
@@ -88,13 +87,9 @@ communication9 (département) édicte les prescriptions de détail.
 Interdiction de certains aéronefs avec occupants
 
 Art. 2b
-1 L’exploitation
-
-d’avions avec occupants dont la charge alaire est inférieure à
+1 L’exploitation d’avions avec occupants dont la charge alaire est inférieure à
 20 kg/m2 est interdite.
-
 2 L’office peut délivrer des autorisations exceptionnelles pour des vols d’essai et
-
 dans d’autres cas particuliers.
 
 13
@@ -119,9 +114,9 @@ Sont destinés à circuler avec des marques de nationalité et d’immatriculati
 suisses.
 
 2 L’office peut autoriser l’inscription dans le registre matricule d’un aéronef qui ne
-
 remplit pas les conditions requises en matière de propriété s’il doit être utilisé durant
 une période assez longue par une entreprise suisse de transports aériens commerciaux.12
+
 8
 9
 10
@@ -133,10 +128,10 @@ une période assez longue par une entreprise suisse de transports aériens comme
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Introduit par le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1 er janv. 1995
+Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l'O du 14 mars 1994 (RO 1994 735).
-Nouvelle teneur selon le ch. I de l'O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+Nouvelle teneur selon le ch. I de l’O du 14 mars 1994 (RO 1994 735).
+Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
 (RO 1996 1536).
 
 748.01
@@ -145,7 +140,6 @@ ONA
 
 3 Les aéronefs d’Etat suisses peuvent être inscrits dans le registre matricule.
 4 L’immatriculation peut être refusée lorsque l’aéronef ne répond manifestement pas
-
 aux exigences de navigabilité applicables en Suisse ou aux dispositions sur la protection de l’environnement.
 5 ...13
 
@@ -210,12 +204,12 @@ Les actes accréditant la propriété du requérant;
 Pour les sociétés commerciales et les sociétés coopératives, la preuve
 qu’elles remplissent les conditions de l’article 4, lettre d;
 
-Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l'O du 14 mars 1994 (RO 1994 735).
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
+Nouvelle teneur selon le ch. I de l’O du 14 mars 1994 (RO 1994 735).
 Actuellement «LA».
-Une liste de ces accords peut être consultée auprès de l'Office fédéral de l'aviation civile
-Nouvelle teneur selon le ch. I de l'O du 14 mars 1994 (RO 1994 735).
-Nouvelle teneur selon le ch. I de l'O du 14 mars 1994 (RO 1994 735).
+Une liste de ces accords peut être consultée auprès de l’Office fédéral de l’aviation civile
+Nouvelle teneur selon le ch. I de l’O du 14 mars 1994 (RO 1994 735).
+Nouvelle teneur selon le ch. I de l’O du 14 mars 1994 (RO 1994 735).
 
 3
 
@@ -294,7 +288,7 @@ Certificat d’immatriculation
 
 4
 
-Abrogé par le ch. I de l'O du 14 mars 1994 (RO 1994 735).
+Abrogé par le ch. I de l’O du 14 mars 1994 (RO 1994 735).
 Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
 
 748.01
@@ -307,7 +301,7 @@ Modifications
 
 Le propriétaire inscrit et, s’il est inscrit, l’exploitant de l’aéronef doivent annoncer
 par écrit à l’office, dans les dix jours, toute modification des conditions mentionnées
-aux articles 4 à 7. Le certificat d’immatriculation et le certificat de navigabilité seront joints à cette déclaration. 21
+aux articles 4 à 7. Le certificat d’immatriculation et le certificat de navigabilité seront joints à cette déclaration.21
 Art. 11
 
 Radiation
@@ -322,7 +316,6 @@ n’est pas produit;
 – l’exploitant n’acquitte pas une taxe prévue par l’ordonnance du 25 septembre 198923 sur les taxes perçues par l’Office fédéral de l’aviation civile et fixée par une décision passée en force;
 – l’aéronef est détruit.
 2 Si l’aéronef a été inscrit dans le registre des aéronefs, l’immatriculation ne peut être
-
 radiée avant la radiation dans ce registre. Les papiers de bord d’un aéronef qui doit
 être exmatriculé d’office sont cependant déjà retirés avant la radiation.
 3 Sur demande, l’office délivre une attestation de la radiation.
@@ -402,7 +395,6 @@ Certificats étrangers de navigabilité, de bruit et d’émission de
 substances nocives29
 
 1 Les certificats étrangers de navigabilité peuvent être reconnus par l’office s’ils ont
-
 été établis:
 
 24
@@ -431,19 +423,18 @@ exigences minimales imposées en Suisse et qui sont reconnues par l’office.
 Nouvelle teneur selon le ch. I de l’O du 5 mars 1984 (RO 1984 318).
 Abrogé(s) par le ch. I de l’O du 25 août 1976 (RO 1976 1921).
 RS 170.32
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 Nouvelle teneur selon le ch. I de l’O du 6 déc. 1982 (RO 1982 2277).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 
 748.01
 
 ONA
 
-2 Les certificats étrangers de bruit et les certificats étrangers d’émission de substan-
+2 Les certificats étrangers de bruit et les certificats étrangers d’émission de substances nocives peuvent être reconnus par l’office s’ils ont été établis:
 
-ces nocives peuvent être reconnus par l’office s’ils ont été établis:
 a.
 
 D’après des normes répondant au moins aux exigences minimales imposées
@@ -455,9 +446,9 @@ D’après les normes internationales qui sont obligatoires également pour la
 Suisse.30
 
 3 Est réservé l’examen complémentaire destiné à vérifier si l’aéronef est en état de
-
 navigabilité et s’il satisfait aux exigences en matière de limitation du bruit et de
 l’émission de substances nocives.31
+
 Art. 18
 
 Admission à la circulation32
@@ -481,12 +472,10 @@ qu’il bénéficie provisoirement de la franchise douanière.
 
 2 ...34
 3 L’admission à la circulation est attestée par l’octroi du certificat de navigabilité.
-
 Dans ce certificat ou dans ses annexes, l’office peut fixer des conditions d’exploitation.35
 4 Dans des cas particuliers, notamment pendant la procédure d’admission, l’office
-
 établit un certificat provisoire de navigabilité. La responsabilité civile envers les tiers
-au sol doit être couverte dans tous les cas. 36
+au sol doit être couverte dans tous les cas.36
 5 ...37
 
 30
@@ -505,10 +494,10 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 Nouvelle teneur selon le ch. I de l’O du 5 mars 1984 (RO 1984 318).
-Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 Abrogé par le ch. I de l’O du 25 août 1976 (RO 1976 1921).
 
@@ -523,8 +512,7 @@ Aviation
 Durée de validité et renouvellement du certificat de navigabilité38
 
 1 L’office fixe la durée de validité du certificat de navigabilité, qui ne dépassera pas
-
-la durée pendant laquelle la responsabilité envers les tiers au sol est couverte. 39
+la durée pendant laquelle la responsabilité envers les tiers au sol est couverte.39
 2 Le certificat de navigabilité est renouvelé:40
 
 a.
@@ -545,8 +533,8 @@ Retrait du certificat de navigabilité43
 
 1 Le certificat de navigabilité est retiré:44
 
-a.45 Si l’aéronef n’est plus en état de navigabilité et si la défectuosité n’a
-pas été réparée dans un délai imparti par l’office;
+a.45 Si l’aéronef n’est plus en état de navigabilité et si la défectuosité n’a pas été
+réparée dans un délai imparti par l’office;
 b.46 Si l’aéronef ne satisfait plus aux exigences en matière de limitation du bruit
 et des autres émissions, et si la défectuosité n’a pas été éliminée dans un délai imparti par l’office;
 c.
@@ -558,7 +546,6 @@ d.
 Si, à l’expiration de la franchise douanière, le dédouanement n’est pas prouvé.
 
 2 Le certificat de navigabilité peut en outre être retiré si les rapports de propriété ne
-
 sont pas clairement établis.47
 3 Est réservé le retrait selon l’article 92 de la loi sur la navigation aérienne48.
 
@@ -584,15 +571,15 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1e
 (RO 1994 3028).
 Nouvelle teneur selon le ch. I de l’O du 5 mars 1984 (RO 1984 318).
 Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 Nouvelle teneur selon le ch. I de l’O du 6 déc. 1982 (RO 1982 2277).
 Nouvelle teneur selon le ch. I de l’O du 5 mars 1984 (RO 1984 318).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
-Actuellement "loi sur l'aviation".
+Actuellement "loi sur l’aviation".
 
 748.01
 
@@ -614,7 +601,6 @@ Engins balistiques50
 Art. 2251
 Art 2352
 1 Sous l’aspect technique, les engins balistiques sont classés par catégories selon
-
 l’annexe.
 2 Les petits engins balistiques, tels les feux d’artifice ou les fusées modèles, ainsi que
 
@@ -648,8 +634,8 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1e
 (RO 1994 3028).
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
-Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 
 9
@@ -659,7 +645,6 @@ Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er 
 Aviation
 
 2 L’office peut déléguer l’organisation d’examens et l’établissement de licences à des
-
 associations propres à les exercer.53
 
 32
@@ -696,9 +681,13 @@ f.
 La reconnaissance des licences, des examens d’aptitude et des examens médicaux étrangers.
 
 2 Le département peut édicter des prescriptions sur le personnel aéronautique qui n’a
-
 besoin d’aucune licence pour exercer son activité.
-3 Le département règle le service médical aéronautique.
+
+3 Le département, en accord avec le Département fédéral de la défense, de la protec-
+
+tion de la population et des sports, règle le service médical aéronautique. L’organisation et les compétences de l’Institut de médecine aéronautique sont réglés par une
+ordonnance du Département fédéral de la défense, de la protection de la population
+et des sports, élaborée en accord avec le département.54
 
 33
 
@@ -717,73 +706,68 @@ Conditions d’octroi de l’autorisation
 1 L’autorisation d’instruire du personnel aéronautique est accordée lorsque le requé-
 
 rant prouve qu’une organisation d’exploitation pourvue d’enseignants qualifiés, de
-personnel technique, d’installations, de documentation et de locaux garantit une instruction appropriée.
-2 Pour l’instruction du personnel navigant, le requérant doit en outre prouver qu’il
-
-dispose d’aéronefs appropriés, entretenus réglementairement, inscrits dans le registre
 53
+54
 
 10
 
-Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1 er avril 1988
+Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
+Nouvelle teneur selon le ch. I de l'O du 4 avril 2001 (RO 2001 1067).
 
 748.01
 
 ONA
 
-matricule suisse des aéronefs, et qu’il possède le droit d’utiliser un aérodrome approprié.54
+personnel technique, d’installations, de documentation et de locaux garantit une instruction appropriée.
+2 Pour l’instruction du personnel navigant, le requérant doit en outre prouver qu’il
+dispose d’aéronefs appropriés, entretenus réglementairement, inscrits dans le registre
+matricule suisse des aéronefs, et qu’il possède le droit d’utiliser un aérodrome approprié.55
 3 L’office peut donner des directives sur les exigences spéciales auxquelles certains
-
 genres d’instruction doivent satisfaire.
-4 L’organisation,
-
-les programmes d’instruction et le règlement d’exploitation de
+4 L’organisation, les programmes d’instruction et le règlement d’exploitation de
 l’école sont soumis à l’approbation de l’office.
-
 5 L’autorisation est accordée pour une période déterminée et peut être renouvelée sur
-
 demande. Elle n’est pas transférable.
+
 Art. 28
 
 Surveillance
 
 1 L’office surveille l’exploitation des écoles instruisant du personnel aéronautique.
 2 La direction de l’école doit faire chaque année rapport à l’office sur la marche de
-
 l’enseignement. Les événements extraordinaires doivent être immédiatement annoncés.
-3 Une commission fédérale spéciale surveille la formation, soutenue par la Confédération, des candidats susceptibles de devenir pilotes militaires, pilotes professionnels
+
+3 Une commission fédérale spéciale surveille la formation, soutenue par la Confédé-
+
+ration, des candidats susceptibles de devenir pilotes militaires, pilotes professionnels
 ou éclaireurs-parachutistes. Dans l’exercice de ses tâches de surveillance, la commission est assistée par des inspecteurs de l’office, des forces aériennes ainsi que, dans
 le secteur de la formation des pilotes militaires et des pilotes professionnels, par des
-inspecteurs externes désignés par l’office.55
-4 L’office surveille les autres secteurs de la formation et du perfectionnement aéro-
+inspecteurs externes désignés par l’office.56
+4 L’office surveille les autres secteurs de la formation et du perfectionnement aéronautiques que soutient la Confédération.57
 
-nautiques que soutient la Confédération. 56
 Art. 29
 
 Retrait de l’autorisation
 
-1 L’office
+1 L’office peut retirer provisoirement ou pour une période indéterminée l’autorisa-
 
-peut retirer provisoirement ou pour une période indéterminée
-l’autorisation d’instruire du personnel aéronautique lorsque les conditions requises
-pour une exploitation sûre et réglementaire de l’école ne sont plus remplies ou que la
-direction de l’école enfreint des prescriptions ou les devoirs découlant de l’autorisation.
-
+tion d’instruire du personnel aéronautique lorsque les conditions requises pour une
+exploitation sûre et réglementaire de l’école ne sont plus remplies ou que la direction
+de l’école enfreint des prescriptions ou les devoirs découlant de l’autorisation.
 2 L’office peut en outre ordonner que des enseignants ou du personnel technique de
-
 l’école soient suspendus provisoirement ou pour une période indéterminée lorsque
 ces personnes enfreignent des prescriptions, contreviennent à leurs devoirs ou se révèlent inaptes, notamment en envoyant aux examens des élèves insuffisamment préparés.
 
-54
 55
 56
+57
 
 Nouvelle teneur selon le ch. I de l’O du 25 août 1976, en vigueur depuis le 1er janv. 1977
 (RO 1976 1921).
-Introduit par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028). Nouvelle teneur selon le
+Introduit par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028). Nouvelle teneur selon le
 ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
-Introduit par le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1 er janv. 1995
+Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 
 11
@@ -794,7 +778,7 @@ Introduit par le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1 er janv. 1
 
 Aviation
 
-...57
+...58
 
 Art. 30 à 76
 
@@ -804,24 +788,24 @@ Art. 30 à 76
 Circulation, exploitation et entretien
 Compétence
 
-Art. 7758
+Art. 7759
 
 52
 
-Annonce obligatoire 59
+Annonce obligatoire60
 
-Art. 7860
+Art. 7861
 1 Il y a lieu d’annoncer à l’office les incidents particuliers qui compromettent ou
 
 pourraient compromettre la sécurité de l’aviation; en cas d’accidents d’aviation, les
-dispositions de l’article 23, 1 er alinéa, de la loi sur l’aviation s’appliquent.
+dispositions de l’article 23, 1er alinéa, de la loi sur l’aviation s’appliquent.
 2 Le département édicte les prescriptions de détail.
 
 53
 
 Restrictions relatives à certains aéronefs
 
-Art. 7961
+Art. 7962
 
 54
 
@@ -830,19 +814,19 @@ Prise de vues aériennes
 Art. 80
 La prise de vues aériennes et leur diffusion sont autorisées sous réserve de la législation sur la protection des ouvrages militaires.
 
-57
 58
 59
 60
 61
+62
 
 12
 
-Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
-Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 Abrogé par le ch. I de l’O du 27 janv. 1988 (RO 1988 534).
 
@@ -868,11 +852,11 @@ Sur des aéronefs
 
 1 La publicité au moyen d’inscriptions et d’images apposées sur des aéronefs est au-
 
-torisée sous réserve des dispositions de la législation fédérale. 62
+torisée sous réserve des dispositions de la législation fédérale.63
 2 Les marques de nationalité et d’immatriculation doivent dans tous les cas rester ai-
 
 sément reconnaissables.
-3 ...63
+3 ...64
 
 Art. 83
 
@@ -900,8 +884,8 @@ Définition
 Les manifestations publiques d’aviation sont des manifestations aéronautiques auxquelles le public est convié et qui comprennent notamment des démonstrations et des
 concours, ainsi que des vols de passagers en dehors des aérodromes.
 
-62
 63
+64
 
 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
@@ -928,7 +912,7 @@ a.
 Les manifestations publiques d’aviation sur des aérodromes, si elles se réduisent à des vols de passagers et à des épreuves de concours entre les membres
 d’une organisation établie sur cet aérodrome, y compris des personnes invitées;
 
-b.64 Les manifestations publiques d’aviation en dehors des aérodromes, si deux
+b.65 Les manifestations publiques d’aviation en dehors des aérodromes, si deux
 ballons libres au plus y participent;
 c.
 
@@ -938,7 +922,7 @@ communales;
 
 d.
 
-...65
+...66
 
 Art. 87
 
@@ -976,16 +960,15 @@ ce qui concerne la sécurité des spectateurs, la circulation au sol et dans les
 airs, ainsi que le service sanitaire.
 
 3 S’il s’agit de manifestations sur des aérodromes, une déclaration de consentement
-
 de l’exploitant de l’aérodrome doit être jointe à la demande; s’il s’agit de manifestations sur un autre terrain, il y a lieu de produire une déclaration de consentement
 de ses propriétaires et une déclaration de l’autorité cantonale compétente selon laquelle elle n’élève pas d’objection à l’encontre de la manifestation.
 4 Lorsqu’il s’agit d’une manifestation publique d’aviation en dehors d’un aérodrome,
-
 il y a lieu de joindre à la demande:
+
 a.
 
-64
 65
+66
 
 14
 
@@ -1015,8 +998,7 @@ Autorisation
 
 a prouvé l’existence de la
 couverture supplémentaire de sa responsabilité civile envers les tiers au sol, selon les
-dispositions de l’article 133, et a établi que les autres con ditions sont remplies.
-
+dispositions de l’article 133, et a établi que les autres conditions sont remplies.
 2 Il fixe les conditions et obligations requises pour des raisons de sécurité et de bruit.
 
 Art. 90
@@ -1056,13 +1038,13 @@ sont fixées dans chaque cas particulier.
 
 59
 
-...66
+...67
 
 Art. 92 à 98
 
-66
+67
 
-Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
 
 15
 
@@ -1078,7 +1060,7 @@ Art. 99
 Les autorisations peuvent être retirées ou restreintes si les conditions dans lesquelles
 elles ont été accordées ne sont plus remplies.
 
-667
+668
 61
 
 Aviation commerciale
@@ -1119,7 +1101,7 @@ Retrait de l’autorisation
 
 L’office peut retirer l’autorisation:
 
-67
+68
 
 16
 
@@ -1153,10 +1135,10 @@ Conditions générales d’octroi de l’autorisation
 
 chandises (art. 27 LA) est délivrée à une entreprise sise en Suisse:
 
-68
 69
 70
 71
+72
 
 a.
 
@@ -1167,14 +1149,14 @@ b.
 
 lorsque l’entreprise est sous le contrôle effectif de citoyens suisses et majoritairement en mains suisses; est réservé le cas d’étrangers ou de sociétés
 étrangères assimilés à des citoyens ou à des sociétés suisses en vertu
-d’accords internationaux68;
+d’accords internationaux69;
 
 c.
 
 lorsque de plus, s’agissant d’une société anonyme, plus de la moitié de son
 capital-actions consiste en actions nominatives et est la propriété de citoyens
 suisses ou de sociétés commerciales ou coopératives en mains suisses; est réservé le cas d’étrangers ou de sociétés étrangères assimilés à des citoyens ou
-à des sociétés suisses en vertu d’accords internationaux 69;
+à des sociétés suisses en vertu d’accords internationaux70;
 
 d.
 
@@ -1184,7 +1166,7 @@ e.
 
 lorsque les aéronefs exploités par l’entreprise remplissent les exigences minimales fixées pour les services prévus et sont inscrits dans le registre matricule suisse; avec l’accord de la Direction générale des douanes, les aéronefs
 peuvent être inscrits dans le registre matricule d’un Etat avec lequel a été
-conclu un accord international prévoyant cette possibilité 70;
+conclu un accord international prévoyant cette possibilité71;
 
 f.
 
@@ -1201,7 +1183,7 @@ h.
 lorsque l’entreprise dispose des droits d’usage nécessaires sur l’aérodrome
 suisse prévu comme point d’attache de l’exploitation. Les droits d’usage
 peuvent être accordés s’il s’agit d’un aérodrome étranger situé dans un Etat
-avec lequel un accord international prévoyant le libre établissement des entreprises de transport aérien a été conclu 71;
+avec lequel un accord international prévoyant le libre établissement des entreprises de transport aérien a été conclu72;
 
 i.
 
@@ -1233,11 +1215,12 @@ suisse inscrite à ce registre. Le prix de reprise correspond au cours de la bou
 moment de l’exercice du droit d’emption. L’entreprise publie régulièrement le taux
 de participation étrangère au capital de la société. Est réservé le cas d’étrangers ou de
 sociétés étrangères assimilés à des citoyens ou à des sociétés suisses en vertu
-d’accords internationaux 72.
+d’accords internationaux73.
 3 L’office peut, pour de justes motifs et en accord avec la Direction générale des
+
 douanes, autoriser pour une durée déterminée l’emploi d’un aéronef inscrit dans le
 registre matricule d’un Etat avec lequel aucun accord international prévoyant cette
-possibilité n’a été conclu 73.
+possibilité n’a été conclu74.
 4 L’office peut, pour de justes motifs, autoriser des exceptions aux conditions prescrites à l’alinéa 1, lettres a, b, c et h. Il peut autoriser le transfert de certaines activités
 opérationnelles à d’autres entreprises suisses ou étrangères.
 
@@ -1267,8 +1250,8 @@ Somme de la responsabilité civile et obligation de s’assurer
 
 a.
 
-72
 73
+74
 
 18
 
@@ -1305,6 +1288,7 @@ du trafic aérien.
 2 Elles doivent annoncer immédiatement à l’office les incidents particuliers survenus
 dans leur exploitation.
 3 Les entreprises informent préalablement l’office de leurs projets visant à desservir
+
 des continents ou des régions qu’elles ne desservaient pas jusqu’à présent. Elles lui
 annoncent aussi préalablement tout projet de fusion ou de rachat et, dans les quatorze jours, toute modification dans la détention de participations représentant dix
 pour cent ou plus de l’ensemble du capital de l’entreprise ou de celui de sa société
@@ -1478,7 +1462,6 @@ f.
 les données relatives à la rentabilité de la ligne convoitée.
 
 2 Préalablement à la décision portant sur la concession, l’office procède à l’audition
-
 des gouvernements des cantons concernés, des aéroports concernés et des entreprises
 publiques de transport intéressées. De plus, il informe les autres entreprises sises en
 Suisse qui seraient également en mesure d’assurer l’exploitation de la ligne en question.
@@ -1551,8 +1534,8 @@ Durée de validité de la concession
 1 La concession est délivrée pour une durée de huit ans au plus.
 2 Elle peut être renouvelée sur demande.
 3 La décision portant sur le renouvellement est rendue au plus tard deux ans avant
-l’échéance de la concession. L’article 115 est en outre applicable.
 
+l’échéance de la concession. L’article 115 est en outre applicable.
 Art. 117
 
 Modification ou transfert des droits et obligations découlant
@@ -1593,8 +1576,7 @@ ONA
 
 2 Le département impartit à l’entreprise concessionnaire un délai maximal de trois
 mois dans lequel elle devra reprendre l’exploitation de la ligne. Ce délai peut être
-prolongé dans des cas dûment motivés. La concession devient caduque si
-l’exploitation n’est pas reprise dans le délai fixé.
+prolongé dans des cas dûment motivés. La concession devient caduque si l’exploitation n’est pas reprise dans le délai fixé.
 
 622
 
@@ -1643,7 +1625,7 @@ d’origine de l’entreprise accorde la réciprocité.
 Art. 121 et 122
 ...
 
-6a74
+6a75
 
 Mesures de sûreté
 
@@ -1655,9 +1637,9 @@ Mesures particulières de sûreté
 
 les aéroports suisses ouverts au trafic aérien commercial international afin de prévenir tout acte dirigé contre la sûreté de l’aviation civile.
 
-74
+75
 
-Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1 er avril 1988
+Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
 
 23
@@ -1667,16 +1649,16 @@ Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1 er avri
 Aviation
 
 2 Par mesures particulières de sûreté, on entend notamment: le contrôle de sûreté des
-
 passagers, des bagages à main non enregistrés, des bagages enregistrés, du fret, des
 envois postaux et des aéronefs, ainsi que les procédures visant à garantir qu’aucun
 objet dangereux qui pourrait servir à perpétrer des actes illicites contre la sûreté de
 l’aviation civile ne puisse parvenir à bord des aéronefs.
-3 Les mesures sont ordonnées par le département en accord avec le Département fédéral de justice et police et après consultation des polices cantonales compétentes,
+3 Les mesures sont ordonnées par le département en accord avec le Département fé-
+
+déral de justice et police et après consultation des polices cantonales compétentes,
 des exploitants des aéroports et des entreprises de transports aériens concernés. La
 responsabilité de l’exécution et du financement de ces mesures incombe à
 l’exploitant de l’aéroport ou aux entreprises de transports aériens.
-
 Art. 122b
 
 Mesures de sûreté des entreprises de transports aériens
@@ -1687,12 +1669,11 @@ national à des fins commerciales sont tenues de garantir l’exploitation sûre
 appareils, conformément aux exigences fixées par le département. Les mesures
 qu’elles prennent doivent être décrites dans un programme de sûreté.
 2 Les programmes de sûreté des entreprises suisses sont soumis à l’approbation de
-
 l’office.
 3 Les entreprises étrangères doivent fournir la preuve que leur programme de sûreté a
-
 été approuvé par l’autorité compétente de l’Etat dans lequel elles ont leur siège principal; si ce programme prévoit que des mesures seront prises en Suisse, il doit être
 soumis à l’approbation de l’office.
+
 Art. 122c
 
 Gardes de sûreté
@@ -1704,18 +1685,18 @@ que des actes pénalement répréhensibles ne soient commis.
 2 Peuvent être employés en qualité de gardes de sûreté les gardes-frontière, les mem-
 
 bres des corps de police cantonale ou municipale ainsi que d’autres personnes qualifiées.
-3 En accord avec les entreprises suisses concernées, l'Office fédéral de la police dé-
+3 En accord avec les entreprises suisses concernées, l’Office fédéral de la police dé-
 
-cide cas par cas de l’affectation des gardes de sûreté et en informe l’office.75
+cide cas par cas de l’affectation des gardes de sûreté et en informe l’office.76
 4 La Confédération prend à sa charge les traitements ordinaires et l’indemnité pour
 
 les services extraordinaires des gardes de sûreté; elle les assure contre les conséquences économiques d’accidents professionnels.
 
-75
+76
 
 24
 
-Nouvelle teneur selon le ch. II 7 de l'annexe à l'O du 17 nov. 1999 sur l'organisation du
+Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du
 Département fédéral de justice et police, en vigueur depuis le 1er janv. 2000 (RS
 172.213.1).
 
@@ -1729,7 +1710,7 @@ Dispositions applicables
 
 1 Dans la mesure où elles lient la Suisse, les normes de l’annexe 17 à la convention
 
-du 7 décembre 194476 relative à l’aviation civile internationale s’applique pour autant qu’aucune disposition particulière ne soit prévue dans le présent chapitre concernant les mesures de sûreté ainsi que dans les prescriptions d’exécution.
+du 7 décembre 194477 relative à l’aviation civile internationale s’applique pour autant qu’aucune disposition particulière ne soit prévue dans le présent chapitre concernant les mesures de sûreté ainsi que dans les prescriptions d’exécution.
 2 Pour le reste, le niveau actuel de la technique, tel qu’il ressort notamment des re-
 
 commandations de l’annexe 17, est déterminant. L’office peut donner les directives
@@ -1742,16 +1723,15 @@ Exécution
 
 émet des prescriptions afin de préciser les mesures de sûreté ainsi que les modalités
 du concours des services intéressés et de la coopération avec les organes cantonaux
-chargés de l’exécution.77
+chargés de l’exécution.78
 2 Dans des cas particuliers, l’office peut, selon la gravité de la menace, ordonner
 d’autres mesures et fixer la répartition des frais en accord avec le Ministère public de
 la Confédération et après avoir consulté la police aéroportuaire compétente ainsi que
 l’exploitant de l’aérodrome concerné.
 3 Les attributions spéciales conférées dans des cas particuliers au commandant d’une
+police cantonale sont réservées (art. 100bis).
 
-police cantonale sont réservées (art. 100 bis).
-
-6b78
+6b79
 
 Facilitations
 
@@ -1761,22 +1741,23 @@ Mesures de facilitation
 
 1 Dans la mesure où elles lient la Suisse, les dispositions de l’annexe 9 à la conven-
 
-tion du 7 décembre 194479 relative à l’aviation civile internationale s’appliquent directement aux mesures de facilitation à mettre en œuvre dans le transport aérien.
-2 L’annexe mentionnée au premier alinéa peut être consultée, en français et en anglais, à l’office ou aux services d’information des aéroports nationaux, ou obtenue
-contre paiement auprès de l’Organisation de l’aviation civile internationale
-(OACI)80.
-3 Les modifications touchant l’annexe sont signalées dans la Publication
-d’information aéronautique (AIC) éditée par l’office et dans le cadre de communications techniques.
+tion du 7 décembre 194480 relative à l’aviation civile internationale s’appliquent directement aux mesures de facilitation à mettre en œuvre dans le transport aérien.
+2 L’annexe mentionnée au premier alinéa peut être consultée, en français et en an-
 
-76
+glais, à l’office ou aux services d’information des aéroports nationaux, ou obtenue
+contre paiement auprès de l’Organisation de l’aviation civile internationale
+(OACI)81.
+3 Les modifications touchant l’annexe sont signalées dans la Publication d’information aéronautique (AIC) éditée par l’office et dans le cadre de communications techniques.
+
 77
 78
 79
 80
+81
 
 RS 0.748.0. L’annexe 17 n’est pas publiée au RO. Elle peut être consultée ou obtenue
 auprès de l’Office fédéral de l’aviation civile.
-Nouvelle teneur selon le ch. I de l'O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
+Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
 (RO 1996 1536).
 Introduit par le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
 RS 0.748.0. Cette annexe n’est pas publiée au RO. On peut la consulter et également
@@ -1802,7 +1783,6 @@ Nature de la couverture
 Art. 123
 
 1 Sous réserve du 2e alinéa, la responsabilité civile envers les tiers au sol doit être
-
 couverte par une assurance-responsabilité civile conclue auprès d’une compagnie
 d’assurance admise en Suisse pour ce genre d’affaires.
 2 Si la couverture est proposée sous forme de dépôt de sûretés ou d’une caution soli-
@@ -1815,19 +1795,16 @@ Preuve de la couverture
 
 Art. 124
 1 Comme preuve de la couverture de la responsabilité civile, l’exploitant de l’aéronef
-
 doit produire une attestation d’assurance, un certificat de dépôt ou une déclaration de
 cautionnement.
-2 L’office est en droit de demander à l’exploitant de l’aéronef, à l’assureur, au dépo-
-
-sitaire ou à la caution de plus amples informations sur la couverture. Il peut différer
-l’octroi du certificat de navigabilité jusqu’à réception de ces informations. 81
+2 L’office est en droit de demander à l’exploitant de l’aéronef, à l’assureur, au dépositaire ou à la caution de plus amples informations sur la couverture. Il peut différer
+l’octroi du certificat de navigabilité jusqu’à réception de ces informations.82
 
 713
 
 Montant de la couverture
 
-Art. 12582
+Art. 12583
 1 En cas de sinistre, la responsabilité civile envers les tiers au sol doit être au moins
 
 couverte comme suit (dommages corporels et dommages matériels réunis):
@@ -1838,8 +1815,8 @@ Fr.
 a.
 b.
 
-81
 82
+83
 
 26
 
@@ -1856,7 +1833,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er avril 1995
 pour les nouvelles inscriptions au registre matricule suisse, le 1er avril 1996 pour les
 aéronefs qui y sont déjà inscrits à cette date, ainsi que pour les aéronefs étrangers et le
-1er janv. 1995 pour l'al. 2 (RO 1994 3028).
+1er janv. 1995 pour l’al. 2 (RO 1994 3028).
 
 748.01
 
@@ -1870,8 +1847,8 @@ c.
 
 Avions et hélicoptères d’un poids au décollage entre 5701 et
 20 000 kg
-Avions d’un poids au décollage entre 20 001 et 200 000 kg et
-hélicoptères d’un poids au décollage supérieur à 20 000 kg
+Avions d’un poids au décollage entre 20 001 et 200 000 kg
+et hélicoptères d’un poids au décollage supérieur à 20 000 kg
 Avions d’un poids au décollage supérieur à 200 000 kg
 Motoplaneurs
 Planeurs
@@ -1894,7 +1871,7 @@ h.
 montant de la couverture.
 
 3 Pour les vols qui constituent un danger particulier, notamment en raison de la nature des marchandises transportées, l’office peut faire dépendre l’octroi de l’autorisation d’exploitation de la preuve d’une couverture supplémentaire de la responsabilité
-civile envers les tiers au sol.83
+civile envers les tiers au sol.84
 
 714
 
@@ -1928,18 +1905,14 @@ Que l’assureur est autorisé à se retirer du contrat dans les quatorze jours
 après qu’il a eu connaissance du changement d’exploitant.
 
 2 En cas de retrait, la couverture expire au moment indiqué à l’article 128, lettre b.
-3 Si, avant ce moment, la preuve d’une nouvelle couverture n’a pas été fournie à l’of-
+3 Si, avant ce moment, la preuve d’une nouvelle couverture n’a pas été fournie à l’office, le certificat de navigabilité doit être retiré.85
+4 Si, dans les quatorze jours qui suivent le changement d’exploitant, le nouvel exploitant prouve qu’il a constitué une nouvelle couverture, le contrat d’assurance antérieur cesse d’être valable.
 
-fice, le certificat de navigabilité doit être retiré.84
-4 Si, dans les quatorze jours qui suivent le changement d’exploitant, le nouvel ex-
-
-ploitant prouve qu’il a constitué une nouvelle couverture, le contrat d’assurance antérieur cesse d’être valable.
-
-83
 84
+85
 
 Introduit par le ch. I de l’O du 28 oct. 1998 (RO 1998 2570).
-Nouvelle teneur selon le ch. I de l'O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 
 27
@@ -1959,7 +1932,7 @@ de la loi sur la navigation aérienne.
 2 Pour les dommages causés par une personne se trouvant à bord, l’exploitant ne ré-
 
 pond que jusqu’à concurrence du montant de la garantie si cette personne ne fait pas
-partie de l’équipage (art. 64, 2 e al., let. b LNA).
+partie de l’équipage (art. 64, 2e al., let. b LNA).
 3 Les dommages causés au sol par le bruit des aéronefs ne doivent pas être exclus du
 
 contrat d’assurance.
@@ -1973,11 +1946,10 @@ a.
 Si le contrat expire pendant que l’aéronef se trouve en vol, la responsabilité
 de l’assureur envers les tiers lésés au sol se prolonge jusqu’au prochain atterrissage permettant un contrôle officiel des papiers de bord, mais au plus pendant vingt-quatre heures;
 
-b.85 Si le contrat prend fin avant l’échéance indiquée dans l’attestation
-d’assurance, la compagnie d’assurance s’engage à couvrir les prétentions en
-dommages-intérêts dans les conditions définies par le contrat jusqu’au moment du retrait du certificat de navigabilité, mais au plus pendant quinze
-jours après que l’office a été informé de l’expiration du contrat; est réputé
-moment du retrait le jour où la décision de retrait entre en vigueur.
+b.86 Si le contrat prend fin avant l’échéance indiquée dans l’attestation d’assurance, la compagnie d’assurance s’engage à couvrir les prétentions en dommages-intérêts dans les conditions définies par le contrat jusqu’au moment
+du retrait du certificat de navigabilité, mais au plus pendant quinze jours
+après que l’office a été informé de l’expiration du contrat; est réputé moment
+du retrait le jour où la décision de retrait entre en vigueur.
 c.
 
 Si un aéronef franchit les limites géographiques de la couverture telles
@@ -1998,7 +1970,7 @@ Exclusion de certains dommages
 Seuls les dommages qui sont les conséquences immédiates d’opérations de guerre ou
 de troubles peuvent être exclus du contrat d’assurance.
 
-85
+86
 
 28
 
@@ -2075,7 +2047,7 @@ d.
 
 Lors de manifestations publiques d’aviation avec vols acrobatiques de patrouille et avec vols acrobatiques à basse altitude.
 
-10 000 00086
+10 000 00087
 
 3 Lors de manifestations publiques d’aviation présentant des dangers accrus, l’office
 
@@ -2085,7 +2057,7 @@ peut élever les montants de la couverture.
 
 Couverture des prétentions contre les exploitants
 
-Art. 13487
+Art. 13488
 La couverture prévue à l’article 133 doit subsidiairement s’étendre aux prétentions
 de responsabilité civile qui peuvent être élevées contre les exploitants des aéronefs
 participant à la manifestation si la garantie prévue à l’article 125 ne suffit pas à couvrir ces prétentions.
@@ -2094,11 +2066,10 @@ participant à la manifestation si la garantie prévue à l’article 125 ne suf
 731
 
 Aéronefs étrangers
-Couverture et preuve obligatoires 88
+Couverture et preuve obligatoires89
 
-Art. 13589
+Art. 13590
 1 Avant de l’utiliser dans l’espace aérien suisse, l’exploitant d’un aéronef étranger
-
 doit s’assurer que les prétentions des tiers au titre de la responsabilité civile sont
 couvertes selon les taux prévus à l’article 125. Il doit pouvoir faire la preuve de cette
 couverture.
@@ -2106,15 +2077,14 @@ couverture.
 
 rantir la couverture que pour le montant prévu pour l’aéronef dont le poids au décollage est le plus élevé.
 3 L’office peut renoncer à la couverture pour les dommages causés par le bruit ou par
-
 une contamination radioactive.
 4 Il peut renoncer à la couverture à l’égard des Etats qui sont exploitants d’aéronefs.
 5 Il peut exiger des intéressés qu’ils fournissent les informations nécessaires.
 
-86
 87
 88
 89
+90
 
 30
 
@@ -2133,15 +2103,12 @@ ONA
 
 732
 
-Décision90
+Décision91
 
-Art. 13691
+Art. 13692
 1 L’office décide si la couverture apportée est suffisante. Dans le trafic aérien non
-
 commercial, il n’examine la couverture que par sondages.
-2 La
-
-déclaration d’une compagnie d’assurance admise en Suisse pour ce genre
+2 La déclaration d’une compagnie d’assurance admise en Suisse pour ce genre
 d’affaires, selon laquelle elle couvre les prétentions de tiers au titre de la responsabilité civile à l’égard de l’exploitant d’un aéronef étranger, conformément à la présente
 ordonnance, suffit en tant que preuve de la couverture.
 
@@ -2152,10 +2119,10 @@ Responsabilité civile du transporteur aérien
 Art. 137
 1 Les transports à titre onéreux par aéronef ainsi que les transports gratuits effectués
 
-par une entreprise de transport aérien bénéficiant d’une concession ou d’une autorisation d’exploiter sont régis par les dispositions spéciales sur la responsabilité figurant dans le règlement de transport aérien du 3 octobre 195292 complété par les conditions prévues aux articles 109a, 109b, 117a et 117b.93
+par une entreprise de transport aérien bénéficiant d’une concession ou d’une autorisation d’exploiter sont régis par les dispositions spéciales sur la responsabilité figurant dans le règlement de transport aérien du 3 octobre 195293 complété par les conditions prévues aux articles 109a, 109b, 117a et 117b.94
 2 Les autres transports par aéronefs sont régis par les dispositions du droit suisse des
 
-obligations94 sur la responsabilité.
+obligations95 sur la responsabilité.
 
 8
 
@@ -2164,11 +2131,11 @@ Informations aéronautiques
 Art. 138
 L’office publie les informations aéronautiques ci-après:
 
-90
 91
 92
 93
 94
+95
 
 a.
 
@@ -2186,7 +2153,7 @@ Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
 (RO 1988 534).
 RS 748.411
-Nouvelle teneur selon le ch. I de l'O du 29 mai 1996, en vigueur depuis le 1er avril 1997
+Nouvelle teneur selon le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er avril 1997
 (RO 1996 1536).
 RS 220
 
@@ -2198,23 +2165,20 @@ Aviation
 
 gation aérienne, des renseignements dont la communication, à temps, est importante pour le personnel aéronautique.
 
-8a95
+8a96
 
 Prescriptions techniques internationales
 
 Art. 138a
-1 Dans le cadre de ses attributions législatives, le département peut exceptionnelle-
-
-ment déclarer directement applicables certaines annexes, y compris les prescriptions
-techniques qui s’y rapportent, de la Convention du 7 décembre 194496 relative à
+1 Dans le cadre de ses attributions législatives, le département peut exceptionnellement déclarer directement applicables certaines annexes, y compris les prescriptions
+techniques qui s’y rapportent, de la Convention du 7 décembre 194497 relative à
 l’aviation civile internationale, ainsi que des prescriptions techniques qui sont arrêtées dans le cadre de la coopération entre autorités aéronautiques européennes.
 2 Avec l’accord de la Chancellerie fédérale, il peut prescrire un mode de publication
 
 particulier et décider de renoncer en partie ou entièrement à la traduction de ces dispositions.
 3 Il statue sur le rejet des annexes ou des amendements d’annexes visés à l’article 90,
-
 lettre a, deuxième phrase, de la Convention du 7 décembre 1944 relative à l’aviation
-civile internationale.97
+civile internationale.98
 
 9
 
@@ -2239,20 +2203,20 @@ Art. 140
 Taxes
 
 Pour les opérations officielles des autorités de surveillance, les taxes figurant dans le
-règlement des taxes perçues en application de la loi sur la navigation aérienne98 sont
+règlement des taxes perçues en application de la loi sur la navigation aérienne99 sont
 perçues.
 
-95
 96
 97
 98
+99
 
 32
 
 Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995
 (RO 1994 3028).
 RS 0.748.0. Les annexes ne sont pas publiées au RO.
-Introduit par le ch. I de l'O du 29 mai 1996, en vigueur depuis le 1 er juillet 1996
+Introduit par le ch. I de l’O du 29 mai 1996, en vigueur depuis le 1er juillet 1996
 (RO 1996 1536).
 [RO 1976 668, 1979 778. RO 1983 1526 art. 35 let. a]. Actuellement «dans l’O du 25
 sept. 1989 sur les taxes perçues par l’Office fédéral de l’aviation civile» (RS 748.112.11).
@@ -2267,14 +2231,13 @@ Statistique
 
 1 L’office établit et publie la statistique du trafic aérien.
 2 Les titulaires de concessions, d’autorisations ou de licences sont tenus de fournir à
-
 l’office les données nécessaires à l’établissement de la statistique.
 
 10
 
 Dispositions transitoires et finales
 
-Art. 14299
+Art. 142100
 Art. 143
 
 Abrogation de dispositions antérieures
@@ -2283,26 +2246,26 @@ Sont abrogés:
 a.
 
 Le règlement d’exécution de la loi sur la navigation aérienne, du 5 juin
-1950100;
+1950101;
 
 b.
 
-L’ordonnance du 22 novembre 1966101 concernant la prise de vues aériennes.
+L’ordonnance du 22 novembre 1966102 concernant la prise de vues aériennes.
 
 Art. 144
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er janvier 1974.
+La présente ordonnance entre en vigueur le 1er janvier 1974.
 
-99
 100
+101
 
-Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
-[RO 1950 I 517, 1951 970 art. 15, 1958 720, 1960 388 art. 37 al. 2 1314 art. 45, 1964
-321, 1966 1556 art. 5 al. 2, 1967 915 941 art. 33 ch. 1, 1968 972 art. 8 al. 2 1389 1632,
-1969 1159]
-101 [RO 1966 1556]
+Abrogé par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028).
+[RO 1950 I 517, 1951 970 art. 15, 1958 720, 1960 388 art. 37 al. 2 1314 art. 45,
+1964 321, 1966 1556 art. 5 al. 2, 1967 915 941 art. 33 ch. 1, 1968 972 art. 8 al. 2 1389
+1632, 1969 1159]
+102 [RO 1966 1556]
 
 33
 
@@ -2310,9 +2273,9 @@ Abrogé par le ch. I de l'O du 23 nov. 1994 (RO 1994 3028).
 
 Aviation
 
-Annexe102
+Annexe103
 
-102
+103
 
 34
 
