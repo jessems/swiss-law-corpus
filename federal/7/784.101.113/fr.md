@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040401-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 24 février 2004)
+du 9 décembre 1997 (Etat le 1er février 2005)
 
 L’Office fédéral de la communication,
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1;
@@ -64,7 +64,7 @@ de télécommunication5
 1.
 
 Prescriptions techniques et administratives concernant les annuaires des
-abonnés au service téléphonique public (2e édition)
+abonnés au service téléphonique public (3e édition)
 
 2.
 
@@ -103,7 +103,8 @@ du service téléphonique public (1re édition)
 
 Le texte des prescriptions techniques et administratives n’est publié ni au RO ni au RS.
 Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44,
-case postale, 2501 Bienne (voir RO 2001 3130, 2002 2673 4226, 2003 3246 4769).
+case postale, 2501 Bienne (voir RO 2001 3130, 2002 2673 4226, 2003 3246 4769,
+2005 673).
 
 Services de télécommunication et ressources d’adressage
 
@@ -139,25 +140,25 @@ Prescriptions techniques et administratives concernant l’utilisation de numér
 
 7.
 
-Prescriptions techniques et administratives concernant la gestion des paramètres de communication (4e édition)
+Prescriptions techniques et administratives concernant la gestion des paramètres de communication (5e édition)
 
 8.
 
 Prescriptions techniques et administratives concernant la répartition des
-numéros E.164 (9e édition)
+numéros E.164 (10e édition)
 
 9
 
 Prescriptions techniques et administratives concernant l’utilisation de numéros d’appel sans attribution formelle
 
 10. Prescriptions techniques et administratives pour l’attribution individuelle de
-numéros (3e édition)
+numéros (4e édition)
 11. Prescriptions techniques et administratives concernant la migration des
 numéros 01 vers 044 (4e édition)
 12. Prescriptions techniques et administratives concernant les numéros courts
 des services de renseignements sur les annuaires (2e édition)
 13. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine
-«.ch» (2e édition)
+«.ch» (3e édition)
 
 6
 
@@ -169,7 +170,7 @@ Le texte des plans nationaux de numérotation et des prescriptions techniques et
 administratives n’est publié ni au RO ni au RS. Il peut être obtenu auprès de
 l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne
 (voir RO 1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130,
-2002 2673, 2003 276 368 3246, 2004 1031).
+2002 2673, 2003 276 368 3246, 2004 1031, 2005 673).
 Approuvé par la Commission fédérale de la communication le 20 août 2003.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
