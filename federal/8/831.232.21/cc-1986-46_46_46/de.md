@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV)"
 short: "GgV"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20030101-de-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20041201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20041201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,11 @@ Verordnung
 831.232.21
 
 (GgV)
-vom 9. Dezember 1985 (Stand am 24. Dezember 2002)
+vom 9. Dezember 1985 (Stand am 30. November 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 13 des Bundesgesetzes vom 19. Juni 19591 über die Invalidenversicherung (IVG),
 verordnet:
-
 Art. 1
 
 Begriff
@@ -33,8 +32,9 @@ Geburtsgebrechen. Der Zeitpunkt, in dem ein Geburtsgebrechen als solches erkannt
 wird, ist unerheblich.
 2 Die Geburtsgebrechen sind in der Liste im Anhang aufgeführt. Das Eidgenössische
 
-Departement des Innern kann eindeutige Geburtsgebrechen, die nicht in der Liste im
-Anhang enthalten sind, als Geburtsgebrechen im Sinne von Artikel 13 IVG bezeichnen.
+Departement des Innern kann die Liste jährlich anpassen, sofern die Mehrausgaben
+einer solchen Anpassung für die Versicherung insgesamt drei Millionen Franken pro
+Jahr nicht übersteigen.2
 Art. 2
 
 Beginn und Umfang des Anspruchs
@@ -61,21 +61,22 @@ vor diesem Zeitpunkt begonnene Massnahme fortgeführt wird.
 AS 1986 46
 1
 SR 831.20
+2
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 17. Nov. 2004 (AS 2004 4811).
 
 1
 
 831.232.21
-
 Art. 4
 
 Invalidenversicherung
 
 Aufhebung bisherigen Rechts und Inkrafttreten
 
-1 Die Verordnung vom 20. Oktober 19712 über Geburtsgebrechen wird aufgehoben.
+1 Die Verordnung vom 20. Oktober 19713 über Geburtsgebrechen wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
-2
+3
 
 2
 
@@ -84,8 +85,7 @@ Aufhebung bisherigen Rechts und Inkrafttreten
 Geburtsgebrechen
 
 831.232.21
-
-Anhang3
+Anhang4
 (Art. 1 Abs. 2)
 
 Liste der Geburtsgebrechen
@@ -153,7 +153,7 @@ Enchondromatose
 
 Angeborene Dysostosen
 
-3
+4
 
 Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 1989 (AS 1989 2367), 28. Sept.
 1993 (AS 1993 2835), 21. Sept. 1994 (AS 1994 2253), 25. Sept. 1995 (AS 1995 5244),
@@ -359,9 +359,7 @@ Proboscis lateralis
 205.
 
 Angeborene Dysplasie der Zähne, sofern mindestens 12 Zähne der zweiten
-Dentition nach Durchbruch hochgradig befallen sind, bei der
-Odontodysplasie (ghost teeth) genügt der Befall von zwei Zähnen in einem
-Quadranten
+Dentition nach Durchbruch hochgradig befallen sind, bei der Odontodysplasie (ghost teeth) genügt der Befall von zwei Zähnen in einem Quadranten
 
 206.
 
@@ -381,14 +379,11 @@ Invalidenversicherung
 208.
 
 Micrognathia inferior congenita mit im ersten Lebensjahr auftretenden
-behandlungsbedürftigen Schluck- und Atemstörungen, oder wenn die
-kephalometrische Beurteilung nach Durchbruch der bleibenden Incisiven
-eine Diskrepanz der sagittalen Kieferbasenrelation mit einem Winkel ANB
-von mindestens 9 Grad (beziehungsweise von mindestens 7 Grad bei
-Kombination mit einem Kieferbasenwinkel von mindestens 37 Grad) ergibt
-oder wenn bei den bleibenden Zähnen, exclusive Weisheitszähne, eine
-buccale Nonokklusion von mindestens drei Antagonistenpaaren im
-Seitenzahnbereich pro Kieferhälfte vorliegt
+behandlungsbedürftigen Schluck- und Atemstörungen, oder wenn die kephalometrische Beurteilung nach Durchbruch der bleibenden Incisiven eine
+Diskrepanz der sagittalen Kieferbasenrelation mit einem Winkel ANB von
+mindestens 9 Grad (beziehungsweise von mindestens 7 Grad bei Kombination mit einem Kieferbasenwinkel von mindestens 37 Grad) ergibt oder
+wenn bei den bleibenden Zähnen, exclusive Weisheitszähne, eine buccale
+Nonokklusion von mindestens drei Antagonistenpaaren im Seitenzahnbereich pro Kieferhälfte vorliegt
 
 209.
 
@@ -401,13 +396,11 @@ Kieferbasenwinkel von 12 Grad und weniger (bzw. von 15 Grad und weniger bei Komb
 210.
 
 Prognathia inferior congenita, sofern die kephalometrische Beurteilung nach
-Durchbruch der bleibenden Incisiven eine Diskrepanz der sagittalen
-Kieferbasenrelation mit einem Winkel ANB von mindestens –1 Grad ergibt
-und sich mindestens zwei Antagonistenpaare der zweiten Dentition in
-frontaler Kopf- oder Kreuzbissrelation befinden oder sofern eine Diskrepanz
-von +1 Grad und weniger bei Kombination mit einem Kieferbasenwinkel
-von mindestens 37 Grad und mehr, respektive von 15 Grad und weniger
-vorliegt
+Durchbruch der bleibenden Incisiven eine Diskrepanz der sagittalen Kieferbasenrelation mit einem Winkel ANB von mindestens –1 Grad ergibt und
+sich mindestens zwei Antagonistenpaare der zweiten Dentition in frontaler
+Kopf- oder Kreuzbissrelation befinden oder sofern eine Diskrepanz von
++1 Grad und weniger bei Kombination mit einem Kieferbasenwinkel von
+mindestens 37 Grad und mehr, respektive von 15 Grad und weniger vorliegt
 
 211.
 
@@ -439,10 +432,8 @@ sämtlicher grosser Speicheldrüsen).
 218
 
 Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren
-oder mindestens zwei nebeneinanderliegende Zähne im Bereich der
-Prämolaren und Molaren (exkl. Weisheitszähne) der zweiten Dentition
-betroffen sind, fehlende Anlagen (exkl. Weisheitszähne) sind retinierten und
-ankylosierten Zähnen gleichgestellt.
+oder mindestens zwei nebeneinanderliegende Zähne im Bereich der Prämolaren und Molaren (exkl. Weisheitszähne) der zweiten Dentition betroffen
+sind, fehlende Anlagen (exkl. Weisheitszähne) sind retinierten und ankylosierten Zähnen gleichgestellt.
 
 6
 
@@ -657,8 +648,7 @@ Letterer-Siwesche Krankheit)
 
 331.
 
-Angeborene Polyglobulie, sofern eine therapeutische Blutentnahme
-(Aderlass) mit Plasmaersatz erfolgen musste
+Angeborene Polyglobulie, sofern eine therapeutische Blutentnahme (Aderlass) mit Plasmaersatz erfolgen musste
 
 333.
 
@@ -746,7 +736,8 @@ Hermaphroditismus verus und Pseudohermaphroditismus
 
 Invalidenversicherung
 
-Doppelbildungen des weiblichen Genitale (Uterus bicornis unicollis seu bicollis, Uterus unicollis und Uterus duplex mit oder ohne Vagina duplex)
+Doppelbildungen des weiblichen Genitale (Uterus bicornis unicollis seu
+bicollis, Uterus unicollis und Uterus duplex mit oder ohne Vagina duplex)
 
 XV. Zentrales, peripheres und autonomes Nervensystem
 381.
@@ -785,7 +776,8 @@ Angeborene cerebrale Lähmungen (spastisch, athetotisch, ataktisch)
 
 395.
 
-Leichte cerebrale Bewegungsstörungen (Behandlung bis Ende des 2. Lebensjahres)
+Leichte cerebrale Bewegungsstörungen (Behandlung bis Ende des
+2. Lebensjahres)
 
 396.
 
@@ -816,8 +808,7 @@ Verhaltens)
 Kongenitale Hirnstörungen mit vorwiegend psychischen und kognitiven
 Symptomen bei normaler Intelligenz (kongenitales infantiles Psychosyndrom, kongenitales hirndiffuses psychoorganisches Syndrom, kongenitales
 hirnlokales Psychosyndrom), sofern sie mit bereits gestellter Diagnose als
-solche vor Vollendung des 9. Altersjahres behandelt worden sind
-(kongenitale Oligophrenie ist ausschliesslich als Ziff. 403 zu behandeln)
+solche vor Vollendung des 9. Altersjahres behandelt worden sind (kongenitale Oligophrenie ist ausschliesslich als Ziff. 403 zu behandeln)
 
 10
 
@@ -827,7 +818,8 @@ Geburtsgebrechen
 
 XVII. Sinnesorgane
 a. Auge
-Wird die Anerkennung als Geburtsgebrechen von einem bestimmten Grad der Visusverminderung abhängig gemacht, so ist der entsprechende Wert nach erfolgter
+Wird die Anerkennung als Geburtsgebrechen von einem bestimmten Grad der
+Visusverminderung abhängig gemacht, so ist der entsprechende Wert nach erfolgter
 optischer Korrektur massgebend. Ist der Visus nicht messbar und kann das betreffende Auge nicht zentral fixieren, so gilt ein Visus von 0,2 oder weniger (Ziff. 416,
 417, 418, 419, 423, 425, 427).
 411.
@@ -857,8 +849,8 @@ Angeborener Nystagmus, sofern eine Operation notwendig ist
 418.
 
 Angeborene Anomalien der Iris und der Uvea, mit Visusverminderung auf
-0,2 oder weniger an einem Auge (mit Korrektur) oder Visusverminderung
-an beiden Augen auf 0,4 oder weniger (mit Korrektur)
+0,2 oder weniger an einem Auge (mit Korrektur) oder Visusverminderung an
+beiden Augen auf 0,4 oder weniger (mit Korrektur)
 
 419.
 
@@ -928,9 +920,8 @@ Angeborene Spalte im Ohrbereich, Mittelohrfisteln und Trommelfelldefekte
 
 444.
 
-Angeborene Mittelohrmissbildung mit ein- oder doppelseitiger Schwerhörigkeit bei einem Hörverlust von mindestens 30 Dezibel im
-Reintonschwellenaudiogramm bei zwei Messwerten der Frequenzen von
-500, 1000, 2000 und 4000 Hertz
+Angeborene Mittelohrmissbildung mit ein- oder doppelseitiger Schwerhörigkeit bei einem Hörverlust von mindestens 30 Dezibel im Reintonschwellenaudiogramm bei zwei Messwerten der Frequenzen von 500, 1000,
+2000 und 4000 Hertz
 
 445.
 
@@ -939,8 +930,7 @@ Angeborene Taubheit
 446.
 
 Angeborene Schallempfindungsschwerhörigkeit bei einem Hörverlust im
-Reintonschwellenaudiogramm von mindestens 30 Dezibel bei zwei
-Messwerten der Frequenzen von 500, 1000, 2000 und 4000 Hertz
+Reintonschwellenaudiogramm von mindestens 30 Dezibel bei zwei Messwerten der Frequenzen von 500, 1000, 2000 und 4000 Hertz
 
 447
 
@@ -986,16 +976,16 @@ Angeborene Störungen des Myoglobin-, Hämoglobin- und Bilirubin-Stoffwechsels (
 Angeborene Störungen der Leberfunktion (hereditäre, nichthämolytische
 Ikterus-Formen)
 
-459.
-
-Angeborene Störungen der Pankreasfunktion (Mucoviscidosis und primäre
-Pankreasinsuffizienz)
-
 12
 
 Geburtsgebrechen
 
 831.232.21
+
+459.
+
+Angeborene Störungen der Pankreasfunktion (Mucoviscidosis und primäre
+Pankreasinsuffizienz)
 
 461.
 
@@ -1005,9 +995,7 @@ Jaffé-Lichtenstein, Vitamin D-resistente Rachitisformen)
 
 462.
 
-Angeborene Störungen der hypothalamohypophysären Funktion
-(hypophysärer Kleinwuchs, Diabetes insipidus, Prader-Willi-Syndrom und
-Kallmann-Syndrom)
+Angeborene Störungen der hypothalamohypophysären Funktion (hypophysärer Kleinwuchs, Diabetes insipidus, Prader-Willi-Syndrom und KallmannSyndrom)
 
 463.
 
@@ -1080,16 +1068,15 @@ Angeborene HIV-Infektion
 491.
 
 Tumoren des Neugeborenen
-
-492.
-
-Doppelmissbildungen (wie Siamesische Zwillinge, Epignathus)
-
 13
 
 831.232.21
 
 Invalidenversicherung
+
+492.
+
+Doppelmissbildungen (wie Siamesische Zwillinge, Epignathus)
 
 493.
 
@@ -1099,7 +1086,8 @@ Toxoplasmose, Tuberkulose, Listeriose, Zytomegalie)
 
 494.
 
-Neugeborene mit einem Geburtsgewicht unter 2000 g bis zur Erreichung eines Gewichtes von 3000 g
+Neugeborene mit einem Geburtsgewicht unter 2000 g bis zur Erreichung
+eines Gewichtes von 3000 g
 
 495.
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Ordonnance du 9 décembre 1985 concernant les infirmités congénitales (OIC)"
 short: "OIC"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20030101-fr-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20041201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,24 +16,25 @@ concernant les infirmités congénitales
 831.232.21
 
 (OIC)
-du 9 décembre 1985 (Etat le 24 décembre 2002)
+du 9 décembre 1985 (Etat le 30 novembre 2004)
 
 Le Conseil fédéral suisse,
-vu l’article 13 de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité1 (LAI),
+vu l’art. 13 de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)1,
 arrête:
-
 Art. 1
 
 Définition
 
-1 Sont réputées infirmités congénitales au sens de l’article 13 LAI les infirmités pré-
+1 Sont réputées infirmités congénitales au sens de l’art. 13 LAI les infirmités pré-
 
 sentes à la naissance accomplie de l’enfant. La simple prédisposition à une maladie
 n’est pas réputée infirmité congénitale. Le moment où une infirmité congénitale est
 reconnue comme telle n’est pas déterminant.
-2 Les infirmités congénitales sont énumérées dans la liste en annexe. Le Département
-fédéral de l’intérieur peut qualifier des infirmités congénitales évidentes, qui ne figurent pas dans la liste en annexe, d’infirmités congénitales au sens de l’article 13 LAI.
+2 Les infirmités congénitales sont énumérées dans la liste en annexe. Le Départe-
 
+ment fédéral de l’intérieur peut adapter la liste chaque année pour autant que les
+dépenses supplémentaires d’une telle adaptation à la charge de l’assurance
+n’excèdent pas trois millions de francs par an au total.2
 Art. 2
 
 Début et étendue du droit
@@ -59,23 +60,24 @@ délai est poursuivie.
 RO 1986 46
 1
 RS 831.20
+2
+Nouvelle teneur de la phrase selon le ch. I de l'O du 17 nov. 2004 (RO 2004 4811).
 
 1
 
 831.232.21
-
 Art. 4
 
 Assurance-invalidité
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L’ordonnance du 20 octobre 19712 concernant les infirmités congénitales est abro-
+1 L’ordonnance du 20 octobre 19713 concernant les infirmités congénitales est abro-
 
 gée.
 2 La présente ordonnance entre en vigueur le 1er janvier 1986.
 
-2
+3
 
 2
 
@@ -84,9 +86,8 @@ gée.
 Infirmités congénitales
 
 831.232.21
-
-Annexe3
-(art. 1er, 2e al.)
+Annexe4
+(art. 1, al. 2)
 
 Liste des infirmités congénitales
 I. Peau
@@ -97,7 +98,6 @@ I. Peau
 105.
 107.
 109.
-
 110.
 111.
 112.
@@ -110,7 +110,8 @@ Kystes dermoïdes congénitaux de l’orbite, de la racine du nez, du cou, du
 médiastin et de la région sacrée
 Dysplasies ectodermiques
 Maladies bulleuses congénitales de la peau (Epidermolyse bulleuse héréditaire, acrodermatite entéropathique et pemphigus chronique bénin familial)
-Maladies ichthyosiformes congénitales et kératodermies palmoplantaires héréditaires
+Maladies ichthyosiformes congénitales et kératodermies palmoplantaires
+héréditaires
 Naevi congénitaux, lorsqu’ils présentent une de dégénérescence maligne ou
 lorsqu’une simple excision n’est pas possible en raison de la grandeur ou de
 la localisation.
@@ -127,34 +128,32 @@ A. Affections systémiques du squelette
 122.
 123.
 124.
-3
+125.
+126.
+127.
+128.
+4
 
 Chondrodystrophie (par exemple: achondroplasie, hypochondroplasie, dysplasie épiphysaire multiple)
 Enchondromatose
 Dysostoses congénitales
 Exostoses cartilagineuses, lorsqu’une opération est nécessaire
-Mise à jour par le ch. I des O du DFI du 30 oct. 1989 (RO 1989 2367), du 28 sept. 1993,
-(RO 1993 2835), du 21 sept. 1994 (RO 1994 2253), du 25 sept. 1995 (RO 1995 5244),
-du 9 sept. 1997 (RO 1997 2226), du 4 sept. 1998 (RO 1998 2731), du 25 juin 1999 (RO
-1999 2402), du 10 juillet 2000 (RO 2000 2754) et du 11 sept. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 4232).
-
-3
-
-831.232.21
-
-125.
-126.
-127.
-128.
-
-Assurance-invalidité
-
 Hémihypertrophies et autres asymétries corporelles congénitales, lorsqu’une
 opération est nécessaire
 Osteogenesis imperfecta
 Ostéopétrose
 Dysplasie fibreuse
+Mise à jour par le ch. I des O du DFI du 30 oct. 1989 (RO 1989 2367), du 28 sept. 1993,
+(RO 1993 2835), du 21 sept. 1994 (RO 1994 2253), du 25 sept. 1995 (RO 1995 5244), du
+9 sept. 1997 (RO 1997 2226), du 4 sept. 1998 (RO 1998 2731), du 25 juin 1999 (RO 1999
+2402), du 10 juillet 2000 (RO 2000 2754) et du 11 sept. 2002, en vigueur depuis le 1er
+janv. 2003 (RO 2002 4232).
+
+3
+
+831.232.21
+
+Assurance-invalidité
 
 B. Malformations régionales du squelette
 a. Tête
@@ -172,8 +171,7 @@ c. Côtes, thorax et omoplates
 164. Thorax en carène, lorsqu’une opération ou une orthèse sont nécessaires
 165. Scapula alata congenita et déformation de Sprengel
 166. Torsion congénitale du sternum, lorsqu’une opération est nécessaire
-167. Déformations congénitales latérales de la paroi thoracique, lorsqu’une
-opération est nécessaire
+167. Déformations congénitales latérales de la paroi thoracique, lorsqu’une opération est nécessaire
 d. Extrémités
 170. Coxa vara congénitale, lorsqu’une opération est nécessaire
 171. Coxa antetorta ou retrotorta congénitale, lorsqu’une opération est nécessaire
@@ -220,7 +218,7 @@ Myosite ossifiante progressive congénitale
 Aplasie et très forte hypoplasie de muscles striés
 Ténosynovite sténosante congénitale
 Adynamie épisodique héréditaire
-Pied plat congénital , lorsqu’une opération ou un traitement par appareil
+Pied plat congénital, lorsqu’une opération ou un traitement par appareil
 plâtré sont nécessaires
 Luxation congénitale du genou, lorsqu’une opération, un appareillage ou
 un traitement par appareil plâtré sont nécessaires
@@ -237,13 +235,12 @@ dentition après éruption sont très fortement atteintes. En cas d’odontodysp
 soient atteintes
 206. Anodontie congénitale totale ou anodontie congénitale partielle par absence d’au moins deux dents permanentes juxtaposées ou de quatre dents
 permanentes par mâchoire à l’exclusion des dents de sagesse
-207. Hyperodontie congénitale, lorsque la ou les dents surnuméraires provoquent une déviation intramaxillaire ou intramandibulaire qui nécessitent
-un traitement au moyen d’appareils
+207. Hyperodontie congénitale, lorsque la ou les dents surnuméraires provoquent une déviation intramaxillaire ou intramandibulaire qui nécessitent un
+traitement au moyen d’appareils
 
 5
 
 831.232.21
-
 208.
 
 209.
@@ -256,7 +253,6 @@ un traitement au moyen d’appareils
 214.
 215.
 216
-
 218
 
 6
@@ -264,20 +260,20 @@ un traitement au moyen d’appareils
 Assurance-invalidité
 
 Micromandibulie congénitale, lorsqu’elle entraîne au cours de la première
-année de la vie des troubles de la déglutition et de la respiration nécessitant un traitement ou lorsque l’appréciation céphalométrique après
-l’apparition des incisives définitives montre une divergence des rapports
-sagittaux de la mâchoire mesurée par un angle ANB de 9 degrés et plus
-(respectivement par un angle ANB d’au moins 7 degrés combiné à un angle maxillo-basal d’au moins 37 degrés) ou lorsque les dents permanentes,
-à l’exclusion des dents de sagesse, présentent une non occlusion d’au
-moins trois paires de dents antagonistes dans les segments latéraux par
-moitié de mâchoire.
+année de la vie des troubles de la déglutition et de la respiration nécessitant
+un traitement ou lorsque l’appréciation céphalométrique après l’apparition
+des incisives définitives montre une divergence des rapports sagittaux de
+la mâchoire mesurée par un angle ANB de 9 degrés et plus (respectivement par un angle ANB d’au moins 7 degrés combiné à un angle maxillobasal d’au moins 37 degrés) ou lorsque les dents permanentes, à
+l’exclusion des dents de sagesse, présentent une non occlusion d’au moins
+trois paires de dents antagonistes dans les segments latéraux par moitié de
+mâchoire.
 Mordex apertus congénital, lorsqu’il entraîne une béance verticale après
 éruption des incisives permanentes et que l’appréciation céphalométrique
 montre un angle maxillo-basal de 40° et plus (respectivement de 37 degrés
 au moins combiné à un angle ANB de 7 degrés et plus). Mordex clausus
 congénital, lorsqu’il entraîne une supraclusie après éruption des incisives
-permanentes et que l’appréciation céphalométrique montre un angle
-maxillo-basal de 12° et moins (respectivement de 15 degrés et moins combiné à un angle ANB de 7 degrés et plus)
+permanentes et que l’appréciation céphalométrique montre un angle maxillo-basal de 12° et moins (respectivement de 15 degrés et moins combiné à
+un angle ANB de 7 degrés et plus)
 Prognathie inférieure congénitale, lorsque l’appréciation céphalométrique après l’apparition des incisives définitives montre une divergence
 des rapports sagittaux de la mâchoire mesurée par un angle ANB d’au
 moins –1 degré et qu’au moins deux paires antagonistes antérieures de la
@@ -289,9 +285,8 @@ Atrésie des choanes (uni- ou bilatérale)
 Glossoschisis
 Macroglossie et microglossie congénitales, lorsqu’une opération de la langue est nécessaire
 Kystes congénitaux et tumeurs congénitales de la langue
-Affections congénitales des glandes salivaires et de leurs canaux
-excréteurs (fistules, sténoses, kystes, tumeurs, ectasies et hypo- ou aplasies
-de toutes les glandes salivaires importantes).
+Affections congénitales des glandes salivaires et de leurs canaux excréteurs (fistules, sténoses, kystes, tumeurs, ectasies et hypo- ou aplasies de
+toutes les glandes salivaires importantes).
 Rétention ou ankylose congénitale des dents, lorsque plusieurs molaires ou
 au moins deux prémolaires ou molaires de la seconde dentition placées
 l’une à côté de l’autre (à exclusion des dents de sagesse) sont touchées,
@@ -307,7 +302,8 @@ V. Cou
 232.
 
 Goitre congénital
-Kystes congénitaux du cou, fistules et fentes cervicales congénitales et tumeurs congénitales (cartilage de Reichert)
+Kystes congénitaux du cou, fistules et fentes cervicales congénitales et
+tumeurs congénitales (cartilage de Reichert)
 
 VI. Poumons
 241.
@@ -346,6 +342,12 @@ IX. Œsophage, estomac et intestins
 274.
 275.
 276.
+277.
+278.
+279.
+280.
+281.
+282
 
 Atrésie et sténose congénitales de l’œsophage et fistule œsophago-trachéale
 Mégaœsophage congénital
@@ -354,20 +356,6 @@ Atrésie et sténose congénitales de l’estomac, de l’intestin, du rectum ou
 l’anus
 Kystes, tumeurs, duplicatures et diverticules congénitaux du tube digestif
 Anomalies du situs intestinal, à l’exclusion du caecum mobile
-
-7
-
-831.232.21
-
-277.
-278.
-279.
-280.
-281.
-282
-
-Assurance-invalidité
-
 Iléus du nouveau-né
 Aganglionose et anomalies des cellules ganglionnaires du gros intestin ou
 de l’intestin grêle
@@ -377,6 +365,12 @@ Malformations congénitales du diaphragme
 Entérocolite nécrosante des prématurés ayant à la naissance un poids
 inférieur à 2000 grammes ou des nouveau-nés, lorsqu’elle se manifeste
 dans les quatre semaines après la naissance.
+
+7
+
+831.232.21
+
+Assurance-invalidité
 
 X. Foie, voies biliaires et pancréas
 291.
@@ -414,15 +408,6 @@ Lymphangiectasie intestinale congénitale
 XIII. Sang, rate et système réticulo-endothélial
 321.
 322.
-
-8
-
-Anémies, leucopénies et thrombocytopénies du nouveau-né
-Anémies congénitales hypoplastiques ou aplastiques, leucopénies et
-thrombocytopénies congénitales
-
-Infirmités congénitales
-
 323.
 324.
 325.
@@ -433,8 +418,11 @@ Infirmités congénitales
 331.
 333.
 
-831.232.21
+8
 
+Anémies, leucopénies et thrombocytopénies du nouveau-né
+Anémies congénitales hypoplastiques ou aplastiques, leucopénies et
+thrombocytopénies congénitales
 Anémies hémolytiques congénitales (affections des érythrocytes, des enzymes ou de l’hémoglobine)
 Coagulopathies et thrombocytopathies congénitales (hémophilies et autres
 anomalies des facteurs de coagulation)
@@ -447,6 +435,10 @@ Christian et de Letterer – Siwe)
 Polyglobulie congénitale, lorsqu’une soustraction thérapeutique de sang
 (saignée) avec remplacement par du plasma a été nécessaire
 Malformations congénitales et ectopies de la rate
+
+Infirmités congénitales
+
+831.232.21
 
 XIV. Système uro-génital
 341.
@@ -465,6 +457,9 @@ XIV. Système uro-génital
 355.
 356.
 357.
+358.
+359.
+361.
 
 Glomérulopathies et tubulopathies congénitales
 Malformations du rein, dédoublements et altérations congénitales des
@@ -478,7 +473,7 @@ Malformations congénitales de la vessie (par exemple: diverticule de la
 vessie, mégavessie congénitale)
 Tumeurs congénitales de la vessie
 Exstrophie de la vessie
-Atrésie et sténose congénitales de l’urètre et diverticule de l’urtère
+Atrésie et sténose congénitales de l’urètre et diverticule de l’uretère
 Hypospadias et épispadias
 Fistule vésico-ombilicale congénitale et kyste congénital de l’ouraque
 Fistules recto-uro-génitales congénitales
@@ -486,17 +481,6 @@ Cryptorchidie (unilatérale ou bilatérale), lorsqu’une opération est nécess
 Hydrocèle testiculaire et kystes du cordon spermatique ou du ligament
 rond, lorsqu’une opération est nécessaire
 Palmure et courbure congénitales du pénis
-
-9
-
-831.232.21
-
-358.
-359.
-361.
-
-Assurance-invalidité
-
 Atrésie congénitale de l’hymen, du vagin, du col utérin ou de l’utérus et
 sténose congénitale du vagin
 Hermaphrodisme vrai et pseudohermaphrodisme
@@ -505,7 +489,6 @@ ou double, utérus unicollis et utérus double avec ou sans vagin double)
 
 XV. Système nerveux central, périphérique et autonome
 381.
-
 382
 383.
 
@@ -514,9 +497,6 @@ XV. Système nerveux central, périphérique et autonome
 386.
 387.
 390.
-395.
-396.
-397.
 
 Malformations du système nerveux et de ses enveloppes (encéphalocèle,
 kyste arachnoïdien, myéloméningocèle, hydromyélie, méningocèle, diastématomyèlie et tethered cord)
@@ -530,6 +510,16 @@ Tumeurs et malformations congénitales de l’hypophyse (comme le craniopharyngi
 Hydrocéphalie congénitale
 Epilepsies congénitales
 Paralysies cérébrales congénitales (spastiques, athétosiques et ataxiques)
+
+9
+
+831.232.21
+395.
+396.
+397.
+
+Assurance-invalidité
+
 Légers troubles moteurs cérébraux (traitement jusqu’à l’accomplissement
 de la deuxième année de la vie)
 Sympathogoniome (neuroblastome sympathique), sympathicoblastome,
@@ -538,11 +528,9 @@ Paralysies et parésies congénitales
 
 XVI. Maladies mentales et retards graves du développement
 401.
-
 402.
 403.
-
-10
+404.
 
 Psychoses primaires du jeune enfant et autisme infantile, lorsque leurs
 symptômes ont été manifestes avant l’accomplissement de la cinquième
@@ -550,13 +538,6 @@ année
 ...
 Oligophrénie congénitale (seulement pour le traitement du comportement
 éréthique ou apathique)
-
-Infirmités congénitales
-
-404.
-
-831.232.21
-
 Troubles cérébraux congénitaux ayant pour conséquence prépondérante
 des symptômes psychiques et cognitifs chez les sujets d’intelligence normale, lorsqu’ils ont été diagnostiqués et traités comme tels avant l’accomplissement de la neuvième année (syndrome psycho-organique, psychosyndrome dû à une lésion diffuse ou localisée du cerveau et syndrome psycho-organique congénital infantile); l’oligophrénie congénitale est classée
 exclusivement sous chiffre 403
@@ -566,37 +547,50 @@ a. Œil
 Lorsque la reconnaissance d’une infirmité congénitale dépend d’une certaine diminution de l’acuité visuelle, celle-ci doit être mesurée après correction du vice de réfraction. Si l’acuité visuelle n’est pas mesurable et si l’œil en cause ne peut pas fixer
 centralement, on admet que l’acuité visuelle est de 0,2 ou moins (chiffres 416, 417,
 418, 419, 423, 425, 427)
-411. Malformations des paupières (colobome et ankyloblépharon)
-412. Ptose congénitale de la paupière
-413. Aplasie des voies lacrymales
-415. Anophthalmie, buphthalmie et glaucome congénital
-416. Opacités congénitales de la cornée avec acuité visuelle de 0,2 ou moins à
+411.
+412.
+413.
+415.
+416.
+417.
+418.
+419.
+
+10
+
+Malformations des paupières (colobome et ankyloblépharon)
+Ptose congénitale de la paupière
+Aplasie des voies lacrymales
+Anophthalmie, buphthalmie et glaucome congénital
+Opacités congénitales de la cornée avec acuité visuelle de 0,2 ou moins à
 un œil ou 0,4 ou moins aux deux yeux (après correction du vice de réfraction)
-417. Nystagmus congénital, lorsqu’une opération est nécessaire
-418. Anomalies congénitales de l’iris et de l’uvée avec acuité visuelle de 0,2 ou
-moins à un œil ou 0,4 ou moins aux deux yeux (après correction du vice
-de réfraction)
-419. Opacités congénitales du cristallin ou du corps vitré et anomalies de position du cristallin avec acuité visuelle de 0,2 ou moins à un œil ou 0,4 ou
+Nystagmus congénital, lorsqu’une opération est nécessaire
+Anomalies congénitales de l’iris et de l’uvée avec acuité visuelle de 0,2 ou
+moins à un œil ou 0,4 ou moins aux deux yeux (après correction du vice de
+réfraction)
+Opacités congénitales du cristallin ou du corps vitré et anomalies de position du cristallin avec acuité visuelle de 0,2 ou moins à un œil ou 0,4 ou
 moins aux deux yeux (après correction du vice de réfraction)
-420. Rétinopathie des prématurés et pseudogliome congénital (y compris la
-maladie de Coats).
-421. Rétinoblastome
-422. Dégénérescences tapétorétiniennes congénitales
-423. Malformations et affections congénitales du nerf optique avec acuité visuelle de 0,2 ou moins à un œil ou 0,4 ou moins aux deux yeux (après correction du vice de réfraction)
-424. Tumeurs congénitales de la cavité orbitaire
 
-11
+Infirmités congénitales
 
-831.232.21
-
+420.
+421.
+422.
+423.
+424.
 425.
-
 426.
 427.
 428.
 
-Assurance-invalidité
+831.232.21
 
+Rétinopathie des prématurés et pseudogliome congénital (y compris la
+maladie de Coats).
+Rétinoblastome
+Dégénérescences tapétorétiniennes congénitales
+Malformations et affections congénitales du nerf optique avec acuité visuelle de 0,2 ou moins à un œil ou 0,4 ou moins aux deux yeux (après correction du vice de réfraction)
+Tumeurs congénitales de la cavité orbitaire
 Anomalies congénitales de réfraction avec acuité visuelle de 0,2 ou moins
 à un œil ou 0,4 ou moins aux deux yeux (après correction du vice de réfraction)
 ...
@@ -610,8 +604,8 @@ b. Oreilles
 443. Fentes congénitales dans la région de l’oreille, fistules congénitales de
 l’oreille moyenne et défauts congénitaux du tympan
 444. Malformations congénitales de l’oreille moyenne avec surdité partielle
-uni- ou bilatérale entraînant une perte auditive d’au moins 30 dB à
-l’audiogramme tonal dans deux domaines des fréquences de la conversation de 500, 1000, 2000 et 4000 Hz
+uni- ou bilatérale entraînant une perte auditive d’au moins 30 dB à l’audiogramme tonal dans deux domaines des fréquences de la conversation de
+500, 1000, 2000 et 4000 Hz
 445. Surdité congénitale totale des deux oreilles
 446
 Surdité congénitale neurosensorielle avec, à l’audiogramme tonal, une
@@ -624,27 +618,21 @@ XVIII. Métabolisme et glandes endocrines
 
 452.
 
-453.
-
-12
-
-Troubles congénitaux du métabolisme des hydrates de carbone (glycogénose, galactosémie, intolérance au fructose, hypoglycémie de Mac Quarrie,
-hypoglycémie de Zetterstrœm, hypoglycémie par leucino-dépendance, hyperoxalurie primaire, anomalies congénitales du métabolisme du pyruvate,
-malabsorption du lactose, malabsorption du saccharose et diabète sucré,
-lorsque celui-ci est constaté dans les quatre premières semaines de la vie
-ou qu’il était sans aucun doute manifeste durant cette période
+Troubles congénitaux du métabolisme des hydrates de carbone (glycogénose, galactosémie, intolérance au fructose, hypoglycémie de Mac Quarrie, hypoglycémie de Zetterstrœm, hypoglycémie par leucino-dépendance,
+hyperoxalurie primaire, anomalies congénitales du métabolisme du pyruvate, malabsorption du lactose, malabsorption du saccharose et diabète
+sucré, lorsque celui-ci est constaté dans les quatre premières semaines de
+la vie ou qu’il était sans aucun doute manifeste durant cette période
 Troubles congénitaux du métabolisme des acides aminés et des protéines
 (par exemple: phénylcétonurie, cystinose, cystinurie, oxalose, syndrome
 oculo-cérébro-rénal de Lowe, anomalies congénitales du cycle de l’urée et
 autres hyperammoniémies congénitales)
-Troubles congénitaux du métabolisme des graisses et des lipoprotéines
-(par exemple: idiotie amaurotique, maladie de Niemann-Pick, maladie de
-Gaucher, hypercholestérolémie héréditaire, hyperlipémie héréditaire, leucodystrophies)
 
-Infirmités congénitales
+11
+
+831.232.21
+453.
 
 454.
-
 455.
 456.
 457.
@@ -653,18 +641,20 @@ Infirmités congénitales
 461.
 
 462.
-
 463.
 464.
 465.
 466.
-
 467.
-
 468.
 
-831.232.21
+12
 
+Assurance-invalidité
+
+Troubles congénitaux du métabolisme des graisses et des lipoprotéines
+(par exemple: idiotie amaurotique, maladie de Niemann-Pick, maladie de
+Gaucher, hypercholestérolémie héréditaire, hyperlipémie héréditaire, leucodystrophies)
 Troubles congénitaux du métabolisme des mucopolysaccharides et des
 glycoprotéines (par exemple: maladie Pfaundler-Hurler, maladie de Morquio)
 Troubles congénitaux du métabolisme des purines et pyrimidines (xanthinurie)
@@ -688,30 +678,24 @@ Défaut d’enzyme congénital du métabolisme intermédiaire lorsque ses
 symptômes ont été manifeste avant l’accomplissement de la cinquième année
 Phéochromocytome et phéochromoblastome
 
+Infirmités congénitales
+
+831.232.21
+
 XIX. Malformations avec atteinte de plusieurs systèmes d’organes
 481.
 482.
 483.
 484.
+485.
+486.
+487.
+488
 
 Neurofibromatose
 Angiomatose cérébrale et rétinienne (von Hippel-Lindau)
 Angiomatose encéphalo-trigéminée (Sturge – Weber – Krabbe)
 Syndrome télangiectasies-ataxie (Louis Bar)
-
-13
-
-831.232.21
-
-485.
-
-486.
-
-487.
-488
-
-Assurance-invalidité
-
 Dystrophies congénitales du tissu conjonctif (par exemple: syndrome de
 Marfan, syndrome d’Ehlers-Danlos, cutis laxa congenita, pseudoxanthome
 élastique)
@@ -726,17 +710,13 @@ XX. Autres infirmités
 491.
 492.
 493.
-
 494.
 495.
 496.
 497.
 
 498.
-
 499.
-
-14
 
 Infection congénitale par HIV
 Tumeurs du nouveau-né
@@ -754,3 +734,11 @@ Troubles métaboliques néonataux sévères (hypoglycémie, hypocalcémie,
 hypomagnésiémie), lorsqu’ils sont manifestes au cours des 72 premières
 heures de la vie et qu’un traitement intensif est nécessaire
 Sévères lésions traumatiques dues à la naissance, lorsqu’un traitement intensif est nécessaire
+
+13
+
+831.232.21
+
+14
+
+Assurance-invalidité
