@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/706_706_706"
 title: "Verordnung vom 16. November 1994 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020101-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 513.11
 
 (VOA)
-vom 16. November 1994 (Stand am 28. Dezember 2001)
+vom 16. November 1994 (Stand am 7. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 6, 60 Absatz 3, 95 Absatz 3, 104 Absatz 3, 150
@@ -316,9 +316,9 @@ mungen dieses Kapitels sinngemäss auch für die Angehörigen des Rotkreuzdienst
 2 Das VBS bestimmt in den Sollbestandestabellen (Art. 17 Abs. 1) abschliessend, in
 
 welche Funktionen Angehörige des Rotkreuzdienstes eingeteilt werden können.
-3 Ein Übertritt vom Rotkreuzdienst in die Armee ist nur mittels der ordentlichen, für
+3 Ein Übertritt vom Rotkreuzdienst in die Armee ist nur mittels der ordentlichen
 
-angehende weibliche Angehörige der Armee vorgesehenen Aushebung möglich.7
+Rekrutierung für angehende weibliche Angehörige der Armee möglich.7
 
 5. Kapitel: Führungsgehilfen, Spezialisten und Fachoffiziere8
 Art. 13
@@ -350,8 +350,8 @@ eingeteilt.
 8
 
 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 85).
-Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000
-85).
+Eingefügt durch Ziff. I der V vom 24. Nov. 1999 (AS 2000 85). Fassung gemäss
+Anhang 2 Ziff. 5 der V vom 10. April 2002 über die Rekrutierung (SR 511.11).
 Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
 163).
 
@@ -935,7 +935,8 @@ Organisation der Armee
 
 machung der im Zivilleben wie in der Armee erworbenen Kenntnisse der
 Armeeangehörigen notwendig sind.
-f.31 Sie legt, in Zusammenarbeit mit den Kantonen und interessierten Militärverwaltungsstellen des Bundes, aufgrund ihrer Erkenntnisse über die personellen Bestände und die Bestandesentwicklung alljährlich den Bedarf an Rekruten für die einzelnen Funktionen fest, die in den Aushebungszonen oder kreisen und Kantonen ausgehoben werden müssen (Zahlenbuch).
+f. 31 Sie legt alljährlich den Bedarf an Rekruten für die einzelnen Funktionen fest,
+die in den Rekrutierungszentren rekrutiert werden müssen (Zahlenbuch).
 Art. 36
 
 Verwaltende und kontrollführende Stellen
@@ -971,17 +972,21 @@ Daten aus dem PISA
 
 nisation (FISAO; Art. 44) für die Planung und Bewirtschaftung der personellen Bestände der Armee (Art. 32 und 33) und zur Erfüllung ihrer Aufgaben nach Artikel 35
 durch ein Abrufverfahren (z. B. elektronischer Datentransfer) alle diejenigen Daten
-
+aus PISA zur Verfügung gestellt, die lediglich eine anonymisierte Datenbearbeitung
+erlauben. Mit PISA werden zudem Auswertungen vorgenommen.34
 31
 32
 33
+34
 
 14
 
-Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
-163).
+Fassung gemäss Anhang 2 Ziff. 5 der V vom 10. April 2002 über die Rekrutierung
+(SR 511.11).
 Ausdruck gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
 163). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
+163).
 Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
 163).
 
@@ -989,8 +994,6 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 
 
 Verordnung
 
-aus PISA zur Verfügung gestellt, die lediglich eine anonymisierte Datenbearbeitung
-erlauben. Mit PISA werden zudem Auswertungen vorgenommen.34
 2 Zu den Zwecken nach Absatz 1 können anstelle anonymisierter Daten Personenda-
 
 ten aus dem PISA bearbeitet werden, wenn diese einzig folgende Angaben beinhalten:
@@ -1044,16 +1047,19 @@ aus anderen Datensammlungen von Bundesorganen, die für die
 Planung und die Bewirtschaftung bearbeitet werden, dürfen nur dem PISA und den
 mit der Verwaltung und der Kontrollführung beauftragten Stellen bekanntgegeben
 werden, nur so weit, als:
-a.
 
-34
 35
 36
 
+a.
+
 eine Rechtsgrundlage für die Bekanntgabe dieser Daten durch die betroffenen Personen selbst an das PISA oder die mit der Verwaltung und Kontrollführung beauftragten Stellen besteht;
 
-Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996
-163).
+b.
+
+das PISA oder die mit der Verwaltung und Kontrollführung beauftragten
+Stellen diese Daten für die Erfüllung ihres gesetzlichen Auftrages benötigen.
+
 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 85).
 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 85).
 
@@ -1061,12 +1067,7 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 
 
 513.11
 
-b.
-
 Organisation der Armee
-
-das PISA oder die mit der Verwaltung und Kontrollführung beauftragten
-Stellen diese Daten für die Erfüllung ihres gesetzlichen Auftrages benötigen.
 
 2 Anonymisierte Daten und Auswertungen können anderen Stellen für die Erfüllung
 
