@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AR"
 number: "932.1"
-title: "Vereinbarung über die Errichtung und den Betrieb der interkantonalen Försterschule Maienfeld"
+title: "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM)"
 lang: "de"
-version: "1973-02-23"
-source: "https://www.lexfind.ch/tolv/6500/de"
+version: "1993-01-01"
+source: "https://www.lexfind.ch/tolv/6501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1749"
 format: "pdf"
 ---
@@ -14,139 +14,172 @@ Ausserrhodische Gesetzessammlung
 932.1
 
 Vereinbarung
-über die Errichtung und den Betrieb
-der interkantonalen Försterschule Maienfeld
-vom 8. Juli 19711)2)
+über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM)
+vom 4. Mai 1990
+
+Die Kantone Uri, Schwyz, Obwalden, Nidwalden, Glarus, Zug, Schaffhausen, Appenzell A.Rh., Appenzell I.Rh., St.Gallen, Graubünden, Thurgau und
+Tessin sowie das Fürstentum Liechtenstein (Vertragspartner),
+1)
+
+vereinbaren in Ausführung der forstrechtlichen Bestimmungen des Bundes :
 
 I. Allgemeine Bestimmungen
 Art. 1
 
-Rechtsform und Zweck
+Grundsatz
 
-1. Die Kantone Uri, Schwyz, Obwalden, Nidwalden, Glarus, Zug, Schaffhausen, Appenzell I.Rh., Appenzell A.Rh., St. Gallen, Graubünden, Thurgau, Tessin und das Fürstentum Liechtenstein errichten zur Ausbildung
-von Förstern eine Stiftung3) und betreiben eine Försterschule (hienach
-Schule genannt).
-Das Vermögen der Stiftung besteht aus den für die Schule nötigen Bauten, Einrichtungen und Fonds.
-2. Das Fürstentum Liechtenstein wird den Kantonen in Rechten und Pflichten gleichgestellt.
-3. An der Schule können andere Kurse und Veranstaltungen durchgeführt
-werden.
+1
+
+Die Vertragspartner haben vereinbart, zur Ausbildung von Förstern eine
+Stiftung im Sinn von Art. 80 ff. ZGB zu errichten, welche eine Försterschule
+2)
+betreibt .
+
 Art. 2
+1
 
-Standort
+Schule
 
-1. Die Schule hat ihren Standort in der Stadtgemeinde Maienfeld, Kanton
-Graubünden.
-2. Bis zum Bezug der schuleigenen Gebäude wird die Schule mietweise in
-der Kantonalen Landwirtschaftlichen Schule Plantahof in Igis-Landquart
-(Kanton Graubünden) untergebracht.
-————————————
+Die Schule befindet sich in Maienfeld.
+
+2
+
+Soweit es die Fachausbildung der Förster zulässt, können auch andere
+Kurse und Veranstaltungen durchgeführt werden.
+
 1)
 
-Der Kantonsrat des Kantons Appenzell A.Rh. hat der Vereinbarung am 19. Juni
-1972 zugestimmt (vgl. Amtsblatt 1972, S.462)
-Vom Bundesrat genehmigt am 23. Februar 1973
-3)
-Die Stiftung «Interkantonale Försterschule Maienfeld» wurde am 11. Oktober 1972
-errichtet
+Art. 10 des BG betreffend die eidgenössische Oberaufsicht über die Forstpolizei, SR
+921.0, Art. 8 der VV zum BG betreffend die eidgenössische Oberaufsicht über die
+Forstpolizei, SR 921.01.
 2)
+Vereinbarung über die Errichtung und den Betrieb der Interkantonalen Försterschule
+Maienfeld. Von der Konferenz der Forstdirektoren der Vertragskantone und des
+Fürstentums Liechtenstein beschlossen am 8. Juli 1971; von den bevollmächtigten
+Vertretern der Kantone und des Fürstentums Liechtenstein durch Unterzeichnung
+der Stiftungsurkunde vollzogen am 11. Oktober 1972; vom Bundesrat genehmigt am
+21. Februar 1973.
 
 1
 
 932.1
-Art. 3
 
 Interkantonale Försterschule Maienfeld
 
-Beitritt
+3
 
-1. Der Stiftung können weitere Kantone beitreten.
-2. Die neu beitretenden Kantone haben sich mit einem angemessenen
-Beitrag an das Stiftungskapital einzukaufen. Die entsprechende Summe
-ist in den Bau- und Erneuerungsfonds zu legen.
-Art. 4
+Die Schule ist im Rahmen der gesetzlichen Vorschriften von den Kantonssteuern befreit.
+Art. 3
 
-Austritt
-
-Die angeschlossenen Kantone können unter Einhaltung einer dreijährigen
-Kündigungsfrist auf Ende eines Schuljahres aus der Stiftung austreten.
-Finanzielle Leistungen werden nicht zurückerstattet.
-Art. 5
-
-Auflösung
-
-1. Die Stiftung kann nur mit 2/3-Mehrheit der Mitglieder des Stiftungsrates
-und mit Zustimmung des Bundesrates aufgelöst werden.
-2. Über die Verwertung des Vermögens entscheidet der Stiftungsrat.
-
-II. Organisation
-Art. 6
-
-Organe der Stiftung
-
-Die Organe der Stiftung sind:
-a) Stiftungsrat
-b) Ausschuss des Stiftungsrates
-c) Kontrollstelle
-d) Prüfungskommission
-e) Direktion
-Art. 7
-
-Stiftungsrat
+Beitritt zur Vereinbarung
 
 1
 
-Der Stiftungsrat ist das oberste Organ der Schule. Er ist für die Errichtung, die Verwaltung und die Tätigkeit der Schule verantwortlich und gibt
-sich eine Geschäftsordnung. Seine wesentlichen Aufgaben sind:
-a) Behandlung der Beitrittsgesuche weiterer Kantone und Festlegung
-der zu leistenden Einkaufssumme;
-b) Ausarbeitung der Reglemente für die Organisation und den Betrieb
-der Schule, der Lehrpläne sowie des Pflichtenheftes für den Ausschuss des Stiftungsrates;
-c) Ernennung der Mitglieder des Ausschusses und der Prüfungskommission;
+Weitere Kantone können der Vereinbarung beitreten.
+
+2
+
+Sie haben eine angemessene Einkaufssumme zu leisten.
+
+Art. 4
+
+Kündigung der Vereinbarung
+
+1
+
+Jeder Vertragspartner kann die Vereinbarung unter Beachtung einer dreijährigen Frist auf das Jahresende kündigen.
+
+2
+
+Finanzielle Leistungen werden nicht zurückerstattet.
+
+II. Organisation
+Art. 5
+
+Organe
+
+1
+
+Die Organe sind:
+a) Stiftungsrat;
+b) Ausschuss des Stiftungsrats;
+c) Kontrollstelle;
+d) Prüfungskommission;
+e) Direktion.
+Art. 6
+
+Stiftungsrat
+a) Zusammensetzung
+
+1
+
+Der Stiftungsrat besteht aus je einem Vertreter des Bundes und der Vertragspartner. Die Kantone Graubünden und St.Gallen bestimmen je zwei
+Vertreter.
+2
+
+Ein Vertreter des Verbands Schweizer Förster kann an den Sitzungen des
+Stiftungsrats teilnehmen. Er hat beratende Stimme.
+Art. 7
+
+1
+
+b) Aufgaben
+
+Der Stiftungsrat ist das oberste Stiftungs- und Verwaltungsorgan der
+Schule. Er gibt sich eine Geschäftsordnung.
 
 2
 
 Interkantonale Försterschule Maienfeld
 
+2
+
 932.1
 
-d) Ernennung des Direktors und des ständigen Personals;
-e) Ernennung der nichtständigen Fachlehrer im Einvernehmen mit den
-Kantonsforstämtern;
-f) Regelung der Arbeitsverhältnisse und Sozialversicherungen des
-Personals sowie dessen Aufgabenbereich an der Schule;
-g) Entgegennahme der Ergebnisse der Aufnahmeprüfung und Entscheid über die Zuteilung der Plätze;
-h) Festsetzung der durch die Kantone und Kandidaten zu leistenden
-Beiträge;
-i) Genehmigung von Budget, Jahresbericht und Jahresrechnung;
-k) Festsetzung der Bedingungen für die Durchführung von Kursen gemäss Art. 1 Abs. 3;
-l) Der Stiftungsrat kann einzelne Aufgaben an den Ausschuss oder an
-die Prüfungskommission übertragen.
-2. In den Stiftungsrat delegieren der Bund und jeder angeschlossene Kanton je einen, die Kantone Graubünden und St. Gallen je zwei Vertreter.
-3. Der Stiftungsrat fasst Beschluss über das definitive Bauprojekt im Rahmen der bewilligten Kredite.
+Der Stiftungsrat:
+
+a) erlässt ergänzende Vorschriften, insbesondere Reglemente über Organisation und Betrieb der Schule;
+b) legt die Aufgaben des Ausschusses des Stiftungsrats, der Prüfungskommission und der Leitung der Schule fest;
+c) genehmigt das Betriebskonzept und die Lehrpläne;
+d) legt die Schul- und Internatsgelder fest;
+e) wählt die Mitglieder des Ausschusses des Stiftungsrats, der Prüfungskommission, den Direktor der Schule und die Fachlehrer;
+f) genehmigt Ausbau- und Erneuerungsprojekte, unter Vorbehalt, dass die
+erforderlichen Kredite gewährt werden;
+g) entscheidet über Beitrittsgesuche weiterer Kantone und legt die zu leistende Einkaufssumme fest;
+h) legt die Bedingungen fest, unter welchen Schüler, die nicht von einem
+Vertragspartner abgeordnet sind, aufgenommen werden;
+i) beschliesst über die Höhe der jährlichen Einlage in die Rückstellung;
+k) beschliesst den Voranschlag und genehmigt den Jahresbericht und die
+Rechnung;
+l) beschliesst über Nachtragskredite.
+3
+
+Der Stiftungsrat kann die Aufgaben nach Abs. 2 lit. d, h und l dieser Bestimmung an den Ausschuss des Stiftungsrats delegieren.
 Art. 8
 
-Ausschuss
+Ausschuss des Stiftungsrats
+a) Zusammensetzung
 
-Der Ausschuss besteht aus fünf Mitgliedern des Stiftungsrates.
+1
+
+Der Ausschuss des Stiftungsrats besteht aus fünf Mitgliedern des Stiftungsrats.
 Art. 9
+
+b) Aufgaben
+
+1
+
+Der Ausschuss des Stiftungsrats:
+a) bereitet die Geschäfte des Stiftungsrats vor und stellt diesem Antrag;
+b) überwacht den Vollzug der Beschlüsse des Stiftungsrats;
+c) erarbeitet ein Betriebskonzept;
+d) behandelt Beschwerden und Rekurse gegen Entscheide und Verfügungen des Direktors der Schule und der Prüfungskommission.
+Art. 10
+1
 
 Kontrollstelle
 
-1. Als Kontrollstelle amtet die Finanzkontrolle des Kantons Graubünden.
-2. Die Aufgaben der Kontrollstelle sind:
-a) Prüfung der Kapital- und Betriebsrechnung sowie der Internatsrechnung und der Fonds;
-b) Jährliche Berichterstattung an den Stiftungsrat.
-Art. 10
-
-Prüfungskommission
-
-Die Prüfungskommission besteht aus fünf Mitgliedern.
-Art. 11
-
-Direktion
-
-Die Schule wird von einem Direktor (Forstingenieur mit eidgenössischem
-Wählbarkeitszeugnis) geleitet, dem das erforderliche Lehr- und Verwaltungspersonal beigegeben wird.
+Als Kontrollstelle amtet die Finanzkontrolle des Kantons Graubünden.
 
 3
 
@@ -154,217 +187,211 @@ Wählbarkeitszeugnis) geleitet, dem das erforderliche Lehr- und Verwaltungsperso
 
 Interkantonale Försterschule Maienfeld
 
-III. Schulbetrieb
+2
+
+Sie prüft die Kapital- und Betriebsrechnung und erstattet dem Stiftungsrat
+jährlich Bericht und Antrag.
+Art. 11
+
+Prüfungskommission
+
+1
+
+Die Prüfungskommission besteht aus fünf Mitgliedern.
+
+2
+
+Sie beaufsichtigt den Schulbetrieb und nimmt die Schlussprüfungen ab.
+
 Art. 12
 
-Bauten
+Direktion
 
-Für den Schulbetrieb und das Internat werden die erforderlichen Gebäulichkeiten erstellt.
+1
+
+Die unmittelbare Leitung der Schule obliegt dem Direktor, einem Forstingenieur mit eidgenössischem Wählbarkeitszeugnis.
 Art. 13
 
-Schülerzahl
+Anwendbares Recht
 
-Die Schülerzahl soll in der Regel 25 nicht übersteigen.
+1
+
+Das Gesetz über das Verfahren in Verwaltungs- und Verfassungssachen
+1)
+des Kantons Graubünden wird sachgemäss angewendet.
+
+III. Schulbetrieb
 Art. 14
 
-Aufnahme der Schüler
+Aufnahme von Schülern
 
-1. Für die Aufnahme gelten die in Art. 8 der Vollziehungsverordnung zum
-Bundesgesetz vom 11.10.1902 betreffend die eidgenössische Oberaufsicht über die Forstpolizei1) festgelegten Bedingungen. Das Nähere
-wird im Schulreglement geordnet. Auf die fremdsprachigen Försteranwärter ist gebührend Rücksicht zu nehmen.
-2. Die Anmeldung hat an das Oberforstamt des Wohnkantons zu erfolgen.
+1
+
+Die Schüler müssen die bundesrechtlich festgelegten Anforderungen erfül2)
+len .
+
 Art. 15
 
 Übungsobjekte
 
-1. Die Kantone Graubünden, St. Gallen und das Fürstentum Liechtenstein
-verpflichten sich, geeignete Waldungen und Projekte sowie weitere
-Übungsobjekte für die praktische Ausbildung zur Verfügung zu stellen.
-Wo nötig, sind mit den Waldeigentümern besondere Verträge über die
-Benützung der zu Lehrzwecken benötigten Wälder abzuschliessen.
-2. Die übrigen Kantone verpflichten sich, der Schule für Verlegungen geeignete Objekte nach Bedarf zur Verfügung zu stellen.
+1
 
-IV. Finanzierung
-Art. 16
+Die Kantone Graubünden, St.Gallen und das Fürstentum Liechtenstein
+stellen geeignete Waldungen und Projekte sowie weitere Übungsobjekte für
+die praktische Ausbildung zur Verfügung.
 
-Kostentragung für Bauten und Ausstattungen
+2
 
-1. Die Kosten für Bauten und Ausstattungen werden durch Beiträge des
-Bundes, der Kantone und andere Zuwendungen gedeckt.
-2. Das benötigte Kapital (Restkosten nach Abzug der Beiträge und Sonderleistungen) wird von den angeschlossenen Kantonen gemäss dem im
-Anhang festgelegten Verteilerschlüssel aufgebracht.
-3. Die Kosten für allfällige Mehrauslagen, die auf ausserordentliche, nicht
-voraussehbare Umstände oder auf die Teuerung zurückzuführen sind,
-————————————
+Die übrigen Vertragspartner stellen der Schule für Verlegungen geeignete
+Objekte nach Bedarf zur Verfügung.
+
 1)
+2)
 
 4
 
-SR 921.0
+BR 370.500
+Art. 8 der VV zum BG betreffend die eidgenössische Oberaufsicht über die Forstpolizei; (SR 921.01) (heute: Waldverordnung vom 30. November 1992; SR 921.01)
 
 Interkantonale Försterschule Maienfeld
 
 932.1
 
-werden nach dem gleichen Schlüssel aufgeteilt, welcher für die voranschlagten Bruttobaukosten gilt.
-Art. 17
+IV. Finanzierung
+Art. 16
 
-Besondere Leistungen, Standortskanton
-
-Der Kanton Graubünden verpflichtet sich:
-a) einen Sonderbeitrag zu leisten;
-b) sämtliche von der regionalen Försterschule Landquart angeschafften
-Lehrmittel, Maschinen, Geräte und Transportfahrzeuge kostenlos auf die
-Stiftung zu übertragen.
-c) die Schule im Rahmen der gesetzlichen Vorschriften von Kantonssteuern zu befreien.
-Art. 18
-
-Betriebskosten
-
-1. Die Betriebskosten werden gedeckt durch:
-a) Beiträge des Bundes;
-b) Beiträge der Wohnsitzkantone aufgrund der vom Kanton abgeordneten Schüler;
-c) Beiträge der freien Schüler;
-d) Schulgelder der Schüler;
-e) Einnahmen aus Kursen und Arbeiten des Lehrpersonals;
-f) andere Zuwendungen.
-Art. 19
-
-Betriebsfonds
+Deckung der Betriebskosten
 
 1
 
-Ein Betriebsfonds dient zum Ausgleich der jährlichen Betriebsrechnungen.
-2. Er wird gespeist durch einen Drittel der Beiträge für die Benützung der
-Schulanlagen und Einrichtungen durch Kurse und Veranstaltungen.
-Art. 20
+Die Betriebskosten werden gedeckt durch:
+a) Aktivsaldo des Vorjahres;
+b) Beiträge des Bundes;
+c) Beiträge von Kantonen, denen das Recht zusteht, Schüler abzuordnen,
+obschon sie nicht Partner dieser Vereinbarung sind;
+d) Schul- und Internatsgelder;
+e) Einnahmen aus Kursen, Veranstaltungen und Arbeiten des Personals und
+der Schüler;
+f) andere Zuwendungen.
+2
 
-Internatskosten
+Die Vertragspartner tragen die Restkosten.
 
-1. Die Internatskosten werden durch die Schüler getragen.
-2. Einnahmen aus Arbeiten der Schüler werden der Rechnung für Internatskosten gutgeschrieben.
-Art. 21
+Art. 17
 
-Erneuerungsfonds
+Baukosten
+a) Deckung
 
-1. Für den Unterhalt der Gebäude und Anlagen sowie die Erneuerung der
-Einrichtungen wird ein Erneuerungsfonds unterhalten.
-2. Dieser wird finanziert durch:
-a) Jährliche Beiträge der Kantone aufgrund des Verteilerschlüssels, gesamthaft höchstens 1 % der geleisteten Baukostenanteile;
+1
+
+Die Baukosten werden durch Beiträge des Bundes und Entnahmen aus
+den Rückstellungen gedeckt. Die Vertragspartner tragen die Restkosten.
+Art. 18
+
+b) Rückstellung
+
+1
+
+Für Erstellung, Erweiterung und Erneuerung von Bauten wird eine Rückstellung vorgenommen.
+
+2
+
+Sie wird gespiesen durch:
+a) jährliche Einlagen bis 2 Prozent des Gebäudeversicherungswerts;
+b) Einkaufssummen nach Art. 3 Abs. 2 dieser Vereinbarung.
+Art. 19
+
+Kostenbeiträge der Vertragspartner
+a) Festlegung
+
+1
+
+Die Kostenbeiträge der Vertragspartner werden anhand des Voranschlags
+und der Rechnung jährlich festgelegt.
 
 5
 
 932.1
 
+Art. 20
+
 Interkantonale Försterschule Maienfeld
 
-b) Zwei Drittel der Beiträge für die Benützer der Schulanlagen und der Einrichtungen (Fahrzeuge und Geräte) durch Kurse und Veranstaltungen;
-c) Einkaufssumme neu beitretender Kantone.
+b) Verteilschlüssel
+
+1
+
+Der Verteilschlüssel wird für jeweils fünf Jahre festgesetzt. Massgebend
+sind:
+a) Zahl der Schüler jedes Vertragspartners, die in den vorangegangenen
+fünf Jahren die Schule besucht haben. Massgebend ist der Wohnsitz zum
+Zeitpunkt des Schulantritts;
+b) Zahl der auf dem Gebiet jedes Vertragspartners am Ende der Bemessungsperiode nach lit. a dieser Bestimmung für privaten und öffentlichen
+Wald angestellten Förster;
+c) Wohnbevölkerung jedes Vertragspartners am Ende der Bemessungsperiode nach lit. a dieser Bestimmung. Massgebend sind die offiziellen Statistiken.
+2
+
+Die Grundlagen gemäss lit. a bis c dieser Bestimmung werden im Verhältnis zwei zu zwei zu eins gewichtet.
+Art. 21
+
+Baukostenanteile
+
+1
+
+Die Baukostenanteile ergeben sich aus dem im Zeitpunkt des Baubeschlusses geltenden Verteilschlüssel nach Art. 20 dieser Vereinbarung.
 
 V. Schluss- und Übergangsbestimmungen
-Art.22
+Art. 22
 
-Genehmigung
+Aufhebung der alten Vereinbarung
 
-Die vorliegende Vereinbarung bedarf der Zustimmung der beteiligten Kantone sowie der Genehmigung des Bundesrates1).
+1
+
+Die Vereinbarung über die Errichtung und den Betrieb der Interkantonalen
+Försterschule Maienfeld vom 8. Juli 1971 wird aufgehoben.
+
+2
+
+Der Betriebs- und der Erneuerungsfonds werden aufgelöst. Der Stiftungsrat beschliesst im Rahmen der Behandlung von Voranschlag, Rechnung
+sowie Ausbau- und Erneuerungsprojekten über die Verwendung der Mittel
+aus diesen Fonds.
 Art. 23
 
-Inkraftsetzung
+1
 
-1. Die Vereinbarung tritt in Kraft, wenn 80 % des Baukapitals gesichert sind
-und der Bundesrat die Vereinbarung genehmigt hat1).
-2. Bis zur Inkraftsetzung gilt die bestehende Vereinbarung der regionalen
-Försterschule Landquart vom 10.2.1967.
+Finanzierung
 
-————————————
-1)
+Art. 16 bis 21 dieser Vereinbarung werden erstmals für das Betriebsjahr
+1992 und für die Finanzierung des Um- und Erweiterungsbaus (Projekt
+1990) angewendet.
 
 6
 
-Vom Bundesrat genehmigt am 23. Februar 1973
+Interkantonale Försterschule Maienfeld
+
+Art. 24
 
 932.1
 
-Interkantonale Försterschule Maienfeld
+Rechtsgültigkeit der Vereinbarung
 
-Anhang
-zur Vereinbarung über die Einrichtung und den Betrieb der Försterschule Maienfeld
-Verteilerschlüssel für die Finanzierung der Baukosten
-Kantonsanteile nach Abzug der Bundesbeiträge und Sonderleistungen
-Kanton
+1
 
-Anteil
+Die Vereinbarung bedarf der Zustimmung der Vertragspartner und der
+Genehmigung des Bundesrates.
+Art. 25
 
-Beitrag bei einer
-Restkostensumme
-von 2 Mio. Franken
+Vollzugsbeginn
 
-Uri
-Schwyz
-Obwalden
-Nidwalden
-Glarus
-Zug
-Schaffhausen
-Appenzell Ausserrhoden
-Appenzell lnnerrhoden
-St. Gallen
-Graubünden
-Thurgau
-Tessin
-Fürstentum Liechtenstein
+1
 
-1,5 %
-7,0 %
-3,0 %
-1,8 %
-2,8 %
-3,8 %
-6,0 %
-2,5 %
-1,1 %
-20,3 %
-28,9 %
-10,6 %
-9,7 %
-1,0 %
+Die Vereinbarung tritt am 1. Januar des der Genehmigung durch den Bun1)
+desrat nachfolgenden Jahres in Vollzug . Vorbehalten bleibt Art. 23 der
+Vereinbarung.
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+1
 
-30 000.–
-140 000.–
-60 000.–
-36 000.–
-56 000.–
-76 000.–
-120 000.–
-50 000.–
-22 000.–
-406 000.–
-578 000.–
-212 000.–
-194 000.–
-20 000.–
-
-Total
-
-100,0%
-
-Fr.
-
-2 000 000.–
+Nach Genehmigung durch das Eidgenössische Departement des Innern vom
+3. September 1992 am 1. Januar 1993 in Kraft getreten.
 
 7
