@@ -4,8 +4,8 @@ sr: "946.208.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/262"
 title: "Ordonnance du 27 juin 2001 instituant des mesures à l'encontre du Liberia"
 lang: "fr"
-version: "2001-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/262/20010628/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-262-20010628-fr-pdf-a.pdf"
+version: "2002-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/262/20020628/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-262-20020628-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Liberia
 
 946.208.1
 
-du 27 juin 2001 (Etat le 17 juillet 2001)
+du 27 juin 2001 (Etat le 23 juillet 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -33,7 +33,7 @@ interdits.
 
 taires et de protection, ainsi que l’exportation de vêtements de protection (p. ex. gilets pare-balles) par le personnel des Nations Unies, les représentants des médias et
 les agents humanitaires pour leur usage personnel, peuvent être autorisés à titre exceptionnel par le Secrétariat d’Etat à l’économie (seco) après consultation du Département fédéral des affaires étrangères.
-3 La fourniture, la vente et le courtage de conseils techniques et de moyens d'assis-
+3 La fourniture, la vente et le courtage de conseils techniques et de moyens d’assis-
 
 tance ou d’entraînement liés à la fourniture, la production, l’entretien et l’utilisation
 des biens décrits à l’al. 1 sont interdits.
@@ -199,12 +199,18 @@ Art. 9
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 28 juin 2001 et a effet jusqu’au 28 juin
+1 La présente ordonnance entre en vigueur le 28 juin 2001 et a effet jusqu’au 28 juin
+
 2002.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 28 juin
+
+2003.9
 
 8
+9
 
 RS 351.1
+Introduit par le ch. I de l’O du DFE du 19 juin 2002 (RO 2002 1949).
 
 3
 
@@ -212,18 +218,16 @@ RS 351.1
 
 Commerce extérieur
 
-Annexe9
+Annexe10
 (art. 3, al. 1 et 2)
 
 Personnes soumises à l’interdiction d’entrée et de transit
 
-9
+10
 
 4
 
-Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Des tirés à part
-peuvent être obtenus auprès du seco, secteur Politique de contrôle à l’exportation et
-sanctions, Effingerstrasse 1, 3003 Berne. L’annexe peut également être consultée à
-l’adresse internet qui suit:
-http://www.seco-admin.ch.
-Seule la version imprimée fait foi.
+Cette annexe n’est pas publiée dans le RO. Des tirés à part peuvent être obtenus auprès
+du seco, secteur Politique de contrôle à l’exportation et sanctions, Effingerstrasse 1,
+3003 Berne (voir RO 2002 1949). L’annexe peut également être consultée à l’adresse
+internet qui suit: http://www.seco-admin.ch. Seule la version imprimée fait foi.

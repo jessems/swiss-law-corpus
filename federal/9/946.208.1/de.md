@@ -4,8 +4,8 @@ sr: "946.208.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/262"
 title: "Verordnung vom 27. Juni 2001 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2001-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/262/20010628/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-262-20010628-de-pdf-a.pdf"
+version: "2002-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/262/20020628/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-262-20020628-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.208.1
 
-vom 27. Juni 2001 (Stand am 17. Juli 2001)
+vom 27. Juni 2001 (Stand am 23. Juli 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -105,9 +105,12 @@ Art. 5
 
 Zusammenarbeit mit ausländischen Behörden und
 den Vereinten Nationen
+
 1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
+
 können mit den ausländischen Behörden und den Vereinten Nationen zusammenarbeiten.
 2 Sie können die ausländischen Behörden und die Vereinten Nationen namentlich
+
 um Herausgabe der für den Vollzug dieser Verordnung erforderlichen Daten ersuchen. Zu diesem Zweck können sie ihnen Daten bekannt geben über Beschaffenheit,
 Menge, Bestimmungs- und Verwendungsort, Verwendungszweck, Empfänger der
 Güter, Bestandteile und Technologien sowie an deren Herstellung, Lieferung oder
@@ -136,13 +139,15 @@ SR 946.202
 
 Massnahmen gegenüber Liberia
 
-946.208.1
-
 Art. 6
+
+946.208.1
 
 Amtshilfe zu Gunsten ausländischer Behörden und
 der Vereinten Nationen
+
 1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
+
 können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
 Artikel 5 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:
 a.
@@ -179,6 +184,7 @@ Verwendung von Daten
 Verordnung anfallen, nur zum Vollzug dieser Verordnung verwenden.
 2 Vorbehalten bleibt die Verwendung in einem anderen Strafverfahren, sofern konkrete Anhaltspunkte bestehen, dass die Daten in diesem Verfahren Aufschluss geben
 können.
+
 Art. 8
 
 Nachführung des Anhangs und Verlängerung der Geltungsdauer
@@ -188,11 +194,14 @@ Art. 9
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 28. Juni 2001 in Kraft und gilt bis zum 28. Juni 2002.
+1 Diese Verordnung tritt am 28. Juni 2001 in Kraft und gilt bis zum 28. Juni 2002.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 28. Juni 2003 verlängert.9
 
 8
+9
 
 SR 351.1
+Eingefügt durch Ziff. I der V des EVD vom 19. Juni 2002 (AS 2002 1949).
 
 3
 
@@ -200,16 +209,17 @@ SR 351.1
 
 Aussenhandel
 
-Anhang9
+Anhang10
 (Art. 3 Abs. 1 und 2)
 
 Personen, gegen die sich das Ein- und Durchreiseverbot richtet
 
-9
+10
 
 4
 
 Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Separatdrucke des Anhangs
 sind beim Staatssekretariat für Wirtschaft (seco), Ressort Exportkontrollpolitik und
 Sanktionen, Effingerstrasse 1, 3003 Bern, erhältlich. Der Anhang ist auch im Internet
-(http://www.seco-admin.ch) abrufbar. Verbindlich ist die gedruckte Fassung.
+(http://www.seco-admin.ch) abrufbar. Verbindlich ist die gedruckte Fassung (Siehe
+AS 2002 1949).

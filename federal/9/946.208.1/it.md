@@ -4,15 +4,15 @@ sr: "946.208.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/262"
 title: "Ordinanza del 27 giugno 2001 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2001-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/262/20010628/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-262-20010628-it-pdf-a.pdf"
+version: "2002-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/262/20020628/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-262-20020628-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.208.1
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 27 giugno 2001 (Stato 17 luglio 2001)
+del 27 giugno 2001 (Stato 23 luglio 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -24,8 +24,7 @@ Divieto di fornire materiale d’armamento e materiale affine
 
 1 Sono vietate la fornitura, la vendita e la mediazione a destinazione della Liberia di
 
-armamenti di ogni genere, comprese armi e munizioni, di veicoli e di equipaggiamento militari, di attrezzature paramilitari nonché dei relativi accessori e pezzi di
-ricambio.
+armamenti di ogni genere, comprese armi e munizioni, di veicoli e di equipaggiamento militari, di attrezzature paramilitari nonché dei relativi accessori e pezzi di ricambio.
 2 La fornitura di materiale militare non letale destinato unicamente a scopi umanitari
 
 o di protezione, nonché l’esportazione di indumenti di protezione (ad es. giubbotti
@@ -44,8 +43,7 @@ Art. 2
 Diamanti grezzi
 
 Sono vietati l’importazione e il transito nonché l’immissione in depositi doganali o
-l’asportazione da depositi doganali di diamanti grezzi provenienti direttamente o
-indirettamente dalla Liberia, a prescindere dal loro Paese d’origine.
+l’asportazione da depositi doganali di diamanti grezzi provenienti direttamente o indirettamente dalla Liberia, a prescindere dal loro Paese d’origine.
 Art. 3
 
 Entrata in Svizzera e transito
@@ -135,11 +133,11 @@ RS 631.0
 RS 514.51
 RS 946.202
 
+946.208.1
+
 Provvedimenti nei confronti della Liberia
 
 Art. 6
-
-946.208.1
 
 Assistenza amministrativa a favore di autorità estere
 e delle Nazioni Unite
@@ -168,9 +166,10 @@ e.
 
 garantisce la reciprocità.
 
-2 La legge del 20 marzo 19818 sull’assistenza in materia penale (AIMP) rimane sal-
+2 La legge del 20 marzo 1981 sull’assistenza in materia penale (AIMP) rimane salva.
 
-va. Le violazioni dell’embargo non costituiscono infrazioni a provvedimenti monetari, economici o commerciali ai sensi dell’articolo 3 capoverso 3 AIMP.
+Le violazioni dell’embargo non costituiscono infrazioni a provvedimenti monetari,
+economici o commerciali ai sensi dell’articolo 3 capoverso 3 AIMP.
 Art. 7
 
 Utilizzazione delle informazioni
@@ -191,11 +190,16 @@ Art. 9
 
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 28 giugno 2001 e ha effetto sino al 28 giugno 2002.
+1 La presente ordinanza entra in vigore il 28 giugno
+
+2001 e ha effetto sino al
+
+28 giugno 2002.
+2 La validità della presente ordinanza è prorogata fino al 28 giugno 2003.8
 
 8
 
-RS 351.1
+Introdotto dal n. I dell’O del DFE del 19 giu. 2002 (RU 2002 1949).
 
 3
 
@@ -203,7 +207,7 @@ RS 351.1
 
 Commercio con l’estero
 
-Allegato 19
+Allegato9
 (art. 3 cpv. 1 e 2)
 
 Persone soggette al divieto d’entrata e di transito
@@ -213,5 +217,7 @@ Persone soggette al divieto d’entrata e di transito
 4
 
 Il testo del presente allegato non è pubblicato nella RU. L’estratto è ottenibile presso il
-Segretariato di Stato dell’economia, settore Politica di controllo delle esportazioni e sanzioni, Effingerstrasse 1, 3003 Berna. L’allegato può essere consultato anche su Internet:
-http://www.seco-admin.ch. Fa fede soltanto la versione stampata.
+Segretariato di Stato dell’economia (Seco), settore Politica di controllo delle esportazioni
+e sanzioni, Effingerstrasse 1, 3003 Berna. L’allegato può essere consultato anche su
+Internet: http://www.seco-admin.ch. Fa fede soltanto la versione stampata (vedi RU 2002
+1949).
