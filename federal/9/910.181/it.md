@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20030701-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° luglio 2003)
+del 22 settembre 1997 (Stato 30 dicembre 2003)
 
 Il Dipartimento federale dell’economia,
-visti gli articoli 11 capoverso 2, 18 lettere b, c e d, 23 e 24a dell’ordinanza del
-22 settembre 19972 sull’agricoltura biologica e la designazione dei prodotti e delle
-derrate alimentari ottenuti biologicamente (Ordinanza sull’agricoltura biologica);
-d’intesa con il Dipartimento federale dell’interno,3
+visti gli articoli 11 capoverso 2, 13 capoverso 3bis, 18 capoverso 1 lettere b–d, 23,
+24a e 33a capoverso 3 dell’ordinanza del 22 settembre 19972 sull’agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente
+(ordinanza sull’agricoltura biologica),3
 ordina:
 
 Sezione 1: Disposizioni generali4
@@ -45,9 +44,7 @@ Ingredienti e sostanze ausiliarie per la lavorazione
 zione elencati nell’allegato 3 sono autorizzati nella preparazione delle derrate
 alimentari menzionate nell’articolo 1 dell’ordinanza sull’agricoltura biologica. Sono
 fatte salve le disposizioni della legislazione relativa alle derrate alimentari.
-2 Le disposizioni generali della legislazione relativa alle derrate alimentari
-
-sono
+2 Le disposizioni generali della legislazione relativa alle derrate alimentari sono
 
 applicabili alla preparazione del vino.
 
@@ -58,14 +55,14 @@ modificazione è stato tenuto conto in tutto il presente testo.
 2
 RS 910.18
 3
-Nuovo testo giusta il n. I dell’O del DFE del 25 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4292).
+Nuovo testo giusta il n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU
+2003 5357).
 4
 Introdotto dal n. I dell’O del DFE d’intesa con il DFI del 7 nov. 2001, in vigore dal
 1° gen. 2002 (RU 2002 228).
 5
-Nuovo testo giusta il n. I dell’O del DFE del 25 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4292).
+Nuovo testo giusta il n. I dell’O del DFE del 25 nov. 2002, in vigore dal 1° gen. 2003 (RU
+2002 4292).
 6
 Nuova espressione giusta il n. I dell’O del DFE del 13 mar. 2001 (RU 2001 1322).
 Di detta modificazione è stato tenuto conto in tutto il presente testo.
@@ -73,24 +70,25 @@ Di detta modificazione è stato tenuto conto in tutto il presente testo.
 1
 
 910.181
-
 Art. 4
 
 Agricoltura
 
 Elenco di Paesi
 
-I prodotti biologici provenienti dai Paesi elencati nell’allegato 4 con le specificazioni necessarie possono essere commercializzati con la designazione prevista per
-l’agricoltura biologica.
+I prodotti biologici provenienti dai Paesi elencati nell’allegato 4 con le specificazioni
+necessarie possono essere commercializzati con la designazione prevista per l’agricoltura biologica.
 Art. 4a7
 
 Esigenze specie-specifiche poste alla detenzione biologica
 di animali da reddito
 
-1 Per quanto concerne le esigenze proprie della specie poste alla detenzione biologica di animali da reddito sono applicabili le disposizioni secondo l’allegato 5.
-2 Le esigenze poste alla corte e all’area con clima esterno nonché altre caratteristiche
-relative al ricovero delle varie specie di animali sono contemplate nell’allegato 6.
+1 Per quanto concerne le esigenze proprie della specie poste alla detenzione biolo-
 
+gica di animali da reddito sono applicabili le disposizioni secondo l’allegato 5.
+2 Le esigenze poste alla corte e all’area con clima esterno nonché altre caratteristiche
+
+relative al ricovero delle varie specie di animali sono contemplate nell’allegato 6.
 Art. 4b8
 
 Alimenti per animali
@@ -142,9 +140,9 @@ Art. 6
 
 Principio della globalità aziendale
 
-1 Qualora un apicoltore disponga di diversi apiari nella medesima regione, ognuno
+1 Qualora un apicoltore disponga di diversi apiari nella medesima regione, ognuno di
 
-di essi deve adempiere le esigenze della presente ordinanza.
+essi deve adempiere le esigenze della presente ordinanza.
 2 Singoli apiari possono avere un’ubicazione che non soddisfa le esigenze previste
 
 all’articolo 9, a condizione che tutte le altre disposizioni siano adempiute. In tal
@@ -169,15 +167,17 @@ Origine delle api
 
 tarsi alle condizioni locali, della loro vitalità e della loro resistenza alle malattie. È
 privilegiato l’uso di razze europee di apis mellifera e dei loro ecotipi locali.
-2 Per il rinnovo degli apiari, nell’unità di produzione biologica è possibile incorporare ogni anno il 10 per cento di api regine e sciami non conformi alle disposizioni
+2 Per il rinnovo degli apiari, nell’unità di produzione biologica è possibile incorpo-
+
+rare ogni anno il 10 per cento di api regine e sciami non conformi alle disposizioni
 della presente ordinanza, a condizione che le api regine e gli sciami siano collocati
 in alveari con favi o fogli cerei provenienti da unità di produzione biologica. In tal
 caso non si applica il periodo di conversione.
 3 In caso di elevata mortalità a causa di problemi sanitari o di catastrofi, l’Ufficio
+
 federale dell’agricoltura può autorizzare la ricostituzione di apiari attraverso
 l’acquisto di colonie provenienti da allevamenti convenzionali, se non sono disponibili colonie che soddisfano le esigenze della presente ordinanza; in questo caso va
 rispettato un periodo di conversione di un anno.
-
 Art. 9
 
 Ubicazione degli apiari
@@ -254,6 +254,7 @@ Nutrizione
 fine della stagione produttiva negli alveari devono essere lasciate scorte
 abbondanti di miele e di polline sufficienti per superare il periodo invernale nei favi
 di covata.
+
 2 La nutrizione artificiale delle colonie è autorizzata qualora le riserve costituite da
 
 queste ultime non siano sufficienti. Per la nutrizione artificiale deve essere utilizzato
@@ -295,13 +296,13 @@ b.
 applicazione di pratiche adeguate che favoriscono un’elevata resistenza alle
 malattie e la prevenzione delle infezioni, ad esempio: ringiovanimento
 periodico delle colonie, ispezione sistematica degli alveari al fine di individuare situazioni anomale dal punto di vista sanitario, controllo della covata
-maschile negli alveari, disinfezione periodica del materiale e delle attrezzature con prodotti autorizzati nell’apicoltura biologica elencati nell’allegato
-8, distruzione del materiale contaminato o delle sue fonti, rinnovo periodico
+maschile negli alveari, disinfezione periodica del materiale e delle attrezzature con prodotti autorizzati nell’apicoltura biologica elencati nell’allegato 8,
+distruzione del materiale contaminato o delle sue fonti, rinnovo periodico
 della cera e sufficienti scorte di polline e miele nelle arnie.
 
 2 L’uso di medicinali allopatici ottenuti per sintesi chimica per trattamenti preventivi
-è vietato.
 
+è vietato.
 Art. 14
 
 Trattamenti veterinari
@@ -345,9 +346,8 @@ Agricoltura
 modo chiaro il tipo di prodotto (indicando i principi attivi in esso contenuti), i dettagli della diagnosi, la posologia (dosaggio), il metodo di somministrazione, la durata
 del trattamento e il periodo di attesa raccomandato; queste informazioni devono
 essere trasmesse all’ente di certificazione che deve autorizzare la commercializzazione dei rispettivi prodotti quali prodotti biologici.
-6 Del rimanente, si applicano le direttive del Centro svizzero di ricerche apicole
-della Stazione federale di ricerche lattiere concernenti la lotta contro le malattie delle
-api.
+6 Del rimanente, si applicano le direttive del Centro svizzero di ricerche apicole della
+Stazione federale di ricerche lattiere concernenti la lotta contro le malattie delle api.
 7 Sono fatti salvi i trattamenti veterinari o i trattamenti per arnie, favi ecc. prescritti
 dalla legge.
 
@@ -362,8 +362,10 @@ dell’apicoltura è vietata.
 3 La
 
 sostituzione della regina attraverso la soppressione della vecchia regina è
-consentita. La preferenza va data a procedimenti di selezione e di riproduzione naturali. Al riguardo, occorre tenere conto dell’istinto sciamatorio. L’inseminazione
+consentita. La preferenza va data a procedimenti di selezione e di riproduzione
+naturali. Al riguardo, occorre tenere conto dell’istinto sciamatorio. L’inseminazione
 strumentale e l’uso di api modificate geneticamente non sono consentiti.
+
 4 La pratica della soppressione della covata maschile è ammessa solo per contenere
 
 l’infestazione da Varroa jacobsoni.
@@ -375,8 +377,8 @@ vietato.
 zione e un adeguato stoccaggio dei prodotti dell’apicoltura. Tutte le misure prese per
 soddisfare tali requisiti saranno registrate.
 7 L’asportazione dei melari e le operazioni di smielatura devono essere registrate nel
-registro dell’apiario.
 
+registro dell’apiario.
 Art. 16
 
 Caratteristiche delle arnie e materiale utilizzato nell’apicoltura
@@ -393,6 +395,8 @@ di certificazione può autorizzare l’uso di cera convenzionale in particolare 
 di nuovi impianti o durante il periodo di conversione, qualora la cera prodotta
 biologicamente non sia disponibile in commercio.
 4 Per l’estrazione del miele è vietato l’impiego di favi che contengano covata.
+5 Per la protezione dei materiali (telaini, arnie, favi), in particolare dai parassiti, sono
+consentiti soltanto i prodotti elencati nell’allegato 1.
 
 6
 
@@ -400,11 +404,9 @@ Agricoltura biologica – O del DFE
 
 910.181
 
-5 Per la protezione dei materiali (telaini, arnie, favi), in particolare dai parassiti, sono
-
-consentiti soltanto i prodotti elencati nell’allegato 1.
 6 Sono ammessi trattamenti fisici come il vapore o la fiamma diretta.
 7 Per pulire e disinfettare materiali, edifici, attrezzature, utensili o prodotti usati
+
 nell’apicoltura sono permesse soltanto le sostanze appropriate elencate nell’allegato 8.
 
 Sezione 2a:14 Certificato di controllo per le importazioni
@@ -424,8 +426,8 @@ dall’autorità o dall’ente di certificazione dell’esportatore nel Paese d�
 per importazioni giusta l’articolo 24 dell’ordinanza sull’agricoltura biologica.
 
 2 Prima di rilasciare il certificato di controllo l’autorità o l’ente di certificazione
-competente giusta il capoverso 1:
 
+competente giusta il capoverso 1:
 a.
 
 controlla tutti i documenti di controllo, di trasporto e commerciali del
@@ -449,6 +451,14 @@ regolamento CEE.
 gli invii di una settimana civile, redatto in base alle bollette di consegna (certificato
 collettivo). Il certificato collettivo deve pervenire all’importatore nei 14 giorni
 successivi all’ultimo invio della settimana civile corrispondente.
+Art. 16b
+
+Attestazione dell’autorizzazione particolare
+
+1 Per
+
+importazioni giusta l’articolo 23 dell’ordinanza sull’agricoltura biologica
+provenienti da uno Stato membro della CE, per le quali è rilasciata
 
 14
 15
@@ -461,16 +471,8 @@ GU L 198 del 22.7.1991, pag. 1
 
 910.181
 
-Art. 16b
-
 Agricoltura
 
-Attestazione dell’autorizzazione particolare
-
-1 Per
-
-importazioni giusta l’articolo 23 dell’ordinanza sull’agricoltura biologica
-provenienti da uno Stato membro della CE, per le quali è rilasciata
 un’autorizzazione particolare, la casella 16 dev’essere compilata dalla competente
 autorità della CE che ha rilasciato l’autorizzazione particolare in questione.
 2 La casella 16 non dev’essere compilata:
@@ -536,6 +538,8 @@ esamina l’invio e compila la casella 17 del certificato di controllo.
 
 di controllo per certificare che il ricevimento dell’invio è stato effettuato in conformità dell’allegato 1 parte B numero 3 dell’ordinanza sull’agricoltura biologica. Esso
 trasmette quindi l’originale all’importatore che figura nella casella 11 del certificato
+di controllo. L’importatore deve conservare il certificato di controllo per almeno due
+anni.
 
 16
 
@@ -545,11 +549,9 @@ GU L 243 del 13.9.2001, pag. 3
 
 Agricoltura biologica – O del DFE
 
-910.181
-
-di controllo. L’importatore deve conservare il certificato di controllo per almeno due
-anni.
 Art. 16e
+
+910.181
 
 Preparazione di un invio prima dello sdoganamento
 
@@ -569,21 +571,157 @@ l’articolo 16d capoverso 1.
 
 ciascuno dei lotti risultanti dalla suddivisione, all’ente di certificazione
 dell’importatore dev’essere presentato pure un estratto del certificato di controllo.
-3 L’estratto del certificato di controllo è redatto in conformità dell’allegato 9
+
+3 L’estratto
+
+del certificato di controllo è redatto in conformità dell’allegato 9
+
 parte B.
 4 Il competente ente di certificazione dell’importatore compila la casella 14 per
+
 certificare che l’estratto del certificato di controllo si riferisce al certificato di controllo indicato nella casella 3.
 5 Una copia di ogni estratto del certificato di controllo è conservata unitamente
-
 all’originale del certificato di controllo dall’importatore. Essa deve recare
 l’indicazione «COPIA» o «DUPLICATO».
 6 Dopo la suddivisione gli originali degli estratti del certificato di controllo scortano
-
 i rispettivi lotti e sono presentati all’ente di certificazione del destinatario.
 7 Al ricevimento del lotto il destinatario compila la casella 15 dell’estratto del certificato di controllo per certificare che il ricevimento del lotto è stato effettuato in
 conformità dell’allegato 1 parte B numero 3 dell’ordinanza sull’agricoltura biologica. Esso deve conservare l’estratto del certificato di controllo per almeno due anni.
 
-Sezione 3:17 Disposizioni finali
+Sezione 2b: 17
+Sistema d’informazione sulle sementi e sul materiale vegetativo di
+moltiplicazione
+Art. 16g
+
+Registrazione nel sistema d’informazione
+
+1 Su domanda dell’offerente, le varietà di cui esistono sementi o materiale vegetativo
+
+di moltiplicazione sono registrate nel sistema d’informazione sulle sementi e sul
+materiale vegetativo di moltiplicazione.
+2 Ai fini della registrazione, l’offerente deve:
+
+a.
+
+17
+
+provare che egli stesso o, nel caso in cui commercializzi unicamente sementi
+o materiale vegetativo di moltiplicazione preimballati, l’ultima impresa, si è
+
+Introdotta dal n. I dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+5357).
+
+9
+
+910.181
+
+Agricoltura
+
+sottoposto(a) alla procedura di controllo di cui al capitolo 5 dell’ordinanza
+sull’agricoltura biologica;
+b.
+
+provare che le sementi o il materiale vegetativo di moltiplicazione commercializzati soddisfano le esigenze generali corrispondenti;
+
+c.
+
+impegnarsi a rendere accessibili tutte le indicazioni chieste all’articolo 16h e
+ad attualizzarle su richiesta del gestore del sistema d’informazione o ogni
+qual volta un’attualizzazione si renda necessaria;
+
+d.
+
+impegnarsi ad informare immediatamente il gestore del sistema d’informazione quando una delle varietà registrate non è più disponibile.
+
+3 Il
+
+gestore del sistema d’informazione può cancellare una registrazione se
+l’offerente non soddisfa le condizioni previste al capoverso 2.
+Art. 16h
+
+Informazioni registrate
+
+Ogni registrazione deve contenere almeno le indicazioni seguenti:
+a.
+
+il nome scientifico della specie e la designazione della varietà;
+
+b.
+
+il nome dell’offerente o del suo rappresentante e i dati che consentono di rintracciarlo;
+
+c.
+
+la regione in cui l’offerente può fornire all’utilizzatore le sementi o il materiale vegetativo di moltiplicazione entro i termini usuali;
+
+d.
+
+il paese o la regione in cui la varietà è stata esaminata e ammessa all’iscrizione nel catalogo delle varietà;
+
+e.
+
+il termine a partire dal quale le sementi o il materiale vegetativo di moltiplicazione sono disponibili;
+
+f.
+
+il nome e/o il numero di codice del servizio o dell’autorità competente per il
+controllo dell’impresa in questione.
+
+Art. 16i
+
+Elenco delle sementi e del materiale vegetativo di moltiplicazione
+disponibili in quantità sufficienti
+
+L’allegato 10 comprende un elenco di specie o di sottogruppi di specie per i quali
+esiste in Svizzera una quantità sufficiente di sementi e di materiale vegetativo di
+moltiplicazione di produzione biologica nonché un numero quasi sufficiente di
+varietà di produzione biologica. Questo elenco deve figurare nel sistema d’informazione.
+Art. 16j
+
+Accesso ai dati
+
+Gli utilizzatori delle sementi e del materiale vegetativo di moltiplicazione nonché il
+pubblico devono poter accedere ai dati del sistema d’informazione attraverso Internet.
+
+10
+
+Agricoltura biologica – O del DFE
+
+Art. 16k
+
+910.181
+
+Rapporto annuale
+
+1 Il
+
+gestore del sistema d’informazione deve registrare tutte le notifiche di cui
+all’articolo 13a capoverso 3 dell’ordinanza del 22 settembre 1997 sull’agricoltura
+biologica e trasmettere le corrispondenti indicazioni all’Ufficio federale dell’agricoltura sotto forma di rapporto annuale.
+
+2 Per ogni specie interessata da una notifica secondo l’articolo 16k capoverso 1, il
+rapporto deve fornire le seguenti indicazioni:
+
+a.
+
+il nome scientifico della specie, il sottogruppo della specie e la designazione
+della varietà;
+
+b.
+
+il numero totale delle notifiche pervenute;
+
+c.
+
+il quantitativo totale di sementi o di materiale vegetativo di moltiplicazione
+non biologici utilizzato da coloro che hanno ricevuto un’attestazione;
+
+d.
+
+i trattamenti chimici per ragioni di ordine fitosanitario ai sensi dell’articolo 13a capoverso 6 dell’ordinanza del 22 settembre 1997 sull’agricoltura
+biologica.
+
+Sezione 3:18 Disposizioni finali
 Art. 17
 
 Disposizione transitoria relativa alla modifica del 7 novembre 2001
@@ -591,35 +729,26 @@ Disposizione transitoria relativa alla modifica del 7 novembre 2001
 D’intesa con l’ente di certificazione, lo sciroppo di zucchero e il miele non prodotti
 biologicamente possono essere impiegati per la nutrizione artificiale, fino al
 31 dicembre 2002, purché venga dimostrato che nessun alimento prodotto biologicamente era disponibile.
-
-17
-
-Introdotta dal n. I dell’O del DFE d’intesa con il DFI del 7 nov. 2001, in vigore dal 1°
-gen. 2002 (RU 2002 228).
-
-9
-
-910.181
-
-Art. 1818
-
-Agricoltura
+Art. 1819
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
 18
+19
 
-10
-
+Introdotta dal n. I dell’O del DFE d’intesa con il DFI del 7 nov. 2001, in vigore dal 1°
+gen. 2002 (RU 2002 228).
 Originario art.5.
 
-Agricoltura biologica – O del DFE
+11
 
 910.181
 
-Allegato 119
+Agricoltura
+
+Allegato 120
 (art. 1)
 
 Prodotti fitosanitari autorizzati
@@ -647,8 +776,7 @@ nonché i rispettivi prodotti derivati
 –
 
 mezzi di lotta meccanica quali reti di protezione delle colture, barriere
-contro le limacce, trappole in materiale sintetico ricoperte di colla, fasce
-collose protettive
+contro le limacce, trappole in materiale sintetico ricoperte di colla, fasce collose protettive
 
 2. Preparati contro le malattie fungine (fungicidi)
 –
@@ -686,10 +814,11 @@ oli vegetali, per esempio olio di menta, di pino, di carvi e di finocchio
 preparati a base di sapone
 
 3. Preparati contro i fitofagi (insetticidi, acaricidi, molluschicidi)
-
-19
-
 –
+
+20
+
+12
 
 ortofosfato di ferro (III)
 
@@ -700,15 +829,12 @@ preparati a base di zolfo
 –
 
 azadiractina (estratto di Neem)
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFE del 25 nov. 2002, in vigore dal 1° gen.
+2003 (RU 2002 4292).
 
-Nuovo testo giusta il n. II dell’O del DFE del 25 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4292).
-
-11
+Agricoltura biologica – O del DFE
 
 910.181
-
-Agricoltura
 
 –
 
@@ -767,18 +893,18 @@ paraffina
 negli impianti di detenzione degli animali
 –
 
-12
-
 rodenticidi
+
+13
 
 910.181
 
-Agricoltura biologica – O del DFE
+Agricoltura
 
-Allegato 220
+Allegato 221
 (art. 2)
 
-Concimi autorizzati21
+Concimi autorizzati22
 Designazione
 
 Descrizione; requisiti in materia di composizione;
@@ -796,15 +922,15 @@ Scorie della fabbricazione di ferro e acciaio*
 Sale grezzo di potassa (p.es. kainite,
 silvinite, ecc.) *
 Solfato di potassio contenente sale
-Prodotto con sale grezzo di potassa.
+Prodotto con sale grezzo di potassa. Da
 di magnesio*
-Da utilizzare soltanto dopo che sia
+utilizzare soltanto dopo che sia
 stata messa in evidenza una carenza di
 potassio sulla base di campioni di
 terreno
 Solfato di potassio*
-Prodotto con sale grezzo di potassa.
-Da utilizzare soltanto dopo che sia
+Prodotto con sale grezzo di potassa. Da
+utilizzare soltanto dopo che sia
 stata messa in evidenza una carenza di
 potassio sulla base di campioni di
 terreno
@@ -812,9 +938,11 @@ Carbonato di calcio di origine naturale
 (p.es. creta, marna, calcare macinato, alghe
 calcaree, creta fosfatica ecc.)
 
-20
-
 21
+
+22
+
+14
 
 Aggiornato dal n. I dell’O del DFE del 7 dic. 1998 (RU 1999 292), dal n. I cpv. 1 dell’O
 del DFE del 14 dic. 2000 (RU 2001 252), dall’art. 9 dell’O del DFE del 28 feb. 2001 sul
@@ -824,13 +952,11 @@ Sono salve le disposizioni dell’O del 9 giu. 1986 sulle sostanze (RS 814.013, 
 10 gen. 2001 sui concimi (RS 916.171) e dell’O del 28 feb. 2001 sul libro dei fertilizzanti
 (RS 916.171.1).
 
-13
-
-910.181
+Agricoltura biologica – O del DFE
 
 Designazione
 
-Agricoltura
+910.181
 
 Descrizione; requisiti in materia di composizione;
 condizioni per l’uso
@@ -865,8 +991,6 @@ Escrementi liquidi di animali (liquame,
 urina)*
 Rifiuti domestici compostati o fermentati*
 
-14
-
 Prodotto costituito dal miscuglio di
 escrementi animali e da materiali
 vegetali (lettiera). Indicazione delle
@@ -879,12 +1003,14 @@ fermentazione anaerobica nella pro
 duzione di biogas. Unicamente rifiuti
 vegetali e animali. Prodotti in un sistema di raccolta chiuso e controllato.
 Tenore massimo della materia secca in
-mg/kg: cadmio: 0,7; rame: 70; nichelio: 25; piombo: 45; zinco: 200; mercurio: 0,4; cromo (in totale): 70;
-cromo (VI): 0**
+mg/kg: cadmio: 0,7; rame: 70; nichelio: 25; piombo: 45; zinco: 200; mercurio: 0,4; cromo (in totale): 70; cromo
+(VI): 0**
+
+15
 
 910.181
 
-Agricoltura biologica – O del DFE
+Agricoltura
 
 Designazione
 
@@ -904,12 +1030,9 @@ Residui di fungaie
 Deiezioni di vermi (Vermicompost) e
 di insetti
 Guano*
-Miscele di materiale vegetale compostate o
-fermentate *
-
-Miscele di materiale vegetale compostate o derivanti dalla fermentazione
+Miscele di materiale vegetale compostate o Miscele di materiale vegetale compofermentate *
+state o derivanti dalla fermentazione
 anaerobica nella produzione di biogas.
-
 I prodotti o sottoprodotti di origine animale
 citati di seguito*:
 –
@@ -927,15 +1050,10 @@ polvere di zoccoli***
 polvere di corna***
 nero animale (carbone animale)***
 farina di pesce
-
 Concentrazione massima di cromo
 (VI) in mg/kg di materia secca: 0**.
-
-–
-–
-
-polvere di piume e di peli
-lana
+– polvere di piume e di peli
+– lana
 cascami della fabbricazione del
 feltro, pellami (farina di pelli)
 – peli e crini
@@ -948,6 +1066,8 @@ Prodotti e sottoprodotti di origine vegetale come:
 –
 –
 
+16
+
 farina di panelli di semi oleosi
 gusci di cacao
 radichette di malto
@@ -955,11 +1075,9 @@ fibre e panelli di cocco
 vinaccia, melassa
 fecce
 
-15
-
 910.181
 
-Agricoltura
+Agricoltura biologica – O del DFE
 
 Designazione
 
@@ -1013,9 +1131,9 @@ c. concede all’ente di certificazione un
 diritto di controllo del proprio
 allevamento equino.
 
-16
+17
 
-Agricoltura biologica – O del DFE
+910.181
 
 Designazione
 
@@ -1025,8 +1143,11 @@ Designazione
 4.4
 4.5
 4.6
+*
+**
+***
 
-910.181
+Agricoltura
 
 Descrizione; requisiti in materia di composizione;
 condizioni per l’uso
@@ -1057,10 +1178,6 @@ Conformemente alla cifra 2.1 del
 presente allegato.
 Acqua, terra
 
-*
-**
-***
-
 Da utilizzare in caso di bisogno comprovato
 Limite di determinazione
 Solo prodotti autorizzati in virtù dell’articolo 11 dell’O del 10 gennaio 2001 sui
@@ -1068,13 +1185,13 @@ concimi (RS 916.171)
 **** Calcolato senza materiale di copertura, prima del compostaggio e dell’aggiunta di
 acqua
 
-17
+18
 
 910.181
 
-Agricoltura
+Agricoltura biologica – O del DFE
 
-Allegato 322
+Allegato 323
 (art. 3)
 
 Ingredienti e sostanze ausiliarie per la lavorazione autorizzati
@@ -1123,7 +1240,6 @@ colorazione
 –
 Antiossidante nei grassi e negli oli
 –
-–
 
 E 270
 E 290
@@ -1131,10 +1247,7 @@ E 296
 E 300
 E 306
 E 322
-E 330
-22
-
-18
+23
 
 Acido lattico
 Diossido di carbonio
@@ -1142,19 +1255,22 @@ Acido malico
 Acido ascorbico
 Estratti ricchi di tocoferolo
 Lecitine
-Acido citrico
 
-Nuovo testo giusta il n. II cpv. II dell’O del DFE del 25 nov. 2002, in vigore dal
-1° gen. 2003 (RU 2002 4292).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFE del 25 nov. 2002 (RU 2002 4292).
+Aggiornato dal n. II cpv. 1 dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5357).
+
+19
 
 910.181
 
-Agricoltura biologica – O del DFE
+Agricoltura
 
 Denominazione
 
 Osservazione
 
+E 330
 E 333
 E 334
 E 335
@@ -1180,6 +1296,7 @@ E 504
 E 516
 E 524
 
+Acido citrico
 Citrati di calcio
 Acido tartarico (L+/–)
 Tartrati di sodio
@@ -1219,6 +1336,7 @@ Ossigeno
 –
 –
 –
+–
 Agente lievitante per farina istantanea
 –
 –
@@ -1246,19 +1364,18 @@ Antiagglomerante per erbe fini e spezie
 
 Aromi:
 
-23
+24
 
-sostanze e prodotti conformi alla definizione di cui all’allegato 6 numero 24 lettere a e d dell’ordinanza del 27 marzo 200223 sugli additivi
-(OAdd) che, secondo l’articolo 6 capoverso 4 lettera a OAdd, sono
+20
+
+sostanze e prodotti conformi alla definizione di cui all’allegato 6 numero 24 lettere a e d dell’ordinanza del 27 marzo 200224 sugli additivi (OAdd) che, secondo l’articolo 6 capoverso 4 lettera a OAdd, sono
 designati come sostanza aromatica naturale o come estratto di aromi.
 
 RS 817.021.22
 
-19
+Agricoltura biologica – O del DFE
 
 910.181
-
-Agricoltura
 
 Additivi supplementari ammessi nei prodotti di origine animale
 
@@ -1281,20 +1398,16 @@ quantità sufficiente
 In prodotti a base di carne, sempre che
 le fonti naturali non siano disponibili in
 quantità sufficiente
-In prodotti a base di carne, sempre che
-le fonti naturali non siano disponibili in
-quantità sufficiente
+...
 –
 –
 
 E 251 Nitrato di sodio
 E 252 Nitrato di potassio
 E 301 Ascorbato di sodio
-
 E 302 Ascorbato di calcio
-
-E 303 Ascorbato di potassio
-
+...
+...
 E 331 Citrato di sodio
 E 332 Citrato di potassio
 A.2. Acqua e sale
@@ -1314,11 +1427,11 @@ A.5. Amminoacidi e altri componenti azotati
 Queste sostanze sono autorizzate unicamente se la loro utilizzazione nelle derrate
 alimentari in cui sono contenute è prescritta dalla legge.
 
-20
+21
 
 910.181
 
-Agricoltura biologica – O del DFE
+Agricoltura
 
 Parte B
 Sostanze ausiliarie per la lavorazione e altri prodotti che possono essere
@@ -1330,10 +1443,6 @@ biologicamente
 Sostanze ausiliarie per la lavorazione ammesse per tutti i prodotti
 Denominazione
 
-Tabella 1
-
-Osservazione
-
 Acqua
 Cloruro di calcio
 Carbonato di calcio
@@ -1343,7 +1452,21 @@ Cloruro di magnesio (o Nigari)
 Carbonato di potassio
 Carbonato di sodio
 Acido citrico
-Idrossido di sodio
+...
+Acido solforico
+Diossido di carbonio
+Azoto
+Etanolo
+Acido tannico
+Ovalbumina
+Caseina
+Gelatina
+Colla di pesce
+Oli vegetali
+
+Tabella 1
+
+Osservazione
 
 –
 Agente coagulante
@@ -1354,31 +1477,20 @@ Agente coagulante
 Essiccazione dell’uva
 Produzione di zucchero
 Produzione di olio e idrolisi dell’amido
-Produzione di zucchero, fabbricazione di
-olio di colza, fino al 31 marzo 2002
-Acido solforico
+...
 Produzione di zucchero
-Diossido di carbonio
 –
-Azoto
 –
-Etanolo
 Solvente
-Acido tannico
 Ausiliario di filtrazione
-Ovalbumina
 –
-Caseina
 –
-Gelatina
 –
-Colla di pesce
 –
-Oli vegetali
 Lubrificanti, antiagglomeranti o agenti
 antischiumogeni
-Gel o soluzione colloidale di diossido –
-di silicio
+Gel o soluzione colloidale di diossido di –
+silicio
 Carbone attivo
 –
 Talco
@@ -1400,11 +1512,11 @@ Antiagglomerante
 Cera di Carnauba
 Antiagglomerante
 
-21
+22
 
 910.181
 
-Agricoltura
+Agricoltura biologica – O del DFE
 
 Denominazione
 
@@ -1474,11 +1586,11 @@ Agente di rivestimento per uova
 I coloranti autorizzati nella ODerr possono essere utilizzati per caratterizzare uova,
 carni e formaggi.
 
-22
-
-Agricoltura biologica – O del DFE
+23
 
 910.181
+
+Agricoltura
 
 Parte C
 Ingredienti di origine agricola che non sono stati prodotti
@@ -1519,11 +1631,11 @@ C.2.2. Zuccheri, amidi, fecole, altri prodotti di cereali e tubercoli
 Zucchero di barbabietola, fino al 1° aprile 2003
 Carta di riso
 Amido di riso e di mais ceroso, non modificati chimicamente
-23
+24
+
+Agricoltura biologica – O del DFE
 
 910.181
-
-Agricoltura
 
 Fruttosio
 Cialde
@@ -1533,21 +1645,20 @@ Rum: ottenuto esclusivamente da succo di canna da zucchero
 Kirsch
 C.3. Prodotti di origine animale non trasformati e prodotti che ne derivano
 ottenuti mediante i procedimenti descritti nell’introduzione, numero 1 lettera a
-Organismi acquatici commestibili, diversi dai prodotti dell’acquacoltura, autorizzati
-nella preparazione di prodotti alimentari tradizionali.
-Budella naturali, fino al 1° aprile 2004
+Organismi acquatici, diversi dai prodotti dell’acquacoltura, autorizzati nella preparazione di prodotti alimentari tradizionali.
+Budella naturali, fino al 1° aprile 2006
 C.4. Prodotti di origine animale ottenuti mediante i procedimenti descritti
 nell’introduzione, numero 1 lettera b
 Gelatina
 Siero di latte disidratato
 
-24
-
-Agricoltura biologica – O del DFE
+25
 
 910.181
 
-Allegato 424
+Agricoltura
+
+Allegato 425
 (art. 4)
 
 Elenco dei Paesi
@@ -1580,11 +1691,17 @@ Agropecuarios Orgánicos SRL» (Argencert);
 
 4.
 
-Data limite di ammissione: 31 dicembre 2003.
+Ente che emette il certificato di controllo: come cifra 3.
+
+5.
+
+Data limite di ammissione: 30 giugno 2008.
 
 Australia
 
-24
+25
+
+26
 
 1.
 
@@ -1597,6 +1714,16 @@ Provenienza: i prodotti vegetali e, se sono stati ottenuti secondo i metodi di
 produzione biologica, i componenti delle derrate alimentari contenenti
 essenzialmente tali prodotti, devono provenire dall’Australia.
 
+Nuovo testo giusta il n. I cpv. 3 dell’O del DFE del 14 dic. 2000 (RU 2001 252). Aggiornato dal n. I dell’O del DFE del 13 marzo 2001 (RU 2001 1322), dal n. II dell’O del DFE
+d’intesa con il DFI del 7 nov. 2001 (RU 2002 228), dal n. II cpv. 2 dell’O del DFE del 25
+nov. 2002 (RU 2002 4292), dal n. I dell’O del DFE del 18 giu. 2003 (RU 2003 1854) e
+dal n. II cpv. 1 dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+5357)..
+
+Agricoltura biologica – O del DFE
+
+910.181
+
 3.
 
 Enti di certificazione:
@@ -1604,25 +1731,11 @@ Enti di certificazione:
 Agriculture, Fisheries and Forestry)
 – Bio-dynamic Research Institute (BDRI)
 – Biological Farmers of Australia (BFA)
+– Organic Herb Growers of Australia Inc. (OHGA)
+– Organic Food Chain Pty Ltd (OFC)
+– National Association of Sustainable Agriculture, Australia (NASAA)
 
-Nuovo testo giusta il n. I cpv. 3 dell’O del DFE del 14 dic. 2000 (RU 2001 252). Aggiornato dal n. I dell’O del DFE del 13 marzo 2001 (RU 2001 1322), dal n. II dell’O del DFE
-d’intesa con il DFI del 7 nov. 2001 (RU 2002 228), dal n. II cpv. 2 dell’O del DFE del 25
-nov. 2002 (RU 2002 4292) e dal n. I dell’O del DFE del 18 giu. 2003 (RU 2003 1854).
-
-25
-
-910.181
-
-–
-–
-–
 4.
-
-Agricoltura
-
-Organic Herb Growers of Australia Inc. (OHGA)
-Organic Food Chain Pty Ltd (OFC)
-National Association of Sustainable Agriculture, Australia (NASAA)
 
 Data limite di ammissione: 30 giugno 2008.
 
@@ -1636,8 +1749,7 @@ sull’agricoltura biologica
 2.
 
 Provenienza: i prodotti vegetali e, se sono stati ottenuti secondo i metodi di
-produzione biologica, i componenti delle derrate alimentari contenenti
-essenzialmente tali prodotti, devono provenire dal Costa Rica.
+produzione biologica, i componenti delle derrate alimentari contenenti essenzialmente tali prodotti, devono provenire dal Costa Rica.
 
 3.
 
@@ -1647,30 +1759,64 @@ Enti di certificazione:
 
 4.
 
+Ente che emette il certificato di controllo: Ministerio de Agricultura y Ganaderia
+
+5.
+
 Data limite di ammissione: 30 giugno 2006.
 
-Nuova Zelanda
-
-26
-
+Israele
 1.
 
 Prodotti:
-a. prodotti vegetali, nonché animali e prodotti animali non trasformati
-conformemente all’articolo 1 capoverso 1 lettera a dell’ordinanza
-sull’agricoltura biologica, eccetto gli animali e i prodotti animali che
-recano o devono recare indicazioni concernenti la conversione
-all’agricoltura biologica;
-b. prodotti agricoli vegetali e animali trasformati, destinati all’alimentazione umana, conformemente all’articolo 1 capoverso 1 lettera b
-dell’ordinanza sull’agricoltura biologica, eccetto i prodotti animali che
-recano o devono recare indicazioni concernenti la conversione all’agricoltura biologica e i prodotti derivanti dalla loro trasformazione.
+a. prodotti agricoli vegetali non trasformati ai sensi dell’articolo 1 capoverso 1 lettera a dell’ordinanza del 22 settembre 1997 sull’agricoltura
+biologica;
+b. prodotti agricoli vegetali trasformati destinati all’alimentazione umana
+e prodotti contenenti essenzialmente tali componenti, ai sensi
+dell’articolo 1 capoverso 1 lettera b dell’ordinanza del 22 settembre
+1997 sull’agricoltura biologica.
+
+2.
+
+Provenienza: i prodotti di cui al numero 1 lettera a e i componenti delle derrate alimentari di cui al numero 1 lettera b ottenuti secondo i metodi di produzione biologica e contenenti essenzialmente tali prodotti devono essere
+stati prodotti in Israele o essere stati importati in Israele:
+a. dalla Svizzera; oppure
+b. da uno dei paesi terzi riconosciuti secondo il presente allegato.
+
+3.
+
+Ente di certificazione: Ministry of Agriculture and Rural Development, Plant
+Protection and Inspection Services (PPIS).
+
+27
+
+910.181
+4.
+
+Ente che emette il certificato di controllo: come cifra 3.
+
+5.
+
+Data limite di ammissione: 30 giugno 2008.
+
+Agricoltura
+
+Nuova Zelanda
+1.
+
+Prodotti:
+a. prodotti agricoli vegetali e animali non trasformati, nonché animali da
+reddito ai sensi dell’articolo 1 capoverso 1 lettera a dell’ordinanza del
+22 settembre 1997 sull’agricoltura biologica, eccetto gli animali e i prodotti animali che recano o devono recare indicazioni concernenti la
+conversione all’agricoltura biologica;
+b. prodotti agricoli vegetali e animali trasformati, destinati all’alimentazione umana, ai sensi dell’articolo 1 capoverso 1 lettera b dell’ordinanza del 22 settembre 1997 sull’agricoltura biologica, eccetto i prodotti animali che recano o devono recare indicazioni concernenti la
+conversione all’agricoltura biologica e i prodotti derivanti dalla loro trasformazione.
 
 2.
 
 Provenienza: i prodotti di cui al numero 1 lettera a e gli ingredienti ottenuti
 secondo i metodi di produzione biologica dei prodotti di cui al numero 1
-lettera b devono essere prodotti in Nuova Zelanda o essere importati in
-Nuova Zelanda:
+lettera b devono essere prodotti in Nuova Zelanda o essere importati in Nuova Zelanda:
 a. dalla Svizzera; o
 b. da un Paese terzo riconosciuto in virtù del presente allegato.
 
@@ -1686,18 +1832,16 @@ Ente emittente il certificato di controllo: New Zealand Ministry of Agriculture 
 
 5.
 
-Data limite di ammissione: 31 dicembre 2003.
-
-Agricoltura biologica – O del DFE
-
-910.181
+Data limite di ammissione: 31 dicembre 2004.
 
 Repubblica ceca
+
+28
+
 1.
 
 Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente tali
-componenti conformemente all’articolo 1 dell’ordinanza sull’agricoltura
-biologica.
+componenti conformemente all’articolo 1 dell’ordinanza sull’agricoltura biologica.
 
 2.
 
@@ -1714,30 +1858,29 @@ Enti di certificazione:
 
 Data limite di ammissione: 30 giugno 2008.
 
+Agricoltura biologica – O del DFE
+
+910.181
+
 Stati membri dell’UE
-
-25
-
 1.
 
 Prodotti:
 a. prodotti agricoli vegetali e animali non trasformati nonché animali da
 reddito ai sensi dell’articolo 1 capoverso 1 lettera a dell’ordinanza
-sull’agricoltura biologica, esclusi i conigli e i prodotti non trasformati
-di conigli;
+sull’agricoltura biologica, esclusi i conigli e i prodotti non trasformati di
+conigli;
 b. prodotti agricoli vegetali e animali trasformati, destinati all’alimentazione umana ai sensi dell’articolo 1 capoverso 1 lettera b dell’ordinanza
-sull’agricoltura biologica, esclusi i prodotti che contengono, nei loro
-ingredienti ottenuti secondi metodi di produzione biologica, prodotti di
+sull’agricoltura biologica, esclusi i prodotti che contengono, nei loro ingredienti ottenuti secondi metodi di produzione biologica, prodotti di
 conigli prodotti nell’UE.
 
 2.
 
 Provenienza: i prodotti di cui al numero 1 lettera a e gli ingredienti ottenuti
-secondo i metodi di produzione biologica dei prodotti di cui al numero 1
-lettera b devono essere prodotti nell’UE o essere importati nell’UE:
+secondo i metodi di produzione biologica dei prodotti di cui al numero 1 lettera b devono essere prodotti nell’UE o essere importati nell’UE:
 a. dalla Svizzera; o
 b. da un Paese terzo riconosciuto in virtù dell’articolo 11 capoverso 1 del
-Regolamento (CEE) n. 2092/9125, a condizione che il riconoscimento
+Regolamento (CEE) n. 2092/9126, a condizione che il riconoscimento
 valga per il pertinente prodotto; o
 c. da un Pese terzo, se un Paese membro dell’UE ha riconosciuto, in virtù
 dell’articolo 11 capoverso 6 del Regolamento (CEE) n. 2092/91, che in
@@ -1750,19 +1893,15 @@ del Regolamento (CEE) n. 2092/91.
 
 4.
 
-Data limite di ammissione: 31 dicembre 2003.
+Ente che emette il certificato di controllo: come cifra 3.
 
-Ottenibile presso l’Ufficio svizzero per l’espansione commerciale (USEC), Stampfenbachstrasse 85, 8006 Zurigo.
+5.
 
-27
-
-910.181
-
-Agricoltura
+Data limite di ammissione: 30 giugno 2008.
 
 Ungheria
 
-28
+26
 
 1.
 
@@ -1781,6 +1920,16 @@ provenire dall’Ungheria o essere stati importati in Ungheria:
 a. dalla Svizzera; oppure
 b. da uno dei Paesi riconosciuti secondo il presente allegato.
 
+Ottenibile presso l’Ufficio svizzero per l’espansione commerciale (USEC), Stampfenbachstrasse 85, 8006 Zurigo.
+
+29
+
+910.181
+
+30
+
+Agricoltura
+
 3.
 
 Ente di certificazione:
@@ -1794,13 +1943,13 @@ Data limite di ammissione: 30 giugno 2008.
 
 Agricoltura biologica – O del DFE
 
-Allegato 526
+Allegato 527
 (art. 4a cpv. 1)
 
 Esigenze specie-specifiche poste alla detenzione
 degli animali da reddito
 Devono essere soddisfatte le esigenze fissate nell’ordinanza URA del 7 dicembre
-199827.
+199828.
 
 1
 11
@@ -1825,6 +1974,9 @@ nell’allegato 1.
 Le corti e le aree con clima esterno devono essere sistemate e utilizzate in
 modo da non mettere in pericolo l’ambiente, segnatamente le acque superficiali e sotterranee.
 
+12
+
+Mammiferi
 1.
 
 La detenzione di vitelli, agnelli e capre in box individuali è vietata se detti
@@ -1839,36 +1991,33 @@ batterie «flat decks» o in gabbie apposite. Gli spazi riservati al movimento
 devono permettere le deiezioni per consentire agli animali di grufolare. Per
 grufolare possono essere usati diversi materiali.
 
-12
-
-Mammiferi
-
-13
-
-Pollame
 1.
-
-26
-27
 
 I ricoveri per il pollame devono soddisfare le seguenti condizioni minime:
 a. almeno un terzo della superficie di suolo (accessibile) deve essere
 solida, ossia non composta da assicelle o da graticciato, e dev’essere
 ricoperta di una sufficiente lettiera;
-b. le faraone devono disporre di almeno 20 cm di posatoi per animale;
+
+13
+
+27
+28
+
+Pollame
 
 Introdotto dal n. II dell’O del DFE del 23 ago. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2508).
 RS 910.132.5
 
-29
+31
 
 910.181
-
-Agricoltura
-
+b.
 c.
 
+d.
+
+le faraone devono disporre di almeno 20 cm di posatoi per animale;
 ciascun ricovero per pollame non deve contenere più di:
 4800 polli da ingrasso,
 3000 galline ovaiole,
@@ -1881,15 +2030,12 @@ la superficie totale utilizzabile dei ricoveri per il pollame allevato per la
 produzione di carne per ciascuna unità di produzione non deve superare
 i 1600 m2.
 
-d.
-
 2.
 
 La densità d’occupazione nel ricovero è di 5 animali per m2 di superficie di
 suolo permanentemente accessibile se si tratta di galline ovaiole e di 20 kg di
-peso vivo per m2 se si tratta di pollame da ingrasso tenuto in installazioni
-fisse. La densità d’occupazione massima per i tacchini di età compresa fra 1
-e 6 settimane è di 30 kg e, durante l’ingrasso, di 36,5 kg di peso vivo per m2.
+peso vivo per m2 se si tratta di pollame da ingrasso tenuto in installazioni fisse. La densità d’occupazione massima per i tacchini di età compresa fra 1 e 6
+settimane è di 30 kg e, durante l’ingrasso, di 36,5 kg di peso vivo per m2.
 
 3.
 
@@ -1899,8 +2045,7 @@ pollame da ingrasso; se necessario, la superficie sarà ripartita in più parcel
 
 4.
 
-Per ogni gruppo di 5 galline ovaiole deve essere disponibile un nido individuale o, in caso di nido collettivo, 100 cm2 di superficie di nido per ogni
-animale.
+Per ogni gruppo di 5 galline ovaiole deve essere disponibile un nido individuale o, in caso di nido collettivo, 100 cm2 di superficie di nido per ogni animale.
 
 5.
 
@@ -1929,7 +2074,9 @@ consentono.
 
 2
 
-30
+32
+
+Agricoltura
 
 Alimentazione
 1.
@@ -1939,17 +2086,16 @@ insilati.
 
 2.
 
-Durante il periodo dell’allattamento, i suinetti ricevono quotidianamente
-della terra per grufolare o altri prodotti equivalenti.
+Durante il periodo dell’allattamento, i suinetti ricevono quotidianamente della terra per grufolare o altri prodotti equivalenti.
+
+Agricoltura biologica – O del DFE
+
+910.181
 
 3.
 
 La parte di componenti di alimenti per animali prodotti in modo non biologico, calcolata sulla sostanza secca, può essere aumentata dal 20 al 35 per
 cento dell’intera razione dei suini, purché vengano utilizzati rifiuti di latteria.
-
-Agricoltura biologica – O del DFE
-
-910.181
 
 4.
 
@@ -1975,23 +2121,22 @@ categorie.
 
 Gli alimenti per animali, le materie prime per gli alimenti per animali, gli
 alimenti composti per animali, gli additivi per gli alimenti per animali, le
-sostanze ausiliarie per la lavorazione che servono alla fabbricazione degli
-alimenti per animali e certi prodotti usati nell’alimentazione animale non
+sostanze ausiliarie per la lavorazione che servono alla fabbricazione degli alimenti per animali e certi prodotti usati nell’alimentazione animale non
 devono essere stati prodotti con l’impiego di organismi geneticamente modificati o di prodotti da essi derivati né contenere siffatti prodotti.
 
-31
+33
 
 910.181
 
 Agricoltura
 
-Allegato 628
+Allegato 629
 (art. 4a cpv. 2)
 
 Esigenze poste alla corte e all’area con clima esterno
 1. Corte per animali della specie bovina (produzione di latte e di carne)
 Devono essere soddisfatte le esigenze fissate nell’allegato 2 punto 1 dell’ordinanza
-URA del 7 dicembre 199829.
+URA del 7 dicembre 199830.
 2. Corte per animali della specie equina, ovina e caprina
 Animali
 
@@ -2069,11 +2214,11 @@ Affinché gli animali che hanno permanentemente accesso ad una corte esposta al
 sole siano protetti dai colpi di sole, la parte normalmente scoperta può essere
 coperta, se necessario, con una rete parasole dal 1° marzo al 30 settembre.
 
-28
-
 29
 
-32
+30
+
+34
 
 Introdotto dal n. II dell’O del DFE del 23 ago. 2000 (RU 2000 2508). Nuovo testo giusta
 il n. II cpv. 1 dell’O del DFE del 25 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002
@@ -2091,18 +2236,18 @@ fessure o altre perforazioni analoghe non sottostà ad alcuna limitazione.
 Devono essere soddisfatte le esigenze fissate nell’allegato 2 punto 4 dell’ordinanza
 URA del 7 dicembre 1998.
 
-33
+35
 
 910.181
 
 Agricoltura
 
-Allegato 730
+Allegato 731
 (art. 4b)
 
 Esigenze poste «alle materie prime, ai componenti semplici
 e agli additivi»
-La base è rappresentata dall’OLAIA31.
+La base è rappresentata dall’OLAIA32.
 Tutti i termini non definiti precisamente sono utilizzati conformemente al libro dei
 prodotti destinati all’alimentazione degli animali.
 1
@@ -2119,7 +2264,7 @@ naturale
 111 Nessun prodotto a base di OGM
 
 Definizione secondo l’O del 1° marzo
-1995 sulle derrate alimentari (ODerr)32
+1995 sulle derrate alimentari (ODerr)33
 
 112 Nessun prodotto chimicamente
 modificato
@@ -2148,12 +2293,12 @@ adatta alla specie
 131 Nessun componente di origine
 animale
 
-30
-
 31
-32
 
-34
+32
+33
+
+36
 
 Vedi restrizioni al punto 34
 
@@ -2197,6 +2342,8 @@ Sostanze antimicrobiche per
 aumentare le prestazioni
 degli animali
 
+Vietate
+
 23
 
 I microrganismi (probiotici)
@@ -2220,8 +2367,7 @@ per l’insilamento (art. 25 OLAIA)
 31
 
 Tutti i prodotti che soddisfano le
-esigenze fissate nella presente ordinanza per le materie prime e gli
-alimenti semplici sono autorizzati
+esigenze fissate nella presente ordinanza per le materie prime e gli alimenti semplici sono autorizzati
 
 32
 
@@ -2234,9 +2380,7 @@ lattico, acido acetico, acido
 formico e acido priopionico sono
 autorizzati
 
-Vietate
-
-35
+37
 
 910.181
 
@@ -2244,11 +2388,11 @@ Agricoltura
 
 34
 
-Qualora condizioni meteorologiche generalmente difficili non
+Deve essere autorizzata dall’organo
+Qualora condizioni meteorolodi controllo
+giche generalmente difficili non
 consentano di ottenere una buona
-qualità di fermentazione, l’utilizzazione di acido formico, acido
-acetico, acido priopionico e acido
-lattico è autorizzata
+qualità di fermentazione, l’utilizzazione di acido formico, acido acetico, acido priopionico e acido lattico è autorizzata
 
 4
 
@@ -2260,9 +2404,6 @@ semplici per animali (OLAIA, all. 1, parti 1-4)
 OLAIA, allegato 1, parte 1:
 Alimenti semplici per animali
 e materie prime
-
-Deve essere autorizzata dall’organo
-di controllo
 
 411 Sezione 1:
 Grani di cereali, nonché loro
@@ -2322,7 +2463,7 @@ Legami azotati non proteici
 
 Vietati
 
-36
+38
 
 Nessun legame con materie prime e
 alimenti semplici non autorizzati
@@ -2400,17 +2541,17 @@ Autorizzate solo fonti naturali
 
 Autorizzate solo fonti naturali
 
-37
+39
 
 910.181
 
 Agricoltura
 
-Allegato 833
+Allegato 834
 (art. 4c)
 
-Prodotti per la pulizia e la disinfezione dei locali di stabulazione
-e degli impianti che servono alla detenzione degli animali
+Prodotti per la pulizia e la disinfezione dei locali di stabulazione e
+degli impianti che servono alla detenzione degli animali
 (p. es. attrezzature e utensili per le stalle)
 1.
 
@@ -2472,14 +2613,13 @@ formaldeide;
 
 carbonato di sodio.
 
-2.
+2. Sono autorizzati inoltre
 
-33
 34
+35
 
-38
+40
 
-Sono autorizzati inoltre
 –
 
 prodotti a base di iodio per la disinfezione dei capezzoli;
@@ -2487,19 +2627,19 @@ prodotti a base di iodio per la disinfezione dei capezzoli;
 –
 
 prodotti per la pulizia e la disinfezione di utensili per la mungitura figuranti
-nella lista pertinente della Stazione federale di ricerche lattiere34.
+nella lista pertinente della Stazione federale di ricerche lattiere35.
 
 Introdotto dal n. II dell’O del DFE del 23 ago. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2508).
-Ottenibile presso la Stazione federale di ricerche lattiere, Schwarzenburgstrasse 161,
-3003 Liebefeld-Berna.
+Ottenibile presso la Stazione federale di ricerche lattiere, Schwarzenburgstrasse 161, 3003
+Liebefeld-Berna.
 
 910.181
 
 Agricoltura biologica – O del DFE
 
-Allegato 935
-(art. 16c cpv. 1 e art. 16f cpv. 3)
+Allegato 936
+(art. 16b cpv. 1a e 16e)
 
 Parte A:
 Certificato di controllo per l’importazione di prodotti dell’agricoltura
@@ -2510,20 +2650,21 @@ Certificato di controllo per l’importazione di prodotti dell’agricoltura bio
 d’origine emittente (nome e indirizzo)
 
 2. Importazione giusta:
-ordinanza sull’agricoltura biologica,
-articolo 23 (elenco dei Paesi)
-ordinanza sull’agricoltura biologica,
-articolo 24 (autorizzazione particolare)
+ordinanza sull’agricoltura biologica, articolo 23 (Elenco dei Paesi37
+ordinanza sull’agricoltura biologica, articolo 24 (autorizzazione particolare)
 
-3. Numero di serie del certificato di controllo 4. Numero di riferimento dell’autorizzazione
+3. Numero di serie del certificato di controllo
+
+4. Numero di riferimento dell’autorizzazione
 particolare giusta l’articolo 24 dell’ordinanza
 sull’agricoltura biologica
+6. Ente o autorità di controllo (nome e
+indirizzo)
+
 5. Esportatore (nome e indirizzo)
 
-6. Ente di controllo o autorità di controllo
+7. Produttore o preparatore del prodotto
 (nome e indirizzo)
-
-7. Produttore o preparatore del prodotto (nome e indirizzo)
 
 8. Paese d’origine
 9. Paese di destinazione Svizzera
@@ -2533,13 +2674,13 @@ indirizzo)
 
 11. Importatore (nome e indirizzo)
 
-12. Contrassegni e cifre, numero di container, 13. Voce di tariffa
-numero e tipo, denominazione commerciale
-del prodotto
+12. Contrassegni e cifre, numero di container, numero e tipo, denominazione commerciale del prodotto
+
+13. Voce di tariffa
 
 14. Quantitativo
-dichiarato nelle unità
-appropriate (chilogrammi, litri, ecc.)
+dichiarato nell’unità
+appropriata (chilogrammi, litri, ecc.)
 
 15. Dichiarazione dell’ente o dell’autorità di cui alla casella 1
 Si certifica che i prodotti indicati nella casella 12 sono stati ottenuti conformemente alle
@@ -2547,13 +2688,17 @@ disposizioni dell’ordinanza sull’agricoltura biologica o del regolamento (CE
 Data:
 Nome e firma del responsabile
 Timbro dell’ente o dell’autorità emittente
+36
 
-35
+37
 
-Introdotto dal n. II cpv. 3 dell’O del DFE del 25 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4292).
+Introdotto dal n. II cpv. 3 dell’O del DFE del 25 nov. 2002 (RU 2002 4292). Nuovo testo
+giusta il n. II cpv. 2 dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+5357).
+Conformemente all’allegato 4 dell’ordinanza del DFE del 22 settembre 1997
+sull’agricoltura biologica (RS 910.181).
 
-39
+41
 
 910.181
 
@@ -2561,7 +2706,7 @@ Agricoltura
 
 16. Per importazioni giusta l’articolo 11 capoverso 6 del regolamento (CEE) n. 2092/91
 (autorizzazione particolare): dichiarazione della competente autorità CE (importazione nella
-CE giusta l’articolo 11 capoverso 6 del regolamento (CEE) n. 2092/91).
+CE giusta l’articolo 11 capoverso 6 del regolamento (CEE) n. 2092/91.
 Si certifica che per la commercializzazione in uno Stato membro della CE dei prodotti
 indicati nella casella 12 è stata rilasciata un’autorizzazione particolare giusta l’articolo 11
 capoverso 6 del regolamento (CEE) n. 2092/91.
@@ -2571,8 +2716,8 @@ Timbro dell’autorità o dell’ente di certificazione competente
 
 17. Controllo dell’invio da parte della competente autorità (veterinario di confine) o dell’ente
 di certificazione in Svizzera
-Registrazione dell’importazione (numero della dichiarazione doganale, data d’importazione e
-ufficio doganale di notifica):
+Registrazione dell’importazione (numero della dichiarazione doganale, data d’importazione
+e ufficio doganale di notifica):
 Data:
 Nome e firma del responsabile
 
@@ -2580,11 +2725,11 @@ Timbro
 
 18. Dichiarazione del primo destinatario
 Si certifica che il ricevimento delle merci è stato effettuato in conformità dell’allegato 1
-parte B numero 3 dell’ordinanza sull’agricoltura biologica.
-Nome della ditta
+parte B n. 3 dell’ordinanza sull’agricoltura biologica.
+Nome dell’impresa
 Nome e firma del responsabile
 
-40
+42
 
 Data
 
@@ -2594,25 +2739,27 @@ Agricoltura biologica – O del DFE
 
 Parte B: Estratto del certificato di controllo
 Confederazione Svizzera
-Estratto n. ... del certificato di controllo
-1. Ente di certificazione o autorità del Paese
-d’origine che ha rilasciato il certificato di
-controllo di base (nome e indirizzo)
+Estratto n. … del certificato di controllo
+1. Ente di certificazione o autorità che ha
+rilasciato il certificato di controllo di base
+(nome e indirizzo)
 
 2. Importazione giusta:
-ordinanza sull’agricoltura biologica,
-articolo 23 (elenco dei Paesi)
-ordinanza sull’agricoltura biologica,
-articolo 24 (autorizzazione particolare)
-3. Numero di serie del certificato di controllo 4. Numero di riferimento dell’autorizzazione
+ordinanza sull’agricoltura biologica, articolo 23 (Elenco dei Paesi38)
+ordinanza sull’agricoltura biologica, articolo 24 (autorizzazione particolare)
+
+3. Numero di serie del certificato di controllo
 di base
+
+4. Numero di riferimento dell’autorizzazione
 particolare giusta l’articolo 24 dell’ordinanza
 sull’agricoltura biologica
-5. Ditta che ha suddiviso in più lotti l’invio
-originale (nome e indirizzo)
 
-6. Ente di controllo o autorità di controllo
-(nome e indirizzo)
+5. Impresa che ha suddiviso in più lotti
+l’invio originale (nome e indirizzo)
+
+6. Ente o autorità di controllo (nome e
+indirizzo)
 
 7. Nome e indirizzo dell’importatore
 dell’invio originale
@@ -2624,36 +2771,63 @@ dell’invio originale
 dichiarato dell’invio
 originale
 
-10. Destinatario del lotto ottenuto dopo la suddisivisione (nome e indirizzo)
-11. Contrassegni e cifre, numero di container, 12. Voce di tariffa
-numero e tipo, denominazione commerciale
-del lotto
+10. Destinatario del lotto ottenuto dopo la suddivisione (nome e indirizzo)
+11. Contrassegni e cifre, numero di container, numero e tipo, denominazione commerciale del lotto
+
+12. Voce di tariffa
 
 13. Quantitativo
 dichiarato del lotto
-nelle unità appropriate
+nell’unità appropriata
 (chilogrammi, litri,
 ecc.)
 
-14. Dichiarazione dell’ente di certificazione o dell’autorità di cui alla casella 1
-Il presente estratto concerne il lotto descritto nella casella 11, ottenuto dalla suddivisione
-di un invio scortato da un certificato di controllo originale avente il numero di serie indicato
+14. Dichiarazione dell’ente di certificazione
+Il presente estratto concerne il lotto descritto nella casella 11, ottenuto dalla suddivisione di
+un invio scortato da un certificato di controllo originale avente il numero di serie indicato
 nella casella 3.
 Data:
 Nome e firma del responsabile
-Timbro dell’ente o dell’autorità competente
+Timbro dell’ente competente
 
-15. Dichiarazione del destinatario del lotto
-Si certifica che il ricevimento del lotto è stato effettuato in conformità dell’allegato 1 parte B
-numero 3 dell’ordinanza sull’agricoltura biologica.
-Nome della ditta
-Data:
-Nome e firma del responsabile
+38
 
-41
+Conformemente all’allegato 4 dell’ordinanza del DFE del 22 settembre 1997
+sull’agricoltura biologica (RS 910.181).
+
+43
 
 910.181
 
-42
+Agricoltura
+
+15. Dichiarazione del destinatario del lotto
+Si certifica che il ricevimento del lotto è stato effettuato in conformità dell’allegato 1 parte B
+n. 3 dell’ordinanza sull’agricoltura biologica.
+Nome dell’impresa
+Data:
+Nome e firma del responsabile
+
+44
+
+Agricoltura biologica – O del DFE
+
+910.181
+Allegato 1039
+(art. 16i)
+
+Elenco delle sementi disponibili in quantità sufficiente
+Nessuna registrazione per il momento
+
+39
+
+Introdotto dal n. II cpv. 3 dell'O del DFE del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU
+2003 5357).
+
+45
+
+910.181
+
+46
 
 Agricoltura
