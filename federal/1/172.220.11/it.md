@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 28 dicembre 2001)
+del 20 dicembre 2000 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20001 sul personale federale (LPers),
@@ -74,10 +74,10 @@ e del 21 nov. 2001 – RS 172.220.116).
 Personale federale
 
 2 A partire da questi obiettivi, i datori di lavoro definiscono le misure e gli strumenti
+
 concreti in modo da garantire una politica del personale sostenibile, trasparente e
 vincolante e promuovere la loro competitività e quella dei loro collaboratori sul
 mercato del lavoro.
-
 Art. 4
 
 Rendiconto
@@ -137,9 +137,12 @@ dal quale dipendono tecnicamente o alla Cancelleria federale.
 funzione della loro portata strategica e le correla agli sviluppi in materia economica
 e sociale, affinché il Consiglio federale possa attuare una politica lungimirante in
 materia di personale.
-6 Il Consiglio federale fornisce un rapporto all’Assemblea federale nell’ambito dell’accordo previsto dall’articolo 5 capoverso 1 LPers. Integra pure nel suo rapporto le
-indicazioni convenute con le commissioni parlamentari di vigilanza concernenti il
-personale del Tribunale federale e dei Servizi del Parlamento.
+6 Il
+
+Consiglio federale fornisce un rapporto all’Assemblea federale nell’ambito
+dell’accordo previsto dall’articolo 5 capoverso 1 LPers. Integra pure nel suo
+rapporto le indicazioni convenute con le commissioni parlamentari di vigilanza
+concernenti il personale del Tribunale federale e dei Servizi del Parlamento.
 
 2
 
@@ -164,10 +167,15 @@ minimi in materia sociale e di diritto del lavoro per il personale sottoposto al
 sono esclusi i quadri superiori. Il Consiglio dei PF disciplina gli standard minimi
 nelle sue disposizioni di esecuzione conformemente all’articolo 2 capoversi 2 e 3. Il
 rendiconto è disciplinato nell’articolo 4.
-4 Il rendiconto concernente i quadri superiori impiegati dalla Confederazione e dalle
+3bis La Posta e le FFS possono assumere secondo l’articolo 6 capoversi 5 e 6 LPers
 
+quadri fino al secondo livello gerarchico o persone chiamate a soddisfare requisiti
+speciali. La Posta e le FFS stabiliscono in un regolamento le condizioni di assunzione di tali impiegati tenendo conto della situazione sul mercato del lavoro e nell’Amministrazione federale. Le associazioni del personale devono essere consultate
+prima di emanare il regolamento.4
+4 Il rendiconto concernente i quadri superiori impiegati dalla Confederazione e dalle
 sue imprese secondo il CO è trasmesso per il tramite del DFF/DATEC al Consiglio
 federale all’attenzione della Delegazione delle finanze delle Camere federali.
+
 Art. 6
 
 Rapporti di lavoro di durata determinata
@@ -193,41 +201,43 @@ Art. 7
 Stipendio
 (art. 15 cpv. 2 LPers)
 
-1 Lo stipendio lordo di un impiegato a tempo pieno di 18 anni di età che non ha ter-
+1 Lo stipendio lordo di un impiegato a tempo pieno di 18 anni di età che non ha
 
-minato la formazione professionale ammonta almeno a 38 000 franchi all’anno.
+terminato la formazione professionale ammonta almeno a 38 000 franchi all’anno.
 2 I datori di lavoro possono ridurre questo ammontare come segue:
-
-3
 
 a.
 
+3
+4
+
 del 20 per cento al massimo per gli impiegati di meno di 18 anni;
 
-b.
-
-del 50 per cento al massimo per gli impiegati che seguono la loro formazione presso la Confederazione.
-
 RS 220
+Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240).
 
 3
 
 172.220.11
 
-Art. 8
+b.
 
 Personale federale
+
+del 50 per cento al massimo per gli impiegati che seguono la loro formazione presso la Confederazione.
+
+Art. 8
 
 Tempo di lavoro e vacanze
 (art. 17 LPers)
 
-1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 19714 sulla durata del
+1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 19715 sulla durata del
 
-lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 19645 sul lavoro nonché
-dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 20006.
+lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 19646 sul lavoro nonché
+dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 20007.
 2 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del
-CO7.
 
+CO8.
 Art. 9
 
 Congedo di maternità
@@ -282,10 +292,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-4
 5
 6
 7
+8
 
 4
 
