@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Internationales Freibord-Übereinkommen vom 5. April 1966 (mit Anlagen)"
 lang: "de"
-version: "2003-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20030925/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20030925-de-pdf-a.pdf"
+version: "2005-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20050311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20050311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 19682
 Schweizerische Annahme-Urkunde hinterlegt am 23. April 1968
 In Kraft getreten für die Schweiz am 23. Juli 19683
 
-(Stand am 13. Januar 2004)
+(Stand am 26. April 2005)
 
 Die Vertragsregierungen
 von dem Wunsche geleitet, zum Schutz des menschlichen Lebens und Eigentums
@@ -34,8 +34,7 @@ Allgemeine Verpflichtung im Rahmen des Übereinkommens
 
 (1) Die Vertragsregierungen verpflichten sich, diesem Übereinkommen und seinen
 Anlagen, die Bestandteil desselben sind, Wirksamkeit zu verleihen. Jede Bezugnahme auf das Übereinkommen gilt gleichzeitig als Bezugnahme auf die Anlagen.
-(2) Die Vertragsregierungen verpflichten sich, alle etwa erforderlichen Massnahmen
-zur Durchführung dieses Übereinkommens zu treffen.
+(2) Die Vertragsregierungen verpflichten sich, alle etwa erforderlichen Massnahmen zur Durchführung dieses Übereinkommens zu treffen.
 Art. 2
 
 Begriffsbestimmungen
@@ -73,8 +72,8 @@ Fischen, Walen, Seehunden, Walrossen oder anderen Lebewesen des Meeres verwendet
 dem Tag des Inkrafttretens dieses Übereinkommens für jede Vertragsregierung
 gelegt wird oder das sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand
 befindet.
-(7) Der Ausdruck «vorhandenes Schiff» bezeichnet ein Schiff, das kein neues Schiff
-ist.
+(7) Der Ausdruck «vorhandenes Schiff» bezeichnet ein Schiff, das kein neues
+Schiff ist.
 (8) Der Ausdruck «Länge» bezeichnet 96 v. H. der Gesamtlänge, gemessen in einer
 Wasserlinie in Höhe von 85 v. H. der geringsten Seitenhöhe über der Oberkante des
 Kiels, oder, wenn der folgende Wert grösser ist, die Länge von der Vorkante des
@@ -105,7 +104,8 @@ Schiffe, die in einem Hoheitsgebiet registriert sind, auf das dieses Übereinkom
 
 c)
 
-nicht registrierte Schiffe, welche die Flagge eines Staates führen, dessen Regierung Vertragsregierung ist.
+nicht registrierte Schiffe, welche die Flagge eines Staates führen, dessen
+Regierung Vertragsregierung ist.
 
 (2) Dieses Übereinkommen gilt für Schiffe, die in der Auslandfahrt eingesetzt sind.
 (3) Die in Anlage 1 enthaltenen Regeln gelten insbesondere für neue Schiffe.
@@ -175,11 +175,13 @@ der Staaten, in denen diese Häfen liegen, überzeugt sind, dass wegen der gerin
 Gefahr oder der besonderen Bedingungen des Reiseweges zwischen diesen Häfen
 die Anwendung des Übereinkommens auf Schiffe in diesem Verkehr unzumutbar
 oder undurchführbar wäre.
-(2) Die Verwaltung kann ein Schiff, das neuartige Merkmale aufweist, von Bestimmungen dieses Übereinkommens befreien, deren Anwendung Untersuchungen
-über die Entwicklung dieser Neuerungen und ihren Einbau auf Schiffen in der Auslandfahrt ernstlich behindern könnte. Diese Schiffe müssen jedoch den Sicherheitsvorschriften entsprechen, die nach Ansicht der betreffenden Verwaltung im Hinblick
-auf den vorgesehenen Dienst des Schiffes angemessen sind, die Gesamtsicherheit
-des Schiffes gewährleisten und für die Regierungen der Staaten, die das Schiff
-anlaufen soll, annehmbar sind.
+(2) Die Verwaltung kann ein Schiff, das neuartige Merkmale aufweist, von
+Bestimmungen dieses Übereinkommens befreien, deren Anwendung Untersuchungen über die Entwicklung dieser Neuerungen und ihren Einbau auf Schiffen in
+der Auslandfahrt ernstlich behindern könnte. Diese Schiffe müssen jedoch den
+Sicherheitsvorschriften entsprechen, die nach Ansicht der betreffenden Verwaltung
+im Hinblick auf den vorgesehenen Dienst des Schiffes angemessen sind, die
+Gesamtsicherheit des Schiffes gewährleisten und für die Regierungen der Staaten,
+die das Schiff anlaufen soll, annehmbar sind.
 
 3
 
@@ -242,7 +244,8 @@ Art. 11
 
 Zonen und Gebiete
 
-(1) Ein Schiff, für das dieses Übereinkommen gilt, muss den Vorschriften entsprechen, die in den in Anlage II aufgeführten Zonen und Gebieten auf das Schiff anwendbar sind.
+(1) Ein Schiff, für das dieses Übereinkommen gilt, muss den Vorschriften entsprechen, die in den in Anlage II aufgeführten Zonen und Gebieten auf das Schiff
+anwendbar sind.
 (2) Ein auf der Grenze zweier Zonen oder Gebiete liegender Hafen gilt als innerhalb
 der Zone oder des Gebiets gelegen, aus dem das Schiff kommt oder in das es fährt.
 Art. 12
@@ -264,24 +267,27 @@ Art. 13
 Besichtigung, Überprüfung und Anmarken
 
 Soweit es sich um die Anwendung dieses Übereinkommens und um etwaige Befreiungen davon handelt, erfolgen Besichtigung, Überprüfung und Anmarken von
-Schiffen durch Bedienstete der Verwaltung. Die Verwaltung kann jedoch die Besichtigung, die Überprüfung und das Anmarken entweder für diesen Zweck ernannten Besichtigern oder von ihr anerkannten Stellen übertragen. Die betreffende Verwaltung übernimmt in jedem Fall die volle Gewähr für die Vollständigkeit und
+Schiffen durch Bedienstete der Verwaltung. Die Verwaltung kann jedoch die
+Besichtigung, die Überprüfung und das Anmarken entweder für diesen Zweck
+ernannten Besichtigern oder von ihr anerkannten Stellen übertragen. Die betreffende
+Verwaltung übernimmt in jedem Fall die volle Gewähr für die Vollständigkeit und
 Gründlichkeit der Besichtigung, der Überprüfung und des Anmarkens.
-Art. 14
-
-Erstmalige und regelmässige Besichtigungen und Überprüfungen
-
-(1) Jedes Schiff unterliegt den nachstehend bezeichneten Besichtigungen und Überprüfungen:
 
 5
 
 0.747.305.411
+Art. 14
 
 Schifffahrt
 
+Erstmalige und regelmässige Besichtigungen und Überprüfungen
+
+(1) Jedes Schiff unterliegt den nachstehend bezeichneten Besichtigungen und Überprüfungen:
 a)
 
 einer Besichtigung vor der Indienststellung des Schiffes, die eine vollständige Überprüfung seiner Bauausführung und Ausrüstung umfasst, soweit das
-Schiff unter dieses Übereinkommen fällt. Diese Besichtigung hat die Gewähr dafür zu bieten, dass die allgemeine Anordnung, die Werkstoffe und
+Schiff unter dieses Übereinkommen fällt. Diese Besichtigung hat die
+Gewähr dafür zu bieten, dass die allgemeine Anordnung, die Werkstoffe und
 die Materialstärken in jeder Hinsicht den Vorschriften dieses Übereinkommens entsprechen;
 
 b)
@@ -295,11 +301,14 @@ c)
 einer regelmässigen, binnen drei Monaten vor oder nach jedem Jahrestag der
 Ausstellung des Zeugnisses durchzuführenden Überprüfung, welche die
 Gewähr dafür bietet, dass am Schiffskörper oder an den Aufbauten keine
-Änderungen vorgenommen worden sind, welche die Berechnungen zur Bestimmung der Lage der Lademarke beeinflussen könnten, und dass die Einrichtungen und Vorkehrungen für
+Änderungen vorgenommen worden sind, welche die Berechnungen zur
+Bestimmung der Lage der Lademarke beeinflussen könnten, und dass die
+Einrichtungen und Vorkehrungen für
 i) den Schutz der Öffnungen,
 ii) die Schutzgeländer,
 iii) die Wasserpforten und
-iv) die Zugänge zu den Besatzungsräumen in einwandfreiem Zustand erhalten werden.
+iv) die Zugänge zu den Besatzungsräumen in einwandfreiem Zustand
+erhalten werden.
 
 (2) Die in Absatz 1 Buchstabe c genannten regelmässigen Überprüfungen sind im
 Internationalen Freibord-Zeugnis (1966) oder im Internationalen Freibord-Ausnahmezeugnis, das einem nach Artikel 6, Absatz 2 befreiten Schiff ausgestellt wird,
@@ -319,7 +328,6 @@ einer Freibordmarke versehen worden ist, wird ein Internationales Freibord-Zeugn
 (1966) ausgestellt.
 (2) Jedem Schiff, dem nach Artikel 6, Absatz 2 oder 4 eine Befreiung gewährt
 worden ist, wird ein Internationales Freibord-Ausnahmezeugnis ausgestellt.
-(3) Diese Zeugnisse werden von der Verwaltung oder von einer von ihr ordnungsgemäss ermächtigten Person oder Stelle ausgestellt. In jedem Fall trägt die Verwaltung die volle Verantwortung für das Zeugnis.
 
 6
 
@@ -327,6 +335,7 @@ Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
 
+(3) Diese Zeugnisse werden von der Verwaltung oder von einer von ihr ordnungsgemäss ermächtigten Person oder Stelle ausgestellt. In jedem Fall trägt die Verwaltung die volle Verantwortung für das Zeugnis.
 (4) Ungeachtet jeder anderen Bestimmung dieses Übereinkommens bleibt ein
 internationales Freibord-Zeugnis, das beim Inkrafttreten dieses Übereinkommens
 gegenüber der Regierung des Staates, dessen Flagge das Schiff führt, Gültigkeit
@@ -339,7 +348,9 @@ Ausstellung eines Zeugnisses durch eine andere Regierung
 (1) Eine Vertragsregierung kann auf Ersuchen einer anderen Vertragsregierung die
 Besichtigung eines Schiffes veranlassen und diesem nach Massgabe dieses Übereinkommens ein Internationales Freibord-Zeugnis (1966) ausstellen oder ausstellen
 lassen, wenn sie sich davon überzeugt hat, dass den Vorschriften des Übereinkommens entsprochen ist.
-(2) Der das Ersuchen stellenden Regierung werden so bald wie möglich eine Abschrift des Zeugnisses, eine Abschrift des für die Berechnung des Freibords verwendeten Besichtigungsberichts sowie eine Abschrift der Berechnungen übermittelt.
+(2) Der das Ersuchen stellenden Regierung werden so bald wie möglich eine
+Abschrift des Zeugnisses, eine Abschrift des für die Berechnung des Freibords
+verwendeten Besichtigungsberichts sowie eine Abschrift der Berechnungen übermittelt.
 (3) Ein in dieser Weise ausgestelltes Zeugnis muss die Feststellung enthalten, dass
 es auf Ersuchen der Regierung des Staates ausgestellt wurde, dessen Flagge das
 Schiff jetzt oder künftig führt; es hat die gleiche Gültigkeit wie ein auf Grund des
@@ -365,21 +376,23 @@ festgesetzten Zeitabschnitt ausgestellt; er darf höchstens fünf Jahre betragen
 Tag der Ausstellung an gerechnet.
 (2) Kann dem Schiff nach der in Artikel 14 Absatz 1 Buchstabe b vorgesehenen
 regelmässigen Besichtigung vor Ablauf der Gültigkeit des ursprünglich ausgestellten
-Zeugnisses kein neues Zeugnis ausgestellt werden, so kann die Person oder Stelle,
-welche die Besichtigung vornimmt, die Geltungsdauer des ursprünglichen Zeugnisses um höchstens fünf Monate verlängern. Diese Verlängerung wird auf dem Zeugnis vermerkt; sie wird nur gewährt, wenn keine Änderungen in der Bauausführung,
 7
 
 0.747.305.411
 
 Schifffahrt
 
+Zeugnisses kein neues Zeugnis ausgestellt werden, so kann die Person oder Stelle,
+welche die Besichtigung vornimmt, die Geltungsdauer des ursprünglichen Zeugnisses um höchstens fünf Monate verlängern. Diese Verlängerung wird auf dem Zeugnis vermerkt; sie wird nur gewährt, wenn keine Änderungen in der Bauausführung,
 Ausrüstung, allgemeinen Anordnung, in den Werkstoffen oder den Materialstärken
 vorgenommen worden sind, die den Freibord des Schiffes beeinflussen.
-(3) Ein Internationales Freibord-Zeugnis (1966) wird von der Verwaltung für ungültig erklärt,
+(3) Ein Internationales Freibord-Zeugnis (1966) wird von der Verwaltung für
+ungültig erklärt,
 a)
 
 wenn am Schiffskörper oder an den Aufbauten wesentliche Änderungen
-vorgenommen wurden, welche die Festsetzung eines grösseren Freibords erfordern;
+vorgenommen wurden, welche die Festsetzung eines grösseren Freibords
+erfordern;
 
 b)
 
@@ -388,7 +401,8 @@ Vorkehrungen nicht in einwandfreiem Zustand erhalten werden;
 
 c)
 
-wenn das Zeugnis keinen Vermerk enthält, demzufolge das Schiff nach Artikel 14 Absatz 1, Buchstabe c überprüft worden ist;
+wenn das Zeugnis keinen Vermerk enthält, demzufolge das Schiff nach
+Artikel 14 Absatz 1, Buchstabe c überprüft worden ist;
 
 d)
 
@@ -422,18 +436,20 @@ Art. 21
 
 Kontrolle
 
-(1) Schiffe, die ein nach Artikel 16 oder 17 ausgestelltes Zeugnis besitzen, unterliegen in den Häfen der anderen Vertragsregierungen der Kontrolle durch ordnungsgemäss ermächtigte Bedienstete dieser Regierungen. Die Vertragsregierungen gewährleisten, dass diese Kontrolle, soweit zumutbar und durchführbar, der
-Bestätigung dient, dass sich ein gültiges Zeugnis nach Massgabe dieses Übereinkommens an Bord befindet. Befindet sich ein gültiges Internationales Freibord-Zeugnis (1966) an Bord, so beschränkt sich diese Kontrolle darauf, festzustellen,
-a)
-
+(1) Schiffe, die ein nach Artikel 16 oder 17 ausgestelltes Zeugnis besitzen, unterliegen in den Häfen der anderen Vertragsregierungen der Kontrolle durch ordnungsgemäss ermächtigte Bedienstete dieser Regierungen. Die Vertragsregierungen
+gewährleisten, dass diese Kontrolle, soweit zumutbar und durchführbar, der Bestätigung dient, dass sich ein gültiges Zeugnis nach Massgabe dieses Übereinkommens
+an Bord befindet. Befindet sich ein gültiges Internationales Freibord-Zeugnis (1966)
+an Bord, so beschränkt sich diese Kontrolle darauf, festzustellen,
 8
-
-dass das Schiff nicht über die in dem Zeugnis festgesetzten Grenzen hinaus
-beladen ist;
 
 Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
+
+a)
+
+dass das Schiff nicht über die in dem Zeugnis festgesetzten Grenzen hinaus
+beladen ist;
 
 b)
 
@@ -442,12 +458,14 @@ dass die Lage der Freibordmarke am Schiff dem Zeugnis entspricht und
 c)
 
 dass das Schiff hinsichtlich der in Artikel 19 Absatz 3 Buchstaben a und b
-genannten Faktoren nicht so wesentlich geändert wurde, dass es offenbar untauglich ist, ohne Gefahr für Menschenleben in See zu gehen.
+genannten Faktoren nicht so wesentlich geändert wurde, dass es offenbar
+untauglich ist, ohne Gefahr für Menschenleben in See zu gehen.
 
 Befindet sich ein gültiges Internationales Freibord-Ausnahmezeugnis an Bord, so
 beschränkt sich die Kontrolle darauf, festzustellen, dass alle in dem Zeugnis festgesetzten Bedingungen erfüllt sind.
 (2) Erfolgt diese Kontrolle nach Absatz 1, Buchstabe e, so wird sie nur zu dem
-Zweck durchgeführt, ein Auslaufen des Schiffes zu verhindern, bevor es ohne Gefahr für Fahrgäste oder Besatzung in See gehen kann.
+Zweck durchgeführt, ein Auslaufen des Schiffes zu verhindern, bevor es ohne
+Gefahr für Fahrgäste oder Besatzung in See gehen kann.
 (3) Gibt die auf Grund dieses Artikels erfolgende Kontrolle Anlass zum Einschreiten, so unterrichtet der die Kontrolle durchführende Bedienstete alsbald schriftlich
 den Konsul oder den diplomatischen Vertreter des Staates, dessen Flagge das Schiff
 führt, von dieser Entscheidung und von allen Umständen, die ein Einschreiten notwendig erscheinen liessen.
@@ -481,16 +499,15 @@ a)
 
 Schiffe, auf welche dieses Übereinkommen nicht angewendet wird;
 
-b)
-
-Schiffe, auf welche dieses Übereinkommen angewendet wird, soweit es sich
-um darin nicht ausdrücklich geregelte Angelegenheiten handelt.
-
 9
 
 0.747.305.411
+b)
 
 Schifffahrt
+
+Schiffe, auf welche dieses Übereinkommen angewendet wird, soweit es sich
+um darin nicht ausdrücklich geregelte Angelegenheiten handelt.
 
 (2) Soweit jedoch solche Verträge, Übereinkommen und Vereinbarungen zu den
 Vorschriften dieses Übereinkommens im Widerspruch stehen, sind die letzteren
@@ -545,9 +562,6 @@ indem sie ihm beitreten.
 
 (2) Die Annahme oder der Beitritt erfolgt durch Hinterlegung einer Annahme- oder
 Beitrittsurkunde bei der Organisation; diese teilt allen Regierungen, die das Übereinkommen unterzeichnet haben oder ihm beigetreten sind, jede neue Annahme und
-jeden neuen Beitritt sowie den Zeitpunkt der Hinterlegung der betreffenden Urkunde
-mit.
-
 4
 
 10
@@ -556,9 +570,11 @@ SR 0.193.501
 
 Internationales Freibord-Übereinkommen von 1966
 
-Art. 28
-
 0.747.305.411
+
+jeden neuen Beitritt sowie den Zeitpunkt der Hinterlegung der betreffenden Urkunde
+mit.
+Art. 28
 
 Inkrafttreten
 
@@ -604,23 +620,25 @@ Ein Änderungsvorschlag gilt als abgelehnt, wenn er nicht gemäss Buchstabe
 b binnen drei Jahren nach dem Zeitpunkt angenommen worden ist, zu dem
 ihn die Organisation erstmalig allen Vertragsregierungen mitgeteilt hat.
 
-(3) Änderung nach Prüfung durch die Organisation
-a)
-
-Auf Antrag einer Vertragsregierung wird jede von ihr vorgeschlagene Änderung dieses Übereinkommens von der Organisation geprüft. Nimmt der
-Schiffssicherheitsausschuss der Organisation die Änderung mit Zweidrittelsmehrheit der anwesenden und abstimmenden Mitglieder an, so wird die
 11
 
 0.747.305.411
 
 Schifffahrt
 
+(3) Änderung nach Prüfung durch die Organisation
+a)
+
+Auf Antrag einer Vertragsregierung wird jede von ihr vorgeschlagene Änderung dieses Übereinkommens von der Organisation geprüft. Nimmt der
+Schiffssicherheitsausschuss der Organisation die Änderung mit Zweidrittelsmehrheit der anwesenden und abstimmenden Mitglieder an, so wird die
 Änderung allen Mitgliedern der Organisation und allen Vertragsregierungen
 mindestens sechs Monate vor dem Zeitpunkt mitgeteilt, zu dem sie von der
 Versammlung der Organisation geprüft wird.
+
 b)
 
-Eine Änderung, welche die Versammlung mit Zweidrittelsmehrheit der anwesenden und abstimmenden Mitglieder annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
+Eine Änderung, welche die Versammlung mit Zweidrittelsmehrheit der
+anwesenden und abstimmenden Mitglieder annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
 
 c)
 
@@ -632,8 +650,10 @@ d)
 
 Bei der Annahme einer Änderung kann die Versammlung mit Zweidrittelsmehrheit der anwesenden und abstimmenden Mitglieder unter Einschluss
 von zwei Dritteln der im Schiffssicherheitsausschuss vertretenen und in der
-Versammlung anwesenden und abstimmenden Regierungen eine Feststellung vorschlagen, dass angesichts der dieser Änderung zukommenden Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c abgibt
-und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet. Diese Feststellung bedarf der vorherigen Annahme durch zwei Drittel der Vertragsregierungen dieses Übereinkommens.
+Versammlung anwesenden und abstimmenden Regierungen eine Feststellung vorschlagen, dass angesichts der dieser Änderung zukommenden
+Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c
+abgibt und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet. Diese
+Feststellung bedarf der vorherigen Annahme durch zwei Drittel der Vertragsregierungen dieses Übereinkommens.
 
 e)
 
@@ -652,7 +672,8 @@ ein.
 
 b)
 
-Jede Änderung, welche die Konferenz mit Zweidrittelsmehrheit der anwesenden und abstimmenden Vertragsregierungen annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
+Jede Änderung, welche die Konferenz mit Zweidrittelsmehrheit der anwesenden und abstimmenden Vertragsregierungen annimmt, wird von der
+Organisation allen Vertragsregierungen zur Annahme übermittelt.
 
 c)
 
@@ -664,14 +685,14 @@ d)
 
 Bei der Annahme einer Änderung kann eine nach Buchstabe a einberufene
 Konferenz mit Zweidrittelsmehrheit der anwesenden und abstimmenden
-Mitglieder feststellen, dass angesichts der dieser Änderung zukommenden
-Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c abgibt und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten
-annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet.
 
 Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
 
+Mitglieder feststellen, dass angesichts der dieser Änderung zukommenden
+Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c
+abgibt und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet.
 (5) Alle auf Grund dieses Artikels vorgenommenen Änderungen des Übereinkommens, welche die Bauart eines Schiffes betreffen, gelten nur für Schiffe, deren Kiel
 an oder nach dem Tag des Inkrafttretens der Änderung gelegt wird oder die sich zu
 dieser Zeit in einem entsprechenden Bauzustand befinden.
@@ -684,12 +705,13 @@ Art. 30
 
 Kündigung
 
-Jede Vertragsregierung kann dieses Übereinkommen nach Ablauf von fünf Jahren,
-nachdem es für sie in Kraft getreten ist, jederzeit kündigen.
+(1) Jede Vertragsregierung kann dieses Übereinkommen nach Ablauf von fünf
+Jahren, nachdem es für sie in Kraft getreten ist, jederzeit kündigen.
 (2) Die Kündigung erfolgt durch eine an die Organisation gerichtete schriftliche
 Notifikation; die Organisation teilt allen anderen Vertragsregierungen den Eingang
 jeder Notifikation sowie den Tag ihres Eingangs mit.
-(3) Die Kündigung wird ein Jahr nach dem Tag, an dem die Notifikation der Organisation zugegangen ist, oder nach Ablauf eines längeren, in der Notifikation bezeichneten Zeitabschnitts wirksam.
+(3) Die Kündigung wird ein Jahr nach dem Tag, an dem die Notifikation der Organisation zugegangen ist, oder nach Ablauf eines längeren, in der Notifikation
+bezeichneten Zeitabschnitts wirksam.
 Art. 31
 
 Aussetzung
@@ -704,7 +726,13 @@ die Aussetzung bewirkenden Regierung aus, wenn diese sich in ihren Häfen befind
 beenden; sie hat die Organisation hiervon alsbald zu unterrichten.
 (4) Die Organisation notifiziert allen Vertragsregierungen jede auf Grund dieses
 Artikels beschlossene Aussetzung und deren Beendigung.
+
+13
+
+0.747.305.411
 Art. 32
+
+Schifffahrt
 
 Hoheitsgebiete
 
@@ -713,18 +741,13 @@ sind, oder jede für die internationalen Beziehungen eines Hoheitsgebiets
 verantwortliche Vertragsregierung treten mit diesem Hoheitsgebiet so bald
 wie möglich in Konsultationen ein mit dem Ziel, dieses Übereinkommen auf
 das betreffende Hoheitsgebiet zu erstrecken; sie können jederzeit durch eine
-
-13
-
-0.747.305.411
-
-Schifffahrt
-
 an die Organisation gerichtete schriftliche Notifikation erklären, dass das
 Übereinkommen auf das betreffende Hoheitsgebiet erstreckt wird.
 b)
 
-Dieses Übereinkommen wird auf das in der Notifikation bezeichnete Hoheitsgebiet vom Tag des Eingangs dieser Notifikation oder von einem anderen darin angegebenen Tag an erstreckt.
+Dieses Übereinkommen wird auf das in der Notifikation bezeichnete
+Hoheitsgebiet vom Tag des Eingangs dieser Notifikation oder von einem
+anderen darin angegebenen Tag an erstreckt.
 
 (2) a) Die Vereinten Nationen oder eine Vertragsregierung, die eine Erklärung
 nach Absatz 1, Buchstabe a abgegeben haben, können jederzeit nach Ablauf
@@ -753,9 +776,7 @@ Sprachen
 
 Dieses Übereinkommen ist in einer Urschrift in englischer und französischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist. Amtliche Übersetzungen werden in russischer und spanischer Sprache angefertigt und mit der
 unterzeichneten Urschrift hinterlegt.
-Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-Geschehen zu London am 5. April 1966.
-(Es folgen die Unterschriften)
+
 5
 
 14
@@ -765,6 +786,17 @@ SR 0.120
 Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
+
+Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+Geschehen zu London am 5. April 1966.
+(Es folgen die Unterschriften)
+
+15
+
+0.747.305.411
+
+Schifffahrt
+
 Anlage I
 
 Regeln zur Bestimmung des Freibords
@@ -792,9 +824,9 @@ Freiborden Holzfreiborde nach den Regeln 41 bis 45 erteilt werden.
 (3) Schiffen, die entweder als einzigen oder als zusätzlichen Antrieb Segel führen
 können, sowie Schleppern werden Freiborde nach den Regeln 1 bis 40 erteilt. Die
 Verwaltung kann für diese Schiffe einen vergrösserten Freibord vorschreiben.
-(4) Holz- oder Kompositschiffen oder Schiffen, die aus anderen von der Verwaltung
-zugelassenen Werkstoffen hergestellt sind oder deren bauliche Merkmale die Anwendung dieser Anlage unzumutbar oder undurchführbar machen, werden von der
-Verwaltung bestimmte Freiborde erteilt.
+(4) Holz- oder Kompositschiffen oder Schiffen, die aus anderen von der Verwaltung zugelassenen Werkstoffen hergestellt sind oder deren bauliche Merkmale die
+Anwendung dieser Anlage unzumutbar oder undurchführbar machen, werden von
+der Verwaltung bestimmte Freiborde erteilt.
 (5) Die Regeln 10 bis 26 gelten für jedes Schiff, dem ein Mindestfreibord erteilt
 wird. Schiffen, denen ein grösserer als der Mindestfreibord erteilt worden ist, können unter der Voraussetzung, dass die Verwaltung den vorgesehenen Sicherheitszustand für ausreichend hält, Abweichungen von diesen Vorschriften eingeräumt
 werden.
@@ -805,14 +837,14 @@ Begriffsbestimmung der in den Anlagen verwendeten Ausdrücke
 (1) Länge. Die Länge (L) beträgt 96 v.H. der Gesamtlänge in einer Wasserlinie in
 Höhe von 85 v.H. der geringsten Seitenhöhe, von der Oberkante des Kiels gemessen,
 oder, wenn der folgende Wert grösser ist, die Länge von der Vorkante des Vorstevens bis zur Drehachse des Ruderschafts in dieser Wasserlinie. Bei Schiffen, die mit
-Kielfall entworfen sind, verläuft die Wasserlinie, in der diese Länge gemessen wird,
-parallel zur Konstruktionswasserlinie.
-15
+16
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
 
-Schifffahrt
-
+Kielfall entworfen sind, verläuft die Wasserlinie, in der diese Länge gemessen wird,
+parallel zur Konstruktionswasserlinie.
 (2) Lote. Das vordere und hintere Lot werden am vorderen und hinteren Ende der
 Länge (L) genommen. Das vordere Lot fällt mit der Vorkante des Vorstevens in der
 Wasserlinie, in der die Länge gemessen wird, zusammen.
@@ -859,41 +891,42 @@ S die Gesamtlänge der Aufbauten nach Absatz 10 Buchstabe d.
 b)
 
 Bei Schiffen mit abgerundetem Schergang, dessen Radius mehr als 4 v. H.
-der Breite (B) beträgt, oder mit einer Aussenhaut, deren oberer Teil eine ungewöhnliche Form aufweist, ist die Höhe für den Freibord (D) gleich derjenigen eines Schiffes, das einen Hauptspant mit senkrechten Seitenwänden
+der Breite (B) beträgt, oder mit einer Aussenhaut, deren oberer Teil eine
+ungewöhnliche Form aufweist, ist die Höhe für den Freibord (D) gleich derjenigen eines Schiffes, das einen Hauptspant mit senkrechten Seitenwänden
 und mit derselben Balkenbucht aufweist; dabei muss der Inhalt des Hauptspantquerschnitts dem des wirklich vorhandenen Hauptspantquerschnitts
 gleichen.
+
+17
+
+0.747.305.411
+
+Schifffahrt
 
 (7) Völligkeitsgrad. Der Völligkeitsgrad (Cb) wird bestimmt durch
 V
 Cb =
 ; hierbei ist
 L. B. d1
-16
-
-Internationales Freibord-Übereinkommen von 1966
-
-0.747.305.411
-
 V bei Schiffen mit einer Aussenhaut aus Metall die Verdrängung auf Spanten in
 Seewasser ausschliesslich Wellenhosen und bei Schiffen mit einer Aussenhaut aus
 anderen Werkstoffen die Verdrängung auf Aussenhaut, jeweils bei einem Konstruktionstiefgang von d1; hierbei ist d1 = 85 v. H. der geringsten Seitenhöhe.
 (8) Freibord. Der erteilte Freibord ist der mittschiffs senkrecht nach unten gemessene Abstand von der Oberkante des Decksstrichs bis zur Oberkante der entsprechenden Lademarke.
-(9) Freiborddeck. Das Freiborddeck ist in der Regel das oberste dem Wetter und der
-See ausgesetzte durchlaufende Deck, das für alle Öffnungen in seinem freiliegenden
-Teil feste Verschlussvorrichtungen aufweist und unterhalb dessen alle Öffnungen in
-den Schiffsseiten mit festen wasserdichten Verschlussvorrichtungen versehen sind.
-Bei Schiffen mit unterbrochenem Freiborddeck gelten die niedrigste Linie des freiliegenden Decks und ihre Verlängerung parallel zum oberen Teil des Decks als
-Freiborddeck. Auf Wunsch des Reeders kann vorbehaltlich der Genehmigung der
-Verwaltung ein tieferes Deck zum Freiborddeck bestimmt werden, sofern es sich um
-ein vollständiges und festes Deck handelt, das längsschiffs mindestens zwischen
-dem Maschinenraum und den Piekschotten sowie querschiffs durchläuft. Weist
-dieses tiefere Deck Stufen auf, so gelten die niedrigste Linie des Decks und die
-Verlängerung parallel zum oberen Teil des Decks als Freiborddeck. Wird ein tieferes
-Deck zum Freiborddeck bestimmt, so gilt der über dem Freiborddeck liegende Teil
-des Schiffskörpers in Bezug auf die Anwendung der Bedingungen für die Erteilung
-und Berechnung des Freibords als Aufbau. Von diesem Deck aus wird der Freibord
-berechnet.
+(9) Freiborddeck. Das Freiborddeck ist in der Regel das oberste dem Wetter und
+der See ausgesetzte durchlaufende Deck, das für alle Öffnungen in seinem freiliegenden Teil feste Verschlussvorrichtungen aufweist und unterhalb dessen alle Öffnungen in den Schiffsseiten mit festen wasserdichten Verschlussvorrichtungen
+versehen sind. Bei Schiffen mit unterbrochenem Freiborddeck gelten die niedrigste
+Linie des freiliegenden Decks und ihre Verlängerung parallel zum oberen Teil des
+Decks als Freiborddeck. Auf Wunsch des Reeders kann vorbehaltlich der Genehmigung der Verwaltung ein tieferes Deck zum Freiborddeck bestimmt werden, sofern
+es sich um ein vollständiges und festes Deck handelt, das längsschiffs mindestens
+zwischen dem Maschinenraum und den Piekschotten sowie querschiffs durchläuft.
+Weist dieses tiefere Deck Stufen auf, so gelten die niedrigste Linie des Decks und
+die Verlängerung parallel zum oberen Teil des Decks als Freiborddeck. Wird ein
+tieferes Deck zum Freiborddeck bestimmt, so gilt der über dem Freiborddeck liegende Teil des Schiffskörpers in Bezug auf die Anwendung der Bedingungen für die
+Erteilung und Berechnung des Freibords als Aufbau. Von diesem Deck aus wird der
+Freibord berechnet.
 (10) Aufbau.
+
+18
+
 a)
 
 Ein Aufbau ist ein gedecktes Bauwerk auf dem Freiborddeck, das von Bord
@@ -908,8 +941,9 @@ i) der Endschotten wirksamer Bauart hat,
 ii) dessen etwaige Zugangsöffnungen in diesen Schotten mit Türen versehen sind, die den Vorschriften der Regel 12 entsprechen.
 iii) dessen sonstige Öffnungen in den Seiten oder Enden des Aufbaus mit
 wirksamen wetterdichten Verschlussdichtungen versehen sind.
-Eine Brücke oder Poop gilt nicht als geschlossen, sofern nicht die Besatzung bei geschlossenen Schottöffnungen jederzeit auf anderem Wege
-Zugang zu den Maschinen- und sonstigen Arbeitsräumen innerhalb dieser Aufbauten hat.
+Eine Brücke oder Poop gilt nicht als geschlossen, sofern nicht die
+Besatzung bei geschlossenen Schottöffnungen jederzeit auf anderem
+Wege Zugang zu den Maschinen- und sonstigen Arbeitsräumen innerhalb dieser Aufbauten hat.
 
 c)
 
@@ -917,16 +951,14 @@ Die Höhe eines Aufbaus ist der an der Schiffsseite gemessene geringste
 senkrechte Abstand zwischen der Oberkante des Aufbaudecksbalkens und
 der Oberkante des Freiborddecksbalkens.
 
+Internationales Freibord-Übereinkommen von 1966
+
 d)
-
-Die Länge eines Aufbaus (S) ist die mittlere Länge des Teiles des Aufbaus,
-der innerhalb der Länge (L) liegt.
-
-17
 
 0.747.305.411
 
-Schifffahrt
+Die Länge eines Aufbaus (S) ist die mittlere Länge des Teiles des Aufbaus,
+der innerhalb der Länge (L) liegt.
 
 (11) Glattdeckschiff
 Ein Glattdeckschiff ist ein Schiff ohne Aufbauten auf dem Freiborddeck.
@@ -939,8 +971,8 @@ Decksstrich
 
 Der Decksstrich ist ein waagrechter Strich von 300 Millimeter (12 Zoll) Länge und
 25 Millimeter (1 Zoll) Breite. Er ist mittschiffs an jeder Seite des Schiffes anzumarken; seine Oberkante geht in der Regel durch den Schnittpunkt der nach aussen
-verlängerten Oberkante des Freiborddecks mit der Aussenkante der Aussenhaut (s.
-Figur 1); die Lage des Decksstrichs kann sich jedoch nach einem anderen festen
+verlängerten Oberkante des Freiborddecks mit der Aussenkante der Aussenhaut
+(s. Figur 1); die Lage des Decksstrichs kann sich jedoch nach einem anderen festen
 Punkt am Schiff richten, sofern der Freibord entsprechend berichtigt wird, Die Lage
 des Bezugspunktes und die Kennzeichnung des Freiborddecks sind in jedem Fall auf
 dem Internationalen Freibord-Zeugnis (1966) zu vermerken.
@@ -949,22 +981,18 @@ Regel 5
 Freibordmarke
 
 Die Freibordmarke besteht aus einem Ring von 300 Millimeter (12 Zoll) Aussendurchmesser und 25 Millimeter (1 Zoll) Breite; er wird durch einen waagrechten
-Strich von 450 Millimeter (18 Zoll) Länge und 25 Millimeter (1 Zoll) Breite geschnitten, dessen Oberkante durch den Mittelpunkt des Ringes geht. Der Mittelpunkt
-des Ringes liegt mittschiffs senkrecht unterhalb der Oberkante des Decksstrichs,
-wobei der Abstand dem erteilten Sommerfreibord entspricht (s. Figur 2).
+Strich von 450 Millimeter (18 Zoll) Länge und 25 Millimeter (1 Zoll) Breite
+geschnitten, dessen Oberkante durch den Mittelpunkt des Ringes geht. Der Mittelpunkt des Ringes liegt mittschiffs senkrecht unterhalb der Oberkante des Decksstrichs, wobei der Abstand dem erteilten Sommerfreibord entspricht (s. Figur 2).
 Regel 6
 
 In Verbindung mit der Freibordmarke verwendete Striche
 
 (1) Die Striche, die den nach diesen Regeln erteilten Freibord kennzeichnen, sind
 waagrechte Striche von 230 Millimeter (9 Zoll) Länge und 25 Millimeter (1 Zoll)
-Breite, die von einem 25 Millimeter (1 Zoll) breiten senkrechten Strich, der 540
-Millimeter (21 Zoll) vor dem Mittelpunkt des Ringes angebracht ist, im rechten
+Breite, die von einem 25 Millimeter (1 Zoll) breiten senkrechten Strich, der
+540 Millimeter (21 Zoll) vor dem Mittelpunkt des Ringes angebracht ist, im rechten
 Winkel und, sofern nicht ausdrücklich etwas anderes bestimmt ist, nach vorn abgesetzt sind (s. Figur 2).
 (2) Folgende Lademarken werden verwendet:
-
-18
-
 a)
 
 Die Sommerlademarke, die durch die Oberkante des Striches, der durch den
@@ -980,13 +1008,17 @@ c)
 die Winter-Nordatlantik-Lademarke, die durch die Oberkante eines Striches
 mit den Buchstaben WNA gekennzeichnet wird;
 
+19
+
+0.747.305.411
+
+20
+
+Schifffahrt
+
 d)
 
 die Tropenlademarke, die durch die Oberkante eines Striches mit dem Buchstaben T gekennzeichnet wird;
-
-Internationales Freibord-Übereinkommen von 1966
-
-0.747.305.411
 
 e)
 
@@ -1000,17 +1032,15 @@ f)
 die Tropen-Frischwasser-Lademarke, die durch die Oberkante eines Striches
 mit den Buchstaben TF, der von dem senkrechten Strich nach hinten verläuft, gekennzeichnet wird.
 
-19
-
-0.747.305.411
-
-20
-
-Schifffahrt
-
 Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
+
+21
+
+0.747.305.411
+
+Schifffahrt
 
 (3) Werden nach diesen Regeln Holzfreiborde erteilt, so werden diese zusätzlich zu
 den gewöhnlichen Lademarken angemarkt. Diese Marken sind waagrechte Striche
@@ -1067,12 +1097,13 @@ Buchstaben W gekennzeichnet.
 dem in Absatz l bezeichneten senkrechten Strich im rechten Winkel nach hinten
 abgesetzt werden.
 
-21
+22
 
-0.747.305.411
+Internationales Freibord-Übereinkommen von 1966
+
 Regel 7
 
-Schifffahrt
+0.747.305.411
 
 Kennzeichen der Stelle, welche die Freiborde erteilt
 
@@ -1116,13 +1147,12 @@ Endschotten der Aufbauten
 Schotten an freiliegenden Enden geschlossener Aufbauten müssen genügend stark
 gebaut sein und den Anforderungen der Verwaltung entsprechen.
 
-22
-
-Internationales Freibord-Übereinkommen von 1966
-
-Regel 12
+23
 
 0.747.305.411
+Regel 12
+
+Schifffahrt
 
 Türen
 
@@ -1172,11 +1202,11 @@ Schaltvorrichtungen wetterdicht gesichert werden, müssen kräftig gebaut sein u
 mindestens folgende Höhe über dem Deck aufweisen:
 im Bereich 1: 600 Millimeter (23½ Zoll), im Bereich 2: 450 Millimeter (17½ Zoll).
 
-23
+24
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
-
-Schifffahrt
 
 Lukendeckel
 
@@ -1217,15 +1247,14 @@ errechneten höchsten Beanspruchung und dem Faktor 5 darf nicht grösser als die
 Mindestbruchfestigkeit des Werkstoffs sein. Sie sind so zu konstruieren, dass die
 Durchbiegung nicht mehr als die freitragende Länge, multipliziert mit 0,0022, betragen kann. Die Dicke der Schiffbaustahlbeplattung auf der Oberseite der Deckel muss
 mindestens 1 v.H. des Abstands zwischen den Steifen, darf jedoch nicht weniger als
-
-24
-
-Internationales Freibord-Übereinkommen von 1966
+6 Millimeter (0,24 Zoll) betragen. Für Schiffe bis zu 100 Meter (328 Fuss) Länge
+gelten die Erfordernisse des Absatzes 5.
+25
 
 0.747.305.411
 
-6 Millimeter (0,24 Zoll) betragen. Für Schiffe bis zu 100 Meter (328 Fuss) Länge
-gelten die Erfordernisse des Absatzes 5.
+Schifffahrt
+
 (8) Aus anderen Werkstoffen als Schiffbaustahl hergestellte Deckel müssen in
 Festigkeit und Widerstandsfähigkeit denjenigen aus Schiffbaustahl entsprechen, wie
 es die Verwaltung vorschreibt.
@@ -1240,13 +1269,14 @@ Schalkklampen
 (10) Die Schalkklampen müssen der Steigung der Keile entsprechen. Sie müssen
 mindestens 65 Millimeter (2½ Zoll) breit sein, und ihr Abstand, von Mitte zu Mitte
 gemessen, darf höchstens 600 Millimeter (23½ Zoll) betragen; die Endklampen der
-Längs- oder Quersülle dürfen höchstens 150 Millimeter (6 Zoll) von den Lukenecken entfernt sein.
+Längs- oder Quersülle dürfen höchstens 150 Millimeter (6 Zoll) von den
+Lukenecken entfernt sein.
 Schalklatten und Keile
 
 (11) Schalklatten und Keile müssen von genügender Stärke und in gutem Zustand
 sein. Die Keile müssen aus Hartholz oder einem anderen gleichwertigen Werkstoff
 bestehen. Ihre Steigung darf nicht mehr als 1:6 betragen, und sie müssen an der
-Spitze mindestens 13 Millimeter (1/2 Zoll) dick sein.
+Spitze mindestens 13 Millimeter (½ Zoll) dick sein.
 Persenninge
 
 (12) Für jede Luke im Bereich 1 oder 2 sind mindestens zwei Lagen Persenning von
@@ -1259,13 +1289,7 @@ Sicherung der Lukendeckel
 gleichwertige Vorrichtungen vorgesehen sein, mit denen jeder Teil der Lukenabdeckung nach dem Anbringen der Persenninge und Schalklatten wirksam und unabhängig gesichert werden kann. Lukendeckel von mehr als 1,5 Meter (4,9 Fuss)
 Länge müssen mit mindestens zwei derartigen Sicherungsvorrichtungen versehen
 sein.
-
-25
-
-0.747.305.411
 Regel 16
-
-Schifffahrt
 
 Luken mit Verschluss durch wetterdichte Deckel aus Stahl oder
 einem anderen gleichwertigen Werkstoff, die mit Dichtungen und
@@ -1277,19 +1301,24 @@ Luksülle
 Deckeln aus Stahl oder einem anderen gleichwertigen Werkstoff geschlossen werden, muss die Süllhöhe über dem Deck den Vorschriften der Regel 15 Absatz 1
 entsprechen. Diese Sülle können weniger hoch sein oder ganz entfallen, wenn die
 Verwaltung überzeugt ist, dass trotzdem die Sicherheit des Schiffes unter allen
+26
+
+Internationales Freibord-Übereinkommen von 1966
+
+0.747.305.411
+
 Seeverhältnissen gewährleistet ist. Wo Sülle vorgesehen sind, müssen sie kräftig
 gebaut sein.
 Wetterdichte Deckel
 
-(2) Bei wetterdichten Deckeln aus Schiffbaustahl wird die Festigkeit mit angenommenen Belastungen von mindestens 1,75 metrischen Tonnen je Quadratmeter (358
-Pfund je Quadratfuss) für Luken im Bereich 1 und von mindestens 1,30 metrischen
-Tonnen je Quadratmeter (266 Pfund je Quadratfuss) für Luken im Bereich 2 berechnet; das Produkt aus der auf diese Weise berechneten höchsten Beanspruchung und
-dem Faktor 4,25 darf nicht grösser sein als die Mindestbruchfestigkeit des Werkstoffs. Sie sind so zu konstruieren, dass die Durchbiegung bei diesen Belastungen
-nicht mehr als die freitragende Länge, multipliziert mit 0,0028, betragen kann. Die
-Dicke der Schiffbaustahlbeplattung auf der Oberseite der Deckel muss mindestens 1
-v. H. des Abstands zwischen den Steifen, darf jedoch nicht weniger als 6 Millimeter
-(0,24 Zoll) betragen. Für Schiffe bis zu 100 Meter (328 Fuss) Länge gilt Regel 15
-Absatz 5.
+(2) Bei wetterdichten Deckeln aus Schiffbaustahl wird die Festigkeit mit angenommenen Belastungen von mindestens 1,75 metrischen Tonnen je Quadratmeter
+(358 Pfund je Quadratfuss) für Luken im Bereich 1 und von mindestens 1,30 metrischen Tonnen je Quadratmeter (266 Pfund je Quadratfuss) für Luken im Bereich 2
+berechnet; das Produkt aus der auf diese Weise berechneten höchsten Beanspruchung und dem Faktor 4,25 darf nicht grösser sein als die Mindestbruchfestigkeit
+des Werkstoffs. Sie sind so zu konstruieren, dass die Durchbiegung bei diesen Belastungen nicht mehr als die freitragende Länge, multipliziert mit 0,0028, betragen
+kann. Die Dicke der Schiffbaustahlbeplattung auf der Oberseite der Deckel muss
+mindestens 1 v. H. des Abstands zwischen den Steifen, darf jedoch nicht weniger als
+6 Millimeter (0,24 Zoll) betragen. Für Schiffe bis zu 100 Meter (328 Fuss) Länge
+gilt Regel 15 Absatz 5.
 (3) Aus anderen Werkstoffen als Schiffbaustahl hergestellte Deckel müssen in
 Festigkeit und Widerstandsfähigkeit denjenigen aus Schiffbaustahl entsprechen, wie
 es die Verwaltung vorschreibt.
@@ -1303,18 +1332,11 @@ Regel 17
 
 Maschinenraumöffnungen
 
-(1) Maschinenraumöffnungen im Bereich 1 oder 2 müssen durch hinreichend starke,
-sachgemäss versteifte stählerne Schächte abgeschlossen sein; sind die Schächte nicht
-durch andere Bauteile geschützt, so ist auf ihre Festigkeit besonders zu achten.
+(1) Maschinenraumöffnungen im Bereich 1 oder 2 müssen durch hinreichend starke, sachgemäss versteifte stählerne Schächte abgeschlossen sein; sind die Schächte
+nicht durch andere Bauteile geschützt, so ist auf ihre Festigkeit besonders zu achten.
 Zugangsöffnungen in diesen Schächten sind mit Türen gemäss Regel 12 Absatz 1 zu
 versehen, deren Süllhöhe im Bereich 1 mindestens 600 Millimeter (23½ Zoll) und
-im Bereich 2 mindestens 380 Millimeter (15 Zoll) über Deck betragen muss. Sonsti26
-
-Internationales Freibord-Übereinkommen von 1966
-
-0.747.305.411
-
-ge Öffnungen in diesen Schächten sind mit gleichwertigen Deckeln zu versehen, die
+im Bereich 2 mindestens 380 Millimeter (15 Zoll) über Deck betragen muss. Sonstige Öffnungen in diesen Schächten sind mit gleichwertigen Deckeln zu versehen, die
 am Ort dauerhaft und gut befestigt sind.
 (2) Die Sülle von Kesselschächten, Schornsteinen oder Maschinenraumlüftern auf
 freiliegenden Teilen des Freibord- oder Aufbaudecks müssen so hoch über Deck
@@ -1322,11 +1344,18 @@ reichen, wie es zumutbar und durchführbar ist. Kesselschachtöffnungen müssen 
 starken Deckeln aus Stahl oder einem anderen gleichwertigen Werkstoff versehen
 sein, die am Ort dauerhaft und gut befestigt sind und eine wetterdichte Sicherung
 ermöglichen.
+
+27
+
+0.747.305.411
 Regel 18
+
+Schifffahrt
 
 Sonstige Öffnungen in Freibord- und Aufbaudecks
 
-(1) Mannlöcher und süllose Luken im Bereich 1 oder 2 oder innerhalb nicht geschlossener Aufbauten müssen mit kräftigen Deckeln verschlossen werden, die
+(1) Mannlöcher und süllose Luken im Bereich 1 oder 2 oder innerhalb nicht
+geschlossener Aufbauten müssen mit kräftigen Deckeln verschlossen werden, die
 wasserdicht gemacht werden können. Sofern die Deckel nicht durch eng stehende
 Verschraubungen gesichert sind, müssen sie fest angebracht sein.
 (2) Öffnungen in Freiborddecks mit Ausnahme von Luken, Maschinenraumöffnungen, Mannlöchern und süllosen Luken müssen durch einen geschlossenen Aufbau
@@ -1357,26 +1386,26 @@ Verwaltung dies nicht ausdrücklich verlangt.
 (4) Ausser in den Fällen nach Absatz 3 müssen Lüfteröffnungen mit wirksamen
 wetterdichten Verschlüssen versehen sein. Auf Schiffen von höchstens 100 Meter
 (328 Fuss) Länge müssen die Verschlüsse fest angebracht sein; sind sie auf anderen
-
-27
-
-0.747.305.411
-
-Schifffahrt
-
 Schiffen nicht fest angebracht, so müssen sie in der Nähe der Lüfter, für die sie
 bestimmt sind, griffbereit gehaltert sein. Lüfter im Bereich 1 müssen Sülle von
 mindestens 900 Millimeter (35½ Zoll) Höhe über Deck haben; im Bereich 2 müssen
 die Sülle eine Höhe von mindestens 760 Millimeter (30 Zoll) über Deck haben.
 (5) Die Verwaltung kann verlangen, dass die Sülle in besonders ungeschützten
 Bereichen des Schiffes eine grössere Höhe haben.
+
+28
+
+Internationales Freibord-Übereinkommen von 1966
+
 Regel 20
+
+0.747.305.411
 
 Luftrohre
 
 Führen Luftrohre der Ballast- oder sonstigen Tanks über die Freibord- oder Aufbaudecks hinaus, so müssen die freiliegenden Teile der Rohre kräftig gebaut sein; die
-Höhe vom Deck bis zum Überlaufpunkt muss auf dem Freiborddeck mindestens 760
-Millimeter (30 Zoll) und auf dem Aufbaudeck mindestens 450 Millimeter (17½
+Höhe vom Deck bis zum Überlaufpunkt muss auf dem Freiborddeck mindestens
+760 Millimeter (30 Zoll) und auf dem Aufbaudeck mindestens 450 Millimeter (17½
 Zoll) betragen. Beeinträchtigt diese Höhe den Betrieb des Schiffes, so können geringere Höhen zugelassen werden, sofern die Verwaltung überzeugt ist, dass die Verschlussvorrichtungen und die sonstigen Umstände eine geringere Höhe rechtfertigen.
 Für die Luftrohröffnungen sind ausreichende, fest angebrachte Verschlüsse vorzusehen.
 Regel 21
@@ -1399,24 +1428,25 @@ versehen sein, die den Eintritt von Wasser in das Schiff verhindern. In der Rege
 muss jeder einzelne Ausguss mit einem selbsttätigen Rückschlagventil versehen
 sein, das von einer Stelle oberhalb des Freiborddecks aus sicher geschlossen werden
 kann. Ist jedoch der senkrechte Abstand von der Sommerladelinie bis zum inneren
-Ende der Ausgussleitung grösser als 0,01 L, so kann der Ausguss mit zwei selbsttätigen Rückschlagventilen ohne eine solche Schliessvorrichtung versehen sein, sofern
-das innere Ventil so liegt, dass es während des Betriebs zwecks Nachprüfung stets
-zugänglich ist; ist der senkrechte Abstand grösser als 0,02 L, so kann mit Genehmigung der Verwaltung ein einziges selbsttätiges Rückschlagventil ohne die besondere
-Schliessvorrichtung zugelassen werden. Die Vorrichtung zur Bedienung des Fern-
-
-28
-
-Internationales Freibord-Übereinkommen von 1966
-
-0.747.305.411
-
-antriebventils muss leicht zugänglich und mit einer Vorkehrung versehen sein, die
-anzeigt, ob es geöffnet oder geschlossen ist.
+Ende der Ausgussleitung grösser als 0,01 L, so kann der Ausguss mit zwei selbsttätigen Rückschlagventilen ohne eine solche Schliessvorrichtung versehen sein,
+sofern das innere Ventil so liegt, dass es während des Betriebs zwecks Nachprüfung
+stets zugänglich ist; ist der senkrechte Abstand grösser als 0,02 L, so kann mit
+Genehmigung der Verwaltung ein einziges selbsttätiges Rückschlagventil ohne die
+besondere Schliessvorrichtung zugelassen werden. Die Vorrichtung zur Bedienung
+des Fernantriebventils muss leicht zugänglich und mit einer Vorkehrung versehen
+sein, die anzeigt, ob es geöffnet oder geschlossen ist.
 (2) In bemannten Maschinenräumen können in Verbindung mit dem Betrieb der
 Maschine stehende See-Haupt- und Hilfseintritte und -ausgüsse an Ort und Stelle
 bedient werden. Die Bedienungsvorrichtungen müssen leicht zugänglich und mit
 Vorkehrungen versehen sein, die anzeigen, ob die Ventile geöffnet oder geschlossen
 sind.
+
+29
+
+0.747.305.411
+
+Schifffahrt
+
 (3) Speigatte und Ausgussleitungen, gleichviel, in welcher Höhe sie beginnen,
 müssen, wenn sie entweder mehr als 450 Millimeter (17½ Zoll) unterhalb des Freiborddecks oder weniger als 600 Millimeter (23½ Zoll) oberhalb der Sommerladelinie durch die Aussenhaut geführt werden, an dieser mit einem Rückschlagventil
 versehen sein. Dieses Ventil kann, wenn es nicht nach Absatz 1 erforderlich ist,
@@ -1450,30 +1480,30 @@ in den Absätzen 2 und 3 etwas anderes bestimmt ist, muss der Mindestquerschnitt
 (A) der Wasserpforten auf jeder Seite des Schiffes für jede Well auf dem Freiborddeck der durch die folgenden Formeln angegebene Wert sein, wenn der Sprung im
 Bereich der Well normal oder grösser als normal ist. Der Mindestquerschnitt der
 Wasserpforten für jede Well auf Aufbaudecks muss die Hälfte des durch die Formeln angegebenen Wertes betragen.
-
-29
-
-0.747.305.411
-
-Schifffahrt
-
 Beträgt die Länge des Schanzkleides (1) in der Well 20 Meter oder weniger, so gilt
 A = 0,7 + 0,035 l (Quadratmeter)
 Ist 1 grösser als 20 Meter. so gilt
 A = 0,07 l (Quadratmeter)
 1 braucht in keinem Fall grösser als 0,7 L eingesetzt zu werden.
-Beträgt die Durchschnittshöhe des Schanzkleides mehr als 1,2 Meter, so ist der erforderliche Querschnitt für je 0,1 Meter Höhenunterschied um 0,004 Quadratmeter je Meter Wellänge zu vergrössern. Beträgt die Durchschnittshöhe des Schanzkleides weniger
-als 0,9 Meter, so kann der erforderliche Querschnitt für je 0,1 Meter Höhenunterschied
-um 0,004 Quadratmeter je Meter Wellänge verringert werden.
+
+30
+
+Internationales Freibord-Übereinkommen von 1966
+
+0.747.305.411
+
+Beträgt die Durchschnittshöhe des Schanzkleides mehr als 1,2 Meter, so ist der erforderliche Querschnitt für je 0,1 Meter Höhenunterschied um 0,004 Quadratmeter je
+Meter Wellänge zu vergrössern. Beträgt die Durchschnittshöhe des Schanzkleides
+weniger als 0,9 Meter, so kann der erforderliche Querschnitt für je 0,1 Meter Höhenunterschied um 0,004 Quadratmeter je Meter Wellänge verringert werden.
 oder
 Beträgt die Länge des Schanzkleides (1) in der Well 66 Fuss oder weniger, so gilt
 A = 7,6 + 0,115 l (Quadratfuss)
 Ist 1 grösser als 66 Fuss, so gilt
 A = 0,23 l (Quadratfuss)
 1 braucht in keinem Fall grösser als 0,7 L eingesetzt zu werden.
-Beträgt die Durchschnittshöhe des Schanzkleides mehr als 3,9 Fuss, so ist der erforderliche Querschnitt für je 1 Fuss Höhenunterschied um 0,04 Quadratfuss je Fuss Wellänge zu vergrössern. Beträgt die Durchschnittshöhe des Schanzkleides weniger als 3
-Fuss, so kann der erforderliche Querschnitt für je 1 Fuss Höhenunterschied um 0,04
-Quadratfuss je Fuss Wellänge verringert werden.
+Beträgt die Durchschnittshöhe des Schanzkleides mehr als 3,9 Fuss, so ist der erforderliche Querschnitt für je 1 Fuss Höhenunterschied um 0,04 Quadratfuss je Fuss Wellänge zu vergrössern. Beträgt die Durchschnittshöhe des Schanzkleides weniger als
+3 Fuss, so kann der erforderliche Querschnitt für je 1 Fuss Höhenunterschied um
+0,04 Quadratfuss je Fuss Wellänge verringert werden.
 
 (2) Bei Schiffen ohne Sprung ist der berechnete Querschnitt um 50 v. H. zu vergrössern. Bei geringerem als Normalsprung ist der Hundertsatz durch Mitteln zu
 bestimmen.
@@ -1503,14 +1533,14 @@ niedrigsten Punkt der Sprungkurve am nächsten gelegenen Hälfte der Well anzuor
 etwa 230 Millimeter (9 Zoll) Abstand zu schätzen. Sind die Wasserpforten mit
 Klappen versehen, so muss genügend Spielraum vorhanden sein, damit sie nicht
 klemmen. Scharniere müssen mit Bolzen oder Lagern aus nichtrostendem Werkstoff
-30
+ausgestattet sein. Sind die Klappen mit Sicherungsvorrichtungen versehen, so müssen diese eine zugelassene Bauart haben.
 
-Internationales Freibord-Übereinkommen von 1966
+31
 
 0.747.305.411
-
-ausgestattet sein. Sind die Klappen mit Sicherungsvorrichtungen versehen, so müssen diese eine zugelassene Bauart haben.
 Regel 25
+
+Schifffahrt
 
 Schutz der Besatzung
 
@@ -1522,16 +1552,18 @@ Schutzgeländer muss mindestens 1 Meter (39½ Zoll) über Deck betragen. Wird
 durch diese Höhe der übliche Betrieb des Schiffes behindert, so kann eine geringere
 Höhe zugelassen werden, sofern die Verwaltung einen ausreichenden Schutz für
 gegeben hält.
-(3) Die Öffnung unterhalb des niedrigsten Relingdurchzuges darf nicht mehr als 230
-Millimeter (9 Zoll) betragen. Der Abstand zwischen den übrigen Durchzügen darf
-höchstens 380 Millimeter (15 Zoll) betragen. Bei Schiffen mit abgerundetem Schergang müssen die Relingsstützen auf dem flachen Deck angebracht sein.
+(3) Die Öffnung unterhalb des niedrigsten Relingdurchzuges darf nicht mehr als
+230 Millimeter (9 Zoll) betragen. Der Abstand zwischen den übrigen Durchzügen
+darf höchstens 380 Millimeter (15 Zoll) betragen. Bei Schiffen mit abgerundetem
+Schergang müssen die Relingsstützen auf dem flachen Deck angebracht sein.
 (4) Zum Schutz der Besatzung beim Verkehr von und zu ihren Unterkünften, zum
 Maschinenraum und zu allen sonstigen Stellen, die notwendigerweise zum Betrieb
 des Schiffes benutzt werden müssen, müssen ausreichende Vorkehrungen (in Form
 von Schutzgeländern, Strecktauen, Laufbrücken oder Verkehrsgängen unter Deck
 usw.) getroffen werden.
 (5) Auf einem Schiff beförderte Decksladungen sind so zu stauen, dass alle Öffnungen im Bereich der Ladung, die als Zugang zu den Besatzungsunterkünften, dem
-Maschinenraum und allen sonstigen zum Betrieb des Schiffes erforderlichen Arbeitsräumen dienen, ordnungsgemäss geschlossen und gegen das Eindringen von
+Maschinenraum und allen sonstigen zum Betrieb des Schiffes erforderlichen
+Arbeitsräumen dienen, ordnungsgemäss geschlossen und gegen das Eindringen von
 Wasser gesichert werden können. Ist auf oder unter Deck kein geeigneter Verkehrsgang vorhanden, so müssen auf der Decksladung wirksame Schutzvorkehrungen für
 die Besatzung in Form von Schutzgeländern oder Strecktauen getroffen werden.
 Regel 26
@@ -1549,14 +1581,14 @@ zulässig, sofern sie zu einem Raum oder Gang führt, der ebenso stark gebaut is
 der Schacht und der durch eine zweite wetterdichte Tür aus Stahl oder einem anderen gleichwertigen Werkstoff von der Treppe zum Maschinenraum abgetrennt ist.
 Laufbrücke und Zugang
 
-(2) Auf Schiffen vom Typ «A» müssen zwischen der Poop und der Mittschiffsbrücke oder vorhandenenfalls dem Deckshaus in Höhe des Aufbaudecks eine zweck31
+(2) Auf Schiffen vom Typ «A» müssen zwischen der Poop und der Mittschiffsbrücke oder vorhandenenfalls dem Deckshaus in Höhe des Aufbaudecks eine zweckmässig gebaute feste durchgehende Laufbrücke von genügender Festigkeit oder
+gleichwertige Zugänge, die als Laufbrücke dienen können, beispielsweise Verkehrsgänge unter Deck, vorgesehen sein.
+32
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
 
-Schifffahrt
-
-mässig gebaute feste durchgehende Laufbrücke von genügender Festigkeit oder
-gleichwertige Zugänge, die als Laufbrücke dienen können, beispielsweise Verkehrsgänge unter Deck, vorgesehen sein.
 Auf anderen Schiffen und auf Schiffen vom Typ «A» ohne Mittschiffsbrücke müssen entsprechend den Anforderungen der Verwaltung Vorkehrungen zum Schutz der
 Besatzung beim Verkehr zu allen für den Betrieb des Schiffes erforderlichen Stellen
 getroffen sein.
@@ -1588,9 +1620,6 @@ Schiffe vom Typ «A»
 durch wasserdichte, mit einer Dichtung versehene Deckel aus Stahl oder einem
 gleichwertigen Werkstoff verschlossen sind. Diese Schiffe haben zwangsläufig
 folgende eigentümliche Merkmale:
-
-32
-
 a)
 
 grosse Unverletzlichkeit des freiliegenden Decks und
@@ -1599,14 +1628,17 @@ b)
 
 einen hohen Sicherheitsgrad gegen Überflutung infolge der geringen Flutbarkeit der gefüllten Laderäume und der gewöhnlich vorgesehenen Unterteilung.
 
-Internationales Freibord-Übereinkommen von 1966
-
-0.747.305.411
-
 (3) Ein Schiff vom Typ «A» mit einer Länge von mehr als 150 Meter (492 Fuss),
 das so entworfen ist, dass es bei einer Beladung bis zur Sommerladelinie leere
 Abteilungen aufweist, muss so gebaut sein, dass es bei einer angenommenen Flutbarkeit von 0,95 der Überflutung einer dieser leeren Abteilungen standhält und in
 einer von der Verwaltung als ausreichend erachteten Gleichgewichtsschwimmlage
+
+33
+
+0.747.305.411
+
+Schifffahrt
+
 bleibt. Ist ein solches Schiff länger als 225 Meter (738 Fuss), so wird der Maschinenraum als flutbare Abteilung betrachtet, jedoch mit einer Flutbarkeit von 0,85.
 Als Richtlinie für die Verwaltung können folgende Grenzwerte als ausreichend
 betrachtet werden:
@@ -1662,14 +1694,15 @@ dass bei einem solchen Schiff, wenn es länger als 225 Meter (738 Fuss) ist,
 der Maschinenraum als flutbare Abteilung betrachtet wird, jedoch mit einer
 Flutbarkeit von 0,85.
 
-33
+Als Richtlinie für die Verwaltung bei der Anwendung der Buchstaben d und e können die in Absatz 3 Buchstaben a, b und c angegebenen Grenzwerte als ausreichend
+angesehen werden.
+
+34
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
 
-Schifffahrt
-
-Als Richtlinie für die Verwaltung bei der Anwendung der Buchstaben d und e können die in Absatz 3 Buchstaben a, b und c angegebenen Grenzwerte als ausreichend
-angesehen werden.
 Die entsprechenden Berechnungen können von folgenden Grundvoraussetzungen
 ausgehen:
 –
@@ -1689,7 +1722,8 @@ es ist kein Hauptquerschott beschädigt,
 
 die Höhe des Gewichts-Schwerpunkts über der Grundlinie wurde auf der
 Grundlage einer gleichmässigen Beladung der Laderäume zuzüglich 50 v. H.
-der vorgesehenen Zuladung an flüssigen Betriebsstoffen, Vorräten usw. berechnet.
+der vorgesehenen Zuladung an flüssigen Betriebsstoffen, Vorräten usw.
+berechnet.
 
 (8) Bei der Berechnung der Freiborde für Schiffe vom Typ «B», die den Erfordernissen des Absatzes 7 entsprechen, dürfen die Werte der Tabelle B der Regel 28 um
 höchstens 60 v. H. des Unterschiedes zwischen den Tabellenwerten der Gruppe B
@@ -1706,16 +1740,16 @@ denen es sich nicht um den Maschinenraum handelt. Ausserdem muss ein solches
 Schiff, wenn es länger als 225 Meter (738 Fuss) ist, bei Beladung bis zur Sommerladelinie in einer ausreichenden Gleichgewichtsschwimmlage bleiben, nachdem der
 Maschinenraum – für sich betrachtet – bei einer angenommenen Flutbarkeit von
 0,85 überflutet wurde.
-(10) Für Schiffe vom Typ «B» die im Bereich 1 Luken mit Lukendeckeln haben, die
-den Erfordernissen der Regel 15 mit Ausnahme des Absatzes 7 entsprechen, wird
-ein Freibord erteilt, der auf den Werten der Tabelle B der Regel 28, vermehrt um die
-Werte der folgenden Tabelle, beruht:
+(10) Für Schiffe vom Typ «B» die im Bereich 1 Luken mit Lukendeckeln haben,
+die den Erfordernissen der Regel 15 mit Ausnahme des Absatzes 7 entsprechen,
+wird ein Freibord erteilt, der auf den Werten der Tabelle B der Regel 28, vermehrt
+um die Werte der folgenden Tabelle, beruht:
 
-34
+35
 
 0.747.305.411
 
-Internationales Freibord-Übereinkommen von 1966
+Schifffahrt
 
 Freibordzuschlag zum Tabellenfreibord für Schiffe vom Typ «B»,
 deren Lukendeckel nicht der Regel 15, Absatz 7 oder der Regel 16 entsprechen
@@ -1934,11 +1968,11 @@ Die Freiborde für Schiffe mit Zwischenlängen werden durch gradliniges Mitteln 
 Der Freibord für Schiffe mit einer Länge von mehr als 200 Metern wird von den Verwaltungen
 festgesetzt.
 
-35
+36
 
 0.747.305.411
 
-Schifffahrt
+Internationales Freibord-Übereinkommen von 1966
 
 Freibordzuschlag zum Tabellenfreibord für Schiffe vom Typ «B»,
 deren Lukendeckel nicht der Regel 15, Absatz 7 oder der Regel 16 entsprechen
@@ -2043,13 +2077,12 @@ Schiffe vom «A»
 (1) Der Tabellenfreibord für Schiffe vom Typ «A» wird nach folgender Tabelle
 bestimmt:
 
-36
+37
 
 0.747.305.411
-
-Internationales Freibord-Übereinkommen von 1966
-
 Tabelle A
+
+Schifffahrt
 
 Freibordtabelle für Schiffe vom Typ «A»
 
@@ -2296,12 +2329,13 @@ Freibord(Millimeter)
 1684
 1702
 
-37
+38
 
 0.747.305.411
-Tabelle A
 
-Schifffahrt
+Internationales Freibord-Übereinkommen von 1966
+
+Tabelle A
 
 (Fortsetzung)
 
@@ -2560,13 +2594,12 @@ Freibord(Millimeter)
 3012
 3018
 
-38
+39
 
 0.747.305.411
-
-Internationales Freibord-Übereinkommen von 1966
-
 Tabelle A
+
+Schifffahrt
 
 (Fortsetzung)
 
@@ -2823,12 +2856,13 @@ Die Freiborde für Schiffe mit Zwischenlängen werden durch gradliniges Mitteln 
 Der Freibord für Schiffe mit einer Länge von mehr als 365 Metern wird von den Verwaltungen
 festgesetzt.
 
-39
+40
 
 0.747.305.411
-Tabelle A
 
-Schifffahrt
+Internationales Freibord-Übereinkommen von 1966
+
+Tabelle A
 
 Freibordtabelle für Schiffe vom Typ «A»
 
@@ -3051,13 +3085,12 @@ Freibord(Zoll)
 131,0
 131,4
 
-40
+41
 
 0.747.305.411
-
-Internationales Freibord-Übereinkommen von 1966
-
 Tabelle A
+
+Schifffahrt
 
 (Fortsetzung)
 
@@ -3239,12 +3272,13 @@ Freibord(Millimeter)
 721
 738
 
-41
+42
 
 0.747.305.411
-Tabelle B
 
-Schifffahrt
+Internationales Freibord-Übereinkommen von 1966
+
+Tabelle B
 
 (Fortsetzung)
 
@@ -3503,13 +3537,12 @@ Freibord(Millimeter)
 3044
 3062
 
-42
+43
 
 0.747.305.411
-
-Internationales Freibord-Übereinkommen von 1966
-
 Tabelle B
+
+Schifffahrt
 
 (Fortsetzung)
 
@@ -3768,15 +3801,15 @@ Freibord(Millimeter)
 4676
 4686
 
-Tabelle B
-
-(Fortsetzung)
-
-43
+44
 
 0.747.305.411
 
-Schifffahrt
+Internationales Freibord-Übereinkommen von 1966
+
+Tabelle B
+
+(Fortsetzung)
 
 Schiffslänge
 (Meter)
@@ -3972,13 +4005,12 @@ Freibord(Zoll)
 19,8
 21,3
 
-44
+45
 
 0.747.305.411
-
-Internationales Freibord-Übereinkommen von 1966
-
 Tabelle B
+
+Schifffahrt
 
 (Fortsetzung)
 
@@ -4209,12 +4241,13 @@ Die Freiborde für Schiffe mit Zwischenlängen werden durch gradliniges Mitteln 
 Der Freibord für Schiffe mit einer Länge von mehr als 365 Metern wird von den Verwaltungen
 festgesetzt.
 
-45
+46
 
-0.747.305.411
+Internationales Freibord-Übereinkommen von 1966
+
 Regel 29
 
-Schifffahrt
+0.747.305.411
 
 Berichtigung des Freibords bei Schiffen mit einer Länge von weniger als 100 Metern (328 Fuss)
 
@@ -4247,12 +4280,16 @@ gegebenenfalls gemäss Regel 27, Absätze 8 und 10 sowie Regel 29 geänderte Tab
 multipliziert.
 lenfreibord mit dem Faktor b
 1,36
+Regel 31
 
 Berichtigung für Seitenhöhe
+
+(1) Ist D grösser als
+
 L
 , so wird der Freibord
-(1) Ist D grösser als
 15
+
 
 L
 L
@@ -4265,8 +4302,6 @@ um  D −  R Millimeter vergrössert; hierbei ist R =
 
 
 weniger als 120 Metern und = 250 bei einer Länge von 120 Meter und darüber;
-Regel 31
-
 oder
 
 L
@@ -4278,22 +4313,22 @@ um  D −  R Zoll vergrössert; hierbei ist R =
 
 als 393,6 Fuss und = 3 bei einer Länge von 393,6 Fuss und darüber.
 L
-(2) Ist D kleiner als
 , so wird kein Abzug gemacht, ausgenommen bei Schiffen
+(2) Ist D kleiner als
 15
 mit geschlossenem Aufbau über mindestens 0,6 L mittschiffs, bei Schiffen mit
 durchlaufendem Trunk oder bei Schiffen mit einer Verbindung aus freistehenden
 geschlossenen Aufbauten und Trunks, die sich über die gesamte Länge des Schiffes
 erstrecken; in diesem Fall wird der Freibord in dem in Absatz 1 vorgesehenen Verhältnis vermindert.
-(3) Ist die Höhe des Aufbaus oder Trunks geringer als die Normalhöhe, so erfolgt
-der Abzug im Verhältnis der vorhandenen Höhe zur Normalhöhe nach Regel 33.
 
-46
+47
 
 0.747.305.411
 
-Internationales Freibord-Übereinkommen von 1966
+Schifffahrt
 
+(3) Ist die Höhe des Aufbaus oder Trunks geringer als die Normalhöhe, so erfolgt
+der Abzug im Verhältnis der vorhandenen Höhe zur Normalhöhe nach Regel 33.
 Regel 32
 
 Berichtigung für die Lage des Decksstrichs
@@ -4350,7 +4385,8 @@ Regel 34
 
 Länge der Aufbauten
 
-(1) Sofern nicht in Absatz 2 etwas anderes bestimmt wird, ist die Länge eines Aufbaus (S) die mittlere Länge der Teile des Aufbaus, die innerhalb der Länge (L)
+(1) Sofern nicht in Absatz 2 etwas anderes bestimmt wird, ist die Länge eines
+Aufbaus (S) die mittlere Länge der Teile des Aufbaus, die innerhalb der Länge (L)
 liegen.
 (2) Erstreckt sich das Endschott eines geschlossenen Aufbaus in einer regelmässigen konvexen Kurve über seinen Schnittpunkt mit den Seitenwänden des Aufbaus
 hinaus, so kann die Länge des Aufbaus vergrössert werden, als handle es sich um ein
@@ -4363,17 +4399,19 @@ Wirksame Länge der Aufbauten
 
 (1) Sofern nicht in Absatz 2 etwas anderes bestimmt wird, die wirksame Länge (E)
 eines geschlossenen Aufbaus von Normalhöhe seine Länge.
+
+48
+
+Internationales Freibord-Übereinkommen von 1966
+
+0.747.305.411
+
 (2) In allen Fällen, in denen ein geschlossener Aufbau von Normalhöhe von der
 Bordwand des Schiffes eingerückt ist, wie es nach Regel 3, Absatz 10 zulässig ist,
 ist die wirksame Länge die im Verhältnis b: Bs geänderte Länge; hierbei ist
 b
 
 = Breite des Aufbaus in der Mitte seiner Länge,
-47
-
-0.747.305.411
-
-Schifffahrt
 
 Bs = Breite des Schiffes in der Mitte der Länge des Aufbaus.
 Ist ein Aufbau nur über einen Teil seiner Länge eingerückt, so wird diese Änderung
@@ -4382,9 +4420,10 @@ nur auf den eingerückten Teil angewendet.
 als wirksame Länge die im Verhältnis der vorhandenen Höhe zur Normalhöhe
 verminderte Länge. Ist die Höhe grösser als die Normalhöhe, so wird die wirksame
 Länge des Aufbaus nicht vergrössert.
-(4) Als wirksame Länge eines erhöhten Quarterdecks gilt, wenn es mit einem undurchbrochenen Frontschott versehen ist, seine Länge bis zu einem Höchstwert von
-0,6 L. Ist das Schott durchbrochen, so wird das erhöhte Quarterdeck als Poop von
-geringerer als Normalhöhe behandelt.
+(4) Als wirksame Länge eines erhöhten Quarterdecks gilt, wenn es mit einem
+undurchbrochenen Frontschott versehen ist, seine Länge bis zu einem Höchstwert
+von 0,6 L. Ist das Schott durchbrochen, so wird das erhöhte Quarterdeck als Poop
+von geringerer als Normalhöhe behandelt.
 (5) Aufbauten, die nicht geschlossen sind, haben keine wirksame Länge.
 Regel 36
 
@@ -4399,8 +4438,10 @@ wenn der Trunk mindestens so stark ist wie ein Aufbau;
 b)
 
 wenn die Luken auf dem Trunkdeck liegen, die Luksülle und Deckel den
-Regeln 13 bis 16 entsprechen und die Breite des Trunkdeckstringers eine geeignete Laufbrücke bildet und eine genügende Querfestigkeit ergibt. Jedoch
-sind kleine Zugangsöffnungen mit wasserdichten Deckeln auf dem Freiborddeck zulässig;
+Regeln 13 bis 16 entsprechen und die Breite des Trunkdeckstringers eine
+geeignete Laufbrücke bildet und eine genügende Querfestigkeit ergibt.
+Jedoch sind kleine Zugangsöffnungen mit wasserdichten Deckeln auf dem
+Freiborddeck zulässig;
 
 c)
 
@@ -4421,7 +4462,8 @@ wenn freiliegende Teile des Freiborddecks im Bereich des Trunks mindestens für 
 f)
 
 wenn die Maschinenschächte durch den Trunk, durch einen Aufbau von
-mindestens normaler Höhe oder durch ein ebenso starkes Deckshaus geschützt sind;
+mindestens normaler Höhe oder durch ein ebenso starkes Deckshaus
+geschützt sind;
 
 g)
 
@@ -4432,17 +4474,16 @@ h)
 wenn bei Schiffen ohne Aufbauten die Länge des Trunks mindestens 0,6 L
 beträgt.
 
+49
+
+0.747.305.411
+
+Schifffahrt
+
 (2) Die wirksame Länge eines wirksamen Trunks ist seine im Verhältnis seiner
 mittleren Breite zu B verminderte Gesamtlänge.
 (3) Die Normalhöhe eines Trunks ist die Normalhöhe eines Aufbaus, der kein
 erhöhtes Quarterdeck ist.
-
-48
-
-Internationales Freibord-Übereinkommen von 1966
-
-0.747.305.411
-
 (4) Ist die Höhe eines Trunks kleiner als die Normalhöhe, so wird seine wirksame
 Länge im Verhältnis der vorhandenen zur normalen Höhe vermindert. Ist die Höhe
 der Luksülle auf dem Trunkdeck geringer als die nach Regel 15 Absatz 1 erforderliche Höhe, so wird ein Abzug von der vorhandenen Trunkhöhe vorgenommen, der
@@ -4453,10 +4494,9 @@ Abzug für Aufbauten und Trunks
 
 (1) Ist die wirksame Länge der Aufbauten und Trunks 1,0 L, so beträgt der Abzug
 vom Freibord bei einer Schiffslänge von 24 Meter 350 Millimeter, bei einer Länge
-von 85 Meter 860 Millimeter und bei einer Länge von 122 Meter und darüber 1070
-Millimeter (bei einer Schiffslänge von 79 Fuss 14 Zoll, bei einer Länge von 279
-Fuss 34 Zoll und bei einer Länge von 400 Fuss und darüber 42 Zoll); die Abzüge bei
-Zwischenlängen werden durch gradliniges Mitteln bestimmt.
+von 85 Meter 860 Millimeter und bei einer Länge von 122 Meter und darüber
+1070 Millimeter (bei einer Schiffslänge von 79 Fuss 14 Zoll, bei einer Länge von
+279 Fuss 34 Zoll und bei einer Länge von 400 Fuss und darüber 42 Zoll); die Abzüge bei Zwischenlängen werden durch gradliniges Mitteln bestimmt.
 (2) Beträgt die wirksame Gesamtlänge der Aufbauten und Trunks weniger als 1,0 L,
 so ergibt sich der für den Abzug gültige Hundertsatz aus einer der folgenden Tabellen:
 Abzug in Hundertsteln bei Schiffen vom Typ «A»
@@ -4472,29 +4512,26 @@ Die Hundertsätze für Zwischenlängen von Aufbauten werden durch gradliniges Mi
 Abzug in Hundertsteln bei Schiffen vom Typ «A»
 Zeile
 
-Wirksame Gesamtlänge der Aufbauten und Trunks
-
-Schiffe mit Back und
-ohne freistehende
-Brücke
-
 I
+Schiffe mit Back und
+ohne freistehende Brücke
+Schiffe mit Back und
+freistehender Brücke
+
+Wirksame Gesamtlänge der Aufbauten und Trunks
 
 (Werte s. Original)
 
-Schiffe mit Back und
-freistehender
-Brücke
-
 II
 
-Die Hundertsätze für Zwischenlängen von Aufbauten werden durch gradliniges Mitteln bestimmt.
+Die Hundertsätze für Zwischenlängen von Aufbauten werden durch gradliniges Mitteln
+bestimmt.
 
-49
+50
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
-
-Schifffahrt
 
 (3) Für Schiffe vom Typ «B» gilt folgendes:
 a)
@@ -4531,24 +4568,24 @@ Sprung des Freiborddecks gemessen.
 und in einer Stufe oder einem Knick verläuft, wird der Sprung auf die entsprechende
 Seitenhöhe mittschiffs bezogen.
 (5) Bei Schiffen mit normal hohem Aufbau über die ganze Länge des Freiborddecks
-wird der Sprung des Aufbaudecks gemessen. Ist die Höhe grösser als die Normalhöhe, so wird der geringste Unterschied (Z) zwischen der vorhandenen und der Normalhöhe zu jeder Endordinate hinzugefügt. Ebenso werden die Zwischenordinaten
-im Abstand von 1/6 L und 1/3 L von jedem Lot um 0,444 Z bzw. 0,111 Z erhöht.
+wird der Sprung des Aufbaudecks gemessen. Ist die Höhe grösser als die Normalhöhe, so wird der geringste Unterschied (Z) zwischen der vorhandenen und der
+Normalhöhe zu jeder Endordinate hinzugefügt. Ebenso werden die Zwischenordinaten im Abstand von 1/6 L und 1/3 L von jedem Lot um 0,444 Z bzw. 0,111 Z erhöht.
 (6) Hat das Deck eines geschlossenen Aufbaus mindestens denselben Sprung wie
 das freiliegende Freiborddeck, so wird der Sprung des gedeckten Teils des Freiborddecks nicht berücksichtigt.
 (7) Ist eine geschlossene Poop oder Back von Normalhöhe mit grösserem Sprung
 als dem des Freiborddecks oder mit grösserer als der normalen Höhe vorhanden, so
 wird der Sprung des Freiborddecks gemäss Absatz 12 vergrössert.
+
+51
+
+0.747.305.411
+
+Schifffahrt
+
 Normale Sprungkurve
 
 (8) Die Ordinaten für die normale Sprungkurve sind aus der folgenden Tabelle zu
 entnehmen:
-
-50
-
-Internationales Freibord-Übereinkommen von 1966
-
-0.747.305.411
-
 Normale Sprungkurve
 
 (L in Meter)
@@ -4558,20 +4595,16 @@ Hintere
 Hälfte
 
 Hinteres Lot
-1/ L vom Hinteren Lot
-6
-1/ L vom Hinteren Lot
-3
+1/6 L vom Hinteren Lot
+1/3 L vom Hinteren Lot
 Mittschiffs
 
 Vordere
 Hälfte
 
 Mittschiffs
-1/ L vom Vorderen Lot
-3
-1/ L vom Vorderen Lot
-6
+1/3 L vom Vorderen Lot
+1/6 L vom Vorderen Lot
 Vorderes Lot
 
 Ordinate (in Millimeter)
@@ -4589,20 +4622,16 @@ Hintere
 Hälfte
 
 Hinteres Lot
-1/ L vom Hinteren Lot
-6
-1/ L vom Hinteren Lot
-3
+1/6 L vom Hinteren Lot
+1/3 L vom Hinteren Lot
 Mittschiffs
 
 Vordere
 Hälfte
 
 Mittschiffs
-1/ L vom Vorderen Lot
-3
-1/ L vom Vorderen Lot
-6
+1/3 L vom Vorderen Lot
+1/6 L vom Vorderen Lot
 Vorderes Lot
 
 Ordinate (in Zoll)
@@ -4621,16 +4650,18 @@ geteilt durch 8 ergibt das Mass für den Unter- oder Überschuss an Sprung in de
 vorderen oder hinteren Hälfte. Das arithmetische Mittel dieser Werte ergibt das
 Mass für den grösseren oder kleineren Sprung.
 (10) Verläuft die hintere Hälfte der Sprungkurve höher und die vordere Hälfte tiefer
-als normal, so wird für den Teil mit grösserem Sprung keine Vergünstigung gewährt; es wird lediglich der kleinere Sprung berücksichtigt.
-(11) Verläuft die vordere Hälfte der Sprungkurve höher als normal und die hintere
-Hälfte nicht tiefer als 75 v. H. des normalen Sprungs, so wird für den Teil mit grösserem Sprung eine Vergünstigung gewährt; verläuft die hintere Hälfte der Sprungkurve tiefer als 50 v. H. des normalen Sprungs, so wird für den grösseren Sprung
-vorn keine Vergünstigung gewährt. Verläuft die Sprungkurve im Hinterschiff zwi51
+als normal, so wird für den Teil mit grösserem Sprung keine Vergünstigung
+gewährt; es wird lediglich der kleinere Sprung berücksichtigt.
+
+52
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
 
-Schifffahrt
-
-schen 50 und 75 v. H. des normalen Sprungs, so können entsprechende Abzüge für
+(11) Verläuft die vordere Hälfte der Sprungkurve höher als normal und die hintere
+Hälfte nicht tiefer als 75 v. H. des normalen Sprungs, so wird für den Teil mit grösserem Sprung eine Vergünstigung gewährt; verläuft die hintere Hälfte der Sprungkurve tiefer als 50 v. H. des normalen Sprungs, so wird für den grösseren Sprung
+vorn keine Vergünstigung gewährt. Verläuft die Sprungkurve im Hinterschiff zwischen 50 und 75 v. H. des normalen Sprungs, so können entsprechende Abzüge für
 den grösseren Sprung im Vorschiff gewährt werden.
 (12) Bei Gewährung einer Sprungvergünstigung für eine Poop oder Back findet
 folgende Formel Anwendung
@@ -4670,16 +4701,16 @@ Abzug für grösseren Sprung
 L hinter der Schiffsmitte erstreckt, wird die Berichtigung für grösseren Sprung
 gemäss Absatz 13 vom Freibord abgezogen; bei Schiffen ohne geschlossenen Aufbau auf dem Mittelschiff wird kein Abzug vom Freibord vorgenommen; bei Schiffen, auf denen ein geschlossener Aufbau sich über eine geringere Länge als 0,1 L
 vor und 0,1 L hinter der Schiffsmitte erstreckt, wird der Abzug durch gradliniges
-Mitteln bestimmt. Der Höchstabzug für grösseren Sprung beträgt 125 Millimeter je
-100 Meter Länge (1½ Zoll je 100 Fuss Länge).
 
-52
-
-Internationales Freibord-Übereinkommen von 1966
-
-Regel 39
+53
 
 0.747.305.411
+
+Schifffahrt
+
+Mitteln bestimmt. Der Höchstabzug für grösseren Sprung beträgt 125 Millimeter je
+100 Meter Länge (1½ Zoll je 100 Fuss Länge).
+Regel 39
 
 Mindestbughöhe
 
@@ -4693,7 +4724,11 @@ L 
 Millimeter;
 56L  1 −
 
- 500  C b + 0,68
+500
+C
+
+
+b + 0,68
 bei Schiffen mit einer Länge von 250 Meter und darüber
 1,36
 Millimeter;
@@ -4708,10 +4743,14 @@ oder bei Schiffen mit einer Länge von weniger als 820 Fuss
 
 1,36
 L 
-Zoll;
 0,672 L  1 −
+Zoll;
 
- 1640  C b + 0,68
+1640
+C
+
+
+b + 0,68
 bei Schiffen mit einer Länge von 820 Fuss und darüber
 1,36
 Zoll;
@@ -4740,7 +4779,14 @@ sein, die den Anforderungen der Verwaltung entsprechen.
 (3) Für Schiffe, die wegen ihrer aussergewöhnlichen Betriebsbedingungen die
 Erfordernisse der Absätze 1 und 2 nicht erfüllen können, kann die Verwaltung
 Abweichungen zulassen.
+
+54
+
+Internationales Freibord-Übereinkommen von 1966
+
 Regel 40
+
+0.747.305.411
 
 Mindestfreiborde
 
@@ -4749,26 +4795,19 @@ Sommerfreibord
 (1) Der Mindest-Sommerfreibord ist der aus den Tabellen in Regel 28 abgeleitete
 und nach den Regeln 29, 30, 31, 32, 37, 38 und gegebenenfalls nach den Regeln 27
 und 23 berichtigte Freibord.
-
-53
-
-0.747.305.411
-
-Schifffahrt
-
 (2) Der Freibord in Seewasser, berechnet nach Absatz 1, aber ohne die in Regel 32
-vorgesehene Berichtigung für den Decksstrich, muss mindestens 50 Millimeter (2
-Zoll) betragen. Bei Schiffen, die im Bereich 1 Luken aufweisen, deren Deckel nicht
-den Erfordernissen der Regel 15 Absatz 7, der Regel 16 oder 26 entsprechen, muss
-der Freibord mindestens 150 Millimeter (6 Zoll) betragen.
+vorgesehene Berichtigung für den Decksstrich, muss mindestens 50 Millimeter
+(2 Zoll) betragen. Bei Schiffen, die im Bereich 1 Luken aufweisen, deren Deckel
+nicht den Erfordernissen der Regel 15 Absatz 7, der Regel 16 oder 26 entsprechen,
+muss der Freibord mindestens 150 Millimeter (6 Zoll) betragen.
 Tropenfreibord
 
 (3) Der Mindestfreibord in der Tropenzone ist der Freibord, der sich durch Verminderung des Sommerfreibords um 1/48 des Sommertiefgangs, gemessen von der Oberkante des Kiels bis zum Mittelpunkt des Ringes der Freibordmarke, ergibt.
 (4) Der Freibord in Seewasser, berechnet nach Absatz 1, aber ohne die in Regel 34
-vorgesehene Berichtigung für den Decksstrich, muss mindestens 50 Millimeter (2
-Zoll) betragen. Bei Schiffen, die im Bereich 1 Luken haben, deren Deckel nicht den
-Erfordernissen der Regel 15, Absatz 7, der Regel 16 oder 26 entsprechen, muss der
-Freibord mindestens 150 Millimeter (6 Zoll) betragen.
+vorgesehene Berichtigung für den Decksstrich, muss mindestens 50 Millimeter
+(2 Zoll) betragen. Bei Schiffen, die im Bereich 1 Luken haben, deren Deckel nicht
+den Erfordernissen der Regel 15, Absatz 7, der Regel 16 oder 26 entsprechen, muss
+der Freibord mindestens 150 Millimeter (6 Zoll) betragen.
 Winterfreibord
 
 (5) Der Mindest-Winterfreibord ist der Freibord, der sich durch Vergrösserung des
@@ -4778,9 +4817,8 @@ Winter-Nordatlantik-Freibord
 
 (6) Der Mindestfreibord für Schiffe von höchstens 100 Meter (328 Fuss) Länge, die
 während der Winterjahreszeit irgendeinen Teil des Nordatlantiks, wie er in Regel 52
-(Anlage II) bestimmt ist, befahren, ist gleich dem Winterfreibord zuzüglich 50
-Millimeter (2 Zoll). Für andere Schiffe ist der Winter-Nordatlantik-Freibord gleich
-dem Winterfreibord.
+(Anlage II) bestimmt ist, befahren, ist gleich dem Winterfreibord zuzüglich 50 Millimeter (2 Zoll). Für andere Schiffe ist der Winter-Nordatlantik-Freibord gleich dem
+Winterfreibord.
 Frischwasser-Freibord
 
 (7) Der Mindestfreibord in Frischwasser von Einheitswichte ergibt sich durch
@@ -4794,15 +4832,15 @@ hierbei ist
 T = Tonnen je Zentimeter (Zoll) Tiefertauchung in Seewasser
 auf der Sommerladelinie
 
+55
+
+0.747.305.411
+
+Schifffahrt
+
 (8) Lässt sich die Verdrängung auf der Sommerladelinie nicht genau feststellen, so
 beträgt der Abzug 1/48 des Sommertiefgangs, gemessen von der Oberkante des Kiels
 bis zum Mittelpunkt des Ringes der Freibordmarke.
-
-54
-
-Internationales Freibord-Übereinkommen von 1966
-
-0.747.305.411
 
 Kapitel IV. – Besondere Vorschriften für Schiffe,
 denen ein Holzfreibord erteilt ist
@@ -4834,9 +4872,10 @@ Bauart des Schiffes
 Aufbau
 
 (1) Das Schiff muss eine Back von mindestens normaler Höhe und einer Länge von
-mindestens 0,07 L haben. Ausserdem muss es, wenn es weniger als 100 Meter (328
-Fuss) lang ist, eine Poop von mindestens normaler Höhe oder ein erhöhtes Quarterdeck mit einem Deckhaus oder einer starken stählernen Ruderkappe von mindestens
-derselben Gesamthöhe auf dem hinteren Teil haben.
+mindestens 0,07 L haben. Ausserdem muss es, wenn es weniger als 100 Meter
+(328 Fuss) lang ist, eine Poop von mindestens normaler Höhe oder ein erhöhtes
+Quarterdeck mit einem Deckhaus oder einer starken stählernen Ruderkappe von
+mindestens derselben Gesamthöhe auf dem hinteren Teil haben.
 Doppelbodentanks
 
 (2) Auf halber Schiffslänge im Mittelschiff angeordnete Doppelbodentanks müssen
@@ -4845,14 +4884,15 @@ Schanzkleid
 
 (3) Das Schiff muss entweder mit einem festen Schanzkleid von mindestens 1
 Meter (39½ Zoll) Höhe, das an der Oberkante besonders versteift und durch starke,
-am Deck befestigte Schanzkleidstützen abgestützt ist und die erforderlichen Wasserpforten aufweist, oder mit einem wirksamen Geländer von gleicher Höhe und besonders starker Bauart versehen sein.
+am Deck befestigte Schanzkleidstützen abgestützt ist und die erforderlichen Wasserpforten aufweist, oder mit einem wirksamen Geländer von gleicher Höhe und
+besonders starker Bauart versehen sein.
+56
 
-55
+Internationales Freibord-Übereinkommen von 1966
 
-0.747.305.411
 Regel 44
 
-Schifffahrt
+0.747.305.411
 
 Stauung
 
@@ -4874,25 +4914,24 @@ Metallspuren oder ebenso geeignete Vorrichtungen zur Befestigung der Stützen
 vorhanden sein.
 Laschungen
 
-(6) Holzdecklast muss über ihre ganze Länge durch unabhängige Querlaschungen in
-Abständen von höchstens 3 Meter (9,8 Fuss) wirksam gesichert werden. Die Augplatten für diese Laschungen müssen am Schergang oder an der Deckstringerplatte
-in Abständen von höchstens 3 Meter (9,8 Fuss) wirksam angebracht werden. Die
-Entfernung von einem Endschott eines Aufbaus bis zur ersten Augplatte darf nicht
-mehr als 2 Meter (6,6 Fuss) betragen. Ist kein Schott vorhanden, so müssen die
-Augplatten von Laschungen 0,6 Meter (23½ Zoll) und 1,5 Meter (4,9 Fuss) von den
-Enden der Holzdeckslast entfernt angebracht sein.
-(7) Die Laschungen müssen aus kurzgliedrigen Ketten von mindestens 19 Millimeter (¾ Zoll) Durchmesser oder aus gleich starkem biegsamen Stahldraht mit Sliphaken und Spannschrauben bestehen, die jederzeit erreichbar sein müssen. Stahldrahtlaschungen müssen mit einem kurzen Stück langgliedriger Kette versehen sein,
-damit sich die Länge der Laschungen regeln lässt.
+(6) Holzdecklast muss über ihre ganze Länge durch unabhängige Querlaschungen
+in Abständen von höchstens 3 Meter (9,8 Fuss) wirksam gesichert werden. Die
+Augplatten für diese Laschungen müssen am Schergang oder an der Deckstringerplatte in Abständen von höchstens 3 Meter (9,8 Fuss) wirksam angebracht werden. Die Entfernung von einem Endschott eines Aufbaus bis zur ersten Augplatte
+darf nicht mehr als 2 Meter (6,6 Fuss) betragen. Ist kein Schott vorhanden, so müssen die Augplatten von Laschungen 0,6 Meter (23½ Zoll) und 1,5 Meter (4,9 Fuss)
+von den Enden der Holzdeckslast entfernt angebracht sein.
+(7) Die Laschungen müssen aus kurzgliedrigen Ketten von mindestens 19 Millimeter (¾ Zoll) Durchmesser oder aus gleich starkem biegsamen Stahldraht mit Sliphaken und Spannschrauben bestehen, die jederzeit erreichbar sein müssen.
+Stahldrahtlaschungen müssen mit einem kurzen Stück langgliedriger Kette versehen
+sein, damit sich die Länge der Laschungen regeln lässt.
 (8) Ist das Holz weniger als 3,6 Meter (11,8 Fuss) lang, so ist der Abstand der
 Laschungen der Holzlänge entsprechend zu verringern, oder es sind andere geeignete Vorkehrungen zu treffen.
 (9) Die Festigkeit aller zur Sicherung der Laschungen dienenden Vorrichtungen
 muss der Festigkeit der Laschungen entsprechen.
 
-56
+57
 
 0.747.305.411
 
-Internationales Freibord-Übereinkommen von 1966
+Schifffahrt
 
 Stabilität
 
@@ -4904,8 +4943,8 @@ Schutz der Besatzung, Zugang zu den Maschinenräumen usw.
 
 (11) Zusätzlich zu den Erfordernissen der Regel 25, Absatz 5 sind auf jeder Seite
 der Decksladung bis zu einer Höhe von mindestens 1 Meter (39½ Zoll) über der
-Ladung Schutzgeländer oder Strecktaue in senkrechten Abständen von höchsten 33
-Zentimeter (13 Zoll) vorzusehen.
+Ladung Schutzgeländer oder Strecktaue in senkrechten Abständen von höchsten
+33 Zentimeter (13 Zoll) vorzusehen.
 Steuereinrichtungen
 
 (12) Die Steuereinrichtungen sind gegen Beschädigung durch Ladung wirksam zu
@@ -4959,12 +4998,11 @@ um 1/48 des Sommer-Holz-Tiefgangs ohne Kiel ermittelt.
 (5) Der Frischwasser-Holzfreibord wird nach Regel 40, Absatz 7 auf Grund der
 Sommer-Holzlademarke ermittelt.
 
-57
+58
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
-
-Schifffahrt
-
 Anlage II
 
 Zonen, Gebiete und Jahreszeiten
@@ -5008,14 +5046,14 @@ Sommer: 1. April bis 31. Oktober
 
 6
 
-58
-
 Diese in AS 1968 zwischen den Seiten 784 und 785 veröffentlichte Karte wurde aus
 technischen Gründen nicht in die SR übernommen.
 
-Internationales Freibord-Übereinkommen von 1966
+59
 
 0.747.305.411
+
+Schifffahrt
 
 (2) Nordatlantisches jahreszeitliches Wintergebiet
 Das nordatlantische jahreszeitliche Wintergebiet wird begrenzt durch den Längengrad 68° 30’ W von der Küste der Vereinigten Staaten bis zur Breite 40° N, die
@@ -5028,8 +5066,8 @@ Für Schiffe von 100 Meter (328 Fuss) Länge und darunter:
 Winter: 1. November bis 31. März
 Sommer: 1. April bis 31. Oktober
 (3) Nordpazifische jahreszeitliche Winterzone
-Die nordpazifische jahreszeitliche Winterzone wird im Süden begrenzt durch
-den Breitengrad 50° N von der Ostküste der UdSSR zur Westküste von Sachalin, die
+Die nordpazifische jahreszeitliche Winterzone wird im Süden begrenzt durch den
+Breitengrad 50° N von der Ostküste der UdSSR zur Westküste von Sachalin, die
 Westküste von Sachalin bis zur äussersten Südspitze von Kap Krilon, die Loxodrome nach Wakkanai, Hokkaido, Japan, die Ost- und Südküste von Hokkaido bis zur
 Länge 145° O, den Längengrad 145° O bis zur Breite 35° N den Breitengrad 35° N
 bis zur Länge 150° W und die Loxodrome zur Südspitze der Dall-Insel, Alaska.
@@ -5040,24 +5078,27 @@ Regel 47
 
 Südliche jahreszeitliche Winterzone
 
-Die südliche jahreszeitliche Winterzone wird im Norden begrenzt durch die Loxodrome von der Ostküste des amerikanischen Kontinents bei Kap Tres Puntas bis
-zum Punkt 34° S-Br. 50° W-Lg., den Breitengrad 34° S bis zur Länge 17° O, die
-Loxodrome zum Punkt 35° 10’ S-Br. 20° Ö-Lg., die Loxodrome zum Punkt 34° SBr. 28° Ö-Lg., die Loxodrome zum Punkt 35° 30’ S-Br. 118° Ö-Lg., die Loxodrome
-nach Kap Grim an der Nordwestküste von Tasmanien, die Nord- und Ostküste von
-Tasmanien bis zum südlichsten Punkt der Bruny-Insel, die Loxodrome bis Black
-Rock Point auf der Stewart-Insel, die Loxodrome zum Punkt 47° S-Br. 170° Ö-Lg.,
-die Loxodrome zum Punkt 33° S-Br. 170° W-Lg. und den Breitengrad 33° S bis zur
-Westküste des amerikanischen Kontinents.
+Die südliche jahreszeitliche Winterzone wird im Norden begrenzt durch die
+Loxodrome von der Ostküste des amerikanischen Kontinents bei Kap Tres Puntas
+bis zum Punkt 34° S-Br. 50° W-Lg., den Breitengrad 34° S bis zur Länge 17° O, die
+Loxodrome zum Punkt 35° 10’ S-Br. 20° Ö-Lg., die Loxodrome zum Punkt 34°
+S-Br. 28° Ö-Lg., die Loxodrome zum Punkt 35° 30’ S-Br. 118° Ö-Lg., die
+Loxodrome nach Kap Grim an der Nordwestküste von Tasmanien, die Nord- und
+Ostküste von Tasmanien bis zum südlichsten Punkt der Bruny-Insel, die Loxodrome
+bis Black Rock Point auf der Stewart-Insel, die Loxodrome zum Punkt 47° S-Br.
+170° Ö-Lg., die Loxodrome zum Punkt 33° S-Br. 170° W-Lg. und den Breitengrad
+33° S bis zur Westküste des amerikanischen Kontinents.
 Jahreszeiten:
 Winter: 16. April bis 15. Oktober
 Sommer: 16. Oktober bis 15. April
 
-59
+60
 
-0.747.305.411
+Internationales Freibord-Übereinkommen von 1966
+
 Regel 48
 
-Schifffahrt
+0.747.305.411
 
 Tropenzone
 
@@ -5068,8 +5109,8 @@ Punkt 10° N-Br. 58° W-Lg., den Breitengrad 10° N bis zur Länge 20° W, den L
 von der afrikanischen Ostküste durch den Breitengrad 8° N bis zur Länge 70° O, den
 Längengrad 70° O bis zur Breite 13 ° N, den Breitengrad 13° N bis zur Westküste
 Indiens, die Südküste Indiens bis zur Breite 10° 30’ N an der Ostküste Indiens, die
-Loxodrome zum Punkt 9° N-Br. 82° Ö-Lg., den Längengrad 82° O bis zur Breite 8°
-N, den Breitengrad 8° N bis zur Westküste Malaysias, die Küste Südostasiens bis
+Loxodrome zum Punkt 9° N-Br. 82° Ö-Lg., den Längengrad 82° O bis zur Breite
+8° N, den Breitengrad 8° N bis zur Westküste Malaysias, die Küste Südostasiens bis
 zur Ostküste Vietnams auf der Breite 10° N, den Breitengrad 10° N bis zur Länge
 145° O, den Längengrad 145° O bis zur Breite 13° N und den Breitengrad 13° N bis
 zur Westküste des amerikanischen Kontinents.
@@ -5080,20 +5121,17 @@ Die Tropenzone wird im Süden begrenzt durch
 die Loxodrome vom Hafen Santos, Brasilien, zum Schnittpunkt des Längengrads
 40° W mit dem Wendekreis des Steinbocks, den Wendekreis des Steinbocks bis zur
 Westküste Afrikas; von der Ostküste Afrikas durch den Breitengrad 20° S bis zur
-Westküste Madagaskars, die West- und Nordküste Madagaskars bis zur Länge 50°
-O, den Längengrad 50° O bis zur Breite 10° S, den Breitengrad 10° S bis zur Länge
-98° O, die Loxodrome nach Port Darwin, Australien, die Küsten von Australien und
-der Wessel-Insel in östlicher Richtung bis Kap Wessel, den Breitengrad 11° S bis
-zur Westseite von Kap York; von der Ostseite von Kap York durch den Breitengrad
-11° S bis zur Länge 150° W, die Loxodrome zum Punkt 26° S-Br. 75° W-Lg. und
-die Loxodrome zur Westküste des amerikanischen Kontinents auf der Breite 30° S.
+Westküste Madagaskars, die West- und Nordküste Madagaskars bis zur Länge
+50° O, den Längengrad 50° O bis zur Breite 10° S, den Breitengrad 10° S bis zur
+Länge 98° O, die Loxodrome nach Port Darwin, Australien, die Küsten von Australien und der Wessel-Insel in östlicher Richtung bis Kap Wessel, den Breitengrad
+11° S bis zur Westseite von Kap York; von der Ostseite von Kap York durch den
+Breitengrad 11° S bis zur Länge 150° W, die Loxodrome zum Punkt 26° S-Br.
+75° W-Lg. und die Loxodrome zur Westküste des amerikanischen Kontinents auf
+der Breite 30° S.
 Coquimbo und Santos gelten als auf der Grenze zwischen der Tropengrenze und der
 Sommerzone gelegen.
 (3) Gebiete, die zur Tropenzone gehören
 Folgende Gebiete gelten als zur Tropenzone gehörig:
-
-60
-
 a)
 
 der Suez-Kanal, das Rote Meer und der Golf von Aden von Port Said bis
@@ -5108,13 +5146,15 @@ der Persische Golf bis zum Längengrad 59° O;
 c)
 
 das Gebiet, das durch den Breitengrad 22° S von der Ostküste Australiens
-bis zum Grossen Barriere-Riff und durch dieses Riff bis zur Breite 11° S begrenzt wird. Die Nordgrenze des Gebiets ist die Südgrenze der Tropenzone.
+bis zum Grossen Barriere-Riff und durch dieses Riff bis zur Breite 11° S
+begrenzt wird. Die Nordgrenze des Gebiets ist die Südgrenze der Tropenzone.
 
-Internationales Freibord-Übereinkommen von 1966
-
-Regel 49
+61
 
 0.747.305.411
+Regel 49
+
+Schifffahrt
 
 Jahreszeitliche Tropengebiete
 
@@ -5157,16 +5197,17 @@ Sommer: 1. Dezember bis 31. März
 
 b)
 
+62
+
 Ein Gebiet, das begrenzt wird
 im Norden durch die Südgrenze der Tropenzone;
 im Osten durch die Küste Australiens;
-im Süden durch den Breitengrad 15° S von der Länge 51° 30’ O bis 120° O
-61
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
 
-Schifffahrt
-
+im Süden durch den Breitengrad 15° S von der Länge 51° 30’ O bis 120° O
 und durch den Längengrad 120° O bis zur Küste Australiens;
 im Westen durch den Längengrad 51° 30’ O.
 Jahreszeiten:
@@ -5213,17 +5254,16 @@ Jahreszeiten:
 Tropenzeit: 1. April bis 30. November
 Sommer: 1. Dezember bis 31. März
 
-b)
-
-62
-
-Ein Gebiet, das begrenzt wird im Norden und Osten durch die Südgrenze der
-Tropenzone;
-
-Internationales Freibord-Übereinkommen von 1966
+63
 
 0.747.305.411
 
+b)
+
+Schifffahrt
+
+Ein Gebiet, das begrenzt wird im Norden und Osten durch die Südgrenze der
+Tropenzone;
 im Süden durch den Wendekreis des Steinbocks von der Ostküste Australiens bis zur Länge 150° W, durch den Längengrad 150° W bis zur Breite
 20° S und durch den Breitengrad 20° S bis zu seinem Schnittpunkt mit der
 Südgrenze der Tropenzone;
@@ -5231,6 +5271,7 @@ im Westen durch die Grenzen des Gebiets innerhalb des Grossen BarriereRiffs, das
 Jahreszeiten:
 Tropenzeit: 1. April bis 30. November
 Sommer: 1. Dezember bis 31. März
+
 Regel 50
 
 Sommerzonen
@@ -5264,11 +5305,11 @@ Jahreszeiten:
 Winter: 1. Dezember bis 28./29. Februar
 Sommer: 1. März bis 30. November
 
-63
+64
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
-
-Schifffahrt
 
 (3) Mittelmeer
 Dieses Meer gehört zu den Sommerzonen.
@@ -5296,9 +5337,6 @@ Regel 52
 Winter-Nordatlantik-Lademarke
 
 Zu dem in Regel 40, Absatz 6 (Anlage I) bezeichneten Teil des Nordatlantiks gehören:
-
-64
-
 a)
 
 der zwischen den Längengraden 15° W und 50° W liegende Teil der nordatlantischen jahreszeitlichen Winterzone II;
@@ -5307,9 +5345,11 @@ b)
 
 die gesamte nordatlantische jahreszeitliche Winterzone I, wobei die Shetlandinseln als auf der Grenze gelegen betrachtet werden.
 
+65
+
 0.747.305.411
 
-Internationales Freibord-Übereinkommen von 1966
+Schifffahrt
 
 Anlage III
 
@@ -5325,22 +5365,23 @@ Name des Schiffes
 
 Unterscheidungssignal
 
-Heimathafen
-
 Freibord erteilt für:
 
-Typ des Schiffes
-
- ein neues Schiff
-7
- ein vorhandenes Schiff
-
-8
+Heimathafen
 
 Länge (L) gemäss
 Artikel 2 (8)
 
+Typ des Schiffes
+
+ ein neues Schiff
+ ein vorhandenes Schiff
+
 Typ A
+
+7
+
+8
 
  Typ B
  Typ B mit vermindertem Freibord
@@ -5385,21 +5426,20 @@ mm (Zoll) (LWNA)
 mm (Zoll) unter (LS)
 
 Anmerkung: Freiborde und Lademarken, die überflüssig sind, brauchen nicht in das Zeugnis
-eingetragen zu werden. Frischwasserabzug für alle Freiborde mit Ausnahme der Holz-Freimm (Zoll). Für Holz-Freiborde
+eingetragen zu werden. Frischwasserabzug für alle Freiborde mit Ausnahme der Holz-Freiborde
+mm (Zoll). Für Holz-Freiborde
 mm (Zoll).
-borde
-
 7
 8
 
+66
+
 Nichtzutreffendes streichen.
 Nichtzutreffendes streichen.
 
-65
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
-
-Schifffahrt
 
 Die Oberkante des Deckstrichs, von der aus diese Freiborde gemessen werden,
 liegen
@@ -5416,8 +5456,6 @@ das Internationale Freibord-Übereinkommen von 1966 vorschreibt.
 Dieses Zeugnis gilt bis zum
 , vorbehaltlich
 regelmässiger Überprüfung gemäss Artikel 14 (1) c des Übereinkommens.
-’
-
 Ausgestellt in
 (Ausstellungsort)
 am
@@ -5433,22 +5471,19 @@ Bei Unterzeichnung ist folgender Absatz hinzuzufügen:
 Der Unterzeichnete erklärt, dass er von der genannten Regierung zur Ausstellung
 dieses Zeugnisses ordnungsgemäss ermächtigt worden ist.
 (Unterschrift)
+Anmerkungen:
+1. Läuft ein Schiff aus einem an einem Fluss oder Binnengewässer gelegenen Hafen aus, so ist
+ein Tieferladen entsprechend dem Gewicht des für den Verbrauch zwischen dem Auslaufhafen
+und der offenen See benötigten Treibstoffs und sonstiger Betriebsstoffe zulässig.
+2. Befindet sich ein Schiff in Frischwasser von Einheitsdichte, so kann die betreffende Lademarke entsprechend dem oben angegebenen Frischwasserabzug eintauchen. Bei Wasser von
+anderer als Einheitsdichte wird ein Abzug im Verhältnis des Unterschiedes zwischen 1,025 und
+der tatsächlichen Dichte gewährt.
 
-66
-
-Internationales Freibord-Übereinkommen von 1966
+67
 
 0.747.305.411
 
-Anmerkungen:
-1. Läuft ein Schiff aus einem an einem Fluss oder Binnengewässer gelegenen Hafen aus,
-so ist ein Tieferladen entsprechend dem Gewicht des für den Verbrauch zwischen dem
-Auslaufhafen und der offenen See benötigten Treibstoffs und sonstiger Betriebsstoffe
-zulässig.
-2. Befindet sich ein Schiff in Frischwasser von Einheitsdichte, so kann die betreffende
-Lademarke entsprechend dem oben angegebenen Frischwasserabzug eintauchen. Bei
-Wasser von anderer als Einheitsdichte wird ein Abzug im Verhältnis des Unterschiedes
-zwischen 1,025 und der tatsächlichen Dichte gewährt.
+Schifffahrt
 
 Rückseite des Zeugnisses
 
@@ -5484,11 +5519,11 @@ Datum
 
 Unterschrift und/oder Siegel der ausstellenden Behörde
 
-67
+68
 
 0.747.305.411
 
-Schifffahrt
+Internationales Freibord-Übereinkommen von 1966
 
 Internationales Freibord-Ausnahmezeugnis
 (Dienstsiegel)
@@ -5518,17 +5553,17 @@ Dieses Zeugnis gilt bis zum
 vorbehaltlich
 etwaiger regelmässiger Überprüfungen nach Artikel 14 (1) c des Übereinkommens.
 
-Ausgestellt in
 9
-
-68
 
 Nichtzutreffendes streichen.
 
-Internationales Freibord-Übereinkommen von 1966
+69
 
 0.747.305.411
 
+Schifffahrt
+
+Ausgestellt in
 (Ausstellungsort)
 19
 
@@ -5547,9 +5582,6 @@ Rückseite des Zeugnisses
 
 Hiermit wird bescheinigt, dass dieses Schiff die Bedingungen, unter denen diese
 Befreiung gewährt wurde, weiterhin erfüllt.
-Datum
-Ort
-Unterschrift und/oder Siegel der ausstellenden Behörde
 Ort
 
 Datum
@@ -5565,7 +5597,13 @@ Ort
 Datum
 
 Unterschrift und/oder Siegel der ausstellenden Behörde
-Dieses Schiff erfüllt weiterhin die Bedingungen, unter denen diese Befreiung gewährt wurde, und die Gültigkeit dieses Zeugnisses wird nach Artikel 19 (4) a des
+Ort
+
+Datum
+
+Unterschrift und/oder Siegel der ausstellenden Behörde
+Dieses Schiff erfüllt weiterhin die Bedingungen, unter denen diese Befreiung
+gewährt wurde, und die Gültigkeit dieses Zeugnisses wird nach Artikel 19 (4) a des
 Übereinkommens bis zum
 verlängert.
 Ort
@@ -5573,22 +5611,23 @@ Ort
 Datum
 
 Unterschrift und/oder Siegel der ausstellenden Behörde
+70
 
-69
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
 
-Schifffahrt
-
-Geltungsbereich des Übereinkommens am 25. September 2003
+Geltungsbereich am 11. März 2005
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+In-Kraft-Treten
 
 Ägypten*
 Albanien
@@ -5617,7 +5656,7 @@ China*
 Taiwana
 Hongkongb
 Cook-Inseln
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland*
 Dominica
@@ -5631,190 +5670,173 @@ Finnland
 Frankreich
 Gabun
 
-6. Dezember
+6. Dezember 1968
 30. Mai
-4. Oktober
-3. Oktober
-9. Februar
-24. April
-3. Juni
-1. Juli
-18. Juli
-29. Juli
-22. Juli
-21. Oktober
-10. Mai
-1. September
-7. Januar
-22. Januar
-2. April
-1. November
-4. Juni
-12. September
-6. März
-30. Dezember
-10. März
-5. Oktober
-24. Juli
-5. Juni
-21. Dezember
-19. Juli
-28. Juni
-9. April
-21. Juni
-28. Juni
-1. März
-12. Januar
-22. April
-16. Dezember
-29. November
-15. Mai
-30. November
-21. Januar
-
-70
-
-In-Kraft-Treten
-
-1968
 2003 B
+4. Oktober
 1976 B
+3. Oktober
 1991 B
+9. Februar
 1987 B
+24. April
 1996 B
+3. Juni
 1971
+1. Juli
 1997 B
+18. Juli
 1985 B
+29. Juli
 1968
+22. Juli
 1976 B
+21. Oktober
 1985 B
+10. Mai
 1978 B
-1982 B
+1. September 1982 B
+7. Januar
 1994 B
+22. Januar
 1969
+2. April
 1991 B
-1985 B
+1. November 1985 B
+4. Juni
 1999 B
-1969
+12. September 1969
+6. März
 1987 B
-1968
+30. Dezember 1968
+10. März
 1975 B
+5. Oktober
 1973 B
+24. Juli
 1968
+5. Juni
 1997
-2001 B
+21. Dezember 2001 B
+19. Juli
 1971
+28. Juni
 1967
+9. April
 1969
+21. Juni
 2000 B
+28. Juni
 1973 B
+1. März
 1984 B
+12. Januar
 1976 B
+22. April
 1996 B
-1991 B
-1972 B
+16. Dezember 1991 B
+29. November 1972 B
+15. Mai
 1968 B
-1966
+30. November 1966
+21. Januar
 1982 B
 
 6. März
+1969
 30. August
-4. Januar
-3. Januar
-9. Mai
-24. Juli
-3. September
-1. Oktober
-18. Oktober
-29. Oktober
-22. Oktober
-21. Januar
-10. August
-1. Dezember
-7. April
-22. April
-2. Juli
-1. Februar
-4. September
-12. Dezember
-6. Juni
-30. März
-10. Juni
-5. Januar
-24. Oktober
-1. Juli
-21. März
-19. Oktober
-21. Juli
-9. Juli
-21. September
-28. September
-1. Juni
-12. April
-22. Juli
-16. März
-1. März
-15. August
-21. Juli
-21. April
-
-1969
 2003
+4. Januar
 1977
+3. Januar
 1992
+9. Mai
 1987
+24. Juli
 1996
-1971
+3. September 1971
+1. Oktober
 1997
+18. Oktober
 1985
+29. Oktober
 1968
+22. Oktober
 1976
+21. Januar
 1986
+10. August
 1978
-1982
+1. Dezember 1982
+7. April
 1994
+22. April
 1969
+2. Juli
 1991
+1. Februar
 1986
-1999
-1969
+4. September 1999
+12. Dezember 1969
+6. Juni
 1987
+30. März
 1969
+10. Juni
 1975
+5. Januar
 1974
+24. Oktober
 1968
+1. Juli
 1997
+21. März
 2002
+19. Oktober
 1971
+21. Juli
 1968
+9. Juli
 1969
-2000
-1973
+21. September 2000
+28. September 1973
+1. Juni
 1984
+12. April
 1976
+22. Juli
 1996
+16. März
 1992
+1. März
 1973
+15. August
 1968
+21. Juli
 1968
+21. April
 1982
+71
 
 0.747.305.411
 
-Internationales Freibord-Übereinkommen von 1966
+Schifffahrt
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+In-Kraft-Treten
 
 Gambia
 Georgien
 Ghana
+Grenada
 Griechenland
 Guatemala
 Guinea
@@ -5842,7 +5864,7 @@ Kenia
 Kolumbien
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)d
+Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
@@ -5853,196 +5875,175 @@ Libanon
 Liberia
 Libyen
 Litauen
-Luxemburg
 
-1. November
+1. November 1991 B
 19. April
-25. September
+1994 B
+25. September 1968
+28. Juni
+2004 B
 12. Juni
-5. September
+1968
+5. September 1994 B
 19. Januar
-10. Dezember
-6. April
-16. November
-19. April
-17. Januar
-5. Oktober
-28. August
-24. Juni
-5. Juli
-19. April
-18. August
-15. Mai
-6. März
-17. Mai
-28. November
-14. Mai
-14. Januar
-28. April
-7. März
-31. Januar
-12. September
-6. Mai
-22. November
-6. Juni
-20. Mai
-18. Oktober
-10. Juli
-27. Juli
-6. Februar
-28. August
-20. Mai
-7. Juli
-8. Mai
-12. August
-4. Dezember
-14. Februar
-
-In-Kraft-Treten
-
-1991 B
-1994 B
-1968
-1968
-1994 B
 1981 B
-1997 B
+10. Dezember 1997 B
+6. April
 1989 B
-1977 B
+16. November 1977 B
+19. April
 1968
+17. Januar
 1977 B
+5. Oktober
 1973 B
+28. August
 1968
+24. Juni
 1970
+5. Juli
 1967
+19. April
 1968
+18. August
 1982 B
+15. Mai
 1968
+6. März
 1979 B
+17. Mai
 2000 B
-1994 B
+28. November 1994 B
+14. Mai
 1984 B
+14. Januar
 1970
+28. April
 1977 B
+7. März
 1994 B
+31. Januar
 1980 B
-1975 B
+12. September 1975 B
+6. Mai
 1987 B
-2000 B
+22. November 2000 B
+6. Juni
 1986 B
+20. Mai
 1968 B
+18. Oktober
 1989 B
+10. Juli
 1969
+27. Juli
 1992 N
+6. Februar
 1969 B
+28. August
 1968
+20. Mai
 1992 B
+7. Juli
 1970 B
+8. Mai
 1967
+12. August
 1974 B
-1991 B
-1991 B
+4. Dezember 1991 B
 
 1. Februar
+1992
 19. Juli
-25. Dezember
-12. September
-5. Dezember
+1994
+25. Dezember 1968
+28. September 2004
+12. September 1968
+5. Dezember 1994
 19. April
-10. März
-6. Juli
-16. Februar
-21. Juli
-17. April
-5. Januar
-28. November
-24. September
-21. Juli
-21. Juli
-18. November
-15. August
-6. Juni
-17. August
-28. Februar
-14. August
-14. April
-28. Juli
-7. Juni
-1. Mai
-12. Dezember
-6. August
-22. Februar
-6. September
-20. August
-18. Januar
-10. Oktober
-8. Oktober
-6. Mai
-28. November
-20. August
-7. Oktober
-21. Juli
-12. November
-4. März
-14. Mai
-
-1992
-1994
-1968
-1968
-1994
 1981
+10. März
 1998
+6. Juli
 1989
+16. Februar
 1978
+21. Juli
 1968
+17. April
 1977
+5. Januar
 1974
+28. November 1968
+24. September 1970
+21. Juli
 1968
-1970
+21. Juli
 1968
+18. November 1982
+15. August
 1968
-1982
-1968
+6. Juni
 1979
+17. August
 2000
+28. Februar
 1995
+14. August
 1984
+14. April
 1970
+28. Juli
 1977
+7. Juni
 1994
+1. Mai
 1980
-1975
+12. Dezember 1975
+6. August
 1987
+22. Februar
 2001
-1986
+6. September 1986
+20. August
 1968
+18. Januar
 1990
+10. Oktober
 1969
+8. Oktober
 1991
+6. Mai
 1969
-1968
+28. November 1968
+20. August
 1992
+7. Oktober
 1970
+21. Juli
 1968
-1974
+12. November 1974
+4. März
 1992
-1991
-71
+
+72
+
+Internationales Freibord-Übereinkommen von 1966
 
 0.747.305.411
-
-Schifffahrt
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+In-Kraft-Treten
+
+Luxemburg
 Madagaskar
 Malawi
 Malaysia
@@ -6076,413 +6077,167 @@ Polen
 Portugal*
 Rumänien
 Russland
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Salomoninseln
 Sambia
 Samoa
 São Tomé und Príncipe
 Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Serbien und Montenegroe
-Seychellen
 
-16. Januar
-7. Januar
-12. Januar
-29. Januar
-11. September
-19. Januar
-26. April
-4. Dezember
-11. Oktober
-25. März
-25. März
-3. Februar
-30. Oktober
-11. November
-22. Februar
-5. Februar
-2. Februar
-21. Juli
-24. Dezember
-21. Juli
-14. November
-18. März
-20. August
-4. August
-5. Dezember
-13. Mai
-18. Mai
-18. Januar
-4. März
-28. Mai
-22. Dezember
-3. Juni
-4. Juli
-2. September
-23. Oktober
-29. Oktober
-5. September
-28. Juli
-23. April
-18. August
-25. Oktober
-1. Oktober
-
-72
-
-In-Kraft-Treten
-
-1967
-2002 B
-1971 B
-1968 B
-1974 B
-1968 B
-1988 B
-1967 B
-1988 B
-1970 B
-1970 B
-2003 B
-1991 B
-1987 B
-2002 B
-1970
-1994 B
-1967
-1985
-1967
-1968 B
-1968
-1975 B
-1972 B
-1968
-1966 U
-1976 B
-1967
-1969
-1969
-1969 B
-1971 B
-1966 U
-1970 B
-1979 B
-1998 B
-1975 B
-1967 B
-1968
-1977 B
-1968
-1976 B
-
-21. Juli
-7. April
-12. April
-21. Juli
-11. Dezember
-21. Juli
-26. Juli
-21. Juli
-11. Januar
-25. Juni
-25. Juni
-3. Juni
-30. Januar
-11. Februar
-22. Mai
-5. Mai
-2. Mai
-21. Juli
-1. Januar
-21. Juli
 14. Februar
-21. Juli
-20. November
-4. November
-5. März
-21. Juli
-18. August
-21. Juli
-4. Juni
-28. August
-22. März
-3. September
-21. Juli
-2. Dezember
-23. Januar
-29. Januar
-5. Dezember
-21. Juli
-23. Juli
-18. November
-25. Januar
-1. Januar
-
-1968
-2002
-1971
-1968
-1974
-1968
-1988
-1968
-1989
-1970
-1970
-2003
-1992
-1988
-2002
-1970
-1994
-1968
-1986
-1968
-1969
-1968
-1975
-1972
-1969
-1968
-1976
-1968
-1969
-1969
-1970
-1971
-1968
-1970
-1980
-1999
-1975
-1968
-1968
-1977
-1969
-1977
-
-0.747.305.411
-
-Internationales Freibord-Übereinkommen von 1966
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Sierra Leone
-13. August
-Singapur
-21. September
-Slowakei
-30. Januar
-Slowenien
-12. November
-Somalia
-30. März
-Spanien
-1. Juli
-Sri Lanka
-10. Mai
-St. Vincent und die Grenadinen 29. April
-Südafrika
-14. Dezember
-Sudan
-26. September
-Suriname
-29. November
-Syrien
-6. Februar
-Tansania
-28. Februar
-Thailand
-30. Dezember
-Togo
-19. Juli
-Tonga
-12. April
-Trinidad und Tobago
-24. August
-Tschechische Republik
-19. Oktober
-Tunesien
-23. August
-Türkei
-5. August
-Tuvalu
-22. August
-Ukraine
-25. Oktober
-Ungarn
-25. September
-Uruguay
-18. April
-Vanuatu
-28. Juli
-Venezuela
-15. Oktober
-Vereinigte Arabische Emirate 15. Dezember
-Vereinigte Staaten
-17. November
-Amerikanisch-Samoa
-9. September
-Amerikanische
-Jungferninseln
-9. September
-Guam
-9. September
-Kanalzone von Panama
-9. September
-Pazifik-Inseln unter ameri9. September
-kanischer Verwaltung
-Puerto Rico
-9. September
-Wake, Midway, Johnston18. März
-Inseln
-11. Juli
-Vereinigtes Königreich*
-Bermudas
-27. Mai
-Gibraltar
-1. November
-Insel Man
-11. Oktober
-
-In-Kraft-Treten
-
-1993 B
-1971 B
-1995 N
-1992 N
-1967 B
-1968
-1974 B
-1986 B
-1966
 1991 B
-1975 N
-1975 B
-1989 B
-1992 B
-1989 B
-1977 B
-1966
-1993 N
-1966
-1968 B
-1985 B
-1993 B
-1973 B
-1977 B
-1982 B
-1974
-1983 B
-1966
-1975 B
-
-13. November
-21. Dezember
-1. Januar
-25. Juni
-21. Juli
-1. Oktober
-10. August
-29. Juli
-21. Juli
-26. Dezember
-25. November
-6. Mai
-28. Mai
-30. März
-19. Oktober
-12. Juli
-21. Juli
-1. Januar
-21. Juli
-5. November
-22. November
-25. Januar
-25. Dezember
-18. Juli
-28. Oktober
-15. Januar
-15. März
-21. Juli
-9. September
-
-1993
-1971
-1993
-1991
-1968
-1968
-1974
-1986
-1968
-1991
-1975
-1975
-1989
-1993
-1989
-1977
-1968
-1993
-1968
-1968
-1985
-1994
-1973
-1977
-1982
-1975
-1984
-1968
-1975
-
-1975 B
-1975 B
-1975 B
-
-9. September
-9. September
-9. September
-
-1975
-1975
-1975
-
-1975 B
-1975 B
-
-9. September
-9. September
-
-1975
-1975
-
-1976 B
+16. Januar
 1967
-1975 B
+7. Januar
+2002 B
+12. Januar
+1971 B
+29. Januar
+1968 B
+11. September 1974 B
+19. Januar
+1968 B
+26. April
 1988 B
-1984 B
-
-18. März
+4. Dezember 1967 B
+11. Oktober
+1988 B
+25. März
+1970 B
+25. März
+1970 B
+3. Februar
+2003 B
+30. Oktober
+1991 B
+11. November 1987 B
+22. Februar
+2002 B
+5. Februar
+1970
+2. Februar
+1994 B
 21. Juli
-1. April
-1. Dezember
-19. Oktober
-
-1976
+1967
+24. Dezember 1985
+21. Juli
+1967
+14. November 1968 B
+18. März
 1968
-1975
+20. August
+1975 B
+4. August
+1972 B
+5. Dezember 1968
+13. Mai
+1966 U
+18. Mai
+1976 B
+18. Januar
+1967
+4. März
+1969
+28. Mai
+1969
+22. Dezember 1969 B
+3. Juni
+1971 B
+4. Juli
+1966 U
+11. Juni
+2004 B
+20. Mai
+2004 B
+29. April
+1986 B
+30. Juni
+2004 B
+2. September 1970 B
+23. Oktober
+1979 B
+29. Oktober
+1998 B
+5. September 1975 B
+
+14. Mai
+1991
+21. Juli
+1968
+7. April
+2002
+12. April
+1971
+21. Juli
+1968
+11. Dezember 1974
+21. Juli
+1968
+26. Juli
 1988
-1984
+21. Juli
+1968
+11. Januar
+1989
+25. Juni
+1970
+25. Juni
+1970
+3. Juni
+2003
+30. Januar
+1992
+11. Februar
+1988
+22. Mai
+2002
+5. Mai
+1970
+2. Mai
+1994
+21. Juli
+1968
+1. Januar
+1986
+21. Juli
+1968
+14. Februar
+1969
+21. Juli
+1968
+20. November 1975
+4. November 1972
+5. März
+1969
+21. Juli
+1968
+18. August
+1976
+21. Juli
+1968
+4. Juni
+1969
+28. August
+1969
+22. März
+1970
+3. September 1971
+21. Juli
+1968
+11. September 2004
+20. August
+2004
+29. Juli
+1986
+30. September 2004
+2. Dezember 1970
+23. Januar
+1980
+29. Januar
+1999
+5. Dezember 1975
 73
 
 0.747.305.411
@@ -6493,18 +6248,250 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+In-Kraft-Treten
+
+Schweden
+Schweiz
+Senegal
+Serbien und Montenegrod
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+Südafrika
+Sudan
+Suriname
+Syrien
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Tuvalu
+Ukraine
+Ungarn
+Uruguay
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Amerikanisch-Samoa
+Amerikanische Jungferninseln
+Guam
+Kanalzone von Panama
+Pazifik-Inseln unter
+amerikanischer Verwaltung
+Puerto Rico
+Wake, Midway, Johnston-Inseln
+
+28. Juli
+1967 B
+23. April
+1968
+18. August
+1977 B
+25. Oktober
+1968
+1. Oktober
+1976 B
+13. August
+1993 B
+21. September 1971 B
+30. Januar
+1995 N
+12. November 1992 N
+30. März
+1967 B
+1. Juli
+1968
+10. Mai
+1974 B
+14. Dezember 1966
+26. September 1991 B
+29. November 1975 N
+6. Februar
+1975 B
+28. Februar
+1989 B
+30. Dezember 1992 B
+19. Juli
+1989 B
+12. April
+1977 B
+24. August
+1966
+19. Oktober
+1993 N
+23. August
+1966
+5. August
+1968 B
+22. August
+1985 B
+25. Oktober
+1993 B
+25. September 1973 B
+18. April
+1977 B
+28. Juli
+1982 B
+15. Oktober
+1974
+15. Dezember 1983 B
+17. November 1966
+9. September 1975 B
+9. September 1975 B
+9. September 1975 B
+9. September 1975 B
+
+21. Juli
+1968
+23. Juli
+1968
+18. November 1977
+25. Januar
+1969
+1. Januar
+1977
+13. November 1993
+21. Dezember 1971
+1. Januar
+1993
+25. Juni
+1991
+21. Juli
+1968
+1. Oktober
+1968
+10. August
+1974
+21. Juli
+1968
+26. Dezember 1991
+25. November 1975
+6. Mai
+1975
+28. Mai
+1989
+30. März
+1993
+19. Oktober
+1989
+12. Juli
+1977
+21. Juli
+1968
+1. Januar
+1993
+21. Juli
+1968
+5. November 1968
+22. November 1985
+25. Januar
+1994
+25. Dezember 1973
+18. Juli
+1977
+28. Oktober
+1982
+15. Januar
+1975
+15. März
+1984
+21. Juli
+1968
+9. September 1975
+9. September 1975
+9. September 1975
+9. September 1975
+
+9. September 1975 B
+9. September 1975 B
+18. März
+1976 B
+
+9. September 1975
+9. September 1975
+18. März
+1976
+
+74
+
+Internationales Freibord-Übereinkommen von 1966
+
+0.747.305.411
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+In-Kraft-Treten
+
+Vereinigtes Königreich*
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Gibraltar
+Insel Man
+Jersey
 Kaimaninseln
-Vietnamf
+St. Helena
+Turks- und Caicosinseln
+Vietname
 Zypern
 
+11. Juli
+1967
+27. Mai
+1975 B
+10. Juni
+2004
+19. Mai
+2004
+1. November 1988 B
+11. Oktober
+1984 B
+19. Mai
+2004
 9. Mai
-18. Dezember
+1988 B
+10. Juni
+2004
+7. Juli
+2004
+18. Dezember 1990 B
 5. Mai
+1969 B
+
+21. Juli
+1. April
+10. Juni
+19. Mai
+1. Dezember
+19. Oktober
+19. Mai
+23. Juni
+10. Juni
+7. Juli
+18. März
+5. August
 
 *
 
@@ -6515,44 +6502,48 @@ b
 c
 d
 e
-f
 
-74
-
-In-Kraft-Treten
-
-1988 B
-1990 B
-1969 B
-
-23. Juni
-18. März
-5. August
-
+1968
+1975
+2004
+2004
 1988
+1984
+2004
+1988
+2004
+2004
 1991
 1969
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
-englischen Texte können auf der Internet-Seite der Internationalen SeeschifffahrtOrganisation (OMI): http://www.imo.org/Conventions eingesehen oder bei der Direktion für
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internet-Seite der Internationalen Seeschifffahrt-Organisation
+(OMI): http://www.imo.org/Conventions eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 24. Oktober 1968 bis zum 5. Januar 1974 (Datum des Beitritts der Volksrepublik
-China), war das Übereinkommen aufgrund des Beitritts der taiwanesischen Behörden zum
-Übereinkommen nur für die Provinz Taiwan (sowie die Inseln Penghu, Chinmen und Matsu)
-anwendbar. Seit dem 5. Januar 1974 gilt das Übereinkommen für die Provinz Taiwan und
-die obgenannten Inseln aufgrund der Tatsache, dass diese Gebiete integrierende Bestandteile
-Chinas sind und China Vertragsstaat des Übereinkommens geworden ist.
-Vom 16. August 1972 bis zum 30. Juni 1997 war das Übereinkommen aufgrund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
-Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Aufgrund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit
-dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. Geltungsbereich des Übereinkommens am 25. September 2003
-22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen
-Volksrepublik Jemen zur Republik Jemen.
-Früher Zaïre.
-25.10.1968: Ratifikation durch die Sozialistische Föderative Republik Jugoslawien.
-04.02.2003: Die Bundesrepublik Jugoslawien wird zu Serbien und Montenegro.
-24.06.1968: Beitritt der Republik Viet-Nam.
-02.07.1976: Wiedervereinigung der Sozialistischen Republik Vietnam mit der Republik
+Vom 24. Okt. 1968 bis zum 5. Jan. 1974 (Datum des Beitritts der Volksrepublik China),
+war das Übereink. aufgrund des Beitritts der taiwanesischen Behörden zum Übereink. nur
+für die Provinz Taiwan (sowie die Inseln Penghu, Chinmen und Matsu) anwendbar. Seit
+dem 5. Jan. 1974 gilt das Übereink. für die Provinz Taiwan und die obgenannten Inseln
+aufgrund der Tatsache, dass diese Gebiete integrierende Bestandteile Chinas sind und
+China Vertragsstaat des Übereink. geworden ist.
+Vom 16. Aug. 1972 bis zum 30. Juni 1997 war das Übereink. aufgrund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
+Volksrepublik China. Aufgrund der chinesischen Erklärung vom 5. Juni 1997 ist das
+Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+22. Mai 1990: Vereinigung der Jemenitischen Arabischen Republik und der
+Demokratischen Volksrepublik Jemen zur Republik Jemen.
+25. Okt. 1968: Ratifikation durch die Sozialistische Föderative Republik Jugoslawien.
+4. Febr. 2003: Die Bundesrepublik Jugoslawien wird zu Serbien und Montenegro.
+24. Juni 1968: Beitritt der Republik Viet-Nam.
+2. Juli 1976: Wiedervereinigung der Sozialistischen Republik Vietnam mit der Republik
 Viet-Nam.
+
+75
+
+0.747.305.411
+
+76
+
+Schifffahrt
