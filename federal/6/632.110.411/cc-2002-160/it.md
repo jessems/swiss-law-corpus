@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Ordinanza dell' 8 marzo 2002 concernente l'importazione e l'esportazione di formaggio tra la Svizzera e la Comunità europea (Ordinanza sul commercio di formaggio con la CE)"
 lang: "it"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20030601-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente l’importazione e l’esportazione di formaggio
 tra la Svizzera e la Comunità europea
 (Ordinanza sul commercio di formaggio con la CE)
-dell’8 marzo 2002 (Stato 13 maggio 2003)
+dell’8 marzo 2002 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 della legge del 29 aprile 19981 sull’agricoltura;
@@ -22,7 +22,6 @@ visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure econo
 esterne;
 visti gli articoli 4 e 10 della legge del 9 ottobre 19863 sulla tariffa delle dogane,
 ordina:
-
 Art. 1
 
 Oggetto
@@ -33,7 +32,7 @@ Art. 2
 
 Aliquote di dazio
 
-1 Le aliquote di dazio sono fissate negli allegati 1-3.
+1 Le aliquote di dazio sono fissate negli allegati 1–3.
 2 I formaggi sono descritti nell’allegato 5.
 
 Art. 3
@@ -41,19 +40,20 @@ Art. 3
 Contingenti doganali
 
 1 I contingenti doganali esenti da dazio sono fissati nell’allegato 2.
-2 La somma dei contingenti esenti da dazio è aumentata annualmente di 2500 ton-
+2 La
 
-nellate nel quadro dell’accordo con la Comunità europea. Il Dipartimento federale
-dell’economia (Dipartimento) determina l’aumento dei singoli contingenti esenti da
-dazio, conformemente alle indicazioni della Comunità europea.
+somma dei contingenti esenti da dazio è aumentata annualmente di 2500
+tonnellate nel quadro dell’accordo con la Comunità europea. Il Dipartimento federale dell’economia (Dipartimento) determina l’aumento dei singoli contingenti esenti
+da dazio, conformemente alle indicazioni della Comunità europea.
+
 3 Le quote dei contingenti esenti da dazio sono aggiudicate all’asta. Ogni semestre
 
 l’Ufficio federale dell’agricoltura può aggiudicare il 50 per cento del contingente.
 Gli aventi diritto ricevono una quota del 25 per cento al massimo dei singoli quantitativi di contingente messi all’asta.
 4 Il periodo di contingentamento ha una durata di dodici mesi.
 5 Le disposizioni dell’ordinanza del 7 dicembre 19985 sulle importazioni agricole si
-applicano per analogia, eccetto l’articolo 11 capoverso 1.
 
+applicano per analogia, eccetto l’articolo 11 capoverso 1.
 RU 2002 902
 1
 RS 910.1
@@ -69,7 +69,6 @@ RS 916.01
 1
 
 632.110.411
-
 Art. 4
 
 Tariffe doganali
@@ -81,19 +80,20 @@ Aiuti all’esportazione
 Dipartimento fissa in base all’accordo le aliquote massime da applicare al momento
 dell’entrata in vigore.
 2 Il Dipartimento fissa l’ammontare degli aiuti all’esportazione, tenendo conto delle
-aliquote massime di cui all’allegato 4.
 
+aliquote massime di cui all’allegato 4.
 Art. 5
 
 Disposizioni concernenti l’origine
 
-1 Le aliquote di dazio di cui agli allegati 1-3 della presente ordinanza si applicano
+1 Le aliquote di dazio di cui agli allegati 1–3 della presente ordinanza si applicano
 
 esclusivamente ai formaggi conformi alle disposizioni concernenti l’origine, formulate nel Protocollo n. 3 del 19 dicembre 19966 relativo all’accordo tra la Confederazione Svizzera e la Comunità economica europea.
 2 Per «certificato riconosciuto» per i formaggi fusi della voce di tariffa 0406.3010
 
 s’intendono i certificati d’origine previsti nel Protocollo n. 3 del 19 dicembre 1996
-relativo all’accordo tra la Confederazione Svizzera e la Comunità economica europea.
+relativo all’accordo tra la Confederazione Svizzera e la Comunità economica
+europea.
 Art. 6
 
 Abrogazione e modifica del diritto vigente
@@ -102,11 +102,13 @@ Abrogazione e modifica del diritto vigente
 
 1.
 
-l’ordinanza del 17 giugno 19967 concernente le aliquote di dazio del formaggio proveniente dalla Comunità europea;
+l’ordinanza del 17 giugno 19967 concernente le aliquote di dazio del
+formaggio proveniente dalla Comunità europea;
 
 2.
 
-l’ordinanza del 28 giugno 19788 concernente l’attestato richiesto per lo sdoganamento di formaggio in Austria;
+l’ordinanza del 28 giugno 19788 concernente l’attestato richiesto per lo
+sdoganamento di formaggio in Austria;
 
 3.
 
@@ -114,8 +116,8 @@ l’ordinanza del DFE dell’8 giugno 19959 concernente disposizioni speciali
 in merito all’importazione di determinati formaggi.
 
 2 L’ordinanza del 7 dicembre 199810 sull’importazione di latte e latticini, di oli e
-grassi commestibili, nonché di caseina e caseinati è modificata come segue:
 
+grassi commestibili, nonché di caseina e caseinati è modificata come segue:
 Art. 5 cpv. 3–6
 3 Abrogato
 4 ...
@@ -123,7 +125,6 @@ Art. 5 cpv. 3–6
 
 Art. 7
 Abrogato
-
 6
 7
 8
@@ -148,9 +149,11 @@ Art. 7
 
 Entrata in vigore e durata di validità
 
-1 La presente ordinanza entra in vigore il 1° giugno 2002 con effetto sino al 31 mag-
+1 La
 
-gio 2007.
+presente ordinanza entra in vigore il 1° giugno 2002 con effetto sino al
+31 maggio 2007.
+
 2 Il primo periodo di contingentamento decorre dall’entrata in vigore della presente
 
 ordinanza.
@@ -215,8 +218,8 @@ ex 0406. 90 99 descrizione nell’allegato 5
 esente
 esente
 
-ex 0406. 90 99 Parmigiano Reggiano e Grana Padano, in pezzi, con o
 esente
+ex 0406. 90 99 Parmigiano Reggiano e Grana Padano, in pezzi, con o
 senza crosta, recante sull’imballaggio almeno la
 denominazione del formaggio, l’indicazione del contenuto
 in materia grassa, l’imballatore responsabile e il Paese
@@ -398,23 +401,24 @@ esente
 6
 
 Aggiornato giusta il n. I dell’O del DFE del 2 mag. 2003 (RU 2003 1020).
-Compreso il contingente del Fontal giusta l’O del 7 dic. 1998 sull’importazione di
-prodotti agricoli, allegato 4 «Disciplinamento del mercato: latticini», contingente
-doganale 07.5 (RS 916.01).
-
-Designazione della merce
+Compreso il contingente del Fontal giusta l’O del 7 dic. 1998 sull’importazione di prodotti agricoli, allegato 4 «Disciplinamento del mercato: latticini», contingente doganale 07.5
+(RS 916.01).
 
 7
+
+13
 
 231.20
 
 289.00
 315.00
 
-0406. 90 51 Asiago, Bitto, Brà, Fontal, Montasio,
-Saint-Paulin (Port-Salut), Saint-Nectaire
+0406. 90 51 Asiago, Bitto, Fontal, Saint-Paulin
+(Port-Salut), Saint-Nectaire
 
 0406. 90 91 Formaggi a pasta semidura
+
+Aggiornato giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4745).
 
 252.00
 
@@ -437,6 +441,8 @@ fr./100 kg
 lordi
 
 185.00
+
+Designazione della merce
 
 ex 0406. 10 20 Mozzarella, conservata nel suo liquido di
 governo, corrispondente alla descrizione
@@ -504,7 +510,7 @@ in vigore
 fr./100 kg
 lordi
 
-Allegato 3
+Allegato 313
 (art. 2 cpv. 1)
 
 632.110.411
@@ -514,10 +520,19 @@ diversi da quelli grattugiati o in polvere
 
 0406. 30
 
+1.04
+0.00
+1.04
 1.18
 1.47
 1.47
 1.65
+
+ex 0406. 90 91 Bündner Käse
+
+ex 0406. 90 91 Tilsiter
+
+ex 0406. 90 91 Tête de Moine
 
 ex 0406. 90 91 Appenzeller
 
@@ -528,17 +543,6 @@ ex 0406. 90 99 Gruyère
 ex 0406. 90 99 Sbrinz
 
 8
-
-0.00
-1.04
-
-ex 0406. 90 91 Tête de Moine
-
-1.04
-
-ex 0406. 90 91 Bündner Käse
-
-ex 0406. 90 91 Tilsiter
 
 1.04
 
@@ -920,8 +924,8 @@ Comunità autonoma di Castilla-La Mancha
 Forma, dimensioni e
 peso per forma:
 
-Forme cilindriche a facce pressoché piane. Altezza: da 7 a
-12 cm. Diametro: da 9 a 22 cm. Peso delle forme:
+Forme cilindriche a facce pressoché piane. Altezza: da 7 a 12
+cm. Diametro: da 9 a 22 cm. Peso delle forme:
 da 1 a 3,5 kg.
 
 Caratteristiche:
