@@ -1,0 +1,370 @@
+---
+jurisdiction: "JU"
+number: "189.211"
+title: "Ordonnance sur le stage et les examens de notaire"
+lang: "fr"
+version: "1984-07-01"
+source: "https://www.lexfind.ch/tolv/49588/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9366"
+format: "pdf"
+---
+
+189.211
+
+Ordonnance
+sur le stage et les examens de notaire
+du 22 décembre 1981
+
+Le Gouvernement de la République et Canton du Jura,
+vu l'article 6, alinéa 2, de la loi du 9 novembre 1978 sur le notariat1),
+arrête :
+
+SECTION 1 : Stage
+Admission au
+stage
+
+Article premier 1 Le candidat qui réunit les conditions prévues à l'article
+5 de la loi sur le notariat et qui est en possession d'une licence en droit
+décernée par une université suisse, doit, avant de commencer son stage,
+présenter une requête au Tribunal cantonal avec toutes les pièces à
+l'appui. Ce dernier délivre l'autorisation de commencer le stage.
+2
+
+Durée
+
+Le Tribunal cantonal dresse le Tableau des stagiaires et le tient à jour.
+
+Art. 2 1 La durée minimale du stage est de deux ans et demi. Le stage
+devra être accompli au plus tard à fin mars pour la session d'examens de
+printemps et à fin octobre pour la session d'examens d'automne.
+2
+
+Le stage est effectué durant dix-huit mois au moins dans l'étude d'un
+notaire pratiquant dans le Canton et six mois auprès d'un tribunal
+jurassien, le reste pouvant être accompli dans un registre foncier.
+3
+
+Les titulaires d'un brevet d'avocat jurassien doivent effectuer un stage
+minimum de deux ans, dont un an et demi au moins dans une étude de
+notaire, le reste pouvant être accompli dans un registre foncier.
+Conditions et
+étendue
+
+Art. 3 1 Le notaire stagiaire effectue le stage prévu sous la surveillance
+et la responsabilité de son maître de stage; il travaille régulièrement et
+exclusivement à l'étude du notaire responsable du stagiaire et rédige
+notamment des actes notariés.
+2
+
+Le notaire stagiaire, titulaire d'un brevet d'avocat, ne peut pas plaider.
+
+3
+
+Les us et coutumes des notaires s'appliquent également aux notaires
+stagiaires.
+
+1
+
+189.211
+
+4
+
+Certificat de
+stage
+
+Le maître de stage veille à la formation complète du notaire stagiaire.
+
+Art. 4 L'accomplissement du stage est constaté par des certificats
+délivrés par le maître de stage, le service judiciaire ou administratif
+auprès desquels le stagiaire a travaillé.
+SECTION 2 : Examens
+
+Commission des
+examens
+
+Art. 5 1 Une commission des examens est nommée tous les quatre ans
+par le Tribunal cantonal.
+2
+
+Elle se compose d'un membre au moins du Tribunal cantonal, du
+président du Conseil du notariat, d'un représentant de la Division de
+justice proposé par le Gouvernement, de trois notaires pratiquants, d'un
+autre membre et de deux suppléants choisis parmi les magistrats de
+l'ordre judiciaire, les avocats et notaires pratiquant dans le Canton.
+3
+
+Le Tribunal cantonal peut en outre faire appel à des suppléants
+extraordinaires, notamment à des professeurs d'université.
+4
+
+Le président de la commission attribue les branches aux examinateurs
+après les avoir consultés.
+5
+
+Désistement
+
+La commission s'organise elle-même.
+
+Art. 6 1 L'examinateur est tenu de se désister, lorsque les conditions de
+l'article 22, alinéa 1, lettre b, de la loi sur le statut des magistrats et
+fonctionnaires2) sont réalisées.
+2
+
+Il en va de même lorsque le candidat a accompli une partie de son
+stage à l'étude de l'examinateur.
+3
+
+Sessions des
+examens
+
+La commission statue en cas de litige.
+
+Art. 7 1 La commission tient en principe chaque année deux sessions
+des examens, l'une au printemps et l'autre en automne.
+2
+
+Chaque session est annoncée officiellement à deux reprises dans le
+Journal officiel, six semaines au moins à l'avance.
+Procédure
+
+Art. 8 La commission se réunit en séance plénière, à huis clos, pour
+statuer sur les résultats d'ensemble.
+
+2
+
+189.211
+
+Demande
+d'admission
+aux examens
+
+Art. 9 1 Les demandes d'admission sont adressées par écrit au Tribunal
+cantonal, avec pièces à l'appui, trois semaines au moins avant
+l'ouverture de la session.
+2
+
+Un émolument de 100 francs doit être versé au greffe du Tribunal
+cantonal préalablement au premier examen. L'émolument à verser
+préalablement au deuxième examen est de 200 francs.
+Nature des
+examens
+
+Art. 10 1 Les examens de notaire comprennent des épreuves écrites et
+orales.
+2
+
+Ils portent sur les connaissances théoriques et pratiques des candidats.
+
+3
+
+La première partie des examens peut être subie après six mois de
+stage. La deuxième partie se déroule après la fin du stage. Pour se
+présenter à la deuxième partie, les candidats justifient, par écrit, de
+connaissances suffisantes en comptabilité commerciale.
+Première partie
+des examens
+
+Art. 11 La première partie des examens a pour objet :
+Epreuves écrites :
+− rédaction d'une consultation ou d'un jugement en matière pénale,
+administrative ou civile.
+Epreuves orales :
+Les épreuves orales portent sur les branches suivantes :
+Durée de
+l'interrogation
+1.
+2.
+3.
+4.
+
+organisation judiciaire, procédure civile jurassienne,
+poursuite pour dettes et la faillite
+droit administratif jurassien (chapitres choisis)
+droit pénal spécial et procédure pénale jurassienne
+procédure administrative et droit constitutionnel
+jurassien
+
+25 min.
+25 min.
+25 min.
+20 min.
+
+Les candidats au notariat qui sont déjà titulaires d'un brevet d'avocat
+jurassien sont d'office dispensés de la première partie des examens.
+Deuxième partie
+des examens
+
+Art. 12 La deuxième partie des examens a pour objet :
+Epreuves écrites :
+− rédaction de deux actes notariés.
+
+3
+
+189.211
+
+Epreuves orales :
+Les épreuves orales portent sur les branches suivantes :
+Durée
+de
+l'interrogation
+1.
+2.
+3.
+4.
+
+5.
+6.
+7.
+Publicité et durée
+des épreuves
+
+20 min.
+25 min.
+20 min.
+
+20 min.
+25 min.
+20 min.
+30 min.
+
+Art. 13 1 Les examens oraux sont publics. Les travaux écrits se font
+sous surveillance.
+2
+
+Notes
+
+droit de la famille (effets généraux du mariage,
+régime matrimoniaux, tutelle, curatelle)
+droit des successions et droit international privé
+(régimes matrimoniaux et successions)
+droit réels (propriété foncière, servitudes et
+charges foncières, gages immobiliers et mobiliers)
+droit des obligations, partie spéciale (vente,
+échange, donation, bail, prêt, mandat,
+cautionnement, rente viagère, contrat d'entretien
+viager)
+droit commercial et droit de change
+droit fiscal jurassien
+législation sur le notariat, y compris la législation
+sur le registre foncier et les us et coutumes
+
+Chaque épreuve écrite dure six heures.
+
+Art. 14 1 Les notes des candidats sont fixées par la commission, sur la
+proposition de l'examinateur, selon les points d'appréciation de 6 à 1, les
+fractions inférieures ou supérieures à 1/2 n'étant pas admises.
+2
+
+Les notes des examens écrits comptent double.
+
+3
+
+La session des examens est réussie si la moyenne des notes atteint 4
+et si aucune note inférieure à 2 n'a été attribuée.
+4
+
+Le candidat qui n'a pas obtenu à l'épreuve écrite du premier examen la
+note 3 au moins ne peut se présenter aux épreuves orales. Il est réputé
+avoir échoué.3)
+5
+
+Le candidat qui n'a pas obtenu aux épreuves écrites du deuxième
+examen une moyenne de 4 ou dont une épreuve a été appréciée par une
+note inférieure à 2 ne peut se présenter aux épreuves orales. Il est
+réputé avoir échoué.4)
+Echec
+
+Art. 15 1 Le candidat qui n'est pas reçu peut se présenter à nouveau à la
+session suivante.
+
+4
+
+189.211
+
+2
+
+Certificat des
+examens
+
+Au troisième échec, le candidat est définitivement éliminé.
+
+Art. 16 1 La commission des examens délivre au candidat un certificat
+mentionnant la note obtenue pour chaque épreuve.
+2
+
+Le résultat de l'examen est consigné dans un procès-verbal qui est
+conservé par le Tribunal cantonal.
+Prolongation du
+stage
+
+Art. 17 Il est loisible à la commission des examens d'ordonner une
+prolongation du stage pratique d'au maximum un an si le résultat de
+l'examen fait apparaître cette mesure comme nécessaire.
+
+Délivrance du
+brevet
+
+Art. 18 1 La commission des examens communique les résultats des
+candidats au Département de la Justice et de l'Intérieur, à l'intention du
+Gouvernement.
+2
+
+Le Gouvernement délivre le brevet au candidat qui a subi les examens
+avec succès, contre paiement d'un émolument de 300 francs.
+SECTION 3 : Dispositions transitoires et finales
+Clause
+abrogatoire
+
+Art. 19 L'ordonnance du 6 mars 1979 sur le stage et les examens de
+notaire est abrogée.
+
+Dispositions
+transitoires
+
+Art. 20 1 Les candidats réunissant les conditions de l'article 2 ci-dessus
+et qui étaient en période de stage au 1er janvier 1979 seront admis à se
+présenter aux examens de notaire dans le Canton s'ils remplissent les
+conditions du règlement bernois sur les examens de notaire du 16
+septembre 1958.
+2
+
+L'examen devra être subi dans les cinq ans dès le 1er janvier 1979 et
+portera sur les matières prévues à l'article 14 du règlement bernois sur
+les examens de notaire du 16 septembre 1958. Tout ce qui est droit
+cantonal concerne le droit jurassien.
+
+5
+
+189.211
+
+Entrée en
+vigueur
+
+Art. 21 La présente ordonnance entrera en vigueur dès sa publication
+au Journal officiel5).
+Delémont, le 22 décembre 1981
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : François Mertenat
+Le chancelier : Joseph Boinay
+
+1)
+2)
+3)
+
+4)
+
+5)
+
+RSJU 189.11
+RSJU 173.11
+Nouvelle teneur selon le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le
+er
+1 juillet 1984
+er
+Introduit par le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le 1 juillet
+1984
+20 janvier 1982
+
+6
