@@ -4,19 +4,19 @@ sr: "916.351.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/315"
 title: "Ordonnance du DFE du 13 avril 1999 réglant l'assurance de la qualité pendant l'affinage et le préemballage du fromage"
 lang: "fr"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/315/20001101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-315-20001101-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/315/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-315-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.351.021.4
-Ordonnance
+Ordonnance du DFE
 réglant l’assurance de la qualité
-pendant l’affinage et le préemballage du fromage
-du 13 avril 1999 (Etat le 28 novembre 2000)
+pendant l’affinage et le préemballage du fromage1
+du 13 avril 1999 (Etat le 18 février 2003)
 
 Le Département fédéral de l’économie,
-vu l’art. 4 de l’ordonnance du 7 décembre 1998 sur la qualité du lait1,
+vu l’art. 4 de l’ordonnance du 7 décembre 1998 sur la qualité du lait2,
 arrête:
 
 Art. 1
@@ -25,20 +25,19 @@ Objectif
 
 L’assurance de la qualité vise à garantir la qualité irréprochable des produits et la
 traçabilité du processus de production du fromage.
-Art. 22
+Art. 23
 
 Champ d’application
 
-La présente ordonnance s’applique à toutes les entreprises d'affinage et de
-préemballage du fromage qui prennent en charge, encavent, soignent, transforment
-les fromages et les vendent à des revendeurs.
+La présente ordonnance s’applique à toutes les entreprises d’affinage et de préemballage du fromage qui prennent en charge, encavent, soignent, transforment les
+fromages et les vendent à des revendeurs.
 Art. 3
 
 Agrément des entreprises
 
-1 Toutes les entreprises d'affinage et de préemballage du fromage doivent obtenir un
+1 Toutes les entreprises d’affinage et de préemballage du fromage doivent obtenir un
 
-agrément.3
+agrément.4
 2 Les demandes d’agrément doivent être soumises au service d’inspection.
 3 Le service d’inspection vérifie si
 
@@ -52,16 +51,20 @@ b.
 l’entreprise peut justifier qu’elle dispose d’un système d’assurance de la
 qualité efficace.
 
-4 Le service d’inspection fait parvenir sa proposition à la Centrale des SICL à
-l’intention de l’Office vétérinaire fédéral. Ce dernier délivre l’agrément si les exigences de la présente ordonnance sont remplies.
+4 Le service d’inspection fait parvenir sa proposition à la Centrale des SICL (Service
+d’inspection et de consultation en matière d’économie laitière), à l’intention de
+l’Office vétérinaire fédéral. Ce dernier délivre l’agrément si les exigences de la présente ordonnance sont remplies.
 
 RO 1999 2013
 1
-RS 916.351.0
+Nouvelle teneur selon le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 356).
 2
+RS 916.351.0
+3
 Nouvelle teneur selon le ch. I de l’O du DFE du 28 sept. 2000, en vigueur depuis le 1er
 nov. 2000 (RO 2000 2712).
-3
+4
 Nouvelle teneur selon le ch. I de l’O du DFE du 28 sept. 2000, en vigueur depuis le 1er
 nov. 2000 (RO 2000 2712).
 
@@ -69,9 +72,14 @@ nov. 2000 (RO 2000 2712).
 
 916.351.021.4
 
-Art. 4
-
 Agriculture
+
+5 Les entreprises agréées doivent annoncer au service d’inspection les modifications
+
+importantes affectant les bâtiments ou l’exploitation, notamment la répartition ou
+l’utilisation des locaux, et lui remettre immédiatement les documents y relatifs. Le
+service d’inspection vérifie que les exigences de l’agrément sont toujours remplies.5
+Art. 4
 
 Responsabilité de l’organe supérieur chargé de la direction
 opérationnelle
@@ -98,19 +106,29 @@ ses fournisseurs;
 
 e.
 
-l'établissement d'un règlement d’accès pour les collaborateurs et les personnes étrangères à l’établissement et à son respect;
+l’établissement d’un règlement d’accès pour les collaborateurs et les personnes étrangères à l’établissement et à son respect;
 
 f.
 
-l'établissement d'un règlement d’hygiène pour le personnel de l'établissement
-et à son respect;
+l’établissement d’un règlement
+l’établissement et à son respect;
 
 g.
 
-la formation et au perfectionnement du personnel en matière d'hygiène selon
+la formation et au perfectionnement du personnel en matière d’hygiène selon
 les fonctions exercées par le personnel et son niveau de formation.
 
 Art. 5
+
+d’hygiène
+
+pour
+
+le
+
+personnel
+
+de
 
 Concept HACCP
 
@@ -144,7 +162,19 @@ période de deux ans au moins.
 4 Les exigences microbiologiques auxquelles les fromages doivent satisfaire et les
 
 mesures à prendre, le cas échéant, sont décrites dans l’annexe 1.
+5
+
+2
+
+Introduit par le ch. I de l'O du DFE du 20 déc. 2002, en vigueur depuis le 1er fév. 2003
+(RO 2003 356).
+
+Assurance de la qualité pendant l’affinage
+et le préemballage du fromage
+
 Art. 6
+
+916.351.021.4
 
 Traçabilité
 
@@ -153,14 +183,7 @@ Traçabilité
 par chaque meule et morceau de fromage emballé.
 2 La classe de qualité du fromage doit toujours être indiquée clairement par l’entreprise d’affinage ou de préemballage.
 
-2
-
-Assurance de la qualité pendant l’affinage
-et le préemballage du fromage
-
 Art. 7
-
-916.351.021.4
 
 Température et humidité des locaux d’affinage et de travail
 
@@ -187,8 +210,8 @@ Equipement des locaux
 
 tants, faciles à nettoyer et à désinfecter. L’évacuation de l’eau doit être assurée et le
 local doit disposer d’un système d’écoulement conforme aux normes d’hygiène.
-2 Les locaux d’affinage du fromage doivent avoir des sols faciles à nettoyer et disposer d’un système d’évacuation des eaux conforme aux normes d’hygiène ou d'un
-système d'élimination hygiénique des eaux résiduelles. Sous les rayonnages des fromages, le sol peut être en gravier, en terre battue ou en argile pour la régulation de
+2 Les locaux d’affinage du fromage doivent avoir des sols faciles à nettoyer et disposer d’un système d’évacuation des eaux conforme aux normes d’hygiène ou d’un
+système d’élimination hygiénique des eaux résiduelles. Sous les rayonnages des fromages, le sol peut être en gravier, en terre battue ou en argile pour la régulation de
 l’humidité s’il est assuré qu’aucune pollution ne se produit.
 3 Les revêtements des parois et des plafonds des locaux de préemballage du fromage
 doivent avoir une surface lisse, résistante, facile à nettoyer et être imperméables. Un
@@ -200,7 +223,13 @@ des gouttes d’eau.
 6 Les locaux d’affinage et de préemballage du fromage ne doivent pas donner accès
 directement à des toilettes.
 
+3
+
+916.351.021.4
+
 Art. 10
+
+Agriculture
 
 Installations pour l’hygiène du personnel
 
@@ -211,13 +240,6 @@ eau froide ou de robinets mélangeurs pour le nettoyage et la désinfection des 
 fromage qui servent au nettoyage des mains doivent pouvoir être actionnés sans
 l’utilisation de ces dernières. Des produits de nettoyage et de désinfection doivent
 être fournis et le séchage des mains doit pouvoir s’effectuer de façon hygiénique.
-
-3
-
-916.351.021.4
-
-Agriculture
-
 3 L’établissement doit disposer des vestiaires et des installations nécessaires aux
 soins d’hygiène personnelle.
 
@@ -267,6 +289,14 @@ Soins aux fromages
 
 précisés dans le concept HACCP de l’établissement et l’observation des règles à
 respecter en la matière doit être attestée par écrit.
+
+4
+
+Assurance de la qualité pendant l’affinage
+et le préemballage du fromage
+
+916.351.021.4
+
 2 Les déchets produits lors de l’affinage et du conditionnement des fromages doivent
 être conservés dans des récipients fermés clairement désignés. L’élimination de ces
 déchets doit être réglementée.
@@ -279,14 +309,6 @@ Transport des fromages
 
 suffisamment protégés contre le vent et les intempéries et qu’aucun facteur ne risque
 d’en altérer la qualité ou l’hygiène (contaminations croisées).
-
-4
-
-Assurance de la qualité pendant l’affinage
-et le préemballage du fromage
-
-916.351.021.4
-
 2 Les fromages doivent être transportés uniquement dans les véhicules et les installations prévus à cet effet et dans des conditions d’hygiène irréprochables.
 3 Il faut s’assurer que le fromage ne peut être contaminé et que sa qualité ne peut être
 altérée pendant le transport. La température nécessaire au produit doit être maintenue pendant toute la durée du transport.
@@ -318,18 +340,13 @@ Art. 17
 
 Etat de santé du personnel
 
-1 Lors de l’engagement des personnes chargées de traiter, de soigner ou de transfor-
-
-mer les fromages, il faut demander un certificat médical attestant que rien ne s’oppose à leur engagement du point de vue médical. La recherche de germes pathogènes
-au moyen d’une analyse des selles ou d’un frottis anal doit permettre de détecter la
-présence de salmonelles ou de campylobactéries.
+1 ...6
 2 Les personnes employées dans l’établissement doivent porter à la connaissance des
-responsables de l’établissement les éventuelles maladies diagnostiquées par leur médecin. Les responsables de l’établissement sont tenus d’attirer l’attention des nouveaux employés sur cette obligation et de les informer que des mesures spéciales de
-protection peuvent être ordonnées.
-3 Lorsque des maladies infectieuses se déclarent chez plusieurs personnes de l’établissement simultanément, les responsables de l’établissement doivent en aviser les
-autorités exécutives cantonales.
-4 Les personnes qui excrètent des agents infectieux pouvant contaminer les denrées
-alimentaires et en compromettre ainsi la sécurité, ne doivent exécuter, pendant la
+responsables de l’établissement les éventuelles maladies diagnostiquées par leur médecin. Les responsables de l’établissement sont tenus d’attirer l’attention des nou-
+
+6
+
+Abrogé par le ch. I de l'O du DFE du 20 déc. 2002 (RO 2003 356).
 
 5
 
@@ -337,7 +354,13 @@ alimentaires et en compromettre ainsi la sécurité, ne doivent exécuter, penda
 
 Agriculture
 
-durée de l’excrétion, que des travaux excluant tout danger de contamination des denrées alimentaires.
+veaux employés sur cette obligation et de les informer que des mesures spéciales de
+protection peuvent être ordonnées.
+3 Lorsque des maladies infectieuses se déclarent chez plusieurs personnes de l’établissement simultanément, les responsables de l’établissement doivent en aviser les
+autorités exécutives cantonales.
+4 Les personnes qui excrètent des agents infectieux pouvant contaminer les denrées
+alimentaires et en compromettre ainsi la sécurité, ne doivent exécuter, pendant la durée de l’excrétion, que des travaux excluant tout danger de contamination des denrées alimentaires.
+
 Art. 18
 
 Préemballage du fromage
@@ -355,7 +378,7 @@ Art. 19
 
 Marquage des produits
 
-L’annexe 2 règle l’apposition du numéro d’agrément de l'entreprise sur les produits.
+L’annexe 2 règle l’apposition du numéro d’agrément de l’entreprise sur les produits.
 Art. 20
 
 Disposition transitoire
@@ -374,25 +397,39 @@ La présente ordonnance entre en vigueur le 1er mai 1999.
 Assurance de la qualité pendant l’affinage
 et le préemballage du fromage
 
-Annexe 1
+Annexe 17
 (art. 5, al. 4)
 
 Exigences microbiologiques
 1. Les exigences relatives aux germes cités ci-dessous correspondent à celles de
-l’ordonnance du 26 juin 1995 sur l’hygiène4. Elles tiennent compte en outre des
-normes requises pour l'exportation des produits laitiers.
+l’ordonnance du 26 juin 1995 sur l’hygiène8. Elles tiennent compte en outre des
+normes requises pour l’exportation des produits laitiers.
 2. Explication:
 Les paramètres «m», «M», «n» et «c» sont définis comme suit:
-m = valeur-seuil du nombre de germes; le résultat est considéré comme satisfaisant lorsque le nombre de germes de chaque échantillon ne dépasse pas
+m
+
+=
+
+M
+
+=
+
+n
+c
+
+=
+=
+
+valeur-seuil du nombre de germes; le résultat est considéré comme satisfaisant lorsque le nombre de germes de chaque échantillon ne dépasse pas
 la valeur «m»;
-M = valeur-limite du nombre de germes; le résultat est considéré comme non
+valeur-limite du nombre de germes; le résultat est considéré comme non
 satisfaisant lorsque le nombre de germes d’un ou de plusieurs échantillons
 est supérieur ou égal à la valeur «M»;
-n = Nombre d’échantillons;
-c
-= Nombre d’échantillons dont le nombre de germes se situe entre «m» et
+Nombre d’échantillons;
+Nombre d’échantillons dont le nombre de germes se situe entre «m» et
 «M»; le résultat est considéré comme acceptable lorsque le nombre de
 germes des autres échantillons est inférieur ou égal à la valeur «m».
+
 3. Critères obligatoires: germes pathogènes
 Types de germes
 
@@ -402,20 +439,14 @@ Valeurs limites
 
 Listeria monocytogenes
 Salmonella spp.
-Escherichia coli
-Staphylococcus aureus
 
-Fromage*
-Fromage
-Fromage
+Fromagea
 Fromage
 
 non décelable dans 25 g
 non décelable dans 25 g
-10 000 UFC/g
-10 000 UFC/g
 
-* y compris la part proportionnelle de la surface du fromage
+a y compris la part proportionnelle de la surface du fromage
 
 Mesures:
 Si ces valeurs limites sont dépassées, les fromages concernés et les fabrications produites dans des conditions techniques comparables et présentant probablement les
@@ -424,8 +455,11 @@ contrôle des denrées alimentaires et le service d’inspection doivent être a
 La marchandise retirée du marché doit rester sous la surveillance et la responsabilité
 de l’autorité de contrôle des denrées alimentaires jusqu’à ce qu’elle ait été éliminée
 sans nuisance ou utilisée à d’autres fins que la consommation par l’homme ou jusqu’à ce qu’elle ait été préparée de telle façon, après autorisation de l’autorité de contrôle des denrées alimentaires, qu’elle ne présente plus aucun danger.
-4
+7
+8
 
+Mise à jour selon les ch. I et II de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 356).
 RS 817.051
 
 7
@@ -434,53 +468,70 @@ RS 817.051
 
 Agriculture
 
-4. Critères d’analyse: germes révélateurs d’une hygiène insuffisante
+4. Critères analytiques: germes révélateurs d’une hygiène insuffisante
 Produits
 
-Types de germes
+Type de germes
 
-Exigences UFC/ g
+Exigences ufc/g
 
 Fromage extra-dur et dur
-(y compris sous forme
-râpée)
-Fromage mi-dur
-(y compris sous forme
-râpée)
-Fromage à pâte molle
+(y compris sous forme râpée)
+
+Escherichia coli
+Staphylocoques
+à coagulase positive
+
+m = 10
+
+Fromage mi-dur (y compris
+sous forme râpée)
+
+Escherichia coli
+Staphylocoques
+à coagulase positive
+
+m = 1000
+
+Fromage à pâte molle à base
+de lait cru ou de lait thermisé
 (y compris la croûte
 consommable)
 
 Escherichia coli
-Staphylococcus aureus
+Staphylocoques
+à coagulase positive
 
-m = 10
+m = 1000
+
+Fromage à pâte molle à base
+de lait pasteurisé (y compris
+la croûte consommable)
+
+Escherichia coli
+Staphylocoques
+à coagulase positive
+
+m = 100, M = 1000
+n = 5, c = 2
+m = 100, M = 1000
+n = 5, c = 2
+
+Fromage frais
+
+Enterobacteriaceae
+Staphylocoques
+à coagulase positive
+
+m = 1000
+m = 10, M = 100
+n = 5, c = 2
+
 m = 100
 
-Escherichia coli
-Staphylococcus aureus
-
-m = 1000
 m = 1000
 
-Escherichia coli
-
-M = 1000
-m = 100,
-n = 5, c = 2
-M = 1000
-m = 100,
-n = 5, c = 2
 m = 1000
-m = 10,
-M = 100
-n = 5, c = 2
-
-Fromages frais
-
-Staphylococcus aureus
-Enterobacteriaceae
-Staphylococcus aureus
 
 Mesures:
 Dès que ces normes sont dépassées, le fabricant concerné doit être avisé; il doit vérifier les procédures de surveillance et de contrôle des points critiques (concept
@@ -489,11 +540,8 @@ Il doit ensuite informer le service d’inspection des améliorations apportées
 normes.
 Pour le fromage à pâte molle dont le nombre de germes dépasse la valeur «M», il
 faut également vérifier, d’après une méthode préétablie, s’il y a présence de germes
-Staphylococcus aureus produisant des entérotoxines ou de germes Escherichia coli
-pathogènes et, le cas échéant, s’il y a présence de toxines de staphylocoques dans
-ces produits.
-Les lots dans lesquels sont décelés les germes ou les toxines précités doivent être
-retirés du marché. Dans ce cas, l’autorité de contrôle des denrées alimentaires et le
+staphylocoques à coagulase positive produisant des entérotoxines ou de germes Escherichia coli pathogènes et, le cas échéant, s’il y a présence de toxines de staphylocoques dans ces produits.
+Les lots dans lesquels sont décelés les germes ou les toxines précités doivent être retirés du marché. Dans ce cas, l’autorité de contrôle des denrées alimentaires et le
 service d’inspection doivent être informés des résultats obtenus et des mesures prises
 ainsi que des améliorations apportées au système de surveillance de la production.
 
@@ -504,7 +552,7 @@ ainsi que des améliorations apportées au système de surveillance de la produc
 Assurance de la qualité pendant l’affinage
 et le préemballage du fromage
 
-Annexe 2
+Annexe 29
 (art. 19)
 
 Prescriptions de marquage des produits au moyen du numéro
@@ -514,10 +562,10 @@ d’agrément
 Les produits doivent porter une marque d’identification avec le numéro
 d’agrément de l’entreprise de production. Cette marque doit être apposée
 dans l’entreprise, lors de la production ou immédiatement après celle-ci, à
-un endroit visible, de manière bien lisible, indélébile et facilement déchiffrable. La marque peut être apposée sur le produit lui-même, son enveloppe ou
-sur l’étiquette de cette enveloppe. Lorsque de petits produits sont enveloppés individuellement puis emballés ensemble ou lorsque des petites portions
-enveloppées individuellement sont remises au consommateur, la marque ne
-doit être apposée que sur l’emballage commun.
+un endroit visible, de manière bien lisible, indélébile et facilement déchiffrable. Elle peut être apposée sur le produit lui-même, son enveloppe ou sur
+l’étiquette de cette enveloppe. Lorsque de petits produits sont enveloppés
+individuellement puis emballés ensemble ou lorsque des petites portions enveloppées individuellement sont remises au consommateur, elle ne doit être
+apposée que sur l’emballage commun. Les entreprises de pré-emballage doivent apposer leur numéro sur les emballages et y faire figurer les informations permettant de garantir la traçabilité jusqu’à l’entreprise de production.
 
 2.
 
@@ -530,6 +578,8 @@ La marque doit porter dans un ovale les lettres «CH» en capitales et le numér
 Modèles
 
 CH 0000
+
+9
 
 ou
 
@@ -545,6 +595,9 @@ ou l’emballage; elle peut être aussi imprimée ou apposée sur l’étiquette
 
 La marque peut aussi consister en une étiquette fixe d’un matériau résistant
 qui remplit toutes les exigences d’hygiène et qui porte les indications décrites au ch. 3.
+
+Mise à jour selon le ch. II de l'O du DFE du 20 déc. 2002, en vigueur depuis le
+1er fév. 2003 (RO 2003 356).
 
 9
 
