@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordonnance du 30 novembre 1992 sur les forêts (OFo)"
 short: "OFo"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20010701-fr-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20011001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les forêts
 921.01
 
 (OFo)
-du 30 novembre 1992 (Etat le 8 mai 2001)
+du 30 novembre 1992 (Etat le 31 juillet 2001)
 
 Le Conseil fédéral suisse,
 vu l’art. 49 de la loi du 4 octobre 1991 sur les forêts (LFo)1;
@@ -293,7 +293,6 @@ Section 3:
 921.01
 
 Circulation des véhicules à moteur
-
 (art. 15, al. 1)
 
 Art. 13
@@ -326,7 +325,6 @@ et sur les routes forestières.
 Section 4:
 
 Constructions et installations en forêt
-
 (art. 11, al. 1 et 16)
 
 Art. 14
@@ -595,19 +593,18 @@ la personne qui l’importe déclare par écrit que le matériel forestier de re
 2bis Les dispositions de l’ordonnance du 25 août 1999 sur la dissémination dans
 l’environnement14 sont applicables pour l’autorisation d’importation de matériel forestier de reproduction génétiquement modifié; en pareil cas, les dispositions de la
 présente ordonnance doivent également être considérées.15
-3 Le Département fédéral de l’intérieur (département) édicte des prescriptions sur
+3 Le Département fédéral de l’environnement, des transports, de l'énergie et de la
 
-l’établissement de documents d’exportation du matériel forestier de reproduction.
+communication16 (département) édicte des prescriptions sur l’établissement de documents d’exportation du matériel forestier de reproduction.
 Art. 23
 
 Gestion
 (art. 24)
 
-1 Les sécheries privées et publiques,
+1 Les sécheries privées et publiques, les pépinières forestières et les commerces doi-
 
-les pépinières forestières et les commerces
-doivent tenir un contrôle de la provenance, de la préparation, de la multiplication et
-de la remise du matériel forestier de reproduction ainsi que de leurs réserves.
+vent tenir un contrôle de la provenance, de la préparation, de la multiplication et de
+la remise du matériel forestier de reproduction ainsi que de leurs réserves.
 2 Dans leurs offres, leurs factures et sur la marchandise, ils renseignent leur clientèle
 
 sur les catégories et les provenances du matériel forestier de reproduction.
@@ -632,15 +629,16 @@ Autorisation
 1 L’autorité cantonale compétente autorise l’utilisation en forêt de substances dangereuses pour l’environnement, si les art. 26 et 27 le permettent.
 2 L’autorisation sera limitée dans le temps et restreinte à un territoire déterminé.
 Avant l’octroi de l’autorisation, les services spécialisés du canton auront été entendus.
-3 Pour l’utilisation de produits phytosanitaires contre les rongeurs (rodenticides),
-l’épandage ou la dispersion de substances, de produits ou d’objets par aéronef, seule
 
 14
 15
+16
 
 RS 814.911
 Introduit par l’art. 51 ch. 3 de l’O du 28 fév. 2001 sur la protection des végétaux,
 en vigueur depuis le 1er juillet 2001 (RS 916.20).
+La désignation de l'unité administrative a été adaptée selon l'art. 4a de l'O du 15 juin 1998
+sur les publications officielles (RS 170.512.1).
 
 9
 
@@ -648,17 +646,20 @@ en vigueur depuis le 1er juillet 2001 (RS 916.20).
 
 Forêts
 
-l’autorisation au sens de l’art. 46 de l’ordonnance du 9 juin 1986 sur les substances16
+3 Pour l’utilisation de produits phytosanitaires contre les rongeurs (rodenticides),
+l’épandage ou la dispersion de substances, de produits ou d’objets par aéronef, seule
+l’autorisation au sens de l’art. 46 de l’ordonnance du 9 juin 1986 sur les substances17
 est nécessaire.
+
 Art. 26
 
-Produits phytosanitaires17
+Produits phytosanitaires18
 (art. 18)
 
 1 Si les produits et les objets protégeant les plantes et leur matériel végétal de multiplication des maladies, des parasites, etc., ainsi que les régulateurs de croissance au
-sens de l’annexe 4.3 de l’ordonnance du 9 juin 1986 sur les substances18 ne peuvent
+sens de l’annexe 4.3 de l’ordonnance du 9 juin 1986 sur les substances19 ne peuvent
 être remplacés par des mesures affectant moins l’environnement, leur utilisation sera
-autorisée:19
+autorisée:20
 
 a.
 
@@ -686,31 +687,19 @@ forêt l’exige.
 substances est interdit en forêt, sauf dans les pépinières forestières sises en dehors
 des zones de protection des eaux souterraines S1 et S2.
 3 Aucune autorisation au sens des al. 1 et 2 ne sera octroyée pour l’usage de produits
-phytosanitaires:20
+phytosanitaires:21
 
-16
+a.
+
 17
 18
 19
 20
+21
 
 10
 
-a.
-
 dans les zones classées réserves naturelles en vertu du droit fédéral ou cantonal, à moins que des prescriptions ou des conventions y relatives n’en disposent autrement;
-
-b.
-
-dans les autres roselières et marais;
-
-c.
-
-dans les eaux superficielles et à leurs abords;
-
-d.
-
-dans la zone S1 de protection des eaux souterraines.
 
 RS 814.013
 Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
@@ -725,17 +714,32 @@ Ordonnance sur les forêts
 
 921.01
 
-4 Les zones S1 et S2 de protection des eaux souterraines sont définies à l’art. 14
+b.22 dans les roselières et les marais;
+c.23 dans les eaux superficielles et le long de celles-ci, sur une bande de 3 m de
+large;
+d.
 
-let. a, de l’ordonnance du 28 septembre 1981 sur la protection des eaux contre les
-liquides pouvant les altérer21.
+dans la zone S1 de protection des eaux souterraines;
+
+e.24
+
+dans la zone S2 de zones de protection des eaux souterraines, si l’autorité
+concédante pour les produits phytosanitaires (art. 22 de l’ordonnance du
+9 juin 1986 sur les substances) a fixé une charge y relative pour les produits
+qui, au vu de leur mobilité et de leur dégradabilité, risquent d’aboutir dans
+les captages d’eau potable.
+
+4 Les zones S1 et S2 de zones de protection des eaux souterraines sont définies dans
+
+l’annexe 4, ch. 122 et 123 de l’ordonnance du 28 octobre 1998 sur la protection des
+eaux25.26
 Art. 27
 
 Engrais
 (art. 18)
 
-1 L’utilisation en forêt d’engrais22, selon l’annexe 4.5 de l’ordonnance du 9 juin
-1986 sur les substances23, est interdite.
+1 L’utilisation en forêt d’engrais27, selon l’annexe 4.5 de l’ordonnance du 9 juin
+1986 sur les substances28, est interdite.
 2 Sont autorisés:
 
 a.
@@ -753,6 +757,14 @@ l’épandage d’engrais de ferme, de compost et d’engrais minéraux qui ne c
 
 3 Aucune autorisation ne sera délivrée pour l’utilisation d’engrais au sens de l’al 2:
 
+22
+23
+24
+25
+26
+27
+28
+
 a.
 
 dans les zones classées réserves naturelles en vertu du droit fédéral ou cantonal, à moins que des prescriptions ou des conventions y relatives n’en disposent autrement;
@@ -761,10 +773,27 @@ b.
 
 dans les autres roselières et les marais;
 
-c.
+Nouvelle teneur selon le ch. II de l’O du 15 juin 2001, en vigueur depuis le 1er oct. 2001
+(RO 2001 1758).
+Nouvelle teneur selon le ch. II de l’O du 15 juin 2001, en vigueur depuis le 1er oct. 2001
+(RO 2001 1758).
+Introduite par le ch. II de l’O du 15 juin 2001, en vigueur depuis le 1er oct. 2001 (RO
+2001 1758).
+RS 814.201
+Nouvelle teneur selon le ch. II de l’O du 15 juin 2001, en vigueur depuis le 1er oct. 2001
+(RO 2001 1758).
+Nouvelle expression selon le ch. 6 de l’annexe à l’O du 10 janv. 2001, en vigueur depuis
+le 1er mars 2001 (RS 916.171).
+RS 814.013
 
-aux abords des eaux superficielles;
+11
 
+921.01
+
+Forêts
+
+c.29 dans les eaux superficielles et le long de celles-ci, sur une bande de 3 m de
+large;
 d.
 
 dans les zones S1 et S2 de protection des eaux souterraines.
@@ -780,24 +809,8 @@ Les cantons prennent en particulier les mesures suivantes contre les causes de d
 qui peuvent mettre en danger la conservation de la forêt (dégâts aux forêts):
 a.
 
-21
-22
-23
-
 la construction d’installations techniques permanentes pour la prévention du
 feu;
-
-[RO 1981 1644, 1993 3022 ch. IV 6. RO 1998 2019 art. 24 let. a]. Voir actuellement
-l’O du 1er juillet 1998 (RS 814.202).
-Nouvelle expression selon le ch. 6 de l’annexe à l’O du 10 janv. 2001, en vigueur depuis
-le 1er mars 2001 (RS 916.171).
-RS 814.013
-
-11
-
-921.01
-
-Forêts
 
 b.
 
@@ -846,6 +859,18 @@ Coordination, information et vulgarisation
 1 L’office fédéral coordonne les mesures des cantons pour la prévention et la répara-
 
 tion des dégâts aux forêts.
+
+29
+
+12
+
+Nouvelle teneur selon le ch. II de l’O du 15 juin 2001, en vigueur depuis le 1er oct. 2001
+(RO 2001 1758).
+
+Ordonnance sur les forêts
+
+921.01
+
 2 L’Institut fédéral de recherches sur la forêt, la neige et le paysage remplit les tâches
 
 suivantes:
@@ -864,25 +889,11 @@ il conseille les services forestiers cantonaux en matière de protection des for
 
 3 Il collabore avec le service phytosanitaire fédéral.
 4 Sont applicables, pour le reste, les dispositions de l’ordonnance du 28 février 2001
-sur la protection des végétaux24.25
-
-24
-25
-
-12
-
-RS 916.20
-Nouvelle teneur selon l’art. 51 ch. 3 de l’O du 28 fév. 2001 sur la protection des végétaux,
-en vigueur depuis le 1er juillet 2001 (RS 916.20).
-
-Ordonnance sur les forêts
+sur la protection des végétaux30.31
 
 Section 5:
 
-921.01
-
 Dégâts causés par le gibier
-
 (art. 27, al. 2)
 
 Art. 31
@@ -905,7 +916,21 @@ postgrades qui font suite à la formation de base d’ingénieures forestières 
 2 En collaboration avec les EPF, les cantons, les organisations, les institutions et les
 
 associations professionnelles forestières, l’office fédéral veille à l’entretien des connaissances et aptitudes acquises lors des études ainsi qu’à l’introduction de nouveautés théoriques et pratiques (formation continue).
+
+30
+31
+
+RS 916.20
+Nouvelle teneur selon l’art. 51 ch. 3 de l’O du 28 fév. 2001 sur la protection des végétaux,
+en vigueur depuis le 1er juillet 2001 (RS 916.20).
+
+13
+
+921.01
+
 Art. 33
+
+Forêts
 
 Personnel forestier
 (art. 29, al. 4 et 51, al. 2)
@@ -924,13 +949,6 @@ pour la reconnaissance de ces écoles.
 4 Le cas échéant, le département peut édicter des règlements pour la formation et les
 
 examens d’autres métiers forestiers.
-
-13
-
-921.01
-
-Forêts
-
 5 Les cantons veillent à la formation continue du personnel forestier, en collabora-
 
 tion avec les associations professionnelles et les organisations et institutions forestières.
@@ -965,6 +983,12 @@ Conditions
 Peut être nommé à la tête d’un arrondissement forestier ou à un autre poste supérieur
 d’un service forestier de la Confédération ou d’un canton celui ou celle qui a terminé
 avec succès:
+14
+
+Ordonnance sur les forêts
+
+921.01
+
 a.
 
 les études d’ingénieur forestier aux Ecoles polytechniques fédérales ou dans
@@ -983,8 +1007,6 @@ Stage forestier
 d’apprécier l’aptitude professionnelle des candidats.
 2 Il édicte un règlement sur:
 
-14
-
 a.
 
 l’admission au stage forestier, son organisation, sa durée, ses objectifs ainsi
@@ -997,10 +1019,6 @@ la composition et les tâches de la commission;
 c.
 
 la formation et les tâches des maîtres.
-
-Ordonnance sur les forêts
-
-921.01
 
 3 Les
 
@@ -1053,13 +1071,18 @@ et remplissent les autres conditions du droit fédéral et du droit cantonal;
 b.
 
 l’entretien ultérieur est garanti.
+15
+
+921.01
+
+Forêts
 
 2 Des indemnités ne sont versées que si la mesure a été ordonnée par le canton et si
 
 l’office fédéral a approuvé préalablement une participation de la Confédération.
 3 L’office fédéral édicte des directives déterminant à quelles exigences techniques,
 
-économiques et écologiques les projets et les mesures doivent satisfaire.26
+économiques et écologiques les projets et les mesures doivent satisfaire.32
 Art. 40
 
 Calcul des subventions
@@ -1068,19 +1091,6 @@ Calcul des subventions
 1 La subvention fédérale est fixée en fonction de la capacité financière du canton et
 
 de sa participation. Elle résulte des tableaux 1 et 2 de l’annexe.
-
-26
-
-Nouvelle teneur selon le ch. I 27 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis
-le 1er août 1996 (RO 1996 2243).
-
-15
-
-921.01
-
-Forêts
-
 2 Les cantons échelonnent leurs prestations en tenant compte en particulier:
 
 a.
@@ -1133,6 +1143,19 @@ Protection contre les catastrophes naturelles
 1 Des mesures de sécurité dans les territoires dangereux, au sens de l’art. 17, al. 1,
 
 seront indemnisées selon le tableau 1 de l’annexe. L’indemnisation est allouée si:
+
+32
+
+16
+
+Nouvelle teneur selon le ch. I 27 de l’O du 26 juin 1996 sur l’attribution de nouvelles
+compétences de décision dans l’administration fédérale, en vigueur depuis
+le 1er août 1996 (RO 1996 2243).
+
+Ordonnance sur les forêts
+
+921.01
+
 a.
 
 il ressort d’un cadastre, d’une carte ou d’une zone de dangers, que des vies
@@ -1148,13 +1171,6 @@ que de la création de forêt ou des soins aux jeunes peuplements sur des pentes
 pourrait y avoir un risque direct d’avalanche, de glissement de terrain, d’érosion, de
 coulée de boue ou de chute de pierres, menaçant des personnes ou des biens de valeur notable (forêt remplissant une fonction protectrice particulière).
 3 L’indemnité pour la construction de galeries protégeant des voies de communication non forestières est allouée selon les conditions du premier alinéa et selon le tableau 2 de l’annexe.
-
-16
-
-Ordonnance sur les forêts
-
-921.01
-
 4 Aucune indemnité ne sera versée pour:
 
 a.
@@ -1191,7 +1207,13 @@ garantie de financement.
 3 Les subventions fédérales seront versées au canton sur la base des frais attestés une
 fois par année.
 
+17
+
+921.01
+
 Art. 45
+
+Forêts
 
 Réparation des dégâts aux forêts, exploitations forcées
 (art. 37, let. b)
@@ -1208,14 +1230,7 @@ Elaboration des bases nécessaires à l’aménagement forestier
 
 Pour l’élaboration des bases nécessaires à l’aménagement forestier établi conformément aux prescriptions cantonales approuvées, l’aide financière sera allouée selon le
 tableau 2 de l’annexe.
-
-17
-
-921.01
-
 Art. 47
-
-Forêts
 
 Mesures sylvicoles
 (art. 38, al. 1 et 2, let. b)
@@ -1252,7 +1267,13 @@ qui sont nécessaires au maintien de la forêt à fonction protectrice particuli
 
 4 Une aide financière pour des dessertes ne sera versée que si les conditions de l’art. 48 sont remplies.
 
+18
+
+Ordonnance sur les forêts
+
 Art. 48
+
+921.01
 
 Equipements de desserte, amélioration des conditions de gestion
 (art. 38, al. 2, let. d et e)
@@ -1283,14 +1304,7 @@ aux mesures d’entraide de l’économie forestière et de l’industrie du boi
 3 L’aide financière est allouée si un projet approuvé par le canton est présenté, avec
 
 devis et garantie de financement.
-
-18
-
-Ordonnance sur les forêts
-
 Art. 49
-
-921.01
 
 Réserves forestières
 (art. 38, al. 3)
@@ -1335,7 +1349,14 @@ pour le maintien de la diversité génétique des plantes forestières.
 
 ton ou lorsqu’une conception d’exploitation avec devis et garantie de financement a
 été présenté.
+
+19
+
+921.01
+
 Art. 51
+
+Forêts
 
 Encouragement de la formation
 (art. 39)
@@ -1346,29 +1367,17 @@ l’indemnisation des maîtres responsables du stage forestier au sens de l’ar
 que pour les cours faisant partie du stage.
 2 Une aide financière pour la formation du personnel forestier, y compris les cons-
 
-tructions et équipements nécessaires, sera versée selon les dispositions de l’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)27.
+tructions et équipements nécessaires, sera versée selon les dispositions de l’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)33.
 3 En supplément des subventions versées en vertu de l’OFPr, la Confédération alloue
 comme compensation aux frais spécifiques de la formation pratique du personnel
 forestier sur le terrain, une aide financière forfaitaire de 10 %. Les coûts de formation des écoles et cours pour gardes-forestiers, reconnus par l’Office fédéral de la
-
-27
-
-RS 412.101
-
-19
-
-921.01
-
-Forêts
-
-formation professionnelle et de la technologie28, servent de base de calcul. La procédure est régie par l’OFPr.
+formation professionnelle et de la technologie34, servent de base de calcul. La procédure est régie par l’OFPr.
 4 La Confédération verse une aide allant jusqu’à 50 % des coûts reconnus pour la
 
 création du matériel didactique destiné au personnel forestier.
 5 La Confédération verse une aide financière selon le tableau 2 de l’annexe pour les
 
-cours, le matériel de cours et l’utilisation d’unités mobiles pour la formation des
-ouvrières et ouvriers forestiers.
+cours, le matériel de cours et l’utilisation d’unités mobiles pour la formation des ouvrières et ouvriers forestiers.
 Art. 52
 
 Recherche
@@ -1392,10 +1401,24 @@ Demandes
 adresser à l’office fédéral, toutes les autres demandes au canton.
 2 Le canton examine les dossiers, le droit à l’aide et le recours aux autres possibilités
 de financement.
-3 Sous réserve de l’art. 59, al. 4, il transmet à l’office fédéral les demandes ac-
 
-compagnées de sa proposition motivée, des autorisations cantonales déjà délivrées et
-de la décision cantonale de subventionnement.
+33
+34
+
+20
+
+RS 412.101
+Nouveau terme selon l’art. 24 al. 1 let. f de l’O du 22 juin 1998, en vigueur depuis
+le 1er août 1998 (RO 1998 1822).
+
+Ordonnance sur les forêts
+
+921.01
+
+3 Sous réserve de l’art. 59, al. 4, il transmet à l’office fédéral les demandes accompa-
+
+gnées de sa proposition motivée, des autorisations cantonales déjà délivrées et de la
+décision cantonale de subventionnement.
 Art. 54
 
 Calcul et versement des subventions fédérales
@@ -1408,21 +1431,10 @@ tants seront aussi applicables pour le calcul des subventions fédérales s’il
 4 Si les subventions fédérales et cantonales dépassent ensemble les frais reconnus, la
 
 Confédération réduira sa participation d’autant.
-28
-
-20
-
-Nouveau terme selon l’art. 24 al. 1 let. f de l’O du 22 juin 1998, en vigueur depuis
-le 1er août 1998 (RO 1998 1822).
-
-Ordonnance sur les forêts
-
-921.01
-
 5 Des subventions fédérales inférieures à 10 pour cent des frais reconnus ne seront
 pas versées.
 
-Art. 5529
+Art. 5535
 
 Compétence d’octroyer les subventions
 
@@ -1458,6 +1470,19 @@ Contrôle par la Confédération
 (art. 35)
 
 L’office fédéral contrôle par sondage l’exécution des mesures et l’utilisation des subventions fédérales versées.
+
+35
+
+Nouvelle teneur selon le ch. I 27 de l’O du 26 juin 1996 sur l’attribution de nouvelles
+compétences de décision dans l’administration fédérale, en vigueur depuis
+le 1er août 1996 (RO 1996 2243).
+
+21
+
+921.01
+
+Forêts
+
 Art. 58
 
 Accomplissement défectueux ou non-accomplissement des tâches;
@@ -1466,7 +1491,7 @@ désaffectation
 
 1 Dans le cas d’aides financières, les conséquences de l’accomplissement défectueux
 
-ou du non-accomplissement de tâches ainsi que celles de la désaffectation de montants sont réglées selon les dispositions de la loi du 5 octobre 1990 sur les subventions30.
+ou du non-accomplissement de tâches ainsi que celles de la désaffectation de montants sont réglées selon les dispositions de la loi du 5 octobre 1990 sur les subventions36.
 2 Si des mesures pour lesquelles des indemnités sont versées ne sont pas exécutées
 
 ou le sont de manière imparfaite, l’office fédéral peut en exiger l’exécution correcte
@@ -1475,21 +1500,6 @@ par le canton, en fixant un délai.
 
 désaffectés, l’office fédéral peut exiger du canton qu’il ordonne la cessation de cette
 désaffectation ou son annulation.
-29
-
-30
-
-Nouvelle teneur selon le ch. I 27 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis
-le 1er août 1996 (RO 1996 2243).
-RS 616.1
-
-21
-
-921.01
-
-Forêts
-
 4 La restitution des indemnités est régie par les dispositions s’appliquant aux aides
 
 financières.
@@ -1526,9 +1536,18 @@ Conditions
 
 a.
 
+36
+
+22
+
 l’investissement est nécessaire et approprié pour la protection contre les catastrophes naturelles ou pour l’entretien et l’exploitation des forêts; et
+RS 616.1
+
+Ordonnance sur les forêts
 
 b.
+
+921.01
 
 la situation financière des requérants l’exige.
 
@@ -1537,26 +1556,12 @@ la situation financière des requérants l’exige.
 
 droits aux prestations de tiers.
 4 Les crédits d’investissement ne doivent pas être cumulés avec des crédits alloués en
-vertu de la loi fédérale du 23 mars 1962 sur les crédits d’investissement dans l’agriculture et l’aide aux exploitations paysannes31 ou de la loi fédérale du 28 juin 1974
-sur l’aide en matière d’investissements dans les régions de montagne32.
+vertu de la loi fédérale du 23 mars 1962 sur les crédits d’investissement dans l’agriculture et l’aide aux exploitations paysannes37 ou de la loi fédérale du 28 juin 1974
+sur l’aide en matière d’investissements dans les régions de montagne38.
 5 Les cantons ne reçoivent aucun crédit pour leurs propres investissements.
 6 Les art. 39, al. 3, et 41, al. 1, sont applicables.
-31
-32
-
-22
-
-[RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857
-appendice ch. 27, 1992 288 annexe ch. 47 2104. RO 1998 3033 annexe let. f]
-[RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24, 1992 288 annexe
-ch. 43. RO 1998 3033 art. 25]. Voir actuellement la LF du 29 mars 1997 sur l’aide aux
-investissements dans les régions de montagne (RS 901.1).
-
-Ordonnance sur les forêts
 
 Art. 61
-
-921.01
 
 Crédits fédéraux
 
@@ -1601,7 +1606,22 @@ Montant des crédits et intérêts
 
 a.
 
+37
+38
+
 comme crédits de construction, jusqu’à 80 % des frais de construction;
+
+[RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857
+appendice ch. 27, 1992 288 annexe ch. 47 2104. RO 1998 3033 annexe let. f]
+[RO 1975 392, 1980 1798, 1985 387, 1991 857 appendice ch. 24, 1992 288 annexe
+ch. 43. RO 1998 3033 art. 25]. Voir actuellement la LF du 21 mars 1997 sur l’aide aux
+investissements dans les régions de montagne (RS 901.1).
+
+23
+
+921.01
+
+Forêts
 
 b.
 
@@ -1631,13 +1651,6 @@ Durée, remboursement et restitution
 2 Les annuités pour le remboursement sont fixées selon le genre de mesures et en te-
 
 nant compte des possibilités économiques des bénéficiaires du crédit.
-
-23
-
-921.01
-
-Forêts
-
 3 Le remboursement commence:
 
 a.
@@ -1669,26 +1682,22 @@ Exécution par la Confédération
 1 Le département est habilité à régler lui-même les affaires ressortissant de l’exécution de la LFo.
 2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
 
-nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office fédéral et des cantons est régie par l’art. 49, al. 2, LFo; les dispositions légales sur l’obligation de garder le secret sont réservées.33
+nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collabora-
+
+24
+
+Ordonnance sur les forêts
+
+921.01
+
+tion de l’office fédéral et des cantons est régie par l’art. 49, al. 2, LFo; les dispositions légales sur l’obligation de garder le secret sont réservées.39
 Art. 66
 
 Exécution par les cantons
 (art. 50)
 
 1 Les cantons édictent les dispositions d’exécution de la LFo et de la présente ordonnance dans les cinq ans suivant l’entrée en vigueur de la loi.
-2 Ils communiquent à l’office fédéral les prononcés et décisions de défrichement.34
-
-33
-34
-
-24
-
-Introduit par le ch. II 17 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-Introduit par le ch. II 17 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-
-Ordonnance sur les forêts
+2 Ils communiquent à l’office fédéral les prononcés et décisions de défrichement.40
 
 Section 2:
 
@@ -1698,58 +1707,48 @@ Art. 67
 
 Abrogation du droit en vigueur
 
-921.01
-
 Sont abrogés:
-a.
 
-l’ordonnance du 1er octobre 1965 concernant la haute surveillance de la Confédération sur la police des forêts35;
-
-b.
-
-l’ordonnance du 23 mai 1973 concernant l’éligibilité des agents forestiers supérieurs36;
-
-c.
-
-l’ordonnance du 28 novembre 1988 sur les mesures extraordinaires pour la
-conservation de la forêt37;
-
-d.
-
-les art. 2 à 5 de l’ordonnance du 16 octobre 1956 sur la protection des forêts38;
-
-e.
-
-l’arrêté du Conseil fédéral du 16 octobre 1956 concernant la provenance et
-l’utilisation de semences forestières et de plants forestiers39;
-
-f.
-
-l’ordonnance du 22 juin 1970 concernant des crédits d’investissement pour
-l’économie forestière en montagne40.
-
-Art. 68
-
-Modification du droit en vigueur
-
-1. L’ordonnance du 28 mars 1990 sur la délégation de compétences41 est modifiée
-comme il suit:
-Art. 5, let. a
-Abrogée
-2. L’ordonnance du 1er novembre 1989 sur la communication42 est modifiée comme
-il suit:
-Art. 3, ch. 24
-...
-
-35
-36
-37
-38
 39
 40
 41
 42
+43
+44
+45
+46
 
+a.
+
+l’ordonnance du 1er octobre 1965 concernant la haute surveillance de la Confédération sur la police des forêts41;
+
+b.
+
+l’ordonnance du 23 mai 1973 concernant l’éligibilité des agents forestiers supérieurs42;
+
+c.
+
+l’ordonnance du 28 novembre 1988 sur les mesures extraordinaires pour la
+conservation de la forêt43;
+
+d.
+
+les art. 2 à 5 de l’ordonnance du 16 octobre 1956 sur la protection des forêts44;
+
+e.
+
+l’arrêté du Conseil fédéral du 16 octobre 1956 concernant la provenance et
+l’utilisation de semences forestières et de plants forestiers45;
+
+f.
+
+l’ordonnance du 22 juin 1970 concernant des crédits d’investissement pour
+l’économie forestière en montagne46.
+
+Introduit par le ch. II 17 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
+Introduit par le ch. II 17 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
 [RO 1965 869, 1971 1193, 1977 2273 ch. I 18.1, 1985 670 ch. I 3 685 ch. I 6 2022]
 [RO 1973 964, 1987 608 art. 16 al. 1 let. e]
 [RO 1988 2057, 1990 874 ch. I, II]
@@ -1757,20 +1756,29 @@ Art. 3, ch. 24
 1989 1124 art. 2 ch. 2, 1992 1749 ch. II 4. RO 1993 104 art. 42 let. a]
 [RO 1956 1311, 1959 1682, 1975 402 ch. I 15, 1987 2540]
 [RO 1970 764, 1978 1819]
-[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 243 annexe ch. 4
-291 annexe ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let. c]
-[RO 1989 2328, 1990 574 art. 5 al. 2, 1992 23 art. 16, 1993 2045 art. 9]
 
 25
 
 921.01
 
+Art. 68
+
 Forêts
 
-3. L’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement43 est modifiée comme il suit:
+Modification du droit en vigueur
+
+1. L’ordonnance du 28 mars 1990 sur la délégation de compétences47 est modifiée
+comme il suit:
+Art. 5, let. a
+Abrogée
+2. L’ordonnance du 1er novembre 1989 sur la communication48 est modifiée comme
+il suit:
+Art. 3, ch. 24
+...
+3. L’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement49 est modifiée comme il suit:
 Art. 21, al. 1, let. a
 ...
-4. L’ordonnance du 9 juin 1986 sur les substances44 est modifiée comme il suit:
+4. L’ordonnance du 9 juin 1986 sur les substances50 est modifiée comme il suit:
 Annexe 4.3, ch. 3, al. 3
 ...
 Annexe 4.5, ch. 33, al. 3
@@ -1785,23 +1793,36 @@ Art. 69
 art. 60 à 64 et 67, let. f.
 2 Les art. 60 à 64 et 67, let. f, entrent en vigueur le 1er janvier 1994.
 
-Disposition transitoire de la modification du 2 février 200045
-Les demandes de défrichement pendantes le 1er janvier 2000 qui portent sur des ouvrages ressortissant de la compétence cantonale sont régies par l’ancien droit.
-
-43
-44
-45
+47
+48
+49
+50
 
 26
 
+[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3, 2000 243 annexe ch. 4
+291 annexe ch. II 3 1239 art. 12 ch. 2 1837 art. 19 ch. 2. RO 2001 267 art. 32 let. c]
+[RO 1989 2328, 1990 574 art. 5 al. 2, 1992 23 art. 16, 1993 2045 art. 9]
 RS 814.011. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 814.013. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-RO 2000 703
+
+Ordonnance sur les forêts
 
 921.01
 
-Ordonnance sur les forêts
+Disposition transitoire de la modification du 2 février 200051
+Les demandes de défrichement pendantes le 1er janvier 2000 qui portent sur des ouvrages ressortissant de la compétence cantonale sont régies par l’ancien droit.
+
+51
+
+RO 2000 703
+
+27
+
+921.01
+
+Forêts
 
 Annexe
 
@@ -1848,7 +1869,7 @@ VSR= valeur de référence pour la Confédération, pour une capacité financiè
 
 Echelonnement de l’aide financière et de l’indemnité
 jusqu’à 50 % des coûts, selon la capacité financière du canton
-Tableau 246
+Tableau 252
 Capacité financière
 
 forte
@@ -1892,7 +1913,9 @@ Ces tableaux constituent la base pour déterminer le taux des subventions fédé
 selon la capacité financière du canton.
 Les valeurs de référence indiquées dans ces tableaux signifient:
 
-46
+52
+
+28
 
 a.
 
@@ -1904,11 +1927,3 @@ pour le canton: taux de subvention cantonale déclenchant le versement de la
 subvention fédérale la plus élevée, pour une capacité financière donnée.
 
 RO 1994 292
-
-27
-
-921.01
-
-28
-
-Forêts
