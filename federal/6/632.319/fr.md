@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20041201-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -108,19 +108,30 @@ Les taux des droits de douane figurant dans les annexes de la présente ordonnan
 s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées dans
 les protocoles des accords mentionnés dans le préambule et dans les annexes des
 arrangements mentionnés dans le préambule.
+Art. 4a7
+
+Préférences douanières selon l’emploi
+
+Si l’octroi d’une préférence douanière dépend de l’emploi auquel les marchandises
+sont destinées, l’art. 40 de l’ordonnance du 10 juillet 1926 relative à la loi sur les
+douanes8 s’applique.
 Art. 5
 
 Modification de la présente ordonnance
 
 Le Département fédéral de l’économie est habilité à modifier les annexes dans la
 mesure où cette compétence ressort d’une loi ou d’une ordonnance.
-
 6
+7
+8
 
 2
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte
 de cette modification dans tout le présent texte.
+Introduit par le ch. III 1 de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4599).
+RS 631.01
 
 Marchandises dans le trafic avec les Etats ayant conclu
 des accords de libre-échange
@@ -134,44 +145,44 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 25 mars 19927 sur les droits de douane applicables aux marchandises dans le trafic avec la Turquie;
+l’ordonnance du 25 mars 19929 sur les droits de douane applicables aux marchandises dans le trafic avec la Turquie;
 
 b.
 
-l’ordonnance du 24 juin 19928 sur les droits de douane applicables aux marchandises dans le trafic avec la République fédérative tchèque et slovaque;
+l’ordonnance du 24 juin 199210 sur les droits de douane applicables aux marchandises dans le trafic avec la République fédérative tchèque et slovaque;
 
 c.
 
-l’ordonnance du 14 décembre 19929 sur les droits de douane applicables aux
-marchandises dans le trafic avec Israël;
+l’ordonnance du 14 décembre 199211 sur les droits de douane applicables
+aux marchandises dans le trafic avec Israël;
 
 d.
 
-l’ordonnance du 31 mars 199310 sur les droits de douane applicables aux
+l’ordonnance du 31 mars 199312 sur les droits de douane applicables aux
 marchandises dans le trafic avec les Etats Baltes (Estonie, Lettonie, Lituanie);
 
 e.
 
-l’ordonnance du 26 avril 199311 sur les droits de douane applicables aux
+l’ordonnance du 26 avril 199313 sur les droits de douane applicables aux
 marchandises dans le trafic avec la Roumanie;
 
 f.
 
-l’ordonnance du 14 juin 199312 sur les droits de douane applicables aux marchandises dans le trafic avec la Bulgarie;
+l’ordonnance du 14 juin 199314 sur les droits de douane applicables aux marchandises dans le trafic avec la Bulgarie;
 
 g.
 
-l’ordonnance du 30 septembre 199313 sur les droits de douane applicables
+l’ordonnance du 30 septembre 199315 sur les droits de douane applicables
 aux marchandises dans le trafic avec la Hongrie;
 
 h.
 
-l’ordonnance du 12 novembre 199314 sur les droits de douane applicables
+l’ordonnance du 12 novembre 199316 sur les droits de douane applicables
 aux marchandises dans le trafic avec la Pologne;
 
 i.
 
-l’ordonnance du 14 mars 199415 sur les droits de douane applicables aux
+l’ordonnance du 14 mars 199417 sur les droits de douane applicables aux
 marchandises provenant des Iles Féroé.
 
 Art. 7
@@ -180,8 +191,6 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-7
-8
 9
 10
 11
@@ -189,6 +198,8 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 13
 14
 15
+16
+17
 
 [RO 1992 823 1315 art. 5 ch. 3, 1994 1430 art. 5]
 [RO 1992 1315, 1994 1430 art. 7]
@@ -206,33 +217,30 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 
 Régime tarifaire AELE
 
-Annexe 116
+Annexe 118
 
 Liste des accords ainsi que des arrangements sous forme
 d’un échange de lettres cités au préambule
 Art. 3 à 6 de l’accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie
-(TR) 17,
+(TR) 19,
 Arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la
-Confédération suisse et la Turquie relatif au commerce des produits agricoles18,
+Confédération suisse et la Turquie relatif au commerce des produits agricoles20,
 Art. 3 à 6 de l’accord du 17 septembre 1992 entre les Etats de l’AELE et Israël
-(IL)19,
+(IL)21,
 Arrangement du 17 septembre 1992 sous forme d’un échange de lettres entre la
-Confédération suisse et Israël relatif au commerce des produits agricoles20,
-Art. 3 à 7 de l’accord du 10 décembre 1992 entre les Etats de l’AELE et la Roumanie (RO)21,
-Arrangement du 12 mars 1993 sous forme d’un échange de lettres entre la Confédération suisse et la Roumanie relatif au commerce des produits agricoles22,
+Confédération suisse et Israël relatif au commerce des produits agricoles22,
+Art. 3 à 7 de l’accord du 10 décembre 1992 entre les Etats de l’AELE et la Roumanie (RO)23,
+Arrangement du 12 mars 1993 sous forme d’un échange de lettres entre la Confédération suisse et la Roumanie relatif au commerce des produits agricoles24,
 Art. 3 à 7 de l’accord du 29 mars 1993 entre les Etats de l’AELE et la République de
-Bulgarie (BG)23,
-Arrangement du 29 mars 1993 sous forme d’un échange de lettres entre la Confédération suisse et la République de Bulgarie relatif au commerce des produits agricoles24,
+Bulgarie (BG)25,
+Arrangement du 29 mars 1993 sous forme d’un échange de lettres entre la Confédération suisse et la République de Bulgarie relatif au commerce des produits agricoles26,
 Art. 3 et 4 de l’accord du 12 janvier 1994 entre les Gouvernements de la Suisse, du
 Danemark et des Iles Féroé sur le libre-échange entre la Suisse et les Iles Féroé
-(FO)25,
+(FO)27,
 Art. 3 à 7 de l’accord du 19 juin 1997 entre les Etats de l’AELE et le Royaume du
-Maroc (MA)26,
-Arrangement du 19 juin 1997 sous forme d’un échange de lettres entre la Confédération suisse et le Royaume du Maroc relatif au commerce des produits agricoles27,
-Art. 3 à 7 de l’accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et
-l’OLP agissant pour le compte de l’Autorité palestinienne (PS)28,
-16
-17
+Maroc (MA)28,
+Arrangement du 19 juin 1997 sous forme d’un échange de lettres entre la Confédération suisse et le Royaume du Maroc relatif au commerce des produits agricoles29,
+
 18
 19
 20
@@ -243,6 +251,8 @@ l’OLP agissant pour le compte de l’Autorité palestinienne (PS)28,
 25
 26
 27
+28
+29
 
 4
 
@@ -265,31 +275,31 @@ des accords de libre-échange
 
 632.319
 
+Art. 3 à 7 de l’accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et
+l’OLP agissant pour le compte de l’Autorité palestinienne (PS)30,
 Arrangement du 30 novembre 1998 sous forme d’un échange de lettres entre la
 Confédération suisse et l’Autorité palestinienne relatif au commerce des produits
-agricoles29,
+agricoles31,
 Art. 3 à 7 de l’accord du 19 juin 2000 entre les Etats de l’AELE et la République de
-Macédoine (MK)30,
-Arrangement du 19 juin 2000 sous forme d’un échange de lettres entre la Confédération suisse et la République de Macédoine relatif au commerce des produits agricoles31,
+Macédoine (MK)32,
+Arrangement du 19 juin 2000 sous forme d’un échange de lettres entre la Confédération suisse et la République de Macédoine relatif au commerce des produits agricoles33,
 Art. 3 à 7 de l’accord du 27 novembre 2000 entre les Etats de l’AELE et le Mexique
-(MX)32,
-Accord agricole du 27 novembre 2000 entre la Confédération suisse et le Mexique33,
-Art. 3 à 7 de l’accord du 21 juin 2001 entre les Etats de l’AELE et la Croatie (HR)34,
-Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la Confédération suisse et la Croatie35,
+(MX)34,
+Accord agricole du 27 novembre 2000 entre la Confédération suisse et le Mexique35,
+Art. 3 à 7 de l’accord du 21 juin 2001 entre les Etats de l’AELE et la Croatie (HR)36,
+Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la Confédération suisse et la Croatie37,
 Art. 4 à 8 de l’accord du 21 juin 2001 entre les Etats de l’AELE et le Royaume de
-Jordanie (JO)36,
-Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la Confédération suisse et le Royaume de Jordanie37,
+Jordanie (JO)38,
+Arrangement du 21 juin 2001 sous forme d’un échange de lettres entre la Confédération suisse et le Royaume de Jordanie39,
 Art. 3 à 11 de l’accord du 26 juin 2002 entre les Etats de l’AELE et la République de
-Singapour (SG) 38,
+Singapour (SG) 40,
 Accord agricole du 26 juin 2002 entre la Confédération suisse et la République de
-Singapour39,
+Singapour41,
 Art. 4 à 15 de l’accord du 26 juin 2003 entre les Etats de l’AELE et la République
-du Chili (CL)40,
+du Chili (CL)42,
 Accord agricole du 26 juin 2003 entre la Confédération suisse et la République du
-Chili41.
+Chili43.
 
-28
-29
 30
 31
 32
@@ -302,6 +312,8 @@ Chili41.
 39
 40
 41
+42
+43
 
 FF 1999 1144
 FF 1999 1182
@@ -324,7 +336,7 @@ FF 2003 6621
 
 Régime tarifaire AELE
 
-Annexe 242
+Annexe 244
 N° du tarif
 
 Taux préférentiels
@@ -371,8 +383,8 @@ moins
 12 10
 12 91
 12 91
-42
-43
+44
+45
 
 6
 
@@ -448,7 +460,7 @@ SG, CL
 SG, CL
 BG
 TR, IL, RO, MX, SG, CL
-(TR, IL)43, RO, MX, SG, CL
+(TR, IL)45, RO, MX, SG, CL
 TR, IL, RO, MX, SG, CL
 TR, IL, RO, MX, SG, CL
 RO, BG,
@@ -682,11 +694,11 @@ exempt
 0407. 00 10
 0408. 91 10
 
-44
-45
 46
 47
 48
+49
+50
 
 8
 
@@ -734,13 +746,13 @@ exempt
 3.—
 16.—
 
-TR44, RO, BG, JO, CL
-(RO, BG,)44
+TR46, RO, BG, JO, CL
+(RO, BG,)46
 RO, BG, CL
 RO, BG, CL
 RO, BG, CL
-TR44, RO, BG,
-(RO, BG,)44
+TR46, RO, BG,
+(RO, BG,)46
 CL
 RO, BG, CL
 RO, BG, CL
@@ -749,13 +761,13 @@ RO, BG, CL
 TR, RO, BG, CL
 TR, RO, BG,
 CL
-TR44, RO, BG,
-(RO, BG)44
+TR46, RO, BG,
+(RO, BG)46
 CL
 RO, BG
 TR
-(RO, BG, MA, PS, MK, MX, HR, JO, SG, CL)45
-BG46
+(RO, BG, MA, PS, MK, MX, HR, JO, SG, CL)47
+BG48
 CL
 CL
 CL
@@ -772,8 +784,8 @@ HR
 HR
 MK, MX
 JO, CL
-MX47
-MX48
+MX49
+MX50
 CL
 
 foies
@@ -832,9 +844,9 @@ moins
 40 91
 40 99
 
-49
-50
 51
+52
+53
 
 38.—
 19.—
@@ -879,15 +891,15 @@ exempt
 20.—
 20.—
 
-MX48
+MX50
 CL
 TR, IL
 RO, BG, MK
 PS
-MX, CL, PS49
-MX50
+MX, CL, PS51
+MX52
 HR
-HR51
+HR53
 MX, SG, CL
 TR, IL, MX, SG
 TR, IL, MX, SG
@@ -1018,11 +1030,11 @@ exempt
 exempt
 exempt
 
-52
-53
 54
 55
 56
+57
+58
 
 10
 
@@ -1042,10 +1054,10 @@ exempt
 1.40
 3.—
 
-(TR, IL, MK)52
-CL52
+(TR, IL, MK)54
+CL54
 TR, IL
-CL53
+CL55
 MK
 TR, IL
 CL
@@ -1056,11 +1068,11 @@ TR, IL, RO, BG, MA, PS, MK, JO, CL
 MX
 TR, IL, RO, BG, MA, PS, MK, JO, CL
 MX
-SG54
+SG56
 MX
 MX
-MX, JO55
-SG54
+MX, JO57
+SG56
 TR, IL, RO, BG, MA, MX, JO, CL
 TR
 IL, RO, MA, MX, JO, CL
@@ -1076,13 +1088,13 @@ CL
 MA, MX, JO
 MA, PS, MK, JO, CL
 HR
-(TR, IL, RO, BG)56, MA, PS, MK, MX, HR, JO,
+(TR, IL, RO, BG)58, MA, PS, MK, MX, HR, JO,
 CL
-(TR, IL, RO, BG)56, MA, PS, MK, MX, HR, JO,
+(TR, IL, RO, BG)58, MA, PS, MK, MX, HR, JO,
 CL
-(TR, IL, RO, BG)56, MA, PS, MK, MX, HR, JO,
+(TR, IL, RO, BG)58, MA, PS, MK, MX, HR, JO,
 CL
-(TR, IL, RO, BG)56, MA, PS, MK, MX, HR, JO,
+(TR, IL, RO, BG)58, MA, PS, MK, MX, HR, JO,
 CL
 MA, MK, MX, HR, JO, SG, CL
 TR, IL, RO, MA, MK, MX, HR, JO, CL
@@ -1150,9 +1162,9 @@ moins
 10 30/10 31
 90 11/90 18
 90 21/90 28
-57
-58
 59
+60
+61
 
 exempt
 exempt
@@ -1225,18 +1237,18 @@ RO, BG, MA, MK, MX, HR, JO, CL
 RO, BG, MA, MK, MX, HR, JO, CL
 TR, IL, MA, MX, JO, CL
 RO
-TR, IL57, MA, MX, JO, CL
+TR, IL59, MA, MX, JO, CL
 RO
 IL, RO, MA, PS, MK, HR, JO, CL
-IL58, RO, MA, PS, MK, HR, JO, CL
+IL60, RO, MA, PS, MK, HR, JO, CL
 RO, MA, JO, CL
 RO, MA, JO, CL
 RO, MA, JO, CL
 RO, MA, MK, HR, JO, CL
 IL, MA, PS, HR, JO, CL
-IL59, MA, PS, HR, JO, CL
+IL61, MA, PS, HR, JO, CL
 IL, MA, HR, JO, CL
-IL59, MA, HR, JO, CL
+IL61, MA, HR, JO, CL
 MA, PS, HR, JO, CL
 MA, HR, JO, CL
 MA, HR, JO, CL
@@ -1304,8 +1316,8 @@ moins
 10 11
 20 10/20 11
 
-60
-61
+62
+63
 
 12
 
@@ -1374,38 +1386,38 @@ TR, IL, RO, BG, MA, PS, MK, MX, HR, JO
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO
 TR, IL, RO, BG, MA, MK, HR
 JO
-(TR, IL)56, MA, CL
+(TR, IL)58, MA, CL
 RO, BG
 RO, BG, MA, CL
-(TR, IL)56, MA, CL
+(TR, IL)58, MA, CL
 RO, BG
 RO, BG, MA, CL
-(TR, IL)56, MA, PS, MK, JO, CL
+(TR, IL)58, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)60, MA, PS, MK, JO, CL
+(TR, IL)62, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)61, MA, PS, MK, JO, CL
+(TR, IL)63, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)60, MA, PS, MK, JO, CL
+(TR, IL)62, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)61, MA, PS, MK, JO, CL
+(TR, IL)63, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)60, MA, PS, MK, JO, CL
+(TR, IL)62, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)61, MA, PS, MK, JO, CL
+(TR, IL)63, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)60, MA, PS, MK, JO, CL
+(TR, IL)62, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)61, MA, PS, MK, JO, CL
+(TR, IL)63, MA, PS, MK, JO, CL
 RO, BG
-(TR, IL)56, MA
+(TR, IL)58, MA
 RO
-(TR, IL)56, MA, CL
+(TR, IL)58, MA, CL
 RO
 RO, MA, CL
-(TR, IL)56, MA, CL
+(TR, IL)58, MA, CL
 RO
-(TR, IL)56, MA, HR, JO, CL
+(TR, IL)58, MA, HR, JO, CL
 RO
 RO, MA, HR, JO, CL
 MA, MX, HR, JO, CL
@@ -1453,8 +1465,6 @@ moins
 0712. 20 00
 31 00/39 00
 
-62
-63
 64
 65
 66
@@ -1463,6 +1473,8 @@ moins
 69
 70
 71
+72
+73
 
 3.50
 2.50
@@ -1509,8 +1521,8 @@ exempt
 MA
 HR
 JO, CL
-(TR, IL)56, MA, HR, JO, CL
-(TR, IL)62
+(TR, IL)58, MA, HR, JO, CL
+(TR, IL)64
 RO, BG, PS
 TR, IL, RO, BG, MA, PS, HR, JO, CL
 IL, MA, PS, HR, JO, CL
@@ -1528,19 +1540,19 @@ MA
 HR, JO, CL
 IL, MA, PS, HR, JO, CL
 TR, IL, MA, HR, CL
-JO63
-IL64, MA
+JO65
+IL66, MA
 HR, CL
-(TR, MA)65, IL66, PS76
-HR, JO65 + 67, CL
-JO68
+(TR, MA)67, IL68, PS78
+HR, JO67 + 69, CL
+JO70
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, MA, PS, JO, SG, CL
 TR, IL, MA, MX, JO, SG, CL
 MA, MX, JO
 TR
 TR
-(TR, IL, PS, JO)69, MA69 + 70, MX70, SG71
+(TR, IL, PS, JO)71, MA71 + 72, MX72, SG73
 RO
 TR, IL, BG, MA, MK, MX, CL
 TR, IL, RO, BG, MA, MX, SG, CL
@@ -1613,11 +1625,11 @@ moins
 50 18
 50 19
 50 99
-72
-73
 74
 75
 76
+77
+78
 
 14
 
@@ -1680,13 +1692,13 @@ exempt
 MK, CL
 MA
 IL, MA, MK
-(TR, IL, MA, MK)72
-CL73
-IL74
-(TR, IL, MA)72
-CL73
-IL74, RO75, MK
+(TR, IL, MA, MK)74
+CL75
 IL76
+(TR, IL, MA)74
+CL75
+IL76, RO77, MK
+IL78
 RO, BG
 RO, BG
 RO, BG,
@@ -1792,8 +1804,8 @@ exempt
 20 00
 
 40 00
-77
-78
+79
+80
 
 –.60
 exempt
@@ -1857,20 +1869,20 @@ TR, IL
 MA
 CL
 TR, IL, MX, SG, CL
-TR, IL, MA77, PS, MX, CL
-TR, IL, MA77, PS, MX, CL
-CL78
+TR, IL, MA79, PS, MX, CL
+TR, IL, MA79, PS, MX, CL
+CL80
 TR
 TR
-TR, (MA, SG)77, CL78
+TR, (MA, SG)79, CL80
 RO, BG
 RO, BG
-RO, BG, (MA, SG)77, MX, CL
+RO, BG, (MA, SG)79, MX, CL
 TR, RO, BG
 TR, RO, BG
-TR, RO, BG, (MA, SG)77, MX, CL
+TR, RO, BG, (MA, SG)79, MX, CL
 BG, MX, SG, CL
-TR, IL, MA77, MX, SG, CL
+TR, IL, MA79, MX, SG, CL
 TR, IL, MX, SG, CL
 MX, CL
 MX
@@ -1991,11 +2003,11 @@ exempt
 
 20 10
 
-79
-80
 81
 82
 83
+84
+85
 
 16
 
@@ -2017,9 +2029,9 @@ TR, IL, MA, MX, JO, SG, CL
 MX, JO, CL
 PS
 PS
-MX79
-JO80
-CL81
+MX81
+JO82
+CL83
 TR, IL, RO, BG, MA, PS, MX, JO, CL
 TR, IL, RO, BG, MA, MK, MX, JO, CL
 TR, IL, MX, SG, CL
@@ -2052,9 +2064,9 @@ RO, MA, MX, SG, CL
 MA, MX, HR, CL
 TR, IL, MA, MK, MX, SG, CL
 TR, IL, MA, MK, MX, SG, CL
-IL82, MA, MK, MX, JO, SG, CL
-(BG, MA, MX)83
-CL83
+IL84, MA, MK, MX, JO, SG, CL
+(BG, MA, MX)85
+CL85
 MA, MX
 CL
 
@@ -2115,11 +2127,11 @@ moins
 0907. 00 00
 0908. 10 10
 10 90
-84
-85
 86
 87
 88
+89
+90
 
 15.50
 exempt
@@ -2170,17 +2182,17 @@ exempt
 35.—
 35.—
 
-(MA, MX)83
-CL83
+(MA, MX)85
+CL85
 MA, CL
 TR, IL, MA, MX, SG, CL
-(MA, MK, SG) 83
+(MA, MK, SG) 85
 MX, CL
 TR, IL, MA, MX, SG, CL
-(RO, BG, MA, MX)84
-IL85, MA85 + 86, MX
-CL84
-CL87
+(RO, BG, MA, MX)86
+IL87, MA87 + 88, MX
+CL86
+CL89
 TR, IL, RO, BG, MA, MK, MX, SG, CL
 RO, BG, MA, MX, SG, CL
 RO, BG, MA, MX, SG, CL
@@ -2189,11 +2201,11 @@ CL
 RO, BG, MK
 RO, BG, MX, SG, CL
 MX, SG, CL
-(TR, IL)88
-(TR, IL, MK)88
+(TR, IL)90
+(TR, IL, MK)90
 MK
-(TR, IL)88
-(TR, IL)88
+(TR, IL)90
+(TR, IL)90
 MK
 TR, IL, MA, MX, JO, SG, CL
 MX
@@ -2282,9 +2294,9 @@ moins
 12 90
 13 10
 13 20
-89
-90
 91
+92
+93
 
 18
 
@@ -2370,8 +2382,8 @@ TR, IL
 TR, IL
 TR, IL, MK
 TR, IL
-(TR, IL)89
-(TR, IL)89
+(TR, IL)91
+(TR, IL)91
 MA
 MA
 MA
@@ -2379,7 +2391,7 @@ TR, IL
 TR, IL
 TR, IL
 TR, IL
-TR90, IL91
+TR92, IL93
 HR
 HR
 HR
@@ -2654,10 +2666,10 @@ exempt
 
 exempt
 
-92
-93
 94
 95
+96
+97
 
 20
 
@@ -2679,7 +2691,7 @@ TR, IL, MA, MX, HR, SG, CL
 TR, BG, MA, MX, HR, CL
 MX, HR, CL
 MX, SG, CL
-MX, HR, JO92, SG, CL
+MX, HR, JO94, SG, CL
 MX
 MX, CL
 MX, CL
@@ -2690,14 +2702,14 @@ TR, IL, MA, MX
 TR, IL, MA, MX, CL
 TR, IL, MA, MX, CL
 TR, IL, MA, MX
-TR, IL93, MX, CL
+TR, IL95, MX, CL
 MX
 MX
 MX
 TR, IL, MX, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO)94, MX, SG,
+(TR, IL, RO, BG, MA, PS, MK, JO)96, MX, SG,
 CL
-(TR, IL, RO, BG, MA, PS, MK, JO)94, MX, SG,
+(TR, IL, RO, BG, MA, PS, MK, JO)96, MX, SG,
 CL
 TR, IL, MX, SG
 TR, IL, MX, SG
@@ -2711,9 +2723,9 @@ TR, IL, MX, CL
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)95
+JO, SG, CL)97
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)95
+JO, SG, CL)97
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL
 
@@ -2824,9 +2836,9 @@ exempt
 exempt
 exempt
 
-96
-97
 98
+99
+100
 
 5.50
 5.50
@@ -2836,51 +2848,51 @@ exempt
 5.50
 
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)95
+JO, SG, CL)97
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)95
+JO, SG, CL)97
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)95
+JO, SG, CL)97
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)95
+JO, SG, CL)97
 TR, IL
 TR, IL
-(TR, IL)96
-(TR, IL)96
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
+(TR, IL)98
+(TR, IL)98
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
 TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO)95, JO97
-(TR, IL, MA, JO)98, PS, HR
+(TR, IL, MA, JO)97, JO99
+(TR, IL, MA, JO)100, PS, HR
 CL
-(TR, IL, MA, JO)95
-(TR, IL, MA, JO)98, PS, HR
+(TR, IL, MA, JO)97
+(TR, IL, MA, JO)100, PS, HR
 CL
 TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO)95
-(TR, IL, MA, JO)98, PS, HR
+(TR, IL, MA, JO)97
+(TR, IL, MA, JO)100, PS, HR
 CL
-(TR, IL, MA, JO)95
-(TR, IL, MA, JO)98, PS, HR
+(TR, IL, MA, JO)97
+(TR, IL, MA, JO)100, PS, HR
 CL
-(TR, IL, MA)95
-(TR, IL, MA)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
+(TR, IL, MA)97
+(TR, IL, MA)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
 
 huile de pied de bœuf, graisses d’os et huiles d’os, pour usages techniques
 pour l’alimentation humaine: dans les limites d’un contingent tarifaire annuel de 200 t
@@ -2991,8 +3003,8 @@ exempt
 
 exempt
 
-99
-100
+101
+102
 
 exempt
 
@@ -3000,57 +3012,57 @@ exempt
 12.—
 12.—
 
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
-(TR, IL)95
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
+(TR, IL)97
 IL
-(TR, MA)95
+(TR, MA)97
 IL
-(TR, MA)95
+(TR, MA)97
 IL
-(TR, IL)95
-(TR, IL)95
+(TR, IL)97
+(TR, IL)97
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL)99
-(TR, IL, RO, BG, FO)95, (MA, PS, MK, MX,
-HR, JO, SG, CL)100
-(TR, IL, RO, BG, FO)95, (MA, PS, MK, MX,
-HR, JO, SG, CL)100
+JO, SG, CL)101
+(TR, IL, RO, BG, FO)97, (MA, PS, MK, MX,
+HR, JO, SG, CL)102
+(TR, IL, RO, BG, FO)97, (MA, PS, MK, MX,
+HR, JO, SG, CL)102
 (TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
-CL)101
+CL)103
 
 entièrement fabriqués à partir de poissons ou de mammifères marins
 pour usages techniques, entièrement fabriqués à partir de poissons ou de mammifères
 marins
-101 huile de ricin hydrogénée (résine opal)
+103 huile de ricin hydrogénée (résine opal)
 
 22
 
@@ -3137,10 +3149,10 @@ exempt
 exempt
 exempt
 
-102
-103
 104
 105
+106
+107
 
 2.—
 5.—
@@ -3155,28 +3167,28 @@ exempt
 25.—
 25.—
 
-(TR, IL)95
+(TR, IL)97
 (TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
-CL)101
-(TR, IL)95
+CL)103
+(TR, IL)97
 (TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
-CL)101
+CL)103
 TR, IL
-(TR, IL, SG)95
+(TR, IL, SG)97
 TR, IL
 TR, IL
 TR, IL
 (TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
-CL)102
+CL)104
 TR, IL, (RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL)102
+SG, CL)104
 TR, IL, SG, CL
 TR, IL, MX, SG, CL
 TR, IL, MX, SG, CL
 TR, IL, MX, SG, CL
 TR, IL, MX, SG, CL
 TR, IL, MX, SG, CL
-(TR, IL)103, MX, SG
+(TR, IL)105, MX, SG
 HR
 CL
 HR, CL
@@ -3188,11 +3200,11 @@ TR
 IL, HR
 CL
 CL
-IL104, HR
+IL106, HR
 CL
 RO, HR
 TR, IL, (RO, BG, FO, MA, PS, MK, HR, JO,
-SG, CL)105
+SG, CL)107
 MX
 
 linoxyne
@@ -3272,8 +3284,8 @@ em
 1904. 10 10
 10 90
 
-106
-107
+108
+109
 
 24
 
@@ -3320,7 +3332,7 @@ TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL
 TR, IL, MX
 TR, IL, HR
-(TR, IL, MX)106, HR
+(TR, IL, MX)108, HR
 MX, SG
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, FO, MA, PS, MK, MX, JO,
@@ -3343,15 +3355,15 @@ TR, IL, MX, SG
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)107
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)109
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)107
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)109
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)107
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)109
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)107
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)109
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
@@ -3403,12 +3415,12 @@ moins
 90 49
 90 69
 
-108
-109
 110
 111
 112
 113
+114
+115
 
 em
 110.—
@@ -3459,7 +3471,7 @@ em
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)108
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)110
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
@@ -3467,8 +3479,8 @@ TR, IL, RO, BG, MA, PS, MK, MX, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, MK, MX, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, MA)109, (IL, PS, JO)65, MK110 + 109, HR
-TR69 + 110, (MA, MX)69, (IL, PS)111
+(TR, MA)111, (IL, PS, JO)67, MK112 + 111, HR
+TR71 + 112, (MA, MX)71, (IL, PS)113
 TR, IL, BG, MA, MK
 JO
 TR, IL, BG, MA, MK
@@ -3485,17 +3497,17 @@ MA, MX
 HR
 TR, IL, MA, PS, HR, JO
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(MA, MK)112
+(MA, MK)114
 HR
-(MA)112, MK112 + 113
+(MA)114, MK114 + 115
 HR
 TR, IL, MA, MX
 HR, CL
 TR, IL, MA, PS, HR, JO
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(MA, MK)112
+(MA, MK)114
 HR
-(MA)112, MK112 + 113
+(MA)114, MK114 + 115
 HR
 
 grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits
@@ -3564,13 +3576,13 @@ exempt
 92 99
 99 11
 
-114
-115
 116
 117
 118
 119
 120
+121
+122
 
 26
 
@@ -3616,29 +3628,29 @@ CL
 TR, IL, MA, PS, HR, JO, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 MX
-(TR, IL, PS, MK)114, MA115, MX69
+(TR, IL, PS, MK)116, MA117, MX71
 HR
-(TR, IL)114, MA115, MK113 + 114
+(TR, IL)116, MA117, MK115 + 116
 HR
-(TR, IL, PS, MK)114, MA115, MX69
+(TR, IL, PS, MK)116, MA117, MX71
 HR
-(TR, IL)114, MA115, MK113 + 114, MX69
+(TR, IL)116, MA117, MK115 + 116, MX71
 HR
 TR, IL, MA, MK, MX, SG, CL
-(TR, IL)116
-IL85, (MA, MK)117
-JO85
-(TR, IL)116
-(TR, IL, CL)88
+(TR, IL)118
+IL87, (MA, MK)119
+JO87
+(TR, IL)118
+(TR, IL, CL)90
 TR, IL, MK, JO, SG, CL
-TR118, JO
+TR120, JO
 TR, IL, MK, JO, SG, CL
-(TR, IL)116
+(TR, IL)118
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 MX
 TR, IL, MA, MK, MX, SG, CL
 TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA, MK)119, MX
+(TR, IL, MA, MK)121, MX
 CL
 TR, IL, MA, MX
 MK, SG, CL
@@ -3646,8 +3658,8 @@ IL, MA, MK, MX
 CL
 MA, MK, MX
 TR, IL, RO, BG, MA, PS, MK, MX, JO, SG, CL
-TR, IL, MA120, MK, MX, SG, CL
-TR, IL, MA120, MK
+TR, IL, MA122, MK, MX, SG, CL
+TR, IL, MA122, MK
 TR, IL, MA, MK, MX, SG, CL
 
 piments du genre Capsicum, câpres et artichauts
@@ -3710,10 +3722,10 @@ exempt
 80 81
 80 89
 
-121
-122
 123
 124
+125
+126
 
 35.—
 exempt
@@ -3774,23 +3786,23 @@ exempt
 5.60
 
 MA, MK
-(TR, IL)121
+(TR, IL)123
 TR, IL, MA, MK, MX, SG, CL
 MA
 MK
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-(TR, IL, MA, PS, JO, SG)122, MX, CL
-(IL, MA, PS)122, MX
-JO122
+(TR, IL, MA, PS, JO, SG)124, MX, CL
+(IL, MA, PS)124, MX
+JO124
 MX
 MX
 TR, IL, MA, PS, MX, JO, SG, CL
-(IL, MA, PS)122, MX
-JO122
+(IL, MA, PS)124, MX
+JO124
 MX
 JO
 TR, IL, MA, MX, JO, SG
-(IL, MA)122, MX
+(IL, MA)124, MX
 JO
 MA, MX, SG, CL
 MX
@@ -3811,15 +3823,15 @@ MX
 TR, IL, BG, MA, PS, MK, CL
 MA, MK, MX
 TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA)123
+(TR, IL, MA)125
 MK, MX
 TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA)123
+(TR, IL, MA)125
 MK, MX
 MA, MK
 MA, MK, MX
 TR, IL, MK, MX, SG, CL
-(TR, IL)124 , MX
+(TR, IL)126, MX
 MK
 
 bananes
@@ -3917,12 +3929,12 @@ exempt
 2202. 10 00
 90 90
 
-125
-126
 127
 128
 129
 130
+131
+132
 
 28
 
@@ -3934,19 +3946,19 @@ exempt
 5.—
 
 TR, IL, MK, MX, SG, CL
-(TR, IL)124, MX
+(TR, IL)126, MX
 MK
 TR, IL
 CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, MX, SG, CL
 TR, IL, RO, BG, MA,PS, MK, JO, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)125
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)126
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)127
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)128
 TR, IL, HR
 TR, IL, MK, MX, HR, SG, CL
-(TR, IL, RO, BG)127
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)127
+(TR, IL, RO, BG)129
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)129
 MX, CL
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
 SG, CL
@@ -3957,7 +3969,7 @@ SG, CL
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
 SG, CL
 MX
-(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)128
+(TR, IL, RO, BG, MA, PS, MK, JO, SG, CL)130
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
@@ -3970,9 +3982,9 @@ TR, IL, RO, BG, MA, PS, MK, MX, JO, SG, CL
 TR, IL, FO, MA, MK, MX, SG
 TR, IL, FO, MA, MX
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR129, MX
+TR131, MX
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL
-TR130
+TR132
 
 autres succédanés torréfiés du café et leurs extraits, essences et concentrés, entiers ou en
 morceaux
@@ -4097,7 +4109,7 @@ CL
 MX
 CL
 HR, SG, CL
-(TR, IL, RO, BG, MA, PS, MK, SG)131, HR
+(TR, IL, RO, BG, MA, PS, MK, SG)133, HR
 MX, CL
 MX, HR, SG, CL
 CL
@@ -4106,10 +4118,10 @@ MX
 CL
 HR
 MX
-TR132
-(TR, IL, RO, BG, MA, PS, MK, SG, CL)133, HR
-CL134
-(TR, IL, RO, BG, FO, MA, PS, MK, HR, JO)45,
+TR134
+(TR, IL, RO, BG, MA, PS, MK, SG, CL)135, HR
+CL136
+(TR, IL, RO, BG, FO, MA, PS, MK, HR, JO)47,
 MX, SG, CL
 RO, BG, FO, MA, PS, MK, HR, JO, SG, CL
 TR, IL, MX
@@ -4118,15 +4130,15 @@ TR, IL, MX
 TR, IL, MX
 TR, IL, MX
 
-131
-132
 133
+134
+135
 
 sucrées ou contenant des œufs
 raki
 liqueurs et autres boissons spiritueuses sucrées, même aromatisées: sucrées ou contenant
 des œufs
-134 ne contenant pas de sucre ni des œufs
+136 ne contenant pas de sucre ni des œufs
 
 29
 
@@ -4200,9 +4212,9 @@ exempt
 exempt
 
 3501. 90 10
-135
-136
 137
+138
+139
 
 30
 
@@ -4266,8 +4278,8 @@ TR, IL, BG, MX, SG
 TR, IL, BG, MX, SG, CL
 TR, IL, BG, MX, SG
 MX
-TR135
-TR136
+TR137
+TR138
 SG
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL
@@ -4282,7 +4294,7 @@ TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL
-(TR, IL, RO, BG, FO, MA, PS, MK, JO)137
+(TR, IL, RO, BG, FO, MA, PS, MK, JO)139
 
 dans les limites d’un contingent tarifaire annuel de 13 310 kg net
 dans les limites d’un contingent tarifaire annuel de 5445 kg net
@@ -4358,9 +4370,9 @@ exempt
 19 90
 70 00
 
-138
-139
 140
+141
+142
 
 80.—
 
@@ -4380,12 +4392,12 @@ exempt
 exempt
 exempt
 
-(TR, IL, RO, BG, FO, MA, PS, MK, JO)137
-(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)138
-(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)138
-(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)138
-(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)138
-(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)138,
+(TR, IL, RO, BG, FO, MA, PS, MK, JO)139
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)140
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)140
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)140
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)140
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)140,
 CL
 TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
@@ -4405,8 +4417,8 @@ JO, SG, CL
 
 –.50
 
-(TR, IL, RO, BG, FO, MA, PS)139
-(TR, IL, RO, BG, FO, MA, PS)140
+(TR, IL, RO, BG, FO, MA, PS)141
+(TR, IL, RO, BG, FO, MA, PS)142
 TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
 CL
 TR, IL, RO, BG, FO, MA, PS
@@ -4437,7 +4449,7 @@ TR, IL, MK, HR, JO, SG, CL
 
 impropre ou rendue impropre à la consommation humaine
 amidons estérifiés ou éthérifiés
-autres que ceux de la note 139
+autres que ceux de la note 141
 
 31
 
