@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20001001-de-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20001101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 3. Oktober 2000)
+vom 7. Dezember 1998 (Stand am 31. Oktober 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 5, 24 Absatz 1, 177
@@ -6192,8 +6192,8 @@ Samen von Stieren
 
 Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuhr (SR
 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), der V des EVD vom
-14. Febr. 2000 (AS 2000 620), Ziff. I der V vom 31. Mai 2000 (AS 2000 1488) und der
-V des BLW vom 18. Sept. 2000 (AS 2000 2378).
+14. Febr. 2000 (AS 2000 620), Ziff. I der V vom 31. Mai 2000 (AS 2000 1488), der V
+des BLW vom 18. Sept. 2000 (AS 2000 2378) und vom 17. Okt. 2000 (AS 2000 2580).
 
 39
 
@@ -6700,6 +6700,8 @@ Vorübergehende Erhöhung des
 Zollkontingentes für das Jahr 2000
 Vorübergehende Erhöhung des
 Zollkontingentes für das Jahr 2000
+Vorübergehende Erhöhung des
+Zollkontingentes für das Jahr 2000
 andere Fettstoffe aus der Milch
 «Fontalkontingent»
 
@@ -6713,6 +6715,7 @@ andere Fettstoffe aus der Milch
 
 07.41.1
 07.41.2
+07.41.3
 
 44
 
@@ -6722,6 +6725,8 @@ andere Fettstoffe aus der Milch
 1091
 0405. 1011
 1091
+0405 1011
+1091
 0405. 9010
 ex 0406. 9051
 ex
@@ -6729,9 +6734,6 @@ ex
 0401. 3010
 3020
 0402. 1000
-2120
-2920
-9110
 
 [4]
 200
@@ -6740,6 +6742,7 @@ ex
 1100
 2000
 1000
+2500
 10
 2 624
 [7]
@@ -6767,6 +6770,9 @@ Zollkontingentes
 (Tonnen)
 [1]
 
+2120
+2920
+9110
 9120
 9910
 9920
