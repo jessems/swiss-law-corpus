@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordonnance de l'OFAG du 2 décembre 2003 concernant les pays exemptés de la déclaration obligatoire selon l'ordonnance agricole sur la déclaration (Liste des pays OAgrD)"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040701-fr-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 concernant les pays exemptés de la déclaration obligatoire
 selon l’ordonnance agricole sur la déclaration
 (Liste des pays OAgrD)
-du 2 décembre 2003 (Etat le 27 juillet 2004)
+du 2 décembre 2003 (Etat le 10 août 2004)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 7, al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration1,
@@ -76,35 +76,74 @@ Base légale
 
 Catégorie animale
 
+Interdiction
+équivalente pour
+
 Allemagne
-Autriche
-Belgique
-Danemark
-Espagne
-Finlande
-France
-Grèce
-Irlande
-Italie
-Luxembourg
-Pays-Bas
-Portugal
-Royaume-Uni
-Suède
-
 Directive 70/524/CEE du
-Conseil du 23 novembre 1970
-
 bovins, chevaux,
-hormones et
+Autriche
+Conseil du 23 novembre 1970
 moutons, chèvres,
-SPAM
+Belgique
 gibier d’élevage à
-onglons, pintades,
+Chypre DaneDirective 96/22/CE du Conseil, onglons, pintades,
+mark
+du 29 avril 1996, concernant
 oies, canards, pigeons,
+Espagne
+l’interdiction d’utilisation de
 cailles d’élevage
+Estonie
+certaines substances à effet
+Finlande
+hormonal ou thyréostatique et
+France
+des substances β-agonistes dans
+Grèce
+les spéculations animales et abroHongrie
+geant les directives 81/602/CEE,
+Irlande
+88/146/CEE et 88/299/CEE
+Italie
+Lettonie
+Directive 96/22/CE du Conseil, porcs, poules à
+Lituanie Luxem- du 29 avril 1996, concernant
+l’engrais, dindes à
+bourg
+l’interdiction d’utilisation de
+l’engrais, lapins
+Malte
+certaines substances à effet
+domestiques
+Pays-Bas
+hormonal ou thyréostatique et
+Pologne
+des substances β-agonistes dans
+Portugal
+les spéculations animales et abroRoyaume-Uni
+geant les directives 81/602/CEE,
+Slovaquie
+88/146/CEE et 88/299/CEE
+Slovénie
+Suède
+Règlement (CEE) n° 2092/91
+porcs,
+République
+du Conseil du 24 juin 1991
+poules à l’engrais,
+tchèque
+dindes à l’engrais,
+issus de la production
+biologique
+
+hormones et
+SPAM
 
 Afrique du Sud
+
+hormones et
+SPAM
 
 Argentine
 
@@ -112,40 +151,7 @@ Argentine
 
 2
 
-Directive 96/22/CE du Conseil,
-du 29 avril 1996, concernant
-l’interdiction d’utilisation de
-certaines substances à effet
-hormonal ou thyréostatique et
-des substances β-agonistes dans
-les spéculations animales et abrogeant les directives 81/602/CEE,
-88/146/CEE et 88/299/CEE
-
-Interdiction
-équivalente pour
-
-Directive 96/22/CE du Conseil, porcs, poules à
-du 29 avril 1996, concernant
-l’engrais, dindes à
-l’interdiction d’utilisation de
-l’engrais, lapins
-certaines substances à effet
-domestiques
-hormonal ou thyréostatique et
-des substances β-agonistes dans
-les spéculations animales et abrogeant les directives 81/602/CEE,
-88/146/CEE et 88/299/CEE
-
 hormones
-
-Règlement (CEE) n° 2092/91
-du Conseil du 24 juin 1991
-
-porcs,
-poules à l’engrais,
-dindes à l’engrais,
-issus de la production
-biologique
 
 hormones et
 SPAM
@@ -156,9 +162,6 @@ remedies act 36 of 1947
 
 chevaux, gibier
 d’élevage à onglons
-
-hormones et
-SPAM
 
 Résolution N° 447/2004
 
@@ -173,8 +176,8 @@ chèvres, porcs, volaille hormones
 domestique, lapins
 domestiques
 
-Mise à jour selon le ch. I des O de l’OFAG du 1er juin 2004 (RO 2004 2977) et du
-1er juillet 2004 (RO 2004 3533).
+Mise à jour selon le ch. I des O de l’OFAG du 1er juin 2004 (RO 2004 2977),
+du 1er juillet 2004 (RO 2004 3533) et du 29 juillet 2004 (RO 2004 3647).
 
 916.511
 
@@ -352,41 +355,10 @@ chèvres, chevaux, lapins hormones et
 domestiques, gibier
 SPAM
 d’élevage à onglons
-
-Annexe 1 du règlement du
-ministère de l’agriculture
-n° 41/1997 (28e R.);
-loi n° 1995/XC II concernant la
-fabrication et la distribution des
-aliments pour animaux et règlement se rapportant à l’exécution
-
-chevaux, chèvres, gibier hormones et
-d’élevage à onglons
-SPAM
-
-Hongrie
-
 porcs, volaille
 domestique
 
 hormones
-
-bovins, moutons, porcs, hormones
-volaille domestique,
-lapins domestiques
-
-Common decree of the Minister bovins, moutons,
-of Agriculture and Rural
-porcs, volaille
-Development and the Minister of domestique,
-Environmental Protection and
-issus de la production
-Water No: 82/2002. (IX. 4.)
-biologique
-FVM-KvVM
-
-hormones et
-SPAM
 
 Israël
 
@@ -430,21 +402,6 @@ domestiques, chèvres
 
 hormones
 
-4
-
-916.511
-
-Pays exemptés de la déclaration obligatoire
-
-Pays
-
-Base légale
-
-Catégorie animale
-
-Interdiction
-équivalente pour
-
 Paraguay
 
 Decree No 19.268/06/66
@@ -457,60 +414,6 @@ domestiques, gibier
 d’élevage à onglons
 
 hormones
-
-Pologne
-
-Annexe de l’annonce du
-chevaux, chèvres,
-hormones et
-30 décembre 2000 concernant les pintades, oies, canards, SPAM
-produits pharmaceutiques
-pigeons, cailles
-et médicinaux admis dans
-d’élevage, gibier
-l’alimentation animale
-d’élevage à onglons
-
-République
-tchèque
-
-Article 4 de la loi du
-23 août 2001 sur les aliments
-pour animaux
-
-bovins, moutons,
-porcs, poules à
-l’engrais, dindes
-à l’engrais, lapins
-domestiques
-
-Annex No. 14 to Decree
-No. 451/2000 Coll.
-(Part B1 + Part C1)
-Veterinary Act No. 287/1999
-Coll. (Section 3, Paragraph 2)
-
-chevaux, moutons,
-hormones et
-chèvres, pintades, oies, SPAM
-canards, pigeons, cailles
-d’élevage, gibier
-d’élevage à onglons
-
-hormones
-
-bovins, porcs, poules à hormones
-l’engrais, dindes à
-l’engrais, lapins domestiques
-Act No. 242 from 29 July 2000
-
-bovins, porcs, poules
-à l’engrais, dindes à
-l’engrais, issus de la
-production biologique
-
-hormones et
-SPAM
 
 Roumanie
 
@@ -543,11 +446,11 @@ d’élevage à onglons
 
 SPAM
 
-5
+4
 
 916.511
 
-Agriculture
+Pays exemptés de la déclaration obligatoire
 
 Pays
 
@@ -588,13 +491,13 @@ domestique
 
 Zimbabwe
 
-6
-
 hormones
+
+5
 
 916.511
 
-Pays exemptés de la déclaration obligatoire
+Agriculture
 
 Annexe 2
 (art. 3)
@@ -603,9 +506,6 @@ Pays
 Base légale
 
 Catégorie animale
-
-Interdiction
-équivalente pour
 
 Allemagne
 Autriche
@@ -639,10 +539,7 @@ batteries
 issues de la production
 biologique
 
-7
+6
 
-916.511
-
-8
-
-Agriculture
+Interdiction
+équivalente pour
