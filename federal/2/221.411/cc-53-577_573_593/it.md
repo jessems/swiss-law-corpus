@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/53/577_573_593"
 title: "Ordinanza del 7 giugno 1937 sul registro di commercio (ORC)"
 short: "ORC"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20040701-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul registro di commercio
 221.411
 
 (ORC)1
-del 7 giugno 1937 (Stato 1° giugno 2004)
+del 7 giugno 1937 (Stato 14 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 929, 936 e 936a del Codice delle obbligazioni (CO)2,
@@ -100,23 +100,22 @@ cantonale competente (art. 98a cpv. 1 della LF del 16 dic. 19436
 sull’organizzazione giudiziaria, OG).7
 5 Le autorità cantonali di vigilanza comunicano le proprie decisioni
 
-all’Ufficio federale del registro di commercio. Sono eccettuate le semplici autorizzazioni.8
+all’Ufficio federale del registro di commercio (Ufficio federale). Sono
+eccettuate le semplici autorizzazioni.8
 Art. 4
 Vigilanza
 superiore
 
 1 Il Dipartimento federale di giustizia e polizia esercita la superiore
 
-vigilanza sulla tenuta del registro di commercio nei Cantoni ed incarica l’Ufficio federale del registro di commercio che da esso dipende di
-eseguire ispezioni.
+vigilanza sulla tenuta del registro di commercio nei Cantoni ed incarica l’Ufficio federale che da esso dipende di eseguire ispezioni.
 2 Gli ufficiali del registro che non adempissero debitamente le loro
 
 funzioni saranno, a domanda del Dipartimento, resi responsabili, in
 casi gravi, destituiti.
-3 L’Ufficio federale del registro di commercio può impartire all’atten-
+3 L’Ufficio federale può impartire all’attenzione delle autorità cantonali istruzioni vincolanti di carattere generale in materia di registro di
+commercio.9
 
-zione delle autorità cantonali istruzioni vincolanti di carattere generale
-in materia di registro di commercio.9
 Art. 510
 Rimedi di diritto
 
@@ -131,7 +130,7 @@ Rimedi di diritto
 1 Le
 
 decisioni delle autorità cantonali di ultima istanza nonché
-dell’Ufficio federale del registro di commercio possono essere impu-
+dell’Ufficio federale possono essere impugnate mediante ricorso di
 
 RS 173.110
 Introdotto dal n. I dell’O del 29 set. 1997, in vigore dal 1°gen. 1998 (RU 1997 2230).
@@ -146,11 +145,10 @@ Registro di commercio
 
 221.411
 
-gnate mediante ricorso di diritto amministrativo (art. 97 e 98 lett. g
-OG11). È fatto salvo il ricorso alla Commissione federale di ricorso in
-materia di proprietà intellettuale contro le decisioni dell’Ufficio federale del registro di commercio relative all’inammissibilità di una
-denominazione dell’azienda o del nome di associazioni o fondazioni
-(art. 36 cpv. 2 della LF del 28 ago. 199212 sulla protezione dei marchi).
+diritto amministrativo (art. 97 e 98 lett. g OG11). È fatto salvo il ricorso
+alla Commissione federale di ricorso in materia di proprietà intellettuale contro le decisioni dell’Ufficio federale relative all’inammissibilità
+di una denominazione dell’azienda o del nome di associazioni o fondazioni (art. 36 cpv. 2 della LF del 28 ago. 199212 sulla protezione dei
+marchi).
 2 L’Ufficio federale di giustizia può ricorrere alle autorità cantonali
 
 competenti e al Tribunale federale (ricorso di diritto amministrativo)
@@ -161,12 +159,12 @@ Orario d’ufficio
 
 Gli Uffici del registro di commercio devono essere aperti al pubblico
 ogni giorno feriale, nelle ore che saranno fissate dalle autorità cantonali.
+Art. 713
 
 Lingua
 
 1 Le iscrizioni nel registro di commercio sono fatte in una lingua uffi-
 
-Art. 713
 ciale della Confederazione che vale secondo il diritto cantonale quale
 lingua ufficiale nel distretto di registro. Nel Canton Grigioni una
 seconda iscrizione può essere fatta, su istanza, in romancio.
@@ -405,7 +403,7 @@ schedario.
 2 Gli indici possono essere tenuti in forma di registrazione elettronica
 
 su supporto di dati, sempreché sia in ogni tempo possibile rendere
-leggibili e stampare le iscrizioni, comprese le modificazioni e le cancellazioni. Eccezionalmente, l’Ufficio federale del registro di commercio può, alle stesse condizioni, consentire la tenuta del registro principale mediante registrazione elettronica su supporto di dati.
+leggibili e stampare le iscrizioni, comprese le modificazioni e le cancellazioni. Eccezionalmente, l’Ufficio federale può, alle stesse condizioni, consentire la tenuta del registro principale mediante registrazione elettronica su supporto di dati.
 Art. 16
 Volumi
 
@@ -427,7 +425,7 @@ Art. 17
 6
 
 tenuta del registro in forma di schede dev’essere autorizzata
-dall’Ufficio federale del registro di commercio.
+dall’Ufficio federale.
 
 Introdotto dal n. I del DCF del 6 mag. 1970, in vigore dal 1° lug. 1970 (RU 1970 733).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
@@ -755,8 +753,7 @@ e i documenti giustificativi (art. 9 cpv. 1). La corrispondenza ricevuta e
 le copie di quella uscita possono essere distrutte dopo 10 anni a contare dalla data di ricezione o di spedizione.
 
 3 L’ufficiale del registro deve tenere un inventario dei libri, indici e
-archivi del suo ufficio. L’Ufficio federale del registro di commercio
-può autorizzare eccezioni.
+archivi del suo ufficio. L’Ufficio federale può autorizzare eccezioni.
 
 33
 
@@ -775,13 +772,13 @@ Edizione di atti
 
 degli indici; egli può spossessarsi degli atti relativi ad una iscrizione
 solo per ordine del giudice o del Ministero pubblico, a richiesta
-dell’autorità cantonale di vigilanza o dell’Ufficio federale del registro
-di commercio, facendosi però rilasciare una ricevuta.
+dell’autorità cantonale di vigilanza o dell’Ufficio federale, facendosi
+però rilasciare una ricevuta.
 2 Per agevolare l’esame di determinati atti da parte di un’autorità o di
 
 un ufficio che l’ha chiesto, l’ufficiale del registro può consegnare per
 alcuni giorni questi atti ad un altro Ufficio del registro o all’Ufficio
-federale del registro di commercio.
+federale.
 
 3. Norme speciali sul contenuto del registro
 Art. 38
@@ -1293,7 +1290,7 @@ di vigilanza
 all’autorità cantonale di vigilanza. Questa esamina le circostanze e
 decide immediatamente. Comunica la decisione motivata agli obbligati
 alla notificazione, ai terzi che hanno chiesto l’iscrizione e all’Ufficio
-federale del registro di commercio.54 55
+federale.54 55
 2 ...56
 3 ...57
 
@@ -1329,7 +1326,7 @@ al contravventore.58
 all’autorità cantonale di vigilanza. Questa esamina le circostanze e
 decide senz’indugio. Comunica la decisione motivata agli obbligati
 alla notificazione, ai terzi che hanno chiesto la modificazione o la
-cancellazione e all’Ufficio federale del registro di commercio.59 60
+cancellazione e all’Ufficio federale.59 60
 
 54
 55
@@ -1756,9 +1753,9 @@ sede principale
 registro della sede principale un estratto della iscrizione, della cancellazione e del trasferimento di sede dentro il suo distretto del registro.
 L’ufficiale della sede principale deve, in conformità dell’estratto
 medesimo, annotare i dati corrispondenti.80
-2 L’ufficiale trasmette all’Ufficio federale del registro di commercio
+2 L’ufficiale trasmette all’Ufficio federale una copia dell’iscrizione nel
 
-una copia dell’iscrizione nel giornale, per sua informazione; l’iscrizione non è pubblicata.
+giornale, per sua informazione; l’iscrizione non è pubblicata.
 
 76
 77
@@ -2194,8 +2191,7 @@ disposizioni relative all’aumento autorizzato di capitale.
 
 sia completamente notificato entro il termine fissato dalla decisione
 d’autorizzazione, ma al più tardi entro due anni, e se le decisioni del
-consiglio d’amministrazione corrispondono alla deliberazione
-dell’assemblea generale.
+consiglio d’amministrazione corrispondono alla deliberazione dell’assemblea generale.
 Art. 8289
 Aumento
 condizionale
@@ -2292,7 +2288,9 @@ limitazioni della trasferibilità delle nuove azioni non sono previsti
 nella decisione dell’assemblea generale.
 Art. 82b91
 c. Abrogazione
-delle disposizioni statutarie
+delle
+disposizioni
+statutarie
 
 1 Alla
 
@@ -2434,7 +2432,9 @@ Foglio ufficiale svizzero di commercio (art. 931 cpv. 2 CO).
 Art. 86
 Nazionalità e
 domicilio dei
-membri del Consiglio d’amministrazione95
+membri del
+Consiglio
+d’amministrazione95
 
 1 L’Ufficio federale di giustizia consente eccezioni alle disposizioni
 
@@ -2665,7 +2665,7 @@ soci e, dato il caso, il loro obbligo di eseguire versamenti suppletivi;
 
 f.
 
-la forma nella quale devono essere fatte le pubblicazioni sociali conformemente all’articolo 82 della presente ordinanza;
+la forma nella quale devono essere fatte le pubblicazioni sociali conformemente all’articolo 82104 della presente ordinanza;
 
 g.
 
@@ -2677,6 +2677,10 @@ si fa rappresentare.
 
 sede, lo scopo, la forma delle pubblicazioni sociali, il valore nominale
 delle quote sociali, la responsabilità, le persone incaricate della rappresentanza e il modo di questa.
+
+104
+
+Vedi ora l’art. 85.
 
 37
 
@@ -2703,7 +2707,7 @@ dell’effettivo dei soci che gli sono notificate.
 
 d’origine e il domicilio dei soci e fa riferimento agli elenchi e alle loro
 aggiunte. È vietato designare più persone sotto una sola denominazione, a meno che si tratti di una società in nome collettivo, di una
-società in accomandita o di una persona giuridica.104
+società in accomandita o di una persona giuridica.105
 Art. 95
 b. Elenchi,
 aggiunte
@@ -2727,7 +2731,7 @@ Applicazione di
 norme riguardanti la società
 anonima
 
-104
+105
 
 38
 
@@ -2799,10 +2803,12 @@ della firma;
 
 b.
 
-un esemplare dello statuto (art. 28 cpv. 4105).
+un esemplare dello statuto (art. 28 cpv. 4106).
 
 Art. 99
-Soci personalmente responsabili
+Soci
+personalmente
+responsabili
 
 Qualora lo statuto disponga che i soci sono personalmente responsabili
 degli obblighi dell’associazione o possono essere tenuti a fare versamenti suppletivi, queste disposizioni statutarie sono menzionate
@@ -2824,7 +2830,7 @@ fallimento.
 
 cellate d’ufficio su comunicazione della dichiarazione di fallimento.
 
-105
+106
 
 RU 53 692
 
@@ -2876,7 +2882,7 @@ o copia autenticata, come pure, dato in caso, i regolamenti su l’organizzazion
 
 menti deve pure essere notificata all’ufficio del registro di commercio.
 Sono salve le modificazioni da iscrivere direttamente per ordine
-dell’autorità di vigilanza sulle fondazioni.106
+dell’autorità di vigilanza sulle fondazioni.107
 Art. 103
 Autorità di
 vigilanza
@@ -2886,12 +2892,12 @@ vigilanza
 cata di vigilarla e le chiede di dichiarare se essa assume detta vigilanza. Ove sorga dubbio sull’autorità competente per esercitare la vigilanza, l’ufficiale fa in modo di chiarire la questione.
 2 L’autorità di vigilanza designata è menzionata nel registro principale
 
-e comunicata all’Ufficio federale del registro di commercio.
+e comunicata all’Ufficio federale.
 3 Quest’Ufficio tiene un repertorio delle fondazioni ordinate per Can-
 
 tone.
 
-106
+107
 
 40
 
@@ -2907,9 +2913,9 @@ Cancellazione
 d’ufficio
 
 Le fondazioni soppresse sono cancellate d’ufficio su comunicazione
-dell’autorità competente o del giudice (art. 88 e 89 CC107).
+dell’autorità competente o del giudice (art. 88 e 89 CC108).
 
-VII.108 Fusione, scissione, trasformazione e trasferimento
+VII.109 Fusione, scissione, trasformazione e trasferimento
 di patrimonio
 1. Fusione di società
 Art. 105
@@ -2933,8 +2939,8 @@ Art. 105a
 b. Documenti
 giustificativi
 
-107
 108
+109
 
 1 Le società partecipanti devono corredare la domanda d’iscrizione
 
@@ -3080,7 +3086,7 @@ obbligo di
 annuncio
 
 La fusione che adempie i requisiti di una concentrazione il cui annuncio è obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre
-1995109 sui cartelli può essere iscritta nel registro di commercio soltanto a condizione che siano soddisfatte le condizioni previste dalla
+1995110 sui cartelli può essere iscritta nel registro di commercio soltanto a condizione che siano soddisfatte le condizioni previste dalla
 legislazione sui cartelli (art. 22 cpv. 1 LFus).
 
 2. Scissione di società di capitali e società cooperative
@@ -3107,7 +3113,7 @@ Art. 106a
 b. Documenti
 giustificativi
 
-109
+110
 
 1 Le società partecipanti devono corredare la domanda d’iscrizione
 
@@ -3242,7 +3248,7 @@ obbligo di
 annuncio
 
 La scissione che adempie i requisiti di una concentrazione il cui
-annuncio è obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 1995110 sui cartelli può essere iscritta nel registro di commercio
+annuncio è obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 1995111 sui cartelli può essere iscritta nel registro di commercio
 soltanto a condizione che siano soddisfatte le condizioni previste dalla
 legislazione sui cartelli (art. 52 LFus).
 
@@ -3280,7 +3286,7 @@ LFus).
 2 In caso di trasformazione di piccole e medie imprese, l’organo supe-
 
 riore di direzione o di amministrazione può produrre, in luogo del
-documento giustificativo di cui al capoverso 1 lettera d, una dichiara110
+documento giustificativo di cui al capoverso 1 lettera d, una dichiara111
 
 RS 251
 
@@ -3383,7 +3389,7 @@ con obbligo di
 annuncio
 
 Il trasferimento di patrimonio che adempie i requisiti di una concentrazione il cui annuncio è obbligatorio ai sensi dell’articolo 9 della legge
-del 6 ottobre 1995111 sui cartelli può essere iscritto nel registro di
+del 6 ottobre 1995112 sui cartelli può essere iscritto nel registro di
 commercio soltanto a condizione che siano soddisfatte le condizioni
 previste dalla legislazione sui cartelli (art. 52 LFus).
 
@@ -3422,7 +3428,8 @@ il rapporto di revisione (art. 81 LFus);
 
 e.
 
-in caso di fusione mediante combinazione, i documenti giustificativi relativi alla costituzione della nuova fondazione.
+in caso di fusione mediante combinazione, i documenti
+giustificativi relativi alla costituzione della nuova fondazione.
 
 2 In caso di fusione di fondazioni di famiglia e di fondazioni ecclesia-
 
@@ -3433,7 +3440,7 @@ delle fondazioni partecipanti (art. 84 cpv. 1 LFus).
 commercio. L’iscrizione menziona inoltre la data della decisione
 dell’autorità di vigilanza che approva la fusione.
 
-111
+112
 
 RS 251
 
@@ -3619,7 +3626,7 @@ commercio
 
 1 La domanda d’iscrizione di una fusione con una società svizzera
 
-(art. 163a LDIP112) va corredata, oltre che dei documenti giustificativi
+(art. 163a LDIP113) va corredata, oltre che dei documenti giustificativi
 di cui all’articolo 105a, dei documenti seguenti:
 a.
 
@@ -3661,7 +3668,7 @@ Art. 110a
 Gli articoli 106–106e, 108–108b e 110 si applicano per analogia alla
 scissione e al trasferimento di patrimonio transfrontalieri.
 
-112
+113
 
 50
 
@@ -3681,7 +3688,7 @@ formazioni e i trasferimenti di patrimonio conformemente all’articolo 21.
 registro di commercio si rifiuta di operare l’iscrizione in particolare se
 è manifesto che i beni interessati non sono liberamente trasferibili.
 
-VIII.113 Numero di identificazione
+VIII.114 Numero di identificazione
 Art. 111a
 a. Principio
 
@@ -3717,7 +3724,7 @@ identificazione resta invariato.
 no essere assegnati ad altri soggetti. Se il soggetto giuridico viene
 nuovamente iscritto nel registro di commercio, gli è assegnato il vecchio numero di identificazione.
 
-113
+114
 
 Tit. originario avanti l’art. 110. Abrogato dal n. I del DCF del 6 mag. 1970
 (RU 1970 733). Nuovo testo giusta il n. I dell’O del 21 apr. 2004, in vigore dal
@@ -3729,7 +3736,7 @@ Tit. originario avanti l’art. 110. Abrogato dal n. I del DCF del 6 mag. 1970
 
 Disposizioni di complemento e d'applicazione del CO
 
-IX.114 Procure non commerciali e rappresentanti di
+IX.115 Procure non commerciali e rappresentanti di
 indivisioni
 Art. 112
 Procura non
@@ -3770,7 +3777,7 @@ a. Iscrizione
 
 1 Se il capo dell’indivisione deve essere iscritto nel registro di com-
 
-mercio (art. 341 cpv. 3 CC115), egli è tenuto a fare la notificazione per
+mercio (art. 341 cpv. 3 CC116), egli è tenuto a fare la notificazione per
 l’iscrizione.
 2 L’iscrizione deve indicare la denominazione dell’indivisione, la data
 
@@ -3782,8 +3789,8 @@ forme del contratto d’indivisione; l’estratto deve ragguagliare sulle
 persone che compongono l’indivisione, sul suo capo e sull’esclusione
 degli altri partecipanti dalla facoltà di rappresentanza.
 
-114
 115
+116
 
 52
 
@@ -3812,7 +3819,7 @@ d’ufficio
 
 L’iscrizione dev’essere cancellata d’ufficio qualora la facoltà di rappresentanza del capo sia estinta o l’indivisione sia sciolta.
 
-X.116 Ufficio federale del registro di commercio
+X.117 Ufficio federale del registro di commercio
 Art. 113
 Pubblicazione
 delle iscrizioni
@@ -3821,7 +3828,7 @@ delle iscrizioni
 
 senza ritardo, nel testo prescritto dalla legge o dall’ordinanza, sul
 Foglio ufficiale svizzero di commercio per cura dell’Ufficio federale
-del registro di commercio (art. 931 cpv. 1 CO).
+(art. 931 cpv. 1 CO).
 2 Sono
 
 eccettuate le iscrizioni che, per espressa disposizione, non
@@ -3833,21 +3840,22 @@ delle iscrizioni
 all’Ufficio
 federale
 
-1 L’ufficiale deve trasmettere all’Ufficio federale del registro di com-
+1 L’ufficiale deve trasmettere all’Ufficio federale, al più tardi il giorno
 
-mercio, al più tardi il giorno successivo a quello dell’iscrizione, una
-copia della stessa da lui sottoscritta: l’Ufficio federale del registro di
-commercio può autorizzare la trasmissione elettronica di tali dati.117
+successivo a quello dell’iscrizione, una copia della stessa da lui sottoscritta: l’Ufficio federale può autorizzare la trasmissione elettronica di
+tali dati.118
 2 Se si tratta di modificazioni o di cancellazioni, egli indica in tutti i
 
 casi, con concisione, la natura dell’impresa o, per le persone giuridiche, il loro scopo, a meno che la ditta sociale non dia di ciò ragguaglio.
 Art. 115
 Approvazione
 delle iscrizioni
-da parte dell’Ufficio federale
+da parte
+dell’Ufficio
+federale
 
-116
 117
+118
 
 1 L’Ufficio federale esamina le iscrizioni e, trovatele conformi alle
 
@@ -3868,13 +3876,14 @@ Disposizioni di complemento e d'applicazione del CO
 ha effetto che alla condizione d’essere approvata da esso Ufficio.
 Prima di questa approvazione, non può essere rilasciato alcun estratto
 del registro di commercio.
-Art. 116118
+Art. 116119
 Forma della
 pubblicazione
 
 1 Le modalità della pubblicazione delle iscrizioni nel Foglio ufficiale
 
-svizzero di commercio sono determinate dall’Ufficio federale del registro di commercio d’intesa con l’amministrazione di detto Foglio.
+svizzero di commercio sono determinate dall’Ufficio federale d’intesa
+con l’amministrazione di detto Foglio.
 2 Il
 
 Dipartimento federale di giustizia e polizia decide su tutte le
@@ -3906,36 +3915,84 @@ fogli cantonali
 nel registro di commercio, dopo che esse sono apparse nel Foglio
 ufficiale svizzero di commercio; ma non è permesso, per questo, di
 riscuotere tassa alcuna.
+Art. 119120
 
 Registro centrale
 
-1 L’Ufficio federale del registro di commercio tiene un registro centra-
+1 L’Ufficio federale tiene un registro centrale di tutti gli enti giuridici
 
-Art. 119
-le di tutte le ditte di persone giuridiche iscritte nel registro svizzero di
-commercio.
-2 Per le fondazioni, esso tiene un registro speciale ordinato per Can-
+(ditte individuali, società in nome collettivo, società in accomandita,
+società anonime, società in accomandita per azioni, società a garanzia
+limitata, società cooperative, associazioni, fondazioni, succursali e
+istituti di diritto pubblico) iscritti nel registro di commercio.
 
-tone.
-
-118
+119
+120
 
 54
 
 Nei testi tedesco e francese questo articolo consta d’un unico capoverso.
-
-Registro di commercio
+Nuovo testo giusta il n. II 1 dell’all. all’O del 17 nov. 2004sulle pubblicazioni ufficiali, in
+vigore dal 1° gen. 2005 (RS 170.512.1).
 
 221.411
 
-3 Il Dipartimento federale di giustizia e polizia può disporre che al
+Registro di commercio
 
-registro centrale sia data una maggior estensione, ove se ne riveli il
-bisogno.
-4 A richiesta, le autorità e i privati possono ottenere sulle iscrizioni
+2 A scopo d’identificazione senza effetti giuridici può registrare in una
 
-contenute nel registro centrale, informazioni scritte, non verbali né
-telefoniche. Per le informazioni fornite ai privati è riscossa una tassa.
+rubrica separata del registro centrale:
+a.
+
+gli enti che non sono iscritti nel registro di commercio, a condizione che lo richiedano e che acconsentano alla pubblicazione dei loro dati;
+
+b.
+
+le istituzioni di diritto pubblico, a condizione che i relativi dati
+d’identificazione siano pubblici.
+
+3 Il registro centrale contiene i dati necessari all’identificazione, alla
+
+distinzione e alla localizzazione degli enti registrati.
+4 I dati del registro centrale destinati alla pubblicazione sono accessibi-
+
+li gratuitamente e singolarmente mediante procedura di richiamo
+elettronica. I dati del registro centrale richiamati elettronicamente non
+esplicano effetti giuridici e non impegnano la responsabilità della
+Confederazione.
+5 Su richiesta, l’Ufficio federale fornisce informazioni scritte sui dati
+
+del registro centrale destinati alla pubblicazione. Le informazioni
+scritte a privati sono fornite a pagamento. L’Ufficio federale non dà
+informazioni telefoniche.
+6 L’Ufficio federale può concedere alle autorità federali, cantonali e
+
+comunali, nonché alle istituzioni incaricate dell’esecuzione della
+legislazione sulle assicurazioni sociali, un accesso gratuito in forma
+elettronica ai dati contenuti nel registro centrale.
+7 Dietro pagamento di un emolumento, può concedere a privati un
+
+accesso elettronico all’insieme dei dati del registro centrale destinati
+alla pubblicazione, sempreché l’utilizzazione dei dati sia conforme allo
+scopo del registro centrale definito nel capoverso 3.
+8 Il Dipartimento federale di giustizia e polizia determina:
+
+a.
+
+i dati iscritti nel registro centrale;
+
+b.
+
+i dati destinati alla pubblicazione;
+
+c.
+
+i dati ai quali le autorità e i privati possono avere accesso;
+
+d.
+
+le condizioni e le modalità di accesso alle raccolte di dati.
+
 Art. 120
 Foglio ufficiale
 svizzero di
@@ -3946,38 +4003,40 @@ commercio
 il Foglio ufficiale svizzero di commercio.
 2 Gli ufficiali ne conservano accuratamente la collezione e la fanno
 
-rilegare.119
+rilegare.121
 
-XI.120 Disposizioni finali
-Art. 121–125121
+121
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+
+55
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+XI.122 Disposizioni finali
+Art. 121 a 125123
 Art. 126
 Entrata in vigore
 
 1 La presente ordinanza entra in vigore il 1° luglio 1937.
 2 A contare da questo giorno, sono abrogati il regolamento del 6 mag-
 
-gio 1890122 e le ordinanze completive I del 27 dicembre 1910123 e II
-del 16 dicembre 1918124.
+gio 1890124 e le ordinanze completive I del 27 dicembre 1910125 e II
+del 16 dicembre 1918126.
 
-119
-120
-121
 122
 123
 124
+125
+126
 
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
+56
+
 Originario n. X.
 Abrogati dal n. I del DCF del 6 mag. 1970 (RU 1970 733).
 [RU 11 492]
 [RU 27 33]
 [RU 34 1444]
-
-55
-
-221.411
-
-56
-
-Disposizioni di complemento e d'applicazione del CO
