@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/685_709_769"
 title: "Bundesgesetz vom 15. Juni 1934 über die Bundesstrafrechtspflege"
 short: "BStP"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20010101-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 312.0
 
-vom 15. Juni 1934 (Stand am 5. Dezember 2000)
+vom 15. Juni 1934 (Stand am 23. Januar 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 106, 112 und 114 der Bundesverfassung1,2
@@ -1051,11 +1051,19 @@ Bundesstrafrechtspflege
 X. Zeugen und Opfer67
 Art. 74
 In der Regel ist jedermann verpflichtet, Zeugnis abzulegen.
-Art. 75
+Art. 7568
 Zur Zeugnisverweigerung sind berechtigt:
-die Verwandten und Verschwägerten des Beschuldigten in gerader Linie,
-die Geschwister, der Schwager und die Schwägerin, der Ehegatte, auch wenn er geschieden ist, und der Verlobte des Beschuldigten,
-seine Adoptiveltern und Adoptivkinder.
+a.
+
+die Verwandten und Verschwägerten des Beschuldigten in gerader Linie, die
+Geschwister, der Schwager und die Schwägerin, der Ehegatte, auch wenn er
+geschieden ist, und der Verlobte des Beschuldigten, seine Adoptiveltern und
+Adoptivkinder;
+
+b.
+
+Personen, gegen die nach Artikel 27bis des Strafgesetzbuches69 für die Verweigerung des Zeugnisses keine Strafen oder prozessualen Massnahmen verhängt werden dürfen.
+
 Art. 76
 1 Ist ein Zeuge zur Zeugnisverweigerung berechtigt, so hat ihn der Richter darauf
 
@@ -1070,15 +1078,17 @@ Art. 78
 Ein Beamter darf nur mit Zustimmung seiner vorgesetzten Behörde über ein Amtsgeheimnis als Zeuge einvernommen oder zur Herausgabe von Amtsakten angehalten
 werden. Im übrigen sind hierfür die Bestimmungen des eidgenössischen und des
 kantonalen Verwaltungsrechts massgebend.
-Art. 79
-Der Zeuge darf die Beantwortung von Fragen, die ihn oder einen der in Artikel 75
-aufgezählten Angehörigen strafrechtlicher Verfolgung oder einer schweren Benachteiligung der Ehre aussetzen kann, verweigern. Der Richter soll wissentlich keine
-solchen Fragen stellen.
 
 67
+68
+
+69
 
 Fassung gemäss Anhang Ziff. 2 des BG vom 4. Okt. 1991 über die Hilfe an Opfer von
 Straftaten (Opferhilfegesetz), in Kraft seit 1. Jan. 1993 (SR 312.5).
+Fassung gemäss Ziff. I 3 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr.
+2001 (AS 2001 118 120; BBl 1999 7966).
+SR 311.0
 
 21
 
@@ -1086,6 +1096,10 @@ Straftaten (Opferhilfegesetz), in Kraft seit 1. Jan. 1993 (SR 312.5).
 
 Bundesstrafprozess
 
+Art. 79
+Der Zeuge darf die Beantwortung von Fragen, die ihn oder einen der in Artikel 75
+aufgezählten Angehörigen strafrechtlicher Verfolgung oder einer schweren Benachteiligung der Ehre aussetzen kann, verweigern. Der Richter soll wissentlich keine
+solchen Fragen stellen.
 Art. 80
 Die Zeugen werden in der Regel schriftlich vorgeladen. Sie sind auf die gesetzlichen
 Folgen des Ausbleibens hinzuweisen.
@@ -1112,6 +1126,13 @@ ne Glaubwürdigkeit von Bedeutung sein können, insbesondere auch seine Beziehun
 
 strafe behauptet, so kann der Richter den Zeugen darüber befragen, wenn er es zur
 Beurteilung seiner Glaubwürdigkeit für unerlässlich hält.
+
+22
+
+Bundesstrafrechtspflege
+
+312.0
+
 Art. 85
 1 Der Zeuge soll mündlich im Zusammenhang berichten und genau unterscheiden,
 
@@ -1124,12 +1145,6 @@ stellt der Richter besondere Fragen.
 3 Die Fragen des Richters sollen die Antwort des Zeugen nicht beeinflussen. Ver-
 
 fängliche Fragen sind untersagt.
-22
-
-Bundesstrafrechtspflege
-
-312.0
-
 4 Die Zeugenaussagen werden nach ihrem wesentlichen Inhalt protokolliert.
 
 Art. 86
@@ -1142,7 +1157,7 @@ mel vorspricht:
 «Ich schwöre, dass ich nach bestem Wissen die reine Wahrheit gesagt und nichts
 verschwiegen habe»,
 worauf der Zeuge, indem er die rechte Hand erhebt, die Worte spricht:
-«Ich schwöre es, so wahr mir Gott helfe».68
+«Ich schwöre es, so wahr mir Gott helfe».70
 3 Das Handgelübde wird in der Weise abgenommen, dass der Präsident dem Zeugen
 
 die Formel vorspricht:
@@ -1171,17 +1186,8 @@ Personen, die durch Strafurteil ihrer politischen Rechte verlustig erklärt sind
 Art. 87
 Die Zeugen werden in der Regel nur in der Hauptverhandlung zum Eid oder zum
 Handgelübde angehalten. Sie können vor der Hauptverhandlung hiezu angehalten
-werden, wenn die Vernehmung in der Hauptverhandlung voraussichtlich nicht möglich oder besonders erschwert sein wird.
-Art. 88
-1 Der Richter kann den Zeugen, der ohne gesetzlichen Grund weder den Eid noch
 
-das Handgelübde ablegt oder die Aussage verweigert, in Haft setzen, jedoch nicht
-länger als 24 Stunden. Die Zwangshaft hört auf, wenn ihr Zweck erreicht ist.
-2 Beharrt der Zeuge ohne gesetzlichen Grund auf seiner Weigerung, so belegt ihn der
-
-Richter mit einer Ordnungsstrafe bis zu 300 Franken oder mit Haft bis zu zehn Ta-
-
-68
+70
 
 Im italienischen Text besteht dieser Absatz aus zwei Absätzen. Jeder Absatz entspricht
 einem Satzteil des deutschen Textes.
@@ -1192,10 +1198,18 @@ einem Satzteil des deutschen Textes.
 
 Bundesstrafprozess
 
-gen. Der Zeuge hat die Kosten zu bezahlen, die er durch seine Weigerung verursacht.
-Art. 88bis69
+werden, wenn die Vernehmung in der Hauptverhandlung voraussichtlich nicht möglich oder besonders erschwert sein wird.
+Art. 88
+1 Der Richter kann den Zeugen, der ohne gesetzlichen Grund weder den Eid noch
+
+das Handgelübde ablegt oder die Aussage verweigert, in Haft setzen, jedoch nicht
+länger als 24 Stunden. Die Zwangshaft hört auf, wenn ihr Zweck erreicht ist.
+2 Beharrt der Zeuge ohne gesetzlichen Grund auf seiner Weigerung, so belegt ihn der
+
+Richter mit einer Ordnungsstrafe bis zu 300 Franken oder mit Haft bis zu zehn Tagen. Der Zeuge hat die Kosten zu bezahlen, die er durch seine Weigerung verursacht.
+Art. 88bis71
 Für den Schutz und die Rechte des Opfers gelten die Bestimmungen der Artikel 5–7,
-8 Absatz 2 und 10 des Bundesgesetzes vom 4. Oktober 199170 über die Hilfe an Opfer von Straftaten.
+8 Absatz 2 und 10 des Bundesgesetzes vom 4. Oktober 199172 über die Hilfe an Opfer von Straftaten.
 
 XI. Augenschein und Sachverständige
 Art. 89
@@ -1207,16 +1221,29 @@ ohne Verzug zu besichtigen.
 
 zum Augenschein womöglich beigezogen.
 Art. 90
-1
+1 Das Protokoll über den Augenschein soll ein möglichst genaues Bild von dem Ge-
 
-Das Protokoll über den Augenschein soll ein möglichst genaues Bild von dem Gegenstande des Augenscheins geben.
-
+genstande des Augenscheins geben.
 2 Zeichnungen, Pläne, Photographien sind, wenn nötig, beizugeben.
 
 Art. 91
 1 Kann der Sachverhalt durch Befund oder Gutachten von Sachverständigen aufge-
 
 klärt werden, so sind Sachverständige zu ernennen.
+
+71
+72
+
+24
+
+Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+SR 312.5
+
+Bundesstrafrechtspflege
+
+312.0
+
 2 Sachverständige müssen beigezogen werden, wenn über die Zurechnungsfähigkeit
 
 des Beschuldigten Zweifel bestehen. Der Beschuldigte kann auf das Gutachten eines
@@ -1229,20 +1256,6 @@ Parteien mit.
 
 den Sachverständigen ausnahmsweise zur Annahme verpflichten, wenn besondere
 Verhältnisse es erfordern.
-
-69
-70
-
-24
-
-Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-SR 312.5
-
-Bundesstrafrechtspflege
-
-312.0
-
 Art. 93
 Die Sachverständigen legen das Versprechen ab, ihre Pflicht nach bestem Wissen
 und Gewissen zu erfüllen.
@@ -1263,8 +1276,14 @@ gen oder in ihren Schlüssen nicht übereinstimmen, oder wenn ihr Befund oder ih
 Gutachten mangelhaft ist, von sich aus oder auf Antrag einer Partei eine neue Untersuchung oder Begutachtung durch die gleichen oder durch andere Sachverständige
 anordnen.
 
+25
+
+312.0
+
+Bundesstrafprozess
+
 XII. Gerichtssprache
-Art. 9771
+Art. 9773
 1 Vor dem Bundesstrafgericht wird in der Sprache des Angeklagten verhandelt, wenn
 
 er deutsch, französisch oder italienisch spricht. Bei einer Mehrheit von Angeklagten
@@ -1282,22 +1301,13 @@ in der die Person ausgesagt hat, in das Protokoll aufzunehmen.
 2 Zu Verhandlungen mit tauben oder stummen Personen ist ein Dolmetscher beizu-
 
 ziehen, wenn schriftlicher Verkehr nicht genügt.
-71
-
-Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-
-25
-
-312.0
-
-Bundesstrafprozess
 
 XIII. Ausschliessung und Ablehnung von Gerichtspersonen, Fristen,
 Wiedereinsetzung
 Art. 99
 1 Für die Ausschliessung und Ablehnung von Gerichtspersonen sowie für die Fristen
 
-und für die Wiedereinsetzung gegen die Folgen einer Fristversäumnis gelten die Bestimmungen des Bundesgesetzes vom 22. März 189372 über die Organisation der
+und für die Wiedereinsetzung gegen die Folgen einer Fristversäumnis gelten die Bestimmungen des Bundesgesetzes vom 22. März 189374 über die Organisation der
 Bundesrechtspflege.
 2 Die
 
@@ -1313,6 +1323,20 @@ zeigen.
 2 Strafanzeigen sind der Bundesanwaltschaft oder einem Beamten oder Angestellten
 
 der gerichtlichen Polizei schriftlich oder mündlich zu Protokoll zu geben.
+73
+74
+
+26
+
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+[AS 28 129 408, 37 716, 43 439 Art. 80 Abs. 2, 44 711; BS 1 152 Art. 16 Bst. c und am
+Schluss, SchlB Änd. vom 20. Juni 1947. BS 3 531 Art. 169]. Heute: die Bestimmungen
+des OG (SR 173.110).
+
+Bundesstrafrechtspflege
+
+312.0
+
 Art. 101
 1 Die Beamten und Angestellten der gerichtlichen Polizei erforschen die Vergehen,
 
@@ -1321,31 +1345,14 @@ die von Bundes wegen zu verfolgen sind.
 
 warten. In dringenden Fällen können schon vor der Stellung des Antrages sichernde
 Massnahmen getroffen werden.
-Art. 101bis73
+Art. 101bis75
 Die gerichtliche Polizei kann mündliche und schriftliche Auskünfte einholen sowie
 Auskunftspersonen einvernehmen. Wer zur Zeugnisverweigerung berechtigt ist,
 muss vorher darauf aufmerksam gemacht werden, dass er die Aussage verweigern
 darf.
-
-72
-
-73
-
-26
-
-[AS 28 129 408, 37 716, 43 439 Art. 80 Abs. 2, 44 711; BS 1 152 Art. 16 Bst. c und am
-Schluss, SchlB Änd. vom 20. Juni 1947. BS 3 531 Art. 169]. Heute: die Bestimmungen
-des OG (SR 173.110).
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1993 1998; BBl 1990 III 1221).
-
-Bundesstrafrechtspflege
-
-312.0
-
 Art. 102
 Die Beamten und Angestellten der gerichtlichen Polizei stellen die Spuren der Vergehen fest und sichern sie. Sie nehmen die Untersuchungshandlungen vor, die keinen Aufschub ertragen.
-Art. 102bis74
+Art. 102bis76
 1 Jede Person kann von der Bundesanwaltschaft Auskunft darüber verlangen, welche
 
 Daten die gerichtliche Polizei über sie bearbeitet.
@@ -1369,19 +1376,30 @@ es wegen überwiegender Interessen eines Dritten erforderlich ist.
 
 Lässt sich weder die Richtigkeit noch die Unrichtigkeit beweisen, so wird dies in den
 Akten vermerkt.
-Art. 102ter75
+Art. 102ter77
 Weist der Bundesanwalt ein Gesuch um Auskunft, Berichtigung oder Vernichtung
 ab, so kann der Gesuchsteller innert zehn Tagen bei der Anklagekammer Beschwerde erheben.
-Art. 102quater76
-1 Vor Einleitung der Voruntersuchung dürfen Daten aus dem gerichtspolizeilichen
-
-Ermittlungsverfahren folgenden Behörden und Organen bekanntgegeben werden:
-
-74
 75
 76
 77
 
+Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
+(AS 1993 1993 1998; BBl 1990 III 1221).
+Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
+(AS 1993 1993 1998; BBl 1990 III 1221).
+Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
+(AS 1993 1993 1998; BBl 1990 III 1221).
+
+27
+
+312.0
+
+Bundesstrafprozess
+
+Art. 102quater78
+1 Vor Einleitung der Voruntersuchung dürfen Daten aus dem gerichtspolizeilichen
+
+Ermittlungsverfahren folgenden Behörden und Organen bekanntgegeben werden:
 a.
 
 dem Bundesrat;
@@ -1399,21 +1417,7 @@ den Organen des Staatsschutzes und der militärischen Sicherheit;
 d.
 
 den gerichtspolizeilichen Organen und anderen mit Polizeiaufgaben betrauten Verwaltungsstellen ausländischer Staaten im Rahmen von Artikel 19 des
-Bundesgesetzes vom 19. Juni 199277 über den Datenschutz;
-
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1993 1998; BBl 1990 III 1221).
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1993 1998; BBl 1990 III 1221).
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1993 1998; BBl 1990 III 1221).
-SR 235.1
-
-27
-
-312.0
-
-Bundesstrafprozess
+Bundesgesetzes vom 19. Juni 199279 über den Datenschutz;
 
 e.
 
@@ -1421,7 +1425,7 @@ dem Eidgenössischen Datenschutzbeauftragten;
 
 f.
 
-dem Bundesamt für Polizei78, soweit dieses die Daten zur Erfüllung seiner
+dem Bundesamt für Polizei80, soweit dieses die Daten zur Erfüllung seiner
 Aufgaben im Rahmen der Bundesgesetze über die Rechtshilfe in Strafsachen
 benötigt oder soweit Daten ins automatisierte Fahndungsregister RIPOL aufgenommen werden sollen;
 
@@ -1450,6 +1454,22 @@ die kantonale Polizei vorgenommen werden.
 Beschuldigten mit dem Verteidiger nach freiem Ermessen gestatten.
 Art. 104
 1 Der Bundesanwalt leitet die Ermittlungen.
+
+78
+79
+80
+
+28
+
+Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
+(AS 1993 1993 1998; BBl 1990 III 1221).
+SR 235.1
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+
+Bundesstrafrechtspflege
+
+312.0
+
 2 Die Beamten und Angestellten der gerichtlichen Polizei berichten auf dem Dienst-
 
 weg dem Bundesanwalt unverzüglich über ihre Ermittlungen und holen seine Weisungen ein.
@@ -1457,23 +1477,10 @@ Art. 105
 Über die gerichtliche Verfolgung politischer Vergehen entscheidet der Bundesrat.
 Bis zum Entscheid des Bundesrates trifft der Bundesanwalt in Verbindung mit den
 Beamten und Angestellten der gerichtlichen Polizei die nötigen sichernden Massnahmen.
-Art. 105bis79
+Art. 105bis81
 1 Gegen
 
 Amtshandlungen der gerichtlichen Polizei kann beim Bundesanwalt Beschwerde geführt werden.
-
-78
-79
-
-28
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1993 1998; BBl 1990 III 1221).
-
-Bundesstrafrechtspflege
-
-312.0
 
 2 Gegen Zwangsmassnahmen und damit zusammenhängende Amtshandlungen, die
 
@@ -1493,41 +1500,28 @@ oder
 
 b.
 
-Dritte sonst ernsthafter Gefahr ausgesetzt würden.80
+Dritte sonst ernsthafter Gefahr ausgesetzt würden.82
 
-1bis Ebenso benachrichtigt er das Opfer der Straftat im Sinne von Artikel 2 des Bun-
-
-desgesetzes vom 4. Oktober 199181 über die Hilfe an Opfer von Straftaten. Es kann
-die Einstellung der Ermittlungen innert zehn Tagen mit Beschwerde bei der Anklagekammer des Bundesgerichts anfechten.82
+1bis Ebenso benachrichtigt er das Opfer der Straftat im Sinne von Artikel 2 des Bundesgesetzes vom 4. Oktober 199183 über die Hilfe an Opfer von Straftaten. Es kann
+die Einstellung der Ermittlungen innert zehn Tagen mit Beschwerde bei der Anklagekammer des Bundesgerichts anfechten.84
 2 Sind durch das Ermittlungsverfahren ausserordentliche Kosten entstanden, so trägt
 
-sie die Bundeskasse. Über Meinungsverschiedenheiten entscheidet das Eidgenössische Justiz- und Polizeidepartement.83
-Art. 107
-Erscheint die kantonale Gerichtsbarkeit als begründet oder überträgt der Bundesrat
-einen Fall, für den das Bundesstrafgericht zuständig ist, den kantonalen Behörden
-zur Untersuchung und Beurteilung, so weist der Bundesanwalt die Akten an die zuständige kantonale Behörde.
-Art. 107bis84
-1 Nach Abschluss des eidgenössischen oder kantonalen Verfahrens werden die Akten
+sie die Bundeskasse. Über Meinungsverschiedenheiten entscheidet das Eidgenössische Justiz- und Polizeidepartement.85
 
-von der Bundesanwaltschaft vernichtet oder archiviert, soweit sie nicht dem Bundesarchiv abzuliefern sind.
-2 Die Bundesanwaltschaft darf bei ihr oder im Bundesarchiv archivierte Akten für
-
-nicht personenbezogene Zwecke sowie für ein anderes Verfahren verwenden, wenn
-
-80
 81
 82
 83
 84
+85
 
+Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
+(AS 1993 1993 1998; BBl 1990 III 1221).
 Fassung gemäss Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
 (AS 1993 1993 1998; BBl 1990 III 1221).
 SR 312.5
 Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (SR 312.5).
 Fassung gemäss Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
-(AS 1993 1993 1998; BBl 1990 III 1221).
-Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
 (AS 1993 1993 1998; BBl 1990 III 1221).
 
 29
@@ -1536,6 +1530,17 @@ Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
 
 Bundesstrafprozess
 
+Art. 107
+Erscheint die kantonale Gerichtsbarkeit als begründet oder überträgt der Bundesrat
+einen Fall, für den das Bundesstrafgericht zuständig ist, den kantonalen Behörden
+zur Untersuchung und Beurteilung, so weist der Bundesanwalt die Akten an die zuständige kantonale Behörde.
+Art. 107bis86
+1 Nach Abschluss des eidgenössischen oder kantonalen Verfahrens werden die Akten
+
+von der Bundesanwaltschaft vernichtet oder archiviert, soweit sie nicht dem Bundesarchiv abzuliefern sind.
+2 Die Bundesanwaltschaft darf bei ihr oder im Bundesarchiv archivierte Akten für
+
+nicht personenbezogene Zwecke sowie für ein anderes Verfahren verwenden, wenn
 konkrete Anhaltspunkte bestehen, dass sie in diesem Verfahren Aufschluss geben
 können.
 3 Der Bundesrat regelt die Einzelheiten.
@@ -1551,14 +1556,25 @@ gen.
 Art. 109
 Verfügt der Untersuchungsrichter die Voruntersuchung, so teilt er es der Anklagekammer mit.
 Art. 110
-1
+1 Hat der Untersuchungsrichter Bedenken gegen die Zulässigkeit einer Voruntersu-
 
-Hat der Untersuchungsrichter Bedenken gegen die Zulässigkeit einer Voruntersuchung, so holt er die Entscheidung der Anklagekammer ein. Die Anklagekammer
+chung, so holt er die Entscheidung der Anklagekammer ein. Die Anklagekammer
 entscheidet nach Anhörung des Bundesanwalts.
-
 2 Bei politischen Vergehen ist der Beschluss des Bundesrates auf Eröffnung einer
 
 Voruntersuchung verbindlich.
+
+86
+
+30
+
+Eingefügt durch Ziff. I des BG vom 19. Juni 1992, in Kraft seit 1. Juli 1993
+(AS 1993 1993 1998; BBl 1990 III 1221).
+
+Bundesstrafrechtspflege
+
+312.0
+
 Art. 111
 Der Untersuchungsrichter kann die Voruntersuchung von Amtes wegen oder auf
 Antrag des Bundesanwalts auf weitere Taten und Personen ausdehnen. Er hat die
@@ -1572,12 +1588,6 @@ Art. 113
 
 scheiden kann, ob Anklage zu erheben oder ob die Untersuchung einzustellen ist.
 2 Er sammelt die Beweismittel für die Hauptverhandlung.
-
-30
-
-Bundesstrafrechtspflege
-
-312.0
 
 Art. 114
 1 Das Protokoll wird den Personen, die an den Verhandlungen mitgewirkt haben,
@@ -1593,12 +1603,24 @@ re Begründung anzumerken.
 Art. 115
 1 Der Beschuldigte, der Geschädigte und der Bundesanwalt können dem Untersuch-
 
-ungsrichter Untersuchungshandlungen beantragen.85
+ungsrichter Untersuchungshandlungen beantragen.87
 2 Der Untersuchungsrichter entscheidet über die Anträge der Parteien.
 
 Art. 116
 Der Bundesanwalt hat das Recht, die Akten einzusehen. Der Untersuchungsrichter
 gewährt dem Verteidiger und dem Beschuldigten Einsicht in die Untersuchungsakten, soweit dadurch der Zweck der Untersuchung nicht gefährdet wird, dem Beschuldigten allenfalls unter Aufsicht.
+
+87
+
+Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+
+31
+
+312.0
+
+Bundesstrafprozess
+
 Art. 117
 Der Beschuldigte darf, auch wenn er verhaftet ist, mit seinem Verteidiger mündlich
 und schriftlich verkehren. Ausnahmsweise kann der Untersuchungsrichter den Verkehr für bestimmte Zeit beschränken oder ausschliessen, wenn es der Zweck der
@@ -1613,33 +1635,36 @@ können. Er entscheidet über die Anträge.
 2 Die Parteien haben das Recht, die Akten vollständig einzusehen, der Beschuldigte
 
 allenfalls unter Aufsicht.
-
-85
-
-Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-
-31
-
-312.0
-
-Bundesstrafprozess
-
 3 Sind die Anträge der Parteien erledigt, so schliesst der Untersuchungsrichter die
 
 Voruntersuchung. Er teilt dies der Anklagekammer mit und stellt dem Bundesanwalt
 die Akten mit seinem Schlussbericht zu.
-Art. 12086
+Art. 12088
 1 Der Bundesanwalt kann im Laufe oder nach Schluss der Voruntersuchung von der
 
 Verfolgung zurücktreten. Er hat diesen Entschluss kurz zu begründen und dem Untersuchungsrichter mitzuteilen. Dieser stellt alsdann die Untersuchungen unter Hinweis auf die vom Bundesanwalt gegebene Begründung ein und teilt dies der Anklagekammer, dem Bundesanwalt, dem Beschuldigten, dem Geschädigten sowie dem
-Opfer im Sinne von Artikel 2 des Bundesgesetzes vom 4. Oktober 199187 über die
+Opfer im Sinne von Artikel 2 des Bundesgesetzes vom 4. Oktober 199189 über die
 Hilfe an Opfer von Straftaten mit.
 2 Der Geschädigte kann die Einstellung der Untersuchung innert zehn Tagen mit Beschwerde bei der Anklagekammer des Bundesgerichts anfechten. Ebenso kann das
 Opfer Beschwerde führen, unabhängig davon, ob es privatrechtliche Ansprüche geltend macht.
 
 Art. 121
-Die Kosten der eingestellten Untersuchung trägt die Bundeskasse. Der Untersuchungsrichter kann sie ganz oder teilweise dem Beschuldigten auferlegen, wenn dieser die Einleitung der Untersuchung durch schuldhaftes Benehmen verursacht oder
+Die Kosten der eingestellten Untersuchung trägt die Bundeskasse. Der Untersuchungsrichter kann sie ganz oder teilweise dem Beschuldigten auferlegen, wenn die-
+
+88
+89
+
+32
+
+Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+SR 312.5
+
+Bundesstrafrechtspflege
+
+312.0
+
+ser die Einleitung der Untersuchung durch schuldhaftes Benehmen verursacht oder
 das Verfahren durch trölerisches Verhalten wesentlich erschwert hat.
 Art. 122
 1 Dem Beschuldigten, gegen den die Untersuchung eingestellt wird, ist auf Begehren
@@ -1653,19 +1678,6 @@ teilweisen Ersatz der Entschädigung verurteilt werden.
 
 zur Entscheidung vor. Der Bundesanwalt und die beteiligten Personen erhalten Gelegenheit zur Vernehmlassung.
 4 Diese Bestimmungen sind auch auf das Ermittlungsverfahren anzuwenden.
-
-86
-87
-
-32
-
-Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-SR 312.5
-
-Bundesstrafrechtspflege
-
-312.0
 
 Art. 123
 Der Bundesanwalt kann das eingestellte Verfahren wieder aufnehmen, wenn neue
@@ -1696,8 +1708,13 @@ die Bestimmungen des Strafgesetzes, die anzuwenden sind;
 4.
 
 die Beweismittel für die Hauptverhandlung;
+33
+
+312.0
 
 5.
+
+Bundesstrafprozess
 
 das zuständige Gericht.
 
@@ -1711,13 +1728,6 @@ eine Abschrift der Anklageschrift und des Berichtes zu.
 
 gungsschrift einreichen. Der Bundesanwalt macht ihn bei der Mitteilung der Anklageschrift auf dieses Recht aufmerksam. Der Präsident der Anklagekammer kann die
 Frist verlängern.
-
-33
-
-312.0
-
-Bundesstrafprozess
-
 Art. 128
 Die Anklagekammer prüft, ob die Ergebnisse der Voruntersuchung die Erhebung der
 Anklage rechtfertigen und ob das in der Anklageschrift bezeichnete Gericht zuständig ist.
@@ -1747,46 +1757,60 @@ Entschädigung gebührt.
 2 Gegebenenfalls überweist die Anklagekammer die Sache an die zur Einleitung ei-
 
 ner Strafverfolgung zuständige kantonale Behörde.
-Art. 132
-1 Lässt die Anklagekammer die Anklage zu, so übermittelt sie die Akten an das zu-
-
-ständige Gericht.88
-2 Der Beschluss über die Zulassung wird nicht begründet.
-
-Art. 133
-Der Beschluss der Anklagekammer über die Zulassung oder Nichtzulassung wird
-dem Bundesanwalt, dem Angeklagten und dem Geschädigten mitgeteilt.
-
-88
 
 34
-
-Fassung gemäss Art. 168 Ziff. I OG, in Kraft seit 1. Jan. 1945 (SR 173.110).
 
 Bundesstrafrechtspflege
 
 312.0
 
+Art. 132
+1 Lässt die Anklagekammer die Anklage zu, so übermittelt sie die Akten an das zu-
+
+ständige Gericht.90
+2 Der Beschluss über die Zulassung wird nicht begründet.
+
+Art. 133
+Der Beschluss der Anklagekammer über die Zulassung oder Nichtzulassung wird
+dem Bundesanwalt, dem Angeklagten und dem Geschädigten mitgeteilt.
 Art. 134
 Die Anklagekammer kann auf Antrag des Bundesanwalts die Wiederaufnahme der
 von ihr eingestellten Untersuchung beschliessen, wenn neue Beweismittel oder neue
 Tatsachen die Schuld des Beschuldigten wahrscheinlich machen.
 
-IV. Vorbereitung der Hauptverhandlung89
-Art. 13590
+IV. Vorbereitung der Hauptverhandlung91
+Art. 13592
 Nach Eingang der Anklage bezeichnet das Bundesstrafgericht seinen Präsidenten.
-Art. 13691
+Art. 13693
 Hat der Angeklagte noch keinen Verteidiger, so weist der Präsident ihn auf sein
 Recht hin, einen solchen beizuziehen, und ernennt, wo nötig, einen amtlichen Verteidiger.
 Art. 137
 1 Der Präsident bestimmt dem Angeklagten und dem Geschädigten eine Frist zur
 
 Einreichung von Beweiseingaben. Sie haben die Tatsachen anzugeben, für die sie
-Beweismittel anführen. ...92.
-2
+Beweismittel anführen. ...94.
+2 Der Präsident teilt dem Bundesanwalt die Beweiseingaben der andern Parteien mit
 
-Der Präsident teilt dem Bundesanwalt die Beweiseingaben der andern Parteien mit
 und bestimmt ihm eine Frist, in der er die in der Anklageschrift aufgeführten Beweismittel ergänzen kann.
+
+90
+91
+92
+93
+94
+
+Fassung gemäss Art. 168 Ziff. I OG, in Kraft seit 1. Jan. 1945 (SR 173.110).
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+Dritter Satz aufgehoben durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991
+(SR 312.5).
+
+35
+
+312.0
+
+Bundesstrafprozess
 
 3 Die Parteien haben das Recht, die Akten einzusehen, der Beschuldigte allenfalls
 
@@ -1801,23 +1825,6 @@ derer Beweismassnahmen wegen Unerheblichkeit ablehnen. In diesem Falle haben
 die Parteien das Recht, ihre Begehren an das Gericht zu stellen.
 3 Der Präsident teilt seine Beweisverfügung den Parteien mit.
 
-89
-90
-91
-92
-
-Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-Dritter Satz aufgehoben durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991
-(SR 312.5).
-
-35
-
-312.0
-
-Bundesstrafprozess
-
 Art. 139
 Ist eine Beweisaufnahme in der Hauptverhandlung, z. B. wegen Krankheit eines Zeugen,
 voraussichtlich nicht möglich, oder ist es zweckmässig, vor der Hauptverhandlung
@@ -1825,28 +1832,19 @@ einen richterlichen Augenschein vorzunehmen, so kann der Präsident oder das Ger
 durch einen oder mehrere abgeordnete oder beauftragte Richter anordnen. Den Parteien ist womöglich Gelegenheit zu geben, der Beweisaufnahme beizuwohnen. Sind
 sie nicht erschienen, so ist ihnen das Protokoll vor der Hauptverhandlung vorzulegen.
 Art. 140
-1 Der Präsident setzt die Akten bei den Mitgliedern des Bundesstrafgerichts in Umlauf.93
+1 Der Präsident setzt die Akten bei den Mitgliedern des Bundesstrafgerichts in Um-
+
+lauf.95
 2 Er bestimmt Ort und Zeit der Hauptverhandlung.
 3 Er erlässt die Vorladungen. Diese sollen in der Regel spätestens sieben Tage vor
 der Hauptverhandlung zugestellt werden.
 4 Der nicht verhaftete Angeklagte wird unter der Drohung vorgeladen, dass er, wenn
 
 er ohne genügende Entschuldigung ausbleibt, polizeilich vorgeführt werden kann.
-Art. 14194
+Art. 14196
 Das Bundesstrafgericht kann, wenn es zweckmässig erscheint, nach Anhören der
 Parteien gegen einzelne Angeklagte gesonderte Verhandlung anordnen.
 
-... 95
-Art. 142–145
-
-V. Hauptverhandlung96
-Art. 146
-1 Der Präsident leitet die Verhandlung und trifft die Verfügungen, die nicht dem Ge-
-
-richte vorbehalten sind.
-
-93
-94
 95
 96
 
@@ -1854,13 +1852,19 @@ richte vorbehalten sind.
 
 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
-Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
 
 Bundesstrafrechtspflege
 
 312.0
 
+... 97
+Art. 142–145
+
+V. Hauptverhandlung98
+Art. 146
+1 Der Präsident leitet die Verhandlung und trifft die Verfügungen, die nicht dem Ge-
+
+richte vorbehalten sind.
 2 Der Präsident und das Gericht sind verpflichtet, die Erforschung der Wahrheit mit
 
 allen gesetzlichen Mitteln zu fördern.
@@ -1887,6 +1891,19 @@ Hauptverhandlung statt.
 4 Das Gesuch um Aufhebung hemmt den Vollzug des Urteils nur, wenn das Gericht
 
 oder sein Präsident es verfügt.
+
+97
+98
+
+Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+
+37
+
+312.0
+
+Bundesstrafprozess
+
 Art. 149
 Ist der Verteidiger in der Hauptverhandlung ausgeblieben, so vertagt sie das Gericht.
 Vorbehalten bleibt Artikel 25.
@@ -1900,12 +1917,6 @@ Art. 152
 1 Nach dem Aufruf der Zeugen und Sachverständigen ladet der Präsident die Zeugen
 
 ein, sich in das Zeugenzimmer zu begeben. Er untersagt ihnen, die Sache miteinander zu besprechen.
-37
-
-312.0
-
-Bundesstrafprozess
-
 2 Die Sachverständigen wohnen der Hauptverhandlung bei.
 3 Der Präsident kann Zeugen oder Sachverständige nach dem Aufruf auf bestimmte
 
@@ -1930,6 +1941,13 @@ vorgehalten werden.
 3 Ist der Angeklagte nicht erschienen, so dürfen seine früheren Aussagen vorgelesen
 
 werden.
+
+38
+
+Bundesstrafrechtspflege
+
+312.0
+
 Art. 156
 Gesteht der Angeklagte die ihm in der Anklage zur Last gelegte Tat zu und ist das
 Geständnis glaubwürdig, so kann das Gericht mit Zustimmung des Bundesanwalts
@@ -1946,13 +1964,6 @@ verlängert wird.
 3 Das Gericht kann von Amtes wegen bis zum Schluss der Parteiverhandlungen neue
 
 Beweismassnahmen anordnen.
-
-38
-
-Bundesstrafrechtspflege
-
-312.0
-
 Art. 158
 1 Der
 
@@ -1982,6 +1993,13 @@ fen ihre schriftlichen Berichte benützen.
 2 Das Gericht kann den Angeklagten aus dem Sitzungssaal entfernen lassen, wenn zu
 
 befürchten ist, dass die Abgabe eines Gutachtens über den geistigen oder körperlichen Zustand in Gegenwart des Angeklagten seine Gesundheit schädigen würde.
+
+39
+
+312.0
+
+Bundesstrafprozess
+
 Art. 162
 Das Gericht entscheidet, ob und inwieweit die Aussagen der Zeugen und Sachverständigen zu protokollieren sind.
 Art. 163
@@ -1992,13 +2010,6 @@ Art. 164
 
 aus einem andern zwingenden Grunde in der Hauptverhandlung nicht vernommen
 werden, so darf seine Aussage verlesen werden.
-
-39
-
-312.0
-
-Bundesstrafprozess
-
 Art. 165
 Erhebt der Bundesanwalt im Laufe der Hauptverhandlung noch wegen einer andern
 Tat des Angeklagten Anklage, so kann das Bundesstrafgericht mit Zustimmung des
@@ -2024,6 +2035,12 @@ klagte mehrere Verteidiger auf, so kann ihnen der Präsident einen zweiten Vortr
 gestatten, auch wenn der Bundesanwalt auf einen solchen verzichtet hat.
 5 Der Angeklagte hat das letzte Wort.
 
+40
+
+Bundesstrafrechtspflege
+
+312.0
+
 Art. 168
 1 Werden keine weitern Massnahmen als notwendig erachtet, spricht der Präsident
 
@@ -2041,13 +2058,6 @@ sichtigen.
 3 Die Glaubwürdigkeit und die Beweiskraft der Beweismittel würdigt das Gericht
 
 nach freiem Ermessen.
-
-40
-
-Bundesstrafrechtspflege
-
-312.0
-
 Art. 170
 Findet das Gericht, die Tat stelle ein anderes Vergehen dar oder sie sei schwerer
 strafbar, als die Anklage angenommen hat, so macht der Präsident den Angeklagten
@@ -2071,6 +2081,13 @@ befreien.
 3 Wird das Verfahren gemäss Artikel 168 eingestellt, so trägt in der Regel der Bund
 
 die Kosten.
+
+41
+
+312.0
+
+Bundesstrafprozess
+
 Art. 173
 1 Der freigesprochene Angeklagte kann zu den Kosten verurteilt werden, die er durch
 
@@ -2090,16 +2107,10 @@ Art. 175
 1 Wird der privatrechtliche Anspruch ganz oder teilweise oder im Grundsatz zuge-
 
 sprochen, so hat der Angeklagte dem Geschädigten auf sein Verlangen die Parteikosten ganz oder teilweise zu ersetzen.
-41
-
-312.0
-
-Bundesstrafprozess
-
 2 Wird der Geschädigte abgewiesen, so hat er auf Verlangen des Angeklagten einen
 
 angemessenen Anteil an die Parteikosten zu bezahlen.
-3 ...97
+3 ...99
 
 Art. 176
 Im Falle der Freisprechung hat das Gericht über die Entschädigung an den freigesprochenen Angeklagten gemäss den Grundsätzen des Artikels 122 Absatz 1 zu entscheiden.
@@ -2110,6 +2121,17 @@ Art. 178
 Der Präsident eröffnet das Urteil in öffentlicher Verhandlung. Er verliest den Urteilsspruch, teilt den wesentlichen Inhalt der Entscheidungsgründe mit und macht die
 Parteien darauf aufmerksam, dass sie innert zehn Tagen nach der Zustellung der Urteilsausfertigung beim Präsidenten des Kassationshofes die Nichtigkeitsbeschwerde
 einreichen können.
+
+99
+
+42
+
+Aufgehoben durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991 (SR 312.5).
+
+Bundesstrafrechtspflege
+
+312.0
+
 Art. 179
 1 Das Urteil soll anführen:
 
@@ -2118,10 +2140,6 @@ die Namen der Richter, des Vertreters der Bundesanwaltschaft, des Gerichtsschrei
 das in der Anklage bezeichnete Vergehen;
 die Anträge der Parteien.
 2 Das Urteil stellt fest:
-
-97
-
-42
 
 1.
 
@@ -2136,20 +2154,11 @@ e. den Urteilsspruch;
 2.
 
 im Falle der Freisprechung:
-
-Aufgehoben durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991 (SR 312.5).
-
-Bundesstrafrechtspflege
-
-a.
-b.
-3.
-
-312.0
-
-dass die dem Angeklagten vorgeworfene Tat nicht erwiesen oder nicht
+a. dass die dem Angeklagten vorgeworfene Tat nicht erwiesen oder nicht
 strafbar ist;
-den Urteilsspruch;
+b. den Urteilsspruch;
+
+3.
 
 im Falle der Einstellung:
 a. die Gründe der Einstellung;
@@ -2174,15 +2183,6 @@ Angeklagten und seines Verteidigers, des Geschädigten und seines Rechtsbeistand
 oder Vertreters, das in der Anklage bezeichnete Vergehen. Es stellt den Gang der
 Hauptverhandlung sowie die Beobachtung der Formen fest; ferner die Anträge der
 Parteien, die darüber gefällten Entscheidungen und den Urteilsspruch.
-2 Der Präsident kann ausnahmsweise anordnen, dass noch anderes in das Protokoll
-aufgenommen werden soll.
-
-VI. ... 98
-Art. 182–209
-
-98
-
-Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
 
 43
 
@@ -2190,8 +2190,14 @@ Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bun
 
 Bundesstrafprozess
 
+2 Der Präsident kann ausnahmsweise anordnen, dass noch anderes in das Protokoll
+aufgenommen werden soll.
+
+VI. ... 100
+Art. 182–209
+
 VII. Privatrechtliche Ansprüche
-Art. 21099
+Art. 210101
 1 Privatrechtliche Ansprüche aus strafbaren Handlungen können im Bundesstrafver-
 
 fahren geltend gemacht werden. Sie werden von den eidgenössischen Strafgerichten
@@ -2214,22 +2220,12 @@ fällt auch der Entscheid über den privatrechtlichen Anspruch dahin.
 2 Wird die Strafsache neu verhandelt, so kann auch der privatrechtliche Anspruch
 
 wieder geltend gemacht werden.
-Art. 213100
-Der Untersuchungsrichter und der Präsident des eidgenössischen Strafgerichts können dem Geschädigten die unentgeltliche Rechtspflege bewilligen und einen Rechtsanwalt beigeben (Art. 152 OG101).
 
-Dritter Abschnitt: Rechtsmittel
-I. Beschwerde
-Art. 214
-1 Beschwerde ist gegen Amtshandlungen und wegen Säumnis des Untersuchungs-
+100
 
-richters zulässig.
-
-99
-
-Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
+101 Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (SR 312.5).
-100 Fassung gemäss Art. 168 Ziff. I OG, in Kraft seit 1. Jan. 1945 (SR 173.110).
-101 SR 173.110
 
 44
 
@@ -2237,6 +2233,15 @@ Bundesstrafrechtspflege
 
 312.0
 
+Art. 213102
+Der Untersuchungsrichter und der Präsident des eidgenössischen Strafgerichts können dem Geschädigten die unentgeltliche Rechtspflege bewilligen und einen Rechtsanwalt beigeben (Art. 152 OG103).
+
+Dritter Abschnitt: Rechtsmittel
+I. Beschwerde
+Art. 214
+1 Beschwerde ist gegen Amtshandlungen und wegen Säumnis des Untersuchungs-
+
+richters zulässig.
 2 Die Beschwerde steht den Parteien und einem jeden zu, der durch eine Verfügung
 
 oder durch die Säumnis des Untersuchungsrichters einen ungerechtfertigten Nachteil
@@ -2260,13 +2265,11 @@ Anklagekammer oder ihr Präsident es anordnet.
 Art. 219
 1 Erweist sich die Beschwerde nicht sofort als unzulässig oder unbegründet, so teilt
 
-der Präsident der Anklagekammer sie dem Untersuchungsrichter zur Äusserung innert bestimmter Frist mit. Nach Ablauf der Frist fällt die Anklagekammer den Entscheid.
-2 Wird die Beschwerde begründet erklärt, so trifft die Anklagekammer die erforderli-
+der Präsident der Anklagekammer sie dem Untersuchungsrichter zur Äusserung in102
+103
 
-chen Anordnungen.
-3 Die Kosten trägt der Bund. Sie können dem Beschwerdeführer auferlegt werden,
-
-wenn er das Verfahren leichtfertig veranlasst hat.
+Fassung gemäss Art. 168 Ziff. I OG, in Kraft seit 1. Jan. 1945 (SR 173.110).
+SR 173.110
 
 45
 
@@ -2274,12 +2277,19 @@ wenn er das Verfahren leichtfertig veranlasst hat.
 
 Bundesstrafprozess
 
+nert bestimmter Frist mit. Nach Ablauf der Frist fällt die Anklagekammer den Entscheid.
+2 Wird die Beschwerde begründet erklärt, so trifft die Anklagekammer die erforderli-
+
+chen Anordnungen.
+3 Die Kosten trägt der Bund. Sie können dem Beschwerdeführer auferlegt werden,
+
+wenn er das Verfahren leichtfertig veranlasst hat.
+
 II. Nichtigkeitsbeschwerde
 Art. 220
-1 Die
+1 Die Nichtigkeitsbeschwerde gegen Urteile des Bundesstrafgerichts ist zulässig,
+wenn:104
 
-Nichtigkeitsbeschwerde gegen Urteile des Bundesstrafgerichts ist zulässig,
-wenn:102
 1.
 
 das Gericht seine Zuständigkeit mit Unrecht bejaht oder verneint hat;
@@ -2301,20 +2311,33 @@ die den Parteien zustehenden Rechte verletzt worden sind.
 
 der Nichtigkeitskläger während der Hauptverhandlung den Mangel gerügt oder einen
 Antrag gestellt hat.
-3 ... 103
+3 ... 105
 
 Art. 221
 1 Die Nichtigkeitsbeschwerde steht dem Bundesanwalt, dem Angeklagten und dem
 
-Verurteilten zu.104
-1bis Dem Geschädigten steht sie zu, wenn er sich bereits vorher am Verfahren betei-
-
-ligt hat und soweit das Urteil seine privatrechtlichen Ansprüche betrifft oder sich auf
-deren Beurteilung auswirken kann.105
+Verurteilten zu.106
+1bis Dem Geschädigten steht sie zu, wenn er sich bereits vorher am Verfahren beteiligt hat und soweit das Urteil seine privatrechtlichen Ansprüche betrifft oder sich auf
+deren Beurteilung auswirken kann.107
 2 Artikel 215 findet entsprechende Anwendung.
 
+104
+
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+105 Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
+106 Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+107 Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+
+46
+
+Bundesstrafrechtspflege
+
+312.0
+
 Art. 222
-1 Die Nichtigkeitsbeschwerde muss dem Präsidenten des Kassationshofes106 innert
+1 Die Nichtigkeitsbeschwerde muss dem Präsidenten des Kassationshofes108 innert
 
 zehn Tagen nach der Zustellung der Urteilsausfertigung schriftlich eingereicht werden.
 2 Sie muss die Gründe genau angeben, aus denen sie erhoben wird, und die Tatsa-
@@ -2322,36 +2345,12 @@ zehn Tagen nach der Zustellung der Urteilsausfertigung schriftlich eingereicht w
 chen, auf die sie sich stützt.
 3 Die Nichtigkeitsbeschwerde hemmt den Vollzug des Urteils nur, wenn der Kassati-
 
-onshof107 oder sein Präsident es verfügt.
-102
-103
-104
-105
-106
-107
-
-46
-
-Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
-Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-
-Bundesstrafrechtspflege
-
-312.0
-
+onshof109 oder sein Präsident es verfügt.
 Art. 223
 1 Ist die Nichtigkeitsbeschwerde verspätet eingereicht worden oder enthält sie keine
 
-Begründung, so tritt der Kassationshof108 darauf nicht ein.
-2 Andernfalls teilt der vom Präsidenten mit der Instruktion des Falles betraute Rich-
-
-ter die Beschwerdeschrift den andern Parteien mit und bestimmt ihnen eine Frist zu
+Begründung, so tritt der Kassationshof110 darauf nicht ein.
+2 Andernfalls teilt der vom Präsidenten mit der Instruktion des Falles betraute Richter die Beschwerdeschrift den andern Parteien mit und bestimmt ihnen eine Frist zu
 Gegenbemerkungen; er lässt die Akten bei dem Gericht, das geurteilt hat, erheben.
 3 Nötigenfalls ordnet der Instruktionsrichter oder das Gericht Erhebungen über Tat-
 
@@ -2367,34 +2366,36 @@ schriftlichen Bemerkungen des Klägers.
 3 Die andern Parteien antworten, oder es werden ihre Gegenbemerkungen verlesen.
 
 Art. 226
-1 Der Kassationshof109 entscheidet, inwieweit die in der Beschwerdeschrift angeführten
+1 Der Kassationshof111 entscheidet, inwieweit die in der Beschwerdeschrift angeführten
 
 Nichtigkeitsgründe erwiesen sind. Insoweit hebt er das angefochtene Urteil und das
 Verfahren auf.
-2 War das Gericht sachlich nicht zuständig, so verweist er die Sache an das zuständige Gericht. Hat sich das Gericht mit Unrecht als unzuständig erklärt, so verweist er
+2 War das Gericht sachlich nicht zuständig, so verweist er die Sache an das zustän-
+
+dige Gericht. Hat sich das Gericht mit Unrecht als unzuständig erklärt, so verweist er
 die Sache an dieses Gericht.
-3 ... 110
-
-4 In den anderen Fällen verweist er die Sache an das Bundesstrafgericht. Für dieses
-
-ist die rechtliche Begründung des Kassationshofes verbindlich.111
-5 ... 112
-
 108
 109
 110
+111
 
 Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
 Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
-111 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-112 Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
 
 47
 
 312.0
 
 Bundesstrafprozess
+
+3 ... 112
+
+4 In den anderen Fällen verweist er die Sache an das Bundesstrafgericht. Für dieses
+
+ist die rechtliche Begründung des Kassationshofes verbindlich.113
+5 ... 114
 
 Art. 227
 1 Erhebt der Bundesanwalt die Nichtigkeitsbeschwerde, so kann das Urteil auch zu-
@@ -2408,23 +2409,48 @@ Art. 228
 2 Wird die Nichtigkeitsbeschwerde des Angeklagten oder des Geschädigten für be-
 
 gründet oder diejenige des Bundesanwaltes für unbegründet erklärt, so werden keine
-Kosten auferlegt.113
-3 Dem Angeklagten, Verurteilten oder Geschädigten kann eine Entschädigung zugesprochen werden, wenn seine Nichtigkeitsbeschwerde für begründet oder die gegnerische für unbegründet erklärt wird. Ist der Geschädigte Beschwerdeführer oder Gegenpartei, so kann die unterliegende Partei verpflichtet werden, der Bundesgerichtskasse Ersatz zu leisten.114
-4 ...115
+Kosten auferlegt.115
+3 Dem Angeklagten, Verurteilten oder Geschädigten kann eine Entschädigung zugesprochen werden, wenn seine Nichtigkeitsbeschwerde für begründet oder die gegnerische für unbegründet erklärt wird. Ist der Geschädigte Beschwerdeführer oder Gegenpartei, so kann die unterliegende Partei verpflichtet werden, der Bundesgerichtskasse Ersatz zu leisten.116
+4 ...117
 
 III. Revision
 Art. 229
 Um Revision eines rechtskräftigen Urteils des Bundesstrafgerichts kann nachgesucht
-werden:116
-
-113
-
+werden:118
 1.
+112
+113
+114
+115
+116
+117
+118
+
+48
 
 zugunsten des Verurteilten jederzeit, wenn:
-a. entscheidende, dem erkennenden Gericht nicht unterbreitete Tatsachen
+
+Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+Aufgehoben durch Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen (AS 2000 505; BBl 1999 7922).
+Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+Aufgehoben durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991 (SR 312.5).
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+
+Bundesstrafrechtspflege
+
+a.
+
+b.
+
+312.0
+
+entscheidende, dem erkennenden Gericht nicht unterbreitete Tatsachen
 oder Beweismittel gegen seine Schuld sprechen oder ein leichteres Vergehen begründen als dasjenige, wegen dessen er verurteilt wurde;
-b. seit der Verurteilung ein Strafurteil ausgefällt wurde, das mit dem frühern in unvereinbarem Widerspruche steht;
+seit der Verurteilung ein Strafurteil ausgefällt wurde, das mit dem frühern in unvereinbarem Widerspruche steht;
 
 2.
 
@@ -2432,25 +2458,12 @@ zuungunsten des Freigesprochenen und des Verurteilten, solange das Vergehen nich
 unterbreitete Tatsachen oder Beweismittel seine Schuld oder ein schwereres
 Vergehen begründen als dasjenige, wegen dessen er verurteilt wurde, namentlich wenn er nach dem Urteil ein glaubwürdiges Geständnis ablegt;
 
-Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-114 Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-115 Aufgehoben durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991 (SR 312.5).
-116 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-
-48
-
-Bundesstrafrechtspflege
-
 3.
-
-312.0
 
 wenn durch eine strafbare Handlung auf das Urteil eingewirkt worden ist;
 
-4.117 wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der
-Konvention vom 4. November 1950118 zum Schutze der Menschenrechte
+4.119 wenn der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der
+Konvention vom 4. November 1950120 zum Schutze der Menschenrechte
 und Grundfreiheiten und deren Protokolle gutheisst und eine Wiedergutmachung nur durch eine Revision möglich ist; in diesem Fall muss das Revisionsgesuch, nach Zustellung des Entscheides der europäischen Behörden
 durch das Bundesamt für Justiz, innert 90 Tagen eingereicht werden.
 Art. 230
@@ -2482,27 +2495,11 @@ b.
 der Verurteilte, nach seinem Tod seine Verwandten und Verschwägerten in
 auf- und absteigender Linie, seine Geschwister und der Ehegatte;
 
-c.
-
-der Geschädigte, wenn er sich bereits vorher am Verfahren beteiligt hat und
-soweit das Urteil seine privatrechtlichen Ansprüche betrifft oder sich auf deren Beurteilung auswirken kann.119
-
-2 Artikel 215 findet entsprechende Anwendung.
-
-Art. 232
-1 Das Revisionsgesuch ist dem Präsidenten des Kassationshofes120 schriftlich einzu-
-
-reichen.
-2 Im Gesuche sind die Gründe und die Beweismittel anzugeben.
-
-117
+119
 
 Eingefügt durch Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
-118 SR 0.101
-119 Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-120 Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+120 SR 0.101
 
 49
 
@@ -2510,13 +2507,25 @@ Eingefügt durch Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr
 
 Bundesstrafprozess
 
-3 Das Gesuch hemmt den Vollzug des Urteils nur, wenn der Kassationshof121 es verfügt.
+c.
+
+der Geschädigte, wenn er sich bereits vorher am Verfahren beteiligt hat und
+soweit das Urteil seine privatrechtlichen Ansprüche betrifft oder sich auf deren Beurteilung auswirken kann.121
+
+2 Artikel 215 findet entsprechende Anwendung.
+
+Art. 232
+1 Das Revisionsgesuch ist dem Präsidenten des Kassationshofes122 schriftlich einzu-
+
+reichen.
+2 Im Gesuche sind die Gründe und die Beweismittel anzugeben.
+3 Das Gesuch hemmt den Vollzug des Urteils nur, wenn der Kassationshof123 es verfügt.
 
 Art. 233
-Entspricht das Gesuch den gesetzlichen Vorschriften, so stellt der Präsident des Kassationshofes122 es den andern Parteien zu und bestimmt ihnen eine Frist zur Einreichung schriftlicher Erklärungen.
+Entspricht das Gesuch den gesetzlichen Vorschriften, so stellt der Präsident des Kassationshofes124 es den andern Parteien zu und bestimmt ihnen eine Frist zur Einreichung schriftlicher Erklärungen.
 Art. 234
-Der Kassationshof123 ordnet eine Beweisaufnahme an, wenn es erforderlich ist. Er
-kann ein Mitglied des Gerichts damit betrauen oder kantonale Behörden darum ersuchen. Der Kassationshof124 gibt den Parteien Gelegenheit, der Beweisaufnahme beizuwohnen.
+Der Kassationshof125 ordnet eine Beweisaufnahme an, wenn es erforderlich ist. Er
+kann ein Mitglied des Gerichts damit betrauen oder kantonale Behörden darum ersuchen. Der Kassationshof126 gibt den Parteien Gelegenheit, der Beweisaufnahme beizuwohnen.
 Art. 235
 1 Nach dem Schluss der Beweisaufnahme setzt der Präsident den Parteien eine Frist
 
@@ -2527,11 +2536,34 @@ Es steht den Parteien frei, zu erscheinen oder dem Gerichte Eingaben einzureiche
 Art. 236
 1 Ist das Revisionsgesuch begründet, so hebt der Kassationshof das Urteil auf und
 
-verweist den Angeklagten an das Bundesstrafgericht, das eine neue Hauptverhandlung anordnet.125
+verweist den Angeklagten an das Bundesstrafgericht, das eine neue Hauptverhandlung anordnet.127
+121
+122
+123
+124
+125
+126
+127
+
+50
+
+Fassung gemäss Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+
+Bundesstrafrechtspflege
+
+312.0
+
 2 Bezieht sich die Revision nur auf den privatrechtlichen Anspruch oder ist sie zu-
 
 gunsten eines verstorbenen oder eines geisteskranken Verurteilten ausgesprochen
-worden, so entscheidet der Kassationshof126 in der Sache selbst.
+worden, so entscheidet der Kassationshof128 in der Sache selbst.
 Art. 237
 1 Wird
 
@@ -2541,26 +2573,7 @@ ihm eine angemessene Entschädigung zugesprochen und das Urteil auf Kosten des
 Bundes im Bundesblatt und nach Ermessen des Gerichtes auch in andern Zeitungen
 veröffentlicht.
 
-121
-122
-123
-124
-125
-
-Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-126 Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-
-50
-
-Bundesstrafrechtspflege
-
-312.0
-
-2 Ist der Verurteilte gestorben, so hat der Kassationshof127 den Personen, denen gegenüber er zur Unterstützung verpflichtet war oder die durch die Verurteilung eine
+2 Ist der Verurteilte gestorben, so hat der Kassationshof129 den Personen, denen gegenüber er zur Unterstützung verpflichtet war oder die durch die Verurteilung eine
 besondere Unbill erlitten haben, auf ihr Begehren eine angemessene Entschädigung
 zuzusprechen.
 
@@ -2568,13 +2581,13 @@ Art. 238
 1 Wird das Gesuch abgewiesen, so können die Kosten des Verfahrens dem Gesuchs-
 
 teller auferlegt werden.
-2 Der Gegenpartei kann eine Entschädigung zugesprochen werden.128
+2 Der Gegenpartei kann eine Entschädigung zugesprochen werden.130
 
 Vierter Abschnitt: Vollzug
 Art. 239
 1 Ein Urteil des Bundesstrafgerichts wird rechtskräftig, wenn die Frist zur Einrei-
 
-chung einer Nichtigkeitsbeschwerde unbenützt verstrichen oder die Nichtigkeitsbeschwerde abgewiesen ist.129
+chung einer Nichtigkeitsbeschwerde unbenützt verstrichen oder die Nichtigkeitsbeschwerde abgewiesen ist.131
 2 Lautet es auf Zuchthausstrafe oder ist zu befürchten, dass sich der Verurteilte dem
 
 Strafvollzug entzieht oder ihm Schwierigkeiten bereitet, so kann das Gericht seine
@@ -2584,6 +2597,23 @@ Art. 240
 
 gen der eidgenössischen Strafgerichte.
 2 Die Kantone sind verpflichtet, diese Urteile und Entscheidungen zu vollziehen.
+
+128
+129
+130
+
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
+Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (SR 312.5).
+131 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
+
+51
+
+312.0
+
+Bundesstrafprozess
+
 3 Der
 
 Strafvollzug richtet sich nach kantonalem Recht, soweit das Bundesrecht
@@ -2592,26 +2622,10 @@ Art. 241
 
 1 Das urteilende Gericht verfügt, welcher Kanton mit dem Vollzug einer Freiheits-
 
-strafe oder einer Massnahme beauftragt wird.130
+strafe oder einer Massnahme beauftragt wird.132
 2 Der Bund vergütet dem Kanton die Kosten des Unterhalts der Gefangenen. Über
+
 Anstände entscheidet die Anklagekammer.
-
-127
-128
-
-Heute: ausserordentlicher Kassationshof (Art. 12 Abs. 2 OG – SR 173.110).
-Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (SR 312.5).
-129 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-130 Fassung gemäss Ziff. III 4 des BG vom 18. März 1971 betreffend Änderung des StGB, in
-Kraft seit 1. Juli 1971 (SR 311.0 am Schluss, SchlB Änd. vom 18. März 1971).
-
-51
-
-312.0
-
-Bundesstrafprozess
-
 Art. 242
 Der Vollzug der Freiheitsstrafe wird durch den Bundesrat aufgeschoben oder unterbrochen, wenn der Gesundheitszustand des Verurteilten oder besondere Verhältnisse
 es erfordern.
@@ -2626,9 +2640,25 @@ Prozesskosten, welche der Verurteilte nicht binnen anberaumter Frist bezahlt, ma
 die Bundesgerichtskasse auf dem Betreibungswege geltend.
 
 Fünfter Abschnitt: Prozesskosten
-Art. 245131
-Für Kosten und Entschädigung gelten die Artikel 146–161 des Bundesrechtspflegegesetzesvom 16. Dezember 1943132, soweit dieses Gesetz keine abweichenden Bestimmungen enthält.
-Art. 246133
+Art. 245133
+Für Kosten und Entschädigung gelten die Artikel 146–161 des Bundesrechtspflegegesetzes vom 16. Dezember 1943134, soweit dieses Gesetz keine abweichenden Bestimmungen enthält.
+Art. 246135
+
+132
+
+Fassung gemäss Ziff. III 4 des BG vom 18. März 1971 betreffend Änderung des StGB, in
+Kraft seit 1. Juli 1971 (SR 311.0 am Schluss, SchlB Änd. vom 18. März 1971).
+133 Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
+134 SR 173.110
+135 Aufgehoben durch Anhang Ziff. 15 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II
+465).
+
+52
+
+Bundesstrafrechtspflege
+
+312.0
 
 Dritter Teil: Das Verfahren in Bundesstrafsachen, die von kantonalen
 Gerichten zu beurteilen sind
@@ -2641,20 +2671,6 @@ sie nach Bundesgesetz zuständig sind oder die ihnen der Bundesrat überweist.
 3 Das Verfahren und der Strafvollzug richten sich nach kantonalem Recht, soweit
 
 Bundesrecht nichts anderes bestimmt. Der Bund hat die Oberaufsicht über den Strafvollzug.
-131
-
-Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
-132 SR 173.110
-133 Aufgehoben durch Anhang Ziff. 15 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II
-465).
-
-52
-
-Bundesstrafrechtspflege
-
-312.0
-
 Art. 248
 Kann der Geschädigte nach kantonalem Strafprozessrecht einen privatrechtlichen
 Anspruch im Anschluss an das Strafverfahren geltend machen, so gilt dies auch für
@@ -2662,7 +2678,7 @@ Bundesstrafsachen.
 Art. 249
 Die entscheidende Behörde soll die Beweise frei würdigen; sie ist nicht an gesetzliche Beweisregeln gebunden.
 Art. 250
-Hat das Gericht beim Zusammentreffen mehrerer strafbarer Handlungen oder mehrerer Strafbestimmungen gleichzeitig Bundesstrafrecht und kantonales Strafrecht anzuwenden, so bemisst es die Strafe nach Artikel 21134.
+Hat das Gericht beim Zusammentreffen mehrerer strafbarer Handlungen oder mehrerer Strafbestimmungen gleichzeitig Bundesstrafrecht und kantonales Strafrecht anzuwenden, so bemisst es die Strafe nach Artikel 21136.
 Art. 251
 1 Die Entscheide sind den Parteien mündlich oder schriftlich zu eröffnen. Bei münd-
 
@@ -2673,30 +2689,29 @@ hat.
 weitergezogen werden kann, angegeben werden.
 3 Auf Verlangen erhalten die Parteien unentgeltlich schriftliche Ausfertigungen.
 
-Art. 252135
+Art. 252137
 1 Die Behörden eines Kantons haben denjenigen der andern Kantone in Bundesstraf-
 
 sachen im Verfahren und beim Urteilsvollzug Rechtshilfe zu leisten.
-2 ...136
-3 Über Anstände wegen Verweigerung der Rechtshilfe oder wegen der Vergütungen
-
-entscheidet die Anklagekammer des Bundesgerichts.
-Art. 253
-1 Der Bund vergütet den Kantonen keine Kosten.
-2 Die Bussen fallen dem Kanton zu, wenn ein Bundesgesetz nichts anderes bestimmt.
-
-134
+136
 
 Art. 21 ist aufgehoben. Heute bemisst sich die Strafe nach Art. 68 Ziff. 1 StGB
 (SR 311.0).
-135 Siehe auch die Art. 352 und 357 StGB (SR 311.0).
-136 Aufgehoben (Art. 354 Abs. 1 und 398 Abs. 1 StGB – SR 311.0).
+137 Siehe auch die Art. 352 und 357 StGB (SR 311.0).
 
 53
 
 312.0
 
 Bundesstrafprozess
+
+2 ...138
+3 Über Anstände wegen Verweigerung der Rechtshilfe oder wegen der Vergütungen
+
+entscheidet die Anklagekammer des Bundesgerichts.
+Art. 253
+1 Der Bund vergütet den Kantonen keine Kosten.
+2 Die Bussen fallen dem Kanton zu, wenn ein Bundesgesetz nichts anderes bestimmt.
 
 II. Besondere Bestimmungen für Bundesstrafsachen, die der Bundesrat
 den kantonalen Behörden überweist
@@ -2717,33 +2732,36 @@ III. Besondere Bestimmungen für Bundesstrafsachen, die nach
 Bundesgesetz von kantonalen Behörden zu beurteilen sind
 Art. 258
 Wenn bei Widerhandlungen gegen Bundesgesetze, die dem Bunde ein besonderes
-Oberaufsichtsrecht übertragen, die zuständige Bundesbehörde bei kantonalen Behörden eine Untersuchung anbegehrt, so sind diese unbedingt verpflichtet, das Verfahren einzuleiten und durchzuführen.
-Art. 259
-Bei der Verfolgung von Widerhandlungen gegen Bundesgesetze, die dem Bunde ein
-besonderes Oberaufsichtsrecht übertragen, kann der Bundesanwalt Ermittlungen anordnen, wenn die strafbaren Handlungen ganz oder teilweise im Ausland oder in
-mehreren Kantonen begangen wurden.
+Oberaufsichtsrecht übertragen, die zuständige Bundesbehörde bei kantonalen Be138
 
 54
+
+Aufgehoben (Art. 354 Abs. 1 und 398 Abs. 1 StGB – SR 311.0).
 
 Bundesstrafrechtspflege
 
 312.0
 
-Art. 260–261137
+hörden eine Untersuchung anbegehrt, so sind diese unbedingt verpflichtet, das Verfahren einzuleiten und durchzuführen.
+Art. 259
+Bei der Verfolgung von Widerhandlungen gegen Bundesgesetze, die dem Bunde ein
+besonderes Oberaufsichtsrecht übertragen, kann der Bundesanwalt Ermittlungen anordnen, wenn die strafbaren Handlungen ganz oder teilweise im Ausland oder in
+mehreren Kantonen begangen wurden.
+Art. 260–261139
 Art. 262
-1–2 ...138
+1–2 ...140
 3 Die
 
 Anklagekammer des Bundesgerichts kann die Zuständigkeit bei Teilnahme
 mehrerer an einer strafbaren Handlung anders als in Artikel 349 des Schweizerischen
-Strafgesetzbuches bestimmen.139
+Strafgesetzbuches bestimmen.141
 
 Art. 263
-1-2 ...140
-3 Die Anklagekammer des Bundesgerichts kann die Zuständigkeit beim Zusammentreffen mehrerer strafbarer Handlungen anders als in Artikel 350 des Schweizerischen Strafgesetzbuches bestimmen.141
-4 ...142
+1-2 ...142
+3 Die Anklagekammer des Bundesgerichts kann die Zuständigkeit beim Zusammentreffen mehrerer strafbarer Handlungen anders als in Artikel 350 des Schweizerischen Strafgesetzbuches bestimmen.143
+4 ...144
 
-Art. 264143
+Art. 264145
 Ist der Gerichtsstand unter den Behörden verschiedener Kantone streitig oder wird
 die Gerichtsbarkeit eines Kantons vom Beschuldigten bestritten, so bezeichnet die
 Anklagekammer des Bundesgerichts den Kanton, der zur Verfolgung und Beurteilung berechtigt und verpflichtet ist.
@@ -2751,19 +2769,13 @@ Art. 265
 1 Der Bundesrat kann durch Beschluss für bestimmte Zeit anordnen, dass ihm Urtei-
 
 le, Strafbescheide der Verwaltungsbehörden und Einstellungsbeschlüsse in Bundesstrafsachen ohne Verzug nach ihrem Erlass in vollständiger Ausfertigung unentgeltlich mitzuteilen sind.
-2 Dem Bundesanwalt ist in allen Fällen auf sein Verlangen ein Urteil oder ein Einstellungsbeschluss in vollständiger Ausfertigung unentgeltlich mitzuteilen.
-
-IV. Kantonale Rechtsmittel
-Art. 266
-Hat der Bundesrat einen Straffall den kantonalen Behörden zur Untersuchung und
-Beurteilung überwiesen oder ist die Entscheidung nach einem Bundesgesetz oder
-137
-138
 139
 140
 141
 142
 143
+144
+145
 
 Aufgehoben durch Art. 398 Abs. 2 Bst. o StGB (SR 311.0).
 Aufgehoben durch Art. 398 Abs. 2 Bst. o StGB (SR 311.0).
@@ -2779,6 +2791,12 @@ Fassung gemäss Art. 168 Ziff. I OG, in Kraft seit 1. Jan. 1945 (SR 173.110).
 
 Bundesstrafprozess
 
+2 Dem Bundesanwalt ist in allen Fällen auf sein Verlangen ein Urteil oder ein Einstellungsbeschluss in vollständiger Ausfertigung unentgeltlich mitzuteilen.
+
+IV. Kantonale Rechtsmittel
+Art. 266
+Hat der Bundesrat einen Straffall den kantonalen Behörden zur Untersuchung und
+Beurteilung überwiesen oder ist die Entscheidung nach einem Bundesgesetz oder
 nach einem Beschluss des Bundesrates gemäss Artikel 265 Absatz 1 dem Bundesrat
 mitzuteilen, so stehen dem Bundesanwalt gegen das Urteil, den Strafbescheid und
 den Einstellungsbeschluss kantonaler Behörden in jedem Falle die Rechtsmittel zu,
@@ -2787,8 +2805,8 @@ Art. 267
 Der Bundesanwalt hat das Rechtsmittel innert zehn Tagen nach Mitteilung des Urteils oder des Beschlusses an den Bundesrat bei der nach dem kantonalen Recht für
 die Entgegennahme zuständigen Behörde schriftlich geltend zu machen.
 
-V. Nichtigkeitsbeschwerde an den Kassationshof des Bundesgerichts144
-Art. 268145
+V. Nichtigkeitsbeschwerde an den Kassationshof des Bundesgerichts146
+Art. 268147
 Die Nichtigkeitsbeschwerde an den Kassationshof des Bundesgerichtes ist zulässig:
 1.
 
@@ -2811,13 +2829,22 @@ tene Entscheidung eidgenössisches Recht verletze.
 
 staatsrechtliche Beschwerde wegen Verletzung verfassungsmässiger Rechte
 bleibt vorbehalten.
-Art. 270 146
 
+146
+147
+
+56
+
+Fassung gemäss Art. 168 Ziff. II OG, in Kraft seit 1. Jan. 1945 (SR 173.110).
+Fassung gemäss Ziff. I des BG vom 25. Juni 1965, in Kraft seit 1. Jan. 1966
+(AS 1965 905 906; BBl 1964 II 885).
+
+Bundesstrafrechtspflege
+
+312.0
+
+Art. 270 148
 Die Nichtigkeitsbeschwerde steht zu:
-
-144
-145
-
 a.
 
 dem Angeklagten; Artikel 215 findet Anwendung;
@@ -2829,18 +2856,6 @@ dem Ehegatten, den Geschwistern sowie den Verwandten und Verschwägerten in auf-
 c.
 
 dem öffentlichen Ankläger des Kantons;
-
-Fassung gemäss Art. 168 Ziff. II OG, in Kraft seit 1. Jan. 1945 (SR 173.110).
-Fassung gemäss Ziff. I des BG vom 25. Juni 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 905 906; BBl 1964 II 885).
-146 Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2719 2724; BBl 1999 9518 9606).
-
-56
-
-Bundesstrafrechtspflege
-
-312.0
 
 d.
 
@@ -2855,7 +2870,7 @@ e.
 dem Opfer:
 1. das sich bereits vorher am Verfahren beteiligt hat, soweit der Entscheid
 seine Zivilansprüche betrifft oder sich auf deren Beurteilung auswirken
-kann (Art. 8 Abs. 1 Bst. c des Opferhilfegesetzes vom 4. Okt. 1991147),
+kann (Art. 8 Abs. 1 Bst. c des Opferhilfegesetzes vom 4. Okt. 1991149),
 oder
 2. soweit es eine Verletzung von Rechten geltend macht, die ihm das Opferhilfegesetz einräumt;
 
@@ -2882,20 +2897,13 @@ Nichtigkeitsbeschwerde wegen dieses Anspruches vom Geschädigten, vom Verurteilt
 
 suale Berufung geltenden Vorschriften, den erforderlichen Betrag nicht, und handelt
 es sich auch nicht um einen Anspruch, der im zivilprozessualen Verfahren ohne
-Rücksicht auf den Streitwert der Berufung unterläge, so ist eine Nichtigkeitsbeschwerde im Zivilpunkt nur zulässig, wenn der Kassationshof auch mit dem Strafpunkt befasst ist.148
-3 Die Nichtigkeitsbeschwerde wegen Anwendung kantonalen statt eidgenössischen
+Rücksicht auf den Streitwert der Berufung unterläge, so ist eine Nichtigkeitsbe-
 
-Rechts ist ohne diese Beschränkung zulässig.
-4 Die Bestimmungen über die Anschlussberufung sind sinngemäss anwendbar.149
-
-147
 148
 
-SR 312.5
-Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
-149 Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
+Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2719 2724; BBl 1999 9518 9606).
+149 SR 312.5
 
 57
 
@@ -2903,14 +2911,20 @@ Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr.
 
 Bundesstrafprozess
 
+schwerde im Zivilpunkt nur zulässig, wenn der Kassationshof auch mit dem Strafpunkt befasst ist.150
+3 Die Nichtigkeitsbeschwerde wegen Anwendung kantonalen statt eidgenössischen
+
+Rechts ist ohne diese Beschränkung zulässig.
+4 Die Bestimmungen über die Anschlussberufung sind sinngemäss anwendbar.151
+
 Art. 272
 1 Die Nichtigkeitsbeschwerde ist dem Bundesgericht innert 30 Tagen seit Zustellung
 
-der vollständigen Ausfertigung des Entscheides in der in Artikel 273 vorgeschriebenen Weise einzureichen.150
-2 ...151
+der vollständigen Ausfertigung des Entscheides in der in Artikel 273 vorgeschriebenen Weise einzureichen.152
+2 ...153
 3 Stirbt der Angeklagte vor Ablauf dieser Frist, so wird sie von seinem Tode an be-
 
-rechnet.152
+rechnet.154
 4 Ist die Beschwerde im Zivilpunkt nur im Anschluss an eine Beschwerde im Straf-
 
 punkt zulässig (Art. 271 Abs. 2), so wird für die Partei, die nur Beschwerde im Zivilpunkt erhebt, die Frist zur Einlegung und Begründung derselben auf zehn Tage
@@ -2918,7 +2932,7 @@ seit Mitteilung der von einem andern Beteiligten eingelegten Beschwerde im Straf
 5 Für den Bundesanwalt beginnt die Frist am Tage, an dem der angefochtene Ent-
 
 scheid der zuständigen Bundesbehörde in vollständiger Ausfertigung zugekommen
-ist.153
+ist.155
 6 Die Akten sind den Parteien vor Einreichung der Beschwerdeschrift zur Einsicht
 
 offenzuhalten.
@@ -2932,6 +2946,30 @@ das Gericht und für jede Gegenpartei, mindestens jedoch im Doppel, eingereicht
 werden und ausser der Bezeichnung des angefochtenen Entscheides enthalten:
 
 150
+151
+152
+153
+154
+155
+
+58
+
+Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
+Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
+Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2719 2724; BBl 1999 9518 9606).
+Aufgehoben durch Ziff. II 3 des BG vom 23. Juni 2000 (AS 2000 2719; BBl 1999 9518
+9606).
+Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2719 2724; BBl 1999 9518 9606).
+Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2719 2724; BBl 1999 9518 9606).
+
+Bundesstrafrechtspflege
+
+312.0
 
 a.
 
@@ -2945,27 +2983,12 @@ Ausführungen, die sich gegen die tatsächlichen Feststellungen des Entscheides 
 und Beweismittel, sowie Erörterungen über die Verletzung kantonalen
 Rechts sind unzulässig.
 
-Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2719 2724; BBl 1999 9518 9606).
-151 Aufgehoben durch Ziff. II 3 des BG vom 23. Juni 2000 (AS 2000 2719; BBl 1999 9518
-9606).
-152 Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2719 2724; BBl 1999 9518 9606).
-153 Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2719 2724; BBl 1999 9518 9606).
-
-58
-
-Bundesstrafrechtspflege
-
-312.0
-
 2 Eine Beschwerdeschrift, deren Begründung diesen Vorschriften nicht entspricht,
 
 kann unter Ansetzung einer kurzen Frist zur Verbesserung zurückgewiesen werden
 mit der Androhung, dass bei Nichtbefolgen auf die Beschwerde nicht eingetreten
-werde. Artikel 30 Absatz 2 und 3 des Bundesrechtspflegegesetzes vom 16. Dezember 1943154 ist anwendbar.
-Art. 274155
+werde. Artikel 30 Absatz 2 und 3 des Bundesrechtspflegegesetzes vom 16. Dezember 1943156 ist anwendbar.
+Art. 274157
 1 Der Kassationshof stellt der Vorinstanz die Beschwerde zu und setzt ihr eine Frist
 
 zur Einreichung der Akten sowie allfälliger Gegenbemerkungen.
@@ -2987,22 +3010,17 @@ der Kassationshof seine Entscheidung ebenfalls aussetzen.
 digung unverzüglich Kenntnis zu geben. Lautet ihr Entscheid auf Abweisung eines
 Revisionsgesuches, so ist er samt den neuen Akten einzusenden.
 4 Über die Ergebnisse des Revisionsverfahrens kann ein weiterer Schriftenwechsel
+
 angeordnet werden. Sie sind bei der Beurteilung vom Kassationshof zu berücksichtigen.
 5 In gleicher Weise wird die Entscheidung über die Nichtigkeitsbeschwerde in der
 
 Regel bis zur Erledigung einer staatsrechtlichen Beschwerde ausgesetzt.
-Art. 275bis156
-Vorbehalten bleibt das vereinfachte Verfahren nach Artikel 36a des Bundesrechtspflegegesetzes vom 16. Dezember 1943157.
-
-154
-155
+156
+157
 
 SR 173.110
 Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2719 2724; BBl 1999 9518 9606).
-156 Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
-157 SR 173.110
 
 59
 
@@ -3010,17 +3028,19 @@ Fassung gemäss Ziff. II 3 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 
 Bundesstrafprozess
 
+Art. 275bis158
+Vorbehalten bleibt das vereinfachte Verfahren nach Artikel 36a des Bundesrechtspflegegesetzes vom 16. Dezember 1943159.
 Art. 276
 1 Ordnet der Kassationshof einen Schriftenwechsel an, so teilt er die Beschwerde-
 
-schrift den Beteiligten mit und setzt ihnen Frist zur Einreichung schriftlicher Gegenbemerkungen.158
+schrift den Beteiligten mit und setzt ihnen Frist zur Einreichung schriftlicher Gegenbemerkungen.160
 2 Ausnahmsweise kann ein weiterer Schriftenwechsel oder eine mündliche Verhand-
 
 lung zugelassen werden.
 3 Über die Beschwerde im Zivilpunkt findet eine mündliche Parteiverhandlung statt,
 
 wenn der vor der letzten kantonalen Instanz streitige Wert noch wenigstens 15 000
-Franken betragen hat.159
+Franken betragen hat.161
 4 Es steht den Parteien frei, zu erscheinen oder dem Gericht Eingaben zu machen.
 
 Art. 277
@@ -3041,21 +3061,15 @@ kantonale Behörde zurück.
 2 Diese hat ihrer Entscheidung die rechtliche Begründung der Kassation zugrunde zu
 
 legen.
-Art. 277quater
-1
 
-Im Zivilpunkt entscheidet der Kassationshof in der Sache selbst oder weist sie zu
-neuer Entscheidung an die kantonale Behörde zurück.
-
-2 Im Falle des Artikels 271 Absatz 2 tritt der Kassationshof auf die Beschwerde im
-
-Zivilpunkt nur ein, wenn er die Beschwerde im Strafpunkt gutheisst und dessen abweichende Beurteilung auch für die Entscheidung im Zivilpunkt Bedeutung haben
-kann; er weist die Zivilsache mit der Strafsache zu neuer Entscheidung zurück.
 158
 
 Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
 (AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
-159 Fassung gemäss Ziff. III des BG vom 19. Juni 1959, in Kraft seit 1. Jan. 1960
+159 SR 173.110
+160 Fassung gemäss Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
+161 Fassung gemäss Ziff. III des BG vom 19. Juni 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 902 906; BBl 1959 I 17).
 
 60
@@ -3064,34 +3078,38 @@ Bundesstrafrechtspflege
 
 312.0
 
+Art. 277quater
+1 Im Zivilpunkt entscheidet der Kassationshof in der Sache selbst oder weist sie zu
+
+neuer Entscheidung an die kantonale Behörde zurück.
+2 Im Falle des Artikels 271 Absatz 2 tritt der Kassationshof auf die Beschwerde im
+
+Zivilpunkt nur ein, wenn er die Beschwerde im Strafpunkt gutheisst und dessen abweichende Beurteilung auch für die Entscheidung im Zivilpunkt Bedeutung haben
+kann; er weist die Zivilsache mit der Strafsache zu neuer Entscheidung zurück.
 Art. 278
 1 Die Kosten werden der unterliegenden Partei auferlegt. Sie sind nach Artikel 245
 
-zu bestimmen. Hat der Kassationshof mit der Nichtigkeitsbeschwerde adhäsionsweise geltend gemachte Zivilansprüche zu beurteilen, so gilt die für Berufungen in Zivilsachen massgebende Gebührenordnung auch für den Kassationshof.160
+zu bestimmen. Hat der Kassationshof mit der Nichtigkeitsbeschwerde adhäsionsweise geltend gemachte Zivilansprüche zu beurteilen, so gilt die für Berufungen in Zivilsachen massgebende Gebührenordnung auch für den Kassationshof.162
 2 Unterliegt der öffentliche Ankläger oder der Bundesanwalt, so werden keine Ko-
 
-sten auferlegt.161
+sten auferlegt.163
 3 Der obsiegenden Partei kann aus der Bundesgerichtskasse eine Entschädigung zu-
 
-gesprochen werden. Obsiegt der öffentliche Ankläger des Kantons oder der Bundesanwalt, so steht ihm keine Entschädigung zu. Die unterliegende Partei kann verpflichtet werden, der Bundesgerichtskasse Ersatz zu leisten. Der öffentliche Ankläger des Kantons und der Bundesanwalt sind in keinem Fall zu Ersatz verpflichtet.162
-Art. 278bis163
+gesprochen werden. Obsiegt der öffentliche Ankläger des Kantons oder der Bundesanwalt, so steht ihm keine Entschädigung zu. Die unterliegende Partei kann verpflichtet werden, der Bundesgerichtskasse Ersatz zu leisten. Der öffentliche Ankläger des Kantons und der Bundesanwalt sind in keinem Fall zu Ersatz verpflichtet.164
+Art. 278bis165
 Die Revision und die Erläuterung von Urteilen des Kassationshofes bestimmen sich
 nach den Artikeln 136–145 des Bundesrechtspflegegesetzes vom 16. Dezember
-1943164.
+1943166.
 
 Vierter Teil: ...
-Art. 279–320165
+Art. 279–320167
 
-Fünfter Teil: ...
-Art. 321–326166
-
-160
-161
 162
 163
 164
 165
 166
+167
 
 Fassung gemäss Ziff. III des BG vom 19. Juni 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 902 906; BBl 1959 I 17).
@@ -3103,7 +3121,6 @@ Eingefügt durch Anhang Ziff. 15 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr
 (AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. h; BBl 1991 II 465).
 SR 173.110
 Aufgehoben durch Anhang Ziff. 2 des VStrR (SR 313.0).
-Aufgehoben durch Anhang Ziff. 2 des VStrR (SR 313.0).
 
 61
 
@@ -3111,11 +3128,14 @@ Aufgehoben durch Anhang Ziff. 2 des VStrR (SR 313.0).
 
 Bundesstrafprozess
 
+Fünfter Teil: ...
+Art. 321–326168
+
 Sechster Teil: Rehabilitation und bedingter Strafvollzug
 I. Rehabilitation
-Art. 327–330167
+Art. 327–330169
 Art. 331
-1 Ist das Urteil vom Bundesstrafgericht erlassen worden, so ist das Rehabilitationsgesuch diesem einzureichen.168
+1 Ist das Urteil vom Bundesstrafgericht erlassen worden, so ist das Rehabilitationsgesuch diesem einzureichen.170
 2 Der Präsident des Bundesstrafgerichts zieht die nötigen Erkundigungen ein.
 3 Er teilt das Gesuch mit den Akten dem Bundesanwalt zur Begutachtung mit.
 
@@ -3135,11 +3155,13 @@ Art. 334
 Ist das Urteil von einem kantonalen Gerichte erlassen worden, so entscheidet die zuständige kantonale Behörde über das Rehabilitationsgesuch nach den Bestimmungen
 dieses Gesetzes.
 
-167
 168
+169
+170
 
 62
 
+Aufgehoben durch Anhang Ziff. 2 des VStrR (SR 313.0).
 Aufgehoben durch Art. 398 Abs. 2 Bst. o StGB (SR 311.0).
 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
 
@@ -3148,8 +3170,8 @@ Bundesstrafrechtspflege
 312.0
 
 II. Bedingter Strafvollzug
-Art. 335–338169
-Art. 339170
+Art. 335–338171
+Art. 339172
 Art. 340
 Hat das Gericht gleichzeitig Bundesstrafrecht und kantonales Strafrecht anzuwenden, so richtet sich der bedingte Strafvollzug nach den Bestimmungen des auf die
 schwerste strafbare Handlung anwendbaren Gesetzes.
@@ -3157,7 +3179,7 @@ Art. 341
 1 In Fällen, die durch das Bundesstrafgericht beurteilt wurden, entscheidet dieses,
 
 auf Antrag des Bundesanwaltes und nach Vernehmlassung des Verurteilten, über
-den Widerruf.171
+den Widerruf.173
 2 Für den Widerruf in Bundesstrafsachen, die von den kantonalen Behörden beurteilt
 
 werden, bestimmen die Kantone die zuständigen Behörden und das Verfahren.
@@ -3171,27 +3193,27 @@ Vorschriften des Bundes und der Kantone aufgehoben.
 
 1.
 
-das Bundesgesetz vom 30. Juni 1849172 betreffend das Verfahren bei Übertretungen fiskalischer und polizeilicher Bundesgesetze;
+das Bundesgesetz vom 30. Juni 1849174 betreffend das Verfahren bei Übertretungen fiskalischer und polizeilicher Bundesgesetze;
 
 2.
 
-das Bundesgesetz vom 27. August 1851173 über die Bundesstrafrechtspflege;
+das Bundesgesetz vom 27. August 1851175 über die Bundesstrafrechtspflege;
 
 3.
 
-die Artikel 73 und 76 des Bundesgesetzes vom 4. Februar 1853174 über das
+die Artikel 73 und 76 des Bundesgesetzes vom 4. Februar 1853176 über das
 Bundesstrafrecht der Schweizerischen Eidgenossenschaft;
 
-169
-170
 171
+172
+173
 
 Aufgehoben durch Art. 398 Abs. 2 Bst. o StGB (SR 311.0).
 Aufgehoben durch Anhang Ziff. 2 des VStrR (SR 313.0).
 Fassung gemäss Ziff. I 3 des BG vom 8. Okt. 1999 über die Abschaffung der Bundesassisen, in Kraft seit 1. März 2000 (AS 2000 505 511; BBl 1999 7922).
-172 [AS I 87, 28 129 Art. 227 Abs. 2]
-173 [AS II 743]
-174 [AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6. BS 3 203 Art. 398
+174 [AS I 87, 28 129 Art. 227 Abs. 2]
+175 [AS II 743]
+176 [AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6. BS 3 203 Art. 398
 Abs. 2 Bst. a]
 
 63
@@ -3203,22 +3225,22 @@ Bundesstrafprozess
 4.
 
 der Artikel 10 und der Abschnitt III. Strafrechtspflege (Art. 105–174) sowie
-der Artikel 220 Ziffer 2 des Bundesgesetzes vom 22. März 1893175 über die
+der Artikel 220 Ziffer 2 des Bundesgesetzes vom 22. März 1893177 über die
 Organisation der Bundesrechtspflege.
 
 Art. 343
-Mit dem Inkrafttreten des Schweizerischen Strafgesetzbuches176 werden die Bestimmungen über die Einziehung (Art. 71 und 72), den Gerichtsstand (Art. 260–263), die
+Mit dem Inkrafttreten des Schweizerischen Strafgesetzbuches178 werden die Bestimmungen über die Einziehung (Art. 71 und 72), den Gerichtsstand (Art. 260–263), die
 Rehabilitation (Art. 327–330) und den bedingten Strafvollzug (Art. 335–338) durch
 die entsprechenden Bestimmungen jenes Gesetzes ersetzt.
 Art. 344
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Januar 1935177
+Datum des Inkrafttretens: 1. Januar 1935179
 
-175
+177
 
 [AS 28 129 408, 37 716, 43 439 Art. 80 Abs. 2, 44 711; BS 1 152 Art. 16 Bst. c und am
 Schluss, SchlB Änd. vom 20. Juni 1947. BS 3 531 Art. 169]
-176 SR 311.0
-177 BRB vom 2. Okt. 1934 (AS 50 751)
+178 SR 311.0
+179 BRB vom 2. Okt. 1934 (AS 50 751)
 
 64
