@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sull’archiviazione
 152.11
 
 (Ordinanza sull’archiviazione, OLAr)
-dell’8 settembre 1999 (Stato 28 dicembre 2000)
+dell’8 settembre 1999 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 26 giugno 19981 sull’archiviazione (legge, LAr),
@@ -39,9 +39,9 @@ Art. 2
 Campo d’applicazione
 (art. 1 LAr)
 
-1 Nel campo d’applicazione della presente ordinanza sono compresi l’Assemblea
+1 Nel campo d’applicazione della presente ordinanza sono compresi l’Assemblea fe-
 
-federale, il Consiglio federale, i Servizi del Parlamento, la Banca nazionale svizzera
+derale, il Consiglio federale, i Servizi del Parlamento, la Banca nazionale svizzera
 nonché gli organi federali di cui all’articolo 1 capoverso 1 lettere b-d e g della legge
 elencati nell’Allegato 1.
 2 Gli istituti federali autonomi e le istituzioni simili della Confederazione soggetti
@@ -79,8 +79,7 @@ provvedimenti organizzativi, amministrativi e tecnici necessari per la produzion
 la gestione di documenti atti all’archiviazione.
 2 Ai servizi della Confederazione di cui all’articolo 1 capoverso 1 lettere b, c ed e
 
-della legge si applicano inoltre le Istruzioni del 13 luglio 19992 del Dipartimento
-federale dell’interno sulla gestione degli atti nell’amministrazione federale.
+della legge si applicano inoltre le Istruzioni del 13 luglio 19992 del Dipartimento federale dell’interno sulla gestione degli atti nell’amministrazione federale.
 
 Capitolo 2: Tutela dei documenti
 Art. 4
@@ -468,8 +467,7 @@ di essa devono figurare il luogo, la data e la firma della persona interessata.
 
 Art. 22
 
-Procedura in caso di rifiuto di concedere la consultazione e le
-informazioni
+Procedura in caso di rifiuto di concedere la consultazione e le informazioni
 (art. 9 cpv. 1, 11, 13 cpv. 1 e 15 LAr)
 
 1 Prima di una decisione negativa o parzialmente positiva, al richiedente dev’essere
@@ -751,54 +749,71 @@ Designazione ufficiale del fondo
 
 E 1002
 
+E 1010 (B)
+1995/534
+
 Bundesrat:
 Notizhefte der Protokollführer
-
-E 1003 (–)
-
 Bundesrat:
 Verhandlungsprotokolle
-
-E 1005 (–)
-
 Bundesrat:
 Geheimprotokolle
+Bundeskanzlei:
+Initiativen
+
+E 1010 (C)
+2001/126
+
+Bundeskanzlei:
+Referenden
 
 E 1050.7
-1995/184
+1987/184
+E 1050.8
 
 Geschäftsprüfungskommissionen der
 Eidg. Räte
-
-E 1050.8
-
-Militärkommissionen der Eidg. Räte 1
+Militärkommissionen der Eidg. Räte16
 
 E 1060.1
 1993/119
+E 2001 (E)
 
-Parlamentarische
-Untersuchungskommission EJPD
+Parlamentarische Untersuchungskommission EJPD
+Abteilung für politische Angelegen50 anni; vale solo per i docuheiten
+menti relativi a mandati di
+
+E 1003 (–)
+E 1005 (–)
+
+13
+14
+15
+16
+
+14
 
 Osservazioni
+
+Termine di protezione illimitato; vale solo per le liste di
+firme14.
+Termine di protezione illimitato; vale solo per le liste di
+firme15.
 
 50 anni; vale solo se i relativi
 documenti contenuti nei fondi
 del DDPS sono soggetti al termine di protezione prorogato.
 
-1 Fatti salvi l’art. 27 cpv. 2 del Regolamento del 22 giugno 1990 del Consiglio nazionale (RS
-171.13) e l’art. 20 cpv. 2 del Regolamento del 24 settembre 1986 del Consiglio degli Stati
-(RS 171.14), ossia a condizione che i verbali delle deliberazioni in merito a testi di legge
-normativi siano disponibili per inchieste scientifiche e per l’applicazione del diritto dopo la
-votazione finale, se del caso dopo la scadenza del termine di referendum o dopo la
-votazione popolare.
-
-13
-
-14
-
-Nuovo testo giusta il n. I dell’O del DFI del 14 nov. 2000, in vigore dal 1° gen. 2001 (RU
-2000 2942).
+Nuovo testo giusta il n. I dell’O del DFI del 29 nov. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3187).
+Conformemente agli art. 64 e 72 della legge federale del 17 dicembre 1976 relativa ai diritti politici (RS 161.1).
+Conformemente agli art. 64 e 72 della legge federale del 17 dicembre 1976 relativa ai diritti politici (RS 161.1).
+Fatti salvi l’art. 27 cpv. 2 del Regolamento del 22 giugno 1990 del Consiglio nazionale
+(RS 171.13) e l’art. 20 cpv. 2 del Regolamento del 24 settembre 1986 del Consiglio degli
+Stati (RS 171.14), ossia a condizione che i verbali delle deliberazioni in merito a testi di
+legge normativi siano disponibili per inchieste scientifiche e per l’applicazione del diritto
+dopo la votazione finale, se del caso dopo la scadenza del termine di referendum o dopo
+la votazione popolare.
 
 152.11
 
@@ -808,48 +823,17 @@ Segnatura del fondo
 
 Designazione ufficiale del fondo
 
-Osservazioni
-
-E 2001 (E)
-
-Abteilung für politische
-Angelegenheiten
-
-50 anni; vale solo per i documenti relativi a mandati di
-rappresentanza di interessi
-esteri (posizione B.24), fatti
-salvi accordi internazionali,
-per es. con la Gran Bretagna,
-gli Stati Uniti e il Giappone, i
-quali sono soggetti a un termine di protezione superiore a
-50 anni.
-
 E 2001–02
 
 Abteilung für Fremde Interessen
-
-50 anni; fatti salvi accordi internazionali, per es. con la
-Gran Bretagna, gli Stati Uniti e
-il Giappone, i quali sono soggetti a un termine di protezione
-superiore a 50 anni.
 
 E 2003-01 (A)
 
 Dienst für Fremde Interessen
 
-50 anni; fatti salvi accordi internazionali, per es. con la
-Gran Bretagna, gli Stati Uniti e
-il Giappone, i quali sono soggetti a un termine di protezione
-superiore a 50 anni.
-
 E 2023-01 (A)
 
 Dienst für Fremde Interessen
-
-50 anni; fatti salvi accordi internazionali, per es. con la
-Gran Bretagna, gli Stati Uniti e
-il Giappone, i quali sono soggetti a un termine di protezione
-superiore a 50 anni.
 
 E 2200.1 ss
 (da A a Z)
@@ -857,6 +841,43 @@ E 2200.1 ss
 Schweizerische diplomatische und
 konsularische Vertretungen im Ausland
 
+E 3240 (A)
+
+Direktion der Eidg. Bauten
+
+E 3240 (B)
+
+Amt für Bundesbauten
+
+E 3241 (–)
+1971/158
+
+Direktion der Eidg. Bauten: Liegenschaftsverträge
+
+Osservazioni
+
+rappresentanza di interessi
+esteri (posizione B.24), fatti
+salvi accordi internazionali,
+per es. con la Gran Bretagna,
+gli Stati Uniti e il Giappone, i
+quali sono soggetti a un termine di protezione superiore a
+50 anni.
+50 anni; fatti salvi accordi
+internazionali, per es. con la
+Gran Bretagna, gli Stati Uniti e
+il Giappone, i quali sono soggetti a un termine di protezione
+superiore a 50 anni.
+50 anni; fatti salvi accordi
+internazionali, per es. con la
+Gran Bretagna, gli Stati Uniti e
+il Giappone, i quali sono soggetti a un termine di protezione
+superiore a 50 anni.
+50 anni; fatti salvi accordi
+internazionali, per es. con la
+Gran Bretagna, gli Stati Uniti e
+il Giappone, i quali sono soggetti a un termine di protezione
+superiore a 50 anni.
 50 anni; vale solo per i documenti relativi a mandati di
 rappresentanza di interessi
 esteri (dal 1966 sotto posizione
@@ -864,144 +885,118 @@ esteri (dal 1966 sotto posizione
 Bretagna, gli Stati Uniti e il
 Giappone, i quali sono soggetti
 a un termine di protezione superiore a 50 anni.
-
-E 3240 (A)
-
-Direktion der Eidg. Bauten
-
 50 anni; vale solo per i documenti concernenti impianti
 classificati. A seconda della
 durata di utilizzazione dell’impianto, viene deciso un termine
 di protezione superiore a 50
 anni.
-
-E 3240 (B)
-
-Amt für Bundesbauten
-
 50 anni; vale solo per i documenti concernenti impianti
 classificati. A seconda della
 durata di utilizzazione dell’impianto, viene deciso un termine
 di protezione superiore a 50
 anni.
+50 anni; vale solo per i documenti concernenti costruzioni
+classificate e annessi relativi
+agli accordi. A seconda della
 
 15
 
 152.11
 
-Diritti fondamentali
-
 Segnatura del fondo
+
+Diritti fondamentali
 
 Designazione ufficiale del fondo
 
-Osservazioni
-
-E 3241 (–)
-1971/158
-
-Direktion der Eidg. Bauten:
-Liegenschaftsverträge
-
-50 anni; vale solo per i documenti concernenti costruzioni
-classificate e allegati relativi
-agli accordi. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine di protezione superiore a
-50 anni.
-
 E 3242
 
-Direktion der Eidg. Bauten:
-Ingenieurbau (Tiefbau)
+Direktion der Eidg. Bauten: Ingenieurbau (Tiefbau)
 
-50 anni; vale solo per i documenti concernenti costruzioni
-classificate e allegati relativi
-agli accordi. A seconda della
-durata di utilizzazione dell’impianto, viene deciso un termine di protezione superiore a
-50 anni.
-
-E 4001 (C) - (E)
+E 4001 (C) a (E)
 
 Departementssekretariat des Eidg.
 Justiz- und Polizeidepartements
-
-50 anni; vale solo per i
-documenti concernenti la
-protezione dello Stato.
 
 E 4010 (A)
 
 Generalsekretariat des Eidg. Polizeiund Justizdepartementes
 
-50 anni; vale solo per i
-documenti concernenti la
-protezione dello Stato.
-
 E 4113 (A)
 1982/54
+E 4320 (B) e (C)
+E 4320-01 (C) a
+E 4320-07 (C)
 
 Zentralstelle für
 zivile Kriegsvorbereitung
-
-E 4320 (B) e (C)
-
 Bundesanwaltschaft, Polizeidienst
-
-E 4320-01 (C) E 4320-07 (C)
-
 Bundesanwaltschaft, Polizeidienst
-
-50 anni; vale solo per i
-documenti concernenti la
-protezione dello Stato.
 
 E 4321 (A)
 
 Rechtsdienst der Bundesanwaltschaft
-
-50 anni; vale solo per i
-documenti concernenti la
-protezione dello Stato.
 
 E 4322
 
 Zentralpolizeibüro:
 Sammlungen und Dokumentationen
 
-50 anni; vale solo per i
-documenti concernenti la
-protezione dello Stato.
-
 E 4323 (A)
 
-Zentralpolizeibüro: Falschgeld
+Zentralpolizeibüro:
+Falschgeld
+Zentralpolizeibüro:
+Betäubungsmittel
+Zentralpolizeibüro:
+Interpol-Dienst
+Bundesanwaltschaft:
+Diverse Unterlagen
 
 E 4324 (A)
-
-Zentralpolizeibüro: Betäubungsmittel
-
 E 4326 (A)
-
-Zentralpolizeibüro: Interpol-Dienst
-
 E 4327 (A)
-
-Bundesanwaltschaft: Diverse
-Unterlagen
-
-50 anni; vale solo per i
-documenti concernenti la
-protezione dello Stato.
-
 E 4380 (B)
 1990/96
+E 4800.3
 
 Bundesamt für Geistiges Eigentum
+Handakten Bundesanwalt
+Rudolf Gerber
 
-50 anni; vale solo per le
-richieste di reintegrazione.
+E 4800.4
+
+Handakten Bundesanwalt Werner Lüthi
+
+E 4800.7
+
+Bundesanwaltschaft
 
 16
+
+Osservazioni
+
+durata di utilizzazione dell’impianto, viene deciso un termine
+di protezione superiore a 50
+anni.
+50 anni; vale solo per i documenti concernenti costruzioni
+classificate e annessi relativi
+agli accordi. A seconda della
+durata di utilizzazione dell’impianto, viene deciso un termine
+di protezione superiore a 50
+anni.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per le richieste di reintegrazione.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
+50 anni; vale solo per i documenti concernenti la protezione dello Stato.
 
 152.11
 
@@ -1018,246 +1013,182 @@ E 5460 (A) e (B)
 Bundesamt für Militärflugwesen und
 Fliegerabwehr
 
-50 anni; vale solo per i
-documenti classificati
-contrassegnati in modo
-speciale di cui all’art. 15 cpv.
-2 dell’ordinanza del DMF del
-1° maggio 1990 sulla protezione d’informazioni militari.
-
 E 5460–01
 1998/162
 
 Bundesamt für Militärflugwesen und
-Fliegerabwehr: Elektronische Kriegsführung
-
-50 anni; vale solo per i
-documenti classificati
-contrassegnati in modo
-speciale di cui all’art. 15 cpv.
-2 dell’ordinanza del DMF del
-1° maggio 1990 sulla protezione d’informazioni militari.
+Fliegerabwehr:
+Elektronische Kriegsführung
 
 E 5461 (A)
 1992/292
 
-Kommando der Flieger- und
-Fliegerabwehrtruppen: Führung und
-Einsatz
-
-50 anni; vale solo per i
-documenti classificati
-contrassegnati in modo
-speciale di cui all’art. 15 cpv.
-2 dell’ordinanza del DMF del
-1° maggio 1990 sulla protezione d’informazioni militari.
+Kommando der Flieger- und Fliegerabwehrtruppen:
+Führung und Einsatz
 
 E 5461 (B)
 1992/293
 
-Kommando der Flieger- und
-Fliegerabwehrtruppen: Führung und
-Einsatz
-
-50 anni; vale solo per i
-documenti classificati
-contrassegnati in modo
-speciale di cui all’art. 15 cpv.
-2 dell’ordinanza del DMF del
-1° maggio 1990 sulla
-protezione d’informazioni
-militari.
+Kommando der Flieger- und Fliegerabwehrtruppen:
+Führung und Einsatz
 
 E 5462 (A)
 1995/94
 
 Flieger- und Fliegerabwehrnachrichtendienst
 
-50 anni; vale solo per i
-documenti classificati
-contrassegnati in modo
-speciale di cui all’art. 15 cpv.
-2 dell’ordinanza del DMF del
-1° maggio 1990 sulla protezione d’informazioni militari.
-
 E 5465 (B) e (C)
 
 Direktion für Militärflugplätze
 
-50 anni; vale solo per i
-documenti classificati
-contrassegnati in modo
-speciale di cui all’art. 15 cpv.
-2 dell’ordinanza del DMF del
-1° maggio 1990 sulla protezione d’informazioni militari.
-
 E 5465 (D)
 
 Abteilung für Militärflugplätze
-
-50 anni; vale solo per i
-documenti classificati
-contrassegnati in modo
-speciale di cui all’art. 15 cpv.
-2 dell’ordinanza del DMF del
-1° maggio 1990 sulla protezione d’informazioni militari.
-
-17
-
-152.11
-
-Diritti fondamentali
-
-Segnatura del fondo
-
-Designazione ufficiale del fondo
-
-Osservazioni
 
 E 5480 (A)
 
 Abteilung (Waffenchef) für Genie und
 Festungen
 
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
+199017 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza del DMF del 1° maggio
+1990 sulla protezione
+d’informazioni militari.
 50 anni; a seconda della durata
 di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
+
+17
+
+RS 510.411
+
+17
+
+152.11
+
+Segnatura del fondo
+
+Diritti fondamentali
+
+Designazione ufficiale del fondo
 
 E 5480 (B)
 
 Abteilung für Genie und Festungen
 
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
-
 E 5480 (C)
 
 Bundesamt für Genie und Festungen
-
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
 
 E 5481 (-)
 
 Büro für Befestigungsbauten
 
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
-
 E 5485 (A)
 
 Festungsbüro Sargans
-
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
 
 E 5486 (A)
 
 Baubüro Sargans
 
-50 anni; a seconda della durata
-di utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
-
 E 5562
-
-Militärische Sicherheitsdienste
-
 E 5563
 
-Stab der Gruppe für
-Generalstabsdienste:
+Militärische Sicherheitsdienste
+Stab der Gruppe für Generalstabsdienste:
 Projekt 26
+Untergruppe Nachrichtendienst und
+Abwehr im Generalstab
+Zentralstelle für Organisationsfragen
+der Bundesverwaltung:
+Betrieblich-organisatorische Baufragen
 
 E 5564
-
-Untergruppe Nachrichtendienst und
-Abwehr im Generalstab: Handakten
-Peter Regli
-
 E 6501 (–)
 1988/160
-
-Zentralstelle für Organisationsfragen
-der Bundesverwaltung: Betrieblichorganisatorische Baufragen
-
-50 anni; vale solo per i
-documenti concernenti
-impianti classificati. A
-seconda della durata di
-utilizzazione dell’impianto,
-viene deciso un termine di
-protezione superiore a 50 anni.
 
 E 8170 (D)
 
 Bundesamt für Wasserwirtschaft
 
-50 anni; vale solo per la
-posizione 33 sbarramenti e
-misure d’economia di guerra.
-
 E 8171
-
-Eidg. Amt für Wasserwirtschaft:
-Flussbau und Talsperren
-
-50 anni; vale solo per i calcoli
-delle piene repentine.
-
 E 9500.222
 1993/116
 
-Aktenkommission Kinder der
-Landstrasse
+Eidg. Amt für Wasserwirtschaft:
+Flussbau und Talsperren
+Aktenkommission Kinder der Landstrasse
 
+E 9500.222
+1993/302
+E 9500.222
+1995/235
+
+Aktenkommission Kinder der Landstrasse
+Aktenkommission Kinder der Landstrasse
+
+18
+
+Osservazioni
+
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+50 anni; a seconda della durata
+di utilizzazione dell’impianto,
+viene deciso un termine di
+protezione superiore a 50 anni.
+
+50 anni; vale solo per i documenti concernenti impianti
+classificati. A seconda della
+durata di utilizzazione dell’impianto, viene deciso un termine di protezione superiore a
+50 anni.
+50 anni; vale solo per la posizione 33 sbarramenti e misure
+d’economia di guerra.
+50 anni; vale solo per i calcoli
+delle piene repentine.
 100 anni; vale solo per i
 fascicoli concernenti casi
 particolari delle persone
 interessate.
-
-18
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura del fondo
-
-Designazione ufficiale del fondo
-
-Osservazioni
-
-E 9500.222
-1993/302
-
-Aktenkommission Kinder der
-Landstrasse
-
 100 anni
-
-E 9500.222
-1995/235
-
-Aktenkommission Kinder der
-Landstrasse
-
 100 anni
-
-19
-
-152.11
-
-20
-
-Diritti fondamentali
