@@ -4,8 +4,8 @@ sr: "424.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/122"
 title: "Verordnung vom 17. September 1998 über die Organisation des Paul-Scherrer-Instituts (Organisationsverordnung PSI)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/122/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-122-20020101-de-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/122/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-122-20020801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 424.31
 
 (Organisationsverordnung PSI)
-vom 17. September 1998 (Stand am 7. August 2001)
+vom 17. September 1998 (Stand am 13. August 2002)
 
 Der ETH-Rat,
 gestützt auf die Artikel 8 Absatz 2 und 9 Absatz 3 der PSI-Verordnung
@@ -42,33 +42,49 @@ b.
 
 Forschungsbereich «Biowissenschaften»;
 
-c.
-
-Forschungsbereich «Festkörperforschung mit Neutronen»;
-
-d.
-
-Forschungsbereich «Nukleare Energie und Sicherheit»;
-
-e.
+c.2 Forschungsbereich «Festkörperforschung mit Neutronen und Myonen»;
+d.3 Forschungsbereich «Forschung mit Synchrotronstrahlung»;
+e.4 Forschungsbereich «Nukleare Energie und Sicherheit»;
+f.5
 
 Forschungsbereich «Allgemeine Energie»;
 
-f.
+g.6
 
 Bereich «Grossforschungsanlagen»;
 
-g.
-
-Fachbereich «Logistik und Marketing»;
-
-h.
-
-Grossprojekt «Synchrotron-Lichtquelle Schweiz (SLS)» bis zur Inbetriebnahme.
-
+h.7 Fachbereich «Logistik und Marketing».
 2 Der Direktor oder die Direktorin legt die Gliederung im Einzelnen fest.
 
+AS 1999 863
+1
+SR 414.163.1
+2
+Fassung gemäss Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
+3
+Fassung gemäss Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
+4
+Fassung gemäss Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
+5
+Fassung gemäss Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
+6
+Fassung gemäss Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
+7
+Fassung gemäss Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
+
+1
+
+424.31
+
 Art. 3
+
+Wissenschaft und Forschung
 
 Direktion
 
@@ -89,17 +105,7 @@ dem Stabschef oder der Stabschefin der Direktion.
 2 Der Direktor oder die Direktorin bestimmt ein Mitglied der Direktion als stellver-
 
 tretenden Direktor oder stellvertretende Direktorin.
-AS 1999 863
-1
-SR 414.163.1
-
-1
-
-424.31
-
-Wissenschaft und Forschung
-
-3 Die Direktion trifft die Arbeitgeberentscheide für das Personal des PSI.2
+3 Die Direktion trifft die Arbeitgeberentscheide für das Personal des PSI.8
 
 Art. 4
 
@@ -116,11 +122,13 @@ b.
 
 regelt die Organisation und Aufgabenteilung innerhalb der Direktion;
 
-c.
+c.9
 
-erlässt organisatorische Weisungen.
+stellt dem ETH-Rat Antrag auf Anstellung der Mitglieder der Direktion nach
+Artikel 3 Absatz 1 Buchstaben b und c;
 
-2 ...3
+d.10 erlässt organisatorische Weisungen.
+2 ...11
 3 Über wichtige Geschäfte nach den Artikeln 2 Absatz 2 und 4 Absatz 1 entscheidet
 er oder sie erst nach deren Beratung in der Direktion und nach Anhören der Betroffenen.
 
@@ -139,7 +147,27 @@ stehen.
 
 a.
 
+8
+9
+10
+11
+
+2
+
 die Weiterentwicklung der in ihrem Bereich gepflegten Disziplinen;
+
+Fassung gemäss Art. 65 Ziff. 6 der Personalverordnung ETH-Bereich
+vom 15. März 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.113).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
+Eingefügt durch Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
+Aufgehoben durch Art. 65 Ziff. 6 der Personalverordnung ETH-Bereich
+vom 15. März 2001 (SR 172.220.113).
+
+Organisationsverordnung PSI
+
+424.31
 
 b.
 
@@ -156,38 +184,21 @@ d.
 die Sicherstellung der vom PSI übernommenen Dienstleistungen zu Gunsten
 der Praxis.
 
-Art. 6
+Art. 612
 
-Leiter und Leiterinnen des Bereichs «Grossforschungsanlagen»
-und des Grossprojekts «SLS»
+Leiter oder Leiterin des Bereichs «Grossforschungsanlagen»
 
-1 Die
+1 Der Leiter oder die Leiterin des Bereichs «Grossforschungsanlagen» führt den
 
-Leiter und Leiterinnen des Bereichs «Grossforschungsanlagen» und des
-Grossprojekts «SLS» führen den Bereich oder das Grossprojekt und sind für Organisation und Tätigkeiten gegenüber dem Direktor oder der Direktorin verantwortlich.
-2 Sie entscheiden über den Einsatz der Mittel, die für den Bereich oder das Grossprojekt zur Verfügung stehen.
+Bereich. Er oder sie ist gegenüber dem Direktor oder der Direktorin für Organisation
+und Tätigkeiten des Bereichs verantwortlich.
+2 Er oder sie entscheidet über den Einsatz der Mittel, die für den Bereich zur Verfü-
 
-2
-3
+gung stehen.
+3 Er oder sie sorgt insbesondere für den zuverlässigen, sicheren und wirtschaftlichen
 
-2
-
-Fassung gemäss Art. 65 Ziff. 6 der Personalverordnung ETH-Bereich
-vom 15. März 2001, in Kraft seit 1. Jan. 2002 (SR 172.220.113).
-Aufgehoben durch Art. 65 Ziff. 6 der Personalverordnung ETH-Bereich
-vom 15. März 2001 (SR 172.220.113).
-
-Organisationsverordnung PSI
-
-424.31
-
-3 Der Leiter oder die Leiterin des Bereichs «Grossforschungsanlagen» sorgt insbe-
-
-sondere für den zuverlässigen, sicheren und wirtschaftlichen Betrieb und die Weiterentwicklung der Forschungsanlagen in seinem oder ihrem Bereich.
-4 Der Leiter oder die Leiterin des Grossprojekts «SLS» ist verantwortlich für dessen
-
-Realisierung innerhalb der festgesetzten Ziele sowie dem festgelegten Zeit- und
-Kostenrahmen.
+Betrieb und die Weiterentwicklung der Forschungsanlagen im Bereich und engagiert
+sich in der Lehre.
 Art. 7
 
 Leiter oder Leiterin des Fachbereichs «Logistik und Marketing»
@@ -212,15 +223,18 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. November 19884 über die Organisation des Paul-ScherrerInstituts wird aufgehoben.
+Die Verordnung vom 24. November 198813 über die Organisation des PaulScherrer-Instituts wird aufgehoben.
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
 
-4
+12
+13
 
+Fassung gemäss Ziff. I der V des ETH-Rates vom 4. Juli 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2545).
 [AS 1988 2040, 1989 558]
 
 3
