@@ -1,0 +1,45 @@
+---
+jurisdiction: "CH"
+sr: "0.784.409.514.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/2003/138"
+title: "Notenaustausch vom 15. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein bezüglich der Anwendung von Werbe- und Sponsoringregelungen im Bereich Radio/Fernsehen"
+lang: "de"
+version: "1999-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/138/19990423/de/xml/fedlex-data-admin-ch-eli-cc-2003-138-19990423-de-xml-2.xml"
+format: "akn"
+---
+
+0.784.409.514.1
+
+AS **2003**707
+
+Notenaustausch vom 15. März 1999<br>zwischen dem Schweizerischen Bundesrat<br>und der Regierung des Fürstentums Liechtenstein<br>bezüglich der Anwendung von Werbe- und Sponsoringregelungen <br>im Bereich Radio/Fernsehen
+
+Vorläufig angewendet ab dem 1. April 1999<br>Endgültig in Kraft getreten durch Notenaustausch am 23. April 1999
+
+(Stand am 8. April 2003)
+
+Originaltext
+
+| Eidgenössisches Departement <br>für auswärtige Angelegenheiten | Bern, den 15. März 1999 |
+|---|---|
+|  | Botschaft des<br>Fürstentums Liechtenstein |
+|  | Bern |
+
+Das Eidgenössische Departement für auswärtige Angelegenheiten beehrt sich, der Botschaft des Fürstentums Liechtenstein den Empfang ihrer Note vom 15. März 1999 zu bestätigen, die folgenden Wortlaut hat:
+
+«Die Botschaft des Fürstentums Liechtenstein beehrt sich, dem Eidgenössischen Departement für auswärtige Angelegenheiten – unter Bezugnahme auf das in Ziffer 4 des Notenaustausches vom 4. März 1999[^1] über die Beendigung des Post- und Fernmeldevertrages[^2] erwähnte gegenseitige Einvernehmen bezüglich der Anwendung von Werbe- und Sponsoringregelungen im Bereich Radio/Fernsehen sowie im Hinblick darauf, dass auch nach Beendigung des Post- und Fernmeldevertrages in beiden Staaten einheitliche Rahmenbedingungen für Werbung und Sponsoring in diesem Bereich gelten – Folgendes vorzuschlagen:
+
+Im Bereich Radio/Fernsehen finden die Werbe- und Sponsoringregelungen des Europäischen Übereinkommens vom 5. Mai 1989[^3] über das grenzüberschreitende Fernsehen (Art. 11–18) im gegenseitigen Verhältnis zwischen dem Fürstentum Liechtenstein und der Schweiz sowohl im Bereich Fernsehen wie auch im Bereich Radio mutatis mutandis Anwendung. Diese Regelung ist unbefristet und von beiden Parteien unter Einhaltung einer Kündigungsfrist von drei Monaten kündbar.
+
+Falls der Schweizerische Bundesrat dem Vorstehenden zustimmt, bilden die vorliegende Note sowie die schweizerische Antwortnote ein Abkommen zwischen den beiden Regierungen.
+
+Dieses Abkommen wird ab dem 1. April 1999 vorläufig angewendet. Es tritt in Kraft, sobald sich die Parteien den Abschluss der für das Inkrafttreten erforderlichen innerstaatlichen Verfahren mitgeteilt haben.
+
+Die Botschaft des Fürstentums Liechtenstein benutzt auch diesen Anlass, um das Eidgenössische Departement für auswärtige Angelegenheiten ihrer ausgezeichneten Hochachtung zu versichern.»
+
+Das Eidgenössische Departement für auswärtige Angelegenheiten beehrt sich, der Regierung des Fürstentums Liechtenstein die Zustimmung des Schweizerischen Bundesrates zum Vorstehenden bekanntzugeben, und benützt auch diesen Anlass, um die Botschaft des Fürstentums Liechtenstein seiner ausgezeichneten Hochachtung zu versichern.
+
+[^1]: SR 0.783.595.14
+[^2]: [AS 1979 25, 1995 3843, 1998 2533, 2003 684]
+[^3]: SR 0.784.405
