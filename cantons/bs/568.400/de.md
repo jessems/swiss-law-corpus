@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "568.400"
 title: "Verordnung über explosionsgefährliche Stoffe"
 lang: "de"
-version: "1981-12-10"
-source: "https://www.lexfind.ch/tolv/15872/de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/15873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3703"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ Der Regierungsrat des Kantons Basel-Stadt, in Ausführung von
 Art. 42 des Bundesgesetzes vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz) und der Verordnung vom 26. März 1980
 über explosionsgefährliche Stoffe (Sprengstoffverordnung), erlässt folgende Verordnung:
 Vollzugsbehörde
-§ 1. Der Vollzug der Bundesgesetzgebung über explosionsgefährliche Stoffe wird, soweit er dem Kanton obliegt und nicht andere Vollzugsorgane bestimmt werden, dem Polizei- und Militärdepartement
-übertragen.
+§ 1. Der Vollzug der Bundesgesetzgebung über explosionsgefährliche Stoffe wird, soweit er dem Kanton obliegt und nicht andere Vollzugsorgane bestimmt werden, dem Sicherheitsdepartement1a)übertragen.
 Zuständigkeit der Kantonspolizei
 § 2. Die Kantonspolizei ist insbesondere zuständig für
 a) die Erteilung und den Widerruf von Erwerbsscheinen zum Kauf
@@ -43,13 +42,14 @@ pyrotechnischen Gegenständen zu Vergnügungszwecken (Art. 10
 und 44 des Sprengstoffgesetzes, Art. 17 und 18 der Sprengstoffverordnung),
 
 1)
+1a)
 
 Vom BR genehmigt am 10. 12. 1981.
+§ 1: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
+14. 9. 2004 (wirksam seit 1. 1. 2005).
 
 1
-1. 5. 1998
-
-49
+1. 1. 2006 72
 
 568.400
 
@@ -62,9 +62,8 @@ Anhang 2 bis 9 der Sprengstoffverordnung).
 2
 Vor der Erteilung einer Bewilligung zum Handel mit Sprengmitteln
 und Schiesspulver gemäss § 2 lit. d dieser Verordnung hat das Feuerwehrinspektorat zu prüfen, ob die gesetzlichen Bestimmungen zur Lagerung solcher Stoffe eingehalten sind.
-Zuständigkeit des Amtes für Gewerbe, Industrie und Berufsbildung
-§ 4. Das Amt für Gewerbe, Industrie und Berufsbildung ist zuständig
-für die Kontrolle der Massnahmen zum Schutze der Arbeitnehmer
+Zuständigkeit des Amtes für Gewerbe, Industrie und Berufsbildung1b)
+§ 4. Das Amt für Gewerbe, Industrie und Berufsbildung1b) ist zuständig für die Kontrolle der Massnahmen zum Schutze der Arbeitnehmer
 (Art. 23 und 34 des Sprengstoffgesetzes).
 Historische Anlässe
 § 5. Die fachgerechte Verwendung von Schiess- und Schwarzpulver
@@ -83,7 +82,11 @@ Rechtsmittel
 § 7. Die Weiterziehung von Verfügungen der kantonalen Vollzugsbehörden richtet sich nach den Normen des kantonalen Verwaltungsverfahrens und der eidgenössischen Sprengstoffgesetzgebung (Art. 36
 Sprengstoffgesetz).
 
+1b)
+
 2
+
+§ 4: Jetzt Amt für Wirtschaft und Arbeit (AWA).
 
 SprengstoffV
 
@@ -91,14 +94,14 @@ SprengstoffV
 
 Gebühren
 § 8. Die Gebühren betragen:
-a) Verkaufsbewilligungen . . . . . . . . . . . . . . . . . . .
+a) Verkaufsbewilligungen . . . . . . . . . . . . . . . .
 b) Prüfungen betreffend
-Sprengstoffausweise . . . . . . . . . . . . . . . . . . . . .
-c) Sprengausweise . . . . . . . . . . . . . . . . . . . . . . . . . .
+Sprengstoffausweise . . . . . . . . . . . . . . . . . .
+c) Sprengausweise . . . . . . . . . . . . . . . . . . . . . .
 d) Erwerbsscheine
-1. für Grossverbraucher (generelle Bewilligung pro Kalenderjahr) . . . . . . . . . . . . . . . .
-2. für Kleinverbraucher . . . . . . . . . . . . . . . . . .
-e) besondere Kontrollen . . . . . . . . . . . . . . . . . . . .
+1. für Grossverbraucher (generelle Bewilligung pro Kalenderjahr) . . . . . . . . . . . . . .
+2. für Kleinverbraucher . . . . . . . . . . . . . . . .
+e) besondere Kontrollen . . . . . . . . . . . . . . . . .
 
 Fr. 20.– bis Fr. 200.–
 Fr. 20.– bis Fr. 200.–
@@ -119,6 +122,4 @@ Inkrafttreten
 Vom BR genehmigt am 10. 12. 1981.
 
 3
-1. 5. 1998
-
-49
+1. 1. 2006 72
