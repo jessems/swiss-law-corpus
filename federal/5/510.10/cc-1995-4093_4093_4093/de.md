@@ -5,21 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG)"
 short: "MG"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20000101-de-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20000901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-510.10
 Bundesgesetz
 über die Armee und die Militärverwaltung
+
+510.10
+
 (Militärgesetz, MG)
-vom 3. Februar 1995 (Stand am 21. Dezember 1999)
+vom 3. Februar 1995 (Stand am 2. August 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 18–22, 45bis und 69 der Bundesverfassung1
+gestützt auf die Artikel 18–22, 45bis und 69 der Bundesverfassung1,2
 sowie die allgemeine Bundeskompetenz in auswärtigen Angelegenheiten,
-nach Einsicht in die Botschaft des Bundesrates vom 8. September 19932,
+nach Einsicht in die Botschaft des Bundesrates vom 8. September 19933,
 beschliesst:
 
 Erster Titel: Auftrag der Armee
@@ -49,13 +51,15 @@ Art. 2
 Grundsatz
 
 1 Jeder Schweizer ist wehrpflichtig.
-2 Die Wehrpflicht umfasst:
 
 AS 1995 4093
 1
 [BS 1 3; AS 1958 362, 1966 1672, 1992 1578]. Den erwähnten Bestimmungen
-entsprechen heute die Art. 40, 45, 58–60 und 118 der BV vom 18. April 1999 (SR 101).
+entsprechen heute die Art. 40, 58–60 und 118 der BV vom 18. April 1999 (SR 101).
 2
+Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+3
 BBl 1993 IV 1
 
 1
@@ -63,6 +67,8 @@ BBl 1993 IV 1
 510.10
 
 Organisation und Verwaltung
+
+2 Die Wehrpflicht umfasst:
 
 a.
 
@@ -332,7 +338,6 @@ für höhere Stabsoffiziere bis zum Ende des Jahres, in dem sie das
 62. Altersjahr vollenden.
 
 3 Wer durch seine berufliche Tätigkeit oder wegen besonderer Kenntnisse für die
-
 Armee oder für andere Bereiche der Gesamtverteidigung unentbehrliche Leistungen
 erbringt und militärisch entsprechend eingeteilt ist, ist bis zum Ende des Jahres militärdienstpflichtig, in dem er das 52. Altersjahr vollendet. Der Bundesrat bezeichnet
 die betreffenden Tätigkeiten.
@@ -382,11 +387,11 @@ Waffenloser Militärdienst
 1 Militärdienstpflichtige,
 
 die den bewaffneten Militärdienst mit ihrem Gewissen
-nicht vereinbaren können, leisten waffenlosen Militärdienst. 3
+nicht vereinbaren können, leisten waffenlosen Militärdienst.4
 
 2 Über Gesuche um Zulassung zum waffenlosen Militärdienst entscheiden besondere
-
 Bewilligungsinstanzen. Der Bundesrat regelt deren Zuständigkeit und Organisation.
+
 Art. 17
 
 Dienstbefreiung der Parlamentarier und Parlamentarierinnen
@@ -451,15 +456,15 @@ Wehrdiensten.
 2 Das
 
 Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und
-Sport4 kann in begründeten Ausnahmefällen weitere hauptberufliche Angehörige
+Sport5 kann in begründeten Ausnahmefällen weitere hauptberufliche Angehörige
 
-3
 4
+5
 
 6
 
-Fassung gemäss Anhang Ziff. 6 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1.
-Okt. 1996 (SR 824.0).
+Fassung gemäss Anhang Ziff. 6 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Okt. 1996 (SR 824.0).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 
@@ -632,13 +637,11 @@ Verfassungsmässige und gesetzliche Rechte
 Angehörigen der Armee stehen die verfassungsmässigen und gesetzlichen
 Rechte auch im Militärdienst zu.
 
-2 Einschränkungen sind nur zulässig, soweit es der Ausbildungsdienst oder der je-
-
-weilige Einsatz erfordert.
+2 Einschränkungen sind nur zulässig, soweit es der Ausbildungsdienst oder der jeweilige Einsatz erfordert.
 3 Der Bundesrat oder, bei kantonalen Aufgeboten für den Ordnungsdienst, der Kan-
 
 ton erlassen die erforderlichen Bestimmungen über die Rechte und Pflichten der
-Angehörigen der Armee.5
+Angehörigen der Armee.6
 Art. 29
 
 Versorgung
@@ -658,7 +661,7 @@ Ersatz des Erwerbsausfalls
 ausfall.
 2 Der Erwerbsersatz wird durch ein besonderes Bundesgesetz geregelt.
 
-5
+6
 
 Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG - SR 171.11).
 
@@ -755,10 +758,9 @@ Kommandosachen
 
 1 Kommandosachen
 
-im Sinne von Artikel 3 Buchstabe d des Verwaltungsverfahrensgesetzes6 sind alle Anordnungen der militärischen Vorgesetzten. Der Bundesrat
+im Sinne von Artikel 3 Buchstabe d des Verwaltungsverfahrensgesetzes7 sind alle Anordnungen der militärischen Vorgesetzten. Der Bundesrat
 bestimmt, welche Anordnungen der eidgenössischen und der kantonalen Militärbehörden über die militärische Verwendung als Angehörige der Armee ebenfalls
 Kommandosachen sind.
-
 2 Die Dienstbeschwerde ist auch in Kommandosachen zulässig.
 
 Art. 38
@@ -775,7 +777,7 @@ Beschwerde gegen die Beurteilung der Militärdiensttauglichkeit
 Gegen Entscheide der medizinischen Untersuchungskommissionen über die Beurteilung der Militärdiensttauglichkeit können die Angehörigen der Armee Beschwerde
 bei einer andern medizinischen Untersuchungskommission erheben. Deren Entscheid kann nicht angefochten werden.
 
-6
+7
 
 SR 172.021
 
@@ -791,7 +793,7 @@ Rechtsschutz in andern nicht vermögensrechtlichen Angelegenheiten
 
 1 Der Rechtsschutz in andern nicht vermögensrechtlichen Angelegenheiten, insbe-
 
-sondere bei Entscheiden nach den Artikeln 21–24 und ähnlichen verwaltungsrechtlichen Sanktionen, richtet sich nach dem Verwaltungsverfahrensgesetz7 und vor
+sondere bei Entscheiden nach den Artikeln 21–24 und ähnlichen verwaltungsrechtlichen Sanktionen, richtet sich nach dem Verwaltungsverfahrensgesetz8 und vor
 kantonalen Behörden nach dem entsprechenden kantonalen Recht.
 2 Gegen
 
@@ -848,7 +850,7 @@ Der Bundesrat kann bei einer Umorganisation oder Neuausrüstung einer Formation
 zusätzliche Ausbildungsdienste anordnen und deren Dauer festsetzen. Er regelt die
 Anrechnung dieser Dienste an die Dienstleistungspflicht.
 
-7
+8
 
 12
 
@@ -1075,7 +1077,8 @@ aufgeboten werden; ausgenommen sind die Auslandschweizer.
 eingeteilt werden.
 Art. 61
 
-Verwendung im Zivilschutz oder in anderen Bereichen der Gesamtverteidigung
+Verwendung im Zivilschutz oder in anderen Bereichen der
+Gesamtverteidigung
 
 1 Angehörige der Armee können bei Bedarf dem Zivilschutz, den zivilen Führungs-
 
@@ -1269,7 +1272,8 @@ Spontanhilfe
 Im Ausbildungsdienst kann die Truppe Spontanhilfe leisten.
 Art. 73
 
-Stellung der Angehörigen der Armee und des erforderlichen Personals
+Stellung der Angehörigen der Armee und des erforderlichen
+Personals
 
 1 Die Angehörigen der Armee haben im Assistenzdienst grundsätzlich die gleichen
 
@@ -1445,9 +1449,8 @@ Bundesrat kann Bestimmungen über das Dienstverhältnis dieses Personals erlasse
 
 Organisation und Verwaltung
 
-5 Der Bund leistet den Unternehmen für den Schaden, der ihnen aus dem militäri-
+5 Der Bund leistet den Unternehmen für den Schaden, der ihnen aus dem militärischen Betrieb entsteht, angemessene Entschädigung.
 
-schen Betrieb entsteht, angemessene Entschädigung.
 Art. 82
 
 Dauer der Militärdienstpflicht
@@ -2049,7 +2052,6 @@ Art. 115
 materials und des übrigen Armeematerials sowie die Vergütung des Bundes an die
 Kosten der Kantone.
 2 Das Korpsmaterial ist so zu lagern, dass es von der Truppe leicht behändigt werden
-
 kann. Der Generalstabschef bestimmt die Einzelheiten.
 
 Achter Titel: Armeeleitung und Militärverwaltung
@@ -2127,13 +2129,13 @@ Art. 122
 Entlassungsinspektion
 
 Die Kantone führen die Entlassungsinspektionen durch.
-Art. 122a8
+Art. 122a9
 
 Tätigkeiten der Landesverteidigung
 
 Für Tätigkeiten, die der Landesverteidigung dienen, sind keine kantonalen Bewilligungen und kantonalen Pläne erforderlich.
 
-8
+9
 
 Eingefügt durch Ziff. I 4 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998
 2591).
@@ -2160,7 +2162,7 @@ Fahrzeugen, soweit sie zu militärischen Zwecken verwendet werden.
 
 2 Sie erheben keine Steuern auf:
 
-a.9 Militäranstalten oder Militärwerkstätten mit Ausnahme der Unternehmen des
+a.10 Militäranstalten oder Militärwerkstätten mit Ausnahme der Unternehmen des
 privaten Rechts der Gruppe Rüstung;
 b.
 
@@ -2189,7 +2191,7 @@ Schiessvereine.
 sen ausser Dienst und weisen Schiessvereine den Anlagen zu. Sie achten auf umweltverträgliche Schiessanlagen und fördern Gemeinschafts- oder Regionalanlagen.
 3 Der Bundesrat regelt den Zuständigkeitsbereich und die Pflichten der Kantone.
 
-3. Kapitel: 10 Militärische Bauten und Anlagen
+3. Kapitel:11 Militärische Bauten und Anlagen
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 126
 
@@ -2204,8 +2206,8 @@ Plangenehmigung des Eidgenössischen Departements für Verteidigung, Bevölkerun
 
 Mit der Plangenehmigung werden sämtliche nach Bundesrecht erforderlichen Bewilligungen erteilt.
 
-9
 10
+11
 
 32
 
@@ -2228,14 +2230,14 @@ nicht unverhältnismässig einschränkt.
 
 Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum und Umwelt
 auswirken, setzt grundsätzlich einen Sachplan nach dem Bundesgesetz über die
-Raumplanung vom 22. Juni 1979 11 voraus.
+Raumplanung vom 22. Juni 197912 voraus.
 
 Art. 126a
 
 Anwendbares Recht
 
 Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und subsidiär nach
-dem Bundesgesetz über die Enteignung vom 20. Juni 1930 12 (EntG).
+dem Bundesgesetz über die Enteignung vom 20. Juni 193013 (EntG).
 
 2. Abschnitt: Plangenehmigungsverfahren
 Art. 126b
@@ -2278,11 +2280,11 @@ aufzulegen.
 
 3
 
-Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG13
+Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG14
 zur Folge.
-11
 12
 13
+14
 
 SR 700
 SR 711
@@ -2299,7 +2301,7 @@ Art. 126e
 Persönliche Anzeige
 
 Spätestens mit der öffentlichen Auflage des Gesuchs muss der Gesuchsteller den
-Entschädigungsberechtigten nach Artikel 31 EntG14 eine persönliche Anzeige über
+Entschädigungsberechtigten nach Artikel 31 EntG15 eine persönliche Anzeige über
 die zu enteignenden Rechte zustellen.
 Art. 126f
 
@@ -2307,7 +2309,7 @@ Einsprache
 
 1
 
-Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes15 oder des EntG16
+Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes16 oder des EntG17
 Partei ist, kann während der Auflagefrist Einsprache erheben. Wer keine Einsprache
 erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2
@@ -2324,7 +2326,7 @@ Art. 126g
 Bereinigung in der Bundesverwaltung
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62b
-des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199717.
+des Regierungs- und Verwaltungsorganisationsgesetzes18.
 Art. 127
 
 Plangenehmigung; Geltungsdauer
@@ -2351,10 +2353,10 @@ Vereinfachtes Plangenehmigungsverfahren
 
 Das vereinfachte Plangenehmigungsverfahren wird angewendet bei:
 
-14
 15
 16
 17
+18
 
 34
 
@@ -2398,7 +2400,7 @@ Schutz militärischer Anlagen
 
 1
 
-Für Bauten und Anlagen, welche dem Bundesgesetz vom 23. Juni 195018 über den
+Für Bauten und Anlagen, welche dem Bundesgesetz vom 23. Juni 195019 über den
 Schutz militärischer Anlagen unterstehen, ist keine Plangenehmigung erforderlich.
 
 2
@@ -2410,7 +2412,8 @@ Art. 129
 1
 
 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das
-Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG19 durchgeführt. Es werden nur angemeldete Forderungen behandelt.
+Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG20 durchgeführt. Es werden nur angemeldete Forderungen behandelt.
+
 2
 
 Die Genehmigungsbehörde übermittelt dem Präsidenten der Schätzungskommission die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die
@@ -2432,8 +2435,8 @@ Beschwerde
 
 Plangenehmigungsentscheide unterliegen letztinstanzlich der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
 
-18
 19
+20
 
 SR 510.518
 SR 711
@@ -2496,14 +2499,14 @@ sind der Truppe gegen Entschädigung für Schiessübungen zur Verfügung zu stel
 2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 kann den Gemeinden für die Errichtung von Schiessanlagen das Enteignungsrecht
-nach dem Enteignungsgesetz20 erteilen, sofern ihnen diese Möglichkeit nicht aufgrund des kantonalen Rechts zusteht.
+nach dem Enteignungsgesetz21 erteilen, sofern ihnen diese Möglichkeit nicht aufgrund des kantonalen Rechts zusteht.
 3 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 erlässt Vorschriften über Lage, Bau und Betrieb von Schiessanlagen für das
 Schiesswesen ausser Dienst sowie über die zulasten der Schiessvereine gehenden
 Einrichtungen. Es berücksichtigt dabei die Bedürfnisse der Sicherheit, des Umweltschutzes sowie des Natur- und Heimatschutzes.
 
-20
+21
 
 36
 
@@ -2615,7 +2618,7 @@ Haftungsgrundsätze
 
 1 Die Artikel 42, 43 Absatz 1, 44 Absatz 1, 45–47, 49, 50 Absatz 1 und 51–53 des
 
-Obligationenrechts21 gelten sinngemäss.
+Obligationenrechts22 gelten sinngemäss.
 2 Bei der Festsetzung der Entschädigungen, welche die Angehörigen der Armee lei-
 
 sten müssen, werden ausserdem die Art des Dienstes sowie die militärische Führung
@@ -2630,7 +2633,7 @@ Verfahrensbestimmungen
 Die Bundesversammlung ordnet Zuständigkeit und Verfahren für Ansprüche des
 Bundes oder gegenüber dem Bund (Art. 149).
 
-21
+22
 
 38
 
@@ -2657,7 +2660,7 @@ Person Kenntnis erhalten hat, auf alle Fälle fünf Jahre nach dem Tag der schä
 Strafrecht eine längere Verjährung vorsieht, so gilt diese auch für sie.
 4 Für die Unterbrechung und die Geltendmachung der Verjährung gelten die Artikel
 
-135–138 und 142 des Obligationenrechts22 sinngemäss. Als Klage im Sinne dieser
+135–138 und 142 des Obligationenrechts23 sinngemäss. Als Klage im Sinne dieser
 Bestimmungen gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs beim Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz
 und Sport.
 
@@ -2675,15 +2678,15 @@ hörigen kantonaler Formationen die kantonalen Militärbehörden und bei Angehö
 Kaderanwärter und -anwärterinnen kann der Bundesrat die Zuständigkeiten anders
 regeln.
 3 Über Gesuche um Verschiebung der Rekrutenschule entscheiden die kantonalen
-
 Militärbehörden, denen der Rekrut zur Einberufung in die Rekrutenschule zugewiesen worden ist. Die Bundesämter erlassen entsprechende Richtlinien.
+
 Art. 145
 
 Dispensationen
 
 Für die Erfüllung wichtiger Aufgaben in den zivilen Bereichen der Gesamtverteidigung können Militärdienstpflichtige vom Assistenz- und vom Aktivdienst dispensiert oder beurlaubt werden. Der Bundesrat regelt die Einzelheiten.
 
-22
+23
 
 SR 220
 
@@ -2693,22 +2696,25 @@ SR 220
 
 Organisation und Verwaltung
 
-7. Kapitel: Militärisches Kontrollwesen
+7. Kapitel:
+Militärisches Kontrollwesen, Bearbeitung von Personendaten 24
+1. Abschnitt: Kontrolldaten25
 Art. 146
 
-Bearbeitung der Kontrolldaten
+Datenbearbeitung26
 
 1 Die Kantone erfassen die Daten der Stellungspflichtigen, die für die Militärkon-
 
 trolle benötigt werden. Sie beschaffen sich diese von den Einwohnerkontrollen und
 den Familienregistern sowie von den Stellungspflichtigen.
-2 Die nach diesem Gesetz, dem Verwaltungsorganisationsgesetz23 sowie der Armee-
+2 Die nach diesem Gesetz, dem Verwaltungsorganisationsgesetz27 sowie der Armee-
 
-organisation vom 3. Februar 199524 zuständigen Verwaltungseinheiten des Bundes
+organisation vom 3. Februar 199528 zuständigen Verwaltungseinheiten des Bundes
 und der Kantone bearbeiten die Daten der Wehrpflichtigen und der weiblichen Angehörigen der Armee; die Kommandanten bearbeiten die Daten der Angehörigen ihrer Formationen.
 3 Der Bund führt die Kontrolle über die Erfüllung der Wehrpflicht und den freiwilli-
 
-gen Einsatz in der Armee. Er betreibt zu diesem Zweck ein Datenverarbeitungssystem (Personal-Informations-System der Armee). Es enthält Daten:
+gen Einsatz in der Armee. Er betreibt zu diesem Zweck ein Informationssystem29
+(Personal-Informations-System der Armee). Es enthält Daten:
 a.
 
 über die Person, soweit sie für die Kontrolle notwendig sind;
@@ -2728,8 +2734,43 @@ für den Verstorbenen- und Vermisstendienst.
 
 4 Die Verwaltungseinheiten des Bundes und der Kantone sowie die Kommandanten,
 
-welche Daten von Wehrpflichtigen und weiblichen Angehörigen der Armee bearbeiten müssen, können an das Datenverarbeitungssystem angeschlossen werden. Der
-Bundesrat regelt die Einzelheiten.
+welche Daten von Wehrpflichtigen und weiblichen Angehörigen der Armee bearbeiten müssen, können an das Informationssystem angeschlossen werden. Der Bundesrat regelt die Einzelheiten.
+
+24
+
+25
+
+26
+
+27
+
+28
+29
+
+40
+
+Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Titel eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+[AS 1979 114, 1983 170, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1
+1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 288 Anhang Ziff. 2 510 581 Anhang
+Ziff. 2, 1993 1770, 1995 978 4362 Art. 1, 1996 1486; SR 151 Anhang Ziff. 1,
+172.010.18 Art. 1, 172.010.31 Anhang Ziff. 1, 251 Anhang Ziff. 1, 531 Art. 59 Ziff. 2.
+SR 172.010 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz
+(SR 172.010).
+SR 513.1
+Bezeichnung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005. Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+510.10
+
+Militärgesetz
+
 5 Daten über Urteile ziviler und militärischer Strafgerichte dürfen erfasst werden,
 
 soweit sie für den Ausschluss von der Militärdienstleistung, für die Eignung zur Beförderung oder für die Personensicherheitsprüfung im militärischen Bereich erforderlich sind.
@@ -2742,25 +2783,6 @@ Weitergabe von Daten
 waltungseinheiten der Militärversicherung, der Bundesstatistik, des Erwerbsersatzes,
 der Ersatzpflicht, des Zivilschutzes, des Zivildienstes und des Strassenverkehrs sowie Dritten bekanntgegeben werden, soweit dies in einem Gesetz vorgesehen ist
 oder wenn die betroffene Person im Einzelfall einwilligt.
-
-23
-
-24
-
-40
-
-[AS 1979 114, 1983 170, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1
-1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 288 Anhang Ziff. 2 510 581 Anhang
-Ziff. 2, 1993 1770, 1995 978 4362 Art. 1, 1996 1486; SR 151 Anhang Ziff. 1,
-172.010.18 Art. 1, 172.010.31 Anhang Ziff. 1, 251 Anhang Ziff. 1, 531 Art. 59 Ziff. 2.
-SR 172.010 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz
-(SR 172.010).
-SR 513.1
-
-510.10
-
-Militärgesetz
-
 2 Militärische Daten über Beschuldigte oder Verdächtigte können zivilen Richtern
 
 sowie dem Bundesanwalt im Verfahren nach dem Bundesstrafprozess vor Einleitung
@@ -2781,18 +2803,264 @@ Zivilschutzstelle der Gemeinde zur Verfügung gestellt.
 
 der Armee zum Zwecke der Mitglieder- und Abonnentenwerbung sowie für die ausserdienstliche Tätigkeit bekanntgegeben werden. Die Angehörigen der Armee können verlangen, dass Daten, die ihre Person betreffen, nicht weitergegeben werden.
 Der Bundesrat regelt die Einzelheiten.
-Art. 148
 
-Weitere Bestimmungen
+2. Abschnitt: Sanitätsdienstliche Daten30
+Art. 148 31
 
-Der Bundesrat regelt insbesondere:
+Bearbeitung der sanitätsdienstlichen Daten
+
+1 Der Bund betreibt das Medizinische Informationssystem der Armee, das die sani-
+
+tätsdienstlichen Daten enthält, welche für die medizinische Beurteilung der Diensttauglichkeit der Stellungs- und der Militärdienstpflichtigen notwendig sind.
+2 Sanitätsdienstliche Daten sind:
+
+30
+
+31
+
 a.
 
-den Inhalt, die Ausgestaltung und die Handhabung des Personal-Informations-Systems der Armee und des übrigen militärischen Kontrollwesens;
+die medizinischen Daten;
 
 b.
 
-die Verantwortlichkeit und die Aufsicht über das militärische Kontrollwesen;
+andere personenbezogene Daten, die sich auf den körperlichen oder geistigen Gesundheitszustand der zu beurteilenden Personen beziehen.
+
+Titel eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+41
+
+510.10
+
+Organisation und Verwaltung
+
+3 Die nach diesem Gesetz zuständigen Verwaltungseinheiten von Bund und Kantonen sowie die von diesen beauftragten Ärzte beschaffen die erforderlichen sanitätsdienstlichen Daten bei:
+
+a.
+
+den Stellungs- und Militärdienstpflichtigen;
+
+b.
+
+den diese behandelnden und begutachtenden Ärzten;
+
+c.
+
+den zivilen und militärischen Strafgerichten sowie den Verwaltungsrechtspflegebehörden.
+
+Art. 148a32
+
+Bearbeitung medizinischer Daten von Zivilpersonen
+
+1 Der Bund kann von Zivilpersonen, die durch die Truppe betreut werden, die not-
+
+wendigen medizinischen Daten beschaffen.
+2 Die Daten werden bei den betroffenen Personen, ihren gesetzlichen Vertretern und
+den sie betreuenden Ärzten beschafft.
+3 Sie dürfen nicht im Medizinischen Informationssystem der Armee bearbeitet wer-
+
+den und sind nach Abschluss der Betreuung zu vernichten.
+Art. 148b33
+
+Bekanntgabe der sanitätsdienstlichen Daten
+
+1 Sanitätsdienstliche Daten von Stellungs- und Militärdienstpflichtigen dürfen zur
+
+Beurteilung der Diensttauglichkeit bekannt gegeben werden:
+a.
+
+den zuständigen Ärzten in der Armee und der Militärverwaltung;
+
+b.
+
+den zuständigen Ärzten des Zivilschutzes;
+
+c.
+
+den die betroffenen Personen behandelnden Ärzten.
+
+2 Auskunft über sanitätsdienstliche Daten wird grundsätzlich nur in Gegenwart eines
+
+Arztes erteilt, welcher der zuständigen Verwaltungseinheit des Bundes angehört
+oder von der betroffenen Person beauftragt worden ist.
+3 Auf Anfrage im Einzelfall dürfen die sanitätsdienstlichen Daten den folgenden Be-
+
+hörden so weit bekannt gegeben werden, als dies zur Erfüllung ihrer gesetzlichen
+Aufgaben notwendig ist:
+a.
+
+32
+
+33
+
+42
+
+dem Bundesamt für Militärversicherung;
+
+b.
+
+den Behörden für den Zivildienst;
+
+c.
+
+den Behörden für die Erwerbsersatzordnung;
+
+d.
+
+den Behörden für den Wehrpflichtersatz;
+
+e.
+
+den Behörden, die für die Bearbeitung von Haftpflicht- und Regressfällen
+aus dem Bereich der Armee und der Militärverwaltung zuständig sind;
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+510.10
+
+Militärgesetz
+
+f.
+
+zivilen und militärischen Gerichten sowie Rechtspflegebehörden im Rahmen
+von Gerichts- und Verwaltungsverfahren, soweit nach dem Verfahrensrecht
+für den Einzelfall eine Auskunftspflicht für Ärzte besteht.
+
+3. Abschnitt: 34 Flugmedizinische Personendaten
+Art. 148c
+
+Datenbearbeitung
+
+1 Die zuständige Verwaltungsstelle des Bundes bearbeitet medizinische und psy-
+
+chologische Daten zur Beurteilung der Tauglichkeit von:
+a.
+
+Anwärtern und Anwärterinnen für den militärischen Flugdienst;
+
+b.
+
+Angehörigen der Armee aus dem militärischen Flugdienst;
+
+c.
+
+Instruktoren der Luftwaffe; und
+
+d.
+
+Personen aus der Zivilluftfahrt.
+
+2 Sie kann zur Bearbeitung der Daten ein Informationssystem betreiben.
+
+Art. 148d
+
+Einsichtnahme
+
+1 Die flugmedizinischen Personendaten dürfen nur von den betroffenen Personen in
+
+Gegenwart eines Arztes eingesehen werden, welcher der zuständigen Verwaltungsstelle angehört oder von der betroffenen Person beauftragt worden ist.
+2 Die behandelnden Ärzte mit Einwilligung der betroffenen Person und der ärztliche
+
+Dienst des Bundesamtes für Militärversicherung dürfen die Daten in Anwesenheit
+von Ärzten oder Psychologen der zuständigen Verwaltungsstelle einsehen.
+3 In Beschwerdefällen kann auch der Oberfeldarzt in die Daten Einsicht nehmen.
+
+4. Abschnitt: 35 Daten von Medizinalpersonen
+Art. 148e
+
+Datenbearbeitung
+
+1 Der Bund betreibt ein Informationssystem, das Daten von Medizinalpersonen ent-
+
+hält, die für die Sicherstellung des medizinischen und technischen Betriebes von sanitäts- und veterinärdienstlichen Einrichtungen sowie der Rettungs- und Blutspendedienste des Gesundheitswesens unentbehrlich sind (Medizinalpersonendaten); die
+Daten werden so weit erhoben, als sie für die Zuweisung der Medizinalpersonen
+notwendig sind.
+2 Er beschafft die Medizinalpersonendaten bei:
+34
+
+35
+
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+43
+
+510.10
+
+Organisation und Verwaltung
+
+a.
+
+den nach diesem Gesetz, dem Bundesgesetz vom 27. Juni 196936 über die
+Leitungsorganisation und den Rat für Gesamtverteidigung sowie dem Bundesgesetz vom 19. Dezember 187737 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft zuständigen Verwaltungseinheiten des Bundes und der Kantone;
+
+b.
+
+den Vereinigungen der Ärzte, Zahnärzte, Apotheker und Tierärzte;
+
+c.
+
+den Vereinigungen und Verbänden des übrigen Medizinalpersonals.
+
+3 Der Bundesrat bezeichnet die Personendaten, die für die Zuweisung der Medizi-
+
+nalpersonen im Rahmen des Koordinierten Sanitätsdienstes notwendig sind.
+Art. 148f
+
+Datenweitergabe
+
+Die Medizinalpersonendaten können an die für die Zuweisung von Medizinal-personen zuständigen Verwaltungseinheiten von Bund und Kantonen weitergegeben
+werden.
+
+5. Abschnitt: 38 Personendaten für die Kaderentwicklung
+Art. 148g
+1 Die nach diesem Gesetz zuständigen Verwaltungseinheiten von Bund und Kantonen können mit schriftlicher Zustimmung der betroffenen Person die für die Kaderentwicklung in der Armee notwendigen Personendaten und Persönlichkeitsprofile
+bearbeiten. Der Bund betreibt zu diesem Zweck ein Informationssystem.
+2 Die Verwaltungseinheiten nach Absatz 1 beschaffen die Daten bei den betroffenen
+Personen, deren militärischen Vorgesetzten und den von den betroffenen Personen
+genannten Referenzpersonen.
+3 Die Daten dürfen nur an die für die Übertragung des militärischen Grades und der
+
+Funktion zuständigen Stellen von Bund und Kantonen weitergegeben werden.
+
+6. Abschnitt: 39 Weitere Bestimmungen
+Art. 148h
+Der Bundesrat regelt insbesondere:
+
+36
+37
+38
+
+39
+
+44
+
+SR 501
+SR 811.11
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
+Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+510.10
+
+Militärgesetz
+
+a.
+
+den Inhalt, die Ausgestaltung und die Handhabung des militärischen Kontrollwesens sowie der Informationssysteme nach den Artikeln 148–148g;
+
+b.
+
+die Verantwortlichkeit und Aufsicht;
 
 c.
 
@@ -2811,25 +3079,13 @@ Beschlüsse des Parlaments
 Beschlüsse der Bundesversammlung nach den Artikeln 13 Absatz 4, 29 Absatz 2, 95
 Absätze 1 und 2, 134 Absatz 2 und 142 sowie ergänzende Bestimmungen über das
 Militärverwaltungsverfahren unterliegen nicht dem Referendum.
-Art. 149a25
+Art. 149a40
 
 Massnahmen zur Friedensförderung
 
 Der Bundesrat kann Einrichtungen und Ausrüstung der Armee für Massnahmen der
 internationalen Friedensförderung zur Verfügung stellen. Er kann für solche Massnahmen juristische Personen des privaten Rechts unterstützen, gründen oder sich an
 solchen beteiligen.
-
-25
-
-Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. März 1999 (AS 1999
-1153; BBl 1998 679).
-
-41
-
-510.10
-
-Organisation und Verwaltung
-
 Art. 150
 
 Ausführungsbestimmungen
@@ -2849,6 +3105,9 @@ Art. 151
 1 Der Bundesrat führt nach Inkrafttreten dieses Gesetzes die Neuordnung der Armee
 
 schrittweise ein. Er regelt für eine Übergangsperiode von längstens fünf Jahren insbesondere:
+
+40
+
 a.
 
 die Erfüllung der Dienstpflicht;
@@ -2866,6 +3125,15 @@ d.
 
 die Dauer von Kommandos und Funktionen;
 
+Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. März 1999 (AS 1999
+1153; BBl 1998 679).
+
+45
+
+510.10
+
+Organisation und Verwaltung
+
 e.
 
 die Überführung der einzelnen Truppenverbände in die neue Armeeorganisation;
@@ -2880,12 +3148,10 @@ Neueinteilungen.
 zwingenden Gründen kann der Bundesrat in den Bereichen von Absatz 1
 Buchstaben a–f durch Verordnung vom Gesetz abweichen.
 
-3 Für militärische Bauvorhaben, die beim Inkrafttreten dieses Gesetzes von der Bun-
-
-desversammlung bewilligt sind, muss die Bewilligung nach Artikel 126 nicht eingeholt werden.
+3 Für militärische Bauvorhaben, die beim Inkrafttreten dieses Gesetzes von der Bundesversammlung bewilligt sind, muss die Bewilligung nach Artikel 126 nicht eingeholt werden.
 4
 
-Gesuche, die im Zeitpunkt des Inkrafttretens der Änderung vom 18. Juni 1999 dieses Gesetzes hängig sind, werden nach neuem Verfahrensrecht beurteilt. Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.26
+Gesuche, die im Zeitpunkt des Inkrafttretens der Änderung vom 18. Juni 1999 dieses Gesetzes hängig sind, werden nach neuem Verfahrensrecht beurteilt. Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.41
 
 Art. 152
 
@@ -2894,120 +3160,106 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-26
+Datum des Inkrafttretens:42
+Anhang Ziffer 3: 1. Juli 1995
+alle übrigen Bestimmungen: 1. Januar 1996
+
+41
 
 42
 
+46
+
 Eingefügt durch Ziff. I 4 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998
 2591).
+BRB vom 19. Juni 1995 (AS 1995 4128)
 
 Militärgesetz
 
 510.10
 
-Datum des Inkrafttretens:27
-Anhang Ziffer 3: 1. Juli 1995
-alle übrigen Bestimmungen: 1. Januar 1996
+Anhang
 
-27
-
-BRB vom 19. Juni 1995 (AS 1995 4128)
-
+Änderung und Aufhebung bisherigen Rechts
+1. Verwaltungsverfahrensgesetz43
+Art. 3 Bst. d
+...
+2. Verwaltungsorganisationsgesetz44
+Art. 58 Abs. 1 Bst. F
+...
+3. Bundesbeschluss vom 9. Oktober 199245 über die Einsicht in Akten
+der Bundesanwaltschaft
+Art. 9 Abs. 2
+...
+4. Bundesrechtspflegegesetz46
+Art. 99 Abs. 1 Bst. d sowie Abs. 2
+...
+Art. 100 Abs. 2
+...
+5. Militärstrafgesetz47
+Art. 2 Ziff. 10
+...
 43
+44
+
+45
+46
+47
+
+SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
+2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4362 Art. 1 5050 Anhang
+Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1979 114 Art. 63]
+SR 172.213.54. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 321.0. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+47
 
 510.10
 
 Organisation und Verwaltung
 
-Anhang
-
-Änderung und Aufhebung bisherigen Rechts
-1. Verwaltungsverfahrensgesetz28
-Art. 3 Bst. d
-...
-2. Verwaltungsorganisationsgesetz29
-Art. 58 Abs. 1 Bst. F
-F. Militärische Kommandos
-Commandements militaires
-Comandi militari
-Ersetzen:
-Kommandos der Territorialzonen
-Commandements des zones territoriales
-Comandi delle zone territoriali
-durch:
-...
-3. Bundesbeschluss vom 9. Oktober 199230 über die Einsicht in Akten
-der Bundesanwaltschaft
-Art. 9 Abs. 2
-...
-4. Bundesrechtspflegegesetz31
-Art. 99 Abs. 1 Bst. d sowie Abs. 2
-...
-28
-29
-
-30
-31
-
-44
-
-SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-[AS 1979 114, 1983 170, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1
-1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 288 Anhang Ziff. 2 510 581 Anhang
-Ziff. 2, 1993 1770, 1995 978 4362 Art. 1, 1996 1486; SR 151 Anhang Ziff. 1,
-172.010.18 Art. 1, 172.010.31 Anhang Ziff. 1, 251 Anhang Ziff. 1, 531 Art. 59 Ziff. 2.
-SR 172.010 Art. 63]
-SR 172.213.54. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Militärgesetz
-
-510.10
-
-Art. 100 Abs. 2
-...
-5. Militärstrafgesetz32
-Art. 2 Ziff. 10
-...
 Art. 3 Ziff. 5
 Streichen «der Eisenbahnen und der andern öffentlichen Verkehrsanstalten,»
 Art. 18
 ...
 Art. 191b
 ...
-6. Bundesgesetz vom 1. Juli 1966 33 über den Natur- und Heimatschutz
+6. Bundesgesetz vom 1. Juli 196648 über den Natur- und Heimatschutz
 Art. 11 erster Satz
 ...
 Art. 22 Abs. 3
 ...
-7. Militärorganisation34
+7. Militärorganisation49
 Aufgehoben
-
-32
-33
-34
-
-SR 321.0. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 451. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-[BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1961 231,
-1968 73 Ziff. I, III, 1970 43, 1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882,
-1991 1412, 1992 288 Anhang Ziff. 20 2392 Ziff. I 2, 1994 1622 Art. 22 Abs. 2; SR
-173.51 Anhang Ziff. 5, 415.0 Art. 15 Ziff. 3, 616.1 Anhang Ziff. 10, 661 Art. 48 Abs. 2
-Bst. d, 833.1 Anhang Ziff. 2, 921.0 Art. 55 Ziff. 3]
-
-45
-
-510.10
-
-Organisation und Verwaltung
-
-8. Bundesbeschluss vom 30. März 1949 35 über die Verwaltung der Armee
+8. Bundesbeschluss vom 30. März 194950 über die Verwaltung der Armee
 Art. 3 Abs. 1
 ...
 Art. 3 Abs. 2, 4 Abs. 2 und 9 Abs. 4
 Ersetzen «Kriegskommissäre» durch «...»
 Art. 11 Abs. 3
 ...
+
+48
+49
+
+50
+
+48
+
+SR 451. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
+Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
+1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10
+1412, 1992 288 Anhang Ziff. 20 2521 Art. 55 Ziff. 3 2392 Ziff. I 2, 1993 901 Anhang
+Ziff. 5 3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2]
+SR 510.30. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+Militärgesetz
+
+510.10
+
 Art. 16
 Aufgehoben
 Art. 17 Abs. 1
@@ -3024,17 +3276,6 @@ Art. 25
 ...
 Gliederungstitel vor Art. 26 und 27 sowie Art. 26 und 27
 Aufgehoben
-
-35
-
-46
-
-SR 510.30. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Militärgesetz
-
-510.10
-
 Art. 28 Abs. 3
 ...
 Art. 33 Abs. 1 und 2
@@ -3045,6 +3286,12 @@ Art. 37 Abs. 2
 ...
 Art. 38 Abs. 1–3
 ...
+49
+
+510.10
+
+Organisation und Verwaltung
+
 Art. 40 Abs. 4
 Ersetzen «Artikel 31 der Militärorganisation» durch «... ».
 Art. 44
@@ -3061,71 +3308,65 @@ Art. 108 Abs. 2
 ...
 Art. 109 Abs. 1
 Ersetzen «aktiven Dienst» durch «... ».
-
-47
-
-510.10
-
-Organisation und Verwaltung
-
 Art. 125 Abs. 1
 Ersetzen «die Militärorganisation» durch «... ».
-9. Beschluss der Bundesversammlung vom 12. Juni 194636 betreffend
+9. Beschluss der Bundesversammlung vom 12. Juni 194651 betreffend
 Festsetzung der an die Kantone für den Unterhalt und die Instandstellung der
 Bekleidung und persönlichen Ausrüstung zu leistenden Entschädigung
 Aufgehoben
-10. Beschluss der Bundesversammlung vom 28. Juni 194637 über die
-Ausrüstung des Heeres mit Schuhwerk
-Aufgehoben
-11. Bundesgesetz vom 24. Juni 190438 betreffend die Überwachung
-der Einführung und der Verwendung von Brieftauben
-Aufgehoben
-12. Bundesbeschluss vom 8. Dezember 196139 über den Militärdienst
-der Auslandschweizer und der Doppelbürger
-Aufgehoben
-13. Bundesgesetz vom 4. Oktober 198540 über den Transport
-im öffentlichen Verkehr
-Art. 8a
-...
-14. Bundesgesetz vom 19. Juni 199241 über die Militärversicherung
-Art. 1 Abs. 1 Bst. e
-...
-36
-37
-38
-39
-40
-41
 
-48
+51
+
+50
 
 [BS 5 291]
-[BS 5 299]
-[BS 5 377; AS 1949 43]
-[AS 1961 1151, 1986 696, 1990 1882 Anhang Ziff. 6]
-SR 742.40. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 833.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Militärgesetz
 
 510.10
 
-15. Obligationenrecht42
-Art. 336 Abs. 1 Bst. e43
+10. Beschluss der Bundesversammlung vom 28. Juni 194652 über die
+Ausrüstung des Heeres mit Schuhwerk
+Aufgehoben
+11. Bundesgesetz vom 24. Juni 190453 betreffend die Überwachung
+der Einführung und der Verwendung von Brieftauben
+Aufgehoben
+12. Bundesbeschluss vom 8. Dezember 196154 über den Militärdienst
+der Auslandschweizer und der Doppelbürger
+Aufgehoben
+13. Bundesgesetz vom 4. Oktober 198555 über den Transport
+im öffentlichen Verkehr
+Art. 8a
+...
+14. Bundesgesetz vom 19. Juni 199256 über die Militärversicherung
+Art. 1 Abs. 1 Bst. e
+...
+15. Obligationenrecht57
+Art. 336 Abs. 1 Bst. e58
 ...
 Art. 336c Abs. 1 Bst. a
 ...
+52
+53
+54
+55
+56
+57
+58
 
-42
-43
-
+[BS 5 299]
+[BS 5 377; AS 1949 43]
+[AS 1961 1151, 1986 696, 1990 1882 Anhang Ziff. 6]
+SR 742.40. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 833.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-Ergänzt von der Redaktionskommission der BVers (Art. 33 GVG - SR 171.11). Anpassung an die Änderung von Art. 336c Abs. 1 Bst. a OR (SR 220).
+Ergänzt von der Redaktionskommission der BVers (Art. 33 GVG - SR 171.11).
+Anpassung an die Änderung von Art. 336c Abs. 1 Bst. a OR (SR 220).
 
-49
+51
 
 510.10
 
-50
+52
 
 Organisation und Verwaltung
