@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/522"
 title: "Ordonnance du 9 novembre 2001 sur les émoluments de l'Institut suisse des produits thérapeutiques (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)"
 short: "OEPT"
 lang: "fr"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20021101-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/522/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-522-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits thérapeutiques
 812.214.5
 
 (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)
-du 9 novembre 2001 (Etat le 22 octobre 2002)
+du 9 novembre 2001 (Etat le 16 mars 2004)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 72, let. f, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -25,7 +25,6 @@ vu l’art. 72, let. f, de la loi du 15 décembre 2000 sur les produits thérape
 vu l’art. 69 de l’ordonnance du 29 mai 1996 sur les stupéfiants2,
 vu l’art. 30 de l’ordonnance du 29 mai 1996 sur les précurseurs3,
 arrête:
-
 Art. 1
 
 Objet
@@ -127,6 +126,7 @@ frais afférents aux travaux que l’institut confie à des tiers, à quoi s’a
 supplément pour frais administratifs de 100 francs au plus.
 
 2 En cas de surcroît de travail résultant de la remise de documents incomplets par
+
 l’assujetti, les émoluments peuvent être augmentés selon le tarif horaire prévu pour
 les émoluments administratifs (ch. VII).
 3 En cas de retrait d’une demande, l’assujetti acquittera un émolument administratif
@@ -182,10 +182,11 @@ le prix départ usine d’un médicament appliqué par le titulaire de l’autor
 
 preuve de l’exactitude de sa déclaration.
 3 L’émolument de vente est fixé sur la base de la déclaration produite par le titulaire
-de l’autorisation.
-4 Si, en dépit de tout rappel, le titulaire de l’autorisation omet de remettre la décla-
 
-ration et la preuve de l’exactitude de sa déclaration ou remet des documents incomplets, l’émolument de vente sera fixé sur la base d’une estimation.
+de l’autorisation.
+4 Si, en dépit de tout rappel, le titulaire de l’autorisation omet de remettre la déclara-
+
+tion et la preuve de l’exactitude de sa déclaration ou remet des documents incomplets, l’émolument de vente sera fixé sur la base d’une estimation.
 Art. 7
 
 Emolument pour mesures administratives particulières
@@ -215,8 +216,8 @@ Avance
 trouve à l’étranger ou en cas d’arriérés, une avance appropriée peut être exigée de
 l’assujetti pour les autorisations, contrôles ou prestations de services.
 2 Des acomptes peuvent être demandés à titre d’avance sur l’émolument de vente.
-Ceux-ci ne peuvent dépasser deux tiers de l’émolument estimé pour l’année civile.
 
+Ceux-ci ne peuvent dépasser deux tiers de l’émolument estimé pour l’année civile.
 Art. 9
 
 Décision d’émolument
@@ -225,8 +226,8 @@ Décision d’émolument
 2 L’émolument sur la vente est fixé par décision au début de chaque année civile
 pour l’année précédente.
 3 A l’étranger, les émoluments sont payables dans la monnaie locale. Le cours de
-change est fixé selon les instructions de l’Administration fédérale des finances.
 
+change est fixé selon les instructions de l’Administration fédérale des finances.
 Art. 10
 
 Exigibilité
@@ -246,7 +247,6 @@ si la décision est attaquée, dès l’entrée en force de la décision sur rec
 3
 
 812.214.5
-
 Art. 11
 
 Substances thérapeutiques
@@ -257,9 +257,10 @@ Prescription
 
 créance se prescrit par cinq ans à compter de la date d’exigibilité de
 l’émolument.
-2 La prescription est interrompue par tout acte administratif faisant valoir la créance
-auprès de l’assujetti.
 
+2 La prescription est interrompue par tout acte administratif faisant valoir la créance
+
+auprès de l’assujetti.
 Art. 12
 
 Entrée en vigueur
@@ -271,7 +272,6 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 Emoluments des produits thérapeutiques
 
 812.214.5
-
 Annexe4
 (art. 4 à 7)
 
@@ -313,14 +313,10 @@ en procédure rapide
 
 35 000.–
 
-c.
-
 un médicament de la médecine complémentaire, contenant
 un nouveau principe actif
 
 6 000.–
-
-d.
 
 un médicament de la médecine complémentaire, contenant
 des principes actifs connus
@@ -346,24 +342,28 @@ reconnu par l’institut
 
 3 000.–
 
+c.
+d.
+
 3 Examen d’une demande de procédure rapide d’autorisation pour un
+
+médicament
 
 5 000.–
 
-médicament
 4 Contrôle des charges et des conditions Monitored Release pour un
 
 médicament
 a.
+b.
 
 contenant un nouveau principe actif ou des principes actifs
 connus
 
-b.
+5 000.–
 
 de la médecine complémentaire
 
-5 000.–
 2 500.–
 
 5 Examen d’une demande
@@ -382,8 +382,8 @@ de modification d’un médicament soumise à approbation
 
 2 000.–
 
-Mise à jour selon le ch. I de l’O de l’institut du 12 sept. 2002, en vigueur depuis
-le 1er nov. 2002 (RO 2002 3321).
+Mise à jour selon le ch. I des O de l’institut du 12 sept. 2002 (RO 2002 3321) et du
+12 fév. 2004, en vigueur depuis le 1er juillet 2004 (RO 2004 1367).
 
 5
 
@@ -398,7 +398,9 @@ c.
 de modification d’un médicament soumise à approbation,
 dans le cadre d’une demande groupée
 – pour le premier médicament
-– pour tout médicament suivant
+–
+
+pour tout médicament suivant
 
 2 000.–
 250.–
@@ -416,26 +418,30 @@ de modification d’un médicament soumise à approbation,
 sans expertise scientifique, dans le cadre d’une demande
 groupée
 – pour le premier médicament
-– pour tout médicament suivant
 
 1 000.–
-250.–
 
+–
 f.
+g.
+
+pour tout médicament suivant
+
+250.–
 
 de modification d’un médicament de la médecine complémentaire, soumise à approbation
 
 1 000.–
 
-g.
-
 de modification d’un médicament de la médecine complémentaire, soumise à approbation, dans le cadre d’une demande
 groupée
 – pour le premier médicament
-– pour tout médicament suivant
 
 1 000.–
-250.–
+
+–
+
+pour tout médicament suivant
 
 h.
 
@@ -448,6 +454,7 @@ de modification soumise à approbation des données et textes
 figurant sur l’emballage primaire et sur le matériel d’emballage
 d’un médicament (à l’exception de la notice d’emballage)
 
+250.–
 2 000.–
 
 250.–
@@ -507,6 +514,7 @@ Emoluments des produits thérapeutiques
 812.214.5
 
 Francs
+
 8 Examen d’une demande de transfert dans une autre catégorie de
 
 remise pour
@@ -514,11 +522,12 @@ a.
 
 un médicament
 
+6 000.–
+
 b.
 
 un médicament de la médecine complémentaire
 
-6 000.–
 2 000.–
 
 9 Examen d’une demande de prolongation
@@ -544,10 +553,11 @@ du sang ou un produit sanguin labile
 
 10 Annonce de médicaments homéopathiques ou anthroposophiques
 
-200.–
-
 consacrés par l’usage sans mention du champ d’application ni
 posologie
+
+200.–
+
 11 Réception
 
 a.
@@ -608,11 +618,13 @@ d’exportation
 III. Emoluments pour dispositifs médicaux
 Francs
 1 Désignation d’un organe d’évaluation de la conformité pour les
+
 dispositifs médicaux
 
 5 000.–
 
 2 Modification de la désignation d’un organe d’évaluation de la
+
 conformité pour les dispositifs médicaux
 
 1 000.–
@@ -623,10 +635,12 @@ conformité pour les dispositifs médicaux
 
 4 Examen d’une demande d’autorisation exceptionnelle pour la mise
 
+sur le marché d’un dispositif médical non conforme
+
 1 000.–
 
-sur le marché d’un dispositif médical non conforme
 5 Etablissement d’un certificat d’importation ou d’exportation d’un
+
 dispositif médical
 
 100.–
@@ -694,31 +708,41 @@ b.
 de modification d’un médicament soumise à approbation,
 dans le cadre d’une demande groupée
 – pour le premier médicament
-– pour tout médicament suivant
 
 1 000.–
+
+–
+
+pour tout médicament suivant
+
 250.–
+
+c.
 
 de modification d’un médicament soumise à approbation ,
 sans expertise scientifique
 
-500.–
-
-c.
 d.
 
 de modification d’un médicament soumise à approbation ,
 sans expertise scientifique, dans le cadre d’une demande
 groupée
 – pour le premier médicament
-– pour tout médicament suivant
+
+500.–
+
+–
+
+250.–
+
+pour tout médicament suivant
+
+500.–
 
 e.
 
 de prolongation de l’autorisation d’un médicament
 
-500.–
-250.–
 250.–
 
 f.
@@ -771,13 +795,6 @@ Substances thérapeutiques
 V. Emoluments de vente
 Echelon
 
-Prix départ usine du médicament
-en francs
-
-Emolument
-par emballage vendu
-en francs
-
 1
 2
 3
@@ -791,6 +808,17 @@ en francs
 11
 12
 13
+14
+15
+
+10
+
+Prix départ usine du médicament
+en francs
+
+Emolument par
+emballage
+vendu en francs
 
 0– 1.99
 2– 4.99
@@ -800,27 +828,29 @@ en francs
 22– 27.99
 28– 41.99
 42– 55.99
-65– 90.99
+56– 90.99
 91–121.99
 122–194.99
 195–364.99
-dès 365
+365–499.99
+500–999.99
+dès 1000
 
-–.01
-–.03
-–.06
-–.1
+–.014
+–.042
+–.084
 –.14
-–.18
-–.25
+–.196
+–.252
 –.35
-–.4
-–.5
+–.49
+–.56
 –.7
-1.0
-1.5
-
-10
+–.98
+1.4
+2.1
+3.1
+5.–
 
 Emoluments des produits thérapeutiques
 
@@ -862,8 +892,6 @@ la Suisse
 
 500.–
 
-f.
-
 le prélèvement de sang destiné aux transfusions ou à
 la fabrication de médicaments au sens de l’art. 34 LPT
 
@@ -872,6 +900,8 @@ la fabrication de médicaments au sens de l’art. 34 LPT
 g.
 
 la fabrication et la préparation de stupéfiants
+
+500.–
 
 h.
 
@@ -884,15 +914,15 @@ i.
 
 le commerce et la distribution en gros de stupéfiants
 
-200.–
+500.–
 
 j.
 
 le commerce de précurseurs
 
-500.–
+200.–
 
-500.–
+f.
 
 2 Examen d’une demande de modification de l’autorisation pour
 
@@ -927,8 +957,6 @@ la Suisse
 
 200.–
 
-f.
-
 le prélèvement de sang destiné aux transfusions ou à
 la fabrication de médicaments au sens de l’art. 34 LPT
 
@@ -937,6 +965,8 @@ la fabrication de médicaments au sens de l’art. 34 LPT
 g.
 
 la fabrication et la préparation de stupéfiants
+
+200.–
 
 h.
 
@@ -949,17 +979,17 @@ i.
 
 le commerce et la distribution en gros de stupéfiants
 
-100.–
+200.–
 
 j.
 
 le commerce de précurseurs
 
+100.–
+
+f.
+
 3 Inspection, par demi-journée et par inspecteur
-
-200.–
-
-200.–
 
 800.–
 
