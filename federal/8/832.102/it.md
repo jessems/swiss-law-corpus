@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal)"
 short: "OAMal"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20040901-it-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20041001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -4410,9 +4410,21 @@ massimi applicabili alle riduzioni dei premi per le assicurazioni con franchigie
 opzionali e sulle modalità di cambiamento di franchigia al più tardi con la notifica
 del nuovo premio per il 2004 ai sensi dell’articolo 7 capoverso 2 della legge.
 
+Disposizioni finali della modifica del 26 maggio 2004255
+1 Gli assicuratori devono informare per scritto ogni assicurato entro il 31 ottobre
+
+2004 al più tardi sulle nuove franchigie opzionali e sulle riduzioni dei premi accordate in relazione ad esse.
+2 Per gli assicurati che hanno scelto una franchigia opzionale, a partire dal 1° gen-
+
+naio 2005 si applica la franchigia opzionale offerta dal loro assicuratore che corrisponde alla loro franchigia attuale o che vi si avvicina maggiormente. Se la franchigia appena superiore o appena inferiore differiscono dello stesso ammontare dalla
+loro franchigia attuale, si applica la franchigia superiore. Gli assicurati con franchigia opzionale possono tuttavia scegliere un’altra franchigia o passare all’assicurazione ordinaria se lo comunicano per scritto all’assicuratore al più tardi entro il
+30 novembre 2004.
+
 254
+255
 
 RU 2003 3249
+RU 2004 3437
 
 65
 
@@ -4425,7 +4437,6 @@ Allegato
 Abrogazione e modifica di ordinanze
 1. Sono abrogate:
 
-255
 256
 257
 258
@@ -4434,56 +4445,57 @@ Abrogazione e modifica di ordinanze
 261
 262
 263
+264
 
 66
 
 a.
 
-l’ordinanza I del 22 dicembre 1964255 sull’assicurazione contro le malattie
+l’ordinanza I del 22 dicembre 1964256 sull’assicurazione contro le malattie
 concernente la contabilità e il controllo delle casse malati e delle federazioni
 di riassicurazione riconosciute dalla Confederazione, come pure il calcolo
 dei sussidi federali;
 
 b.
 
-l’ordinanza II del 22 dicembre 1964256 sull’assicurazione contro le malattie
+l’ordinanza II del 22 dicembre 1964257 sull’assicurazione contro le malattie
 concernente l’assicurazione collettiva esercitata dalle casse malati riconosciute dalla Confederazione;
 
 c.
 
-l’ordinanza III del 15 gennaio 1965257 sull’assicurazione contro le malattie
+l’ordinanza III del 15 gennaio 1965258 sull’assicurazione contro le malattie
 concernente le prestazioni delle casse malati e delle federazioni di riassicurazione riconosciute dalla Confederazione;
 
 d.
 
-l’ordinanza IV del 15 gennaio 1965258 sull’assicurazione contro le malattie
+l’ordinanza IV del 15 gennaio 1965259 sull’assicurazione contro le malattie
 concernente il riconoscimento, per la medesima, dei certificati cantonali
 d’idoneità rilasciati ai chiropratici;
 
 e.
 
-l’ordinanza V del 2 febbraio 1965259 sull’assicurazione contro le malattie
+l’ordinanza V del 2 febbraio 1965260 sull’assicurazione contro le malattie
 concernente il riconoscimento delle casse malati e delle federazioni di riassicurazione come pure la loro sicurezza finanziaria;
 
 f.
 
-l’ordinanza VI dell’11 marzo 1966260 sull’assicurazione contro le malattie
+l’ordinanza VI dell’11 marzo 1966261 sull’assicurazione contro le malattie
 concernente l’autorizzazione data al personale sanitario ausiliario di esercitare a carico dell’assicurazione contro le malattie;
 
 g.
 
-l’ordinanza VII del 29 marzo 1966261 sull’assicurazione contro le malattie
+l’ordinanza VII del 29 marzo 1966262 sull’assicurazione contro le malattie
 concernente l’autorizzazione data ai laboratori di eseguire analisi a carico
 dell’assicurazione contro le malattie;
 
 h.
 
-l’ordinanza VIII del 30 ottobre 1968262 sull’assicurazione contro le malattie
+l’ordinanza VIII del 30 ottobre 1968263 sull’assicurazione contro le malattie
 concernente la scelta dei medicamenti e delle analisi;
 
 i.
 
-l’ordinanza del 22 novembre 1989263 concernente l’esercizio di altri generi
+l’ordinanza del 22 novembre 1989264 concernente l’esercizio di altri generi
 d’assicurazione da parte delle casse malati riconosciute.
 
 [RU 1964 1329, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 art. 18]
@@ -4502,7 +4514,7 @@ Ordinanza
 
 832.102
 
-2. L’ordinanza del 17 gennaio 1961264 sull’assicurazione per l’invalidità
+2. L’ordinanza del 17 gennaio 1961265 sull’assicurazione per l’invalidità
 è modificata come segue:
 Art. 76 cpv. 1 lett. h
 ...
@@ -4513,13 +4525,13 @@ Art. 88quater
 Art. 88quinquies
 ...
 
-3. L’ordinanza del 15 gennaio 1971265 sulle prestazioni complementari
+3. L’ordinanza del 15 gennaio 1971266 sulle prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità è modificata
 come segue:
 Art. 19
 ...
 
-4. L’ordinanza del 20 dicembre 1982266 sull’assicurazione contro
+4. L’ordinanza del 20 dicembre 1982267 sull’assicurazione contro
 gli infortuni è modificata come segue:
 Art. 18 cpv. 1
 ...
@@ -4528,9 +4540,9 @@ Art. 69
 Art. 71 cpv. 2
 ...
 
-264
 265
 266
+267
 
 RS 831.201. Le modificazioni citate qui appresso, sono inserite nell’O menzionata.
 RS 831.301. Le modificazioni citate qui appresso, sono inserite nell’O menzionata.
@@ -4551,26 +4563,26 @@ Art. 129
 Art. 142
 Abrogato
 
-5. L’ordinanza del 10 novembre 1993267 sull’assicurazione militare è
+5. L’ordinanza del 10 novembre 1993268 sull’assicurazione militare è
 modificata come segue:
 Art. 12
 ...
 Art. 14 cpv. 2
 ...
 
-6. L’ordinanza dell’8 settembre 1993268 sull’assicurazione contro
+6. L’ordinanza dell’8 settembre 1993269 sull’assicurazione contro
 i danni è modificata come segue:
 Art. 26 cpv. 2 lett. a
 ...
 
-7. L’ordinanza dell’11 settembre 1931269 sulla sorveglianza degli istituti
+7. L’ordinanza dell’11 settembre 1931270 sulla sorveglianza degli istituti
 d’assicurazione privati è modificata come segue:
 Art. 53 cpv. 3
 ...
 
-267
 268
 269
+270
 
 68
 
@@ -4585,24 +4597,24 @@ Ordinanza
 Art. 54 cpv. 2
 ...
 
-8. Il regolamento dei funzionari 1 del 10 novembre 1959270
+8. Il regolamento dei funzionari 1 del 10 novembre 1959271
 è modificato come segue:
 Art. 63
 Abrogato
 
-9. Il regolamento dei funzionari 2 del 15 marzo 1993271
+9. Il regolamento dei funzionari 2 del 15 marzo 1993272
 è modificato come segue:
 Art. 78
 Abrogato
 
-10. Il regolamento degli impiegati del 10 novembre 1959272
+10. Il regolamento degli impiegati del 10 novembre 1959273
 è modificato come segue:
 Titolo precedente l’articolo 72
 ...
 Art. 72 cpv. 6
 Abrogato
 
-270
+271
 
 [RU 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320, 1974
 1, 1976 2699, 1977 1413 n. I et II 2155, 1979 1287, 1982 938, 1984 394 1285, 1986 193
@@ -4610,9 +4622,9 @@ Abrogato
 1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364,
 1995 3 3867 all. n. 8 5067, 1997 230 299, 1998 726, 2000 419 all. n. 1 2953.
 RU 2001 2197 all. n. I 2].
-271 [RU 1993 1098, 1994 273, 1995 5 3867 all. n. 9 5079, 1997 232 301, 1998 728, 1999 2,
+272 [RU 1993 1098, 1994 273, 1995 5 3867 all. n. 9 5079, 1997 232 301, 1998 728, 1999 2,
 2000 947 2954, 2001 917 art. 3 cpv. 2. RU 2001 3292 art. 3]
-272 [RU 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157,
+273 [RU 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157,
 1974 7, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743,
 1986 197 2097, 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148
 1397 1642, 1992 6, 1993 820 all. n. 2 1565 art. 13 cpv. 3 2819 2936,
