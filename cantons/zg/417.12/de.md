@@ -1,0 +1,53 @@
+---
+jurisdiction: "ZG"
+number: "417.12"
+title: "Regierungsratsbeschluss betreffend Kantonsbeiträge an die Durchführung des freiwilligen Schulsports"
+lang: "de"
+version: "2003-12-02"
+source: "https://www.lexfind.ch/tolv/103569/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19955"
+format: "pdf"
+---
+
+417.12
+
+Regierungsratsbeschluss
+betreffend Kantonsbeiträge an die Durchführung
+des freiwilligen Schulsports
+vom 2. Dezember 20031)
+Der Regierungsrat des Kantons Zug,
+gestützt auf § 4 des Sportgesetzes vom 29. August 20022),
+beschliesst:
+1. Die Direktion für Bildung und Kultur wird berechtigt, im Rahmen des
+Budgets (Kto. 1780.362 00.00) zum Aufbau und zur Förderung des freiwilligen Schulsports folgende Pauschalbeiträge zu gewähren:
+– Fr. 25.– pro Kursteilnehmerin bzw. -teilnehmer;
+– Fr. 250.– pro durchgeführten Kurs.
+Als freiwilliger Schulsport gelten Sportaktivitäten, die ausserhalb des
+obligatorischen Turn- und Sportunterrichts der Schulen stattfinden.
+2. Beitragsberechtigt sind Kurse, die:
+– unter der qualifizierten Leitung von J+S-Leiterinnen und -Leitern oder
+Lehrpersonen stehen, die für den betreffenden Sportkurs ausgebildet
+sind;
+– mindestens eine Gruppengrösse von sechs Schülerinnen und Schülern
+aufweisen;
+– in der gleichen Zusammensetzung (Gruppe) regelmässig oder blockweise durchgeführt werden;
+– mindestens 15 Trainingseinheiten zu mindestens 45 Minuten umfassen.
+Nicht beitragsberechtigt sind Angebote im Rahmen der Schulsportwoche.
+
+1)
+2)
+
+GS 27, 881
+BGS 417.1
+
+1
+2. A. – 1. 1. 2007 – 0
+
+417.12
+3. Das Amt für Sport orientiert die Einwohnergemeinden über die kantonale
+Unterstützung des freiwilligen Schulsports, kontrolliert die Qualität der
+durchgeführten Kurse und erstattet der Sportkommission jährlich Bericht.
+4. Das Amt für Sport führt gemäss Beschluss der Sportkommission kantonale Schulsportanlässe durch und fördert die Teilnahme von Zuger Schülerinnen und Schülern an ausserkantonalen Schulsportanlässen.
+5. Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzessammlung aufgenommen.
+
+2
