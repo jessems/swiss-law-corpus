@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20020601-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ ainsi qu’entre les Etats membres de l’Association européenne
 de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 16 juillet 2002)
+du 22 mai 2002 (Etat le 17 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 1, 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 1931 sur le séjour
@@ -80,8 +80,7 @@ l’AELE, l’autorisation de séjourner en Suisse.
 3 Elle s’applique aux personnes qui, indépendamment de leur nationalité, sont déta-
 
 chées par des sociétés constituées conformément à la législation de l’un des Etats
-membres de la Communauté européenne (CE) ou de l’Association européenne de
-libre-échange (AELE) et ayant leur siège statutaire, leur administration centrale ou
+membres de la Communauté européenne (CE) ou de l’Association européenne de libre-échange (AELE) et ayant leur siège statutaire, leur administration centrale ou
 leur établissement principal sur le territoire de la CE ou de l’AELE en vue de fournir
 une prestation de services en Suisse et qui ont été intégrées auparavant dans le marché régulier du travail de l’un des Etats membres de la CE ou de l’AELE.
 Art. 3
@@ -305,8 +304,7 @@ sur la libre circulation des personnes ainsi qu’art. 5 de l’annexe K de la C
 l’AELE et art. 16 et 20 de l’appendice 1 de l’annexe K de la Convention instituant l’AELE)
 
 En l’absence d’accord sur les services, les ressortissants de la CE/AELE et les prestataires de services reçoivent une autorisation de séjour de courte durée CE/AELE
-pour la durée de la prestation de services, mais au plus de 90 jours ouvrables par
-année civile.
+pour la durée de la prestation de services, mais au plus de 90 jours ouvrables par année civile.
 Art. 15
 
 Prestations de services de plus de 90 jours ouvrables
@@ -327,7 +325,7 @@ RS 823.21
 
 Droit de cité. Etablissement. Séjour
 
-2 L’admission est régie par les dispositions de la LSEE, du RSEE15 et de l'OLE16 à
+2 L’admission est régie par les dispositions de la LSEE, du RSEE15 et de l’OLE16 à
 l’exception de l’art. 12 OLE. Une imputation sur les nombres maximums fixés à
 l’art. 10 de l’accord sur la libre circulation des personnes ou à l’art. 10 de l’annexe
 K de la Convention instituant l’AELE doit être effectuée.
@@ -498,7 +496,7 @@ Art. 28
 
 Contrôle des autorisations
 
-Le contrôle par l'OFE des autorisations octroyées à des ressortissants de la CE et de
+Le contrôle par l’OFE des autorisations octroyées à des ressortissants de la CE et de
 l’AELE est régi, par analogie, par l’art. 18 LSEE et par l’art. 47 OLE19.
 
 19
@@ -530,76 +528,7 @@ c.
 
 contrôler les autorisations conformément à l’art. 28.
 
-Art. 30
-
-Taxes
-(art. 2, al. 3, de l’annexe I de l’accord sur la libre circulation des personnes et
-art. 2 et 7 de l’accord sur la libre circulation des personnes ainsi qu’art. 2, al. 3,
-de l’appendice 1 de l’annexe K de la Convention instituant l’AELE et art. 2 et 7 de l’annexe K
-de la Convention instituant l’AELE)
-
-1 La taxe due par les ressortissants de la CE et de l’AELE pour chacune des déci-
-
-sions et des prestations suivantes s’élève à 35 francs:
-a.
-
-assurance d’une autorisation de séjour de courte durée ou de séjour
-CE/AELE;
-
-b.
-
-établissement, prolongation et modification d’une autorisation de séjour de
-courte durée, de séjour ou frontalière CE/AELE;
-
-c.
-
-octroi d’une autorisation d’établissement CE/AELE et prolongation du délai
-de contrôle de l’autorisation d’établissement CE/AELE;
-
-d.
-
-prolongation du délai pendant lequel l’autorisation d’établissement d’un
-étranger séjournant hors de Suisse reste valable (art. 9, al. 3, let. c, LSEE);
-
-e.
-
-décisions rendues par l’OFE conformément à l’art. 29;
-
-f.
-
-remplacement d’une autorisation en cas de perte.
-
-2 Pour les enfants âgés de moins de 15 ans, la taxe s’élève à 25 francs pour chacune
-
-des décisions et des prestations visées à l’al. 1.
-3 Pour les prestations de services suivantes, la taxe s’élève à 20 francs:
-
-a.
-
-changement de canton, de commune ou d’adresse au sein de la même commune pour les titulaires d’une autorisation de courte durée, de séjour ou
-d’établissement CE/AELE;
-
-b.
-
-changement d’employeur, de lieu de travail ou d’adresse à l’étranger pour
-les titulaires d’une autorisation frontalière CE/AELE.
-
-4 Sur présentation de l’assurance de l’autorisation de séjour (art. 8), les autorités
-compétentes délivrent gratuitement aux ressortissants de la CE et de l’AELE
-l’autorisation de séjour de courte durée ou de séjour CE/AELE.
-5 Est incluse dans les taxes visées aux al. 1 à 3 une taxe de 5 francs pour le traite-
-
-ment des données par le Registre central des étrangers.
-
-9
-
-142.203
-
-Droit de cité. Etablissement. Séjour
-
-6 Les art. 1, 2, 3, al. 3 et 4, 4 à 11, 12, al. 2, 3 et 5, 13, al. 1, let. b et e, et al. 4 ainsi
-que les art. 14 à 16 de l’ordonnance du 20 mai 1987 sur le tarif des taxes LSEE20
-sont applicables par analogie.
+Art. 3020
 
 Section 11
 
@@ -626,32 +555,30 @@ Exécution
 Art. 33
 L’OFE surveille l’exécution de la présente ordonnance.
 
+20
+21
+22
+23
+
+Abrogé par le ch. II de l'O du 20 nov. 2002 (RO 2002 3985)
+RS 172.021
+RS 173.110
+RS 823.21
+
+9
+
+142.203
+
 Section 14
+
+Droit de cité. Etablissement. Séjour
 
 Abrogation du droit en vigueur
 
 Art. 34
 L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes24 est abrogée.
 
-20
-21
-22
-23
-24
-
-10
-
-RS 142.241
-RS 172.021
-RS 173.110
-RS 823.21
-[RO 2002 1729]
-
-Introduction de la libre circulation des personnes
-
 Section 15
-
-142.203
 
 Modifications du droit en vigueur
 
@@ -670,32 +597,32 @@ Art. 2, al. 1, let. a
 ...
 Art. 4, al. 1, let. e
 ...
+
+24
+25
+26
+27
+
+10
+
+[RO 2002 1729]
+RS 142.261. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 142.201. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 142.215. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+Introduction de la libre circulation des personnes
+
+142.203
+
 4. Ordonnance du 31 août 1983 sur l’assurance-chômage28
 Art. 20a
 ...
 Art. 119, al. 1, let. f
 ...
 
-25
-26
-27
-28
-
-RS 142.261. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 142.201. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 142.215. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 837.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-11
-
-142.203
-
 Section 16
 Art. 36
-
-Droit de cité. Etablissement. Séjour
 
 Dispositions transitoires
 Autorisations selon le droit actuel
@@ -712,8 +639,7 @@ Art. 37
 
 Procédures
 
-Le nouveau droit s’applique aux procédures pendantes au moment de l’entrée en
-vigueur de la présente ordonnance.
+Le nouveau droit s’applique aux procédures pendantes au moment de l’entrée en vigueur de la présente ordonnance.
 Art. 38
 
 Réglementation transitoire
@@ -732,7 +658,18 @@ régissant le statut des indépendants (période de mise en place et mobilité p
 l’autorisation ainsi qu’au droit de retour figurant dans l’accord sur la libre circulation des personnes et dans la Convention instituant l’AELE ne sont applicables que
 durant les cinq premières années qui suivent l’entrée en vigueur de la présente ordonnance.
 
+28
+
+RS 837.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+11
+
+142.203
+
 Section 17
+
+Droit de cité. Etablissement. Séjour
 
 Entrée en vigueur
 
