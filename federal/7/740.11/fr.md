@@ -4,8 +4,8 @@ sr: "740.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/496"
 title: "Ordonnance du 1<sup>er</sup> novembre 2000 concernant les contingents de camions de 40 tonnes et de véhicules circulant à vide ou chargés de produits légers (Ordonnance sur les contingents relatifs aux courses de camions)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20010101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de produits légers
 740.11
 
 (Ordonnance sur les contingents relatifs aux courses de camions)
-du 1er novembre 2000 (Etat le 17 juillet 2001)
+du 1er novembre 2000 (Etat le 14 janvier 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 4 et 5 de la loi du 8 octobre 1999 sur le transfert du trafic1,
@@ -89,10 +89,10 @@ immatriculés en Suisse se monte à 300 000 autorisations pour chacune des anné
 immatriculés en Suisse et circulant à vide ou chargés de produits légers se monte à
 22 000 autorisations par an.
 
-3 La Confédération et les cantons se répartissent par moitié les autorisations définies
-
-à l’al. 1. La part fédérale sera octroyée pour des opérations de transit ou des transports d’exportation et d’importation, celle revenant aux cantons le sera pour des
-transports internes.
+3 La Confédération et les cantons se répartissent par moitié les autorisations fixées à
+l’al. 1 pour les années 2001 et 2002; pour chacune des années 2003 et 2004, la
+Confédération recevra 150 000 autorisations pour le transport international, les
+cantons 250 000 autorisations pour le transport intérieur. La part fédérale sera utilisée pour les autorisations concernant les courses internationales (transit, importations, exportations), celle des cantons sera employée pour les transports intérieurs.3
 4 L’octroi des autorisations visées à l’al. 2 est du ressort exclusif de la
 Confédération.
 
@@ -110,6 +110,7 @@ Octroi de l’autorisation
 
 fédéral des routes (office) octroie aux entreprises de transport de
 marchandises par route l’autorisation d’effectuer des courses de camions de 40 t.
+
 2 Les demandes d’autorisation doivent être adressées à l’autorité de distribution et
 lui parvenir au moins deux jours ouvrables avant le début du transport, au moyen du
 formulaire de l’office prévu à cet effet et dûment rempli.
@@ -124,12 +125,16 @@ Validité de l’autorisation
 1 L’autorisation
 
 est valable pour une opération de transit ou pour un transport
-d'exportation ou d’importation.
+d’exportation ou d’importation.
 2 Les autorisations deviennent caduques deux mois après leur délivrance.
 3 Lors d’un changement d’année, les autorisations délivrées l’année précédente
 perdent leur validité au plus tard le 10 janvier de la nouvelle année.
 
+3
+
 2
+
+Nouvelle teneur selon le ch. I de l'O du 18 déc. 2002 (RO 2003 23).
 
 Contingents relatifs aux courses de camions
 
@@ -239,22 +244,22 @@ Perception de la redevance pour les véhicules immatriculés
 
 1 La RMS est payée au comptant lors du premier passage de la frontière.
 2 Pour la part RPLP de la redevance, les art. 26 à 29 de l’ordonnance du 6 mars
-2000 relative à une redevance sur le trafic des poids lourds (ORPL)3 s’appliquent
+2000 relative à une redevance sur le trafic des poids lourds (ORPL)4 s’appliquent
 par analogie.
 
 Art. 13
 
 Perception de la redevance pour les véhicules immatriculés en Suisse
 
-1 Les art. 15 à 25 ORPL4 s’appliquent par analogie.
+1 Les art. 15 à 25 ORPL5 s’appliquent par analogie.
 2 L’autorité fédérale de distribution et les cantons établissent conformément aux
 
 prescriptions de l’office une facture pour la RMS qu’ils envoient à l’ayant droit en
 même temps que l’autorisation ou la carte journalière. Pour cette facture, l’ayant
 droit peut exiger de l’office une décision sujette à recours dans un délai de 30 jours.
 
-3
 4
+5
 
 4
 
@@ -295,7 +300,7 @@ Art. 15
 Perception de la redevance pour les véhicules immatriculés
 à l’étranger
 
-L’art. 29 ORPL5 s’applique par analogie, seul l’argent comptant étant accepté pour
+L’art. 29 ORPL6 s’applique par analogie, seul l’argent comptant étant accepté pour
 le paiement de la redevance.
 Art. 16
 
@@ -314,7 +319,7 @@ redevance.
 l’opération de transit effectuée sous le couvert d’une autorisation au sens de l’art. 6.
 A cette fin, il doit apporter la preuve que l’opération de transit a eu lieu.
 
-5
+6
 
 RS 641.811
 
@@ -340,7 +345,7 @@ n’est pas confiée à la Confédération ou que des lois fédérales spéciale
 restreignent pas la souveraineté des cantons.
 2 Les cantons édictent les dispositions d’exécution nécessaires en la matière.
 
-Art. 186
+Art. 187
 
 Exécution par la Confédération
 
@@ -357,7 +362,7 @@ Art. 19
 La présente ordonnance entre en vigueur le 1er janvier 2001 et s’applique jusqu’au
 31 décembre 2004.
 
-6
+7
 
 6
 
@@ -368,34 +373,14 @@ Nouvelle teneur selon le ch. I de l’O du 5 juin 2001, en vigueur depuis le 1er
 
 Contingents relatifs aux courses de camions
 
-Annexe 1
+Annexe 18
 (art. 8, al. 1)
 
 Répartition entre les cantons des courses de contingent de 40 t
 du trafic intérieur en fonction du parc de véhicules à moteur
 lourds
+(modification uniquement pour les années 2003/2004)
 Cantons
-1
-
-Parts
-En %
-2
-
-Année
-2001
-3
-
-Année
-2002
-4
-
-Année
-2003
-5
-
-Année
-2004
-6
 
 ZH
 BE
@@ -421,65 +406,53 @@ TI
 VD
 VS
 NE
-GE
-JU
-Confédération
 
-13.50
-11.72
-5.63
-0.52
-2.12
-0.54
-0.45
-0.67
-1.34
-3.22
-3.48
-2.09
-3.42
-1.31
-0.69
-0.25
-7.40
-3.83
-9.20
-3.72
-4.82
-7.08
-4.74
-1.77
-3.30
-1.34
-1.87
+8
 
-20 244
-17 582
-8 442
-776
-3 175
-813
-673
-1 010
-2 015
-4 829
-5 219
-3 132
-5 124
-1 961
-1 028
-375
-11 104
-5 745
-13 798
-5 579
-7 231
-10 615
-7 116
-2 651
-4 947
-2 012
-2 805
+Part en %
+
+2001
+
+2002
+
+2003
+
+2004
+
+arrondie
+
+arrondie
+
+arrondie
+
+arrondie
+
+arrondie
+
+13,50
+11,72
+5,63
+0,52
+2,12
+0,54
+0,45
+0,67
+1,34
+3,22
+3,48
+2,09
+3,42
+1,31
+0,69
+0,25
+7,40
+3,83
+9,20
+3,72
+4,82
+7,08
+4,74
+1,77
 
 20 244
 17 582
@@ -505,97 +478,165 @@ Confédération
 10 615
 7 116
 2 651
-4 947
-2 012
-2 805
 
-26 992
-23 443
-11 256
-1 034
-4 233
-1 084
-897
-1 347
-2 687
-6 439
-6 958
-4 176
-6 832
-2 615
-1 370
-500
-14 805
-7 660
-18 397
-7 439
-9 641
-14 153
-9 489
-3 534
-6 595
-2 683
-3 740
+20 244
+17 582
+8 442
+776
+3 175
+813
+673
+1 010
+2 015
+4 829
+5 219
+3 132
+5 124
+1 961
+1 028
+375
+11 104
+5 745
+13 798
+5 579
+7 231
+10 615
+7 116
+2 651
 
-26 992
-23 443
-11 256
-1 034
-4 233
-1 084
-897
-1 347
-2 687
-6 439
-6 958
-4 176
-6 832
-2 615
-1 370
-500
-14 805
-7 660
-18 397
-7 439
-9 641
-14 153
-9 489
-3 534
-6 595
-2 683
-3 740
+33 740
+29 303
+14 070
+1 293
+5 291
+1 355
+1 121
+1 683
+3 358
+8 048
+8 698
+5 220
+8 540
+3 268
+1 713
+625
+18 507
+9 575
+22 997
+9 298
+12 052
+17 692
+11 860
+4 418
 
-Total
-Confédération
+33 740
+29 303
+14 070
+1 293
+5 291
+1 355
+1 121
+1 683
+3 358
+8 048
+8 698
+5 220
+8 540
+3 268
+1 713
+625
+18 507
+9 575
+22 997
+9 298
+12 052
+17 692
+11 860
+4 418
 
-100,00
-
-150 000
-150 000
-
-150 000
-150 000
-
-200 000
-200 000
-
-200 000
-200 000
-
-300 000
-
-300 000
-
-400 000
-
-400 000
-
-Contingents CH
+Nouvelle teneur selon l'O du 18 déc. 2002 (RO 2003 23).
 
 7
 
 740.11
 
+Cantons
+
+GE
+JU
+Confédération
+(Total effectif)
+Total théorique
+CH trafic intérieur
+CH trafic international
+Total contingents CH
+
 8
 
 Trafic combiné
+
+Part en %
+
+2001
+
+2002
+
+2003
+
+2004
+
+arrondie
+
+arrondie
+
+arrondie
+
+arrondie
+
+arrondie
+
+3,30
+1,34
+1,87
+
+4 947
+2 012
+2 805
+
+4 947
+2 012
+2 805
+
+8 245
+3 353
+4 675
+
+8 245
+3 353
+4 675
+
+150 001
+150 000
+150 000
+150 000
+300 000
+
+150 001
+150 000
+150 000
+150 000
+300 000
+
+249 998
+250 000
+250 000
+150 000
+400 000
+
+249 998
+250 000
+250 000
+150 000
+400 000
+
+100,00
