@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq"
 lang: "it"
-version: "2003-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20030703/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20030703-it-pdf-a.pdf"
+version: "2004-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20040423/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20040423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ della Repubblica dell’Iraq1
 
 946.206
 
-del 7 agosto 1990 (Stato 29 luglio 2003)
+del 7 agosto 1990 (Stato 27 aprile 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
 sanzioni internazionali (Legge sugli embarghi, LEmb),3
 ordina:
-
 Art. 14
 
 Beni d’armamento
@@ -82,7 +81,7 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
 
 946.206
 
-Commercio con l’estero
+Commercio con l'estero
 
 b.
 
@@ -98,12 +97,13 @@ secondo le istruzioni delle suddette persone.
 2 Le persone fisiche o giuridiche interessate dalle misure menzionate nel capoverso 1
 lettere b e c sono elencate nell’allegato. Il Dipartimento federale dell’economia
 allestisce l’allegato in base alle direttive delle Nazioni Unite.9
-3 Il Segretariato di Stato dell’economia (Seco), d’intesa con gli uffici competenti del
+3 Il Segretariato di Stato dell’economia (Seco), d’intesa con
+
+gli uffici competenti del
 Dipartimento federale degli affari esteri e del Dipartimento delle finanze, può
 autorizzare eccezionalmente prelievi da conti bloccati e trasferimenti di valori
 patrimoniali bloccati, se servono a tutelare interessi svizzeri o a prevenire casi di
 rigore.
-
 Art. 2a10
 
 Dichiarazioni obbligatorie11
@@ -115,8 +115,8 @@ devono dichiararli senza indugio al Seco.12
 2 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
 averi bloccati.
 3 Le persone e le istituzioni in possesso di beni culturali secondo l’articolo 1a
-devono dichiararli senza indugio all’Ufficio federale della cultura.13
 
+devono dichiararli senza indugio all’Ufficio federale della cultura.13
 Art. 2b14
 
 Definizioni
@@ -138,8 +138,7 @@ averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari,
 titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi
 o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a
 compensazione, garanzie, fideiussioni o altri impegni finanziari;
-accrediti, polizze di carico, cessioni fiduciarie, documenti che attestino la
-detenzione di quote di fondi o altre risorse finanziarie e qualsiasi altro
+accrediti, polizze di carico, cessioni fiduciarie, documenti che attestino la detenzione di quote di fondi o altre risorse finanziarie e qualsiasi altro
 strumento di finanziamento delle esportazioni;
 
 b.
@@ -232,10 +231,9 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003 (RU 2003 1887).
 3
 
 946.206
-
 Art. 521
 
-Commercio con l’estero
+Commercio con l'estero
 
 Disposizioni penali
 
@@ -243,10 +241,14 @@ Disposizioni penali
 
 memente all’articolo 9 della legge sugli embarghi.22
 1bis Chiunque viola l’articolo 2a della presente ordinanza è punito conformemente
+
 all’articolo 10 della legge sugli embarghi.23
-2 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli
+2 Le
+
+infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli
 embarghi sono perseguite e giudicate dal Seco; esso può ordinare sequestri o
 confische.
+
 3 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
 Art. 5a24
@@ -255,9 +257,7 @@ Art. 7
 
 Disposizioni transitorie e entrata in vigore
 
-1 La presente ordinanza si applica a tutte le operazioni
-
-non ancora concluse con
+1 La presente ordinanza si applica a tutte le operazioni non ancora concluse con
 
 adempimento bilaterale al momento dell’entrata in vigore.
 2 Essa entra in vigore il 7 agosto 1990 alle ore 11.
@@ -278,31 +278,28 @@ Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Abrogato dal n. I 
 del 30 ott. 2002 (RU 2002 3959).
 Abrogato dal n. I dell’O del 28 mag. 2003 (RU 2003 1887).
 
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
 946.206
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
 
 Allegato26
 (art. 2 cpv. 2)
 
-Persone fisiche e giuridiche, gruppi e organizzazioni
-soggetti alle misure previste nell’articolo 2
-Abkürzungen/Abréviations/Abbreviazioni:
+Persone fisiche e giuridiche, gruppi e organizzazioni soggetti alle
+misure previste nell’articolo 2
+Abbreviazioni
 ALIAS:
 
-auch bekannt als/alias/alias
+alias
 
 DPOB:
 
-date of birth (Geburtsdatum/date de naissance/data di nascita)
+data e luogo di nascita
 
-NATIONALITY:
+NATIONALITY : nazionalità
+1483 BASIS :
 
-Nationalität/nationalité/nationalità
-
-1483 BASIS:
-
-Funktion/fonction/funzione
+funzione
 
 (1)
 NAME:
@@ -317,10 +314,9 @@ DPOB:
 
 28 April 1937, al-Awja, Near Tikrit
 
-NATIONALITY:
+‫ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Named in 1483
@@ -334,28 +330,15 @@ DPOB:
 
 1965 or 1966, Baghdad
 
-NATIONALITY:
+‫ﻗﺼﻲ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Saddam’s second son;
-Oversaw Special Republican Guard, Special
-Security Organization, and Republican Guard
+Saddam’s second son; Oversaw Special Republican Guard,
+Special Security Organization, and Republican Guard
 
 (3)
-26
-
-Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1887). Nuovo testo giusta il n. II
-dell’O del 2 lug. 2003 (RU 2003 2207).
-
-5
-
-946.206
-
-Commercio con l’estero
-
 NAME:
 
 Uday Saddam Hussein Al-Tikriti
@@ -364,14 +347,25 @@ DPOB:
 
 1964 or 1967, Baghdad
 
-NATIONALITY:
+‫ﻋﺪي ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
+NATIONALITY: Iraq
+
+26
+
+Introdotto dal n. II dell’O del 28 mag. 2003 (RU 2003 1887). Nuovo testo giusta
+il n. I dell’O del 20 apr. 2004 (RU 2004 2121).
+
+5
+
+946.206
 
 1483 BASIS:
 
-Saddam’s Eldest Son;
-Leader Of Paramilitary Organization Fedayeen Saddam
+Commercio con l'estero
+
+Saddam’s Eldest Son; Leader Of Paramilitary Organization
+Fedayeen Saddam
 
 (4)
 NAME:
@@ -388,10 +382,9 @@ DPOB:
 
 Circa 1957, al-Awja, near Tikrit
 
-NATIONALITY:
+‫ﻋﺎﺑﺪ ﺣﺎﻣﺪ ﻣﺤﻤﻮد اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Saddam’s Presidential Secretary and Key Advisor
@@ -409,14 +402,13 @@ DPOB:
 
 1943, al-Awja, Near Tikrit, Iraq
 
-NATIONALITY:
+‫ﻋﻠﻲ ﺣﺴﻦ اﻟﻤﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Presidential Advisor and Senior Member of
-Revolutionary Command Council
+Presidential Advisor and Senior Member of Revolutionary
+Command Council
 
 (6)
 NAME:
@@ -432,17 +424,14 @@ DPOB:
 
 1942, al-Dur
 
-NATIONALITY:
+‫ﻋﺰت اﺑﺮاهﻴﻢ اﻟﺪوري‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Deputy Commander-in-Chief of Iraqi Military,
-Deputy Secretary, Ba’th Party Regional Command,
-Vice Chairman, Revolutionary Command Council
-
 6
+
+Deputy Commander-in-Chief of Iraqi Military, Deputy Secretary, Ba’th Party Regional Command, Vice Chairman, Revolutionary Command Council
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -457,10 +446,9 @@ DPOB:
 
 c. 1962, al-Awja, near Tikrit
 
-NATIONALITY:
+‫هﺎﻧﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 #2 in Special Security Organization
@@ -474,16 +462,14 @@ DPOB:
 
 1941 or 1945, An Nasiriyah
 
-NATIONALITY:
+‫ﻋﺰﻳﺰ ﺻﺎﻟﺢ اﻟﻨﻮﻣﺎن‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman;
-Former Governor of Karbala and An Najaf;
-Former Minister of Agriculture and Agrarian Reform
-(1986–1987)
+Ba’th Party Regional Command Chairman; Former Governor of
+Karbala and An Najaf; Former Minister of Agriculture and
+Agrarian Reform (1986–1987)
 
 (9)
 NAME:
@@ -494,10 +480,9 @@ DPOB:
 
 1938, Babylon, Babil
 
-NATIONALITY:
+‫ﻣﺤﻤﺪ ﺣﻤﺰة زﺑﻴﺪي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Former Prime Minister
@@ -515,20 +500,19 @@ DPOB:
 
 1952 or 4 May 1955, Tikrit
 
-NATIONALITY:
+‫آﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Republican Guard Secretary; Led Special Republican
-Guards and commanded both Republican Guard Corps
+Republican Guard Secretary; Led Special Republican Guards
+and commanded both Republican Guard Corps
 
 7
 
 946.206
 
-Commercio con l’estero
+Commercio con l'estero
 
 (11)
 NAME:
@@ -543,10 +527,9 @@ DPOB:
 
 1960, Salah al-Din
 
-NATIONALITY:
+‫ﺑﺮزان ﻋﺒﺪ اﻟﻐﻔﻮر ﺳﻠﻴﻤﺎن ﻣﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Commander, Special Republican Guard
@@ -560,14 +543,13 @@ DPOB:
 
 c. 1946 or 1949 or 1960, Salah al-Din or al-Awja near Tikrit
 
-NATIONALITY:
+‫ﻣﺰاﺣﻢ ﺻﻌﺐ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Led Iraq’s Air Defense Forces;
-Deputy Director of Organization Military in Industrialization
+Led Iraq’s Air Defense Forces; Deputy Director of Organization
+Military in Industrialization
 
 (13)
 NAME:
@@ -578,10 +560,9 @@ DPOB:
 
 1950, Mosul
 
-NATIONALITY:
+‫إﺑﺮاهﻴﻢ أﺣﻤﺪ ﻋﺒﺪ اﻟﺴﺘﺎر ﻣﺤﻤﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Armed Forces Chief Of Staff
@@ -591,6 +572,8 @@ NAME:
 
 Saif-al-Din Fulayyih Hassan Taha Al-Rawi
 
+‫ﺳﻴﻒ اﻟﺪﻳﻦ ﻓﻠﻴﺢ ﺣﺴﻦ ﻃﻪ اﻟﺮاوي‬
+
 ALIAS:
 
 Ayad Futayyih Al-Rawi
@@ -599,15 +582,12 @@ DPOB:
 
 1953, Ramadi
 
-NATIONALITY:
-
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Republican Guard Chief Of Staff
-
 8
+
+Republican Guard Chief Of Staff
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -622,10 +602,9 @@ DPOB:
 
 c. 1954, Tikrit
 
-NATIONALITY:
+‫راﻓﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Director Of Directorate Of General Security
@@ -639,14 +618,13 @@ DPOB:
 
 1950, Tikrit
 
-NATIONALITY:
+‫ﻃﺎهﺮ ﺟﻠﻴﻞ ﺣﺒﻮش اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Director Of Iraqi Intelligence Services;
-Head Of Directorate Of General Security 1997–99
+Director Of Iraqi Intelligence Services; Head Of Directorate Of
+General Security 1997–1999
 
 (17)
 NAME:
@@ -661,10 +639,9 @@ DPOB:
 
 1950, Bayji, Salah al-Din Governorate
 
-NATIONALITY:
+‫ﺣﺎﻣﺪ رﺟﺎ ﺻﻼح اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Air Force Commander
@@ -678,20 +655,19 @@ DPOB:
 
 c. 1941, ar-Rashidiyah, suburb of Baghdad
 
-NATIONALITY:
+‫ﻟﻄﻴﻒ ﻧﺼﻴﻒ ﺟﺎﺳﻢ اﻟﺪﻟﻴﻤﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Ba,th Party Military Bureau Deputy Chairman;
-Labor and Social Affairs Minister (1993-96)
+Ba,th Party Military Bureau Deputy Chairman; Labor and Social
+Affairs Minister (1993–1996)
 
 9
 
 946.206
 
-Commercio con l’estero
+Commercio con l'estero
 
 (19)
 NAME:
@@ -702,14 +678,13 @@ DPOB:
 
 c. 1957 or 14 March 1942, either Mosul or Baghdad
 
-NATIONALITY:
+‫ﻋﺒﺪ اﻟﺘﻮاب ﻣﻼ ﺣﻮﻳﺶ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Deputy Prime Minister;
-Director of Organization Of Military Industrialization
+Deputy Prime Minister; Director of Organization Of Military
+Industrialization
 
 (20)
 NAME:
@@ -720,10 +695,9 @@ DPOB:
 
 c. 1938, Mosul
 
-NATIONALITY:
+‫ﻃﻪ ﻳﺎﺳﻴﻦ رﻣﻀﺎن اﻟﺠﺰراوي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Vice President since 1991
@@ -743,10 +717,9 @@ DPOB:
 
 1956, Tikrit
 
-NATIONALITY:
+‫روآﺎن رزوﻗﻲ ﻋﺒﺪ اﻟﻐﻔﺎر ﺳﻠﻴﻤﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Head Of Tribal Affairs Office in Presidential Office
@@ -760,15 +733,14 @@ DPOB:
 
 4 May 1955, al-Samnah, near Tikrit
 
-NATIONALITY:
+‫ﺟﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ ﺳﻠﻄﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Deputy Head of Tribal Affairs in Presidential Office
-
 10
+
+Deputy Head of Tribal Affairs in Presidential Office
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -783,14 +755,13 @@ DPOB:
 
 1938, Mandali District, Diyala
 
-NATIONALITY:
+‫ﻣﺰﺑﺎن ﺧﻀﺮ هﺎدي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Member, Ba’th Party Regional Command and
-Revolutionary Command Council since 1991
+Member, Ba’th Party Regional Command and Revolutionary
+Command Council since 1991
 
 (24)
 NAME:
@@ -801,10 +772,9 @@ DPOB:
 
 1924, Sulaymaniyah
 
-NATIONALITY:
+‫ﻃﻪ ﻣﺤﻲ اﻟﺪﻳﻦ ﻣﻌﺮوف‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Vice President, Revolutionary Command Council
@@ -814,6 +784,8 @@ NAME:
 
 Tariq Aziz
 
+‫ﻃﺎرق ﻋﺰﻳﺰ‬
+
 ALIAS:
 
 Tariq Mikhail Aziz
@@ -822,10 +794,7 @@ DPOB:
 
 1 July 1936, Mosul or Baghdad
 
-NATIONALITY:
-
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Deputy Prime Minister;
@@ -847,10 +816,9 @@ DPOB:
 
 1954, Tikrit
 
-NATIONALITY:
+‫وﻟﻴﺪ ﺣﺎﻣﺪ ﺗﻮﻓﻴﻖ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Governor of Basrah
@@ -859,7 +827,7 @@ Governor of Basrah
 
 946.206
 
-Commercio con l’estero
+Commercio con l'estero
 
 (27)
 NAME:
@@ -870,10 +838,9 @@ DPOB:
 
 1944, Mosul
 
-NATIONALITY:
+‫ﺳﻠﻄﺎن هﺎﺷﻢ أﺣﻤﺪ اﻟﻄﺎﺋﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Minister of Defense
@@ -887,10 +854,9 @@ DPOB:
 
 1934, Diyala
 
-NATIONALITY:
+‫ﺣﻜﻤﺖ ﻣﺰﺑﺎن إﺑﺮاهﻴﻢ اﻟﻌﺰاوي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Deputy Prime Minister and Finance Minister
@@ -904,10 +870,9 @@ DPOB:
 
 1953, Baghdad or Mosul
 
-NATIONALITY:
+‫ﻣﺤﻤﻮد ذﻳﺎب اﻷﺣﻤﺪ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Minister of Interior
@@ -921,16 +886,15 @@ DPOB:
 
 c. 1942, Rawah
 
-NATIONALITY:
+‫ﻋﻴﺎد ﻓﺘﻴﺢ ﺧﻠﻴﻔﺔ اﻟﺮاوي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Chief Of Staff, Quds Force, 2001-2003;
-Former Governor of Baghdad and Ta’mim
-
 12
+
+Chief Of Staff, Quds Force, 2001–2003; Former Governor of
+Baghdad and Ta’mim
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -945,10 +909,9 @@ DPOB:
 
 c. 1948
 
-NATIONALITY:
+‫زهﻴﺮ ﻃﺎﻟﺐ ﻋﺒﺪ اﻟﺴﺘﺎر اﻟﻨﻘﻴﺐ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Director, Military Intelligence
@@ -962,37 +925,40 @@ DPOB:
 
 5 April 1938, Baghdad
 
-NATIONALITY:
+‫ﻋﺎﻣﺮ ﺣﻤﻮدي ﺣﺴﻦ اﻟﺴﻌﺪي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Presidential Scientific Advisor;
-Senior Deputy, Organization Of Military Industrialization,
-1988–1991;
-Former President, Technical Corps For Special Projects;
+Presidential Scientific Advisor; Senior Deputy, Organization Of
+Military Industrialization, 1988–1991; Former President, Technical Corps For Special Projects.
 
 PASSPORTS:
-Issued:
-Expires:
 
 ?NO33301/862
+
+Issued:
+
 17 October 1997
+
+Expires:
+
 01 October 2005
-
-Issued:
-Expires:
-
 ?M0003264580
-Unknown
-Unknown
 
 Issued:
 Expires:
 
+Unknown
+Unknown
 ?H0100009
+
+Issued:
+
 May 2001
+
+Expires:
+
 Unknown
 
 (33)
@@ -1004,21 +970,19 @@ DPOB:
 
 1939, Baghdad
 
-NATIONALITY:
+‫ﻋﺎﻣﺮ راﺷﺪ ﻣﺤﻤﺪ اﻟﻌﺒﻴﺪي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Minister Of Oil, 1996-2003;
-Head, Organization Of Military Industrialization,
-early 1990s.
+Minister Of Oil, 1996–2003; Head, Organization Of Military
+Industrialization, early 1990s.
 
 13
 
 946.206
 
-Commercio con l’estero
+Commercio con l'estero
 
 (34)
 NAME:
@@ -1029,10 +993,9 @@ DPOB:
 
 1953 or 1958, Tikrit
 
-NATIONALITY:
+‫ﺣﺴﺎم ﻣﺤﻤﺪ أﻣﻴﻦ اﻟﻴﺎﺳﻴﻦ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Head, National Monitoring Directorate
@@ -1046,14 +1009,12 @@ DPOB:
 
 1947 or 1949, al-Anbar Governate
 
-NATIONALITY:
+‫ﻣﺤﻤﺪ ﻣﻬﺪي اﻟﺼﺎﻟﺢ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Minister Of Trade, 1987-2003;
-Chief, Presidential Office, mid-1980s
+Minister Of Trade, 1987–2003; Chief, Presidential Office, mid1980s
 
 (36)
 NAME:
@@ -1064,16 +1025,14 @@ DPOB:
 
 1947, Tikrit
 
-NATIONALITY:
+‫ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Presidential Advisor;
-Director Of General Security, early 1990s;
-Chief, Iraqi Intelligence Services, 1990–1991;
-Half-Brother of Saddam Hussein
+Presidential Advisor; Director Of General Security, early 1990s;
+Chief, Iraqi Intelligence Services, 1990- 1991; Half-Brother of
+Saddam Hussein
 
 (37)
 NAME:
@@ -1088,17 +1047,14 @@ DPOB:
 
 1952, Tikrit
 
-NATIONALITY:
+‫وﻃﺒﺎن إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Presidential Advisor;
-Minister Of Interior, Early 1990s;
-Half-Brother of Saddam Hussein
-
 14
+
+Presidential Advisor; Minister Of Interior, Early 1990s; HalfBrother of Saddam Hussein
 
 Misure economiche nei confronti della Repubblica dell'Iraq – O
 
@@ -1113,16 +1069,13 @@ DPOB:
 
 1951, Tikrit
 
-NATIONALITY:
+‫ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Presidential Advisor;
-Permanent Representative to UN (Geneva), 1989–1998;
-Head, Iraqi Intelligence Services, early 1980s;
-Half-Brother of Saddam Hussein
+Presidential Advisor; Permanent Representative to UN (Geneva),
+1989–1998; Head, Iraqi Intelligence Services, early 1980s; HalfBrother of Saddam Hussein
 
 (39)
 NAME:
@@ -1133,17 +1086,15 @@ DPOB:
 
 1953, Baghdad
 
-NATIONALITY:
+‫هﺪى ﺻﺎﻟﺢ ﻣﻬﺪي ﻋﻤﺎش‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Member, Ba’th Party Regional Command;
-Head, Biological Laboratories, Military Industrial
-Organization, mid-1990s;
-Former Head, Student and Youth Bureau, Ba’th Party;
-Former Head, Professional Bureau Of Women’s Affairs;
+Member, Ba’th Party Regional Command; Head, Biological
+Laboratories, Military Industrial Organization, mid-1990s;
+Former Head, Student and Youth Bureau, Ba’th Party; Former
+Head, Professional Bureau Of Women’s Affairs;
 
 (40)
 NAME:
@@ -1154,21 +1105,14 @@ DPOB:
 
 1947
 
-NATIONALITY:
+‫ﻋﺒﺪ اﻟﺒﺎﻗﻲ ﻋﺒﺪ اﻟﻜﺮﻳﻢ ﻋﺒﺪ اﷲ اﻟﺴﻌﺪون‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, Diyala
-Deputy Commander, Southern Region, 1998–2000;
-Former National Assembly Speaker
-
-15
-
-946.206
-
-Commercio con l’estero
+Ba’th Party Regional Command Chairman, Diyala Deputy
+Commander, Southern Region, 1998- 2000; Former National
+Assembly Speaker
 
 (41)
 NAME:
@@ -1179,14 +1123,19 @@ DPOB:
 
 1942, Suq Ash-Shuyukh District, Dhi-Qar
 
-NATIONALITY:
+‫ﻣﺤﻤﺪ زﻣﺎم ﻋﺒﺪ اﻟﺮزاق اﻟﺴﻌﺪون‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, At- Tamin;
-Minister Of Interior, 1995–2001
+Ba’th Party Regional Command Chairman, At- Tamin; Minister
+Of Interior, 1995–2001
+
+15
+
+946.206
+
+Commercio con l'estero
 
 (42)
 NAME:
@@ -1197,10 +1146,9 @@ DPOB:
 
 1937 or 1938, Baghdad
 
-NATIONALITY:
+‫ﺳﻤﻴﺮ ﻋﺒﺪ اﻟﻌﺰﻳﺰ اﻟﻨﺠﻢ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, East Baghdad;
@@ -1219,17 +1167,14 @@ DPOB:
 
 1945, Ar-Ramadi
 
-NATIONALITY:
+‫هﻤﺎم ﻋﺒﺪ اﻟﺨﺎﻟﻖ ﻋﺒﺪ اﻟﻐﻔﻮر‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Minister Of Higher Education and Research, 1992–1997,
-2001–2003;
-Minister Of Culture, 1997-2001;
-Director and Deputy Director, Iraqi Atomic Energy
-Organization, 1980s;
+Minister Of Higher Education and Research, 1992–1997, 2001–
+2003; Minister Of Culture, 1997–2001; Director and Deputy
+Director, Iraqi Atomic Energy Organization, 1980s;
 
 PASSPORT:
 
@@ -1240,37 +1185,35 @@ NAME:
 
 Yahia Abdallah Al-Ubaidi
 
-NATIONALITY:
+‫ﻳﺤﻴﻰ ﻋﺒﺪ اﷲ اﻟﻌﺒﻴﺪي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, al-Basrah
-
-16
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
 
 (45)
 NAME:
 
 Nayif Shindakh Thamir Ghalib
 
-NATIONALITY:
+‫ﻧﺎﻳﻒ ﺷﻨﺪاخ ﺛﺎﻣﺮ ﻏﺎﻟﺐ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, An-Najaf;
-Member, Iraqi National Assembly;
+Ba’th Party Regional Command Chairman, An-Najaf; Member,
+Iraqi National Assembly;
 
 NOTE:
 
 Died in 2003
+
+16
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 (46)
 NAME:
@@ -1281,10 +1224,9 @@ DPOB:
 
 1956, Baghdad
 
-NATIONALITY:
+‫ﺳﻴﻒ اﻟﺪﻳﻦ اﻟﻤﺸﻬﺪاﻧﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Al-Muthanna
@@ -1294,6 +1236,8 @@ NAME:
 
 Fadil Mahmud Gharib
 
+‫ﻓﺎﺿﻞ ﻣﺤﻤﻮد ﻏﺮﻳﺐ‬
+
 ALIAS:
 
 Gharib Muhammad Fazel al-Mashaikhi
@@ -1302,46 +1246,41 @@ DPOB:
 
 1944, Dujail
 
-NATIONALITY:
-
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, Babil;
-Chairman, General Federation of Iraqi Trade Unions
+Ba’th Party Regional Command Chairman, Babil; Chairman,
+General Federation of Iraqi Trade Unions
 
 (48)
 NAME:
 
 Muhsin Khadr Al-Khafaji
 
-NATIONALITY:
+‫ﻣﺤﺴﻦ ﺧﻀﺮ اﻟﺨﻔﺎﺟﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, al-Qadisyah
-
-17
-
-946.206
-
-Commercio con l’estero
 
 (49)
 NAME:
 
 Rashid Taan Kathim
 
-NATIONALITY:
+‫رﺷﻴﺪ ﻃﻌﺎن آﺎﻇﻢ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, al- Anbar
+
+17
+
+946.206
+
+Commercio con l'estero
 
 (50)
 NAME:
@@ -1356,10 +1295,9 @@ DPOB:
 
 1944, Kubaisi, al-Anbar
 
-NATIONALITY:
+‫ﻋﻜﻠﺔ ﻋﺒﺪ ﺻﻜﺮ اﻟﻘﺒﻴﺴﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Maysan
@@ -1373,10 +1311,9 @@ DPOB:
 
 1944, Baghdad
 
-NATIONALITY:
+‫ﻏﺎزي ﺣﻤﻮد اﻟﻌﺒﻴﺪي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Wasit
@@ -1390,34 +1327,32 @@ DPOB:
 
 1945, al-Dur
 
-NATIONALITY:
+‫ﻋﺎدل ﻋﺒﺪ اﷲ ﻣﻬﺪي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, Dhi-Qar;
-Former Ba’th Party Chairman for Diyala and al-Anbar
-
-18
-
-Misure economiche nei confronti della Repubblica dell'Iraq – O
-
-946.206
+Ba’th Party Regional Command Chairman, Dhi-Qar; Former
+Ba’th Party Chairman for Diyala and al-Anbar
 
 (53)
 NAME:
 
 Qaid Hussein Al-Awadi
 
-NATIONALITY:
+‫ﻗﺎﺋﺪ ﺣﺴﻴﻦ اﻟﻌﻮادي‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
-Ba’th Party Regional Command Chairman, Ninawa;
-Former Governor of An-Najaf, c. 1998–2002
+18
+
+Ba’th Party Regional Command Chairman, Ninawa; Former
+Governor of An-Najaf, c. 1998–2002
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
 
 (54)
 NAME:
@@ -1428,10 +1363,9 @@ ALIAS:
 
 Dr. Fnu Mnu Khamis
 
-NATIONALITY:
+‫ﺧﻤﻴﺲ ﺳﺮﺣﺎن اﻟﻤﺤﻤﺪ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Karbala
@@ -1445,19 +1379,400 @@ DPOB:
 
 1944, Tikrit
 
-NATIONALITY:
+‫ﺳﻌﺪ ﻋﺒﺪ اﻟﻤﺠﻴﺪ اﻟﻔﻴﺼﻞ اﻟﺘﻜﺮﻳﺘﻲ‬
 
-Iraq
-
+NATIONALITY: Iraq
 1483 BASIS:
 
 Ba’th Party Regional Command Chairman, Salah Ad-Din;
 Former Undersecretary for Security Affairs, Foreign Ministry
 
+(56)
+NAME:
+
+Sajida Khayrallah Tilfah
+
+DPOB:
+
+1937, Al-Awja, near Tikrit, Iraq
+
+‫ﺳﺎﺟﺪة ﺧﻴﺮ اﷲ ﻃﻠﻔﺎح‬
+
+NATIONALITY: Iraq
+1483 BASIS:
+
+Wife of Saddam Hussein (listed above). Sajida Khayrallah Tilfah
+is Saddam Hussein’s first wife and cousin who bore him five
+children (he currently has at least six children), including Qusay
+Saddam Hussein and Uday Saddam Hussein, both of whom
+occupied senior positions in the former Iraqi regime. She is
+Saddam Hussein’s only officially recognized wife (Saddam
+Hussein currently has at least two wives).
+
+(57)
+NAME:
+
+Raghad Saddam Hussein Al-Tikriti
+
+DPOB:
+
+1967, Iraq
+
+‫رﻏﺪ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
+(listed above)
+
+ADDRESS:
+
+Amman, Jordan
 19
 
 946.206
 
+Commercio con l'estero
+
+(58)
+NAME:
+
+Rana Saddam Hussein Al-Tikriti
+
+DPOB:
+
+1969, Iraq
+
+‫رﻧﺎ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
+(listed above)
+
+ADDRESS:
+
+Amman, Jordan
+
+(59)
+NAME:
+
+Hala Saddam Hussein Al-Tikriti
+
+DPOB:
+
+1972, Iraq
+
+‫ﺣﻼ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
+(listed above)
+
+(60)
+NAME:
+
+Samira Shahbandar
+
+‫ﺳﻤﻴﺮة اﻟﺸﺎهﺒﻨﺪر‬
+
+ALIAS:
+
+Chadian
+
+DPOB:
+
+1946, Baghdad, Iraq
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
 20
 
-Commercio con l’estero
+Wife of Saddam Hussein (listed above). Samira Shanbandar is
+Saddam Hussein’s second wife and mother to his third son. Her
+status as Saddam Hussein’s wife only became widely known
+after Uday Saddam Hussein publicly murdered the man he held
+responsible for Saddam Hussein’s introduction to Samira Shahbandar.
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
+
+(61)
+NAME:
+
+Ali Saddam Hussein Al-Tikriti
+
+ALIAS:
+
+Hassan
+
+DPOB:
+
+1980 or 1983, Iraq
+
+‫ﻋﻠﻲ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Son of Samira Shahbandar and Saddam Hussein (listed above)
+
+(62)
+NAME:
+
+Mohammad Barzan Ibrahim Hasan Al-Tikriti
+
+DPOB:
+
+2 November 1972
+
+‫ﻣﺤﻤﺪ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
+Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
+former presidential advisor and Iraqi Ambassador to the United
+Nations.]
+
+ADDRESS:
+
+Geneva, Switzerland
+
+(63)
+NAME:
+
+Saja Barzan Ibrahim Hasan Al-Tikriti
+
+DPOB:
+
+1 January 1978
+
+‫ﺳﺠﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
+Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
+former presidential advisor and Iraqi Ambassador to the United
+Nations.]
+
+ADDRESS:
+
+Geneva, Switzerland
+
+21
+
+946.206
+
+Commercio con l'estero
+
+(64)
+NAME:
+
+Ali Barzan Ibrahim Hasan Al-Tikriti
+
+DPOB:
+
+18 April 1981
+
+‫ﻋﻠﻲ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
+Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
+former presidential advisor and Iraqi Ambassador to the United
+Nations.]
+
+ADDRESS:
+
+Geneva, Switzerland
+
+(65)
+NAME:
+
+Noor Barzan Ibrahim Hasan Al-Tikriti
+
+DPOB:
+
+2 November 1983
+
+‫ﻧﻮر ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
+Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
+former presidential advisor and Iraqi Ambassador to the United
+Nations.]
+
+ADDRESS:
+
+Geneva, Switzerland
+
+(66)
+NAME:
+
+Khawla Barzan Ibrahim Hasan Al-Tikriti
+
+DPOB:
+
+3 December 1986
+
+‫ﺧﻮﻟﺔ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
+Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
+former presidential advisor and Iraqi Ambassador to the United
+Nations.]
+
+ADDRESS:
+
+Geneva, Switzerland
+
+22
+
+Misure economiche nei confronti della Repubblica dell'Iraq – O
+
+946.206
+
+(67)
+NAME:
+
+Thoraya Barzan Ibrahim Hasan Al-Tikriti
+
+DPOB:
+
+19 December 1980, or 19 January 1980
+
+‫ﺛﺮﻳﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Child of Barzan Ibrahim Hasan Al-Tikriti (listed above). [Barzan
+Ibrahim Hasan Al-Tikriti, half-brother to Saddam Hussein, was a
+former presidential advisor and Iraqi Ambassador to the United
+Nations.]
+
+ADDRESS:
+
+Iraq
+
+(68)
+NAME:
+
+Jawhar Majid Al-Duri
+
+DPOB:
+
+Circa 1942, Al-Dur, Iraq
+
+‫ﺟﻮهﺮ ﻣﺠﻴﺪ اﻟﺪوري‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Wife of Izzat Ibrahim Al-Duri (listed above). [Izzat Ibrahim
+Al-Duri, an immediate family member of Saddam Hussein, was
+a former Deputy Commander-in-Chief of the Iraqi armed forces,
+Deputy Secretary of the Ba’ath Party Regional Command and
+Vice Chairman of the Revolutionary Command Council.]
+
+ADDRESS:
+
+Iraq
+
+(69)
+NAME:
+
+Sundus Abd Al-Ghafur
+
+DPOB:
+
+Circa 1967, Kirkuk, Iraq
+
+‫ﺳﻨﺪس ﻋﺒﺪ اﻟﻐﻔﻮر‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Wife of Izzat Ibrahim Al-Duri (listed above). [Izzat Ibrahim
+Al-Duri, an immediate family member of Saddam Hussein, was
+a former Deputy Commander-in-Chief of the Iraqi armed forces,
+Deputy Secretary of the Ba’ath Party Regional Command and
+Vice Chairman of the Revolutionary Command Council.]
+
+ADDRESS:
+
+Iraq
+
+23
+
+946.206
+
+Commercio con l'estero
+
+(70)
+NAME:
+
+Nidal Al-Rabi’i
+
+DPOB:
+
+Circa 1965, Al-Dur, Iraq
+
+‫ﻧﻀﺎل اﻟﺮﺑﻴﻌﻲ‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Wife of Izzat Ibrahim Al-Duri (listed above). [Izzat Ibrahim
+Al-Duri, an immediate family member of Saddam Hussein, was
+a former Deputy Commander-in-Chief of the Iraqi armed forces,
+Deputy Secretary of the Ba’ath Party Regional Command and
+Vice Chairman of the Revolutionary Command Council.]
+
+ADDRESS:
+
+Iraq
+
+(71)
+NAME:
+
+Intissar Al-Ubaydi
+
+DPOB:
+
+Circa 1974
+
+‫اﻧﺘﺼﺎر اﻟﻌﺒﻴﺪي‬
+
+NATIONALITY: Iraqi
+1483 BASIS:
+
+Wife of Izzat Ibrahim Al-Duri (listed above). [Izzat Ibrahim
+Al-Duri, an immediate family member of Saddam Hussein, was
+a former Deputy Commander-in-Chief of the Iraqi armed forces,
+Deputy Secretary of the Ba’ath Party Regional Command and
+Vice Chairman of the Revolutionary Command Council.]
+
+ADDRESS:
+
+Iraq
+
+24
