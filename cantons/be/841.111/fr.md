@@ -1,0 +1,275 @@
+---
+jurisdiction: "BE"
+number: "841.111"
+title: "Verordnung über die Ausgleichskasse des Kantons Bern und ihre Zweigstellen"
+lang: "fr"
+version: "2001-01-01"
+source: "https://www.lexfind.ch/tolv/103725/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19968"
+format: "pdf"
+---
+
+841.111
+4 novembre 1998
+
+Ordonnance
+sur la Caisse de compensation du canton de Berne et ses agences
+(OCCB)
+Le Conseil-exécutif du canton de Berne,
+vu les articles 6, 2 e alinéa, 7, 5 e alinéa, 9, 11, 2 e alinéa, 21, 2 e alinéa et 24 de la loi du 23 juin 1993
+portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants (LiLAVS) [RSB 841.11] ,
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+arrête:
+I. Caisse de compensation du canton de Berne (CCB)
+Article premier
+Tâches
+1 La CCB exécute les tâches liées aux assurances sociales qui lui sont assignées en vertu du droit fédéral
+
+ou du droit cantonal.
+2 Elle peut charger un service indépendant de l'administration du contrôle des employeurs et des
+
+employeuses qui lui sont affiliés.
+Art. 2
+Organisation 1. Conseil de surveillance
+En plus des tâches fixées à l'article 12 LiLAVS [RSB 841.11] , le conseil de surveillance est notamment
+chargé
+a
+b
+c
+
+d
+
+de désigner l'organe de révision de la CCB;
+de traiter les plaintes et les dénonciations à l'autorité de surveillance contre le directeur ou la
+directrice de la CCB;
+de connaître des recours contre les décisions relatives au personnel rendues par le directeur ou
+la directrice de la CCB, l'instruction de tels recours incombant à la Direction de la justice, des
+affaires communales et des affaires ecclésiastiques;
+de décider s'il y a lieu de recourir contre les responsables en cas de prétentions en dommagesintérêts conformément à l'article 70 de la loi du 20 décembre 1946 sur l'assurance-vieillesse et
+survivants (LAVS) [RS 831.10] ;
+
+e
+
+d'ordonner des mesures urgentes au sens de l'article 72, 2 e et 3 e alinéas LAVS;
+
+f
+
+de préaviser les affaires qui relèvent de la compétence du Conseil-exécutif.
+
+Art. 3
+2. Direction
+1 Le directeur ou la directrice de la CCB dirige et gère la CCB.
+2 Le directeur ou la directrice de la CCB édicte notamment le règlement interne et les autres règlements
+
+de la CCB; il informe le conseil de surveillance périodiquement ou lors d'événements particuliers.
+Art. 4
+3. Organe de révision
+1 Un organe de révision indépendant de l'administration contrôle la comptabilité, le compte annuel et la
+
+gestion de la CCB.
+2 Le conseil de surveillance informe le Conseil-exécutif lors d'événements particuliers.
+
+Art. 5
+Collaboration 1. Avec l'OASSF
+
+1 La CCB et l'Office des assurances sociales et de la surveillance des fondations (OASSF) collaborent et
+
+se soutiennent mutuellement et gratuitement lors de la mise au point de documents.
+2 Afin de permettre à l'OASSF de remplir ses tâches dans le cadre de la réglementation des allocations
+
+pour enfants, la CCB lui donne accès à son registre central informatisé par le biais d'une procédure
+d'appel.
+Art. 6
+2. Avec l'Intendance cantonale des impôts
+1 L'Intendance cantonale des impôts donne à la CCB accès, contre dédommagement, aux données
+
+fiscales informatisées requises par le biais d'une procédure d'appel afin de lui permettre de déterminer les
+cotisations personnelles AVS, AI et APG, les prestations complémentaires aux rentes AVS et AI et les
+allocations familiales dépendant du revenu pour les petits paysans, les petites paysannes, les employés et
+les employées agricoles.
+2 L'accès aux données fiscales ne peut avoir lieu que lorsque la personne contribuable a délié par écrit
+
+l'Intendance cantonale des impôts du secret fiscal. L'Intendance cantonale des impôts peut effectuer des
+contrôles adéquats.
+Art. 7
+3. Avec les préfectures
+La CCB et les préfectures s'informent réciproquement du résultat des contrôles effectués dans les
+agences ou dans les communes.
+II. Agences
+Art. 8
+Organes responsables
+1 L'organe responsable de l'agence est la commune municipale qui gère l'agence.
+2 Si plusieurs communes gèrent une agence en commun, elles en déterminent l'organe responsable.
+3 L'organe responsable de l'agence et le nom de la personne responsable de sa gestion sont
+
+communiqués à la CCB.
+Art. 9
+Tâches
+1. Principe
+1 Les agences assistent la CCB dans l'exécution des tâches liées aux assurances sociales. Elles
+
+exécutent notamment les tâches prévues à l'article 116, 1 er alinéa du règlement du Conseil fédéral du 31
+octobre 1947 sur l'assurance-vieillesse et survivants (RAVS) [RS 831.101] .
+2 Elles exécutent également les tâches énumérées à l'article 10.
+3 La CCB peut, par contrat de droit public, déléguer d'autres tâches à certaines agences, notamment la
+
+compétence de rendre des décisions.
+Art. 10
+2. Autres tâches
+1 Les agences réceptionnent les formules et demandes relatives aux prestations des assurances sociales
+
+gérées par la CCB, transmettent les documents contrôlés à la CCB et lui communiquent de manière suivie
+toutes les modifications importantes.
+2 Elles collaborent
+
+a
+
+b
+c
+d
+e
+
+au décompte des cotisations versées par les employeurs ou les employeuses, ainsi qu'au
+contrôle qui y est lié du respect par ces derniers ou ces dernières de l'obligation d'assurer leur
+personnel en matière de prévoyance professionnelle et contre les accidents;
+à la tenue des registres de la CCB;
+à l'ouverture et à la tenue des comptes individuels;
+au contrôle du droit aux prestations et des décomptes de prestations;
+au contrôle des employeurs et des employeuses non soumis au contrôle obligatoire.
+
+Art. 11
+Rapports entre les agences et la CCB
+1 La CCB traite directement avec les agences.
+2 Si une agence ne remplit pas ses tâches et que l'organe responsable n'y remédie pas en temps utile
+
+malgré une injonction expresse de la CCB, cette dernière peut prendre les mesures nécessaires aux frais
+de l'organe responsable.
+Art. 12
+Rapports entre les agences et les communes municipales
+Les communes municipales mettent à disposition des agences spontanément, gratuitement et de manière
+suivie les données adéquates et requises pour contrôler le respect de l'obligation de s'assurer et de
+cotiser, ainsi que pour constater le droit aux prestations.
+Art. 13
+Contrôle des agences
+1 La CCB contrôle les affaires des agences.
+2 Elle peut confier le contrôle des affaires des agences à un organe de révision.
+
+Art. 14
+Personnel
+1 En accord avec la CCB, l'organe responsable veille à l'initiation au travail du personnel de l'agence.
+2 La CCB peut déclarer la fréquentation de certains cours obligatoire. Les frais généraux découlant de
+
+l'organisation de tels cours sont à sa charge. Les frais personnels des participants et des participantes
+sont à la charge de l'organe responsable de l'agence.
+Art. 15
+Agence du personnel de l'Etat
+Le canton gère une agence pour le personnel de l'administration cantonale, dénommée «Agence du
+personnel de l'Etat». Les dispositions régissant les autres agences de la CCB sont applicables par
+analogie.
+III. Frais d'administration
+Art. 16
+Contribution aux frais d'administration
+1 La contribution aux frais d'administration des personnes exerçant une activité lucrative indépendante et
+
+des personnes sans activité lucrative ne peut pas dépasser trois pour cent de leurs cotisations
+AVS/AI/APG personnelles.
+2 La contribution aux frais d'administration des employeurs et des employeuses ne peut pas dépasser
+
+deux et demi pour cent du total des cotisations AVS/AI/APG dues sur les salaires.
+3 Aucune contribution aux frais d'administration n'est perçue sur les cotisations si
+
+a
+b
+c
+
+les personnes tenues de les verser en sont dispensées conformément aux prescriptions de la
+législation sur l'AVS et que les cotisations sont acquittées par la commune de domicile;
+elles sont acquittées par des travailleurs ou des travailleuses dont l'employeur ou l'employeuse
+n'est pas tenue de payer des cotisations à l'AVS;
+elles sont prélevées directement sous forme de cotisation minimum par les établissements
+d'enseignement auprès de leurs élèves, étudiants et étudiantes, ainsi que par les établissements
+pénitentiaires ou d'exécution des peines et par les maisons d'éducation auprès de leurs détenus
+ou de leurs détenues.
+
+Art. 17
+Subsides pour frais d'administration
+1. Type
+1 La CCB dédommage les organes responsables des agences en leur versant une indemnité financière.
+
+2 Elle peut en outre mettre à disposition des agences qui s'y prêtent un équipement spécifique destiné à
+
+faciliter le traitement des affaires.
+Art. 18
+2. Montant
+1 Les organes responsables des agences reçoivent chaque année pour l'accomplissement de leurs tâches
+
+générales 15 pour cent au total des frais d'administration encaissés par la CCB.
+2 Les organes responsables reçoivent en outre, pour la mise en œuvre du régime cantonal des allocations
+
+pour enfants, un demi à un pour cent au total des cotisations d'employeurs et d'employeuses encaissées
+par la CCB.
+Art. 19
+3. Répartition
+1 La part revenant à chaque organe responsable d'une agence tient compte
+
+a
+b
+
+pour trois quarts du montant des cotisations encaissées par l'agence pour la CCB au cours de
+l'exercice et
+pour un quart du nombre des personnes qui, à la fin de l'exercice, ont droit à une rente, sont
+enregistrées et dont l'agence suit les dossiers au nom de la CCB.
+
+2 Ces deux valeurs sont additionnées et pondérées en fonction de la taille de l'agence.
+3 Le taux de pondération est le suivant:
+
+a
+b
+c
+
+100 pour cent pour les 120 agences ayant les valeurs les plus élevées,
+75 pour cent pour les 50 agences suivantes,
+50 pour cent pour le reste des agences.
+
+Art. 20
+4. Exception
+L'indemnisation de l'organe responsable d'une agence à laquelle certaines tâches ont été déléguées au
+sens de l'article 9, 3 e alinéa a lieu indépendamment des articles 18 et 19. Elle doit être fixée dans un
+contrat de droit public.
+Art. 21
+5. Réduction
+La CCB peut réduire les subsides pour frais d'administration versés à l'organe responsable de l'agence
+lorsque cette dernière ne traite pas les affaires conformément aux prescriptions ou lorsque la CCB ou
+l'organe de révision doivent effectuer des travaux particuliers pour l'agence.
+IV. Dispositions transitoires et finales
+Art. 22
+Encouragement des organes responsables à gérer des agences en commun
+1 Pour tout regroupement d'agences effectué depuis le 1 er janvier 1997 et jusqu'à quatre ans [Teneur du
+
+25. 10. 2000] après l'entrée en vigueur de la présente disposition, chaque organe responsable concerné
+
+recevra à titre d'indemnisation de la CCB une contribution unique égale au quintuple des subsides pour
+frais d'administration reçus en 1996, mais à 50 000 francs au maximum.
+2 Est réputée regroupement toute forme de collaboration impliquant que les agences regroupées agissent
+
+comme une seule agence face aux tiers et à la CCB.
+3 Si un regroupement prend fin dans les dix années civiles suivant sa création, les contributions reçues
+
+devront être intégralement remboursées à la CCB.
+Art. 23
+Abrogation d'un texte législatif
+L'ordonnance du 9 décembre 1983 sur la Caisse de compensation du canton de Berne et ses agences est
+abrogée.
+
+Art. 24
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1 er janvier 1999.
+Berne, 4 novembre 1998
+Au nom du Conseil-exécutif,
+le président: Annoni
+le chancelier: Nuspliger
+Appendice
+4. 11. 1998 O
+ROB 98–80; en vigueur dès le 1. 1. 1999
+Modification
+25. 10. 2000 O ROB 00–108; en vigueur dès le 1. 1. 2001
