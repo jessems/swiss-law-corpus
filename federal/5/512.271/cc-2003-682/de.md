@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/682"
 title: "Verordnung vom 19. November 2003 über den militärischen Flugdienst (Militärflugdienstverordnung, MFV)"
 short: "MFV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 512.271
 
 (Militärflugdienstverordnung, MFV)
-vom 19. November 2003 (Stand am 22. Dezember 2003)
+vom 19. November 2003 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 41 Absatz 3, 42 Absatz 2 Buchstabe b, 54, 55 Absatz 3, 56
@@ -72,15 +72,20 @@ SR 510.30
 1
 
 512.271
-e.
 
 Ausbildung
+
+e.
 
 Fallschirmaufklärer und Fallschirmaufklärerinnen (Fallschirmaufklärer):
 1. Berufsoffiziere mit Fachausbildung für Fallschirmaufklärer (Berufsoffizier-Fallschirmaufklärer),
 2. Berufsunteroffiziere mit Fachausbildung für Fallschirmaufklärer
 (Berufsunteroffizier-Fallschirmaufklärer),
-3. Milizfallschirmaufklärer und Milizfallschirmaufklärerinnen (Milizfallschirmaufklärer).
+3. Milizfallschirmaufklärer und Milizfallschirmaufklärerinnen (Milizfallschirmaufklärer);
+
+f.4
+
+zivile Transportpiloten und Transportpilotinnen (Transportpiloten) des Lufttransportdienstes des Bundes (LTDB);
 
 3 Als Drohnenoperateure und Drohnenoperateurinnen (Drohnenoperateure) gelten:
 
@@ -114,7 +119,12 @@ Brevetierung und Ernennung
 Das VBS regelt die Brevetierung der Angehörigen des militärischen Flugdienstes
 und die Ernennung der Berufsmilitärpiloten.
 
+4
+
 2
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
 
 512.271
 
@@ -134,14 +144,15 @@ Kategorie A:
 
 1. Milizmilitärpiloten, die Kampfflugzeuge fliegen und
 eine hohe Flugleistung zu erbringen haben,
-2. Milizhelikopterpiloten;
+2. Milizhelikopterpiloten,
+3.5 Milizmilitärpiloten, die Transportflüge durchführen;
 
 b.
 
 Kategorie B:
 
-1. Milizmilitärpiloten, die Transport- oder Zielflüge
-durchführen oder Sonderaufgaben erfüllen,
+1.6 Milizmilitärpiloten, die Zielflüge durchführen oder
+Sonderaufgaben erfüllen,
 2. Milizbordoperateure;
 
 c.
@@ -187,16 +198,25 @@ Art. 7
 
 leisten, die vom Fliegerärztlichen Institut (FAI) körperlich tauglich sowie geistig
 und charakterlich geeignet erklärt worden sind.
-2 Die körperliche Tauglichkeit sowie die geistige und charakterliche Eignung wer-
 
-den erstmals bei der Zulassung abgeklärt. Die körperliche Tauglichkeit wird danach
-in regelmässigen Untersuchungen überprüft; sie wird durch das FAI in einem ärztlichen Tauglichkeitsattest bescheinigt.
+5
+6
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
 
 3
 
 512.271
 
 Ausbildung
+
+2 Die körperliche Tauglichkeit sowie die geistige und charakterliche Eignung wer-
+
+den erstmals bei der Zulassung abgeklärt. Die körperliche Tauglichkeit wird danach
+in regelmässigen Untersuchungen überprüft; sie wird durch das FAI in einem ärztlichen Tauglichkeitsattest bescheinigt.
 
 5. Abschnitt:
 Einstellung im militärischen Flugdienst und Wiederzulassung;
@@ -224,8 +244,7 @@ kein militärisches Bedürfnis nach ihrer Funktion mehr besteht;
 d.
 
 sie Auslandurlaub nach Artikel 48 der Verordnung über das militärische
-Kontrollwesen4 erhalten haben oder sie bei Auslandaufenthalt von weniger
-als sechs Monaten das Training nicht aufrechterhalten können;
+Kontrollwesen vom 7. Dezember 19987 erhalten haben oder sie bei Auslandaufenthalt von weniger als sechs Monaten das Training nicht aufrechterhalten können;
 
 e.
 
@@ -261,18 +280,8 @@ Zuständigkeit und Wiederzulassung
 
 Das VBS regelt die Zuständigkeit zur Einstellung im militärischen Flugdienst sowie
 die Wiederzulassung.
-Art. 10
 
-Ausscheiden der Berufsmilitärpiloten
-
-1 Berufsmilitärpiloten bleiben im Flugdienst bis zur Auflösung des Arbeitsverhält-
-
-nisses.
-2 Piloten von Einsitzerkampfflugzeugen sowie erste Piloten von Doppelsitzerkampf-
-
-und Düsenschulflugzeugen scheiden mit 55 Jahren aus dem Jetflugdienst aus.
-
-4
+7
 
 4
 
@@ -280,8 +289,20 @@ SR 511.22
 
 Militärflugdienstverordnung
 
+Art. 10
+
 512.271
 
+Ausscheiden von Berufsmilitärpiloten und zivilen Transportpiloten8
+
+1 Berufsmilitärpiloten
+
+und zivile Transportpiloten bleiben im Flugdienst bis zur
+Auflösung des Arbeitsverhältnisses.9
+
+2 Piloten von Einsitzerkampfflugzeugen sowie erste Piloten von Doppelsitzerkampf-
+
+und Düsenschulflugzeugen scheiden mit 55 Jahren aus dem Jetflugdienst aus.
 3 Das
 
 VBS kann die Alterslimite in Ausnahmefällen aus militärischen Gründen
@@ -332,6 +353,21 @@ des Arbeitsverhältnisses.
 2 Milizdrohnenoperateure scheiden spätestens auf Ende des Kalenderjahres, in dem
 
 sie das 50. Altersjahr vollenden, aus dem militärischen Flugdienst aus.
+
+8
+9
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
+
+5
+
+512.271
+
+Ausbildung
+
 Art. 15
 
 Weiterverwendung nach der Einstellung im militärischen Flugdienst
@@ -344,14 +380,7 @@ werden, zu deren Ausübung ihre Kenntnisse und Erfahrungen notwendig sind.
 Subalternoffiziere, die nach ihrem ordentlichen Ausscheiden aus dem Staffeldienst
 in Stäben eingesetzt werden, können bis zur Vollendung des 50. Altersjahres für
 höchstens 200 Tage in Ausbildungsdiensten der Formationen verwendet werden. Für
-
-5
-
-512.271
-
-Ausbildung
-
-Hauptleute und Stabsoffiziere richtet sich die Militärdienstpflicht nach der Verordnung vom 19. November 20035 über die Militärdienstpflicht (MDV).
+Hauptleute und Stabsoffiziere richtet sich die Militärdienstpflicht nach der Verordnung vom 19. November 200310 über die Militärdienstpflicht (MDV).
 2 Werden
 
 Subalternoffiziere nicht mehr in einer der Funktionen nach Absatz 1
@@ -360,9 +389,9 @@ eingesetzt, so richtet sich ihre Militärdienstpflicht nach der MDV.
 6. Abschnitt:
 Benützung von schweizerischen Zivilluftfahrzeugen und ausländischen
 Luftfahrzeugen
-Art. 16
-Die Benützung von schweizerischen Zivilluftfahrzeugen und ausländischen Luftfahrzeugen im Zusammenhang mit dem militärischen Flugdienst oder bei Einsätzen
-zugunsten anderer Stellen des Bundes wird vom VBS geregelt.
+Art. 1611
+Die Benützung von schweizerischen Zivilluftfahrzeugen und ausländischen Luftfahrzeugen im Zusammenhang mit dem militärischen Flugdienst wird vom VBS
+geregelt.
 
 7. Abschnitt: Entschädigung
 Art. 17
@@ -384,23 +413,25 @@ Entschädigung bei Einstellung und Herabsetzung
 Das VBS regelt die Entschädigung bei Einstellung im militärischen Flugdienst und
 die Herabsetzung der Entschädigung.
 
+10
+11
+
+6
+
+SR 512.21
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
+
+Militärflugdienstverordnung
+
+512.271
+
 8. Abschnitt: Versicherungspflicht
 Art. 19
 1 Die Milizangehörigen des Flug- und Fallschirmsprungdienstes müssen für Flug-
 
 oder Fallschirmsprungunfälle eine Unfallversicherung von mindestens 50 000 Franken für den Todesfall und von mindestens 250 000 Franken für den Invaliditätsfall
 abschliessen. Treten sie nicht der von der Luftwaffe verwalteten Kollektivunfallversicherung bei, so müssen sie die Versicherungspolice bei der Luftwaffe hinterlegen.
-
-5
-
-6
-
-SR 512.21
-
-Militärflugdienstverordnung
-
-512.271
-
 2 Für die gleichen Beträge werden alle übrigen Personen, die Militärluftfahrzeuge
 
 führen oder darin mitfliegen, durch die Luftwaffe versichert.
@@ -412,7 +443,7 @@ tungen nach BPG.
 piloten der armasuisse ist der Abschluss der Versicherung freiwillig.
 5 Wer Anspruch auf eine Entschädigung nach Artikel 17 oder auf eine Sonderzulage
 
-nach Artikel 48 der Bundespersonalverordnung vom 3. Juli 20016 hat, muss die
+nach Artikel 48 der Bundespersonalverordnung vom 3. Juli 200112 hat, muss die
 Versicherungsprämien selber tragen. In den übrigen Fällen übernimmt der Bund die
 Versicherungsprämien.
 
@@ -426,7 +457,7 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 9. Mai 20037 über den militärischen Flugdienst (MFV) wird
+Die Verordnung vom 9. Mai 200313 über den militärischen Flugdienst (MFV) wird
 aufgehoben.
 Art. 22
 
@@ -434,8 +465,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-6
-7
+12
+13
 
 SR 172.220.111.3
 [AS 2003 1302]
