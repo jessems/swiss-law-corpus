@@ -1,0 +1,243 @@
+---
+jurisdiction: "GE"
+number: "B 5 05.18"
+title: "Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements des constructions et des technologies de l'information et du territoire"
+lang: "fr"
+version: "1998-11-12"
+source: "https://www.lexfind.ch/tolv/172859/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31182"
+format: "pdf"
+---
+
+Règlement fixant le statut des membres du
+personnel exerçant des fonctions manuelles aux
+départements des constructions et des
+technologies de l'information et du territoire
+
+B 5 05.18
+
+Tableau historique
+du 21 juin 1976
+(Entrée en vigueur : 1 er juillet 1976)
+
+Le CONSEIL D'ETAT de la République et canton de Genève
+arrête : :
+
+Chapitre I Généralités
+Art. 1 (9) Champ d'application
+1 Les membres du personnel exerçant des fonctions manuelles (groupe VI du catalogue des définitions de fonctions) - au service voirie et nettoiement canton du département des
+constructions et des technologies de l'information - aux services du traitement des eaux, du fonds cantonal d'assainissement des eaux et à l'usine des Cheneviers du département du
+territoire, ci-après : les membres du personnel, sont soumis aux dispositions de la loi générale relative au personnel de l'administration cantonale et des établissements publics
+médicaux, du 4 décembre 1997, et à titre de dispositions spéciales au présent règlement.
+2 Les membres du personnel dont la fonction est située au-dessus de la classe 13 de l'échelle des traitements ne sont pas soumis aux dispositions du chapitre III du présent règlement.
+
+Chapitre II Assurance-accidents
+Art. 2 (4) Assurance-accidents
+1 L'Etat pourvoit à l'assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981 (LAA).
+2 La prime d'assurance contre les accidents non professionnels est à la charge des membres du personnel. Elle est calculée sur le traitement et le forfait. (8)
+
+Chapitre III Indemnités pour inconvénients de service
+Art. 3 Principe
+1 Le caractère irrégulier permanent de l'horaire de travail, ainsi que la disponibilité demandée aux membres du personnel, sont compensés par une indemnité forfaitaire.
+2 Les services effectués font l'objet d'une compensation calculée selon le système dit des « unités ».
+Art. 4 Forfait et unités
+1 Le forfait est établi sur la base du nombre probable des services à effectuer ainsi que des efforts et/ou des responsabilités supplémentaires exigés pendant les heures de travail
+donnant lieu à une telle majoration.
+2 Le forfait est maintenu en cas d'absence pour cause de maladie, accident, service militaire et vacances, conformément à l'article 49 du règlement fixant le statut des membres du
+personnel de l'administration cantonale, du 17 octobre 1973.
+3 Un ordre de service détermine chaque année les différents montants forfaitaires, ainsi que le montant de l'unité de base, indexés conformément à l'article 14 de la loi concernant le
+traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.(5)
+4 L'unité correspond aux prestations suivantes :
+Désignation
+
+Jour ouvrable Samedi Dimanche Vigile Férié
+ou chômé
+
+Service de :
+1° 06 h 00 à 19 h 00*
+
+-
+
+-
+
+8
+
+-
+
+12
+
+2° 12 h 00 à 19 h 00*
+
+-
+
+4
+
+-
+
+-
+
+-
+
+3° 19 h 00 à 06 h 00*
+
+4
+
+8
+
+8
+
+12
+
+12
+
+4° 19 h 00 à 21 h 00
+
+1
+
+2
+
+2
+
+3
+
+3
+
+1
+
+1
+
+-
+
+-
+
+-
+
+et ainsi de suite par tranche de 2 h au maximum
+5° 04 h 00 à 6 h 00
+
+Les unités pour les piquets avec intervention sont calculées en fonction du barème ci-dessus; le temps d'intervention entre l'heure de départ et l'heure de retour au domicile est en outre
+compensé par des congés d'égale valeur.
+* Service correspondant à une journée normale de travail .
+Le piquet du lundi
+au vendredi
+
+= 3 unités par tranche de 12 h;
+
+samedi, dimanches
+et jours fériés
+
+= 4 unités par tranche de 12 h.
+
+Le panier (nuit
+et week-end)
+
+= 2,4 unités.(6)
+
+Chapitre IV Dispositions particulières
+Art. 5 Horaires
+1 Les projets d'horaires, établis par les chefs de service et soumis au secrétariat général du département intéressé, sont affichés dans les locaux et lieux de travail; les membres du
+personnel peuvent présenter leurs observations dans les 15 jours.
+2 Les horaires définitifs sont affichés dans les locaux et lieux de travail. Ils peuvent, en tout temps et sans délai, être temporairement et exceptionnellement modifiés si les nécessités du
+service le justifient.
+Art. 6 Pauses
+1 Les membres du personnel ont droit aux pauses prévues par les ordres de service du département dont ils dépendent.
+2 Pendant le temps de pause, les membres du personnel ne sont autorisés à se rendre qu'aux réfectoires qui leur sont destinés.
+3 Les permanences doivent toujours être assurées.
+Art. 7 Vêtements de travail et uniforme
+1 Le département intéressé détermine le type de vêtements de travail ou de protection appropriés qu'il fournit aux membres de son personnel et fixe la périodicité des renouvellements.
+2 Il peut prescrire le port d'un uniforme, d'une pièce d'uniforme ou d'un insigne qu'il fournit.
+3 Les membres du personnel sont tenus de porter pendant leur travail les vêtements fournis par le département compétent.
+Art. 8 Vestiaires
+1 Les membres du personnel disposent de vestiaires et de locaux aménagés de façon à leur permettre la préparation de leurs repas.
+2 Ces locaux sont entretenus par les membres du personnel, pendant les heures de travail.
+
+Chapitre V Commission paritaire
+Art. 9 Constitution
+Il est institué un organe paritaire, sous la dénomination « commision paritaire des membres du personnel exerçant des fonctions manuelles ».
+Art. 10 Compétences
+La commission paritaire a pour but de garantir l'application objective des dispositions régissant le présent règlement et les conditions de travail des membres du personnel exerçant des
+fonctions manuelles dans les départements intéressés. A cet effet, elle propose et favorise l'application de toute mesure que l'expérience ou les circonstances rendent opportune.
+Art. 11(9) Composition
+1 La commission paritaire est composée d'un président et de 12 membres titulaires, soit 6 représentants du Conseil d'Etat et 6 représentants des membres du personnel.
+2 Chaque membre titulaire a un suppléant qui ne peut siéger qu'en l'absence du titulaire.
+3 La commission paritaire est présidée par un fonctionnaire rattaché à un autre département que le département des constructions et des technologies de l'information ou le
+département du territoire; le président et son suppléant sont désignés par le Conseil d'Etat.
+4 Les membres de la commission paritaire sont choisis au sein de l'administration.
+5 Le secrétariat de la commission est assuré par l'office du personnel.
+Art. 12 Congé
+Les membres de la commission paritaire sont mis au bénéfice d'un congé pour l'exercice de leur mandat.
+Art. 13 Durée - Désignation - Election
+1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d'Etat. Elle entre en fonctions le 1 er avril suivant.
+2 Le Conseil d'Etat nomme par arrêté les membres titulaires de la commission paritaire et leurs suppléants. (3)
+3 La nomination des représentants du personnel est faite sur proposition du Cartel intersyndical du personnel de l'Etat, qui veille à une représentation équitable des divers
+groupements.
+4 La commission paritaire se réunit, au moins une fois par semestre, sur convocation du président ou, en tout temps, sur demande de la moitié de ses membres.
+
+Chapitre VI Dispositions finales
+Art. 14 Clause abrogatoire
+Sont abrogés :
+a) le règlement fixant le statut du personnel ouvrier du département des travaux publics, du 28 décembre 1956;
+b) le règlement fixant le statut des fonctionnaires de l'aéroport de Genève-Cointrin, du 6 février 1959.
+Art. 15 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er juillet 1976, à l'exception du chapitre III qui entre en vigueur à titre d'essai pendant un an et avec effet rétroactif au 1 er janvier 1976.
+Art. 16 Dispositions transitoires
+Personnel du département des constructions et des technologies de l'information
+
+1 Pour les membres du personnel en fonction avant le 1 er juillet 1976, la limite d'âge est fixée à 62 ans révolus. Toutefois, par décision prise par le département concerné dans chaque
+cas particulier, cette limite d'âge peut être abaissée à 60 ans révolus pour les membres du personnel pouvant bénéficier d'une pension de retraite.(9)
+2 Les membres du personnel dont la limite d'âge est fixée à 62 ans révolus peuvent être autorisés, sur préavis du département concerné, à poursuivre leur activité au-delà de l'âge de
+62 ans mais pas au-delà de l'âge de 65 ans.(9)
+3 (2)
+Commission paritaire
+
+4 La commission paritaire est désignée pour la première fois pour la période du 1 er juillet 1976 au 31 mars 1978.
+
+RSG
+
+Intitulé
+
+B 5 05.18
+
+R fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements des
+constructions et des technologies de l'information et du territoire
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+21.06.1976
+
+01.07.1976
+
+21.05.1980
+19.11.1980
+16.11.1983
+18.01.1984
+02.03.1987
+11.12.1989
+22.12.1993
+17.09.1997
+04.11.1998
+
+29.05.1980
+27.11.1980
+24.11.1983
+01.01.1984
+12.03.1987
+01.01.1990
+01.01.1994
+02.10.1997
+12.11.1998
+
+Modifications :
+1. n.t. : 16/2
+2. a. : 16/3
+3. n.t. : 11, 13/2
+4. n.t. : 2
+5. n.t. : 4/3
+6. n.t. : 4/4
+7. n.t. : dénomination du département (intitulé du règlement, 1/1, 16 sous-note, 16/1)
+8. n.t. : 2/2
+9. n.t. : intitulé du règlement, 1, 11, 16/1-2
