@@ -4,8 +4,8 @@ sr: "0.741.319.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/26"
 title: "Échange de notes du 3 novembre 2003 entre la Confédération suisse et la Principauté de Liechtenstein sur la couverture des dommages causés lors d'accidents de la circulation routière"
 lang: "fr"
-version: "2003-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/26/20031103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-26-20031103-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/26/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-26-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Liechtenstein sur la couverture des dommages causés
 lors d’accidents de la circulation routière
 Entré en vigueur le 3 novembre 2003
 
-(Etat le 20 janvier 2004)
+(Etat le 1er mars 2005)
 
 Traduction1
 Ambassade
@@ -76,10 +76,10 @@ d’établissement du BNA ou du FNG, en plus de celui du lieu de l’accident.
 l’Office fédéral des routes et du Gouvernement de la Principauté de Liechtenstein.
 6 L’autorité compétente selon le droit suisse tranche en cas de litiges entre le BNA et
 
-le FNG ou entre ceux-ci et leurs membres. Elle entend au préalable le Ministère de
-l’économie publique du Liechtenstein lorsque le litige concerne des entreprises
-d’assurance ayant leur siège dans un autre Etat de l’Espace économique européen et
-autorisées à exercer leur activité au Liechtenstein.
+le FNG ou entre ceux-ci et leurs membres. Elle entend au préalable l’Autorité de
+surveillance du marché financier (Finanzmarktaufsicht) du Liechtenstein lorsque le
+litige concerne des entreprises d’assurance ayant leur siège dans un autre Etat de
+l’Espace économique européen et autorisées à exercer leur activité au Liechtenstein.3
 7 Les accords conclus par le BNA et le FNG avec d’autres institutions actives dans
 
 le domaine de la couverture des dommages causées par des véhicules étrangers, inconnus ou non assurés, ou dans le domaine de la protection des victimes des accidents de la circulation, sont aussi valable pour la Principauté de Liechtenstein.
@@ -109,7 +109,11 @@ perçues de la même manière auprès des détenteurs de véhicules automobiles 
 Liechtenstein et de Suisse, par l’intermédiaire des assureurs en responsabilité civile
 automobile.
 
+3
+
 2
+
+Nouvelle teneur selon l'échange de notes des 22 déc. 2004/14 janv. 2005 (RO 2005 1161).
 
 Couverture des dommages causés lors d’accidents Echange de notes avec le Liechtenstein
 
@@ -148,7 +152,7 @@ Art. 7
 
 Dispositions finales
 
-1 La convention conclue par l’échange de notes du 30 décembre 19813 entre la
+1 La convention conclue par l’échange de notes du 30 décembre 19814 entre la
 
 Confédération suisse et la Principauté de Liechtenstein sur la couverture des dommages lors d’accidents de la circulation est abrogée.
 2 La présente Convention peut être résiliée en tout temps par chaque Partie contrac-
@@ -156,7 +160,7 @@ Confédération suisse et la Principauté de Liechtenstein sur la couverture des
 tante, en respectant un délai de douze mois jusqu’à la fin d’une année civile.
 3 La présente Convention entre en vigueur le 3 novembre 2003.
 
-3
+4
 
 [RO 1982 95]
 

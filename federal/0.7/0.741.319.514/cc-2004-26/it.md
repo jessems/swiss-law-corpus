@@ -4,8 +4,8 @@ sr: "0.741.319.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/26"
 title: "Scambio di note del 3 novembre 2003 tra la Svizzera e il Principato del Liechtenstein sulla copertura dei danni in caso di incidenti della circolazione stradale"
 lang: "it"
-version: "2003-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/26/20031103/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-26-20031103-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/26/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-26-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla copertura dei danni in caso di incidenti della
 circolazione stradale
 Entrato in vigore il 3 novembre 2003
 
-(Stato 20 gennaio 2004)
+(Stato 1° marzo 2005)
 
 Traduzione1
 Ambasciata
@@ -78,9 +78,10 @@ dell’Ufficio federale svizzero delle strade e del Governo del Principato del L
 
 6 Le vertenze tra l’UNA e il FNG o tra questi e i loro membri sono risolte dalle
 
-autorità competenti secondo il diritto svizzero. Se sono coinvolte compagnie d’assicurazione ammesse nel Principato del Liechtenstein che hanno sede in uno Stato
-parte dello Spazio economico europeo (SEE), l’autorità svizzera disponente sente
-previamente l’Ufficio dell’economia pubblica del Liechtenstein.
+autorità competenti secondo il diritto svizzero. Se sono coinvolte compagnie
+d’assicurazione ammesse nel Principato del Liechtenstein che hanno sede in uno
+Stato parte dello Spazio economico europeo (SEE), l’autorità svizzera disponente
+sente previamente l’Autorità di sorveglianza del mercato finanziario (Finanzmarktaufsicht) del Liechtenstein.3
 7 I trattati conclusi dall’UNA o dal FNG con altre istituzioni attive nell’ambito della
 
 responsabilità per danni causati da veicoli stranieri, sconosciuti o non assicurati
@@ -109,17 +110,22 @@ Contributi
 stessi contributi come i detentori di veicoli in Svizzera. I contributi calcolati
 dall’UNA e dal FNG necessitano dell’approvazione dell’Ufficio federale svizzero
 delle assicurazioni private e del Governo del Principato del Liechtenstein. I contributi a carico dei detentori di veicoli a motore del Liechtenstein sono riscossi, come
-in Svizzera, per il tramite delle rispettive compagnie d’assicurazione di responsabilità civile per i veicoli a motore.
-2 L’UNA e il FNG possono proporre al Governo del Principato del Liechtenstein che
 
-i detentori di veicoli a motore del Liechtenstein versino un contributo suppletivo per
+3
+
 2
+
+Nuovo testo giusta lo scambio di note dei 22 dic. 2004/14 gen. 2005 (RU 2005 1161).
 
 Copertura dei danni in caso di incidenti della circolazione stradale
 Scambio di note con il Liechtenstein
 
 0.741.319.514
 
+in Svizzera, per il tramite delle rispettive compagnie d’assicurazione di responsabilità civile per i veicoli a motore.
+2 L’UNA e il FNG possono proporre al Governo del Principato del Liechtenstein che
+
+i detentori di veicoli a motore del Liechtenstein versino un contributo suppletivo per
 le spese causate all’UNA e al FNG esclusivamente in virtù di disposizioni della
 legislazione del Liechtenstein oppure di convenzioni concluse con terzi e vigenti
 soltanto per il Principato del Liechtenstein. Un eventuale contributo suppletivo è
@@ -160,7 +166,7 @@ Disposizioni finali
 1 L’accordo concernente la copertura dei danni in caso di infortunio della circolazio-
 
 ne stradale concluso tra la Confederazione Svizzera e il Principato del Liechtenstein
-mediante scambio di note del 30 dicembre 19813 è abrogato.
+mediante scambio di note del 30 dicembre 19814 è abrogato.
 2 Il presente accordo può essere disdetto in qualsiasi momento da ogni Parte con
 
 preavviso di dodici mesi per la fine di un anno civile.
@@ -168,12 +174,9 @@ preavviso di dodici mesi per la fine di un anno civile.
 
 Se il Governo del Principato del Liechtenstein approva quanto precede, la presente
 nota e la risposta del Liechtenstein costituiscono un accordo tra i due Governi.
-Il Dipartimento federale degli affari esteri coglie quest’occasione per esprimere
-all’Ambasciata del Principato del Liechtenstein la sua alta considerazione.»
-L’Ambasciata del Principato del Liechtenstein ha l’onore di comunicare al Dipartimento federale degli affari esteri che il Governo del Principato del Liechtenstein ha
-3
+4
 
-RU 1982 95
+[RU 1982 95]
 
 3
 
@@ -181,6 +184,9 @@ RU 1982 95
 
 Circolazione stradale
 
+Il Dipartimento federale degli affari esteri coglie quest’occasione per esprimere
+all’Ambasciata del Principato del Liechtenstein la sua alta considerazione.»
+L’Ambasciata del Principato del Liechtenstein ha l’onore di comunicare al Dipartimento federale degli affari esteri che il Governo del Principato del Liechtenstein ha
 approvato quanto precede. La nota del Dipartimento e la presente nota costituiscono
 un accordo tra il Principato del Liechtenstein e la Confederazione Svizzera, che
 entra in vigore il 3 novembre 2003. Esso può essere disdetto in qualsiasi momento
