@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Disposizioni esecutive del 7 giugno 1999 dell'ordinanza sull'accesso alla rete ferroviaria (DE-OARF)"
 short: "DE-OARF"
 lang: "it"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/19990101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-19990101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’ordinanza sull’accesso alla rete ferroviaria
 742.122.4
 
 (DE-OARF)
-del 7 giugno 1999 (Stato 25 aprile 2000)
+del 7 giugno 1999 (Stato 29 gennaio 2002)
 
 L’Ufficio federale dei trasporti (Ufficio federale),
 visti gli articoli 10 e 19 dell’ordinanza del 25 novembre 19981 sull’accesso alla rete
@@ -32,16 +32,20 @@ Prezzo minimo
 a.
 
 la parte relativa al consumo di energia, calcolata nel modo seguente:
-1. 13 ct./kWh per il prelievo dell’energia dalla linea di contatto,
-2. 0,3 ct./tkmL per i treni a trazione termica circolanti su tratte elettrificate, fatta eccezione per le corse di prova, le corse con veicoli d’epoca e
-per i treni di servizio dei gestori dell’infrastruttura;
+1. 11 ct./kWh per il prelievo dell’energia dalla linea di contatto tra le ore 6
+e le ore 22 (tariffa alta),
+2. 7 ct./kWh per il prelievo dell’energia dalla linea di contatto tra le ore 22
+e le ore 6 (tariffa bassa),
+3. 0,3 ct./tonnellata-chilometro lorda (tkmL) per i treni a trazione termica
+circolanti su tratte elettrificate, fatta eccezione per le corse di prova, le
+corse con veicoli d’epoca e per i treni di servizio dei gestori dell’infrastruttura;
 
 b.
 
 la parte relativa alla manutenzione commisurata alle prestazioni, calcolata
 nel modo seguente:
 1. 0,2 ct./tkmL per le ferrovie dotate di sovrastruttura leggera,
-2. 0,3 ct./tkmL per tutte le altre ferrovie;
+2. 0,25 ct./tkmL per tutte le altre ferrovie;
 
 c.
 
@@ -50,32 +54,39 @@ la parte per le spese del personale assegnato alla circolazione, ammontante a
 
 d.
 
-la parte dei costi relativa a ogni arrivo e partenza nelle stazioni nodali, calcolata nel modo seguente:
+la parte dei costi relativa a ogni arrivo e a ogni partenza nelle stazioni nodali,
+calcolata nel modo seguente:
 1. fr. 5.– nelle grandi stazioni nodali,
-2. fr. 3.– nelle altre stazioni nodali.
+2. fr. 3.– nelle altre stazioni nodali.2
 
 2 L’Ufficio federale può approvare un prezzo diverso dell’energia per le ferrovie a
 
 corrente continua qualora sia attestata la differenza dei costi.
-3 Il consumo dell’energia viene rilevato dall’utente della rete. Quest’ultimo deve
 
-garantire la calibrazione e la sorveglianza dei dispositivi di misurazione installati sui
-propri veicoli nonché dimostrare che i valori vengono rilevati e registrati correttamente. Per i treni che circolano più volte con la stessa composizione e agli stessi
-orari è sufficiente procedere a misurazioni di riferimento durante il servizio normale.
-In mancanza di misurazioni, il gestore dell’infrastruttura determina il consumo di
-energia.
 RU 2000 1037
 RS 742.122
+Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
+salva la riserva dell'art. 4a (RU 2002 196).
 
 1
+2
 
 1
 
 742.122.4
 
-Art. 2
-
 Ferrovie
+
+3 Il consumo dell’energia viene rilevato dall’utente della rete. Quest’ultimo deve garantire la calibrazione e la sorveglianza dei dispositivi di misurazione installati sui
+propri veicoli, dimostrare la correttezza del rilevamento e della registrazione dei
+valori nonché la ripartizione di questi ultimi tra le fasce orarie a tariffa alta e bassa.
+Per i treni che circolano più volte con la stessa composizione e agli stessi orari è
+sufficiente procedere a misurazioni di riferimento durante il servizio normale. In
+mancanza di misurazioni, il gestore dell’infrastruttura determina i tassi di consumo
+di energia per ogni categoria di treno in funzione delle tkmL. Può determinare un
+tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.3
+
+Art. 2
 
 Stazioni nodali
 
@@ -110,18 +121,23 @@ Prestazioni complementari
 
 smistamento come prestazioni complementari, sono elencate nell’allegato 2.
 2 L’orario di servizio per le prestazioni complementari di smistamento nelle stazioni
+
 di smistamento è dalle 12.00 alle 4.00. Nelle stazioni di smistamento di confine le
 prestazioni complementari di smistamento si effettuano 24 ore su 24.
 3 Si considera come orario di servizio consueto su una data tratta il periodo di tempo
+
 compreso tra il primo e l’ultimo treno passeggeri riportato nell’orario ufficiale. Da
 lunedì a venerdì le tratte atte al traffico merci devono essere aperte di norma dalle
 4.00. Il servizio viene effettuato 24 ore su 24 sulle tratte elencate nell’allegato 3.
-
 Art. 4
 
 Pubblicazione
 
 1 Le pubblicazioni prescritte dall’articolo 10 capoverso 1 lettera d OARF:
+
+3
+
+2
 
 a.
 
@@ -131,7 +147,14 @@ b.
 
 presso l’Ufficio federale; e
 
+Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
+salva la riserva dell'art. 4a (RU 2002 196).
+
+Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
+
 c.
+
+742.122.4
 
 a richiesta degli interessati, devono essere loro inviate o messe a disposizione su un sito Internet da parte dell’impresa.
 
@@ -141,6 +164,12 @@ cherà come links nel proprio sito.
 3 Deve essere resa nota la base per il calcolo dei prezzi che devono essere fissati dal
 gestore dell’infrastruttura.
 
+Art. 4a4
+
+Disposizioni transitorie della modifica del 9 ottobre 2001
+
+La modifica del 9 ottobre 2001 si applica dal 1° gennaio 2002; per le prestazioni del
+traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del 18 dicembre 19955 sulle indennità, dal 1° gennaio 2003.
 Art. 5
 
 Entrata in vigore
@@ -148,11 +177,18 @@ Entrata in vigore
 Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo il
 1° gennaio 1999.
 
-2
+4
+5
+
+Introdotto dal n. I dell’O dell’Ufficio federale dei trasporti del 9 ott. 2001, in vigore dal
+1° gen. 2002 (RU 2002 196).
+RS 742.101.1
+
+3
 
 742.122.4
 
-Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
+Ferrovie
 
 Allegato 1
 (art. 2 cpv. 3)
@@ -222,6 +258,8 @@ Morges (N)
 Payerne
 Pfäffikon SZ
 
+4
+
 Pratteln
 Rapperswil
 Renens
@@ -253,11 +291,9 @@ Interlaken Ost (S)
 Luzern (S)
 Samedan (S)
 
-3
-
 742.122.4
 
-Ferrovie
+Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
 
 Allegato 2
 (art. 3 cpv. 1)
@@ -271,27 +307,27 @@ RB Limmattal (compreso l’impianto di smistamento di Zürich Mülligen)
 Olten RB (compresi gli impianti di smistamento di Olten Hammer e di Däniken)
 Rotkreuz
 
-4
-
-Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
-
-742.122.4
-
-Allegato 3
-(art. 3 cpv. 3)
-Il servizio si effettua 24 ore su 24 sulle tratte seguenti:
-La Plaine (frontiera) - Lausanne Triage - Biel/Bienne - Olten - Othmarsingen Heitersberg - RB Limmattal
-Lausanne Triage - Bern
-Vallorbe (frontiera) - Lausanne - Brig - Iselle (frontiera)
-Basel (frontiera) - Olten - Bern - Thun - Brig
-Basel (frontiera) - Bözberg - Othmarsingen - Rotkreuz - Giubiasco - Chiasso
-(frontiera)
-Giubiasco - Pino (frontiera)
-
 5
 
 742.122.4
 
+Ferrovie
+
+Allegato 36
+(art. 3 cpv. 3)
+Il servizio si effettua 24 ore su 24 sulle tratte seguenti:
+La Plaine (frontiera) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
+Heitersberg – RB Limmattal – Winterthur – Frauenfeld – Rorschach – Chur
+Lausanne Triage – Bern
+Vallorbe (frontiera) – Lausanne – Brig – Iselle (frontiera)
+Basel (frontiera) – Olten – Bern – Thun – Brig
+Basel (frontiera) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso
+(frontiera)
+Giubiasco – Pino (frontiera)
+
 6
 
-Ferrovie
+6
+
+Nuovo testo giusta il n. II dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
+salva la riserva dell'art. 4a (RU 2002 196).
