@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030801-fr-pdf-a.pdf"
+version: "2003-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 19 août 2003)
+du 20 septembre 1999 (Etat le 23 septembre 2003)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -52,6 +52,7 @@ autant que les volailles de chair aient été abattues entre le 1er janvier et l
 31 décembre 2000.4
 
 2 Le remboursement est calculé sur la charge douanière moyenne perçue durant la
+
 période d’engraissement sur les composants d’un mélange standard d’aliments pour
 volaille de chair.
 3 La consommation de fourrages est déterminée comme il suit:
@@ -86,9 +87,9 @@ chair abattues, la consommation d’aliments fourragers admise pour les reproduc
 
 produisant annuellement dans leur propre exploitation au moins 500 kg de volaille
 (poids vif) nourries au moyen de matières fourragères importées.
-5 Les demandes de remboursement doivent être adressées à l’Office fédéral de l’agri-
+5 Les demandes de remboursement doivent être adressées à l’Office fédéral de
+l’agriculture.
 
-culture.
 Art. 3
 
 Abrogation du droit en vigueur
@@ -117,8 +118,8 @@ La présente ordonnance entre en vigueur le 1er octobre 1999.
 
 [RO 1987 2621, 1988 1559, 1989 928 1225, 1992 790, 1993 1141 2066 2912,
 1994 396 808 1429 1750, 1995 3526 3692 4794 4855, 1996 580 1409 2415 2553 2757,
-1997 48 art. 11 ch. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723,
-1999 1063 1381 1448 2201]
+1997 48 art. 11 ch. 2 205 880 958 1631 2235, 1998 103 885 1462 1474 1835 2723, 1999
+1063 1381 1448 2201]
 [RO 1987 2592, 1989 1226]
 
 631.146.31
@@ -178,8 +179,8 @@ Couennes de porc, fraîches, réfrigérées
 49 99
 90 90
 0206.
-Abats comestibles des animaux des es30 91 pèces bovine, porcine et ovine, congelés
-49 91
+Abats comestibles des animaux des
+30 91 espèces bovine, porcine et ovine, con49 91 gelés
 0206. 41 91 Abats comestibles des animaux
 49 91 de l’espèce porcine, congelés
 0207.
@@ -212,20 +213,21 @@ Mise à jour selon le ch. I des O du DFF du 29 sept. 1999 (RO 1999 2706), du 30 
 1999 (RO 1999 3550), le ch. II de l’O du DFF du 10 déc. 1999 (RO 2000 209), le ch. I
 des O du DFF du 19 janv. 2000 (RO 2000 321), du 30 mars 2000 (RO 2000 1016), du
 7 avril 2000 (RO 2000 1133), du 24 mai 2000 (RO 2000 1432), du 29 juin 2000
-(RO 2000 1752), du 12 sept. 2000 (RO 2000 2483), du 29 sept. 2000 (RO 2000 2533),
-le ch. II de l’O du DFF du 5 déc. 2000 (RO 2001 129), le ch. I des O du DFF du 8 janv.
+(RO 2000 1752), du 12 sept. 2000 (RO 2000 2483), du 29 sept. 2000 (RO 2000 2533), le
+ch. II de l’O du DFF du 5 déc. 2000 (RO 2001 129), le ch. I des O du DFF du 8 janv.
 2001 (RO 2001 321), du 29 mars 2001 (RO 2001 984 1070), du 25 mai 2001
-(RO 2001 1487), du 29 juin 2001 (RO 2001 1651), du 31 juillet 2001 (RO 2001 1974),
-du 28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448), du 29 oct. 2001
-(RO 2001 2556), du 29 nov. 2001 (RO 2001 2980), du 23 nov. 2001 (RO 2001 3077),
-du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
-(RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002 (RO 2002 1473
-1475), du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août
-2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000), du 30 sept. 2002
-(RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 2002 (RO 2003 135), du
-28 fév. 2003 (RO 2003 467), du 9 mai 2003 (RO 2003 1194), du 30 mai 2003
-(RO 2003 1559), du 5 juin 2003 (RO 2003 1636), du 30 juin 2003 (RO 2003 2178) et du
-29 juillet 2003 (RO 2003 2573).
+(RO 2001 1487), du 29 juin 2001 (RO 2001 1651), du 31 juillet 2001 (RO 2001 1974), du
+28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448), du 29 oct. 2001 (RO
+2001 2556), du 29 nov. 2001 (RO 2001 2980), du 23 nov. 2001 (RO 2001 3077), du 20
+déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
+(RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002 (RO 2002 1473 1475),
+du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août 2002 (RO
+2002 2711), du 13 sept. 2002 (RO 2002 3000), du 30 sept. 2002
+(RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 2002 (RO 2003 135), du 28
+fév. 2003 (RO 2003 467), du 9 mai 2003 (RO 2003 1194), du 30 mai 2003
+(RO 2003 1559), du 5 juin 2003 (RO 2003 1636), du 30 juin 2003 (RO 2003 2178),
+du 29 juillet 2003 (RO 2003 2573), du 31 juillet 2003 (RO 2003 2674) et du 29 août 2003
+(RO 2003 3367).
 
 3
 
@@ -258,17 +260,11 @@ destinés à l’industrie
 alimentaire, pour la production de jaunes
 d’œufs liquides entrant
 dans la fabrication de
-mayonnaise, sauces à
-salade ou produits
-similaires au sens des
-art. 114 à 117 de
-l’ordonnance sur les
-denrées alimentaires8
-fabrication de mayonnaise, sauces à salade
-ou produits similaires
-au sens des art. 114 à
-117 de l’ordonnance sur
-les denrées alimentaires
+produits du numéro de
+tarif 2103.9000
+pour la fabrication de
+produits du numéro de
+tarif 2103.9000
 pour la fabrication de
 fourrages pour animaux
 autres que de rentea
@@ -317,46 +313,42 @@ Oranges amères, non enveloppées, en
 10 00 chargements à découvert
 0811.
 Fruits, non cuits ou cuits à l’eau ou à la
-*10 00 vapeur, congelés, non additionnés de su*20 90 cre ou d’autres édulcorants, en gros
+*10 00 vapeur, congelés, non additionnés de
+*20 90 sucre ou d’autres édulcorants, en gros
 *90 10
 a
+
+50.—
 
 20.––
 35.—
 1.—
 
 1.—
-
 —.10
 2.—
 3.—
 10.—
-
-Remarques
-
-0811.
-
-4
-
-50.—
 
 Sont considérés comme animaux de rente : les animaux des espèces chevaline, bovine,
 porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
 
 *
 
-8
+0811.
+
+4
 
 Taux du droit
 Fr. par 100
 kg brut
 
+Remarques
+
 L’admission au taux réduit est subordonnée à la condition que les fruits
 10 00 subissent un processus de fabrication. Un simple transvasement dans des
 20 90 récipients plus petits n’est pas réputé mise en œuvre au sens de l’ordonnance.
 90 10
-
-RS 817.02
 
 631.146.31
 
@@ -384,8 +376,11 @@ Froment (blé) dur, non dénaturé
 
 pour la fabrication
 d’assaisonnements,
-d’hydrolysats de protéines, de soupes, de sauces, de préparations vitaminées et d’enzymes
-pour les fourrages
+d’hydrolysats de protéines, de soupes, de
+sauces, de préparations
+vitaminées et
+d’enzymes pour les
+fourrages
 pour la fabrication de
 blé soufflé et grillé
 pour la fabrication de
@@ -578,32 +573,31 @@ Farine industrielle de froment, non
 Farine industrielle de froment, non
 00 29 dénaturée
 1102.
-Farines de céréales autres que de froment (blé) ou de méteil
+Farines de céréales autres que de froment
+(blé) ou de méteil
 10 19 – de seigle, non dénaturée
+pour usages techniques
 10 29 – de seigle, non dénaturée
+pour usages techniques
 20 11 – de maïs, non dénaturée
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 30 11 – de riz, non dénaturée
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 90 10 – de triticale, non dénaturée
+pour usages techniques
 90 29 – d’autres céréales, non dénaturées
-
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 *
 
 1101.
 
 6
-
-pour usages techniques
-pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
 
 Taux du droit
 Fr. par 100
@@ -706,8 +700,6 @@ humaine sans résidus
 pour l’affouragement
 pour usages techniques
 
-10.—
-
 19 99 – – – d’autres céréales
 – agglomérés sous forme de pellets
 20 19 – – de froment (blé)
@@ -748,7 +740,7 @@ pour l’affouragement
 10.—
 4.50
 4.50
-
+10.—
 10.—
 40.—
 40.—
@@ -806,26 +798,27 @@ en flocons ou moulus
 
 Emploi
 
+Taux du droit
+Fr. par 100
+kg brut
+
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 pour usages techniques
 
-Taux du droit
-Fr. par 100
-kg brut
-
-10.—
 10.—
 
-pour l’alimentation humaine sans résidus pour
-l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 pour la fabrication de
 denrées alimentaires
 avec résidus pour
 l’affouragement
 pour la fabrication de
-produits de mouture finis pour l’alimentation
+produits de mouture
+finis pour l’alimentation
 humaine
 pour l’alimentation
 humaine sans résidus
@@ -834,6 +827,15 @@ pour la fabrication de
 corn-flakes
 
 16.20
+
+10.—
+
+15.60
+
+—.60
+
+10.—
+4.50
 
 pour usages techniques
 
@@ -867,21 +869,14 @@ pour l’alimentation
 humaine, mais pas pour
 dégraissage partiel
 pour dégraissage partiel
-pour l’alimentation humaine
+pour l’alimentation
 
 4.00
-
-15.60
-
-—.60
-
-10.—
-4.50
 
 40.—
 
 10.—
-20.40
+18.—
 
 10.—
 10.—
@@ -930,7 +925,6 @@ Amidons et fécules
 Fèves de soja
 00 23
 00 24
-
 1206.
 
 Graines de tournesol
@@ -941,27 +935,21 @@ Graines de tournesol
 
 Emploi
 
-Taux du droit
-Fr. par 100
-kg brut
-
+humaine
 pour usages techniques
 
-10.—
-
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-pour l’alimentation humaine sans résidus pour
-l’affouragement
-
-1.50
-
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-pour l’alimentation humaine sans résidus pour
-l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 pour la fabrication de
 denrées alimentaires
 avec résidus pour
@@ -980,24 +968,29 @@ techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
-extraction d’huile et fabrication de mayonnaise, sauces à salade
-ou produits similaires
-au sens des art. 114 à
-117 de l’ordonnance sur
-les denrées alimentaires
-extraction d’huile et fabrication de mayonnaise, sauces à salade
-ou produits similaires
-au sens des art. 114 à
-117 de l’ordonnance sur
-les denrées alimentaires
+pour l’extraction d’huile
+et la fabrication de
+produits du numéro de
+tarif 2103.9000
+pour l’extraction d’huile
+et la fabrication de
+produits du numéro de
+tarif 2103.9000
+
+Taux du droit
+Fr. par 100
+kg brut
 
 10.—
 
 1.50
 10.—
 
-7.70
-8.75
+1.50
+10.—
+
+6.10
+7.15
 1.85
 
 1.—
@@ -1007,7 +1000,7 @@ les denrées alimentaires
 1.—
 1.—
 1.—
-—10
+—.10
 
 —.10
 
@@ -1037,6 +1030,51 @@ Saindoux, fondus ou pressés
 00 19
 00 19 Saindoux
 
+00 18 Graisses de porc (y compris le saindoux)
+00 19 et graisses de volailles
+00 28
+00 29
+1502.
+Graisses des animaux des espèces
+00 91 bovine, ovine ou caprine, brutes ou
+00 99 fondues, même pressées ou extraites
+à l’aide de solvants
+00 91
+00 99
+1503.
+Stéarine solaire, huile de saindoux,
+00 91 oléostéarine, oléomargarine et huile de
+00 99 suif, non émulsionnées
+1504.
+Graisses et huiles et leurs fractions, de
+10 98 poissons ou de mammifères marins,
+10 99 même raffinées, mais non chimiquement
+20 91 modifiées
+20 99
+30 91
+30 99
+1504.
+Huile de foie de morue
+10 91
+1506.
+
+Autres graisses et huiles animales et
+00 91 leurs fractions, même raffinées, mais non
+00 99 chimiquement modifiées
+1507.
+Huile de soja et ses fractions,
+90 98 semi-raffinées, mais non chimiquement
+modifiées
+10 90 – même raffinées
+90 18
+90 19
+90 98
+90 99
+– semi-raffinées
+– raffinées
+
+10
+
 Emploi
 
 pour la litière dans les
@@ -1059,44 +1097,33 @@ kg brut
 
 20.—
 
-auxiliaire pour la production de jambon
-00 18 Graisses de porc (y compris le saindoux) pour usages techniques
-00 19 et graisses de volailles
-00 28
-00 29
-1502.
-Graisses des animaux des espèces
-pour la fabrication de
-00 91 bovine, ovine ou caprine, brutes ou
-graisses alimentaires
-00 99 fondues, même pressées ou extraites
-à l’aide de solvants
-00 91
+auxiliaire pour la
+production de jambon
 pour usages techniques
-00 99
-1503.
-Stéarine solaire, huile de saindoux,
-pour usages techniques
-00 91 oléostéarine, oléomargarine et huile de
-00 99 suif, non émulsionnées
-1504.
-Graisses et huiles et leurs fractions, de
-pour usages techniques
-10 98 poissons ou de mammifères marins,
-10 99 même raffinées, mais non chimiquement
-20 91 modifiées
-20 99
-30 91
-30 99
-1504.
-Huile de foie de morue
-pour l’alimentation des
-10 91
-animaux
 
 20.—
 
-1506.
+pour la fabrication de
+graisses alimentaires
+
+15.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour l’alimentation des
+animaux
+
+1.—
 
 pour usages techniques
 
@@ -1109,32 +1136,7 @@ pour usages techniques
 
 139.70
 
-Autres graisses et huiles animales et
-00 91 leurs fractions, même raffinées, mais
-00 99 non chimiquement modifiées
-1507.
-Huile de soja et ses fractions,
-90 98 semi-raffinées, mais non chimiquement
-modifiées
-10 90 – même raffinées
-90 18
-90 19
-90 98
-90 99
-– semi-raffinées
-– raffinées
-
-10
-
 1.––
-
-15.—
-
-1.—
-1.—
-1.—
-
-1.—
 
 1.––
 
@@ -1155,15 +1157,10 @@ Fractions de l’huile de soja, non chimi*90 18 quement modifiées, ayant un poi
 *90 19 de fusion situé au-dessus de celui de
 l’huile de soja
 1507/
-Graisses et huiles végétales, brutes
-1515
-
-1507/
+Graisses et huiles végétales
 1515
 
 1508.
-
-Graisses et huiles végétales, raffinées
 
 Huile d’arachide et ses fractions, même
 10 90 raffinées, mais non chimiquement
@@ -1187,7 +1184,13 @@ Huile d’olive et ses fractions, même
 10 99 modifiées
 90 91
 90 99
-
+1510.
+Autres huiles et leurs fractions, obtenues
+00 91 exclusivement à partir d’olives, même
+00 99 raffinées, mais non chimiquement
+modifiées et mélanges de ces huiles ou
+fractions avec des huiles ou fractions du
+no 1509
 *
 
 Emploi
@@ -1199,18 +1202,9 @@ kg brut
 pour la fabrication de
 graisses et d’huiles
 alimentaires
-pour raffinage et fabrication de mayonnaise,
-sauces à salade ou produits similaires au sens
-des art. 114 à 117 de
-l’ordonnance sur les
-denrées alimentaires
 pour la fabrication de
-mayonnaise, sauces à
-salade ou produits
-similaires au sens des
-art. 114 à 117 de
-l’ordonnance sur les
-denrées alimentaires
+produits du numéro de
+tarif 2103.9000
 pour usages techniques
 
 pour la fabrication de
@@ -1220,18 +1214,19 @@ pour la fabrication de
 graisses et d’huiles
 alimentaires
 
-pour usages techniques
-
 1.—
-
-1.—
-
 1.—
 
 139.70
 
+pour usages techniques
+
 142.70
 148.—
+1.—
+
+pour usages techniques
+
 1.—
 
 Remarques
@@ -1255,15 +1250,8 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-1510.
-
-Autres huiles et leurs fractions, obtenues
-00 91 exclusivement à partir d’olives, même
-00 99 raffinées, mais non chimiquement
-modifiées et mélanges de ces huiles ou
-fractions avec des huiles ou fractions du
-no 1509
 1511.
+
 Huile de palme et ses fractions,
 90 98 semi-raffinées, mais non chimiquement
 modifiées
@@ -1297,26 +1285,33 @@ de celui des huiles de tournesol ou de
 carthame
 *19 18 – semi-raffinées
 *19 19 – raffinées
-
+1513.
+Huiles de coco (huile de coprah), de
+11 90 palmiste ou de babassu et leurs fractions,
+19 18 même raffinées, mais non chimiquement
+19 19 modifiées
+19 98
+19 99
+21 90
+29 18
+29 19
+29 98
+29 99
 *
 
 1511.
 
 Emploi
 
+pour la fabrication de
+graisses et d’huiles
+alimentaires
+pour usages techniques
+
 Taux du droit
 Fr. par 100
 kg brut
 
-pour usages techniques
-
-1.—
-
-pour la fabrication de
-graisses et d’huiles
-alimentaires
-pour usages techniques
-
 139.70
 1.—
 
@@ -1337,8 +1332,12 @@ pour usages techniques
 pour la fabrication de
 graisses et d’huiles
 alimentaires
+
+pour usages techniques
+
 142.70
 148.—
+1.—
 
 Remarques
 
@@ -1359,29 +1358,8 @@ No du tarif
 
 Désignation de la marchandise
 
-1513.
-
-Huiles de coco (huile de coprah), de
-pour usages techniques
-palmiste ou de babassu et leurs fractions,
-même raffinées, mais non chimiquement
-modifiées
-
-11 90
-19 18
-19 19
-19 98
-19 99
-21 90
-29 18
-29 19
+19 98 – semi-raffinées
 29 98
-29 99
-19 98
-29 98
-
-– semi-raffinées
-
 *29 18 Fractions de l’huile de babassu, non
 *29 19 chimiquement modifiées, ayant un point
 de fusion situé au-dessus de celui de
@@ -1441,8 +1419,6 @@ Taux du droit
 Fr. par 100
 kg brut
 
-1.—
-
 157.70
 
 142.70
@@ -1473,7 +1449,8 @@ Emploi
 – semi-raffinées
 
 pour la fabrication de
-graisses et d’huiles alimentaires
+graisses et d’huiles
+alimentaires
 
 Taux du droit
 Fr. par 100
@@ -1510,7 +1487,8 @@ huiles de coco et de palmiste
 raffinées, mais non autrement préparées
 1517.
 Mélanges ou préparations alimentaires
-90 61/ de graisses ou d’huile animales ou vé90 99 gétales ou de fractions de différentes
+90 61/ de graisses ou d’huile animales ou
+90 99 végétales ou de fractions de différentes
 graisses ou huiles, à l’état liquide
 1518.
 Mélanges d’huiles végétales non
@@ -1587,9 +1565,7 @@ Désignation de la marchandise
 Grains de céréales, concassés et préparés pour la fabrication de
 corn-flakes et produits
 similaires
-Cornichons, en récipients excédant
-pour la mise en œuvre
-50 kg
+Cornichons, en récipients excédant 50 kg pour la mise en œuvre
 industrielle
 Oignons perlés, en récipients excédant
 pour la mise en œuvre
@@ -1601,17 +1577,18 @@ en récipients de plus de 50 kg
 industrielle
 Pulpes, purées et concentrés de tomates, pour la mise en œuvre
 en récipients de plus de 5 kg, d’une
-et conditionnement
-teneur en extrait sec de 25 % en poids ou dans des récipients
-plus, composés de tomates et d’eau,
-hermétiquement fermés
+et conditionnement dans
+teneur en extrait sec de 25 % en poids ou des récipients hermétiplus, composés de tomates et d’eau,
+quement fermés
 même additionnés de sel ou
 n’excédant pas 5 kg
 d’assaisonnement
-ainsi que fabrication industrielle de poudre de
-tomates
-Pulpes de tomates, d’une teneur en expour la fabrication de
-trait sec de 7 à 10 % en poids
+ainsi que fabrication
+industrielle de poudre
+de tomates
+Pulpes de tomates, d’une teneur en
+pour la fabrication de
+extrait sec de 7 à 10 % en poids
 sauces prêtes à la
 consommation
 Légumes à cosse, écossés, précuits ou
@@ -1695,14 +1672,14 @@ Remarques
 
 1904.
 
-9
+8
 
 Emploi
 
 Marchandises de la Communauté européenne, de l’Association européenne
 90 90 de libre-échange et des pays bénéficiaires de préférences selon l’ordonnance
 du 27 juin 1995 sur les droits de douane applicables aux marchandises dans
-le trafic avec les Etats ayant conclu des accords de libre-échange9: Fr. 4.80.
+le trafic avec les Etats ayant conclu des accords de libre-échange8: Fr. 4.80.
 
 RS 632.319
 
@@ -1747,12 +1724,8 @@ kg brut
 Sauces
 
 pour la fabrication de
-mayonnaise, sauces à
-salade ou produits
-similaires au sens des
-art. 114 à 117 de
-l’ordonnance sur les
-denrées alimentaires
+produits du numéro de
+tarif 2103.9000
 2106.
 Hydrolysats de protéines et autolysats de pour la mise en œuvre
 *90 30 levure
@@ -1784,13 +1757,15 @@ Alcool éthylique non dénaturé d’un titre acheminement direct
 90 10 alcoométrique volumique de moins de
 à alcosuisse, centre de
 80 % vol
-profits de la Régie fédérale des alcools, pour
-réserves obligatoires
+profits de la Régie
+fédérale des alcools,
+pour réserves obligatoires
 2302.
 Sons de froment
 pour usages diététiques
 30 10
-pour l’alimentation humaine
+pour l’alimentation
+humaine
 30 10 Sons de malt de froment, aromatisés
 adjuvant de panification
 
@@ -1868,11 +1843,10 @@ pour l’utilisation
 comme solvant, pour
 raffinage ou synthèse
 pour la fabrication de
-produits auxiliaires
-pour l’industrie textile,
-ainsi que pour
-l’enduction de papiers
-dits «autocopiants»
+produits auxiliaires pour
+l’industrie textile, ainsi
+que pour l’enduction de
+papiers dits «autocopiants»
 pour la mise en œuvre
 
 exempt
@@ -1914,7 +1888,8 @@ butadiène-acrylonitrile
 3920.
 Autres plaques, feuilles et pellicules en
 10 00/ matières plastiques non alvéolaires,
-71 90 autres qu’en fibre vulcanisée, non ren73 00/ forcées ni stratifiées ni pareillement
+71 90 autres qu’en fibre vulcanisée, non
+73 00/ renforcées ni stratifiées ni pareillement
 99 00 associées à d’autres matières, sans
 support
 
@@ -1975,8 +1950,8 @@ kg brut
 29 00
 4705.
 
-Pâtes mi-chimiques de bois, obtenues
-00 00 par traitement chimique, thermique et
+Pâtes mi-chimiques de bois, obtenues par
+00 00 traitement chimique, thermique et
 mécanique (CTMP = Chemical ThermoMecanical Pulp)
 4810.
 Carton en cellulose, en rouleaux, d’un
@@ -2077,8 +2052,9 @@ No du tarif
 Désignation de la marchandise
 
 Batiste, calicot, cambric, mousseline,
-11 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, d’un poids n’excédant pas 60
-g par m2
+11 00/ nansouk, percale et voile, tissées, de
+19 00 coton, écrus, d’un poids n’excédant pas
+60 g par m2
 
 Emploi
 
@@ -2099,7 +2075,8 @@ broderie industrielle
 20.—
 
 pour la fabrication de
-cordes, cordelettes, rubans et sangles
+cordes, cordelettes,
+rubans et sangles
 pour le guipage
 
 40.—
@@ -2112,7 +2089,8 @@ pour le guipage
 5208.
 
 Batiste, calicot, cambric, mousseline,
-11 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, d’un poids supérieur à 60 g
+11 00/ nansouk, percale et voile, tissées, de
+19 00 coton, écrus, d’un poids supérieur à 60 g
 par m2, mais n’excédant pas 120 g par
 m2
 
@@ -2149,8 +2127,8 @@ Fils de filaments synthétiques (autres
 10 00 que les fils à coudre), en polyamide,
 41 00 écrus, blanchis ou matés en blanc, non
 51 00 texturés, simples, de 16,7 décitex ou
-moins, non conditionnés pour la vente
-au détail
+moins, non conditionnés pour la vente au
+détail
 5402.
 Fils de multifilaments, écrus, blanchis
 20 00 ou teints à la buse, d’un titre compris
