@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/19"
 title: "Verordnung vom 7. Dezember 1998 über den Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)"
 short: "SV"
 lang: "de"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/19/20011108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-19-20011108-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/19/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-19-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -113,9 +113,9 @@ Kriterien zur Qualitätseinstufung
 
 Ziegengattung bilden das Alter, die Fleischigkeit und das Fettgewebe. Es können
 auch wissenschaftlich anerkannte Kriterien der Fett- und Fleischqualität herangezogen werden.
-2 Kriterium für die Qualitätseinstufung von geschlachteten Tieren der Schweinegattung bildet die Fleischigkeit. Es können auch wissenschaftlich anerkannte Kriterien
-der Fett- und Fleischqualität herangezogen werden.
+2 Kriterium für die Qualitätseinstufung von geschlachteten Tieren der Schweine-
 
+gattung bildet die Fleischigkeit. Es können auch wissenschaftlich anerkannte Kriterien der Fett- und Fleischqualität herangezogen werden.
 Art. 6
 
 Einschätzungs- und Klassifizierungssysteme
@@ -123,15 +123,17 @@ Einschätzungs- und Klassifizierungssysteme
 1 Das Bundesamt für Landwirtschaft (Bundesamt) legt in einer Verordnung anhand
 
 der Kriterien nach Artikel 5 Einschätzungs- und Klassifizierungssysteme fest.
-2 Das Bundesamt bezeichnet in einer Verordnung die technischen Geräte sowie de-
+2 Das Bundesamt
 
-ren Anwendung und Überwachung.
+bezeichnet in einer Verordnung die technischen Geräte sowie
+deren Anwendung und Überwachung.
+
 3
 
 2
 
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000
-401).
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
+(AS 2000 401).
 
 Schlachtviehverordnung
 
@@ -220,15 +222,14 @@ Marktabräumungsanteile
 stabe a Ziffern 1 und 3 sind gemäss ihrem Anteil an den 95 Prozent für nicht verkaufte Schlachttiere bei der Marktabräumung in Schlachtbetrieben übernahmepflichtig.
 2 Zollkontingentanteilsinhaber bzw. -inhaberinnen nach Artikel 19 Absatz 1 Buchstabe a Ziffer 2 und Buchstabe c Ziffer 2 sind gemäss ihrem Anteil an den 5 Prozent
 bzw. grundsätzlich an den 10 Prozent für nicht frei verkaufte Tiere ab überwachten
-öffentlichen Märkten übernahmepflichtig. Während der Periode der Weidelämmervermarktung können Zollkontingentanteilsinhaber bzw. -inhaberinnen nach Artikel
-19 Absatz 1 Buchstabe c Ziffer 1 gemäss ihrem Anteil an den 90 Prozent für nicht
-verkaufte Schlachtschafe und Schlachtlämmer ab überwachten öffentlichen Märkten
-übernahmepflichtig werden.
+öffentlichen Märkten übernahmepflichtig. Während der Periode der Weidelämmervermarktung können Zollkontingentanteilsinhaber bzw. -inhaberinnen nach Artikel 19 Absatz 1 Buchstabe c Ziffer 1 gemäss ihrem Anteil an den 90 Prozent für
+nicht verkaufte Schlachtschafe und Schlachtlämmer ab überwachten öffentlichen
+Märkten übernahmepflichtig werden.
 3 Zollkontingentanteilsinhaber bzw. -inhaberinnen nach Artikel 19 Absatz 1 Buchstabe d sind gemäss ihrem Anteil an den 100 Prozent für nicht verkaufte Schlachttiere bei der Marktabräumung in Schlachtbetrieben übernahmepflichtig.
-4 Die Marktabräumungsanteile werden den Zollkontingentanteilsinhabern bzw.
--inhaberinnen gleichzeitig mit der Zuteilung der Zollkontingentsanteile in Prozenten
-verfügt.
+4 Die Marktabräumungsanteile werden den Zollkontingentanteilsinhabern bzw. -in-
 
+haberinnen gleichzeitig mit der Zuteilung der Zollkontingentsanteile in Prozenten
+verfügt.
 Art. 11
 
 Sicherstellung für die Marktabräumung
@@ -247,9 +248,10 @@ Einlagerungs- und Verbilligungsaktionen
 1 Bei Einlagerungsaktionen wird das freiwillige Einfrieren von Fleisch von Tieren
 
 der Rindvieh- und Schweinegattung mit Beiträgen aus dem Fleischfonds finanziert.
-2 Bei Verbilligungsaktionen werden Stotzen von grossem Schlachtvieh für die Troc-
+2 Bei Verbilligungsaktionen werden Stotzen von grossem Schlachtvieh für die Tro-
 
-kenfleischproduktion, Schweineschinken für die Rohschinkenproduktion und Bankfleisch für die Verarbeitung mit Beiträgen aus dem Fleischfonds verbilligt.
+ckenfleischproduktion, Schweineschinken für die Rohschinkenproduktion und
+Bankfleisch für die Verarbeitung mit Beiträgen aus dem Fleischfonds verbilligt.
 3 Die Einlagerungsbeiträge richten sich nach dem Qualitäts- und Gewichtsverlust
 
 sowie den Lagerkosten und dürfen einen Drittel des Marktwertes, den das landwirtschaftliche Erzeugnis im Zeitpunkt der Einlagerung darstellt, nicht übersteigen.
@@ -283,7 +285,7 @@ Zollkontingent Nr. 5 «rotes Fleisch»
 folgende Teilzollkontingente (T-K) aufgeteilt:
 a.
 
-T-K Nr. 5.1: luftgetrocknetes Trockenfleisch (Carne secca / Bresaola);
+T-K Nr. 5.1: luftgetrocknetes Trockenfleisch (Carne secca/Bresaola);
 
 b.
 
@@ -489,12 +491,11 @@ Zahl der Schlachtungen sowie die entsprechenden Schlachtgewichte. Die Zahl der
 Schlachtungen ist vom Fleischkontrolleur zu bestätigen, die Schlachtgewichte vom
 Schlachtbetrieb oder einer vom Kanton oder von der Gemeinde bestimmten Person.7
 
-4
-
+6
 7
 
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000
-401).
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
+(AS 2000 401).
 Fassung des Satzes gemäss Ziff. I der V vom 10. Dez. 2000, in Kraft seit 1. März 2001
 (AS 2001 314).
 
@@ -512,7 +513,8 @@ geltend gemacht werden. Als Inlandleistung gilt nur der erstmalige freie Kauf ab
 
 der Eigentümerin der zugeschnittenen Rindsbinden im Zeitpunkt der Einsalzung als
 Inlandleistung geltend gemacht werden. Als zugeschnittene, eingesalzene Rindsbinden können nur ganze zugeschnittene Eckstücke, Unterspälten und Fische (runder
-Mocken) angerechnet werden. Die Einsalzmeldungen an die beauftragte Organisation erfolgen wöchentlich, spätestens am Montag der der Einsalzung folgenden Woche.
+Mocken) angerechnet werden. Die Einsalzmeldungen an die beauftragte Organisation erfolgen wöchentlich, spätestens am Montag der der Einsalzung folgenden
+Woche.
 5 Die Menge der Zukäufe von Nierstücken nach Absatz 1 Buchstabe a Ziffer 3 kann
 
 nur durch die direkt zukaufende Person als Inlandleistung geltend gemacht werden.
@@ -561,9 +563,11 @@ Art. 22
 
 Zuteilung auf Grund einer Inlandleistung
 
-1 Die Zollkontingentsanteile bei Geflügelfleisch werden auf Grund einer Inlandlei-
+1 Die Zollkontingentsanteile bei Geflügelfleisch werden auf Grund einer
 
-stung zugeteilt.
+Inland-
+
+leistung zugeteilt.
 2 Als Inlandleistung gilt die Menge der regelmässigen, kontrollierten, direkten Zu-
 
 käufe (nachfolgend: Zukäufe) von inländischem Geflügelfleisch nach Schlachtgewicht ab inländischen Schlachtbetrieben, einschliesslich Innereien, ausgenommen
@@ -585,8 +589,7 @@ Art. 23
 
 1 Für Einfuhren zum Kontingentszollansatz (KZA) muss die Inlandleistung bis Ende
 
-der entsprechenden Kontingentsperiode erfüllt werden. Mehrbezüge an Inlandleistungen, die das Übernahmeverhältnis übersteigen, können nicht als Inlandleistung
-auf die folgende Kontingentsperiode angerechnet werden.
+der entsprechenden Kontingentsperiode erfüllt werden. Mehrbezüge an Inlandleistungen, die das Übernahmeverhältnis übersteigen, können nicht als Inlandleistung auf die folgende Kontingentsperiode angerechnet werden.
 2 Das Eidgenössische Volkswirtschaftsdepartement setzt jährlich das Verhältnis von
 
 Zukäufen zu eingeführtem Geflügelfleisch fest. Es stützt sich dabei für die Zukäufe
@@ -598,7 +601,9 @@ Art. 24
 
 Vertragliche Regelung der Inlandleistung
 
-Die Importeure und Importeurinnen können unter sich die Erfüllung der Inlandleistung frei regeln. Die Vertragsparteien müssen dies dem Bundesamt mindestens einen Monat vor Beginn der Kontingentsperiode mit Beilage der entsprechenden Verträge melden.
+Die Importeure und Importeurinnen können unter sich die Erfüllung der Inlandleistung frei regeln. Die Vertragsparteien müssen dies dem Bundesamt mindestens
+einen Monat vor Beginn der Kontingentsperiode mit Beilage der entsprechenden
+Verträge melden.
 Art. 25
 
 Ersatzabgabe
@@ -691,7 +696,7 @@ Teilzollkontingente
 Die folgenden Teilzollkontingente werden versteigert:
 a.
 
-luftgetrocknetes Trockenfleisch (Carne secca / Bresaola);
+luftgetrocknetes Trockenfleisch (Carne secca/Bresaola);
 
 b.
 
@@ -730,11 +735,6 @@ zweiten Drittel 90 Tage und den dritten Drittel 120 Tage nach Rechtskraft des Zu
 
 KZA nicht zulässig.
 
-6. Abschnitt: Verzicht auf die Verteilung bei Teilzollkontingenten
-Art. 33
-1 Bei Pâtés und Fleischgranulaten zur industriellen Herstellung von Fertigsuppen
-
-und -saucen (ex 1602.2071, ex 1602.4191, ex 1602.4210, ex 1602.4910,
 13
 
 Fassung gemäss Ziff. I der V vom 10. Dez. 2000, in Kraft seit 1. März 2001
@@ -746,17 +746,20 @@ Fassung gemäss Ziff. I der V vom 10. Dez. 2000, in Kraft seit 1. März 2001
 
 Landwirtschaft
 
-ex 1602.5091, ex 1602.9011, ex 0210.1991, ex 0210.2010, ex 0210.9011 und
-ex 0210.9012), bei Fleisch und geniessbaren Schlachtnebenprodukten getrocknet
+6. Abschnitt: Verzicht auf die Verteilung bei Teilzollkontingenten
+Art. 33
+1 Bei Pâtés und Fleischgranulaten zur industriellen Herstellung von Fertigsuppen
+und -saucen (ex 1602.2071, ex 1602.4191, ex 1602.4210, ex 1602.4910,
+ex 1602.5091, ex 1602.9011, ex 0210.1991, ex 0210.2010, ex 0210.9911 und
+ex 0210.9912)14, bei Fleisch und geniessbaren Schlachtnebenprodukten getrocknet
 und geniessbarem Mehl und Pulver von Fleisch und Schlachtnebenprodukten
-von Geflügel (ex 0210.9031/9089) und bei Diät- und Kindernährmittel
-(ex 1602.3110/3990) der Teilzollkontingente Nrn. 5.7 und 6.4 wird auf eine Regelung zur Verteilung verzichtet.14
+von Geflügel (ex 0210.9931/9989)15 und bei Diät- und Kindernährmittel
+(ex 1602.3110/3990) der Teilzollkontingente Nrn. 5.7 und 6.4 wird auf eine Regelung zur Verteilung verzichtet.16
 2 Bei genusstauglichen Schlachtnebenprodukten für die Tiernahrungskonservenin-
 
-dustrie und für die Herstellung von Gelatine (ex 0206.3091, ex 0206.4191 und ex
-0206.4991) des Teilzollkontingents Nr. 5.7 wird auf eine Regelung zur Verteilung
-verzichtet. Die Einfuhren unterliegen den Reversbestimmungen von Artikel 18 des
-Zollgesetzes15.
+dustrie und für die Herstellung von Gelatine (ex 0206.3091, ex 0206.4191 und
+ex 0206.4991) des Teilzollkontingents Nr. 5.7 wird auf eine Regelung zur Verteilung verzichtet. Die Einfuhren unterliegen den Reversbestimmungen von Artikel 18
+des Zollgesetzes17.
 
 6. Kapitel: Übertragung von Aufgaben
 Art. 34
@@ -766,6 +769,14 @@ Ausschreibung
 1 Das Bundesamt überträgt folgende Aufgaben an eine oder mehrere private Organi-
 
 sationen:
+
+14
+15
+16
+17
+
+12
+
 a.
 
 die Qualitätseinstufung von geschlachteten Tieren der Rindvieh-, Schweine-,
@@ -783,31 +794,33 @@ Rindvieh- und Schafgattung,
 2. Marktabräumung in Schlachtbetrieben für Tiere der Rindvieh-, Schweine- und Pferdegattung, sowie für Gitzi,
 3. Einlagerungsaktionen für Fleisch von Tieren der Rindvieh- und
 Schweinegattung,
-4. Verbilligungsaktionen für Stotzen von grossem Schlachtvieh, Schweineschinken und Bankfleisch, und
-5. Zusammenstellung der Unterlagen für die Auszahlungen der Beiträge
-durch das Bundesamt;
 
-d.
-
-die Erfassung der Gesuche um Zollkontingentsanteile nach Artikel 20 und
-die Durchführung der entsprechenden Kontrollen.
-
-2 Das Bundesamt schreibt die Leistungsaufträge im Handelsamtsblatt aus.
-
-14
-15
-
-12
-
+Tarifnummern gemäss Anhang Ziff. 18 der V vom 3. Juli 2001, in Kraft seit
+1. Jan. 2002 (AS 2001 2091).
+Tarifnummer gemäss Anhang Ziff. 18 der V vom 3. Juli 2001, in Kraft seit
+1. Jan. 2002 (AS 2001 2091).
 Fassung gemäss Ziff. I der V vom 10. Dez. 2000, in Kraft seit 1. März 2001
 (AS 2001 314).
 SR 631.0
 
 Schlachtviehverordnung
 
-Art. 35
+4.
+5.
+d.
 
 916.341
+
+Verbilligungsaktionen für Stotzen von grossem Schlachtvieh, Schweineschinken und Bankfleisch, und
+Zusammenstellung der Unterlagen für die Auszahlungen der Beiträge
+durch das Bundesamt;
+
+die Erfassung der Gesuche um Zollkontingentsanteile nach Artikel 20 und
+die Durchführung der entsprechenden Kontrollen.
+
+2 Das Bundesamt schreibt die Leistungsaufträge im Handelsamtsblatt aus.
+
+Art. 35
 
 Leistungsaufträge
 
@@ -819,15 +832,15 @@ verlangten Leistungen sind im Vertrag geregelt.
 3 Die Auftragnehmerinnen sind rechtlich, organisatorisch und finanziell unabhängig
 von den einzelnen Organisationen und Unternehmungen der Fleischwirtschaft.
 4 Die Auftragnehmerinnen unterstehen der Aufsicht des Bundesamtes.
-5 Die Eidgenössische Finanzkontrolle überprüft jährlich die wirtschaftliche Aufga-
+5 Die
 
-benerfüllung durch die beauftragte(n) Organisation(en).
+Eidgenössische Finanzkontrolle überprüft jährlich die wirtschaftliche Aufgabenerfüllung durch die beauftragte(n) Organisation(en).
 Art. 36
 
 Vergabe der Leistungsaufträge
 
 Die Vergaben haben im offenen Verfahren zu erfolgen. Sie richten sich nach dem
-3. Kapitel der Verordnung vom 11. Dezember 199516 über das öffentliche Beschaffungswesen.
+3. Kapitel der Verordnung vom 11. Dezember 199518 über das öffentliche Beschaffungswesen.
 
 7. Kapitel: Schlussbestimmungen
 Art. 37
@@ -847,16 +860,8 @@ führt.
 
 Schlachtvieh- und Fleischversorgung (GSF) eine Vereinbarung über die Überführung des Rückstellungsfonds in den Fleischfonds und die Rückzahlung der vom
 Bund gewährten Darlehen.
-Art. 39
 
-Übergangsbestimmungen für Zollkontingente
-
-1 Die Verteilung der Teilzollkontingente Nr. 5.7 und 6.4 richtet sich mit Ausnahme
-
-der Fleisch- und Fleischwarenkategorie «Geflügelfleisch inkl. Geflügelkonserven
-und Schlachtnebenprodukte von Geflügel» bis zum 31. Dezember 2000 nach bisherigem Recht. Die Absatzbindung und die Richtpreise finden dabei keine Anwendung.
-
-16
+18
 
 SR 172.056.11
 
@@ -864,8 +869,16 @@ SR 172.056.11
 
 916.341
 
+Art. 39
+
 Landwirtschaft
 
+Übergangsbestimmungen für Zollkontingente
+
+1 Die Verteilung der Teilzollkontingente Nr. 5.7 und 6.4 richtet sich mit Ausnahme
+
+der Fleisch- und Fleischwarenkategorie «Geflügelfleisch inkl. Geflügelkonserven
+und Schlachtnebenprodukte von Geflügel» bis zum 31. Dezember 2000 nach bisherigem Recht. Die Absatzbindung und die Richtpreise finden dabei keine Anwendung.
 2 Die GSF erstellt die Abrechnungsbelege des Bundesamtes für die Erfüllung von
 
 Aufgaben, die bei der Umsetzung von Absatz 1 anfallen, und übermittelt sie ihm.
@@ -879,7 +892,7 @@ Das Bundesamt zahlt den Begünstigten die Beiträge aus.
 rechtigte Person bei der Fleisch- und Fleischwarenkategorie «Fleisch von Tieren der
 Schafgattung» höchstens die Menge zum Kontingentszollansatz einführen, die ihren
 durchschnittlichen Einfuhren im November und Dezember der Jahre 1997 bis 1999
-entspricht.17
+entspricht.19
 Art. 40
 
 Übergangsbestimmung für Marktentlastungsmassnahmen
@@ -887,50 +900,46 @@ Art. 40
 1 Die Marktentlastungsmassnahmen richten sich bis zum 31. Dezember 2000 nach
 
 bisherigem Recht.
-2 Die GSF erstellt
+2 Die GSF erstellt die Abrechnungsbelege des Bundesamtes für die Marktentlastungsmassnahmen nach Absatz 1 und übermittelt sie ihm. Das Bundesamt zahlt
+den Begünstigten die Beiträge aus.
 
-die Abrechnungsbelege des Bundesamtes für die Marktentlastungsmassnahmen nach Absatz 1 und übermittelt sie ihm. Das Bundesamt zahlt den
-Begünstigten die Beiträge aus.
 Art. 41
 
 Übergangsbestimmung für Austauschgeschäfte
 
 1 Die Austauschgeschäfte richten sich unter Vorbehalt von Absatz 2 bis zum 31. De-
 
-zember 1999 nach der Schlachtviehverordnung vom 22. März 198918. Bei der Einfuhr ist der KZA nach Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember
-199819 zu bezahlen.
+zember 1999 nach der Schlachtviehverordnung vom 22. März 198920. Bei der Einfuhr ist der KZA nach Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember
+199821 zu bezahlen.
 2 Austauschgeschäfte zur Veredelung können nur bewilligt werden, wenn die Firma
 
 das auszuführende landwirtschaftliche Erzeugnis im eigenen Betrieb bearbeitet und
 trocknet bzw. kocht oder im Lohn trocknen bzw. kochen lässt.
+
+19
+20
+21
+
+14
+
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
+(AS 2000 401).
+[AS 1989 588, 1993 991 Anhang Ziff. 27, 1995 1666 Anhang 3 Ziff. 3 2050 5641,
+1998 1537. AS 1999 295 Art. 3 Bst. k]
+SR 916.01
+
+Schlachtviehverordnung
+
 Art. 42
+
+916.341
 
 Übergangsbestimmung für die GSF
 
 1 Die Aufgaben der GSF richten sich mit Ausnahme von Artikel 94 Absatz 1 Buch-
 
-staben b, c, g und h der Schlachtviehverordnung vom 22. März 198920 bis zum
+staben b, c, g und h der Schlachtviehverordnung vom 22. März 198922 bis zum
 31. Dezember 2000 nach bisherigem Recht.
-
-17
-18
-19
-20
-
-14
-
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000
-401).
-[AS 1989 588, 1993 991 Anhang Ziff. 27, 1995 1666 Anhang 3 Ziff. 3 2050 5641, 1998
-1537. AS 1999 295 Art. 3 Bst. k]
-SR 916.01
-[AS 1989 588, 1993 991 Anhang Ziff. 27, 1995 1666 Anhang 3 Ziff. 3 2050 5641, 1998
-15371537. AS 1999 295 Art. 3 Bst. k]
-
-Schlachtviehverordnung
-
-916.341
-
 2 Die GSF setzt die Übernahmepreise für grosses Schlachtvieh, Kälber, Schlachtschafe, Weidelämmer und Gitzi nach den von ihr festgestellten martküblichen Preisen fest.
 3 Die Verwaltungskosten der GSF werden mit Mitteln aus dem Fleischfonds ge-
 
@@ -942,21 +951,25 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 2 Kapitel 2 tritt am 1. Januar 2000 in Kraft.
 
+22
+
+[AS 1989 588, 1993 991 Anhang Ziff. 27, 1995 1666 Anhang 3 Ziff. 3 2050 5641,
+1998 15371537. AS 1999 295 Art. 3 Bst. k]
+
 15
 
 916.341
 
 Landwirtschaft
 
-Anhang
+Anhang23
 (Art. 1)
-
-Tarifnummer
+Tarifnummer24
 
 Warenbezeichnung
 
 1. Schlachttiere, lebend
-0101.1911, 1919
+0101.9091, 9092
 0102.9011, 9019
 0103.9120, 9190, 9220, 9290
 0104.1020, 1090
@@ -997,10 +1010,11 @@ Wildschweinen), frisch, gekühlt oder gefroren
 0209.0011, 0019
 Schweinespeck ohne magere Teile, Schweinefett, weder
 ausgeschmolzen noch anders ausgezogen, frisch, gekühlt,
-gefroren, gesalzen oder in Salzlake, getrocknet oder geräuchert
+gefroren, gesalzen oder in Salzlake, getrocknet oder
+geräuchert
 0210.1191, 1199, 0210.1291,
 Fleisch und geniessbare Schlachtnebenprodukte von den in
-1299, 0210.1991/9019
+1299, 0210.1991/9919
 den Tarifnummern 0101-0104 genannten Tieren (ausgenommen von Wildschweinen), gesalzen oder in Salzlake,
 getrocknet oder geräuchert; geniessbares Mehl und Pulver
 von Fleisch oder Schlachtnebenprodukten
@@ -1016,14 +1030,20 @@ von Wildschweinen sowie Diät- und Kindernährmittel)
 Zubereitungen und Konserven von Schweinen (ausgenommen von Wildschweinen)
 1602.5011/5099
 Zubereitungen und Konserven von Tieren der Rindviehgattung
+23
+24
 
 16
+
+Bereinigt gemäss Anhang Ziff. 18 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2091).
+SR 632.10 Anhang
 
 916.341
 
 Schlachtviehverordnung
 
-Tarifnummer21
+Tarifnummer
 
 Warenbezeichnung
 
@@ -1031,35 +1051,34 @@ Warenbezeichnung
 
 Andere Zubereitungen von den in den Tarifnummern
 0101-0104 genannten Tieren, ferner Zubereitungen aus
-Blut von den in den Tarifnummern 0102 und 0103 genannten Tieren (ausgenommen von Wildschweinen sowie
-Diät- und Kindernährmittel)
+Blut von den in den Tarifnummern 0102 und 0103
+genannten Tieren (ausgenommen von Wildschweinen sowie Diät- und Kindernährmittel)
 
 4. Wurstwaren (ausgenommen von Wildschweinen)
 1601.0011/0029
-Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen mit
-einem Gehalt von mehr als 20 % dieser Erzeugnisse
+Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen
+mit einem Gehalt von mehr als 20 % dieser Erzeugnisse
 5. Geflügel
 0207.1110/3399
 0207.3511/3599
 0207.3691/3699
-0210.9031/9089
+0210.9931/9989
 
 1601.0031/0039
 1602.3110/3990
 
-21
-
-Fleisch und geniessbare Schlachtnebenprodukte von Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
-Fleisch und geniessbare Schlachtnebenprodukte von Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
-Fleisch und geniessbare Schlachtnebenprodukte von Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
+Fleisch und geniessbare Schlachtnebenprodukte von
+Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
+Fleisch und geniessbare Schlachtnebenprodukte von
+Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
+Fleisch und geniessbare Schlachtnebenprodukte von
+Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
 Fleisch und geniessbare Schlachtnebenprodukte, gesalzen
 oder in Salzlake, getrocknet oder geräuchert; geniessbares
 Mehl und Pulver von Fleisch oder Schlachtnebenprodukten
 von Geflügel der Nr. 0105
 Geflügelwurstwaren
 Geflügelzubereitungen und Konserven
-
-SR 632.10 Anhang
 
 17
 
