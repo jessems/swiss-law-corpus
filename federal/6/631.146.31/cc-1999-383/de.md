@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011101-de-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 6. November 2001)
+vom 20. September 1999 (Stand am 11. Dezember 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -230,8 +230,9 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom
 29. Sept. 2000 (AS 2000 2533), II der V des EFD vom 5. Dez. 2000 (AS 2001 129), I der
 V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001 984 1070),
 vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom 31. Juli
-2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268), vom 28. Sept. 2001
-(AS 2001 2448) und vom 29. Okt. 2001 (AS 2001 2556).
+2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268), vom 28. Sept. 2001 (AS
+2001 2448), vom 29. Okt. 2001 (AS 2001 2556) und vom 29. Nov. 2001 (AS 2001
+2980).
 
 3
 
@@ -252,13 +253,11 @@ Vogeleier in der Schale, frisch
 als Verarbeitungseier
 für die Nahrungsmittelindustrie, zur Gewinnung von Flüssigeigelb
 und Herstellung von
-Mayonnaise, Salatsaucen oder ähnlichen
-Produkten im Sinne der
+Mayonnaise, Salatsaucen oder ähnlichen Produkten im Sinne der
 Art. 114-117 der
 Lebensmittelverordnung7
 zur Herstellung von
-Mayonnaise, Salatsaucen oder ähnlichen
-Produkten im Sinne der
+Mayonnaise, Salatsaucen oder ähnlichen Produkten im Sinne der
 Art. 114–117 der
 Lebensmittelverordnung
 zur Herstellung von
@@ -295,7 +294,7 @@ Bitterorangen, nicht gewickelt, in loser
 10 00 Schüttung
 0811.
 Früchte, nicht gekocht oder in Wasser
-*10 00 oder Dampf gekocht, gefroren, ohne Zu*20 90 satz von Zucker oder anderen Süss*90 10 stoffen, en gros
+*10 00 oder Dampf gekocht, gefroren, ohne Zu*20 90 satz von Zucker oder anderen Süssstof*90 10 fen, en gros
 1001.
 Hartweizen, nicht denaturiert
 10 39
@@ -690,7 +689,7 @@ und geschliffen
 
 14.40
 10.—
-10.80
+9.—
 15.60
 —.60
 
@@ -1045,13 +1044,11 @@ Speiseölen und -fetten
 
 zur Raffination und
 Herstellung von
-Mayonnaise, Salatsaucen oder ähnlichen
-Produkten im Sinne von
+Mayonnaise, Salatsaucen oder ähnlichen Produkten im Sinne von
 Art. 114–117 der
 Lebensmittelverordnung
 zur Herstellung von
-Mayonnaise, Salatsaucen oder ähnlichen
-Produkten im Sinne von
+Mayonnaise, Salatsaucen oder ähnlichen Produkten im Sinne von
 Art. 114–117 der
 Lebensmittelverordnung
 zu technischen
@@ -1498,12 +1495,10 @@ zur Weiterverarbeitung
 Tomatenkonzentrat, in Behältnissen
 und zum Abfüllen in
 von mehr als 5 kg, mit einem Gehalt an luftdicht verschlossene
-Trockensubstanz von 25 GewichtsBehältnisse von nicht
-prozent oder mehr, aus Tomaten und
-mehr als 5 kg sowie zur
-Wasser bestehend, auch mit Salz oder
-industriellen Heranderen Würzzusätzen
-stellung von Tomatenpulver
+Trockensubstanz von 25 GewichtsproBehältnisse von nicht
+zent oder mehr, aus Tomaten und Wasmehr als 5 kg sowie zur
+ser bestehend, auch mit Salz oder ande- industriellen Herstelren Würzzusätzen
+lung von Tomatenpulver
 Tomatenpulpe, mit einem Trockengehalt zur Herstellung von
 von 7 bis 10 %
 Fertigsaucen
@@ -1607,8 +1602,7 @@ Weizenkleie
 *
 
 zur Herstellung von
-Mayonnaise, Salatsaucen oder ähnlichen
-Produkten im Sinne von
+Mayonnaise, Salatsaucen oder ähnlichen Produkten im Sinne von
 Art. 114–117 der
 Lebensmittelverordnung
 zur Weiterverarbeitung
@@ -1694,9 +1688,9 @@ zur Weiterverarbeitung
 zur Herstellung von
 fotografischen Filmen,
 auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten oder
-mattierten Folien für
-das grafische Gewerbe
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten
+oder mattierten Folien
+für das grafische Gewerbe
 zum Gerben
 
 *90 81
@@ -1820,8 +1814,8 @@ Gewebe aus Seide oder aus Abfällen
 90 10
 90 20
 5007.
-Honan- und andere ähnliche ost20 10 asiatische Gewebe, ganz aus Wildseide,
-roh, abgekocht oder gebleicht
+Honan- und andere ähnliche ostasiati20 10 sche Gewebe, ganz aus Wildseide, roh,
+abgekocht oder gebleicht
 5111.
 Streichgarngewebe aus Wolle oder aus
 11 00 feinen Tierhaaren
@@ -1843,14 +1837,12 @@ Batist-, Calicot-, Cambric-, Mousseline-,
 Batist-, Calicot-, Cambric-, Mousseline-,
 12 00/ Nansooc-, Percal- und Voilegewebe aus
 19 00 Baumwolle, roh, mit einem Quadratmetergewicht als 60 bis 120 g
-5208.
-Gewebe aus Baumwolle, roh oder roh-
 
 zur Herstellung von
 Papier und Pappe oder
 Windeln und dgl.
 zur Herstellung von
-Zigaretten-Verpackungs-Zuschnitten, sog.
+ZigarettenVerpackungsZuschnitten, sog.
 hinge lid (HL)
 zur Beschichtung von
 geschäumten Polystyrol-platten zur Verwendung für den
@@ -1902,21 +1894,19 @@ Stickerei
 
 10.—
 
-gewerbsmässige
-
-20.—
-
 17
 
 631.146.31
 
 Tarifnummer
 
+5208.
+
 Grundlagen der Zollerhebung
 
 Warenbezeichnung
 
-12 00/ cremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
+Gewebe aus Baumwolle, roh oder roh12 00/ cremiert, mit einem Quadratmeterge19 00 wicht von mehr als 120 g
 
 Verwendung
 
@@ -1924,7 +1914,26 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+gewerbsmässige
 Stickerei
+
+20.—
+
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+zum Umspinnen oder
+Umzwirnen
+
+40.—
+
+zur Herstellung von
+Seilen, Kordeln, Bänder
+und Gurten
+zum Zwirnen oder
+Weben
+
+8.—
 
 5209.
 11 00/
@@ -1985,23 +1994,6 @@ Gewebe aus synthetischen
 42 00 mattiert oder gefärbt
 51 00
 52 00
-61 10
-
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
-zum Umspinnen oder
-Umzwirnen
-
-40.—
-
-zur Herstellung von
-Seilen, Kordeln, Bänder
-und Gurten
-zum Zwirnen oder
-Weben
-
-8.—
 
 10.—
 
@@ -2048,6 +2040,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+61 10
 61 20
 69 10
 69 20
@@ -2107,7 +2100,6 @@ Andere Gewebe aus synthetischen
 29 10
 29 20
 91 10
-91 20
 
 Ausbrennstoff für die
 Stickerei
@@ -2179,6 +2171,7 @@ Filtern
 
 48.—
 
+91 20
 92 10
 92 20
 99 10
@@ -2195,8 +2188,7 @@ Gewirke aus Jute, im Eintauchverfahren
 91 00 mit Naturkautschuk imprägniert, am
 Stück
 5911.
-Kardentücher, mit Kautschuk oder ähn10 00 lichen Massen als Zwischenlage oder
-Auflage
+Kardentücher, mit Kautschuk oder ähnli10 00 chen Massen als Zwischenlage oder Auflage
 6309.
 Altwaren aus Spinnstoffen, mit
 00 00 beträchtlichen Gebrauchsspuren, lose
