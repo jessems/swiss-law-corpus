@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Verordnung vom 22. September 1997 über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (Bio-Verordnung)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20010101-de-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20010301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erzeugnisse und Lebensmittel1
 910.18
 
 (Bio-Verordnung)
-vom 22. September 1997 (Stand am 15. Mai 2001)
+vom 22. September 1997 (Stand am 6. März 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe a, 15 und 177 des
@@ -1696,54 +1696,51 @@ Landwirtschaft
 
 der Zertifizierungsstelle zu melden. Das Bundesamt kann diesbezügliche Weisungen
 erlassen.
-Art. 39a73
+Art. 39a 73
 
 Befreiung von der Einhaltung einzelner Anforderungen
 an die Tierhaltung
 
-1 Ist es einem Betrieb oder einem Verarbeitungsunternehmen nicht zumutbar, alle
+Ist es einem Betrieb oder einem Verarbeitungsunternehmen nicht zumutbar, alle
 Vorschriften über die Tierhaltung oder über die Herstellung von tierischen Erzeugnissen schon ab dem 1. Januar 2001 zu erfüllen, so kann das Bundesamt auf Gesuch
 hin den Betrieb oder das Unternehmen längstens bis zum 31. Dezember 2001 von
 der Einhaltung einzelner Vorschriften befreien.
-2 Für einzelne Nutztierkategorien dürfen Biobetriebe bis zum 31. Dezember 2001
-von den Vorschriften dieser Verordnung abweichen. Die so gehaltenen Nutztiere
-und deren Erzeugnisse dürfen nicht als biologische Erzeugnisse gekennzeichnet
-werden.74
-
-Art. 39b75
+Art. 39b74
 
 Umstellungsfristen
 
 Betrieben mit Tierhaltung wird die Zeit, während der sie vor dem 1. Januar 2001 in
 der Tierhaltung allgemein anerkannte Regeln der biologischen Landwirtschaft beachtet haben, an die Umstellungsfristen nach den Artikeln 8 und 9 angerechnet,
 wenn die Betriebe der Zertifizierungsstelle gegenüber nachweisen, dass ihre Tierhaltung während dieser Zeit den Regeln entsprochen hat.
-Art. 39c76
+Art. 39c75
 
 Beachtung allgemein anerkannter Regeln der Tierhaltung
 
 Bis zum Erlass von Tierhaltungsvorschriften nach Artikel 15 Absatz 3 sind die entsprechenden allgemein anerkannten Regeln der biologischen Landwirtschaft zu beachten.
-Art. 39d77
+Art. 39d76
 
 Anbindehaltung
 
 In Absprache mit der Zertifizierungsstelle dürfen Tiere der Rindergattung bis zum
 31. Dezember 2010 in bereits vor dem 1. Januar 2001 bestehenden Gebäuden angebunden gehalten werden, sofern:
-a.
 
 73
 74
 75
 76
-77
 
 24
 
+a.
+
 die Vorschriften über den regelmässigen Auslauf im Freien eingehalten werden; und
+
+b.
+
+die Tiere auf reichlich mit Einstreu versehenen Flächen gehalten und individuell betreut werden.
 
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
-Eingefügt durch Ziff. I der V vom 4. April 2001, in Kraft seit 1. Jan. 2001 (AS 2001
-1321).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
@@ -1755,17 +1752,13 @@ Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 
 Bio-Verordnung
 
-b.
-
-die Tiere auf reichlich mit Einstreu versehenen Flächen gehalten und individuell betreut werden.
-
-Art. 39e78
+Art. 39e77
 
 Beachtung allgemein anerkannter Regeln für Futtermittel
 
 Bis zum Erlass von Kennzeichnungs- und Kontrollvorschriften für Futtermittel nach
 Artikel 1 Absatz 1 Buchstabe c sind die entsprechenden allgemein anerkannten Regeln zu beachten.
-Art. 39f 79
+Art. 39f 78
 
 Zukauf von Nutztieren
 
@@ -1814,20 +1807,25 @@ b.
 
 für milchproduzierende Tiere 3 Monate.
 
-Art. 39g80
+Art. 39g79
 
 Weiterbenützung von Marken
 
 Abweichend von Artikel 2 Absatz 6 dürfen Marken mit den Bezeichnungen nach
 Artikel 2 bis zum 1. Juli 2006 in der Kennzeichnung und in der Werbung für Erzeugnisse weiter verwendet werden, die nicht nach dieser Verordnung produziert
 worden sind, sofern die Marke:
-a.
 
+77
 78
 79
-80
+
+a.
 
 vor dem 1. Januar 1998 hinterlegt wurde; und
+
+b.
+
+stets mit einem klaren, deutlich sichtbaren und leicht lesbaren Hinweis darauf versehen ist, dass die Erzeugnisse nicht nach der biologischen Landwirtschaft, wie sie diese Verordnung vorschreibt, hergestellt werden.
 
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
@@ -1840,30 +1838,26 @@ Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 
 910.18
 
-b.
-
-Landwirtschaft
-
-stets mit einem klaren, deutlich sichtbaren und leicht lesbaren Hinweis darauf versehen ist, dass die Erzeugnisse nicht nach der biologischen Landwirtschaft, wie sie diese Verordnung vorschreibt, hergestellt werden.
-
 4. Abschnitt: Inkrafttreten
 Art. 40
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 26
 
+Landwirtschaft
+
 Bio-Verordnung
 
 910.18
 
-Anhang 1 81
+Anhang 1 80
 (Art. 9 Abs. 3, 25 Abs. 2, 26 Abs. 3, 27 Abs. 2, 27a Abs. 2 und 28 Abs. 2)
 
 Bestimmungen zum Kontrollverfahren
 A. Landwirtschaftliche Produktion
 A.I: Pflanzenbau und pflanzliche Erzeugnisse
 
-81
+80
 
 1.
 
@@ -1963,7 +1957,7 @@ Farbe, Durchschnittsgewicht usw.) unterrichtet wird.
 
 A.II: Tiere und tierische Erzeugnisse aus der Nutztierhaltung
 
-82
+81
 
 1.
 
@@ -2007,7 +2001,7 @@ Die Tiere müssen ständig identifizierbar sein, bei grossen Säugetieren einzel
 7.
 
 Nach der Verordnung über die Tierverkehr-Datenbank vom 18. August
-199982 (Stand am 26. Oktober 1999) führt jeder Tierhalter ein Tierverzeich-
+199981 (Stand am 26. Oktober 1999) führt jeder Tierhalter ein Tierverzeich-
 
 SR 916.404
 
@@ -2125,9 +2119,9 @@ Bio-Verordnung
 
 910.18
 
-Anhang 283
+Anhang 282
 
-83
+82
 
 Aufgehoben durch Ziff. II der V vom 7. Dez.1998 (AS 1999 399).
 
