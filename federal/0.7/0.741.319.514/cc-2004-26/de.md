@@ -4,8 +4,8 @@ sr: "0.741.319.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/26"
 title: "Notenaustausch vom 3. November 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Schadendeckung bei Strassenverkehrsunfällen"
 lang: "de"
-version: "2003-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/26/20031103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-26-20031103-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/26/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-26-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,9 @@ Notenaustausch vom 3. November 2003
 zwischen der Schweizerischen Eidgenossenschaft
 und dem Fürstentum Liechtenstein über die
 Schadendeckung bei Strassenverkehrsunfällen
-In Kraft getreten am 3. November 2003 (Stand am 20. Januar 2004)
+In Kraft getreten am 3. November 2003
+
+(Stand am 1. März 2005)
 
 Originaltext
 Botschaft
@@ -45,8 +47,9 @@ Art. 1
 
 Nationales Versicherungsbüro und Nationaler Garantiefonds
 
-1 Die Aufgaben des liechtensteinischen Nationalen Versicherungsbüros und des
+1 Die
 
+Aufgaben des liechtensteinischen Nationalen Versicherungsbüros und des
 liechtensteinischen Nationalen Garantiefonds werden durch das schweizerische
 Nationale Versicherungsbüro (NVB) und den schweizerischen Nationalen Garantiefonds (NGF) wahrgenommen.
 
@@ -60,12 +63,15 @@ AS 2004 425
 
 Strassenverkehr
 
-2 Die im Fürstentum Liechtenstein zum Betrieb der Motorfahrzeug-
+2 Die
 
-Haftpflichtversicherung zugelassenen Versicherungsunternehmen treten dem NVB
+im Fürstentum Liechtenstein zum Betrieb der MotorfahrzeugHaftpflichtversicherung zugelassenen Versicherungsunternehmen treten dem NVB
 und dem NGF als gleichberechtigte Mitglieder bei.
+
 3 Das NVB und der NGF führen für liechtensteinische Fälle keine eigene Rechnung.
-4 Soweit Personen mit Wohnsitz im Fürstentum Liechtenstein ein direktes Forderungsrecht gegenüber dem NVB und dem NGF haben, sind für Klagen dieser Personen gegen das NVB oder den NGF neben dem Gericht am Unfallort auch die Gerichte am liechtensteinischen Wohnsitz der klagenden Partei sowie am Sitz oder am
+4 Soweit Personen mit Wohnsitz im Fürstentum Liechtenstein ein direktes Forde-
+
+rungsrecht gegenüber dem NVB und dem NGF haben, sind für Klagen dieser Personen gegen das NVB oder den NGF neben dem Gericht am Unfallort auch die Gerichte am liechtensteinischen Wohnsitz der klagenden Partei sowie am Sitz oder am
 Ort einer Zweigniederlassung des NVB oder des NGF zuständig.
 5 Änderungen der Statuten des NVB und des NGF bedürfen der Genehmigung des
 
@@ -75,8 +81,8 @@ Liechtenstein.
 
 Mitgliedern entscheiden die nach schweizerischem Recht dafür zuständigen Behörden. Sind im Fürstentum Liechtenstein zugelassene Versicherungsunternehmen mit
 Sitz in einem Vertragsstaat des Europäischen Wirtschaftsraumes (EWR) betroffen,
-so hört die verfügende schweizerische Behörde vorgängig das liechtensteinische
-Amt für Volkswirtschaft an.
+so hört die verfügende schweizerische Behörde vorgängig die liechtensteinische
+Finanzmarktaufsicht an.2
 7 Vom NVB und vom NGF abgeschlossene Abkommen mit anderen Institutionen,
 
 die im Bereich der Deckung der Haftung von Schäden, die durch ausländische,
@@ -96,22 +102,28 @@ Art. 3
 
 Beiträge
 
-1 Liechtensteinische Motorfahrzeughalter bezahlen die gleichen Beiträge an das
+1 Liechtensteinische
 
+Motorfahrzeughalter bezahlen die gleichen Beiträge an das
 NVB und den NGF wie schweizerische. Die vom NVB und vom NGF errechneten
 Beiträge bedürfen der Genehmigung des schweizerischen Bundesamtes für Privatversicherungen und der Regierung des Fürstentums Liechtenstein. Die Erhebung der
 Beiträge der liechtensteinischen Motorfahrzeughalter erfolgt in gleicher Weise wie
 in der Schweiz über deren Motorfahrzeug-Haftpflichtversicherungsunternehmen.
-2 Das NVB und der NGF können der Regierung des Fürstentums Liechtenstein
 
-beantragen, dass die Motorfahrzeughalter des Fürstentums Liechtenstein einen
-zusätzlichen Beitrag leisten für den Aufwand, der dem NVB und dem NGF nur nach
 2
+
+2
+
+Fassung gemäss Notenaustausch vom 22. Dez. 2004/14. Jan. 2005 (AS 2005 1161).
 
 Schadendeckung bei Unfällen - Notenaustausch mit Liechtenstein
 
 0.741.319.514
 
+2 Das NVB und der NGF können der Regierung des Fürstentums Liechtenstein
+
+beantragen, dass die Motorfahrzeughalter des Fürstentums Liechtenstein einen
+zusätzlichen Beitrag leisten für den Aufwand, der dem NVB und dem NGF nur nach
 liechtensteinischem Recht oder aufgrund von nur für das Fürstentum Liechtenstein
 geltenden Vereinbarungen mit Dritten erwächst. Ein allfälliger zusätzlicher Beitrag
 wird zusammen mit den Motorfahrzeugsteuern durch die zuständigen Behörden
@@ -134,8 +146,10 @@ Art. 5
 
 Meldepflicht der Versicherungsunternehmen
 
-Die im Fürstentum Liechtenstein zum Betrieb der MotorfahrzeugHaftpflichtversicherung zugelassenen Versicherungsunternehmen melden dem NVB
-und dem NGF nach Artikel 60b der liechtensteinischen Verkehrsversicherungsverordnung vom 1. August 1978 die Fahrzeuge mit Tages- oder provisorischen Schildern und die Händlerschilder.
+Die im Fürstentum Liechtenstein zum Betrieb der Motorfahrzeug-Haftpflichtversicherung zugelassenen Versicherungsunternehmen melden dem NVB und dem
+NGF nach Artikel 60b der liechtensteinischen Verkehrsversicherungsverordnung
+vom 1. August 1978 die Fahrzeuge mit Tages- oder provisorischen Schildern und
+die Händlerschilder.
 Art. 6
 
 Versicherungskontrolle an der Grenze
@@ -146,7 +160,7 @@ Art. 7
 
 Schlussbestimmungen
 
-1 Die mit Notenaustausch vom 30. Dezember 19812 zwischen der Schweizerischen
+1 Die mit Notenaustausch vom 30. Dezember 19813 zwischen der Schweizerischen
 
 Eidgenossenschaft und dem Fürstentum Liechtenstein über die Schadendeckung bei
 Verkehrsunfällen abgeschlossene Vereinbarung wird aufgehoben.
@@ -157,10 +171,8 @@ Frist von zwölf Monaten zum Ende eines Kalenderjahres gekündigt werden.
 
 Falls die Regierung des Fürstentums Liechtenstein dem Vorstehenden zustimmt,
 bilden die vorliegende Note und die liechtensteinische Antwortnote eine Vereinbarung zwischen den beiden Regierungen.
-Das Eidgenössische Departement für auswärtige Angelegenheiten benützt auch
-diesen Anlass, um die Botschaft des Fürstentums Liechtenstein seiner ausgezeichneten Hochachtung zu versichern.»
 
-2
+3
 
 [AS 1982 95]
 
@@ -170,6 +182,8 @@ diesen Anlass, um die Botschaft des Fürstentums Liechtenstein seiner ausgezeich
 
 Strassenverkehr
 
+Das Eidgenössische Departement für auswärtige Angelegenheiten benützt auch
+diesen Anlass, um die Botschaft des Fürstentums Liechtenstein seiner ausgezeichneten Hochachtung zu versichern.»
 Die Botschaft beehrt sich, dem Eidgenössischen Departement für auswärtige Angelegenheiten das Einverständnis der Fürstlichen Regierung mit der vorstehenden Note
 bekannt zu geben. Die Note des Departements und die vorliegende Note bilden eine
 Vereinbarung zwischen dem Fürstentum Liechtenstein und der Schweizerischen
