@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000701-it-pdf-a.pdf"
+version: "2000-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -80,11 +80,10 @@ della Cancelleria federale, al cancelliere.
 proposte al Consiglio federale devono farlo per il tramite della Cancelleria federale o
 del dipartimento che ha il più stretto legame con l’affare di cui trattasi.
 4 Il Consiglio federale dibatte in via preliminare segnatamente su questioni di ampia
-
 importanza. Se è necessario, prende decisioni interlocutorie, stabilisce i tratti essenziali di una soluzione e impartisce al dipartimento competente o alla Cancelleria federale disposizioni per la trattazione dell’affare.
 5 I dipartimenti o la Cancelleria federale possono trasmettere in ogni momento senza
-
 proposta formale al Consiglio federale annotazioni su informazioni concernenti importanti avvenimenti e attività relativi alla loro sfera di competenza.
+
 Art. 4
 
 Consultazione degli uffici
@@ -95,7 +94,6 @@ cointeressate a esprimere un parere entro un termine adeguato. In casi ecceziona
 debitamente motivati, si può rinunciare alla consultazione degli uffici o limitarla a
 una stretta cerchia di destinatari.
 2 Le divergenze vengono appianate nella misura del possibile nella consultazione
-
 degli uffici; il dipartimento responsabile riferisce in merito al Consiglio federale.
 3 Sono considerate cointeressate le unità amministrative che hanno un rapporto con
 
@@ -110,7 +108,6 @@ Procedura di corapporto
 federale. Deve permettergli di concentrare le deliberazioni sugli aspetti essenziali
 dell’affare.
 2 Il dipartimento responsabile presenta tempestivamente alla Cancelleria federale la
-
 proposta definitiva per la procedura di corapporto.
 
 2
@@ -223,9 +220,7 @@ Altri compiti amministrativi
 
 della fabbricazione o della fornitura di prodotti o della fornitura di prestazioni di
 servizio, nella misura necessaria per l’adempimento dei loro compiti legali.
-2 Per il resto, la partecipazione di terzi a compiti amministrativi necessita di una spe-
-
-ciale base giuridica.
+2 Per il resto, la partecipazione di terzi a compiti amministrativi necessita di una speciale base giuridica.
 
 Capitolo 3: Direzione dell’attività del Governo e dell’Amministrazione
 Sezione 1: Principi
@@ -476,9 +471,7 @@ per una regolare costituzione e gestione degli atti.
 2 L’Archivio federale coordina e controlla la gestione degli atti e assiste le unità
 
 amministrative.
-3 L’Ufficio federale dell’informatica coordina e sostiene l’impiego di mezzi informa-
-
-tici per la gestione degli atti, segnatamente nel campo della burotica.
+3 L’Ufficio federale dell’informatica coordina e sostiene l’impiego di mezzi informatici per la gestione degli atti, segnatamente nel campo della burotica.
 4 Per il resto si applica la legislazione federale sull’archiviazione.
 
 Sezione 4: Informazione e comunicazione
@@ -581,7 +574,6 @@ Cancelleria federale e degli uffici.
 Organizzazione dell’Amministrazione federale
 
 4 Il CCF procede a controlli di compiti federali interdipartimentali, in collaborazione
-
 con le unità amministrative, sempreché, a norma di legge, non sia competente un
 altro servizio.
 
@@ -632,8 +624,8 @@ la procura a firmare.
 
 celleria federale possono emanare un regolamento interno comune.
 3 I regolamenti interni sono accessibili al pubblico; non sono però pubblicati nella
-
 Raccolta ufficiale delle leggi federali.
+
 Art. 30
 
 Istruzioni e documenti ausiliari
@@ -743,9 +735,8 @@ Gestione con mandato di prestazioni e budget globale (GEMAP)
 (art. 44 LOGA)
 
 Art. 33
-1 Per le unità GEMAP secondo l’articolo 7 capoverso 3 si applicano le seguenti con-
+1 Per le unità GEMAP secondo l’articolo 7 capoverso 3 si applicano le seguenti condizioni quadro minime:
 
-dizioni quadro minime:
 a.
 
 in base al mandato di prestazioni del Consiglio federale, i dipartimenti concludono con ogni unità GEMAP una convenzione annuale sulle prestazioni.
@@ -760,9 +751,7 @@ c.
 le unità GEMAP tengono un conto dei costi e delle prestazioni, definiscono
 prodotti e gruppi di prodotti nonché indicatori delle prestazioni.
 
-2 Il Consiglio federale determina nel mandato di prestazioni se le prestazioni a fa-
-
-vore di altre unità amministrative sono conteggiate pro forma o effettivamente.
+2 Il Consiglio federale determina nel mandato di prestazioni se le prestazioni a favore di altre unità amministrative sono conteggiate pro forma o effettivamente.
 3 Le unità GEMAP possono concludere speciali accordi tra di loro o con altre unità
 
 amministrative. Le controversie risultanti da questi accordi vengono appianate dal
@@ -834,10 +823,12 @@ Servetschs da parlament
 Aggiornato giusta l’art. 17 cpv. 4 dell’O del 14 giu. 1999 (RS 172.216.1), il n. 2 dell’all.
 all'O del 6 dic. 1999 sull’organizzazione del Dipartimento federale dell’ambiente, dei
 trasporti, dell’energia e delle comunicazioni (RS 172.217.1), il n. II 5 dell'all. all'O del
-17 nov. 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (RS
-172.213.1), l'art. 18 cpv. 3 dell'O del 13 dic. 1999 sull'organizzazione del DDPS (RS
-172.214.1), l'art. 19 dell'O del 23 feb. 2000 sulla meteorologia e la climatologia (RS
-429.11) e il n. II dell'O del 28 giu. 2000 (RU 2000 1849).
+17 nov. 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia
+(RS 172.213.1), l'art. 18 cpv. 3 dell'O del 13 dic. 1999 sull'organizzazione del DDPS
+(RS 172.214.1), l'art. 19 dell'O del 23 feb. 2000 sulla meteorologia e la climatologia
+(RS 429.11), il n. II dell'O del 28 giu. 2000 (RU 2000 1849) e l'art. 19 n. 3 dell'O del
+28 giu. 2000 sull'organizzazione del Dipartimento federale dell'interno, in vigore dal
+1° ago. 2000 (RS 172.212.1).
 
 Organizzazione del Governo e dell’Amministrazione - O
 
@@ -933,6 +924,10 @@ Aggruppamento per la scienza e la ricerca
 Gruppe für Wissenschaft und Forschung
 Groupement de la science et de la recherche
 Gruppa per scienza e perscrutaziun
+Segreteria di Stato
+Staatssekretariat
+Secrétariat d’Etat
+Secretariat da stadi
 Ufficio federale dell’educazione e della scienza
 Bundesamt für Bildung und Wissenschaft
 Office fédéral de l’éducation et de la science

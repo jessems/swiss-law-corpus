@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000701-de-pdf-a.pdf"
+version: "2000-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -201,10 +201,7 @@ Die dezentrale Bundesverwaltung
 1 Die Verwaltungseinheiten der dezentralen
 
 Bundesverwaltung sind der Bundeskanzlei oder dem Departement mit dem engsten Sachbezug zugeordnet.
-
-2 Die administrativ zugewiesenen Einheiten sind, was die Verwaltung der Ressour-
-
-cen betrifft, in der Regel der zentralen Bundesverwaltung gleichgestellt; in der Erfüllung ihrer Aufgaben sind sie weisungsungebunden.
+2 Die administrativ zugewiesenen Einheiten sind, was die Verwaltung der Ressourcen betrifft, in der Regel der zentralen Bundesverwaltung gleichgestellt; in der Erfüllung ihrer Aufgaben sind sie weisungsungebunden.
 3 Die selbstständigen Anstalten und Betriebe verfügen in der Regel über eigene
 Rechtspersönlichkeit und eigene Organe und bilden einen eigenen Rechnungskreis.
 
@@ -225,9 +222,7 @@ Art. 10
 
 Herstellung oder Lieferung von Produkten oder mit der Erbringung von Dienstleistungen beauftragen, sofern dies für die Wahrnehmung ihrer gesetzlichen Aufgaben
 geboten ist.
-2 Im Übrigen bedarf die Beteiligung Dritter an Verwaltungsaufgaben einer besonde-
-
-ren Rechtsgrundlage.
+2 Im Übrigen bedarf die Beteiligung Dritter an Verwaltungsaufgaben einer besonderen Rechtsgrundlage.
 
 3. Kapitel: Führung der Regierungs- und Verwaltungstätigkeit
 1. Abschnitt: Grundsätze
@@ -336,10 +331,9 @@ Organisation der Bundesverwaltung
 
 Rechtsgrundlage die Zustimmung vorsieht. Die Anhörung erfolgt grundsätzlich
 schriftlich.
-3 Ist eine Zustimmung erforderlich, werden Differenzen von den beteiligten Einhei-
-
-ten selber bereinigt. Ausnahmsweise können diese eine Differenzbereinigung auf
+3 Ist eine Zustimmung erforderlich, werden Differenzen von den beteiligten Einheiten selber bereinigt. Ausnahmsweise können diese eine Differenzbereinigung auf
 nächsthöherer Ebene verlangen.
+
 Art. 16
 
 Generalsekretärenkonferenz
@@ -349,9 +343,7 @@ Generalsekretärenkonferenz
 
 einer vorausschauenden, wirksamen und kohärenten Verwaltungstätigkeit bei. Sie
 zieht weitere Personen oder Stellen bei.
-2 Sie wirkt mit bei der Planung, Vorbereitung und beim Vollzug von Bundesratsge-
-
-schäften sowie bei der Bereinigung von Differenzen.
+2 Sie wirkt mit bei der Planung, Vorbereitung und beim Vollzug von Bundesratsgeschäften sowie bei der Bereinigung von Differenzen.
 
 3. Abschnitt: Planung und Controlling
 Art. 17
@@ -484,13 +476,9 @@ Entscheide, Absichten und Vorkehren des Bundesrates. Sie sorgt für die nötige 
 
 und externe Information und Kommunikation über ihre Geschäfte. Sie stellen diese
 in den Gesamtzusammenhang der Kommunikationspolitik des Bundesrates. Sie regeln die Informationsaufgaben der ihnen untergeordneten Einheiten.
-3 Die Bundeskanzlei ist, in Zusammenarbeit mit der Konferenz der Informations-
-
-dienste, für die Koordination der Information und Kommunikation zuständig und
+3 Die Bundeskanzlei ist, in Zusammenarbeit mit der Konferenz der Informationsdienste, für die Koordination der Information und Kommunikation zuständig und
 kann zu diesem Zweck Weisungen erlassen.
-4 Bei Bedarf kann der Bundesrat die Information und Kommunikation bei der Bun-
-
-despräsidentin oder dem Bundespräsidenten, bei der Bundeskanzlei, einem Departement oder einer anderen bezeichneten Stelle zentralisieren. Die bezeichnete Stelle
+4 Bei Bedarf kann der Bundesrat die Information und Kommunikation bei der Bundespräsidentin oder dem Bundespräsidenten, bei der Bundeskanzlei, einem Departement oder einer anderen bezeichneten Stelle zentralisieren. Die bezeichnete Stelle
 erhält entsprechende Weisungsbefugnisse.
 
 5. Abschnitt: Aufsicht
@@ -503,7 +491,6 @@ Aufsicht über die Verwaltung
 
 die Erfüllung der verfassungsmässigen und gesetzlichen Aufgaben sicher.
 2 Die Aufsicht über die zentrale Bundesverwaltung ist umfassend. Sie richtet sich
-
 nach den in den Artikeln 11 und 12 aufgeführten Grundsätzen.
 3 Die Aufsicht über die dezentrale Bundesverwaltung sowie über die Organisationen
 
@@ -733,9 +720,8 @@ Führen mit Leistungsauftrag und Globalbudget (FLAG)
 (Art. 44 RVOG)
 
 Art. 33
-1 Für FLAG-Einheiten nach Artikel 7 Absatz 3 gelten folgende minimale Rahmen-
+1 Für FLAG-Einheiten nach Artikel 7 Absatz 3 gelten folgende minimale Rahmenbedingungen:
 
-bedingungen:
 a.
 
 Gestützt auf den Leistungsauftrag des Bundesrates schliessen die Departemente mit jeder FLAG-Einheit eine jährliche Leistungsvereinbarung ab.
@@ -751,12 +737,8 @@ c.
 Die FLAG-Einheiten führen eine Kosten- und Leistungsrechnung, definieren
 Produkte und Produktegruppen sowie Leistungsindikatoren.
 
-2 Der Bundesrat bestimmt im Leistungsauftrag, ob die Leistungen zu Gunsten ande-
-
-rer Verwaltungseinheiten pro forma oder effektiv in Rechnung gestellt werden.
-3 FLAG-Einheiten können untereinander und mit anderen Verwaltungseinheiten be-
-
-sondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
+2 Der Bundesrat bestimmt im Leistungsauftrag, ob die Leistungen zu Gunsten anderer Verwaltungseinheiten pro forma oder effektiv in Rechnung gestellt werden.
+3 FLAG-Einheiten können untereinander und mit anderen Verwaltungseinheiten besondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
 werden von dem in der Sachfrage federführenden Departement nach Anhörung der
 andern betroffenen Departemente entschieden. Die Beschlussfassung durch den
 Bundesrat bleibt vorbehalten.
@@ -829,8 +811,9 @@ Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement f�
 Umwelt, Verkehr, Energie und Kommunikation (SR 172.217.1), Anhang Ziff. II 5 der
 Organisationsverordnung EJPD vom 17. Nov. 1999 (SR 172.213.1), Art. 18 Abs. 3 der
 Organisationsverordnung VBS vom 13. Dez. 1999 (SR 172.214.1), Art. 19 der V vom
-23. Febr. 2000 über die Meteorologie und Klimatologie (SR 429.11) und Ziff II der V
-vom 28. Juni 2000 (AS 2000 1849).
+23. Febr. 2000 über die Meteorologie und Klimatologie (SR 429.11), Ziff II der V vom
+28. Juni 2000 (AS 2000 1849) und Art. 19 Ziff. 3 der Organisationsverordnung für das
+EDI vom 28. Juni 2000 (SR 172.212.1).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -931,6 +914,10 @@ Bundesamt für Bildung und Wissenschaft
 Office fédéral de l’éducation et de la science
 Ufficio federale dell’educazione e della scienza
 Uffizi federal per furmaziun e scienza
+Staatssekretariat
+Secrétariat d’Etat
+Segreteria di Stato
+Secretariat da stadi
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Eidgenössische Technische Hochschulen
 Ecoles polytechniques fédérales
