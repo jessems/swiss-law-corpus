@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Verordnung vom 14. Januar 1998 über Einreise und Anmeldung von Ausländerinnen und Ausländern (VEA)"
 short: "VEA"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20011001-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Ausländern
 142.211
 
 (VEA)
-vom 14. Januar 1998 (Stand am 2. Oktober 2001)
+vom 14. Januar 1998 (Stand am 29. Januar 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 3 Absatz 1 und 25 Absatz 1 des Bundesgesetzes
@@ -30,13 +30,11 @@ Art. 1
 
 Grundsatz
 
-1
+1 Für die Einreise in die Schweiz müssen Ausländerinnen und Ausländer, soweit er-
 
-Für die Einreise in die Schweiz müssen Ausländerinnen und Ausländer, soweit erforderlich, einen Pass (Art. 2) und ein Visum (Art. 3–5) haben.
+forderlich, einen Pass (Art. 2) und ein Visum (Art. 3–5) haben.
+2 Sie müssen ferner folgende Voraussetzungen erfüllen:
 
-2
-
-Sie müssen ferner folgende Voraussetzungen erfüllen:
 a.
 
 Sie dürfen die öffentliche Sicherheit und Ordnung sowie die internationalen
@@ -59,14 +57,12 @@ Art. 2
 
 Passpflicht
 
-1
+1 Ausländerinnen und Ausländer müssen bei der Einreise einen gültigen und aner-
 
-Ausländerinnen und Ausländer müssen bei der Einreise einen gültigen und anerkannten Pass besitzen. Abweichende Regelungen in bilateralen oder multilateralen
+kannten Pass besitzen. Abweichende Regelungen in bilateralen oder multilateralen
 Abkommen bleiben vorbehalten.
+2 Ein Pass wird anerkannt, wenn:
 
-2
-
-Ein Pass wird anerkannt, wenn:
 a.
 
 aus ihm die Identität der Inhaberin oder des Inhabers sowie die Zugehörigkeit zum ausstellenden Staat hervorgehen;
@@ -89,9 +85,8 @@ Bürgerrecht. Niederlassung. Aufenthalt
 
 dieser Staat jederzeit die Rückreise seiner Staatsangehörigen gewährleistet.
 
-3
+3 Kollektivpässe oder Kollektivlisten werden für die gemeinsame Ein- und Ausreise
 
-Kollektivpässe oder Kollektivlisten werden für die gemeinsame Ein- und Ausreise
 ebenfalls anerkannt, wenn:
 a.
 
@@ -108,20 +103,20 @@ c.
 die Reiseleiterin oder der Reiseleiter einen gültigen und anerkannten Pass
 besitzt.
 
-4
+4 Das Bundesamt für Ausländerfragen (Bundesamt) kann in besonderen Fällen Aus-
 
-Das Bundesamt für Ausländerfragen (Bundesamt) kann in besonderen Fällen Ausnahmen von der Passpflicht bewilligen.
+nahmen von der Passpflicht bewilligen.
 Art. 3
 
 Visumpflicht
 
 Ausländerinnen und Ausländer benötigen zur Einreise grundsätzlich ein Visum.
 Art. 4
-1
 
 Befreiung von der Visumpflicht
 
-Kein Visum benötigen:
+1 Kein Visum benötigen:
+
 a.
 
 Angehörige von Staaten, mit denen entsprechende bilaterale oder multilaterale Abkommen bestehen;
@@ -141,9 +136,8 @@ e.
 
 Flugpassagiere des konzessionierten Linienverkehrs, die sich im Transit befinden, nach Artikel 5 Absätze 1 und 3.
 
-2
+2 Sind die Einreisevoraussetzungen nach Artikel 1 erfüllt und ist namentlich die
 
-Sind die Einreisevoraussetzungen nach Artikel 1 erfüllt und ist namentlich die
 fristgemässe Wiederausreise gesichert, so benötigen für die Einreise zu einem
 längstens drei Monate dauernden Aufenthalt mit einem Aufenthaltszweck nach
 Artikel 11 Absatz 1 ferner kein Visum:4
@@ -179,23 +173,20 @@ d.8 Inhaberinnen und Inhaber eines gültigen Schengenvisums und eines gültigen
 Diplomaten-, Dienst-, Sonder- oder gewöhnlichen Passes von Bahrain, Katar, Kuwait, Oman, Saudi-Arabien, Thailand oder der Vereinigten Arabischen Emirate;
 e.9 Inhaberinnen und Inhaber eines gültigen Schengenvisums und eines gültigen
 gewöhnlichen Passes ausgestellt durch Taiwan10.
-3
-
-Das Bundesamt bezeichnet die anerkannten Aufenthaltstitel (Abs. 2 Bst. c) und
+3 Das Bundesamt bezeichnet die anerkannten Aufenthaltstitel (Abs. 2 Bst. c) und
 Schengenvisa (Abs. 2 Bst. d) in Zusammenarbeit mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) in einer Weisung.11
+4 Das
 
-4
-
-Das Bundesamt kann im Einzelfall Angehörige weiterer Staaten von der Visumpflicht befreien. Es kann die Visumformalitäten in Zusammenarbeit mit den zuständigen Behörden des Bundes und der Kantone vereinfachen und mit Reiseveranstaltern ein Memorandum abschliessen, welches die Modalitäten und Pflichten im
+Bundesamt kann im Einzelfall Angehörige weiterer Staaten von der Visumpflicht befreien. Es kann die Visumformalitäten in Zusammenarbeit mit den zuständigen Behörden des Bundes und der Kantone vereinfachen und mit Reiseveranstaltern ein Memorandum abschliessen, welches die Modalitäten und Pflichten im
 Rahmen dieser Verordnung festlegt.12
 
 Art. 5
 
 Visumbestimmungen für Flugpassagiere im Transit
 
-1
+1 Flugpassagiere des konzessionierten Linienverkehrs, die einen gültigen und aner-
 
-Flugpassagiere des konzessionierten Linienverkehrs, die einen gültigen und anerkannten Pass besitzen und sich im Transit befinden, benötigen kein Visum, sofern
+kannten Pass besitzen und sich im Transit befinden, benötigen kein Visum, sofern
 sie:
 
 6
@@ -242,16 +233,12 @@ e.
 
 vor ihrer Einreise einen Platz für den Weiterflug gebucht haben.
 
-2
+2 Abweichend von Absatz 1 unterliegen Staatsangehörige von Äthiopien, Afghani-
 
-Abweichend von Absatz 1 unterliegen Staatsangehörige von Äthiopien, Afghanistan, Angola, Bangladesch, Ghana, Indien, des Iran, der Demokratischen Republik
+stan, Angola, Bangladesch, Ghana, Indien, des Iran, der Demokratischen Republik
 Kongo, des Libanon, von Nigeria, Pakistan, Sri Lanka und der Türkei der Visumpflicht.
+3 Von der Visumpflicht nach Absatz 2 ausgenommen sind:
 
-3
-
-4
-
-Von der Visumpflicht nach Absatz 2 ausgenommen sind:
 a.
 
 Inhaberinnen und Inhaber eines gültigen Diplomaten-, Dienst- oder Sonderpasses;
@@ -267,29 +254,24 @@ oder eines gültigen Anwesenheitstitels von Andorra, Kanada, Monaco, San
 Marino, den Vereinigten Staaten von Amerika, einem Mitgliedstaat der
 EFTA oder der EU.
 
-Staatsangehörige des Irak und Somalias benötigen in jedem Fall ein Visum.13
+4 Staatsangehörige des Irak und Somalias benötigen in jedem Fall ein Visum.13
 
 2. Abschnitt: Garantieerklärung
 Art. 6
 
 Grundsatz
 
-1
+1 Die zuständige Bewilligungsbehörde kann zur Kontrolle der Aufenthaltsumstände
 
-Die zuständige Bewilligungsbehörde kann zur Kontrolle der Aufenthaltsumstände
 einer Ausländerin oder eines Ausländers die unterzeichnete Garantieerklärung einer
 solventen natürlichen oder juristischen Person (Garantin) in der Schweiz verlangen.
+2 Bei nicht visumpflichtigen Ausländerinnen oder Ausländern, die nicht aus Staaten
 
-2
-
-Bei nicht visumpflichtigen Ausländerinnen oder Ausländern, die nicht aus Staaten
 der EFTA oder der EU stammen, können die Grenzkontrollorgane die Garantieerklärung verlangen. Abweichende Regelungen in bilateralen oder multilateralen Abkommen bleiben vorbehalten.
-
-3
+3 Garantie leisten können:
 
 4
 
-Garantie leisten können:
 a.
 
 Schweizerbürgerinnen und -bürger;
@@ -304,11 +286,9 @@ Art. 7
 
 Umfang
 
-1
+1 Die Garantin verpflichtet sich, die ungedeckten Kosten für den Lebensunterhalt,
 
-Die Garantin verpflichtet sich, die ungedeckten Kosten für den Lebensunterhalt,
 einschliesslich Unfall und Krankheit, sowie für die Rückreise zu übernehmen, die
-
 13
 
 4
@@ -320,27 +300,24 @@ Einreise und Anmeldung von Ausländerinnen und Ausländern
 142.211
 
 dem Gemeinwesen durch den Aufenthalt der Ausländerin oder des Ausländers entstehen. Die Garantieerklärung ist unwiderruflich.
-2
+2 Die Verpflichtung wird mit dem Datum der Visumerteilung wirksam und endet
 
-Die Verpflichtung wird mit dem Datum der Visumerteilung wirksam und endet
 vier Monate nach Ablauf der Benützungsfrist des Visums (Art. 12). Ist die Garantieerklärung von den Grenzkontrollorganen verlangt worden, so gilt die Verpflichtung
 für vier Monate.
+3 Die
 
-3
-
-Die Garantiesumme beträgt für Einzelpersonen sowie für gemeinsam reisende
+Garantiesumme beträgt für Einzelpersonen sowie für gemeinsam reisende
 Gruppen und Familien bis höchstens zehn Personen 20 000 Franken.
 Art. 8
 
 Verfahren
 
-1
+1 Die Garantieerklärung wird von der zuständigen kantonalen oder kommunalen Be-
 
-Die Garantieerklärung wird von der zuständigen kantonalen oder kommunalen Behörde kontrolliert.
+hörde kontrolliert.
+2 Den interessierten Behörden, namentlich den Fürsorgebehörden, können in be-
 
-2
-
-Den interessierten Behörden, namentlich den Fürsorgebehörden, können in begründeten Einzelfällen Daten über die Garantieerklärung bekanntgegeben werden.
+gründeten Einzelfällen Daten über die Garantieerklärung bekanntgegeben werden.
 
 2. Kapitel: Visum
 1. Abschnitt: Visumgesuch und -erteilung
@@ -348,59 +325,62 @@ Art. 9
 
 Visum
 
-1
+1 Ein Visum kann Ausländerinnen und Ausländern erteilt werden, welche die Einrei-
 
-Ein Visum kann Ausländerinnen und Ausländern erteilt werden, welche die Einreisevoraussetzungen nach Artikel 1 erfüllen.
+sevoraussetzungen nach Artikel 1 erfüllen.
+2 Das Visum wird als Kontrollvermerk mit einer Sicherheitsvignette im Reisedoku-
 
-2
-
-Das Visum wird als Kontrollvermerk mit einer Sicherheitsvignette im Reisedokument der Ausländerin oder des Ausländers angebracht. Es enthält Angaben über
+ment der Ausländerin oder des Ausländers angebracht. Es enthält Angaben über
 Reise- und Aufenthaltszweck, Benützungsfrist, Anzahl Grenzübertritte und Aufenthaltsdauer sowie allenfalls weitere Bedingungen.
+3 Für geschlossene Gruppen kann ein Kollektivvisum ausgestellt werden, sofern sie
 
-3
-
-Für geschlossene Gruppen kann ein Kollektivvisum ausgestellt werden, sofern sie
 gemeinsam ein- und ausreisen.
 Art. 9a14
 
 Abnahme von Fingerabdrücken
 
-1 Die schweizerischen Auslandvertretungen und Grenzposten können von Auslände-
+1 Die schweizerischen Auslandvertretungen und Grenzposten können im Rahmen
 
-rinnen und Ausländern, die ein Visumgesuch stellen und deren Identität nicht feststeht, Fingerabdrücke abnehmen.
-2 Die erfassten Fingerabdrücke dürfen nicht in einer elektronischen Datenbank ge-
-
-speichert werden. Die Fingerabdrücke werden im System AFIS (Automatisiertes
-Fingerabdruck-Identifizierungssystem) verglichen. Die Daten dürfen längstens für
-sechs Monate aufbewahrt werden. Das Bundesamt bezeichnet die für die Vernichtung der Fingerabdrücke zuständige Stelle.
-3 Das Bundesamt regelt die weiteren Einzelheiten in einer Weisung.
+der Weisungen des Bundesamts von Ausländerinnen und Ausländern Fingerabdrücke abnehmen, wenn:
 
 14
 
-Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 2000 661).
+a.
+
+deren Identität nicht feststeht; und
+
+b.
+
+dies für ein fremdenpolizeiliches Verfahren, insbesondere bei der Prüfung
+der Einreisevoraussetzungen und zur Verhinderung von Missbräuchen erforderlich ist.
+
+Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 2000 661). Fassung gemäss
+Art. 19 der V vom 21. Nov. 2001 über die Bearbeitung erkennungsdienstlicher Daten, in
+Kraft seit 1. Jan. 2002 (SR 361.3).
 
 5
 
 142.211
 
-Art. 10
-
 Bürgerrecht. Niederlassung. Aufenthalt
+
+2 Die Übermittlung und Speicherung der Fingerabdrücke sowie die Bearbeitung der
+
+zugehörigen Personendaten richtet sich nach den Artikeln 4 Buchstaben c, e und f, 8
+Buchstabe e, 12, 13 Absatz 1 und 17 Absatz 2 der Verordnung vom 21. November
+200115 über die Bearbeitung erkennungsdienstlicher Daten.
+Art. 10
 
 Visumgesuch
 
-1
+1 Die Ausländerin oder der Ausländer muss das Visumgesuch mit dem dafür vorge-
 
-Die Ausländerin oder der Ausländer muss das Visumgesuch mit dem dafür vorgesehenen Antragsformular bei der am Wohnort zuständigen schweizerischen Auslandvertretung einreichen. Das Bundesamt legt die Ausnahmen fest.
-
-2
-
-Dem Visumantrag sind das Reisedokument sowie auf Verlangen weitere Unterlagen beizufügen, die den Zweck und die Umstände des beabsichtigten Aufenthalts
+sehenen Antragsformular bei der am Wohnort zuständigen schweizerischen Auslandvertretung einreichen. Das Bundesamt legt die Ausnahmen fest.
+2 Dem Visumantrag sind das Reisedokument sowie auf Verlangen weitere Unterlagen beizufügen, die den Zweck und die Umstände des beabsichtigten Aufenthalts
 oder der beabsichtigten Durchreise nachweisen.
+3 Für ein Transitvisum muss die Ausländerin oder der Ausländer die Einreisevoraus-
 
-3
-
-Für ein Transitvisum muss die Ausländerin oder der Ausländer die Einreisevoraussetzungen nach Artikel 1 erfüllen und:
+setzungen nach Artikel 1 erfüllen und:
 a.
 
 die Reisedokumente und Visa vorlegen, die zur Weiterreise und zur Einreise
@@ -414,9 +394,8 @@ Art. 11
 
 Aufenthaltsdauer und -zweck
 
-1
+1 Die Auslandvertretung kann das Visum für einen längstens drei Monate dauernden
 
-Die Auslandvertretung kann das Visum für einen längstens drei Monate dauernden
 Aufenthalt für folgende Aufenthaltszwecke selbständig ausstellen:
 a.
 
@@ -426,22 +405,15 @@ b.
 
 Besuch;
 
-c.15
-
-theoretische Ausbildung;
-
-d.16 geschäftliche Besprechungen;
-e.17 medizinische Behandlung und Kuraufenthalt;
-f.18 Teilnahme an wissenschaftlichen, wirtschaftlichen, kulturellen, religiösen,
+c.16 theoretische Ausbildung;
+d.17 geschäftliche Besprechungen;
+e.18 medizinische Behandlung und Kuraufenthalt;
+f.19 Teilnahme an wissenschaftlichen, wirtschaftlichen, kulturellen, religiösen,
 oder sportlichen Veranstaltungen;
-g.19 Personen- oder Warentransporte in oder durch die Schweiz (Transit), die ein
+g.20 Personen- oder Warentransporte in oder durch die Schweiz (Transit), die ein
 Chauffeur im Dienst eines Unternehmens mit Sitz im Ausland durchführt;
-h.20 vorübergehende Berichterstattung für ausländische Medien (Art. 2 Abs. 5
-Vollziehungsverordnung vom 1. März 194921 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer, ANAV);
-i.22 Erwerbstätigkeit ohne Stellenantritt, sofern diese in einem Zeitraum von
-90 Tagen nicht länger als 8 Tage ausgeübt wird (Art. 2 Abs. 4 und 6
-ANAV).
-
+h.21 vorübergehende Berichterstattung für ausländische Medien (Art. 2 Abs. 5
+Vollziehungsverordnung vom 1. März 194922 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer, ANAV);
 15
 16
 17
@@ -453,6 +425,7 @@ ANAV).
 
 6
 
+SR 361.3
 Fassung gemäss Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 Fassung gemäss Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 Fassung gemäss Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
@@ -460,21 +433,19 @@ Fassung gemäss Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 Fassung gemäss Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 Eingefügt durch Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 SR 142.201
-Eingefügt durch Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 
 Einreise und Anmeldung von Ausländerinnen und Ausländern
 
 142.211
 
-2
-
-Für einen länger dauernden Aufenthalt oder andere Aufenthaltszwecke darf die
+i.23 Erwerbstätigkeit ohne Stellenantritt, sofern diese in einem Zeitraum von
+90 Tagen nicht länger als 8 Tage ausgeübt wird (Art. 2 Abs. 4 und 6
+ANAV).
+2 Für einen länger dauernden Aufenthalt oder andere Aufenthaltszwecke darf die
 Auslandvertretung das Visum nur mit der Ermächtigung der zuständigen Behörden
 ausstellen (Art. 16–18).
+3 Die Ausländerin oder der Ausländer ist an den im Visum festgelegten Reise- und
 
-3
-
-Die Ausländerin oder der Ausländer ist an den im Visum festgelegten Reise- und
 Aufenthaltszweck gebunden.
 Art. 12
 
@@ -497,12 +468,11 @@ Art. 14
 
 Visumverweigerung
 
-1
+1 Das Visum wird verweigert, wenn die Ausländerin oder der Ausländer die Einrei-
 
-Das Visum wird verweigert, wenn die Ausländerin oder der Ausländer die Einreisevoraussetzungen nach Artikel 1 nicht erfüllt.
-2
+sevoraussetzungen nach Artikel 1 nicht erfüllt.
+2 Es wird zudem verweigert, wenn:
 
-Es wird zudem verweigert, wenn:
 a.
 
 die Belege nach Artikel 10 Absätze 2 und 3 nicht vorgelegt werden;
@@ -516,32 +486,34 @@ c.
 
 begründete Zweifel an der Identität der Antragstellerin oder des Antragstellers oder am Aufenthaltszweck bestehen.
 
-3
+3 Das Visum kann verweigert werden, wenn das Reisedokument unter Berücksichti-
 
-Das Visum kann verweigert werden, wenn das Reisedokument unter Berücksichtigung der Benützungsfrist nach Ablauf der im Visum angegebenen Aufenthaltsdauer
+gung der Benützungsfrist nach Ablauf der im Visum angegebenen Aufenthaltsdauer
 weniger als drei Monate gültig ist.
-4
+4 Die Auslandvertretung teilt der Antragstellerin oder dem Antragsteller die Verweigerung des Visums formlos mit. Sie weist darauf hin, dass beim Bundesamt eine
+beschwerdefähige Verfügung verlangt werden kann.
 
-Die Auslandvertretung teilt der Antragstellerin oder dem Antragsteller die Verweigerung des Visums formlos mit. Sie weist darauf hin, dass beim Bundesamt eine beschwerdefähige Verfügung verlangt werden kann.
-Art. 15
+23
 
-Aufhebung eines Visums
-
-1
-
-Das Bundesamt kann die Grenzkontrollorgane anweisen, ein Visum formlos aufzuheben, wenn nachträglich festgestellt wird, dass die Einreisevoraussetzungen nach
+Eingefügt durch Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 
 7
 
 142.211
 
+Art. 15
+
 Bürgerrecht. Niederlassung. Aufenthalt
 
+Aufhebung eines Visums
+
+1 Das Bundesamt kann die Grenzkontrollorgane anweisen, ein Visum formlos auf-
+
+zuheben, wenn nachträglich festgestellt wird, dass die Einreisevoraussetzungen nach
 Artikel 1 nicht erfüllt sind. Das Bundesamt erlässt die entsprechenden Weisungen.
 Artikel 14 Absatz 4 gilt sinngemäss.
-2
+2 Die Grenzkontrollorgane heben das Visum formlos auf, wenn die Ausländerin oder
 
-Die Grenzkontrollorgane heben das Visum formlos auf, wenn die Ausländerin oder
 der Ausländer:
 a.
 
@@ -553,11 +525,11 @@ eine im Visum eingetragene Bedingung nicht erfüllt.
 
 3. Kapitel: Behörden und Verfahren
 Art. 16
-1
 
 Zuständigkeit des EDA
 
-Das EDA ist zuständig für Einreisebewilligungen und -verweigerungen betreffend:
+1 Das EDA ist zuständig für Einreisebewilligungen und -verweigerungen betreffend:
+
 a.
 
 Personen, die aufgrund ihrer politischen Stellung die internationalen Beziehungen der Schweiz berühren;
@@ -570,13 +542,12 @@ durchreisen;
 
 c.
 
-Personen, die aufgrund der Wiener Übereinkommen vom 18. April 196123
-über diplomatische Beziehungen und vom 24. April 196324 über konsularische Beziehungen oder von Sitzabkommen mit der Schweiz Vorrechte und
+Personen, die aufgrund der Wiener Übereinkommen vom 18. April 196124
+über diplomatische Beziehungen und vom 24. April 196325 über konsularische Beziehungen oder von Sitzabkommen mit der Schweiz Vorrechte und
 Immunitäten geniessen.
 
-2
+2 Das EDA kann in besonderen Fällen im Einvernehmen mit dem Bundesamt zusätzlich zu den Auslandvertretungen weitere Stellen im Ausland zur Visumausstellung ermächtigen.
 
-Das EDA kann in besonderen Fällen im Einvernehmen mit dem Bundesamt zusätzlich zu den Auslandvertretungen weitere Stellen im Ausland zur Visumausstellung ermächtigen.
 Art. 17
 
 Zuständigkeit des EJPD
@@ -595,12 +566,9 @@ Art. 18
 
 Zuständigkeit des Bundesamtes
 
-1
+1 Das Bundesamt ist für die Visumerteilung zuständig. Vorbehalten bleiben die Zu-
 
-Das Bundesamt ist für die Visumerteilung zuständig. Vorbehalten bleiben die Zuständigkeiten des EDA nach Artikel 16, des Bundesamts für Flüchtlinge nach den
-Artikeln 13b, 13c und 13d des Asylgesetzes vom 5. Oktober 197925 und der kanto-
-
-23
+ständigkeiten des EDA nach Artikel 16, des Bundesamts für Flüchtlinge nach den
 24
 25
 
@@ -608,32 +576,26 @@ Artikeln 13b, 13c und 13d des Asylgesetzes vom 5. Oktober 197925 und der kanto-
 
 SR 0.191.01
 SR 0.191.02
-[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 1994 1634 Ziff. I
-8.1 2876, 1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999
-2262 Art. 120 Bst. a]. Siehe heute das Asylgesetz vom 26. Juni 1998 (SR 142.31).
 
 Einreise und Anmeldung von Ausländerinnen und Ausländern
 
 142.211
 
-nalen Fremdenpolizeibehörden, sofern für den vorgesehenen Aufenthalt eine Aufenthaltsbewilligung erforderlich ist.
-2
+Artikeln 13b, 13c und 13d des Asylgesetzes vom 5. Oktober 197926 und der kantonalen Fremdenpolizeibehörden, sofern für den vorgesehenen Aufenthalt eine Aufenthaltsbewilligung erforderlich ist.
+2 Das Bundesamt ist für alle weiteren Aufgaben zuständig, die keiner anderen Bun-
 
-Das Bundesamt ist für alle weiteren Aufgaben zuständig, die keiner anderen Bundesbehörde zugewiesen werden, insbesondere für die Regelung der Konsultationspflicht im Einzelfall, der Berichterstattung über erteilte und verweigerte Visa
+desbehörde zugewiesen werden, insbesondere für die Regelung der Konsultationspflicht im Einzelfall, der Berichterstattung über erteilte und verweigerte Visa
 sowie der Visumstatistik.
-
-3
-
-Es erlässt die erforderlichen Weisungen.
+3 Es erlässt die erforderlichen Weisungen.
 
 Art. 19
 
 Zuständigkeiten der Auslandvertretungen und
 der Grenzkontrollorgane
 
-1
+1 Die Auslandvertretungen stellen das Visum im Auftrag des Bundesamts unter Vor-
 
-Die Auslandvertretungen stellen das Visum im Auftrag des Bundesamts unter Vorbehalt der Artikel 16 – 18 selbständig aus:
+behalt der Artikel 16 – 18 selbständig aus:
 a.
 
 für die ein- oder mehrmalige Durchreise (Transitvisum), wenn diese innert
@@ -644,9 +606,8 @@ b.
 
 für die ein- oder mehrmalige Einreise zu einem längstens drei Monate dauernden Aufenthalt nach Artikel 11 Absatz 1 (Einreisevisum).
 
-2
+2 Ausnahmsweise können die Grenzkontrollorgane nach den Weisungen des Bundesamts das Visum ausstellen.
 
-Ausnahmsweise können die Grenzkontrollorgane nach den Weisungen des Bundesamts das Visum ausstellen.
 Art. 20
 
 Aufsicht
@@ -658,66 +619,61 @@ Art. 21
 
 Grenzübergangsstellen
 
-1
+1 Ausländerinnen und Ausländer müssen über bestimmte, vom EJPD für den grossen
 
-Ausländerinnen und Ausländer müssen über bestimmte, vom EJPD für den grossen
 Grenzverkehr als offen bezeichnete Grenzübergangsstellen, Lande- und Flugplätze
 ein- oder ausreisen.
+2 Vorbehalten
 
-2
-
-Vorbehalten bleiben die Bestimmungen über den kleinen Grenzverkehr, den
+bleiben die Bestimmungen über den kleinen Grenzverkehr, den
 Grenzübertritt von Ausländerinnen und Ausländern im Hochgebirge sowie abweichende Regelungen in bilateralen oder multilateralen Abkommen.
-Art. 22
 
-Ausübung der Grenzkontrolle
+26
 
-1
-
-Das EJPD ist ermächtigt, Weisungen über die Ausübung der Grenzkontrolle sowie,
-im Einvernehmen mit den betroffenen kantonalen Behörden, Bestimmungen über
-den kleinen Grenzverkehr zu erlassen.
-
-2
-
-Es kann das Bundesamt beauftragen, entsprechende Weisungen zu erlassen.
+[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 1994 1634 Ziff. I
+8.1 2876, 1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999
+2262 Art. 120 Bst. a]. Siehe heute das Asylgesetz vom 26. Juni 1998 (SR 142.31).
 
 9
 
 142.211
 
+Art. 22
+
 Bürgerrecht. Niederlassung. Aufenthalt
+
+Ausübung der Grenzkontrolle
+
+1 Das EJPD ist ermächtigt, Weisungen über die Ausübung der Grenzkontrolle sowie,
+
+im Einvernehmen mit den betroffenen kantonalen Behörden, Bestimmungen über
+den kleinen Grenzverkehr zu erlassen.
+2 Es kann das Bundesamt beauftragen, entsprechende Weisungen zu erlassen.
 
 5. Kapitel: Anmelde- und Meldepflicht
 Art. 23
 
 Anmeldepflicht von Ausländerinnen und Ausländern
 
-1
+1 Ausländerinnen und Ausländer, deren Visum eine Aufenthaltsdauer enthält, die
 
-Ausländerinnen und Ausländer, deren Visum eine Aufenthaltsdauer enthält, die
 kürzer ist als die für sie geltende Anmeldefrist, müssen sich vor Ablauf der im Visum vermerkten Aufenthaltsdauer anmelden, sofern die Ausreise nicht innerhalb der
 festgesetzten Frist erfolgen kann.
+2 Sobald eine Ausländerin oder ein Ausländer weiss, dass ihr oder sein Ausweispa-
 
-2
+pier nicht verlängert oder erneuert bzw. ungültig wird, muss sie oder er dies unverzüglich und unaufgefordert der zuständigen kantonalen Behörde melden.
+3 Die strengeren Anmeldevorschriften des ANAG und der Vollziehungsverordnung
+vom 1. März 194927 zum ANAG bleiben vorbehalten.
 
-Sobald eine Ausländerin oder ein Ausländer weiss, dass ihr oder sein Ausweispapier nicht verlängert oder erneuert bzw. ungültig wird, muss sie oder er dies unverzüglich und unaufgefordert der zuständigen kantonalen Behörde melden.
-
-3
-
-Die strengeren Anmeldevorschriften des ANAG und der Vollziehungsverordnung
-vom 1. März 194926 zum ANAG bleiben vorbehalten.
 Art. 24
 
 Meldepflicht des Beherbergers
 
-1
+1 Wer eine Ausländerin oder einen Ausländer beherbergt, muss die Meldepflicht
 
-Wer eine Ausländerin oder einen Ausländer beherbergt, muss die Meldepflicht
 nach Artikel 2 Absatz 2 ANAG erfüllen.
-2
+2 Wer eine Ausländerin oder einen Ausländer gegen Entgelt beherbergt, ist zudem
 
-Wer eine Ausländerin oder einen Ausländer gegen Entgelt beherbergt, ist zudem
 verpflichtet, den Meldeschein nach den Angaben im Ausweispapier der betreffenden
 Person auszufüllen und der zuständigen kantonalen Behörde abzugeben. Die Ausländerin oder der Ausländer ist verpflichtet, das Ausweispapier zu diesem Zweck
 dem Beherberger zu überlassen.
@@ -727,41 +683,33 @@ Art. 25
 
 Zusammenarbeit der Behörden
 
-1
+1 Die für den Vollzug der Einreisebestimmungen zuständigen Behörden des Bundes
 
-Die für den Vollzug der Einreisebestimmungen zuständigen Behörden des Bundes
 und der Kantone erledigen die Gesuche ohne Verzug. Sie arbeiten dabei eng zusammen.
+2 Das EDA oder das Bundesamt unterbreitet Gesuche von Personen, welche die öf-
 
-2
-
-Das EDA oder das Bundesamt unterbreitet Gesuche von Personen, welche die öffentliche Sicherheit und Ordnung sowie die internationalen Beziehungen der
+fentliche Sicherheit und Ordnung sowie die internationalen Beziehungen der
 Schweiz gefährden könnten, namentlich folgenden Behörden zur Stellungnahme:
 
-26
 27
-28
-29
 
 10
 
+SR 142.201
+
+Einreise und Anmeldung von Ausländerinnen und Ausländern
+
 a.
 
-...27;
+...28;
 
 b.
 
-dem Bundesamt für Polizei28;
+dem Bundesamt für Polizei29;
 
 c.
 
-dem Staatssekretariat für Wirtschaft (seco)29;
-SR 142.201
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) gestrichen.
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-Ausdruck gemäss Art. 22 Abs. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
-(AS 2000 187).
-
-Einreise und Anmeldung von Ausländerinnen und Ausländern
+dem Staatssekretariat für Wirtschaft (seco)30;
 
 d.
 
@@ -773,17 +721,16 @@ den kantonalen Fremdenpolizeibehörden.
 
 142.211
 
-3
+3 Das Bundesamt erstellt für den Vollzug der Visumpraxis und der Grenzkontrolle
 
-Das Bundesamt erstellt für den Vollzug der Visumpraxis und der Grenzkontrolle
 Lagebilder über die illegale Migration. Dabei arbeitet es zusammen mit interessierten in- und ausländischen Behörden sowie Organisationen und wirkt bei der Ausund Weiterbildung der mit dem Vollzug dieser Verordnung beauftragten Behördenmitglieder mit.
 Art. 26
 
 Zusammenarbeit mit Personenbeförderungsunternehmen
 
-1
+1 Das Bundesamt arbeitet
 
-Das Bundesamt arbeitet mit den Personenbeförderungsunternehmen des grenzüberschreitenden konzessionierten Linienverkehrs zusammen, namentlich indem es:
+mit den Personenbeförderungsunternehmen des grenzüberschreitenden konzessionierten Linienverkehrs zusammen, namentlich indem es:
 a.
 
 bei der Aus- und Weiterbildung auf dem Gebiet der einschlägigen Rechtsvorschriften und der Methoden zur Verhinderung der Einreise von Personen
@@ -793,23 +740,20 @@ b.
 
 im Hinblick auf die Prävention und Aufdeckung von Ausweis- und Visumfälschungen beratend tätig ist.
 
-2
+2 Die Modalitäten der Zusammenarbeit können in der Konzession selbst oder in ei-
 
-Die Modalitäten der Zusammenarbeit können in der Konzession selbst oder in einem Memorandum festgelegt werden.
+nem Memorandum festgelegt werden.
 
 7. Kapitel: Rechtsschutz und Strafbestimmung
 Art. 27
 
 Rechtsschutz
 
-1
+1 Wird ein Visum verweigert (Art. 14) oder aufgehoben (Art. 15), so erlässt das
 
-Wird ein Visum verweigert (Art. 14) oder aufgehoben (Art. 15), so erlässt das
 Bundesamt auf Verlangen der Antragstellerin oder des Antragstellers eine gebührenpflichtige Verfügung.
+2 Auf das Begehren wird in der Regel erst nach Leistung eines Kostenvorschusses
 
-2
-
-Auf das Begehren wird in der Regel erst nach Leistung eines Kostenvorschusses
 eingetreten.
 Art. 28
 
@@ -817,30 +761,33 @@ Strafbestimmung
 
 Zuwiderhandlungen gegen diese Verordnung werden nach den Artikeln 23 und 24
 ANAG geahndet.
+28
+29
+30
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) gestrichen.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Ausdruck gemäss Art. 22 Abs. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
+(AS 2000 187).
+
+11
+
+142.211
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 8. Kapitel: Schlussbestimmungen
 Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. April 194630 über Einreise und Anmeldung der Ausländer
+Die Verordnung vom 10. April 194631 über Einreise und Anmeldung der Ausländer
 wird aufgehoben.
-30
-
-[BS 1 139; AS 1988 126, 1992 1266, 1993 2024, 1994 1453 Art. 12 Abs. 2, 1996 894,
-1997 2442]
-
-11
-
-142.211
-
 Art. 30
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Änderung bisherigen Rechts
 
-Die Gebührenverordnung ANAG vom 20. Mai 198731 wird wie folgt geändert:
+Die Gebührenverordnung ANAG vom 20. Mai 198732 wird wie folgt geändert:
 Art. 15 Abs. 1 Bst. a und 5
 ...
 Art. 31
@@ -850,7 +797,10 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Februar 1998 in Kraft.
 
 31
+32
 
 12
 
+[BS 1 139; AS 1988 126, 1992 1266, 1993 2024, 1994 1453 Art. 12 Abs. 2, 1996 894,
+1997 2442]
 SR 142.241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
