@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convention du 10 mars 1988 pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2002-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20020320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20020320-fr-pdf-a.pdf"
+version: "2004-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20040303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20040303-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,33 +21,32 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 12 novembre 2002)
+(Etat le 1er juin 2004)
 
 Les Etats Parties à la présente Convention,
-ayant présents à l’esprit les buts et principes de la Charte des Nations Unies concernant le maintien de la paix et de la sécurité internationales et le développement de
+ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement de
 relations amicales et de la coopération entre les Etats,
 reconnaissant en particulier que chacun a droit à la vie, à la liberté et à la sécurité de
 sa personne, ainsi qu’il est prévu dans la Déclaration universelle des droits de
 l’homme et dans le Pacte international relatif aux droits civils et politiques,
-profondément préoccupés par l’escalade, dans le monde entier, des actes de terrorisme, sous toutes ses formes, qui mettent en danger ou anéantissent des vies humaines innocentes, compromettent les libertés fondamentales et portent gravement
-atteinte à la dignité des personnes,
+profondément préoccupés par l’escalade, dans le monde entier, des actes de terrorisme, sous toutes ses formes, qui mettent en danger ou anéantissent des vies humaines innocentes, compromettent les libertés fondamentales et portent gravement atteinte à la dignité des personnes,
 considérant que les actes illicites dirigés contre la sécurité de la navigation maritime
 compromettent la sécurité des personnes et des biens, gênent sérieusement l’exploitation des services maritimes et minent la confiance des peuples du monde dans la
 sécurité de la navigation maritime,
 considérant que de tels actes préoccupent gravement la communauté internationale
 dans son ensemble,
-convaincus de l’urgente nécessité de développer une coopération internationale
-entre les Etats en ce qui concerne l’élaboration et l’adoption de mesures efficaces et
-pratiques destinées à prévenir tous les actes illicites dirigés contre la sécurité de la
-navigation maritime, et à poursuivre et punir leurs auteurs,
+convaincus de l’urgente nécessité de développer une coopération internationale entre
+les Etats en ce qui concerne l’élaboration et l’adoption de mesures efficaces et pratiques destinées à prévenir tous les actes illicites dirigés contre la sécurité de la navigation maritime, et à poursuivre et punir leurs auteurs,
 rappelant la résolution 40/61 de l’Assemblée générale des Nations Unies du 9 décembre 1985, par laquelle il est notamment «demandé instamment à tous les Etats,
 unilatéralement et en collaboration avec les autres Etats, ainsi qu’aux organes compétents de l’Organisation des Nations Unies, de contribuer à l’élimination progressive des causes sous-jacentes du terrorisme international et de prêter une attention
 spéciale à toutes les situations – notamment le colonialisme, le racisme, les situations qui révèlent des violations massives et flagrantes des droits de l’homme et des
-libertés fondamentales et celles qui sont liées à l’occupation étrangère – qui pourraient susciter des actes de terrorisme international et compromettre la paix et la
-sécurité internationales»,
+libertés fondamentales et celles qui sont liées à l’occupation étrangère – qui pour-
+
 RO 1993 1910; FF 1992 II 1533
 1
-Art. 1er al.1 let. a de l’AF du 28 sept. 1992 (RO 1993 1909).
+Art. 1 al.1 let. a de l’AF du 28 sept. 1992 (RO 1993 1909).
+2
+RS 0.120
 
 1
 
@@ -55,6 +54,7 @@ Art. 1er al.1 let. a de l’AF du 28 sept. 1992 (RO 1993 1909).
 
 Navigation
 
+raient susciter des actes de terrorisme international et compromettre la paix et la sécurité internationales»,
 rappelant en outre que la résolution 40/61 «condamne sans équivoque comme criminels tous les actes, méthodes et pratiques de terrorisme, où qu’ils se produisent et
 quels qu’en soient les auteurs, notamment ceux qui compromettent les relations amicales entre les Etats et la sécurité de ceux-ci»,
 rappelant également que, par la résolution 40/61, l’Organisation maritime internationale était invitée à «étudier le problème du terrorisme exercé à bord de navires ou
@@ -76,7 +76,6 @@ Convention continueront d’être régies par les règles et principes du droit 
 reconnaissant la nécessité pour tous les Etats, dans la lutte contre les actes illicites
 contre la sécurité de navigation maritime, de respecter strictement les règles et principes du droit international général,
 sont convenus de ce qui suit:
-
 Art. 1
 Aux fins de la présente Convention, «navire» désigne un bâtiment de mer de quelque
 type que ce soit qui n’est pas attaché en permanence au fond de la mer et englobe les
@@ -125,8 +124,8 @@ sont de nature à compromettre la sécurité de la navigation du navire; ou
 
 d)
 
-place ou fait placer sur un navire, par quelque moyen que ce soit, un dispositif ou une substance propre à détruire le navire ou à causer au navire ou à
-sa cargaison des dommages qui compromettent ou sont de nature à compromettre la sécurité de la navigation du navire; ou
+place ou fait placer sur un navire, par quelque moyen que ce soit, un dispositif ou une substance propre à détruire le navire ou à causer au navire ou à sa
+cargaison des dommages qui compromettent ou sont de nature à compromettre la sécurité de la navigation du navire; ou
 
 e)
 
@@ -140,8 +139,7 @@ communique une information qu’elle sait être fausse et, de ce fait, compromet
 
 g)
 
-blesse ou tue toute personne, lorsque ces faits présentent un lien de connexité avec l’une des infractions prévues aux al. a) à f), que celle-ci ait été
-commise ou tentée.
+blesse ou tue toute personne, lorsque ces faits présentent un lien de connexité avec l’une des infractions prévues aux al. a) à f), que celle-ci ait été commise ou tentée.
 
 2. Commet également une infraction pénale toute personne qui:
 a)
@@ -158,13 +156,13 @@ c)
 
 menace de commettre l’une quelconque des infractions prévues aux al. b), c)
 et e) du par. 1, si cette menace est de nature à compromettre la sécurité de la
-navigation du navire en question, ladite menace étant ou non assortie, selon
 3
 
 0.747.71
 
 Navigation
 
+navigation du navire en question, ladite menace étant ou non assortie, selon
 la législation nationale, d’une condition visant à contraindre une personne
 physique ou morale à accomplir ou à s’abstenir d’accomplir un acte quelconque.
 Art. 4
@@ -212,12 +210,10 @@ acte quelconque ou à s’en abstenir.
 
 3. Tout Etat Partie qui a établi sa compétence pour les cas visés au par. 2 le notifie
 au Secrétaire général de l’Organisation maritime internationale (dénommé ci-après
-«le Secrétaire général»). Si ledit Etat Partie abroge ensuite cette législation, il le
-notifie au Secrétaire général.
+«le Secrétaire général»). Si ledit Etat Partie abroge ensuite cette législation, il le notifie au Secrétaire général.
 4. Tout Etat Partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions prévues à l’art. 3 dans les cas où l’auteur présumé
-de l’infraction se trouve sur son territoire et où il ne l’extrade pas vers l’un quelconque des Etats Parties qui ont établi leur compétence conformément aux par. 1 et 2 du
-présent article.
+de l’infraction se trouve sur son territoire et où il ne l’extrade pas vers l’un quel-
 
 4
 
@@ -225,12 +221,13 @@ Répression d’actes illicites contre la sécurité de la navigation maritime �
 
 0.747.71
 
+conque des Etats Parties qui ont établi leur compétence conformément aux par. 1 et
+2 du présent article.
 5. La présente Convention n’écarte aucune compétence pénale exercée conformément à la législation nationale.
 Art. 7
 1. S’il estime que les circonstances le justifient et conformément à sa législation,
 tout Etat Partie sur le territoire duquel se trouve l’auteur ou l’auteur présumé de
-l’infraction assure la détention de cette personne ou prend toutes autres mesures
-nécessaires pour assurer sa présence pendant le délai nécessaire à l’engagement de
+l’infraction assure la détention de cette personne ou prend toutes autres mesures nécessaires pour assurer sa présence pendant le délai nécessaire à l’engagement de
 poursuites pénales ou d’une procédure d’extradition.
 2. Ledit Etat procède immédiatement à une enquête à titre préliminaire en vue
 d’établir les faits, conformément à sa propre législation.
@@ -259,12 +256,10 @@ Art. 8
 1. Le capitaine d’un navire d’un Etat Partie (l’«Etat du pavillon») peut remettre aux
 autorités de tout autre Etat Partie (l’«Etat destinataire») toute personne dont il a de
 sérieuses raisons de croire qu’elle a commis l’une des infractions prévues à l’art. 3.
-2. L’Etat du pavillon veille à ce que le capitaine de son navire soit tenu, lorsque
-cela est possible dans la pratique et si possible avant d’entrer dans la mer territoriale
-de l’Etat destinataire avec à son bord toute personne qu’il se propose de remettre
+2. L’Etat du pavillon veille à ce que le capitaine de son navire soit tenu, lorsque cela
+est possible dans la pratique et si possible avant d’entrer dans la mer territoriale de
+l’Etat destinataire avec à son bord toute personne qu’il se propose de remettre
 conformément aux dispositions du par. 1, de notifier aux autorités de l’Etat destinataire son intention de remettre cette personne et les raisons qui motivent cette décision.
-3. L’Etat destinataire accepte la remise de ladite personne, sauf s’il a des raisons de
-croire que la Convention ne s’applique pas aux faits qui motivent la remise, et agit
 
 5
 
@@ -272,6 +267,8 @@ croire que la Convention ne s’applique pas aux faits qui motivent la remise, e
 
 Navigation
 
+3. L’Etat destinataire accepte la remise de ladite personne, sauf s’il a des raisons de
+croire que la Convention ne s’applique pas aux faits qui motivent la remise, et agit
 conformément aux dispositions de l’art. 7. Tout refus de recevoir une personne doit
 être motivé.
 4. L’Etat du pavillon veille à ce que le capitaine de son navire soit tenu de communiquer aux autorités de l’Etat destinataire les éléments de preuve ayant trait à
@@ -317,25 +314,24 @@ reconnaissent les infractions prévues à l’art. 3 comme cas d’extradition e
 dans les conditions prévues par le droit de l’Etat requis.
 4. Si nécessaire, entre Etats Parties, les infractions prévues à l’art. 3 sont considérées aux fins d’extradition comme ayant été commises tant au lieu de leur perpétration qu’en un lieu relevant de la juridiction de l’Etat Partie qui demande l’extradition.
 5. Un Etat Partie qui reçoit plus d’une demande d’extradition émanant d’Etats qui
-ont établi leur compétence conformément aux dispositions de l’art. 7 et qui décide
-de ne pas engager des poursuites tient dûment compte, lorsqu’il choisit l’Etat vers
-lequel l’auteur ou l’auteur présumé de l’infraction doit être extradé, des intérêts et
-responsabilités de l’Etat Partie dont le navire battait le pavillon au moment de la
-perpétration de l’infraction.
+ont établi leur compétence conformément aux dispositions de l’art. 7 et qui décide de
+ne pas engager des poursuites tient dûment compte, lorsqu’il choisit l’Etat vers lequel l’auteur ou l’auteur présumé de l’infraction doit être extradé, des intérêts et responsabilités de l’Etat Partie dont le navire battait le pavillon au moment de la perpétration de l’infraction.
 6. Lorsqu’il examine une demande d’extradition soumise en vertu de la présente
 Convention au sujet de l’auteur présumé d’une infraction, l’Etat requis tient dûment
 compte de la question de savoir si cette personne peut exercer ses droits, tels que
 prévus au par. 3 de l’art. 7, dans l’Etat requérant.
 7. S’agissant des infractions définies dans la présente Convention, les dispositions
 de tous les traités et accords d’extradition conclus entre Etats Parties sont modifiées
-entre Etats Parties dans la mesure où elles sont incompatibles avec la présente Convention.
+entre Etats Parties dans la mesure où elles sont incompatibles avec la présente
+Convention.
 Art. 12
 1. Les Etats Parties s’accordent l’entraide judiciaire la plus large possible dans toute
 procédure pénale relative aux infractions prévues à l’art. 3, y compris pour l’obtention des éléments de preuve dont ils disposent et qui sont nécessaires aux fins de la
 procédure.
-2. Les Etats Parties s’acquittent de leurs obligations en vertu du par. 1 en conformité avec tout traité d’entraide judiciaire qui peut exister entre eux. En l’absence
-d’un tel traité, les Etats Parties s’accordent cette entraide en conformité avec leur
-législation nationale.
+2. Les Etats Parties s’acquittent de leurs obligations en vertu du par. 1 en conformité
+avec tout traité d’entraide judiciaire qui peut exister entre eux. En l’absence d’un tel
+traité, les Etats Parties s’accordent cette entraide en conformité avec leur législation
+nationale.
 Art. 13
 1. Les Etats Parties collaborent à la prévention des infractions prévues à l’art. 3,
 notamment:
@@ -358,9 +354,8 @@ prévues à l’art. 3.
 
 Navigation
 
-2. Lorsque le voyage d’un navire a été retardé ou interrompu, du fait de la perpétration d’une infraction prévue à l’art. 3, tout Etat Partie sur le territoire duquel se
-trouvent le navire, les passagers ou l’équipage, doit faire tout son possible pour éviter que le navire, ses passagers, son équipage ou sa cargaison ne soient indûment
-retenus ou retardés.
+2. Lorsque le voyage d’un navire a été retardé ou interrompu, du fait de la perpétration d’une infraction prévue à l’art. 3, tout Etat Partie sur le territoire duquel se trouvent le navire, les passagers ou l’équipage, doit faire tout son possible pour éviter
+que le navire, ses passagers, son équipage ou sa cargaison ne soient indûment retenus ou retardés.
 Art. 14
 Tout Etat Partie qui a lieu de croire qu’une infraction prévue à l’art. 3 sera commise
 fournit, conformément à sa législation nationale, aussi rapidement que possible, tous
@@ -386,8 +381,8 @@ autre procédure judiciaire.
 de l’infraction en communique, conformément à sa législation nationale, le résultat
 définitif au Secrétaire général.
 3. Les renseignements communiqués conformément aux par. 1 et 2 sont transmis
-par le Secrétaire général à tous les Etats Parties, aux Membres de l’Organisation
-maritime internationale (ci-après dénommée «l’Organisation»), aux autres Etats concernés et aux organisations intergouvernementales internationales appropriées.
+par le Secrétaire général à tous les Etats Parties, aux Membres de l’Organisation maritime internationale (ci-après dénommée «l’Organisation»), aux autres Etats
+concernés et aux organisations intergouvernementales internationales appropriées.
 Art. 16
 1. Tout différend entre des Etats Parties concernant l’interprétation ou l’application
 de la présente Convention qui ne peut pas être réglé par voie de négociation dans un
@@ -395,21 +390,23 @@ délai raisonnable est soumis à l’arbitrage, à la demande de l’un d’entr
 les six mois qui suivent la date de la demande d’arbitrage, les parties ne parviennent
 pas à se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre
 elles peut soumettre le différend à la Cour internationale de Justice, en déposant une
-requête conformément au Statut de la Cour.
+requête conformément au Statut de la Cour3.
 2. Tout Etat peut, au moment où il signe, ratifie, accepte ou approuve la présente
 Convention ou y adhère, déclarer qu’il ne se considère pas lié par l’une quelconque
 ou par toutes les dispositions du par. 1. Les autres Etats Parties ne sont pas liés par
 lesdites dispositions envers tout Etat Partie qui a formulé une telle réserve.
+3
 
 8
+
+RS 0.193.501
 
 Répression d’actes illicites contre la sécurité de la navigation maritime – conv.
 
 0.747.71
 
-3. Tout Etat qui a formulé une réserve conformément aux dispositions du par. 2
-peut à tout moment lever cette réserve par une notification adressée au Secrétaire
-général.
+3. Tout Etat qui a formulé une réserve conformément aux dispositions du par. 2 peut
+à tout moment lever cette réserve par une notification adressée au Secrétaire général.
 Art. 17
 1. La présente Convention est ouverte le 10 mars 1988 à Rome à la signature des
 Etats participant à la Conférence internationale sur la répression d’actes illicites
@@ -441,8 +438,7 @@ régissant son entrée en vigueur ont été remplies, la ratification, l’accep
 l’approbation ou l’adhésion prend effet quatre-vingt-dix jours après la date du dépôt.
 Art. 19
 1. La présente Convention peut être dénoncée par l’un quelconque des Etats Parties
-à tout moment après l’expiration d’une période de un an à compter de la date à
-laquelle la présente Convention entre en vigueur à l’égard de cet Etat.
+à tout moment après l’expiration d’une période de un an à compter de la date à laquelle la présente Convention entre en vigueur à l’égard de cet Etat.
 2. La dénonciation s’effectue au moyen du dépôt d’un instrument de dénonciation
 auprès du Secrétaire général.
 3. La dénonciation prend effet un an après la date à laquelle le Secrétaire général a
@@ -475,8 +471,7 @@ ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
 leur date;
 ii) de la date de l’entrée en vigueur de la présente Convention;
 iii) du dépôt de tout instrument de dénonciation de la présente Convention
-ainsi que de la date à laquelle il a été reçu et de la date à laquelle la
-dénonciation prend effet;
+ainsi que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet;
 iv) de la réception de toute déclaration ou notification faite en vertu de la
 présente Convention;
 
@@ -486,8 +481,7 @@ transmet des copies certifiées conformes de la présente Convention à tous les
 Etats qui l’ont signée ou qui y ont adhéré.
 
 3. Dès l’entrée en vigueur de la présente Convention, une copie certifiée conforme
-en est transmise par le Dépositaire au Secrétaire général de l’Organisation des
-Nations Unies pour être enregistrée et publiée conformément à l’Article 102 de la
+en est transmise par le Dépositaire au Secrétaire général de l’Organisation des Nations Unies pour être enregistrée et publiée conformément à l’Article 102 de la
 Charte des Nations Unies.
 Art. 22
 La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également
@@ -510,235 +504,235 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d’application de la convention le 20 mars 2002
+Champ d’application de la convention le 3 mars 2004
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
+Albanie
 Algérie*
 Allemagne
 Argentine*
 Australie
 Autriche
+Azerbaïdjan
 Barbade
+Bélarus
+Bolivie
+Bosnie et Herzégovine
 Botswana
+Brunéi
 Bulgarie
+Burkina Faso
 Canada
+Cap-Vert
 Chili
 Chine*
 Chypre
+Corée (Sud)
+Costa Rica
+Cuba*
 Danemark*
+Dominique
 Egypte*
 El Salvador
+Equateur
 Espagne
+Estonie
 Etats-Unis
 Finlande
 France*
 Gambie
+Ghana
 Grèce
+Grenade
+Guinée équatoriale
+Guyana
 Hongrie
 Inde*
-Italie
-Japon
-Liban
-Libéria
-Marshall, Iles
-Mexique*
-Norvège
-Nouvelle-Zélande
-Oman
-Ouzbékistan
-Pakistan
-Pays-Bas
-Pologne
-Portugal*
-Roumanie
-Royaume-Uni
-Ile de Man
-Seychelles
-Slovaquie
-Soudan
+Islande
 
+23 septembre
+19 juin
 11 février
 6 novembre
 17 août
 19 février
 28 décembre
+26 janvier
 6 mai
+4 décembre
+13 février
+28 juillet
 14 septembre
+4 décembre
 8 juillet
+15 janvier
 18 juin
+3 janvier
 22 avril
 20 août
 2 février
+14 mai
+25 mars
+20 novembre
 25 août
+31 août
 8 janvier
 7 décembre
+10 mars
 7 juillet
+15 février
 6 décembre
 12 novembre
 2 décembre
 1er novembre
+1er novembre
 11 juin
+9 janvier
+14 janvier
+2 janvier
 9 novembre
 15 octobre
-26 janvier
-24 avril
-16 décembre
-5 octobre
-29 novembre
-13 mai
-18 avril
-10 juin
-24 septembre
-25 septembre
-20 septembre
-5 mars
-25 juin
-5 janvier
-2 juin
-3 mai
-8 février
-24 janvier
-8 décembre
-22 mai
+28 mai
 
 12
 
 Entrée en vigueur
 
+2003 A
+2002 A
 1998 A
 1990 A
 1993
 1993 A
 1989
+2004 A
 1994 A
+2002 A
+2002 A
+2003
 2000 A
+2003
 1999
+2004 A
 1993
+2003 A
 1994
 1991
 2000 A
+2003 A
+2003
+2001 A
 1995
+2001 A
 1993
 2000 A
+2003
 1989
+2002 A
 1994
 1998
 1991
 1991 A
+2002 A
 1993
+2002 A
+2004 A
+2003 A
 1989
 1999 A
-1990
-1998 A
-1994 A
-1995
-1994 A
-1994 A
-1991
-1999
-1990 A
-2000 A
-2000 A
-1992
-1991
-1996 A
-1993 A
-1991
-1999
-1989
-2000 A
-2000 A
+2002 A
 
+22 décembre
+17 septembre
 12 mai
 1er mars
 15 novembre
 20 mai
 1er mars
+25 avril
 4 août
+4 mars
+14 mai
+26 octobre
 13 décembre
+3 mars
 6 octobre
+14 avril
 16 septembre
+3 avril
 21 juillet
 1er mars
 2 mai
+12 août
+23 juin
+18 février
 23 novembre
+29 novembre
 8 avril
 7 mars
+8 juin
 1er mars
+16 mai
 6 mars
 10 février
 1er mars
 1er mars
+30 janvier
 9 septembre
+9 avril
+13 avril
+2 avril
 1er mars
 13 janvier
-1er mars
-23 juillet
-16 mars
-3 janvier
-27 février
-11 août
-1er mars
-8 septembre
-1er mars
-24 décembre
-19 décembre
-3 juin
-1er mars
-4 avril
-31 août
-1er mars
-7 mai
-1er mars
-8 mars
-20 août
+26 août
 
+2003
+2002
 1998
 1992
 1993
 1993
 1992
+2004
 1994
+2002
+2002
+2003
 2000
+2004
 1999
+2004
 1993
+2003
 1994
 1992
 2000
+2003
+2003
+2002
 1995
+2001
 1993
 2001
+2003
 1992
+2002
 1995
 1999
 1992
 1992
+2003
 1993
+2002
+2004
+2003
 1992
 2000
-1992
-1998
-1995
-1996
-1995
-1994
-1992
-1999
-1992
-2000
-2000
-1992
-1992
-1996
-1993
-1992
-1999
-1992
-2001
-2000
+2002
 
 Répression d’actes illicites contre la sécurité de la navigation maritime – conv.
 
@@ -747,132 +741,327 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Italie
+26 janvier
+Japon
+24 avril
+Kazakhstan
+24 novembre
+Kenya
+21 janvier
+Lettonie
+4 décembre
+Liban
+16 décembre
+Libéria
+5 octobre
+Libye
+8 août
+Liechtenstein
+8 novembre
+Lituanie
+30 janvier
+Mali
+29 avril
+Malte
+20 novembre
+Maroc
+8 janvier
+Marshall, Iles
+29 novembre
+Mexique*
+13 mai
+Micronésie
+10 février
+Monaco
+25 janvier
+Mozambique*
+8 janvier
+Myanmar*
+19 septembre
+Norvège
+18 avril
+Nouvelle-Zélande
+10 juin
+Oman
+24 septembre
+Ouganda
+11 novembre
+Ouzbékistan
+25 septembre
+Pakistan
+20 septembre
+Palaos
+4 décembre
+Panama
+3 juillet
+Pays-Bas
+5 mars
+Pérou
+19 juillet
+Philippines
+6 janvier
+Pologne
+25 juin
+Portugal*
+5 janvier
+Qatar*
+18 septembre
+Roumanie
+2 juin
+Royaume-Uni
+3 mai
+Ile de Man
+8 février
+Russie*
+4 mai
+Saint-Kitts-et-Nevis
+17 janvier
+Saint-Vincent-et-les Grenadines 9 octobre
+Seychelles
+24 janvier
+Slovaquie
+8 décembre
+Soudan
+22 mai
 Sri Lanka
-Suède
-Suisse
-Trinité-et-Tobago
-Tunisie*
-Turkménistan
-Turquie*
-Ukraine
-Vanuatu
-Yémen
-
 4 septembre
+Suède
 13 septembre
+Suisse
 12 mars
-27 juillet
-6 mars
-8 juin
-6 mars
-21 avril
-18 février
-30 juin
-
-*
 
 0.747.71
 
 Entrée en vigueur
 
+1990
+1998 A
+2003 A
+2002 A
+2002 A
+1994 A
+1995
+2002 A
+2002 A
+2003 A
+2002 A
+2001 A
+2002
+1994 A
+1994 A
+2003 A
+2002 A
+2003 A
+2003 A
+1991
+1999
+1990 A
+2003 A
+2000 A
+2000 A
+2001 A
+2002 A
+1992
+2001 A
+2004
+1991
+1996 A
+2003 A
+1993 A
+1991
+1999
+2001
+2002 A
+2001 A
+1989
+2000 A
+2000 A
 2000 A
 1990
 1993
-1989 A
-1998 A
-1999 A
-1998
-1994
-1999 A
-2000 A
 
+1er mars
+23 juillet
+22 février
+21 avril
+4 mars
+16 mars
+3 janvier
+6 novembre
+6 février
+30 avril
+28 juillet
+18 février
+8 avril
+27 février
+11 août
+11 mai
+25 avril
+8 avril
+18 décembre
+1er mars
+8 septembre
+1er mars
+9 février
+24 décembre
+19 décembre
+4 mars
+1er octobre
+3 juin
+17 octobre
+5 avril
+1er mars
+4 avril
+17 décembre
+31 août
+1er mars
+7 mai
+2 août
+17 avril
+7 janvier
+1er mars
+8 mars
+20 août
 3 décembre
 1er mars
 10 juin
-1er mars
-4 juin
-6 septembre
-4 juin
-20 juillet
-19 mai
-28 septembre
 
+1992
+1998
+2004
+2002
+2003
+1995
+1996
+2002
+2003
+2003
+2002
+2002
+2002
+1995
+1994
+2003
+2002
+2003
+2003
+1992
+1999
+1992
+2004
+2000
+2000
+2002
+2002
+1992
+2001
+2004
+1992
+1996
+2003
+1993
+1992
+1999
+2001
+2002
+2002
+1992
+2001
+2000
 2000
 1992
 1993
-1992
-1998
-1999
-1998
-1994
-1999
-2000
-
-Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Algérie
-Le Gouvernement de la République populaire algérienne déclare ne pas être lié par
-les dispositions de l’art. 16, al. 1, de la convention. Le gouvernement précise
-qu’avant qu’un différend ne soit soumis à l’arbitrage international ou qu’il soit fait
-appel à la Cour internationale de Justice tous les Etats parties doivent avoir donner
-leur accord.
-Argentine
-La République argentine déclare, conformément aux dispositions du par. 2 de
-l’art. 16 de la convention, qu’elle ne sera liée par aucune disposition du par. 1 de cet
-article.
-Chine
-Même communication, mutatis mutandis, à l’égard des réserves formulées par
-l’Argentine.
-Danemark
-«… sous la réserve, toutefois, que jusqu’à décision ultérieure, la convention ainsi
-que le protocole ne s’appliqueront pas aux îles Féroé, ni au Groenland.»
-Egypte
-1. Une réserve est faite à l’art. 16 sur le règlement pacifique des différends parce
-qu’il stipule la juridiction obligatoire de la Cour internationale de Justice. Une
-réserve est également faite quant à l’application de la convention aux navires de long
-cours dans les eaux intérieures qui sont destinés à naviguer au-delà des eaux territoriales.
-
 13
 
 0.747.71
 
 Navigation
 
-2. Une réserve est faite à l’art. 6, par. 2, de la convention et à l’art. 3, par. 2, du
-protocole, parce que ces articles permettent la juridiction facultative d’Etats faisant
-l’objet de chantages (qui sont requis par l’auteur d’un acte de terrorisme d’accomplir
-un acte quelconque ou de s’en abstenir).
-Ces réserves sont faites conformément aux dispositions du par. 4 de chacun des deux
-articles.
-France
-1. En ce qui concerne l’art. 3, par. 2, la République française entend par «tentative»,
-«incitation», «complicité» et «menace», la tentative, l’incitation, la complicité et la
-menace telles quelles sont définies dans les conditions prévues par la législation
-pénale française.
-2. La République française ne se considère pas liée par les dispositions de l’art. 16,
-par. 1, selon lequel: «tout différend entre des Etats Parties concernant l’interprétation ou l’application de la présente Convention qui ne peut pas être réglé par voie de
-négociation dans un délai raisonnable est soumis à l’arbitrage, à la demande de l’un
-d’entre eux. Si, dans les six mois qui suivent la date de la demande d’arbitrage, les
-Parties ne parviennent pas à se mettre d’accord sur l’organisation de l’arbitrage,
-l’une quelconque d’entre elles peut soumettre le différend à la Cour internationale
-de justice, en déposant une requête conformément au statut de la Cour».
-Inde
-Même communication, mutatis mutandis, à l’égard des réserves formulées par
-l’Argentine.
-Mexique
-Le Mexique adhère à la convention et à son protocole, étant entendu qu’en matière
-d’extradition, les dispositions de l’art. 11 de ladite convention et de l’art. 3 du protocole y relatif s’appliqueront en République mexicaine conformément aux modalités et procédures prévues par les dispositions applicables de la législation nationale.
-Portugal
-Compte tenu de sa législation nationale, le Portugal estime que la remise du suspect,
-visée à l’art. 8 de la convention, ne peut reposer que sur de sérieuses raisons amenant à croire qu’il a commis l’une des infractions prévues à l’art. 3 et qu’elle sera
-toujours subordonnée à une décision de justice. En outre, elle ne sera pas admise
-dans le cas où l’infraction imputée entraîne la peine capitale.
-Tunisie
-Même communication, mutatis mutandis, à l’égard des réserves formulées par
-l’Algérie.
-Turquie
-Même communication, mutatis mutandis, à l’égard des réserves formulées par
-l’Argentine.
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Swaziland
+Syrie
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
+Turquie*
+Ukraine
+Uruguay
+Vanuatu
+Vietnam*
+Yémen
+
+17 avril
+24 mars
+10 mars
+6 décembre
+27 juillet
+6 mars
+8 juin
+6 mars
+21 avril
+10 août
+18 février
+12 juillet
+30 juin
+
+*
 
 14
+
+Entrée en vigueur
+
+2003
+2003 A
+2003 A
+2002 A
+1989 A
+1998 A
+1999 A
+1998
+1994
+2001 A
+1999 A
+2002 A
+2000 A
+
+16 juillet
+22 juin
+8 juin
+6 mars
+1er mars
+4 juin
+6 septembre
+4 juin
+20 juillet
+8 novembre
+19 mai
+10 octobre
+28 septembre
+
+2003
+2003
+2003
+2003
+1992
+1998
+1999
+1998
+1994
+2001
+1999
+2002
+2000
+
+Réserves et déclarations, voir ci-après.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
+être consultés à l’adresse du site Internet l’Organisation maritime internationale (OMI):
+http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus à
+la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
