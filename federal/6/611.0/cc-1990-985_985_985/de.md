@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Bundesgesetz vom 6. Oktober 1989 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20040101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 611.0
 
 (Finanzhaushaltgesetz, FHG)
-vom 6. Oktober 1989 (Stand am 27. April 2004)
+vom 6. Oktober 1989 (Stand am 6. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffern 1, 2 und 10 der Bundesverfassung1,2
@@ -681,9 +681,10 @@ gen, für den Kassen-, Zahlungs- und Buchhaltungsdienst und verwaltet die Aktive
 und Passiven des Bundes und der Spezialfonds.
 2 Die Eidgenössische Finanzverwaltung führt die zentrale Tresorerie des Bundes, der
 
-Schweizerischen Bundesbahnen und des ETH-Bereichs.16 Sie sorgt für die ständige
-Zahlungsbereitschaft des Bundes sowie seiner Betriebe und Anstalten. Die im Rahmen der zentralen Tresorerie des Bundes gewährten Darlehen und Vorschüsse an
-Bundesbetriebe und Anstalten sind unter dem Finanzvermögen zu erfassen.
+Schweizerischen Bundesbahnen, der Schweizerischen Post und des ETH-Bereichs.16
+Sie sorgt für die ständige Zahlungsbereitschaft des Bundes sowie seiner Betriebe
+und Anstalten. Die im Rahmen der zentralen Tresorerie des Bundes gewährten
+Darlehen und Vorschüsse an Bundesbetriebe und Anstalten sind unter dem Finanzvermögen zu erfassen.
 3 Die der Eidgenössischen Finanzverwaltung übergebenen Gelder der Bundesbetrie-
 
 be und Anstalten sowie die ihnen vom Bund gewährten Darlehen werden zu Marktbedingungen verzinst.
@@ -713,9 +714,9 @@ Bundes gebührenfrei. Sie berät die Eidgenössische Finanzverwaltung in Anlagef
 
 17
 
-Fassung gemäss Art. 40 Abs. 2 Ziff. 1 des ETH-Gesetzes vom 4. Okt. 1991
+Fassung gemäss Art. 40 Abs. 2 Ziff. 3 des ETH-Gesetzes vom 4. Okt. 1991
 (SR 414.110), in der Fassung des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277, 2004 2143; BBl 2002 3465).
+(AS 2003 4265 4277; BBl 2002 3465).
 Fassung gemäss Ziff. II des BG vom 7. Okt. 1994, in Kraft seit 1. Juli 1995
 (AS 1995 836 840; BBl 1994 II 721).
 
