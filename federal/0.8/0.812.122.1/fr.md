@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20010901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20010901-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 2 avril 2002)
+(Etat le 29 juillet 2003)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -50,7 +50,8 @@ Reconnaissant que ces pouvoirs et organisations doivent collaborer à tous les n
 Rappelant les résolutions sur le dopage adoptées par la Conférence des ministres
 européens responsables du Sport et en particulier la Résolution no 1 adoptée à la
 6e Conférence à Reykjavik en 1989;
-Rappelant que le Comité des Ministres du Conseil de l’Europe a déjà adopté la Résolution (67) 12 sur le doping des athlètes, la Recommandation no R (79) 8 concerRO 1993 1238; FF 1992 II 1321
+
+RO 1993 1238; FF 1992 II 1321
 1
 RO 1993 1237
 2
@@ -62,7 +63,7 @@ RS 0.440.1
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-nant le dopage dans le sport, la Recommandation no R (84) 19 relative à la «Charte
+Rappelant que le Comité des Ministres du Conseil de l’Europe a déjà adopté la Résolution (67) 12 sur le doping des athlètes, la Recommandation no R (79) 8 concernant le dopage dans le sport, la Recommandation no R (84) 19 relative à la «Charte
 européenne contre le dopage dans le sport», et la Recommandation no R (88) 12
 concernant l’institution de contrôles antidopage sans préavis hors compétition;
 Rappelant la Recommandation no 5 sur le dopage par la 2e Conférence internationale
@@ -112,8 +113,6 @@ Coordination au plan intérieur
 
 (1) Les Parties coordonnent les politiques et les actions de leurs services gouvernementaux et autres organismes publics concernés par la lutte contre le dopage dans le
 sport.
-(2) Elles veillent à ce qu’il y ait application pratique de cette Convention et, en particulier, à satisfaire aux exigences de l’article 7, en confiant, le cas échéant, la mise
-en œuvre de certaines dispositions de la présente Convention à une autorité sportive
 
 2
 
@@ -121,6 +120,8 @@ en œuvre de certaines dispositions de la présente Convention à une autorité 
 
 Dopage - conv.
 
+(2) Elles veillent à ce qu’il y ait application pratique de cette Convention et, en particulier, à satisfaire aux exigences de l’article 7, en confiant, le cas échéant, la mise
+en œuvre de certaines dispositions de la présente Convention à une autorité sportive
 gouvernementale ou non gouvernementale désignée à cet effet, ou à une organisation sportive.
 Art. 4
 
@@ -169,17 +170,16 @@ a)
 soit à créer ou à faciliter la création sur son territoire d’un ou de plusieurs
 laboratoires de contrôle antidopage susceptibles d’être agréés conformément
 aux critères adoptés par les organisations sportives internationales compétentes et approuvés par le groupe de suivi en vertu de l’article 11.1.b;
-
-b)
-
-soit à aider ses organisations sportives à avoir accès un tel laboratoire sur le
-territoire d’une autre Partie.
-
 3
 
 0.812.122.1
 
+b)
+
 Substances thérapeutiques. Matériel médical et de laboratoire
+
+soit à aider ses organisations sportives à avoir accès un tel laboratoire sur le
+territoire d’une autre Partie.
 
 (2) Ces laboratoires sont encouragés à:
 a)
@@ -223,12 +223,15 @@ les mesures appropriées relevant de leur compétence pour lutter contre le dopa
 dans le sport.
 (2) A cette fin, elles encouragent leurs organisations sportives à clarifier et à harmoniser leurs droits, obligations et devoirs respectifs, en particulier en harmonisant
 leurs:
+a)
 
 4
 
-a)
-
 règlements antidopage sur la base des règlements adoptés par les organisations sportives internationales compétentes;
+
+Dopage - conv.
+
+0.812.122.1
 
 b)
 
@@ -238,10 +241,6 @@ internationales compétentes;
 c)
 
 méthodes de contrôle antidopage;
-
-0.812.122.1
-
-Dopage - conv.
 
 d)
 
@@ -297,20 +296,19 @@ f)
 rechercher des méthodes scientifiques d’entraînement et élaborer des principes directeurs destinés à protéger les sportifs de tous âges, adaptés à chaque
 sport.
 
+5
+
+0.812.122.1
+
 Art. 8
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 Coopération internationale
 
 (1) Les Parties coopèrent étroitement dans les domaines couverts par la présente
 Convention et encouragent une coopération analogue entre leurs organisations sportives.
 (2) Les Parties s’engagent à:
-
-5
-
-0.812.122.1
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 a)
 
 encourager leurs organisations sportives à œuvrer en faveur de l’application
@@ -353,15 +351,14 @@ d’entrée en vigueur de la Convention. Il se réunit par la suite chaque fois 
 s’avère nécessaire, à l’initiative du Secrétaire Général ou d’une Partie.
 (6) La majorité des Parties constitue le quorum nécessaire pour tenir une réunion du
 groupe de suivi.
-(7) Le groupe de suivi siège à huis clos.
-(8) Sous réserve des dispositions de la présente Convention, le groupe de suivi établi son règlement intérieur et l’adopte par consensus.
-
 6
 
 0.812.122.1
 
 Dopage - conv.
 
+(7) Le groupe de suivi siège à huis clos.
+(8) Sous réserve des dispositions de la présente Convention, le groupe de suivi établi son règlement intérieur et l’adopte par consensus.
 Art. 11
 (1) Le groupe de suivi est chargé de suivre l’application de la présente Convention.
 Il peut en particulier:
@@ -416,11 +413,6 @@ par une Partie, par le Comité des Ministres du Conseil de l’Europe ou par le 
 de suivi.
 (2) Toute proposition d’amendement est communiquée par le Secrétaire Général du
 Conseil de l’Europe aux Etats mentionnés à l’article 14 et tout Etat qui a adhéré ou a
-été invité à adhérer à la présente Convention conformément aux dispositions de
-l’article 16.
-(3) Tout amendement proposé par une Partie ou par le Comité des Ministres est
-communiqué au groupe de suivi au moins deux mois avant la réunion à laquelle
-l’amendement doit être étudié. Le groupe de suivi soumet au Comité des Ministres
 
 7
 
@@ -428,6 +420,11 @@ l’amendement doit être étudié. Le groupe de suivi soumet au Comité des Min
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
+été invité à adhérer à la présente Convention conformément aux dispositions de
+l’article 16.
+(3) Tout amendement proposé par une Partie ou par le Comité des Ministres est
+communiqué au groupe de suivi au moins deux mois avant la réunion à laquelle
+l’amendement doit être étudié. Le groupe de suivi soumet au Comité des Ministres
 son avis concernant l’amendement proposé, le cas échéant, après consultation des
 organisations sportives compétentes.
 (4) Le Comité des Ministres étudie l’amendement proposé ainsi que tous avis soumis par le groupe de suivi et peut adopter l’amendement.
@@ -463,10 +460,6 @@ Convention conformément aux dispositions de l’article 14.
 lié par la Convention, celle-ci entrera en vigueur le premier jour du mois suivant
 l’expiration d’un délai d’un mois après la date de la signature ou du dépôt de
 l’instrument de ratification, d’acceptation ou d’approbation.
-Art. 16
-(1) Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
-Conseil de l’Europe, après consultation des Parties, pourra inviter tout Etat non
-membre à adhérer à la Convention, par une décision prise à la majorité prévue à
 
 3
 
@@ -478,6 +471,10 @@ Dopage - conv.
 
 0.812.122.1
 
+Art. 16
+(1) Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
+Conseil de l’Europe, après consultation des Parties, pourra inviter tout Etat non
+membre à adhérer à la Convention, par une décision prise à la majorité prévue à
 l’article 20.d du Statut du Conseil de l’Europe4 et à l’unanimité des représentants
 des Etats contractants ayant le droit de siéger au Comité.
 (2) Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du
@@ -507,6 +504,15 @@ tout Etat qui y a adhéré ou qui a été invité à y adhérer:
 4
 5
 
+RS 0.192.030
+RS 0.440.1
+
+9
+
+0.812.122.1
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 a)
 
 toute signature conformément à l’article 14;
@@ -520,15 +526,6 @@ c)
 
 toute date d’entrée en vigueur de la présente Convention conformément aux
 articles 15 et 16;
-
-RS 0.192.030
-RS 0.440.1
-
-9
-
-0.812.122.1
-
-Substances thérapeutiques. Matériel médical et de laboratoire
 
 d)
 
@@ -557,10 +554,10 @@ i)
 tout autre acte, notification ou communication se référant à la présente Convention.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, signé la présente Convention.
-Fait à Strasbourg, le 16 novembre 1989, en français et en anglais, les deux textes
-faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
-Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe,
-aux autres Etats parties à la Convention culturelle européenne6, aux Etats non membres qui ont participé à l’élaboration de la présente Convention et à tout Etat invité à
+Fait à Strasbourg, le 16 novembre 1989, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera
+copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux
+autres Etats parties à la Convention culturelle européenne6, aux Etats non membres
+qui ont participé à l’élaboration de la présente Convention et à tout Etat invité à
 adhérer à celle-ci.
 (Suivent les signatures)
 
@@ -583,7 +580,7 @@ de dopage et de méthodes de dopages interdites
 
 Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le présent
 recueil. Elles peuvent être obtenues auprès de l’Office fédéral du sport, 2532 Macolin
-(voir RO 1999 2857, 2000 2584, 2002 473)
+(voir RO 1999 2857, 2000 2584, 2002 473, 2003 2371)
 
 11
 
@@ -591,7 +588,7 @@ recueil. Elles peuvent être obtenues auprès de l’Office fédéral du sport, 
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application de la convention le 22 novembre 2001
+Champ d’application de la convention le 16 juillet 2003
 Etats parties
 
 Ratification
@@ -605,6 +602,8 @@ Australie
 5 octobre
 Autriche
 10 juillet
+Belgique
+30 novembre
 Bosnie et Herzégovine
 29 décembre
 Bulgarie
@@ -629,9 +628,13 @@ Départements européens,
 départements d'outre-mer,
 territoires d'outre-mer
 21 janvier
+Géorgie
+22 mai
 Grèce
 6 mars
 Hongrie
+29 janvier
+Irlande
 29 janvier
 Islande
 25 mars
@@ -655,6 +658,8 @@ Pologne
 7 septembre
 Portugal
 17 mars
+République tchèque
+28 avril
 Roumanie
 7 décembre
 Royaume-Uni
@@ -671,8 +676,6 @@ Slovénie
 2 juillet
 Suède
 29 juin
-Suisse
-5 novembre
 
 12
 
@@ -681,6 +684,7 @@ Entrée en vigueur
 1994
 1994 A
 1991
+2001
 1994 A
 1992
 1996 Si
@@ -695,6 +699,7 @@ Entrée en vigueur
 1er juin
 1er décembre
 1er septembre
+1er janvier
 1er février
 1er août
 1er mai
@@ -709,6 +714,7 @@ Entrée en vigueur
 1994
 1994
 1991
+2002
 1995
 1992
 1996
@@ -721,8 +727,10 @@ Entrée en vigueur
 1991
 
 1991
+2003
 1996
 1990 Si
+2003
 1991 Si
 1996
 1997
@@ -734,6 +742,7 @@ Entrée en vigueur
 1995
 1990
 1994
+1995 Si
 1998
 1989 Si
 1993
@@ -742,10 +751,11 @@ Entrée en vigueur
 1993 Si
 1992 A
 1990
-1992
 
 1er mars
+1er juillet
 1er mai
+1er mars
 1er mars
 1er mai
 1er avril
@@ -758,6 +768,7 @@ Entrée en vigueur
 1er juin
 1er novembre
 1er mai
+1er juin
 1er février
 1er mars
 1er décembre
@@ -766,11 +777,12 @@ Entrée en vigueur
 1er juillet
 1er septembre
 1er août
-1er janvier
 
 1991
+2003
 1996
 1990
+2003
 1991
 1996
 1997
@@ -782,6 +794,7 @@ Entrée en vigueur
 1995
 1990
 1994
+1995
 1999
 1990
 1993
@@ -790,7 +803,6 @@ Entrée en vigueur
 1993
 1992
 1990
-1993
 
 0.812.122.1
 
@@ -803,28 +815,33 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
-République tchèque
+Suisse
 Turquie
+Ukraine
 Yougoslavie
 
-28 avril
+5 novembre
 22 novembre
+29 novembre
 28 février
 
 *
 
 Entrée en vigueur
 
-1995 Si
+1992
 1993
+2001
 2001 A
 
-1er juin
+1er janvier
+1er janvier
 1er janvier
 1er avril
 
-1995
+1993
 1994
+2002
 2001
 
 Déclarations, voir ci-après.
