@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 30 décembre 2003)
+du 10 novembre 1993 (Etat le 21 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -99,9 +99,9 @@ c.
 les officiers généraux qui exercent une fonction ou un commandement à titre
 principal et qui sont considérés comme étant en service à plein temps.
 
-2 Sont réputés instructeurs de la protection civile, au sens de l’art. 1a, al. 1, let. b, ch.
+2 Sont réputés instructeurs de la protection civile, au sens de l’art. 1a, al. 1, let. b,
 
-7, de la loi:
+ch. 7, de la loi:
 
 9
 
@@ -237,9 +237,9 @@ e.
 
 aux cours pour restés.
 
-2 Est également réputé participant à des exercices de tir hors du service quicon-
+2 Est également réputé participant à des exercices de tir hors du service quiconque
 
-que participe à des exercices ou à des cours de tir cités à l’al. 1 en qualité:
+participe à des exercices ou à des cours de tir cités à l’al. 1 en qualité:
 
 14
 15
@@ -278,7 +278,8 @@ aux cours, concours et exercices organisés par la troupe hors du service;
 
 b.
 
-aux cours, exercices, examens et concours organisés à l’échelon national, régional, cantonal et local par les associations, sociétés et organisations militaires;
+aux cours, exercices, examens et concours organisés à l’échelon national,
+régional, cantonal et local par les associations, sociétés et organisations militaires;
 
 c.
 
@@ -291,8 +292,8 @@ d.
 
 2 Lors de manifestations militaires internationales ou de sport militaire, sont seuls
 
-réputés participants les membres de la délégation suisse au sens de l’art. 1a, al. 1, let.
-g, ch. 3, de la loi.18
+réputés participants les membres de la délégation suisse au sens de l’art. 1a, al. 1,
+let. g, ch. 3, de la loi.18
 Art. 6
 
 Civils engagés au service de l’armée et de la protection civile
@@ -369,7 +370,8 @@ la retraite. L’admission est fixée sans aucune réserve à la date du départ
 mum du gain annuel assuré selon l’art. 15.27
 4 L’assurance ne couvre pas les lésions dentaires, à moins qu’il ne s’agisse des suites
 
-d’un accident ou d’une maladie, ou encore si elles résultent du traitement d’une maladie ou de ses suites.
+d’un accident ou d’une maladie, ou encore si elles résultent du traitement d’une
+maladie ou de ses suites.
 5 L’assuré a en tout temps le droit de résilier l’assurance facultative moyennant une
 
 déclaration écrite. La résiliation prend effet au plus tôt le mois suivant la déclaration.
@@ -433,11 +435,11 @@ d’urgence.30
 de dépistage ainsi que des mesures préventives pendant le service, ou des examens
 médicaux effectués à la demande d’organes des commissions de visites sanitaires.
 4 Aussi longtemps qu’un militaire, une personne servant dans la protection civile ou
+
 une personne accomplissant du service civil a droit à une solde, à un argent de poche
 ou à une allocation, en vertu de la loi du 25 septembre 195231 sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, son droit à l’indemnité journalière de l’assurance militaire est supprimé.32 L’allocation dont l’assuré se trouve privé selon la loi
 fédérale sur le régime des allocations pour perte de gain, en raison d’un licenciement
 anticipé du service, ne lui est pas remboursée.
-
 Art. 11
 
 Etablissements hospitaliers, de cure et de soins et centres
@@ -482,10 +484,11 @@ Art. 1233
 Chiropraticiens, sages-femmes, personnel paramédical
 et laboratoires
 
-Les chiropraticiens, les sages-femmes ainsi que les personnes prodiguant des soins
-sur prescription médicale (personnel paramédical) et les laboratoires autorisés à pratiquer à titre indépendant, selon les art. 44, 45, 47 à 50, 53 et 54 de l’ordonnance du
-27 juin 199534 sur l’assurance-maladie, peuvent aussi pratiquer à la charge de
-l’assurance militaire. Le Département fédéral de l’intérieur (département) peut désigner d’autres professions paramédicales qui, dans les limites d’une autorisation cantonale, peuvent être exercées à la charge de l’assurance militaire.
+Les chiropraticiens, les sages-femmes, les personnes prodiguant des soins sur prescription médicale (personnel paramédical) et les laboratoires autorisés à pratiquer à
+titre indépendant, au sens des art. 44, 45, 47 à 50a, 53 et 54 de l’ordonnance du
+27 juin 1995 sur l’assurance-maladie34, peuvent aussi pratiquer à la charge de l’assurance militaire. Le Département fédéral de l’intérieur (département) peut désigner
+d’autres professions paramédicales qui, dans les limites d’une autorisation cantonale,
+peuvent être exercées à la charge de l’assurance militaire.
 Art. 13
 
 Conventions
@@ -512,13 +515,13 @@ Le département peut édicter des directives.
 
 et les analyses de laboratoire, d’après les listes qui ont été établies conformément à
 l’art. 52, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie35.36
+
 33
 34
 35
 36
 
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
-en vigueur depuis le 1er janv. 1996 (RS 832.102).
+Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004 (RO 2004 5081).
 RS 832.102
 RS 832.10
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
@@ -544,8 +547,8 @@ de l’indemnité journalière ou de la rente d’invalidité
 
 1 Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en
 
-compte pour le calcul de l’indemnité journalière et de la rente d’invalidité selon l’art.
-40, al. 3, de la loi, s’élève à 130 534 francs.37
+compte pour le calcul de l’indemnité journalière et de la rente d’invalidité selon
+l’art. 40, al. 3, de la loi, s’élève à 133 798 francs.37
 2 Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte.
 
 Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de
@@ -554,9 +557,9 @@ Art. 16
 
 Gain assuré dans le cas de l’indemnité journalière
 
-1 Est réputé gain assuré le montant des prestations revenant de droit à l’assuré en ré-
+1 Est réputé gain assuré le montant des prestations revenant de droit à l’assuré en
 
-munération d’une activité lucrative principale ou accessoire. Il est converti en gain
+rémunération d’une activité lucrative principale ou accessoire. Il est converti en gain
 annuel et divisé par 365.
 2 Est réputé gain assuré pour les salariés le salaire avant déduction des cotisations du
 
@@ -585,8 +588,8 @@ région.
 
 8
 
-Nouvelle teneur selon l’art. 7 de l’O AM sur l’adaptation du 23 oct. 2002, en vigueur
-depuis le 1er janv. 2003 (RS 833.2).
+Nouvelle teneur selon l’art. 7 de l’O AM du 27 oct. 2004 sur l’adaptation, en vigueur
+depuis le 1er janv. 2005 (RS 833.12).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
@@ -609,8 +612,9 @@ Art. 18
 Droit à l’indemnité journalière les dimanches, jours fériés
 et de vacances
 
-L’indemnité journalière est versée pour tous les jours de l’année, y compris les dimanches, jours fériés ou de vacances, aussi longtemps que l’incapacité de travail est
-établie.
+L’indemnité journalière est versée pour tous les jours de l’année, y compris les
+dimanches, jours fériés ou de vacances, aussi longtemps que l’incapacité de travail
+est établie.
 Art. 19
 
 Cotisations des salariés aux assurances sociales
@@ -627,9 +631,10 @@ régime des APG et à l’assurance-chômage.
 régime des APG et à l’assurance-chômage et prend à sa charge les cotisations patronales. Elle verse les cotisations à la Caisse fédérale de compensation et procède au
 décompte avec cette dernière.
 3 Les dispositions de l’art. 6quater et de l’art. 8bis du règlement du 31 octobre 1947 sur
-
 l’assurance-vieillesse et survivants (RAVS)39 concernant les cotisations dues par les
-assurés actifs après l’âge de 63 ans ou de 65 ans ainsi que les rémunérations de minime importance provenant d’une activité accessoire ne sont pas applicables.40
+assurés actifs après l’âge de 63 ans ou de 65 ans ainsi que les rémunérations de
+minime importance provenant d’une activité accessoire ne sont pas applicables.40
+
 Art. 20
 
 Cotisations aux assurances sociales pour les personnes
@@ -638,8 +643,9 @@ aucune activité lucrative
 
 1 L’assurance militaire déduit, de l’indemnité journalière versée par elle à une per-
 
-sonne de condition indépendante ou à une personne n’exerçant aucune activité lucrative, les cotisations dues à l’AVS, à l’assurance-invalidité et au régime des APG
-au taux applicable aux salariés et prend à sa charge les cotisations patronales. Elle
+sonne de condition indépendante ou à une personne n’exerçant aucune activité
+lucrative, les cotisations dues à l’AVS, à l’assurance-invalidité et au régime des
+APG au taux applicable aux salariés et prend à sa charge les cotisations patronales.
 
 39
 40
@@ -654,8 +660,8 @@ Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1
 
 Assurance militaire
 
-verse ces cotisations à la Caisse fédérale de compensation et procède au décompte
-avec cette dernière.
+Elle verse ces cotisations à la Caisse fédérale de compensation et procède au
+décompte avec cette dernière.
 2 Les dispositions de l’art. 6quater et de l’art. 19 RAVS41 concernant les cotisations
 
 dues par les assurés actifs après l’âge de 63 ans ou de 65 ans ainsi que les rémunérations de minime importance provenant d’une activité accessoire ne sont pas applicables.42
@@ -682,7 +688,8 @@ obligations d’entretien ou d’assistance.
 
 2 En cas de séjour prolongé dans un établissement hospitalier, une clinique psychia-
 
-trique, un home ou un établissement de soins ou une institution équivalente, la déduction s’élève par jour à:
+trique, un home ou un établissement de soins ou une institution équivalente, la
+déduction s’élève par jour à:
 a.
 
 40 % de l’indemnité journalière ou de la rente d’invalidité non réduite, mais
@@ -743,9 +750,9 @@ Adaptation des rentes à l’évolution des salaires et des prix
 
 selon l’art. 49 LPGA est déterminante pour l’adaptation des rentes à l’évolution des
 salaires et des prix selon l’art. 43 de la loi.44
-2 Les rentes sont adaptées en fonction de l’évolution en pour-cent de l’indice des sa-
+2 Les rentes sont adaptées en fonction de l’évolution en pour-cent de l’indice des
 
-laires nominaux et de l’indice suisse des prix à la consommation pour les rentiers
+salaires nominaux et de l’indice suisse des prix à la consommation pour les rentiers
 selon l’année déterminante.
 3 Les rentes de durée indéterminée, qui ont été calculées sur la base du montant
 
@@ -803,7 +810,8 @@ Montant annuel des rentes et valeur annuelle de la rente
 
 1 Le montant annuel servant de base au calcul de la rente pour atteinte à l’intégrité
 
-s’élève à 31 871 francs.47 La rente annuelle est calculée sur la base du montant annuel de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la
+s’élève à 32 283 francs.47 La rente annuelle est calculée sur la base du montant
+annuel de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la
 Confédération.
 2 L’adaptation du montant annuel des rentes selon l’art. 49, al. 4, de la loi a lieu en
 
@@ -836,8 +844,8 @@ l’étendue de l’examen médical.50
 
 12
 
-Nouvelle teneur selon l’art. 7 de l’O AM sur l’adaptation du 23 oct. 2002, en vigueur
-depuis le 1er janv. 2003 (RS 833.2).
+Nouvelle teneur selon l’art. 7 de l’O AM du 27 oct. 2004 sur l’adaptation, en vigueur
+depuis le 1er janv. 2005 (RS 833.12).
 Nouvelle teneur selon le ch. 7 de l’appendice 2 à l’O du 10 avril 2002 sur le recrutement
 (RS 511.11).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
@@ -870,10 +878,9 @@ Art. 30
 Adaptation du calcul de la réduction
 
 En cas de modification de la composition des prestations conjointes à la suite d’une
-révision de la rente de l’assurance-invalidité ou de l’assurance-vieillesse et survivants ou suite à l’octroi, ou à la suppression de rentes complémentaires, ou en cas de
-modification des éléments matériels de la décision portant sur la surindemnisation, il
-convient d’adapter le calcul de la réduction servant de base à l’octroi d’indemnités
-journalières ou d’une rente.
+révision de la rente de l’assurance-invalidité ou de l’assurance-vieillesse et survivants ou suite à l’octroi, ou à la suppression de rentes complémentaires, ou en cas
+de modification des éléments matériels de la décision portant sur la surindemnisation, il convient d’adapter le calcul de la réduction servant de base à l’octroi
+d’indemnités journalières ou d’une rente.
 Art. 31
 
 Coordination avec l’assurance-accidents
@@ -892,7 +899,8 @@ par l’assureur qui était tenu de verser les prestations pour l’accident ant
 time d’un nouvel accident qui modifie le taux d’invalidité, l’assureur tenu de lui verser les prestations pour le premier accident doit poursuivre le versement de la rente
 allouée jusqu’alors. Le deuxième assureur doit allouer une rente correspondant à la
 différence entre l’invalidité effective et celle qui existait avant le deuxième accident.
-Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, de la loi, une rente entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait allouer
+Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, de la loi, une rente
+entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait allouer
 une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette rente,
 sans allocations de renchérissement, calculée selon les dispositions légales applicables pour lui.
 4 Lorsque l’accident est en rapport avec une atteinte préexistante à la santé, l’assu-
@@ -937,8 +945,9 @@ les revenus d’une activité lucrative que le bénéficiaire d’une rente de l
 
 2 Est déterminant pour le calcul de la réduction, le gain annuel qui sert de base à la
 
-rente de l’assurance militaire ou qui lui servirait de base si la limite de gain supérieure prévue par l’art. 28, al. 4, de la loi n’était pas prise en considération. Cette limite de réduction est soumise aux adaptations prescrites à l’art. 43, al. 3, de la loi, et
-ne peut être révisée seule.
+rente de l’assurance militaire ou qui lui servirait de base si la limite de gain supérieure prévue par l’art. 28, al. 4, de la loi n’était pas prise en considération. Cette
+limite de réduction est soumise aux adaptations prescrites à l’art. 43, al. 3, de la loi,
+et ne peut être révisée seule.
 3 Les dispositions relatives à la réduction de la rente sont applicables par analogie à
 l’indemnité journalière.
 
@@ -969,8 +978,8 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 (RO 2003 3883).
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3883).
-Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en
-vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002,
+en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
@@ -1022,8 +1031,11 @@ communication de données nécessite de nombreuses copies ou autres reproduction
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
 procédure administrative62.
-2 Un émolument couvrant les frais est perçu pour les publications au sens de l’art.
-95a, al. 4, de la loi.
+2 Un
+
+émolument couvrant les frais est perçu pour les publications au sens de
+l’art. 95a, al. 4, de la loi.
+
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 pour d’autres justes motifs.
 
@@ -1078,7 +1090,7 @@ Organisation
 
 1 L’office est décentralisé et gère des unités administratives sises à Berne, Genève,
 
-Saint-Gall et Bellinzone. 68
+Saint-Gall et Bellinzone.68
 2 ...69
 
 63
@@ -1117,10 +1129,13 @@ Art. 37
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 28 octobre 199273 sur l’adaptation des prestations de l’assurance militaire à l’évolution des salaires et des prix est modifiée comme il suit:
+1. L’ordonnance du 28 octobre 199273 sur l’adaptation des prestations
+de l’assurance militaire à l’évolution des salaires et des prix est modifiée
+comme il suit:
 Art. 5 et 7
 Abrogés
-2. L’ordonnance du 22 février 198974 sur l’engagement de personnel dans des actions de maintien de la paix et de bons offices est modifiée comme il suit:
+2. L’ordonnance du 22 février 198974 sur l’engagement de personnel dans
+des actions de maintien de la paix et de bons offices est modifiée comme il suit:
 Art. 8, al. 1 et 3
 ...
 Art. 3875

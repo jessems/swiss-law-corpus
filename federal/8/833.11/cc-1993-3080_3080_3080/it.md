@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 30 dicembre 2003)
+del 10 novembre 1993 (Stato 21 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -37,7 +37,7 @@ Servizio militare e servizio di protezione civile
 un servizio militare obbligatorio o volontario ai sensi dell’articolo 1a
 capoverso 1 lettera a della legge, chiunque adempie gli obblighi militari conformemente alla legge militare del 3 febbraio 19955 e all’ordinanza del 20 settembre 19996
 sui servizi d’istruzione.7
-2 ... 8
+2 ...8
 
 RU 1993 3080
 1
@@ -53,7 +53,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 RS 510.10
 6
 [RU 1999 2903, 2001 190 I II 2197 all. n. II 7, 2002 723 all. 2 n. 4. RU 2003 4609 art. 84
-lett. a]. Vedi ora l'O del 19 nov. 2003 concernente l'obbligo del prestare servizio militare
+lett. a]. Vedi ora l’O del 19 nov. 2003 concernente l’obbligo del prestare servizio militare
 (RS 512.21).
 7
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
@@ -78,7 +78,9 @@ dell’equipaggiamento personale e dell’armamento nonché i lavori di preparaz
 vista del servizio militare o di protezione civile.
 Art. 212
 
-Membri del corpo degli istruttori dell’esercito, istruttori della protezione civile e altri membri del personale insegnante dell’esercito
+Membri del corpo degli istruttori dell’esercito, istruttori della
+protezione civile e altri membri del personale insegnante
+dell’esercito
 
 1 Sono considerati membri del corpo degli istruttori dell’esercito ai sensi dell’arti-
 
@@ -132,7 +134,6 @@ gli impiegati della Confederazione che sono contemporaneamente istruttori.
 3 È altresì considerato al servizio della Confederazione secondo l’articolo 1a capo-
 
 verso 1 lettera b numero 1 della legge, chiunque partecipa come quadro a scuole e
-corsi dell’esercito o svolge altre attività per l’esercito e a tale riguardo è vincolato
 9
 
 10
@@ -146,7 +147,7 @@ corsi dell’esercito o svolge altre attività per l’esercito e a tale riguard
 n. 1 ]. Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione
 civile (RS 520.1).
 [RU 1994 2646, 1997 2779 II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1, 2002 723
-all. 2 n. 6. RU 2003 5147 art. 42 lett. a]. Vedi ora l'O del 5 dic. 2003 (RS 520.11).
+all. 2 n. 6. RU 2003 5147 art. 42 lett. a]. Vedi ora l’O del 5 dic. 2003 (RS 520.11).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
@@ -157,13 +158,15 @@ RS 510.10
 
 Ordinanza
 
+corsi dell’esercito o svolge altre attività per l’esercito e a tale riguardo è vincolato
 alla Confederazione da rapporti di servizio di diritto pubblico (militare a contratto
 temporaneo).
 Art. 314
 
 Istruzione premilitare
 
-È considerato partecipante all’istruzione premilitare ai sensi dell’articolo 1a capoverso 1 lettera g numero 1 della legge, chiunque è autorizzato a partecipare ai seguenti corsi d’istruzione o corsi per monitori o vi collabora come monitore, funzionario o personale ausiliario:
+È considerato partecipante all’istruzione premilitare ai sensi dell’articolo 1a capoverso 1 lettera g numero 1 della legge, chiunque è autorizzato a partecipare ai
+seguenti corsi d’istruzione o corsi per monitori o vi collabora come monitore, funzionario o personale ausiliario:
 a.
 
 corsi per giovani tiratori;
@@ -246,8 +249,9 @@ b.
 
 funzionario o marcatore.
 
-Nuovo testo giusta l'art. 9 n. 2 dell'O del 26 nov. 2003 concernente l'istruzione premilitare, in vigore dal 1° gen. 2004 (RS 512.15).
-Nuovo testo giusta l'art. 57 dell'O del 5 dic. 2003 sul tiro (RS 512.31).
+Nuovo testo giusta l’art. 9 n. 2 dell’O del 26 nov. 2003 concernente l’istruzione
+premilitare, in vigore dal 1° gen. 2004 (RS 512.15).
+Nuovo testo giusta l’art. 57 dell’O del 5 dic. 2003 sul tiro (RS 512.31).
 RS 512.31
 
 3
@@ -340,9 +344,9 @@ Art. 7a23
 
 Servizio civile
 
-1 Compie un servizio civile chi presta servizio civile conformemente alla legge del 6
+1 Compie un servizio civile chi presta servizio civile conformemente alla legge del
 
-ottobre 199524 sul servizio civile e all’ordinanza dell’11 settembre 199625 sul
+6 ottobre 199524 sul servizio civile e all’ordinanza dell’11 settembre 199625 sul
 servizio civile.
 2 L’assicurazione
 
@@ -381,18 +385,22 @@ legge federale del 20 marzo 198128 sull’assicurazione contro gli infortuni (LA
 L’assicurazione militare copre il percorso di andata e ritorno dal lavoro.
 
 23
+
 24
 25
 26
 27
 28
 
-Introdotto dal n. 8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
+Introdotto dal n. 8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile
+(RS 824.01).
+Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2751).
 RS 824.0
 RS 824.01
 Introdotto dal n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3092).
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
+Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2751).
 RS 832.20
 
 5
@@ -431,9 +439,10 @@ Art. 11
 Stabilimenti ospedalieri, di cura e di ricovero nonché centri
 d’accertamento medico
 
-1 Sono considerati stabilimenti ospedalieri conformemente all’articolo 22 capoverso
-3 della legge gli stabilimenti svizzeri e i loro reparti destinati alla cura ospedaliera o
-semiospedaliera di affezioni, se sono posti sotto una direzione medica permanente,
+1 Sono considerati stabilimenti ospedalieri conformemente all’articolo 22 capover-
+
+so 3 della legge gli stabilimenti svizzeri e i loro reparti destinati alla cura ospedaliera
+o semiospedaliera di affezioni, se sono posti sotto una direzione medica permanente,
 dispongono del necessario personale curante specializzato e delle installazioni
 mediche adeguate allo scopo.
 2 Sono considerati stabilimenti di cura le istituzioni destinate alla terapia successiva
@@ -444,9 +453,6 @@ direzione medica, dispongono del necessario personale specializzato e delle inst
 
 pubblica non compresi nei capoversi 1 e 2, che offrono ricovero, cura e assistenza
 agli infermi e agli anziani.
-4 Sono considerati centri di accertamento medico le istituzioni come quelle dell’assi-
-
-curazione per l’invalidità e dell’assicurazione obbligatoria contro gli infortuni, che
 
 29
 30
@@ -455,15 +461,21 @@ curazione per l’invalidità e dell’assicurazione obbligatoria contro gli inf
 
 6
 
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
-Nuovo testo giusta il n.8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
+Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2751).
+Nuovo testo giusta il n.8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile
+(RS 824.01).
 RS 834.1
-Nuovo testo giusta il n.8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
+Nuovo testo giusta il n.8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile
+(RS 824.01).
 
 833.11
 
 Ordinanza
 
+4 Sono considerati centri di accertamento medico le istituzioni come quelle dell’assi-
+
+curazione per l’invalidità e dell’assicurazione obbligatoria contro gli infortuni, che
 effettuano l’accertamento dei provvedimenti medici e professionali necessari per il
 miglioramento o il mantenimento della capacità lavorativa.
 Art. 1233
@@ -472,7 +484,7 @@ Chiropratici, levatrici, personale paramedico e laboratori
 
 I chiropratici, le levatrici, le persone che dispensano cure previa prescrizione medica
 (personale paramedico) e i laboratori autorizzati ad esercitare per conto proprio ai
-sensi degli articoli 44, 45, 47 a 50, 53 e 54 dell’ordinanza del 27 giugno 199534
+sensi degli articoli 44, 45, 47–50a, 53 e 54 dell’ordinanza del 27 giugno 199534
 sull’assicurazione malattie, possono praticare anche per l’assicurazione militare. Il
 Dipartimento federale dell’interno (Dipartimento) può designare altre persone come
 personale paramedico, che possono esercitare per l’assicurazione militare nel quadro
@@ -508,23 +520,17 @@ analisi di laboratorio secondo gli elenchi redatti sulla base dell’articolo 52
 3 Il Dipartimento può fissare una tariffa per il risarcimento dei mezzi e degli appa-
 
 recchi che servono alla guarigione.
-4 Gli assicurati, che si recano in uno stabilimento ospedaliero senza convenzione
-
-sulle tariffe, ricevono rimborsi equivalenti a quelli che sarebbero versati per uno
-stabilimento equiparabile sottoposto a una convenzione sulle tariffe. Sono fatti salvi
-i casi urgenti.
 
 33
 34
 35
 36
 
-Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare,
-in vigore dal 1° gen. 1996 (RS 832.102).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5081).
 RS 832.102
 RS 832.10
-Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare,
-in vigore dal 1° gen. 1996 (RS 832.102).
+Nuovo testo giusta il n. 5 dell'all. all'O del 27 giu. 1995 sull'assicurazione militare, in
+vigore dal 1° gen. 1996 (RS 832.102).
 
 7
 
@@ -532,15 +538,20 @@ in vigore dal 1° gen. 1996 (RS 832.102).
 
 Assicurazione militare
 
+4 Gli assicurati, che si recano in uno stabilimento ospedaliero senza convenzione
+
+sulle tariffe, ricevono rimborsi equivalenti a quelli che sarebbero versati per uno
+stabilimento equiparabile sottoposto a una convenzione sulle tariffe. Sono fatti salvi
+i casi urgenti.
 Art. 15
 
 Importo massimo del guadagno annuo assicurato in caso di indennità
 giornaliera e in caso di rendita di invalidità
 
-1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capover-
+1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capo-
 
-so 4 della legge necessario per determinare l’indennità giornaliera e la rendita
-d’invalidità secondo l’articolo 40 capoverso 3 della legge ammonta a 130 534 franchi.37
+verso 4 della legge necessario per determinare l’indennità giornaliera e la rendita
+d’invalidità secondo l’articolo 40 capoverso 3 della legge ammonta a 133 798 franchi.37
 2 Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in
 
 considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro
@@ -572,6 +583,21 @@ sono valutati secondo i prontuari valevoli in materia fiscale.
 5 È considerato guadagno assicurato per le persone che sono a casa, i figli che collaborano all’economia domestica o nell’impresa familiare senza un salario normale, il
 salario che dovrebbe essere pagato a un lavoratore estraneo per la stessa attività in
 seno alla famiglia in questione.
+
+37
+38
+
+8
+
+Nuovo testo giusta l’art. 7 dell’OAM concernente l’adeguamento, del 27 ott. 2004,
+in vigore dal 1° gen. 2005 (RS 833.12).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3937).
+
+833.11
+
+Ordinanza
+
 6 Per i contadini indipendenti, il guadagno assicurato è fissato di regola secondo
 
 valori determinati sulla base della superficie utile nonché della situazione geografica
@@ -582,23 +608,10 @@ Guadagno annuo assicurato in caso di rendite d’invalidità
 
 Le disposizioni dell’articolo 16 sono applicabili per analogia per la determinazione
 della perdita di guadagno annuo presumibile per fissare la rendita d’invalidità.
-37
-38
-
-8
-
-Nuovo testo giusta l’art. 7 dell’OAM concernente l’adeguamento, del 23 ott. 2002,
-in vigore dal 1° gen. 2003 (RS 833.2).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3937).
-
-833.11
-
-Ordinanza
-
 Art. 18
 
-Diritto all’indennità giornaliera la domenica, i giorni festivi e durante le vacanze
+Diritto all’indennità giornaliera la domenica, i giorni festivi e
+durante le vacanze
 
 L’indennità giornaliera è versata per tutti i giorni dell’anno, inclusi la domenica e i
 giorni festivi come pure i giorni di vacanza, finché l’incapacità al lavoro è attestata.
@@ -633,18 +646,10 @@ senza attività lucrativa
 
 dente o a una persona che non esercita un’attività lucrativa, i contributi dovuti
 all’AVS, all’assicurazione per l’invalidità e all’ordinamento delle indennità di perdita di guadagno al tasso valevole per i salariati e assume i contributi del datore di
-lavoro. Versa tali contributi alla Cassa federale di compensazione e li conteggia con
-quest’ultima.
-2 Le disposizioni dell’articolo 6quater e dell’articolo 19 OAVS41 concernenti i contributi dovuti dagli assicurati attivi dopo i 63 rispettivamente dopo i 65 anni e le rimunerazioni di scarsa importanza provenienti da un’attività accessoria non sono applicabili.42
 
 39
 40
-41
-42
 
-RS 831.101
-Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2637).
 RS 831.101
 Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2637).
@@ -654,6 +659,10 @@ Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 200
 833.11
 
 Assicurazione militare
+
+lavoro. Versa tali contributi alla Cassa federale di compensazione e li conteggia con
+quest’ultima.
+2 Le disposizioni dell’articolo 6quater e dell’articolo 19 OAVS41 concernenti i contributi dovuti dagli assicurati attivi dopo i 63 rispettivamente dopo i 65 anni e le rimunerazioni di scarsa importanza provenienti da un’attività accessoria non sono applicabili.42
 
 Art. 21
 
@@ -702,6 +711,23 @@ per l’invalidità
 L’assicurazione militare è autorizzata a interpellare gli uffici cantonali e comuni
 dell’assicurazione per l’invalidità come pure i loro centri di accertamento medico e
 professionale per accertare la capacità d’integrazione nonché per eseguire e coordinare i provvedimenti d’integrazione professionale.
+
+41
+42
+43
+
+10
+
+RS 831.101
+Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2637).
+Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2637).
+
+833.11
+
+Ordinanza
+
 Art. 23
 
 Rendite per un tempo determinato o indeterminato
@@ -713,18 +739,6 @@ dell’instabilità dell’affezione o delle condizioni di lavoro.
 2 Se la rendita insorge dopo che l’assicurato ha raggiunto l’età della rendita AVS,
 
 l’assegnazione di una rendita a tempo indeterminato è esclusa.
-
-43
-
-10
-
-Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2637).
-
-833.11
-
-Ordinanza
-
 Art. 24
 
 Adeguamento delle rendite all’evoluzione dei prezzi e dei salari
@@ -732,8 +746,7 @@ Adeguamento delle rendite all’evoluzione dei prezzi e dei salari
 1 L’anno in cui le rendite sono state assegnate per l’ultima volta con decisione scon-
 
 do l’articolo 49 LPGA (anno determinante) è determinante per l’adeguamento delle
-rendite all’evoluzione dei prezzi e dei salari ai sensi dell’articolo 43 della
-legge.44
+rendite all’evoluzione dei prezzi e dei salari ai sensi dell’articolo 43 della legge.44
 2 Le rendite sono adeguate in funzione dell’evoluzione percentuale dell’indice dei
 
 salari nominali e dell’indice nazionale dei prezzi al consumo per i beneficiari di una
@@ -767,13 +780,6 @@ dell’articolo 48 capoverso 1 della legge qualora essa corrisponda almeno a un 
 per cento dell’importo annuo che serve da base per il calcolo delle rendite giusta
 l’articolo 49 capoverso 4 della legge. Le rendite per menomazione dell’integrità
 assegnate in caso di menomazioni di singole funzioni vitali sono fissate secondo la
-gravità della menomazione dell’integrità, in graduazioni di 2,5 per cento tra il 2,5 e
-il 50 per cento dell’importo annuo che serve da base per il calcolo delle rendite.
-3 In caso di menomazioni multiple dell’integrità, gli importi percentuali delle singole
-
-menomazioni dell’integrità sono cumulati per determinare la rendita per menomazione dell’integrità. Il valore massimo di una rendita per menomazione dell’integrità
-ammonta al 100 per cento dell’importo annuo che serve da base per il calcolo.
-
 44
 45
 46
@@ -788,15 +794,22 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 200
 11
 
 833.11
-Art. 26
 
 Assicurazione militare
+
+gravità della menomazione dell’integrità, in graduazioni di 2,5 per cento tra il 2,5 e
+il 50 per cento dell’importo annuo che serve da base per il calcolo delle rendite.
+3 In caso di menomazioni multiple dell’integrità, gli importi percentuali delle singole
+
+menomazioni dell’integrità sono cumulati per determinare la rendita per menomazione dell’integrità. Il valore massimo di una rendita per menomazione dell’integrità
+ammonta al 100 per cento dell’importo annuo che serve da base per il calcolo.
+Art. 26
 
 Importo annuo delle rendite e valore annuo della rendita
 
 1 L’importo annuo che serve da base per il calcolo delle rendite per menomazione
 
-dell’integrità ammonta a 31 871 franchi.47 La rendita annua risulta dall’importo
+dell’integrità ammonta a 32 283 franchi.47 La rendita annua risulta dall’importo
 annuo che serve da base per il calcolo delle rendite, dalla percentuale della menomazione dell’integrità e dalla percentuale della responsabilità della Confederazione.
 2 L’adeguamento dell’importo annuo che serve da base per il calcolo delle rendite
 
@@ -828,6 +841,25 @@ Gruppo della sanità.49
 
 della visita medica.50
 
+47
+48
+49
+50
+
+12
+
+Nuovo testo giusta l’art. 7 dell’OAM concernente l’adeguamento, del 27 ott. 2004,
+in vigore dal 1° gen. 2005 (RS 833.12).
+Nuovo testo giusta il n. 7 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
+Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2751).
+Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2751).
+
+833.11
+
+Ordinanza
+
 Sezione 3: Rapporti con terzi
 Art. 2951
 
@@ -840,26 +872,6 @@ perdite non siano coperte da altre prestazioni dell’assicurazione militare.
 2 L’assicurazione militare può subordinare l’entità delle sue prestazioni alla notifica-
 
 zione dell’evento ad altre assicurazioni sociali.
-47
-48
-49
-50
-51
-
-12
-
-Nuovo testo giusta l’art. 7 dell’OAM concernente l’adeguamento, del 23 ott. 2002,
-in vigore dal 1° gen. 2003 (RS 833.2).
-Nuovo testo giusta il n. 7 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3937).
-
-833.11
-
-Ordinanza
-
 Art. 30
 
 Adeguamento del calcolo della riduzione
@@ -891,22 +903,23 @@ disposizioni legali a lui applicabili.
 4 Se l’infortunio è connesso con un’affezione preesistente, l’assicuratore competente
 
 al momento del nuovo infortunio è tenuto a versare prestazioni solo per le conseguenze di questo infortunio.
-5 Se il diritto alla rendita sussiste sia nei confronti dell’assicurazione contro gli infor-
+51
 
-tuni sia dell’assicurazione militare, l’assicuratore contro gli infortuni comunica
-all’assicurazione militare l’ammontare della propria rendita o della rendita suppletiva. Ambedue gli assicuratori determinano la loro rendita secondo le rispettive
-disposizioni legali in vigore.
-6 ... 52
-
-52
-
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3937).
 
 13
 
 833.11
 
 Assicurazione militare
+
+5 Se il diritto alla rendita sussiste sia nei confronti dell’assicurazione contro gli infor-
+
+tuni sia dell’assicurazione militare, l’assicuratore contro gli infortuni comunica
+all’assicurazione militare l’ammontare della propria rendita o della rendita suppletiva. Ambedue gli assicuratori determinano la loro rendita secondo le rispettive
+disposizioni legali in vigore.
+6 ...52
 
 Art. 3253
 
@@ -919,7 +932,7 @@ caso di concorso di prestazioni dell’assicurazione militare con quelle
 dell’assicurazione per la vecchiaia e i superstiti, dell’assicurazione per l’invalidità e
 dell’assicurazione contro gli infortuni, fatti salvi i capoversi 2 e 3 sono computate
 integralmente:54
-a. 55 le rendite dell’assicurazione per la vecchiaia e i superstiti e dell’assicurazione per l’invalidità e quelle dell’assicurazione contro gli infortuni che
+a.55 le rendite dell’assicurazione per la vecchiaia e i superstiti e dell’assicurazione per l’invalidità e quelle dell’assicurazione contro gli infortuni che
 concorrono con le rendite dell’assicurazione militare; le rendite vedovili e
 per orfani sono cumulate;
 b.
@@ -942,6 +955,25 @@ capoverso 3 della legge e non può essere riveduto separatamente.
 
 all’indennità giornaliera.
 
+52
+53
+54
+55
+
+14
+
+Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3937).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3883).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3883).
+
+833.11
+
+Ordinanza
+
 Sezione 4: Procedura amministrativa56
 Art. 32a57
 
@@ -950,29 +982,6 @@ Preavviso
 L’assicurazione militare può comunicare per scritto il risultato dell’accertamento al
 richiedente prima della notificazione della decisione e impartirgli un termine per fare
 osservazioni, consultare gli atti o chiedere un chiarimento complementare.
-
-53
-54
-55
-56
-57
-
-14
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3937).
-Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3883).
-Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3883).
-Originario avanti art. 33. Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal
-1° gen. 2003 (RU 2002 3937).
-Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-
-833.11
-
-Ordinanza
-
 Art. 33
 
 Patrocinio gratuito nella procedura amministrativa
@@ -1020,6 +1029,29 @@ Spese di comunicazione e di pubblicazione dei dati
 
 se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche
 particolari. L’importo di questo emolumento corrisponde a quelli fissati negli articoli
+
+56
+57
+58
+59
+60
+61
+
+Originario avanti art. 33. Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal
+1° gen. 2003 (RU 2002 3937).
+Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3937).
+Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
+Originario art. 35. Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937).
+Introdotta dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2919).
+
+15
+
+833.11
+
+Assicurazione militare
+
 14 e 16 dell’ordinanza del 10 settembre 196962 sulle tasse e spese nella procedura
 amministrativa.
 2 Per le pubblicazioni di cui all’articolo 95a capoverso 4 della legge è riscosso un
@@ -1032,25 +1064,6 @@ Art. 34b
 Contestazioni
 
 L’assicurazione militare decide mediante decisione incidentale le contestazioni relative alla comunicazione di dati.
-58
-59
-60
-61
-62
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3937).
-Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3937).
-Originario art. 35. Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937).
-Introdotta dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2919).
-RS 172.041.0
-
-15
-
-833.11
-
-Assicurazione militare
-
 Art. 3563
 
 Sezione 5:64
@@ -1080,6 +1093,31 @@ Ginevra, San Gallo e Bellinzona.68
 
 2 ...69
 
+62
+63
+64
+65
+66
+67
+68
+69
+
+16
+
+RS 172.041.0
+Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2919).
+Introdotto dal n. I dell’O del 6 giu. 1994 (RU 1994 1400).
+RS 510.10
+Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2751).
+Abrogati dal n. I dell’O del 25 giu. 2003 (RU 2003 1997).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2003 (RU 2003 1997).
+Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937).
+
+833.11
+
+Ordinanza
+
 Sezione 6:70 Disposizioni finali
 Art. 36
 
@@ -1088,45 +1126,17 @@ Abrogazione del diritto vigente
 L’ordinanza del 20 marzo 196471 sull’assicurazione militare e il decreto federale
 dell’8 maggio 196872 che mette i civili al beneficio dell’assicurazione militare sono
 abrogati.
-
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-
-16
-
-Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2919).
-Introdotto dal n. I dell’O del 6 giu. 1994 (RU 1994 1400).
-RS 510.10
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
-Abrogati dal n. I dell’O del 25 giu. 2003 (RU 2003 1997).
-Nuovo testo giusta il n. I dell’O del 25 giu. 2003 (RU 2003 1997).
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3937).
-Originaria sez. 5.
-[RU 1964 257, 1971 994, 1983 1826, 1992 2100]
-[RU 1968 622, 1979 14]
-
-833.11
-
-Ordinanza
-
 Art. 37
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 28 ottobre 199273 concernente l’adeguamento delle prestazioni
-dell’assicurazione militare all’evoluzione dei salari e dei prezzi è modificata come
-segue:
+1. L’ordinanza del 28 ottobre 199273 concernente l’adeguamento delle
+prestazioni dell’assicurazione militare all’evoluzione dei salari e dei prezzi è
+modificata come segue:
 Art. 5 e 7
 Abrogati
-2. L’ordinanza del 22 febbraio 198974 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è modificata come segue:
+2. L’ordinanza del 22 febbraio 198974 sull’impiego di personale in azioni di
+preservazione della pace e di buoni uffici è modificata come segue:
 Art. 8 cpv. 1 e 3
 ...
 Art. 3875
@@ -1136,10 +1146,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
+70
+71
+72
 73
 74
 75
 
+Originaria sez. 5.
+[RU 1964 257, 1971 994, 1983 1826, 1992 2100]
+[RU 1968 622, 1979 14]
 [RU 1992 2101, 1994 2485 art. 6]
 [RU 1989 350. RU 1996 1343 art. 25 lett. a]
 Abrogato dal n. I dell’O del 19 nov. 1997 (RU 1997 2751).
