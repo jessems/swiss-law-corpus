@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)"
 short: "LCdF"
 lang: "fr"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20001001-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les chemins de fer
 742.101
 
 (LCdF1)
-du 20 décembre 1957 (Etat le 29 août 2000)
+du 20 décembre 1957 (Etat le 5 décembre 2000)
 
 L'Assemblée fédérale de la Confédération suisse,
-vu les articles 23, 24ter, 26, 34, 2e alinéa, 36 et 64 de la constitution fédérale2;
-vu le message du Conseil fédéral du 3 février 19563,
+vu les articles 23, 24ter, 26, 34, 2e alinéa, 36 et 64 de la constitution fédérale2;3
+vu le message du Conseil fédéral du 3 février 19564,
 arrête:
 
 Chapitre premier: Dispositions générales
@@ -59,9 +59,12 @@ RO 1958 341
 Abréviation introduite par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
 1999 (RO 1998 2835 2844; FF 1997 I 853).
 2
-[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 13, 81, 87, 92,
-98 al. 3 et 122 de la cst. du 18 avril 1999 (RS 101).
+[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 81, 87, 92, 98
+al. 3 et 122 de la cst. du 18 avril 1999 (RS 101).
 3
+Nouvelle teneur selon le ch. 18 de l'annexe à la loi du 24 mars 2000 sur les fors, en
+vigueur depuis le 1er janv. 2001 (RS 272).
+4
 FF 1956 I 205
 
 1
@@ -93,44 +96,18 @@ cessionnaires peuvent exercer le droit d'expropriation conformément à
 la législation fédérale.
 2 La procédure d'expropriation ne sera applicable que si les efforts faits
 en vue d'acquérir les droits nécessaires de gré à gré ou d'obtenir un
-remembrement ont échoué.4
+remembrement ont échoué.5
 
-Art. 4
-IV. For
+Art. 46
 
-1 Une action peut être intentée contre l'entreprise de chemin de fer soit
-
-au lieu de son siège, soit au domicile du demandeur habitant dans un
-canton dont elle emprunte le territoire. Les actions réelles sont intentées au for de la situation de l'objet litigieux.5
-2 Sont réservées les dispositions relatives au for et à la compétence,
-prévues pour des litiges particuliers par la législation fédérale.
-
-Chapitre II:6 Concession et accès au réseau
+Chapitre II:7 Concession et accès au réseau
 Art. 5
 I. Concession
 d’infrastructure
 1. Droits et
 devoirs
 
-4
-5
-6
-
-2
-
 1 Une concession est nécessaire pour construire et exploiter une infrastructure ferroviaire.
-
-Introduit par le ch. I de la LF du 8 oct. 1982, en vigueur depuis le 1er janv. 1985 (RO
-1984 1429 1435; FF 1981 I 349).
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1982, en vigueur depuis le 1er janv. 1985
-(RO 1984 1429 1435; FF 1981 I 349).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
-
-742.101
-
-Loi fédérale
-
 2 L’entreprise
 ferroviaire concessionnaire a l’autorisation et
 l’obligation de construire et d’exploiter l’infrastructure ferroviaire
@@ -140,10 +117,26 @@ l’entretien des installations ainsi que la gestion des systèmes
 d’alimentation en courant de traction, de sécurité et de régulation du
 trafic.
 4 L’entreprise ferroviaire concessionnaire peut, sans l’autorisation prévue à l’article 9, transporter des personnes et des marchandises au
-moyen de sa propre infrastructure. L’article 4 de la loi fédérale du
-18 juin 19937 sur le transport de voyageurs et les entreprises de transport par route, qui prévoit l’octroi de concessions pour le transport
-régulier de voyageurs, est réservé.
 
+5
+6
+7
+
+2
+
+Introduit par le ch. I de la LF du 8 oct. 1982, en vigueur depuis le 1er janv. 1985 (RO
+1984 1429 1435; FF 1981 I 349).
+Abrogé par le ch. 18 de l'annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
+
+742.101
+
+Loi fédérale
+
+moyen de sa propre infrastructure. L’article 4 de la loi fédérale du
+18 juin 19938 sur le transport de voyageurs et les entreprises de transport par route, qui prévoit l’octroi de concessions pour le transport
+régulier de voyageurs, est réservé.
 Art. 6
 2. Octroi,
 modification,
@@ -183,19 +176,11 @@ conclus à cet effet. L’entreprise concessionnaire continue de répondre
 envers la Confédération de l’exécution des obligations prévues par la
 loi et la concession.
 
-7
-
-RS 744.10
-
-3
-
-742.101
-
-Chemins de fer
-
 Art. 8
 4. Annulation et
 extinction
+
+8
 
 1 Après avoir entendu les cantons intéressés, le Conseil fédéral peut
 
@@ -210,6 +195,14 @@ b.
 
 si l’entreprise ferroviaire concessionnaire manque gravement
 aux obligations prévues par la loi et la concession;
+
+RS 744.10
+
+3
+
+742.101
+
+Chemins de fer
 
 c.
 
@@ -278,13 +271,6 @@ garanti.
 3 L’autorisation est accordée pour une durée maximale de dix ans et
 peut être renouvelée. Si les conditions énumérées au 2e alinéa ne sont
 plus remplies ou si les dispositions de la loi ou de l’autorisation ont été
-
-4
-
-742.101
-
-Loi fédérale
-
 violées de manière grave ou réitérée, l’autorisation peut être annulée
 sans dédommagement.
 4 Le Conseil fédéral règle, après avoir entendu les cantons concernés,
@@ -292,11 +278,18 @@ les modalités et la procédure. Il peut conclure avec d’autres Etats des
 accords qui prévoient d’octroyer l’accès au réseau à des entreprises
 étrangères.
 
+4
+
+742.101
+
+Loi fédérale
+
 Art. 9a
 2. Octroi de
 l’accès au réseau
 
 1 L’entreprise ferroviaire concessionnaire autorise les entreprises de
+
 transports, auxquelles l’accès au réseau a été accordé à accéder sans
 discrimination à son infrastructure.
 2 En cas d’octroi de l’accès au réseau, le trafic voyageurs selon
@@ -326,12 +319,6 @@ l’environnement, ainsi que la demande. S’agissant du transport régulier de 
 4 Le Conseil fédéral définit les principes applicables au calcul et en
 règle la publication.
 
-5
-
-742.101
-
-Chemins de fer
-
 Chapitre III: Surveillance
 Art. 10
 I. Autorités de
@@ -343,9 +330,16 @@ tation des chemins de fer. Il peut la limiter de façon appropriée à
 l'égard des chemins de fer secondaires qui assurent essentiellement le
 trafic local ou se trouvent dans des conditions particulièrement simples
 et ne sont pas raccordés au réseau d'autres chemins de fer.
-2 L'autorité de surveillance est l'office.8
 
-Art. 119
+5
+
+742.101
+
+Chemins de fer
+
+2 L'autorité de surveillance est l'office.9
+
+Art. 1110
 II. Recours
 
 Sauf dispositions contraires de la présente loi, les décisions de l'office
@@ -360,26 +354,17 @@ spéciaux
 décisions et de
 dispositions
 
-L'office10 a le droit d'annuler les décisions et les dispositions prises par
+L'office11 a le droit d'annuler les décisions et les dispositions prises par
 les organes ou les services de l'entreprise de chemin de fer ou d'en empêcher l'exécution lorsqu'elles violent la présente loi, la concession ou
 des conventions internationales ou lèsent d'importants intérêts nationaux.
-Art. 1311
 
 2. ...
 
+Art. 1312
 Art. 14
+
 3. Représentation au sein de
 l'administration
-
-8
-
-9
-
-10
-
-11
-
-6
 
 1 La Confédération, les cantons et d'autres corporations de droit public
 
@@ -387,7 +372,22 @@ qui ont accordé d'importants subsides ou prêts peuvent déléguer des
 représentants dans les organes de l'administration des entreprises de
 chemins de fer, dans la mesure prévue par les conventions passées à
 cet effet. En cas de contestation, le Conseil fédéral fixe le nombre des
-représentants de toutes les corporations de droit public et leur répartition. Sont en outre applicables les dispositions du code des obliga-
+représentants de toutes les corporations de droit public et leur répartition. Sont en outre applicables les dispositions du code des obligations13 sur la représentation de corporations de droit public au sein de
+l'administration des sociétés anonymes.
+2 Sont réservés, en matière de représentation au sein de l'administration
+du chemin de fer, les droits acquis fondés sur la concession, les statuts
+ou d'autres actes.
+
+9
+
+10
+
+11
+
+12
+13
+
+6
 
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
@@ -400,18 +400,13 @@ simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 3071 3124; FF 1998 2221). Il a été tenu compte de cette modification dans tout le présent
 texte.
 Abrogé par le ch. I de la LF du 18 juin 1993 (RO 1993 3199; FF 1993 I 757).
+RS 220
 
 742.101
 
 Loi fédérale
 
-tions12 sur la représentation de corporations de droit public au sein de
-l'administration des sociétés anonymes.
-2 Sont réservés, en matière de représentation au sein de l'administration
-du chemin de fer, les droits acquis fondés sur la concession, les statuts
-ou d'autres actes.
-
-Art. 1513
+Art. 1514
 4. Service
 d’enquête en cas
 d’accidents
@@ -425,7 +420,7 @@ des confiscations, des autopsies et des expertises, citer et amener à
 comparaître des témoins et des personnes appelées à fournir des renseignements, ou encore les entendre.
 3 Le Conseil fédéral règle les modalités, notamment la composition du
 service d’enquête, la procédure et la publication des résultats. Pour le
-reste, la loi fédérale sur la procédure pénale14 est applicable, à condition que les particularités de la procédure n’exigent aucune dérogation.
+reste, la loi fédérale sur la procédure pénale15 est applicable, à condition que les particularités de la procédure n’exigent aucune dérogation.
 La compétence juridictionnelle des cantons est réservée.
 4 La Confédération prend en charge les coûts de l’enquête. Elle se re-
 
@@ -435,22 +430,35 @@ Art. 16
 5. Rapport de
 gestion. Statistique
 
-12
-13
-
-14
-
 L'entreprise de chemin de fer est tenue de remettre chaque année à
 l'office son rapport de gestion et les procès-verbaux de l'assemblée générale de la société ou de l'organe suprême de gestion, ainsi que les
 données nécessaires à l'établissement de la statistique officielle des
 transports.
 
-RS 220
+Chapitre IV: Plans, construction et exploitation16
+Art. 1717
+I. Principes
+
+1 Les installations ferroviaires et les véhicules doivent être construits,
+
+exploités, entretenus et renouvelés conformément aux exigences du
+trafic et de la protection de l’environnement et aux progrès de la tech-
+
+14
+
+15
+16
+17
+
 Abrogé par le ch. I 8 de la LF du 24 mars 1995 sur les mesures d'assainissement 1994 (RO
 1995 3517; FF 1995 I 85). Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en
 vigueur depuis le 1er oct. 2000 (RO 1998 2835; RS 742.161 annexe ch. II 6; FF 1997 I
 853).
 RS 312.0
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1982, en vigueur depuis le 1er janv. 1985
+(RO 1984 1429 1435; FF 1981 I 349).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
 
 7
 
@@ -458,13 +466,7 @@ RS 312.0
 
 Chemins de fer
 
-Chapitre IV: Plans, construction et exploitation15
-Art. 1716
-I. Principes
-
-1 Les installations ferroviaires et les véhicules doivent être construits,
-exploités, entretenus et renouvelés conformément aux exigences du
-trafic et de la protection de l’environnement et aux progrès de la technique. Les besoins des personnes à mobilité réduite sont pris en
+nique. Les besoins des personnes à mobilité réduite sont pris en
 compte de manière appropriée.
 2 Le Conseil fédéral édicte les prescriptions nécessaires sur la cons-
 
@@ -472,13 +474,13 @@ truction et l’exploitation, ainsi que sur l’unité technique et l’admissio
 à la circulation ferroviaire, compte tenu de l’interopérabilité et des
 normes de sécurité afférentes à chaque tronçon. Il veille à ce que les
 prescriptions techniques ne soient pas utilisées abusivement pour entraver la concurrence.
-3 ...17
+3 ...18
 4 Les
 
 entreprises ferroviaires sont responsables de la sécurité de
 l’exploitation des installations ferroviaires et des véhicules, dans les
 limites des prescriptions. Elles doivent rédiger les prescriptions nécessaires à une exploitation sûre et les présenter à l’office.
-Art. 1818
+Art. 1819
 
 II. Procédure
 d'approbation
@@ -505,45 +507,41 @@ le droit fédéral.
 4 Aucune autorisation ni aucun plan relevant du droit cantonal ne sont
 requis. Le droit cantonal est pris en compte dans la mesure où il
 n’entrave pas de manière disproportionnée l’accomplissement des tâches de l’entreprise ferroviaire.
+5 En règle générale, l’approbation des plans des projets ayant des effets
 
-15
-16
-17
+considérables sur l’aménagement du territoire et sur l'environnement
+présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur
+l'aménagement du territoire20 ait été établi.
+6 Font également partie des installations ferroviaires, lorsqu’ils sont
+situés à proximité immédiate de l’installation projetée et qu’ils lui sont
+directement utiles, les chantiers ferroviaires, les installations nécessaires à la desserte des chantiers en rapport avec la construction ou
+
 18
+19
+
+20
 
 8
 
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1982, en vigueur depuis le 1er janv. 1985
-(RO 1984 1429 1435; FF 1981 I 349).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
 Abrogé par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision (RO 1999 3071; FF 1998 2221).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
 3071 3124; FF 1998 2221).
+RS 700
 
 742.101
 
 Loi fédérale
 
-5 En règle générale, l’approbation des plans des projets ayant des effets
-
-considérables sur l’aménagement du territoire et sur l'environnement
-présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur
-l'aménagement du territoire19 ait été établi.
-6 Font également partie des installations ferroviaires, lorsqu’ils sont
-situés à proximité immédiate de l’installation projetée et qu’ils lui sont
-directement utiles, les chantiers ferroviaires, les installations nécessaires à la desserte des chantiers en rapport avec la construction ou
 l’exploitation d’un chemin de fer ainsi que les sites destinés au recyclage et à l’entreposage des matériaux produits par la construction.
-
-Art. 18a20
+Art. 18a21
 2. Droit applicable
 
 La procédure d’approbation des plans est régie par la présente loi et,
 subsidiairement, par la loi fédérale du 20 juin 1930 sur l’expropriation
-(LEx)21.
-Art. 18b22
+(LEx)22.
+Art. 18b23
 
 3. Procédure
 ordinaire
@@ -551,7 +549,7 @@ a. Ouverture
 
 La demande d’approbation des plans doit être adressée avec les documents requis à l'autorité compétente. Cette dernière vérifie si le dossier
 est complet et, au besoin, le fait compléter.
-Art. 18c23
+Art. 18c24
 
 b. Actes préparatoires
 
@@ -562,19 +560,27 @@ gabarits, les modifications requises par l’ouvrage projeté.
 
 vent être adressées sans retard à l’autorité chargée de l'approbation des
 plans, mais au plus tard à l’expiration du délai de mise à l’enquête.
-3 La procédure visée à l’art. 15 LEx24 s’applique aux autres actes préparatoires, à la mise au point du projet et à la consolidation des bases
+3 La procédure visée à l’art. 15 LEx25 s’applique aux autres actes préparatoires, à la mise au point du projet et à la consolidation des bases
+de décision. L’autorité chargée de l’approbation des plans statue sur
+les objections de tiers.
 
-19
-20
-
+Art. 18d26
+c. Consultation,
+publication et
+mise à l’enquête
 21
-22
 
+22
 23
 
 24
 
-RS 700
+25
+26
+
+1 L’autorité chargée de l’approbation des plans transmet la demande
+aux cantons concernés et les invite à se prononcer dans les trois mois.
+
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
@@ -589,6 +595,10 @@ teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simpl
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
 1998 2221).
 RS 711
+Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
+teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
+1998 2221).
 
 9
 
@@ -596,38 +606,29 @@ RS 711
 
 Chemins de fer
 
-de décision. L’autorité chargée de l’approbation des plans statue sur
-les objections de tiers.
-Art. 18d25
-c. Consultation,
-publication et
-mise à l’enquête
-
-1 L’autorité chargée de l’approbation des plans transmet la demande
-
-aux cantons concernés et les invite à se prononcer dans les trois mois.
 Si la situation le justifie, elle peut exceptionnellement prolonger ce
 délai.
 2 La demande doit être publiée dans les organes officiels des cantons et
 des communes concernés et mise à l’enquête pendant 30 jours.
 3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à
-44 LEx26.
+44 LEx27.
 
-Art. 18e27
+Art. 18e28
 d. Avis personnel
 
 L’entreprise ferroviaire adresse aux intéressés, au plus tard lors de la
 mise à l’enquête de la demande, un avis personnel les informant des
-droits à exproprier, conformément à l’art. 31 LEx28.
+droits à exproprier, conformément à l’art. 31 LEx29.
 
 e. Opposition
 
-1 Quiconque a qualité de partie en vertu de la loi sur la procédure ad-
+1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 dé-
 
-Art. 18f29
-ministrative30 ou de la LEx31 peut faire opposition auprès de l’autorité
-d’approbation pendant le délai de mise à l’enquête. Toute personne
-qui n’a pas fait opposition est exclue de la suite de la procédure.
+Art. 18f30
+cembre 1968 sur la procédure administrative31 ou de la LEx32 peut
+faire opposition auprès de l’autorité d’approbation pendant le délai de
+mise à l’enquête. Toute personne qui n’a pas fait opposition est exclue
+de la suite de la procédure.
 2 Toutes les objections
 
 en matière d’expropriation et les demandes
@@ -637,23 +638,30 @@ en vertu des art. 39 à 41 LEx doivent être adressées à l’autorité chargé
 
 3 Les communes font valoir leurs intérêts par voie d’opposition.
 
-25
-
-26
+Art. 18g33
+f. Elimination
+des divergences
+au sein de
+l’administration
+fédérale
 27
-
 28
-29
 
+29
 30
+
 31
+32
+33
+
+34
 
 10
 
-Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
-teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
-1998 2221).
+La procédure d’élimination des divergences au sein de l’administration
+fédérale est régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur
+l’organisation du gouvernement et de l’administration34.
+
 RS 711
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
@@ -666,23 +674,17 @@ procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124
 1998 2221).
 RS 172.021
 RS 711
+Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
+teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
+1998 2221).
+RS 172.010
 
 742.101
 
 Loi fédérale
 
-Art. 18g32
-f. Elimination
-des divergences
-au sein de
-l’administration
-fédérale
-
-La procédure d’élimination des divergences au sein de l’administration
-fédérale est régie par l’art. 62b de la loi fédérale du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration33.
-Art. 18h34
-
+Art. 18h35
 4. Décision
 d’approbation
 des plans. Durée
@@ -706,16 +708,9 @@ recours peut être formé devant la commission de recours du
 DETEC contre la décision d’approbation des plans prise par l’office.
 Un recours de droit administratif peut être formé devant le Tribunal
 fédéral contre la décision d’approbation des plans prise par le département.
-Art. 18i35
+Art. 18i36
 5. Procédure
 simplifiée
-
-32
-
-33
-34
-
-35
 
 1 La procédure simplifiée d’approbation des plans s’applique:
 
@@ -727,12 +722,23 @@ qu’un ensemble restreint et bien défini de personnes;
 b.
 
 aux installations ferroviaires dont la modification ou la réaffectation n’altère pas sensiblement l’aspect extérieur du site,
+n’affecte pas les intérêts dignes de protection de tiers et n’a
+que des effets minimes sur l’aménagement du territoire et sur
+l’environnement;
 
-Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
-teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
-1998 2221).
-RS 172.010
+c.
+
+aux installations ferroviaires qui seront démontées après trois
+ans au plus.
+
+2 La procédure simplifiée s’applique aux plans de détail élaborés sur la
+base d’un projet déjà approuvé.
+3 L’autorité chargée de l’approbation des plans peut ordonner le piquetage. La demande n’est ni publiée, ni mise à l’enquête. L'autorité
+
+35
+
+36
+
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
@@ -748,17 +754,6 @@ procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124
 
 Chemins de fer
 
-n’affecte pas les intérêts dignes de protection de tiers et n’a
-que des effets minimes sur l’aménagement du territoire et sur
-l’environnement;
-c.
-
-aux installations ferroviaires qui seront démontées après trois
-ans au plus.
-
-2 La procédure simplifiée s’applique aux plans de détail élaborés sur la
-base d’un projet déjà approuvé.
-3 L’autorité chargée de l’approbation des plans peut ordonner le piquetage. La demande n’est ni publiée, ni mise à l’enquête. L'autorité
 chargée de l’approbation des plans soumet le projet aux intéressés, qui
 peuvent faire opposition dans un délai de 30 jours, sauf s’ils ont donné
 auparavant leur accord écrit. Elle peut solliciter l’avis des cantons et
@@ -766,7 +761,7 @@ des communes. Elle leur accorde un délai raisonnable pour se prononcer.
 4 Au surplus, la procédure ordinaire est applicable. En cas de doute,
 cette dernière est appliquée.
 
-Art. 18k36
+Art. 18k37
 6. Procédure
 d’estimation.
 Envoi en possession anticipé
@@ -774,7 +769,7 @@ Envoi en possession anticipé
 1 Après clôture de la procédure d’approbation des plans, une procédure
 
 d’estimation est ouverte, au besoin, devant la commission
-d’estimation, conformément à la LEx37. Seules les prétentions qui ont
+d’estimation, conformément à la LEx38. Seules les prétentions qui ont
 été produites sont prises en considération.
 2 L’autorité chargée de l’approbation des plans transmet au président
 de la commission d’estimation les plans approuvés, le plan d'expropriation, le tableau des droits expropriés ainsi que les prétentions qui
@@ -785,19 +780,28 @@ exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il
 ne bénéficie pas de l’entrée en possession anticipée. Au surplus, l’art.
 76 LEx est applicable.
 
-Art. 18l38
+Art. 18l39
 7. Participation
 des cantons
 
-36
-
-37
-38
-
-12
-
 1 Lorsque la construction d’une installation ferroviaire, notamment
 d’un tunnel, produit une quantité considérable de matériaux qui ne
+peuvent être ni recyclés ni entreposés à proximité de l’installation, les
+cantons concernés désignent les sites nécessaires à leur élimination.
+2 Si, au moment de l’approbation des plans, le canton concerné n’a pas
+délivré d’autorisation ou que celle-ci n’est pas encore entrée en force,
+l’autorité chargée de l’approbation des plans peut désigner un site pour
+l’entreposage intermédiaire des matériaux et fixer les charges et conditions nécessaires à son utilisation. En pareil cas, les dispositions sur
+la procédure relative aux installations ferroviaires sont applicables. Le
+canton désigne les sites nécessaires à l'élimination des matériaux dans
+un délai de cinq ans.
+
+37
+
+38
+39
+
+12
 
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
@@ -812,17 +816,7 @@ procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124
 
 Loi fédérale
 
-peuvent être ni recyclés ni entreposés à proximité de l’installation, les
-cantons concernés désignent les sites nécessaires à leur élimination.
-2 Si, au moment de l’approbation des plans, le canton concerné n’a pas
-délivré d’autorisation ou que celle-ci n’est pas encore entrée en force,
-l’autorité chargée de l’approbation des plans peut désigner un site pour
-l’entreposage intermédiaire des matériaux et fixer les charges et conditions nécessaires à son utilisation. En pareil cas, les dispositions sur
-la procédure relative aux installations ferroviaires sont applicables. Le
-canton désigne les sites nécessaires à l'élimination des matériaux dans
-un délai de cinq ans.
-
-Art. 18m39
+Art. 18m40
 8. Installations
 annexes
 
@@ -861,19 +855,7 @@ touché par un alignement déterminés par la législation ferroviaire.
 les droits fédéral et cantonal contre les décisions rendues par les autorités cantonales en application de la présente loi ou de ses dispositions
 d’exécution.
 
-39
-
-Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
-1998 2221).
-
-13
-
-742.101
-
-Chemins de fer
-
-Art. 18n40
+Art. 18n41
 III. Mise
 en réserve
 des terrains nécessaires à des
@@ -883,7 +865,7 @@ futures
 1. Zones
 réservées
 a.
-Détermination41
+Détermination42
 
 1 En vue d'assurer la libre disposition des terrains nécessaires à des
 constructions et installations ferroviaires futures, l'office peut ellemême ou sur requête d'une entreprise de chemin de fer, d'un canton ou
@@ -893,8 +875,28 @@ ainsi que les propriétaires fonciers concernés doivent être entendus. La
 consultation des communes et des propriétaires fonciers concernés incombe aux cantons.
 2 Les décisions portant sur l'établissement de zones réservées sont publiées dans les communes concernées, avec mention du délai de recours. Le recours n'a pas d'effet suspensif.
 
-Art. 18o42
-b. Effets43
+40
+
+41
+42
+
+Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
+1998 2221).
+Anciennement art. 18b. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
+1981 I 349).
+Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
+
+13
+
+742.101
+
+Chemins de fer
+
+Art. 18o43
+b. Effets44
 
 1 Dans les zones réservées, aucune transformation contraire à l'affectation de la zone ne sera apportée aux constructions. Sont exceptées les
 mesures destinées à assurer l'entretien ou à prévenir des dangers et des
@@ -903,8 +905,8 @@ supplémentaires peuvent être autorisées, si le propriétaire renonce à
 toute indemnisation future pour la plus-value qui en résulte.
 2 Des mesures préparatoires peuvent être exécutées dans les zones ré-
 
-servées qui sont déterminées ou prévues. L'article 15 de la LEx44 s'applique par analogie.
-Art. 18p45
+servées qui sont déterminées ou prévues. L'article 15 de la LEx45 s'applique par analogie.
+Art. 18p46
 c. Suppression
 
 1 La décision définissant une zone réservée est caduque dès l’entrée en
@@ -913,23 +915,33 @@ force de la décision fixant les alignements, mais au plus tard après cinq
 ans; ce délai peut être prolongé de trois ans au plus. La caducité d’une
 zone réservée n’empêche pas la création d’une nouvelle zone couvrant
 en tout ou en partie le périmètre de l’ancienne.
+2 L’office supprime la zone réservée, d’office ou sur requête de l'entreprise ferroviaire, d’un canton ou d’une commune, s’il est établi que
+l’installation ferroviaire projetée ne sera pas réalisée.
+3 La décision doit être publiée dans les communes concernées, avec
+indication du délai de recours.
 
-40
-41
+Art. 18q47
+2. Alignements
+a. Détermination48
 
-42
 43
-
 44
+
 45
+46
+
+47
+48
 
 14
 
-Anciennement art. 18b. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
-1981 I 349).
-Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
+1 En vue d'assurer la libre disposition des terrains nécessaires à des
+constructions et installations ferroviaires existantes ou futures, l'office
+peut déterminer des alignements. Les autorités fédérales, les cantons et
+les communes, ainsi que les propriétaires fonciers concernés doivent
+être entendus. La consultation des communes et des propriétaires fonciers concernés incombe aux cantons. Les alignements doivent satisfaire aux exigences de l'exécution finale prévisible de ces travaux et
+tenir compte des exigences de l'aménagement du territoire et de la
+
 Anciennement art. 18c. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
 1981 I 349).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
@@ -939,27 +951,16 @@ RS 711
 Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
 1998 2221).
+Anciennement art. 18e. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
+1981 I 349).
+Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
 
 742.101
 
 Loi fédérale
 
-2 L’office supprime la zone réservée, d’office ou sur requête de l'entreprise ferroviaire, d’un canton ou d’une commune, s’il est établi que
-l’installation ferroviaire projetée ne sera pas réalisée.
-3 La décision doit être publiée dans les communes concernées, avec
-indication du délai de recours.
-
-Art. 18q46
-2. Alignements
-
-a. Détermination47
-
-1 En vue d'assurer la libre disposition des terrains nécessaires à des
-constructions et installations ferroviaires existantes ou futures, l'office
-peut déterminer des alignements. Les autorités fédérales, les cantons et
-les communes, ainsi que les propriétaires fonciers concernés doivent
-être entendus. La consultation des communes et des propriétaires fonciers concernés incombe aux cantons. Les alignements doivent satisfaire aux exigences de l'exécution finale prévisible de ces travaux et
-tenir compte des exigences de l'aménagement du territoire et de la
 protection de l'environnement. Ils peuvent être délimités dans le sens
 vertical.
 2 Les alignements sont
@@ -970,8 +971,8 @@ prouvés.
 3 Les décisions sur les alignements sont publiées dans les communes
 
 concernées, avec mention du délai de recours.
-Art. 18r48
-b. Effets49
+Art. 18r49
+b. Effets50
 
 1 Entre les alignements de même qu'entre un alignement et une instal-
 
@@ -984,39 +985,13 @@ renonce à toute indemnisation future pour la plus-value qui en résulte.
 2 Des mesures préparatoires peuvent
 
 être exécutées à l'intérieur des
-alignements déterminés ou prévus. L'article 15 de la LEx50 s'applique
+alignements déterminés ou prévus. L'article 15 de la LEx51 s'applique
 par analogie.
+Art. 18s52
+c. Suppression53
 
-46
-47
+1 L'office supprime les alignements devenus sans objet, d'office ou sur
 
-48
-49
-
-50
-
-Anciennement art. 18e. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
-1981 I 349).
-Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-Anciennement art. 18f. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
-1981 I 349).
-Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-RS 711
-
-15
-
-742.101
-
-Chemins de fer
-
-Art. 18s51
-c. Suppression52
-
-1 L’office supprime les alignements devenus sans objet, d’office ou sur
 requête d'une entreprise de chemin de fer, d'un canton ou d'une commune.
 2 Les décisions portant sur la suppression d'alignements sont publiées
 
@@ -1026,13 +1001,38 @@ dans les communes concernées, avec mention du délai de recours.
 illégitime s'appliquent
 par analogie aux cas où une indemnité a été versée. En cas d'aliénation, c'est le nouveau propriétaire qui est tenu à restitution. Les litiges
 sont tranchés par la commission d'estimation. Le recours de droit administratif est réservé.
-Art. 18t53
 
-d. Droit cantonal. Réserve54
+49
+50
+
+51
+52
+53
+
+Anciennement art. 18f. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
+1981 I 349).
+Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
+RS 711
+Anciennement art. 18g. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
+1981 I 349).
+Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
+
+15
+
+742.101
+
+Chemins de fer
+
+Art. 18t54
+d. Droit cantonal. Réserve55
 
 Outre les alignements prévus par la présente loi, des alignements peuvent être également déterminés selon le droit cantonal, en accord avec
 l'office, pour autant qu'ils déploient des effets juridiques plus étendus.
-Art. 18u55
+Art. 18u56
 
 IV. Indemnité,
 conditions, procédure
@@ -1045,25 +1045,32 @@ moment où la restriction à la propriété déploie ses effets sont déterminan
 2 L’indemnité est due par l’entreprise ferroviaire ou, à défaut, par celui
 qui est à l’origine de la restriction à la propriété.
 3 L’intéressé doit annoncer ses prétentions par écrit à l’entreprise ferroviaire dans les dix ans qui suivent la date à laquelle la restriction à la
-propriété prend effet. Si les prétentions sont entièrement ou partiellement contestées, la procédure prévue aux art. 57 à 75 LEx56 est ouverte.
+propriété prend effet. Si les prétentions sont entièrement ou partiellement contestées, la procédure prévue aux art. 57 à 75 LEx57 est ouverte.
+4 Cette procédure ne porte que sur les prétentions qui ont été produites.
 
-51
-52
+Sont exclues les oppositions à la restriction de la propriété foncière
+faites ultérieurement, ainsi que les requêtes tendant à modifier les autorisations délivrées pour des installations annexes (art. 18m) ou les
+décisions d’établir des zones réservées ou des alignements.
+5 L’indemnité porte intérêt à partir du moment où la restriction à la
+propriété prend effet.
 
-53
+Art. 18v58
+V. Remembrement. Compétence
+
 54
-
 55
 
 56
 
+57
+58
+
 16
 
-Anciennement art. 18g. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
-1981 I 349).
-Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
+1 Si les droits réels nécessaires à la réalisation d’un projet peuvent être
+obtenus par un remembrement mais que le canton n’y procède pas de
+son propre chef, l’autorité chargée de l’approbation des plans lui demande de l’ordonner dans un délai fixé par elle en vertu du droit cantonal. Si ce délai n’est pas respecté, la procédure ordinaire, qui comprend l’expropriation, est appliquée.
+
 Anciennement art. 18h. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF
 1981 I 349).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
@@ -1073,25 +1080,14 @@ Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simp
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
 1998 2221).
 RS 711
+Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
+1998 2221).
 
 742.101
 
 Loi fédérale
 
-4 Cette procédure ne porte que sur les prétentions qui ont été produites.
-
-Sont exclues les oppositions à la restriction de la propriété foncière
-faites ultérieurement, ainsi que les requêtes tendant à modifier les autorisations délivrées pour des installations annexes (art. 18m) ou les
-décisions d’établir des zones réservées ou des alignements.
-5 L’indemnité porte intérêt à partir du moment où la restriction à la
-propriété prend effet.
-
-Art. 18v57
-V. Remembrement. Compétence
-
-1 Si les droits réels nécessaires à la réalisation d’un projet peuvent être
-obtenus par un remembrement mais que le canton n’y procède pas de
-son propre chef, l’autorité chargée de l’approbation des plans lui demande de l’ordonner dans un délai fixé par elle en vertu du droit cantonal. Si ce délai n’est pas respecté, la procédure ordinaire, qui comprend l’expropriation, est appliquée.
 2 Les mesures suivantes peuvent être prises lors de la procédure de remembrement:
 
 a.
@@ -1129,20 +1125,7 @@ l’ampleur du remaniement peuvent être limités au remembrement nécessaire à
 de construction de l’entreprise ferroviaire sont mis à la charge de cette
 dernière. Si le remembrement n’est nécessaire que pour les besoins de
 cette construction, l’entreprise ferroviaire supporte la totalité des frais.
-
-57
-
-Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
-1998 2221).
-
-17
-
-742.101
-
-Chemins de fer
-
-Art. 18w58
+Art. 18w59
 VI. Autorisation
 d’exploitation
 
@@ -1153,15 +1136,31 @@ le croquis-type doivent être soumis à l’office avant l’exécution des trav
 d’exploitation est nécessaire ou non.
 
 Art. 19
-VII.59 Mesures
+VII.60 Mesures
 de sécurité
+
+59
+
+60
 
 1 L'entreprise de chemin de fer est tenue de prendre, conformément
 
 aux prescriptions du Conseil fédéral et aux conditions liées à l'approbation des plans, les mesures nécessaires pour assurer la sécurité de la
 construction et de l'exploitation, ainsi que pour empêcher que des personnes ou des choses ne soient exposées à des dangers. Si des travaux
+
+Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
+1998 2221).
+Anciennement ch. III.
+
+17
+
+742.101
+
+Chemins de fer
+
 de construction affectent des installations publiques telles que routes
-ou chemins, conduites et ouvrages similaires, l'entreprise prendra, en
+ou chemins, conduites et ouvrages similaires, l’entreprise prendra, en
 tant que l'intérêt public l'exige, toutes mesures pour assurer l'utilisation
 de ces ouvrages.
 2 L'entreprise de chemin de fer supporte les frais de ces mesures. Les
@@ -1170,7 +1169,7 @@ frais des mesures nécessitées par des travaux entrepris par des tiers ou
 qui ont dû être prises eu égard à leurs besoins sont à la charge de ces
 tiers.
 Art. 20
-VIII.60 Obligation de dédommager
+VIII.61 Obligation de dédommager
 
 L'obligation du chemin de fer de réparer le préjudice causé aux tiers
 par des empiétements sur leurs droits est régie par la législation fédérale sur l'expropriation lorsque ces empiétements ne doivent pas être
@@ -1178,39 +1177,18 @@ tolérés en application des règles du droit de voisinage ou d'autres dispositi
 fer.
 Art. 21
 
-IX.61 Restrictions pour assurer la sécurité du
+IX.62 Restrictions pour assurer la sécurité du
 chemin de fer
-
-58
-
-59
-60
-61
-
-18
 
 1 Si les travaux, les installations, les arbres ou les entreprises de tiers
 
 portent atteinte à la sécurité du chemin de fer, ces tiers ont l'obligation
-de remédier à la situation lorsque l'entreprise de chemins de fer le de-
-
-Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
-1998 2221).
-Anciennement ch. III.
-Anciennement ch. IV.
-Anciennement ch. V.
-
-742.101
-
-Loi fédérale
-
-mande.62 Si les intéressés ne peuvent s'entendre au sujet des mesures à
+de remédier à la situation lorsque l'entreprise de chemins de fer le demande.63 Si les intéressés ne peuvent s'entendre au sujet des mesures à
 prendre, celles-ci seront déterminées par l'office sur la proposition du
 chemin de fer et après consultation des intéressés. Entre-temps, les
 tiers devront s'abstenir de toute atteinte à la sécurité du chemin de fer.
 En cas d'extrême urgence, l'entreprise de chemins de fer peut prendre
-elle-même les mesures nécessaires afin d'écarter le danger63.
+elle-même les mesures nécessaires afin d'écarter le danger64.
 2 Si les installations ou les entreprises de tiers existaient déjà avant la
 
 mise en vigueur de la présente loi ou avant l'établissement des installations ferroviaires, le droit au dédommagement des tiers sera réglé par
@@ -1219,39 +1197,81 @@ loi ou l'établissement du chemin de fer, les frais des mesures à prendre
 en vertu du 1er alinéa seront à la charge de ce tiers, et celui-ci n'aura
 pas droit à un dédommagement. Le coût des mesures prises en vertu
 du 1er alinéa pour remédier aux atteintes causées par les arbres sont à
-la charge de l'entreprise de chemins de fer, à moins qu'elle ne prouve
-que le tiers responsable ne se soit comporté de manière fautive64.
-Art. 22
-X.65 Installations de signalisation et de
-télécommunication
 
-Les entreprises de chemins de fer peuvent établir et exploiter les installations et appareils électriques et radioélectriques nécessaires à leurs
-services. Le département66 désigne ces installations et appareils et en
-règle l'utilisation. Les installations de télécommunication doivent être
-soumises dans tous les cas à la procédure d'approbation des plans visée
-aux articles 18 à 18i.67
-Art. 23
-
-XI.68 Police des
-chemins de fer
-
+61
 62
 63
 64
-65
-66
 
-67
+18
 
-68
-
-Les entreprises de chemins de fer exercent la police des chemins de fer
-conformément à la législation fédérale y relative.
-
+Anciennement ch. IV.
+Anciennement ch. V.
 Nouvelle teneur de la phrase selon l'art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts, en
 vigueur depuis le 1er janv. 1993 (RS 921.0).
 Phrase introduite par l'art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts, en vigueur
 depuis le 1er janv. 1993 (RS 921.0).
+
+742.101
+
+Loi fédérale
+
+la charge de l'entreprise de chemins de fer, à moins qu'elle ne prouve
+que le tiers responsable ne se soit comporté de manière fautive65.
+Art. 22
+X.66 Installations
+de signalisation
+et de télécommunication
+
+Les entreprises de chemins de fer peuvent établir et exploiter les installations et appareils électriques et radioélectriques nécessaires à leurs
+services. Le département67 désigne ces installations et appareils et en
+règle l'utilisation. Les installations de télécommunication doivent être
+soumises dans tous les cas à la procédure d'approbation des plans visée
+aux articles 18 à 18i.68
+Art. 23
+
+XI.69 Police des
+chemins de fer
+
+Les entreprises de chemins de fer exercent la police des chemins de fer
+conformément à la législation fédérale y relative.
+
+XII.70 Croisements avec d'autres installations
+1. Croisements
+des chemins
+de fer avec
+les routes
+A. Autorisation
+
+1 L'établissement,
+
+Art. 24
+le déplacement et la modification de croisements
+entre routes ou chemins publics ou privés et voie ferrée sont soumis à
+l'approbation de l'office. Les articles 18 à 18i et 18m sont applicables.71
+
+2 Les croisements avec des routes publiques affectées à l'usage com-
+
+mun doivent être approuvés si, pendant et après leur établissement, les
+mesures de sécurité et les installations nécessaires assurent sans entraves la continuité de l'exploitation ferroviaire et que les croisements ne
+gênent pas un aménagement projeté des installations du chemin de fer.
+3 Les nouveaux croisements avec des routes publiques doivent en prin-
+
+cipe être établis sous forme de passages inférieurs ou supérieurs. Sur
+proposition des autorités intéressées, l'office72 devra, dans la procédure
+
+65
+66
+67
+
+68
+
+69
+70
+71
+
+72
+
 Phrase introduite par l'art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts, en vigueur
 depuis le 1er janv. 1993 (RS 921.0).
 Anciennement ch. VI.
@@ -1263,6 +1283,13 @@ Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 18 juin 1999 sur la co
 et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO
 1999 3071 3124; FF 1998 2221).
 Anciennement ch. VII.
+Anciennement ch. VIII.
+Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination
+et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO
+1999 3071 3124; FF 1998 2221).
+Nouvelle expression selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
 
 19
 
@@ -1270,30 +1297,7 @@ Anciennement ch. VII.
 
 Chemins de fer
 
-Art. 24
-XII.69 Croisements avec d’autres installations
-1. Croisements
-des chemins
-de fer avec
-les routes
-A. Autorisation
-
-1 L'établissement,
-
-le déplacement et la modification de croisements
-entre routes ou chemins publics ou privés et voie ferrée sont soumis à
-l'approbation de l'office. Les articles 18 à 18i et 18m sont applicables.70
-
-2 Les croisements avec des routes publiques affectées à l'usage com-
-
-mun doivent être approuvés si, pendant et après leur établissement, les
-mesures de sécurité et les installations nécessaires assurent sans entraves la continuité de l'exploitation ferroviaire et que les croisements ne
-gênent pas un aménagement projeté des installations du chemin de fer.
-3 Les nouveaux croisements avec des routes publiques doivent en prin-
-
-cipe être établis sous forme de passages inférieurs ou supérieurs. Sur
-proposition des autorités intéressées, l'office71 devra, dans la procédure
-d'approbation des plans, consulter des experts en matière de construction et de circulation routières.
+d’approbation des plans, consulter des experts en matière de construction et de circulation routières.
 Art. 25
 B. Frais
 a. Nouveaux
@@ -1326,28 +1330,7 @@ par l'entreprise de chemin de fer, si la modification a été provoquée
 surtout par les besoins du trafic ferroviaire;
 par le propriétaire de la route, si la modification a été provoquée surtout par les besoins du trafic routier.
 2 Dans tous les autres cas de changements apportés à un croisement, y
-compris l'adaptation et le perfectionnement des installations de sécurité, l'entreprise de chemin de fer et le propriétaire de la route se réparti-
-
-69
-70
-
-71
-
-20
-
-Anciennement ch. VIII.
-Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination
-et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO
-1999 3071 3124; FF 1998 2221).
-Nouvelle expression selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-
-742.101
-
-Loi fédérale
-
-ront les frais découlant de l'ensemble des modifications aux installations ferroviaires ou routières dans la mesure où elles sont dues au développement du trafic empruntant l'un ou l'autre des moyens de communication.
+compris l'adaptation et le perfectionnement des installations de sécurité, l'entreprise de chemin de fer et le propriétaire de la route se répartiront les frais découlant de l'ensemble des modifications aux installations ferroviaires ou routières dans la mesure où elles sont dues au développement du trafic empruntant l'un ou l'autre des moyens de communication.
 3 L'article 25, 2e alinéa, est applicable.
 
 Art. 27
@@ -1366,12 +1349,18 @@ d. Croisements
 avec des nouveaux chemins
 privés
 
+20
+
 L'article 25 s'applique par analogie aux croisements des chemins de fer
 avec de nouveaux chemins privés. L'entreprise de chemin de fer peut
+
+742.101
+
+Loi fédérale
+
 demander l'avance des frais ou des sûretés ainsi qu'une indemnité
 équitable pour l'usage du domaine du chemin de fer.
 Art. 29
-
 e. Disposition
 commune
 
@@ -1381,14 +1370,14 @@ accidents, de même qu'aux frais occasionnés par le service des installations �
 Art. 30
 
 2. Croisements
-avec d'autres
+avec d’autres
 voies ferrées
 
 Les articles 24 à 27, ainsi que l'article 29, s'appliquent par analogie
 aux croisements de voies ferrées entre elles.
 
 3. Croisements
-avec d'autres
+avec d’autres
 installations
 
 1 L'article 24 s'applique par analogie aux croisements des chemins de
@@ -1397,17 +1386,11 @@ Art. 31
 fer avec les eaux publiques ou privées, les installations de transmission
 ou de téléphérage, les conduites et canalisations et les autres installations analogues.
 2 Les frais de construction, d'entretien et de renouvellement dus à
+
 l'aménagement d'un nouveau croisement ou à la modification d'un
 croisement existant, de même que les frais causés par des mesures
 temporaires ou permanentes destinées à éviter des dommages au
 lieu du croisement, sont à la charge de celui qui entreprend les
-
-21
-
-742.101
-
-Chemins de fer
-
 travaux. L'entreprise de chemin de fer peut réclamer une indemnité équitable pour l'usage du domaine ferroviaire nécessaire à
 l'établissement des installations privées. Les articles 25, 2 e alinéa,
 et 26, 3 e alinéa, s'appliquent par analogie aux croisements avec les
@@ -1421,9 +1404,15 @@ contraires relatives aux frais
 
 Les articles 25 à 31 ne s'appliquent pas dans la mesure où les intéressés ont conclu ou concluent des conventions réglant différemment la
 répartition des frais.
-Art. 3372
 
-XIII.73 Jonction
+21
+
+742.101
+
+Chemins de fer
+
+Art. 3373
+XIII.74 Jonction
 1. Octroi et
 redevance
 
@@ -1454,37 +1443,50 @@ l’article 9b.
 des installations et des équipements qui ne relèvent pas de l’accès au
 réseau. Les conventions doivent être présentées à l’office pour information.
 
-72
+Art. 3475
+
+2. ...
+
+Art. 3576
+3. Jonction avec
+d’autres entreprises de transports
+publics
+
+L'article 33, 1er alinéa, lettre a, et 3e alinéa, s'applique par analogie à la
+jonction d'un chemin de fer avec une autre entreprise de transports publics.
+Art. 36 et 3777
+Art. 3878
+
+XIV.79 Interruption de l’exploitation
+
 73
+74
+75
+76
+77
+78
+79
 
 22
+
+1 L’entreprise qui constate ou cause une interruption de l’exploitation
+doit en aviser immédiatement les autres entreprises concernées et convenir avec elles des mesures à prendre. Sauf en cas de force majeure,
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
 1999 (RO 1998 2835 2844; FF 1997 I 853).
 Anciennement ch. IX.
+Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
+Abrogés par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
+Anciennement ch. X.
 
 742.101
 
 Loi fédérale
 
-Art. 3474
-2. ...
-
-Art. 3575
-3. Jonction avec
-d’autres entreprises de transports
-publics
-
-L’article 33, 1er alinéa, lettre a, et 3e alinéa, s'applique par analogie à la
-jonction d'un chemin de fer avec une autre entreprise de transports publics.
-Art. 36 et 3776
-Art. 3877
-
-XIV.78 Interruption de l’exploitation
-
-1 L’entreprise qui constate ou cause une interruption de l’exploitation
-
-doit en aviser immédiatement les autres entreprises concernées et convenir avec elles des mesures à prendre. Sauf en cas de force majeure,
 le transport régulier des voyageurs doit être maintenu en détournant le
 trafic ou en recourant à d’autres moyens de transport.
 2 Les chemins de fer qui assurent exclusivement ou principalement le
@@ -1493,8 +1495,8 @@ n’ont pas l’obligation d’assurer leur exploitation durant toute l’année
 ne sont pas tenus d’organiser un service de remplacement. Il en est de
 même pendant les suspensions de l’exploitation nécessitées par la révision obligatoire des installations.
 
-Art. 3979
-XV.80 Services
+Art. 3980
+XV.81 Services
 accessoires et
 autres utilisations à des fins
 commerciales
@@ -1507,45 +1509,50 @@ Par contre, ceux-ci sont soumis aux autres dispositions de police en
 matière commerciale, sanitaire et économique de même qu’aux réglementations sur les rapports de travail déclarées obligatoires par les
 autorités compétentes.
 
-74
-75
-76
-77
-78
-79
-80
+Art. 4082
+XVI. Litiges
+1. Offices83
 
-Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
-Abrogés par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
-Anciennement ch. X.
+1 Après avoir consulté les autorités et les entreprises de transport inté-
+
+ressées, l’office règle les litiges relatifs aux questions suivantes:84
+a.85 exigences en matière de construction et d’exploitation ferroviaires (art. 18 et 18m);
+b.
+
+80
+81
+82
+83
+
+84
+
+85
+
+mesures à prendre pour assurer la sécurité de la construction et
+de l’exploitation des chemins de fer ainsi que la protection des
+personnes et des choses (art. 19, 1er al., 21, 1er al., 24, 30 et 31,
+1er al.);
+
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
 1999 (RO 1998 2835 2844; FF 1997 I 853).
 Anciennement ch. XI.
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
+Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
 
 23
 
 742.101
 
 Chemins de fer
-
-Art. 4081
-XVI. Litiges
-1. Offices82
-
-1 Après avoir consulté les autorités et les entreprises de transport inté-
-
-ressées, l’office règle les litiges relatifs aux questions suivantes:83
-a.84 exigences en matière de construction et d’exploitation ferroviaires (art. 18 et 18m);
-b.
-
-mesures à prendre pour assurer la sécurité de la construction et
-de l’exploitation des chemins de fer ainsi que la protection des
-personnes et des choses (art. 19, 1er al., 21, 1er al., 24, 30 et 31,
-1er al.);
 
 c.
 
@@ -1563,51 +1570,18 @@ nécessité d’installer des services accessoires et heures d'ouverture de ceux
 2 L’office statue également sur les litiges relatifs à l’application des
 dispositions du présent chapitre concernant les frais et leur répartition
 ainsi que les indemnités (art. 19, 2e al., 21, 2e al., et 25 à 32). Le Conseil fédéral statue sur les litiges opposant les Chemins de fer fédéraux
-et l’administration fédérale. Est réservée l’action de droit administratif
-prévue à l’article 116, lettre a, de la loi fédérale sur l’organisation judiciaire85, s’agissant des litiges opposant la Confédération et des cantons.
+et l’administration fédérale. ...86
 
-Art. 40a86
+Art. 40a87
 2. Commission
 d’arbitrage
 
 1 Le Conseil fédéral institue une Commission d’arbitrage conformé-
 
-ment aux articles 71a à 71c de la loi fédérale sur la procédure administrative87.
+ment aux articles 71a à 71c de la loi fédérale du 20 décembre 1968 sur
+la procédure administrative88.
 2 La Commission d’arbitrage statue sur les litiges concernant l’accès au
 réseau et le calcul de la redevance d’utilisation de l’infrastructure.
-
-81
-82
-
-83
-
-84
-
-85
-86
-87
-
-24
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
-Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-RS 173.110
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO
-1998 2835 2844; FF 1997 I 853).
-RS 172.021
-
-742.101
-
-Loi fédérale
 
 Chapitre V:
 Prestations particulières
@@ -1629,9 +1603,27 @@ véhicules
 1 A la demande du Conseil fédéral, les installations du chemin de fer,
 
 Art. 42
+
+86
+87
+88
+
+24
+
 les véhicules ainsi que le parc du matériel roulant dans son ensemble
 doivent être construits, complétés et tenus prêts au service, conformément aux besoins de la défense nationale militaire et économique du
 pays. L'article 18 est applicable.
+
+Phrase abrogée par le ch. II 4 de la LF du 23 juin 2000 (RO 2000 2719; FF 1999 8857
+8940).
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO
+1998 2835 2844; FF 1997 I 853).
+RS 172.021
+
+742.101
+
+Loi fédérale
+
 2 La Confédération supporte les frais des mesures requises. Si l'entre-
 
 prise de chemin de fer en retire un avantage du point de vue de son
@@ -1645,7 +1637,7 @@ militaires
 
 capacité, d'exécuter pour l'armée et l'administration militaire les transports ordonnés par les organes militaires compétents. Sont réservées
 les exceptions et restrictions décidées par le Conseil fédéral.
-2 ...88
+2 ...89
 3 Si des mesures extraordinaires de sûreté doivent être prises pour
 l'exécution de transports militaires, les frais en seront à la charge de la
 Confédération.
@@ -1659,19 +1651,10 @@ faute n'est imputable à l'entreprise ou à son personnel.
 2 La
 
 Confédération répond envers les entreprises de chemins de
-fer, selon les règles du droit civil, de tout dommage que leur causent la construction, l'existence ou l'usage d'ouvrages et d'instal88
-
-Abrogé par l'art. 53 ch. 4 de la LF du 4 oct. 1985 sur le transport public (RS 742.40).
-
-25
-
-742.101
-
-Chemins de fer
-
-lations militaires se trouvant sur le domaine du chemin de fer ou à
+fer, selon les règles du droit civil, de tout dommage que leur causent la construction, l'existence ou l'usage d'ouvrages et d'installations militaires se trouvant sur le domaine du chemin de fer ou à
 proximité.
-Art. 4589
+Art. 4590
+
 III. ...
 
 Art. 46
@@ -1689,16 +1672,29 @@ Art. 47
 V. Hygiène
 publique
 
+89
+90
+
 La législation fédérale concernant la santé de l'homme et des animaux,
 la lutte contre les parasites et le commerce de marchandises fixe les
 prestations que les entreprises de chemins de fer ont à fournir en vue
+
+Abrogé par l'art. 53 ch. 4 de la LF du 4 oct. 1985 sur le transport public (RS 742.40).
+Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
+
+25
+
+742.101
+
+Chemins de fer
+
 de son application. Pour ces prestations, les entreprises ont droit à une
 indemnité équitable.
-Art. 4890
-
+Art. 4891
 VI. Litiges
 
 1 Le Conseil fédéral règle tous les litiges résultant de l’application de
+
 l’art. 46.
 2 Après avoir entendu les intéressés, l’office statue sur les litiges por-
 
@@ -1713,26 +1709,11 @@ selon la procédure applicable à l’administration militaire fédérale.
 chapitre et qui concernent des indemnités ou des frais, la répartition de
 ceux-ci ou la responsabilité de la Confédération (art. 41, 42, al. 2, 44
 et 47).
-
-89
-90
-
-26
-
-Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
-Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
-3071 3124; FF 1998 2221).
-
-742.101
-
-Loi fédérale
-
 5 Le Conseil fédéral règle, en lieu et place de la commission de recours
 du DDPS, les litiges opposant les Chemins de fer fédéraux à
 l’administration fédérale.
 
-Chapitre VI:91 Indemnisation des coûts non couverts
+Chapitre VI:92 Indemnisation des coûts non couverts
 Art. 49
 I. Principe
 
@@ -1744,6 +1725,23 @@ exclues des prestations fédérales.
 
 verts planifiés des offres d'importance nationale qu'elle commande,
 notamment celle du trafic combiné.
+
+91
+
+92
+
+26
+
+Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999
+3071 3124; FF 1998 2221).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
+1996 (RO 1995 3680; FF 1994 I 485).
+
+742.101
+
+Loi fédérale
+
 Art. 50
 II. Conditions
 
@@ -1772,8 +1770,6 @@ III. Offre et
 procédure de la
 commande
 
-91
-
 1 L'offre
 
 des prestations et l'indemnisation des divers secteurs sont
@@ -1782,18 +1778,10 @@ cantons participants et les entreprises dans une convention compte tenu des comp
 la procédure de commande ainsi que les principes de l'offre de prestations et de l'indemnisation d'entente avec les cantons. Cette disposition
 n'affecte pas l'autonomie des entreprises dans le processus d'exécution.
 
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
-1996 (RO 1995 3680; FF 1994 I 485).
+2 L'offre de prestations, composée d'un projet d'offre et de prix, et l'in-
 
-27
-
-742.101
-
-Chemins de fer
-
-2 L’offre de prestations, composée d'un projet d'offre et de prix, et l'indemnité sont d'abord déterminées par la demande. Sont également pris
+demnité sont d'abord déterminées par la demande. Sont également pris
 en considération:
-
 a.
 
 Une desserte de base appropriée;
@@ -1824,7 +1812,13 @@ négocier les conventions relatives aux offres à indemniser au sens de
 l'article 49, 1er alinéa, le département tranche; il tient compte des principes figurant au 2e alinéa. Cette décision peut être portée devant le
 Conseil fédéral.
 
-Art. 5292
+27
+
+742.101
+
+Chemins de fer
+
+Art. 5293
 IV. Réduction
 de l'indemnité
 
@@ -1843,7 +1837,7 @@ compte.
 2 La
 
 part de la Confédération est de 36 pour cent au moins et de
-94 pour cent au plus.93
+94 pour cent au plus.94
 
 3 Si plusieurs cantons participent à une ligne, leurs parts se calculent,
 sauf accord contraire, d'après la desserte des stations et la longueur du
@@ -1853,21 +1847,6 @@ tronçon exploité sur leur territoire.
 communes ou d'autres collectivités
 
 participent à l'indemnité.
-
-92
-93
-
-28
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
-Nouvelle teneur selon le ch. I 8 de la LF du 19 mars 1999 sur le programme de
-stabilisation 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 2374 2385; FF 1999 3).
-
-742.101
-
-Loi fédérale
-
 5 Pour
 
 encourager la régionalisation, la Confédération peut déroger
@@ -1882,8 +1861,22 @@ en compte lors de la détermination de la valeur commerciale d'une entreprise de
 Art. 55
 ...
 
-Chapitre VII: Prêts et aides financières94
-Art. 5695
+93
+94
+
+28
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
+Nouvelle teneur selon le ch. I 8 de la LF du 19 mars 1999 sur le programme de
+stabilisation 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 2374 2385; FF 1999 3).
+
+742.101
+
+Loi fédérale
+
+Chapitre VII: Prêts et aides financières95
+Art. 5696
 I. Améliorations
 techniques
 
@@ -1915,8 +1908,17 @@ ponde à leur gain antérieur, les agents du chemin de fer qui ne peuvent
 être rengagés faute d'aptitudes ont droit au paiement par leur ancien
 employeur d'une indemnité appropriée fixée d'après le nombre d'années passées à son service. Si l'entreprise de chemin de fer est dotée
 d'une caisse de secours au personnel, l'indemnité est remplacée par la
-94
+prestation prévue au règlement ou dans les statuts de cette caisse pour
+le cas de résiliation des rapports de service sans faute de l'intéressé.
+4 L'office peut obliger l'entreprise qui se substitue au chemin de fer à
+
+maintenir en activité les institutions de prévoyance créées par celui-ci
+et à leur verser les contributions prescrites par le règlement ou les statuts de ces institutions; après avoir consulté les intéressés, elle peut
+aussi ordonner l'affiliation du personnel à une autre institution de prévoyance offrant toutes garanties et obliger lesdits intéressés à lui verser
+leurs contributions.
+
 95
+96
 
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 3680; FF 1994 I 485).
@@ -1929,23 +1931,15 @@ Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1e
 
 Chemins de fer
 
-prestation prévue au règlement ou dans les statuts de cette caisse pour
-le cas de résiliation des rapports de service sans faute de l'intéressé.
-4 L'office peut obliger l'entreprise qui se substitue au chemin de fer à
-
-maintenir en activité les institutions de prévoyance créées par celui-ci
-et à leur verser les contributions prescrites par le règlement ou les statuts de ces institutions; après avoir consulté les intéressés, elle peut
-aussi ordonner l'affiliation du personnel à une autre institution de prévoyance offrant toutes garanties et obliger lesdits intéressés à lui verser
-leurs contributions.
-Art. 5896
-Art. 5997
+Art. 5897
+Art. 5998
 III. Dommages
 causés par les
 forces naturelles
 
 En cas de graves dommages causés par les forces naturelles, la Confédération peut accorder aux entreprises des aides financières pour la
 remise en état ou le remplacement d'installations et de véhicules endommagés ou démolis, ainsi que pour les travaux de déblaiement.
-Art. 6098
+Art. 6099
 
 IV. Participation
 des cantons
@@ -1953,7 +1947,7 @@ des cantons
 Les prestations de la Confédération selon les articles 56 et 57 présupposent la participation des cantons dans la mesure où il ne s'agit pas
 d'investissements destinés à satisfaire des offres selon l'article 49, 3e
 alinéa.
-Art. 6199
+Art. 61100
 
 V. Répartition
 financière
@@ -1969,35 +1963,36 @@ financières sont particulièrement lourdes.
 3 La part fédérale aux prestations au titre de l'adoption d'un autre mode
 
 de transport (art. 57) est calculée selon l'article 53.
+Art. 61a101 102
+VI. Crédit d'engagement pluriannuel
 
-96
 97
 98
-99
 
-30
+L'Assemblée fédérale vote un crédit d'engagement pluriannuel destiné
+à assurer le financement de l'aide prévue aux articles 56, 57 et 59.
 
 Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 3680; FF 1994 I 485).
+99
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 3680; FF 1994 I 485).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
+100 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 3680; FF 1994 I 485).
+101 Anciennement art. 60a.
+102 Introduit par le ch. 16 de l'annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur
+depuis le 1er avril 1991 (RS 616.1).
+
+30
 
 742.101
 
 Loi fédérale
 
-Art. 61a100 101
-VI. Crédit d'engagement pluriannuel
-
-L'Assemblée fédérale vote un crédit d'engagement pluriannuel destiné
-à assurer le financement de l'aide prévue aux articles 56, 57 et 59.
-
 Chapitre VIII:
-Séparation des transports et de l'infrastructure102
-Art. 62103
+Séparation des transports et de l'infrastructure103
+Art. 62104
 1 L’exploitation de l’infrastructure doit être séparée des autres activités
 
 dans les comptes de l’entreprise.
@@ -2016,26 +2011,31 @@ ils ne relèvent pas de l’accès au réseau. Ils ne doivent pas entraîner de
 frais non couverts dans le compte d’infrastructure.
 
 Chapitre IX: Régime des comptes
-Art. 63104
+Art. 63105
 I. Principes
 
 1 Après consultation du Département fédéral des finances et des can-
 
 tons, le département règle, par voie d'ordonnance, la présentation des
 comptes des entreprises de transport concessionnaires. Lorsqu'il
-100
-101
+n'édicte pas de dispositions particulières, les prescriptions du code des
+obligations106 concernant la comptabilité commerciale, le compte de
+résultats et le bilan des sociétés anonymes sont applicables.
+2 Le département peut notamment édicter d'autres prescriptions sur la
 
-Anciennement art. 60a.
-Introduit par le ch. 16 de l'annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur
-depuis le 1er avril 1991 (RS 616.1).
-102 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
-103 Abrogé par l'art. 9 de l'A du 5 juin 1959 sur le rapprochement tarifaire [RO 1959 830].
+comptabilisation, l'inscription au bilan et les amortissements, ainsi que
+des dispositions sur les réserves, le compte de construction, la subdivi-
+
+103
+
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
 1999 (RO 1998 2835 2844; FF 1997 I 853).
-104 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
+104 Abrogé par l'art. 9 de l'A du 5 juin 1959 sur le rapprochement tarifaire [RO 1959 830].
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
+105 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 3680; FF 1994 I 485).
+106 RS 220
 
 31
 
@@ -2043,14 +2043,8 @@ Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1e
 
 Chemins de fer
 
-n'édicte pas de dispositions particulières, les prescriptions du code des
-obligations105 concernant la comptabilité commerciale, le compte de
-résultats et le bilan des sociétés anonymes sont applicables.
-2 Le département peut notamment édicter d'autres prescriptions sur la
-
-comptabilisation, l'inscription au bilan et les amortissements, ainsi que
-des dispositions sur les réserves, le compte de construction, la subdivision en secteurs, le compte de résultats par ligne et l'obligation de renseigner la Confédération et les cantons.
-Art. 64106
+sion en secteurs, le compte de résultats par ligne et l'obligation de renseigner la Confédération et les cantons.
+Art. 64107
 II. Présentation
 du résultat de
 l'entreprise
@@ -2065,71 +2059,77 @@ déficit au compte du nouvel exercice.
 les prestations financières fournies par la Confédération et les cantons
 dépassent ses dépenses globales. Dans la mesure où cet excédent provient de secteurs donnant droit à l'indemnité, elle le met en réserve
 pour couvrir les futurs déficits.
-Art. 65107
+Art. 65108
 III. Réserve
 
 5 pour cent du gain annuel sont attribués à la réserve générale jusqu'à
 ce que celle-ci atteigne 20 pour cent du capital social déjà versé. La
 réserve générale ne peut être utilisée que pour couvrir les pertes.
-Art. 66 à 69108
 
 IV. à VI ...
 
+Art. 66 à 69109
 Art. 70
+
 VII. Surveillance
 
 1 Les entreprises de transports qui sont au bénéfice d'aides ou de prêts
 
 en vertu des articles 49, 56 et 57 arrêtent les comptes et les bilans à la
-fin de l'exercice et les soumettent à l'examen et à l'approbation de l'office avec les justificatifs correspondants.109 Celle-ci peut exiger en outre des justifications spéciales du produit net et des immobilisations
+fin de l'exercice et les soumettent à l'examen et à l'approbation de l'office avec les justificatifs correspondants.110 Celle-ci peut exiger en outre des justifications spéciales du produit net et des immobilisations
 pour certaines lignes qui, d'après leurs concessions, peuvent être rachetées séparément.
-
-105
-106
-
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
-1996 (RO 1995 3680; FF 1994 I 485).
-107 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
-1996 (RO 1995 3680; FF 1994 I 485).
-108 Abrogés par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
-109 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
-
-32
-
-742.101
-
-Loi fédérale
-
 2 L’office examine si les comptes sont conformes aux dispositions de
 la législation ferroviaire et aux conventions de subsides ou de prêts
 que l’entreprise de transport passe en vertu de celles-ci avec des corporations de droit public. Elle a un droit de regard sur l’ensemble de la
-gestion de l’entreprise.110
+gestion de l’entreprise.111
 
-Art. 71
+107
+108
+109
+110
+111
+
+32
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
+1996 (RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
+1996 (RO 1995 3680; FF 1994 I 485).
+Abrogés par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+1999 (RO 1998 2835 2844; FF 1997 I 853).
+
+Loi fédérale
+
+742.101
+
 VIII. Contestations
 
 1 Si les documents présentés ne sont pas conformes aux prescriptions
+
+Art. 71
 énoncées aux articles 63 et 70, l'office ordonne les mesures appropriées, après avoir consulté l'administration du chemin de fer.
 2 Si l'approbation est refusée en raison de contestations portant sur l'af-
 
 fectation du bénéfice net, le montant litigieux ne deviendra disponible
 qu'après décision définitive.
-3 ...111
+3 ...112
 
 Art. 72
 IX. Contrôle
 
 1 Sous réserve des prescriptions qui suivent, l'élection et les attributions des contrôleurs sont réglées par les dispositions du code des
-obligations112 sur la révision113 dans les sociétés anonymes.
+obligations113 sur la révision114 dans les sociétés anonymes.
 2 A moins qu'une société fiduciaire ou un syndicat de revision ne soit
 chargé de la vérification des comptes, l'un des contrôleurs au moins
-devra être expert en comptabilité; il sera désigné comme chef de la révision114 .
+devra être expert en comptabilité; il sera désigné comme chef de la révision115 .
 3 Dans leur rapport, les contrôleurs mentionneront si les comptes ont
 
 été approuvés par l'office, le cas échéant, sous quelles réserves.
-Art. 73115
+Art. 73116
+
 X. ...
 
 Art. 74
@@ -2138,20 +2138,17 @@ revision en cas
 de réduction du
 capital social
 
-110
-111
 112
 113
 114
 115
 116
 117
+118
 
-Le rapport de revision spécial requis à l'article 732 du code des obligations116 en cas de réduction du capital social117 peut être établi, pour
+Le rapport de revision spécial requis à l'article 732 du code des obligations117 en cas de réduction du capital social118 peut être établi, pour
 les sociétés anonymes soumises à la présente loi, par l'office.
 
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
-1999 (RO 1998 2835 2844; FF 1997 I 853).
 Abrogé par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision (RO 1999 3071; FF 1998 2221).
 RS 220
@@ -2225,13 +2222,13 @@ prix d'achat si ces droits sont stipulés en faveur de la Confédération,
 Loi fédérale
 
 des cantons et des autres corporations de droit public par des conventions passées avec l'entreprise de chemin de fer.
-Art. 79118
+Art. 79119
 IV. Contestations
 
 L'office statue sur les contestations relatives à la détermination du prix
 d'achat.
 
-Chapitre XI:119
+Chapitre XI:120
 Art. 80 à 87
 
 Chapitre XII:
@@ -2246,22 +2243,22 @@ d'une amende de 50 à 10 000 francs.
 2 Si des actes punissables ont été commis dans la gestion d'une personne morale de droit public ou privé ou d'une société commerciale,
 les dispositions pénales sont applicables aux personnes qui ont agi ou
 auraient dû agir pour elle, la personne morale ou la société commerciale répondant solidairement de l'amende et des frais.
-3 Sont réservées les dispositions du code pénal suisse120 ainsi que celles de
-la loi fédérale du 18 février 1878121 concernant la police des chemins de
+3 Sont réservées les dispositions du code pénal suisse121 ainsi que celles de
+la loi fédérale du 18 février 1878122 concernant la police des chemins de
 fer.
 4 La poursuite et le jugement des contraventions incombent aux can-
 
 tons. Les jugements et les ordonnances de non-lieu doivent être communiqués sans délai et sans frais au Ministère public de la Confédération, à l'intention du Conseil fédéral, sous forme d'expédition complète.
 
-118
+119
 
 Nouvelle teneur selon le ch. 15 de l'annexe à l'O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
-119 Abrogé par le ch. I 8 de la LF du 24 mars 1995 sur les mesures d'assainissement 1994 (RO
+120 Abrogé par le ch. I 8 de la LF du 24 mars 1995 sur les mesures d'assainissement 1994 (RO
 1995 3517; FF 1995 I 85).
-120 RS 311.0
-121 RS 742.147.1
+121 RS 311.0
+122 RS 742.147.1
 
 35
 
@@ -2283,7 +2280,7 @@ temporairement ou à titre permanent.
 délai raisonnable en dépit d'une mise en demeure, cette autorité peut
 exécuter ou faire exécuter la décision par des tiers aux frais du défaillant, indépendamment de l'introduction et de l'issue des poursuites
 pénales.
-Art. 90122
+Art. 90123
 
 Chapitre XIII: Dispositions transitoires et finales
 Art. 91
@@ -2298,25 +2295,26 @@ jour, les vitesses des trains, le transport des bagages à main et la réduction
 2 Les dispositions des concessions, qui se rapportent au rachat, restent
 
 en vigueur jusqu'à l'expiration de la durée desdites concessions.
-Art. 92123
+Art. 92124
+
 II. ...
 
 Art. 93
 III. Liquidation
 forcée et concordat après l'annulation de la concession
 
-122
 123
 124
 125
+126
 
 36
 
 1 Lorsque la concession est annulée en vertu des articles 8 ou 90, la li-
 
 quidation forcée de l'entreprise de chemin de fer s'opère en conformité
-des dispositions de la loi fédérale du 11 avril 1889124 sur la poursuite
-pour dettes et la faillite. En revanche, les biens constitués en gage conformément à l'article 9 de la loi fédérale du 25 septembre 1917125 concernant la constitution de gages sur les entreprises de chemins de fer et
+des dispositions de la loi fédérale du 11 avril 1889125 sur la poursuite
+pour dettes et la faillite. En revanche, les biens constitués en gage conformément à l'article 9 de la loi fédérale du 25 septembre 1917126 concernant la constitution de gages sur les entreprises de chemins de fer et
 de navigation et la liquidation forcée de ces entreprises sont réalisés et
 répartis d'après cette dernière loi. L'article 15 de cette loi est également
 applicable.
@@ -2330,7 +2328,7 @@ RS 742.211
 
 Loi fédérale
 
-2 Il en est de même pour le concordat. Est applicable l'article 52, chiffres 1 et 3 à 7, de la loi fédérale du 25 septembre 1917126 concernant la
+2 Il en est de même pour le concordat. Est applicable l'article 52, chiffres 1 et 3 à 7, de la loi fédérale du 25 septembre 1917127 concernant la
 constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises.
 
 Art. 94
@@ -2346,37 +2344,45 @@ sur les chemins
 de fer à d'autres
 entreprises
 
-1 Les articles 3, 4, 7 à 9, 15, 21, 22, 39 à 44, 46 à 48, 88, 89 et 94 ainsi
+1 Les articles 3, 7 à 9,128 15, 21, 22, 39 à 44, 46 à 48, 88, 89 et 94 ainsi
 que les chapitres III, VI, VII, et IX de la présente loi s’appliquent par
-analogie aux entreprises de navigation titulaires d’une concession fédérale et à la navette entre Romanshorn et Friedrichshafen, co-exploitée par les CFF.127
+analogie aux entreprises de navigation titulaires d’une concession fédérale et à la navette entre Romanshorn et Friedrichshafen, co-exploitée par les CFF.129
 2 Les chapitres VI, VII et IX de la présente loi s'appliquent également
 aux lignes d'automobiles et de trolleybus concessionnaires, dans la
 mesure où elle ne servent pas exclusivement au trafic local ou au trafic
-d'excursion.128
+d'excursion.130
 2bis Le chapitre VI s'applique aussi aux téléphériques et au Service
-postal des voyageurs; le chapitre VII s'applique aussi aux téléphériques.129
-3 Les articles 88, 89 et 94 s'appliquent aux entreprises de trolleybus.
+postal des voyageurs; le chapitre VII s'applique aussi aux téléphériques.131
+3 Les articles 88, 89 et 94 s'appliquent aux entreprises de trolley-
+
+bus.
 4 Les articles 15, 88, 89 et 94 s'appliquent par analogie aux entreprises
 
-de téléphériques, de téléphériques à sièges, d'ascenseurs et de traîneaux à neige qui sont au bénéfice d'une concession fédérale.130
+de téléphériques, de téléphériques à sièges, d'ascenseurs et de traîneaux à neige qui sont au bénéfice d'une concession fédérale.132
 5 S'il apparaît opportun d'unifier le droit applicable aux différentes en-
 
 treprises de transport, le Conseil fédéral est autorisé à étendre l'application des dispositions de la présente loi ou d'autres lois relatives aux
 chemins de fer à des services de transport exploités en complément ou
 en remplacement du chemin de fer par celui-ci ou par d'autres entreprises.
-
-126
 127
+128
+129
+130
+
+131
+132
 
 RS 742.211
+Nouvelle teneur du membre de phrase selon le ch. 18 de l'annexe à la loi du 24 mars 2000
+sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
 1999 (RO 1998 2835 2844; FF 1997 I 853).
-128 Nouvelle teneur selon le ch. I 8 disp. fin. de la LF du 24 mars 1995 sur les mesures
-d’assainissement 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365; FF 1995
+Nouvelle teneur selon le ch. I 8 disp. fin. de la LF du 24 mars 1995 sur les mesures
+d'assainissement 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365; FF 1995
 I 85).
-129 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO
 1995 3680; FF 1994 I 485).
-130 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv.
 1999 (RO 1998 2835 2844; FF 1997 I 853).
 
 37
@@ -2394,53 +2400,51 @@ Art. 96
 loi, notamment:
 1.
 
-La loi fédérale du 23 décembre 1872131 concernant l'établissement et l'exploitation des chemins de fer sur le territoire de la
+La loi fédérale du 23 décembre 1872133 concernant l'établissement et l'exploitation des chemins de fer sur le territoire de la
 Confédération suisse;
 
 2.
 
-La loi fédérale du 28 juin 1889132 concernant les caisses de secours des compagnies de chemins de fer et de bateaux à vapeur;
+La loi fédérale du 28 juin 1889134 concernant les caisses de secours des compagnies de chemins de fer et de bateaux à vapeur;
 
 3.
 
-La loi fédérale du 28 juin 1895133 concernant le droit de vote
+La loi fédérale du 28 juin 1895135 concernant le droit de vote
 des actionnaires des compagnies de chemins de fer et la participation de l'Etat à l'administration de ces dernières;
 
 4.
 
-La loi fédérale du 27 mars 1896134 sur la comptabilité des chemins de fer;
+La loi fédérale du 27 mars 1896136 sur la comptabilité des chemins de fer;
 
 5.
 
-La loi fédérale du 21 décembre 1899135 concernant l'établissement et l'exploitation des chemins de fer secondaires, sous
+La loi fédérale du 21 décembre 1899137 concernant l'établissement et l'exploitation des chemins de fer secondaires, sous
 réserve de l'article 92 de la présente loi;
 
 6.
 
-La loi fédérale du 18 juin 1914136 concernant les émoluments à
+La loi fédérale du 18 juin 1914138 concernant les émoluments à
 payer pour les concessions d'entreprises de transport;
 
 7.
 
-L'article 111, lettres c à e de la loi fédérale d'organisation judiciaire du 16 décembre 1943137;
+L'article 111, lettres c à e de la loi fédérale d'organisation judiciaire du 16 décembre 1943139;
 
 8.
 
 L'article 9 et la dernière phrase de l'article 11 de la loi fédérale
-du 18 février 1878138 concernant la police des chemins de fer;
+du 18 février 1878140 concernant la police des chemins de fer;
 
 9.
 
-L'article 17, 1er alinéa, de la loi fédérale du 29 mars 1950139
+L'article 17, 1er alinéa, de la loi fédérale du 29 mars 1950141
 sur les entreprises de trolleybus;
 
-10. L'arrêté fédéral du 23 décembre 1904140 donnant pouvoir au
+10. L'arrêté fédéral du 23 décembre 1904142 donnant pouvoir au
 Conseil fédéral d'autoriser les modifications du système d'exploitation des chemins de fer;
-11. L'arrêté fédéral du 14 décembre 1921141 concernant le calcul
+11. L'arrêté fédéral du 14 décembre 1921143 concernant le calcul
 du produit net des chemins de fer privés, sous réserve de l'article 92 de la présente loi;
 
-131
-132
 133
 134
 135
@@ -2450,6 +2454,8 @@ du produit net des chemins de fer privés, sous réserve de l'article 92 de la p
 139
 140
 141
+142
+143
 
 38
 
@@ -2470,26 +2476,26 @@ RS 742.223
 
 Loi fédérale
 
-12. L'arrêté fédéral du 21 juin 1907142 appliquant aux entreprises
+12. L'arrêté fédéral du 21 juin 1907144 appliquant aux entreprises
 de navigation concédées la législation fédérale en matière
 d'expropriation pour cause d'utilité publique.
 2 Sont abrogés les actes législatifs suivants, sous réserve des droits et
 créances qui en découlent pour la Confédération, les cantons, les
 communes et les particuliers:
 
-13. La loi fédérale du 2 octobre 1919143 concernant l'appui financier à accorder aux chemins de fer et entreprises de navigation
+13. La loi fédérale du 2 octobre 1919145 concernant l'appui financier à accorder aux chemins de fer et entreprises de navigation
 privés désireux d'introduire la traction électrique;
-14. La loi fédérale du 6 avril 1939144 sur l'aide aux entreprises privées de chemins de fer et de navigation;
-15. La loi fédérale du 21 décembre 1949145 complétant la loi sur
+14. La loi fédérale du 6 avril 1939146 sur l'aide aux entreprises privées de chemins de fer et de navigation;
+15. La loi fédérale du 21 décembre 1949147 complétant la loi sur
 l'aide aux entreprises privées de chemins de fer et de navigation;
-16. L'arrêté fédéral du 18 juin 1907146 accordant une subvention
+16. L'arrêté fédéral du 18 juin 1907148 accordant une subvention
 de cinq millions de francs au canton des Grisons pour la construction de lignes de chemin de fer de Bevers à Schuls et
 d'Ilanz à Disentis;
-17. L'arrêté fédéral du 18 décembre 1918147 concernant le secours
+17. L'arrêté fédéral du 18 décembre 1918149 concernant le secours
 aux entreprises de transport en souffrance;
-18. L'arrêté fédéral du 22 octobre 1937148 instituant une aide en
+18. L'arrêté fédéral du 22 octobre 1937150 instituant une aide en
 faveur des entreprises privées de chemin de fer et de navigation dont l'exploitation est compromise par la crise.
-3 L'article 8 de la loi fédérale du 18 février 1878149 concernant la po-
+3 L'article 8 de la loi fédérale du 18 février 1878151 concernant la po-
 
 lice des chemins de fer reçoit la teneur suivante:
 ...
@@ -2497,11 +2503,9 @@ Art. 97
 Entrée en vigueur et exécution
 
 Le Conseil fédéral fixe la date de l'entrée en vigueur de la présente loi
-et arrête les prescriptions d'exécution. Les cantons édictent les dispositions d'exécution requises pour les tâches que la loi leur attribue.150
-Date de l'entrée en vigueur: 1er juillet 1958151
+et arrête les prescriptions d'exécution. Les cantons édictent les dispositions d'exécution requises pour les tâches que la loi leur attribue.152
+Date de l'entrée en vigueur: 1er juillet 1958153
 
-142
-143
 144
 145
 146
@@ -2509,6 +2513,8 @@ Date de l'entrée en vigueur: 1er juillet 1958151
 148
 149
 150
+151
+152
 
 [RS 7 393]
 [RS 7 243]
@@ -2520,7 +2526,7 @@ Date de l'entrée en vigueur: 1er juillet 1958151
 RS 742.147.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 Phrase introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 3680; FF 1994 I 485).
-151 ACF du 24 juin 1958 (RO 1958 370)
+153 ACF du 24 juin 1958 (RO 1958 370)
 
 39
 
@@ -2529,14 +2535,14 @@ Phrase introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1e
 Chemins de fer
 
 Dispositions transitoires de la modification du 24 mars
-1995152
+1995154
 1 Les dispositions de la présente loi seront appliquées la première fois
 
 au cours de l'exercice 1996. Le département peut accorder aux entreprises un délai transitoire de deux ans au maximum pour leur permettre d'introduire la répartition sectorielle. Pendant cette période, l'indemnité est calculée sur la base d'un compte prévisionnel pour l'ensemble de l'entreprise.
 2 Jusqu'en 1998 au plus tard, les parts calculées sur la base des comp-
 
 tes des entreprises en 1992, modifiées en fonction du montant prévu
-par les mesures d'assainissement 1992 des finances fédérales153, seront
+par les mesures d'assainissement 1992 des finances fédérales155, seront
 valables pour les parts cantonales (pourcentage).
 3 Jusqu'à une réglementation conventionnelle de l'offre des prestations
 
@@ -2549,20 +2555,13 @@ tés, les gouvernements cantonaux sont habilités, d'ici au 31 décembre
 1998, à conclure des conventions aux termes de l'article 51, dans les
 limites des prestations assurées jusqu'ici.
 
-Dispositions finales de la modification du 20 mars 1998154
+Dispositions finales de la modification du 20 mars 1998156
 1 Les concessions existantes demeurent valables. Sauf disposition contraire, elles s’appliquent jusqu’à leur échéance tant à la construction et
-à l’exploitation de l’infrastructure qu’au transport régulier des voyageurs au sens de l’article 4 de la loi fédérale du 18 juin 1993155 sur le
+à l’exploitation de l’infrastructure qu’au transport régulier des voyageurs au sens de l’article 4 de la loi fédérale du 18 juin 1993157 sur le
 transport de voyageurs et les entreprises de transport par route.
 2 L’autorité de surveillance statue sur les litiges liés à l’accès au réseau
 jusqu’à ce que le Conseil fédéral institue la commission d’arbitrage.
 
-Dispositions finales de la modification du 18 juin 1999156
-1 L’arrêté fédéral du 21 juin 1991 sur la procédure d’approbation des
-
-plans pour les grands projets de chemin de fer157 est abrogé.
-
-152
-153
 154
 155
 156
@@ -2574,16 +2573,23 @@ RO 1995 3680; FF 1994 I 485
 FF 1992 III 341
 RO 1998 2835; FF 1997 I 853
 RS 744.10
-RO 1999 3071; FF 1998 2221
-[RO 1991 1319]
-
-Loi fédérale
 
 742.101
 
+Loi fédérale
+
+Dispositions finales de la modification du 18 juin 1999158
+1 L’arrêté fédéral du 21 juin 1991 sur la procédure d’approbation des
+plans pour les grands projets de chemin de fer159 est abrogé.
 2 Les demandes d’approbation des plans en cours d’examen lors de
 l’entrée en vigueur de la présente modification sont régies par les nouvelles règles de procédure.
 3 Les recours pendants sont régis par les anciennes règles de procédure.
+
+158
+159
+
+RO 1999 3071; FF 1998 2221
+[RO 1991 1319]
 
 41
 
@@ -2591,7 +2597,7 @@ l’entrée en vigueur de la présente modification sont régies par les nouvell
 
 Chemins de fer
 
-Annexe158
+Annexe160
 (art. 18, al. 2, let. b)
 1. Projets des Chemins de fer fédéraux suisses
 Tronçon/Ligne
@@ -2643,13 +2649,13 @@ Coire–Arosa dans la gare de Coire
 Introduction souterraine du BD à Dietikon
 
 3. Projets mis à l’enquête conformément à l’art. 12 de l’arrêté fédéral
-du 4 octobre 1991 sur le transit alpin159
+du 4 octobre 1991 sur le transit alpin161
 
-158
+160
 
 Introduite par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF
 1998 2221).
-159 RS 742.104
+161 RS 742.104
 
 42
