@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/340_340_340"
 title: "Verordnung vom 29. November 1995 über die Verwaltung der Armee (VVA)"
 short: "VVA"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.301
 
 (VVA)
-vom 29. November 1995 (Stand am 20. November 2001)
+vom 29. November 1995 (Stand am 24. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 167 Absatz 3 des Bundesbeschlusses vom 30. März 19491
@@ -452,9 +452,9 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 
 510.301
 
-Organisation und Verwaltung
-
 Art. 25
+
+Organisation und Verwaltung
 
 Sport- und Offizierskassen
 
@@ -481,15 +481,8 @@ von Truppenverbänden
 
 1 Jede aufzulösende Formation scheidet einen Anteil von 25 Prozent des Truppen-
 
-kassensaldos (Stand 1. Januar des Jahres in welchem die letzte Dienstleistung erfolgte) aus. Dieser Anteil kann wie folgt verwendet werden:
-a.
-
-Speisung von Truppenkassen neu gebildeter Verbände;
-
-b.
-
-Verteilung an die umgewandelten oder verbleibenden Formationen.
-
+kassensaldos (Stand 1. Januar des Jahres, in welchem die letzte Dienstleistung
+erfolgt) aus. Dieser Anteil kann für die Speisung des Fürsorgefonds der Armee verwendet werden.18
 2 Formationen, die aufgelöst werden, können für die Feierlichkeiten zur Verabschie-
 
 dung pro Angehöriger der Armee einen Beitrag aus ihren Truppenkassen beanspruchen.
@@ -510,10 +503,13 @@ den zuständigen Kommandostellen und den kantonalen Militärbehörden einen Vert
 nimmt die Verteilung vor.
 
 17
+18
 
 8
 
 Fassung gemäss Ziff. I der V vom 7. Dez. 1998 (AS 1999 878).
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4201).
 
 Verwaltung der Armee - V
 
@@ -539,8 +535,8 @@ Abrechnungspflicht
 
 die Rechnungsbeträge anzuweisen oder bar zu bezahlen.
 2 Vorauszahlungen, Darlehen und Vorschüsse an Lieferanten sind verboten.
-3 Die Jahresbuchhaltungen sind bargeldlos zu führen.18
-4 Über Ausnahmen entscheidet das Bundesamt für Betriebe des Heeres.19
+3 Die Jahresbuchhaltungen sind bargeldlos zu führen.19
+4 Über Ausnahmen entscheidet das Bundesamt für Betriebe des Heeres.20
 
 5. Kapitel: Aufbewahrung der Buchhaltungsunterlagen
 Art. 31
@@ -560,8 +556,8 @@ Die Kontrollstelle muss die Buchhaltung überprüfen, bevor diese weitergeleitet
 wird. Jede Kontrollstelle ist gegenüber ihrer übergeordneten Stelle für die Kontrolle
 verantwortlich.
 
-18
 19
+20
 
 Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2976).
@@ -586,7 +582,7 @@ Arbeiten zu kommandieren. Für solche Kommandierungen werden keine Kompetenzen a
 
 kann das Bundesamt für Betriebe des Heeres in besonderen Fällen ermächtigen, für
 die Kontrolle ausserordentlicher Ausgaben Fachexperten beizuziehen.
-Art. 3420
+Art. 3421
 
 Revision im Assistenz- und im Aktivdienst
 
@@ -623,7 +619,7 @@ Kommando- und Dienstübergabe
 1 Bei ausserdienstlicher Kommando- und Dienstübergabe besteht der Anspruch auf
 
 den Transport der Bürokiste. Das dafür nötige Frachtpapier kann beim Bundesamt
-für Betriebe des Heeres bezogen werden.21
+für Betriebe des Heeres bezogen werden.22
 
 10
 
@@ -642,7 +638,7 @@ b.
 
 Pensionsverpflegungsentschädigung;
 
-c.22 Reise mit Marschbefehl.
+c.23 Reise mit Marschbefehl.
 3 Der vorgesetzte Kommandant muss die Richtigkeit der Belege bescheinigen.
 
 2. Kapitel: Gradsold- und Funktionssoldansätze
@@ -700,9 +696,9 @@ innehat.
 
 nicht zu einem höheren Sold.
 
-20
 21
 22
+23
 
 Fassung gemäss Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 2752).
@@ -720,7 +716,7 @@ Organisation und Verwaltung
 4 Im Gradsold sind die Vergütungen für den Unterhalt und den Ersatz des Offiziers-
 
 anzuges sowie für den Transport des Militärgepäcks von der Wohnung zur Bahnstation und zurück inbegriffen.
-Art. 3923
+Art. 3924
 
 Funktionssoldansatz
 
@@ -763,7 +759,7 @@ notwendig sind und während des Praktischen Dienstes;
 
 g.
 
-15 Franken für Spezialisten mit besonderen technischen Ausbildungsbedürfnissen (Art. 41).24
+15 Franken für Spezialisten mit besonderen technischen Ausbildungsbedürfnissen (Art. 41).25
 
 2 Die Flugzulage beträgt 8 Franken pro Tag.
 
@@ -777,8 +773,8 @@ ihrer Rekrutenschule für so viele Diensttage Rekrutensold, wie die Rekrutenschu
 ihrer Truppengattung dauert. Für die darüber hinausgehenden Diensttage erhalten
 sie den Soldatensold und die Soldzulage.
 
-23
 24
+25
 
 12
 
@@ -809,15 +805,15 @@ b.
 oder zum herabgesetzten Preis aus Armeebeständen bezogen wurde.
 
 5. Kapitel: Besondere Soldverhältnisse
-Art. 4325
+Art. 4326
 
 Höhere Stabsoffiziere
 
 1 Höhere
 
 Stabsoffiziere, die der Rechtsstellungsverordnung vom 2. Dezember
-199626 unterstehen, haben keinen Anspruch auf Gradkompetenzen.
-2 Höhere Stabsoffiziere, die dem Beamtengesetz vom 30. Juni 192727 und dessen
+199627 unterstehen, haben keinen Anspruch auf Gradkompetenzen.
+2 Höhere Stabsoffiziere, die dem Beamtengesetz vom 30. Juni 192728 und dessen
 
 Ausführungserlassen unterstehen, haben bei Fortbildungsdiensten der Truppe Anspruch auf Gradkompetenzen.
 Art. 44
@@ -840,9 +836,9 @@ Truppenbesuche und Inspektionen
 Truppenkommandanten und ihre Begleiter beziehen bei Truppenbesuchen
 oder Inspektionen die Gradkompetenzen. Den gleichen Anspruch haben die Offiziere der Stäbe der Grossen Verbände, die auf Befehl ihrer Kommandanten die Kurse unterstellter Truppen besuchen.
 
-25
 26
 27
+28
 
 Fassung gemäss Anhang Ziff. 2 der Rechtsstellungsverordnung vom 2. Dez. 1996
 (AS 1997 171).
@@ -858,7 +854,7 @@ Nur die Art. 6 Abs. 3, 14a und 36 Abs. 2 des Beamtengesetzes bleiben in Kraft
 
 Organisation und Verwaltung
 
-2 Die Reise erfolgt mit Marschbefehl.28
+2 Die Reise erfolgt mit Marschbefehl.29
 3 Die Richtigkeit der Belege ist vom vorgesetzten Kommandanten zu bescheinigen.
 
 Art. 46
@@ -882,16 +878,10 @@ c.
 
 Logisentschädigung;
 
-d.29 Reise mit Marschbefehl.
+d.30 Reise mit Marschbefehl.
 2 Der vorgesetzte Kommandant oder der vom Übungsleiter bezeichnete Schiedsrichterchef muss die Richtigkeit der Belege bescheinigen.
 
-Art. 47
-
-Erlass der Marschbefehle
-
-Die Einheitskommandanten sind ermächtigt, für die Ausfertigung der Marschbefehle
-und die Behandlung der Mutationen einen Angehörigen der Armee heranzuziehen.
-Dieser hat Anrecht auf Sold für höchstens zwei Tage. Für die Kommandanten besteht kein Soldanspruch.
+Art. 4731
 Art. 48
 
 Kadervorkurse
@@ -900,15 +890,22 @@ Kadervorkurse
 
 zusammen einen Dienst. Für die Zwischentage sind die Teilnehmer und das Dienstpersonal soldberechtigt.
 2 Der Kadervorkurs zum Taktisch-Technischen Kurs und der unmittelbar nachfolgende Taktisch-Technische Kurs sind getrennte Dienste. Für jeden Kurs ist ein eigener Marschbefehl auszustellen. Für die Zwischentage sind die Teilnehmer nicht
-soldberechtigt.30
+soldberechtigt.32
 3 Das für die Sicherheit der Einrichtungen, des Materials und der Munition zwischen
 dem Kadervorkurs und dem unmittelbar nachfolgenden Taktisch-Technischen Kurs
-benötigte Dienstpersonal ist für die Zwischentage sold- und erwerbsersatzberechtigt.31
+benötigte Dienstpersonal ist für die Zwischentage sold- und erwerbsersatzberechtigt.33
 
-28
+Art. 49
+
+Beförderung
+
+Beförderte beziehen den Sold des neuen Grades ab dem Tage, an welchem die Beförderung in Kraft tritt (Brevetdatum).
+
 29
 30
 31
+32
+33
 
 14
 
@@ -916,6 +913,7 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2976).
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2976).
+Aufgehoben durch Ziff. I der V vom 20. Nov. 2002 (AS 2002 4201).
 Fassung gemäss Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 2752).
 Eingefügt durch Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
@@ -923,14 +921,9 @@ Eingefügt durch Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
 
 Verwaltung der Armee - V
 
-Art. 49
+Art. 50
 
 510.301
-
-Beförderung
-
-Beförderte beziehen den Sold des neuen Grades ab dem Tage, an welchem die Beförderung in Kraft tritt (Brevetdatum).
-Art. 50
 
 Unerlaubte Abwesenheit
 
@@ -984,17 +977,17 @@ Evakuation
 
 in häusliche Behandlung scheidet der Angehörige der Armee aus dem Bestand der
 Truppe aus: Vom folgenden Tage an kommen die Leistungen der Militärversicherung zur Anwendung.
+2 Der Transport in ein Spital erfolgt zu Lasten der Truppe, derjenige aus dem Spital
+
+zu Lasten der Militärversicherung.
 
 15
 
 510.301
 
-Organisation und Verwaltung
-
-2 Der Transport in ein Spital erfolgt zu Lasten der Truppe, derjenige aus dem Spital
-zu Lasten der Militärversicherung.
-
 Art. 55
+
+Organisation und Verwaltung
 
 Verhaftung
 
@@ -1048,6 +1041,9 @@ Lehrkräfte
 
 Lehrkräfte beigezogen werden, die nicht im Gradsold Militärdienst leisten, so erfolgt
 deren Anstellung in einem zivilen Dienstverhältnis.
+2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+
+setzt die Anstellungsbedingungen fest.
 
 16
 
@@ -1055,12 +1051,9 @@ Verwaltung der Armee - V
 
 510.301
 
-2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-setzt die Anstellungsbedingungen fest.
 3 In bezug auf die Militärversicherung können diese Lehrkräfte ausserordentlichen
 
-Instruktoren nach der Verordnung vom 21. November 199032 über das Instruktionskorps gleichgestellt werden. Entsprechende Gesuche sind rechtzeitig an das Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz
+Instruktoren nach der Verordnung vom 21. November 199034 über das Instruktionskorps gleichgestellt werden. Entsprechende Gesuche sind rechtzeitig an das Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz
 und Sport zu richten.
 
 6. Kapitel: Soldauszahlung
@@ -1096,9 +1089,10 @@ nicht beansprucht wird, ist auf den nächsten Dienst zu übertragen. Nachdienstl
 Rechnungen gehen zu Lasten dieses Betrages. Bei den Schulen und Kursen gemäss
 Schultableau verfällt der nicht beanspruchte Verpflegungskredit zugunsten des Bundes.
 2 Wird der Verpflegungskredit überschritten, so ist der Fehlbetrag in der Dienstkasse
-als Einnahme zu verbuchen. Eine Übertragung auf den nächsten Dienst ist nicht ge-
+als Einnahme zu verbuchen. Eine Übertragung auf den nächsten Dienst ist nicht gestattet. Die Kommandanten der Truppenkörper können in begründeten Fällen einen
+Ausgleich innerhalb ihres Verbandes anordnen.
 
-32
+34
 
 [AS 1990 1943, 1992 388 Art. 14 Abs. 2 Bst. b, 1995 113, 1996 161, 1997 13,
 1999 2903, Art. 121 Ziff. 2, 2000 2429 Ziff. II 2, 2001 190 I Art. 121 Ziff. 2.
@@ -1110,11 +1104,9 @@ AS 2001 2197 Anhang Ziff. I 29]
 
 Organisation und Verwaltung
 
-stattet. Die Kommandanten der Truppenkörper können in begründeten Fällen einen
-Ausgleich innerhalb ihres Verbandes anordnen.
 3 In besonderen Fällen entscheidet das Bundesamt für Betriebe des Heeres, ob Über-
 
-schreitungen des Verpflegungskredites zu Lasten des Bundes übernommen werden.33
+schreitungen des Verpflegungskredites zu Lasten des Bundes übernommen werden.35
 Art. 65
 
 Notverpflegung und Tagesportion
@@ -1122,7 +1114,7 @@ Notverpflegung und Tagesportion
 1 Das Bundesamt für Betriebe des Heeres legt in Zusammenarbeit mit der Unter-
 
 gruppe Logistik die Zusammensetzung der Notverpflegung (Notportion, Werk- und
-Anlagenproviant usw.) fest.34
+Anlagenproviant usw.) fest.36
 2 Für den Aktivdienst legt das Bundesamt für Betriebe des Heeres im Einvernehmen
 mit den Organen der wirtschaftlichen Landesversorgung die Tagesportion fest.
 
@@ -1134,7 +1126,7 @@ Zwecks Umsatz der Armeevorräte kann das Bundesamt für Betriebe des Heeres den
 Verbrauch bestimmter Verpflegungsmittel und Mengen anordnen.
 
 2. Abschnitt: Truppenhaushalt
-Art. 6735
+Art. 6737
 
 Anforderung
 
@@ -1159,9 +1151,9 @@ Verpflegung der Truppe sichergestellt ist, und dass die Truppe im Rahmen der Ver
 
 wendet werden.
 
-33
-34
 35
+36
+37
 
 18
 
@@ -1261,9 +1253,9 @@ Art. 74
 ausnahmsweise die Pensionsverpflegung angeordnet werden.
 2 Die Pensionsverpflegung soll der Truppenverpflegung angepasst sein. Sie beinhal-
 
-tet sowohl die Mahlzeiten als auch alkoholfreie Getränke.36
+tet sowohl die Mahlzeiten als auch alkoholfreie Getränke.38
 3 Das Bundesamt für Betriebe des Heeres setzt die Pensionsverpflegungsentschädigung fest. Sie beträgt höchstens 50 Franken pro Person und Tag. Nur die wirklich
-abgegebenen Mahlzeiten sind zu vergüten.37
+abgegebenen Mahlzeiten sind zu vergüten.39
 4 Die Berechtigung zum Bezug der Pensionsverpflegung beginnt am Einrückungstag
 
 mit der ersten gemeinsam am Truppenstandort eingenommenen Mahlzeit und entfällt mit der letzten gemeinsam am Truppenstandort eingenommenen Mahlzeit. Diese Regelung gilt sinngemäss für den Urlaubsantritt und für die Rückkehr aus dem
@@ -1271,8 +1263,8 @@ Urlaub.
 5 Bei einzelnen Dienstleistungen kann die Pensionsverpflegungsentschädigung für
 den Einrückungs- und Entlassungstag wie folgt verrechnet werden:
 
-36
-37
+38
+39
 
 20
 
@@ -1332,7 +1324,7 @@ Zwischenverpflegung für Militärpiloten und Bordoperateure
 An Tagen mit Flugdienst erhalten die Militärpiloten und Bordoperateure eine zusätzliche Entschädigung für eine Zwischenverpflegung.
 
 3. Abschnitt: Bewilligungspflichtige Pensionsverpflegung
-Art. 7938
+Art. 7940
 
 Verpflegung der Offiziere und höherer Unteroffiziere
 auf den Waffenplätzen
@@ -1346,7 +1338,7 @@ Grosse Verbände und Bundesämter
 Sofern die Naturalverpflegung nicht möglich ist, wird die Bewilligung für die Ausrichtung der Pensionsverpflegungsentschädigung an Stäbe durch die zuständigen
 Kommandanten der Grossen Verbände, die Direktoren der Bundesämter oder die
 
-38
+40
 
 Fassung gemäss Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 2752).
@@ -1406,9 +1398,9 @@ Grundsatz
 1 Die Truppe beschafft die Verpflegungsmittel im Ausbildungs- und im Assistenz-
 
 dienst aufgrund von Lieferungsverträgen oder durch freien Einkauf nach den Vorschriften des Bundesamtes für Betriebe des Heeres für die Beschaffung von Verpflegungsmitteln durch Selbstsorge.
-2 Im Aktivdienst erfolgt die Selbstsorge nach den Weisungen des Armeekommandos.39
+2 Im Aktivdienst erfolgt die Selbstsorge nach den Weisungen des Armeekommandos.41
 
-39
+41
 
 22
 
@@ -1540,7 +1532,7 @@ andere als von der Gemeinde zugewiesene Zimmer oder Unterkünfte, haben sie die
 Mehrkosten zu tragen.
 4 In besonderen Fällen kann das Bundesamt für Betriebe des Heeres die Zimmerent-
 
-schädigung bis auf höchstens 100 Franken pro Person und Nacht erhöhen.40
+schädigung bis auf höchstens 100 Franken pro Person und Nacht erhöhen.42
 Art. 96
 
 Kantonnementsentschädigungen
@@ -1558,7 +1550,7 @@ Kantonnemente kann das Bundesamt für Betriebe des Heeres eine zusätzliche Ents
 
 bestehen, wird vom Bundesamt für Betriebe des Heeres herausgegeben.
 
-40
+42
 
 Eingefügt durch Ziff. I der V vom 24. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2706).
@@ -1602,7 +1594,7 @@ d.
 
 in besonderen vom Bundesamt für Betriebe des Heeres bewilligten Fällen.
 
-Art. 10041
+Art. 10043
 
 Ansätze
 
@@ -1610,7 +1602,7 @@ Ansätze
 
 doch höchstens 46 Franken pro Person und Nacht. In besonderen Fällen kann das
 Bundesamt für Betriebe des Heeres die Logisentschädigung bis auf höchstens
-100 Franken pro Person und Nacht erhöhen.42
+100 Franken pro Person und Nacht erhöhen.44
 2 Wird das Zimmer nicht mehr als vier Nächte benutzt, so erhöht sich die Logisent-
 
 schädigung um 25 Prozent.
@@ -1618,8 +1610,8 @@ schädigung um 25 Prozent.
 
 die Betreuung der Zimmer sowie die Mehrwertsteuer zum Normalansatz inbegriffen.
 
-41
-42
+43
+44
 
 26
 
@@ -1648,13 +1640,13 @@ Abgelegene touristische Berghütten
 
 Für die Unterkunft in abgelegenen Berghütten touristischer Vereinigungen bezahlt
 die Truppe maximal die für Vereinsmitglieder geltende Übernachtungstaxe.
-Art. 103
+Art. 10345
 
 Kirchen und Kultlokale
 
-Für die Benützung von Kirchen und anderen Kultlokalen zur Durchführung von geschlossenen Militärgottesdiensten wird keine Entschädigung ausgerichtet. Hingegen
-sind die Kirchgemeinden berechtigt, für ausserordentliche Aufwendungen wie Beleuchtung, Heizung oder Reinigung der Truppe zu Lasten der Dienstkasse Rechnung
-zu stellen.
+Für die Benützung von Kirchen und anderen Kultlokalen zur Durchführung von
+geschlossenen Militärgottesdiensten wird eine Entschädigung nach den ortsüblichen
+Ansätzen der lokalen Kirchgemeinde ausgerichtet.
 Art. 104
 
 Eigene Zimmer
@@ -1679,6 +1671,11 @@ Für Schiessanlagen, welche die Gemeinden der Truppe zur Verfügung stellen müs
 Verteidigung, Bevölkerungsschutz und Sport legt die Höhe dieser Entschädigung
 fest.
 
+45
+
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4201).
+
 27
 
 510.301
@@ -1702,7 +1699,7 @@ b.
 
 Soldaten aus der Truppe.
 
-Art. 10843
+Art. 10846
 
 Betriebspersonal
 
@@ -1710,7 +1707,7 @@ Das Bundesamt für Betriebe des Heeres kann während des Kasernenaufenthaltes
 von Rekrutenschulen und Ausbildungskursen nach Schultableau (ohne Kurse, die
 als Wiederholungskurse zählen) für die Betreuung der persönlichen Ausrüstung und
 der Unterkunft der Offiziere, höheren Unteroffiziere, Unteroffiziere, Offiziersaspiranten, Militärpiloten und -anwärter auf Antrag des Kommandanten Betriebspersonal ein-setzen.
-Art. 10944
+Art. 10947
 
 Zusätzliches Personal
 
@@ -1730,8 +1727,8 @@ Ausführungsbestimmungen
 
 Das Bundesamt für Betriebe des Heeres legt im Einvernehmen mit den Transportunternehmungen des öffentlichen Verkehrs die Ausführungsbestimmungen für die Reisen und Transporte der Truppe und Militärbehörden fest.
 
-43
-44
+46
+47
 
 28
 
@@ -1762,28 +1759,17 @@ Art. 112
 
 Fahrroute, Anrecht
 
-1 ...45
+1 ...48
 2 Bei Reisen zu Lasten des Bundes haben Offiziere, Offiziersaspiranten, höhere
 Unteroffiziere, Feldweibel- und Fourieranwärter Anrecht auf die Benützung der
-1. Klasse; alle übrigen Angehörigen der Armee auf die Benützung der 2. Klasse.46
+1. Klasse; alle übrigen Angehörigen der Armee auf die Benützung der 2. Klasse.49
 
-Art. 113
-
-Reisen von eidgenössischen Beamten
-
-Eidgenössische Beamte, die ein vom Bund bezahltes Generalabonnement besitzen,
-haben für militärische Reisen keinen Anspruch auf Transportvergütung. Für die
-Transporte des Militärgepäcks, der Fahrräder und der Pferde gelten für sie die gleichen Bestimmungen wie für die übrigen Angehörigen der Armee.
+Art. 11350
 Art. 114
 
 Rückerstattung von Billettkosten
 
-Die Billettkosten für Fahrten, welche zu Lasten der Militärverwaltung gehen, können durch den Rechnungsführer vergütet werden:47
-
-45
-46
-47
-
+Die Billettkosten für Fahrten, welche zu Lasten der Militärverwaltung gehen, können durch den Rechnungsführer vergütet werden:51
 a.
 
 wenn Angehörige der Armee mangels gültigen Ausweises den Beförderungspreis bezahlen müssen; der Angehörige der Armee hat den Nachweis
@@ -1793,8 +1779,24 @@ b.
 
 in begründeten, vom Bundesamt für Betriebe des Heeres bewilligten Ausnahmefällen.
 
+Art. 11552
+
+Billette für den Urlaub
+
+1 Angehörige der Armee haben bei Reisen während der Dienstdauer Anspruch auf
+
+unentgeltliche Beförderung mit Transportunternehmungen des öffentlichen Verkehrs.
+48
+49
+50
+51
+52
+
 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2976).
 Fassung gemäss Ziff. I der V vom 7. Dez. 1998 (AS 1999 878).
+Aufgehoben durch Ziff. I der V vom 20. Nov. 2002 (AS 2002 4201).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2976).
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2976).
 
@@ -1802,15 +1804,8 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 
 510.301
 
-Art. 11548
-
 Organisation und Verwaltung
 
-Billette für den Urlaub
-
-1 Angehörige der Armee haben bei Reisen während der Dienstdauer Anspruch auf
-
-unentgeltliche Beförderung mit Transportunternehmungen des öffentlichen Verkehrs.
 2 Befindet sich der Wohnort eines Angehörigen der Armee oder seiner Eltern im
 Ausland, so hat der Angehörige der Armee während der Dienstdauer Anrecht auf
 unentgeltliche Beförderung auf Schweizer Territorium mit Transportunternehmungen des öffentlichen Verkehrs.
@@ -1848,28 +1843,26 @@ müssen sie auch nach der Entlassung die Reisekosten selber übernehmen.
 
 Armee mit Auslandurlaub zu diesen Ausbildungsdiensten als unbedingt erforderlich
 erachtet und der Angehörige der Armee bereit ist, den Dienst freiwillig zu leisten,
-kann das Bundesamt für Betriebe des Heeres auf begründetes vordienstliches Gesuch die Rückerstattung der Billettkosten der Auslandstrecke für das Einrücken und
-die Entlassung bis zu einem vom Eidgenössischen Departement für Verteidigung,
-Bevölkerungsschutz und Sport festgelegten Betrag bewilligen.
-
-48
-
-30
-
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2976).
-
-Verwaltung der Armee - V
-
+kann das Bundesamt für Betriebe des Heeres auf begründetes vordienstliches
+Gesuch die Rückerstattung der Billettkosten der Auslandstrecke für das Einrücken
+und die Entlassung bewilligen.53
 Art. 118
-
-510.301
 
 Einrücken zum Aktivdienst
 
 An die zum Aktivdienst aufgebotenen Auslandschweizer sind, zu Lasten der Dienstkasse, die Reisekosten (2. Klasse) von ihrem Wohnort bis zur Schweizergrenze
 (bzw. zu einem schweizerischen Flughafen) zu vergüten. Bei der Entlassung haben
 sie den gleichen Anspruch für die Rückreise.
+53
+
+30
+
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4201).
+
+Verwaltung der Armee - V
+
+510.301
 
 2. Kapitel: Transporte durch Seilbahnen und Skilifte
 Art. 119
@@ -1881,19 +1874,15 @@ werden kann.
 
 a.
 
-die Armeekorpskommandanten, der Kommandant der Luftwaffe, die Direktoren der Bundesämter sowie die Unterstabschefs des Generalstabes, des
-Heeres und der Luftwaffe;
+die Bataillonskommandanten bis 50 Personen;
 
 b.
 
-die Divisions- und Brigadekommandanten bis zu einem Höchstbetrag der
-Transportkosten von 2000 Franken.
+die Kommandanten der Grossen Verbände ab 51 Personen.54
 
-3 Die Rechnungen sind dem Bundesamt für Betriebe des Heeres zur Bezahlung zu-
+3 Die Rechnungen sind dem Bundesamt für Betriebe des Heeres zur Bezahlung zuzustellen. Die Bewilligung ist der Rechnung beizulegen.55
 
-zustellen. Die Bewilligung ist der Rechnung beizulegen.49
-
-3. Kapitel:50 ...
+3. Kapitel:56 ...
 Art. 120
 
 6. Titel: Sanitätsdienst
@@ -1904,10 +1893,6 @@ Mangel an Truppenärzten und -zahnärzten
 
 Stehen keine Truppenärzte und -zahnärzte im Dienst, reicht ihre Zahl nicht aus oder
 können sie nicht rechtzeitig erreicht werden, so erfolgt die Behandlung:
-
-49
-50
-
 a.
 
 auf den ständigen Waffenplätzen in der Regel durch die vom Oberfeldarzt
@@ -1917,6 +1902,23 @@ b.
 
 in allen übrigen Fällen durch Zivilärzte und zahnärzte.
 
+Art. 122
+
+Epidemien
+
+1 Bei Epidemien oder in anderen besonderen Fällen kann der Oberfeldarzt auf An-
+
+trag der Kommandanten die vorübergehende Anstellung von gelerntem Zivilkrankenpflegepersonal bewilligen.
+2 Das mit Bewilligung des Oberfeldarztes angestellte zivile Krankenpflegepersonal
+
+wird nach Anordnungen der Untergruppe Sanität entschädigt.
+
+54
+55
+56
+
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4201).
 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 3532).
 Aufgehoben durch Ziff. I der V vom 24. Nov. 1999 (AS 1999 3532).
@@ -1925,24 +1927,15 @@ Aufgehoben durch Ziff. I der V vom 24. Nov. 1999 (AS 1999 3532).
 
 510.301
 
-Art. 122
+Art. 12357
 
 Organisation und Verwaltung
 
-Epidemien
-
-1 Bei Epidemien oder in anderen besonderen Fällen kann der Oberfeldarzt auf An-
-
-trag der Kommandanten die vorübergehende Anstellung von gelerntem Zivilkrankenpflegepersonal bewilligen.
-2 Das mit Bewilligung des Oberfeldarztes angestellte zivile Krankenpflegepersonal
-wird nach Anordnungen der Untergruppe Sanität entschädigt.
-
-Art. 123
-
 Leistungen an die Zivilbevölkerung
 
-Für ärztliche Leistungen von Truppenärzten, die sich der Zivilbevölkerung zur Verfügung stellen, weil kein Zivilarzt erreichbar ist, hat die Truppe nach dem
-UV/MV/IV-Tarif Rechnung zu stellen und den Betrag in der Dienstkasse zu verbuchen.
+Truppenärzte dürfen grundsätzlich nur im Notfall, wenn kein Zivilarzt erreichbar ist,
+für Hilfeleistungen an die Zivilbevölkerung beigezogen werden. Diese Notfallhilfe
+ist kostenlos.
 Art. 124
 
 Kommandierung von Sanitätsoffizieren
@@ -1974,14 +1967,20 @@ Armeeapotheke eine Entschädigung ausgerichtet werden.
 Art. 127
 Werden Angehörige der Sanitätstruppen zu Dienstleistungen in zivilen Spitälern
 eingesetzt, so ist eine vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport festgesetzte Inkonvenienzentschädigung pro Person und Einsatztag an die Spitalverwaltung auszurichten.
+
+57
+
 32
+
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4201).
 
 Verwaltung der Armee - V
 
 510.301
 
 4. Kapitel: Armeelager für Behinderte
-Art. 12851
+Art. 12858
 In Armeelagern für Behinderte führt der Armeesanitätsdienst neben der Truppenbuchhaltung eine Gästebuchhaltung. Aus dem Kostenbeitrag der Gäste ist der
 Dienstkasse für Unterkunft und Verpflegung ein vom Eidgenössischen Departement
 für Verteidigung, Bevölkerungsschutz und Sport festgelegter Beitrag zu vergüten.
@@ -2026,7 +2025,8 @@ Beanspruchung
 1 Nicht gefasste Futterrationen verfallen am Schluss des Dienstes zugunsten des
 
 Bundes.
-51
+
+58
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2706).
@@ -2074,28 +2074,29 @@ Art. 137
 Tierärztliche Behandlung
 
 Die Kosten für tierärztliche Behandlung der im Dienst stehenden Militärhunde gehen zu Lasten des Bundes.
+
+34
+
+Verwaltung der Armee - V
+
 Art. 138
+
+510.301
 
 Ausserdienstliche Tätigkeit
 
 Für die ausserdienstliche Tätigkeit der Militärhundeführer wird diesen durch die
 Untergruppe Logistik im Generalstab eine vom Eidgenössischen Departement für
-34
-
-Verwaltung der Armee - V
-
-510.301
-
 Verteidigung, Bevölkerungsschutz und Sport festgesetzte jährliche Entschädigung
 ausgerichtet.
-Art. 138a52
+Art. 138a59
 
 Medikamente
 
 Medikamente für Armeetiere sind in der Regel beim Bundesamt für Logistiktruppen,
 Armeeveterinärdienst, zu bestellen; kleine Bezüge dürfen im freien Handel erfolgen.
 
-8. Titel:53 Disposition und Einsatz ziviler Fahrzeuge
+8. Titel:60 Disposition und Einsatz ziviler Fahrzeuge
 1. Kapitel: Allgemeines
 Art. 139
 
@@ -2134,16 +2135,8 @@ Als Fahrzeuge gelten alle Motorfahrzeuge, Ausnahmefahrzeuge und motorlosen
 Fahrzeuge. Als Ausnahmefahrzeuge gelten insbesondere Kranwagen, Baumaschinen
 und Baugeräte.
 
-2. Kapitel: Einmieten ziviler Fahrzeuge
-Art. 141
-
-Vorgehen
-
-1 Die Untergruppe Logistik schliesst mit dem zivilen Halter einen privatrechtlichen
-
-Mietvertrag über das einzumietende Fahrzeug ab.
-52
-53
+59
+60
 
 Eingefügt durch Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 2752).
@@ -2156,6 +2149,14 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 
 Organisation und Verwaltung
 
+2. Kapitel: Einmieten ziviler Fahrzeuge
+Art. 141
+
+Vorgehen
+
+1 Die Untergruppe Logistik schliesst mit dem zivilen Halter einen privatrechtlichen
+
+Mietvertrag über das einzumietende Fahrzeug ab.
 2 Die Fahrzeuge werden von Angehörigen der Armee bedient.
 3 Die eingemieteten Fahrzeuge verkehren mit ihren kantonalen Kontrollschildern.
 Ausnahmefahrzeuge, welche nicht auf öffentlichen Strassen verkehren, müssen nicht
@@ -2194,20 +2195,20 @@ werden.
 4 Dem Halter sind vor der Verwendung die Bedingungen nach den Artikeln 145–
 
 148 bekanntzugeben.
+
+36
+
+Verwaltung der Armee - V
+
 Art. 145
+
+510.301
 
 Bewilligung
 
 1 Die Bewilligung für die dienstliche Verwendung ziviler Personenwagen wird für
 
 höchstens acht Tage erteilt, wenn nicht der gleiche Zweck mit öffentlichen Verkehrsmitteln innert nützlicher Frist erreicht werden kann oder wenn keine geeigneten Militärfahrzeuge zur Verfügung stehen.
-
-36
-
-Verwaltung der Armee - V
-
-510.301
-
 2 Zuständig für die Erteilung der Bewilligung sind:
 
 a.
@@ -2231,7 +2232,7 @@ Entschädigung
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 legt die Kilometerentschädigung für die dienstliche Verwendung ziviler Personenwagen fest. Diese Entschädigung deckt die durch die dienstliche Verwendung entstehenden Betriebs- und Unterhaltskosten, inklusive Steuern und Versicherung.
-Art. 14754
+Art. 14761
 
 Haftung
 
@@ -2251,16 +2252,7 @@ Verwendung ohne Bewilligung
 Die Verwendung ziviler Fahrzeuge ohne Bewilligung gibt keinen Anspruch auf
 Vergütung. Für Schäden besteht keine Haftung des Bundes.
 
-5. Kapitel: Nicht planbare Transport- oder Arbeitsaufträge
-Art. 149
-
-Spontanautonomie
-
-1 Die Spontanautonomie gewährt der Truppe eine erhöhte Handlungsfreiheit, um
-
-einen nicht vorhersehbaren Einsatz innerhalb von 12 Stunden ausführen zu können.
-In diesem Zusammenhang eingesetzte Fahrzeuge werden immer vom zivilen Bedienungspersonal des Halters bedient.
-54
+61
 
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2976).
@@ -2271,6 +2263,15 @@ Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 
 Organisation und Verwaltung
 
+5. Kapitel: Nicht planbare Transport- oder Arbeitsaufträge
+Art. 149
+
+Spontanautonomie
+
+1 Die Spontanautonomie gewährt der Truppe eine erhöhte Handlungsfreiheit, um
+
+einen nicht vorhersehbaren Einsatz innerhalb von 12 Stunden ausführen zu können.
+In diesem Zusammenhang eingesetzte Fahrzeuge werden immer vom zivilen Bedienungspersonal des Halters bedient.
 2 Der Schul-/Kurskommandant, der Kommandant eines Bataillons oder einer Abteilung erteilt direkt einen Transport-/Arbeitsauftrag an das zivile Gewerbe, wenn die
 Voraussetzungen nach Artikel 139 erfüllt sind.
 3 In der Regel dürfen pro Buchhaltungsperiode Aufträge bis zu einem Betrag von
@@ -2310,15 +2311,17 @@ Selbstsorge
 und Assistenzdienst kann die Beschaffung der Betriebsstoffe
 durch Selbstsorge nur in Ausnahmefällen durch das Bundesamt für Betriebe des
 Heeres bewilligt werden.
-2 Nach einer Mobilmachung kann das Armeekommando im Einvernehmen mit den
-Organen der wirtschaftlichen Landesversorgung für bestimmte Truppen Selbstsorge
-anordnen.
 
 38
 
 Verwaltung der Armee - V
 
 510.301
+
+2 Nach einer Mobilmachung kann das Armeekommando im Einvernehmen mit den
+
+Organen der wirtschaftlichen Landesversorgung für bestimmte Truppen Selbstsorge
+anordnen.
 
 10. Titel: Post-, Telefon- und Telegrafendienst
 1. Kapitel: Postdienst bei der Truppe
@@ -2338,11 +2341,11 @@ Zivile Anschlüsse
 
 1 Im Ausbildungs- und Assistenzdienst sind die über das Telefonnetz der Anbiete-
 
-rinnen von Fernmeldediensten geführten militärdienstlichen Telefongespräche taxpflichtig.55
+rinnen von Fernmeldediensten geführten militärdienstlichen Telefongespräche taxpflichtig.62
 2 Im Aktivdienst geniessen die militärischen Kommandostellen für die dienstlichen
 
 Telefongespräche Taxfreiheit.
-Art. 15856
+Art. 15863
 Art. 159
 
 Militarisierung ziviler Anschlüsse
@@ -2351,11 +2354,11 @@ Militarisierung ziviler Anschlüsse
 
 ständnis übernehmen (militarisieren), wenn sie sich länger als 24 Stunden am gleichen Ort aufhält und die gelegentliche Benützung des zivilen Anschlusses nicht ausreicht.
 2 Die zuständige Stelle der Anbieterinnen von Fernmeldediensten hält vor der Militarisierung den Gebührenstand fest und teilt dem Abonnenten und der Truppe den
-Zeitpunkt der Ablesung und den Gebührenstand mit.57
+Zeitpunkt der Ablesung und den Gebührenstand mit.64
 
-55
-56
-57
+62
+63
+64
 
 Fassung gemäss Ziff. II 26 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
@@ -2367,7 +2370,7 @@ Fassung gemäss Ziff. II 26 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 
 510.301
 
-Art. 16058
+Art. 16065
 
 Organisation und Verwaltung
 
@@ -2390,7 +2393,7 @@ das absolut Notwendige zu beschränken. Für ausserordentlich hohe Telefonauslag
 der Stäbe und Einheiten kann das Bundesamt für Betriebe des Heeres besondere Begründungen verlangen und unnötige Gespräche der Truppe belasten.
 
 3. Kapitel: Telex und Datenleitungen
-Art. 16259
+Art. 16266
 
 Sprach- und Datennetze der Anbieterinnen von Fernmeldediensten
 
@@ -2413,8 +2416,8 @@ Datenübertragungseinrichtungen
 Die Kosten für Abonnementsgebühren, Amtsleitungen, Miet- und Wählleitungen
 mit Datenübertragungseinrichtungen mit Modem/Telefon sowie eventuelle Installationskosten gehen zu Lasten der Militärverwaltung.
 
-58
-59
+65
+66
 
 40
 
@@ -2428,12 +2431,12 @@ Verwaltung der Armee - V
 510.301
 
 11. Titel: Büromaterial
-Art. 16560
+Art. 16567
 
 Bezug
 
 Die im Kurstableau (Reglement 51.76/II) aufgeführten Truppen beziehen ihr allgemeines Büromaterial grundsätzlich beim zuständigen Zeughaus.
-Art. 16661
+Art. 16668
 
 Ankauf
 
@@ -2470,11 +2473,11 @@ c.
 das Bundesamt für Landestopographie betreffend Rechnungsstellung für
 nicht zurückgegebene leihweise abgegebene Karten;
 
-cbis.62 die Untergruppe Operationen im Generalstab betreffend Kosten der Pferdenachinspektion;
+cbis.69 die Untergruppe Operationen im Generalstab betreffend Kosten der Pferdenachinspektion;
 
-60
-61
-62
+67
+68
+69
 
 Fassung gemäss Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 2752).
@@ -2486,8 +2489,8 @@ Eingefügt durch Art. 45 der V vom 10. Juni 1996 über Mietpferde in Ausbildungs
 
 510.301
 
-63
-64
+70
+71
 
 42
 
@@ -2496,7 +2499,7 @@ Organisation und Verwaltung
 d.
 
 die Untergruppe Logistik im Generalstab betreffend:
-1.–7. ...63
+1.–7. ...70
 8. Ansprüche aus der Stellung von Motorfahrzeugen,
 9. Schadenersatz wegen Beschädigung von Militärfahrzeugen (Motorfahrzeuge und Fahrräder) durch Angehörige der Armee bei Verkehrsunfällen und bei ausserordentlichen Motorfahrzeugschäden sowie entsprechende Rückgriffsansprüche nach Artikel 138 MG,
 10. Rückforderung von Beiträgen für armeetaugliche Motorfahrzeuge,
@@ -2517,7 +2520,7 @@ verunfallter Angehöriger der Armee,
 g.
 
 die Untergruppe Ausbildungsführung in der Gruppe Heer betreffend:
-1.64 Streitigkeiten in Belangen des Schiesswesens ausser Dienst, der ausserdienstlichen Tätigkeit der Truppe und der Entschädigung der Dachverbände,
+1.71 Streitigkeiten in Belangen des Schiesswesens ausser Dienst, der ausserdienstlichen Tätigkeit der Truppe und der Entschädigung der Dachverbände,
 2. Forderung der Kantone oder privater Organisationen aus der Durchführung der vordienstlichen Ausbildung sowie aus der Beitragsleistung des
 Bundes an private Organisationen und Rückforderungen des Bundes;
 
@@ -2553,7 +2556,7 @@ Armee unter Vorbehalt des unter den Buchstaben d, f, i, k und l genannten Materi
 10. Schadenersatz wegen Beschädigung und mangelnden Unterhalts von
 Bauten und Einrichtungen sowie Materialverlusten auf kantonalen und
 eidgenössischen Waffen- und Schiessplätzen;
-hbis65das Bundesamt für Logistiktruppen betreffend:
+hbis72das Bundesamt für Logistiktruppen betreffend:
 1. Ansprüche aus der Behandlung kranker und verletzter Pferde und
 Diensthunde,
 2. Ansprüche aus der Miete von Pferden und Diensthunden,
@@ -2588,7 +2591,7 @@ und Logistikanlagen.
 
 verschiedene Ersatzansprüche, so entscheidet eine Stelle gesamthaft. Die beteiligten
 Stellen einigen sich über die Zuständigkeit.
-65
+72
 
 Eingefügt durch Art. 45 der V vom 10. Juni 1996 über Mietpferde in
 Ausbildungsdiensten (SR 514.43).
@@ -2636,29 +2639,27 @@ Art. 172
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. August 198666 über die Verwaltung der Armee wird aufgehoben.
+Die Verordnung vom 12. August 198673 über die Verwaltung der Armee wird aufgehoben.
+Art. 17374
 
-66
+73
+74
 
 44
 
 [AS 1986 1724, 1989 2387, 1990 3 Art. 5 1737, 1991 2396, 1992 2200, 1993 815,
 1994 2434]
+Aufgehoben durch Ziff. I der V vom 7. Dez. 1998 (AS 1999 878).
 
 Verwaltung der Armee - V
 
-510.301
-
-Art. 17367
 Art. 174
+
+510.301
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
-
-67
-
-Aufgehoben durch Ziff. I der V vom 7. Dez. 1998 (AS 1999 878).
 
 45
 
@@ -2666,7 +2667,7 @@ Aufgehoben durch Ziff. I der V vom 7. Dez. 1998 (AS 1999 878).
 
 Organisation und Verwaltung
 
-Anhang68
+Anhang75
 (Art. 96)
 
 Kantonnementsentschädigungen
@@ -2691,7 +2692,7 @@ und Tag
 1.3.
 1.3.1.
 
-68
+75
 
 46
 
@@ -2775,8 +2776,8 @@ Fr.
 
 ×
 
-Bereinigt gemäss Ziff. II der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 2752).
+Bereinigt gemäss Ziff. II der V vom 30. Sept. 1996 (AS 1996 2752) und vom 20. Nov.
+2002, in Kraft seit 1. Jan. 2003 (AS 2002 4201).
 
 510.301
 
@@ -2828,13 +2829,9 @@ Alle Entschädigungen nach den Ziffern 1.1., 1.2., 1.3. und 1.4. erhöhen sich b
 Einquartierungen bis zu drei Tagen um 25 Prozent.
 1.6.
 Freiluftbäder
-Bei Benützung von Freiluftbädern, für welche Eintrittsgebühren erhoben werden,
-sind folgende minimale Ermässigungen zu verlangen:
-a. Bäder ohne künstliche Erwärmung des Wassers 50 Prozent
-(Fluss- und Seebäder)
-b. Bäder mit künstlicher Erwärmung des Wassers
-25 Prozent
-(Freiluftbäder)
+1 Für die Benützung von Freiluft- und Hallenbädern, für welche Eintrittsgebühren erhoben werden, fallen die Kosten zu Lasten der Dienstkasse. Es können die ortsüblichen Eintrittsgebühren bis höchstens 7 Franken verrechnet werden.
+2 Die Entschädigung darf je Buchhaltungsperiode nur einmal ausbezahlt werden. Über
+Ausnahmen entscheidet das Bundesamt für Betriebe des Heeres.
 1.7.
 Heizung
 1.7.1. Wo Messgeräte vorhanden sind, werden die effektiven Energiekosten zu den ortsüblichen Marktpreisen zu Lasten der Dienstkasse bezahlt.
