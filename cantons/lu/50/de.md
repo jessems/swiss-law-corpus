@@ -1,0 +1,389 @@
+---
+jurisdiction: "LU"
+number: "50"
+title: "Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden"
+lang: "de"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/53437/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10054"
+format: "pdf"
+---
+
+Gesetz
+über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz)
+vom 17. November1 970 *
+
+Der Grosse Rat des Kantons Luzern,
+in Ausführung von § 16 der Staatsverfassung 1 ;
+nach Einsicht in die Botschaft des Regierungsrates vom 13. Juli 197 0 2 ,
+
+beschliesst:
+§1 3
+
+Geltungsbereich
+
+1
+
+Das Gesetz gilt für die Regierungsräte, die Oberrichter und die Verwaltungsrichter.
+
+2
+
+Vorbehalten bleibt der erweiterte Geltungsbereich nach den §§ 12 und 14.
+
+Auf die Ersatzrichter des Obergerichts sowie auf die Ersatzrichter und Fachrichter des Verwaltungsgerichts
+ist das Personalgesetz 5 anwendbar. 3b
+3
+
+§2 4
+
+Vollamt, Beschäftigungsgrad
+
+Die Regierungsräte stehen im vollamtlichen Staatsdienst. Der Beschäftigungsgrad der Oberrichter sowie der
+Verwaltungsrichter wird durch den Grossen Rat festgelegt.
+1
+
+Die Behördenmitglieder übernehmen keine anderen Aufgaben, die mit der Arbeitslast oder Stellung ihres
+Amtes nicht vereinbar sind.
+2
+
+§36
+
+1
+
+Unvereinbarkeit
+a. Andere Erwerbstätigkeit
+
+Die Behördenmitglieder dürfen keine andere Erwerbstätigkeit ausüben.
+
+Vorbehalten bleiben die Unvereinbarkeitsgründe nach den §§ 20 Absatz 2, 65 Absatz 1 und 75 der
+Staatsverfassung sowie § 2 bis des Gesetzes über die Gerichtsorganisation (GOG) 7 und § 5 des Gesetzes über
+die Organisation des Verwaltungsgerichts 8 .
+2
+
+§4
+
+b. Erwerbsunternehmungen
+
+Die Behördenmitglieder dürfen nicht der Verwaltung, Geschäftsleitung oder Kontrollstelle von
+privatrechtlichen Unternehmungen angehören, die einen Erwerb bezwecken.
+1
+
+Wenn es im öffentlichen Interesse liegt, kann der Regierungsrat Behördenmitglieder ermächtigen, Organen
+privatrechtlicher Unternehmungen anzugehören; er meldet diese Fälle der Aufsichts- und
+Kontrollkommission 8a des Grossen Rates. 9
+2
+
+§ 5 10
+
+c. Bundesversammlung
+
+Der Schweizerischen Bundesversammlung dürfen nicht mehr als zwei Regierungsräte, zwei Oberrichter
+und zwei Verwaltungsrichter angehören (§§ 65 Abs. 2 und 75 der Staatsverfassung).
+1
+
+Werden gleichzeitig mehr als zwei Regierungsräte, zwei Oberrichter oder zwei Verwaltungsrichter in die
+Bundesversammlung gewählt, entscheidet nötigenfalls das Los, wer die Wahl annehmen und gleichzeitig im
+Regierungsrat, im Obergericht oder im Verwaltungsgericht verbleiben kann.
+2
+
+§ 6 10a
+
+d. Behandlung von Unvereinbarkeitsfällen
+
+Der Grosse Rat ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Mitgliedern des
+Regierungsrates.
+1
+
+Das betroffene Gesamtgericht ist zuständig für die Behandlung von Unvereinbarkeitsfällen bei Oberrichtern
+und Verwaltungsrichtern. § 2 bis des Gesetzes über die Gerichtsorganisation und § 5 des Gesetzes über die
+Organisation des Verwaltungsgerichts sind anwendbar.
+2
+
+Die Vorschriften des Stimmrechtsgesetzes vom 25. Oktober 1988 10b über die Behandlung von
+Unvereinbarkeitsfällen sind sinngemäss anwendbar.
+3
+
+§7
+
+Amtseid, Amtsgelübde
+
+Die Behördenmitglieder leisten vor dem Grossen Rat spätestens an der ersten Session nach ihrem Amtsantritt
+den Amtseid oder das Amtsgelübde.
+§8
+
+Ausübung des Amtes
+
+Die Behördenmitglieder erfüllen die Pflichten ihres Amtes nach den geltenden Vorschriften; sie
+übernehmen die amtlichen Aufgaben, die ihre Behörde ihnen überträgt.
+1
+
+Die Behördenmitglieder haben an den Sitzungen ihrer Behörde teilzunehmen. Die Behörde oder in
+dringenden Fällen der Vorsitzende kann aus wichtigen Gründen für einzelne Sitzungen Urlaub erteilen.
+2
+
+3
+
+Anstände wegen der Amtspflichten erledigt die Behörde, der das Mitglied angehört.
+
+§9
+
+Amtsgeheimnis
+
+Die Behördenmitglieder sind in amtlichen Angelegenheiten, die nach ihrer Natur oder gemäss besonderer
+Vorschrift geheim sind, zur Verschwiegenheit verpflichtet. Unter das Amtsgeheimnis fallen auch die
+Äusserungen und die Stimmabgabe der einzelnen Mitglieder in den geheimen Verhandlungen ihrer Behörde.
+1
+
+2
+
+Das Amtsgeheimnis ist auch nach dem Ausscheiden aus dem Amt zu wahren.
+
+Über Gegenstände seines Amtsgeheimnisses darf ein Behördenmitglied in Strafuntersuchungen,
+gerichtlichen Verfahren und Verwaltungsverfahren nur mit Zustimmung seiner Behörde als Zeuge, Partei
+oder Auskunftsperson aussagen oder Akten herausgeben.
+3
+
+§ 10 11
+§ 11 12
+§ 12 13
+
+Rechtsschutz
+
+Wird gegen ein Mitglied des Regierungsrates, des Obergerichts oder des Verwaltungsgerichts oder einen
+Ersatzrichter dieser Gerichte im Zusammenhang mit seiner Amtstätigkeit ein gerichtliches Verfahren
+eingeleitet oder sieht sich ein Behördenmitglied oder ein Ersatzrichter aus dem gleichen Grund veranlasst,
+gegen jemanden gerichtlich vorzugehen, kann ihm Rechtsschutz gewährt werden. 13a
+1
+
+Über die Gewährung und den Umfang des Rechtsschutzes entscheidet die Behörde, der das
+Behördenmitglied oder der Ersatzrichter angehört.
+2
+
+3
+
+Die Leistungen des Staates können je nach den Verhältnissen zurückgefordert werden.
+
+Die Verwaltungsgerichtsbeschwerde gegen Regierungsratsentscheide aufgrund dieser Bestimmungen ist
+ausgeschlossen.
+4
+
+§ 13
+1
+
+Besoldung, Nebenansprüche
+
+Der Grosse Rat ordnet die Besoldung und die Nebenansprüche der Behördenmitglieder durch Dekre t 14 .
+
+Die Berechnung und Anerkennung der Ansprüche obliegt dem Regierungsrat. Im Streitfall werden sie nach
+dem Verwaltungsrechtspflegegesetz im Klageverfahren beurteilt. 15
+2
+
+§ 14
+
+Pensionsordnung
+
+Der Staat schützt die Behördenmitglieder und ihre Hinterbliebenen gegen die wirtschaftlichen Folgen des
+Todes, des Alters, der Arbeitsunfähigkeit und des vorzeitigen Ausscheidens aus ihrem Amt infolge
+Nichtwiederwahl oder Nichtnominierung durch eine besondere Pensionsordnung. Diese gilt auch für den
+Staatsschreiber 16 .
+1
+
+Absatz 2 16a
+
+Die Behördenmitglieder leisten dem Staat Beiträge. Ihre Ansprüche aus der Pensionsordnung gelten als
+wohlerworbene Rechte.
+3
+
+4
+
+Für alle Ansprüche aus der Pensionsordnung gilt sinngemäss § 13 Absatz 2. 17
+
+5
+
+Alles Weitere ordnet der Grosse Rat durch Dekret 18 . 17
+
+§ 15
+1
+
+Aufhebung und Änderung von Erlassen
+
+Durch dieses Gesetz werden aufgehoben:
+
+a.
+
+§ 60 Absatz 2 und § 61 des Organisationsgesetzes vom 8. März 189 9 19 ,
+
+b. Gesetz betreffend die Unvereinbarkeit vom 15. Februar 1911 20 ,
+c. Dekret über die Inkompatibilität und Ausstand bei anonymen oder Aktiengesellschaften vom 10.
+September 1857 21 .
+
+§ 1 des Beamtengesetzes vom 28. Juni 1948 22 soll lauten: «Der erste Teil dieses Gesetzes gilt für alle im
+öffentlich-rechtlichen Dienst des Staates stehenden Personen mit Ausnahme der Mitglieder des Grossen
+Rates, des Regierungsrates und des Obergerichts, des Präsidenten der Steuerrekurskommission sowie der
+Lehrerschaft.»
+2
+
+§ 16
+
+Inkrafttreten
+
+Das Gesetz tritt unter Vorbehalt einer Volksabstimmung am 1. Januar 1971 in Kraft. Es ist zu
+veröffentlichen 23 .
+
+Luzern, 17. November 1970
+
+Im Namen des Grossen Rates
+Der Präsident: Josef Egli
+Die Sekretäre: Peter Schäli, Josef Frei
+
+* G XVII 711
+1 SRL Nr. 1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 GR 1970 326
+3 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
+173).
+3b Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
+4 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
+173).
+5 SRL Nr. 51
+6 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
+173).
+7 SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+8 SRL Nr. 41. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+8a Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die
+Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt.
+9 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
+173).
+10 Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
+173).
+10a Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
+173).
+10b SRL Nr. 10
+11 Aufgehoben durch Haftungsgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 157).
+12 Aufgehoben durch Haftungsgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 157).
+13 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (G XVIII 193).
+13a Fassung gemäss Gesetz über die Gerichtsorganisation (GOG), Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996
+173).
+14 Die Besoldung und die Nebenansprüche werden durch Grossratsbeschluss im Sinn von § 47 des Grossratsgesetzes (SRL Nr. 30)
+geordnet.
+15 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (G XVIII 193).
+16 Letzter Satz von Absatz 1 in der Fassung gemäss Änderung vom 1. Februar 1982, in Kraft seit dem 1. Mai 1982 (G 1982 109).
+16a Aufgehoben durch Änderung vom 11. März 1991, in Kraft seit dem 1. Juli 1991 (G 1991 123).
+17 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193), wurde Absatz 4 neu gefasst und Absatz 5 eingefügt.
+
+18 Die Bestimmungen über die Pensionsordnung werden durch Grossratsbeschluss im Sinn von § 47 des Grossratsgesetzes (SRL Nr. 30)
+geordnet.
+19 SRL Nr. 20
+20 G IX 175
+21 G III 147 und Z I 261
+22 G XIV 79
+23 Dieses Gesetz wurde am 21. November 1970 veröffentlicht (K 1970 1638). Die Referendumsfrist lief am 20. Januar 1971 unbenützt ab
+(K 1971 169).
+
+Tabelle der Änderungen des Gesetzes über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 (G XVII 711)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Band/Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+VRG
+
+3. 7. 72
+
+K 1972 1115
+
+§§ 1, 3, 10, 11, 12, 13, 14
+
+geändert
+
+2.
+
+Änderung
+
+1. 2. 82
+
+K 1982 166
+
+G XVIII 193,
+Anhang
+G 1982 109
+
+geändert
+
+3.
+4.
+5.
+
+Haftungsgesetz
+Änderung
+Organisationsgesetz
+Gesetz über
+die Gerichtsorganisation
+(GOG)
+Personalgesetz
+
+13. 9. 88
+11. 3. 91
+13. 3. 95
+
+K 1988 1251
+K 1991 662
+K 1995 739
+
+G 1988 157
+G 1991 123
+G 1995 263
+
+§ 14
+Die Randtitel
+(Marginalien)
+werden zu Sachüberschriften
+§§ 10, 11
+§ 14
+§5
+
+aufgehoben
+geändert
+geändert
+
+25. 6. 96
+
+K 1996 1780
+
+G 1996 173
+
+§§ 1–6, 12
+
+geändert
+
+26. 6. 01
+
+K 2001 1707
+
+G 2002 305
+
+§1
+
+geändert
+
+6.
+
+7.
+
+1
