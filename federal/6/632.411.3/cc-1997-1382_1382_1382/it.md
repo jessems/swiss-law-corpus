@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordinanza del 28 maggio 1997 sull'approntamento delle prove d'origine"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20040501-it-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20041201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20041201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’approntamento delle prove d’origine
 
 632.411.3
 
-del 28 maggio 1997 (Stato 4 maggio 2004)
+del 28 maggio 1997 (Stato 30 novembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 capoverso 2 della legge federale del 1° ottobre 19921 sulle dogane;
@@ -324,7 +324,7 @@ Accordo del 29 marzo 199317 tra gli Stati dell’AELS e la Repubblica di Bulgari
 g.
 
 Accordo del 12 gennaio 199418 tra il Governo svizzero da una parte, il
-Governo della Danimarca ed il Governo autonomo delle Isole Färöer
+Governo della Danimarca e il Governo autonomo delle Isole Färöer
 dall’altra, sul libero scambio tra la Svizzera e le Isole Färöer; protocollo n. 3;
 
 h.
@@ -343,10 +343,12 @@ per conto dell’Autorità palestinese; protocollo B;
 
 k.
 
-Accordo in forma di scambio di lettere del 30 novembre 199822 tra la Confederazione Svizzera e l’Autorità palestinese relativo al commercio di
+Accordo in forma di scambio di lettere del 30 novembre 199822 tra la
+Confederazione Svizzera e l’Autorità palestinese relativo al commercio di
 prodotti agricoli; allegato III;
 
-Nuovo testo giusta il n. I dell’O del 28 apr. 2004 (RU 2004 2193).
+Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° dic. 2004
+(RU 2004 4703).
 RS 0.632.31
 RS 0.632.401
 RS 0.632.401.3
@@ -384,6 +386,8 @@ gli Stati Uniti del Messico; allegato III;
 30
 31
 32
+33
+34
 
 6
 
@@ -425,6 +429,16 @@ u.
 Accordo agricolo del 26 giugno 200232 tra la Confederazione Svizzera e la
 Repubblica di Singapore; allegato III;
 
+v.
+
+Accordo del 26 giugno 200333 tra gli Stati dell’AELS e la Repubblica del
+Cile; allegato I;
+
+w.
+
+Accordo aggiuntivo del 26 giugno 200334 relativo al commercio di prodotti
+agricoli tra la Confederazione Svizzera e la Repubblica del Cile; allegato 3.
+
 RS 0.632.315.631.1
 RS 0.632.315.631.11
 RS 0.632.312.911
@@ -435,3 +449,5 @@ RS 0.632.315.201.1
 RS 0.632.315.201.1
 RS 0.632.316.891.1
 RS 0.632.316.891.11
+FF 2003 6218
+FF 2003 6295
