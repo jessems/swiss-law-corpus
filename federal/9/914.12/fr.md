@@ -4,8 +4,8 @@ sr: "914.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/591"
 title: "Ordonnance du 5 novembre 2003 instituant des mesures dans l'agriculture par suite de la sécheresse en 2003 (Ordonnance sur la sécheresse)"
 lang: "fr"
-version: "2003-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/591/20031115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-591-20031115-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/591/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-591-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de la sécheresse en 2003
 914.12
 
 (Ordonnance sur la sécheresse)
-du 5 novembre 2003 (Etat le 18 novembre 2003)
+du 5 novembre 2003 (Etat le 30 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 79, al. 2, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -25,14 +25,14 @@ arrête:
 Section 1
 Disposition d’exception relative aux paiements directs pour animaux
 de rente consommant des fourrages grossiers
-Art. 1
+Art. 12
 
 Dérogation au mode de calcul ordinaire
 
-Concernant les contributions visées à l’art. 1, al. 2, let. b et c, ainsi qu’à l’art. 1, al. 3,
-let. d, de l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)2, les
-cantons se fondent, pour le calcul des contributions en 2004 et à la demande des exploitants, sur le nombre d’UGBFG de l’année 2003 pour lequel ont été versées des
-contributions.
+Concernant les contributions visées à l’art. 1, al. 2, let. b et c, ainsi qu’à l’art. 1, al. 4,
+de l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)3, les cantons
+se fondent, pour le calcul des contributions en 2004 et à la demande des exploitants,
+sur le nombre d’UGBFG de l’année 2003 pour lequel ont été versées des contributions.
 Art. 2
 
 Conditions
@@ -60,21 +60,23 @@ a.
 l’augmentation ou la réduction, de plus de 5 hectares, de la surface agricole
 utile donnant droit aux contributions;
 
-b.
-
-l’augmentation ou la réduction, de plus de 20 000 kilogrammes, de la quantité de lait commercialisée.
-
 RO 2003 4045
 1
 RS 910.1
 2
+Nouvelle teneur selon le ch. III de l'O du 26 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 5321).
+3
 RS 910.13
 
 1
 
 914.12
+b.
 
 Agriculture
+
+l’augmentation ou la réduction, de plus de 20 000 kilogrammes, de la quantité de lait commercialisée.
 
 3 En
 
@@ -83,7 +85,7 @@ l’exploitant concerné, les paiements directs:
 a.
 
 font l’objet d’une réduction ou d’un refus, conformément aux art. 22 ou
-23 OPD3, ou
+23 OPD4, ou
 
 b.
 
@@ -127,39 +129,36 @@ Art. 6
 
 Délai pour le dépôt des demandes
 
-Les demandes de prêt sécheresse au titre de l’aide aux exploitations peuvent être
-déposées jusqu’au 31 décembre 2004.
-Art. 7
-1 En
+Les demandes de prêt sécheresse au titre de l’aide aux exploitations peuvent être déposées jusqu’au 31 décembre 2004.
 
-Prestations des cantons
-
-dérogation à l’art. 11 de l’ordonnance du 7 décembre 1998 sur l’aide aux
-exploitations paysannes (OAEx)4, la Confédération peut avancer la prestation exigée
-des cantons pour les prêts sécheresse au titre de l’aide aux exploitations.
-
-3
 4
 
 2
 
 RS 910.13
-RS 914.11
 
 Ordonnance sur la sécheresse
 
+Art. 7
+
 914.12
 
+Prestations des cantons
+
+1 En dérogation à l’art. 16 de l’ordonnance du 26 novembre 2003 sur les mesures
+
+d’accompagnement social (OMAS)5, la Confédération peut avancer la prestation des
+cantons pour les prêts sécheresse accordés au titre de l’aide aux exploitations.6
 2 Si la prestation cantonale n’est pas versée dans le Fonds de roulement du canton
 
 pour l’aide aux exploitations, l’avance et la prestation de la Confédération devront
 être remboursées au plus tard le 31 décembre 2007.
-Art. 8
+Art. 87
 
 Droit applicable
 
-Les dispositions de l’OAEx5 s’appliquent à l’allocation des prêts sécheresse au titre
-de l’aide aux exploitations, compte tenu des dispositions des art. 4 à 6.
+Les dispositions de l’OMAS8 s’appliquent à l’allocation des prêts sécheresse au titre
+de l’aide aux exploitations, compte tenu des dispositions des art. 5 à 7.
 
 Section 3
 
@@ -169,7 +168,15 @@ Art. 9
 La présente ordonnance entre en vigueur le 15 novembre 2003.
 
 5
+6
+7
+8
 
+RS 914.11
+Nouvelle teneur selon l'art. 32 de l'O du 26 nov. 2003 sur les mesures d’accompagnement
+social dans l’agriculture, en vigueur depuis le 1er janv. 2004 (RS 914.11).
+Nouvelle teneur selon l'art. 32 de l'O du 26 nov. 2003 sur les mesures d’accompagnement
+social dans l’agriculture, en vigueur depuis le 1er janv. 2004 (RS 914.11).
 RS 914.11
 
 3
