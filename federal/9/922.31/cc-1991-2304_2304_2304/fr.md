@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000901-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les districts francs fédéraux
 922.31
 
 (ODF)
-du 30 septembre 1991 (Etat le 29 août 2000)
+du 30 septembre 1991 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu l’article 11 de la loi fédérale du 20 juin 19861 sur la chasse et la protection des
@@ -30,9 +30,8 @@ Art. 1
 
 But
 
-Les districts francs fédéraux (districts francs) ont pour but la protection et la conservation des mammifères et oiseaux sauvages rares et menacés ainsi que la protection et la conservation de leurs biotopes. Ils ont en outre pour but la conservation
-de populations saines d’espèces pouvant être chassées, adaptées aux conditions
-locales.
+Les districts francs fédéraux (districts francs) ont pour but la protection et la conservation des mammifères et oiseaux sauvages rares et menacés ainsi que la protection
+et la conservation de leurs biotopes. Ils ont en outre pour but la conservation de populations saines d’espèces pouvant être chassées, adaptées aux conditions locales.
 Art. 2
 
 Définition
@@ -61,8 +60,7 @@ d.
 dégâts causés par la faune sauvage sont indemnisés.
 
 3 L’Inventaire, qui fait partie intégrante de la présente ordonnance n’est pas publié
-(art. 4 de la loi du 21 mars 19863 sur les publications officielles) dans le Recueil
-officiel des lois fédérales (RO), mais paraît sous forme de tiré à part (annexe 2).
+(art. 4 de la loi du 21 mars 19863 sur les publications officielles) dans le Recueil officiel des lois fédérales (RO), mais paraît sous forme de tiré à part (annexe 2).
 
 RO 1991 2304
 1
@@ -82,17 +80,16 @@ Chasse
 
 Modifications minimes
 
-Le Département fédéral de l’intérieur (département) est autorisé, d’entente avec les
-cantons, à modifier légèrement les limites du périmètre des zones protégées ainsi que
-les autres prescriptions de l’Inventaire énumérées à l’article 2, 2e alinéa.
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication (département)4 est autorisé, d’entente avec les cantons, à modifier
+légèrement les limites du périmètre des zones protégées ainsi que les autres prescriptions de l’Inventaire énumérées à l’article 2, 2e alinéa.
 Art. 4
 
 Mesures particulières en cas de suppression ou de modification
 de districts francs
 
 Dans les zones nouvellement ouvertes à la chasse, les cantons veillent à ce que la
-chasse soit d’abord pratiquée avec modération, le plein déroulement de l’activité
-cynégétique ne devant intervenir qu’après une période de transition appropriée.
+chasse soit d’abord pratiquée avec modération, le plein déroulement de l’activité cynégétique ne devant intervenir qu’après une période de transition appropriée.
 
 Section 2:
 Protection de la diversité des espèces et des biotopes
@@ -101,6 +98,8 @@ Art. 5
 Protection des espèces
 
 1 Les dispositions ci-après s’appliquent d’une manière générale aux districts francs:
+
+4
 
 2
 
@@ -122,18 +121,15 @@ d.
 
 il est interdit de porter, de conserver ou d’utiliser des armes et des pièges.
 Les cantons peuvent accorder des dérogations aux personnes habitant à
-l’intérieur du district franc et pour les zones partiellement protégées. Les
-personnes autorisées à chasser et celles qui sont astreintes au service militaire
-ont le droit de traverser le district franc munies d’armes non chargées en
-empruntant des chemins et des routes, pendant la chasse ou pour remplir
-leurs obligations militaires (service, tir et inspection obligatoire).
-L’utilisation d’armes et de pièges est autorisée pour le personnel de
-surveillance de la faune;
+l’intérieur du district franc et pour les zones partiellement protégées. Les personnes autorisées à chasser et celles qui sont astreintes au service militaire
+ont le droit de traverser le district franc munies d’armes non chargées en empruntant des chemins et des routes, pendant la chasse ou pour remplir leurs
+obligations militaires (service, tir et inspection obligatoire). L’utilisation
+d’armes et de pièges est autorisée pour le personnel de surveillance de la
+faune;
 
 e.
 
-il est interdit de camper librement. L’utilisation de places de camping
-officielles est réservée. Les cantons peuvent accorder des dérogations;
+il est interdit de camper librement. L’utilisation de places de camping officielles est réservée. Les cantons peuvent accorder des dérogations;
 
 f.
 
@@ -145,6 +141,13 @@ g.
 
 le ski pratiqué en dehors de pistes et d’itinéraires balisés est interdit;
 
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1).
+
+Districts francs fédéraux
+
+922.31
+
 h.
 
 il est interdit de circuler sur des routes d’alpage et des routes forestières et
@@ -152,16 +155,11 @@ d’utiliser des véhicules en dehors des routes, des chemins forestiers et de
 ceux de campagne, excepté à des fins agricoles et sylvicoles ainsi que pour la
 surveillance de la faune. Les cantons peuvent prévoir des exceptions;
 
-Districts francs fédéraux
-
 i.
-
-922.31
 
 les exercices militaires avec de la munition pour tir réel ou à blanc sont interdits. L’utilisation de places de tir et d’installations militaires particulières,
 selon des dispositions contractuelles, est réservée. Le service de garde de la
-troupe avec arme chargée ainsi que le port d’armes lors des tâches de
-contrôle du corps de gardes-fortifications et du corps de gardes-frontière sont
+troupe avec arme chargée ainsi que le port d’armes lors des tâches de contrôle du corps de gardes-fortifications et du corps de gardes-frontière sont
 autorisés.
 
 2 L’organisation de réunions sportives et d’autres manifestations collectives n’est
@@ -180,13 +178,12 @@ intérêts permettra de trancher.
 1bis Lorsque des autorités fédérales autres que l’Office fédéral de l’environnement,
 
 des forêts et du paysage (office fédéral) sont compétentes pour l’exécution, la collaboration de ce dernier est régie par les art. 62a et 62b de la loi fédérale du 21 mars
-1997 sur l’organisation du gouvernement et de l’administration4.5
+1997 sur l’organisation du gouvernement et de l’administration5.6
 2 Les districts francs doivent être pris en considération lors de l’élaboration de plans
 directeurs et de plans d’affectation.
 3 Dans les districts francs, une attention particulière sera accordée à la conservation
 
-des biotopes au sens de l’article 18, alinéa 1bis, LPN, notamment comme milieux
-vitaux des mammifères et des oiseaux sauvages indigènes et migrateurs. Les cantons
+des biotopes au sens de l’article 18, alinéa 1bis, LPN, notamment comme milieux vitaux des mammifères et des oiseaux sauvages indigènes et migrateurs. Les cantons
 veillent notamment à ce que de tels biotopes:
 a.
 
@@ -207,11 +204,11 @@ conformément aux articles 18 et suivants LPN sont réservées.
 5 L’encouragement des mesures de protection des biotopes est régi par les articles 18
 et suivants LPN.
 
-4
 5
+6
 
 RS 172.010
-Introduit par le ch. II 20 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+Introduit par le ch. II 20 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
 
 3
@@ -240,8 +237,9 @@ Art. 8
 2 Les gardes-chasse des districts francs peuvent, à la requête du service cantonal
 compétent, prendre en tout temps des mesures contre certains animaux pouvant être
 chassés, lorsqu’ils causent des dégâts importants.
-3 Dans les districts francs, l’affouragement constant de la faune et les saunières
-permanentes sont interdits. Le nourrissage dissuasif des sangliers est réservé.
+3 Dans les districts francs, l’affouragement constant de la faune et les saunières per-
+
+manentes sont interdits. Le nourrissage dissuasif des sangliers est réservé.
 4 Pour le reste, les dispositions cantonales concernant la prévention des dommages
 
 causés par la faune sauvage sont applicables.
@@ -270,21 +268,19 @@ des zones dans lesquelles les populations de chevreuils, de chamois, de cerfs
 
 3 Avant de prévoir des mesures de régulation dans des zones à protection intégrale, il
 
-y a lieu de prendre l’avis de l'office fédéral.
+y a lieu de prendre l’avis de l’office fédéral.
 
 4
 
-922.31
-
 Districts francs fédéraux
+
+922.31
 
 4 Pour les zones soumises à une protection partielle, les cantons établissent des plans
 de tir pour les diverses espèces de gibier et les communiquent à l’office fédéral. Si
-des districts francs de différents cantons ont des frontières communes, ces plans
-doivent être coordonnés.
+des districts francs de différents cantons ont des frontières communes, ces plans doivent être coordonnés.
 5 L’utilisation de chiens pour la régulation des populations est interdite, excepté celle
-de chiens de rouge exercés, pour la recherche d’animaux blessés. Les cantons
-peuvent autoriser des dérogations.
+de chiens de rouge exercés, pour la recherche d’animaux blessés. Les cantons peuvent autoriser des dérogations.
 6 Pour l’exécution des plans de tir, les cantons peuvent, en plus du personnel affecté
 à la surveillance des districts francs, faire appel à des titulaires d’une autorisation de
 chasser.
@@ -293,11 +289,9 @@ Art. 10
 
 Tirs sélectifs
 
-1 Le personnel affecté à la surveillance des
+1 Le personnel affecté à la surveillance des districts francs est tenu d’abattre les ani-
 
-districts francs est tenu d’abattre les
-
-animaux malades, affaiblis ou blessés.
+maux malades, affaiblis ou blessés.
 2 Il annonce immédiatement ces tirs au service cantonal compétent.
 
 Section 5: Gardes-chasse
@@ -335,8 +329,7 @@ districts francs;
 
 c.
 
-participation à la planification de biotopes particuliers, aux soins à leur
-donner ainsi qu’à leur entretien;
+participation à la planification de biotopes particuliers, aux soins à leur donner ainsi qu’à leur entretien;
 
 d.
 
@@ -353,9 +346,8 @@ Chasse
 
 f.
 
-participation à la planification de mesures de prévention des dommages
-causés par la faune sauvage et à la régulation des populations d’ongulés
-ainsi, qu’à l’exécution de ces mesures;
+participation à la planification de mesures de prévention des dommages causés par la faune sauvage et à la régulation des populations d’ongulés ainsi,
+qu’à l’exécution de ces mesures;
 
 g.
 
@@ -364,8 +356,7 @@ les districts francs;
 
 h.
 
-entretien de contacts, échange d’informations et collaboration avec les représentants des communes ainsi que des milieux de l’agriculture et de la
-sylviculture, de la protection de la nature et du paysage et de la chasse;
+entretien de contacts, échange d’informations et collaboration avec les représentants des communes ainsi que des milieux de l’agriculture et de la sylviculture, de la protection de la nature et du paysage et de la chasse;
 
 i.
 
@@ -376,8 +367,7 @@ plans d’affectation qui concernent un district franc;
 k.
 
 prise de contact avec les services régionaux de coordination et les commandements de places de tir pour l’occupation des places d’armes et de tir, dans
-la mesure où des districts francs sont concernés, et conseils aux
-commandants d’unités sur le terrain;
+la mesure où des districts francs sont concernés, et conseils aux commandants d’unités sur le terrain;
 
 l.
 
@@ -429,13 +419,12 @@ la superficie dépassant 20 km2;
 
 c.
 
-des frais administratifs représentant 10 pour cent des frais indemnisables
-selon les lettres a et b.
+des frais administratifs représentant 10 pour cent des frais indemnisables selon les lettres a et b.
 
-3 Dans les limites des crédits alloués, la Confédération peut en outre soutenir les
+3 Dans les limites des crédits alloués, la Confédération peut en outre soutenir les me-
 
-mesures suivantes par des subventions représentant 30 à 50 pour cent des frais, selon
-la capacité financière des cantons:
+sures suivantes par des subventions représentant 30 à 50 pour cent des frais, selon la
+capacité financière des cantons:
 a.
 
 formation de base et équipement du personnel chargé de la garde, ainsi que
@@ -480,9 +469,9 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 août 19816 concernant les districts francs fédéraux est abrogée.
+L’ordonnance du 19 août 19817 concernant les districts francs fédéraux est abrogée.
 
-6
+7
 
 [RO 1981 1452, 1986 1440, 1988 517 art. 20 ch. 3]
 
@@ -687,13 +676,13 @@ Annexe 2
 (art. 2, 2e et 3e al.)
 
 Districts francs fédéraux
-Inventaire fédéral des districts francs fédéraux7
+Inventaire fédéral des districts francs fédéraux8
 
-7
+8
 
 N’étant pas publiés au RO, cet inventaire et ses modifications ne figurent pas dans le
-présent recueil. Ils peuvent être commandés à l’EDMZ, 3003 Berne (voir RO 1994 1902,
-2000 2119).
+présent recueil. Le texte peut être obtenu, sous forme de tiré à part, auprès de l’OFCL,
+Diffusion publications, 3003 Berne (voir RO 1994 1902, 2000 2119, 2002 4340 4341).
 
 11
 
