@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20041001-it-pdf-a.pdf"
+version: "2004-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20041104/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20041104-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 5 ottobre 2004)
+del 7 dicembre 1998 (Stato 16 novembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -40,11 +40,11 @@ di prodotti specifici occorre un permesso. Il permesso è rilasciato sotto forma
 permesso generale d’importazione (PGI) per determinati prodotti. Le deroghe
 all’obbligo del permesso sono stabilite nel capitolo 4, nell’allegato 1 o nelle ordinanze concernenti l’importazione di prodotti specifici.
 2 Il PGI è rilasciato su richiesta scritta a persone fisiche e giuridiche come pure a
-
 comunità di persone (in seguito persone) con domicilio o sede sul territorio doganale
 svizzero.
 3 Il PGI ha validità illimitata e non è trasferibile.
 4 L’importatore tenuto alla notifica doganale obbligatoria deve indicare il numero
+
 del PGI dell’importatore (titolare del PGI) nella dichiarazione doganale.
 
 RU 1998 3125
@@ -77,16 +77,17 @@ Sdoganamento elettronico
 1 Lo sdoganamento dei prodotti agricoli importati deve avvenire mediante elabora-
 
 zione dati elettronica.
+2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può con-
 
-2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può concedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
+cedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
 importazioni occasionali.
-
 Art. 47
 
 Invii
 
 1 Invii via fax o Internet sono ammessi.
 2 Per data del fax o dell’invio via Internet s’intende rispettivamente l’ora stampata
+
 sul fax e l’ora di entrata dell’invio via Internet.
 3 Se un invio è incompleto o non è compilato in modo corretto, l’autorità riserva un
 
@@ -173,8 +174,8 @@ Periodo di contingentamento e utilizzazione
 
 1 Il periodo di contingentamento è costituito dall’anno civile.
 2 La quota di contingente doganale può essere utilizzata solo entro il periodo di
-contingentamento o entro i termini del periodo di liberazione.
 
+contingentamento o entro i termini del periodo di liberazione.
 Art. 12
 
 Definizioni
@@ -200,7 +201,6 @@ doganale
 1 Le quote di contingente doganale possono essere attribuite a persone con domicilio
 
 o sede sul territorio doganale svizzero.
-
 2 Per l’attribuzione di una quota di contingente doganale è necessario un PGI.
 
 Art. 14
@@ -215,6 +215,7 @@ alla quota di contingente doganale del titolare.
 
 zione doganale e deve essere annunciato per scritto dal titolare di una quota di contingente doganale all’Ufficio federale prima delle operazioni di sdoganamento.11
 3 Nella dichiarazione doganale occorre riportare il numero di PGI della persona
+
 avente diritto a una quota di contingente doganale che importa il prodotto agricolo.
 4 Nell’attribuzione di quote di contingente doganale in funzione delle importazioni
 
@@ -229,11 +230,11 @@ Pubblicazione
 rapporto concernente i provvedimenti tariffali.
 2 Sono pubblicati:
 
-a.
-
 11
 
 4
+
+a.
 
 il contingente doganale completo o parziale;
 
@@ -277,10 +278,10 @@ Offerte
 offerte devono essere inoltrate sull’apposito formulario all’Ufficio federale
 oppure mediante l’accesso sicuro a Internet. Esse devono pervenire all’Ufficio
 federale entro i termini fissati nel bando.12
+
 2 Per la quantità oggetto del bando, ogni offerente può inoltrare al massimo cinque
 
 offerte con prezzi e quantità differenti.
-
 3 È impossibile modificare o ritirare le offerte prima della scadenza del termine.
 
 Art. 18
@@ -290,7 +291,6 @@ Attribuzione
 1 L’attribuzione avviene partendo dal prezzo più alto offerto, in ordine decrescente
 
 dei prezzi offerti.
-
 2 Se del caso, al livello più basso che può essere preso in considerazione l’attribu-
 
 zione avviene per un quantitativo ridotto proporzionalmente. Se il quantitativo è
@@ -336,7 +336,9 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 
 Agricoltura
 
-4 L’importazione all’ADC o all’aliquota zero è autorizzata anche se, prima dell’importazione, è stata fornita all’Ufficio federale una garanzia bancaria o un’altra
+4 L’importazione all’ADC o all’aliquota zero è autorizzata anche se, prima dell’im-
+
+portazione, è stata fornita all’Ufficio federale una garanzia bancaria o un’altra
 garanzia prevista dall’articolo 43 dell’ordinanza dell’11 giugno 199015 sulle finanze
 della Confederazione. La garanzia deve corrispondere al prezzo d’aggiudicazione.16
 5 Le deroghe sono stabilite nelle ordinanze relative al disciplinamento del mercato,
@@ -354,13 +356,11 @@ Art. 21
 1 La prestazione all’interno del Paese è il ritiro di prodotti agricoli svizzeri dello
 
 stesso tipo, di qualità commerciale, durante un periodo prestabilito.
-
 2 Una prestazione all’interno del Paese può essere fatta valere solo se i prodotti agri-
 
 coli sono acquistati e pagati direttamente al produttore. Le eccezioni al ritiro diretto
 presso il produttore sono disciplinate nelle ordinanze concernenti l’importazione di
 prodotti specifici.
-
 3 Le esigenze qualitative sono rispettate quando i prodotti agricoli corrispondono ai
 
 criteri qualitativi formulati dalle ditte o delle organizzazioni che l’Ufficio federale ha
@@ -368,7 +368,6 @@ incaricato della vigilanza.
 4 Un prodotto agricolo indigeno può essere oggetto una sola volta di una prestazione
 
 all’interno del Paese.
-
 5 Se l’importazione all’ADC è vincolata alla condizione che il titolare della quota di
 
 contingente doganale fornisca una prestazione all’interno del Paese entro una determinata quantità ed entro il periodo di contingentamento, l’importatore ha la possibilità di continuare ad importare prodotti agricoli all’ADC, anche se il contingente
@@ -510,8 +509,8 @@ Importazione di prodotti agricoli
 916.01
 
 2 L’articolo 5 dell’ordinanza del 30 gennaio 200223 sul traffico viaggiatori non si
-applica ai quantitativi soggetti a dazio secondo l’aliquota di dazio fuori contingente.
 
+applica ai quantitativi soggetti a dazio secondo l’aliquota di dazio fuori contingente.
 Art. 27
 
 Modifica degli allegati
@@ -569,12 +568,14 @@ Art. 3227
 
 Sezione 3: Provvedimenti di salvaguardia
 Art. 33
-1 D’intesa con il Dipartimento federale delle finanze (Amministrazione federale
+1 D’intesa
+
+con il Dipartimento federale delle finanze (Amministrazione federale
 delle dogane) il DFE adotta i provvedimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle clausole di salvaguardia previste da accordi internazionali nel settore agricolo.
+
 2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
 
 federale, il DFE decide dell’applicazione.
-
 3 Se si può supporre che tutte le relative condizioni siano soddisfatte, è possibile
 
 ricorrere alle clausole di salvaguardia in via eccezionale anche se tutte le informazioni relative all’accesso al mercato effettivamente accordato e i dati statistici necessari non sono ancora disponibili o valutati integralmente. Se mancano le basi statistiche riguardanti una voce di tariffa si possono utilizzare dati relativi a prodotti
@@ -591,7 +592,6 @@ Esecuzione
 1 L’Ufficio federale esegue la presente ordinanza, sempre che altre autorità non ne
 
 siano state incaricate.
-
 2 L’Amministrazione federale delle dogane esegue la presente ordinanza alla fron-
 
 tiera e mette a disposizione dell’Ufficio federale i dati concernenti i quantitativi di
@@ -3787,18 +3787,6 @@ l’alimentazione di animali
 
 61.00
 
-Grassi di maiale (compreso lo
-strutto), grezzi, per l’alimentazione
-di animali
-Glucosio chimicamente puro, allo
-stato solido, per l’alimentazione
-di animali
-Lieviti morti, per l’alimentazione
-di animali
-Proteine di patate, per l’alimentazione di animali
-
-72.00
-
 0708.9010–0813.5092
 senza 0709.9091 e
 0712.9070
@@ -3818,13 +3806,6 @@ nonché 1802.0010 e
 1501.0012–1518.0098
 3823.1110–1910
 
-Pannelli di soia, per l’alimentazione
-di animali
-Destrina e altri amidi modificati,
-per l’alimentazione di animali
-
-53.00
-
 1214. 1010
 
 1501. 0012
@@ -3839,8 +3820,23 @@ per l’alimentazione di animali
 
 32
 
+Grassi di maiale (compreso lo
+strutto), grezzi, per l’alimentazione
+di animali
+Glucosio chimicamente puro, allo
+stato solido, per l’alimentazione
+di animali
+Lieviti morti, per l’alimentazione
+di animali
+Proteine di patate, per l’alimentazione di animali
+Pannelli di soia, per l’alimentazione
+di animali
+Destrina e altri amidi modificati,
+per l’alimentazione di animali
+
 38.00
 
+72.00
 49.00
 
 1702.3021–1702.9011
@@ -3858,6 +3854,7 @@ e 1703.9091
 2309.9011–9089
 2304.0010–2306.9010
 
+53.00
 50.00
 
 1101.0012–1108.2020,
@@ -3998,6 +3995,9 @@ e Vicia faba var. Minor) lavorate
 Altri legumi da granella in grani intieri
 Altri legumi da granella lavorati
 
+49.00
+49.00
+
 1010
 2010
 9010
@@ -4006,6 +4006,10 @@ Radici di manioca
 Patate dolci
 Topinambur
 
+46.00
+46.00
+43.00
+
 5091
 
 0714.
@@ -4013,11 +4017,6 @@ Topinambur
 Designazione della merce
 
 48.00
-49.00
-49.00
-46.00
-46.00
-43.00
 
 Stabilito dal Dipartimento federale dell’economia (cfr. art. 20 cpv. 2 e 4 LAgr –
 RS 910.1). Nuovo testo giusta il n. I dell’O del DFE del 27 apr. 2001, in vigore dal
@@ -4068,8 +4067,6 @@ Altri, contenenti frutta delle voci 0813.4081 a 0813.4099
 9011
 
 Bucce e pellicole di caffè
-
-9.00
 
 1011
 1040
@@ -4198,6 +4195,7 @@ Designazione della merce
 55.00
 43.00
 55.00
+9.00
 
 Nel contempo prezzo soglia.
 Nel contempo prezzo soglia.
@@ -4234,6 +4232,46 @@ animali
 51.00
 48.00
 50.00
+
+Semole e semolini di frumento (grano)
+Semole e semolini di grano tenero
+Semole e semolini di granoturco
+Semole e semolini di segala, di frumento segalato e di
+triticale
+Semole e semolini di avena
+Semole e semolini di riso
+Semole e semolini di altri cereali
+Semole e semolini di cereali
+Semole e semolini di segala, di frumento segalato e di
+triticale
+Semole e semolini di altri cereali
+
+53.00
+53.00
+53.00
+52.00
+
+Fiocchi di orzo
+Fiocchi di avena
+Fiocchi di frumento (grano), di segala, di frumento
+segalato o di triticale
+Fiocchi di altri cereali
+Altri cereali lavorati (per esempio mondati, perlati, tagliati o
+spezzati):
+di orzo
+di avena
+di granoturco
+di frumento (grano), di segala, di frumento segalato o di
+triticale
+di miglio
+di altri cereali
+Germi di cereali per la fabbricazione di oli
+Germi di cereali panificabili
+Germi di cereali
+
+54.00
+58.00
+53.00
 
 9031
 1112
@@ -4293,35 +4331,6 @@ Agricoltura
 2010
 3010
 
-Semole e semolini di frumento (grano)
-Semole e semolini di grano tenero
-Semole e semolini di granoturco
-Semole e semolini di segala, di frumento segalato e di
-triticale
-Semole e semolini di avena
-Semole e semolini di riso
-Semole e semolini di altri cereali
-Semole e semolini di cereali
-Semole e semolini di segala, di frumento segalato e di
-triticale
-Semole e semolini di altri cereali
-Fiocchi di orzo
-Fiocchi di avena
-Fiocchi di frumento (grano), di segala, di frumento
-segalato o di triticale
-Fiocchi di altri cereali
-Altri cereali lavorati (per esempio mondati, perlati, tagliati o
-spezzati):
-di orzo
-di avena
-di granoturco
-di frumento (grano), di segala, di frumento segalato o di
-triticale
-di miglio
-di altri cereali
-Germi di cereali per la fabbricazione di oli
-Germi di cereali panificabili
-Germi di cereali
 Farina, semolino e polveri di patate
 Fiocchi di patate
 Farine, semolini e polveri di:
@@ -4335,19 +4344,14 @@ farine e semolini dei prodotti del capitolo 8
 51.00
 53.00
 53.00
-53.00
-53.00
-53.00
-52.00
+
 55.00
 54.00
 55.00
 53.00
 52.00
 55.00
-54.00
-58.00
-53.00
+
 59.00
 54.00
 58.00
@@ -4829,6 +4833,22 @@ Altri
 72.00
 105.00
 
+Oli di ravizzone, di colza o di senape, greggi
+
+72.00
+
+Altri
+
+93.00
+
+Olio di lino, greggio
+Altri oli di lino, frazioni
+Olio di granoturco, greggio
+
+72.00
+117.00
+72.00
+
 1010
 9011
 
@@ -4866,6 +4886,14 @@ Designazione della merce
 
 916.01
 
+1110,
+9110
+1910,
+9910
+1110
+1910
+2110
+
 93.00
 
 93.00
@@ -4880,31 +4908,6 @@ Designazione della merce
 72.00
 105.00
 93.00
-
-1110,
-9110
-1910,
-9910
-
-Oli di ravizzone, di colza o di senape, greggi
-
-72.00
-
-Altri
-
-93.00
-
-1110
-1910
-2110
-
-Olio di lino, greggio
-Altri oli di lino, frazioni
-Olio di granoturco, greggio
-
-72.00
-117.00
-72.00
 
 37
 
@@ -5104,6 +5107,9 @@ Voce di tariffa
 
 2308.
 
+1011
+1012
+
 3505.
 3506.
 3809.
@@ -5129,6 +5135,10 @@ essiccata, non supera il 30 % del peso
 Altri
 Polpe di barbabietole
 Avanzi della fabbricazione della birra, essiccati
+
+65.00
+40.00
+41.00
 
 0010
 
@@ -5183,6 +5193,25 @@ Altri
 35.00
 29.00
 
+0020
+0030
+0040
+0050
+0060
+
+2309.
+
+Designazione della merce
+
+916.01
+
+9011
+9041
+9081
+9082
+
+40.00
+33.00
 88.00
 68.00
 283.00
@@ -5230,33 +5259,6 @@ Altri acidi grassi industriali
 93.00
 93.00
 72.00
-
-1011
-1012
-
-0020
-0030
-0040
-0050
-0060
-
-2309.
-
-Designazione della merce
-
-916.01
-
-9011
-9041
-9081
-9082
-
-65.00
-40.00
-41.00
-
-40.00
-33.00
 
 88.00
 
@@ -5426,7 +5428,7 @@ il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O d
 n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
 (RU 2001 2583), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482), il n. II dell’O del
 26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
-26 nov. 2003 (RU 2003 5397) e il n. I dell’O del DFE del 30 apr. 2004 (RU 2004 2413).
+26 nov. 2003 (RU 2003 5397) e il n. I dell’O del DFE del 2 nov. 2004 (RU 2004 4573).
 
 41
 
@@ -6298,18 +6300,21 @@ Patate, comprese patate da semina e prodotti
 a base di patate, di cui:
 Patate, comprese patate da semina
 
-14.1
-14.1.1
-14.1.2
-14.2
-
 0701. 1010
 9010
-Aumento temporaneo del contingente doganale per 0701. 9010
-il 200447
-Aumento temporaneo del contingente doganale per 0701. 9010
-il 200448
-Prodotti a base di patate
+0701. 9010
+
+18 250
+18 000
+
+0701. 9010
+
+5 000
+
+0701. 1010
+
+700
+
 0710. 1010
 9021
 0712. 9021
@@ -6327,18 +6332,30 @@ Prodotti a base di patate
 9021
 9051
 
-18 250
-18 000
-5 000
 4 000
 
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+14.1
+14.1.1
+14.1.2
+14.1.3
+14.2
 
+Aumento temporaneo del contingente doganale
+per il 200447
+Aumento temporaneo del contingente doganale
+per il 200448
+Aumento temporaneo del contingente doganale
+per il 200449
+Prodotti a base di patate
+
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 47
 48
+49
 
-Valido dal 22 gen. 2004
-Valido dal 5 mag. 2004
+valido dal 22 gennaio 2004
+valido dal 5 maggio 2004
+valido dal 4 novembre 2004
 
 49
 
@@ -7053,7 +7070,7 @@ Caseina
 
 Importazione di prodotti agricoli
 
-Allegato 549
+Allegato 550
 (art. 26)
 
 Eccezioni all’obbligo di detenere un permesso generale
@@ -7087,7 +7104,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o gassato
 Vino naturale bianco o rosso
 
-49
+50
 
 Quantitativo
 massimo
@@ -7123,7 +7140,7 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Agricoltura
 
-Allegato 650
+Allegato 651
 (art. 26)
 
 Importazioni di merci per uso privato nel traffico viaggiatori
@@ -7157,7 +7174,7 @@ senza aggiunta di alcole; sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età
 superiore ai 17 anni
 
-50
+51
 
 58
 
@@ -7197,12 +7214,12 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Importazione di prodotti agricoli
 
-Allegato 751
+Allegato 752
 (art. 31)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
 con l’estero
-Per importazioni con PGI sono riscosse le seguenti tasse amministrative52:
+Per importazioni con PGI sono riscosse le seguenti tasse amministrative53:
 Gruppi di merci
 
 a.
@@ -7217,8 +7234,8 @@ i.
 j.
 k.
 
-51
 52
+53
 
 Frutta, legumi e ortaggi, compresi legumi e ortaggi
 surgelati e piante di cipolle
@@ -7290,7 +7307,7 @@ La tassa viene riscossa per ogni singolo lotto sdoganato.
 
 Agricoltura
 
-Allegato 853
+Allegato 854
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -7300,7 +7317,7 @@ Voce di tariffa
 0105. 1200
 0105. 9200
 
-53
+54
 
 60
 
