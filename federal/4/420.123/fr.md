@@ -4,8 +4,8 @@ sr: "420.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/280"
 title: "Ordonnance du 4 juillet 2001 régissant l'allocation de subsides à la coopération internationale en matière d'éducation et de science"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/280/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-280-20010801-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/280/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-280-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ internationale en matière d’éducation et de science
 
 420.123
 
-du 4 juillet 2001 (Etat le 7 août 2001)
+du 4 juillet 2001 (Etat le 7 décembre 2004)
 
 Le Département fédéral de l’intérieur (département),
 vu l’art. 16, al. 3c, de la loi du 7 octobre 1983 sur la recherche1,
 arrête:
-
 Art. 1
 
 Objet
@@ -31,8 +30,8 @@ Art. 2
 
 But des subsides
 
-Les subsides permettent à des scientifiques suisses, dans le cadre d’une institution
-ou d’une organisation:
+Les subsides permettent à des scientifiques suisses, dans le cadre d’une institution ou
+d’une organisation:
 a.
 
 de se préparer à des projets et programmes internationaux et d’y participer;
@@ -66,11 +65,8 @@ Confédération;
 
 c.
 
-est soutenu par une institution ou organisation garantissant que l’aide fédérale sera utilisée de manière efficace et que la charge administrative sera réduite au minimum.
-
-2 Il n’est alloué de subsides pour la participation à des colloques internationaux que
-
-si le projet ne relève pas des institutions chargées d’encourager la recherche.
+est soutenu par une institution ou organisation garantissant que l’aide fédérale sera utilisée de manière efficace et que la charge administrative sera
+réduite au minimum.
 
 RO 2001 1818
 1
@@ -82,6 +78,8 @@ RS 420.1
 
 Science et recherche
 
+2 Il n’est alloué de subsides pour la participation à des colloques internationaux que
+si le projet ne relève pas des institutions chargées d’encourager la recherche.
 3 Les subsides sont alloués pour une durée maximale de cinq ans. Avant la recon-
 
 duction éventuelle d’un subside, son bien-fondé est réexaminé.
@@ -89,8 +87,8 @@ Art. 4
 
 Demandes de subside
 
-Les demandes de subside doivent être présentées à l’Office fédéral de l’éducation et
-de la science (office). Elles doivent comporter au moins les indications suivantes:
+Les demandes de subside doivent être présentées au Secrétariat d’Etat à l’éducation
+et à la recherche (Secrétariat d’Etat).2 Elles doivent comporter au moins les indications suivantes:
 a.
 
 l’identité du demandeur;
@@ -116,17 +114,23 @@ f.
 
 la contribution fédérale requise.
 
-Art. 5
+Art. 53
 
 Consultations
 
-L’office consulte les offices fédéraux ou organismes de recherche concernés par le
-projet.
+Le Secrétariat d’Etat consulte les offices fédéraux ou organismes de recherche
+concernés par le projet.
 Art. 6
 
 Allocation des subsides
 
 Les subsides sont alloués par voie de décision. Celle-ci indique en particulier:
+
+2
+3
+
+2
+
 a.
 
 le montant alloué;
@@ -147,49 +151,63 @@ e.
 
 la forme que prendront les rapports et le moment où ils seront présentés.
 
-Art. 7
-
-Décisions
-
-1 Les subsides d’un montant inférieur à 500 000 francs sont alloués par le directeur
-
-de l’office.
-2 Les subsides de 500 000 francs à 1 million de francs sont alloués par le secrétaire
-
-d’Etat à la tête du Groupement de la science et de la recherche.
-3 Les subsides d’un montant supérieur à 1 million de francs sont allouées par le dé-
-
-partement sur proposition de l’office.
-4 Les subsides dépassant 2 millions de francs nécessitent l’approbation préalable du
-Département fédéral des finances. S’il n’y a pas entente, le Conseil fédéral décide
-sur proposition du département.
-
-2
+Nouvelle teneur selon le ch. I de l’O du DFI du 24 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4873).
+Nouvelle teneur selon le ch. I de l’O du DFI du 24 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4873).
 
 Coopération internationale en matière d’éducation et de science.
 Allocation de subsides
 
-Art. 8
+Art. 7
 
 420.123
 
+Décisions
+
+1 ...4
+2 Les subsides d’un montant inférieur à 1 million de francs sont alloués par le Secré-
+
+taire d’Etat à l’éducation et à la recherche.5
+3 Les subsides d’un montant supérieur à 1 million de francs sont alloués par le
+
+département sur proposition du Secrétariat d’Etat.6
+4 Les subsides dépassant 2 millions de francs nécessitent l’approbation préalable du
+
+Département fédéral des finances. S’il n’y a pas entente, le Conseil fédéral décide
+sur proposition du département.
+Art. 87
+
 Contrôle
 
-L’office contrôle l’utilisation des subsides.
+Le Secrétariat d’Etat contrôle l’utilisation des subsides.
 Art. 9
 
 Abrogation du droit en vigueur
 
-La présente ordonnance remplace les directives du 9 mars 1993 du département fédéral de l’intérieur régissant l’octroi de contributions sur le crédit 327.3600.308
-«Coopération internationale en matière d’éducation».2
+La présente ordonnance remplace les directives du 9 mars 1993 du département
+fédéral de l’intérieur régissant l’octroi de contributions sur le crédit 327.3600.308
+«Coopération internationale en matière d’éducation».8
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2001.
 
-2
+4
+5
+6
+7
+8
 
+Abrogé par le ch. I de l’O du DFI du 24 nov. 2004, avec effet au 1er janv. 2005
+(RO 2004 4873).
+Nouvelle teneur selon le ch. I de l’O du DFI du 24 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4873).
+Nouvelle teneur selon le ch. I de l’O du DFI du 24 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4873).
+Nouvelle teneur selon le ch. I de l’O du DFI du 24 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4873).
 Non publiées au RO
 
 3

@@ -4,8 +4,8 @@ sr: "420.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/280"
 title: "Verordnung vom 4. Juli 2001 über die Gewährung von Beiträgen für die internationale Zusammenarbeit in Bildung und Wissenschaft"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/280/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-280-20010801-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/280/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-280-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,18 +13,18 @@ format: "pdf"
 Verordnung
 über die Gewährung von Beiträgen für die internationale
 Zusammenarbeit in Bildung und Wissenschaft
-vom 4. Juli 2001 (Stand am 7. August 2001)
+vom 4. Juli 2001 (Stand am 7. Dezember 2004)
 
 Das Departement des Innern (Departement),
 gestützt auf Artikel 16 Absatz 3c des Bundesgesetzes vom 7. Oktober 19831
 über die Forschung,
 verordnet:
-
 Art. 1
 
 Gegenstand
 
-Diese Verordnung regelt die Gewährung von Beiträgen für die internationale Zusammenarbeit in Bildung und Wissenschaft, die der Bund im Rahmen der bewilligten Kredite ausrichtet.
+Diese Verordnung regelt die Gewährung von Beiträgen für die internationale
+Zusammenarbeit in Bildung und Wissenschaft, die der Bund im Rahmen der bewilligten Kredite ausrichtet.
 Art. 2
 
 Zweck der Beiträge
@@ -87,7 +87,8 @@ Art. 4
 
 Antrag
 
-Die Gesuche um Beiträge sind beim Bundesamt für Bildung und Wissenschaft (Bundesamt) einzureichen. Sie müssen folgende Angaben enthalten:
+Die Gesuche um Beiträge sind beim Staatssekretariat für Bildung und Forschung
+(Staatssekretariat) einzureichen.2 Sie müssen folgende Angaben enthalten:
 a.
 
 den Namen der Gesuchstellerin oder des Gesuchstellers;
@@ -116,18 +117,24 @@ f.
 
 den beantragten Beitrag des Bundes;
 
-Art. 5
+Art. 53
 
 Konsultationen
 
-Das Bundesamt konsultiert andere Ämter oder Forschungsorgane, die durch das
-Vorhaben betroffen sind.
+Das Staatssekretariat konsultiert andere Ämter oder Forschungsorgane, die durch
+das Vorhaben betroffen sind.
 Art. 6
 
 Beitragszusicherung
 
 Beiträge werden durch Verfügung zugesichert. In der Verfügung wird namentlich
 festgehalten:
+
+2
+3
+
+2
+
 a.
 
 der bewilligte Betrag;
@@ -148,48 +155,62 @@ e.
 
 Art und Zeitpunkt der Berichterstattung.
 
-Art. 7
-
-Entscheide
-
-1 Über Beiträge an Vorhaben bis zu 500 000 Franken entscheidet die Direktorin
-
-oder der Direktor des Bundesamtes.
-2 Über Beiträge von über 500 000 bis 1 Million Franken entscheidet die Staatsse-
-
-kretärin oder der Staatssekretär der Gruppe für Wissenschaft und Forschung.
-3 Über Beiträge von mehr als 1 Million Franken entscheidet das Departement. Das
-
-Bundesamt stellt Antrag.
-2
+Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4873).
+Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4873).
 
 Gewährung von Beiträgen für die internationale Zusammenarbeit
 
+Art. 7
+
 420.123
 
-4 Für Beiträge ab 2 Millionen Franken muss vorgängig die Zustimmung des Eidge-
+Entscheide
 
-nössischen Finanzdepartementes eingeholt werden. Kommt in diesen Fällen keine
+1 ...4
+2 Über Beiträge bis 1 Million Franken entscheidet die Staatssekretärin oder der
+
+Staatsekretär für Bildung und Forschung.5
+3 Über Beiträge von mehr als 1 Million Franken entscheidet das Departement. Das
+
+Staatssekretariat stellt Antrag.6
+4 Für Beiträge ab 2 Millionen Franken muss vorgängig die Zustimmung des Eid-
+
+genössischen Finanzdepartementes eingeholt werden. Kommt in diesen Fällen keine
 Einigung zustande, entscheidet der Bundesrat auf Antrag des Departements.
-Art. 8
+Art. 87
 
 Überprüfung
 
-Das Bundesamt überprüft die Verwendung der Bundesbeiträge.
+Das Staatssekretariat überprüft die Verwendung der Bundesbeiträge.
 Art. 9
 
 Aufhebung geltenden Rechts
 
-Diese Verordnung ersetzt die «Richtlinien des Departements vom 9. März 19932 für
-die Gewährung von Beiträgen aus dem Kredit 327.3600.308: ‹Internationale Zusammenarbeit Bildung und Wissenschaft›».
+Diese Verordnung ersetzt die «Richtlinien des Departements vom 9. März 19938 für
+die Gewährung von Beiträgen aus dem Kredit 327.3600.308: ‹Internationale
+Zusammenarbeit Bildung und Wissenschaft›».
 Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2001 in Kraft.
 
-2
+4
+5
+6
+7
+8
 
+Aufgehoben durch Ziff. I der V des EDI vom 24. Nov. 2004, mit Wirkung seit
+1. Jan. 2005 (AS 2004 4873).
+Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4873).
+Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4873).
+Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4873).
 In der AS nicht veröffentlicht.
 
 3
