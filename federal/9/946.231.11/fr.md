@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2003-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030923-fr-pdf-a.pdf"
+version: "2003-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031021-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 30 septembre 2003)
+du 29 novembre 2002 (Etat le 28 octobre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -214,7 +214,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2003.
 5
 
 [RO 1999 151, 2000 187 art. 21 ch. 14, 2001 3583, 2002 1947 3957. RO 2003 133]
-RS 946.209. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 946.209. Cet art. est actuellement abrogé.
 
 3
 
@@ -232,6 +232,7 @@ Arménie
 Australie
 Bélarus
 Botswana
+Bulgarie
 Canada
 Chine
 Communauté européenne
@@ -251,6 +252,7 @@ Japon
 Laos
 Lesotho
 Liban
+Malaisie
 Maurice
 Namibie
 Pologne
@@ -275,5 +277,5 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mise à
-jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260) et du 22 sept. 2003
-(RO 2003 3493).
+jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
+(RO 2003 3493) et du 20 oct. 2003 (RO 2003 3771).
