@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)"
 short: "LAgr"
 lang: "fr"
-version: "1999-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/19990801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-19990801-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,17 @@ sur l’agriculture
 910.1
 
 (Loi sur l’agriculture, LAgr)
-du 29 avril 1998 (Etat le 24 décembre 1998)
+du 29 avril 1998 (Etat le 19 septembre 2000)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les articles 31bis, 31octies, 32 et 64bis de la constitution fédérale1;
-vu le message du Conseil fédéral du 26 juin 19962,
+vu les articles 31bis, 31octies, 32 et 64bis de la constitution fédérale1;2
+vu le message du Conseil fédéral du 26 juin 19963,
 arrête:
 
 Titre premier: Principes généraux
 Art. 1 But
-La Confédération veille à ce que l’agriculture, par une production répondant à la fois
-aux exigences du développement durable et à celles du marché, contribue substantiellement:
+La Confédération veille à ce que l’agriculture, par une production répondant à la
+fois aux exigences du développement durable et à celles du marché, contribue substantiellement:
 a.
 
 à la sécurité de l’approvisionnement de la population;
@@ -57,7 +57,8 @@ produits agricoles;
 b.
 
 rémunérer, au moyen de paiements directs, les prestations écologiques et
-celles d’intérêt public fournies par les exploitations paysannes cultivant le sol;
+celles d’intérêt public fournies par les exploitations paysannes cultivant le
+sol;
 
 c.
 
@@ -69,29 +70,33 @@ contribuer à l’amélioration des structures;
 
 e.
 
-encourager la recherche agronomique et la formation professionnelle agricole,
-ainsi que la sélection animale et végétale;
+encourager la recherche agronomique et la formation professionnelle agricole, ainsi que la sélection animale et végétale;
+
+RO 1998 3033
+1
+[RS 1 3; RO 1996 2503]. Aux dispositions mentionnées correspondent les art. 45, 46
+al. 1, 102 à 104, 123 et 147 de la cst. du 18 avril 1999 (RS 101).
+2
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2001
+(RO 2000 2232 2233; FF 1999 5440).
+3
+FF 1996 IV 1
+
+1
+
+910.1
+
+Agriculture
 
 f.
 
 réglementer la protection des végétaux et l’utilisation des matières auxiliaires.
 
 2 L’intervention de la Confédération implique des mesures préalables d’entraide qui
-
 constituent une charge supportable. Elle est coordonnée avec les instruments de la
 politique régionale.
-RO 1998 3033
-1
-RS 101
-2
-FF 1996 IV 1
 
-1
-
-910.1
 Art. 3
-
-Agriculture
 
 Définition et champ d’application
 
@@ -113,19 +118,18 @@ l’exploitation de surfaces proches de leur état naturel.
 2 Les mesures prévues au chapitre premier du titre 2, ainsi qu’aux titres 6 et 7 sont
 
 applicables à l’horticulture productrice.
-3 Les mesures prévues au chapitre premier du titre 2, ainsi qu’au titre 5 et au chapitre 2
+3 Les mesures prévues au chapitre premier du titre 2, ainsi qu’au titre 5 et au chapi-
 
-du titre 7 sont applicables à la pêche exercée à titre professionnel et à la pisciculture.
+tre 2 du titre 7 sont applicables à la pêche exercée à titre professionnel et à la pisciculture.
 Art. 4
 
 Conditions difficiles de vie et de production
 
 1 Lors de l’exécution de la présente loi, il y a lieu de prendre en considération d’une
 
-manière équitable les conditions difficiles de vie et de production, notamment dans la
-région de montagne et dans la région des collines.
+manière équitable les conditions difficiles de vie et de production, notamment dans
+la région de montagne et dans la région des collines.
 2 En fonction de ces conditions, l’Office fédéral de l’agriculture (office) subdivise en
-
 zones la surface utilisée à des fins agricoles et établit un cadastre de production à cet
 effet.
 3 Le Conseil fédéral fixe les critères de démarcation des zones.
@@ -140,25 +144,21 @@ ploitations remplissant les critères de durabilité et de performance économiq
 réaliser, en moyenne pluriannuelle, un revenu comparable à celui de la population
 active dans les autres secteurs économiques de la même région.
 2 Si les revenus sont très inférieurs au niveau de référence, le Conseil fédéral prend
-
 des mesures temporaires visant à les améliorer.
-3 Il convient de prendre en considération les autres branches de l’économie et la si-
-
-tuation économique de la population non paysanne, ainsi que la situation financière
+3 Il convient de prendre en considération les autres branches de l’économie et la situation économique de la population non paysanne, ainsi que la situation financière
 de la Confédération.
-Art. 6
-
-Enveloppes financières
-
-Les crédits destinés aux domaines d’application principaux sont autorisés pour quatre
-ans au plus par un arrêté fédéral simple, sur la base d’un message du Conseil fédéral.
-Les enveloppes financières correspondantes sont fixées simultanément.
 
 2
 
 910.1
 
 Loi fédérale
+
+Art. 6
+
+Enveloppes financières
+
+Les crédits destinés aux domaines d’application principaux sont autorisés pour quatre ans au plus par un arrêté fédéral simple, sur la base d’un message du Conseil fédéral. Les enveloppes financières correspondantes sont fixées simultanément.
 
 Titre 2: Conditions-cadre de la production et de l’écoulement
 Art. 7
@@ -171,7 +171,6 @@ produits agricoles de sorte que la production soit assurée de manière durable 
 coûteuse et que l’agriculture tire de la vente des produits des recettes aussi élevées
 que possible.
 2 Ce faisant, elle prend en considération les exigences de l’approvisionnement du
-
 pays.
 
 Chapitre premier: Dispositions économiques générales
@@ -184,12 +183,9 @@ Mesures d’entraide
 1 Les mesures d’entraide ont pour but de promouvoir la qualité des produits et les
 
 ventes ainsi que d’adapter la production et l’offre aux exigences du marché. Elles
-incombent aux organisations des producteurs ou des branches concernées
-(organisations).
-2 Par organisation d’une branche (interprofession), on entend une organisation fondée
+incombent aux organisations des producteurs ou des branches concernées (organisations).
+2 Par organisation d’une branche (interprofession), on entend une organisation fondée par des producteurs d’un produit ou d’un groupe de produits et par des transformateurs ainsi que, le cas échéant, par des commerçants.
 
-par des producteurs d’un produit ou d’un groupe de produits et par des transformateurs
-ainsi que, le cas échéant, par des commerçants.
 Art. 9
 
 Soutien des mesures d’entraide
@@ -211,10 +207,20 @@ c.
 
 a approuvé les mesures d’entraide à la grande majorité de ses membres.
 
-2 Les organisations ne peuvent percevoir aucune contribution obligatoire de leurs
+2 Les organisations ne peuvent percevoir aucune contribution obligatoire des pro-
 
-producteurs. Les produits de la vente directe ne peuvent être soumis aux mesures et
-aux directives des organisations définies à l’article 8.
+ducteurs pour financer leur administration. Lorsqu’une organisation perçoit des
+contributions de ses membres pour financer les mesures d’entraide prévues à l’art. 8,
+al. 1, le Conseil fédéral peut étendre l’obligation du versement de ces contributions à
+l’ensemble des producteurs, des transformateurs et, le cas échéant, des commerçants
+concernés par le même produit ou groupe de produits. Les produits de la vente di3
+
+910.1
+
+Agriculture
+
+recte ne peuvent être soumis aux mesures et aux directives des organisations définies
+à l’art. 8.4
 Art. 10
 
 Dispositions relatives à la qualité des produits
@@ -222,13 +228,7 @@ Dispositions relatives à la qualité des produits
 Si l’exportation d’un produit le rend nécessaire, le Conseil fédéral peut adopter des
 dispositions relatives à la qualité de ce produit indépendamment des mesures
 d’entraide prises par l’organisation.
-
-3
-
-910.1
 Art. 11
-
-Agriculture
 
 Assurance de la qualité
 
@@ -237,8 +237,7 @@ Assurance de la qualité
 commun des services chargés de l’assurance de la qualité.
 2 Les services chargés d’assurer la qualité effectuent notamment les inspections né-
 
-cessaires à l’assurance de la qualité. Le Conseil fédéral peut leur confier des analyses
-de la qualité et d’autres tâches.
+cessaires à l’assurance de la qualité. Le Conseil fédéral peut leur confier des analyses de la qualité et d’autres tâches.
 3 La Confédération, les cantons et les organisations financent les services chargés de
 
 l’assurance de la qualité.
@@ -248,14 +247,13 @@ Promotion des ventes
 
 1 La Confédération peut, par des contributions, soutenir les mesures que les produc-
 
-teurs, les transformateurs et les commerçants prennent sur le plan national ou régional
-afin de promouvoir la vente des produits suisses dans le pays et à l’étranger.
+teurs, les transformateurs et les commerçants prennent sur le plan national ou régional afin de promouvoir la vente des produits suisses dans le pays et à l’étranger.
 2 Les responsables coordonnent leur action et élaborent des directives communes,
+notamment pour promouvoir les ventes sur le plan régional ou national et à
+l’étranger.
+3 S’ils prennent des mesures communes, la Confédération peut apporter son soutien
 
-notamment pour promouvoir les ventes sur le plan régional ou national et à l’étranger.
-3 S’ils prennent des mesures communes, la Confédération peut apporter son soutien à
-
-ces activités pour autant qu’elles s’imposent dans l’intérêt économique général. Il
+à ces activités pour autant qu’elles s’imposent dans l’intérêt économique général. Il
 s’agit notamment de mesures prises dans les domaines suivants:
 a.
 
@@ -284,9 +282,20 @@ Allégement du marché
 participer, dans le cas d’une évolution extraordinaire, aux frais occasionnés par des
 mesures d’une durée limitée destinées à alléger le marché. La participation de la
 Confédération est exclue pour les excédents structurels.
-2 Les contributions de la Confédération présupposent en règle générale des prestations
+4
 
-équitables des cantons ou des organisations concernées.
+4
+
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2001
+(RO 2000 2232 2233; FF 1999 5440).
+
+910.1
+
+Loi fédérale
+
+2 Les contributions de la Confédération présupposent en règle générale des presta-
+
+tions équitables des cantons ou des organisations concernées.
 
 Section 2: Désignation
 Art. 14
@@ -297,9 +306,6 @@ Généralités
 
 mouvoir la qualité et l’écoulement des produits agricoles et des produits agricoles
 transformés, édicter des dispositions sur la désignation des produits:
-
-4
-
 a.
 
 élaborés selon un mode de production particulier;
@@ -307,10 +313,6 @@ a.
 b.
 
 présentant des caractéristiques spécifiques;
-
-910.1
-
-Loi fédérale
 
 c.
 
@@ -337,17 +339,18 @@ b.
 
 les modalités du contrôle.
 
-2 Les produits ne peuvent être désignés comme particulièrement respectueux de
+2 Les produits ne peuvent
 
+être désignés comme particulièrement respectueux de
 l’environnement et conformes aux besoins des animaux que si les règles concernant
 la production sont respectées dans l’ensemble de l’exploitation. Le Conseil fédéral
 peut accorder des dérogations à titre exceptionnel.
+
 3 Il peut reconnaître les directives des organisations qui remplissent les exigences
-
 définies au 1er alinéa, lettre a.
-4 Il peut reconnaître les désignations de produits étrangers lorsqu’elles répondent à des
+4 Il peut reconnaître les désignations de produits étrangers lorsqu’elles répondent à
+des exigences équivalentes.
 
-exigences équivalentes.
 Art. 16
 
 Appellations d’origine, indications géographiques
@@ -373,37 +376,27 @@ les procédures d’enregistrement et d’opposition;
 d.
 
 le contrôle.
-
-3 Les appellations d’origine et les indications géographiques enregistrées ne peuvent
-
-être utilisées comme nom générique. Les noms génériques ne peuvent être enregistrés
-comme appellation d’origine ou indication géographique.
-4 Si le nom d’un canton ou d’une localité est utilisé dans une appellation d’origine ou
-
-une indication géographique, le Conseil fédéral s’assure que l’enregistrement répond,
-le cas échéant, à la réglementation cantonale.
-5 Les appellations d’origine et les indications géographiques enregistrées ne peuvent
-
-pas être déposées comme marque pour un produit similaire dans un des cas visés au
-7e alinéa.
-
 5
 
 910.1
 
 Agriculture
 
-6 Quiconque utilise le nom d’une appellation d’origine ou d’une indication géogra-
-
-phique enregistrée pour un produit agricole ou un produit agricole transformé similaire doit remplir les exigences du cahier des charges visé au 2e alinéa, lettre b. Cette
+3 Les appellations d’origine et les indications géographiques enregistrées ne peuvent
+être utilisées comme nom générique. Les noms génériques ne peuvent être enregistrés comme appellation d’origine ou indication géographique.
+4 Si le nom d’un canton ou d’une localité est utilisé dans une appellation d’origine
+ou une indication géographique, le Conseil fédéral s’assure que l’enregistrement répond, le cas échéant, à la réglementation cantonale.
+5 Les appellations d’origine et les indications géographiques enregistrées ne peuvent
+pas être déposées comme marque pour un produit similaire dans un des cas visés au
+7e alinéa.
+6 Quiconque utilise le nom d’une appellation d’origine ou d’une indication géographique enregistrée pour un produit agricole ou un produit agricole transformé similaire doit remplir les exigences du cahier des charges visé au 2e alinéa, lettre b. Cette
 obligation ne s’applique pas aux marques connues ou réputées qui sont utilisées depuis longtemps.
-7 Les appellations d’origine et les indications géographiques enregistrées sont proté-
+7 Les appellations d’origine et les indications géographiques enregistrées sont protégées en particulier contre:
 
-gées en particulier contre:
 a.
 
-toute utilisation commerciale pour d’autres produits exploitant le renom de la
-désignation protégée;
+toute utilisation commerciale pour d’autres produits exploitant le renom de
+la désignation protégée;
 
 b.
 
@@ -423,11 +416,9 @@ Produits issus de modes de production interdits
 
 1 Dans le respect des engagements internationaux, le Conseil fédéral édicte des dis-
 
-positions relatives à la déclaration des produits issus de modes de production interdits
-en Suisse; il relève les droits de douane de ces produits.
-2 Sont interdits au sens du 1er alinéa, les modes de production qui ne sont pas con-
+positions relatives à la déclaration des produits issus de modes de production interdits en Suisse; il relève les droits de douane de ces produits.
+2 Sont interdits au sens du 1er alinéa, les modes de production qui ne sont pas conformes à:
 
-formes à:
 a.
 
 la protection de la vie ou de la santé des personnes, des animaux ou des végétaux ou
@@ -442,6 +433,13 @@ Taux des droits de douane
 
 La compétence de fixer les taux des droits de douane et la procédure sont régies par
 la législation douanière, dans la mesure où la présente loi n’en dispose pas autrement.
+
+6
+
+910.1
+
+Loi fédérale
+
 Art. 20
 
 Prix-seuils
@@ -449,58 +447,49 @@ Prix-seuils
 1 Le Conseil fédéral peut fixer un prix-seuil pour certains produits. L’article 17
 
 s’applique par analogie.
-2 Le prix-seuil équivaut au prix à l’importation souhaité, qui se compose du prix franco
-
-frontière et du droit de douane. Le Conseil fédéral définit les modalités de calcul du
-prix franco frontière, non dédouané.
+2 Le prix-seuil équivaut au prix à l’importation souhaité, qui se compose du prix
+franco frontière et du droit de douane. Le Conseil fédéral définit les modalités de
+calcul du prix franco frontière, non dédouané.
 3 Le Conseil fédéral peut fixer un prix-seuil pour un groupe de produits. Le Dépar-
 
 tement fédéral de l’économie (département) détermine la valeur indicative
 d’importation applicable aux différents produits.
-6
-
-910.1
-
-Loi fédérale
-
-4 Le département détermine dans quelle mesure la somme du taux du droit de douane
-
-et du prix franco frontière, non dédouané, peut s’écarter du prix-seuil, sans que le taux
-du droit de douane doive être adapté (fourchette).
+4 Le département détermine dans quelle mesure la somme du taux du droit de
+douane et du prix franco frontière, non dédouané, peut s’écarter du prix-seuil, sans
+que le taux du droit de douane doive être adapté (fourchette).
 5 L’office fixe le taux du droit de douane applicable aux produits pour lesquels un
-
 prix-seuil a été fixé de manière que le prix à l’importation se situe à l’intérieur de la
 fourchette.
-6 Lorsque l’écoulement de produits suisses similaires n’est pas mis en danger, le dé-
+6 Lorsque l’écoulement de produits suisses similaires n’est pas mis en danger, le département peut fixer un taux du droit de douane inférieur au niveau exigé au
+5e alinéa.
 
-partement peut fixer un taux du droit de douane inférieur au niveau exigé au 5e alinéa.
 Art. 21
 
 Contingents tarifaires
 
 1 Les contingents tarifaires de produits agricoles sont fixés dans l’annexe 2 de la loi
 
-fédérale du 9 octobre 1986 sur le tarif des douanes3 (tarif général).
+fédérale du 9 octobre 1986 sur le tarif des douanes5 (tarif général).
 2 Le Conseil fédéral peut modifier les contingents tarifaires et, le cas échéant, leur
 
 échelonnement dans le temps dans le cadre du tarif général.
-3 L’article 17 s’applique par analogie à la fixation et à la modification des contingents
+3 L’article 17 s’applique par analogie à la fixation et à la modification des contin-
 
-tarifaires, ainsi que, le cas échéant, à leur échelonnement dans le temps.
-4 Si l’évolution du marché nécessite de fréquentes adaptations, le Conseil fédéral peut
+gents tarifaires, ainsi que, le cas échéant, à leur échelonnement dans le temps.
+4 Si l’évolution du marché nécessite de fréquentes adaptations, le Conseil fédéral
 
-déléguer la compétence de modifier les contingents tarifaires et leur échelonnement
-dans le temps au département ou aux services qui lui sont subordonnés.
-5 Les dispositions de la présente loi s’appliquent par analogie aux contingents tarifai-
+peut déléguer la compétence de modifier les contingents tarifaires et leur échelonnement dans le temps au département ou aux services qui lui sont subordonnés.
+5 Les dispositions de la présente loi s’appliquent par analogie aux contingents tarifaires supplémentaires visés à l’article 4, 3e alinéa, lettre c, de la loi fédérale du 9
+octobre 1986 sur le tarif des douanes.
 
-res supplémentaires visés à l’article 4, 3e alinéa, lettre c, de la loi fédérale du 9 octobre
-1986 sur le tarif des douanes.
 Art. 22
 
 Répartition des contingents tarifaires
 
 1 Les contingents tarifaires doivent être répartis dans des conditions de concurrence.
 2 L’autorité compétente répartit les contingents notamment selon:
+
+5
 
 a.
 
@@ -509,6 +498,14 @@ la procédure de la mise aux enchères;
 b.
 
 la prestation fournie en faveur de la production suisse;
+
+RS 632.10
+
+7
+
+910.1
+
+Agriculture
 
 c.
 
@@ -526,26 +523,13 @@ f.
 
 les quantités importées jusqu’alors par les requérants.
 
-3 Par prestation en faveur de la production suisse mentionnée au 2e alinéa, lettre b, on
+3 Par prestation en faveur de la production suisse mentionnée au 2e alinéa, lettre b,
 
-entend notamment la prise en charge de produits suisses similaires de qualité
+on entend notamment la prise en charge de produits suisses similaires de qualité
 marchande.
 4 Afin d’éviter les abus, le Conseil fédéral peut priver des importateurs du droit aux
-
 contingents tarifaires.
-
-3
-
-RS 632.10
-
-7
-
-910.1
-
-Agriculture
-
 5 Le Conseil fédéral peut déléguer au département la compétence de fixer les critères
-
 concernant la répartition des contingents tarifaires.
 6 L’attribution des contingents tarifaires fait l’objet d’une publication.
 
@@ -558,19 +542,17 @@ Prestation de compensation, taxe de compensation
 de la production suisse (art. 22, 2e al., let. b), le Conseil fédéral peut fixer une prestation de compensation ou une taxe de compensation lorsque:
 a.
 
-la prestation en faveur de la production suisse n’est pas indispensable eu égard
-à l’objectif visé;
+la prestation en faveur de la production suisse n’est pas indispensable eu
+égard à l’objectif visé;
 
 b.
 
 l’importateur n’est pas en mesure de fournir la prestation en faveur de la
-production suisse ou que celle-ci représente pour lui une mesure d’une rigueur
-excessive.
+production suisse ou que celle-ci représente pour lui une mesure d’une rigueur excessive.
 
-2 La prestation de compensation ou la taxe de compensation doit être fixée de manière
-
-à ce que les avantages que l’importateur pourrait tirer du fait d’être libéré de la
+2 La prestation de compensation ou la taxe de compensation doit être fixée de manière à ce que les avantages que l’importateur pourrait tirer du fait d’être libéré de la
 prestation en faveur de la production suisse soient annulés.
+
 Art. 24
 
 Permis d’importation, mesures de protection
@@ -582,16 +564,25 @@ des produits agricoles déterminés à un régime de permis.
 
 délivrance de permis d’importation en vue des mesures de protection que le Conseil
 fédéral peut prendre.
-3 L’invocation des clauses de sauvegarde prévues par des accords internationaux dans
+3 L’invocation des clauses de sauvegarde prévues par des accords internationaux
+dans le domaine agricole se fonde sur l’article 11 de la loi fédérale du 9 octobre
+1986 sur le tarif des douanes6.
+4 Le 2e alinéa ne s’applique pas à l’invocation des clauses de sauvegarde prévues
+dans des accords internationaux en vertu des dispositions suivantes:
 
-le domaine agricole se fonde sur l’article 11 de la loi fédérale du 9 octobre 1986 sur
-le tarif des douanes4.
-4 Le 2e alinéa ne s’applique pas à l’invocation des clauses de sauvegarde prévues dans
+6
 
-des accords internationaux en vertu des dispositions suivantes:
+8
+
+RS 632.10
+
+910.1
+
+Loi fédérale
+
 a.
 
-article 1er de la loi fédérale du 25 juin 19825 sur les mesures économiques
+article 1er de la loi fédérale du 25 juin 19827 sur les mesures économiques
 extérieures;
 
 b.
@@ -602,42 +593,24 @@ Art. 25
 
 Contributions volontaires
 
-1 Si les branches de l’économie concernées versent une contribution volontaire au titre
+1 Si les branches de l’économie concernées versent une contribution volontaire au
 
-de la mise en valeur des produits agricoles du pays, prélevée sur des produits agricoles
-importés, le Conseil fédéral peut, afin de respecter les engagements pris sur le plan
-international, fixer le montant maximal de la contribution. Il peut déléguer cette
-compétence au département.
-4
-5
-
-8
-
-RS 632.10
-RS 946.201
-
-910.1
-
-Loi fédérale
-
+titre de la mise en valeur des produits agricoles du pays, prélevée sur des produits
+agricoles importés, le Conseil fédéral peut, afin de respecter les engagements pris
+sur le plan international, fixer le montant maximal de la contribution. Il peut déléguer cette compétence au département.
 2 Si le montant maximal des contributions volontaires est réduit en vertu d’accords
-
-internationaux, les contributions sont réduites dans la même proportion que les droits
-de douane. Il peut être dérogé à cette règle dans des cas dûment justifiés.
+internationaux, les contributions sont réduites dans la même proportion que les
+droits de douane. Il peut être dérogé à cette règle dans des cas dûment justifiés.
 
 Section 4: Exportation
 Art. 26
-La Confédération peut accorder des contributions à l’exportation de produits agricoles
-et de produits agricoles transformés.
+La Confédération peut accorder des contributions à l’exportation de produits agricoles et de produits agricoles transformés.
 
 Section 5: Observation des prix
 Art. 27
 1 Le Conseil fédéral peut soumettre à observation les prix faisant l’objet de mesures
-
-de politique agricole prises par la Confédération, et ce, à tous les échelons de la filière
-allant de la production à la consommation.
+de politique agricole prises par la Confédération, et ce, à tous les échelons de la filière allant de la production à la consommation.
 2 Il désigne le service chargé d’effectuer les enquêtes nécessaires et d’informer le
-
 public.
 
 Chapitre 2: Economie laitière
@@ -650,7 +623,18 @@ Champ d’application
 2 Le Conseil fédéral peut appliquer certaines dispositions, notamment les articles 11,
 
 38 et 44, au lait de chèvre et au lait de brebis.
+
+7
+
+RS 946.201
+
+9
+
+910.1
+
 Art. 29
+
+Agriculture
 
 Prix-cible
 
@@ -668,19 +652,12 @@ Contingentement laitier
 1 Le Conseil fédéral limite la production de lait destiné à la commercialisation en
 
 attribuant des contingents aux producteurs.
-
-9
-
-910.1
-
-Agriculture
-
 2 En fixant les contingents, le Conseil fédéral peut prendre en considération la com-
 
 position du lait, notamment la teneur en matière grasse.
-3 Il peut déterminer le contingent maximal par hectare et l’échelonner en fonction des
+3 Il peut déterminer le contingent maximal par hectare et l’échelonner en fonction
+des zones du cadastre de production (art. 4).
 
-zones du cadastre de production (art. 4).
 Art. 31
 
 Adaptation de la quantité totale
@@ -690,16 +667,16 @@ Art. 32
 
 Adaptation des contingents
 
-1 Le Conseil fédéral décide dans quelle mesure les contingents peuvent être adaptés à
+1 Le Conseil fédéral décide dans quelle mesure les contingents peuvent être adaptés
 
-la situation de l’exploitation.
+à la situation de l’exploitation.
 2 Il peut prévoir que les producteurs aient la possibilité de transférer des contingents.
 
-Il fixe les conditions à cet effet. Il peut exclure le transfert des contingents qui ne sont
-pas utilisés et prévoir la réduction des contingents transférés.
+Il fixe les conditions à cet effet. Il peut exclure le transfert des contingents qui ne
+sont pas utilisés et prévoir la réduction des contingents transférés.
 3 Le transfert de contingents effectué indépendamment de la surface est subordonné
-
 aux conditions suivantes:
+
 a.
 
 l’acquéreur du contingent doit prouver qu’il fournit les prestations écologiques exigées à l’article 70, 2e alinéa;
@@ -713,27 +690,9 @@ Art. 33
 
 Contingents spéciaux
 
-1 Si les fonds prévus dans la loi fédérale du 13 décembre 19746 sur l’importation et
+1 Si les fonds prévus dans la loi fédérale du 13 décembre 19748 sur l’importation et
 
-l’exportation de produits agricoles transformés ne suffisent pas à compenser la différence entre le prix du lait en Suisse et à l’étranger et qu’une demande supplémentaire
-de lait destiné à la fabrication de produits d’exportation existe, le Conseil fédéral fixe
-temporairement des contingents spéciaux dépassant la quantité totale prévue à l’article
-30.
-2 Le producteur verse une contribution pour le lait livré dans le cadre d’un contingent
-
-spécial.
-3 Le Conseil fédéral fixe la durée et le volume du contingent ainsi que les conditions
-
-d’octroi. Il peut charger un service de gérer ces contingents spéciaux et de les répartir.
-Art. 34
-
-Contingents supplémentaires
-
-Les producteurs de lait établis en dehors de la région de montagne se voient attribuer
-à titre temporaire un contingent supplémentaire pour les animaux qu’ils achètent dans
-cette région.
-
-6
+l’exportation de produits agricoles transformés ne suffisent pas à compenser la différence entre le prix du lait en Suisse et à l’étranger et qu’une demande supplémentaire de lait destiné à la fabrication de produits d’exportation existe, le Conseil fédé8
 
 10
 
@@ -743,6 +702,19 @@ RS 632.111.72
 
 Loi fédérale
 
+ral fixe temporairement des contingents spéciaux dépassant la quantité totale prévue
+à l’article 30.
+2 Le producteur verse une contribution pour le lait livré dans le cadre d’un contingent spécial.
+3 Le Conseil fédéral fixe la durée et le volume du contingent ainsi que les conditions
+d’octroi. Il peut charger un service de gérer ces contingents spéciaux et de les répartir.
+
+Art. 34
+
+Contingents supplémentaires
+
+Les producteurs de lait établis en dehors de la région de montagne se voient attribuer
+à titre temporaire un contingent supplémentaire pour les animaux qu’ils achètent
+dans cette région.
 Art. 35
 
 Quantité maximale par hectare
@@ -753,10 +725,10 @@ Art. 36
 
 Taxe pour dépassement de contingent
 
-1 Le producteur doit verser une taxe pour le lait livré en sus du contingent total dont il
+1 Le producteur doit verser une taxe pour le lait livré en sus du contingent total dont
 
-bénéficie en vertu des articles 30, 33 et 34. La taxe ne peut excéder 85 pour cent du
-prix-cible.
+il bénéficie en vertu des articles 30, 33 et 34. La taxe ne peut excéder 85 pour cent
+du prix-cible.
 2 Le Conseil fédéral peut prévoir qu’en lieu et place du versement de la taxe, les dé-
 
 passements de contingent ou les sous-livraisons sont, totalement ou en partie:
@@ -785,7 +757,13 @@ mercialisé et transformé en fromage.
 2 Le Conseil fédéral détermine le montant du supplément et les conditions d’octroi.
 
 Ce faisant, il tient compte du prix-cible.
+11
+
+910.1
+
 Art. 39
+
+Agriculture
 
 Supplément de non-ensilage
 
@@ -793,8 +771,8 @@ Supplément de non-ensilage
 
 transformé en fromage.
 2 Le Conseil fédéral fixe les sortes de fromage donnant droit au supplément, le
-
 montant de celui-ci et les conditions d’octroi.
+
 Art. 40
 
 Promotion des ventes dans le pays
@@ -802,16 +780,9 @@ Promotion des ventes dans le pays
 1 La Confédération peut octroyer des aides afin de promouvoir la vente de certains
 
 produits laitiers.
-
-11
-
-910.1
-
-Agriculture
-
 2 Le Conseil fédéral détermine les produits, le montant des aides, les conditions
-
 d’octroi et, le cas échéant, la composition des produits. Il peut déléguer cette compétence au département ou à l’office, qui consultent le Département fédéral des finances ou l’Administration fédérale des finances.
+
 Art. 41
 
 Aides à l’exportation
@@ -823,9 +794,9 @@ en fonction de la situation régnant sur les différents marchés étrangers.
 
 fonction de leur composition.
 3 Le Conseil fédéral détermine le montant des aides et les conditions d’octroi. Il peut
-
 déléguer cette compétence au département ou à l’office, qui décident après avoir
 consulté le Département fédéral des finances ou l’Administration fédérale des finances.
+
 Art. 42
 
 Importation de beurre
@@ -833,10 +804,9 @@ Importation de beurre
 1 L’office peut déterminer la quantité de beurre pouvant être importée dans le cadre
 
 du contingent tarifaire no 7 (produits laitiers en équivalents–lait).
-2 Des parts de contingents tarifaires peuvent être accordées aux producteurs de beurre,
-
-aux fabricants de fromage fondu et aux entreprises de transformation de l’industrie
-alimentaire.
+2 Des parts de contingents tarifaires peuvent être accordées aux producteurs de
+beurre, aux fabricants de fromage fondu et aux entreprises de transformation de
+l’industrie alimentaire.
 3 L’office règle les modalités.
 
 Section 5: Mesures spéciales
@@ -847,6 +817,9 @@ Obligation d’annoncer
 1 Le transformateur de lait est tenu d’annoncer au service désigné par le Conseil fé-
 
 déral:
+
+12
+
 a.
 
 la quantité de lait que lui ont livrée les producteurs;
@@ -855,9 +828,12 @@ b.
 
 la manière dont il a utilisé le lait.
 
-2 Les producteurs qui pratiquent la vente directe de lait et de produits laitiers annon-
+910.1
 
-cent la quantité produite et le volume écoulé de cette manière.
+Loi fédérale
+
+2 Les producteurs qui pratiquent la vente directe de lait et de produits laitiers annoncent la quantité produite et le volume écoulé de cette manière.
+
 Art. 44
 
 Régime d’autorisation
@@ -868,13 +844,7 @@ Art. 45
 
 Rétribution des organisations laitières
 
-La Confédération rétribue les organisations laitières chargées de tâches de droit public
-pour les prestations qu’elle exige de leur part.
-12
-
-910.1
-
-Loi fédérale
+La Confédération rétribue les organisations laitières chargées de tâches de droit public pour les prestations qu’elle exige de leur part.
 
 Chapitre 3: Production animale
 Section 1: Orientation des structures
@@ -885,9 +855,7 @@ Effectifs maximaux
 1 Le Conseil fédéral peut fixer l’effectif maximal par exploitation des différentes es-
 
 pèces d’animaux de rente.
-2 Lorsqu’un
-
-exploitant détient plusieurs espèces d’animaux de rente, l’effectif
+2 Lorsqu’un exploitant détient plusieurs espèces d’animaux de rente, l’effectif
 maximal est déterminé en fonction de la part de chacune d’elles dans l’ensemble de
 la production.
 3 Le Conseil fédéral peut prévoir des dérogations pour:
@@ -906,19 +874,23 @@ Art. 47
 
 Taxe
 
-1 Toute exploitation qui dépasse l’effectif maximal prévu à l’article 46 doit verser une
+1 Toute exploitation qui dépasse l’effectif maximal prévu à l’article 46 doit verser
 
-taxe annuelle.
+une taxe annuelle.
 2 Le Conseil fédéral fixe la taxe de manière que la garde d’animaux en surnombre ne
-
 soit pas rentable.
 3 Lorsque, dans une exploitation, le cheptel est détenu conjointement par plusieurs
 
 personnes, chacune d’entre elles doit verser une taxe proportionnelle au nombre
 d’animaux qu’elle possède.
 4 Les partages d’exploitation opérés à la seule fin de contourner les dispositions en
-
 matière d’effectifs maximaux ne sont pas reconnus.
+
+13
+
+910.1
+
+Agriculture
 
 Section 2: Bétail de boucherie et viande
 Art. 48
@@ -945,12 +917,6 @@ des achats déterminés et contrôlés auprès des abattoirs suisses.
 3 Le même animal indigène ou les mêmes parties d’un animal indigène ne peuvent
 
 compter qu’une seule fois dans l’attribution des parts de contingents tarifaires.
-13
-
-910.1
-
-Agriculture
-
 4 Le Conseil fédéral peut ordonner une procédure d’enchères pour des produits dé-
 
 terminés.
@@ -958,9 +924,9 @@ Art. 49
 
 Classification en fonction de la qualité
 
-1 Le Conseil fédéral édicte des directives relatives à la classification, en fonction de la
+1 Le Conseil fédéral édicte des directives relatives à la classification, en fonction de
 
-qualité, des bovins, équidés, porcs, ovins et caprins abattus.
+la qualité, des bovins, équidés, porcs, ovins et caprins abattus.
 2 Il peut:
 
 a.
@@ -978,8 +944,9 @@ Art. 50
 
 Fonds de réserve
 
-1 La Confédération constitue un fonds de réserve. Celui-ci sert notamment à financer:
+1 La Confédération constitue un fonds de réserve. Celui-ci sert notamment à finan-
 
+cer:
 a.
 
 l’allégement du marché en cas d’excédents saisonniers ou d’autres excédents
@@ -992,7 +959,9 @@ la classification en fonction de la qualité effectuée par un service indépend
 2 Le fonds de réserve est alimenté par une part des droits de douane perçus sur les
 
 importations de viande.
-3 Cette part correspond au plus à 10 pour cent de la valeur du produit suisse équivalent.
+3 Cette part correspond au plus à 10 pour cent de la valeur du produit suisse équiva-
+
+lent.
 4 Elle est fixée par le département après consultation des milieux concernés.
 
 Art. 51
@@ -1002,6 +971,13 @@ Transfert de tâches publiques
 1 Le Conseil fédéral peut confier à des organisations privées notamment les tâches
 
 suivantes:
+
+14
+
+910.1
+
+Loi fédérale
+
 a.
 
 mise en œuvre de mesures visant à alléger le marché lorsque l’offre saisonnière l’exige;
@@ -1029,12 +1005,6 @@ Caisse de compensation
 1 La Confédération constitue une caisse de compensation du prix des œufs et des
 
 produits à base d’œufs.
-14
-
-910.1
-
-Loi fédérale
-
 2 La caisse de compensation sert notamment à:
 
 a.
@@ -1049,11 +1019,10 @@ Art. 53
 
 Financement de la caisse de compensation
 
-1 La caisse de compensation est alimentée par une part des droits de douane perçus sur
+1 La caisse de compensation est alimentée par une part des droits de douane perçus
 
-les importations d’œufs en coquille et de produits à base d’œufs.
+sur les importations d’œufs en coquille et de produits à base d’œufs.
 2 Cette part varie selon les prestations fournies par la caisse de compensation. Elle
-
 correspond au plus à 4 centimes par œuf ou unité d’œuf.
 3 Elle est fixée par le département après consultation des milieux concernés.
 
@@ -1084,6 +1053,11 @@ la transformation des betteraves sucrières qu’elles ont fabriqués;
 d.
 
 d’organiser la transformation des betteraves sucrières à un coût avantageux.
+15
+
+910.1
+
+Agriculture
 
 3 Les sucreries reçoivent une indemnité forfaitaire pour l’exécution de leur mandat.
 
@@ -1099,32 +1073,24 @@ Art. 55
 
 Céréales
 
-1 La
+1 La Confédération
 
-Confédération prend à la frontière les mesures nécessaires au maintien de
+prend à la frontière les mesures nécessaires au maintien de
 l’approvisionnement approprié du pays en céréales indigènes.
-2 Le Conseil fédéral peut mandater une organisation au sens de l’article 8 pour prendre
 
-des mesures destinées à la mise en valeur de la production et à l’allégement temporaire
-du marché, telles que le stockage.
+2 Le Conseil fédéral peut mandater une organisation au sens de l’article 8 pour pren-
 
-15
+dre des mesures destinées à la mise en valeur de la production et à l’allégement temporaire du marché, telles que le stockage.
+3 Les frais des mesures destinées à la mise en valeur de la production ou à l’allé-
 
-910.1
-
-Agriculture
-
-3 Les frais des mesures destinées à la mise en valeur de la production ou à l’allégement
-
-du marché sont à la charge de l’organisation. En vertu de l’article 13, la Confédération
-peut participer aux frais des mesures destinées à alléger le marché.
+gement du marché sont à la charge de l’organisation. L’art. 9, al. 2, est applicable
+par analogie. La Confédération peut, dans les limites de l’art. 13, participer au financement des mesures destinées à alléger le marché.9
 Art. 56
 
 Oléagineux
 
-La Confédération peut allouer des contributions à la production et à la transformation
-d’oléagineux ainsi qu’à la production de légumineuses à graines afin d’assurer un
-approvisionnement approprié en huiles végétales et en protéines d’origine indigène.
+La Confédération peut allouer des contributions à la production et à la transformation d’oléagineux ainsi qu’à la production de légumineuses à graines afin d’assurer
+un approvisionnement approprié en huiles végétales et en protéines d’origine indigène.
 Art. 57
 
 Pommes de terre
@@ -1134,10 +1100,9 @@ Pommes de terre
 de maintenir la culture de pommes de terre à un niveau approprié à
 l’approvisionnement du pays, la Confédération peut encourager la mise en valeur de
 plants, de pommes de terre de table et de pommes de terre destinées à la transformation, d’origine indigène.
-2 La
+2 La Confédération peut notamment allouer des aides financières pour l’affourage-
 
-Confédération peut notamment allouer des aides financières pour
-l’affouragement en pommes de terre fraîches et leur transformation en denrées fourragères.
+ment en pommes de terre fraîches et leur transformation en denrées fourragères.
 Art. 58
 
 Fruits et produits à base de fruits
@@ -1146,6 +1111,17 @@ Fruits et produits à base de fruits
 
 y compris le raisin, et des produits à base de fruits.
 2 Elle peut soutenir la mise en valeur par l’octroi de contributions.
+
+9
+
+16
+
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2001
+(RO 2000 2232 2233; FF 1999 5440).
+
+910.1
+
+Loi fédérale
 
 Art. 59
 
@@ -1166,20 +1142,16 @@ Art. 60
 
 Autorisation de planter de la vigne et obligation d’annoncer
 
-1 Quiconque plante de nouvelles vignes doit être titulaire d’une autorisation du canton.
+1 Quiconque plante de nouvelles vignes doit être titulaire d’une autorisation du can-
+
+ton.
 2 Toute reconstitution de cultures doit être annoncée au canton.
-3 Le canton autorise la plantation de vignes destinées à la production de vin à condition
+3 Le canton autorise la plantation de vignes destinées à la production de vin à condi-
 
-que l’endroit choisi soit propice à la viticulture.
-4 Le Conseil fédéral fixe les principes régissant l’autorisation de planter des vignes et
+tion que l’endroit choisi soit propice à la viticulture.
+4 Le Conseil fédéral fixe les principes régissant l’autorisation de planter des vignes
 
-l’obligation d’annoncer. Il peut prévoir des dérogations.
-16
-
-910.1
-
-Loi fédérale
-
+et l’obligation d’annoncer. Il peut prévoir des dérogations.
 Art. 61
 
 Cadastre viticole
@@ -1200,9 +1172,9 @@ Désignation
 1 Le Conseil fédéral peut définir les notions d’appellation d’origine, d’appellation
 
 d’origine contrôlée et d’indication de provenance.
-2 Il peut déléguer aux cantons la tâche de réglementer l’utilisation des désignations. Il
+2 Il peut déléguer aux cantons la tâche de réglementer l’utilisation des désignations.
+Il fixe les principes à cet effet.
 
-fixe les principes à cet effet.
 Art. 64
 
 Classement
@@ -1210,14 +1182,25 @@ Classement
 1 Les lots de vendanges sont classés en trois catégories selon leur teneur naturelle en
 
 sucre et le rendement à l’unité de surface:
-a. catégorie 1: raisin permettant l’élaboration de vins avec appellation d’origine
-ou avec appellation d’origine contrôlée;
+a. catégorie 1: raisin permettant l’élaboration de vins avec appellation
+d’origine ou avec appellation d’origine contrôlée;
 b. catégorie 2: raisin permettant l’élaboration de vins avec indication de provenance;
-c. catégorie 3: raisin ne permettant que l’élaboration de vins sans appellation
-d’origine ni indication de provenance.
-2 Le Conseil fédéral peut, par catégorie, fixer des teneurs minimales en sucre et limiter
+17
 
-la production par unité de surface.
+910.1
+
+c.
+
+Agriculture
+
+catégorie 3:
+
+raisin ne permettant que l’élaboration de vins sans appellation
+d’origine ni indication de provenance.
+
+2 Le Conseil fédéral peut, par catégorie, fixer des teneurs minimales en sucre et li-
+
+miter la production par unité de surface.
 3 Les cantons peuvent fixer des teneurs minimales en sucre supérieures et des limites
 
 de production par unité de surface inférieures à celles fixées par le Conseil fédéral.
@@ -1229,9 +1212,8 @@ Contrôle de la vendange
 
 à l’office.
 2 Le Conseil fédéral édicte les dispositions relatives au contrôle de la vendange.
-3 La Confédération peut participer aux frais occasionnés par le contrôle de la vendange
+3 La Confédération peut participer aux frais occasionnés par le contrôle de la vendange à raison de 80 pour cent au plus.
 
-à raison de 80 pour cent au plus.
 Art. 66
 
 Fonds viticole
@@ -1242,19 +1224,10 @@ vignoble et à favoriser l’écoulement de produits viti-vinicoles de qualité.
 2 Le fonds viticole est alimenté par une part des droits de douane perçus sur les im-
 
 portations de vins, de moûts et de jus de raisin.
-
-17
-
-910.1
-
-Agriculture
-
 3 La part des droits de douane perçus sur les importations de vins ne dépasse pas 10
-
 pour cent de la valeur des produits suisses équivalents.
-4 Après consultation de l’Interprofession du vin suisse, le département fixe la part des
-
-droits de douane affectée au fonds.
+4 Après consultation de l’Interprofession du vin suisse, le département fixe la part
+des droits de douane affectée au fonds.
 
 Section 2: Contrôle du commerce des vins
 Art. 67
@@ -1271,12 +1244,12 @@ Art. 68
 
 Obligations concernant le commerce des vins
 
-1 Quiconque
+1 Quiconque exerce le commerce des vins au sens de l’article 67, 2e alinéa, a l’obli-
 
-exerce le commerce des vins au sens de l’article 67, 2e alinéa, a
-
-l’obligation:
+gation:
 a.
+
+18
 
 d’être inscrit au registre du commerce;
 
@@ -1286,19 +1259,21 @@ d’annoncer le début de son activité à l’autorité de contrôle;
 
 c.
 
-de tenir une comptabilité relative à l’ensemble des transactions portant sur les
-produits mentionnés à l’article 67, 2e alinéa;
+de tenir une comptabilité relative à l’ensemble des transactions portant sur
+les produits mentionnés à l’article 67, 2e alinéa;
+
+910.1
+
+Loi fédérale
 
 d.
 
 de dresser chaque année un inventaire des stocks de vin et de calculer le volume de ventes annuel en hectolitres.
 
-2 Le Conseil fédéral peut fixer d’autres obligations permettant l’exécution des con-
+2 Le Conseil fédéral peut fixer d’autres obligations permettant l’exécution des contrôles.
+3 Si la protection des désignations n’en souffre pas, le Conseil fédéral peut prévoir
 
-trôles.
-3 Si la protection des désignations n’en souffre pas, le Conseil fédéral peut prévoir des
-
-assouplissements ou des dérogations, notamment pour:
+des assouplissements ou des dérogations, notamment pour:
 a.
 
 les producteurs qui vendent exclusivement leurs produits aux revendeurs finaux et aux consommateurs finaux;
@@ -1316,14 +1291,8 @@ Art. 69
 
 Contrôle
 
-Le Conseil fédéral édicte les dispositions détaillées relatives au contrôle et désigne les
-autorités de contrôle.
-
-18
-
-910.1
-
-Loi fédérale
+Le Conseil fédéral édicte les dispositions détaillées relatives au contrôle et désigne
+les autorités de contrôle.
 
 Titre 3: Paiements directs
 Chapitre 1: Dispositions générales
@@ -1331,9 +1300,9 @@ Art. 70
 
 Principe et conditions
 
-1 La Confédération octroie aux exploitants d’entreprises paysannes cultivant le sol des
+1 La Confédération octroie aux exploitants d’entreprises paysannes cultivant le sol
 
-paiements directs généraux et des contributions écologiques s’ils prouvent qu’ils
+des paiements directs généraux et des contributions écologiques s’ils prouvent qu’ils
 fournissent les prestations écologiques requises.
 2 Sont requises les prestations écologiques suivantes:
 
@@ -1369,9 +1338,14 @@ contributions écologiques présentant un intérêt économique.
 
 dispositions de la législation sur la protection des eaux, de l’environnement et des
 animaux applicables à l’agriculture.
-5 Le Conseil fédéral fixe, en vue de l’octroi des paiements directs et des contributions
+5 Le Conseil fédéral fixe, en vue de l’octroi des paiements directs et des contributions écologiques:
 
-écologiques:
+19
+
+910.1
+
+Agriculture
+
 a.
 
 la taille minimale de l’exploitation;
@@ -1415,20 +1389,11 @@ Exploitation des terres en friche
 
 l’exploitation et l’entretien de terres en friche. Ils y sont notamment tenus lorsque
 l’exploitation des terres est nécessaire au maintien de l’agriculture, à la protection
-
-19
-
-910.1
-
-Agriculture
-
 contre des dangers naturels ou à la sauvegarde d’espèces animales ou végétales particulièrement dignes d’être protégées.
 2 Cette obligation est valable pendant au moins trois ans. Celui qui, à l’expiration de
-
 ce délai, veut exploiter lui-même ses terres ou les remettre en fermage, est tenu d’en
 informer l’exploitant au moins six mois auparavant.
 3 Les cantons édictent au besoin des dispositions d’exécution; en cas de contestation,
-
 ils statuent sur l’obligation de tolérer l’exploitation ou l’entretien des terres en friche.
 
 Chapitre 2: Paiements directs généraux
@@ -1436,19 +1401,24 @@ Art. 72
 
 Contributions à la surface
 
-Afin de rétribuer les prestations fournies dans l’intérêt général, la Confédération verse
-aux exploitants d’entreprises paysannes cultivant le sol des contributions liées à la
-surface.
+Afin de rétribuer les prestations fournies dans l’intérêt général, la Confédération
+verse aux exploitants d’entreprises paysannes cultivant le sol des contributions liées
+à la surface.
 Art. 73
 
 Contributions pour la garde d’animaux consommant des fourrages
 grossiers
 
 1 Afin d’encourager et de maintenir la compétitivité de la production de lait et de
-
 viande à base de fourrages grossiers, ainsi que l’exploitation de l’ensemble des surfaces agricoles, notamment sous forme d’herbages, la Confédération octroie des
 contributions pour la garde d’animaux consommant des fourrages grossiers.
 2 Des contributions sont versées pour:
+
+20
+
+910.1
+
+Loi fédérale
 
 a.
 
@@ -1459,15 +1429,11 @@ b.
 la garde de bovins, d’équidés, d’ovins et de caprins.
 
 3 Si l’exploitation ne dispose pas de la base fourragère nécessaire à l’alimentation de
+tous les animaux consommant des fourrages grossiers qu’elle détient, les contributions sont réduites en conséquence.
+4 Le Conseil fédéral fixe le montant de la contribution allouée par animal ou par
 
-tous les animaux consommant des fourrages grossiers qu’elle détient, les contributions
-sont réduites en conséquence.
-4 Le Conseil fédéral fixe le montant de la contribution allouée par animal ou par unité
-
-de gros bétail.
+unité de gros bétail.
 5 Il peut:
-
-20
 
 a.
 
@@ -1482,26 +1448,20 @@ c.
 limiter le nombre d’animaux ou d’unités de gros bétail par hectare donnant
 droit à la contribution.
 
-910.1
-
-Loi fédérale
-
 Art. 74
 
 Contributions pour la garde d’animaux dans des conditions
 de production difficiles
 
 1 Afin de compenser les conditions de production difficiles, la Confédération alloue
-
 des contributions pour la garde d’animaux de rente consommant des fourrages grossiers dans la région de montagne et dans la zone préalpine de la région des collines.
 2 Elle verse des contributions pour la garde de bovins, d’équidés, d’ovins et de caprins.
-3 Les contributions sont réduites en conséquence si l’exploitation ne dispose pas de la
-
-base fourragère nécessaire à l’alimentation de tous les animaux consommant des
+3 Les contributions sont réduites en conséquence si l’exploitation ne dispose pas de
+la base fourragère nécessaire à l’alimentation de tous les animaux consommant des
 fourrages grossiers qu’elle détient.
-4 Le Conseil fédéral fixe le montant de la contribution allouée par unité de gros bétail
+4 Le Conseil fédéral fixe le montant de la contribution allouée par unité de gros bé-
 
-compte tenu des conditions de production.
+tail compte tenu des conditions de production.
 5 Il peut:
 
 a.
@@ -1519,12 +1479,17 @@ Contributions pour terrains en pente
 
 1 Afin d’encourager et de maintenir l’agriculture aux endroits où les conditions de
 
-production sont difficiles et pour garantir la protection et l’entretien du paysage rural,
-la Confédération octroie des contributions pour la surface agricole utile située sur des
-terrains en pente.
+production sont difficiles et pour garantir la protection et l’entretien du paysage rural, la Confédération octroie des contributions pour la surface agricole utile située
+sur des terrains en pente.
 2 Le Conseil fédéral fixe le montant de la contribution allouée par unité de surface
 
 compte tenu du mode d’utilisation des terres et des conditions de production, notamment de la déclivité.
+
+21
+
+910.1
+
+Agriculture
 
 Chapitre 3: Paiements directs écologiques
 Art. 76
@@ -1537,39 +1502,25 @@ Confédération verse des contributions écologiques afin d’encourager
 l’application et l’extension de modes de production particulièrement en accord avec
 la nature et respectueux de l’environnement et des animaux.
 2 Afin de promouvoir une exploitation écologique sur l’ensemble du territoire, le
-
 Conseil fédéral peut en outre prévoir l’octroi de certaines contributions écologiques
 aux entreprises non paysannes.
 3 La Confédération encourage la conservation de la richesse naturelle des espèces, en
 
-complément de la loi fédérale du 1er juillet 19667 sur la protection de la nature et du
+complément de la loi fédérale du 1er juillet 196610 sur la protection de la nature et du
 paysage. Elle octroie des contributions pour favoriser une compensation écologique
 appropriée sur les surfaces agricoles utiles.
 4 Elle peut allouer des contributions afin d’encourager l’exploitation extensive de
-
 surfaces agricoles utiles.
-7
-
-RS 451
-
-21
-
-910.1
-
-Agriculture
-
 5 Elle fixe le montant des contributions de sorte qu’il soit rentable de fournir une
-
 prestation particulièrement écologique. Ce faisant, elle tient compte des recettes
 supplémentaires pouvant être réalisées sur le marché.
 6 Si elle verse également une contribution en vertu des articles 18a à 18d de la loi
-
-fédérale du 1er juillet 1966 sur la protection de la nature et du paysage pour une même
-prestation fournie sur une même surface, le montant versé en vertu du présent article
-sera déduit de la contribution allouée en vertu de la loi précitée.
+fédérale du 1er juillet 1966 sur la protection de la nature et du paysage pour une
+même prestation fournie sur une même surface, le montant versé en vertu du présent
+article sera déduit de la contribution allouée en vertu de la loi précitée.
 7 Les fonds nécessaires à financer les indemnités prévues à l’article 62a de la loi fé-
 
-dérale du 24 janvier 19918 sur la protection des eaux sont prélevés sur les crédits
+dérale du 24 janvier 199111 sur la protection des eaux sont prélevés sur les crédits
 approuvés par l’Assemblée fédérale pour l’octroi des contributions écologiques.
 Art. 77
 
@@ -1593,10 +1544,22 @@ c.
 
 la charge maximale en bétail ainsi que les autres conditions et charges déterminant le droit à la contribution.
 
-3 Il peut définir les conditions auxquelles les cantons peuvent accorder une partie des
+3 Il peut définir les conditions auxquelles les cantons peuvent accorder une partie
 
-contributions d’estivage à ceux qui couvrent les dépenses liées à l’infrastructure
+des contributions d’estivage à ceux qui couvrent les dépenses liées à l’infrastructure
 considérée, mais qui ne sont pas exploitants.
+
+10
+11
+
+22
+
+RS 451
+RS 814.20
+
+910.1
+
+Loi fédérale
 
 Titre 4: Mesures d’accompagnement social
 Art. 78
@@ -1610,9 +1573,8 @@ nancer une aide aux exploitations paysannes.
 
 paysanne, afin de remédier ou de parer à des difficultés financières qui ne leur sont
 pas imputables.
-3 L’octroi de fonds fédéraux est subordonné au versement d’une contribution canto-
+3 L’octroi de fonds fédéraux est subordonné au versement d’une contribution cantonale équitable. Les prestations de tiers peuvent être prises en considération.
 
-nale équitable. Les prestations de tiers peuvent être prises en considération.
 Art. 79
 
 Octroi de l’aide aux exploitations paysannes
@@ -1620,17 +1582,6 @@ Octroi de l’aide aux exploitations paysannes
 1 Le canton octroie l’aide sous forme de prêts sans intérêts permettant aux exploita-
 
 tions paysannes:
-
-8
-
-22
-
-RS 814.20
-
-910.1
-
-Loi fédérale
-
 a.
 
 de convertir des dettes et d’alléger ainsi le service des intérêts;
@@ -1663,7 +1614,6 @@ c.
 la charge que représente l’endettement après l’octroi du prêt n’est pas excessive.
 
 2 Afin que l’exploitation agricole du sol ou une occupation suffisante du territoire
-
 soient assurées, des prêts peuvent aussi être accordés dans la région de montagne et
 dans la région des collines à des exploitations qui ne sont viables qu’à la faveur d’un
 revenu principal non agricole (entreprises exploitées à titre accessoire).
@@ -1677,9 +1627,15 @@ Approbation par l’office
 
 ajouté aux autres prêts alloués au titre d’aide aux exploitations paysannes et aux crédits d’investissements, excède un montant limite. Celui-ci est fixé par le Conseil fédéral.
 2 Dans un délai de 30 jours, l’office approuve la décision ou communique au canton
-
 qu’il statuera lui-même sur l’affaire. Il entend le canton avant de prendre une décision.
+
+23
+
+910.1
+
 Art. 82
+
+Agriculture
 
 Restitution en cas d’aliénation avec profit
 
@@ -1702,13 +1658,6 @@ Art. 85
 Utilisation des prêts remboursés et des intérêts
 
 1 Le canton réaffecte les prêts remboursés à l’aide aux exploitations paysannes.
-
-23
-
-910.1
-
-Agriculture
-
 2 Les intérêts sont utilisés, dans l’ordre indiqué, aux fins suivantes:
 
 a.
@@ -1725,8 +1674,7 @@ octroi de nouveaux prêts.
 
 3 Si, dans un canton donné, les sommes remboursées et les intérêts excèdent les be-
 
-soins, l’office peut exiger la restitution de l’excédent et l’allouer au besoin à un autre
-canton.
+soins, l’office peut exiger la restitution de l’excédent et l’allouer au besoin à un autre canton.
 Art. 86
 
 Pertes
@@ -1736,9 +1684,7 @@ Pertes
 montant limite prévu à l’article 81, y compris les frais de procédure éventuels, si les
 intérêts ne suffisent pas à cet effet.
 2 La Confédération et le canton couvrent, au prorata de leurs prestations, les pertes
-
-résultant de l’octroi de prêts approuvés par l’office en vertu de l’article 81, y compris
-les frais de procédure éventuels, si les intérêts ne suffisent pas à cet effet.
+résultant de l’octroi de prêts approuvés par l’office en vertu de l’article 81, y compris les frais de procédure éventuels, si les intérêts ne suffisent pas à cet effet.
 
 Titre 5: Amélioration des structures
 Chapitre 1: Dispositions générales
@@ -1748,6 +1694,8 @@ Principe
 
 1 La Confédération octroie des contributions et des crédits d’investissements afin:
 
+24
+
 a.
 
 d’améliorer les bases d’exploitation de sorte à diminuer les frais de production;
@@ -1756,6 +1704,10 @@ b.
 
 d’améliorer les conditions de vie et les conditions économiques du monde
 rural, notamment dans la région de montagne;
+
+910.1
+
+Loi fédérale
 
 c.
 
@@ -1769,25 +1721,17 @@ l’environnement, de la protection des animaux et de l’aménagement du territ
 
 e.
 
-de promouvoir la remise de petits cours d’eau à un état proche des conditions
-naturelles.
+de promouvoir la remise de petits cours d’eau à un état proche des conditions naturelles.
 
 2 Les mesures doivent être conçues de façon à ne pas influer sur la concurrence avec
-
 les entreprises artisanales.
+
 Art. 88
 
 Conditions régissant les mesures collectives
 
-Des contributions sont accordées pour les mesures collectives d’envergure, telles que
-la réorganisation de la propriété foncière et les réseaux de dessertes, si ces mesures:
-
-24
-
-910.1
-
-Loi fédérale
-
+Des contributions sont accordées pour les mesures collectives d’envergure, telles
+que la réorganisation de la propriété foncière et les réseaux de dessertes, si ces mesures:
 a.
 
 s’appliquent essentiellement à une région géographiquement ou économiquement délimitée;
@@ -1833,12 +1777,19 @@ le requérant dispose d’une formation appropriée.
 soient assurées, des aides financières peuvent aussi être accordées, dans la région de
 montagne et dans la région des collines, à des exploitations qui ne sont viables qu’à
 la faveur d’un revenu principal non agricole (entreprises exploitées à titre accessoire).
+
+25
+
+910.1
+
 Art. 90
+
+Agriculture
 
 Protection d’objets d’importance nationale
 
-Les inventaires fédéraux des objets d’importance nationale sont contraignants pour la
-réalisation d’améliorations de structures subventionnées par la Confédération.
+Les inventaires fédéraux des objets d’importance nationale sont contraignants pour
+la réalisation d’améliorations de structures subventionnées par la Confédération.
 Art. 91
 
 Restitution en cas d’aliénation avec profit
@@ -1862,13 +1813,8 @@ Art. 92
 
 Surveillance
 
-L’amélioration des structures est soumise à la surveillance du canton pendant et après
-l’exécution des travaux.
-25
-
-910.1
-
-Agriculture
+L’amélioration des structures est soumise à la surveillance du canton pendant et
+après l’exécution des travaux.
 
 Chapitre 2: Contributions
 Section 1: Octroi des contributions
@@ -1888,9 +1834,7 @@ b.
 des bâtiments ruraux.
 
 2 Les contributions sont allouées par voie de décision.
-3 L’octroi d’une contribution fédérale est subordonné au versement d’une contribution
-
-équitable par le canton, y compris les collectivités locales de droit public.
+3 L’octroi d’une contribution fédérale est subordonné au versement d’une contribution équitable par le canton, y compris les collectivités locales de droit public.
 4 Le Conseil fédéral peut lier l’octroi des contributions à des conditions et des charges.
 
 Art. 94
@@ -1911,7 +1855,13 @@ la réorganisation de la propriété foncière et des rapports d’affermage.
 
 a.
 
+26
+
 les bâtiments d’exploitation;
+
+910.1
+
+Loi fédérale
 
 b.
 
@@ -1926,11 +1876,11 @@ Art. 95
 
 Améliorations foncières
 
-1 La Confédération alloue, pour des améliorations foncières, des contributions jusqu’à
+1 La Confédération alloue, pour des améliorations foncières, des contributions jus-
 
-concurrence de 40 pour cent du coût. Sont aussi considérées comme coût les dépenses
-occasionnées par les mesures exigées en vertu d’autres lois fédérales et directement
-liées à l’ouvrage subventionné.
+qu’à concurrence de 40 pour cent du coût. Sont aussi considérées comme coût les
+dépenses occasionnées par les mesures exigées en vertu d’autres lois fédérales et
+directement liées à l’ouvrage subventionné.
 2 Dans la région de montagne, la contribution peut atteindre au plus 50 pour cent du
 
 coût, lorsque l’amélioration foncière:
@@ -1942,18 +1892,10 @@ b.
 
 est un ouvrage collectif de grande ampleur.
 
-3 La Confédération peut allouer des contributions supplémentaires jusqu’à concur-
-
-rence de 20 pour cent du coût pour des améliorations foncières destinées à remédier
-aux conséquences particulièrement graves d’événements naturels exceptionnels, si un
-soutien équitable du canton, des communes et de fonds de droit public ne suffit pas à
-financer les travaux nécessaires.
-
-26
-
-910.1
-
-Loi fédérale
+3 La Confédération peut allouer des contributions supplémentaires jusqu’à concurrence de 20 pour cent du coût pour des améliorations foncières destinées à remédier
+aux conséquences particulièrement graves d’événements naturels exceptionnels, si
+un soutien équitable du canton, des communes et de fonds de droit public ne suffit
+pas à financer les travaux nécessaires.
 
 Art. 96
 
@@ -1963,37 +1905,38 @@ Bâtiments ruraux
 
 transformation et la rénovation de bâtiments ruraux.
 2 Des contributions sont octroyées pour les bâtiments d’exploitation d’une entreprise
-
 agricole si elle est exploitée par son propriétaire.
 3 Des contributions peuvent être allouées pour des bâtiments d’exploitation et des
+bâtiments alpestres aux fermiers qui ont un droit de superficie. Le Conseil fédéral
+fixe les conditions d’octroi.
 
-bâtiments alpestres aux fermiers qui ont un droit de superficie. Le Conseil fédéral fixe
-les conditions d’octroi.
 Art. 97
 
 Approbation des projets
 
-1 Le canton approuve les projets d’améliorations foncières et de bâtiments ruraux pour
+1 Le canton approuve les projets d’améliorations foncières et de bâtiments ruraux
 
-lesquels la Confédération accorde des contributions.
+pour lesquels la Confédération accorde des contributions.
 2 Il soumet à temps le projet à l’office.
 3 Il met le projet à l’enquête publique et fait paraître un avis dans l’organe cantonal
-
 des publications officielles.
 4 Il donne la possibilité de faire opposition aux organisations qui ont qualité pour
-
-recourir en vertu de la législation portant sur la protection de la nature et du paysage,
-sur la protection de l’environnement et sur les chemins de randonnée pédestre.
+recourir en vertu de la législation portant sur la protection de la nature et du paysage, sur la protection de l’environnement et sur les chemins de randonnée pédestre.
 5 L’office consulte au besoin d’autres autorités fédérales dont le champ d’activité est
+concerné par le projet. Il indique au canton les conditions et les charges auxquelles
+est subordonné l’octroi d’une contribution.
 
-concerné par le projet. Il indique au canton les conditions et les charges auxquelles est
-subordonné l’octroi d’une contribution.
+27
+
+910.1
+
+Agriculture
+
 6 Le Conseil fédéral spécifie les projets ne devant pas être soumis à l’approbation de
-
 l’office.
 7 L’office ne décide de l’octroi d’une contribution qu’au moment où le projet a été
-
 définitivement approuvé.
+
 Art. 98
 
 Fonds disponibles
@@ -2012,14 +1955,7 @@ Raccordement à d’autres ouvrages
 contribution sont tenus de tolérer le raccordement à d’autres ouvrages, si celui-ci est
 judicieux eu égard aux conditions naturelles et techniques.
 2 Le canton statue sur le raccordement et fixe, dans les cas justifiés, une rétribution
-
 équitable pour l’utilisation de l’ouvrage existant.
-
-27
-
-910.1
-
-Agriculture
 
 Art. 100
 
@@ -2034,13 +1970,10 @@ Remaniements parcellaires contractuels
 1 Plusieurs propriétaires fonciers peuvent convenir par écrit de procéder à un rema-
 
 niement parcellaire. Le contrat doit indiquer les immeubles compris dans ce remaniement et fixer le règlement des charges foncières et des frais.
-2 L’approbation de la nouvelle répartition par le canton tient lieu d’authentification du
-
-contrat portant sur le transfert de la propriété. Les cantons ne peuvent prélever ni droit
-de mutation ni taxe semblable sur ces remaniements.
-3 Le transfert des gages immobiliers est régi par l’article 802 et l’inscription au registre
-
-foncier par l’article 954, 2e alinéa, du code civil9.
+2 L’approbation de la nouvelle répartition par le canton tient lieu d’authentification
+du contrat portant sur le transfert de la propriété. Les cantons ne peuvent prélever ni
+droit de mutation ni taxe semblable sur ces remaniements.
+3 Le transfert des gages immobiliers est régi par l’article 802 et l’inscription au registre foncier par l’article 954, 2e alinéa, du code civil12.
 4 Le canton règle la procédure subséquente.
 
 Section 3: Préservation des structures améliorées
@@ -2051,37 +1984,9 @@ Interdiction de désaffecter et de morceler
 1 Les immeubles, les ouvrages, les installations et les bâtiments ruraux ayant fait
 
 l’objet de contributions de la Confédération ne doivent pas être utilisés à des fins
-autres qu’agricoles pendant les 20 ans qui suivent le versement du solde des contributions fédérales; en outre, les terrains ayant été compris dans le périmètre d’un remaniement parcellaire ne doivent pas être morcelés.
-2 Celui qui contrevient à l’interdiction de désaffecter et de morceler doit rembourser
-
-les contributions reçues de la Confédération et réparer les dommages causés par la
-désaffectation ou le morcellement.
-3 Le canton peut autoriser des dérogations à l’interdiction de désaffecter et de morceler
-
-lorsque des motifs importants le justifient. Il décide si les contributions doivent être
-restituées intégralement ou en partie ou s’il renonce au remboursement.
-Art. 103
-
-Entretien et exploitation
-
-1 Lorsque l’amélioration de structures est réalisée avec l’aide de la Confédération, les
-
-cantons doivent veiller:
-
-9
+12
 
 28
-
-a.
-
-à ce que les surfaces agricoles soient exploitées de manière durable et que les
-surfaces de compensation écologique et les biotopes soient exploités de
-manière appropriée;
-
-b.
-
-à ce que les ouvrages, les installations et les bâtiments ruraux soient bien
-entretenus.
 
 RS 210
 
@@ -2089,11 +1994,34 @@ RS 210
 
 Loi fédérale
 
-2 En
+autres qu’agricoles pendant les 20 ans qui suivent le versement du solde des contributions fédérales; en outre, les terrains ayant été compris dans le périmètre d’un remaniement parcellaire ne doivent pas être morcelés.
+2 Celui qui contrevient à l’interdiction de désaffecter et de morceler doit rembourser
+les contributions reçues de la Confédération et réparer les dommages causés par la
+désaffectation ou le morcellement.
+3 Le canton peut autoriser des dérogations à l’interdiction de désaffecter et de morceler lorsque des motifs importants le justifient. Il décide si les contributions doivent
+être restituées intégralement ou en partie ou s’il renonce au remboursement.
 
-cas de négligence grave dans l’exploitation et dans l’entretien ou en cas
-d’entretien inadéquat, les cantons peuvent être tenus de rembourser les contributions.
-Ils peuvent se retourner contre les bénéficiaires.
+Art. 103
+
+Entretien et exploitation
+
+1 Lorsque l’amélioration de structures est réalisée avec l’aide de la Confédération,
+
+les cantons doivent veiller:
+a.
+
+à ce que les surfaces agricoles soient exploitées de manière durable et que
+les surfaces de compensation écologique et les biotopes soient exploités de
+manière appropriée;
+
+b.
+
+à ce que les ouvrages, les installations et les bâtiments ruraux soient bien
+entretenus.
+
+2 En cas de négligence grave dans l’exploitation et dans l’entretien ou en cas
+d’entretien inadéquat, les cantons peuvent être tenus de rembourser les contributions. Ils peuvent se retourner contre les bénéficiaires.
+
 Art. 104
 
 Mention au registre foncier
@@ -2103,9 +2031,9 @@ Mention au registre foncier
 ainsi que l’obligation de rembourser les contributions font l’objet d’une mention au
 registre foncier.
 2 Le canton annonce d’office les cas impliquant la mention.
-3 Le Conseil fédéral peut prévoir des dérogations à la mention obligatoire. Il règle les
+3 Le Conseil fédéral peut prévoir des dérogations à la mention obligatoire. Il règle
 
-modalités de la radiation de la mention.
+les modalités de la radiation de la mention.
 
 Chapitre 3: Crédits d’investissements
 Art. 105
@@ -2126,9 +2054,16 @@ des mesures collectives.
 2 Les cantons allouent, par voie de décision, des crédits d’investissements sous la
 
 forme de prêts sans intérêts.
-3 Les prêts doivent être remboursés dans un délai de 20 ans au plus. Le Conseil fédéral
 
-règle les modalités.
+29
+
+910.1
+
+Agriculture
+
+3 Les prêts doivent être remboursés dans un délai de 20 ans au plus. Le Conseil fédé-
+
+ral règle les modalités.
 Art. 106
 
 Crédits d’investissements accordés pour des mesures individuelles
@@ -2147,8 +2082,6 @@ d’habitation et de bâtiments d’exploitation.
 
 2 Les fermiers reçoivent des crédits d’investissements:
 
-10
-
 a.
 
 à titre d’aide initiale unique destinée aux jeunes agriculteurs;
@@ -2160,29 +2093,19 @@ pour acquérir l’exploitation agricole d’un tiers;
 c.
 
 pour la construction, la transformation ou la rénovation de maisons
-d’habitation et de bâtiments d’exploitation, s’ils ont un droit de superficie, ou
-si le contrat de bail à ferme est annoté au registre foncier, conformément à
-l’article 290 du code des obligations10, pour la durée du crédit
-
-RS 220
-
-29
-
-910.1
-
-Agriculture
-
+d’habitation et de bâtiments d’exploitation, s’ils ont un droit de superficie,
+ou si le contrat de bail à ferme est annoté au registre foncier, conformément
+à l’article 290 du code des obligations13, pour la durée du crédit
 d’investissement et que le propriétaire engage l’objet du bail pour garantir le
 crédit.
+
 3 Les crédits d’investissements sont octroyés à forfait.
-4 Outre les crédits d’investissements, des aides financières peuvent être allouées pour
+4 Outre les crédits d’investissements, des aides financières peuvent être allouées
+pour les maisons d’habitation en vertu de la loi fédérale du 4 octobre 197414 encourageant la construction et l’accession à la propriété de logements et de la loi fédérale
+du 20 mars 197015 concernant l’amélioration du logement dans les régions de montagne.
+5 Le Conseil fédéral peut fixer des conditions et des charges et prévoir des déroga-
 
-les maisons d’habitation en vertu de la loi fédérale du 4 octobre 197411 encourageant
-la construction et l’accession à la propriété de logements et de la loi fédérale du
-20 mars 197012 concernant l’amélioration du logement dans les régions de montagne.
-5 Le Conseil fédéral peut fixer des conditions et des charges et prévoir des dérogations
-
-à la disposition selon laquelle les bénéficiaires doivent exploiter eux-mêmes
+tions à la disposition selon laquelle les bénéficiaires doivent exploiter eux-mêmes
 l’entreprise agricole.
 Art. 107
 
@@ -2196,52 +2119,46 @@ les améliorations foncières;
 
 b.
 
-la construction ou l’acquisition en commun de bâtiments, d’équipements et de
-machines par des producteurs, si ces mesures leur permettent de rationaliser
-leur exploitation ou de faciliter le traitement et le stockage de leurs produits.
+la construction ou l’acquisition en commun de bâtiments, d’équipements et
+de machines par des producteurs, si ces mesures leur permettent de rationaliser leur exploitation ou de faciliter le traitement et le stockage de leurs produits.
 
-2 Dans la région de montagne, les crédits d’investissements peuvent être accordés sous
-
-forme de crédits de construction, lorsqu’il s’agit de projets d’envergure échelonnés
-sur plusieurs années.
-3 Le Conseil fédéral peut fixer des conditions et des charges.
-
-Art. 108
-
-Approbation
-
-1 Le
-
-canton soumet la décision à l’approbation de l’office, si un crédit
-d’investissement à lui seul, ou ajouté au solde des crédits d’investissements et des
-prêts à titre d’aide aux exploitations paysannes accordés antérieurement, excède un
-montant limite. Celui-ci est fixé par le Conseil fédéral.
-2 Dans un délai de 30 jours, l’office approuve la décision ou communique au canton
-
-qu’il statuera lui-même sur l’affaire. Il entend le canton avant de prendre une décision.
-3 Lorsque les crédits d’investissements sont accordés sous forme de crédits de cons-
-
-truction conformément à l’article 107, 2e alinéa, le solde des crédits alloués antérieurement n’est pas pris en considération.
-Art. 109
-
-Révocation de prêts
-
-1 Le canton peut révoquer le crédit d’investissement si un motif important le justifie.
-2 Dans les cas de rigueur, il peut exiger que des intérêts soient versés sur le crédit
-
-d’investissement au lieu de le révoquer.
-
-11
-12
+2 Dans la région de montagne, les crédits d’investissements peuvent être accordés
+sous forme de crédits de construction, lorsqu’il s’agit de projets d’envergure échelonnés sur plusieurs années.
+13
+14
+15
 
 30
 
+RS 220
 RS 843
 RS 844
 
 910.1
 
 Loi fédérale
+
+3 Le Conseil fédéral peut fixer des conditions et des charges.
+
+Art. 108
+
+Approbation
+
+1 Le canton soumet la décision à l’approbation de l’office, si un crédit d’investisse-
+
+ment à lui seul, ou ajouté au solde des crédits d’investissements et des prêts à titre
+d’aide aux exploitations paysannes accordés antérieurement, excède un montant limite. Celui-ci est fixé par le Conseil fédéral.
+2 Dans un délai de 30 jours, l’office approuve la décision ou communique au canton
+qu’il statuera lui-même sur l’affaire. Il entend le canton avant de prendre une décision.
+3 Lorsque les crédits d’investissements sont accordés sous forme de crédits de construction conformément à l’article 107, 2e alinéa, le solde des crédits alloués antérieurement n’est pas pris en considération.
+
+Art. 109
+
+Révocation de prêts
+
+1 Le canton peut révoquer le crédit d’investissement si un motif important le justifie.
+2 Dans les cas de rigueur, il peut exiger que des intérêts soient versés sur le crédit
+d’investissement au lieu de le révoquer.
 
 Art. 110
 
@@ -2251,9 +2168,8 @@ Utilisation des prêts remboursés et des intérêts
 
 canton réaffecte les prêts remboursés et les intérêts à l’octroi de crédits
 d’investissements.
-2 Si, dans un canton donné, les sommes remboursées et les intérêts excèdent les be-
+2 Si, dans un canton donné, les sommes remboursées et les intérêts excèdent les besoins, l’office peut:
 
-soins, l’office peut:
 a.
 
 exiger la restitution des fonds non utilisés et les allouer à un autre canton;
@@ -2266,13 +2182,19 @@ Art. 111
 
 Pertes
 
-Les cantons couvrent les pertes consécutives à l’octroi de crédits d’investissements, y
-compris les frais de procédure éventuels.
+Les cantons couvrent les pertes consécutives à l’octroi de crédits d’investissements,
+y compris les frais de procédure éventuels.
 Art. 112
 
 Frais d’administration
 
 Les cantons couvrent les frais d’administration.
+
+31
+
+910.1
+
+Agriculture
 
 Titre 6:
 Recherche et formation professionnelle, encouragement de la sélection
@@ -2281,9 +2203,7 @@ Art. 113
 
 Principe
 
-En contribuant à l’acquisition et à la transmission de connaissances, la Confédération
-soutient les agriculteurs dans les efforts qu’ils déploient en vue d’une production
-rationnelle et durable.
+En contribuant à l’acquisition et à la transmission de connaissances, la Confédération soutient les agriculteurs dans les efforts qu’ils déploient en vue d’une production rationnelle et durable.
 
 Chapitre 1: Recherche
 Art. 114
@@ -2291,9 +2211,7 @@ Art. 114
 Stations fédérales de recherches et d’essais
 
 1 La Confédération peut gérer des stations fédérales de recherches et d’essais.
-2 Les stations fédérales de recherches et d’essais sont réparties dans différentes régions
-
-du pays.
+2 Les stations fédérales de recherches et d’essais sont réparties dans différentes régions du pays.
 3 Elles sont subordonnées à l’office.
 
 Art. 115
@@ -2312,12 +2230,6 @@ b.
 c.
 
 développer et évaluer les mesures de politique agricole et en assurer le suivi;
-
-31
-
-910.1
-
-Agriculture
 
 d.
 
@@ -2340,20 +2252,24 @@ Mandats de recherche et aides financières
 1 L’office peut confier des mandats de recherche aux instituts de recherches fédéraux
 
 et cantonaux ou à d’autres instituts de recherche.
-2 La Confédération peut soutenir les essais et les études réalisés par des organisations
+2 La Confédération peut soutenir les essais et les études réalisés par des organisa-
 
-au moyen d’aides financières.
+tions au moyen d’aides financières.
 Art. 117
 
 Conseil de la recherche agronomique
 
-1 Le département institue un Conseil permanent de la recherche agronomique composé
+1 Le département institue un Conseil permanent de la recherche agronomique com-
 
-de onze membres au plus, dans lequel les milieux concernés sont représentés
+posé de onze membres au plus, dans lequel les milieux concernés sont représentés
 équitablement.
-2 Le Conseil de la recherche agronomique est chargé de faire à l’office des recom-
+32
 
-mandations concernant la recherche agronomique et en particulier la planification de
+910.1
+
+Loi fédérale
+
+2 Le Conseil de la recherche agronomique est chargé de faire à l’office des recommandations concernant la recherche agronomique et en particulier la planification de
 la recherche à long terme.
 
 Chapitre 2: Formation professionnelle
@@ -2369,8 +2285,8 @@ professionnelle agricole relève des cantons.
 
 professionnelles reconnues par la Confédération.
 3 Ils peuvent également confier certaines tâches à d’autres institutions reconnues par
-
 la Confédération.
+
 Art. 119
 
 Tâches des organes responsables de la formation professionnelle
@@ -2381,17 +2297,8 @@ ponsables de la formation professionnelle) arrêtent, pour chaque profession, le
 prescriptions et les directives nécessaires, notamment les règlements concernant la
 formation professionnelle et les examens, ainsi que les programmes de formation et
 d’enseignement.
-2 Les prescriptions et les directives des organes responsables de la formation profes-
-
-sionnelle sont soumises à l’approbation de l’office compétent.
-3 Les organes responsables de la formation professionnelle instituent des commissions
-
-de formation professionnelle. Ces commissions sont habilitées à:
-32
-
-910.1
-
-Loi fédérale
+2 Les prescriptions et les directives des organes responsables de la formation professionnelle sont soumises à l’approbation de l’office compétent.
+3 Les organes responsables de la formation professionnelle instituent des commissions de formation professionnelle. Ces commissions sont habilitées à:
 
 a.
 
@@ -2418,13 +2325,17 @@ Tâches de la Confédération
 agricole.
 2 Elle fixe les exigences minimales.
 3 Elle veille à ce que la coordination de l’enseignement et de la vulgarisation soit
-
 assurée entre les divers organes responsables de la formation professionnelle; à cet
 effet, le département et l’office compétent:
+
 a.
 
-édictent des directives, des instructions et des programmes-cadre
-d’enseignement;
+édictent des directives, des instructions et des programmes-cadre d’enseignement;
+33
+
+910.1
+
+Agriculture
 
 b.
 
@@ -2437,7 +2348,6 @@ fixent, en fonction des besoins, des nombres maximaux d’enseignants et de
 vulgarisateurs bénéficiant des aides financières.
 
 4 Avant d’édicter des prescriptions et des directives, la Confédération consulte les
-
 organes responsables de la formation professionnelle.
 5 Le département institue une commission permanente chargée de conseiller la Con-
 
@@ -2451,7 +2361,7 @@ Orientation professionnelle et formation en économie familiale
 rurale
 
 L’orientation professionnelle ainsi que la formation, le perfectionnement et la vulgarisation en économie familiale rurale sont régies par la loi fédérale sur la formation
-professionnelle13.
+professionnelle16.
 
 Section 2: Formation de base
 Art. 122
@@ -2460,20 +2370,11 @@ Durée et forme
 
 1 La formation de base s’étend sur trois ans au moins.
 2 Pour la profession d’agriculteur, elle comprend:
-13
-
-RS 412.10
-
-33
-
-910.1
-
-Agriculture
 
 a.
 
-deux ans d’apprentissage avec fréquentation de l’école professionnelle et deux
-semestres dans une école d’agriculture ou
+deux ans d’apprentissage avec fréquentation de l’école professionnelle et
+deux semestres dans une école d’agriculture ou
 
 b.
 
@@ -2492,10 +2393,19 @@ b.
 l’apprentissage dans une école assurant, outre l’enseignement professionnel,
 une formation pratique.
 
-4 En accord avec le département, les organes responsables de la formation profes-
-
-sionnelle peuvent mettre sur pied, pour les agriculteurs, un système de formation
+4 En accord avec le département, les organes responsables de la formation professionnelle peuvent mettre sur pied, pour les agriculteurs, un système de formation
 identique à celui des professions spéciales de l’agriculture. Dans ce cas, les dispositions particulières valables pour les professions spéciales de l’agriculture sont applicables à la profession d’agriculteur.
+
+16
+
+34
+
+RS 412.10
+
+910.1
+
+Loi fédérale
+
 Art. 123
 
 Apprentissage
@@ -2503,25 +2413,15 @@ Apprentissage
 1 L’apprentissage permet d’acquérir les connaissances de base et le savoir-faire né-
 
 cessaire à l’exercice de la profession.
-
-34
-
-910.1
-
-Loi fédérale
-
 2 Il doit être réglé par un contrat écrit conformément aux articles 344 et suivants du
-
-code des obligations14.
-3 Le maître d’apprentissage et l’exploitation d’apprentissage doivent être reconnus par
-
-la commission de formation professionnelle compétente. Ils ne peuvent l’être que s’ils
-garantissent une formation complète de qualité et offrent les conditions nécessaires au
-développement de la personnalité de l’apprenti.
+code des obligations17.
+3 Le maître d’apprentissage et l’exploitation d’apprentissage doivent être reconnus
+par la commission de formation professionnelle compétente. Ils ne peuvent l’être
+que s’ils garantissent une formation complète de qualité et offrent les conditions nécessaires au développement de la personnalité de l’apprenti.
 4 Le maître d’apprentissage est tenu de verser à l’apprenti un salaire correspondant à
-
 son âge et à ses capacités. Les organes responsables de la formation professionnelle
 peuvent fixer des salaires minimaux et maximaux.
+
 Art. 124
 
 Ecoles professionnelles
@@ -2530,13 +2430,10 @@ Ecoles professionnelles
 
 sionnelles et en assurent le fonctionnement. Ces écoles doivent être reconnues par la
 Confédération.
-2 L’enseignement
-
-dispensé par les écoles professionnelles fait partie de
-l’apprentissage et il est obligatoire.
+2 L’enseignement dispensé par les écoles professionnelles fait partie de l’apprentissage et il est obligatoire.
 3 Il permet d’acquérir une culture générale ainsi que les connaissances théoriques
-
 nécessaires à la maîtrise de la profession.
+
 Art. 125
 
 Ecoles d’agriculture
@@ -2562,14 +2459,10 @@ Ecoles professionnelles supérieures
 1 Les organes responsables de la formation professionnelle peuvent, d’entente avec
 
 l’Office fédéral de la formation professionnelle et de la technologie, créer des écoles
-professionnelles supérieures qui complètent l’enseignement obligatoire dispensé dans
-les écoles professionnelles et dans les écoles d’agriculture et donnent accès à des
-études d’un niveau supérieur.
-2 La Confédération peut instituer une commission chargée de coordonner les forma-
-
-tions dispensées par les écoles professionnelles supérieures.
-
-14
+professionnelles supérieures qui complètent l’enseignement obligatoire dispensé
+dans les écoles professionnelles et dans les écoles d’agriculture et donnent accès à
+des études d’un niveau supérieur.
+17
 
 RS 220
 
@@ -2579,9 +2472,10 @@ RS 220
 
 Agriculture
 
+2 La Confédération peut instituer une commission chargée de coordonner les formations dispensées par les écoles professionnelles supérieures.
 3 Elle peut faire de l’examen final de l’école professionnelle supérieure une maturité
-
 professionnelle.
+
 Art. 128
 
 Examens
@@ -2589,20 +2483,18 @@ Examens
 1 Au terme de la formation de base, l’apprenti subit l’examen de fin d’apprentissage.
 
 L’examen peut être passé en plusieurs parties.
-2 Est également admise à l’examen toute personne qui, sans avoir fait d’apprentissage,
+2 Est également admise à l’examen toute personne qui, sans avoir fait d’apprentissage, remplit les conditions suivantes:
 
-remplit les conditions suivantes:
 a.
 
-avoir travaillé dans la profession considérée durant une période au moins une
-fois et demie plus longue que la formation de base;
+avoir travaillé dans la profession considérée durant une période au moins
+une fois et demie plus longue que la formation de base;
 
 b.
 
 apporter la preuve qu’elle a fréquenté l’école professionnelle et l’école
-d’agriculture, ou une école enseignant des professions spéciales de
-l’agriculture, ou encore qu’elle a acquis ses connaissances professionnelles
-d’une autre manière.
+d’agriculture, ou une école enseignant des professions spéciales de l’agriculture, ou encore qu’elle a acquis ses connaissances professionnelles d’une
+autre manière.
 
 3 Les examens sont organisés par les organes responsables de la formation profes-
 
@@ -2611,11 +2503,10 @@ sionnelle.
 
 déral de capacité.
 5 L’apprenti qui ne réussit que la partie pratique de l’examen de fin d’apprentissage
-
 reçoit une attestation cantonale.
-6 Le Conseil fédéral réglemente la reconnaissance et l’équivalence des formations non
+6 Le Conseil fédéral réglemente la reconnaissance et l’équivalence des formations
 
-agricoles et des formations acquises à l’étranger.
+non agricoles et des formations acquises à l’étranger.
 7 Aucune taxe n’est perçue pour les examens passés dans le cadre de la formation de
 
 base.
@@ -2626,29 +2517,21 @@ Formation élémentaire
 1 La formation élémentaire permet aux jeunes dont l’orientation est essentiellement
 
 pratique d’acquérir l’habileté et les connaissances nécessaires à la maîtrise de procédés de travail simples.
-2 Les jeunes qui effectuent une formation élémentaire doivent suivre, outre une for-
-
-mation pratique, un enseignement comprenant des branches professionnelles et des
+2 Les jeunes qui effectuent une formation élémentaire doivent suivre, outre une formation pratique, un enseignement comprenant des branches professionnelles et des
 branches de culture générale. L’enseignement peut être dispensé dans des classes
 spéciales.
 3 Cette formation s’étend sur un an au moins et donne accès à d’autres entreprises du
-
 même type que celles où la formation pratique est dispensée.
-4 La formation élémentaire doit être réglée par un contrat écrit, conformément aux
-
-articles 344 et suivants du code des obligations15. Au demeurant, l’article 123, 3e et
-4e alinéas, de la présente loi est applicable.
-
-15
 
 36
-
-RS 220
 
 910.1
 
 Loi fédérale
 
+4 La formation élémentaire doit être réglée par un contrat écrit, conformément aux
+articles 344 et suivants du code des obligations18. Au demeurant, l’article 123, 3e et
+4e alinéas, de la présente loi est applicable.
 5 Toute personne ayant achevé une formation élémentaire reçoit un certificat officiel
 
 attestant la durée de la formation, la profession apprise ainsi que la fréquentation de
@@ -2659,28 +2542,24 @@ Art. 130
 
 Objectif, formes et organisation
 
-1 Les organes responsables de la formation professionnelle offrent aux professionnels
+1 Les organes responsables de la formation professionnelle offrent aux profession-
 
-des possibilités de perfectionner leurs connaissances.
+nels des possibilités de perfectionner leurs connaissances.
 2 Le perfectionnement comprend, outre les formations et examens mentionnés aux
 
 articles 131 à 135, notamment des cours, des séminaires, des conférences, des visites
 d’expositions et des concours.
-3 Ces possibilités de perfectionnement sont offertes notamment par les écoles profes-
+3 Ces possibilités de perfectionnement sont offertes notamment par les écoles professionnelles, les écoles d’agriculture, les écoles spécialisées, les écoles techniques ainsi que par les centrales et les services de vulgarisation et les associations professionnelles.
 
-sionnelles, les écoles d’agriculture, les écoles spécialisées, les écoles techniques ainsi
-que par les centrales et les services de vulgarisation et les associations professionnelles.
 Art. 131
 
 Ecoles spécialisées
 
 1 Les écoles spécialisées dispensent à des personnes qui ont terminé leur formation
 
-agricole de base des connaissances leur permettant d’exercer une activité exigeant une
-qualification dans leur spécialité ou une fonction dirigeante dans une exploitation.
-2 Elles assurent également la préparation aux examens professionnels et aux examens
-
-de maîtrise.
+agricole de base des connaissances leur permettant d’exercer une activité exigeant
+une qualification dans leur spécialité ou une fonction dirigeante dans une exploitation.
+2 Elles assurent également la préparation aux examens professionnels et aux examens de maîtrise.
 3 Elles doivent être reconnues par la Confédération.
 
 Art. 132
@@ -2692,13 +2571,23 @@ Examens professionnels
 examens professionnels.
 2 Ces examens doivent permettre de vérifier si le candidat possède les connaissances
 
-et les aptitudes nécessaires pour occuper un poste d’encadrement ou pour exercer une
-activité professionnelle exigeant une qualification élevée.
+et les aptitudes nécessaires pour occuper un poste d’encadrement ou pour exercer
+une activité professionnelle exigeant une qualification élevée.
 3 Le Conseil fédéral réglemente l’admission aux examens ainsi que leur surveillance.
-4 Toute personne qui réussit l’examen professionnel est habilitée à porter le titre de sa
+4 Toute personne qui réussit l’examen professionnel est habilitée à porter le titre de
+sa profession complété du terme «brevet fédéral».
 
-profession complété du terme «brevet fédéral».
+18
+
+RS 220
+
+37
+
+910.1
+
 Art. 133
+
+Agriculture
 
 Ecoles de chefs d’exploitation
 
@@ -2708,28 +2597,22 @@ base, améliorent la capacité de gérer une exploitation et préparent les cand
 examens de maîtrise.
 2 Elles doivent être reconnues par la Confédération.
 
-37
-
-910.1
 Art. 134
-
-Agriculture
 
 Examens de maîtrise
 
-1 Les organes responsables de la formation professionnelle organisent les examens de
+1 Les organes responsables de la formation professionnelle organisent les examens
 
-maîtrise.
+de maîtrise.
 2 Les examens de maîtrise doivent permettre de vérifier si le candidat possède les
-
 connaissances et les aptitudes nécessaires pour diriger de façon indépendante une
 exploitation agricole ou une entreprise dont la gestion exige des compétences dans
 une profession spéciale de l’agriculture.
 3 Le Conseil fédéral réglemente l’admission aux examens ainsi que leur surveillance.
 4 Toute personne qui réussit l’examen de maîtrise reçoit le diplôme de maîtrise; elle
-
 est autorisée à se prévaloir du titre de maître ou à compléter le titre de sa profession
 par l’adjectif «diplômé».
+
 Art. 135
 
 Ecoles techniques
@@ -2744,30 +2627,15 @@ l’exercice, dans les règles de l’art, des professions technico-agricoles et
 dans des domaines apparentés, en Suisse et à l’étranger.
 3 Elles doivent être reconnues par la Confédération. Le département arrête les condi-
 
-tions à remplir. Il réglemente les branches enseignées et la durée des études, le matériel didactique, les exigences à remplir par les enseignants, les conditions d’admission
-et de promotion ainsi que les examens finals.
-4 Toute personne qui réussit l’examen final d’une école technique est habilitée à porter
-
-le titre correspondant à sa formation.
-5 La
-
-création et la gestion des hautes écoles spécialisées dans le domaine de
-l’agriculture sont régies par la loi fédérale du 6 octobre 199516 sur les hautes écoles
+tions à remplir. Il réglemente les branches enseignées et la durée des études, le matériel didactique, les exigences à remplir par les enseignants, les conditions
+d’admission et de promotion ainsi que les examens finals.
+4 Toute personne qui réussit l’examen final d’une école technique est habilitée à
+porter le titre correspondant à sa formation.
+5 La création et la gestion des hautes écoles spécialisées dans le domaine de
+l’agriculture sont régies par la loi fédérale du 6 octobre 199519 sur les hautes écoles
 spécialisées.
 
-Section 4: Vulgarisation
-Art. 136
-1 Les organes responsables de la formation professionnelle peuvent créer des services
-
-de vulgarisation qui ont pour but d’aider les personnes qui exercent une activité dans
-le secteur agricole à résoudre les problèmes spécifiques à leur profession et à s’adapter
-aux changements. Ces services élaborent notamment de la documentation permettant
-aux intéressés de prendre des décisions et leur offrent des possibilités de
-perfectionnement.
-2 La Confédération soutient les services de vulgarisation. En accord avec les cantons,
-
-elle peut aussi accorder son soutien à des services privés de vulgarisation.
-16
+19
 
 38
 
@@ -2777,11 +2645,22 @@ RS 414.71
 
 Loi fédérale
 
-3 Elle peut soutenir les centrales de vulgarisation ou en assurer le fonctionnement; ces
+Section 4: Vulgarisation
+Art. 136
+1 Les organes responsables de la formation professionnelle peuvent créer des servi-
 
-centrales assistent les services de vulgarisation.
+ces de vulgarisation qui ont pour but d’aider les personnes qui exercent une activité
+dans le secteur agricole à résoudre les problèmes spécifiques à leur profession et à
+s’adapter aux changements. Ces services élaborent notamment de la documentation
+permettant aux intéressés de prendre des décisions et leur offrent des possibilités de
+perfectionnement.
+2 La Confédération soutient les services de vulgarisation. En accord avec les can-
+
+tons, elle peut aussi accorder son soutien à des services privés de vulgarisation.
+3 Elle peut soutenir les centrales de vulgarisation ou en assurer le fonctionnement;
+
+ces centrales assistent les services de vulgarisation.
 4 Les services et les centrales de vulgarisation collaborent avec les autres institutions
-
 de formation, les stations fédérales de recherches et d’essais, les services de vulgarisation en économie familiale rurale, les organisations de jeunesse rurale et autres
 organisations.
 
@@ -2821,6 +2700,12 @@ b.
 
 le perfectionnement au sens des articles 130 à 134;
 
+39
+
+910.1
+
+Agriculture
+
 c.
 
 la vulgarisation en dehors de la région de montagne;
@@ -2847,12 +2732,6 @@ les écoles techniques.
 3 La Confédération verse des contributions pouvant couvrir la totalité des dépenses
 
 reconnues concernant:
-39
-
-910.1
-
-Agriculture
-
 a.
 
 les centrales de vulgarisation;
@@ -2867,8 +2746,7 @@ ainsi que la participation à ces cours.
 verture des dépenses occasionnées par l’achat de supports didactiques.
 5 Le Conseil fédéral harmonise les taux des contributions octroyées par la Confédé-
 
-ration au titre de la formation dans le domaine des professions agricoles, industrielles
-et sociales.
+ration au titre de la formation dans le domaine des professions agricoles, industrielles et sociales.
 
 Chapitre 3: Sélections végétale et animale
 Section 1: Sélection végétale
@@ -2887,9 +2765,9 @@ c.
 
 adaptées aux conditions régionales.
 
-2 Elle peut accorder des contributions à des exploitations privées et à des organisations
+2 Elle peut accorder des contributions à des exploitations privées et à des organisa-
 
-professionnelles fournissant des prestations d’intérêt public, notamment pour:
+tions professionnelles fournissant des prestations d’intérêt public, notamment pour:
 a.
 
 la sélection, le maintien de la pureté et l’amélioration des variétés;
@@ -2910,6 +2788,12 @@ Art. 141
 Promotion de l’élevage
 
 1 La Confédération peut promouvoir l’élevage d’animaux de rente:
+
+40
+
+910.1
+
+Loi fédérale
 
 a.
 
@@ -2933,12 +2817,6 @@ Contributions
 1 La Confédération peut octroyer des contributions à des organisations reconnues,
 
 notamment pour:
-40
-
-910.1
-
-Loi fédérale
-
 a.
 
 la tenue des registres généalogiques et des herd-books, les épreuves de productivité et l’estimation de la valeur d’élevage;
@@ -2989,11 +2867,17 @@ Insémination artificielle
 semence et des embryons d’animaux de rente ainsi que le service de l’insémination
 artificielle.
 2 Il définit les conditions de l’autorisation.
-3 Il veille en particulier à ce qu’une proportion équitable de la semence mise en place
+3 Il veille en particulier à ce qu’une proportion équitable de la semence mise en
 
-provienne de reproducteurs faisant partie de programmes établis par les organisations
-suisses reconnues.
+place provienne de reproducteurs faisant partie de programmes établis par les organisations suisses reconnues.
+
+41
+
+910.1
+
 Art. 146
+
+Agriculture
 
 Conditions zootechniques et généalogiques applicables
 aux importations
@@ -3006,12 +2890,6 @@ Haras fédéral
 
 1 La Confédération peut exploiter un haras pour promouvoir l’élevage du cheval.
 2 Le Haras fédéral dépend de l’office.
-
-41
-
-910.1
-
-Agriculture
 
 Titre 7: Protection des végétaux et matières auxiliaires
 Art. 148
@@ -3027,10 +2905,9 @@ Confédération
 1 Afin de protéger les cultures contre les organismes nuisibles, la Confédération en-
 
 courage une protection appropriée des végétaux.
-2 Le Conseil fédéral édicte des dispositions visant à protéger les cultures et le matériel
+2 Le Conseil fédéral édicte des dispositions visant à protéger les cultures et le maté-
 
-végétal (végétaux, parties de végétaux et produits végétaux) contre les organismes
-nuisibles particulièrement dangereux.
+riel végétal (végétaux, parties de végétaux et produits végétaux) contre les organismes nuisibles particulièrement dangereux.
 Art. 150
 
 Cantons
@@ -3045,8 +2922,13 @@ Principes de la protection des végétaux
 
 respecter les principes de la protection des végétaux.
 2 Elle est notamment tenue de déclarer les organismes nuisibles particulièrement
-
 dangereux.
+
+42
+
+910.1
+
+Loi fédérale
 
 Section 2: Mesures spéciales
 Art. 152
@@ -3062,12 +2944,9 @@ des organismes nuisibles particulièrement dangereux;
 
 b.
 
-du matériel végétal et des objets pouvant être porteurs d’organismes nuisibles
-particulièrement dangereux.
+du matériel végétal et des objets pouvant être porteurs d’organismes nuisibles particulièrement dangereux.
 
 2 Il peut notamment:
-
-42
 
 a.
 
@@ -3078,19 +2957,13 @@ b.
 
 édicter des dispositions relatives à l’enregistrement et au contrôle des entreprises qui produisent ou mettent en circulation ce matériel végétal;
 
-910.1
-
-Loi fédérale
-
 c.
 
 obliger ces entreprises à tenir un registre concernant ce matériel végétal;
 
 d.
 
-interdire l’importation et la mise en circulation de matériel végétal contaminé
-ou qui pourrait être contaminé par des organismes nuisibles particulièrement
-dangereux;
+interdire l’importation et la mise en circulation de matériel végétal contaminé ou qui pourrait être contaminé par des organismes nuisibles particulièrement dangereux;
 
 e.
 
@@ -3103,8 +2976,7 @@ Art. 153
 
 Mesures de lutte
 
-Afin d’éviter l’introduction et la propagation d’organismes nuisibles particulièrement
-dangereux, le Conseil fédéral peut notamment:
+Afin d’éviter l’introduction et la propagation d’organismes nuisibles particulièrement dangereux, le Conseil fédéral peut notamment:
 a.
 
 ordonner une surveillance phytosanitaire;
@@ -3128,21 +3000,29 @@ Prestations des cantons
 
 tionnellement ou par négligence, se soustrait aux obligations prévues à l’article 151,
 peut être astreint à prendre les frais à sa charge.
+
+43
+
+910.1
+
+Agriculture
+
 Art. 155
 
 Prestations de la Confédération
 
 En règle générale, la Confédération assume 50 pour cent des frais reconnus
-qu’entraînent pour les cantons les mesures de lutte ordonnées en vertu de l’article 153;
-dans des situations extraordinaires, elle peut assumer jusqu’à 75 pour cent de ces frais.
+qu’entraînent pour les cantons les mesures de lutte ordonnées en vertu de l’article
+153; dans des situations extraordinaires, elle peut assumer jusqu’à 75 pour cent de
+ces frais.
 Art. 156
 
 Réparation des dommages
 
 1 Si, par suite de mesures de lutte ordonnées par l’autorité, ou d’une désinfection ou
 
-d’autres procédés semblables, la valeur de certains objets est réduite ou anéantie, une
-indemnité équitable peut être versée au propriétaire.
+d’autres procédés semblables, la valeur de certains objets est réduite ou anéantie,
+une indemnité équitable peut être versée au propriétaire.
 2 Les indemnités sont fixées définitivement selon une procédure simple et gratuite
 
 pour la partie lésée:
@@ -3150,12 +3030,7 @@ a.
 
 par l’office, s’agissant de mesures prises à la frontière;
 
-43
-
-910.1
 b.
-
-Agriculture
 
 par l’autorité cantonale compétente, s’agissant des mesures prises dans le
 pays.
@@ -3167,10 +3042,10 @@ Art. 157
 
 Fonds phytosanitaire
 
-1 Une taxe phytosanitaire équitable peut être perçue sur le matériel végétal importé ou
+1 Une taxe phytosanitaire équitable peut être perçue sur le matériel végétal importé
 
-mis en circulation dans le pays; il y a lieu d’entendre les milieux intéressés avant de
-fixer cette taxe.
+ou mis en circulation dans le pays; il y a lieu d’entendre les milieux intéressés avant
+de fixer cette taxe.
 2 La taxe phytosanitaire alimente le fonds phytosanitaire. Celui-ci sert à:
 
 a.
@@ -3202,6 +3077,13 @@ phytosanitaires, des aliments pour animaux et du matériel végétal de multipli
 2 Le Conseil fédéral peut soumettre les matières auxiliaires utilisées à des fins analo-
 
 gues, mais non agricoles, aux dispositions du présent chapitre.
+
+44
+
+910.1
+
+Loi fédérale
+
 Art. 159
 
 Principes
@@ -3219,19 +3101,11 @@ utilisées de manière réglementaire, elles n’ont pas d’effets secondaires 
 
 c.
 
-il est garanti que les denrées alimentaires et les objets usuels fabriqués à partir
-de produits de base traités avec ces matières satisfont aux exigences de la
-législation sur les denrées alimentaires.
+il est garanti que les denrées alimentaires et les objets usuels fabriqués à
+partir de produits de base traités avec ces matières satisfont aux exigences de
+la législation sur les denrées alimentaires.
 
-2 Quiconque utilise des matières auxiliaires de l’agriculture doit respecter les ins-
-
-tructions relatives à leur utilisation.
-
-44
-
-910.1
-
-Loi fédérale
+2 Quiconque utilise des matières auxiliaires de l’agriculture doit respecter les instructions relatives à leur utilisation.
 
 Art. 160
 
@@ -3250,29 +3124,26 @@ b.
 
 la production d’aliments pour animaux et de matériel végétal de multiplication.
 
-3 Il
-
-désigne les services fédéraux qui doivent être associés à la procédure
-d’homologation.
-4 Si des matières auxiliaires de l’agriculture sont soumises à une homologation obli-
-
-gatoire en vertu d’autres actes législatifs, le Conseil fédéral désigne un service
+3 Il désigne les services fédéraux qui doivent être associés à la procédure d’homologation.
+4 Si des matières auxiliaires de l’agriculture sont soumises à une homologation obligatoire en vertu d’autres actes législatifs, le Conseil fédéral désigne un service
 d’homologation commun.
 5 Le Conseil fédéral règle la collaboration des services fédéraux concernés.
 6 Les homologations, rapports d’essai et certificats de conformité étrangers sont re-
 
 connus, pour autant qu’ils se fondent sur des exigences équivalentes et que les conditions agronomiques et environnementales de l’utilisation des matières auxiliaires
 soient comparables.
-7 L’importation et la mise en circulation des matières auxiliaires de l’agriculture ho-
-
-mologuées en Suisse et à l’étranger sont libres. Ces matières sont désignées par
+7 L’importation et la mise en circulation des matières auxiliaires de l’agriculture homologuées en Suisse et à l’étranger sont libres. Ces matières sont désignées par
 l’autorité compétente.
-8 Il est interdit d’administrer aux animaux des antibiotiques et des substances simi-
+8 Il est interdit d’administrer aux animaux des antibiotiques et des substances similaires comme stimulateurs de performance. Leur utilisation à des fins thérapeutiques
+est soumise à l’obligation d’annoncer et doit être consignée dans un journal de traitement. Pour la viande importée, le Conseil fédéral prend des mesures conformément à l’article 18.
 
-laires comme stimulateurs de performance. Leur utilisation à des fins thérapeutiques
-est soumise à l’obligation d’annoncer et doit être consignée dans un journal de traitement. Pour la viande importée, le Conseil fédéral prend des mesures conformément
-à l’article 18.
+45
+
+910.1
+
 Art. 161
+
+Agriculture
 
 Etiquetage et emballage
 
@@ -3282,33 +3153,26 @@ Art. 162
 
 Catalogues des variétés
 
-1 Pour certaines espèces végétales, le Conseil fédéral peut prescrire que seules peuvent
+1 Pour certaines espèces végétales, le Conseil fédéral peut prescrire que seules peu-
 
-être importées, mises en circulation, certifiées ou utilisées en Suisse les variétés
+vent être importées, mises en circulation, certifiées ou utilisées en Suisse les variétés
 enregistrées dans un catalogue des variétés. Il définit les conditions d'enregistrement.
 2 Il peut habiliter l’office à établir les catalogues des variétés.
 3 Il peut reconnaître l’enregistrement dans un catalogue des variétés étranger comme
-
 équivalent à l’enregistrement dans un catalogue suisse.
 
-45
-
-910.1
 Art. 163
-
-Agriculture
 
 Dispositions relatives aux intervalles de sécurité
 
-1 Les exploitants de parcelles qui ne servent pas à la production de matériel végétal de
+1 Les exploitants de parcelles qui ne servent pas à la production de matériel végétal
 
-multiplication peuvent être contraints par les cantons à respecter un intervalle de
+de multiplication peuvent être contraints par les cantons à respecter un intervalle de
 sécurité entre leurs cultures et les cultures avoisinantes de même genre, lorsque la
 sélection, la multiplication ou la protection des plantes l’exigent.
-2 Les bénéficiaires de cette mesure sont tenus d’indemniser équitablement les culti-
-
-vateurs dont l’activité est restreinte. En cas de litige, le canton fixe le montant de
+2 Les bénéficiaires de cette mesure sont tenus d’indemniser équitablement les cultivateurs dont l’activité est restreinte. En cas de litige, le canton fixe le montant de
 l’indemnité.
+
 Art. 164
 
 Statistique de commercialisation
@@ -3336,42 +3200,39 @@ Généralités
 1 Un recours peut être formé auprès de l’office compétent contre les décisions des
 
 organisations et des entreprises mentionnées à l’article 180.
-2 Un recours peut être formé auprès de la Commission de recours DFE contre les
 
-décisions des offices et des départements et contre les décisions cantonales de dernière
-instance relatives à l’application de la présente loi et de ses dispositions d’exécution,
-à l’exception des décisions cantonales portant sur l’amélioration des structures et les
-mesures d’accompagnement social.
-3 L’office compétent a qualité pour faire usage des voies de recours prévues par les
-
-législations cantonales et par la législation fédérale contre les décisions des autorités
-cantonales relatives à l’application de la présente loi et de ses dispositions
-d’exécution.
-4 Les autorités cantonales notifient leur décision sans retard et sans frais à l’office
-
-compétent. Le Conseil fédéral peut prévoir des dérogations.
-Art. 167
-
-Contingentement laitier
-
-1 Un recours peut être formé auprès d’une commission régionale de recours contre les
-
-décisions de première instance qui ont trait au contingentement laitier. Les décisions
 46
 
 910.1
 
 Loi fédérale
 
-des commissions régionales de recours peuvent faire à leur tour l’objet d’un recours
-auprès de la Commission de recours du DFE.
-2 L’office a qualité pour recourir contre les décisions de première instance et contre
+2 Un recours peut être formé auprès de la Commission de recours DFE contre les
+décisions des offices et des départements et contre les décisions cantonales de dernière instance relatives à l’application de la présente loi et de ses dispositions
+d’exécution, à l’exception des décisions cantonales portant sur l’amélioration des
+structures et les mesures d’accompagnement social.
+3 L’office compétent a qualité pour faire usage des voies de recours prévues par les
 
+législations cantonales et par la législation fédérale contre les décisions des autorités
+cantonales relatives à l’application de la présente loi et de ses dispositions
+d’exécution.
+4 Les autorités cantonales notifient leur décision sans retard et sans frais à l’office
+compétent. Le Conseil fédéral peut prévoir des dérogations.
+
+Art. 167
+
+Contingentement laitier
+
+1 Un recours peut être formé auprès d’une commission régionale de recours contre
+
+les décisions de première instance qui ont trait au contingentement laitier. Les décisions des commissions régionales de recours peuvent faire à leur tour l’objet d’un
+recours auprès de la Commission de recours du DFE.
+2 L’office a qualité pour recourir contre les décisions de première instance et contre
 les décisions des commissions régionales de recours.
 3 Les décisions sont notifiées sans retard et sans frais à l’office.
 4 Le département nomme les commissions régionales de recours sur proposition des
-
 cantons.
+
 Art. 168
 
 Procédure d’opposition
@@ -3384,8 +3245,8 @@ Art. 169
 
 Mesures administratives générales
 
-La violation de la présente loi, de ses dispositions d’exécution et des décisions qui en
-découlent peut donner lieu aux mesures administratives suivantes:
+La violation de la présente loi, de ses dispositions d’exécution et des décisions qui
+en découlent peut donner lieu aux mesures administratives suivantes:
 a.
 
 l’avertissement;
@@ -3410,8 +3271,13 @@ f.
 
 l’exécution par substitution aux frais du contrevenant ou de l’organisation
 responsable;
+47
+
+910.1
 
 g.
+
+Agriculture
 
 la confiscation de biens.
 
@@ -3422,9 +3288,9 @@ Réduction et refus de contributions
 1 Les contributions peuvent être réduites ou refusées si le requérant viole la présente
 
 loi, ses dispositions d’exécution ou les décisions qui en découlent.
-2 Les contributions sont réduites ou refusées au moins pour les années où le requérant
+2 Les contributions sont réduites ou refusées au moins pour les années où le requé-
 
-a violé les dispositions.
+rant a violé les dispositions.
 Art. 171
 
 Restitution de contributions
@@ -3433,14 +3299,7 @@ Restitution de contributions
 
 charges ou les conditions ne sont plus respectées, la restitution totale ou partielle de
 la contribution est exigée.
-2 Les contributions et les avantages pécuniaires indûment obtenus doivent être res-
-
-titués ou compensés, indépendamment de l’application des dispositions pénales.
-47
-
-910.1
-
-Agriculture
+2 Les contributions et les avantages pécuniaires indûment obtenus doivent être restitués ou compensés, indépendamment de l’application des dispositions pénales.
 
 Chapitre 3: Dispositions pénales
 Art. 172
@@ -3450,12 +3309,11 @@ Délits
 1 Celui qui, intentionnellement, utilise illégalement une appellation d’origine ou une
 
 indication géographique protégées en vertu de l’article 16 ou encore une appellation
-d’origine, une appellation d’origine contrôlée ou une indication de provenance visées
-à l’article 63 sera, sur plainte ou dénonciation, puni de l’emprisonnement pour un an
-au plus ou d’une amende de 100 000 francs au plus.
+d’origine, une appellation d’origine contrôlée ou une indication de provenance visées à l’article 63 sera, sur plainte ou dénonciation, puni de l’emprisonnement pour
+un an au plus ou d’une amende de 100 000 francs au plus.
 2 Celui qui agit par métier est poursuivi d’office. La peine est l’emprisonnement ou
-
 une amende de 200 000 francs au plus.
+
 Art. 173
 
 Contraventions
@@ -3463,6 +3321,9 @@ Contraventions
 1 Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disposition, sera
 
 puni des arrêts ou d’une amende de 40 000 francs au plus celui qui, intentionnellement:
+
+48
+
 a.
 
 enfreint les dispositions édictées ou reconnues en vertu des articles 14 et 15
@@ -3479,12 +3340,16 @@ refuse de donner des renseignements ou donne des indications fausses ou incompl�
 
 d.
 
-donne des indications fausses ou fallacieuses lors d’une procédure d’octroi de
-contributions ou de contingents;
+donne des indications fausses ou fallacieuses lors d’une procédure d’octroi
+de contributions ou de contingents;
 
 e.
 
 produit ou commercialise du lait ou des produits laitiers en violation de dispositions ou de décisions de la Confédération découlant de la présente loi;
+
+910.1
+
+Loi fédérale
 
 f.
 
@@ -3506,24 +3371,19 @@ n’observe pas les conditions d’utilisation prévues à l’article 159;
 k.
 
 produit, importe ou met en circulation sans homologation des matières auxiliaires de l’agriculture soumises à homologation en vertu de l’article 160,
-administre aux animaux des antibiotiques et des substances similaires comme
-stimulateurs de performance ou contrevient à l’obligation d’en annoncer
-l’utilisation à des fins thérapeutiques prévue à l’article 160, 8e alinéa;
+administre aux animaux des antibiotiques et des substances similaires
+comme stimulateurs de performance ou contrevient à l’obligation d’en annoncer l’utilisation à des fins thérapeutiques prévue à l’article 160, 8e alinéa;
 
 l.
 
 importe, utilise ou met en circulation du matériel végétal de multiplication
-d’une variété ne figurant pas dans un catalogue de variétés visé à l’article 162;
+d’une variété ne figurant pas dans un catalogue de variétés visé à l’article
+162;
 
 m. n’observe pas les intervalles de sécurité exigés à l’article 163;
 n.
-48
 
 ne fournit pas les renseignements exigés à l’article 164;
-
-910.1
-
-Loi fédérale
 
 o.
 
@@ -3531,8 +3391,8 @@ manque à l’obligation de renseigner prévue à l’article 183.
 
 2 Si l’auteur agit par négligence, la peine est une amende de 10 000 francs au plus.
 3 Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disposition, est
-
 puni d’une amende de 5000 francs au plus celui qui, intentionnellement:
+
 a.
 
 utilise un titre visé aux articles 128, 132, 134 ou 135 sans avoir réussi les
@@ -3544,27 +3404,38 @@ contrevient à une disposition d’exécution dont la violation a été déclar�
 
 4 La tentative et la complicité sont punissables.
 5 Dans les cas de très peu de gravité, il peut être renoncé à la poursuite pénale et à la
-
 peine.
+
 Art. 174
 
 Personnes morales et communautés
 
 Lorsque l’infraction est commise par une personne morale ou par une communauté,
-les articles 6 et 7 de la loi fédérale sur le droit pénal administratif17 sont applicables.
+les articles 6 et 7 de la loi fédérale sur le droit pénal administratif20 sont applicables.
 Art. 175
 
 Poursuite pénale
 
 1 La poursuite pénale incombe aux cantons.
-2 Celui qui viole les prescriptions relatives à l’importation, à l’exportation et au transit
+2 Celui qui viole les prescriptions relatives à l’importation, à l’exportation et au tran-
 
-des marchandises est puni conformément à la législation douanière.
+sit des marchandises est puni conformément à la législation douanière.
+
+20
+
+RS 313.0
+
+49
+
+910.1
+
 Art. 176
+
+Agriculture
 
 Exclusion des articles 37 à 39 de la loi sur les subventions
 
-Les articles 37 à 39 de la loi du 5 octobre 199018 sur les subventions concernant les
+Les articles 37 à 39 de la loi du 5 octobre 199021 sur les subventions concernant les
 délits, l’obtention frauduleuse d’un avantage et la poursuite pénale ne sont pas applicables.
 
 Titre 9: Dispositions finales
@@ -3573,26 +3444,13 @@ Art. 177
 
 Conseil fédéral
 
-1 Le Conseil fédéral arrête les dispositions d’exécution nécessaires, à moins que la loi
+1 Le Conseil fédéral arrête les dispositions d’exécution nécessaires, à moins que la
 
-ne réglemente autrement cette compétence.
+loi ne réglemente autrement cette compétence.
 2 Il peut déléguer la tâche d’édicter des dispositions dont le caractère est avant tout
 
 technique ou administratif au département ou à ses services et à des offices qui lui
 sont subordonnés.
-
-17
-18
-
-RS 313.0
-RS 616.1
-
-49
-
-910.1
-
-Agriculture
-
 Art. 178
 
 Cantons
@@ -3600,9 +3458,7 @@ Cantons
 1 Les cantons sont chargés d’exécuter la présente loi pour autant que cette tâche
 
 n’incombe pas à la Confédération.
-2 Ils arrêtent les dispositions d’exécution nécessaires et les communiquent au dépar-
-
-tement.
+2 Ils arrêtent les dispositions d’exécution nécessaires et les communiquent au département.
 3 Ils désignent les autorités ou les organisations compétentes pour exécuter la loi et
 
 pour surveiller son exécution.
@@ -3614,22 +3470,31 @@ Art. 179
 Haute surveillance de la Confédération
 
 1 Le Conseil fédéral surveille l’exécution de la loi par les cantons.
-2 La Confédération peut réduire les contributions ou refuser leur octroi à un canton qui
+2 La Confédération peut réduire les contributions ou refuser leur octroi à un canton
+qui n’exécute pas la loi. Cela vaut également lorsqu’il n’a pas été fait usage du droit
+de recours visé à l’article 166, 3e alinéa.
 
-n’exécute pas la loi. Cela vaut également lorsqu’il n’a pas été fait usage du droit de
-recours visé à l’article 166, 3e alinéa.
 Art. 180
 
 Coopération d’organisations et d’entreprises
 
-1 La Confédération et les cantons peuvent associer des entreprises ou des organisations
+1 La Confédération et les cantons peuvent associer des entreprises ou des organisa-
 
-à l’exécution de la loi ou créer des organisations appropriées à cet effet.
-2 La coopération de ces entreprises et de ces organisations est surveillée par les pou-
+tions à l’exécution de la loi ou créer des organisations appropriées à cet effet.
+2 La coopération de ces entreprises et de ces organisations est surveillée par les pouvoirs publics. L’autorité compétente doit définir leurs tâches et leurs attributions.
+Leur gestion et leurs comptes sont soumis à cette autorité. Le contrôle parlementaire
+de la Confédération et des cantons est réservé.
 
-voirs publics. L’autorité compétente doit définir leurs tâches et leurs attributions. Leur
-gestion et leurs comptes sont soumis à cette autorité. Le contrôle parlementaire de la
-Confédération et des cantons est réservé.
+21
+
+50
+
+RS 616.1
+
+910.1
+
+Loi fédérale
+
 3 Le Conseil fédéral et les cantons peuvent autoriser ces entreprises et ces organisa-
 
 tions à percevoir des émoluments appropriés afin de couvrir les frais de leur activité.
@@ -3642,11 +3507,9 @@ Contrôle
 
 saires à l’application de la présente loi, de ses dispositions d’exécution ou des décisions qui en découlent.
 2 Toute personne, entreprise ou organisation dont le comportement illicite provoque,
-
 entrave ou empêche des contrôles est tenue d’assumer les frais qui en résultent.
-3 Le Conseil fédéral peut déléguer aux cantons certaines mesures de contrôle et cer-
+3 Le Conseil fédéral peut déléguer aux cantons certaines mesures de contrôle et certaines enquêtes.
 
-taines enquêtes.
 Art. 182
 
 Répression des fraudes
@@ -3655,28 +3518,23 @@ Répression des fraudes
 
 les domaines suivants:
 a.
-50
 
 la désignation protégée de produits agricoles;
-
-910.1
-
-Loi fédérale
 
 b.
 
 l’importation, le transit et l’exportation de produits agricoles.
 
-2 Il coordonne l’exécution de la loi sur les denrées alimentaires19, de la loi fédérale sur
+2 Il coordonne l’exécution de la loi sur les denrées alimentaires22, de la loi fédérale
 
-les douanes20 et de la présente loi et peut exiger des renseignements de
+sur les douanes23 et de la présente loi et peut exiger des renseignements de
 l’Administration fédérale des contributions.
 Art. 183
 
 Obligation de renseigner
 
-Si l’application de la présente loi, de ses dispositions d’exécution ou des décisions qui
-en découlent le requiert, les personnes, entreprises ou organisations concernées
+Si l’application de la présente loi, de ses dispositions d’exécution ou des décisions
+qui en découlent le requiert, les personnes, entreprises ou organisations concernées
 doivent notamment fournir aux autorités les renseignements exigés, leur remettre
 temporairement pour examen les pièces justificatives demandées, leur accorder
 l’accès à leurs locaux commerciaux et à leurs entrepôts, les laisser consulter leurs
@@ -3688,17 +3546,29 @@ Collaboration entre autorités
 1 La Confédération, les cantons et les communes communiquent, sur demande, tout
 
 renseignement utile aux autorités chargées de l’exécution de la présente loi.
-2 S’ils supposent qu’une infraction a été commise, ils le signalent spontanément à ces
+2 S’ils supposent qu’une infraction a été commise, ils le signalent spontanément à
 
-autorités.
+ces autorités.
+
+22
+23
+
+RS 817.0
+RS 631.0
+
+51
+
+910.1
+
+Agriculture
+
 Art. 185
 
 Données indispensables à l’exécution de la loi
 
-1 Afin de disposer des éléments indispensables à l’exécution de la loi et au contrôle de
+1 Afin de disposer des éléments indispensables à l’exécution de la loi et au contrôle
 
-son efficacité, la Confédération relève et enregistre des données relatives au secteur
-et aux exploitations, dans les buts suivants:
+de son efficacité, la Confédération relève et enregistre des données relatives au secteur et aux exploitations, dans les buts suivants:
 a.
 
 la mise en œuvre des mesures de politique agricole;
@@ -3717,12 +3587,9 @@ la contribution à l’appréciation des incidences de l’activité agricole su
 ressources naturelles et sur l’entretien du paysage rural.
 
 2 Le Conseil fédéral peut prendre les dispositions nécessaires à l’harmonisation du
-
-relevé et de l’enregistrement des données, ainsi qu’à l’uniformisation de la statistique
-agricole.
-3 Il peut charger des services fédéraux, les cantons ou d’autres services d’effectuer les
-
-relevés et de tenir les registres. Il peut verser des indemnités à cet effet.
+relevé et de l’enregistrement des données, ainsi qu’à l’uniformisation de la statistique agricole.
+3 Il peut charger des services fédéraux, les cantons ou d’autres services d’effectuer
+les relevés et de tenir les registres. Il peut verser des indemnités à cet effet.
 4 L’organe fédéral compétent peut traiter les données relevées à des fins statistiques.
 
 Art. 186
@@ -3731,26 +3598,14 @@ Commission consultative
 
 Le Conseil fédéral désigne une commission consultative permanente composée de quinze
 membres au plus, qui le conseille sur l’exécution de la présente loi.
-19
-20
-
-RS 817.0
-RS 631.0
-
-51
-
-910.1
-
-Agriculture
 
 Chapitre 2: Dispositions transitoires
 Art. 187
 1 A l’exception des dispositions relatives à la procédure, les dispositions abrogées
-
 restent applicables aux faits survenus pendant qu’elles étaient en vigueur.
-2 Le Conseil fédéral veille à ce que la réorganisation du marché laitier se déroule d’une
+2 Le Conseil fédéral veille à ce que la réorganisation du marché laitier se déroule
 
-manière bien réglée et que tous les échelons du marché soient intégrés dans le
+d’une manière bien réglée et que tous les échelons du marché soient intégrés dans le
 processus de réforme. Il réglemente notamment, pour une période transitoire de cinq
 ans au plus suivant l’entrée en vigueur de la présente loi:
 a.
@@ -3775,103 +3630,63 @@ tombe pas de plus de 10 pour cent au-dessous du prix-cible.
 
 de lait conclus jusqu’à cinq ans après l’entrée en vigueur de la présente loi. Il peut
 fixer notamment la durée minimale de ces contrats.
-5 Durant la période transitoire, le Conseil fédéral peut, pour des raisons impératives,
-
-déroger par voie d’ordonnance aux dispositions du titre 2 dans les domaines énumérés
-au 2e alinéa.
-6 Durant la période transitoire prévue à l’article 1er, lettre f, de l’Accord du GATT du
-
-15 avril 199421 relatif à l’agriculture, les fonds qui ont été jusqu’ici consacrés au
-soutien interne qui doit être réduit en raison des engagements contractés par la Suisse
-dans le cadre du GATT sont affectés, lors de l’application de la législation agricole,
-au financement de mesures dont la réduction n’est pas imposée par les accords du
-GATT. Il convient à cet égard de prendre en considération la situation économique
-générale ainsi que les conditions-cadre sociales et financières.
-7 L’article 5, 2e alinéa, lettre b, l’article 10, 3e alinéa, l’article 10e, l’article 15,
-
-2e alinéa, lettre c, et l’article 112a22 de la loi du 3 octobre 195123 sur l’agriculture
-restent en vigueur pour ce qui est des écoles techniques supérieures jusqu’à ce que
-celles-ci aient été reconnues par la Confédération comme hautes écoles spécialisées.
-
-21
-22
-23
-
 52
-
-RS 0.632.20 annexe 1A.3
-Voir la teneur de ces dispositions encore en vigueur, à la fin du présent texte.
-[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1977 2249 ch. I 921 942
-931, 1979 2060, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 2611, 1992 1986 art.
-36 al. 1, 1993 1571, 1994 28, 1995 1837 3517 ch. I 2, 1997 1187 1190, 1998 1822 art. 15;
-RS 220 disp. fin. et trans. tit. X, art. 6 ch. 7, 211.412.11 art. 92 ch. 4, 414.71 annexe ch. 2,
-431.01 annexe ch. 11, 616.1 appendice ch. 25, 814.20 art. 75 ch. 5, 817.0 art. 59 ch. 3,
-832.20 annexe ch. 6. RS 910.1 annexe let. c]
 
 Loi fédérale
 
 910.1
 
+5 Durant la période transitoire, le Conseil fédéral peut, pour des raisons impératives,
+déroger par voie d’ordonnance aux dispositions du titre 2 dans les domaines énumérés au 2e alinéa.
+6 Durant la période transitoire prévue à l’article 1er, lettre f, de l’Accord du GATT du
+15 avril 199424 relatif à l’agriculture, les fonds qui ont été jusqu’ici consacrés au
+soutien interne qui doit être réduit en raison des engagements contractés par la
+Suisse dans le cadre du GATT sont affectés, lors de l’application de la législation
+agricole, au financement de mesures dont la réduction n’est pas imposée par les accords du GATT. Il convient à cet égard de prendre en considération la situation économique générale ainsi que les conditions-cadre sociales et financières.
+7 L’article 5, 2e alinéa, lettre b, l’article 10, 3e alinéa, l’article 10e, l’article 15,
+2e alinéa, lettre c, et l’article 112a25 de la loi du 3 octobre 195126 sur l’agriculture
+restent en vigueur pour ce qui est des écoles techniques supérieures jusqu’à ce que
+celles-ci aient été reconnues par la Confédération comme hautes écoles spécialisées.
 8 La disposition relative aux primes de culture pour les céréales fourragères prévue à
-
-l’article 2024 de l’arrêté fédéral du 21 juin 199125 concernant la modification d’une
+l’article 2027 de l’arrêté fédéral du 21 juin 199128 concernant la modification d’une
 durée limitée de la loi sur l’agriculture reste applicable jusqu’à l’abrogation de la loi
-sur le blé26.
-9 L’article 1027 de la loi du 15 juin 196228 sur la vente de bestiaux reste en vigueur
+sur le blé29.
+9 L’article 1030 de la loi du 15 juin 196231 sur la vente de bestiaux reste en vigueur
 
 durant une période transitoire de cinq ans pour ce qui est de la vente de la laine de
 mouton indigène; l’aide sera progressivement réduite.
 10 L’obligation de prouver que les prestations écologiques requises sont fournies,
-
 prévue à l’article 70, 2e alinéa, sera applicable au plus tard cinq ans à compter de
 l’entrée en vigueur de la présente loi.
-11 Pendant une période de dix ans au plus à compter de l’entrée en vigueur de la pré-
+11 Pendant une période de dix ans au plus à compter de l’entrée en vigueur de la présente loi, l’aide aux exploitations peut aussi être accordée si les difficultés financières visées à l’article 78, 2e alinéa, résultent d’un changement des conditions économiques générales.
+12 La somme des contributions fédérales octroyées pour l’exportation (art. 26), le
 
-sente loi, l’aide aux exploitations peut aussi être accordée si les difficultés financières
-visées à l’article 78, 2e alinéa, résultent d’un changement des conditions économiques
-générales.
-12 La somme des contributions fédérales octroyées pour la promotion de la vente (art.
-
-12), l’exportation (art. 26), le secteur laitier (art. 38 à 40), le secteur du bétail de
-boucherie et de la viande (art. 50) et le secteur de la production végétale (art. 54 et 56
-à 59) doit être réduite d’un tiers par rapport aux dépenses de 1998 dans un délai de
-cinq ans à compter de l’entrée en vigueur de la présente loi.
-13 Les conséquences des mesures prises en vue de la promotion des ventes (art. 12) et
-
-de l’exportation (art. 26), ainsi que dans le secteur laitier (art. 38 à 40), dans celui
-du bétail de boucherie et de la viande (art. 50) et dans celui de la production végétale
-(art. 54 et 56 à 59) seront évaluées cinq ans après l’entrée en vigueur de la présente
-loi.
-14 Le Conseil fédéral édicte les dispositions concernant le retrait de l’avance consentie
-
-à l’organisme commun au sens de l’article 1er, 2e alinéa, de la loi fédérale du 27 juin
-196929 sur la commercialisation du fromage. Les départements et offices désignés à
-cet effet par le Conseil fédéral sont habilités à donner à l’organisme commun des
-directives sur la réalisation des actifs et sur les obligations à remplir; les prestations
-de la Confédération présupposent le respect de ces directives. Le choix des
-liquidateurs à nommer par l’organisme commun est soumis à approbation du
-département désigné à cette fin par le Conseil fédéral. La Confédération couvre le coût
-de la liquidation de l’organisme commun. Le Conseil fédéral veille à ce que les
-responsables de l’organisme commun ne retirent aucun profit de la liquidation; il
-décide également dans quelle mesure le capital-actions est remboursé.
-15 L’article 55 n’entrera en vigueur que lorsque la loi sur le blé30 sera abrogée.
+secteur laitier (art. 38 à 40), le secteur du bétail de boucherie et de la viande (art. 50)
+et le secteur de la production végétale (art. 54 et 56 à 59) doit être réduite d’un tiers
 
 24
 25
 26
+
 27
 28
 29
 30
+31
 
+RS 0.632.20 annexe 1A.3
+Voir la teneur de ces dispositions encore en vigueur, à la fin du présent texte.
+[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X,
+art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676
+annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25
+2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch.
+2, 1997 1187 1190, 1998 1822 art. 15. RO 1998 3033 annexe let. c].
 Voir la teneur de cet article encore en vigueur, à la fin du présent texte.
 RO 1991 2611, 1996 2783
 RS 916.111.0
 Voir la teneur de cet article encore en vigueur, à la fin du présent texte.
-[RO 1962 1185, 1977 2249 ch. I 941, 1978 1407, 1992 288 annexe ch. 52; RS 616.1
-appendice ch. 29, 616.61 ch. 13. RS 910.1 annexe let. i]
-[RO 1969 1070; RS 173.51 annexe ch. 28, 616.1 appendice ch. 32. RS 910.1 annexe let. n]
-RS 916.111.0
+[RO 1962 1185, 1977 2249 ch. I 941, 1978 1407, 1991 857 appendice ch. 29, 1992 288
+annexe ch. 52, 1993 325 ch. 13. RO 1998 3033 annexe let. i]
 
 53
 
@@ -3879,162 +3694,187 @@ RS 916.111.0
 
 Agriculture
 
+par rapport aux dépenses de 1998 dans un délai de cinq ans à compter de l’entrée en
+vigueur de la présente loi.32
+13 Les conséquences des mesures prises en vue de la promotion des ventes (art. 12)
+
+et de l’exportation (art. 26), ainsi que dans le secteur laitier (art. 38 à 40), dans celui
+du bétail de boucherie et de la viande (art. 50) et dans celui de la production végétale (art. 54 et 56 à 59) seront évaluées cinq ans après l’entrée en vigueur de la présente loi.
+14 Le Conseil fédéral édicte les dispositions concernant le retrait de l’avance consentie à l’organisme commun au sens de l’article 1er, 2e alinéa, de la loi fédérale du
+27 juin 196933 sur la commercialisation du fromage. Les départements et offices désignés à cet effet par le Conseil fédéral sont habilités à donner à l’organisme commun des directives sur la réalisation des actifs et sur les obligations à remplir; les
+prestations de la Confédération présupposent le respect de ces directives. Le choix
+des liquidateurs à nommer par l’organisme commun est soumis à approbation du
+département désigné à cette fin par le Conseil fédéral. La Confédération couvre le
+coût de la liquidation de l’organisme commun. Le Conseil fédéral veille à ce que les
+responsables de l’organisme commun ne retirent aucun profit de la liquidation; il
+décide également dans quelle mesure le capital-actions est remboursé.
+15 L’article 55 n’entrera en vigueur que lorsque la loi sur le blé34 sera abrogée.
+
 Chapitre 3: Référendum et entrée en vigueur
 Art. 188
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 Les articles 38 à 42 ont effet dix ans à partir de l’entrée en vigueur de la présente loi.
+3 Les articles 38 à 42 ont effet dix ans à partir de l’entrée en vigueur de la présente
 
-Date de l'entrée en vigueur: 31 1er janvier 1999
+loi.
+Date de l'entrée en vigueur: 35 1er janvier 1999
 Art. 28 à 45 et let. l à n de l'annexe: 1er mai 1999
 Art. 160 alinéa 7 et ch. 7 de l'annexe: 1er août 1999
 
-31
+32
+33
+34
+35
 
 54
 
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2001
+(RO 2000 2232 2233; FF 1999 5440).
+[RO 1969 1070, 1991 857 appendice ch. 32, 1993 901 annexe ch. 28. RO 1998 3033
+annexe let. n]
+RS 916.111.0
 ACF du 7 déc. 1998 (RO 1998 3083)
 
 Loi fédérale
 
 910.1
+
 Annexe
 
 Abrogation et modification du droit en vigueur
 Sont abrogés:
 
-32
-33
-34
-
-35
 36
 37
 38
+
 39
 40
 41
+42
+43
+44
+45
 
 a.
 
-l’arrêté fédéral du 20 juin 193932 allouant une subvention aux cantons de
-Schwyz et de Glaris pour la construction de la route du Pragel entre Hinterthal
-et Vorauen;
+l’arrêté fédéral du 20 juin 193936 allouant une subvention aux cantons de
+Schwyz et de Glaris pour la construction de la route du Pragel entre Hinterthal et Vorauen;
 
 b.
 
-l’arrêté fédéral du 25 septembre 194133 allouant une subvention au canton de
-Saint-Gall pour l’amélioration de la plaine du Rhin;
+l’arrêté fédéral du 25 septembre 194137 allouant une subvention au canton
+de Saint-Gall pour l’amélioration de la plaine du Rhin;
 
 c.
 
-la loi du 3 octobre 195134 sur l’agriculture;
+la loi du 3 octobre 195138 sur l’agriculture;
 
 d.
 
-la loi fédérale du 14 décembre 197935 instituant des contributions à l'exploitation agricole du sol dans des conditions difficiles;
+la loi fédérale du 14 décembre 197939 instituant des contributions à l'exploitation agricole du sol dans des conditions difficiles;
 
 e.
 
-l’arrêté fédéral du 28 mars 195236 concernant l’allocation de subventions en
+l’arrêté fédéral du 28 mars 195240 concernant l’allocation de subventions en
 faveur d’améliorations foncières imposées par des destructions dues aux
 éléments;
 
 f.
 
-la loi fédérale du 23 mars 196237 sur les crédits d’investissements dans
+la loi fédérale du 23 mars 196241 sur les crédits d’investissements dans
 l'agriculture et l’aide aux exploitations paysannes;
 
 g.
 
-l’arrêté du 23 juin 198938 sur le sucre;
+l’arrêté du 23 juin 198942 sur le sucre;
 
 h.
 
-l’arrêté du 19 juin 199239 sur la viticulture;
+l’arrêté du 19 juin 199243 sur la viticulture;
 
 i.
 
-la loi du 15 juin 196240 sur la vente des bestiaux;
+la loi du 15 juin 196244 sur la vente des bestiaux;
 
 k.
 
-la loi fédérale du 28 juin 197441 instituant une contribution aux frais des
+la loi fédérale du 28 juin 197445 instituant une contribution aux frais des
 détenteurs de bétail de la région de montagne et de la région préalpine des
 collines;
 
 [RS 4 1094]
 [RS 4 1042]
-[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1977 2249 ch. I 921 942
-931, 1979 2060, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 2611, 1992 1986 art.
-36 al. 1, 1993 1571, 1994 28, 1995 1837 3517 ch. I 2, 1997 1187 1190, 1998 1822 art. 15;
-RS 220 disp. fin. et trans. tit. X, art. 6 ch. 7, 211.412.11 art. 92 ch. 4, 414.71 annexe ch. 2,
-431.01 annexe ch. 11, 616.1 appendice ch. 25, 814.20 art. 75 ch. 5, 817.0 art. 59 ch. 3,
-832.20 annexe ch. 6]
-[RO 1980 679, 1992 2104 ch. II 1, 1997 1190 ch. II 1; RS 616.1 appendice ch. 26]
+[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X,
+art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676
+annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25
+2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch.
+2, 1997 1187 1190, 1998 1822 art. 15].
+[RO 1980 679, 1992 2104 ch. II 1, 1991 857 appendice ch. 26, 1997 1190 ch. II 1]
 [RO 1952 581]
-[RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52, 1992 288
-annexe ch. 47 2104; RS 616.1 appendice ch. 27]
+[RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857
+appendice ch. 27, 1992 288 annexe ch. 47 2104]
 [RO 1989 1904, 1992 288 annexe ch. 50, 1995 1988]
 [RO 1992 1986, 1997 1216]
-[RO 1962 1185, 1977 2249 ch. I 941, 1978 1407, 1992 288 annexe ch. 52; RS 616.1
-appendice ch. 29, 616.61 ch. 13]
-[RO 1974 2063, 1983 488, 1992 2104 ch. II 2, 1997 1190 ch. II 3; RS 616.1 appendice ch.
-30, 910.2 art. 12]
+[RO 1962 1185, 1977 2249 ch. I 941, 1978 1407, 1991 857 appendice ch. 29, 1992 288
+annexe ch. 52, 1993 325 ch. 13]
+[RO 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 appendice ch. 30, 1992 2104 ch.
+II 2, 1997 1190 ch. II 3]
 
 55
 
 910.1
-l.
 
 Agriculture
 
-l’arrêté du 29 septembre 195342 sur le statut du lait;
+l’arrêté du 29 septembre 195346 sur le statut du lait;
 
-m. l’arrêté du 16 décembre 198843 sur l’économie laitière;
+l.
+
+m. l’arrêté du 16 décembre 198847 sur l’économie laitière;
 n.
 
-la loi fédérale du 27 juin 196944 sur la commercialisation du fromage
-(Réglementation du marché du fromage);
+la loi fédérale du 27 juin 196948 sur la commercialisation du fromage (Réglementation du marché du fromage);
 
 o.
 
-la loi fédérale du 21 décembre 196045 sur les marchandises à prix protégés et
+la loi fédérale du 21 décembre 196049 sur les marchandises à prix protégés et
 la caisse de compensation des prix des œufs et des produits à base d’œufs.
 
 Modification du droit en vigueur
-1. La loi sur la procédure administrative46 est modifiée comme suit:
+1. La loi sur la procédure administrative50 est modifiée comme suit:
 Art. 71d, let. h
 ...
-2. La loi fédérale d’organisation judiciaire47 est modifiée comme suit:
+2. La loi fédérale d’organisation judiciaire51 est modifiée comme suit:
 Art. 100, 1er al., let. m, ch. 2
 ...
-3. La loi fédérale sur le tarif des douanes48 est modifiée comme suit:
+3. La loi fédérale sur le tarif des douanes52 est modifiée comme suit:
 Art. 4, 3e al., let. c
 ...
 Art. 10, 3e et 4e al.
 ...
-4. La loi fédérale sur l’alcool49 est modifiée comme suit:
+4. La loi fédérale sur l’alcool53 est modifiée comme suit:
 Art. 24 à 24quater
 Abrogés
-
-42
-43
-44
-45
 46
+
 47
 48
 49
+50
+51
+52
+53
 
 56
 
-[RO 1953 1132, 1957 573 ch. II al. 2, 1962 926, 1969 1077, 1971 1597, 1979 1414, 1989
-504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 1648, 1995 2075; RS 313.0 annexe ch. 29]
-[RO 1989 504, 1992 288 annexe ch. 55, 1994 1634 ch. I 4, 1995 2077; RS 616.1 appendice
-ch. 31, 616.61 ch. 14]
-[RO 1969 1070; RS 173.51 annexe ch. 28, 616.1 appendice ch. 32]
-[RO 1961 269, 1987 2324, 1995 2097; RS 173.51 annexe ch. 30]
+[RO 1953 1132, 1957 573 ch. II al. 2, 1962 926, 1969 1077, 1971 1597, 1974 1857
+annexe ch. 29, 1979 1414, 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 1648,
+1995 2075]
+[RO 1989 504, 1991 857 appendice ch. 31, 1992 288 annexe ch. 55, 1993 325 ch. 14,
+1994 1634 ch. I 4, 1995 2077]
+[RO 1969 1070, 1991 857 appendice ch. 32, 1993 901 annexe ch. 28]
+[RO 1961 269, 1987 2324, 1993 901 annexe ch. 30, 1995 2097]
 RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 173.110. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 632.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -4044,24 +3884,24 @@ Loi fédérale
 
 910.1
 
-5. La loi fédérale sur les denrées alimentaires50 est modifiée comme suit:
+5. La loi fédérale sur les denrées alimentaires54 est modifiée comme suit:
 Art. 9, let. a
 ...
-6. La loi fédérale du 24 janvier 199151 sur la protection des eaux est modifiée comme
-suit:
+6. La loi fédérale du 24 janvier 199155 sur la protection des eaux est modifiée
+comme suit:
 Art. 62a
 ...
 Art. 67, deuxième phrase
 ...
-7. La loi fédérale du 21 mars 196952 sur les toxiques est modifiée comme suit:
+7. La loi fédérale du 21 mars 196956 sur les toxiques est modifiée comme suit:
 Art. 3a
 ...
 Art. 32, ch. 1, nouveau paragraphe entre paragraphes 2 et 3
 ...
 
-50
-51
-52
+54
+55
+56
 
 RS 817.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 814.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -4074,8 +3914,9 @@ RS 813.0. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 Agriculture
 
 Teneur des dispositions de la loi du 3 octobre 1951 sur
-l'agriculture encore en vigueur selon l'art. 187 al. 7, cidevant
-Art. 553
+l’agriculture encore en vigueur selon l’art. 187 al. 7,
+ci-devant
+Art. 557
 A. Généralités
 I. Principes
 
@@ -4088,57 +3929,57 @@ b.
 Le perfectionnement, y compris la formation donnée dans les
 technicums et les écoles techniques supérieures (écoles d'ingénieurs ETS);
 
-Art. 1054
-C. Perfectionne ...
+Art. 1058
+C. Perfectionne
 ment
-3 Ces possibilités de perfectionnement sont offertes notamment par les
 I. Objectif,
-formes et organiécoles professionnelles, les écoles d'agriculture, les écoles spécialisées,
-sation
+formes et organisation
 
-les technicums et les écoles d'ingénieurs ETS ainsi que les centres et services
-de vulgarisation et les organisations professionnelles.
-Art. 10e 55
+...
+3 Ces possibilités de perfectionnement sont offertes notamment par les
+
+écoles professionnelles, les écoles d'agriculture, les écoles spécialisées,
+les technicums et les écoles d'ingénieurs ETS ainsi que les centres et services de vulgarisation et les organisations professionnelles.
+Art. 10e 59
 
 VI. Technicums
 
-1 Les organes responsables de la formation professionnelle peuvent
+1 Les organes responsables de la formation
 
+professionnelle peuvent
 créer des technicums pour la profession d'agriculteur, les professions
-agricoles spéciales ainsi que les domaines apparentés; ils en assurent le
-fonctionnement.
+agricoles spéciales ainsi que les domaines apparentés; ils en assurent
+le fonctionnement.
+
 2 Les technicums dispensent les connaissances et le savoir-faire néces-
 
 saires à l'exercice, dans les règles de l'art, des professions agricoles
 techniques ainsi que des domaines apparentés, en Suisse et à l'étranger.
-3 Les technicums doivent être reconnus par la Confédération. Le dé-
-
-partement arrête les conditions à remplir. Il réglemente les branches
+3 Les technicums doivent être reconnus par la Confédération. Le département arrête les conditions à remplir. Il réglemente les branches
 enseignées et la durée des études, le matériel didactique, les exigences
 à remplir par les enseignants, les conditions d'admission et de promotion ainsi que les examens finals.
-4 Toute personne qui réussit l'examen final d'un technicum est autorisée
+4 Toute personne qui réussit l'examen final d'un technicum est autori-
 
-à porter le titre fixé par la Confédération.
-
-53
-54
-55
+sée à porter le titre fixé par la Confédération.
+57
+58
+59
 
 58
 
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1 er janv. 1994
-(RO 1994 28 37; FF 1992 II 1).
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1 er janv. 1994
-(RO 1994 28 37; FF 1992 II 1).
-Introduit par le ch. I de la LF du 18 déc. 1992 (RO 1994 28; FF 1992 II 1). Nouvelle teneur
-selon le ch. 2 de l'annexe à la LF du 6 oct. 1995 sur les hautes écoles spécialisées, en vigueur
-depuis le 1er oct. 1996 (RS 414.71).
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er janv.
+1994 (RO 1994 28 37; FF 1992 II 1).
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er janv.
+1994 (RO 1994 28 37; FF 1992 II 1).
+Introduit par le ch. I de la LF du 18 déc. 1992 (RO 1994 28; FF 1992 II 1). Nouvelle
+teneur selon le ch. 2 de l'annexe à la LF du 6 oct. 1995 sur les hautes écoles spécialisées,
+en vigueur depuis le 1er oct. 1996 (RS 414.71).
 
 910.1
 
 Loi fédérale
 
-Art. 1556
+Art. 1560
 II. Détail
 des taux de contribution
 
@@ -4152,7 +3993,7 @@ c.
 
 Les technicums et les écoles d'ingénieurs ETS.
 
-Art. 112a57
+Art. 112a61
 2a. Usurpation
 de titres
 
@@ -4160,13 +4001,13 @@ de titres
 
 cles 9, 2e alinéa, 10c à 10e, sans avoir subi avec succès les examens
 correspondants, sera puni des arrêts ou de l'amende.
-2 En cas de soupçon justifié d'infraction, les organes responsables de la
+2 En cas de soupçon justifié d'infraction, les organes responsables de
 
-formation professionnelle sont tenus de porter plainte.
+la formation professionnelle sont tenus de porter plainte.
 
-Teneur de l'art. 20 de la loi du 3 octobre 1951 sur
-l'agriculture encore en vigueur selon l'art. 187 al. 8, cidevant
-Art. 2058
+Teneur de l’art. 20 de la loi du 3 octobre 1951 sur l’agriculture encore en vigueur selon l’art. 187 al. 8,
+ci-devant
+Art. 2062
 III. Orientation
 de la production
 végétale
@@ -4182,22 +4023,21 @@ maturité ou d'autres champs.
 2 Le Conseil fédéral peut encourager les cultures au sens de l'article 1
 
 en recourant à d'autres moyens équivalant à celui des primes, tels que
-la prise en charge des produits auprès des producteurs, à des conditions
-équitables.
+la prise en charge des produits auprès des producteurs, à des conditions équitables.
 
-56
-57
+60
+61
 
-58
+62
 
-Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1 er janv. 1994
-(RO 1994 28 37; FF 1992 II 1).
+Nouvelle teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er janv.
+1994 (RO 1994 28 37; FF 1992 II 1).
 Introduit par le ch. I de la LF du 14 déc. 1973(RO 1974 763; FF 1973 I 1456).Nouvelle
-teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er janv. 1994 (RO 1994
-28 37; FF 1992 II 1).
-Nouvelle teneur selon le ch. I de l'AF du 21 juin 1991, en vigueur du 1er janv. 1992 au 31
-déc. 1996 (RO 1991 2611 2613; FF 1991 I 809). Prorogée jusqu'au 31 déc. 1998 par le ch.
-I de l'AF du 21 juin 1996 (RO 1996 2783; FF 1995 IV 621).
+teneur selon le ch. I de la LF du 18 déc. 1992, en vigueur depuis le 1er janv. 1994
+(RO 1994 28 37; FF 1992 II 1).
+Nouvelle teneur selon le ch. I de l'AF du 21 juin 1991, en vigueur du 1er janv. 1992 au
+31 déc. 1996 (RO 1991 2611 2613; FF 1991 I 809). Prorogée jusqu'au 31 déc. 1998 par
+le ch. I de l'AF du 21 juin 1996 (RO 1996 2783; FF 1995 IV 621).
 
 59
 
@@ -4205,28 +4045,28 @@ I de l'AF du 21 juin 1996 (RO 1996 2783; FF 1995 IV 621).
 
 Agriculture
 
-Teneur de l'art. 10 de la loi du 15 juin 1962 sur la vente de
-bestiaux encore en vigueur selon l'art. 187 al. 9, ci-devant
+Teneur de l’art. 10 de la loi du 15 juin 1962 sur la vente de
+bestiaux encore en vigueur selon l’art. 187 al. 9, ci-devant
 Art. 10
 Placement de
 la laine indigène
 
 1 Pour maintenir la production suisse de laine, la Confédération peut
 
-encourager la vente de la laine de mouton.59 Ces dépenses ne doivent
-pas dépasser 1,8 million de francs par an.60
+encourager la vente de la laine de mouton.63 Ces dépenses ne doivent
+pas dépasser 1,8 million de francs par an.64
 2 L'industrie lainière peut être astreinte à acquérir de la laine indigène
 
 au prix de la laine importée de même qualité, en proportion de ses
 fournitures de drap d'uniformes et d'autres articles de laine aux intendances et aux établissements en régie de la Confédération, ainsi qu'aux
 arsenaux cantonaux.
 
-59
-60
+63
+64
 
 60
 
 Nouvelle teneur selon le ch. 29 de l'annexe à la loi du 5 oct. 1990 sur les subventions, en
 vigueur depuis le 1er avril 1991 (RS 616.1).
-Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1 er nov. 1978
+Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er nov. 1978
 (RO 1978 1407 1409; FF 1977 I 77).
