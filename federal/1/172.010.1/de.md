@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2000-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20001115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20001115-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 14. November 2000)
+vom 25. November 1998 (Stand am 13. Februar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -811,8 +811,8 @@ Organisationsverordnung EJPD vom 17. Nov. 1999 (SR 172.213.1), Art. 18 Abs. 3 de
 Organisationsverordnung VBS vom 13. Dez. 1999 (SR 172.214.1), Art. 19 der V vom
 23. Febr. 2000 über die Meteorologie und Klimatologie (SR 429.11), Ziff II der V vom
 28. Juni 2000 (AS 2000 1849), Art. 19 Ziff. 3 der Organisationsverordnung für das EDI
-vom 28. Juni 2000 (SR 172.212.1) und Art. 13 der V über die Pflege des schweizerischen
-Erscheinungsbildes im Ausland vom 25. Okt. 2000 (SR 194.11).
+vom 28. Juni 2000 (SR 172.212.1), Art. 13 der V über die Pflege des schweizerischen Erscheinungsbildes im Ausland vom 25. Okt. 2000 (SR 194.11), Art. 12 Abs. 2 der Nachrichtendienstverordnung vom 4. Dez. 2000 (SR 510.291) und Ziff. II der V vom
+4. Dez. 2000 (AS 2001 265).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -979,10 +979,10 @@ Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
 Ufficio federale delle assicurazioni private
 Uffizi federal d’assicuranzas privatas
-Eidgenössisches Amt für Messwesen
-Office fédéral de métrologie
-Ufficio federale di metrologia
-Uffizi federal da metrologia
+Bundesamt für Metrologie und Akkreditierung
+Office fédéral de métrologie et d'accréditation
+Ufficio federale di metrologia e accreditamento
+Uffizi federal da metrologia e d’accreditaziun
 Bundesamt für Flüchtlinge
 Office fédéral des réfugiés
 Ufficio federale dei rifugiati
@@ -1049,10 +1049,10 @@ Untergruppe Personelles der Armee des Generalstabes
 Groupe du personnel de l’armée de l’état-major général
 Gruppo del personale dell’esercito di stato maggiore generale
 Gruppa dal persunal da l'armada dal stab general
-Untergruppe Nachrichtendienst des Generalstabes
-Groupe des renseignements de l’état-major général
-Gruppo servizio informazioni di Stato maggiore generale
-Gruppa d'infurmaziun dal stab general
+Militärischer Nachrichtendienst des Generalstabes
+Renseignement militaire de l’état-major général
+Servizio informazioni militare di Stato maggiore generale
+Servetsch d'infurmaziun militar dal stab general
 Untergruppe Operationen des Generalstabes
 Groupe des opérations de l’état-major général
 Gruppo operazioni di Stato maggiore generale
