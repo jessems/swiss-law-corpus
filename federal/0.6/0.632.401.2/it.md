@@ -4,2908 +4,4213 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2000-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20001025/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20001025-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.632.401.2
+
 Testo originale
 
-0.632.401.2
 Protocollo N. 2
-concernente i prodotti soggetti a regime particolare
-per tener conto delle differenze di costo
-dei prodotti agricoli incorporati
+riguardante taluni prodotti agricoli trasformati1
 Conchiuso il 22 luglio 1972
-Approvato dall’Assemblea federale il 3 ottobre 19721
+Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 20 marzo 2001)
+(Stato 12 aprile 2005)
 
 Art. 1
-Per tener conto delle differenze di costo dei prodotti agricoli incorporati nelle merci,
-di cui alle tabelle allegate al presente Protocollo, l’Accordo2 non osta:
-– alla percezione, all’importazione, di un elemento mobile o di un importo forfettario, o all’applicazione di misure interne di compensazione di prezzi;
-– all’applicazione di misure all’esportazione.
+
+Principi generali
+
+1. Le disposizioni dell’accordo3 si applicano ai prodotti elencati nelle tabelle I e II,
+salvo disposizioni contrarie del presente protocollo.
+2. Per quanto riguarda i suddetti prodotti le parti contraenti non possono applicare
+dazi doganali all’importazione o oneri aventi effetto equivalente, incluse le componenti agricole, né concedere restituzioni all’esportazione o di altro tipo, sgravi o
+esenzioni, parziali o complete, dei dazi doganali o degli oneri aventi effetto equivalente.
+3. Le disposizioni del presente protocollo si applicano altresì al Principato del
+Liechtenstein, fintantoché resta ad esso applicabile il protocollo n. 3 dell’accordo
+sullo Spazio economico europeo4.
 Art. 2
-1. Per i prodotti di cui alle tabelle allegate al presente Protocollo i dazi di base sono:
+
+Applicazione di misure di compensazione del prezzo
+
+1. Per tenere conto delle differenze di costo delle materie prime agricole impiegate
+nella fabbricazione dei prodotti di cui alla tabella I, l’accordo 5 non impedisce
+l’applicazione a tali prodotti di misure di compensazione del prezzo, ovvero il prelievo di componenti agricole all’importazione e la concessione di restituzioni
+all’esportazione o di restituzioni, sgravi o esenzioni, parziali o complete, dei dazi
+doganali o degli oneri aventi effetto equivalente.
+2. Se una delle parti contraenti applica provvedimenti interni volti a ridurre il prezzo
+delle materie prime per le industrie di trasformazione, tali provvedimenti vanno presi
+in considerazione ai fini del calcolo degli importi di compensazione del prezzo.
+
+RU 1972 2997; FF 1972 II 437
+Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la
+Comunità europea che modifica l’accordo del 22 lug. 1972 tra la Confederazione Svizzera e
+la Comunità economica europea per quanto concerne le disposizioni che si applicano ai
+prodotti agricoli trasformati, approvato dall’Ass. fed. l’8 dic. 2004, in vigore dal
+30 mar. 2005 (RS 0.632.401.23).
+2
+Art. 1 n. 1 del 1317 del 3 ott. 1972 (RU 1972 2945).
+3
+RS 0.632.401
+4
+FF 1992 IV 1
+5
+RS 0.632.401
+1
+
+1
+
+0.632.401.2
+Art. 3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Misure di compensazione del prezzo all’importazione
+
+1. Gli importi di base applicati dalla Svizzera alle materie prime agricole presi in
+considerazione per il calcolo delle componenti agricole all’importazione non eccedono la differenza tra il prezzo interno svizzero di riferimento ed il prezzo interno di
+riferimento della Comunità per una determinata materia prima agricola, né il dazio
+svizzero effettivamente applicato all’importazione alle materie prime agricole non
+trasformate.
+2. Il regime svizzero di importazione per i prodotti di cui alla tabella I è riportato nella
+tabella IV.
+3. Se il prezzo interno di riferimento svizzero è inferiore al prezzo interno di riferimento della Comunità, quest’ultima può applicare le misure di compensazione del
+prezzo di cui all’articolo 2, ovvero imporre dazi all’importazione per le componenti
+agricole, nel rispetto del regolamento (CE) n. 1460/96 e successive modifiche.
+Art. 4
+
+Misure di compensazione del prezzo all’esportazione
+
+1. Le restituzioni all’esportazione, gli sgravi o le esenzioni parziali o complete dai
+dazi doganali o da oneri aventi effetto equivalente praticate dalla Svizzera per le
+esportazioni verso la Comunità di prodotti di cui alla tabella I non eccedono la
+differenza tra il prezzo interno svizzero di riferimento ed il prezzo di riferimento
+interno della Comunità delle materie prime agricole impiegate nella fabbricazione dei
+suddetti prodotti, moltiplicato per la quantità di materia prima effettivamente impiegata. Se il prezzo interno svizzero di riferimento è uguale o inferiore al prezzo di
+riferimento interno della Comunità, la restituzione all’esportazione, la restituzione, lo
+sgravio o l’esenzione, parziale o totale dai dazi doganali o dagli oneri aventi effetto
+equivalente praticata dalla Svizzera sarà uguale a zero.
+2. Se il prezzo interno svizzero di riferimento è inferiore al prezzo di riferimento
+interno della Comunità, quest’ultima può applicare le misure di compensazione del
+prezzo di cui all’articolo 2, ovvero concedere restituzioni all’esportazione in conformità del regolamento (CE) n. 1520/2000 e successivi o restituzioni, sgravi o
+esenzioni, totali o parziali, dei dazi doganali o degli oneri aventi effetto equivalente.
+3. Per lo zucchero (Codice SA 1701, 1702 e 1703) impiegato nella fabbricazione dei
+prodotti di cui alle tabelle I e II le parti contraenti non possono concedere restituzioni
+all’esportazione o di altro tipo, sgravi o esenzioni parziali o complete dei dazi doganali o degli oneri aventi effetto equivalente.
+Art. 5
+
+Prezzi di riferimento
+
+1. I prezzi interni di riferimento della Comunità e della Svizzera per le materie prime
+agricole di cui agli articoli 3 e 4 sono elencati nella tabella III.
+2. Le parti contraenti comunicano periodicamente, almeno una volta l’anno, al
+comitato misto i prezzi interni di riferimento di tutte le materie prime alle quali si
+applicano provvedimenti di compensazione del prezzo. I prezzi interni di riferimento
+comunicati rispecchiano la situazione attuale dei prezzi nel territorio della rispettiva
+parte contraente. Essi devono corrispondere ai prezzi normalmente praticati alla
+
+2
+
+0.632.401.2
+
+Prot. n. 2
+
+vendita all’ingrosso o pagati allo stadio della fabbricazione dalle industrie di trasformazione. Se una materia prima agricola è disponibile per l’industria di trasformazione, o per una parte di questa, ad un prezzo inferiore a quello vigente sul mercato
+nazionale, i prezzi interni di riferimento comunicati vanno adeguati di conseguenza.
+3. Il comitato misto stabilisce i prezzi interni di riferimento e le differenze di prezzo
+per le materie prime agricole di cui alla tabella III sulla base delle informazioni fornite
+dai servizi della Commissione europea e del governo federale svizzero. Se necessario
+al fine di conservare i margini preferenziali relativi, gli importi di base delle materie
+prime agricole elencate nella tabella IV vanno adeguati.
+4. Il comitato misto esamina i prezzi interni delle materie prime agricole di cui agli
+articoli 3 e 4 elencati nella tabella III prima di applicare il presente protocollo.
+Art. 6
+
+Disposizioni speciali in tema di cooperazione amministrativa
+
+Disposizioni speciali in tema di cooperazione amministrativa figurano nell’appendice
+del presente protocollo.
+Art. 7
+
+Modifiche
+
+Il comitato misto può decidere di modificare le tabelle, le appendici delle tabelle e
+l’appendice del presente protocollo.
+
+3
+
+0.632.401.2
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Tabella I
+Prodotti oggetto di misure di compensazione del prezzo
+Codice SA
+
+Denominazione dei prodotti
+
+0403
+
+Latticello, latte e crema coagulati, yogurt, chefir e altri tipi di latte e creme
+fermentati o acidificati, anche concentrati o con aggiunta di zuccheri o di altri
+dolcificanti o con aggiunta di aromatizzanti, di frutta o cacao:
+– Iogurt:
+– – aromatizzati o addizionati di frutta o di cacao
+– altri:
+– – aromatizzati o addizionati di frutta o di cacao
+Burro ed altre materie grasse provenienti dal latte; paste da spalmare lattiere:
+– Paste da spalmare lattiere:
+– – aventi tenore, in peso, di materie grasse uguale o superiore a 39 % ed
+inferiore a 75 %
+Margarina; miscele o preparazioni alimentari di grassi o di oli animali o vegetali o
+di frazioni di differenti grassi o oli di questo capitolo, diversi dai grassi e dagli oli
+alimentari e le loro frazioni della voce 1516:
+– Margarina, esclusa la margarina liquida:
+– – avente tenore, in peso, di materie grasse provenienti dal latte, superiore a
+10 % ma inferiore o uguale a 15 %
+– altra:
+– – avente tenore, in peso, di materie grasse provenienti dal latte, superiore a
+10 % ma inferiore o uguale a 15 %
+Prodotti a base di zuccheri non contenenti cacao (compreso il cioccolato bianco)
+Cioccolata e altre preparazioni alimentari contenenti cacao
+Estratti di malto; preparazioni alimentari di farine, semole, semolini, amidi, fecole
+o estratti di malto, non contenenti cacao o contenenti meno di 40 %, in peso, di
+cacao calcolato su una base completamente sgrassata, non nominate né comprese
+altrove; preparazioni alimentari di prodotti delle voci da 0401 a 0404, non contenenti cacao o contenenti meno di 5 %, in peso, di cacao calcolato su una base
+completamente sgrassata, non nominate né comprese altrove
+Paste alimentari, anche cotte o farcite (di carne o di altre sostanze) oppure
+altrimenti preparate, quali spaghetti, maccheroni, tagliatelle, lasagne, gnocchi,
+ravioli, cannelloni;cuscus, anche preparato
+Prodotti a base di cereali ottenuti per soffiatura o tostatura (per esempio: «corn
+flakes»); cereali (diversi dal granturco) in grani o in forma di fiocchi oppure di altri
+grani lavorati (escluse le farine, le semole e i semolini), precotti o altrimenti
+preparati, non nominati né compresi altrove
+Prodotti della panetteria, della pasticceria o della biscotteria, anche con aggiunta di
+cacao; ostie, capsule vuote dei tipi utilizzati per medicamenti, ostie per sigilli, paste
+in sfoglie essiccate di farina, di amido o di fecola e prodotti simili
+Altri ortaggi e legumi, preparati o conservati ma non nell’aceto o acido acetico, non
+congelati, diversi dai prodotti della voce 2006:
+– Patate:
+– – sotto forma di farina, semolino o fiocchi
+Altri ortaggi e legumi preparati o conservati ma non nell’aceto o acido acetico, non
+congelati, diversi dai prodotti della voce 2006:
+– Patate:
+– – sotto forma di farina, semolino o fiocchi
+
+.10
+ex .10
+.90
+ex .90
+0405
+.20
+ex .20
+1517
+.10
+ex .10
+.90
+ex .90
+1704
+1806
+1901
+
+1902
+1904
+
+1905
+2004
+.10
+ex .10
+2005
+.20
+ex .20
+
+4
+
+0.632.401.2
+
+Prot. n. 2
+
+Codice SA
+
+Denominazione dei prodotti
+
+2008
+
+Frutta ed altre parti commestibili di piante, altrimenti preparate o conservate, con o
+senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né
+comprese altrove:
+– Frutta a guscio, arachidi ed altri semi, anche mescolati tra loro:
+– – Arachidi:
+– – Burro di arachidi
+Estratti, essenze e concentrati di caffè, di tè o di mate e preparazioni a base di questi
+prodotti o a base di caffè, tè o mate; cicoria torrefatta ed altri succedanei torrefatti
+del caffè e loro estratti, essenze e concentrati:
+– Estratti, essenze e concentrati di caffè e preparazioni a base di questi estratti,
+essenze o concentrati, o a base di caffè:
+– – Preparazioni a base di estratti, essenze o concentrati, o a base di caffè:
+– – – Aventi tenore, in peso, di materie grasse provenienti dal latte uguale o
+superiore a 1,5 %, di proteine provenienti dal latte uguale o superiore a
+2,5 %, di zuccheri uguale o superiore a 5 %, o di amido uguale o superiore
+a 5 %.
+– Estratti, essenze e concentrati di tè o di mate e preparazioni a base di questi
+estratti, essenze o concentrati o a base di tè o di mate:
+– – Aventi tenore, in peso, di materie grasse provenienti dal latte uguale o
+superiore a 1,5%, di proteine provenienti dal latte uguale o superiore a
+2,5 %, di zuccheri uguale o superiore a 5 %, o di amido uguale o superiore
+a5%
+Preparazioni per salse e salse preparate; condimenti composti; farina di senapa e
+senapa preparata:
+– Salsa «Ketchup» ed altre salse al pomodoro
+– altre:
+– – Diverse dal «Chutney» di mango liquido
+Preparazioni per zuppe, minestre o brodi; zuppe, minestre o brodi, preparati;
+preparazioni alimentari composte omogeneizzate
+Gelati, anche contenenti cacao
+Preparazioni alimentari non nominate né comprese altrove:
+– Concentrati di proteine e sostanze proteiche testurizzate:
+– – Contenenti più dell’1% di materie grasse provenienti dal latte, di altre
+materie grasse o più del 5% di zuccheri
+– altri
+Alcole etilico non denaturato con titolo alcolometrico volumico inferiore all’80 %
+vol: acquaviti, liquori ed altre bevande contenenti alcole di distillazione:
+– Diverse dall’alcole etilico non denaturato con titolo alcolometrico volumico
+inferiore all’80% vol. e diverse dal succo d’uva concentrato con aggiunta di
+alcole
+Caseine, caseinati e altri derivati delle caseine, colle di caseine:
+– caseina
+– altra:
+– – altri, diversi dalle colle di caseine
+
+.11
+ex .11
+2101
+
+.12
+ex .12
+
+.20
+ex .20
+
+2103
+.20
+.90
+ex .90
+2104
+2105
+2106
+
+.10
+ex .10
+.90
+
+2208
+ex .90
+3501
+
+.10
+.90
+ex .90
+
+5
+
+0.632.401.2
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Tabella II
+Prodotti oggetto di libero scambio
+Codice SA
+
+Denominazione dei prodotti
+
+0501
+0502
+
+Capelli greggi, anche lavati o sgrassati
+Setole di maiale o di cinghiale; peli di tasso ed altri peli per pennelli, spazzole e
+simili; cascami di queste setole o di questi peli
+Crini e cascami di crini, anche in strati, con o senza supporto
+Pelli e altre parti di uccelli rivestite delle loro piume o della loro calugine, piume,
+penne e loro parti (anche rifilate), calugine, gregge o semplicemente pulite,
+disinfettate o trattate per assicurarne la conservazione; polveri e cascami di piume,
+penne e loro parti:
+– Piume e penne dei tipi utilizzati per l’imbottitura; calugine
+– Altre, non atte all’alimentazione animale
+Ossa (comprese quelle interne delle corna), gregge, sgrassate o semplicemente
+preparate (ma non tagliate in una forma determinata), acidulate o degelatinate;
+polveri e cascami di queste materie
+Avorio, tartaruga, fanoni (comprese le barbe) di balena o di altri mammiferi marini,
+corna, palchi, zoccoli, unghie, artigli e becchi, greggi o semplicemente preparati,
+ma non tagliati in una forma determinata; polveri e cascami di queste materie
+Corallo e materie simili, greggi o semplicemente preparati, ma non altrimenti
+lavorati; conchiglie e carapaci di molluschi, di crostacei o di echinodermi e ossa di
+seppie, greggi o semplicemente preparati, ma non tagliati in una forma determinata,
+loro polveri e cascami
+– Altri, non atti all’alimentazione animale
+Spugne naturali di origine animale
+Ambra grigia, castoreo, zibetto e muschio; cantaridi; bile, anche essiccata;ghiandole ed altre sostanze di origine animale utilizzate per la preparazione di
+prodotti farmaceutici, fresche, refrigerate, congelate o altrimenti conservate in
+modo provvisorio
+Ortaggi o legumi, congelati:
+– Granturco dolce (Zea mays var. saccharata)
+Ortaggi o legumi temporaneamente conservati (per esempio mediante anidride
+solforosa o in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione), ma non atti per l’alimentazione nello
+stato in cui sono presentati:
+– altri ortaggi o legumi; miscele di ortaggi o legumi:
+– – Granturco dolce (Zea mays var. saccharata)
+Caffè, anche torrefatto o decaffeinizzato; bucce e pellicole di caffè; succedanei del
+caffè contenenti caffè in qualsiasi proporzione
+Tè, anche aromatizzato
+Mate
+Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
+refrigerate, congelate o secche, anche polverizzate; noccioli e mandorle di frutti e
+altri prodotti vegetali (comprese le radici di cicoria non torrefatte della varietà
+Cichorium intybus sativum) impiegati principalmente nell’alimentazione umana,
+non nominati né compresi altrove:
+– Alghe (per usi diversi dall’alimentazione animale)
+Succhi ed estratti vegetali; sostanze pectiche, pectinati e pectati; agar-agar ed altre
+mucillagini ed ispessenti derivati da vegetali, anche modificati
+
+0503
+0505
+
+.10
+ex .90
+0506
+0507
+0508
+
+ex .00
+0509
+0510
+
+0710
+
+.40
+
+0711
+
+90
+ex .90
+0901
+0902
+0903
+1212
+
+ex .20
+1302
+
+6
+
+0.632.401.2
+
+Prot. n. 2
+
+Codice SA
+
+Denominazione dei prodotti
+
+1401
+
+Materie vegetali delle specie usate principalmente in lavori di intreccio, da
+panieraio o da stuoiaio (per esempio: bambù, canne d’India, canne, giunchi, vimini,
+rafia, paglia di cereali pulita, imbianchita o tinta, cortecce di tiglio)
+Materie vegetali delle specie usate principalmente per imbottitura (per esempio,
+capoc, crine vegetale, crine marino), anche in strati con o senza supporto di altre
+materie
+Materie vegetali delle specie usate principalmente nella fabbricazione di scope e di
+spazzole (per esempio: saggina, piassava, trebbia, fibre di istle), anche in torciglioni o in fasci
+Prodotti vegetali, non nominati né compresi altrove
+– Materie prime vegetali delle specie principalmente usate per la tinta o la concia
+– Linters di cotone
+– Altre (per usi diversi dall’alimentazione animale)
+Grasso di lana e sostanze grasse derivate, compresa la lanolina:
+– Altri, non atti all’alimentazione animale
+Grassi e oli animali o vegetali e loro frazioni, parzialmente o totalmente
+idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non
+altrimenti preparati:
+– Grassi e oli vegetali e loro frazioni:
+– – Oli di ricino idrogenato, detti «opalwax»
+Margarina; miscele o preparazioni alimentari di grassi o di oli animali o vegetali o
+di frazioni di differenti grassi o oli di questo capitolo, diversi dai grassi e dagli oli
+alimentari e le loro frazioni della voce 1516:
+– Altre:
+– – Miscele o preparazioni culinarie utilizzate per la sformatura
+Grassi e oli animali o vegetali e loro frazioni cotti, ossidati, disidratati, solforati,
+soffiati, standolizzati o altrimenti modificati chimicamente, esclusi quelli del
+codice NC 1516; miscugli o preparazioni non alimentari di grassi o di oli animali o
+vegetali o frazioni di differenti grassi o oli di questo capitolo, non nominate né
+comprese altrove:
+– Linossina
+Glicerolo (glicerina) greggia; acque e liscivie glicerinose
+Cere vegetali (diverse dai trigliceridi), cere di api o di altri insetti e spermaceti,
+anche raffinate o colorate
+Degras; residui provenienti dal trattamento delle sostanze grasse o delle cere
+animali o vegetali
+Altri zuccheri, compresi il lattosio, il maltosio, il glucosio e il fruttosio (levulosio)
+chimicamente puri, allo stato solido; sciroppi di zuccheri senza aggiunta di
+aromatizzanti o di coloranti; succedanei del miele, anche mescolati con miele
+naturale; zuccheri e melassi caramellati:
+– Fruttosio chimicamente puro
+– altri, compreso lo zucchero invertito e gli altri zuccheri e sciroppi di zucchero,
+contenenti, in peso, allo stato secco, 50 % di fruttosio:
+– – Maltosio chimicamente puro (diverso da quello per l’alimentazione animale)
+Pasta di cacao, anche sgrassata
+Burro, grasso e olio di cacao
+Cacao in polvere, senza aggiunta di zuccheri o di altri dolcificanti
+Tapioca e suoi succedanei preparati a partire da fecole, in forma di fiocchi, grumi,
+granelli perlacei, scarti di setacciature o forme simili
+
+1402
+1403
+1404
+
+.10
+.20
+ex .90
+1505
+ex .00
+1516
+.20
+ex .20
+1517
+.90
+ex .90
+1518
+
+ex .00
+1520
+1521
+1522
+1702
+
+.50
+.90
+ex .90
+1803
+1804
+1805
+1903
+
+7
+
+0.632.401.2
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Codice SA
+
+Denominazione dei prodotti
+
+2001
+
+Ortaggi e legumi, frutta e altre parti commestibili di piante, preparati o conservati
+nell’aceto o nell’acido acetico:
+– altri:
+– – Granturco dolce (Zea mays var. saccharata); cuori di palma; ignami, patate
+dolci e parti commestibili simili di piante della voce 0714
+Altri ortaggi e legumi, preparati o conservati ma non nell’aceto o acido acetico, non
+congelati, diversi dai prodotti della voce 2006:
+– Altri ortaggi e legumi e miscugli di ortaggi e di legumi:
+– – Granturco dolce (Zea mays var. saccharata)
+Altri ortaggi e legumi preparati o conservati ma non nell’aceto o acido acetico, non
+congelati, diversi dai prodotti della voce 2006:
+– Granturco dolce (Zea mays var. saccharata)
+Ortaggi e legumi, frutta, scorze di frutta e altre parti di piante, cotte negli zuccheri o
+candite (sgocciolate, diacciate o cristallizate):
+– Granturco dolce (Zea mays var. saccharata)
+Confetture, gelatine, marmellate, puree e paste di frutta, ottenute mediante
+cottura, anche con aggiunta di zuccheri o di altri dolcificanti
+Frutta ed altre parti commestibili di piante, altrimenti preparate o conservate, con o
+senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né
+comprese altrove:
+– Frutta a guscio, arachidi ed altri semi, anche mescolati tra loro:
+– – Arachidi:
+– – – Arachidi, tostate
+– Altri, compresi i miscugli diversi da quelli di cui alla voce 2008.19:
+– – Cuori di palma
+– – altri:
+– – – Granturco, ad esclusione del granturco dolce (Zea mays var. saccharata)
+Estratti, essenze e concentrati di caffè, di tè o di mate e preparazioni a base di questi
+prodotti o a base di caffè, tè o mate; cicoria torrefatta ed altri succedanei torrefatti
+del caffè e loro estratti, essenze e concentrati:
+– Estratti, essenze e concentrati di caffè e preparazioni a base di questi estratti,
+essenze o concentrati, o a base di caffè:
+– – Estratti, essenze e concentrati
+– – Preparazioni a base di estratti, essenze o concentrati, o a base di caffè:
+– – – non contenenti materie grasse provenienti dal latte, proteine del latte,
+zucchero o amido o aventi tenore, in peso, di materie grasse provenienti
+dal latte inferiore all’1,5 %, di proteine del latte inferiore al 2,5 %,
+di zucchero o di amido inferiore al 5 %
+– Estratti, essenze e concentrati di tè o di mate e preparazioni a base di questi
+estratti, essenze o concentrati o a base di tè o di mate:
+– – non contenenti materie grasse provenienti dal latte, proteine del latte,
+zucchero o amido o aventi tenore, in peso, di materie grasse provenienti dal
+latte inferiore all’1,5 %, di proteine del latte inferiore al 2,5 %, di zucchero
+o di amido inferiore al 5 %
+– Cicoria torrefatta ed altri succedanei torrefatti del caffè e loro estratti, essenze
+e concentrati
+Lieviti (vivi o morti): altri microorganismi monocellulari morti (esclusi i vaccini
+della voce 3002); lieviti in polvere, preparati:
+– Lieviti vivi (diversi dai lieviti di panificazione e da quelli per l’alimentazione
+animale)
+– Lieviti morti; altri microrganismi monocellulari morti, per uso diverso
+dall’alimentazione animale
+– Lieviti in polvere preparati
+
+.90
+ex .90
+2004
+.90
+ex .90
+2005
+.80
+2006
+ex .00
+2007
+2008
+
+.11
+ex .11
+.91
+.99
+ex .99
+2101
+
+.11
+.12
+ex .12
+
+.20
+ex .20
+
+.30
+2102
+ex .10
+ex .20
+.30
+
+8
+
+0.632.401.2
+
+Prot. n. 2
+
+Codice SA
+
+Denominazione dei prodotti
+
+2103
+
+Preparazioni per salse e salse preparate; condimenti composti; farina di senapa e
+senapa preparata:
+– Salsa di soia
+– Farina di senapa e senapa preparata:
+– – Farina di senapa per uso diverso dall’alimentazione animale; senapa
+preparata
+– altra:
+– – «Chutney» di mango liquido
+Preparazioni alimentari non nominate né comprese altrove:
+– Concentrati di proteine e sostanze proteiche testurizzate:
+– – Diverse da quelle contenenti più dell’1 % di materie grasse provenienti dal
+latte, di altre materie grasse o più del 5 % di zuccheri
+Acque, comprese le acque minerali naturali o artificiali e le acque gassate, senza
+aggiunta di zuccheri o di altri dolcificanti né di aromatizzanti; ghiaccio e neve
+Acque, comprese le acque minerali e le acque gassate, con aggiunta di zucchero o
+di altri dolcificanti o di aromatizzanti, ed altre bevande non alcoliche, esclusi i
+succhi di frutta o di ortaggi del codice NC 2009:
+– Acque, comprese le acque minerali e le acque gassate, con aggiunta di
+zucchero o di altri dolcificanti o di aromatizzanti
+– Diverse dai succhi di frutta o di ortaggi diluiti con acqua o gassati
+Birra di malto
+Vermut ed altri vini di uve fresche preparati con piante o con sostanze aromatiche
+Alcole etilico non denaturato con titolo alcolometrico volumico uguale o superiore
+a 80 % vol; alcole etilico e acquaviti, denaturati; di qualsiasi titolo
+Alcole etilico non denaturato con titolo alcolometrico volumico inferiore all’80 %
+vol: acquaviti, liquori ed altre bevande contenenti alcole di distillazione:
+– Acquaviti di vino o di vinacce
+– Whisky
+– Rum e tafia
+– Gin ed acquavite di ginepro (genièvre)
+– Vodka
+– Liquori
+Aceti commestibili e loro succedanei commestibili ottenuti dall’acido acetico
+
+.10
+.30
+ex .30
+.90
+ex .90
+2106
+.10
+ex .10
+2201
+2202
+.10
+ex .90
+2203
+2205
+2207
+2208
+.20
+.30
+.40
+.50
+.60
+.70
+2209
+
+9
+
+0.632.401.2
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Tabella III6
+Prezzi interni di riferimento della CE e della Svizzera
+Materia prima agricola
+
+Frumento tenero
+Frumento duro
+Segala
+Orzo
+Granturco
+Farina di frumento tenero
+Latte intero in polvere
+Latte scremato in polvere
+Burro
+Zucchero bianco
+Uova1
+Patate fresche
+Grasso vegetale2
+1
+2
+
+6
+
+10
+
+Prezzo interno
+di riferimento svizzero
+
+Prezzo interno
+di riferimento della CE
+
+Differenza prezzo di
+riferimento svizzero/CE
+
+CHF per 100 kg netti
+
+CHF per 100 kg netti
+
+CHF per 100 kg netti
+
+58.34
+37.85
+48.01
+27.14
+31.79
+103.38
+590.00
+468.60
+917.00
+–
+255.00
+42.00
+390.00
+
+16.10
+25.40
+16.10
+16.10
+16.10
+37.20
+395.00
+333.00
+468.00
+–
+205.50
+21.00
+160.00
+
+42.24
+12.45
+31.91
+11.04
+15.69
+66.18
+195.00
+135.60
+449.00
+0.00
+49.50
+21.00
+230.00
+
+Derivato dal prezzo per uova di volatili liquide, non in guscio, moltiplicato per
+il coefficiente 0,85.
+Prezzi dei grassi vegetali (destinati all’industria dei prodotti da forno e alimentare) aventi
+un tenore di materia grassa pari al 100 %.
+
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2005 del Comitato misto del 1° feb. 2005
+(RU 2005 1641).
+
+0.632.401.2
+
+Prot. n. 2
+
+Tabella IV 7
+Regime d’importazione svizzero
 a)
 
-per la Comunità nella sua composizione originaria: i dazi effettivamente applicati il 1° gennaio 1972;
+Il dazio doganale per i prodotti elencati nell’appendice della presente tabella
+corrisponde ad una componente agricola calcolata sulla base della massa
+netta. Le composizioni standard sono indicate nell’appendice.
 
 b)
 
-per la Danimarca, l’Irlanda e il Regno Unito:3
-i) per quanto riguarda i prodotti di cui al Regolamento (CEE) n. 1059/69:
-– per l’Irlanda, da un lato
-– per la Danimarca e il Regno Unito, dall’altro, per quanto riguarda i
-prodotti non coperti dalla Convenzione che istituisce l’Associazione
-Europea di Libero Scambio4:5 i dazi di cui all’articolo 47 dell’«Atto
-relativo alle condizioni di adesione e agli adattamenti dei Trattati»
-tali dazi di base sono notificati al Comitato misto in tempo utile e
-comunque anteriormente alla prima riduzione prevista al paragrafo
-2;6
-ii) per quanto riguarda gli altri prodotti: i dazi effettivamene applicati il
-1° gennaio 1972;
+Importi di base per le materie prime di origine agricola presi in considerazione
+per il calcolo degli elementi agricoli:
+Materia prima agricola
 
-RU 1972 2997; FF 1972 II 437
-Art. 1 n. 1 del 1317 del 3 ott. 1972 (RU 1972 2945).
-RS 0.632.401
-Nuovo testo giusta l’art. 3 n. 1 del Prot. compl. del 29 mag. 1975 (RU 1975 1437).
-RS 0.632.31
-Nuovo testo giusta l’art. 3 n. 1 del Prot. compl. del 29 mag. 1975 (RU 1975 1437).
-Nuovo testo giusta l’art. 3 n. 2 del Prot. compl. del 29 mag. 1975 (RU 1975 1437).
+Importo di base applicato Importo di base
+dall’entrata in vigore
+applicato tre anni
+dopo l’entrata in
+vigore
 
+Frumento tenero
+Frumento duro
+Segala
+Orzo
+Granturco
+Farina di frumento tenero
+Latte intero in polvere
+Latte scremato in polvere
+Burro
+Zucchero bianco
+Uova
+Patate fresche
+Grasso vegetale
 1
-2
-3
-4
-5
-6
-
-1
-
-0.632.401.2
 
 c)
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-per la Svizzera: i dazi che figurano alla tabella II, allegata al presente Protocollo.
-
-2. La differenza tra i dazi di base così definiti ed i dazi applicabili il 1° luglio 1977
-quali figurano nelle tabelle allegate al presente Protocollo è gradualmente soppressa
-per scaglioni del 20% effettuati rispettivamente:
-il 1° aprile 1973
-il 1° gennaio 1974
-il 1° gennaio 1975
-il 1° gennaio 1976
-il 1° luglio 1977.
-Tuttavia, se il dazio applicabile il 1° luglio 1977 è superiore al dazio di base, la differenza tra tali dazi è ridotta del 40% il 1° gennaio 1974 ed è nuovamente ridotta per
-scaglioni del 20% effettuati rispettivamente:
-il 1° gennaio 1975
-il 1° gennaio 1976
-il 1° luglio 1977
-3. In deroga all’articolo 5, paragrafo 3 dell’Accordo7, e fatta salva la futura applicazione da parte delle Comunità dell’articolo 39, paragrafo 5 dell’«Atto relativo alle
-condizioni di adesione e agli adattamenti dei Trattati», sono applicati per i dazi specifici o per la parte specifica dei dazi misti della tariffa doganale del Regno Unito, i
-paragrafi 1 e 2, arrotondando al quarto decimale per i prodotti seguenti:8
-N. della tariffa
-doganale del Regno Unito
-
-Designazione delle merci
-
-ex 22.06
-
-Vermut ed altri vini di uve fresche aromatizzati con parti di piante o con sostanze aromatiche
-Alcole etilico non denaturato di meno di 80°; acquaviti, liquori ed altre bevande alcoliche; preparazioni alcoliche composte (dette «estratti concentrati») per
-la fabbricazione delle bevande:
-– bevande alcoliche diverse dal rum, dall’arack, dalla tafia, dal gin, dal whisky, dalla vodka con tenore in alcole etilico di 45,2° o meno, dalle acquaviti
-di prugne, di pere e di ciliegie, contenenti uova o giallo d’uovo e/o zucchero
-(saccarosio o zucchero invertito)
-
-ex 22.09
-
-4. Per i prodotti di cui ai n.ri 19.03, 22.06 e 35.01 B della tariffa doganale del Regno Unito, figuranti nella tabella I allegata al presente Protocollo, il Regno Unito
-può rinviare al 1° luglio 1973 la prima applicazione delle riduzioni tariffarie di cui al
-paragrafo 2.
-
 7
 8
 
-2
-
-RS 0.632.401
-Nuovo testo giusta l’art. 3 n. 2 del Prot. compl. del 29 mag. 1975 (RU 1975 1437).
-
-Protocollo n. 2
-
-0.632.401.2
-
-Art. 39
-1. Il presente protocollo si applica ugualmente alle bevande alcoliche delle sottovoci da 2208.20 a 2208.90 (escluso l’alcole etilico non denaturato con titolo alcolometrico volumico inferiore o uguale a 80 % vol) del Sistema armonizzato di designazione e codificazione delle merci non specificate negli elenchi I e II allegati a
-tale protocollo. Le modalità di riduzione tariffaria applicabili a detti prodotti sono
-stabilite dal Comitato misto.
-Al momento della definizione di tali modalità o ulteriormente, il Comitato misto decide l’eventuale inclusione nel presente protocollo di altri prodotti dei capitoli da 1 a
-24 del Sistema armonizzato di designazione e codificazione delle merci che non sono soggetti a regolamenti agricoli delle parti contraenti.
-2. In tale occasione, il Comitato misto aggiorna, se del caso, il Protocollo n. 3.
-
-9
-
-Nuovo testo giusta l’art. 1 n. 9 della Dec. n. 1/2000 del Comitato misto CE-Svizzera del
-25 ott. 2000 (RU 2001 853).
-
-3
-
-0.632.401.2
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Tabella I10
-
-Comunità europea
-Codice NC
-
-Designazione delle merci
-
-0403
-
-Latticello, latte e crema coagulati, iogurt, chefir e altri tipi
-di latte e creme fermentati o acidificati, anche concentrati
-o con aggiunta di zuccheri o di altri dolcificanti o con
-aggiunta di aromatizzanti, di frutta o cacao:
-– iogurt:
-– – aromatizzati o addizionati di frutta o di cacao
-– altri:
-– – aromatizzati o addizionati di frutta o di cacao
-Burro ed altre materie grasse provenienti dal latte; paste
-da spalmare lattiere:
-– paste da spalmare lattiere:
-– – aventi tenore, in peso, di materie grasse uguale o
-superiore a 39 % ed inferiore a 60 %:
-– in imballaggi immediati di contenuto netto
-inferiore o uguale a 1 kg
-– altri
-– – aventi tenore, in peso, di materie grasse uguale o
-superiore a 60% ed inferiore a 75%:
-– in imballaggi immediati di contenuto netto
-inferiore o uguale a 1 kg
-– altri
-Ortaggi o legumi, anche cotti, in acqua o al vapore,
-congelati:
-– granturco dolce
-Ortaggi o legumi temporaneamente conservati (p. es.:
-mediante anidride solforosa o in acqua salata, solforata o
-addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione), ma non atti per
-l’alimentazione nello stato in cui sono presentati:
-– altri ortaggi o legumi; miscele di ortaggi o legumi:
-– – legumi:
-– – – granturco dolce
-Altri zuccheri, compresi il lattosio, il maltosio, il glucosio
-e il fruttosio (levulosio) chimicamente puri, allo stato
-solido; sciroppi di zuccheri senza aggiunta di aromatizzanti o di coloranti; succedanei del miele, anche mescolati
-con miele naturale; zuccheri e melassi caramellati:
-– fruttosio chimicamente puro
-– altri, compreso lo zucchero invertito:
-– – maltosio chimicamente puro
-
-0403 10
-0403 10 51-99
-0403 90
-0403 90 71-99
-0405
-0405 20
-0405 20 10
-
-0405 20 30
-
-0710
-0710 40 00
-0711
-
-0711 90
-0711 90 30
-1702
-
-1702 50 00
-1702 90
-1702 90 10
-
-10
-a
-
-4
-
-Aliquota
-dei dazia
-
-EA
-EA
-
-EA
-6 % +EA
-
-EA
-6 % + EA
-EA
-
-EA
-
-8%
-8%
-
-Nuovo testo giusta l'art. 1 n. 10 della Dec. n. 1/2000 del Comitato misto CE-Svizzera del
-25 ott. 2000 (RU 2001 853).
-L’aliquota del dazio doganale (p. es., l’elemento agricolo (EA) e, se del caso, il dazio
-massimo (MAX), il dazio addizionale sullo zucchero (AD S/Z) e il dazio addizionale
-sulla farina (ADF/M) figuranti in questa colonna non possono superare, per ciascuna linea tariffaria, quelli menzionati nella Tariffa doganale comune (regolamento CEE n.
-2658/87 del 23 luglio 1987 e sue ulteriori modifiche).
-
-0.632.401.2
-
-Protocollo n. 2
-
-Codice NC
-
-Designazione delle merci
-
-1704
-
-1704 90 30
-
-Prodotti a base di zuccheri non contenenti cacao (compreso il cioccolato bianco):
-– gomme da masticare (chewing-gum), anche rivestite
-di zucchero
-– altri:
-– – estratti di liquirizia contenenti saccarosio in misura
-superiore a 10 %, in peso, senza aggiunta di altre
-materie
-– – preparazione detta «cioccolato bianco»
-
-1704 90 51-99
-
-– – altri
-
-1806
-
-1806 20 70
-1806 20 80
-
-Cioccolata e altre preparazioni alimentari contenenti
-cacao:
-– cacao in polvere, con aggiunta di zuccheri o di altri
-dolcificanti:
-– – non contenente o contenente, in peso, meno di 5 % di
-saccarosio (compreso lo zucchero invertito calcolato
-in saccarosio) o d’isoglucosio calcolato in saccarosio
-– – avente tenore, in peso, di saccarosio (compreso lo
-zucchero invertito calcolato in saccarosio) o
-d’isoglucosio calcolato in saccarosio, uguale o
-superiore a 5 % e inferiore a 65 %
-– – avente tenore, in peso, di saccarosio (compreso lo
-zucchero invertito calcolato in saccarosio) o
-d’isoglucosio calcolato in saccarosio, uguale o
-superiore a 65 % e inferiore a 80 %
-– – avente tenore, in peso, di saccarosio (compreso lo
-zucchero invertito calcolato in saccarosio)
-o d’isoglucosio calcolato in saccarosio, uguale o
-superiore a 80 %
-– altre preparazioni presentate in blocchi o in barre di
-peso superiore a 2 kg allo stato liquido o pastoso o in
-polveri, granuli o forme simili, in recipienti o in
-imballaggi immediati di contenuto superiore a 2 kg:
-– – aventi tenore, in peso, di burro di cacao uguale o
-superiore a 31 % o aventi tenore totale, in peso, di
-burro di cacao e di materia grassa proveniente dal
-latte uguale o superiore a 31 %
-– – aventi tenore, in peso, di burro di cacao e di materia
-grassa proveniente dal latte uguale o superiore a 25 %
-e inferiore a 31 %
-– – altre:
-– – – aventi tenore, in peso, di burro di cacao uguale o
-superiore a 18 %
-– – – preparazioni dette «Chocolate milk crumb»
-– – – glassatura al cacao
-
-1806 20 95
-
-– – – altre
-
-1806 31 00
-
-– altre, presentate in tavolette, barre o bastoncini:
-– – ripiene
-
-1806 32
-
-– – non ripiene
-
-1704 10
-1704 90
-1704 90 10
-
-1806 10
-1806 10 15
-1806 10 20
-
-1806 10 30
-
-1806 10 90
-
-1806 20
-
-1806 20 10
-
-1806 20 30
-
-1806 20 50
-
-Aliquota
-dei dazi
-
-EA MAX
-
-12 %
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-
-esenzione
-
-EA
-
-EA
-
-EA
-
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-6 % + EA
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-
-5
-
-0.632.401.2
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Codice NC
-
-Designazione delle merci
-
-1806 90
-1806 90 11-39
-
-– altre:
-– – cioccolata e prodotti di cioccolata
-
-1806 90 50
-
-– – prodotti a base di zuccheri e loro succedanei
-fabbricati con prodotti di sostituzione dello zucchero,
-contenenti cacao
-– – pasta da spalmare contenente cacao:
-– in imballaggi immediati di contenuto netto
-inferiore o uguale a 1 kg
-– altri
-
-1806 90 60
-
-1806 90 70
-
-1806 90 90
-
-1901
-
-1901 10
-1901 20
-1901 90
-1901 90 11
-1901 90 19
-1901 90 91
-
-1901 90 99
-1902
-
-6
-
-– – preparazioni per bevande, contenenti cacao:
-– in imballaggi immediati di contenuto netto
-inferiore o uguale a 1 kg
-– altre
-– – altre:
-– in imballaggi immediati di contenuto netto
-inferiore o uguale a 1 kg
-– altre
-Estratti di malto; preparazioni alimentari di farine, semolini, amidi, fecole o estratti di malto, non contenenti cacao
-o contenenti meno di 40 %, in peso, di cacao calcolato su
-una base completamente sgrassata, non nominate né comprese altrove; preparazioni alimentari di prodotti delle
-voci da 0401 a 0404, non contenenti cacao o contenenti
-meno di 5 %, in peso, di cacao calcolato su una base completamente sgrassata, non nominate né comprese altrove:
-– Preparazioni per l’alimentazione dei bambini,
-condizionate per la vendita al minuto
-– Miscele e paste per la preparazione dei prodotti della
-panetteria, della pasticceria o della biscotteria della voce
-1905
-– altri:
-– – Estratti di malto
-– – altri:
-– – – non contenenti materie grasse provenienti dal latte,
-né saccarosio, né isoglucosio, né glucosio, né
-amido o fecola, o contenenti, in peso, meno di
-1,5 % di materie grasse provenienti dal latte, meno
-di 5 % di saccarosio (compreso lo zucchero
-invertito) o d’isoglucosio, meno di 5 % di glucosio
-o di amido o fecola, ad esclusione delle
-preparazioni alimentari in polvere dei prodotti
-delle voci da 0401 a 0404
-– – – altri
-Paste alimentari, anche cotte o farcite (di carne o di altre
-sostanze) oppure altrimenti preparate, quali spaghetti,
-maccheroni, tagliatelle, lasagne, gnocchi, ravioli, cannelloni; cuscus, anche preparato:
-
-Aliquota
-dei dazi
-
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-6 % + EA
-MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-6 % + EA
-MAX
-+ AD S/Z
-EA MAX
-+ AD S/Z
-6 % + EA
-MAX
-+ AD S/Z
-
-EA
-EA
-EA
-
-esenzione
-EA
-
-0.632.401.2
-
-Protocollo n. 2
-
-Codice NC
-
-1902 11 00
-1902 19
-1902 20
-1902 20 91-99
-1902 30
-1902 40
-1903 00 00
-1904
-
-1905
-
-1905 10 00
-1905 20
-1905 30
-1905 40
-1905 90
-1905 90 10
-1905 90 20
-
-Designazione delle merci
-
-– paste alimentari non cotte né farcite né altrimenti
-preparate:
-– – contenenti uova
-– – altre
-– paste alimentari farcite (anche cotte o altrimenti
-preparate):
-– – altre
-– altre paste alimentari
-– Cuscus
-Tapioca e suoi succedanei preparati a partire da fecole,
-in forma di fiocchi, grumi, granelli perlacei, scarti di
-setacciature o forme simili
-Prodotti a base di cereali ottenuti per soffiatura o tostatura
-(per esempio, «corn flakes»); cereali (diversi dal granturco) in grani o in forma di fiocchi oppure di altri grani lavorati (escluse le farine e le semole), precotti o altrimenti
-preparati, non nominati né compresi altrove
-Prodotti della panetteria, della pasticceria o della biscotteria, anche con aggiunta di cacao; ostie, capsule vuote dei
-tipi utilizzati per medicamenti, ostie per sigilli, paste in
-sfoglie essiccate di farina, di amido o di fecola e prodotti
-simili:
-– Pane croccante detto «Knäckebrot»
-– Pane con spezie (panpepato)
-– Biscotti con aggiunta di dolcificanti, cialde e cialdini
-
-1905 90 45
-
-– Fette biscottate, pane tostato e prodotti simili tostati
-– altri
-– – Pane azzimo (mazoth)
-– – Ostie, capsule vuote dei tipi utilizzati per
-medicamenti, ostie per sigilli, paste in sfoglie
-essiccate di farina, di amido o di fecola e prodotti
-simili
-– – altri:
-– – – Pane senza aggiunta di miele, uova, formaggio o
-frutta ed avente tenore in zuccheri e materie grasse,
-ciascuno non superiore al 5 %, in peso, sulla
-materia secca
-– – – Cialde e cialdine aventi tenore di umidità superiore
-a 10 %
-– – – Biscotti
-
-1905 90 55
-
-– – – Prodotti estrusi o espansi, salati o aromatizzati
-
-1905 90 60
-
-– – – altri:
-– – – – con aggiunta di dolcificanti
-
-1905 90 90
-
-– – – – altri
-
-2001
-
-Ortaggi e legumi, frutta ed altre parti commestibili di
-piante, preparati o conservati nell’aceto o nell’acido
-acetico:
-– altri:
-– – granturco dolce (Zea mays var. saccharata)
-
-1905 90 30
-
-1905 90 40
-
-2001 90
-2001 90 30
-
-Aliquota
-dei dazi
-
-EA
-EA
-EA
-EA
-EA
-EA
-
-EA
-
-EA
-EA
-EA MAX
-+ AD S/Z
-EA
-EA
-EA
-
-EA
-
-EA
-EA MAX
-+ AD F/M
-EA MAX
-+ AD F/M
-EA MAX
-+ AD F/M
-EA MAX
-+ AD S/Z
-EA MAX
-+ AD F/M
-
-EA
-
-7
-
-0.632.401.2
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Codice NC
-
-Designazione delle merci
-
-2004
-
-Altri ortaggi e legumi preparati o conservati ma non
-nell’aceto o acido acetico, congelati, diversi dai prodotti
-della voce 2006:
-– Patate:
-– – altre:
-– – – sotto forma di farina, semolino o fiocchi
-– altri ortaggi e legumi e miscugli di ortaggi e di legumi:
-– – granturco dolce (Zea mays var. saccharata)
-Altri ortaggi e legumi preparati o conservati ma non
-nell’aceto o acido acetico, non congelati, diversi dai prodotti della voce 2006:
-– Patate:
-– – sotto forma di farina, semolino o fiocchi
-– Granturco dolce (Zea mays var. saccharata)
-Frutta ed altre parti commestibili di piante, altrimenti preparate o conservate, con o senza aggiunta di zuccheri o di
-altri dolcificanti o di alcole, non nominate né comprese
-altrove:
-– altre, compresi i miscugli, esclusi i miscugli della voce
-2008 19:
-– – altri:
-– – – senza aggiunta di alcole:
-– – – – senza aggiunta di zuccheri:
-– – – – – Granturco, diverso dal granturco dolce (Zea
-mays var. saccharata)
-Estratti, essenze e concentrati di caffè, di tè o di mate e
-preparazioni a base di questi prodotti o a base di caffè, tè o
-mate; cicoria torrefatta ed altri succedanei torrefatti del
-caffè e loro estratti, essenze e concentrati:
-– Estratti, essenze e concentrati di caffè e preparazioni a
-base di questi estratti, essenze o concentrati, o a base di
-caffè:
-– – Preparazioni a base di estratti, essenze o concentrati,
-o a base di caffè:
-– – – Preparazioni a base di estratti, essenze o concentrati di caffè, diverse dalle preparazioni non
-contenenti materie grasse provenienti dal latte, né
-proteine del latte, né saccarosio, né isoglucosio, né
-glucosio, né amido o fecola, o contenenti, in peso,
-meno di 1,5 % di materie grasse provenienti dal
-latte, meno di 2,5 % di proteine del latte, meno di
-5 % di saccarosio o d’isoglucosio, meno di 5 % di
-glucosio o di amido o fecola
-– – – altre
-– Estratti, essenze e concentrati di tè o di mate e
-preparazioni a base di questi estratti, essenze o
-concentrati, o a base di tè o di mate:
-– – Estratti, essenze e concentrati, diversi dai prodotti
-non contenenti materie grasse provenienti dal latte,
-né proteine del latte, né saccarosio, né isoglucosio,
-né glucosio, né amido o fecola, o contenenti, in peso,
-meno di 1,5 % di materie grasse provenienti dal latte,
-meno di 2,5 % di proteine del latte, meno di 5 % di
-saccarosio o d’isoglucosio, meno di 5 % di glucosio
-o di amido o fecola
-
-2004 10
-2004 10 91
-2004 90
-2004 90 10
-2005
-2005 20
-2005 20 10
-2005 80 00
-2008
-
-2008 99
-2008 99 85
-2101
-
-2101 12
-ex 2101 12 92
-
-2101 12 98
-2101 20
-ex 2101 20 20
-
-8
-
-Aliquota
-dei dazi
-
-EA
-EA
-
-EA
-EA
-
-EA
-
-esenzione
-EA
-
-esenzione
-
-0.632.401.2
-
-Protocollo n. 2
-
-Codice NC
-
-Designazione delle merci
-
-2105
-
-– – Preparazioni:
-– – – a base di estratti, essenze e concentrati di tè o di
-mate, diverse dai prodotti non contenenti materie
-grasse provenienti dal latte, né proteine del latte, né
-saccarosio, né isoglucosio, né glucosio, né amido o
-fecola, o contenenti, in peso, meno di 1,5 % di
-materie grasse provenienti dal latte, meno di 2,5 %
-di proteine del latte, meno di 5 % di saccarosio o
-d’isoglucosio, meno di 5 % di glucosio o di amido
-o fecola
-– – – altre
-– Cicoria torrefatta ed altri succedanei torrefatti del caffè
-e loro estratti, essenze e concentrati:
-– – Cicoria torrefatta ed altri succedanei torrefatti del
-caffè:
-– – – altri
-– – Estratti, essenze e concentrati di cicoria torrefatta ed
-altri succedanei torrefatti del caffè:
-– – – altri
-Lieviti (vivi o morti); altri microrganismi monocellulari
-morti (esclusi i vaccini della voce 3002); lieviti in polvere,
-preparati:
-– Lieviti vivi:
-– – Lieviti di panificazione
-– Lieviti morti; altri microrganismi monocellulari morti:
-– – Lieviti morti
-Preparazioni per salse e salse preparate; condimenti composti; farina di senapa e senapa preparata:
-– Salsa di soia
-– Salsa «Ketchup» ed altre salse al pomodoro
-– altri:
-– – altri
-Preparazioni per zuppe, minestre o brodi; zuppe, minestre
-o brodi, preparati; preparazioni alimentari composte omogeneizzate:
-– Preparazioni per zuppe, minestre o brodi; zuppe,
-minestre o brodi, preparati
-Gelati, anche contenenti cacao
-
-2106
-2106 10
-2106 10 80
-2106 90
-2106 90 10
-
-Preparazioni alimentari non nominate né comprese altrove:
-– Concentrati di proteine e sostanze proteiche testurizzate:
-– – altri
-– altre:
-– – Preparazioni dette «fondute»
-
-ex 2101 20 92
-
-2101 20 98
-2101 30
-
-2101 30 19
-2101 30 99
-2102
-2102 10
-2102 10 31 - 39
-2102 20
-2102 20 11 - 19
-2103
-2103 10 00
-2103 20 00
-2103 90
-2103 90 90
-2104
-2104 10
-
-ex 2106 90 92
-
-– – altre:
-– – – non contenenti materie grasse provenienti dal latte,
-né saccarosio, né isoglucosio, né glucosio, né
-amido o fecola, o contenenti, in peso, meno di
-1,5 % di materie grasse provenienti dal latte, meno
-di 5 % di saccarosio o d’isoglucosio, meno di 5 %
-di glucosio o di amido o fecola:
-– Idrolisati di proteine e autolisati di lievito
-
-Aliquota
-dei dazi
-
-esenzione
-EA
-
-EA
-EA
-
-EA
-4%
-esenzione
-esenzione
-esenzione
-
-esenzione
-EA MAX
-+ AD S/Z
-EA
-EA MAX 25
-EUR/100 kg
-netto
-
-6%
-
-9
-
-0.632.401.2
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Codice NC
-
-Designazione delle merci
-
-2106 90 98
-
-– – – altre:
-– contenenti materie grasse provenienti dal latte,
-aventi tenore, in peso, di materie grasse uguale o
-superiore a 26 %:
-– in imballaggi immediati di contenuto netto
-inferiore o uguale a 1 kg
-– altre
-– altre
-Acque, comprese le acque minerali e le acque gassate, con
-aggiunta di zucchero o di altri dolcificanti o di aromatizzanti, ed altre bevande non alcoliche, esclusi i succhi di
-frutta o di ortaggi della voce 2009:
-– Acque, comprese le acque minerali e le acque gassate,
-con aggiunta di zucchero o di altri dolcificanti o di
-aromatizzanti
-– altre:
-– – non contenenti prodotti delle voci da 0401 a 0404 o
-materie grasse provenienti dai prodotti delle voci da
-0401 a 0404:
-– contenenti zucchero (saccarosio o zucchero
-invertito)
-– – altre
-Birra di malto
-Vermut ed altri vini di uve fresche preparati con piante o
-con sostanze aromatiche
-Alcol etilico non denaturato con titolo alcolometrico volumico inferiore a 80 % vol; acquaviti, liquori ed altre bevande contenenti alcole di distillazione:
-– Liquori:
-– – presentati in recipienti di capacità inferiore o uguale
-a 2 litri:
-– contenenti uova o tuorli e/o zucchero (saccarosio o
-zucchero invertito)
-
-2202
-
-2202 10 00
-2202 90
-ex 2202 90 10
-
-2202 90 91 - 99
-2203 00
-2205
-2208
-2208 70
-ex 2208 70 10
-
-ex 2208 70 90
-2208 90
-
-ex 2208 90 69
-
-ex 2208 90 78
-2905
-2905 43 00
-
-10
-
-– – presentati in recipienti di capacità superiore a 2 litri:
-– contenenti uova o tuorli e/o zucchero (saccarosio o
-zucchero invertito)
-– altri:
-– – altre bevande contenenti alcole di distillazione,
-presentate in recipienti di capacità:
-– – – inferiore o uguale a 2 litri:
-– – – – – altre bevande contenenti alcole di
-distillazione:
-– contenenti uova o tuorli e/o zucchero
-(saccarosio o zucchero invertito)
-– – – superiore a 2 litri:
-– – – – altre bevande contenenti alcole di distillazione:
-– contenenti uova o tuorli e/o zucchero
-(saccarosio o zucchero invertito)
-Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o
-nitrosi:
-– altri polialcoli:
-– – Mannitolo
-
-Aliquota
-dei dazi
-
-EA
-6 % + EA
-EA
-
-esenzione
-
-esenzione
-EA
-10 %
-esenzione
-
-1 EUR/
-% vol/hl
-+ 6 EUR/hl
-1 EUR/
-% vol/hl
-
-1 EUR/
-% vol/hl
-+ 6 EUR/hl
-1 EUR/
-% vol/hl
-
-8 % + EA
-
-0.632.401.2
-
-Protocollo n. 2
-
-Codice NC
-
-Designazione delle merci
-
-Aliquota
-dei dazi
-
-2905 44
-2915
-
-– – D-glucitolo (sorbitolo)
-Acidi monocarbossilici aciclici saturi e loro anidridi,
-alogenuri, perossidi e perossiacidi; loro derivati alogenati,
-solfonati, nitrati o nitrosi:
-– Acido formico, suoi sali e suoi esteri:
-– – Esteri dell’acido formico:
-– Esteri del mannitolo o del sorbitolo
-– Esteri dell’acido acetico:
-– – altri:
-– – – altri:
-– Esteri del mannitolo o del sorbitolo
-– altri:
-– – altri:
-– Esteri del mannitolo o del sorbitolo
-Acidi monocarbossilici aciclici non saturi e acidi monocarbossilici ciclici, loro anidridi, alogenuri, perossidi e
-perossiacidi; loro derivati alogenati, solfonati, nitrati o
-nitrosi:
-– Acidi monocarbossilici aciclici non saturi, loro anidridi,
-alogenuri, perossidi, perossiacidi e loro derivati:
-– – altri:
-– – – altri:
-– Esteri del mannitolo o del sorbitolo
-Acidi policarbossilici, loro anidridi, alogenuri, perossidi e
-perossiacidi; loro derivati alogenati, solfonati, nitrati o
-nitrosi:
-– Acidi policarbossilici aciclici, loro anidridi, alogenuri,
-perossidi e perossiacidi e loro derivati:
-– – altri:
-– – – altri:
-– Acido itatonico, suoi sali e suoi esteri
-Acidi carbossilici contenenti funzioni ossigenate supplementari e loro anidridi, alogenuri, perossidi e perossiacidi;
-loro derivati alogenati, solfonati, nitrati o nitrosi:
-– Acidi carbossilici a funzione alcole ma senza altra
-funzione ossigenata, loro anidridi, alogenuri, perossidi,
-perossiacidi e loro derivati:
-– – Acido lattico, suoi sali e suoi esteri
-– – Acido citrico
-– – Sali ed esteri dell’acido citrico
-– – altri:
-– – – altri:
-– Acido glicerico, acido glicolico, acido saccarico,
-acido isosaccarico, acido eptasaccarico, loro sali
-e loro esteri
-Composti eterociclici con uno o più eteroatomi di solo
-ossigeno:
-– Composti la cui struttura contiene un anello furanico
-(idrogenato o non) non condensato:
-– – altri:
-– Composti anidri del mannitolo o del sorbitolo,
-esclusi il maltolo e l’isomaltolo
-– – altri:
-– – – altri acetali ciclici ed emiacetali interni anche
-
-6 % + EA
-
-ex 2915 13 00
-2915 39
-ex 2915 39 90
-2915 90
-ex 2915 90 80
-2916
-
-2916 19
-ex 2916 19 80
-2917
-
-2917 19
-ex 2917 19 90
-2918
-
-2918 11 00
-2918 14 00
-2918 15 00
-2918 19
-ex 2918 19 99
-
-2932
-
-ex 2932 19
-2932 99
-ex 2932 99 70
-
-8%
-
-8%
-8%
-
-8%
-
-esenzione
-
-esenzione
-esenzione
-esenzione
-
-8%
-
-8%
+CHF per 100 kg netti
+
+CHF per 100 kg netti
+
+38.00
+11.00
+29.00
+10.00
+14.00
+57.00
+176.00
+122.00
+449.001
+Zero
+36.00
+19.00
+207.00
+
+36.00
+10.00
+27.00
+9.00
+13.00
+54.00
+166.00
+115.00
+449.001
+Zero
+36.00
+18.00
+196.00
+
+Tenuto conto delle sovvenzioni accordate al burro nel quadro del regolamento
+della Commissione (CE) 2571/97 del 15 dicembre 1997, l’importo di base
+applicato al burro non è ridotto rispetto alla differenza di prezzo di cui alla tabella
+III.
+
+Il dazio doganale per i prodotti elencati nella tabella in appresso equivale a
+zero.
+Voce tariffaria svizzera8
+
+Osservazioni
+
+1901.9099
+1904.9020
+1905.9040
+2103.2000
+ex 2103.9000
+2104.1000
+2106.9010
+2106.9024
+2106.9029
+
+Diverse dal «Chutney» di mango liquido
+
+Aggiornato dall’art. 1 della Dec. n. 1/2005 del Comitato misto del 1° feb. 2005
+(RU 2005 1641).
+RS 632.10 allegato
 
 11
 
 0.632.401.2
 
-Codice NC
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-ex 2932 99 90
-2940 00
+Voce tariffaria svizzera
 
-2940 00 90
-2941
-2941 10
-3001
+Osservazioni
 
-3001 90
-3001 90 91
-3302
+2106.9030
+2106.9040
+2106.9099
+2208.9099
 
-ex 3302 10
-3302 10 21
+d)
 
-3302 10 29
-3501
-3501 10
-3501 10 10
-3501 10 50
+Con l’applicazione del presente protocollo i dazi doganali per i prodotti
+elencati nella tabella qui di seguito sono ridotti a zero in tre fasi annue uguali.
+Voce tariffaria svizzera
 
-3501 10 90
-3501 90
-3501 90 10
-b
+2208.9021
+2208.9022
+
+e)
 
 12
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Dazio applicato
+dall’entrata in vigore
 
-Designazione delle merci
+Dazio applicato un anno
+dopo l’entrata in vigore
 
-contenenti altre funzioni ossigenate e loro derivati
-alogenati, solfonati, nitrati o nitrosi:
-– alfa-metilglucosidi
-– – – altri:
-– Composti anidri del mannitolo o del sorbitolo,
-esclusi il maltolo e l’isomaltolo
-Zuccheri chimicamente puri, esclusi il saccarosio, il
-lattosio, il maltosio, il glucosio e il fruttosio (levulosio);
-eteri ed esteri di zuccheri e loro sali, diversi dai prodotti
-delle voci 2937, 2938 o 2939:
-– altri
-Antibiotici:
-– Penicilline e loro derivati, con struttura di acido
-penillanico; sali di tali prodotti
-Ghiandole ed altri organi per usi opoterapici, disseccati,
-anche polverizzati; estratti, per usi opoterapici, di
-ghiandole o di altri organi o delle loro secrezioni; eparina e
-suoi sali; altre sostanze umane o animali preparate per
-scopi terapeutici o profilattici non nominate né comprese
-altrove:
-– altri:
-– – altri:
-– – – Eparina e suoi sali
-Miscugli di sostanze odorifere e miscugli (comprese le
-soluzioni alcoliche) a base di una o più di tali sostanze, dei
-tipi utilizzati come materie prime per l’industria; altre
-preparazioni a base di sostanze odorifere dei tipi utilizzati
-per la fabbricazione delle bevande:
-– dei tipi utilizzati nelle industrie alimentari o delle
-bevande:
-– – – – altri:
-– – – – – non contenenti materie grasse provenienti dal
-latte, né saccarosio, né isoglucosio, né
-glucosio, né amido o fecola, o contenenti, in
-peso, meno di 1,5 % di materie grasse
-provenienti dal latte, meno di 5 % di
-saccarosio o d’isoglucosio, meno di 5 % di
-glucosio o di amido o fecola
-– – – – – altri
-Caseine, caseinati e altri derivati delle caseine; colle di
-caseina:
-– Caseine:
-– – destinate alla fabbricazione di fibre tessili
-artificiali b
-– – destinate ad usi industriali diversi dalla fabbricazione
-di prodotti alimentari o da foraggiob:
-– aventi tenore, in peso, di acqua superiore a 50 %
-– altri
-– – altri
-– altri:
-– – Colle di caseina
+Dazio applicato due anni
+dopo l’entrata in vigore
 
-Aliquota
-dei dazi
+CHF per 100 kg lordi
 
-8%
-8%
+CHF per 100 kg lordi
 
-8%
-esenzione
+CHF per 100 kg lordi
 
-esenzione
+27.30
+46.70
 
-14 %
-EA
+13.70
+23.30
 
-esenzione
-esenzione
-3%
-12 %
-11 %
+Zero
+Zero
 
-L’ammissione in questa sottovoce è subordinata alle condizioni stabilite dalle disposizioni comunitarie in materia.
+Le voci tariffarie indicate nella presente tabella si riferiscono a quelle applicabili in Svizzera il 1° gennaio 2002. Fermo restando l’articolo 12
+dell’Accordo, i cambiamenti eventualmente apportati alla nomenclatura
+doganale non modificano i termini della presente tabella.
+
+Appendice della tabella IV
 
 0.632.401.2
 
-Protocollo n. 2
+Orzo
 
-Codice NC
+Granturco Farina di
+frumento
+tenero
 
-Designazione delle merci
+10
+10
+20
+8
 
-Aliquota
-dei dazi
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’ 1 % e uguale o
+inferiore al 3 %
 
-3501 90 90
-3505
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 3 %
 
-– – altri
-Destrina ed altri amidi e fecole modificati (p. es.: amidi e
-fecole, pregelatinizzati od esterificati); colle a base di
-amidi o di fecole, di destrina o di altri amidi o fecole
-modificati:
-– Destrina e altri amidi e fecole modificati:
-– – Destrina
-– – altri amidi e fecole modificati:
-– – – Amidi e fecole estereficati o eterificati
-– – – altri
-– Colle
-Colle ed altri adesivi preparati, non nominati né compresi
-altrove; prodotti di ogni specie da usare come colle o
-adesivi, condizionati per la vendita al minuto come colle o
-adesivi di peso netto non superiore ad 1 kg:
-– Prodotti di ogni specie da usare come colle o adesivi
-condizionati per la vendita al minuto come colle o
-adesivi, di peso netto non superiore ad 1 kg:
-– a base di emulsioni di silicato di sodio o a base di
-emulsioni di resine
-– altri:
-– – altri:
-– a base di emulsioni di silicato di sodio o a base di
-emulsioni di resine
-Agenti d’apprettatura o di finitura, acceleranti di tintura o
-di fissaggio di materie coloranti e altri prodotti e preparazioni (p. es.: bozzime preparate e preparazioni per la
-mordenzatura), dei tipi utilizzati nelle industrie tessili,
-della carta, del cuoio o in industrie simili, non nominati né
-compresi altrove:
-– a base di sostanze amidacee
-– altri:
-– – dei tipi utilizzati nell’industria tessile o in industrie
-simili:
-– contenenti amido o fecola o prodotti provenienti
-dall’amido o dalla fecola
-– – dei tipi utilizzati nell’industria della carta o in
-industrie simili:
-– contenenti amido o fecola o prodotti provenienti
-dall’amido o dalla fecola
-– – dei tipi utilizzati nell’industria del cuoio o in
-industrie simili:
-– contenenti amido o fecola o prodotti provenienti
-dall’amido o dalla fecola
-Acidi grassi monocarbossilici industriali; oli acidi di
-raffinazione; alcoli grassi industriali:
-– Acidi grassi monocarbossilici industriali; oli acidi di
-raffinazione:
-– – Acidi grassi del tallolio
-Leganti preparati per forme o per anime da fonderia;
-prodotti chimici e preparazioni delle industrie chimiche o
-delle industrie connesse (comprese quelle costituite da
-miscele di prodotti naturali), non nominati né compresi
-altrove; prodotti residuali delle industrie chimiche o delle
+0403.9041
 
-8%
+0403.9049
 
-3505 10
-3505 10 10
-3505 10 50
-3505 10 90
-3505 20
-3506
+0403.9061
 
-ex 3506 10
+ex
+0403.9071
 
-ex 3506 99 00
-3809
-
-3809 10
-ex 3809 91
-
-ex 3809 92
-
-ex 3809 93
-
-3823
-
-3823 13 00
-3824
-
-EA
-8%
-EA
-EA MAX
-
-esenzione
-
-esenzione
-
-EA MAX
-
-esenzione
-
-esenzione
-
-esenzione
-
-esenzione
+ex
+0403.9071
 
 13
 
-0.632.401.2
+20
 
-Codice NC
-
-ex 3824 10
-3824 60
-3824 90
-ex 3824 90 25
-
-ex 3824 90 95
-3911
-
-ex 3911 10 00
-3911 90
-ex 3911 90 19
-ex 3911 90 99
-3913
-
-3913 90
-ex 3913 90 80
-
-14
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-industrie connesse, non nominati né compresi altrove:
-– Leganti preparati per forme o per anime da fonderia:
-– a base di resine sintetiche
-– Sorbitolo diverso da quello della sottovoce 2905 44
-– altri:
-– – Piroligniti (di calcio, ecc ); tartrato di calcio greggio;
-citrato di calcio greggio:
-– Citrato di calcio greggio
-– – altri:
-– – – – altri:
-– Prodotti di «cracking» del sorbitolo
-Resine di petrolio, resine cumaronindeniche, politerpeni,
-polisolfuri, polisolfoni ed altri prodotti citati nella nota 3
-di questo capitolo, non nominati né compresi altrove, in
-forme primarie:
-– Resine di petrolio, resine cumaroniche, resine
-indeniche, resine cumaronindeniche e politerpeni:
-– Adesivi a base di emulsioni di resine
-– altri:
-– – Prodotti di polimerizzazione di riassestamento o di
-condensazione, anche modificati chimicamente:
-– – – altri:
-– Adesivi a base di emulsioni di resine
-– – altri:
-– – – altri:
-– Adesivi a base di emulsioni di resine
-Polimeri naturali (p. es. acido alginico) e polimeri naturali
-modificati (per esempio: proteine indurite, derivati chimici
-della gomma naturale) non nominati né compresi altrove,
-in forme primarie:
-– altri:
-– – altri:
-– Destrano
-– altri, ad eccezione delle proteine indurite
-
-Aliquota
-dei dazi
-
-8%
-6 % + EA
-
-esenzione
-8%
-
-esenzione
-
-esenzione
-esenzione
-
-6%
-8 %»
-
-0.632.401.2
-
-Protocollo n. 2
-
-Tabella II11
-
-Svizzera
-Voce della tariffa
-doganale svizzera
-
-Designazione delle merci
-
-0403
-.
-
-Latticello, latte e crema coagulati, iogurt, chefir e altri tipi
-di latte e creme fermentati o acidificati, anche concentrati
-o con aggiunta di zuccheri o di altri dolcificanti o con aggiunta
-di aromatizzanti, di frutta o cacao:
-– iogurt:
-– – contenente cacao
-– – con aggiunta di aromatizzanti o di frutta
-Ortaggi o legumi, anche cotti in acqua o al vapore,
-
-1010
-1020
-0710
-.
-4000
-0711
-.
-
-ex
-
-9000
-
-1302
-.
-
-ex
-
-3100
-
-ex
-
-3210
-
-ex
-
-3290
-
-ex
-
-3900
-
-1702
-.
-
-5000
-
-11
-a
-b
-
-congelati:
-– granturco dolce
-Ortaggi o legumi temporaneamente conservati (p. es., con
-anidride solforosa o in acqua salata, solforata o con aggiunta
-di altre sostanze atte ad assicurarne temporaneamente la
-conservazione), ma non atti per l’alimentazione nello stato in
-cui sono presentati:
-– altri ortaggi o legumi, miscele di ortaggi o di legumi:
-– – granoturco dolce
-Succhi e estratti vegetali; sostanze pectiche, pectinati e pectati;
-agar-agar e altre mucillagini e ispessenti derivati da vegetali,
-anche modificati:
-– mucillagini e ispessenti derivati da vegetali, anche
-modificati:
-– – agar-agar:
-– modificati chimicamente
-– – mucillagini e ispessenti di carrube, di semi di carrube o di
-semi di guar, anche modificati:
-– – – per usi tecnici:
-– modificati chimicamente
-– – – altri:
-– modificati chimicamente
-– – altri:
-– modificati chimicamente
-Altri zuccheri, compresi il lattosio, il maltosio, il glucosio e il
-fruttosio (levulosio), chimicamente puri, allo stato solido;
-sciroppi di zuccheri senza aggiunta di aromatizzanti o di
-coloranti; succedanei del miele, anche mescolati con miele
-naturale; zuccheri e melassi caramellati:
-– fruttosio chimicamente puro
-– altri, compreso lo zucchero invertito:
-
-Aliquota di
-dazioa
-Fr./100 kg
-peso lordo
-
-emb
-100.––
-
-em
-
-em
-
-esenzione
-
-esenzione
-esenzione
-esenzione
-
-esenzione
-
-Nuovo testo giusta l'art. 1 n. 11 della Dec. n. 1/2000 del Comitato misto CE-Svizzera del
-25 ott. 2000 (RU 2001 853).
-Le imposizioni derivanti dalla legislazione svizzera in materia di alcole sono riscosse sui
-prodotti contenenti alcole.
-em = elemento mobile
+0403.9031
 
 15
 
-0.632.401.2
+10
 
-Voce della tariffa
-doganale svizzera
+0403.1020
 
-ex
+Latte
+intero in
+polvere
 
-9029
+6
 
-1704
-.
-1010
-1020
-1030
-9010
-9020
+Kg di materia prima per 100 kg netti di prodotto finito
 
-9031
+Frumento Frumento Segala
+tenero
+duro
 
-9041
-9042
-9043
-9050
-9060
-9091
-9092
-9093
-1806
-.
-1010
-1020
+0403.1010
 
-2091
-2092
-2093
-2094
-2095
+Voce tariffaria Osservazioni
+svizzera
 
-16
+12
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+12
 
-Designazione delle merci
+8
 
-– – allo stato solido:
-– – – altri:
-– maltosio chimicamente puro
-Prodotti a base di zuccheri non contenenti cacao (compreso
-il cioccolato bianco):
-– gomme da masticare (chewing-gum), anche rivestite di
-zucchero:
-– – aventi tenore, in peso, di saccarosio eccedente 70 %
-– – aventi tenore, in peso, di saccarosio eccedente 60 % ma
-non eccedente 70 %
-– – aventi tenore, in peso, di saccarosio non eccedente 60 %
-– altri:
-– – cioccolato bianco
-– – prodotti a base di zuccheri, di ogni genere, contenenti
-frutta, compresi le paste di frutta, il torrone, il marzapane e simili
-– – prodotti a base di zuccheri, di ogni genere, contenenti
-sugo di liquirizia, aventi tenore, in peso, di saccarosio:
-– – – eccedente 10 %
-– – altri prodotti a base di zuccheri, foggiati:
-– – – non contenenti materie grasse del latte né grasso
-vegetale, aventi tenore, in peso, di saccarosio:
-– – – – eccedente 70 %
-– – – – eccedente 50 % ma non eccedente 70 %
-– – – – non eccedente 50 %
-– – – contenenti grasso vegetale (senza materie grasse del
-latte)
-– – – contenenti materie grasse del latte
-– – altri, aventi tenore, in peso, di saccarosio:
-– – – eccedente 70 %
-– – – eccedente 50 % ma non eccedente 70 %
-– – – non eccedente 50 %
-Cioccolata e altre preparazioni alimentari contenenti cacao:
-– cacao in polvere, con aggiunta di zuccheri o di altri
-dolcificanti:
-– – avente tenore, in peso, di saccarosio eccedente 65 %
-– – avente tenore, in peso, di saccarosio non eccedente 65 %
-– altre preparazioni presentate in blocchi o in barre di peso
-eccedente 2 kg, oppure allo stato liquido o pastoso o in
-polveri, granuli o forme simili, in recipienti o in imballaggi
-immediati, di contenuto eccedente 2 kg:
-– – altre:
-– – – in blocchi massicci:
-– – – – contenenti costituenti provenienti dal latte, aventi
-tenore, in peso, di materie grasse del latte:
-– – – – – eccedente 6 %
-– – – – – eccedente 3 % ma non eccedente 6 %
-– – – – – non eccedente 3 %
-– – – – non contenenti costituenti provenienti dal latte
-– – – altre:
-– – – – contenenti costituenti provenienti dal latte:
-– – – – – contenenti materie grasse diverse da quelle del
-latte (con o senza materie grasse del latte)
+8
 
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
+8
 
-esenzione
-
-em
-em
-em
-em
-em
-em
-
-em
-em
-em
-em
-em
-em
-em
-em
-
-em
-em
-
-em
-em
-em
-em
-
-em
-
-0.632.401.2
-
-Protocollo n. 2
-
-Voce della tariffa
-doganale svizzera
-
-2096
-2097
-2099
-
-3111
-3119
-3121
-3129
-
-3211
-3212
-3213
-3290
-9011
-9019
-9021
-9029
-1901
-.
-
-1011
-1012
-1013
-1021
-1022
-
-ex
-
-2081
-
-Designazione delle merci
-
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
-
-– – – – – altre
-– – – – non contenenti costituenti provenienti dal latte:
-– – – – – contenenti materie grasse
-– – – – – altre
-– altre, presentate in tavolette, pani o bastoncini:
-– – ripiene:
-– – – contenenti costituenti provenienti dal latte:
-– – – – contenenti materie grasse diverse da quelle del latte
-(con o senza materie grasse del latte)
-– – – – altre
-– – – non contenenti costituenti provenienti dal latte:
-– – – – contenenti materie grasse
-– – – – altre
-– – non ripiene:
-– – – cioccolata al latte, avente tenore, in peso, di materie
-grasse del latte:
-– – – – eccedente 6 %
-– – – – eccedente 3 % ma non eccedente 6 %
-– – – – non eccedente 3 %
-– – – altre
-– altre:
-– – contenenti costituenti provenienti dal latte:
-– – – contenenti materie grasse diverse da quelle del latte
-(con o senza materie grasse del latte)
-– – – altre
-– – non contenenti costituenti provenienti dal latte:
-– – – contenenti materie grasse
-– – – altre
-Estratti di malto; preparazioni alimentari di farine semolini,
-amidi, fecole o estratti di malto non contenenti cacao o contenenti meno di 40 %, in peso, di cacao calcolato su una base
-completamente sgrassata, non nominate né comprese altrove;
-preparazioni alimentari di prodotti delle voci da 0401 a 0404,
-non contenenti cacao o contenenti meno di 5 %, in peso, di
-cacao calcolato su una base completamente sgrassata, non
-nominate né comprese altrove:
-– preparazioni per l’alimentazione dei bambini, condizionate
-per la vendita al minuto:
-– – contenenti dei prodotti delle voci da 0401 a 0404:
-– – – aventi tenore, in peso, di materie grasse del latte
-eccedente 12 %
-– – – aventi tenore, in peso, di materie grasse del latte
-eccedente 3 % ma non eccedente 12 %
-– – – senza materie grasse del latte o aventi tenore, in peso,
-di materie grasse del latte non eccedente 3 %
-– – non contenenti prodotti delle voci da 0401 a 0404:
-– – – contenenti zuccheri
-– – – non contenenti zuccheri
-– miscele e paste per la preparazione dei prodotti della panetteria, della pasticceria o della biscotteria della voce
-1905:
-– – altre, contenenti prodotti delle voci da 0401 a 0404:
-– – – aventi tenore, in peso, di materie grasse del latte
-eccedente 25 %:
-
-em
-em
-em
-
-em
-em
-em
-em
-
-em
-em
-em
-em
-
-em
-em
-em
-em
-
-em
-em
-em
-em
-em
-
-17
-
-0.632.401.2
-
-Voce della tariffa
-doganale svizzera
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-– in recipienti non eccedenti 2 kg
-ex
-
-2082
-2083
-
-ex
-
-2091
-
-ex
-
-2092
-
-2093
-2099
-
-9021
-9022
-
-9041
-9042
-9043
-9044
-9045
-9046
-9047
-
-ex
-
-9081
-
-ex
-
-9082
-9089
-
-ex
-
-9091
-
-ex
-
-9092
-
-18
-
-– – – aventi tenore, in peso, di materie grasse del latte
-eccedente 12 % ma non eccedente 25 %:
-– in recipienti non eccedenti 2 kg
-– – – senza materie grasse del latte o aventi tenore, in peso,
-di materie grasse del latte non eccedente 12 %
-– – altre, non contenenti prodotti delle voci da 0401 a 0404:
-– – – aventi tenore, in peso, di materie grasse del latte
-eccedente 25 %:
-– in recipienti non eccedenti 2 kg
-– – – aventi tenore, in peso, di materie grasse del latte
-eccedente 12 % ma non eccedente 25 %:
-– in recipienti non eccedenti 2 kg
-– – – senza materie grasse del latte o aventi tenore, in peso,
-di materie grasse del latte non eccedente 12 %:
-– – – – contenenti materie grasse
-– – – – altre
-– – altri:
-– – – estratti di malto aventi tenore, in peso, di estratto secco:
-– – – – eccedente 80 %
-– – – – non eccedente 80 %
-– – – preparazioni di prodotti delle voci da 0401 a 0404:
-– – – – altri:
-– – – – – contenenti materie grasse del latte, aventi tenore,
-in peso, di materie grasse del latte:
-– – – – – – eccedente 50 %
-– – – – – – eccedente 20 % ma non eccedente 50 %:
-– – – – – – – contenenti materie grasse diverse da quelle
-del latte, aventi tenore, in peso, eccedente
-5%
-– – – – – – – altri
-– – – – – – eccedente 3% ma non eccedente 20 %:
-– – – – – – – contenenti materie grasse diverse da quelle
-del latte, aventi tenore, in peso, eccedente
-5%
-– – – – – – – altri
-– – – – – – non eccedente 3 %
-– – – – – non contenenti materie grasse del latte
-– – – preparazioni contenenti prodotti delle voci da 0401 a
-0404 (eccettuate quelle delle voci da 1901.9031 a
-1901.9047):
-– – – – aventi tenore, in peso, di materie grasse del latte
-eccedente 25 %:
-– in recipienti non eccedenti 2 kg
-– – – – aventi tenore, in peso, di materie grasse del latte
-eccedente 12 % ma non eccedente 25 %:
-– in recipienti non eccedenti 2 kg
-– – – – altri
-– – – altre preparazioni:
-– – – – aventi tenore, in peso, di materie grasse del latte
-eccedente 25 %:
-– in recipienti non eccedenti 2 kg
-– – – – aventi tenore, in peso, di materie grasse del latte
-
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
-
-em
-
-em
-em
-
-em
-em
-em
-em
-
-em
-em
-
-em
-
-em
-em
-
-em
-em
-em
-em
-
-em
-em
-em
-
-em
-
-0.632.401.2
-
-Protocollo n. 2
-
-Voce della tariffa
-doganale svizzera
-
-Designazione delle merci
-
-eccedente 12 % ma non eccedente 25%:
-– in recipienti non eccedenti 2 kg
-
-9093
-9094
-9095
-9096
-9099
-1902
-.
-
-ex
-
-1100
-1900
-2000
-
-3000
-4010
-4090
-1903 0000
-.
-
-1904
-.
-
-1010
-1090
-2000
-
-9020
-9091
-9099
-
-– – – – senza materie grasse del latte o aventi tenore,
-in peso, di materie grasse del latte non eccedente
-12 %:
-– – – – – di farine di cereali, semole, amidi, fecole o estratti
-di malto:
-– – – – – – contenenti materie grasse
-– – – – – – non contenenti materie grasse
-– – – – – altre:
-– – – – – – contenenti materie grasse
-– – – – – – non contenenti materie grasse:
-– – – – – – – contenenti zuccheri o uova
-– – – – – – – altre
-Paste alimentari, anche cotte o farcite (di carne o di altre
-sostanze) oppure altrimenti preparate, quali spaghetti,
-maccheroni, tagliatelle, lasagne, gnocchi, ravioli, cannelloni;
-cuscus, anche preparato:
-– paste alimentari non cotte né farcite né altrimenti preparate:
-– – contenenti uova
-– – altre
-– paste alimentari farcite (anche cotte o altrimenti preparate)
-eccettuate quelle contenenti più di 20 % in peso di salsiccia,
-di salsicciotto, di frattaglie, di sangue, di pesce o di
-crostacei, di molluschi o di altri invertebrati acquatici,
-oppure di una combinazione di tali prodotti
-– altre paste alimentari
-– cuscus:
-– – non preparato
-– – altro
-Tapioca e suoi succedanei preparati a partire da fecole, in
-forma di fiocchi, grumi, granelli perlacei, scarti di
-setacciature o in forme simili:
-– a base di fecola di patate
-– altri
-Prodotti a base di cereali ottenuti per soffiatura o tostatura
-(p. es. «corn flakes»); cereali (diversi dal granturco)
-in grani o in forma di fiocchi o di altri grani lavorati (escluse
-le farine e le semole), precotti o altrimenti preparati, non
-nominati né compresi altrove:
-– prodotti a base di cereali ottenuti per soffiatura o tostatura:
-– – preparazioni di tipo «Müesli»
-– – altri
-– preparazioni alimentari ottenute da fiocchi di cereali non
-tostati o da miscugli di fiocchi di cereali non tostati e di
-fiocchi di cereali tostati o di cereali soffiati
-– altri:
-– – altri:
-– – – riso, precotto (riso minuto)
-– – – altri:
-– – – – bulgur
-– – – – altri:
-
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
-
-em
-
-em
-em
-em
-em
-em
-
-em
-em
-
-em
-em
-em
-em
-
-4.––
-2.––
-
-em
-20.––
-em
-24.––
-110.––
-
-19
-
-0.632.401.2
-
-Voce della tariffa
-doganale svizzera
-
-1905
-.
-
-1010
-1020
-2010
-2020
-2030
-3011
-3019
-3021
-3022
-4010
-4021
-4029
-
-9025
-9029
-9031
-9032
-9039
-9040
-
-9091
-9092
-9093
-9094
-9095
-2001
-.
-9020
+8
 
 20
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+18
 
-Designazione delle merci
+Latte
+Burro
+scremato
+in polvere
 
-– grani di cereali, frantumati e preparati per la
-fabbricazione di corn flakes e prodotti simili
-– altri
-Prodotti della panetteria, della pasticceria o della biscotteria,
-anche con aggiunta di cacao; ostie, capsule vuote dei tipi
-adoperati per medicamenti, ostie per sigilli, paste in sfoglie
-essiccate di farina, di amido o di fecola e prodotti simili:
-– pane croccante detto «Knäckebrot»:
-– – senza aggiunta di zuccheri o di altri dolcificanti
-– – con aggiunta di zuccheri o di altri dolcificanti
-– pane con spezie:
-– – contenente materie grasse del latte
-– – contenente altre materie grasse
-– – non contenente materie grasse
-– biscotti con aggiunta di dolcificanti; cialde e cialdini:
-– – biscotti:
-– – – contenenti materie grasse del latte
-– – – altri
-– – cialde e cialdini:
-– – – senza aggiunta di zuccheri o di altri dolcificanti
-– – – con aggiunta di zuccheri o di altri dolcificanti
-– fette biscottate, pane tostato e prodotti simili tostati:
-– – senza aggiunta di zuccheri o di altri dolcificanti
-– – con aggiunta di zuccheri o di altri dolcificanti:
-– – – fette biscottate
-– – – altri
-– altri:
-– – pane e altri prodotti della panetteria comune, senza
-aggiunta di zuccheri o di altri dolcificanti, di miele,
-di uova, di materie grasse, di formaggio o di frutta:
-– – – non condizionati per la vendita al minuto:
-– – – – grattatura di pane:
-– – – – – diversi da quelli per l’alimentazione di animali
-– – – – altri
-– – – condizionati per la vendita al minuto:
-– – – – pane azzimo
-– – – – grattatura di pane
-– – – – altri
-– – ostie, capsule vuote dei tipi adoperati per medicamenti,
-ostie per sigilli, paste in sfoglie essiccate di farina, di
-amido o di fecola e prodotti simili
-– – altri:
-– – – altri, di fiocchi, farina o fecola di patate
-– – – altri, senza aggiunta di zuccheri o di altri dolcificanti
-– – – altri, con aggiunta di zuccheri o di altri dolcificanti:
-– – – – contenenti materie grasse del latte
-– – – – contenenti altre materie grasse
-– – – – non contenenti materie grasse
-Ortaggi o legumi, frutta e altre parti commestibili di piante,
-preparati o conservati nell’aceto o nell’acido acetico:
-– altri:
-– – ortaggi o legumi e altre parti commestibili di piante:
-– – – granturco dolce (Zea mays var. saccharata)
+15
 
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
+15
 
-4.80
-em
+15
 
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
+15
 
-em
-em
-em
-em
-em
-32.––
-em
-em
-em
-em
-em
+20
 
-em
+Zucchero
 
-0.632.401.2
+Uova
 
-Protocollo n. 2
+Patate
+fresche
 
-Voce della tariffa
-doganale svizzera
+Grasso
+vegetale
 
-Designazione delle merci
+Le ricette standard svizzere di cui alla tabella IV, parte a) (regime d’importazione svizzero) impiegate per il calcolo delle componenti agricole sono
+indicate nella tabella qui di seguito.
 
-2004
-.
+Ricette standard svizzere
 
-Altri ortaggi o legumi preparati o conservati, ma non
-nell’aceto o nell’acido acetico, congelati, diversi dai prodotti
-della voce 2006:
-– altri ortaggi o legumi e miscugli di ortaggi o legumi:
-– – in recipienti eccedenti 5 kg:
-– – – granturco dolce (Zea mays var. saccharata)
-– – in recipienti non eccedenti 5 kg:
-– – – granturco dolce (Zea mays var. saccharata)
-Altri ortaggi o legumi preparati o conservati, ma non
-nell’aceto o nell’acido acetico, non congelati, diversi dai
-prodotti della voce 2006:
-– patate:
-– – preparazioni in forma di farina, semolino o fiocchi, in cui
-predominano le patate:
-– – – aventi tenore, in peso, di patate eccedente 80 %
-– – – aventi tenore, in peso, di patate non eccedente 80 %
-– granturco dolce (Zea mays var. saccharata)
-Frutta e altre parti commestibili di piante, altrimenti preparate o conservate, con o senza aggiunta di zuccheri o di altri
-dolcificanti o di alcole, non nominate né comprese altrove:
-– frutta a guscio, arachidi e altri semi, anche mescolati tra
-loro:
-– – arachidi:
-– – – burro di arachidi (Peanutbutter)
-– altre, compresi i miscugli, esclusi quelli della sottovoce
-2008.19:
-– – cuori di palma
-– – altri:
-– – – altri:
-– – – – granturco, diverso da quello dolce (Zea mays var.
-saccharata)
-Estratti, essenze e concentrati di caffè, di tè o di mate e
-preparazioni a base di questi prodotti o a base di caffè, tè o
-mate; cicoria torrefatta e altri succedanei torrefatti del caffè e
-loro estratti, essenze e concentrati:
-– estratti, essenze e concentrati di caffè e preparazioni a
-base di questi estratti, essenze o concentrati o a base di
-caffè:
-– – preparazioni a base di estratti, essenze o concentrati o a
-base di caffè:
-– – – altri
-– estratti, essenze e concentrati di tè o di mate e preparazioni a base di questi estratti, essenze o concentrati o a base
-di tè o di mate:
-– – altri
-– succedanei torrefatti del caffè e loro estratti, essenze e
-concentrati, esclusi la cicoria torrefatta e i suoi estratti,
-essenze e concentrati:
-– interi o spezzettati
-– altri
-Lieviti (vivi o morti); altri microrganismi monocellulari morti
-(esclusi i vaccini della voce 3002); lieviti in polvere
-preparati:
+Prot. n. 2
 
-9013
-9043
-2005
-.
+Con un tenore, in peso, di
+materie grasse uguale o
+superiore al 39 % ma
+inferiore al 75 %
 
-2011
-2012
-8000
-2008
-.
+Con un tenore, in peso, di
+materie grasse uguale o
+superiore al 39 % ma
+inferiore al75 %
 
-1110
-9100
-9998
-2101
-.
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
 
-1290
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
 
 ex
+0405.2090
 
-2102
-.
+ex
+1517.1010
 
-2090
-3000
+ex
+1517.1061
 
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
+ex
+1517.1069
 
-em
-em
+14
 
-em
-em
-em
+Orzo
 
-em
-em
+Granturco Farina di
+frumento
+tenero
 
-em
+Kg di materia prima per 100 kg netti di prodotto finito
 
-em
+Frumento Frumento Segala
+tenero
+duro
 
-em
+ex
+0405.2010
 
-1.60
-em
-
-21
-
-0.632.401.2
-
-Voce della tariffa
-doganale svizzera
+Voce tariffaria Osservazioni
+svizzera
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Designazione delle merci
+Latte
+intero in
+polvere
 
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
+6
 
-– lieviti morti; altri microrganismi monocellulari morti:
-– – lieviti morti:
-ex
+6
 
-2019
+15
 
-2103
-.
-1000
-2000
-9000
-2104
-.
-1000
-2105 0000
-.
+15
 
-– contenenti cacao
-– altri
-Preparazioni alimentari non nominate né comprese altrove:
+15
 
-2106
-.
-1011
-1019
+85
 
-9021
-9022
+85
 
-9023
-9024
-9030
+Latte
+Burro
+scremato
+in polvere
 
-c
-d
+9
 
-22
+9
 
-– – – altri:
-– lieviti naturali, morti
-Preparazioni per salse e salse preparate; condimenti
-composti; farina di senape e senape preparata:
-– salsa di soia
-– «Tomato-ketchup» e altre salse al pomodoro
-– altri
-Preparazioni per zuppe, minestre o brodi; zuppe, minestre
-o brodi, preparati; preparazioni alimentari composte
-omogeneizzate:
-– preparazioni per zuppe, minestre o brodi; zuppe, minestre o
-brodi, preparati
-Gelati, anche contenenti cacao:
+Zucchero
 
-– concentrati di proteine e sostanze proteiche testurizzate:
-– – contenenti materie grasse del latte, altre materie grasse
-o zuccheri
-– – altri
-– altre:
-– – mescolanze di estratti o concentrati di sostanze vegetali,
-dei tipi utilizzati per la fabbricazione di bevande:
-– – – non alcoliche:
-– – – – con aggiunta di zuccheri o di altri dolcificanti,
-aventi
-tenore, in peso, di saccarosio eccedente 60 %
-– – – – con aggiunta di zuccheri o di altri dolcificanti,
-aventi
-tenore, in peso, di saccarosio eccedente 50 % ma
-non
-eccedente 60 %
-– – – – con aggiunta di zuccheri o di altri dolcificanti,
-aventi
-tenore, in peso, di saccarosio non eccedente 50 %
-– – – – senza aggiunta di zuccheri o di altri dolcificanti
-– – idrolizzati di proteine e autolisati di lievito
-– – gomma da masticare, caramelle, pastiglie, pasticche e
-simili, senza zuccheri
-– – altre preparazioni alimentari:
-– – – altre:
+Uova
 
-4.––
-esenzione
-esenzione
-esenzione
+Patate
+fresche
 
-esenzione
-emc
-emd
+80
 
-em
-em
+80
 
-em
+80
 
-em
-em
-em
-20.––
-em
-
-Fino a nuovo avviso, la Svizzera riscuote al posto dell’elemento mobile un dazio forfettario di fr. 47.50.
-Fino a nuovo avviso, la Svizzera riscuote al posto dell’elemento mobile un dazio forfettario di fr. 100.–. Tale dazio verrà ridotto a fr. 90.– allorquando la commercializzazione di
-gelati commestibili contenenti materie grasse vegetali sarà autorizzata sull’insieme del
-territorio della Comunità.
+Grasso
+vegetale
 
 0.632.401.2
 
-Protocollo n. 2
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
 
-Voce della tariffa
-doganale svizzera
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
 
-9081
-9085
-9086
-9087
-9088
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
 
-9091
-9092
-9093
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
 
-9094
-9095
-9096
-9099
-2202
-.
-1000
-9090
-2203
-.
-0010
-0020
-0031
-0039
-2205
-.
-1010
-1020
-9010
-9020
-2208
-.
-ex
-
-7000
-
-Designazione delle merci
-
-– – – – contenenti materie grasse del latte, aventi tenore, in
-peso, di materie grasse del latte:
-– – – – – eccedente 50 %
-– – – – – eccedente 20 % ma non eccedente 50 %:
-– – – – – – aventi tenore, in peso, di materie grasse diverse
-da quelle del latte eccedente 5 %
-– – – – – – altri
-– – – – – eccedente 3 % ma non eccedente 20 %
-– – – – – non eccedente 3 %, esclusi i prodotti della voce
-2106.9091
-– – – – contenenti altre materie grasse, aventi tenore,
-in peso, di grasso:
-– – – – – eccedente 40 %
-– – – – – eccedente 10 % ma non eccedente 40 %
-– – – – – non eccedente 10 %
-– – – – non contenenti materie grasse:
-– – – – – contenenti zuccheri, aventi tenore, in peso,
-di zuccheri:
-– – – – – – eccedente 50 %
-– – – – – – non eccedente 50 %
-– – – – – contenenti cereali, estratti di malto o uova (non
-contenenti zuccheri)
-– – – – – altri
-Acque, comprese le acque minerali e le acque gassate,
-con aggiunta di zuccheri o di altri dolcificanti o aromatizzate,
-e altre bevande non alcoliche, esclusi i succhi di frutta o di
-ortaggi o legumi della voce 2009:
-– acque, comprese le acque minerali e le acque gassate, con
-aggiunta di zuccheri o di altri dolcificanti o aromatizzate
-– altri:
-– – altri
-Birra di malto:
-– in recipienti di capacità eccedente 2 hl
-– in recipienti di capacità eccedente 2 l ma non eccedente
-2 hl
-– in recipienti di capacità non eccedente 2 l:
-– – in bottiglie di vetro
-– – altri
-Vermut e altri vini di uve fresche aromatizzati con piante o
-con sostanze aromatiche:
-– in recipienti di capacità non eccedente 2 l:
-– – con titolo alcolometrico volumico non eccedente
-18 % vol
-– – con titolo alcolometrico volumico eccedente 18 % vol
-– altri:
-– – con titolo alcolometrico volumico non eccedente
-18 % vol
-– – con titolo alcolometrico volumico eccedente 18 % vol
-Alcole etilico, non denaturato con titolo alcolometrico
-volumico inferiore a 80%; acquaviti, liquori ed altre bevande
-contenenti alcole di distillazione:
-– liquori:
-
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
-
-em
-em
-em
-em
-em
-em
-em
-em
-
-em
-em
-em
-em
-
-6.40
-6.40
-6.––
-3.50
-6.––
-8.––
-
-esenzione
-esenzione
-esenzione
-esenzione
-
-23
-
-0.632.401.2
-
-Voce della tariffa
-doganale svizzera
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
 
 ex
-
-9099
-
-2905
-.
-4300
-4400
-ex 2915.
-
-2916
-.
+1517.1079
 
 ex
-
-1910/
-1990
-
-2917
-.
-ex
-
-1910/
-1990
-
-2918
-.
+1517.1081
 
 ex
-
-1110/
-1190
-1400
-1500
-1610/
-1690
-1910/
-1990
-
-2932
-.
-ex
+1517.1089
 
 ex
+1517.1091
 
-24
+15
 
-1900
+Orzo
 
-9910/
+Granturco Farina di
+frumento
+tenero
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Kg di materia prima per 100 kg netti di prodotto finito
 
-Designazione delle merci
+Frumento Frumento Segala
+tenero
+duro
 
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
+1517.1071
 
-– zuccherati o contenenti uova
-– altri:
-– – altri:
-– – – altri:
-– bevande spiritose zuccherate, anche aromatizzate,
-zuccherati o contenenti uova
-Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o
-nitrosi:
-– altri polialcoli:
-– – mannitolo
-– – D-glucitolo (sorbitolo)
-Acidi monocarbossilici aciclici saturi e loro anidridi,
-alogenuri, perossidi e perossiacidi; loro derivati alogenati,
-solfonati, nitrati o nitrosi:
-– esteri di mannitolo o di sorbitolo
-Acidi monocarbossilici aciclici non saturi e acidi monocarbossilici ciclici, loro anidridi, alogenuri, perossidi e
-perossiacidi; loro derivati alogenati, solfonati, nitrati o nitrosi:
-– acidi monocarbossilici aciclici non saturi, loro anidridi, alogenuri, perossidi, perossiacidi e loro derivati:
-– – altri:
-– esteri di mannitolo o di sorbitolo
-Acidi policarbossilici, loro anidridi, alogenuri, perossidi e
-perossiacidi; loro derivati alogenati, solfonati, nitrati o nitrosi:
-– acidi policarbossilici aciclici, loro anidridi, alogenuri, perossidi, perossiacidi e loro derivati:
-– – altri:
-– acido itaconico, suoi sali e suoi esteri
-Acidi carbossilici contenenti funzioni ossigenate supplementari e loro anidridi, alogenuri, perossidi e perossiacidi;
-loro derivati alogenati, solfonati, nitrati o nitrosi:
-– acidi carbossilici a funzione alcole ma senza altra funzione
-ossigenata, loro anidridi, alogenuri, perossidi, perossiacidi
-e loro derivati:
-– – acido lattico, suoi sali e suoi esteri
+Voce tariffaria Osservazioni
+svizzera
 
-45.––
+Prot. n. 2
 
-– – acido citrico
-– – sali e esteri dell’acido citrico
-– – acido gluconico, suoi sali e suoi esteri
-– – altri:
-– acidi glicerici, glicolici, saccarici, isosaccarici e
-eptasaccarici, loro sali e loro esteri
-Composti eterociclici con uno o più eteroatomi di solo
-ossigeno:
-– composti la cui struttura contiene un anello furanico
-(idrogenato o no) non condensato:
-– – altri:
-– composti anidrici del mannitolo e del D-glucitolo
-sorbitolo), esclusi il maltolo e l’isomaltolo
-– altri:
-– – altri:
+Latte
+intero in
+polvere
 
-45.––
+15
 
-em
-em
+15
 
-esenzione
+15
 
-esenzione
+15
 
-esenzione
+15
 
-esenzione
-esenzione
-esenzione
-esenzione
+Latte
+Burro
+scremato
+in polvere
 
-esenzione
+Zucchero
 
-esenzione
+Uova
 
-0.632.401.2
+Patate
+fresche
 
-Protocollo n. 2
-
-Voce della tariffa
-doganale svizzera
-
-Designazione delle merci
-
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
-
-9990
-ex 2940.0010/
-0090
-
-– alfa-metilglucoside
-Zuccheri chimicamente puri, esclusi il saccarosio, il lattosio,
-il maltosio, il glucosio e il fruttosio (levulosio); eteri e esteri
-di zuccheri e loro sali, diversi dai prodotti delle voci 2937,
-2938 o 2939:
-– sorbosa, suoi sali e suoi esteri
-Antibiotici:
-– penicilline e loro derivati, con struttura di acido
-penicillanico; sali di tali prodotti:
-– penicillina
-Ghiandole e altri organi per usi opoterapici, disseccati, anche
-polverizzati; estratti, per usi opoterapici, di ghiandole o
-di altri organi o delle loro secrezioni; eparina e suoi sali;
-altre sostanze umane o animali preparate per scopi
-terapeutici o profilattici non nominate né comprese altrove:
-– altri:
-– eparina e suoi sali
-Miscugli di sostanze odorifere e miscugli (comprese le
-soluzioni alcoliche) a base di una o più di tali sostanze, dei tipi
-utilizzati come materie prime per l’industria: altre preparazioni
-a base di sostanze odorifere, dei tipi utilizzati nell’industria
-delle bevande:
-– dei tipi utilizzati nelle industrie alimentari o delle bevande:
-– dei tipi utilizzati nelle industrie delle bevande,
-preparazioni contenenti tutti gli agenti aromatizzanti che
-caratterizzano una bevanda, con un titolo alcolometrico
-volumico non superiore allo 0,5 %
-Caseine, caseinati e altri derivati delle caseine; colle di caseina:
-– altri:
-– colle di caseina
-Destrina e altri amidi e fecole modificati (p. es., amidi e fecole
-pregelatinizzati o esterificati); colle a base di amidi o di fecole,
-di destrina o di altri amidi e fecole modificati:
-– destrina e altri amidi e fecole modificati:
-– amidi e fecole, esterificati o eterificati
-– altri
-– colle
-
-esenzione
-
-ex
-
-2941.
-1000
-
-3001
-.
-
-ex
-
-9000
-
-3302
-.
-
-ex
-
-1000
-
-3501
-.
-ex 9010/
-9090
-3505
-.
-1010/
-1090
-2010/
-2090
-3506
-.
-ex
-
-ex
-3507
-.
-
-1000
-
-9910/
-9990
-
-Colle e altri adesivi preparati, non nominati né compresi
-altrove; prodotti di ogni specie da usare come colle o
-adesivi, condizionati per la vendita al minuto come colle o
-adesivi, di peso netto non eccedente 1 kg:
-– prodotti di ogni specie da usare come colle o adesivi,
-condizionati per la vendita al minuto come colle o adesivi,
-di peso netto non eccedente 1 kg:
-– a base di emulsioni di silicato di sodio
-– altri:
-– – altri:
-– a base di emulsioni di silicato di sodio
-Enzimi; enzimi preparati non nominati né compresi altrove:
-
-esenzione
-
-esenzione
-
-esenzione
-
-em
-
-15.––
-
-esenzione
-4.80
-4.80
-
-esenzione
-esenzione
+10
 
 25
 
+25
+
+40
+
+40
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+40
+
+1704.1030
+
+16
+
+32
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
+
+ex
+1517.9069
+
+1704.1020
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
+
+ex
+1517.9061
+
+16
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
+
+ex
+1517.9010
+
+1704.1010
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 15 %
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+1517.1099
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Latte
+intero in
+polvere
+
+15
+
+15
+
+15
+
+15
+
+Latte
+Burro
+scremato
+in polvere
+
+52
+
+65
+
+74
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+85
+
+85
+
+85
+
+10
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+17
+
+1806.2011
+
+105
+
+60
+
+45
+
+1806.1020
+
+11
+
+90
+
+61
+
+1704.9060
+
+46
+
+1806.1010
+
+61
+
+1704.9050
+
+37
+
+40
+
+72
+
+1704.9043
+
+60
+
+1704.9093
+
+56
+
+1704.9042
+
+80
+
+60
+
+24
+
+1704.9041
+
+10
+
+40
+
+53
+
+45
+
+Zucchero
+
+1704.9092
+
+16
+
+1704.9032
+
+Latte
+Burro
+scremato
+in polvere
+
+80
+
+16
+
+1704.9031
+
+20
+
+Latte
+intero in
+polvere
+
+1704.9091
+
+21
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1704.9020
+
+1704.9010
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+Uova
+
+Patate
+fresche
+
+10
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+25
+
+1806.2015
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 15 %
+
+ex
+1806.2095
+
+18
+
+Avente tenore, in peso, di
+materie grasse uguale o
+inferiore al 15 %
+
+ex
+1806.2094
+
+6
+
+11
+
+1806.2093
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 15 %
+
+20
+
+1806.2092
+
+ex
+1806.2094
+
+28
+
+1806.2091
+
+1806.2019
+
+70
+
+1806.2014
+
+8
+
+45
+
+70
+
+Latte
+Burro
+scremato
+in polvere
+
+1806.2013
+
+Latte
+intero in
+polvere
+
+85
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1806.2012
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+45
+
+55
+
+55
+
+55
+
+50
+
+50
+
+10
+
+55
+
+10
+
+30
+
+15
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+20
+
+8
+
+20
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+50
+
+28
+17
+
+1806.3211
+
+1806.3212
+
+19
+
+55
+
+1806.3129
+
+50
+
+45
+
+1806.3121
+
+45
+
+6
+
+1806.3119
+
+8
+
+40
+
+12
+
+45
+
+45
+
+45
+
+45
+
+Zucchero
+
+1806.3111
+
+2
+
+8
+
+8
+
+Latte
+Burro
+scremato
+in polvere
+
+55
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 2 % e uguale o inferiore al 20 %
+
+ex
+1806.2097
+
+6
+
+6
+
+Latte
+intero in
+polvere
+
+1806.2099
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 20 %
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 2 % e uguale o inferiore al 15 %
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+1806.2097
+
+1806.2096
+
+ex
+1806.2095
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+Uova
+
+Patate
+fresche
+
+15
+
+5
+
+10
+
+30
+
+8
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Avente tenore, in peso, di
+materie grasse superiore
+all’8 % e uguale o
+inferiore al 15 %
+
+ex
+1806.9021
+
+20
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 15 %
+
+ex
+1806.9021
+
+1806.9019
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 2 % e uguale o inferiore all’8 %
+6
+
+6
+
+8
+
+8
+
+45
+
+45
+
+45
+
+45
+
+45
+
+ex
+1806.9011
+
+8
+
+Avente tenore, in peso, di
+materie grasse superiore
+all’8 % e uguale o
+inferiore al 15 %
+
+ex
+1806.9011
+
+6
+
+45
+
+8
+
+55
+
+Zucchero
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 15 %
+
+6
+
+Latte
+Burro
+scremato
+in polvere
+
+ex
+1806.9011
+
+9
+
+Latte
+intero in
+polvere
+
+55
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1806.3290
+
+1806.3213
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Uova
+
+Patate
+fresche
+
+12
+
+17
+
+6
+
+12
+
+17
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+21
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’ 1 % e uguale o
+inferiore all’ 1,5 %
+
+40
+
+4
+
+25
+
+18
+
+10
+
+ex
+1901.1013
+
+40
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 12 %
+
+ex
+1901.1012
+
+20
+
+20
+
+20
+
+40
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 6 %
+
+ex
+1901.1012
+
+15
+
+20
+
+45
+
+Zucchero
+
+30
+18
+
+Latte
+Burro
+scremato
+in polvere
+
+1901.1011
+
+50
+
+Latte
+intero in
+polvere
+
+55
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 2 % e uguale o inferiore all’8 %
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1806.9029
+
+ex
+1806.9021
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+Uova
+
+Patate
+fresche
+
+4
+
+4
+
+4
+
+6
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+50
+55
+70
+52
+
+1901.2019
+
+1901.2081
+
+1901.2082
+
+ex
+1901.2083
+
+22
+
+50
+
+1901.2018
+
+65
+
+50
+
+35
+
+55
+
+1901.2012
+
+30
+
+50
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’1,5 % e uguale o
+inferiore al 3 %
+
+40
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1901.2011
+
+1901.1022
+
+1901.1021
+
+ex
+1901.1013
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+6
+
+10
+
+5
+
+10
+
+Latte
+intero in
+polvere
+
+10
+
+10
+
+10
+
+10
+
+18
+
+1
+
+20
+
+40
+
+Latte
+Burro
+scremato
+in polvere
+
+15
+
+18
+
+20
+
+Zucchero
+
+8
+
+8
+
+8
+
+8
+
+8
+
+Uova
+
+Patate
+fresche
+
+5
+
+5
+
+5
+
+5
+
+5
+
+4
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 6 %
+
+ex
+1901.2093
+
+23
+
+55
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+ex
+1901.2093
+
+55
+
+50
+
+1901.2092
+
+52
+
+50
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 12 %
+
+ex
+1901.2083
+
+1901.2091
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 3% e uguale o
+inferiore al 6%
+
+52
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+1901.2083
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+10
+
+8
+
+Latte
+intero in
+polvere
+
+6
+
+3
+
+22
+
+50
+
+10
+
+4
+
+Latte
+Burro
+scremato
+in polvere
+
+20
+
+20
+
+25
+
+15
+
+15
+
+Zucchero
+
+8
+
+8
+
+Uova
+
+Patate
+fresche
+
+10
+
+10
+
+5
+
+5
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+60
+
+1901.9019
+
+24
+
+5
+
+1901.9035
+
+40
+
+85
+
+5
+
+1901.9034
+
+25
+25
+
+15
+
+1901.9032
+
+25
+
+Latte
+intero in
+polvere
+
+1901.9033
+
+10
+
+1901.9031
+
+140
+
+60
+
+1901.9018
+
+1901.9022
+
+60
+
+1901.9012
+
+166
+
+60
+
+1901.9011
+
+1901.9021
+
+75
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 12 %
+
+55
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1901.2099
+
+ex
+1901.2093
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+5
+
+5
+
+5
+
+5
+
+40
+
+70
+
+100
+
+5
+
+12
+
+Latte
+Burro
+scremato
+in polvere
+
+55
+
+10
+
+30
+
+20
+
+20
+
+Zucchero
+
+2
+
+2
+
+2
+
+2
+
+Uova
+
+Patate
+fresche
+
+5
+
+5
+
+5
+
+5
+
+10
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+15
+
+50
+54
+35
+50
+55
+
+1901.9082
+
+1901.9089
+
+1901.9091
+
+1901.9092
+
+1901.9093
+
+25
+
+45
+
+1901.9081
+
+1901.9047
+
+1901.9046
+
+1901.9045
+
+10
+
+15
+
+5
+
+12
+
+40
+
+40
+
+20
+
+40
+
+60
+
+8
+
+22
+
+60
+
+20
+
+50
+
+10
+
+10
+
+15
+
+1901.9042
+
+25
+
+1901.9044
+
+15
+
+1901.9041
+
+40
+
+40
+
+Latte
+Burro
+scremato
+in polvere
+
+40
+
+50
+
+1901.9037
+
+4
+
+Latte
+intero in
+polvere
+
+1901.9043
+
+50
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1901.9036
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+20
+
+25
+
+5
+
+15
+
+15
+
+15
+
+15
+
+10
+
+10
+
+Zucchero
+
+8
+
+Uova
+
+Patate
+fresche
+
+20
+
+5
+
+10
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+30
+
+145
+
+20
+
+Zucchero
+
+30
+
+130
+
+26
+
+60
+
+Altri
+
+ex
+1902.1900
+
+160
+
+1902.3000
+
+Non contenenti frumento
+tenero, segala, orzo,
+granturco né patate;
+diversi da quelli destinati
+all’alimentazione
+animale
+
+ex
+1902.1900
+
+115
+
+60
+
+Altri
+
+ex
+1902.1100
+
+1902.2000
+
+Non contenenti frumento
+tenero, segala, orzo,
+granturco né patate;
+diversi da quelli destinati
+all’alimentazione
+animale
+
+ex
+1902.1100
+
+20
+
+Latte
+Burro
+scremato
+in polvere
+
+1901.9096
+
+Latte
+intero in
+polvere
+
+20
+
+30
+
+60
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1901.9095
+
+1901.9094
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+20
+
+20
+
+15
+
+15
+
+8
+
+Uova
+
+30
+
+Patate
+fresche
+
+10
+
+10
+
+5
+
+Grasso
+vegetale
+
+0.632.401.2
+
+5
+
+5
+
+27
+
+ex
+1905.2010
+
+125
+
+1905.1020
+
+100
+
+1904.9090
+136
+
+80
+
+1904.9010
+
+1905.1010
+
+120
+
+1904.3000
+
+3
+
+35
+
+15
+
+1904.2000
+
+60
+
+130
+
+110
+
+25
+
+30
+
+160
+
+35
+
+5
+
+Granturco Farina di
+frumento
+tenero
+
+1904.1090
+
+1904.1010
+
+Orzo
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+Altri
+
+ex
+1902.4010
+
+1902.4090
+
+Destinati
+all’alimentazione umana
+
+ex
+1902.4010
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+Latte
+intero in
+polvere
+
+2
+
+3
+
+Latte
+Burro
+scremato
+in polvere
+
+25
+
+10
+
+6
+
+20
+
+13
+
+Zucchero
+
+20
+
+Uova
+
+Patate
+fresche
+
+5
+
+5
+
+10
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 6 %
+
+ex
+1905.3110
+
+28
+
+50
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+ex
+1905.3110
+
+50
+
+50
+
+1905.2030
+
+35
+
+35
+
+Aventi tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 9 %
+
+ex
+1905.2010
+
+1905.2020
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 9 %
+
+35
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+1905.2010
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Latte
+intero in
+polvere
+
+6
+
+3
+
+10
+
+8
+
+Latte
+Burro
+scremato
+in polvere
+
+20
+
+20
+
+25
+
+25
+
+25
+
+25
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+9
+
+12
+
+15
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 15 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 15 %
+
+Aventi tenore, in peso, di
+materie grasse superiore
+all’1 % e uguale o
+inferiore al 3 %
+
+Aventi tenore, in peso, di
+materie grasse superiore
+al 3 % e uguale o
+inferiore al 6 %
+
+Aventi tenore, in peso, di
+materie grasse superiore
+al 6 % e uguale o
+inferiore al 15 %
+
+Aventi tenore, in peso, di
+materie grasse superiore
+al 15 %
+
+ex
+1905.3110
+
+ex
+1905.3190
+
+ex
+1905.3190
+
+ex
+1905.3190
+
+ex
+1905.3190
+
+29
+
+Orzo
+
+50
+
+50
+
+50
+
+50
+
+50
+
+50
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+1905.3110
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+Latte
+intero in
+polvere
+
+20
+
+15
+
+Latte
+Burro
+scremato
+in polvere
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+20
+
+13
+
+5
+
+2,5
+
+3
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+50
+50
+50
+
+1905.9072
+
+1905.9078
+
+1905.9079
+
+30
+
+50
+
+1905.9071
+
+95
+
+95
+
+1905.9029
+
+16
+
+105
+
+1905.9025
+
+1905.9039
+
+105
+
+1905.9021
+
+105
+
+40
+
+1905.4029
+
+1905.9032
+
+80
+
+1905.4021
+
+110
+
+90
+
+1905.4010
+
+1905.9031
+
+40
+
+1905.3220
+
+16
+
+95
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1905.3210
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Latte
+intero in
+polvere
+
+10
+
+10
+
+10
+
+10
+
+Latte
+Burro
+scremato
+in polvere
+
+25
+
+5
+
+20
+
+Zucchero
+
+8
+
+8
+
+8
+
+8
+
+Uova
+
+Patate
+fresche
+
+5
+
+5
+
+5
+
+5
+
+15
+
+5
+
+5
+
+25
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+35
+105
+
+Pangrattato
+
+Diversi dal pangrattato
+
+Pangrattato
+
+Diversi dal pangrattato
+
+Sotto forma di farina,
+semolino o fiocchi
+
+Sotto forma di farina,
+semolino o fiocchi
+
+Sotto forma di farina,
+semolino o fiocchi
+
+Sotto forma di farina,
+semolino o fiocchi
+
+1905.9093
+
+ex
+1905.9094
+
+ex
+1905.9094
+
+ex
+1905.9095
+
+ex
+1905.9095
+
+ex
+2004.1011
+
+ex
+2004.1019
+
+ex
+2004.1091
+
+ex
+2004.1099
+
+31
+
+85
+
+1905.9092
+
+50
+
+105
+
+35
+
+5
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+1905.9091
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+Latte
+intero in
+polvere
+
+5
+
+5
+
+5
+
+5
+
+8
+
+Latte
+Burro
+scremato
+in polvere
+
+25
+
+25
+
+25
+
+Zucchero
+
+8
+
+8
+
+Uova
+
+570
+
+570
+
+570
+
+570
+
+370
+
+Patate
+fresche
+
+15
+
+10
+
+35
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+2
+
+Grasso
+vegetale
+
+32
+
+10
+
+35
+
+10
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte uguale o
+superiore all’1,5 %, di
+proteine del latte uguale o
+superiore al 2,5 %, di
+zucchero o di amido
+uguale o superiore al 5 %
+
+410
+
+570
+
+Patate
+fresche
+
+ex
+2101.1290
+
+45
+
+8
+
+Uova
+
+15
+
+20
+
+Zucchero
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte uguale o
+superiore all’1,5 %, di
+proteine del latte uguale o
+superiore al 2,5 %, di
+zucchero o di amido
+uguale o superiore al 5 %
+
+5
+
+Latte
+Burro
+scremato
+in polvere
+
+ex
+2101.1210
+
+2
+
+Latte
+intero in
+polvere
+
+25
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+0.632.401.2
+
+2008.1110
+
+2005.2012
+
+2005.2011
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte uguale o
+superiore all’1,5 %, di
+proteine del latte uguale o
+superiore al 2,5 %, di
+zucchero o di amido
+uguale o superiore al 5 %
+
+ex
+2101.2090
+
+33
+
+ex
+2105.0000
+
+Non contenente materie
+grasse provenienti dal
+latte oppure avente
+tenore, in peso, di materie
+grasse provenienti da
+latte uguale o inferiore al
+3 %, non contenente altre
+materie grasse oppure
+avente tenore, in peso, di
+altre materie grasse
+uguale o inferiore al 3 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte uguale o
+superiore all’1,5 %, di
+proteine del latte uguale o
+superiore al 2,5 %, di
+zucchero o di amido
+uguale o superiore al 5 %
+
+2104.2000
+
+Orzo
+
+5
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+2101.2010
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+10
+
+20
+
+Latte
+intero in
+polvere
+
+10
+
+Latte
+Burro
+scremato
+in polvere
+
+20
+
+35
+
+55
+
+Zucchero
+
+Uova
+
+40
+
+Patate
+fresche
+
+3
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Non contenente materie
+grasse provenienti da
+latte oppure avente
+tenore, in peso, di materie
+grasse provenienti da
+latte uguale o inferiore al
+3 %, avente tenore, in
+peso, di altre materie
+grasse superiore al 3 % e
+uguale o inferiore al 10 %
+
+Non contenente materie
+grasse provenienti dal
+latte oppure avente
+tenore, in peso, di materie
+grasse provenienti dal
+latte uguale o inferiore al
+3 %, avente tenore, in
+peso, di altre materie
+grasse superiore al 10 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 7 %
+
+ex
+2105.0000
+
+ex
+2105.0000
+
+34
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+2105.0000
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Latte
+intero in
+polvere
+
+10
+
+10
+
+10
+
+7
+
+Latte
+Burro
+scremato
+in polvere
+
+20
+
+20
+
+20
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+13
+
+7
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 7 % e uguale o
+inferiore al 10 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 10 % e uguale o
+inferiore al 13 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 13 %
+
+ex
+2105.0000
+
+ex
+2105.0000
+
+35
+
+2106.9081
+
+2106.9070
+
+5
+100
+
+10
+
+45
+
+10
+
+20
+
+20
+
+20
+
+2106.9023
+1
+
+19
+
+14
+
+11
+
+Zucchero
+
+55
+
+10
+
+10
+
+10
+
+10
+
+Latte
+Burro
+scremato
+in polvere
+
+2106.9022
+
+12
+
+Latte
+intero in
+polvere
+
+75
+
+10
+
+15
+
+Granturco Farina di
+frumento
+tenero
+
+2106.9021
+
+2106.1011
+
+Orzo
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+2105.0000
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+5
+
+Uova
+
+Patate
+fresche
+
+5
+
+5
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 20 % e uguale o
+inferiore al 35 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 35 % e uguale o
+inferiore al 50 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 20 % e uguale o
+inferiore al 35 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 35 % e uguale o
+inferiore al 50 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 3 % e uguale o
+inferiore al 6 %
+
+ex
+2106.9085
+
+ex
+2106.9086
+
+ex
+2106.9086
+
+ex
+2106.9087
+
+36
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+2106.9085
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+10
+
+Latte
+intero in
+polvere
+
+6
+
+50
+
+35
+
+50
+
+35
+
+Latte
+Burro
+scremato
+in polvere
+
+5
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+30
+
+40
+
+40
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 6 % e uguale o
+inferiore al 12 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+al 12 % e uguale o
+inferiore al 20 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’1 % e uguale o
+inferiore al 1,5 %
+
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
+all’1,5 % e uguale o
+inferiore al 3 %
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 40 % e uguale o
+inferiore al 60 %
+
+ex
+2106.9087
+
+ex
+2106.9088
+
+ex
+2106.9088
+
+ex
+2106.9091
+
+37
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+2106.9087
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+10
+
+10
+
+10
+
+10
+
+Latte
+intero in
+polvere
+
+20
+
+10
+
+5
+
+20
+
+12
+
+Latte
+Burro
+scremato
+in polvere
+
+30
+
+30
+
+5
+
+5
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+50
+
+30
+
+30
+
+30
+
+30
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 5 % e uguale o inferiore al 10 %
+
+ex
+2106.9093
+
+38
+
+2106.9096
+
+40
+
+5
+
+10
+
+10
+
+35
+
+35
+
+25
+
+35
+
+Avente tenore, in peso, di
+materie grasse superiore
+all’1 % e uguale o
+inferiore al 5 %
+
+ex
+2106.9093
+
+15
+
+25
+
+Zucchero
+
+2106.9095
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 25 % e uguale o
+inferiore al 40 %
+
+ex
+2106.9092
+
+15
+
+20
+
+Latte
+Burro
+scremato
+in polvere
+
+60
+
+Avente tenore, in peso, di
+materie grasse superiore
+al 10 % e uguale o
+inferiore al 25 %
+
+ex
+2106.9092
+
+Latte
+intero in
+polvere
+
+2106.9094
+
+Avente tenore, in peso, di
+materie grasse
+superiore al 60 %
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+ex
+2106.9091
+
+Voce tariffaria Osservazioni
+svizzera
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+20
+
+6
+
+6
+
+Uova
+
+Patate
+fresche
+
+10
+
+5
+
+32
+
+18
+
+70
+
+Grasso
+vegetale
+
+0.632.401.2
+
+Diversi dalle colle
+caseiniche
+
+Diversi dalle colle
+caseiniche
+
+Diversi dalle colle
+caseiniche
+
+ex
+3501.1090
+
+ex
+3501.9010
+
+ex
+3501.9090
+
+39
+
+Diversi dalle colle
+caseiniche
+
+ex
+3501.1010
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
+
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
+Latte
+intero in
+polvere
+
+301
+
+301
+
+301
+
+301
+
+Latte
+Burro
+scremato
+in polvere
+
+Zucchero
+
+Uova
+
+Patate
+fresche
+
+Grasso
+vegetale
+
+0.632.401.2
+
 0.632.401.2
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Voce della tariffa
-doganale svizzera
+Appendice del protocollo n. 2
 
-Designazione delle merci
+Disposizioni in tema di cooperazione amministrativa
+1. Le parti contraenti convengono dell’importanza della cooperazione amministrativa
+ai fini dell’attuazione e del controllo del trattamento preferenziale concesso ai sensi
+del presente protocollo e sottolineano il loro impegno a combattere le irregolarità e le
+frodi in ambito doganale.
+2. Qualora, in base ad informazioni oggettive, una delle parti contraenti abbia
+constatato l’assenza di cooperazione amministrativa in una determinata circostanza
+oppure irregolarità o frodi ai sensi del presente protocollo, essa può sospendere
+temporaneamente il trattamento preferenziale in questione per il prodotto o i prodotti
+di cui al presente allegato.
+3. Ai sensi della presente appendice si considera assenza di cooperazione amministrativa, tra l’altro:
+a)
 
-ex
+il reiterato mancato rispetto degli obblighi relativi alla verifica dell’origine dei
+prodotti in questione;
 
-– altri:
-– enzimi preparati, contenenti alimenti
-Agenti di apprettatura o di finitura, acceleratori di tintura o
-di fissaggio di materie coloranti e altri prodotti e preparazioni (p. es., bozzime preparate e preparazioni per la mordenzatura), dei tipi utilizzati nelle industrie tessili, della carta,
-del cuoio o in industrie simili, non nominati né compresi
-altrove:
-– a base di sostanze amilacee:
-– bozzime preparate e preparazioni per la mordenzatura
+b)
 
-9010/
-9090
+il ripetuto rifiuto o ritardo nell’esecuzione e/o nella comunicazione dei risultati della verifica della prova d’origine;
 
-3809
-.
+c)
 
-ex
+il ripetuto rifiuto o indebito ritardo nell’ottenere l’autorizzazione a svolgere
+missioni di cooperazione amministrativa al fine di verificare l’autenticità di
+documenti o l’accuratezza delle informazioni pertinenti ai fini della concessione del trattamento preferenziale in questione.
 
-1010/
-1090
+Ai sensi della presente appendice la constatazione di irregolarità o di frodi può essere
+effettuata, tra l’altro, ove si verifichi una crescita rapida e difficilmente spiegabile
+delle importazioni di beni, oltre il livello abituale di produzione ed esportazione
+dell’altra parte contraente, connessa ad informazioni oggettive riguardanti irregolarità
+o frodi.
+4. L’applicazione della sospensione temporanea è soggetta alle seguenti condizioni:
 
-3823
-.
-1300
-3824
-.
+40
 
-ex
+a)
 
-ex
+la parte contraente che, sulla base di informazioni oggettive, ha constatato
+l’assenza di cooperazione amministrativa e/o irregolarità o frodi in ambito
+doganale ne informa immediatamente il comitato misto fornendo le suddette
+informazioni oggettive e avvia immediatamente consultazioni in seno a tale
+comitato al fine di raggiungere una soluzione accettabile per entrambe le parti
+contraenti in base a tutte le informazioni oggettive pertinenti.
 
-1010/
-1090
-6000
-9091/
-9099
+b)
 
-3911
-.
+Qualora le parti contraenti abbiano avviato le suddette consultazioni in seno al
+comitato misto, senza però raggiungere una soluzione accettabile entro 3 mesi
+dalla notifica del problema, la parte contraente interessata ha la facoltà di
+sospendere temporaneamente il trattamento preferenziale del prodotto o dei
+prodotti in questione. La decisione di sospensione temporanea va tempestivamente notificata al comitato misto.
 
-ex
+Protocollo n. 2
 
-1010
+c)
 
-ex
+0.632.401.2
 
-1090
+Le sospensioni temporanee ai sensi della presente appendice sono limitate a
+quanto necessario a tutelare gli interessi finanziari della parte contraente in
+questione. La loro durata non può eccedere sei mesi, rinnovabili. Le sospensioni temporanee vanno notificate al comitato misto immediatamente dopo
+l’adozione e sono oggetto di consultazioni periodiche in seno a tale comitato,
+affinché possano essere revocate non appena cessano di esistere le condizioni
+che ne hanno motivato l’applicazione.
 
-ex
+5. Contemporaneamente alla notifica al comitato misto ai sensi del paragrafo 4,
+lettera a) della presente appendice, la parte contraente in questione è tenuta a
+pubblicare un avviso agli importatori sulla propria Gazzetta ufficiale.
+L’avviso agli importatori deve informarli che, per il prodotto in questione,
+sono state constatate sulla base di informazioni oggettive l’assenza di
+cooperazione e/o frodi o irregolarità.
 
-9010/
-9090
+41
 
-3913
-.
-ex
+0.632.401.2
 
-26
+42
 
-9090
-
-Acidi grassi monocarbossilici industriali; oli acidi di
-raffinazione; alcoli grassi industriali:
-– acidi grassi monocarbossilici industriali; oli acidi di
-raffinazione:
-– – acidi grassi del tallolio
-Leganti preparati per forme o per anime da fonderia;
-prodotti chimici e preparazioni delle industrie chimiche o delle
-industrie connesse (comprese quelle costituite da miscele di
-prodotti naturali), non nominati né compresi altrove;
-prodotti residuali delle industrie chimiche o delle industrie
-connesse, non nominati né compresi altrove:
-– leganti preparati per forme o per anime da fonderia:
-– a base di resine sintetiche
-– sorbitolo diverso da quello della voce 2905.44
-– altri:
-– – altri:
-– prodotti di cracking del sorbitolo
-Resine di petrolio, resine di cumarone-indene, politerpeni,
-polisolfuri, polisolfoni e altri prodotti nominati nella nota 3
-di questo capitolo, non nominati né compresi altrove, in
-forme primarie:
-– resine di petrolio, resine cumaroniche, resine indeniche,
-resine di cumarone-indene e politerpeni:
-– – dispersi o disciolti in veicoli non acquosi:
-– adesivi a base di emulsioni di questa sottovoce
-– – altri:
-– adesivi a base di emulsioni di questa sottovoce
-– altri:
-– adesivi a base di emulsioni di questa sottovoce
-Polimeri naturali (p. es., acido alginico) e polimeri naturali
-modificati (p. es., proteine indurite, derivati chimici della
-gomma naturale), non nominati né compresi altrove, in forme
-primarie:
-– diversi dalle proteine indurite e dai derivati chimici
-del caucciù naturale
-
-Aliquota di
-dazio
-Fr./100 kg
-peso lordo
-
-em
-
-esenzione
-
-esenzione
-
-esenzione
-em
-esenzione
-
-esenzione
-esenzione
-esenzione
-
-esenzione
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
