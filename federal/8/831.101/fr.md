@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS)"
 short: "RAVS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20040101-fr-pdf-a.pdf"
+version: "2004-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20040301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.101
 
 (RAVS)1
-du 31 octobre 1947 (Etat le 4 novembre 2003)
+du 31 octobre 1947 (Etat le 10 février 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -2621,9 +2621,7 @@ Lorsque plusieurs personnes remplissent simultanément les conditions mises à l
 égales entre toutes les personnes qui pourraient y prétendre.
 Art. 52k186
 
-d.
-
-Prise en compte des bonifications pour tâches d’assistance
+d. Prise en compte des bonifications pour tâches d’assistance
 
 Pour la détermination du montant des bonifications pour tâches d’assistance,
 l’art. 52f est applicable par analogie.
@@ -3049,12 +3047,12 @@ Art. 66bis 216
 
 Allocation pour impotent217
 
-1 L’art. 36 du règlement du 17 janvier 1961 sur l’assurance-invalidité (RAI)218 est
+1 L’art. 37, al. 1 et 2, let. a et b, du règlement du 17 janvier 1961 sur l'assurance-
 
-applicable par analogie à l’évaluation de l’impotence.
-2 Les art. 87 à 88bis RAI219 sont applicables par analogie à la révision de l’allocation
-
+invalidité (RAI)218 est applicable par analogie à l’évaluation de l’impotence.219
+2 Les art. 87 à 88bis RAI sont applicables par analogie à la révision de l’allocation
 pour impotent.220
+
 Art. 66ter 221
 
 Moyens auxiliaires
@@ -3096,8 +3094,8 @@ Nouvelle teneur selon le ch. II 2 de l’O du 29 nov. 1976, en vigueur depuis le
 Nouvelle teneur selon le ch. I de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979
 (RO 1978 420).
 RS 831.201
-Abréviation introduite par le ch. I de l’O du 5 avril 1978, en vigueur depuis le
-1er janv. 1979 (RO 1978 420).
+Nouvelle teneur selon le ch. I de l'O du 28 janv. 2004, en vigueur depuis le 1er mars 2004
+(RO 2004 741).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3710).
 Introduit par le ch. I de l’O du 5 avril 1978, en vigueur depuis le 1er janv. 1979
@@ -3444,11 +3442,8 @@ Les art. 77 et 79bis sont applicables par analogie aux allocations pour impotent
 VII. ...
 Art. 79quater 268
 
-Chapitre IV
+Chapitre IV L’organisation
 A. ...
-
-L’organisation
-
 Art. 80269
 Art. 81 et 82270
 
