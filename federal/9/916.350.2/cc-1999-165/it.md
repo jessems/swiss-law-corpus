@@ -5,35 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordinanza del 7 dicembre 1998 concernente i supplementi e gli aiuti nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20021101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-concernente il prezzo d’obiettivo,
-i supplementi e gli aiuti nel settore lattiero
-
 916.350.2
-
-(Ordinanza sul sostegno del prezzo del latte, OSL)
-del 7 dicembre 1998 (Stato 22 ottobre 2002)
+Ordinanza
+concernente i supplementi e gli aiuti nel settore lattiero
+(Ordinanza sul sostegno del prezzo del latte, OSL)1
+del 7 dicembre 1998 (Stato 30 dicembre 2003)
 
 Il Consiglio federale svizzero,
-visti gli articoli 28 capoverso 2, 29 capoverso 1, 38 capoverso 2, 39 capoverso 2, 40
-capoverso 2, 41 capoverso 3, 43 capoverso 1 e 177 capoverso 1 della legge del
-29 aprile 19981 sull’agricoltura,2
+visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 40 capoverso 2, 41
+capoverso 3, 43 capoverso 1 e 177 della legge del 29 aprile 19982 sull’agricoltura
+(LAgr),3
 ordina:
 
-Sezione 1: Prezzo d’obiettivo
+Sezione 1: ...4
 Art. 1
-1 Per la determinazione del prezzo d’obiettivo sono determinanti segnatamente la
-
-valutazione della situazione del mercato e i mezzi finanziari messi a disposizione
-dalla Confederazione. Il supplemento per il foraggiamento senza insilati non è considerato.
-2 Il prezzo d’obiettivo ammonta a 73 centesimi per chilogrammo di latte contenente
-
-complessivamente 73 g di sostanza grassa e di proteine.3
 
 Sezione 2: Supplementi
 Art. 2
@@ -42,19 +32,31 @@ Supplemento per il latte trasformato in formaggio
 
 1 Per ogni chilogrammo di latte trasformato in formaggio la Confederazione versa ai
 
-produttori un supplemento di 20 centesimi.4
+produttori un supplemento di 20 centesimi.5
+2 Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è
+
+corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il rispettivo
+coefficiente secondo l’allegato 2.6
+3 Il latte trasformato in mascarpone e in formaggio bianco delle alpi quali materie
+prime per il formaggio alle erbe è considerato latte trasformato in formaggio.
 
 RU 1999 1226
 1
-RS 910.1
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
 2
-Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mag. 2001
-(RU 2001 842).
+RS 910.1
 3
-Nuovo testo giusta il n. I dell’O del 28 ago. 2002, in vigore dal 1° nov. 2002
-(RU 2002 3327).
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
 4
+Abrogata dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004
+(RU 2003 5491).
+5
 Nuovo testo giusta il n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 3050).
+6
+Nuovo testo giusta il n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002
 (RU 2002 3050).
 
 1
@@ -63,18 +65,11 @@ Nuovo testo giusta il n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 200
 
 Commercio
 
-2 Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è
-corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il rispettivo
-coefficiente secondo l’allegato 2.5
-3 Il latte trasformato in mascarpone e in formaggio bianco delle alpi quali materie
-prime per il formaggio alle erbe è considerato latte trasformato in formaggio.
 4 Il latte trasformato in quark, in gelatina di formaggio fresco e in preparazioni di
 formaggio non è considerato latte trasformato in formaggio.
-5 Il formaggio per il quale è chiesto il supplemento dev’essere munito di una marca
+5 ...7
 
-di caseina o di un contrassegno equivalente. Il contrassegno deve contenere il numero dell’azienda o il numero di omologazione del fabbricante di formaggio. La data di
-fabbricazione del formaggio dev’essere identificabile.
-Art. 2a6
+Art. 2a8
 
 Supplemento per il latte di pecora e di capra trasformato
 in formaggio
@@ -86,9 +81,10 @@ Supplemento per il foraggiamento senza insilati
 
 1 Per il latte proveniente da bovini nutriti senza insilati la Confederazione versa ai
 
-produttori un ulteriore supplemento di 4 centesimi per ogni chilogrammo di latte trasformato in formaggio qualora il latte sia trasformato in formaggio dei seguenti gradi
-di consistenza, secondo l’articolo 55 capoverso 2 dell’ordinanza del 1° marzo 19957
-sulle derrate alimentari:
+produttori un ulteriore supplemento di 4 centesimi per ogni chilogrammo di latte
+trasformato in formaggio qualora il latte sia trasformato in formaggio dei seguenti
+gradi di consistenza, secondo l’articolo 55 capoverso 2 dell’ordinanza del 1° marzo
+19959 sulle derrate alimentari:
 a.
 
 a pasta extra dura;
@@ -99,37 +95,18 @@ a pasta dura;
 
 c.
 
-a pasta semidura.8
+a pasta semidura.10
 
 1bis Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte
 
 è corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il rispettivo
-coefficiente secondo l’allegato 2.9
-2 Il supplemento è versato unicamente per il latte trasformato senza additivi conformemente alla legislazione sulle derrate alimentari ad eccezione di colture, presame e
+coefficiente secondo l’allegato 2.11
+2 Il supplemento è versato unicamente per il latte trasformato senza additivi confor-
+
+memente alla legislazione sulle derrate alimentari ad eccezione di colture, presame e
 sale e senza metodi di trattamento come la pastorizzazione, la bactofugazione o altre
 procedure aventi l’effetto equivalente.
-
-5
-6
-7
-8
-9
-
-2
-
-Nuovo testo giusta il n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002
-(RU 2002 3050).
-Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 842).
-RS 817.02
-Nuovo testo giusta il n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002
-(RU 2002 3050).
-Introdotto dal n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002 (RU 2002 3050).
-
-Sostegno del prezzo del latte
-
 Art. 4
-
-916.350.2
 
 Domande
 
@@ -144,72 +121,56 @@ Art. 5
 Conteggio e perenzione del diritto ai supplementi
 
 1 Il periodo di conteggio dei supplementi va dal 1° novembre al 31 ottobre.
-2 Il diritto ai supplementi si estingue qualora non sia presentata una domanda al più
-
-tardi entro il 15 dicembre.
-
-Sezione 3: Aiuti all’interno del Paese
-Art. 6
-
-Aiuto per il burro disidratato e il grasso del latte nel gelato
-commestibile
-
-1 La Confederazione versa un aiuto per:
-
-a.
-
-la fabbricazione di burro disidratato;
-
-b.
-
-l’utilizzazione di grasso del latte per la fabbricazione di gelato commestibile.
-
-2 L’aiuto è versato unicamente per la materia prima trasformata nella propria azien-
-
-da.
-3 Il diritto ad aiuti sorge al momento della vendita di burro disidratato o dell’utilizzazione di grasso del latte per la fabbricazione di gelato commestibile.10
-4 Per burro disidratato s’intende il burro fuso, le frazioni semplici di grasso del latte
-
-e la crema per arrostire.
-5 Gli
-
-aiuti non sono concessi per il burro disidratato trasformato nei prodotti
-seguenti:
-a.
-
-latticini fabbricati con componenti del latte (ricombinazioni);
-
-b.
-
-burro a tenore ridotto di calorie;
-
-c.
-
-margarina, grassi commestibili e grassi da cucina con un tenore di grasso del
-latte superiore al 20 per cento e destinati ai consumatori;
-
-d.11 burro utilizzato nelle panetterie e nell’industria, con un tenore di grasso
-superiore al 50 per cento di burro disidratato;
-e.12 altri prodotti da spalmare sul pane.
-
+7
+8
+9
 10
 11
-12
 
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000 (RU 2000 406).
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000 (RU 2000 406).
-Introdotta dal n. I dell’O del 12 gen. 2000 (RU 2000 406).
+2
 
-3
+Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004
+(RU 2003 5491).
+Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 842).
+RS 817.02
+Nuovo testo giusta il n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002
+(RU 2002 3050).
+Introdotto dal n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002 (RU 2002 3050).
+
+Sostegno del prezzo del latte
 
 916.350.2
 
-Commercio
+2 Il diritto ai supplementi si estingue qualora non sia presentata una domanda al più
+tardi entro il 15 dicembre.
 
-6 Non si concedono aiuti per il burro importato all’aliquota di dazio del contingente
+Sezione 3: Aiuti all’interno del Paese
+Art. 612
 
-doganale a favore di un permesso generale d’importazione (PGI) per burro destinato
-all’industria alimentare.13
+Aiuto per il burro
+
+1 La Confederazione versa, per la fabbricazione di burro in confezioni di un chilo-
+
+grammo o più, un aiuto per ogni chilogrammo di grasso di latte, se il burro è utilizzato nell’industria e nell’artigianato.
+2 La Confederazione versa, per la fabbricazione di burro disidratato o frazioni di
+
+burro, un aiuto per ogni chilogrammo di grasso di latte. Da tale aiuto va dedotto
+l’aiuto già concesso conformemente al capoverso 1.
+3 Il diritto all’aiuto sorge al momento della vendita del burro.
+
+Art. 6a13
+
+Aiuto per il grasso di latte nella fabbricazione di gelato
+
+1 La Confederazione versa, per l’utilizzazione del grasso di latte nella fabbricazione
+
+di gelato, un aiuto per ogni chilogrammo di grasso di latte.
+2 Il diritto all’aiuto sorge al momento della trasformazione del grasso di latte nella
+
+fabbricazione di gelato.
+3 Non è versato alcun aiuto, se il burro è utilizzato per uno scopo per il quale è già
+
+stato versato un aiuto conformemente all’articolo 6.
 Art. 7
 
 Aiuto per il latte scremato trasformato
@@ -231,6 +192,9 @@ di succedanei del latte da foraggio.
 
 2 Ha diritto all’aiuto colui che:
 
+12
+13
+
 a.
 
 fabbrica, vende o valorizza ulteriormente nella propria azienda concentrati di
@@ -242,20 +206,35 @@ fabbrica, vende o valorizza nella propria azienda o nella propria impresa
 succedanei del latte da foraggio con una quota delle componenti essiccate
 del latte scremato di almeno il 30 per cento.
 
-3 Per concentrati di proteine s’intendono i prodotti fabbricati esclusivamente
-mediante latte scremato e contenenti almeno il 50 per cento di proteine. Il Dipartimento federale dell’economia (DFE) designa i prodotti dei concentrati di proteine
-per i quali è versato l’aiuto.
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
+
+3
+
+916.350.2
+
+Commercio
+
+3 Per concentrati di proteine s’intendono i prodotti fabbricati esclusivamente medi-
+
+ante latte scremato e contenenti almeno il 50 per cento di proteine. Il Dipartimento
+federale dell’economia (DFE) designa i prodotti dei concentrati di proteine per i
+quali è versato l’aiuto.
 4 Il latte scremato in polvere utilizzato per la fabbricazione di succedanei del latte da
+
 foraggio deve rispondere ai requisiti di qualità descritti nell’allegato.
 5 Per succedanei del latte da foraggio s’intendono gli alimenti per animali contenenti
+
 almeno il 12 per cento di componenti del latte essiccato e il 10 per cento di sostanza
 grassa, atti a completare o a sostituire il latte intero.
-
 Art. 8
 
 Aiuto per il latte scremato somministrato agli animali
 
-La Confederazione versa un aiuto per il latte scremato indigeno prodotto nella propria azienda o acquistato, utilizzato allo stato fresco come foraggio.
+La Confederazione versa un aiuto per il latte scremato indigeno prodotto nella
+propria azienda o acquistato, utilizzato allo stato fresco come foraggio.
 Art. 8a14
 
 Aiuto per il latte intero in polvere e per il latte condensato
@@ -265,23 +244,12 @@ Aiuto per il latte intero in polvere e per il latte condensato
 nella propria azienda, se si rinuncia all’importazione all’aliquota di dazio dei contingenti. L’aiuto è versato anche quando il latte intero in polvere è prodotto nella
 propria azienda con latte indigeno.
 2 L’aiuto è stabilito per ogni chilogrammo netto di latte intero in polvere con un
+
 contenuto in grasso di latte del 26 per cento.
+3 Il
 
-13
-14
-
-4
-
-Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 406).
-Introdotto dal n. I dell’O 7 nov. 2001, in vigore dal 1° mag. 2002 (RU 2002 213).
-
-Sostegno del prezzo del latte
-
-916.350.2
-
-3 Il latte condensato prodotto con latte indigeno è equiparato al latte intero in pol-
-
-vere.
+latte condensato prodotto con latte indigeno è equiparato al latte intero in
+polvere.
 Art. 9
 
 Importo
@@ -295,9 +263,9 @@ Domande
 1 Le domande di versamento degli aiuti devono essere presentate mensilmente al
 
 servizio d’amministrazione.
-2 Le domande di versamento di aiuti alle aziende d’estivazione devono essere pre-
+2 Le domande di versamento di aiuti alle aziende d’estivazione devono essere
+presentate al servizio d’amministrazione almeno una volta all’anno.
 
-sentate al servizio d’amministrazione almeno una volta all’anno.
 Art. 11
 
 Conteggio e perenzione del diritto all’aiuto
@@ -306,6 +274,16 @@ Conteggio e perenzione del diritto all’aiuto
 2 Il diritto agli aiuti si estingue qualora non sia presentata una domanda al più tardi
 
 entro il 15 dicembre.
+
+14
+
+4
+
+Introdotto dal n. I dell’O 7 nov. 2001, in vigore dal 1° mag. 2002 (RU 2002 213).
+
+Sostegno del prezzo del latte
+
+916.350.2
 
 Sezione 4: Aiuti all’esportazione
 Art. 12
@@ -325,16 +303,13 @@ altri latticini delle voci di tariffa ex 0401.30, 0402.10, ex 0402.21, ex
 0402.29, 0403.10 e ex 0403.90.
 
 2 L’aiuto è versato unicamente per prodotti fabbricati in Svizzera le cui componenti
-del latte sono interamente di produzione indigena, inclusa la zona franca di Ginevra.
 
+del latte sono interamente di produzione indigena, inclusa la zona franca di Ginevra.
 Art. 13
 
 Diritto agli aiuti
 
 Il diritto al versamento degli aiuti all’esportazione per il formaggio e per altri latticini è dato alle persone, alle ditte e alle organizzazioni che:
-
-15
-
 a.
 
 sono domiciliate sul territorio doganale svizzero; e
@@ -343,15 +318,7 @@ b.
 
 effettuano esportazioni a titolo professionale.
 
-RS 632.10 allegato
-
-5
-
-916.350.2
-
 Art. 14
-
-Commercio
 
 Importo
 
@@ -360,23 +327,47 @@ Art. 15
 
 Domande
 
-1 Le domande di versamento di aiuti all’esportazione devono essere presentate men-
+1 Le
 
-silmente al servizio d’amministrazione.
-2 Prima della presentazione di una domanda di aiuti all’esportazione per altri latticini non considerati formaggio dev’essere presentata presso l’Ufficio federale dell’agricoltura (Ufficio federale) la ricetta del prodotto unitamente all’indicazione
+domande di versamento di aiuti all’esportazione devono essere presentate
+mensilmente al servizio d’amministrazione.
+
+2 Prima della presentazione di una domanda di aiuti all’esportazione per altri latticini
+
+non considerati formaggio dev’essere presentata presso l’Ufficio federale
+dell’agricoltura (Ufficio federale) la ricetta del prodotto unitamente all’indicazione
 dell’equivalente composizione e della voce di tariffa.
-3 L’Ufficio federale calcola l’aiuto all’esportazione per ogni chilogrammo di prodotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1 lettera b e13.
+3 L’Ufficio
+
+federale calcola l’aiuto all’esportazione per ogni chilogrammo di
+prodotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1
+lettera b e 3.
+
 4 Alla domanda devono essere allegate la decisione dell’Ufficio federale secondo il
+
 capoverso 3 e la dichiarazione d’esportazione delle autorità doganali svizzere.
 5 ...16
 
+15
+16
+
+RS 632.10 allegato
+Abrogato dal n. I dell’O del 28 ago 2002 (RU 2002 3050).
+
+5
+
+916.350.2
 Art. 16
+
+Commercio
 
 Conteggio e perenzione del diritto agli aiuti
 
-1 Il periodo di conteggio degli aiuti all’esportazione va dal 1° novembre al 31 otto-
+1 Il
 
-bre.
+periodo di conteggio degli aiuti all’esportazione va dal 1° novembre al
+31 ottobre.
+
 2 Il diritto agli aiuti si estingue qualora non sia presentata una domanda al più tardi
 
 entro il 15 dicembre.
@@ -393,11 +384,6 @@ organizzazioni e imprese dell’industria lattiera (servizio d’amministrazione
 2 Al servizio d’amministrazione possono essere delegati segnatamente i seguenti
 
 compiti:
-
-16
-
-6
-
 a.
 
 trattamento delle domande di supplementi e di aiuti;
@@ -414,12 +400,6 @@ allestimento, per ogni periodo di domanda e all’attenzione di ciascun richiede
 d.
 
 elaborazione di dati di mercato per la pubblicazione;
-
-Abrogato dal n. I dell’O del 28 ago 2002 (RU 2002 3050).
-
-Sostegno del prezzo del latte
-
-916.350.2
 
 e.
 
@@ -440,8 +420,8 @@ Mandato di prestazioni
 procedura, le condizioni e la retribuzione delle prestazioni richieste sono disciplinate
 in un contratto.
 2 Il mandato di prestazioni è assegnato ai sensi della legge federale del 16 dicembre
-199417 sugli acquisti pubblici.
 
+199417 sugli acquisti pubblici.
 Art. 19
 
 Decisione sulle domande e pagamento
@@ -449,7 +429,17 @@ Decisione sulle domande e pagamento
 1 L’Ufficio federale decide sulle domande.
 2 Esso paga i supplementi e gli aiuti.
 
+17
+
+6
+
+RS 172.056.1
+
+Sostegno del prezzo del latte
+
 Art. 20
+
+916.350.2
 
 Obbligo di pagamento e di tenere la contabilità da parte
 del valorizzatore
@@ -482,23 +472,74 @@ b.
 
 in quale modo egli ha valorizzato il latte.
 
-2 Il valorizzatore deve svolgere quotidianamente un controllo di fabbricazione e pre-
+2 Il valorizzatore deve svolgere quotidianamente un controllo di valorizzazione e
 
-sentare lo stesso su richiesta agli organi di controllo dell’Ufficio federale.
+presentare lo stesso su richiesta agli organi di controllo dell’Ufficio federale. Da tale
+controllo devono risultare chiaramente le quantità di materie prime:
+a.
+
+acquistate;
+
+b.
+
+vendute senza essere state trasformate;
+
+c.
+
+trasformate nell’azienda.18
+
+2bis Riguardo alla quantità di materie prime trasformate nell’azienda occorre indicare:
+
+a.
+
+la quantità di materie prime trasformate;
+
+b.
+
+il genere di prodotti fabbricati;
+
+c.
+
+la quantità di prodotti fabbricati.19
+
+2ter I dati devono essere notificati conformemente alla struttura data dal servizio
+
+d’amministrazione.20
 3 Il valorizzatore è tenuto a conservare per almeno tre anni le registrazioni, i rapporti
-e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.18
 
-17
+e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.21
+
 18
+19
+20
+21
 
-RS 172.056.1
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
 Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 406).
 
 7
 
 916.350.2
+Art. 21a22
 
 Commercio
+
+Nota sull’utilizzazione
+
+1 Il formaggio simile all’Emmental o al Gruyère, notificato conformemente all’arti-
+
+colo 21 capoverso 2bis lettera b quale «Altro formaggio a pasta dura (grasso)» nella
+lista di prodotti UFAG/TSM, va designato come tale nella fattura.
+2 Il valorizzatore, che beneficia di un aiuto per il burro secondo l’articolo 6, deve
+
+specificare aggiungendo una nota nella fattura e sull’imballaggio che il burro può
+essere utilizzato solo nell’industria e nell’artigianato e non può essere rivenduto ai
+consumatori.
 
 Sezione 6: Disposizioni finali
 Art. 22
@@ -513,13 +554,18 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° maggio 1999.
 2 Essa rimane in vigore fino al 30 aprile 2009.
 
+22
+
 8
+
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5491).
 
 916.350.2
 
 Sostegno del prezzo del latte
 
-Allegato 119
+Allegato 123
 (art. 7 cpv. 4)
 
 Requisiti di qualità per il latte scremato in polvere
@@ -535,7 +581,7 @@ pH
 Solubilità
 Controllo filtro
 
-19
+23
 
 Requisito
 
@@ -557,7 +603,7 @@ g/100g
 % acido lattico
 ml
 
-Anciennamente Allegato.
+Originario Allegato.
 
 9
 
@@ -565,7 +611,7 @@ Anciennamente Allegato.
 
 Commercio
 
-Allegato 220
+Allegato 224
 (art. 2 cpv. 2)
 
 Coefficienti di conversione per i supplementi a favore del latte
@@ -611,7 +657,7 @@ Coefficiente
 1.003
 1.000
 
-20
+24
 
 10
 
