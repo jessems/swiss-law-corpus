@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20020501-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ e dei prodotti agricoli trasformati
 910.12
 
 (Ordinanza DOP/IGP)
-del 28 maggio 1997 (Stato 30 aprile 2002)
+del 28 maggio 1997 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
-visti gli articoli 14 capoverso 1 lettera d e 16 della legge sull’agricoltura1,2
+visti gli articoli 14 capoverso 1 lettera d, 16 e 177 della legge del 29 aprile 19981
+sull’agricoltura (LAgr),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -32,9 +33,10 @@ Principio
 
 prodotti agricoli trasformati che sono iscritti nel registro federale sono protette.
 2 Possono essere utilizzate soltanto alle condizioni stabilite dalla presente ordinanza.
-3 Le denominazioni dei vini sono rette dal decreto federale del 19 giugno 19923 sulla
 
-viticoltura.
+3 Le denominazioni dei vini sono disciplinate dall’ordinanza del 7 dicembre 19983
+sul vino.4
+
 Art. 2
 
 Denominazione di origine
@@ -62,18 +64,21 @@ RU 1997 1198
 1
 RS 910.1
 2
-Nuovo testo giusta il n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+4867).
 3
-[RU 1992 1986, 1997 1216. RU 1993 3033 all. lett. h]. Vedi ora la L del 29 apr. 1998
-sull’agricoltura (RS 910.1).
+RS 916.140
+4
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+4867).
 
 1
 
 910.12
 
-Art. 3
-
 Agricoltura
+
+Art. 3
 
 Indicazione geografica
 
@@ -85,8 +90,7 @@ originario di tale regione o di tale luogo;
 
 b.
 
-di cui una determinata qualità, la reputazione o un’altra caratteristica può
-essere attribuita a tale origine geografica; e
+di cui una determinata qualità, la reputazione o un’altra caratteristica può essere attribuita a tale origine geografica; e
 
 c.
 
@@ -106,12 +110,27 @@ con il nome del luogo in cui tale prodotto è stato inizialmente ottenuto o comm
 
 a.
 
-dell’opinione dei produttori e dei consumatori, segnatamente della regione
-in cui il nome ha la sua origine;
+dell’opinione dei produttori e dei consumatori, segnatamente della regione in
+cui il nome ha la sua origine;
 
 b.
 
 delle legislazioni cantonali.
+
+Art. 4a5
+
+Denominazioni omonime
+
+1 Se una domanda di registrazione concerne una denominazione omonima già regi-
+
+strata e la denominazione da registrare induce il pubblico a presumere che i prodotti
+sono originari di un’altra regione o di un altro luogo, tale denominazione non può
+essere registrata nonostante si tratti della denominazione esatta della regione o della
+località di origine dei prodotti agricoli o dei prodotti agricoli trasformati.
+2 L’utilizzazione
+
+della denominazione omonima registrata successivamente deve
+differenziarsi chiaramente dall’utilizzazione di quella già registrata, al fine di garantire il trattamento adeguato dei produttori e di non indurre in errore i consumatori.
 
 Sezione 2: Procedura di registrazione
 Art. 5
@@ -125,8 +144,14 @@ all’Ufficio federale dell’agricoltura (Ufficio) una domanda di registrazione
 
 tutte le fasi di produzione, vale a dire, a seconda del prodotto:
 a.
+5
+
+2
 
 quelli che producono la materia prima;
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
 
 b.
 
@@ -138,14 +163,14 @@ quelli che lo elaborano.
 
 Art. 6
 
+910.12
+
 Contenuto della domanda
 
 1 La domanda deve provare che le condizioni stabilite dalla presente ordinanza per
 
 ottenere la denominazione di origine o l’indicazione geografica sono soddisfatte.
 2 Contiene in particolare:
-
-2
 
 a.
 
@@ -159,10 +184,6 @@ c.
 
 gli elementi che comprovano che la denominazione non è generica;
 
-910.12
-
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
 d.
 
 gli elementi che comprovano che il prodotto è originario di una zona geografica ai sensi dell’articolo 2 o 3 (possibilità di ricostituire l’evoluzione storica
@@ -172,8 +193,8 @@ e.
 
 gli elementi che comprovano il legame con l’ambiente geografico o con
 l’origine geografica ai sensi dell’articolo 2 o 3 (derivazione delle peculiarità
-tipiche del prodotto da particolari fattori naturali e umani dovuti
-all’ambiente geografico );
+tipiche del prodotto da particolari fattori naturali e umani dovuti all’ambiente
+geografico );
 
 f.
 
@@ -185,11 +206,11 @@ Art. 7
 
 Elenco degli obblighi
 
-L’elenco degli obblighi comprende:
+1 L’elenco degli obblighi comprende:
+
 a.
 
-il nome del prodotto, inclusa la denominazione di origine o l’indicazione
-geografica;
+il nome del prodotto, inclusa la denominazione di origine o l’indicazione geografica;
 
 b.
 
@@ -203,18 +224,33 @@ d.
 
 la descrizione del metodo di ottenimento del prodotto;
 
-e.4 la designazione di uno o più organismi di certificazione;
+e.6 la designazione di uno o più organismi di certificazione;
 f.
 
 gli elementi specifici dell’etichettatura.
 
+2 Esso può pure comprendere gli elementi relativi al confezionamento se il raggrup-
+
+pamento richiedente può giustificare che questo, al fine di salvaguardare la qualità
+del prodotto nonché di garantirne la tracciabilità o il controllo, deve essere effettuato
+nell’area geografica determinata.7
+
+6
+7
+
+Nuovo testo giusta il n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
+
+3
+
+910.12
 Art. 8
+
+Agricoltura
 
 Pareri
 
-1 L’Ufficio chiede il parere della Commissione delle denominazioni
-
-di origine e
+1 L’Ufficio chiede il parere della Commissione delle denominazioni di origine e
 
 delle indicazioni geografiche (Commissione, art. 22).
 2 Invita parimenti le autorità cantonali e federali interessate a esprimere il loro pare-
@@ -227,15 +263,15 @@ Decisione e pubblicazione
 1 L’Ufficio decide sulla conformità della domanda alle esigenze degli articoli 2 a 7,
 
 tenendo conto in particolare del parere della Commissione.
-2 Se accetta la domanda, questa viene pubblicata, con gli elementi principali dell’elenco degli obblighi, nel Foglio ufficiale svizzero di commercio.
+2 Se
 
+accetta la domanda, questa viene pubblicata, con gli elementi principali
+dell’elenco degli obblighi, nel Foglio ufficiale svizzero di commercio.
 Art. 10
 
 Opposizione
 
 1 Possono opporsi alla registrazione:
-
-4
 
 a.
 
@@ -245,15 +281,8 @@ b.
 
 i Cantoni.
 
-Nuovo testo giusta il n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
-
-3
-
-910.12
-
-Agricoltura
-
 2 L’opposizione deve essere inoltrata per scritto all’Ufficio entro tre mesi dalla data
+
 di pubblicazione della domanda di registrazione.
 3 Possono essere addotti in particolare i seguenti motivi di opposizione:
 
@@ -269,18 +298,19 @@ c.
 
 il raggruppamento non è rappresentativo;
 
-d.
+d.8
 
 la registrazione prevista rischia di arrecare pregiudizio a un marchio o a una
-denominazione completamente o parzialmente omonimo, conosciuto e rinomato, utilizzato da parecchio tempo.
+denominazione completamente o parzialmente omonima utilizzata da parecchio tempo.
 
 Art. 11
 
 Decisione su opposizione
 
 1 L’Ufficio decide sull’opposizione dopo aver sentito la Commissione.
-2 Sente parimenti l’Istituto federale della proprietà intellettuale nel caso in cui l’opposizione si basa sul motivo menzionato all’articolo 10 capoverso 3 lettera d.
+2 Sente parimenti l’Istituto federale della proprietà intellettuale nel caso in cui l’op-
 
+posizione si basa sul motivo menzionato all’articolo 10 capoverso 3 lettera d.
 Art. 12
 
 Registrazione e pubblicazione
@@ -288,6 +318,11 @@ Registrazione e pubblicazione
 1 La denominazione viene iscritta nel registro delle denominazioni di origine e delle
 
 indicazioni geografiche:
+
+8
+
+4
+
 a.
 
 se non sono state presentate opposizioni entro i termini prescritti;
@@ -295,6 +330,13 @@ se non sono state presentate opposizioni entro i termini prescritti;
 b.
 
 se eventuali opposizioni sono state respinte.
+
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+4867).
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
+
+910.12
 
 2 La registrazione viene pubblicata nel Foglio ufficiale svizzero di commercio.
 
@@ -331,23 +373,52 @@ la data della pubblicazione della registrazione.
 3 Ogni persona è autorizzata a consultare il registro e a chiederne gli estratti.
 
 Art. 14
-1 Le modifiche
 
 Modifica dell’elenco degli obblighi
 
-dell’elenco degli obblighi sono soggette alla stessa procedura di
+1 Le
+
+modifiche dell’elenco degli obblighi sono soggette alla stessa procedura di
 quella prevista per le registrazioni.
-
-4
-
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
-910.12
 
 2 Se il raggruppamento chiede di designare un nuovo organismo di certificazione o
 
 di eliminarne uno, l’Ufficio decide senza applicare la procedura di registrazione.
-Art. 155
+
+Sezione 2a: Procedura di cancellazione9
+Art. 1510
+1 L’Ufficio cancella la registrazione di una denominazione protetta:
+
+a.
+
+su richiesta, se la denominazione protetta non è più utilizzata o se l’insieme
+degli utenti e i Cantoni in questione non sono più interessati al suo mantenimento,
+
+b.
+
+se è accertato che il rispetto dell’elenco degli obblighi della denominazione
+protetta non è più garantito per motivi fondati.
+
+2 L’Ufficio consulta previamente le autorità cantonali e federali interessate nonché la
+
+Commissione e sente le parti conformemente all’articolo 30a della legge federale del
+20 dicembre 196811 sulla procedura amministrativa.
+3 La cancellazione è pubblicata sul Foglio ufficiale svizzero di commercio.
+
+9
+10
+11
+
+Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
+Abrogato dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303). Nuovo testo giusta il n. I
+dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
+RS 172.021
+
+5
+
+910.12
+
+Agricoltura
 
 Sezione 3: Protezione
 Art. 16
@@ -358,8 +429,8 @@ Impiego della menzione DOP o IGP
 
 nazione d’origine (DO) o denominazione di origine protetta (DOP) oppure denominazione di origine controllata (DOC).
 2 Soltanto un’indicazione geografica registrata può recare la menzione indicazione
-
 geografica (IG) o indicazione geografica protetta (IGP).
+
 Art. 17
 
 Estensione della protezione
@@ -387,8 +458,7 @@ se è tradotta;
 
 c.
 
-se è accompagnata da espressioni quali «genere», «tipo», «metodo», «modo»,
-«imitazione», «secondo la ricetta» o simili;
+se è accompagnata da espressioni quali «genere», «tipo», «metodo», «modo», «imitazione», «secondo la ricetta» o simili;
 
 d.
 
@@ -396,31 +466,20 @@ se la provenienza del prodotto è indicata.
 
 3 Sono parimenti vietati:
 
-5
-
 a.
 
-qualsiasi indicazione falsa o ingannevole relativa alla vera origine del prodotto, alla sua provenienza, al suo metodo di produzione, alla sua natura,
-alle sue qualità essenziali usate sulla confezione, sull’imballaggio, nella pubblicità o sui documenti concernenti il prodotto;
+qualsiasi indicazione falsa o ingannevole relativa alla vera origine del prodotto, alla sua provenienza, al suo metodo di produzione, alla sua natura, alle
+sue qualità essenziali usate sulla confezione, sull’imballaggio, nella pubblicità o sui documenti concernenti il prodotto;
 
 b.
 
-qualsiasi impiego di un recipiente o di un imballaggio che può indurre in
-errore sull’origine del prodotto;
+qualsiasi impiego di un recipiente o di un imballaggio che può indurre in errore sull’origine del prodotto;
 
 c.
 
 qualsiasi ricorso alla forma particolare del prodotto.
 
-Abrogato dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
-
-5
-
-910.12
-
-Art. 17a6
-
-Agricoltura
+Art. 17a12
 
 Prodotti che non adempiono il capitolato d’oneri
 
@@ -429,6 +488,17 @@ per l’impiego di una denominazione d’origine o indicazione geografica regist
 ma che prima della pubblicazione delle domanda di registrazione sono stati immessi
 legalmente in commercio sotto questa denominazione per almeno cinque anni, possono ancora essere fabbricati, confezionati e immessi in commercio per altri cinque
 anni dopo la pubblicazione della registrazione.
+
+12
+
+6
+
+Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I
+dell’O del 10 gen. 2001 (RU 2001 143).
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
+
+910.12
 
 Sezione 4: Controllo
 Art. 18
@@ -439,54 +509,66 @@ Denominazione dell’organismo di certificazione
 
 fica deve affidare a un organismo di certificazione definito nell’elenco degli obblighi
 il controllo della produzione, della trasformazione o dell’elaborazione del prodotto.
-2 Il Dipartimento federale dell’economia stabilisce le esigenze minime relative al con-
+2 Il Dipartimento federale dell’economia stabilisce le esigenze minime relative al controllo.13
 
-trollo.7
 Art. 19
 
 Organismi di certificazione
 
 1 Gli organismi di certificazione devono essere accreditati conformemente all’ordi-
 
-nanza del 17 giugno 19968 sull’accreditamento e sulla designazione.
-2 L’Ufficio riconosce, dopo aver udito il Servizio d’accreditamento svizzero, gli
+nanza del 17 giugno 199614 sull’accreditamento e sulla designazione.
+2 L’Ufficio
+
+riconosce, dopo aver udito il Servizio d’accreditamento svizzero, gli
 organismi esteri d’accreditamento che desiderano svolgere la loro attività sul territorio svizzero, se sono in grado di comprovare qualifiche equivalenti a quelle richieste
 in Svizzera. Essi dovranno in particolare dimostrare di essere a conoscenza della
 pertinente legislazione svizzera.
-3 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 19959
 
+3 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 199515
 sugli ostacoli tecnici al commercio.
+
 Art. 20
 
 Denuncia di irregolarità
 
 Gli organismi di certificazione segnalano all’Ufficio e ai chimici cantonali competenti le irregolarità constatate in occasione dei loro controlli.
+Art. 2116
 
-6
-7
-8
-9
+Autorità esecutiva
 
-6
+1 L’esecuzione della presente ordinanza spetta all’Ufficio fatto salvo il capoverso 2.
 
-Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I
-dell’O del 10 gen. 2001 (RU 2001 143).
+Nel caso in cui non siano interessate derrate alimentari, esso applica la legislazione
+sull’agricoltura.
+2 L’esecuzione secondo la legislazione sulle derrate alimentari della Sezione 3 della
+
+presente ordinanza spetta agli organi cantonali di controllo delle derrate alimentari.
+3 Essi notificano le irregolarità riscontrate all’Ufficio e agli organismi di certifica-
+
+zione.
+4 L’Ufficio sorveglia gli organismi di certificazione con riserva della sorveglianza
+
+prevista dall’ordinanza del 17 giugno 199617 sull’accreditamento e sulla designazione. Esso può emanare istruzioni.
+
+13
+14
+15
+16
+17
+
 Introdotto dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
 RS 946.512
 RS 946.51
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+4867).
+RS 946.512
 
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
-Art. 21
+7
 
 910.12
 
-Sorveglianza
-
-1 L’Ufficio sorveglia gli organismi di certificazione con riserva della sorveglianza
-
-prevista dall’ordinanza del 17 giugno 199610 sull’accreditamento e sulla designazione.
-2 I Cantoni sono incaricati del controllo dell’utilizzazione delle denominazioni protette nell’ambito delle competenze loro attribuite dalla legislazione sulle derrate alimentari.
+Agricoltura
 
 Sezione 5: Disposizioni finali
 Art. 22
@@ -494,17 +576,17 @@ Art. 22
 Commissione delle denominazioni di origine e delle indicazioni
 geografiche
 
-1 Il Dipartimento federale dell’economia11 istituisce una Commissione delle denominazioni di origine e delle indicazioni geografiche.
+1 Il Dipartimento federale dell’economia18 istituisce una Commissione delle denominazioni di origine e delle indicazioni geografiche.
 2 La Commissione consiglia l’Ufficio nell’esecuzione della presente ordinanza.
 3 Consiglia le autorità competenti in merito alle misure di protezione delle denomi-
 
 nazioni registrate.
-Art. 2312
+Art. 2319
 Art. 24
 
 Modifica del diritto previgente
 
-L’ordinanza del 1° marzo 199513 sulle derrate alimentari (ODerr) è modificata come
+L’ordinanza del 1° marzo 199520 sulle derrate alimentari (ODerr) è modificata come
 segue:
 Art. 75 cpv. 1 e 2
 ...
@@ -514,56 +596,48 @@ Art. 123 cpv. 4 terza frase
 ...
 Art. 204 cpv. 4 lett. b
 ...
-
-10
-11
-12
-13
-
-RS 946.512
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Abrogata dal n. III cpv. 2 n. 1 dell’O del 27 mar. 2002 (RU 2002 573).
-RS 817.02. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-
-7
-
-910.12
-
-Agricoltura
-
 Art. 428 cpv. 2 seconda frase
 ...
-Art. 2514
-Art. 2615
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° luglio 1997.
-
-14
-15
+18
+19
+20
 
 8
 
-Abrogato dal n. I dell’O del 12 gen. 2000 (RU 2000 379).
-Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag.
-2002 (RU 2002 573).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Abrogata dal n. III cpv. 2 n. 1 dell’O del 27 mar. 2002 (RU 2002 573).
+RS 817.02. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 
 Protezione delle denominazioni di origine e delle indicazioni geografiche
 
 910.12
 
-Allegato16
-(art. 15)
+Art. 2521
+Art. 2622
 
-16
+Entrata in vigore
 
-Abrogato dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
+La presente ordinanza entra in vigore il 1° luglio 1997.
+
+21
+22
+
+Abrogato dal n. I dell’O del 12 gen. 2000 (RU 2000 379).
+Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 573).
 
 9
 
 910.12
 
+Agricoltura
+
+Allegato23
+(art. 15)
+
+23
+
 10
 
-Agricoltura
+Abrogato dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
