@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.131"
 title: "Promotionsordnung für das Kantonale Gymnasium Menzingen"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/105395/de"
+version: "2005-01-21"
+source: "https://www.lexfind.ch/tolv/105396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ GS 27, 451
 BGS 414.11
 
 1
-1. 1. 2005 - 27
+2. A. – 1. 1. 2007 – 0
 
 414.131
 §2
@@ -129,7 +129,7 @@ Schule aufgrund der Bestimmungen dieses Reglementes.
 Fassung gemäss Änderung vom 13. Jan. 2003 (GS 27, 623); in Kraft am 1. Jan. 2003.
 
 3
-1. 1. 2003 - 21
+2. A. – 1. 1. 2007 – 0
 
 414.131
 2
@@ -141,8 +141,7 @@ Der Beschluss ist in der Notenkonferenz bekannt zu geben.
 Stimmrecht in der Promotionskonferenz haben die Rektorin bzw. der
 Rektor, die Klassenlehrerin bzw. der Klassenlehrer und jene Lehrpersonen,
 die die Schülerin oder den Schüler in obligatorischen Fächern unterrichten.
-Für Entscheide gilt das einfache Mehr der Anwesenden. Bei Stimmgleichheit
-liegt der Stichentscheid bei der Klassenlehrerin bzw. beim Klassenlehrer.
+Für Entscheide gilt das einfache Mehr der Anwesenden. Bei Stimmengleichheit liegt der Stichentscheid bei der Klassenlehrerin bzw. beim Klassenlehrer.
 4
 In der Regel werden die Promotionskonferenzen der Klassen zur Notenkonferenz der Schule zusammengefasst.
 5
