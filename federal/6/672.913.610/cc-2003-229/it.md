@@ -4,8 +4,8 @@ sr: "672.913.610"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/229"
 title: "Ordinanza del 30 aprile 2003 concernente la convenzione germano-svizzera di doppia imposizione"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-229-20030701-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-229-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di doppia imposizione
 
 672.913.610
 
-del 30 aprile 2003 (Stato 3 giugno 2003)
+del 30 aprile 2003 (Stato 11 gennaio 2005)
 
 Il Consiglio federale svizzero,
 visto il decreto federale del 22 giugno 19511 concernente l’esecuzione delle
@@ -33,17 +33,17 @@ Art. 1
 
 Sgravio in via di rimborso
 
-1 Lo sgravio delle imposte sui dividendi e sugli interessi, previsto negli articoli 10 e 11
+1 Lo sgravio delle imposte sui dividendi e sugli interessi, previsto negli articoli 10
 
-della convenzione, è concesso dalla Svizzera sotto forma di rimborso totale o parziale
-dell’imposta preventiva. Sono riservate le disposizioni dell’articolo 3.
+e 11 della convenzione, è concesso dalla Svizzera sotto forma di rimborso totale o
+parziale dell’imposta preventiva. Sono riservate le disposizioni degli articoli 3 e 3a.3
 2 La presente ordinanza non si applica al rimborso dell’imposta preventiva cui le
 
 persone residenti nella Repubblica federale di Germania possono pretendere già in
 virtù della legislazione federale svizzera.
 Art. 2
 
-Presentazione dell’istanza
+Procedura di rimborso4
 
 1 L’istanza di rimborso dell’imposta preventiva va presentata dagli aventi diritto
 
@@ -52,73 +52,112 @@ residenti nella Repubblica federale di Germania su modulo 85.
 competente ufficio finanziario germanico. Quest’ultimo trattiene l’esemplare a lui
 destinato e ritorna al richiedente l’esemplare per l’Amministrazione federale delle
 contribuzioni con l’attestazione prevista sul modulo.
-3 Il richiedente deve presentare l’esemplare dell’istanza con l’attestazione all’Ammi-
-
-nistrazione federale delle contribuzioni, Berna, nei tre anni successivi alla fine
-dell’anno civile in cui i dividendi o gli interessi sono scaduti.
 
 RU 2003 1337
 1
 RS 672.2
 2
 RS 0.672.913.62
+3
+Nuovo testo giusta il n. I dell'O del 22 dic. 2004 (RU 2005 19).
+4
+Nuovo testo giusta il n. I dell'O del 22 dic. 2004 (RU 2005 19).
 
 1
 
 672.913.610
-Art. 3
 
 Doppia imposizione
 
-Dividendi da partecipazioni determinanti
+3 Il richiedente deve presentare l’esemplare dell’istanza con l’attestazione all’Ammi-
 
-1 Una società svizzera può essere autorizzata, su istanza, a prescindere dalla ritenuta
-
-dell’imposta preventiva sui dividendi, se l’avente diritto residente in Germania è una
-società che possiede direttamente almeno il 20 per cento del capitale della società che
-paga i dividendi.
-2 La società che paga i dividendi deve presentare spontaneamente l’istanza su modulo
-
-107 all’Amministrazione federale delle contribuzioni entro 30 giorni dalla scadenza
-dei dividendi unitamente al modulo di rilevamento ufficiale. In pari tempo essa deve
-provare che la società germanica possiede direttamente almeno il 20 per cento del
-capitale della società che paga i dividendi.
-Art. 4
-
-Verifica e decisione
-
-1 L’Amministrazione federale delle contribuzioni verifica la fondatezza e l’esattezza
+nistrazione federale delle contribuzioni, Berna, nei tre anni successivi alla fine
+dell’anno civile in cui i dividendi o gli interessi sono scaduti.
+4 L’Amministrazione federale delle contribuzioni verifica la fondatezza e l’esattezza
 
 dell’istanza. Essa domanda direttamente al richiedente le informazioni e le prove che
-fossero necessarie.
-2 L’Amministrazione federale delle contribuzioni notifica per scritto il risultato della
-
+fossero necessarie.5
+5 L’Amministrazione federale delle contribuzioni notifica per scritto il risultato della
 verifica al richiedente e paga l’ammontare del rimborso all’indirizzo indicato
-nell’istanza.
-3 Se l’istanza è respinta in tutto o in parte, il richiedente può esigere una decisione, che
+nell’istanza.6
+6 Se l’istanza è respinta in tutto o in parte, il richiedente può esigere dall’Ammini-
 
-deve essere notificata mediante lettera raccomandata, con indicazione dei motivi e dei
-rimedi giuridici.
-4 Nel caso di partecipazioni determinanti secondo l’articolo 3, l’Amministrazione
+strazione federale delle contribuzioni una decisione, che deve essere notificata, con
+indicazione dei motivi e dei rimedi giuridici.7
+Art. 38
 
-federale delle contribuzioni effettua un controllo successivo. Se il controllo dimostra
-un abuso della procedura di notifica, l’imposta preventiva deve essere riscossa
-posticipatamente; se il credito fiscale è contestato, l’Amministrazione federale delle
-contribuzioni emana una corrispondente decisione. È fatta salva l’apertura di un
-procedimento penale.
-5 La decisione dell’Amministrazione federale delle contribuzioni può essere impugnata
-con reclamo nel termine di 30 giorni dalla notificazione. La decisione su reclamo
-dell’Amministrazione federale delle contribuzioni è impugnabile mediante ricorso entro
-30 giorni dalla notificazione presso la Commissione federale di ricorso in materia di
-contribuzioni. Contro la decisione su ricorso della Commissione federale di ricorso in
-materia di contribuzioni è ammesso il ricorso di diritto amministrativo al Tribunale
-federale svizzero, in Losanna, nel termine di 30 giorni dalla notificazione.
+Procedura di dichiarazione per dividendi da partecipazioni
+determinanti
+
+1 Su istanza l’Amministrazione federale delle contribuzioni può rilasciare a una
+
+società svizzera l’autorizzazione di versare senza la ritenuta dell’imposta preventiva i
+dividendi pagati a una società di capitali tedesca, purché siano adempiute le condizioni dell’articolo 10 paragrafo 3 della convenzione.
+2
+
+L’istanza deve essere presentata su modulo ufficiale prima della scadenza dei
+dividendi.
+
+3 L’Amministrazione federale delle contribuzioni verifica l’istanza. Un’autorizzazione può essere rilasciata solo quando è accertato che la società di capitali tedesca, a
+carico della quale dovrebbe essere trasferita l’imposta, ha diritto al previsto sgravio da
+questa imposta a titolo di partecipazione determinante secondo l’articolo 10 paragrafo
+3 della convenzione. L’autorizzazione viene notificata per scritto ed è valida tre anni.
+4 Se l’istanza è respinta in tutto o in parte, la società svizzera può esigere dall’Am-
+
+ministrazione federale delle contribuzioni una decisione, che deve essere notificata
+con indicazione dei motivi e dei rimedi giuridici.
+5 Se i presupposti per il diritto alla procedura di dichiarazione non sono più adempiuti,
+
+la società svizzera che paga i dividendi deve informarne tempestivamente
+l’Amministrazione federale delle contribuzioni.
+Art. 3a9
+
+Dichiarazione all’Amministrazione federale delle contribuzioni
+
+1 Se dispone di un’autorizzazione, la società svizzera che paga i dividendi ne dichiara
+
+spontaneamente entro 30 giorni il pagamento mediante il modulo 108. Esso deve
+essere presentato all’Amministrazione federale delle contribuzioni unitamente al
+modulo ufficiale di riscossione.
+5
+6
+7
+8
+9
 
 2
+
+Introdotto dal n. I dell'O del 22 dic. 2004 (RU 2005 19).
+Introdotto dal n. I dell'O del 22 dic. 2004 (RU 2005 19).
+Introdotto dal n. I dell'O del 22 dic. 2004 (RU 2005 19).
+Nuovo testo giusta il n. I dell'O del 22 dic. 2004 (RU 2005 19).
+Introdotto dal n. I dell'O del 22 dic. 2004 (RU 2005 19).
 
 O concernente la Conv. germano-svizzera
 
 672.913.610
+
+2 Il capoverso 1 è valido anche quando non è stata presentata nessuna istanza di
+
+autorizzazione o non è ancora stata presa nessuna decisione. In assenza di istanza di
+autorizzazione, questa deve essere presentata unitamente al modulo 108. Se il controllo dell’Amministrazione federale delle contribuzioni dimostra un abuso della
+procedura di dichiarazione, l’imposta preventiva e un eventuale interesse di mora
+devono essere riscossi posticipatamente. Se la riscossione posticipata è contestata,
+l’Amministrazione federale delle contribuzioni emana una decisione.
+3 L’Amministrazione federale delle contribuzioni può trasmettere copia del modu-
+
+lo 108 all’autorità tedesca competente.
+Art. 410
+
+Rimedio giuridico
+
+La decisione dell’Amministrazione federale delle contribuzioni può essere impugnata
+con reclamo nel termine di 30 giorni dalla notificazione. La decisione su reclamo
+dell’Amministrazione federale delle contribuzioni è impugnabile entro 30 giorni dalla
+notificazione mediante ricorso presso la Commissione federale di ricorso in materia di
+contribuzioni. Contro la decisione su ricorso della Commissione federale di ricorso in
+materia di contribuzioni è ammesso il ricorso di diritto amministrativo al Tribunale
+federale svizzero, in Losanna, nel termine di 30 giorni dalla notificazione.
 
 Sezione 2:
 Imposte germaniche alla fonte riscosse su dividendi, interessi
@@ -152,7 +191,17 @@ R-D 5: Dividenden, Kapitalgesellschaften mit unmittelbarer Beteiligung
 von mindestens 10 Prozent,
 
 emessi a tali scopi dalle autorità germaniche.
+
+10
+
+Nuovo testo giusta il n. I dell'O del 22 dic. 2004 (RU 2005 19).
+
+3
+
+672.913.610
 Art. 6
+
+Doppia imposizione
 
 Presentazione dei moduli
 
@@ -191,12 +240,6 @@ all’Amministrazione federale delle contribuzioni a Berna, la quale conserva
 nei suoi atti un esemplare e trasmette l’altro esemplare insieme con gli allegati
 all’ufficio federale delle finanze a Bonn.
 
-3
-
-672.913.610
-
-Doppia imposizione
-
 4 Le autorità fiscali cantonali e l’Amministrazione federale delle contribuzioni hanno
 
 il diritto di procedere a inchieste complementari.
@@ -219,6 +262,13 @@ con reclamo nel termine di 30 giorni dalla notificazione. La decisione su reclam
 dell’Amministrazione federale delle contribuzioni è impugnabile mediante ricorso entro
 30 giorni dalla notificazione presso la Commissione federale di ricorso in materia di
 contribuzioni. Contro la decisione su ricorso della Commissione federale di ricorso in
+
+4
+
+O concernente la Conv. germano-svizzera
+
+672.913.610
+
 materia di contribuzioni è ammesso il ricorso di diritto amministrativo al Tribunale
 federale svizzero, in Losanna, nel termine di 30 giorni dalla notificazione.
 
@@ -243,12 +293,6 @@ protocollo, è attendibile, l’Amministrazione federale delle contribuzioni inf
 della presentazione della richiesta e delle informazioni volute la persona che in
 Svizzera dispone delle relative informazioni (detentore delle informazioni). Il resto
 del contenuto della richiesta non deve essere comunicato al detentore delle informazioni.
-
-4
-
-O concernente la Conv. germano-svizzera
-
-672.913.610
 
 4 L’Amministrazione federale delle contribuzioni chiede contemporaneamente al
 detentore delle informazioni di trasmetterle le informazioni e d’invitare una persona
@@ -278,6 +322,11 @@ federale delle contribuzioni notifica parimenti alla persona
 interessata o al suo mandatario autorizzato a ricevere le notificazioni, la decisione
 indirizzata al detentore delle informazioni nonché copia della richiesta della competente autorità germanica, a meno che nella richiesta non venga espressamente chiesta
 la segretezza.
+5
+
+672.913.610
+
+Doppia imposizione
 
 2 Se una persona interessata con domicilio all’estero non ha designato un mandatario
 
@@ -292,7 +341,8 @@ consultazione degli atti e la partecipazione alla procedura possono essere rifiu
 soltanto:
 a.
 
-per documenti e atti procedurali per i quali esistono motivi di segretezza secondo l’articolo 80b capoverso 2 della legge federale del 20 marzo 19813
+per documenti e atti procedurali per i quali esistono motivi di segretezza
+secondo l’articolo 80b capoverso 2 della legge federale del 20 marzo 198111
 sull’assistenza in materia penale;
 
 b.
@@ -303,17 +353,7 @@ se lo esige l’articolo 27 della convenzione.
 
 delle contribuzioni o che quest’ultima si è procurata non possono essere utilizzati ai
 fini dell’applicazione del diritto fiscale svizzero. È fatto salvo l’articolo 16 paragrafo 4.
-
-3
-
-RS 351.1
-
-5
-
-672.913.610
 Art. 12
-
-Doppia imposizione
 
 Misure coercitive
 
@@ -345,8 +385,20 @@ trovino gli oggetti, i documenti e gli atti che sono in relazione con la richies
 scambio di informazioni.
 2 L’esecuzione della perquisizione è disciplinata nell’articolo 49 della legge federale
 
-del 22 marzo 19744 sul diritto penale amministrativo.
+del 22 marzo 197412 sul diritto penale amministrativo.
+11
+12
+
+6
+
+RS 351.1
+RS 313.0
+
+O concernente la Conv. germano-svizzera
+
 Art. 14
+
+672.913.610
 
 Sequestro di oggetti, documenti e atti
 
@@ -371,20 +423,9 @@ Esecuzione semplificata
 
 autorità germanica, può informarne per scritto l’Amministrazione federale delle
 contribuzioni. Tale consenso è irrevocabile.
-
-4
-
-6
-
-RS 313.0
-
-O concernente la Conv. germano-svizzera
-
-672.913.610
-
 2 L’Amministrazione federale delle contribuzioni constata per scritto il consenso e
 
-chiude la procedura con la trasmissione delle informazioni alla competente autorità.5
+chiude la procedura con la trasmissione delle informazioni alla competente autorità.13
 3 Se il consenso riguarda solo una parte delle informazioni, i rimanenti oggetti,
 
 documenti e atti vengono trasmessi con decisione finale conformemente agli articoli 10 e seguenti.
@@ -407,7 +448,17 @@ tario autorizzato a ricevere le notificazioni, la notificazione avviene con pubb
 cuzione semplificata di cui all’articolo 15, le informazioni trasmesse alla competente
 autorità germanica possono essere utilizzate dall’Amministrazione federale delle
 contribuzioni.
+
+13
+
+RU 2004 4243
+
+7
+
+672.913.610
 Art. 17
+
+Doppia imposizione
 
 Rimedi giuridici
 
@@ -427,21 +478,10 @@ Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 febbraio 19736 concernente la convenzione germano-svizzera di
+L’ordinanza del 7 febbraio 197314 concernente la convenzione germano-svizzera di
 doppia imposizione è abrogata.
 
-5
-6
-
-RU 2004 4243
-[RU 1973 296]
-
-7
-
-672.913.610
 Art. 19
-
-Doppia imposizione
 
 Disposizioni transitorie
 
@@ -459,4 +499,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2003.
 
+14
+
 8
+
+[RU 1973 296]
