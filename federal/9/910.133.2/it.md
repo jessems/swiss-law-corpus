@@ -4,8 +4,8 @@ sr: "910.133.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/176"
 title: "Ordinanza dell'UFAG del 29 marzo 2000 concernente la gestione di aziende d'estivazione"
 lang: "it"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20030501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20030501-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/176/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-176-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ concernente la gestione di aziende d’estivazione
 
 910.133.2
 
-del 29 marzo 2000 (Stato 29 aprile 2003)
+del 29 marzo 2000 (Stato 27 aprile 2004)
 
 L’Ufficio federale dell’agricoltura,
 visti gli articoli 4 capoverso 3, 6 capoverso 5, 7 capoverso 3 e 9 capoverso 1
 dell’ordinanza del 29 marzo 20001 sui contributi d’estivazione,2
 ordina:
-
 Art. 1
 
 Piano di gestione
@@ -131,11 +130,12 @@ su superfici che rientrano nella protezione della natura per le quali vige un
 divieto di pascolo.
 
 2 Le creste e le superfici in altitudine che presentano un copertura nevosa prolungata
+
 o un periodo di vegetazione molto breve, note per essere particolarmente apprezzate
 dagli ovini, non possono essere utilizzate come pascolo permanente.
 3 I gestori definiscono in un piano le superfici su cui gli animali possono pascolare,
-non possono pascolare o possono pascolare soltanto limitatamente.
 
+non possono pascolare o possono pascolare soltanto limitatamente.
 Art. 3
 
 Superficie di pascolo netta
@@ -150,31 +150,45 @@ Densità massima e definizione dei sistemi di pascolo per gli ovini
 1 La densità massima per i pascoli destinati agli ovini è fissata nell’allegato.
 2 Vi è una sorveglianza permanente se:
 
-a.
-
-la conduzione del gregge è effettuata da un pastore con cani;
-
-b.
-
-il gregge è condotto giornalmente ai luoghi di pascolo stabiliti dal pastore;
-
+a.4 la conduzione del gregge è effettuata da un pastore con cani e il gregge è
+condotto giornalmente ai luoghi di pascolo stabiliti;
+b.5 il pascolo è suddiviso in settori e stabilito in un piano;
 c.
 
 l’utilizzo del pascolo è adeguato e omogeneo, senza segni di sovrasfruttamento;
 
-d.
+d.6 la permanenza sul medesimo settore rispettivamente sul medesimo pascolo
+non supera due settimane e la stessa superficie è riadibita al pascolo al più
+presto dopo quattro settimane;
 
-la permanenza sul medesimo pascolo non supera una settimana;
+3
+4
+5
+6
+7
+
+2
 
 e.
 
 il gregge è sorvegliato ininterrottamente;
 
-f.
+f.7
 
-i rifugi per la notte sono sorvegliati dal pastore o cintati e utilizzati ininterrottamente per una settimana al massimo e
+la scelta e l’utilizzazione dei rifugi per la notte sono effettuate in maniera da
+evitare danni ecologici, e
+
+Nuovo testo giusta il n. I dell’O dell’UFAG del 24 apr. 2002 (RU 2002 1782).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 20 apr. 2004 (RU 2004 2087).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 20 apr. 2004 (RU 2004 2087).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 20 apr. 2004 (RU 2004 2087).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 20 apr. 2004 (RU 2004 2087).
+
+Gestione di aziende d’estivazione
 
 g.
+
+910.133.2
 
 viene tenuto un registro dei pascoli.
 
@@ -182,18 +196,8 @@ viene tenuto un registro dei pascoli.
 
 a.
 
-3
-
-2
-
 il pascolo avviene, per tutta la durata dell’estivazione, in parchi cintati o
 chiaramente delimitati da elementi naturali;
-
-Nuovo testo giusta il n. I dell’O dell’UFAG del 24 apr. 2002 (RU 2002 1782).
-
-Gestione di aziende d’estivazione
-
-910.133.2
 
 b.
 
@@ -226,7 +230,8 @@ nevi;
 
 b.
 
-è autorizzato l’impiego di reti in materiale sintetico soltanto per la recinzione dei rifugi per la notte nonché quale supporto, di breve durata, della
+è autorizzato l’impiego di reti in materiale sintetico soltanto per la recinzione
+dei rifugi per la notte nonché quale supporto, di breve durata, della
 gestione del pascolo durante il periodo di permanenza consentito.
 
 5 I Cantoni possono rinunciare alla limitazione della durata di pascolo di cui al
@@ -245,18 +250,13 @@ La presente ordinanza entra in vigore il 1o maggio 2000.
 
 Agricoltura
 
-Allegato4
+Allegato8
 
 Densità massima per i pascoli destinati agli ovini
 Ubicazione:
 altitudine,
 topografia,
 vegetazione
-
-Sotto il limite del
-bosco:
-terreni con declività
-moderata, resa o vegetazione media
 
 Sistema di pascolo
 
@@ -271,11 +271,10 @@ fino a 1000 m
 1000–1400 m
 sopra i 1400 m
 
-gregge permanentemente sorvegliato o
-pascolo da rotazione
-
-6–10
+gregge permanentemen- 6–10
+te sorvegliato o
 5– 8
+pascolo da rotazione
 3– 6
 
 0,5–0,9
@@ -302,10 +301,9 @@ bovini, terreni con
 declività moderata, resa
 o vegetazione media
 
-gregge permanentemente sorvegliato o
+gregge permanentemen- 4–5
+te sorvegliato o
 pascolo da rotazione
-
-4–5
 
 0,3–0,5
 
@@ -316,28 +314,32 @@ altri pascoli
 0,2–0,3
 
 Superfici in altitudine:
-oltre le zone in cui possono ancora pascolare i
-bovini, terreni con
+oltre le zone in cui
+possono ancora pascolare i bovini, terreni con
 declività moderata, resa
 o vegetazione media
 
-gregge permanentemente sorvegliato o
+gregge permanentemen- 2–3
+te sorvegliato o
 pascolo da rotazione
-
-2–3
 
 0,2–0,3
 
 altri pascoli
 
-0,5–1,8
-
 0,1–0,2
+
+Sotto il limite del
+bosco:
+terreni con declività
+moderata, resa o vegetazione media
 
 1000–1400 m
 sopra i 1400 m
 
 a
+
+0,5–1,8
 
 b
 
@@ -350,7 +352,7 @@ In luoghi sfavorevoli (superfici declive, ombrose, umide o secche) sono determin
 principio, i valori più bassi.
 Media ponderata per ovino estivato = 0,0861 UBG
 
-4
+8
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 15 apr. 2003 (RU 2003 861).
 
