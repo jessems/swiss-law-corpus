@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2000-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000601-fr-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers)
-du 20 septembre 1999 (Etat le 13 juin 2000)
+du 20 septembre 1999 (Etat le 11 juillet 2000)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942 déléguant au Département des
@@ -163,21 +163,6 @@ Couennes de porc, fraîches, réfrigérées
 ou congelées
 Lactosérum en poudre, déminéralisé
 
-pour la fabrication de
-denrées alimentaires ou
-comme aliment de
-complément pour les
-jeunes animaux
-œufs destinés à l’industrie
-alimentaire
-pour la fabrication de
-conserves pour l’alimentation des animaux
-pour la fabrication de
-succédanés du café
-pour la fabrication de
-confitures
-pour la mise en œuvre
-
 0407.
 Oeufs d’oiseaux, en coquilles, frais
 00 10
@@ -197,10 +182,21 @@ Fruits, non cuits ou cuits à l’eau ou à la
 *20 90 ou d’autres édulcorants, en gros
 *90 10
 *90 29
-1001.
-Froment (blé) dur, non dénaturé
-pour usages techniques
-10 39
+
+pour la fabrication de
+denrées alimentaires ou
+comme aliment de
+complément pour les
+jeunes animaux
+œufs destinés à l’industrie
+alimentaire
+pour la fabrication de
+conserves pour l’alimentation des animaux
+pour la fabrication de
+succédanés du café
+pour la fabrication de
+confitures
+pour la mise en œuvre
 
 Taux du droit
 Fr. par 100
@@ -214,8 +210,6 @@ kg brut
 2.––
 3.––
 10.––
-
-3.––
 
 *
 No du tarif
@@ -234,7 +228,8 @@ L’admission au taux réduit est subordonnée à la condition que les fruits
 Mise à jour selon le ch. I des O du DFF du 29 sept. 1999 (RO 1999 2706), du 30 nov.
 1999 (RO 1999 3550), le ch. II de l'O du DFF du 10 déc. 1999 (RO 2000 209), le ch. I
 des O du DFF du 19 janv. 2000 (RO 2000 321), du 30 mars 2000 (RO 2000 1016), du 7
-avril 2000 (RO 2000 1133) et du 24 mai 2000 (RO 2000 1432).
+avril 2000 (RO 2000 1133), du 24 mai 2000 (RO 2000 1432) et du 29 juin 2000 (RO
+2000 1752).
 
 3
 
@@ -246,6 +241,9 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
+1001.
+Froment (blé) dur, non dénaturé
+10 39
 1001.
 Froment (blé) tendre
 90 31
@@ -284,11 +282,22 @@ Alpiste
 
 Emploi
 
+Taux du droit
+Fr. par 100
+kg brut
+
+pour usages techniques
+
+3.––
+
 pour la fabrication de
 succédanés de café
 pour la fabrication
 d’amidon
 pour usages techniques
+
+2.––
+
 destiné à être fauché à
 l’état vert
 pour la fabrication de
@@ -320,11 +329,6 @@ denrées alimentaires avec
 résidus pour
 l’affouragement
 
-Taux du droit
-Fr. par 100
-kg brut
-
-2.––
 1.60
 28.––
 10.––
@@ -338,7 +342,7 @@ kg brut
 
 8.50
 
-4.50
+5.50
 
 11.––
 
@@ -417,9 +421,9 @@ Taux du droit
 Fr. par 100
 kg brut
 
-12.50
+13.50
 
-12.50
+14.––
 
 –.60
 40.––
@@ -600,7 +604,7 @@ kg brut
 
 10.––
 
-14.40
+16.20
 
 631.146.31
 
@@ -648,7 +652,6 @@ en flocons ou moulus
 30 89 – germes de blé
 30 89 – germes de blé, entiers, aplatis, en
 flocons ou moulus
-1107.
 
 Emploi
 
@@ -715,7 +718,7 @@ pour l’alimentation
 humaine
 pour usages techniques
 
-5.50
+6.50
 
 40.––
 
@@ -725,8 +728,6 @@ pour usages techniques
 26.13
 28.80
 10.––
-
-Malt, même torréfié
 
 7
 
@@ -738,8 +739,18 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
+Malt, même torréfié
 – non torréfié
 10 12 – – non concassé
+
+Emploi
+
+Taux du droit
+Fr. par 100
+kg brut
+
+1107.
+
 10 93 – – autre
 – torréfié
 20 12 – – non concassé
@@ -789,8 +800,6 @@ Graines de tournesol
 
 8
 
-Emploi
-
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
@@ -834,11 +843,6 @@ fabrication de
 mayonnaise, sauces à
 salade ou produits
 similaires au sens des art.
-114 à 117 de
-
-Taux du droit
-Fr. par 100
-kg brut
 
 1.50
 10.––
@@ -881,6 +885,7 @@ Saindoux, fondus ou pressés
 
 Emploi
 
+114 à 117 de
 l’ordonnance sur les
 denrées alimentaires
 pour la filature ou la
@@ -1528,23 +1533,9 @@ No du tarif
 
 Désignation de la marchandise
 
-Emploi
-
-Taux du droit
-Fr. par 100
-kg brut
-
 2102.
 Suspensions de levures «Metiozim»
 10 99
-
-pour l'extraction de la
-substance
-pharmaceutique de base
-"S-adenosil-L-metionina
-(SAMe)"
-
-1.––
 
 2103.
 Sauce de soja
@@ -1553,10 +1544,38 @@ Sauce de soja
 Sauces
 90 00
 
+2106.
+Hydrolysats de protéines et autolysats de
+90 30 levure
+2204.
+Vins industriels, blancs et rouges
+29 41
+29 42
+2302.
+Sons de froment
+30 10
+30 10 Sons de malt de froment, aromatisés
+2309.
+Préparations d’aliments pour animaux
+*90 81 sans valeur nutritive
+*90 82
+*90 89
+
+2309.
+Pop-corn industriel
+90 90
+2903.
+Chloroforme (trichlorométhane),
+13 00 technique
+
+Emploi
+
+pour l'extraction de la
+substance
+pharmaceutique de base
+"S-adenosil-L-metionina
+(SAMe)"
 pour la mise en œuvre
-
-10.––
-
 pour la fabrication de
 mayonnaise, sauces à
 salade ou produits
@@ -1564,13 +1583,6 @@ similaires au sens des art.
 114 à 117 de
 l’ordonnance sur les
 denrées alimentaires
-
-10.––
-
-2106.
-Hydrolysats de protéines et autolysats de
-90 30 levure
-
 pour la mise en œuvre
 (préparation de
 condiments pour potages,
@@ -1596,28 +1608,16 @@ pour l’utilisation comme
 solvant, pour raffinage ou
 synthèse
 
+Taux du droit
+Fr. par 100
+kg brut
+
+1.––
+
+10.––
+10.––
+
 20.––8
-
-2204.
-Vins industriels, blancs et rouges
-29 41
-29 42
-2302.
-Sons de froment
-30 10
-30 10 Sons de malt de froment, aromatisés
-2309.
-Préparations d’aliments pour animaux
-*90 81 sans valeur nutritive
-*90 82
-*90 89
-
-2309.
-Pop-corn industriel
-90 90
-2903.
-Chloroforme (trichlorométhane),
-13 00 technique
 
 4.––
 
@@ -1753,6 +1753,7 @@ ou en feuilles
 être utilisées comme
 support d’affichage de
 messages ou comme
+matériel de construction
 
 16
 
@@ -1779,75 +1780,59 @@ No du tarif
 
 Désignation de la marchandise
 
-Emploi
-
-matériel de construction
-de stands pour foires
 4810.
-Carton Kraft, couché sur une face
-pour la fabrication
 39 00
-d'emballages
 5007.
-Tissus de soie ou de déchets de soie, écrus, broderie industrielle
-10 00 décreusés, blanchis ou teints
+10 00
 20 10
 20 20
 90 10
 90 20
 5007.
+20 10
+
+Carton Kraft, couché sur une face
+
+Emploi
+
+de stands pour foires
+pour la fabrication
+d'emballages
+Tissus de soie ou de déchets de soie, écrus, broderie industrielle
+décreusés, blanchis ou teints
+
 Tissus de Honan et autres tissus similaires pour la teinture ou pour
-20 10 de l’Asie orientale, entièrement en soie
+de l’Asie orientale, entièrement en soie
 l’impression
 sauvage, écrus, décreusés ou blanchis
 5111.
-11 00
+Tissus de laine cardée ou de poils fins
+tissus de fond pour la
+11 00 cardés
+broderie chimique
 19 00
 90 00
 5112.
-11 10
+Tissus de laine peignée ou de poils fins
+tissus de fond pour la
+11 10 peignés
+broderie chimique
 11 90
 19 10
 19 90
 90 10
 90 90
+Batiste, calicot, cambric, mousseline,
 5208.
+broderie industrielle
+11 00/ nansouk, percale et voile, tissées, de coton,
+19 00 écrus, d’un poids n’excédant pas 60 g
+par m2
+5210.
 11 00/
 19 00
-
-Taux du droit
-Fr. par 100
-kg brut
-
-exempt
-150.––
-
-200.––
-
-Tissus de laine cardée ou de poils fins
-cardés
-
-tissus de fond pour la
-broderie chimique
-
-25.––
-
-Tissus de laine peignée ou de poils fins
-peignés
-
-tissus de fond pour la
-broderie chimique
-
-25.––
-
-Batiste, calicot, cambric, mousseline,
-broderie industrielle
-nansouk, percale et voile, tissées, de coton,
-écrus, d’un poids n’excédant pas 60 g
-par m2
-
-50.––
-
+5212.
+11 00
 Batiste, calicot, cambric, mousseline,
 5208.
 broderie industrielle
@@ -1859,21 +1844,32 @@ par m2
 19 00
 5212.
 11 00
-5208.
 Tissus de coton, écrus ou crémés sur écru, broderie industrielle
+5208.
 12 00/ pesant plus de 120 g par m2
 19 00
 5209.
 11 00/
 19 00
-
-10.––
-
 5210.
 11 00/
 19 00
-5212.
-11 00
+
+Taux du droit
+Fr. par 100
+kg brut
+
+exempt
+150.––
+
+200.––
+25.––
+
+25.––
+
+50.––
+
+10.––
 
 20.––
 
@@ -1883,9 +1879,6 @@ Tissus de coton, écrus ou crémés sur écru, broderie industrielle
 
 No du tarif
 
-5210.
-11 00/
-19 00
 5211.
 11 00/
 19 00
@@ -1911,6 +1904,27 @@ No du tarif
 10 00
 5404.
 10 00
+5407.
+41 00
+42 00
+51 00
+52 00
+61 10
+61 20
+69 10
+69 20
+71 00
+72 00
+81 00
+82 00
+91 00
+92 00
+5407.
+71 00
+72 00
+81 00
+
+18
 
 Bases de la perception des droits
 
@@ -1975,32 +1989,16 @@ broderie industrielle
 
 30.––
 
-100.––
+Tissus de fils de filaments synthétiques,
+écrus, blanchis, matés en blanc ou teints
+
+Tissus de fils de filaments en alcool de
+polyvinyle, écrus ou teints, d’un poids
+n’excédant pas 50 g par m2 (fonds pour
+broderies chimiques)
 
 tissus de fond pour la
-
-30.––
-
-5407.
-Tissus de fils de filaments synthétiques,
-41 00 écrus, blanchis, matés en blanc ou teints
-42 00
-51 00
-52 00
-61 10
-61 20
-69 10
-69 20
-71 00
-72 00
-81 00
-82 00
-91 00
-92 00
-5407.
-Tissus de fils de filaments en alcool de
-
-18
+broderie chimique
 
 Taux du droit
 Fr. par 100
@@ -2009,6 +2007,10 @@ kg brut
 55.––
 40.––
 70.––
+
+100.––
+
+30.––
 
 631.146.31
 
@@ -2020,35 +2022,15 @@ Désignation de la marchandise
 
 Emploi
 
-Taux du droit
-Fr. par 100
-kg brut
-
-71 00
-72 00
-81 00
 82 00
 91 00
 92 00
 5408.
-21 00
-31 00
-
-polyvinyle, écrus ou teints, d’un poids
-n’excédant pas 50 g par m2 (fonds pour
-broderies chimiques)
-
-broderie chimique
-
 Tissus de fils de filaments artificiels, y
-compris les tissus obtenus à partir des
-produits du no 5405, écrus, blanchis ou
-matés en blanc
-
 broderie industrielle
-
-70.––
-
+21 00 compris les tissus obtenus à partir des
+31 00 produits du no 5405, écrus, blanchis ou
+matés en blanc
 5512.
 Tissus de fibres synthétiques discontinues, broderie industrielle
 11 00 écrus, blanchis ou teints
@@ -2068,9 +2050,9 @@ par m2
 – supérieur à 170 g
 11 00/
 29 00
+5515.
 Autres tissus de fibres synthétiques
 broderie industrielle
-5515.
 11 10 discontinues, écrus, blanchis ou teints
 11 20
 12 10
@@ -2094,6 +2076,16 @@ broderie industrielle
 5516.
 Tissus de fibres artificielles discontinues, broderie industrielle
 11 00 écrus
+21 00
+31 00
+41 00
+91 00
+
+Taux du droit
+Fr. par 100
+kg brut
+
+70.––
 
 50.––
 
@@ -2113,10 +2105,12 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-21 00
-31 00
-41 00
-91 00
+Emploi
+
+Taux du droit
+Fr. par 100
+kg brut
+
 5906.
 Bonneterie de jute, imprégnée de
 91 00 caoutchouc naturel par immersion, en
@@ -2125,6 +2119,16 @@ pièces
 Etoffes pour cardes, avec intercalation ou
 10 00 recouvrement de caoutchouc ou de
 matières similaires
+
+pour la fabrication
+d’antidérapants pour tapis
+
+38.––
+
+pour la fabrication de
+garnitures de cardes
+
+5.––
 
 6309.
 Articles de friperie en matières textiles,
@@ -2151,24 +2155,6 @@ Aluminium sous forme brute
 Fils en aluminium
 21 00
 
-20
-
-Emploi
-
-Taux du droit
-Fr. par 100
-kg brut
-
-pour la fabrication
-d’antidérapants pour tapis
-
-38.––
-
-pour la fabrication de
-garnitures de cardes
-
-5.––
-
 pour l'effilochage ou la
 fabrication de chiffons
 
@@ -2183,6 +2169,8 @@ construction de parties
 et d’appareils
 
 27.––
+
+20
 
 pour matriçage, laminage
 ou étirage

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2000-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000601-it-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 13 giugno 2000)
+del 20 settembre 1999 (Stato 11 luglio 2000)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421 che delega al
@@ -212,14 +212,14 @@ Voce di tariffa Osservazioni
 Per poter essere ammesse all’aliquota ridotta le frutta devono subire un procedi10 00 mento di lavorazione. Il semplice imballaggio in recipienti più piccoli non costi20 90 tuisce una lavorazione ulteriore ai sensi dell’ordinanza.
 90 10
 90 29
-
 5
 
 Aggiornato dal n. I dell'O del DFF del 29 set. 1999 (RU 1999 2706), dal n. I dell'O del
 DFF del 30 nov. 1999 (RU 1999 3550 ), dal n. II dell'O del DFF del 10 dic. 1999 (RU
 2000 209), dal n. I dell'O del DFF del 19 gen. 2000 (RU 2000 321), dal n. I dell'O del
 DFF del 30 marzo 2000 (RU 2000 1016), dal n. I dell'O del DFF del 7 apr. 2000 (RU
-2000 1133) e dal n. I dell'O del DFF del 24 mag. 2000 (RU 2000 1432).
+2000 1133), dal n. I dell'O del DFF del 24 mag. 2000 (RU 2000 1432) e dal n. I dell'O del
+DFF del 29 giu. 2000 (RU 2000 1752)..
 
 3
 
@@ -329,7 +329,7 @@ peso lordo
 
 8.50
 
-4.50
+5.50
 
 *
 Voce di tariffa Osservazioni
@@ -417,9 +417,9 @@ peso lordo
 
 11. ––
 
-12. 50
+13. 50
 
-12.50
+14.00
 
 ––.60
 40. ––
@@ -643,7 +643,7 @@ il foraggiamento
 per la fabbricazione di
 corn-flakes
 
-14.40
+16.20
 
 10.––
 
@@ -665,7 +665,7 @@ per usi tecnici
 
 110.––
 40.––
-5.50
+6.50
 
 per la fabbricazione di
 
