@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20040101-it-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20040201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 20 gennaio 2004)
+del 25 novembre 1998 (Stato 27 gennaio 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge del 21 marzo 19971 sull’organizzazione del
@@ -747,21 +747,26 @@ RS 172.062
 Organizzazione dell’Amministrazione federale
 
 Sezione 2:
-Autorizzazioni secondo l’articolo 271 numero 1 del Codice penale21
+Autorizzazione a compiere atti per conto di uno Stato estero e di
+tribunali internazionali21
 Art. 31
 1 Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle
 
 autorizzazioni secondo l’articolo 271 numero 1 del Codice penale22 a compiere atti
 per conto di uno Stato estero.
+1bis L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai
+sensi dell’articolo 22 del Decreto federale del 21 dicembre 199523 concernente la
+cooperazione con i tribunali internazionali incaricati del perseguimento penale delle
+violazioni gravi del diritto internazionale umanitario.24
 2 Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al
 
 Consiglio federale.
-3 Tutte le decisioni vanno comunicate alla Cancelleria federale, al Ministero pub-
+3 Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai
 
-blico della Confederazione e ai dipartimenti cointeressati.
+dipartimenti cointeressati.25
 
 Sezione 3: ...
-Art. 3223
+Art. 3226
 
 Sezione 4:
 Gestione con mandato di prestazioni e budget globale (GEMAP)
@@ -773,10 +778,32 @@ Art. 33
 dizioni quadro minime:
 a.
 
+21
+22
+23
+24
+25
+26
+
+12
+
 in base al mandato di prestazioni del Consiglio federale, i dipartimenti concludono con ogni unità GEMAP una convenzione annuale sulle prestazioni.
 Se soltanto una parte di un ufficio è retta secondo i principi GEMAP, il
 dipartimento può delegare all’ufficio la conclusione della convenzione; in
 merito è fatta salva l’approvazione del dipartimento;
+Nuovo testo giusta il n. 2 dell'all. all'O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU
+2004 433).
+RS 311.0
+RS 351.20
+Introdotto dal n. 2 dell'all. all'O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004
+433).
+Nuovo testo giusta il n. 2 dell'all. all'O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU
+2004 433).
+Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
+
+Organizzazione del Governo e dell’Amministrazione - O
+
+172.010.1
 
 b.
 
@@ -789,21 +816,6 @@ prodotti e gruppi di prodotti nonché indicatori delle prestazioni.
 
 2 Il Consiglio federale determina nel mandato di prestazioni se le prestazioni a
 favore di altre unità amministrative sono conteggiate pro forma o effettivamente.
-
-21
-22
-23
-
-12
-
-RS 311.0
-RS 311.0
-Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
-
-Organizzazione del Governo e dell’Amministrazione - O
-
-172.010.1
-
 3 Le unità GEMAP possono concludere speciali accordi tra di loro o con altre unità
 
 amministrative. Le controversie risultanti da questi accordi vengono appianate dal
@@ -815,7 +827,7 @@ zione secondo l’articolo 65 LOGA.
 
 Sezione 5: Diritto previgente: abrogazione
 Art. 34
-Il decreto del Consiglio federale del 7 luglio 197124 che dà facoltà ai Dipartimenti e
+Il decreto del Consiglio federale del 7 luglio 197127 che dà facoltà ai Dipartimenti e
 alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271
 numero 1 del Codice penale svizzero è abrogato.
 
@@ -824,10 +836,10 @@ Art. 35
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 2 Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio
 
-199925 sull’organizzazione della Cancelleria federale.
+199928 sull’organizzazione della Cancelleria federale.
 
-24
-25
+27
+28
 
 [RU 1971 1053]
 RS 172.210.10, in vigore dal 1° giu. 1999.
@@ -838,7 +850,7 @@ RS 172.210.10, in vigore dal 1° giu. 1999.
 
 Organizzazione dell’Amministrazione federale
 
-Allegato26
+Allegato29
 (art. 6 cpv. 3)
 
 Elenco delle unità amministrative dell’Amministrazione federale
@@ -856,7 +868,7 @@ Eidgenössischer Datenschutzbeauftragter
 Préposé fédéral à la protection des données
 Incumbensà federal per la protecziun da datas
 
-26
+29
 
 14
 
@@ -872,9 +884,9 @@ in vigore dal 1° feb. 2001 (RS 172.215.1), l’art. 13 n. 1 dell’O del 28 set
 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RS 812.216),
 dal n. II delle O del 10 apr. 2002 (RU 2002 1155) del 21 ago. 2002 (RU 2002 2827),
 dal n. II 1 dell’O del 25 giu. 2003 (RU 2003 2122), dall’all. all’O del 7 mar. 2003
-sull’Organizzazione del DDPS (RS 172.214.1), dal n. I dell'O del 19 dic. 2003 (RU 2003
-301) e dal n. II 1 dell'all. all'O del 19 nov. 2003 sul settore dei PF, in vigore dal 1° gen.
-2004 (RS 414.101.3).
+sull’Organizzazione del DDPS (RS 172.214.1), dal n. I dell’O del 19 dic. 2003 (RU 2004
+301) e dal n. II 1 dell’all. all’O del 19 nov. 2003 sul settore dei PF, in vigore dal 1° gen.
+2004 (RS 414.110.3).
 
 Organizzazione del Governo e dell’Amministrazione - O
 
@@ -1057,7 +1069,7 @@ Uffizi federal da polizia
 Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione
 Bundesamt für Zuwanderung, Integration und Auswanderung (IMES)
 Office fédéral de l’immigration, de l’intégration et de l’émigration
-Uffizi federal d’immigraziun, d’integraziun e d’emigraziun27
+Uffizi federal d’immigraziun, d’integraziun e d’emigraziun30
 Ufficio federale di metrologia e di accreditamento
 Bundesamt für Metrologie und Akkreditierung
 Office fédéral de métrologie et d’accréditation
@@ -1076,7 +1088,7 @@ Istituto svizzero di diritto comparato
 Schweizerisches Institut für Rechtsvergleichung
 Institut suisse de droit comparé
 Institut svizzer da dretg cumparativ
-27
+30
 
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
@@ -1109,11 +1121,11 @@ Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
-Direzione della politica di sicurezza28
+Direzione della politica di sicurezza31
 Direktion für Sicherheitspolitik
 Direction de la politique de sécurité
 Direcziun da la politica da securezza
-Direzione del Servizio informazioni strategico29
+Direzione del Servizio informazioni strategico32
 Direktion für Strategischen Nachrichtendienst
 Direction du Renseignement stratégique
 Direcziun dal servetsch d’infurmaziuns strategic
@@ -1138,8 +1150,8 @@ Höhere Kaderausbildung der Armee
 Instruction supérieure des cadres de l’armée
 Instrucziun superiura dal cader da l’armada
 
-28
-29
+31
+32
 
 Stato maggiore
 Stato maggiore

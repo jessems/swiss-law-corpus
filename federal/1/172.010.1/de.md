@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20040101-de-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20040201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.010.1
 Regierungs- und
 Verwaltungsorganisationsverordnung
+
+172.010.1
+
 (RVOV)
-vom 25. November 1998 (Stand am 20. Januar 2004)
+vom 25. November 1998 (Stand am 27. Januar 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -764,22 +766,26 @@ SR 172.062
 Organisation der Bundesverwaltung
 
 2. Abschnitt:
-Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches22
+Bewilligungen zur Vornahme von Handlungen für einen fremden Staat
+und für internationale Gerichte22
 Art. 31
 1 Die
 
 Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über
 Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches23 zur Vornahme von
 Handlungen für einen fremden Staat.
+1bis Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember
+199524 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
+von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.25
 2 Fälle von politischer oder anderer grundsätzlicher Bedeutung sind dem Bundesrat
 
 zu unterbreiten.
-3 Alle Entscheide sind der Bundeskanzlei, der Bundesanwaltschaft und den mitinter-
+3 Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departe-
 
-essierten Departementen mitzuteilen.
+menten zuzustellen.26
 
 3. Abschnitt:...
-Art. 3224
+Art. 3227
 
 4. Abschnitt:
 Führen mit Leistungsauftrag und Globalbudget (FLAG)
@@ -791,11 +797,34 @@ Art. 33
 bedingungen:
 a.
 
+22
+23
+24
+25
+26
+27
+
+12
+
 Gestützt auf den Leistungsauftrag des Bundesrates schliessen die Departemente mit jeder FLAG-Einheit eine jährliche Leistungsvereinbarung ab.
 Wird nur ein Teil eines Amtes nach FLAG-Prinzipien geführt, kann das
 Departement den Abschluss der Leistungsvereinbarung dem Amt delegieren;
-die Zustimmung des Departements zur Leistungsvereinbarung ist dabei vorzubehalten.
 
+Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+SR 311.0
+SR 351.20
+Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
+die Zustimmung des Departements zur Leistungsvereinbarung ist dabei vorzubehalten.
 b.
 
 Die FLAG-Einheiten erstatten jährlich Bericht.
@@ -812,31 +841,17 @@ rer Verwaltungseinheiten pro forma oder effektiv in Rechnung gestellt werden.
 
 können untereinander und mit anderen Verwaltungseinheiten
 besondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
-
-22
-23
-24
-
-12
-
-SR 311.0
-SR 311.0
-Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 werden von dem in der Sachfrage federführenden Departement nach Anhörung der
 andern betroffenen Departemente entschieden. Die Beschlussfassung durch den
 Bundesrat bleibt vorbehalten.
+
 4 Diese Bestimmungen werden spätestens auf Grund des Evaluationsberichtes nach
 
 Artikel 65 RVOG überprüft.
 
 5. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
-Der Bundesratsbeschluss vom 7. Juli 197125 über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen
+Der Bundesratsbeschluss vom 7. Juli 197128 über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen
 nach Artikel 271 Ziffer 1 des Schweizerischen Strafgesetzbuches wird aufge-hoben.
 
 6. Abschnitt: Inkrafttreten
@@ -844,10 +859,10 @@ Art. 35
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 2 Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die
 
-Bundeskanzlei vom 5. Mai 199926 in Kraft.
+Bundeskanzlei vom 5. Mai 199929 in Kraft.
 
-25
-26
+28
+29
 
 [AS 1971 1053]
 SR 172.210.10. Diese V trat am 1. Juni 1999 in Kraft.
@@ -858,7 +873,7 @@ SR 172.210.10. Diese V trat am 1. Juni 1999 in Kraft.
 
 Organisation der Bundesverwaltung
 
-Anhang27
+Anhang30
 (Art. 6 Abs. 3)
 
 Liste der Verwaltungseinheiten der Bundesverwaltung
@@ -875,7 +890,7 @@ Préposé fédéral à la protection des données
 Incaricato federale della protezione dei dati
 Incumbensà federal per la protecziun da datas
 
-27
+30
 
 14
 
@@ -1076,7 +1091,7 @@ Uffizi federal da polizia
 Bundesamt für Zuwanderung, Integration und Auswanderung
 Office fédéral de l’immigration, de l’intégration et de l’émigration
 Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione
-Uffizi federal d’immigraziun, d’integraziun e d’emigraziun28
+Uffizi federal d’immigraziun, d’integraziun e d’emigraziun31
 Bundesamt für Metrologie und Akkreditierung
 Office fédéral de métrologie et d’accréditation
 Ufficio federale di metrologia e di accreditamento
@@ -1096,7 +1111,7 @@ Institut suisse de droit comparé
 Istituto svizzero di diritto comparato
 Institut svizzer da dretg cumparativ
 
-28
+31
 
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 
@@ -1128,11 +1143,11 @@ Generalsekretariat
 Secrétariat général
 Segreteria generale
 Secretariat general
-Direktion für Sicherheitspolitik29
+Direktion für Sicherheitspolitik32
 Direction de la politique de sécurité
 Direzione della politica di sicurezza
 Direcziun da la politica da securezza
-Direktion für Strategischen Nachrichtendienst30
+Direktion für Strategischen Nachrichtendienst33
 Direction du Renseignement stratégique
 Direzione del Servizio informazioni strategico
 Direcziun dal servetsch d’infurmaziuns strategic
@@ -1157,8 +1172,8 @@ Instruction supérieure des cadres de l’armée
 Istruzione superiore dei quadri dell’esercito
 Instrucziun superiura dal cader da l’armada
 
-29
-30
+32
+33
 
 Stabsstelle
 Stabsstelle

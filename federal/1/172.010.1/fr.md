@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20040101-fr-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20040201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 20 janvier 2004)
+du 25 novembre 1998 (Etat le 27 janvier 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -242,7 +242,10 @@ la gestion des ressources, assimilées à l’administration fédérale centrale
 
 juridique ainsi que leurs propres organes et constituent une entité comptable distincte.
 
-Section 2...
+Section 2
+
+...
+
 Art. 9 et 107
 
 6
@@ -789,22 +792,51 @@ l’autorisation de régler seul des affaires donnée au président de la Confé
 m. la coordination de l’information et de la communication.
 
 Section 2
-
-Autorisations prévues à l’art. 271, ch. 1, du code pénal20
-
+Autorisation de procéder à des actes pour un Etat étranger et pour
+des tribunaux internationaux20
 Art. 31
 1 Dans leur domaine, les départements et la Chancellerie fédérale décident des auto-
 
 risations de procéder pour un Etat étranger à des actes qui relèvent des pouvoirs publics, prévues à l’art. 271, ch. 1, du code pénal21 (CP).
+1bis Les autorisations selon l’art. 22 de l’arrêté fédéral du 21 décembre 1995 relatif à
+la coopération avec les tribunaux internationaux chargés de poursuivre les violations
+graves du droit international humanitaire22 sont octroyées par l’Office fédéral de la
+justice.23
 2 Les cas d’importance majeure, sur le plan politique ou autre, doivent être soumis
 
 au Conseil fédéral.
-3 Toutes les décisions doivent être communiquées à la Chancellerie fédérale, au Mi-
+3 Les décisions doivent être communiquées au Ministère public de la Confédération
 
-nistère public de la Confédération et aux départements concernés.
+et aux départements concernés.24
 
-Section 3...
-Art. 3222
+Section 3
+
+...
+
+Art. 3225
+
+20
+21
+22
+23
+24
+25
+
+12
+
+Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 19 déc. 2003, en vigueur depuis le
+1er fév. 2004 (RO 2004 433).
+RS 311.0
+RS 351.20
+Introduit par le ch. 2 de l'annexe à l'O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 433).
+Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 19 déc. 2003, en vigueur depuis le
+1er fév. 2004 (RO 2004 433).
+Abrogé par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
+
+Organisation du gouvernement et de l'administration. Ordonnance
+
+172.010.1
 
 Section 4
 Gestion par mandats de prestations et enveloppes budgétaires (GMEB)
@@ -816,26 +848,13 @@ Art. 33
 sées à l’art. 7, al. 3:
 a.
 
-20
-21
-22
-
-12
-
 se fondant sur le mandat de prestations du Conseil fédéral, le département
 responsable conclut avec les unités GMEB une convention annuelle sur les
 prestations. Si une partie seulement d’un office est régie conformément aux
-RS 311.0
-RS 311.0
-Abrogé par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
-
-Organisation du gouvernement et de l'administration. Ordonnance
-
-172.010.1
-
 principes GMEB, la conclusion de la convention peut être déléguée à
 l’office; l’approbation par le département de la convention sur les prestations
 est alors réservée;
+
 b.
 
 les unités GMEB présentent un rapport chaque année;
@@ -862,9 +881,19 @@ Abrogation du droit en vigueur
 Art. 34
 L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départements et à
 la chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code
-pénal23 est abrogé.
+pénal26 est abrogé.
+
+26
+
+[RO 1971 1053]
+
+13
+
+172.010.1
 
 Section 6
+
+Organisation de l'administration fédérale
 
 Entrée en vigueur
 
@@ -874,21 +903,18 @@ Art. 35
 1999.
 2 Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai
 
-1999 sur l’organisation de la chancellerie fédérale24.
+1999 sur l’organisation de la chancellerie fédérale27.
 
-23
-24
+27
 
-[RO 1971 1053]
+14
+
 RS 172.210.10. Cette ordonnance entre en vigueur le 1er juin 1999.
 
-13
+Organisation du gouvernement et de l'administration. Ordonnance
 
 172.010.1
-
-Organisation de l'administration fédérale
-
-Annexe25
+Annexe28
 (art. 6, al. 3)
 
 Liste des unités de l’administration fédérale
@@ -905,9 +931,7 @@ Eidgenössischer Datenschutzbeauftragter
 Incaricato federale della protezione dei dati
 Incumbensà federal per la protecziun da datas
 
-25
-
-14
+28
 
 Mise à jour selon l’art. 17 al. 4 de l’O du 14 juin 1999 sur l’organisation du DFE
 (RS 172.216.1), le ch. 2 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du DETEC
@@ -921,13 +945,15 @@ DFF (RS 172.215.1), l’art. 13 ch. 1 de l’O du 28 sept. 2001 sur l’organisa
 suisse des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 2002
 (RO 2002 1155), du 21 août 2002 (RO 2002 2827), le ch. II 1 de l’O du 25 juin 2003
 (RO 2003 2122), l’annexe à l’O du 7 mars 2003 sur l’organisation du DDPS
-(RS 172.214.1), l'art. 2 de l'O du 19 déc. 2003 (RO 2004 301) et le ch. II 1 de l'annexe
-à l'O du 19 nov. 2003 sur le domaine des EPF, en vigueur depuis le 1er janv. 2004
+(RS 172.214.1), l’art. 2 de l’O du 19 déc. 2003 (RO 2004 301) et le ch. II 1 de l’annexe
+à l’O du 19 nov. 2003 sur le domaine des EPF, en vigueur depuis le 1er janv. 2004
 ( RS 414.110.3).
 
-Organisation du gouvernement et de l'administration. Ordonnance
+15
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 B. Départements:
 Die Departemente:
@@ -969,11 +995,11 @@ Präsenz Schweiz
 Presenza Svizzera
 Preschientscha Svizra
 
-15
+16
+
+Organisation du gouvernement et de l'administration. Ordonnance
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 Département fédéral de l’intérieur
 Eidgenössisches Departement des Innern
@@ -1017,11 +1043,11 @@ Bundesamt für Militärversicherung
 Ufficio federale dell’assicurazione militare
 Uffizi federal d’assicuranza militara
 
-16
-
-Organisation du gouvernement et de l'administration. Ordonnance
+17
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Groupement de la science et de la recherche
 Gruppe für Wissenschaft und Forschung
@@ -1062,11 +1088,11 @@ Eidgenössische Materialprüfunga- und Forschungsanstalt
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
 
-17
+18
+
+Organisation du gouvernement et de l'administration. Ordonnance
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 (IFAEPE)
@@ -1101,22 +1127,22 @@ Uffizi federal da polizia
 Office fédéral de l’immigration, de l’intégration et de l’émigration
 Bundesamt für Zuwanderung, Integration und Auswanderung (IMES)
 Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione
-Uffizi federal d’immigraziun, d’integraziun e d’emigraziun26
+Uffizi federal d’immigraziun, d’integraziun e d’emigraziun29
 Office fédéral de métrologie et d’accréditation
 Bundesamt für Metrologie und Akkreditierung
 Ufficio federale di metrologia e di accreditamento
 Uffizi federal da metrologia e d’accreditaziun
 
-26
-
-18
+29
 
 La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
 15 juin 1998 sur les publications officielles (RS 170.512.1).
 
-Organisation du gouvernement et de l'administration. Ordonnance
+19
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Office fédéral des réfugiés
 Bundesamt für Flüchtlinge
@@ -1148,26 +1174,26 @@ Secrétariat général
 Generalsekretariat
 Segreteria generale
 Secretariat general
-Direction de la politique de sécurité27
+Direction de la politique de sécurité30
 Direktion für Sicherheitspolitik
 Direzione della politica di sicurezza
 Direcziun da la politica da securezza
-Direction du Renseignement stratégique28
+Direction du Renseignement stratégique31
 Direktion für Strategischen Nachrichtendienst
 Direzione del Servizio informazioni strategico
 Direcziun dal servetsch d’infurmaziuns strategic
 
-27
-28
+30
+31
+
+20
 
 état-major
 état-major
 
-19
+Organisation du gouvernement et de l'administration. Ordonnance
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 Office de l’auditeur en chef
 Oberauditorat
@@ -1210,11 +1236,11 @@ Bundesamt für Führungs-, Telematik- und Ausbildungssysteme
 Ufficio federale dei sistemi di condotta, telematici e d’istruzione
 Uffizi federal per sistems da cumond, da telematica e d’instrucziun
 
-20
-
-Organisation du gouvernement et de l'administration. Ordonnance
+21
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Office fédéral des systèmes d’armes, des véhicules et du matériel
 Bundesamt für Waffensysteme, Fahrzeuge und Material
@@ -1257,11 +1283,11 @@ Eidgenössische Steuerverwaltung
 Amministrazione federale delle contribuzioni
 Administraziun federala da taglia
 
-21
+22
+
+Organisation du gouvernement et de l'administration. Ordonnance
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 Administration fédérale des douanes
 Eidgenössische Zollverwaltung
@@ -1298,11 +1324,11 @@ Pensionskasse des Bundes PUBLICA
 Cassa pensioni della Confederazione PUBLICA
 Cassa federala da pensiun PUBLICA
 
-22
-
-Organisation du gouvernement et de l'administration. Ordonnance
+23
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 Département fédéral de l’économie
 Eidgenössisches Volkswirtschaftsdepartement
@@ -1348,11 +1374,11 @@ Wettbewerbskommission
 Commissione della concorrenza
 Cummissiun da concurrenza
 
-23
+24
+
+Organisation du gouvernement et de l'administration. Ordonnance
 
 172.010.1
-
-Organisation de l'administration fédérale
 
 Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication
@@ -1399,11 +1425,11 @@ Bundesamt für Raumentwicklung
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
 
-24
-
-Organisation du gouvernement et de l'administration. Ordonnance
+25
 
 172.010.1
+
+Organisation de l'administration fédérale
 
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
@@ -1435,10 +1461,4 @@ Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
 Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
 
-25
-
-172.010.1
-
 26
-
-Organisation de l'administration fédérale
