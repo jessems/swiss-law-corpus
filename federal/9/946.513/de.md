@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Interkantonale Vereinbarung vom 23. Oktober 1998 zum Abbau technischer Handelshemmnisse (IVTH)"
 short: "IVTH"
 lang: "de"
-version: "2003-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030204-de-pdf-a.pdf"
+version: "2003-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030408/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030408-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Abbau technischer Handelshemmnisse
 946.513
 
 (IVTH)
-vom 23. Oktober 1998 (Stand am 4. Februar 2003)
+vom 23. Oktober 1998 (Stand am 8. April 2003)
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -78,7 +78,9 @@ c.
 
 Aussenhandel
 
-Technische Normen: Nicht rechtsverbindliche, durch normenschaffende Organisationen aufgestellte Regeln, Leitlinien oder Merkmale, welche insbesondere die Herstellung, die Beschaffenheit, die Eigenschaften, die Verpakkung oder die Beschriftung von Produkten oder die Prüfung oder die Konformitätsbewertungen betreffen.3
+Technische Normen: Nicht rechtsverbindliche, durch normenschaffende
+Organisationen aufgestellte Regeln, Leitlinien oder Merkmale, welche insbesondere die Herstellung, die Beschaffenheit, die Eigenschaften, die Verpackung oder die Beschriftung von Produkten oder die Prüfung oder die
+Konformitätsbewertungen betreffen.3
 
 2. Abschnitt: Interkantonales Organ
 Art. 3
@@ -264,7 +266,7 @@ Abbau technischer Handelshemmnisse – Interkant. Vereinbarung
 946.513
 
 Beitritte
-(Stand 30. Nov. 2002)
+(Stand 08. April 2003)
 Kanton
 
 Datum des Beitrittes
@@ -288,7 +290,9 @@ Appenzell Innerrhoden
 St. Gallen
 Graubünden
 Aargau
+Thurgau
 Tessin
+Neuenburg
 Genf
 
 23.11.2001
@@ -308,7 +312,9 @@ Genf
 11.01.2001
 23.05.2000
 27.06.2000
+02.03.2003
 05.11.2001
+07.01.2003
 25.07.2001
 
 04.02.2003
@@ -328,8 +334,16 @@ Genf
 04.02.2003
 04.02.2003
 04.02.2003
+08.04.20036
 04.02.2003
+08.04.20037
 04.02.2003
+
+6
+7
+
+AS 2003 625
+AS 2003 625
 
 5
 

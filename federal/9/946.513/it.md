@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Concordato intercantonale del 23 ottobre 1998 concernente l'eliminazione degli ostacoli tecnici al commercio (CIOTC)"
 short: "CIOTC"
 lang: "it"
-version: "2003-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030204-it-pdf-a.pdf"
+version: "2003-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030408/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030408-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ al commercio
 946.513
 
 (CIOTC)
-del 23 ottobre 1998 (Stato 4 febbraio 2003)
+del 23 ottobre 1998 (Stato 8 aprile 2003)
 
 Sezione 1: Disposizioni generali
 Art. 1
@@ -35,7 +35,9 @@ la cooperazione fra i Cantoni;
 
 b.
 
-l’organizzazione dell’autorità intercantonale per gli ostacoli tecnici al commercio (autorità intercantonale), come pure i suoi compiti e le sue competenze;
+l’organizzazione dell’autorità intercantonale per gli ostacoli tecnici al
+commercio (autorità intercantonale), come pure i suoi compiti e le sue
+competenze;
 
 c.
 
@@ -51,7 +53,8 @@ a.
 ostacoli tecnici al commercio: gli ostacoli allo scambio transfrontaliero di
 prodotti che risultano da prescrizioni o norme tecniche divergenti,
 dall’applicazione divergente di tali prescrizioni o norme, o dal mancato
-riconoscimento segnatamente di esami, di valutazioni della conformità, registrazioni o di omologazioni;1
+riconoscimento segnatamente di esami, di valutazioni della conformità,
+registrazioni o di omologazioni;1
 
 b.
 
@@ -182,8 +185,9 @@ Principi
 
 1 Su domanda di un Cantone o dell’ufficio, l’autorità intercantonale emana direttive
 
-intese ad armonizzare l’esecuzione di prescrizioni relative all’immissione in commercio di prodotti, sempre che la Confederazione ne abbia affidato l’esecuzione ai
-Cantoni.
+intese ad armonizzare l’esecuzione di prescrizioni relative all’immissione in
+commercio di prodotti, sempre che la Confederazione ne abbia affidato l’esecuzione
+ai Cantoni.
 2 Queste direttive sono vincolanti per i Cantoni.
 
 Art. 8
@@ -274,7 +278,7 @@ membri, mediante pubblicazione della loro adesione nel medesimo organo.
 Adottato dalla Conferenza dei Governi cantonali a Berna il 23 ottobre 1998.
 
 Adesioni
-(Stato 30 nov. 2002)
+(Stato 08 aprile 2003)
 Cantoni
 
 Data dell’adesione
@@ -298,7 +302,9 @@ Appenzello Interno
 San Gallo
 Grigioni
 Argovia
+Turgovia
 Ticino
+Neuchâtel
 Ginevra
 
 23.11.2001
@@ -318,7 +324,9 @@ Ginevra
 11.01.2001
 23.05.2000
 27.06.2000
+02.03.2003
 05.11.2001
+07.01.2003
 25.07.2001
 
 04.02.2003
@@ -338,8 +346,16 @@ Ginevra
 04.02.2003
 04.02.2003
 04.02.2003
+08.04.20036
 04.02.2003
+08.04.20037
 04.02.2003
+
+6
+7
+
+RU 2003 625
+RU 2003 625
 
 5
 
