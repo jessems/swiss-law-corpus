@@ -4,8 +4,8 @@ sr: "946.208.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/430"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2002-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20021120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20021120-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ Verordnung
 
 946.208.2
 
-vom 2. Oktober 2000 (Stand am 24. Dezember 2002)
+vom 2. Oktober 2000 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021 über
+die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG),2
 verordnet:
 
 Art. 1
@@ -27,12 +28,14 @@ Verbot der Lieferung von Rüstungsmaterial
 1 Die Lieferung, der Verkauf und die Vermittlung von Rüstungsgütern und dazuge-
 
 hörigem Material, einschliesslich Waffen, Munition und militärische Ausrüstungsgüter sowie Zubehör und Ersatzteile dafür, an Myanmar ist verboten.
-2 Ebenfalls verboten sind die Lieferung, der Verkauf und die Vermittlung von Gü-
+2
 
-tern nach Anhang 1, die zur internen Repression oder für terroristische Zwecke benützt werden können, an Myanmar.
+Ebenfalls verboten sind die Lieferung, der Verkauf und die Vermittlung von
+Gütern nach Anhang 1, die zur internen Repression oder für terroristische Zwecke
+benützt werden können, an Myanmar.
 3 Die Absätze 1 und 2 gelten nur so weit, als nicht das Güterkontrollgesetz vom
 
-13. Dezember 19962 sowie das Kriegsmaterialgesetz vom 13. Dezember 19963 und
+13. Dezember 19963 sowie das Kriegsmaterialgesetz vom 13. Dezember 19964 und
 deren Ausführungsverordnungen anwendbar sind.
 Art. 2
 
@@ -50,7 +53,25 @@ sonstwie direkt oder indirekt zur Verfügung zu stellen.
 werten können zum Schutze schweizerischer Interessen ausnahmsweise bewilligt
 werden. Das seco entscheidet nach Rücksprache mit der Politischen Direktion des
 Eidgenössischen Departementes für auswärtige Angelegenheiten und der Eidgenössischen Finanzverwaltung über solche Ausnahmen.
+
+AS 2000 2648
+1
+SR 946.231
+2
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3966).
+3
+SR 946.202
+4
+SR 514.51
+
+1
+
+946.208.2
+
 Art. 3
+
+Aussenhandel
 
 Meldepflicht
 
@@ -58,21 +79,6 @@ Meldepflicht
 
 nehmen ist, dass sie unter die Sperre nach Artikel 2 Absatz 1 fallen, müssen diese
 dem seco unverzüglich melden.
-
-AS 2000 2648
-1
-SR 101
-2
-SR 946.202
-3
-SR 514.51
-
-1
-
-946.208.2
-
-Aussenhandel
-
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Höhe
 
 der gesperrten Gelder enthalten.
@@ -87,7 +93,7 @@ Sicherheitskräfte Myanmars sowie deren Familien verboten.
 2 Das Bundesamt für Ausländerfragen kann Ausnahmen gewähren aus erwiesenen
 
 humanitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien, internationalen Konferenzen oder an einem politischen Dialog betreffend Myanmar
-oder zur Wahrung schweizerischer Interessen.4
+oder zur Wahrung schweizerischer Interessen.5
 Art. 5
 
 Begriffsbestimmungen
@@ -96,158 +102,71 @@ In dieser Verordnung bedeuten:
 a.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel,
-Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
-Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
-Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen
+und jedes andere Finanzierungsinstrument für Exporte;
 
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten.
 
-Art. 6
+Art. 5a6
 
-Strafbestimmungen
+Kontrolle
 
-1 Wer vorsätzlich gegen eine Bestimmung dieser Verordnung verstösst, wird mit
+1 Das seco führt die Kontrollen durch.
+2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 
-Haft oder Busse bis zu 500 000 Franken bestraft.
-2 Bei Fahrlässigkeit beträgt die Busse bis zu 50 000 Franken.
-3 Der Versuch ist strafbar.
-4 Die Strafverfolgung verjährt in fünf Jahren.
-5 Das Verwaltungsstrafrechtsgesetz vom 22. März 19745 findet Anwendung. Ver-
-
-stösse werden vom seco verfolgt und beurteilt.
-6 Das seco kann Güter nach Artikel 1 sowie Transportmittel, welche diese Güter
-
-befördern, beschlagnahmen oder einziehen.
-
-4
 5
+6
 
 2
 
 Fassung gemäss Ziff. I der V vom 30. Sept. 2002 (AS 2002 3126).
-SR 313.0
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3966).
 
 Massnahmen gegenüber Myanmar
 
+Art. 67
+
 946.208.2
 
-7 Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes vom
+Strafbestimmungen
 
-1. Oktober 19256, des Kriegsmaterialgesetzes vom 13. Dezember 19967 oder des
-Güterkontrollgesetzes vom 13. Dezember 19968 vor, so gelten, vorbehältlich der
-Widerhandlungen gegen die Meldepflicht nach Artikel 3, ausschliesslich die Strafbestimmungen des betreffenden Gesetzes.
-Art. 7
+1 Wer gegen die Artikel 1, 2 und 4 dieser Verordnung verstösst, wird nach Artikel 9
 
-Zusammenarbeit mit ausländischen Behörden
-und den Vereinten Nationen
+des Embargogesetzes bestraft.
+2 Wer
 
-1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
+gegen Artikel 3 dieser Verordnung verstösst, wird nach Artikel 10 des
+Embargogesetzes bestraft.
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
-können mit den ausländischen Behörden und den Vereinten Nationen zusammenarbeiten.
-2 Sie können die ausländischen Behörden sowie die Vereinten Nationen namentlich
+verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-um Herausgabe der für den Vollzug dieser Verordnung erforderlichen Daten ersuchen. Zu diesem Zweck können sie ihnen Daten bekannt geben über gesperrte Gelder und Konten, über Beschaffenheit, Menge, Bestimmungs- und Verwendungsort,
-Verwendungszweck, Empfänger der Güter, Bestandteile und Technologien sowie an
-deren Herstellung, Lieferung oder Vermittlung beteiligte Personen, sofern die ausländischen Behörden oder die Vereinten Nationen:
-a.
+Art. 7–108
+Art. 119
 
-an das Amtsgeheimnis gebunden sind;
+Inkrafttreten
 
-b.
+Diese Verordnung tritt am 3. Oktober 2000 in Kraft.
 
-zusichern, dass die Daten ausschliesslich zur Beschaffung der gewünschten
-Informationen verwendet werden.
-
-Art. 8
-
-Amtshilfe zu Gunsten ausländischer Behörden
-und der Vereinten Nationen
-
-1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
-
-können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
-Artikel 7 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:
-
-6
 7
 8
+9
 
-a.
-
-die Daten im Zusammenhang mit der Verhütung oder Verfolgung von strafbaren Handlungen benötigt;
-
-b.
-
-an das Amtsgeheimnis gebunden ist;
-
-c.
-
-bestätigt, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht wegen der Art der Straftat
-ausgeschlossen wäre; das seco entscheidet im Einvernehmen mit dem Bundesamt für Justiz;
-
-d.
-
-zusichert, dass die Daten ausschliesslich für Massnahmen nach dieser Verordnung verwendet und nicht weitergeleitet werden; und
-
-e.
-
-Gegenrecht hält.
-
-SR 631.0
-SR 514.51
-SR 946.202
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3966).
+Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3966).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3966).
 
 3
 
 946.208.2
 
 Aussenhandel
-
-2 Das Rechtshilfegesetz vom 20. März 19819 (IRSG) bleibt vorbehalten. Embargo-
-
-verletzungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte
-im Sinne von Artikel 3 Absatz 3 IRSG.
-Art. 9
-
-Verwendung von Daten
-
-1 Die schweizerischen Behörden dürfen die Daten, die im Zusammenhang mit dieser
-
-Verordnung anfallen, nur zum Vollzug dieser Verordnung verwenden.
-2 Vorbehalten bleibt die Verwendung in einem anderen Strafverfahren, sofern kon-
-
-krete Anhaltspunkte bestehen, dass die Daten in diesem Verfahren Aufschluss geben
-können.
-Art. 10
-
-Nachführung der Anhänge und Verlängerung der Geltungsdauer
-
-Das Eidgenössische Volkswirtschaftsdepartement kann die Anhänge 1 und 2 nach
-Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten
-sowie dem Eidgenössischen Finanzdepartement nachführen und die Geltungsdauer
-dieser Verordnung um eine befristete Zeitspanne verlängern.
-Art. 11
-
-Inkrafttreten und Geltungsdauer
-
-1 Diese Verordnung tritt am 3. Oktober 2000 in Kraft und gilt bis zum 3. Oktober
-
-2002.
-2 Die Geltungsdauer wird bis zum 3. Oktober 2003 verlängert.10
-
-9
-10
-
-4
-
-SR 351.1
-Eingefügt durch Ziff. I der V vom 30. Sept. 2002 (AS 2002 3126).
-
-Massnahmen gegenüber Myanmar
-
-946.208.2
 
 Anhang 1
 (Art. 1 Abs. 2)
@@ -309,11 +228,11 @@ hergestellten – und speziell hierfür ausgelegte Bauteile
 Angreifern unter Strom gesetzt zu werden, sowie speziell für diesen Zweck
 ausgelegte oder angepasste Bauteile
 
-5
+4
+
+Massnahmen gegenüber Myanmar
 
 946.208.2
-
-Aussenhandel
 
 20. Akustikgeräte, die nach Angaben des Herstellers oder Lieferanten zur Niederschlagung von Aufständen geeignet sind, sowie speziell hierfür ausgelegte Bauteile
 21. Fussschellen, Fussketten, Fesseln und Elektroschock-Gürtel, die speziell für
@@ -343,11 +262,11 @@ handelt.
 28. Nachtsicht- und Wärmebildgeräte und Bildverstärkerröhren oder Festkörpersensoren hierfür
 29. Explosivladungen mit linearer Schneidwirkung
 
-6
-
-Massnahmen gegenüber Myanmar
+5
 
 946.208.2
+
+Aussenhandel
 
 30. Explosivstoffe und dazugehörige Stoffe wie folgt:
 – Amatol
@@ -360,53 +279,65 @@ Massnahmen gegenüber Myanmar
 31. Software, die speziell für die aufgeführten Ausrüstungen entwickelt wurde,
 und Technologie, die für die aufgeführten Ausrüstungen erforderlich ist
 
-7
+6
 
 946.208.2
 
-Aussenhandel
+Massnahmen gegenüber Myanmar
 
-Anhang 211
-(Art. 2 Abs. 1 und 2 sowie Art. 4 Abs. 1)
+Anhang 2
+(Art. 2 Abs. 1 und 2 sowie Art. 4)
 
 Liste der Personen, gegen die sich die Massnahmen
 nach den Artikeln 2 und 4 richten
-(*: Neue Namen per 20. November 2002)
 1. Staatsrat für Frieden und Entwicklung (SPDC):
 Oberbefehlshaber der Streitkräfte
 General Than Shwe
-Stellvertretender Oberbefehlshaber
-der Streitkräfte General Maung Aye
-General Khin Nyunt
-Generalleutnant Thura Shwe Mann
-Generalleutnant Ye Myint
-Generalleutnant Aung Htwe
-Generalleutnant Khin Maung Than
-Generalleutnant Maung Bo
-Generalleutnant Soe Win
+General Maung Aye
+Generalleutnant Khin Nyunt
+Generalleutnant Tin Oo
+Generalleutnant Win Myint
+Konteradmiral Nyunt Thein
+Brigadegeneral Kyaw Than
+Generalmajor Aung Htwe
+Generalmajor Ye Myint
+Generalmajor Khin Maung Than
 Generalleutnant Kyaw Win
-Generalleutnant Thein Sein
-Generalleutnant (Thiha Thura)
-Tin Aung Myint Oo
-Generalleutnant Tin Aye
+Generalmajor Thein Sein
+Generalmajor Thura Thiha Thura
+Sit Maung
+Brigadegeneral Thura Shwe Mann
+Brigadegeneral Myint Aung
+Brigadegeneral Maung Bo
+Brigadegeneral Thiha Thura Tin
+Aung Myint Oo
+Brigadegeneral Soe Win
+Brigadegeneral Tin Aye
 
 Präsident, auch Ministerpräsident
 und Verteidigungsminister
 (2.2.1933, Kyaukse)
-Vizepräsident
-(25.12.1937, Kon Balu)
-Erster Sekretär und politischer Berater
-(11.10.1939, Kyauktan)
-Stabschef und Koordinator für Sondereinsätze
-Sondereinsätze 1
-Sondereinsätze 2
-Sondereinsätze 3
-Sondereinsätze 4
-Chef der Luftverteidigung
-Chef der Ausbildung der Streitkräfte
-Generaladjutant
-Generalquartiermeister
-Chef des militärischen Beschaffungswesens und Leiter der UMEH
+Vizepräsident (25.12.1937,
+Kon Balu)
+Erster Sekretär (11.10.1939,
+Kyauktan)
+Zweiter Sekretär (13.5.1933)
+Dritter Sekretär
+Oberbefehlshaber der Flotte
+Oberbefehlshaber der Luftwaffe
+(14.6.1941, Bago)
+Befehlshaber West
+Befehlshaber Mitte
+Befehlshaber Yangon
+Befehlshaber Nord
+Befehlshaber Triangle-Region
+Befehlshaber Küste
+Befehlshaber Südwest
+Befehlshaber Südost (10.2.1932)
+Befehlshaber Ost
+Befehlshaber Nordost
+Befehlshaber Nordwest
+Befehlshaber Süd
 
 2. Ehemalige Mitglieder des SLORC:
 Generalleutnant Phone Myint (5.1.1931)
@@ -415,94 +346,34 @@ Generalleutnant Sein Aung (11.11.1931)
 Generalleutnant Chit Swe (18.1.1932)
 Generalleutnant Mya Thin (31.12.1931)
 Generalleutnant Kyaw Ba (7.6.1932)
-Generalleutnant Tun Kyi (1.5.1938)
-Generalleutnant Myo Nyunt (30.9.1930)
-Generalleutnant Maung Thint (28.5.1932)
-11
 
-8
-
-Fassung gemäss Ziff. I der V des EVD vom 19. Nov. 2002 (AS 2002 4350).
-
-946.208.2
-
-Massnahmen gegenüber Myanmar
-
-Generalleutnant Aye Thoung (13.3.1930)
-Generalleutnant Kyaw Min (22.6.1932, Hanzada)
-Generalleutnant Maung Hla
-Generalmajor Soe Myint
-Generalleutnant Myint Aung
-3. Ehemalige Mitglieder des SPCD:
-Kapitän zur See Nyunt Thein
-Generalmajor Kyaw Than
-
-Ehemaliger Oberbefehlshaber der Flotte
-Ehemaliger Oberbefehlshaber der Luftwaffe (14.6.1941, Bago)
-
-4. Regionale Befehlshaber:
-Generalmajor Myint Swe
-Brigadegeneral Ye Myint
-*Brigadegeneral Maung Oo
-*Brigadegeneral Maung Maung Swe
-*Brigadegeneral Khin Maung Myint
-*Brigadegeneral Khin Zaw
-*Brigadegeneral Thar Aye
-*Brigadegeneral Htay Oo
-*Brigadegeneral Thura Myint Aung
-*Brigadegeneral Myint Hlaing
-*Brigadegeneral Soe Naing
-*Brigadegeneral Aung Min
-
-Befehlshaber Yangoon
-Befehlshaber Mitte
-Befehlshaber West
-Befehlshaber Nord
-Befehlshaber Ost
-Befehlshaber Triangle
-Befehlshaber Küste
-Befehlshaber Südwest
-Befehlshaber Südost
-Befehlshaber Nordost
-Befehlshaber Nordwest
-Befehlshaber Süd
-
-5. Stellvertretende Regionale Befehlshaber:
-Brigadegeneral Nay Win
-Brigadegeneral Tin Latt
-Oberst Myint Aung
-Brigadegeneral San Thein
-*Brigadegeneral San Tun
-Brigadegeneral Soe Myint
-
-*Brigadegeneral Myo Hla
-Brigadegeneral Tint Swe
-Brigadegeneral Aung Thein
-Brigadegeneral Thura Maung Ni
-Brigadegeneral Hsan Hsint
-Oberst Myint Aung
-
-Befehlshaber Mitte
-Befehlshaber Küste
-Befehlshaber Ost
-Befehlshaber Nordost
-Befehlshaber Nord
-Befehlshaber Nordwest, ehemaliger
-Stellvertretender Regionaler Befehlshaber Nord
-Befehlshaber Südost
-Befehlshaber Südwest
-Befehlshaber West
-Befehlshaber Süd
-Befehlshaber Rangoon
-Befehlshaber Triangle
-
-9
+7
 
 946.208.2
 
 Aussenhandel
 
-6. Weitere Befehlshaber, zuständig für Staaten/Provinzen:
+Generalleutnant Tun Kyi (1.5.1938)
+Generalleutnant Myo Nyunt (30.9.1930)
+Generalleutnant Maung Thint (25.8.1932)
+Genearalleutnant Aye Thoung (13.3.1930)
+Generalleutnant Kyaw Min (22.6.1932, Hanlada)
+Generalleutnant Maung Hla
+Generalmajor Soe Myint
+Generalleutnant Mying Aung
+3. Stellvertretende Regionale Befehlshaber:
+Brigadegeneral Aung Thein (West)
+Oberst Nay Win (Mitte)
+Oberst Hsan Hsint (Rangoon)
+Oberst Myint Swe (Triangle)
+Brigadegeneral Tin Latt (Küste)
+Oberst Tint Swe (Südwest)
+Brigadegeneral Aung Thein (Südost)
+Brigadegeneral Myint Thein (Ost)
+Brigadegeneral San Thein (Nordost)
+Brigadegeneral Soe Myint (Nordwest)
+Brigadegeneral Thura Maung Nyi (Süd)
+4. Weitere Befehlshaber, zuständig für Staaten/Provinzen:
 Oberst Thein Kyaing
 Oberst Aung Thwin
 Oberst Saw Khin Soe
@@ -513,66 +384,54 @@ Staat Chin
 Staat Karen
 Staat Kayah
 
-7. Minister:
+5. Ehemalige hochrangige Militärs:
+Oberst Thein Lwin
+Oberst Aye Myint Kyu
+Brigadegeneral Pyay Sone
+
+Ehemaliger Gebietsbefehlshaber
+Ehemaliger Stellvertretender
+Regionaler Befehlshaber
+Ehemaliger Regionaler Befehlshaber
+
+6. Minister:
+Vize-Admiral Maung Maung Khin
+Generalleutnant Tin Tun
+Generalleutnant Tin Hla
+
+8
+
+Stellvertretender Ministerpräsident
+(23.11.1929)
+Stellvertretender Ministerpräsident
+(28.3.1930)
+Stellvertretender Ministerpräsident,
+Minister für Militärfragen
+
+Massnahmen gegenüber Myanmar
+
 Generalmajor Nyunt Tin
 U Aung Thaung
-Generalmajor Saw Lwin
 Generalmajor Hla Myint Swe
 U Win Aung
 U Soe Tha
-Generalleutnant Tin Ngwe
-U Than Shwe
-*U Tin Win
+Vize-Admiral Tin Aye
+U Aung San
 U Pan Aung
 Brigadegeneral Lun Thi
 U Than Aung
 Generalmajor Ket Sein
-Brigadegeneral Pyi Sone
-*Generalmajor Thein Zaw
+Brigadegeneral Pyi Zon (Sone)
+Generalmajor Saw Lwin
+Brigadegeneral Win Tin
 
 U Khin Maung Thein
 U Aung Khin
 Generalmajor Saw Tun
 U Thaung
+U Win Sein
+U Saw Tun
 Generalmajor Kyi Aung
-Generalmajor Sein Htwa
-
-*Brigadegeneral Kyaw Hsan
-
-10
-
-Minister für Landwirtschaft und
-Bewässerung
-Minister für Industrie I
-Minister für Industrie II (1939)
-Minister für Verkehr
-Minister für Auswärtige Angelegenheiten (28.2.1944, Dawei)
-Minister für staatliche Planung und
-Wirtschaftsentwicklung
-Minister für Kooperativen
-Minister im Amt des Ministerpräsidenten
-Minister für Arbeit und früherer
-Botschafter in den USA
-Minister für Eisenbahnverkehr
-Minister für Energie
-Minister für Bildung
-Minister für Gesundheit
-Minister für Handel
-Minister für Hotels und Fremdenverkehr
-sowie Minister für Telekommunikations-, Post- und Telegrafendienste
-Minister für Finanzen und Staatseinnahmen (11.11.1934, Mandalay)
-Minister für religiöse Angelegenheiten
-Minister für Bauwesen
-Minister für Wissenschaft und Technik
-Minister für Kultur
-Minister für Einwanderung und Arbeitskräfte sowie Minister für Soziales,
-Fürsorge und Wiederansiedlung
-Minister für Information, früher stellvertretender Minister für Handel
-
-946.208.2
-
-Massnahmen gegenüber Myanmar
-
 Oberst Thein Nyunt
 
 Generalmajor Tin Htut
@@ -580,210 +439,214 @@ Brigadegeneral Thura Aye Myint
 U Aung Phone
 Oberst Tin Hlaing
 Brigadegeneral Ohn Myint
-Brigadegeneral Maung Maung Thein
-Generalleutnant Min Thein
-Brigadegeneral David Abel
 
-Minister für Fortschritte in den Grenzgebieten, nationale Bevölkerungsgruppen und Entwicklungsangelegenheiten
+946.208.2
+
+Minister für Landwirtschaft und
+Bewässerung
+Minister für Industrie I
+Minister für Verkehr
+Minister für auswärtige Angelegenheiten (28.2.1944, Dawei)
+Minister für staatliche Planung und
+Wirtschaftsentwicklung
+Minister für Arbeit
+Minister für Kooperativen
+Minister für Eisenbahnverkehr
+Minister für Energie
+Minister für Bildung
+Minister für Gesundheit
+Minister für Handel
+Minister für Hotels und Fremdenverkehr (1939)
+Minister für Telekommunikations-,
+Post- und Telegrafendienste
+(1935, Moulmein)
+Minister für Finanzen und Steuern
+11.11.1934, Mandalay)
+Minister für religiöse
+Angelegenheiten
+Minister für Bauwesen
+Minister für Wissenschaft und
+Technik
+Minister für Kultur (10.10.1940,
+Kyaukky)
+Minister für Einwanderung und
+Bevölkerung
+Minister für Information
+Minister für Fortschritte in den
+Grenzgebieten, nationale Bevölkerungsgruppen und Entwicklungsangelegenheiten
 Minister für Elektrizität
 Minister für Sport
 Minister für Forstwirtschaft
-Minister des Inneren
+Minister des Innern
 Minister für Bergbau
-Minister für Viehzucht und Fischerei
-Minister im Amt des SPDC-Präsidenten
-Minister im Amt des SPDC-Präsidenten
-– 28.2.1935, Maymyo
 
-8. Weitere Ernennungen im Fremdenverkehrsbereich:
+9
+
+946.208.2
+
+Generalmajor Sein Htwa
+Brigadegeneral Maung Maung Thein
+Generalleutnant Min Thein
+Brigadegeneral Lun Maung
+Generalmajor Tin Ngwe
+Brigadegeneral David Abel
+Generalmajor Saw Lwin
+
+Aussenhandel
+
+Minister für Soziales, Fürsorge und
+Wiederansiedlung
+Ministerium für Viehzucht und
+Fischerei
+Minister im Amt des SPDC-Präsidenten
+Minister im Amt des Ministerpräsidenten
+Minister im Amt des Ministerpräsidenten
+Minister im Amt des SPDC-Präsidenten (28.2.1935, Mamyo)
+Minister für Industrie II (1939)
+
+7. Weitere Amtsträger im Fremdenverkehrsbereich:
 Brigadegeneral Aye Myint Kyu
-U Aung Myint
+U Aung (Ohn) Myint
 Oberstleutnant Khin Maung Latt
-*U Myo Lwin
+U Naing Bwa
 
-Stellvertretender Minister für Hotels und
-Fremdenverkehr
-Büroleiter des Ministers für Hotels und
-Fremdenverkehr
-Generaldirektor im Ministrerium für
+Stellvertretender Minister für Hotels
+und Fremdenverkehr
+Büroleiter des Ministers für Hotels
+und Fremdenverkehr
+Generaldirektor im Ministerium für
 Hotels und Fremdenverkehr
 Stellvertretender Generaldirektor im
 Ministerium für Hotels und Fremdenverkehr
 
-9. Weitere höhere Offiziere im Verteidigungsministerium:
-Vize-Admiral Kyi Min
-*Brigadegeneral Myat Hein
-Oberst Khin Aung Myint
-Brigadegeneral Win Hlaing
-*Oberst Thein Tun
-*Oberst Hla Tun
-Oberst Than Htay
-Brigadegeneral Maung Nyo
-Brigadegeneral Kyaw Win
+8. Weitere höhere Offiziere im Verteidigungsministerium:
+Kapitän zur See Kyi Min
+Brigadegeneral Myint Swe
 Generalmajor Tin Ngwe
-Oberst Khin Maung Sann
-Generalmajor Thein Soe
+Brigadegeneral Thein Soe
+Brigadegeneral Lun Maung
+Brigadegeneral Khin Aung Myint
+Brigadegeneral Win Hlaing
+Oberst Than Htay
+Brigadegeneral Khi Win
+Brigadegeneral Aung Myint
+Brigadegeneral Chit Than
+Brigadegeneral Khin Maung Win
+Oberst Saw Hla
+Brigadegeneral Aung Kyi
+Brigadegeneral Maung Nyo
+10
 
-Oberbefehlshaber der Flotte. Ehefrau
-Daw Aye Aye
-Oberbefehlshaber der Luftwaffe
-Direktor für Öffentlichkeitsarbeit und
-psychologische Kriegsführung
-Geschäftsführender Direktor, Direktion
-militärisches Beschaffungswesen
-Direktor der Abteilung Fernmeldewesen
-Direktor der Abteilung Ausrüstung
-Direktor der Abteilung Nachschub und
-Transport
-Stellvertretender Generaladjutant
-Stellvertretender Generalquartiermeister
+Stabschef der Flotte
+Stabschef der Luftwaffe
 General im Amt für Personalfragen
-Oberst im Amt für Personalfragen
 Chef der Militärjustiz
-11
+Generalinspekteur
+Öffentlichkeitsarbeit und psychologische Kriegsführung
+Beschaffung
+Nachschub und Transport
+Artillerie und Panzertruppen
+Fernmeldewesen
+Ausrüstung
+Rüstungsindustrie
+Chef der Militärpolizei
+Militärische Ausbildung
+Stellvertretender Generaladjutant
 
 946.208.2
 
-Brigadegeneral Saw Hla
-*Konteradmiral Soe Thane
-Oberst Myint Swe
-*Oberstleutnant Zin Aye
-*Hauptmann Kyaw Naing Myint
-*Brigadegeneral Khi Yi
+Massnahmen gegenüber Myanmar
 
-Aussenhandel
+Brigadegeneral Kyaw Win
+Oberst Khin Maung Sann
 
-Chef der Militärpolizei
-Stabschef (Flotte)
-Stabschef (Luftwaffe)
-Oberst im Generalstab der Luftwaffe
-Direktion Beschaffung, Verteidigungsministerium
-Generaldirektor der Polizeikräfte von
-Myanmar (Birma) (früher Befehlshaber
-des MOMC 21 in Mong Mit)
+Stellvertretender Generalquartiermeister
+Oberst im Amt für Personalfragen
 
-10. Mitglieder des Amts des Chefs der militärischen Aufklärung (OCMI):
-Generalmajor Kyaw Win
-*Brigadegeneral Myint Zaw
-*Brigadegeneral Hla Aung
-*Brigadegeneral Kyaw Han
-*Oberst San Pwint
-*Major Shwe Moe
-*Oberstleutnant Khin Maung Thein
-Brigadegeneral Thein Swe
-Brigadegeneral Kyaw Thein
-Brigadegeneral Si Thu
-Oberstleutnant Than Aye
-Oberst Than Tun
-*Oberstleutnant Maung Htay
-Oberstleutnant Hla Min
+9. Mitglieder der Direktion für militärische Aufklärungsdienste (DDSI):
+Brigadegeneral Kyaw Win
+Oberstleutnant Sann Pwint
+Oberstleutnant Maung Than
+Oberstleutnant Tin Hla
+Oberstleutnant Nyan Lin
+Oberstleutnant Myint Aung Kyaw
+Oberstleutnant Ko Ko Maung
+Major Myo Lwin
 Kommandeur Ngwe Tun
-*Major Myo Khine
-*Hauptmann Ko Ko Oo
-Leutnant Htin Aung Kyaw
+Major Myo Khins
 Hauptmann Soe Than
+Leutnant Htin Aung Kyaw
+Hauptmann Moe Kyaw
+
+Stellvertretender Direktor
+Stellvertretender Direktor
+Stellvertretender Direktor
+Stellvertretender Direktor
+Stellvertretender Direktor
+Stellvertretender Direktor
+Stellvertretender Direktor
+Stellvertretender Direktor
+Leiter des Verbindungswesens,
+DDSI
+Stellvertretender Leiter des Verbindungswesens, DDSI
+Verbindungsoffizier, DDSI
+Verbindungsoffizier, DDSI
+Verbindungsoffizier, DDSI
+
+10. Amt für Strategische Studien (OSS):
+Oberst Thein Swe
+Oberst Kyaw Thein
+Oberst San Maung
+Oberst Than Tun
+Oberst Than Aye
+Oberstleutnant Tin Oo
+Oberstleutnant Hla Min
+Oberstleutnant Si Thu
+Oberstleutnant Than Aung
+Oberstleutnant Min Lwin
 
 Abteilungsleiter
 Abteilungsleiter
-
-11.11.1934, Mandalay
 Abteilungsleiter
-
 Abteilungsleiter
-
-Leiter des Verbindungswesens, OCMI
-Stellvertretender Leiter des
-Verbindungswesens, OCMI
-Verbindungsoffizier, OCMI
-Verbindungsoffizier, OCMI
-Verbindungsoffizier, OCMI
+Abteilungsleiter
+Offizier im Generalstab
+Offizier im Generalstab
+Offizier im Generalstab
+Offizier im Generalstab
+Offizier im Generalstab
 
 11. Ehemalige Regierungsmitglieder:
 Generalleutnant Thein Win
 Brigadegeneral Myo Thant
 U Kyin Maung Yin
 
+Ehemaliger Minister für Verkehr
+(1937)
+Ehemaliger Minister im Amt des
+Ministerpräsidenten
+Ehemaliger Minister im Amt des
+Stellvertretenden Ministerpräsidenten (9.4.1931)
+
+11
+
+946.208.2
+
 U Ohn Gyaw
+Generalmajor Kyaw Than
+Brigadegeneral Sein Win
+U Than Shwe
+Brigadegeneral Maung Maung
 
 12
 
-Ehemaliger Minister für Verkehr (1937)
-Ehemaliger Minister im Amt des
-Ministerpräsidenten
-Ehemaliger Minister im Amt des
-Stellvertretenden Ministerpräsidenten
-(9.4.1931)
-Ehemaliger Minister für Auswärtige
+Aussenhandel
+
+Ehemaliger Minister für auswärtige
 Angelegenheiten (3.3.1932)
-
-946.208.2
-
-Massnahmen gegenüber Myanmar
-
-Generalmajor Kyaw Than
-Brigadegeneral Sein Win
-Oberst Thein Lwin
-Oberst Aye Myint Kyu
-Brigadegeneral Pyay Sone
-
 Ehemaliger Minister für Handel
 Ehemaliger Minister für Sport
-Ehemaliger Gebietsbefehlshaber
-Ehemaliger stellvertretender Regionaler
-Befehlshaber
-Ehemaliger Regionaler Befehlshaber
-
-12. Ehemalige Regierungsmitglieder, die ab 2000 hinzukamen:
-Vize-Admiral Maung Maung Khin
-Generalleutnant Tin Tun
-Generalleutnant Win Myint
-Generalleutnant Tin Hla
-
-U Aung San
-Vize-Admiral Tin Aye
-Generalmajor Saw Lwin
-Brigadegeneral Win Tin
-U Win Sein
-Generalmajor Lun Maung
-*Brigadegeneral Kyaw Saw
-Brigadegeneral Maung Maung
-
-*Then Saw
-Brigadegeneral Chit Than
-*Brigadegeneral Aye Kyway
-
-Stellvertretender Ministerpräsident –
-23.11.1929
-Stellvertretender Ministerpräsident –
-28.3.1930
-Ehemaliger Dritter Sekretär des SPDC
-Ehemaliger Stellvertretender Ministerpräsident, Minister für Militärfragen und
-Generalquartiermeister
-Ehemaliger Minister für Kooperativen
-Ehemaliger Minister für Arbeit
-Ehemaliger Minister für Hotels und
-Fremdenverkehr – 1939
-Ehemaliger Minister für Telekommunikations-Post und Telegraphendienste
-Ehemaliger Minister für Kultur –
-10.10.1940 Kyaukkyi
 Ehemaliger Minister im Amt des
-Ministerpräsidenten
-Ehemaliger Minister für Information
-Ehemaliger Stellvertretender Regionaler
-Befehlshaber Süd und ehemaliger
-Minister im Amt des Vorsitzenden des
-SPDC
-Minister für Hotels und Fremdenverkehr
-– 1939
-Ehemaliger Regionaler Befehlshaber
-Triangle
-Ehemaliger Regionaler Befehlshaber
-Küste
-
-13
-
-946.208.2
-
-14
-
-Aussenhandel
+Ministerpräsidenten (14.12.1936)
+Ehemaliger Minister im Amt des
+Vorsitzenden des SPDC
