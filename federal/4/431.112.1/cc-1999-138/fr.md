@@ -4,18 +4,18 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/138"
 title: "Ordonnance du 13 janvier 1999 sur le recensement fédéral de la population de l'an 2000"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20000401-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 431.112.1
 Ordonnance
 sur le recensement fédéral de la population de l’an 2000
-du 13 janvier 1999 (Etat le 16 mai 2000)
+du 13 janvier 1999 (Etat le 21 octobre 2003)
 
 Le Conseil fédéral suisse,
-vu la loi du 26 juin 1998 sur le recensement fédéral de la population1;
+vu la loi fédérale du 26 juin 1998 sur le recensement fédéral de la population1;
 vu la loi fédérale du 9 octobre 1992 sur la statistique fédérale2 (LSF),
 arrête:
 
@@ -75,18 +75,7 @@ l’ensemble des logements;
 
 c.
 
-l’ensemble des
-d’habitation.
-
-bâtiments
-
-servant
-
-exclusivement
-
-ou
-
-partiellement
+l’ensemble des bâtiments servant exclusivement ou partiellement d’habitation.
 
 RO 1999 921
 1
@@ -101,9 +90,9 @@ RS 431.01
 Statistique
 
 2 La population résidante d’une commune comprend toutes les personnes qui ont
+
 leur domicile économique dans cette commune. L’annexe règle la détermination du
 domicile économique et du domicile civil.
-
 Art. 3
 
 Caractères de la population résidante
@@ -139,8 +128,8 @@ les désignations de personnes suivantes: le nom et le prénom.
 entreprises et des établissements (REE), d’autres caractères principaux sont déterminés, à savoir l’activité économique, la forme juridique et la taille de l’établissement,
 ainsi que les coordonnées de celui-ci ou de l’école.
 3 Le type du ménage collectif est relevé auprès des directions d’établissement, selon
-l’art. 11, al. 2, let. a.
 
+l’art. 11, al. 2, let. a.
 Art. 4
 
 Caractères des bâtiments et des logements
@@ -167,7 +156,7 @@ de pièces indépendantes situées à l’extérieur du logement, l’existence 
 cuisine, la surface, les conditions de propriété, de bail à loyer ou de bail à
 ferme, le loyer et le mode d’occupation;
 
-Recensement fédéral de la population - O
+Recensement fédéral de la population – O
 
 431.112.1
 
@@ -177,8 +166,7 @@ caractères auxiliaires: l’adresse du propriétaire ou de la gérance;
 
 d.
 
-désignations de personnes: les nom et prénom du propriétaire et ceux du
-détenteur du logement.
+désignations de personnes: les nom et prénom du propriétaire et ceux du détenteur du logement.
 
 Art. 5
 
@@ -257,6 +245,7 @@ en collaboration avec les cantons et le remettent à l’office fédéral d’ic
 Statistique
 
 4 L’office fédéral assiste les communes et les cantons dans ce travail et leur indique
+
 sous quelle forme les informations nécessaires doivent être fournies.
 5 Le répertoire d’adresses des bâtiments contient les informations suivantes:
 
@@ -326,8 +315,7 @@ Art. 8
 Logiciel des communes
 
 A partir du milieu de l’année 1999, l’office fédéral met gratuitement à la disposition
-des communes un logiciel servant à mettre à jour le répertoire d’adresses des bâtiments, à traiter et à standardiser les données tirées des registres des habitants, à
-fournir une aide pour former les ménages, à préimprimer les documents d’enquête, à
+des communes un logiciel servant à mettre à jour le répertoire d’adresses des bâtiments, à traiter et à standardiser les données tirées des registres des habitants, à fournir une aide pour former les ménages, à préimprimer les documents d’enquête, à
 contrôler leur retour ainsi qu’à établir les listes de contrôle et les bulletins de livraison.
 Art. 9
 
@@ -347,17 +335,16 @@ sondage privés. Ce relevé peut être effectué au moyen de questionnaires, sou
 d’interviews directes ou par téléphone. Il peut également être exécuté en combinaison avec un autre relevé statistique de l’office fédéral.
 4
 
-Recensement fédéral de la population - O
+Recensement fédéral de la population – O
 
 431.112.1
 
 3 Les informations recueillies lors du relevé de contrôle ne peuvent pas être utilisées
-
 pour harmoniser les registres des habitants au sens de l’art. 30 ni pour constituer un
 Registre fédéral des bâtiments et des logements au sens de l’art. 31.
 4 Les dispositions visant à garantir la protection des données qui figurent à la section
-3 sont applicables aux données du relevé de contrôle.
 
+3 sont applicables aux données du relevé de contrôle.
 Art. 11
 
 Obligation de renseigner
@@ -369,8 +356,12 @@ puis rendus.
 
 a.
 
-pour les questions s’adressant aux personnes: toutes les personnes physiques, pour elles-mêmes et pour les personnes qu’elles représentent légalement; si des personnes qui sont pensionnaires d’hospices, de homes et de
-ménages collectifs similaires ne sont pas en mesure de répondre elles-mêmes, cette obligation incombe à la direction de l’établissement où elles résident. Cette dernière répond à la question portant sur le type de ménage collectif;
+pour les questions s’adressant aux personnes: toutes les personnes physiques,
+pour elles-mêmes et pour les personnes qu’elles représentent légalement; si
+des personnes qui sont pensionnaires d’hospices, de homes et de ménages
+collectifs similaires ne sont pas en mesure de répondre elles-mêmes, cette
+obligation incombe à la direction de l’établissement où elles résident. Cette
+dernière répond à la question portant sur le type de ménage collectif;
 
 b.
 
@@ -383,17 +374,18 @@ des logements.
 3 Sont dispensés de l’obligation de renseigner les membres du personnel des ambassades, des consulats et des représentations permanentes d’Etats étrangers qui sont
 domiciliés en Suisse et titulaires d’une légitimation du Département fédéral des affaires étrangères (DFAE), ainsi que les membres de leurs familles.
 4 Les noms et prénoms des personnes incarcérées ou internées dans une clinique
-
 psychiatrique ne sont pas indiqués.
 5 Les personnes ayant plus d’un domicile sont tenues de remplir un questionnaire
 
 individuel à chaque domicile.
 6 Les personnes temporairement absentes le jour du relevé sont également tenues de
+
 fournir les informations requises.
 7 En fonction des développements techniques, l’office fédéral peut donner la possi-
 
 bilité à la population de remplir les questionnaires sur Internet. Il édicte les instructions et les directives nécessaires en temps utile.
 8 L’obligation de renseigner s’applique en règle générale également au relevé de
+
 contrôle. Si ce relevé est exécuté en combinaison avec un autre relevé statistique de
 l’office fédéral, conformément à l’art. 10, al. 2, l’obligation de renseigner est régie
 par les dispositions applicables à cet autre relevé.
@@ -412,7 +404,6 @@ Indemnité pour frais en cas de violation de l’obligation de renseigner
 
 sionné, l’autorité compétente doit adresser un rappel écrit à la personne concernée.
 2 Le coût du surcroît de travail occasionné est calculé sur la base d’un tarif horaire
-
 de 110 francs.
 3 L’indemnité pour frais est perçue:
 
@@ -455,6 +446,7 @@ Autorités compétentes
 
 1 Le relevé est exécuté sous la direction de l’office fédéral.
 2 Chaque canton désigne un service qui répond de la coordination de la préparation
+
 et de l’exécution du relevé sur le territoire cantonal et qui tient lieu de service de
 liaison entre les autorités communales et l’office fédéral.
 3 Le relevé s’opère par commune politique. En Thurgovie, il est exécuté par commune locale, pour autant que la réforme des communes ne soit pas achevée avant le
@@ -462,18 +454,18 @@ milieu de l’année 2000.
 4 Les communes répondent de l’exécution complète du relevé sur l’ensemble du territoire communal.
 5 Chaque commune désigne un service ou une personne qui répond de la préparation
 
-et de l’exécution du relevé, du contrôle et du complètement des documents d'enquête
-et des documents auxiliaires.
-6 Le relevé des membres du personnel d’organisations internationales qui sont domiciliés en Suisse et titulaires d’une légitimation du DFAE, ainsi que des membres de
-leurs familles, est effectué par l’office fédéral à l’aide du registre ORDIPRO du
-DFAE.
+et de l’exécution du relevé, du contrôle et du complètement des documents
+d’enquête et des documents auxiliaires.
 
 6
 
-Recensement fédéral de la population - O
+Recensement fédéral de la population – O
 
 431.112.1
 
+6 Le relevé des membres du personnel d’organisations internationales qui sont domiciliés en Suisse et titulaires d’une légitimation du DFAE, ainsi que des membres de
+leurs familles, est effectué par l’office fédéral à l’aide du registre ORDIPRO du
+DFAE.
 7 Les données concernant les membres du personnel des ambassades, des consulats
 
 et des représentations permanentes d’Etats étrangers qui sont domiciliés en Suisse et
@@ -493,8 +485,8 @@ agents recenseurs.
 
 naux.
 4 Il incombe aux cantons d’instruire les autorités communales. A cet effet, l’office
-fédéral met des moyens techniques à leur disposition.
 
+fédéral met des moyens techniques à leur disposition.
 Art. 16
 
 Coordonnées des bâtiments
@@ -504,6 +496,7 @@ Coordonnées des bâtiments
 communes lui transmettent les coordonnées des bâtiments d’habitation, des établissements et des écoles, ou compilent les données qui permettront à l’office fédéral de
 déterminer les coordonnées.
 2 L’office fédéral assiste les communes dans ce travail et leur indique sous quelle
+
 forme il désire recevoir les coordonnées et/ou les données en question.
 3 Les cantons peuvent transmettre les coordonnées des bâtiments de leurs communes
 
@@ -516,10 +509,18 @@ Information du public
 
 relevé, ainsi que des mesures prises en matière de protection des données. Il peut
 consulter des experts qui ne font pas partie de l’administration.
-2 Les cantons et les communes peuvent mettre sur pied leur propre campagne
+2 Les
+
+cantons et les communes peuvent mettre sur pied leur propre campagne
 d’information, à condition de la coordonner avec celle de l’office fédéral.
 
+7
+
+431.112.1
+
 Art. 18
+
+Statistique
 
 Préimpression des documents d’enquête
 
@@ -541,9 +542,6 @@ numéro de secteur de recensement;
 d.
 
 numéro de bâtiment;
-7
-
-431.112.1
 
 e.
 
@@ -557,13 +555,9 @@ g.
 
 nom et adresse du propriétaire ou de la gérance.
 
-Statistique
+Les coordonnées du service d’information, le délai de renvoi du bordereau et l’adresse à laquelle il doit être renvoyé doivent également être préimprimés.
+2 Les communes peuvent préimprimer sur les questionnaires individuels les caractères et les identificateurs suivants tirés de leurs registres:
 
-Les coordonnées du service d’information, le délai de renvoi du bordereau et
-l’adresse à laquelle il doit être renvoyé doivent également être préimprimés.
-2 Les communes peuvent préimprimer sur les questionnaires individuels les caractè-
-
-res et les identificateurs suivants tirés de leurs registres:
 a.
 
 numéro OFS de la commune;
@@ -617,6 +611,8 @@ commune d’établissement;
 m. date de naissance;
 n.
 
+8
+
 sexe;
 
 o.
@@ -630,6 +626,10 @@ nationalité(s);
 q.
 
 pour les étrangers, le type d’autorisation. L’al. 3 est réservé.
+
+Recensement fédéral de la population – O
+
+431.112.1
 
 3 Il est interdit de préimprimer la mention des statuts d’étrangers suivants:
 
@@ -648,9 +648,6 @@ autre statut.
 4 Les communes peuvent préimprimer sur les questionnaires de ménage les caractè-
 
 res et les identificateurs suivants tirés de leurs registres:
-
-8
-
 a.
 
 numéro OFS de la commune;
@@ -667,8 +664,6 @@ d.
 
 numéro de bâtiment;
 
-Recensement fédéral de la population - O
-
 e.
 
 numéro de ménage ou numéro de logement;
@@ -676,8 +671,6 @@ numéro de ménage ou numéro de logement;
 f.
 
 code du ménage collectif;
-
-431.112.1
 
 g.
 
@@ -746,6 +739,11 @@ sexe;
 j.
 
 état civil;
+9
+
+431.112.1
+
+Statistique
 
 k.
 
@@ -779,12 +777,6 @@ e.
 
 adresse;
 
-9
-
-431.112.1
-
-Statistique
-
 f.
 
 nom et prénom de la personne de référence dans le ménage (à l’aide des caractères suivants: numéro de la personne principale et catégorie de personnes);
@@ -800,15 +792,12 @@ Art. 19
 
 Envoi et distribution des imprimés pour le relevé
 
-1 L’office fédéral envoie par la poste les imprimés pour le recensement des bâtiments
+1 L’office fédéral envoie par la poste les imprimés pour le recensement des bâti-
 
-et des logements en novembre 2000, soit aux propriétaires ou à leurs représentants,
-soit aux communes qui en ont fait la demande expresse.
+ments et des logements en novembre 2000, soit aux propriétaires ou à leurs représentants, soit aux communes qui en ont fait la demande expresse.
 2 Ces communes envoient en temps utile les imprimés pour le recensement des bâtiments et des logements aux propriétaires ou à leurs représentants par la poste, ou les
 font distribuer par les agents recenseurs.
-3 L’office fédéral envoie les imprimés pour le recensement des personnes et des mé-
-
-nages aux communes en septembre 2000.
+3 L’office fédéral envoie les imprimés pour le recensement des personnes et des ménages aux communes en septembre 2000.
 4 Les communes envoient les imprimés pour le recensement des personnes et des
 
 ménages à la population par la poste ou les font distribuer par les agents recenseurs.
@@ -821,27 +810,25 @@ laquelle les autorités communales expédient habituellement la correspondance
 qu’elles leur adressent.
 7 L’office fédéral fait parvenir aux membres du personnel d’organisations internationales qui sont domiciliés en Suisse, ainsi qu’aux membres de leurs familles, les imprimés utilisés pour le relevé des personnes et des ménages à la fin novembre 2000.
 
+10
+
+Recensement fédéral de la population – O
+
 Art. 20
+
+431.112.1
 
 Agents recenseurs
 
 1 Pour la distribution et le ramassage des documents d’enquête, les communes peu-
 
 vent faire appel à des agents recenseurs. Elles veillent à ce que ceux-ci soient informés des devoirs qui leur incombent et des objectifs du relevé.
-2 Les agents recenseurs s’engagent par écrit à respecter le secret de fonction et à ac-
-
-complir leur travail soigneusement et consciencieusement. Ils aident les personnes
+2 Les agents recenseurs s’engagent par écrit à respecter le secret de fonction et à accomplir leur travail soigneusement et consciencieusement. Ils aident les personnes
 interrogées à remplir les questionnaires si celles-ci le désirent.
 3 Les agents recenseurs n’ont pas le droit de consulter les questionnaires qui leur
 sont remis dans des enveloppes cachetées.
 
-10
-
-Recensement fédéral de la population - O
-
 Art. 21
-
-431.112.1
 
 Relevé électronique des données sur les bâtiments et les logements
 
@@ -849,12 +836,15 @@ Relevé électronique des données sur les bâtiments et les logements
 
 ment à l’office fédéral des fichiers complets de données sur les bâtiments et les logements.
 2 A cette fin, l’office fédéral met à la disposition des gérances immobilières et des
+
 propriétaires un logiciel d’ici au milieu de l’année 1999.
-3 L’office fédéral fait savoir aux communes, à l’aide du répertoire d’adresses des bâtiments, quels sont les bâtiments et les logements qui sont relevés électroniquement.
+3 L’office fédéral fait savoir aux communes, à l’aide du répertoire d’adresses des
+
+bâtiments, quels sont les bâtiments et les logements qui sont relevés électroniquement.
 4 Les données qui sont transmises électroniquement doivent être cryptées. A cette
+
 fin, l’office fédéral met un logiciel à la disposition des gérances immobilières et des
 propriétaires.
-
 Art. 22
 
 Remise des documents d’enquête
@@ -862,20 +852,30 @@ Remise des documents d’enquête
 1 Les personnes tenues de renseigner doivent rendre les documents d’enquête rem-
 
 plis dans le délai fixé.
-2 Selon la solution choisie par la commune, les documents d’enquête lui sont renvoyés par la poste ou sont remis aux agents recenseurs.
+2 Selon la solution choisie par la commune, les documents d’enquête lui sont ren-
+
+voyés par la poste ou sont remis aux agents recenseurs.
 3 En règle générale, les questionnaires individuels et les questionnaires de ménage
 
 sont rendus par ménage (par logement). Il est possible de rendre le questionnaire
 individuel rempli dans une enveloppe à part.
-4 Les communes veillent à ce que les documents d’enquête manquants soient réclamés aux personnes tenues de les remplir.
+4 Les communes veillent à ce que les documents d’enquête manquants soient récla-
+
+més aux personnes tenues de les remplir.
 5 L’office fédéral fixe les délais dans lesquels les données relevées électroniquement
 
 auprès des gérances immobilières et des propriétaires doivent être fournies.
 6 Les membres du personnel d’organisations internationales qui sont domiciliés en
+Suisse ainsi que les membres de leurs familles font parvenir les documents
+d’enquête à l’office fédéral.
 
-Suisse ainsi que les membres de leurs familles font parvenir les documents d'enquête
-à l’office fédéral.
+11
+
+431.112.1
+
 Art. 23
+
+Statistique
 
 Contrôle et complètement des documents d’enquête et
 des documents auxiliaires par les communes
@@ -884,17 +884,12 @@ des documents auxiliaires par les communes
 reçus en retour.
 2 Elles vérifient l’exactitude des corrections apportées aux caractères préimprimés.
 3 Elles complètent les documents d’enquête incomplets au moyen des données dont
+
 elles disposent. A cette fin, elles sont autorisées à utiliser d’autres sources de données et d’autres registres que les registres des habitants, à condition que la base juridique applicable à ces données n’exclue pas expressément leur utilisation à des fins
 statistiques.
-4 Si les communes ne sont pas en mesure de compléter les données manquantes, elles
-les demandent aux personnes tenues de renseigner.
+4 Si les communes ne sont pas en mesure de compléter les données manquantes, el-
 
-11
-
-431.112.1
-
-Statistique
-
+les les demandent aux personnes tenues de renseigner.
 5 Les communes inscrivent dans les documents d’enquête qui n’ont pas pu être remis
 à leurs destinataires les données dont elles disposent.
 6 Les communes travaillant avec des agents recenseurs complètent les listes de con-
@@ -946,14 +941,25 @@ voyé au service de liaison cantonal.
 3 Les questionnaires de ménage doivent être renvoyés dans les six mois qui suivent
 
 la fin de la collecte des données.
-4 L’office fédéral arrête, dans les instructions adressées aux communes, des modalités de livraisons partielles en fonction de la taille des communes afin d’assurer une
+4 L’office fédéral arrête, dans les instructions adressées aux communes, des modali-
+
+tés de livraisons partielles en fonction de la taille des communes afin d’assurer une
 saisie continue des données.
-5 L’office fédéral peut prolonger le délai de renvoi en réponse à une demande motivée.
+5 L’office fédéral peut prolonger le délai de renvoi en réponse à une demande moti-
+
+vée.
 6 Les délais convenus par contrat selon les dispositions légales doivent être respectés
 
 si le contrôle d’exhaustivité et de complétude est délégué à des centres de services
 au sens de l’art. 25, al. 2.
+
+12
+
+Recensement fédéral de la population – O
+
 Art. 25
+
+431.112.1
 
 Recours à des centres de services
 
@@ -966,21 +972,44 @@ relevé structurel.
 pression, la mise sous pli, l’envoi, le contrôle et le complètement des documents
 d’enquête et des documents auxiliaires. Ils veillent à ce que ces centres de services
 soient informés des devoirs qui leur incombent et des objectifs du relevé.
-3 Les centres de services sont soumis, s’agissant des tâches qui leur ont été confiées,
+3 Les centres de prestations de service sont soumis, s’agissant des tâches qui leur ont
 
-aux dispositions de la présente ordonnance, à la loi du 26 juin 1998 sur le recense-
+été confiées, aux dispositions
+a.
 
-12
+de la présente ordonnance;
 
-Recensement fédéral de la population - O
+b.
 
-431.112.1
+de la loi fédérale du 26 juin 1998 sur le recensement fédéral de la population;
 
-ment fédéral de la population3, à la LSF, à la loi fédérale du 19 juin 1992 sur la protection des données4, à l’ordonnance du 14 juin 1993 relative à la loi sur la protection des données5 et au chapitre 3 de l’ordonnance du 23 février 2000 sur l'informatique dans l’administration fédérale (OIAF)6.7
+c.
+
+de la LSF;
+
+d.
+
+de la loi fédérale du 19 juin 1992 sur la protection des données3;
+
+e.
+
+de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
+des données4;
+
+f.
+
+de l’ordonnance du 26 septembre 2003 sur l’informatique dans
+l'administration fédérale5.6
+
 4 Les droits et les obligations de ces centres de services sont fixés dans des contrats
 de droit public. Lorsqu’ils utilisent des désignations de personnes, des caractères
 principaux, des caractères auxiliaires et des identificateurs, les centres de services
 sont en particulier tenus:
+
+3
+4
+5
+6
 
 a.
 
@@ -1001,13 +1030,24 @@ données saisies et dépouillées, ainsi que les documents d’enquête et les
 documents auxiliaires,
 3. de détruire ou d’effacer immédiatement toutes les pièces et les informations matérielles et électroniques auxquelles ils ont eu accès dans le cadre de l’exécution de leur mandat. Ils certifient par écrit avoir procédé
 dans les règles à cette destruction ou à cet effacement à l’intention des
+RS 235.1
+RS 235.11
+RS 172.010.58
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 26 sept. 2003 sur l’informatique dans
+l’administration fédérale (RS 172.010.58).
+
+13
+
+431.112.1
+
+Statistique
+
 organes cantonaux de contrôle ou du Préposé fédéral à la protection des
 données ainsi que des mandants.
-
 5 L’office fédéral fournit des normes et des contrats types applicables aux travaux
+
 des centres de services.
 6 Les mandants vérifient que les centres de services ont pris les mesures techniques
-
 et organisationnelles nécessaires, conformément à l’art. 22 de l’ordonnance du
 14 juin 1993 relative à la loi fédérale sur la protection des données.
 7 Les centres de services garantissent que les dispositions légales sont respectées; ils
@@ -1020,29 +1060,9 @@ Art. 26
 Complètement des documents d’enquête et des documents
 auxiliaires par l’office fédéral
 
-1 Pour compléter les documents d’enquête et les documents auxiliaires, l’office fédéral est autorisé à reprendre des données de son REE, du Registre central des étran-
-
-3
-4
-5
-6
-7
-
-RS 431.112
-RS 235.1
-RS 235.11
-RS 172.010.58
-Nouvelle teneur selon le ch. II 10 de l'annexe à l'O du 23 fév. 2000 sur l'informatique
-dans l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
-
-13
-
-431.112.1
-
-Statistique
-
-gers (RCE) de l’Office fédéral des étrangers et du système d’enregistrement automatisé des personnes (AUPER) de l’Office fédéral des réfugiés. Si les données manquantes ne peuvent pas être obtenues de cette manière et si elles se révèlent indispensables à une exploitation correcte, l’office fédéral demande ces informations aux
-communes ou aux personnes tenues de renseigner.
+1 Pour compléter les documents d’enquête et les documents auxiliaires, l’office fédéral est autorisé à reprendre des données de son REE, du Registre central des étrangers (RCE) de l’Office fédéral de l’immigration, de l’intégration et de l’émigration7
+et du système d’enregistrement automatisé des personnes (AUPER) de l’Office fédéral des réfugiés. Si les données manquantes ne peuvent pas être obtenues de cette
+manière et si elles se révèlent indispensables à une exploitation correcte, l’office fédéral demande ces informations aux communes ou aux personnes tenues de renseigner.
 2 L’office fédéral peut utiliser les caractères suivants du RCE et de l’AUPER:
 
 a.
@@ -1085,11 +1105,22 @@ j.
 
 nom et adresse de l’établissement ou de l’école, numéro REE.
 
-3 Pour compléter les documents d’enquête des membres du personnel d'organisations
+3 Pour compléter les documents d’enquête des membres du personnel d’organisa-
 
-internationales qui sont domiciliés en Suisse et des membres de leurs familles,
+tions internationales qui sont domiciliés en Suisse et des membres de leurs familles,
 l’office fédéral peut tirer du registre ORDIPRO du DFAE les caractères suivants, en
 plus de ceux mentionnés à l’art. 18, al. 5 et 6:
+7
+
+14
+
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1).
+
+Recensement fédéral de la population – O
+
+431.112.1
+
 a.
 
 profession;
@@ -1113,13 +1144,7 @@ et à mesure. Le public a accès à l’ensemble des résultats; il peut les con
 supports de données appropriés.
 2 L’office fédéral réalise un programme d’analyse scientifique en collaboration avec
 d’autres services de statistique, des chercheurs et des instituts de recherche.
-3 L’office fédéral exploite un service d’information chargé de répondre aux ques-
-
-tions du public.
-
-14
-
-Recensement fédéral de la population - O
+3 L’office fédéral exploite un service d’information chargé de répondre aux questions du public.
 
 Section 3
 
@@ -1129,26 +1154,24 @@ Art. 28
 
 Secret de fonction et devoir de vigilance
 
-431.112.1
-
 1 Toute personne qui collabore au relevé structurel de la Suisse est soumise au secret
 
 de fonction; elle est tenue de garder le secret sur tous les renseignements obtenus
-durant le relevé et sur toutes les informations contenues dans les documents d'enquête et les documents auxiliaires, qu’elles concernent des personnes physiques ou
+durant le relevé et sur toutes les informations contenues dans les documents d’enquête et les documents auxiliaires, qu’elles concernent des personnes physiques ou
 des personnes morales.
-2 L’obligation de garder le secret doit également être observée vis-à-vis d’autres au-
-
-torités. L’art. 14 LSF est applicable.
+2 L’obligation de garder le secret doit également être observée vis-à-vis d’autres autorités. L’art. 14 LSF est applicable.
 3 La violation de l’obligation de garder le secret reste punissable après la fin du
 
 mandat ou des rapports de service.
 4 Les personnes chargées du relevé structurel de la Suisse veillent à la sécurité du
+
 transport des documents d’enquête et des documents auxiliaires et conservent ce
 matériel en lieu sûr.
-5 Si des mandats sont confiés à des centres de services, ces derniers doivent être informés par écrit du fait que le présent article s’applique à toutes les personnes qui
+5 Si des mandats sont confiés à des centres de services, ces derniers doivent être in-
+
+formés par écrit du fait que le présent article s’applique à toutes les personnes qui
 recueillent ou traitent des informations confidentielles en relation avec le relevé
 structurel. Les centres de services s’engagent à prendre les mesures organisationnelles qui s’imposent.
-
 Art. 29
 
 Utilisation des caractères, garantie de l’anonymat
@@ -1156,24 +1179,26 @@ Utilisation des caractères, garantie de l’anonymat
 1 Les caractères principaux, les caractères auxiliaires et les désignations de person-
 
 nes peuvent être mémorisés et exploités à des fins ne se rapportant pas à des personnes. Les art. 30 et 31 demeurent réservés.
-2 Les caractères auxiliaires sont utilisés pour contrôler l’exhaustivité et la complétude du relevé et pour déterminer certains caractères principaux. A cette fin, ils peuvent être mémorisés temporairement et échangés entre les services participant au
-relevé. Il est interdit en revanche de les communiquer à des tiers ou de les utiliser de
-quelque autre manière. Ils doivent être effacés dès que les caractères principaux ont
-été déterminés.
-3 L’office fédéral peut utiliser les caractères auxiliaires «nom» et «adresse» de
-l’établissement ou de l’école pour mener une première enquête auprès des établissements ou des écoles qui ne figurent pas encore dans le REE.
-4 Les désignations de personnes sont utilisées pour contrôler la complétude du relevé
-
-et pour déterminer certains caractères principaux. A cette fin, elles peuvent être mémorisées temporairement et échangées entre les services participant au relevé. Il est
-interdit en revanche de les communiquer à des tiers ou de les utiliser de quelque autre manière. Elles doivent être effacées dès qu’est achevé le dépouillement des données de la commune où les personnes en question ont été recensées.
 
 15
 
 431.112.1
 
-Art. 30
-
 Statistique
+
+2 Les caractères auxiliaires sont utilisés pour contrôler l’exhaustivité et la complétude du relevé et pour déterminer certains caractères principaux. A cette fin, ils peuvent être mémorisés temporairement et échangés entre les services participant au
+relevé. Il est interdit en revanche de les communiquer à des tiers ou de les utiliser de
+quelque autre manière. Ils doivent être effacés dès que les caractères principaux ont
+été déterminés.
+3 L’office
+
+fédéral peut utiliser les caractères auxiliaires «nom» et «adresse» de
+l’établissement ou de l’école pour mener une première enquête auprès des établissements ou des écoles qui ne figurent pas encore dans le REE.
+4 Les désignations de personnes sont utilisées pour contrôler la complétude du relevé
+
+et pour déterminer certains caractères principaux. A cette fin, elles peuvent être mémorisées temporairement et échangées entre les services participant au relevé. Il est
+interdit en revanche de les communiquer à des tiers ou de les utiliser de quelque autre manière. Elles doivent être effacées dès qu’est achevé le dépouillement des données de la commune où les personnes en question ont été recensées.
+Art. 30
 
 Utilisation des caractères pour harmoniser les registres des habitants
 
@@ -1231,26 +1256,37 @@ l.
 date de naissance;
 
 m. sexe;
+
+16
+
 n.
 
 état civil et année de sa dernière modification;
 
 o.
 
-nationalité(s), année de la naturalisation en cas d’acquisition de la nationalité suisse;
+nationalité(s), année de la naturalisation en cas d’acquisition de la nationalité
+suisse;
 
 p.
 
 pour les étrangers, le type d’autorisation.
 
+Recensement fédéral de la population – O
+
+431.112.1
+
 2 Les cantons ou les communes qui confient à des centres de services les contrôles
 
 d’exhaustivité et de complétude, conformément à l’art. 25, al. 2, obtiennent les données nécessaires à la mise à jour, à la correction et à l’harmonisation de leurs registres des habitants aussi sous forme de fichiers électroniques.
-3 Il est interdit d’utiliser les données concernant les membres du personnel des ambassades, des consulats et des représentations permanentes d’Etats étrangers qui sont
+3 Il est interdit d’utiliser les données concernant les membres du personnel des am-
+
+bassades, des consulats et des représentations permanentes d’Etats étrangers qui sont
 domiciliés en Suisse et titulaires d’une légitimation du DFAE, ainsi que les données
 concernant les membres de leurs familles, pour mettre à jour, corriger et harmoniser
 les registres des habitants.
 4 La mise à jour et la correction doivent être achevées dans les six mois qui suivent
+
 la collecte des données. Toute copie des documents d’enquête faite pour corriger et
 mettre à jour les registres, et tout autre document ou fichier électronique doivent être
 détruits.
@@ -1260,14 +1296,9 @@ l’intention de l’organe cantonal de contrôle.
 6 L’utilisation des caractères tirés des registres des habitants est régie par les dispo-
 
 sitions cantonales et communales applicables en la matière.
-16
+7 L’office fédéral met à la disposition des cantons et des communes les nomenclatu-
 
-Recensement fédéral de la population - O
-
-431.112.1
-
-7 L’office fédéral met à la disposition des cantons et des communes les nomenclatures nécessaires à l’harmonisation.
-
+res nécessaires à l’harmonisation.
 Art. 31
 
 Utilisation des caractères pour constituer un Registre fédéral
@@ -1328,6 +1359,11 @@ m. numéro de logement;
 n.
 
 étage auquel se situe le logement;
+17
+
+431.112.1
+
+Statistique
 
 o.
 
@@ -1364,13 +1400,6 @@ Communication de données individuelles
 1 L’office fédéral peut communiquer des données individuelles stockées sur des sup-
 
 ports de données aux services suivants:
-
-17
-
-431.112.1
-
-Statistique
-
 a.
 
 aux services statistiques de la Confédération, des cantons ou des communes
@@ -1382,12 +1411,13 @@ b.
 
 c.
 
-à d’autres institutions accomplissant des travaux statistiques sur mandat de
-la Confédération.
+à d’autres institutions accomplissant des travaux statistiques sur mandat de la
+Confédération.
 
 2 L’office fédéral ne peut communiquer ces données que si la protection des données
 est garantie et si les accords contractuels nécessaires ont été conclus.
 3 Les personnes ou les services qui ont reçu des données individuelles n’ont pas le
+
 droit de les communiquer à des tiers.
 4 Ces personnes ou ces services doivent restituer les données reçues à l’office fédéral
 
@@ -1406,7 +1436,11 @@ faire des déductions sur la situation des personnes concernées.
 
 a.
 
+18
+
 la population selon l’âge, le sexe, l’état civil, la nationalité et la langue;
+
+Recensement fédéral de la population – O
 
 b.
 
@@ -1422,6 +1456,8 @@ les navetteurs selon le moyen de transport et la destination.
 
 Art. 35
 
+431.112.1
+
 Organes de contrôle compétents
 
 1 Les cantons désignent un service (organe de contrôle) chargé d’assurer le respect
@@ -1435,18 +1471,7 @@ mande de l’office fédéral, c’est à l’organe cantonal de contrôle qu’
 4 Au niveau fédéral, ce contrôle est exercé par le Préposé fédéral à la protection des
 
 données conformément à la loi fédérale du 19 juin 1992 sur la protection des données8.
-
-8
-
-18
-
-RS 235.1
-
-Recensement fédéral de la population - O
-
 Art. 36
-
-431.112.1
 
 Tâches des organes de contrôle
 
@@ -1455,7 +1480,7 @@ Tâches des organes de contrôle
 avec la protection des données:
 a.
 
-ils collaborent à l’instruction des services et des personnes chargés de l'exécution du relevé;
+ils collaborent à l’instruction des services et des personnes chargés de l’exécution du relevé;
 
 b.
 
@@ -1473,10 +1498,22 @@ d.
 ils conseillent les services chargés du relevé et les personnes tenues de renseigner pour toutes les questions touchant à la protection des données.
 
 2 Les organes de contrôle peuvent demander que des mesures soient prises en vue
+
 d’éliminer des imperfections ou des irrégularités en matière de protection des données.
 3 En cas d’infraction grave ou de non-respect de mesures demandées, des poursuites
+
 pénales peuvent être engagées.
 4 Toutes les personnes et tous les services chargés de l’exécution du relevé sont tenus de collaborer avec les organes de contrôle.
+
+8
+
+RS 235.1
+
+19
+
+431.112.1
+
+Statistique
 
 Section 4
 
@@ -1486,32 +1523,27 @@ Art. 37
 
 Répartition des frais
 
-1 La Confédération prend à sa charge les frais occasionnés par sa campagne d'infor-
+1 La Confédération prend à sa charge les frais occasionnés par sa campagne d’infor-
 
 mation, par la production des imprimés pour le relevé, par le relevé de contrôle, par
 la saisie et le dépouillement des documents d’enquête, ainsi que par l’exploitation et
 la publication des résultats par l’office fédéral.
 2 Elle verse une indemnité aux participants aux cours d’instruction donnés par ses
-
 soins ou par les cantons.
 3 Elle prend à sa charge les frais de relevé des coordonnées des bâtiments.
 4 Les cantons prennent à leur charge les frais occasionnés par l’exécution du relevé
-sur le territoire cantonal, ainsi que l’indemnisation des organes y participant. La
-participation des communes aux frais est régie par le droit cantonal.
-5 Les frais des relevés supplémentaires sont à la charge des autorités qui les ont ordonnés.
+sur le territoire cantonal, ainsi que l’indemnisation des organes y participant. La participation des communes aux frais est régie par le droit cantonal.
+5 Les frais des relevés supplémentaires sont à la charge des autorités qui les ont or-
 
-19
-
-431.112.1
-
+donnés.
 Art. 38
-
-Statistique
 
 Aide financière en faveur de l’harmonisation des registres cantonaux
 et communaux des habitants, des bâtiments et des logements
 
-1 La Confédération promeut l’harmonisation et la coordination des registres des habitants et des registres des bâtiments et des logements en octroyant une aide financière aux cantons qui en font la demande.
+1 La Confédération promeut l’harmonisation et la coordination des registres des ha-
+
+bitants et des registres des bâtiments et des logements en octroyant une aide financière aux cantons qui en font la demande.
 2 Les cantons coordonnent les demandes de leurs communes.
 3 L’effet durable des mesures envisagées sur l’harmonisation et la coordination des
 registres doit être mis en évidence dans ces demandes. Les cantons ou les communes
@@ -1539,6 +1571,13 @@ pour les envois jusqu’à concurrence de 5 kg échangés entre les autorités, 
 services communaux et les agents recenseurs.
 
 2 Les envois doivent porter l’adresse de l’expéditeur ainsi que les mentions «Affranchi à forfait» et «Recensement fédéral de la population de l’an 2000».
+
+20
+
+Recensement fédéral de la population – O
+
+431.112.1
+
 3 Les taxes perçues pour les envois échangés entre les autorités, des services, des
 
 centres de services, des agents recenseurs et des particuliers sont à la charge de
@@ -1555,12 +1594,9 @@ Taxes ferroviaires
 ferrée d’imprimés pour le relevé échangés entre les autorités et les services de la
 Confédération, des cantons et des communes.
 2 Pour ces transports, y compris les trajets du domicile de l’expéditeur à la gare
+
 d’expédition et de la gare de destination au domicile du destinataire, on demandera à
 l’office fédéral des lettres de voiture.
-
-20
-
-Recensement fédéral de la population - O
 
 Section 5
 
@@ -1569,8 +1605,6 @@ Dispositions finales
 Art. 41
 
 Abrogation du droit en vigueur
-
-431.112.1
 
 L’ordonnance du 26 octobre 1988 sur le recensement fédéral de la population de
 19909 est abrogée.
@@ -1596,8 +1630,7 @@ Annexe
 Critères servant à déterminer le domicile civil
 1.
 
-Une personne a son domicile civil dans la commune où elle réside avec
-l’intention d’y rester de manière permanente.
+Une personne a son domicile civil dans la commune où elle réside avec l’intention d’y rester de manière permanente.
 
 2.
 
@@ -1627,9 +1660,7 @@ Les personnes qui n’exercent aucune profession et ne sont élèves d’aucune
 la commune de recensement où elles séjournent depuis plus de six mois au
 moment du relevé.
 Exception: Les pensionnaires de homes pour personnes âgées ou de homes
-médicalisés, d’orphelinats, de maisons d’éducation et de couvents ont toujours leur domicile économique dans la commune où se trouve
-l’établissement en question, même s’ils y séjournent depuis moins de six
-mois.
+médicalisés, d’orphelinats, de maisons d’éducation et de couvents ont toujours leur domicile économique dans la commune où se trouve l’établissement en question, même s’ils y séjournent depuis moins de six mois.
 
 22
 

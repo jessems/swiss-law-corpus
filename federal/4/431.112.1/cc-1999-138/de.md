@@ -4,17 +4,15 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/138"
 title: "Verordnung vom 13. Januar 1999 über die eidgenössische Volkszählung 2000"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20000401-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+431.112.1
 Verordnung
 über die eidgenössische Volkszählung 2000
-
-431.112.1
-
-vom 13. Januar 1999 (Stand am 16. Mai 2000)
+vom 13. Januar 1999 (Stand am 21. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 26. Juni 19981 über die eidgenössische
@@ -74,10 +72,6 @@ b.
 
 alle Wohnungen;
 
-c.
-
-alle Gebäude, die ganz oder teilweise einem Wohnzweck dienen.
-
 AS 1999 921
 1
 SR 431.112
@@ -88,7 +82,11 @@ SR 431.01
 
 431.112.1
 
+c.
+
 Statistik
+
+alle Gebäude, die ganz oder teilweise einem Wohnzweck dienen.
 
 2 Zur Wohnbevölkerung einer Gemeinde zählt jede Person, die den wirtschaftlichen
 
@@ -104,9 +102,11 @@ a.
 als Erhebungsmerkmale:
 1. das Geburtsdatum, der Geburtsort, das Geschlecht, Angaben zum Zivilstand, die Stellung im Haushalt, Angaben über Kinder, die Sprache, die
 Konfession, die Staatsangehörigkeiten, der wirtschaftliche Wohnsitz,
-der zivilrechtliche Wohnsitz sowie der Wohnsitz fünf Jahre vor der Erhebung,
+der zivilrechtliche Wohnsitz sowie der Wohnsitz fünf Jahre vor der
+Erhebung,
 2. bei Ausländern die Art der Bewilligung,
-3. die Erwerbs- oder sonstigen Tätigkeiten, die Ausbildung sowie der Beruf und die berufliche Stellung,
+3. die Erwerbs- oder sonstigen Tätigkeiten, die Ausbildung sowie der
+Beruf und die berufliche Stellung,
 4. der Standort der Arbeitsstätte bzw. der Schule, die Verkehrsmittel, die
 für den Arbeits- bzw. den Schulweg benutzt werden, die Häufigkeit
 dieses Weges sowie die dafür benötigte Zeit;
@@ -145,8 +145,7 @@ bzw. Heizsysteme für die Heizung und die Warmwasseraufbereitung;
 b.
 
 als Erhebungsmerkmale der Wohnungen: das Stockwerk, die Zahl der
-Wohnräume, die Anzahl der Wohnräume ausserhalb der Wohnung, das
-Vorhandensein einer Küche, die Fläche, Eigentums-, Miet- oder Pachtverhältnisse, der Mietpreis und die Art der Belegung;
+Wohnräume, die Anzahl der Wohnräume ausserhalb der Wohnung, das Vorhandensein einer Küche, die Fläche, Eigentums-, Miet- oder Pachtverhältnisse, der Mietpreis und die Art der Belegung;
 
 Eidgenössische Volkszählung 2000 − V
 
@@ -166,7 +165,8 @@ Art. 5
 
 Identifikatoren
 
-Zur Verknüpfung der Grundgesamtheiten Personen, Haushalte, Wohnungen, Gebäude, Arbeitsstätten bzw. Schulen der Erhebung werden die folgenden Identifikatoren verwendet:
+Zur Verknüpfung der Grundgesamtheiten Personen, Haushalte, Wohnungen,
+Gebäude, Arbeitsstätten bzw. Schulen der Erhebung werden die folgenden Identifikatoren verwendet:
 a.
 
 Gemeindenummer des Bundesamtes für Statistik;
@@ -226,11 +226,8 @@ Gebäudeadressverzeichnis
 1 Für die Vorbereitung der Erhebung, die Rücklaufkontrolle bei der Feldarbeit sowie
 
 für die Aufarbeitung der Personen- und Gebäudefragebogen wird ein Gebäudeadressverzeichnis verwendet.
-2 Das
-
-Bundesamt für Statistik (Bundesamt) erstellt in Zusammenarbeit mit den
+2 Das Bundesamt für Statistik (Bundesamt) erstellt in Zusammenarbeit mit den
 Kantonen bis zum 30. Juni 1999 eine erste Version des Gebäudeadressverzeichnisses.
-3 Die Gemeinden ergänzen und aktualisieren das Gebäudeadressverzeichnis in Zusammenarbeit mit den Kantonen und liefern es bis zum 30. Juni 2000 dem Bundesamt ab.
 
 3
 
@@ -238,6 +235,10 @@ Kantonen bis zum 30. Juni 1999 eine erste Version des Gebäudeadressverzeichniss
 
 Statistik
 
+3 Die
+
+Gemeinden ergänzen und aktualisieren das Gebäudeadressverzeichnis in
+Zusammenarbeit mit den Kantonen und liefern es bis zum 30. Juni 2000 dem Bundesamt ab.
 4 Das Bundesamt unterstützt die Gemeinden und Kantone bei dieser Aufgabe und
 
 definiert die Form, in der die nötigen Angaben geliefert werden sollen.
@@ -309,8 +310,9 @@ Art. 8
 Gemeindesoftware
 
 Das Bundesamt stellt den Gemeinden ab Mitte 1999 unentgeltlich eine Software zur
-Verfügung für die Nachführung des Gebäudeadressverzeichnisses, für die Aufbereitung und Standardisierung der Daten aus den Einwohnerregistern, für die Unterstützung der Haushaltsbildung, für den Vorbedruck der Erhebungspapiere, für die
-Rücklaufkontrolle sowie für die Erstellung der Kontrolllisten und Lieferscheine.
+Verfügung für die Nachführung des Gebäudeadressverzeichnisses, für die Aufbereitung und Standardisierung der Daten aus den Einwohnerregistern, für die
+Unterstützung der Haushaltsbildung, für den Vorbedruck der Erhebungspapiere, für
+die Rücklaufkontrolle sowie für die Erstellung der Kontrolllisten und Lieferscheine.
 Art. 9
 
 Stichtag der Erhebung
@@ -323,10 +325,6 @@ Nacherhebung
 1 Im Anschluss an die Erhebung führt das Bundesamt auf Stichprobenbasis eine
 
 Nacherhebung durch, die der Kontrolle der Haupterhebung dient.
-2 Das Bundesamt kann private Befragungsinstitute für die Nacherhebung beiziehen.
-Die Nacherhebung kann mit Fragebogen, telefonischen oder persönlichen Interviews
-durchgeführt werden. Sie kann auch mit einer anderen statistischen Erhebung des
-Bundesamtes kombiniert werden.
 
 4
 
@@ -334,9 +332,11 @@ Eidgenössische Volkszählung 2000 − V
 
 431.112.1
 
-3 Die Angaben der Nacherhebung dürfen nicht für die Harmonisierung der Einwoh-
-
-nerregister nach Artikel 30 oder den Aufbau eines eidgenössischen Gebäude- und
+2 Das Bundesamt kann private Befragungsinstitute für die Nacherhebung beiziehen.
+Die Nacherhebung kann mit Fragebogen, telefonischen oder persönlichen Interviews
+durchgeführt werden. Sie kann auch mit einer anderen statistischen Erhebung des
+Bundesamtes kombiniert werden.
+3 Die Angaben der Nacherhebung dürfen nicht für die Harmonisierung der Einwohnerregister nach Artikel 30 oder den Aufbau eines eidgenössischen Gebäude- und
 Wohnungsregisters nach Artikel 31 verwendet werden.
 4 Im Übrigen gelten für die Daten der Nacherhebung die Bestimmungen zur Sicher-
 
@@ -345,9 +345,10 @@ Art. 11
 
 Auskunftspflicht
 
-1 Die Erhebungspapiere sind vollständig und wahrheitsgetreu auszufüllen und zu-
+1 Die
 
-rückzugeben.
+Erhebungspapiere sind vollständig und wahrheitsgetreu auszufüllen und
+zurückzugeben.
 2 Es sind zu beantworten:
 
 a.
@@ -359,8 +360,7 @@ beantwortet die Frage zum Typ des Kollektivhaushalts;
 b.
 
 die Fragen zu den Gebäuden und Wohnungen: von den Eigentümerinnen
-und Eigentümern oder ihrer Vertretung. Im Kanton Tessin sind die natürlichen Personen auch für die Merkmale Mietpreis und Eigentums-, Miet- oder
-Pachtverhältnisse auskunftspflichtig; die übrigen Merkmale der Gebäudeund Wohnungserhebung werden dem kantonalen Gebäude- und Wohnungsregister entnommen.
+und Eigentümern oder ihrer Vertretung. Im Kanton Tessin sind die natürlichen Personen auch für die Merkmale Mietpreis und Eigentums-, Mietoder Pachtverhältnisse auskunftspflichtig; die übrigen Merkmale der Gebäude- und Wohnungserhebung werden dem kantonalen Gebäude- und Wohnungsregister entnommen.
 
 3 Von der Auskunftspflicht ausgenommen ist das in der Schweiz wohnende Personal
 
@@ -380,18 +380,18 @@ bung vorübergehend abwesend sind.
 
 kerung eine Beantwortung der Fragebogen über das Internet ermöglichen. Es erlässt
 zum gegebenen Zeitpunkt die erforderlichen Weisungen und Richtlinien.
-8 Die Auskunftspflicht erstreckt sich in der Regel auch auf die Nacherhebung. Wird
-
-die Nacherhebung nach Artikel 10 Absatz 2 mit einer anderen statistischen Erhebung des Bundesamtes kombiniert, so gilt für die Auskunftspflicht das Recht dieser
-anderen Erhebung.
 
 5
 
 431.112.1
 
-Art. 12
-
 Statistik
+
+8 Die Auskunftspflicht erstreckt sich in der Regel auch auf die Nacherhebung. Wird
+die Nacherhebung nach Artikel 10 Absatz 2 mit einer anderen statistischen Erhebung des Bundesamtes kombiniert, so gilt für die Auskunftspflicht das Recht dieser
+anderen Erhebung.
+
+Art. 12
 
 Aufwandgebühr bei Verletzung der Auskunftspflicht
 
@@ -424,10 +424,13 @@ Art. 13
 
 Zusatzerhebungen
 
-1 Das mit der Leitung der Erhebung beauftragte Bundesamt kann Kantone und Ge-
+1 Das
 
-meinden ermächtigen, gleichzeitig mit der Strukturerhebung andere statistische Erhebungen vorzunehmen.
+mit der Leitung der Erhebung beauftragte Bundesamt kann Kantone und
+Gemeinden ermächtigen, gleichzeitig mit der Strukturerhebung andere statistische
+Erhebungen vorzunehmen.
 2 Die Ermächtigung ist bis zum 1. März 2000 einzuholen. Sie wird erteilt, wenn die
+
 ordnungsgemässe Durchführung der Erhebung nicht gefährdet wird und der Datenschutz für die Zusatzerhebungen gewährleistet ist. Die vorgesehenen Erhebungspapiere sind dem Gesuch beizulegen.
 
 2. Abschnitt: Durchführung der Erhebung
@@ -436,19 +439,18 @@ Art. 14
 Zuständige Behörden
 
 1 Die Erhebung wird unter der Leitung des Bundesamtes durchgeführt.
-2 Die Kantone bestimmen eine Amtsstelle, die für die Koordination der Vorbereitung und Durchführung der Erhebung auf dem Kantonsgebiet verantwortlich ist und
+2 Die Kantone bestimmen eine Amtsstelle, die für die Koordination der Vorberei-
+
+tung und Durchführung der Erhebung auf dem Kantonsgebiet verantwortlich ist und
 die als Verbindungsstelle zwischen den Gemeindebehörden und dem Bundesamt
 dient.
-3 Die Erhebung wird nach den politischen Gemeinden durchgeführt. Im Kanton
+3 Die Erhebung wird nach den politischen
+
+Gemeinden durchgeführt. Im Kanton
 Thurgau erfolgt sie nach Ortsgemeinden, sofern die Gemeindereform bis Mitte 2000
 nicht abgeschlossen ist.
-4 Die Gemeinden sind für die Vollständigkeit der Erhebung im Gemeindegebiet ver-
 
-antwortlich.
-5 Die Gemeinden bezeichnen eine Amtsstelle oder eine Amtsperson, die für die Vor-
-
-bereitung und Durchführung der Erhebung, die Kontrolle und Vervollständigung der
-Erhebungs- und Hilfspapiere zuständig ist.
+4 Die Gemeinden sind für die Vollständigkeit der Erhebung im Gemeindegebiet verantwortlich.
 
 6
 
@@ -456,14 +458,18 @@ Eidgenössische Volkszählung 2000 − V
 
 431.112.1
 
+5 Die Gemeinden bezeichnen eine Amtsstelle oder eine Amtsperson, die für die Vor-
+
+bereitung und Durchführung der Erhebung, die Kontrolle und Vervollständigung der
+Erhebungs- und Hilfspapiere zuständig ist.
 6 Die Erhebung des in der Schweiz wohnenden Personals von internationalen Orga-
 
 nisationen mit seinen Angehörigen, das über eine Bewilligung des EDA verfügt,
 wird vom Bundesamt mit Hilfe des Registers ORDIPRO des EDA durchgeführt.
 7 Die erforderlichen Daten des in der Schweiz wohnenden Personals von Botschaf-
 
-ten, Konsulaten und ständigen Vertretungen fremder Staaten mit seinen
-Angehörigen, das über eine Bewilligung des EDA verfügt, werden ohne Direktbefragung vom Bundesamt aus dem Register ORDIPRO des EDA übernommen.
+ten, Konsulaten und ständigen Vertretungen fremder Staaten mit seinen Angehörigen, das über eine Bewilligung des EDA verfügt, werden ohne Direktbefragung vom
+Bundesamt aus dem Register ORDIPRO des EDA übernommen.
 8 Die Nacherhebung wird vom Bundesamt durchgeführt.
 
 Art. 15
@@ -484,8 +490,9 @@ Koordinaten der Gebäude
 
 1 Soweit dem Bundesamt aus anderen Quellen nicht bekannt, liefern die Gemeinden
 
-dem Bundesamt die Koordinaten der Wohngebäude, Arbeitsstätten und Schulen
-oder stellen die Angaben zusammen, die dem Bundesamt die Bestimmung der Koordinaten erlauben.
+dem Bundesamt die Koordinaten der Wohngebäude, Arbeitsstätten und Schulen oder
+stellen die Angaben zusammen, die dem Bundesamt die Bestimmung der
+Koordinaten erlauben.
 2 Das Bundesamt unterstützt die Gemeinden bei dieser Aufgabe und definiert die
 
 Form, in der die Koordinaten und/oder die nötigen Angaben geliefert werden sollen.
@@ -501,7 +508,6 @@ Information der Öffentlichkeit
 Bundesamt informiert die Öffentlichkeit über Notwendigkeit, Nutzen und
 Ablauf der Erhebung sowie über die getroffenen Datenschutzmassnahmen. Es kann
 sich von aussenstehenden Experten beraten lassen.
-
 2 Die Kantone und Gemeinden können eigene Informationsmassnahmen treffen. Sie
 
 koordinieren diese mit dem Bundesamt.
@@ -512,6 +518,11 @@ Vorbedruck der Erhebungspapiere
 1 Das Bundesamt druckt die Gebäudefragebogen mit den folgenden Merkmalen und
 
 Identifikatoren aus dem Gebäudeadressverzeichnis vor:
+
+7
+
+431.112.1
+
 a.
 
 Gemeindenummer des Bundesamtes für Statistik;
@@ -523,15 +534,12 @@ Gemeindename;
 c.
 
 Zählkreisnummer;
-7
-
-431.112.1
-
-Statistik
 
 d.
 
 Gebäudenummer;
+
+Statistik
 
 e.
 
@@ -620,6 +628,8 @@ bleibt Absatz 3.
 
 a.
 
+8
+
 Ausweis N für Asylsuchende;
 
 b.
@@ -630,12 +640,13 @@ c.
 
 anderer Aufenthaltsstatus.
 
+Eidgenössische Volkszählung 2000 − V
+
+431.112.1
+
 4 Die Gemeinden können die Haushaltsfragebogen mit den folgenden Merkmalen
 
 und Identifikatoren aus ihren Registern vorbedrucken:
-
-8
-
 a.
 
 Gemeindenummer des Bundesamtes für Statistik;
@@ -647,10 +658,6 @@ Gemeindename;
 c.
 
 Zählkreisnummer;
-
-Eidgenössische Volkszählung 2000 − V
-
-431.112.1
 
 d.
 
@@ -749,6 +756,11 @@ Gemeindenummer des Bundesamtes für Statistik;
 b.
 
 Gemeindename;
+9
+
+431.112.1
+
+Statistik
 
 c.
 
@@ -767,13 +779,7 @@ f.
 Name und Vorname der Referenzperson des Haushaltes (mit Hilfe der
 Merkmale Hauptpersonennummer und Personenart);
 
-9
-
-431.112.1
-
 g.
-
-Statistik
 
 Name und Vorname der anderen Haushaltsmitglieder.
 
@@ -784,8 +790,8 @@ Zustellung der Erhebungsunterlagen
 
 1 Die Verteilung der Unterlagen für die Erhebung der Gebäude und Wohnungen
 
-durch das Bundesamt erfolgt im November 2000 per Post entweder an die Eigentümerinnen und Eigentümer bzw. deren Vertretung oder, auf ausdrücklichen Wunsch
-der Gemeinde, an die Gemeinde.
+durch das Bundesamt erfolgt im November 2000 per Post entweder an die Eigentümerinnen und Eigentümer bzw. deren Vertretung oder, auf ausdrücklichen
+Wunsch der Gemeinde, an die Gemeinde.
 2 Diese Gemeinden verteilen die Unterlagen für die Erhebung der Gebäude und
 Wohnungen rechtzeitig per Post oder durch das Zählpersonal an die Eigentümerinnen und Eigentümer bzw. deren Vertretung.
 3 Das Bundesamt stellt die Unterlagen für die Erhebung der Personen und Haushalte
@@ -795,10 +801,12 @@ den Gemeinden im September 2000 zu.
 
 halte an die Bevölkerung entweder per Post oder durch das Zählpersonal.
 5 Die Verteilung der mit anderen Angaben als Namen, Adresse und Identifikatoren
-vorbedruckten Personenfragebogen und Haushaltsfragebogen an die Auskunftspflichtigen erfolgt in verschlossenen Umschlägen.
-6 Die Zustelladresse für bevormundete Personen richtet sich nach der in den Ge-
 
-meinden im Schriftverkehr üblichen Praxis.
+vorbedruckten Personenfragebogen und Haushaltsfragebogen an die Auskunftspflichtigen erfolgt in verschlossenen Umschlägen.
+6 Die
+
+Zustelladresse für bevormundete Personen richtet sich nach der in den
+Gemeinden im Schriftverkehr üblichen Praxis.
 7 Das Bundesamt stellt dem in der Schweiz wohnenden Personal von internationalen
 Organisationen und seinen Angehörigen die Unterlagen für die Erhebung der Personen und Haushalte Ende November 2000 zu.
 
@@ -814,7 +822,13 @@ Erhebung und über seine Aufgaben unterrichtet wird.
 3 Das Zählpersonal darf keinen Einblick in die Fragebogen nehmen, die ihnen in
 verschlossenem Umschlag zurückgegeben werden.
 
+10
+
+Eidgenössische Volkszählung 2000 − V
+
 Art. 21
+
+431.112.1
 
 Elektronische Erhebung der Gebäude- und Wohnungsdaten
 
@@ -822,16 +836,9 @@ Elektronische Erhebung der Gebäude- und Wohnungsdaten
 
 vollständige Datensätze der Gebäude und Wohnungen dem Bundesamt elektronisch
 übermitteln.
+2 Das Bundesamt stellt zu diesem Zweck den Immobilienverwaltungen und Haus-
 
-10
-
-Eidgenössische Volkszählung 2000 − V
-
-431.112.1
-
-2 Das Bundesamt stellt zu diesem Zweck den Immobilienverwaltungen und Hausei-
-
-gentümerinnen und -eigentümern bis Mitte 1999 eine entsprechende Software zur
+eigentümerinnen und -eigentümern bis Mitte 1999 eine entsprechende Software zur
 Verfügung.
 3 Das Bundesamt teilt den Gemeinden mit Hilfe des Gebäudeadressverzeichnisses
 
@@ -854,9 +861,10 @@ der per Post oder an das Zählpersonal.
 
 Regel haushaltweise (pro Wohnung). Es besteht die Möglichkeit, den ausgefüllten
 Personenfragebogen in einem separaten Umschlag zurückzugeben.
-4 Die Gemeinden sorgen dafür, dass ausstehende Erhebungspapiere bei den Auskunftspflichtigen eingefordert werden.
-5 Das Bundesamt legt die Abgabefristen für diejenigen Daten fest, die elektronisch
+4 Die Gemeinden sorgen dafür, dass ausstehende Erhebungspapiere bei den Aus-
 
+kunftspflichtigen eingefordert werden.
+5 Das Bundesamt legt die Abgabefristen für diejenigen Daten fest, die elektronisch
 bei den Immobilienverwaltungen und Hauseigentümerinnen und -eigentümern erhoben werden.
 6 Das in der Schweiz wohnende Personal von internationalen Organisationen und
 
@@ -880,19 +888,14 @@ Verwendung dieser Daten für statistische Zwecke nicht ausdrücklich ausschliess
 4 Können die Gemeinden fehlende Angaben nicht ergänzen, so holen sie sie bei den
 
 Auskunftspflichtigen ein.
-5 Auf Erhebungspapieren, die nicht zugestellt werden konnten, setzen die Gemein-
-
-den die Daten ein, über die sie verfügen.
-6 Die Gemeinden mit Zählpersonal vervollständigen die Kontrolllisten der Zähl-
-
-kreise.
-
 11
 
 431.112.1
 
 Statistik
 
+5 Auf Erhebungspapieren, die nicht zugestellt werden konnten, setzen die Gemeinden die Daten ein, über die sie verfügen.
+6 Die Gemeinden mit Zählpersonal vervollständigen die Kontrolllisten der Zählkreise.
 7 Die Gemeinden erstellen die Lieferscheine für die Abgabe der Erhebungs- und
 
 Hilfspapiere an das Bundesamt.
@@ -933,7 +936,10 @@ Gemeinden über 100 000 Einwohner:
 
 bis Ende Mai 2001.
 
-2 Der Kanton kann im Einvernehmen mit dem Bundesamt bestimmen, dass die Ablieferung an die kantonale Verbindungsstelle erfolgt.
+2 Der Kanton
+
+kann im Einvernehmen mit dem Bundesamt bestimmen, dass die
+Ablieferung an die kantonale Verbindungsstelle erfolgt.
 3 Die Haushaltsfragebogen sind innert sechs Monaten nach Abschluss der Datenerhebung abzuliefern.
 4 Das Bundesamt legt in der Anleitung an die Gemeinden nach Gemeindegrössen-
 
@@ -953,36 +959,46 @@ Beizug von Dienstleistungszentren
 
 19 Absatz 1 sowie für die Datenerfassung und die Aufarbeitung der Daten der
 Strukturerhebung Aufträge an Dienstleistungszentren erteilen.
-2 Die Kantone oder die Gemeinden können für den Vorbedruck, die Verpackung,
+2 Die Kantone oder die Gemeinden können für den Vorbedruck, die Verpackung, die
 
-die Zustellung, die Kontrolle und die Vervollständigung der Erhebungs- und Hilfspapiere Aufträge an Dienstleistungszentren erteilen. Sie sorgen dafür, dass die
+Zustellung, die Kontrolle und die Vervollständigung der Erhebungs- und Hilfspapiere Aufträge an Dienstleistungszentren erteilen. Sie sorgen dafür, dass die
 Dienstleistungszentren über den Zweck der Erhebung und über ihre Aufgaben unterrichtet werden.
-3
+3 Die Dienstleistungszentren unterstehen für die erteilten Aufträge den Bestimmun-
 
-Die Dienstleistungszentren unterstehen für die erteilten Aufträge den
-Bestimmungen dieser Verordnung, dem Bundesgesetz vom 26. Juni 19983 über die
-eidgenössische Volkszählung, dem BStatG, dem Bundesgesetz vom 19. Juni 19924
-über den Datenschutz, der Verordnung vom 14. Juni 19935 zum Bundesgesetz über
-
-3
-4
-5
+gen:
+a.
 
 12
 
-SR 431.112
-SR 235.1
-SR 235.11
+dieser Verordnung;
 
 Eidgenössische Volkszählung 2000 − V
 
+b.
+
 431.112.1
 
-den Datenschutz sowie den Bestimmungen des Abschnitts über die
-Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 20006.7
-4 Die Rechte und Pflichten der Dienstleistungszentren werden in öffentlich-rechtli-
+des Bundesgesetzes vom 26. Juni 1998 über die eidgenössische Volkszählung;
 
-chen Verträgen geregelt. Bezüglich der Verwendung von Personenbezeichnungen,
+c.
+
+des BStatG;
+
+d.
+
+des Bundesgesetzes vom 19. Juni 19923 über den Datenschutz;
+
+e.
+
+der Verordnung vom 14. Juni 19934 zum Bundesgesetz über den Datenschutz;
+
+f.
+
+der Bundesinformatikverordnung vom 26. September 20035.6
+
+4 Die Rechte und Pflichten der Dienstleistungszentren werden in öffentlich-recht-
+
+lichen Verträgen geregelt. Bezüglich der Verwendung von Personenbezeichnungen,
 Erhebungs- und Hilfsmerkmalen sowie Identifikatoren werden die Dienstleistungszentren insbesondere verpflichtet:
 a.
 
@@ -1017,28 +1033,34 @@ sicher und haften dafür.
 8 Sie haften im Weiteren für die vertraglich vereinbarten Leistungen und Qualitäts-
 
 standards.
-Art. 26
 
-Vervollständigung der Erhebungs- und Hilfspapiere
-durch das Bundesamt
-
-1 Das Bundesamt kann zur Vervollständigung der Erhebungs- und Hilfspapiere Daten aus seinem Betriebs- und Unternehmensregister, aus dem Zentralen Ausländerregister (ZAR) des Bundesamtes für Ausländerfragen und aus dem automatisierten
-Personenregistratursystem (AUPER) des Bundesamtes für Flüchtlinge übernehmen.
-Können fehlende Angaben auf diesem Weg nicht ergänzt werden und ist Vollständigkeit für die korrekte Auswertung notwendig, so holt das Bundesamt diese Informationen bei der Gemeinde oder den Auskunftspflichtigen ein.
-
+3
+4
+5
 6
-7
 
+SR 235.1
+SR 235.11
 SR 172.010.58
-Fassung gemäss Anhang Ziff. II 10 der Bundesinformatikverordnung vom 23. Febr.
-2000, in Kraft seit 1. April 2000 (SR 172.010.58).
+Fassung gemäss Anhang Ziff. II 3 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
 
 13
 
 431.112.1
 
+Art. 26
+
 Statistik
 
+Vervollständigung der Erhebungs- und Hilfspapiere
+durch das Bundesamt
+
+1 Das
+
+Bundesamt kann zur Vervollständigung der Erhebungs- und Hilfspapiere
+Daten aus seinem Betriebs- und Unternehmensregister, aus dem Zentralen Ausländerregister (ZAR) des Bundesamtes für Zuwanderung, Integration und Auswanderung7 und aus dem automatisierten Personenregistratursystem (AUPER) des Bundesamtes für Flüchtlinge übernehmen. Können fehlende Angaben auf diesem Weg
+nicht ergänzt werden und ist Vollständigkeit für die korrekte Auswertung notwendig, so holt das Bundesamt diese Informationen bei der Gemeinde oder den Auskunftspflichtigen ein.
 2 Das Bundesamt kann die folgenden Merkmale aus dem ZAR und dem AUPER
 verwenden:
 
@@ -1084,9 +1106,8 @@ Name und Adresse der Arbeitsstätte bzw. der Schule, BUR-Nummer.
 
 3 Zur Vervollständigung der Erhebungspapiere des in der Schweiz wohnenden Per-
 
-sonals von internationalen Organisationen sowie seiner Angehörigen kann das
-Bundesamt zusätzlich zu den in Artikel 18 Absätze 5 und 6 aufgeführten Merkmalen
-die folgenden Merkmale aus dem Register ORDIPRO des EDA entnehmen:
+sonals von internationalen Organisationen sowie seiner Angehörigen kann das Bundesamt zusätzlich zu den in Artikel 18 Absätze 5 und 6 aufgeführten Merkmalen die
+folgenden Merkmale aus dem Register ORDIPRO des EDA entnehmen:
 a.
 
 Beruf;
@@ -1105,8 +1126,24 @@ Auswertung und Veröffentlichung der Ergebnisse
 
 1 Das Bundesamt wertet die Daten aus und veröffentlicht sie im Rahmen seines
 
-Auswertungs- und Publikationsprogramms. Die wichtigsten Ergebnisse werden laufend veröffentlicht. Alle Ergebnisse werden der Öffentlichkeit auf geeigneten Datenträgern zugänglich gemacht.
-2 Das Bundesamt erstellt ein wissenschaftliches Analyseprogramm und arbeitet dabei mit anderen Statistikstellen sowie mit Forschern und Forschungsstätten zusammen.
+Auswertungs- und Publikationsprogramms. Die wichtigsten Ergebnisse werden laufend veröffentlicht. Alle Ergebnisse werden der Öffentlichkeit auf geeigneten
+Datenträgern zugänglich gemacht.
+
+7
+
+14
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+
+Eidgenössische Volkszählung 2000 − V
+
+431.112.1
+
+2 Das
+
+Bundesamt erstellt ein wissenschaftliches Analyseprogramm und arbeitet
+dabei mit anderen Statistikstellen sowie mit Forschern und Forschungsstätten
+zusammen.
 3 Das Bundesamt unterhält einen Auskunftsdienst für die Beantwortung von Anfragen aus der Öffentlichkeit.
 
 3. Abschnitt: Sicherstellung des Datenschutzes
@@ -1118,13 +1155,6 @@ Amtsgeheimnis und Sorgfaltspflicht
 
 Amtsgeheimnis und ist verpflichtet, alle während der Erhebung erworbenen Informationen und die in den Erhebungs- und Hilfspapieren enthaltenen Angaben über
 einzelne natürliche oder juristische Personen gegenüber Dritten geheim zu halten.
-
-14
-
-Eidgenössische Volkszählung 2000 − V
-
-431.112.1
-
 2 Diese Geheimhaltungspflicht gilt auch gegenüber anderen Behörden. Artikel 14
 
 BStatG ist anwendbar.
@@ -1137,8 +1167,8 @@ sicheren Transport und eine sichere Aufbewahrung der Erhebungs- und Hilfspapiere
 5 Werden Aufträge im Zusammenhang mit der Erhebung an Dienstleistungszentren
 
 erteilt, so müssen diese schriftlich davon in Kenntnis gesetzt werden, dass dieser
-Artikel auf alle Personen anwendbar ist, die geheim zu haltende Angaben im Zusammenhang mit der Erhebung erhalten oder bearbeiten. Die Dienstleistungszentren
-verpflichten sich, die nötigen organisatorischen Massnahmen zu treffen.
+Artikel auf alle Personen anwendbar ist, die geheim zu haltende Angaben im
+Zusammenhang mit der Erhebung erhalten oder bearbeiten. Die Dienstleistungszentren verpflichten sich, die nötigen organisatorischen Massnahmen zu treffen.
 Art. 29
 
 Verwendung der Merkmale, Anonymisierung
@@ -1158,12 +1188,20 @@ Die Hilfsmerkmale Name und Adresse der Arbeitsstätte bzw. der Schule dürfen
 als Grundlage für eine Erstbefragung der Arbeitsstätte bzw. der Schule für das BUR
 des Bundesamtes für Statistik verwendet werden.
 
-4 Die Personenbezeichnungen dienen der Vollständigkeitskontrolle der Erhebung
+4 Die Personenbezeichnungen dienen der Vollständigkeitskontrolle
+
+der Erhebung
 sowie der Bestimmung von Erhebungsmerkmalen. Sie dürfen zu diesem Zwecke
 vorübergehend gespeichert und zwischen den an der Erhebung beteiligten Stellen
+
+15
+
+431.112.1
+
+Statistik
+
 übermittelt, aber weder an Dritte weitergegeben noch sonstwie verwendet werden.
 Nach dem Abschluss der gemeindeweisen Aufarbeitung sind sie zu löschen.
-
 Art. 30
 
 Verwendung der Merkmale zur Harmonisierung
@@ -1191,12 +1229,6 @@ Haushalts- oder Wohnungsnummer;
 e.
 
 Name und Vorname der Befragten;
-
-15
-
-431.112.1
-
-Statistik
 
 f.
 
@@ -1257,21 +1289,27 @@ Dateien sind zu vernichten.
 5 Die ordnungsgemässe Vernichtung ist dem kantonalen Kontrollorgan schriftlich zu
 
 bestätigen.
+16
+
+Eidgenössische Volkszählung 2000 − V
+
+431.112.1
+
 6 Die Verwendung der in die Einwohnerregister übernommenen Merkmale richtet
 
 sich nach den massgebenden Bestimmungen der Kantone und Gemeinden.
-7 Das Bundesamt stellt den Kantonen und Gemeinden die zur Harmonisierung notwendigen Nomenklaturen zur Verfügung.
+7 Das Bundesamt stellt den Kantonen und Gemeinden die zur Harmonisierung not-
 
+wendigen Nomenklaturen zur Verfügung.
 Art. 31
 
 Verwendung der Merkmale zum Aufbau eines eidgenössischen
 Gebäude- und Wohnungsregisters
 
-1 Das Bundesamt kann die folgenden Merkmale und Identifikatoren aus der Strukturerhebung der Schweiz zum Aufbau eines eidgenössischen Gebäude- und Wohnungsregisters verwenden:
+1 Das Bundesamt kann die folgenden Merkmale und Identifikatoren aus der Struktu-
 
+rerhebung der Schweiz zum Aufbau eines eidgenössischen Gebäude- und Wohnungsregisters verwenden:
 a.
-
-16
 
 Gemeindenummer des Bundesamtes für Statistik;
 
@@ -1282,8 +1320,6 @@ Zählkreisnummer;
 c.
 
 Gebäudenummer;
-
-Eidgenössische Volkszählung 2000 − V
 
 d.
 
@@ -1321,8 +1357,6 @@ l.
 
 Energieträger für Warmwasser;
 
-431.112.1
-
 m. Wohnungsnummer;
 n.
 
@@ -1357,7 +1391,14 @@ Vernichtung der Erhebungspapiere
 
 Das Bundesamt vernichtet die Erhebungspapiere, sobald Erfassung und Kontrolle
 der Daten abgeschlossen sind.
+
+17
+
+431.112.1
+
 Art. 33
+
+Statistik
 
 Weitergabe von Einzeldaten
 
@@ -1384,16 +1425,10 @@ notwendigen vertraglichen Abmachungen getroffen sind.
 3 Personen oder Stellen, denen Einzeldaten übermittelt werden, dürfen diese Dritten
 
 nicht bekannt geben.
-
-17
-
-431.112.1
-
-Statistik
-
 4 Die Empfänger müssen die erhaltenen Daten nach Abschluss der Arbeiten dem
-Bundesamt zurückgeben oder vernichten. Die Statistikstellen der Kantone und Gemeinden sind für ihre Gebiete von dieser Pflicht ausgenommen.
 
+Bundesamt zurückgeben oder vernichten. Die Statistikstellen der Kantone und
+Gemeinden sind für ihre Gebiete von dieser Pflicht ausgenommen.
 Art. 34
 
 Veröffentlichung der Ergebnisse
@@ -1427,25 +1462,29 @@ Zuständige Kontrollorgane
 
 1 Die Kantone bestimmen eine Amtsstelle (Kontrollorgan), welche für die Einhal-
 
-tung des Datenschutzes sorgt. Sie darf nicht identisch sein mit der in Artikel 14 Absatz 2 erwähnten Stelle. Die Bearbeitung von Personendaten darf nicht Teil ihres
+tung des Datenschutzes sorgt. Sie darf nicht identisch sein mit der in Artikel 14
+Absatz 2 erwähnten Stelle. Die Bearbeitung von Personendaten darf nicht Teil ihres
 üblichen Aufgabenbereiches sein.
 2 Wenn eine kantonale oder eine städtische Amtsstelle im Auftrag des Bundesamtes
 
 die Aufarbeitung der Erhebungspapiere besorgt, bleibt das kantonale Kontrollorgan
 zuständig.
 3 Die Kontrollorgane handeln unabhängig und ohne Instruktionen.
-4 Auf Bundesebene wird diese Kontrolle durch den eidgenössischen Datenschutzbe-
 
-auftragten nach dem Bundesgesetz über den Datenschutz8 ausgeübt.
+18
+
+Eidgenössische Volkszählung 2000 − V
+
+431.112.1
+
+4 Auf Bundesebene wird diese Kontrolle durch den eidgenössischen Datenschutz-
+
+beauftragten nach dem Bundesgesetz über den Datenschutz8 ausgeübt.
 Art. 36
 
 Aufgaben der Kontrollorgane
 
 1 Die Kontrollorgane erfüllen folgende Datenschutzaufgaben:
-
-8
-
-18
 
 a.
 
@@ -1462,13 +1501,8 @@ c.
 
 sie überwachen die Nachführung und Korrektur der Einwohnerregister, den
 Aufbau des eidgenössischen Gebäude- und Wohnungsregisters und die Einhaltung des Nachteilsverbots;
-SR 235.1
-
-Eidgenössische Volkszählung 2000 − V
 
 d.
-
-431.112.1
 
 sie beraten die mit der Erhebung beauftragten sowie die auskunftspflichtigen
 Stellen und Personen in Datenschutzfragen.
@@ -1488,9 +1522,9 @@ Art. 37
 
 Verteilung der Kosten
 
-1 Der Bund trägt die Kosten für die von ihm geleistete Öffentlichkeitsarbeit, die Er-
+1 Der Bund trägt die Kosten für die von ihm geleistete Öffentlichkeitsarbeit, die
 
-hebungsunterlagen, die Nacherhebung, die Erfassung und Aufarbeitung der Erhebungspapiere sowie für die Auswertungen und die Veröffentlichung der Ergebnisse
+Erhebungsunterlagen, die Nacherhebung, die Erfassung und Aufarbeitung der Erhebungspapiere sowie für die Auswertungen und die Veröffentlichung der Ergebnisse
 durch das Bundesamt.
 2 Er leistet Beiträge für die Teilnahme an den Instruktionskursen des Bundes und der
 
@@ -1503,30 +1537,33 @@ richtet sich nach dem kantonalen Recht.
 5 Die Kosten von Zusatzerhebungen gehen zu Lasten der Behörden, die sie veranlas-
 
 sen.
-Art. 38
 
-Unterstützungsbeiträge für die Harmonisierung kantonaler und
-kommunaler Einwohner-, Gebäude- und Wohnungsregister
+8
 
-1 Der Bund fördert die Harmonisierung und die Koordination von Einwohner-, Ge-
-
-bäude- und Wohnungsregistern durch finanzielle Beiträge an die Kantone auf Gesuch hin.
-2 Die Kantone koordinieren die Gesuche ihrer Gemeinden.
-3 In den Gesuchen muss die nachhaltige Harmonisierungs- und Koordinationswir-
-
-kung der geplanten Massnahmen nachgewiesen werden. Die Kantone oder die Gemeinden führen insbesondere die in Artikel 30 Absatz 1 Buchstaben a, c und d aufgeführten Identifikatoren in ihren Einwohnerregistern nach.
-4 Die Gesuche müssen bis spätestens am 31. Dezember 1999 an das Bundesamt ge-
-
-richtet werden. Bewilligte Beträge werden auf der Grundlage einer vom Bundesamt
-definierten Kontrolle der Datenqualität ausbezahlt.
+SR 235.1
 
 19
 
 431.112.1
 
-Art. 39
+Art. 38
 
 Statistik
+
+Unterstützungsbeiträge für die Harmonisierung kantonaler und
+kommunaler Einwohner-, Gebäude- und Wohnungsregister
+
+1 Der Bund fördert die Harmonisierung und die Koordination von Einwohner-,
+Gebäude- und Wohnungsregistern durch finanzielle Beiträge an die Kantone auf
+Gesuch hin.
+2 Die Kantone koordinieren die Gesuche ihrer Gemeinden.
+3 In den Gesuchen muss die nachhaltige Harmonisierungs- und Koordinationswirkung der geplanten Massnahmen nachgewiesen werden. Die Kantone oder die
+Gemeinden führen insbesondere die in Artikel 30 Absatz 1 Buchstaben a, c und d
+aufgeführten Identifikatoren in ihren Einwohnerregistern nach.
+4 Die Gesuche müssen bis spätestens am 31. Dezember 1999 an das Bundesamt
+
+gerichtet werden. Bewilligte Beträge werden auf der Grundlage einer vom Bundesamt definierten Kontrolle der Datenqualität ausbezahlt.
+Art. 39
 
 Posttaxen
 
@@ -1540,7 +1577,8 @@ Bundes, der Kantone und der Gemeinden;
 
 b.
 
-Sendungen bis 5 kg im Verkehr zwischen Behörden, Amtsstellen der Gemeinden und Zählpersonal.
+Sendungen bis 5 kg im Verkehr zwischen Behörden, Amtsstellen der
+Gemeinden und Zählpersonal.
 
 2 Auf den Sendungen sind der Absender anzugeben sowie die Vermerke «Pauschal
 
@@ -1563,6 +1601,12 @@ zwischen Behörden und Amtsstellen des Bundes, der Kantone und der Gemeinden.
 schen Absender und Versandbahnhof sowie Bestimmungsbahnhof und Empfänger
 einschliessen. Die Frachtbriefe können beim Bundesamt bezogen werden.
 
+20
+
+Eidgenössische Volkszählung 2000 − V
+
+431.112.1
+
 5. Abschnitt: Schlussbestimmungen
 Art. 41
 
@@ -1578,13 +1622,13 @@ Diese Verordnung tritt am 1. März 1999 in Kraft.
 
 9
 
-20
-
 [AS 1988 1915; SR 235.11 Art. 36 Ziff. 5]
 
-Eidgenössische Volkszählung 2000 − V
+21
 
 431.112.1
+
+Statistik
 
 Anhang
 (Art. 2 Abs. 2)
@@ -1597,8 +1641,9 @@ mit der Absicht dauernden Verbleibens aufhält.
 
 2.
 
-Bei den schweizerischen Staatsangehörigen ist dies in der Regel die Gemeinde, in welcher der Heimatschein hinterlegt ist, die Steuern bezahlt und
-die politischen Rechte ausgeübt werden.
+Bei den schweizerischen Staatsangehörigen ist dies in der Regel die
+Gemeinde, in welcher der Heimatschein hinterlegt ist, die Steuern bezahlt
+und die politischen Rechte ausgeübt werden.
 
 3.
 
@@ -1614,15 +1659,19 @@ Der wirtschaftliche Wohnsitz ist in der Regel mit dem zivilrechtlichen identisch
 
 Personen haben ihren wirtschaftlichen Wohnsitz in derjenigen Gemeinde, in
 der oder in deren Umgebung sie während mindestens vier Tagen pro Woche
-erwerbstätig sind bzw. eine Schule besuchen, sofern sie nicht täglich an ihren zivilrechtlichen Wohnsitz zurückkehren.
+erwerbstätig sind bzw. eine Schule besuchen, sofern sie nicht täglich an
+ihren zivilrechtlichen Wohnsitz zurückkehren.
 
 3.
 
 Personen, die weder erwerbstätig sind noch eine Schule besuchen und die
 zwei Wohnsitze angeben, haben ihren wirtschaftlichen Wohnsitz in der
-Zählgemeinde, in der sie sich zur Zeit der Erhebung seit mehr als sechs Monaten aufhalten.
+Zählgemeinde, in der sie sich zur Zeit der Erhebung seit mehr als sechs
+Monaten aufhalten.
 Ausnahme: Pensionäre in Alters- und Pflegeheimen, Waisenhäusern, Erziehungsheimen und Klöstern werden in jedem Falle als in der Gemeinde wirtschaftlich wohnhaft betrachtet, in der das Heim oder die Institution liegt,
 auch wenn sie sich noch nicht seit mehr als sechs Monaten dort aufhalten.
+
+22
 
 4.
 
@@ -1634,11 +1683,3 @@ Wohnsitz in der Zählgemeinde, in der sie sich zur Zeit der Erhebung überwiegen
 Asylsuchende sowie Personen ohne ständigen Wohnsitz werden an dem Ort
 als wirtschaftlich wohnhaft betrachtet, an dem sie sich zur Zeit der Erhebung
 aufhalten.
-
-21
-
-431.112.1
-
-22
-
-Statistik
