@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2)"
 short: "BVV 2"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20030101-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.441.1
 
 (BVV 2)
-vom 18. April 1984 (Stand am 10. Dezember 2002)
+vom 18. April 1984 (Stand am 24. Juni 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19821 über die
@@ -199,12 +199,11 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Überprüfung des Anschlusses
 (Art. 11 Abs. 4 BVG)
 
-1 Der Arbeitgeber muss seiner AHV-Ausgleichskasse alle für die Überprüfung sei-
+1 Der
 
-nes Anschlusses notwendigen Auskünfte erteilen.
-2 Er muss ihr eine Bescheinigung seiner Vorsorgeeinrichtung zustellen, aus der her-
-
-vorgeht, dass der Anschluss nach den Vorschriften des BVG erfolgt ist. Ist er der
+Arbeitgeber muss seiner AHV-Ausgleichskasse alle für die Überprüfung
+seines Anschlusses notwendigen Auskünfte erteilen.
+2 Er muss ihr eine Bescheinigung seiner Vorsorgeeinrichtung zustellen, aus der hervorgeht, dass der Anschluss nach den Vorschriften des BVG erfolgt ist. Ist er der
 Vorsorgeeinrichtung als einziger Arbeitgeber angeschlossen, so gilt die Kopie des
 Entscheides der Aufsichtsbehörde über die Registrierung als Bescheinigung.
 3 Die AHV-Ausgleichskasse meldet der zuständigen Aufsichtsbehörde Arbeitgeber,
@@ -854,7 +853,7 @@ die Beitragserhebung und die Ausrichtung der Leistungen, sowie die Rechtmässigk
 3 Die Kontrollstelle muss dem obersten Organ der Vorsorgeeinrichtung schriftlich
 
 über das Ergebnis ihrer Prüfung berichten. Sie empfiehlt Genehmigung, mit oder
-ohne Einschränkung, oder Rückweisung der Jahresrechnung. Stellt die Kontrollstel-
+ohne Einschränkung, oder Rückweisung der Jahresrechnung. Stellt die Kontroll-
 
 13
 
@@ -862,7 +861,8 @@ ohne Einschränkung, oder Rückweisung der Jahresrechnung. Stellt die Kontrollst
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-le bei der Durchführung ihrer Prüfung Verstösse gegen Gesetz, Verordnung, Weisungen oder Reglemente fest, so hält sie dies in ihrem Bericht fest.
+stelle bei der Durchführung ihrer Prüfung Verstösse gegen Gesetz, Verordnung,
+Weisungen oder Reglemente fest, so hält sie dies in ihrem Bericht fest.
 4 Überträgt die Vorsorgeeinrichtung die Geschäftsführung oder die Verwaltung ganz
 
 oder teilweise einem Dritten, so ist auch die Tätigkeit dieses Dritten ordnungsgemäss zu prüfen.
@@ -976,28 +976,40 @@ zuweisen.
 
 831.441.1
 
-Art. 44
+Art. 4428
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Deckungslücken
+Unterdeckung
 (Art. 65 BVG)
 
-1 Die Vorsorgeeinrichtung muss Deckungslücken selbst beheben. Der Sicherheits-
+1 Eine Unterdeckung besteht, wenn am Bilanzstichtag das nach anerkannten Grund-
 
-fonds tritt erst dafür ein, wenn sie zahlungsunfähig ist.
-2 Sie muss die Aufsichtsbehörde über Deckungslücken und über die dagegen ergrif-
+sätzen durch den Experten für berufliche Vorsorge berechnete versicherungstechnisch notwendige Vorsorgekapital nicht durch das dafür verfügbare Vorsorgevermögen gedeckt ist. Die Einzelheiten für die Ermittlung der Unterdeckung sind im
+Anhang festgelegt.
+2 Die Vorsorgeeinrichtung muss eine Unterdeckung selbst beheben. Der Sicherheitsfonds tritt erst dafür ein, wenn sie zahlungsunfähig ist.
+3 Die Vorsorgeeinrichtung muss die Aufsichtsbehörde:
 
-fenen Massnahmen unterrichten.
-Art. 44a28
+a.
 
-Periodische Überprüfung der finanziellen Lage
-der Vorsorgeeinrichtungen
-(Art. 65 Abs. 1 und 97 Abs. 1 BVG)
+über die Unterdeckung unterrichten. Die Meldung muss spätestens dann
+erfolgen, wenn die Unterdeckung aufgrund der Jahresrechnung ausgewiesen
+ist;
 
-Das BSV überprüft jährlich, gestützt auf die Daten der Aufsichtsbehörden, die
-finanzielle Lage der Vorsorgeeinrichtungen und erstattet dem Bundesrat Bericht.
-Das Bundesamt für Privatversicherung wirkt an diesem Bericht mit, indem es Angaben über die Lage der Lebensversicherer liefert.
+b.
+
+über die zur Behebung der Unterdeckung ergriffenen Massnahmen informieren und sich über den Zeitraum äussern, in welchem die Unterdeckung voraussichtlich behoben werden kann;
+
+c.
+
+regelmässig über die Umsetzung des Massnahmenkonzepts und über die
+Wirksamkeit der Massnahmen orientieren.
+
+4 Sie muss zudem die Versicherten, Rentnerinnen und Rentner angemessen über die
+
+Unterdeckung und die Massnahmen zu deren Behebung informieren.
+5 Die Massnahmen müssen dem Grad der Unterdeckung angepasst sein.
+
 Art. 45
 
 Abweichung vom Grundsatz der Bilanzierung in geschlossener
@@ -1028,6 +1040,13 @@ aus Artikel 70 BVG pauschal erbringen.
 
 16
 
+Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003
+(AS 2003 1725).
+
+831.441.1
+
+BVV 2
+
 a.
 
 sich reglementarisch verpflichtet, mindestens die Leistungen nach Artikel 21
@@ -1039,13 +1058,6 @@ beweist, dass der Gesamtaufwand um mehr als 1 Prozent der koordinierten
 Löhne der Versicherten, die für die Altersleistungen Beiträge zu entrichten
 haben, höher ist als dies zur Erfüllung aller gesetzlichen Leistungen ohne
 Berücksichtigung der Sondermassnahmen notwendig wäre.
-
-Eingefügt durch Ziff. I der V vom 23. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3904).
-
-831.441.1
-
-BVV 2
 
 2. Abschnitt: Rechnungswesen und Rechnungslegung29
 Art. 4730
@@ -1080,8 +1092,6 @@ Verkehrswert eingesetzt werden dürfen.
 Zeitpunkt zukommt, auf den die Bilanz errichtet wird. Die Bewertung kann auch
 zum Anschaffungs-, Kurs- oder Ertragswert erfolgen, sofern dieser nicht über dem
 Verkehrswert liegt.
-3 Von der einmal gewählten Bewertungsmethode soll ohne wichtigen Grund nicht
-abgewichen werden.
 
 29
 30
@@ -1101,6 +1111,9 @@ Ausdruck gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
 831.441.1
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+3 Von der einmal gewählten Bewertungsmethode soll ohne wichtigen Grund nicht
+abgewichen werden.
 
 3. Abschnitt: Anlage des Vermögens
 Art. 4933
@@ -1147,12 +1160,6 @@ erwartenden Entwicklung des Versichertenbestandes.
 3 Sie muss bei der Anlage des Vermögens die Grundsätze der angemessenen Risiko-
 
 verteilung einhalten; die Mittel müssen insbesondere auf verschiedene Anlagekategorien, Regionen und Wirtschaftszweige verteilt werden.
-Art. 51
-
-Ertrag
-(Art. 71 Abs. 1 BVG)
-
-Die Vorsorgeeinrichtung muss einen dem Geld-, Kapital- und Immobilienmarkt entsprechenden Ertrag anstreben.
 
 33
 34
@@ -1173,6 +1180,12 @@ Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1265).
 
 BVV 2
 
+Art. 51
+
+Ertrag
+(Art. 71 Abs. 1 BVG)
+
+Die Vorsorgeeinrichtung muss einen dem Geld-, Kapital- und Immobilienmarkt entsprechenden Ertrag anstreben.
 Art. 52
 
 Liquidität
@@ -1209,25 +1222,17 @@ Begrenzung der einzelnen Anlagen
 (Art. 71 Abs. 1 BVG)
 
 Für die Anlage gelten folgende Begrenzungen:
+a.40 100 Prozent:
 
 37
 38
 39
 40
 
-a.40 100 Prozent:
-
 Für Forderungen gegen Schuldner mit Sitz oder Wohnsitz in
 der Schweiz, je Schuldner aber höchstens 15 Prozent, wenn
 es sich nicht um Forderungen gegen Bund, Kantone, Banken
 oder Versicherungseinrichtungen handelt;
-
-b.
-
-Für Grundpfandtitel auf Grundstücken nach Artikel 53
-Buchstabe c; diese dürfen bis höchstens 80 Prozent des Verkehrswertes belehnt werden; die schweizerischen Pfandbriefe werden wie Grundpfandtitel behandelt;
-
-75 Prozent:
 
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
 (AS 1992 2234).
@@ -1241,7 +1246,14 @@ Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
 
 831.441.1
 
+b.
+
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+75 Prozent:
+
+Für Grundpfandtitel auf Grundstücken nach Artikel 53
+Buchstabe c; diese dürfen bis höchstens 80 Prozent des Verkehrswertes belehnt werden; die schweizerischen Pfandbriefe werden wie Grundpfandtitel behandelt;
 
 c.41 50 Prozent:
 
@@ -1302,25 +1314,15 @@ Für Grundstücke, Aktien, ähnliche Wertschriften und andere
 Beteiligungen;
 
 c.44 50 Prozent:
-d.
 
 41
 42
 43
 44
-45
 
 20
 
 Für Anlagen nach Artikel 54 Buchstaben d und g;
-
-30 Prozent:
-
-Für Anlagen nach Artikel 54 Buchstaben e und f;
-
-e.45 30 Prozent:
-
-Für Anlagen nach Artikel 54 Buchstaben f und g.
 
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
 (AS 1992 2234).
@@ -1330,12 +1332,20 @@ Eingefügt durch Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
 (AS 1992 2234).
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
 (AS 1992 2234).
-Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
-(AS 1992 2234).
 
 831.441.1
 
 BVV 2
+
+d.
+
+30 Prozent:
+
+Für Anlagen nach Artikel 54 Buchstaben e und f;
+
+e.45 30 Prozent:
+
+Für Anlagen nach Artikel 54 Buchstaben f und g.
 
 Art. 5646
 
@@ -1391,17 +1401,13 @@ Finanzgeschäften ergeben oder sich im Zeitpunkt der Ausübung des Rechtes ergeb
 4 Der Einsatz derivativer Finanzinstrumente darf auf das Gesamtvermögen keine
 
 Hebelwirkung ausüben.
-5 Die Begrenzungen nach den Artikeln 54 und 55 sind unter Einbezug der derivati-
 
-ven Finanzinstrumente einzuhalten.
-6 Für die Einhaltung der Deckungspflicht und der Begrenzungen sind die Verpflich-
-
-tungen massgebend, die sich für die Vorsorgeeinrichtung aus den derivativen
-Finanzinstrumenten bei Wandlung in die Basisanlage im extremsten Fall ergeben
-können.
+45
 46
 47
 
+Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
+(AS 1992 2234).
 Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1265).
 Eingefügt durch Ziff. I der V vom 24. April 1996, in Kraft seit 1. Juli 1996
 (AS 1996 1494).
@@ -1412,6 +1418,10 @@ Eingefügt durch Ziff. I der V vom 24. April 1996, in Kraft seit 1. Juli 1996
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
+5 Die Begrenzungen nach den Artikeln 54 und 55 sind unter Einbezug der derivativen Finanzinstrumente einzuhalten.
+6 Für die Einhaltung der Deckungspflicht und der Begrenzungen sind die Verpflichtungen massgebend, die sich für die Vorsorgeeinrichtung aus den derivativen
+Finanzinstrumenten bei Wandlung in die Basisanlage im extremsten Fall ergeben
+können.
 7 In der Jahresrechnung müssen alle laufenden derivativen Finanzinstrumente vollumfänglich dargestellt werden.
 
 Art. 57
@@ -1455,6 +1465,23 @@ verpfändet werden.
 
 3 Die Aufsichtsbehörde kann im Einzelfall andere Arten der Sicherstellung zulassen.
 
+48
+49
+50
+51
+
+22
+
+Fassung gemäss Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
+Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
+(AS 1992 2234).
+Fassung gemäss Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
+SR 952.0
+
+831.441.1
+
+BVV 2
+
 Art. 58a52
 
 Meldepflicht
@@ -1465,27 +1492,8 @@ Meldepflicht
 dem vereinbarten Fälligkeitstermin melden, wenn reglementarische Beiträge noch
 nicht überwiesen sind.
 2 Bevor die Vorsorgeeinrichtung beim Arbeitgeber Mittel ungesichert neu anlegt, die
+
 nicht zweifelsfrei nach Artikel 57 Absätze 1 und 2 auf diese Weise angelegt werden
-
-48
-49
-50
-51
-52
-
-22
-
-Fassung gemäss Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
-Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993
-(AS 1992 2234).
-Fassung gemäss Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
-SR 952.0
-Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
-
-831.441.1
-
-BVV 2
-
 dürfen, muss sie ihrer Aufsichtsbehörde von dieser Neuanlage mit ausreichender
 Begründung Meldung erstatten.
 3 Die
@@ -1522,6 +1530,12 @@ Art. 60a
 79a
 
 Absatz 2 BVG gelten folgende Bestimmungen:
+
+52
+53
+54
+55
+
 a.
 
 Als Rücktrittsalter gilt das ordentliche reglementarische Rücktrittsalter.
@@ -1535,22 +1549,7 @@ c.
 Die maximal zulässige Einkaufssumme wird für jedes Ereignis, das zu einem
 Einkaufsbedarf führt, gesondert festgelegt.
 
-d.
-
-Die maximal zulässige Einkaufssumme gilt insgesamt für alle Einkäufe, die
-auf das selbe Ereignis zurückzuführen sind.
-
-2 Unter die Begrenzung fallen:
-
-a.
-
-53
-54
-55
-
-Einkäufe von fehlenden Versicherungsjahren oder in fehlendes Spar- oder
-Deckungskapital, die der Verbesserung des Vorsorgeschutzes dienen;
-
+Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
 Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1265).
 Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1265).
 Eingefügt durch Ziff. I der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
@@ -1560,7 +1559,19 @@ Eingefügt durch Ziff. I der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 
 831.441.1
 
+d.
+
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+Die maximal zulässige Einkaufssumme gilt insgesamt für alle Einkäufe, die
+auf das selbe Ereignis zurückzuführen sind.
+
+2 Unter die Begrenzung fallen:
+
+a.
+
+Einkäufe von fehlenden Versicherungsjahren oder in fehlendes Spar- oder
+Deckungskapital, die der Verbesserung des Vorsorgeschutzes dienen;
 
 b.
 
@@ -1635,7 +1646,6 @@ Art. 74 Abs. 1
 ...
 Art. 136 Abs. 2 und 3
 2 Aufgehoben
-
 3 ...
 
 Fünfter Abschnitt (Art. 181–199)
@@ -1688,3 +1698,46 @@ Die erste Überprüfung des Mindestzinssatzes erfolgt im Jahre 2003.
 SR 831.201
 Dieser Art. hat heute eine neue Fassung.
 AS 2002 3904
+
+831.441.1
+
+BVV 2
+
+Anhang66
+(Art. 44 Abs. 1)
+
+Ermittlung der Unterdeckung der Vorsorgeeinrichtung
+nach Artikel 44 Absatz 1 der Verordnung
+1 Der Deckungsgrad der Vorsorgeeinrichtung wird wie folgt definiert:
+
+Vv × 100
+= Deckungsgrad in Prozent
+Vk
+Wobei für Vv gilt:
+
+Die gesamten Aktiven per Bilanzstichtag zu Marktwerten
+bilanziert, vermindert um Verbindlichkeiten, passive Rechnungsabgrenzung und Arbeitgeberbeitragsreserven. Es ist das
+effektive Vorsorgevermögen massgebend, wie es aus der tatsächlichen finanziellen Lage nach Artikel 47 Absatz 2 hervorgeht. Wertschwankungsreserven sind dem verfügbaren Vorsorgevermögen zuzurechnen.
+
+Wobei für Vk gilt:
+
+Versicherungstechnisch notwendiges Vorsorgekapital per
+Bilanzstichtag (Spar- und Deckungskapitalien) einschliesslich
+notwendiger Verstärkungen (z.B. für steigende Lebenserwartung).
+
+2 Ist der so berechnete Deckungsgrad kleiner als 100 Prozent, liegt eine Unter-
+
+deckung im Sinne von Artikel 44 Absatz 1 vor.
+
+66
+
+Eingefügt durch Ziff. II der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003
+(AS 2003 1725).
+
+27
+
+831.441.1
+
+28
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
