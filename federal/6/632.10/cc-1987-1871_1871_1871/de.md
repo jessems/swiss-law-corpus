@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20030401-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zolltarifgesetz
 632.10
 
 (ZTG)
-vom 9. Oktober 1986 (Stand am 25. März 2003)
+vom 9. Oktober 1986 (Stand am 1. Februar 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 28 und 29 der Bundesverfassung1,
@@ -42,6 +42,7 @@ Zollbemessung
 
 sind nach dem Bruttogewicht zu verzollen.
 2 Der Bundesrat erlässt Vorschriften zur Gewährleistung der Bruttoverzollung sowie
+
 zur Vermeidung von Missbräuchen und Unbilligkeiten, die sich aus dieser Verzollungsart ergeben können.
 3 Ist der Zollansatz auf je 100 kg festgelegt, so wird das für die Verzollung massge-
 
@@ -55,7 +56,6 @@ Generaltarif
 Der Bundesrat kann einzelne Ansätze des Generaltarifs von sich aus erhöhen, wenn
 dies zur Gewährleistung des mit der Tariferhöhung verfolgten Zwecks unerlässlich
 ist.
-
 AS 1987 1871
 1
 [BS 1 3]
@@ -79,10 +79,12 @@ Gebrauchstarif
 
 Bundesrat Abkommen über Zollansätze vorläufig anwenden und die sich daraus
 ergebenden Zollansätze vorläufig in Kraft setzen. Ebenso kann er Zollansätze vorläufig in Kraft setzen, die sich aus Abkommen ergeben, die der Bundesrat nach Artikel 2 des Bundesgesetzes vom 25. Juni 19824 über aussenwirtschaftliche Massnahmen vorläufig anwenden kann.
-2 Der Bundesrat kann Zollansätze, die sich im Verhältnis zu den in Zollverträgen gesenkten Ansätzen als überhöht erweisen, entsprechend herabsetzen.
-3 Wenn es die Interessen der schweizerischen Volkswirtschaft erfordern, kann der
-Bundesrat auch unabhängig von Zollverträgen nach Anhören der Zollexpertenkommission:
+2 Der Bundesrat kann Zollansätze, die sich im Verhältnis zu den in Zollverträgen ge-
 
+senkten Ansätzen als überhöht erweisen, entsprechend herabsetzen.
+3 Wenn es die Interessen der schweizerischen Volkswirtschaft erfordern, kann der
+
+Bundesrat auch unabhängig von Zollverträgen nach Anhören der Zollexpertenkommission:
 a.
 
 Zollansätze angemessen herabsetzen;
@@ -101,9 +103,11 @@ Ausfuhrtarif
 Zoll erhoben.
 2 Sofern sich infolge ausserordentlicher Verhältnisse im Ausland die Zollansätze des
 
-Ausfuhrtarifs als ungenügend erweisen, um den Abfluss der darin aufgeführten Waren nach dem Ausland zu verhindern, kann der Bundesrat für solange, als es die Umstände erfordern, die Zollansätze erhöhen und dort, wo Waren ohne Zollansatz in
-den Zolltarif eingereiht sind, solche Ansätze festsetzen.
-3 Der Bundesrat hat die Zollansätze des Ausfuhrtarifs zu ermässigen oder aufzuheben, soweit sie für die Gewährleistung der Inlandsversorgung nicht mehr nötig sind.
+Ausfuhrtarifs als ungenügend erweisen, um den Abfluss der darin aufgeführten Waren nach dem Ausland zu verhindern, kann der Bundesrat für solange, als es die Umstände erfordern, die Zollansätze erhöhen und dort, wo Waren ohne Zollansatz in den
+Zolltarif eingereiht sind, solche Ansätze festsetzen.
+3 Der Bundesrat hat die Zollansätze des Ausfuhrtarifs zu ermässigen oder aufzuhe-
+
+ben, soweit sie für die Gewährleistung der Inlandsversorgung nicht mehr nötig sind.
 4 Der Bundesrat kann die zollfreie Ausfuhr der im Ausfuhrtarif aufgeführten Waren
 
 von Bedingungen abhängig machen oder mit Auflagen versehen.
@@ -139,7 +143,8 @@ Art. 7
 Ausserordentliche Verhältnisse in den Beziehungen zum Ausland
 
 Werden durch ausländische Massnahmen oder ausserordentliche Verhältnisse im
-Ausland die Aussenhandelsbeziehungen der Schweiz derart beeinflusst, dass wesentliche schweizerische Wirtschaftsinteressen beeinträchtigt werden, kann der Bundesrat, für solange als es die Umstände erfordern, die in Betracht kommenden Zollansätze abändern oder, soweit Zollfreiheit besteht, Zölle einführen sowie andere geeignete Massnahmen treffen.
+Ausland die Aussenhandelsbeziehungen der Schweiz derart beeinflusst, dass wesentliche schweizerische Wirtschaftsinteressen beeinträchtigt werden, kann der Bundesrat, für solange als es die Umstände erfordern, die in Betracht kommenden Zollansätze abändern oder, soweit Zollfreiheit besteht, Zölle einführen sowie andere
+geeignete Massnahmen treffen.
 
 4. Abschnitt:7 Aussenhandelsstatistik
 Art. 88
@@ -153,12 +158,14 @@ Art. 911
 
 Änderungen im Rahmen des Harmonisierten Systems12
 
-1 Der Bundesrat ist ermächtigt, die vom Rat über die Zusammenarbeit auf dem Gebiete des Zollwesens nach Artikel 16 des Internationalen Übereinkommens vom
+1 Der Bundesrat ist ermächtigt, die vom Rat über die Zusammenarbeit auf dem Ge-
+
+biete des Zollwesens nach Artikel 16 des Internationalen Übereinkommens vom
 14. Juni 198313 über das Harmonisierte System zur Bezeichnung und Codierung der
 Waren empfohlenen Änderungen anzunehmen und den Generaltarif anzupassen.
-2 Er kann gemäss Artikel 3 Absatz 1 Buchstabe c dieses Übereinkommens Tariflinien
-des Generaltarifs im Gebrauchstarif als statistische Linien führen, soweit dadurch
-keine Änderung der Zollbelastung eintritt.
+2 Er kann gemäss Artikel 3 Absatz 1 Buchstabe c dieses Übereinkommens Tarifli-
+
+nien des Generaltarifs im Gebrauchstarif als statistische Linien führen, soweit dadurch keine Änderung der Zollbelastung eintritt.
 
 7
 8
@@ -205,6 +212,7 @@ festsetzen; er nimmt dabei Rücksicht auf die anderen Wirtschaftszweige.
 
 scheidungsgrundlage für die Festsetzung der Zollansätze notwendigen Daten bezüglich Importmengen und -preise landwirtschaftlicher Erzeugnisse.
 3 Erfordern die Marktverhältnisse häufige Anpassungen, so kann der Bundesrat diese
+
 Kompetenz dem Eidgenössischen Volkswirtschaftsdepartement übertragen.17
 4 Unter Vorbehalt von Artikel 13 Absatz 1 Buchstaben c und d dieses Gesetzes wer-
 
@@ -287,7 +295,10 @@ a.
 
 er Abkommen vorläufig anwendet (Art. 4 Abs. 1);
 
-b.21 Massnahmen nach den Artikeln 4–7 und 9a oder nach dem 6. Abschnitt getroffen werden;
+b.21
+
+Massnahmen nach den Artikeln 4–7 und 9a oder nach dem 6. Abschnitt getroffen werden;
+
 c.
 
 Schwellenpreise neu festgesetzt werden;
@@ -321,7 +332,6 @@ Ursprünglich 7. Abschn. Die ursprünglichen Art. 12–15 wurden zu Art. 14–17
 5
 
 632.10
-
 Art. 15
 
 Schweizerischer Zolltarif
@@ -363,31 +373,32 @@ Aufhebung des Getreidegesetzes notwendig werden.
 
 [AS 1959 1343]
 Art. 1 der V vom 4. Nov. 1987 (SR 632.101).
-Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes,
-in Kraft seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
+Ziff. IV des BG vom 24. März 2000 über die Aufhebung des Getreidegesetzes, in Kraft
+seit 1. Juli 2001 (AS 2001 1539; BBl 1999 9261).
 
 Zolltarifgesetz
 
 632.10
-
 Anhänge 1 und 2
 
 Generaltarif26
 
 26
 
-Dieser Tarif und seine Änderungen werden nicht mehr in der AS veröffentlicht und er ist
-daher in der vorliegenden Sammlung nicht enthalten. Für den heutigen Stand dieses
+Dieser Tarif und seine Änderungen werden nicht mehr in der AS veröffentlicht und er
+ist daher in der vorliegenden Sammlung nicht enthalten (Art. 15 Abs. 1 der Publikationsverordnung vom 17. Nov. 2004 – SR 170.512.1). Für den heutigen Stand dieses
 Tarifs, siehe AS 1987 1876 2311, 1988 1067, 1989 139 Art. 1 1124 Art. 1 1214 2389
 Art. 1, 1991 1599 Art. 1, 1992 1232 Art. 1, 1993 955 Anhang 2004 Art. 1, 1994 1430
 Art. 1 1634 Ziff. I 9 2785 Art. 1, 1995 1829 4932 Art. 1, 2 5366, 1996 3310 Art. 1,
 1997 2236 Ziff. II 2632 2633 2831, 1998 1592 Art. 1, 1999 314 Art. 1 1514 Art. 1 1709
-Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 Abs. 2, 2002 3643, 2003 529 Art. 1;
-SR 641.51 Anhang Ziff. 1, 641.61 Anhang 2 Ziff. 3. Der Text dieser Änderungen kann
-bei der Oberzolldirektion, 3003 Bern, eingesehen werden. Ausserdem werden sie in den
-Generaltarif aufgenommen, der im Internet unter www.zoll.admin.ch publiziert wird.
-Die Änderungen werden ebenfalls in den gestützt auf Art. 15 Abs. 2 dieses Gesetzes herausgegebenen Gebrauchszolltarif (D.3) übernommen, der auf den 1. Jan. 2002 von der
-Oberzolldirektion neu publiziert wird und bei ihr eingesehen und bezogen werden kann.
+Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 Abs. 2, 2002 3643, 2003 529 Art. 1 und
+AS 2005 503; SR 641.51 Anhang Ziff. 1, 641.61 Anhang 2 Ziff. 3. Der Text dieser
+Änderungen kann bei der Oberzolldirektion, 3003 Bern, eingesehen werden. Ausserdem
+werden sie in den Generaltarif aufgenommen, der im Internet unter www.zoll.admin.ch
+publiziert wird. Die Änderungen werden ebenfalls in den gestützt auf Art. 15 Abs. 2
+dieses Gesetzes herausgegebenen Gebrauchszolltarif (D.3) übernommen, der auf den
+1. Jan. 2002 von der Oberzolldirektion neu publiziert wird und bei ihr eingesehen und
+bezogen werden kann.
 
 7
 

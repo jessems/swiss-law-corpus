@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20030401-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 25 marzo 2003)
+del 9 ottobre 1986 (Stato 1° febbraio 2005)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 28 e 29 della Costituzione federale1;
@@ -70,7 +70,6 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 199
 1
 
 632.10
-
 Art. 4
 
 Tariffe doganali
@@ -79,8 +78,10 @@ Tariffa d’uso
 
 1 Se gli interessi dell’economia svizzera lo esigono, il Consiglio federale può applicare
 
-provvisoriamente accordi relativi a dazi e mettere temporaneamente in vigore le aliquote di
-dazio che ne conseguono. Parimenti esso può mettere provvisoriamente in vigore le aliquote di dazio conseguenti da accordi ch’esso può applicare provvisoriamente in virtù dell’articolo 2 della legge federale del 25 giugno 19824 sulle misure economiche esterne.
+provvisoriamente accordi relativi a dazi e mettere temporaneamente in vigore le aliquote
+di dazio che ne conseguono. Parimenti esso può mettere provvisoriamente in vigore le
+aliquote di dazio conseguenti da accordi ch’esso può applicare provvisoriamente in virtù
+dell’articolo 2 della legge federale del 25 giugno 19824 sulle misure economiche esterne.
 2 Il Consiglio federale può ridurre le aliquote di dazio che risultino troppo elevate
 
 rispetto a quelle diminuite da trattati internazionali.
@@ -111,18 +112,17 @@ per le quali non sia stabilita un’aliquota.
 3 Il Consiglio federale diminuirà o revocherà le aliquote della tariffa d’esportazione
 
 non più giustificate dallo stato dell’approvvigionamento del Paese.
-4 Il Consiglio federale può far dipendere da certe condizioni o oneri l’esportazione
+4 Il Consiglio federale può far dipendere da certe condizioni o oneri l’esportazione in
 
-in franchigia delle merci menzionate nella tariffa d’esportazione.
+franchigia delle merci menzionate nella tariffa d’esportazione.
 
 Sezione 3: Misure straordinarie
 Art. 6
 
 Stato di necessità
 
-In circostanze straordinarie, segnatamente nel caso di cataclismi, di carestia o di rincaro
-delle derrate alimentari e delle merci indispensabili, il Consiglio federale può accordare
-agevolazioni doganali temporanee o, eccezionalmente, anche la franchigia doganale.
+In circostanze straordinarie, segnatamente nel caso di cataclismi, di carestia o di rincaro delle derrate alimentari e delle merci indispensabili, il Consiglio federale può accordare agevolazioni doganali temporanee o, eccezionalmente, anche la franchigia
+doganale.
 
 4
 5
@@ -164,10 +164,11 @@ Modifiche nell’ambito del Sistema armonizzato12
 1 Il Consiglio federale è autorizzato a accettare gli emendamenti raccomandati dal
 
 Consiglio di cooperazione doganale in virtù dell’articolo 16 della Convenzione
-internazionale del 14 giugno 198313 sul sistema armonizzato di designazione e di
-codificazione delle merci e ad adattare la tariffa generale.
-2 Esso può, giusta l’articolo 3 capoverso 1 lettera c di questa Convenzione, designare delle linee tariffarie della tariffa generale quali linee statistiche nella tariffa
-d’uso, sempre che ciò non implichi una modificazione dell’aggravio daziario.
+internazionale del 14 giugno 198313 sul sistema armonizzato di designazione e di codificazione delle merci e ad adattare la tariffa generale.
+2 Esso può, giusta l’articolo 3 capoverso 1 lettera c di questa Convenzione, designare
+
+delle linee tariffarie della tariffa generale quali linee statistiche nella tariffa d’uso,
+sempre che ciò non implichi una modificazione dell’aggravio daziario.
 
 7
 8
@@ -217,6 +218,7 @@ può fissare le aliquote di dazio per prodotti agricoli nell’ambito della tari
 relativi ai quantitativi importati e ai prezzi dei prodotti agricoli indispensabili per
 fissare le aliquote di dazio.
 3 Se le condizioni di mercato richiedono adeguamenti frequenti, il Consiglio federale
+
 può delegare questa competenza al Dipartimento federale dell’economia.17
 4 Fatto salvo l’articolo 13 capoverso 1 lettere c e d della presente legge, negli articoli
 20-22 della legge sull’agricoltura18 sono disciplinati i seguenti principi e competenze:
@@ -227,8 +229,7 @@ la determinazione di prezzi soglia;
 
 b.
 
-la determinazione, la modifica e la ripartizione dei contingenti doganali
-elencati nell’allegato 2;
+la determinazione, la modifica e la ripartizione dei contingenti doganali elencati nell’allegato 2;
 
 c.
 
@@ -244,6 +245,7 @@ Clausole di salvaguardia
 le clausole di salvaguardia menzionate negli accordi internazionali
 relativi al settore agricolo, il Consiglio federale può aumentare temporaneamente le
 aliquote della tariffa generale concernenti i prodotti agricoli.
+
 14
 15
 
@@ -313,6 +315,7 @@ sono stabiliti nuovi quantitativi di contingenti doganali o nuove ripartizioni
 temporali.
 
 2 L’Assemblea federale approva gli accordi e decide in merito al mantenimento, al
+
 completamento o alla modificazione dei provvedimenti, sempre che non siano già
 stati abrogati.
 
@@ -357,6 +360,7 @@ Esecuzione
 
 Consiglio federale è incaricato dell’esecuzione. Esso emana le disposizioni
 transitorie.
+
 2 L’Amministrazione delle dogane pubblica la tariffa d’uso.
 
 Art. 16
@@ -366,11 +370,9 @@ Modificazione e abrogazione del diritto federale vigente
 1 Il Consiglio federale adatta alla tariffa generale della presente legge le disposizioni
 
 della legislazione federale che recano voci tariffali e le mette in vigore simultaneamente alla presente legge.
-2 La legge federale del
-
-19 giugno 195928 su la tariffa delle dogane svizzere è
-
+2 La legge federale del 19 giugno 195928 su la tariffa delle dogane svizzere è
 abrogata.
+
 Art. 17
 
 Referendum e entrata in vigore
@@ -400,23 +402,22 @@ in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
 Tariffa delle dogane – LF
 
 632.10
-
 Allegati 1 e 2
 
 Tariffa Doganale31
 
 31
 
-La tariffa non è più pubblicata nella RS (art. 8 cpv. 2 dell’O del 15 apr. 1987 sulle
+La tariffa non è più pubblicata nella RS (art. 15 cpv. 1 dell’O del 17 nov. 2004 sulle
 pubblicazioni ufficiali – RS 170.512.1). Per lo stato attuale, vedi RU 1987 1876 2311,
 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1,
 1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932
-art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1,
-1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1
-2409 art. 1 cpv. 2; RS 641.51 all. n. 1, 641.61 all. 2 n. 3 e RU 2002 3643, 2003 529
-art. 1; RS 641.51 allegato n. 1, 641.61 allegato 2 n. 3.
-Il testo di queste modifiche può essere consultato presso la Direzione generale delle dogane, 3003 Berna. Inoltre queste modifiche sono riprese nella tariffa generale pubblicata
-su Internet sotto www.dogana.admin.ch.
+art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998
+1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1
+cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503; RS 641.51 allegato n. 1, 641.61 allegato 2
+n. 3.
+Il testo di queste modifiche può essere consultato presso la Direzione generale delle dogane, 3003 Berna. Inoltre queste modifiche sono riprese nella tariffa generale pubblicata su
+Internet sotto www.dogana.admin.ch.
 Le modifiche saranno parimenti inserite nella tariffa d’uso delle dogane (documento D 3)
 pubblicata in virtù dell’art. 15 cpv. 2 del presente testo. La nuova tariffa d’uso verrà pubblicata il 1° gen. 2002 dalla Direzione generale delle dogane, 3003 Berna, dove potrà essere pure consultata e ordinata.
 
