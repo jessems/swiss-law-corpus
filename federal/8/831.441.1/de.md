@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2)"
 short: "BVV 2"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.441.1
 
 (BVV 2)
-vom 18. April 1984 (Stand am 28. Dezember 2000)
+vom 18. April 1984 (Stand am 18. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19821 über die
@@ -75,13 +75,9 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 sicherung befreit, wenn sie ein entsprechendes Gesuch an die Vorsorgeeinrichtung
 stellen.
-3 Arbeitnehmer, die nach Absatz l Buchstaben a und e der obligatorischen Versiche-
+3 Arbeitnehmer, die nach Absatz l Buchstaben a und e der obligatorischen Versicherung nicht unterstellt sind, können sich zu den gleichen Bedingungen wie Selbständigerwerbende freiwillig versichern lassen.
+4 Arbeitnehmer, die nach Absatz 1 Buchstaben b und c der obligatorischen Versicherung nicht unterstellt sind, können sich im Rahmen von Artikel 46 BVG versichern lassen.
 
-rung nicht unterstellt sind, können sich zu den gleichen Bedingungen wie Selbständigerwerbende freiwillig versichern lassen.
-4 Arbeitnehmer, die nach Absatz 1 Buchstaben b und c der obligatorischen Versiche-
-
-rung nicht unterstellt sind, können sich im Rahmen von Artikel 46 BVG versichern
-lassen.
 Art. 2
 
 Jahreslohn in Sonderfällen
@@ -111,11 +107,10 @@ c.
 bei Berufen, in denen der Beschäftigungsgrad oder die Einkommenshöhe
 stark schwanken, die koordinierten Löhne pauschal nach dem Durchschnittslohn der jeweiligen Berufsgruppe festsetzt.
 
-2 Die Vorsorgeeinrichtung kann bei der Bestimmung des koordinierten Lohnes fer-
-
-ner vom Jahreslohn abweichen und dafür auf den für eine bestimmte Zahlungsperiode ausgerichteten Lohn abstellen. Die in den Artikeln 2, 7, 8 und 46 BVG aufgeführten Beträge werden dann auf die entsprechende Zahlungsperiode umgerechnet.
+2 Die Vorsorgeeinrichtung kann bei der Bestimmung des koordinierten Lohnes ferner vom Jahreslohn abweichen und dafür auf den für eine bestimmte Zahlungsperiode ausgerichteten Lohn abstellen. Die in den Artikeln 2, 7, 8 und 46 BVG aufgeführten Beträge werden dann auf die entsprechende Zahlungsperiode umgerechnet.
 Sinkt der Lohn vorübergehend unter den gesetzlichen Mindestbetrag, so bleibt der
 Arbeitnehmer dennoch der obligatorischen Versicherung unterstellt.
+
 Art. 4
 
 Koordinierter Lohn eines zur Hälfte Invaliden
@@ -204,9 +199,9 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Überprüfung des Anschlusses
 (Art. 11 Abs. 4 BVG)
 
-1 Der Arbeitgeber muss seiner AHV-Ausgleichskasse alle für die Überprüfung seines
+1 Der Arbeitgeber muss seiner AHV-Ausgleichskasse alle für die Überprüfung sei-
 
-Anschlusses notwendigen Auskünfte erteilen.
+nes Anschlusses notwendigen Auskünfte erteilen.
 2 Er muss ihr eine Bescheinigung seiner Vorsorgeeinrichtung zustellen, aus der her-
 
 vorgeht, dass der Anschluss nach den Vorschriften des BVG erfolgt ist. Ist er der
@@ -378,13 +373,12 @@ Koordinierter Lohn für die Berechnung der Hinterlassenenund Invalidenleistungen
 
 rend des letzten Versicherungsjahres dem letzten koordinierten Jahreslohn, der für
 die Altersgutschriften festgelegt wurde (Art. 3 Abs. 1).
-2 Weicht
-
-die Vorsorgeeinrichtung bei der Bestimmung des koordinierten Lohnes
+2 Weicht die Vorsorgeeinrichtung bei der Bestimmung des koordinierten Lohnes
 vom Jahreslohn ab (Art. 3 Abs. 2), so muss sie auf die koordinierten Löhne während
 der letzten zwölf Monate abstellen. Hat der Versicherte ihr jedoch weniger lang angehört, so wird der koordinierte Jahreslohn durch Umrechnung des bis dahin angefallenen Lohnes bestimmt.
+3 War der Versicherte während des Jahres vor dem Versicherungsfall wegen Krank-
 
-3 War der Versicherte während des Jahres vor dem Versicherungsfall wegen Krankheit, Unfall oder aus ähnlichen Gründen nicht voll erwerbsfähig, so wird der koordinierte Jahreslohn aufgrund des Lohnes bei voller Erwerbsfähigkeit berechnet.
+heit, Unfall oder aus ähnlichen Gründen nicht voll erwerbsfähig, so wird der koordinierte Jahreslohn aufgrund des Lohnes bei voller Erwerbsfähigkeit berechnet.
 
 10
 11
@@ -412,9 +406,8 @@ einer halben Invalidenrente
 
 stungen auf der Grundlage einer in eine volle Rente umgewandelten Invalidenrente
 berechnet.
-2 Die
+2 Die Vorsorgeeinrichtung kann jedoch andere Hinterlassenenleistungen, die den
 
-Vorsorgeeinrichtung kann jedoch andere Hinterlassenenleistungen, die den
 Anspruchsberechtigten aufgrund des BVG zustehen, bis höchstens zur Hälfte ihrer
 gesetzlichen Leistungen abziehen. Leistungen aus Freizügigkeitspolicen oder anderen gleichwertigen Formen der Erhaltung des Vorsorgeschutzes (Art. 4 Abs. 1
 FZG14)15 können in gleichem Umfang berücksichtigt werden.
@@ -439,7 +432,9 @@ Einmalige Ergänzungsgutschriften
 1 Der Versicherte hat Anspruch auf eine einmalige ergänzende Altersgutschrift (Er-
 
 gänzungsgutschrift), wenn sein koordinierter Lohn weniger als 19 920 Franken beträgt.16
-2 Die Ergänzungsgutschrift entspricht dem Altersguthaben des Versicherten. Sie
+2 Die
+
+Ergänzungsgutschrift entspricht dem Altersguthaben des Versicherten. Sie
 wird jedoch gekürzt, soweit das Gesamtaltersguthaben (Altersguthaben und Ergänzungsgutschrift) das Altersguthaben übersteigt, das auf einem koordinierten Lohn
 von 13 360 Franken im Jahre 1985, von 13 940 Franken in den Jahren 1986 sowie
 1987, von 14 520 Franken in den Jahren 1988 sowie 1989, von 15 480 Franken in
@@ -508,10 +503,8 @@ c.
 die Versicherungsfälle wegen der Struktur der Vorsorgeeinrichtung voraussichtlich besonders unregelmässig eintreten werden.
 
 2 Gibt es in einer Vorsorgeeinrichtung mehrere Risikogemeinschaften, so gilt Absatz
-
 1 für die einzelnen Gemeinschaften.
 3 Die Vorsorgeeinrichtung muss die jährlichen Zusatzgutschriften vor allem für die
-
 älteren Versicherten verwenden und dabei insbesondere diejenigen mit kleinen Einkommen begünstigen.
 
 17
@@ -519,8 +512,8 @@ die Versicherungsfälle wegen der Struktur der Vorsorgeeinrichtung voraussichtli
 8
 
 Fassung des zweiten Satzes gemäss Ziff. I der V 01 vom 1. Nov. 2000 über die
-Anpassung der Grenzbeträge bei der beruflichen Vorsorge, in Kraft seit 1. Jan. 2001 (AS
-2000 2833).
+Anpassung der Grenzbeträge bei der beruflichen Vorsorge, in Kraft seit 1. Jan. 2001
+(AS 2000 2833).
 
 831.441.1
 
@@ -542,12 +535,9 @@ soweit sie zusammen mit anderen anrechenbaren Einkünften 90 Prozent des mutmass
 anrechenbare Einkünfte gelten Leistungen gleicher Art und Zweckbestimmung, die der anspruchsberechtigten Person aufgrund des schädigenden Ereignisses
 ausgerichtet werden, wie Renten oder Kapitalleistungen mit ihrem Rentenumwandlungswert in- und ausländischer Sozialversicherungen und Vorsorgeeinrichtungen,
 mit Ausnahme von Hilflosenentschädigungen, Abfindungen und ähnlichen Leistungen. Bezügern von Invalidenleistungen wird überdies das weiterhin erzielte Erwerbseinkommen angerechnet.18
-
 3 Ehepaarrenten der AHV/IV dürfen nur zu zwei Dritteln angerechnet werden. Die
-
 Einkünfte der Witwe und der Waisen werden zusammengerechnet.19
 4 Der Leistungsberechtigte muss der Vorsorgeeinrichtung über alle anrechenbaren
-
 Einkünfte Auskunft geben.
 5 Die Vorsorgeeinrichtung kann die Voraussetzungen und den Umfang einer Kür-
 
@@ -567,7 +557,6 @@ Artikel 24 kürzen.
 Vorsorgeeinrichtung ist nicht verpflichtet, Leistungsverweigerungen oder
 -kürzungen der Unfallversicherung oder der Militärversicherung auszugleichen,
 wenn der Anspruchsberechtigte den Versicherungsfall schuldhaft herbeigeführt hat.
-
 3 Für Versicherte, die zu mindestens 50 Prozent invalid sind und keine Invaliden-
 
 rente der Vorsorgeeinrichtung beziehen, muss diese gleich wie für ihre eigenen Leistungsbezüger (Art. 14):
@@ -635,7 +624,6 @@ Koordinierter Lohn
 
 und Artikel 3 dieser Verordnung bestimmt. Dabei werden die gesamten Erwerbseinkünfte des Versicherten berücksichtigt.
 2 Ist der Versicherte auch der obligatorischen Versicherung unterstellt, so wird der
-
 koordinierte Lohn bei der freiwilligen Versicherung bestimmt, indem der von der
 obligatorischen Versicherung bereits abgedeckte koordinierte Lohn vom gesamten
 koordinierten Lohn abgezogen wird.
@@ -670,9 +658,7 @@ Beiträge des Arbeitgebers
 1 Die Beiträge jedes Arbeitgebers werden in Prozenten des koordinierten Lohnes be-
 
 rechnet. Der koordinierte Lohn wird auf die Arbeitgeber entsprechend den von ihnen ausgerichteten Löhnen aufgeteilt.
-2 Ist der Arbeitnehmer bereits für einen Teil seines Lohnes der obligatorischen Ver-
-
-sicherung unterstellt, so wird dieser Lohn für die Bestimmung des auf jeden Arbeitgeber entfallenden koordinierten Lohnteils ebenfalls berücksichtigt. Der Arbeitgeber, dessen Arbeitnehmer dem Obligatorium untersteht, muss für die freiwillige Versicherung so weit Beiträge bezahlen, als die obligatorische Versicherung den nach
+2 Ist der Arbeitnehmer bereits für einen Teil seines Lohnes der obligatorischen Versicherung unterstellt, so wird dieser Lohn für die Bestimmung des auf jeden Arbeitgeber entfallenden koordinierten Lohnteils ebenfalls berücksichtigt. Der Arbeitgeber, dessen Arbeitnehmer dem Obligatorium untersteht, muss für die freiwillige Versicherung so weit Beiträge bezahlen, als die obligatorische Versicherung den nach
 Absatz 1 bestimmten koordinierten Lohn nicht bereits abdeckt. Ist der koordinierte
 Lohn der obligatorischen Versicherung grösser als der Teil des koordinierten Lohnes, der auf diesen Arbeitgeber entfällt, so ist der Teil der anderen Arbeitgeber anteilsmässig herabzusetzen.
 3 Deckt
@@ -680,7 +666,6 @@ Lohn der obligatorischen Versicherung grösser als der Teil des koordinierten Lo
 die Vorsorgeeinrichtung, die den Arbeitnehmer obligatorisch versichert,
 mehr als den koordinierten Lohn gemäss BVG, so kann der Arbeitgeber verlangen,
 dass der überschiessende Lohn zur Bestimmung des Anteils am gesamten koordinierten Lohn, den er in der freiwilligen Versicherung zu decken hat, ebenfalls berücksichtigt wird.
-
 4 Die Vorsorgeeinrichtung übergibt dem Versicherten am Ende des Kalenderjahres
 
 eine Abrechnung über die geschuldeten Beiträge sowie Bescheinigungen, die für jeden Arbeitgeber einzeln ausgestellt sind. Die Bescheinigungen geben Auskunft über:
@@ -707,6 +692,7 @@ Inkasso der Beiträge durch die Vorsorgeeinrichtung
 (Art. 46 Abs. 4 BVG)
 
 1 Hat der Arbeitnehmer die Vorsorgeeinrichtung mit dem Inkasso der Beiträge beim
+
 Arbeitgeber beauftragt und gelingt es ihr nicht, diese Beiträge einzufordern, so muss
 der Arbeitnehmer die geschuldeten Beiträge selbst bezahlen.
 2 Die Kosten für das Inkasso gehen zu Lasten des Arbeitnehmers.
@@ -772,13 +758,14 @@ Art. 35
 Aufgaben
 (Art. 53 Abs. 1 und 4, 62 Abs. 1 BVG)
 
-1 Die Kontrollstelle muss jährlich die Gesetzes-, Verordnungs-, Weisungs- und Reglementskonformität (Rechtmässigkeit) der Jahresrechnung und der Alterskonten
+1 Die Kontrollstelle muss jährlich die Gesetzes-, Verordnungs-, Weisungs-
+
+und Reglementskonformität (Rechtmässigkeit) der Jahresrechnung und der Alterskonten
 prüfen.
 2 Sie muss ebenso jährlich die Rechtmässigkeit der Geschäftsführung, insbesondere
 
 die Beitragserhebung und die Ausrichtung der Leistungen, sowie die Rechtmässigkeit der Anlage des Vermögens prüfen.
 3 Die Kontrollstelle muss dem obersten Organ der Vorsorgeeinrichtung schriftlich
-
 über das Ergebnis ihrer Prüfung berichten. Sie empfiehlt Genehmigung, mit oder
 ohne Einschränkung, oder Rückweisung der Jahresrechnung. Stellt die Kontrollstel-
 
@@ -792,20 +779,18 @@ le bei der Durchführung ihrer Prüfung Verstösse gegen Gesetz, Verordnung, Wei
 4 Überträgt die Vorsorgeeinrichtung die Geschäftsführung oder die Verwaltung ganz
 
 oder teilweise einem Dritten, so ist auch die Tätigkeit dieses Dritten ordnungsgemäss zu prüfen.
-5 Das
+5 Das Bundesamt für Sozialversicherung kann gegenüber den Aufsichtsbehörden
 
-Bundesamt für Sozialversicherung kann gegenüber den Aufsichtsbehörden
 Weisungen über den Inhalt und die Form der Kontrollen erlassen.
 Art. 36
 
 Verhältnis zur Aufsichtsbehörde
 (Art. 53 Abs. 1 und 4, 62 Abs. 1 BVG)
 
-1 Die Kontrollstelle muss die jährliche Prüfung der
+1 Die Kontrollstelle muss die jährliche Prüfung der Geschäftsführung, des Rech-
 
-Geschäftsführung, des Rechnungswesens und der Vermögensanlage nach den hiefür erlassenen Weisungen
+nungswesens und der Vermögensanlage nach den hiefür erlassenen Weisungen
 durchführen. Sie übermittelt der Aufsichtsbehörde ein Doppel des Kontrollberichts.
-
 2 Stellt die Kontrollstelle bei ihrer Prüfung Mängel fest, so muss sie der Vorsorge-
 
 einrichtung eine angemessene Frist zur Herstellung des ordnungsgemässen Zustandes ansetzen. Wird die Frist nicht eingehalten, so muss sie die Aufsichtsbehörde benachrichtigen.
@@ -978,10 +963,7 @@ enthält die Vorjahreszahlen.
 2 Die
 
 Jahresrechnung wird nach den Grundsätzen der ordnungsmässigen Rechnungslegung aufgestellt und gegliedert. Die tatsächliche finanzielle Lage muss daraus deutlich hervorgehen.
-
-3 Der Anhang enthält ergänzende Angaben und Erläuterungen zur Vermögensanla-
-
-ge, zur Finanzierung und zu einzelnen Positionen der Bilanz und der Betriebsrechnung. Auf Ereignisse nach dem Bilanzstichtag ist einzugehen, wenn diese die Beurteilung der Lage der Vorsorgeeinrichtung erheblich beeinflussen.
+3 Der Anhang enthält ergänzende Angaben und Erläuterungen zur Vermögensanlage, zur Finanzierung und zu einzelnen Positionen der Bilanz und der Betriebsrechnung. Auf Ereignisse nach dem Bilanzstichtag ist einzugehen, wenn diese die Beurteilung der Lage der Vorsorgeeinrichtung erheblich beeinflussen.
 4 Im übrigen gelten die Artikel 957–964 des Obligationenrechts23 über die kaufmän-
 
 nische Buchführung.
@@ -995,14 +977,11 @@ Bewertung
 wertpapiermässig verurkundete Forderungsrechte, dürfen höchstens zum Nennwert
 in die Bilanz eingesetzt werden. Ausgenommen sind Wandelobligationen, die zum
 Verkehrswert eingesetzt werden dürfen.
-2 Sachwerte, wie Grundstücke24, Aktien, Partizipationsscheine und andere Beteili-
-
-gungsrechte, dürfen höchstens zum Verkehrswert eingesetzt werden, der ihnen im
+2 Sachwerte, wie Grundstücke24, Aktien, Partizipationsscheine und andere Beteiligungsrechte, dürfen höchstens zum Verkehrswert eingesetzt werden, der ihnen im
 Zeitpunkt zukommt, auf den die Bilanz errichtet wird. Die Bewertung kann auch
 zum Anschaffungs-, Kurs- oder Ertragswert erfolgen, sofern dieser nicht über dem
 Verkehrswert liegt.
 3 Von der einmal gewählten Bewertungsmethode soll ohne wichtigen Grund nicht
-
 abgewichen werden.
 
 3. Abschnitt: Anlage des Vermögens
@@ -1040,10 +1019,16 @@ Art. 49a26
 Führungsaufgabe
 (Art. 51 Abs. 1, 2 und 71 Abs. 1 BVG)
 
-Die Vorsorgeeinrichtung legt die Ziele und Grundsätze, die Durchführung und
+1 Die Vorsorgeeinrichtung legt die Ziele und Grundsätze, die Durchführung und
+
 Überwachung der Vermögensanlage nachvollziehbar so fest, dass das paritätische
 Organ seine Führungsaufgabe vollumfänglich wahrnehmen kann.
-Art. 5027
+2 Die
+
+Vorsorgeeinrichtung stellt die Regeln auf, die bei der Ausübung ihrer
+Aktionärsrechte zur Anwendung gelangen.27
+
+Art. 5028
 
 Sicherheit und Risikoverteilung
 (Art. 71 Abs. 1 BVG)
@@ -1079,32 +1064,34 @@ Zulässige Anlagen
 (Art. 71 Abs. 1 BVG)
 
 Das Vermögen einer Vorsorgeeinrichtung kann angelegt werden in:
+a.
 
 26
 27
-
-a.
+28
 
 Bargeld;
 
-b.
-
-Forderungen, die auf einen festen Geldbetrag lauten, namentlich Postcheckund Bankguthaben, Anleihensobligationen, inbegriffen solche mit Wandeloder Optionsrechten, sowie andere Schuldanerkennungen, unabhängig davon, ob sie wertpapiermässig verurkundet sind oder nicht;
-
 Eingefügt durch Ziff. I der V vom 24. April 1996, in Kraft seit 1. Juli 1996 (AS 1996
 1494).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3169).
 Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1265).
 
 17
 
 831.441.1
 
+b.
+
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-c.28 Wohn- und Geschäftshäusern, auch Stockwerkeigentum und Bauten im Baurecht, sowie Bauland;
-d.29 Beteiligungen an Gesellschaften, deren Geschäftszweck einzig Erwerb und
+Forderungen, die auf einen festen Geldbetrag lauten, namentlich Postcheckund Bankguthaben, Anleihensobligationen, inbegriffen solche mit Wandeloder Optionsrechten, sowie andere Schuldanerkennungen, unabhängig davon, ob sie wertpapiermässig verurkundet sind oder nicht;
+
+c.29 Wohn- und Geschäftshäusern, auch Stockwerkeigentum und Bauten im Baurecht, sowie Bauland;
+d.30 Beteiligungen an Gesellschaften, deren Geschäftszweck einzig Erwerb und
 Verkauf sowie Vermietung und Verpachtung eigener Grundstücke ist (Immobiliengesellschaften);
-e.30 Aktien, Partizipations- und Genussscheinen und ähnlichen Wertschriften
+e.31 Aktien, Partizipations- und Genussscheinen und ähnlichen Wertschriften
 und Beteiligungen sowie in Genossenschaftsanteilscheinen; Beteiligungen
 an Gesellschaften mit Sitz im Ausland sind zugelassen, wenn sie an einer
 Börse kotiert sind.
@@ -1115,15 +1102,15 @@ Begrenzung der einzelnen Anlagen
 
 Für die Anlage gelten folgende Begrenzungen:
 
-28
 29
 30
 31
 32
+33
 
 18
 
-a.31 100 Prozent:
+a.32 100 Prozent:
 
 Für Forderungen gegen Schuldner mit Sitz oder Wohnsitz
 in der Schweiz, je Schuldner aber höchstens 15 Prozent,
@@ -1138,11 +1125,11 @@ Pfandbriefe werden wie Grundpfandtitel behandelt;
 
 75 Prozent:
 
-c.32 50 Prozent:
+c.33 50 Prozent:
 
 Für Grundstücke nach Artikel 53 Buchstabe c in der
 Schweiz und Beteiligungen an Immobiliengesellschaften,
-deren Vermögen zu mindestens der Hälfte aus Grundstükken in der Schweiz besteht;
+deren Vermögen zu mindestens der Hälfte aus Grundstücken in der Schweiz besteht;
 
 d.
 
@@ -1161,9 +1148,7 @@ f.
 
 20 Prozent:
 
-Für Fremdwährungen sowie konvertible Fremdwährungsforderungen, je Schuldner aber höchstens 5 Prozent;
-ausgenommen von dieser Begrenzung sind Fremdwährungsanlagen zur Deckung von Versicherungsansprüchen
-in Fremdwährungen;
+Für Fremdwährungen sowie konvertible Fremdwäh-
 
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
 2234).
@@ -1179,12 +1164,15 @@ Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993 (AS 
 
 BVV 2
 
-g.33 25 Prozent:
+rungsforderungen, je Schuldner aber höchstens 5 Prozent;
+ausgenommen von dieser Begrenzung sind Fremdwährungsanlagen zur Deckung von Versicherungsansprüchen
+in Fremdwährungen;
+g.34 25 Prozent:
 
 Für Aktien und ähnliche Wertschriften einer Gesellschaft
 mit Sitz im Ausland, je Gesellschaft aber höchstens 5 Prozent;
 
-h.34 5 Prozent:
+h.35 5 Prozent:
 
 Für Grundstücke nach Artikel 53 Buchstabe c im Ausland
 und Beteiligungen an Immobiliengesellschaften, deren
@@ -1209,23 +1197,20 @@ b.
 
 Für Grundstücke, Aktien, ähnliche Wertschriften und andere Beteiligungen;
 
-c.35 50 Prozent:
+c.36 50 Prozent:
+d.
 
 Für Anlagen nach Artikel 54 Buchstaben d und g;
-
-d.
 
 30 Prozent:
 
 Für Anlagen nach Artikel 54 Buchstaben e und f;
 
-e.36
-
-30 Prozent:
+e.37 30 Prozent:
 
 Für Anlagen nach Artikel 54 Buchstaben f und g.
 
-Art. 5637
+Art. 5638
 
 Kollektive Anlagen
 (Art. 71 Abs. 1 BVG)
@@ -1235,6 +1220,12 @@ Kollektive Anlagen
 Anleger.
 2 Die Vorsorgeeinrichtung kann sich an kollektiven Anlagen beteiligen, sofern:
 
+34
+35
+36
+37
+38
+
 a.
 
 diese ihrerseits die Anlagen gemäss Artikel 53 vornehmen; und
@@ -1243,16 +1234,6 @@ b.
 
 die Organisationsform der kollektiven Anlage bezüglich Festlegung der Anlagerichtlinien, Kompetenzregelung, Anteilsermittlung, sowie Kauf und
 Rücknahme der Anteile so geregelt ist, dass die Interessen der daran beteiligten Vorsorgeeinrichtungen in nachvollziehbarer Weise gewahrt sind.
-
-3 Für die Einhaltung der Begrenzungen nach Artikel 54 und den Gesamtbegrenzun-
-
-gen nach Artikel 55 sind die in den kollektiven Anlagen enthaltenen direkten Anlagen mit einzurechnen. Die schuldner- und gesellschaftsbezogenen Begrenzungen
-nach Artikel 54 gelten als eingehalten, wenn:
-33
-34
-35
-36
-37
 
 Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
 2234).
@@ -1270,6 +1251,10 @@ Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1265).
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
+3 Für die Einhaltung der Begrenzungen nach Artikel 54 und den Gesamtbegrenzun-
+
+gen nach Artikel 55 sind die in den kollektiven Anlagen enthaltenen direkten Anlagen mit einzurechnen. Die schuldner- und gesellschaftsbezogenen Begrenzungen
+nach Artikel 54 gelten als eingehalten, wenn:
 a.
 
 die direkten Anlagen der kollektiven Anlage angemessen diversifiziert sind;
@@ -1283,7 +1268,7 @@ des Gesamtvermögens der Vorsorgeeinrichtung beträgt.
 4 Beteiligungen an kollektiven Anlagen sind den direkten Anlagen gleichgestellt,
 wenn sie die Anforderungen nach den Absätzen 2 und 3 einhalten.
 
-Art. 56a38
+Art. 56a39
 
 Derivative Finanzinstrumente
 (Art. 71 Abs. 1 BVG)
@@ -1295,21 +1280,15 @@ Anlagen nach Artikel 53 abgeleitet sind.
 
 heit des eingesetzten Derivats Rechnung zu tragen.
 3 Sämtliche Verpflichtungen, die sich für die Vorsorgeeinrichtung aus derivativen
+
 Finanzgeschäften ergeben oder sich im Zeitpunkt der Ausübung des Rechtes ergeben können, müssen gedeckt sein.
-4 Der
+4 Der Einsatz derivativer Finanzinstrumente darf auf das Gesamtvermögen keine
 
-Einsatz derivativer Finanzinstrumente darf auf das Gesamtvermögen keine
 Hebelwirkung ausüben.
+5 Die Begrenzungen nach den Artikeln 54 und 55 sind unter Einbezug der derivativen Finanzinstrumente einzuhalten.
+6 Für die Einhaltung der Deckungspflicht und der Begrenzungen sind die Verpflichtungen massgebend, die sich für die Vorsorgeeinrichtung aus den derivativen Finanzinstrumenten bei Wandlung in die Basisanlage im extremsten Fall ergeben können.
+7 In der Jahresrechnung müssen alle laufenden derivativen Finanzinstrumente vollumfänglich dargestellt werden.
 
-5 Die Begrenzungen nach den Artikeln 54 und 55 sind unter Einbezug der derivati-
-
-ven Finanzinstrumente einzuhalten.
-6 Für die Einhaltung der Deckungspflicht und der Begrenzungen sind die Verpflich-
-
-tungen massgebend, die sich für die Vorsorgeeinrichtung aus den derivativen Finanzinstrumenten bei Wandlung in die Basisanlage im extremsten Fall ergeben können.
-7 In der Jahresrechnung müssen alle laufenden derivativen Finanzinstrumente voll-
-
-umfänglich dargestellt werden.
 Art. 57
 
 Anlagen beim Arbeitgeber
@@ -1318,15 +1297,8 @@ Anlagen beim Arbeitgeber
 1 Das Vermögen darf, soweit es zur Deckung der Freizügigkeitsleistungen sowie zur
 
 Deckung der laufenden Renten gebunden ist, nicht ungesichert beim Arbeitgeber
-angelegt werden.39
-2 Ungesicherte Anlagen beim Arbeitgeber dürfen 20 Prozent des Vermögens nicht
+angelegt werden.40
 
-übersteigen.40
-3 Eine Beteiligung beim Arbeitgeber darf jedoch höchstens 10 Prozent des Vermö-
-
-gens ausmachen.
-
-38
 39
 40
 
@@ -1335,17 +1307,21 @@ gens ausmachen.
 Eingefügt durch Ziff. I der V vom 24. April 1996, in Kraft seit 1. Juli 1996 (AS 1996
 1494).
 Fassung gemäss Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
-Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
-2234).
 
 831.441.1
 
 BVV 2
 
+2 Ungesicherte Anlagen beim Arbeitgeber dürfen 20 Prozent des Vermögens nicht
+
+übersteigen.41
+3 Eine Beteiligung beim Arbeitgeber darf jedoch höchstens 10 Prozent des Vermö-
+
+gens ausmachen.
 4 Die Ansprüche der Vorsorgeeinrichtung gegen den Arbeitgeber sind zu marktübli-
 
 chen Ansätzen zu verzinsen.
-Art. 5841
+Art. 5842
 
 Sicherstellung der Ansprüche gegen den Arbeitgeber
 (Art. 71 Abs. 1 BVG)
@@ -1358,7 +1334,7 @@ stellt werden.
 a.
 
 die Garantie des Bundes, eines Kantons, einer Gemeinde oder einer dem
-Bankengesetz vom 8. November 193442 unterstehenden Bank;
+Bankengesetz vom 8. November 193443 unterstehenden Bank;
 
 b.
 
@@ -1367,7 +1343,7 @@ dienen, können jedoch höchstens bis zur Hälfte des Verkehrswertes verpfändet
 
 3 Die Aufsichtsbehörde kann im Einzelfall andere Arten der Sicherstellung zulassen.
 
-Art. 58a43
+Art. 58a44
 
 Meldepflicht
 (Art. 71 Abs. 1 BVG)
@@ -1384,22 +1360,21 @@ Begründung Meldung erstatten.
 3 Die Vorsorgeeinrichtung muss ihre Kontrollstelle über Meldungen nach den Ab-
 
 sätzen 1 und 2 unverzüglich informieren.
-Art. 5944
+Art. 5945
 
 Erweiterung der Anlagemöglichkeiten
 (Art. 71 Abs. 1 BVG)
 
 1 Erweiterungen der Anlagemöglichkeiten nach den Artikeln 53–56 und 56a Ab-
 
-sätze 1 und 5 sowie Artikel 57 Absätze 2 und 3 sind gestützt auf ein Anlagereglement nach den Anforderungen von Artikel 49a möglich, sofern die Einhaltung von
-Artikel 50 in einem Bericht jährlich schlüssig dargetan werden kann.
-2 Das Ergebnis des Berichts ist im Anhang der Jahresrechnung festzuhalten.
-
-41
+sätze 1 und 5 sowie Artikel 57 Absätze 2 und 3 sind gestützt auf ein Anlageregle41
 42
 43
 44
+45
 
+Fassung gemäss Ziff. I der V vom 28. Okt. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
+2234).
 Fassung gemäss Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
 SR 952.0
 Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1881).
@@ -1409,9 +1384,13 @@ Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1265).
 
 831.441.1
 
-Art. 6045
-
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+ment nach den Anforderungen von Artikel 49a möglich, sofern die Einhaltung von
+Artikel 50 in einem Bericht jährlich schlüssig dargetan werden kann.
+2 Das Ergebnis des Berichts ist im Anhang der Jahresrechnung festzuhalten.
+
+Art. 6046
 
 Fehlen der Erweiterungsvoraussetzungen
 (Art. 71 Abs. 1 BVG)
@@ -1419,7 +1398,7 @@ Fehlen der Erweiterungsvoraussetzungen
 Sind die Voraussetzungen nach Artikel 59 für eine Erweiterung der Anlagemöglichkeiten nicht erfüllt, so trifft die Aufsichtsbehörde die angemessenen Massnahmen.
 Sie kann auch die Anpassung der Vermögensanlage verlangen.
 
-5. Kapitel: 46 Begrenzung des Einkaufs
+5. Kapitel:47 Begrenzung des Einkaufs
 Art. 60a
 
 (Art. 79a BVG)
@@ -1464,29 +1443,40 @@ c.
 Einkäufe nach erfolgter Rückzahlung eines Vorbezugs im Falle von Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge (Art. 30d BVG),
 zur Deckung einer dadurch bedingten Vorsorgelücke.
 
-6. Kapitel:47 Besondere Bestimmungen
-Art. 60b
-1 In den Fällen nach Artikel 86a Absatz 5 BVG wird eine Gebühr erhoben, wenn die
+3 Die Anzahl Jahre nach Artikel 79a Absatz 2 BVG wird wie folgt berechnet:
 
-Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Arti-
-
-45
 46
 47
 
 22
 
+a.
+
+für die Einkäufe nach Absatz 2 Buchstabe a: in jedem Fall vom Eintritt in
+die Vorsorgeeinrichtung an;
+
+b.
+
+für die Einkäufe nach Absatz 2 Buchstabe b: vom Eintritt des betreffenden
+Tatbestands an, der den Einkauf bedingt;
+
 Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1265).
 Eingefügt durch Ziff. I der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3086).
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2909).
 
 831.441.1
 
 BVV 2
 
-keln 14 und 16 der Verordnung vom 10. September 196948 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+c.
+
+für die Einkäufe nach Absatz 2 Buchstabe c: vom Zeitpunkt an, da die versicherte Person den Einkauf bei der Vorsorgeeinrichtung beantragt.
+
+6. Kapitel:48 Besondere Bestimmungen
+Art. 60b
+1 In den Fällen nach Artikel 86a Absatz 5 BVG wird eine Gebühr erhoben, wenn die
+
+Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 196949 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 86a Absatz 4 BVG wird eine kostendeckende Ge-
 
 bühr erhoben.
@@ -1494,28 +1484,20 @@ bühr erhoben.
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
 
-7. Kapitel:49 Schlussbestimmungen
-1. Abschnitt: Aufhebung und Änderung bisherigen Rechts50
-Art. 60c51
+7. Kapitel:50 Schlussbestimmungen
+1. Abschnitt: Aufhebung und Änderung bisherigen Rechts51
+Art. 60c52
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 198752 über die Ausnahmen von der Schweigepflicht in der beruflichen Vorsorge und über die Auskunftspflicht der AHV/IV-Organe wird aufgehoben.
+Die Verordnung vom 7. Dezember 198753 über die Ausnahmen von der Schweigepflicht in der beruflichen Vorsorge und über die Auskunftspflicht der AHV/IV-Organe wird aufgehoben.
 Art. 61
 
 Verordnung über die Alters- und Hinterlassenenversicherung
 
-Die Verordnung vom 31. Oktober 194753 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
+Die Verordnung vom 31. Oktober 194754 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
 Art. 70
 ...
-Art. 74 Abs. 1
-...
-Art. 136 Abs. 2 und 3
-2 Aufgehoben
-3 ...
-
-Fünfter Abschnitt (Art. 181–199)
-Aufgehoben
 
 48
 49
@@ -1523,7 +1505,10 @@ Aufgehoben
 51
 52
 53
+54
 
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2909).
 SR 172.041.0
 Ursprünglich 5. Kap. vor Art. 61
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
@@ -1539,23 +1524,31 @@ SR 831.101. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
+Art. 74 Abs. 1
+...
+Art. 136 Abs. 2 und 3
+2 Aufgehoben
+3 ...
+
+Fünfter Abschnitt (Art. 181–199)
+Aufgehoben
 Art. 209 Abs. 1 und 3
 ...
 Art. 62
 
 Verordnung über die Invalidenversicherung
 
-Die Verordnung vom 17. Januar 196154 über die Invalidenversicherung wird wie
+Die Verordnung vom 17. Januar 196155 über die Invalidenversicherung wird wie
 folgt geändert:
-Art. 8955
+Art. 8956
 ...
 
 2. Abschnitt: Inkrafttreten
 Art. 63
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-54
 55
+56
 
 24
 
