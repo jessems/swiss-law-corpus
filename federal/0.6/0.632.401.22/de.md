@@ -4,8 +4,8 @@ sr: "0.632.401.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/177"
 title: "Abkommen in Form eines Briefwechsels vom 17. März 2000 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft anderseits betreffend das Protokoll Nr. 2 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit vereinbarter Niederschrift)"
 lang: "de"
-version: "2002-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20021127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20021127-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 20001
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 2000
 In Kraft getreten für die Schweiz am 20. Dezember 2000
 
-(Stand am 28. Oktober 2003)
+(Stand am 17. August 2004)
 
 Originaltext
 Schweizerischen Mission bei den
@@ -132,7 +132,6 @@ keiner
 2403.1000
 
 2. Im folgenden Jahr werden die Kontingente um 10 % erhöht.
-
 4
 5
 6
@@ -141,8 +140,9 @@ keiner
 
 SR 0.632.401.2
 SR 0.632.401
-Diese Massnahmen wurden durch Beschluss des Gemischten Ausschusses vom 27. Nov.
-2002 bis zum 31. Dez. 2003 verlängert (AS 2003 3793).
+Diese Massnahmen wurden verlängert durch Beschlüsse des Gemischten Ausschusses
+vom 27. Nov. 2002 (bis zum 31. Dez. 2003 - AS 2003 3793) und vom 11. Dez. 2003
+(bis zum 31. Dez. 2004 - AS 2004 3787).
 
 0.632.401.22
 
@@ -157,45 +157,38 @@ KN-Code
 
 Warenbezeichnung
 
+1302 20 10
+
+Pektinstoffe, Pektinate und Pektate,
+605 Tonnen
+trocken
+Auszüge, Essenzen und Konzentrate mit
+1 870 Tonnen
+einem Gehalt an aus Kaffee stammender
+Trockenmasse von 95 GHT oder mehr
+Auszüge, Essenzen und Konzentrate aus
+132 Tonnen
+Tee oder Mate
+Lebensmittelzubereitungen/andere, kein
+935 Tonnen
+Milchfett und keine Saccharose, Isoglucose,
+Glucose oder Stärke enthaltend oder weniger als 1,5 GHT Milchfett,
+5 GHT Saccharose oder Isoglucose,
+5 GHT Glucose oder Stärke enthaltend
+
+2101 11 11
+2101 20 20
+2106 90 92
+
 Umfang der
 Kontingente
 
 Geltender Zollsatz
 
-1302 20 10
-
-Pektinstoffe, Pektinate und Pektate,
-trocken
-Auszüge, Essenzen und Konzentrate mit
-einem Gehalt an aus Kaffee stammender
-Trockenmasse von 95 GHT oder mehr
-Auszüge, Essenzen und Konzentrate aus
-Tee oder Mate
-Lebensmittelzubereitungen/andere, kein
-Milchfett und keine Saccharose, Isoglucose, Glucose oder Stärke enthaltend oder
-weniger als 1,5 GHT Milchfett,
-5 GHT Saccharose oder Isoglucose,
-5 GHT Glucose oder Stärke enthaltend
-
-605 Tonnen
-
 keiner
-
-1 870 Tonnen
-
 keiner
-
-132 Tonnen
-
 keiner
-
-935 Tonnen
-
 keiner
-
-2101 11 11
-2101 20 20
-2106 90 92
 
 2. Im folgenden Jahr werden die Kontingente um 10 % erhöht.
 3. Erfrischungsgetränke
