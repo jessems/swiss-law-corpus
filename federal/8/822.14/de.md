@@ -4,8 +4,8 @@ sr: "822.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037"
 title: "Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz)"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1037_1037_1037-20000801-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1037_1037_1037-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in den Betrieben
 822.14
 
 (Mitwirkungsgesetz)
-vom 17. Dezember 1993 (Stand am 27. Juni 2000)
+vom 17. Dezember 1993 (Stand am 6. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34ter Absatz 1 Buchstabe b der Bundesverfassung1,
@@ -50,7 +50,7 @@ In Betrieben oder Betriebsbereichen ohne Arbeitnehmervertretung stehen die Infor
 
 AS 1994 1037
 1
-SR 101
+[BS 1 3]
 2
 BBl 1993 I 805
 
@@ -123,17 +123,17 @@ Besondere Mitwirkungsrechte
 
 Der Arbeitnehmervertretung stehen in folgenden Angelegenheiten nach Massgabe
 der entsprechenden Gesetzgebung besondere Mitwirkungsrechte zu:
-a.3 In Fragen der Arbeitssicherheit im Sinne von Artikel 82 des Unfallversicherungsgesetzes vom 20. März 19814 sowie in Fragen des
-Arbeitnehmerschutzes im Sinne von Artikel 48 des Arbeitsgesetzes vom
-13. März 19645;
+a.3 In Fragen der Arbeitssicherheit im Sinne von Artikel 82 des Unfallversicherungsgesetzes vom 20. März 19814 sowie in Fragen des Arbeitnehmerschutzes im Sinne von Artikel 48 des Arbeitsgesetzes vom 13. März 19645;
 b.
 
-beim Übergang von Betrieben im Sinne der Artikel 333 und 333a des
-Obligationenrechts6;
+beim Übergang von Betrieben im Sinne der Artikel 333 und 333a des Obligationenrechts6;
 
 c.
 
-bei Massenentlassungen im Sinne der Artikel 335d–335g des Obligationenrechts.
+bei Massenentlassungen im Sinne der Artikel 335d–335g des Obligationenrechts;
+
+d.7 über den Anschluss an eine Einrichtung der beruflichen Vorsorge und die
+Auflösung eines Anschlussvertrages.
 
 4. Abschnitt: Zusammenarbeit
 Art. 11
@@ -143,7 +143,9 @@ Grundsatz
 1 Die Arbeitgeberin oder der Arbeitgeber und die Arbeitnehmervertretung arbeiten in
 
 betrieblichen Angelegenheiten nach dem Grundsatz von Treu und Glauben zusammen.
-2 Die Arbeitnehmervertretung wird von Arbeitgeberseite in ihrer Tätigkeit unterstützt. Die Arbeitgeberin oder der Arbeitgeber hat ihr im notwendigen Umfang
+2 Die
+
+Arbeitnehmervertretung wird von Arbeitgeberseite in ihrer Tätigkeit unterstützt. Die Arbeitgeberin oder der Arbeitgeber hat ihr im notwendigen Umfang
 Räume, Hilfsmittel und administrative Dienstleistungen zur Verfügung zu stellen.
 
 Art. 12
@@ -163,22 +165,23 @@ Mitwirkung während der Arbeitszeit
 
 Die Arbeitnehmervertretung kann ihre Tätigkeit während der Arbeitszeit ausüben,
 wenn die Wahrnehmung ihrer Aufgabe es erfordert und ihre Berufsarbeit es zulässt.
-
 3
 4
 5
 6
+7
 
 Fassung gemäss Art. 64 des Arbeitsgesetzes vom 13. März 1964 in der Fassung des BG
 vom 20. März 1998, in Kraft seit 1. Aug. 2000 (SR 822.11).
 SR 832.20
 SR 822.11
 SR 220
+Eingefügt durch Anhang Ziff. 5 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft
+seit 1. April 2004 (AS 2004 1677 1700; BBl 2000 2637).
 
 3
 
 822.14
-
 Art. 14
 
 Arbeitnehmerschutz
@@ -187,16 +190,14 @@ Verschwiegenheitspflicht
 
 1 Die Mitglieder der Arbeitnehmervertretung sind über betriebliche Angelegenheiten,
 
-die ihnen in dieser Eigenschaft zur Kenntnis gelangen, zur Verschwiegenheit
-gegenüber betriebsfremden Personen verpflichtet, sofern diese nicht mit der Wahrung der Interessen der Arbeitnehmerinnen und Arbeitnehmer betraut sind.
+die ihnen in dieser Eigenschaft zur Kenntnis gelangen, zur Verschwiegenheit gegenüber betriebsfremden Personen verpflichtet, sofern diese nicht mit der Wahrung der
+Interessen der Arbeitnehmerinnen und Arbeitnehmer betraut sind.
 2 Die Arbeitgeberin und der Arbeitgeber sowie die Mitglieder der Arbeitnehmerver-
 
 tretung sind zur Verschwiegenheit gegenüber allen Personen verpflichtet:
 a.
 
-in Angelegenheiten, bei denen dies von Arbeitgeberseite oder von der
-Arbeitnehmervertretung aus berechtigtem Interesse ausdrücklich verlangt
-wird;
+in Angelegenheiten, bei denen dies von Arbeitgeberseite oder von der Arbeitnehmervertretung aus berechtigtem Interesse ausdrücklich verlangt wird;
 
 b.
 
@@ -217,7 +218,9 @@ beitnehmervertretung bestehen.
 
 5. Abschnitt: Rechtspflege
 Art. 15
-1 Über Streitigkeiten, die sich aus diesem Gesetz oder einer vertraglichen Mitwirkungsordnung ergeben, entscheiden unter Vorbehalt vertraglicher Schlichtungs- und
+1 Über Streitigkeiten, die sich aus diesem Gesetz oder einer vertraglichen Mitwir-
+
+kungsordnung ergeben, entscheiden unter Vorbehalt vertraglicher Schlichtungs- und
 Schiedsstellen die für Streitigkeiten aus dem Arbeitsverhältnis zuständigen Instanzen.
 2 Klageberechtigt
 
@@ -238,9 +241,9 @@ Mitwirkungsgesetz
 
 822.14
 
-Datum des Inkrafttretens: 1. Mai 19947
+Datum des Inkrafttretens: 1. Mai 19948
 
-7
+8
 
 BRB vom 8. April 1994 (AS 1994 1041)
 
