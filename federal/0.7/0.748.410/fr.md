@@ -4,8 +4,8 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Convention du 12 octobre 1929 pour l'unification de certaines règles relatives au transport aérien international (avec prot. add.)"
 lang: "fr"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/19960215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-19960215-fr-pdf-a.pdf"
+version: "1998-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/19980614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-19980614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 mars 19342
 Ratification déposée par la Suisse le 9 mai 1934
 Entrée en vigueur pour la Suisse le 7 août 1934
 
-(Etat le 1er octobre 1998)
+(Etat le 21 janvier 2003)
 
 Le Président du Reich allemand, le Président fédéral de la République d’Autriche,
 Sa Majesté le Roi des Belges, le Président des Etats-Unis du Brésil,
@@ -50,8 +50,7 @@ ont conclu et signé la Convention suivante:
 
 RS 13 656; FF 1933 II 907
 1
-Voir aussi les Prot. add. no 1, 2 et le Prot. Montréal no 4 du 25 sept. 1975 et leurs champs
-d'application (RS 0.748.410.3/.4/.6)
+Voir aussi les Prot. add. no 1, 2 et 4 du 25 sept. 1975 (RS 0.748.410.3/.6)
 2
 RO 50 449
 
@@ -112,7 +111,7 @@ les points de départ et de destination;
 
 Voir toutefois le prot. add. ci-après.
 
-Transport aérien international – Conv. pour l'unification de certaines règles
+Unification de certaines règles relatives au transport aérien international – Conv.
 
 0.748.410
 
@@ -252,7 +251,7 @@ g.
 
 la nature de la marchandise;
 
-Transport aérien international – Conv. pour l'unification de certaines règles
+Unification de certaines règles relatives au transport aérien international – Conv.
 
 h.
 
@@ -277,10 +276,7 @@ l.
 
 si l'envoi est fait contre remboursement, le prix des marchandises et, éventuellement, le montant des frais;
 
-m.
-
-le montant de la valeur déclarée conformément à l'art. 22, al. 2;
-
+m. le montant de la valeur déclarée conformément à l'art. 22, al. 2;
 n.
 
 le nombre d'exemplaires de la lettre de transport aérien;
@@ -302,8 +298,7 @@ par la présente Convention.
 Art. 9
 Si le transporteur accepte des marchandises sans qu'il ait été établi une lettre de
 transport aérien, ou si celle-ci ne contient pas toutes les mentions indiquées par l'art.
-8 (a à i inclusivement et q), le transporteur n'aura pas le droit de se prévaloir des
-dispositions de cette Convention qui excluent ou limitent sa responsabilité.
+8 (a à i inclusivement et q), le transporteur n'aura pas le droit de se prévaloir des dispositions de cette Convention qui excluent ou limitent sa responsabilité.
 Art. 10
 1 L’expéditeur est responsable de l’exactitude des indications et déclarations concer-
 
@@ -368,7 +363,7 @@ de l’expéditeur, soit du destinataire.
 
 6
 
-Transport aérien international – Conv. pour l'unification de certaines règles
+Unification de certaines règles relatives au transport aérien international – Conv.
 
 0.748.410
 
@@ -456,7 +451,7 @@ soumis aux dispositions de la présente convention.
 
 8
 
-Transport aérien international – Conv. pour l'unification de certaines règles
+Unification de certaines règles relatives au transport aérien international – Conv.
 
 0.748.410
 
@@ -543,7 +538,7 @@ Art. 32
 Sont nulles toutes clauses du contrat de transport et toutes conventions particulières
 antérieures au dommage par lesquelles les parties dérogeraient aux règles de la présente Convention soit par une détermination de la loi applicable, soit par une modi10
 
-Transport aérien international – Conv. pour l'unification de certaines règles
+Unification de certaines règles relatives au transport aérien international – Conv.
 
 0.748.410
 
@@ -619,7 +614,7 @@ signature jusqu’au 31 janvier 1930.
 
 12
 
-Transport aérien international – Conv. pour l'unification de certaines règles
+Unification de certaines règles relatives au transport aérien international – Conv.
 
 0.748.410
 
@@ -655,16 +650,16 @@ Afghanistan
 Afrique du Sud
 Allemagne
 Arabie saoudite
+Argentine
 Australie Norfolk
 Autriche
 Bahamas
 Bangladesh
 Barbade
+Bélarus
 Belgique
 Ruanda-Urundi
 Bénin
-Biélorussie
-Birmanie
 Botswana
 Brésil
 Brunéi
@@ -689,54 +684,61 @@ Egypte
 Emirats arabes unis
 Equateur
 Espagne (et colonies)
-Etats-Unis d’Amérique*
+Etats-Unis *
 Ethiopie*
 Fidji
+Finlande
 
 20 février
 22 décembre
 30 septembre
 27 janvier
+21 mars
 1er août
 28 septembre
 15 mai
 13 février
 8 janvier
+26 septembre
 
 1969 A
 1954
 1933
 1969 A
+1952 A
 1935
 1961
 1975 S
 1979 S
 1970 S
+1959 A
 
 21 mai
 22 mars
 20 décembre
 27 avril
+19 juin
 20 octobre
 27 décembre
 10 juillet
 26 mars
 30 novembre
+25 décembre
 
 1969
 1955
 1933
 1969
+1952
 1935
 1961
 1973
 1971
 1966
+1959
 
 13 juillet
 9 juin
-26 septembre
-2 janvier
 31 janvier
 2 mai
 28 février
@@ -764,11 +766,10 @@ Fidji
 31 juillet
 14 août
 25 février
+3 juillet
 
 1936
 1962 S
-1959 A
-1952 S
 1977 S
 1931
 1984 S
@@ -796,11 +797,10 @@ Fidji
 1934
 1950 A
 1972 S
+1937
 
 11 octobre
 1er août
-25 décembre
-4 janvier
 30 septembre
 13 février
 1er janvier
@@ -828,11 +828,10 @@ Fidji
 29 octobre
 12 novembre
 10 octobre
+1er octobre
 
 1936
 1960
-1959
-1948
 1966
 1933
 1984
@@ -860,16 +859,13 @@ Fidji
 1934
 1950
 1970
-
-*
+1937
 
 14
 
-Réserves et déclarations, voir ci-après.
-
 Entrée en vigueur
 
-Transport aérien international – Conv. pour l'unification de certaines règles
+Unification de certaines règles relatives au transport aérien international – Conv.
 
 Etats parties
 
@@ -877,28 +873,10 @@ Ratification
 Adhésion (A)
 Succession (S)
 
-Finlande
-3 juillet
 France (et colonies, protectorats
 et pays sous tutelle française) 15 novembre
 Gabon
 15 février
-Grande-Bretagne
-14 février
-Bermudes, Côte de l’Or, Iles
-Falkland et dépendances,
-Gambie, Gibraltar, Gilbert et
-Ellice, Guyane britannique,
-Honduras britannique, HongKong, Jamaïque (avec les îles
-Turques, Caïques et Caïmans), Maurice, Ste-Hélène
-et Ascension, Somalie, Straits
-Settlements, Iles du Vent,
-Iles Sous-le-Vent
-3 décembre
-Aden (colonie)
-24 février
-Aden (protectorat)
-14 septembre
 Grèce
 11 janvier
 Guinée
@@ -953,32 +931,43 @@ Malaisie
 3 septembre
 Mali
 26 janvier
+Malte
+27 janvier
+Maroc
+8 janvier
+Mauritanie
+6 août
+Mexique
+14 février
+Mongolie
+30 avril
+Myanmar
+2 janvier
+Nauru
+4 novembre
+Népal
+12 février
+Niger
+20 février
+Nigeria
+9 octobre
+Norvège
+3 juillet
+Nouvelle-Zélande
+6 avril
+Iles Cook
+13 août
+Oman
+6 août
+Ouganda
+24 juillet
 
 0.748.410
 
 Entrée en vigueur
 
-1937
-
-1er octobre
-
-1937
-
 1932
 1969 A
-1933
-
-13 février
-16 mai
-15 mai
-
-1933
-1969
-1933
-
-1934
-1938
-1938
 1938
 1961 A
 1988 A
@@ -1006,10 +995,24 @@ Entrée en vigueur
 1962 S
 1970 S
 1961 A
+1986 S
+1958 A
+1962 A
+1933
+1962 A
+1952 S
+1970 S
+1966 A
+1962 S
+1963 S
+1937
+1937
+1986 A
+1976 A
+1963 A
 
-3 mars
-25 mai
-13 décembre
+13 février
+16 mai
 11 avril
 10 décembre
 19 mars
@@ -1037,10 +1040,24 @@ Entrée en vigueur
 26 juin
 31 août
 26 avril
+21 septembre
+8 avril
+4 novembre
+15 mai
+29 juillet
+4 janvier
+31 janvier
+13 mai
+3 août
+1er octobre
+1er octobre
+5 juillet
+11 novembre
+4 novembre
+22 octobre
 
-1955
-1938
-1938
+1933
+1969
 1938
 1961
 1989
@@ -1068,126 +1085,115 @@ Entrée en vigueur
 1960
 1957
 1961
+1964
+1958
+1962
+1933
+1962
+1948
+1968
+1966
+1960
+1960
+1937
+1937
+1986
+1976
+1963
 15
 
 0.748.410
 
-Aviation
-
 Etats parties
+
+Aviation
 
 Ratification
 Adhésion (A)
 Succession (S)
 
-Malte
-Maroc
-Mauritanie
-Mexique
-Mongolie
-Nauru
-Népal
-Niger
-Nigeria
-Norvège
-Nouvelle-Zélande
-Iles Cook
-Oman
-Ouganda
 Pakistan
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines*
-Pologne
-Portugal
-Qatar
-Roumanie
-Russie
-Rwanda
-Samoa
-Sénégal
-Seychelles
-Sierra Leone
-Soudan
-Sri Lanka
-Suède
-Suisse
-Syrie
-Tanzanie
-Tchécoslovaquie
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turquie
-
-27 janvier
-8 janvier
-6 août
-14 février
-30 avril
-4 novembre
-12 février
-20 février
-9 octobre
-3 juillet
-6 avril
-13 août
-6 août
-24 juillet
 26 décembre
+Papouasie-Nouvelle-Guinée
 6 novembre
+Paraguay
 28 août
+Pays-Bas
 1er juillet
+Pérou
 5 juillet
+Philippines*
 9 novembre
+Pologne
 15 novembre
+Portugal
 20 mars
+Qatar
 22 décembre
+Roumanie
 8 juillet
+Royaume-Uni
+14 février
+Bermudes, Côte de l’Or, Iles
+Falkland et dépendances,
+Gambie, Gibraltar, Gilbert et
+Ellice, Guyane britannique,
+Honduras britannique, HongKong, Jamaïque (avec les îles
+Turques, Caïques et Caïmans), Maurice, Ste-Hélène
+et Ascension, Somalie, Straits
+Settlements, Iles du Vent,
+Iles Sous-le-Vent
+3 décembre
+Aden (colonie)
+24 février
+Aden (protectorat)
+14 septembre
+Russie
 20 août
+Rwanda
 1er décembre
+Samoa
 16 octobre
+Sénégal
 19 juin
+Seychelles
 24 juin
+Sierra Leone
 21 mars
+Soudan
 11 février
+Sri Lanka
 24 avril
+Suède
 3 juillet
+Suisse
 9 mai
+Syrie
 13 avril
+Tanzanie
 7 avril
+Tchécoslovaquie
 17 novembre
+Togo
 2 juillet
+Tonga
 31 janvier
+Trinité-et-Tobago
 10 mai
+Tunisie
 15 novembre
+Turquie
 25 mars
-
-*
-
+Ukraine
+14 août
+Uruguay
+4 juillet
+Vanuatu
+26 octobre
 16
-
-Réserves et déclarations, voir ci-après.
 
 Entrée en vigueur
 
-1986 S
-1958 A
-1962 A
-1933
-1962 A
-1970 S
-1966 A
-1962 S
-1963 S
-1937
-1937
-1986 A
-1976 A
-1963 A
 1969 S
 1975 S
 1969 A
@@ -1198,6 +1204,35 @@ Entrée en vigueur
 1947 A
 1986 A
 1931
+1933
+
+15 août
+16 septembre
+26 novembre
+29 septembre
+3 octobre
+7 février
+13 février
+18 juin
+21 mars
+13 février
+15 mai
+
+1947
+1975
+1969
+1933
+1988
+1951
+1933
+1947
+1987
+1933
+1933
+
+1934
+1938
+1938
 1934
 1964 S
 1963 S
@@ -1216,31 +1251,13 @@ Entrée en vigueur
 1983 S
 1964 A
 1978 A
+1959 A
+1979 A
+1981 A
 
-21 septembre
-8 avril
-4 novembre
-15 mai
-29 juillet
-31 janvier
-13 mai
-3 août
-1er octobre
-1er octobre
-5 juillet
-11 novembre
-4 novembre
-22 octobre
-15 août
-16 septembre
-26 novembre
-29 septembre
-3 octobre
-7 février
-13 février
-18 juin
-21 mars
-13 février
+3 mars
+25 mai
+13 décembre
 18 novembre
 1er juillet
 1er janvier
@@ -1259,31 +1276,13 @@ Entrée en vigueur
 31 août
 13 février
 23 juin
+12 novembre
+2 octobre
+24 janvier
 
-1964
-1958
-1962
-1933
-1962
-1968
-1966
-1960
-1960
-1937
-1937
-1986
-1976
-1963
-1947
-1975
-1969
-1933
-1988
-1951
-1933
-1947
-1987
-1933
+1955
+1938
+1938
 1934
 1962
 1962
@@ -1302,8 +1301,11 @@ Entrée en vigueur
 1962
 1964
 1978
+1959
+1979
+1982
 
-Transport aérien international – Conv. pour l'unification de certaines règles
+Unification de certaines règles relatives au transport aérien international – Conv.
 
 Etats parties
 
@@ -1311,20 +1313,14 @@ Ratification
 Adhésion (A)
 Succession (S)
 
-Ukraine
-Uruguay
-Vanuatu
 Venezuela
 Vietnam
-Yémen (Sanaa)
+Yémen
 Yougoslavie
 Zaïre
 Zambie
 Zimbabwe
 
-14 août
-4 juillet
-26 octobre
 15 juin
 11 octobre
 6 mai
@@ -1333,13 +1329,12 @@ Zimbabwe
 25 mars
 27 octobre
 
+*
+
 0.748.410
 
 Entrée en vigueur
 
-1959 A
-1979 A
-1981 A
 1955
 1982 A
 1982 A
@@ -1348,9 +1343,6 @@ Entrée en vigueur
 1970 S
 1980 S
 
-12 novembre
-2 octobre
-24 janvier
 13 septembre
 9 janvier
 4 août
@@ -1359,9 +1351,6 @@ Entrée en vigueur
 24 octobre
 18 avril
 
-1959
-1979
-1982
 1955
 1983
 1982
@@ -1369,6 +1358,8 @@ Entrée en vigueur
 1960
 1964
 1980
+
+Réserves et déclarations, voir ci-après.
 
 Réserves et déclarations
 Canada
@@ -1389,6 +1380,8 @@ autorités ou pour le compte de celles-ci.
 Cuba
 Les dispositions de l’art. 2, paragraphe 1, de la Convention ne s’appliquent pas aux
 transports aériens internationaux effectués directement par la République de Cuba.
+Etats-Unis
+L’al. 1 de l’art. 2 de la convention ne s’applique pas aux transports aériens internationaux qui pourraient être effectués par les Etats-Unis d’Amérique, ou tout territoire ou possession se trouvant sous leur juridiction.
 
 17
 
@@ -1396,8 +1389,6 @@ transports aériens internationaux effectués directement par la République de 
 
 Aviation
 
-Etats-Unis d’Amérique
-L’al. 1 de l’art. 2 de la convention ne s’applique pas aux transports aériens internationaux qui pourraient être effectués par les Etats-Unis d’Amérique, ou tout territoire ou possession se trouvant sous leur juridiction.
 Ethiopie
 Réserve analogue à celle de Cuba.
 Pays-Bas
