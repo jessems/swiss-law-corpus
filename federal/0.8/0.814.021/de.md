@@ -4,15 +4,14 @@ sr: "0.814.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/477_477_477"
 title: "Montrealer Protokoll vom 16. September 1987 über Stoffe, die zu einem Abbau der Ozonschicht führen (mit Anlage)"
 lang: "de"
-version: "2002-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20020217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20020217-de-pdf-a.pdf"
+version: "2002-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20021126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20021126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
 0.814.021
-
 Montrealer Protokoll
 über Stoffe, die zu einem Abbau der Ozonschicht führen2
 Abgeschlossen in Montreal am 16. September 1987
@@ -20,7 +19,7 @@ Von der Bundesversammlung genehmigt am 6. Dezember 19883
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Dezember 1988
 In Kraft getreten für die Schweiz am 1. Januar 1989
 
-(Stand am 17. August 2004)
+(Stand am 9. September 2003)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Wiener Übereinkommens zum Schutz der Ozonschicht4,
@@ -37,10 +36,10 @@ entschlossen, die Ozonschicht durch Vorsorgemassnahmen zur ausgewogenen Regelung
 Ozonschicht führen, zu schützen, mit dem Endziel, diese Stoffe auf der Grundlage
 der Entwicklung wissenschaftlicher Kenntnisse zu beseitigen, wobei technische und
 wirtschaftliche Erwägungen zu berücksichtigen sind,
-in der Erkenntnis, dass besondere Vorkehrungen zur Deckung des Bedarfs der
-Entwicklungsländer an diesen Stoffen notwendig sind,
+in der Erkenntnis, dass besondere Vorkehrungen zur Deckung des Bedarfs der Entwicklungsländer an diesen Stoffen notwendig sind,
 im Hinblick auf die Vorsorgemassnahmen zur Regelung der Emissionen bestimmter
 Fluorchlorkohlenwasserstoffe, die bereits auf nationaler und regionaler Ebene getroffen worden sind,
+
 AS 1989 477; BBl 1988 II 941
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -64,9 +63,10 @@ Schutz des ökologischen Gleichgewichts
 angesichts der Bedeutung der Förderung der internationalen Zusammenarbeit bei der
 Forschung und Entwicklung in Wissenschaft und Technik im Zusammenhang mit
 der Regelung und Verminderung der Emissionen von Stoffen, die zu einem Abbau
-der Ozonschicht führen, wobei die Bedürfnisse der Entwicklungsländer besonders zu
-berücksichtigen sind,
+der Ozonschicht führen, wobei die Bedürfnisse der Entwicklungsländer besonders
+zu berücksichtigen sind,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -113,10 +113,12 @@ eines Teiles des berechneten Umfangs der Produktion von einer Vertragspartei auf
 Versorgungsmängel aufgrund von Betriebsschliessungen zu reagieren.
 
 Art. 2
+1.
 
 Regelungsmassnahmen
 
-1. ...6
+...6
+
 2. ...7
 3.–4. ...8
 5
@@ -147,9 +149,7 @@ Produktion wird dem Sekretariat spätestens zum Zeitpunkt der Übertragung notif
 mit dem Bau von Anlagen zur Herstellung geregelter Stoffe begonnen oder den
 Auftrag dafür erteilt und vor dem 1. Januar 1987 innerstaatliche Rechtsvorschriften
 dafür verabschiedet hat, kann die Produktion aus solchen Anlagen zu ihrer Produktion von 1986 hinzufügen, um den berechneten Umfang ihrer Produktion für 1986
-zu bestimmen, vorausgesetzt, dass diese Anlagen bis zum 31. Dezember 1990 fertig
-gestellt sind und die Produktion den jährlichen berechneten Umfang des Verbrauchs
-dieser Vertragspartei an geregelten Stoffen nicht über 0,5 kg pro Kopf steigen lässt.
+zu bestimmen, vorausgesetzt, dass diese Anlagen bis zum 31. Dezember 1990 fertiggestellt sind und die Produktion den jährlichen berechneten Umfang des Verbrauchs dieser Vertragspartei an geregelten Stoffen nicht über 0,5 kg pro Kopf steigen lässt.
 7. Jede Übertragung von Produktion nach Absatz 5 oder jede Hinzufügung von
 Produktion nach Absatz 6 wird dem Sekretariat spätestens zum Zeitpunkt der Übertragung oder der Hinzufügung notifiziert.
 8. a)
@@ -167,7 +167,8 @@ vor dem Tag der Verminderung des Verbrauchs, die Gegenstand der Vereinbarung ist
 
 c)
 
-eine solche Vereinbarung tritt nur in Kraft, wenn alle Mitgliedstaaten der Organisation der regionalen Wirtschaftsintegration und die betreffende
+eine solche Vereinbarung tritt nur in Kraft, wenn alle Mitgliedstaaten der
+Organisation der regionalen Wirtschaftsintegration und die betreffende
 Organisation Vertragsparteien des Protokolls sind und dem Sekretariat die
 Art der Durchführung notifiziert haben.
 
@@ -181,17 +182,16 @@ Verbrauchs der geregelten Stoffe gegenüber dem Umfang von 1986
 vorgenommen werden sollen, und wenn ja, welcher Rahmen, welche
 Höhe und welcher Zeitplan für solche Anpassungen und Verminderungen gelten sollen;
 
-b)
-
-Vorschläge zu solchen Anpassungen werden den Vertragsparteien mindes-
-
 3
 
 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-tens sechs Monate vor der Tagung der Vertragsparteien, auf der sie zur Beschlussfassung vorgeschlagen werden, vom Sekretariat übermittelt;
+b)
+
+Vorschläge zu solchen Anpassungen werden den Vertragsparteien mindestens sechs Monate vor der Tagung der Vertragsparteien, auf der sie zur Beschlussfassung vorgeschlagen werden, vom Sekretariat übermittelt;
+
 c)
 
 bei solchen Beschlüssen bemühen sich die Vertragsparteien nach Kräften um
@@ -233,9 +233,9 @@ in Artikel 5 bezeichneten Vertragsparteien und zum Zweck der industriellen Ratio
 
 4
 
-Eingefügt durch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 7. März 1991 (AS 1992 2228 2227;
-BBl 1991 IV 229).
+Eingefügt duch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 7. März 1991 (AS 1992 2228
+2227; BBl 1991 IV 229).
 
 Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
 
@@ -283,9 +283,9 @@ Schweiz am 22. Sept. 1993 (AS 1994 797).
 Fassung gemäss Ziff. I der Anpassung vom 25. Nov. 1992, in Kraft getreten für die
 Schweiz am 22. Sept. 1993 (AS 1994 797).
 Aufgehoben durch Ziff. I der Anpassung vom 25. Nov. 1992 (AS 1994 797).
-Eingefügt durch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am
-3. Juni 1992 und in Kraft getreten für die Schweiz am 7. März 1991 (AS 1992 2228 2227;
-BBl 1991 IV 229).
+Eingefügt duch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am
+3. Juni 1992 und in Kraft getreten für die Schweiz am 7. März 1991 (AS 1992 2228
+2227; BBl 1991 IV 229).
 
 5
 
@@ -352,8 +352,8 @@ dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls sind.
 4. Innerhalb von fünf Jahren nach Inkrafttreten des Protokolls befinden die Vertragsparteien darüber, ob es durchführbar ist, die Einfuhr von Erzeugnissen, die mit
 geregelten Stoffen hergestellt werden, jedoch keine geregelten Stoffe enthalten, aus
 Staaten, die nicht Vertragsparteien des Protokolls sind, zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird, erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer
-Anlage eine Liste solcher Erzeugnisse. Vertragsparteien, die dagegen nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken innerhalb
-eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls sind.
+Anlage eine Liste solcher Erzeugnisse. Vertragsparteien, die dagegen nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse aus
+Staaten, die nicht Vertragsparteien des Protokolls sind.
 5. Jede Vertragspartei wirkt der Ausfuhr von Technologie zur Herstellung und
 Verwendung geregelter Stoffe in Staaten entgegen, die nicht Vertragsparteien des
 Protokolls sind.
@@ -372,8 +372,8 @@ Besondere Lage der Entwicklungsländer
 
 1. Jede Vertragspartei, die ein Entwicklungsland ist und deren jährlicher berechneter Umfang des Verbrauchs der geregelten Stoffe am Tag des Inkrafttretens dieses
 Protokolls für diese Vertragspartei oder zu irgendeiner Zeit danach innerhalb von
-zehn Jahren ab Inkrafttreten des Protokolls unter 0,3 kg pro Kopf liegt, kann die Erfüllung der in Artikel 2 Absätze 1–4 vorgesehenen Regelungsmassnahmen gegenüber den in jenen Absätzen angegebenen Zeiträumen um zehn Jahre verschieben, um
-ihre grundlegenden nationalen Bedürfnisse zu decken. Solche Vertragsparteien
+zehn Jahren ab Inkrafttreten des Protokolls unter 0,3 kg pro Kopf liegt, kann die Erfüllung der in Artikel 2 Absätze 1–4 vorgesehenen Regelungsmassnahmen gegenüber den in jenen Absätzen angegebenen Zeiträumen um zehn Jahre verschieben,
+um ihre grundlegenden nationalen Bedürfnisse zu decken. Solche Vertragsparteien
 dürfen jedoch einen jährlichen berechneten Umfang des Verbrauchs von 0,3 kg pro
 Kopf nicht überschreiten. Jede solche Vertragspartei hat das Recht, entweder den
 Durchschnitt des jährlichen berechneten Umfangs ihres Verbrauchs von 1995 bis
@@ -396,9 +396,8 @@ Bewertung und Überprüfung der Regelungsmassnahmen
 
 Erstmalig 1990 und danach mindestens alle vier Jahre bewerten die Vertragsparteien
 die in Artikel 2 vorgesehenen Regelungsmassnahmen auf der Grundlage verfügbarer
-wissenschaftlicher, umweltbezogener, technischer und wirtschaftlicher Informationen. Mindestens ein Jahr vor jeder Bewertung berufen die Vertragsparteien
-geeignete Gruppen von Sachverständigen ein, die auf den genannten Gebieten fachlich befähigt sind, und bestimmen die Zusammensetzung und die Aufgaben dieser
-Gruppen. Innerhalb eines Jahres nach der Einberufung teilen die Gruppen den Vertragsparteien über das Sekretariat ihre Schlussfolgerungen mit.
+wissenschaftlicher, umweltbezogener, technischer und wirtschaftlicher Informationen. Mindestens ein Jahr vor jeder Bewertung berufen die Vertragsparteien geeignete Gruppen von Sachverständigen ein, die auf den genannten Gebieten fachlich
+befähigt sind, und bestimmen die Zusammensetzung und die Aufgaben dieser Gruppen. Innerhalb eines Jahres nach der Einberufung teilen die Gruppen den Vertragsparteien über das Sekretariat ihre Schlussfolgerungen mit.
 Art. 7
 
 Datenberichterstattung
@@ -408,7 +407,7 @@ Tag, an dem sie Vertragspartei wird, statistische Daten über ihre Produktion, i
 Einfuhren und ihre Ausfuhren jedes der geregelten Stoffe für das Jahr 1986 oder,
 wenn tatsächliche Daten nicht vorliegen, bestmögliche Schätzungen solcher Daten
 zur Verfügung.
-2. Jede Vertragspartei übermittelt dem Sekretariat für das Jahr, in dem sie Vertragspartei wird, und für jedes darauf folgende Jahr statistische Daten über ihre jährliche Produktion (mit gesondert ausgewiesenen Daten über Mengen, die durch von
+2. Jede Vertragspartei übermittelt dem Sekretariat für das Jahr, in dem sie Vertragspartei wird, und für jedes darauffolgende Jahr statistische Daten über ihre jährliche Produktion (mit gesondert ausgewiesenen Daten über Mengen, die durch von
 den Vertragsparteien zu genehmigende Verfahren vernichtet werden), Einfuhren und
 Ausfuhren solcher Stoffe an Vertragsparteien und Nichtvertragsparteien. Die Daten
 werden spätestens neun Monate nach Ablauf des Jahres übermittelt, auf das sie sich
@@ -442,7 +441,8 @@ Verminderung der Emissionen solcher Stoffe;
 
 b)
 
-mögliche Alternativen für geregelte Stoffe, für Erzeugnisse, die solche Stoffe enthalten, und für Erzeugnisse, die mit solchen Stoffen hergestellt werden;
+mögliche Alternativen für geregelte Stoffe, für Erzeugnisse, die solche Stoffe
+enthalten, und für Erzeugnisse, die mit solchen Stoffen hergestellt werden;
 
 c)
 
@@ -472,6 +472,7 @@ werden, sich an den in solchen Arbeitsplänen vorgesehenen Tätigkeiten zu betei
 9
 
 0.814.021
+
 Art. 11
 
 Schutz des ökologischen Gleichgewichts
@@ -484,9 +485,8 @@ Vertragsparteien des Übereinkommens ein, wenn eine Tagung der Konferenz innerha
 2. Spätere ordentliche Tagungen der Vertragsparteien finden, wenn die Vertragsparteien nichts anderes beschliessen, in Verbindung mit Tagungen der Konferenz
 der Vertragsparteien des Übereinkommens statt. Ausserordentliche Tagungen der
 Vertragsparteien finden zu jeder anderen Zeit statt, wenn es die Tagung der Vertragsparteien für notwendig erachtet oder eine Vertragspartei schriftlich beantragt,
-sofern dieser Antrag innerhalb von sechs Monaten nach seiner Übermittlung durch
-das Sekretariat von mindestens einem Drittel der Vertragsparteien unterstützt
-wird.
+sofern dieser Antrag innerhalb von sechs Monaten nach seiner Übermittlung
+durch das Sekretariat von mindestens einem Drittel der Vertragsparteien unterstützt wird.
 3. Auf ihrer ersten Tagung nehmen die Vertragsparteien folgende Aufgaben wahr:
 a)
 
@@ -548,7 +548,8 @@ sie bewerten nach Artikel 6 die in Artikel 2 vorgesehenen Regelungsmassnahmen;
 
 h)
 
-sie beraten und beschliessen nach Bedarf Änderungsvorschläge zu dem Protokoll oder einer Anlage oder Vorschläge für neue Anlagen;
+sie beraten und beschliessen nach Bedarf Änderungsvorschläge zu dem
+Protokoll oder einer Anlage oder Vorschläge für neue Anlagen;
 
 Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
 
@@ -560,7 +561,8 @@ sie beraten und beschliessen den Haushalt für die Durchführung des Protokolls;
 
 j)
 
-sie beraten und ergreifen weitere Massnahmen, die zur Erreichung der Zwecke des Protokolls erforderlich sind.
+sie beraten und ergreifen weitere Massnahmen, die zur Erreichung der
+Zwecke des Protokolls erforderlich sind.
 
 5. Die Vereinten Nationen, ihre Spezialorganisationen und die Internationale Atomenergie-Organisation sowie jeder Staat, der nicht Vertragspartei des Protokolls ist,
 können auf den Tagungen der Vertragsparteien als Beobachter vertreten sein. Jede
@@ -620,6 +622,7 @@ stammen ausschliesslich aus Beiträgen der Vertragsparteien.
 11
 
 0.814.021
+
 Art. 14
 
 Schutz des ökologischen Gleichgewichts
@@ -668,8 +671,10 @@ Art. 19
 Rücktritt
 
 Für die Zwecke dieses Protokolls finden die Bestimmungen des Artikels 19 des
-Übereinkommens über den Rücktritt Anwendung, ausser in Bezug auf die in Artikel
-5 Absatz 1 bezeichneten Vertragsparteien. Jede dieser Vertragsparteien kann jeder12
+Übereinkommens über den Rücktritt Anwendung, ausser in bezug auf die in Artikel
+5 Absatz 1 bezeichneten Vertragsparteien. Jede dieser Vertragsparteien kann jeder-
+
+12
 
 Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
 
@@ -749,6 +754,7 @@ Bereinigt gemäss der am 5. Mai 1989 in Kraft getretenen Ergänzung (AS 1989 213
 Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
 
 0.814.021
+
 Anlagen B und C17
 
 17
@@ -809,19 +815,23 @@ Vorpolymere.
 Eingefügt durch die Änd. vom 21. Juni 1991, angewendet von der Schweiz seit 27. Mai
 1993 (AS 1993 1736).
 Ausser wenn sie als persönliche Habe oder unter ähnlichen nichtgewerblichen
-Umständen befördert werden, unter denen sie üblicherweise von Zollförmlichkeiten befreit sind.
-Wenn sie in Anlage A aufgeführte geregelte Stoffe als Kältemittel und/oder im Dämmaterial für das Erzeugnis enthalten.
-
-0.814.021
+Umständen befördert werden, unter denen sie üblicherweise von Zollförmlichkeiten
+befreit sind.
+Wenn sie in Anlage A aufgeführte geregelte Stoffe als Kältemittel und/oder im
+Dämmaterial für das Erzeugnis enthalten.
 
 Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
 
-Geltungsbereich des Protokolls am 24. Mai 2004
+0.814.021
+
+Geltungsbereich des Protokolls am 19. November 2001
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+In-Kraft-Treten
 
 Ägypten
 Albanien
@@ -843,24 +853,25 @@ Belize
 Benin
 Bolivien
 Bosnien und Herzegowina
-Botsuana
+Botswana
 Brasilien
 Brunei
 Bulgarien
 Burkina Faso
 Burundi
 Chile
-China
-Hongkonga
-Macaub
-Cook-Inseln
+China*
+Hongkong
+Macau
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
+Europäische
+Wirtschaftsgemeinschaft*
 Ecuador
 El Salvador
 
@@ -894,7 +905,6 @@ El Salvador
 14. Juni
 6. Juni
 19. Oktober
-22. Dezember
 30. Juli
 5. April
 16. Dezember
@@ -902,10 +912,6 @@ El Salvador
 31. März
 18. Mai
 30. Juli
-30. April
-2. Oktober
-
-In-Kraft-Treten
 
 1988
 1999 B
@@ -937,7 +943,6 @@ In-Kraft-Treten
 1991 B
 1997
 1999
-2003 B
 1991 B
 1993 B
 1988
@@ -945,8 +950,6 @@ In-Kraft-Treten
 1993 B
 1993 B
 1999 B
-1990 B
-1992 B
 
 1. Januar
 6. Januar
@@ -978,7 +981,6 @@ In-Kraft-Treten
 12. September
 1. Juli
 20. Dezember
-21. März
 28. Oktober
 4. Juli
 01. Januar
@@ -986,8 +988,6 @@ In-Kraft-Treten
 29. Juni
 16. August
 28. Oktober
-29. Juli
-14. Januar
 
 1989
 2000
@@ -1019,7 +1019,6 @@ In-Kraft-Treten
 1991
 1997
 1999
-2004
 1991
 1993
 1989
@@ -1027,6 +1026,20 @@ In-Kraft-Treten
 1993
 1993
 1999
+
+16. Dezember
+30. April
+2. Oktober
+
+1988
+1990 B
+1992 B
+
+16. März
+29. Juli
+14. Januar
+
+1989
 1990
 1993
 
@@ -1043,8 +1056,6 @@ Beitritt (B)
 Nachfolgeerklärung (N)
 
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
 Fidschi
 Finnland
 Frankreich
@@ -1056,7 +1067,6 @@ Grenada
 Griechenland
 Guatemala
 Guinea
-Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -1071,10 +1081,11 @@ Jamaika
 Japan
 Jemen
 Jordanien
+Jugoslawien
 Kambodscha
 Kamerun
 Kanada
-Kap Verde
+Kapverden
 Kasachstan
 Katar
 Kenia
@@ -1086,16 +1097,10 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
+Kroatien
+Kuba
 
 17. Oktober
-
-1996 B
-
-15. Januar
-
-1997
-
-16. Dezember
 23. Oktober
 23. Dezember
 28. Dezember
@@ -1107,7 +1112,6 @@ Korea (Süd-)
 29. Dezember
 7. November
 25. Juni
-12. November
 12. August
 29. März
 14. Oktober
@@ -1122,6 +1126,7 @@ Korea (Süd-)
 30. September
 21. Februar
 31. Mai
+12. März
 27. Juni
 30. August
 30. Juni
@@ -1137,8 +1142,14 @@ Korea (Süd-)
 30. November
 24. Januar
 27. Februar
+21. September
+14. Juli
 
-1988
+18
+
+In-Kraft-Treten
+
+1996 B
 1989 B
 1988
 1988
@@ -1150,7 +1161,6 @@ Korea (Süd-)
 1988
 1989 B
 1992 B
-2002 B
 1993 B
 2000 B
 1993 B
@@ -1165,6 +1175,7 @@ Korea (Süd-)
 1988
 1996 B
 1989 B
+2001 N
 2001 B
 1989 B
 1988
@@ -1180,8 +1191,10 @@ Korea (Süd-)
 1994 B
 1995 B
 1992 B
+1992 N
+1992 B
 
-16. März
+15. Januar
 21. Januar
 1. Januar
 1. Januar
@@ -1193,7 +1206,6 @@ Korea (Süd-)
 29. März
 5. Februar
 23. September
-10. Februar
 10. November
 27. Juni
 12. Januar
@@ -1208,6 +1220,7 @@ Korea (Süd-)
 1. Januar
 21. Mai
 29. August
+27. April
 25. September
 28. November
 1. Januar
@@ -1223,8 +1236,10 @@ Korea (Süd-)
 28. Februar
 24. April
 27. Mai
+8. Oktober
+12. Oktober
 
-1989
+1997
 1990
 1989
 1989
@@ -1236,7 +1251,6 @@ Korea (Süd-)
 1989
 1990
 1992
-2003
 1993
 2000
 1994
@@ -1251,6 +1265,7 @@ Korea (Süd-)
 1989
 1996
 1989
+1992
 2001
 1989
 1989
@@ -1266,12 +1281,8 @@ Korea (Süd-)
 1995
 1995
 1992
-
-18
-
-In-Kraft-Treten
-
-0.814.021
+1991
+1992
 
 Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
 
@@ -1281,8 +1292,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Kroatien
-Kuba
 Kuwait
 Laos
 Lesotho
@@ -1306,7 +1315,7 @@ Mauritius
 Mazedonien
 Mexiko
 Mikronesien
-Moldau
+Moldova
 Monaco
 Mongolei
 Mosambik
@@ -1321,12 +1330,12 @@ Aruba
 Niederländische Antillen
 Niger
 Nigeria
-Niue
 Norwegen
 Oman
+Österreich
+Pakistan
+Palau
 
-21. September
-14. Juli
 23. November
 21. August
 25. März
@@ -1365,14 +1374,16 @@ Oman
 16. Dezember
 9. Oktober
 31. Oktober
-22. Dezember
 24. Juni
 30. Juni
+3. Mai
+18. Dezember
+29. Mai
+
+0.814.021
 
 In-Kraft-Treten
 
-1992 N
-1992 B
 1992 B
 1998 B
 1994 B
@@ -1411,12 +1422,12 @@ In-Kraft-Treten
 1988
 1992 B
 1988 B
-2003 B
 1988
 1999 B
+1989
+1992 B
+2001 B
 
-8. Oktober
-12. Oktober
 21. Februar
 19. November
 23. Juni
@@ -1455,12 +1466,12 @@ In-Kraft-Treten
 1. Januar
 7. Januar
 29. Januar
-21. März
 1. Januar
 28. September
+1. August
+18. März
+27. August
 
-1991
-1992
 1993
 1998
 1994
@@ -1499,9 +1510,11 @@ In-Kraft-Treten
 1989
 1993
 1989
-2004
 1989
 1999
+1989
+1993
+2001
 
 19
 
@@ -1515,12 +1528,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Österreich
-3. Mai
-Pakistan
-18. Dezember
-Palau
-29. Mai
 Panama
 3. März
 Papua-Neuguinea
@@ -1541,13 +1548,13 @@ Rumänien
 27. Januar
 Russland
 10. November
-Salomoninseln
+Salomon-Inseln
 17. Juni
 Sambia
 24. Januar
 Samoa
 21. Dezember
-São Tomé und Príncipe
+Sao Tome und Principe
 19. November
 Saudi-Arabien
 1. März
@@ -1557,8 +1564,6 @@ Schweiz
 28. Dezember
 Senegal
 6. Mai
-Serbien und Montenegro
-3. Januar
 Seychellen
 6. Januar
 Sierra Leone
@@ -1602,13 +1607,19 @@ Tonga
 29. Juli
 Trinidad und Tobago
 28. August
+Tschad
+7. Juni
+Tschechische Republik
+30. September
+Tunesien
+25. September
+Türkei
+20. September
+
 20
 
 In-Kraft-Treten
 
-1989
-1992 B
-2001 B
 1989
 1992 B
 1992 B
@@ -1627,7 +1638,6 @@ In-Kraft-Treten
 1988
 1988
 1993
-1991 B
 1993 B
 2001 B
 1992 B
@@ -1650,10 +1660,11 @@ In-Kraft-Treten
 1991
 1998 B
 1989 B
+1994 B
+1993 N
+1989 B
+1991 B
 
-1. August
-18. März
-27. August
 1. Juni
 25. Januar
 3. März
@@ -1672,7 +1683,6 @@ In-Kraft-Treten
 1. Januar
 1. Januar
 4. August
-3. April
 6. April
 27. November
 1. Februar
@@ -1695,12 +1705,13 @@ In-Kraft-Treten
 26. Mai
 27. Oktober
 26. November
+5. September
+1. Januar
+24. Dezember
+19. Dezember
 
 1989
 1993
-2001
-1989
-1993
 1993
 1993
 1991
@@ -1717,7 +1728,6 @@ In-Kraft-Treten
 1989
 1989
 1993
-1991
 1993
 2001
 1993
@@ -1740,6 +1750,10 @@ In-Kraft-Treten
 1991
 1998
 1989
+1994
+1993
+1989
+1991
 
 0.814.021
 
@@ -1751,14 +1765,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Tschad
-7. Juni
-Tschechische Republik
-30. September
-Tunesien
-25. September
-Türkei
-20. September
 Turkmenistan
 18. November
 Tuvalu
@@ -1791,8 +1797,8 @@ Britische Jungferninseln
 Britisches AntarktisTerritorium
 16. Dezember
 Britisches Territorium im
-16. Dezember
 Indischen Ozean
+16. Dezember
 Falklandinseln
 16. Dezember
 Gibraltar
@@ -1807,8 +1813,10 @@ Kaimaninseln
 16. Dezember
 Montserrat
 16. Dezember
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn) 16. Dezember
+Pitcairn-Inseln (Ducie,
+Oeno, Henderson und
+Pitcairn)
+16. Dezember
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
@@ -1827,10 +1835,6 @@ Zypern
 
 In-Kraft-Treten
 
-1994 B
-1993 N
-1989 B
-1991 B
 1993 B
 1993 B
 1988
@@ -1847,10 +1851,6 @@ In-Kraft-Treten
 1988
 1988
 
-5. September
-1. Januar
-24. Dezember
-19. Dezember
 16. Februar
 13. Oktober
 1. Januar
@@ -1867,10 +1867,6 @@ In-Kraft-Treten
 1. Januar
 1. Januar
 
-1994
-1993
-1989
-1991
 1994
 1993
 1989
@@ -1958,22 +1954,19 @@ Vorbehalte und Erklärungen siehe hiernach.
 
 Schutz des ökologischen Gleichgewichts
 
-a
-
-Vom 16. Dezember 1988 zum 30. Juni 1997 war das Montrealer Protokoll auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
-Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Protokoll seit dem 1.
-Juli 1997 auch in der SAR Hongkong anwendbar.
-b Vom 15. Februar 1994 bis zum 19. Dezember 1999 war das Montrealer Protokoll auf Grund
-einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
-bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 19. Oktober 1999 ist das Protokoll seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-
 Vorbehalte und Erklärungen
 China
+Vom 16. Dezember 1988 zum 30. Juni 1997 war das Montrealer Protokoll auf
+Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion
+(SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni
+1997 ist das Protokoll seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Die Bestimmungen des Artikels 5 des Montrealer Protokolls werden auf die SAR
 Hongkong nicht angewendet.
+Vom 15. Februar 1994 bis zum 19. Dezember 1999 war das Montrealer Protokoll
+auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem
+20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der
+Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Oktober 1999
+ist das Protokoll seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.Vorbehalte und Erklärungen
 Die Bestimmungen des Artikels 5 des Montrealer Protokolls werden auf die SAR
 Macau nicht angewendet.
 Europäische Wirtschaftsgemeinschaft
