@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Verordnung vom 7. Dezember 1998 für den Übergang zur neuen Milchmarktordnung (Übergangsverordnung Milch)"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20000101-de-pdf-a.pdf"
+version: "2001-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20010501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ für den Übergang zur neuen Milchmarktordnung
 916.350.3
 
 (Übergangsverordnung Milch)
-vom 7. Dezember 1998 (Stand am 22. Februar 2000)
+vom 7. Dezember 1998 (Stand am 20. März 2001)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 177 und 187 Absätze 2, 3, 5, und 14 des
-Landwirtschaftsgesetzes1,
+gestützt auf die Artikel 177 und 187 Absätze 2, 3, 5, und 14
+des Landwirtschaftsgesetzes1,
 verordnet:
 
 1. Kapitel:
@@ -51,8 +51,7 @@ Anhörung der Handelsfirmen im In- und Ausland.
 
 e.
 
-Sie richtet die Exportsubventionen für den übernommenen Käse aus, der
-exportiert worden ist.
+Sie richtet die Exportsubventionen für den übernommenen Käse aus, der exportiert worden ist.
 
 2 Die Käseunion muss am 31. Dezember 1999 die Tätigkeiten nach Absatz 1 abge-
 
@@ -116,12 +115,9 @@ Art. 4
 Kosten und Erträge aus der Liquidation von Käseunion und
 BUTYRA
 
-1 Kosten
+1 Kosten und Erträge aus der Liquidation von Käseunion und Butyra werden ge-
 
-und Erträge aus der Liquidation von Käseunion und Butyra werden
-getrennt von den Kosten und Erträgen aus der ordentlichen Tätigkeit erfasst und
-abgerechnet.
-
+trennt von den Kosten und Erträgen aus der ordentlichen Tätigkeit erfasst und abgerechnet.
 2 Unter die Liquidationskosten fallen namentlich die Kosten:
 
 a.
@@ -143,8 +139,7 @@ der Auflösung von Tochtergesellschaften;
 e.
 
 der Verbilligung der Käse aus der ordentlichen Eigentumsübernahme nach
-Käsekaufvertrag, die sich am 31. Juli 1999 in Lagern der Mitgliedfirmen
-befinden.
+Käsekaufvertrag, die sich am 31. Juli 1999 in Lagern der Mitgliedfirmen befinden.
 
 Art. 5
 
@@ -159,13 +154,12 @@ a.
 
 die Zulagen für verkäste Milch, die Zulagen und Beiträge zur Sicherstellung
 der Käseproduktion in der Silozone, die Zulage bei Zusammenlegung der
-Käseproduktion sowie die Siloverbotszulage nach der Verordnung
 
 Übergangsverordnung Milch
 
 916.350.3
 
-19. Oktober 19832 über die Zonenzuteilung und Förderung der Käseproduktion;
+Käseproduktion sowie die Siloverbotszulage nach der Verordnung 19. Oktober 19832 über die Zonenzuteilung und Förderung der Käseproduktion;
 b.
 
 die Verbilligungsbeiträge für Käse nach der Verordnung vom 17. Mai 19953
@@ -190,12 +184,12 @@ Rohzigerfabrikanten und die Rückerstattung für Magermilch nach der Verordnung 
 f.
 
 die Qualitäts- und Absatzförderungsbeiträge nach der Alpkäseverordnung
-vom 20. April 1988 5.
+vom 20. April 19885.
 
 Art. 6
 
-Einforderung zweckgebundener Einnahmen durch den
-Zentralverband oder die Nachfolgeorganisation
+Einforderung zweckgebundener Einnahmen
+durch den Zentralverband oder die Nachfolgeorganisation
 
 1 Der
 
@@ -203,7 +197,7 @@ Zentralverband fordert grundsätzlich nach bisherigem Recht bis zum
 31. August 1999 folgende Abgaben ein:
 a.
 
-die generelle und die zusätzliche Abgabe nach dem Milchwirtschaftsbeschluss 1988 6 auf der vor dem 1. Mai 1999 vermarkteten Milch;
+die generelle und die zusätzliche Abgabe nach dem Milchwirtschaftsbeschluss 19886 auf der vor dem 1. Mai 1999 vermarkteten Milch;
 
 b.
 
@@ -229,18 +223,18 @@ Einzug der Konsummilch- und Konsumrahmabgabe und die Entschädigung nach der
 
 8
 
-[AS 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311. AS 1999 295
-Art. 2 Bst. n]
-[AS 1995 2079 4932 Art. 3 Ziff. 17, 1996 1723, 1997 1452, 1998 12. AS 1999 295 Art.
-2 Bst. k]
-[AS 1993 1669 3038, 1994 420 2716, 1995 3092, 1996 779, 1997 733 1224, 1998 9. AS
-1999 295 Art. 2 Bst. f]
-[AS 1988 734; SR 173.31 Anhang 3 Ziff. 38. AS 1999 295 Art. 2 Bst. o]
-[AS 1989 504, 1991 857 Anhang Ziff. 31, 1992 288 Anhang Ziff. 55, 1993 325 Ziff. I
-14, 1994 1634 Ziff. I 4, 1995 2077. AS 1998 3033 Anhang Bst. m]
-[AS 1953 1109, 1957 571 Ziff. II Abs.2, 1969 1052, 1971 1597, 1979 1414, 1985 154,
-1987 2326, 1989 504 Art. 33 Bst. c, 1992 288 Anhang Ziff. 54, 1994 1648, 1995 2075;
-SR 313.0 Anhang Ziff. 29. AS 1998 3033 Anhang Bst. l]
+[AS 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311.
+AS 1999 295 Art. 2 Bst. n]
+[AS 1995 2079 4932 Art. 3 Ziff. 17, 1996 1723, 1997 1452, 1998 12.
+AS 1999 295 Art. 2 Bst. k]
+[AS 1993 1669 3038, 1994 420 2716, 1995 3092, 1996 779, 1997 733 1224, 1998 9.
+AS 1999 295 Art. 2 Bst. f]
+[AS 1988 734, 1993 879 Anhang 3 Ziff. 38. AS 1999 295 Art. 2 Bst. o]
+[AS 1989 504, 1991 857 Anhang Ziff. 31, 1992 288 Anhang Ziff. 55,
+1993 325 Ziff. I 14, 1994 1634 Ziff. I 4, 1995 2077. AS 1998 3033 Anhang Bst. m]
+[AS 1953 1109, 1957 571 Ziff. II Abs.2, 1969 1052, 1971 1597, 1974 1857
+Anhang Ziff. 29, 1979 1414, 1985 154, 1987 2326, 1989 504 Art. 33 Bst. c, 1992 288
+Anhang Ziff. 54, 1994 1648, 1995 2075. AS 1998 3033 Anhang Bst. l]
 [AS 1982 2230. AS 1999 410 Art. 2 Bst. e
 
 3
@@ -256,22 +250,17 @@ Milchersatzfuttermittel
 
 1 Stellt das Bundesamt für Landwirtschaft (Bundesamt) fest, dass die in der Kon-
 
-trollperiode vom 1. April 1998 bis 30. April 1999 hergestellten Milchersatzfuttermittel zu wenig Magermilchpulver aufweisen, so kann es einen allfälligen Überschuss aus der Produktion der zwölf Monate vor der Kontrollperiode anrechnen.
-Eine Anrechnung ist jedoch nur zulässig, wenn in der Kontrollperiode der Magermilchpulveranteil von 53 Prozent nicht unterschritten wurde.
-2 Soweit
-
-eine Anrechnung nicht möglich ist, muss der Hersteller das fehlende
+trollperiode vom 1. April 1998 bis 30. April 1999 hergestellten Milchersatzfuttermittel zu wenig Magermilchpulver aufweisen, so kann es einen allfälligen Überschuss aus der Produktion der zwölf Monate vor der Kontrollperiode anrechnen. Eine Anrechnung ist jedoch nur zulässig, wenn in der Kontrollperiode der Magermilchpulveranteil von 53 Prozent nicht unterschritten wurde.
+2 Soweit eine Anrechnung nicht möglich ist, muss der Hersteller das fehlende
 Magermilchpulver bis am 31. Dezember 1999 der laufenden Produktion zusätzlich
 beimischen.
-
 3 Hat eine Nachmischung nicht oder nur teilweise stattgefunden, hat der Hersteller
-
 den Differenzwert zwischen den vorgeschriebenen und den tatsächlich erreichten
 Gehaltsnormen dem Bundesamt zu vergüten.
 4 Für die im April 1999 produzierten Milchersatzfuttermittel gelten die ab 1. Mai
-
 1999 gültigen Ansätze, sofern die Milchersatzfuttermittel den Anforderungen nach
 Artikel 7 der Milchpreisstützungsverordnung vom 7. Dezember 199810 (MSV) entsprechen. Die Auslieferung der Ware darf nicht vor dem 1. Mai 1999 erfolgen.
+
 Art. 8
 
 Nach dem 31. Juli 1999 geltend gemachte Beiträge
@@ -332,6 +321,16 @@ Artikel 17 der MSV11 einzureichen.
 2 Dem Gesuch für Ausfuhrbeihilfen ist die Ausfuhrdeklaration der Schweizer Zoll-
 
 behörden beizulegen.
+Art. 11a12
+
+Abrechnung und Verwirkung des Anspruchs
+
+1 Über die Beihilfen wird für die Periode vom 1. November bis 31. Oktober abge-
+
+rechnet.
+2 Der Anspruch auf die Beihilfen erlischt, wenn nicht spätestens am 15. Dezember
+
+ein Gesuch eingereicht wird.
 
 2. Abschnitt: Beihilfen für Butter
 Art. 12
@@ -360,17 +359,9 @@ c.
 Margarine, Speise- und Kochfetten mit einem Milchfettanteil von über
 20 Prozent für die Abgabe an Konsumentinnen und Konsumenten;
 
-d.12 Sirtenrahmbutter oder Käsereibutter;
-e.13 anderen Brotaufstrichen.
+d.13 Sirtenrahmbutter oder Käsereibutter;
+e.14 anderen Brotaufstrichen.
 4 Das EVD legt die Höhe der Beihilfen fest.
-5 Keine Beihilfe wird für Butter ausgerichtet, die gestützt auf eine «Generaleinfuhr-
-
-bewilligung (GEB) für Butter für die Nahrungsmittelindustrie» zum Kontingentszollansatz eingeführt wird.14
-Art. 13
-
-Vorzugsbutter
-
-1 Als Vorzugsbutter gilt Butter, die:
 
 11
 12
@@ -378,8 +369,9 @@ Vorzugsbutter
 14
 
 SR 916.350.2
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
+(AS 2001 843).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
 
 5
@@ -387,6 +379,15 @@ Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
 916.350.3
 
 Landwirtschaft
+
+5 Keine Beihilfe wird für Butter ausgerichtet, die gestützt auf eine «Generaleinfuhr-
+
+bewilligung (GEB) für Butter für die Nahrungsmittelindustrie» zum Kontingentszollansatz eingeführt wird.15
+Art. 13
+
+Vorzugsbutter
+
+1 Als Vorzugsbutter gilt Butter, die:
 
 a.
 
@@ -445,6 +446,30 @@ Art. 15
 Gesuche
 
 Gesuche um Butterbeihilfen sind monatlich der Administrationsstelle einzureichen.
+Art. 15a16
+
+Abrechnung und Verwirkung des Anspruchs
+
+1 Über die Beihilfen wird für die Periode vom 1. November bis 31. Oktober ab-
+
+gerechnet.
+
+15
+16
+
+6
+
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
+(AS 2001 843).
+
+Übergangsverordnung Milch
+
+916.350.3
+
+2 Der Anspruch auf die Beihilfen erlischt, wenn nicht spätestens am 15. Dezember
+
+ein Gesuch eingereicht wird.
 
 3. Abschnitt: Beihilfen für Vollmilchpulver und Milchkondensat
 Art. 16
@@ -462,32 +487,51 @@ kann das EVD eine höhere Beihilfe festlegen.
 3 Das EVD kann die Beihilfe auch Firmen ausrichten, die aus inländischer Milch
 
 Vollmilchpulver oder Milchkondensat im eigenen Betrieb herstellen und verarbeiten.
-
-6
-
-Übergangsverordnung Milch
-
-916.350.3
-
 4 Kondensat aus inländischer Milch wird bei Verarbeitung im eigenen Betrieb dem
 
-Vollmilchpulver gleichgestellt.15
+Vollmilchpulver gleichgestellt.17
 Art. 17
 
 Gesuche
 
 Gesuche um Beihilfen für Vollmilchpulver und Milchkondensat sind monatlich der
 Administrationsstelle einzureichen.
+Art. 17a18
+
+Abrechnung und Verwirkung des Anspruchs
+
+1 Über die Beihilfen wird für die Periode vom 1. November bis 31. Oktober abge-
+
+rechnet.
+2 Der Anspruch auf die Beihilfen erlischt, wenn nicht spätestens am 15. Dezember
+
+ein Gesuch eingereicht wird.
 
 3. Kapitel: Zulagen und Kostenbeiträge
 Art. 18
 
 Zulage für Fütterung ohne Silage
 
-1 Die Zulage für Fütterung ohne Silage nach Artikel 3 der MSV16 wird bis zum
+1 Die Zulage für Fütterung ohne Silage nach Artikel 3 der MSV19 wird bis zum
 
 30. April 2000 für sämtliche Milch von Kühen ohne Silageverfütterung ausgerichtet,
-die zu den Käsesorten nach der Verordnung vom 19. Oktober 198317 über die
+
+17
+18
+19
+
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
+(AS 2001 843).
+SR 916.350.2
+
+7
+
+916.350.3
+
+Landwirtschaft
+
+die zu den Käsesorten nach der Verordnung vom 19. Oktober 198320 über die
 Zonenzuteilung und Förderung der Käseproduktion verarbeitet wird.
 2 Gesuche sind monatlich der Administrationsstelle einzureichen.
 
@@ -498,15 +542,15 @@ Zulagen bei Zusammenlegung der Käseproduktion
 1 Zulagen bei Zusammenlegung der Käseproduktion, die nach dem mit der Ände-
 
 rung vom 12. April 1995 aufgehobenen Artikel 8 der Verordnung vom 19. Oktober
-198318 über die Zonenzuteilung und Förderung der Käseproduktion zugesichert
+198321 über die Zonenzuteilung und Förderung der Käseproduktion zugesichert
 worden sind, können bis zum 30. April 2000 ausbezahlt werden.
 2 Gesuche um die Auszahlung der Zulagen sind jeweils im Mai und November der
-
 Administrationsstelle einzureichen.
-Art. 2019
 
-Kostenbeiträge zur Sicherstellung der Käseproduktion in der
-Silozone
+Art. 2022
+
+Kostenbeiträge zur Sicherstellung der Käseproduktion
+in der Silozone
 
 1 Den Eigentümern von Käsereien, die nach bisherigem Recht Kostenbeiträge zur
 
@@ -518,26 +562,34 @@ eingelieferte Milch der eigenen Genossenschaft.
 3 Gesuche um die Ausrichtung der Kostenbeiträge sind im Sommerhalbjahr monat-
 
 lich der Administrationsstelle einzureichen.
+Art. 20a23
 
-15
-16
-17
-18
-19
+Abrechnung und Verwirkung des Anspruchs
 
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
-SR 916.350.2
+1 Über die Zulagen und Kostenbeiträge wird für die Periode vom 1. November bis
+
+31. Oktober abgerechnet.
+2 Der Anspruch auf die Zulagen und Kostenbeiträge erlischt, wenn nicht spätestens
+am 15. Dezember ein Gesuch eingereicht wird.
+
+20
+21
+22
+23
+
+8
+
 [AS 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311. AS 1999 295
 Art. 2 Bst. n]
 [AS 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311. AS 1999 295
 Art. 2 Bst. n]
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 408).
-
-7
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
+(AS 2001 843).
 
 916.350.3
 
-Landwirtschaft
+Übergangsverordnung Milch
 
 4. Kapitel:
 Kapitalbeschaffung zur Finanzierung von Käse- und Butterlagern
@@ -555,26 +607,37 @@ ziert werden, unter Berücksichtigung der künftig tieferen Einstandspreise fest
 Darlehensobergrenze bemisst sich nach den Guthaben, welche die Käseunion am
 1. Mai 1999 bei den Handelsfirmen ausstehend hat.
 Es gelten folgende Höchstansätze:
-a. für Emmentaler:
+a.
+
+für Emmentaler:
+
 70 Prozent der Guthaben;
-b. für Gruyère:
+
+b.
+
+für Gruyère:
+
 80 Prozent der Guthaben;
-c. für Sbrinz:
+
+c.
+
+für Sbrinz:
+
 250 Prozent der Guthaben.
+
 3 Gesuche sind an die Eidgenössische Finanzverwaltung, Bundestresorerie, zu rich-
 
 ten. Sie müssen insbesondere eine Bankgarantie oder andere gleichwertige Sicherheiten im Ausmass des beantragten Darlehens enthalten.
 4 Die Mitgliedfirmen der Käseunion haben alle ihre finanziellen Verpflichtungen aus
-
 Käsekäufen bei der Käseunion bis zum 31. Oktober 1999 zu erfüllen.
+
 Art. 22
 
 Finanzierung von Butterlagern
 
-1 Der Bund kann den Butterherstellern längstens bis zum 30. April 2004 für die
+1 Der Bund kann den Butterherstellern längstens bis zum 30. April 2004 für die La-
 
-Lagerung von Butter Darlehen zu marktkonformen Konditionen zur Verfügung
-stellen.
+gerung von Butter Darlehen zu marktkonformen Konditionen zur Verfügung stellen.
 2 Die Bundestresorerie bemisst den Kapitaleinsatz unter Berücksichtigung saisonaler
 
 Schwankungen der künftigen Butterproduktion, tieferen Butterpreisen sowie der von
@@ -597,11 +660,11 @@ richtet sich nach statistischen Methoden.
 
 ben:
 
-8
-
-Übergangsverordnung Milch
+9
 
 916.350.3
+
+Landwirtschaft
 
 a.
 
@@ -617,7 +680,7 @@ nach Verwertungsart;
 
 d.
 
-nach Produktionsmethode (aus biologischer Produktion o der nicht).
+nach Produktionsmethode (aus biologischer Produktion oder nicht).
 
 3 Das Bundesamt kann die Erhebung der Administrationsstelle übertragen.
 
@@ -651,7 +714,7 @@ Art. 27
 
 Administration der Beihilfen, Zulagen und Kostenbeiträge
 
-Soweit nichts anderes vermerkt, richtet sich die Administration der Beihilfen, Zulagen und Kostenbeiträge nach Abschnitt 5 der MSV 20.
+Soweit nichts anderes vermerkt, richtet sich die Administration der Beihilfen, Zulagen und Kostenbeiträge nach Abschnitt 5 der MSV24.
 Art. 28
 
 Inkrafttreten und Geltungsdauer
@@ -659,15 +722,15 @@ Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 2 Sie gilt bis zum 30. April 2004.
 
-20
+24
+
+10
 
 SR 916.350.2
 
-9
-
 916.350.3
 
-Landwirtschaft
+Übergangsverordnung Milch
 
 Anhang 1
 (Art. 13 und 14)
@@ -710,18 +773,6 @@ Hefen
 10 000 KBE/g
 Phosphatase-Nachweis
 negativ
-1
-
-Messmethode und Bewertung nach JANZ, bei 15 °C
-gemäss Bewertungsschema im Anhang 2
-bei gesäuerter Butter sind die Fremdkeime zu bestimmen
-(A) Anteil Sirtenrahm- oder Käsereibutter
-(B) LMV: – Vorzugsbutter max. 12 mmol NaOH/kg Fett
-– Buttermischungen max. 15 mmol NaOH/kg Fett
-2
-3
-
-10
 
 Anforderungen
 Buttermischungen
@@ -738,59 +789,30 @@ Wator-Note max. 3
 50 000 KBE/g
 negativ
 
+1
+2
+3
+
+Messmethode und Bewertung nach JANZ, bei 15 °C
+gemäss Bewertungsschema im Anhang 2
+bei gesäuerter Butter sind die Fremdkeime zu bestimmen
+(A) Anteil Sirtenrahm- oder Käsereibutter
+(B) LMV: – Vorzugsbutter max. 12 mmol NaOH/kg Fett
+– Buttermischungen max. 15 mmol NaOH/kg Fett
+
+11
+
 916.350.3
 
-Übergangsverordnung Milch
+Landwirtschaft
 
 Anhang 2
 (Art. 13)
 
 Bewertungsschema für Butter
-Punkte
-
-Geruch und Geschmack
+Punkte Geruch und Geschmack
 
 5
-
-Ausgezeichnete Qualität
-Rein, feines Aroma, feines Käse- WATOR-Note 1 oder 2 Normaler Farbton
-rei- bzw. Sirtenbuttergleichmässiges Aussehen
-aroma (nur gültig für Käsereiund Sirtenrahmbutter)
-Gute Qualität
-Leichte Abweichung
-WATOR-Note 3
-Leichte Abweichung
-Nicht ganz kompakt,
-nicht ganz kompakte
-Oberfläche, leicht spröde
-Fehlerhaft
-Unrein, Altgeschmack, Kochge- WATOR-Note 4
-Zweifarbig, streifig
-schmack, schimmelig-hefiger
-Überarbeitet, schmierig,
-Geruch, und/oder Geschmack krümelig spröde, OberFremdgeruch und/oder Fremdge- fläche schlecht bearbeitet
-schmack, vorreif, erstickt,
-muffig, rächelig, oxydativ
-Stark fehlerhaft
-Unrein, leicht ranzig,
-WATOR-Note 5
-Zweifarbig, streifig, mit
-metallisch, muffig, erstickt,
-Milchlässig, sandig
-Fremdpartikeln
-Fremdgeruch und/oder Fremdgeschmack, schimmelig-hefiger
-Geruch und/oder Geschmack
-Schmelzrohbutter
-Ranzig, leicht fischig, leichtWATOR-Note 5
-Verunreinigt
-talgig, leicht ölig-fettig
-Schlecht zusammengearbeitet, zerschlagen,
-Gefüge und Konsistenz
-stark fehlerhaft
-Verdorben
-Verschimmelt, stark ranzig,
-Stark verunreinigt
-fischig, talgig, ölig-tranig
 
 4
 
@@ -802,20 +824,69 @@ fischig, talgig, ölig-tranig
 
 0
 
+Ausgezeichnete Qualität
+Rein, feines Aroma, feines
+Käserei- bzw. Sirtenbutteraroma (nur gültig für Käsereiund Sirtenrahmbutter)
+Gute Qualität
+Leichte Abweichung
+
+Fehlerhaft
+Unrein, Altgeschmack, Kochgeschmack, schimmelig-hefiger
+Geruch, und/oder Geschmack
+Fremdgeruch und/oder Fremdgeschmack, vorreif, erstickt,
+muffig, rächelig, oxydativ
+Stark fehlerhaft
+Unrein, leicht ranzig,
+metallisch, muffig, erstickt,
+Fremdgeruch und/oder Fremdgeschmack, schimmelig-hefiger
+Geruch und/oder Geschmack
+Schmelzrohbutter
+Ranzig, leicht fischig, leichttalgig, leicht ölig-fettig
+
 Konsistenz
 
 Aussehen
+
+WATOR-Note 1 oder 2
+
+Normaler Farbton
+gleichmässiges Aussehen
+
+WATOR-Note 3
+Leichte Abweichung
+Nicht ganz kompakt,
+nicht ganz kompakte
+Oberfläche, leicht spröde
+WATOR-Note 4
+Überarbeitet, schmierig,
+krümelig spröde, Oberfläche schlecht bearbeitet
+
+Zweifarbig, streifig
+
+WATOR-Note 5
+Milchlässig, sandig
+
+Zweifarbig, streifig, mit
+Fremdpartikeln
+
+WATOR-Note 5
+Schlecht zusammengearbeitet, zerschlagen,
+Gefüge und Konsistenz
+stark fehlerhaft
+
+Verunreinigt
+
+Verdorben
+Verschimmelt, stark ranzig,
+fischig, talgig, ölig-tranig
+
+Stark verunreinigt
 
 Bemerkungen
 Die Punktzahl der am schlechtesten bewerteten Position bestimmt grundsätzlich die
 Qualitätsstufe.
 Sirtenbutter gilt lebensmittelrechtlich als Zwischenprodukt, das nicht direkt in den
 Verkehr gebracht werden darf.
-
-11
-
-916.350.3
-
 Qualitätsstufen
 Vorzugsbutter
 1. Qualität
@@ -823,8 +894,6 @@ Schmelzrohbutter
 Verdorben
 
 12
-
-Landwirtschaft
 
 > 4 Punkte
 > 3 Punkte
