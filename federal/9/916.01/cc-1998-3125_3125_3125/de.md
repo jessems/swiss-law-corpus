@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020301-de-pdf-a.pdf"
+version: "2002-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 12. März 2002)
+vom 7. Dezember 1998 (Stand am 2. April 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 5, 24 Absatz 1,
@@ -81,9 +81,9 @@ Art. 4
 
 Eingaben
 
-1 Per Telefax oder E-Mail übermittelte Eingaben, wie Gesuche oder Steigerungs-
+1 Per Telefax oder E-Mail übermittelte Eingaben, wie Gesuche oder Steigerungsge-
 
-gebote, sind zulässig, sofern das Original oder der von der zuständigen Behörde bewilligte Datenträger am der Einreichungsfrist folgenden Werktag (massgebend ist
+bote, sind zulässig, sofern das Original oder der von der zuständigen Behörde bewilligte Datenträger am der Einreichungsfrist folgenden Werktag (massgebend ist
 der Poststempel oder der Eingangsvermerk bei persönlicher Übergabe) nachgereicht
 wird. Massgebend für die Rechtzeitigkeit der Telefax- oder der E-Mail-Eingabe ist
 der Aufdruck der Übermittlungszeit auf dem Fax bzw. die Eingangszeit des E-Mails.
@@ -308,25 +308,25 @@ Art. 21
 1 Als Inlandleistung gilt die Übernahme von gleichartigen schweizerischen landwirt-
 
 schaftlichen Erzeugnissen handelsüblicher Qualität während eines festgelegten Zeitraumes.
-2 Eine Inlandleistung kann nur geltend gemacht werden, soweit die landwirtschaft-
+2 Eine Inlandleistung kann nur geltend gemacht werden, soweit die landwirtschaftli-
 
-lichen Erzeugnisse direkt beim Produzenten übernommen und bezahlt worden sind.
+chen Erzeugnisse direkt beim Produzenten übernommen und bezahlt worden sind.
 Die Ausnahmen von der direkten Übernahme beim Produzenten sind in den Produkteverordnungen geregelt.
 3 Die Erfüllung der Qualitätsanforderungen wird vermutet, wenn die landwirtschaft-
 
 lichen Erzeugnisse den Qualitätskriterien der vom Bundesamt mit der Überwachung
 beauftragten Firmen oder Organisationen entspricht.
 4 Ein inländisches landwirtschaftliches Erzeugnis kann insgesamt nur einmal Gegenstand einer Inlandleistung bilden.
-5 Ist die Einfuhr zum KZA an die Bedingung geknüpft, dass der Zollkontingent-
+5 Ist die Einfuhr zum KZA an die Bedingung geknüpft, dass der Zollkontingentan-
 
-anteilsinhaber die in einem bestimmten Mengenverhältnis stehende Inlandleistung
+teilsinhaber die in einem bestimmten Mengenverhältnis stehende Inlandleistung im
 5
 
 916.01
 
 Landwirtschaft
 
-im Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche Erzeugnisse bei der Einfuhr stets der KZA, auch wenn das Zollkontingent bereits ausgenützt ist.
+Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche Erzeugnisse bei der Einfuhr stets der KZA, auch wenn das Zollkontingent bereits ausgenützt ist.
 
 4. Abschnitt: Verzicht auf die Verteilung von Zollkontingenten
 Art. 22
@@ -583,9 +583,9 @@ kursiv und fett gedruckt
 10
 
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
-Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), II Abs. 1 der V des BLW vom
+Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
 1. Nov. 2000 (AS 2000 2838), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091)
-und Ziff. I der V des BLW vom 22. Febr. 2002 (AS 2002 343).
+und Ziff. I der V des BLW vom 22. März 2002 (AS 2002 459).
 
 916.01
 
@@ -3049,50 +3049,29 @@ Tarif-Nr. Zollansatz
 1001.1040
 1001.9040
 
-14.00
-15.00
-1.50
-15.00
-4.85
-14.00
-1.25
-1.40
-14.00
-4.85
-14.00
-0.35
-1.50
-23.00
-6.15
-4.40
-8.00
-15.00
-22.00
-22.00
-
 Tarif-Nr. Zollansatz
 [1]
 
-0511.9110
-0709.9091
-0713.1013
-0713.2012
-0713.3111
-0713.3192
-0713.3291
-0713.3313
-0713.3912
-0713.4011
-0713.4092
-0713.5091
-0713.9013
-0714.2010
-0802.2210
-0802.3210
-0813.5012
-0901.9011
-1001.1050
-1001.9050
+14.00 0511.9110
+15.00 0709.9091
+1.50 0713.1013
+15.00 0713.2012
+4.85 0713.3111
+14.00 0713.3192
+1.25 0713.3291
+1.40 0713.3313
+14.00 0713.3912
+4.85 0713.4011
+14.00 0713.4092
+0.35 0713.5091
+1.50 0713.9013
+23.00 0714.2010
+9.65 * 0802.2210
+6.90 * 0802.3210
+8.00 0813.5012
+15.00 0901.9011
+22.00 1001.1050
+22.00 1001.9050
 
 0.00
 25.00
@@ -3153,8 +3132,8 @@ Tarif-Nr. Zollansatz
 4.85
 15.00
 18.00
-6.15
-4.40
+9.65 *
+6.90 *
 15.00
 11.90
 46.00
@@ -3231,7 +3210,7 @@ Tarif-Nr. Zollansatz
 0.95 1003.0030
 49.00 1003.0070
 0.95 1004.0031
-1.50 1005.1000
+2.00 * 1005.1000
 43.90 1005.9030
 10.00 1006.2010
 13.00 1006.4010
@@ -3240,12 +3219,12 @@ Tarif-Nr. Zollansatz
 0.95 1008.3030
 28.35 1008.9031
 20.00 1008.9071
-27.00 * 1102.1031
-17.00 * 1102.3021
+27.00 1102.1031
+17.00 1102.3021
 25.00 1103.1111
 27.00 1103.1310
-28.00 * 1103.1921
-18.00 * 1103.1991
+28.00 1103.1921
+18.00 1103.1991
 27.00 1103.2021
 28.00 1104.1210
 27.00 1104.1921
@@ -3261,7 +3240,7 @@ Tarif-Nr. Zollansatz
 10.35 1108.1220
 10.35 1108.1420
 10.35 1108.1992
-14.00 1201.0021
+17.00 * 1201.0021
 0.10 1201.0027
 1.20 1202.1023
 1.20 1202.2010
@@ -3275,9 +3254,9 @@ Tarif-Nr. Zollansatz
 0.10 1205.9023
 0.10 1205.9040
 53.60 1205.9056
-1.10 1206.0023
-1.10 1206.0040
-60.20 1206.0056
+0.10 * 1206.0023
+0.10 * 1206.0040
+59.10 * 1206.0056
 1.25 1207.1023
 1.25 1207.2010
 21.80 1207.2026
@@ -3287,10 +3266,10 @@ Tarif-Nr. Zollansatz
 Tarif-Nr. Zollansatz
 [1]
 
-23.00 * 1002.0050
-10.50 * 1003.0040
-21.00 * 1003.0080
-3.00 1004.0039
+23.00 1002.0050
+10.50 1003.0040
+21.00 1003.0080
+4.00 * 1004.0039
 49.00 1005.9010
 25.00 1005.9040
 0.95 1006.2020
@@ -3300,8 +3279,8 @@ Tarif-Nr. Zollansatz
 16.00 1008.3040
 20.00 1008.9032
 0.60 1101.0012
-24.00 * 1102.2012
-17.00 * 1102.9012
+24.00 1102.2012
+17.00 1102.9012
 4.85 1103.1112
 4.85 1103.1320
 10.35 1103.1922
@@ -3335,9 +3314,9 @@ Tarif-Nr. Zollansatz
 53.60 1205.9024
 6.00 1205.9051
 0.10 1205.9057
-60.00 1206.0024
+59.10 * 1206.0024
 1.50 1206.0041
-1.10 1206.0057
+0.10 * 1206.0057
 62.20 1207.1024
 6.00 1207.2021
 0.10 1207.2027
@@ -3347,14 +3326,14 @@ Tarif-Nr. Zollansatz
 Tarif-Nr. Zollansatz
 [1]
 
-2.30 * 1003.0010
-0.65 * 1003.0061
-3.15 * 1004.0010
+2.30 1003.0010
+0.65 1003.0061
+3.15 1004.0010
 43.90 1004.0040
 0.85 1005.9021
 2.50 1006.1010
 11.00 1006.3010
-14.00 * 1007.0010
+14.00 1007.0010
 0.95 1008.1030
 3.00 1008.2040
 0.50 1008.9013
@@ -3364,14 +3343,14 @@ Tarif-Nr. Zollansatz
 23.00 1102.9021
 27.00 1103.1191
 30.00 1103.1911
-13.00 1103.1931
+15.00 * 1103.1931
 28.00 1103.2011
-28.00 * 1103.2091
-17.00 1104.1911
-26.00 * 1104.1991
-13.00 1104.2310
+28.00 1103.2091
+19.00 * 1104.1911
+26.00 1104.1991
+15.00 * 1104.2310
 26.00 1104.2921
-22.00 * 1104.2991
+22.00 1104.2991
 74.10 1104.3021
 22.00 1104.3091
 18.00 1106.1010
@@ -3382,7 +3361,7 @@ Tarif-Nr. Zollansatz
 6.35 1108.1912
 10.35 1108.2020
 24.70 1201.0024
-1.40 1202.1010
+1.70 * 1202.1010
 45.45 1202.1026
 1.20 1202.2023
 1.20 1203.0010
@@ -3395,9 +3374,9 @@ Tarif-Nr. Zollansatz
 46.35 1205.9026
 0.10 1205.9053
 0.10 1206.0010
-51.25 1206.0026
-1.20 1206.0053
-1.20 1207.1010
+50.25 * 1206.0026
+0.10 * 1206.0053
+0.10 * 1207.1010
 55.05 1207.1026
 0.10 1207.2023
 0.10 1207.3010
@@ -3405,9 +3384,9 @@ Tarif-Nr. Zollansatz
 0.10 1207.4023
 
 56.50
-11.95 *
+11.95
 48.00
-6.00
+8.00 *
 11.25
 0.95
 3.35
@@ -3452,8 +3431,8 @@ Tarif-Nr. Zollansatz
 0.10
 60.80
 0.00
-1.00
-67.45
+0.10 *
+66.45 *
 9.00
 1.15
 29.00
@@ -3465,243 +3444,195 @@ Tarif-Nr. Zollansatz
 
 916.01
 
+Tarif-Nr. Zollansatz
+[1]
+
 Landwirtschaft
 
 Tarif-Nr. Zollansatz
 [1]
 
+Tarif-Nr. Zollansatz
+[1]
+
+Tarif-Nr. Zollansatz
+[1]
+
 1207.4024
-1207.5021
-1207.5027
-1207.6024
-1207.9113
-1207.9117
-1207.9924
-1207.9993
-1207.9997
-1209.2911
-1209.9991
-1212.9911
-1214.1010
-1501.0012
-1502.0011
-1504.1091
-1505.0091
-1507.1010
-1508.9011
-1510.0010
-1512.1110
-1512.2910
-1513.2110
-1514.1910
-1515.1910
-1515.4010
-1515.9021
-1517.1010
-1518.0098
-1702.6022
-1905.9021
-2103.3011
-2302.1010
-2302.3022
-2303.1011
-2303.3010
-2306.2010
-2306.5010
-2308.0020
-2308.0060
-2309.9082
-3506.9910
-3823.1910
-
-Tarif-Nr. Zollansatz
-[1]
-
 65.15 1207.4026
-0.10 1207.5023
-0.10 1207.6010
-29.00 1207.6026
-0.10 1207.9114
-0.10 1207.9921
-43.45 1207.9925
-0.10 1207.9994
-0.10 1208.1010
-19.00 1209.2912
-24.00 1212.1091
-17.00 1212.9991
-11.00 1214.9011
-0.00 1501.0013
-0.00 1502.0012
-0.00 1504.2010
-19.00 1506.0011
-0.00 1507.9011
-40.00 1508.9091
-0.00 1511.1010
-0.00 1512.1911
-16.00 1513.1110
-0.00 * 1513.2911
-16.00 1514.9110
-40.00 1515.2110
-0.00 1515.5011
-0.00 1515.9091
-9.00 1517.9010
-23.00 * 1702.3021
-0.00 1702.9011
-2.00 2102.1091
-18.00 2301.1011
-13.00 2302.2011
-13.00 2302.4021
-0.00 2303.1012
-26.00 2304.0010
-0.00 2306.3010
-11.00 2306.6010
-17.00 2308.0030
-10.00 2309.9011
-20.00 2309.9089
-25.00 3809.1010
-8.00 * 3824.1010
-
-0.10
-29.00
-6.00
-0.10
-57.90
-13.00
-0.10
-72.80
-14.00
-1.90
-0.00
-19.00
-11.00
-21.00
-0.00
-0.00
-0.00
-45.00
-16.00
-0.00
-26.00
-0.00
-28.00
-0.00
-0.00
-0.00
-40.00
-9.00
-0.00
-0.00
-0.00
-27.00
-17.00
-13.00
-21.00
-7.00
-11.00
-15.00
-0.00
-20.00
-20.00
-31.00
-28.00
-
-Tarif-Nr. Zollansatz
-[1]
-
-1207.4027
-1207.5024
-1207.6021
-1207.6027
-1207.9115
-1207.9922
-1207.9926
-1207.9995
-1208.9010
-1209.9911
-1212.2010
-1213.0091
-1214.9019
-1501.0022
-1502.0019
-1504.3010
-1506.0012
-1507.9091
-1509.1010
-1511.9011
-1512.1991
-1513.1911
-1513.2991
-1514.9910
-1515.2910
-1515.5020
-1516.1010
-1518.0011
-1702.3033
-1703.9091
-2102.2011
-2301.1019
-2302.2019
-2302.4022
-2303.1018
-2305.0010
-2306.4110
-2306.7010
-2308.0040
-2309.9041
-3505.1010
-3823.1110
-3824.9091
-
+0.10 1207.4027
 0.10 1207.5010
+1207.5021
+0.10 1207.5023
+29.00 1207.5024
 21.80 1207.5026
+1207.5027
+0.10 1207.6010
+6.00 1207.6021
 0.10 1207.6023
+1207.6024
+29.00 1207.6026
+0.10 1207.6027
 0.10 1207.9111
 50.70 1207.9116
+1207.9113
+0.10 1207.9114
+57.90 1207.9115
+1207.9117
+0.10 1207.9921
+13.00 1207.9922
 0.10 1207.9923
+1207.9924
+43.45 1207.9925
+0.10 1207.9926
 0.10 1207.9991
+1207.9993
+0.10 1207.9994
+72.80 1207.9995
 65.55 1207.9996
-16.00 1209.1010
+1207.9997
+0.10 1208.1010
+17.00 * 1208.9010
+19.00 * 1209.1010
 22.00 1209.9912
+1209.2911
+19.00 1209.2912
+1.90 1209.9911
+1209.9991
+24.00 1212.1091
+0.00 1212.2010
 8.00 1212.9110
+1212.9911
+17.00 1212.9991
+19.00 1213.0091
 0.00 1213.0099
+1214.1010
+11.00 1214.9011
+11.00 1214.9019
 9.00 1404.9010
+1501.0012
+0.00 1501.0013
+21.00 1501.0022
 0.00 1501.0023
 21.00 1503.0010
+1502.0011
+0.00 1502.0012
+0.00 1502.0019
+1504.1091
+0.00 1504.2010
+0.00 1504.3010
 0.00 1505.0011
 13.00 1506.0019
+1505.0091
+19.00 1506.0011
+0.00 1506.0012
+1507.1010
+0.00 1507.9011
+45.00 1507.9091
 21.00 1508.1010
+1508.9011
+40.00 1508.9091
+16.00 1509.1010
 0.00 1509.9010
-25.00 * 1511.9091
+25.00 1511.9091
+1510.0010
+0.00 1511.1010
+0.00 1511.9011
+1512.1110
+0.00 1512.1911
+26.00 1512.1991
 2.00 1512.2110
-28.50 * 1513.1991
+1512.2910
+16.00 1513.1110
+0.00 1513.1911
+28.50 1513.1991
+1513.2110
+0.00 1513.2911
+28.00 1513.2991
 16.00 1514.1110
 16.00 1515.1110
+1514.1910
+16.00 1514.9110
+0.00 1514.9910
+1515.1910
+40.00 1515.2110
+0.00 1515.2910
 40.00 1515.3010
+1515.4010
+0.00 1515.5011
+0.00 1515.5020
 40.00 1515.9011
-21.00 * 1516.2010
-26.00 1518.0081
+1515.9021
+0.00 1515.9091
+40.00 1516.1010
+21.00 1516.2010
+1517.1010
+9.00 1517.9010
+9.00 1518.0011
+30.00 * 1518.0081
+1518.0098
+31.00 * 1702.3021
+0.00 1702.3033
 0.00 1702.4011
+1702.6022
+0.00 1702.9011
+0.00 1703.9091
 0.00 1802.0010
+1905.9021
+2.00 2102.1091
+0.00 2102.2011
 0.00 2102.2021
+2103.3011
+18.00 2301.1011
+27.00 2301.1019
 27.00 2301.2010
+2302.1010
+13.00 2302.2011
+17.00 2302.2019
 17.00 2302.3021
+2302.3022
+13.00 2302.4021
+13.00 2302.4022
 13.00 2302.5010
+2303.1011
+0.00 2303.1012
+23.00 * 2303.1018
 0.00 2303.2010
+2303.3010
+26.00 2304.0010
+11.00 * 2305.0010
 10.00 2306.1010
-6.00 2306.4910
+2306.2010
+3.00 * 2306.3010
+13.00 * 2306.4110
+8.00 * 2306.4910
+2306.5010
+11.00 2306.6010
+15.00 2306.7010
 16.00 2306.9010
+2308.0020
+17.00 2308.0030
+0.00 2308.0040
 14.00 2308.0050
+2308.0060
+10.00 2309.9011
+20.00 2309.9041
 0.00 2309.9081
+2309.9082
+20.00 2309.9089
+20.00 3505.1010
 1.00 3505.2010
+3506.9910
+25.00 3809.1010
+31.00 3823.1110
 17.00 3823.1210
+3823.1910
+13.00 * 3824.1010
+28.00 3824.9091
 28.00 3825.9010
-
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
 
 22
-
-Tarif-Nr. Zollansatz
-[1]
 
 4.00
 0.10
@@ -3724,12 +3655,12 @@ Tarif-Nr. Zollansatz
 16.00
 5.00
 0.00
-16.50 *
+16.50
 0.00
 0.00
 0.00
 0.00
-23.00 *
+23.00
 16.00
 0.00
 0.00
@@ -3739,7 +3670,7 @@ Tarif-Nr. Zollansatz
 13.00
 10.00
 1.00
-6.00
+8.00 *
 2.00
 12.00
 162.00
@@ -7954,9 +7885,7 @@ Kontingentszollansatz
 (KZA)
 Maximalmenge
 
-Fleisch und geniessbare Schlachtnebenprodukte von Tieren der
-Rindvieh-, Schweine-, Schaf- oder Ziegengattung, von Pferden, Eseln,
-Maultieren oder Mauleseln, frisch, gekühlt oder gefroren
+Fleisch und geniessbare Schlachtnebenprodukte von Tieren der Rindvieh-, Schweine-, Schaf- oder Ziegengattung, von Pferden, Eseln, Maultieren oder Mauleseln, frisch, gekühlt oder gefroren
 Fleisch von Tieren der Rindvieh-, Schweine-, Schaf- oder Ziegengattung,
 von Pferden, Eseln, Maultieren oder Mauleseln, gesalzen, getrocknet oder
 geräuchert;
@@ -7964,8 +7893,7 @@ Fleisch und geniessbare Schlachtnebenprodukte von Hausgeflügel aller
 Art;
 Fleischwaren und Fleischzubereitungen aus Fleisch, geniessbaren
 Schlachtnebenprodukten oder Blut von Tieren der Rindvieh-, Schweine-,
-Schaf- oder Ziegengattung, von Pferden, Eseln, Maultieren oder
-Mauleseln sowie von Hausgeflügel aller Art
+Schaf- oder Ziegengattung, von Pferden, Eseln, Maultieren oder Mauleseln sowie von Hausgeflügel aller Art
 Butter und Rahm
 Milch und andere Milchprodukte
 Vogeleier in der Schale
