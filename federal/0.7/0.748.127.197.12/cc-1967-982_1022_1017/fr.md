@@ -4,8 +4,8 @@ sr: "0.748.127.197.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/982_1022_1017"
 title: "Accord du 19 mai 1966 entre la Suisse et Sri Lanka relatif aux transports aériens (avec annexe)"
 lang: "fr"
-version: "1997-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/982_1022_1017/19970721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-982_1022_1017-19970721-fr-pdf-a.pdf"
+version: "2001-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/982_1022_1017/20010727/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-982_1022_1017-20010727-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 19 mai 1966
 Approuvé par l’Assemblée fédérale le 9 mars 19671
 Entré en vigueur le 1er juin 1967
 
-(Etat le 13 août 2002)
+(Etat le 3 décembre 2002)
 
 La Suisse
 et
@@ -424,115 +424,112 @@ Hurulle
 Aviation
 
 Annexe9
+Traduction10
 
 Tableau de routes
-I
-Routes sur lesquelles l’entreprise désignée par la Suisse peut exploiter des services
-aériens:
-Points de départ:
+Tableau I
+Routes sur lesquelles les entreprises désignées par la Suisse peuvent exploiter des
+services aériens:
+Points de départ
 
-Points intermédiaires:
+Points intermédiaires
 
-Points à Sri Lanka:
+Points au Sri Lanka
 
-Points au-delà de
-Sri Lanka:
-
-Points en
-Suisse
+Points en Suisse
 
 Athènes
 Istanbul
 Beyrouth
 Le Caire
+
+Point au Sri Lanka Kuala Lumpur
+Singapour
+Djakarta
+Malé
+
+un point au
+Moyen-Orient
 Téhéran
 Karachi
 Bombay
-Malé *
+Malé
 
-Colombo
+Points au-delà du Sri Lanka
 
-Kuala Lumpur
-Singapour
-Jakarta
-Deux points en
+deux points en
 Australie
-Malé **
 
-*
-
-Les droits de trafic entre Malé et Colombo sont limités au transport du propre trafic
-d’escale (stopover traffic) de l’entreprise désignée par la Suisse.
-** Malé peut être desservi par l’entreprise désignée par la Suisse sur toutes les routes, soit
-uniquement comme point intermédiaire, soit comme point au-delà.
-
-II
-Routes sur lesquelles l’entreprise désignée par Sri Lanka peut exploiter des services
-aériens:
+Tableau II
+Routes sur lesquelles les entreprises désignées par le Sri Lanka peuvent exploiter des
+services aériens:
 Points de départ
 
 Points intermédiaires
 
 Points en Suisse
 
+Points au Sri Lanka Bombay
+Points en Suisse
+Karachi
+Dubai
+Bahreïn
+Koweït
+Le Caire
+un point en Europe
+
 Points au-delà de la Suisse
 
-– Colombo
-
-– Bombay
-– Karachi
-– Dubai
-– Bahreïn
-– Koweït
-– Le Caire
-– un point en
-Europe
-
-– Bâle
-ou
-– Genève
-ou
-Zurich
-
-– Paris
-– Francfort
-– Amsterdam
-– Londres
-– un point aux
+Paris
+Amsterdam
+Londres
+Un point aux
 Etats-Unis
+un point au Canada*
 
-Le terme «Bâle ou Genève ou Zurich» autorise l’entreprise désignée de Sri Lanka à
-desservir l’un seulement parmi ces points lors de tous ses vols durant la même période d’horaire.
+*
+
+Les vols vers le Canada par Zurich sont sujets à un arrangement de partage de code avec
+une entreprise de transports aériens suisse.
 
 9
-
 10
 
-Nouvelle teneur, selon l'échange de notes du 29 août 1980 (RO 1981 19). Mise à jour
-selon l'échange de notes des 8/21 juillet 1997 (RO 2002 2588).
+Nouvelle teneur selon l'échange de notes du 27 juillet 2001 (RO 2002 3843).
+Traduction de texte original anglais.
+
+10
 
 Transports aériens – Ac. avec Sri Lanka
 
 0.748.127.197.12
 
+Notes
 1.
 
-Un ou plusieurs points des routes spécifiées dans les tableaux de routes I et
-II de l’annexe peuvent, à la convenance de l’entreprise désignée, ne pas être
-desservis lors de certains vols ou de tous les vols.
+Des points intermédiaires et des points au-delà sur les routes spécifiées peuvent, à la convenance des entreprises désignées, ne pas être desservis lors de
+tous les vols ou de certains d’entre eux.
 
 2.
 
-L’entreprise désignée de l’une ou l’autre Partie contractante a le droit
-d’arrêter ses services sur le territoire de l’autre Partie contractante.
+Chaque entreprise désignée peut terminer n’importe lequel des services convenus sur le territoire de l’autre Partie contractante.
 
 3.
 
-L’entreprise désignée de chaque Partie contractante a le droit de desservir
-des points non mentionnés dans le tableau de routes, à la condition qu’il ne
-soit pas exercé de droits de trafic entre ces points et le territoire de l’autre
-Partie contractante, à moins que de tels droits de trafic soient expressément
-accordés par cette Partie.
+Chaque entreprise désignée peut desservir des points intermédiaires et des
+points au-delà non spécifiés dans l’Annexe du présent Accord, à condition
+qu’il ne soit pas exercé de droits de trafic entre ces points et le territoire de
+l’autre Partie contractante.
+
+4.
+
+Chaque point agréé mais pas spécifié, sur la route respective attribuée aux
+entreprises désignées, peut être spécifié unilatéralement par l’autorité aéronautique respective.
+
+5.
+
+Chaque entreprise désignée peut desservir des points co-terminaux dans le
+territoire de l’autre Partie contractante.
 
 11
 
