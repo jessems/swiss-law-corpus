@@ -5,23 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordinanza dell'11 dicembre 1978 sull'indicazione dei prezzi (OIP)"
 short: "OIP"
 lang: "it"
-version: "1999-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/19991101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-19991101-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-942.211
-
-¶
-
 Ordinanza
 sull’indicazione dei prezzi
+
+942.211
+
 (OIP)1
-dell’11 dicembre 1978 (Stato 15 giugno 1999)
+dell’11 dicembre 1978 (Stato 17 febbraio 2004)
 
 Il Consiglio federale svizzero,
-visti gli articoli 16, 17 e 20 della legge federale del 19 dicembre 19862 contro la
-concorrenza sleale;
+visti gli articoli 16, 17 e 20 della legge federale del 19 dicembre 19862
+contro la concorrenza sleale,
 visto l’articolo 11 della legge federale del 9 giugno 19773 sulla metrologia,4
 ordina:
 
@@ -44,8 +43,9 @@ alle merci offerte al consumatore;
 
 b.
 
-ai negozi giuridici, conclusi con consumatori, aventi effetti identici o analoghi
-a quelli della compera, come le vendite a pagamento rateale, i contratti di nolovendita e di leasing e le offerte di ritiro vincolate ad un acquisto (negozi giuridici analoghi alla compera);
+ai negozi giuridici, conclusi con consumatori, aventi effetti identici o analoghi a quelli della compera, come le vendite a pagamento rateale, i contratti
+di nolo-vendita e di leasing e le offerte di ritiro vincolate ad un acquisto
+(negozi giuridici analoghi alla compera);
 
 c.
 
@@ -56,24 +56,24 @@ d.
 alla pubblicità rivolta ai consumatori per l’insieme di merci e prestazioni di
 servizi.
 
-2 Sono considerati consumatori le persone che acquistano merci o prestazioni di servizi
+2 Sono considerati consumatori le persone che acquistano merci o prestazioni di ser-
 
-per scopi che non sono in relazione con la loro attività commerciale o professionale.5
+vizi per scopi che non sono in relazione con la loro attività commerciale o professionale.5
 
 RU 1978 2081
 1
-Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988
-241).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
+(RU 1988 241).
 2
 RS 241
 3
 RS 941.20
 4
-Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988
-241).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
+(RU 1988 241).
 5
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999
-1637).
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
 
 1
 
@@ -103,9 +103,9 @@ Tasse pubbliche, vantaggi
 1 Le tasse pubbliche inglobabili nei prezzi al minuto devono essere già incluse in
 
 quello indicato.
-1bis In caso di modifica dell’aliquota dell’imposta sul valore aggiunto, l’indicazione del
+1bis In caso di modifica dell’aliquota dell’imposta sul valore aggiunto, l’indicazione
 
-prezzo deve essere adattata entro i tre mesi successivi all’entrata in vigore di tale
+del prezzo deve essere adattata entro i tre mesi successivi all’entrata in vigore di tale
 modifica. Durante questo periodo, i consumatori devono essere informati con una
 menzione ben visibile che la modifica dell’aliquota d’imposta non è ancora considerata nel prezzo indicato.6
 2 Vantaggi come ribassi, tagliandi di ribasso o ristorno, realizzabili soltanto dopo la
@@ -147,21 +147,23 @@ d.
 per gli imballaggi di condizionamento del peso netto o del peso stillato di 25,
 125, 250, 2500 grammi;
 
-e.
-
-per gli imballaggi combinati, gli imballaggi composti e le confezioni regalo;
 Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 
 Indicazione dei prezzi
 
-f.
-
 942.211
+
+e.
+
+per gli imballaggi combinati, gli imballaggi composti e le confezioni regalo;
+
+f.
 
 per le conserve alimentari composte di una miscela di prodotti solidi sempre
 che sia dichiarato il peso dei componenti;
 
-g.7 per le merci in imballaggi di condizionamento il cui prezzo al minuto non supera i 2 franchi;
+g.7 per le merci in imballaggi di condizionamento il cui prezzo al minuto non
+supera i 2 franchi;
 h.
 
 per le merci in imballaggio di condizionamento il cui prezzo unitario per chilogrammo o litro supera i 150 franchi trattandosi di derrate alimentari e i 750
@@ -180,54 +182,52 @@ Merci misurabili e prezzo unitario
 stabilito secondo il volume, il peso, la massa, la lunghezza o la superficie.
 2 È considerato prezzo unitario quello determinante il prezzo al minuto per litro,
 
-chilogrammo, metro, metro quadrato, metro cubo o per multiplo o sottomultiplo di tali
-unità.
+chilogrammo, metro, metro quadrato, metro cubo o per multiplo o sottomultiplo di
+tali unità.
 3 Per le conserve alimentari il cui peso stillato è indicato giusta l’articolo 18 dell’or-
 
-dinanza del 15 luglio 19708 sulle dichiarazioni, il prezzo unitario deve riferirsi al peso
-stillato.
+dinanza del 15 luglio 19708 sulle dichiarazioni, il prezzo unitario deve riferirsi al
+peso stillato.
 
 Sezione 3: Modo d’indicazione
 Art. 7
 
 Indicazione
 
-1 Il prezzo al minuto e il prezzo unitario devono essere indicati sulla merce stessa o in
+1 Il prezzo al minuto e il prezzo unitario devono essere indicati sulla merce stessa o
 
-prossimità di quest’ultima (iscrizione, stampa, etichetta, cartellino, ecc.).
+in prossimità di quest’ultima (iscrizione, stampa, etichetta, cartellino, ecc.).
 2 Se l’indicazione sulla merce stessa non è conveniente a causa degli innumerevoli
 
 prodotti a prezzi identici oppure per ragioni d’ordine tecnico, i prezzi possono essere
-indicati sotto altra forma a condizione che le indicazioni siano facilmente consultabili
-e agevolmente leggibili (indicazione sullo scaffale, indicazione dei prezzi correnti,
-presentazione di cataloghi, ecc.).
+indicati sotto altra forma a condizione che le indicazioni siano facilmente consultabili e agevolmente leggibili (indicazione sullo scaffale, indicazione dei prezzi correnti, presentazione di cataloghi, ecc.).
 3 Si può parimenti far ricorso alle modalità di cui al paragrafo 2 per oggetti d’anti-
 
 quariato, oggetti d’arte, tappeti orientali, pellicce, orologi, gioielli e altri oggetti di
 metalli preziosi se il loro prezzo non supera i 5000 franchi.9
-Art. 8
 
-Visibilità e leggibilità
-
-1 I prezzi al minuto e i prezzi unitari devono essere ben visibili e agevolmente leggibili.
-
-Essi sono indicati in cifre.
 7
 8
 9
 
-Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988
-241).
-[RU 1970 936, 1972 1750 2792 2794, 1978 2074, 1986 1924; RS 817.02 art. 440 n. 3].
-Vedi ora l'O del 8 giu. 1998 (RS 941.281).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
+(RU 1988 241).
+[RU 1970 936, 1972 1750 2792 2794, 1978 2074, 1986 1924, 1995 1491. RU 1998 1614
+art. 32]. Vedi ora l’O del 8 giu. 1998 (RS 941.281).
 Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
 
 3
 
 942.211
+Art. 8
 
 Commercio
 
+Visibilità e leggibilità
+
+1 I prezzi al minuto e i prezzi unitari devono essere ben visibili e agevolmente leggi-
+
+bili. Essi sono indicati in cifre.
 2 Nelle vetrine, segnatamente, i prezzi al minuto e, per le merci vendute alla rinfusa, i
 
 prezzi unitari devono essere agevolmente leggibili dall’esterno.
@@ -235,12 +235,12 @@ Art. 9
 
 Specificazione
 
-1 L’indicazione deve evidenziare il prodotto e l’unità di vendita cui si riferisce il prezzo
+1 L’indicazione deve evidenziare il prodotto e l’unità di vendita cui si riferisce il
 
-al minuto.
+prezzo al minuto.
 2 Le quantità sono indicate secondo le prescrizioni della legge federale del 9 giugno
 
-197710 sulla metrologia.
+1977 sulla metrologia.
 3 Sono riservate prescrizioni più severe applicantisi alla specificazione recata in altri
 
 atti legislativi.
@@ -250,9 +250,9 @@ Art. 10
 
 Obbligo di indicare il prezzo
 
-1 Il prezzo effettivamente pagabile per le prestazioni di servizi offerte nei campi elen-
+1 Il prezzo effettivamente pagabile per le prestazioni di servizi offerte nei campi
 
-cati qui di seguito è indicato in franchi svizzeri:11
+elencati qui di seguito è indicato in franchi svizzeri:10
 a.
 
 saloni da parrucchiere;
@@ -269,10 +269,7 @@ d.
 
 istituti di bellezza e pedicure;
 
-e.12
-
-centri di cultura fisica, piscine, piste di ghiaccio e altri impianti sportivi;
-
+e.11 centri di cultura fisica, piscine, piste di ghiaccio e altri impianti sportivi;
 f.
 
 taxi;
@@ -298,47 +295,42 @@ l.
 
 ramo fotografico (servizi standardizzati come sviluppo, copia, ingrandimento);
 
-m.13 offerta di corsi;
-n.14 viaggi «tutto compreso»;
-
+m.12 offerta di corsi;
 10
 11
 12
-13
-14
 
 4
 
-RS 941.20
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999
-1637).
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999
-1637).
-Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 
 Indicazione dei prezzi
 
 942.211
 
-o.15 servizi inerenti alla prenotazione di un viaggio e fatturati separatamente (prenotazione, intermediazione);
-p.16 servizi di telecomunicazione secondo la legge del 30 aprile 199717 sulle telecomunicazioni, nella misura in cui, nel settore delle telecomunicazioni mobili,
-non si fa ricorso ai servizi di altri fornitori di servizi di telecomunicazione
+n.13 viaggi «tutto compreso»;
+o.14 servizi inerenti alla prenotazione di un viaggio e fatturati separatamente (prenotazione, intermediazione);
+p.15 servizi di telecomunicazione secondo la legge del 30 aprile 199716 sulle telecomunicazioni, nella misura in cui, nel settore delle telecomunicazioni mobili, non si fa ricorso ai servizi di altri fornitori di servizi di telecomunicazione
 all’estero (roaming);
-q.18 servizi a valore aggiunto connessi ai servizi di telecomunicazione, come i
-servizi d’informazione, di consulenza, di commercializzazione, di ripartizione
-delle spese di comunicazione, nella misura in cui, nel settore delle telecomunicazioni mobili, non si fa ricorso ai servizi di altri fornitori di servizi di
-telecomunicazione all’estero (roaming);
-r.19 apertura, tenuta e chiusura di conti, traffico dei pagamenti nazionale e internazionale, mezzi di pagamento (carte di credito) nonché acquisto e vendita di
+q.17 servizi a valore aggiunto connessi ai servizi di telecomunicazione, come i
+servizi d’informazione, di consulenza, di commercializzazione, di ripartizione delle spese di comunicazione, nella misura in cui, nel settore delle telecomunicazioni mobili, non si fa ricorso ai servizi di altri fornitori di servizi
+di telecomunicazione all’estero (roaming);
+r.18 apertura, tenuta e chiusura di conti, traffico dei pagamenti nazionale e internazionale, mezzi di pagamento (carte di credito) nonché acquisto e vendita di
 valuta estera (cambio);
-s.20 diritti di godimento a tempo parziale di beni immobili.
+s.19 diritti di godimento a tempo parziale di beni immobili;
+t.20 prestazioni di servizi odontoiatrici.
 2 Le tasse pubbliche inglobabili nel prezzo devono già essere incluse nei prezzi indi-
 
 cati.
 3 In caso di modifica dell’aliquota dell’imposta sul valore aggiunto, l’indicazione del
 
-prezzo deve essere adattata entro i tre mesi successivi all’entrata in vigore di tale modifica. Durante questo periodo, i consumatori devono essere informati con una menzione ben visibile che la modifica dell’aliquota d’imposta non è ancora considerata nel
-prezzo indicato.21
+prezzo deve essere adattata entro i tre mesi successivi all’entrata in vigore di tale
+modifica. Durante questo periodo, i consumatori devono essere informati con una
+menzione ben visibile che la modifica dell’aliquota d’imposta non è ancora considerata nel prezzo indicato.21
 Art. 11
 
 Modo d’indicazione
@@ -346,16 +338,13 @@ Modo d’indicazione
 1 I prezzi esposti, le liste dei prezzi, i cataloghi, ecc. devono essere di facile consul-
 
 tazione e agevolmente leggibili.
-1bis Per i servizi a valore aggiunto (art. 10 cpv. 1 lett. q) delle categorie di numeri 156...
+1bis ...22
+2 L’indicazione deve evidenziare il genere e l’unità delle prestazioni di servizi oppu-
 
-e 0906... il prezzo dei primi dieci minuti deve essere indicato nella lingua corrispondente sia mediante un annuncio verbale sia tramite un messaggio comunicato
-automaticamente durante i primi 20 secondi successivi allo stabilimento della comunicazione.22
-2 L’indicazione deve evidenziare il genere e l’unità delle prestazioni di servizi oppure
+re le tariffe cui i prezzi si riferiscono.
 
-le tariffe cui i prezzi si riferiscono.
-3 Nel ramo alberghiero, l’indicazione del prezzo degli spiritosi, liquori, aperitivi, vini,
-
-birre, acque minerali, bevande dolci, sidri, succhi di frutta e di legumi, come anche del
+13
+14
 15
 16
 17
@@ -367,12 +356,15 @@ birre, acque minerali, bevande dolci, sidri, succhi di frutta e di legumi, come 
 
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 RS 784.10
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+Introdotta dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
+Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637).
 Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+Abrogato dal n. I dell’O del 21 gen. 2004, con effetto dal 1° giu. 2004 (RU 2004 827).
 
 5
 
@@ -380,20 +372,87 @@ Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1
 
 Commercio
 
-latte freddo e delle bevande fredde a base di latte deve evidenziare la quantità cui il
-prezzo si riferisce.
+3 Nel ramo alberghiero, l’indicazione del prezzo degli spiritosi, liquori, aperitivi,
+
+vini, birre, acque minerali, bevande dolci, sidri, succhi di frutta e di legumi, come
+anche del latte freddo e delle bevande fredde a base di latte deve evidenziare la
+quantità cui il prezzo si riferisce.
 4 Negli stabilimenti ospitanti persone. il prezzo del pernottamento con o senza prima
 
-colazione, della mezza pensione o della pensione completa deve essere comunicato al
-cliente al momento dell’arrivo, oralmente o per scritto, e deve essere esposto nelle
+colazione, della mezza pensione o della pensione completa deve essere comunicato
+al cliente al momento dell’arrivo, oralmente o per scritto, e deve essere esposto nelle
 camere.
+Art. 11a23
+
+Modalità d’indicazione dei prezzi per servizi a valore aggiunto
+a pagamento
+
+1 Per un servizio a valore aggiunto (art. 10 cpv. 1 lett. q) la cui tassa di base o il cui
+
+prezzo al minuto supera i due franchi, al cliente non può essere fatturato alcun costo
+senza che ne sia stato preventivamente informato in modo chiaro e gratuito almeno
+nella lingua dell’offerta. Le tasse fisse che diventano effettive nel corso della chiamata nonché i costi d’attesa per i numeri 090x o i numeri brevi devono essere indicati indipendentemente dal loro importo.
+2 Per la durata dell’annuncio tariffario al cliente possono tuttavia essere fatturati:
+
+a.
+
+le tasse di collegamento per la chiamata di un numero d’abbonato normale;
+
+b.
+
+eventuali tasse di telefonia mobile.
+
+3 La tassa di base, le tasse fisse che diventano effettive nel corso della chiamata e la
+tariffa al minuto possono diventare effettive soltanto cinque secondi dopo la conclusione dell’annuncio tariffario.
+4 Se le tasse fisse superano i dieci franchi o se il prezzo al minuto supera cinque
+
+franchi, il servizio a valore aggiunto può essere fatturato al cliente soltanto se
+quest’ultimo ha confermato l’accettazione dell’offerta mediante un segnale speciale.
+5 Per i servizi a valore aggiunto proposti per Internet o mediante comunicazione di
+
+dati, al cliente non possono essere fatturati costi di cui non sia stato preventivamente
+informato con caratteri ben visibili e chiaramente leggibili. Inoltre, l’accumularsi
+delle tasse deve essere sempre indicato in caratteri ben visibili e chiaramente leggibili. Il capoverso 4 si applica per analogia.
+Art. 11b24
+
+Modalità d’indicazione dei prezzi per servizi a valore aggiunto
+conteggiati per singola informazione
+
+Il consumatore che utilizza un servizio a valore aggiunto che richiede la sua preventiva accettazione e può implicare la trasmissione di diverse singole informazioni
+(push service), come testi, immagini, sequenze audio o video, deve essere informato
+gratuitamente e chiaramente prima di attivare il servizio:
+
+23
+24
+
+6
+
+Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
+Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
+
+Indicazione dei prezzi
+
+a.
+
+sulla tassa di base che sarà eventualmente riscossa;
+
+b.
+
+sul prezzo da pagare per unità d’informazione;
+
+c.
+
+sulla procedura per disattivare il servizio.
+
 Art. 12
+
+942.211
 
 Mance
 
-1 La mancia deve essere inclusa nel prezzo oppure designata chiaramente e indicata in
+1 La mancia deve essere inclusa nel prezzo oppure designata chiaramente e indicata
 
-cifre.
+in cifre.
 2 Sono autorizzate le menzioni «mancia compresa» o formulazioni analoghe. Per
 
 contro, le menzioni «mancia non compresa» o formulazioni analoghe senza indicazione di cifre sono vietate.
@@ -407,50 +466,56 @@ Indicazione dei prezzi nella pubblicità
 1 Se, nella pubblicità, sono menzionati prezzi, categorie o limiti di prezzi in cifre,
 
 devono essere indicati i prezzi pagabili effettivamente.
-1bis Se il numero di telefono di un servizio a valore aggiunto a pagamento (art. 10 cpv.
+1bis Se in una pubblicità sono menzionati i numeri telefonici o altre serie di segni o
 
-1 lett. q) è menzionato nella pubblicità, il prezzo totale al minuto deve essere
-comunicato al consumatore. Se non è possibile menzionarlo, occorre indicare chiaramente il modello di tassazione applicato.23
-2 I produttori, gli importatori e i grossisti possono comunicare prezzi indicativi.24
+lettere di un servizio a valore aggiunto a pagamento (art. 10 cpv. 1 lett. q), al consumatore devono essere comunicati la tassa di base e il prezzo al minuto. Se è applicato
+un altro modello tariffario, quest’ultimo deve essere chiaramente indicato. L’indicazione del prezzo è pubblicata utilizzando caratteri di grandezza almeno equivalente a
+quella dei caratteri usati nella pubblicità per indicare il numero del servizio a valore
+aggiunto.25
+2 I produttori, gli importatori e i grossisti possono comunicare prezzi indicativi.26
 
 Art. 14
 
 Specificazioni
 
-1 Le indicazioni di prezzi devono evidenziare chiaramente la merce e l’unità di vendita
+1 Le indicazioni di prezzi devono evidenziare chiaramente la merce e l’unità di ven-
 
-o il genere e l’unità delle prestazioni di servizi e le tariffe cui il prezzo si riferisce.
+dita o il genere e l’unità delle prestazioni di servizi e le tariffe cui il prezzo si riferisce.
 2 Le merci devono essere designate secondo la marca, il tipo, le qualità e le caratteri-
 
-stiche.25
-3 L’indicazione dei prezzi deve corrispondere all’illustrazione o al testo cui si riferisce
+stiche.27
+3 L’indicazione dei prezzi deve corrispondere all’illustrazione o al testo cui si rife-
 
-la merce designata.
-4 Sono riservate prescrizioni più severe applicantisi alla specificazione recata in altri
-
-atti legislativi.
-23
-24
+risce la merce designata.
 25
+26
+27
 
-6
+Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta il n. I
+dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
 
-Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999
-1637).
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999
-1637).
-
-Indicazione dei prezzi
+7
 
 942.211
 
-Art. 1526 Indicazione fallace dei prezzi
+Commercio
+
+4 Sono riservate prescrizioni più severe applicantisi alla specificazione recata in altri
+
+atti legislativi.
+Art. 1528
+
+Indicazione fallace dei prezzi
+
 Le disposizioni concernenti l’indicazione fallace dei prezzi (art. 16 a 18) s’applicano
 parimente alla pubblicità.
 
 Capitolo 5: Indicazione fallace di prezzi
-Art. 1627
+Art. 1629
 
 Indicazione di altri prezzi
 
@@ -459,13 +524,13 @@ Indicazione di altri prezzi
 rativo se:
 a.
 
-in precedenza ha effettivamente offerto la merce o la prestazione di servizio a
-questo prezzo (autocomparazione);
+in precedenza ha effettivamente offerto la merce o la prestazione di servizio
+a questo prezzo (autocomparazione);
 
 b.
 
-effettivamente offrirà la merce o la prestazione di servizio a questo prezzo con
-effetto immediato (prezzo di lancio); o
+effettivamente offrirà la merce o la prestazione di servizio a questo prezzo
+con effetto immediato (prezzo di lancio); o
 
 c.
 
@@ -473,15 +538,15 @@ altri fornitori offrono effettivamente a questo prezzo una parte preponderante
 delle merci o delle prestazioni di servizi identiche nel settore del mercato che
 entra in considerazione (confronto con la concorrenza).
 
-2 Dall’annuncio deve risultare di quale
+2 Dall’annuncio deve risultare di quale tipo di comparazione dei prezzi si tratta
 
-tipo di comparazione dei prezzi si tratta
 (autocomparazione, prezzo di lancio o confronto con la concorrenza). Su domanda, il
 fornitore deve poter comprovare l’adempimento delle condizioni giustificanti
 l’indicazione di prezzi comparativi.
-3 Il prezzo comparativo secondo il capoverso 1 lettere a e b può essere indicato durante
+3 Il prezzo comparativo secondo il capoverso 1 lettere a e b può essere indicato
 
-la metà del periodo in cui è stato o sarà praticato, ma al massimo durante due mesi.
+durante la metà del periodo in cui è stato o sarà praticato, ma al massimo durante due
+mesi.
 4 I prezzi di merci rapidamente deperibili, se sono stati praticati durante mezza gior-
 
 nata, possono essere dati come prezzi comparativi durante il giorno seguente.
@@ -496,29 +561,30 @@ Menzione della riduzione di prezzo
 
 pagne di ritiro o di scambio come anche di regali, ecc. è assimilata all’indicazione di
 altri prezzi all’infuori di quelli pagabili effettivamente.
-2 L’obbligo di indicare i prezzi e di specificare il prodotto e l’unità di vendita s’applica,
 
-giusta la presente ordinanza, a tali indicazioni. Sono eccettuate le indicazioni
+28
+29
 
-26
-27
+8
 
-Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988
-241).
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999
-1637).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
+(RU 1988 241).
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
 
-7
+Indicazione dei prezzi
 
 942.211
 
-Commercio
+2 L’obbligo
 
-concernenti parecchi prodotti di ugual natura, prodotti diversi, gruppi di prodotti o di
-assortimenti, sempre che l’aliquota di riduzione sia la medesima.
-3 Il capoverso 2 si applica per analogia alle prestazioni di servizio.28
+di indicare i prezzi e di specificare il prodotto e l’unità di vendita
+s’applica, giusta la presente ordinanza, a tali indicazioni. Sono eccettuate le indicazioni concernenti parecchi prodotti di ugual natura, prodotti diversi, gruppi di
+prodotti o di assortimenti, sempre che l’aliquota di riduzione sia la medesima.
 
-Art. 1829
+3 Il capoverso 2 si applica per analogia alle prestazioni di servizio.30
+
+Art. 1831
 
 Produttori, importatori e grossisti
 
@@ -529,9 +595,8 @@ agli importatori e ai grossisti.
 
 prezzi indicativi o mettere a disposizione liste di prezzi, cataloghi di prezzi o simili
 destinati al consumatore, a condizione che i prezzi in questione siano effettivamente
-praticati nel settore del mercato che entra in considerazione per la parte preponderante
-delle merci o prestazioni di servizi.
-Art. 1930
+praticati nel settore del mercato che entra in considerazione per la parte preponderante delle merci o prestazioni di servizi.
+Art. 1932
 
 Capitolo 6: Responsabilità
 Art. 20
@@ -539,32 +604,27 @@ L’esercente di fondi di commercio di qualsiasi genere è responsabile dell’i
 corretta dei prezzi e di una pubblicità conforme alle prescrizioni.
 
 Capitolo 7: Disposizioni penali
-Art. 2131
-Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposizioni
-della legge federale del 19 dicembre 198632 contro la concorrenza sleale e della legge
-federale del 9 giugno 197733 sulla metrologia.
+Art. 2133
+Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposizioni della legge federale del 19 dicembre 1986 contro la concorrenza sleale e della
+legge federale del 9 giugno 1977 sulla metrologia.
 
-28
-29
 30
 31
 32
 33
 
-8
-
 Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
-Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999
-1637).
-Abrogato dal n. I dell'O del 23 ago. 1995 (RU 1995 4186).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988
-241).
-RS 241
-RS 941.20
+Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999
+(RU 1999 1637).
+Abrogato dal n. I dell’O del 23 ago. 1995 (RU 1995 4186).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
+(RU 1988 241).
 
-Indicazione dei prezzi
+9
 
 942.211
+
+Commercio
 
 Capitolo 8: Disposizioni finali
 Art. 22
@@ -586,7 +646,9 @@ dell’economia34.
 2 Il
 
 Dipartimento federale dell’economia può allestire all’intenzione dei Cantoni
-istruzioni, inviare loro circolari, chiedere informazioni e documenti e denunciare infrazioni alle autorità cantonali competenti.
+istruzioni, inviare loro circolari, chiedere informazioni e documenti e denunciare
+infrazioni alle autorità cantonali competenti.
+
 3 Il Dipartimento federale dell’economia può condurre con le branche e con le orga-
 
 nizzazioni interessate negoziati concernenti l’indicazione dei prezzi.
@@ -594,11 +656,12 @@ Art. 24
 
 Modificazione
 
-1. L’ordinanza generale dell’11 aprile 196135 sui prezzi delle merci protette è modificata come segue:
+1. L’ordinanza generale dell’11 aprile 196135 sui prezzi delle merci protette è
+modificata come segue:
 Art. 4
 ...
-2. Il decreto del Consiglio federale del 24 luglio 195136 concernente il trasferimento
-dell’imposta sulla cifra d’affari è modificato come segue:
+2. Il decreto del Consiglio federale del 24 luglio 195136 concernente il
+trasferimento dell’imposta sulla cifra d’affari è modificato come segue:
 Titolo
 ...
 Art. 1
@@ -608,19 +671,38 @@ Art. 25
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1979.
+
 34
 35
 36
 
+10
+
 Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta mod. è stato
 tenuto conto in tutto il presente testo.
-[RU 1961 279; RS 942.211 art. 24 n. 1]
-[RU 1951 728; RS 942.211 art. 24 n. 2]
+[RU 1961 279, 1999 295 art. 8 lett. a]
+[RU 1951 728]
 
-9
+Indicazione dei prezzi
 
 942.211
 
-10
+Disposizione transitoria concernente la modifica del 21 gennaio 200437
+Fino all’entrata in vigore dell’articolo 4 capoverso 138, i contributi anticipati per lo
+smaltimento che non sono compresi nel prezzo al minuto devono essere indicati
+separatamente e in modo facilmente leggibile sia in negozio e in vetrina sia nella
+pubblicità.
+
+37
+38
+
+RU 2004 827
+Il 1° giu. 2005.
+
+11
+
+942.211
+
+12
 
 Commercio
