@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20040601-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le traitement des données signalétiques
 
 361.3
 
-du 21 novembre 2001 (Etat le 25 mai 2004)
+du 21 novembre 2001 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 351septies, al. 3, du code pénal1,
@@ -119,15 +119,12 @@ a.
 les services de l’office compétents pour la Police judiciaire fédérale et la
 correspondance Interpol;
 
-b.
-
-le service de l’Office fédéral des réfugiés (ODR) compétent pour l’identification des requérants d’asile et des personnes à protéger;
-
+b.3 les services de l’Office fédéral des migrations (ODM) compétents pour
+l’identification des requérants d’asile et des personnes à protéger, et pour
+l’examen des conditions d’entrée et pour les procédures de police des étrangers;
 c.
 
-les services de l’Office fédéral de l’immigration, de l’intégration et de
-l’émigration (IMES)3 compétents pour l’examen des conditions d’entrée et
-pour les procédures de police des étrangers;
+...4
 
 d.
 
@@ -152,17 +149,18 @@ Art. 5
 Droit d’être renseigné
 
 Le droit d’être renseigné est régi par les art. 8 et 9 de la loi fédérale du 19 juin 1992
-sur la protection des données4. Les demandes de renseignements doivent être adressées par écrit à l’office; la personne requérante doit justifier de son identité.
+sur la protection des données5. Les demandes de renseignements doivent être adressées par écrit à l’office; la personne requérante doit justifier de son identité.
 
 3
-
 4
+5
 
 2
 
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+Nouvelle teneur selon le ch. 11 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
+Abrogée par le ch. 11 de l'annexe à l'O du 3 nov. 2004, avec effet au 1er janv. 2005
+(RO 2004 4813).
 RS 235.1
 
 Traitement des données signalétiques
@@ -211,7 +209,8 @@ traces relevées sur les lieux de délits.
 
 a.
 
-données planimétriques: informations sur les coordonnées et angles des minuties, transformées par processus électronique;
+données planimétriques: informations sur les coordonnées et angles des
+minuties, transformées par processus électronique;
 
 b.
 
@@ -271,13 +270,13 @@ voyage qu’elles présentent;
 3. refusent de justifier de leur identité lors du passage de la frontière ou ne
 sont pas en mesure de le faire;
 4. présentent des pièces justificatives fausses ou falsifiées;
-5.5 entrent en Suisse illégalement.
+5.6 entrent en Suisse illégalement.
 
 Art. 9
 
-Accès de l’ODR
+Accès de l’ODM7
 
-Les collaborateurs du service de l’ODR compétent en matière d’identification peuvent utiliser AFIS pour imprimer les fiches d’empreintes digitales de requérants
+Les collaborateurs du service de l’ODM compétent en matière d’identification peuvent utiliser AFIS pour imprimer les fiches d’empreintes digitales de requérants
 d’asile.
 Art. 10
 
@@ -288,32 +287,42 @@ Art. 11
 
 Sécurité des données
 
-La sécurité des données est régie par l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données6 et par les recommandations de
+La sécurité des données est régie par l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données8 et par les recommandations de
 l’Unité de stratégie informatique de la Confédération.
 
 Section 3
 Traitement des données dans d’autres systèmes d’information
 Art. 12
-1 Le numéro de contrôle du processus, ainsi que les données personnelles corres-
+1 Le numéro de contrôle du processus, ainsi que les données personnelles correspon-
 
-pondantes ou les informations sur les lieux de délits, sont traités dans le système
-informatisé de gestion et d’indexation de dossiers et de personnes (IPAS) de l’office,
-dans le système d’enregistrement automatisé des personnes (AUPER) de l’ODR ou
-dans le Registre central des étrangers (RCE) de l’IMES.
+dantes ou les informations sur le lieux de délits, sont traités dans le système informatisé de gestion et d’indexation de dossiers et de personnes (IPAS) de l’office, dans le
+système d’enregistrement automatisé des personnes (AUPER) ou dans le Registre
+central des étrangers (RCE) de l’ODM.9
+
+6
+7
+
+8
+9
+
+4
+
+Introduit par le ch. I de l’O du 12 mai 2004 (RO 2004 2577).
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
+RS 235.11
+Nouvelle teneur selon le ch. 11 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
+
+Traitement des données signalétiques
+
+361.3
+
 2 Le service chargé de la gestion d’AFIS relie le numéro de contrôle du processus
 
 aux autres données personnelles ou relatives à une trace contenues dans IPAS,
 AUPER ou RCE.
-
-5
-6
-
-4
-
-Introduit par le ch. I de l'O du 12 mai 2004 (RO 2004 2577).
-RS 235.11
-
-Traitement des données signalétiques
 
 Section 4
 
@@ -322,8 +331,6 @@ Communication et transmission des données
 Art. 13
 
 Communication des données
-
-361.3
 
 1 Lors de la communication du résultat de la comparaison au sens de l’art. 3, let. e,
 
@@ -366,26 +373,27 @@ issues du RCE:
 1. numéro personnel,
 2. noms,
 3. prénoms,
-4. date de naissance,
-5. sexe,
-
 5
 
 361.3
 
 Coordination et prestation de service de la police
 
+4.
+5.
 6.
 7.
 8.
 
+date de naissance,
+sexe,
 nationalité,
 numéro de contrôle du processus,
 autorité, lieu et date du relevé des empreintes digitales.
 
 2 Lorsque des empreintes digitales relevées par des services de police étrangers con-
 
-cordent avec celles enregistrées par l’ODR, ce dernier décide s’il est licite de transmettre les résultats aux autorités étrangères.
+cordent avec celles enregistrées par l’ODM, ce dernier décide s’il est licite de transmettre les résultats aux autorités étrangères.
 Art. 14
 
 Transmission des données
@@ -438,9 +446,9 @@ Art. 16
 
 Demande d’effacement des données dans le secteur policier
 
-1 L’office efface les empreintes des dix doigts et les empreintes palmaires à la de-
+1 L’office efface les empreintes des dix doigts et les empreintes palmaires à la
 
-mande de la personne concernée:
+demande de la personne concernée:
 
 6
 
@@ -453,14 +461,14 @@ b.
 
 un an après la suspension de la procédure;
 
+Traitement des données signalétiques
+
+361.3
+
 c.
 
 cinq ans après l’expiration du délai d’épreuve lorsqu’il s’agit d’une peine
 assortie du sursis;
-
-Traitement des données signalétiques
-
-361.3
 
 d.
 
@@ -489,7 +497,7 @@ Effacement des données dans le domaine de l’asile et des étrangers
 
 1 L’effacement de données de personnes du domaine de l’asile est régi par l’art. 99
 
-de la loi du 26 juin 1998 sur l’asile7.
+de la loi du 26 juin 1998 sur l’asile10.
 2 Les empreintes des deux doigts visées à l’art. 8, let. e, sont effacées après deux ans.
 
 Section 6
@@ -500,25 +508,20 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1986 concernant le Service d’identification8 est
+L’ordonnance du 1er décembre 1986 concernant le Service d’identification11 est
 abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
 L’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration d’arrivée des
-étrangers9 est modifiée comme suit:
+étrangers12 est modifiée comme suit:
 Art. 9a
 ...
-Art. 20
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2002.
-
-7
-8
-9
+10
+11
+12
 
 RS 142.31
 [RO 1986 2346, 1990 1591 ch. I 5 1879, 1992 1618 annexe ch. 6, 1993 1962 art. 36
@@ -528,7 +531,12 @@ RS 142.211. La modification mentionnée ci-dessous est insérée dans ladite ord
 7
 
 361.3
-
-8
+Art. 20
 
 Coordination et prestation de service de la police
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2002.
+
+8
