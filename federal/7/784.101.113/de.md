@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20010401-de-pdf-a.pdf"
+version: "2001-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20010901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20010901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,9 +19,9 @@ Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
 auf die Artikel 3b Absatz 4, 15 Absatz 3, 18 Absatz 3, 19 Absatz 4, 21 Absatz 2 und
 63 Absatz 1 der Verordnung vom 6. Oktober 19972 über Fernmeldedienste
-sowie auf die Artikel 2 Absatz 1, 18 Absatz 1, 24a Absatz 1, 24b, 32 und 52 Absatz
-1 der Verordnung vom 6. Oktober 19973 über die Adressierungselemente im
-Fernmeldebereich,4
+sowie auf die Artikel 2 Absatz 1, 18 Absatz 1, 24a Absatz 1, 24b, 32 und 52
+Absatz 1 der Verordnung vom 6. Oktober 19973 über die Adressierungselemente
+im Fernmeldebereich,4
 verordnet:
 
 Art. 1
@@ -77,13 +77,13 @@ Technische und administrative Vorschriften für den Gebührennachweis
 
 2
 
-Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600), vom
-17. April 2000 (AS 2000 1056), Ziff. II der V des BAKOM vom 22. Mai 2000 (AS 2000
-1486), vom 4. Sept. 2000 (AS 2000 2229) und I der V des BAKOM vom 27. Nov. 2000,
-in Kraft seit 1. Jan. 2001 (AS 2000 3009).
+Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600),
+vom 17. April 2000 (AS 2000 1056), Ziff. II der V des BAKOM vom 22. Mai 2000
+(AS 2000 1486), vom 4. Sept. 2000 (AS 2000 2229) und I der V des BAKOM
+vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3009).
 Der Text der technischen und administrativen Vorschriften wird in der AS und SR nicht
-publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse
-44, Postfach, 2501 Biel.
+publiziert. Er kann bezogen werden beim Bundesamt für Kommunikation,
+Zukunftstrasse 44, Postfach, 2501 Biel.
 
 Fernmeldedienste und Adressierungselemente
 
@@ -131,7 +131,8 @@ Technische und administrative Vorschriften für die Aufteilung der E.164
 Nummern (Ausgabe 5)
 9. Technische und administrative Vorschriften betreffend die Verwendung von
 Rufnummern ohne formelle Zuteilung
-10.13Technische und administrative Vorschriften für die Einzelnummerzuteilung
+10. Technische und administrative Vorschriften für die Einzelnummerzuteilung
+(Ausgabe 2)13
 11. Technische und administrative Vorschriften betreffend die Einführung des
 Nummerierungsplans E.164/2002
 
@@ -145,11 +146,12 @@ Nummerierungsplans E.164/2002
 12
 13
 
-Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600), vom 1.
-Sept. 1999 (AS 1999 2470), vom 5. Nov. 1999 (AS 1999 3589), vom 17. April 2000 (AS
-2000 1056), vom 4. Aug. 2000 (AS 2000 2066), Ziff. II der V des BAKOM vom 4. Sept.
-2000 (AS 2000 2229), Ziff. I der V des BAKOM vom 27. Nov. 2000 (AS 2000 3009)
-und vom 27. Februar 2001, in Kraft seit 1. April 2001(AS 2001 1024).
+Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Dez. 1998 (AS 1999 600),
+vom 1. Sept. 1999 (AS 1999 2470), vom 5. Nov. 1999 (AS 1999 3589),
+vom 17. April 2000 (AS 2000 1056), vom 4. Aug. 2000 (AS 2000 2066), Ziff. II der V
+des BAKOM vom 4. Sept. 2000 (AS 2000 2229), Ziff. I der V des BAKOM
+vom 27. Nov. 2000 (AS 2000 3009) und vom 27. Februar 2001, in Kraft seit
+1. April 2001(AS 2001 1024).
 Der Text der nationalen Nummerierungspläne und der technischen und administrativen
 Vorschriften wird in der AS und SR nicht publiziert. Er kann bezogen werden beim
 Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel.
@@ -157,7 +159,7 @@ Von der Eidgenössischen Kommunikationskommission genehmigt am 25. Oktober 1999
 Von der Eidgenössischen Kommunikationskommission genehmigt am 20. Juni 2000
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997
-In Kraft seit 1. Sept. 2001 (AS 2000 2229 Ziff. III Abs. 2).
+In Kraft seit 1. Sept. 2001 (AS 2001 1024 Ziff. II Abs. 2).
 
 3
 
