@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/441"
 title: "Verordnung vom 14. November 2001 über die Lärmsanierung der Eisenbahnen (VLE)"
 short: "VLE"
 lang: "de"
-version: "2001-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/441/20011215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-441-20011215-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/441/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-441-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 742.144.1
 
 (VLE)
-vom 14. November 2001 (Stand am 11. Dezember 2001)
+vom 14. November 2001 (Stand am 22. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 2, 6 Absatz 1, 7 Absatz 4 und 11
@@ -32,14 +32,11 @@ Art. 1
 
 Schienenfahrzeuge
 
-1 Diese
+1 Diese Verordnung gilt für bei Inkrafttreten des Gesetzes in Betrieb stehende Schie-
 
-Verordnung gilt für bei Inkrafttreten des Gesetzes in Betrieb stehende
-Schienenfahrzeuge, die:
-a.
-
-im Zeitpunkt ihrer Sanierung mit Grauguss-Bremssohlen ausgerüstet sind;
-
+nenfahrzeuge, die:
+a.3 im Zeitpunkt ihrer Sanierung mit Grauguss-Bremssohlen oder einem lärmarmen Bremssystem ausgerüstet sind, welches nicht dem Stand der Technik
+entspricht;
 b.
 
 im Eigentum von Schweizer Unternehmungen stehen;
@@ -48,11 +45,12 @@ c.
 
 bei Schweizer Bahnunternehmungen eingestellt sind; und
 
-d.
+d.4
 
 eine erhebliche jährliche Laufleistung auf Strecken bestehender ortsfester
 Eisenbahnanlagen aufweisen, deren Lärmemissionen bei Inkrafttreten des
-Gesetzes höher als 65 dB(A) tags respektive 55 dB(A) nachts liegen.
+Gesetzes an mehreren Stellen höher als 65 dB(A) tags respektive 55 dB(A)
+nachts liegen.
 
 2 Als in Betrieb stehende Schienenfahrzeuge gelten auch Fahrzeuge, die beim In-
 
@@ -64,24 +62,27 @@ a.
 mit einer geringen jährlichen Laufleistung, insbesondere Nostalgie- und
 Rangierfahrzeuge sowie Fahrzeuge für den Bau und Unterhalt der Infrastruktur;
 
-b.
-
-für die noch keine Zulassung der lärmtechnischen Sanierungsmassnahmen
-vorliegt.
-
 AS 2001 2990
 1
 SR 742.144
 2
 SR 814.01
+3
+Fassung gemäss Ziff. I der V vom 2. Febr. 2005 (AS 2005 1053).
+4
+Fassung gemäss Ziff. I der V vom 2. Febr. 2005 (AS 2005 1053).
 
 1
 
 742.144.1
-
-Art. 2
+b.
 
 Eisenbahnen
+
+für die noch keine Zulassung der lärmtechnischen Sanierungsmassnahmen
+vorliegt.
+
+Art. 2
 
 Ortsfeste Eisenbahnanlagen
 
@@ -113,25 +114,25 @@ Verhältnis zur Lärmschutz-Verordnung
 1 Soweit
 
 diese Verordnung keine abweichenden Bestimmungen enthält, gilt die
-Lärmschutz-Verordnung vom 15. Dezember 19863 (LSV).
+Lärmschutz-Verordnung vom 15. Dezember 19865 (LSV).
+
 2 Änderungen im Betrieb oder an der Infrastruktur ortsfester Eisenbahnanlagen, die
+
 gemäss Anhang 2 im Emissionsplan berücksichtigt sind, gelten nicht als wesentliche
-Änderungen im Sinne von Artikel 8 Absätze 2 und 3 LSV. Die Sanierung der
-betroffenen Anlage richtet sich nach dem Gesetz und dieser Verordnung.
+Änderungen im Sinne von Artikel 8 Absätze 2 und 3 LSV. Die Sanierung der betroffenen Anlage richtet sich nach dem Gesetz und dieser Verordnung.
 
 2. Abschnitt: Überwachung der Lärmentwicklung
 Art. 5
 Das Bundesamt für Verkehr (BAV) führt Erhebungen über die Entwicklung des
-Eisenbahnlärms durch und informiert periodisch über die Ergebnissse.
+Eisenbahnlärms durch und informiert periodisch über die Ergebnisse.
 
 3. Abschnitt: Information und Öffentlichkeitsarbeit
 Art. 6
-1 Das BAV sorgt für die Information und Öffentlichkeitsarbeit betreffend die Lärmsanierung der Eisenbahnen.
-2 Nach Absprache mit dem BAV sorgen die Bahnen für die projektbezogene Infor-
+1 Das BAV sorgt für die Information und Öffentlichkeitsarbeit betreffend die Lärm-
 
-mation und Öffentlichkeitsarbeit.
+sanierung der Eisenbahnen.
 
-3
+5
 
 2
 
@@ -141,6 +142,10 @@ Lärmsanierung - V
 
 742.144.1
 
+2 Nach Absprache mit dem BAV sorgen die Bahnen für die projektbezogene Infor-
+
+mation und Öffentlichkeitsarbeit.
+
 4. Abschnitt: Teuerung
 Art. 7
 Das BAV bestimmt im Einvernehmen mit der Eidgenössischen Finanzverwaltung
@@ -149,8 +154,7 @@ den Teuerungsindex für den Verpflichtungskredit.
 2. Kapitel: Massnahmen an Schienenfahrzeugen
 1. Abschnitt: Emissionsbegrenzung
 Art. 8
-Die Lärmemissionen in Betrieb stehender Schienenfahrzeuge müssen soweit
-begrenzt werden, als dies technisch und betrieblich möglich sowie wirtschaftlich
+Die Lärmemissionen in Betrieb stehender Schienenfahrzeuge müssen soweit begrenzt werden, als dies technisch und betrieblich möglich sowie wirtschaftlich
 tragbar ist, mindestens aber soweit, dass sie die Sanierungswerte nach Anhang 1
 einhalten.
 
@@ -159,10 +163,12 @@ Art. 9
 
 Inhalt und Genehmigung
 
-1 Der Eigentümer von Schienenfahrzeugen, die saniert werden müssen, erstellt ein
+1 Die einstellende Bahnunternehmung oder der Eigentümer von Schienenfahrzeu-
 
-Programm für deren Sanierung.
+gen, die saniert werden müssen, erstellt ein Programm für deren Sanierung.6
 2 Das Sanierungsprogramm enthält Angaben über:
+
+6
 
 a.
 
@@ -200,11 +206,7 @@ i.
 
 die vorgesehene Kennzeichnung der sanierten Fahrzeuge.
 
-3 Der Eigentümer der Schienenfahrzeuge reicht die Sanierungsprogramme dem BAV
-
-ein. Dieses genehmigt nach Anhörung des Bundesamtes für Umwelt, Wald und
-Landschaft (BUWAL) das Sanierungsprogramm, sofern die darin vorgesehenen
-Massnahmen den Vorschriften dieser Verordnung und der Eisenbahnverordnung
+Fassung gemäss Ziff. I der V vom 2. Febr. 2005 (AS 2005 1053).
 
 3
 
@@ -212,17 +214,21 @@ Massnahmen den Vorschriften dieser Verordnung und der Eisenbahnverordnung
 
 Eisenbahnen
 
-vom 23. November 19834 sowie den entsprechenden Ausführungsvorschriften entsprechen.
+3 Die einstellende Bahnunternehmung oder der Eigentümer der Schienenfahrzeuge
+
+reicht das Sanierungsprogramm dem BAV ein. Dieses genehmigt nach Anhörung
+des Bundesamtes für Umwelt (BAFU)7 das Sanierungsprogramm, sofern die darin
+vorgesehenen Massnahmen dieser Verordnung und der Eisenbahnverordnung vom
+23. November 19838 sowie deren Ausführungsvorschriften entsprechen.9
 
 3. Abschnitt: Beiträge
 Art. 10
 
 Anrechenbare Kosten
 
-1 Anrechenbar sind die Kosten für das für die Sanierung benötigte Material und des-
+1 Anrechenbar sind die Kosten für das für die Sanierung benötigte Material und
 
-sen Einbau in die Fahrzeuge. Diesen Kosten dürfen die Aufwendungen zugerechnet
-werden für:
+dessen Einbau in die Fahrzeuge. Diesen Kosten dürfen die Aufwendungen zugerechnet werden für:
 a.
 
 die Entwicklung, Erprobung und Zulassung der auf den Fahrzeugtyp abgestimmten Massnahmen;
@@ -241,19 +247,12 @@ Beitragsberechtigung
 
 Beiträge werden ausgerichtet, wenn im Zeitpunkt der Sanierung feststeht, dass die
 Schienenfahrzeuge noch mindestens zehn Jahre in Betrieb stehen werden.
-Art. 12
+Art. 1210
 
 Beitragsgesuch
 
-1 Gestützt
-
-auf das genehmigte Sanierungsprogramm reichen die Eigentümer der
-Schienenfahrzeuge vor der Durchführung der Massnahmen dem BAV für jede
-Sanierungseinheit ein Beitragsgesuch ein.
-
-2 Sieht das Sanierungsprogramm nur eine Sanierungseinheit vor, kann das BAV das
-genehmigte Sanierungsprogramm direkt als Beitragsgesuch behandeln.
-
+Das Sanierungsprogramm gilt als Beitragsgesuch nach Artikel 11 Absatz 1 des
+Subventionsgesetzes vom 5. Oktober 199011.
 Art. 13
 
 Entscheid und Auszahlung
@@ -264,14 +263,25 @@ Unterlagen über das Beitragsgesuch und sichert im Ausmass der anrechenbaren
 Kosten einen Beitrag zu.
 2 Die Auszahlung des Beitrags richtet sich im Rahmen der verfügbaren Mittel nach
 
-den Artikeln 23 ff. des Subventionsgesetzes vom 5. Oktober 19905.
+den Artikeln 23 ff. des Subventionsgesetzes vom 5. Oktober 199012.
+
+7
+
+8
+9
+10
+11
+12
 
 4
-5
 
-4
-
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
 SR 742.141.1
+Fassung gemäss Ziff. I der V vom 2. Febr. 2005 (AS 2005 1053).
+Fassung gemäss Ziff. I der V vom 2. Febr. 2005 (AS 2005 1053).
+SR 616.1
 SR 616.1
 
 Lärmsanierung - V
@@ -312,12 +322,14 @@ Emissionsplan
 1 Der Emissionsplan enthält für jeden Streckenabschnitt den für den Planungshori-
 
 zont 2015 prognostizierten Beurteilungspegel Lr,e nach Ziff. 3 des Anhangs 4 zur
-LSV6 (Beurteilungspegel).
-2 Er berücksichtigt die Emissionen der sanierten Schienenfahrzeuge sowie die Verkehrsmenge und -zusammensetzung nach Anhang 2.
+LSV13 (Beurteilungspegel).
+2 Er berücksichtigt die Emissionen der sanierten Schienenfahrzeuge sowie die Ver-
+
+kehrsmenge und -zusammensetzung nach Anhang 2.
 3 Der Emissionsplan ist öffentlich. Er kann zusammen mit den ihm zu Grunde lie-
 
 genden streckenbezogenen Annahmen über Verkehrsmenge und -zusammensetzung
-beim BAV oder BUWAL eingesehen werden.
+beim BAV oder BAFU eingesehen werden.
 Art. 18
 
 Ermittlung der Immissionen
@@ -326,9 +338,9 @@ Ermittlung der Immissionen
 
 Beurteilungspegel abzustellen.
 2 Lärmquellen aus dem Bahnbetrieb, die im Emissionsplan nicht berücksichtigt sind,
-werden separat ermittelt und bei der Beurteilung der Immissionen berücksichtigt.
 
-6
+werden separat ermittelt und bei der Beurteilung der Immissionen berücksichtigt.
+13
 
 SR 814.41
 
@@ -347,23 +359,28 @@ Grundsatz
 
 zungen so weit an, dass die Immissionsgrenzwerte eingehalten werden.
 2 Betragen die Beurteilungspegel gemäss Emissionsplan höchstens 65 dB(A) tags
-respektive 55 dB(A) nachts, sind keine Lärmschutzmassnahmen zu prüfen.
 
-Art. 20
+respektive 55 dB(A) nachts, sind keine Lärmschutzmassnahmen zu prüfen.
+Art. 2014
 
 Verhältnismässigkeit der Kosten
 
-Die Kosten für bauliche Lärmschutzmassnahmen gelten in der Regel als verhältnismässig, wenn das nach Anhang 3 ermittelte Verhältnis zwischen den Kosten der
+1 Die Kosten für bauliche Lärmschutzmassnahmen gelten in der Regel als verhält-
+
+nismässig, wenn das nach Anhang 3 ermittelte Verhältnis zwischen den Kosten der
 baulichen Massnahmen und dem Nutzen für die betroffene Bevölkerung höchstens
 80 beträgt.
+2 Fallen
+
+erhebliche Zusatzkosten für Anpassungen der bestehenden Bauten und
+Anlagen an, so ist deren Verhältnismässigkeit unter Berücksichtigung der KostenNutzen-Ermittlung nach Absatz 1 zu beurteilen.
 Art. 21
 
 Höhe der baulichen Massnahmen
 
 1 Bauliche Lärmschutzmassnahmen sind in der Regel auf höchstens 2 m Höhe über
 
-Schienenoberkante zu begrenzen. Bei ansteigendem Terrain, namentlich auf
-Böschungen oder Stützmauern, gilt der Fusspunkt der Lärmschutzwand als Referenzhöhe.
+Schienenoberkante zu begrenzen. Bei ansteigendem Terrain, namentlich auf Böschungen oder Stützmauern, gilt der Fusspunkt der Lärmschutzwand als Referenzhöhe.
 2 Das
 
 BAV kann beim Vorliegen besonderer Umstände höhere bauliche Lärmschutzmassnahmen anordnen, sofern keine überwiegenden Interessen entgegenstehen.
@@ -378,28 +395,32 @@ Dringlichkeiten
 Gotthard (Basel – Brugg – Rotkreuz – Chiasso, Giubiasco – Caviano, Thayngen –
 Zürich – Brugg, Killwangen – Othmarsingen) und Lötschberg (Basel – Olten – Bern
 – Thun – Brig), sowie auf der Strecke Olten – Lenzburg werden vor den Massnahmen auf den übrigen Sanierungsstrecken durchgeführt.
-2 Das BAV bestimmt nach Anhörung des BUWAL und der Inhaber der Eisenbahn-
+2 Das BAV bestimmt nach Anhörung des BAFU und der Inhaber der Eisenbahn-
 
 infrastruktur, in welcher Reihenfolge die Sanierungsprojekte entlang der in Absatz 1
 genannten Strecken realisiert werden.
+
+14
+
+6
+
+Fassung gemäss Ziff. I der V vom 2. Febr. 2005 (AS 2005 1053).
+
+Lärmsanierung - V
+
+742.144.1
+
 3 Die baulichen Lärmschutzmassnahmen auf den NEAT-Zufahrtsstrecken Heustrich
 
 – Brig und Arth-Goldau – Lugano müssen spätestens mit der Inbetriebnahme der
 Tunnelstrecken erstellt sein.
-
-6
-
-Lärmsanierung - V
-
 Art. 23
-
-742.144.1
 
 Verfahren
 
 Das Verfahren zur Genehmigung der baulichen Lärmschutzmassnahmen richtet sich
-nach dem Eisenbahngesetz vom 20. Dezember 19577 und nach der Verordnung vom
-2. Februar 20008 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
+nach dem Eisenbahngesetz vom 20. Dezember 195715 und nach der Verordnung
+vom 2. Februar 200016 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
 
 4. Abschnitt: Beiträge
 Art. 24
@@ -416,37 +437,52 @@ Art. 25
 
 Beiträge
 
-1 Das Plangenehmigungsgesuch des Inhabers der Bahninfrastruktur gilt als Beitrags-
+1 Das
 
-gesuch.
+Plangenehmigungsgesuch des Inhabers der Eisenbahninfrastruktur gilt als
+Beitragsgesuch nach Artikel 11 Absatz 1 des Subventionsgesetzes vom 5. Oktober
+199017.18
+
 2 Die rechtskräftige Plangenehmigung gilt als Beitragszusicherung. Die Höhe des
+
 Beitrages wird anhand des Bauprojektes festgelegt.
 3 Die Auszahlung des Beitrags richtet sich im Rahmen der verfügbaren Mittel nach
 
-den Artikeln 23 ff. des Subventionsgesetzes vom 5. Oktober 19909.
+den Artikeln 23 ff. des Subventionsgesetzes vom 5. Oktober 1990.
 Art. 26
 
 Pauschalbeiträge
 
-1 Anstelle der Beiträge nach Artikel 25 Absatz 2 kann das Departement Pauschal-
+1 Anstelle der Beiträge nach Artikel 25 Absatz 2 kann das Departement Pauschalbei-
 
-beiträge festlegen. Diese sind nach den Erfahrungswerten aus erfolgten Sanierungen
-zu berechnen.
+träge festlegen. Diese sind nach den Erfahrungswerten aus erfolgten Sanierungen zu
+berechnen.
 2 In Ausnahmefällen können Beiträge auch nach der Festlegung von Pauschalen
 
 aufgrund der anrechenbaren Kosten bemessen werden.
+
+15
+16
+17
+18
+
+SR 742.101
+SR 742.142.1
+SR 616.1
+Fassung gemäss Ziff. I der V vom 2. Febr. 2005 (AS 2005 1053).
+
+7
+
+742.144.1
 Art. 27
+
+Eisenbahnen
 
 Umfang der Rückerstattung
 
 1 Haben Grundeigentümer bauliche Lärmschutzmassnahmen realisiert, so werden
 
 ihnen die damit in direktem Zusammenhang stehenden Kosten soweit zurückerstattet, als die Massnahmen:
-
-7
-8
-9
-
 a.
 
 sich mit den aufgrund der Vorgaben dieser Verordnung erforderlichen
@@ -456,22 +492,12 @@ b.
 
 eine ausreichende schalltechnische Wirkung erzielen.
 
-SR 742.101
-SR 742.142.1
-SR 616.1
-
-7
-
-742.144.1
-
-Eisenbahnen
-
 2 Der Beitrag darf die Kosten der Lärmschutzmassnahmen im Zeitpunkt ihrer Reali-
 
 sierung nicht übersteigen. Ergibt die Berechnung der Kosten für die Realisierung der
 Massnahmen nach der Sanierungsverfügung einen tieferen Betrag, so ist dieser für
-die Berechnung des Beitrags massgebend. Verzinsung und Abschreibung werden
-bei der Berechnung nicht berücksichtigt.
+die Berechnung des Beitrags massgebend. Verzinsung und Abschreibung werden bei
+der Berechnung nicht berücksichtigt.
 Art. 28
 
 Verfahren der Rückerstattung
@@ -491,7 +517,7 @@ beim BAV geltend gemacht werden.
 ist.
 4 In der Regel erfolgt die Rückerstattung an die Person, die im Zeitpunkt der Plan-
 
-genehmigung Eigentümerin gewesen ist.
+genehmigung Eigentümerin ist.
 
 5. Abschnitt: Kontrolle
 Art. 29
@@ -505,13 +531,17 @@ Massnahmen
 
 Als Schallschutzmassnahmen an bestehenden Gebäuden gelten Massnahmen, welche die Lärmimmissionen im Innern von Räumen mit lärmempfindlicher Nutzung
 verringern, namentlich mittels Schallschutzfenstern oder ähnlich wirkenden Massnahmen wie zusätzlichen Glaselementen oder Brüstungen.
+8
+
+Lärmsanierung - V
+
 Art. 31
+
+742.144.1
 
 Anrechenbare Kosten
 
 1 Anrechenbar sind die Kosten für die Planung und die Realisierung:
-
-8
 
 a.
 
@@ -520,10 +550,6 @@ der Schallschutzmassnahmen an Fenstern von Räumen mit lärmempfindlicher Nutzun
 b.
 
 von Schalldämmlüftern für Schlafräume.
-
-Lärmsanierung - V
-
-742.144.1
 
 2 Die Kosten für den Unterhalt und die Erneuerung der sanierten Teile der Gebäude
 
@@ -539,8 +565,9 @@ lärmempfindliche Nutzung vorliegt.
 2 Können wegen gewährter Erleichterungen die Alarmwerte nicht eingehalten wer-
 
 den, so verpflichten die Kantone die Gebäudeeigentümer, die Fenster von Räumen
-mit lärmempfindlicher Nutzung nach Anhang 1 LSV10 gegen Schall zu dämmen.
+mit lärmempfindlicher Nutzung nach Anhang 1 LSV19 gegen Schall zu dämmen.
 3 Die Gebäudeeigentümer können mit Zustimmung der Kantone am Gebäude andere
+
 bauliche Schallschutzmassnahmen treffen, wenn diese den Lärm im Innern der
 Räume im gleichen Mass verringern.
 4 Projekte für Schallschutzmassnahmen an Fenstern von Räumen mit lärmempfind-
@@ -576,11 +603,26 @@ gestützt auf die Plangenehmigung nötig sind; und
 
 c.
 
-die Anforderungen nach Anhang 1 LSV11 für die Schalldämmung von Fenstern erfüllen.
+die Anforderungen nach Anhang 1 LSV20 für die Schalldämmung von Fenstern erfüllen.
 
-3 Verzinsung und Abschreibung werden bei der Bemessung des Rückerstattungs-
+3 Verzinsung und Abschreibung werden bei der Bemessung des Rückerstattungsbei-
 
-beitrags nicht berücksichtigt.
+trags nicht berücksichtigt.
+19
+20
+
+SR 814.41
+SR 814.41
+
+9
+
+742.144.1
+
+Eisenbahnen
+
+4 In der Regel erfolgt die Rückerstattung an die Person, die im Zeitpunkt der Plan-
+
+genehmigung Gebäudeeigentümerin ist.21
 Art. 34
 
 Abrechnung und Auszahlung der Beiträge
@@ -592,30 +634,20 @@ und die Abrechnungen den Kantonen einzureichen.
 
 die ausgeführten Massnahmen den Anordnungen entsprechen. Sie geben dem BAV
 die entsprechenden Kosten bekannt.
-10
-11
-
-SR 814.41
-SR 814.41
-
-9
-
-742.144.1
-
-Eisenbahnen
-
 3 Das BAV regelt im Einvernehmen mit den Kantonen den Ablauf der Auszahlung
+
 der Beiträge und der Rückerstattungen für die Schallschutzmassnahmen.
 4 Die Auszahlung der Beiträge richtet sich im Rahmen der verfügbaren Mittel nach
 
-den Artikeln 23 ff. des Subventionsgesetzes vom 5. Oktober 199012.
+den Artikeln 23 ff. des Subventionsgesetzes vom 5. Oktober 199022.
 Art. 35
 
 Pauschalbeiträge
 
-1 Anstelle der Beiträge nach Artikel 34 Absätze 2 und 3 kann das Departement Pau-
+1 Anstelle der Beiträge nach Artikel 34 Absätze 2 und 3 kann das Departement
 
-schalbeiträge festlegen. Diese sind nach den Erfahrungswerten aus erfolgten Sanierungen zu berechnen.
+Pauschalbeiträge festlegen. Diese sind nach den Erfahrungswerten aus erfolgten
+Sanierungen zu berechnen.
 2 In Ausnahmefällen können Beiträge auch nach der Festlegung von Pauschalen
 
 aufgrund der anrechenbaren Kosten bemessen werden.
@@ -625,7 +657,8 @@ Art. 36
 
 Übergangsbestimmung für Beitragsgewährung
 
-Für Lärmsanierungsmassnahmen, die zwischen dem 1. Oktober 2000 und dem Inkrafttreten dieser Verordnung an in Betrieb stehenden Schienenfahrzeugen durchgeführt worden sind, können Beiträge auch gestützt auf ein Sanierungsprogramm
+Für Lärmsanierungsmassnahmen, die zwischen dem 1. Oktober 2000 und dem
+Inkrafttreten dieser Verordnung an in Betrieb stehenden Schienenfahrzeugen durchgeführt worden sind, können Beiträge auch gestützt auf ein Sanierungsprogramm
 gewährt werden, das den Anforderungen von Artikel 8 nicht entspricht.
 Art. 37
 
@@ -636,23 +669,32 @@ Art. 37
 
 Anhang 1) sind für Güterwagen erst nach Festlegung verbindlicher Sanierungswerte
 anwendbar.
+
+21
+22
+
+10
+
+Eingefügt durch Ziff. I der V vom 2. Febr. 2005 (AS 2005 1053).
+SR 616.1
+
+Lärmsanierung - V
+
 Art. 38
+
+742.144.1
 
 Inkrafttreten und Geltungsdauer
 
 Diese Verordnung tritt am 15. Dezember 2001 in Kraft und gilt bis zum 31. Dezember 2015.
 
-12
-
-10
-
-SR 616.1
+11
 
 742.144.1
 
-Lärmsanierung - V
+Eisenbahnen
 
-Anhang 1
+Anhang 123
 (Art. 8, 16 Abs. 2 und 37 Abs. 2)
 
 Schienenfahrzeuge
@@ -660,18 +702,30 @@ Schienenfahrzeuge
 
 Sanierungswert
 
-Der Sanierungswert beträgt für Reisezugwagen TEL13 = 84 dB(A).
+Der Sanierungswert beträgt für:
+a.
+
+Reisezugwagen LpAeq,Tp24 = 84 dB(A).
+
+b.
+
+Güterwagen
 
 2
+
+LpAeq,Tp = 86 dB(A).
 
 Messverfahren
 
 1 Für das Messverfahren sind die Bestimmungen der prEN ISO 3095/Januar 2001
 
-anzuwenden.
+anzuwenden. Die Sanierungswerte beziehen sich auf eine Schienenrauheit gemäss
+High Speed TSI (Entscheidung 2002/735/EG der Kommission vom 30. Mai 200225
+über die technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge» des transeuropäischen Hochgeschwindigkeitsbahnsystems gemäss Artikel 6
+Absatz 1 der Richtlinie 96/48EG) für Wellenlängen < 6 cm.
 2 Die Sanierungswerte gelten für eine konstante Fahrgeschwindigkeit von 80 km/h,
 
-gemessen im Abstand von 7,5 m ab Gleisachse und einer Höhe von 1,2 m ± 0,2 m
+gemessen im Abstand von 7,5 m ab Gleisachse und in einer Höhe von 1,2 m ± 0,2 m
 über Schienenoberkante.
 3 Als
 
@@ -683,20 +737,29 @@ Mittelwert der Messwerte der Prüfmuster.
 Kontrolle
 
 1 Das BAV bezeichnet pro Wagenkategorie repräsentative Prüfmuster.
-2 Das BAV bestimmt im Einvernehmen mit dem BUWAL die Prüfstellen und legt
-nach Rücksprache mit den Bahnunternehmungen den Zeitpunkt der Messungen fest.
-3 Das BUWAL wird über die Ergebnisse der Kontrollmessungen informiert.
+2 Das BAV bestimmt im Einvernehmen mit dem BAFU die Prüfstellen und das
 
-13
+Messprogramm.
+3 Das BAFU wird über die Ergebnisse der Kontrollmessungen informiert.
 
-TEL: Transit Exposure Level (Vorbeifahrtsexpositionspegel): in Dezibel ausgedrückter,
-A-bewerteter Schallpegel einer während der Dauer T gemessenen und auf die Vorbeifahrtsdauer Tp bezogenenVorbeifahrt des zu prüfenden Fahrzeugs.
+23
+24
 
-11
+25
+
+12
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 2. Febr. 2005 (AS 2005 1053).
+LpAeq,Tp: in Dezibel ausgedrückter, A-bewerteter Schallpegel einer während der Dauer T
+gemessenen und auf die Vorbeifahrtsdauer Tp bezogenenVorbeifahrt des zu prüfenden
+Fahrzeugs.
+ABl. Nr. L 245 vom 12.9.2002; S. 402. Der Text dieser Entscheidung kann gegen
+Verrechnung beim Bundesamt für Bauten und Logistik (BBL), Verkauf
+Bundespublikationen, 3003 Bern, bezogen werden.
 
 742.144.1
 
-Eisenbahnen
+Lärmsanierung - V
 
 Anhang 2
 (Art. 4 Abs. 2 und 17 Abs. 2)
@@ -706,7 +769,10 @@ Emissionsplan
 
 Grundlagen
 
-1 Die Berechung der Emissionen basiert auf der für das Jahr 2015 (Planungshorizont) prognostizierten Verkehrsmenge und -zusammensetzung unter Berücksichtigung der Rollmaterialsanierung.
+1 Die
+
+Berechung der Emissionen basiert auf der für das Jahr 2015 (Planungshorizont) prognostizierten Verkehrsmenge und -zusammensetzung unter Berücksichtigung der Rollmaterialsanierung.
+
 2 Der Planungshorizont berücksichtigt:
 
 a.
@@ -716,12 +782,12 @@ die Infrastruktur der Konzepte Bahn 2000, 1. Etappe (einschliesslich Neubaustrec
 b.
 
 im Personen- und alpenquerenden Güterverkehr die Zugszahlen gemäss dem
-Angebotskonzept FöV14;
+Angebotskonzept FöV26;
 
 c.
 
 im regionalen Personenverkehr das bestehende Angebot und die bereits bekannten Konzepte Genf-Lausanne, S-Bahn Mittelland (Region Bern),
-S-Bahn Basel, S-Bahn St.Gallen und 2. Ergänzung S-Bahn Zürich; und
+S-Bahn Basel, S-Bahn St. Gallen und 2. Ergänzung S-Bahn Zürich; und
 
 d.
 
@@ -732,11 +798,9 @@ im Güterverkehr Schweiz (Binnen-, Ziel- und Quellverkehr) den Zustand
 
 Rollmaterialsanierungskonzept berücksichtigt folgende Anteile von lärmsanierten beziehungsweise lärmarmen Reisezug- und Güterwagen in Prozenten:
 
-14
+26
 
-15
-
-12
+27
 
 a.
 
@@ -770,7 +834,7 @@ Unbegleiteter Kombiverkehr (UKV)
 
 f.
 
-Güterzüge Schweiz15
+Güterzüge Schweiz27
 
 40
 
@@ -786,11 +850,13 @@ Fahrplanstruktur der Transitachsen Gotthard & Lötschberg»
 Schienenverkehr mit Quelle und/oder Zielort in der Schweiz
 (enthält auch ausländische Güterwagen).
 
+13
+
 742.144.1
 
-Lärmsanierung - V
+Eisenbahnen
 
-Anhang 3
+Anhang 328
 (Art. 20)
 
 Kosten-Nutzen-Index (KNI)
@@ -810,8 +876,7 @@ die Gleise bilden immer eine Teilbereichsgrenze;
 
 b.
 
-das lärmbelastete Gebiet wird in der Regel senkrecht zu den Gleisen so
-unterteilt, dass bezüglich Topographie, Siedlungsstruktur, Siedlungsdichte,
+das lärmbelastete Gebiet wird in der Regel senkrecht zu den Gleisen so unterteilt, dass bezüglich Topographie, Siedlungsstruktur, Siedlungsdichte,
 Zuordnung der Lärmempfindlichkeitsstufen und Nutzungsplanung möglichst
 einheitliche Teilbereiche entstehen, die sich gegenseitig akustisch möglichst
 wenig beeinflussen.
@@ -828,15 +893,16 @@ Berechnung
 Formel
 
 Der KNI wird nach folgender Formel berechnet:
-∑ (Kostenansatz x Teillänge der Massnahme)
+∑ (Kostenansatz × Teillänge der Massnahme)
 
-Kosten
-=
+Jahreskosten
 Nutzen
 
-∑ (∆dB(A) gewichtet x Personen)
-
 2.2
+
+=
+
+∑ (ΔdB(A) gewichtet × Personen)
 
 Ermittlung der Kosten
 
@@ -851,34 +917,47 @@ Kostenansatz pro Laufmeter:
 1,0 m
 1,5 m
 2,0 m
-3,0 m
-4,0 m
 
 106 Franken
 127 Franken
 148 Franken
 169 Franken
-211 Franken
-254 Franken
-13
+
+28
+
+14
+
+Bereinigt gemäss Ziff. II Abs. 2 der V vom 2. Febr. 2005 (AS 2005 1053).
 
 742.144.1
 
-Eisenbahnen
+Lärmsanierung - V
+
+Wandhöhe:
+
+Kostenansatz pro Laufmeter:
+
+3,0 m
+4,0 m
+
+211 Franken
+254 Franken
 
 2 Bei Zwischenhöhen ist der Kostenansatz linear zu interpolieren.
-3 Für andere Arten von baulichen Lärmschutzmassnahmen (z.B. Dämme oder Erd-
+3 Der Kostenansatz kann nicht mittels Beiträgen Dritter reduziert werden.
+4 Für andere Arten von baulichen Lärmschutzmassnahmen (z.B. Dämme oder Erd-
 
-wälle) sind 6,5 Prozent der situationsspezifischen, geschätzten Gesamtkosten einzusetzen. Die Kostenannahmen sind dem BAV darzulegen.
+wälle) sind 6,5 % der situationsspezifischen, geschätzten Gesamtkosten einzusetzen.
+Die Kostenannahmen sind dem BAV darzulegen.
 
 2.3
 
 Ermittlung des Nutzens
 
 1 Der Nutzen einer Lärmschutzmassnahme entspricht der gewichteten Differenz der
+
 Lärmbelastung mit und ohne bauliche Lärmschutzmassnahme, multipliziert mit der
 Anzahl betroffener Personen.
-
 Diese Differenz wird wie folgt gewichtet:
 von:
 
@@ -904,15 +983,14 @@ IGW-10dB
 
 2 In die Ermittlung des Nutzens werden nur die von einer Grenzwertüberschreitung
 
-betroffenen bestehenden Gebäude und vor dem 1. Januar 1985 erschlossenen Parzellen einbezogen. Die Ermittlung des Nutzens erfolgt pro Geschoss. Der massgebende Wert wird pro Teilbereich mittels Summenbildung ermittelt.
+betroffenen bestehenden Gebäude und vor dem 1. Januar 1985 erschlossenen Parzellen einbezogen. Die Ermittlung des Nutzens erfolgt pro Geschoss. Der massgebende
+Wert wird pro Teilbereich mittels Summenbildung ermittelt.
 3 Die Bestimmung der Räume mit lärmempfindlicher Nutzung erfolgt grundsätzlich
+
 vor Ort.
 4 Die Ermittlung der Anzahl betroffener Personen für die Berechnung erfolgt in der
 
 Regel vor Ort und in Abhängigkeit der Nutzung der lärmempfindlichen Räume:
-
-14
-
 a.
 
 Wohnen: Es gilt ein netzweit einheitlicher, pauschaler Ansatz von 3 Personen pro Wohneinheit (Wohnung, Einfamilienhaus).
@@ -921,10 +999,16 @@ b.
 
 Andere Nutzungen: Für Betriebsräume ohne erheblichen Betriebslärm, Büros, Restaurants, Schulen, öffentliche Gebäude, usw. ist die aktuelle, mittlere
 Anzahl Personen pro Beurteilungszeitraum (tags und/oder nachts) einzusetzen, die sich in der Regel dauernd in den Räumen aufhalten (Mitarbeiter,
-Schüler usw.; jedoch ohne Gäste oder Besucher). Bei Gästezimmern in
-Hotels ist von der üblichen Zimmerbelegung auszugehen.
+Schüler usw.; jedoch ohne Gäste oder Besucher). Bei Gästezimmern in Hotels ist von der üblichen Zimmerbelegung auszugehen.
 
+15
+
+742.144.1
 c.
+
+16
+
+Eisenbahnen
 
 Unüberbaute, vor 1. Januar 1985 erschlossene Bauzonen: Sofern keine
 konkreten Pläne vorliegen, ist das Potential an lärmbetroffenen Personen
