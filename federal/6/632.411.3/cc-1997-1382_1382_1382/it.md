@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordinanza del 28 maggio 1997 sull'approntamento delle prove d'origine"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’approntamento delle prove d’origine
 
 632.411.3
 
-del 28 maggio 1997 (Stato 28 dicembre 2001)
+del 28 maggio 1997 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 capoverso 2 della legge federale sulle dogane1;
@@ -333,8 +333,8 @@ k.
 Accordo del 29 marzo 199320 tra gli Stati dell’AELS e la Repubblica di
 Bulgaria; protocollo B;
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3376),
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001 (RU 2001 3376). Aggiornato giusta il
+n. III 1 dell'O del 15 giu. 2001, in vigore dal 1°mag. 2002 (RU 2002 740).
 RS 0.632.31
 RS 0.632.401
 RS 0.632.401.3
@@ -455,9 +455,13 @@ gli Stati Uniti del Messico; allegato III;
 
 aa. Accordo del 21 giugno 200136 tra gli Stati dell’AELS e la Repubblica di
 Croazia; allegato III;
-bb. Accordo in forma di scambio di lettere del 21 giugno 200137 tra la Confederazione Svizzera e la Repubblica di Croazia relativo al commercio di prodotti agricoli; allegato III;
-cc. Accordo del 21 giugno 200138 tra gli Stati dell’AELS e il Regno della Giordania; protocollo B;
-dd. Accordo in forma di scambio di lettere del 21 giugno 200139 tra la Confederazione Svizzera e il Regno della Giordania relativo al commercio di prodotti agricoli; allegato III;
+ab. Accordo in forma di scambio di lettere del 21 giugno 200137 tra la Confederazione Svizzera e la Repubblica di Croazia relativo al commercio di prodotti agricoli; allegato III;
+ac. Accordo del 21 giugno 200138 tra gli Stati dell’AELS e il Regno della Giordania; protocollo B;
+ad. Accordo in forma di scambio di lettere del 21 giugno 200139 tra la Confederazione Svizzera e il Regno della Giordania relativo al commercio di prodotti agricoli; allegato III;
+ae. Accordo del 19 giugno 200040 tra gli Stati dell’AELS e la Repubblica di
+Macedonia; protocollo B;
+af. Accordo in forma di scambio di lettere del 19 giugno 200041 tra la Confederazione Svizzera e la Repubblica di Macedonia relativo al commercio di
+prodotti agricoli; allegato III.
 
 32
 33
@@ -467,15 +471,19 @@ dd. Accordo in forma di scambio di lettere del 21 giugno 200139 tra la Confedera
 37
 38
 39
+40
+41
 
 FF 1999 1085
 FF 1999 1120
 FF 2001 1633
 FF 2001 1695
-FF …
-FF …
-FF …
-FF …
+FF 2002 1242
+FF 2002 1242
+FF 2002 1173
+FF 2002 1173
+FF 2001 859
+FF 2001 893
 
 7
 
