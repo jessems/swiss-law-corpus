@@ -5,22 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Verordnung vom 14. März 1994 über Bau und Betrieb von Schiffen und Anlagen für den gewerbsmässigen Personentransport (Schiffbauverordnung, SBV)"
 short: "SBV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20000301-de-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20001001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über Bau und Betrieb von Schiffen und Anlagen
-öffentlicher Schiffahrtsunternehmen
-
 747.201.7
-
+Verordnung
+über Bau und Betrieb von Schiffen und Anlagen öffentlicher Schifffahrtsunternehmen
 (Schiffbauverordnung, SBV)
-vom 14. März 1994 (Stand am 28. März 2000)
+vom 14. März 1994 (Stand am 29. August 2000)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 56 des Bundesgesetzes vom 3. Oktober 19751 über die Binnenschiffahrt
+gestützt auf Artikel 56 des Bundesgesetzes vom 3. Oktober 19751 über die BinnenSchifffahrt
 sowie Artikel 95 Absatz 1 des Eisenbahngesetzes vom 20. Dezember 19572,
 verordnet:
 
@@ -31,7 +28,7 @@ Gegenstand
 
 1 Diese Verordnung regelt Bau und Betrieb von Schiffen und Anlagen öffentlicher
 
-Schiffahrtsunternehmen.
+Schiffffahrtsunternehmen.
 2 Für den Bau, die Ausrüstung und den Betrieb von Fahrgastschiffen von Schif-
 
 fahrtsunternehmen ohne eidgenössische Konzession gelten die Artikel 5–12, 17–19,
@@ -45,9 +42,9 @@ Art. 2
 
 Begriffe
 
-1 Als «öffentliche Schiffahrtsunternehmen» gelten die eidgenössisch konzessionier-
+1 Als «öffentliche Schifffahrtsunternehmen» gelten die eidgenössisch konzessionier-
 
-ten und eidgenössisch bewilligten Schiffahrtsunternehmen.3
+ten und eidgenössisch bewilligten Schifffahrtsunternehmen.3
 2 Als «Anlagen» gelten Bauten und Einrichtungen, die für den Schiffsbetrieb not-
 
 wendig sind, wie beispielsweise Landungsanlagen.
@@ -55,12 +52,12 @@ Art. 3
 
 Aufsicht
 
-1 Aufsichtsbehörde für die öffentlichen Schiffahrtsunternehmen ist das Bundesamt
+1 Aufsichtsbehörde für die öffentlichen Schifffahrtsunternehmen ist das Bundesamt
 
 für Verkehr (Bundesamt).
 2 Aufsichtsbehörde
 
-für Schiffahrtsunternehmen ohne eidgenössische Konzession
+für Schifffahrtsunternehmen ohne eidgenössische Konzession
 sind die zuständigen kantonalen Behörden.
 
 AS 1994 1011
@@ -165,7 +162,7 @@ für Anlagen die Baunormen-Verordnung vom 21. August 19629;
 
 f.
 
-für die Ausrüstung der Schiffe mit Lichtern und Schallgeräten die Verordnung vom 8. November 197810 über die Schiffahrt auf schweizerischen
+für die Ausrüstung der Schiffe mit Lichtern und Schallgeräten die Verordnung vom 8. November 197810 über die Schifffahrt auf schweizerischen
 Gewässern.
 
 Art. 8
@@ -200,14 +197,14 @@ Art. 11
 
 Mitwirkung
 
-Die Schiffahrtsunternehmen haben den Vertreterinnen und Vertretern der zuständigen Behörde jederzeit Auskunft, freie Fahrt und Zutritt zu den Schiffen und Anlagen
+Die Schifffahrtsunternehmen haben den Vertreterinnen und Vertretern der zuständigen Behörde jederzeit Auskunft, freie Fahrt und Zutritt zu den Schiffen und Anlagen
 zu gewähren und sie bei ihren Prüfungen kostenlos zu unterstützen.
 Art. 12
 
-Verantwortlichkeit der Schiffahrtsunternehmen
+Verantwortlichkeit der Schifffahrtsunternehmen
 
-Die Schiffahrtsunternehmen sorgen für den vorschriftsgemässen Bau der Schiffe und
-Anlagen sowie deren Betrieb und Instandhaltung.
+Die Schifffahrtsunternehmen sorgen für den vorschriftsgemässen Bau der Schiffe
+und Anlagen sowie deren Betrieb und Instandhaltung.
 
 8
 9
@@ -227,39 +224,33 @@ Binnenschiffahrt
 
 Betriebsorganisation
 
-Die Betriebsorganisation muss den Eigenheiten der öffentlichen Schiffahrtsunternehmen sowie dem technischen Stand der Schiffe und Anlagen entsprechen und die
+Die Betriebsorganisation muss den Eigenheiten der öffentlichen Schifffahrtsunternehmen sowie dem technischen Stand der Schiffe und Anlagen entsprechen und die
 Instandhaltung gewährleisten.
 Art. 14
 
 Betriebsvorschriften
 
-Die öffentlichen Schiffahrtsunternehmen erlassen die notwendigen Betriebsvorschriften.
+Die öffentlichen Schifffahrtsunternehmen erlassen die notwendigen Betriebsvorschriften.
 Art. 15
 
-Meldepflicht der öffentlichen Schiffahrtsunternehmen
+Meldepflicht der öffentlichen Schifffahrtsunternehmen
 
 1 Die
 
-öffentlichen Schiffahrtsunternehmen erstatten dem Bundesamt regelmässig
-Bericht über den Zustand ihrer Schiffe und Anlagen. Das Eidgenössische
-Departement für Umwelt, Verkehr, Energie und Kommunikation11 (Departement)
-erlässt Vorschriften über Art, Umfang und Zeitpunkt der zu erstattenden
-Meldungen.
-2 Bei
+öffentlichen Schifffahrtsunternehmen erstatten dem Bundesamt regelmässig
+Bericht über den Zustand ihrer Schiffe und Anlagen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation11 (Departement) erlässt
+Vorschriften über Art, Umfang und Zeitpunkt der zu erstattenden Meldungen.
 
-Unfällen und ausserordentlichen Betriebsstörungen richtet sich die Meldepflicht nach der Verordnung vom 11. November 192512 betreffend das bei Gefährdungen oder Unfällen im Bahn- oder Schiffsbetrieb zu beobachtende Verfahren.
+2 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200012.13
 
 2. Kapitel: Plangenehmigung
-Art. 1613
+Art. 1614
 
 Anlagen für die Schifffahrt
 
-Das Plangenehmigungsverfahren für Bauten und Anlagen, die ganz oder
-überwiegend dem Betrieb eines öffentlichen Schifffahrtsunternehmen dienen, sowie
-jenes für Bauten und Anlagen Dritter (Nebenanlagen) richten sich sinngemäss nach
-den Bestimmungen des Eisenbahngesetzes vom 20. Dezember 195714 und der
-Verordnung vom 2. Februar 200015 über das Plangenehmigungsverfahren für
-Eisenbahnanlagen.
+Das Plangenehmigungsverfahren für Bauten und Anlagen, die ganz oder überwiegend dem Betrieb eines öffentlichen Schifffahrtsunternehmen dienen, sowie jenes
+für Bauten und Anlagen Dritter (Nebenanlagen) richten sich sinngemäss nach den
+Bestimmungen des Eisenbahngesetzes vom 20. Dezember 195715 und der Verordnung vom 2. Februar 200016 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
 Art. 17
 
 Schiffe
@@ -277,13 +268,15 @@ von der zuständigen Behörde zu genehmigen.
 13
 14
 15
+16
 
 4
 
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 742.161
-Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Anhang Ziff. II 4 der Unfalluntersuchungsverordnung vom 28. Juni
+2000, in Kraft seit dem 1. Okt. 2000 (SR 742.161).
+Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 SR 742.101
 SR 742.142.1
 
@@ -298,7 +291,7 @@ Schiffe, Bauteile und Ausrüstungsgegenstände, die in genau gleicher Weise und 
 gleicher Funktion mehrfach Anwendung finden.
 
 3. Kapitel: Betriebsbewilligung
-Art. 1816
+Art. 1817
 
 Grundsatz
 
@@ -317,11 +310,10 @@ Probefahrten müssen von der zuständigen Behörde bewilligt werden. Es dürfen 
 nur Personen an Bord befinden, die am Bau oder der Erprobung unmittelbar beteiligt sind. Die zuständige Behörde kann die Bewilligung von Probefahrten mit weiteren Auflagen verbinden.
 3 Die für die Erteilung des Schiffsausweises nach Artikel 96 der Verordnung vom
 
-8. November 197817 über die Schiffahrt auf schweizerischen Gewässern erforderliche Abnahmeprüfung muss ergeben, dass das Schiff den Anforderungen dieser
-Verordnung und der Ausführungsbestimmungen genügt.
+8. November 197818 über die Schifffahrt auf schweizerischen Gewässern erforderliche Abnahmeprüfung muss ergeben, dass das Schiff den Anforderungen dieser Verordnung und der Ausführungsbestimmungen genügt.
 Art. 20
 
-Anlagen für die Schiffahrt
+Anlagen für die Schifffahrt
 
 Das Bundesamt stellt aufgrund der Abnahmeprüfung für Anlagen die Betriebsbewilligung aus. Sie kann mit Auflagen verbunden sein. Die Abnahmeprüfung kann
 eine praktische Erprobung beinhalten.
@@ -334,11 +326,10 @@ Umbauten
 und Anlagen eine erneute praktische Erprobung angeordnet werden.
 2 Der Schiffsausweis ist gegebenenfalls anzupassen.
 
-16
 17
+18
 
-Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. II 5 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 SR 747.201.1
 
 5
@@ -459,8 +450,7 @@ Steuerstand
 
 angeordnet und eingerichtet sein, dass sie ein sicheres
 Führen des Schiffes gewährleisten. Das Fahrwasser und die zum An- und Ablegen
-nötigen Einrichtungen müssen vom Steuerstand ausreichend überblickt werden
-können.
+nötigen Einrichtungen müssen vom Steuerstand ausreichend überblickt werden können.
 
 2 Der Eigengeräuschpegel der Schiffe darf am Steuerstand in Kopfhöhe des Schiffs-
 
@@ -497,11 +487,10 @@ Art. 30
 
 Ruder- und Steueranlagen
 
-1 Schiffe
+1 Schiffe müssen, entsprechend ihrer Verwendung, ihrer Hauptabmessungen und ih-
 
-müssen, entsprechend ihrer Verwendung, ihrer Hauptabmessungen und
-ihrer Einsatzbedingungen, mit geeigneten und zuverlässigen Ruderanlagen ausgerüstet sein, die gute Manövriereigenschaften gewährleisten.
-
+rer Einsatzbedingungen, mit geeigneten und zuverlässigen Ruderanlagen ausgerüstet
+sein, die gute Manövriereigenschaften gewährleisten.
 2 Sofern nicht zwei voneinander unabhängige Steuereinrichtungen bestehen, muss
 
 eine von der Hauptsteuerung vollkommen unabhängige Notsteuereinrichtung vorhanden sein.
@@ -605,8 +594,7 @@ Binnenschiffahrt
 
 2 Schiffe, die Flüsse befahren, sind zusätzlich mit einem Heckanker auszurüsten. Auf
 
-den Heckanker kann verzichtet werden, wenn das Schiff bei Ausfall eines
-Hauptantriebes mit Maschinenkraft aufgedreht werden kann.
+den Heckanker kann verzichtet werden, wenn das Schiff bei Ausfall eines Hauptantriebes mit Maschinenkraft aufgedreht werden kann.
 Art. 39
 
 Einrichtungen zur Brandbekämpfung
@@ -641,7 +629,7 @@ vorgeschriebenen Rettungsmittelbestandes müssen auch für Kinder geeignet sein.
 
 stand sowie über die Art der zugelassenen Rettungsmittel.
 
-5. Kapitel: Bau und Ausrüstung von Anlagen für die Schiffahrt
+5. Kapitel: Bau und Ausrüstung von Anlagen für die Schifffahrt
 Art. 41
 
 Grundsatz
@@ -677,7 +665,7 @@ Personal
 gen werden.
 2 Das Departement regelt die Ausbildung, die Prüfung und die Voraussetzungen für
 
-den Einsatz des Schiffspersonals in öffentlichen Schiffahrtsunternehmen.
+den Einsatz des Schiffspersonals in öffentlichen Schifffahrtsunternehmen.
 Art. 44
 
 Besatzung
@@ -708,7 +696,7 @@ Rettungs- und Sicherheitsdienst
 
 und Schiffsführerinnen unverzüglich Hilfe zu leisten, wenn sie Notsignale oder die
 Notlage eines anderen Schiffes oder einer Person wahrnehmen.
-2 Die Schiffahrtsunternehmen müssen ihr Schiffspersonal im Rettungs- und Sicher-
+2 Die Schifffahrtsunternehmen müssen ihr Schiffspersonal im Rettungs- und Sicher-
 
 heitsdienst ausbilden, regelmässige Übungen durchführen und darüber Aufzeichnungen führen.
 3 Das Departement regelt den Rettungs- und Sicherheitsdienst.
@@ -737,25 +725,25 @@ einzustellen.
 
 Binnenschiffahrt
 
-2 Die
+2 Die öffentlichen Schifffahrtsunternehmen stellen für die Begegnung ihrer Kurs-
 
-öffentlichen Schiffahrtsunternehmen stellen für die Begegnung ihrer Kursschiffe bei unsichtigem Wetter Regeln auf. Bei Meinungsverschiedenheiten entscheidet das Bundesamt endgültig.
+schiffe bei unsichtigem Wetter Regeln auf. Bei Meinungsverschiedenheiten entscheidet das Bundesamt endgültig.
 
 7. Kapitel: Instandhaltung
 Art. 49
 
 Grundsatz
 
-Die Schiffahrtsunternehmen müssen ihre Schiffe und Anlagen so instand halten und
+Die Schifffahrtsunternehmen müssen ihre Schiffe und Anlagen so instand halten und
 erneuern, dass die Betriebssicherheit jederzeit gewährleistet ist.
 Art. 50
 
 Kontrollen, Prüfungen und Schiffsbuch
 
-1 Die öffentlichen Schiffahrtsunternehmen sorgen für die termin- und fachgerechte
+1 Die öffentlichen Schifffahrtsunternehmen sorgen für die termin- und fachgerechte
 
 Durchführung der vorgeschriebenen Kontrollen und Prüfungen.
-2 Für jedes Schiff eines öffentlichen Schiffahrtsunternehmens ist ein Schiffsbuch zu
+2 Für jedes Schiff eines öffentlichen Schifffahrtsunternehmens ist ein Schiffsbuch zu
 
 führen, in dem die Ergebnisse der vorgeschriebenen Kontrollen und Prüfungen sowie die Instandhaltungsarbeiten und Renovationen einzutragen sind. Einzutragen
 sind ebenfalls technische Betriebsstörungen und die im Anschluss daran getroffenen
@@ -764,11 +752,11 @@ Art. 51
 
 Massnahmen bei Mängeln
 
-1 Die öffentlichen Schiffahrtunternehmen müssen Schiffe, die den Sicherheitsanfor-
+1 Die öffentlichen Schifffahrtunternehmen müssen Schiffe, die den Sicherheitsanfor-
 
 derungen nicht mehr genügen, aus dem Verkehr ziehen. Das Bundesamt kann den
 Betrieb solcher Schiffe beschränken oder verbieten und den Schiffsausweis einziehen.
-2 Die öffentlichen Schiffahrtsunternehmen dürfen Landungsanlagen, die keine aus-
+2 Die öffentlichen Schifffahrtsunternehmen dürfen Landungsanlagen, die keine aus-
 
 reichende Sicherheit mehr bieten, nicht weiter bedienen. Das Bundesamt kann solche Anlagen sperren.
 
@@ -778,14 +766,14 @@ Art. 52
 Transportvertrag
 
 Für den Transportvertrag gelten die Vorschriften des Transportgesetzes vom
-4. Oktober 198518 sowie der Transportverordnung vom 5. November 198619.
+4. Oktober 198519 sowie der Transportverordnung vom 5. November 198620.
 Art. 53
 
 Beschwerden
 
 Gegen Verfügungen des Bundesamtes kann Beschwerde geführt werden. Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
-18
 19
+20
 
 12
 
@@ -802,7 +790,7 @@ Strafbestimmungen
 
 Widerhandlungen gegen die Vorschriften dieser Verordnung und die gestützt darauf
 erlassenen Ausführungsbestimmungen und Verfügungen werden nach Artikel 48 des
-Bundesgesetzes vom 3. Oktober 197520 über die Binnenschiffahrt bestraft.
+Bundesgesetzes vom 3. Oktober 197521 über die BinnenSchifffahrt bestraft.
 
 9. Kapitel: Schlussbestimmungen
 Art. 55
@@ -814,12 +802,12 @@ Art. 56
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 9. August 197221 über die konzessions- und bewilligungspflichtige Schiffahrt wird wie folgt geändert:
+1. Die Verordnung vom 9. August 197222 über die konzessions- und bewilligungspflichtige Schifffahrt wird wie folgt geändert:
 Art. 1 Abs. 1
 ...
 Art. 29–47 und 56 Abs. 2
 Aufgehoben
-2. Die Verordnung vom 8. November 197822 über die Schiffahrt auf schweizerischen Gewässern wird wie folgt geändert:
+2. Die Verordnung vom 8. November 197823 über die Schifffahrt auf schweizerischen Gewässern wird wie folgt geändert:
 Art. 42a
 ...
 Anhang 7, Muster 3 erhält die Fassung gemäss Beilage
@@ -835,9 +823,9 @@ stellt wurden, behalten ihre Gültigkeit.
 2 Die Vorschriften über Bau und Ausrüstung von Schiffen finden auf Schiffe, die
 
 beim Inkrafttreten dieser Verordnung bereits in Betrieb sind, grundsätzlich keine
-Anwendung. Das Departement legt in den Ausführungsbestimmungen die Ausnah20
-21
+Anwendung. Das Departement legt in den Ausführungsbestimmungen die Ausnah21
 22
+23
 
 SR 747.201
 [AS 1972 1691, 1974 1976, 1987 1052 Art. 52 Bst. d, 1988 1223 Art. 42 Abs. 2, 1996
