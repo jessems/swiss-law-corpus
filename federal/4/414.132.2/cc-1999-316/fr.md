@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/316"
 title: "Ordonnance générale du 10 août 1999 sur le contrôle des études à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL)"
 lang: "fr"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/316/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-316-20001001-fr-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/316/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-316-20011001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance générale
 sur le contrôle des études à l’Ecole polytechnique fédérale
 de Lausanne
 (Ordonnance sur le contrôle des études à l’EPFL)
-du 10 août 1999 (Etat le 19 décembre 2000)
+du 10 août 1999 (Etat le 9 octobre 2001)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne,
 vu l’art. 28, al. 4, let. a, de la loi du 4 octobre 1991 sur les EPF1;
@@ -469,16 +469,18 @@ la note est égale ou supérieure à 4 restent acquis.
 
 5
 
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000, en vigueur
-depuis le 1er oct. 2000 (RO 2000 2857).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000, en
+vigueur depuis le 1er oct. 2000 (RO 2000 2857).
 
 7
 
 414.132.2
 
-Art. 27
-
 Haute école
+
+5 La moyenne est exigée pour chaque bloc. Aucune compensation entre les moyennes obtenues pour chaque bloc n'est admise.6
+
+Art. 27
 
 Conditions de réussite
 
@@ -543,12 +545,20 @@ Art. 30
 Livrets des cours
 
 Les livrets des cours publiés par les départements indiquent:
+a.
+
+6
 
 8
 
-a.
-
 le contenu de chaque matière;
+
+Introduit par le ch. I de l’O de la Direction de l’EPFL du 21 mai 2001, en vigueur depuis
+le 1er oct. 2001 (RO 2001 2408).
+
+Contrôle des études à l'EPFL
+
+414.132.2
 
 b.
 
@@ -559,11 +569,7 @@ c.
 
 les conditions liées aux préalables.
 
-Contrôle des études à l'EPFL
-
 Art. 31
-
-414.132.2
 
 Nature du contrôle
 
@@ -600,9 +606,12 @@ Rattrapage
 1 L’étudiant qui a échoué dans deux branches au plus, peut participer à une session
 
 de rattrapage, organisée par le président de la commission d’enseignement de la section concernée:
+
+7
+
 a.
 
-...6
+...7
 
 b.
 
@@ -625,19 +634,17 @@ f.
 
 s’il a échoué dans les branches de diplôme.
 
-2 Une branche peut être examinée une seule fois en session de rattrapage.
-3 Le président de la commission d’enseignement propose les branches pouvant faire
-l’objet d’un rattrapage à la conférence des notes.
-
-6
-
-Abrogée par le ch. I de l'O de la Direction de l'EPFL du 22 mai 2000 (RO 2000 2857).
+Abrogée par le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000 (RO 2000 2857).
 
 9
 
 414.132.2
 
 Haute école
+
+2 Une branche peut être examinée une seule fois en session de rattrapage.
+3 Le président de la commission d’enseignement propose les branches pouvant faire
+l’objet d’un rattrapage à la conférence des notes.
 
 Chapitre 4
 
@@ -692,11 +699,6 @@ Diplôme et titre
 
 travail lui-même reçoit, en plus de la décision mentionnée à l’art. 17, un diplôme
 muni du sceau de l’EPFL.
-2 Le diplôme mentionne le nom du diplômé, le titre décerné ainsi qu’une éventuelle
-orientation particulière; il est signé par le président de l’EPFL, par le vice-président
-et directeur de la formation de l’EPFL, ainsi que par le chef du département ou le
-président du conseil de la section concernée.
-3 L’étudiant diplômé est autorisé à porter l’un des titres suivants:
 
 10
 
@@ -704,35 +706,58 @@ président du conseil de la section concernée.
 
 Contrôle des études à l'EPFL
 
+2 Le diplôme mentionne le nom du diplômé, le titre décerné ainsi qu’une éventuelle
+orientation particulière; il est signé par le président de l’EPFL, par le vice-président
+et directeur de la formation de l’EPFL, ainsi que par le chef du département ou le
+président du conseil de la section concernée.
+3 L’étudiant diplômé est autorisé à porter l’un des titres suivants:
+
 en Génie civil
-en Génie rural,
-environnement et mensuration
-en Génie mécanique
-en Microtechnique
-en Electricité
-en Systèmes de communication
-en Physique
-en Chimie
-en Mathématiques
-en Informatique
-en Matériaux
-en Architecture
 
 ingénieur civil (ing. civ. dipl. EPF)
-ingénieur du génie rural (ing. gén. rur. dipl.
-EPF)
+
+en Génie rural,
+ingénieur du génie rural
+environnement et mensuration (ing. gén. rur. dipl. EPF)
+en Génie mécanique
+
 ingénieur mécanicien (ing. méc. dipl. EPF)
-ingénieur en microtechnique (ing. microtechn.
-dipl. EPF)
+
+en Microtechnique
+
+ingénieur en microtechnique
+(ing. microtechn. dipl. EPF)
+
+en Electricité
+
 ingénieur électricien (ing. él. dipl. EPF)
-ingénieur en systèmes de communication
+
+en Systèmes de communication ingénieur en systèmes de communication
 (ing. sys. com. dipl. EPF)
+en Physique
+
 ingénieur physicien (ing. phys. dipl. EPF)
+
+en Chimie
+
 ingénieur chimiste (ing. chim. dipl. EPF)
+chimiste (chim. dipl. EPF)8
+
+en Mathématiques
+
 ingénieur mathématicien (ing. math. dipl. EPF)
+
+en Informatique
+
 ingénieur informaticien (ing. info. dipl. EPF)
+
+en Matériaux
+
 ingénieur en science des matériaux
 (ing. sc. mat. dipl. EPF)
+
+en Architecture
+
 architecte (arch. dipl. EPF)
 
 Chapitre 5
@@ -743,7 +768,7 @@ Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance générale du 16 juin 1997 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne7 est abrogée.
+L’ordonnance générale du 16 juin 1997 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne9 est abrogée.
 Art. 42
 
 Dispositions transitoires
@@ -751,20 +776,24 @@ Dispositions transitoires
 Les étudiants qui se présentent à la session extraordinaire des examens propédeutiques au printemps 1999 et les étudiants qui accomplissent leur travail pratique de
 diplôme lors de l’année académique 1998-1999 sont notés selon le barème de 10, la
 moyenne étant de 6.
-Art. 43
 
-Entrée en vigueur
+8
+9
 
-La présente ordonnance entre en vigueur le 15 août 1999.
-
-7
-
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 21 mai 2001, en vigueur
+depuis le 1er oct. 2001 (RO 2001 2408).
 Non publiée au RO.
 
 11
 
 414.132.2
 
-12
+Art. 43
 
 Haute école
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 15 août 1999.
+
+12
