@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/458"
 title: "Ordinanza del 20 settembre 1999 concernente la durata dell'obbligo di prestare servizio militare, i servizi d'istruzione nonché le promozioni e mutazioni nell'esercito (Ordinanza sui servizi d'istruzione, OSI)"
 short: "OSI"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/458/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-458-20020101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/458/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-458-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ le promozioni e mutazioni nell’esercito
 512.21
 
 (Ordinanza sui servizi d’istruzione, OSI)
-del 20 settembre 1999 (Stato 18 settembre 2001)
+del 20 settembre 1999 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 6, 13 capoversi 3 e 5, 24 capoverso 2, 41
@@ -63,15 +63,15 @@ a.
 
 agli Svizzeri soggetti all’obbligo di prestare servizio militare;
 
-b.
-
-agli Svizzeri e alle Svizzere che si annunciano volontariamente al reclutamento e soggetti in seguito all’obbligo di prestare servizio militare;
+b.3 agli Svizzeri e alle Svizzere che si annunciano volontariamente per il servizio militare e soggetti in seguito all’obbligo di prestare servizio militare;
 
 RU 1999 2903
 1
 RS 510.10
 2
 RS 520.1
+3
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
 
 1
 
@@ -129,7 +129,7 @@ difesa, della protezione della popolazione e dello sport (DDPS), per il servizio
 d’appoggio, non dispongano altrimenti.
 4 Nella presente ordinanza, i capi delle frazioni dello stato maggiore dell’esercito, il
 
-comandante del gruppo d’impiego d’aviazione, il comandante del servizio di manutenzione delle Forze aeree, i comandanti delle regioni Telecom, il comandante del comando di città, i presidenti dei tribunali militari e i comandanti delle piazze di mobilitazione soggiacciono allo stesso diritto applicabile ai comandanti di reggimento.3
+comandante del gruppo d’impiego d’aviazione, il comandante del servizio di manutenzione delle Forze aeree, i comandanti delle regioni Telecom, il comandante del comando di città, i presidenti dei tribunali militari e i comandanti delle piazze di mobilitazione soggiacciono allo stesso diritto applicabile ai comandanti di reggimento.4
 5 Le forme maschili usate nella presente ordinanza, come «militare», «aspirante»,
 «comandante», «superiore» ecc. comprendono sia i militari donne, sia i militari uomini.
 
@@ -150,7 +150,7 @@ Durata regolamentare
 
 l’articolo 13 capoverso 2 della legge militare.
 
-3
+4
 
 2
 
@@ -161,8 +161,9 @@ Ordinanza sui servizi d’istruzione
 
 512.21
 
-2 Chi è reclutato nell’anno civile in cui compie 20 anni, o più tardi, è soggetto
-all’obbligo di prestare servizio militare dalla data del reclutamento.
+2 Chi è reclutato per la prima volta nell’anno civile in cui compie i 20 anni, o più
+tardi, è soggetto all’obbligo di prestare servizio militare dalla data delle giornate di
+reclutamento.5
 3 Per i capitani in funzioni speciali o con particolari capacità secondo l’appendice 2,
 
 l’obbligo di prestare servizio militare dura fino alla fine dell’anno in cui compiono
@@ -213,8 +214,10 @@ fine dell’anno in cui compiono 52 anni possono essere ulteriormente impiegati,
 il loro consenso scritto, se nella loro funzione militare forniscono servizi importanti
 all’esercito, alla riserva di personale, agli stati maggiori del Consiglio federale o ad
 altri settori della difesa integrata e se sono necessari per tali prestazioni.
-2 Le persone che possono essere ulteriormente impiegate dopo l’adempimento
-dell’obbligo di prestare servizio militare sono indicate nell’appendice 3 sezione 2.
+
+5
+
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
 
 3
 
@@ -222,6 +225,8 @@ dell’obbligo di prestare servizio militare sono indicate nell’appendice 3 se
 
 Istruzione e avanzamento
 
+2 Le persone che possono essere ulteriormente impiegate dopo l’adempimento
+dell’obbligo di prestare servizio militare sono indicate nell’appendice 3 sezione 2.
 3 Esse possono continuare a essere impiegate al massimo sino alla fine dell’anno in
 cui compiono 65 anni.
 
@@ -418,11 +423,10 @@ nel modello d’eccezione:
 50 giorni in due anni, di cui in corsi tatticotecnici, corsi preparatori dei quadri e corsi di
 ripetizione al massimo 38 giorni in due anni.
 
-2 I candidati ufficiali di stato maggiore generale e gli ufficiali di stato maggiore ge-
-
-nerale possono, nell’ambito dei servizi di perfezionamento della truppa, essere
+2 I candidati ufficiali di stato maggiore generale e gli ufficiali di stato maggiore generale possono, nell’ambito dei servizi di perfezionamento della truppa, essere
 chiamati a prestare annualmente 30 giorni di servizio oppure 60 giorni di servizio in
 un periodo di due anni.
+
 Art. 15
 
 Regolamentazioni speciali
@@ -549,10 +553,8 @@ ni di servizio, possono essere tenuti a prestare servizi straordinari in occasio
 servizi d’istruzione delle formazioni, nonché nei corsi e negli esercizi di stato maggiore degli stati maggiori delle Grandi Unità, se l’effettivo necessario di ufficiali in
 questi corsi ed esercizi non è assicurato.
 2 Dopo il compimento del totale obbligatorio di giorni di servizio, i capitani e gli
-
 ufficiali superiori possono, nell’ambito di servizi straordinari, essere obbligati a prestare servizi d’istruzione da compiere come condizione di mutazione per l’ottenimento di una nuova funzione, ma che non comportano un avanzamento di grado.
 3 I servizi d’istruzione che devono essere effettuati dagli ufficiali con la funzione di
-
 capitano o di ufficiale superiore per ottenere un grado superiore fanno parte dell’obbligo di servizio straordinario secondo il presente capitolo, se l’ufficiale ha già compiuto il totale obbligatorio di giorni di servizio per il grado superiore.
 4 Non possono essere obbligati a prestare servizi straordinari:
 
@@ -705,7 +707,7 @@ Compimento dei servizi d’istruzione
 1 Il capo delle Forze terrestri stabilisce nel piano pluriennale dei servizi con appen-
 
 dice annuale i dati di base per la pianificazione dell’istruzione relativa ai servizi
-d’istruzione di base e ai servizi di perfezionamento della truppa.4
+d’istruzione di base e ai servizi di perfezionamento della truppa.6
 2 D’intesa con lo Stato maggiore generale o le Forze aeree, le Forze terrestri:
 
 a.
@@ -726,9 +728,9 @@ ordinano, in casi eccezionali, il frazionamento di scuole e corsi, segnatamente 
 servizio determinate formazioni o loro parti prima o licenziarle dopo la data indicata
 nella tabella delle scuole e dei corsi. Le persone soggette all’obbligo di prestare servizio militare interessate devono essere informate il più presto possibile dai comandanti di truppa.
 4 Per la preparazione di scuole e corsi, i quadri possono essere chiamati in servizio
-
 al massimo cinque giorni prima, a condizione che il numero di giorni prescritto per
 ogni servizio d’istruzione secondo le tabelle delle scuole e dei corsi non sia superato.
+
 Art. 26
 
 Esenzione dal servizio d’istruzione per i militari donne
@@ -736,7 +738,7 @@ Esenzione dal servizio d’istruzione per i militari donne
 1 Su richiesta scritta debitamente motivata, i militari donne possono essere esentati
 
 dal servizio d’istruzione:
-4
+6
 
 10
 
@@ -967,7 +969,7 @@ di giorni prestati.
 
 2 Nel servizio d’istruzione delle formazioni, la notifica della decisione di licenzia-
 
-mento, che in ogni caso deve avvenire per scritto, compete al comandante immediatamente superiore sotto i cui ordini la persona interessata presta il servizio; negli altri servizi d’istruzione, al comandante di scuola o di corso.5
+mento, che in ogni caso deve avvenire per scritto, compete al comandante immediatamente superiore sotto i cui ordini la persona interessata presta il servizio; negli altri servizi d’istruzione, al comandante di scuola o di corso.7
 3 Se viene sporto reclamo, il licenziamento può essere differito fino alla decisione
 
 della prima istanza.
@@ -994,7 +996,7 @@ Ordine del computo dei corsi d’istruzione delle formazioni
 Se le persone soggette all’obbligo di prestare servizio militare assolvono più di un
 servizio d’istruzione delle formazioni in un anno civile, i servizi sono computati secondo l’ordine seguente:
 
-5
+7
 
 14
 
@@ -1136,9 +1138,9 @@ Ricupero di servizi non compiuti
 
 funzione, il periodo d’istruzione mancato dev’essere ricuperato.
 2 In casi particolari, l’ispettore o il direttore competente per l’istruzione dei militari
-
 che devono ricuperare un servizio può ordinare che il servizio venga ricuperato in
 un altro periodo d’istruzione.
+
 Art. 43
 
 Periodo del ricupero
@@ -1153,7 +1155,6 @@ periodo del servizio di ricupero.
 l’articolo 45 capoverso 2 lettere a e b nonché secondo gli articoli 44, 45 e 59 della
 legge militare.
 4 I sottufficiali superiori e gli ufficiali incorporati in formazioni che svolgono servizi
-
 d’istruzione delle formazioni annuali, possono essere chiamati a compiere un servizio di ricupero nello stesso anno in cui sono chiamati al servizio d’istruzione ordinario della formazione; per contro, questa disposizione può essere applicata ai soldati,
 agli appuntati, ai caporali e ai sergenti soltanto se hanno mancato un servizio
 d’istruzione della formazione per differimento del servizio.
@@ -1199,11 +1200,8 @@ c.
 quando parecchie prestazioni di servizio coincidono totalmente o in parte e
 non possono essere considerate compiute a causa del loro adempimento parziale;
 
-d.
-
-quando mancano le piazze per l’istruzione nelle scuole reclute estive per le
-reclute del 20° anno d’età.
-
+d.8 quando mancano le piazze per l’istruzione nelle scuole reclute per le reclute
+del 20° anno d’età.
 3 Quando diversi servizi secondo il capoverso 2 lettera c coincidono, viene differito
 
 il servizio d’istruzione delle formazioni.
@@ -1224,7 +1222,9 @@ due mesi prima dell’inizio del servizio.
 studenti allegano una dichiarazione della direzione della scuola o del suo incaricato.
 La dichiarazione deve menzionare inequivocabilmente la possibilità di portare pregiudizio alla continuazione con profitto degli studi in caso di assenza prolungata. I
 certificati medici sono da allegare in busta chiusa.
-3 L’ordine di marcia non deve essere allegato alla domanda di differimento del servizio; esso rimane valido.
+8
+
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
 
 17
 
@@ -1232,6 +1232,7 @@ certificati medici sono da allegare in busta chiusa.
 
 Istruzione e avanzamento
 
+3 L’ordine di marcia non deve essere allegato alla domanda di differimento del servizio; esso rimane valido.
 4 L’autorità decisionale può chiedere al richiedente ulteriori giustificativi.
 5 La domanda deve inoltre contenere:
 
@@ -1243,9 +1244,7 @@ b.
 
 l’indicazione del periodo durante il quale il richiedente può assolvere il servizio.
 
-6 Le domande di differimento presentate soltanto nelle ultime due settimane prece-
-
-denti l’inizio del servizio e che non possono più essere trattate dall’unità amministrativa competente sono trasmesse direttamente al comandante immediatamente superiore sotto gli ordini del quale il richiedente deve prestare servizio; sono fatte salve le regolamentazioni particolari per i membri delle formazioni d’allarme nonché
+6 Le domande di differimento presentate soltanto nelle ultime due settimane precedenti l’inizio del servizio e che non possono più essere trattate dall’unità amministrativa competente sono trasmesse direttamente al comandante immediatamente superiore sotto gli ordini del quale il richiedente deve prestare servizio; sono fatte salve le regolamentazioni particolari per i membri delle formazioni d’allarme nonché
 per la chiamata di sottufficiali superiori e ufficiali ai corsi d’istruzione di base.
 7 Il comandante esamina e decide se può bastare un congedo personale nei limiti
 della durata autorizzata o se è necessario il licenziamento.
@@ -1280,11 +1279,8 @@ Direttive per la decisione
 
 do esistono motivi impellenti oppure se il rifiuto è inaccettabile per le persone soggette all’obbligo di prestare servizio militare o per il loro datore di lavoro.
 2 Di regola, le domande intese ad anticipare la scuola reclute per motivi inerenti alla
-
 formazione civile devono essere accolte.
-3 Per tutte le domande concernenti i servizi d’istruzione delle formazioni non con-
-
-template dalle disposizioni del capoverso 5 o dell’articolo 52 occorre, se del caso,
+3 Per tutte le domande concernenti i servizi d’istruzione delle formazioni non contemplate dalle disposizioni del capoverso 5 o dell’articolo 52 occorre, se del caso,
 chiedere la collaborazione del comandante della formazione d’incorporazione del
 militare interessato.
 
@@ -1549,9 +1545,7 @@ b.
 
 il consenso scritto del datore di lavoro concernente il compimento del servizio volontario da parte del militare interessato.
 
-4 Gli organi giusta il capoverso 1 si pronunciano sulle domande e comunicano la lo-
-
-ro decisione per scritto al richiedente; il rifiuto dev’essere motivato e provvisto
+4 Gli organi giusta il capoverso 1 si pronunciano sulle domande e comunicano la loro decisione per scritto al richiedente; il rifiuto dev’essere motivato e provvisto
 dell’indicazione della possibilità di un unico riesame.
 5 Essi comunicano la loro decisione ai comandanti delle formazioni d’incorporazione dei militari.
 
@@ -1574,7 +1568,6 @@ vizio militare e i volontari presentano una domanda scritta al comandante dirett
 
 del servizio.
 3 Le domande devono essere motivate e firmate dal richiedente; eventuali mezzi di
-
 prova sono da allegare alla domanda.
 
 22
@@ -1676,20 +1669,22 @@ Art. 60
 
 Scuola reclute
 
-1 Gli uomini soggetti all’obbligo di prestare servizio militare assolvono la scuola re-
+1 Le persone soggette all’obbligo di prestare servizio militare assolvono la scuola re-
 
-clute nell’anno in cui compiono il 20° anno di età; le donne soggette all’obbligo di
-prestare servizio militare, d’intesa con l’organo incaricato dell’amministrazione,
-possono assolverla già nell’anno del reclutamento o più tardi.
+clute nell’anno in cui compiono il 20° anno di età.9
 2 Le persone naturalizzate e reclutate nel loro 20° anno di età o più tardi, assolvono
 
 la scuola reclute nell’anno che segue quello della loro naturalizzazione.
-3 Le persone reclutate anticipatamente possono assolvere la scuola reclute nell’anno
+3 Le
 
-in cui compiono i 18 o i 19 anni.
-4 Gli uomini soggetti all’obbligo di prestare servizio militare reclutati nel loro 19°
-anno di età o prima, possono differire la scuola reclute al più tardi fino all’anno in
-cui compiono i 23 anni.
+persone reclutate anticipatamente possono assolvere la scuola reclute già
+nell’anno in cui compiono il 19° anno di età.10
+4 Le persone soggette all’obbligo
+
+di prestare servizio militare reclutate nel loro
+19° anno di età possono differire la scuola reclute al più tardi fino all’anno in cui
+compiono i 23 anni.11
+
 5 Le persone soggette all’obbligo di prestare servizio militare che non hanno ancora
 assolto la scuola reclute alla fine dell’anno in cui compiono il 27° anno di età, non
 devono più assolverla; con il loro consenso, possono però ancora assolverla entro la
@@ -1711,7 +1706,6 @@ Servizi d’istruzione di base dei quadri
 assolvono il servizio d’istruzione per il grado superiore entro due anni dalla data
 dell’approvazione della proposta d’avanzamento.
 2 Di regola, i caporali, i furieri, i sergenti maggiori e i tenenti assolvono il servizio
-
 pratico del loro grado direttamente dopo il servizio d’istruzione per il grado superiore, al più tardi però entro tre anni dalla data della promozione.
 3 Il servizio pratico che le persone soggette all’obbligo di prestare servizio militare
 devono compiere secondo la presente ordinanza viene assolto:
@@ -1729,10 +1723,17 @@ conformemente alle istruzioni del Gruppo del personale, d’intesa con gli organ
 
 a.
 
+9
+10
+11
+
 24
 
 per le persone soggette all’obbligo di prestare servizio militare dei Cantoni,
 escluse quelle alla lettera b: le autorità militari cantonali;
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
 
 Ordinanza sui servizi d’istruzione
 
@@ -1805,17 +1806,14 @@ d’eccezione). È fatta salva la regolamentazione speciale dell’articolo 15.
 
 Istruzione e avanzamento
 
-2 Secondo la loro incorporazione, il loro grado e la loro funzione, i soldati, gli ap-
-
-puntati e i sottufficiali prestano corsi di ripetizione fino al raggiungimento del totale
+2 Secondo la loro incorporazione, il loro grado e la loro funzione, i soldati, gli appuntati e i sottufficiali prestano corsi di ripetizione fino al raggiungimento del totale
 obbligatorio di giorni di servizio.
 3 I soldati, gli appuntati e i sottufficiali non sono più chiamati a servizi d’istruzione
 
 nell’ultimo anno del loro obbligo di prestare servizio militare; è fatta salva la chiamata per il ricupero di servizi d’istruzione differiti a richiesta della persona soggetta
 all’obbligo di prestare servizio militare.
-4 Di regola, gli ufficiali compiono tutti corsi della loro formazione fino al raggiun-
+4 Di regola, gli ufficiali compiono tutti corsi della loro formazione fino al raggiungimento del loro totale obbligatorio di giorni di servizio.
 
-gimento del loro totale obbligatorio di giorni di servizio.
 Art. 66
 
 Chiamata a servizi d’istruzione delle formazioni al di fuori
@@ -1860,7 +1858,6 @@ nel modello d’eccezione, al massimo cinque giorni per gli ufficiali.
 3 Se necessario, possono essere organizzati in due parti.
 4 Se necessario, i sottufficiali possono essere chiamati a corsi tattico-tecnici.
 5 Il DDPS può esonerare parzialmente o completamente determinati stati maggiori e
-
 funzioni dall’adempimento dei corsi tattico-tecnici.
 
 26
@@ -1925,14 +1922,14 @@ e.
 
 i controlli e le promozioni.
 
-Capitolo 4: Altri servizi della truppa6
+Capitolo 4: Altri servizi della truppa12
 Art. 71
 1 Per le visite di scuole, corsi ed esercitazioni, per i controlli in scuole, corsi ed eser-
 
 cizi, per la ricognizione per il corso preparatorio dei quadri e il corso di ripetizione,
 per il controllo di impianti, per i rapporti, i servizi d’arbitraggio nonché per il trapasso del comando possono inoltre essere chiamati:
 
-6
+12
 
 a.
 
@@ -1976,7 +1973,6 @@ simo di 26 giorni di servizio.
 Capitolo 5: Servizio unico
 Art. 72
 1 In deroga alla presente ordinanza, le reclute, i soldati, i sottufficiali e gli ufficiali
-
 subalterni possono essere chiamati a prestare un servizio in una sola volta di 300
 giorni (servizio unico). Si tratta di un servizio volontario per un numero limitato di
 militari computato sul totale obbligatorio di giorni di servizio.
@@ -2117,9 +2113,8 @@ il candidato è idoneo alla nuova funzione e adempie le condizioni richieste.
 3 Il fabbisogno è determinato nelle tabelle dell’effettivo regolamentare. Il Gruppo
 
 del personale stabilisce annualmente il fabbisogno di candidati per le singole funzioni di quadro.
-4 Per valutare l’attitudine di un candidato sono consultati i diretti superiori di servi-
+4 Per valutare l’attitudine di un candidato sono consultati i diretti superiori di servizio e tecnici.
 
-zio e tecnici.
 Art. 79
 
 Assegnazione, approvazione e annullamento di proposte
@@ -2135,9 +2130,8 @@ poste che non possono approvare o mantenere.
 4 Nel caso di una condanna per mancata entrata in servizio d’istruzione per un grado
 
 superiore, anche i tribunali di divisione della giustizia militare possono, eccezionalmente, annullare una proposta.
-5 Le Forze terrestri emanano le istruzioni concernenti la procedura in materia di pro-
+5 Le Forze terrestri emanano le istruzioni concernenti la procedura in materia di proposte.
 
-poste.
 Art. 80
 
 Controllo
@@ -2147,8 +2141,8 @@ Controllo
 ciale, di sottufficiale superiore e di tenente tengono un controllo delle proposte per
 l’istruzione a un grado superiore o a una nuova funzione.
 2 Per gli ufficiali, la competenza per il controllo incombe ai comandanti delle Grandi
-
 Unità o al superiore competente per il trattamento degli affari del personale.
+
 Art. 81
 
 Approvazione della chiamata
@@ -2207,10 +2201,10 @@ grado superiore e le ulteriori condizioni particolari per la promozione sono sta
 nell’appendice 5.
 2 Nelle funzioni di aiuti di comando, la promozione è consentita soltanto al grado
 
-immediatamente superiore.7
+immediatamente superiore.13
 3 Può essere promosso alto ufficiale soltanto chi ha rivestito un grado di ufficiale du-
 
-rante almeno sei anni.8
+rante almeno sei anni.14
 4 Nelle funzioni di ufficiale in seno allo stato maggiore dell’esercito, eccettuate le
 funzioni di comandante e le funzioni del reggimento di quartiere generale, è possibile essere promossi al massimo due volte.
 5 Nelle funzioni della riserva di personale è possibile una sola promozione.
@@ -2221,8 +2215,8 @@ Eccezioni
 
 1 In casi particolari, può essere promosso anche un militare che non adempie tutte le
 
-condizioni particolari per la promozione secondo la presente ordinanza. Le condi7
-8
+condizioni particolari per la promozione secondo la presente ordinanza. Le condi13
+14
 
 Nuovo testo giusta il n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2001 190).
@@ -2262,15 +2256,9 @@ Data della promozione
 
 di ufficiale di stato maggiore generale ha luogo alla fine dell’ultimo servizio che
 dev’essere prestato per la promozione.
-2 Le promozioni secondo il capoverso 1 hanno effetto dal giorno seguente il licen-
-
-ziamento e sono iscritte con questa data nel libretto di servizio e nei controlli.
-3 La promozione ai gradi di capitano, di maggiore, di tenente colonnello e di colon-
-
-nello ha luogo, di regola, ogni trimestre.
-4 La promozione ai gradi di tenente colonnello e di colonnello con funzione di co-
-
-mandante di reggimento ha luogo il 1° gennaio o il 1° luglio.
+2 Le promozioni secondo il capoverso 1 hanno effetto dal giorno seguente il licenziamento e sono iscritte con questa data nel libretto di servizio e nei controlli.
+3 La promozione ai gradi di capitano, di maggiore, di tenente colonnello e di colonnello ha luogo, di regola, ogni trimestre.
+4 La promozione ai gradi di tenente colonnello e di colonnello con funzione di comandante di reggimento ha luogo il 1° gennaio o il 1° luglio.
 5 La data della promozione ad alto ufficiale superiore è stabilita secondo le neces-
 
 sità.
@@ -2288,7 +2276,6 @@ Brevetto
 
 non è rilasciato alcun brevetto.
 2 Il brevetto contiene la data della promozione, il grado e, per la promozione fino e
-
 compreso il grado di colonnello, l’appartenenza allo Stato maggiore generale,
 l’Arma o il servizio ausiliario.
 3 Il brevetto è rilasciato:
@@ -2331,7 +2318,7 @@ le disposizioni sui controlli militari.
 
 l’assunzione di una funzione, può nondimeno essere promosso, sempre che si impegni per scritto nei confronti del comandante della Grande Unità o del superiore a lui
 equiparato, ad assolvere l’istruzione tecnica entro due anni dall’assunzione della
-funzione.9
+funzione.15
 Art. 89
 
 Competenze nel caso di nuove incorporazioni e di trasferimenti
@@ -2351,7 +2338,7 @@ Conferimento di un comando o di una funzione ad interim
 1 Il sottufficiale o l’ufficiale che non adempie tutte le condizioni per l’assunzione di
 
 un comando o di una funzione, oppure per il quale esiste un motivo per conferirgli il
-comando o la funzione soltanto provvisoriamente, è impiegato ad interim.10
+comando o la funzione soltanto provvisoriamente, è impiegato ad interim.16
 2 Il conferimento di un comando o una funzione ad interim non dà diritto né a
 un’assegnazione definitiva, né ad essere chiamato al servizio d’istruzione per un
 grado superiore o per una nuova funzione.
@@ -2363,8 +2350,8 @@ Esercizio di un comando o di una funzione in sostituzione
 Se un comando o una funzione non può più essere esercitato temporaneamente da
 un militare, il comandante della Grande Unità, il superiore competente per il trattamento degli affari del personale se si tratta di truppe d’armata, designa il sostituto.
 
-9
-10
+15
+16
 
 Introdotto dal n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2001 190).
 Nuovo testo giusta il n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
@@ -2388,7 +2375,6 @@ promosso durante questo periodo. Il compimento di un servizio d’istruzione per
 grado superiore o l’assunzione di una nuova funzione sono consentiti soltanto con
 l’approvazione del Gruppo del personale.
 2 In caso di desistenza dal procedimento penale, di assoluzione o di condanna a una
-
 multa o all’arresto repressivo, la promozione può aver luogo retroattivamente alla
 data prevista inizialmente.
 3 Un aspirante può prestare un servizio d’istruzione per un grado superiore, assu-
@@ -2489,7 +2475,7 @@ sergente.
 3 Le previste promozioni ai gradi di appuntato o di sergente devono essere sottopo-
 
 ste tempestivamente all’organo tenitore del controllo di corpo. Esso vieta la promozione, se le condizioni secondo l’articolo 82 non sono adempite.
-Art. 9711
+Art. 9717
 
 Doppio grado o grado multiplo
 
@@ -2507,7 +2493,7 @@ Assunzione di un nuovo comando o di una nuova funzione
 1 I sottufficiali e gli ufficiali che assumono un nuovo comando o una nuova fun-
 
 zione, devono compiere i servizi d’istruzione necessari secondo l’appendice 5.
-11
+17
 
 Nuovo testo giusta il n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2001 190).
@@ -2548,14 +2534,13 @@ Corpo degli istruttori, Squadra di vigilanza, Corpo della guardia
 delle fortificazioni
 
 1 I membri del Corpo degli istruttori, della Squadra di vigilanza e del Corpo della
-
 guardia delle fortificazioni devono adempiere le condizioni secondo la presente ordinanza per una promozione a un comando e una funzione dell’esercito.
 2 Se hanno insegnato singole materie nelle scuole, non devono più seguire i relativi
 servizi d’istruzione per una promozione o per l’assunzione di una funzione.
 3 Gli ufficiali di professione invece dei corsi di stato maggiore previsti possono
-
 compiere i rispettivi corsi di condotta e viceversa.
-Art. 100a12
+
+Art. 100a18
 
 Promozione al grado di aiutante sottufficiale
 
@@ -2566,12 +2551,11 @@ d’istruzione di base I presso la Scuola per sottufficiali di professione dell�
 senza ulteriori condizioni. Il conferimento di una funzione del grado di aiutante
 sottufficiale presso la truppa non è necessario.
 2 Essi prestano i servizi d’istruzione delle formazioni (SIF) nei primi sette anni di
-
 funzione (modello di base) o quattro anni di funzione (modello d’eccezione) come
 sottufficiale superiore, di regola, in qualità di furiere o sergente maggiore dell’unità
 di truppa.
 
-12
+18
 
 36
 
@@ -2586,7 +2570,7 @@ Ordinanza sui servizi d’istruzione
 
 d’istruzione delle formazioni come insegnanti della truppa conformemente alla loro
 formazione specifica di istruttore. La loro incorporazione militare si fonda sull’impiego.
-Art. 100b13
+Art. 100b19
 
 Promozione al grado di aiutante di stato maggiore
 
@@ -2594,7 +2578,7 @@ Promozione al grado di aiutante di stato maggiore
 
 promossi al grado di aiutante di stato maggiore dopo aver compiuto l’istruzione
 supplementare secondo le disposizioni dell’ordinanza del DDPS del 9 dicembre
-199614 sulla Scuola per sottufficiali di professione dell’esercito. Il conferimento di
+199620 sulla Scuola per sottufficiali di professione dell’esercito. Il conferimento di
 una funzione di aiutante di stato maggiore presso la truppa non è necessario.
 2 La promozione ha luogo ogni volta il 1° gennaio o il 1° luglio.
 3 I sottufficiali di professione promossi al grado di aiutanti di stato maggiore secon-
@@ -2606,7 +2590,7 @@ aeree.
 tecnici nonché nell’istruzione supplementare secondo il capoverso 1 sono computati
 fino a 45 giorni sul totale obbligatorio di giorni di servizio.
 
-Art. 100c15
+Art. 100c21
 
 Assistenti degli addetti alla difesa
 
@@ -2629,9 +2613,9 @@ dell’esercizio del loro incarico o della loro funzione all’estero.
 2 Alla fine dell’impiego o dell’esercizio dell’incarico o della funzione il conferimento del grado perde automaticamente la sua validità. I militari rivestono di nuovo
 il loro grado originario.
 
-13
-14
-15
+19
+20
+21
 
 Introdotto dal n. II 7 dell’all. all’O del 3 lug. 2001 concernente l’entrata in vigore della
 LPers per l’Amministrazione federale, in vigore dal 1° gen. 2002 (RS 172.220.111.2).
@@ -2788,8 +2772,8 @@ romano diventa capitano diacono e l’assistente pastorale capitano assistente p
 
 giorni al massimo.
 3 Nell’ambito dell’assistenza spirituale dell’esercito, il capo dello Stato maggiore
-
 generale disciplina:
+
 a.
 
 la missione e l’organizzazione dell’assistenza spirituale dell’esercito;
@@ -2897,13 +2881,11 @@ Istruzione e avanzamento
 2 Per i comandanti di reggimento la proposta è formulata dalla Direzione del DDPS.
 3 Oltre ai motivi e ai mezzi d’impugnazione, la decisione di rimozione dal comando
 o dalla funzione deve indicare le conseguenze secondo l’articolo 118.
-4 La decisione del comandante concernente la rimozione dal comando o dalla fun-
-
-zione di un sottufficiale può essere deferita al DDPS mediante ricorso amministrativo.
-5 Inoltre, la procedura è regolata dalla legge federale del 20 dicembre 196816 sulla
-
+4 La decisione del comandante concernente la rimozione dal comando o dalla funzione di un sottufficiale può essere deferita al DDPS mediante ricorso amministrativo.
+5 Inoltre, la procedura è regolata dalla legge federale del 20 dicembre 196822 sulla
 procedura amministrativa, quella concernente le autorità cantonali dal diritto cantonale; l’autorità cantonale statuente quale ultima istanza può parimenti revocare
 l’effetto sospensivo di un ricorso amministrativo indirizzatole o di un ricorso amministrativo contro la sua decisione.
+
 Art. 117
 
 Iscrizione nel libretto di servizio
@@ -2913,7 +2895,7 @@ Iscrizione nel libretto di servizio
 servizio soltanto quando essa è cresciuta in giudicato.
 2 La competenza per l’iscrizione nonché la sua forma si fondano sulle disposizioni
 
-sui controlli militari17.
+sui controlli militari23.
 
 Sezione 3: Esclusione dal servizio militare
 Art. 118
@@ -2921,7 +2903,7 @@ Art. 118
 
 cresciuta in giudicato relativa alla rimozione dal comando o dalla funzione.
 2 La decisione di esclusione è definitiva.
-3 L’esecuzione si fonda sulle disposizioni sui controlli militari18.
+3 L’esecuzione si fonda sulle disposizioni sui controlli militari24.
 
 Titolo sesto: Disposizioni finali
 Capitolo 1: Esecuzione e abrogazione del diritto previgente
@@ -2933,12 +2915,11 @@ Esecuzione
 
 ricati dell’esecuzione della presente ordinanza ed emanano le istruzioni necessarie.
 2 Alla Cancelleria federale e al Dipartimento federale di giustizia e polizia incombe
-
 l’esecuzione nell’ambito dei loro stati maggiori.
 
-16
-17
-18
+22
+23
+24
 
 42
 
@@ -2957,49 +2938,49 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 24 agosto 199419 sulla durata dell’obbligo di prestare servizio militare (ODOM);
+l’ordinanza del 24 agosto 199425 sulla durata dell’obbligo di prestare servizio militare (ODOM);
 
 b.
 
-l’ordinanza del 31 agosto 199420 sui servizi d’istruzione (OSI);
+l’ordinanza del 31 agosto 199426 sui servizi d’istruzione (OSI);
 
 c.
 
-l’ordinanza del 24 agosto 199421 sull’adempimento dei servizi d’istruzione
+l’ordinanza del 24 agosto 199427 sull’adempimento dei servizi d’istruzione
 (OASI);
 
 d.
 
-l’ordinanza del 24 agosto 199422 sulle promozioni e mutazioni nell’esercito
+l’ordinanza del 24 agosto 199428 sulle promozioni e mutazioni nell’esercito
 (OPME).
 
 Capitolo 2: Modifica del diritto vigente
-Art. 12123
+Art. 12129
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 7 dicembre 1998 24 sui controlli militari (OCM)
+1. Ordinanza del 7 dicembre 1998 30 sui controlli militari (OCM)
 Art. 66 cpv. 2
 ...
 Art. 120a
 ...
 Appendice 2
 ...
-2. Ordinanza del 21 novembre 1990 25 concernente il Corpo degli istruttori
+2. Ordinanza del 21 novembre 1990 31 concernente il Corpo degli istruttori
 Art. 35a
 ...
 Art. 36b cpv. 3 e 4
 ...
-19
-20
-21
-22
-23
-24
 25
+26
+27
+28
+29
+30
+31
 
-RU 1994 2894, 1998 1430
-RU 1994 2907, 1996 1182, 1997 143, 1998 1587
-RU 1994 2951, 1995 702 5338, 1997 244 2826, 1999 1295
-RU 1995 290, 1996 399, 1997 347, 1998 1866
+[RU 1994 2894, 1998 1430]
+[RU 1994 2907, 1996 1182, 1997 143, 1998 1587]
+[RU 1994 2951, 1995 702 5338, 1997 244 2826, 1999 1295]
+[RU 1995 290, 1996 399, 1997 347, 1998 1866]
 Nuovo testo giusta il n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2001 190).
 RS 511.22. Le modificazioni qui appresso sono inserite nell’O menzionata.
@@ -3047,7 +3028,6 @@ Adempimento dei servizi d’istruzione di base
 
 disposizioni applicabili a Esercito 61 (secondo il diritto previgente) compiono soltanto la durata rimanente dei servizi secondo il nuovo diritto, sempreché essa sia superiore a cinque giorni.
 2 I caporali che hanno compiuto la scuola sottufficiali secondo il diritto previgente,
-
 ma che prestano il servizio pratico secondo il nuovo diritto, devono essere chiamati
 in servizio alla 5a e 6a settimana della scuola sottufficiali. Essi prestano in seguito il
 servizio pratico come gli altri caporali di nuova nomina.
@@ -3149,15 +3129,14 @@ della truppa che non hanno compiuto fino al 31 dicembre 1999 per ragioni di inid
 militari che non sono mai stati inidonei al servizio; tale computo del servizio esclude
 il rimborso della tassa militare che è stata pagata come militare non idoneo.
 3 Gli ufficiali ricuperano i corsi della truppa non assolti o non considerati compiuti
-
 come soldato, appuntato o sottufficiale, soltanto se secondo il diritto previgente essi
 hanno prestato servizio come ufficiale nell’ambito del totale obbligatorio di giorni di
-servizio (art. 11 cpv. 2 dell’ordinanza del 19 gennaio 198326 sui corsi di ripetizione,
+servizio (art. 11 cpv. 2 dell’ordinanza del 19 gennaio 198332 sui corsi di ripetizione,
 di complemento e della landsturm, OCR).
 4 Per i servizi straordinari prestati a partire dal 1o gennaio 2001, agli ufficiali interes-
 
 sati la tassa militare pagata è rimborsata secondo i principi in materia di ricupero del
-servizio.27
+servizio.33
 Art. 129
 
 Promozioni e mutazioni senza promozione
@@ -3172,8 +3151,8 @@ nuovo diritto sono considerate adempite soltanto quando sono state adempite anch
 le pertinenti condizioni secondo il diritto previgente.
 3 Un corso di stato maggiore II o III compiuto secondo il diritto previgente è computato come corso di stato maggiore II giusta il nuovo diritto.
 
-26
-27
+32
+33
 
 46
 
@@ -3230,7 +3209,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 
 Istruzione e avanzamento
 
-Appendice 128
+Appendice 134
 (art. 3)
 
 Definizioni e abbreviazioni
@@ -3286,7 +3265,7 @@ impiego nell’ambito del servizio di promovimento della pace (vedere S prom pac
 
 Corso di condotta (C cond) Servizio d’istruzione di base per comandanti.
 
-28
+34
 
 48
 
@@ -3731,7 +3710,7 @@ Capitani con particolari capacità per istruire militari
 
 Ordinanza sui servizi d’istruzione
 
-Appendice 329
+Appendice 335
 (art. 5 cpv. 1 e 3, 7 cpv. 2, 17 cpv. 1 e 18 cpv. 1)
 
 Proroga della durata dell’obbligo di prestare servizio militare
@@ -3779,7 +3758,7 @@ specializzato nonché sottufficiale tecnico dello stato maggiore del servizio
 di manutenzione delle Forze aeree 35 e degli stati maggiori dei gruppi
 d’esercizio delle Forze aeree;
 
-29
+35
 
 Aggiornato giusta il n. II cpv. 1 dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2001 190).
@@ -3965,126 +3944,96 @@ RS 510.10
 
 57
 
-512.21
-
-Istruzione e avanzamento
-
-Appendice 4
-(art. 12 cpv. 2)
-
-Compendio dei generi di servizi d’istruzione
-Servizi d’istruzione (S istr)
-Servizi d’istruzione di base (SIB)
-
-Servizi di perfezionamento della truppa (SPT)
-
-Scuole
-
-Corsi (C)
-Servizi d’istruzione delle
-formazioni (SIF)
-
-Servizi speciali della truppa
-(S spec trp)
-
-Servizi d’istruzione supplementare (SIS)
-
-Scuola reclute (SR)
-
-Ricognizione (ric)
-
-Servizio d’arbitraggio (S arbitr)
-
-Corso di sport militare (C sport mil)
-
-Scuola sottufficiali (SSU)
-
-Corso preparatorio dei quadri
-(CQ)
-
-Esercizio di stato maggiore
-(eser SM)
-
-Corso di difesa integrata (CDI)
-
-Scuola per furieri
-(Scuola fur, Sfur)
-
-Corso di ripetizione (CR)
-
-Corso di stato maggiore
-(C SM)
-
-Corso di base (CB)
-
-Scuola per sergenti maggiori
-(Scuola sgtm, Ssgtm)
-
-Corso tattico-tecnico (CTT)
-
-Rapporto (rap)
-
-Corso d’introduzione (CI)
-
-Scuola ufficiali (SU)
-
-Corso perfezionamento
-d’allenamento (C allen)
-
-Corso di base per l’impiego nel servizio di promovimento della pace
-(CB prom pace)
-
-Corso di stato maggiore (C SM)
-
-Corso d’addestramento
-(C addestr)
-
-Corso per direttori dell’istruzione
-fuori del servizio (C dir)
-
-Corso di condotta (C cond)
-
-Corso preparatorio (C prep)
-
-Corso tecnico (C tecn)
-
-Corso per specialisti (C specialisti)
-
-58
-
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-Servizi d’istruzione (S istr)
-Servizi d’istruzione di base (SIB)
-Scuole
-
-Servizi di perfezionamento della truppa (SPT)
-Corsi (C)
-Servizi d’istruzione delle
-formazioni (SIF)
+Servizi di supporto all’istruzione (SSI)
 
 Corso di stato maggiore generale
 (C SMG)
 Servizio pratico (S pratico)
 Corso speciale (C spec)
 
-59
+58
 
-Servizi di supporto all’istruzione
-(SSI)
+Corso di condotta (C cond)
+Corso tecnico (C tecn)
+
+Corso d’addestramento
+(C addestr)
+Corso preparatorio (C prep)
+Corso per specialisti (C specialisti)
+
+Corso perfezionamento d’allenamento
+(C allen)
+
+Corso tattico-tecnico (CTT)
+
+Ricognizione (ric)
+Corso preparatorio dei quadri
+(CQ)
+Corso di ripetizione (CR)
+
+Corso di stato maggiore (C SM)
+
+Scuola per furieri
+(Scuola fur, Sfur)
+Scuola per sergenti maggiori
+(Scuola sgtm, Ssgtm)
+Scuola ufficiali (SU)
+
+Scuola reclute (SR)
+Scuola sottufficiali (SSU)
+
+Scuole
+
+Servizi d’istruzione delle
+formazioni (SIF)
+
+Servizi di perfezionamento della truppa (SPT)
+
+Corsi (C)
+
+Servizi d’istruzione di base (SIB)
+
+Servizi d’istruzione (S istr)
+
+Compendio dei generi di servizi d’istruzione
+
+Istruzione e avanzamento
+
+Servizio d’arbitraggio (S arbitr)
+Esercizio di stato maggiore
+(eser SM)
+Corso di stato maggiore
+(C SM)
+Rapporto (rap)
 
 Servizi speciali della truppa
 (S spec trp)
 
+Corso di base per l’impiego nel servizio
+di promovimento della pace (CB prom
+pace)
+Corso per direttori dell’istruzione fuori
+del servizio (C dir)
+
+Corso d’introduzione (CI)
+
+Corso di base (CB)
+
+Corso di sport militare (C sport mil)
+Corso di difesa integrata (CDI)
+
 Servizi d’istruzione supplementare (SIS)
+
+Appendice 4
+(art. 12 cpv. 2)
 
 512.21
 
-Istruzione e avanzamento
+512.21
 
-Appendice 530
+Ordinanza sui servizi d’istruzione
+
+Appendice 536
 (art. 23 cpv. 1, 83 cpv. 1, 88 cpv. 1,
 98 cpv. 1 e 2, 129 cpv. 5, 130 cpv. 1)
 
@@ -4099,14 +4048,12 @@ Scuola reclute/corsi speciali/istruzione dei sottufficiali
 1.2
 1.3
 1.4
+2.
 
 Scuola reclute
 Corsi speciali
 Scuola sottufficiali
 Servizio pratico come caporale
-
-2.
-
 Istruzione dei sottufficiali superiori
 
 2.1
@@ -4116,6 +4063,7 @@ Istruzione dei sottufficiali superiori
 2.4.1
 2.4.2
 2.5
+3.
 
 Istruzione dei furieri d’unità
 Istruzione dei sergenti maggiori d’unità
@@ -4124,9 +4072,6 @@ Istruzione degli aiutanti sottufficiali
 Alfieri
 Aiutanti sottufficiali tecnici
 Istruzione degli aiutanti di stato maggiore
-
-3.
-
 Istruzione degli ufficiali subalterni e dei capitani
 (soltanto piloti e operatori di bordo)
 
@@ -4134,14 +4079,12 @@ Istruzione degli ufficiali subalterni e dei capitani
 3.2
 3.3
 3.4
+4.
 
 Istruzione dei tenenti
 Istruzione dei primotenenti
 Istruzione dei piloti (capitani)
 Istruzione degli operatori di bordo (capitani)
-
-4.
-
 Istruzione dei comandanti (inclusi sost cdt e alti uff sup)
 
 4.1
@@ -4159,59 +4102,55 @@ Cdt fanfara dell’esercito (magg)
 Cdt sqg (magg)
 Sost cdt bat/gr, sost cdt sett mob, sost cdt gr eser FA, sost cdt zo PM,
 sost cdt dist prot CF, sost cdt reg CGF (magg)
+Sost cdt sq (magg)
+Cdt bat/gr, cdt sett mob, cdt gr eser FA, cdt zo PM, cdt dist prot CF,
+cdt lab SPAC Es (ten col)
+Cdt sq (ten col)
 
 4.5
 4.6
 4.7
 4.8
-
-30
-
-60
+4.9
+4.10
+4.11
+36
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2001 190).
 
-Ordinanza sui servizi d’istruzione
-
-4.9
-4.10
-4.11
-4.12
-4.13
-4.14
-4.15
-4.16
+59
 
 512.21
 
-Sost cdt sq (magg)
-Cdt bat/gr, cdt sett mob, cdt gr eser FA, cdt zo PM, cdt dist prot CF,
-cdt lab SPAC Es (ten col)
-Cdt sq (ten col)
+4.12
+4.13
+
+Istruzione e avanzamento
+
+4.14
+4.15
+4.16
+5.
+
 Cdt/capo fraz SMEs (ten col) o (col); senza cdt rgt QG
 Sost cdt rgt, sost cdt reg CGF, sost cdt gr impg av, sost cdt S man FA
 (ten col)
 Cdt rgt, cdt reg CGF, sost cdt CGF (col)
 Sost cdt GU (col)
 Alti uff sup (br/div/cdt C) e cdt CGF (col)
-
-5.
-
 Istruzione degli ufficiali di stato maggiore generale
 
 5.1
 5.2
 5.3
 5.4
+6.
 
 Istruzione di base degli uff SMG
 Funzioni di uff SMG (ten col SMG); eccettuato il numero 5.4.
 Funzioni di uff SMG (col SMG); eccettuato il numero 5.4.
 Cdt / sost cdt e alti uff sup: regolamentazione secondo il numero 4.
-
-6.
-
 Istruzione degli aiuti di comando
 
 6.1
@@ -4246,6 +4185,7 @@ Corsi per specialisti (C specialisti)
 1.3
 1.4
 1.5
+2.
 
 C specialisti dell’UFTC
 C specialisti dell’UFTS
@@ -4253,48 +4193,97 @@ C specialisti dell’UFTL
 C specialisti delle FA
 C specialisti dei servizi ausiliari e di altri organi incaricati
 dell’amministrazione
-
-2.
-
 Corsi d’allenamento (C allen) / Corsi d’addestramento (C addestr)
 
 2.1
 2.2
-
-C allen
-C addestr
-
-61
-
-512.21
-
-Istruzione e avanzamento
-
 3.
-
-Corsi d’introduzione (CI)
-
 3.1
 3.2
 3.3
 3.4
 3.5
+4.
 
+C allen
+C addestr
+Corsi d’introduzione (CI)
 CI dell’UFTC
 CI dell’UFTS
 CI dell’UFTL
 CI delle FA/dell’UFIFA
 CI dei servizi ausiliari e di altri organi incaricati dell’amministrazione
-
-4.
-
 Altri SPT
 
-62
+60
 
 512.21
 
-Ordinanza sui servizi d’istruzione
+Giorni
+
+Partecipanti e aspiranti
+
+61
+
+1.2 Corsi speciali
+– C spec IB sicurezza
+– C spec tamb
+– C spec per mans
+
+1.1 Scuola reclute
+– RS
+
+2 × 19
+19
+19
+– app
+– sdt
+– sdt
+
+– cond macc costr trp salv
+
+103
+– reclute
+eccezioni:
+54
+– cond donna, segr, ord d’ufficio
+e recl cuc trp
+– auto, motocic
+96
+– futuri capicucina
+– spec mont
+
+1. Scuola reclute/corsi speciali/istruzione dei sottufficiali
+
+I. Servizi d’istruzione di base
+
++ 3 anni come personale tecnico
+al posto del 1o CR
+al posto delo CR
+
+compiono la SR in due parti
+(parte estiva / parte invernale)
+possono assolvere la SR in due parti
+
+possono assolvere la SR in due parti
+
+Osservazioni
+
+CGF
+FT
+UFTL
+
+UFTL
+
+UF
+UF
+UFTC
+
+UF
+
+FT/UF
+
+Competente
 
 Osservazioni fondamentali:
 *
@@ -4309,103 +4298,26 @@ ufficio federale, servizio ausiliario o unità amministrativa responsabile per l
 Jours
 =
 numero di giorni di servizio d’istruzione secondo la tabella delle scuole/dei corsi; in caso di compimento del servizio d’istruzione in più parti, il numero di giorni dei fine settimana non computabili è dedotto dal numero di giorni d’istruzione.
-I. Servizi d’istruzione di base
-
-Giorni
-
-Partecipanti e aspiranti
-
-Osservazioni
-
-Competente
-
-1. Scuola reclute/corsi speciali/istruzione dei sottufficiali
-1.1 Scuola reclute
-– RS
-
-1.2 Corsi speciali
-– C spec IB sicurezza
-– C spec tamb
-– C spec per mans
-
-63
-
-103
-– reclute
-eccezioni:
-54
-– cond donna, segr, ord d’ufficio
-e recl cuc trp
-– auto, motocic
-96
-– futuri capicucina
-– spec mont
-
-2 × 19
-19
-19
-
-FT/UF
-UF
-possono assolvere la SR in due parti
-
-– cond macc costr trp salv
-
-compiono la SR in due parti
-(parte estiva / parte invernale)
-possono assolvere la SR in due parti
-
-– app
-– sdt
-– sdt
-
-+ 3 anni come personale tecnico
-al posto del 1o CR
-al posto delo CR
-
-UF
-UF
-UFTC
-UFTL
-CGF
-FT
-UFTL
-
-512.21
 
 Ordinanza sui servizi d’istruzione
 
-I. Servizi d’istruzione di base
-
-Giorni
-
-Partecipanti e aspiranti
-
-Osservazioni
-
-Competente
-
-– C spec per asp fur
-
-12
-
-– caporali
-
-UFTL
-
-– C spec per asp sgtm
-
 11
-
-– caporali
-
-– C spec per prep atzo e man
-– C spec per spec high tecn
-– C spec per sdt san/osp
 
 19
 12/19
 19
+
+40
+12
+24
+19
+12
+
+– C spec per asp sgtm
+
+– C spec per prep atzo e man
+– C spec per spec high tecn
+– C spec per sdt san/osp
 
 – C spec espl par
 – C spec ricognitori telecomandati elo
@@ -4413,11 +4325,16 @@ UFTL
 – C spec CUF
 – C spec mecc ap trm eser FA
 
-40
+62
+
+1.3 Scuola sottufficiali
+– SSU
+
+– C spec mecc ap radar TAF FA
+
 12
-24
-19
-12
+
+– C spec per asp fur
 
 – sdt
 – spec high tecn
@@ -4432,6 +4349,66 @@ UFTL
 (CI) + (TAF) FA
 – sdt
 
+– caporali
+
+– caporali
+
+Partecipanti e aspiranti
+
+40*
+– futuri caporali
+eccezioni:
+40*
+– futuri caporali della fanfara militare
+24*
+– futuri capicucina
+
+24
+
+24
+
+Giorni
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
+UFIFA
+
+al posto del 1o e del 2o CR
+
+in due parti
+
+UFIFA
+
+al posto del 1o e del 2o CR
+
+FT
+UFTL
+
+UF
+
+UFIFA
+UFIFA
+UFIFA
+UFIFA
+UFIFA
+
+UFTL
+UFTL
+UFTL
+
+UFTL
+
+UFTL
+
+Competente
+
+al posto del 1o CR
+al posto del 1o e del 2o CR
+al posto del 1o CR
+al posto del 1o CR
+
 soltanto per suff oppure per chi non ha
 assolto questo C spec come parte del suo S
 pratico o chi, in quanto recluta, non è stato istruito
@@ -4443,65 +4420,30 @@ al posto del 1o CR
 al posto del 1o CR in una scuola; senza
 militari con proposta per SSU
 
-24
-– C spec mecc ap radar TAF FA
-1.3 Scuola sottufficiali
-– SSU
-
-64
-
-24
-
-40*
-– futuri caporali
-eccezioni:
-40*
-– futuri caporali della fanfara militare
-24*
-– futuri capicucina
-
-UFTL
-UFTL
-UFTL
-UFTL
-
-al posto del 1o CR
-al posto del 1o e del 2o CR
-al posto del 1o CR
-al posto del 1o CR
-
-UFIFA
-UFIFA
-UFIFA
-UFIFA
-UFIFA
-
-al posto del 1o e del 2o CR
-
-UFIFA
-
-al posto del 1o e del 2o CR
-
-UFIFA
-UF
-
-in due parti
-
-FT
-UFTL
+Osservazioni
 
 512.21
-
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
 
 Giorni
 
 Partecipanti e aspiranti
 
-1.4 Servizio pratico come caporale
-– S pratico
+63
+
+2. Istruzione dei sottufficiali superiori
+2.1 Istruzione dei furieri d’unità
+– Scuola fur
+33*
+– Servizio pratico come fur
+108
+– Servizio pratico per futuri Qm
+52
+– Servizio pratico rimanente
+30
+– sottufficiali
+– furieri
+– furieri
+– furieri
 
 82/961
 – caporali
@@ -4523,35 +4465,20 @@ cat. III/1), suff pol str, suff circol
 1 vale soltanto per SSU modelli 3 + 3 e 40/471
 – cpl trp san
 5 + 1 secondo FT
-2. Istruzione dei sottufficiali superiori
-2.1 Istruzione dei furieri d’unità
-– Scuola fur
-33*
-– Servizio pratico come fur
-108
-– Servizio pratico per futuri Qm
-52
-– Servizio pratico rimanente
-30
 
-65
+1.4 Servizio pratico come caporale
+– S pratico
 
-– sottufficiali
-– furieri
-– furieri
-– furieri
+I. Servizi d’istruzione di base
 
-Osservazioni
+Ordinanza sui servizi d’istruzione
 
-Competente
-
-spec mont in due parti
-
-FT/UF
-
-può essere assolto anche in due parti
-
-UF
+CGF
+UFTL
+UFTL
+UFTL
+UFTL
+UFTL
 
 dopo aver compiuto 28 anni
 futuri veterinari
@@ -4561,31 +4488,49 @@ di cui 2 giorni di CQ
 med stud/cand, med dent, farm o med, dent,
 farm con proposta per SSU san
 
-CGF
-UFTL
-UFTL
-UFTL
-UFTL
-UFTL
-
-di cui 5 giorni di CQ
-di cui 5 giorni di CQ
-per militari che hanno prestato soltanto 40
-o 63 giorni di S pratico come asp fur
-
 UFTL
 UFTL
 UFTL
 GrpEs/
 UFTL
 
+UF
+
+può essere assolto anche in due parti
+
+di cui 5 giorni di CQ
+di cui 5 giorni di CQ
+per militari che hanno prestato soltanto 40
+o 63 giorni di S pratico come asp fur
+
+FT/UF
+
+Competente
+
+spec mont in due parti
+
+Osservazioni
+
 512.21
 
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
-
 Giorni
+
+2.3 Istruzione dei sergenti maggiori tecnici
+– C tecn
+36*
+
+64
+
+– sottufficiali
+– sergenti maggiori
+
+Partecipanti e aspiranti
+
+– sottufficiali
+
+eccezioni:
+26
+– sergenti maggiori CGF
 
 2.2 Istruzione dei sergenti maggiori d’unità
 – Scuola sgtm
@@ -4593,23 +4538,9 @@ Giorni
 – Servizio pratico come sgtm
 108
 
-Partecipanti e aspiranti
+I. Servizi d’istruzione di base
 
-Osservazioni
-
-Competente
-
-– sottufficiali
-– sergenti maggiori
-
-di cui 5 giorni di CQ
-
-UFTL
-UFTL
-
-dopo aver compiuto 32 anni
-
-CGF
+Ordinanza sui servizi d’istruzione
 
 Altri C tecn o C tecn supplementari:
 54* giorni
@@ -4639,92 +4570,94 @@ giorni
 19* giorni
 – C tecn I suff tecn S P campo =
 
-UF
-FT
-UFTS
-UFTS
+dopo aver compiuto 32 anni
 
-eccezioni:
-26
-– sergenti maggiori CGF
-2.3 Istruzione dei sergenti maggiori tecnici
-– C tecn
-36*
+di cui 5 giorni di CQ
 
-66
+Osservazioni
 
-– sottufficiali
-
-UFTS
-UFTS
-UFTL
-UFTL
-UFIFA
 UFIFA
 UFIFA
 S P campo
 
-512.21
+UFTL
+UFIFA
 
-Ordinanza sui servizi d’istruzione
+UFTS
+UFTL
 
-I. Servizi d’istruzione di base
-
-Giorni
-
-– S pratico
-
-82
-
-Partecipanti e aspiranti
-
-Osservazioni
-
-eccezioni:
-– sgtm tromb =
-– sgtm tecn trp trm e suff rip
-(RITM) =
-– sgtm tecn mans =
-
-Competente
-
-54 giorni
-12 giorni
+UFTS
 
 UF
 FT
 UFTS
+UFTS
 
-108 giorni
+CGF
 
 UFTL
+UFTL
 
-senza S pratico:
-– suff Tc
-– suff tecn carb e suff rip trp mat
-– suff tecn aer, elo e TS
-– suff tecn S P campo
+Competente
+
+512.21
+
+82
+
+– S pratico
+
+Partecipanti e aspiranti
+
+65
+
+2.4.2 Aiut suff tecn
+– C tecn per aiut suff tecn
+
+5*
+
+– sgtm tecn
+
 2.4 Istruzione degli aiutanti sottufficiali
 2.4.1 Alfieri
 – C tecn per aiut suff
 5*
 – sgtm d’unità
 Promozione dopo 5 anni come sgtm d’unità o dopo 3 anni come suff spec (sgtm) del CGF
-2.4.2 Aiut suff tecn
-– C tecn per aiut suff tecn
 
-67
+Giorni
 
-5*
+I. Servizi d’istruzione di base
 
-– sgtm tecn
+Ordinanza sui servizi d’istruzione
+
+UFTL
+
+108 giorni
+
+UFIFA
+
+UFIFA
+
+UFTL
+
+FT/UF
+UFTC
+
+UFTL
 
 UFTS
 UFTL
 UFIFA
 S P campo
 
-UFTL
+UF
+FT
+UFTS
+
+Competente
+
+54 giorni
+12 giorni
 
 Altri C tecn o C tecn supplementari:
 – C tecn A TML per sostg e
@@ -4736,17 +4669,21 @@ senza C tecn:
 – sgtm tecn aer, elo, TS e dir impg picchetto incidenti
 – sgtm tecn br infm
 
-FT/UF
-UFTC
-UFTL
-UFIFA
-UFIFA
+senza S pratico:
+– suff Tc
+– suff tecn carb e suff rip trp mat
+– suff tecn aer, elo e TS
+– suff tecn S P campo
+
+eccezioni:
+– sgtm tromb =
+– sgtm tecn trp trm e suff rip
+(RITM) =
+– sgtm tecn mans =
+
+Osservazioni
 
 512.21
-
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
 
 Giorni
 
@@ -4754,13 +4691,7 @@ Partecipanti e aspiranti
 
 Osservazioni
 
-2.5 Istruzione degli aiutanti di stato maggiore
-– C tecn per aiut SM
-19*
-– sgtm/aiut della truppa
-– C SM I
-26*
-Promozione dopo 5 anni come aiut / sgtm della trp o del CGF
+66
 
 3. Istruzione degli ufficiali subalterni e dei capitani (soltanto piloti e operatori di bordo)
 3.1 Istruzione dei tenenti
@@ -4779,39 +4710,69 @@ ri ten del S P campo =
 61 giorni
 – futuri uff SMferr =
 
-68
+2.5 Istruzione degli aiutanti di stato maggiore
+– C tecn per aiut SM
+19*
+– sgtm/aiut della truppa
+– C SM I
+26*
+Promozione dopo 5 anni come aiut / sgtm della trp o del CGF
 
-Competente
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
 
 UFTL
-CIEL
+UFTL
+UFTL
 
 FT/UF
 UFTS
 UFTL
+
 UFTL
-UFTL
-UFTL
-
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
-
-Giorni
-
-Partecipanti e aspiranti
-
-Osservazioni
+CIEL
 
 Competente
 
-– Servizio pratico
+512.21
 
-108
+166 giorni
+45 giorni
+106 giorni
+19 giorni
+89 giorni
+19 giorni
 
-– tenenti
+SMferr
+
+Grsan
+UFTS
+UFTS
+UFTS
+UFTL
+S P campo
+
+FT/UF
+
+67
+
+3.4 Istruzione degli operatori di bordo (cap)
+– C cond I FA
+26*
+
+24*
+26*
+– uff sub
+
+– uff sub pil
+
+– in due parti (C cond I FA e istr tattica 3)
+
+FA
+
+FA
+FA
 
 – di cui 5 giorni di CQ
 eccezioni:
@@ -4824,66 +4785,72 @@ eccezioni:
 senza S pratico:
 – uff SMferr
 
-FT/UF
-166 giorni
-45 giorni
-106 giorni
-19 giorni
-89 giorni
-19 giorni
-
-Grsan
-UFTS
-UFTS
-UFTS
-UFTL
-S P campo
-SMferr
-
-3.2 Istruzione dei primotenenti
-La promozione avviene dopo l’adempimento del S pratico come ten o 2 anni dopo il conseguimento
-del brevetto di ten per gli uff del SMferr
-
-Ispett/Dir
-GrpEs/Ct
+Competente
 
 3.3 Istruzione dei piloti (cap)
 – C cond I per piloti
 – Servizio pratico (istr tattica 4)
 
-FA
-FA
+– tenenti
 
-24*
-26*
+Osservazioni
 
-3.4 Istruzione degli operatori di bordo (cap)
-– C cond I FA
-26*
+Ispett/Dir
+GrpEs/Ct
 
-69
+108
 
-– uff sub pil
+– Servizio pratico
 
-– uff sub
-
-– in due parti (C cond I FA e istr tattica 3)
-
-FA
+Partecipanti e aspiranti
 
 512.21
 
-Ordinanza sui servizi d’istruzione
+3.2 Istruzione dei primotenenti
+La promozione avviene dopo l’adempimento del S pratico come ten o 2 anni dopo il conseguimento
+del brevetto di ten per gli uff del SMferr
+
+Giorni
 
 I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
 
 Giorni
 
 Partecipanti e aspiranti
 
-Osservazioni
+26*
 
-Competente
+82*
+
+– C cond I
+
+– Servizio pratico
+
+68
+
+12*
+
+– C tecn I
+
+– uff sub
+– aiuto cdo cap
+
+4. Istruzione dei comandanti (inclusi sost cdt) e degli alti ufficiali superiori
+4.1 Cdt d’unità (cap)
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
+senza S pratico:
+– cdt SM ing
+– uff del S P campo
+
+eccezioni**:
+– uff del servizio Telecom = secondo UFTS
+– cdt SM ing = C SM I di 26* giorni
 
 Altri C tecn o C tecn supplementari:
 – C tecn I/A sic mil =
@@ -4906,6 +4873,19 @@ senza C tecn:
 vet
 – cdt br infm (escl cp fuc FA)
 
+Osservazioni
+
+UFTS
+S P campo
+
+UFTL
+UFIFA
+GU
+UFTS
+UFTS
+
+Grop
+
 UF
 Grop
 UFTC
@@ -4915,90 +4895,30 @@ UFTS
 UFTL
 UFIFA
 
-4. Istruzione dei comandanti (inclusi sost cdt) e degli alti ufficiali superiori
-4.1 Cdt d’unità (cap)
-– C tecn I
-
-12*
-
-– uff sub
-– aiuto cdo cap
-
-Grop
-
-– C cond I
-
-26*
-
-eccezioni**:
-– uff del servizio Telecom = secondo UFTS
-– cdt SM ing = C SM I di 26* giorni
-
-UFTL
-UFIFA
-GU
-UFTS
-UFTS
-
-– Servizio pratico
-
-82*
-
-senza S pratico:
-– cdt SM ing
-– uff del S P campo
-
-UFTS
-S P campo
-
-70
+Competente
 
 512.21
 
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
-
-Giorni
-
-Partecipanti e aspiranti
-
-Osservazioni
-
-Competente
-
-4.2 Cdt dist PM (B)/sost cdt dist PM (A), sost cdt dist SSPM (cap)
-– C tecn I sic mil
-5*
-– uff sub
-– C cond I
 26*
-
-Grop
-GU
-
-4.3 Cdt cp fanfara dell’esercito (cap)
-– C tecn I per fanfara
-26*
-
-FT
-
-– uff sub
-
-4.4 Cdt U con doppio grado (cap/magg); com SSPM e com dist prot CF (cap/magg)
-– C tecn I
 
 – C cond I
 
-71
+69
 
 12*
 
-26*
+– C tecn I
 
 – uff sub
 – aiuto cdo cap/magg
 – cdt U cap
+
+4.4 Cdt U con doppio grado (cap/magg); com SSPM e com dist prot CF (cap/magg)
+
+– uff sub
+
+eccezioni**:
+– uff del servizio Telecom = secondo UFTS
 
 Altri C tecn o C tecn supplementari:
 5* giorni
@@ -5019,6 +4939,18 @@ san e trp salv =
 senza C tecn:
 cdt settore CGF
 
+512.21
+
+Competente
+
+GU
+UFTS
+
+CGF
+
+UFTL
+UFIFA
+
 UF
 Grop
 Grlog
@@ -5026,33 +4958,71 @@ UFTC
 UFTS
 UFTS
 
-eccezioni**:
-– uff del servizio Telecom = secondo UFTS
-
-GU
-UFTS
-
-UFTL
-UFIFA
-CGF
-
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
-
-Giorni
-
-– S pratico
-
-82
-
-Partecipanti e aspiranti
+FT
 
 Osservazioni
 
-Competente
+4.3 Cdt cp fanfara dell’esercito (cap)
+– C tecn I per fanfara
+26*
+
+Partecipanti e aspiranti
+
+Grop
+GU
+
+Giorni
+
+4.2 Cdt dist PM (B)/sost cdt dist PM (A), sost cdt dist SSPM (cap)
+– C tecn I sic mil
+5*
+– uff sub
+– C cond I
+26*
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
+82
+
+– S pratico
+
+26*
+
+4.7 Cdt sqg (magg)
+– C cond II / istr tattica
+
+70
+
+– cap
+
+26*
+
+4.6 Cdt fanfara dell’esercito (magg)
+– C tecn II per fanfara
+– cap pil
+
+– cap
+
+Partecipanti e aspiranti
+
+4.5 Cdt dist PM (A), cdt dist SSPM (magg)
+– C tecn I/A sic mil
+5*
+– C cond II
+26*
+
+Promozione al grado di magg dopo 5 anni come cap
+
+Giorni
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
+in due parti (modulo 1 del C cond I FA +
+istr tattica)
 
 di cui 5 giorni di CQ
 eccezioni:
@@ -5061,50 +5031,23 @@ eccezioni:
 – cdt cp S FA dopo 5 anni d’attività professionale
 presso l’UFEFA
 
-UF
+Osservazioni
+
+CIEL / FA
+
+FT
+
+Grop
+GU
 
 Grop
 FA
 
-Promozione al grado di magg dopo 5 anni come cap
-4.5 Cdt dist PM (A), cdt dist SSPM (magg)
-– C tecn I/A sic mil
-5*
-– C cond II
-26*
+UF
 
-– cap
-
-Grop
-GU
-FT
-
-4.6 Cdt fanfara dell’esercito (magg)
-– C tecn II per fanfara
-
-26*
-
-– cap
-
-4.7 Cdt sqg (magg)
-– C cond II / istr tattica
-
-26*
-
-– cap pil
-
-72
-
-in due parti (modulo 1 del C cond I FA +
-istr tattica)
-
-CIEL / FA
+Competente
 
 512.21
-
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
 
 Giorni
 
@@ -5112,26 +5055,53 @@ Partecipanti e aspiranti
 
 Osservazioni
 
-Competente
-
-4.8 Sost cdt bat/gr, sost cdt sett mob, sost cdt gr eser FA, sost cdt zo PM, sost cdt dist prot CF, sost cdt reg CGF (magg)
-– C tecn II
-
-12*
-
-– C cond II
+26*
 
 26*
+
+– C cond II
 
 4.9 Sost cdt sq (magg)
 – C cond II
 
-26*
+71
 
-73
+12*
+
+– C tecn II
+
+– cap pil, magg cdt sqg
 
 – aiuto cdo cap/magg (ex cdt U)
 – cdt U cap/magg
+
+– sost cdt bat sostg
+– sost cdt FA
+eccezioni**:
+– uff del Servizio Telecom =
+– sost cdt sett mob =
+
+512.21
+
+Grop
+CGF
+UFTS
+UFTL
+
+UF
+Grop
+UFTC
+
+Competente
+
+CIEL
+
+UFTL
+UFIFA
+CIEL
+secondo UFTS UFTS
+secondo SCSM Grop
+op
 
 Altri C tecn o C tecn supplementari:
 5* giorni
@@ -5144,35 +5114,12 @@ senza C tecn:
 – sost cdt trp fort
 – sost cdt bat san, gr osp (mob), gr
 mat san, bat trsp, gr vet
-– sost cdt bat sostg
-– sost cdt FA
-eccezioni**:
-– uff del Servizio Telecom =
-– sost cdt sett mob =
 
-– cap pil, magg cdt sqg
-
-UF
-Grop
-UFTC
-Grop
-CGF
-UFTS
-UFTL
-
-UFTL
-UFIFA
-CIEL
-secondo UFTS UFTS
-secondo SCSM Grop
-op
-CIEL
-
-512.21
-
-Ordinanza sui servizi d’istruzione
+4.8 Sost cdt bat/gr, sost cdt sett mob, sost cdt gr eser FA, sost cdt zo PM, sost cdt dist prot CF, sost cdt reg CGF (magg)
 
 I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
 
 Giorni
 
@@ -5180,25 +5127,46 @@ Partecipanti e aspiranti
 
 Osservazioni
 
-Competente
-
-4.10 Cdt bat/gr, cdt sett mob, cdt gr eser FA, cdt zo PM, cdt dist prot CF, cdt lab SPAC Es (ten col)
-– C tecn II
+72
 
 – C cond II
 
+26*
+
+26*
+
+– C cond II
+
+4.11 Cdt sq, uff TA rgt av (ten col)
+
 12*
+
+– C tecn II
+
+– cdt sqg magg
+– sost cdt sq
 
 – aiuto cdo cap fino a ten col
 (ex cdt U)
 – sost cdt magg/ten col
 – cdt U cap/magg
 
-26*
+eccezioni**:
+– uff del Servizio Telecom =
+– sost cdt sett mob =
 
-Altri C tecn o C tecn supplementari:
+512.21
 
 UF
+
+Competente
+
+CIEL
+
+CIEL
+secondo UFTS UFTS
+secondo SCSM Grop
+op
 
 Grop
 5* giorni
@@ -5226,32 +5194,14 @@ UFTL
 – cdt gr vet
 UFIFA
 – cdt br infm
-eccezioni**:
-– uff del Servizio Telecom =
-– sost cdt sett mob =
 
-CIEL
-secondo UFTS UFTS
-secondo SCSM Grop
-op
+Altri C tecn o C tecn supplementari:
 
-4.11 Cdt sq, uff TA rgt av (ten col)
-– C cond II
-
-74
-
-26*
-
-– cdt sqg magg
-– sost cdt sq
-
-CIEL
-
-512.21
-
-Ordinanza sui servizi d’istruzione
+4.10 Cdt bat/gr, cdt sett mob, cdt gr eser FA, cdt zo PM, cdt dist prot CF, cdt lab SPAC Es (ten col)
 
 I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
 
 Giorni
 
@@ -5259,43 +5209,12 @@ Partecipanti e aspiranti
 
 Osservazioni
 
-Competente
-
-4.12 Cdt / capo fraz SMEs (ten col) o (col); senza cdt rgt QG
-SMG
-
-– aiuto cdo magg fino a col
-– sost cdt magg fino a col
-– cdt ten col/col
-C cond/C SM**:
-secondo la provenienza o la futura funzione, il superiore competente per trattare gli affari del personale
-può ordinare un C SM o un C cond oppure un servizio d’istruzione speciale della stessa durata.
-Uff SMG: al grado di ten col SMG = avere compiuto il C SMG III di 19* giorni
-al grado di col SMG = avere compiuto il C SMG III e il C SMG IV di 19* giorni ciascuno
-4.13 Sost cdt rgt, cdt reg CGF, sost cdt gr impg av, sost cdt S man FA (ten col)
-– C tecn III
 –
-– aiuto cdo magg/ten col
-– C cond III
-5*
-– cdt bat/gr ten col (ex cdt C trp)
-Per uff SMG: avere compiuto il C SMG III di 19 giorni
 
 con C tecn:
 – C tecn III art (CCF) =
 
-12 giorni
-
-UFTS
-
-12 giorni
-
-UFTS
-CIEL
-UFTS
-
-4.14 Cdt rgt, sost cdt CGF (col)
-– C tecn III
+73
 
 – aiuto cdo magg/ten col (ex cdt C trp) con C tecn:
 sost cdt ten col
@@ -5307,15 +5226,51 @@ eccezioni:
 5*
 Per uff SMG: avere compiuto il C SMG III di 19 giorni e il C SMG IV di 19* giorni
 
-75
+– C tecn III
 
+4.14 Cdt rgt, sost cdt CGF (col)
+
+– C tecn III
 –
+– aiuto cdo magg/ten col
+– C cond III
+5*
+– cdt bat/gr ten col (ex cdt C trp)
+Per uff SMG: avere compiuto il C SMG III di 19 giorni
 
-512.21
+4.13 Sost cdt rgt, cdt reg CGF, sost cdt gr impg av, sost cdt S man FA (ten col)
+
+C cond/C SM**:
+secondo la provenienza o la futura funzione, il superiore competente per trattare gli affari del personale
+può ordinare un C SM o un C cond oppure un servizio d’istruzione speciale della stessa durata.
+Uff SMG: al grado di ten col SMG = avere compiuto il C SMG III di 19* giorni
+al grado di col SMG = avere compiuto il C SMG III e il C SMG IV di 19* giorni ciascuno
+
+– aiuto cdo magg fino a col
+– sost cdt magg fino a col
+– cdt ten col/col
+
+4.12 Cdt / capo fraz SMEs (ten col) o (col); senza cdt rgt QG
+
+I. Servizi d’istruzione di base
 
 Ordinanza sui servizi d’istruzione
 
-I. Servizi d’istruzione di base
+12 giorni
+
+12 giorni
+
+UFTS
+CIEL
+UFTS
+
+UFTS
+
+SMG
+
+Competente
+
+512.21
 
 Giorni
 
@@ -5323,40 +5278,22 @@ Partecipanti e aspiranti
 
 Osservazioni
 
-Competente
-
-4.15 Sost cdt GU (col)
-– aiuto cdo ten col / col (ex cdt C trp)
-– sost cdt ten col
-– CSM GU col SMG
-– cdt ten col / col
-Per uff SMG: avere compiuto il C SMG III di 19 giorni e il C SMG IV di 19* giorni
-4.16 Alti uff sup (br, div o cdt C) e cdt CGF (col)
-(7 settimane in parti)
-– aiuto cdo ten col / col (ex cdt C trp
-per l’avanzamento a cdt GU)
-– sost cdt ten col / col
-– CSM GU col SMG
-– cdt ten col / col
-Per uff SMG: avere compiuto il C SMG III di 19 giorni e il C SMG IV di 19* giorni
-La promozione a comandante di corpo è possibile soltanto a partire dai gradi di brigadiere e di divisionario
-
-– C cond IV
-
 max 49
-
-SCSM dottrina e istruzione
-operativa
-
-5. Istruzione degli ufficiali di stato maggiore generale
-5.1 Istruzione di base degli uff SMG
-– C SMG I
 
 26
 
 – pil (cap)
 – sost cdt (magg)
 – cdt cap/magg/ten col
+
+74
+
+512.21
+
+SCSM dottrina e istruzione
+operativa
+
+Competente
 
 CIEL
 Ulteriori condizioni:
@@ -5369,13 +5306,35 @@ base 3 CR nel modello d’eccezione
 26 *
 La promozione al grado di magg SMG e l’ammissione al corpo degli uff SMG hanno luogo dopo avere compiuto il C SMG II
 
-76
+– C SMG I
 
-512.21
+5. Istruzione degli ufficiali di stato maggiore generale
+5.1 Istruzione di base degli uff SMG
 
-Ordinanza sui servizi d’istruzione
+– C cond IV
+
+(7 settimane in parti)
+– aiuto cdo ten col / col (ex cdt C trp
+per l’avanzamento a cdt GU)
+– sost cdt ten col / col
+– CSM GU col SMG
+– cdt ten col / col
+Per uff SMG: avere compiuto il C SMG III di 19 giorni e il C SMG IV di 19* giorni
+La promozione a comandante di corpo è possibile soltanto a partire dai gradi di brigadiere e di divisionario
+
+4.16 Alti uff sup (br, div o cdt C) e cdt CGF (col)
+
+– aiuto cdo ten col / col (ex cdt C trp)
+– sost cdt ten col
+– CSM GU col SMG
+– cdt ten col / col
+Per uff SMG: avere compiuto il C SMG III di 19 giorni e il C SMG IV di 19* giorni
+
+4.15 Sost cdt GU (col)
 
 I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
 
 Giorni
 
@@ -5383,19 +5342,10 @@ Partecipanti e aspiranti
 
 Osservazioni
 
-Competente
+75
 
-5.2 Funzioni di uff SMG (ten col SMG); eccettuato il numero 5.4.
-– C SMG III
-19*
-uff SMG magg SMG
-– Uff SMG con doppio grado (magg/ten col) secondo le tabelle dell’effettivo regolamentare o in caso di grado multiplo:
-promozione al grado di ten col SMG dopo 5 anni come magg SMG.
+5.4 Cdt / sost cdt e alti uff sup: regolamentazione secondo il numero 4.
 
-CIEL
-CIEL
-
-5.3 Funzioni di uff SMG (col SMG); eccettuato il numero 5.4.
 – C SMG III
 19
 uff SMG magg SMG
@@ -5405,26 +5355,50 @@ uff SMG ten col SMG
 – Uff SMG con doppio grado (ten col/col) secondo le tabelle dell’effettivo regolamentare o in caso di grado multiplo:
 promozione al grado di col SMG dopo 2 anni come ten col SMG.
 – La promozione a CSM (col SMG) è possibile soltanto a partire dal grado di ten col SMG.
-5.4 Cdt / sost cdt e alti uff sup: regolamentazione secondo il numero 4.
 
-77
+5.3 Funzioni di uff SMG (col SMG); eccettuato il numero 5.4.
 
-CIEL
-CIEL
+– C SMG III
+19*
+uff SMG magg SMG
+– Uff SMG con doppio grado (magg/ten col) secondo le tabelle dell’effettivo regolamentare o in caso di grado multiplo:
+promozione al grado di ten col SMG dopo 5 anni come magg SMG.
 
-512.21
+5.2 Funzioni di uff SMG (ten col SMG); eccettuato il numero 5.4.
+
+I. Servizi d’istruzione di base
 
 Ordinanza sui servizi d’istruzione
 
-I. Servizi d’istruzione di base
+CIEL
+CIEL
+
+CIEL
+CIEL
+
+Competente
+
+512.21
 
 Giorni
 
 Partecipanti e aspiranti
 
-Osservazioni
+76
 
-Competente
+– C tecn A
+
+12
+
+– uff sub
+– aiuto cdo cap
+
+6. Istruzione degli aiuti di comando
+6.1 Aiuti di comando dei corpi di truppa (cap) o (cap/magg)
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
 
 Altri C tecn o C tecn supplementari:
 – C tecn A aiut; C tecn A
@@ -5458,18 +5432,18 @@ mun, Qm, uff trp san e uff vet
 – uff S P campo
 – uff del SMferr
 
-UF
+Osservazioni
 
-6. Istruzione degli aiuti di comando
-6.1 Aiuti di comando dei corpi di truppa (cap) o (cap/magg)
-– C tecn A
+UFTL
+UFIFA
+S P campo
+SMferr
 
-78
-
-12
-
-– uff sub
-– aiuto cdo cap
+Grop
+Grlog
+UFTC
+UFTS
+UFTS
 
 CIEL
 SMG SIT
@@ -5480,36 +5454,21 @@ UFTC
 UFTS
 UFTL
 UFIFA
-Grop
-Grlog
-UFTC
-UFTS
-UFTS
-UFTL
-UFIFA
-S P campo
-SMferr
 
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
-
-Giorni
-
-Partecipanti e aspiranti
-
-Osservazioni
+UF
 
 Competente
 
-– C SM I
+512.21
 
 26*
 
+– C SM I
+
 – sost cdt magg
 – cdt U cap/magg
+
+Partecipanti e aspiranti
 
 eccezioni:
 – senza uff che hanno compiuto il C cond II o il C
@@ -5532,31 +5491,43 @@ uff trp san, uff tecn)
 – capo costr br infm
 – uff S P campo
 
-CIEL
+Osservazioni
 
-UFTS
-UFTS
-UFTS
-FA
-FA
-SMferr
-Grop
-CGF
-UFTS
-UFTL
+77
+
+Aiuto cdo secondo OCTF con doppio grado (cap/magg): promozione al grado di maggiore dopo 5 anni come capitano
+
+Giorni
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
 
 UFTL
 FA
 S P campo
-Aiuto cdo secondo OCTF con doppio grado (cap/magg): promozione al grado di maggiore dopo 5 anni come capitano
 
-79
+UFTL
+
+Grop
+CGF
+UFTS
+
+SMferr
+
+FA
+
+UFTS
+UFTS
+FA
+
+UFTS
+
+CIEL
+
+Competente
 
 512.21
-
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
 
 Giorni
 
@@ -5566,19 +5537,25 @@ Osservazioni
 
 Competente
 
-6.2 Aiuti di comando dei corpi di truppa (magg/ten col), (ten col) o (ten col/col), (col)
-CIEL
-eccezioni:
-– senza uff che hanno compiuto il C cond II o III,
-CGF
-oppure il C SM II
-– uff del CGF secondo CGF
-C cond/C SM**:secondo la provenienza e la futura funzione, il superiore competente per trattare gli affari del personale può ordinare un C SM o un C cond oppure
-un servizio d’avanzamento speciale della stessa durata.
+512.21
+
+78
+
+– C tecn B
+– C tecn B uff info (sempre che
+il C tecn A sia già stato assolto)
+– C tecn B SPAC
+
+6.3 Aiuti cdo GU (cap) o (cap/magg)
 
 – C SM I
 
-26*
+– uff sub
+– aiuto cdo cap
+– cdt U cap / magg
+
+12*
+12*
 
 – aiuto cdo cap fino col
 – sost cdt magg / ten col
@@ -5586,21 +5563,7 @@ un servizio d’avanzamento speciale della stessa durata.
 
 12
 
-– uff sub
-
-12*
-12*
-
-– aiuto cdo cap
-– cdt U cap / magg
-
-6.3 Aiuti cdo GU (cap) o (cap/magg)
-– C tecn B
-– C tecn B uff info (sempre che
-il C tecn A sia già stato assolto)
-– C tecn B SPAC
-
-80
+26*
 
 Altri C tecn o C tecn supplementari:
 19* giorni
@@ -5626,6 +5589,13 @@ Qm,
 med ecc.) secondo FA
 – uff del S P campo
 
+S P campo
+
+Grci
+UFTS
+UFTS
+FA
+
 UF/CIEL
 CIEL
 Grop
@@ -5635,29 +5605,26 @@ UFTL
 UFTL
 UFIFA
 
-Grci
-UFTS
-UFTS
-FA
-S P campo
+CIEL
+eccezioni:
+– senza uff che hanno compiuto il C cond II o III,
+CGF
+oppure il C SM II
+– uff del CGF secondo CGF
+C cond/C SM**:secondo la provenienza e la futura funzione, il superiore competente per trattare gli affari del personale può ordinare un C SM o un C cond oppure
+un servizio d’avanzamento speciale della stessa durata.
 
-512.21
-
-Ordinanza sui servizi d’istruzione
+6.2 Aiuti di comando dei corpi di truppa (magg/ten col), (ten col) o (ten col/col), (col)
 
 I. Servizi d’istruzione di base
 
-Giorni
-
-– C SM II
+Ordinanza sui servizi d’istruzione
 
 19 *
 
+– C SM II
+
 Partecipanti e aspiranti
-
-Osservazioni
-
-Competente
 
 eccezioni:
 – senza uff che hanno compiuto il C con II
@@ -5669,36 +5636,87 @@ senza C SM**
 – capo canc
 – uff del S P campo
 
-CIEL
+Osservazioni
+
+79
 
 Aiuto cdo secondo OCTF con doppio grado (cap/magg): promozione al grado di maggiore dopo 5 anni come capitano
 
-81
+Giorni
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
+UFTS
+S P campo
 
 UFTS
 SMferr
 FA
 
-UFTS
-S P campo
+CIEL
+
+Competente
 
 512.21
 
-Ordinanza sui servizi d’istruzione
+Giorni
+
+80
+
+– C tecn B
+– C tecn B uff info (sempre che il C
+tecn A sia già stato assolto)
+– C tecn B SPAC
+
+12
+12*
+12*
+
+6.4 Aiuti cdo GU (magg) o (magg/ten col)
 
 I. Servizi d’istruzione di base
 
-Giorni
-
-Partecipanti e aspiranti
-
-Osservazioni
-
-Competente
+Ordinanza sui servizi d’istruzione
 
 – aiuto cdo cap/magg
 – sost cdt magg/ten col
 – cdt cap/magg/ten col
+
+Partecipanti e aspiranti
+
+Grlog
+UFTC
+UFTS
+UFTS
+UFTL
+FA
+
+senza C tecn
+– uff S ter
+– capo TML
+– uff Tc
+– uff trp fort
+– Qm, capo sostg, uff rip, capo S mat
+– uff delle FA (escl uff DCA, aiut, uff info,
+med ecc.) secondo FA
+– uff del S P campo
+
+S P campo
+
+UF/CIEL
+CIEL
+SMG SIT
+Grop
+UFTC
+UFTS
+UFTS
+UFTL
+UFTL
+UFIFA
+
+Competente
 
 Altri C tecn o C tecn supplementari:
 19* giorni
@@ -5720,64 +5738,15 @@ Altri C tecn o C tecn supplementari:
 4 giorni
 – C tecn B FA =
 
-UF/CIEL
-CIEL
-SMG SIT
-Grop
-UFTC
-UFTS
-UFTS
-UFTL
-UFTL
-UFIFA
-
-6.4 Aiuti cdo GU (magg) o (magg/ten col)
-– C tecn B
-– C tecn B uff info (sempre che il C
-tecn A sia già stato assolto)
-– C tecn B SPAC
-
-12
-12*
-12*
-
-senza C tecn
-– uff S ter
-– capo TML
-– uff Tc
-– uff trp fort
-– Qm, capo sostg, uff rip, capo S mat
-– uff delle FA (escl uff DCA, aiut, uff info,
-med ecc.) secondo FA
-– uff del S P campo
-
-82
-
-Grlog
-UFTC
-UFTS
-UFTS
-UFTL
-FA
-S P campo
+Osservazioni
 
 512.21
 
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
-
-Giorni
+19*
 
 – C SM II
 
-19*
-
 Partecipanti e aspiranti
-
-Osservazioni
-
-Competente
 
 eccezioni:
 – senza uff che hanno compiuto il C cond II
@@ -5792,31 +5761,21 @@ senza C SM**:
 – capo S tecn
 – uff del S P campo
 
-CIEL
-UFTS
-SMferr
-FA
+Osservazioni
 
-Grlog
-UFTL
-UFTL
-FA
-S P campo
+81
 
-Aiuto cdo secondo OCTF con doppio grado (magg/ten col): promozione al grado di ten col dopo 5 anni come maggiore
-6.5 Aiuti cdo GU (ten col) o (ten col/col)
 – C tecn B
 – C tecn B uff info (sempre che
 il C tecn A sia già stato assolto)
 – C tecn B SPAC
 
-83
-
 12
 12
 12*
 12*
 
+6.5 Aiuti cdo GU (ten col) o (ten col/col)
 – aiuto cdo magg / ten col
 – sost cdt magg fino col
 – cdt magg fino col
@@ -5839,6 +5798,14 @@ Altri C tecn o C tecn supplementari:
 – C tecn B FA =
 4 giorni
 
+Aiuto cdo secondo OCTF con doppio grado (magg/ten col): promozione al grado di ten col dopo 5 anni come maggiore
+
+Giorni
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
 UF/CIEL
 CIEL
 SMG SIT
@@ -5849,17 +5816,65 @@ UFTL
 UFTL
 UFIFA
 
+Grlog
+UFTL
+UFTL
+FA
+S P campo
+
+UFTS
+SMferr
+FA
+
+CIEL
+
+Competente
+
 512.21
 
-Ordinanza sui servizi d’istruzione
+19*
 
-I. Servizi d’istruzione di base
+– C SM II
+
+82
 
 Giorni
 
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
 Partecipanti e aspiranti
 
-Osservazioni
+senza C SM**:
+– uff ospe, med C, capo S san FA, med div ter
+– capo S vet, vet div
+– capo S suss, capo S carb
+– capo salv
+– capo S tecn
+– uff del S P campo
+
+UFTL
+UFTL
+UFTL
+FA
+S P campo
+
+UFTL
+
+UFTS
+SMferr
+FA
+
+S P campo
+CIEL
+
+Grlog
+UFTC
+UFTS
+UFTS
+UFTL
+FA
 
 senza C tecn:
 – uff S ter
@@ -5870,52 +5885,18 @@ senza C tecn:
 – uff delle FA (escl aiut, uff info,
 Qm, med ecc.) secondo FA
 – uff del S P campo
-– C SM II
-
-19*
-
 eccezioni:
 – senza uff che hanno compiuto il C cond II
 – uff del servizio Telecom secondo UFTS**
 – uff del SMferr secondo SMferr**
 – uff delle FA (escl aiut, uff info, Qm, med ecc.)
 secondo FA**
-senza C SM**:
-– uff ospe, med C, capo S san FA, med div ter
-– capo S vet, vet div
-– capo S suss, capo S carb
-– capo salv
-– capo S tecn
-– uff del S P campo
-
-84
 
 Competente
 
-Grlog
-UFTC
-UFTS
-UFTS
-UFTL
-FA
-S P campo
-CIEL
-UFTS
-SMferr
-FA
-
-UFTL
-UFTL
-UFTL
-UFTL
-FA
-S P campo
+Osservazioni
 
 512.21
-
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
 
 Giorni
 
@@ -5923,16 +5904,12 @@ Partecipanti e aspiranti
 
 Osservazioni
 
-Competente
+83
 
-Aiuto cdo secondo OCTF con doppio grado (ten col/col): promozione al grado di col dopo 2 anni come tenente colonnello
-6.6 Aiuti cdo GU (col); CSM e SCSM op della br Tc
 – C tecn B
 – C tecn B uff info (sempre che
 il C tecn A sia già stato assolto)
 – C tecn B SPAC
-
-85
 
 12
 12*
@@ -5943,6 +5920,7 @@ il C tecn A sia già stato assolto)
 – CSM col SMG
 – cdt magg fino col
 
+6.6 Aiuti cdo GU (col); CSM e SCSM op della br Tc
 Altri C tecn o C tecn supplementari:
 5 giorni
 – C tecn B SIT =
@@ -5959,33 +5937,33 @@ senza C tecn:
 Qm, med ecc.)
 – uff del S P campo
 
+Aiuto cdo secondo OCTF con doppio grado (ten col/col): promozione al grado di col dopo 2 anni come tenente colonnello
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
+FA
+S P campo
+
+UFTC
+UFTL
+
 UF/CIEL
 SMG SIT
 UFTS
 UFTL
 UFTL
-UFTC
-UFTL
-FA
-S P campo
+
+Competente
 
 512.21
 
-Ordinanza sui servizi d’istruzione
-
-I. Servizi d’istruzione di base
-
-Giorni
+19*
 
 – C SM II
 
-19*
-
 Partecipanti e aspiranti
-
-Osservazioni
-
-Competente
 
 eccezioni:
 – senza uff che hanno compiuto il C cond II
@@ -6002,21 +5980,10 @@ senza C SM**:
 – capo S tecn
 – uff del S P campo
 
-CIEL
-UFTS
-SMferr
-FA
+Osservazioni
 
-UFTL
-UFTL
-UFTL
-UFTL
-UFTL
-UFIFA
-S P campo
+84
 
-6.7 Aiuti cdo (inclusi sost cdt e sost capo) dello SMEs (senza rgt QG) e ufficiali della riserva di personale (cap fino a col);
-senza aiuti cdo delle Armi e dei servizi ausiliari (p. es. uff SMG, aiut, uff info, Qm e med)
 – uff sub fino al grado di col
 C cond / C SM**:
 secondo la provenienza e la futura funzione, il superiore competente per trattare gli affari del personale
@@ -6031,15 +5998,34 @@ Gli aiuti cdo delle Armi e dei servizi ausiliari devono compiere i servizi d’i
 Secondo la provenienza e la futura funzione, il superiore competente per trattare gli affari del personale può ordinare un servizio d’istruzione
 come aiuto cdo C trp (numeri 6.1. e 6.2.).
 
-86
+6.7 Aiuti cdo (inclusi sost cdt e sost capo) dello SMEs (senza rgt QG) e ufficiali della riserva di personale (cap fino a col);
+senza aiuti cdo delle Armi e dei servizi ausiliari (p. es. uff SMG, aiut, uff info, Qm e med)
 
-SMG
+Giorni
 
-512.21
+I. Servizi d’istruzione di base
 
 Ordinanza sui servizi d’istruzione
 
-I. Servizi d’istruzione di base
+SMG
+
+UFTL
+UFTL
+UFTL
+UFTL
+UFTL
+UFIFA
+S P campo
+
+UFTS
+SMferr
+FA
+
+CIEL
+
+Competente
+
+512.21
 
 Giorni
 
@@ -6047,19 +6033,27 @@ Partecipanti e aspiranti
 
 Osservazioni
 
-Competente
-
-6.8 Presidenti e aiuti cdo della giustizia militare (cap fino a col)
-C cond / C SM**:
-secondo la provenienza e la futura funzione, l’uditore in capo può ordinare un C SM o un C cond oppure
-un servizio d’avanzamento speciale della stessa durata.
-Promozioni degli aiuti di comando (senza presidenti) alle funzioni della GM secondo OCTF (al massimo fino al grado di col):
-ogni volta dopo 5 anni di grado (al grado di col dopo 2 anni di grado) nel grado inferiore.
-
-II. SPT (senza ric/CQ/CR/
-CTT/SSI e S spec trp)
-
 Giorni
+
+max 5
+19
+5
+2
+
+1.3 UFTL
+C specialisti per uff vet, vet
+C specialisti per mans
+C specialisti per conducenti di cani
+C specialisti 1 S carb
+
+85
+
+12
+5
+
+1.2 UFTS
+C specialisti trp trm
+C specialisti per eq ftn centi
 
 1. Corsi per specialisti (C specialisti)
 1.1 UFTC
@@ -6068,31 +6062,12 @@ C specialisti di montagna
 C specialisti di tiro con lm
 5
 
-1.2 UFTS
-C specialisti trp trm
-C specialisti per eq ftn centi
+II. SPT (senza ric/CQ/CR/
+CTT/SSI e S spec trp)
 
-12
-5
+capi sez sostg trp (TML, art)
 
-1.3 UFTL
-C specialisti per uff vet, vet
-C specialisti per mans
-C specialisti per conducenti di cani
-C specialisti 1 S carb
-
-max 5
-19
-5
-2
-
-87
-
-Partecipanti e aspiranti
-
-Osservazioni
-
-Competente
+sdt, suff, uff
 
 chi ha assolto la SR spec mont
 uff sub lm (pes) della fant, delle TML e
@@ -6101,91 +6076,78 @@ futuri cdt tiro cp pes fuc, cp aerop e
 cp lm pes, sempreché non ricevano
 l’istruzione al lm come uff sub
 
+Partecipanti e aspiranti
+
 ogni 2 anni
-
-UFTC
-UFTC
-
-sdt, suff, uff
 
 secondo le necessità
 ogni 2 anni come parte del CR
 
-UFTS
-UFTS
-
 ogni 2 anni
-
-UFTL
-UFTL
-UFTL
-UFTL
-
-capi sez sostg trp (TML, art)
-
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-II. SPT (senza ric/CQ/CR/
-CTT/SSI e S spec trp)
-
-Giorni
-
-Partecipanti e aspiranti
 
 Osservazioni
 
+C cond / C SM**:
+secondo la provenienza e la futura funzione, l’uditore in capo può ordinare un C SM o un C cond oppure
+un servizio d’avanzamento speciale della stessa durata.
+Promozioni degli aiuti di comando (senza presidenti) alle funzioni della GM secondo OCTF (al massimo fino al grado di col):
+ogni volta dopo 5 anni di grado (al grado di col dopo 2 anni di grado) nel grado inferiore.
+
+6.8 Presidenti e aiuti cdo della giustizia militare (cap fino a col)
+
+I. Servizi d’istruzione di base
+
+Ordinanza sui servizi d’istruzione
+
+UFTL
+UFTL
+UFTL
+UFTL
+
+UFTS
+UFTS
+
+UFTC
+UFTC
+
 Competente
 
-C specialisti 3 per capi sez sostg
+Competente
+
+512.21
 
 1
-1
 
-C specialisti 1 per uff rip
+1
 
 3
 
-responsabili per l’impiego di carrelli
-di movimentazione
-responsabili per l’impiego di carrelli
-di movimentazione
-in caso di assunzione di una funzione
-come uff rip (addestramento)
-
-UFTL
-
-C specialisti 4 per capi sez sostg
-
-capi sez sostg trp CA camp 1 e
-CA camp 2
-capi sez sostg trp CA mont 3,
-CA camp 4 e FA
-uff sub, cap
-
-C specialisti 2 trp mat
-
 2
-
-futuri uff rip SM rgt,
-capi S mat SM rgt sostg
-
-C specialisti per arti trp
-C specialisti aiuto mil cata
 
 5
 max 19
 
-suff e sdt arti trp
-militari incorporati a nuovo
-nel rgt acc
+max 2
+max 2
+max 3
+max 4
+max 3
+5
+4
+3
+max 5
+max 5
 
-secondo le necessità
-al posto del 1° CR con il rgt acc
+C specialisti 3 per capi sez sostg
 
-UFTL
-UFTL
+C specialisti 4 per capi sez sostg
+
+C specialisti 1 per uff rip
+
+C specialisti 2 trp mat
+
+C specialisti per arti trp
+C specialisti aiuto mil cata
 
 1.4 FA
 C specialisti aiuto cdo GU FA
@@ -6199,16 +6161,14 @@ C specialisti uff sport FA
 C specialisti SIFA
 C specialisti salv aer
 
-max 2
-max 2
-max 3
-max 4
-max 3
-5
-4
-3
-max 5
-max 5
+86
+
+Giorni
+
+II. SPT (senza ric/CQ/CR/
+CTT/SSI e S spec trp)
+
+Ordinanza sui servizi d’istruzione
 
 aiuto cdo GU FA
 aiuto cdo C trp
@@ -6222,87 +6182,97 @@ uff info FA
 med, san salv, aiut salv aer,
 dir impg
 
-ogni 2 anni, secondo le necessità
-ogni 2 anni, secondo le necessità
-ogni 2 anni
-secondo le necessità
-ogni 2 anni
+suff e sdt arti trp
+militari incorporati a nuovo
+nel rgt acc
 
-FA
-FA
-FA
-FA
-FA
-FA
-FA
-FA
-FA
-FA
+futuri uff rip SM rgt,
+capi S mat SM rgt sostg
 
-88
-
-UFTL
-UFTL
-UFTL
-
-ogni 3 anni
-secondo le necessità
-
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-II. SPT (senza ric/CQ/CR/
-CTT/SSI e S spec trp)
-
-Giorni
+capi sez sostg trp CA camp 1 e
+CA camp 2
+capi sez sostg trp CA mont 3,
+CA camp 4 e FA
+uff sub, cap
 
 Partecipanti e aspiranti
 
+secondo le necessità
+
+ogni 3 anni
+
+ogni 2 anni, secondo le necessità
+ogni 2 anni, secondo le necessità
+ogni 2 anni
+secondo le necessità
+ogni 2 anni
+
+secondo le necessità
+al posto del 1° CR con il rgt acc
+
+responsabili per l’impiego di carrelli
+di movimentazione
+responsabili per l’impiego di carrelli
+di movimentazione
+in caso di assunzione di una funzione
+come uff rip (addestramento)
+
 Osservazioni
+
+FA
+FA
+FA
+FA
+FA
+FA
+FA
+FA
+FA
+FA
+
+UFTL
+UFTL
+
+UFTL
+
+UFTL
+
+UFTL
+
+UFTL
 
 Competente
 
-C specialisti pil ricognitori telecomandati e uff operatori carico utile
-
-max 12
-
-secondo le necessità
-
-FA
-
-C specialisti uff sic O
-C specialisti dir impg picchetto
-incidenti
-C specialisti br DCA
-C specialisti ricognitori
-telecomandati elo / mecc
-ricognitori telecomandati
-C specialisti uff gr otg L DCA
-
-max 2
-2
-
-futuri pil ricognitori telecomandati
-e uff operatori carico utile
-uff sic O
-dir impg picchetto incidenti
-
-secondo le necessità
-
-FA
-FA
+512.21
 
 max 3
 2
-2
 
-aiuto cdo
-suff e sdt ricognitori telecomanogni 2 anni, come parte del CR
-dati elo e mecc ricognitori telecomandati
-elo
-uff gr otg L DCA
-ogni 2 anni, come parte del CTT
+max 19
+
+max 19
+5
+
+C specialisti sic mil
+
+C specialisti cdt dist PM
+C specialisti uff sic mil GU
+
+87
+
+3
+5
+
+C specialisti Comca II
+C specialisti ASEs
+
+cdt, sost cdt e aiut a livello di rgt
+assist spir pz armi di nuova
+nomina
+militari della sic mil con funzione speciale e/o che necessitano di un’istruzione
+speciale
+futuri cdt dist PM
+futuri uff sic mil GU
 
 1.5 Servizi ausiliari e altri organi incaricati dell’amministrazione
 C specialisti per segretari
@@ -6323,79 +6293,128 @@ capo SIT e uff media e info
 C specialisti Comca I
 3
 cdt e sost cdt a livello di bat/gr
-C specialisti Comca II
-C specialisti ASEs
 
-3
-5
+2
 
-C specialisti sic mil
+aiuto cdo
+suff e sdt ricognitori telecomanogni 2 anni, come parte del CR
+dati elo e mecc ricognitori telecomandati
+elo
+uff gr otg L DCA
+ogni 2 anni, come parte del CTT
 
-max 19
+max 2
+2
 
-C specialisti cdt dist PM
-C specialisti uff sic mil GU
-
-max 19
-5
-
-89
-
-cdt, sost cdt e aiut a livello di rgt
-assist spir pz armi di nuova
-nomina
-militari della sic mil con funzione speciale e/o che necessitano di un’istruzione
-speciale
-futuri cdt dist PM
-futuri uff sic mil GU
-
-FA
-UFIFA
-UFIFA
-
-UC
-UC
+C specialisti uff sic O
+C specialisti dir impg picchetto
+incidenti
+C specialisti br DCA
+C specialisti ricognitori
+telecomandati elo / mecc
+ricognitori telecomandati
+C specialisti uff gr otg L DCA
 
 gli aiut a livello di bat / gr assolvono il corso
 durante il C tecn A aiut
 
-UC
-SMG SIT
-SMG SIT
-SMG SIT
-GrpEs
-Grop
-Grop
-Grop
+secondo le necessità
 
-512.21
+secondo le necessità
 
-Ordinanza sui servizi d’istruzione
+futuri pil ricognitori telecomandati
+e uff operatori carico utile
+uff sic O
+dir impg picchetto incidenti
+
+max 12
+
+Osservazioni
+
+C specialisti pil ricognitori telecomandati e uff operatori carico utile
+
+Partecipanti e aspiranti
+
+Giorni
 
 II. SPT (senza ric/CQ/CR/
 CTT/SSI e S spec trp)
 
-Giorni
+Ordinanza sui servizi d’istruzione
 
-Partecipanti e aspiranti
+Grop
+Grop
 
-Osservazioni
+Grop
+
+SMG SIT
+GrpEs
+
+UC
+SMG SIT
+SMG SIT
+
+UC
+
+UC
+
+UFIFA
+
+FA
+UFIFA
+
+FA
+FA
+
+FA
 
 Competente
 
-C specialisti SPAC
-C specialisti med mil I e II
-C specialisti psic mil
-C specialisti SPP
-C specialisti suff tamb
-C specialisti per uff sport GU
+512.21
 
-5
-4
-3
-max 5
-5
-5
+88
+
+secondo le necessità
+
+in caso di riequipaggiamento
+
+UFTL
+UFTL
+UFTL
+FA
+
+Grop
+Grop
+UFTC
+UFTL
+
+Grop
+Grsan
+Grsan
+FT
+FT
+Grci
+
+UFTL
+
+max 19
+
+ogni 2 anni
+
+prima dell’incorporazione come uff sport;
+è organizzato a seconda delle necessità
+
+ogni 2 anni
+secondo le necessità
+
+secondo le necessità
+
+512.21
+
+Competente
+
+2.2 C addestr
+C addestr per arti trp
 
 tutti gli uff prot AC
 med mil
@@ -6404,14 +6423,25 @@ uff incorporati nel SPP
 suff tamb, asp sgt dopo 2 CR
 futuri uff sport GU
 
-secondo le necessità
+Osservazioni
 
-Grop
-Grsan
-Grsan
-FT
-FT
-Grci
+FA
+
+5
+4
+3
+max 5
+5
+5
+
+C specialisti SPAC
+C specialisti med mil I e II
+C specialisti psic mil
+C specialisti SPP
+C specialisti suff tamb
+C specialisti per uff sport GU
+
+Partecipanti e aspiranti
 
 2. Corso d’allenamento (C allen)/Corso d’addestramento (C addestr)
 2.1 C allen
@@ -6444,66 +6474,45 @@ carico utile
 C allen per espl par
 5
 espl par
-2.2 C addestr
-C addestr per arti trp
 
-90
-
-max 19
-
-secondo le necessità
-
-ogni 2 anni
-secondo le necessità
-prima dell’incorporazione come uff sport;
-è organizzato a seconda delle necessità
-
-ogni 2 anni
-
-Grop
-Grop
-UFTC
-UFTL
-UFTL
-UFTL
-UFTL
-FA
-FA
-
-in caso di riequipaggiamento
-
-UFTL
-
-512.21
-
-Ordinanza sui servizi d’istruzione
+Giorni
 
 II. SPT (senza ric/CQ/CR/
 CTT/SSI e S spec trp)
 
-Giorni
+Ordinanza sui servizi d’istruzione
 
-Partecipanti e aspiranti
+max 5
 
-3. Corsi d’introduzione (CI)
-3.1 UFTC
-CI per guide alp mil
+CI per org cond
+
+89
+
+max 5
+max 12
+max 12
+
+CI per uff spec trp trm
+CI per spec EED
+CI per spec critt
+
+12
+3
+12
+max 5
+
+12
 
 19
-
-CI S sett val
-
-5
-
-militari di tutti i gradi con brevetto
-di guida alpina civile che non hanno
-assolto la SR spec mont
-militari del gr val Es 1
 
 3.2 UFTS
 CI cdt tiro art + lm 12 cm
 
-19
+5
+
+5
+
+CI S sett val
 
 CI per cdt tiro di ricognitori
 telecomandati
@@ -6514,40 +6523,19 @@ CI per cdt cp bl, cp fort e
 cp trm br fort
 CI per suff / uff S Tc
 
-5
+19
 
-CI per uff spec trp trm
-CI per spec EED
-CI per spec critt
+Giorni
 
-max 5
-max 12
-max 12
+3. Corsi d’introduzione (CI)
+3.1 UFTC
+CI per guide alp mil
 
-CI per org cond
+II. SPT (senza ric/CQ/CR/
+CTT/SSI e S spec trp)
 
-max 5
+Ordinanza sui servizi d’istruzione
 
-91
-
-12
-3
-12
-max 5
-12
-
-Osservazioni
-
-UFTC
-UFTC
-
-tutti gli uff fant/TML/art/fort che
-diventano cdt tiro
-cdt tiro trp art/fort che diventano
-cdt tiro di ricognitori telecomandati
-cdt br / div di nuova nomina
-futuri uff info art (uff sub)
-nuovi titolari della funzione
 uff e suff di nuova incorporazione
 nel S Tc
 nuovi titolari della funzione
@@ -6556,103 +6544,120 @@ futu
 ri spec critt
 nuovi titolari della funzione
 
-Competente
+cdt br / div di nuova nomina
+futuri uff info art (uff sub)
+nuovi titolari della funzione
 
-UFTS
-UFTS
+tutti gli uff fant/TML/art/fort che
+diventano cdt tiro
+cdt tiro trp art/fort che diventano
+cdt tiro di ricognitori telecomandati
 
-istruzione come capo po impg telematica
-
-UFTS
-UFTS
-UFTS
-UFTS
-UFTS
-UFTS
-UFTS
-UFTS
-UFTS
-
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-II. SPT (senza ric/CQ/CR/
-CTT/SSI e S spec trp)
-
-Giorni
+militari di tutti i gradi con brevetto
+di guida alpina civile che non hanno
+assolto la SR spec mont
+militari del gr val Es 1
 
 Partecipanti e aspiranti
 
+istruzione come capo po impg telematica
+
 Osservazioni
 
+UFTS
+
+UFTS
+UFTS
+UFTS
+
+UFTS
+
+UFTS
+UFTS
+UFTS
+UFTS
+
+UFTS
+
+UFTS
+
+UFTC
+
+UFTC
+
 Competente
+
+512.21
+
+4
+
+4
+
+4
+
+3
+
+10
+
+5
+
+12
+
+12
+
+5
+
+12
+
+5
+19
+5
+5
+
+CI I per uff mun
+
+CI II per uff mun
+
+CI III per uff mun
+
+CI IV per cdt U SM
+
+CI V per capi sez sostg
+
+CI FUG
+
+CI 1 spec carb
+
+CI 2 spec carb
+
+CI carrelli elv
+
+CI per conducenti di cani
+
+CI assort impg macerie
+CI trp salv
+CI ord uff
+CI arti trp
+
+90
+
+19
+19
+
+Giorni
 
 3.3 UFTL
 CI S san
 CI per asp uff trp trsp 1/2
 
-19
-19
-4
+II. SPT (senza ric/CQ/CR/
+CTT/SSI e S spec trp)
 
-senza med, dent e farm
-militari senza licenza di condurre
-militare cat III
-soltanto fo sostg
+Ordinanza sui servizi d’istruzione
 
-UFTL
-UFTL
-
-CI I per uff mun
-CI II per uff mun
-
-4
-
-senza bat sostg
-
-UFTL
-
-CI III per uff mun
-
-4
-
-senza rgt sostg
-
-UFTL
-
-CI IV per cdt U SM
-
-3
-10
-
-per cdt cp SM e cp mun
-come secondo impiego
-soltanto per uff che non hanno assolto l’istr sostg in
-una SU
-
-UFTL
-
-CI V per capi sez sostg
-CI FUG
-
-5
-
-CI 1 spec carb
-
-12
-
-CI 2 spec carb
-
-12
-
-CI carrelli elv
-
-5
-
-CI per conducenti di cani
-
-12
+asp uff di altre Armi
+militari di tutte le Armi
+militari di tutte le Armi
 
 sdt/suff trasferiti nelle trp san
 asp uff trp trsp (circol e trsp)
@@ -6676,52 +6681,117 @@ militari di tutte le Armi equipaggiati con carrelli elv
 futuri conducenti di cani da
 guardia e da catastrofe
 
-CI assort impg macerie
-CI trp salv
-CI ord uff
-CI arti trp
+Partecipanti e aspiranti
 
-5
-19
-5
-5
+per cdt cp SM e cp mun
+come secondo impiego
+soltanto per uff che non hanno assolto l’istr sostg in
+una SU
 
-92
+senza rgt sostg
 
-asp uff di altre Armi
-militari di tutte le Armi
-militari di tutte le Armi
+senza bat sostg
+
+senza med, dent e farm
+militari senza licenza di condurre
+militare cat III
+soltanto fo sostg
+
+Osservazioni
+
+UFTL
+UFTL
+UFTL
+UFTL
 
 UFTL
 
 UFTL
+
+UFTL
+
+UFTL
+
+UFTL
+
+UFTL
+
+UFTL
+
+UFTL
+
+UFTL
+
+UFTL
+
 UFTL
 UFTL
-UFTL
-UFTL
-UFTL
-UFTL
-UFTL
-UFTL
-UFTL
+
+Competente
 
 512.21
 
-Ordinanza sui servizi d’istruzione
-
-II. SPT (senza ric/CQ/CR/
-CTT/SSI e S spec trp)
-
-3.4 FA / UFIFA
-CI per nuovi uff SMG FA
+2
 
 Giorni
 
+uff SMG di nuova nomina
+
 Partecipanti e aspiranti
 
-2
+1
 
-uff SMG di nuova nomina
+5
+5
+
+4
+19
+12
+
+5
+
+CI mob per quadri trp
+
+CI S ter/uff SM ter
+CI fraz SMEs
+
+CI I SPP
+CI II SPP
+CI per uff ferr
+
+CI per uff ferr
+
+91
+
+5
+
+CI per uff mob
+
+prima dell’incorporazione come spec lab
+SPAC; futuri capi sez dopo aver assolto
+il C tecn A SPAC
+prima del trasferimento nella mob; eccezionalmente al più tardi il 1° anno d’incorporazione
+
+Osservazioni
+
+uff di nuova incorporazione
+nel SMferr
+
+futuri uff SPP
+futuri uff SPP
+uff ferr di nuova nomina
+
+soltanto militari che hanno assolto
+una SU per uff ferr
+
+uff di nuova incorporazione
+nelle fo mob
+nuovi cdt trp, capi dist mob,
+uff prot AC di C trp e sgtm U
+uff SM ter e cdt cp SM ter
+prima del trasferimento nel S ter
+uff di nuova incorporazione nello SM di
+condotta dell’esercito
 
 3.5 Servizi ausiliari e altri organi incaricati dell’amministrazione
 CI PM
@@ -6734,109 +6804,39 @@ CI per spec lab AC
 19
 sdt/suff istruiti come spec lab AC
 e futuri capi sez lab AC
-CI per uff mob
 
-5
+3.4 FA / UFIFA
+CI per nuovi uff SMG FA
 
-CI mob per quadri trp
+II. SPT (senza ric/CQ/CR/
+CTT/SSI e S spec trp)
 
-1
+Ordinanza sui servizi d’istruzione
 
-CI S ter/uff SM ter
-CI fraz SMEs
+SMferr
 
-5
-5
-
-CI I SPP
-CI II SPP
-CI per uff ferr
-
-4
-19
-12
-
-futuri uff SPP
-futuri uff SPP
-uff ferr di nuova nomina
-
-CI per uff ferr
-
-5
-
-uff di nuova incorporazione
-nel SMferr
-
-93
-
-Osservazioni
-
-Competente
-
-UFIFA
-
-prima dell’incorporazione come spec lab
-SPAC; futuri capi sez dopo aver assolto
-il C tecn A SPAC
-prima del trasferimento nella mob; eccezionalmente al più tardi il 1° anno d’incorporazione
-
-uff di nuova incorporazione
-nelle fo mob
-nuovi cdt trp, capi dist mob,
-uff prot AC di C trp e sgtm U
-uff SM ter e cdt cp SM ter
-prima del trasferimento nel S ter
-uff di nuova incorporazione nello SM di
-condotta dell’esercito
-
-soltanto militari che hanno assolto
-una SU per uff ferr
-
-Grop
-Grop
-Grop
-Grop
-Grop
 Grlog
 SCSM dottrina e istruzione
 operativa
 FT
 FT
 SMferr
-SMferr
+
+Grop
+
+Grop
+
+Grop
+Grop
+Grop
+
+UFIFA
+
+Competente
 
 512.21
 
-Ordinanza sui servizi d’istruzione
-
-II. SPT (senza ric/CQ/CR/
-CTT/SSI e S spec trp)
-
-Giorni
-
-Partecipanti e aspiranti
-
-4. Altri SPT
-S pratico per capp
-C sport mil GU
-C sport mil per sportivi qual
-
-5
-max 12
-max 12
-
-futuri monitori di sport d’unità
-futuri monitori di sport d’unità
-
-CB di combattimento
-
 19
-
-Isp cav su pz mob
-CB tecn esplo trp salv
-CB tecn salv
-CB tecn salv prot vie respiratorie
-CB tecn salv luogo danno
 
 3
 12
@@ -6844,7 +6844,31 @@ CB tecn salv luogo danno
 5
 5
 
-94
+CB di combattimento
+
+Isp cav su pz mob
+CB tecn esplo trp salv
+CB tecn salv
+CB tecn salv prot vie respiratorie
+CB tecn salv luogo danno
+
+92
+
+5
+max 12
+max 12
+
+Giorni
+
+4. Altri SPT
+S pratico per capp
+C sport mil GU
+C sport mil per sportivi qual
+
+II. SPT (senza ric/CQ/CR/
+CTT/SSI e S spec trp)
+
+Ordinanza sui servizi d’istruzione
 
 uff sub fant TML, art, FA, trp G,
 trp fort, CGF, trp trm, trp sostg,
@@ -6856,548 +6880,416 @@ uff sub trp salv
 uff sub trp salv
 uff sub trp salv
 
+futuri monitori di sport d’unità
+futuri monitori di sport d’unità
+
+Partecipanti e aspiranti
+
 Osservazioni
 
-Competente
+UFTL
+UFTL
+UFTL
+UFTL
+UFTL
+
+UFTC
 
 GrpEs
 GU
 FT
-UFTC
 
-UFTL
-UFTL
-UFTL
-UFTL
-UFTL
-
-Ordinanza sui servizi d’istruzione
+Competente
 
 512.21
 
-Appendice 6
-(art. 28 cpv. 3)
+93
 
-Competenza e procedura per la chiamata
-Sezione 1: Immissione dei dati nel PISA
-I dati che servono alla chiamata con PISA sono immessi nel PISA come segue:
-
-95
-
-a.
-
-dati provenienti dalla tabella annuale delle scuole e dalla tabella annuale dei corsi del DDPS: dal Gruppo della condotta dell’istruzione
-delle Forze terrestri;
-
-b.
+37
 
 indicazioni particolari per l’ordine di marcia:
 1. per i servizi d’istruzione, senza servizi d’istruzione delle formazioni: dall’unità amministrativa competente per la scuola o per il corso,
 2. per i servizi d’istruzione delle formazioni (senza CTT): dal tenitore del controllo di corpo (TCC);
 
+dati personali dell’avviso di servizio e dati dell’ordine d’avviso di servizio: dalle unità amministrative secondo la sezione 2, colonna 2.
+
+b.
+
 c.
 
-dati personali dell’avviso di servizio e dati dell’ordine d’avviso di servizio: dalle unità amministrative secondo la sezione 2, colonna 2.
+Aggiornato secondo il n. 4 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
+
+dati provenienti dalla tabella annuale delle scuole e dalla tabella annuale dei corsi del DDPS: dal Gruppo della condotta dell’istruzione
+delle Forze terrestri;
+
+Appendice 637
+(art. 28 cpv. 3)
 
 512.21
 
+a.
+
+I dati che servono alla chiamata con PISA sono immessi nel PISA come segue:
+
+Sezione 1: Immissione dei dati nel PISA
+
+Competenza e procedura per la chiamata
+
 Ordinanza sui servizi d’istruzione
 
-Sezione 2: Competenza e procedura
-Colonna n. 1
+GrpEs1
 
-Colonna n. 2
+Genere del servizio
+
+1. Scuola reclute come recluta
 
 Colonna n. 3
 
 Colonna n. 4
 
-Colonna n. 5
+94
 
-Genere del servizio
+Organo amm
+TCC ct
 
-Competente per immettere
-i dati personali nel PISA
-
-Genere dell’esecuzione
-
-Invio degli OM
-
-Osservazioni
-
-1. Scuola reclute come recluta
-
-Reclute federali (fed): Cantone (Ct)=AS secondo direttive del GrpEs1) (incluse
-le recl donne)
-Reclute cantonali (ct): Ct=
-AS secondo direttive GrpEs
-
-PISA con OM per reclute
-
-Ct
-
-1) Per recl auto di tutte le
-
-2. Completamento scuola
-reclute nel caso di scuole
-divise in due parti come
-per esempio per funzioni
-delle truppe di trasporto
-
-POS federali: GrpEs2) =AS
-
+4. Corso tecnico per aiutanti di
+POS fed: organo amm=AS
 PISA con OM
-
-3. Scuola sottufficiali
-
-POS ct: TCC ct=AS
-secondo OAS GrpEs
-
-POS fed: organo amm3)
-=AS
-POS ct: TCC ct=AS
-per aspiranti della fanteria
-e delle trp salv: secondo
-direttive GrpEs4)
-per asp suff circol e trsp: secondo OAS UFTL
-
-96
-
-Armi e per recl pol str secondo direttive UFTL
+stato maggiore e per specialisti
+POS ct: TCC ct=AS secondo OAS
+nonché servizio pratico per
+organo amm competente per
+aspiranti suff tecn
+l’istruzione
 
 GrpEs
 Tenitore del controllo
 di corpo ct
 
-PISA con OM
+GrpEs
+
+Invio degli OM
 
 Organo amm
 
-2) Per recl auto di tutte le
+PISA con OM
 
-Armi secondo OAS UFTL
+PISA con OM per reclute
 
-3) Per asp suff circol e trsp
+Genere dell’esecuzione
 
-di tutte le Armi secondo
+POS fed: organo amm3) =AS
+PISA con OM
+POS ct: TCC ct=AS
+per aspiranti della fanteria
+e delle trp salv: secondo
+direttive GrpEs4)
+per asp suff circol e trsp: secondo
 OAS UFTL
-4) Per SSU per capicucina
-e SSU trm per cpl d’ufficio: secondo OAS GrpEs
 
-512.21
+3. Scuola sottufficiali
 
-Ordinanza sui servizi d’istruzione
-
-Colonna n. 1
+2. Completamento scuola reclute POS federali: GrpEs2) =AS
+nel caso di scuole divise in due
+POS ct: TCC ct=AS
+parti come per esempio per
+secondo OAS GrpEs
+funzioni delle truppe di trasporto
 
 Colonna n. 2
-
-Colonna n. 3
-
-Colonna n. 4
-
-Colonna n. 5
-
-Genere del servizio
 
 Competente per immettere
 i dati personali nel PISA
 
-Genere dell’esecuzione
+Colonna n. 1
 
-Invio degli OM
+Sezione 2: Competenza e procedura
 
-Osservazioni
+Ordinanza sui servizi d’istruzione
 
-4. Corso tecnico per aiutanti
-di stato maggiore e per
-specialisti nonché servizio pratico per aspiranti
-suff tecn
-
-POS fed: organo amm=AS
-
-PISA con OM
-
-Organo amm
-TCC ct
-
-5. Scuola per furieri, per sergenti maggiori e ufficiali
-
-POS fed: organo amm=AS
-
-PISA con OM
-
-Organo amm
-TCC ct
-
-6. Servizio pratico
-
-POS fed: organo amm5)
-=AS
-
-PISA con OM
-
-Organo amm
-
-5) Per suff circol e trsp di
-
-TCC ct
+Colonna n. 5
 
 tutte le Armi secondo OAS
 UFTL
+4) Per SSU per capicucina e
+SSU trm per cpl d’ufficio: secondo OAS GrpEs
 
-POS ct: TCC ct=AS secondo
-OAS organo amm competente
-per l’istruzione
+3) Per asp suff circol e trsp di
 
-POS ct: TCC ct=AS; per aspiranti della fanteria e delle trp
-salv: secondo OAS GrpEs
+mi secondo OAS UFTL
 
-POS ct: TCC ct=AS secondo
-OAS dell’organo amm o del
-cdo competente per la scuola6);
-per suff circol e trsp secondo
-OAS UFTL
-7. Servizio d’istruzione per
-ufficiali secondo l’OSI
-nonché dei corpi di truppa, fatte salve l’OSVM e
-l’OSCR
+2) Per recl auto di tutte le Ar-
 
-97
+mi e per recl pol str secondo
+direttive UFTL
 
-POS fed: organo amm=AS
-POS ct: TCC ct=AS7) secondo
-OAS organo amm competente
-per l’istruzione: per C cond I
-delle div tramite il cdo
-GU=AS
+1) Per recl auto di tutte le Ar-
 
-6) Per caporali capicucina,
+Osservazioni
 
-cpl suff d’ufficio, suff superiori e uff della fanteria
-e delle trp salv: secondo
-OAS GrpEs
+512.21
+
+Colonna n. 3
+
+Colonna n. 4
+
+Comandi delle GU
+
+8. Servizio d’istruzione
+POS fed: cdo GU=AS
+degli ufficiali in eserPOS ct: cdo GU=AS
+cizi e corsi delle Grandi Unità
+secondo OSI
+
+95
+
 PISA con OM
 
 Organo amm
 TCC ct
 
-7) Per ufficiali della fante-
+7. Servizio d’istruzione per uffi- POS fed: organo amm=AS
+PISA con OM
+ciali secondo l’OSI nonché dei POS ct: TCC ct=AS7) secondo
+corpi di truppa, fatte salve
+OAS organo amm competente per
+l’OSVM e l’OSCR
+l’istruzione: per C cond I delle div
+tramite il cdo GU=AS
 
-ria e delle trp salv: secondo OAS
+6. Servizio pratico
+Organo amm
+TCC ct
+
+Invio degli OM
+
+POS fed: organo amm5) =AS
+PISA con OM
+POS ct: TCC ct=AS secondo OAS
+dell’organo amm o del cdo competente per la scuola6);
+per suff circol e trsp secondo OAS
+UFTL
+
+Genere dell’esecuzione
+
+Organo amm
+TCC ct
+
+Genere del servizio
+
+5. Scuola per furieri, per sergenti POS fed: organo amm=AS
+PISA con OM
+maggiori e ufficiali
+POS ct: TCC ct=AS; per aspiranti
+della fanteria e delle trp salv: secondo OAS GrpEs
+
+Colonna n. 2
+
+Competente per immettere
+i dati personali nel PISA
+
+Colonna n. 1
+
+Ordinanza sui servizi d’istruzione
+
+Colonna n. 5
+
+delle trp salv: secondo OAS
 GrpEs per le scuole
 dell’UFTC e l’UFTL
 
-512.21
+7) Per ufficiali della fanteria e
 
-Ordinanza sui servizi d’istruzione
+cpl suff d’ufficio, suff superiori e uff della fanteria e delle
+trp salv: secondo OAS GrpEs
 
-Colonna n. 1
+6) Per caporali capicucina,
 
-Colonna n. 2
+le Armi secondo OAS UFTL
 
-Colonna n. 3
-
-Colonna n. 4
-
-Colonna n. 5
-
-Genere del servizio
-
-Competente per immettere
-i dati personali nel PISA
-
-Genere dell’esecuzione
-
-Invio degli OM
+5) Per suff circol e trsp di tutte
 
 Osservazioni
 
-8. Servizio d’istruzione
-degli ufficiali in esercizi e corsi delle Grandi
-Unità secondo OSI
-
-POS fed: cdo GU=AS
-
-PISA con OM
-
-Comandi delle GU
-
-9. Servizi speciali secondo
-OSI
+512.21
 
 POS fed: organo amm=AS
-
-POS ct: cdo GU=AS
-
-PISA oppure TCC fed o
-POS ct: TCC ct=AS eventual- TCC ct o cdo GU
-mente, per determinati servizi: con OM allestiti da loro
-
-Organo amm, TCC ct,
+PISA oppure TCC fed o TCC Organo amm, TCC ct,
+ct o cdo GU
 comandi delle GU
-
-cdo GU=AS
-10. Servizi d’istruzione
-delle formazioni
-
-Dal PISA nonché TCC fed
-e ct secondo indicazioni
-dei cdt trp
-
-PISA o, in casi particolari, TCC fed o ct
-con OM allestiti da loro
-
-Cdt trp e, in casi particolari, TCC fed o ct
-
-11. CTT
-
-cdo GU=AS
-
-PISA con OM
-
-cdo GU
-
-12. Personale per l’esercizio
-e la manutenzione in
-scuole e corsi senza militari della riserva di
-personale secondo il
-numero 16
-
-POS fed: organo amm=AS
-POS ct: TCC ct=AS
-
-Organo amm, TCC fed
-e ct con OM allestiti
-da loro
-
-Organo amm, TCC fed
-e ct che allestiscono
-gli OM
-
-98
-
-Gli OM sono inviati ai cdt
-trp dalla divisione principale dell’informatica del
-DDPS per il tramite del
-TCC
-
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-Colonna n. 1
-
-Colonna n. 2
-
-Colonna n. 3
+POS ct: TCC ct=AS eventualmente, per determinati servizi: cdo con OM allestiti da loro
+GU=AS
 
 Colonna n. 4
 
-Colonna n. 5
-
-Genere del servizio
-
-Competente per immettere
-i dati personali nel PISA
-
-Genere dell’esecuzione
-
-Invio degli OM
-
-Osservazioni
+96
 
 13. Corsi d’addestramento
 e corsi speciali degli
 uffici federali (UF)
 
 POS fed: organo amm=AS
-
 PISA, organo amm o
-POS ct: TCC ct=AS secondo TCC fed o ct con OM
-OAS organo amm competente allestiti da loro
+POS ct: TCC ct=AS secondo OAS TCC fed o ct con OM
+organo amm competente per i cor- allestiti da loro
+si d’addestramento e per i corsi per specialisti
+
+12. Personale per l’esercizio e la POS fed: organo amm=AS
+manutenzione in scuole e corsi POS ct: TCC ct=AS
+senza militari della riserva di
+personale secondo il numero 16
+
+Organo amm, TCC fed
+e ct con OM allestiti
+da loro
+
+PISA con OM
+
+11. CTT
+
+cdo GU=AS
+
+PISA o, in casi particolari, TCC fed o ct
+con OM allestiti da loro
+
+10. Servizi d’istruzione delle for- Dal PISA nonché TCC fed
+mazioni
+e ct secondo indicazioni
+dei cdt trp
 
 Organo amm o TCC fed
 o ct
 
-per i corsi d’addestramento e per i corsi per specialisti
-14. Ricognizioni
+Organo amm, TCC fed
+e ct che allestiscono
+gli OM
 
-POS fed: organo amm=AS
-POS ct: TCC ct=AS secondo indicazioni dei cdt trp
+cdo GU
 
-15. Servizi d’istruzione non
-contemplati nei numeri
-1-13
+Cdt trp e, in casi particolari, TCC fed o ct
+
+Invio degli OM
+
+9. Servizi speciali secondo OSI
+
+Colonna n. 3
+
+Genere del servizio
+
+Genere dell’esecuzione
+
+Colonna n. 2
+
+Competente per immettere
+i dati personali nel PISA
+
+Colonna n. 1
+
+Ordinanza sui servizi d’istruzione
+
+Colonna n. 5
+
+Gli OM sono inviati ai cdt trp
+dalla divisione principale
+dell’informatica del DDPS per
+il tramite del TCC
+
+Osservazioni
+
+512.21
+
+PISA con OM
+
 16. Servizi di militari della
 riserva di personale,
 eccettuati i numeri 3-15
 
-99
-
-POS fed: TCC=AS
-
-PISA, TCC fed o ct
-nonché cdt trp con OM
-allestiti da loro
-
-Organo amm, TCC fed e ct,
-nonché cdt trp che allestiscono gli OM
+97
 
 Organo amm, TCC fed
 e ct nonché cdt trp
 con OM allestiti da loro
 
-Organo amm, TCC fed e ct
-nonché cdt trp che allestiscono gli OM
+15. Servizi d’istruzione non contemplati nei numeri
+1-13
 
-PISA con OM
+POS fed: TCC=AS
 
-TCC
+POS fed: organo amm=AS
+PISA, TCC fed o ct
+POS ct: TCC ct=AS secondo indi- nonché cdt trp con OM
+allestiti da loro
+cazioni dei cdt trp
 
-512.21
+14. Ricognizioni
 
-Ordinanza sui servizi d’istruzione
-
-Appendice 7
-(art. 46 cpv. 1 e 48 cpv. 1)
-
-Procedura e competenze per il differimento del servizio e il servizio anticipato
-Colonna n.
-1
-
-2
-
-3
+Colonna n. 3
 
 Genere del servizio
 
-Richiedente
+Genere dell’esecuzione
 
-Destinatario della doman- Organi interessati
-da
+Colonna n. 2
+
+Competente per immettere
+i dati personali nel PISA
+
+Colonna n. 1
+
+Ordinanza sui servizi d’istruzione
+
+Colonna n. 4
+
+TCC
+
+Organo amm, TCC fed e ct
+nonché cdt trp che allestiscono
+gli OM
+
+Organo amm, TCC fed e ct,
+nonché cdt trp che allestiscono
+gli OM
+
+Invio degli OM
+
+Colonna n. 5
+Osservazioni
+
+512.21
+
+Persone soggette
+all’obbligo di prestare servizio militare (POS)
+
+Aspiranti
+sottufficiali
 
 1. Scuola reclute
 come recluta
-
-Recluta
-
-Cantone (Ct)
 
 2. Completamento
 della scuola
 reclute per scuole
 in due parti
 
-100
-
-Persone soggette
-all’obbligo di prestare servizio militare (POS)
-
-POS fed: GrpEs
-POS ct: Ct
-
-4
-
-5
-
-6
-
-7
-
-Decisione
-
-Destinatario copia o
-avviso a PISA sulla decisione «differimento»
-
-Osservazioni
-
-GrpEs
-
-1) Per recl circol e trsp di
-tutte le Armi secondo direttive UFTL
-2) Per reclute donne
-d’intesa con il Servizio
-Donne nell’esercito
-
-Reclute federali
-Cantone2)
-(fed): GrpEs emana
-direttive1)
-Reclute cantonali (ct): Cantone2)
-GrpEs emana direttive1)
-GrpEs3)
-Ct3) secondo
-direttive GrpEs
-
-GrpEs
-
-Cantone
-GrpEs
-
-3) Per recl circol e trsp di
-tutte le Armi secondo direttive UFTL
-
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-Colonna n.
-1
-
-2
-
-3
-
-Genere del servizio
-
-Richiedente
-
 3. Scuola
 sottufficiali
 
-Aspiranti
-sottufficiali
+98
 
-5
+3
 
-6
-
-7
-
-Destinatario della doman- Organi interessati
-da
-
-Decisione
-
-Destinatario copia o
-avviso a PISA sulla decisione «differimento»
-
-Osservazioni
+POS ct: Ct
 
 POS fed: organo
 amm
 
-Organo amm
-
-Cantone /
-Per candidati capicucina e
-ufficio federale (UF) asp suff circol e trsp di
-o Cdo di scuola
-tutte le Armi, copia
-all’UFTL
-Organo amm com4)
-Per capicucina e candipetente per la
-dati suff d’ufficio della fant
-scuola UF o Cdo
-e delle trp salv: decisione
-di scuola
-GrpEs; in caso di domande
-di riesame,
-
+POS fed: GrpEs
 POS ct: Ct
 
-4
+GrpEs
+
+Destinatario della
+domanda
 
 Per asp suff circol e
 trsp di tutte le Armi
@@ -7408,12 +7300,99 @@ emana direttive; per
 asp suff circol e trsp
 di
 
+...o
+
+Organi interessati
+
+4
+
 Ct, senza candidati
 capicucina e candidati suff d’ufficio
 della fant e delle trp
 salv4)
 
-tutte le Armi, secondo direttive UFTL
+Organo amm
+
+GrpEs3)
+Ct3) secondo
+direttive GrpEs
+
+GrpEs
+
+Decisione
+
+5
+
+Aggiornato secondo il n. 4 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
+
+Recluta
+
+Genere del servizio
+
+38
+
+2
+
+Richiedente
+
+1
+
+Colonna n.
+
+3) Per recl circol e trsp di
+tutte le Armi secondo direttive UFTL
+
+2) ...
+
+1) ...
+
+Osservazioni
+
+7
+
+Appendice 738
+(art. 46 cpv. 1 e 48 cpv. 1)
+
+512.21
+
+Cantone /
+Per candidati capicucina e
+ufficio federale (UF) asp suff circol e trsp di
+o Cdo di scuola
+tutte le Armi, copia
+all’UFTL
+Organo amm com4) Per capicucina e candipetente per la
+scuola UF o Cdo
+dati suff d’ufficio della fant
+di scuola
+e delle trp salv: decisione
+GrpEs; in caso di domande
+di riesame,
+
+Cantone
+GrpEs
+
+GrpEs
+
+GrpEs
+
+Destinatario copia o
+avviso a PISA sulla decisione «differimento»
+
+6
+
+Procedura e competenze per il differimento del servizio e il servizio anticipato
+
+Ordinanza sui servizi d’istruzione
+
+Richiedente
+
+Persone soggette
+all’obbligo di prestare servizio militare
+
+Caporale
+
+Genere del servizio
 
 4. Corso tecnico per
 aiutanti di stato
@@ -7423,22 +7402,47 @@ servizio pratico
 per sottufficiali
 tecnici
 
-101
+5. Servizio pratico
+come caporale
 
-Persone soggette
-all’obbligo di prestare servizio militare
+99
+
+2
+
+1
+
+Colonna n.
+
+Ordinanza sui servizi d’istruzione
+
+POS ct: Ct
 
 POS fed: organo
 amm
+
 POS ct: Ct
+
+POS fed: organo
+amm
+
+Destinatario della
+domanda
+
+3
+
+Organo amm5)
+
+Decisione
+
+5
 
 d’intesa con il Ct; copia
 della decisione al Ct e
 all’UFTL
-Organo amm5)
 
-Organo amm compe- Ct5)
-tente per l’istruzione
+Osservazioni
+
+7
 
 5) Per aiutanti di stato
 maggiore, d’intesa con
@@ -7450,58 +7454,10 @@ scuola
 Cantone
 UF o Cdo di scuola
 
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-Colonna n.
-1
-
-2
-
-3
-
-Genere del servizio
-
-Richiedente
-
-Destinatario della doman- Organi interessati
-da
-
-5. Servizio pratico
-come caporale
-
-Caporale
-
-POS fed: organo
-amm
-POS ct: Ct
-
-6. Scuola per furieri
-
-7. Servizio pratico
-come furiere
-
-102
-
-Aspirante furiere
-
-Furiere
-
-4
-
-5
-
-6
-
-7
-
-Decisione
-
 Destinatario copia o
 avviso a PISA sulla decisione «differimento»
 
-Osservazioni
+6
 
 Per cpl circol e trsp Organo amm
 Cantone / UF
@@ -7518,7 +7474,9 @@ d’ufficio della fant e delle
 pratico; per cpl circol suff d’ufficio della
 pratico
 trp salv: decisione GrpEs;
-e trsp di tutte le Armi, fant e delle trp salv6) UF/Cdo di scuola
+6)
+e trsp di tutte le Armi, fant e delle trp salv
+UF/Cdo di scuola
 in caso di domande di riesecondo direttive
 same, d’intesa con il Ct.
 UFTL
@@ -7527,36 +7485,118 @@ al Ct e all’UFTL.
 Per cpl circol e trsp, copia
 all’UFTL
 
+Organo amm compe- Ct5)
+tente per l’istruzione
+
+tutte le Armi, secondo direttive UFTL
+
+Organi interessati
+
+4
+
+512.21
+
+Richiedente
+
+Aspirante furiere
+
+Furiere
+
+Aspirante sergente
+maggiore d’unità
+
+Sergente maggiore
+d’unità
+
+Genere del servizio
+
+6. Scuola per furieri
+
+7. Servizio pratico
+come furiere
+
+8. Scuola per sergenti maggiori
+
+9. Servizio pratico
+come sergente
+maggiore
+
+100
+
+2
+
+1
+
+Colonna n.
+
+Ordinanza sui servizi d’istruzione
+
 POS fed: organo
 amm
 POS ct: Ct
 
-Organo amm
+POS fed: organo
+amm
+POS ct: Ct
 
-Cantone
+POS fed: organo
+amm
+POS ct: Ct
+
+POS fed: organo
+amm
+POS ct: Ct
+
+Destinatario della
+domanda
+
+3
+Organi interessati
+
+4
+
+Ct, senza sergenti
+maggiori della fant
+e delle trp salv10)
+
+Organo amm
 
 Ct, senza aspiranti
 della fant e delle
-trp salv7)
+trp salv9)
 
 Organo amm
 
-POS fed: organo
-amm
-POS ct: Ct
+Cantone / UF
+o Cdo di scuola
+UF o Cdo di scuola
 
-Organo amm
+Cantone
 
 Cantone / UF
 o Cdo di scuola
 Ct, senza furieri della UF o Cdo di scuola
 fant e delle trp salv8)
 
-7) Per aspiranti della fant
-e delle trp salv: decisione
-GrpEs; in caso di domande di riesame, d’intesa
-con il Ct; copia della decisione al Ct e all’UFTL
-8) Per furieri della fant e
+Organo amm
+
+Ct, senza aspiranti
+della fant e delle
+trp salv7)
+Organo amm
+
+Cantone
+
+Destinatario copia o
+avviso a PISA sulla decisione «differimento»
+
+6
+
+Organo amm
+
+Decisione
+
+5
 
 delle trp salv: decisione
 GrpEs; in caso di domande
@@ -7565,102 +7605,94 @@ Ct; copia della decisione al
 Ct e all’UF o al Cdo di
 scuola
 
-512.21
-
-Ordinanza sui servizi d’istruzione
-
-Colonna n.
-1
-
-2
-
-3
-
-Genere del servizio
-
-Richiedente
-
-8. Scuola per sergenti maggiori
-
-Aspirante sergente
-maggiore d’unità
-
-9. Servizio pratico
-come sergente
-maggiore
-
-Sergente maggiore
-d’unità
-
-10. Scuola ufficiali
-
-Aspiranti ufficiali
-
-5
-
-6
-
-7
-
-Destinatario della doman- Organi interessati
-da
-
-Decisione
-
-Destinatario copia o
-avviso a PISA sulla decisione «differimento»
-
-Osservazioni
-
-POS fed: organo
-amm
-POS ct: Ct
-
-Organo amm
-
-Cantone
+10) Per sgtm della fant e
 
 9) Per asp della fant e
 delle trp salv: decisione
 GrpEs; in caso di domande di riesame, d’intesa
 con il Ct; copia della decisione al Ct
 
-POS fed: organo
-amm
-POS ct: Ct
+delle trp salv: decisione
+GrpEs; in caso di domande
+di riesame, d’intesa con il
+Ct; copia della decisione al
+Ct e all’UF o al Cdo di
+scuola
 
-Organo amm
+8) Per furieri della fant e
 
-Cantone / UF
-o Cdo di scuola
-UF o Cdo di scuola
+7) Per aspiranti della fant
+e delle trp salv: decisione
+GrpEs; in caso di domande di riesame, d’intesa
+con il Ct; copia della decisione al Ct e all’UFTL
 
-10) Per sgtm della fant e
+Osservazioni
 
-POS fed: organo
-amm
-POS ct: Ct
+7
+
+512.21
+
+Richiedente
+
+Aspiranti ufficiali
+
+Ufficiale
+
+Ufficiale
+
+Genere del servizio
+
+10. Scuola ufficiali
 
 11. Servizio pratico
 come tenente
 
-103
+12. Servizio pratico
+come primotenente per la promozione al grado
+di capitano come
+cdt
 
-Ufficiale
+101
+
+2
+
+1
+
+Colonna n.
+
+Ordinanza sui servizi d’istruzione
 
 Uff fed: organo
 amm
 Uff ct: Ct
 
-4
+Uff fed: organo
+amm
+Uff ct: Ct
 
-Ct, senza aspiranti
-della fant e delle
-trp salv9)
+POS ct: Ct
 
-Ct, senza sergenti
-maggiori della fant
-e delle trp salv10)
+POS fed: organo
+amm
+
+Destinatario della
+domanda
+
+3
+Decisione
+
+5
+
+Ct, senza uff della
+fant e delle trp salv13)
+
+Organo amm
+
+Ct, senza uff della
+fant e delle trp salv12)
+
+Organo amm
+
 UF in caso di trasfe- Organo amm
 rimento dell’aspisecondo l’apparrante, sotto forma di tenenza dell’aspiconsultazione
 rante in qualità di
@@ -7668,9 +7700,18 @@ rante in qualità di
 Ct in caso di trasferi- tenente
 mento dell’aspirante,
 sotto forma di consultazione
-Organo amm
-Ct, senza uff della
-fant e delle trp salv12)
+
+Organi interessati
+
+4
+
+Cantone / UF /
+Cdo di scuola
+UF o Cdo di scuola
+
+Cantone / UF /
+Cdo di scuola
+UF o Cdo di scuola
 
 Organo amm
 Cantone, senza POS
@@ -7678,50 +7719,50 @@ ct UF o Cdo di
 scuola
 UF o Cdo di scuola
 
-Cantone / UF /
-Cdo di scuola
-UF o Cdo di scuola
+Destinatario copia o
+avviso a PISA sulla decisione «differimento»
+
+6
 
 delle trp salv: decisione
-GrpEs; in caso di domande
-di riesame, d’intesa con il
-Ct; copia della decisione al
-Ct e all’UF o al Cdo di
-scuola
-11) Per aspiranti ufficiali
-della fant e delle trp salv:
-decisione GrpEs; in caso
-di domande di riesame,
-d’intesa con il Ct
+GrpEs; in caso di domande di riesame, d’intesa
+con il Ct; copia della decisione al Ct e all’UF o al
+Cdo di scuola
 
-12) Per uff della fant e
+13) Per uff della fant e
 
 delle trp salv: decisione
 GrpEs; in caso di domande di riesame, d’intesa
 con il Ct; copia della decisione al Ct e all’UF/Cdo
 di scuola
 
+12) Per uff della fant e
+
+della fant e delle trp salv:
+decisione GrpEs; in caso
+di domande di riesame,
+d’intesa con il Ct
+
+11) Per aspiranti ufficiali
+
+Osservazioni
+
+7
+
 512.21
-
-Ordinanza sui servizi d’istruzione
-
-Colonna n.
-1
-
-2
-
-3
-
-Genere del servizio
 
 Richiedente
 
-12. Servizio pratico
-come primotenente per la promozione al grado
-di capitano come
-cdt
+Persone soggette
+all’obbligo di prestare servizio militare
 
-Ufficiale
+Persone soggette
+all’obbligo di prestare servizio militare
+
+Persone soggette
+all’obbligo di prestare servizio militare
+
+Genere del servizio
 
 13. Servizio d’istruzione per ufficiali
 secondo OSI,
@@ -7732,154 +7773,142 @@ numeri 12, 13,
 tecn secondo OSI
 e dei corpi di trp
 
-Persone soggette
-all’obbligo di prestare servizio militare
-
 14. Servizio d’istruzione degli ufficiali in esercizi
 e corsi secondo
 OSI delle GU
 
-Persone soggette
-all’obbligo di prestare servizio militare
+15. Servizi speciali
+secondo OSI
 
-104
+102
 
-5
+2
 
-6
+1
 
-7
+Colonna n.
 
-Destinatario della doman- Organi interessati
-da
+Ordinanza sui servizi d’istruzione
 
-Decisione
+Unità amministrativa o cdo che ha
+allestito l’ordine di
+marcia
 
-Destinatario copia o
-avviso a PISA sulla decisione «differimento»
+Cdo della GU
 
-Osservazioni
+POS ct: Ct
 
-Uff fed: organo
+POS fed: organo
 amm
-Uff ct: Ct
 
-Organo amm
+Destinatario della
+domanda
 
-Cantone / UF /
-Cdo di scuola
-UF o Cdo di scuola
-
-13) Per uff della fant e
-
-Cantone, senza POS
-ct
-
-14) Per mil della fant e
+3
 
 POS fed: organo
 amm
 POS ct: Ct
-
-Cdo della GU
-
-4
-
-Ct, senza uff della
-fant e delle trp salv13)
 
 Le unità amministrative o i comandi
 che organizzano i
 servizi sono, se necessario, consultati
 
-Organo amm
+Organi interessati
 
-Ct14)
+4
 
-Unità amministrativa
-o cdo che organizza i
-servizi
+Unità amministrativa o cdo che ha
+allestito l’ordine di
+marcia
 
 POS fed: organo
-amm
+amm e TCC fed
 POS ct: Ct
-
-Cdo della GU cui il
-militare appartiene
 
 POS fed: organo
 amm e TCC fed
 Cantone
 
-delle trp salv: decisione
-GrpEs; in caso di domande di riesame, d’intesa
-con il Ct; copia della decisione al Ct e all’UF o al
-Cdo di scuola
-delle trp salv: accordo del
-GrpEs
+Unità amministrativa
+o cdo che organizza i
+servizi
 
-512.21
+Ct14)
 
-Ordinanza sui servizi d’istruzione
+Cdo della GU cui il
+militare appartiene
 
-Colonna n.
-1
-
-2
-
-3
-
-Genere del servizio
-
-Richiedente
-
-15. Servizi speciali
-secondo OSI
-
-16. Servizi d’istruzione delle formazioni
-
-17. CTT
-
-105
-
-5
-
-6
-
-7
-
-Destinatario della doman- Organi interessati
-da
-
-Decisione
+Cantone, senza POS
+ct
 
 Destinatario copia o
 avviso a PISA sulla decisione «differimento»
 
+6
+
+Organo amm
+
+Decisione
+
+5
+
+delle trp salv: accordo del
+GrpEs
+
+14) Per mil della fant e
+
 Osservazioni
 
-Persone soggette
-all’obbligo di prestare servizio militare
+7
 
-Unità amministrativa o cdo che ha
-allestito l’ordine di
-marcia
-
-Unità amministrativa o cdo che ha
-allestito l’ordine di
-marcia
-
-POS fed: organo
-amm e TCC fed
-POS ct: Ct
+512.21
 
 Soldati,
 appuntati,
 sottufficiali
 
-POS fed: TCC fed
+16. Servizi d’istruzione delle formazioni
+
+103
+
+17. CTT
+
+Richiedente
+
+Genere del servizio
 
 Ufficiali
+
+Ufficiali
+
+2
+
+1
+
+Colonna n.
+
+Ordinanza sui servizi d’istruzione
+
+Decisione
+
+5
+
+Cdt della formazio- TCC fed
+ne d’incorporazione:
+preavviso, di regola, Ct
+per suff e specialisti
+
+Organi interessati
+
+4
+
+Cdo GU, per la via
+di servizio
+
+Cdt superiore: preavviso
+
+Cdo GU
 
 Uff fed: organo amm, Organi di cdo ai quali Organo amm
 per la via di servizio l’uff è subordinato:
@@ -7888,23 +7917,17 @@ Uff ct: Ct, per la
 Ct
 via di servizio
 
-Ufficiali
-
-Cdo GU, per la via
-di servizio
-
 POS ct: Ct
 
-4
+POS fed: TCC fed
 
-Cdt della formazio- TCC fed
-ne d’incorporazione:
-preavviso, di regola, Ct
-per suff e specialisti
+Destinatario della
+domanda
 
-Cdt superiore: preavviso
+3
 
-Cdo GU
+Organi di cdo
+superiori / ev. Cantone
 
 Cdt della formazione d’incorporazione
 Cantone per POS
@@ -7913,26 +7936,21 @@ Cdt della formazione con la quale le
 POS avrebbero dovuto prestare servizio
 Organi di cdo superiori, per la via di servizio
 Cantone
-Organi di cdo
-superiori / ev. Cantone
+
+Destinatario copia o
+avviso a PISA sulla decisione «differimento»
+
+6
+Osservazioni
+
+7
 
 512.21
 
-Ordinanza sui servizi d’istruzione
-
-Colonna n.
-1
-
-2
-
-3
-
-Genere del servizio
-
-Richiedente
-
-Destinatario della doman- Organi interessati
-da
+Soldati,
+appuntati,
+sottufficiali
+Ufficiali
 
 18. Servizi d’istruzione delle formazioni non
 compiuti in formazioni come
@@ -7941,34 +7959,62 @@ specialisti, o come personale di
 servizio in scuole
 e corsi
 
-Soldati,
-appuntati,
-sottufficiali
-Ufficiali
+104
+
+19. Servizi nell’ambito della riserva
+di personale
+
+Richiedente
+
+Genere del servizio
+
+POS
+
+Uff ct: Ct
+
+2
+
+1
+
+Colonna n.
+
+Ordinanza sui servizi d’istruzione
+
+TCC
+
+Uff fed: organo amm
 
 POS fed: organo
 amm
 POS ct: Ct
 
-106
+Destinatario della
+domanda
+
+3
+
+Organo amm
 
 L’unità amministrativa o il cdo, presso
 cui il servizio dovrebbe essere prestato, viene consultato
 
-5
+TCC
 
-6
+Ct
 
-7
+Ct
+Organo amm
 
 Decisione
 
-Destinatario copia o
-avviso a PISA sulla decisione «differimento»
+5
 
-Osservazioni
+Organi interessati
+
+4
 
 Organo amm
+UF
 
 Cdt della formazione d’incorporazione
 Cantone per POS fed
@@ -7981,112 +8027,136 @@ Unità amministrativa
 o cdo presso cui si sarebbe dovuto prestare
 il servizio
 
-Ct
-Organo amm
+Destinatario copia o
+avviso a PISA sulla decisione «differimento»
 
-Uff fed: organo amm
-Uff ct: Ct
+6
+Osservazioni
 
-19. Servizi nell’ambito della riserva
-di personale
-
-4
-
-POS
-
-Ct
-
-TCC
-
-TCC
-
-Organo amm
-UF
+7
 
 512.21
 
-Ordinanza sui servizi d’istruzione
+SIB e SPT
 
-Appendice 8
-(art. 79 cpv. 2 e 3 nonché 82 cpv. 4)
+Promozione
 
-Competenza per l’assegnazione di proposte e l’approvazione delle proposte e delle promozioni
-Sezione 1: app fino aiut SM (milizia)
-Genere del servizio
-
-App, cpl e sgt
-
-Fur e sgtm
+105
 
 SIB
-
-istruttore d’unità o cdt/superiore
-sotto gli ordini del quale il militare da proporre presta servizio
-
-cdt di scuola o cdt/superiore sotto
-gli ordini del quale l’interessato
-presta servizio
-
 SPT
 
-cdt della formazione
-d’incorporazione
-
-cdt bat/gr o superiore dello stesso livello
-
+SPT
 SPT fuori della formazione d’incorporazione
 
-cdt o superiore del servizio in corso; il cdt della formazione d’incorporazione decide
-sull’ulteriore trattamento
+SIB
 
 Approvazione della
 proposta e proposta
 d’avanzamento
 
-SIB
-
-cdt di scuola
-
-SPT
-
-cpl: ispettore/direttore competente ispettore/direttore competente
-app e sgt: cdt o superiore della
-formazione d’incorporazione
-
-cdt rgt o superiore
-dello stesso livello
-
-Promozione
-
-SIB e SPT
-
-cdt o superiore sotto il cui comando l’aspirante presta il servizio
-d’istruzione per maniscalchi: capo del Servizio veterinario
-dell’esercito
-
-cdt della formazione
-nella quale
-l’aspirante sarà incorporato dopo la
-promozione
-
 Assegnazione della
 proposta
 
-107
+Genere del servizio
+
+Sezione 1: app fino aiut SM (milizia)
+Fur e sgtm
 
 Aiut suff (milizia) e
 aiut SM (milizia)
 
 ispettore/direttore competente
+ispettore/direttore competente
+
+cdt rgt o superiore dello
+stesso livello
+
+cdt o superiore sotto il cui comando l’aspirante presta il servizio d’istruzione per cdt della formazione
+maniscalchi: capo del Servizio veterinario
+nella quale l’aspirante
+dell’esercito
+sarà incorporato dopo la
+promozione
+
+cdt di scuola
+cpl: ispettore/direttore competente
+app e sgt: cdt o superiore della formazione d’incorporazione
+
+istruttore d’unità o cdt/superiore sotto cdt di scuola o cdt/superiore sotto gli
+gli ordini del quale il miliordini del quale l’interessato presta sertare da proporre presta servizio
+vizio
+cdt della formazione d’incorporazione cdt bat/gr o superiore dello stesso livello
+cdt o superiore del servizio in corso; il cdt della formazione d’incorporazione decide sull’ulteriore trattamento
+
+App, cpl e sgt
 
 512.21
 
+Appendice 8
+(art. 79 cpv. 2 e 3 nonché 82 cpv. 4)
+
+Competenza per l’assegnazione di proposte e l’approvazione delle proposte e delle promozioni
+
 Ordinanza sui servizi d’istruzione
 
-Sezione 2: ufficiali
-Ten
+106
 
-I ten
+1)
+
+capo del DDPS
+
+Consiglio
+federale
+
+Dir DDPS
+
+Dir DDPS
+
+Alti ufficiali
+superiori
+
+512.21
+
+Per i contingenti della riserva di personale che non rientrano nella sfera di competenza né del capo delle Forze terrestri, né del cdt delle FA (p. es. UCD, UC),
+l’approvazione avviene da parte del CSMG.
+
+uff senza S pratico:
+GrpEs
+
+mil fed: ispettore /
+direttore
+mil ct: autorità mil ct
+
+ufficiali fed:
+capo del DDPS
+ufficiali ct:
+autorità mil ct
+cdt rgt:
+Consiglio federale
+
+mil federali (fed):
+ispettore / direttore
+mil cantonali (ct):
+autorità mil ct
+
+Promozione
+
+SCSM o direttore /
+ispettore
+
+superiore
+
+CSMG1) / capo FT /
+cdt FA
+
+cdt di scuola o superiore del S cdt GU o persona
+pratico
+competente secondo
+l’appendice 1
+OOE-DDPS
+
+cdt superiore
 
 Aiuti cdo e comandanti
 Ufficiali della riserva
@@ -8094,274 +8164,230 @@ Ufficiali della riserva
 va di personale GU
 (da cap a col)
 
-Alti ufficiali
-superiori
+cdt CA / FA o
+CSMG / capo FT
+per cdt rgt: Dir DDPS
 
-Assegnazione della
-proposta
-
-cdt SR o cdt / superiore
-sotto gli ordini del quale
-l’interessato presta servizio
-
-cdt superiore
-
-superiore
-
-Dir DDPS
+approvazione da parte di:
+ispettore / direttore
+proposta d’avanzamento:
+cdt SU
 
 Approvazione della
 proposta e proposta
 d’avanzamento
 
-approvazione da parte di: cdt di scuola o superiore
-ispettore / direttore
-del S pratico
-
-cdt GU o persona
-competente secondo
-l’appendice 1
-OOE-DDPS
-
-SCSM o direttore /
-ispettore
-
-Dir DDPS
-
-cdt CA / FA o
-CSMG / capo FT
-per cdt rgt: Dir DDPS
-
-CSMG1) / capo FT /
-cdt FA
-capo del DDPS
-
-proposta d’avanzamento:
-cdt SU
+I ten
 
 Approvazione per gli
 ufficiali superiori
-Promozione
 
-1)
+cdt SR o cdt / superiore sotto
+gli ordini del quale
+l’interessato presta servizio
 
-108
+Ten
 
-mil federali (fed):
-ispettore / direttore
+Assegnazione della
+proposta
 
-mil fed: ispettore /
-direttore
-
-ufficiali fed:
-capo del DDPS
-
-mil cantonali (ct):
-autorità mil ct
-
-mil ct: autorità mil ct
-
-ufficiali ct:
-autorità mil ct
-
-uff senza S pratico:
-GrpEs
-
-cdt rgt:
-Consiglio federale
-
-Consiglio
-federale
-
-Per i contingenti della riserva di personale che non rientrano nella sfera di competenza né del capo delle Forze terrestri, né del cdt delle FA (p. es. UCD, UC),
-l’approvazione avviene da parte del CSMG.
-
-512.21
+Sezione 2: ufficiali
 
 Ordinanza sui servizi d’istruzione
-
-Appendice 9
-(art. 81)
-
-Approvazione della chiamata ai servizi d’istruzione per un grado superiore
-Per la chiamata a...
-
-SSU, Sfur, Ssgtm
-SU
-e corsi per suff superiori
-
-C cond I1
-
-C cond II e III
-
-C cond IV
-
-C SM I1
-
-C SM II
-
-C SMG I-IV
-
-Decisione
 
 militari cantonali:
 autorità militari
 cantonali
 
+Decisione
+
 cdt GU o superiore competente per il
 trattamento degli affari del
 personale
+
+C cond I1
 
 cdt GU o superiore competente per il trattamento degli
 affari del personale d’intesa
 con il cdo
 SSMC
+
+C cond II e III
 
 Dir DDPS
 d’intesa con
 cdo SSMC
 
-cdt GU o superiore competente per il trattamento degli
-affari del personale d’intesa
-con il cdo
-SSMC
+C cond IV
 
 cdt GU o superiore competente per il trattamento degli
 affari del personale d’intesa
 con il cdo
 SSMC
 
-CSMG su proposta del cdt
-CA o del cdt
-FA competente
+C SM I1
+
+107
+
+1
+
+cdt GU o superiore competente per il trattamento degli
+affari del personale d’intesa
+con il cdo
+SSMC
+
+C SM II
+
+La chiamata ai corsi di stato maggiore e ai corsi di condotta I può avere luogo soltanto dopo aver compiuto il servizio pratico come tenente.
+
+Sono fatte salve le approvazioni del GrpEs in rapporto con procedure penali in sospeso o condanne (art. 93 e 94).
 
 ispettore o direttore competente in base
 all’Arma o al
 servizio ausiliamilitari federali: rio dell’aspiorgano amm
 rante come tenente
 
-Sono fatte salve le approvazioni del GrpEs in rapporto con procedure penali in sospeso o condanne (art. 93 e 94).
-1
+SSU, Sfur, Ssgtm
+SU
+e corsi per suff superiori
 
-109
+Per la chiamata a...
 
-La chiamata ai corsi di stato maggiore e ai corsi di condotta I può avere luogo soltanto dopo aver compiuto il servizio pratico come tenente.
-
-512.21
+Approvazione della chiamata ai servizi d’istruzione per un grado superiore
 
 Ordinanza sui servizi d’istruzione
 
-Appendice 1031
-(art. 89)
+CSMG su proposta del cdt
+CA o del cdt
+FA competente
 
-Competenze per la nuova incorporazione e il trasferimento
-Sezione 1: Nuova incorporazione
-Per la nuova
-incorporazione di ....
+C SMG I-IV
 
-Uff sub
+Appendice 9
+(art. 81)
 
-Richiedente
+512.21
 
-Cdt GU; in caso di trp armata: il superiore
-competente per il trattamento degli affari
-del personale
+108
 
-Sono sentiti
-in materia
-di proposte
+39
 
-31
+GrpEs
 
-110
-
-Aiuti cdo e comandanti (da cap cdt rgt e alti uff sup
-a col); senza cdt rgt
-
-uff cantonali (ct) e uff SMG di stati
-maggiori ct per la nuova incorporazione in una formazione federale (fed)
-
-autorità militare ct attualmente competente
-
-uff fed per la nuova incorporazione
-in una formazione ct
-
-autorità militare ct competente in futuro
+uff ct per la nuova incorporazione
 
 Aggiornato giusta il n. II cpv. 1 dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2001 190).
 
-Dir del DDPS su proposta del cdt
-GU; in caso di trp armata: il superiore competente per il trattamento
-degli affari del personale
+DDPS
 
-512.21
+autorità militare ct attualmente competente
+o competente in futuro
 
-Ordinanza sui servizi d’istruzione
+autorità militare ct competente in futuro
 
-Per la nuova
-incorporazione di ....
-
-Approvazione
-della proposta
-
-Uff sub
-
-Aiuti cdo e comandanti (da cap cdt rgt e alti uff sup
-a col); senza cdt rgt
+uff fed per la nuova incorporazione
+in una formazione ct
 
 uff ct e uff SMG di stati maggiori ct
 per la nuova incorporazione in una
 formazione ct
 
 autorità militare ct attualmente competente
-o competente in futuro
 
-uff ct per la nuova incorporazione
-in una formazione fed o nella ris pers
+uff cantonali (ct) e uff SMG di stati
+maggiori ct per la nuova incorporazione in una formazione federale (fed)
 
-GrpEs
+Sono sentiti
+in materia
+di proposte
 
-DDPS
+Approvazione
+della proposta
 
-uff fed
+Cdt GU; in caso di trp armata: il superiore
+competente per il trattamento degli affari
+del personale
 
-GrpEs
+Richiedente
 
-DDPS
+Appendice 1039
+(art. 89)
+
+512.21
+
+Consiglio federale
+
+Dir del DDPS su proposta del cdt GU;
+in caso di trp armata: il superiore competente per il trattamento degli affari
+del personale
+
+Aiuti cdo e comandanti (da cap cdt rgt e alti uff sup
+a col); senza cdt rgt
+
+Uff sub
+
+Per la nuova
+incorporazione di ....
+
+Sezione 1: Nuova incorporazione
+
+Competenze per la nuova incorporazione e il trasferimento
+
+Ordinanza sui servizi d’istruzione
 
 uff SMG in funz di uff SMG e
 uff in seno agli stati maggiori
 del CF, allo SMEs (senza capo
 fraz SMEs) e alla ris pers
 
-Consiglio federale
+uff fed
 
-GrpEs
-
-Sezione 2: Trasferimento
-Per il trasferimento di ....
-
-Uff sub, aiuti cdo e comandanti (da cap a col) senza cdt rgt
-
-Sono competenti per il trasferimento ad altre Armi o ad altri
-servizi ausiliari
-
-organi federali interessati di comune accordo
-
-Decisione di trasferimento da parte di
+in una formazione fed o nella ris pers
 
 DDPS;
 per uff sub: organo che riceve il militare
 
-111
+Decisione di trasferimento da parte di
+
+109
+
+organi federali interessati di comune accordo
+
+Sono competenti per il trasferimento ad altre Armi o ad altri
+servizi ausiliari
+
+GrpEs
+
+DDPS
+
+512.21
+
+Consiglio federale
+
+Consiglio federale
 
 Cdt rgt
 
-Consiglio federale
-Consiglio federale
+Aiuti cdo e comandanti (da cap cdt rgt e alti uff sup
+a col); senza cdt rgt
+
+Uff sub, aiuti cdo e comandanti (da cap a col) senza cdt rgt
+
+GrpEs
+
+Uff sub
+
+Per il trasferimento di ....
+
+Sezione 2: Trasferimento
+
+Per la nuova
+incorporazione di ....
 
 Ordinanza sui servizi d’istruzione
 
-112
+110
+
+Ordinanza sui servizi d’istruzione
 
 512.21
