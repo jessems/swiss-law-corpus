@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/487"
 title: "Ordinanza del 1° dicembre 1999 sul sistema per il trattamento dei dati relativi alla protezione dello Stato (Ordinanza ISIS)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000101-it-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ alla protezione dello Stato
 120.3
 
 (Ordinanza ISIS)
-del 1° dicembre 1999 (Stato 28 dicembre 1999)
+del 1° dicembre 1999 (Stato 16 maggio 2000)
 
 Il Consiglio federale svizzero,
-visti gli articoli 15 capoversi 3, 5 e 30 della legge federale del 21 marzo 1997 1 sulle
+visti gli articoli 15 capoversi 3, 5 e 30 della legge federale del 21 marzo 19971 sulle
 misure per la salvaguardia della sicurezza interna (LMSI);
-visti gli articoli 14 e 39 della legge federale del 20 giugno 1997 2 sulle armi, gli accessori di armi e le munizioni (LArm);
-visto l’articolo 8 della legge federale del 21 marzo 1997 3 sull’organizzazione del
+visti gli articoli 14 e 39 della legge federale del 20 giugno 19972 sulle armi, gli accessori di armi e le munizioni (LArm);
+visto l’articolo 8 della legge federale del 21 marzo 19973 sull’organizzazione del
 Governo e dell’Amministrazione (LOGA),
 ordina:
 
@@ -190,7 +190,7 @@ categorie secondo le materie.
 2 Nella banca dati „Protezione dello Stato“, i dati sugli antecedenti sono da distin-
 
 guere tramite categorie separate secondo l’attività preventiva e quella giudiziaria.
-3 Le singole categorie di dati sono elencate nell’allegato 1 4.
+3 Le singole categorie di dati sono elencate nell’allegato 14.
 
 Sezione 2: Utenti, collegamento e accesso ai dati
 Art. 6
@@ -202,7 +202,6 @@ Utenti
 ricati di salvaguardare la sicurezza interna. Essi sono collegati al sistema per mezzo
 di una procedura di richiamo.
 2 Per consultazioni brevi, gli agenti del Servizio di sicurezza dell’Amministrazione
-
 federale (SID), del servizio competente per i controlli di sicurezza delle persone
 presso la Confederazione e delle altre autorità di polizia e preposte al perseguimento
 penale della Confederazione possono essere collegati al sistema per mezzo di una
@@ -210,8 +209,8 @@ procedura di richiamo.
 3 Gli utenti hanno accesso ai dati di cui necessitano per l’adempimento dei loro
 compiti legali.
 4 I diritti d’accesso sono disciplinati dal Dipartimento federale di giustizia e polizia
-(Dipartimento) nell’allegato 25 della presente ordinanza. Il capo della Polizia federale decide in merito alle richieste individuali.
 
+(Dipartimento) nell’allegato 25 della presente ordinanza. Il capo della Polizia federale decide in merito alle richieste individuali.
 Art. 7
 
 Collegamento dei Cantoni
@@ -278,9 +277,7 @@ sciata su domanda l’autorizzazione per consultazioni brevi della banca dati ST
 4 Le altre autorità federali di polizia o preposte al perseguimento penale sono colle-
 
 gate alla banca dati ST per mezzo di una procedura di richiamo per quanto necessitino dei dati per l’adempimento dei loro compiti legali.
-5 Il servizio competente per i controlli di sicurezza delle persone presso la Confede-
-
-razione ha accesso per mezzo di una procedura di richiamo alle principali informazioni biografiche della banca dati ST necessarie per l’adempimento dei suoi compiti
+5 Il servizio competente per i controlli di sicurezza delle persone presso la Confederazione ha accesso per mezzo di una procedura di richiamo alle principali informazioni biografiche della banca dati ST necessarie per l’adempimento dei suoi compiti
 legali.
 
 Sezione 3: Trattamento dei dati
@@ -294,9 +291,7 @@ definiti nell’articolo 2.
 2 La Polizia federale introduce i dati nell’ISIS e determina la categoria di antecedenti
 
 e la durata di conservazione.
-3 Le informazioni destinate alle banche dati ST e NS sono, in un primo tempo, me-
-
-morizzate provvisoriamente (codice «p») e valutate secondo provenienza, modo di
+3 Le informazioni destinate alle banche dati ST e NS sono, in un primo tempo, memorizzate provvisoriamente (codice «p») e valutate secondo provenienza, modo di
 trasmissione, contenuto e conoscenze già disponibili (codice «g» per i dati affidabili
 sugli antecedenti e codice «u» per quelli poco affidabili). In caso d’introduzione di
 un fatto nuovo, i dati sugli antecedenti già registrati e poco affidabili sono nuovamente valutati nell’ambito del rispettivo insieme di dati.
@@ -399,7 +394,7 @@ h.
 al Servizio della sicurezza militare, allo scopo di:
 1. valutare la situazione dal profilo della sicurezza militare,
 2. proteggere informazioni e oggetti militari,
-3. adempiere compiti di polizia di sicurezza e di polizia criminale nell’ambito dell’esercito e, quando i militari sono posti in servizio att ivo,
+3. adempiere compiti di polizia di sicurezza e di polizia criminale nell’ambito dell’esercito e, quando i militari sono posti in servizio attivo,
 4. garantire la sicurezza preventiva dell’esercito da spionaggio, sabotaggio
 e altri atti illeciti,
 5. acquisire informazioni,
@@ -469,15 +464,17 @@ a privati, quando si tratta di prevenire un pericolo considerevole.
 2 Per la comunicazione dei dati all’estero si applica l’articolo 17 capoversi 3-5 e 7
 
 LMSI.
-3 La comunicazione di dati non è ammessa se vi si oppongono interessi preponderanti pubblici o privati.
+3 La comunicazione di dati non è ammessa se vi si oppongono interessi preponde-
+
+ranti pubblici o privati.
 4 In occasione di ogni comunicazione di dati, il destinatario va informato sull’af-
 
 fidabilità e l’attualità dei dati (art. 9). Egli può utilizzare i dati soltanto per lo scopo
 per cui gli sono stati trasmessi. È reso attento sulle limitazioni d’utilizzazione e sul
 fatto che la Polizia federale si riserva il diritto di esigere informazioni sull’utilizzazione che ne è stata fatta.
 5 La comunicazione dei dati nonché i destinatari, l’oggetto e il motivo della stessa
-vanno registrati.
 
+vanno registrati.
 Art. 13
 
 Copia di dati in altre banche dati
@@ -495,10 +492,10 @@ Diritto d’essere informati delle persone interessate
 1 Il diritto d’essere informati è retto di norma dall’articolo 18 LMSI.
 2 Il diritto d’essere informati concernente dati provenienti da procedure in corso è
 
-retto dall’articolo 102 bis della legge federale sulla procedura penale8.
+retto dall’articolo 102bis della legge federale sulla procedura penale8.
 3 Il diritto d’essere informati concernente dati della banca dati DEWA è retto dagli
 
-articoli 8 e 9 della legge federale del 19 giugno 1992 9 sulla protezione dei dati.
+articoli 8 e 9 della legge federale del 19 giugno 19929 sulla protezione dei dati.
 Art. 15
 
 Valutazione globale e periodica dei dati nelle banche dati ST e NS
@@ -533,8 +530,8 @@ compiti legali e che il capo della Polizia federale o il suo sostituto ne abbia 
 anonimizzati in occasione della valutazione globale, eccetto che siano necessari per
 un procedimento penale.
 5 Il Servizio di controllo cancella i dati non più necessari. In caso di utilizzazione
-ulteriore di dati ancora necessari va annotata la valutazione globale.
 
+ulteriore di dati ancora necessari va annotata la valutazione globale.
 Art. 16
 
 Durata di conservazione dei dati
@@ -574,11 +571,10 @@ rispettivamente 30 e 10 anni, per dati provenienti dalla corrispondenza con
 organi amministrativi e privati.
 
 4 I dati della banca dati sulla documentazione (DO) possono essere conservati per
-
 una durata illimitata.
 5 La cancellazione dei dati contenuti nella banca dati DEWA è retta dall’articolo 45
+dell’ordinanza del 21 settembre 199810 sulle armi.
 
-dell’ordinanza del 21 settembre 1998 10 sulle armi.
 Art. 17
 
 Cancellazione dei dati
@@ -634,7 +630,6 @@ che è stato cancellato nell’ISIS l’ultimo antecedente che si riferisce a ta
 
 retto con autorità di sicurezza straniere.
 3 I documenti designati dall’Archivio federale come non degni di essere archiviati
-
 vengono distrutti. Sono salve le altre disposizioni legali in materia di distruzione dei
 documenti.
 4 Prima della consegna dei documenti dei fascicoli personali all’Archivio federale, la
@@ -647,16 +642,18 @@ Art. 20
 
 Sicurezza dei dati e verbalizzazione automatica
 
-1 Per la salvaguardia della sicurezza dei dati si applicano l’ordinanza del 10 giugno
+1 La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 199311 relativa
 
-199111 concernente la protezione delle applicazioni e dei sistemi informatici nell’Amministrazione federale e l’ordinanza del 14 giugno 199312 relativa alla legge
-federale sulla protezione dei dati.
-
+alla legge federale sulla protezione dei dati e dal capitolo 3 dell’ordinanza del 23
+febbraio 200012 sull’informatica nell’Amministrazione federale (OIAF).13
 11
 12
+13
 
-RS 172.010.59
 RS 235.11
+RS 172.010.58
+Nuovo testo giusta il n. II 1 dell’all. dell’O del 23 feb. 2000 sull’informatica
+nell'Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
 
 9
 
@@ -665,12 +662,11 @@ RS 235.11
 Sicurezza della Confederazione
 
 2 La Polizia federale disciplina nel regolamento per il trattamento dei dati le misure
-
 organizzative e tecniche intese a evitare il trattamento non autorizzato dei dati e ad
 assicurare la verbalizzazione automatica dei dati introdotti.
 3 Durante l’intera operazione di trasmissione, i dati ISIS sono trasmessi soltanto in
-
 forma codificata.
+
 Art. 21
 
 Responsabilità e vigilanza
@@ -702,8 +698,8 @@ b.
 le spese d’installazione e di gestione della loro rete di distribuzione capillare.
 
 3 La Confederazione versa un’indennità per le spese d’acquisto degli apparecchi
-
 causate dal primo collegamento.
+
 Art. 23
 
 Esigenze tecniche
@@ -718,14 +714,14 @@ Art. 24
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 31 agosto 199213 sul sistema per il trattamento provvisorio dei dati
+L’ordinanza del 31 agosto 199214 sul sistema per il trattamento provvisorio dei dati
 relativi alla protezione dello Stato (Ordinanza ISIS) è abrogata.
 Art. 25
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
-13
+14
 
 10
 

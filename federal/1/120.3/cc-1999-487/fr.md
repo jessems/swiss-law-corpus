@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/487"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 sur le système de traitement des données relatives à la protection de l'Etat (Ordonnance ISIS)"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000101-fr-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/487/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-487-20000401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,10 @@ sur le système de traitement des données relatives
 120.3
 
 (Ordonnance ISIS)
-du 1er décembre 1999 (Etat le 28 décembre 1999)
+du 1er décembre 1999 (Etat le 16 mai 2000)
 
 Le Conseil fédéral suisse,
-vu les art. 15, al. 3 et 5, et 30 de la loi fédérale du 21 mars 1997 instituant des
-mesures visant au maintien de la sûreté intérieure (LMSI)1;
+vu les art. 15, al. 3 et 5, et 30 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)1;
 vu les art. 14 et 39 de la loi fédérale du 20 juin 1997 sur les armes, les accessoires
 d’armes et les munitions (loi sur les armes, LArm)2;
 vu l’art. 8 de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et
@@ -114,8 +113,7 @@ données sur les antécédents: les informations relatives à chaque fait en par
 
 e.
 
-données marginales: toutes les données sur les antécédents (sans texte
-«Vorgang»);
+données marginales: toutes les données sur les antécédents (sans texte «Vorgang»);
 
 f.
 
@@ -192,7 +190,9 @@ Données traitées
 1 Les données sur les antécédents mémorisées dans les sept banques précitées sont
 
 ventilées par matière.
-2 Dans la banque ST, les données sur les antécédents recueillies dans le cadre
+2 Dans
+
+la banque ST, les données sur les antécédents recueillies dans le cadre
 d’activités préventives et judiciaires sont classées en catégories distinctes.
 3 Les différentes catégories de données sont réglées à l’appendice 14.
 
@@ -312,10 +312,10 @@ Système de traitement des données relatives à la protection de l’Etat
 120.3
 
 4 Le Service de contrôle ISIS de la Police fédérale (service de contrôle) vérifie les
+
 saisies provisoires, notamment l’indication des sources, l’appréciation de la fiabilité,
 la date de la prochaine appréciation générale et la durée de conservation; enfin, il
 confirme l’enregistrement définitif des données (code «k» pour les données contrôlées).
-
 Art. 10
 
 Gestion électronique des documents
@@ -323,8 +323,9 @@ Gestion électronique des documents
 1 La Police fédérale peut renoncer au classement-papier des dossiers dans la mesure
 
 où les informations à l’origine des données de base et des données sur les antécédents sont saisies comme données d’image dans la gestion électronique des documents.
-2 La gestion électronique des dossiers garantit leur gestion et leur archivage conformément aux instructions.
+2 La gestion électronique des dossiers garantit leur gestion et leur archivage confor-
 
+mément aux instructions.
 Art. 11
 
 Consultation des banques de données
@@ -504,9 +505,10 @@ Droit d’être renseigné
 
 1 Le droit d’être renseigné est en principe régi par l’art. 18 LMSI.
 2 Le droit d’être renseigné sur des données en rapport avec des enquêtes en cours est
-régi par l’art. 102bis de la loi fédérale sur la procédure pénale (PPF) 8.
+
+régi par l’art. 102bis de la loi fédérale sur la procédure pénale (PPF)8.
 3 Le droit d’être renseigné sur la banque de données DEWA est régi par les art. 8 et
-9 de la loi fédérale du 19 juin 1992 sur la protection des données 9.
+9 de la loi fédérale du 19 juin 1992 sur la protection des données9.
 
 7
 8
@@ -536,6 +538,7 @@ s'agissant du risque pour la sûreté intérieure, en tant qu'indices de police 
 ou en vue d'une appréciation administrative, et si les données sont nécessaires pour
 d’autres tâches de protection de l’Etat.
 3 Les données sur les antécédents d’une personne qui figurent dans la banque de
+
 données depuis plus de trois ans, avec l’appréciation «peu fiables», ne peuvent continuer d’être traitées comme telles (code «u») jusqu’à la prochaine appréciation générale que si elles sont nécessaires à l’accomplissement de tâches légales et si le chef
 de la Police fédérale ou l’un de ses remplaçants en a autorisé le traitement.
 4 Les informations concernant des tierces personnes qui sont enregistrées depuis plus
@@ -553,8 +556,8 @@ Durée de conservation des données
 
 durée maximum de quinze ans.
 2 Pour les données recueillies dans le cadre d’enquêtes de police judiciaire, la durée
-de conservation est la suivante:
 
+de conservation est la suivante:
 a.
 
 jusqu’à l’expiration des délais de prescription pour les données provenant
@@ -595,9 +598,8 @@ Système de traitement des données relatives à la protection de l’Etat
 120.3
 
 4 Les données de la banque DO peuvent être conservées pendant une durée illimitée.
-5 L’effacement des données de la banque DEWA est régi par l’art. 45 de l'ordon-
+5 L’effacement des données de la banque DEWA est régi par l’art. 45 de l'ordonnance du 21 septembre 1998 sur les armes10.
 
-nance du 21 septembre 1998 sur les armes 10.
 Art. 17
 
 Effacement des données
@@ -639,7 +641,9 @@ constituant le dossier de la personne concernée ainsi qu’une copie-papier des
 d’un dossier personnel sont proposés aux Archives fédérales après l’effacement,
 dans ISIS, de la dernière saisie qui s’y réfère.
 2 Les données classifiées émanant des relations avec les autorités de sécurité étrangères ne seront pas proposées aux fins d'archivage.
-3 Les documents que les Archives fédérales jugent sans valeur archivistique sont détruits. Les autres dispositions légales en matière de destruction de données sont réservées.
+3 Les documents que les Archives fédérales jugent sans valeur archivistique sont dé-
+
+truits. Les autres dispositions légales en matière de destruction de données sont réservées.
 4 Avant la remise des documents d’un dossier personnel aux Archives fédérales, la
 Police fédérale introduit dans la banque de données VE la date de livraison, le numéro d’enregistrement, ainsi que les données établissant l’identité de la personne
 concernée; ces informations sont conservées pendant dix ans, puis effacées.
@@ -662,11 +666,11 @@ Art. 20
 
 Sécurité des données et journalisation
 
-1 Pour assurer la sécurité des données, sont applicables l’ordonnance du 10 juin
+1 Pour assurer la sécurité des données, sont applicables l’ordonnance du 14 juin
 
-1991 concernant la protection des applications et des systèmes informatiques dans
-l’administration fédérale11 et l’ordonnance du 14 juin 1993 relative à la loi fédérale
-sur la protection des données 12.
+1993 relative à la loi fédérale sur la protection des données11 et le chapitre 3 de
+l’ordonnance du 23 février 2000 sur l’informatique dans l’administration fédérale
+(OIAF)12.13
 2 La Police fédérale précise dans un règlement ISIS les mesures organisationnelles et
 techniques contre le traitement non autorisé des données et les modalités de la journalisation automatique des données.
 3 Les données ISIS ne peuvent être transmises que sous forme chiffrée durant toute
@@ -678,6 +682,7 @@ Responsabilité et surveillance
 
 1 La Police fédérale assume la responsabilité d’ISIS. Elle en édicte le règlement.
 2 Le service de contrôle veille à ce que les utilisateurs se conforment à la présente
+
 ordonnance, à ses appendices et au règlement ISIS.
 3 Le centre de calcul du département veille à l’exploitation et à la sécurité d’ISIS.
 
@@ -712,11 +717,14 @@ les terminaux des cantons.
 
 11
 12
+13
 
 10
 
-RS 172.010.59
 RS 235.11
+RS 172.010.58
+Nouvelle teneur selon le ch. II 1 de l'annexe à l'O du 23 fév. 2000 sur l'informatique dans
+l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
 
 Système de traitement des données relatives à la protection de l’Etat
 
@@ -731,14 +739,14 @@ Abrogation du droit en vigueur
 120.3
 
 L’ordonnance du 31 août 1992 sur le système provisoire de traitement des données
-relatives à la protection de l’Etat (Ordonnance ISIS) 13 est abrogée.
+relatives à la protection de l’Etat (Ordonnance ISIS)14 est abrogée.
 Art. 25
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er janvier 2000.
+La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-13
+14
 
 [RO 1992 1659, 1993 1962 art. 36 ch. 4, 1996 3101, 1999 704 ch. II 7]
 
