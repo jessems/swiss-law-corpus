@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Ordonnance du 14 janvier 1998 concernant l'entrée et la déclaration d'arrivée des étrangers (OEArr)"
 short: "OEArr"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20020101-fr-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20020701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des étrangers
 142.211
 
 (OEArr)
-du 14 janvier 1998 (Etat le 29 janvier 2002)
+du 14 janvier 1998 (Etat le 30 juillet 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 3, al. 1, et 25, al. 1, de la loi fédérale
@@ -250,11 +250,9 @@ Droit de cité. Etablissement. Séjour
 ils ont procédé aux réservations nécessaires à cet effet avant leur arrivée en
 Suisse.
 
-2
-En dérogation à l’al. 1, sont soumis à l’obligation du visa les ressortissants
+2 En dérogation à l’al. 1, sont soumis à l’obligation du visa les ressortissants
 d’Afghanistan, d’Angola, du Bangladesh, de la République démocratique du Congo,
-d’Ethiopie, du Ghana, de l’Inde, d’Iran, du Liban, du Nigeria, du Pakistan, du Sri
-Lanka et de Turquie.
+d’Ethiopie, du Ghana, de Guinée, de l’Inde, d’Iran, du Liban, du Nigeria, du Pakistan, de Sierra Leone, du Sri Lanka et de Turquie.13
 3
 
 Font exception à l’obligation du visa selon l’al. 2:
@@ -274,7 +272,7 @@ d’Amérique, Monaco, Saint-Marin, un Etat membre de l’AELE ou de l’UE.
 4
 
 Les ressortissants d’Irak et de Somalie sont soumis à l’obligation du visa dans tous
-les cas.13
+les cas.14
 
 Section 2
 
@@ -323,9 +321,11 @@ L’engagement commence à courir dès la date de la délivrance du visa et pren
 quatre mois après l’échéance de sa durée de validité (art. 12). Si la déclaration a été
 
 13
+14
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2002 (RO 2002 2045).
 Nouvelle teneur selon le ch. I de l’O du 17 mai 2000 (RO 2000 1293).
 
 Entrée et déclaration d’arrivée des étrangers
@@ -370,7 +370,7 @@ durée du séjour, ainsi que d’autres conditions éventuelles.
 
 Un visa collectif peut être délivré à des groupes de composition homogène, pour
 autant que leurs membres entrent en Suisse et en sortent ensemble.
-Art. 9a14
+Art. 9a15
 
 1 Les représentations à l’étranger et les postes frontière sont autorisés, dans le cadre
 
@@ -388,13 +388,13 @@ contrôle des conditions d’entrée et pour éviter des abus.
 
 tement des données personnelles correspondantes, sont effectués conformément aux
 dispositions des art. 4, let. c, e et f, 8, let. e, 12, 13, al. 1, et 17, al. 2, de
-l’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques15.
-14
-
+l’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques16.
 15
 
-Introduit par le ch. I de l’O du 28 avril 1999 (RO 2000 661). Nouvelle teneur selon l'art.
-19 de l'O du 21 nov. 2001 sur le traitement des données signalétiques, en vigueur depuis
+16
+
+Introduit par le ch. I de l’O du 28 avril 1999 (RO 2000 661). Nouvelle teneur selon l’art.
+19 de l’O du 21 nov. 2001 sur le traitement des données signalétiques, en vigueur depuis
 le 1er janv. 2002 (RS 361.3).
 RS 361.3
 
@@ -447,19 +447,18 @@ b.
 
 visite;
 
-c.16 formation théorique;
-d.17 entretiens d’affaires;
-e.18 soins médicaux et cures;
-f.19 participation à des congrès économiques et scientifiques et à des manifestations culturelles, religieuses ou sportives;
-g.20 transport de personnes ou de marchandises effectué en Suisse, ou à travers la
+c.17 formation théorique;
+d.18 entretiens d’affaires;
+e.19 soins médicaux et cures;
+f.20 participation à des congrès économiques et scientifiques et à des manifestations culturelles, religieuses ou sportives;
+g.21 transport de personnes ou de marchandises effectué en Suisse, ou à travers la
 Suisse (transit) par un chauffeur au service d’une entreprise ayant son siège
 à l’étranger;
-h.21 activité temporaire comme correspondant de médias étrangers (art. 2, al. 5,
+h.22 activité temporaire comme correspondant de médias étrangers (art. 2, al. 5,
 du R d’ex. du 1er mars 1949 de la LF sur le séjour et l’établissement des
-étrangers, RSEE22);
-i.23 activité lucrative sans prise d’emploi, dans la mesure où elle n’est pas exercée plus de huit jours en l’espace de 90 jours (art. 2, al. 4 et 6, RSEE).
+étrangers, RSEE23);
+i.24 activité lucrative sans prise d’emploi, dans la mesure où elle n’est pas exercée plus de huit jours en l’espace de 90 jours (art. 2, al. 4 et 6, RSEE).
 
-16
 17
 18
 19
@@ -467,6 +466,7 @@ i.23 activité lucrative sans prise d’emploi, dans la mesure où elle n’est 
 21
 22
 23
+24
 
 6
 
@@ -597,9 +597,9 @@ en Suisse ou transitent par la Suisse pour assumer des fonctions officielles;
 
 c.
 
-les personnes qui, en vertu de la Convention de Vienne du 18 avril 196124
+les personnes qui, en vertu de la Convention de Vienne du 18 avril 196125
 sur les relations diplomatiques, de la Convention de Vienne du 24 avril
-196325 sur les relations consulaires ou des accords de siège conclus avec la
+196326 sur les relations consulaires ou des accords de siège conclus avec la
 Suisse, jouissent de privilèges et d’immunités.
 
 2
@@ -612,8 +612,8 @@ Compétence du DFJP
 
 Le Département fédéral de justice et police (DFJP) détermine:
 
-24
 25
+26
 
 8
 
@@ -641,7 +641,7 @@ Compétence de l’office fédéral
 1
 
 L’office fédéral est compétent en matière d’octroi de visas. Sont réservées les compétences du DFAE selon l’art. 16, de l’Office fédéral des réfugiés selon les articles
-13b, 13c et 13d de la loi du 5 octobre 197926 sur l’asile et des autorités cantonales
+13b, 13c et 13d de la loi du 5 octobre 197927 sur l’asile et des autorités cantonales
 de police des étrangers, dans la mesure où une autorisation de séjour est exigée pour
 le séjour envisagé.
 2
@@ -695,13 +695,14 @@ Postes frontière
 
 L’entrée et la sortie doivent s’effectuer par les postes frontière, ports et aérodromes
 désignés par le DFJP comme ouverts au grand trafic.
+
 2
 
 Sont réservées les dispositions sur le petit trafic frontalier et sur le franchissement
 de la frontière en haute montagne, ainsi que les dispositions différentes contenues
 dans des accords bilatéraux ou multilatéraux.
 
-26
+27
 
 [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1
 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262
@@ -736,7 +737,6 @@ Obligation pour l’étranger de déclarer son arrivée et ses pièces
 de légitimation périmées
 
 1
-
 L’étranger dont le visa mentionne une durée de séjour inférieure au délai dans lequel il doit déclarer son arrivée est tenu de le faire avant l’échéance de la durée de
 séjour inscrite dans son visa, si le départ ne peut avoir lieu dans les délais impartis.
 2
@@ -745,7 +745,7 @@ spontanément aux autorités cantonales compétentes.
 3
 
 Sont réservées les prescriptions plus sévères contenues dans la LSEE et dans le
-RSEE27.
+RSEE28.
 Art. 24
 
 Obligation pour le logeur de déclarer l’étranger
@@ -777,7 +777,7 @@ cette fin.
 Lorsque les demandes émanent de personnes susceptibles de menacer l’ordre et la
 sécurité publics ou les relations internationales de la Suisse, le DFAE ou l’office fédéral consultent les autorités suivantes:
 
-27
+28
 
 10
 
@@ -787,7 +787,7 @@ Entrée et déclaration d’arrivée des étrangers
 
 a.
 
-...28
+...29
 
 b.
 
@@ -795,7 +795,7 @@ l’Office fédéral de la police;
 
 c.
 
-le Secrétariat d’Etat à l’économie29;
+le Secrétariat d’Etat à l’économie30;
 
 d.
 
@@ -859,8 +859,8 @@ Dispositions pénales
 Les infractions à la présente ordonnance sont punissables conformément aux art. 23
 et 24 LSEE.
 
-28
 29
+30
 
 La désignation de l’unité administrative a été supprimée par l’art. 4a de l’O du 15 juin
 1998 sur les publications officielles (RS 170.512.1).
@@ -881,13 +881,13 @@ Art. 29
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 10 avril 194630 concernant l’entrée et la déclaration d’arrivée des
+L’ordonnance du 10 avril 194631 concernant l’entrée et la déclaration d’arrivée des
 étrangers est abrogée.
 Art. 30
 
 Modification du droit en vigueur
 
-L’ordonnance du 20 mai 198731 sur les taxes perçues en application de la LSEE est
+L’ordonnance du 20 mai 198732 sur les taxes perçues en application de la LSEE est
 modifiée comme il suit:
 Art. 15, 1er al., let. a, et 5e al.
 ...
@@ -897,8 +897,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 1998.
 
-30
 31
+32
 
 12
 
