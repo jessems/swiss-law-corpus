@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Verordnung vom 7. Dezember 1998 über Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20020501-de-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20021101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Zielpreis, Zulagen und Beihilfen im Milchbereich
 (Milchpreisstützungsverordnung, MSV)
-vom 7. Dezember 1998 (Stand am 5. Februar 2002)
+vom 7. Dezember 1998 (Stand am 22. Oktober 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 29 Absatz 1, 38 Absatz 2, 39 Absatz 2,
@@ -28,41 +28,37 @@ Art. 1
 
 und die vom Bund zur Verfügung gestellten finanziellen Mittel massgebend. Die
 Zulage für Fütterung ohne Silage wird dabei nicht berücksichtigt.
-2 Der Zielpreis beträgt 77 Rappen je Kilogramm Milch mit insgesamt 73 g Fett und
+2 Der Zielpreis beträgt 73 Rappen je Kilogramm Milch mit insgesamt 73 g Fett und
 
-Protein.
+Protein.3
 
 2. Abschnitt: Zulagen
 Art. 2
 
 Zulage für verkäste Milch
 
-1 Für Vollmilch und in Vollmilch umgerechnete Magermilch nach Absatz 2, die zu
+1 Für Milch, die zu Käse verarbeitet wird, richtet der Bund den Produzenten und
 
-Käse verarbeitet werden, richtet der Bund den Produzenten und Produzentinnen folgende Zulage je Kilogramm verkäster Milch aus:
-a.
+Produzentinnen eine Zulage von 20 Rappen pro Kilogramm aus.4
+2 Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels
 
-12 Rappen vom 1. Mai 1999 bis 30. April 2000;
+Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem betreffenden Faktor nach Anhang 2 multipliziert.5
 
-b.
-
-20 Rappen ab 1. Mai 2000.
-
-2 Magermilch mit höchstens 5 Gramm Milchfett pro Kilogramm wird mittels Multi-
-
-plikation mit dem Faktor 1,12 in Vollmilch umgerechnet.
-3 Die zu Mascarpone und zu Rohziger als Rohstoff für Kräuterkäse verarbeitete
-
-Milch gilt als verkäste Milch.
-4 Die zu Quark, Frischkäsegallerte und Käsezubereitungen verarbeitete Milch gilt
-
-nicht als verkäste Milch.
 AS 1999 1226
 1
 SR 910.1
 2
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
 (AS 2001 842).
+3
+Fassung gemäss Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Nov. 2002
+(AS 2002 3327).
+4
+Fassung gemäss Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3050).
+5
+Fassung gemäss Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3050).
 
 1
 
@@ -70,12 +66,18 @@ Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
 
 Handel
 
+3 Die zu Mascarpone und zu Rohziger als Rohstoff für Kräuterkäse verarbeitete
+
+Milch gilt als verkäste Milch.
+4 Die zu Quark, Frischkäsegallerte und Käsezubereitungen verarbeitete Milch gilt
+
+nicht als verkäste Milch.
 5 Käse, für welche die Zulage beansprucht wird, sind mit einer Kaseinmarke oder
+
 mit einer gleichwertigen Kennzeichnung zu versehen. Die Kennzeichnung hat die
 Betriebsnummer oder die Zulassungsnummer des Käseherstellers zu enthalten. Das
 Fabrikationsdatum der Käse muss eruierbar sein.
-
-Art. 2a3
+Art. 2a6
 
 Zulage für verkäste Schaf- und Ziegenmilch
 
@@ -87,10 +89,10 @@ Zulage für Fütterung ohne Silage
 1 Für die von Kühen ohne Silagefütterung stammende Milch richtet der Bund den
 
 Produzenten und Produzentinnen zusätzlich eine Zulage von 4 Rappen je Kilogramm verkäster Milch aus, wenn diese zu Käse der folgenden Festigkeitsstufen
-nach Artikel 72 Absatz 2 der Lebensmittelverordnung vom 1. März 19954 verarbeitet wird:
+nach Artikel 55 Absatz 2 der Lebensmittelverordnung vom 1. März 19957 verarbeitet wird:
 a.
 
-extra-hart;
+extra hart;
 
 b.
 
@@ -98,11 +100,13 @@ hart; oder
 
 c.
 
-halbhart.
+halbhart.8
 
-2 Die Zulage wird nur für Milch ausgerichtet, die ohne Zusatzstoffe gemäss Lebens-
+1bis Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels
 
-mittelgesetzgebung mit Ausnahme von Kulturen, Lab und Salz und ohne Behandlungsmethoden wie Pasteurisation, Baktofugation oder andere Verfahren mit gleicher Wirkung verarbeitet wurde.
+Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem betreffenden Faktor nach Anhang 2 multipliziert.9
+2 Die Zulage wird nur für Milch ausgerichtet, die ohne Zusatzstoffe gemäss Lebensmittelgesetzgebung mit Ausnahme von Kulturen, Lab und Salz und ohne Behandlungsmethoden wie Pasteurisation, Baktofugation oder andere Verfahren mit gleicher Wirkung verarbeitet wurde.
+
 Art. 4
 
 Gesuche
@@ -110,6 +114,26 @@ Gesuche
 1 Der Milchverwerter oder die Milchverwerterin ersucht die Administrationsstelle
 
 (Art. 17) monatlich um Ausrichtung der Zulagen.
+
+6
+7
+8
+9
+
+2
+
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
+(AS 2001 842).
+SR 817.02
+Fassung gemäss Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3050).
+Eingefügt durch Ziff. I der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3050).
+
+Milchpreisstützungsverordnung
+
+916.350.2
+
 2 Gesuche um Ausrichtung der Zulagen an Sömmerungsbetriebe sind der Adminis-
 
 trationsstelle mindestens jährlich einmal einzureichen.
@@ -123,19 +147,6 @@ rechnet.
 2 Der Anspruch auf die Zulagen erlischt, wenn nicht spätestens am 15. Dezember ein
 
 Gesuch eingereicht wird.
-
-3
-4
-
-2
-
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
-(AS 2001 842).
-SR 817.02
-
-Milchpreisstützungsverordnung
-
-916.350.2
 
 3. Abschnitt: Inlandbeihilfen
 Art. 6
@@ -157,7 +168,7 @@ die Verwendung von Milchfett zur Herstellung von Speiseeis.
 wird.
 3 Der Anspruch entsteht, sobald die entwässerte Butter verkauft oder das Milchfett
 
-zu Speiseeis verarbeitet ist.5
+zu Speiseeis verarbeitet ist.10
 4 Als entwässerte Butter gelten eingesottene Butter, einfache Milchfettfraktionen
 und Bratcrème.
 5 Butterbeihilfen werden nicht gewährt für entwässerte Butter, die verarbeitet wird
@@ -176,22 +187,34 @@ c.
 Margarine, Speise- und Kochfetten mit einem Milchfettanteil von über
 20 Prozent für die Abgabe an Konsumenten;
 
-d.6 Butter, die in Bäckereien und in der Industrie verwendet wird und deren
+d.11 Butter, die in Bäckereien und in der Industrie verwendet wird und deren
 Fettanteil zu mehr als 50 Prozent aus entwässerter Butter besteht;
-e.7 anderen Brotaufstrichen.
+e.12 anderen Brotaufstrichen.
 6 Keine Beihilfe wird für Butter ausgerichtet, die gestützt auf eine «Generaleinfuhr-
 
-bewilligung (GEB) für Butter für die Nahrungsmittelindustrie» zum Kontingentszollansatz eingeführt wird.8
+bewilligung (GEB) für Butter für die Nahrungsmittelindustrie» zum Kontingentszollansatz eingeführt wird.13
+
+10
+11
+12
+13
+
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
+
+3
+
+916.350.2
+
 Art. 7
+
+Handel
 
 Beihilfe für verarbeitete Magermilch
 
 1 Der Bund richtet Beihilfen aus für inländische Magermilch, die:
-
-5
-6
-7
-8
 
 a.
 
@@ -206,17 +229,6 @@ c.
 
 in Form von Magermilchpulver oder als Magermilch für die Herstellung von
 Milchersatzfuttermitteln verwendet wird.
-
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
-Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
-
-3
-
-916.350.2
-
-Handel
 
 2 Anspruch auf die Beihilfe hat, wer:
 
@@ -241,7 +253,7 @@ Art. 8
 Beihilfe für verfütterte Magermilch
 
 Der Bund richtet eine Beihilfe aus für die im eigenen Betrieb anfallende oder zugekaufte inländische Magermilch, die frisch verfüttert wird.
-Art. 8a9
+Art. 8a14
 
 Beihilfe für Vollmilchpulver und Milchkondensat
 
@@ -258,7 +270,18 @@ Art. 9
 Höhe
 
 Das EVD legt die Höhe der Inlandbeihilfen im Rahmen der bewilligten Kredite fest.
+14
+
+4
+
+Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Mai 2002
+(AS 2002 213).
+
+Milchpreisstützungsverordnung
+
 Art. 10
+
+916.350.2
 
 Gesuche
 
@@ -268,19 +291,7 @@ einzureichen.
 2 Gesuche um Beihilfen an Sömmerungsbetriebe sind mindestens jährlich einmal der
 
 Administrationsstelle einzureichen.
-
-9
-
-4
-
-Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Mai 2002
-(AS 2002 213).
-
-Milchpreisstützungsverordnung
-
 Art. 11
-
-916.350.2
 
 Abrechnung und Verwirkung des Anspruchs
 
@@ -302,7 +313,7 @@ fuhrbeihilfe aus:
 a.
 
 Käse der Tarifnummern 0406.10, 0406.20, 0406.30, ex 0406.40 und
-0406.90 des Zolltarifgesetzes10, der in Länder ausserhalb der EG exportiert
+0406.90 des Zolltarifgesetzes15, der in Länder ausserhalb der EG exportiert
 wird;
 
 b.
@@ -333,7 +344,18 @@ Höhe
 
 Das EVD legt die Höhe der Ausfuhrbeihilfen im Rahmen der bewilligten Kredite
 fest.
+
+15
+
+SR 632.10; Anhang
+
+5
+
+916.350.2
+
 Art. 15
+
+Handel
 
 Gesuche
 
@@ -344,24 +366,10 @@ tionsstelle einzureichen.
 
 als Käse ist dem Bundesamt für Landwirtschaft (Bundesamt) die Rezeptur des Produktes zusammen mit der Angabe der Gehaltsäquivalente und der Zolltarifnummer
 einzureichen.
-
-10
-
-SR 632.10; Anhang
-
-5
-
-916.350.2
-
-Handel
-
 3 Das Bundesamt berechnet die Ausfuhrbeihilfe je Kilogramm Produkt und entscheidet über die Anspruchsberechtigung nach den Artikeln 12 Absatz 1 Buchstabe b und 13.
 4 Dem Gesuch sind der Entscheid des Bundesamtes nach Absatz 3 und die Ausfuhrdeklaration der Schweizer Zollbehörden beizulegen.
-5 Für Käse muss die Ausfuhr zusätzlich mit einer Einfuhrdeklaration der Zollbehör-
+5 ...16
 
-den des Ziellandes nachgewiesen werden. Wird das Produkt per Luftfracht oder per
-Schiff versandt, kann anstelle der Einfuhrdeklaration das Konossement (Bill of
-Lading) oder die Airway Bill anerkannt werden. Im Zweifelsfalle ist die Einfuhrdeklaration des Ziellandes nachzuliefern.
 Art. 16
 
 Abrechnung und Verwirkung des Anspruchs
@@ -386,6 +394,11 @@ Organisationen und Unternehmen unabhängig ist, verwaltet werden (Administration
 2 Der Administrationsstelle können namentlich folgende Aufgaben übertragen wer-
 
 den:
+
+16
+
+6
+
 a.
 
 Sie bearbeitet die Gesuche um Zulagen und Beihilfen.
@@ -398,11 +411,16 @@ Sie übermittelt dem Bundesamt die Daten, welche dieses für den Entscheid
 c.
 
 Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers oder jeder
-Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen und Beihilfen.
+Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden
+Zulagen und Beihilfen.
 
 d.
 
 Sie arbeitet die Marktdaten zur Veröffentlichung auf.
+
+Aufgehoben durch Ziff. I der V vom 28. Aug. 2002 (AS 2002 3050).
+
+Milchpreisstützungsverordnung
 
 e.
 
@@ -412,15 +430,11 @@ f.
 
 Sie erhebt weitere Produktions- und Verwertungsdaten.
 
+916.350.2
+
 3 Die Administrationsstelle untersteht der Aufsicht des Bundesamtes.
 
-6
-
-Milchpreisstützungsverordnung
-
 Art. 18
-
-916.350.2
 
 Leistungsauftrag
 
@@ -428,7 +442,7 @@ Leistungsauftrag
 
 ren, Bedingungen und Abgeltung der verlangten Leistungen sind in einem Vertrag
 geregelt.
-2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199411 über
+2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199417 über
 
 das öffentliche Beschaffungswesen vergeben.
 Art. 19
@@ -475,17 +489,10 @@ trolle zu führen und diese den Kontrollorganen des Bundesamtes auf Verlangen vo
 3 Der Milchverwerter oder die Milchverwerterin hat die zur Kontrolle nötigen Auf-
 
 zeichnungen, Rapporte und Belege betreffend Beihilfen und Zulagen mindestens
-drei Jahre aufzubewahren.12
+drei Jahre aufzubewahren.18
 
-6. Abschnitt: Schlussbestimmungen
-Art. 22
-
-Vollzug
-
-Das Bundesamt vollzieht diese Verordnung.
-
-11
-12
+17
+18
 
 SR 172.056.1
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
@@ -494,9 +501,15 @@ Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
 
 916.350.2
 
-Art. 23
-
 Handel
+
+6. Abschnitt: Schlussbestimmungen
+Art. 22
+
+Vollzug
+
+Das Bundesamt vollzieht diese Verordnung.
+Art. 23
 
 Inkrafttreten und Geltungsdauer
 
@@ -549,6 +562,55 @@ ml
 
 916.350.2
 
+Handel
+
+Anhang 219
+(Art. 2 Abs. 2)
+
+Umrechnungsfaktoren für die Zulagen für Milch, die mittels
+Zentrifugieren auf einen bestimmten Fettgehalt eingestellt wird
+Fettgehalt
+in Gramm Fett je Kilogramm Milch
+
+Faktor
+
+0–5
+10
+15
+20
+25
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+≥ 40
+
+1.120
+1.103
+1.086
+1.069
+1.051
+1.034
+1.031
+1.027
+1.024
+1.021
+1.017
+1.014
+1.010
+1.007
+1.003
+1.000
+
+19
+
 10
 
-Handel
+Eingefügt durch Ziff. II der V vom 28. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3050).
