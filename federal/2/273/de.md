@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Bundesgesetz vom 4. Dezember 1947 über den Bundeszivilprozess"
 short: "BZP"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20010101-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 273
 
-vom 4. Dezember 1947 (Stand am 5. Dezember 2000)
+vom 4. Dezember 1947 (Stand am 23. Januar 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 106–114 der Bundesverfassung1,2
@@ -308,9 +308,7 @@ wirksam sein, so ist dieser in seinen Prozesshandlungen von der unterstützten P
 
 falls Kenntnis geben. Dem unabhängigen Intervenienten sind alle Zustellungen zu machen wie der unterstützten Partei.
 Art. 16
-Streitverkündung
-
-1 Wenn eine Partei einem Dritten, gegen den sie im Falle des Unterlie-
+Streitverkündung 1 Wenn eine Partei einem Dritten, gegen den sie im Falle des Unterlie-
 
 gens im Rechtsstreite einen Anspruch auf Gewährleistung oder Schadloshaltung zu haben oder dem sie für den Ausgang desselben haftbar
 zu sein glaubt, Anzeige vom Rechtsstreit macht, kann der Dritte der
@@ -388,9 +386,7 @@ für jede Gegenpartei einzureichen. Haben mehrere Kläger oder mehrere Beklagte 
 
 Vertreters, so ist nach Artikel 30 Absatz 2 des Bundesrechtspflegegesetzes vom 16. Dezember 194312, und wenn die Rechtsschrift formwidrig oder unschicklich ist, nach Absatz 3 der nämlichen Bestimmung zu verfahren.
 Art. 21
-Rechtshängigkeit
-
-1 Die Klage wird angehoben durch Einreichung der Klageschrift beim
+Rechtshängigkeit 1 Die Klage wird angehoben durch Einreichung der Klageschrift beim
 
 Bundesgericht.
 2 Die Zuständigkeit des Gerichts wird durch nachherige Änderung der
@@ -625,8 +621,7 @@ Bundeszivilprozess
 273
 
 Art. 33
-Urkundenbeilage,
-Bezeichnung
+Urkundenbeilage, Bezeichnung
 der Beweismittel
 
 1 Die Partei hat die Urkunden, auf die sie sich zum Beweise beruft,
@@ -754,6 +749,8 @@ Zeugnisverweigerungsrecht
 
 1 Das Zeugnis kann verweigert werden:
 
+abis.16 von Personen, gegen die nach Artikel 27bis des Strafgesetzbuches17 für die Verweigerung des Zeugnisses keine Strafen
+oder prozessualen Massnahmen verhängt werden dürfen;
 a.
 
 über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten, Verwandten oder Verschwägerten in gerader Linie und im
@@ -764,9 +761,9 @@ würde;
 
 b.
 
-von den in Artikel 321 Ziffer 1 des Strafgesetzbuches16 genannten Personen über Tatsachen, die nach dieser Vorschrift
-unter das Berufsgeheimnis fallen, sofern der Berechtigte nicht
-in die Offenbarung des Geheimnisses eingewilligt hat.
+von den in Artikel 321 Ziffer 1 des Strafgesetzbuches genannten Personen über Tatsachen, die nach dieser Vorschrift unter
+das Berufsgeheimnis fallen, sofern der Berechtigte nicht in die
+Offenbarung des Geheimnisses eingewilligt hat.
 
 2 Die Offenbarung anderer Berufsgeheimnisse sowie eines Geschäfts-
 
@@ -778,21 +775,15 @@ an der Preisgabe überwiegt.
 Art. 43
 Zeugenvorladung
 
+16
+
+17
+
 In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichnen. Auf den Entschädigungsanspruch des Zeugen und
 die Folgen unentschuldigten Ausbleibens ist hinzuweisen.
 
-Ausbleiben
-des Zeugen
-
-1 Beruft sich der Zeuge auf das Recht der Zeugnisverweigerung, so hat
-
-Art. 44
-
-16
-
-er gleichwohl der Vorladung zu folgen, sofern diese nicht ausdrücklich
-widerrufen worden ist.
-
+Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr.
+2001 (AS 2001 118 120; BBl 1999 7966).
 SR 311.0
 
 13
@@ -801,6 +792,14 @@ SR 311.0
 
 Zivilrechtspflege
 
+Art. 44
+Ausbleiben
+des Zeugen
+
+1 Beruft sich der Zeuge auf das Recht der Zeugnisverweigerung, so hat
+
+er gleichwohl der Vorladung zu folgen, sofern diese nicht ausdrücklich
+widerrufen worden ist.
 2 Der ohne genügende Entschuldigung ausbleibende Zeuge ist zu den
 
 durch sein Ausbleiben entstehenden Kosten zu verurteilen. Er kann
@@ -823,7 +822,7 @@ Einvernahme
 nommen. Bei Widerspruch der Aussagen kann er andern Zeugen gegenübergestellt werden.
 2 Der Zeuge soll gegebenenfalls auf das Recht der Zeugnisverweige-
 
-rung aufmerksam gemacht werden; er soll zur wahrheitsgemässen Aussage ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses gemäss Artikel 307 des Strafgesetzbuches17 hingewiesen werden.
+rung aufmerksam gemacht werden; er soll zur wahrheitsgemässen Aussage ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses gemäss Artikel 307 des Strafgesetzbuches18 hingewiesen werden.
 Art. 46
 Fragerecht
 
@@ -840,7 +839,7 @@ Art. 48
 
 Zeugengeld
 
-17
+18
 
 14
 
@@ -848,13 +847,13 @@ SR 311.0
 
 Der Zeuge hat Anspruch auf Ersatz der notwendigen Reiseauslagen.
 Erleidet er durch die Zeitversäumnis eine Einbusse an seinem Arbeitserwerb, so ist er auch hierfür zu entschädigen, und zwar vollständig,
-wenn er darauf angewiesen ist, sonst nach billigem Ermessen des
-Richters.
 
 Bundeszivilprozess
 
 273
 
+wenn er darauf angewiesen ist, sonst nach billigem Ermessen des
+Richters.
 Art. 49
 Schriftliche
 Auskunft
@@ -908,16 +907,16 @@ der Edition
 1 Die Urkunde ist im Original oder in beglaubigter Abschrift oder in
 
 Photokopie vorzulegen. Der Richter kann das Original verlangen.
-2 Die Teile, die nicht dem Beweise dienen, können mit Ermächtigung
-
-des Richters durch Versiegeln oder auf andere Weise der Einsicht des
-Richters und der Parteien entzogen werden.
 15
 
 273
 
 Zivilrechtspflege
 
+2 Die Teile, die nicht dem Beweise dienen, können mit Ermächtigung
+
+des Richters durch Versiegeln oder auf andere Weise der Einsicht des
+Richters und der Parteien entzogen werden.
 Art. 53
 Besichtigung
 an Ort und
@@ -992,7 +991,7 @@ Ernennung
 1 Für Sachverständige gelten die gleichen Ausstandsgründe, die für die
 
 Richter in den Artikeln 22 und 23 des Bundesrechtspflegegesetzes
-vom 16. Dezember 194318 vorgesehen sind.
+vom 16. Dezember 194319 vorgesehen sind.
 2 Die Parteien erhalten Gelegenheit, vor der Ernennung von Sachver-
 
 ständigen Einwendungen gegen die in Aussicht Genommenen vorzubringen.
@@ -1006,7 +1005,7 @@ Pflicht ist er bei der Ernennung aufmerksam zu machen.
 2 Ungehörige Erfüllung des angenommenen Auftrages zieht Ordnungs-
 
 busse gemäss Artikel 31 Absatz 1 des Bundesrechtspflegegesetzes
-vom 16. Dezember 194319 nach sich.
+vom 16. Dezember 194320 nach sich.
 Art. 60
 Gutachten
 
@@ -1021,8 +1020,8 @@ Erläuterung und Ergänzung oder eine neue Begutachtung zu beantragen.
 Richter stellt die ihm notwendig erscheinenden Erläuterungsund Ergänzungsfragen in mündlicher Verhandlung oder zu schriftlicher Beantwortung. Er kann andere Sachverständige beiziehen, wenn
 er das Gutachten für ungenügend hält. Artikel 58 ist anwendbar.
 
-18
 19
+20
 
 SR 173.110
 SR 173.110
@@ -1076,7 +1075,7 @@ einfachen Parteiverhörs für geboten erachtet.
 2 Vor dem nochmaligen Verhör ist die Partei neuerdings zur Wahrheit
 
 zu ermahnen. Die Straffolgen der falschen Aussage gemäss Artikel
-306 des Strafgesetzbuches20 sind ihr bekanntzugeben.
+306 des Strafgesetzbuches21 sind ihr bekanntzugeben.
 Art. 65
 Würdigung
 
@@ -1084,7 +1083,7 @@ Würdigung
 
 Ermessen.
 
-20
+21
 
 18
 
@@ -1150,7 +1149,7 @@ Prozesskosten
 
 1 Über die Prozesskosten entscheidet das Gericht von Amtes wegen
 
-nach den Artikeln 153, 153a, 156 und 159 des Bundesrechtspflegegesetzes vom 16. Dezember 194321.22
+nach den Artikeln 153, 153a, 156 und 159 des Bundesrechtspflegegesetzes vom 16. Dezember 194322.23
 2 Es bestimmt
 
 nach seinem Ermessen, ob mehrere Kläger oder Beklagte solidarisch und in welchem Verhältnis unter sich oder ob sie
@@ -1192,8 +1191,8 @@ Gegenstandslos
 gewordener
 Rechtsstreit
 
-21
 22
+23
 
 20
 
@@ -1235,9 +1234,7 @@ bar.
 
 Zehnter Titel: Vollstreckung
 Art. 74
-Vollstreckbarkeit
-
-1 Das Urteil ist sofort vollstreckbar.
+Vollstreckbarkeit 1 Das Urteil ist sofort vollstreckbar.
 2 Macht das Urteil die einer Partei auferlegte Leistung von einer Be-
 
 dingung oder Gegenleistung abhängig, so ist es vollstreckbar, sobald
@@ -1251,14 +1248,14 @@ Geldzahlung
 
 Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung
 in Geld verpflichten, werden nach dem Bundesgesetz vom 11. April
-188923 über Schuldbetreibung- und Konkurs vollstreckt.
+188924 über Schuldbetreibung- und Konkurs vollstreckt.
 Art. 76
 
 Urteile auf
 Tun und
 Unterlassen
 
-23
+24
 
 1 In Urteilen, die Private zur Vornahme einer Handlung verpflichten,
 
@@ -1274,9 +1271,9 @@ SR 281.1
 Zivilrechtspflege
 
 jede Widerhandlung die Ungehorsamsstrafen des Artikel 292 des
-Strafgesetzbuches24 von Amtes wegen anzudrohen.
+Strafgesetzbuches25 von Amtes wegen anzudrohen.
 2 Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss
-den Artikeln 28–31 des Strafgesetzbuches25 statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
+den Artikeln 28–31 des Strafgesetzbuches26 statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
 3 Der berechtigten Partei bleibt vorbehalten, statt der zwangsweisen
 
 Durchführung oder Fortführung der Vollstreckung oder nach erfolgloser Vollstreckung Schadenersatz wegen Nichterfüllung zu verlangen.
@@ -1294,12 +1291,11 @@ Handlungen und Beseitigung des der Unterlassungspflicht widersprechenden Zustand
 ssen; nach deren Durchführung ist der Pflichtige durch den Bundesrat
 zum Ersatz dieser Kosten zu verurteilen.
 Art. 78
+1 Ist der Beklagte zur Abgabe einer
 Abgabe einer
 Willenserklärung
 
-1 Ist
-
-der Beklagte zur Abgabe einer Willenserklärung verurteilt, so
+Willenserklärung verurteilt, so
 wird die Erklärung durch das Urteil ersetzt. Ist sie von einer Bedingung oder Gegenleistung abhängig, so tritt diese Wirkung mit der
 Feststellung gemäss Artikel 74 Absatz 2 ein.
 
@@ -1307,15 +1303,15 @@ Feststellung gemäss Artikel 74 Absatz 2 ein.
 
 die Willenserklärung ein im Grundbuch einzutragendes
 Recht, so erteilt der Richter im Urteil die Ermächtigung zur Eintragung im Sinne der Artikel 18 und 19 der Verordnung vom 22. Februar
-191026 betreffend das Grundbuch.
+191027 betreffend das Grundbuch.
 
 Elfter Titel: Vorsorgliche Verfügungen
 Art. 79
 Fälle
 
-24
 25
 26
+27
 
 22
 
@@ -1341,7 +1337,7 @@ des Anspruchs.
 
 2 Ausgeschlossen ist die vorsorgliche Verfügung zur Sicherung von
 
-Forderungen, die dem Bundesgesetz vom 11. April 188927 über
+Forderungen, die dem Bundesgesetz vom 11. April 188928 über
 Schuldbetreibung- und Konkurs unterliegen.
 Art. 80
 Zuständigkeit
@@ -1380,7 +1376,7 @@ Vollstreckung,
 Abänderung,
 Aufhebung
 
-27
+28
 
 1 Vorsorgliche Verfügungen und vorläufige Massnahmen werden wie
 
@@ -1427,7 +1423,7 @@ Zwölfter Titel: Schluss- und Übergangsbstimmungen
 Art. 86
 Revision
 
-Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 194328
+Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 194329
 ist aufgehoben, soweit er die Revision von Zivilurteilen des Bundesgerichts als einziger Instanz betrifft.
 Art. 87
 
@@ -1439,15 +1435,15 @@ setzes.
 2 Mit
 
 seinem Inkrafttreten ist das provisorische Bundesgesetz vom
-22. November 185029 über das Verfahren bei dem Bundesgerichte in
+22. November 185030 über das Verfahren bei dem Bundesgerichte in
 bürgerlichen Rechtsstreitigkeiten aufgehoben.
 
 3 Hängige Verfahren werden nach dem bisherigen Gesetze zu Ende
 geführt. Die Artikel 3, 19 und 26 des neuen Gesetzes finden jedoch
 sinngemässe Anwendung.
 
-28
 29
+30
 
 24
 
@@ -1458,9 +1454,9 @@ Bundeszivilprozess
 
 273
 
-Datum des Inkrafttretens: 1. Juli 194830
+Datum des Inkrafttretens: 1. Juli 194831
 
-30
+31
 
 BRB vom 1. Mai 1947 (AS 1948 507)
 

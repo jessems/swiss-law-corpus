@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Legge del 4 dicembre 1947 di procedura civile federale"
 short: "PC"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20010101-it-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20010201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Legge di procedura civile federale
 
 273
 
-del 4 dicembre 1947 (Stato 5 dicembre 2000)
+del 4 dicembre 1947 (Stato 23 gennaio 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 106 a 114 della Costituzione federale1;2
@@ -343,9 +343,8 @@ dicando i mezzi di azione e di difesa. È riservato l’articolo 30 capoverso 1.
 corso dello scambio ulteriore di allegati, se questo ha luogo, e oralmente
 nel dibattimento preparatorio fino all’inizio dell’assunzione delle prove.
 Essi possono essere successivamente completati soltanto nel caso che il
-ritardo sia scusabile o se possono essere presi in considerazione d’ufficio nuovi dati e mezzi, in conformità dell’articolo 3 capoverso 2
-periodo 2. La stessa limitazione vale per la parte che non ha prodotto
-una memoria entro il termine fissato.
+ritardo sia scusabile o se possono essere presi in considerazione d’ufficio nuovi dati e mezzi, in conformità dell’articolo 3 capoverso 2 periodo 2. La stessa limitazione vale per la parte che non ha prodotto una
+memoria entro il termine fissato.
 
 9
 10
@@ -726,30 +725,39 @@ la persona interrogata su fatti la cui rivelazione esporrebbe a
 procedimento penale, a grave disonore o a un danno pecuniario
 immediato se stessa, il suo coniuge, i suoi parenti o affini in linea diretta e in secondo grado della linea collaterale, i suoi genitori adottivi od il suo figlio adottivo;
 
+a.bis 15 le persone nei confronti delle quali, secondo l’articolo 27bis del
+Codice penale16, non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare;
 b.
 
 le persone menzionate nell’articolo 321 numero 1 del Codice
-penale svizzero15, se si tratta di fatti che, secondo quest’articolo,
-concernono il segreto professionale, salvo che l’interessato
-abbia dato il suo consenso alla rivelazione del segreto.
+penale svizzero17, se si tratta di fatti che, secondo quest’articolo,
+concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
 
 2 Il giudice può dispensare il testimonio dalla rivelazione di altri segreti
 
 professionali, come pure di un segreto d’affari quando, anche tenuto
-conto delle misure precauzionali dell’articolo 38, l’interesse del testimonio a mantenere il segreto supera l’interesse della parte a rivelarlo.
-3 Per quanto concerne l’obbligo dei funzionari di deporre su fatti di cui
-hanno avuto notizia nell’esercizio delle loro funzioni, sono applicabili le
-disposizioni restrittive del diritto amministrativo federale o cantonale.
 
 15
 
+16
+17
+
 12
 
+Introdotta dal n. I 2 della LF del 23 giu. 2000 concernente l’adeguamento della legislazione
+federale alla garanzia del segreto redazionale in vigore dal 1° feb. 2001(RU 2001 118 120;
+FF 1999 6784).
+RS 311.0
 RS 311.0
 
 Procedura civile federale
 
 273
+
+conto delle misure precauzionali dell’articolo 38, l’interesse del testimonio a mantenere il segreto supera l’interesse della parte a rivelarlo.
+3 Per quanto concerne l’obbligo dei funzionari di deporre su fatti di cui
+hanno avuto notizia nell’esercizio delle loro funzioni, sono applicabili le
+disposizioni restrittive del diritto amministrativo federale o cantonale.
 
 Art. 43
 Citazione
@@ -786,22 +794,15 @@ non siano presenti. Se le sue dichiarazioni sono in contraddizione con
 quelle d’altri testimoni, egli può essere messo a confronto con essi.
 2 Al testimonio dev’essere richiamato, quando occorre, il suo diritto di
 non deporre; egli sarà esortato a dire la verità e ammonito sulle sanzioni
-che l’articolo 307 del Codice penale svizzero16 prevede per la falsa testimonianza.
+che l’articolo 307 del Codice penale svizzero18 prevede per la falsa testimonianza.
 
 Art. 46
 Diritto d’interrogare
 
+18
+
 Il testimonio è interrogato dal giudice. Le parti hanno la facoltà di chiedere che il testimonio precisi e completi la sua deposizione; il giudice
 decide sull’ammissibilità delle domande proposte.
-Art. 47
-
-Audizione per
-rogatoria
-
-16
-
-A scanso di spese sproporzionate, l’audizione può essere affidata al giudice cantonale del domicilio del testimonio. Sono applicabili le norme
-della procedura cantonale.
 
 RS 311.0
 
@@ -811,7 +812,14 @@ RS 311.0
 
 Procedura civile
 
+Art. 47
+Audizione per
+rogatoria
+
+A scanso di spese sproporzionate, l’audizione può essere affidata al giudice cantonale del domicilio del testimonio. Sono applicabili le norme
+della procedura cantonale.
 Art. 48
+
 Indennità
 
 Il testimonio ha diritto al rimborso delle spese necessarie di viaggio.
@@ -856,10 +864,6 @@ testimonio per indicare ove esso si trova.
 3 Il giudice applica per analogia l’articolo 44 capoversi 3 e 4 a chi non
 
 ottempera all’invito di produrre un documento o rifiuta di produrlo.
-4 Sono riservate le disposizioni speciali che disciplinano la produzione
-
-dei documenti delle amministrazioni pubbliche della Confederazione e
-dei Cantoni.
 
 14
 
@@ -867,11 +871,17 @@ Procedura civile federale
 
 273
 
+4 Sono riservate le disposizioni speciali che disciplinano la produzione
+
+dei documenti delle amministrazioni pubbliche della Confederazione e
+dei Cantoni.
 Art. 52
 Modalità della
 edizione
 
-1 Il documento dev’essere prodotto in originale oppure in copia autentica o fotografica. Il giudice ha la facoltà di chiedere la produzione
+1 Il documento dev’essere prodotto in originale oppure in copia auten-
+
+tica o fotografica. Il giudice ha la facoltà di chiedere la produzione
 dell’originale.
 2 Con l’autorizzazione del giudice, i punti non destinati a far prova possono essere resi invisibili al giudice e alle parti con l’apposizione di suggelli o in altro modo.
 
@@ -915,17 +925,16 @@ procedere
 1 Quando occorre, il giudice cita all’ispezione oculare i testimoni ed i
 
 periti.
-2 Il giudice, che non stimi necessaria od opportuna la sua personale con-
-
-statazione del fatto, può ordinare che l’ispezione oculare sia eseguita dal
-solo perito.
-
 15
 
 273
 
 Procedura civile
 
+2 Il giudice, che non stimi necessaria od opportuna la sua personale con-
+
+statazione del fatto, può ordinare che l’ispezione oculare sia eseguita dal
+solo perito.
 3 Le parti non partecipano all’ispezione se la salvaguardia di un segreto
 conformemente all’articolo 38 periodo 2 o la natura della visita lo esigono
 
@@ -945,7 +954,7 @@ Nomina
 1 Per i periti valgono gli stessi motivi di ricusazione che per i giudici
 
 conformemente agli articoli 22 e 23 della legge federale del 16 dicembre
-194317 sull’organizzazione giudiziaria.
+194319 sull’organizzazione giudiziaria.
 2 Il giudice dà alle parti la possibilità di presentare le loro obiezioni con-
 
 tro le persone che intende nominare quali periti.
@@ -958,7 +967,7 @@ perfetta imparzialità. Egli è avvertito di questo dovere al momento della
 sua nomina.
 2 Il perito che adempie con negligenza il proprio ufficio è punibile con
 una multa disciplinare conformemente all’articolo 31 capoverso 1 della
-legge federale del 16 dicembre 194318 sull’organizzazione giudiziaria.
+legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria.
 
 Art. 60
 Referto
@@ -967,11 +976,10 @@ Referto
 
 termine da stabilire, o verbalmente, ad una udienza; in questo caso è
 steso processo verbale. Se sono stati nominati più periti, essi redigono in
-comune il loro referto, purchè i loro pareri concordino; in caso di divergenza, presentano referti separati. Se il referto risponde ai requisiti necessari, viene trasmesso in copia alle parti. Esse possono proporne la
-completazione o la dilucidazione o chiedere una nuova perizia.
+comune il loro referto, purchè i loro pareri concordino; in caso di divergenza, presentano referti separati. Se il referto risponde ai requisiti ne-
 
-17
-18
+19
+20
 
 16
 
@@ -982,6 +990,8 @@ Procedura civile federale
 
 273
 
+cessari, viene trasmesso in copia alle parti. Esse possono proporne la
+completazione o la dilucidazione o chiedere una nuova perizia.
 2 Il giudice formula oralmente in udienza o per iscritto i quesiti che ri-
 
 tiene necessari a dilucidare o completare il referto. Egli può far capo ad
@@ -1028,10 +1038,8 @@ parti, il giudice può obbligare una di esse, sotto comminatoria di pena, a
 ripetere le sue dichiarazioni su fatti determinati.
 2 Prima di procedere al nuovo interrogatorio, egli deve esortare la parte
 
-a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del
-Codice penale svizzero19 prevede per la falsa dichiarazione in giudizio.
-
-19
+a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Codice penale svizzero21 prevede per la falsa dichiarazione in giudizio.
+21
 
 RS 311.0
 
@@ -1053,10 +1061,9 @@ ciente giustificazione, o se rifiuta di rispondere, il giudice apprezza quest’
 
 Titolo ottavo: Dibattimento principale
 Art. 66
-1 Le parti sono avvisate della chiusura della procedura preparatoria.
-
 Inizio
 
+1 Le parti sono avvisate della chiusura della procedura preparatoria.
 2 Il presidente della sezione emette le citazioni a comparire davanti al
 
 tribunale.
@@ -1092,18 +1099,11 @@ bito dopo il dibattimento.
 Art. 69
 Spese processuali
 
-20
-21
-
 18
 
 1 Il tribunale statuisce d’ufficio sulle spese processuali giusta gli articoli
 
-153, 153a, 156 e 159 della legge federale sull’organizzazione giudiziaria20.21
-
-RS 173.110
-Nuovo testo giusta il n. 13 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. f; FF 1991 II 413).
+153, 153a, 156 e 159 della legge federale sull’organizzazione giudiziaria22.23
 
 Procedura civile federale
 
@@ -1150,19 +1150,17 @@ Art. 72
 Lite diventata
 senza oggetto
 
+22
+23
+
 Quando una lite diventa senz’oggetto o priva d’interesse giuridico per le
 parti, il tribunale, udite le parti, ma senz’ulteriore dibattimento, dichiara
 il processo terminato e statuisce, con motivazione sommaria, sulle
 spese, tenendo conto dello stato delle cose prima del verificarsi del motivo che termina la lite.
-Art. 73
 
-Transazione giudiziale
-e desistenza
-
-1 La transazione conclusa tra le parti davanti al giudice o consegnata al
-
-giudice per essere registrata a verbale, come pure la desistenza d’una
-parta, terminano il processo.
+RS 173.110
+Nuovo testo giusta il n. 13 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. f; FF 1991 II 413).
 
 19
 
@@ -1170,6 +1168,14 @@ parta, terminano il processo.
 
 Procedura civile
 
+Art. 73
+Transazione giudiziale
+e desistenza
+
+1 La transazione conclusa tra le parti davanti al giudice o consegnata al
+
+giudice per essere registrata a verbale, come pure la desistenza d’una
+parta, terminano il processo.
 2 La transazione giudiziale può anche estendersi a punti i quali, benchè
 estranei al processo, sono litigiosi tra le parti o tra una parte e un terzo,
 in quanto ciò agevoli la fine del processo.
@@ -1195,31 +1201,29 @@ Condanna a una
 prestazione pecuniaria
 
 La sentenza che condanna una parte al pagamento di una somma di denaro o alla prestazione d’una garanzia pecuniaria è eseguita secondo le
-norme della legge federale dell’11 aprile 188922 sull’esecuzione e sul
+norme della legge federale dell’11 aprile 188924 sull’esecuzione e sul
 fallimento.
 Art. 76
 
 Condanna a fare
 o ad astenersi
 
-1 La sentenza che condanna dei privati a compiere un atto prevede d’ufficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale svizzero23. La sentenza che ingiunge ad una parte di astenersi da un atto commina la
-stessa pena per ogni contravvenzione a questo divieto.
-2 Il procedimento penale ha luogo a querela dell’avente diritto conformemente agli articoli 28 a 31 del Codice penale svizzero24. È impregiudicato il diritto di ottenere l’esecuzione della sentenza.
-
-22
-23
 24
+25
 
 20
 
 RS 281.1
 RS 311.0
-RS 311.0
+
+1 La sentenza che condanna dei privati a compiere un atto prevede d’ufficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale svizzero25. La sentenza che ingiunge ad una parte di astenersi da un atto commina la
+stessa pena per ogni contravvenzione a questo divieto.
 
 Procedura civile federale
 
 273
 
+2 Il procedimento penale ha luogo a querela dell’avente diritto conformemente agli articoli 28 a 31 del Codice penale svizzero26. È impregiudicato il diritto di ottenere l’esecuzione della sentenza.
 3 Invece di iniziare o proseguire in via forzata l’esecuzione o nel caso in
 cui l’esecuzione non ha esito, l’avente diritto può richiedere il risarcimento del danno per inadempimento.
 
@@ -1246,13 +1250,14 @@ la sentenza sostituisce la dichiarazione. Se questa dipende da una condizione o 
 2 Quando la dichiarazione di volontà concerne un diritto che dev’essere
 
 iscritto nel registro fondiario, il giudice conferisce nella sentenza l’autorizzazione di eseguire l’iscrizione, conformemente agli articoli 18 e 19
-del regolamento del 22 febbraio 191025 per il registro fondiario.
+del regolamento del 22 febbraio 191027 per il registro fondiario.
 
 Titolo undecimo: Provvedimenti d’urgenza
 Art. 79
 Casi
 
-25
+26
+27
 
 1 Il giudice può ordinare provvedimenti d’urgenza:
 
@@ -1264,8 +1269,8 @@ b.
 
 per impedire un danno difficilmente riparabile e imminente, in
 modo particolare il danno derivante dalla mutazione, prima che
-sia introdotta l’azione o in corso di causa, dello stato di fatto esistente.
 
+RS 311.0
 RS 211.432.1
 
 21
@@ -1274,9 +1279,10 @@ RS 211.432.1
 
 Procedura civile
 
+sia introdotta l’azione o in corso di causa, dello stato di fatto esistente.
 2 Non possono essere presi provvedimenti d’urgenza per la sicurezza di
 
-crediti sottoposti alla legge federale dell’11 aprile 188926 sull’esecuzione e sul fallimento.
+crediti sottoposti alla legge federale dell’11 aprile 188928 sull’esecuzione e sul fallimento.
 Art. 80
 Competenza
 
@@ -1322,10 +1328,8 @@ sua decisione quando le circostanze sono mutate.
 
 ingiustificati o quando l’istante non ha fatto uso del termine assegnato
 per proporre azione.
-4 L’articolo 80 capoverso 2 è applicabile per analogia alle decisioni in
-materia di modificazione o di annullamento d’un provvedimento d’urgenza.
 
-26
+28
 
 22
 
@@ -1334,6 +1338,9 @@ RS 281.1
 Procedura civile federale
 
 273
+
+4 L’articolo 80 capoverso 2 è applicabile per analogia alle decisioni in
+materia di modificazione o di annullamento d’un provvedimento d’urgenza.
 
 Art. 84
 Risarcimento
@@ -1358,7 +1365,7 @@ Titolo dodicesimo: Disposizioni finali e transitorie
 Art. 86
 Revisione
 
-L’articolo 139 della legge federale del 16 dicembre 194327 sull’organizzazione giudiziaria è abrogato nei limiti in cui concerne la revisione
+L’articolo 139 della legge federale del 16 dicembre 194329 sull’organizzazione giudiziaria è abrogato nei limiti in cui concerne la revisione
 delle sentenze emanate dal Tribunale federale come giurisdizione unica
 in materia civile.
 Art. 87
@@ -1370,15 +1377,15 @@ Attuazione
 gore.
 2 Da quella data è abrogata la legge di procedura civile federale del 22
 
-novembre 185028.
+novembre 185030.
 3 I processi iniziati sono terminati nelle forme della legge anteriore. Gli
 
 articoli 3, 19 e 26 della nuova legge si applicano però per analogia.
-Data dell’entrata in vigore: 1° luglio 194829
+Data dell’entrata in vigore: 1° luglio 194831
 
-27
-28
 29
+30
+31
 
 RS 173.110
 [RU II 75, III 182 art. 2 n. 10, 28 127 art. 227 cpv. 1 n. 5; CS 3 499 art. 165]
