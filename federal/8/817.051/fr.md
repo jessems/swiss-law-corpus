@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445"
 title: "Ordonnance du DFI du 26 juin 1995 sur les exigences d'ordre hygiénique et microbiologique concernant les denrées alimentaires, les objets usuels, les locaux, les installations et le personnel (Ordonnance sur l'hygiène, OHyg)"
 short: "OHyg"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20000301-fr-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20000701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ aux installations et au personnel
 817.051
 
 (Ordonnance sur l'hygiène, OHyg)
-du 26 juin 1995 (Etat le 22 février 2000)
+du 26 juin 1995 (Etat le 11 juillet 2000)
 
 Le Département fédéral de l'intérieur,
 vu les articles 10, 2e alinéa, et 17, 4e alinéa, de l'ordonnance du 1er mars 19951 sur
@@ -108,19 +108,21 @@ Art. 4
 
 Méthodes d'analyse
 
-L'analyse officielle des échantillons doit être effectuée conformément aux prescriptions du chapitre 56 «Microbiologie» (édition 1985, supplément 1988) du Manuel
-suisse des denrées alimentaires6 (méthodes de référence). D'autres méthodes sont
-admises à condition que les résultats qu'elles fournissent, comparés à ceux des méthodes de référence, conduisent de manière probante à une appréciation identique7.
+L'analyse officielle des échantillons doit être effectuée conformément aux prescriptions du chapitre 56 «Microbiologie» (édition 2000) du Manuel suisse des denrées
+alimentaires6 (méthodes de référence).7 D'autres méthodes sont admises à condition
+que les résultats qu'elles fournissent, comparés à ceux des méthodes de référence,
+conduisent de manière probante à une appréciation identique8.
 
 5
 6
 7
+8
 
 2
 
 Abrogé par le ch. I de l'O du DFI du 31 janv. 2000 (RO 2000 368).
-Non publié au Recueil officiel; il est disponible auprès de l'Office central fédéral des
-imprimés et du matériel, 3000 Berne.
+Non publié au RO; il est disponible auprès de l'EDMZ, 3003 Berne.
+Nouvelle teneur selon le ch. I de l'O du DFI du 22 juin 2000 (RO 2000 1764).
 Nouvelle teneur de la phrase selon le ch. I de l'O du DFI du 31 janv. 2000, en vigueur
 depuis le 1er mars 2000 (RO 2000 368).
 
@@ -139,8 +141,8 @@ Les locaux, les installations servant à la fabrication, à la transformation, a
 et à la remise des denrées alimentaires ainsi que les véhicules utilisés pour leur
 transport doivent être propres et bien entretenus. Ils doivent être conçus et construits
 de façon à:
-a.8 pouvoir être nettoyés et, si nécessaire, désinfectés de manière convenable;
-b.9 offrir des conditions contrôlables de température;
+a.9 pouvoir être nettoyés et, si nécessaire, désinfectés de manière convenable;
+b.10 offrir des conditions contrôlables de température;
 c.
 
 disposer d'une ventilation suffisante, naturelle ou mécanique; dans le cas
@@ -189,8 +191,8 @@ Installations mobiles destinées à la présentation des denrées alimentaires
 
 Les étals, et autres installations mobiles destinées à la présentation des denrées alimentaires, doivent satisfaire aux exigences suivantes:
 
-8
 9
+10
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 31 janv. 2000, en vigueur depuis le 1er
 mars 2000 (RO 2000 368).
@@ -202,7 +204,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 30 janv. 1998 (RO 1998 321).
 
 Police des denrées alimentaires et de divers objets usuels
 
-a.10 disposer d'outils et d’équipements de travail adéquats, au besoin d'une installation de lavage (poste d’eau) et d'un dispositif pour stocker les déchets.
+a.11 disposer d'outils et d’équipements de travail adéquats, au besoin d'une installation de lavage (poste d’eau) et d'un dispositif pour stocker les déchets.
 b.
 
 les surfaces de travail et les comptoirs doivent:
@@ -215,13 +217,13 @@ c.
 disposer d'un appareil de réfrigération pour conserver la marchandise très
 périssable ou soumise au régime du froid.
 
-Art. 711
+Art. 712
 
 Réfrigération
 
 La réfrigération des denrées alimentaires doit être assurée en tout temps par des installations de réfrigération et de congélation appropriées, et contrôlée à l’aide
 d’instruments de mesure de la température dans le cadre de l’auto-contrôle (art. 23
-de la loi sur les denrées alimentaires12).
+de la loi sur les denrées alimentaires13).
 Art. 8
 
 Présence d'animaux
@@ -261,9 +263,9 @@ de nettoyage et de désinfection.
 
 toute contamination des denrées alimentaires et toute présence de parasites.
 
-10
 11
 12
+13
 
 4
 
@@ -362,7 +364,7 @@ prêts à la consommation.
 qui contiennent des toxines microbiennes ne doivent pas être transformées en aliments. Elles doivent faire l'objet d'un étiquetage approprié et être évacuées dans des
 récipients sûrs et séparés.
 
-Art. 1313
+Art. 1314
 
 Conserves
 
@@ -390,7 +392,7 @@ e.
 les produits présentent des caractéristiques organoleptiques (p. ex. odeur,
 goût, couleur) atypiques.
 
-Art. 1414
+Art. 1415
 
 Températures des aliments
 
@@ -406,8 +408,8 @@ l’exposition ou du transport).
 
 Les mets servis chauds au consommateur doivent être maintenus à des températures empêchant la prolifération des micro-organismes nuisibles.
 
-13
 14
+15
 
 6
 
@@ -423,7 +425,7 @@ Art. 15
 Stockage et transport
 
 Les denrées alimentaires doivent être stockées et transportées de manière à exclure,
-autant que possible toute contamination.15 Elles ne peuvent être transportées ou
+autant que possible toute contamination.16 Elles ne peuvent être transportées ou
 stockées dans des conteneurs ayant servi à d'autres marchandises que si toute
 souillure ou altération est exclue.
 Art. 16
@@ -464,7 +466,7 @@ adaptés.
 tions appropriées, permettant d'assurer un niveau d'hygiène personnelle adéquat. En
 particulier:
 
-15
+16
 
 a.
 
@@ -498,7 +500,7 @@ Art. 20
 
 Abrogation du droit en vigueur
 
-L'ordonnance du 1er juillet 198716 sur les exigences hygiéniques et microbiologiques
+L'ordonnance du 1er juillet 198717 sur les exigences hygiéniques et microbiologiques
 relatives aux denrées alimentaires, objets usuels et biens de consommation est abrogée.
 Art. 21
 
@@ -518,18 +520,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-Dispositions finales de la modification du 30 janvier 199817
+Dispositions finales de la modification du 30 janvier 199818
 1
-Les denrées alimentaires peuvent être fabriquées, importées et remises au consommateur conformément au droit en vigueur (version du 26 juin 199518) jusqu’au 31
+Les denrées alimentaires peuvent être fabriquées, importées et remises au consommateur conformément au droit en vigueur (version du 26 juin 199519) jusqu’au 31
 décembre 1999.
 2
 
 En dérogation aux prescriptions du 1er alinéa, les nouvelles valeurs limites et valeurs de tolérance mentionnées aux annexes 1 et 2 de la présente ordonnance doivent
 être respectées dès l’entrée en vigueur de cette dernière.
 
-16
 17
 18
+19
 
 8
 
@@ -541,7 +543,7 @@ RO 1995 3445
 
 Hygiène
 
-Annexe 119
+Annexe 120
 (art. 3, 1er al.)
 
 Valeurs limites pour les micro-organismes
@@ -557,7 +559,7 @@ valeur aw = valeur indiquant l’activité de l’eau
 ≤
 = inférieur ou égal
 Manuel suisse des denrées alimentaires, chapitre 56
-«Microbiologie»20
+«Microbiologie»21
 
 Micro-organismes
 
@@ -578,8 +580,8 @@ Listeria monocytogenes
 Pseudomonas aeruginosa
 Salmonella spp.
 
-19
 20
+21
 
 – denrées alimentaires non prêtes à la
 consommation
@@ -669,7 +671,7 @@ Valeur limite UFC
 
 Hygiène
 
-Annexe 221
+Annexe 222
 (art. 3, 2e al.)
 
 A. Valeurs de tolérance pour les produits
@@ -680,7 +682,7 @@ nd
 = non décelable
 UFC = unités formant des colonies
 Manuel suisse des denrées alimentaires, chapitre 56
-«Microbiologie»22.
+«Microbiologie»23.
 
 Produit
 
@@ -736,8 +738,8 @@ tive
 
 72
 
-21
 22
+23
 
 Valeur de
 tolérance
