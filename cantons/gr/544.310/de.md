@@ -1,0 +1,215 @@
+---
+jurisdiction: "GR"
+number: "544.310"
+title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen"
+lang: "de"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/44741/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8314"
+format: "pdf"
+---
+
+544.310 Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen
+Gestützt auf Art. 5 und 8 des Gesetzes über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung 1
+vom Grossen Rat erlassen am 25. Februar 1971 2
+Art.
+
+1 3
+
+Anspruchsberechtigung, Kosten in Heimen, Persönliche Auslagen
+
+1 Anspruchsberechtigt sind Personen im Sinne von Artikel 3 des Gesetzes, bei denen die anerkannten Ausgaben höher
+
+sind als die anrechenbaren Einnahmen. Die Regierung kann den nach der Bundesgesetzgebung höchstzulässigen
+Betrag für den allgemeinen Lebensbedarf jährlich um höchstens zwei Prozent, insgesamt jedoch um höchstens sechs
+Prozent herabsetzen.
+2 Kosten, die durch Aufenthalt in einem Altersheim entstehen, werden höchstens im Umfang des um 60 Prozent
+
+erhöhten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt. Der auf den Tag
+umzurechnende Betrag ist auf den nächsten Franken aufzurunden.
+3 Für persönliche Auslagen wird ein prozentualer Anteil des Betrages für den allgemeinen Lebensbedarf für
+
+Alleinstehende gewährt, und zwar
+a)
+
+16 Prozent beim Aufenthalt in einem Pflegeheim oder einem Spital;
+
+b)
+
+27 Prozent beim Aufenthalt in einem Altersheim oder einem Wohnheim für Behinderte.
+
+Art.
+
+2
+
+Vermögensverzehr und Freibetrag selbstbewohnter Liegenschaften
+
+1
+
+4
+
+2
+
+5 Für Altersrentner in Heimen und Heilanstalten ist der Vermögensverzehr gemäss Artikel 5 Absatz 3 litera b des
+
+Bundesgesetzes 6 mit einem Fünftel zu berechnen.
+3
+
+7 Gehört der Ergänzungsleistung beziehenden Person oder einer Person, die in die Ergänzungsleistungsberechnung
+
+eingeschlossen ist, eine Liegenschaft, die mindestens von einem von ihnen bewohnt wird, so ist nur der 75 000 Franken
+übersteigende Wert der Liegenschaft beim Vermögen zu berücksichtigen.
+Art.
+
+3 8
+
+Mietzinsausgaben
+
+Für die Mietzinsausgaben gilt der Höchstbetrag gemäss Artikel 5 Absatz 1 litera b, einschliesslich der damit
+zusammenhängenden Nebenkosten gemäss Artikel 3b Absatz 1 litera b des Bundesgesetzes 9 .
+Art.
+
+4 10
+
+Vollzugsbehörden, Verwaltungskosten
+
+1 Der Vollzug des Gesetzes obliegt der Sozialversicherungsanstalt, der Ausgleichskasse und deren Zweigstellen.
+2 Die sich aus dem Vollzug ergebenden Verwaltungskosten gehen zu Lasten des Kantons. Die Kosten für die Mitwirkung
+
+der Gemeindezweigstellen tragen die Gemeinden.
+Art.
+
+5
+
+Verfahren
+
+1 Gesuche um Gewährung einer Ergänzungsleistung sind bei der Gemeindezweigstelle am Wohnsitz des Gesuchstellers
+
+einzureichen. Nach Überprüfung der persönlichen und finanziellen Verhältnisse ist das Gesuch an die Ausgleichskasse
+weiterzuleiten, welche darüber entscheidet. Deren Verfügungen werden schriftlich erlassen und mit einer
+Rechtsmittelbelehrung versehen.
+2 Rechtskräftige Rückerstattungsverfügungen der Ausgleichskasse stehen vollstreckbaren Gerichtsurteilen im Sinne von
+
+Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 11 gleich.
+Art.
+
+6
+
+Auskunfts- und Schweigepflicht
+
+1 Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden, die Arbeitgeber und alle Stellen, die
+
+den Anspruchsberechtigten betreuen, sind verpflichtet, der Ausgleichskasse kostenlos die zur Durchführung dieses
+Gesetzes erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen einzureichen.
+2 Wer für sich oder eine andere Person eine Ergänzungsleistung beansprucht, eine solche bezieht oder zur Einreichung
+
+eines Gesuches befugt ist, hat der Ausgleichskasse alle Auskünfte wahrheitsgetreu zu erteilen und die Unterlagen zur
+Verfügung zu stellen, die zur Prüfung der massgebenden Verhältnisse notwendig sind, sowie über eingetretene
+Änderungen der persönlichen und wirtschaftlichen Verhältnisse Meldung zu erstatten.
+
+3 Die mit dem Vollzug des Gesetzes betrauten Organe haben Dritten gegenüber Verschwiegenheit zu wahren.
+
+Art.
+
+7
+
+Rechtspflege
+
+1 Gegen Verfügung der Ausgleichskasse können die Betroffenen innert 30 Tagen beim Verwaltungsgericht Beschwerde
+
+erheben. Das gleiche Recht steht den Blutsverwandten in auf- und absteigender Linie und den Geschwistern des
+Anspruchsberechtigten zu.
+2 Das Verfahren vor Verwaltungsgericht richtet sich nach den Bestimmungen des Bundesgesetzes über die Alters- und
+
+Hinterlassenenversicherung 12 und nach der Verordnung der Regierung über das Verfahren in
+Sozialversicherungsstreitsachen. 13
+3 Die Entscheide des Verwaltungsgerichtes können an das Eidgenössische Versicherungsgericht weitergezogen werden.
+
+Es gelten hiefür die Bestimmungen des Bundesgesetzes. 14
+Art.
+
+7a 15
+
+Art.
+
+8
+
+Inkrafttreten
+
+Diese Vollziehungsverordnung tritt nach der Genehmigung durch die zuständige Bundesbehörde rückwirkend am 1.
+Januar 1971 in Kraft. 16 Gleichzeitig wird die Vollziehungsverordnung vom 3. Dezember 1965 17 revidiert am 25.
+November 1968 18 , aufgehoben.
+Endnoten
+1
+
+BR 544.300
+
+2
+
+B vom 7. Dezember 1970, 418; GRP 1970/71, 546
+
+3
+
+Fassung gemäss Grossratsbeschluss vom 24. November 1998 B vom 11. August 1998; GRP 1998/99, 375; vom EDI
+genehmigt am 10. März 1999
+
+4
+
+Aufgehoben gemäss GRB vom 24. November 1998, siehe FN zu Art. 1
+
+5
+
+Fassung gemäss GRB vom 24. November 1998, siehe FN zu Art. 1
+
+6
+
+SR 831.30
+
+7
+
+Einfügung gemäss GRB vom 24. November 1998, siehe FN zu Art. 1
+
+8
+
+Fassung gemäss GRB vom 24. November 1998, siehe FN zu Art. 1
+
+9
+
+SR 831.30
+
+10
+
+Fassung gemäss Art. 12 lit. b GVV zum EG z AHVG/IVG, BR 544.010
+
+11
+
+SR 281.1
+
+12
+
+SR 831.10
+
+13
+
+Nunmehr GrV über das Verfahren in Sozialversicherungsstreitsachen, BR 542.300
+
+14
+
+SR 831.30
+
+15
+
+Aufhebung gemäss GRB vom 24. November 1998, siehe FN zu Art. 1
+
+16
+
+Vom Eidgenössischen Departement des Innern genehmigt am 31. März 1971
+
+17
+
+AGS 1966, 149 und 1967, 363 (Art. 7)
+
+18
+
+AGS 1969, 85 (Art. 1, 2 und 3)
