@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli acquisti pubblici
 
 172.056.1
 
-del 16 dicembre 1994 (Stato 28 dicembre 2001)
+del 16 dicembre 1994 (Stato 24 dicembre 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -153,7 +153,8 @@ Stati Parte all’Accordo GATT, sempre che questi Stati garantiscano la reciproc
 b.
 
 altri Stati, sempre che la Svizzera abbia contratto con tali Stati impegni in
-questo ambito o il Consiglio federale abbia constatato che gli offerenti svizzeri vi beneficiano di parità di trattamento.
+questo ambito o il Consiglio federale abbia constatato che gli offerenti
+svizzeri vi beneficiano di parità di trattamento.
 
 172.056.1
 
@@ -219,17 +220,16 @@ Valore della commessa
 1 Una commessa non può essere suddivisa con l’intento di eludere l’applicazione
 
 della presente legge.
-2 Se, per la realizzazione di un’opera edile, il committente aggiudica diverse com-
 
-messe edili, è determinante il loro valore complessivo. Il Consiglio federale stabilisce l’ammontare delle singole commesse edili che in ogni caso sottostanno alla pre5
+5
 6
 
 7
 
 Nuovo testo giusta il n. 3 dell’all. alla Legge sull’organizzazione delle poste del 30 apr.
 1997, in vigore dal 1° gen. 1998 (RS 783.1).
-Per l’anno 2002, questi valori soglia ammontano rispettivamente a 248 950 fr. per
-forniture e servizi, 9,575 milioni e 766 000 fr. (art. 1 dell’O del 5 nov. 2001 –
+Per l’anno 2003, questi valori soglia ammontano rispettivamente a 248 950 fr. per
+forniture e servizi, 9,575 milioni e 766 000 fr. (art. 1 dell’O del 28 ott. 2002 –
 RS 172.056.12).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
@@ -239,13 +239,16 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 Regolamenti per l’amministrazione
 
-sente legge, nonché la loro parte percentuale nel valore globale (clausola bagattellare).
+2 Se, per la realizzazione di un’opera edile, il committente aggiudica diverse
+commesse edili, è determinante il loro valore complessivo. Il Consiglio federale stabilisce l’ammontare delle singole commesse edili che in ogni caso sottostanno alla
+presente legge, nonché la loro parte percentuale nel valore globale (clausola bagattellare).
 3 Se il committente aggiudica diverse commesse di forniture o di servizi, simili fra di
 
 loro, o suddivide una commessa di forniture o di servizi in diverse commesse singole (lotti), simili fra di loro, il valore della commessa è calcolato in base:
 a.
 
-al valore effettivo delle commesse periodiche aggiudicate nel corso degli ultimi dodici mesi; o
+al valore effettivo delle commesse periodiche aggiudicate nel corso degli
+ultimi dodici mesi; o
 
 b.
 
@@ -274,7 +277,9 @@ tra gli offerenti svizzeri ed esteri;
 b.
 
 il committente aggiudica la commessa per prestazioni in Svizzera solo ad
-offerenti che garantiscono il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera. Sono determinanti le disposizioni vigenti nel luogo della prestazione;
+offerenti che garantiscono il rispetto delle disposizioni in materia di
+protezione del lavoro e delle condizioni di lavoro della manodopera. Sono
+determinanti le disposizioni vigenti nel luogo della prestazione;
 
 c.
 
@@ -421,9 +426,7 @@ Bando
 tiva deve essere messa a pubblico concorso singolarmente.
 2 I committenti di cui all’articolo 2 capoverso 2 e i servizi automobilistici della Posta
 
-svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di
-trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
-determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
+svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
 queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.9
 Art. 19
 
@@ -431,7 +434,8 @@ Requisiti formali
 
 1 Gli offerenti devono presentare le loro domande di partecipazione e la loro offerta
 
-per scritto, in modo completo e tempestivo. Domande di partecipazione alla procedura possono anche essere inoltrate per telegramma, telex o telefax.
+per scritto, in modo completo e tempestivo. Domande di partecipazione alla
+procedura possono anche essere inoltrate per telegramma, telex o telefax.
 2 Il Consiglio federale può prevedere eccezioni.
 3 Il committente esclude dalla procedura ulteriore le offerte e le domande di parteci-
 
@@ -498,9 +502,10 @@ Notificazione di decisioni
 1 Il committente notifica le decisioni, motivate sommariamente, di cui all’articolo 29
 
 secondo i dettami dell’articolo 24 capoverso 1 o mediante recapito.
-2 Su richiesta, il committente deve comunicare senza indugio agli offerenti non con-
+2 Su
 
-siderati le seguenti informazioni:
+richiesta, il committente deve comunicare senza indugio agli offerenti non
+considerati le seguenti informazioni:
 a.
 
 la procedura d’aggiudicazione seguita;
@@ -511,7 +516,8 @@ il nome dell’offerente scelto;
 
 c.
 
-il prezzo dell’offerta scelta o i prezzi inferiore e maggiore delle offerte considerate per la procedura di aggiudicazione;
+il prezzo dell’offerta scelta o i prezzi inferiore e maggiore delle offerte
+considerate per la procedura di aggiudicazione;
 
 d.
 
@@ -544,9 +550,7 @@ Pubblicazioni
 
 1 Le pubblicazioni avvengono in un organo designato dal Consiglio federale.
 2 I bandi di concorso e le aggiudicazioni devono sempre essere pubblicati.
-3 Per commesse edili e relative forniture nonché servizi nell’ambito di progetti di
-
-costruzione, il bando di concorso e l’aggiudicazione avvengono almeno nella lingua
+3 Per commesse edili e relative forniture nonché servizi nell’ambito di progetti di costruzione, il bando di concorso e l’aggiudicazione avvengono almeno nella lingua
 ufficiale del luogo della costruzione, mentre per altre forniture e servizi in almeno
 due lingue ufficiali.
 4 Se una commessa prevista non è pubblicata in lingua francese, al bando dev’essere
@@ -574,9 +578,9 @@ Art. 27
 
 Ricorso
 
-1 Contro le decisioni del committente è ammesso il ricorso alla Commissione di ri-
+1 Contro le decisioni del committente è ammesso il ricorso alla Commissione di
 
-corso. Questa decide definitivamente.
+ricorso. Questa decide definitivamente.
 2 La Commissione di ricorso informa senza indugio il committente sulla proposi-
 
 zione del ricorso.
