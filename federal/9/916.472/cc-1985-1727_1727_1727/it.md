@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20030701-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle tasse dell’Ufficio federale di veterinaria
 916.472
 
 (OTUFV)
-del 30 ottobre 1985 (Stato 17 giugno 2003)
+del 30 ottobre 1985 (Stato 29 giugno 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge federale del 9 marzo 19781 sulla protezione degli animali;
@@ -41,7 +41,10 @@ a.
 
 legge federale del 9 marzo 1978 sulla protezione degli animali;
 
-b.9 legge federale 9 ottobre 1992 sulle derrate alimentari ;
+b.9
+
+legge federale 9 ottobre 1992 sulle derrate alimentari ;
+
 c.
 
 legge del 1° luglio 1966 sulle epizoozie;
@@ -66,10 +69,10 @@ RS 611.010
 6
 RS 812.21
 7
-RS 0.916.026.81; FF 1999 5092
+RS 0.916.026.81
 8
-Nuovo testo della 5a e 6a frase giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu.
-2002 (RU 2002 1422).
+Nuovo testo della 5a e 6a frase giusta il n. I dell’O dell’8 mar. 2002, in vigore dal
+1° giu. 2002 (RU 2002 1422).
 9
 Nuovo testo giusta il n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni,
 in vigore dal 1° lug. 1995 (RS 817.190).
@@ -83,8 +86,10 @@ RS 0.453
 Agricoltura
 
 conservazione delle specie) e ordinanza del 19 agosto 198111 sulla conservazione delle specie.
-2 Le tasse e le spese nella procedura penale amministrativa sono determinate a norma dell’ordinanza del 25 novembre 197412 sulle tasse e spese nella procedura penale
-amministrativa.
+2 Le tasse e le spese nella procedura penale amministrativa sono determinate a
+
+norma dell’ordinanza del 25 novembre 197412 sulle tasse e spese nella procedura penale amministrativa.
+
 3 Le tasse e le spese nella procedura d’opposizione di prima istanza e nella proce-
 
 dura di ricorso sono determinate a norma dell’ordinanza del 10 settembre 196913
@@ -95,8 +100,9 @@ Obbligo di pagamento
 
 1 Chi richiede una prestazione di cui all’articolo 1 deve pagare una tassa.
 2 Se più persone devono pagare la tassa per una prestazione di servizio ne rispondono solidalmente.
-3 La tassa veterinaria di confine è riscossa per tutti gli invii accettati alla visita, indipendentemente dal fatto che siano ammessi all’importazione, respinti oppure contestati in altro modo.
+3 La tassa veterinaria di confine è riscossa per tutti gli invii accettati alla visita, indi-
 
+pendentemente dal fatto che siano ammessi all’importazione, respinti oppure contestati in altro modo.
 Art. 3
 
 Esenzione dal pagamento
@@ -110,13 +116,14 @@ Calcolo della tassa
 
 un minimo e un massimo, la tassa è calcolata in funzione del tempo impiegato e in
 considerazione dell’interesse finanziario della persona astretta al pagamento.
+
 2 Per le prestazioni non espressamente menzionate nel capitolo 2, la tassa è calcolata
 
 in funzione del tempo impiegato; le spese sono calcolate a parte. Inoltre può essere
 riscossa una tassa di copiatura di 10 franchi alla pagina.
 3 La tassa in funzione del tempo impiegato è calcolata secondo un salario orario di
-
 140 franchi.14
+
 Art. 5
 
 Supplemento
@@ -141,7 +148,7 @@ RS 313.32
 RS 172.041.0
 Nuovo testo giusta il n. 6 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
 
-Tasse dell’Ufficio federale di veterinaria
+Tasse dell'Ufficio federale di veterinaria
 
 916.472
 
@@ -156,7 +163,8 @@ il richiedente ha particolare interesse finanziario alla prestazione.
 
 2 Per le visite veterinarie di confine effettuate fuori dell’orario di servizio degli uffici
 
-doganali adibiti allo sdoganamento di merci commerciali quale supplemento sono riscosse, oltre alla tassa forfettaria giusta la tariffa del capitolo 2, la tassa calcolata in
+doganali adibiti allo sdoganamento di merci commerciali quale supplemento sono
+riscosse, oltre alla tassa forfettaria giusta la tariffa del capitolo 2, la tassa calcolata in
 funzione del tempo impiegato e le spese di viaggio.
 Art. 6
 
@@ -210,11 +218,11 @@ amministrativa federale.
 16
 17
 
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 RS 172.311
-Nuovo testo giusta il n. 41 dell’all. n. 3 all’O del 3 feb. 1993 concernente
-l’organizzazione e la procedura delle commissioni federali di ricorso di arbitrato,
+Nuovo testo giusta il n. 41 dell’all. n. 3 all’O del 3 feb. 1993 concernente l’organizzazione
+e la procedura delle commissioni federali di ricorso di arbitrato,
 in vigore dal 1° gen. 1994 (RS 173.31).
 
 3
@@ -226,7 +234,7 @@ Agricoltura
 2 Se sono impugnati contemporaneamente la tassa riscossa dall’Ufficio doganale
 
 (art. 9 cpv. 2) e i dazi oppure il ricorso concerne unicamente un errore di calcolo, la
-competenza e la procedura sono disciplinate giusta l’articolo 109 della legge federale sulle dogane18.
+competenza e la procedura sono disciplinate giusta l’articolo 109 della legge federale del 1° ottobre 192518 sulle dogane.
 Art. 11
 
 Scadenza
@@ -245,6 +253,7 @@ ricorso.
 2 Di norma il termine di pagamento è di 30 giorni dal momento che è diventato
 
 esigibile.
+
 3 Trascorso questo termine è riscosso un interesse moratorio del 5 per cento.
 
 Art. 12
@@ -254,6 +263,7 @@ Prescrizione
 1 Il diritto di esigibilità della tassa si prescrive in cinque anni a contare dalla scaden-
 
 za del termine di pagamento.
+
 2 La prescrizione è interrotta da qualsiasi atto amministrativo di richiamo del diritto
 
 di esigibilità al debitore.
@@ -287,7 +297,7 @@ RS 631.0
 
 916.472
 
-Tasse dell’Ufficio federale di veterinaria
+Tasse dell'Ufficio federale di veterinaria
 
 Capitolo 2: Tariffa delle tasse
 Sezione 1: Visite veterinarie al confine
@@ -315,10 +325,6 @@ a 50 animali delle specie ovina, caprina e suina:
 gli stessi importi prelevati per gli esami al momento
 dell’importazione, al massimo però, per invio
 
-Fr.
-
-50.–
-
 b.
 
 più di 25 animali delle specie equina e bovina
@@ -344,6 +350,10 @@ per invio
 
 30.–
 
+Fr.
+
+50.–
+
 3 Per la visita veterinaria al confine degli animali che provengono da altri Paesi ed
 
 entrano in Svizzera per via aerea e sono successivamente trasportati per via terrestre
@@ -352,7 +362,8 @@ capoverso 2.
 4 Per la visita veterinaria di confine di latte e latticini in virtù dell’articolo 61 capo-
 
 verso 1bis dell’ordinanza del 20 aprile 198821 concernente l’importazione, il transito
-e l’esportazione di animali e prodotti animali sono applicabili le tasse secondo le tariffe dell’allegato.22
+e l’esportazione di animali e prodotti animali sono applicabili le tasse secondo le
+tariffe dell’allegato.22
 Art. 1723
 
 Esportazione
@@ -367,14 +378,14 @@ europea e la Norvegia è esente da tasse.
 22
 23
 
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 RS 916.443.11
 Introdotto dal n. II dell’O del 9 apr. 2003, in vigore dal 1° lug. 2003 (RU 2003 1598).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 
 5
 
@@ -383,8 +394,8 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 Agricoltura
 
 2 Le tasse per la visita veterinaria al confine di animali esportati verso altri Paesi
-sono fissate come segue:
 
+sono fissate come segue:
 Invii comprendenti:
 a.
 
@@ -392,6 +403,10 @@ fino a 25 animali delle specie equina e bovina o fino
 a 50 animali delle specie ovina, caprina e suina:
 gli stessi importi prelevati per gli esami al momento
 dell’importazione, al massimo però, per invio
+
+Fr.
+
+50.–
 
 b.
 
@@ -418,15 +433,12 @@ per invio
 
 30.–
 
-Fr.
-
-50.–
-
 3 Per la visita veterinaria al confine in caso d’esportazione di animali e di merci che
 
 necessitano di un permesso ai sensi dell’articolo 5 lettere a-d dell’ordinanza del
 19 agosto 198124 sulla conservazione delle specie sono applicabili le tasse fissate
 nell’articolo 15.
+
 4 Le tasse per l’esportazione di carne verso Paesi diversi dagli Stati membri della
 
 Comunità europea e dalla Norvegia ammontano per la carne fresca, refrigerata o
@@ -460,16 +472,18 @@ pascolo giornaliero.
 
 RS 453
 RS 632.10 Allegato
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 
 916.472
 
-Tasse dell’Ufficio federale di veterinaria
+Tasse dell'Ufficio federale di veterinaria
 
 Sezione 2: Autorizzazione d’importazione, di transito e d’esportazione
 Art. 19
+
 Fr.
+
 1 Le tasse per l’autorizzazione d’importazione ammontano a:
 
 10.— a 50.—
@@ -500,6 +514,7 @@ Art. 20
 1 Per l’esame di una domanda d’autorizzazione concernente i sistemi di stabulazione
 
 e impianti di stabulazione sono riscosse le tasse seguenti:
+
 Fr.
 
 a.
@@ -541,8 +556,8 @@ a.
 spese per pernottamenti in caso di visite di più giorni all’azienda giusta il
 regolamento dei funzionari (1) del 10 novembre 195929;
 RS 453
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 1988, en vigueur depuis le 1er janv. 1989
-(RO 1988 1881).
+Nuovo testo giusta il n. I dell’O del 26 ott. 1988, in vigore dal 1° gen. 1989
+(RU 1988 1881).
 [RU 1959 1137, 1962 288 1283, 1964 600, 1968 115 1619, 1971 74, 1973 139, 1974 5,
 1976 2699, 1977 1413 2155, 1979 1287, 1982 938, 1984 394, 1986 193 2091,
 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642,
@@ -567,7 +582,9 @@ le spese per l’eventuale esame pratico (art. 28 cpv. 2 dell’O del 27 mag.
 Sezione 3a:31 Approvazione dei progetti di macelli
 Art. 20a
 1 Per l’approvazione dei progetti inerenti ai macelli, l’Ufficio federale riscuote le
+
 tasse e le spese seguenti:
+
 Fr.
 
 a.
@@ -600,14 +617,10 @@ Art. 21
 Riconoscimento di aziende d’esportazione33
 
 1 L’Ufficio federale riscuote le tasse e le spese seguenti per il riconoscimento di
+
 aziende d’esportazione nonché per il loro controllo:34
+
 Fr.
-
-a.
-
-una tassa di base per il riconoscimento
-
-b.35 una tassa di base per il controllo e il rinnovo del riconoscimento
 
 30
 31
@@ -619,26 +632,35 @@ b.35 una tassa di base per il controllo e il rinnovo del riconoscimento
 
 8
 
+a.
+
+una tassa di base per il riconoscimento
+
 100.— a 300.—
+
+b.35
+
+una tassa di base per il controllo e il rinnovo del riconoscimento
+
 50.— a 150.—
 
 RS 455.1
 Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
 1° lug. 1995 (RS 817.190).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 Introdotto da.ll’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali, in vigore dal 1° giu. 1988
 (RS 916.443.11).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 Nuovo testo giusta l’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali, in vigore dal 1° giu. 1988
 (RS 916.443.11).
 
 916.472
 
-Tasse dell’Ufficio federale di veterinaria
+Tasse dell'Ufficio federale di veterinaria
 
 Fr.
 
@@ -648,7 +670,7 @@ una tassa per visita in una
 1. azienda di mattazione, macellazione e di
 trasformazione
 2. azienda di mattazione e macellazione
-3. Etablissement de découpe et de transformation:
+3. azienda di mattazione e trasformazione
 4. azienda di mattazione
 5. azienda di macellazione, di trasformazione o
 deposito frigorifero
@@ -658,6 +680,8 @@ dell’ordinanza del 27 giugno 199537 sulle epizoozie
 di eliminazione, mercati di bestiame e istituzioni
 simili):
 
+d.38
+
 300.—
 250.—
 200.—
@@ -666,7 +690,8 @@ simili):
 
 150.—
 
-d.38 le spese per il timbro ufficiale del veterinario di controllo delle esportazioni.
+le spese per il timbro ufficiale del veterinario di controllo delle esportazioni.
+
 2 Sono riscosse una tassa in base al tempo impiegato e spese per:
 
 a.
@@ -720,15 +745,15 @@ tassa in base al tempo impiegato e spese per:
 
 Introdotta dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1422).
 RS 916.401
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 Nuovo testo giusta il n. II dell’O del 15 ago. 1990, in vigore dal 1° ott. 1990
 (RU 1990 1357).
 Introdotto dall’art. 89 n. 6 dell’O del 20 aprile 1988 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali, in vigore dal 1° giu. 1988
 (RS 916.443.11).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 
 9
 
@@ -737,7 +762,9 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 Agricoltura
 
 2 Per le prestazioni di servizio dei veterinari di controllo delle esportazioni l’Ufficio
+
 federale riscuote le tasse seguenti: 42
+
 Fr.
 
 a.
@@ -760,11 +787,14 @@ tassa in base al tempo impiegato e spese per:
 3. 43 prelievi di campioni ed esami di laboratorio;
 4. 44 esami clinici di animali e rilevamenti sulla situazione epizootica.
 
-3 In caso di esportazione di animali, i veterinari di controllo delle esportazioni prelevano le tasse di cui al capoverso 2 direttamente presso i detentori di animali. 45
+3 In caso di esportazione di animali, i veterinari di controllo delle esportazioni prele-
+
+vano le tasse di cui al capoverso 2 direttamente presso i detentori di animali. 45
 
 Sezione 5: 46 Controllo di prodotti immunologici
 Art. 22
 1 Le tasse per gli esami e i controlli di prodotti immunologici ammontano secondo la
+
 legislazione sugli agenti terapeutici e la legislazione sulle epizoozie a:
 Fr.
 
@@ -772,12 +802,13 @@ a.
 
 domande per la nuova omologazione di un prodotto
 
+1 500.– a 10 000.–
+
 b.
 
 domande per il rinnovo periodico dell’omologazione
 o per la modifica di un’omologazione esistente
 
-1 500.– a 10 000.–
 200.– a 3 000.–
 
 c.
@@ -786,7 +817,9 @@ controllo di un lotto di fabbricazione
 
 400.– a 3 000.–
 
-2 Le spese per l’acquisto e la tenuta di animali da esperimento sono fatturate separatamente.
+2 Le spese per l’acquisto e la tenuta di animali da esperimento sono fatturate separa-
+
+tamente.
 
 42
 43
@@ -796,18 +829,18 @@ controllo di un lotto di fabbricazione
 
 10
 
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 Introdotta dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1422).
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1422).
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1422).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1422).
 
 916.472
 
-Tasse dell’Ufficio federale di veterinaria
+Tasse dell'Ufficio federale di veterinaria
 
 Sezione 6:
 Lavori eseguiti dal Laboratorio di ricerca sulle malattie dei pesci
@@ -821,6 +854,8 @@ Fr.
 a.
 
 autopsia con esame parassitologico
+
+25.—
 
 b.
 
@@ -866,8 +901,6 @@ visite di aziende e distese d’acqua: per mezza giornata
 200.—
 
 h.
-
-25.—
 
 2 Per la stesura di rapporti e perizie, la tassa è calcolata in base al tempo impiegato;
 
@@ -957,8 +990,9 @@ La presente ordinanza entra in vigore il 1° gennaio 1986.
 
 13
 
-52
 53
+
+52
 
 ex
 
@@ -1015,6 +1049,8 @@ Designazione della merce
 24.–
 24.–
 
+per capo
+
 –.40
 
 5.–
@@ -1028,15 +1064,12 @@ per capo
 per 100 kg
 peso lordo
 
+–
 2.–
 –.40
 –.40
 –.40
 
-–
-
-per capo
-
 24.–
 
 24.–
@@ -1050,11 +1083,6 @@ per capo
 24.–
 24.–
 24.–
-
-916.472
-
-Allegato52
-(art. 15)
 
 5.–
 
@@ -1096,7 +1124,13 @@ Provenienza: altri Paesi
 
 Provenienza: Comunità europea e Norvegia
 
-Introdotto dal n. II dell’O dell’8 mar. 2002 (RU 2002 1422). Aggiornato dal n. II dell’O del 9 apr. 2003, in vigore dal 1° lug. 2003 (RU 2003 1598).
+Allegato52
+(art. 15)
+
+916.472
+
+Introdotto dal n. II dell’O dell’8 mar. 2002 (RU 2002 1422). Aggiornato dal n. II dell’O del 9 apr. 2003 (RU 2003 1598) e dal n. III dell'O del 23 giu. 2004
+(RU 2004 3113).
 RS 632.10 Allegato
 
 0106.
@@ -1244,9 +1278,6 @@ peso lordo
 24.–
 24.–
 
-Tassa minima
-per invio
-
 916.472
 
 4.–
@@ -1285,7 +1316,8 @@ peso lordo
 Tassa
 per unità
 
-Provenienza: altri Paesi
+Tassa minima
+per invio
 
 Tassa
 per unità
@@ -1295,6 +1327,8 @@ per invio
 
 Tassa massima
 per invio
+
+Provenienza: altri Paesi
 
 Provenienza: Comunità europea e Norvegia
 
@@ -1436,9 +1470,6 @@ regine
 
 24.–
 
-Tassa minima
-per invio
-
 4.–
 04.–
 
@@ -1481,6 +1512,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 916.472
 
@@ -1631,9 +1664,6 @@ Designazione della merce
 
 24.–
 
-Tassa minima
-per invio
-
 04.–
 
 04.–
@@ -1671,6 +1701,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 916.472
 
@@ -1741,29 +1773,29 @@ Tasse dell’Ufficio federale di veterinaria
 48.–
 48.–
 
+560.–
+
+560.–
+
+560.–
+
+560.–
+
+560.–
+560.–
+
+560.–
+
+560.–
+
 48.–
 
 48.–
 
+560.–
+
 48.–
 
-560.–
-
-560.–
-
-560.–
-
-560.–
-
-560.–
-560.–
-
-560.–
-
-560.–
-
-560.–
-
 –.56
 
 –.56
@@ -1797,9 +1829,6 @@ Tasse dell’Ufficio federale di veterinaria
 24.–
 
 24.–
-
-Tassa minima
-per invio
 
 04.–
 
@@ -1833,6 +1862,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 916.472
 
@@ -1944,9 +1975,6 @@ di utilizzazione
 
 24.–
 
-Tassa minima
-per invio
-
 916.472
 
 10.–
@@ -1984,6 +2012,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 Designazione della merce
 
@@ -2101,9 +2131,6 @@ per uovo
 
 24.–
 
-Tassa minima
-per invio
-
 –.25
 –.25
 –.25
@@ -2139,6 +2166,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 916.472
 
@@ -2227,9 +2256,6 @@ ex 0511.9110/9919
 
 24.–
 
-Tassa minima
-per invio
-
 –.25
 –.25
 
@@ -2256,6 +2282,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 Designazione della merce
 
@@ -2306,9 +2334,6 @@ Voce di tariffa
 
 24.–
 
-Tassa minima
-per invio
-
 –.25
 
 –.25
@@ -2330,6 +2355,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 e. Sostanze diverse che possono essere vettori
 di agenti epizootici
@@ -2394,9 +2421,6 @@ Rifiuti di origine animale destinati all’eliminazione
 
 24.–
 
-Tassa minima
-per invio
-
 –.25
 
 1000.–
@@ -2421,6 +2445,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 Germi patogeni animali
 Grassi e oli e le loro frazioni (compresi olio di
@@ -2562,9 +2588,6 @@ Tasse dell’Ufficio federale di veterinaria
 
 24.–
 
-Tassa minima
-per invio
-
 13.–
 
 05.–
@@ -2593,6 +2616,8 @@ Tassa massima
 per invio
 
 Provenienza: Comunità europea e Norvegia
+Tassa minima
+per invio
 
 916.472
 
