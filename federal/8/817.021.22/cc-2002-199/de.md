@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/199"
 title: "Verordnung des EDI vom 27. März 2002 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV)"
 short: "ZuV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/199/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-199-20040701-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/199/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-199-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über die in Lebensmitteln zulässigen Zusatzstoffe
 (Zusatzstoffverordnung, ZuV)
-vom 27. März 2002 (Stand am 29. Juni 2004)
+vom 27. März 2002 (Stand am 22. Februar 2005)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 8 Absatz 2 der Lebensmittelverordnung vom 1. März 19951
@@ -28,8 +28,8 @@ Grundsatz
 
 Bst. b LMV) verwendet werden. Ihre Zulassung richtet sich nach den Anhängen 2,
 3, 4 und 7.
-
 2 Die in Anhang 2 aufgeführten Stoffe sind allgemein zugelassene Zusatzstoffe, die
+
 in allen Lebensmitteln ohne Einschränkung zugelassen sind.
 3 Die in Anhang 3 aufgeführten Stoffe sind Zusatzstoffe, die zugelassen sind:
 
@@ -73,7 +73,6 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 20
 3
 Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 1843).
-2003-1057
 
 1
 
@@ -129,7 +128,6 @@ Provisorische Zulassung
 
 desamt für Gesundheit (Bundesamt) auf begründeten Antrag hin weitere Zusatzstoffe bewilligen und für einzelne Lebensmittel ihre Höchstmengen festlegen. Die
 Bewilligung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
-
 2 Die Bewilligung wird erteilt, wenn:
 
 a.
@@ -156,7 +154,6 @@ Art. 3
 1 Übertragene Zusatzstoffe sind Zusatzstoffe aus den Zutaten eines zusammenge-
 
 setzten Lebensmittels.
-
 2 Die Übertragung ist unter folgenden Bedingungen zulässig (Prinzip des «carry-
 
 over»):
@@ -177,8 +174,8 @@ Höchstmenge für den Anteil der Zutat entspricht, die für das Endprodukt
 verwendet wurde.
 
 3 Absatz 2 findet keine Anwendung auf Nahrung, die für Säuglinge und Kleinkinder
-
 bestimmt ist.
+
 Art. 4
 
 Zusatzstoffpräparate
@@ -241,9 +238,9 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Dez. 2003, in Kraft seit 1. Mai 20
 Lebensmittelpolizei- und Gebrauchsgegenstände
 
 2 Das Bundesamt bezeichnet die technischen Normen, welche geeignet sind, die
+
 Reinheitsanforderungen nach Absatz 1 zu konkretisieren. Sie werden mit Titel sowie
 Fundstelle oder Bezugsquelle im Bundesblatt veröffentlicht.
-
 Art. 6
 
 Gattungen von Zusatzstoffen und ihre Deklaration bei vorverpackten
@@ -252,12 +249,10 @@ Lebensmitteln
 1 Zusatzstoffe müssen, entsprechend ihrer Wirkung im betreffenden Lebensmittel,
 
 einer der in Anhang 6 aufgeführten Gattungen zugeordnet werden.
-
 2 Sie müssen bei vorverpackten Lebensmitteln im Verzeichnis der Zutaten (Art. 28
 
 LMV) mit dem Namen der Gattung, gefolgt von der Einzelbezeichnung oder der
 E-Nummer, aufgeführt werden.
-
 3 Bei der Deklaration gelten folgende Vorschriften:
 
 a.
@@ -340,9 +335,9 @@ Besondere Bestimmungen für die Deklaration bei vorverpackten
 Lebensmitteln
 
 1 Lebensmittel, die Aspartam (E 951) enthalten, müssen den Hinweis «enthält eine
-
 Phenylalaninquelle» tragen.
 2 Lebensmittel, die zu Süssungszwecken ein oder mehrere Süssungsmittel enthalten,
+
 müssen den Hinweis «mit Süssungsmittel(n)» tragen. Auf Produkten, denen neben
 Süssungsmitteln auch Zucker oder andere Zuckerarten zugegeben wurden, muss der
 Hinweis z. B. «mit Zucker und Süssungsmittel(n)» angebracht werden.
@@ -350,7 +345,6 @@ Hinweis z. B. «mit Zucker und Süssungsmittel(n)» angebracht werden.
 
 966 und 967) von mehr als 100 g pro Kilogramm oder Liter müssen den Hinweis
 «kann bei übermässigem Verzehr abführend wirken» tragen.
-
 4 Bei Lebensmitteln, deren Haltbarkeit durch Packgase verlängert wurde, muss der
 
 Hinweis «unter Schutzatmosphäre verpackt» angegeben werden.
@@ -431,9 +425,10 @@ Deklaration von Zusatzstoffen oder Zusatzstoffpräparaten,
 die nicht als solche an Konsumentinnen oder Konsumenten
 abgegeben werden
 
-1 Werden Zusatzstoffe oder Zusatzstoffpräparate nicht als solche an die Konsumentinnen oder Konsumenten, sondern zur Weiterverarbeitung abgegeben, so müssen
-auf der Packung oder der Etikette folgende Angaben angebracht werden:
+1 Werden Zusatzstoffe oder Zusatzstoffpräparate nicht als solche an die Konsumen-
 
+tinnen oder Konsumenten, sondern zur Weiterverarbeitung abgegeben, so müssen
+auf der Packung oder der Etikette folgende Angaben angebracht werden:
 a.
 
 der Hinweis «zur Verwendung in Lebensmitteln» oder ein Hinweis auf die
@@ -458,8 +453,8 @@ die Angaben nach Artikel 8 Absatz 1 Buchstaben c–g; für Zusatzstoffe sind
 die Einzelbezeichnungen und die E-Nummern zu verwenden.
 
 2 Sofern auf der Verpackung oder dem Behältnis von Erzeugnissen nach Absatz 1 an
-gut sichtbarer Stelle die Angabe «für die Herstellung von Lebensmitteln bestimmt,
 
+gut sichtbarer Stelle die Angabe «für die Herstellung von Lebensmitteln bestimmt,
 6
 
 Zusatzstoffverordnung
@@ -1695,20 +1690,6 @@ Calciumphosphate
 E 400-404
 
 Alginsäure und ihre Natrium-, Kalium-, Calcium- und Ammoniumsalze
-
-E 405
-E 406
-E 407
-E 410
-E 412
-E 413
-E 414
-E 415
-E 420
-E 421
-E 422
-E 425
-
 Propylenglycolalginat
 Agar-Agar
 Carrageen
@@ -1723,6 +1704,19 @@ Glycerin
 Konjak
 
 |
+
+E 405
+E 406
+E 407
+E 410
+E 412
+E 413
+E 414
+E 415
+E 420
+E 421
+E 422
+E 425
 
 13
 
@@ -1833,10 +1827,9 @@ Speisefettsäuren
 Zuckerester von Speisefettsäuren
 Polyglycerinester von Speisefettsäuren
 
-E 472c
-E 472e
-E 473
-E 475
+Aromen, Farbstoffe, fettlösliche
+Antioxidationsmittel
+
 E 491
 E 492
 E 493
@@ -1848,6 +1841,9 @@ Sorbitantristearat
 Sorbitanmonolaurat
 Sorbitanmonooleat
 Sorbitanmonopalmitat
+
+Farbstoffe, Schaumverhüter,
+Überzugmittel für Obst
 
 E 501
 E 504
@@ -1865,11 +1861,10 @@ Magnesiumchlorid
 Natriumsulfate
 Kaliumsulfate
 
-Aromen, Farbstoffe, fettlösliche
-Antioxidationsmittel
-
-Farbstoffe, Schaumverhüter,
-Überzugmittel für Obst
+E 472c
+E 472e
+E 473
+E 475
 
 23
 
@@ -1880,8 +1875,6 @@ Lebensmittelpolizei- und Gebrauchsgegenstände
 E-Nummer
 
 Bezeichnung
-
-Beschränkte Verwendung
 
 E 516
 E 517
@@ -1977,6 +1970,9 @@ E 1202
 Polyvinylpyrrolidon
 Polyvinylpolypyrrolidon
 
+Präparate von Süssungsmitteln
+(Tafelsüssen) in Tabletten
+
 E 1404
 E 1410
 E 1412
@@ -2011,11 +2007,10 @@ E 1520
 
 24
 
+Beschränkte Verwendung
+
 Überzugmittel für Obst
 Farbstoffe
-
-Präparate von Süssungsmitteln
-(Tafelsüssen) in Tabletten
 
 Farbstoffe, Emulgatoren, Antioxidationsmittel, Enzyme, Aromen
 (max. 1 g/kg Lebensmittel)
@@ -2351,14 +2346,14 @@ b. Die angegebenen Höchstmengen beziehen sich auf die freien organischen Säure
 c. «Gute Herstellungspraxis» (GHP) bedeutet, dass Art und Menge der
 betreffenden Zusatzstoffe gemäss Rezeptur für entsprechende Qualitätsprodukte gewählt werden dürfen, wie sie branchenüblich sind. Der
 Zusatz soll nicht grösser sein als die Menge, die zur Erzielung der
-gewünschten Wirkung erforderlich ist. Er darf den Verbraucher nicht
-irreführen.
 
 15
+
 7
 
 Fassung gemäss Ziff. III Abs. 1 der V des EDI vom 15. Dez. 2003 (AS 2004 1843).
-Bereinigt durch Ziff. I der V des EDI vom 7. Juni 2004 (AS 2004 3039).
+Bereinigt durch Ziff. I der V des EDI vom 7. Juni 2004 (AS 2004 3039) und vom 7. Febr.
+2005 (AS 2005 1065).
 SR 817.0
 
 29
@@ -2369,6 +2364,8 @@ Lebensmittelpolizei- und Gebrauchsgegenstände
 
 d.
 
+gewünschten Wirkung erforderlich ist. Er darf den Verbraucher nicht
+irreführen.
 In der Anwendungsliste sind die allgemein zugelassenen Zusatzstoffe
 gemäss Anhang 2 nicht erwähnt und diejenigen gemäss Anhang 3 nur,
 wenn sie nicht oder nur teilweise zugelassen sind.
@@ -2453,18 +2450,10 @@ aromatisierenden Zutaten, Getränke auf Milch- oder Milchproduktebasis
 2.15
 3
 
+30
+
 Milch und Milchprodukte anderer Säugetierarten
 (Art. 82 LMV)
-
-5
-
-Speiseöl, Speisefett (Art. 98–105 LMV)
-
-6
-
-Margarine, Minarine, Streichfett (Art. 106–109 LMV)
-
-30
 
 Zusatzstoffverordnung
 
@@ -2473,6 +2462,14 @@ Zusatzstoffverordnung
 Ziffer
 
 Lebensmittel
+
+5
+
+Speiseöl, Speisefett (Art. 98–105 LMV)
+
+6
+
+Margarine, Minarine, Streichfett (Art. 106–109 LMV)
 
 7
 
@@ -2561,14 +2558,6 @@ Backhefe (Art. 148–149 LMV)
 
 Pudding, Crème (Art. 150–151 LMV)
 
-15
-
-Teigwaren (Art. 152–154 LMV)
-
-16
-
-Eier, Eiprodukte (Art. 155–164 LMV)
-
 31
 
 817.021.22
@@ -2578,6 +2567,14 @@ Lebensmittelpolizei- und Gebrauchsgegenstände
 Ziffer
 
 Lebensmittel
+
+15
+
+Teigwaren (Art. 152–154 LMV)
+
+16
+
+Eier, Eiprodukte (Art. 155–164 LMV)
 
 17
 17.1
@@ -2660,15 +2657,9 @@ Speisepilze (Art. 197–201 LMV)
 
 20
 20.1
-20.2
 
 Honig, Melasse, Gelée royale, Blütenpollen (Art. 202–206d LMV)
 – Honig, Gelée royale, Blütenpollen
-– Melasse
-
-21
-
-Zuckerarten (Art. 206e–217 LMV)
 
 32
 
@@ -2677,6 +2668,14 @@ Zusatzstoffverordnung
 Ziffer
 
 Lebensmittel
+
+20.2
+
+– Melasse
+
+21
+
+Zuckerarten (Art. 206e–217 LMV)
 
 22
 22.1
@@ -2739,15 +2738,17 @@ auf Basis von Früchten
 28.1
 28.2
 29
-29.1
-29.2
-29.3
 
 Trinkwasser, Quellwasser, natürliches und künstliches
 Mineral-wasser, kohlensaures Wasser (Art. 275–294 LMV)
 – Trinkwasser, Quellwasser, natürliches Mineralwasser, kohlensaures
 Wasser
 – künstliches Mineralwasser
+
+29.1
+29.2
+29.3
+
 alkoholfreier Wermut, Bitter, Obstwein, alkoholfreies Bier
 (Art. 295–309 LMV)
 – alkoholfreier Wermut, Bitter
@@ -2766,18 +2767,17 @@ Tee, Mate, Kräuter- und Früchtetee (Art. 320–324 LMV)
 
 Instant- und Fertiggetränke auf Basis von Zutaten wie Kaffee,
 Kaffee-Ersatzmitteln, Tee, Kräutern, Früchten oder Guarana
-(Art. 326–327 LMV)
-
 33
 
 817.021.22
 
-Lebensmittelpolizei- und Gebrauchsgegenstände
-
 Ziffer
+
+Lebensmittelpolizei- und Gebrauchsgegenstände
 
 Lebensmittel
 
+(Art. 326–327 LMV)
 34
 34.1
 34.2
@@ -2819,8 +2819,6 @@ Gärstadium, Getränke aus Obst- oder Fruchtwein
 
 Bier (Art. 394–398 LMV)
 
-37.1
-
 39
 
 Spirituosen (Art. 399–431 LMV)
@@ -2833,15 +2831,16 @@ Spirituosen (Art. 399–431 LMV)
 
 Gärungsessig, Essigsäure zu Speisezwecken (Art. 434–438 LMV)
 
+37.1
+
 34
 
 35
 
 2.2 gereifter Käse
 
-2.1 ungereifter Käse
-
 2. Milchprodukte (Art. 49–80 LMV)
+2.1 ungereifter Käse
 
 Milch aller Fettgehaltsstufen
 
@@ -2853,15 +2852,24 @@ D. Anwendungsliste
 
 Zusatzstoffverordnung
 
+zur Oberflächenbehandlung
+zur Oberflächenbehandlung
+von extra-hartem, hartem oder
+halbhartem Käse, unzulässig
+
 GHP
 12,5 mg/kg
 1 mg/dm2 Oberfläche,
 5 mm unter der Oberfläche
 nicht nachweisbar
 
+235 Natamycin
+
+für abgepackten und
+geschnittenen Käse
+
 200, 202, 203, Sorbinsäure und Sorbate
 234 Nisin
-235 Natamycin
 
 GHP
 
@@ -2872,6 +2880,10 @@ nur folgende zugelassen:
 330 Citronensäure
 575 Glucono-delta-Lacton
 
+ohne Mozzarella
+
+für Mascarpone
+
 1 g/kg
 
 2 g/kg
@@ -2879,17 +2891,20 @@ nur folgende zugelassen:
 338–341, 343, 450–452, Phosphorsäure und
 Phosphate
 
+wenn UHT oder sterilisiert
+
+Bemerkungen
+
 200, 202, 203, Sorbinsäure und Sorbate
 
 1 g/kg
 10 mg/kg
 
-200, 202, 203, Sorbinsäure und Sorbate
-
 1 g/l
 
 Höchstmenge
 
+200, 202, 203, Sorbinsäure und Sorbate
 234 Nisin
 
 Zusatzstoffe nach Anhang 3: keine zugelassen
@@ -2899,56 +2914,16 @@ Phosphate
 
 Zusatzstoff mit E Nr.
 
-zur Oberflächenbehandlung
-von extra-hartem, hartem oder
-halbhartem Käse, unzulässig
-
-zur Oberflächenbehandlung
-
-für abgepackten und
-geschnittenen Käse
-
-ohne Mozzarella
-
-für Mascarpone
-
-wenn UHT oder sterilisiert
-
-Bemerkungen
-
 817.021.22
+
+36
 
 Lebensmittel
 
-Höchstmenge
-
-25 mg/kg, Restmenge, als
-Formaldehyd berechnet
-50 mg/kg, Höchstmenge
-zum Zeitpunkt der Abgabe
-an den Letztverbraucher;
-als NaNO3 ausgedrückt
-GHP
-10 g/kg
-GHP
-GHP
-GHP
-15 mg/kg
 125 mg/kg
 GHP
 20 mg/kg
 
-Zusatzstoff mit E Nr.
-
-239 Hexamethylentetramin
-251, 252, Natrium-, Kaliumnitrat
-
-280–283 Propionsäure und Propionate
-551–556, 559, Siliciumdioxid und Silicate
-1105 Lysozym
-160a Carotine
-160c Paprikaextrakt
-160b Annatto, Bixin, Norbixin
 120 Cochenille
 163 Anthocyane
 160b Annatto, Bixin, Norbixin
@@ -2963,6 +2938,41 @@ und Chlorophyllinen
 162 Betanin
 163 Anthocyane
 
+10 g/kg
+
+551–556, 559, Siliciumdioxid und Silicate
+GHP
+
+GHP
+
+280–283 Propionsäure und Propionate
+
+GHP
+GHP
+15 mg/kg
+
+50 mg/kg, Höchstmenge
+zum Zeitpunkt der Abgabe
+an den Letztverbraucher;
+als NaNO3 ausgedrückt
+
+251, 252, Natrium-, Kaliumnitrat
+
+160a Carotine
+160c Paprikaextrakt
+160b Annatto, Bixin, Norbixin
+
+25 mg/kg, Restmenge, als
+Formaldehyd berechnet
+
+239 Hexamethylentetramin
+
+1105 Lysozym
+
+Höchstmenge
+
+Zusatzstoff mit E Nr.
+
 Lebensmittelpolizei und Gebrauchsgegenstände
 
 für essbare Käserinde
@@ -2973,8 +2983,6 @@ Käse
 für reifenden orangen,
 gelben und perlweissen
 Käse
-
-36
 
 für extra-harten, harten oder
 halbharten Käse in Scheiben
@@ -3064,6 +3072,8 @@ Bemerkungen
 
 817.021.22
 
+38
+
 Lebensmittel
 
 GHP
@@ -3125,8 +3135,6 @@ Streichschmelzkäse
 
 für Schmelz- und
 Streichschmelzkäse
-
-38
 
 für Schmelzkäse in Scheiben
 oder gerieben
@@ -3230,8 +3238,6 @@ GHP
 GHP
 10 mg/kg
 
-GHP
-
 100 Kurkumin
 160a Carotine
 160b Annatto, Bixin, Norbixin
@@ -3242,8 +3248,6 @@ zugelassen:
 304 Fettsäureester der Ascorbinsäure
 306–309, Tocopherole
 
-es sind die gleichen Zusatzstoffe zugelassen wie
-bei Streichfett
 338–341, 343, 450–452, Phosphorsäure und
 Phosphate
 200, 202, 203, Sorbinsäure und Sorbate
@@ -3256,12 +3260,28 @@ hergestellt
 2.8 Sauermilch nacherhitzt
 
 2.9 gesäuerte Milch
-
 2.10 Buttermilch
 
 2.11 Sauermilch, gesäuerte Milch, Joghurt,
 Kefir und Buttermilch je mit aromatisierenden Zutaten, Getränke auf Milch- oder
 Milchproduktebasis
+
+40
+
+es sind die gleichen Zusatzstoffe zugelassen wie
+bei Streichfett
+
+322 Lecithin
+330–333, Citronensäure und Citrate
+471 Mono- und Diglyceride von Speisefettsäuren
+472c Zitronensäureester von Mono- und
+Diglyceriden von Speisefettsäuren
+
+100 mg/kg*
+10 mg/kg
+
+321 BHT
+900 Dimethylpolysiloxan
 
 300 mg/kg
 
@@ -3275,17 +3295,7 @@ GHP
 GHP
 10 g/kg
 
-100 mg/kg*
-10 mg/kg
-
-321 BHT
-900 Dimethylpolysiloxan
-
-322 Lecithin
-330–333, Citronensäure und Citrate
-471 Mono- und Diglyceride von Speisefettsäuren
-472c Zitronensäureester von Mono- und
-Diglyceriden von Speisefettsäuren
+GHP
 
 Höchstmenge
 
@@ -3299,8 +3309,6 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 
 für nicht hitzebehandelte
 Produkte
-
-40
 
 für Produkte, die speziell zum
 Kochen oder Braten oder für
@@ -3386,9 +3394,10 @@ Zusatzstoff mit E Nr.
 
 817.021.22
 
-2.13 Ziger
+42
 
 2.12 Molke, Milchserum
+2.13 Ziger
 
 Lebensmittel
 
@@ -3446,8 +3455,6 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 für essbare Käserinde
 
 für Getränke
-
-42
 
 ohne Getränke mit Schokolade
 
@@ -3525,6 +3532,8 @@ Bemerkungen
 
 817.021.22
 
+44
+
 2.15 Milchpulver aller Fettgehaltsstufen
 
 Lebensmittel
@@ -3578,8 +3587,6 @@ für Verkaufsautomaten
 
 Bemerkungen
 
-44
-
 817.021.22
 
 Zusatzstoff mit E Nr.
@@ -3590,7 +3597,10 @@ tierische und pflanzliche Fette und Öle,
 ohne natives Öl
 
 5. Speiseöl, Speisefett (Art. 98–105 LMV)
-
+200 mg/kg*
+* nur proportional
+anwendbar; bezogen
+auf den Fettgehalt
 100 mg/kg*
 10 mg/kg
 
@@ -3615,20 +3625,14 @@ zugelassen:
 270 Milchsäure
 300 Ascorbinsäure
 
-200 mg/kg*
-* nur proportional
-anwendbar; bezogen
-auf den Fettgehalt
-
 Höchstmenge
 
 310–312 Gallate
 320 BHA
 
+3. Milch und Milchprodukte anderer Säugetierarten (Art. 82 LMV)
 Es sind die gleichen Zusatzstoffe zugelassen wie bei Kuhmilch und Produkte aus Kuhmilch.
 Ausnahme: in Butter aus Schafs- und Ziegenmilch sind keine Farbstoffe zugelassen.
-
-3. Milch und Milchprodukte anderer Säugetierarten (Art. 82 LMV)
 
 Lebensmittel
 
@@ -3679,6 +3683,8 @@ Zusatzstoff mit E Nr.
 472c Zitronensäureester von Mono- und
 Diglyceriden von Speisefettsäuren
 
+46
+
 Margarine aller Fettgehaltsstufen, Minarine, Streichfett
 
 3 g/kg
@@ -3722,8 +3728,6 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 bei Produkten, die speziell
 zum Backen bestimmt sind
 
-46
-
 bei Fettgehalt von höchstens
 41 %
 
@@ -3749,43 +3753,35 @@ Bemerkungen
 
 817.021.22
 
+Höchstmenge
+
+4 g/kg
 10 g/kg
+5 g/kg
+10 g/kg
+10 g/kg
+5 mg/kg
 GHP
 GHP
 10 mg/kg
 GHP
 
+Zusatzstoff mit E Nr.
+
+476 Polyglycerin-Polyricinoleat
+477 Propylenglycolester von Speisefettsäuren
+479b Thermoox. Sojaöl mit Mono- und
+Diglyceriden von Speisefettsäuren
+481 Natriumstearoyl-2-lactylat
+482 Calciumstearoyl-2-lactylat
+491–495, Sorbitanester
+959 Neohesperidin DC
 100 Kurkumin
 160a Carotine
 160b Annatto, Bixin, Norbixin
 Aromaextrakte
 natürl. Aromastoffe
 nat.id. Aromastoffe
-
-10 g/kg
-
-481 Natriumstearoyl-2-lactylat
-482 Calciumstearoyl-2-lactylat
-5 mg/kg
-
-10 g/kg
-5 g/kg
-
-477 Propylenglycolester von Speisefettsäuren
-479b Thermoox. Sojaöl mit Mono- und
-Diglyceriden von Speisefettsäuren
-
-959 Neohesperidin DC
-
-4 g/kg
-
-476 Polyglycerin-Polyricinoleat
-
-491–495, Sorbitanester
-
-Höchstmenge
-
-Zusatzstoff mit E Nr.
 
 47
 
@@ -3836,6 +3832,8 @@ bei Fettgehalt von höchstens
 Bemerkungen
 
 817.021.22
+
+48
 
 Lebensmittel
 
@@ -3905,8 +3903,6 @@ für Salatsaucen
 
 Bemerkungen
 
-48
-
 817.021.22
 
 GHP
@@ -3970,6 +3966,8 @@ Bemerkungen
 
 817.021.22
 
+50
+
 8.2 Fleischerzeugnisse (ohne Fisch-, Krebsund Weichtiererzeugnisse)
 
 Lebensmittel
@@ -4007,8 +4005,6 @@ den Letztverbraucher, ausgedrückt als NaN03
 249, 250, Kalium-, Natriumnitrit
 
 251, 252, Natrium-, Kaliumnitrat
-
-50
 
 für gepökelte Erzeugnisse und
 Erzeugnisse in Dosen
@@ -4057,57 +4053,72 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
-Höchstmenge
-
-50 mg/kg als Restmenge
-bei Abgabe an den Letztverbraucher, ausgedrückt
-als NaN03
-200 mg/kg, bezogen auf
-den Fettgehalt
-500 mg/kg
-5 g/kg
-5 g/kg, bezogen auf den
-Fettgehalt
 4 g/kg
 GHP
+
+481 Natriumstearoyl-2-lactylat
+482 Calciumstearoyl-2-lactylat
+553b Talkum
+
+100 mg/kg
+20 mg/kg
+25 mg/kg
+GHP
+
+5 g/kg, bezogen auf den
+Fettgehalt
+
+473 Zuckerester von Speisefettsäuren
+474 Zuckerglyceride
+
+120 Cochenille
+128 Rot 2G
+129 Allurarot AC
+150a–d, Zuckerkulöre
+
+5 g/kg
+
+338–341, 343, 450–452, Phosphorsäure und
+Phosphate
+
 5 mg/kg
+
+500 mg/kg
+
+315, 316, Erythorbinsäure,
+Natriumerythorbat
+
 20 mg/kg
 100 mg/kg
 GHP
 20 mg/kg
 10 mg/kg
 GHP
-100 mg/kg
-20 mg/kg
-25 mg/kg
-GHP
 
-Zusatzstoff mit E Nr.
-
-251, 252, Natrium-, Kaliumnitrat
+200 mg/kg, bezogen auf
+den Fettgehalt
 
 310–312 Gallate
 320 BHA
-315, 316, Erythorbinsäure,
-Natriumerythorbat
-338–341, 343, 450–452, Phosphorsäure und
-Phosphate
-473 Zuckerester von Speisefettsäuren
-474 Zuckerglyceride
-481 Natriumstearoyl-2-lactylat
-482 Calciumstearoyl-2-lactylat
-553b Talkum
-959 Neohesperidin DC
+
 100 Kurkumin
 120 Cochenille
 150a–d, Zuckerkulör
 160a Carotine
 160c Paprikaextrakt,
 162 Betanin
-120 Cochenille
-128 Rot 2G
-129 Allurarot AC
-150a–d, Zuckerkulöre
+
+50 mg/kg als Restmenge
+bei Abgabe an den Letztverbraucher, ausgedrückt
+als NaN03
+
+251, 252, Natrium-, Kaliumnitrat
+
+959 Neohesperidin DC
+
+Höchstmenge
+
+Zusatzstoff mit E Nr.
 
 für Hackfleisch mit einem
 pflanzlichenoder Getreideanteil von min. 4 %
@@ -4135,6 +4146,8 @@ blocs de foie gras
 Bemerkungen
 
 817.021.22
+
+52
 
 8.3 Überzüge von Fleischerzeugnissen
 
@@ -4193,8 +4206,6 @@ Höchstmenge
 Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-52
 
 für Geleeüberzüge von
 gekochten, gepökelten oder
@@ -4276,6 +4287,8 @@ Bemerkungen
 
 817.021.22
 
+54
+
 8.5 Fische, nicht verarbeitet, auch gefroren
 oder tiefgefroren
 
@@ -4324,8 +4337,6 @@ Höchstmenge
 Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-54
 
 für gefrorene und tiefgefrorene Filets von unverarbeitetem Fisch
 
@@ -4402,6 +4413,8 @@ Bemerkungen
 
 817.021.22
 
+56
+
 8.6 Fischerzeugnisse (ausgenommen gesalzene oder getrocknete Fische)
 
 Lebensmittel
@@ -4476,8 +4489,6 @@ für Kaviar und Fischrogen
 
 Bemerkungen
 
-56
-
 817.021.22
 
 57
@@ -4547,6 +4558,8 @@ Bemerkungen
 
 817.021.22
 
+58
+
 8.7 Fische, gesalzen oder getrocknet
 
 Lebensmittel
@@ -4602,13 +4615,10 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 
 für Räucherfische
 
+für Dorschfische (Gadidae)
 für Räucherfische
 
-für Dorschfische (Gadidae)
-
 Bemerkungen
-
-58
 
 817.021.22
 
@@ -4683,6 +4693,8 @@ für Räucherfische
 Bemerkungen
 
 817.021.22
+
+60
 
 8.9 Krebs- und Weichtiererzeugnisse (ausgenommen gekochte Krebs- und Weichtiere)
 
@@ -4761,8 +4773,6 @@ tiefgefroren
 
 Bemerkungen
 
-60
-
 817.021.22
 
 61
@@ -4829,6 +4839,8 @@ Bemerkungen
 
 817.021.22
 
+62
+
 Lebensmittel
 
 50 mg/kg, im essbaren Teil
@@ -4885,8 +4897,6 @@ nur wenn gefroren oder
 tiefgefroren
 
 Bemerkungen
-
-62
 
 817.021.22
 
@@ -4947,6 +4957,8 @@ Bemerkungen
 
 Zusatzstoff mit E Nr.
 
+64
+
 9.1 Fleischbouillon, Fleischconsommée
 200 mg/kg, auf den
 Fettgehalt bezogen
@@ -5000,8 +5012,6 @@ Lebensmittel
 Lebensmittelpolizei und Gebrauchsgegenstände
 
 für trockene Produkte
-
-64
 
 für flüssige Produkte,
 ausgenommen als Konserven
@@ -5079,6 +5089,8 @@ Bemerkungen
 
 817.021.22
 
+66
+
 10.2 Suppen und Bouillons
 
 Lebensmittel
@@ -5142,8 +5154,6 @@ für flüssige Produkte, ausgenommen als Konserven
 
 Bemerkungen
 
-66
-
 817.021.22
 
 67
@@ -5203,12 +5213,10 @@ Bemerkungen
 817.021.22
 
 1 g/kg
-1 g/kg
 200 mg/kg, auf den
 Fettgehalt bezogen
 5 g/kg
 
-200, 202, 203, Sorbinsäure und Sorbate
 200, 202, 203, Sorbinsäure und Sorbate
 210–213 Benzoesäure und Benzoate
 310–312 Gallate
@@ -5219,6 +5227,13 @@ Phosphate
 405 Propylenglycolalginat
 416 Karayagummi
 432–436, Polysorbate
+
+68
+
+1 g/kg
+
+200, 202, 203, Sorbinsäure und Sorbate
+
 10 g/kg
 5 g/kg
 GHP
@@ -5269,8 +5284,6 @@ für emulgierte Saucen
 für emulgierte Saucen
 
 für nicht emulgierte Saucen
-
-68
 
 für emulgierte Saucen mit
 Fettgehalt von 60 % und mehr
@@ -5336,31 +5349,16 @@ Bemerkungen
 
 817.021.22
 
-GHP
-
-Aromaextrakte
-natürl. Aromastoffe
-nat.id. Aromastoffe
-Reaktionsaromen
+70
 
 11.4 Frühstücksgetreideprodukte
 
 11.3 Stärke
 
-11.2 Mehl
-
-11.1 Graupen
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
 2,5 g/kg
 
 338–341, 343, 450–452, Phosphorsäure und
 Phosphate
-
-30 mg/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
 
 5 g/kg
 5 g/kg
@@ -5368,8 +5366,6 @@ Phosphate
 200 mg/kg
 GHP
 
-338–341, 343, 450–452, Phosphorsäure und
-Phosphate
 481 Natriumstearoyl-2-lactylat
 482 Calciumstearoyl-2-lactylat
 120 Cochenille
@@ -5377,7 +5373,12 @@ Phosphate
 163 Anthocyane
 150c Ammoniak-Zuckerkulör
 
+30 mg/kg
+
+220–224, 226–228 Schwefeldioxid und Sulfite
 Zusatzstoffe nach Anhang 3: keine zugelassen
+338–341, 343, 450–452, Phosphorsäure und
+Phosphate
 
 50 mg/kg
 
@@ -5392,8 +5393,14 @@ GHP
 338–341, 343, 450–452, Phosphorsäure und
 Phosphate
 
-Zusatzstoffe nach Anhang 3: keine zugelassen
+11.2 Mehl
 
+GHP
+
+Aromaextrakte
+natürl. Aromastoffe
+nat.id. Aromastoffe
+Reaktionsaromen
 30 mg/kg
 
 Höchstmenge
@@ -5401,6 +5408,9 @@ Höchstmenge
 Zusatzstoff mit E Nr.
 
 11. Getreide, Hülsenfrüchte, Müllereiprodukte (Art. 132–142 LMV)
+11.1 Graupen
+220–224, 226–228 Schwefeldioxid und Sulfite
+Zusatzstoffe nach Anhang 3: keine zugelassen
 
 Lebensmittel
 
@@ -5413,8 +5423,6 @@ aromatisierte Produkte
 
 für Sago
 
-70
-
 ausser für Nahrung von
 Säuglingen und Kleinkindern
 
@@ -5426,15 +5434,17 @@ Bemerkungen
 
 71
 
-11.6 Polenta
-
-11.5 Instantgetreide (Schnellkochgetreide)
-
-Lebensmittel
-
-Zusatzstoffverordnung
+200, 202, 203, Sorbinsäure und Sorbate
 
 GHP
+
+Aromaextrakte
+natürl. Aromastoffe
+nat.id. Aromastoffe
+Reaktionsaromen
+Raucharomen
+
+11.6 Polenta
 
 GHP
 
@@ -5451,19 +5461,6 @@ Chlorophyllinen
 170 Calciumcarbonat
 171 Titandioxid
 172 Eisenoxide und -hydroxide
-Aromaextrakte
-natürl. Aromastoffe
-nat.id. Aromastoffe
-Reaktionsaromen
-Raucharomen
-
-200, 202, 203, Sorbinsäure und Sorbate
-
-Zusatzstoffe nach Anhang 3: es sind nur folgende
-zugelassen:
-471 Mono- und Diglyceride von Speisefettsäuren
-472a Essigsäureester von Mono- und Diglyceriden
-von Speisefettsäuren
 
 200 mg/kg
 
@@ -5484,10 +5481,21 @@ GHP
 481 Natriumstearoyl-2-lactylat
 482 Calciumstearoyl-2-lactylat
 553b Talkum
+Zusatzstoffe nach Anhang 3: es sind nur folgende
+zugelassen:
+471 Mono- und Diglyceride von Speisefettsäuren
+472a Essigsäureester von Mono- und Diglyceriden
+von Speisefettsäuren
 
 Höchstmenge
 
 Zusatzstoff mit E Nr.
+
+11.5 Instantgetreide (Schnellkochgetreide)
+
+Lebensmittel
+
+Zusatzstoffverordnung
 
 ausgenommen extrudierte,
 gepuffte oder mit Fruchtgeschmack aromatisierte
@@ -5502,7 +5510,11 @@ Bemerkungen
 
 Zusatzstoff mit E Nr.
 
+72
+
 12.1 Normalbrote, Spezialbrote
+
+2 g/kg
 
 12 g/kg
 3 g/kg
@@ -5532,8 +5544,6 @@ nur folgende zugelassen:
 472a, d–f, Ester von Mono- und Diglyceriden von
 Speisefettsäuren
 
-2 g/kg
-
 Höchstmenge
 
 200, 202, 203, Sorbinsäure und Sorbate
@@ -5550,8 +5560,6 @@ für vorverpackte Brote
 
 für vorgebackene, vorverpackte Brote
 
-72
-
 für geschnittene, vorverpackte
 Brote
 
@@ -5564,7 +5572,7 @@ Bemerkungen
 
 817.021.22
 
-73
+2 g/kg
 
 200 mg/kg, bezogen auf
 den Fettgehalt
@@ -5587,6 +5595,12 @@ Phosphate
 416 Karayagummi
 432–436, Polysorbate
 
+73
+
+50 mg/kg
+
+220–224, 226–228 Schwefeldioxid und Sulfite
+
 10 g/kg
 5 g/kg
 5 g/kg
@@ -5608,11 +5622,6 @@ Phosphate
 5 g/kg*
 5 g/kg*
 3 g/kg
-
-50 mg/kg
-2 g/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
 
 2 g/kg
 
@@ -5655,18 +5664,16 @@ Bemerkungen
 
 817.021.22
 
+74
+
 Lebensmittel
 
-1 g/kg, als Aluminium
-berechnet
 GHP
 10 mg/kg
 20 mg/kg
 
 GHP
 
-483 Stearyltartrat
-541 Saures Natriumaluminiumphosphat
 901 Bienenwachs
 902 Candelillawachs
 903 Carnaubawachs
@@ -5692,10 +5699,16 @@ Chlorophyllinen
 110 Sunsetgelb FCF*
 120 Cochenille
 
-5 g/kg**
 4 g/kg
+1 g/kg, als Aluminium
+berechnet
+
+541 Saures Natriumaluminiumphosphat
+
+5 g/kg**
 
 491–495, Sorbitanester
+483 Stearyltartrat
 
 Höchstmenge
 
@@ -5713,8 +5726,6 @@ als Überzugmittel
 für Feinbackwaren
 
 Bemerkungen
-
-74
 
 817.021.22
 
@@ -5797,6 +5808,8 @@ Bemerkungen
 
 817.021.22
 
+76
+
 Lebensmittel
 
 3 g/kg
@@ -5854,8 +5867,6 @@ Produkte auf Basis von
 Kartoffeln, Getreide oder
 Stärke, extrudiert und
 expandiert
-
-76
 
 für vorverpackte, gesalzene,
 trockene, aromatisierte Erz.
@@ -5938,12 +5949,11 @@ Bemerkungen
 
 817.021.22
 
+78
+
 Puddings, Cremen
 
 14. Pudding, Crème (Art. 150–151 LMV)
-
-Backhefe
-
 3 mg/kg
 
 4 g/kg
@@ -5968,13 +5978,13 @@ GHP
 
 234 Nisin
 
-Zusatzstoffe nach Anhang 3: keine zugelassen
-
 491–495, Sorbitanester
+Zusatzstoffe nach Anhang 3: keine zugelassen
 
 Ethanol
 
 13. Backhefe (Art. 148–149 LMV)
+Backhefe
 
 0,6 g/kg
 15 g/kg*
@@ -6007,8 +6017,6 @@ Produkte in Pulverform
 
 für Griess- und Tapiokapudding und ähnliche
 Erzeugnisse
-
-78
 
 * darf im gebackenen Produkt
 nicht mehr nachweisbar sein
@@ -6078,6 +6086,8 @@ Bemerkungen
 
 817.021.22
 
+80
+
 Teigwaren
 
 15. Teigwaren (Art. 152–154 LMV)
@@ -6137,8 +6147,6 @@ für Nudeln
 
 Bemerkungen
 
-80
-
 817.021.22
 
 1 g/kg
@@ -6165,9 +6173,6 @@ Phosphate
 
 81
 
-17.1 Speziallebensmittel, allgemein (ohne
-die nachfolgend erwähnten Produkte)
-
 GHP
 
 Höchstmenge
@@ -6183,12 +6188,13 @@ Höchstmenge
 
 Zusatzstoff mit E Nr.
 
+17. Speziallebensmittel (Art. 165–184c LMV)
+17.1 Speziallebensmittel, allgemein (ohne
 Zusätzlich bzw. abweichend zu/von den in den
+die nachfolgend erwähnten Produkte)
 normalen Lebensmitteln vergleichbarer Art
 zulässigen Zusatzstoffen (inkl. Zusatzstoffe nach
 Anhang 3) sind folgende erlaubt:
-
-17. Speziallebensmittel (Art. 165–184c LMV)
 
 Eiprodukte
 
@@ -6220,6 +6226,8 @@ Bemerkungen
 
 817.021.22
 
+82
+
 17.3 glutenfreie Lebensmittel
 
 17.2 Speisesalzersatz
@@ -6250,13 +6258,12 @@ Chlorophyllinen
 171 Titandioxid
 172 Eisenoxide und -hydroxide
 
+Zusatzstoffe nach Anhang 3: keine zugelassen
 Zusätzlich zu den in den normalen Lebensmitteln
 vergleichbarer Art zulässigen Zusatzstoffen (inkl.
 Zusatzstoffe nach Anhang 3) sind folgende erlaubt:
 410 Johannisbrotkernmehl
 412 Guarkernmehl
-
-Zusatzstoffe nach Anhang 3: keine zugelassen
 
 GHP
 GHP
@@ -6278,8 +6285,6 @@ Zusatzstoff mit E Nr.
 Lebensmittelpolizei und Gebrauchsgegenstände
 
 Bemerkungen
-
-82
 
 817.021.22
 
@@ -6353,6 +6358,8 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
+84
+
 Lebensmittel
 
 951 Aspartam
@@ -6361,7 +6368,14 @@ Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-für Feinbackwaren
+für Speiseeis
+für alkoholfreie Getränke auf
+Basis von Fruchtsaft, Milch,
+Milchprodukten oder aromatisiertem Wasser
+für Suppen
+
+110 mg/l
+
 für Desserts, Zubereitungen
 aus Milch oder Milchprodukten, Obstkonserven,
 Obst- und Gemüsezubereitungen, Konfitüren, Gelees,
@@ -6369,21 +6383,16 @@ Marmeladen, Brotaufstriche,
 Frühstücksgetreideprodukte
 mit über 15 % Fasern und
 min. 20 % Kleie, Zuckerwaren
-für Speiseeis
-für alkoholfreie Getränke auf
-Basis von Fruchtsaft, Milch,
-Milchprodukten oder aromatisiertem Wasser
-für Suppen
 
-1,7 g/kg
 1 g/kg
 
 800 mg/kg
+
+für Feinbackwaren
+
+1,7 g/kg
+
 600 mg/l
-
-110 mg/l
-
-84
 
 für Konditoreiwaren,
 Schoko-laden, Instant- und
@@ -6416,14 +6425,6 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
-954 Saccharin und seine Salze
-
-952 Cyclamat und seine Salze
-
-Zusatzstoff mit E Nr.
-
-Instant- und Fertiggetränke
-
 für Konditoreiwaren auf
 Stärkebasis
 für Obstkonserven, Obst- und
@@ -6452,7 +6453,7 @@ Milchprodukten oder aromatisiertem Wasser
 
 400 mg/l
 
-1 g/l
+Instant- und Fertiggetränke
 
 für Konditoreiwaren,
 Schokoladen, Brotaufstriche,
@@ -6460,24 +6461,34 @@ Zuckerwaren
 
 500 mg/kg
 
-500 mg/kg
+1 g/l
 
-für Feinbackwaren
 für Obstkonserven, Konfitüren, Gelees, Marmeladen,
 Instant- und Fertiggetränke
 
 1 g/kg bzw. l
 
+500 mg/kg
+
 für Bier
+für Feinbackwaren
 
 25 mg/l
 1,6 g/kg
+
+952 Cyclamat und seine Salze
+
+954 Saccharin und seine Salze
 
 Bemerkungen
 
 Höchstmenge
 
+Zusatzstoff mit E Nr.
+
 817.021.22
+
+86
 
 Lebensmittel
 
@@ -6489,6 +6500,9 @@ Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+Instant- und Fertiggetränke
+für Konditoreiwaren auf
+Stärkebasis, Feinbackwaren
 für Konditoreiwaren auf Basis
 von Trockenfrüchten, Schokoladen, Zuckerwaren
 für Desserts, Zubereitungen
@@ -6498,24 +6512,18 @@ Obstkonserven, Obst- und
 Gemüsezubereitungen, Konfitüren, Gelees, Marmeladen,
 Brotaufstriche, Frühstücks-
 
-150 mg/kg
+200 mg/l
+
 100 mg/kg
 
 50 mg/kg
 
-86
-
-Instant- und Fertiggetränke
-für Konditoreiwaren auf
-Stärkebasis, Feinbackwaren
-
-200 mg/l
-
-Instant- und Fertiggetränke
 für Konditoreiwaren auf Basis
 von Trockenfrüchten, Schokoladen, Speiseeis, Zuckerwaren
 
-80 mg/l
+150 mg/kg
+
+Instant- und Fertiggetränke
 
 50 mg/kg
 
@@ -6524,7 +6532,7 @@ Basis von Fruchtsaft, Milch,
 Milchprodukten oder
 aromatisiertem Wasser
 
-100 mg/kg
+80 mg/l
 
 100 mg/l
 
@@ -6539,6 +6547,8 @@ min. 20 % Kleie
 110 mg/l
 
 Bemerkungen
+
+100 mg/kg
 
 Höchstmenge
 
@@ -6568,15 +6578,13 @@ GHP
 950 Acesulfam K
 
 für Marzipan und Persipan
-
-927b Carbamid
-
 für Kaugummi
 
 1g/kg
 30 g/kg
 
 200, 202, 203, Sorbinsäure und Sorbate
+927b Carbamid
 
 für Konfitüren, Gelees,
 Marmeladen und Brotaufstriche auf Fruchtbasis
@@ -6606,11 +6614,11 @@ Kleie
 
 Bemerkungen
 
-817.021.22
-
 50 mg/l
 
 Höchstmenge
+
+817.021.22
 
 200, 202, 203, Sorbinsäure und Sorbate
 210–213 Benzoesäure und Benzoate
@@ -6621,6 +6629,8 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
+88
+
 Lebensmittel
 
 951 Aspartam
@@ -6629,38 +6639,36 @@ Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-für Desserts, Zubereitungen
-auf Basis von Milch oder
-Milchprodukten, Obstkonserven, Obst- und
-Gemüsezubereitungen
-für alkoholfreie Getränke auf
-Basis von Fruchtsaft, Milch,
-Milchprodukten oder aromatisiertem Wasser
-
-350 mg/kg
-
-350 mg/l
-
-88
-
 für Kaugummi
 für Konditoreiwaren, Schokokoladen, stark aromatisierte
 Rachenerfrischungspastillen,
 Instant- und Fertiggetränke
 
-für Zuckerwaren, Konditoreiwaren, Schokoladen
-
-500 mg/kg
-
 5.5 g/kg
 2 g/kg bzw. l
 
-für Speiseeis
+für alkoholfreie Getränke auf
+Basis von Fruchtsaft, Milch,
+Milchprodukten oder aromatisiertem Wasser
 
-800 mg/kg
+350 mg/l
 
 für sehr kleine Zuckerwaren
 zur Erfrischung des Atems
+
+für Desserts, Zubereitungen
+auf Basis von Milch oder
+Milchprodukten, Obstkonserven, Obst- und
+Gemüsezubereitungen
+
+350 mg/kg
+
+6 g/kg
+
+für Speiseeis
+für Zuckerwaren, Konditoreiwaren, Schokoladen
+
+800 mg/kg
 
 für Konditoreiwaren auf
 Stärkebasis, Feinbackwaren,
@@ -6668,7 +6676,7 @@ Konfitüren, Gelees, Marmeladen, Brotaufstriche, Instantund Fertiggetränke
 
 1 g/kg bzw. l
 
-6 g/kg
+500 mg/kg
 
 für Frühstücksgetreideprodukte mit über 15 % Fasern und
 min. 20 % Kleie
@@ -6693,6 +6701,8 @@ Zusatzstoffverordnung
 
 Zusatzstoff mit E Nr.
 
+für Feinbackwaren
+für Kaugummi
 für Obstkonserven, Konfitüren, Gelees, Marmeladen,
 Instant- und Fertiggetränke
 für Zuckerwaren, Konditoreiwaren, Schokoladen, Brotaufstriche
@@ -6706,14 +6716,10 @@ Milchprodukten oder aroma-
 
 400 mg/l
 
+für Speiseeis
 für alkoholfreie Getränke auf
 Basis von Fruchtsaft , Milch,
 Milchprodukten oder aromatisiertem Wasser
-
-für Feinbackwaren
-für Kaugummi
-
-für Speiseeis
 
 800 mg/kg
 600 mg/l
@@ -6728,14 +6734,13 @@ Konfitüren, Gelees, Marmeladen, Brotaufstriche, Frühstücksgetreideerzeugnisse
 mit über 15 % Fasern und
 min. 20 % Kleie
 
-1 g/kg
-
 für sehr kleine Zuckerwaren
 zur Erfrischung des Atems
 
 für Feinbackwaren
 
 1,7 g/kg
+1 g/kg
 
 2,5 g/kg
 
@@ -6745,6 +6750,8 @@ Höchstmenge
 
 817.021.22
 
+90
+
 Lebensmittel
 
 954 Saccharin und seine Salze
@@ -6753,6 +6760,8 @@ Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+für sehr kleine Zuckerwaren
+zur Erfrischung des Atems
 für Instant- und Fertiggetränke
 für Kaugummi
 für Eistüten und -waffeln
@@ -6780,11 +6789,6 @@ mit über 15 % Fasern und
 
 170 mg/kg
 100 mg/kg
-
-90
-
-für sehr kleine Zuckerwaren
-zur Erfrischung des Atems
 
 für Desserts, Zubereitungen
 auf Basis von Milch oder
@@ -6863,6 +6867,8 @@ Höchstmenge
 
 817.021.22
 
+92
+
 1,2 g/kg
 1 g/kg
 5 g/kg
@@ -6890,8 +6896,6 @@ Höchstmenge
 954 Saccharin und seine Salze
 
 1,5 g/kg
-
-92
 
 für alkoholfreie, aromatisierte
 Getränke auf Wasser- oder
@@ -7005,6 +7009,8 @@ Bemerkungen
 
 817.021.22
 
+94
+
 17.7.1 Säuglingsanfangs- und Folgenahrung
 
 betr. Phosphor gemäss den
@@ -7023,8 +7029,6 @@ Höchstmengen
 340 Kaliumphosphate
 
 473 Zuckerester von Speisefettsäuren
-
-94
 
 für Erzeugnisse mit hydrolisierten Eiweissen, Peptiden
 
@@ -7129,11 +7133,23 @@ Zusatzstoff mit E Nr.
 
 817.021.22
 
+96
+
 17.7.2 Getreidebeikost und andere Beikost
 für Säuglinge und Kleinkinder
 
 Lebensmittel
 
+Höchstmenge
+
+1 g/l
+
+5 g/l
+GHP
+GHP
+1 g/kg
+1 g/kg
+1 g/kg
 5 g/kg*
 
 2 g/kg
@@ -7146,6 +7162,18 @@ GHP
 
 200 mg/kg
 
+Zusatzstoff mit E Nr.
+
+412 Guarkernmehl
+
+440 Pektine
+Vanilleextrakt
+Vanillin
+338 Phosphorsäure
+339–341 Phosphate
+341 Calciumphosphate
+450 Dinatriumdiphosphat
+
 551 Siliciumdioxid
 Zusatzstoffe nach Anhang 3: es sind nur folgende
 zugelassen:
@@ -7157,36 +7185,7 @@ zugelassen:
 
 300–302, Ascorbinsäure und Ascorbate
 
-Vanilleextrakt
-Vanillin
-
-450 Dinatriumdiphosphat
-
-5 g/l
-GHP
-GHP
-
-440 Pektine
-
-1 g/kg
-1 g/kg
-1 g/kg
-
-1 g/l
-
-412 Guarkernmehl
-
-338 Phosphorsäure
-339–341 Phosphate
-341 Calciumphosphate
-
-Höchstmenge
-
-Zusatzstoff mit E Nr.
-
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-96
 
 für fetthaltige Produkte auf
 Getreidebasis, einschliesslich
@@ -7227,6 +7226,10 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
+Höchstmenge
+
+100 mg/kg
+
 10 g/kg
 GHP
 GHP
@@ -7243,6 +7246,11 @@ GHP
 
 50 g/kg
 
+Zusatzstoff mit E Nr.
+
+304 Fettsäureester der Ascorbinsäure
+306–309, Tocopherole
+322 Lecithin
 330–333, Citronensäure und Citrate
 333 Calciumcitrate
 
@@ -7264,16 +7272,6 @@ Mono- und Diglyceriden von Speisefettsäuren
 1412–1414, Distärkephosphate
 1420 Acetylierte Stärke
 1422 Acetyliertes Distärkeadipat
-
-100 mg/kg
-
-304 Fettsäureester der Ascorbinsäure
-306–309, Tocopherole
-322 Lecithin
-
-Höchstmenge
-
-Zusatzstoff mit E Nr.
 
 zur pH-Korrektur
 
@@ -7301,45 +7299,26 @@ Bemerkungen
 
 817.021.22
 
-Vanilleextrakt
-Vanillin
-
 1450 Stärkenatriumoctenylsuccinat
 1451 acetylierte oxidierte Stärke
 
 Zusatzstoff mit E Nr.
 
+98
+
 17.9 malzextrakthaltige Nahrungsmittel
-
-2 g/kg
-600 mg/l
-500 mg/kg
-400 mg/l
-500 mg/kg
-80 mg/l
-100 mg/kg
-50 mg/l
-
-951 Aspartam
-952 Cyclamat und seine Salze
-954 Saccharin und seine Salze
-959 Neohesperidin DC
-
-3 g/l
-
-500 mg/kg
-350 mg/l
-
-950 Acesulfam K
 
 200, 202, 203 Sorbinsäure und Sorbate
 
-GHP
+959 Neohesperidin DC
 
-GHP
-GHP
+954 Saccharin und seine Salze
 
-Höchstmenge
+952 Cyclamat und seine Salze
+
+951 Aspartam
+
+950 Acesulfam K
 
 420 Sorbit
 421 Mannit
@@ -7348,39 +7327,52 @@ Höchstmenge
 966 Lactit
 967 Xylit
 
-Folgende Süssungsmittel sind zugelassen:
-
+Vanilleextrakt
+Vanillin
 17.8 Nahrungsmittel für Personen mit erhöh- neben den Zusatzstoffen nach Anhang 3 sind
 tem Energie- oder Nährstoffbedarf
 zusätzlich diejenigen Zusatzstoffe des Anhangs 1
 zugelassen, die entweder allgemein in Speziallebensmitteln oder in einem Normalprodukt
 (z. B. Limonade), mit dem das Nahrungsmittel
 vergleichbar ist, erlaubt sind.
+Folgende Süssungsmittel sind zugelassen:
 
 Lebensmittel
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-für flüssige Produkte
+500 mg/kg
+350 mg/l
+2 g/kg
+600 mg/l
+500 mg/kg
+400 mg/l
+500 mg/kg
+80 mg/l
+100 mg/kg
+50 mg/l
+3 g/l
+
+GHP
+
+GHP
+GHP
+
+Höchstmenge
 
 für feste Produkte
 für flüssige Produkte
-
 für feste Produkte
 für flüssige Produkte
-
 für feste Produkte
 für flüssige Produkte
-
 für feste Produkte
 für flüssige Produkte
-
 für feste Produkte
+für flüssige Produkte
 für flüssige Produkte
 
 Bemerkungen
-
-98
 
 817.021.22
 
@@ -7449,19 +7441,24 @@ Bemerkungen
 
 817.021.22
 
+100
+
 Lebensmittel
 
-1,25 g/kg
-500 mg/kg
-400 mg/l
-1,2 g/kg
-500 mg/kg
-80 mg/l
-
-954 Saccharin und seine Salze
+30 g/kg
+GHP
 
 GHP
 
+GHP
+
+468 vernetzte Natriumcarboxymethylcellulose
+901 Bienenwachs
+902 Candelillawachs
+903 Carnaubawachs
+904 Schellack
+1201 Polyvinylpyrrolidon
+1202 Polyvinylpolypyrrolidon
 420 Sorbit
 421 Mannit
 953 Isomalt
@@ -7469,32 +7466,24 @@ GHP
 966 Lactit
 967 Xylit
 
+954 Saccharin und seine Salze
+
 952 Cyclamat und seine Salze
 
-GHP
-
-1201 Polyvinylpyrrolidon
-1202 Polyvinylpolypyrrolidon
-
-5,5 g/kg
-2 g/kg
-600 mg/l
-
-GHP
-
 951 Aspartam
-
-30 g/kg
-
-468 vernetzte Natriumcarboxymethylcellulose
-901 Bienenwachs
-902 Candelillawachs
-903 Carnaubawachs
-904 Schellack
 
 2 g/kg
 500 mg/kg
 350 mg/l
+5,5 g/kg
+2 g/kg
+600 mg/l
+1,25 g/kg
+500 mg/kg
+400 mg/l
+1,2 g/kg
+500 mg/kg
+80 mg/l
 
 GHP
 
@@ -7511,20 +7500,15 @@ Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-100
-
 für Sirup oder Kautabletten
 für feste Produkte
 für flüssige Produkte
-
 für Sirup oder Kautabletten
 für feste Produkte
 für flüssige Produkte
-
 für Sirup oder Kautabletten
 für feste Produkte
 für flüssige Produkte
-
 für Sirup oder Kautabletten
 für feste Produkte
 für flüssige Produkte
@@ -7551,12 +7535,6 @@ Zusatzstoffverordnung
 * 100 mg/l
 ** 300 mg/kg
 
-für Sirup oder Kautabletten
-für feste Produkte
-für flüssige Produkte
-
-für Sirup oder Kautabletten
-
 100 Kurkumin
 102 Tartrazin
 104 Chinolingelb
@@ -7572,17 +7550,20 @@ für Sirup oder Kautabletten
 151 Schwarz PN
 155 Braun HT
 
-400 mg/kg
-100 mg/kg
-50 mg/l
-
-959 Neohesperidin DC
+für Sirup oder Kautabletten
+für Sirup oder Kautabletten
+für feste Produkte
+für flüssige Produkte
 
 GHP
 
 400 mg/kg
+400 mg/kg
+100 mg/kg
+50 mg/l
 
 957 Thaumatin
+959 Neohesperidin DC
 
 Bemerkungen
 
@@ -7605,6 +7586,8 @@ Höchstmenge
 Zusatzstoff mit E Nr.
 
 817.021.22
+
+102
 
 18.1 Obst
 
@@ -7641,13 +7624,12 @@ Höchstmenge
 
 230 Biphenyl, Diphenyl
 
-es sind die gleichen Zusatzstoffe zugelassen wie
-bei Limonaden
-
 Aromaextrakte
 natürl. Aromastoffe
 nat.id. Aromastoffe
 Ethylvanillin
+es sind die gleichen Zusatzstoffe zugelassen wie
+bei Limonaden
 
 160d Lycopin
 160e Beta-apo-8`-Carotinal (C 30)
@@ -7657,8 +7639,6 @@ Ethylvanillin
 Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-102
 
 zur Oberflächenbehandlung
 von Avocados, Mangos,
@@ -7684,15 +7664,14 @@ Bemerkungen
 
 817.021.22
 
-GHP
-
-912 Montansäureester
-914 Polyethylenwachsoxidate
+1 g/kg
 
 1 g/kg, wobei Summe
 Benzoesäure und Benzoat
 max. 0,5 g/kg
 1,5 g/kg
+
+200, 202, 203, Sorbinsäure und Sorbate
 
 200, 202, 203, Sorbinsäure und Sorbate
 210–213 Benzoesäure und Benzoate
@@ -7701,12 +7680,12 @@ max. 0,5 g/kg
 
 103
 
-1 g/kg
-
-200, 202, 203, Sorbinsäure und Sorbate
+2 g/kg
 
 GHP
 GHP
+
+50 mg/kg
 
 für Traiteursalate
 
@@ -7722,15 +7701,6 @@ für Kartoffelteig und vorgebratene Kartoffeln
 
 für geschälte Kartoffeln
 
-50 mg/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-Zusatzstoffe nach Anhang 3: es sind nur folgende
-zugelassen:
-300–302, Ascorbinsäure und Ascorbate
-330–333, Citronensäure und Citrate
-2 g/kg
-
 für Pulpe von Zwiebeln,
 Schalotten und Knoblauch
 
@@ -7738,6 +7708,12 @@ Schalotten und Knoblauch
 
 18.3 Obst- und Gemüsezubereitungen (ausge- 200, 202, 203, Sorbinsäure und Sorbate
 nommen die nachfolgend genannten)
+
+220–224, 226–228 Schwefeldioxid und Sulfite
+Zusatzstoffe nach Anhang 3: es sind nur folgende
+zugelassen:
+300–302, Ascorbinsäure und Ascorbate
+330–333, Citronensäure und Citrate
 
 für Meerrettichpulpe
 
@@ -7752,6 +7728,10 @@ Bemerkungen
 
 800 mg/kg
 
+GHP
+
+912 Montansäureester
+914 Polyethylenwachsoxidate
 Zusatzstoffe nach Anhang 3: keine zugelassen
 
 Höchstmenge
@@ -7768,12 +7748,26 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
+104
+
 Lebensmittel
 
+5 g/kg
+350 mg/kg
+350 mg/kg
+160 mg/kg
+50 mg/kg
 GHP
 
 GHP
 
+950 Acesulfam K
+951 Aspartam
+954 Saccharin und seine Salze
+959 Neohesperidin DC
+Aromaextrakte
+natürl. Aromastoffe
+nat.id. Aromastoffe
 Zusatzstoffe nach Anhang 3: für gedünstetes Obst
 (Kompott) sind nur folgende zugelassen:
 300–302, Ascorbinsäure und Ascorbate
@@ -7783,41 +7777,23 @@ Zusatzstoffe nach Anhang 3: für gedünstetes Obst
 
 338–341, 343, 450–452, Phosphorsäure und
 Phosphate
-
-Aromaextrakte
-natürl. Aromastoffe
-nat.id. Aromastoffe
-
-5 g/kg
-
-338–341, 343, 450–452, Phosphorsäure und
-Phosphate
-
-5 g/kg
+405 Propylenglycolalginat
 
 50 mg/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-350 mg/kg
-350 mg/kg
-160 mg/kg
-50 mg/kg
+5 g/kg
 
 100 mg/kg
 
 220–224, 226–228 Schwefeldioxid und Sulfite
 
-950 Acesulfam K
-951 Aspartam
-954 Saccharin und seine Salze
-959 Neohesperidin DC
+338–341, 343, 450–452, Phosphorsäure und
+Phosphate
 
 800 mg/l
 
 220–224, 226–228 Schwefeldioxid und Sulfite
 
-405 Propylenglycolalginat
+220–224, 226–228 Schwefeldioxid und Sulfite
 
 Höchstmenge
 
@@ -7828,8 +7804,6 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 für Traiteursalate
 
 für Glasuren für Gemüseerzeugnisse
-
-104
 
 für Kartoffelerzeugnisse (ein
 schliesslich gefroren, tiefgefroren, gekühlt und
@@ -7845,15 +7819,14 @@ Pastetenfüllungen auf
 Früchtebasis
 
 für Obstgeliersaft und
-flüssiges Pektin zur Abgabe an
-den Endverbraucher
+flüssiges Pektin zur Abgabe
+an den Endverbraucher
 
 Bemerkungen
 
 817.021.22
 
-105
-
+200 mg /kg, als Aluminium berechnet
 200 mg/kg
 
 GHP
@@ -7873,12 +7846,18 @@ GHP
 171 Titandioxid
 172 Eisenoxide und -hydroxide
 
-200 mg/kg
+105
 
-200 mg /kg, als Aluminium berechnet
+2 g/kg
 
 481 Natriumstearoyl-2-lactylat
 482 Calciumstearoyl-2-lactylat
+
+200 mg/kg
+
+100 mg/kg
+
+220–224, 226–228 Schwefeldioxid und Sulfite
 
 100 Kurkumin
 102 Tartrazin
@@ -7889,11 +7868,6 @@ GHP
 124 Ponceau 4R
 129 Allurarot AC
 131 Patentblau V
-
-100 mg/kg
-2 g/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
 
 1 g/kg
 
@@ -7918,6 +7892,8 @@ für Mostarda di Frutta
 Bemerkungen
 
 817.021.22
+
+106
 
 18.5 Obst- und Gemüsekonserven
 
@@ -7987,8 +7963,6 @@ für weisse Spargeln
 für Leguminosen und
 Artischocken
 
-106
-
 für Kartoffeln, weisse Herzkirschen, rehydrierte Trockenfrüchte und Litschis
 
 für Zitronenscheiben
@@ -8050,6 +8024,8 @@ für rote Obstkonserven
 Bemerkungen
 
 817.021.22
+
+108
 
 18.6 Obst und Gemüse in Essig, Lake oder
 Öl
@@ -8125,8 +8101,6 @@ für Oliven
 
 Bemerkungen
 
-108
-
 817.021.22
 
 109
@@ -8139,7 +8113,16 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
-200 mg/kg, auf den Fettgehalt bezogen
+1 g/kg
+600 mg/kg
+500 mg/kg
+50 mg/kg
+
+220–224, 226–228 Schwefeldioxid und Sulfite
+220–224, 226–228 Schwefeldioxid und Sulfite
+220–224, 226–228 Schwefeldioxid und Sulfite
+220–224, 226–228 Schwefeldioxid und Sulfite
+
 10 g/kg
 GHP
 
@@ -8159,35 +8142,22 @@ GHP
 320 BHA
 
 50 mg/kg
+200 mg/kg, auf den Fettgehalt bezogen
 
+220–224, 226–228 Schwefeldioxid und Sulfite
 310–312 Gallate
-
-50 mg/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-500 mg/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
 
 1 g/ kg davon max. 300
 mg/kg PHB
 
-1 g/kg
-600 mg/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-220–224, 226–228 Schwefeldioxid und Sulfite
+2 g/kg
 
 200, 202, 203, Sorbinsäure und Sorbate
 214–219 Parahydroxybenzoate (PHB)
 
 1 g/kg
-2 g/kg
 
-200, 202, 203, Sorbinsäure und Sorbate
+220–224, 226–228 Schwefeldioxid und Sulfite
 
 GHP
 
@@ -8195,7 +8165,7 @@ GHP
 160a-Carotine
 162 Betanin
 163 Anthocyane
-220–224, 226–228 Schwefeldioxid und Sulfite
+200, 202, 203, Sorbinsäure und Sorbate
 
 Höchstmenge
 
@@ -8228,6 +8198,8 @@ für Gemüse ausser Oliven
 Bemerkungen
 
 817.021.22
+
+110
 
 Lebensmittel
 
@@ -8285,8 +8257,6 @@ für gesalzene Produkte
 
 Bemerkungen
 
-110
-
 817.021.22
 
 400 mg/kg
@@ -8317,8 +8287,6 @@ Raucharomen
 
 Zusatzstoff mit E Nr.
 
-Zusatzstoffe nach Anhang 3: keine zugelassen
-
 111
 
 101 Riboflavine
@@ -8329,17 +8297,15 @@ Zusatzstoffe nach Anhang 3: keine zugelassen
 160a Carotine
 160c Paprikaextrakt
 
-18a.2 andere Produkte aus Pflanzenproteinen 220–224, 226–228 Schwefeldioxid und Sulfite
-959 Neohesperidin DC
-
-18a.1 Tofu, Sojadrink, Tempeh
-
 GHP
 
-200 mg/l
-5 mg/kg
-
 18a. Tofu, Sojadrink, Tempeh und andere Produkte aus Pflanzenproteinen (Art. 196a–196d LMV)
+18a.1 Tofu, Sojadrink, Tempeh
+Zusatzstoffe nach Anhang 3: keine zugelassen
+18a.2 andere Produkte aus Pflanzenproteinen 220–224, 226–228 Schwefeldioxid und Sulfite
+200 mg/l
+959 Neohesperidin DC
+5 mg/kg
 
 18.9 Trockengemüse
 
@@ -8365,39 +8331,28 @@ Bemerkungen
 
 817.021.22
 
+112
+
+19.2 Trockenpilze
+19.3 Pilzerzeugnisse (ohne die nachfolgend
+genannten)
+
+19. Speisepilze (Art. 197–201 LMV)
+19.1 Pilze, gefroren oder tiefgefroren
+
+Lebensmittel
+
+220–224, 226–228 Schwefeldioxid und Sulfite
+Zusatzstoffe nach Anhang 3: es sind nur folgende
+zugelassen:
+300–302, Ascorbinsäure und Ascorbate
+330–333, Citronensäure und Citrate
 220–224, 226–228 Schwefeldioxid und Sulfite
 200, 202, 203, Sorbinsäure und Sorbate
 220–224, 226–228 Schwefeldioxid und Sulfite
 338–341, 343, 450–452, Phosphorsäure und
 Phosphate
 405 Propylenglycolalginat
-
-5 g/kg
-
-1 g/kg
-50 mg/kg
-4 g/kg
-
-100 mg/kg
-
-GHP
-GHP
-
-19.3 Pilzerzeugnisse (ohne die nachfolgend
-genannten)
-
-50 mg/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-100 mg/l
-
-Höchstmenge
-
-Zusatzstoffe nach Anhang 3: es sind nur folgende
-zugelassen:
-300–302, Ascorbinsäure und Ascorbate
-330–333, Citronensäure und Citrate
 
 100 Kurkumin
 104 Chinolingelb
@@ -8419,21 +8374,26 @@ zugelassen:
 
 Zusatzstoff mit E Nr.
 
-19.2 Trockenpilze
-
-19.1 Pilze, gefroren oder tiefgefroren
-
-19. Speisepilze (Art. 197–201 LMV)
-
-Lebensmittel
-
 Lebensmittelpolizei und Gebrauchsgegenstände
+
+5 g/kg
+
+GHP
+GHP
+100 mg/kg
+1 g/kg
+50 mg/kg
+4 g/kg
+
+50 mg/kg
+
+100 mg/l
+
+Höchstmenge
 
 für Glasuren für Pilzerzeugnisse
 
 Bemerkungen
-
-112
 
 817.021.22
 
@@ -8495,13 +8455,7 @@ Bemerkungen
 
 817.021.22
 
-19.6 Pilze in Essig, Lake oder Öl
-
-19.5 Pilzkonserven
-
-Lebensmittel
-
-GHP
+114
 
 50 mg/kg
 
@@ -8518,11 +8472,23 @@ Chlorophyllinen
 200, 202, 203, Sorbinsäure und Sorbate
 210–213 Benzoesäure und Benzoate
 
+19.6 Pilze in Essig, Lake oder Öl
+
 GHP
 
+GHP
+
+50 mg/kg
 250 mg/kg
 10 mg/kg
 
+GHP
+
+Höchstmenge
+
+220–224, 226–228 Schwefeldioxid und Sulfite
+385 Calciumdinatrium-EDTA
+900 Dimethylpolysiloxan
 Zusatzstoffe nach Anhang 3: es sind nur folgende
 zugelassen:
 260–263, Essigsäure und Acetate
@@ -8532,17 +8498,6 @@ zugelassen:
 334–337, Weinsäure und Tartrate
 509 Calciumchlorid
 575 Glucono-delta-Lacton
-
-50 mg/kg
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-GHP
-
-Höchstmenge
-
-385 Calciumdinatrium-EDTA
-900 Dimethylpolysiloxan
 
 Aromaextrakte
 natürl. Aromastoffe
@@ -8556,11 +8511,13 @@ nat.id. Aromastoffe
 
 Zusatzstoff mit E Nr.
 
+19.5 Pilzkonserven
+
+Lebensmittel
+
 Lebensmittelpolizei und Gebrauchsgegenstände
 
 Bemerkungen
-
-114
 
 817.021.22
 
@@ -8598,34 +8555,31 @@ Zusatzstoffe nach Anhang 3: keine zugelassen
 
 40 mg/kg
 
+GHP
+
+70 mg/kg
+
+Höchstmenge
+
+220–224, 226–228 Schwefeldioxid und Sulfite
+
 22. Konditorei- und Zuckerwaren (Art. 218–219a LMV)
 
 Zuckerarten
 
-220–224, 226–228 Schwefeldioxid und Sulfite
+21. Zuckerarten (Art. 206e–217 LMV)
 
-GHP
-
-220–224, 226–228 Schwefeldioxid und Sulfite
 Aromaextrakte
 natürl. Aromastoffe
 nat.id. Aromastoffe
 
-20.2 Melasse
-
-21. Zuckerarten (Art. 206e–217 LMV)
-
-70 mg/kg
-
+20. Honig, Melasse, Gelée royale, Blütenpollen (Art. 202–206d LMV)
+20.1 Honig, Gelée royale, Blütenpollen
 Zusatzstoffe nach Anhang 3: keine zugelassen,
 ausgenommen in Gelée royale und Blütenpollen je
 in Tablettenform
-
-Höchstmenge
-
-20.1 Honig, Gelée royale, Blütenpollen
-
-20. Honig, Melasse, Gelée royale, Blütenpollen (Art. 202–206d LMV)
+20.2 Melasse
+220–224, 226–228 Schwefeldioxid und Sulfite
 
 Lebensmittel
 
@@ -8642,6 +8596,8 @@ und Malzzucker
 Bemerkungen
 
 817.021.22
+
+116
 
 Lebensmittel
 
@@ -8722,8 +8678,6 @@ Geschmacksverstärker
 
 als Überzugmittel
 
-116
-
 zur Oberflächenbehandlung
 
 aus Glukosesirup stammend
@@ -8789,6 +8743,8 @@ in Dekorationen
 Bemerkungen
 
 817.021.22
+
+118
 
 22.2 Kaugummi
 
@@ -8858,8 +8814,6 @@ Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-118
-
 zur Oberflächenbehandlung
 
 Bemerkungen
@@ -8872,11 +8826,8 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
-20 mg/kg
-
 GHP
 
-160b Annatto, Bixin, Norbixin
 101 Riboflavine
 140 Chlorophylle und Chlorophylline
 141 Kupferkomplex von Chlorophyllen und
@@ -8893,10 +8844,9 @@ Chlorophyllinen
 
 300 mg/kg
 
-800 mg/kg
-2,5 g/kg
-10 mg/kg
-150 mg/kg
+20 mg/kg
+
+160b Annatto, Bixin, Norbixin
 
 100 Kurkumin
 102 Tartrazin
@@ -8909,6 +8859,10 @@ Chlorophyllinen
 131 Patentblau V
 
 GHP
+800 mg/kg
+2,5 g/kg
+10 mg/kg
+150 mg/kg
 
 950 Acesulfam K
 951 Aspartam
@@ -8932,6 +8886,8 @@ Geschmacksverstärker
 Bemerkungen
 
 817.021.22
+
+120
 
 Speiseeis
 
@@ -8997,8 +8953,6 @@ für Sorbets und Wassereis
 
 Bemerkungen
 
-120
-
 817.021.22
 
 121
@@ -9058,48 +9012,35 @@ Bemerkungen
 
 Zusatzstoff mit E Nr.
 
+122
+
 24.2 verdünnter Fruchtsaft
 
 24.1 Fruchtsaft
-
 1 g/l
+350 mg/l
+250 mg/l
+70 mg/l
+50 mg/l
+10 mg/l
 
-440 Pektin
-
-122
-
-GHP
-
-für Ananassaft
-
-für verdünnten Traubensaft
-
-500 mg/l
-3 g/l
-
+200, 202, 203, Sorbinsäure und Sorbate
+210–213 Benzoesäure und Bennzoate
+220–224, 226–228 Schwefeldioxid und Sulfite
+220–224, 226–228 Schwefeldioxid und Sulfite
+220–224, 226–228 Schwefeldioxid und Sulfite
+220–224, 226–228 Schwefeldioxid und Sulfite
+900 Dimethylpolysiloxan
 Zusatzstoffe nach Anhang 3: es sind nur folgende
 zugelassen:
 300 Ascorbinsäure
 440 Pektine
 
+440 Pektin
+
 10 mg/l
 
-50 mg/l
-10 mg/l
-
 220–224, 226–228 Schwefeldioxid und Sulfite
-900 Dimethylpolysiloxan
-
-für Traubensaft zur sakramentalen Verwendung
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-70 mg/l
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-für Zitronensaft als Würzmittel
-
 Zusatzstoffe nach Anhang 3: es sind nur folgende
 zugelassen:
 270, 325–327 Milchsäure und Lactate
@@ -9107,35 +9048,16 @@ zugelassen:
 330–333 Citronensäure und Citrate
 334, 337 Weinsäure und Tartrate
 
-250 mg/l
+1 g/l
 
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-für Zitronen- und Limettensaft
-
-für verdünnten Apfel- und
-Birnensaft
-
-350 mg/l
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-für Zitronensaft als Würzmittel
-
-für Traubensaft zur sakramentalen Verwendung
-
-Bemerkungen
-
-817.021.22
+GHP
 
 25 mg/l
 
-1 g/l
-
-200, 202, 203, Sorbinsäure und Sorbate
-210–213 Benzoesäure und Bennzoate
-
 220–224, 226–228 Schwefeldioxid und Sulfite
+
+500 mg/l
+3 g/l
 
 2 g/l
 
@@ -9150,7 +9072,50 @@ Lebensmittel
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+für verdünnten Traubensaft
+
+für verdünnten Apfel- und
+Birnensaft
+
+für Ananassaft
+
+für Traubensaft zur sakramentalen Verwendung
+
+für Zitronensaft als Würzmittel
+
+für Zitronen- und Limettensaft
+
+für Zitronensaft als Würzmittel
+
+für Traubensaft zur sakramentalen Verwendung
+
+Bemerkungen
+
+817.021.22
+
+220–224, 226–228 Schwefeldioxid und Sulfite
+Zusatzstoffe nach Anhang 3: es sind nur folgende
+zugelassen:
+296 Apfelsäure
+300 Ascorbinsäure
+330 Citronensäure
+334 Weinsäure
+440 Pektine
+220–224, 226–228 Schwefeldioxid und Sulfite
+Zusatzstoffe nach Anhang 3: es sind die gleichen
+zugelassen wie in Fruchtsäften
+
+24.3 Fruchtnektar
+3 g/l
+500 mg/l
+5 g/l
+3 g/l
+3 g/l
 250 mg/l
+
+50 mg/l
+
+Höchstmenge
 
 Bemerkungen
 
@@ -9193,33 +9158,7 @@ stammend
 
 25. Fruchtsirup, Sirup mit Aromen, Tafelgetränk, Limonade, Pulver und Konzentrat zur Herstellung alkoholfreier Getränke (Art. 239–256 LMV)
 
-Zusatzstoffe nach Anhang 3: es sind die gleichen
-zugelassen wie in Fruchtsäften
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-
-3 g/l
-500 mg/l
-5 g/l
-3 g/l
-3 g/l
-
 24.4 Fruchtsaftkonzentrat
-
-50 mg/l
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-Zusatzstoffe nach Anhang 3: es sind nur folgende
-zugelassen:
-296 Apfelsäure
-300 Ascorbinsäure
-330 Citronensäure
-334 Weinsäure
-440 Pektine
-
-24.3 Fruchtnektar
-
-Höchstmenge
 
 Zusatzstoff mit E Nr.
 
@@ -9235,6 +9174,8 @@ natürl. Aromastoffe
 nat.id. Aromastoffe
 Aromaextrakte
 natürl. Aromastoffe
+
+124
 
 40 mg/l
 3 g/l
@@ -9282,8 +9223,6 @@ Phosphate
 Lebensmittel
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-124
 
 für Zitrussirup, wobei die
 Aromen aus Zitrusfrüchten
@@ -9345,42 +9284,58 @@ Bemerkungen
 
 817.021.22
 
+126
+
 25.3 Tafelgetränk, Limonade, Tafelwasser,
 Tafelgetränk mit Milchprodukten
 
 Lebensmittel
 
-150 mg/l
-50 mg/l
-20 mg/l
+355–357 Adipinsäure und Adipate
+363 Bersteinsäure
+
+5 g/l
+
+10 g/l
+3 g/l
+
+338–341, 343, 450–452, Phosphorsäure und
+Phosphate
+
+473 Zuckerester von Speisefettsäuren
+
+700 mg/l
+
+297 Fumarsäure
+
+300 mg/l
+
+1g/l
+
+242 Dimethyldicarbonat
+
+300 mg/l
+100 mg/l
 
 250 mg/l, zugesetzte
 Menge, Restmenge nicht
 nachweisbar
-1g/l
-700 mg/l
-10 g/l
-3 g/l
-300 mg/l
-300 mg/l
-100 mg/l
-5 g/l
 
-210–213 Benzoesäure und Benzoate
-220–224, 226–228 Schwefeldioxid und Sulfite
 220–224, 226–228 Schwefeldioxid und Sulfite
 
-242 Dimethyldicarbonat
-
-297 Fumarsäure
-338–341, 343, 450–452, Phosphorsäure und
-Phosphate
-355–357 Adipinsäure und Adipate
-363 Bersteinsäure
-405 Propylenglycolalginat
 444 Saccharoseacetatisobutyrat
 445 Glycerinester aus Wurzelharz
-473 Zuckerester von Speisefettsäuren
+
+20 mg/l
+
+220–224, 226–228 Schwefeldioxid und Sulfite
+
+405 Propylenglycolalginat
+
+150 mg/l
+50 mg/l
+
+210–213 Benzoesäure und Benzoate
 
 300 mg/l, bei Kombination
 mit Benzoesäure und
@@ -9405,8 +9360,6 @@ für Kokosnuss- und
 für trübe Getränke
 
 für Getränkepulver
-
-126
 
 für Getränkepulver mit Früchten
 
@@ -9486,15 +9439,14 @@ nat.id. Aromastoffe
 
 Zusatzstoff mit E Nr.
 
+128
+
 27.1 Konfitüren, Gelées, Maronencrème,
 Marmeladen und Brotaufstriche auf Basis
 von Früchten
-25 mg/kg
-10 mg/kg
+
 5 mg/kg
 
-493 Sorbitanmonolaurat
-900 Dimethylpolysiloxan
 959 Neohesperidin DC
 
 104 Chinolingelb
@@ -9503,8 +9455,12 @@ von Früchten
 GHP
 
 50 mg/kg
+25 mg/kg
+10 mg/kg
 
 220–224, 226–228 Schwefeldioxid und Sulfite
+493 Sorbitanmonolaurat
+900 Dimethylpolysiloxan
 
 100 Kurkumin
 140, Chlorophylle und Chlorophylline
@@ -9529,9 +9485,8 @@ Höchstmenge
 
 27. Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich (Art. 261–274 LMV)
 
-Gemüsesaft
-
 26. Gemüsesaft (Art. 257–260 LMV)
+Gemüsesaft
 
 Lebensmittel
 
@@ -9540,13 +9495,10 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 ohne extra-Produkte und
 Maronencrème
 
-128
-
 für Gelées als Geschmacksverstärker
 
-für Gelées und Marmeladen
-
 ohne extra-Produkte
+für Gelées und Marmeladen
 
 für Produkte mit einer
 löslichen Trockenmasse von
@@ -9583,34 +9535,18 @@ zugelassen:
 
 GHP
 
+GHP
+
+100 mg/kg
+
+Höchstmenge
+
 Vanillin
 Ethylvanillin
 
 nat.id. Aromastoffe*
 
-ohne extra-Produkte
-
-* für Vierfruchtkonfitüre,
-wobei die Aromen mit den
-darin enthaltenen Früchten
-identisch sein müssen, und für
-Brotaufstriche
-
-GHP
-
 natürl. Aromastoffe*
-
-ohne extra-Produkte und
-Maronencrème
-
-Bemerkungen
-
-+nur äther. Öle aus Zitrusfrüchten für Marmelade und
-Gelée-Marmelade;
-
-100 mg/kg
-
-Höchstmenge
 
 Aromaextrakte+*
 
@@ -9622,7 +9558,24 @@ Aromaextrakte+*
 
 Zusatzstoff mit E Nr.
 
+ohne extra-Produkte
+
++nur äther. Öle aus Zitrusfrüchten für Marmelade und
+Gelée-Marmelade;
+* für Vierfruchtkonfitüre,
+wobei die Aromen mit den
+darin enthaltenen Früchten
+identisch sein müssen, und für
+Brotaufstriche
+
+ohne extra-Produkte und
+Maronencrème
+
+Bemerkungen
+
 817.021.22
+
+130
 
 27.3 Bäckerei- und Backmarmelade
 
@@ -9630,41 +9583,43 @@ Zusatzstoff mit E Nr.
 
 Lebensmittel
 
-1 g/kg, wobei Summe
-Benzoesäure und Benzoate
-max.500 mg/kg
 2,5 g/kg
 2 g/kg
 5 g/kg
 5 g/kg
-
-297 Fumarsäure
-355–357 Adipinsäure und Adipate
-405 Propylenglycolalginat
-416 Karayagummi
 
 GHP
 
 Aromaextrakte
 natürl. Aromastoffe
 nat.id. Aromastoffe
-200, 202, 203, Sorbinsäure und Sorbate
-210–213 Benzoesäure und Benzoate
+
+297 Fumarsäure
+355–357 Adipinsäure und Adipate
+405 Propylenglycolalginat
+416 Karayagummi
 
 10 g/kg
 GHP
 GHP
 10 mg/kg
 
+491–495, Sorbitanester
 100 Kurkumin
 160a Carotine
 160b Annatto, Bixin, Norbixin
+
+1 g/kg, wobei Summe
+Benzoesäure und Benzoate
+max.500 mg/kg
 
 10 g/kg
 
 481 Natriumstearoyl-2-lactylat
 482 Calciumstearoyl-2-lactylat
-491–495, Sorbitanester
+
+200, 202, 203, Sorbinsäure und Sorbate
+210–213 Benzoesäure und Benzoate
 
 2 g/kg
 1 g/kg
@@ -9696,8 +9651,6 @@ Höchstmenge
 Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-130
 
 für Produkte mit einer
 löslichen Trockenmasse von
@@ -9770,7 +9723,9 @@ Bemerkungen
 1 g/kg
 GHP
 
-200, 202, 203, Sorbinsäure und Sorbate
+Aromaextrakte
+natürl. Aromastoffe
+nat.id. Aromastoffe
 
 GHP
 
@@ -9778,9 +9733,7 @@ Aromaextrakte
 natürl. Aromastoffe
 nat.id. Aromastoffe
 künstl. Aromastoffe
-Aromaextrakte
-natürl. Aromastoffe
-nat.id. Aromastoffe
+200, 202, 203, Sorbinsäure und Sorbate
 
 Höchstmenge
 
@@ -9789,7 +9742,7 @@ Zusatzstoff mit E Nr.
 338–341, 343, 450–452, Phosphorsäure und
 Phosphate
 
-28.2 künstliches Mineralwasser
+132
 
 29.1 alkoholfreier Wermut, Bitter
 
@@ -9815,24 +9768,21 @@ Benzoaten max. 250 mg/l
 
 200, 202, 203, Sorbinsäure und Sorbate
 
+Zusatzstoffe nach Anhang 3: keine zugelassen
 29. alkoholfreier Wermut, Bitter, Obstwein, alkoholfreies Bier (Art. 295–309 LMV)
 
-Zusatzstoffe nach Anhang 3: keine zugelassen
-
-Zusatzstoffe nach Anhang 3: keine zugelassen
-
-28.1 Trinkwasser, Quellwasser, natürliches
-Mineralwasser, kohlensaures Wasser
+28.2 künstliches Mineralwasser
 
 28. Trinkwasser, Quellwasser, natürliches und künstliches Mineralwasser, kohlensaures Wasser (Art. 275–294 LMV)
+28.1 Trinkwasser, Quellwasser, natürliches
+Zusatzstoffe nach Anhang 3: keine zugelassen
+Mineralwasser, kohlensaures Wasser
 
 27.4 Milchkonfitüre
 
 Lebensmittel
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-132
 
 für Getränke die min. 235 g/l
 Glukosesirup enthalten
@@ -9851,14 +9801,9 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
-GHP
-
-Aromaextrakte
-natürl. Aromastoffe
-
-GHP
-
 100 mg/l
+
+GHP
 
 100 Kurkumin
 101 Riboflavine
@@ -9870,47 +9815,47 @@ GHP
 123 Amaranth
 124 Ponceau 4R
 129 Allura Red AC
-
-200 mg/l
-
-GHP
-
-150a–d, Zuckerkulör
-
-Zusatzstoffe nach Anhang 3: es sind nur folgende
-zugelassen:
-296, 350–352 Apfelsäure und Malate
-
-200 mg/l, als wasserfreier
-Extrakt berechnet
-
-999 Quillajaextrakt
-
-GHP
-
-10 mg/l
-
-900 Dimethylpolysiloxan
+Aromaextrakte
+natürl. Aromastoffe
 
 150a–d Zuckerkulör
 160a Carotine
 160c Paprikaextrakt
 161b Lutein
+Zusatzstoffe nach Anhang 3: es sind nur folgende
+zugelassen:
+296, 350–352 Apfelsäure und Malate
 
-5 g/l
+GHP
 
-473 Zuckerester von Speisefettsäuren
-474 Zuckerglyceride
+200 mg/l
+
+GHP
 
 200 mg/l
 80 mg/l
 
-300 mg/l
+GHP
 
-405 Propylenglycolalginat
+150a–d, Zuckerkulör
 
 200, 202, 203, Sorbinsäure und Sorbate
 220–224, 226–228 Schwefeldioxid und Sulfite
+
+10 mg/l
+200 mg/l, als wasserfreier
+Extrakt berechnet
+
+999 Quillajaextrakt
+
+473 Zuckerester von Speisefettsäuren
+474 Zuckerglyceride
+900 Dimethylpolysiloxan
+
+300 mg/l
+5 g/l
+
+405 Propylenglycolalginat
 
 Höchstmenge
 
@@ -9924,10 +9869,29 @@ Bemerkungen
 
 817.021.22
 
+150 mg/l
+1 g/l
+2,5 g/l
+200 mg/l
+20 mg/l
+100 mg/l
+350 mg/l
+600 mg/l
+80 mg/l
+10 mg/l
+GHP
+
+300–302 Ascorbinsäure und Ascorbate
+330–333 Citronensäure und Citrate
+334–337 Weinsäure uns Tatrate
+210–213 Benzoesäure und Benzoate
+220–224, 226–228 Schwefeldioxid und Sulfite
+405 Propylenglycolalginat
 950 Acesulfam K
 951 Aspartam
 954 Saccharin und seine Salze
 959 Neohesperidin DC
+150a–d, Zuckerkulör
 Zusatzstoffe nach Anhang 3: es sind nur folgende
 zugelassen:
 270 Milchsäure
@@ -9935,6 +9899,8 @@ zugelassen:
 301 Natriumascorbat
 330 Citronensäure
 414 Gummi arabicum
+
+134
 
 Kaffee, Kaffee-Ersatzmittel und deren
 Extrakte
@@ -9955,31 +9921,6 @@ GHP
 
 GHP
 
-GHP
-
-100 mg/l
-350 mg/l
-600 mg/l
-80 mg/l
-10 mg/l
-
-405 Propylenglycolalginat
-
-150a–d, Zuckerkulör
-
-200 mg/l
-20 mg/l
-
-150 mg/l
-1 g/l
-2,5 g/l
-
-300–302 Ascorbinsäure und Ascorbate
-330–333 Citronensäure und Citrate
-334–337 Weinsäure uns Tatrate
-210–213 Benzoesäure und Benzoate
-220–224, 226–228 Schwefeldioxid und Sulfite
-
 Höchstmenge
 
 Zusatzstoff mit E Nr.
@@ -9998,8 +9939,6 @@ für Kaffeebohnen
 für Fassbier
 
 Bemerkungen
-
-134
 
 817.021.22
 
@@ -10023,6 +9962,10 @@ Bemerkungen
 
 Instant- und Fertiggetränke
 
+600 mg/l
+300 mg/l, bei Kombination
+mit Benzoesäure und
+Benzoaten max. 250 mg/l
 150 mg/l
 250 mg/l, zugesetzte
 Menge, Restmenge nicht
@@ -10034,6 +9977,10 @@ nachweisbar
 3 g/l
 1 g/l
 
+200, 202, 203, Sorbinsäure und Sorbate
+210–213 Benzoesäure und Benzoate
+200, 202, 203, Sorbinsäure und Sorbate
+210–213 Benzoesäure und Benzoate
 242 Dimethyldicarbonat
 
 297 Fumarsäure
@@ -10043,18 +9990,6 @@ Phosphate
 355–357 Adipinsäure und Adipate
 363 Bernsteinsäure
 473 Zuckerester von Speisefettsäuren
-
-300 mg/l, bei Kombination
-mit Benzoesäure und
-Benzoaten max. 250 mg/l
-
-200, 202, 203, Sorbinsäure und Sorbate
-210–213 Benzoesäure und Benzoate
-
-600 mg/l
-
-200, 202, 203, Sorbinsäure und Sorbate
-210–213 Benzoesäure und Benzoate
 
 für Fertiggetränke auf Basis
 
@@ -10100,6 +10035,8 @@ natürl. Aromastoffe
 nat.id. Aromastoffe
 Raucharomen
 
+136
+
 34.1 Kakao, Schokolade und Kakao- oder
 Schokoladeerzeugnisse
 
@@ -10132,8 +10069,6 @@ Pralinen
 
 als Überzugmittel für
 Produkte in Dragéeform
-
-136
 
 für Schokoladen und Süsswaren auf Kakaobasis
 
@@ -10194,17 +10129,16 @@ GHP
 5 g/kg
 5 g/kg
 
-Zusatzsatoffe nach Anhang 3: es sind nur folgende
-zugelassen:
-322 Lecithin
-330 Citronensäure
-334 Weinsäure
-
 1 g/l
 
 100 mg/kg
 
 Ethylvanillin
+Zusatzsatoffe nach Anhang 3: es sind nur folgende
+zugelassen:
+322 Lecithin
+330 Citronensäure
+334 Weinsäure
 
 200, 202, 203 Sorbinsäure und Sorbate
 210–213 Benzoesäure und Benzoate
@@ -10255,6 +10189,8 @@ für Wasser- und Fettglasuren
 Bemerkungen
 
 817.021.22
+
+138
 
 Lebensmittel
 
@@ -10310,8 +10246,6 @@ für Gewürzzubereitungen
 für Gewürzzubereitungen
 
 Bemerkungen
-
-138
 
 817.021.22
 
@@ -10384,6 +10318,8 @@ Bemerkungen
 
 817.021.22
 
+140
+
 Lebensmittel
 
 Aromaextrakte
@@ -10430,8 +10366,6 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 
 Bemerkungen
 
-140
-
 817.021.22
 
 Zusatzstoff mit E Nr.
@@ -10439,11 +10373,6 @@ Zusatzstoff mit E Nr.
 Höchstmenge
 
 141
-
-36.1 Wein, Schaum- und Perlwein, Likörwein, Sauser, Traubensaft/Traubenmost
-im Gärstadium, pasteurisiert
-400 mg/l
-260 mg/l
 
 210 mg/l
 
@@ -10455,10 +10384,6 @@ im Gärstadium, pasteurisiert
 GHP
 GHP
 GHP
-GHP
-150 mg/l
-
-220–224, 226–228 Schwefeldioxid und Sulfite
 
 220–224, 226–228 Schwefeldioxid und Sulfite
 
@@ -10475,13 +10400,20 @@ zugelassen:
 170 Calciumcarbonat
 300 Ascorbinsäure
 
-200 mg/l
+GHP
+150 mg/l
+
+260 mg/l
 
 220–224, 226–228 Schwefeldioxid und Sulfite
 
-200, 202, 203, Sorbinsäure und Sorbate
-
 36. Wein, Sauser, Traubensaft im Gärstadium pasteurisiert, weinhaltige Getränke (Art. 366–377a LMV)
+36.1 Wein, Schaum- und Perlwein, Likör200, 202, 203, Sorbinsäure und Sorbate
+200 mg/l
+wein, Sauser, Traubensaft/Traubenmost
+im Gärstadium, pasteurisiert
+220–224, 226–228 Schwefeldioxid und Sulfite
+400 mg/l
 
 Lebensmittel
 
@@ -10519,6 +10451,8 @@ Bemerkungen
 
 817.021.22
 
+142
+
 36.2 weinhaltige Getränke (aromatisierte
 weinhaltige Getränke, aromatisierte weinhaltige Cocktails, aromatisierte Weine)
 
@@ -10531,15 +10465,15 @@ GHP
 100 mg/l
 GHP
 GHP
-
-330 Citronensäure
-334 L(+)-Weinsäure oder 296 Apfelsäure
-
+200 mg/l
 30 mg/l
 GHP
 GHP
 
 100 mg/l
+
+330 Citronensäure
+334 L(+)-Weinsäure oder 296 Apfelsäure
 
 123 Amaranth
 150a–d, Zuckerkulör
@@ -10560,14 +10494,11 @@ GHP
 Chlorophyllinen
 150a–d Zuckerkulör
 
-200 mg/l
-
-200, 202, 203, Sorbinsäure und Sorbate
-
 336 Kaliumtartrate
 353 Metaweinsäure
 354 Calciumtartrat
 501 Kaliumhydrogencarbonat
+200, 202, 203, Sorbinsäure und Sorbate
 
 Höchstmenge
 
@@ -10580,8 +10511,6 @@ und Americano
 * nicht in Americano
 
 für Americano
-
-142
 
 für Bitter soda, Bitter vino,
 Americano, Sangria, Clarea
@@ -10662,6 +10591,8 @@ Höchstmenge
 
 Bemerkungen
 
+144
+
 5 g/l
 350 mg/l
 600 mg/l
@@ -10697,21 +10628,10 @@ Chlorophyllinen*
 
 1 g/l
 
-200 mg/l
-
-200 mg/l
-
 338–341, 343, 450–452, Phosphorsäure und
 Phosphate
 
-37.1 Obstwein, verdünnter Obstwein, Frucht- 200, 202, 203, Sorbinsäure und Sorbate
-wein, Kernobstsaft im Gärstadium, Getränke
-aus Obst- oder Fruchtwein
-220–224, 226–228 Schwefeldioxid und Sulfite
-
 817.021.22
-
-144
 
 * nur für Getränke aus Obstoder Fruchtwein
 
@@ -10725,6 +10645,12 @@ für Getränke aus Obst- oder
 Fruchtwein
 
 37. Obst- und Fruchtwein, Kernobstsaft im Gärstadium, Getränke aus Obst- oder Fruchtwein, Honigwein (Art. 378–393b LMV)
+37.1 Obstwein, verdünnter Obstwein, Frucht- 200, 202, 203, Sorbinsäure und Sorbate
+200 mg/l
+wein, Kernobstsaft im Gärstadium, Getränke
+aus Obst- oder Fruchtwein
+220–224, 226–228 Schwefeldioxid und Sulfite
+200 mg/l
 
 Lebensmittel
 
@@ -10738,11 +10664,6 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
-200, 202, 203, Sorbinsäure und Sorbate
-220–224, 226–228 Schwefeldioxid und Sulfite
-338–341, 343, 450–452, Phosphorsäure und
-Phosphate
-
 Zusatzstoffe nach Anhang 3: in Obstwein (auch
 verdünnt), Fruchtwein, und Kernobstsaft im
 Gärstadium sind nur folgende zugelassen:
@@ -10750,6 +10671,10 @@ Gärstadium sind nur folgende zugelassen:
 300–302 Ascorbinsäure und Ascorbate
 330–333 Citronensäure und Citrate
 334–337 Weinsäure und Tartrate
+200, 202, 203, Sorbinsäure und Sorbate
+220–224, 226–228 Schwefeldioxid und Sulfite
+338–341, 343, 450–452, Phosphorsäure und
+Phosphate
 
 Aromaextrakte
 natürl. Aromastoffe
@@ -10773,14 +10698,13 @@ nat.id. Aromastoffe
 
 Zusatzstoff mit E Nr.
 
-200 mg/l
-200 mg/l
-1 g/l
-
 GHP
 150 mg/l
 1 g/l
 2,5 g/l
+200 mg/l
+200 mg/l
+1 g/l
 
 GHP
 
@@ -10797,27 +10721,13 @@ Bemerkungen
 
 817.021.22
 
+146
+
 Bier
 
 38. Bier (Art. 394–398 LMV)
 
 Lebensmittel
-
-GHP
-
-101 Riboflavine
-140 Chlorophylle und Chlorophylline
-141 Kupferkomplex von Chlorophyllen und
-Chlorophyllinen
-150a–d Zuckerkulör
-153 Pflanzenkohle
-160a Carotine
-160c Paprikaextrakt
-162 Betanin
-163 Anthocyane
-170 Calciumcarbonat
-171 Titandioxid
-172 Eisenoxide und -hydroxide
 
 20 mg/l
 100 mg/l
@@ -10835,6 +10745,22 @@ GHP
 959 Neohesperidin DC
 150a–d, Zuckerkulör
 
+GHP
+
+101 Riboflavine
+140 Chlorophylle und Chlorophylline
+141 Kupferkomplex von Chlorophyllen und
+Chlorophyllinen
+150a–d Zuckerkulör
+153 Pflanzenkohle
+160a Carotine
+160c Paprikaextrakt
+162 Betanin
+163 Anthocyane
+170 Calciumcarbonat
+171 Titandioxid
+172 Eisenoxide und -hydroxide
+
 50 mg/l
 
 5 g/l
@@ -10849,8 +10775,6 @@ Höchstmenge
 Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-146
 
 für Bier mit Mindestsäuregehalt von 30 Miliäquivalenten, ausgedrückt in
 NaOH, dunkles Bier, Bier
@@ -10873,6 +10797,8 @@ Lebensmittel
 
 Zusatzstoffverordnung
 
+10 g/l
+10 g/l
 100 mg/l
 5 g/l
 5 g/l
@@ -10880,6 +10806,11 @@ Zusatzstoffverordnung
 
 GHP
 
+338–341, 343, 450–452, Phosphorsäure und
+Phosphate
+405 Propylenglycolalginat
+416 Karayagummi
+445 Glycerinester aus Wurzelharz
 473 Zuckerester von Speisefettsäuren
 474 Zuckerglyceride
 475 Polyglycerinester von Speisefettsäuren
@@ -10889,16 +10820,6 @@ GHP
 421 Mannit
 953 Isomalt
 965 Maltit
-
-416 Karayagummi
-445 Glycerinester aus Wurzelharz
-
-10 g/l
-10 g/l
-
-338–341, 343, 450–452, Phosphorsäure und
-Phosphate
-405 Propylenglycolalginat
 
 1 g/l
 
@@ -10943,6 +10864,8 @@ Bemerkungen
 
 817.021.22
 
+148
+
 Lebensmittel
 
 GHP
@@ -10968,8 +10891,6 @@ GHP
 
 100 mg/l
 
-GHP
-
 100 Kurkumin
 101 Riboflavine
 102 Tartrazin
@@ -10983,6 +10904,7 @@ GHP
 150a–d, Zuckerkulör
 
 30 mg/l
+GHP
 
 150a–d, Zuckerkulör
 
@@ -10997,12 +10919,10 @@ Zusatzstoff mit E Nr.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-148
-
 ohne Bitter, Whisky, Getreidespirituose, Branntwein, Rum,
 Weinbrand, Tresterbrand,
-Obstbrand, Obstspirituose
-und Grappa
+Obstbrand, Obstspirituose,
+Grappa und Absinth
 
 für Liköre
 
@@ -11011,7 +10931,7 @@ für Bitter
 für Whisky, Getreidespirituose, Branntwein, Rum, Weinbrand, Tresterbrand und
 Grappa
 
-ohne Bitter
+ohne Bitter und Absinth
 
 Bemerkungen
 
@@ -11024,12 +10944,6 @@ natürl. Aromastoffe
 nat.id. Aromastoffe
 
 149
-
-übrige alkoholhaltige Getränke
-
-200, 202, 203, Sorbinsäure und Sorbate
-210–213 Benzoesäure und Benzoate
-220–224, 226–228 Schwefeldioxid und Sulfite
 
 200 mg/l
 200 mg/l
@@ -11066,6 +10980,10 @@ Höchstmenge
 Zusatzstoff mit E Nr.
 
 39a. übrige alkoholhaltige Getränke (Art. 432a–432d LMV)
+übrige alkoholhaltige Getränke
+200, 202, 203, Sorbinsäure und Sorbate
+210–213 Benzoesäure und Benzoate
+220–224, 226–228 Schwefeldioxid und Sulfite
 
 Lebensmittel
 
@@ -11079,6 +10997,8 @@ vorherrschend sein muss
 Bemerkungen
 
 817.021.22
+
+150
 
 Lebensmittel
 
@@ -11142,8 +11062,6 @@ für trübe Getränke
 
 Bemerkungen
 
-150
-
 817.021.22
 
 Aromaextrakte
@@ -11171,30 +11089,29 @@ Zusatzstoff mit E Nr.
 
 151
 
-Gärungsessig, Essigsäure zu Speisezwecken
-
-170 mg/l
-GHP
-GHP
-
 Aromaextrakte
 natürl. Aromastoffe
 nat.id. Aromastoffe
+
+41. Gärungsessig, Essigsäure zu Speisezwecken (Art. 434–438 LMV)
+Gärungsessig, Essigsäure zu Speise220–224, 226–228 Schwefeldioxid und Sulfite
+zwecken
+150a–d, Zuckerkulör
+
+Lebensmittel
+
+Zusatzstoffverordnung
+
+GHP
+
+170 mg/l
+GHP
 
 GHP
 
 200 mg/l
 
 Höchstmenge
-
-220–224, 226–228 Schwefeldioxid und Sulfite
-150a–d, Zuckerkulör
-
-41. Gärungsessig, Essigsäure zu Speisezwecken (Art. 434–438 LMV)
-
-Lebensmittel
-
-Zusatzstoffverordnung
 
 für Gärungsessig
 ohne Weinessig

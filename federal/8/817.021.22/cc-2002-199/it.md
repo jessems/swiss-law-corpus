@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/199"
 title: "Ordinanza del DFI del 27 marzo 2002 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd)"
 short: "OAdd"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/199/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-199-20040701-it-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/199/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-199-20050301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli additivi ammessi nelle derrate alimentari
 817.021.22
 
 (Ordinanza sugli additivi, OAdd)
-del 27 marzo 2002 (Stato 29 giugno 2004)
+del 27 marzo 2002 (Stato 22 febbraio 2005)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 8 capoverso 2 dell’ordinanza del 1° marzo 19951 sulle derrate
@@ -33,7 +33,6 @@ allegati 2, 3, 4 e 7.
 2 Le sostanze figuranti nell’allegato 2 sono additivi generalmente ammessi senza
 
 limitazione in tutte le derrate alimentari.
-
 3 Le sostanze figuranti nell’allegato 3 sono additivi ammessi:
 
 a.
@@ -77,10 +76,9 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 dic. 2003, in vigore dal 1° 
 (RU 2004 1843).
 
 817.021.22
+b.
 
 O sugli additivi
-
-b.
 
 prodotti contenenti pectina e ottenuti, mediante trattamento con acido diluito
 e successiva neutralizzazione parziale con sali di sodio o potassio, da residui
@@ -175,8 +173,8 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 817.021.22
 
 3 Il capoverso 2 non è applicabile agli alimenti destinati a lattanti e bambini in tenera
-età.
 
+età.
 Art. 4
 
 Preparati di additivi
@@ -184,7 +182,6 @@ Preparati di additivi
 1 Gli additivi possono essere utilizzati sotto forma di preparati, ossia con sostanze di
 
 supporto e solventi veicolanti.
-
 2 Per sostanze di supporto e solventi veicolanti si intendono le sostanze:
 
 a.
@@ -211,19 +208,19 @@ relative all’utilizzazione. Sono eccettuati i preparati di edulcoranti (cpv. 4
 agenti lievitanti (cpv. 5). Gli aromi possono contenere inoltre gli antiossidanti e i
 conservanti figuranti nell’allegato 5a, purché questi non esplichino più alcuna azione
 nel prodotto finito.4
-
 4 I preparati di edulcoranti messi in vendita sotto forma di polvere o di pastiglie
+
 (edulcoranti da tavola) possono contenere oltre agli additivi figuranti nell’allegato 5
 anche eccipienti (per es. destrina); in forma di pastiglie possono contenere in più
 anche lattosio. I preparati messi in vendita come soluzioni acquose possono essere
 conservati in quantità non superiore a 1 g per litro con sorbati (E 200-203), benzoati
 (E 210-213) o p-idrossi-benzoati (E 214-219).
 5 I preparati di agenti lievitanti (lievito) possono contenere farina e amido in polvere
+
 come sostanze di supporto. La dose di lievito per 1 kg di farina deve sviluppare
 almeno 1500 cm3 di acido carbonico attivo e non può contenere un’eccedenza di
 idrogenocarbonato di sodio superiore a 3 g. 100 g di lievito devono sviluppare
 almeno 4500 cm3 di acido carbonico attivo.
-
 Art. 5
 
 Criteri di purezza
@@ -231,7 +228,6 @@ Criteri di purezza
 1 Gli additivi non devono presentare un contenuto di composti organici o inorganici,
 
 in particolare di metalli pesanti, che può mettere in pericolo la salute.
-
 2 L’Ufficio federale indica le norme tecniche atte a concretizzare i criteri di purezza
 
 di cui al capoverso 1. Il titolo di tali norme è pubblicato sul Foglio federale con
@@ -253,6 +249,7 @@ Categorie di additivi e dichiarazione degli additivi sulle derrate
 alimentari preimballate
 
 1 Gli additivi devono essere assegnati, a seconda del loro effetto nella corrispondente
+
 derrata alimentare, a una delle categorie elencate nell’allegato 6.
 2 Per quanto riguarda le derrate alimentari preimballate, gli additivi devono essere
 
@@ -343,7 +340,6 @@ alimentari preimballate
 1 Le derrate alimentari che contengono aspartame (E 951) devono recare l’indica-
 
 zione «contiene una sorgente di fenilalanina».
-
 2 Le derrate alimentari che contengono, per il loro addolcimento, uno o più edulco-
 
 ranti devono recare l’indicazione «con edulcorante(i)». I prodotti cui, oltre ad edulcoranti, sono aggiunti anche zucchero o altri tipi di zucchero, devono recare l’indicazione, ad esempio, «con zucchero e edulcorante(i)».
@@ -433,10 +429,9 @@ Art. 9
 Dichiarazione di additivi o preparati di additivi che non pervengono
 come tali ai consumatori
 
-1 Qualora
-
-non pervengano come tali al consumatore, ma siano consegnati per
+1 Qualora non pervengano come tali al consumatore, ma siano consegnati per
 l’ulteriore lavorazione, gli additivi o i preparati di additivi devono recare sull’imballaggio o sull’etichetta quanto segue:
+
 a.
 
 la menzione «da impiegare nelle derrate alimentari» o un’indicazione
@@ -962,16 +957,47 @@ Sali di sodio, di potassio e di calcio degli acidi grassi alimentari
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-817.021.22
-
 E 470b
 E 471
+E 472a
+E 472b
+E 472c
+E 472d
+E 472e
+E 472f
+E 473
+E 474
+E 475
+E 476
+E 477
+E 479b
+E 481
+E 482
+E 483
+E 491
+E 492
+E 493
+E 494
+E 495
+E 500
+E 501
+E 503
+E 504
+E 507
+E 508
+E 509
+E 511
+E 512
+E 513
+E 514
+E 515
+E 516
+E 520
+
+817.021.22
 
 Sali di magnesio degli acidi grassi alimentari
 Mono e digliceridi degli acidi grassi alimentari
-
-E 472a
-
 Mono e digliceridi degli acidi grassi alimentari esterificati con acido
 acetico
 Mono e digliceridi degli acidi grassi alimentari esterificati con acido
@@ -1016,44 +1042,10 @@ Acido solforico
 Solfati di sodio (solfato di sodio, bisolfato sodico)
 Solfati di potassio (solfato di potassio, bisolfato potassico)
 Solfato di calcio
-
-E 472b
-E 472c
-E 472d
-E 472e
-E 472f
-E 473
-E 474
-E 475
-E 476
-E 477
-E 479b
-E 481
-E 482
-E 483
-E 491
-E 492
-E 493
-E 494
-E 495
-E 500
-E 501
-E 503
-E 504
-E 507
-E 508
-E 509
-E 511
-E 512
-E 513
-E 514
-E 515
-E 516
-
+Solfato di alluminio
 13
 
 817.021.22
-E 520
 E 521
 E 522
 E 523
@@ -1100,11 +1092,11 @@ E 632
 E 633
 E 634
 E 635
+E 640
 14
 
 O sugli additivi
 
-Solfato di alluminio
 Alluminiosolfati di sodio
 Alluminiosolfati di potassio
 Alluminiosolfati d’ammonio
@@ -1151,10 +1143,10 @@ Inosinato di potassio
 Inosinato di calcio
 5’-ribonucleotide di calcio
 5’-ribonucleotide di sodio
+Glicina e suo sale di sodio
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-E 640
 E 650
 E 900
 E 901
@@ -1193,7 +1185,6 @@ E 1518
 
 817.021.22
 
-Glicina e suo sale di sodio
 Acetato di zinco
 Dimetilpolisilossano
 Cera d’api, bianca e gialla
@@ -1529,12 +1520,16 @@ E 620
 E 621
 E 622
 E 623
+E 624
+E 625
 
 Konjak
 Acido glutammico
 Glutammato monosodico
 Glutammato monopotassico
 Diglutammato di calcio
+Glutammato d’ammonio
+Diglutammato di magnesio
 
 10 g/kg al massimo,
 individualmente
@@ -1543,8 +1538,6 @@ o in combinazionec
 19
 
 817.021.22
-E 624
-E 625
 E 626
 E 627
 E 628
@@ -1561,8 +1554,6 @@ c
 
 O sugli additivi
 
-Glutammato d’ammonio
-Diglutammato di magnesio
 Acido guanilico
 Guanilato di sodio
 Guanilato di potassio
@@ -1912,6 +1903,8 @@ Numero E
 
 Denominazione
 
+Utilizzazione limitata
+
 E 509
 E 511
 E 514
@@ -1992,6 +1985,10 @@ E 640
 Gluconato di potassio
 Glicina e il suo sale sodico
 
+Aromi (solo sotto forma di polvere
+fino a 1 g/kg al massimo,
+incl. E 341))
+
 E 900
 
 Dimetilpolisilossano
@@ -2047,12 +2044,6 @@ Ottenilsuccinato di amido e sodio
 Amido acetilato ossidato
 
 24
-
-Utilizzazione limitata
-
-Aromi (solo sotto forma di polvere
-fino a 1 g/kg al massimo,
-incl. E 341))
 
 Preparati a base di edulcoranti
 (edulcoranti da tavola)
@@ -2363,7 +2354,8 @@ di una sostanza presente naturalmente in una materia di origine vegetale o anima
 
 d.
 
-gli estratti di aromi: sono prodotti concentrati o non concentrati aventi proprietà aromatiche e che sono ottenuti conformemente alla
+gli estratti di aromi: sono prodotti concentrati o non concentrati
+aventi proprietà aromatiche e che sono ottenuti conformemente alla
 lettera a, ma che non rientrano in questa definizione;
 
 e.
@@ -2432,9 +2424,9 @@ ottenere l’effetto desiderato e non deve trarre in inganno l’utilizzatore.
 
 30
 
-Nuovo testo giusta il n. III cpv. 1 dell’O del DFI del 15 dic. 2003, in vigore dal
-1° mag. 2004 (RU 2004 1843). Aggiornato dal n. I dell'O del DFI del 7 giu. 2004 (RU
-2004 3039).
+Nuovo testo giusta il n. III cpv. 1 dell’O del DFI del 15 dic. 2003 (RU 2004 1843).
+Aggiornato dai n. I delle O del DFI del 7 giu. 2004 (RU 2004 3039) e del 7 feb. 2005
+(RU 2005 1065).
 RS 817.0
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
@@ -2529,9 +2521,11 @@ Carne, prodotti a base di carne (art. 118–125 ODerr)
 molluschi esclusi)
 – rivestimenti per prodotti a base di carne
 – budella di salsiccia, commestibili
+– pesci non lavorati, anche congelati o surgelati
 
 8.3
 8.4
+8.5
 
 31
 
@@ -2543,13 +2537,11 @@ Posizione
 
 Derrata alimentare
 
-8.5
 8.6
 8.7
 8.8
 8.9
 
-– pesci non lavorati, anche congelati o surgelati
 – prodotti a base di pesce (eccetto i pesci salati o essiccati)
 – pesci, salati o essiccati
 – crostacei e molluschi, non lavorati anche congelati e surgelati
@@ -2637,12 +2629,14 @@ appresso)
 – alimenti di valore energetico ridotto o debole
 – alimenti privi di zucchero e alimenti senz’ aggiunta di zucchero
 – alimenti destinati al controllo del peso
+– alimenti per lattanti e bambini in tenera età
 
 17.2
 17.3
 17.4
 17.5
 17.6
+17.7
 32
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
@@ -2653,11 +2647,9 @@ Posizione
 
 Derrata alimentare
 
-17.7
 17.7.1
 17.7.2
 
-– alimenti per lattanti e bambini in tenera età
 – alimenti per lattanti e alimenti di proseguimento
 – alimenti per lo svezzamento a base di cereali e altre pappe di
 complemento per lattanti e bambini in tenera età
@@ -2746,9 +2738,11 @@ Gelati (art. 220–229 ODerr)
 
 24
 24.1
+24.2
 
 Succo di frutta, nettare di frutta (art. 231–238 ODerr)
 – succho di frutta
+– succho di frutta diluito
 33
 
 817.021.22
@@ -2759,11 +2753,9 @@ Posizione
 
 Derrata alimentare
 
-24.2
 24.3
 24.4
 
-– succho di frutta diluito
 – nettare di frutta
 – concentrato di succo di frutta
 
@@ -2874,7 +2866,7 @@ d’uva/mosto d’uva pastorizzato in fase di fermentazione
 36.1
 36.2
 37
-37.1
+
 37.2
 
 Sidro e vino di frutti, succhi di frutti a granelli in fase di
@@ -2901,11 +2893,12 @@ Altre bevande alcoliche (art. 432a–432d ODerr)
 Aceto di fermentazione, acido acetico commestibile (art. 434–438
 ODerr)
 
+37.1
+
 35
 
-Additivi secondo l’allegato 3: nessuno ammesso
-
 338–341, 343, 450–452 Acido fosforico e fosfati
+Additivi secondo l’allegato 3: nessuno ammesso
 
 Additivi con rispettivo No E
 
@@ -2913,9 +2906,13 @@ Additivi con rispettivo No E
 
 2.2 Formaggio maturato
 
-2.1 Formaggio non maturato
+per il trattamento di superficie
+per il trattamento di superficie
+di formaggio a pasta extra
+dura, dura e semidura; non
+ammessa per il trattamento di
+superfici di taglio
 
-1 g/kg
 BPF
 12,5 mg/kg
 1 mg/dm2 di superficie,
@@ -2923,65 +2920,58 @@ non reperibile 5mm sotto
 la superficie
 
 200, 202, 203 Acido sorbico e sorbati
-200, 202, 203 Acido sorbico e sorbati
 234 Nisina
 235 Natamicina
-
-260 Acido acetico
-270 Acido lattico
-330 Acido citrico
-575 Glucono-delta-lattone
-BPF
-
-2 g/kg
-
-338–341, 343, 450–452 Acido fosforico e fosfati
-Additivi secondo l’allegato 3: per la mozzarella
-sono ammessi solo i seguenti:
-
-1 g/kg
-10 mg/kg
-
-200, 202, 203 Acido sorbico e sorbati
-
-1 g/l
-
-Quantità massime
-
-234 Nisina
-
-2. Prodotti a base di latte (art. 49–80 ODerr)
-
-Latte di tutti i tenori di materia grassa
-
-1. Latte (art. 38–48 ODerr)
-
-Derrate alimentari
-
-D. Lista di applicazione
-
-817.021.22
-
-per il trattamento di superficie
-di formaggio a pasta extra
-dura, dura e semidura; non
-ammessa per il trattamento di
-superfici di taglio
-
-per il trattamento di superficie
 
 per il formaggio confezionato
 ed affettato
 
-tranne la mozzarella
-
 per il mascarpone
+tranne la mozzarella
 
 Se UHT o sterilizzato
 
 Osservazioni
 
+1 g/kg
+
+BPF
+
+1 g/kg
+10 mg/kg
+2 g/kg
+
+1 g/l
+
+Quantità massime
+
+817.021.22
+
+200, 202, 203 Acido sorbico e sorbati
+
+260 Acido acetico
+270 Acido lattico
+330 Acido citrico
+575 Glucono-delta-lattone
+
+2. Prodotti a base di latte (art. 49–80 ODerr)
+2.1 Formaggio non maturato
+200, 202, 203 Acido sorbico e sorbati
+234 Nisina
+338–341, 343, 450–452 Acido fosforico e fosfati
+Additivi secondo l’allegato 3: per la mozzarella
+sono ammessi solo i seguenti:
+
+1. Latte (art. 38–48 ODerr)
+Latte di tutti i tenori di materia grassa
+
+Derrate alimentari
+
+D. Lista di applicazione
+
 O sugli additivi
+
+37
 
 Derrate alimentari
 
@@ -3051,8 +3041,6 @@ per il formaggio a pasta
 extra dura, dura e semidura,
 affettato o grattugiato
 
-37
-
 per il trattamento di superficie
 
 per il formaggio a pasta
@@ -3070,7 +3058,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 1 g/kg
 2 g/kg
@@ -3078,14 +3066,12 @@ Derrate alimentari
 30 g/kg
 
 200, 202, 203 Acido sorbico e sorbati
-
 234 Nisina
 338–341, 343, 450–452 Acido fosforico e fosfati
 
 BPF
 
 460 Cellulosa
-
 200, 202, 203 Acido sorbico e sorbati
 
 BPF
@@ -3101,6 +3087,9 @@ solo i seguenti:
 509 Cloruro di calcio
 575 Glucono-delta-lattone
 
+170 Carbonato di calcio
+171 Biossido di titanio
+172 Ossidi e idrossidi di ferro
 100 Curcumina
 104 Giallo di chinolina
 120 Cocciniglia
@@ -3112,10 +3101,6 @@ solo i seguenti:
 160e Beta-apo-8`-carotenale
 160f Estere etilico dell’acido beta-apo-8`carotenico
 161b Luteina
-
-170 Carbonato di calcio
-171 Biossido di titanio
-172 Ossidi e idrossidi di ferro
 
 Additivi con rispettivo No E
 
@@ -3136,7 +3121,9 @@ formaggio commestibile
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+39
 
 Derrate alimentari
 
@@ -3187,8 +3174,6 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-39
-
 per le preparazioni di
 formaggio fuso e di formaggio
 fuso da spalmare
@@ -3238,7 +3223,8 @@ BPF
 5 g/kg
 5 g/kg
 
-338–341, 343, 450–452 Acido fosforico e fosfati
+473 Sucresteri degli acidi grassi alimentari
+474 Sucrogliceridi
 
 BPF
 
@@ -3247,8 +3233,7 @@ Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Aromatizzanti di affumicatura
 Aromatizzanti di trasformazione
-473 Sucresteri degli acidi grassi alimentari
-474 Sucrogliceridi
+338–341, 343, 450–452 Acido fosforico e fosfati
 
 Quantità massime
 
@@ -3264,7 +3249,7 @@ burro
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per il burro acidificato
 
@@ -3282,48 +3267,20 @@ pronte per fondue esclusi
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
-10 mg/kg
-BPF
-BPF
-10 mg/kg
-
-900 Dimetilpolisilossano
-100 Curcumina
-160a Caroteni
-160b Annatto, bissina, norbissina
-
-338–341, 343, 450–452 Acido fosforico e fosfati
-200, 202, 203 Acido sorbico e sorbati
-Additivi secondo l’allegato 3: ammesso unicamente se fabbricato con panna pastorizzata acidificata
-mediante un processo di burrificazione
-
-2.8 Latte acidulato ricotto
-
-2.9 Latte acidificato
-
-2.10 Latticello
+41
 
 2.7 Grasso lattiero da spalmare, burro mezzo Sono ammessi gli stessi additivi come per i grassi
 grasso e 3/4 grasso
 da spalmare
-1 g/kg
-
-1 g/kg
-
-30 g/kg
-BPF
-10 g/kg
-BPF
-
-BPF
-
-100 mg/kg*
-*applicabile solo proporzionalmente, riferito al
-tenore di materia grassa
-
-321 BHT
+2.8 Latte acidulato ricotto
+338–341, 343, 450–452 Acido fosforico e fosfati
+2.9 Latte acidificato
+200, 202, 203 Acido sorbico e sorbati
+2.10 Latticello
+Additivi secondo l’allegato 3: ammesso unicamente se fabbricato con panna pastorizzata acidificata
+mediante un processo di burrificazione
 
 Additivi secondo l’allegato 3: sono ammessi
 solo i seguenti:
@@ -3337,6 +3294,33 @@ solo i seguenti:
 472c Mono e digliceridi degli acidi grassi
 alimentari
 esterificati con acido citrico
+
+1 g/kg
+1 g/kg
+
+30 g/kg
+BPF
+10 g/kg
+BPF
+
+BPF
+
+10 mg/kg
+BPF
+BPF
+10 mg/kg
+
+900 Dimetilpolisilossano
+
+100 mg/kg*
+*applicabile solo proporzionalmente, riferito al
+tenore di materia grassa
+
+321 BHT
+
+100 Curcumina
+160a Caroteni
+160b Annatto, bissina, norbissina
 
 200 mg/kg*
 
@@ -3368,8 +3352,6 @@ o per la preparazione di
 salse d’arrosto
 
 Osservazioni
-
-41
 
 817.021.22
 
@@ -3439,19 +3421,21 @@ Osservazioni
 
 Quantità massime
 
-O sugli additivi
+817.021.22
 
 297 Acido fumarico
 
 2.11 Latte acidulato, latte acidificato, yogurt, 200, 202, 203 Acido sorbico e sorbati
-210–213 Acido benzoico e benzoati
 kefir e laticello ognuno con ingredienti
+210–213 Acido benzoico e benzoati
 aromatizzanti, bevande a base di latte e di
 prodotti lattieri
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
+
+43
 
 2.12 Siero di latte scotta
 
@@ -3512,8 +3496,6 @@ cioccolato
 
 Osservazioni
 
-43
-
 817.021.22
 
 44
@@ -3568,7 +3550,7 @@ Additivi con rispettivo No E
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per la crosta di formaggio
 commestibile
@@ -3581,12 +3563,12 @@ commestibile
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+45
 
 2.15 Latte in polvere di tutti i tenori di
 materia grassa
-
-BPF
 
 2,5 g/kg
 
@@ -3603,6 +3585,8 @@ solo i seguenti:
 500 Carbonato acido di sodio
 501 Carbonato acido di potassio
 509 Cloruro di calcio
+
+BPF
 
 200 mg/kg, riferito al
 tenore di materia grassa
@@ -3653,8 +3637,6 @@ sostanza secca superiore al
 
 Osservazioni
 
-45
-
 817.021.22
 
 Additivi con rispettivo No E
@@ -3697,14 +3679,13 @@ Quantità massime
 
 5. Olio commestibile, grasso commestibile (art. 98–105 ODerr)
 
+3. Latte e prodotti di latte di altre specie di mammiferi (art. 82 ODerr)
 Sono ammessi gli stessi additivi come per il latte vaccino e i prodotti di latte vaccino.
 Eccezione: nel burro fabbricato a partire da latte ovino e caprino non è ammesso nessun colorante.
 
-3. Latte e prodotti di latte di altre specie di mammiferi (art. 82 ODerr)
-
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per oli e grassi aromatizzati
 
@@ -3729,7 +3710,7 @@ ovino
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 Quantità massime
 
@@ -3759,6 +3740,8 @@ Additivi con rispettivo No E
 472c Mono e digliceridi degli acidi grassi
 alimentari esterificati con acido citrico
 
+47
+
 Margarina di tutti i tenori di materia grassa,
 minarina, grasso da spalmare
 
@@ -3779,8 +3762,6 @@ minarina, grasso da spalmare
 Derrate alimentari
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
-
-47
 
 per un tenore di materia grassa
 di al massimo il 41 %
@@ -3820,15 +3801,16 @@ Osservazioni
 
 817.021.22
 
+Quantità massime
+
+3 g/kg
+10 g/kg
+10 g/kg
+5 g/kg
+4 g/kg
 10 g/kg
 5 g/kg
 10 g/kg
-
-477 Esteri dell’1,2-propandiolo degli acidi grassi
-alimentari
-479b Olio di soia ossidato termicamente con mono
-e digliceridi degli acidi grassi alimentari
-481 Stearoil-2-lattitato di sodio
 10 g/kg
 5 mg/kg
 BPF
@@ -3836,6 +3818,20 @@ BPF
 10 mg/kg
 BPF
 
+Additivi con rispettivo No E
+
+405 Alginato dell’1,2-propandiolo
+432–436, Polisorbati
+473 Sucresteri degli acidi grassi alimentari
+474 Sucrogliceridi
+475 Esteri poliglicerici degli acidi grassi alimentari
+476 Poliricinoleato di poliglicerolo
+477 Esteri dell’1,2-propandiolo degli acidi grassi
+alimentari
+479b Olio di soia ossidato termicamente con mono
+e digliceridi degli acidi grassi alimentari
+481 Stearoil-2-lattitato di sodio
+482 Stearoil-2-lattitato di calcio
 491–495 Esteri di sorbitano con acidi grassi
 959 Neoesperidina DC
 100 Curcumina
@@ -3844,28 +3840,6 @@ BPF
 Estratti di aromi
 Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
-
-482 Stearoil-2-lattitato di calcio
-
-5 g/kg
-4 g/kg
-
-476 Poliricinoleato di poliglicerolo
-
-432–436, Polisorbati
-473 Sucresteri degli acidi grassi alimentari
-474 Sucrogliceridi
-475 Esteri poliglicerici degli acidi grassi alimentari
-
-3 g/kg
-10 g/kg
-10 g/kg
-
-405 Alginato dell’1,2-propandiolo
-
-Quantità massime
-
-Additivi con rispettivo No E
 
 48
 
@@ -3882,7 +3856,7 @@ per insalata
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per un tenore di materia grassa
 inferiore al 60 %;
@@ -3905,7 +3879,9 @@ cuocere al forno
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+49
 
 Derrate alimentari
 
@@ -3967,8 +3943,6 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 per le salse per l’insalata
 
-49
-
 per un tenore di materia grassa
 del 60 % o superiore;
 in caso di impiego combinato
@@ -3983,7 +3957,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 Estratti di aromi
 Aromatizzanti naturali
@@ -4033,7 +4007,7 @@ per le salse per l’insalata
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 Additivi con rispettivo No E
 
@@ -4043,6 +4017,8 @@ Additivi secondo l’allegato 3: nessuno ammesso
 155 Bruno HT
 
 129 Rosso allura AC
+
+51
 
 150 mg/kg come quantità
 aggiunta (valore indicativo); 50mg/kg come quantità residua al momento della
@@ -4061,8 +4037,6 @@ NaNO2
 
 249, 250, Nitrito di potassio e nitrito di sodio
 
-51
-
 per altri prodotti salmistrati,
 prodotti in scatola e foie gras,
 foie gras entier, blocs de foie
@@ -4079,6 +4053,9 @@ essiccati
 reperibile 5 mm sotto la
 superficie
 
+200, 202, 203 Acido sorbico e sorbati
+210–213 Acido benzoico e benzoati
+214–219 Para-idrossibenzoati
 235 Natamicina
 
 per la farcitura di ravioli e
@@ -4102,10 +4079,6 @@ Quantità massime
 
 BPF
 
-200, 202, 203 Acido sorbico e sorbati
-210–213 Acido benzoico e benzoati
-214–219 Para-idrossibenzoati
-
 8.2 Prodotti a base di carne (esclusi i prodotti 200, 202, 203 Acido sorbico e sorbati
 a base di pesce, i crostacei e i molluschi)
 
@@ -4122,7 +4095,7 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 BPF
 
@@ -4165,7 +4138,7 @@ NaN03
 
 251, 252, Nitrato di sodio, nitrato di potassio
 
-473 Sucresteri degli acidi grassi alimentari
+338–341, 343, 450–452 Acido fosforico e fosfati
 
 175 mg/kg come quantità
 residua al momento della
@@ -4175,7 +4148,7 @@ NaNO2
 
 249, 250, Nitrito di potassio e nitrito di sodio
 
-338–341, 343, 450–452 Acido fosforico e fosfati
+473 Sucresteri degli acidi grassi alimentari
 
 Quantità massime
 
@@ -4205,29 +4178,13 @@ per il lardo, salmistrato
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
-20 mg/kg
-100 mg/kg
-BPF
-20 mg/kg
-10 mg/kg
-BPF
-100 mg/kg
-20 mg/kg
-25 mg/kg
-BPF
 200 mg/kg
 250 mg/kg
 
 BPF
 
-100 Curcumina
-120 Cocciniglia
-150a–d Caramello
-160a Caroteni
-160c Estratto di paprica,
-162 Betanina
 120 Cocciniglia
 128 Rosso 2G
 129 Rosso allura AC
@@ -4243,15 +4200,25 @@ Aromatizzanti di trasformazione **
 300–302 Acido ascorbico e ascorbati
 330–333 Acido citrico e citrati
 
+53
+
 1 g/kg
 
 BPF
 
 BPF
 
-5 mg/kg
+100 mg/kg
+20 mg/kg
+25 mg/kg
+BPF
 
-959 Neoesperidina DC
+100 Curcumina
+120 Cocciniglia
+150a–d Caramello
+160a Caroteni
+160c Estratto di paprica,
+162 Betanina
 
 Additivi secondo l’allegato 3: per le preparazioni a
 base di carne macinata fresca preconfezionate risp.
@@ -4259,6 +4226,16 @@ per il foie gras, foie gras entier, e i blocs de foie
 gras sono ammessi solo i seguenti:
 300 Acido ascorbico
 301 Ascorbato di sodio
+
+5 mg/kg
+20 mg/kg
+100 mg/kg
+BPF
+20 mg/kg
+10 mg/kg
+BPF
+
+959 Neoesperidina DC
 
 Quantità massime
 
@@ -4270,8 +4247,6 @@ Additivi con rispettivo No E
 Derrate alimentari
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
-
-53
 
 solo per gelatine di
 rivestimento di prodotti e
@@ -4308,10 +4283,15 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 BPF
 
+500 mg/kg
+
+4 g/kg
+
+338–341, 343, 450–452 Acido fosforico e fosfati
 101 Riboflavine
 140 Clorofille e clorofilline
 141 Complessi cuprici delle clorofille e delle
@@ -4325,13 +4305,6 @@ clorofilline
 170 Carbonato di calcio
 171 Biossido di titanio
 172 Ossidi e idrossidi di ferro
-
-500 mg/kg
-
-4 g/kg
-
-338–341, 343, 450–452 Acido fosforico e fosfati
-
 100 Curcumina
 102 Tartrazina
 104 Giallo di chinolina
@@ -4356,7 +4329,9 @@ Quantità massime
 Additivi con rispettivo No E
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+55
 
 BPF
 
@@ -4409,8 +4384,6 @@ Derrate alimentari
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Osservazioni
-
-55
 
 817.021.22
 
@@ -4469,7 +4442,7 @@ Additivi con rispettivo No E
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per le uova di pesce
 
@@ -4489,7 +4462,9 @@ per lo storione (caviale)
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+57
 
 8.6 Prodotti a base di pesce, eccetto i pesci
 salati o essiccati
@@ -4550,13 +4525,9 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-per Surimi
-
-per pasta di pesce
-
-57
-
 per conserve e semiconserve
+per pasta di pesce
+per Surimi
 
 per le aringhe e gli spratti
 marinati
@@ -4576,7 +4547,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 ** per Surimi
 
@@ -4646,7 +4617,9 @@ Quantità massime
 
 Additivi con rispettivo No E
 
-O sugli additivi
+817.021.22
+
+59
 
 8.7 Pesci, salati o essiccati
 
@@ -4704,13 +4677,10 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 per i pesci affumicati
 
+per i merluzzi (Gadidae)
 per i pesci affumicati
 
-per i merluzzi (Gadidae)
-
 Osservazioni
-
-59
 
 817.021.22
 
@@ -4721,7 +4691,7 @@ anche congelati o surgelati
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 75 mg/kg
 
@@ -4787,7 +4757,7 @@ per i pesci affumicati
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 BPF
 
@@ -4802,6 +4772,8 @@ BPF
 966 Lattitolo
 967 Xilitolo
 
+61
+
 200 mg/kg
 300 mg/kg
 160 mg/kg
@@ -4809,7 +4781,6 @@ BPF
 
 BPF
 
-385 EDTA di calcio disodico
 950 Acesulfame K
 951 Aspartame
 954 Saccarina e i suoi sali
@@ -4834,6 +4805,7 @@ clorofilline
 75 mg/kg
 
 338–341, 343, 450–452 Acido fosforico e fosfati
+385 EDTA di calcio disodico
 
 5 g/kg
 
@@ -4853,10 +4825,7 @@ per le paste
 per le marinate agrodolci
 
 in conserve
-
 in conserve
-
-61
 
 solo se congelati o surgelati e
 nella pasta di crostacei
@@ -4874,7 +4843,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 6 g/kg
 
@@ -4940,7 +4909,9 @@ per le paste
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+63
 
 Derrate alimentari
 
@@ -4996,8 +4967,6 @@ per i crostacei
 per i crostacei
 
 Osservazioni
-
-63
 
 817.021.22
 
@@ -5059,7 +5028,7 @@ alimentari
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per i prodotti essiccati
 
@@ -5068,7 +5037,9 @@ come conserve
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+65
 
 9.2 Gelatine
 
@@ -5076,62 +5047,59 @@ Derrate alimentari
 
 BPF
 
+101 Riboflavine
+140 Clorofille e clorofilline
+141 Complessi cuprici delle clorofille e delle
+clorofilline
+150a–d Caramello
+153 Carbone vegetale
+160a Caroteni
+160c Estratto di paprica
+162 Betanina
+163 Antociani
+170 Carbonato di calcio
+171 Biossido di titanio
+172 Ossidi e idrossidi di ferro
+
 BPF
 
 Estratti di aromi
 Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Aromatizzanti di trasformazione
-
-101 Riboflavine
-140 Clorofille e clorofilline
-141 Complessi cuprici delle clorofille e delle
-clorofilline
-150a–d Caramello
-153 Carbone vegetale
-160a Caroteni
-160c Estratto di paprica
-162 Betanina
-163 Antociani
-170 Carbonato di calcio
-171 Biossido di titanio
-172 Ossidi e idrossidi di ferro
+1 g/kg
+500 mg/kg
 
 BPF
 
-101 Riboflavine
-140 Clorofille e clorofilline
-141 Complessi cuprici delle clorofille e delle
-clorofilline
-150a–d Caramello
-153 Carbone vegetale
-160a Caroteni
-160c Estratto di paprica
-162 Betanina
-163 Antociani
-170 Carbonato di calcio
-171 Biossido di titanio
-172 Ossidi e idrossidi di ferro
-
-1 g/kg
-500 mg/kg
+200, 202, 203 Acido sorbico e sorbati
+210-213 Acido benzoico e benzoati
 
 10 mg/kg
 
 900 Dimetilpolisilossano
 
-200, 202, 203 Acido sorbico e sorbati
-210-213 Acido benzoico e benzoati
-
 Quantità massime
+
+101 Riboflavine
+140 Clorofille e clorofilline
+141 Complessi cuprici delle clorofille e delle
+clorofilline
+150a–d Caramello
+153 Carbone vegetale
+160a Caroteni
+160c Estratto di paprica
+162 Betanina
+163 Antociani
+170 Carbonato di calcio
+171 Biossido di titanio
+172 Ossidi e idrossidi di ferro
 
 Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Osservazioni
-
-65
 
 817.021.22
 
@@ -5150,21 +5118,6 @@ BPF
 
 BPF
 
-BPF
-
-101 Riboflavine
-140 Clorofille e clorofilline
-141 Complessi cuprici delle clorofille e delle
-clorofilline
-150a–d Caramello
-153 Carbone vegetale
-160a Caroteni
-160c Estratto di paprica
-162 Betanina
-163 Antociani
-170 Carbonato di calcio
-171 Biossido di titanio
-172 Ossidi e idrossidi di ferro
 Estratti di aromi
 Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
@@ -5178,12 +5131,14 @@ seguente:
 
 500 mg/kg
 
-30g/kg
-
-551–556, 559 Biossido di silicio e silicati
+BPF
 
 200, 202, 203 Acido sorbico e sorbati
 210-213 Acido benzoico e benzoati
+
+30g/kg
+
+551–556, 559 Biossido di silicio e silicati
 
 200 mg/kg, riferito al
 tenore di materia grassa
@@ -5192,40 +5147,6 @@ tenore di materia grassa
 
 Quantità massime
 
-310–312 Gallati
-320 BHA
-
-10. Condimenti, brodi, minestre, salse (art. 129-131 ODerr)
-
-Additivi con rispettivo No E
-
-Derrate alimentari
-
-817.021.22
-
-per i prodotti liquidi, tranne
-come conserve
-
-Osservazioni
-
-O sugli additivi
-
-Derrate alimentari
-
-3 g/kg
-5 g/kg
-1 g/kg
-2 g/kg
-10 mg/kg
-
-BPF
-
-338–341, 343, 450–452 Acido fosforico e fosfati
-363 Acido succinico
-432–436 Polisorbati
-473 Sucresteri degli acidi grassi alimentari
-474 Sucrogliceridi
-900 Dimetilpolisilossano
 101 Riboflavine
 140 Clorofille e clorofilline
 141 Complessi cuprici delle clorofille e delle
@@ -5240,13 +5161,27 @@ clorofilline
 171 Biossido di titanio
 172 Ossidi e idrossidi di ferro
 
-50 mg/kg
-
-200 mg/kg, riferito al
-tenore di materia grassa
-
 310–312 Gallati
 320 BHA
+
+10. Condimenti, brodi, minestre, salse (art. 129-131 ODerr)
+
+Additivi con rispettivo No E
+
+Derrate alimentari
+
+O sugli additivi
+
+per i prodotti liquidi, tranne
+come conserve
+
+Osservazioni
+
+817.021.22
+
+67
+
+Derrate alimentari
 
 100 Curcumina
 102 Tartrazina
@@ -5258,6 +5193,46 @@ tenore di materia grassa
 129 Rosso allura AC
 131 Blu patentato V
 132 Indigotina
+
+50 mg/kg
+
+BPF
+
+2 g/kg
+
+473 Sucresteri degli acidi grassi alimentari
+474 Sucrogliceridi
+10 mg/kg
+
+3 g/kg
+5 g/kg
+1 g/kg
+
+338–341, 343, 450–452 Acido fosforico e fosfati
+363 Acido succinico
+432–436 Polisorbati
+
+900 Dimetilpolisilossano
+
+200 mg/kg, riferito al
+tenore di materia grassa
+
+310–312 Gallati
+320 BHA
+
+101 Riboflavine
+140 Clorofille e clorofilline
+141 Complessi cuprici delle clorofille e delle
+clorofilline
+150a–d Caramello
+153 Carbone vegetale
+160a Caroteni
+160c Estratto di paprica
+162 Betanina
+163 Antociani
+170 Carbonato di calcio
+171 Biossido di titanio
+172 Ossidi e idrossidi di ferro
 
 Quantità massime
 
@@ -5273,8 +5248,6 @@ per i prodotti essiccati
 
 Osservazioni
 
-67
-
 817.021.22
 
 68
@@ -5283,7 +5256,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 2 g/kg
 
@@ -5352,7 +5325,9 @@ inferiore al 60 %
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+69
 
 Derrate alimentari
 
@@ -5412,47 +5387,35 @@ per le salse emulsionate
 
 Osservazioni
 
-69
-
 817.021.22
-
-70
-
-11.3 Amido
-
-11.2 Farina
-
-11.1 Orzo perlato
-
-220–224, 226–228 Anidride solforosa e solfiti
-
-30 mg/kg
-
-Additivi secondo l’allegato 3: nessuno ammesso
-
-220–224, 226–228 Anidride solforosa e solfiti
-
-BPF
-
-Additivi secondo l’allegato 3: è ammesso solo il
-seguente:
-920 L-Cisteina
-
-50 mg/kg
 
 2,5 g/kg
 
 338–341, 343, 450–452 Acido fosforico e fosfati
+Additivi secondo l’allegato 3: è ammesso solo il
+seguente:
+920 L-Cisteina
+
+70
+
+50 mg/kg
+30 mg/kg
 
 220–224, 226–228 Anidride solforosa e solfiti
+220–224, 226–228 Anidride solforosa e solfiti
+Additivi secondo l’allegato 3: nessuno ammesso
+
+BPF
 
 20 g/kg
 
-30 mg/kg
-
 338–341, 343, 450–452 Acido fosforico e fosfati
 
-Additivi secondo l’allegato 3: nessuno ammesso
+11.2 Farina
+
+11.3 Amido
+
+30 mg/kg
 
 BPF
 
@@ -5478,10 +5441,13 @@ Quantità massime
 Additivi con rispettivo No E
 
 11. Cereali, leguminose, prodotti di macinazione (art. 132–142 ODerr)
+11.1 Orzo perlato
+220–224, 226–228 Anidride solforosa e solfiti
+Additivi secondo l’allegato 3: nessuno ammesso
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per il sago
 
@@ -5497,9 +5463,11 @@ esclusa
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 Additivi con rispettivo No E
+
+71
 
 11.5 Cereali a preparazione istantanea
 (cereali a cottura rapida)
@@ -5581,8 +5549,6 @@ con aroma di frutta
 
 Osservazioni
 
-71
-
 817.021.22
 
 200, 202, 203 Acido sorbico e sorbati
@@ -5598,19 +5564,6 @@ Additivi con rispettivo No E
 
 12.1 Pane normale, pane speciale
 
-3 g/kg
-2 g/kg
-1 g/kg
-3 g/kg
-4 g/kg
-
-280–283, Acido propionico e propionati
-280–283, Acido propionico e propionati
-280–283 Acido propionico e propionati
-481 Stearoil-2-lattitato di sodio
-482 Stearoil-2-lattitato di calcio
-483 Tartrato di stearile
-
 260 Acido acetico
 261–263 Acetati
 270, 325–327 Acido lattico e lattati
@@ -5621,12 +5574,32 @@ Additivi con rispettivo No E
 
 BPF
 
+4 g/kg
+
+483 Tartrato di stearile
+Additivi secondo l’allegato 3: per il pane normale
+sono ammessi solo i seguenti:
+
+1 g/kg
+
+2 g/kg
+
+280–283, Acido propionico e propionati
+
+3 g/kg
+
+3 g/kg
+
+280–283, Acido propionico e propionati
+
+481 Stearoil-2-lattitato di sodio
+482 Stearoil-2-lattitato di calcio
+
 12 g/kg
 
 Etanolo
 
-Additivi secondo l’allegato 3: per il pane normale
-sono ammessi solo i seguenti:
+280–283 Acido propionico e propionati
 
 2 g/kg
 
@@ -5644,7 +5617,7 @@ Quantità massime
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per il pane speciale
 
@@ -5662,14 +5635,14 @@ per il pane speciale
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+73
 
 12.2 Prodotti da forno, da pasticceria e da
 biscotteria
 
 Derrate alimentari
-
-5 g/kg
 
 10 g/kg
 5 g/kg
@@ -5680,17 +5653,9 @@ alimentari
 481 Stearoil-2-lattitato di sodio
 482 Stearoil-2-lattitato di calcio
 
-200 mg/kg, riferito al
-tenore di materia grassa
+5 g/kg
 
-310–312 Gallati
-320 BHA
 6 g/kg
-
-2 g/kg
-
-280–283 Acido propionico e propionati
-
 2,5 g/kg*
 2 g/kg*
 20 g/kg
@@ -5699,10 +5664,6 @@ tenore di materia grassa
 5 g/kg*
 3g/kg
 10 g/kg
-
-50 mg/kg
-
-220–224, 226–228 Anidride solforosa e solfiti
 
 297 Acido fumarico
 355–357 Acido adipico e adipati
@@ -5714,11 +5675,22 @@ tenore di materia grassa
 473 Sucresteri degli acidi grassi alimentari
 474 Sucrogliceridi
 
+200 mg/kg, riferito al
+tenore di materia grassa
+
+310–312 Gallati
+320 BHA
+Etanolo
+
+50 mg/kg
+2 g/kg
+
+280–283 Acido propionico e propionati
+
 2 g/kg
 
 200, 202, 203 Acido sorbico e sorbati
-
-Etanolo
+220–224, 226–228 Anidride solforosa e solfiti
 
 2 g/kg
 
@@ -5749,8 +5721,6 @@ dell’acqua superiore a 0,65
 
 per i biscotti duri
 
-73
-
 per i prodotti da pasticceria
 con attività dell’acqua superiore a 0,65
 
@@ -5765,7 +5735,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 BPF
 10 mg/kg
@@ -5828,7 +5798,9 @@ per i prodotti da pasticceria
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+75
 
 12.3 Spuntini
 
@@ -5903,8 +5875,6 @@ da pasticceria
 e la decorazione di
 pro dotti da pasticceria
 
-75
-
 **per i prodotti da pasticceria
 
 Osservazioni
@@ -5915,7 +5885,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 5 g/kg
 5 g/kg
@@ -5992,7 +5962,9 @@ cereali o di patate
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+77
 
 12.4 Impasti
 
@@ -6056,8 +6028,6 @@ o di amido
 
 Osservazioni
 
-77
-
 817.021.22
 
 78
@@ -6066,11 +6036,6 @@ Budini, creme
 
 14. Budini, creme (art. 150–151 ODerr)
 
-Lievito di panetteria
-
-491-495 Esteri di sorbitano con acidi grassi
-
-6 g/kg
 5 g/kg
 6 g/kg
 3 g/kg
@@ -6082,30 +6047,27 @@ Lievito di panetteria
 
 355–357 Acido adipico e adipati
 
-405 Alginato dell’1,2-propandiolo
-
 6 g/kg
-
-355–357 Acido adipico e adipati
-
-363 Acido succinico
 
 3 g/kg
 7 g/kg
+6 g/kg
 
 338–341, 343, 450–452 Acido fosforico e fosfati
+338–341, 343, 450–452 Acido fosforico e fosfati
+355–357 Acido adipico e adipati
+
+363 Acido succinico
 
 4 g/kg
 
 297 Acido fumarico
 
-338–341, 343, 450–452 Acido fosforico e fosfati
+405 Alginato dell’1,2-propandiolo
 
 3 mg/kg
 
 234 Nisina
-
-Additivi secondo l’allegato 3: nessuno ammesso
 
 BPF
 
@@ -6119,10 +6081,13 @@ Quantità massime
 Additivi con rispettivo No E
 
 13. Lievito di panetteria (art. 148–149 ODerr)
+Lievito di panetteria
+491-495 Esteri di sorbitano con acidi grassi
+Additivi secondo l’allegato 3: nessuno ammesso
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per i ripieni, le glassature e i
 rivestimenti
@@ -6131,9 +6096,8 @@ per i prodotti con frutta o
 aroma di frutta e i prodotti in
 polvere
 
-per i prodotti simili a gelatine
-
 per i prodotti in polvere
+per i prodotti simili a gelatine
 
 per i prodotti simili a
 gelatine, i prodotti con
@@ -6150,7 +6114,9 @@ cotto al forno
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+79
 
 Derrate alimentari
 
@@ -6207,44 +6173,31 @@ sapidità
 
 Osservazioni
 
-79
-
 817.021.22
 
 80
 
-Paste alimentari
+per le paste alimentari fresche
 
-15. Paste alimentari (art. 152–154 ODerr)
-
-Derrate alimentari
-
-817.021.22
+BPF
 
 400 mg/kg di sostanza
 secca
 
 Etilvanillina
 
-Additivi secondo l’allegato 3: per le paste alimentari secche non ne è ammesso nessuno e per le paste
-alimentari fresche sono ammessi solo i seguenti:
-270 Acido lattico
-300 Acido ascorbico
-301 Ascorbato di sodio
-322 Lecitina
-330 Acido citrico
-334 Acido tartarico
-
-BPF
-
-2 g/kg
+per le tagliatelle
 
 200 mg/kg di sostanza
 secca
 
 Etilmaltolo
 
-338–341, 343, 450–452 Acido fosforico e fosfati
+Osservazioni
+
+817.021.22
+
+2 g/kg
 
 BPF
 
@@ -6274,55 +6227,42 @@ Aromatizzanti identici a quelli naturali
 
 Additivi con rispettivo No E
 
-per le paste alimentari fresche
-
-per le tagliatelle
-
-Osservazioni
-
-O sugli additivi
-
-17.1 Alimenti speciali, in generale
-(esclusi i prodotti menzionati qui appresso)
-
-17. Alimenti speciali (art. 165–184c ODerr)
-
-Ovoprodotti
-
-16. Uova, ovoprodotti (art. 155–164 ODerr)
+15. Paste alimentari (art. 152–154 ODerr)
+Paste alimentari
+338–341, 343, 450–452 Acido fosforico e fosfati
+Additivi secondo l’allegato 3: per le paste alimentari secche non ne è ammesso nessuno e per le paste
+alimentari fresche sono ammessi solo i seguenti:
+270 Acido lattico
+300 Acido ascorbico
+301 Ascorbato di sodio
+322 Lecitina
+330 Acido citrico
+334 Acido tartarico
 
 Derrate alimentari
 
-338–341, 343, 450–452 Acido fosforico e fosfati
+O sugli additivi
 
-5 g/kg
-
-BPF
-
-1505 Citrato di trietile
-
-Oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di
-tipo comparabile (inclusi gli additivi secondo
-l’allegato 3) sono ammessi i seguenti additivi:
-
+10 g/kg
 1 g/kg
 30 mg /kg, calcolato come
 alluminio
-
-10 g/kg
+BPF
 
 338–341, 343, 450–452 Acido fosforico e fosfati
-
+475 Esteri poliglicerici degli acidi grassi alimentari
 520–523 Alluminiosolfati
+
+81
+
+5 g/kg
 
 5 g/kg
 
 200, 202, 203 Acido sorbico e sorbati
 210–213 Acido benzoico e benzoati
 
-475 Esteri poliglicerici degli acidi grassi alimentari
+1505 Citrato di trietile
 
 1 g/kg
 
@@ -6334,6 +6274,21 @@ Quantità massime
 575 Glucono-delta-lattone
 
 Additivi con rispettivo No E
+
+17. Alimenti speciali (art. 165–184c ODerr)
+17.1 Alimenti speciali, in generale
+Oltre agli additivi ammessi nelle derrate alimentari
+(esclusi i prodotti menzionati qui appresso) normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di
+tipo comparabile (inclusi gli additivi secondo
+l’allegato 3) sono ammessi i seguenti additivi:
+338–341, 343, 450–452 Acido fosforico e fosfati
+
+Ovoprodotti
+
+16. Uova, ovoprodotti (art. 155–164 ODerr)
+
+Derrate alimentari
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
@@ -6355,8 +6310,6 @@ surgelati
 
 Osservazioni
 
-81
-
 817.021.22
 
 82
@@ -6367,7 +6320,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 BPF
 
@@ -6385,15 +6338,15 @@ clorofilline
 171 Biossido di titanio
 172 Ossidi e idrossidi di ferro
 
-Additivi secondo l’allegato 3: nessuno ammesso
-
 410 Farina di semi di carrube
 412 Farina di semi di guar
 
+Additivi secondo l’allegato 3: nessuno ammesso
 Oltre agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile (inclusi gli additivi
 secondo l’allegato 3) sono ammessi i seguenti
 additivi:
+
 BPF
 
 20 mg/kg, calcolato come
@@ -6416,15 +6369,7 @@ Quantità massime
 Additivi con rispettivo No E
 Osservazioni
 
-O sugli additivi
-
-per i generi di confetteria a
-base di frutti essiccati, il
-cioccolato e i dolciumi
-
-1 g/kg risp. 1 g/l
-
-500 mg/kg
+817.021.22
 
 83
 
@@ -6436,8 +6381,15 @@ da spalmare sul pane, le
 bevande istantanee e quelle
 già pronte
 per i gelati
+per i generi di confetteria a
+base di frutti essiccati, il
+cioccolato e i dolciumi
 
 1,2 g/kg
+
+1 g/kg risp. 1 g/l
+
+500 mg/kg
 
 950 Acesulfame K
 
@@ -6500,7 +6452,7 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 951 Aspartame
 
@@ -6557,7 +6509,9 @@ Osservazioni
 
 Quantità massime
 
-O sugli additivi
+817.021.22
+
+85
 
 Derrate alimentari
 
@@ -6569,23 +6523,14 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-per i generi di confetteria a
-base di frutti essiccati, il
-cioccolato e i dolciumi
-per i generi di confetteria a
-base di amido
-
-300 mg/kg
-
-85
-
 per i dessert, i gelati, le
 preparazioni a base di latte o
 di prodotti lattieri, le preparazioni di frutti e di ortaggi
 
 250 mg/kg
 
-500 mg/kg
+per i generi di confetteria a
+base di amido
 
 per le bevande analcoliche a
 base di succo di frutta, di latte,
@@ -6594,8 +6539,7 @@ aromatizzata
 
 400 mg/l
 
-per le bevande istantanee e
-quelle già pronte
+300 mg/kg
 
 per i generi di confetteria,
 il cioccolato, i prodotti
@@ -6604,20 +6548,29 @@ pane e i dolciumi
 
 500 mg/kg
 
-1 g/l
+per i generi di confetteria a
+base di frutti essiccati, il
+cioccolato e i dolciumi
 
-per i prodotti di pasticceria
 per le conserve di frutta, le
 confetture, le gelatine, le
 marmellate, le bevande
 istantanee e quelle già pronte
 
+1 g/kg risp. 1 g/l
+
+500 mg/kg
+
 per le minestre
 per la birra
+per i prodotti di pasticceria
 
 110 mg/l
 25 mg/l
 1,6 g/kg
+
+per le bevande istantanee e
+quelle già pronte
 
 per le bevande analcoliche
 a base di succo di frutta,
@@ -6626,7 +6579,7 @@ odi acqua aromatizzata
 
 600 mg/l
 
-1 g/kg risp. 1 g/l
+1 g/l
 
 Osservazioni
 
@@ -6638,7 +6591,7 @@ Quantità massime
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 959 Neoesperidina DC
 
@@ -6702,7 +6655,9 @@ Osservazioni
 
 Quantità massime
 
-O sugli additivi
+817.021.22
+
+87
 
 Oltre agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile risp. in deroga agli
@@ -6750,8 +6705,6 @@ per la birra
 
 10 mg/l
 
-87
-
 per le confetture, le gelatine,
 marmellate e i prodotti da
 spalmare sul pane a base di
@@ -6777,7 +6730,7 @@ Quantità massime
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per le caramelle molto piccole
 per rinfrescare l’alito
@@ -6800,7 +6753,6 @@ per i gelati
 per i dolciumi, i generi di
 confetteria e il cioccolato
 
-30 g/kg
 BPF
 
 2,5 g/kg
@@ -6813,7 +6765,6 @@ BPF
 800 mg/kg
 500 mg/kg
 
-927b Carbammide
 420 Sorbitolo
 421 Mannitolo
 953 Isomalto
@@ -6822,13 +6773,14 @@ BPF
 967 Xilitolo
 950 Acesulfame K
 
+per il marzapane e il persipan
 per la gomma da masticare
 
-per il marzapane e il persipan
-
 1g/kg
+30 g/kg
 
 200, 202, 203 Acido sorbico e sorbati
+927b Carbammide
 
 Osservazioni
 
@@ -6836,7 +6788,9 @@ Quantità massime
 
 Additivi con rispettivo No E
 
-O sugli additivi
+817.021.22
+
+89
 
 Derrate alimentari
 
@@ -6846,6 +6800,11 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
+per la gomma da masticare
+per i generi di confetteria, il
+cioccolato, le pastiglie per
+rinfrescare la gola fortemente
+aromatizzate
 per i prodotti di pasticceria
 per i dessert, le preparazioni a
 base di latte o di prodotti
@@ -6859,21 +6818,13 @@ di fibre e almeno il 20 % di
 crusca per i gelati
 per i gelati
 
+5.5 g/kg
+2 g/kg risp. 2 g/l
+
 1,7 g/kg
 1 g/kg
 
 800 mg/kg
-
-89
-
-per la gomma da masticare
-per i generi di confetteria, il
-cioccolato, le pastiglie per
-rinfrescare la gola fortemente
-aromatizzate
-
-5.5 g/kg
-2 g/kg risp. 2 g/l
 
 per le bevande analcoliche a
 base di succo di frutta, di latte
@@ -6905,7 +6856,7 @@ Quantità massime
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 954 Saccarina e i suoi sali
 
@@ -6913,11 +6864,7 @@ Derrate alimentari
 
 Additivi con rispettivo No E
 
-per le bevande istantanee e
-quelle già pronte
 per la gomma da masticare
-
-1,2 g/kg
 
 per i dessert, le preparazioni
 a base di latte o di prodotti
@@ -6926,7 +6873,7 @@ di frutti e di ortaggi
 
 250 mg/kg
 
-1 g/l
+1,2 g/kg
 
 per le bevande analcoliche a
 base di succo di frutta, di latte,
@@ -6935,8 +6882,8 @@ aromatizzata
 
 400 mg/l
 
-per le caramelle molto
-piccole per rinfrescare l’alito
+per le bevande istantanee e
+quelle già pronte
 
 per i dolciumi, i generi di
 confetteria, il cioccolato,
@@ -6944,9 +6891,8 @@ i prodotti da spalmare sul pane
 
 500 mg/kg
 
-3 g/kg
+1 g/l
 
-per la gomma da masticare
 per le conserve di frutta, le
 confetture, le gelatine, le
 marmellate, le bevande
@@ -6954,10 +6900,16 @@ istantanee e quelle già pronte
 
 1 g/kg risp. 1 g/l
 
+per le caramelle molto
+piccole per rinfrescare l’alito
+
 per i prodotti di pasticceria
+per la gomma da masticare
 
 1,6 g/kg
 1,5 g/kg
+
+3 g/kg
 
 per le caramelle molto piccole
 per rinfrescare l’alito
@@ -6976,7 +6928,9 @@ Osservazioni
 
 Quantità massime
 
-O sugli additivi
+817.021.22
+
+91
 
 Derrate alimentari
 
@@ -6986,12 +6940,6 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-per le conserve di frutta, le
-preparazioni di frutti e di
-ortaggi, le confetture, le
-gelatine, le marmellate, i
-prodotti da spalmare sul pane
-per i prodotti di pasticceria
 per i dessert, le preparazioni a
 base di latte o di prodotti
 lattieri, gelati, i prodotti a base
@@ -7003,40 +6951,45 @@ a base di succo di frutta,
 di latte, di prodotti lattieri
 o di acqua aromatizzata
 
-200 mg/kg
-
 170 mg/kg
 100 mg/kg
 
 80 mg/l
 
-91
-
 per i dolciumi, la gomma da
 masticare, i prodotti di confetteria a base di frutti essiccati,
 per il cioccolato e i gelati
 
-per i generi di confetteria a
-base di amido
+per i prodotti di pasticceria
 
-300 mg/kg
+200 mg/kg
 
 50 mg/kg
 
-per i dolciumi, i generi di
-confetteria a base di frutti
-essiccati e per il cioccolato
+per le conserve di frutta, le
+preparazioni di frutti e di
+ortaggi, le confetture, le
+gelatine, le marmellate, i
+prodotti da spalmare sul pane
 
-500 mg/kg
+300 mg/kg
 
 per le bevande istantanee e
 quelle già pronte
 
-per coni e le cialde da gelato
+per i generi di confetteria a
+base di amido
 
-800 mg/kg
+500 mg/kg
 
 100 mg/l
+
+per coni e le cialde da gelato
+per i dolciumi, i generi di
+confetteria a base di frutti
+essiccati e per il cioccolato
+
+800 mg/kg
 
 Osservazioni
 
@@ -7048,7 +7001,7 @@ Quantità massime
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per la gomma da masticare, le
 caramelle molto piccole per
@@ -7102,7 +7055,9 @@ Quantità massime
 
 Additivi con rispettivo No E
 
-O sugli additivi
+817.021.22
+
+93
 
 5 g/kg
 1 g/kg
@@ -7115,6 +7070,9 @@ O sugli additivi
 100 mg/kg
 BPF
 
+475 Esteri poliglicerici degli acidi grassi alimentari
+477 Esteri dell’1,2-propandiolo degli acidi grassi
+alimentari
 481 Stearoil-2-lattitato di sodio
 482 Stearoil-2-lattitato di calcio
 491–495 Esteri di sorbitano con acidi grassi
@@ -7134,20 +7092,11 @@ BPF
 
 473 Sucresteri degli acidi grassi alimentari
 474 Sucrogliceridi
-477 Esteri dell’1,2-propandiolo degli acidi grassi
-alimentari
-
-1,2 g/kg
-1 g/kg
-
-475 Esteri poliglicerici degli acidi grassi alimentari
-
-5 g/kg
 
 1,5 g/kg
-
-405 Alginato dell’1,2-propandiolo
-432–436, Polisorbati
+5 g/kg
+1,2 g/kg
+1 g/kg
 
 Oltre agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile risp. in deroga agli
@@ -7162,6 +7111,8 @@ l’allegato 3) sono ammessi i seguenti additivi:
 Quantità massime
 
 338–341, 343, 450–452 Acido fosforico e fosfati
+405 Alginato dell’1,2-propandiolo
+432–436, Polisorbati
 
 Additivi con rispettivo No E
 
@@ -7171,15 +7122,13 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Osservazioni
 
-93
-
 817.021.22
 
 94
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 50 mg/kg
 
@@ -7222,7 +7171,7 @@ Quantità massime
 Additivi con rispettivo No E
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 Additivi con rispettivo No E
 Quantità massime
@@ -7231,43 +7180,39 @@ Osservazioni
 
 817.021.22
 
+95
+
 17.7.1 Alimenti per lattanti e alimenti di
 proseguimento
+
+per quanto concerne il
+fosforo secondo le quantità
+massime stabilite nell’allegato 2 risp. 4 ODerr
+1 g/l da soli o combinati e
+per quanto concerne il
+fosforo, sodio e potassio
+secondo le quantità massime stabilite nell’allegato 2
+risp. 4 ODerr
+120 mg/l1
 
 BPF
 10 mg/l
 10 mg/l
 10 mg/l
 
-304 Palmitato di L-ascorbile
-306–309 Tocoferoli
-
-120 mg/l1
-
-473 Sucresteri degli acidi grassi alimentari
-
-304 Esteri dell’acido ascorbico con acidi grassi
-
-1 g/l da soli o combinati e
-per quanto concerne il
-fosforo, sodio e potassio
-secondo le quantità massime stabilite nell’allegato 2
-risp. 4 ODerr
+338 Acido fosforico
 
 339 Fosfati di sodio
 340 Fosfati di potassio
 
+473 Sucresteri degli acidi grassi alimentari
+
 Additivi secondo l’allegato 3: sono ammessi solo
 i seguenti:
 270 L (+) Acido lattico
-
-per quanto concerne il
-fosforo secondo le quantità
-massime stabilite nell’allegato 2 risp. 4 ODerr
-
-338 Acido fosforico
-
-95
+304 Esteri dell’acido ascorbico con acidi grassi
+304 Palmitato di L-ascorbile
+306–309 Tocoferoli
 
 per alimenti di proseguimento
 
@@ -7298,15 +7243,20 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
+per i prodotti in polvere
 per i prodotti liquidi, a condizione che contengano proteine, peptidi o amminoacidi
 parzialmente idrolizzati e che
 corrispondano alle condizioni
 stabilite nell’allegato 5 ODerr
 per gli alimenti di proseguimento
 2 se viene aggiunta più di
+una di queste sostanze la
+loro quota parte percentuale
+viene ridotta
 
+4 g/l1
 7,5 g/l1
 9 g/l1
 
@@ -7314,6 +7264,7 @@ per gli alimenti di proseguimento
 1 g/l 2
 1 g/l 2
 
+471 Mono e digliceridi degli acidi grassi alimentari
 472c Mono e digliceridi degli acidi grassi
 alimentari esterificati con acido citrico
 472c Mono e digliceridi degli acidi grassi
@@ -7322,16 +7273,6 @@ limentari esterificati con acido citrico
 407 Carragenina
 410 Farina di semi di carrube
 412 Farina di semi di guar
-
-una di queste sostanze la
-loro quota parte percentuale
-viene ridotta
-
-per i prodotti in polvere
-
-4 g/l1
-
-471 Mono e digliceridi degli acidi grassi alimentari
 
 una di queste sostanze la
 loro quota parte percentuale
@@ -7361,7 +7302,9 @@ Quantità massime
 
 Additivi con rispettivo No E
 
-O sugli additivi
+817.021.22
+
+97
 
 17.7.2 Alimenti di complemento a base
 di cereali e altri alimenti di complemento
@@ -7369,6 +7312,16 @@ per lattanti e bambini in tenera età
 
 Derrate alimentari
 
+Quantità massime
+
+1 g/l
+
+5 g/l
+BPF
+BPF
+1 g/kg
+1 g/kg
+1 g/kg
 5 g/kg*
 
 2 g/kg
@@ -7376,6 +7329,18 @@ Derrate alimentari
 BPF
 
 300 mg/kg
+
+Additivi con rispettivo No E
+
+412 Farina di semi di guar
+
+440 Pectine
+Estratto di vaniglia
+Vanillina
+338 Acido fosforico
+339–341 Fosfati
+341 Fosfati di calcio
+450 Difosfato disodico
 
 551 Biossido di silicio
 Additivi secondo l’allegato 3: sono ammessi
@@ -7386,34 +7351,6 @@ solo i seguenti:
 296 Acido L (+)-malico
 300–302 Acido ascorbico e ascorbati
 
-BPF
-BPF
-
-Estratto di vaniglia
-Vanillina
-
-450 Difosfato disodico
-
-5 g/l
-
-440 Pectine
-
-1 g/kg
-1 g/kg
-1 g/kg
-
-1 g/l
-
-412 Farina di semi di guar
-
-338 Acido fosforico
-339–341 Fosfati
-341 Fosfati di calcio
-
-Quantità massime
-
-Additivi con rispettivo No E
-
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
 per le bevande, i succhi e
@@ -7421,8 +7358,6 @@ prodotti a base di frutta e di
 ortaggi
 
 per la correzione del pH
-
-97
 
 per sostanze secche a base di
 cereali
@@ -7450,7 +7385,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 500 mg/kg
 10 g/kg
@@ -7463,13 +7398,13 @@ Derrate alimentari
 440 Pectine
 
 BPF
-BPF
 
 5 g/kg*
 
 334–336, 354 Acido L (+)-tartarico e tartrati
 575 Glucono-delta-lattone
 
+BPF
 BPF
 
 BPF
@@ -7538,38 +7473,24 @@ biscottate
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+99
 
 17.8 Alimenti per persone con un elevato
 fabbisogno nutritivo o energetico
 
 Derrate alimentari
 
-BPF
-
-500 mg/kg
-350 mg/l
-2 g/kg
-600 mg/kg
-500 mg/kg
-400 mg/l
-500 mg/kg
-80 mg/l
-100 mg/kg
-50 mg/l
-
-950 Acesulfame K
-951 Aspartame
-952 Ciclamato e i suei sali
-954 Saccarina e i suoi sali
 959 Neoesperidina DC
 
-BPF
-BPF
+954 Saccarina e i suoi sali
 
-50 g/kg
+952 Ciclamato e i suei sali
 
-Quantità massime
+951 Aspartame
+
+950 Acesulfame K
 
 420 Sorbitolo
 421 Mannitolo
@@ -7578,16 +7499,14 @@ Quantità massime
 966 Lattitolo
 967 Xilitolo
 
-Sono ammessi i soguenti edulcoranti:
-
+Estratto di vaniglia
+Vanillina
 oltre agli additivi secondo l’allegato 3 sono
 ammessi pure quegli additivi dell’allegato 1
 che sono permessi sia in generale in alimenti
 speciali o in un prodotto normale (p.es. limonata)
 paragonabile all’alimento.
-
-Estratto di vaniglia
-Vanillina
+Sono ammessi i soguenti edulcoranti:
 
 1404 Amido ossidato
 1410 Fosfato di monoamido
@@ -7601,24 +7520,38 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-per prodotti solidi
-per i prodotti liquidi
+500 mg/kg
+350 mg/l
+2 g/kg
+600 mg/kg
+500 mg/kg
+400 mg/l
+500 mg/kg
+80 mg/l
+100 mg/kg
+50 mg/l
+
+BPF
+
+BPF
+BPF
+
+50 g/kg
+
+Quantità massime
 
 per prodotti solidi
 per i prodotti liquidi
-
 per prodotti solidi
 per i prodotti liquidi
-
 per prodotti solidi
 per i prodotti liquidi
-
+per prodotti solidi
+per i prodotti liquidi
 per prodotti solidi
 per i prodotti liquidi
 
 Osservazioni
-
-99
 
 817.021.22
 
@@ -7687,7 +7620,7 @@ Additivi con rispettivo No E
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per i prodotti liquidi
 
@@ -7695,7 +7628,9 @@ per i prodotti liquidi
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+101
 
 Derrate alimentari
 
@@ -7782,15 +7717,13 @@ per prodotti solidi
 
 Osservazioni
 
-101
-
 817.021.22
 
 102
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 100 Curcumina
 102 Tartrazina
@@ -7851,7 +7784,9 @@ Quantità massime
 
 Additivi con rispettivo No E
 
-O sugli additivi
+817.021.22
+
+103
 
 18.1 Frutta
 
@@ -7897,13 +7832,12 @@ Quantità massime
 
 230 Bifenile, difenile
 
-Sono ammessi gli stessi additivi come nelle
-limonate
-
 Estratti di aromi
 Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Etilvanillina
+Sono ammessi gli stessi additivi come nelle
+limonate
 
 carotenico
 161b Luteina
@@ -7911,8 +7845,6 @@ carotenico
 Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
-
-103
 
 per il trattamento di superficie
 di ananas, avocado, mango,
@@ -7941,20 +7873,40 @@ Osservazioni
 
 817.021.22
 
+300 mg/kg
+50 mg/kg
+
+220–224, 226–228 Anidride solforosa e solfiti
+220–224, 226–228 Anidride solforosa e solfiti
+Additivi secondo l’allegato 3: sono ammessi
+solo i seguenti:
+300–302 Acido ascorbico e ascorbati
+330–333 Acido citrico e citrati
+
+1 g/kg, di cui la somma di
+acido benzoico e benzoati
+al massimo 0,5 g/kg
+1,5 g/kg
 800 mg/l
 
 100 mg/kg
 
+200, 202, 203 Acido sorbico e sorbati
+210–213 Acido benzoico e benzoati
+200, 202, 203 Acido sorbico e sorbati
+210–213 Acido benzoico e benzoati
 220–224, 226–228 Anidride solforosa e solfiti
 
 220–224, 226–228 Anidride solforosa e solfiti
 
 104
 
-1,5 g/kg
+per le preparazioni a base di
+olive
+
+1 g/kg
 
 200, 202, 203 Acido sorbico e sorbati
-210–213 Acido benzoico e benzoati
 
 per le patate lavorate, gli
 impasti di patate e le
@@ -7969,16 +7921,6 @@ consumatore finale
 per le insalate da
 «traiteur»
 
-per le preparazioni a base di
-olive
-
-1 g/kg, di cui la somma di
-acido benzoico e benzoati
-al massimo 0,5 g/kg
-
-200, 202, 203 Acido sorbico e sorbati
-210–213 Acido benzoico e benzoati
-
 per le salse a base di frutta,
 le preparazioni di frutti e di
 ortaggi (le conserve di
@@ -7986,45 +7928,28 @@ concentrato di polpa, le
 spuma, le composte, le
 insalate e i prodotti affini)
 
+2 g/kg
+
 per l’impasto di patate e le
 patate prearrostite
 
 per le patate sbucciate
 
-1 g/kg
-
-BPF
-BPF
-
-Additivi secondo l’allegato 3: sono ammessi
-solo i seguenti:
-300–302 Acido ascorbico e ascorbati
-330–333 Acido citrico e citrati
-
-200, 202, 203 Acido sorbico e sorbati
-
-50 mg/kg
-
-220–224, 226–228 Anidride solforosa e solfiti
-
 per la polpa di cipolle, di
 scalogni e aglio
-
-2 g/kg
-
-300 mg/kg
-
-220–224, 226–228 Anidride solforosa e solfiti
 
 per la polpa di rafano
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 18.3 Preparazioni di frutti e di ortaggi
 200, 202, 203 Acido sorbico e sorbati
 (eccettuate quelle menzionate qui di seguito)
+
+BPF
+BPF
 
 800 mg/kg
 
@@ -8040,7 +7965,9 @@ Additivi con rispettivo No E
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
+
+105
 
 18.4 Frutta e verdura, candita, cristallizzata
 o glassata
@@ -8079,10 +8006,17 @@ Aromatizzanti identici a quelli naturali
 220–224, 226–228 Anidride solforosa e solfiti
 
 5 g/kg
+
+4 g/kg
+
+338–341, 343, 450–452 Acido fosforico e fosfati
+
 350 mg/kg
 350 mg/kg
 160 mg/kg
 50 mg/kg
+
+5 g/kg
 
 338–341, 343, 450–452 Acido fosforico e fosfati
 
@@ -8091,16 +8025,11 @@ Aromatizzanti identici a quelli naturali
 954 Saccarina e i suoi sali
 959 Neoesperidina DC
 
-4 g/kg
-
-338–341, 343, 450–452 Acido fosforico e fosfati
-
-405 Alginato dell’1,2-propandiolo
-
 50 mg/kg
-5 g/kg
 
 220–224, 226–228 Anidride solforosa e solfiti
+
+405 Alginato dell’1,2-propandiolo
 
 Quantità massime
 
@@ -8114,8 +8043,6 @@ per la mostarda di frutta
 
 per le insalate da
 «traiteur»
-
-105
 
 per le glassature di prodotti a
 base di ortaggi
@@ -8137,7 +8064,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 Estratti di aromi
 Aromatizzanti naturali
@@ -8185,7 +8112,9 @@ Quantità massime
 Additivi con rispettivo No E
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+107
 
 18.5 Conserve di frutti e di ortaggi
 
@@ -8245,8 +8174,6 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-107
-
 per le conserve di frutti rossi
 
 per le ciliege duracine e le
@@ -8279,7 +8206,7 @@ o in salamoia
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 200, 202, 203 Acido sorbico e sorbati
 210–213 Acido benzoico e benzoati
@@ -8334,12 +8261,16 @@ rossi
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+109
 
 18.7 Frutti essiccati
 
 Derrate alimentari
 
+1 g/kg
+600 mg/kg
 500 mg/kg
 50 mg/kg
 
@@ -8357,8 +8288,8 @@ clorofilline
 162 Betanina
 163 Antociani
 
-1 g/kg
-600 mg/kg
+220–224, 226–228 Anidride solforosa e solfiti
+220–224, 226–228 Anidride solforosa e solfiti
 
 200 mg/kg
 300 mg/kg
@@ -8370,8 +8301,7 @@ clorofilline
 954 Saccarina e i suoi sali
 959 Neoesperidina DC
 
-220–224, 226–228 Anidride solforosa e solfiti
-220–224, 226–228 Anidride solforosa e solfiti
+2 g/kg
 
 150 mg/kg calcolato
 come ferro
@@ -8387,7 +8317,7 @@ come ferro
 220–224, 226–228 Anidride solforosa e solfiti
 338–341, 343, 450–452 Acido fosforico e fosfati
 
-2 g/kg
+220-224, 226-228 Anidride solforosa e solfiti
 
 500 mg/kg
 
@@ -8395,18 +8325,13 @@ come ferro
 
 200, 202, 203 Acido sorbico e sorbati
 
+per gli ortaggi (escluse le
+olive)
+
 2 g/kg
 
 200, 202, 203 Acido sorbico e sorbati
 210–213 Acido benzoico e benzoati
-
-220-224, 226-228 Anidride solforosa e solfiti
-
-Quantità massime
-
-Additivi con rispettivo No E
-
-Polizia degli alimenti e degli oggetti d'uso e consumo
 
 per le noci di cocco
 
@@ -8415,8 +8340,6 @@ guscio
 
 per le banane
 per le mele e le pere
-
-109
 
 per le albicocche, le pesche,
 l’uva, le susine e i fichi
@@ -8436,16 +8359,23 @@ escluse le olive
 per i prodotti a base di
 patate
 
-per gli ortaggi (escluse le
-olive)
-
 Osservazioni
+
+Quantità massime
 
 817.021.22
 
-200 mg/kg, riferito al
-tenore di materia grassa
-10 g/kg
+Additivi con rispettivo No E
+
+Polizia degli alimenti e degli oggetti d'uso e consumo
+
+110
+
+per i prodotti
+preconfezionati, salati,
+secchi e aromatizzati
+per i prodotti salati
+
 BPF
 
 350 mg/kg
@@ -8456,9 +8386,6 @@ BPF
 
 BPF
 
-310–312 Gallati
-
-416 Gomma di karaya
 901 Cere d’api
 902 Cera di candelilla
 903 Cera di carnauba
@@ -8482,12 +8409,31 @@ clorofilline
 171 Biossido di titanio
 172 Ossidi e idrossidi di ferro
 
-110
+per i prodotti salati
+
+come rivestimento
+
+10 g/kg
+
+416 Gomma di karaya
+
+320 BHA
+
+per le noci marinate
 
 50 mg/kg
+200 mg/kg, riferito al
+tenore di materia grassa
+
+310–312 Gallati
+
+per le noci rivestite
+
+Osservazioni
+
+817.021.22
 
 220–224, 226–228 Anidride solforosa e solfiti
-320 BHA
 
 1 g/ kg di cui al massimo
 300 mg/kg PHB
@@ -8503,25 +8449,9 @@ Additivi con rispettivo No E
 
 Derrate alimentari
 
-817.021.22
-
-per i prodotti salati
-
-per i prodotti salati
-
-per i prodotti
-preconfezionati, salati,
-secchi e aromatizzati
-
-come rivestimento
-
-per le noci marinate
-
-per le noci rivestite
-
-Osservazioni
-
 O sugli additivi
+
+111
 
 18.9 Ortaggi essiccati
 
@@ -8577,8 +8507,6 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-111
-
 per i granulati e i fiocchi di
 patate
 
@@ -8598,8 +8526,7 @@ Osservazioni
 817.021.22
 
 Additivi con rispettivo No E
-
-Additivi secondo l’allegato 3: nessuno ammesso
+Quantità massime
 
 112
 
@@ -8629,36 +8556,34 @@ clorofilline
 171 Biossido di titanio
 172 Ossidi e idrossidi di ferro
 
-18a.2 Altri prodotti a base di proteine vegetali 220–224, 226–228 Anidride solforosa e solfiti
-959 Neoesperidina DC
-
-18a.1 Tofu, soja drink, tempeh
-
-18a. Tofu, soja drink, tempeh e altri prodotti a base di proteine vegetali (art. 196a–196d ODerr)
-
-Derrate alimentari
-
-817.021.22
-
 100 mg/l
 
 BPF
 
+18a. Tofu, soja drink, tempeh e altri prodotti a base di proteine vegetali (art. 196a–196d ODerr)
+18a.1 Tofu, soja drink, tempeh
+Additivi secondo l’allegato 3: nessuno ammesso
+18a.2 Altri prodotti a base di proteine vegetali 220–224, 226–228 Anidride solforosa e solfiti
 200 mg/l
+959 Neoesperidina DC
 5 mg/kg
 
-Quantità massime
+Derrate alimentari
+
+O sugli additivi
 
 soltanto come esaltatore di
 sapidità
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 Additivi con rispettivo No E
 
-5 g/kg
+113
+
+19.4 Funghi canditi, cristallizzati o glassati
 
 100 mg/kg
 200 mg /kg calcolato come
@@ -8684,52 +8609,41 @@ clorofilline
 
 1 g/kg
 
+5 g/kg
+
+BPF
+BPF
+100 mg/kg
+1 g/kg
+50 mg/kg
+4 g/kg
+
+50 mg/kg
+
+Quantità massime
+
 200, 202, 203 Acido sorbico e sorbati
 210–213 Acido benzoico e benzoati
 
 405 Alginato dell’1,2-propandiolo
 
-19.4 Funghi canditi, cristallizzati o glassati
-
-1 g/kg
-50 mg/kg
-4 g/kg
-
-200, 202, 203 Acido sorbico e sorbati
-220–224, 226–228 Anidride solforosa e solfiti
-338–341, 343, 450–452 Acido fosforico e fosfati
-
-100 mg/kg
-
-220–224, 226–228 Anidride solforosa e solfiti
-
-BPF
-BPF
-
-19.3 Prodotti a base di funghi (esclusi quelli
-menzionati qui appresso)
-
-50 mg/kg
-
+19. Funghi commestibili (art. 197–201 ODerr)
+19.1 Funghi, congelati o surgelati
 220–224, 226–228 Anidride solforosa e solfiti
 Additivi secondo l’allegato 3: sono ammessi
 solo i seguenti:
 300–302 Acido ascorbico e ascorbati
 330–333 Acido citrico e citrati
-
-Quantità massime
-
 19.2 Funghi essiccati
-
-19.1 Funghi, congelati o surgelati
-
-19. Funghi commestibili (art. 197–201 ODerr)
+220–224, 226–228 Anidride solforosa e solfiti
+19.3 Prodotti a base di funghi (esclusi quelli 200, 202, 203 Acido sorbico e sorbati
+menzionati qui appresso)
+220–224, 226–228 Anidride solforosa e solfiti
+338–341, 343, 450–452 Acido fosforico e fosfati
 
 Derrate alimentari
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
-
-113
 
 per le glassature di prodotti a
 base di funghi
@@ -8744,13 +8658,11 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
-BPF
-
-250 mg/kg
-10 mg/kg
-
+220–224, 226–228 Anidride solforosa e solfiti
+385 EDTA di calcio disodico
+900 Dimetilpolisilossano
 Additivi secondo l’allegato 3: sono ammessi
 solo i seguenti:
 260–263 Acido acetico e acetati
@@ -8758,19 +8670,6 @@ solo i seguenti:
 300–302 Acido ascorbico e ascorbati
 330–333 Acido citrico e citrati
 334–337 Acido tartarico e tartrati
-
-50 mg/kg
-
-385 EDTA di calcio disodico
-900 Dimetilpolisilossano
-
-BPF
-
-200 mg/kg
-
-Quantità massime
-
-220–224, 226–228 Anidride solforosa e solfiti
 
 Estratti di aromi
 Aromatizzanti naturali
@@ -8796,13 +8695,54 @@ Aromatizzanti identici a quelli naturali
 161b Luteina
 
 Additivi con rispettivo No E
+
+BPF
+
+50 mg/kg
+250 mg/kg
+10 mg/kg
+
+BPF
+
+200 mg/kg
+
+Quantità massime
+
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+BPF
+
+115
+
+Sorte di zuccheri
+
+21. Sorte di zuccheri (art. 206e–217 ODerr)
+40 mg/kg
+20 mg/kg
+10 mg/kg
+
+220–224, 226–228 Anidride solforosa e solfiti
+220–224, 226–228 Anidride solforosa e solfiti
+
+BPF
+
+220–224, 226–228 Anidride solforosa e solfiti
+
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+
+70 mg/kg
 
 50 mg/kg
 
-BPF
+220–224, 226–228 Anidride solforosa e solfiti
+
+2 g/kg
+
+Quantità massime
 
 101 Riboflavine
 140 Clorofille e clorofilline
@@ -8813,12 +8753,6 @@ clorofilline
 162 Betanina
 163 Antociani
 
-2 g/kg
-
-Quantità massime
-
-220–224, 226–228 Anidride solforosa e solfiti
-
 210–213 Acido benzoico e benzoati
 
 200, 202, 203 Acido sorbico e sorbati
@@ -8828,36 +8762,13 @@ Quantità massime
 
 Additivi con rispettivo No E
 
-Sorte di zuccheri
-
-40 mg/kg
-20 mg/kg
-10 mg/kg
-
-220–224, 226–228 Anidride solforosa e solfiti
-220–224, 226–228 Anidride solforosa e solfiti
-220–224, 226–228 Anidride solforosa e solfiti
-
-BPF
-
-220–224, 226–228 Anidride solforosa e solfiti
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-
-20.2 Melassa
-
-21. Sorte di zuccheri (art. 206e–217 ODerr)
-
-70 mg/kg
-
+20. Miele, melassa, pappa reale, polline di fiori (art. 202–206d ODerr)
+20.1 Miele, pappa reale, polline di fiori
 Additivi secondo l’allegato 3: nessuno ammesso,
 eccettuato nella pappa reale e nel polline di fiore,
 per entrambi sotto forma di pastiglie
-
-20.1 Miele, pappa reale, polline di fiori
-
-20. Miele, melassa, pappa reale, polline di fiori (art. 202–206d ODerr)
+20.2 Melassa
+220–224, 226–228 Anidride solforosa e solfiti
 
 19.6 Funghi sotto aceto, sott’olio o in
 salamoia
@@ -8865,8 +8776,6 @@ salamoia
 Derrate alimentari
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
-
-115
 
 per lo sciroppo di glucosio,
 anche disidratato
@@ -8936,7 +8845,7 @@ alimentari
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 come rivestimento
 
@@ -8950,7 +8859,9 @@ tavolette
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+117
 
 Derrate alimentari
 
@@ -9024,8 +8935,6 @@ come esaltatore di sapidità
 
 Osservazioni
 
-117
-
 817.021.22
 
 118
@@ -9034,7 +8943,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 1,5 g/kg
 2 g/kg
@@ -9098,7 +9007,9 @@ nelle decorazioni
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+119
 
 Derrate alimentari
 
@@ -9159,8 +9070,6 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 per i rivestimenti e per la
 decorazione
 
-119
-
 proporzionalmente, soltanto
 come esaltatore di sapidità
 
@@ -9172,18 +9081,12 @@ Osservazioni
 
 120
 
-Gelati
-
 23. Gelati (art. 220–229 ODerr)
+Gelati
 
 Derrate alimentari
 
-817.021.22
-
-5 g/kg
-
-500 mg/kg
-20 mg/kg
+O sugli additivi
 
 473 Sucresteri degli acidi grassi alimentari
 474 Sucrogliceridi
@@ -9194,8 +9097,12 @@ alimentari
 101 Riboflavine
 
 1 g/kg
+5 g/kg
 
 432–436, Polisorbati
+
+500 mg/kg
+20 mg/kg
 
 3 g/kg
 
@@ -9241,7 +9148,9 @@ all’acqua
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+121
 
 Derrate alimentari
 
@@ -9296,8 +9205,6 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Osservazioni
 
-121
-
 817.021.22
 
 Additivi con rispettivo No E
@@ -9307,33 +9214,30 @@ Additivi con rispettivo No E
 24.2 Succo di frutta diluito
 
 24.1 Succo di frutta
-
 1 g/l
+350 mg/l
+250 mg/l
+70 mg/l
+50 mg/l
+10 mg/l
 
-440 Pectine
-
-500 mg/l
-3 g/l
-
+200, 202, 203 Acido sorbico e sorbati
+210–213 Acido benzoico e benzoati
+220–224, 226–228 Anidride solforosa e solfiti
+220–224, 226–228 Anidride solforosa e solfiti
+220–224, 226–228 Anidride solforosa e solfiti
+220–224, 226–228 Anidride solforosa e solfiti
+900 Dimetilpolisilossano
 Additivi secondo l’allegato 3 : sono ammessi solo i
 seguenti:
 300 Acido ascorbico
 440 Pectine
 
-BPF
-
-50 mg/l
-10 mg/l
-
-220–224, 226–228 Anidride solforosa e solfiti
-900 Dimetilpolisilossano
+440 Pectine
 
 10 mg/l
 
-70 mg/l
-
 220–224, 226–228 Anidride solforosa e solfiti
-
 Additivi secondo l’allegato 3: sono ammessi
 solo i seguenti:
 270, 325–327 Acido lattico e lattati
@@ -9341,24 +9245,16 @@ solo i seguenti:
 330–333 Acido citrico e citrati
 334, 337 Acido tartarico e tartrati
 
-250 mg/l
+1 g/l
 
-220–224, 226–228 Anidride solforosa e solfiti
-
-220–224, 226–228 Anidride solforosa e solfiti
-
-350 mg/l
-
-220–224, 226–228 Anidride solforosa e solfiti
+BPF
 
 25 mg/l
 
-1 g/l
-
-200, 202, 203 Acido sorbico e sorbati
-210–213 Acido benzoico e benzoati
-
 220–224, 226–228 Anidride solforosa e solfiti
+
+500 mg/l
+3 g/l
 
 2 g/l
 
@@ -9371,7 +9267,7 @@ Quantità massime
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per il succo d’uva diluito
 
@@ -9397,11 +9293,35 @@ sacramentale
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
+220–224, 226–228 Anidride solforosa e solfiti
+Additivi secondo l’allegato 3: sono ammessi
+solo i seguenti:
+296 Acido malico
+300 Acido ascorbico
+330 Acido citrico
+334 Acido tartarico
+440 Pectine
+220–224, 226–228 Anidride solforosa e solfiti
+Additivi secondo l’allegato 3: sono ammessi quelli
+ammessi nei succhi di frutta
+
+24.3 Nettare di frutta
+3 g/l
+500 mg/l
+5 g/l
+3 g/l
+3 g/l
 250 mg/l
 
+50 mg/l
+
+Quantità massime
+
 Osservazioni
+
+123
 
 25.1 Sciroppo di frutta, sciroppo con aromi
 
@@ -9434,8 +9354,6 @@ massimo
 
 200, 202, 203 Acido sorbico e sorbati
 
-123
-
 817.021.22
 
 proveniente dalla materia
@@ -9444,33 +9362,7 @@ prima del frutto
 25. Sciroppo di frutta, sciroppo con aromi, bevanda da tavola, gazosa, polvere e concentrato per la preparazione di bevande analcoliche
 (art. 239–256 ODerr)
 
-Additivi secondo l’allegato 3: sono ammessi quelli
-ammessi nei succhi di frutta
-
-220–224, 226–228 Anidride solforosa e solfiti
-
-3 g/l
-500 mg/l
-5 g/l
-3 g/l
-3 g/l
-
 24.4 Concentrato di succo di frutta
-
-50 mg/l
-
-220–224, 226–228 Anidride solforosa e solfiti
-Additivi secondo l’allegato 3: sono ammessi
-solo i seguenti:
-296 Acido malico
-300 Acido ascorbico
-330 Acido citrico
-334 Acido tartarico
-440 Pectine
-
-24.3 Nettare di frutta
-
-Quantità massime
 
 Additivi con rispettivo No E
 
@@ -9486,7 +9378,7 @@ analoghi
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 101 Riboflavine
 140 Clorofille e clorofilline
@@ -9551,7 +9443,9 @@ per gli sciroppi con aroma
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+125
 
 Derrate alimentari
 
@@ -9605,18 +9499,20 @@ Quantità massime
 
 Osservazioni
 
-125
-
 817.021.22
 
 Additivi con rispettivo No E
 
 126
 
+300 mg/l
+300 mg/l
+100 mg/l
 5 g/l
 200 mg/l, come estratto
 anidro
 
+405 Alginato dell’1,2-propandiolo
 444 Estere acetico ed isobuttirico del saccarosio
 445 Esteri glicerici della resina del legno
 473 Sucresteri degli acidi grassi alimentari
@@ -9626,12 +9522,6 @@ anidro
 140 Clorofille e clorofilline
 141 Complessi cuprici delle clorofille e
 delle clorofilline
-
-300 mg/l
-300 mg/l
-100 mg/l
-
-405 Alginato dell’1,2-propandiolo
 
 700 mg/l
 
@@ -9677,7 +9567,7 @@ tavola, bevanda da tavola con prodotti lattieri
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 per le bevande al cocco
 e alla mandorla
@@ -9699,7 +9589,9 @@ di glucosio
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+127
 
 Derrate alimentari
 
@@ -9751,8 +9643,6 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Osservazioni
 
-127
-
 817.021.22
 
 Additivi con rispettivo No E
@@ -9797,13 +9687,12 @@ base di frutta
 
 27. Confettura, gelatina, marmellata, crema di marroni e prodotti da spalmare sul pane (art. 261–274 ODerr)
 
-Succo di verdura
-
 26. Succo di verdura (art. 257–260 ODerr)
+Succo di verdura
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 prodotti extra e crema
 
@@ -9823,7 +9712,9 @@ inferiore al 65%
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+129
 
 Derrate alimentari
 
@@ -9863,8 +9754,6 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-129
-
 per le confetture e le
 gelatine di mele, di cotogne
 e di rosa canina e la crema
@@ -9892,7 +9781,7 @@ diverso da quello menzionato più sopra
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 1 g/kg
 3 g/kg
@@ -9960,7 +9849,9 @@ prodotti extra esclusi
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+131
 
 27.3 Marmellata di panetteria
 
@@ -10031,8 +9922,6 @@ inferiore al 65%
 
 Osservazioni
 
-131
-
 817.021.22
 
 Estratti di aromi
@@ -10065,10 +9954,6 @@ BPF
 
 Quantità massime
 
-338–341, 343, 450–452 Acido fosforico e fosfati
-
-28.2 Acqua minerale artificiale
-
 132
 
 29.1 Vermut analcolico, bitter
@@ -10079,35 +9964,35 @@ e benzoati al massimo
 250 mg/l
 150 mg/l
 
-210–213 Acido benzoico e benzoati
-
-500 mg/l
-
 200, 202, 203 Acido sorbico e sorbati
+
+210–213 Acido benzoico e benzoati
 
 29. Vermut analcolico, bitter analcolico, sidro, birra analcolica (art. 295–309 ODerr)
 
-Additivi secondo l’allegato 3: nessuno ammesso
-
-Additivi secondo l’allegato 3: nessuno ammesso
-
-28.1 Acqua potabile, acqua sorgiva, acqua
-minerale naturale, acqua gasata
-
 28. Acqua potabile, acqua sorgiva, acqua minerale naturale e artificiale, acqua gasata (art. 275–294 ODerr)
+28.1 Acqua potabile, acqua sorgiva, acqua
+Additivi secondo l’allegato 3: nessuno ammesso
+minerale naturale, acqua gasata
+28.2 Acqua minerale artificiale
+338–341, 343, 450–452 Acido fosforico e fosfati
+500 mg/l
+Additivi secondo l’allegato 3: nessuno ammesso
 
 27.4 Confettura di latte
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 unicamente l’aroma di
 vaniglia
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+133
 
 29.2 Sidro analcolico
 
@@ -10169,8 +10054,6 @@ il vermut escluso
 
 per le bevande all’anice
 
-133
-
 per le bevande contenenti
 almeno 235 g/l di sciroppo di
 glucosio
@@ -10179,20 +10062,33 @@ Osservazioni
 
 817.021.22
 
-200 mg/l
-BPF
-150 mg/l
-1 g/l
-2,5 g/l
-
+150a–d Caramello
+160a Caroteni
+160c Estratto di paprica
+161b Luteina
 Additivi secondo l’allegato 3: sono ammessi
 solo i seguenti:
 296, 350–352 Acido malico e malate
 300–302 Acido ascorbico e ascorbati
 330–333 Acido citrico e citrati
 334–337 Acido tartarico e tartrati
-
+210–213 Acido benzoico e benzoati
+220–224, 226–228 Anidride solforosa e solfiti
+405 Alginato dell’1,2-propandiolo
+950 Acesulfame K
+951 Aspartame
+954 Saccarina e i suoi sali
+959 Neoesperidina DC
 150a–d Caramello
+Additivi secondo l’allegato 3: sono ammessi solo i
+seguenti:
+270 Acido lattico
+300 Acido ascorbico
+301 Ascorbato di sodio
+330 Acido citrico
+414 Gomma arabica, gomma d’acacia
+
+Additivi con rispettivo No E
 
 134
 
@@ -10203,56 +10099,36 @@ Caffè, surrogati di caffè e i loro estratti
 903 Cera di carnauba
 904 Gommalacca
 
-BPF
-
-BPF
-
-BPF
-
-950 Acesulfame K
-951 Aspartame
-954 Saccarina e i suoi sali
-959 Neoesperidina DC
-Additivi secondo l’allegato 3: sono ammessi solo i
-seguenti:
-270 Acido lattico
-300 Acido ascorbico
-301 Ascorbato di sodio
-330 Acido citrico
-414 Gomma arabica, gomma d’acacia
-
-100 mg/l
-350 mg/l
-600 mg/l
-80 mg/l
-10 mg/l
-
-405 Alginato dell’1,2-propandiolo
-
-200 mg/l
-20 mg/l
-
-BPF
-
-150a–d Caramello
-160a Caroteni
-160c Estratto di paprica
-161b Luteina
-
-210–213 Acido benzoico e benzoati
-220–224, 226–228 Anidride solforosa e solfiti
-
-Quantità massime
-
-Additivi con rispettivo No E
-
 30. Caffè, surrogati di caffè (art. 310–319 ODerr)
 
 29.3 Birra analcolica
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
+
+BPF
+
+BPF
+
+BPF
+150 mg/l
+1 g/l
+2,5 g/l
+200 mg/l
+20 mg/l
+100 mg/l
+350 mg/l
+600 mg/l
+80 mg/l
+10 mg/l
+BPF
+
+200 mg/l
+
+BPF
+
+Quantità massime
 
 come rivestimento
 per i chicchi di caffè
@@ -10261,7 +10137,7 @@ per la birra in fusti
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 Additivi secondo l’allegato 3: nessuno ammesso
 
@@ -10271,6 +10147,8 @@ Aromatizzanti identici a quelli naturali
 Aromatizzanti di affumicatura
 
 Osservazioni
+
+135
 
 Bevande istantanee e bevande pronte
 
@@ -10298,8 +10176,6 @@ o benzoati al massimo
 210–213 Acido benzoico e benzoati
 
 817.021.22
-
-135
 
 per i prodotti a dissoluzione
 istantanea per la preparazione
@@ -10391,7 +10267,7 @@ BPF
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 come rivestimento
 per i prodotti in forma di
@@ -10408,9 +10284,9 @@ di tè di frutti e di tè di erbe
 
 per le bevande calde
 
-per le bevande pronte a base di
-caffè e i succedanei di caffè in
-scatola
+per le bevande pronte a base
+di caffè e i succedanei di caffè
+in scatola
 
 per le polveri a dissoluzione
 istantanea
@@ -10423,7 +10299,7 @@ erbe istantaneo
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 BPF
 5 g/kg
@@ -10480,6 +10356,8 @@ Quantità massime
 
 Additivi con rispettivo No E
 
+137
+
 35.1 Spezie, preparazioni di spezie
 
 1 g/l
@@ -10499,8 +10377,6 @@ Derrate alimentari
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
 per lo zenzero essiccato
-
-137
 
 per le preparazioni di spezie
 
@@ -10524,7 +10400,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 BPF
 
@@ -10584,7 +10460,9 @@ di spezie
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+139
 
 35.3 Senape
 
@@ -10653,8 +10531,6 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 per la senape di Digione
 
-139
-
 per il sale commestibile con
 aggiunte speciali
 
@@ -10666,7 +10542,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 Estratti di aromi
 Aromatizzanti naturali
@@ -10714,17 +10590,13 @@ Quantità massime
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 Additivi con rispettivo No E
 Quantità massime
 
-36.1 Vino, vino spumante e vino frizzante,
-vino liquoroso, sauser, succo d’uva/mosto
-d’uva pastorizzato in fase di fermentazione
+141
 
-200 mg/l
-400 mg/l
 260 mg/l
 
 210 mg/l
@@ -10735,8 +10607,6 @@ d’uva pastorizzato in fase di fermentazione
 500 mg/l
 BPF
 
-200, 202, 203 Acido sorbico e sorbati
-220–224, 226–228 Anidride solforosa e solfiti
 220–224, 226–228 Anidride solforosa e solfiti
 
 220–224, 226–228 Anidride solforosa e solfiti
@@ -10748,14 +10618,19 @@ BPF
 150a–d Caramello
 
 36. Vino, sauser, succo d’uva pastorizzato in fase di fermentazione, bevande contenenti vino (art. 366–377 ODerr)
+36.1 Vino, vino spumante e vino frizzante,
+200, 202, 203 Acido sorbico e sorbati
+200 mg/l
+vino liquoroso, sauser, succo d’uva/mosto
+d’uva pastorizzato in fase di fermentazione
+220–224, 226–228 Anidride solforosa e solfiti
+400 mg/l
 
 Derrate alimentari
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
 per il vino liquoroso
-
-141
 
 se aggiunto al vino e al mosto
 d’uva, la somma delle aggiunte non può superare 500 mg/l
@@ -10796,7 +10671,7 @@ aromatizzati)
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
 200 mg/l
 30 mg/l
@@ -10867,7 +10742,9 @@ frizzante
 
 Osservazioni
 
-O sugli additivi
+817.021.22
+
+143
 
 Derrate alimentari
 
@@ -10917,8 +10794,6 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-143
-
 senza Bitter soda, Bitter vino,
 Americano, Sangria, Clarea e
 Zurra
@@ -10945,7 +10820,7 @@ Aromatizzanti identici a quelli naturali *
 
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 144
 
@@ -10960,6 +10835,7 @@ O sugli additivi
 
 BPF
 
+338–341, 343, 450–452 Acido fosforico e fosfati
 473 Sucresteri degli acidi grassi alimentari
 474 Sucrogliceridi
 
@@ -10982,17 +10858,6 @@ delle clorofilline *
 171 Biossido di titanio *
 172 Ossidi e idrossidi di ferro *
 
-200 mg/l
-
-200 mg/l
-
-338–341, 343, 450–452 Acido fosforico e fosfati
-
-37.1 Sidro, sidro diluito, vino di frutti, succhi 200, 202, 203 Acido sorbico e sorbati
-di frutti a granelli in fase di fermentazione,
-bevande a base di sidro o vino di frutti
-220–224, 226–228 Anidride solforosa e solfiti
-
 * solo per bevande a
 base di sidro o vino di
 frutti
@@ -11007,18 +10872,22 @@ per bevande a base di sidro o
 vino di frutti
 
 37. Sidro e vino di frutti, succhi di frutti a granelli in fase di fermentazione, bevande a base di sidro o vino di frutti, idromele (art. 378–393b ODerr)
+37.1 Sidro, sidro diluito, vino di frutti, succhi 200, 202, 203 Acido sorbico e sorbati
+200 mg/l
+di frutti a granelli in fase di fermentazione,
+bevande a base di sidro o vino di frutti
+220–224, 226–228 Anidride solforosa e solfiti
+200 mg/l
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
+
+145
 
 37.2 Idromele
 
 Derrate alimentari
-
-200, 202, 203 Acido sorbico e sorbati
-220–224, 226–228 Anidride solforosa e solfiti
-338–341, 343, 450–452 Acido fosforico e fosfati
 
 Additivi secondo l’allegato 3: nel vino alla frutta
 (anche diluito) e nel succo di frutta a granelli in
@@ -11027,6 +10896,9 @@ fase di fermentazione sono ammessi solo i seguenti:
 300–302 Acido ascorbico e ascorbati
 330–333 Acido citrico e citrati
 334–337 Acido tartarico e tartrati
+200, 202, 203 Acido sorbico e sorbati
+220–224, 226–228 Anidride solforosa e solfiti
+338–341, 343, 450–452 Acido fosforico e fosfati
 
 Estratti di aromi
 Aromatizzanti naturali
@@ -11055,14 +10927,13 @@ Additivi con rispettivo No E
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
-200 mg/l
-200 mg/l
-1 g/l
-
 BPF
 150 mg/l
 1 g/l
 2,5 g/l
+200 mg/l
+200 mg/l
+1 g/l
 
 BPF
 
@@ -11079,8 +10950,6 @@ frutti
 
 Osservazioni
 
-145
-
 817.021.22
 
 146
@@ -11091,8 +10960,9 @@ Birra
 
 Derrate alimentari
 
-817.021.22
+O sugli additivi
 
+20 mg/l
 100 mg/l
 350 mg/l
 600 mg/l
@@ -11100,6 +10970,7 @@ Derrate alimentari
 10 mg/l
 BPF
 
+220–224, 226–228 Anidride solforosa e solfiti
 405 Alginato dell’1,2-propandiolo
 950 Acesulfame K
 951 Aspartame
@@ -11108,10 +10979,6 @@ BPF
 150a–d Caramello
 Additivi secondo l’allegato 3: sono ammessi
 solo i seguenti
-
-20 mg/l
-
-220–224, 226–228 Anidride solforosa e solfiti
 
 BPF
 
@@ -11153,44 +11020,9 @@ secondaria nel fusto
 
 Osservazioni
 
-O sugli additivi
-
-Bevande spiritose
-
-39. Bevande spiritose (art. 399–431 ODerr)
-
-Derrate alimentari
-
-10 g/l
-100 mg/l
-5 g/l
-5 g/l
-8 g/l
+817.021.22
 
 BPF
-
-416 Gomma di karaya
-445 Esteri glicerici della resina del legno
-473 Sucresteri degli acidi grassi alimentari
-474 Sucrogliceridi
-475 Esteri poliglicerici degli acidi grassi alimentari
-481 Stearoil-2-lattitato di sodio
-482 Stearoil-2-lattitato di calcio
-420 Sorbitolo
-421 Mannitolo
-953 Isomalto
-965 Maltitolo
-966 Lattitolo
-967 Xilitolo
-
-BPF
-
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-
-1 g/l
-10 g/l
 
 BPF
 
@@ -11199,15 +11031,61 @@ BPF
 301 Ascorbato di sodio
 330 Acido citrico
 414 Gomma arabica, gomma d’acacia
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
 
-338–341, 343, 450–452 Acido fosforico e fosfati
-405 Alginato dell’1,2-propandiolo
+147
+
+5 g/l
+8 g/l
+
+BPF
+
+30 mg/l
+
+420 Sorbitolo
+421 Mannitolo
+953 Isomalto
+965 Maltitolo
+966 Lattitolo
+967 Xilitolo
+123 Amaranto
+
+5 g/l
+
+473 Sucresteri degli acidi grassi alimentari
+474 Sucrogliceridi
+481 Stearoil-2-lattitato di sodio
+482 Stearoil-2-lattitato di calcio
+
+100 mg/l
+
+445 Esteri glicerici della resina del legno
+
+475 Esteri poliglicerici degli acidi grassi alimentari
+
+10 g/l
+
+416 Gomma di karaya
+
+1 g/l
+10 g/l
 
 Quantità massime
 
 Additivi con rispettivo No E
 
+39. Bevande spiritose (art. 399–431 ODerr)
+Bevande spiritose
+338–341, 343, 450–452 Acido fosforico e fosfati
+405 Alginato dell’1,2-propandiolo
+
+Derrate alimentari
+
 Polizia degli alimenti e degli oggetti d'uso e consumo
+
+esclusi i bitter e l’assenzio
 
 per i liquori tranne che
 come edulcoranti
@@ -11215,8 +11093,6 @@ come edulcoranti
 per i liquori emulsionati
 
 per i liquori emulsionati
-
-147
 
 per bevande spiritose torbide
 
@@ -11237,12 +11113,7 @@ Osservazioni
 
 Derrate alimentari
 
-817.021.22
-
-Quantità massime
-
-30 mg/l
-BPF
+O sugli additivi
 
 100 mg/l
 
@@ -11250,13 +11121,6 @@ BPF
 10 mg/l
 BPF
 BPF
-
-BPF
-
-Additivi con rispettivo No E
-
-123 Amaranto
-150a–d Caramello
 
 100 Curcumina
 101 Riboflavine
@@ -11272,6 +11136,13 @@ Additivi con rispettivo No E
 160b Annatto, bissina, norbissina
 174 Argento
 175 Oro
+
+BPF
+
+BPF
+
+150a–d Caramello
+
 101 Riboflavine
 140 Clorofille e clorofilline
 141 Complessi cuprici delle clorofille e
@@ -11283,6 +11154,12 @@ delle clorofilline
 162 Betanina
 163 Antociani
 170 Carbonato di calcio
+171 Biossido di titanio
+172 Ossidi e idrossidi di ferro
+
+Quantità massime
+
+Additivi con rispettivo No E
 
 esclusi i bitter, il
 whisky, la bevanda
@@ -11291,8 +11168,8 @@ l’acquavite di vino, il
 rum, il brandy, l’acquavite
 di vinaccia, l’acquavite
 di frutta, la bevanda
-spiritosa di frutta e
-la grappa
+spiritosa di frutta,
+la grappa e l’assenzio
 
 per i liquori
 
@@ -11304,11 +11181,9 @@ di vino, il rum, il brandy,
 l’acquavite di vinaccia
 e la grappa
 
-esclusi i bitter
-
 Osservazioni
 
-O sugli additivi
+817.021.22
 
 Estratti di aromi
 Aromatizzanti naturali
@@ -11333,12 +11208,25 @@ Aromatizzanti identici a quelli naturali
 160f Estere etilico dell’acido beta-apo-8`carotenico
 161b Luteina
 
-171 Biossido di titanio
-172 Ossidi e idrossidi di ferro
-
 Additivi con rispettivo No E
 
+149
+
+473 Sucresteri degli acidi grassi alimentari
+
+39a. Altre bevande alcoliche (art. 432a–432d ODerr)
 Altre bevande alcoliche
+200, 202, 203 Acido sorbico e sorbati
+210–213 Acido benzoico e benzoati
+220–224, 226–228 Anidride solforosa e solfiti
+338–341, 343, 450–452 Acido fosforico e fosfati
+445 Esteri glicerici della resina del legno
+
+Derrate alimentari
+
+Polizia degli alimenti e degli oggetti d'uso e consumo
+
+5 g/l
 
 200 mg/l
 200 mg/l
@@ -11346,24 +11234,11 @@ Altre bevande alcoliche
 1 g/l
 100 mg/l
 
-338–341, 343, 450–452 Acido fosforico e fosfati
-445 Esteri glicerici della resina del legno
-
 BPF
 
 200 mg/l
 
 Quantità massime
-
-200, 202, 203 Acido sorbico e sorbati
-210–213 Acido benzoico e benzoati
-220–224, 226–228 Anidride solforosa e solfiti
-
-39a. Altre bevande alcoliche (art. 432a–432d ODerr)
-
-Derrate alimentari
-
-Polizia degli alimenti e degli oggetti d'uso e consumo
 
 per bevande torbide
 
@@ -11375,39 +11250,16 @@ deve essere dominante
 
 Osservazioni
 
-149
-
 817.021.22
 
 150
 
 Derrate alimentari
 
-817.021.22
-
-5 g/l
-8 g/l
-350 mg/l
-600 mg/l
-250 mg/l
-80 mg/l
-30 mg/l
-30 mg/l
-10 mg/l
+O sugli additivi
 
 BPF
 
-473 Sucresteri degli acidi grassi alimentari
-474 Sucrogliceridi
-481 Stearoil-2-lattitato di sodio
-482 Stearoil-2-lattitato di calcio
-950 Acesulfame K
-951 Aspartame
-952 Ciclamato e i suoi sali
-954 Saccarina e i suoi sali
-959 Neoesperidina DC
-123 Amaranto
-160b Annatto, bissina, norbissina
 101 Riboflavine
 140 Clorofille e clorofilline
 141 Complessi cuprici delle clorofille e
@@ -11421,6 +11273,25 @@ delle clorofilline
 170 Carbonato di calcio
 171 Biossido di titanio
 172 Ossidi e idrossidi di ferro
+
+200 mg/l
+
+350 mg/l
+600 mg/l
+250 mg/l
+80 mg/l
+30 mg/l
+30 mg/l
+10 mg/l
+
+950 Acesulfame K
+951 Aspartame
+952 Ciclamato e i suoi sali
+954 Saccarina e i suoi sali
+959 Neoesperidina DC
+123 Amaranto
+160b Annatto, bissina, norbissina
+
 100 Curcumina
 102 Tartrazina
 104 Giallo di chinolina
@@ -11429,34 +11300,28 @@ delle clorofilline
 122 Azorubina
 124 Ponceau 4R
 129 Rosso allura AC
+131 Blu patentato V
+132 Indigotina
+
+8 g/l
 
 Quantità massime
+
+481 Stearoil-2-lattitato di sodio
+482 Stearoil-2-lattitato di calcio
+
+474 Sucrogliceridi
 
 Additivi con rispettivo No E
 Osservazioni
 
-O sugli additivi
+817.021.22
 
-BPF
-BPF
-
-Estratti di aromi
+Estratti aromatizzanti
 Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
+Aromatizzanti artificiali
 
-170 mg/l
-
-150a–d Caramello
-
-Aceto di fermentazione, acido acetico comme- 220–224, 226–228 Anidride solforosa e solfiti
-stibile
-
-BPF
-
-200 mg/l
-
-131 Blu patentato V
-132 Indigotina
 133 Blu brillante FCF
 142 Verde S
 151 Nero PN
@@ -11465,16 +11330,19 @@ BPF
 160e Beta-apo-8`-carotenale
 160f Estere etilico dell’acido beta-apo-8`carotenico
 161b Luteina
-Estratti aromatizzanti
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-Aromatizzanti artificiali
-
-Quantità massime
 
 Additivi con rispettivo No E
 
+151
+
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+
 41. Aceto di fermentazione, acido acetico commestibile (art. 434–438 ODerr)
+Aceto di fermentazione, acido acetico com- 220–224, 226–228 Anidride solforosa e solfiti
+mestibile
+150a–d Caramello
 
 Derrate alimentari
 
@@ -11482,11 +11350,18 @@ Polizia degli alimenti e degli oggetti d'uso e consumo
 
 escluso l’aceto di vino
 
-151
+BPF
+BPF
 
 per l’aceto di fermentazione
 
 Osservazioni
+
+170 mg/l
+
+BPF
+
+Quantità massime
 
 817.021.22
 
