@@ -4,8 +4,8 @@ sr: "814.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421"
 title: "Ordonnance du 1<sup>er</sup> juillet 1992 sur la distribution de comprimés d'iode à la population (Ordonnance sur les comprimés d'iode)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1421_1421_1421-20020101-fr-pdf-a.pdf"
+version: "2003-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421/20030315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1421_1421_1421-20030315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la distribution de comprimés d’iode
 814.52
 
 (Ordonnance sur les comprimés d’iode)
-du 1er juillet 1992 (Etat le 28 décembre 2001)
+du 1er juillet 1992 (Etat le 11 mars 2003)
 
 Le Conseil fédéral suisse,
-vu les art. 11 et 37 de la loi du 23 décembre 19591 sur l’énergie atomique,
+vu les art. 20 et 47 de la loi du 22 mars 1991 sur la radioprotection1,2
 arrête:
 
 Section 1
@@ -28,9 +28,11 @@ But
 
 Art. 1
 1 La présente ordonnance régit l’approvisionnement de la population en comprimés
+
 renfermant un sel d’iode (comprimés d’iode) lors d’un incident pouvant entraîner la
 mise en danger de la population à la suite de l’émission d’iode radioactif.
 2 L’approvisionnement comporte l’acquisition des comprimés, leur distribution, leur
+
 stockage et leur remise à titre préventif.
 
 Section 2
@@ -41,7 +43,7 @@ Art. 2
 
 Acquisition
 
-L'Institut suisse des produits thérapeutiques (institut)2 veille:
+L'Institut suisse des produits thérapeutiques (institut)3 veille:
 a.
 
 à l’acquisition des comprimés pour l’ensemble de la population;
@@ -58,9 +60,11 @@ c.
 
 RO 1992 1421
 1
-RS 732.0
+RS 814.50
 2
-Nouvelle expression selon le ch. II 8 de l’O du 17 oct. 2001, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+3
+Nouvelle expression selon le ch. II 8 de l'O du 17 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3294). Il a été tenu compte de cette modification dans tout le
 présent texte.
 
@@ -68,24 +72,31 @@ présent texte.
 
 814.52
 
-Art. 3
+Art. 34
 
 Protection de l'équilibre écologique
 
-Remise à titre préventif dans les zones 1 et 23
+Remise à titre préventif dans les zones 1 et 2
 
-1 Dans les zones 1 et 2 à proximité d’une installation nucléaire, les cantons et les
-communes veillent à ce que les comprimés soient remis à titre préventif et en quantité suffisante pour toutes les personnes qui séjournent régulièrement dans ces zones,
-dans l’emballage standard de sécurité pour les enfants, à tous les ménages ainsi
-qu’aux responsables des entreprises, écoles, administrations et autres institutions
-publiques et privées de ces zones.
-2 Ils prennent des dispositions garantissant que les nouveaux résidents soient égale-
+1 Dans les zones 1 et 2 à proximité d’une installation nucléaire, l’institut veille à ce
 
-ment pourvus en comprimés dans un délai de quatre semaines.
-3 Dans la zone 2, les cantons et les communes peuvent renoncer à la remise à titre
+que les comprimés soient remis, dans l’emballage standard de sécurité pour les enfants, à titre préventif et en quantité suffisante pour toutes les personnes qui séjournent régulièrement dans ces zones, c’est-à-dire à tous les ménages ainsi qu’aux responsables des entreprises, des écoles, des administrations et autres institutions publiques et privées de ces zones.
+2 Sur demande de l’institut, les cantons et les communes lui communiquent les
 
-préventif aux ménages, s’ils prennent des dispositions garantissant que les particuliers peuvent venir s’approvisionner eux-mêmes dans les deux heures suivant l’ordre
-de distribution conformément à l’art. 10.
+adresses des lieux de distribution énumérés à l’al. 1 nécessaires à la remise à titre
+préventif, en indiquant le nombre de personnes concernées.
+3 Les cantons et les communes des zones 1 et 2 veillent à ce que les nouveaux rési-
+
+dents soient pourvus en comprimés dans un délai de quatre semaines.
+Art. 3a5
+
+Distribution d’urgence en cas d’accident majeur
+dans les zones 1 et 2
+
+En complément à la remise à titre préventif selon l’art. 3, l’institut veille, dans les
+zones 1 et 2, à stocker des comprimés supplémentaires dans les pharmacies et les
+drogueries afin de garantir une remise d’urgence suivant l’ordre de distribution en
+cas d’accident majeur.
 Art. 4
 
 Distribution et remise en cas d’incident majeur dans la zone 3
@@ -98,16 +109,27 @@ résidents.
 
 façon à ce que la population puisse venir s’approvisionner dans les douze heures
 suivant l’ordre de distribution selon l’art. 10.
-Art. 5
+3 Ils se procurent les quantités nécessaires de comprimés auprès de l’institut.6
 
-Délai, déclarations des cantons
+Art. 57
 
-1 La remise (zones 1 et 2) et la distribution (zones 2 et 3) doivent avoir été effectuées
+Déclarations des cantons
 
-dans le délai d’un an à compter de la première livraison de comprimés.
-2 Les cantons informent l'institut, dès que les comprimés ont été distribués selon les
-prescriptions de l’art. 3.
-3 Ils lui indiquent comment les comprimés ont été distribués dans les zones 2 et 3.
+Les cantons indiquent, à la demande de l’institut, les lieux d’entreposage et les réserves de comprimés stockés.
+
+4
+5
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+
+Distribution de comprimés d'iode à la population
 
 Section 3
 
@@ -117,32 +139,23 @@ Art. 6
 
 Conditions de stockage
 
-Les comprimés doivent être stockés de la même façon que des médicaments (à l’abri
-de la chaleur et de l’humidité, hors de portée des enfants).
-
-3
-
-2
-
-Les communes réparties dans les zones 1 et 2 selon l’O du 28 nov. 1983 sur la protection
-en cas d’urgence au voisinage des installations nucléaires (RS 732.33) sont mentionnées
-en annexe.
-
-Distribution de comprimés d'iode à la population
-
-Art. 7
-
 814.52
 
-Tâches des cantons et des communes
+Les comprimés doivent être stockés de la même façon que des médicaments (à l’abri
+de la chaleur et de l’humidité, hors de portée des enfants).
+Art. 7
 
-1 Les communes des zones 1 et 2 doivent stocker une réserve suffisante de compri-
+Garantie de l'approvisionnement et de la qualité8
 
-més pour être en mesure de ravitailler les nouveaux résidents et les troupes stationnées temporairement en temps de paix et pour compenser les pertes.
-2 Les cantons doivent veiller à ce que l’état des comprimés, stockés de façon décen-
+1 Les communes des zones 1 et 2 doivent stocker une réserve suffisante de comprimés pour être en mesure de ravitailler les nouveaux résidents et les troupes stationnées temporairement en temps de paix et pour compenser les pertes.
 
-tralisée par leurs propres soins ou entreposés dans les communes, soit contrôlé tous
-les deux ans par des experts.
+2 L’institut veille à ce que l’état des comprimés entreposés par les cantons ou les
+
+communes soit régulièrement contrôlé par des spécialistes.9
+3 La population habitant dans les zones 1 et 2 est invitée, dans le cadre de l’essai
+
+annuel des sirènes d’alarme, à contrôler la disponibilité des comprimés distribués
+dans les ménages.10
 
 Section 4
 Echange, remplacement et élimination des comprimés
@@ -161,20 +174,34 @@ Seuil d’intervention
 
 Les critères de décision pour ordonner l’ingestion des comprimés sont fixés dans le
 concept des mesures à prendre en fonction des doses, conformément à l’ordonnance
-du 26 juin 19914 relative à l’organisation d’intervention en cas d’augmentation de la
-radioactivité.
+du 26 juin 199111 relative à l’organisation d’intervention en cas d’augmentation de
+la radioactivité.
+
+8
+9
+10
+11
+
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+RS 732.32
+
+3
+
+814.52
+
+Protection de l'équilibre écologique
+
 Art. 10
 
 Compétence de décision
 
-1 Lors d’incident majeur, les organes compétents de l’organisation d’intervention en
+1 Lors d’accident majeur, les organes compétents de l’organisation d’intervention en
 
-cas d’augmentation de la radioactivité prescrivent:
-a.
-
-dans quelles régions des zones 2 et 3 les comprimés doivent être remis à la
+cas d’augmentation de la radioactivité prescrivent:12
+a.13 dans quelles régions de la zone 3 les comprimés doivent être remis à la
 population;
-
 b.
 
 dans quelles régions des zones 1, 2 et 3 et pour quelle durée, les comprimés
@@ -183,18 +210,7 @@ doivent être pris.
 2 Si la communication avec l’organisation d’intervention mentionnée au 1er alinéa
 
 est perturbée, les gouvernements cantonaux sont compétents.
-
-4
-
-RS 732.32
-
-3
-
-814.52
-
 Art. 11
-
-Protection de l'équilibre écologique
 
 Dosage
 
@@ -220,15 +236,34 @@ Art. 13
 
 Financement
 
-1 Les exploitants d’installations nucléaires sont tenus d’assumer la totalité des coûts
+1 Les exploitants d’installations nucléaires assument la totalité des coûts dans les
 
-dans les zones 1 et 2 et la moitié des coûts dans la zone 3, pour l’acquisition à titre
-préventif, le remplacement et l’élimination des comprimés qui ont atteint la date de
-péremption ainsi que pour l’information de la population et des spécialistes. Ils versent une indemnité forfaitaire aux cantons et aux communes pour les coûts de distribution, de stockage et de remise des comprimés dans les zones 1 et 2.
+zones 1 et 2 et la moitié des coûts dans la zone 3, pour l’acquisition et la distribution
+à titre préventif, les contrôles, le remplacement et l’élimination des comprimés qui
+ont atteint la date de péremption ainsi que pour l’information de la population et des
+spécialistes.14 Ils versent une indemnité forfaitaire aux cantons et aux communes
+pour les coûts de distribution, de stockage et de remise des comprimés dans les zones 1 et 2.
 2 La Confédération assume les coûts relatifs à la zone 3 qui ne sont pas couverts par
 
-les exploitants d’installations nucléaires, en ce qui concerne l’acquisition à titre préventif, le remplacement et l’élimination des comprimés ainsi que l’information de la
-population et des spécialistes.
+les exploitants d’installations nucléaires, en ce qui concerne l’acquisition à titre préventif, les contrôles, le remplacement et l’élimination des comprimés ainsi que
+l’information de la population et des spécialistes.15
+
+12
+13
+14
+15
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+
+Distribution de comprimés d'iode à la population
+
+814.52
+
 3 Les cantons et les communes assument les coûts relatifs à la zone 3 pour la distri-
 
 bution, le stockage et la remise des comprimés à titre préventif.
@@ -246,13 +281,13 @@ Entrée en vigueur
 Art. 14
 La présente ordonnance entre en vigueur le 1er août 1992.
 
-4
+5
 
 814.52
 
-Distribution de comprimés d'iode à la population
+Protection de l'équilibre écologique
 
-Annexe
+Annexe16
 (art. 3)
 
 Liste des communes situées dans la zone 1 ou 2 conformément
@@ -261,11 +296,9 @@ d’urgence au voisinage des installations nucléaires
 (RS 732.33)
 Communes situées dans la zone 1
 
-Communes situées dans la zone 2
-
 Canton d’Argovie
 
-Canton d’Argovie
+Canton de Soleure
 
 Böttstein
 Döttingen
@@ -281,6 +314,46 @@ Villigen
 Wil
 Würenlingen
 
+Däniken
+Dulliken
+Gretzenbach
+Lostorf
+Niedererlinsbach
+Niedergösgen
+Obergösgen
+Rohr
+Schönenwerd
+Stüsslingen
+Winznau
+
+Canton de Berne
+Fernbalm (en partie)
+Golaten
+Mühleberg (en partie)
+Radelfingen (en partie)
+Seedorf (en partie)
+Wileroltigen
+Wohlen bei Bern (en partie)
+
+16
+
+6
+
+Canton de Vaud
+Chabrey
+Cudrefin
+Montmagny
+Oleyres
+Villars Le Grand
+
+Mise à jour selon le ch. II de l'O du 26 fév. 2003 (RO 2003 405).
+
+814.52
+
+Distribution de comprimés d'iode à la population
+
+Communes situées dans la zone 2
+Canton d’Argovie
 Aarau
 Aarburg
 Ammerswil
@@ -316,29 +389,6 @@ Fislisbach
 Freienwil
 Frick
 Gallenkirch
-
-Canton de Berne
-Golaten
-Mühleberg
-Radelfingen
-Wileroltigen
-Canton de Soleure
-Däniken
-Dulliken
-Gretzenbach
-Lostorf
-Niedererlinsbach
-Niedergösgen
-Obergösgen
-Rohr
-Schönenwerd
-Stüsslingen
-Winznau
-
-5
-
-814.52
-
 Gansingen
 Gebenstorf
 Gipf-Oberfrick
@@ -347,6 +397,7 @@ Gränichen
 Habsburg
 Hallwil
 Hausen bei Brugg
+
 Hellikon
 Handschiken
 Herznach
@@ -386,10 +437,6 @@ Neuenhof
 Niederlenz
 Niederrohrdorf
 Oberbözberg
-6
-
-Protection de l'équilibre écologique
-
 Oberehrendingen
 Oberentfelden
 Oberflachs
@@ -398,6 +445,10 @@ Oberhofen
 Oberkulm
 Obermumpf
 Oberrohrdorf
+7
+
+814.52
+
 Obersiggenthal
 Oeschgen
 Oftringen
@@ -415,7 +466,7 @@ Rapperswil
 Safenwil
 Schafisheim
 Scherz
-Schinznch-Bad
+Schinznach-Bad
 Schinznach-Dorf
 Schlossrued
 Schmiedrued
@@ -437,11 +488,6 @@ Teufenthal
 Thalheim
 Turgi
 Ueken
-
-814.52
-
-Distribution de comprimés d'iode à la population
-
 Uerkheim
 Umiken
 Unterbözberg
@@ -450,6 +496,10 @@ Unterendingen
 Unterentfelden
 Unterkulm
 Untersiggenthal
+8
+
+Protection de l'équilibre écologique
+
 Veltheim
 Villnachern
 Vordemwald
@@ -467,34 +517,6 @@ Zetzwil
 Zofingen
 Zurzach
 Zuzgen
-
-Langenbruck
-Läufelfingen
-Lausen
-Liedertswil
-Maisprach
-Niederdorf
-Nusshof
-Oberdorf
-Oltingen
-Ormalingen
-Ramlinsburg
-Rickenbach
-Rothenfluh
-Rümlingen
-Rünenberg
-Sissach
-Tecknau
-Tenniken
-Thürnen
-Titterten
-Waldenburg
-Wenslingen
-Wintersingen
-Wittinsburg
-Zeglingen
-Zunzgen
-
 Canton de Bâle-Campagne
 Anwil
 Arboldswil
@@ -515,7 +537,37 @@ Itingen
 Känerkinden
 Kilchberg
 Lampenberg
+Langenbruck
+Läufelfingen
+Lausen
+Liedertswil
+Maisprach
+Niederdorf
+Nusshof
+Oberdorf
 
+814.52
+
+Distribution de comprimés d'iode à la population
+
+Oltingen
+Ormalingen
+Ramlinsburg
+Rickenbach
+Rothenfluh
+Rümlingen
+Rünenberg
+Sissach
+Tecknau
+Tenniken
+Thürnen
+Titterten
+Waldenburg
+Wenslingen
+Wintersingen
+Wittinsburg
+Zeglingen
+Zunzgen
 Canton de Berne
 Aarberg
 Aegerten
@@ -535,10 +587,6 @@ Büetigen
 Bühl
 Busswil bei Büren
 Clavaleyres (Encl.)
-7
-
-814.52
-
 Deisswil bei Münchenbuchsee
 Diemerswil
 Diessbach bei Büren
@@ -547,7 +595,8 @@ Englisberg
 Epsach
 Erlach
 Evilard
-Ferenbalm
+Ferenbalm (en partie)
+
 Finsterhennen
 Frauenkappelen
 Gals
@@ -576,6 +625,7 @@ Meikirch
 Merzlingen
 Moosseedorf
 Mörigen
+Mühleberg (en partie)
 Münchenbuchsee
 Münchenwiler (Encl.)
 Müntschemier
@@ -586,24 +636,25 @@ Nidau
 Niedermuhlern
 Niederried bei Kallnach
 Oberbalm
-8
-
-Protection de l'équilibre écologique
-
 Orpund
 Ostermundigen
 Port
 Prêles
+Radelfingen (en partie)
 Rapperswil
 Roggwil
 Rüeggisberg
+9
+
+814.52
+
 Ruppoldsried
 Scheunen
 Scheuren
 Schüpfen
 Schwadernau
 Schwarzhäusern
-Seedorf
+Seedorf (en partie)
 Siselen
 Stettlen
 Studen
@@ -620,7 +671,7 @@ Wahlern
 Walperswil
 Wengi
 Wiggiswil
-Wohlen bei Bern
+Wohlen bei Bern (en partie)
 Worben
 Wynau
 Zimmerwald
@@ -635,11 +686,6 @@ Bösingen
 Büchslen
 La Corbaz
 Cordast
-
-814.52
-
-Distribution de comprimés d'iode à la population
-
 Cormagens
 Cormérod
 Courgevaux
@@ -647,6 +693,10 @@ Courlevon
 Cournillens
 Courtaman
 Courtepin
+10
+
+Protection de l'équilibre écologique
+
 Courtion
 Cressier
 Cutterwil (Belfaux)
@@ -684,7 +734,6 @@ Vully-le-Haut
 Wallenbuch
 Wallenried
 Wünnewil-Flamatt
-
 Canton de Lucerne
 Altishofen
 Buchs
@@ -693,6 +742,11 @@ Dagmersellen
 Knutwil
 Kulmerau
 Langnau bei Reiden
+
+814.52
+
+Distribution de comprimés d'iode à la population
+
 Nebikon
 Pfaffnau
 Reiden
@@ -704,6 +758,20 @@ Uffikon
 Wikon
 Wilihof
 Winikon
+
+Niederbuchsiten
+Oberbuchsiten
+Obererlinsbach
+Olten
+Rickenbach
+Schnottwil
+Starrkirch-Wil
+Trimbach
+Walterswil
+Wangen bei Olten
+Wisen
+Wolfwil
+
 Canton de Neuchâtel
 Cornaux
 Cressier
@@ -728,33 +796,13 @@ Kestenholz
 Kienberg
 Neuendorf
 Messen
-9
 
-814.52
-
-Niederbuchsiten
-Oberbuchsiten
-Obererlinsbach
-Olten
-Rickenbach
-Schnottwil
-Starrkirch-Wil
-Trimbach
-Walterswil
-Wangen bei Olten
-Wisen
-Wolfwil
 Canton de Vaud
 Avenches
 Bellerive
 Constantine
 Cudrefin
 Donatyre
-
-10
-
-Protection de l'équilibre écologique
-
 Faoug
 Mur
 Vallamand
@@ -772,3 +820,11 @@ Schöfflisdorf
 Stadel
 Steinmaur
 Weiach
+
+11
+
+814.52
+
+12
+
+Protection de l'équilibre écologique
