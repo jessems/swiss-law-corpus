@@ -1,0 +1,93 @@
+---
+jurisdiction: "SG"
+number: "151.22"
+title: "Regierungsbeschluss über die Aufhebung der Ortsgemeinden Häggenschwil und Waldkirch"
+lang: "de"
+version: "2004-11-01"
+source: "https://www.lexfind.ch/tolv/75366/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15004"
+format: "pdf"
+---
+
+151.22
+
+Regierungsbeschluss
+über die Aufhebung der Ortsgemeinden Häggenschwil und
+Waldkirch
+vom 14. Dezember 2004 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Anwendung von Art. 75 und Art. 98 Abs. 1 Bst. c der Kantonsverfassung
+vom 10. Juni 20012
+als Beschluss:
+I.
+
+1.
+Das Gemeindegesetz vom 23. August 1979 3 wird wie folgt geändert:
+Bestand
+
+Art. 18.4
+1 Der Kanton St.Gallen umfasst 106 Ortsgemeinden. Sie werden
+im Anhang zu diesem Gesetz aufgeführt.
+2.
+Der Anhang zum Gemeindegesetz vom 23. August 19795 wird wie folgt
+geändert:
+
+Überschrift der dritten Spalte. «Ortsgemeinden (106)».
+In der dritten Spalte werden folgende Ortsgemeinden gestrichen:
+a)
+b)
+c)
+
+d)
+
+e)
+
+f)
+
+g)
+
+h)
+
+Häggenschwil,
+Muolen;
+Untereggen;
+Jona,
+Eschenbach,
+Goldingen,
+St.Gallenkappel;
+Oberhelfenschwil,
+Hemberg,
+Krinau;
+Lütisburg,
+Mosnang,
+Kirchberg;
+Mogelsberg,
+Jonschwil,
+Henau;
+Bronschhofen,
+Zuzwil,
+Oberbüren,
+Niederbüren,
+Niederhelfenschwil;
+Waldkirch.
+
+II.
+Dieser Beschluss wird betreffend Häggenschwil ab 1. Juli 2004, betreffend
+Waldkirch ab 1. November 2004 bis zum Vollzugsbeginn der Änderung des
+Gemeindegesetzes vom 23. August 19796 im ordentlichen Verfahren,
+längstens zwei Jahre angewendet.
+Der Präsident der Regierung:
+Dr. Josef Keller
+Der Staatssekretär:
+lic. iur. Martin Gehrer
+
+1 Im Amtsblatt veröffentlicht am 3. Januar 2005, ABl 2005, 25; in Vollzug
+betreffend Häggenschwil ab 1. Juli2004, betreffend Waldkirch ab
+1. November 2004.
+2 sGS 111.1.
+3 sGS 151.2.
+4 Geändert durch RRB über die Aufhebung der Ortsgemeinden
+Häggenschwil und Waldkirch, sGS 151.22.
+5 sGS 151.2.
+6 sGS 151.2.
