@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protocole du 24 février 1988 pour la répression des actes illicites de violence dans les aéroports servant à l'aviation civile internationale, complémentaire à la Convention pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile, faite à Montréal le 23 septembre 1971"
 lang: "fr"
-version: "2004-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20040213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20040213-fr-pdf-a.pdf"
+version: "2004-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20040916/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20040916-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 19901
 Instrument de ratification déposé par la Suisse le 9 octobre 1990
 Entré en vigueur pour la Suisse le 8 novembre 1990
 
-(Etat le 30 mars 2004)
+(Etat le 5 avril 2005)
 
 Les Etats parties au présent Protocole,
 considérant que les actes illicites de violence qui compromettent ou sont de nature à
@@ -139,7 +139,7 @@ dans les langues française, anglaise, espagnole et russe.
 
 Aviation
 
-Champ d’application du protocole le 13 février 2004
+Champ d’application le 16 septembre 2004
 Etats parties
 
 Ratification
@@ -153,6 +153,7 @@ Algérie
 Allemagne
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Autriche
 Azerbaïdjan
@@ -161,6 +162,8 @@ Barbade
 Bélarus
 Belgique
 Belize
+Bénin
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
@@ -174,19 +177,17 @@ Cap-Vert
 Chili
 Chine*
 Hong Kong
+Colombie
 Corée (Sud)
 Costa Rica
 Croatie
-Danemark*
+Cuba
+Danemark
 Iles Féroé
+Djibouti
 Egypte
 El Salvador
 Emirats arabes unis
-Espagne
-Estonie
-Etats-Unis
-Ethiopie
-Fidji
 
 21 septembre
 29 avril
@@ -194,6 +195,7 @@ Fidji
 25 avril
 21 février
 12 février
+10 septembre
 23 octobre
 28 décembre
 23 mars
@@ -202,6 +204,8 @@ Fidji
 1er mai
 20 avril
 10 juin
+19 avril
+1er février
 15 août
 30 octobre
 9 mai
@@ -215,19 +219,17 @@ Fidji
 15 août
 5 mars
 18 juin
+14 janvier
 27 juin
 22 avril
 12 juin
+31 octobre
 23 novembre
 27 septembre
+11 juin
 25 juillet
 8 avril
 9 mars
-8 mai
-22 décembre
-19 octobre
-15 décembre
-21 septembre
 
 4
 
@@ -239,6 +241,7 @@ Entrée en vigueur
 1994
 1989
 1992
+2002 A
 1990 A
 1989
 2000 A
@@ -247,6 +250,8 @@ Entrée en vigueur
 1989
 1999
 1998 A
+2004
+2002
 1994 S
 2000 A
 1997
@@ -260,19 +265,17 @@ Entrée en vigueur
 1989
 1999
 1997
+2004 A
 1990
 2003
 1993 S
+2001 A
 1989
 1994
+2004 A
 2000
 1998
 1989
-1991
-1993 A
-1994
-1999
-1992 A
 
 21 octobre
 29 mai
@@ -280,6 +283,7 @@ Entrée en vigueur
 25 mai
 6 août
 13 mars
+10 octobre
 22 novembre
 27 janvier
 22 avril
@@ -288,6 +292,8 @@ Entrée en vigueur
 6 août
 20 mai
 10 juillet
+19 mai
+3 mars
 6 mars
 29 novembre
 8 juin
@@ -301,19 +307,17 @@ Entrée en vigueur
 14 septembre
 4 avril
 1er juillet
+13 février
 27 juillet
 22 mai
 8 octobre
+30 novembre
 23 décembre
 1er octobre
+11 juillet
 24 août
 8 mai
 6 août
-7 juin
-21 janvier
-18 novembre
-14 janvier
-21 octobre
 
 1998
 2002
@@ -321,6 +325,7 @@ Entrée en vigueur
 1994
 1989
 1992
+2002
 1990
 1990
 2000
@@ -329,6 +334,8 @@ Entrée en vigueur
 1989
 1999
 1998
+2004
+2002
 1992
 2000
 1997
@@ -342,19 +349,17 @@ Entrée en vigueur
 1989
 1999
 1997
+2004
 1990
 2003
 1991
+2001
 1989
 1994
+2004
 2000
 1998
 1989
-1991
-1994
-1994
-2000
-1992
 
 Répression des actes illicites de violence dans les aéroports – Prot.
 
@@ -365,14 +370,25 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Equateur
+Espagne
+Estonie
+Etats-Unis
+Ethiopie
+Fidji
 Finlande
 France*
+Gabon
 Gambie
 Géorgie
 Ghana
 Grèce
+Grenade
 Guatemala
 Guinée
+Guinée équatoriale
+Guyana
+Honduras
 Hongrie
 Inde
 Iran
@@ -388,6 +404,7 @@ Kenya
 Kirghizistan
 Koweït
 Laos
+Lettonie
 Liban
 Libéria
 Libye
@@ -397,26 +414,26 @@ Luxembourg
 Macédoine
 Madagascar
 Maldives
-Mali
-Malte
-Maroc
-Marshall, Iles
-Maurice
-Mexique
-Micronésie
-Moldova
-Monaco
-Mongolie
-Mozambique
 
+4 mars
+8 mai
+22 décembre
+19 octobre
+15 décembre
+21 septembre
 3 avril
 6 septembre
+13 août
 16 juin
 15 février
 15 juillet
 25 avril
+15 janvier
 11 octobre
 1er octobre
+14 janvier
+19 juin
+20 janvier
 7 septembre
 22 mars
 14 février
@@ -432,6 +449,7 @@ Mozambique
 28 février
 8 mars
 7 octobre
+13 avril
 27 mai
 10 mars
 26 juillet
@@ -441,30 +459,30 @@ Mozambique
 4 janvier
 30 mars
 22 mars
-31 octobre
-14 juin
-15 février
-30 mai
-17 août
-11 octobre
-19 mars
-20 juin
-22 décembre
-22 septembre
-16 janvier
 
 0.748.710.31
 
 Entrée en vigueur
 
+2004 A
+1991
+1993 A
+1994
+1999
+1992 A
 1998
 1989
+2003
 2000 A
 1999 A
 1997
 1991
+2002 A
 1994 A
 1998 A
+2004 A
+2004 A
+2004 A
 1988
 1995 A
 2002 A
@@ -480,6 +498,7 @@ Entrée en vigueur
 2000 A
 1989
 2002 A
+1997 A
 1996
 2003
 1996 A
@@ -489,26 +508,26 @@ Entrée en vigueur
 1995 S
 1998
 1999 A
-1990 A
-1991 A
-2002
-1989
-1989
-1990
-2003 A
-1997 A
-1993 A
-1999 A
-2003 A
 
+3 avril
+7 juin
+21 janvier
+18 novembre
+14 janvier
+21 octobre
 3 mai
 6 octobre
+12 septembre
 16 juillet
 17 mars
 14 août
 25 mai
+14 février
 10 novembre
 31 octobre
+13 février
+19 juillet
+19 février
 6 août
 21 avril
 16 mars
@@ -524,6 +543,7 @@ Entrée en vigueur
 29 mars
 6 août
 6 novembre
+13 mai
 26 juin
 9 avril
 25 août
@@ -533,26 +553,26 @@ Entrée en vigueur
 17 septembre
 29 avril
 21 avril
-30 novembre
-14 juillet
-17 mars
-6 août
-16 septembre
-10 novembre
-18 avril
-20 juillet
-21 janvier
-22 octobre
-15 février
 
+2004
+1991
+1994
+1994
+2000
+1992
 1998
 1989
+2003
 2000
 1999
 1997
 1991
+2002
 1994
 1998
+2004
+2002
+2004
 1989
 1995
 2002
@@ -568,6 +588,7 @@ Entrée en vigueur
 2000
 1989
 2002
+1997
 1996
 2003
 1996
@@ -577,18 +598,6 @@ Entrée en vigueur
 1991
 1998
 1999
-1990
-1991
-2002
-1989
-1989
-1990
-2003
-1997
-1994
-1999
-2003
-
 5
 
 0.748.710.31
@@ -602,6 +611,30 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Mali
+31 octobre
+Malte
+14 juin
+Maroc
+15 février
+Marshall, Iles
+30 mai
+Maurice
+17 août
+Mauritanie
+8 juillet
+Mexique
+11 octobre
+Micronésie
+19 mars
+Moldova
+20 juin
+Monaco
+22 décembre
+Mongolie
+22 septembre
+Mozambique
+16 janvier
 Myanmar
 20 mai
 Nicaragua
@@ -632,6 +665,10 @@ Pays-Bas*
 11 juillet
 Pérou
 7 juin
+Philippines
+17 décembre
+Pologne
+12 août
 Portugal
 18 décembre
 République centrafricaine
@@ -640,58 +677,43 @@ République tchèque
 25 mars
 Roumanie
 3 septembre
-15 novembre
 Royaume-Uni*
+15 novembre
 Ile de Man
 14 février
 Russie
 31 mars
-Saint-Vincent-et-les Grenadines29 novembre
+Rwanda
+16 mai
 Sainte-Lucie
 11 juin
+Saint-Vincent-et-les Grenadines29 novembre
 Samoa
 9 juillet
 Sénégal
 24 mars
 Serbie-et-Monténégro
 6 septembre
+Seychelles
+21 mai
 Singapour
 22 novembre
-Slovaquie
-20 mars
-Slovénie
-27 mai
-Soudan
-15 mai
-Sri Lanka
-11 février
-Suède
-26 juillet
-Suisse
-9 octobre
-Suriname
-27 mars
-Syrie
-18 juillet
-Tadjikistan
-29 février
-Thaïlande
-14 mai
-Togo
-9 février
-Trinité-et-Tobago
-3 avril
-Tunisie
-7 juin
-Turkménistan
-25 mai
-Turquie
-7 juillet
-
 6
 
 Entrée en vigueur
 
+1990 A
+1991 A
+2002
+1989
+1989
+2003 A
+1990
+2003 A
+1997 A
+1993 A
+1999 A
+2003 A
 1996 A
 2002 A
 2003 A
@@ -707,6 +729,8 @@ Entrée en vigueur
 2002 A
 1995
 1989
+2003
+2004
 2001
 1991 A
 1993 S
@@ -714,28 +738,27 @@ Entrée en vigueur
 1990
 1997
 1989
-1991
+2002
 1990 A
+1991
 1998 A
 2003
 2001 S
+2004 A
 1996 A
-1995 S
-1992 S
-2000
-1997
-1990
-1990
-2003 A
-2002 A
-1996 A
-1996 A
-1990
-2001 A
-1994 A
-1999 A
-1989
 
+30 novembre
+14 juillet
+17 mars
+6 août
+16 septembre
+7 août
+10 novembre
+18 avril
+20 juillet
+21 janvier
+22 octobre
+15 février
 21 juin
 23 mai
 24 avril
@@ -751,6 +774,8 @@ Entrée en vigueur
 22 août
 10 août
 6 août
+16 janvier
+11 septembre
 17 janvier
 31 juillet
 1er janvier
@@ -758,28 +783,27 @@ Entrée en vigueur
 15 décembre
 14 février
 6 août
-29 décembre
+15 juin
 11 juillet
+29 décembre
 8 août
 24 mars
 27 avril
+20 juin
 22 décembre
-1er janvier
-25 juin
-14 juin
-13 mars
-25 août
-8 novembre
-26 avril
-17 août
-30 juin
-13 juin
-11 mars
-3 mai
-7 juillet
-24 juin
-6 août
 
+1990
+1991
+2002
+1989
+1989
+2003
+1990
+2003
+1997
+1994
+1999
+2003
 1996
 2002
 2003
@@ -795,6 +819,8 @@ Entrée en vigueur
 2002
 1995
 1989
+2004
+2004
 2002
 1991
 1993
@@ -802,27 +828,14 @@ Entrée en vigueur
 1990
 1997
 1989
-1991
+2002
 1990
+1991
 1998
 2003
 1992
+2004
 1996
-1993
-1991
-2000
-1997
-1990
-1990
-2003
-2002
-1996
-1996
-1990
-2001
-1994
-1999
-1989
 
 Répression des actes illicites de violence dans les aéroports – Prot.
 
@@ -833,10 +846,44 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Syrie
+Tadjikistan
+Tanzanie
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
 Ukraine
 Uruguay
 Vietnam
 
+20 mars
+27 mai
+15 mai
+11 février
+26 juillet
+9 octobre
+27 mars
+18 juillet
+29 février
+9 mars
+14 mai
+9 février
+10 décembre
+3 avril
+7 juin
+25 mai
+7 juillet
 3 janvier
 3 décembre
 25 août
@@ -847,19 +894,70 @@ Vietnam
 
 Entrée en vigueur
 
+1995 S
+1992 S
+2000
+1997
+1990
+1990
+2003 A
+2002 A
+1996 A
+2004
+1996 A
+1990
+2002 A
+2001 A
+1994 A
+1999 A
+1989
 1990
 1998 A
 1999 A
 
+1er janvier
+25 juin
+14 juin
+13 mars
+25 août
+8 novembre
+26 avril
+17 août
+30 juin
+8 avril
+13 juin
+11 mars
+9 janvier
+3 mai
+7 juillet
+24 juin
+6 août
 2 février
 2 janvier
 24 septembre
 
+1993
+1991
+2000
+1997
+1990
+1990
+2003
+2002
+1996
+2004
+1996
+1990
+2003
+2001
+1994
+1999
+1989
 1990
 1999
 1999
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site Internet du Gouvernement des Etats-Unis d’Amérique:
 www.state.gov ou obtenus à la Direction du droit international public (DDIP),
