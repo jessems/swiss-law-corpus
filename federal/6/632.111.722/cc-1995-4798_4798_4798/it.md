@@ -4,30 +4,30 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4798_4798_4798"
 title: "Ordinanza del 18 ottobre 1995 concernente il calcolo degli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4798_4798_4798/19990701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4798_4798_4798-19990701-it-pdf-a.pdf"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4798_4798_4798/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4798_4798_4798-20000101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 concernente il calcolo degli
-elementi mobili applicabili all'importazione
+elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 632.111.722
 
-del 18 ottobre 1995 (Stato 29 giugno 1999)
+del 18 ottobre 1995 (Stato 28 dicembre 1999)
 
 Il Consiglio federale svizzero,
-visti gli articoli 1, 2 e 10 della legge federale del 13 dicembre 19741 su l'importazione e l'esportazione dei prodotti agricoli trasformati,
+visti gli articoli 1, 2 e 10 della legge federale del 13 dicembre 1974 1 su l’importazione e l’esportazione dei prodotti agricoli trasformati,
 ordina:
 
 Sezione 1: Principi
 Art. 1
 
-Campo d'applicazione
+Campo d’applicazione
 
-La presente ordinanza fissa il modo di calcolare gli elementi mobili applicabili all'importazione dei prodotti elencati nell'allegato 1 e i relativi elementi di protezione
+La presente ordinanza fissa il modo di calcolare gli elementi mobili applicabili all’importazione dei prodotti elencati nell’allegato 1 e i relativi elementi di protezione
 industriale.
 Art. 2
 
@@ -66,14 +66,14 @@ RS 632.10 Allegato
 1
 
 632.111.722
+
 Art. 3
 
 Tariffa doganale svizzera
 
 Genere e quantità dei prodotti di base
 
-Per calcolare gli elementi mobili delle merci di cui all'allegato 1 ci si attiene ai prodotti
-di base e alle loro quantità medie secondo l'allegato 2.
+Per calcolare gli elementi mobili delle merci di cui all'allegato 1 ci si attiene ai prodotti di base e alle loro quantità medie secondo l'allegato 2.
 Art. 4
 
 Calcolo dell'elemento mobile
@@ -95,13 +95,13 @@ Art. 6
 
 Prezzi determinanti svizzeri
 
-Sono reputati prezzi determinanti svizzeri dei prodotti di base:5
-a.6 per il latte intero in polvere: il prezzo rilevato dall’Ufficio federale dell’agricoltura per quantità acquistate annualmente a partire da 30 t di latte intero in
-polvere destinato all’alimentazione umana, di un tenore in grasso di latte di
-almeno 260 grammi il chilogrammo, diminuito delle eventuali riduzioni secondo l’articolo 4 capoverso 2 della legge federale del 13 dicembre 19747
-sull’importazione e l’esportazione di prodotti agricoli trasformati;
-b.8 per il latte scremato in polvere: il prezzo rilevato dall’Ufficio federale dell’agricoltura per quantità acquistate annualmente a partire da 30 t di latte
-scremato destinato all’alimentazione umana;
+Sono reputati prezzi determinanti svizzeri dei prodotti di base: 5
+a.6 per il latte intero in polvere: il prezzo rilevato dall’Ufficio federale dell’agricoltura per il latte intero in polvere destinato all’alimentazione umana, di un
+tenore in grasso di latte di 260 grammi per chilogrammo, diminuito delle
+eventuali riduzioni secondo l’articolo 4 capoverso 2 della legge federale del
+13 dicembre 19747 sull’importazione e l’esportazione dei prodotti agricoli
+trasformati;
+b.8 per il latte scremato in polvere: il prezzo rilevato dall’Ufficio federale dell’agricoltura per il latte scremato in polvere destinato all’alimentazione umana;
 c.9 per il burro: il prezzo medio all’ingrosso per la qualità utilizzata rilevato
 dall’Ufficio federale dell’agricoltura;
 
@@ -119,22 +119,22 @@ Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° mag. 1999 
 1653).
 Abrogato dal n. I dell'O del 25 nov. 1998 (RU 1999 1653).
 Nuovo testo giusta il n. I 7 dell'O del 7 dic. 1998 (RU 1999 303).
-Nuovo testo giusta il n. II dell’O del 14 aprile 1999 (RU 1999 1517).
+Nuovo testo giusta il n. II dell’O del 13 dic. 1999 (RU 1999 3579).
 RS 632.111.72
-Nuovo testo giusta il n. II dell’O del 14 aprile 1999 (RU 1999 1517).
+Nuovo testo giusta il n. II dell’O del 13 dic. 1999 (RU 1999 3579).
 Nuovo testo giusta il n. II dell’O del 14 aprile 1999 (RU 1999 1517).
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 632.111.722
 
-d.10 per le patate fresche: il prezzo medio calcolato dall’Ufficio federale dell’agricoltura per le patate indigene, non assortite e destinate alla fabbricazione di
-farina di patate per l’alimentazione umana;
+d.10 per le patate fresche: il prezzo medio calcolato dall’Ufficio federale
+dell’agricoltura per le patate indigene, non assortite e destinate alla fabbricazione di farina di patate per l’alimentazione umana;
 e.
 
-per il grano tenero: il prezzo di costo, calcolato dall'Ufficio federale dell'agricoltura, della partita da macinare composta di grano tenero indigeno e grano
-tenero estero;
+per il grano tenero: il prezzo di costo, calcolato dall'Ufficio federale dell'agricoltura, della partita da macinare composta di grano tenero indigeno e
+grano tenero estero;
 
 f.
 
@@ -146,7 +146,7 @@ per la segale: il prezzo di vendita della segale indigena;
 
 h.
 
-per l'orzo e il granoturco: i prezzi medi calcolati dalla Direzione generale
+per l’orzo e il granoturco: i prezzi medi calcolati dalla Direzione generale
 delle dogane in collaborazione con l'Ufficio federale dell'agricoltura, aumentati dei tributi d'entrata, delle importazioni di orzo e granoturco per
 l'alimentazione umana, delle voci 1003.0061 e 1005.9021 della tariffa delle
 dogane11;
@@ -160,21 +160,21 @@ Art. 712
 
 Prezzi determinanti esteri dei prodotti di base
 
-1 Per prezzi esteri dei prodotti di base per il latte intero in polvere, il latte scremato in
+1 Per prezzi esteri dei prodotti di base per il latte intero in polvere, il latte scremato
 
-polvere, il burro, il grano tenero, il grano duro, la segale, l’orzo e il granoturco
+in polvere, il burro, il grano tenero, il grano duro, la segale, l’orzo e il granoturco
 s’intendono i prezzi rappresentativi della CE per questi prodotti di base, detratti gli
-importi di base della CE che sono utilizzati per il calcolo degli elementi agricoli nella
-CE al momento dell’importazione di prodotti di origine svizzera. Se l’importo di base
-della CE è superiore all’aliquota della tariffa doganale comune, quest’ultima è
-applicabile.
-2 Per prezzo estero dei prodotti di base per la farina di grano tenero s’intende il prezzo
+importi di base della CE che sono utilizzati per il calcolo degli elementi agricoli
+nella CE al momento dell’importazione di prodotti di origine svizzera. Se l’importo
+di base della CE è superiore all’aliquota della tariffa doganale comune, quest’ultima
+è applicabile.
+2 Per prezzo estero dei prodotti di base per la farina di grano tenero s’intende il
 
-estero calcolato secondo il capoverso 1 per il grano tenero, moltiplicato per il fattore
-di rendimento tecnico.
-3 Per le patate fresche, il prezzo estero determinante è la media delle prossime quo-
+prezzo estero calcolato secondo il capoverso 1 per il grano tenero, moltiplicato per il
+fattore di rendimento tecnico.
+3 Per le patate fresche, il prezzo estero determinante è il prezzo rappresentativo della
 
-tazioni a termine presso le borse europee per le patate industriali.
+CE per le patate industriali. 13
 4 I prezzi esteri dei prodotti di base di cui ai capoversi 1-3 sono determinati dal-
 
 l’Ufficio federale dell’agricoltura d’intesa con i servizi federali competenti. Esso
@@ -182,17 +182,17 @@ informa le cerchie interessate sul metodo utilizzato.
 5 I prezzi rappresentativi di cui ai capoversi 1 e 3 fissati in monete nazionali sono
 
 convertiti in franchi svizzeri secondo i corsi medi delle divise pubblicati dalla Banca
-nazionale svizzera. Gli importi di base della CE secondo il capoverso 1, fissati in unità
-di conto e pubblicati sulla Gazzetta ufficiale delle CE, sono convertiti in franchi
-
-10
+nazionale svizzera. Gli importi di base della CE secondo il capoverso 1, fissati in
+unità di conto e pubblicati sulla Gazzetta ufficiale delle CE, sono convertiti in fran10
 11
 12
+13
 
-Nuovo testo giusta il n. I 7 dell'O del 7 dic. 1998 (RU 1999 303).
+Nuovo testo giusta il n. I 7 dell’O del 7 dic. 1998 (RU 1999 303).
 RS 632.10 Allegato
 Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° mag. 1999 (RU 1999
 1653).
+Nuovo testo giusta il n. II dell’O del 13 dic. 1999 (RU 1999 3579).
 
 3
 
@@ -200,71 +200,70 @@ Nuovo testo giusta il n. I dell'O del 25 nov. 1998, in vigore dal 1° mag. 1999 
 
 Tariffa doganale svizzera
 
-svizzeri secondo il tasso di conversione del penultimo giorno lavorativo del mese in
-questione, pubblicato nella Gazzetta ufficiale delle CE.
+chi svizzeri secondo il tasso di conversione del penultimo giorno lavorativo del
+mese in questione, pubblicato nella Gazzetta ufficiale delle CE.
 Art. 8
 
 Uova, grasso vegetale e zucchero cristallizzato: differenze di prezzo
 
-Per le uova, il grasso vegetale e lo zucchero cristallizzato si parte dal presupposto che
-la differenza tra i prezzi determinanti svizzeri e esteri corrisponde ai tributi riscossi
-all'importazione di uova in guscio della voce 0407.0010, di altri grassi alimentari
-preparati, senza grasso butirico, della voce 1517.9099, rispettivamente di zucchero
-cristallizzato della voce 1701.9999 della tariffa delle dogane13.
+Per le uova, il grasso vegetale e lo zucchero cristallizzato si parte dal presupposto
+che la differenza tra i prezzi determinanti svizzeri e esteri corrisponde ai tributi riscossi all’importazione di uova in guscio della voce 0407.0010, di altri grassi alimentari preparati, senza grasso butirico, della voce 1517.9099, rispettivamente di
+zucchero cristallizzato della voce 1701.9999 della tariffa delle dogane 14.
 
 Sezione 3: Disposizioni finali
 Art. 9
 
 Esecuzione
 
-D'intesa con il Dipartimento federale dell'economia14, il Dipartimento federale delle
-finanze fissa, di regola ogni trimestre, l'importo degli elementi mobili.
-Art. 9bis 15
+D’intesa con il Dipartimento federale dell’economia15, il Dipartimento federale delle
+finanze fissa, di regola ogni trimestre, l’importo degli elementi mobili.
+Art. 9bis 16
 
 Esecuzione
 
 Nel calcolo dell’elemento mobile per le paste alimentari delle voci di tariffa
-1902.1100/4090, il Dipartimento federale delle finanze, d’intesa con quello dell’economia, può derogare alla presente ordinanza fissando le relative aliquote al medesimo
-livello di quelle applicabili prima del 1° maggio 199916.
+1902.1100/4090, il Dipartimento federale delle finanze, d’intesa con quello
+dell’economia, può derogare alla presente ordinanza fissando le relative aliquote al
+medesimo livello di quelle applicabili prima del 1° maggio 199917.
 Art. 10
 
 Diritto previgente: abrogazione
 
-L'ordinanza omologa del 21 aprile 197617 è abrogata.
+L'ordinanza omologa del 21 aprile 1976 18 è abrogata.
 Art. 11
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1995.
 
-Disposizione finale della modificazione del 14 aprile 199918
+Disposizione finale della modificazione del 14 aprile 199919
 Le merci che figurano sotto la nuova voce 1905.9091 possono essere importate sino
-al 31 dicembre 1999 nel quadro delle quote di contingente doganale già assegnate alle
-aliquote delle voci 2005.2021/22.
+al 31 dicembre 1999 nel quadro delle quote di contingente doganale già assegnate
+alle aliquote delle voci 2005.2021/22.
 
-13
 14
 15
 16
 17
 18
+19
 
 4
 
 RS 632.10 Allegato
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Introdotto dal n. I dell'O del 14 giu. 1999 (RU 1999 1710).
+Introdotto dal n. I dell’O del 14 giu. 1999 (RU 1999 1710).
 Data dell’entrata in vigore della mod. del 25 nov. 1998 (RU 1999 1653).
 [RU 1976 933, 1987 2348, 1988 1074, 1989 139 art. 2 n. 2, 1991 1599 art. 2 n. 4, 1992
 1232 art. 2, 1994 1430 art. 2]
 RU 1999 1514
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 632.111.722
 
-Allegato 119
+Allegato 1 20
 (art. 1)
 
 Elenco delle merci per le quali vengono aumentati gli elementi di
@@ -273,9 +272,9 @@ Voce di tariffa
 
 Designazione della merce
 
-Elemento fisso
-in franchi per
-100 kg lordi
+Elemento fisso in
+franchi per 100
+kg lordi
 
 0403.1010
 0710.4000
@@ -322,7 +321,7 @@ né comprese altrove
 9036
 9037
 
-19
+20
 
 10.—
 1.—
@@ -341,10 +340,10 @@ né comprese altrove
 41.—
 1.—
 
-Aggiornato giusta il n. I dell'O del 29 nov. 1995 (RU 1995 5214), l’art. 2 dell’O del 3 giu.
-1998 (RU 1998 1592), l’art. 2 dell’O del 7 dic. 1998 (RU 1999 314) e l'art. 2 dell'O del 14
-aprile 1999, in vigore dal 1° luglio 1999 (RU 1999 1514). Vedi anche la disp. fin. 14 apr.
-1999 qui avanti.
+Aggiornato giusta il n. I dell'O del 29 nov. 1995 (RU 1995 5214), l’art. 2 dell’O del 3
+giu. 1998 (RU 1998 1592), l’art. 2 dell’O del 7 dic. 1998 (RU 1999 314) e l'art. 2 dell'O
+del 14 aprile 1999, in vigore dal 1° luglio 1999 (RU 1999 1514). Vedi anche la disp. fin.
+14 apr. 1999 qui avanti.
 
 5
 
@@ -403,18 +402,19 @@ ex 2005.
 
 6
 
-Elemento fisso
-in franchi per
-100 kg lordi
+Elemento fisso in
+franchi per 100
+kg lordi
 
 44.—
 Preparazioni alimentari ottenute da fiocchi di cereali
-non tostati o da miscugli di fiocchi di cereali non tostati
-e di fiocchi di cereali tostati o di cereali soffiati
-44.—
+non tostati o da miscugli di fiocchi di cereali non tostati e di fiocchi di cereali tostati o di cereali soffiati
 Cereali
-44.—
 Prodotti della panetteria, della pasticceria o della biscotteria anche con aggiunta di cacao
+
+44.—
+44.—
+
 15.—
 60.—
 27.—
@@ -437,16 +437,16 @@ nelle quali predominano le patate
 cento
 10.—
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 632.111.722
 
 Voce di tariffa
 
-Elemento fisso
-in franchi per
-100 kg lordi
+Elemento fisso in
+franchi per 100
+kg lordi
 
 8000
 2008.1110
@@ -464,7 +464,6 @@ ex 2106.
 Designazione della merce
 
 Granturco dolce (Zea mays var. saccharata), preparato
-
 10.—
 Burro di arachidi, altrimenti preparato o conservato,
 non nominato né compreso altrove
@@ -490,13 +489,10 @@ Mannitolo
 
 Tariffa doganale svizzera
 
-Allegato 220
+Allegato 2 21
 (art. 3)
 
 Ricette standard
-Genere e quantità degli elementi di base
-(in kg per 100 kg di prodotto finito)
-
 Voce di tariffa
 
 Designazione della merce
@@ -568,9 +564,12 @@ granturco
 
 9041
 
-20
+21
 
 8
+
+Genere e quantità degli elementi di base
+(in kg per 100 kg di prodotto finito)
 
 20
 6
@@ -595,11 +594,11 @@ granturco
 24
 
 Aggiornato giusta il n. I dell'O del 29 nov. 1995 (RU 1995 5214), l'art. 2 dell’O del 3 giu.
-1998 (RU 1998 1592), l'art. 2 dell’O del 7 dic. 1998 (RU 1999 314) e l'art. 2 dell'O del 14
-aprile 1999, in vigore dal 1° luglio 1999 (RU 1999 1514). Vedi anche la disp. fin. 14 apr.
-1999 qui avanti.
+1998 (RU 1998 1592), l'art. 2 dell’O del 7 dic. 1998 (RU 1999 314) e l'art. 2 dell'O del
+14 aprile 1999, in vigore dal 1° luglio 1999 (RU 1999 1514). Vedi anche la disp. fin. 14
+apr. 1999 qui avanti.
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 Voce di tariffa
@@ -864,11 +863,11 @@ grasse del latte)
 zucchero cristallizzato
 45
 latte intero in polvere 6
-latte scremato in polvere 8
+latte scremato in polvere8
 grasso vegetale
 20
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 Voce di tariffa
@@ -911,7 +910,7 @@ zucchero cristallizzato
 Estratti di malto; preparazioni alimentari di farine, semolini, amidi, fecole o estratti di malto,
 non contenenti cacao in polvere o che ne contengono in una proporzione inferiore a 50% in
 peso, non nominate né comprese altrove; preparazioni alimentari contenenti prodotti delle
-voci 0401 a 0404, non contenenti cacao in polvere o che ne contengono in una proporzione
+voci 0401 a 0404, non contenenti cacao in pol vere o che ne contengono in una proporzione
 inferiore a 10% in peso, non nominate né comprese altrove:
 – preparazioni per l'alimentazione dei bambini, condizionate per la vendita al minuto:
 – – contenenti prodotti delle voci da 0401 a
@@ -1014,52 +1013,76 @@ Genere e quantità degli elementi di base
 – – – aventi tenore, in peso, di materie grasse
 del latte eccedente 25%
 farina di grano tenero
+20
 burro
+60
 latte intero in polvere
+5
 – – – aventi tenore, in peso, di materie grasse
 del latte eccedente 12%, ma non eccedente 25%
 farina di grano tenero
+30
 latte intero in polvere
+70
 – – – senza materie grasse del latte o aventi
 tenore, in peso, di materie grasse del
 latte non eccedente 12%
 farina di grano tenero
+20
 zucchero cristallizzato
+15
 latte intero in polvere
-latte scremato in polvere
+10
+latte scremato in polvere 10
 grasso vegetale
+5
 uova
+8
 – – altre, non contenenti prodotti delle voci
 0401 a 0404:
 – – – aventi tenore, in peso, di materie grasse
 del latte eccedente 25%
 farina di grano tenero
+20
 burro
+60
 – – – aventi tenore, in peso, di materie grasse
 del latte eccedente 12%, ma non eccedente 25%
 farina di grano tenero
+50
 zucchero cristallizzato
+25
 burro
+22
 – – – senza materie grasse del latte o aventi
 tenore, in peso, di materie grasse del
 latte non eccedente 12%
 – – – – contenenti materie grasse
 farina di grano tenero
+55
 zucchero cristallizzato
+20
 grasso vegetale
+20
 patate fresche
+30
 – – – – altre
 farina di grano tenero
+60
 patate fresche
+30
 zucchero cristallizzato
+20
 – altri:
 – – altri:
 – – – estratti di malto aventi tenore, in pesi di
 estratto secco:
 – – – – eccedente 80%
 orzo
+166
 – – – – non eccedente 80%
 orzo
+140
 – – – preparazioni di prodotti delle voci 0401
 a 0404:
 – – – – contenenti materie grasse del latte,
@@ -1067,64 +1090,32 @@ aventi tenore, in peso, di materie
 grasse del latte:
 – – – – – eccedente 85%
 burro
+120
 – – – – – eccedente 50%, ma non eccedente
 85%
 burro
+90
 zucchero cristallizzato
+15
 – – – – – eccedente 25%, ma non eccedente
 50%
 burro
+50
 zucchero cristallizzato
-
-20
-60
-5
-30
-70
-20
-15
-10
-10
-5
-8
-
-20
-60
-50
-25
-22
-
-55
-20
-20
-30
-60
-30
-20
-
-166
-140
-
-120
-90
-15
-50
 30
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 Voce di tariffa
 
-Designazione della merce
-
 9034
+9035
+
+Designazione della merce
 
 – – – – – eccedente 11%, ma non eccedente
 25%
-
-9035
-
 – – – – – eccedente 1,5%, ma non eccedente
 11%
 
@@ -1195,7 +1186,6 @@ latte intero in polvere
 grasso vegetale
 – – – – – – – altri
 burro
-
 – – – – – – eccedente 3% ma non eccedente
 20%
 – – – – – – – contenenti materie grasse diverse
@@ -1402,13 +1392,10 @@ uova
 10
 20
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 632.111.722
-
-Genere e quantità degli elementi di base
-(in kg per 100 kg di prodotto finito)
 
 Voce di tariffa
 
@@ -1417,9 +1404,8 @@ Designazione della merce
 1904.
 
 Prodotti a base di cereali ottenuti per soffiatura
-o tostatura (p. es. «corn flakes»); cereali (diversi dal granoturco), in grani o in forma di fiocchi
-o di altri grani lavorati (escluse le farine e le
-semole), precotti o altrimenti preparati, non
+o tostatura (p. es. «corn flakes»); cereali (diversi dal granoturco), in grani o in forma di fiocchi o di altri grani lavorati (escluse le farine e
+le semole), precotti o altrimenti preparati, non
 nominati né compresi altrove:
 Latte scremato in polvere
 Grano tenero
@@ -1460,7 +1446,7 @@ grasso vegetale
 uova
 – – non contenente materie grasse
 farina di grano tenero
-– biscotti con aggiunta di dolcificanti; cialde
+– biscotti con aggiunta di dolcificanti; cial de
 e cialdini:
 zucchero cristallizzato
 – – biscotti:
@@ -1474,7 +1460,6 @@ farina di grano tenero
 zucchero cristallizzato
 grasso vegetale
 uova
-– – cialde e cialdini:
 
 1010
 
@@ -1493,6 +1478,9 @@ uova
 3011
 
 3019
+
+Genere e quantità degli elementi di base
+(in kg per 100 kg di prodotto finito)
 
 2
 35
@@ -1568,6 +1556,7 @@ Designazione della merce
 Genere e quantità degli elementi di base
 (in kg per 100 kg di prodotto finito)
 
+– – cialde e cialdini:
 – – – senza aggiunta di zuccheri o di altri dolcificanti
 farina di grano tenero
 – – – con aggiunta di zuccheri o di altri dolcificanti
@@ -1671,13 +1660,10 @@ zucchero cristallizzato
 50
 25
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 632.111.722
-
-Genere e quantità degli elementi di base
-(in kg per 100 kg di prodotto finito)
 
 Voce di tariffa
 
@@ -1685,8 +1671,8 @@ Designazione della merce
 
 2001.
 
-Ortaggi o legumi, frutta e altre parti commestibili di piante, preparati o conservati nell'aceto
-o nell'acido acetico:
+Ortaggi o legumi, frutta e altre parti commestibili di piante, preparati o conservati nell’aceto
+o nell’acido acetico:
 – altri:
 – – ortaggi o legumi e altre parti commestibili
 di piante:
@@ -1724,17 +1710,17 @@ mescolati tra loro:
 – – arachidi:
 – – – burro di arachidi (Peanbutter)
 grasso vegetale
-– altri, compresi i miscugli, esclusi quelli della
-voce 2008.19:
+– altri, compresi i miscugli, esclusi quelli
+della voce 2008.19:
 – – miscugli:
 – – – – granturco, diverso da quello dolce
 (Zea mays var. saccharata)
 granturco
 Estratti, essenze e concentrati di caffè, di tè o
-mate e preparazioni a base di questi prodotti o a
-base di caffè, tè o mate; cicoria torrefatta e altri
-succedanei torrefatti del caffè e loro estratti,
-essenze e concentrati:
+mate e preparazioni a base di questi prodotti o
+a base di caffè, tè o mate; cicoria torrefatta e
+altri succedanei torrefatti del caffè e loro
+estratti, essenze e concentrati:
 – estratti, essenze e concentrati di caffè e preparazioni a base di questi estratti, essenze o
 concentrati o a base di caffè:
 
@@ -1755,6 +1741,9 @@ concentrati o a base di caffè:
 
 9998
 2101.
+
+Genere e quantità degli elementi di base
+(in kg per 100 kg di prodotto finito)
 
 100
 
@@ -1815,33 +1804,47 @@ zucchero cristallizzato
 grasso vegetale
 latte intero in polvere
 
+35
+10
+10
+
 – estratti, essenze e concentrati di tè o di mate
 e preparazioni a base di questi estratti, essenze o concentrati o a base di tè o di mate:
 – – altri:
 zucchero cristallizzato
+35
 latte intero in polvere
+10
 Preparazioni alimentari non nominate né comprese altrove:
 – concentrati di proteine e sostanze proteiche
 testurizzate:
 – – contenenti materie grasse del latte, altre
 materie grasse o zuccheri
 latte intero in polvere
-latte scremato in polvere
+12
+latte scremato in polvere 10
 zucchero cristallizzato
+10
 granturco
+10
 grasso vegetale
+5
 – altre:
 – – mescolanze non alcoliche di estratti o concentrati di sostanze vegetali, dei tipi utilizzati per la fabbricazione di bevande:
 – – – con aggiunta di zuccheri o di altri dolcificanti, aventi tenore, in peso, di saccarosio eccedente 60%
 zucchero cristallizzato
+75
 – – – con aggiunta di zuccheri o di altri dolcificanti, aventi tenore, in peso, di saccarosio eccedente 50%, ma non eccedente
 60%
 zucchero cristallizzato
+55
 – – – con aggiunta di zuccheri o di altri dolcificanti, aventi tenore, in peso, di saccarosio non eccedente 50%
 zucchero cristallizzato
+45
 – – gomma da masticare, caramelle, pastiglie,
 pasticche e simili, senza zuccheri
 granturco
+120
 – – altre preparazioni alimentari:
 – – – altre:
 – – – – contenenti materie grasse del latte,
@@ -1849,58 +1852,37 @@ aventi tenore, in peso, di materie
 grasse del latte:
 – – – – – eccedente 50%
 burro
+100
 zucchero cristallizzato
+10
 – – – – – eccedente 20%, ma non eccedente
 50%:
 – – – – – – contenenti materie grasse diverse
 da quelle del latte, aventi tenore,
 in peso, eccedente 5%
 Burro
+60
 Grasso vegetale
+40
 – – – – – – altri
 Burro
+45
 – – – – – eccedente 3%, ma non eccedente
 20%
 latte intero in polvere
+60
 zucchero cristallizzato
+5
 – – – – – non eccedente 3%, esclusi i prodotti
 della voce 2106.9091
 latte intero in polvere
+12
 latte magro in polvere
-zucchero cristallizzato
-
-35
-10
-10
-
-35
-10
-
-12
-10
-10
-10
-5
-
-75
-
-55
-45
-120
-
-100
-10
-
-60
-40
-45
-60
-5
-12
 30
+zucchero cristallizzato
 15
 
-Calcolo degli elementi mobili applicabili all'importazione
+Calcolo degli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
 
 Voce di tariffa

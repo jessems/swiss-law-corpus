@@ -4,24 +4,23 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4798_4798_4798"
 title: "Verordnung vom 18. Oktober 1995 über die Berechnung der beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4798_4798_4798/19990701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4798_4798_4798-19990701-de-pdf-a.pdf"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4798_4798_4798/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4798_4798_4798-20000101-de-pdf-a.pdf"
 format: "pdf"
 ---
-
-632.111.722
-
-¶
 
 Verordnung
 über die Berechnung der beweglichen
 Teilbeträge bei der Einfuhr von Erzeugnissen
 aus Landwirtschaftsprodukten
-vom 18. Oktober 1995 (Stand am 29. Juni 1999)
+
+632.111.722
+
+vom 18. Oktober 1995 (Stand am 28. Dezember 1999)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 1, 2 und 10 des Bundesgesetzes vom 13. Dezember
-19741 über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten,
+gestützt auf die Artikel 1, 2 und 10 des Bundesgesetzes vom 13. Dezember 19741
+über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten,
 verordnet:
 
 1. Abschnitt: Grundsätze
@@ -35,8 +34,7 @@ Art. 2
 
 Landwirtschaftliche Grundstoffe
 
-Bei der Berechnung der beweglichen Teilbeträge werden folgende landwirtschaftliche
-Grundstoffe berücksichtigt:
+Bei der Berechnung der beweglichen Teilbeträge werden folgende landwirtschaftliche Grundstoffe berücksichtigt:
 Nummer des
 schweizerischen Zolltarifs2
 
@@ -49,6 +47,8 @@ Kapitel 10
 Kapitel 15
 1701
 
+Art. 3
+
 Grundstoffbezeichnung
 
 Vollmilchpulver, Magermilchpulver
@@ -60,6 +60,10 @@ Weichweizenmehl
 Pflanzenfett
 Kristallzucker
 
+Art und Menge der Grundstoffe
+
+Für die Berechnung der beweglichen Teilbeträge bei den Waren nach Anhang 1
+werden die Grundstoffe und deren durchschnittlichen Mengen nach Anhang 2 zugrundegelegt.
 AS 1995 4798
 1
 SR 632.111.72
@@ -69,25 +73,17 @@ SR 632.10 Anhang
 1
 
 632.111.722
-Art. 3
+
+Art. 4
 
 Schweizerischer Zolltarif
-
-Art und Menge der Grundstoffe
-
-Für die Berechnung der beweglichen Teilbeträge bei den Waren nach Anhang 1
-werden die Grundstoffe und deren durchschnittlichen Mengen nach Anhang 2 zugrundegelegt.
-Art. 4
 
 Berechnung des beweglichen Teilbetrages
 
 1 Der bewegliche Teilbetrag wird, unter Vorbehalt entgegengesetzter internationaler
 
 Verpflichtungen, jährlich aufgrund des Unterschiedes zwischen den massgebenden
-in- und ausländischen Grundstoffpreisen und der nach Artikel 3 zu berücksichtigenden Grundstoffmengen festgesetzt, sofern nicht wesentliche Preisänderungen kürzere
-Fristen bedingen. Zu diesem Zweck übermittelt das Bundesamt für Landwirtschaft der
-Eidgenössischen Zollverwaltung am 12. Tag jeden Quartals die ausländischen
-Grundstoffpreise nach Artikel 7.3
+in- und ausländischen Grundstoffpreisen und der nach Artikel 3 zu berücksichtigenden Grundstoffmengen festgesetzt, sofern nicht wesentliche Preisänderungen kürzere Fristen bedingen. Zu diesem Zweck übermittelt das Bundesamt für Landwirtschaft der Eidgenössischen Zollverwaltung am 12. Tag jeden Quartals die ausländischen Grundstoffpreise nach Artikel 7.3
 2 Sind gleichzeitig mehrere Grundstoffe zu berücksichtigen, so entspricht die Höhe
 
 des beweglichen Teilbetrages der Summe der nach Absatz 1 berechneten Beträge.
@@ -100,16 +96,15 @@ Massgebende inländische Grundstoffpreise
 
 Als inländische Grundstoffpreise gelten bei:
 a.5 Vollmilchpulver: der vom Bundesamt für Landwirtschaft ermittelte Preis für
-jährliche Bezugsmengen ab 30 t Vollmilchpulver zu Lebensmittelzwecken,
-mit einem Milchfettgehalt von 260 g pro Kilogramm, reduziert um allfällige
-Abzüge nach Artikel 4 Absatz 2 des Bundesgesetzes vom 13. Dezember 19746
-über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten;
+Vollmilchpulver zu Lebensmittelzwecken, mit einem Milchfettgehalt von
+260 g pro Kilogramm, reduziert um allfällige Abzüge nach Artikel 4 Absatz 2 des Bundesgesetzes vom 13. Dezember 19746 über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten;
 b.7 Magermilchpulver: der vom Bundesamt für Landwirtschaft ermittelte Preis
-für jährliche Bezugsmengen ab 30 t Magermilchpulver zu Lebensmittelzwecken;
+für Magermilchpulver zu Lebensmittelzwecken;
 c.8 Butter: der vom Bundesamt für Landwirtschaft ermittelte durchschnittliche
 Grosshandelspreis für die verwendete Qualität;
 d.9 Frischkartoffeln: der vom Bundesamt für Landwirtschaft ermittelte Durchschnittspreis für unsortierte inländische Kartoffeln zur Herstellung von
 Kartoffelmehl für die menschliche Ernährung.
+
 3
 4
 5
@@ -119,19 +114,6 @@ Kartoffelmehl für die menschliche Ernährung.
 9
 
 2
-
-Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1653).
-Aufgehoben durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1653).
-Fassung gemäss Ziff. II der V vom 14. April 1999 (AS 1999 1517).
-SR 632.111.72
-Fassung gemäss Ziff. II der V vom 14. April 1999 (AS 1999 1517).
-Fassung gemäss Ziff. II der V vom 14. April 1999 (AS 1999 1517).
-Fassung gemäss Ziff. I 7 der V vom 7. Dez. 1998 (AS 1999 303).
-
-Berechnung der beweglichen Teilbeträge bei der Einfuhr
-von Erzeugnissen aus Landwirtschaftsprodukten
-
-632.111.722
 
 e.
 
@@ -144,6 +126,20 @@ Hartweizen: die vom Bundesamt für Landwirtschaft ermittelten Gestehungskosten f
 g.
 
 Roggen: der Abgabepreis für inländischen Roggen;
+
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Mai 1999 (AS 1999
+1653).
+Aufgehoben durch Ziff. I der V vom 25. Nov. 1998 (AS 1999 1653).
+Fassung gemäss Ziff. II der V vom 13. Dez. 1999 (AS 1999 3579).
+SR 632.111.72
+Fassung gemäss Ziff. II der V vom 13. Dez. 1999 (AS 1999 3579).
+Fassung gemäss Ziff. II der V vom 14. April 1999 (AS 1999 1517).
+Fassung gemäss Ziff. I 7 der V vom 7. Dez. 1998 (AS 1999 303).
+
+Berechnung der beweglichen Teilbeträge bei der Einfuhr
+von Erzeugnissen aus Landwirtschaftsprodukten
+
+632.111.722
 
 h.
 
@@ -161,20 +157,17 @@ Massgebende ausländische Grundstoffpreise
 
 1 Als ausländische Grundstoffpreise für Vollmilchpulver, Magermilchpulver, Butter,
 
-Weichweizen, Hartweizen, Roggen, Gerste und Mais gelten die repräsentativen Preise
-der EG für diese Grundstoffe, abzüglich der EG-Grundbeträge, die für die Berechnung
-der EG-Agrarteilbeträge beim Import von Erzeugnissen schweizerischen Ursprungs
-angewendet werden. Liegt der EG-Grundbetrag über dem Ansatz im Gemeinsamen
-Zolltarif, wird der letztere angewandt.
+Weichweizen, Hartweizen, Roggen, Gerste und Mais gelten die repräsentativen
+Preise der EG für diese Grundstoffe, abzüglich der EG-Grundbeträge, die für die Berechnung der EG-Agrarteilbeträge beim Import von Erzeugnissen schweizerischen
+Ursprungs angewendet werden. Liegt der EG-Grundbetrag über dem Ansatz im Gemeinsamen Zolltarif, wird der letztere angewandt.
 2 Als ausländischer Grundstoffpreis für Weichweizenmehl gilt der nach Absatz 1
 
-ermittelte ausländische Grundstoffpreis für Weichweizen, multipliziert mit dem technischen Ausbeutefaktor.
-3 Bei Frischkartoffeln gilt als ausländischer Grundstoffpreis der Durchschnitt der
+ermittelte ausländische Grundstoffpreis für Weichweizen, multipliziert mit dem
+technischen Ausbeutefaktor.
+3 Bei Frischkartoffeln gilt als ausländischer Grundstoffpreis der repräsentative Preis
 
-nächsten Terminnotierungen für Industriekartoffeln an europäischen Börsen.
-4 Die ausländischen Grundstoffpreise nach den Absätzen 1 - 3 werden vom Bundes-
-
-amt für Landwirtschaft im Einvernehmen mit den zuständigen Bundesstellen ermittelt. Es informiert die interessierten Kreise über die angewandte Methode.
+der EG für Industriekartoffeln.12
+4 Die ausländischen Grundstoffpreise nach den Absätzen 1 - 3 werden vom Bundesamt für Landwirtschaft im Einvernehmen mit den zuständigen Bundesstellen ermittelt. Es informiert die interessierten Kreise über die angewandte Methode.
 5 Die Umrechnung der in nationalen Währungen festgelegten repräsentativen Preise
 
 nach den Absätzen 1 und 3 in Schweizer Franken erfolgt nach den von der Schweizerischen Nationalbank publizierten mittleren Devisenkursen. Die Umrechnung der
@@ -187,21 +180,25 @@ Preisunterschiede bei Eiern, Pflanzenfett und Kristallzucker
 
 Bei Eiern, Pflanzenfett und Kristallzucker entspricht der Unterschied zwischen den
 massgebenden in- und ausländischen Grundstoffpreisen den Abgaben, die bei der
+Einfuhr von Eiern in Schalen der Zolltarif-Nummer13 0407.0010, von anderen zubereiteten Speisefetten, ohne Milchfettgehalt, der Zolltarif-Nummer 1517.9099 bzw.
+von Kristallzucker der Zolltarif-Nummer 1701.9999 erhoben werden.
 
 10
 11
+12
+13
 
 SR 632.10 Anhang
-Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1653).
+Fassung gemäss Ziff. I der V vom 25. Nov. 1998, in Kraft seit 1. Mai 1999 (AS 1999
+1653).
+Fassung gemäss Ziff. II der V vom 13. Dez. 1999 (AS 1999 3579).
+SR 632.10 Anhang
 
 3
 
 632.111.722
 
 Schweizerischer Zolltarif
-
-Einfuhr von Eiern in Schalen der Zolltarif-Nummer12 0407.0010, von anderen zubereiteten Speisefetten, ohne Milchfettgehalt, der Zolltarif-Nummer 1517.9099 bzw.
-von Kristallzucker der Zolltarif-Nummer 1701.9999 erhoben werden.
 
 3. Abschnitt: Schlussbestimmungen
 Art. 9
@@ -210,38 +207,36 @@ Vollzug
 
 Die beweglichen Teilbeträge werden vom Eidgenössischen Finanzdepartement im
 Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement festgesetzt.
-Art. 9bis13
+Art. 9bis14
 
 Vollzug
 
 Das Eidgenössische Finanzdepartement kann, im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement, bei der Berechnung der beweglichen Teilbeträge für Teigwaren der Zolltarif-Nummern 1902.1100/4090 von dieser Verordnung
 abweichen, indem es deren Ansätze auf der selben Höhe festsetzt, wie sie vor dem 1.
-Mai 199914 anwendbar waren.
+Mai 1999 15 anwendbar waren.
 Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 21. April 197615 über die Berechnung der beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
+Die Verordnung vom 21. April 197616 über die Berechnung der beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
 Art. 11
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1995 in Kraft.
 
-Schlussbestimmung der Änd. vom 14. April 199916
+Schlussbestimmung der Änd. vom 14. April 199917
 Waren, die unter die neue Tarif-Nr. 1905.9091 fallen, können bis zum 31. Dezember
 1999 im Rahmen der bereits zugeteilten Zollkontingentsanteile zu den Zollansätzen
 der Tarif-Nrn. 2005.2021/22 eingeführt werden.
 
-12
-13
 14
 15
 16
+17
 
 4
 
-SR 632.10 Anhang
 Eingefügt durch Ziff. I der V vom 14. Juni 1999 (AS 1999 1610).
 Datum des Inkrafttretens der Änderung vom 25. November 1998.
 [AS 1976 933, 1987 2349, 1988 1074, 1989 139 Art. 2 Ziff. 2, 1991 1599 Art. 2 Ziff. 4,
@@ -253,7 +248,7 @@ von Erzeugnissen aus Landwirtschaftsprodukten
 
 632.111.722
 
-Anhang 117
+Anhang 118
 (Art. 1)
 
 Waren, bei denen die Industrieschutzelemente um bewegliche
@@ -272,10 +267,6 @@ ex 1704.
 2091/9029
 ex 1901.
 
-ex
-
-17
-
 1011/1013
 1021/1022
 2081/2083
@@ -292,6 +283,8 @@ ex
 9081/9089
 9091/9096
 
+18
+
 Warenbezeichnung
 
 Industrieschutzelement
@@ -304,9 +297,14 @@ Zuckerwaren ohne Kakaogehalt
 
 10.—
 10.—
+41.—
+53.—
+53.—
 
 Schokolade und andere kakaohaltige Nahrungsmittelzubereitungen
-
+10.—
+1.—
+10.—
 Malzextrakt; Nahrungsmittelzubereitungen aus Mehl,
 Griess, Stärke oder Malzextrakt, kein Kakaopulver
 enthaltend oder mit einem Gehalt an Kakaopulver von
@@ -314,14 +312,6 @@ weniger als 50 Gewichtsprozent, anderweit weder genannt noch inbegriffen; Nahrun
 aus Waren der Nrn. 0401 bis 0404, kein Kakaopulver
 enthaltend oder mit einem Gehalt an Kakaopulver von
 weniger als 10 Gewichtsprozent, anderweit weder genannt noch inbegriffen
-
-41.—
-53.—
-53.—
-10.—
-1.—
-10.—
-
 10.—
 20.—
 10.—
@@ -339,9 +329,9 @@ weniger als 10 Gewichtsprozent, anderweit weder genannt noch inbegriffen
 20.—
 
 Bereinigt gemäss Ziff. I der V vom 29. Nov. 1995 (AS 1995 5214), Art. 2 der V vom 3.
-Juni 1998 (AS 1998 1592), Art. 3 der V vom 7. Dez. 1998 (AS 1999 314) und Art. 2 der V
-vom 14. April 1999, in Kraft seit 1.Juli 1999 (AS 1999 1514). Siehe auch die SchlB der
-Änd. 14.4.1999 hiervor.
+Juni 1998 (AS 1998 1592), Art. 3 der V vom 7. Dez. 1998 (AS 1999 314) und Art. 2 der
+V vom 14. April 1999, in Kraft seit 1.Juli 1999 (AS 1999 1514). Siehe auch die SchlB
+der Änd. 14.4.1999 hiervor.
 
 5
 
@@ -355,8 +345,7 @@ Warenbezeichnung
 
 Teigwaren, auch gekocht oder gefüllt (mit Fleisch oder
 anderen Stoffen) oder in anderer Weise zubereitet, wie
-Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi,
-Ravioli, Cannelloni; Couscous, auch zubereitet
+Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi, Ravioli, Cannelloni; Couscous, auch zubereitet
 
 1100/1900
 2000/3000
@@ -391,12 +380,19 @@ ex 2005.
 8000
 2008.1110
 9998
-ex 2101.
 
 6
 
 Schweizerischer Zolltarif
 
+Industrieschutzelement
+Fr. je 100 kg
+brutto
+
+3.—
+44.—
+3.—
+44.—
 Nahrungsmittel auf der Grundlage von Getreide, durch
 Aufblähen oder Rösten hergestellt (z.B. Corn Flakes);
 Getreide (anderes als Mais) in Form von Körnern oder
@@ -406,8 +402,12 @@ anderer Weise zubereitet, anderweit weder genannt
 noch inbegriffen:
 Nahrungsmittelzubereitungen, hergestellt aus nicht
 gerösteten Getreideflocken oder aus Mischungen von
-nicht gerösteten Getreideflocken und gerösteten
-Getreideflocken oder aufgeblähtem Getreide
+nicht gerösteten Getreideflocken und gerösteten Getreideflocken oder aufgeblähtem Getreide
+
+44.—
+44.–
+
+44.—
 Back- oder Konditoreiwaren, auch Kakao enthaltend
 
 Zuckermais (Zea mays var. saccharatta), zubereitet
@@ -424,21 +424,7 @@ Erdnusspaste, in anderer Weise zubereitet oder haltbar
 gemacht, anderweit weder genannt noch inbegriffen
 Mais, anderer als Zuckermais (Zea mays
 var. saccharata)
-Waren auf der Grundlage von Kaffee oder Tee
 
-Industrieschutzelement
-Fr. je 100 kg
-brutto
-
-3.—
-44.—
-3.—
-44.—
-
-44.—
-44.–
-
-44.—
 15.—
 60.—
 27.—
@@ -466,6 +452,7 @@ von Erzeugnissen aus Landwirtschaftsprodukten
 
 Tarifnummer
 
+ex 2101.
 1290
 2090
 ex 2106.
@@ -483,6 +470,7 @@ Industrieschutzelement
 Fr. je 100 kg
 brutto
 
+Waren auf der Grundlage von Kaffee oder Tee
 44.—
 44.—
 Nahrungsmittelzubereitungen, anderweit weder genannt noch inbegriffen
@@ -501,7 +489,7 @@ Mannit
 
 Schweizerischer Zolltarif
 
-Anhang 218
+Anhang 219
 (Art. 3)
 
 Standardrezepturen
@@ -525,21 +513,19 @@ von Früchten oder Kakao:
 1010
 1020
 
-– – mit einem Gehalt an Saccharose von
-mehr
+– – mit einem Gehalt an Saccharose von mehr
 als 60 Gewichtsprozent, jedoch nicht
 mehr als 70 Gewichtsprozent
 
 1030
 
-– – mit einem Gehalt an Saccharose von
-nicht
+– – mit einem Gehalt an Saccharose von nicht
 mehr als 60 Gewichtsprozent
 
 9010
 9020
 
-18
+19
 
 8
 
@@ -549,8 +535,7 @@ Dampf gekocht, gefroren:
 Zuckerwaren ohne Kakaogehalt
 (einschliesslich weisse Schokolade):
 – Kaugummi, auch mit Zucker überzogen:
-– – mit einem Gehalt an Saccharose von
-mehr
+– – mit einem Gehalt an Saccharose von mehr
 als 70 Gewichtsprozent
 
 – andere:
@@ -632,8 +617,8 @@ Kristallzucker
 
 Bereinigt gemäss Ziff. I der V vom 29. Nov. 1995 (AS 1995 5214), Art. 2 der V vom 3.
 Juni 1998 (AS 1998 1592), Art. 3 der V vom 7. Dez. 1998 (AS 1999 314) und Art. 2 der
-V vom 14. April 1999, in Kraft seit 1.Juli 1999 (AS 1999 1514). Siehe auch die SchlB der
-Änd. 14.4.1999 hiervor.
+V vom 14. April 1999, in Kraft seit 1.Juli 1999 (AS 1999 1514). Siehe auch die SchlB
+der Änd. 14.4.1999 hiervor.
 
 632.111.722
 
@@ -644,10 +629,17 @@ Tarifnummer
 
 Warenbezeichnung
 
+Art und Menge der Grundstoffe
+(in Kilo je 100 kg Fertigprodukt)
+
 9042
 
 – – – – mehr als 50 Gewichtsprozent, jedoch
 nicht mehr als 70 Gewichtsprozent
+
+Kristallzucker
+
+60
 
 9043
 
@@ -660,77 +652,6 @@ nicht mehr als 70 Gewichtsprozent
 9060
 
 – – – Milchfett enthaltend
-
-9091
-9092
-9093
-1806.
-
-1010
-1020
-
-2011
-2012
-
-– – andere, mit einem Gehalt an Saccharose
-von:
-– – – mehr als 70 Gewichtsprozent
-– – – mehr als 50 Gewichtsprozent, jedoch
-nicht mehr als 70 Gewichtsprozent
-– – – nicht mehr als 50 Gewichtsprozent
-Schokolade und andere kakaohaltige Nahrungsmittelzubereitungen:
-– Kakaopulver mit Zusatz von Zucker oder
-anderen Süssstoffen:
-– – mit einem Gehalt an Saccharose von
-mehr
-als 65 Gewichtsprozent
-– – mit einem Gehalt an Saccharose von
-nicht
-mehr als 65 Gewichtsprozent
-– andere Zubereitungen, in Blöcken mit einem
-Gewicht von mehr als 2 kg, oder flüssig,
-pastenförmig, in Pulverform, granuliert oder
-in ähnlichen Formen, in Behältnissen oder
-unmittelbaren Umschliessungen mit einem
-Inhalt von mehr als 2 kg:
-– – Mischungen mit einem Gehalt von mehr
-als 12 Gewichtsprozent an Milchfett
-oder von mehr als 20 Gewichtsprozent
-an Milchbestandteilen, mit einem Gehalt
-an Milchfett von:
-– – – mehr als 85 Gewichtsprozent
-– – – mehr als 50 Gewichtsprozent, jedoch
-nicht mehr als 85 Gewichtsprozent
-
-2013
-
-– – – mehr als 25 Gewichtsprozent, jedoch
-nicht mehr als 50 Gewichtsprozent
-
-2014
-
-– – – mehr als 11 Gewichtsprozent, jedoch
-nicht mehr als 25 Gewichtsprozent
-
-2015
-
-– – – mehr als 1,5 Gewichtsprozent, jedoch
-nicht mehr als 11 Gewichtsprozent
-
-2019
-
-– – – andere
-– – andere:
-– – – in massiven Blöcken:
-
-Art und Menge der Grundstoffe
-(in Kilo je 100 kg Fertigprodukt)
-
-Mais
-Kristallzucker
-
-24
-60
 
 Mais
 Kristallzucker
@@ -802,15 +723,81 @@ Kristallzucker
 70
 10
 
+9091
+9092
+9093
+1806.
+
+1010
+1020
+
+2011
+2012
+
+– – andere, mit einem Gehalt an Saccharose
+von:
+– – – mehr als 70 Gewichtsprozent
+– – – mehr als 50 Gewichtsprozent, jedoch
+nicht mehr als 70 Gewichtsprozent
+– – – nicht mehr als 50 Gewichtsprozent
+Schokolade und andere kakaohaltige Nahrungsmittelzubereitungen:
+– Kakaopulver mit Zusatz von Zucker oder
+anderen Süssstoffen:
+– – mit einem Gehalt an Saccharose von mehr
+als 65 Gewichtsprozent
+– – mit einem Gehalt an Saccharose von nicht
+mehr als 65 Gewichtsprozent
+– andere Zubereitungen, in Blöcken mit einem
+Gewicht von mehr als 2 kg, oder flüssig,
+pastenförmig, in Pulverform, granuliert oder
+in ähnlichen Formen, in Behältnissen oder
+unmittelbaren Umschliessungen mit einem
+Inhalt von mehr als 2 kg:
+– – Mischungen mit einem Gehalt von mehr
+als 12 Gewichtsprozent an Milchfett
+oder von mehr als 20 Gewichtsprozent
+an Milchbestandteilen, mit einem Gehalt
+an Milchfett von:
+– – – mehr als 85 Gewichtsprozent
+– – – mehr als 50 Gewichtsprozent, jedoch
+nicht mehr als 85 Gewichtsprozent
+
+2013
+
+– – – mehr als 25 Gewichtsprozent, jedoch
+nicht mehr als 50 Gewichtsprozent
+
+2014
+
+– – – mehr als 11 Gewichtsprozent, jedoch
+nicht mehr als 25 Gewichtsprozent
+
+2015
+
+– – – mehr als 1,5 Gewichtsprozent, jedoch
+nicht mehr als 11 Gewichtsprozent
+
+2019
+
+– – – andere
+– – andere:
+– – – in massiven Blöcken:
+– – – – Milchbestandteile enthaltend, mit
+einem Gehalt an Milchfett von:
+
 9
 
 632.111.722
+
 Tarifnummer
+
+Warenbezeichnung
+
+Art und Menge der Grundstoffe
+(in Kilo je 100 kg Fertigprodukt)
 
 2091
 
-– – – – Milchbestandteile enthaltend, mit
-einem Gehalt an Milchfett von:
 – – – – – mehr als 6 Gewichtsprozent
 
 2092
@@ -818,6 +805,14 @@ einem Gehalt an Milchfett von:
 – – – – – mehr als 3 Gewichtsprozent,
 jedoch nicht mehr als
 6 Gewichtsprozent
+
+Kristallzucker
+Vollmilchpulver
+Kristallzucker
+
+50
+28
+50
 
 2093
 
@@ -830,84 +825,6 @@ jedoch nicht mehr als
 – – – – Milchbestandteile enthaltend:
 – – – – – anderes Fett als Milchfett
 enthaltend (mit oder ohne Milchfett)
-
-2095
-
-2096
-
-– – – – – andere
-
-2097
-
-– – – – keine Milchbestandteile enthaltend:
-– – – – – Fett enthaltend
-
-2099
-
-3111
-
-– – – – – andere
-– andere, in Form von Tafeln, Stengeln oder
-Riegeln:
-– – gefüllt:
-– – – Milchbestandteile enthaltend:
-– – – – anderes Fett als Milchfett enthaltend
-(mit oder ohne Milchfett)
-
-3119
-
-– – – – andere
-
-3121
-
-– – – keine Milchbestandteile enthaltend:
-– – – – Fett enthaltend
-
-3129
-
-3211
-
-– – – – andere
-– – nicht gefüllt:
-– – – Milchschokolade, mit einem Gehalt an
-Milchfett von:
-– – – – mehr als 3 Gewichtsprozent
-
-3212
-
-– – – – mehr als 3 Gewichtsprozent, jedoch
-nicht mehr als 6 Gewichtsprozent
-
-3213
-
-– – – – nicht mehr als 3 Gewichtsprozent
-
-3290
-
-– – – andere
-– andere:
-– – Milchbestandteile enthaltend:
-– – – anderes Fett als Milchfett enthaltend
-(mit oder ohne Milchfett)
-
-9011
-
-10
-
-Warenbezeichnung
-
-Schweizerischer Zolltarif
-
-Art und Menge der Grundstoffe
-(in Kilo je 100 kg Fertigprodukt)
-
-Kristallzucker
-Vollmilchpulver
-Kristallzucker
-
-50
-28
-50
 
 Vollmilchpulver
 Kristallzucker
@@ -993,7 +910,76 @@ Kristallzucker
 
 45
 
-632.111.722
+Vollmilchpulver
+Magermilchpulver
+
+6
+8
+
+2095
+
+2096
+
+– – – – – andere
+
+2097
+
+– – – – keine Milchbestandteile enthaltend:
+– – – – – Fett enthaltend
+
+2099
+
+3111
+
+– – – – – andere
+– andere, in Form von Tafeln, Stengeln oder
+Riegeln:
+– – gefüllt:
+– – – Milchbestandteile enthaltend:
+– – – – anderes Fett als Milchfett enthaltend
+(mit oder ohne Milchfett)
+
+3119
+
+– – – – andere
+
+3121
+
+– – – keine Milchbestandteile enthaltend:
+– – – – Fett enthaltend
+
+3129
+
+3211
+
+– – – – andere
+– – nicht gefüllt:
+– – – Milchschokolade, mit einem Gehalt an
+Milchfett von:
+– – – – mehr als 3 Gewichtsprozent
+
+3212
+
+– – – – mehr als 3 Gewichtsprozent, jedoch
+nicht mehr als 6 Gewichtsprozent
+
+3213
+
+– – – – nicht mehr als 3 Gewichtsprozent
+
+3290
+
+– – – andere
+– andere:
+– – Milchbestandteile enthaltend:
+– – – anderes Fett als Milchfett enthaltend
+(mit oder ohne Milchfett)
+
+9011
+
+10
+
+Schweizerischer Zolltarif
 
 Berechnung der beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
@@ -1026,10 +1012,9 @@ Mehl, Griess, Stärke oder Malzextrakt, kein
 Kakaopulver enthaltend oder mit einem Gehalt
 von weniger als 50 Gewichtsprozent, anderweit
 weder genannt noch inbegriffen; Nahrungsmittelzubereitungen aus Waren der Nrn. 0401
-bis 0404, kein Kakaopulver enthaltend oder mit
-einem Gehalt an Kakaopulver von weniger als
-10 Gewichtsprozent, anderweit weder genannt
-noch inbegriffen:
+bis 0404, kein Kakaopulver enthaltend oder
+mit einem Gehalt an Kakaopulver von weniger
+als 10 Gewichtsprozent, anderweit weder genannt noch inbegriffen:
 – Zubereitungen zur Ernährung von Kindern,
 in Aufmachung für den Einzelverkauf:
 – – Waren der Nrn. 0401 bis 0404 enthaltend:
@@ -1062,18 +1047,16 @@ enthaltend:
 – – – mit einem Gehalt an Milchfett von
 mehr als 25 Gewichtsprozent
 
+632.111.722
+
 Art und Menge der Grundstoffe
 (in Kilo je 100 kg Fertigprodukt)
 
-Vollmilchpulver
-Magermilchpulver
 Pflanzenfett
 Kristallzucker
 Vollmilchpulver
 Magermilchpulver
 
-6
-8
 20
 45
 6
@@ -1138,13 +1121,21 @@ Weichweizenmehl
 20
 
 Butter
+Vollmilchpulver
 
 60
+05
 
 11
 
 632.111.722
+
 Tarifnummer
+
+Warenbezeichnung
+
+Art und Menge der Grundstoffe
+(in Kilo je 100 kg Fertigprodukt)
 
 2082
 
@@ -1152,76 +1143,15 @@ Tarifnummer
 mehr als 12 Gewichtsprozent, jedoch
 nicht mehr als 25 Gewichtsprozent
 
+Weichweizenmehl
+
+30
+
 2083
 
 – – – ohne Milchfett oder mit einem Gehalt
 an Milchfett von nicht mehr als
 12 Gewichtsprozent
-
-2091
-2092
-
-– – andere, keine Waren der Nrn. 0401 bis
-0404:
-– – – mit einem Gehalt an Milchfett von
-mehr als 25 Gewichtsprozent
-– – – mit einem Gehalt an Milchfett von
-mehr als 12 Gewichtsprozent, jedoch
-nicht mehr als 25 Gewichtsprozent
-
-2093
-
-– – – ohne Milchfett oder mit einem Gehalt
-an Milchfett von nicht mehr als
-12 Gewichtsprozent:
-– – – – Fett enthaltend
-
-2099
-
-– – – – andere
-
-9021
-9022
-
-9031
-9032
-
-9033
-
-12
-
-Warenbezeichnung
-
-– andere:
-– – andere:
-– – – Malz-Extrakt, mit einem Gehalt an
-Trockensubstanz von:
-– – – – mehr als 80 Gewichtsprozent
-– – – – nicht mehr als 80 Gewichtsprozent
-– – – Zubereitungen aus Waren
-der Nrn. 0401 bis 0404:
-– – – – in Pulverform, granuliert oder in
-anderen festen Formen:
-– – – – – Milchfett enthaltend, mit einem
-Gehalt an Milchfett von:
-– – – – – – mehr als 85 Gewichtsprozent
-– – – – – – mehr als 50 Gewichtsprozent,
-jedoch nicht mehr als
-85 Gewichtsprozent
-– – – – – – mehr als 25 Gewichtsprozent,
-jedoch nicht mehr als
-50 Gewichtsprozent
-
-Schweizerischer Zolltarif
-
-Art und Menge der Grundstoffe
-(in Kilo je 100 kg Fertigprodukt)
-
-Vollmilchpulver
-Weichweizenmehl
-
-05
-30
 
 Vollmilchpulver
 Weichweizenmehl
@@ -1292,18 +1222,64 @@ Butter
 50
 
 Kristallzucker
+Vollmilchpulver
 
 30
+85
 
-632.111.722
+2091
+2092
 
-Berechnung der beweglichen Teilbeträge bei der Einfuhr
-von Erzeugnissen aus Landwirtschaftsprodukten
+– – andere, keine Waren der Nrn. 0401 bis
+0404:
+– – – mit einem Gehalt an Milchfett von
+mehr als 25 Gewichtsprozent
+– – – mit einem Gehalt an Milchfett von
+mehr als 12 Gewichtsprozent, jedoch
+nicht mehr als 25 Gewichtsprozent
 
-Warenbezeichnung
+2093
 
-Art und Menge der Grundstoffe
-(in Kilo je 100 kg Fertigprodukt)
+– – – ohne Milchfett oder mit einem Gehalt
+an Milchfett von nicht mehr als
+12 Gewichtsprozent:
+– – – – Fett enthaltend
+
+2099
+
+– – – – andere
+
+9021
+9022
+
+9031
+9032
+
+12
+
+Schweizerischer Zolltarif
+
+– andere:
+– – andere:
+– – – Malz-Extrakt, mit einem Gehalt an Trokkensubstanz von:
+– – – – mehr als 80 Gewichtsprozent
+– – – – nicht mehr als 80 Gewichtsprozent
+– – – Zubereitungen aus Waren
+der Nrn. 0401 bis 0404:
+– – – – in Pulverform, granuliert oder in
+anderen festen Formen:
+– – – – – Milchfett enthaltend, mit einem
+Gehalt an Milchfett von:
+– – – – – – mehr als 85 Gewichtsprozent
+– – – – – – mehr als 50 Gewichtsprozent,
+jedoch nicht mehr als
+85 Gewichtsprozent
+
+9033
+
+– – – – – – mehr als 25 Gewichtsprozent,
+jedoch nicht mehr als
+50 Gewichtsprozent
 
 9034
 
@@ -1311,9 +1287,14 @@ Art und Menge der Grundstoffe
 jedoch nicht mehr als
 25 Gewichtsprozent
 
-Vollmilchpulver
+632.111.722
 
-85
+Berechnung der beweglichen Teilbeträge bei der Einfuhr
+von Erzeugnissen aus Landwirtschaftsprodukten
+
+Tarifnummer
+
+Warenbezeichnung
 
 9035
 
@@ -1321,26 +1302,84 @@ Vollmilchpulver
 jedoch nicht mehr als
 11 Gewichtsprozent
 
+9036
+
+– – – – – – nicht mehr als
+1,5 Gewichtsprozent
+
+9037
+
+– – – – – kein Milchfett enthaltend
+
+9041
+
+9042
+
+9043
+
+9044
+
+– – – – andere:
+– – – – – Milchfett enthaltend, mit einem
+Gehalt an Milchfett von:
+– – – – – – mehr als 50 Gewichtsprozent
+– – – – – – mehr als 20 Gewichtsprozent,
+jedoch nicht mehr als
+50 Gewichtsprozent:
+– – – – – – – mit einem Gehalt an anderem
+Fett als Milchfett von mehr als
+5 Gewichtsprozent
+– – – – – – – andere
+– – – – – – mehr als 3 Gewichtsprozent,
+jedoch nicht mehr als
+20 Gewichtsprozent:
+– – – – – – – mit einem Gehalt an anderem
+Fett als Milchfett von mehr als
+5 Gewichtsprozent
+
+9045
+9046
+
+– – – – – – – andere
+– – – – – – nicht mehr als 3 Gewichtsprozent
+
+9047
+
+– – – – – kein Milchfett enthaltend
+
+9081
+
+– – – Zubereitungen, die Waren der
+Nrn. 0401 bis 0404 enthalten
+(ausgenommen Zubereitungen der
+Nrn. 1901.9061 bis 1901.9075):
+– – – – mit einem Gehalt an Milchfett von
+mehr als 25 Gewichtsprozent
+
+9082
+
+– – – – mit einem Gehalt an Milchfett von
+mehr als 12 Gewichtsprozent, jedoch
+nicht mehr als 25 Gewichtsprozent
+
+9089
+
+– – – – andere
+
+Art und Menge der Grundstoffe
+(in Kilo je 100 kg Fertigprodukt)
+
 Kristallzucker
 Vollmilchpulver
 
 10
 40
 
-9036
-
-– – – – – – nicht mehr als
-1,5 Gewichtsprozent
-
 Kristallzucker
 Magermilchpulver
 
 55
 70
-
-9037
-
-– – – – – kein Milchfett enthaltend
 
 Kristallzucker
 Magermilchpulver
@@ -1398,6 +1437,7 @@ Kristallzucker
 Vollmilchpulver
 Magermilchpulver
 Pflanzenfett
+Eier
 
 70
 20
@@ -1405,153 +1445,35 @@ Pflanzenfett
 10
 10
 5
+8
 
-Tarifnummer
-
-9041
-
-9042
-
-9043
-
-9044
-
-– – – – andere:
-– – – – – Milchfett enthaltend, mit einem
-Gehalt an Milchfett von:
-– – – – – – mehr als 50 Gewichtsprozent
-– – – – – – mehr als 20 Gewichtsprozent,
-jedoch nicht mehr als
-50 Gewichtsprozent:
-– – – – – – – mit einem Gehalt an anderem
-Fett als Milchfett von mehr als
-5 Gewichtsprozent
-– – – – – – – andere
-– – – – – – mehr als 3 Gewichtsprozent,
-jedoch nicht mehr als
-20 Gewichtsprozent:
-– – – – – – – mit einem Gehalt an anderem
-Fett als Milchfett von mehr als
-5 Gewichtsprozent
-
-9045
-9046
-
-– – – – – – – andere
-– – – – – – nicht mehr als 3 Gewichtsprozent
-
-9047
-
-– – – – – kein Milchfett enthaltend
-
-9081
-
-– – – Zubereitungen, die Waren der
-Nrn. 0401 bis 0404 enthalten
-(ausgenommen Zubereitungen der
-Nrn. 1901.9061 bis 1901.9075):
-– – – – mit einem Gehalt an Milchfett von
-mehr als 25 Gewichtsprozent
-
-9082
-
-– – – – mit einem Gehalt an Milchfett von
-mehr als 12 Gewichtsprozent, jedoch
-nicht mehr als 25 Gewichtsprozent
-
-9089
-
-– – – – andere
+– – – andere Zubereitungen:
 
 13
 
 632.111.722
+
 Tarifnummer
 
-9091
-9092
-
-– – – andere Zubereitungen:
-– – – – mit einem Gehalt an Milchfett von
-mehr als 25 Gewichtsprozent
-– – – – mit einem Gehalt an Milchfett von
-mehr als 12 Gewichtsprozent, jedoch
-nicht mehr als 25 Gewichtsprozent
-
-9093
-
-– – – – ohne Milchfett oder mit einem
-Gehalt an Milchfett von nicht mehr
-als 12 Gewichtsprozent:
-– – – – – aus Getreidemehl, -griess, -stärke
-oder Malzextrakt:
-– – – – – – Fett enthaltend
-
-9094
-
-– – – – – – kein Fett enthaltend
-
-9095
-
-– – – – – andere:
-– – – – – – Fett enthaltend
-
-9096
-
-– – – – – – kein Fett enthaltend:
-– – – – – – – Zucker oder Eier enthaltend
-
-1902.
-
-14
-
 Warenbezeichnung
-
-1100
-
-Teigwaren, auch gekocht oder gefüllt (mit
-Fleisch oder anderen Stoffen) oder in anderer
-Weise zubereitet, wie Spaghetti, Makkaroni,
-Nudeln, Lasagne, Gnocchi, Ravioli,
-Cannelloni; Couscous, auch zubereitet:
-– Teigwaren, weder gekocht, gefüllt noch in
-anderer Weise zubereitet:
-– – Eier enthaltend
-
-1900
-
-– – andere
-
-2000
-
-– Teigwaren, gefüllt (auch gekocht oder in
-anderer Weise zubereitet)
-
-3000
-
-– andere Teigwaren
-
-4010
-
-– Couscous:
-– – nicht zubereitet
-
-4090
-
-– – anderer
-
-Schweizerischer Zolltarif
 
 Art und Menge der Grundstoffe
 (in Kilo je 100 kg Fertigprodukt)
 
-Eier
+9091
 
-8
+– – – – mit einem Gehalt an Milchfett von
+mehr als 25 Gewichtsprozent
 
 Weichweizenmehl
 
 20
+
+9092
+
+– – – – mit einem Gehalt an Milchfett von
+mehr als 12 Gewichtsprozent, jedoch
+nicht mehr als 25 Gewichtsprozent
 
 Butter
 Weichweizenmehl
@@ -1633,6 +1555,68 @@ Eier
 10
 20
 
+9093
+
+– – – – ohne Milchfett oder mit einem
+Gehalt an Milchfett von nicht mehr
+als 12 Gewichtsprozent:
+– – – – – aus Getreidemehl, -griess, -stärke
+oder Malzextrakt:
+– – – – – – Fett enthaltend
+
+9094
+
+– – – – – – kein Fett enthaltend
+
+9095
+
+– – – – – andere:
+– – – – – – Fett enthaltend
+
+9096
+
+– – – – – – kein Fett enthaltend:
+– – – – – – – Zucker oder Eier enthaltend
+
+1902.
+
+14
+
+Schweizerischer Zolltarif
+
+1100
+
+Teigwaren, auch gekocht oder gefüllt (mit
+Fleisch oder anderen Stoffen) oder in anderer
+Weise zubereitet, wie Spaghetti, Makkaroni,
+Nudeln, Lasagne, Gnocchi, Ravioli,
+Cannelloni; Couscous, auch zubereitet:
+– Teigwaren, weder gekocht, gefüllt noch in
+anderer Weise zubereitet:
+– – Eier enthaltend
+
+1900
+
+– – andere
+
+2000
+
+– Teigwaren, gefüllt (auch gekocht oder in
+anderer Weise zubereitet)
+
+3000
+
+– andere Teigwaren
+
+4010
+
+– Couscous:
+– – nicht zubereitet
+
+4090
+
+– – anderer
+
 632.111.722
 
 Berechnung der beweglichen Teilbeträge bei der Einfuhr
@@ -1644,10 +1628,9 @@ Warenbezeichnung
 
 1904.
 
-Nahrungsmittel auf der Grundlage von
-Getreide, durch Aufblähen oder Rösten hergestellt (z.B. Corn Flakes); Getreide (anderes als
-Mais) in Form von Körnern oder in Form von
-Flocken oder anders bearbeiteten Körnern
+Nahrungsmittel auf der Grundlage von Getreide, durch Aufblähen oder Rösten hergestellt
+(z.B. Corn Flakes); Getreide (anderes als Mais)
+in Form von Körnern oder in Form von Flokken oder anders bearbeiteten Körnern
 (ausgenommen Mehl und Griess), vorgekocht
 oder in anderer Weise zubereitet, anderweit
 weder genannt noch inbegriffen:
@@ -1668,8 +1651,7 @@ hergestellt:
 
 – Nahrungsmittelzubereitungen, hergestellt
 aus nicht gerösteten Getreideflocken oder
-aus Mischungen von nicht gerösteten
-Getreideflocken und gerösteten Getreideflocken oder aufgeblähtem Getreide
+aus Mischungen von nicht gerösteten Getreideflocken und gerösteten Getreideflokken oder aufgeblähtem Getreide
 
 – – andere
 Back- und Konditoreiwaren, auch Kakao enthaltend; Hostien, leere Oblatenkapseln der für
@@ -1778,6 +1760,7 @@ Butter
 15
 
 632.111.722
+
 Tarifnummer
 
 3019
@@ -1786,6 +1769,8 @@ Tarifnummer
 3022
 
 4010
+
+Schweizerischer Zolltarif
 
 Warenbezeichnung
 
@@ -1800,60 +1785,6 @@ Süssstoffen
 geröstete Waren:
 – – ohne Zusatz von Zucker oder anderen
 Süssstoffen:
-– – mit Zusatz von Zucker oder anderen
-
-4021
-
-Süssstoffen:
-– – – Zwieback
-
-4029
-
-– – – andere
-
-9025
-9029
-
-– andere:
-– – Brot und andere gewöhnliche
-Backwaren,
-ohne Zusatz von Zucker oder
-anderen
-Süssstoffen, Honig, Eiern, Fett, Käse
-oder Früchten:
-– – – nicht in Aufmachung für den
-Einzelverkauf:
-– – – – Paniermehl
-– – – – andere
-
-9031
-9032
-9039
-
-– – – in Aufmachung für den Einzelverkauf:
-– – – – Mazzen
-– – – – Paniermehl
-– – – – andere
-
-9091
-
-– – – andere, aus Kartoffelflocken, -mehl
-oder -stärke
-
-9092
-
-– – – andere, ohne Zusatz von Zucker oder
-anderen Süssstoffen
-
-9093
-
-16
-
-– – – andere, mit Zusatz von Zucker oder
-anderen Süssstoffen:
-– – – – Milchfett enthaltend
-
-Schweizerischer Zolltarif
 
 Art und Menge der Grundstoffe
 (in Kilo je 100 kg Fertigprodukt)
@@ -1944,38 +1875,146 @@ Weichweizenmehl
 Kristallzucker
 Butter
 Eier
+Weichweizenmehl
 
 35
 25
 8
 8
+35
+
+– – mit Zusatz von Zucker oder anderen
+
+16
+
+4021
+
+Süssstoffen:
+– – – Zwieback
+
+4029
+
+– – – andere
+
+9025
+9029
+
+– andere:
+– – Brot und andere gewöhnliche Backwaren,
+ohne Zusatz von Zucker oder anderen
+Süssstoffen, Honig, Eiern, Fett, Käse
+oder Früchten:
+– – – nicht in Aufmachung für den
+Einzelverkauf:
+– – – – Paniermehl
+– – – – andere
+
+9031
+9032
+9039
+
+– – – in Aufmachung für den Einzelverkauf:
+– – – – Mazzen
+– – – – Paniermehl
+– – – – andere
+
+9091
+
+– – – andere, aus Kartoffelflocken, -mehl
+oder -stärke
+
+9092
+
+– – – andere, ohne Zusatz von Zucker oder
+anderen Süssstoffen
+
+9093
+
+– – – andere, mit Zusatz von Zucker oder
+anderen Süssstoffen:
+– – – – Milchfett enthaltend
+
+9094
+
+– – – – anderes Fett enthaltend
 
 632.111.722
 
 Berechnung der beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
 
+Tarifnummer
+
+9095
+2001.
+
+9020
+2004.
+
+9013
+9043
+2005.
+
+2011
+2012
+
+8000
+2008.
+
+1110
+
+9998
+
 Warenbezeichnung
+
+– – – – kein Fett enthaltend
+Gemüse, Früchte und andere geniessbare
+Pflanzenteile, mit Essig oder Essigsäure zubereitet oder haltbar gemacht:
+– andere:
+– – Gemüse und andere geniessbare
+Pflanzenteile:
+– – – Zuckermais (Zea mays var. saccharata)
+Andere Gemüse, in anderer Weise als mit Essig
+oder Essigsäure zubereitet oder haltbar gemacht, gefroren, andere als Erzeugnisse der Nr.
+2006:
+– andere Gemüse und Gemüsemischungen:
+– – in Behältnissen von mehr als 5 kg
+– – – Zuckermais (Zea mays var. saccharata)
+– – in Behältnissen von nicht mehr als 5 kg:
+– – – Zuckermais (Zea mays var. saccharata)
+Andere Gemüse, in anderer Weise als mit Essig
+oder Essigsäure haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006:
+– Kartoffeln:
+– – Zubereitungen in Form von Mehl, Griess
+oder Flocken, aus vorwiegend Kartoffeln:
+– – – mit einem Gehalt an Kartoffeln von
+mehr als 80 Gewichtsprozent
+– – – mit einem Gehalt an Kartoffeln von
+nicht mehr als 80 Gewichtsprozent
+
+– Zuckermais (Zea mays var. saccharata)
+Früchte und andere geniessbare Pflanzenteile,
+in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit
+weder genannt noch inbegriffen:
+– Schalenfrüchte, Erdnüsse und andere Samen,
+auch untereinander gemischt:
+– – Erdnüsse:
+– – – Erdnusspaste
+– andere, einschliesslich Mischungen,
+ausgenommen solche der Nr. 2008.19:
+– – – andere:
+– – – – Mais, anderer als Zuckermais (Zea
+mays var. saccharata)
 
 Art und Menge der Grundstoffe
 (in Kilo je 100 kg Fertigprodukt)
 
-9094
-
-– – – – anderes Fett enthaltend
-
-9095
-
-– – – – kein Fett enthaltend
-
-Weichweizenmehl
 Kristallzucker
 Pflanzenfett
 Eier
 Weichweizenmehl
 Kristallzucker
 
-35
 25
 15
 8
@@ -2022,69 +2061,12 @@ Mais
 
 100
 
-Tarifnummer
-
-2001.
-
-9020
-2004.
-
-9013
-9043
-2005.
-
-2011
-2012
-
-8000
-2008.
-
-1110
-
-9998
-
-Gemüse, Früchte und andere geniessbare
-Pflanzenteile, mit Essig oder Essigsäure zubereitet oder haltbar gemacht:
-– andere:
-– – Gemüse und andere geniessbare
-Pflanzenteile:
-– – – Zuckermais (Zea mays var. saccharata)
-Andere Gemüse, in anderer Weise als mit Essig
-oder Essigsäure zubereitet oder haltbar gemacht, gefroren, andere als Erzeugnisse der Nr.
-2006:
-– andere Gemüse und Gemüsemischungen:
-– – in Behältnissen von mehr als 5 kg
-– – – Zuckermais (Zea mays var. saccharata)
-– – in Behältnissen von nicht mehr als 5 kg:
-– – – Zuckermais (Zea mays var. saccharata)
-Andere Gemüse, in anderer Weise als mit Essig
-oder Essigsäure haltbar gemacht, nicht gefroren, andere als Erzeugnisse der Nr. 2006:
-– Kartoffeln:
-– – Zubereitungen in Form von Mehl, Griess
-oder Flocken, aus vorwiegend Kartoffeln:
-– – – mit einem Gehalt an Kartoffeln von
-mehr als 80 Gewichtsprozent
-– – – mit einem Gehalt an Kartoffeln von
-nicht mehr als 80 Gewichtsprozent
-
-– Zuckermais (Zea mays var. saccharata)
-Früchte und andere geniessbare Pflanzenteile,
-in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder von Alkohol, anderweit
-weder genannt noch inbegriffen:
-– Schalenfrüchte, Erdnüsse und andere Samen,
-auch untereinander gemischt:
-– – Erdnüsse:
-– – – Erdnusspaste
-– andere, einschliesslich Mischungen,
-ausgenommen solche der Nr. 2008.19:
-– – – andere:
-– – – – Mais, anderer als Zuckermais
-(Zea
-mays var. saccharata)
-
 17
 
 632.111.722
+
+Schweizerischer Zolltarif
+
 Tarifnummer
 
 Warenbezeichnung
@@ -2094,8 +2076,8 @@ Warenbezeichnung
 1290
 
 Auszüge, Essenzen und Konzentrate aus Kaffee, Tee oder Mate und Zubereitungen auf der
-Grundlage dieser Waren oder auf der Grundlage von Kaffee, Tee oder Mate; geröstete
-Zichorie und andere geröstete Kaffee-Ersatzmittel und ihre Auszüge, Essenzen und Konzentrate:
+Grundlage dieser Waren oder auf der Grundlage von Kaffee, Tee oder Mate; geröstete Zichorie und andere geröstete Kaffee-Ersatzmittel
+und ihre Auszüge, Essenzen und Konzentrate:
 – Auszüge, Essenzen und Konzentrate aus
 Kaffee und Zubereitungen auf der Grundlage
 solcher Auszüge, Essenzen oder Konzentrate
@@ -2152,16 +2134,13 @@ nicht mehr als 60 Gewichtsprozent
 Süssstoffen, mit einem Gehalt
 an Saccharose von nicht mehr als
 50 Gewichtsprozent
-– – Kaugummi, Bonbons, Tabletten,
-Pastillen
+– – Kaugummi, Bonbons, Tabletten, Pastillen
 u. dgl., ohne Zucker
 – – andere Nahrungsmittelzubereitungen:
 – – – andere:
 – – – – Milchfett enthaltend, mit einem
 Gehalt an Milchfett von:
 – – – – – mehr als 50 Gewichtsprozent
-
-Schweizerischer Zolltarif
 
 Art und Menge der Grundstoffe
 (in Kilo je 100 kg Fertigprodukt)
