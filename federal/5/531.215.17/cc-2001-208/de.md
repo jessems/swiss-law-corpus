@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Verordnung vom 25. April 2001 über die Pflichtlagerhaltung von Getreide, Spezialgetreide sowie von Energie- und Proteinträgern zu Futterzwecken (Getreidepflichtlagerverordnung)"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20041001-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Proteinträgern zu Futterzwecken
 531.215.17
 
 (Getreidepflichtlagerverordnung)
-vom 25. April 2001 (Stand am 24. August 2004)
+vom 25. April 2001 (Stand am 1. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 52, 53, 55 und 57 des Landesversorgungsgesetzes
@@ -299,8 +299,11 @@ lebende Tiere der Kapitel 1 oder 3, zur menschlichen Ernährung nicht geeignet:
 13
 
 Bereinigt gemäss Anhang Ziff. 4 der V vom 3. Juli 2001 (AS 2001 2091), Ziff. I
-der V des EVD vom 21. Jan. 2004 (AS 2004 639) und vom 5. Juli 2004, in Kraft seit
-1. Okt. 2004 (AS 2004 3865).
+der V des EVD vom 21. Jan. 2004 (AS 2004 639), vom 5. Juli 2004 (AS 2004 3865)
+und Anhang Ziff. 3 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im
+Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen
+vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche
+Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
 SR 632.10 Anhang
 K-Nr. 26 Kontingent für Hartweizen max. 110 000 t/Jahr
 K-Nr. 27 Kontingent für Weichweizen max. 70’000 t/Jahr
@@ -409,7 +412,6 @@ enthäutet:
 – – in der Schale:
 – – – zu Futterzwecken
 – – – zur Ölgewinnung
-– – ohne Schale:
 
 Getreidepflichtlagerverordnung
 
@@ -419,9 +421,7 @@ Zolltarif-Nr.
 
 Warenbezeichnung
 
-2210
-2220
-
+– – ohne Schale:
 – – – zu Futterzwecken
 – – – zur Ölgewinnung
 – Walnüsse:
@@ -503,6 +503,8 @@ Buchweizen, Hirse und Kanariensaat; anderes Getreide:
 – Hirse, zu Futterzwecken
 3030
 – Kanariensaat, zu Futterzwecken
+2210
+2220
 
 7
 
@@ -1348,7 +1350,7 @@ Zolltarif-Nr.
 
 0011
 0081
-0098
+0093
 1702.
 
 3021
@@ -1535,17 +1537,12 @@ Zolltarif-Nr.
 3505.
 1010
 2010
-3506. 9910
 3809. 1010
 
 3823.
 1110
 1210
 1910
-3824.
-
-1010
-9091
 
 18
 
@@ -1585,8 +1582,6 @@ Stärken); Leime auf der Grundlage von Stärken, Dextrinen oder anderen
 modifizierten Stärken:
 – Dextrine und andere modifizierte Stärken, zu Futterzwecken
 – Leime, zu Futterzwecken
-Zubereitete Klebstoffe, anderweit weder genannt noch inbegriffen;
-in Behältnissen von über 1 kg, zu Futterzwecken
 Appretur- oder Ausrüstungsmittel und andere Erzeugnisse und Zubereitungen
 (z.B. zubereitete Schlichtemittel und zubereitete Beizmittel), der in der Textilindustrie, der Papierindustrie, Lederindustrie oder in ähnlichen Industrien verwendeten Art, auf der Grundlage von Stärke oder Stärkederivaten, anderweit
 weder genannt noch inbegriffen, zu Futterzwecken
@@ -1595,35 +1590,10 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 – – Stearinsäure, zu Futterzwecken
 – – Ölsäure, zu Futterzwecken
 – – andere (ausgenommen Tallölfettsäuren), zu Futterzwecken
-Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter Industrien
-(einschliesslich Mischungen von Naturprodukten), anderweit weder genannt
-noch inbegriffen:
-– zubereitete Bindemittel für Giessereiformen oder -kerne, zu Futterzwecken
-– andere, zu Futterzwecken
 
 Getreidepflichtlagerverordnung
 
 531.215.17
-
-Zolltarif-Nr.
-
-Warenbezeichnung
-
-3825.
-
-Rückstände der chemischen Industrie oder verwandter Industrien, anderweit
-weder genannt noch inbegriffen; Siedlungsmüll; Klärschlamm; andere in
-Anmerkung 6 zu diesem Kapitel erwähnte Abfälle::
-– andere, zu Futterzwecken
-
-9010
-
-19
-
-531.215.17
-
-Wirtschaftliche Verteidigung
-
 Anhang 214
 (Art. 7)
 
@@ -1647,7 +1617,13 @@ nach Anhang 1 Ziffer 3 einführt, ist von der Pflicht zum Abschluss eines obliga
 
 14
 
-20
-
 Bereinigt gemäss Ziff. I der V des EVD vom 21. Jan. 2004, in Kraft seit 1. Juli 2004
 (AS 2004 639).
+
+19
+
+531.215.17
+
+20
+
+Wirtschaftliche Verteidigung
