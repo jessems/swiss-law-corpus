@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/645"
 title: "Ordinanza del DDPS del 7 novembre 2002 concernente Gioventù e Sport (O G+S)"
 short: "O G+S"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/645/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-645-20030101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/645/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-645-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ concernente Gioventù e Sport
 415.31
 
 (O G+S)
-del 7 novembre 2002 (Stato 17 dicembre 2002)
+del 7 novembre 2002 (Stato 30 novembre 2004)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport,
-visti gli articoli 11 capoverso 2, 15, 20 capoverso 3, 20a capoverso 3, 20b capoverso 3, 23k, 23l e 23m dell’ordinanza del 21 ottobre 19871 sul promovimento della
-ginnastica e dello sport,
+visti gli articoli 11 capoverso 2, 15, 20 capoverso 3, 20a capoverso 3, 20b
+capoverso 3, 23k, 23l e 23m dell’ordinanza del 21 ottobre 19871 sul promovimento
+della ginnastica e dello sport,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -66,7 +67,6 @@ RS 415.01
 1
 
 415.31
-
 Art. 4
 
 Ginnastica e sport
@@ -77,17 +77,19 @@ Ammissione di nuove discipline sportive G+S
 
 l’elenco delle discipline sportive G+S.
 2 La disciplina sportiva è ammessa a titolo provvisorio per un periodo di prova di tre
+
 anni. L’UFSPO decide le condizioni d’ammissione e le prestazioni della federazione
 che chiede l’ammissione.
 3 Al termine del periodo di prova, il Dipartimento decide se la disciplina è ammessa
-
 definitivamente nell’elenco delle discipline sportive G+S.
+
 Art. 5
 
 Controllo delle prestazioni federali erogate alle discipline
 sportive G+S
 
-La disciplina sportiva che presenta durante due anni uno squilibrio tra le risorse impiegate e i risultati ottenuti oppure non corrisponde alla concezione dello sport di
+La disciplina sportiva che presenta durante due anni uno squilibrio tra le risorse
+impiegate e i risultati ottenuti oppure non corrisponde alla concezione dello sport di
 G+S può essere attribuita dall’UFSPO al gruppo d’utenti 6.
 
 Capitolo 3: Formazione dei giovani
@@ -109,8 +111,8 @@ e 5.
 annunciate dalle federazioni sportive e dalle associazioni giovanili dei gruppi
 d’utenti 3 e 4.
 3 Le offerte G+S sono previamente valutate da un esperto G+S in funzione della
-disciplina sportiva e delle esigenze in materia di sicurezza.
 
+disciplina sportiva e delle esigenze in materia di sicurezza.
 Art. 8
 
 Luogo di svolgimento
@@ -131,14 +133,14 @@ tiva.
 
 Gioventù e Sport
 
-2 Per talune discipline sportive sono applicabili le disposizioni particolari concer-
+2 Per talune discipline sportive sono applicabili le disposizioni particolari concernen-
 
-nenti l’impiego dei monitori G+S; tali disposizioni figurano nell’allegato 2.
+ti l’impiego dei monitori G+S; tali disposizioni figurano nell’allegato 2.
 Art. 10
 
 Numero di partecipanti
 
-1 Un corso G+S deve contare almeno quattro partecipanti in età G+S.
+1 Un corso G+S deve contare almeno tre partecipanti in età G+S.2
 2 I corsi G+S del gruppo d’utenti 7 contano almeno due partecipanti al livello di
 
 promovimento 3.
@@ -167,7 +169,8 @@ Contenuti dei corsi
 
 1 La formazione dei giovani comprende più livelli di formazione definiti secondo
 
-principi conformi alla pedagogia giovanile e in funzione delle peculiarità della disciplina sportiva.
+principi conformi alla pedagogia giovanile e in funzione delle peculiarità della
+disciplina sportiva.
 2 L’UFSPO allestisce i programmi di formazione per le singole discipline sportive.
 
 Sezione 3: Campi G+S
@@ -183,10 +186,14 @@ formati nella pertinente disciplina sportiva.
 
 nenti l’impiego di monitori G+S che figurano nell’allegato 2.
 
+2
+
+Nuovo testo giusta il n. I dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4667).
+
 3
 
 415.31
-
 Art. 15
 
 Ginnastica e sport
@@ -195,8 +202,8 @@ Numero di partecipanti
 
 1 Un campo G+S conta almeno dodici partecipanti in età d’essere ammessi a G+S.
 2 I campi G+S del gruppo d’utenti 3 contano almeno sei partecipanti in età d’essere
-ammessi a G+S.
 
+ammessi a G+S.
 Art. 16
 
 Durata di un campo e attività G+S
@@ -220,6 +227,7 @@ Sezione 4: Sorveglianza e controllo
 Art. 18
 1 L’UFSPO esercita l’alta sorveglianza sulla formazione dei giovani.
 2 Il controllo della formazione dei giovani incombe agli organi che, conformemente
+
 all’articolo 7, accordano le autorizzazioni.
 3 Il controllo è effettuato periodicamente e in maniera sistematica. Può essere ese-
 
@@ -231,11 +239,18 @@ Art. 19
 
 Principio
 
-1 La formazione dei quadri comprende la formazione e il perfezionamento dei mo-
+1 La formazione dei quadri comprende la formazione e il perfezionamento dei moni-
 
-nitori, dei coach, dei formatori e degli esperti G+S.
+tori, dei coach, dei formatori e degli esperti G+S.
 2 L’UFSPO elabora strutture e percorsi formativi per tutte le discipline sportive. Le
+
 esigenze, gli obiettivi didattici e la durata di ogni offerta sono stabiliti nei programmi di formazione e di perfezionamento.
+
+4
+
+415.31
+
+Gioventù e Sport
 
 Art. 20
 
@@ -243,12 +258,6 @@ Annuncio e pubblicazione delle offerte
 
 1 Le offerte di formazione dei quadri sono annunciate all’UFSPO.
 2 Le offerte di formazione dei quadri sono pubblicate dall’UFSPO.
-
-4
-
-415.31
-
-Gioventù e Sport
 
 Sezione 2: Monitori G+S
 Art. 21
@@ -270,8 +279,9 @@ che, metodologiche e specifiche alla disciplina sportiva.
 2 I corsi per monitori sono organizzati dall’UFSPO, dagli uffici cantonali G+S, da
 
 associazioni giovanili e da istituzioni per la formazione degli insegnanti.
-3 L’UFSPO offre alle persone che beneficiano di una formazione equivalente al corso per monitori la possibilità di seguire moduli d’introduzione.
+3 L’UFSPO offre alle persone che beneficiano di una formazione equivalente al
 
+corso per monitori la possibilità di seguire moduli d’introduzione.
 Art. 23
 
 Perfezionamento
@@ -284,9 +294,10 @@ monitori.
 scopo di rinnovare il loro riconoscimento. Seguendo un modulo di perfezionamento,
 essi ottemperano all’obbligo di assolvere un perfezionamento per tutte le discipline
 sportive nelle quali sono riconosciuti.
-3 Il perfezionamento è organizzato dall’UFSPO, dagli uffici cantonali G+S, dalle federazioni sportive, da associazioni giovanili e da istituzioni per il perfezionamento
-degli insegnanti.
+3 Il perfezionamento è organizzato dall’UFSPO, dagli uffici cantonali G+S, dalle
 
+federazioni sportive, da associazioni giovanili e da istituzioni per il perfezionamento
+degli insegnanti.
 Art. 24
 
 Ammissione
@@ -311,20 +322,19 @@ b.
 
 sono raccomandati dal coach G+S competente.
 
+5
+
+415.31
 Art. 25
+
+Ginnastica e sport
 
 Diritti
 
 I monitori G+S sono autorizzati a dirigere corsi e campi G+S nella loro disciplina
 sportiva e a impartirvi un insegnamento. Sono fatte salve le disposizioni specifiche
 concernenti l’impiego dei monitori G+S di cui agli articoli 9 capoverso 2 e 14 capoverso 3.
-5
-
-415.31
-
 Art. 26
-
-Ginnastica e sport
 
 Obblighi
 
@@ -350,7 +360,8 @@ garantire all’organo che accorda l’autorizzazione e al coach G+S competente
 la possibilità di esaminare il loro lavoro.
 
 2 I documenti relativi ai corsi e ai campi sono conservati per un periodo di tre anni e,
-su richiesta, consegnati all’autorità che accorda l’autorizzazione o dall’UFSPO.
+
+su richiesta, consegnati all’organo che accorda l’autorizzazione o all’UFSPO.3
 
 Sezione 3: Coach G+S
 Art. 27
@@ -359,8 +370,7 @@ Formazione e perfezionamento
 
 1 La formazione e il perfezionamento dei coach G+S avvengono sotto forma di corsi
 
-e moduli specifici. Possono essere integrati nel perfezionamento dei monitori G+S
-oppure impartiti separatamente.
+e moduli orientati ai loro compiti specifici.4
 2 Sono ammesse alla formazione di coach G+S le persone che:
 
 a.
@@ -376,7 +386,23 @@ sono raccomandate da un organizzatore della formazione dei giovani.
 allo scopo di rinnovare il loro riconoscimento.
 4 La formazione e il perfezionamento dei coach G+S sono organizzati dagli uffici
 
-cantonali G+S o dall’UFSPO, in collaborazione con le federazioni sportive e le associazioni giovanili.
+cantonali G+S o dall’UFSPO, in collaborazione con le federazioni sportive e le
+associazioni giovanili.
+
+3
+4
+
+6
+
+Nuovo testo giusta il n. I dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4667).
+Nuovo testo giusta il n. I dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4667).
+
+415.31
+
+Gioventù e Sport
+
 Art. 28
 
 Compiti
@@ -384,21 +410,21 @@ Compiti
 1 I coach G+S offrono consulenza, assistono e sorvegliano i monitori G+S del loro
 
 organizzatore in occasione dello svolgimento dei corsi e dei campi G+S.
-2 Provvedono affinché la formazione dei giovani abbia luogo conformemente
-all’articolo 1 lettera a nonché ai principi di cui agli articoli 13 capoverso 1 e 17 capoverso 1.
+2 Provvedono
+
+affinché la formazione dei giovani abbia luogo conformemente
+all’articolo 1 lettera a nonché ai principi di cui agli articoli 13 capoverso 1 e 17
+capoverso 1.
+
 3 Annunciano l’offerta G+S all’organo competente per accordare l’autorizzazione.
 4 Firmano, unitamente a un altro rappresentante dell’organizzatore con diritto di
+
 firma, l’annuncio dell’offerta G+S.
-
-6
-
-415.31
-
-Gioventù e Sport
-
 5 Assicurano all’organo che accorda l’autorizzazione la possibilità di esaminare il
+
 loro lavoro. Conservano il diario di coach G+S nonché i documenti relativi ai corsi e
-ai campi affidati dai monitori G+S per un periodo di tre anni e li consegnano, su richiesta, all’organo che accorda l’autorizzazione o all’UFSPO.
+ai campi affidati dai monitori G+S per un periodo di tre anni e li consegnano, su
+richiesta, all’organo che accorda l’autorizzazione o all’UFSPO.
 
 Sezione 4: Formatori G+S
 Art. 29
@@ -410,9 +436,10 @@ Art. 30
 
 Formazione
 
-1 I monitori G+S del gruppo d’utenti 3 sono formati nei corsi per formatori G+S de-
+1 I monitori G+S del gruppo d’utenti 3 sono formati nei corsi per formatori G+S
 
-stinati alla formazione e al perfezionamento dei monitori e dei coach G+S del gruppo d’utenti 3.
+destinati alla formazione e al perfezionamento dei monitori e dei coach G+S del
+gruppo d’utenti 3.
 2 Sono ammessi alla formazione per formatori G+S i monitori G+S del gruppo
 
 d’utenti 3 che:
@@ -442,6 +469,11 @@ Art. 32
 Diritti
 
 I formatori G+S possono essere impiegati per assicurare la formazione e il perfezionamento dei monitori e dei coach G+S del gruppo d’utenti 3.
+7
+
+415.31
+
+Ginnastica e sport
 
 Sezione 5: Esperti G+S
 Art. 33
@@ -451,13 +483,6 @@ Formazione
 1 I monitori G+S sono formati nei corsi per esperti G+S destinati ad assicurare la
 
 formazione dei quadri.
-
-7
-
-415.31
-
-Ginnastica e sport
-
 2 Sono ammessi alla formazione per esperti G+S i monitori G+S che:
 
 a.
@@ -476,6 +501,7 @@ Perfezionamento
 
 1 Gli esperti G+S perfezionano le loro conoscenze nei corsi centrali G+S.
 2 Essi seguono ogni due anni il pertinente corso centrale allo scopo di rinnovare il
+
 riconoscimento in tutte le discipline sportive.
 3 I corsi centrali G+S sono organizzati dall’UFSPO. Esso può incaricare i Cantoni o
 
@@ -490,7 +516,8 @@ nente disciplina sportiva.
 2 Nelle
 
 discipline sportive sottoposte a particolari prescrizioni di sicurezza, gli
-esperti G+S possono essere impiegati in qualità di specialisti della sicurezza per valutare i programmi dei corsi o dei campi.
+esperti G+S possono essere impiegati in qualità di specialisti della sicurezza per
+valutare i programmi dei corsi o dei campi.
 
 Sezione 6: Sorveglianza e controllo
 Art. 36
@@ -507,19 +534,18 @@ e delle federazioni sportive
 
 L’UFSPO può organizzare corsi per i collaboratori degli uffici cantonali G+S e delle
 federazioni sportive.
-Art. 38
-
-Mezzi didattici
-
-L’UFSPO fornisce mezzi didattici per la formazione dei quadri adeguati ai differenti
-livelli.
-
 8
 
 415.31
 
 Gioventù e Sport
 
+Art. 38
+
+Mezzi didattici
+
+L’UFSPO fornisce mezzi didattici per la formazione dei quadri adeguati ai differenti
+livelli.
 Art. 39
 
 Materiale in prestito
@@ -528,10 +554,10 @@ Materiale in prestito
 
 dell’esercito dall’Ufficio federale delle intendenze delle Forze terrestri e le carte
 topografiche dall’Ufficio federale di topografia.
-2 La Confederazione assume le spese per il deposito, per i lavori eseguiti negli arse-
+2 La Confederazione assume le spese per il deposito, per i lavori eseguiti negli
 
-nali e per il trasporto. L’organizzatore della formazione dei giovani partecipa con un
-contributo alle spese generali.
+arsenali e per il trasporto. L’organizzatore della formazione dei giovani partecipa
+con un contributo alle spese generali.
 3 Il materiale perso, le spese di ripristino del materiale danneggiato per negligenza o
 
 pulito male e le spese risultanti da prestazioni straordinarie sono addebitati all’organizzatore della formazione dei giovani.
@@ -546,7 +572,7 @@ Art. 41
 
 Alloggio
 
-Per le attività G+S possono essere messi a disposizione edifici dell’esercito conformemente all’ordinanza sugli emolumenti del DDPS del 21 dicembre 19902.
+Per le attività G+S possono essere messi a disposizione edifici dell’esercito conformemente all’ordinanza sugli emolumenti del DDPS del 21 dicembre 19905.
 
 Capitolo 6: Amministrazione
 Art. 42
@@ -554,7 +580,7 @@ Art. 42
 Gestione dei dati
 
 La gestione dei dati concernenti la formazione dei giovani e dei quadri è disciplinata
-dall’ordinanza del 30 ottobre 20023 sulla banca dati nazionale per lo sport
+dall’ordinanza del 30 ottobre 20026 sulla banca dati nazionale per lo sport
 (OBDNS).
 Art. 43
 
@@ -563,11 +589,13 @@ Formazione dei giovani
 1 L’organo che accorda l’autorizzazione registra su supporto informatico le offer-
 
 te G+S di formazione dei giovani, le gestisce e prepara i versamenti.
-2 Esso esamina le domande d’indennità, allestisce i conteggi e trasmette gli incartamenti all’UFSPO.
+2 Esso esamina le domande d’indennità, allestisce i conteggi e trasmette gli incarta-
+
+menti all’UFSPO.
 3 L’UFSPO verifica i dati.
 
-2
-3
+5
+6
 
 RS 510.46
 RS 415.051.1
@@ -575,7 +603,6 @@ RS 415.051.1
 9
 
 415.31
-
 Art. 44
 
 Ginnastica e sport
@@ -597,7 +624,10 @@ Art. 46
 
 Versamento dei sussidi
 
-1 I sussidi federali sono versati dopo il ricevimento dei conteggi.
+1 I sussidi federali sono versati dopo il ricevimento del conteggio. Quest’ultimo deve
+
+essere trasmesso all’organo che accorda l’autorizzazione al più tardi un mese dopo
+la chiusura dell’offerta.7
 2 Per i corsi annuali destinati alla formazione dei giovani, è possibile versare dopo
 
 sei mesi fino al 40 per cento dell’importo provvisorio del sussidio.
@@ -636,15 +666,20 @@ Conferenza dei capi degli uffici cantonali G+S
 
 questioni concernenti lo sviluppo, la pianificazione e l’organizzazione delle offerte
 di formazione dei giovani e dei quadri.
-2 Per l’elaborazione delle basi decisionali e la preparazione della conferenza dei capi
-degli uffici cantonali può essere convocata una conferenza dei presidenti regionali G+S.
+7
 
 10
+
+Nuovo testo giusta il n. I dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4667).
 
 415.31
 
 Gioventù e Sport
 
+2 Per l’elaborazione delle basi decisionali e la preparazione della conferenza dei capi
+
+degli uffici cantonali può essere convocata una conferenza dei presidenti regionali G+S.
 Art. 50
 
 Conferenza dei rappresentanti delle federazioni
@@ -664,7 +699,8 @@ Commissione della disciplina sportiva o del gruppo di discipline
 sportive G+S
 
 La commissione della disciplina sportiva G+S o del gruppo di discipline sportive
-G+S offre consulenza alla direzione della disciplina sportiva G+S su questioni concernenti lo sviluppo e la gestione delle pertinenti discipline sportive.
+G+S offre consulenza alla direzione della disciplina sportiva G+S su questioni
+concernenti lo sviluppo e la gestione delle pertinenti discipline sportive.
 Art. 53
 
 Gruppi di lavoro G+S
@@ -681,79 +717,58 @@ Modalità di lavoro
 1 L’UFSPO invita le commissioni consultive interessate a esprimere il proprio parere
 
 su tutte le questioni importanti.
-2 Le commissioni consultive sono convocate dall’UFSPO. L’UFSPO o il suo rappresentante assume la presidenza delle sedute.
+2 Le commissioni consultive sono convocate dall’UFSPO. L’UFSPO o il suo rappre-
+
+sentante assume la presidenza delle sedute.
 
 Capitolo 8: Disposizioni finali
 Art. 55
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 10 novembre 19804 concernente Gioventù e Sport è abrogata.
-Art. 56
+L’ordinanza del 10 novembre 19808 concernente Gioventù e Sport è abrogata.
 
-Entrata in vigore
+8
 
-La presente ordinanza entra in vigore il 1° gennaio 2003.
-
-4
-
-[RU 1980 1749, 1984 1021, 1988 52, 1990 1079, 1993 12 3185, 1994 1462, 1995 1402
-4842, 1996 3115, 1997 1381, 2000 2974]
+[RU 1980 1749, 1984 1021, 1988 52, 1990 1079, 1993 12 3185, 1994 1462,
+1995 1402 4842, 1996 3115, 1997 1381, 2000 2974]
 
 11
 
 415.31
+Art. 56
 
 Ginnastica e sport
 
-Allegato 1
-(art. 3)
+Entrata in vigore
 
-Discipline sportive G+S
-Acque vive (canoismo), alpinismo, arrampicata sportiva, atletica leggera, badminton, BMX (bike multi cross), calcio, canottaggio, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danza
-sportiva, equitazione, ginnastica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica nazionale, ginnastica ritmica, golf, hockey a rotelle, hockey
-in linea, hockey su terra, hockey sul ghiaccio, hornuss, immersione libera, judo,
-jujitsu, karate, lotta, lotta svizzera, nuoto, nuoto di salvataggio, nuoto sincronizzato,
-palla nel cesto, pallacanestro, pallamano, pallanuoto, palla-pugno, pallavolo, pattinaggio artistico a rotelle, pattinaggio di corsa a rotelle, pattinaggio artistico su
-ghiaccio, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato, rampichino,
-regata, rock’n’roll, rugby, ruota di Rhön, salto con gli sci, scherma, sci, sci di fondo,
-sci-escursionismo, snowboard, sport di campo/trekking, squash, street-hockey, surf a
-vela, tennis, tennistavolo, tiro sportivo, trampolino, trial, triathlon, tuffi, unihockey,
-vela, volteggio.
+La presente ordinanza entra in vigore il 1° gennaio 2003.
 
 12
 
 Gioventù e Sport
 
 415.31
+Allegato 19
+(art. 3)
 
-Allegato 2
-(art. 9 cpv. 2, 11 cpv. 1, 14 cpv. 3)
+Discipline sportive G+S
+Acque vive (canoismo), alpinismo, arrampicata sportiva, atletica leggera, badminton, baseball/softball, BMX (bike multi cross), calcio, canottaggio, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento,
+curling, danza sportiva, equitazione, ginnastica, ginnastica agli attrezzi, ginnastica
+artistica, ginnastica e danza, ginnastica nazionale, ginnastica ritmica, golf, hockey a
+rotelle, hockey in linea, hockey su terra, hockey sul ghiaccio, hornuss, immersione
+libera, judo, jujitsu, karate, lotta, lotta svizzera, nuoto, nuoto di salvataggio, nuoto
+sincronizzato, palla nel cesto, pallacanestro, pallamano, pallanuoto, palla-pugno,
+pallavolo, pattinaggio artistico a rotelle, pattinaggio di corsa a rotelle, pattinaggio
+artistico su ghiaccio, pattinaggio di velocità su ghiaccio, pattinaggio sincronizzato,
+rampichino, regata, rock’n’roll, rugby, ruota di Rhön, salto con gli sci, scherma, sci,
+sci di fondo, sci-escursionismo, snowboard, sport di campo/trekking, squash, streethockey, surf a vela, tchoukball, tennis, tennistavolo, tiro sportivo, trampolino, trial,
+triathlon, tuffi, unihockey, vela, volteggio.
 
-Disposizioni specifiche concernenti l’impiego di monitori G+S
-in relazione con la dimensione dei gruppi
-Disposizioni concernenti la dimensione dei gruppi e l’impiego di monitori G+S:
-Nelle discipline sportive calcio, hockey a rotelle, hockey in linea, hockey su ghiaccio, hockey su terra, pallacanestro, pallamano, palla nel cesto, pallanuoto, pallapugno, pallavolo, pattinaggio sincronizzato, rugby, street-hockey e unihockey non è
-consentito che i gruppi siano formati da più di 24 partecipanti. A partire da 25 partecipanti, un monitore G+S supplementare riconosciuto nella pertinente disciplina
-sportiva è impiegato per ciascun gruppo supplementare di 12 partecipanti al massimo.
-Nelle discipline sportive atletica leggera, badminton, BMX, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento,
-curling, danza sportiva, ginnastica, ginnastica artistica, ginnastica agli attrezzi, ginnastica e danza, ginnastica nazionale, ginnastica ritmica, judo, ju-jitsu, karate, immersione libera, lotta, lotta svizzera, nuoto, nuoto di salvataggio, nuoto sincronizzato, pattinaggio artistico a rotelle, pattinaggio artistico su ghiaccio, pattinaggio di
-corsa su rotelle, pattinaggio di velocità su ghiaccio, rampichino, rock’n’roll, ruota di
-Röhn, scherma, squash, tennis, tennistavolo, trampolino, trial, triathlon, tuffi e volteggio non è consentito che i gruppi siano formati da più di 16 partecipanti. A partire da 17 partecipanti, un monitore G+S supplementare riconosciuto nella pertinente
-disciplina sportiva è impiegato per ciascun gruppo supplementare di 12 partecipanti
-al massimo.
-Nelle discipline sportive acque vive (canoismo), equitazione, regata (canoismo),
-salto con gli sci, sci, sci di fondo, snowboard, surf a vela e vela non è consentito che
-i gruppi siano formati da più di 12 partecipanti. A partire da 13 partecipanti, un monitore G+S supplementare riconosciuto nella pertinente disciplina sportiva è impiegato per ciascun gruppo supplementare di 12 partecipanti al massimo.
-Nelle discipline sportive alpinismo, arrampicata sportiva e sci-escursionismo non è
-consentito che i gruppi siano formati da più di 6 partecipanti quando dette discipline
-sono praticate all’aperto e i 12 partecipanti quando sono praticate al coperto (indoor). A partire da 7 partecipanti, rispettivamente da 13, un monitore G+S supplementare riconosciuto nella pertinente disciplina sportiva è impiegato per ciascun
-gruppo supplementare di al massimo 6, rispettivamente 12 partecipanti.
-Nei campi G+S dei gruppi d’utenti 3 e 5 è consentito impiegare persone maggiorenni prive di un riconoscimento G+S al posto di monitori G+S supplementari.
-L’indennità forfetaria è stabilita sulla base del numero di monitori G+S impiegati.
-Nelle discipline sportive alpinismo, arrampicata sportiva, sci-escursionismo e nello
-sport di campo/trekking la persona responsabile deve possedere la qualificazione di
-capocorso.
+9
+
+Nuovo testo giusta il n. II dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4667).
 
 13
 
@@ -761,21 +776,72 @@ capocorso.
 
 Ginnastica e sport
 
+Allegato 210
+(art. 9 cpv. 2, 11 cpv. 1, 14 cpv. 3)
+
+Disposizioni specifiche concernenti l’impiego di monitori G+S
+in relazione con la dimensione dei gruppi
+Disposizioni concernenti la dimensione dei gruppi e l’impiego di monitori G+S:
+Nelle discipline sportive baseball/softball, calcio, hockey a rotelle, hockey in linea,
+hockey su ghiaccio, hockey su terra, pallacanestro, pallamano, palla nel cesto, pallanuoto, palla-pugno, pallavolo, pattinaggio sincronizzato, rugby, street-hockey,
+tchoukball e unihockey non è consentito che i gruppi siano formati da più di
+24 partecipanti. A partire da 25 partecipanti, un monitore G+S supplementare riconosciuto nella pertinente disciplina sportiva è impiegato per ciascun gruppo supplementare di 12 partecipanti al massimo.
+Nelle discipline sportive atletica leggera, badminton, BMX, ciclismo artistico,
+ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento,
+curling, danza sportiva, ginnastica, ginnastica artistica, ginnastica agli attrezzi,
+ginnastica e danza, ginnastica nazionale, ginnastica ritmica, judo, ju-jitsu, karate,
+immersione libera, lotta, lotta svizzera, nuoto, nuoto di salvataggio, nuoto sincronizzato, pattinaggio artistico a rotelle, pattinaggio artistico su ghiaccio, pattinaggio di
+corsa su rotelle, pattinaggio di velocità su ghiaccio, rampichino, rock’n’roll, ruota di
+Röhn, scherma, squash, tennis, tennistavolo, trampolino, trial, triathlon, tuffi e
+volteggio non è consentito che i gruppi siano formati da più di 16 partecipanti. A
+partire da 17 partecipanti, un monitore G+S supplementare riconosciuto nella pertinente disciplina sportiva è impiegato per ciascun gruppo supplementare di 12 partecipanti al massimo.
+Nelle discipline sportive acque vive (canoismo), equitazione, regata (canoismo),
+salto con gli sci, sci, sci di fondo, snowboard, surf a vela e vela non è consentito che
+i gruppi siano formati da più di 12 partecipanti. A partire da 13 partecipanti, un
+monitore G+S supplementare riconosciuto nella pertinente disciplina sportiva è
+impiegato per ciascun gruppo supplementare di 12 partecipanti al massimo.
+Nelle discipline sportive alpinismo, arrampicata sportiva e sci-escursionismo non è
+consentito che i gruppi siano formati da più di 6 partecipanti quando dette discipline
+sono praticate all’aperto e i 12 partecipanti quando sono praticate al coperto (indoor). A partire da 7 partecipanti, rispettivamente da 13, un monitore G+S supplementare riconosciuto nella pertinente disciplina sportiva è impiegato per ciascun gruppo
+supplementare di al massimo 6, rispettivamente 12 partecipanti.
+Nei campi G+S dei gruppi d’utenti 3 e 5 è consentito impiegare persone maggiorenni prive di un riconoscimento G+S al posto di monitori G+S supplementari.
+L’indennità forfetaria è stabilita sulla base del numero di monitori G+S impiegati.
+
+10
+
+14
+
+Nuovo testo giusta il n. II dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4667).
+
+Gioventù e Sport
+
+415.31
+
+Nelle discipline sportive alpinismo, arrampicata sportiva, sci-escursionismo e nello
+sport di campo/trekking la persona responsabile deve possedere la qualificazione di
+capocorso.
 Nel caso in cui le attività subordinate a prescrizioni di sicurezza particolari (attività
-acquatiche e nautiche, attività invernali e trekking di montagna) sono praticate nell’ambito dello sport di campo/trekking, deve essere impiegato un monitore G+S con
-una formazione adeguata.
+acquatiche e nautiche, attività invernali e trekking di montagna) sono praticate
+nell’ambito dello sport di campo/trekking, deve essere impiegato un monitore G+S
+con una formazione adeguata.
 Nella disciplina sportiva della vela, soltanto i monitori G+S adeguatamente qualificati possono offrire una formazione su yacht o iolle nell’ambito di corsi o campi
 G+S.
 Per motivi di sicurezza, nella disciplina sportiva della vela sono inoltre applicabili le
 due regole seguenti:
-
-14
-
 a.
 
 al livello d’insegnamento 1, ogni monitore è autorizzato a occuparsi al massimo di 6 imbarcazioni e/o 12 partecipanti;
 
 b.
 
-ai livelli d’insegnamento 2-5, ogni monitore è autorizzato a occuparsi al
+ai livelli d’insegnamento 2–5, ogni monitore è autorizzato a occuparsi al
 massimo di 8 imbarcazioni e/o 12 partecipanti.
+
+15
+
+415.31
+
+16
+
+Ginnastica e sport
