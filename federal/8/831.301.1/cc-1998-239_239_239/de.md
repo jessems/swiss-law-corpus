@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/239_239_239"
 title: "Verordnung vom 29. Dezember 1997 über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV)"
 short: "ELKV"
 lang: "de"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/239_239_239/20000201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-239_239_239-20000201-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/239_239_239/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-239_239_239-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ Verordnung
 über die Vergütung von Krankheits- und
 Behinderungskosten bei den Ergänzungsleistungen
 (ELKV)
-vom 29. Dezember 1997 (Stand am 18. Januar 2000)
+vom 29. Dezember 1997 (Stand am 3. Dezember 2002)
 
 Das Eidgenössische Departement des Innern,
-gestützt auf Artikel 19 der Verordnung vom 15. Januar 1971 1 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV),
+gestützt auf Artikel 19 der Verordnung vom 15. Januar 19711 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV),
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -26,19 +26,20 @@ Art. 1
 
 Zeitlich massgebende Kosten
 
-1
+1 Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für
 
-Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für
-das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
+das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf
+getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
+2 Die Durchführungsorgane sind ermächtigt, allgemein auf das Datum der Rech-
 
-2
+nungsstellung abzustellen. Vorbehalten bleibt Absatz 3.
+3 Fällt
 
-Die Durchführungsorgane sind ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen. Vorbehalten bleibt Absatz 3.
-
-3
-
-Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Absatz 1 zu erfolgen. Das gleiche gilt bei Wohnsitzverlegung des Berechtigten, wenn
-der alte und der neue Wohnsitzkanton für die zeitlich massgebenden Kosten voneinander abweichende Kriterien nach den Absätzen 1 und 2 anwenden.
+die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne
+Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach
+Absatz 1 zu erfolgen. Das gleiche gilt bei Wohnsitzverlegung des Berechtigten,
+wenn der alte und der neue Wohnsitzkanton für die zeitlich massgebenden Kosten
+voneinander abweichende Kriterien nach den Absätzen 1 und 2 anwenden.
 Art. 2
 
 Einreichungsfrist
@@ -51,9 +52,7 @@ wird;
 
 b.
 
-die Kosten in einem Zeitabschnitt entstanden sind, während dem der Antragsteller eine der Voraussetzungen nach den Artikeln 2a–2d des
-Bundesgesetzes vom 19. März 19652 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (ELG) erfüllte; und
+die Kosten in einem Zeitabschnitt entstanden sind, während dem der Antragsteller eine der Voraussetzungen nach den Artikeln 2a–2d des Bundesgesetzes vom 19. März 19652 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) erfüllte; und
 
 c.
 
@@ -68,6 +67,7 @@ SR 831.30
 1
 
 831.301.1
+
 Art. 3
 
 Ergänzungsleistungen zur AHV und IV
@@ -80,29 +80,26 @@ Art. 4
 
 Vergütung nach dem Tod des Versicherten
 
-Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheitsund Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn ihre
+Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen
+Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn ihre
 Rechtsnachfolger dies innert zwölf Monaten nach ihrem Tod verlangen.
 Art. 5
 
 Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 
-1
+1 In
 
-In der Schweiz entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten
+der Schweiz entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten
 werden vergütet.
+2 Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie wäh-
 
-2
+rend eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
+3 Im Ausland entstandene Kosten
 
-Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
+für Badekuren und Rekonvaleszenzaufenthalte
 
-3
-
-Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte
 werden nicht vergütet.
-
-4
-
-Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so ist
+4 Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so ist
 der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich
 niedriger ist.
 
@@ -138,33 +135,27 @@ Art. 8
 
 Zahnbehandlungskosten
 
-1
+1 Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehandlungen werden
 
-Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehandlungen werden
 vergütet. Absatz 3 bleibt vorbehalten.
+2 Für
 
-2
-
-Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif
+die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif
 (UV/MV/IV-Tarif)6 über die Honorierung zahnärztlicher Leistungen und der
 UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
+3 Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als
 
-3
+3000 Franken, so ist der EL-Stelle vor der Behandlung ein Kostenvoranschlag einzureichen. Wurde eine Behandlung von über 3000 Franken ohne genehmigten
+Kostenvoranschlag durchgeführt, werden höchstens 3000 Franken vergütet.
+4 Die Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen
 
-Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als
-3000 Franken, so ist der EL-Stelle vor der Behandlung ein Kostenvoranschlag einzureichen. Wurde eine Behandlung von über 3000 Franken ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens 3000 Franken vergütet.
-
-4
-
-Die Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen
 nach UV/MV/IV-Tarif einzureichen.
 Art. 9
 
 Diätkosten
 
-Ausgewiesene Mehrkosten für vom Arzt verordnete lebensnotwendige Diät von
-Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten.
-Es ist ein jährlicher Pauschalbetrag von 2100 Franken zu vergüten.
+Ausgewiesene Mehrkosten für vom Arzt verordnete lebensnotwendige Diät von Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten. Es
+ist ein jährlicher Pauschalbetrag von 2100 Franken zu vergüten.
 Art. 10
 
 Kosten bei vorübergehendem Aufenthalt in einem Spital
@@ -175,14 +166,15 @@ Art. 11
 
 Kosten von Erholungskuren
 
-1
+1 Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines angemes-
 
-Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder
+senen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder
 Spital durchgeführt wurde.
+2 Hat ein Kanton die Kosten
 
-2
-
-Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital in Anwendung von Artikel 5 Absatz 3 Buchstabe a ELG7 begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
+für den Aufenthalt in einem Heim oder Spital in
+Anwendung von Artikel 5 Absatz 3 Buchstabe a ELG7 begrenzt, so gilt diese
+Begrenzung sinngemäss auch für Erholungskuren.
 Art. 12
 
 Kosten bei vorübergehendem Aufenthalt in einem Heilbad
@@ -193,47 +185,40 @@ Betrages für den Lebensunterhalt berücksichtigt, wenn die versicherte Person w
 6
 7
 
-Zu beziehen bei der SUVA, Schweizerische Unfallversicherungsanstalt, Abt.
-Medizinaltarife, Postfach 4358, 6002 Luzern
+Zu beziehen bei der SUVA, Schweizerische Unfallversicherungsanstalt, Abt. Medizinaltarife, Postfach 4358, 6002 Luzern
 SR 831.30
 
 3
 
 831.301.1
+
 Art. 13
 
 Ergänzungsleistungen zur AHV und IV
 
 Kosten für Hilfe, Pflege und Betreuung zu Hause
 
-1
+1 Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder
 
-Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder
 Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern erbracht
 wird, werden vergütet.
+2 Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif
 
-2
-
-Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif
 wird nur der tiefste Tarif angerechnet.
+3 Pflege-
 
-3
+und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen
+Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls vergütet.
 
-Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls vergütet.
+4 Kosten für Leistungen privater Träger werden vergütet, soweit sie den Kosten
 
-4
+öffentlicher oder gemeinnütziger Träger entsprechen.
+5 Eine Entschädigung an Familienangehörige wird nur berücksichtigt, wenn diese
 
-Kosten für Leistungen privater Träger werden vergütet, soweit sie den Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
-
-5
-
-Eine Entschädigung an Familienangehörige wird nur berücksichtigt, wenn diese
 durch die Pflege eine länger dauernde, wesentliche Erwerbseinbusse erlitten haben.
 Die berücksichtigbare Entschädigung beträgt bei dauernder Erwerbsaufgabe höchstens 24 000 Franken. Familienangehörigen, die in der EL-Berechnung eingeschlossen sind, wird für die Hauspflege keine Entschädigung angerechnet.
+6 Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden
 
-6
-
-Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden
 bis höchstens 4800 Franken pro Kalenderjahr vergütet, wenn die Hilfe von einer
 Person erbracht wird, welche:
 a.
@@ -244,38 +229,34 @@ b.
 
 nicht über eine anerkannte Spitex-Organisation eingesetzt wird.
 
-7
+7 Bei einer Vergütung nach Absatz 6 werden Kosten bis 25 Franken pro Stunde
 
-Bei einer Vergütung nach Absatz 6 werden Kosten bis 25 Franken pro Stunde berücksichtigt.
+berücksichtigt.
 Art. 14
 
 Kosten für Hilfe, Pflege und Betreuung von Behinderten
 in Tagesstrukturen
 
-1
+1 Kosten
 
-Kosten für Hilfe, Pflege und Betreuung von Behinderten in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen werden vergütet, wenn:
+für Hilfe, Pflege und Betreuung von Behinderten in Tagesheimen,
+Beschäftigungsstätten und ähnlichen Tagesstrukturen werden vergütet, wenn:
 a.
 
 sich die behinderte Person mehr als fünf Stunden pro Tag dort aufhält; und
 
 b.
 
-die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten
-Träger betrieben wird.
+die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger betrieben wird.
 
-2
-
-Angerechnet werden Kosten bis höchstens 45 Franken pro Tag, an dem sich die
+2 Angerechnet werden Kosten bis höchstens 45 Franken pro Tag, an dem sich die
 behinderte Person in der Tagesstruktur aufgehalten hat.
-
-3
+3 Keine Kosten werden vergütet:
 
 8
 
 4
 
-Keine Kosten werden vergütet:
 a.
 
 bei Beschäftigung mit einer Entlöhnung in Geld von über 50 Franken pro
@@ -295,20 +276,17 @@ Art. 15
 
 Transportkosten
 
-1
+1 Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz durch
 
-Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz durch
 einen Notfalltransport oder durch eine notwendige Verlegung entstanden sind.
+2 Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen
 
-2
-
-Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen
-medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die
+medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der
+öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die
 versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
+3 Tagesstrukturen nach
 
-3
-
-Tagesstrukturen nach Artikel 14 sind den medizinischen Behandlungsorten im
+Artikel 14 sind den medizinischen Behandlungsorten im
 Sinne von Absatz 2 gleichgestellt.
 
 3. Abschnitt: Hilfsmittel und Hilfsgeräte
@@ -316,15 +294,12 @@ Art. 16
 
 Anspruch
 
-1
+1 Bezüger von Ergänzungsleistungen haben im Rahmen von Artikel 3d Absatz 1
 
-Bezüger von Ergänzungsleistungen haben im Rahmen von Artikel 3d Absatz 1
 Buchstabe e ELG9 Anspruch auf die Vergütung der Anschaffungskosten oder auf die
-leihweise Abgabe der im Anhang aufgeführten Hilfsmittel oder Hilfsgeräte
-(Pflegehilfsgeräte und Behandlungsgeräte). Die im Anhang mit einem Stern (*) bezeichneten Hilfsmittel und Hilfsgeräte werden nur leihweise abgegeben.
-2
+leihweise Abgabe der im Anhang aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die im Anhang mit einem Stern (*) bezeichneten Hilfsmittel und Hilfsgeräte werden nur leihweise abgegeben.
+2 Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in
 
-Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in
 Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
 a.
 
@@ -335,31 +310,26 @@ b.
 
 an welche die AHV einen Kostenbeitrag geleistet hat.
 
-3
+3 Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen
 
-Vergütet werden ferner die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
+eines chirurgischen Eingriffes eingesetzt werden.
+4 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
 
-4
+aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden. Die Pflegehilfs- und Behandlungsgeräte nach Abschnitt II des
+Anhanges werden nur für die Hauspflege leihweise abgegeben.
+5 Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des
 
-Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
-aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden. Die Pflegehilfs- und Behandlungsgeräte nach Abschnitt II des Anhanges werden nur für die Hauspflege leihweise abgegeben.
-
-5
-
-Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des
 Hilfsmittels einfach und zweckmässig ist.
+6 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchs-
 
-6
-
-Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+trainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
 Art. 17
 
 Abklärung
 
-1
+1 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder des-
 
-Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder dessen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheinigung
-
+sen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheinigung
 9
 10
 
@@ -373,43 +343,30 @@ SR 831.135.1
 Ergänzungsleistungen zur AHV und IV
 
 eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-2
+2 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes von
 
-Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes von
 einem von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannten Experten bescheinigt sein.
+3 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 3d Absatz
 
-3
-
-Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 3d Absatz
 1 Buchstabe e ELG11.
-
 Art. 18
 
 Abgabe aus IV-Depots und Rücknahme
 
-1
+1 Ist das leihweise abzugebende Hilfsmittel oder Hilfsgerät in einem IV-Depot vor-
 
-Ist das leihweise abzugebende Hilfsmittel oder Hilfsgerät in einem IV-Depot vorhanden, so besteht kein Anspruch auf die Abgabe eines neuen Gerätes.
+handen, so besteht kein Anspruch auf die Abgabe eines neuen Gerätes.
+2 Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener
 
-2
-
-Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener
 Hilfsmittel oder Hilfsgeräte sind die Vorschriften der Invalidenversicherung massgebend.
-Art. 19
-
-Mitteilung
-
-Die vollständige oder teilweise Vergütung der Kosten sowie die leihweise Abgabe
-von Hilfsmitteln oder Hilfsgeräten ist dem Versicherten schriftlich bekanntzugeben.
-Dabei ist ihm mitzuteilen, dass er eine beschwerdefähige Verfügung verlangen kann.
-Dies gilt auch bei Ablehnung des Anspruchs.
+Art. 1912
 
 4. Abschnitt: Schlussbestimmungen
 Art. 20
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Januar 197112 über den Abzug von Krankheits- und
+Die Verordnung vom 20. Januar 197113 über den Abzug von Krankheits- und
 Behinderungskosten bei den Ergänzungsleistungen wird aufgehoben.
 Art. 21
 
@@ -419,17 +376,20 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 11
 12
+13
 
 6
 
 SR 831.30
-[AS 1971 218, 1978 1391, 1982 1545, 1983 18, 1984 261, 1986 1208, 1988 96, 1990
-1089, 1992 286, 1993 1266, 1996 38]
+Aufgehoben durch Ziff. I der V des EDI vom 11. Sept. 2002 (AS 2002 3728).
+[AS 1971 218, 1978 1391, 1982 1545, 1983 18, 1984 261, 1986 1208, 1988 96,
+1990 1089, 1992 286, 1993 1266, 1996 38]
+
+831.301.1
 
 Vergütung von Krankheits- und Behinderungskosten
 
-831.301.1
-Anhang 13
+Anhang14
 (Art. 16 Abs. 1)
 
 Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte
@@ -437,20 +397,23 @@ I. Hilfsmittel
 2
 
 Orthesen
+
+2.03
+
 Rumpforthesen
 sofern eine funktionelle Insuffizienz der Wirbelsäule mit erheblichen
 Rückenbeschwerden sowie klinisch und radiologisch nachweisbaren Veränderungen der Wirbelsäule vorliegt, die durch medizinische Massnahmen
 nicht oder nur ungenügend zu beeinflussen ist.
 
-2.03
-
 4
 
 Schuhwerk
+
+4.02
+
 Kostspielige orthopädische Änderungen / Schuhzurichtungen an
 Konfektionsschuhen..
 
-4.02
 7
 
 Starbrillen oder Kontaktlinsen nach Staroperationen
@@ -460,21 +423,22 @@ Leihgebühr von höchstens 60 Franken vergütet.
 11
 
 Hilfsmittel für Blinde und hochgradig Sehschwache
-Blindenlangstöcke
 
 11.01*
-11.02*
 
-11.03*
+Blindenlangstöcke
+
+11.02*
 
 Blindenführhunde
 sofern die Eignung des Versicherten als Führhundehalter erwiesen ist und
 er sich dank dieser Hilfe ausserhalb des Hauses selbständig fortbewegen
 kann. Die Versicherung übernimmt die Mietkosten.
-Punktschriftschreibmaschinen
 
+11.03*
 11.04*
 
+Punktschriftschreibmaschinen
 Tonbandgeräte
 für Blinde und hochgradig Sehschwache zum Abspielen von auf Tonband
 gesprochener Literatur.
@@ -482,18 +446,14 @@ gesprochener Literatur.
 16
 
 Hilfsmittel für den Kontakt mit der Umwelt
-Elektrische Schreibmaschinen
-sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche
-Schreibmaschine bedienen kann.
-Automatische Schreibgeräte
 
 16.01*
 
-16.02*
+Elektrische Schreibmaschinen
+sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche
+Schreibmaschine bedienen kann.
 
-sofern ein Versicherter wegen Lähmung sprech- und schreibunfähig ist
-und nur mit Hilfe eines solchen Gerätes mit der Umwelt in Kontakt treten
-13
+14
 
 Bereinigt gemäss Ziff. I der V des EDI vom 16. Dez. 1999, in Kraft seit 1. Febr. 2000
 (AS 2000 81).
@@ -502,21 +462,30 @@ Bereinigt gemäss Ziff. I der V des EDI vom 16. Dez. 1999, in Kraft seit 1. Febr
 
 831.301.1
 
+16.02*
+
 Ergänzungsleistungen zur AHV und IV
 
+Automatische Schreibgeräte
+sofern ein Versicherter wegen Lähmung sprech- und schreibunfähig ist
+und nur mit Hilfe eines solchen Gerätes mit der Umwelt in Kontakt treten
 kann.
+
 16.03*
-
-16.04*
-
-16.05*
 
 Tonbandgeräte
 sofern ein gelähmter Versicherter, der nicht in der Lage ist, selbständig
 Bücher zu lesen, zum Abspielen von auf Tonband gesprochener Literatur
 auf einen solchen Behelf angewiesen ist.
+
+16.04*
+
 Seitenwendegeräte
-sofern ein Versicherter, der die Voraussetzungen für ein Tonbandgerät erfüllt, dieses Gerät anstelle eines Tonbandes benötigt.
+sofern ein Versicherter, der die Voraussetzungen für ein Tonbandgerät
+erfüllt, dieses Gerät anstelle eines Tonbandes benötigt.
+
+16.05*
+
 Steuergeräte zur selbständigen Bedienung des Telefons,
 sofern ein schwerstgelähmter Versicherter, der nicht in einem Spital oder
 einer spezialisierten Institution für Chronischkranke untergebracht ist, nur
@@ -524,22 +493,33 @@ durch diese Vorrichtung mit der Umwelt in Kontakt treten kann.
 
 II. Pflegehilfsgeräte und Behandlungsgeräte
 20*
-21*
 
 Atmungsapparate bei Ateminsuffizienz
+
+21*
+
 Inhalationsapparate
 
-25
+22*
 
 Automatische Zusätze zu Sanitäreinrichtungen
 sofern ein Versicherter ohne diesen Behelf allein nicht zur betreffenden
 Körperhygiene fähig ist.
+
+23*
+
 Krankenheber
 sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege
 notwendig ist.
+
+24*
+
 Elektrobetten
 sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege eine
 absolute Notwendigkeit darstellt.
+
+25
+
 Nachtstühle
 
 26*
@@ -550,12 +530,8 @@ Coxarthrosestühle
 
 Aufzugständer (Bettgalgen)
 
-22*
-
-23*
-
-24*
-
-* Leihweise abzugebende Geräte
+*
 
 8
+
+Leihweise abzugebende Geräte
