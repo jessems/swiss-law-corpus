@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Concordato intercantonale del 23 ottobre 1998 concernente l'eliminazione degli ostacoli tecnici al commercio (CIOTC)"
 short: "CIOTC"
 lang: "it"
-version: "2003-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030422/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030422-it-pdf-a.pdf"
+version: "2003-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031028/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031028-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ al commercio
 946.513
 
 (CIOTC)
-del 23 ottobre 1998 (Stato 27 maggio 2003)
+del 23 ottobre 1998 (Stato 28 ottobre 2003)
 
 Sezione 1: Disposizioni generali
 Art. 1
@@ -146,9 +146,7 @@ Decisioni
 
 18 voti.
 2 Ogni Cantone parte al concordato dispone di un voto.
-3 I dettagli sono disciplinati nel regolamento organizzativo dell’autorità intercanto-
-
-nale.
+3 I dettagli sono disciplinati nel regolamento organizzativo dell’autorità intercantonale.
 
 3
 
@@ -195,11 +193,10 @@ Art. 8
 Direttive nell’ambito dell’immissione in commercio
 di prodotti da costruzione
 
-1 L’autorità
-
-intercantonale può emanare direttive d’esecuzione nell’ambito
+1 L’autorità intercantonale può emanare direttive d’esecuzione nell’ambito
 dell’immissione in commercio di prodotti da costruzione, in particolare per quanto
 riguarda:
+
 a.
 
 i prodotti che hanno implicazioni minori per la salute e la sicurezza4;
@@ -216,8 +213,7 @@ i prodotti che sono destinati a un’applicazione specifica unica5.
 
 Art. 4 (5) della Direttiva sui prodotti da costruzione (direttiva 89/106/CEE relativa al
 ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli
-Stati membri concernenti i prodotti da costruzione; GUCE L 40 del 12.2.1989, p. 12,
-modificata dalla direttiva 93/68/CEE del Consiglio del 22.7.1993 (GUCE L 220 del
+Stati membri concernenti i prodotti da costruzione; GUCE L 40 del 12.2.1989, p. 12, modificata dalla direttiva 93/68/CEE del Consiglio del 22.7.1993 (GUCE L 220 del
 30.8.1993, p.1)
 Dichiarazione n. 2 del verbale della direttiva sui prodotti da costruzione.
 
@@ -278,7 +274,7 @@ membri, mediante pubblicazione della loro adesione nel medesimo organo.
 Adottato dalla Conferenza dei Governi cantonali a Berna il 23 ottobre 1998.
 
 Adesioni
-(Stato 22 aprile 2003)
+(Stato 10 ottobre 2003)
 Cantoni
 
 Data dell’adesione
@@ -305,6 +301,7 @@ Grigioni
 Argovia
 Turgovia
 Ticino
+Vallese
 Neuchâtel
 Ginevra
 
@@ -328,6 +325,7 @@ Ginevra
 27.06.2000
 02.03.2003
 05.11.2001
+10.07.2003
 07.01.2003
 25.07.2001
 
@@ -351,15 +349,18 @@ Ginevra
 04.02.2003
 08.04.2003 7
 04.02.2003
-08.04.2003 8
+28.10.2003 8
+08.04.2003 9
 04.02.2003
 
 6
 7
 8
+9
 
 RU 2003 786 1270
 RU 2003 625
+RU 2003 3773
 RU 2003 625
 
 5
