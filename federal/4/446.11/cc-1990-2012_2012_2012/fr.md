@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012"
 title: "Ordonnance du 10 décembre 1990 concernant l'encouragement des activités de jeunesse extra-scolaires (Ordonnance sur les activités de jeunesse, OAJ)"
 short: "OAJ"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2012_2012_2012-20020101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2012_2012_2012/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2012_2012_2012-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de jeunesse extra-scolaires
 446.11
 
 (Ordonnance sur les activités de jeunesse, OAJ)
-du 10 décembre 1990 (Etat le 29 janvier 2002)
+du 10 décembre 1990 (Etat le 18 novembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 12, al. 1, de la loi fédérale du 6 octobre 19891 concernant l’encouragement
@@ -59,12 +59,11 @@ RO 1990 2012
 1
 RS 446.1
 2
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 2001 (RO 2002 179).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 179).
 
 1
 
 446.11
-
 Art. 4
 
 Langues. Arts. Culture
@@ -80,6 +79,7 @@ Structures
 
 que la forme d’organisation interne, la taille, l’extension géographique, le multilinguisme, l’existence d’un service d’information et la structure financière.
 2 Les organismes qui se consacrent exclusivement à des activités de jeunesse, qui
+
 accordent aux jeunes autonomie et droit de co-décision et qui favorisent l’égalité des
 sexes et la participation des personnes de nationalité étrangère peuvent être jugés
 particulièrement dignes d’être encouragés.
@@ -92,15 +92,19 @@ Calcul des forfaits annuels
 1 Chaque organisme responsable reçoit un certain nombre de points d’après son do-
 
 maine d’activité et ses structures.
-2 Les crédits destinés aux forfaits annuels sont répartis entre les organismes responsables proportionnellement au nombre de points qui leur a été attribué.4
+2 Les crédits destinés aux forfaits annuels sont répartis entre les organismes respon-
+
+sables proportionnellement au nombre de points qui leur a été attribué.4
 3 L’Office fédéral de la culture (OFC) peut allouer les forfaits annuels sur la base de
+
 conventions de prestations plutôt qu’en fonction du nombre de points. Les
 conventions de prestations peuvent être passées avec des organismes responsables:
-
 a.
 
-qui représentent à l’échelle nationale, en leur qualité d’association faîtière,
-de plate-forme de coordination ou d’une manière analogue, un nombre notable d’organismes responsables qui, pour leur part, remplissent des tâches visées à l’art. 5, al. 1, let a à c, LAJ;
+qui représentent à l’échelle nationale, en leur qualité d’association faîtière, de
+plate-forme de coordination ou d’une manière analogue, un nombre notable
+d’organismes responsables qui, pour leur part, remplissent des tâches visées
+à l’art. 5, al. 1, let a à c, LAJ;
 
 b.
 
@@ -123,33 +127,32 @@ de direction et d’encadrement et viser à améliorer leurs connaissances et le
 
 2
 
-Abrogé par le ch. I de l'O du 7 déc. 2001 (RO 2002 179).
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 2001 (RO 2002 179).
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 2001 (RO 2002 179).
+Abrogé par le ch. I de l’O du 7 déc. 2001 (RO 2002 179).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 179).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 179).
 
 Activités de jeunesse – O
 
 446.11
 
 2 L’OFC convient avec les organismes responsables des exigences que doit remplir
-la formation des responsables d’activités de jeunesse.6
 
+la formation des responsables d’activités de jeunesse.6
 Art. 87
 
 Calcul des indemnités allouées pour la formation des responsables
 d’activités de jeunesse
 
 1 La formation des responsables d’activités de jeunesse est indemnisée une fois par
+
 an.
 2 Les prestations des organismes responsables sont appréciées d’après un système de
-points qui tient compte en particulier du nombre de jours de formation, du nombre
-de participants et de l’importance régionale ou nationale des cours.
-3 Les
 
-organismes responsables reçoivent une indemnité calculée en fonction du
-nombre de points qui leur a été attribué. L’art. 6, al. 1, de la loi sur les activités de
-jeunesse est réservé.
+points qui tient compte en particulier du nombre de jours de formation, du nombre de
+participants et de l’importance régionale ou nationale des cours.
+3 Les organismes responsables reçoivent une indemnité calculée en fonction du nom-
 
+bre de points qui leur a été attribué. L’art. 6, al. 1, de la loi sur les activités de jeunesse est réservé.
 4 Le solde éventuel est utilisé sous forme d’aides à des projets particuliers.
 
 Art. 9
@@ -171,9 +174,10 @@ Directives
 1 Le Département fédéral de l’intérieur (DFI) arrête des directives réglant les modali-
 
 tés de calcul des aides financières.
-2 Les associations faîtières des organisations de jeunesse doivent être entendues
-avant l’adoption des directives et avant toute modification de leur contenu.
+2 Les
 
+associations faîtières des organisations de jeunesse doivent être entendues
+avant l’adoption des directives et avant toute modification de leur contenu.
 Art. 11
 
 Dépenses imputables
@@ -191,13 +195,12 @@ d’emprunt, dédommagements, etc.) sont exclus des aides financières.
 6
 7
 
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 2001 (RO 2002 179).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 179).
 Nouvelle teneur selon le ch. I de l’O du 22 déc. 1993 (RO 1994 18).
 
 3
 
 446.11
-
 Art. 12
 
 Langues. Arts. Culture
@@ -208,8 +211,8 @@ Fixation et versement des aides financières
 
 suisse des activités de jeunesse participe au calcul des forfaits annuels.
 2 Les membres des associations faîtières qui ont été entendus sont tenus d’observer le
-secret sur les informations et les faits portés à leur connaissance à cette occasion.
 
+secret sur les informations et les faits portés à leur connaissance à cette occasion.
 Art. 13
 
 Présentation des demandes
@@ -220,12 +223,15 @@ fin du mois de mars; elles doivent être accompagnées du compte de résultats e
 bilan de l’exercice écoulé ainsi que du programme et du budget de l’année courante.
 L’OFC notifie ses décisions et conclut les conventions de prestations au plus tard le
 1er juillet.8
-2 Les demandes d’indemnités pour la formation de responsables d’activités de jeunesse doivent être présentées à l’OFC, accompagnées du décompte des frais, au plus
+2 Les demandes d’indemnités pour la formation de responsables d’activités de jeu-
+
+nesse doivent être présentées à l’OFC, accompagnées du décompte des frais, au plus
 tard aux échéances suivantes: 31 mai pour le 1er trimestre, 31 août pour le
 2e trimestre, 30 novembre pour le 3e trimestre, 28 février pour le 4e trimestre. L’OFC
 arrête ses décisions au plus tard à la fin avril de l’année suivante.9
-3 Les demandes d’aides financières pour des projets déterminés doivent être déposées auprès de l’OFC avant la réalisation du projet. L’OFC arrête ses décisions les
-31 mars, 30 juin, 30 septembre et 31 décembre.
+3 Les demandes d’aides financières pour des projets déterminés doivent être déposées
+auprès de l’OFC avant la réalisation du projet. L’OFC arrête ses décisions les 31
+mars, 30 juin, 30 septembre et 31 décembre.
 4 L’OFC délivre les formulaires de demande.
 
 Chapitre 2
@@ -240,9 +246,8 @@ Remise gratuite d’imprimés de la Confédération
 1 Les organismes ayant droit aux subventions en vertu de la LAJ peuvent obtenir
 
 gratuitement auprès de l’Office central fédéral des imprimés et du matériel (OCFIM)
-des imprimés de la Confédération.
+des imprimés de la Confédération11.
 2 L’OFC dresse chaque année – au besoin plus fréquemment – la liste des imprimés
-
 remis gratuitement, d’entente avec la Chancellerie fédérale et les offices intéressés.
 3 Les imprimés sont remis gratuitement sur présentation d’une attestation de l’OFC;
 
@@ -251,12 +256,15 @@ celle-ci doit accompagner la commande à l’OCFIM.
 8
 9
 10
+11
 
 4
 
-Nouvelle teneur de la phrase selon le ch. I de l'O du 7 déc. 2001 (RO 2002 179).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 7 déc. 2001 (RO 2002 179).
 Nouvelle teneur selon le ch. I de l’O du 22 déc. 1993 (RO 1994 18).
 Abrogé par le ch. I de l’O du 22 déc. 1993 (RO 1994 18).
+Actuellement «Office fédéral des constructions et de la logistique, Diffusion des
+publications».
 
 Activités de jeunesse – O
 
@@ -269,8 +277,11 @@ Matériel de l’armée et matériel de sport
 1 Du matériel de l’armée et du matériel de sport est prêté gratuitement pour la for-
 
 mation des responsables d’activités de jeunesse.
-2 L’Ecole fédérale de sport de Macolin (EFSM) a compétence pour remettre ce matériel.
+2 L’Ecole fédérale de sport de Macolin (EFSM) a compétence pour remettre ce ma-
+
+tériel.
 3 Le matériel est remis sur présentation d’une attestation de l’OFC, que le requérant
+
 doit présenter à l’EFSM avec sa demande.
 
 Chapitre 3
@@ -283,12 +294,14 @@ Coordination avec l’encouragement de la gymnastique et du sport
 
 1 Une seule et même activité ne peut être soutenue simultanément sur la base de la
 
-loi fédérale du 17 mars 197211 encourageant la gymnastique et les sports et sur la
-base de la LA.
+loi fédérale du 17 mars 197212 encourageant la gymnastique et les sports et sur la
+base de la LAJ.
 2 Les demandes de reconnaissance pour la formation de responsables d’activités de
-jeunesse au sens de l’art. 19 de l’ordonnance du DFI du 10 novembre 198012 concernant Jeunesse + Sport (O J + S) doivent être adressées directement à l’EFSM
+
+jeunesse au sens de l’art. 19 de l’ordonnance du DFI du 10 novembre 198013 concernant Jeunesse + Sport (O J + S) doivent être adressées directement à l’EFSM
 conformément aux dispositions de la troisième partie de ladite ordonnance.
 3 L’OFC ne décerne aucune reconnaissance aux personnes ayant reçu une formation
+
 de responsable d’activités de jeunesse.
 4 L’OFC et l’EFSM coordonnent l’exécution des deux lois fédérales.
 
@@ -297,30 +310,36 @@ Art. 18
 Collaboration avec les associations faîtières des organisations de jeunesse
 
 L’OFC organise au moins une fois par an une séance de coordination avec les associations faîtières suisses des organisations de jeunesse.
-Art. 19
+Art. 1914
 
-Commission fédérale de la jeunesse
+Commission fédérale de l’enfance et de la jeunesse
 
-La Commission fédérale de la jeunesse se donne un règlement qui doit être approuvé
-par le DFI.
+La Commission fédérale de l’enfance et de la jeunesse se donne un règlement qui
+doit être approuvé par le DFI.
+
+12
+13
+
+14
+
+RS 415.0
+[RO 1980 1749, 1984 1021, 1988 52, 1990 1079, 1993 12 3185, 1994 101 1462,
+1995 1402 4842, 1996 3115, 1997 1381, 2000 2974. RO 2002 4040 art. 55]. Voir
+actuellement l'O du DDPS du 7 nov. 2002 (RS 415.31).
+Nouvelle teneur selon le ch. I de l'O du 26 sept. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3993).
+
+5
+
+446.11
 
 Chapitre 4
+
+Langues. Arts. Culture
 
 Entrée en vigueur
 
 Art. 20
 La présente ordonnance entre en vigueur le 1er janvier 1991.
 
-11
-12
-
-RS 415.0
-RS 415.31
-
-5
-
-446.11
-
 6
-
-Langues. Arts. Culture
