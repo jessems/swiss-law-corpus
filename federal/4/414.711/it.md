@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordinanza dell'11 settembre 1996 sull'istituzione e la gestione delle scuole universitarie professionali (Ordinanza sulle scuole universitarie professionali, OSUP)"
 short: "OSUP"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20030101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ universitarie professionali
 414.711
 
 (Ordinanza sulle scuole universitarie professionali, OSUP)
-dell’11 settembre 1996 (Stato 11 giugno 2002)
+dell’11 settembre 1996 (Stato 11 maggio 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 23 della legge federale del 6 ottobre 19951 sulle scuole universitarie
@@ -48,9 +48,10 @@ c.
 
 arti applicate.
 
-2 Il Dipartimento federale dell’economia2 (dipartimento) opera nel settore della sel-
+2 Il
 
-vicoltura d’intesa con il Dipartimento federale dell’interno.
+Dipartimento federale dell’economia2 (dipartimento) opera nel settore della
+selvicoltura d’intesa con il Dipartimento federale dell’interno.
 3 Il dipartimento tiene un elenco delle scuole universitarie professionali e dei cicli di
 
 studio riconosciuti che esse propongono.
@@ -79,6 +80,7 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Scuola universitaria
 
 2 Nei cicli di studio che, a livello nazionale, sono proposti in una sola scuola universitaria
+
 professionale, l’insegnamento deve essere impartito, se possibile, in più lingue.
 3 Le materie di cultura generale sono completate da un’offerta di corsi facoltativi.
 
@@ -183,10 +185,11 @@ b.
 gli studi postdiploma.
 
 2 I corsi postdiploma consentono, in generale, ai titolari di un diploma di una scuola
-
 universitaria o di un scuola specializzata superiore di adeguare le proprie
+
 conoscenze all’evoluzione in corso in alcuni settori specifici. Ai partecipanti è rilasciato un attestato.
 3 Gli studi postdiploma presuppongono, in generale, l’ottenimento di un diploma di
+
 una scuola universitaria o di una scuola specializzata superiore. Essi consentono agli
 studenti di approfondire le proprie conoscenze in un settore specifico o di acquisire
 conoscenze specifiche in un nuovo settore. Gli studi postdiploma si concludono con
@@ -203,16 +206,16 @@ Ricerca applicata e sviluppo, servizi
 1 Gli organi responsabili delle scuole universitarie professionali garantiscono che i
 
 progetti di ricerca applicata e sviluppo siano eseguiti di regola in stretta collaborazione con le cerchie economiche, amministrative o con altri ambienti interessati. I
-risultati dei lavori di ricerca e di sviluppo finanziati con fondi pubblici devono
-essere pubblicati in modo adeguato.
+risultati dei lavori di ricerca e di sviluppo finanziati con fondi pubblici devono essere
+pubblicati in modo adeguato.
 2 Le scuole universitarie professionali forniscono in particolare servizi quali consu-
 
 lenze, studi e perizie, attività di perfezionamento professionale conformemente
-all’articolo 6, corsi di perfezionamento professionale all’interno delle aziende nonché ricerca applicata e sviluppo.
-3 I servizi
+all’articolo 6, corsi di perfezionamento professionale all’interno delle aziende
+nonché ricerca applicata e sviluppo.
+3 I servizi sono di principio fatturati ai prezzi praticati sul mercato. Gli organi re-
 
-sono di principio fatturati ai prezzi praticati sul mercato. Gli organi
-responsabili delle scuole universitarie professionali garantiscono trasparenza nella
+sponsabili delle scuole universitarie professionali garantiscono trasparenza nella
 struttura dei prezzi.
 
 6
@@ -247,7 +250,9 @@ disciplinare la ripartizione delle competenze al suo interno;
 
 c.
 
-determinare i settori di specializzazione per quanto concerne l’offerta di formazione e le infrastrutture al suo interno e garantire la ripartizione dei compiti e la collaborazione;
+determinare i settori di specializzazione per quanto concerne l’offerta di
+formazione e le infrastrutture al suo interno e garantire la ripartizione dei
+compiti e la collaborazione;
 
 d.
 
@@ -256,15 +261,15 @@ centri di informazione e di documentazione;
 
 e.
 
-disporre di un numero sufficiente di posti di lavoro per gli studenti e gli
-insegnanti;
+disporre di un numero sufficiente di posti di lavoro per gli studenti e gli insegnanti;
 
 Art. 9
 
 Ripartizione dei compiti e collaborazione
-(art. 14 cpv. 2 lett. e e art. 5 cpv. 5 LSUP)
+(art. 14 cpv. 2 lett. e ed art. 5 cpv. 5 LSUP)
 
-La scuola universitaria professionale garantisce la ripartizione dei compiti e la collaborazione, in particolare:
+La scuola universitaria professionale garantisce la ripartizione dei compiti e la
+collaborazione, in particolare:
 a.
 
 utilizzando le infrastrutture in comune con altre scuole universitarie professionali o università;
@@ -276,14 +281,13 @@ mobilità degli insegnanti;
 
 c.
 
-pianificando e proponendo, con altre scuole universitarie professionali o università, il perfezionamento degli insegnanti;
+pianificando e proponendo, con altre scuole universitarie professionali o
+università, il perfezionamento degli insegnanti;
 
 d.
 
 adottando i provvedimenti adeguati per garantire la mobilità degli studenti,
-in particolare per quanto concerne l’armonizzazione, su scala nazionale,
-della struttura degli studi e del contenuto delle singole fasi di studio di cicli
-analoghi;
+in particolare per quanto concerne l’armonizzazione, su scala nazionale, della struttura degli studi e del contenuto delle singole fasi di studio di cicli analoghi;
 
 e.
 
@@ -311,9 +315,9 @@ Obiettivi fissati dalla Confederazione
 
 1 Gli obiettivi fissati dalla Confederazione sono definiti nell’allegato.
 2 Le modifiche dell’allegato sono elaborate congiuntamente dal dipartimento e dal
-
 Dipartimento federale dell’interno. Esse tengono conto degli obiettivi fissati dalla
 Confederazione in materia di politica delle scuole universitarie e della ricerca.
+
 Art. 12
 
 Programmi di sviluppo delle scuole universitarie professionali
@@ -368,6 +372,7 @@ per il finanziamento, i mezzi investiti da terzi e la struttura dei costi e dell
 spese.
 
 2 Il dipartimento stabilisce, d’intesa con l’Ufficio federale di statistica, modalità di
+
 rilevazione unitarie per quanto concerne le liste e le definizioni delle caratteristiche,
 la periodicità e le scadenze.
 
@@ -394,14 +399,16 @@ Art. 15
 
 Base di calcolo
 
-1 L’ammontare dei sussidi per l’insegnamento è calcolato in base ai corsi di eserci-
+1 L’ammontare dei sussidi per l’insegnamento è calcolato in base ai corsi di esercizio
 
-zio legati all’insegnamento. Sono considerati costi d’esercizio le spese di personale,
-le spese di materiale e di prestazioni di servizio, nonché gli altri costi d’esercizio
-come le spese accessorie, le spese di pulizia e le spese di manutenzione di impianti e
+legati all’insegnamento. Sono considerati costi d’esercizio le spese di personale, le
+spese di materiale e di prestazioni di servizio, nonché gli altri costi d’esercizio come
+le spese accessorie, le spese di pulizia e le spese di manutenzione di impianti e
 immobili. Le spese di infrastruttura non sono considerate spese di esercizio.
-2 Sono considerati costi di infrastruttura i costi per l’affitto di oggetti propri o
-appartenenti a terzi, gli interessi effettivi o contabili e gli ammortamenti di investimenti per quanto questi ultimi siano stati cofinanziati da indennità a fondo perso.
+2 Sono considerati costi di infrastruttura i costi per l’affitto di oggetti propri o appar-
+
+tenenti a terzi, gli interessi effettivi o contabili e gli ammortamenti di investimenti
+per quanto questi ultimi siano stati cofinanziati da indennità a fondo perso.
 3 Il Dipartimento può stabilire che le spese amministrative sono prese in considera-
 
 zione soltanto fino a una determinata quota dei costi totali d’esercizio.
@@ -412,8 +419,8 @@ Calcolo dei sussidi
 I sussidi per l’insegnamento sono calcolati in base alla media svizzera dei costi
 d’esercizio delle scuole universitarie professionali per lo stesso ciclo di studi di
 diploma o per un ciclo comparabile. Per assicurare una migliore comparabilità dei
-costi d’esercizio, le scuole universitarie professionali utilizzano il manuale sul calcolo dei costi dell’Ufficio federale della formazione professionale e della tecnologia
-(Ufficio federale).
+costi d’esercizio, le scuole universitarie professionali utilizzano il manuale sul
+calcolo dei costi dell’Ufficio federale della formazione professionale e della tecnologia (Ufficio federale).
 Art. 16a
 
 Sussidi per il perfezionamento
@@ -422,7 +429,6 @@ Sussidi per il perfezionamento
 
 mento. Il sussidio copre al massimo il 20 per cento dei costi d’esercizio della scuola
 universitaria professionale nell’ambito dell’insegnamento.
-
 7
 8
 9
@@ -432,20 +438,23 @@ universitaria professionale nell’ambito dell’insegnamento.
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1358).
 Rubrica abrogata dal n. I dell’O del 24 apr. 2002 (RU 2002 1358).
-Originario avanti l'art.17. Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal
+Originario avanti l’art.17. Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal
 1° gen. 2003 (RU 2002 1358).
 
 Scuole universitarie professionali – O
 
 414.711
 
-2 L’importo è ripartito tra le scuole universitarie professionali in funzione degli attestati di corso postdiploma rilasciati nell’anno precedente.
+2 L’importo è ripartito tra le scuole universitarie professionali in funzione degli
+
+attestati di corso postdiploma rilasciati nell’anno precedente.
 
 Sezione 3:10 Sussidi d’esercizio per la ricerca applicata e per lo sviluppo
 (art. 18 cpv. 1 e art. 19 LSUP)
 
 Art. 16b
 1 Il Dipartimento fissa ogni anno l’importo dei sussidi d’esercizio per la ricerca
+
 applicata e lo sviluppo.
 2 I sussidi accordati alle scuole universitarie professionali sono calcolati nel modo
 
@@ -456,7 +465,8 @@ il 60 per cento dell’importo del sussidio è ripartito in funzione delle attiv
 d’insegnamento, di ricerca applicata e di sviluppo. Sono prese in considerazione nel calcolo soltanto le persone la cui attività in questi campi equivale
 ad almeno il 50 per cento di un posto intero, per quanto esse dedichino
 l’equivalente di almeno il 20 per cento di un posto intero all’insegnamento e
-almeno la stessa parte alla ricerca applicata e altrettanto allo sviluppo. Il sussidio è accordato alla scuola universitaria professionale in funzione della
+almeno la stessa parte alla ricerca applicata e altrettanto allo sviluppo. Il
+sussidio è accordato alla scuola universitaria professionale in funzione della
 percentuale di posti in rapporto all’ammontare totale destinato all’insegnamento, alla ricerca applicata e allo sviluppo;
 
 b.
@@ -496,7 +506,9 @@ Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2
 
 Scuola universitaria
 
-3 I sussidi sono calcolati in base ai costi d’esercizio di questo campo secondo l’articolo 15 capoverso 1.
+3 I sussidi sono calcolati in base ai costi d’esercizio di questo campo secondo l’arti-
+
+colo 15 capoverso 1.
 4 I sussidi ammontano al 50 per cento al massimo dei costi d’esercizio computabili.
 
 Sezione 5:12
@@ -506,13 +518,16 @@ a terzi
 
 Art. 16d
 1 Possono essere versati sussidi di esercizio per la locazione di locali e di edifici
+
 appartenenti a terzi, per quanto detti locali ed edifici non siano già stati cofinanziati
 come investimenti immobiliari.
 2 Il calcolo è effettuato per m2 di superficie utile (forfait per unità di superficie) in
+
 base al contratto di locazione, senza tener conto del terreno. Secondo il caso, i costi
 determinanti per il calcolo del sussidio possono essere limitati dal forfait per unità di
 superficie.
 3 L’Ufficio federale emana direttive sulla procedura di presentazione delle domande,
+
 di calcolo e di pagamento.
 
 Sezione 6: Sussidi per gli investimenti13
@@ -555,7 +570,9 @@ Scuole universitarie professionali – O
 
 414.711
 
-2 L’Ufficio federale può eccezionalmente calcolare l’importo del sussidio fondandosi sui costi di costruzione computabili in base al progetto di costruzione e al preventivo dei costi.
+2 L’Ufficio federale può eccezionalmente calcolare l’importo del sussidio fondando-
+
+si sui costi di costruzione computabili in base al progetto di costruzione e al preventivo dei costi.
 3 Emana direttive sulla procedura di presentazione delle domande, di calcolo e di
 
 pagamento. Di massima sono applicate le direttive per la determinazione dei sussidi
@@ -597,10 +614,9 @@ i costi e il finanziamento previsti.
 
 2 La scuola universitaria professionale che domanda un sussidio per un investimento
 
-edile i cui costi previsti ammontano a più di 10 milioni di franchi sottopone il programma dei locali all’Ufficio federale, prima dell’elaborazione dei piani, indicando
-le spese susseguenti prevedibili annue. Esaminata la domanda e sulla base della
-valutazione della Commissione federale delle scuole universitarie professionali,
-l’Ufficio federale invita la scuola universitaria professionale a sottoporgli, per
+edile i cui costi previsti ammontano a più di 10 milioni di franchi sottopone il
+programma dei locali all’Ufficio federale, prima dell’elaborazione dei piani, indicando le spese susseguenti prevedibili annue. Esaminata la domanda e sulla base
+della valutazione della Commissione federale delle scuole universitarie professionali, l’Ufficio federale invita la scuola universitaria professionale a sottoporgli, per
 approvazione, il progetto preliminare, il programma dei locali e la valutazione dei
 costi. L’assegnazione dei contributi federali si conforma al progetto di costruzione.
 3 Per gli investimenti edili non superiori a 10 milioni di franchi, la scuola universita-
@@ -626,11 +642,12 @@ Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 200
 
 Scuola universitaria
 
-4 La domanda deve essere accompagnata dall’attestazione scritta secondo cui l’or-
+4 La
 
-gano responsabile ha dato il suo consenso di principio di assumere la propria parte
-di finanziamento. Inoltre, la scuola universitaria professionale deve fornire la prova
-che non vi sono più infrastrutture disponibili a livello regionale.
+domanda deve essere accompagnata dall’attestazione scritta secondo cui
+l’organo responsabile ha dato il suo consenso di principio di assumere la propria
+parte di finanziamento. Inoltre, la scuola universitaria professionale deve fornire la
+prova che non vi sono più infrastrutture disponibili a livello regionale.
 Art. 2119
 
 Audizione di organi competenti in materia di politica delle scuole
@@ -667,26 +684,94 @@ f.
 
 i servizi interessati della Confederazione.
 
-2 Gli organi di cui nel capoverso 1 sono di regola sentiti una sola volta su un determinato progetto. Si tiene una seconda audizione se un progetto è stato essenzialmente modificato.
+2 Gli organi di cui nel capoverso 1 sono di regola sentiti una sola volta su un deter-
+
+minato progetto. Si tiene una seconda audizione se un progetto è stato essenzialmente modificato.
 
 Capitolo 3: Cicli di studio nel settore di competenza dei Cantoni
 (art. 20 LSUP)
 
-Art. 22
-Per l’assegnazione di aiuti finanziari a cicli di studio promossi dalla Confederazione
-secondo l’articolo 1 capoverso 3 LSUP, oltre ai criteri enunciati nell’articolo 20 capoverso 2 LSUP, occorre che il mandato degli istituti, le condizioni di ammissione al
-ciclo di studio e gli obiettivi di formazione siano paragonabili a quelli delle scuole universitarie professionali che rientrano nel settore di competenza della Confederazione.
+Art. 2220
+1 Sono assegnati aiuti finanziari ai cicli di studio di scuole universitarie professionali
+
+nei seguenti settori:
 
 19
+20
 
 10
 
+a.
+
+salute;
+
+b.
+
+lavoro sociale;
+
+c.
+
+musica, teatro e altre arti;
+
+d.
+
+psicologia applicata;
+
+e.
+
+linguistica applicata.
+
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
 (RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 21 apr. 2004, in vigore dal 1° gen. 2004
+(RU 2004 2349).
 
 Scuole universitarie professionali – O
 
 414.711
+
+2 Per
+
+l’assegnazione di aiuti finanziari, oltre ai criteri enunciati nell’articolo 20
+capoverso 2 LSUP, occorre che il mandato degli istituti, le condizioni di ammissione
+al ciclo di studio e gli obiettivi di formazione siano paragonabili a quelli delle scuole
+universitarie professionali che rientrano nel settore di competenza della Confederazione.
+
+3 Il credito annuo è così ripartito:
+
+a.
+
+almeno il 90 percento è destinato ai sussidi ai costi d’esercizio legati all’insegnamento nonché alla ricerca applicata e allo sviluppo e al massimo il
+10 percento ai sussidi a progetti di sviluppo e di cooperazione e a misure di
+qualificazione per lo sviluppo di competenze in materia di ricerca;
+
+b.
+
+i sussidi ai costi d’esercizio sono ripartiti in ugual misura tra i cicli di studio
+delle scuole universitarie professionali nel settore del lavoro sociale e i cicli
+di studio delle scuole universitarie professionali negli altri settori elencati al
+capoverso 1.
+
+4 I sussidi ai costi d’esercizio sono ripartiti in base al numero di studenti. Si applica-
+
+no i seguenti coefficienti di ponderazione:
+a.
+
+lavoro sociale e psicologia applicata: coefficiente 1;
+
+b.
+
+salute: coefficiente 1,5;
+
+c.
+
+musica, teatro e altre arti nonché linguistica applicata: coefficiente 2.
+
+5 Gli aiuti finanziari coprono al massimo il 20 percento dei costi medi d’esercizio
+
+legati all’insegnamento nonché alla ricerca applicata e allo sviluppo in ciascun
+settore e al massimo il 40 percento dei costi per progetti e misure di qualificazione.
+6 La domanda di aiuto finanziario è presentata all’Ufficio federale.
 
 Capitolo 4: Esecuzione
 Sezione 1: Commissione federale delle scuole universitarie professionali
@@ -708,20 +793,27 @@ Regolamento, funzionamento e segretariato
 
 1 La commissione elabora un regolamento che sottostà all’approvazione del dipartimento.
 2 La commissione può stabilire contatti in modo autonomo con gli organi competenti
-
 in materia di politica delle scuole universitarie e della ricerca.
 3 L’ufficio federale funge da segretariato della commissione.
+
+11
+
+414.711
+
+Scuola universitaria
 
 Sezione 2: Istituzione di scuole universitarie professionali
 (art. 25 cpv. 1 LSUP)
 
 Art. 25
-1 Il dipartimento competente bandisce un concorso a livello nazionale per l’istituzione di scuole universitarie professionali.
+1 Il dipartimento competente bandisce un concorso a livello nazionale per l’istitu-
+
+zione di scuole universitarie professionali.
 2 Il bando del concorso si basa sugli obiettivi fissati dalla Confederazione nell’allegato.
 3 Le domande sono presentate entro il termine stabilito dal dipartimento.
 
 Capitolo 5: Disposizioni finali
-Art. 2620
+Art. 2621
 
 Disposizioni transitorie
 (art. 25 cpv. 1 LSUP)
@@ -730,24 +822,14 @@ Disposizioni transitorie
 
 superiore per i quadri dell’economia e dell’amministrazione SSQEA, di una scuola
 superiore di arti applicate SSAA o di una scuola superiore di economia domestica
-SSED o le persone che hanno ottenuto negli anni 1998, 1999 o 2000 il diploma
-della Scuola alberghiera di Losanna possono chiedere, dopo il riconoscimento dei
-primo diploma di scuola universitaria professionale, il corrispondente titolo di
-scuola universitaria professionale, nella misura in cui possano dimostrare di aver
-20
-
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1358).
-
-11
-
-414.711
-
-Scuola universitaria
-
-svolto per almeno cinque anni un’attività professionale riconosciuta o di aver frequentato un corso postdiploma a livello universitario. Il Dipartimento disciplina i
-particolari.
+SSED o le persone che hanno ottenuto negli anni 1998, 1999 o 2000 il diploma della
+Scuola alberghiera di Losanna possono chiedere, dopo il riconoscimento dei primo
+diploma di scuola universitaria professionale, il corrispondente titolo di scuola
+universitaria professionale, nella misura in cui possano dimostrare di aver svolto per
+almeno cinque anni un’attività professionale riconosciuta o di aver frequentato un
+corso postdiploma a livello universitario. Il Dipartimento disciplina i particolari.
 2 Le persone che hanno ottenuto il titolo protetto di «Gestalter FH/Gestalterin FH»
+
 sono autorizzate a usare il titolo protetto di «designer SUP».
 3 Le persone che hanno ottenuto il titolo protetto di «designer SUP, specializzato in
 
@@ -760,12 +842,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1996.
 
+21
+
 12
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1358).
 
 Scuole universitarie professionali – O
 
 414.711
-
 Allegato
 (art. 11)
 
@@ -778,12 +864,14 @@ in materia di formazione e di ricerca e la politica regionale e della ricerca.
 1.
 
 In Svizzera sono istituite circa dieci scuole universitarie professionali che
-propongono cicli di studio nei settori dell’ingegneria, dell’architettura e
-della pianificazione del territorio, della chimica, dell’agricoltura, dell’economia e dei servizi nonché delle arti applicate.
+propongono cicli di studio nei settori dell’ingegneria, dell’architettura e della
+pianificazione del territorio, della chimica, dell’agricoltura, dell’economia e
+dei servizi nonché delle arti applicate.
 
 2.
 
-Le scuole universitarie professionali sono istituite, principalmente, adeguando alle nuove esigenze le attuali scuole specializzate superiori riconosciute.
+Le scuole universitarie professionali sono istituite, principalmente,
+adeguando alle nuove esigenze le attuali scuole specializzate superiori riconosciute.
 
 3.
 
@@ -798,9 +886,7 @@ modo equo fra tutte le parti del Paese e tutte le regioni linguistiche.
 
 5.
 
-Gli organi responsabili concludono accordi relativi alla ripartizione dei
-compiti e alla collaborazione fra le scuole universitarie professionali e le
-università.
+Gli organi responsabili concludono accordi relativi alla ripartizione dei compiti e alla collaborazione fra le scuole universitarie professionali e le università.
 
 6.
 
@@ -828,7 +914,6 @@ ricerca per il periodo 2000–2003.
 13
 
 414.711
-
 9.
 
 Scuola universitaria
