@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordinanza dell'UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole (Ordinanza sul catalogo delle varietà)"
 lang: "it"
-version: "2002-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020215-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e da fibra nonché di barbabietole1
 916.151.6
 
 (Ordinanza sul catalogo delle varietà)
-del 7 dicembre 1998 (Stato 19 febbraio 2002)
+del 7 dicembre 1998 (Stato 12 novembre 2002)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 4 capoverso 3 dell’ordinanza del 7 dicembre 19982 sulle sementi,
@@ -89,10 +89,8 @@ Catalogo delle varietà di cereali
 Lista A:
 Varietà di cui sono autorizzate in Svizzera la produzione,
 la certificazione e la commercializzazione delle sementi
-1
-2
+a
 
-ritirata; commerciabile fino al 30 giugno 2002
 ritirata; commerciabile fino al 30 giugno 2003
 
 Designazione
@@ -121,7 +119,7 @@ PBI, Trumpington, Cambridge, UK
 SERASEM, Perenchies, F
 
 Avena primaverile:
-Adamo2
+Adamo a
 1988
 Adler
 2001
@@ -150,15 +148,12 @@ Avena a grano giallo
 Avena a grano giallo
 Avena a grano giallo
 
-Inula1
 Kanton
 Sallust
 
-1996
 2001
 1997
 
-Avena a grano giallo
 Avena a grano giallo
 Avena a grano nudo
 
@@ -178,7 +173,6 @@ Lochow-Petkus GmbH, Bergen, D
 Lochow-Petkus GmbH, Bergen, D
 Saatzucht Engelen-Büchling OHG,
 Oberschneiding-Büchling, D
-Nordsaat, Böhnshausen, D
 Nordsaat, Rügen, D
 Deutsche Saatzucht AG,
 Quedlinburg, D
@@ -187,9 +181,9 @@ Oberschneiding-Büchling, D
 
 1. Avena/Avena sativa L.
 Avena autunnale:
-Belwi2
+Belwi a
 Kynon
-Lustre2
+Lustre a
 Mirabel
 
 2. Orzo/Hordeum vulgare L.
@@ -197,6 +191,7 @@ Orzo autunnale:
 Antonia
 Astrid
 Baretta
+
 5
 
 1999
@@ -212,7 +207,8 @@ Bay. Pflanzenzuchtges., München, D
 Streng’s Erben, Uffenheim, D
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 2 lug. 2001 (RU 2001 1723). Aggiornato
-giusta il n. I dell’O dell’UFAG del 1° feb. 2002 (RU 2002 265).
+giusta il n. I delle O dell’UFAG del 1° feb. 2002 (RU 2002 265) e del 27 set. 2002
+(RU 2002 3489).
 
 3
 
@@ -233,24 +229,22 @@ per la conservazione delle varietà
 Blanche
 Djebel
 Estérel
-Fétiche1
 Gunda
 
 1995
 1998
 1997
-1996
 1997
 
 distico
 6 ranghi
 6 ranghi
 distico
-distico
 
 Hiberna
 Jasmin
 Landi
+Lomerit
 Lyric
 Majestic
 Manitou
@@ -259,6 +253,7 @@ Plaisant
 1995
 1996
 1997
+2002
 1997
 1997
 1993
@@ -266,6 +261,7 @@ Plaisant
 
 a grano nudo
 distico
+6 ranghi
 6 ranghi
 6 ranghi
 6 ranghi
@@ -284,12 +280,12 @@ distico
 PBI, Trumpington, Cambridge, UK
 SERASEM, Perenchies, F
 SECOBRA Recherches, Maule, F
-SERASEM, Perenchies, F
 Landw. Lehranstalt Triesdorf,
 Weidenbach, D
 Bay. Pflanzenzuchtges., München, D
 Hege, Waldenburg, D
 K. Schmidt, Landau, D
+Lochow-Petkus GmbH, Bergen, D
 Desprez Florimond, Templeuve, F
 Unisigma, Froissy, F
 SECOBRA Recherches, Maule, F
@@ -301,6 +297,7 @@ Matton N.V., Avelgem, B
 1996
 1998
 1996
+2002
 2001
 2001
 1993
@@ -322,11 +319,13 @@ distico
 distico
 distico
 distico
-A grano nudo
+distico
+a grano nudo
 
 Svalöf Weibull, Svalöf, S
 Desprez Florimond, Templeuve, F
 Landw. Fachschule Edelhof, Zwettl, A
+Saatzucht Edelhof, Zwettel, A
 Probstdorfer Saatzucht, Enzersdorf, A
 Nordsaat, Böhnshausen, D
 Svalöf Weibull, Svalöf, S
@@ -341,6 +340,7 @@ Orzo primaverile:
 Bacon
 Célinka
 Elisa
+Estana
 Eunova
 Justina
 Meltan
@@ -364,35 +364,41 @@ Responsabile della selezione per la conservazione delle varietà
 Segale autunnale:
 Born
 Danko
-Eho2
+Eho a
 Elect
 Esprit
-Octavian
+Matador
+Oktavian
 Picasso
+Plato
 Rothenbrunner
+Walet
+
+4
 
 2000
 1983
 1988
 1996
 1996
+2002
 1996
 2000
+2002
 1948
+2002
 
 IG, Saatzucht, München, D
 Instytut Uprawy, Pulawy, PL
 Landw. Fachschule Edelhof, Zwettl, A
 Landw. Fachschule Edelhof, Zwettl, A
 Lochow-Petkus GmbH, Bergen, D
-Peterson, Saatzucht, Lundsgaard, D
+Petersen, Saatzucht, Lundsgaard, D
+Petersen, Saatzucht, Lundsgaard, D
 Lochow-Petkus GmbH, Bergen, D
+Hydro Saatzucht, Kleptow, D
 Betrieb Realta, Rothenbrunnen, CH
-
-5. Sorgo/Sorghum bicolor (L.) Moench
-–
-
-4
+Danko, Racot, PL
 
 916.151.6
 
@@ -404,6 +410,9 @@ Ammissione
 
 Responsabile della selezione per la conservazione delle varietà
 
+5. Sorgo/Sorghum bicolor (L.) Moench
+–
+
 6. Erba del Sudan/Sorghum sudanense (Piper) Stapf
 –
 
@@ -411,16 +420,15 @@ Responsabile della selezione per la conservazione delle varietà
 Frumento autunnale:
 Arbola
 Arina
-Arlas1
-Asiago2
+Asiago a
 Asketis
 Boval
 Camino
-Danis1
+Drifter
 Eiger
 Galaxie
 Génial
-Greif2
+Greif a
 Habicht
 Levis
 Lona
@@ -431,18 +439,18 @@ Semper
 Tamaro
 Taneda
 Terza
+Tirone
 Titlis
 Zénith
-Zlatna Dolina2
+Zlatna Dolina a
 
 1994
 1981
-1995
 1985
 2001
 1990
 1993
-1995
+2002
 1980
 1991
 1995
@@ -457,18 +465,18 @@ Zlatna Dolina2
 1992
 1997
 1996
+2002
 1996
 1969
 1978
 
 DSP, Delley, CH
 DSP, Delley, CH
-DSP, Delley, CH
 Società Italiana Sementi spa, Bologna, I
 Saatzucht Strube AG, Schöningen, D
 DSP, Delley, CH
 DSP, Delley, CH
-DSP, Delley, CH
+Nickerson, GmbH, Edemissen, D
 DSP, Delley, CH
 Coop de Pau, Pau, F
 Benoist, Orgerus, F
@@ -485,9 +493,24 @@ DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
+DSP, Delley, CH
+
+Frumento primaverile:
+Albis
+Balmi
+Nadro
+Fiorina
+Frisal
+Golin
+Greina
+Lona
+Molera
+Pizol
+Toronit
 
 1983
 1994
+2002
 2001
 1987
 1994
@@ -507,33 +530,22 @@ DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
-
-Frumento primaverile:
-Albis
-Balmi
-Fiorina
-Frisal
-Golin
-Greina
-Lona
-Molera
-Pizol
-Toronit
+DSP, Delley, CH
 
 8. Spelta/Triticum spelta L.
+Alkor
 Balmegg
 Hubel
 Lueg
 Oberkulmer Rotkorn
-Ostar
 
+2002
 1995
 1992
 1990
 1948
-1995
 
-DSP, Delley, CH
+P. Kunz, Hombrechtikon, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
@@ -551,12 +563,15 @@ Ammissione
 
 Responsabile della selezione per la conservazione delle varietà
 
+Ostar
 Ostro
 Sertel
 
+1995
 1978
 1995
 
+DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 
@@ -565,7 +580,8 @@ Triticale autunnale:
 Brio
 Delrac
 Hybridel
-Lasko2
+Lamberto
+Lasko a
 Méridal
 Prader
 Sirius
@@ -577,6 +593,7 @@ Trimaran
 1991
 1998
 1998
+2002
 1983
 1992
 1997
@@ -589,6 +606,7 @@ Trimaran
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
+Danko, Racot, PL
 Poznanska Hodowla Roslin PP, Poznan, PL
 DSP, Delley, CH
 DSP, Delley, CH
@@ -598,15 +616,15 @@ DSP, Delley, CH
 DSP, Delley, CH
 Desprez Florimond, Templeuve, F
 
+Triticale primaverile:
+Sandro
+Trado
+
 1992
 1998
 
 DSP, Delley, CH
 DSP, Delley, CH
-
-Triticale primaverile:
-Sandro
-Trado
 
 Designazione
 delle varietà
@@ -658,6 +676,76 @@ CIBA-GEIGY AG, Basel, CH
 SICA L.G. Services, Riom, F
 Rustica Semences, Blagnac, F
 
+semitardiva
+semiprecoce
+tardiva
+semiprecoce
+semitardiva
+precoce
+tardiva
+semitardiva
+tardiva
+semiprecoce
+semitardiva
+semitardiva
+
+10. Granturco/Zea mays L.
+Abondance
+2000
+Accent a
+1997
+Accu Anjou 246 1999
+Alibi Anjou 230 1999
+Ambros
+2002
+Antares
+1996
+Attribut
+1998
+a
+Aviso
+1988
+
+g.i.
+g.i.
+g.g.
+g.g.
+g.i.
+g.i.
+g.i.
+g.g.
+g.i.
+g.i.
+g.i.
+
+Baccara a
+Baltimore
+
+2000
+1999
+
+Banguy
+
+1996
+
+Belonia a
+Birko
+Cecilia
+Centéna
+Chambord
+Clarisia a
+Darius
+
+2000
+1999
+2001
+2001
+1995
+2001
+2000
+1996
+2000
+
 g.g.
 N
 g.i.
@@ -677,75 +765,20 @@ g.g.
 N
 g.g.
 S
+g.g.
+N
 
-semitardiva
-semiprecoce
-tardiva
-semiprecoce
-semitardiva
-precoce
-tardiva
-semitardiva
-tardiva
-semiprecoce
+Dea a
 
-10. Granturco/Zea mays L.
-Abondance
-2000
-Accent2
-1997
-Accu Anjou 246 1999
-Alibi Anjou 230 1999
-Ambros
-2002
-Antares
-1996
-Attribut
-1998
-2
-Aviso
-1988
-Baccara2
-Baltimore
+1983
 
-2000
-1999
-
-Banguy
-
-1996
-
-Belonia2
-
-2000
-1999
-2001
-2001
-1995
-2001
-2000
-1996
+g.g.
 
 Benicia
-Birko
-Cecilia
-Centéna
-Chambord
-Clarisia2
 
 6
 
-g.i.
-g.i.
-g.g.
-g.g.
-g.i.
-g.i.
-g.i.
-g.g.
-g.i.
-g.i.
-g.i.
+N
 
 Pioneer Overseas, USA
 Semences Nickerson SA,
@@ -760,6 +793,9 @@ Pioneer Génétique, Oucques, F
 Pioneer Overseas, USA
 KWS, Einbeck, D
 Pioneer Overseas, USA
+D.J. Van der Have BV,
+Kapelle, NL
+Pioneer Génétique, Oucques, F
 
 916.151.6
 
@@ -782,19 +818,14 @@ Precocità
 Responsabile della selezione
 per la conservazione delle varietà
 
-Darius
+Delprim
+Diplomat
+DK 183
+DK 250 a
+DK 300
+DSP 18255
+Elita
 
-2000
-
-g.g.
-
-N
-
-semitardiva
-
-Dea2
-
-1983
 1996
 2002
 1993
@@ -804,7 +835,6 @@ Dea2
 1999
 
 g.g.
-g.g.
 g.i.
 g.i.
 g.g.
@@ -819,9 +849,7 @@ N
 N
 N
 N
-N
 
-semitardiva
 semiprecoce
 precoce
 precoce
@@ -830,7 +858,8 @@ tardiva
 semiprecoce
 semiprecoce
 
-Euris2
+Etendard
+Euris a
 Eurostar
 Facet
 
@@ -858,9 +887,6 @@ semiprecoce
 semitardiva
 precoce
 
-D.J. Van der Have BV,
-Kapelle, NL
-Pioneer Génétique, Oucques, F
 DSP, Delley, CH
 KWS, Einbeck, F
 RAGT, Rodez, F
@@ -871,7 +897,7 @@ Pioneer Hi-Bred,
 Freiburg-Munzingen, D
 KWS, Einbeck, D
 
-Felicia2
+Felicia a
 
 1996
 
@@ -890,8 +916,8 @@ Gavott
 Goldenso
 Goldion
 Goldmeru
-Graf2
-Granat2
+Graf a
+Granat a
 
 2000
 1996
@@ -908,7 +934,7 @@ Granat2
 
 Helix
 Justina
-Kallista2
+Kallista a
 
 1997
 2001
@@ -994,14 +1020,14 @@ semiprecoce
 precoce
 
 LG 2236
-LG 22402
+LG 2240 a
 LG 2243
 
 2001
 1997
 1996
 
-LG 22532
+LG 2253 a
 LG 2265
 LG 2275
 
@@ -1010,16 +1036,20 @@ LG 2275
 2000
 
 LG 2292
-Magellan2
+Magellan a
 Magister
 Major
-Mona2
+Mona a
+Monopol
+Natalia
 
 1999
 1996
 1993
 1999
 1986
+1997
+1994
 
 g.i.
 N
@@ -1045,6 +1075,12 @@ g.i.
 N
 g.g.
 N
+g.g.
+N
+g.g.
+S
+g.i.
+S
 
 semiprecoce
 semiprecoce
@@ -1059,15 +1095,9 @@ semitardiva
 semitardiva
 semitardiva
 semitardiva
-
-Delprim
-Diplomat
-DK 183
-DK 2502
-DK 300
-DSP 18255
-Elita
-Etendard
+semiprecoce
+semitardiva
+semiprecoce
 
 Coop de Pau, Pau, F
 Rustica Semences, Blagnac, F
@@ -1107,6 +1137,8 @@ Hilleshög-NK, St-Sauveur, F
 Hilleshög-NK, St-Sauveur, F
 KWS, Einbeck, D
 Pioneer Génétique, Oucques, F
+KWS, Einbeck, D
+Pioneer Génétique, Oucques, F
 
 7
 
@@ -1131,32 +1163,15 @@ Precocità
 Responsabile della selezione
 per la conservazione delle varietà
 
-Monopol
-Natalia
-
-1997
-1994
-2002
-
-N
-S
-S
-N
-
-semiprecoce
-semitardiva
-semiprecoce
-precoce
-
-KWS, Einbeck, D
-Pioneer Génétique, Oucques, F
-
 Nescio
 
-g.g.
-g.g.
+2002
+
 g.i.
-g.i.
+
+N
+
+precoce
 
 Oldham
 
@@ -1192,7 +1207,7 @@ Romario
 Sandrina
 Silor
 Silpro
-Speciosa2
+Speciosa a
 Symphony
 
 1995
@@ -1254,7 +1269,7 @@ Turini
 
 2000
 
-Ulla2
+Ulla a
 
 1999
 
@@ -1269,28 +1284,6 @@ N
 semiprecoce
 precoce
 semiprecoce
-
-Vermont
-
-2002
-
-g.i.
-
-N
-
-precoce
-
-*
-
-g.g.:
-g.i.:
-
-**
-
-N:
-S:
-
-8
 
 Semences Nickerson SA,
 Longué, F
@@ -1314,6 +1307,29 @@ Kapelle, NL
 APZ, Bernburg, D
 KWS, Einbeck D
 KWS, Einbeck, D
+
+Vermont
+
+2002
+
+g.i.
+
+N
+
+precoce
+
+*
+
+g.g.:
+g.i.:
+
+**
+
+N:
+S:
+
+8
+
 Pioneer Hi-Bred,
 Freiburg-Munzingen, D
 Novartis Seeds SA,
@@ -2623,37 +2639,40 @@ Designazione delle varietà
 
 Ammissione
 
-1. Canapa / Cannabis sativa
-Beniko
-1999
-1998
-Fasamo
-Fédora 19
-1998
-Fédrina 74
-1999
-Félina 34
-1998
-Férimon 12
-1999
-Futura 77
-1998
-FxT
-1998
-HelvetiCA CH 03
-1998
-Kompolti
-1998
-Lovrin 110
-1999
-Uniko-B
-1998
-USO 31
-1999
-
 Tenore in THC
 (∆ 9-Tetrahydrocannabinol)
 
+Beniko
+Fasamo
+Fédora 17
+Fédora 19
+Fédrina 74
+Félina 34
+Férimon 12
+Futura 77
+FxT
+HelvetiCA CH 03
+Kompolti
+Lovrin 110
+Uniko-B
+USO 31
+
+1999
+1998
+2002
+1998
+1999
+1998
+1999
+1998
+1998
+1998
+1998
+1999
+1998
+1999
+
+< 0,3 %
 < 0,3 %
 < 0,3 %
 < 0,3 %
@@ -2692,7 +2711,11 @@ Paradis
 Poya
 Pronto
 Quito
+Sierra
+Silvia
 
+2000
+2000
 2000
 2000
 2000
@@ -2726,12 +2749,17 @@ DSP, CH
 DSP, CH
 Rustica, F
 Asgrow I, USA
+DSP, CH
+DSP, CH
+
+1. Canapa/Cannabis sativa
 
 8
 
 20
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 10 dic. 2001 (RU 2002 75).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 10 dic. 2001 (RU 2002 75). Aggiornata
+giusta il n. I dell'O dell'UFAG del 27 set. 2002 (RU 2002 3489).
 
 916.151.6
 
@@ -2740,18 +2768,6 @@ O dell’UFAG sul catalogo delle varietà
 Designazione delle varietà
 
 Ammissione
-
-Responsabile della selezione per la
-conservazione delle varietà
-
-Sierra
-Silvia
-
-2000
-2000
-
-DSP, CH
-DSP, CH
 
 3. Colza / Brassica napus L. (partim)
 Constant
@@ -2766,6 +2782,9 @@ Orlando
 2001
 WRG 175
 2001
+
+Responsabile della selezione per la
+conservazione delle varietà
 
 Dekalb, F
 NPZ, D

@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung)"
 lang: "de"
-version: "2002-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020215-de-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20021001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über den Sortenkatalog für Getreide, Kartoffeln,
 Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben1
 (Sortenkatalog-Verordnung)
-vom 7. Dezember 1998 (Stand am 19. Februar 2002)
+vom 7. Dezember 1998 (Stand am 12. November 2002)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 4 Absatz 3 der Saatgut-Verordnung vom 7. Dezember 19982,
@@ -77,24 +77,23 @@ Sortenkatalog für Getreide
 A-Liste:
 Sorten, wovon das Saatgut in der Schweiz produziert,
 anerkannt und in Verkehr gebracht werden kann
-1
-2
+a
 
-gestrichen; handelbar bis 30. Juni 2002
 gestrichen; handelbar bis 30. Juni 2003
 
 Sortenbezeichnung
 
-Registrie- Bemerkungen
-rung
+Registrierung
+
+Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
 1. Hafer/Avena sativa L.
 Winterhafer:
-Belwi2
+Belwi a
 Kynon
-Lustre2
+Lustre a
 Mirabel
 
 1990
@@ -113,7 +112,7 @@ PBI, Trumpington, Cambridge, UK
 SERASEM, Perenchies, F
 
 Sommerhafer:
-Adamo2
+Adamo a
 Adler
 Belinda
 Chantilly
@@ -143,17 +142,14 @@ Gelbhafer
 Gelbhafer
 Gelbhafer
 
-Inula1
 Kanton
 Sallust
 Tomba
 
-1996
 2001
 1997
 1992
 
-Gelbhafer
 Gelbhafer
 Nackthafer
 Weisshafer
@@ -167,7 +163,6 @@ Landw. Fachschule Edelhof, Zwettl, A
 Lochow-Petkus GmbH, Bergen, D
 Lochow-Petkus GmbH, Bergen, D
 Saatzucht Engelen-Büchling OHG, Oberschneiding-Büchling, D
-Nordsaat, Böhnshausen, D
 Nordsaat, Rügen, D
 Deutsche Saatzucht AG, Quedlinburg, D
 Saatzucht Engelen-Büchling OHG, Oberschneiding-Büchling, D
@@ -177,6 +172,7 @@ Wintergerste:
 Antonia
 Astrid
 Baretta
+Blanche
 5
 
 2
@@ -184,7 +180,9 @@ Baretta
 1999
 1995
 1995
+1995
 
+zweizeilig
 zweizeilig
 zweizeilig
 zweizeilig
@@ -192,9 +190,11 @@ zweizeilig
 SECOBRA Recherches, Maule, F
 Bay. Pflanzenzuchtges., München, D
 Streng´s Erben, Uffenheim, D
+PBI, Trumpington, Cambridge, UK
 
-Fassung gemäss Ziff. I der V des BLW vom 2. Juli 2001 (AS 2001 1723). Fassung
-gemäss Ziff. I der V des BLW vom 1. Feb. 2002 (AS 2002 265).
+Fassung gemäss Ziff. I der V des BLW vom 2. Juli 2001 (AS 2001 1723). Bereinigt
+durch Ziff. I der V des BLW vom 1. Feb. 2002 (AS 2002 265) und vom 27. Sept. 2002
+(AS 2002 3489).
 
 916.151.6
 
@@ -202,44 +202,42 @@ Sortenkatalog-Verordnung
 
 Sortenbezeichnung
 
-Registrie- Bemerkungen
-rung
+Registrierung
+
+Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
 
-Blanche
 Djebel
 Estérel
-Fétiche1
 Gunda
 Hiberna
 Jasmin
 Landi
+Lomerit
 Lyric
 Majestic
 Manitou
 Plaisant
 
-1995
 1998
 1997
-1996
 1997
 1995
 1996
 1997
+2002
 1997
 1997
 1993
 1993
 
-zweizeilig
 mehrzeilig
 mehrzeilig
-zweizeilig
 zweizeilig
 Nacktgerste
 zweizeilig
+mehrzeilig
 mehrzeilig
 mehrzeilig
 mehrzeilig
@@ -255,14 +253,13 @@ Ulla
 zweizeilig
 mehrzeilig
 
-PBI, Trumpington, Cambridge, UK
 SERASEM, Perenchies, F
 SECOBRA Recherches, Maule, F
-SERASEM, Perenchies, F
 Landw. Lehranstalt Triesdorf, Weidenbach, D
 Bay. Pflanzenzuchtges., München, D
 Hege, Waldenburg, D
 K. Schmidt, Landau, D
+Lochow-Petkus GmbH, Bergen, D
 Desprez Florimond, Templeuve, F
 Unisigma, Froissy, F
 SECOBRA Recherches, Maule, F
@@ -275,6 +272,7 @@ Sommergerste:
 Bacon
 Célinka
 Elisa
+Estana
 Eunova
 Justina
 Meltan
@@ -288,6 +286,7 @@ Taiga
 1996
 1998
 1996
+2002
 2001
 2001
 1993
@@ -309,11 +308,13 @@ zweizeilig
 zweizeilig
 zweizeilig
 zweizeilig
+zweizeilig
 Nacktgerste
 
 Svalöf Weibull, Svalöf, S
 Desprez Florimond, Templeuve, F
 Landw. Fachschule Edelhof, Zwettl, A
+Saatzucht Edelhof, Zwettel, A
 Probstdorfer Saatzucht, Enzersdorf, A
 Nordsaat, Böhnshausen, D
 Svalöf Weibull, Svalöf, S
@@ -337,33 +338,39 @@ Verantwortliche für die Erhaltungszüchtung
 Winterroggen:
 Born
 Danko
-Eho2
+Eho a
 Elect
 Esprit
-Octavian
+Matador
+Oktavian
 Picasso
+Plato
 Rothenbrunner
+Walet
 
 2000
 1983
 1988
 1996
 1996
+2002
 1996
 2000
+2002
 1948
+2002
 
 IG, Saatzucht, München, D
 Instytut Uprawy, Pulawy, PL
 Landw. Fachschule Edelhof, Zwettl, A
 Landw. Fachschule Edelhof, Zwettl, A
 Lochow-Petkus GmbH, Bergen, D
-Peterson, Saatzucht, Lundsgaard, D
+Petersen, Saatzucht, Lundsgaard, D
+Petersen, Saatzucht, Lundsgaard, D
 Lochow-Petkus GmbH, Bergen, D
+Hydro Saatzucht, Kleptow, D
 Betrieb Realta, Rothenbrunnen, CH
-
-5. Sorghum/Sorghum bicolor (L.) Moench
-–
+Danko, Racot, PL
 
 3
 
@@ -377,6 +384,9 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
+5. Sorghum/Sorghum bicolor (L.) Moench
+–
+
 6. Sudangras/Sorghum sudanense (Piper) Stapf
 –
 
@@ -384,16 +394,15 @@ Verantwortliche für die Erhaltungszüchtung
 Winterweizen:
 Arbola
 Arina
-Arlas1
-Asiago2
+Asiago a
 Asketis
 Boval
 Camino
-Danis1
+Drifter
 Eiger
 Galaxie
 Génial
-Greif2
+Greif a
 Habicht
 Levis
 Lona
@@ -404,18 +413,18 @@ Semper
 Tamaro
 Taneda
 Terza
+Tirone
 Titlis
 Zénith
-Zlatna Dolina2
+Zlatna Dolina a
 
 1994
 1981
-1995
 1985
 2001
 1990
 1993
-1995
+2002
 1980
 1991
 1995
@@ -430,18 +439,18 @@ Zlatna Dolina2
 1992
 1997
 1996
+2002
 1996
 1969
 1978
 
 DSP, Delley, CH
 DSP, Delley, CH
-DSP, Delley, CH
 Società Italiana Sementi spa, Bologna, I
 Saatzucht Strube AG, Schöningen, D
 DSP, Delley, CH
 DSP, Delley, CH
-DSP, Delley, CH
+Nickerson GmbH, Edemissen, D
 DSP, Delley, CH
 Coop de Pau, Pau, F
 Benoist, Orgerus, F
@@ -458,10 +467,12 @@ DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
+DSP, Delley, CH
 
 Sommerweizen:
 Albis
 Balmi
+Nadro
 Fiorina
 Frisal
 Golin
@@ -473,6 +484,7 @@ Toronit
 
 1983
 1994
+2002
 2001
 1987
 1994
@@ -492,29 +504,24 @@ DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
+DSP, Delley, CH
 
 8. Dinkel/Triticum spelta L.
+Alkor
 Balmegg
 Hubel
 Lueg
 Oberkulmer Rotkorn
-Ostar
-Ostro
-Sertel
 
 4
 
+2002
 1995
 1992
 1990
 1948
-1995
-1978
-1995
 
-DSP, Delley, CH
-DSP, Delley, CH
-DSP, Delley, CH
+P. Kunz. Hombrechtikon, CH
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
@@ -530,12 +537,25 @@ Registrierung
 
 Verantwortliche für die Erhaltungszüchtung
 
+Ostar
+Ostro
+Sertel
+
+1995
+1978
+1995
+
+DSP, Delley, CH
+DSP, Delley, CH
+DSP, Delley, CH
+
 9. Triticale/X Triticosecale Wittm.
 Wintertriticale:
 Brio
 Delrac
 Hybridel
-Lasko2
+Lamberto
+Lasko a
 Méridal
 Prader
 Sirius
@@ -547,6 +567,7 @@ Trimaran
 1991
 1998
 1998
+2002
 1983
 1992
 1997
@@ -559,6 +580,7 @@ Trimaran
 DSP, Delley, CH
 DSP, Delley, CH
 DSP, Delley, CH
+Danko, Racot, PL
 Poznanska Hodowla Roslin PP, Poznan, PL
 DSP, Delley, CH
 DSP, Delley, CH
@@ -632,6 +654,10 @@ mittelfrüh
 mittelspät
 früh
 spät
+mittelspät
+spät
+mittelfrüh
+mittelspät
 
 Novartis Seeds,Lombez, F
 SICA L.G. Services, Riom, F
@@ -658,16 +684,12 @@ KWS, Einbeck, D
 Pioneer Overseas, USA
 D.J. Van der Have BV,
 Kapelle, NL
-Pioneer Génétique,
-Oucques, F
-DSP, Delley, CH
-KWS, Einbeck, D
 
 10. Mais/Zea mays L.
 Abondance
 2000
+Accent1
 1997
-Accent2
 Accu Anjou 246 1999
 Alibi Anjou 230 1999
 Ambros
@@ -676,9 +698,9 @@ Antares
 1996
 Attribut
 1998
-Aviso2
+Aviso1
 1988
-Baccara2
+Baccara a
 Baltimore
 
 2000
@@ -688,7 +710,7 @@ Banguy
 
 1996
 
-Belonia2
+Belonia
 Benicia
 Birko
 Cecilia
@@ -715,7 +737,7 @@ S
 
 Centéna
 Chambord
-Clarisia2
+Clarisia a
 Darius
 
 2001
@@ -732,36 +754,6 @@ N
 N
 S
 N
-
-mittelspät
-spät
-mittelfrüh
-mittelspät
-
-Dea2
-
-1983
-
-K.M.
-
-N
-
-mittelspät
-
-Delprim
-Diplomat
-
-1996
-2002
-
-K.M.
-S.M.
-
-N
-N
-
-mittelfrüh
-früh
 
 5
 
@@ -781,18 +773,34 @@ region**
 Verantwortliche
 für die Erhaltungszüchtung
 
+Dea1
+
+1983
+
+K.M.
+
+N
+
+mittelspät
+
+Delprim
+Diplomat
 DK 183
-DK 2502
+DK 250 a
 DK 300
 DSP 18255
 Elita
 
+1996
+2002
 1993
 1988
 1993
 2001
 1999
 
+K.M.
+S.M.
 S.M.
 K.M.
 K.M.
@@ -804,7 +812,11 @@ N
 N
 N
 N
+N
+N
 
+mittelfrüh
+früh
 früh
 mittelspät
 spät
@@ -812,7 +824,7 @@ mittelfrüh
 mittelfrüh
 
 Etendard
-Euris2
+Euris a
 Eurostar
 
 1999
@@ -835,6 +847,10 @@ mittelfrüh
 mittelfrüh
 mittelspät
 
+Pioneer Génétique,
+Oucques, F
+DSP, Delley, CH
+KWS, Einbeck, D
 RAGT, Rodez, F
 RAGT, Rodez, F
 RAGT, Rodez, F
@@ -853,7 +869,7 @@ N
 
 früh
 
-Felicia2
+Felicia a
 Fjord
 Flash
 Furio G-4207
@@ -863,8 +879,8 @@ Gavott
 Goldenso
 Goldion
 Goldmeru
-Graf2
-Granat2
+Graf a
+Granat a
 
 1996
 2000
@@ -882,7 +898,7 @@ Granat2
 
 Helix
 Justina
-Kallista2
+Kallista a
 
 1997
 2001
@@ -980,13 +996,13 @@ N
 
 mittelfrüh
 
-LG 22402
+LG 2240 a
 LG 2243
 
 1997
 1996
 
-LG 22532
+LG 2253 a
 LG 2265
 LG 2275
 
@@ -995,10 +1011,10 @@ LG 2275
 2000
 
 LG 2292
-Magellan2
+Magellan a
 Magister
 Major
-Mona2
+Mona a
 
 1999
 1996
@@ -1043,25 +1059,7 @@ mittelspät
 mittelspät
 mittelspät
 
-Monopol
-Natalia
-
-1997
-1994
-
-K.M.
-K.M.
-S.M.
-
-mittelfrüh
-mittelspät
-mittelfrüh
-
 6
-
-N
-S
-S
 
 Coop de Pau, Pau, F
 Rustica Semences,
@@ -1103,9 +1101,6 @@ Hilleshög-NK, St-Sauveur, F
 KWS, Einbeck, D
 Pioneer Génétique,
 Oucques, F
-KWS, Einbeck, D
-Pioneer Génétique,
-Oucques, F
 
 916.151.6
 
@@ -1123,14 +1118,29 @@ region**
 Verantwortliche
 für die Erhaltungszüchtung
 
+Monopol
+Natalia
+
+1997
+1994
+
 Nescio
 
 2002
 
+K.M.
+K.M.
+S.M.
 S.M.
 
 N
+S
+S
+N
 
+mittelfrüh
+mittelspät
+mittelfrüh
 früh
 
 Oldham
@@ -1167,7 +1177,7 @@ Romario
 Sandrina
 Silor
 Silpro
-Speciosa2
+Speciosa a
 Symphony
 
 1995
@@ -1229,7 +1239,7 @@ Turini
 
 2000
 
-Ulla2
+Ulla a
 
 1999
 
@@ -1245,6 +1255,9 @@ mittelfrüh
 früh
 mittelfrüh
 
+KWS, Einbeck, D
+Pioneer Génétique,
+Oucques, F
 Semences Nickerson SA,
 Longué, F
 Novartis Seeds SA,
@@ -2625,36 +2638,40 @@ THC-Gehalt
 
 1. Hanf / Cannabis sativa
 Beniko
-1999
 Fasamo
-1998
+Fédora 17
 Fédora 19
-1998
 Fédrina 74
-1999
 Félina 34
-1998
 Férimon 12
-1999
 Futura 77
-1998
 FxT
-1998
 HelvetiCA CH 03
-1998
 Kompolti
-1998
 Lovrin 110
-1999
 Uniko-B
-1998
 USO 31
+
+1999
+1998
+2002
+1998
+1999
+1998
+1999
+1998
+1998
+1998
+1998
+1999
+1998
 1999
 
 < 0,3 %
 < 0,3 %
 < 0,3 %
-< 0,3.%
+< 0,3 %
+< 0,3 %
 < 0,3 %
 < 0,3 %
 < 0,3 %
@@ -2733,7 +2750,8 @@ DSP, CH
 
 20
 
-Fassung gemäss Ziff. I der V des BLW vom 10. Dez. 2001 (AS 2002 75).
+Fassung gemäss Ziff. I der V des BLW vom 10. Dez. 2001 (AS 2002 75). Bereinigt durch
+Ziff. I der V des BLW vom 27. Sept. 2002 (AS 2002 3489).
 
 916.151.6
 
