@@ -4,14 +4,15 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego"
 lang: "it"
-version: "2000-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20000817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20000817-it-pdf-a.pdf"
+version: "2004-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20041123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20041123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
 0.822.723.8
+
 Convenzione n. 138
 concernente l’età minima di ammissione all’impiego
 Conclusa a Ginevra il 26 giugno 1973
@@ -19,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 1999 2
 Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 3
 Entrata in vigore per la Svizzera il 17 agosto 2000 4
 
-(Stato 29 maggio 2001)
+(Stato 12 aprile 2005)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -36,7 +37,6 @@ sull’età minima (lavori non industriali), 1937, della Convenzione sull’età
 19658;
 considerato che è giunto il momento di adottare uno strumento generale a tale riguardo, che dovrebbe progressivamente sostituire gli strumenti esistenti applicabili a
 settori economici limitati, in vista dell’abolizione totale del lavoro infantile;
-
 RU 2001 1427; FF 1999 447
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -45,18 +45,18 @@ presente Raccolta.
 RU 2001 1426
 3
 In occasione della ratifica, la Svizzera ha preannunciato le seguenti Convenzioni dell’OIL
-con effetto al 17 agosto 2000:
-Convenzione n. 58 del 24 ottobre 1936 che determina l’età minima per l’ammissione dei
-fanciulli al lavoro marittimo [RU 1960 494, 1962 1411 1413 art. 1].
-Convenzione n. 123 del 22 giugno 1965 sull’età minima di ammissione ai lavori
-sotterranei nelle miniere [RU 1968 175].
+con effetto al 17 ago. 2000:
+Conv. n. 58 del 24 ott. 1936 che determina l’età minima per l’ammissione dei fanciulli al
+lavoro marittimo [RU 1960 494, 1962 1411 1413 art. 1].
+Conv. n. 123 del 22 giu. 1965 sull’età minima di ammissione ai lavori sotterranei nelle
+miniere [RU 1968 175].
 4
 All’atto dell’entrata in vigore, la Svizzera è liberata con effetto immediato dagli obblighi
 che scaturiscono dalle seguenti Convenzioni dell’OIL:
-Convenzione n. 5 del 28 novembre 1919 che fissa l’età minima per l’ammissione dei
-fanciulli ai lavori industriali [CS 14 8; RU 1962 1411 1413 art. 1].
-Convenzione n. 15 dell’11 novembre 1921 concernente l’età minima per l’assunzione nel
-servizio delle stive e delle caldaia [RU 1960 484, 1962 1411 1413 art. 1].
+Conv. n. 5 del 28 nov. 1919 che fissa l’età minima per l’ammissione dei fanciulli ai lavori
+industriali [CS 14 8; RU 1962 1411 1413 art. 1].
+Conv. n. 15 dell’11 nov. 1921 concernente l’età minima per l’assunzione nel servizio
+delle stive e delle caldaia [RU 1960 484, 1962 1411 1413 art. 1].
 5
 [CS 14 8; RU 1962 1411 1413 art. 1]
 6
@@ -81,17 +81,19 @@ infantile e a portare progressivamente l’età minima di ammissione all’impie
 lavoro a un livello che permetta agli adolescenti di raggiungere il più completo sviluppo fisico e mentale.
 Art. 2
 1. Ciascun Membro che ratifica la presente Convenzione deve specificare, in una
-dichiarazione allegata alla sua ratifica, un’età minima di ammissione all’impiego o al
-lavoro sul suo territorio e nei mezzi di trasporto immatricolati sul suo territorio; fatte
-salve le disposizioni degli articoli da 4 a 8 della presente Convenzione, nessuna persona di età inferiore a detta età minima dev’essere ammessa all’impiego o al lavoro
-in qualsiasi professione.
+dichiarazione allegata alla sua ratifica, un’età minima di ammissione all’impiego o
+al lavoro sul suo territorio e nei mezzi di trasporto immatricolati sul suo territorio;
+fatte salve le disposizioni degli articoli da 4 a 8 della presente Convenzione, nessuna
+persona di età inferiore a detta età minima dev’essere ammessa all’impiego o al
+lavoro in qualsiasi professione.
 2. Ciascun Membro che ha ratificato la presente convenzione può, in seguito, informare il Direttore generale dell’Ufficio internazionale del lavoro, mediante nuove
 dichiarazioni, che esso aumenta l’età minima specificata precedentemente.
 3. L’età minima specificata conformemente al paragrafo 1 del presente articolo non
 dev’essere inferiore all’età in cui cessa l’obbligo scolastico, e in ogni caso a 15 anni.
 4. Nonostante le disposizioni del paragrafo 3 del presente articolo, ciascun Membro
 la cui economia e le cui istituzioni scolastiche non sono sufficientemente sviluppate
-può, consultate le associazioni di datori di lavoro e di lavoratori interessati, se queste esistono, specificare, in una prima tappa, un’età minima di quattordici anni.
+può, consultate le associazioni di datori di lavoro e di lavoratori interessati, se queste
+esistono, specificare, in una prima tappa, un’età minima di quattordici anni.
 5. Ciascun membro che ha specificato un’età minima di quattordici anni in virtù del
 paragrafo precedente deve, nei rapporti che esso è tenuto a presentare ai sensi
 dell’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro9,
@@ -126,8 +128,8 @@ competente può, consultate le associazioni di datori di lavoro e di lavoratori 
 sedici anni d’età, a condizione che la loro salute, la loro sicurezza e la loro moralità
 siano pienamente garantite e che abbiano ricevuto, nel settore d’attività corrispondente, un’istruzione specifica e adeguata o una formazione professionale.
 Art. 4
-1. Per quanto sia necessario e dopo aver consultato le associazioni di datori di lavoro e di lavoratori interessate, se queste esistono, l’autorità competente può non
-applicare la presente Convenzione a categorie limitate d’impiego o di lavoro qualora
+1. Per quanto sia necessario e dopo aver consultato le associazioni di datori di lavoro
+e di lavoratori interessate, se queste esistono, l’autorità competente può non applicare la presente Convenzione a categorie limitate d’impiego o di lavoro qualora
 l’applicazione della presente Convenzione a dette categorie comportasse difficoltà
 essenziali e speciali d’esecuzione.
 2. Ciascun Membro che ratifica la presente Convenzione deve, nel primo rapporto
@@ -143,10 +145,10 @@ di lavoratori interessate, se queste esistono, limitare, in una prima tappa, il 
 d’applicazione della presente Convenzione.
 2. Ciascun Membro che si prevale del paragrafo 1 del presente articolo deve specificare, in una dichiarazione allegata alla sua ratifica, i settori di attività economica o i
 tipi di imprese cui si applicano le disposizioni della presente Convenzione.
-3. Il campo d’applicazione della presente Convenzione deve comprendere almeno:
-le industrie di estrazione; le industrie di trasformazione; l’edilizia e i lavori pubblici;
-l’elettricità, il gas e l’acqua; i servizi sanitari; i trasporti, depositi e comunicazioni;
-le piantagioni e altre imprese agricole utilizzate principalmente a fini commerciali,
+3. Il campo d’applicazione della presente Convenzione deve comprendere almeno: le
+industrie di estrazione; le industrie di trasformazione; l’edilizia e i lavori pubblici;
+l’elettricità, il gas e l’acqua; i servizi sanitari; i trasporti, depositi e comunicazioni; le
+piantagioni e altre imprese agricole utilizzate principalmente a fini commerciali,
 eccetto le imprese familiari o di piccole dimensioni che producono per il mercato
 locale e che non impiegano regolarmente lavoratori salariati.
 
@@ -195,6 +197,11 @@ di un programma d’orientamento destinato a facilitare la scelta di una profess
 Art. 7
 1. la legislazione nazionale può autorizzare l’impiego di persone d’età dai tredici ai
 quindici anni per lavori leggeri o l’esecuzione, da parte di queste persone, di tali lavori a condizione che gli stessi:
+
+11
+
+4
+
 a)
 
 non siano suscettibili di arrecare pregiudizio alla loro salute o al loro sviluppo;
@@ -204,18 +211,13 @@ b)
 non siano di natura tale da arrecare pregiudizio alla loro frequenza scolastica, alla loro partecipazione a programmi d’orientamento o di formazione
 professionale approvati dall’autorità competente o alla loro attitudine a beneficiare dell’istruzione ricevuta.
 
-2. La legislazione nazionale può inoltre, fatte salve le condizioni di cui ai capoversi a) e b) del paragrafo 1 del presente articolo, autorizzare l’impiego o il lavoro
-
-11
-
-4
-
 RS 0.820.1
 
 Età minima di ammissione all’impiego - Conv. n. 138
 
 0.822.723.8
 
+2. La legislazione nazionale può inoltre, fatte salve le condizioni di cui ai capoversi a) e b) del paragrafo 1 del presente articolo, autorizzare l’impiego o il lavoro
 delle persone di almeno quindici anni che non hanno ancora terminato la scuola
 dell’obbligo.
 3. L’autorità competente definisce le attività nelle quali l’impiego o il lavoro può
@@ -247,13 +249,13 @@ stive e delle caldaie), 1921, la Convenzione sull’età minima (lavori non indu
 1932, la convenzione (modificata) sull’età minima (lavoro marittimo), 1936, la
 Convenzione (modificata) sull’età minima (industria), 1937, la Convenzione (modificata) sull’età minima (lavori non industriali), 1937, la Convenzione sull’età minima (pescatori), 1959, e la Convenzione sull’età minima (lavori in sotterraneo),
 1965, alle condizioni fissate nel presente articolo.
-2. L’entrata in vigore della presente Convenzione non esclude una ratificazione ulteriore della Convenzione (modificata) sull’età minima (lavoro marittimo), 1936, della
 5
 
 0.822.723.8
 
 Tutela dei lavoratori
 
+2. L’entrata in vigore della presente Convenzione non esclude una ratificazione ulteriore della Convenzione (modificata) sull’età minima (lavoro marittimo), 1936, della
 Convenzione (modificata) sull’età minima (industria), 1937, della Convenzione
 (modificata) sull’età minima (lavori non industriali), 1937, della Convenzione
 sull’età minima (pescatori), 1959, e della Convenzione sull’età minima (lavori sotterranei), 1965.
@@ -305,18 +307,18 @@ marittima e determini, conformemente all’articolo 2 della presente Convenzione
 presente Convenzione si applica alla pesca marittima, comporta di diritto la
 denuncia immediata della Convenzione sull’età minima (pescatori), 1959;
 
-f)
-
-il fatto che un Membro Parte alla Convenzione sull’età minima (lavori in
-sotterraneo), 1965, accetti gli obblighi derivanti dalla presente Convenzione
-
 Età minima di ammissione all’impiego - Conv. n. 138
+
+f)
 
 0.822.723.8
 
+il fatto che un Membro Parte alla Convenzione sull’età minima (lavori in
+sotterraneo), 1965, accetti gli obblighi derivanti dalla presente Convenzione
 e determini, conformemente all’articolo 2 della presente Convenzione,
 un’età minima almeno uguale a quella che esso aveva specificato in esecuzione della Convenzione del 1965, o precisi che tale età si applica, conformemente all’articolo 3 della presente Convenzione, ai lavori in sotterraneo,
 comporta di diritto la denuncia immediata della Convenzione sull’età minima (lavori in sotterraneo), 1965.
+
 5. A partire dall’entrata in vigore della presente Convenzione:
 a)
 
@@ -326,8 +328,8 @@ la denuncia della Convenzione sull’età minima (industria), 1919, in applicazi
 b)
 
 l’accettazione degli obblighi della presente Convenzione per l’agricoltura
-comporta la denuncia della Convenzione sull’età minima (agricoltura),
-1921, in applicazione del suo articolo 9;
+comporta la denuncia della Convenzione sull’età minima (agricoltura), 1921,
+in applicazione del suo articolo 9;
 
 c)
 
@@ -347,7 +349,6 @@ Art. 13
 mediante un atto comunicato al Direttore generale dell’Ufficio internazionale del
 lavoro e da questi registrato. La denuncia prende effetto soltanto un anno dopo la
 registrazione.
-2. Ciascun Membro che ha ratificato la presente Convenzione il quale, entro il termine di un anno dopo la scadenza del periodo di dieci anni di cui al paragrafo precedente, non fa uso della facoltà di denuncia prevista dal presente articolo, è vincolato per un nuovo periodo di dieci anni e può in seguito denunciare la presente Con-
 
 7
 
@@ -355,7 +356,7 @@ registrazione.
 
 Tutela dei lavoratori
 
-venzione scaduto ciascun periodo di dieci anni nelle condizioni di cui al presente
+2. Ciascun Membro che ha ratificato la presente Convenzione il quale, entro il termine di un anno dopo la scadenza del periodo di dieci anni di cui al paragrafo precedente, non fa uso della facoltà di denuncia prevista dal presente articolo, è vincolato per un nuovo periodo di dieci anni e può in seguito denunciare la presente Convenzione scaduto ciascun periodo di dieci anni nelle condizioni di cui al presente
 articolo.
 Art. 14
 1. Il Direttore generale dell’Ufficio internazionale del lavoro notifica a tutti i Membri dell’Organizzazione internazionale del lavoro le registrazioni di tutte le ratifiche
@@ -364,11 +365,11 @@ e denuncie che gli sono comunicate dai Membri dell’Organizzazione.
 Art. 15
 Il Direttore generale dell’Ufficio internazionale del lavoro comunica al Segretario
 generale delle Nazioni Unite, ai fini di registrazione, conformemente all’articolo 102
-della Carta delle Nazioni Unite, informazioni complete concernenti qualsiasi ratifica
-e atto di denuncia che egli ha registrato conformemente agli articoli precedenti.
+della Carta delle Nazioni Unite12, informazioni complete concernenti qualsiasi
+ratifica e atto di denuncia che egli ha registrato conformemente agli articoli precedenti.
 Art. 16
-Ogni volta che lo ritiene necessario, il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla Conferenza generale un rapporto sull’applicazione della presente Convenzione ed esamina se è il caso di iscrivere all’ordine
-del giorno della Conferenza la questione della sua revisione totale o parziale.
+Ogni volta che lo ritiene necessario, il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla Conferenza generale un rapporto sull’applicazione della presente Convenzione ed esamina se è il caso di iscrivere all’ordine del
+giorno della Conferenza la questione della sua revisione totale o parziale.
 Art. 17
 1. Qualora la Conferenza adottasse una nuova convenzione modificante in tutto o in
 parte la presente Convenzione, e salvo che la nuova Convenzione non disponga altrimenti:
@@ -381,248 +382,206 @@ b)
 la presente Convenzione cessa di essere aperta alla ratifica dei Membri a
 partire dalla data d’entrata in vigore della nuova Convenzione.
 
-2. La presente Convenzione permane in ogni caso in vigore nella sua forma e nel
-suo contenuto per i Membri che l’hanno ratificata e che non ratificano la nuova
-Convenzione.
-Art. 18
-Le versioni francese e inglese del testo della presente Convenzione fanno parimente
-fede.
+2. La presente Convenzione permane in ogni caso in vigore nella sua forma e nel suo
+contenuto per i Membri che l’hanno ratificata e che non ratificano la nuova Convenzione.
+12
 
-(Seguono le firme)
 8
+
+RS 0.120
 
 0.822.723.8
 
 Età minima di ammissione all’impiego - Conv. n. 138
 
-Campo d’applicazione il 1° aprile 2001
+Art. 18
+Le versioni francese e inglese del testo della presente Convenzione fanno parimente
+fede.
+(Seguono le firme)
+
+Campo d’applicazione il 23 novembre 2004
 Stati partecipanti
 
-Ratificazione
-Successione (S)
+Ratifica
+Dichiarazione di
+successione (S)
 
-Albania1
-Algeria1
-Antigua e Barbuda1
-Argentina3
-Azerbaigian1
-Barbados2
-Belize3
-Bielorussia1
-Belgio2
-Bolivia3
-Bosnia ed Erzegovina2
-Botswana3
-Bulgaria1
-Burkina Faso2
-Cambogia3
-Cile2
-Cina1
-Hong Kong2 6 *
-Macao1 5
-Cipro2
-Congo3
-Costa Rica2
-Corea del Sud2
-Croazia2
-Cuba2
-Dominica2
-Dominicana, Repubblica3 *
-Danimarca2 4
-Egitto3
-El Salvador3
-Emirati Arabi Uniti2
-Eritrea3
-Etiopia3
-Filippine2
-Finlandia2
-Francia1
-Georgia2
-Germania2
-Giordania1
-Grecia2
-Guatemala3
-Guinea equatoriale3
-Guyana2
+Albaniaa
+Algeriaa
+Angolab
+Antigua e Barbudaa
+Argentinab
+Austriac
+Azerbaigiana
+Bahamasb
+Barbadosc
+Belarusa
+Belgioc
+Belizeb
+Beninb
+Boliviab
+Bosnia ed Erzegovinac
+Botswanab
+Brasilea
+Bulgariaa
+Burkina Fasoc
+Burundib
+Cambogiab
+Camerunb
+Cilec
+Cinaa *
+Hong Kongc d *
+Macaoa e
+Ciproc
+Colombiab
+Comorec
+Congo (Brazzaville) b
+Congo (Kinshasa) b
+Corea del Sudc
+Costa Ricac
+Côte d’Ivoireb
 
 16 febbraio
 30 aprile
+13 giugno
 17 marzo
 11 novembre
+18 settembre
 19 maggio
+31 ottobre
 4 gennaio
-6 marzo
 3 maggio
 19 aprile
+6 marzo
+11 giugno
 11 giugno
 2 giugno
 5 giugno
+28 giugno
 23 aprile
 11 febbraio
+19 luglio
 23 agosto
+13 agosto
 1° febbraio
 28 aprile
 28 aprile
 6 ottobre
 2 ottobre
+2 febbraio
+17 marzo
 26 novembre
-11 giugno
+20 giugno
 28 gennaio
-8 ottobre
-7 marzo
-27 settembre
-15 giugno
-13 novembre
-9 giugno
-23 gennaio
-2 ottobre
-22 febbraio
-27 maggio
-4 giugno
-13 gennaio
-13 luglio
-23 settembre
-8 aprile
-23 marzo
-14 marzo
-27 aprile
-12 giugno
-15 aprile
+11 giugno
+7 febbraio
 
 Entrata in vigore
 
 1998
 1984
+2001
 1983
 1996
-1992
 2000
+1992
+2001
 2000
 1979
 1988
+2000
+2001
 1997
 1993
 1997
+2001
 1980
 1999
+2000
 1999
+2001
 1999
 1999
 1999
 2000
 1997
+2001
+2004
+1999
+2001
 1999
 1976
-1999
-1991 S
-1975
-1983
-1999
-1997
-1999
-1996
-1998
-2000
-1999
-1998
-1976
-1990
-1996
-1976
-1998
-1986
-1990
-1985
-1998
+2003
 
 16 febbraio
 30 aprile
+13 giugno
 17 marzo
 11 novembre
+18 settembre
 19 maggio
+31 ottobre
 4 gennaio
-6 marzo
 3 maggio
 19 aprile
+6 marzo
+11 giugno
 11 giugno
 2 giugno
 5 giugno
+28 giugno
 23 aprile
 11 febbraio
+19 luglio
 23 agosto
+13 agosto
 1° febbraio
 28 aprile
 28 aprile
 6 ottobre
 2 ottobre
+2 febbraio
+17 marzo
 26 novembre
-11 giugno
+20 giugno
 28 gennaio
-8 ottobre
-19 giugno
-27 settembre
-15 giugno
-13 novembre
-9 giugno
-23 gennaio
-2 ottobre
-22 febbraio
-27 maggio
-4 giugno
-13 gennaio
-13 luglio
-23 settembre
-8 aprile
-23 marzo
-14 marzo
-27 aprile
-12 giugno
-15 aprile
+11 giugno
+7 febbraio
 
 1999
 1985
+2002
 1984
 1997
-1993
 2001
+1993
+2002
 2001
 1980
 1989
+2001
+2002
 1998
 1994
 1998
+2002
 1981
 2000
-2000
-2000
-2000
-2000
-2000
-1998
-2000
-1977
-2000
-1991
-1976
-1984
-2000
-1998
-2000
-1997
-1999
 2001
 2000
-1999
+2002
+2000
+2000
+2000
+2000
+1998
+2002
+2005
+2000
+2002
+2000
 1977
-1991
-1997
-1977
-1999
-1987
-1991
-1986
-1999
-
+2004
 9
 
 0.822.723.8
@@ -631,55 +590,81 @@ Tutela dei lavoratori
 
 Stati partecipanti
 
-Ratificazione
-Successione (S)
+Ratifica
+Dichiarazione di
+successione (S)
 
-Honduras3
-Indonesia2
-Irak2
-Irlanda1
-Islanda2
-Israele2
-Italia2
-Jugoslavia2
-Kenya1
-Kirghizistan1
-Kuweit2
-Libia2
-Lituania1
-Lussemburgo2
-Malaisia2
-Malawi2
-Malta1
-Marocco1
-Mauritius2
-Macedonia2
-Moldavia1
-Nepal3
-Nicaragua3
-Niger3
-Norvegia2
-Paesi Bassi2
-Aruba3 5
-Polonia2
-Portogallo1
-Romania1
-Russia1
-Rwanda3
-San Marino1
-Senegal2
-Seychelles1
-Sri Lanka2
-Sud-Africa2
-Svezia2
-Svizzera2 *
-Slovacchia2
-Slovenia2
-Spagna2
-Tagikistan1
-Tanzania3
-Togo3
+Croaziac
+Cubac
+Danimarcac f
+Dominicac
+Ecuadorb
+Egittob
+El Salvadorb
+Emirati Arabi Unitic
+Eritreab
+Etiopiab
+Figic
+Filippinec
+Finlandiac
+Franciaa
+Gambiab
+Georgiac
+Germaniac
+Giamaicac
+Giapponec
+Giordaniaa
+Greciac
+Grenadaa
+Guatemalab
+Guineaa
+Guinea equatorialeb
+Guyanac
+Hondurasb
+Indonesiac
+Iraqc
+Irlandaa
+Islandac
+Israelec
+Italiac
+Kazakstana
+Kenyaa
+Kirghizistana
+Kuweitc
+Lesothoc
+Libanob
+Libiac
+Lituaniaa
+Lussemburgoc
+Macedoniac
+Madagascarc
 
+8 ottobre
+7 marzo
+13 novembre
+27 settembre
+19 settembre
+9 giugno
+23 gennaio
+2 ottobre
+22 febbraio
+27 maggio
+3 gennaio
+4 giugno
+13 gennaio
+13 luglio
+4 settembre
+23 settembre
+8 aprile
+13 ottobre
+5 giugno
+23 marzo
+14 marzo
+14 maggio
+27 aprile
+6 giugno
+12 giugno
+15 aprile
 9 giugno
 7 giugno
 13 febbraio
@@ -687,49 +672,48 @@ Togo3
 6 dicembre
 21 giugno
 28 luglio
-6 dicembre
+18 maggio
 9 aprile
 31 marzo
 15 novembre
+14 giugno
+10 giugno
 19 giugno
 22 giugno
 24 marzo
-9 settembre
-19 novembre
-9 giugno
-6 gennaio
-30 luglio
 17 novembre
-21 settembre
-30 maggio
-2 novembre
-4 dicembre
-8 luglio
-14 settembre
-24 marzo
-22 marzo
-20 maggio
-19 novembre
-3 maggio
-15 aprile
-1° febbraio
-15 dicembre
-7 marzo
-11 febbraio
-30 marzo
-23 aprile
-17 agosto
-29 settembre
-29 maggio
-16 maggio
-26 novembre
-16 dicembre
-16 marzo
+31 maggio
 
 10
 
 Entrata in vigore
 
+1991
+1975
+1997
+1983
+2000
+1999
+1996
+1998
+2000
+1999
+2002
+1998
+1976
+1990
+2000
+1996
+1976
+2003
+2000
+1998
+1986
+2003
+1990
+2003
+1985
+1998
 1980
 1999
 1985
@@ -737,45 +721,44 @@ Entrata in vigore
 1999
 1979
 1981
-1983
+2001
 1979
 1992
 1999
+2001
+2003
 1975
 1998
 1977
-1997
-1999
-1988
+1991
 2000
-1990
-1991 S
-1999
-1997
-1981
-1978
-1980
-1976
-1987
-1978
-1998
-1975
-1979
-1981
-1995
-1999
-2000
-2000
-2000
-1990
-1999
-1997
-1992
-1997
-1993
-1998
-1984
 
+S 8 ottobre
+19 giugno
+13 novembre
+27 settembre
+19 settembre
+9 giugno
+23 gennaio
+2 ottobre
+22 febbraio
+27 maggio
+3 gennaio
+4 giugno
+13 gennaio
+13 luglio
+4 settembre
+23 settembre
+8 aprile
+13 ottobre
+5 giugno
+23 marzo
+14 marzo
+14 maggio
+27 aprile
+6 giugno
+12 giugno
+15 aprile
 9 giugno
 7 giugno
 13 febbraio
@@ -783,45 +766,44 @@ Entrata in vigore
 6 dicembre
 21 giugno
 28 luglio
-6 dicembre
+18 maggio
 9 aprile
 31 marzo
 15 novembre
+14 giugno
+10 giugno
 19 giugno
 22 giugno
 24 marzo
-9 settembre
-19 novembre
-9 giugno
-6 gennaio
-30 luglio
-17 novembre
-21 settembre
-30 maggio
-2 novembre
-4 dicembre
-8 luglio
-14 settembre
-24 marzo
-22 marzo
-20 maggio
-19 novembre
-3 maggio
-15 aprile
-1° febbraio
-15 dicembre
-7 marzo
-11 febbraio
-30 marzo
-23 aprile
-17 agosto
-29 settembre
-29 maggio
-16 maggio
-26 novembre
-16 dicembre
-16 marzo
+S17 novembre
+31 maggio
 
+1991
+1976
+1998
+1984
+2001
+2000
+1997
+1999
+2001
+2000
+2004
+1999
+1977
+1991
+2001
+1997
+1977
+2004
+2001
+1999
+1987
+2004
+1991
+2004
+1986
+1999
 1981
 2000
 1986
@@ -829,44 +811,17 @@ Entrata in vigore
 2000
 1980
 1982
-1984
+2002
 1980
 1993
 2000
+2002
+2004
 1976
 1999
 1978
-1998
-2000
-1989
-2001
 1991
-1991
-2000
-1998
-1982
-1979
-1981
-1977
-1987
-1979
-1999
-1976
-1980
-1982
-1996
-2000
 2001
-2001
-2001
-1991
-2000
-1998
-1993
-1978
-1994
-1999
-1985
 
 0.822.723.8
 
@@ -874,96 +829,355 @@ Età minima di ammissione all’impiego - Conv. n. 138
 
 Stati partecipanti
 
-Ratificazione
-Successione (S)
+Ratifica
+Dichiarazione di
+successione (S)
 
-Tunisia1
-Turchia2
-Ucraina1
-Ungheria1
-Uruguay2
-Venezuela3
-Zambia2
+Malawib
+Malaysiac
+Malic
+Maltaa
+Maroccoc
+Maurizioc
+Mautitania b
+Moldovaa
+Mongoliac
+Mozambicoc
+Namibiab
+Nepalb
+Nicaraguab
+Nigerb
+Nigeriac
+Norvegiac
+Paesi Bassic *
+Arubab e
+Panama b *
+Papua Nuova Guineaa
+Paraguayb
+Perùb
+Poloniac
+Portogalloa *
+Regno Unito a *
+Rep. Centrafricanab
+Rep. Dominicanab *
+Romaniaa
+Ruandab
+Russiaa
+San Marinoa
+Seicellec
+Senegalc *
+Serbia e Montenegroc
+Siriac
+Slovacchiac
+Sloveniac
+Spagnac
+Sri Lankab
+Sudafricac
+Sudanb
+Sveziac
+Svizzerac *
+Swazilandc
 
-19 ottobre
-30 ottobre
-3 maggio
-28 maggio
+19 novembre
+9 settembre
+11 marzo
+9 giugno
+6 gennaio
+30 luglio
+3 dicembre
+21 settembre
+16 dicembre
+16 giugno
+15 novembre
+30 maggio
+2 novembre
+4 dicembre
+2 ottobre
+8 luglio
+14 settembre
+24 marzo
+31 ottobre
 2 giugno
-15 luglio
-9 febbraio
-
-1
-2
-3
-4
-5
-6
-
-*
+3 marzo
+13 novembre
+22 marzo
+20 maggio
+7 giugno
+28 giugno
+15 giugno
+19 novembre
+15 aprile
+3 maggio
+1° febbraio
+7 marzo
+15 dicembre
+24 novembre
+18 settembre
+29 settembre
+29 maggio
+16 maggio
+11 febbraio
+30 marzo
+7 marzo
+23 aprile
+17 agosto
+23 ottobre
 
 Entrata in vigore
 
-1995
+1999
+1997
+2002
+1988
+2000
+1990
+2001
+1999
+2002
+2003
+2000
+1997
+1981
+1978
+2002
+1980
+1976
+1987
+2000
+2000
+2004
+2002
+1978
 1998
+2000
+2000
+1999
+1975
+1981
 1979
+1995
+2000
+1999
+2000 S
+2001
+1997
+1992 S
+1997
+2000
+2000
+2003
+1990
+1999
+2002
+
+19 novembre
+9 settembre
+11 marzo
+9 giugno
+6 gennaio
+30 luglio
+3 dicembre
+21 settembre
+16 dicembre
+16 giugno
+15 novembre
+30 maggio
+2 novembre
+4 dicembre
+2 ottobre
+8 luglio
+14 settembre
+24 marzo
+31 ottobre
+2 giugno
+3 marzo
+13 novembre
+22 marzo
+20 maggio
+7 giugno
+28 giugno
+15 giugno
+19 novembre
+15 aprile
+3 maggio
+1° febbraio
+7 marzo
+15 dicembre
+6 dicembre
+18 settembre
+29 settembre
+29 maggio
+16 maggio
+11 febbraio
+30 marzo
+7 marzo
+23 aprile
+17 agosto
+23 ottobre
+
+2000
 1998
+2003
+1989
+2001
+1991
+2002
+2000
+2003
+2004
+2001
+1998
+1982
+1979
+2003
+1981
 1977
 1987
+2001
+2001
+2005
+2003
+1979
+1999
+2001
+2001
+2000
 1976
-
-19 ottobre
-30 ottobre
-3 maggio
-28 maggio
-2 giugno
-15 luglio
-9 febbraio
-
-1996
-1999
+1982
 1980
-1999
+1996
+2001
+2000
+1984
+2002
+1998
+1993
 1978
-1988
-1977
-
-L’età minima conformemente all’articolo 2 paragrafo 1 è fissata a 16 anni.
-L’età minima conformemente all’articolo 2 paragrafo 1 è fissata a 15 anni.
-L’età minima conformemente all’articolo 2 paragrafo 1 è fissata a 14 anni.
-Non si applica alle Isole Faeröer né alla Groenlandia.
-Applicazione senza deroghe.
-Applicazione con deroghe.
-Riserve e dichiarazioni vedi qui di seguito.
-
-Riserve e dichiarazioni
-Cina: Hong Kong
-Le modifiche di cui all’articolo 3 della Convenzione sono le seguenti:
-1)
-
-Con l’autorizzazione scritta del Commissario del lavoro, le persone che
-hanno compiuto il quindicesimo anno di età ma che non hanno ancora sedici
-anni possono esercitare un lavoro pericoloso ai sensi dell’ordinanza sulle
-fabbriche e le imprese industriali, nonché azionare macchine per la lavorazione del legno.
-
-2)
-
-Con l’autorizzazione scritta della Commissione d’autorizzazione, le persone
-che hanno compiuto il quindicesimo anno di età ma che non hanno ancora
-sedici anni possono essere impiegati in o da aziende autorizzate a vendere
-alcolici destinati al consumo sul posto fra le ore 6 e le ore 22.
-
-Repubblica Dominicana
-Il campo d’applicazione della Convenzione è limitato alle industrie o alle attività
-economiche elencate nell’articolo 5 paragrafo 3. L’occupazione di persone fra i dodici e i quattordici anni per lavori leggeri è consentita conformemente alle condizioni previste dall’articolo 7 paragrafo 4.
-Svizzera
-Ai fini dell’articolo 3 della Convenzione, in caso di lavori sotterranei l’età minima è
-fissata al diciannovesimo anno compiuto e al ventesimo anno compiuto per gli apprendisti.
-
+2001
+2001
+2004
+1991
+2000
+2003
 11
 
 0.822.723.8
 
-12
-
 Tutela dei lavoratori
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Tagikistana
+Tanzaniab
+Thailandia c *
+Togob
+Tunisiaa
+Turchiac
+Ucrainaa
+Ugandab
+Ungheriaa
+Uruguayc
+Venezuelab
+Vietnamc
+Yemenb
+Zambiac
+Zimbabwe
+
+26 novembre
+16 dicembre
+11 maggio
+16 marzo
+19 ottobre
+30 ottobre
+3 maggio
+25 marzo
+28 maggio
+2 giugno
+15 luglio
+24 giugno
+15 giugno
+9 febbraio
+6 giugno
+
+*
+
+a
+b
+c
+d
+e
+f
+
+Entrata in vigore
+
+1993
+1998
+2004
+1984
+1995
+1998
+1979
+2003
+1998
+1977
+1987
+2003
+2000
+1976
+2000
+
+26 novembre
+16 dicembre
+11 maggio
+16 marzo
+19 ottobre
+30 ottobre
+3 maggio
+25 marzo
+28 maggio
+2 giugno
+15 luglio
+24 giugno
+15 giugno
+9 febbraio
+6 giugno
+
+1994
+1999
+2005
+1985
+1996
+1999
+1980
+2004
+1999
+1978
+1988
+2004
+2001
+1977
+2001
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
+Svizzera. I testi francesi e inglesi si possono consultare sul Sito Internet
+dell’Organizzazione internazionale del lavoro:
+http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+L’età minima conformemente all’art. 2 par. 1 è fissata a 16 anni.
+L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni.
+L’età minima conformemente all’art. 2 par. 1 è fissata a 15 anni.
+Applicazione con deroghe.
+Applicazione senza deroghe.
+Non si applica alle Isole Faeröer né alla Groenlandia.
+
+Riserve e dichiarazioni
+Svizzera
+Ai fini dell’articolo 3 della Convenzione, in caso di lavori sotterranei l’età minima è
+fissata al diciannovesimo anno compiuto e al ventesimo anno compiuto per gli apprendisti.
+
+12
