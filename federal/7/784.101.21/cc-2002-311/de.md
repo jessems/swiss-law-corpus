@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20030301-de-pdf-a.pdf"
+version: "2003-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20030610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20030610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 18. Februar 2003)
+vom 14. Juni 2002 (Stand am 10. Juni 2003)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -60,8 +60,7 @@ Marke, Typ und Name des Herstellers;
 
 c.
 
-angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung
-zuständigen Stelle (Art. 21 FAV);
+angewandtes Konformitätsbewertungsverfahren (Art. 13 FAV) sowie gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung zuständigen Stelle (Art. 21 FAV);
 
 d.
 
@@ -124,8 +123,7 @@ notifizierende Person ihm diese vorübergehend unentgeltlich zur Verfügung zu s
 
 notifizierende Person dem Bundesamt alle in den Absätzen 3 und 4 aufgeführten
 Informationen eingereicht hat.
-6 Die Notifikation muss in einer der Amtssprachen der Schweiz oder in Englisch
-abgefasst sein.
+6 Die Notifikation muss in einer der Amtssprachen der Schweiz oder in Englisch abgefasst sein.
 
 Art. 3
 
@@ -137,11 +135,10 @@ Verwendung versehen sein.
 2 Die Informationen, mit denen die Funkanlagen versehen sind, müssen ausserdem
 
 angeben:
-a.
-
-mindestens auf der Verpackung, dass die Anlage in der Schweiz betrieben
-werden darf;
-
+a.4 mindestens auf der Verpackung, dass die Anlage in der Schweiz betrieben
+werden darf, ausser wenn die Anlage international harmonisierte Frequenzen
+nutzt und das Betreiben weder Einschränkungen noch einer Konzessionsoder Bewilligungpflicht unterliegt; das Bundesamt bestimmt unter Berücksichtigung der internationalen Praxis die Anlagen, welche nicht mit dieser
+Information versehen werden müssen, und erstellt dafür eine Liste;
 b.
 
 in der Gebrauchsanweisung, auf der Verpackung oder auf der Anlage, dass
@@ -151,16 +148,21 @@ das Betreiben der Anlage gegebenenfalls Einschränkungen, einer Konzession oder 
 
 Fernmeldeendeinrichtungen müssen mit hinreichenden Informationen zur
 Identifizierung der Schnittstellen der Fernmeldenetze versehen sein, an die sie angeschlossen werden können.
-4 Die in den Absätzen 1, 2 und 3 genannten Informationen müssen deutlich sichtbar
 
-sein.
-5 Sie müssen in den Amtssprachen der Schweiz abgefasst sein.
+4
 
 2
+
+Fassung gemäss Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490).
 
 784.101.21
 
 Fernmeldeanlagen - V des BAKOM
+
+4 Die in den Absätzen 1, 2 und 3 genannten Informationen müssen deutlich sichtbar
+
+sein.
+5 Sie müssen in den Amtssprachen der Schweiz abgefasst sein.
 
 Art. 4
 
@@ -168,10 +170,8 @@ Identifikationsnummer
 
 1 Für die Identifikationsnummer der verantwortlichen Konformitätsbewertungsstelle
 
-für das Verfahren interne Fertigungskontrolle und spezifische Geräteprüfungen
-(Anhang III FAV), sofern die wesentlichen Funktestreihen von der Stelle gewählt
-worden sind, für das Verfahren Konstruktionsunterlagen (Anhang IV FAV) und für
-das Verfahren umfassende Qualitätssicherung (Anhang V FAV) wird folgende Darstellung benutzt:
+für das Verfahren interne Fertigungskontrolle und spezifische Geräteprüfungen (Anhang III FAV), sofern die wesentlichen Funktestreihen von der Stelle gewählt worden sind, für das Verfahren Konstruktionsunterlagen (Anhang IV FAV) und für das
+Verfahren umfassende Qualitätssicherung (Anhang V FAV) wird folgende Darstellung benutzt:
 a.
 
 für das Bundesamt:
@@ -222,17 +222,17 @@ Abgabe von Fernmeldeanlagen
 
 gegen Quittung an militärische Stellen, Zivilschutzorganisationen oder andere in
 ausserordentlichen Lagen handelnde Organisationen (Art. 31 Abs. 5 FMG) abgegeben werden.
-2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teilnahme am Amateurfunk dürfen nur abgegeben werden an:
-
 3
 
 784.101.21
 
 Fernmeldeverkehr
 
+2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teilnahme am Amateurfunk dürfen nur abgegeben werden an:
+
 a.
 
-Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 23 der Verordnung vom 6. Oktober 19974 über Frequenzmanagement
+Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 23 der Verordnung vom 6. Oktober 19975 über Frequenzmanagement
 und Funkkonzessionen gegen Quittung und Vorweisung dieser Konzession;
 
 b.
@@ -259,8 +259,8 @@ seit dem Inkrafttreten der Änderung Gegenstand einer Konformitätsbewertung war
 2 Die auf den alten technischen Normen basierenden Anlagen, für die beim Ablauf
 
 der in Absatz 1 vorgesehenen Frist eine Konformitätsbewertung hängig ist, können
-weiterhin angeboten und in Verkehr gebracht werden, sofern der eingereichte
-Antrag den gesetzlichen Anforderungen entspricht und die Anlagen die entsprechenden Normen erfüllen.
+weiterhin angeboten und in Verkehr gebracht werden, sofern der eingereichte Antrag den gesetzlichen Anforderungen entspricht und die Anlagen die entsprechenden
+Normen erfüllen.
 Art. 8
 
 Regelung bei Anwendung von zusätzlichen grundlegenden
@@ -274,7 +274,7 @@ Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19975 über
+Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19976 über
 Fernmeldeanlagen wird aufgehoben.
 Art. 10
 
@@ -282,8 +282,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-4
 5
+6
 
 4
 
@@ -313,12 +313,12 @@ ED. 2 betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLA
 unterliegenden Seeschiffen zwecks Teilnahme am
 weltweiten Seenot- und Sicherheitsfunksystem
 (GMDSS) bestimmt sind und nicht unter die
-Richtlinie 96/98/EG6 des Rates über Schiffsausrüstung fallen.
+Richtlinie 96/98/EG7 des Rates über Schiffsausrüstung fallen.
 PTA 03 Technische und administrative Anforderungen
 Ed. 2 betreffend Lawinenverschüttetensuchgeräte mit
 einer Betriebsfrequenz von 457 kHz.
 
-6
+7
 
 Betroffene Fernmeldeanlagen oder
 Anlagenklassen/Anwendbare
@@ -340,390 +340,111 @@ Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
 Fernmeldeverkehr
 
-Anhang 27
+Anhang 28
 (Art. 1 Abs. 2)
 
 Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
-Nr.
+Nr
 
 Titel der technischen Anforderung
 
-Stichwort
+RIR0000
+RIR0101
+RIR0102
+RIR0103
+RIR0201
+RIR0203
+RIR0301
+RIR0302
+RIR0501
+RIR0503
+RIR0504
+RIR0506
+RIR0507
+RIR0601
+RIR0603
+RIR0604
+RIR0703
+RIR0806
+RIR0808
+RIR1001
+RIR1002
+RIR1003
+RIR1004
+RIR1005
+RIR1006
+RIR1007
+RIR1008
+RIR1009
+RIR1010
+RIR1011
+RIR1012
+RIR1013
+RIR1020
+RIR1021
 
-R0001
-Ed. 3
-R0002
-Ed. 3
-R0003
-Ed. 3
-
-Technische Schnittstellen-Anforderungen für Sprechfunkanlagen CB 27 MHz FM
-im 27-MHz-Frequenzbereich (FM/4 W).
-Technische Schnittstellen-Anforderungen für Sprechfunkanlagen CB 27 MHz AM
-im 27-MHz-Frequenzbereich (AM 1W/SSB 4W).
-Technische Schnittstellen-Anforderungen für Sprechfunkanlagen PMR
-des mobilen Landfunkdienstes im Frequenzbereich 30 MHz bis
-1000 MHz, welche primär zur analogen Sprachübertragung
-eingesetzt werden und die über einen internen oder externen HFAnschluss verfügen.
-R0006 Technische Schnittstellen-Anforderungen für Funkanlagen mit
-SRD 9kHz–25/
-Ed. 4 geringer Reichweite, die im Frequenzbereich 9 kHz bis 25 MHz
-30MHz
-(elektromagnetisch) und 9 kHz bis 30 MHz (induktiv) auf Sammelfrequenzen betrieben und für Daten- oder Sprachübertragung eingesetzt werden.
-R0007 Technische Schnittstellen-Anforderungen für Funkanlagen der
-Flugfunk NAV/
-Ed. 2 Flugsicherung im Frequenzbereich 108 MHz bis 137 MHz sowie COM (AM)
-andere Funkanlagen im Frequenzbereich 30 MHz bis 1000 MHz,
-die mit Amplitudenmodulation betrieben werden.
-R0011 Technische Schnittstellen-Anforderungen für Radaranlagen.
-Radar
-Ed. 2
-R0015 Technische Schnittstellen-Anforderungen für Datenfunkanlagen
-PMR Data
-Ed. 2 des mobilen Landfunkdienstes im Frequenzbereich 30 MHz bis
-1000 MHz, die auf Gemeinschafts- oder Exklusivfrequenzen
-betrieben werden.
-R0016 Technische Schnittstellen-Anforderungen für Richtfunkanlagen
-Richtfunk
-Ed. 3 kleiner Kanalzahl im 1,4-GHz-Frequenzbereich.
-1,4 GHz
-R0017 Technische Schnittstellen-Anforderungen für Richtfunkanlagen
-Richtfunk
-Ed. 2 im Frequenzbereich 23 GHz bis 38 GHz.
-23–38 GHz
-R0018 Technische Schnittstellen-Anforderungen für Funkanlagen zur
-LawinensuchEd. 2 Ortung von Lawinenopfern.
-geräte
-R0019 Technische Schnittstellen-Anforderungen für Funkanlagen mit
-SRD
-Ed. 4 geringer Reichweite, die im Frequenzbereich 25 MHz bis
-25–1000 MHz
-1000 MHz auf Sammelfrequenzen betrieben und für Daten- oder
-Sprachübertragung eingesetzt werden.
-R0020 Technische Schnittstellen-Anforderungen für GrundstückOn-Site-Pager
-Ed. 2 Personensuchanlagen, die im Frequenzbereich 16 kHz bis 150 kHz
-(induktive Personensuchanlagen) und 25 MHz bis 470 MHz
-(HF-Personensuchanlagen) auf Sammelfrequenzen betrieben
-werden.
-R0024 Technische Schnittstellen-Anforderungen für ERMES-BasisERMES
-Ed. 2 stationen, die im European Radio Message System betrieben
-werden.
-
-7
-
-6
-
-Bereinigt gemäss Ziff. I der V des BAKOM vom 10. Febr. 2003 (AS 2003 335).
-
-784.101.21
-
-Fernmeldeanlagen - V des BAKOM
-
-Nr.
-
-Titel der technischen Anforderung
-
-Stichwort
-
-R0026
-Ed. 2
-R0027
-Ed. 3
-R0028
-Ed. 3
-R0029
-Ed. 3
-
-Technische Schnittstellen-Anforderungen für Richtfunkanlagen
-im 10 GHz-Frequenzband.
-Technische Schnittstellen-Anforderungen für die Luftschnittstelle
-von schnurlosen CT1+-Telefonen.
-Technische Schnittstellen-Anforderungen für die Luftschnittstelle
-von schnurlosen CT2-Telefonen.
-Technische Schnittstellen-Anforderungen für Sprechfunkanlagen
-mit integrierter Antenne des mobilen Landfunkdienstes im
-Frequenzbereich 30 MHz bis 1000 MHz, primär für analoge
-Sprachübertragung.
-Technische Schnittstellen-Anforderungen für Breitband-Audioanlagen.
-Technische Schnittstellen-Anforderungen für Bodenfunkstellen
-des Flugnavigationsfunkdienstes.
-Technische Schnittstellen-Anforderungen für drahtlose Mikrofonanlagen, die im Frequenzbereich 25 MHz bis 3 GHz betrieben
-werden.
-Technische Schnittstellen-Anforderungen für Funkanlagen mit
-geringer Reichweite, die im Frequenzbereich 1 GHz bis 25 GHz
-betrieben werden.
-Technische Schnittstellen-Anforderungen für GSM Repeater
-(Phase 2 und 2+).
-Technische Schnittstellen-Anforderungen für Rundfunksender
-im VHF-Band, frequenzmoduliert.
-Technische Schnittstellen-Anforderungen für Richtfunkanlagen
-im Frequenzbereich 4/6,2 GHz.
-Technische Schnittstellen-Anforderungen für Sprechfunkanlagen
-des mobilen Seefunkdienstes im VHF-Band.
-Technische Schnittstellen-Anforderungen für Richtfunkanlagen
-im 6,8 oder 11,2 GHz-Frequenzband.
-Technische Schnittstellen-Anforderungen für Sprechfunkanlagen
-im VHF-Band in Verbindung mit Geräten der Klasse «D» Digital
-Selective Calling (DSC), die für die allgemeine Kommunikation
-eingesetzt werden.
-Technische Schnittstellen-Anforderungen für Richtfunkanlagen
-im 13, 15 oder 18 GHz-Frequenzband.
-Technische Schnittstellen-Anforderungen für Umsetzer des
-terrestrischen digitalen Tonrundfunks (T-DAB).
-Technische Schnittstellen-Anforderungen für Sender des
-terrestrischen digitalen Fernsehens (DVB-T).
-Technische Schnittstellen-Anforderungen für analoge Fernsehumsetzer.
-Technische Schnittstellen-Anforderungen für mobile terrestrische
-Satellitenfunkanlagen für die Datenkommunikation mit kleiner
-Bitrate mittels LEO-Satelliten, welche auf Frequenzen kleiner
-1 GHz betrieben werden.
-Technische Schnittstellen-Anforderungen für Phase 2
-und 2+-GSM-Basisstationen.
-
-Richtfunk
-10 GHz
-CT1+
-
-R0030
-Ed. 3
-R0031
-Ed. 2
-R0032
-Ed. 3
-R0033
-Ed. 3
-R0034
-Ed. 2
-R0038
-Ed. 2
-R0041
-Ed. 3
-R0042
-Ed. 2
-R0043
-Ed. 2
-R0044
-Ed. 2
-R0045
-Ed. 2
-R0046
-Ed. 2
-R0048
-Ed. 2
-R0049
-Ed. 2
-R0050
-Ed. 2
-R0051
-Ed. 2
-
-CT2
-PMR
-PMR 446
-Breitbandaudio
-ILS, VOR
-Drahtlose
-Mikrofone
-SRD
-1–25 GHz
-GSM 900 &
-1800
-Rundfunksender
-VHF, FM
-Richtfunk
-4/6,2 GHz
-VHF Seefunk
-Richtfunk
-6,8/11,2 GHz
-VHF Seefunk
-
-Richtfunk 13/
-15/18 GHz
-DAB
-DVB
-Analoges
-Fernsehen
-Pager Satellit
-
-GSM
-
-7
-
-784.101.21
-
-Fernmeldeverkehr
-
-Nr.
-
-Titel der technischen Anforderung
-
-Stichwort
-
-R0052
-Ed. 2
-R0053
-Ed. 2
-R0054
-Ed. 3
-
-Technische Schnittstellen-Anforderungen für analoge FernsehAnaloges
-sender.
-Fernsehen
-Technische Schnittstellen-Anforderungen für Sender des
-DAB
-terrestrischen digitalen Tonrundfunks (T-DAB).
-Technische Schnittstellen-Anforderungen für drahtlose lokale
-RLAN
-Netzwerke (RLANs) mit Spreizbandmodulation, die im 2,4 GHzFrequenzband für breitbandige Datensysteme betrieben werden.
-Technische Schnittstellen-Anforderungen für BetriebsfunkPMR
-Repeater (PMR).
-Technische Schnittstellen-Anforderungen für Punkt-zu-MultiMVDS
-Punkt-Analog-Verbindungen im 42-GHz-Frequenzband (MVDS).
-Technische Schnittstellen-Anforderungen für Punkt-zu-MultiWLL
-Punkt-Richtfunkanlagen im Frequenzband 26 GHz.
-Technische Schnittstellen-Anforderungen für Punkt-zu-MultiWLL
-Punkt-Richtfunkanlagen im Frequenzband 3,4 GHz.
-Technische Schnittstellen-Anforderungen für Radar-AbstandsAbstandsWarngeräte im Frequenzbereich 76-77 GHz.
-Warngerät
-Technische Schnittstellen-Anforderungen für drahtlose lokale
-RLAN 5 GHz
-Netzwerke (RLANs), die im Frequenzbereich 5 GHz betrieben
-WLAN 5 GHz
-werden.
-Technische Schnittstellen-Anforderungen für im Handel
-Amateur
-erhältliche Amateurfunkanlagen.
-Technische Schnittstellen-Anforderungen für Funkanlagen im
-RTTT
-Bereich Strassentransport, Verkehrstelematik und FahrzeugIdentifikation.
-Technische Schnittstellen-Anforderungen für terrestrische Mobil- MES
-funkanlagen (MES), einschliesslich Handfunkgeräte, für private
-S-PCN
-Kommunikationsnetze über Satelliten (S-PCN) in geostationärer
-Umlaufbahn, die in den Frequenzbändern 1,5/1,6 GHz des mobilen
-Funkdienstes über Satellit (MSS) arbeiten.
-Technische Schnittstellen-Anforderungen für SatellitenendfunkSUT
-geräte (satellite user terminals-SUT) für geostationäre Satellitensysteme im Frequenzbereich 19,7 GHz bis 20,2 GHz (Downlink)
-und 29,5 GHz bis 30 GHz (Uplink).
-Technische Schnittstellen-Anforderungen für SatellitenendfunkSUT
-geräte (satellite user terminals-SUT) für geostationäre Satellitensysteme im Frequenzbereich 27,5 GHz bis 29,5 GHz.
-Technische Schnittstellen-Anforderungen für Satellitenfunkanlagen SIT/SUT
-für interaktive Dienste (satellite interactive terminals-SIT) und für
-Satellitenendfunkgeräte (satellite user terminals-SUT) für geostationäre Satellitensysteme im Frequenzbereich 29,5 GHz bis 30 GHz.
-Technische Schnittstellen-Anforderungen für Funkanlagen der
-VDL-2
-Flugsicherung im Frequenzbereich 118 MHz bis 137 MHz mit
-VDL-4
-Datenübertragung (VHF Data Link Mode 2 und 4).
-Technische Schnittstellen-Anforderungen für Emergency Position EPIRB
-Indicating Radio Beacons (EPIRBs), die im Frequenzbereich
-406,0 MHz bis 406,1 MHz betrieben werden.
-Technische Schnittstellen-Anforderungen für Emergency Position EPIRB
-Indicating Radio Beacons (EPIRBs), die auf den Frequenzen
-121,5 MHz oder 121,5 MHz und 243 MHz betrieben werden.
-
-R0055
-Ed. 2
-R0056
-Ed. 2
-R0057
-Ed. 2
-R0058
-Ed. 2
-R0059
-Ed. 2
-R0061
-Ed. 4
-R0063
-Ed. 3
-R0064
-Ed. 2
-R0065
-Ed. 2
-
-R0066
-Ed. 2
-R0067
-Ed. 2
-R0068
-Ed. 2
-R0069
-Ed. 2
-R0703
-Ed. 3
-R0705
-Ed. 3
+Leitfaden zu den technischen Schnittstellenanforderungen
+Bodenfunkstellen des Flugfunkdienstes
+Funkanlagen des Flugnavigationsdienstes
+Überwachungssysteme Luftverkehr
+Terrestrische Rundfunksender
+Zusatzanlagen für Rundfunksender (ENG/OB und SAP/SAB)
+Punkt-zu-Multipunkt-Richtfunkanlagen
+Punkt-zu-Punkt-Richtfunkanlagen
+Digitale zellulare Telefonie
+Drahtlose Telefone
+Funkanlagen für Notfalldienste
+Personensuchanlagen (Pager)
+Betriebsfunkanlagen PMR / PAMR
+Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem
+Maritime Kommunikation
+Maritime Navigation
+Wetterradar
+Terrestrische stationäre Satellitenfunkanlagen
+Terrestrische bewegliche Satellitenfunkanlagen
+Alarmanlagen (SRD)
+Eisenbahnanwendungen (SRD)
+Lawinenverschütteten-Suchgeräte (SRD)
+Bewegungsmelder (SRD)
+Induktive Anwendungen (SRD)
+Medizinal-Implantate (SRD)
+Modell-Fernsteuerungen (SRD)
+Allgemeiner Kurzstreckenfunk
+Drahtlose Mikrofonanlagen (SRD)
+Drahtlose lokale Netze (SRD)
+Hochfrequenz-Identifikationsanlagen (SRD)
+Strassentransport-und Verkehrstelematik (SRD)
+Drahtlose Audioanlagen (SRD)
+Drahtlose Videoübertragung (SRD)
+Fernsteuerung, Fernmessung und Datenübertragung mit höheren
+Leistungen
 
 8
 
+6
+
+Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490).
+
+Ausgabe
+
 Fernmeldeanlagen - V des BAKOM
 
-Nr.
+Nr
 
 Titel der technischen Anforderung
 
 784.101.21
 
-Stichwort
+Ausgabe
 
-R0718 Technische Schnittstellen-Anforderungen für tragbare und mobile VideoübertraEd. 2 Video-Übertragungseinrichtungen, die für Reportageverbindungen gung
-eingesetzt werden.
-R0720 Technische Schnittstellen-Anforderungen für Richtfunkanlagen
-Richtfunk
-Ed. 2 im 58 GHz-Frequenzband.
-58 GHz
-R0726 Technische Schnittstellen-Anforderungen für Sprechfunkanlagen Seefunk OM/OC
-Ed. 2 des mobilen Seefunkdienstes, die auf Mittelwellen und Kurzwellen
-eingesetzt werden.
-R0729 Technische Schnittstellen-Anforderungen für Bodenfunkstellen
-Flugfunk NAV/
-Ed. 2 des mobilen Flugfunkdienstes, die im VHF-Band (118 MHz bis
-COM (AM)
-137 MHz) mit Amplitudenmodulation und dem Kanalraster von
-8,33 kHz betrieben werden.
-R1006 Technische Schnittstellen-Anforderungen für DECT (Digital
-DECT
-Ed. 2 Enhanced Cordless Telecommunications) (2. Ausgabe).
-R1019 Technische Schnittstellen-Anforderungen für das zellulare,
-GSM900
-Ed. 2 terrestrische GSM900 Phase 2-Mobilfunknetz (2. Ausgabe).
-Phase 2
-R1026 Technische Schnittstellen-Anforderungen für mobile terrestrische LMES
-Ed. 2 Satellitenfunkanlagen für Satellitensysteme mit niedrigen Datenraten (LMES) in den 1,5 und 1,6 GHz-Frequenzbändern.
-R1027 Technische Schnittstellen-Anforderungen für mobile terrestrische LMES
-Ed. 2 Satellitenfunkanlagen für Satellitensysteme mit niedrigen Datenraten (LMES) in den 11/12 und 14 GHz-Frequenzbändern.
-R1028 Technische Schnittstellen-Anforderungen für Satellitenfunkanlagen VSAT
-Ed. 2 (VSAT) zum Betrieb in den 11/12 und 14 GHz-Frequenzbändern.
-R1030 Technische Schnittstellen-Anforderungen für portable SNG-Funk- SNG
-Ed. 2 anlagen (SNG TES) zum Betrieb in den Frequenzbändern 11 bis
-12/13 bis 14 GHz.
-R1031 Technische Schnittstellen-Anforderungen für Mobilstationen, die GSM1800
-Ed. 2 für öffentliche, digitale, zellulare Telekommunikationsnetze der
-Phase 2
-Phase II im GSM-1800-Band bestimmt sind (2. Ausgabe).
-R1035 Technische Schnittstellen-Anforderungen für TETRA-FunkTETRA
-Ed. 3 anlagen, die mit Sprache und Daten (V+D) oder im Direct Mode
-(DMO) betrieben werden.
-R1041 Technische Schnittstellen-Anforderungen für terrestrische Mobil- S-PCN
-Ed. 2 funkanlagen (MES), einschliesslich Handfunkgeräten in satellitengestützten persönlichen Kommunikationsnetzen (S-PCN), die über
-den mobilen Satellitenfunkdienst (MSS) in den Frequenzbändern
-1,6/2,4 GHz betrieben werden.
-R1042 Technische Schnittstellen-Anforderungen für terrestrische Mobil- S-PCN
-Ed. 2 funkanlagen (MES), einschliesslich Handfunkgeräten in satellitengestützten persönlichen Kommunikationsnetzen (S-PCN), die über
-den mobilen Satellitenfunkdienst (MSS) im Frequenzband 2 GHz
-betrieben werden.
-R1043 Technische Schnittstellen-Anforderungen für Satellitenfunkanlagen VSAT
-Ed. 2 (VSAT) zum Betrieb in den Frequenzbändern 4 GHz und 6 GHz.
-R1044 Technische Schnittstellen-Anforderungen für mobile terrestrische LMES
-Ed. 2 Satellitenfunkanlagen (LMES) zum Betrieb in den Frequenzbändern
-1,5/1,6 GHz.
-R1071 Technische Schnittstellen-Anforderungen für DECT-/GSM-Dual- DECT / GSM
-Ed. 2 mode-Endeinrichtungen.
+RIR1022 Biotelemetrie-Anwendungen (SRD)
+RIR1101 Amateurfunkanlagen
+RIR1102 CB-Funkanlagen
 
-9
+7
 
 784.101.21
 
-10
+8
 
 Fernmeldeverkehr
