@@ -3,17 +3,18 @@ jurisdiction: "LU"
 number: "218"
 title: "Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2002-02-01"
-source: "https://www.lexfind.ch/tolv/55938/de"
+version: "2003-07-01"
+source: "https://www.lexfind.ch/tolv/55939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10533"
 format: "pdf"
 ---
 
-Gesetz
-zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
+Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
 vom 14. September 1987 *
+
 Der Grosse Rat des Kantons Luzern,
-gestützt auf Art. 36 Abs. 1 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 16. Dezember 1983 1 ,
+gestützt auf Art. 36 Abs. 1 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im
+Ausland vom 16. Dezember 1983 1 ,
 nach Einsicht in die Botschaft des Regierungsrates vom 6. Januar 1987 2 ,
 
 beschliesst:
@@ -23,14 +24,13 @@ I. Organisation
 
 Organe
 
-Das Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland (BewG) 3 und die dazugehörende Verordnung
-
-(BewV) 4 vollziehen:
+Das Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland (BewG) 3 und die
+dazugehörende Verordnung (BewV) 4 vollziehen:
 a.
 
 der Regierungsrat,
 
-b. das Justiz-, Gemeinde- und Kulturdepartement 5 ,
+b. das Justiz-, und Sicherheitsdepartement 5 ,
 c.
 
 der Regierungsstatthalter,
@@ -66,14 +66,12 @@ Er kann den Regierungsstatthaltern für die Aufteilung des kantonalen Kontingent
 §3
 1
 
-Justiz-, Gemeinde- und Kulturdepartement
+Justiz- ,und Sicherheitsdepartement
 
-Das Justiz-, Gemeinde- und Kulturdepartement ist beschwerdeberechtigte kantonale Behörde.
+Das Justiz- und Sicherheitsdepartement ist beschwerdeberechtigte kantonale Behörde.
 
 Absatz 2 7
-
 §4
-1
 
 Regierungsstatthalter
 
@@ -93,9 +91,9 @@ des Gemeinderates ein.
 
 Grundbuchverwalter, Handelsregisterführer
 
-Kann der Grundbuchverwalter oder der Handelsregisterführer die Bewilligungspflicht nicht ohne weiteres ausschliessen, so verweist er den
-Erwerber im Sinne von Art. 18 Abs. 1 und 2 BewG an den Regierungsstatthalter.
-
+Kann der Grundbuchverwalter oder der Handelsregisterführer die Bewilligungspflicht nicht ohne weiteres
+ausschliessen, so verweist er den Erwerber im Sinne von Art. 18 Abs. 1 und 2 BewG an den
+Regierungsstatthalter.
 §6
 
 Steigerungsbehörde
@@ -128,14 +126,14 @@ III. Bewilligungsgründe
 
 Kantonale Bewilligungsgründe
 
-Zusätzlich zu den allgemeinen Bewilligungsgründen gemäss Art. 8 BewG wird einer natürlichen Person der Erwerb eines Grundstücks
-bewilligt:
+Zusätzlich zu den allgemeinen Bewilligungsgründen gemäss Art. 8 BewG wird einer natürlichen Person der
+Erwerb eines Grundstücks bewilligt:
 Unterabsatz a 8
-b. als Zweitwohnung an einem Ort, zu dem sie aussergewöhnlich enge, schutzwürdige Beziehungen unterhält, solange diese andauern (Art. 9
-Abs. 1c BewG),
-c. als Ferienwohnung oder Wohneinheit in einem Apparthotel in einem Fremdenverkehrsort im Rahmen des kantonalen Kontingents (Art. 9
-Abs. 2 und 3 BewG).
+b. als Zweitwohnung an einem Ort, zu dem sie aussergewöhnlich enge, schutzwürdige Beziehungen
+unterhält, solange diese andauern (Art. 9 Abs. 1c BewG),
 
+c. als Ferienwohnung oder Wohneinheit in einem Apparthotel in einem Fremdenverkehrsort im Rahmen
+des kantonalen Kontingents (Art. 9 Abs. 2 und 3 BewG).
 §9
 1
 
@@ -147,9 +145,8 @@ a.
 
 die Voraussetzungen von Art. 9 Abs. 3 BewG erfüllen und
 
-b. auf Antrag der Stimmberechtigten einer Gemeinde vom Regierungsrat als Fremdenverkehrsorte bezeichnet werden.
-
-2
+b. auf Antrag der Stimmberechtigten einer Gemeinde vom Regierungsrat als Fremdenverkehrsorte
+bezeichnet werden.
 
 Die Stimmberechtigten der Gemeinde können durch rechtsetzenden Erlass Beschränkungen im Sinne von
 Art. 13 BewG einführen.
@@ -169,27 +166,26 @@ IV. Verfahren
 
 Aufteilung des Kontingents
 
-Die Regierungsstatthalter achten bei der Erteilung von Bewilligungen zum Erwerb von Ferienwohnungen und Wohneinheiten in Apparthotels
-sowie bei Erteilung von Bewilligungen in Härtefällen gemäss Art. 8 Abs. 3 BewG auf die Einhaltung des kantonalen Kontingents und
-allfälliger Weisungen des Regierungsrates gemäss § 2 Abs. 2.
-
+Die Regierungsstatthalter achten bei der Erteilung von Bewilligungen zum Erwerb von Ferienwohnungen
+und Wohneinheiten in Apparthotels sowie bei Erteilung von Bewilligungen in Härtefällen gemäss Art. 8
+Abs. 3 BewG auf die Einhaltung des kantonalen Kontingents und allfälliger Weisungen des Regierungsrates
+gemäss § 2 Abs. 2.
 § 11
 
 Verfahrensrecht
 
-Das Bewilligungs- und Beschwerdeverfahren, einschliesslich des Beschwerdeverfahrens gegen abweisende Verfügungen des
-Grundbuchverwalters und des Handelsregisterführers (Art. 18 Abs. 3 BewG) sowie gegen Aufhebungsverfügungen der Steigerungsbehörde
-(Art. 19 Abs. 4 BewG), richten sich, soweit das Bundesrecht keine abweichenden Vorschriften enthält, nach dem
-Verwaltungsrechtspflegegesetz 9 .
+Das Bewilligungs- und Beschwerdeverfahren, einschliesslich des Beschwerdeverfahrens gegen abweisende
+Verfügungen des Grundbuchverwalters und des Handelsregisterführers (Art. 18 Abs. 3 BewG) sowie gegen
+Aufhebungsverfügungen der Steigerungsbehörde (Art. 19 Abs. 4 BewG), richten sich, soweit das
+Bundesrecht keine abweichenden Vorschriften enthält, nach dem Verwaltungsrechtspflegegesetz 9 .
 
 V. Schlussbestimmungen
 § 12
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 23. November 1984 10 wird
-
-aufgehoben.
+Die Verordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 23.
+November 1984 10 wird aufgehoben.
 § 13
 
 Inkrafttreten
@@ -207,8 +203,8 @@ Der Staatsschreiber: Franz Schwegler
 2 GR 1987 108
 3 SR 211.412.41
 4 SR 211.412.411
-5 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 1 und 3
-die Bezeichnung «Justizdepartement» durch «Justiz-, Gemeinde- und Kulturdepartement» ersetzt.
+5 Departementsbezeichnung in den §§ 1 und 3 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli
+2003 (G 2003 89).
 6 Fassung gemäss Gesetz über die Verwaltungsrechtspflege, Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
 7 Aufgehoben durch Gesetz über die Wirtschaftsförderung und die Investitionshilfe für Berggebiete vom 19. November 2001, in Kraft seit
 dem 1. Februar 2002 (K 2001 2972).
