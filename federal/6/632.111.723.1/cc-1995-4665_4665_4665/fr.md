@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20030701-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 8 juillet 2003)
+du 26 octobre 1995 (Etat le 30 septembre 2003)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -43,9 +43,9 @@ ex
 2010/2090
 3020
 
-18.50
-27.50b
-241.90b
+25.80
+25.30b
+221.10b
 
 ex
 
@@ -61,12 +61,12 @@ ex
 ex
 9110/9910
 
-355.90
-410.30
-398.80c
-664.50
-142.—
-138.—c
+368.20
+419.50
+419.80c
+676.50
+145.20
+145.30c
 
 ex 0405.1011/1019
 ex
@@ -74,17 +74,16 @@ ex
 ex
 9010/9090
 
-1096.10
-755.10
-793.80
+1099.60
+749.60
+794.70
 
 0408.1110/1190
+ex
 1910/1990
 
 215.15
 82.95d
-
-ex
 
 Taux par 100 kg
 poids effectif
@@ -98,17 +97,17 @@ Fr.
 
 1101.0029
 
-93.60
+99.50
 
 1102.1029
 
-93.60
+99.50
 
 1103.1199
 1919
 
-93.60
-93.60
+99.50
+99.50
 
 ex 1104.1919
 ex
@@ -118,10 +117,10 @@ ex
 ex
 3089
 
-93.60
-93.60
-87.80e
-59.30f
+99.50
+99.50
+88.40e
+58.40f
 
 1701.1100
 1200
@@ -137,7 +136,7 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 19 juin 2003 (RO 2003 1880).
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 sept. 2003 (RO 2003 3487).
 
 1
 
@@ -227,18 +226,18 @@ Fr.
 9010
 9099
 
-53.557
-10.507
-53.557
-10.507
+53.55g
+10.50g
+53.55g
+10.50g
 
 RS 632.10 annexe
 Pour fabriquer des glaces comestibles:
 Taux
 ex 0401.2010/2090
-3.60
+1.40
 ex 0401.3020
-21.90
+1.10
 L’intéressé renonce à son droit d’importer
 Fabrication de mayonnaise, sauces à salade ou produits similaires au sens
 1.05
@@ -270,8 +269,7 @@ Art. 3
 
 Abrogation du droit antérieur
 
-L’ordonnance du 14 mai 19763 sur les taux des contributions à l’exportation des
-produits agricoles de base est abrogée.
+L’ordonnance du 14 mai 19763 sur les taux des contributions à l’exportation des produits agricoles de base est abrogée.
 Art. 4
 
 Entrée en vigueur
