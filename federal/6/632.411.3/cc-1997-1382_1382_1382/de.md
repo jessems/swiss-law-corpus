@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20010701-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 632.411.3
 
-vom 28. Mai 1997 (Stand am 26. Juni 2001)
+vom 28. Mai 1997 (Stand am 28. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Zollgesetzes1
@@ -300,7 +300,8 @@ der Türkei; Protokoll B zum Abkommen;
 
 d.
 
-Abkommen vom 20. März 199215 zwischen den EFTA-Staaten und der Slowakischen Republik; Protokoll B zum Abkommen;
+Abkommen vom 20. März 199215 zwischen den EFTA-Staaten und der
+Slowakischen Republik; Protokoll B zum Abkommen;
 
 e.
 
@@ -309,11 +310,13 @@ Tschechischen Republik; Protokoll B zum Abkommen;
 
 f.
 
-Abkommen vom 17. September 199217 zwischen den EFTA-Staaten und Israel; Protokoll B zum Abkommen;
+Abkommen vom 17. September 199217 zwischen den EFTA-Staaten und
+Israel; Protokoll B zum Abkommen;
 
 g.
 
-Abkommen vom 10. Dezember 199218 zwischen den EFTA-Staaten und Rumänien; Protokoll B zum Abkommen;
+Abkommen vom 10. Dezember 199218 zwischen den EFTA-Staaten und
+Rumänien; Protokoll B zum Abkommen;
 
 h.
 
@@ -327,19 +330,21 @@ Protokoll B zum Abkommen;
 
 k.
 
-Abkommen vom 29. März 199321 zwischen den EFTA-Staaten und der Republik Bulgarien; Protokoll B zum Abkommen;
+Abkommen vom 29. März 199321 zwischen den EFTA-Staaten und der
+Republik Bulgarien; Protokoll B zum Abkommen;
 
-Fassung gemäss Ziff. I der V vom 15. Juni 2001 (AS 2001 1573).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3376).
 SR 0.632.31
 SR 0.632.401
 SR 0.632.401.3
 SR 0.632.317.631
 SR 0.632.317.411. Neue Fassung gemäss Prot. vom 19. April 1993 betreffend die
-Nachfolge der Slowakischen Republik im Abkommen zwischen den EFTA-Staaten und
-der CSFR (SR 0.632.317.411.11)
+Nachfolge der Slowakischen Republik im Abkommen zwischen den EFTA-Staaten
+und der CSFR (SR 0.632.317.411.11)
 SR 0.632.317.411. Neue Fassung gemäss Prot. vom 19. April 1993 betreffend die
-Nachfolge der Tschechischen Republik im Abkommen zwischen den EFTA-Staaten und
-der CSFR (SR 0.632.317.411.21)
+Nachfolge der Tschechischen Republik im Abkommen zwischen den EFTA-Staaten
+und der CSFR (SR 0.632.317.411.21)
 SR 0.632.314.491
 SR 0.632.316.631
 SR 0.632.316.491
@@ -358,7 +363,8 @@ und den Färöern; Protokoll Nr. 3 zum Abkommen;
 
 l.
 
-m. Abkommen vom 13. Juni 199523 zwischen den EFTA-Staaten und der Republik Slowenien; Protokoll B zum Abkommen;
+m. Abkommen vom 13. Juni 199523 zwischen den EFTA-Staaten und der
+Republik Slowenien; Protokoll B zum Abkommen;
 
 22
 23
@@ -378,7 +384,8 @@ m. Abkommen vom 13. Juni 199523 zwischen den EFTA-Staaten und der Republik Slowe
 n.
 
 Vereinbarung in Form eines Briefwechsels vom 13. Juni 199524 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Slowenien; Anhang II zur Vereinbarung;
+der Schweizerischen Eidgenossenschaft und der Republik Slowenien;
+Anhang II zur Vereinbarung;
 
 o.
 
@@ -388,7 +395,8 @@ Republik Estland; Protokoll B zum Abkommen;
 p.
 
 Vereinbarung in Form eines Briefwechsels vom 10. Mai 199626 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Estland über Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
+der Schweizerischen Eidgenossenschaft und der Republik Estland über
+Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
 
 q.
 
@@ -398,7 +406,8 @@ Republik Lettland; Protokoll B zum Abkommen;
 r.
 
 Vereinbarung in Form eines Briefwechsels vom 10. Mai 199628 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Lettland über Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
+der Schweizerischen Eidgenossenschaft und der Republik Lettland über
+Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
 
 s.
 
@@ -408,17 +417,19 @@ Republik Litauen; Protokoll B zum Abkommen;
 t.
 
 Vereinbarung in Form eines Briefwechsels vom 23. Mai 199630 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Litauen über Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
+der Schweizerischen Eidgenossenschaft und der Republik Litauen über
+Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
 
 u.
 
-Abkommen vom 19. Juni 199731 zwischen den EFTA-Staaten und dem Königreich Marokko; Protokoll B zum Abkommen;
+Abkommen vom 19. Juni 199731 zwischen den EFTA-Staaten und dem
+Königreich Marokko; Protokoll B zum Abkommen;
 
 v.
 
 Vereinbarung in Form eines Briefwechsels vom 19. Juni 199732 zwischen
-der Schweizerischen Eidgenossenschaft und dem Königreich Marokko über
-Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
+der Schweizerischen Eidgenossenschaft und und dem Königreich Marokko
+über Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
 w.
 
@@ -440,28 +451,49 @@ BBl 1999 1293
 
 Ausstellung von Ursprungsnachweisen
 
-34
-35
-36
-
 632.411.3
 
 x.
 
-Vereinbarung in Form eines Briefwechsels vom 30. November 199834 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
+Vereinbarung in Form eines Briefwechsels vom 30. November 199834 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen
+Behörde über Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
 y.
 
-Freihandelsabkommen vom 27. November 200035 zwischen den EFTA-Staaten und den Vereinigten Mexikanischen Staaten; Anhang I zum Abkommen;
+Freihandelsabkommen vom 27. November 200035 zwischen den EFTAStaaten und den Vereinigten Mexikanischen Staaten; Anhang I zum
+Abkommen;
 
 z.
 
 Landwirtschaftsabkommen vom 27. November 200036 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten;
-Anhang III zum Abkommen.
+Anhang III zum Abkommen;
+
+aa. Abkommen vom 21. Juni 200137 zwischen den EFTA-Staaten und der
+Republik Kroatien; Annex III zum Abkommen;
+ab. Vereinbarung in Form eines Briefwechsels vom 21. Juni 200138 zwischen
+der Schweizerischen Eidgenossenschaft und der Republik Kroatien über
+Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
+ac. Abkommen vom 21. Juni 200139 zwischen den EFTA-Staaten und dem
+Königreich Jordanien; Protokoll B zum Abkommen;
+ad. Vereinbarung in Form eines Briefwechsels vom 21. Juni 200140 zwischen
+der Schweizerischen Eidgenossenschaft und dem Königreich Jordanien über
+Abmachungen im Agrarbereich; Anhang III zur Vereinbarung.
+
+34
+35
+36
+37
+38
+39
+40
 
 BBl 1999 1331
 BBl 2001 1872
 BBl 2001 1938
+BBl ...
+BBl ...
+BBl ...
+BBl ...
 
 7
 
