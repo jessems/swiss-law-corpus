@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Verordnung vom 30. September 1991 über die eidgenössischen Jagdbanngebiete (VEJ)"
 short: "VEJ"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000901-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 922.31
 
 (VEJ)
-vom 30. September 1991 (Stand am 29. August 2000)
+vom 30. September 1991 (Stand am 24. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -37,10 +37,9 @@ Art. 2
 Bezeichnung
 
 1 Banngebiete sind die im Anhang 1 aufgezählten Objekte.
-2 Das
+2 Das Bundesinventar der eidgenössischen Jagdbanngebiete (Inventar) enthält für je-
 
-Bundesinventar der eidgenössischen Jagdbanngebiete (Inventar) enthält für
-jedes Banngebiet:
+des Banngebiet:
 a.
 
 eine kartographische Darstellung des Perimeters und eine Beschreibung des
@@ -81,7 +80,9 @@ Jagd
 
 Geringfügige Änderungen
 
-Das Eidgenössische Departement des Innern (Departement) ist befugt, im Einvernehmen mit den Kantonen die Grenzen der Perimeter sowie die übrigen Bestimmungen des Inventars gemäss Artikel 2 Absatz 2 geringfügig zu ändern.
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation4 (Departement) ist befugt, im Einvernehmen mit den Kantonen die Grenzen der
+Perimeter sowie die übrigen Bestimmungen des Inventars gemäss Artikel 2 Absatz 2
+geringfügig zu ändern.
 Art. 4
 
 Besondere Massnahmen bei der Aufhebung oder Abänderung
@@ -97,6 +98,8 @@ Artenschutz
 
 1 In den Banngebieten gelten folgende allgemeine Bestimmungen:
 
+4
+
 2
 
 a.
@@ -110,8 +113,7 @@ werden.
 
 c.
 
-Hunde sind im Wald an der Leine zu führen; vorbehalten sind besondere
-Bestimmungen nach Artikel 2 Absatz 2 und Artikel 9.
+Hunde sind im Wald an der Leine zu führen; vorbehalten sind besondere Bestimmungen nach Artikel 2 Absatz 2 und Artikel 9.
 
 d.
 
@@ -133,31 +135,30 @@ Gleitschirme) erlassen.
 
 g.
 
-Das Skifahren ausserhalb von markierten Pisten, Routen und Loipen ist
-verboten.
+Das Skifahren ausserhalb von markierten Pisten, Routen und Loipen ist verboten.
 
 h.
 
 Mit Ausnahme der Verwendung für land- und forstwirtschaftliche Zwecke
 sowie durch Organe der Wildhut ist es verboten, Alp- und Forststrassen zu
-befahren sowie Fahrzeuge jeglicher Art ausserhalb von Strassen, Wald- und
-Feldwegen zu benützen. Die Kantone können Ausnahmen vorsehen.
 
-i.
-
-Militärische Übungen mit scharfer oder Übungsmunition sind verboten. Vorbehalten ist die vertraglich geregelte Benützung besonderer Schiessplätze
-und militärischer Anlagen. Der Wachtdienst der Truppe mit geladener Waffe
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 
 Eidgenössische Jagdbanngebiete
 
 922.31
 
-sowie das Mitführen von Waffen bei Kontrollaufgaben des Festungswachtkorps und des Grenzwachtkorps sind zulässig.
-2 Die
+befahren sowie Fahrzeuge jeglicher Art ausserhalb von Strassen, Wald- und
+Feldwegen zu benützen. Die Kantone können Ausnahmen vorsehen.
+i.
 
-Durchführung von sportlichen Anlässen und sonstigen gesellschaftlichen
-Veranstaltungen ist nur zulässig, wenn dadurch das Schutzziel nicht beeinträchtigt
-werden kann. Die Veranstalter bedürfen einer kantonalen Bewilligung.
+Militärische Übungen mit scharfer oder Übungsmunition sind verboten. Vorbehalten ist die vertraglich geregelte Benützung besonderer Schiessplätze
+und militärischer Anlagen. Der Wachtdienst der Truppe mit geladener Waffe
+sowie das Mitführen von Waffen bei Kontrollaufgaben des Festungswachtkorps und des Grenzwachtkorps sind zulässig.
+
+2 Die Durchführung von sportlichen Anlässen und sonstigen gesellschaftlichen Ver-
+
+anstaltungen ist nur zulässig, wenn dadurch das Schutzziel nicht beeinträchtigt werden kann. Die Veranstalter bedürfen einer kantonalen Bewilligung.
 3 Weitergehende oder anderslautende Artenschutzmassnahmen nach Artikel 2 Ab-
 
 satz 2 dieser Verordnung bleiben vorbehalten.
@@ -165,18 +166,15 @@ Art. 6
 
 Schutz der Lebensräume
 
-1 Bund
+1 Bund und Kantone sorgen bei der Erfüllung ihrer Aufgaben dafür, dass die Schutz-
 
-und Kantone sorgen bei der Erfüllung ihrer Aufgaben dafür, dass die
-Schutzziele der Banngebiete nicht durch andere Nutzungen beeinträchtigt werden.
-Liegen im Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu
-entscheiden.
-
+ziele der Banngebiete nicht durch andere Nutzungen beeinträchtigt werden. Liegen
+im Einzelfall andere Interessen vor, ist anhand einer Interessenabwägung zu entscheiden.
 1bis Sind beim Vollzug durch den Bund andere Bundesbehörden als das Bundesamt
 
 für Umwelt, Wald und Landschaft (Bundesamt) zuständig, so wirkt dieses nach den
 Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 19974 mit.5
+21. März 19975 mit.6
 2 Die Banngebiete sind bei der Richt- und Nutzungsplanung zu berücksichtigen.
 3 In den Banngebieten ist der Erhaltung von Biotopen im Sinne von Artikel 18 Ab-
 
@@ -207,16 +205,11 @@ Markierung und Information
 1 Die Kantone sorgen für die Information der Jagdberechtigten und der Öffentlich-
 
 keit über die Banngebiete.
-2 Sie sorgen für die Markierung der Banngebiete im Gelände.
-3 An den wichtigsten Eingängen in die Banngebiete sowie bei besonders schutzwürdigen Lebensräumen innerhalb der Gebiete sind Hinweistafeln mit Angaben zum
-Schutzgebiet, zum Schutzziel und zu den wichtigsten Schutzmassnahmen anzubringen.
-
-4
 5
+6
 
 SR 172.010
-Eingefügt durch Ziff. II 20 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 20 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 3
 
@@ -224,19 +217,22 @@ Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 Jagd
 
+2 Sie sorgen für die Markierung der Banngebiete im Gelände.
+3 An den wichtigsten Eingängen in die Banngebiete sowie bei besonders schutzwürdigen Lebensräumen innerhalb der Gebiete sind Hinweistafeln mit Angaben zum
+Schutzgebiet, zum Schutzziel und zu den wichtigsten Schutzmassnahmen anzubringen.
+
 3. Abschnitt: Verhütung von Wildschaden
 Art. 8
-1 Die
+1 Die Kantone sorgen dafür, dass in den Banngebieten keine untragbaren Wildschä-
 
-Kantone sorgen dafür, dass in den Banngebieten keine untragbaren Wildschäden entstehen. Die natürliche Verjüngung der Wälder muss sichergestellt sein.
-
+den entstehen. Die natürliche Verjüngung der Wälder muss sichergestellt sein.
 2 Die Wildhüter der Banngebiete können auf Anordnung der kantonalen Fachstelle
 
 jederzeit Massnahmen gegen einzelne jagdbare Tiere ergreifen, welche erheblichen
 Schaden anrichten.
-3 In Banngebieten dürfen keine permanenten Wildfütterungen und Salzlecken ein-
+3 In Banngebieten dürfen keine permanenten Wildfütterungen und Salzlecken einge-
 
-gerichtet oder betrieben werden. Ausgenommen sind Ablenkfütterungen für Wildschweine.
+richtet oder betrieben werden. Ausgenommen sind Ablenkfütterungen für Wildschweine.
 4 Im übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wild-
 
 schäden.
@@ -258,44 +254,32 @@ Gebiete, in denen Regulierungsmassnahmen nur in Ausnahmefällen angeordnet werde
 
 b.
 
-Gebiete, in denen Bestände von Rehen, Gemsen, Rothirschen und
-Wildschweinen regelmässig reguliert oder reduziert werden können (partiell
-geschützte Gebiete).
+Gebiete, in denen Bestände von Rehen, Gemsen, Rothirschen und Wildschweinen regelmässig reguliert oder reduziert werden können (partiell geschützte Gebiete).
 
-3 Bevor
-
-in Gebieten mit integralem Schutz Regulierungsmassnahmen vorgesehen
+3 Bevor in Gebieten mit integralem Schutz Regulierungsmassnahmen vorgesehen
 werden, ist das Bundesamt anzuhören.
+4 Die Kantone erstellen für Gebiete mit partiellem Schutz Abschusspläne für die ein-
 
-4 Die Kantone erstellen
-
-für Gebiete mit partiellem Schutz Abschusspläne für die
-einzelnen Wildarten und geben diese dem Bundesamt bekannt. Grenzen Banngebiete
+zelnen Wildarten und geben diese dem Bundesamt bekannt. Grenzen Banngebiete
 verschiedener Kantone aneinander, so sind diese Pläne aufeinander abzustimmen.
-
-5 Die
-
-Verwendung von Hunden bei Bestandesregulierungen ist verboten, ausgenommen sind geprüfte Schweisshunde für die Nachsuche. Die Kantone können
-Ausnahmen gestatten.
-
-6 Die
-
-Kantone können zur Erfüllung dieser Pläne neben den Wildschutzorganen
-auch Jagdberechtigte beiziehen.
 
 4
 
-922.31
-
 Eidgenössische Jagdbanngebiete
 
+922.31
+
+5 Die Verwendung von
+
+Hunden bei Bestandesregulierungen ist verboten, ausgenommen sind geprüfte Schweisshunde für die Nachsuche. Die Kantone können Ausnahmen gestatten.
+6 Die Kantone können zur Erfüllung dieser Pläne neben den Wildschutzorganen
+
+auch Jagdberechtigte beiziehen.
 Art. 10
 
 Hegeabschüsse
 
-1 Die Wildschutzorgane der Banngebiete sind
-
-verpflichtet, kranke, schwache und
+1 Die Wildschutzorgane der Banngebiete sind verpflichtet, kranke, schwache und
 
 verletzte Tiere zu erlegen.
 2 Sie melden solche Abschüsse umgehend der kantonalen Fachstelle.
@@ -314,8 +298,8 @@ statten diese mit den Rechten der gerichtlichen Polizei nach Artikel 26 des Jagd
 
 Stellungnahme vorzulegen.
 5 Liegen Banngebiete in der Nähe der Landesgrenzen, sind auch die Grenzwächter
-
 mit den Aufgaben der Jagdpolizei zu betrauen.
+
 Art. 12
 
 Aufgaben
@@ -352,6 +336,12 @@ g.
 Organisation und Durchführung von Nachsuchen verletzter Tiere in den
 Banngebieten;
 
+5
+
+922.31
+
+Jagd
+
 h.
 
 Kontaktpflege, Information und Zusammenarbeit mit Vertretern der Gemeinden, der Land- und Forstwirtschaft, des Natur- und Landschaftsschutzes und
@@ -361,12 +351,6 @@ i.
 
 Vertretung der Interessen des Artenschutzes bei kommunalen und regionalen
 Richt- und Nutzungsplanungen, soweit sie Banngebiete betreffen;
-
-5
-
-922.31
-
-Jagd
 
 k.
 
@@ -378,7 +362,6 @@ Unterstützung von und Mitarbeit bei wissenschaftlichen Untersuchungen im
 Einvernehmen mit der kantonalen Fachstelle.
 
 2 Die kantonale Fachstelle kann den Wildhütern von sich aus oder auf Antrag des
-
 Bundesamtes weitere Aufgaben zuweisen.
 3 Die Wildhüter führen Diensttagebücher über die geleisteten Arbeiten.
 4 Über die Erfüllung dieser Aufgaben ist dem Bundesamt jährlich Bericht zu erstatten.
@@ -405,8 +388,7 @@ der Kosten für die Aufsicht in den Banngebieten.
 dauer von neun Monaten pro Jahr. Anrechenbar sind in der Regel:
 a.
 
-für alle Banngebiete bis 20 km2 Fläche: Jahreslohnkosten von 45 000
-Franken;
+für alle Banngebiete bis 20 km2 Fläche: Jahreslohnkosten von 45 000 Franken;
 
 b.
 
@@ -418,13 +400,15 @@ c.
 Verwaltungskosten von 10 Prozent der anrechenbaren Kosten nach den
 Buchstaben a und b.
 
-3 Der Bund kann darüber hinaus im Rahmen der bewilligten Kredite folgende Mass-
+3 Der Bund kann darüber hinaus im Rahmen der bewilligten Kredite folgende Massnahmen je nach Finanzkraft der Kantone mit Beiträgen von 30–50 Prozent unterstützen:
 
-nahmen je nach Finanzkraft der Kantone mit Beiträgen von 30–50 Prozent unterstützen:
 a.
 
-Grundausbildung und Ausrüstung sowie zeitweilige Verstärkung oder
-Aushilfe für die Wildhut;
+6
+
+Grundausbildung und Ausrüstung sowie zeitweilige Verstärkung oder Aushilfe für die Wildhut;
+
+Eidgenössische Jagdbanngebiete
 
 b.
 
@@ -436,25 +420,20 @@ Markierung der Banngebiete im Gelände.
 
 Art. 15
 
+922.31
+
 Wildschäden
 
 1 Der Bund vergütet den Kantonen je nach ihrer Finanzkraft 30–50 Prozent der Ko-
 
-sten für die Entschädigung von Wildschäden, die in einem Banngebiet oder inner6
-
-Eidgenössische Jagdbanngebiete
-
-922.31
-
-halb eines nach Artikel 2 Absatz 2 Buchstabe d bezeichneten Wildschadenperimeters
+sten für die Entschädigung von Wildschäden, die in einem Banngebiet oder innerhalb eines nach Artikel 2 Absatz 2 Buchstabe d bezeichneten Wildschadenperimeters
 entstanden sind.
 2 Der Bund kann sich an Aufwendungen zur Verhütung von Schäden mit 30–50 Pro-
 
 zent der Kosten beteiligen.
-3 Bei
+3 Bei der Vergütung sind die Aufwendungen für Verhütungsmassnahmen zu berück-
 
-der Vergütung sind die Aufwendungen für Verhütungsmassnahmen zu berücksichtigen.
-
+sichtigen.
 4 Wenn keine Massnahmen nach Artikel 8 oder 9 getroffen worden sind, werden
 
 keine Vergütungen geleistet.
@@ -474,7 +453,7 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. August 19816 über die eidgenössischen Banngebiete wird
+Die Verordnung vom 19. August 19817 über die eidgenössischen Banngebiete wird
 aufgehoben.
 Art. 19
 
@@ -482,7 +461,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1992 in Kraft.
 
-6
+7
 
 [AS 1981 1452, 1986 1440, 1988 517 Art. 20 Ziff. 3]
 
@@ -554,11 +533,12 @@ Anhang 2
 (Art. 2 Abs. 2 und 3)
 
 Eidgenössische Jagdbanngebiete
-Bundesinventar der eidgenössischen Jagdbanngebiete7
+Bundesinventar der eidgenössischen Jagdbanngebiete8
 
-7
+8
 
 10
 
-Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS veröffentlicht. Es kann bei der EDMZ, 3003 Bern, bezogen werden. Dies gilt auch für seine
-Änderungen (siehe AS 1994 1902, 2000 2119).
+Dieses Inventar wird als Sonderdruck herausgegeben und daher nicht in der AS
+veröffentlicht. Es kann beim BBL, Vertrieb Publikationen, 3003 Bern, bezogen werden
+(siehe AS 1994 1902, 2000 2119, 2002 4340 4341).

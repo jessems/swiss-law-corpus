@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF)"
 short: "OBAF"
 lang: "it"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20000901-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bandite federali
 922.31
 
 (OBAF)1
-del 30 settembre 1991 (Stato 29 agosto 2000)
+del 30 settembre 1991 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti l’articolo 11 della legge federale del 20 giugno 19862 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia);
@@ -80,12 +80,12 @@ Art. 3
 
 Modificazione
 
-D’intesa con i Cantoni, il Dipartimento federale dell’interno (Dipartimento) ha facoltà di arrecare lievi modificazioni sia ai limiti perimetrici sia alle altre disposizioni
-dell’inventario conformemente all’articolo 2 capoverso 2.
+D’intesa con i Cantoni, il Dipartimento federale dell’ambiente, dei trasporti,
+dell’energia e delle comunicazioni (Dipartimento)5 ha facoltà di arrecare lievi modificazioni sia ai limiti perimetrici sia alle altre disposizioni dell’inventario conformemente all’articolo 2 capoverso 2.
 Art. 4
 
-Provvedimenti particolari nel caso di soppressione o di
-modificazione di bandite
+Provvedimenti particolari nel caso di soppressione o
+di modificazione di bandite
 
 Nelle zone riaperte alla caccia i Cantoni provvedono affinché l’attività venatoria sia
 dapprima praticata con moderazione, e proseguita poi appieno soltanto dopo un periodo transitorio appropriato.
@@ -98,6 +98,7 @@ Protezione delle specie
 1 Nelle bandite vigono le seguenti disposizioni generali:
 
 4
+5
 
 2
 
@@ -134,17 +135,19 @@ g.
 
 è vietata l’attività sciatoria fuori delle strade, delle piste e degli itinerari segnalati;
 
+RS 170.512
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+922.31
+
+Bandite federali
+
 h.
 
 è vietato circolare su strade alpestri e forestali nonché impiegare veicoli fuori
 delle strade e dei percorsi agricoli o forestali, fatta eccezione per il loro uso
 da parte dei guardiacaccia oppure per lavori agricoli o selvocolturali. I Cantoni possono accordare altre eccezioni;
-
-RS 170.512
-
-922.31
-
-Bandite federali
 
 i.
 
@@ -170,7 +173,7 @@ in presenza.
 
 rale dell’ambiente, delle foreste e del paesaggio (Ufficio federale), la collaborazione
 di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del 21 marzo
-19975 sull’organizzazione del Governo e dell’Amministrazione.6
+19976 sull’organizzazione del Governo e dell’Amministrazione.7
 2 Nell’allestimento dei piani direttori e d’utilizzazione si terrà conto delle esigenze
 delle bandite.
 3 Nelle bandite va rivolta particolare attenzione alla conservazione dei biotopi a te-
@@ -196,15 +199,8 @@ protezione delle specie nel senso dell’articolo 2 capoverso 2 della presente o
 e degli articoli 18 e seguenti LPNP.
 5 La promozione di provvedimenti intesi alla protezione dei biotopi è retta dagli articoli 18 e seguenti LPNP.
 
-Art. 7
-
-Segnaletica e informazione
-
-1 I Cantoni provvedono ad informare in merito alle bandite il pubblico ed i titolari di
-
-una patente di caccia.
-5
 6
+7
 
 RS 172.010
 Introdotto dal n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
@@ -214,8 +210,15 @@ e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 
 922.31
 
+Art. 7
+
 Caccia
 
+Segnaletica e informazione
+
+1 I Cantoni provvedono ad informare in merito alle bandite il pubblico ed i titolari di
+
+una patente di caccia.
 2 Essi provvedono a segnalare in loco le bandite.
 3 Alle entrate principali delle bandite e nel caso di biotopi particolarmente degni di
 
@@ -250,6 +253,8 @@ dell’agricoltura, della protezione della natura, e del paesaggio e della conse
 della foresta.
 2 A tal fine vengono delimitate:
 
+4
+
 a.
 
 le zone nelle quali provvedimenti di regolazione possono essere ordinati solo
@@ -260,23 +265,16 @@ b.
 le zone nelle quali gli effettivi di caprioli, camosci, cervi nobili e cinghiali
 possono essere regolati o ridotti periodicamente (zone parzialmente protette).
 
-3 Prima di prendere provvedimenti di regolazione nelle zone integralmente protette
-
-dev’essere chiesto il parere dell’Ufficio federale7.
-
-7
-
-4
-
-Nuova espressione giusta il n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703).
-
 922.31
 
 Bandite federali
 
-4 Per le zone parzialmente protette i Cantoni allestiscono piani d’abbattimento concernenti le singole specie di selvaggina e li comunicano all’Ufficio federale. Se le
+3 Prima di prendere provvedimenti di regolazione nelle zone integralmente protette
+
+dev’essere chiesto il parere dell’Ufficio federale8.
+4 Per le zone parzialmente protette i Cantoni allestiscono piani d’abbattimento con-
+
+cernenti le singole specie di selvaggina e li comunicano all’Ufficio federale. Se le
 bandite di Cantoni diversi sono confinanti, i piani anzidetti vanno concordati reciprocamente.
 5 Nella regolazione degli effettivi è proibito l’impiego di cani, sempre che non si
 
@@ -315,6 +313,8 @@ Compiti
 
 1 Il servizio cantonale competente affida ai guardiacaccia i compiti seguenti:
 
+8
+
 a.
 
 esecuzione dei compiti di polizia della caccia secondo la legge sulla caccia;
@@ -331,6 +331,16 @@ d.
 
 delimitazione e segnaletica in loco delle bandite;
 
+Nuova espressione giusta il n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+
+5
+
+922.31
+
+Caccia
+
 e.
 
 informazione e sorveglianza dei visitatori delle bandite;
@@ -339,12 +349,6 @@ f.
 
 partecipazione alla pianificazione di provvedimenti preventivi dei danni causati dalla selvaggina e alla regolazione degli effettivi d’ungulati, come pure
 esecuzione di queste misure;
-
-5
-
-922.31
-
-Caccia
 
 g.
 
@@ -409,14 +413,14 @@ costi salariali annui supplementari, fino a 45 000 franchi, per le bandite con
 una superficie compresa tra 20 e 100 km2, proporzionalmente all’area che
 eccede i 20 km2;
 
+922.31
+
+Bandite federali
+
 c.
 
 spese amministrative pari al 10 per cento dei costi computabili secondo le
 lettere a e b.
-
-922.31
-
-Bandite federali
 
 3 Nei limiti dei crediti stanziati la Confederazione può inoltre sostenere i provvedi-
 
@@ -466,14 +470,14 @@ Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 agosto 19818 sulle bandite federali è abrogata.
+L’ordinanza del 19 agosto 19819 sulle bandite federali è abrogata.
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1992.
 
-8
+9
 
 [RU 1981 1452, 1986 1440; RS 922.01 art. 20 n. 3].
 
@@ -545,12 +549,12 @@ Appendice 2
 (art. 2 cpv. 2 e 3)
 
 Bandite federali
-Inventario federale delle bandite9
+Inventario federale delle bandite10
 
-9
+10
 
 10
 
 Questo inventario e le sue modificazioni, editi in forma di tiratura speciale, non sono
-pubblicati nella RU, né nella RS. Possono essere ottenuti presso l'EDMZ, 3003 Berna
-(v. RU 1994 1902, 2000 2119).
+pubblicati nella RU, né nella RS. Possono essere ottenuti presso l’UFCL, Distribuzione
+pubblicazioni, 3003 Berna (vedi RU 1994 1902, 2000 2119, 2002 4340 4341).
