@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)"
 short: "SVAG"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000401-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Bundesgesetz
 641.81
 
 (Schwerverkehrsabgabegesetz, SVAG)
-vom 19. Dezember 1997 (Stand am 9. Mai 2000)
+vom 19. Dezember 1997 (Stand am 19. Dezember 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24septies, 36quater, 36sexies der Bundesverfassung und
-Artikel 23 der Übergangsbestimmungen der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 11. September 19962,
+Artikel 23 der Übergangsbestimmungen der Bundesverfassung1,2
+nach Einsicht in die Botschaft des Bundesrates vom 11. September 19963,
 beschliesst:
 
 1. Abschnitt: Zweck und Geltungsbereich
@@ -58,10 +58,11 @@ Gegenstand
 Die Abgabe wird auf den im In- und Ausland immatrikulierten (in- und ausländischen) schweren Motorfahrzeugen und Anhängern für den Güter- oder den Personentransport erhoben.
 
 AS 2000 98
-[BS 1 3; AS 1971 905, 1994 1096 1101, 1999 741]. Den genannten Bestimmungen
-entsprechen heute die Art. 74, 84, 85 und 196 Ziff. 3 der BV vom 18. April 1999
-(SR 101).
+[BS 1 3; AS 1971 905, 1994 1096 1101, 1999 741]. Den genannten Bestimmungen entsprechen heute die Art. 74, 84, 85 und 196 Ziff. 12 der BV vom 18. April 1999 (SR 101).
 2
+Fassung gemäss Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999, in
+Kraft seit 1. Jan. 2001 (SR 740.1).
+3
 BBl 1996 V 521
 1
 
@@ -82,6 +83,9 @@ müssen einander gleichgestellt sein.
 2 Für den Personentransport wird die Abgabe pauschal erhoben. Sie beträgt höch-
 
 stens 5000 Franken pro Jahr. Der Bundesrat kann die Abgabe nach Fahrzeugkategorien abstufen.
+3 Für Fahrten im unbegleiteten kombinierten Verkehr besteht Anspruch auf eine
+
+pauschale Rückerstattung. Der Bundesrat regelt die Einzelheiten.4
 Art. 5
 
 Abgabepflichtige Personen
@@ -122,7 +126,16 @@ Tarif
 
 1 Der Bundesrat legt den Tarif der Abgabe wie folgt fest:
 
+4
+
 2
+
+Eingefügt durch Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999, in
+Kraft seit 1. Jan. 2001 (SR 740.1).
+
+Schwerverkehrsabgabegesetz
+
+641.81
 
 a.
 
@@ -133,12 +146,8 @@ b.
 
 Bei einer generellen Erhöhung des höchstzulässigen Gesamtgewichtes auf
 40 Tonnen beträgt der Tarif höchstens 3 Rappen. Der Bundesrat kann diesen
-
-Schwerverkehrsabgabegesetz
-
-641.81
-
 Tarif für Fahrzeuge mit einem höchstzulässigen Gesamtgewicht bis 28 Tonnen um höchstens einen Fünftel reduzieren.
+
 c.
 
 Bei emissionsabhängiger Ausgestaltung im Sinne von Artikel 6 Absatz 3 gilt
@@ -191,6 +200,14 @@ Vollzug
 1 Der Bundesrat regelt den Vollzug.
 2 Er kann die Kantone und private Organisationen beiziehen.
 
+3
+
+641.81
+
+Steuern
+
+3 Der Bund entrichtet den Kantonen Beiträge an Schwerverkehrskontrollen.5
+
 Art. 11
 
 Ermittlung der abgabepflichtigen Fahrleistung
@@ -198,15 +215,7 @@ Ermittlung der abgabepflichtigen Fahrleistung
 1 Die abgabepflichtige Person hat bei der Ermittlung der Fahrleistung mitzuwirken.
 2 Der Bundesrat kann den Einbau spezieller Geräte oder andere Hilfsmittel zur fäl-
 
-schungssicheren Erfassung der Fahrleistung vorschreiben. Die einzubauenden Ge-
-
-3
-
-641.81
-
-Steuern
-
-räte sollen nach Möglichkeit mit in der EU vorgeschriebenen Geräten interoperabel
+schungssicheren Erfassung der Fahrleistung vorschreiben. Die einzubauenden Geräte sollen nach Möglichkeit mit in der EU vorgeschriebenen Geräten interoperabel
 sein.
 3 Fehlen taugliche Angaben oder Unterlagen, so kann die Abgabe nach Ermessen
 veranlagt werden.
@@ -234,12 +243,13 @@ Besondere Verfahrensbestimmungen
 1
 
 Der Bundesrat kann Vorauszahlungen, Sicherheitsleistungen, Sicherungsmassnahmen und vereinfachte Verfahren vorsehen.
-2 Die Artikel 123 und 124 des Zollgesetzes vom 1. Oktober 19253 betreffend Siche-
+2 Die Artikel 123 und 124 des Zollgesetzes vom 1. Oktober 19256 betreffend Siche-
 
 rungsmassnahmen sind sinngemäss anwendbar.
 3 Die rechtskräftigen Verfügungen der Abgabeforderung sind vollstreckbaren ge-
 
-richtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes über Schuldbetreibung und Konkurs4 gleichgestellt.
+richtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes vom 11. April
+18897 über Schuldbetreibung und Konkurs gleichgestellt.
 Art. 15
 
 Verjährung
@@ -250,23 +260,26 @@ derjahres, in dem sie fällig geworden ist. Längere strafrechtliche Verjährung
 bleiben vorbehalten.
 2 Die Rückforderung verjährt innerhalb von fünf Jahren nach der Bezahlung der
 Nichtschuld.
-3 Die Verjährung wird durch jede Einforderungshandlung und jede Berichtigung
-durch die zuständige Behörde unterbrochen; sie steht still, solange die abgabepflichtige Person in der Schweiz nicht betrieben werden kann.
-4 In jedem Fall verjährt die Abgabeforderung nach 15 Jahren.
-
-3
-4
+5
+6
+7
 
 4
 
+Eingefügt durch Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999, in
+Kraft seit 1. Jan. 2001 (SR 740.1).
 SR 631.0
 SR 281.1
 
 Schwerverkehrsabgabegesetz
 
-Art. 16
-
 641.81
+
+3 Die Verjährung wird durch jede Einforderungshandlung und jede Berichtigung
+durch die zuständige Behörde unterbrochen; sie steht still, solange die abgabepflichtige Person in der Schweiz nicht betrieben werden kann.
+4 In jedem Fall verjährt die Abgabeforderung nach 15 Jahren.
+
+Art. 16
 
 Amtshilfe und Anzeigepflicht
 
@@ -280,7 +293,8 @@ mit dem Vollzug dieses Gesetzes betrauten Behörden auf Ersuchen alle erforderli
 sind verpflichtet, sie der für die Veranlagung zuständigen Behörde anzuzeigen.
 4 Die Gewährung der Amtshilfe in Strafsachen zwischen Bundes- und kantonalen
 
-Behörden richtet sich nach Artikel 30 des Verwaltungsstrafrechtsgesetzes5.
+Behörden richtet sich nach Artikel 30 des Bundesgesetzes vom 22. März 19748 über
+das Verwaltungsstrafrecht.
 Art. 17
 
 Erlass der Abgabe
@@ -306,15 +320,9 @@ Art. 19
 wiesen und verbleibt zu zwei Dritteln beim Bund.
 2 Der Bund verwendet seinen Anteil am Reinertrag vorab zur Finanzierung der Ei-
 
-senbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung6 sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
-3 Die Kantone verwenden ihren Anteil am Reinertrag vorab für den Ausgleich der
-
-von ihnen getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
-5
-6
+senbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesver8
 
 SR 313.0
-[AS 1999 741]. Siehe heute Art. 196 Ziff. 3 der BV vom 18. April 1999 (SR 101).
 
 5
 
@@ -322,6 +330,10 @@ SR 313.0
 
 Steuern
 
+fassung9 sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
+3 Die Kantone verwenden ihren Anteil am Reinertrag vorab für den Ausgleich der
+
+von ihnen getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
 4 Bei der Verteilung des Anteils der Kantone nach Absatz 1 sind die besonderen
 Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen. Im übrigen berechnet sich die Verteilung der Beiträge an die Kantone nach:
 
@@ -348,11 +360,12 @@ Gefährdung oder Hinterziehung der Abgabe
 
 1 Wer die Abgabe vorsätzlich hinterzieht oder gefährdet, sich oder einer anderen
 
-Person sonstwie einen unrechtmässigen Abgabevorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wer ungerechtfertigt eine Vergünstigung oder
-Rückerstattung erwirkt oder in einem Rückerstattungsgesuch unrichtige Angaben
-macht, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe oder des unrechtmässigen Vorteils bestraft. Bei fahrlässiger Begehung beträgt
-die Busse bis zum Dreifachen der hinterzogenen oder gefährdeten Abgabe oder des
-unrechtmässigen Vorteils. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes7. Die Mindestbusse beträgt 100 Franken.
+Person sonstwie einen unrechtmässigen Abgabevorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wer ungerechtfertigt eine Vergünstigung oder Rükkerstattung erwirkt oder in einem Rückerstattungsgesuch unrichtige Angaben macht,
+wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe
+oder des unrechtmässigen Vorteils bestraft. Bei fahrlässiger Begehung beträgt die
+Busse bis zum Dreifachen der hinterzogenen oder gefährdeten Abgabe oder des unrechtmässigen Vorteils. Vorbehalten bleiben die Artikel 14–16 des Bundesgesetzes
+vom 22. März 197410 über das Verwaltungsstrafrecht. Die Mindestbusse beträgt 100
+Franken.
 2 Kann der gefährdete oder hinterzogene Abgabebetrag nicht genau ermittelt werden,
 
 so wird er geschätzt.
@@ -364,32 +377,31 @@ Art. 21
 
 Andere strafbare Handlungen
 
-Die Artikel 14–17 des Verwaltungsstrafrechtsgesetzes8 sind auch im kantonalen
-Verfahren anwendbar.
+Die Artikel 14–17 des Bundesgesetzes vom 22. März 197411 über das Verwaltungsstrafrecht sind auch im kantonalen Verfahren anwendbar.
+9
+10
+11
+
+6
+
+[AS 1999 741]. Siehe heute Art. 196 Ziff. 12 der BV vom 18. April 1999 (SR 101).
+SR 313.0
+SR 313.0
+
+Schwerverkehrsabgabegesetz
+
 Art. 22
+
+641.81
 
 Strafverfolgung
 
 1 Die Strafverfolgung und Beurteilung von Widerhandlungen, die inländische Fahr-
 
 zeuge betreffen, ist Sache der Kantone.
+2 Widerhandlungen, die ausländische Fahrzeuge betreffen, werden nach dem Bun-
 
-7
-8
-
-6
-
-SR 313.0
-SR 313.0
-
-Schwerverkehrsabgabegesetz
-
-641.81
-
-2 Widerhandlungen, die ausländische Fahrzeuge betreffen, werden nach dem Ver-
-
-waltungsstrafrechtsgesetz9 durch die Eidgenössische Zollverwaltung verfolgt und
-beurteilt.
+desgesetzes vom 22. März 197412 über das Verwaltungsstrafrecht durch die Eidgenössische Zollverwaltung verfolgt und beurteilt.
 Art. 23
 
 Rechtsmittel
@@ -406,8 +418,9 @@ werden.
 an die Eidgenössische Zollrekurskommission.
 4 Im übrigen richtet sich das Beschwerdeverfahren nach den Bestimmungen über die
 
-Bundesrechtspflege, insbesondere nach dem Verwaltungsverfahrensgesetz10 und
-dem Bundesrechtspflegegesetz11.
+Bundesrechtspflege, insbesondere nach dem Bundesgesetz vom 20. Dezember
+196813 über das Verwaltungsverfahren und dem Bundesrechtspflegegesetz vom
+16. Dezember 194314.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -416,28 +429,22 @@ Aufhebung bisherigen Rechts
 
 1 Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfas-
 
-sung12 wird, gestützt auf dessen Absatz 8, verzichtet.
-2 Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 199413 wird mit dem Inkrafttreten des Gesetzes aufgehoben.
+sung15 wird, gestützt auf dessen Absatz 8, verzichtet.
+2 Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 199416 wird mit dem Inkrafttreten des Gesetzes aufgehoben.
 
 Art. 25
 
 Übergangsbestimmung
 
 Bis zum Inkrafttreten einer Verfassungsgrundlage für die Abgabeverwendung im
-Sinn von Artikel 19 Absatz 2 wird der Ertrag der Abgabe nach Vorgabe von Artikel 36quater der Bundesverfassung14 verwendet.
-Art. 26
+Sinn von Artikel 19 Absatz 2 wird der Ertrag der Abgabe nach Vorgabe von Artikel 36quater der Bundesverfassung17 verwendet.
 
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-9
-10
-11
 12
 13
 14
+15
+16
+17
 
 SR 313.0
 SR 172.021
@@ -450,18 +457,26 @@ SR 741.71
 7
 
 641.81
-Datum des Inkrafttretens: 1. Januar 200115
-Artikel 11 Absatz 2: 1. Februar 200016
-Artikel 23: 1. April 200017
 
-15
-16
-17
+Art. 26
+
+Steuern
+
+Referendum und Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 200118
+Artikel 11 Absatz 2: 1. Februar 200019
+Artikel 23: 1. April 200020
+
+18
+19
+20
 
 8
 
 Abs. 1 der V vom 6. März 2000 (AS 2000 1169)
 BRB vom 23. Dez. 1999 (AS 2000 105)
 Abs. 2 der V vom 6. März 2000 (AS 2000 1169)
-
-Steuern
