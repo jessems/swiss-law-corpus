@@ -4,8 +4,8 @@ sr: "120.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/451"
 title: "Ordinanza del 7 novembre 2001 concernente l'estensione degli obblighi di informazione e del diritto di comunicazione di autorità, servizi e organizzazioni a tutela della sicurezza interna ed esterna"
 lang: "it"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/451/20011108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-451-20011108-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/451/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-451-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente l’estensione degli obblighi di informazione
 e del diritto di comunicazione di autorità, servizi
 e organizzazioni a tutela della sicurezza interna ed esterna
-del 7 novembre 2001 (Stato 18 dicembre 2002)
+del 7 novembre 2001 (Stato 14 gennaio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 13 capoverso 3 della legge federale del 21 marzo 19971 sulle misure
@@ -29,11 +29,16 @@ della legge, ogni informazione necessaria all’adempimento dei loro compiti.
 
 nicare spontaneamente alle autorità preposte alla sicurezza dello Stato le loro constatazioni per esame, quando ravvisano un nesso con presunte mire terroristiche.
 Art. 2
-La presente ordinanza entra in vigore l’8 novembre 2001 ed è valida fino al 31 dicembre 2002.
+1 La presente ordinanza entra in vigore l’8 novembre 2001 ed è valida fino al 31 di-
+
+cembre 2002.
+2 La validità della presente ordinanza è prorogata fino al 31 dicembre 2003.2
 
 RU 2001 3039
 1
 RS 120
+2
+Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 1).
 
 1
 

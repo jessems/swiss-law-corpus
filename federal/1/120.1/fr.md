@@ -4,8 +4,8 @@ sr: "120.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/451"
 title: "Ordonnance du 7 novembre 2001 concernant l'extension du devoir de renseigner et du droit de communiquer d'autorités, d'offices et d'organisations visant à garantir la sécurité intérieure et extérieure"
 lang: "fr"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/451/20011108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-451-20011108-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/451/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-451-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernant l’extension du devoir de renseigner
 et du droit de communiquer d’autorités, d’offices
 et d’organisations visant à garantir la sécurité
 intérieure et extérieure
-du 7 novembre 2001 (Etat le 18 décembre 2001)
+du 7 novembre 2001 (Etat le 14 janvier 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 13, al. 3, de la loi fédérale du 21 mars 1997 instituant des mesures visant au
@@ -36,12 +36,15 @@ vérification, annoncer spontanément des constatations aux organes chargés de 
 protection de l’Etat s’ils décèlent un lien avec des menées terroristes présumées.
 
 Art. 2
-La présente ordonnance entre en vigueur le 8 novembre 2001 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 8 novembre 2001 et a effet jusqu’au
 31 décembre 2002.
+2 Sa validité est prorogée jusqu’au 31 décembre 2003.2
 
 RO 2001 3039
 1
 RS 120
+2
+Introduit par le ch. I de l'O du 9 déc. 2002 (RO 2003 1)
 
 1
 
