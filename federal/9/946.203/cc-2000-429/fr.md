@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2001-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20010412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20010412-fr-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20011201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20011201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures à l’encontre des Taliban
 
 946.203
 
-du 2 octobre 2000 (Etat le 15 mai 2001)
+du 2 octobre 2000 (Etat le 22 janvier 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution fédérale1,
@@ -103,16 +103,17 @@ Art. 3
 
 Gel des avoirs et trafic des paiements
 
-1 Les avoirs appartenant aux ou contrôlés par les Taliban sont gelés. Sont visées les
+1 Les avoirs appartenant aux personnes physiques et morales citées à l’annexe 2 ou
 
-personnes physiques et les personnes morales citées à l’annexe 2.
+contrôlés par ces dernières sont gelés.10
 2 Il est interdit de fournir des fonds aux personnes physiques et morales citées à
-
 l’annexe 2 ou d’en mettre, directement ou indirectement, à leur disposition.
 3 Le seco peut exempter les paiements liés à des projets en faveur de la démocratisation ou à des activités humanitaires des interdictions prescrites aux al. 1 et 2.
-4 Des versements prélevés sur des comptes bloqués et des transferts de biens en capital gelés peuvent être autorisés à titre exceptionnel s’ils servent à protéger des intérêts suisses. Le seco se prononce sur ces exceptions après avoir consulté la Direction
-politique du DFAE et l’Administration fédérale des finances.
+4 Des versements prélevés sur des comptes bloqués et des transferts de biens en ca-
 
+pital gelés peuvent être autorisés à titre exceptionnel s’ils servent à protéger des intérêts suisses ou à prévenir des cas de rigueur. Le seco se prononce sur ces exceptions
+après avoir consulté la Direction politique du DFAE et l’Administration fédérale des
+finances.11
 Art. 4
 
 Déclaration obligatoire
@@ -120,24 +121,29 @@ Déclaration obligatoire
 1 Quiconque détient ou gère des avoirs dont il faut admettre qu’ils tombent sous le
 
 coup du gel des avoirs défini à l’art. 3, al. 1, doit les déclarer sans délai au seco.
-2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et le montant des
-avoirs gelés.
 
 7
 8
 9
+10
+11
 
 2
 
 Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
 Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
 Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
+Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001 (RO 2002 155).
+Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001 (RO 2002 155).
 
 Mesures à l'encontre des Taliban (Afghanistan)
 
-Art. 4a10
-
 946.203
+
+2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et le montant des
+avoirs gelés.
+
+Art. 4a12
 
 Entrée en Suisse et transit
 
@@ -170,19 +176,13 @@ Taliban: les «Taliban», «Talebans» ou «Mouvement Islamique Taliban», y
 compris les sociétés, entreprises, établissements et corporations qui sont leur
 propriété ou qu’ils contrôlent;
 
-b.
-
-Avoirs: tous les avoirs financiers et profits économiques de quelque nature
-que ce soit, y compris les ressources financières tirées notamment de biens
-appartenant aux Taliban ou contrôlées directement ou indirectement par
-eux, notamment les biens en capital, y compris l’argent liquide, les chèques,
-les créances monétaires, les lettres de change, les mandats ou autres moyens
-de paiement, les dépôts, les créances et reconnaissances de dette, les titres et
-titres de dette, les certificats de titres, les obligations, les titres de créances,
-les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
-les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
-des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
-
+b.13 Avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
+créances monétaires, les lettres de change, les mandats ou autres moyens de
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
+options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
+ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
+de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
+fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 c.
 
 Gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -198,10 +198,11 @@ Dispositions pénales
 sera puni des arrêts ou d’une amende de 500 000 francs au plus.
 2 En cas d’infraction par négligence, l’amende sera de 50 000 francs au plus.
 3 La tentative est punissable.
-4 L’action pénale se prescrit par cinq ans.
-10
+12
+13
 
 Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
+Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001 (RO 2002 155).
 
 3
 
@@ -209,14 +210,15 @@ Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
 
 Commerce extérieur
 
-5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif 11 est applicable. Le
+4 L’action pénale se prescrit par cinq ans.
+5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif 14 est applicable. Le
 seco est chargé de la poursuite et du jugement des infractions.
 6 Il peut notamment saisir ou confisquer les marchandises visées à l’art. 1 ainsi que
 les véhicules ou tout autre moyen de transport servant à leur acheminement.
 7 S’il y a simultanément violation des dispositions de la présente ordonnance et de
-celles de la loi fédérale du 1er octobre 1925 sur les douanes12, de la loi fédérale du
-13 décembre 1996 sur le matériel de guerre13, ou de la loi du 13 décembre 1996 sur
-le contrôle des biens14, seules les dispositions pénales de la loi en question sont applicables, à l’exception des infractions aux déclarations obligatoires prévues à l’art.
+celles de la loi fédérale du 1er octobre 1925 sur les douanes15, de la loi fédérale du
+13 décembre 1996 sur le matériel de guerre16, ou de la loi du 13 décembre 1996 sur
+le contrôle des biens17, seules les dispositions pénales de la loi en question sont applicables, à l’exception des infractions aux déclarations obligatoires prévues à l’art.
 4 de la présente ordonnance.
 
 Art. 7
@@ -252,10 +254,10 @@ poursuite judiciaire sont aussi habilitées à fournir des renseignements aux au
 étrangères et à l’Organisation des Nations Unies, conformément à l’art. 7, al. 2,
 lorsque l’autorité requérante:
 
-11
-12
-13
 14
+15
+16
+17
 
 4
 
@@ -268,9 +270,6 @@ b.
 
 est tenue au secret de fonction;
 
-c.
-
-confirme que les renseignements obtenus ne seront utilisés dans une procédure pénale que dans les cas où l’entraide judiciaire internationale ne serait
 RS 313.0
 RS 631.0
 RS 514.51
@@ -280,8 +279,12 @@ Mesures à l'encontre des Taliban (Afghanistan)
 
 946.203
 
+c.
+
+confirme que les renseignements obtenus ne seront utilisés dans une procédure pénale que dans les cas où l’entraide judiciaire internationale ne serait
 pas exclue en raison de la nature de l’infraction; le seco décide en accord
 avec l’Office fédéral de la Justice;
+
 d.
 
 donne l’assurance que les renseignements obtenus seront uniquement utilisés à des fins conformes à celles de la présente ordonnance et ne seront pas
@@ -291,7 +294,7 @@ e.
 
 assure la réciprocité.
 
-2 La loi du 20 mars 1981 sur l’entraide pénale internationale15 est réservée. Les vio-
+2 La loi du 20 mars 1981 sur l’entraide pénale internationale18 est réservée. Les vio-
 
 lations de l’embargo ne constituent pas des infractions à des mesures monétaires,
 économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
@@ -307,7 +310,7 @@ qu’aux fins de l’exécution de la présente ordonnance.
 2 L’utilisation de ces renseignements dans une autre procédure pénale est réservée
 pour autant que des éléments concrets permettent de présumer qu’ils peuvent apporter des éclaircissements dans cette procédure.
 
-Art. 1016
+Art. 1019
 
 Adaptation des annexes et prolongation de la durée de validité
 
@@ -319,8 +322,8 @@ Entrée en vigueur et durée de validité
 La présente ordonnance entre en vigueur le 3 octobre 2000 et a effet jusqu’au
 3 octobre 2002.
 
-15
-16
+18
+19
 
 RS 351.1
 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
@@ -353,16 +356,16 @@ AFGHAN AIR FORCE.
 
 Mesures à l'encontre des Taliban (Afghanistan)
 
-Annexe 217
+Annexe 220
 (art. 3, al. 1 et 2 et art. 4)
 
 Personnes physiques et personnes morales soumises
 aux sanctions financières
 
-17
+20
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 11 avril 2001 (RO 2001 1353). Non publiée
-au RO, cette annexe ne figure pas dans le présent recueil. Le tiré à part peut être obtenu
+Nouvelle teneur selon le ch. II de l’O du 30 nov. 2001 (RO 2002 155). Non publiée au
+RO, cette annexe ne figure pas dans le présent recueil. Le tiré à part peut être obtenu
 auprès du seco, secteur Politique de contrôle à l’exportation et sanctions,
 Effingerstrasse 1, 3003 Berne. L’annexe peut également être consultée à l’adresse
 internet qui suit: http://www.seco-admin.ch
@@ -374,7 +377,7 @@ Seule la version imprimée fait foi.
 
 Commerce extérieur
 
-Annexe 318
+Annexe 321
 (art. 2, al. 1bis)
 
 Points d’entrée et aires d’atterrissage en Afghanistan
@@ -388,8 +391,8 @@ Andkhvoy
 Lat:
 Long:
 
-36° 56' 00" N
-65° 05' 00" E
+36° 56’ 00" N
+65° 05’ 00" E
 
 BAMYAN/
 Bamyan
@@ -397,8 +400,8 @@ Bamyan
 Lat:
 Long:
 
-34° 49' N
-67° 49' E
+34° 49’ N
+67° 49’ E
 
 BOST/
 Bost
@@ -406,8 +409,8 @@ Bost
 Lat:
 Long:
 
-31° 33' N
-64° 22' E
+31° 33’ N
+64° 22’ E
 
 CHAKHCHARAN/
 Chakhcharan
@@ -415,8 +418,8 @@ Chakhcharan
 Lat:
 Long:
 
-34° 32' N
-65° 16' E
+34° 32’ N
+65° 16’ E
 
 FARAH/
 Farah
@@ -424,8 +427,8 @@ Farah
 Lat:
 Long:
 
-32°20' N
-62° 06' E
+32°20’ N
+62° 06’ E
 
 *GHAZNI/
 Ghazni
@@ -433,8 +436,8 @@ Ghazni
 Lat:
 Long:
 
-33° 32' 00" N
-68° 25' 00" E
+33° 32’ 00" N
+68° 25’ 00" E
 
 *GORDEZ/
 Gordez
@@ -442,8 +445,8 @@ Gordez
 Lat:
 Long:
 
-33° 36' 00" N
-69° 06' 00" E
+33° 36’ 00" N
+69° 06’ 00" E
 
 HERAT/
 Herat
@@ -451,8 +454,8 @@ Herat
 Lat:
 Long:
 
-34° 12' 58" N
-62° 13' 35" E
+34° 12’ 58" N
+62° 13’ 35" E
 
 JALALABAD/
 Jalalabad
@@ -460,8 +463,8 @@ Jalalabad
 Lat:
 Long:
 
-34° 23' 50" N
-70° 29' 42" E
+34° 23’ 50" N
+70° 29’ 42" E
 
 KABUL/
 Kabul
@@ -469,8 +472,8 @@ Kabul
 Lat:
 Long:
 
-34° 34' 08" N
-69° 12' 54" E
+34° 34’ 08" N
+69° 12’ 54" E
 
 KANDAHAR/
 Kandahar
@@ -478,8 +481,8 @@ Kandahar
 Lat:
 Long:
 
-31° 30' 16" N
-65° 50' 41" E
+31° 30’ 16" N
+65° 50’ 41" E
 
 KHOST/
 Khost
@@ -487,8 +490,8 @@ Khost
 Lat:
 Long:
 
-33° 21' N
-69° 57' E
+33° 21’ N
+69° 57’ E
 
 KUNDUZ/
 Kunduz
@@ -496,8 +499,8 @@ Kunduz
 Lat:
 Long:
 
-36° 39' 45" N
-68° 54' 40" E
+36° 39’ 45" N
+68° 54’ 40" E
 
 MAIMAMA/
 Maimama
@@ -505,8 +508,8 @@ Maimama
 Lat:
 Long:
 
-35° 56' N
-64° 45' E
+35° 56’ N
+64° 45’ E
 
 MAZAR-I-SHARIF/
 Mazar
@@ -514,8 +517,8 @@ Mazar
 Lat:
 Long:
 
-36° 42' 15" N
-67° 12' 30" E
+36° 42’ 15" N
+67° 12’ 30" E
 
 QALA-I-NAW/
 Qala-I-Naw
@@ -523,10 +526,10 @@ Qala-I-Naw
 Lat:
 Long:
 
-35° 00' N
-63° 10' E
+35° 00’ N
+63° 10’ E
 
-18
+21
 
 8
 
@@ -546,8 +549,8 @@ Sheberghan
 Lat:
 Long:
 
-36° 40' N
-65° 55' E
+36° 40’ N
+65° 55’ E
 
 *SHINDAND/
 Shindand
@@ -555,8 +558,8 @@ Shindand
 Lat:
 Long:
 
-33° 23' 24" N
-62° 15' 21" E
+33° 23’ 24" N
+62° 15’ 21" E
 
 *TALOQAN/
 Taloqan
@@ -564,8 +567,8 @@ Taloqan
 Lat:
 Long:
 
-36° 50' 00" N
-69° 30' 00" E
+36° 50’ 00" N
+69° 30’ 00" E
 
 TEREEN/
 Tereen
@@ -573,8 +576,8 @@ Tereen
 Lat:
 Long:
 
-32° 37' N
-65° 52' E
+32° 37’ N
+65° 52’ E
 
 ZARANJ/
 Zaranj
@@ -582,8 +585,8 @@ Zaranj
 Lat:
 Long:
 
-31° 06' N
-61° 56' E
+31° 06’ N
+61° 56’ E
 
 Note: * Ces coordonnées se réfèrent à la ville la plus proche plutôt
 qu’à l’aéroport.

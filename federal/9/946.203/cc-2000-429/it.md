@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2001-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20010412/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20010412-it-pdf-a.pdf"
+version: "2001-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20011201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20011201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei Taliban (Afghanistan)
 
 946.203
 
-del 2 ottobre 2000 (Stato 15 maggio 2001)
+del 2 ottobre 2000 (Stato 22 gennaio 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -102,18 +102,18 @@ Art. 3
 
 Blocco degli averi e del traffico dei pagamenti
 
-1 Gli averi appartenenti al Taliban o controllati dai Taliban sono bloccati. Le per-
+1 Gli averi appartenenti alle persone fisiche e giuridiche menzionate nell’allegato 2 o
 
-sone fisiche e giuridiche colpite da questo blocco sono menzionate nell’allegato 2.
+controllati da queste ultime sono bloccati.10
 2 È vietato trasferire fondi alle persone fisiche e giuridiche menzionate nell’allegato
-
 2 o metterne, direttamente o indirettamente, a loro disposizione.
 3 Il Seco può esentare i pagamenti per progetti di democratizzazione o attività uma-
 
 nitarie dai divieti di cui ai capoversi 1 e 2.
 4 Prelievi da conti bloccati e trasferimenti di valori patrimoniali bloccati possono
-essere eccezionalmente autorizzati se servono a tutelare interessi svizzeri. Il Seco si
-pronuncia su queste eccezioni dopo aver consultato la Direzione politica del Dipartimento federale degli affari esteri e l’Amministrazione federale delle finanze.
+essere eccezionalmente autorizzati se servono a tutelare interessi svizzeri o a prevenire casi di rigore. Il Seco si pronuncia su queste eccezioni dopo aver consultato la
+Direzione politica del Dipartimento federale degli affari esteri e l’Amministrazione
+federale delle finanze.11
 
 Art. 4
 
@@ -129,16 +129,20 @@ degli averi bloccati.
 7
 8
 9
+10
+11
 
 2
 
 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
 
 Provvedimenti nei confronti dei Taliban (Afghanistan)
 
-Art. 4a10
+Art. 4a12
 
 946.203
 
@@ -171,16 +175,10 @@ a.
 Taliban: i «Taliban», «Talibani» o «Islamic Movement of Taliban», compresi società, imprese, stabilimenti, enti e sottogruppi di loro proprietà o
 sotto il loro controllo;
 
-b.
-
-averi: tutti gli averi finanziari e gli utili economici di qualsiasi natura,
-comprese le risorse finanziarie derivanti in particolare da beni appartenenti ai Taliban o controllati direttamente o indirettamente da essi, segnatamente valori patrimoniali, compresi denaro contante, assegni, crediti
-monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti
-e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri
-impegni finanziari; accrediti, polizze di carico, contratti di assicurazione,
-documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e
-qualsiasi altro strumento di finanziamento delle esportazioni;
-
+b.13 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
+dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
+diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento
+di finanziamento delle esportazioni;
 c.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -197,12 +195,16 @@ nito con l’arresto o con la multa fino a 500 000 franchi.
 2 In caso di infrazione colposa il massimo della multa è di 50 000 franchi.
 3 Il tentativo è punibile.
 4 L’azione penale si prescrive in cinque anni.
-5 La legge federale del 22 marzo 197411 sul diritto penale amministrativo è applicabile. Il Seco è incaricato di perseguire e giudicare le infrazioni.
+5 La legge federale del 22 marzo 197414 sul diritto penale amministrativo è applicabile. Il Seco è incaricato di perseguire e giudicare le infrazioni.
+6 Il Seco può sequestrare o confiscare le merci di cui all’articolo 1 nonché i veicoli o
+gli altri mezzi impiegati per il trasporto delle stesse.
 
-10
-11
+12
+13
+14
 
 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
 RS 313.0
 
 3
@@ -211,12 +213,10 @@ RS 313.0
 
 Commercio con l’estero
 
-6 Il Seco può sequestrare o confiscare le merci di cui all’articolo 1 nonché i veicoli o
-gli altri mezzi impiegati per il trasporto delle stesse.
 7 Se vi è violazione simultanea delle disposizioni della presente ordinanza e di
-quelle della legge federale del 1° ottobre 192512 sulle dogane, della legge federale
-del 13 dicembre 199613 sul materiale bellico o della legge federale del 13 dicembre
-199614 sul controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni penali della legge in questione, fatte salve le infrazioni alle dichiarazioni
+quelle della legge federale del 1° ottobre 192515 sulle dogane, della legge federale
+del 13 dicembre 199616 sul materiale bellico o della legge federale del 13 dicembre
+199617 sul controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni penali della legge in questione, fatte salve le infrazioni alle dichiarazioni
 obbligatorie di cui all’articolo 4 della presente ordinanza.
 
 Art. 7
@@ -250,9 +250,9 @@ e delle Nazioni Unite
 possono parimenti fornire informazioni alle autorità estere competenti o alle Nazioni
 Unite, conformemente all’articolo 7 capoverso 2, se il servizio richiedente:
 
-12
-13
-14
+15
+16
+17
 
 4
 
@@ -272,11 +272,13 @@ di reato in questione; il Seco decide d’intesa con l’Ufficio federale di giu
 
 d.
 
-garantisce che i dati ottenuti saranno utilizzati esclusivamente per provvedimenti conformemente alla presente ordinanza e non saranno trasmessi a terzi; e
+garantisce che i dati ottenuti saranno utilizzati esclusivamente per provvedimenti conformemente alla presente ordinanza e non saranno trasmessi a
+terzi; e
 
 e.
 
 garantisce la reciprocità.
+
 RS 631.0
 RS 514.51
 RS 946.202
@@ -285,9 +287,9 @@ Provvedimenti nei confronti dei Taliban (Afghanistan)
 
 946.203
 
-2 La legge del 20 marzo 198115 sull’assistenza in materia penale (AIMP) rimane sal-
+2 La legge del 20 marzo 198118 sull’assistenza in materia penale (AIMP) rimane
+salva. Le violazioni dell’embargo non costituiscono infrazioni a provvedimenti monetari, economici o commerciali ai sensi dell’articolo 3 capoverso 3 AIMP.
 
-va. Le violazioni dell’embargo non costituiscono infrazioni a provvedimenti monetari, economici o commerciali ai sensi dell’articolo 3 capoverso 3 AIMP.
 Art. 9
 
 Utilizzazione delle informazioni
@@ -299,7 +301,7 @@ zione della presente ordinanza.
 
 purché elementi concreti permettano di presumere che essi apportino chiarimenti in
 questo procedimento.
-Art. 1016
+Art. 1019
 
 Aggiornamento degli allegati e proroga della durata di validità
 
@@ -312,8 +314,8 @@ Entrata in vigore e durata di validità
 La presente ordinanza entra in vigore il 3 ottobre 2000 e ha effetto sino al 3 ottobre
 2002.
 
-15
-16
+18
+19
 
 RS 351.1
 Nuovo testo giusta il n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
@@ -346,19 +348,19 @@ AFGHAN AIR FORCE.
 
 Provvedimenti nei confronti dei Taliban (Afghanistan)
 
-Allegato 217
+Allegato 220
 (art. 3 cpv. 1 e 2 nonché art. 4)
 
 Persone fisiche e giuridiche contro le quali sono dirette
 le sanzioni finanziarie
 
-17
+20
 
-Nuovo testo giusta il n. II cpv. 1 dell’O dell’11 apr. 2001 (RU 2001 1353). Il testo del
-presente allegato non è pubblicato nella RU. L’estratto è ottenibile presso il Seco, settore
-Politica di controllo delle esportazioni e sanzioni, Effingerstrasse 1, 3003 Berna.
-L’allegato può essere consultato anche su Internet: http://www.seco-admin.ch. Fa fede
-soltanto la versione stampata.
+Nuovo testo giusta il n. II dell’O del 30 nov. 2001 (RU 2002 155). Il testo del presente
+allegato non è pubblicato nella RU. L’estratto è ottenibile presso il Seco, settore Politica
+di controllo delle esportazioni e sanzioni, Effingerstrasse 1, 3003 Berna. L’allegato può
+essere consultato anche su Internet: http://www.seco-admin.ch. Fa fede soltanto la
+versione stampata.
 
 7
 
@@ -366,7 +368,7 @@ soltanto la versione stampata.
 
 Commercio con l’estero
 
-Allegato 318
+Allegato 321
 (art. 2 cpv. 1bis)
 
 Posti di frontiera e aree d’atterraggio in Afghanistan
@@ -380,8 +382,8 @@ Andkhvoy
 Lat:
 Long:
 
-36º 56' 00" N
-65º 05' 00" E
+36º 56’ 00" N
+65º 05’ 00" E
 
 BAMYAN/
 Bamyan
@@ -389,8 +391,8 @@ Bamyan
 Lat:
 Long:
 
-34º 49' N
-67º 49' E
+34º 49’ N
+67º 49’ E
 
 BOST/
 Bost
@@ -398,8 +400,8 @@ Bost
 Lat:
 Long:
 
-31º 33' N
-64º 22' E
+31º 33’ N
+64º 22’ E
 
 CHAKHCHARAN/
 Chakhcharan
@@ -407,8 +409,8 @@ Chakhcharan
 Lat:
 Long:
 
-34º 32' N
-65º 16' E
+34º 32’ N
+65º 16’ E
 
 FARAH/
 Farah
@@ -416,8 +418,8 @@ Farah
 Lat:
 Long:
 
-32º 20' N
-62º 06' E
+32º 20’ N
+62º 06’ E
 
 * GHAZNI/
 Ghazni
@@ -425,8 +427,8 @@ Ghazni
 Lat:
 Long:
 
-33º 32' 00" N
-68º 25' 00" E
+33º 32’ 00" N
+68º 25’ 00" E
 
 * GORDEZ/
 Gordez
@@ -434,8 +436,8 @@ Gordez
 Lat:
 Long:
 
-33º 36' 00" N
-69º 06' 00" E
+33º 36’ 00" N
+69º 06’ 00" E
 
 HERAT/
 Herat
@@ -443,8 +445,8 @@ Herat
 Lat:
 Long:
 
-34º 12' 58" N
-62º 13' 35" E
+34º 12’ 58" N
+62º 13’ 35" E
 
 JALALABAD/
 Jalalabad
@@ -452,8 +454,8 @@ Jalalabad
 Lat:
 Long:
 
-34º 23' 50" N
-70º 29' 42" E
+34º 23’ 50" N
+70º 29’ 42" E
 
 KABUL/
 Kabul
@@ -461,8 +463,8 @@ Kabul
 Lat:
 Long:
 
-34º 34' 08" N
-69º 12' 54" E
+34º 34’ 08" N
+69º 12’ 54" E
 
 KANDAHAR/
 Kandahar
@@ -470,8 +472,8 @@ Kandahar
 Lat:
 Long:
 
-31º 30' 16" N
-65º 50' 41" E
+31º 30’ 16" N
+65º 50’ 41" E
 
 KHOST/
 Khost
@@ -479,8 +481,8 @@ Khost
 Lat:
 Long:
 
-33º 21' N
-69º 57' E
+33º 21’ N
+69º 57’ E
 
 KUNDUZ/
 Kunduz
@@ -488,8 +490,8 @@ Kunduz
 Lat:
 Long:
 
-36º 39' 45" N
-68º 54' 40" E
+36º 39’ 45" N
+68º 54’ 40" E
 
 MAIMAMA/
 Maimama
@@ -497,8 +499,8 @@ Maimama
 Lat:
 Long:
 
-35º 56' N
-64º 45' E
+35º 56’ N
+64º 45’ E
 
 MAZAR-I-SHARIF/
 Mazar
@@ -506,8 +508,8 @@ Mazar
 Lat:
 Long:
 
-36º 42' 15" N
-67º 12' 30" E
+36º 42’ 15" N
+67º 12’ 30" E
 
 QALA-I-NAW/
 Qala-I-naw
@@ -515,10 +517,10 @@ Qala-I-naw
 Lat:
 Long:
 
-35º 00' N
-63º 10' E
+35º 00’ N
+63º 10’ E
 
-18
+21
 
 8
 
@@ -536,8 +538,8 @@ Sheberghan
 Lat:
 Long:
 
-36º 40' N
-65º 55' E
+36º 40’ N
+65º 55’ E
 
 * SHINDAND
 Shindand
@@ -545,8 +547,8 @@ Shindand
 Lat:
 Long:
 
-33º 23' 24" N
-62º 15' 21" E
+33º 23’ 24" N
+62º 15’ 21" E
 
 * TALOQAN/
 Taloqan
@@ -554,8 +556,8 @@ Taloqan
 Lat:
 Long:
 
-36º 50' 00" N
-69º 30' 00" E
+36º 50’ 00" N
+69º 30’ 00" E
 
 TEREEN/
 Tereen
@@ -563,8 +565,8 @@ Tereen
 Lat:
 Long:
 
-32º 37' N
-65º 52' E
+32º 37’ N
+65º 52’ E
 
 ZARANJ/
 Zaranj
@@ -572,8 +574,8 @@ Zaranj
 Lat:
 Long:
 
-31º 06' N
-61º 56' E
+31º 06’ N
+61º 56’ E
 
 946.203
 
