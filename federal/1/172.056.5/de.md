@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)"
 short: "IVöB"
 lang: "de"
-version: "2003-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030506/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030506-de-pdf-a.pdf"
+version: "2003-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030805/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030805-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Interkantonale Vereinbarung
 172.056.5
 
 (IVöB)
-vom 25. November 1994/15. März 2001 (Stand am 6. Mai 2003)
+vom 25. November 1994/15. März 2001 (Stand am 5. August 2003)
 Gemäss Beschluss des Interkantonalen Organs (InöB) und mit Zustimmung der Mitglieder
 der Schweizerischen Bau-, Planungs- und Umweltschutzdirektoren-Konferenz (BPUK)
 vom 15. März 2001
@@ -687,7 +687,7 @@ SR 172.056.4
 Weisungen an die Verwaltung
 
 Dem Konkordat sind folgende Kantone beigetreten:
-(Stand 6. Mai 2003)
+(Stand 5. August 2003)
 Kanton
 
 Beitritt
@@ -697,17 +697,20 @@ Freiburg
 Basel-Stadt
 Schaffhausen
 St. Gallen
+Wallis
 
 1. Januar
 1. Januar
 1. Januar
 15. April
 1. Januar
+10. Juli
 
 Inkrafttreten
 
 2003
 2002
+2003
 2003
 2003
 2003
@@ -717,17 +720,20 @@ Inkrafttreten
 28. Januar
 6. Mai
 28. Januar
+05. August
 
 2003
 2003
 2003
 200321
 2003
+200322
 
-Anhänge22
+Anhänge23
 
 21
 22
+23
 
 10
 
@@ -741,6 +747,7 @@ Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten
 Bereich
 
 AS 2003 939
+AS 2003 2373
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 Öffentliches Beschaffungswesen - Interkant. Vereinb. von 2001
@@ -752,7 +759,7 @@ Anhang 1
 Schwellenwerte im Staatsvertragsbereich
 a.
 
-Government Procurement Agreement GPA23 (WTO-Übereinkommen über
+Government Procurement Agreement GPA24 (WTO-Übereinkommen über
 das öffentliche Beschaffungswesen)
 
 Auftraggeberin
@@ -793,7 +800,7 @@ Energie, Verkehr und Telekommunikation
 b.
 
 Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft
-und der Schweizerischen Eidgenossenschaft24 sind auch folgende Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
+und der Schweizerischen Eidgenossenschaft25 sind auch folgende Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
 
 Auftraggeberin
 Auftraggeber
@@ -856,8 +863,8 @@ im Bereich der Telekommunikation
 960 000
 (600 000)
 
-23
 24
+25
 
 SR 0.632.231.422
 SR 0.172.052.68

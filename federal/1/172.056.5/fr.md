@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)"
 short: "AIMP"
 lang: "fr"
-version: "2003-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030506-fr-pdf-a.pdf"
+version: "2003-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030805-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.5
 
 (AIMP)
-des 25 novembre 1994/15 mars 2001 (Etat le 6 mai 2003)
+des 25 novembre 1994/15 mars 2001 (Etat le 5 août 2003)
 Selon décision de l’autorité intercantonale (AiMp), avec accord des membres
 de la Conférence suisse des directeurs des travaux publics, de l’aménagement du territoire
 et de la protection de l’environnement (DTAP) du 15 mars 2001
@@ -150,9 +150,6 @@ désigner les délégués cantonaux aux commissions nationales et internationale
 présentants présents, pour autant que la moitié des cantons soit représentée. Chaque
 canton partie à l’accord dispose d’une voix, qui est exprimée par un membre de son
 gouvernement.
-4 L’autorité intercantonale collabore avec les Conférences des chefs de départements
-
-cantonaux concernées (...) et avec la Confédération.
 
 5
 6
@@ -166,6 +163,11 @@ Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
 
 Marchés publics - Ac. intercantonal de 2001
 
+172.056.5
+
+4 L’autorité intercantonale collabore avec les Conférences des chefs de départements
+
+cantonaux concernées (...) et avec la Confédération.
 Art. 5
 
 (...)8
@@ -177,8 +179,6 @@ Champ d’application
 Art. 5bis
 
 Délimitation9
-
-172.056.5
 
 1 Il y a lieu de faire une distinction entre les marchés publics soumis aux traités in-
 
@@ -192,9 +192,8 @@ Types de marchés10
 
 Art. 6
 
-1 Le présent accord s’applique à la passation des marchés soumis aux traités inter-
+1 Le présent accord s’applique à la passation des marchés soumis aux traités internationaux suivants:
 
-nationaux suivants:
 a.
 
 marchés de construction (réalisation de travaux de construction de bâtiments
@@ -225,11 +224,7 @@ l’annexe 1.
 tionnés dans l’annexe 2.
 1ter La taxe sur la valeur ajoutée n’est pas prise en considération pour l’estimation de
 la valeur du marché.
-2 Si un adjudicateur adjuge plusieurs marchés de construction soumis aux traités
 
-internationaux pour la réalisation d’un ouvrage, la valeur totale des travaux de bâtiment et de génie civil est déterminante. Les marchés de construction soumis aux
-traités internationaux qui n’atteignent pas séparément la valeur de deux millions de
-francs et, calculés ensemble, ne dépassent pas 20 pour cent de la valeur totale de
 8
 9
 10
@@ -246,6 +241,11 @@ Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
 
 Règlements pour l'administration
 
+2 Si un adjudicateur adjuge plusieurs marchés de construction soumis aux traités
+
+internationaux pour la réalisation d’un ouvrage, la valeur totale des travaux de bâtiment et de génie civil est déterminante. Les marchés de construction soumis aux
+traités internationaux qui n’atteignent pas séparément la valeur de deux millions de
+francs et, calculés ensemble, ne dépassent pas 20 pour cent de la valeur totale de
 l’ouvrage, sont passés selon les dispositions applicables aux marchés publics non
 soumis aux traités internationaux (clause de minimis).
 Adjudicateur12
@@ -253,8 +253,8 @@ Adjudicateur12
 Art. 8
 
 1 Sont soumis aux dispositions des accords internationaux les pouvoirs adjudicateurs
-
 suivants:
+
 a.
 
 les cantons, les communes, de même que les autres collectivités de droit
@@ -298,17 +298,21 @@ contraire reste réservée.
 siège de l’adjudicateur, sont soumis au droit du lieu du siège de l’adjudicateur ou du
 lieu de l’activité principale.
 
+12
+
+4
+
+Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
+
+Marchés publics - Ac. intercantonal de 2001
+
+172.056.5
+
 Soumissionnaires; réciprocité13
 
 Art. 9
 
 Le présent accord s’applique aux soumissionnaires ayant leur domicile ou leur siège:
-
-12
-13
-
-4
-
 a.
 
 dans un canton partie à l’accord;
@@ -320,14 +324,6 @@ dans un Etat signataire d’un accord international sur les marchés publics;
 c.
 
 (...).
-
-Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
-Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
-
-Marchés publics - Ac. intercantonal de 2001
-
-172.056.5
-
 Exceptions14
 
 Art. 10
@@ -384,6 +380,7 @@ Principes généraux
 Lors de la passation de marchés, les principes suivants doivent être respectés:
 a.
 
+13
 14
 
 non-discrimination et égalité de traitement de chaque soumissionnaire;
@@ -400,7 +397,16 @@ d.
 
 respect des conditions de récusation des personnes concernées;
 
+Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
+Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
+
+5
+
+172.056.5
+
 e.
+
+Règlements pour l'administration
 
 respect des dispositions relatives à la protection des travailleurs et aux conditions de travail;
 
@@ -412,17 +418,9 @@ g.
 
 traitement confidentiel des informations.
 
-Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
-
-5
-
-172.056.5
-
-Règlements pour l'administration
+Art. 12
 
 Types de procédures15
-
-Art. 12
 
 1 Sont applicables les procédures de mise en concurrence suivantes:
 
@@ -456,25 +454,29 @@ Art. 12bis
 Choix de la procédure16
 
 1 Les marchés soumis aux traités internationaux peuvent, au choix, être passés selon
-
 la procédure ouverte ou la procédure sélective. Dans des cas particuliers déterminés
 par les traités eux-mêmes, ils peuvent être passés selon la procédure de gré à gré.
 2 Les marchés publics non soumis aux traités internationaux peuvent en outre être
 passés selon la procédure sur invitation ou la procédure de gré à gré selon l’annexe 2.
 3 Les cantons ont la faculté d’abaisser les valeurs seuils non soumis aux traités internationaux, mais ne peuvent pas invoquer la clause de réciprocité.
 
-Art. 13
-
-Les dispositions d’exécution cantonales17
-
-Ces dispositions d’exécution cantonales doivent garantir:
-
 15
 16
-17
 
 6
 
+Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
+Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
+
+Marchés publics - Ac. intercantonal de 2001
+
+172.056.5
+
+Les dispositions d’exécution cantonales17
+
+Art. 13
+
+Ces dispositions d’exécution cantonales doivent garantir:
 a.
 
 les publications obligatoires, ainsi que la publication des valeurs seuils;
@@ -486,13 +488,6 @@ le recours à des spécifications techniques non discriminatoires;
 c.
 
 la fixation d’un délai suffisant pour la remise des offres;
-Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
-Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
-Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
-
-Marchés publics - Ac. intercantonal de 2001
-
-172.056.5
 
 d.
 
@@ -545,9 +540,11 @@ Art. 15
 Droit et délai de recours18
 
 1 Les décisions de l’adjudicateur peuvent faire l’objet d’un recours, auprès d’une
-
 autorité juridictionnelle cantonale. Celle-ci statue de manière définitive.
 1bis Sont réputées décisions sujettes à recours:
+
+17
+18
 
 a.
 
@@ -562,6 +559,15 @@ c.
 
 la décision concernant le choix des participants à la procédure sélective;
 
+Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
+Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
+
+7
+
+172.056.5
+
+Règlements pour l'administration
+
 d.
 
 l’exclusion de la procédure;
@@ -573,17 +579,6 @@ l’adjudication, sa révocation ou l’interruption d’une procédure d’adju
 2 Le recours, dûment motivé, doit être déposé dans les dix jours dès la notification
 de la décision.
 2bis Les féries judiciaires ne s’appliquent pas.
-
-18
-
-Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
-
-7
-
-172.056.5
-
-Règlements pour l'administration
-
 3 En l’absence de dispositions d’exécution cantonales, le Tribunal fédéral est com-
 
 pétent pour connaître de tous recours concernant l’application du présent accord.
@@ -634,6 +629,10 @@ besoin avec des instructions impératives.
 
 cours constate le caractère illicite de la décision.
 
+8
+
+Marchés publics - Ac. intercantonal de 2001
+
 Section 6
 
 Vérification
@@ -642,15 +641,13 @@ Art. 19
 
 Vérification et sanctions
 
+172.056.5
+
 1 Chaque canton vérifie le respect, par les soumissionnaires et les pouvoirs adjudi-
 
 cateurs, des dispositions en matière de marchés publics, tant durant la procédure de
 passation qu’après l’adjudication.
 2 Chaque canton détermine les sanctions encourues en cas de violation des dispositions en matière de marchés publics.
-
-8
-
-Marchés publics - Ac. intercantonal de 2001
 
 Section 7
 
@@ -659,8 +656,6 @@ Dispositions finales
 Art. 20
 
 Adhésion et dénonciation
-
-172.056.5
 
 1 Chaque canton peut adhérer à l’accord. Sa déclaration d’adhésion est remise à
 
@@ -714,12 +709,14 @@ Fribourg
 Bâle-Ville
 Schaffhouse
 Saint-Gall
+Valais
 
 1er janvier
 1er janvier
 1er janvier
 15 avril
 1er janvier
+10 juillet
 
 Entrée en vigueur
 
@@ -728,23 +725,27 @@ Entrée en vigueur
 2003
 2003
 2003
+2003
 
 28 janvier
 28 janvier
 28 janvier
-06 mai
+6 mai
 28 janvier
+5 août
 
 2003
 2003
 2003
 200321
 2003
+200322
 
-Annexes22
+Annexes23
 
 21
 22
+23
 
 10
 
@@ -758,6 +759,7 @@ Valeurs seuils et procédures applicables aux marchés non soumis aux traités
 internationaux
 
 RO 2003 939
+RO 2003 2373
 Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
 
 172.056.5
@@ -769,7 +771,7 @@ Annexe 1
 Valeurs-seuils selon les dispositions des traités internationaux
 a.
 
-Accord relatif aux marchés publics23 (OMC)
+Accord relatif aux marchés publics24 (OMC)
 
 Adjudicateurs
 
@@ -811,7 +813,7 @@ l’énergie, des transports et de télécommunications
 
 b.
 
-En vertu de l’accord entre la Communauté européenne et la Confédération24,
+En vertu de l’accord entre la Communauté européenne et la Confédération25,
 les adjudicateurs suivants sont également soumis aux dispositions des traités
 internationaux:
 
@@ -877,8 +879,8 @@ ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications
 960 000
 (600 000)
 
-23
 24
+25
 
 8 000 000
 (5 000 000)
