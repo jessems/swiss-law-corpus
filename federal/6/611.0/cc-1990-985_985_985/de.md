@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Bundesgesetz vom 6. Oktober 1989 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20000101-de-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20010301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz
 611.0
 
 (Finanzhaushaltgesetz, FHG)
-vom 6. Oktober 1989 (Stand am 15. Februar 2000)
+vom 6. Oktober 1989 (Stand am 13. März 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 85 Ziffern 1, 2 und 10 der Bundesverfassung 1,2
-nach Einsicht in eine Botschaft des Bundesrates vom 24. August 1988 3,
+gestützt auf Artikel 85 Ziffern 1, 2 und 10 der Bundesverfassung1,2
+nach Einsicht in eine Botschaft des Bundesrates vom 24. August 19883,
 beschliesst:
 
 1. Kapitel: Geltungsbereich und Grundsätze
@@ -59,11 +59,11 @@ Für die Rechnungsführung gelten die Grundsätze der Vollständigkeit, der Einh
 der Bruttodarstellung, der Spezifikation und der Jährlichkeit.
 AS 1990 985
 1
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 167 und 178 der BV vom
-18. April 1999 (SR 101).
+[BS 1 3]. Den genannten Bestimmungen entspricht heute Art. 167 der BV vom 18. April
+1999 (SR 101).
 2
-Fassung gemäss Anhang Ziff. 7 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS
-2000 273 277; BBl 1999 4809 5979).
+Fassung gemäss Art. 31 Ziff. 2 des PKB-Gesetzes vom 23. Juni 2000, in Kraft seit 1.
+März 2001 (SR 172.222.0).
 3
 BBl 1988 III 829
 4
@@ -146,7 +146,6 @@ Inhalt der Bestandesrechnung
 
 Bestandesrechnung erfasst sämtliche Vermögenswerte und Verpflichtungen
 sowie das Eigenkapital oder den Bilanzfehlbetrag.
-
 2 Der
 
 Jahresabschluss der Bestandesrechnung (Bilanz) gibt Aufschluss über den
@@ -235,7 +234,8 @@ Zuständigkeit
 Entwurf den jährlichen Voranschlag.
 2
 
-Der Bundesrat übernimmt in seinem Entwurf unverändert den Entwurf der Verwaltungsdelegation der Bundesversammlung für den Voranschlag der Bundesversammlung sowie den Entwurf der eidgenössischen Gerichte für ihren Voranschlag. 7
+Der Bundesrat übernimmt in seinem Entwurf unverändert den Entwurf der Verwaltungsdelegation der Bundesversammlung für den Voranschlag der Bundesversammlung sowie den Entwurf der eidgenössischen Gerichte für ihren Voranschlag.7
+
 Art. 15
 
 Ausgaben und Einnahmen
@@ -559,9 +559,8 @@ Staatsrechnung und den Finanzplan; es prüft die Kreditbegehren und Einnahmensch
 3 Es prüft zuhanden des Bundesrates alle Vorlagen mit finanziellen Auswirkungen
 
 auf ihre Wirtschaftlichkeit sowie auf ihre finanzielle und konjunkturpolitische Tragbarkeit.
-4 Es untersucht periodisch die Notwendigkeit und Zweckmässigkeit der wiederkeh-
+4 Es untersucht periodisch die Notwendigkeit und Zweckmässigkeit der wiederkehrenden Ausgaben.
 
-renden Ausgaben.
 Art. 35
 
 Eidgenössische Finanzverwaltung
@@ -572,7 +571,7 @@ gen, für den Kassen-, Zahlungs- und Buchhaltungsdienst und verwaltet die Aktive
 und Passiven des Bundes und der Spezialfonds.
 2 Die Eidgenössische Finanzverwaltung führt die zentrale Tresorerie des Bundes so-
 
-wie der Schweizerischen Bundesbahnen und der Schweizerischen Post. 9 Sie sorgt für
+wie der Schweizerischen Bundesbahnen und der Schweizerischen Post.9 Sie sorgt für
 die ständige Zahlungsbereitschaft des Bundes sowie seiner Betriebe und Anstalten.
 Die im Rahmen der zentralen Tresorerie des Bundes gewährten Darlehen und Vorschüsse an Bundesbetriebe und Anstalten sind unter dem Finanzvermögen zu erfassen.
 3 Die der Eidgenössischen Finanzverwaltung übergebenen Gelder der Bundesbetrie-
@@ -614,10 +613,8 @@ Anlagezwecken erworben werden.
 und verwaltet die Wertschriften des
 Bundes gebührenfrei. Sie berät die Eidgenössische Finanzverwaltung in Anlagefragen.
 
-4
-
-Für die Anlage der Gelder der Pensionskasse des Bundes gelten die Bestimmungen
-über die berufliche Vorsorge. Die Gelder von Spezialfonds, die durch einen Rechtserlass geschaffen worden sind, können ebenfalls nach diesen Bestimmungen angelegt werden.11
+4 Die Gelder von Spezialfonds, die durch einen Rechtserlass geschaffen worden sind,
+können nach den Bestimmungen über die berufliche Vorsorge angelegt werden.11
 
 Art. 36a12
 
@@ -626,11 +623,9 @@ Geldaufnahme
 1 Zur Sicherstellung der Zahlungsbereitschaft des Bundes sowie seiner Anstalten und
 
 Betriebe kann der Bundesrat Gelder am Geld- und Kapitalmarkt aufnehmen.
-2 Über die Tresorerie und die Geldbeschaffung wird jährlich im Rahmen von Fi-
+2 Über die Tresorerie und die Geldbeschaffung wird jährlich im Rahmen von Finanzplan und Voranschlag berichtet sowie in der Staatsrechnung Rechenschaft abgelegt.
 
-nanzplan und Voranschlag berichtet sowie in der Staatsrechnung Rechenschaft abgelegt.
-
-7. Kapitel: Rechnungslegung in besonderen Fällen 13
+7. Kapitel: Rechnungslegung in besonderen Fällen13
 Art. 37
 
 ...14
@@ -640,14 +635,16 @@ nach den betrieblichen Anforderungen. Die Rechnungen sind so zu gestalten, dass
 sich die Vermögenslage, die Schuld- und Forderungsverhältnisse sowie die Betriebsergebnisse zuverlässig und vollständig feststellen lassen.
 
 11
+
 12
 13
 14
 
 10
 
-Eingefügt durch Ziff. I des BG vom 18. Dez. 1998, in Kraft seit 1. Juli 1999
-(AS 1999 2456 2457; BBl 1998 3073).
+Eingefügt durch Ziff. I des BG vom 18. Dez. 1998 (AS 1999 2456; BBl 1998 3073).
+Fassung gemäss Art. 31 Ziff. 2 des PKB-Gesetzes vom 23. Juni 2000, in Kraft seit
+1. März 2001 (SR 172.222.0).
 Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 3131 3132; BBl 1999 746).
 Fassung gemäss Anhang Ziff. 2 des Regierungs- und Verwaltungsorganisationsgesetzes,
@@ -683,8 +680,8 @@ Vollzug
 
 führungsbestimmungen.
 2 Er bestimmt insbesondere den Kontenrahmen und die Kontierungsgrundsätze, die
-
 Abschreibungsmethoden und -sätze und umschreibt die Unterarten der Zahlungsund Verpflichtungskredite.
+
 Art. 40
 
 Aufhebung bisherigen Rechts
