@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)"
 short: "AIMP"
 lang: "fr"
-version: "2004-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040706-fr-pdf-a.pdf"
+version: "2004-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040803-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.5
 
 (AIMP)
-des 25 novembre 1994/15 mars 2001 (Etat le 6 juillet 2004)
+des 25 novembre 1994/15 mars 2001 (Etat le 3 août 2004)
 Selon décision de l’autorité intercantonale (AiMp), avec accord des membres
 de la Conférence suisse des directeurs des travaux publics, de l’aménagement du territoire
 et de la protection de l’environnement (DTAP) du 15 mars 2001
@@ -722,6 +722,7 @@ Adhésion
 Zurich
 Berne
 Obwald
+Nidwald
 Fribourg
 Soleure
 Bâle-Ville
@@ -736,6 +737,7 @@ Neuchâtel
 11 décembre
 1er janvier
 20 janvier
+5 mai
 1er janvier
 27 avril
 1er janvier
@@ -752,6 +754,7 @@ Entrée en vigueur
 2003
 2003
 2004
+2004
 2002
 2004
 2003
@@ -761,11 +764,12 @@ Entrée en vigueur
 2004
 2004
 2003
-2003
+200330
 
 24 février
 28 janvier
 24 février
+3 août
 28 janvier
 1er juin
 28 janvier
@@ -780,18 +784,19 @@ Entrée en vigueur
 200421
 2003
 200422
-2003
 200423
 2003
-200324
-200325
+200424
 2003
-200426
+200325
+200326
+2003
 200427
-200328
-200429
+200428
+200329
+200431
 
-Annexes30
+Annexes32
 
 21
 22
@@ -803,6 +808,8 @@ Annexes30
 28
 29
 30
+31
+32
 
 10
 
@@ -817,12 +824,14 @@ internationaux
 
 RO 2004 919
 RO 2004 919
+RO 2004 3555
 RO 2004 2613
 RO 2003 939
 RO 2003 4119
 RO 2004 3191
 RO 2004 2613
 RO 2003 2373
+RO 2004 3417
 RO 2004 2613
 Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
 
@@ -835,7 +844,7 @@ Annexe 1
 Valeurs-seuils selon les dispositions des traités internationaux
 a.
 
-Accord relatif aux marchés publics31 (OMC)
+Accord relatif aux marchés publics33 (OMC)
 
 Adjudicateurs
 
@@ -877,7 +886,7 @@ l’énergie, des transports et de télécommunications
 
 b.
 
-En vertu de l’accord entre la Communauté européenne et la Confédération32,
+En vertu de l’accord entre la Communauté européenne et la Confédération34,
 les adjudicateurs suivants sont également soumis aux dispositions des traités
 internationaux:
 
@@ -944,8 +953,8 @@ dans le secteur des télécommunications
 960 000
 (600 000)
 
-31
-32
+33
+34
 
 RS 0.632.231.422
 RS 0.172.052.68
