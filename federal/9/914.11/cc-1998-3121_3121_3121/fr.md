@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3121_3121_3121"
 title: "Ordonnance du 7 décembre 1998 sur l'aide aux exploitations accordée au titre de mesure d'accompagnement social (Ordonnance sur l'aide aux exploitations, OAEx)"
 short: "OAEx"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3121_3121_3121/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3121_3121_3121-19990101-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3121_3121_3121/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3121_3121_3121-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’aide aux exploitations accordée à titre de mesure
 d’accompagnement social
 (Ordonnance sur l’aide aux exploitations, OAEx)
-du 7 décembre 1998 (Etat le 24 décembre 1998)
+du 7 décembre 1998 (Etat le 30 janvier 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 79, al. 2, 80, al. 3, 81, al. 1 et 177, al. 1, de la loi sur l’agriculture1 (LAgr),
@@ -30,17 +30,16 @@ Principe
 
 sans intérêt au titre de l’aide aux exploitations, afin de remédier ou de parer à des
 difficultés financières qui ne leur sont pas imputables.
-2 Un requérant est considéré comme ayant des difficultés financières lorsque tempo-
-
-rairement, il ne parvient pas à s’acquitter de ses obligations financières, même en
+2 Un requérant est considéré comme ayant des difficultés financières lorsque temporairement, il ne parvient pas à s’acquitter de ses obligations financières, même en
 exploitant les possibilités de crédits dans une mesure raisonnable, et même si
 l’amortissement des bâtiments est pris en compte.
+
 Art. 2
 
 Exploitants ayant droit à l’aide
 
-Les dispositions de l’art. 3 de l’ordonnance du 7 décembre 19982 sur les améliorations structurelles (OAS) s’appliquent par analogie à la détermination des ayants droit
-à l’aide aux exploitations.
+Les dispositions de l’art. 3 de l’ordonnance du 7 décembre 19982 sur les améliorations structurelles (OAS) s’appliquent par analogie à la détermination des ayants
+droit à l’aide aux exploitations.
 Art. 3
 
 Charge supportable
@@ -78,32 +77,29 @@ Art. 5
 Demandes, examen des demandes et décision
 
 1 Les demandes de prêts doivent être adressées au canton.
-2 Le canton examine la demande, évalue si la mesure prévue est nécessaire, décide de
+2 Le canton examine la demande, évalue si la mesure prévue est nécessaire, décide
+de l’octroi de l’aide et fixe les conditions et les charges cas par cas.
+3 Lorsque la demande porte sur une somme inférieure au montant limite fixé à
 
-l’octroi de l’aide et fixe les conditions et les charges cas par cas.
-3 Lorsque la demande porte sur une somme inférieure au montant limite fixé à l’art. 6,
-
-il transmet à l’Office fédéral de l’agriculture (office) la fiche de renseignements, au
-moment de notifier sa décision au requérant. Il notifie sa décision à l’office sur
-demande uniquement.
+l’art. 6, il transmet à l’Office fédéral de l’agriculture (office) la fiche de renseignements, au moment de notifier sa décision au requérant. Il notifie sa décision à
+l’office sur demande uniquement.
 4 Lorsque la demande porte sur une somme supérieure au montant limite, le canton
 
-transmet sa décision à l’office, en y joignant les pièces utiles. Il notifie sa décision au
-requérant après que l’office l’a approuvée.
+transmet sa décision à l’office, en y joignant les pièces utiles. Il notifie sa décision
+au requérant après que l’office l’a approuvée.
 Art. 6
 
 Procédure d’approbation
 
-1 Le délai d’approbation de 30 jours court à compter de la date de réception du dossier
+1 Le délai d’approbation de 30 jours court à compter de la date de réception du dos-
 
-complet par l’office.
+sier complet par l’office.
 2 Le
 
 montant limite est fixé à 220 000 francs, y compris le solde de crédits
 d’investissements et de prêts au titre de l’aide aux exploitations paysannes alloués
 antérieurement.
 3 Si l’office statue lui-même sur l’affaire, il fixe les conditions et les charges cas par
-
 cas.
 
 Section 3: Garanties, révocation et restitution des prêts
@@ -113,10 +109,10 @@ Garanties
 
 1 Les prêts sont si possible consentis contre des sûretés réelles.
 2 Si l’emprunteur n’est pas en mesure de transférer un gage immobilier au canton, ce
-
 dernier est habilité à ordonner l’établissement d’une hypothèque lors de la décision
 relative à l’octroi d’un crédit. La décision cantonale sert d’attestation pour
 l’inscription de l’hypothèque au registre foncier.
+
 Art. 8
 
 Révocation des prêts
@@ -145,8 +141,8 @@ descendant;
 
 d.
 
-l’utilisation permanente de parties essentielles de l’exploitation à des fins non
-agricoles;
+l’utilisation permanente de parties essentielles de l’exploitation à des fins
+non agricoles;
 
 e.
 
@@ -158,13 +154,12 @@ l’emprunt de nouveaux capitaux sans consultation préalable du canton;
 
 g.
 
-le refus de remédier aux conséquences du manquement constaté par le canton
-à l’obligation d’entretien et d’exploitation dans le délai fixé à cet effet;
+le refus de remédier aux conséquences du manquement constaté par le canton à l’obligation d’entretien et d’exploitation dans le délai fixé à cet effet;
 
 h.
 
 le refus de l’emprunteur de payer, malgré l’avertissement, une tranche
-d'amortissement dans un délai de six mois à compter de l’échéance;
+d’amortissement dans un délai de six mois à compter de l’échéance;
 
 i.
 
@@ -187,12 +182,11 @@ accorder un sursis d’un an, si les conditions économiques de l’emprunteur s
 détériorent pour des raisons qui ne lui sont pas imputables.
 
 3 Les délais de remboursement des prêts et des crédits portant intérêts doivent être
-
 fixés en fonction de la situation financière de l’emprunteur.
 4 Si la situation financière de l’emprunteur s’améliore nettement, le canton est libre
+d’augmenter de manière appropriée les tranches d’amortissement pendant la durée
+du contrat ou d’exiger le remboursement anticipé du solde du prêt.
 
-d’augmenter de manière appropriée les tranches d’amortissement pendant la durée du
-contrat ou d’exiger le remboursement anticipé du solde du prêt.
 Art. 10
 
 Aliénation avec profit
@@ -200,23 +194,26 @@ Aliénation avec profit
 Les dispositions de l’art. 60 OAS5 s’appliquent par analogie à l’aliénation avec profit.
 
 Section 4: Financement
-Art. 11
+Art. 116
 
 Prestations des cantons
 
-La prestation du canton constitue, suivant sa capacité financière, 40 à 100 % du
+La prestation du canton constitue, suivant sa capacité financière, 20 à 80 % du
 montant octroyé par la Confédération. Les fonds fédéraux ne sont versés que lorsque
 la prestation cantonale a été approuvée.
 
 4
 5
+6
 
 RS 211.412.11
 RS 913.1
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 169).
 
 3
 
 914.11
+
 Art. 12
 
 Agriculture
@@ -225,7 +222,6 @@ Gestion des fonds fédéraux
 
 1 Le canton doit adresser sa demande de fonds à l’office en fonction de ses besoins.
 2 L’office examine les demandes et transfère les fonds aux cantons, dans les limites
-
 des crédits approuvés.
 3 Le canton gère les fonds fournis par la Confédération sur un compte séparé et pré-
 
