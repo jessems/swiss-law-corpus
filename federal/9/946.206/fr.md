@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak"
 lang: "fr"
-version: "2004-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20040630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20040630-fr-pdf-a.pdf"
+version: "2004-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20041110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20041110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République d’Irak1
 
 946.206
 
-du 7 août 1990 (Etat le 29 juin 2004)
+du 7 août 1990 (Etat le 9 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -27,37 +27,24 @@ Interdiction de fournir des biens d’équipement militaires
 
 1 Sont interdits la fourniture, la vente et le courtage de biens d’armement à tous les
 
-destinataires en Irak à l’exception des Puissances occupantes.
-2
+destinataires en Irak à l’exception du gouvernement de l’Irak ou de la force multinationale au sens de la résolution 1546 (2004) du Conseil de sécurité.5
+2 L’al. 1 ne s’applique que dans la mesure où la loi fédérale du 13 décembre 1996
 
-L’al. 1 ne s’applique que dans la mesure où la loi fédérale du 13 décembre 1996 sur
-le matériel de guerre5 et la loi du 13 décembre 1996 sur le contrôle des biens6 ainsi
-que leurs ordonnances d’application ne sont pas applicables.
-Art. 1a7
+sur le matériel de guerre6 et la loi du 13 décembre 1996 sur le contrôle des biens7
+ainsi que leurs ordonnances d’application ne sont pas applicables.
+Art. 1a8
 
 Biens culturels
 
-1
+1 Sont interdits l’importation, le transit, l’exportation, le commerce, le courtage,
 
-Sont interdits l’importation, le transit, l’exportation, le commerce, le courtage,
 l’acquisition et toute autre forme de transfert de biens culturels irakiens qui ont été
 volés en République d’Irak, soustraits de la maîtrise de leurs ayants droits en Irak et
 contre la volonté de ces derniers ou exportés illégalement hors de la République
 d’Irak depuis le 2 août 1990.
-2
+2 L’exportation illégale d’un bien culturel irakien est présumée lorsqu’il est établi
 
-L’exportation illégale d’un bien culturel irakien est présumée lorsqu’il est établi
 que celui-ci se trouvait en République d’Irak après le 2 août 1990.
-Art. 28
-
-Gel des avoirs et des ressources économiques9
-
-1 Sont gelés les avoirs et les ressources économiques:
-
-a.
-
-appartenant à ou sous contrôle de l’ancien gouvernement irakien ou d’entreprises ou de corporations sous le contrôle de celui-ci. Ne tombent pas sous le
-coup de ce gel les avoirs et les ressources économiques des représentations
 
 RO 1990 1316
 1
@@ -70,15 +57,13 @@ Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1e
 4
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 5
-RS 514.51
+Nouvelle teneur selon le ch. I de l'O du 3 nov. 2004 (RO 2004 4553).
 6
-RS 946.202
+RS 514.51
 7
-Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+RS 946.202
 8
-Nouvelle teneur selon le le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
-9
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
+Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 
 1
 
@@ -86,9 +71,20 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
 
 Commerce extérieur
 
+Gel des avoirs et des ressources économiques10
+
+Art. 29
+
+1 Sont gelés les avoirs et les ressources économiques:
+
+a.
+
+appartenant à ou sous contrôle de l’ancien gouvernement irakien ou d’entreprises ou de corporations sous le contrôle de celui-ci. Ne tombent pas sous le
+coup de ce gel les avoirs et les ressources économiques des représentations
 irakiennes en Suisse ainsi que les avoirs et les ressources économiques qui
 ont été déposés en Suisse par des entreprises ou des corporations publiques
 irakiennes ou qui leur ont été versés ou transférés après le 22 mai 2003;
+
 b.
 
 appartenant à ou sous contrôle de hauts responsables de l’ancien gouvernement irakien ou des membres de leurs proches familles;
@@ -97,43 +93,32 @@ c.
 
 appartenant à ou sous contrôle d’entreprises ou de corporations elles-mêmes
 contrôlées par des personnes visées par la let. b ou gérées par des personnes
-agissant au nom ou selon les instructions de personnes visées par la let. b.10
+agissant au nom ou selon les instructions de personnes visées par la let. b.11
 
 2 Les personnes physiques, entreprises et corporations visées par l’al. 1 sont men-
 
 tionnées à l’annexe. Le Département fédéral de l’économie établit l’annexe d’après
-les données de l’Organisation des Nations Unies.11
-
+les données de l’Organisation des Nations Unies.12
 3 Le Secrétariat d’Etat à l’économie (seco) peut, après avoir consulté les offices
 
 compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des
 transferts de biens en capital gelés et le déblocage de ressources économiques gelées
-afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.12
-Art. 2a13
+afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.13
+Art. 2a14
 
-Déclarations obligatoires14
+Déclarations obligatoires15
 
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs dont il faut
 
 admettre qu’ils tombent sous le coup du gel des avoirs défini à l’art. 2, al. 1, doivent
-les déclarer sans délai au seco.15
-1bis Les personnes ou les institutions qui ont connaissance de ressources économi-
-
-ques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au seco.16
+les déclarer sans délai au seco.16
+1bis Les personnes ou les institutions qui ont connaissance de ressources économiques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au seco.17
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
-
-avoirs et des ressources économiques gelés.17
-
+avoirs et des ressources économiques gelés.18
 3 Les personnes ou les institutions en possession de biens culturels au sens de
 
-l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.18
-Art. 2b19
-
-Définitions
-
-Au sens de la présente ordonnance, on entend par:
-a.
-
+l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.19
+9
 10
 11
 12
@@ -147,8 +132,8 @@ a.
 
 2
 
-avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
-créances monétaires, les lettres de change, les mandats ou autres moyens de
+Nouvelle teneur selon le le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2004 (RO 2004 2455).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
@@ -158,32 +143,41 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 Introduit par le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
 Introduit par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
-Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 
 Mesures économiques envers la République d'Irak – O
 
+Art. 2b20
+
 946.206
 
+Définitions
+
+Au sens de la présente ordonnance, on entend par:
+a.
+
+avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
+créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
 options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
 ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de
 contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
 fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
 
-c.20 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
-d.21 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
+c.21 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+d.22 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
 que ce soit, y compris par leur vente, leur location ou leur hypothèque.
-Art. 2c22
+Art. 2c23
 
 Mise en œuvre du gel des ressources économiques
 
 Sur instruction du seco, les autorités compétentes prennent les mesures nécessaires
 pour le gel des ressources économiques, p. ex. la mention d’un blocage du registre
 foncier ou la saisie ou la mise sous scellé des biens de luxe.
-Art. 323
+Art. 324
 
 Prétentions en garantie
 
@@ -192,13 +186,14 @@ par les let. a à c lorsque ces prétentions se fondent sur un contrat ou une af
 l’exécution a été rendue directement ou indirectement impossible en raison des mesures décrétées par le Conseil de sécurité des Nations Unies dans le cadre de la Résolution 661 (1990) et des résolutions consécutives y relatives :
 a. le gouvernement irakien;
 b. les personnes physiques ou morales en Irak;
-c. les personnes physiques ou morales agissant directement ou indirectement selon les instructions ou au profit de personnes visées par les let. a et b.
 
 20
 21
 22
 23
+24
 
+Introduit par le ch. I de l’O du 9 avril 2003 (RO 2003 864).
 Introduite par le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
 Introduite par le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
 Introduit par le ch. I de l’O du 18 mai 2004 (RO 2004 2581).
@@ -210,8 +205,9 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 
 Commerce extérieur
 
-Art. 424
-Art. 4a25
+c. les personnes physiques ou morales agissant directement ou indirectement selon les instructions ou au profit de personnes visées par les let. a et b.
+Art. 425
+Art. 4a26
 
 Immunité
 
@@ -229,28 +225,25 @@ c.
 
 Le produit de la vente de pétrole et de produits pétroliers au sens de la let. a.
 
-Art. 4b26
-Art. 4c27
+Art. 4b27
+Art. 4c28
 
 Contrôles
 
 1 Le seco procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-3
+3 Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de
 
-Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de
-la culture.28
-
-Art. 529
+la culture.29
+Art. 530
 
 Dispositions pénales
 
 1 Quiconque aura violé les dispositions des art. 1, 1a, 2 ou 3 sera puni conformément
 
-à l’art. 9 de la loi sur les embargos.30
+à l’art. 9 de la loi sur les embargos.31
 1bis Quiconque aura violé les dispositions de l’art. 2a sera puni conformément à
-
-l’art. 10 de la loi sur les embargos.31
+l’art. 10 de la loi sur les embargos.32
 2 Le seco est chargé de la poursuite et du jugement des infractions
 
 au sens des art. 9
@@ -258,7 +251,6 @@ et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscati
 
 3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-24
 25
 26
 27
@@ -266,6 +258,7 @@ et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscati
 29
 30
 31
+32
 
 4
 
@@ -286,8 +279,8 @@ Mesures économiques envers la République d'Irak – O
 
 946.206
 
-Art. 5a32
-Art. 633
+Art. 5a33
+Art. 634
 Art. 7
 
 Dispositions transitoires et entrée en vigueur
@@ -297,8 +290,8 @@ Dispositions transitoires et entrée en vigueur
 trée en vigueur, n’étaient pas encore menées à terme par une exécution bilatérale.
 2 La présente ordonnance entre en vigueur le 7 août 1990, à 11 heures.
 
-32
 33
+34
 
 Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O
 du 30 oct. 2002 (RO 2002 3959).
@@ -310,7 +303,7 @@ Abrogé par le ch. I de l’O du 28 mai 2003 (RO 2003 1887).
 
 Commerce extérieur
 
-Annexe34
+Annexe35
 (art. 2, al. 2)
 
 Personnes physiques, entreprises et corporations visées par les
@@ -336,8 +329,6 @@ NAME:
 
 Saddam Hussein Al-Tikriti
 
-‫ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
-
 ALIAS:
 
 Abu Ali
@@ -345,6 +336,8 @@ Abu Ali
 DPOB:
 
 28 April 1937, al-Awja, Near Tikrit
+
+‫ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -365,7 +358,7 @@ DPOB:
 NATIONALITY: Iraq
 1483 BASIS:
 
-34
+35
 
 6
 
@@ -467,12 +460,14 @@ Commerce extérieur
 
 (7)
 NAME:
-DPOB:
 
 Hani Abd-Al-Latif Tilfah Al-Tikriti
 
-‫هﺎﻧﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 c. 1962, al-Awja, near Tikrit
+
+‫هﺎﻧﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -499,12 +494,14 @@ Agrarian Reform (1986–1987)
 
 (9)
 NAME:
-DPOB:
 
 Muhammad Hamza Zubaidi
 
-‫ﻣﺤﻤﺪ ﺣﻤﺰة زﺑﻴﺪي‬
+DPOB:
+
 1938, Babylon, Babil
+
+‫ﻣﺤﻤﺪ ﺣﻤﺰة زﺑﻴﺪي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -543,8 +540,6 @@ NAME:
 
 Barzan Abd al-Ghafur Sulaiman Majid Al-Tikriti
 
-‫ﺑﺮزان ﻋﺒﺪ اﻟﻐﻔﻮر ﺳﻠﻴﻤﺎن ﻣﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
-
 ALIAS:
 
 Barzan Razuki Abd al-Ghafur
@@ -553,6 +548,8 @@ DPOB:
 
 1960, Salah al-Din
 
+‫ﺑﺮزان ﻋﺒﺪ اﻟﻐﻔﻮر ﺳﻠﻴﻤﺎن ﻣﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
+
 NATIONALITY: Iraq
 1483 BASIS:
 
@@ -560,12 +557,14 @@ Commander, Special Republican Guard
 
 (12)
 NAME:
-DPOB:
 
 Muzahim Sa’b Hassan Al-Tikriti
 
-‫ﻣﺰاﺣﻢ ﺻﻌﺐ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 c. 1946 or 1949 or 1960, Salah al-Din or al-Awja near Tikrit
+
+‫ﻣﺰاﺣﻢ ﺻﻌﺐ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -575,12 +574,14 @@ Military in Industrialization
 
 (13)
 NAME:
-DPOB:
 
 Ibrahim Ahmad Abd al-Sattar Muhammed Al-Tikriti
 
-‫إﺑﺮاهﻴﻢ أﺣﻤﺪ ﻋﺒﺪ اﻟﺴﺘﺎر ﻣﺤﻤﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1950, Mosul
+
+‫إﺑﺮاهﻴﻢ أﺣﻤﺪ ﻋﺒﺪ اﻟﺴﺘﺎر ﻣﺤﻤﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -615,12 +616,14 @@ Commerce extérieur
 
 (15)
 NAME:
-DPOB:
 
 Rafi Abd-al-Latif Tilfah Al-Tikriti
 
-‫راﻓﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 c. 1954, Tikrit
+
+‫راﻓﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -629,12 +632,14 @@ Director Of Directorate Of General Security
 
 (16)
 NAME:
-DPOB:
 
 Tahir Jalil Habbush Al-Tikriti
 
-‫ﻃﺎهﺮ ﺟﻠﻴﻞ ﺣﺒﻮش اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1950, Tikrit
+
+‫ﻃﺎهﺮ ﺟﻠﻴﻞ ﺣﺒﻮش اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -647,8 +652,6 @@ NAME:
 
 Hamid Raja Shalah Al-Tikriti
 
-‫ﺣﺎﻣﺪ رﺟﺎ ﺻﻼح اﻟﺘﻜﺮﻳﺘﻲ‬
-
 ALIAS:
 
 Hassan Al-Tikriti; Hamid Raja-Shalah Hassum Al-Tikriti;
@@ -656,6 +659,8 @@ Hassan Al-Tikriti; Hamid Raja-Shalah Hassum Al-Tikriti;
 DPOB:
 
 1950, Bayji, Salah al-Din Governorate
+
+‫ﺣﺎﻣﺪ رﺟﺎ ﺻﻼح اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -704,12 +709,14 @@ Industrialization
 
 (20)
 NAME:
-DPOB:
 
 Taha Yassin Ramadan Al-Jizrawi
 
-‫ﻃﻪ ﻳﺎﺳﻴﻦ رﻣﻀﺎن اﻟﺠﺰراوي‬
+DPOB:
+
 c. 1938, Mosul
+
+‫ﻃﻪ ﻳﺎﺳﻴﻦ رﻣﻀﺎن اﻟﺠﺰراوي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -721,8 +728,6 @@ NAME:
 
 Rukan Razuki Abd-al-Ghafur Sulaiman Al-Tikriti
 
-‫روآﺎن رزوﻗﻲ ﻋﺒﺪ اﻟﻐﻔﺎر ﺳﻠﻴﻤﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
-
 ALIAS:
 
 Rukan Abdal-Ghaffur Sulayman al-Majid;
@@ -733,6 +738,8 @@ DPOB:
 
 1956, Tikrit
 
+‫روآﺎن رزوﻗﻲ ﻋﺒﺪ اﻟﻐﻔﺎر ﺳﻠﻴﻤﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
+
 NATIONALITY: Iraq
 1483 BASIS:
 
@@ -740,12 +747,14 @@ Head Of Tribal Affairs Office in Presidential Office
 
 (22)
 NAME:
-DPOB:
 
 Jamal Mustafa Abdallah Sultan Al-Tikriti
 
-‫ﺟﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ ﺳﻠﻄﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 4 May 1955, al-Samnah, near Tikrit
+
+‫ﺟﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ ﺳﻠﻄﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -760,12 +769,14 @@ Commerce extérieur
 
 (23)
 NAME:
-DPOB:
 
 Mizban Khadr Hadi
 
-‫ﻣﺰﺑﺎن ﺧﻀﺮ هﺎدي‬
+DPOB:
+
 1938, Mandali District, Diyala
+
+‫ﻣﺰﺑﺎن ﺧﻀﺮ هﺎدي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -775,12 +786,14 @@ Command Council since 1991
 
 (24)
 NAME:
-DPOB:
 
 Taha Muhyi-al-Din Ma’ruf
 
-‫ﻃﻪ ﻣﺤﻲ اﻟﺪﻳﻦ ﻣﻌﺮوف‬
+DPOB:
+
 1924, Sulaymaniyah
+
+‫ﻃﻪ ﻣﺤﻲ اﻟﺪﻳﻦ ﻣﻌﺮوف‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -816,8 +829,6 @@ NAME:
 
 Walid Hamid Tawfiq Al-Tikriti
 
-‫وﻟﻴﺪ ﺣﺎﻣﺪ ﺗﻮﻓﻴﻖ اﻟﺘﻜﺮﻳﺘﻲ‬
-
 ALIAS:
 
 Walid Hamid Tawfiq al-Nasiri
@@ -825,6 +836,8 @@ Walid Hamid Tawfiq al-Nasiri
 DPOB:
 
 1954, Tikrit
+
+‫وﻟﻴﺪ ﺣﺎﻣﺪ ﺗﻮﻓﻴﻖ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -839,12 +852,14 @@ Mesures économiques envers la République d'Irak – O
 
 (27)
 NAME:
-DPOB:
 
 Sultan Hashim Ahmad Al-Ta’i
 
-‫ﺳﻠﻄﺎن هﺎﺷﻢ أﺣﻤﺪ اﻟﻄﺎﺋﻲ‬
+DPOB:
+
 1944, Mosul
+
+‫ﺳﻠﻄﺎن هﺎﺷﻢ أﺣﻤﺪ اﻟﻄﺎﺋﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -853,12 +868,14 @@ Minister of Defense
 
 (28)
 NAME:
-DPOB:
 
 Hikmat Mizban Ibrahim al-Azzawi
 
-‫ﺣﻜﻤﺖ ﻣﺰﺑﺎن إﺑﺮاهﻴﻢ اﻟﻌﺰاوي‬
+DPOB:
+
 1934, Diyala
+
+‫ﺣﻜﻤﺖ ﻣﺰﺑﺎن إﺑﺮاهﻴﻢ اﻟﻌﺰاوي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -883,12 +900,14 @@ Minister of Interior
 
 (30)
 NAME:
-DPOB:
 
 Ayad Futayyih Khalifa Al-Rawi
 
-‫ﻋﻴﺎد ﻓﺘﻴﺢ ﺧﻠﻴﻔﺔ اﻟﺮاوي‬
+DPOB:
+
 c. 1942, Rawah
+
+‫ﻋﻴﺎد ﻓﺘﻴﺢ ﺧﻠﻴﻔﺔ اﻟﺮاوي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -898,12 +917,14 @@ Baghdad and Ta’mim
 
 (31)
 NAME:
-DPOB:
 
 Zuhair Talib Abd-al-Sattar Al-Naqib
 
-‫زهﻴﺮ ﻃﺎﻟﺐ ﻋﺒﺪ اﻟﺴﺘﺎر اﻟﻨﻘﻴﺐ‬
+DPOB:
+
 c. 1948
+
+‫زهﻴﺮ ﻃﺎﻟﺐ ﻋﺒﺪ اﻟﺴﺘﺎر اﻟﻨﻘﻴﺐ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -918,12 +939,14 @@ Commerce extérieur
 
 (32)
 NAME:
-DPOB:
 
 Amir Hamudi Hassan Al-Sa’di
 
-‫ﻋﺎﻣﺮ ﺣﻤﻮدي ﺣﺴﻦ اﻟﺴﻌﺪي‬
+DPOB:
+
 5 April 1938, Baghdad
+
+‫ﻋﺎﻣﺮ ﺣﻤﻮدي ﺣﺴﻦ اﻟﺴﻌﺪي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -964,12 +987,14 @@ Unknown
 
 (33)
 NAME:
-DPOB:
 
 Amir Rashid Muhammad Al-Ubaidi
 
-‫ﻋﺎﻣﺮ راﺷﺪ ﻣﺤﻤﺪ اﻟﻌﺒﻴﺪي‬
+DPOB:
+
 1939, Baghdad
+
+‫ﻋﺎﻣﺮ راﺷﺪ ﻣﺤﻤﺪ اﻟﻌﺒﻴﺪي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1001,13 +1026,14 @@ Mesures économiques envers la République d'Irak – O
 
 (35)
 NAME:
-DPOB:
 
 Muhammad Mahdi Al-Salih
 
-‫ﻣﺤﻤﺪ ﻣﻬﺪي اﻟﺼﺎﻟﺢ‬
+DPOB:
 
 1947 or 1949, al-Anbar Governate
+
+‫ﻣﺤﻤﺪ ﻣﻬﺪي اﻟﺼﺎﻟﺢ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1016,12 +1042,14 @@ Minister Of Trade, 1987–2003; Chief, Presidential Office, mid1980s
 
 (36)
 NAME:
-DPOB:
 
 Sab’awi Ibrahim Hassan Al-Tikriti
 
-‫ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1947, Tikrit
+
+‫ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1052,12 +1080,14 @@ Presidential Advisor; Minister Of Interior, Early 1990s; HalfBrother of Saddam H
 
 (38)
 NAME:
-DPOB:
 
 Barzan Ibrahim Hassan Al-Tikriti
 
-‫ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1951, Tikrit
+
+‫ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1073,12 +1103,14 @@ Commerce extérieur
 
 (39)
 NAME:
-DPOB:
 
 Huda Salih Mahdi Ammash
 
-‫هﺪى ﺻﺎﻟﺢ ﻣﻬﺪي ﻋﻤﺎش‬
+DPOB:
+
 1953, Baghdad
+
+‫هﺪى ﺻﺎﻟﺢ ﻣﻬﺪي ﻋﻤﺎش‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1090,12 +1122,14 @@ Head, Professional Bureau Of Women’s Affairs;
 
 (40)
 NAME:
-DPOB:
 
 Abd-al-Baqi Abd-al-Karim Abdallah Al-Sa’dun
 
-‫ﻋﺒﺪ اﻟﺒﺎﻗﻲ ﻋﺒﺪ اﻟﻜﺮﻳﻢ ﻋﺒﺪ اﷲ اﻟﺴﻌﺪون‬
+DPOB:
+
 1947
+
+‫ﻋﺒﺪ اﻟﺒﺎﻗﻲ ﻋﺒﺪ اﻟﻜﺮﻳﻢ ﻋﺒﺪ اﷲ اﻟﺴﻌﺪون‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1123,12 +1157,14 @@ Of Interior, 1995–2001
 
 (42)
 NAME:
-DPOB:
 
 Samir Abd al-Aziz Al-Najim
 
-‫ﺳﻤﻴﺮ ﻋﺒﺪ اﻟﻌﺰﻳﺰ اﻟﻨﺠﻢ‬
+DPOB:
+
 1937 or 1938, Baghdad
+
+‫ﺳﻤﻴﺮ ﻋﺒﺪ اﻟﻌﺰﻳﺰ اﻟﻨﺠﻢ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1146,8 +1182,6 @@ NAME:
 
 Humam Abd-al-Khaliq Abd-al-Ghafur
 
-‫هﻤﺎم ﻋﺒﺪ اﻟﺨﺎﻟﻖ ﻋﺒﺪ اﻟﻐﻔﻮر‬
-
 ALIAS:
 
 Humam ’Abd al-Khaliq ’Abd al-Rahman;
@@ -1156,6 +1190,8 @@ Humam ’Abd-al-Khaliq Rashid
 DPOB:
 
 1945, Ar-Ramadi
+
+‫هﻤﺎم ﻋﺒﺪ اﻟﺨﺎﻟﻖ ﻋﺒﺪ اﻟﻐﻔﻮر‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1199,12 +1235,14 @@ Died in 2003
 
 (46)
 NAME:
-DPOB:
 
 Saif-al-Din Al-Mashhadani
 
-‫ﺳﻴﻒ اﻟﺪﻳﻦ اﻟﻤﺸﻬﺪاﻧﻲ‬
+DPOB:
+
 1956, Baghdad
+
+‫ﺳﻴﻒ اﻟﺪﻳﻦ اﻟﻤﺸﻬﺪاﻧﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1222,8 +1260,6 @@ NAME:
 
 Fadil Mahmud Gharib
 
-‫ﻓﺎﺿﻞ ﻣﺤﻤﻮد ﻏﺮﻳﺐ‬
-
 ALIAS:
 
 Gharib Muhammad Fazel al-Mashaikhi
@@ -1231,6 +1267,8 @@ Gharib Muhammad Fazel al-Mashaikhi
 DPOB:
 
 1944, Dujail
+
+‫ﻓﺎﺿﻞ ﻣﺤﻤﻮد ﻏﺮﻳﺐ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1267,8 +1305,6 @@ NAME:
 
 Ugla Abid Sakr Al-Zubaisi
 
-‫ﻋﻜﻠﺔ ﻋﺒﺪ ﺻﻜﺮ اﻟﻘﺒﻴﺴﻲ‬
-
 ALIAS:
 
 Saqr al-Kabisi Abd Aqala
@@ -1277,6 +1313,8 @@ DPOB:
 
 1944, Kubaisi, al-Anbar
 
+‫ﻋﻜﻠﺔ ﻋﺒﺪ ﺻﻜﺮ اﻟﻘﺒﻴﺴﻲ‬
+
 NATIONALITY: Iraq
 1483 BASIS:
 
@@ -1284,12 +1322,14 @@ Ba’th Party Regional Command Chairman, Maysan
 
 (51)
 NAME:
-DPOB:
 
 Ghazi Hammud Al-Ubaidi
 
-‫ﻏﺎزي ﺣﻤﻮد اﻟﻌﺒﻴﺪي‬
+DPOB:
+
 1944, Baghdad
+
+‫ﻏﺎزي ﺣﻤﻮد اﻟﻌﺒﻴﺪي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1303,12 +1343,14 @@ Mesures économiques envers la République d'Irak – O
 
 (52)
 NAME:
-DPOB:
 
 Adil Abdallah Mahdi
 
-‫ﻋﺎدل ﻋﺒﺪ اﷲ ﻣﻬﺪي‬
+DPOB:
+
 1945, al-Dur
+
+‫ﻋﺎدل ﻋﺒﺪ اﷲ ﻣﻬﺪي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1347,12 +1389,14 @@ Ba’th Party Regional Command Chairman, Karbala
 
 (55)
 NAME:
-DPOB:
 
 Sa’d Abd-al-Majid Al-Faisal Al-Tikriti
 
-‫ﺳﻌﺪ ﻋﺒﺪ اﻟﻤﺠﻴﺪ اﻟﻔﻴﺼﻞ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1944, Tikrit
+
+‫ﺳﻌﺪ ﻋﺒﺪ اﻟﻤﺠﻴﺪ اﻟﻔﻴﺼﻞ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1368,12 +1412,14 @@ Commerce extérieur
 
 (56)
 NAME:
-DPOB:
 
 Sajida Khayrallah Tilfah
 
-‫ﺳﺎﺟﺪة ﺧﻴﺮ اﷲ ﻃﻠﻔﺎح‬
+DPOB:
+
 1937, Al-Awja, near Tikrit, Iraq
+
+‫ﺳﺎﺟﺪة ﺧﻴﺮ اﷲ ﻃﻠﻔﺎح‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1388,12 +1434,14 @@ Hussein currently has at least two wives).
 
 (57)
 NAME:
-DPOB:
 
 Raghad Saddam Hussein Al-Tikriti
 
-‫رﻏﺪ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1967, Iraq
+
+‫رﻏﺪ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1407,12 +1455,14 @@ Amman, Jordan
 
 (58)
 NAME:
-DPOB:
 
 Rana Saddam Hussein Al-Tikriti
 
-‫رﻧﺎ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1969, Iraq
+
+‫رﻧﺎ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1432,12 +1482,14 @@ Mesures économiques envers la République d'Irak – O
 
 (59)
 NAME:
-DPOB:
 
 Hala Saddam Hussein Al-Tikriti
 
-‫ﺣﻼ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1972, Iraq
+
+‫ﺣﻼ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1450,8 +1502,6 @@ NAME:
 
 Samira Shahbandar
 
-‫ﺳﻤﻴﺮة اﻟﺸﺎهﺒﻨﺪر‬
-
 ALIAS:
 
 Chadian
@@ -1459,6 +1509,8 @@ Chadian
 DPOB:
 
 1946, Baghdad, Iraq
+
+‫ﺳﻤﻴﺮة اﻟﺸﺎهﺒﻨﺪر‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1497,12 +1549,14 @@ Commerce extérieur
 
 (62)
 NAME:
-DPOB:
 
 Mohammad Barzan Ibrahim Hasan Al-Tikriti
 
-‫ﻣﺤﻤﺪ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 2 November 1972
+
+‫ﻣﺤﻤﺪ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1518,12 +1572,14 @@ Geneva, Switzerland
 
 (63)
 NAME:
-DPOB:
 
 Saja Barzan Ibrahim Hasan Al-Tikriti
 
-‫ﺳﺠﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 1 January 1978
+
+‫ﺳﺠﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1539,12 +1595,14 @@ Geneva, Switzerland
 
 (64)
 NAME:
-DPOB:
 
 Ali Barzan Ibrahim Hasan Al-Tikriti
 
-‫ﻋﻠﻲ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 18 April 1981
+
+‫ﻋﻠﻲ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1612,12 +1670,14 @@ Geneva, Switzerland
 
 (67)
 NAME:
-DPOB:
 
 Thoraya Barzan Ibrahim Hasan Al-Tikriti
 
-‫ﺛﺮﻳﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+DPOB:
+
 19 December 1980, or 19 January 1980
+
+‫ﺛﺮﻳﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1639,12 +1699,14 @@ Commerce extérieur
 
 (68)
 NAME:
-DPOB:
 
 Jawhar Majid Al-Duri
 
-‫ﺟﻮهﺮ ﻣﺠﻴﺪ اﻟﺪوري‬
+DPOB:
+
 Circa 1942, Al-Dur, Iraq
+
+‫ﺟﻮهﺮ ﻣﺠﻴﺪ اﻟﺪوري‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1661,12 +1723,14 @@ Iraq
 
 (69)
 NAME:
-DPOB:
 
 Sundus Abd Al-Ghafur
 
-‫ﺳﻨﺪس ﻋﺒﺪ اﻟﻐﻔﻮر‬
+DPOB:
+
 Circa 1967, Kirkuk, Iraq
+
+‫ﺳﻨﺪس ﻋﺒﺪ اﻟﻐﻔﻮر‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1683,12 +1747,14 @@ Iraq
 
 (70)
 NAME:
-DPOB:
 
 Nidal Al-Rabi’i
 
-‫ﻧﻀﺎل اﻟﺮﺑﻴﻌﻲ‬
+DPOB:
+
 Circa 1965, Al-Dur, Iraq
+
+‫ﻧﻀﺎل اﻟﺮﺑﻴﻌﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1711,12 +1777,14 @@ Mesures économiques envers la République d'Irak – O
 
 (71)
 NAME:
-DPOB:
 
 Intissar Al-Ubaydi
 
-‫اﻧﺘﺼﺎر اﻟﻌﺒﻴﺪي‬
+DPOB:
+
 Circa 1974
+
+‫اﻧﺘﺼﺎر اﻟﻌﺒﻴﺪي‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1842,8 +1910,6 @@ NAME:
 
 Asil Sami Mohammad Madhi Tabrah
 
-‫أﺻﻴﻞ ﺳﺎﻣـﻲ ﻣﺤﻤﺪ ﻣﺎﺿـﻲ ﻃﺒـﺮﻩ‬
-
 ALIAS:
 
 Asil Tabra
@@ -1851,6 +1917,8 @@ Asil Tabra
 DPOB:
 
 6 June 1964, Iraq
+
+‫أﺻﻴﻞ ﺳﺎﻣـﻲ ﻣﺤﻤﺪ ﻣﺎﺿـﻲ ﻃﺒـﺮﻩ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1870,8 +1938,8 @@ ALIAS:
 Dr. Adib Sha’ban
 
 ‫أدﻳﺐ ﺷﻌﺒـﺎن اﻟﻌﺎﻧــﻲ‬
-
 Adib Shaban
+
 DPOB:
 
 1952
@@ -1890,12 +1958,14 @@ Mesures économiques envers la République d'Irak – O
 
 (79)
 NAME:
-ALIAS:
 
 Sahir Berhan
 
-‫اﻟﺪآﺘﻮر ﺳﺎهــﺮ ﺑﺮهــﺎن‬
+ALIAS:
+
 Dr. Sahir Barhan
+
+‫اﻟﺪآﺘﻮر ﺳﺎهــﺮ ﺑﺮهــﺎن‬
 Saher Burhan Al-Deen
 Sahir Burhan
 
@@ -1915,16 +1985,18 @@ Saddam Hussein and was a member of the Iraqi Olympic Committee’s executive off
 
 (80)
 NAME:
-ALIAS:
 
 Maki Mustafa Hamudat
 
-‫ﻣﻜــﻲ ﻣﺼﻄﻔــﻰ ﺣﻤـﻮدة‬
+ALIAS:
+
 Maki Hamudat
 
+‫ﻣﻜــﻲ ﻣﺼﻄﻔــﻰ ﺣﻤـﻮدة‬
 Mackie Hmodat
 General Maki Al-Hamadat
 Macki Hamoudat Mustafa
+
 DPOB:
 
 Circa 1934
@@ -1948,12 +2020,14 @@ Commerce extérieur
 
 (81)
 NAME:
-ALIAS:
 
 Roodi Slewa
 
-‫رودي ﺳﻠﻴــﻮة‬
+ALIAS:
+
 Rudi Slaiwah
+
+‫رودي ﺳﻠﻴــﻮة‬
 Rudi Untaywan Slaywah
 Rudi Saliwa
 
@@ -2703,8 +2777,8 @@ NAME:
 
 IRAQI NATIONAL OIL COMPANY (INOC)
 
-Subsidiary or
 CENTRAL PETROLEUM ESTABLISHMENT
+Subsidiary or
 Associated Companies
 NORTHERN PETROLEUM ORGANIZATION
 SOUTHERN PETROLEUM ORGANIZATION
@@ -2898,11 +2972,9 @@ Commerce extérieur
 
 74
 NAME:
-
-MAYSAN SUGAR STATE ENTERPRISE
-
 Addresses:
 
+MAYSAN SUGAR STATE ENTERPRISE
 P.O. Box 9, Amara, Maysan, Iraq
 P.O. Box 3028, Maysan, Iraq
 
@@ -4598,11 +4670,9 @@ Sadoon St, Al-Ani Building, first floor, Baghdad, Iraq
 
 205
 NAME:
-
-TRADING AND TRANSPORT SERVICES COMPANY, LTD.
-
 Addresses:
 
+TRADING AND TRANSPORT SERVICES COMPANY, LTD.
 Al-Razi Medical Complex, Jabal Al-Hussein, Amman, Jordan
 P.O. Box 212953, Amman 11121, Jordan
 P.O. Box 910606, Amman 11191, Jordan
