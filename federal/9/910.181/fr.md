@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-19990101-fr-pdf-a.pdf"
+version: "1999-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/19990701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-19990701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Ordonnance du DFE sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 19 janvier 1999)
+du 22 septembre 1997 (Etat le 24 août 1999)
 
 Le Département fédéral de l'économie1,
 vu les articles 11, 2e alinéa, 12, 2e alinéa, 18, lettres b, c et d, et 23, de l'ordonnance
@@ -253,10 +253,10 @@ magnésienne moulue, dolomite)
 Mise à jour selon le ch. I de l'O du DFE du 7 déc. 1998 (RO 1999 292).
 Les dispositions de l'O du 9 juin 1986 sur les substances (RS 814.013), de l'O du 26 janv.
 1994 sur les engrais (RS 916.171) et de l'O du 8 mai 1995 sur le Livre des engrais (RS
-916.171.1) sont réservées. Conformément à l'O sur les engrais, on entend par engrais et par
-produits assimilés aux engrais: les engrais, les agents à ajouter aux engrais, les agents de
-compostage, les amendements, les cultures de micro-organismes pour le traitement des sols,
-des semences ou des plantes, ainsi que les produits influant sur la biologie du sol.
+916.171.1) sont réservées. Conformément à l'O sur les engrais, on entend par engrais et
+par produits assimilés aux engrais: les engrais, les agents à ajouter aux engrais, les agents
+de compostage, les amendements, les cultures de micro-organismes pour le traitement des
+sols, des semences ou des plantes, ainsi que les produits influant sur la biologie du sol.
 
 910.181
 
@@ -319,6 +319,7 @@ d'insectes
 5
 
 910.181
+
 Dénomination
 
 Guano*
@@ -506,7 +507,8 @@ huiles
 
 8
 
-Mise à jour selon le ch. I de l'O du DFE du 7 déc. 1998 (RO 1999 292).
+Mise à jour selon le ch. I des O du DFE du 7 déc. 1998 (RO 1999 292) et du 11 juin 1999
+(RO 1999 2132). Voir aussi les disp. fin. 11 juin 1999 à la fin de la présente annexe.
 
 910.181
 
@@ -649,6 +651,7 @@ Ovalbumine
 Caséine
 Gélatine
 Ichtyocolle
+Huiles végétales
 
 10
 
@@ -671,6 +674,9 @@ Production de sucre
 Solvant
 Auxiliaire de filtration
 
+Agent de graissage, antiagglomérant,
+ou agent antimousse
+
 910.181
 
 Agriculture biologique - O du DFE
@@ -678,11 +684,6 @@ Agriculture biologique - O du DFE
 Dénomination
 
 Remarque
-
-Huiles végétales
-
-Agent de graissage, antiagglomérant,
-ou agent antimousse
 
 Gel ou solution colloïdale de dioxyde de
 silicium
@@ -708,62 +709,80 @@ Partie C
 Ingrédients d'origine agricole n'ayant pas été produits d'une manière
 biologique, y compris plantes sauvages cueillies ne répondant pas aux
 exigences fixées dans l'ordonnance sur l'agriculture biologique
-C.1. Les produits végétaux non transformés et les produits qui en dérivent obtenus par les procédés visés dans l'introduction, chiffre 1, lettre a:
+C.1. Produits végétaux bruts et produits qui en dérivent, obtenus par les
+procédés mentionnés dans l’introduction, chiffre 1, lettre a:
 C.1.1. Fruits, noix et graines comestibles
-Noix de coco
-Noix du Brésil
 Noix de cajou
-Dattes
-Ananas
-Mangues
 Papayes
-Prunelles
-Cacao
 Fruits de la passion
 Noix de kola
-Cacahuètes
-Cynorrhodons (fruits d'églantier)
-Fruits de l'argousier
-Myrtilles
+Glands
+Fenugrec
+Malpighia
+Groseilles à maquereau (Ribes crispa L.)
+Framboises séchées (Rubus idaeus L.)
+Groseilles rouges séchées (Ribes rubrum L.)
+Pignons de pin
+C.1.2. Epices et fines herbes comestibles
+Petit galanga (Alpinia officinarum)
+Piment de Jamaïque (Pimenta dioica)
+Graines de raifort (Armoracia)
+Cardamome (Fructus cardamomi)
+Cannelle (Cinnamonmum zeylanicum)
 11
 
 910.181
 
 Agriculture
 
-Sirop d'érable
-Quinoa
-Amarante
-Graines de raifort
-Glands
-Fenugrec
-Malpighia
-Poudre de bananes séchées (Musa. L.)
-Groseilles à maquereau (Ribes crispa L.)
-Poudre de fraises séchées (Fragaria L.)
-Framboises séchées (Rubus idaeus L.)
-Groseilles rouges séchées (Ribes rubrum L.)
-Pignons de pin
-Graines de radis.
-C.1.2. Epices et fines herbes comestibles
-Petit galanga (Alpinia officinarum)
-Piment de Jamaïque (Pimenta dioica).
-C.1.3. Céréales
-Riz sauvage (Zizania plauspra).
-C.1.4. Graines et fruits oléagineux
-Graines de sésame.
-C.1.5. Divers
-Algues, y compris les algues marines.
-C.2. Produits végétaux, obtenus par les procédés mentionnés dans l'introduction, chiffre 1, lettre a:
-C.2.1. Graisses et huiles, même raffinées, mais non chimiquement modifiées, issues de végétaux autres que les végétaux suivants:
-Olives
-Tournesols.
-C.2.2. Sucres, amidons et fécules
-Sucre de canne et de betterave
-Amidons et fécules non chimiquement modifiés
-Pâtes séchées de farine, d'amidon ou de fécule de riz en feuilles
-Gluten
-Fructose.
+Clous de girofle (Syzygium aromaticum)
+Gingembre (Zingiber officinale)
+Cresson de fontaine (Nasturtium officinale)
+C.1.3. Divers
+Algues, y compris les algues marines
+C.2. Produits végétaux obtenus par les procédés mentionnés dans
+l’introduction, chiffre 1, lettre b:
+C.2.1. Graisses et huiles, mêmes raffinées, mais non chimiquement modifiées,
+issues de végétaux autres que les végétaux suivants:
+Cacao (Theobroma cacao)
+Noix de coco (Cocos nucifera)
+Olives (Olea europaea)
+Tournesols (Helianthus annuus)
+C.2.2. Sucre, amidons, fécules, autres produits de céréales et tubercules
+Sucre de betterave
+Papier de riz (feuilles minces en pâte)
+Amidon de riz et de maïs visqueux
+Fructose
+C.2.3. Divers
+Curry, composé de:
+–
+
+coriandre (Coriandrum sativum)
+
+–
+
+moutarde (Sinapsis alba)
+
+–
+
+fenouil (Foeniculum vulgare)
+
+–
+
+gingembre (Zingiber officinale)
+
+Protéines de petits pois (Pisum ssp.)
+Rhum: uniquement à base de sucre de canne liquide
+C.3.
+
+Produits animaux
+
+Miel
+Gélatine
+Babeurre en poudre
+Organismes aquatiques comestibles, ne provenant pas de l’aquaculture
+Lactose
+Petit-lait en poudre «Herasuola»
 
 12
 
@@ -771,12 +790,17 @@ Agriculture biologique - O du DFE
 
 910.181
 
-C.3. Produits animaux
-Miel
-Gélatine
-Babeurre en poudre
-Organismes aquatiques comestibles, ne provenant pas de l'aquaculture
-Lactose.
+Dispositions finales de la modification du 11 juin 199911
+Les produits suivants peuvent être utilisés jusqu’au 31 janvier 2000:
+Mangues
+Poudre de fraises séchées
+Graisse de noix de coco
+Graisse de cacao
+Amidon de céréales et fécules non chimiquement modifiés
+
+11
+
+RO 1999 2132
 
 13
 
@@ -784,14 +808,14 @@ Lactose.
 
 Agriculture
 
-Annexe 411
+Annexe 412
 (art. 4)
 
 Liste de pays
 Argentine
 1. Produits: produits végétaux et denrées alimentaires contenant pour l'essentiel
 ces produits, conformément à l'article premier de l'ordonnance du 22
-septembre 199712 sur l'agriculture biologique.
+septembre 199713 sur l'agriculture biologique.
 2. Provenance: les produits végétaux et, s'ils ont été obtenus selon les règles de
 l'agriculture biologique, les composants de denrées alimentaires contenant
 pour l'essentiel ces produits, doivent provenir d'Argentine.
@@ -816,15 +840,16 @@ l'agriculture biologique, les composants de denrées alimentaires contenant
 pour l'essentiel ces produits, doivent provenir de l'UE ou être importés:
 a. de Suisse; ou
 b. d'un pays tiers reconnu en vertu de l'article 11, 1er alinéa, du règlement
-(CEE) no 2092/9113; ou
+(CEE) no 2092/9114; ou
 
-11
 12
 13
+14
 
 14
 
-Mise à jour selon le ch. I de l’O du DFE du 16 juin 1998 (RO 1998 1574).
+Mise à jour selon le ch. I des O du DFE du 16 juin 1998 (RO 1998 1574) et du 11 juin
+1999 (RO 1999 2132).
 RS 910.18
 A commander à l'Office suisse d'expansion commerciale (OSEC), Stampfenbachstr. 85,
 8006 Zurich.
@@ -867,7 +892,7 @@ l'agriculture biologique, les composants de denrées alimentaires contenant
 pour l'essentiel ces produits, doivent provenir de Hongrie.
 3. Organismes de certification: «Biokultura Association» ou «SKAL (Bureau de
 Hongrie)».
-4. Date limite d'inclusion: le 30 juin 1999.
+4. Date limite d'inclusion: le 30 juin 2000.
 
 15
 
