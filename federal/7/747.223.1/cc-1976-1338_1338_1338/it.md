@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338"
 title: "Ordinanza del 17 marzo 1976 concernente la navigazione sul lago di Costanza (Regolamento della Navigazione sul lago di Costanza, RNC)"
 short: "RNC"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20020101-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Decretata il 13 gennaio 1976
 Approvata dal Consiglio federale il 17 marzo 19762
 Entrata in vigore il 1° aprile 19763
 
-(Stato 5 marzo 2002)
+(Stato 27 aprile 2004)
 
 Parte prima: Norme generali
 Art. 0.01
@@ -38,7 +38,9 @@ Definizioni
 Nella presente ordinanza:
 a.
 
-il termine «nave» designa i battelli della navigazione interna, compresi i canotti e le chiatte da traghetto, altre costruzioni galleggianti destinate allo spostamento, come anche gli apparecchi galleggianti;
+il termine «nave» designa i battelli della navigazione interna, compresi i
+canotti e le chiatte da traghetto, altre costruzioni galleggianti destinate allo
+spostamento, come anche gli apparecchi galleggianti;
 
 b.
 
@@ -66,8 +68,8 @@ d’approdo, le rimesse per battelli, nonché le istallazioni destinate all’ab
 RU 1976 1338
 1
 Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002
-284 283).
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
 2
 Art. 1 del DCF del 17 mar. 1976 (RS 747.223.11).
 3
@@ -81,7 +83,8 @@ Navigazione sulle acque confinarie
 
 f.
 
-il termine «nave prioritaria» designa le navi cui l’autorità competente ha attribuito una priorità secondo l’articolo 1.15;
+il termine «nave prioritaria» designa le navi cui l’autorità competente ha
+attribuito una priorità secondo l’articolo 1.15;
 
 g.
 
@@ -124,6 +127,62 @@ il termine «giorno» designa l’intervallo tra la levata e il tramonto del sol
 p.4 per «direttiva sulle imbarcazioni da diporto» si intende la direttiva 94/25/CE
 del Parlamento europeo e del Consiglio del 16 giugno 19945 sul ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli
 Stati membri riguardanti le imbarcazioni da diporto.
+q.6 per «sostanze che possono inquinare l’acqua» s’intendono le: sostanze e i
+preparati che:
+1. sono classificati come pericolosi per l’ambiente ai sensi delle direttive
+67/548/CEE7 o 1999/45/CE8,
+4
+
+5
+
+6
+7
+
+8
+
+2
+
+Introdotta dalla Dec. della Commissione internazionale della navigazione del
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
+15.2.2000, p. 20. Il testo della direttiva può essere richiesto, ai sensi dell’O del
+21 dic. 1994 sugli emolumenti dell’UCFSM (RS 172.041.11), all’UFCL, Distribuzione
+pubblicazioni, 3003 Berna.
+Introdotta dalla Dec. della Commissione internazionale della navigazione del 23 ott. 2003,
+approvata dal CF il 24 mar. 2004 e in vigore dal 1° mag. 2004 (RU 2004 2081 2079).
+Direttiva del Consiglio del 27 giugno 1967 concernente il ravvicinamento delle
+disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
+all’imballaggio e all’etichettatura delle sostanze pericolose (67/548/CEE).
+GUCE n. L 200 del 30.7.1999. Il testo della direttiva può essere richiesto all’OSEC,
+Euro Info-Center Schweiz (Euro Info Centro Svizzera), Stampfenbachstrasse 85,
+8035 Zurigo, Internet: www.osec.ch/eics o consultato all’indirizzo
+www.europa.eu.int/eur-lex.
+
+Navigazione sul lago di Costanza
+
+2.
+3.
+
+r.9
+
+747.223.1
+
+devono essere contrassegnati con il simbolo N e la denominazione di
+pericolo «pericoloso per l’ambiente», e
+devono essere contrassegnati con le seguenti denominazioni riferite a
+pericoli particolari o a combinazioni di essi:
+– R50 altamente tossico per gli organismi acquatici,
+– R51 tossico per gli organismi acquatici,
+– R53 può provocare a lungo termine effetti negativi per l’ambiente
+acquatico;
+
+per «merci pericolose» s’intendono le sostanze, incluse soluzioni, miscele e
+oggetti, appartenenti alle classi da 1 a 9 elencate nella parte 2 dell’allegato A
+dell’Accordo europeo del 30 settembre 195710 relativo al trasporto internazionale su strada delle merci pericolose (ADR) nella versione in vigore;
+
+s.11 per «chiatta da traghetto» s’intende un veicolo destinato al servizio di
+traghettamento o impiegato per questo scopo.
 
 Parte seconda: Norme di circolazione
 Capo I: In genere
@@ -137,32 +196,44 @@ dirigerla. Questa è chiamata qui di seguito «conduttore».
 2 IM pregiudicate le norme concernenti la licenza di condurre, il conduttore di una
 
 nave motorizzata deve avere almeno 14 anni.
+3 Quando
 
-4
-5
-
-2
-
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 27 giu.
-2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283).
-GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
-15.2.2000, p. 20. Il testo della direttiva può essere richiesto, ai sensi dell’O del 21 dic.
-1994 sugli emolumenti dell’UCFSM (RS 172.041.11), all’UFCL, Distribuzione pubblicazioni, 3003 Berna.
-
-Navigazione sul lago di Costanza
-
-747.223.1
-
-3 Quando la nave naviga, il conduttore deve essere a bordo. Egli è responsabile dell’osservanza delle norme della presente ordinanza a bordo della nave. A bordo di
+la nave naviga, il conduttore deve essere a bordo. Egli è responsabile
+dell’osservanza delle norme della presente ordinanza a bordo della nave. A bordo di
 apparecchi galleggianti in servizio, il responsabile dell’apparecchio può sostituire il
 conduttore. Il responsabile dell’apparecchio non deve essere necessariamente titolare
 di una licenza di condurre.
-4 Le navi rimorchiate o affiancate devono essere poste sotto l’autorità di un conduttore soltanto se il conduttore della nave che provvede alla propulsione del convoglio
+
+4 Le navi rimorchiate o affiancate devono essere poste sotto l’autorità di un condut-
+
+tore soltanto se il conduttore della nave che provvede alla propulsione del convoglio
 o dell’insieme l’esige. Nel caso contrario, egli deve simultaneamente assumere gli
 obblighi del conduttore mancante.
 5 I conduttori delle navi rimorchiate o affiancate devono eseguire gli ordini loro dati
 
-dal conduttore dell’insieme. Nondimeno, anche senza tali ordini, essi devono prendere ogni utile provvedimento, richiesto dalle circostanze, per il buon governo delle
+dal conduttore dell’insieme. Nondimeno, anche senza tali ordini, essi devono pren-
+
+9
+10
+
+11
+
+Introdotta dalla Dec. della Commissione internazionale della navigazione del 23 ott. 2003,
+approvata dal CF il 24 mar. 2004 e in vigore dal 1° mag. 2004 (RU 2004 2081 2079).
+RS 0.741.621
+Il testo dell’accordo può essere richiesto all’Ufficio federale delle costruzioni e della
+logistica, Distribuzione pubblicazioni, 3003 Berna, Internet:
+www.bundespublikationen.ch.
+Introdotta dalla Dec. della Commissione internazionale della navigazione del 23 ott. 2003,
+approvata dal CF il 24 mar. 2004 e in vigore dal 1° mag. 2004 (RU 2004 2081 2079).
+
+3
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
+dere ogni utile provvedimento, richiesto dalle circostanze, per il buon governo delle
 loro navi.
 Art. 1.02
 
@@ -209,20 +280,16 @@ Comportamento in caso di circostanze particolari
 
 Ove insorga un pericolo imminente, i conduttori devono prendere ogni provvedimento dettato dalle circostanze, anche qualora siano costretti a derogare alle norme
 della presente ordinanza.
-
-3
-
-747.223.1
-
 Art. 1.05
-
-Navigazione sulle acque confinarie
 
 Carico e numero dei passeggeri
 
-1 Le navi non devono essere caricate oltre a quanto ammissibile. Qualora sono ap-
+1 Le
 
-poste marche di immersione, il pescaggio delle navi non deve superare il limite inferiore di queste marche.
+navi non devono essere caricate oltre a quanto ammissibile. Qualora sono
+apposte marche di immersione, il pescaggio delle navi non deve superare il limite
+inferiore di queste marche.
+
 2 Il carico deve essere disposto in modo da non pregiudicare la sicurezza delle navi e
 
 di non disturbare la visibilità necessaria al timoniere.
@@ -230,8 +297,20 @@ di non disturbare la visibilità necessaria al timoniere.
 
 superato. Se il numero dei posti lo consente, sulle navi da diporto tre bambini sotto i
 dodici anni possono contare come due adulti. In nessun caso, una nave può essere
-caricata in modo tale da pregiudicarne la sicurezza.6
+caricata in modo tale da pregiudicarne la sicurezza.12
+12
+
+4
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+Navigazione sul lago di Costanza
+
 Art. 1.06
+
+747.223.1
 
 Documenti
 
@@ -250,8 +329,8 @@ Protezione della segnaletica dell’idrovia
 
 via o ormeggiarvi.
 2 Se costata che un segnale dell’idrovia è stato levato, modificato, danneggiato o reso
-inutilizzabile, il conduttore deve avvisarne il posto di polizia più vicino.
 
+inutilizzabile, il conduttore deve avvisarne il posto di polizia più vicino.
 Art. 1.09
 
 Inquinamento dell’acqua
@@ -264,20 +343,7 @@ di polizia più vicino salvo che gli sia possibile far sparire il pericolo o l�
 2 Il conduttore o il sorvegliante di un impianto galleggiante deve avvisare senza in-
 
 dugio il posto di polizia più vicino qualora costati la presenza di carburante, lubrificanti o altre materie inquinanti.
-
-6
-
-4
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-
-Navigazione sul lago di Costanza
-
 Art. 1.10
-
-747.223.1
 
 Protezione contro il rumore, il fumo, il gas di scarico e gli odori
 
@@ -293,17 +359,25 @@ conduttore deve far tutto il possibile per salvare dette persone.
 2 Dopo un incidente, ogni persona implicata deve accertarsi delle conseguenze del
 
 medesimo, e render possibile l’accertamento della sua identità, di quella della sua
-nave e della sua parte di responsabilità. È considerata implicata in un incidente qualsiasi persona il cui comportamento può, secondo le circostanze, aver contribuito
+nave e della sua parte di responsabilità. È considerata implicata in un incidente
+qualsiasi persona il cui comportamento può, secondo le circostanze, aver contribuito
 all’incidente.
 3 Ove costati che persone o navi si trovino in pericolo sull’acqua, il conduttore, nei
 
 limiti consentiti dalla sicurezza della propria nave, deve prestare immediata assistenza. Se non può farlo da sé, deve senza indugio chiedere aiuto a terzi.
+
+5
+
+747.223.1
 Art. 1.12
+
+Navigazione sulle acque confinarie
 
 Navi incagliate o affondate
 
 Se la sicurezza della navigazione è in pericolo, il conduttore di una nave incagliata o
-affondata deve mostrare i segnali indicati negli articoli 3.08 e 3.11 e prendere immediatamente le misure necessarie per far sparire il pericolo. Se ciò non è possibile, deve avvisarne senza indugio il posto di polizia più vicino.
+affondata deve mostrare i segnali indicati negli articoli 3.08 e 3.11 e prendere immediatamente le misure necessarie per far sparire il pericolo. Se ciò non è possibile,
+deve avvisarne senza indugio il posto di polizia più vicino.
 Art. 1.13
 
 Ordini particolari
@@ -315,7 +389,8 @@ Art. 1.14
 Ordini di carattere temporaneo
 
 In certi casi particolari, segnatamente in occasione delle manifestazioni di cui all’articolo 11.05, in caso di lavori nell’acqua o sulle rive o in caso di pericolo di piena,
-l’autorità competente può emanare prescrizioni di carattere temporaneo il fine di garantire la sicurezza e la fluidità della navigazione, come anche di evitare pericoli o
+l’autorità competente può emanare prescrizioni di carattere temporaneo il fine di
+garantire la sicurezza e la fluidità della navigazione, come anche di evitare pericoli o
 svantaggi che possono derivare da questa.
 Art. 1.15
 
@@ -324,18 +399,12 @@ Navi prioritarie
 Secondo le norme della presente ordinanza, l’autorità competente, a domanda, riserva la priorità alle navi passeggeri che navigano in corso regolare secondo un orario
 pubblicato. Qualora la sicurezza e la fluidità della navigazione lo richiedano, essa
 può, a domanda, riservare tale priorità ad altre navi, eccettuate quelle da diporto.
-
-5
-
-747.223.1
-
 Art. 1.16
-
-Navigazione sulle acque confinarie
 
 Controllo
 
-I conduttori e i sorveglianti di impianti galleggianti devono fornire l’assistenza necessaria agli organi dell’autorità competente incaricati di vigilare sull’applicazione
+I conduttori e i sorveglianti di impianti galleggianti devono fornire l’assistenza
+necessaria agli organi dell’autorità competente incaricati di vigilare sull’applicazione
 delle norme della presente ordinanza.
 
 Capo II: Contrassegni delle navi
@@ -343,9 +412,13 @@ Art. 2.01
 
 Contrassegni
 
-1 Ogni nave deve essere provvista di un contrassegno, attribuito dall’autorità, da ap-
+1 Ogni
 
-plicare su ciascun bordo in un punto ben visibile. Sono esonerati da questa disposizione:
+nave deve essere provvista di un contrassegno, attribuito dall’autorità, da
+applicare su ciascun bordo in un punto ben visibile. Sono esonerati da questa disposizione:
+
+6
+
 a.
 
 le navi la cui lunghezza fuori tutto è inferiore a metri 2,50 e sprovviste di un
@@ -356,11 +429,15 @@ b.
 le tavole a vela, le canoe e le imbarcazioni a remi da corsa non dotate di
 mezzi meccanici di propulsione.
 
-Le navi in cui alla lettera b debbono portare, indipendentemente dalla loro lunghezza, il nome e l’indirizzo del proprietario o di chi è autorizzato a disporne.7
-2 L’obbligo di cui al capoverso 1 primo periodo è considerato adempiuto qualora la
-nave porti contrassegni ufficiali attribuitile dall’autorità competente per altre idrovie
-di una parte contraente dell’Accordo concernente la navigazione sul lago di Costanza8.
+747.223.1
 
+Navigazione sul lago di Costanza
+
+Le navi in cui alla lettera b debbono portare, indipendentemente dalla loro lunghezza, il nome e l’indirizzo del proprietario o di chi è autorizzato a disporne.13
+2 L’obbligo di cui al capoverso 1 primo periodo è considerato adempiuto qualora la
+
+nave porti contrassegni ufficiali attribuitile dall’autorità competente per altre idrovie
+di una parte contraente dell’Accordo del 1° giugno 197314 concernente la navigazione sul lago di Costanza.
 Art. 2.02
 
 Apposizione dei contrassegni
@@ -374,25 +451,9 @@ Art. 3.01
 
 Fuochi
 
-1 Salvo disposizione contraria, i fuochi prescritti nella presente ordinanza devono es-
+1 Salvo disposizione contraria, i fuochi prescritti nella presente ordinanza devono
 
-sere visibili da tutto l’orizzonte e gettare una luce uniforme e continua.
-
-7
-
-8
-
-6
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-RS 0.747.223.11
-
-747.223.1
-
-Navigazione sul lago di Costanza
-
+essere visibili da tutto l’orizzonte e gettare una luce uniforme e continua.
 2 A notte buia ed aria tersa, la portata deve essere di circa:
 
 Genere del fuoco
@@ -412,6 +473,10 @@ ordinario
 
 3 Nella presente ordinanza:
 
+13
+
+14
+
 a.
 
 «fuoco d’albero» (fuoco di prua) designa una luce bianca e chiara che
@@ -428,9 +493,19 @@ stessa altezza e su una stessa perpendicolare all’asse della nave;
 c.
 
 «fuoco di poppa» designa una luce bianca ordinaria o una luce bianca chiara
-che dev’essere visibile su un arco orizzontale di 135°, e più precisamente posteriormente a 67°30’ da ciascun lato, e dev’essere visibile soltanto in
-quest’arco;
+che dev’essere visibile su un arco orizzontale di 135°, e più precisamente poNuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+RS 0.747.223.11
 
+7
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
+steriormente a 67°30’ da ciascun lato, e dev’essere visibile soltanto in
+quest’arco;
 d.
 
 «luce bianca circolare» designa una luce bianca ordinaria visibile da ogni
@@ -443,7 +518,7 @@ e.
 f.
 
 «lanterna tricolore» designa una lanterna che riunisce i due fuochi laterali
-nonché il fuoco di poppa.9
+nonché il fuoco di poppa.15
 
 Art. 3.02
 
@@ -453,63 +528,70 @@ Bandiere e palloni
 
 essere sbiaditi né insudiciati. Le bandiere devono essere rettangolari ed avere almeno
 60 centimetri di altezza e di larghezza. I palloni devono avere un diametro di almeno
-50 centimetri, mentre per le navi da pesca professionale un diametro di 30 centimetri.10
+50 centimetri, mentre per le navi da pesca professionale un diametro di 30 centimetri.16
 2 Le bandiere possono essere sostituite da tavole con le stesse dimensioni e colori. I
 
 palloni possono essere sostituiti con dispositivi che, a distanza, presentino la stessa
 apparenza.
-
-9
-10
-
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-Nuovo testo del per. giusta la Dec. della Commissione internazionale della navigazione
-del 23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-
-7
-
-747.223.1
-
 Art. 3.03
-
-Navigazione sulle acque confinarie
 
 Fuochi e segnali vietati
 
 1 È vietato utilizzare fuochi o segnali diversi da quelli prescritti nella presente ordi-
 
 nanza o di farne uso in circostanze per le quali non sono prescritti o ammessi.
-2 È vietato usare bandiere o palloni che potrebbero nuocere alla visibilità o complicare l’identificazione dei segnali previsti nella presente ordinanza.
+2 È vietato usare bandiere o palloni che potrebbero nuocere alla visibilità o compli-
 
+care l’identificazione dei segnali previsti nella presente ordinanza.
 Art. 3.04
 
 Fuochi di soccorso
 
-1 I fuochi prescritti nella presente ordinanza, qualora non dovessero funzionare, de-
+1I
 
-vono essere immediatamente sostituiti con fuochi di soccorso. Tuttavia, un fuoco
-prescritto chiaro può essere sostituito con uno ordinario. I fuochi con l’intensità corrispondente alle prescrizioni, devono essere ricollocati il più presto possibile.
+fuochi prescritti nella presente ordinanza, qualora non dovessero funzionare,
+devono essere immediatamente sostituiti con fuochi di soccorso. Tuttavia, un fuoco
+prescritto chiaro può essere sostituito con uno ordinario. I fuochi con l’intensità
+corrispondente alle prescrizioni, devono essere ricollocati il più presto possibile.
+
 2 Qualora, nel caso di navi motorizzate, i fuochi di soccorso non potessero essere
 
 messi in servizio immediatamente, la nave deve portare un fuoco ordinario bianco,
 visibile su tutto l’orizzonte.
+
+15
+
+16
+
+8
+
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo del per. giusta la Dec. della Commissione internazionale della navigazione
+del 23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
+976 984).
+
+Navigazione sul lago di Costanza
+
 Art. 3.05
+
+747.223.1
 
 Lampade e riflettori
 
 È vietato far uso di lampade e riflettori:
 a.
 
-che possano essere confusi con i fuochi e i segnali previsti nella presente ordinanza o nuocere alla loro visibilità;
+che possano essere confusi con i fuochi e i segnali previsti nella presente
+ordinanza o nuocere alla loro visibilità;
 
 b.
 
-che siano abbaglianti e costituiscano pertanto un pericolo o un ostacolo per
-la navigazione o per la circolazione a terra.
+che siano abbaglianti e costituiscano pertanto un pericolo o un ostacolo per la
+navigazione o per la circolazione a terra.
 
-Art. 3.0611
+Art. 3.0617
 
 Segnaletica notturna in corso di rotta e in presenza di foschia
 
@@ -537,26 +619,13 @@ b.
 
 una luce bianca circolare.
 
-3 In deroga al capoverso 1, le navi da diporto motorizzate possono portare fuochi or-
+3 In deroga al capoverso 1, le navi da diporto motorizzate possono portare fuochi
 
-dinari invece dei fuochi chiari.
-4 In deroga ai capoversi 1 e 3, le seguenti navi possono portare una luce bianca cir-
+ordinari invece dei fuochi chiari.
+4 In deroga ai capoversi 1 e 3, le seguenti navi possono portare una luce bianca
 
-colare, invece di un fuoco d’albero (fuoco di prua), di fuochi laterali e di un fuoco di
-poppa:
-
-11
-
-8
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002
-284 283).
-
-Navigazione sul lago di Costanza
-
-747.223.1
-
+circolare, invece di un fuoco d’albero (fuoco di prua), di fuochi laterali e di un fuoco
+di poppa:
 a.
 
 navi da diporto e navi da pesca professionale dotate di motore di potenza non
@@ -569,16 +638,33 @@ navi da pesca professionale in operazione di pesca;
 c.
 
 navi da diporto e navi da pesca professionale con ammissione limitata per il
-tratto tra Stein-am-Rhein (ponte) e Sciaffusa, dotate di motore di potenza
-non superiore a 30 kW.
+tratto tra Stein-am-Rhein (ponte) e Sciaffusa, dotate di motore di potenza non
+superiore a 30 kW.
 
 5 In deroga al capoverso 1 lettera b, le navi da diporto in navigazione a motore possono riunire i fuochi laterali in una lanterna bicolore, ma questa dev’essere collocata
 sulla parte anteriore della nave sull’asse mediano.
 6 In deroga al capoverso 1 lettere a e c, le navi da diporto motorizzate, ad eccezione
-delle navi a vela, e le navi da pesca professionale, devono avere una luce bianca circolare, collocata sull’asse mediano. Questa può essere collocata anche sulla parte posteriore della nave.
-7 In deroga al capoverso 2 lettera a, le navi a vela in navigazione a vela possono riunire il fuoco di poppa e i fuochi laterali in una lanterna tricolore collocata sulla cima dell’albero. Se è impiegato un motore di potenza superiore a 4,4 kW, il fuoco di
-prua dev’essere acceso.
 
+delle navi a vela, e le navi da pesca professionale, devono avere una luce bianca circolare, collocata sull’asse mediano. Questa può essere collocata anche sulla parte
+posteriore della nave.
+
+17
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+
+9
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
+7 In deroga al capoverso 2 lettera a, le navi a vela in navigazione a vela possono
+
+riunire il fuoco di poppa e i fuochi laterali in una lanterna tricolore collocata sulla
+cima dell’albero. Se è impiegato un motore di potenza superiore a 4,4 kW, il fuoco di
+prua dev’essere acceso.
 Art. 3.07
 
 Segnaletica supplementare notturna per le navi prioritarie in corso di
@@ -601,17 +687,11 @@ modo da indicarne la sagoma.
 gianti stazionanti in luoghi autorizzati o ormeggiati direttamente o indirettamente
 alla riva.
 3 Le navi e gli impianti galleggianti le cui ancore sono gettate in modo da presentare
+
 un pericolo per la navigazione, devono portare, oltre al fuoco prescritto nel capoverso 1, almeno un secondo fuoco ordinario bianco, visibile da ogni lato, collocato a
 un metro circa sotto il primo fuoco. Qualora la sicurezza della navigazione lo esiga,
 gli ancoraggi devono essere inoltre segnalati con fuochi bianchi.
-
-9
-
-747.223.1
-
-Art. 3.0912
-
-Navigazione sulle acque confinarie
+Art. 3.0918
 
 Segnaletica diurna delle navi prioritarie in rotta
 
@@ -622,42 +702,12 @@ Segnaletica delle navi da pesca
 
 1 Le navi da pesca professionale in operazione possono portare un pallone bianco,
 
-che dev’essere posto in modo ben visibile sopra lo scafo.13
+che dev’essere posto in modo ben visibile sopra lo scafo.19
 2 Le navi dalle quali si pesca a traino devono portare una bandiera bianca.
 
-Art. 3.11
+18
 
-Segnaletica diurna delle navi e degli impianti galleggianti il cui ancoraggio può costituire un pericolo per la navigazione
-
-Le navi e gli impianti galleggianti le cui ancore sono gettate in modo da presentare
-un pericolo per la navigazione devono portare due bandiere bianche sovrapposte in
-modo da essere visibili da ogni lato. Qualora la sicurezza della navigazione lo esiga,
-gli ancoraggi devono essere inoltre segnalati con boe gialle.
-Art. 3.1214
-
-Fuoco blu a luce intermittente
-
-Le navi del servizio ufficiale di sicurezza possono mostrare un fuoco blu a luce intermittente quando si trovano in servizio urgente. Con l’autorizzazione delle autorità
-competenti, anche le navi dei vigili del fuoco, quelle del servizio contro l’inquinamento dagli olii e quelle del servizio pubblico di salvataggio possono mostrare un
-fuoco blu a luce intermittente quando si trovano in servizio urgente.
-Art. 3.1315
-
-Segnale d’immersione
-
-1 Per le immersioni effettuate dalla terra ferma, si deve piazzare una bandiera corri-
-
-spondente alla lettera «A» del regolamento internazionale delle bandiere (bandiera
-doppia la cui metà in corrispondenza del bastone è bianca mentre l’altra è blu).
-2 Per le immersioni effettuate lontano dalla riva, questa bandiera dev’essere visibile
-sulla nave o su una boa da ciascuna parte; di notte e in caso di foschia dev’essere illuminata in modo efficace.
-
-12
-
-13
-
-14
-
-15
+19
 
 10
 
@@ -666,17 +716,41 @@ Nuovo testo giusta la Dec. della Commissione internazionale della navigazione de
 (RU 1989 207 211). Giusta il n. II si applicherà al più tardi un anno dopo l’entrata
 in vigore di detta modificazione.
 Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
 
 Navigazione sul lago di Costanza
 
+Art. 3.11
+
 747.223.1
+
+Segnaletica diurna delle navi e degli impianti galleggianti il cui
+ancoraggio può costituire un pericolo per la navigazione
+
+Le navi e gli impianti galleggianti le cui ancore sono gettate in modo da presentare
+un pericolo per la navigazione devono portare due bandiere bianche sovrapposte in
+modo da essere visibili da ogni lato. Qualora la sicurezza della navigazione lo esiga,
+gli ancoraggi devono essere inoltre segnalati con boe gialle.
+Art. 3.1220
+
+Fuoco blu a luce intermittente
+
+Le navi del servizio ufficiale di sicurezza possono mostrare un fuoco blu a luce
+intermittente quando si trovano in servizio urgente. Con l’autorizzazione delle autorità competenti, anche le navi dei vigili del fuoco, quelle del servizio contro l’inquinamento dagli olii e quelle del servizio pubblico di salvataggio possono mostrare un
+fuoco blu a luce intermittente quando si trovano in servizio urgente.
+Art. 3.1321
+
+Segnale d’immersione
+
+1 Per le immersioni effettuate dalla terra ferma, si deve piazzare una bandiera corri-
+
+spondente alla lettera «A» del regolamento internazionale delle bandiere (bandiera
+doppia la cui metà in corrispondenza del bastone è bianca mentre l’altra è blu).
+2 Per le immersioni effettuate lontano dalla riva, questa bandiera dev’essere visibile
+
+sulla nave o su una boa da ciascuna parte; di notte e in caso di foschia dev’essere
+illuminata in modo efficace.
 
 Capo IV: Segnali acustici
 Art. 4.01
@@ -696,7 +770,24 @@ Segnali acustici delle navi
 zate devono, qualora la sicurezza della navigazione lo esiga, emettere i segnali acustici menzionati di seguito. Il significato è il seguente:
 a.
 
+20
+
+21
+
 un suono prolungato: «Attenzione» o «Avanzo in linea retta»
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+11
+
+747.223.1
+
+Navigazione sulle acque confinarie
 
 b.
 
@@ -728,7 +819,8 @@ In caso di poca visibilità, i porti e gli imbarcaderi possono emettere i segnal
 seguenti:
 a.
 
-due suoni brevi, ripetuti tre volte per minuto, da un avvertitore acustico appropriato o
+due suoni brevi, ripetuti tre volte per minuto, da un avvertitore acustico
+appropriato o
 
 b.
 
@@ -739,47 +831,58 @@ Art. 4.04
 Segnali acustici vietati
 
 È vietato far uso di segnali acustici diversi da quelli previsti nella presente ordinanza
-o di far uso dei segnali menzionati, in condizioni diverse da quelle prescritte o ammesse.
-
-11
-
-747.223.1
-
-Navigazione sulle acque confinarie
+o di far uso dei segnali menzionati, in condizioni diverse da quelle prescritte o
+ammesse.
 
 Capo V: Segnaletica dell’idrovia
 Art. 5.01
 
 In genere
 
-1 Impregiudicate altre prescrizioni della presente ordinanza, un conduttore deve os-
+1 Impregiudicate
 
-servare le indicazioni fornitegli dai segnali collocati sull’idrovia e previsti nel capoverso 2.
+altre prescrizioni della presente ordinanza, un conduttore deve
+osservare le indicazioni fornitegli dai segnali collocati sull’idrovia e previsti nel
+capoverso 2.
+
 2 L’allegato B della presente ordinanza definisce il genere e il significato dei segnali
-di divieto, d’obbligo, di restrizione, di raccomandazione e d’indicazione, come anche i segnali suppletivi.
-3 L’autorità competente decide del luogo e del genere di segnali che si devono collocare o togliere.
+
+di divieto, d’obbligo, di restrizione, di raccomandazione e d’indicazione, come anche
+i segnali suppletivi.
+3 L’autorità competente decide del luogo e del genere di segnali che si devono collo-
+
+care o togliere.
+
+12
+
+Navigazione sul lago di Costanza
 
 Art. 5.02
 
+747.223.1
+
 Segnaletica delle entrate dei porti, degli imbarcaderi e degli impianti
-fissi16
+fissi22
 
 1 L’entrata dei porti aperti alla navigazione (porti pubblici) è segnalata di notte e in
+
 caso di foschia con un fuoco verde sulla gettata destra e con un fuoco rosso sulla
 gettata sinistra. Inoltre, può essere previsto un fuoco giallo d’avvistamento.
-
 2 Se situati fuori dei porti, gli imbarcaderi per le navi passeggeri devono portare, di
 
 notte e in caso di foschia, un fuoco rosso e, sotto a questo, un fuoco verde durante le
-ore d’esercizio stabilite dall’autorità competente. Inoltre può essere previsto un fuoco giallo d’avvistamento.
+ore d’esercizio stabilite dall’autorità competente. Inoltre può essere previsto un fuoco
+giallo d’avvistamento.
 3 Con l’autorizzazione dell’autorità competente, i porti e gli imbarcaderi diversi da
+
 quelli menzionati nei capoversi 1 e 2 possono essere segnalati nello stesso modo.
 4 A notte fonda e con aria tersa, la portata del fuoco d’avvistamento deve essere di
+
 circa 1,5 km, quella degli altri fuochi di circa 6 km.
 5 Le luci indicate nei capoversi 1 e 2 possono anche essere lampeggianti o intermit-
 
 tenti. Per quanto riguarda colore o intervallo non devono essere confuse con luci
-d’avvertimento di tempesta.17
+d’avvertimento di tempesta.23
 
 Capo VI: Norme di rotta
 Art. 6.01
@@ -789,35 +892,40 @@ Norme generali di comportamento
 1 Il conduttore deve eseguire con sicurezza e tempestivamente ogni manovra neces-
 
 saria per l’applicazione delle norme di rotta.
-
-16
-
-17
-
-12
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-
-Navigazione sul lago di Costanza
-
-747.223.1
-
 2 Chiunque non sia in grado di condurre con sicurezza una nave in seguito a defi-
 
 cienza fisica o psichica, d’abuso di bevande alcoliche o per altre ragioni deve astenersi dal condurre una nave.
-3 Il divieto giusta il capoverso 2 è valido in particolare se è rilevato un tasso alcolemico di almeno 0,40 mg/l nell’aria alveolare espirata oppure se il tasso alcolemico
+3 Il divieto giusta il capoverso 2 è valido in particolare se è rilevato un tasso alcole-
+
+mico di almeno 0,40 mg/l nell’aria alveolare espirata oppure se il tasso alcolemico
 nel sangue è di almeno 0,8 grammi ‰ o se nell’organismo è presente una quantità
 d’alcool che determina un tale tasso alcolemico nell’aria espirata o nel sangue. Per i
-conduttori di navi passeggeri e di navi mercantili questo divieto è valido già se è rilevato un tasso alcolemico di 0,05 mg/l nell’aria espirata oppure un tasso alcolemico
-nel sangue di 0,1 grammi ‰ o se nell’organismo è presente una quantità d’alcool
-che determina un tale tasso alcolemico nell’aria espirata o nel sangue.18
+conduttori di navi passeggeri e di navi mercantili questo divieto è valido già se è
+rilevato un tasso alcolemico di 0,05 mg/l nell’aria espirata oppure un tasso alcolemico nel sangue di 0,1 grammi ‰ o se nell’organismo è presente una quantità d’alcool
+che determina un tale tasso alcolemico nell’aria espirata o nel sangue.24
 
+22
+
+23
+
+24
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+
+13
+
+747.223.1
 Art. 6.02
+
+Navigazione sulle acque confinarie
 
 Velocità
 
@@ -827,9 +935,10 @@ i 40 km/h.
 Art. 6.03
 
 Comportamento nei confronti delle navi recanti il fuoco blu a luce
-intermittente19
+intermittente25
 
-Ogni nave deve scostarsi dalla rotta dei battelli recanti la luce intermittente blu prevista all’articolo 3.12. Ove occorra bisogna fermarsi.
+Ogni nave deve scostarsi dalla rotta dei battelli recanti la luce intermittente blu
+prevista all’articolo 3.12. Ove occorra bisogna fermarsi.
 Art. 6.04
 
 Norme per l’incrocio e il sorpasso
@@ -844,40 +953,31 @@ deve spostarsi la nave che vede l’altra da dritta.
 
 d’urto, ciascuna di esse deve appoggiare a dritta in modo di passare sinistra su sinistra.
 4 In casi eccezionali, segnatamente durante manovre di accostamento e in deroga alle
+
 disposizioni del capoverso 3, il conduttore può chiedere di passare dritta su dritta a
 condizione di essersi assicurato che la manovra sia possibile senza pericolo. In tal
 caso, la sua nave emette «due suoni brevi». L’altra nave deve parimente emettere
 «due suoni brevi» e lasciare lo spazio necessario a dritta.
-
-18
-19
-
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 27 giu.
-2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-
-13
-
-747.223.1
-
 Art. 6.05
-
-Navigazione sulle acque confinarie
 
 Priorità
 
 In deroga alle disposizioni dell’articolo 6.04 senza pregiudizio per l’articolo 6.03, in
 caso di incrocio e di sorpasso:
+
+25
+
+14
+
 a.
 
 ogni nave deve scostarsi dalle navi prioritarie e dai convogli rimorchiati;
 
 b.
 
-ogni nave, eccettuate quelle prioritarie e i convogli rimorchiati, deve scostarsi dalle navi da pesca professionale, recanti il pallone previsto all’articolo
-3.10 capoverso 1;
+ogni nave, eccettuate quelle prioritarie e i convogli rimorchiati, deve
+scostarsi dalle navi da pesca professionale, recanti il pallone previsto
+all’articolo 3.10 capoverso 1;
 
 c.
 
@@ -890,7 +990,15 @@ d.
 qualsiasi nave motorizzata, eccettuate le navi prioritarie, i convogli rimorchiati e le navi da pesca professionale recanti il pallone previsto all’articolo
 3.10 capoverso 1, deve scostarsi dalle navi a remi.
 
-Art. 6.0620
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+
+Navigazione sul lago di Costanza
+
+Art. 6.0626
+
+747.223.1
 
 Comportamento rispetto alle navi prioritarie, ai convogli rimorchiati,
 alle navi da pesca professionale e ai sommozzatori
@@ -900,9 +1008,10 @@ alle navi da pesca professionale e ai sommozzatori
 nale, che devono portare un pallone conformemente all’articolo 3.10 capoverso 1,
 nonché alle navi, alle boa o ai punti sulla terra ferma segnalati conformemente
 all’articolo 3.13, le altre navi devono tenere una distanza di almeno 50 m.
-2 In deroga al capoverso 1, rispetto alle navi da pesca professionale che devono por-
+2 In deroga al capoverso 1, rispetto alle navi da pesca professionale che devono
 
-tare un pallone conformemente all’articolo 3.10 capoverso 1, le altre navi devono tenere da poppa una distanza di almeno 200 m.
+portare un pallone conformemente all’articolo 3.10 capoverso 1, le altre navi devono
+tenere da poppa una distanza di almeno 200 m.
 3 Se le circostanze locali non permettono di rispettare le distanze minime prescritte
 
 nei capoversi 1 e 2, dev’essere tenuta una distanza quanto più grande possibile.
@@ -913,33 +1022,16 @@ Comportamento di navi a vela tra esse
 Se due navi a vela s’avvicinano vicendevolmente in modo da non poter escludere un
 pericolo d’urto, devono, in deroga all’articolo 6.04 capoversi 2 e 3 scostarsi l’una
 dall’altra come segue:
-a.21 se le navi ricevono vento da un bordo differente, quella che riceve vento da
+a.27 se le navi ricevono vento da un bordo differente, quella che riceve vento da
 sinistra deve scostarsi dalla rotta dell’altra (la prua di babordo passa davanti
 alla prua di tribordo);
 b.
-
-20
-
-21
-
-14
 
 se entrambe le navi ricevono vento dallo stesso bordo, la nave a vento deve
 scostarsi da quella sottovento; in tal caso, il lato dal quale proviene il vento è
 quello del lato opposto al lato d’orientamento della grande vela.
 
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-
-Navigazione sul lago di Costanza
-
 Art. 6.08
-
-747.223.1
 
 Comportamento di navi che devono scostarsi da altre navi
 
@@ -958,16 +1050,34 @@ Art. 6.10
 
 Entrata nei porti e uscita; debarcaderi
 
-1 Le navi possono entrare in un porto o uscirne soltanto se le manovre possono av-
+1 Le navi possono entrare in un porto o uscirne soltanto se le manovre possono
 
-venire senza pericolo e senza disturbo per altre navi.
+avvenire senza pericolo e senza disturbo per altre navi.
+
+26
+
+27
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+15
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
 2 Le navi in uscita da un porto hanno la precedenza su quelle entranti. Esse devono
 
 annunciare tempestivamente la loro uscita emettendo un suono prolungato; vi si può
 rinunciare quando non si deve temere la messa in pericolo di altre navi. Le navi prioritarie, i convogli rimorchiati e le navi che debbono cercare rifugio in caso di emergenza o in presenza di venti impetuosi o di forti ondate godono, impregiudicato
 l’articolo 6.03, della precedenza rispetto alle altre navi, purché annuncino tempestivamente il loro ingresso mediante l’emissione di tre suoni prolungati. Se più navi
 aventi lo stesso diritto di precedenza si incontrano, detta precedenza spetta in ogni
-caso alla nave uscente.22
+caso alla nave uscente.28
 3 Le navi che non vogliono entrare in un porto non devono tenersi sui luoghi in cui
 
 transitano le navi che entrano nel porto o ne escono.
@@ -976,9 +1086,9 @@ transitano le navi che entrano nel porto o ne escono.
 non deve essere disturbata da altre navi. Ogni nave deve tenersi al di fuori delle zone
 dei debarcaderi che sono regolarmente utilizzati da navi passeggeri.
 5 In deroga ai divieti dei capoversi 3 e 4, le navi da pesca professionale in esercizio
-
 possono tenersi nelle zone di cui si tratta se la circolazione lo consente e se non sono
 disturbate le navi prioritarie.
+
 Art. 6.11
 
 Restrizioni alla navigazione
@@ -987,35 +1097,43 @@ Restrizioni alla navigazione
 
 non superiore a 2 kW, non debbono navigare a meno di 300 metri dalle rive o dai
 canneti che si estendono davanti alle stesse (zona costiera), a meno che intendano
-accostare, partire o stazionare.23 In siffatto caso, esse devono, se non si tratta di navi
+accostare, partire o stazionare.29 In siffatto caso, esse devono, se non si tratta di navi
 aventi precedenza e di convogli rimorchiati, scegliere la rotta la più breve e navigare
-a una velocità inferiore ai 10 km/h. Se, nei passaggi stretti, le zone costiere si tocca22
-
-23
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-
-15
-
-747.223.1
-
-Navigazione sulle acque confinarie
-
-no o sovrappongono, le navi di cui nella prima frase possono navigare al centro della
+a una velocità inferiore ai 10 km/h. Se, nei passaggi stretti, le zone costiere si toccano o sovrappongono, le navi di cui nella prima frase possono navigare al centro della
 via navigabile a velocità inferiore ai 10 km/h; se gli alti fondi non consentono di osservare tali prescrizioni, le navi si terranno alla maggior distanza possibile dalla riva.
 2 Eccettuata la limitazione di velocità, le disposizioni del capoverso 1 non si appli-
 
-cano alle navi da pesca professionale recanti il pallone previsto all’articolo 3.10 capoverso 1.
+cano alle navi da pesca professionale recanti il pallone previsto all’articolo 3.10
+capoverso 1.
 3 È vietato navigare nei campi di vegetazione acquatica come canneti, nenufari, giunchi. Se
 
 le circostanze locali lo permettono (ad es. entrate dei porti o strettoie), si deve tenere
-una distanza minima di 25 m; questa distanza non si applica alle navi da pesca professionale.24
+una distanza minima di 25 m; questa distanza non si applica alle navi da pesca
+professionale.30
+
+28
+
+29
+
+30
+
+16
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Per. introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+Navigazione sul lago di Costanza
+
 Art. 6.12
+
+747.223.1
 
 Navigazione al radar
 
@@ -1025,49 +1143,30 @@ radar. Tuttavia, salvo disposizione contraria, le prescrizioni della presente or
 restano applicabili a siffatti casi.
 Art. 6.13
 
-Navigazione in tempo di foschia, vento forte e tempesta25
+Navigazione in tempo di foschia, vento forte e tempesta31
 
 1 In tempo di foschia (ad esempio nebbia, nevicate), le navi che non possono emet-
 
 tere i segnali acustici prescritti all’articolo 6.14 non devono partire. Se la visibilità
-peggiora durante la rotta, tali navi devono raggiungere senza indugio un porto o avvicinarsi alla riva per quanto le circostanze lo consentano.
+peggiora durante la rotta, tali navi devono raggiungere senza indugio un porto o
+avvicinarsi alla riva per quanto le circostanze lo consentano.
 2 In tempo di foschia, tutte le navi debbono ridurre la loro velocità in funzione della
-diminuita visibilità. Fanno eccezione le navi prioritarie che navigano alla bussola secondo una rotta determinata e che impiegano il radar come mezzo ausiliario di navigazione.26 A eccezione delle navi che utilizzano il radar come mezzo ausiliario di
-navigazione, ogni nave deve avere una vedetta se la distanza tra la timoneria e la
-prua è superiore a 15 metri; in caso di raggruppamento di navi, la vedetta deve trovarsi sulla stessa nave del conducente. La vedetta deve essere sia a portata ottica o
-acustica del conduttore sia in relazione con quest’ultimo mediante interfono.
+
+diminuita visibilità. Fanno eccezione le navi prioritarie che navigano alla bussola
+secondo una rotta determinata e che impiegano il radar come mezzo ausiliario di
+navigazione.32 A eccezione delle navi che utilizzano il radar come mezzo ausiliario
+di navigazione, ogni nave deve avere una vedetta se la distanza tra la timoneria e la
+prua è superiore a 15 metri; in caso di raggruppamento di navi, la vedetta deve
+tro-varsi sulla stessa nave del conducente. La vedetta deve essere sia a portata ottica
+o acustica del conduttore sia in relazione con quest’ultimo mediante interfono.
 3 In caso di scarsa visibilità, le navi devono, di giorno, esporre i fuochi prescritti per
 
 la notte.
 4 Il conduttore deve prendere ogni provvedimento dettato dalle circostanze (art. 1.03
 
 e 1.04) già quando è stato dato l’avviso di vento forte o di tempesta (allegato B,
-lett. H.1 e H.2).27
-24
-25
-
-26
-
-27
-
-16
-
-Per. introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002
-284 283).
-Nuovo testo dei per. 1 e 2 giusta la Dec. della Commissione internazionale della
-navigazione del 29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il
-1° feb. 1989 (RU 1989 207 211).
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 27 giu.
-2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283).
-
-Navigazione sul lago di Costanza
-
+lett. H.1 e H.2).33
 Art. 6.14
-
-747.223.1
 
 Segnali acustici durante la navigazione in caso di foschia
 
@@ -1082,6 +1181,29 @@ emettono come segnale di nebbia in caso di foschia «due suoni prolungati».
 3 I segnali acustici di cui ai capoversi 1 e 2 devono essere ripetuti a intervalli di un
 
 minuto al massimo.
+
+31
+
+32
+
+33
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+Nuovo testo dei per. 1 e 2 giusta la Dec. della Commissione internazionale della
+navigazione del 29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il
+1° feb. 1989 (RU 1989 207 211).
+Introdotto dalla Dec. della Commissione internazionale della navigazione del 2
+7 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+
+17
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
 4 Le navi che utilizzano il radar come mezzo ausiliare di navigazione possono rinun-
 
 ciare alle emissioni dei segnali acustici prescritti nei capoversi 1 e 2 se il pericolo
@@ -1094,9 +1216,13 @@ Usi di sci nautici o di apparecchi analoghi
 1 L’uso di sci nautici o apparecchi analoghi è autorizzato soltanto di giorno e con
 
 buona visibilità.
-2 L’uso degli sci nautici e di apparecchi analoghi è vietato nelle zone costiere.
-L’autorità competente può concedere deroghe per taluni settori (canali per la partenza) e stabilire, in deroga all’articolo 6.11 capoverso 1, la velocità ammissibile in
-siffatti casi.
+2 L’uso
+
+degli sci nautici e di apparecchi analoghi è vietato nelle zone costiere.
+L’autorità competente può concedere deroghe per taluni settori (canali per la
+partenza) e stabilire, in deroga all’articolo 6.11 capoverso 1, la velocità ammissibile
+in siffatti casi.
+
 3 Il conduttore della nave trainante deve essere accompagnato da una persona inca-
 
 ricata del servizio di rimorchiaggio e della vigilanza dello sciatore e che sia idonea
@@ -1106,9 +1232,10 @@ ad assumere tale funzione.
 metri da qualsiasi altra nave e dai bagnanti. Il cavo di traino non deve essere elastico
 e non può essere trascinato a vuoto.
 5 È vietato il traino simultaneo di più di due sciatori.
-6 Il traino di oggetti volanti (cervi volanti, paracadute e apparecchi analoghi) è vie-
+6 Il
 
-tato.
+traino di oggetti volanti (cervi volanti, paracadute e apparecchi analoghi) è
+vietato.
 Art. 6.16
 
 Navi in stato d’emergenza
@@ -1116,7 +1243,8 @@ Navi in stato d’emergenza
 Se una nave in stato d’emergenza vuol chiedere soccorso deve:
 a.
 
-agitare circolarmente una bandiera rossa, o un fuoco o un qualsiasi altro oggetto adeguato;
+agitare circolarmente una bandiera rossa, o un fuoco o un qualsiasi altro
+oggetto adeguato;
 
 b.
 
@@ -1126,12 +1254,6 @@ c.
 
 emettere una serie di suoni prolungati.
 
-17
-
-747.223.1
-
-Navigazione sulle acque confinarie
-
 Capo VII: Norme di stazionamento
 Art. 7.01
 
@@ -1140,32 +1262,90 @@ Stazionamento
 1 Fuori dei porti, degli imbarcaderi e di qualsiasi altra istallazione per la navigazione,
 
 le navi e gli altri impianti galleggianti possono stazionare oltre 24 ore soltanto se
-consentito in modo generale o nel singolo caso dall’autorità competente. Questa disposizione non si applica agli apparecchi galleggianti in esercizio.
+consentito in modo generale o nel singolo caso dall’autorità competente. Questa
+disposizione non si applica agli apparecchi galleggianti in esercizio.
+
+18
+
+Navigazione sul lago di Costanza
+
+747.223.1
+
 2 Impregiudicate le disposizioni del capoverso 1, le navi e gli impianti galleggianti
 
-devono scegliere il luogo di stazionamento in modo da non intralciare la navigazione, segnatamente delle navi prioritarie.28
+devono scegliere il luogo di stazionamento in modo da non intralciare la navigazione, segnatamente delle navi prioritarie.34
 3 Le navi e gli apparecchi galleggianti in stazionamento devono essere ormeggiati o
 
 ancorati in modo sufficientemente sicuro tenuto conto della risacca e dei risucchi
 causati dalle altre navi. Essi devono poter secondare i dislivelli dell’acqua.
 
-Capo VIII: Merci pericolose
+Capo VIII:35 Sostanze che possono inquinare le acque e merci pericolose
 Art. 8.01
 
-Divieto di trasportare merci che possono inquinare le acque
+Divieto di trasporto
 
-Il trasporto di merci che possono inquinare le acque, segnatamente di combustibili o
-carburanti liquidi, di prodotti chimici liquidi, solidi o gassosi, è vietato.
+1 Il trasporto di sostanze che possono inquinare le acque e di merci pericolose è
+
+vietato.
+2 Per le chiatte da traghetto autorizzate per il trasporto di veicoli a motore il divieto
+
+di cui al capoverso 1 non vale per il trasporto di:
+a.
+
+veicoli a motore che trasportano merci alle condizioni riportate nella
+sottosezione 1.1.3.1 lettere a, b, c ed e, nella sottosezione 1.1.3.2 lettere a, b,
+d, e e g, e nella sottosezione 1.1.3.3 dell’ADR36 oppure
+
+b.
+
+passeggeri che recano con sé sostanze che possono inquinare le acque o
+merci pericolose, se dette sostanze o merci sono imballate conformemente ai
+criteri della vendita al minuto e se sono destinate all’uso personale o domestico, al tempo libero o allo sport, a condizione che i passeggeri abbiano
+adottato tutte le misure volte ad evitare una fuoriuscita del contenuto in
+normali condizioni di trasporto. Le sostanze che possono inquinare le acque
+o le merci pericolose in grossi recipienti (IBC), grandi imballaggi o cisterne
+non sono considerate imballate conformemente ai criteri della vendita al
+minuto.
+
+3 I conducenti di veicoli a motore che trasportano sostanze che possono inquinare
+
+l’acqua o merci pericolose possono condurre il proprio veicolo a motore sulla chiatta
+da traghetto soltanto se questo può essere trasportato ai sensi del capoverso 2 o se
+sussiste un’eccezione al trasporto sulla chiatta da traghetto ai sensi dell’articolo 16.02, capoverso 6. Il periodo 1 si applica per analogia ai passeggeri che recano
+con sé sostanze che possono inquinare le acque o merci pericolose.
+
+34
+
+35
+
+36
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 ott. 2003, approvata dal CF il 24 mar. 2004 e in vigore dal 1° mag. 2004 (RU 2004
+2081 2079).
+RS 0.741.621
+
+19
+
+747.223.1
+
+Navigazione sulle acque confinarie
 
 Capo IX: Navigazione delle navi passeggeri
 Art. 9.01
 
 Operazioni ai debarcaderi
 
-1 L’imbarco e lo sbarco di passeggeri sono autorizzati soltanto ai debarcaderi am-
+1 L’imbarco
 
-messi a tale scopo dall’autorità competente.
+e lo sbarco di passeggeri sono autorizzati soltanto ai debarcaderi
+ammessi a tale scopo dall’autorità competente.
+
 2 Ai debarcaderi destinati al servizio pubblico, le navi passeggeri giusta l’articolo
+
 1.15 prima frase hanno la precedenza.
 3 Se le manovre svolte al debarcadero sono disciplinate da persone debitamente inca-
 
@@ -1181,18 +1361,6 @@ possano avvenire senza pericolo.
 2 I passeggeri possono utilizzare soltanto le entrate, le uscite, le passerelle, i debar-
 
 caderi, gli accessi e le scale destinate all’imbarco e allo sbarco. Nessun passeggero
-28
-
-18
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-
-Navigazione sul lago di Costanza
-
-747.223.1
-
 può montare a bordo o scendere senza l’autorizzazione del conduttore o del suo
 mandatario.
 Art. 9.03
@@ -1202,8 +1370,8 @@ Sicurezza e ordine a bordo e nei debarcaderi
 1 I passeggeri e gli utenti dei debarcaderi debbono comportarsi in modo da non pre-
 
 giudicare la sicurezza della navigazione, l’ordine a bordo e ai debarcaderi. Senza
-pregiudicare gli ordini impartiti dai conduttori in virtù dell’articolo 1.02 capoverso
-2, i passeggeri devono parimente conformarsi a quelli delle persone responsabili dei
+pregiudicare gli ordini impartiti dai conduttori in virtù dell’articolo 1.02 capoverso 2,
+i passeggeri devono parimente conformarsi a quelli delle persone responsabili dei
 debarcaderi. Se vi è da temere che delle persone possano porre in pericolo il servizio
 della navigazione o incomodare considerevolmente gli altri passeggeri, dev’essere
 rifiutato il trasporto di tali persone.
@@ -1221,6 +1389,12 @@ Numero massimo dei passeggeri
 
 Il numero massimo dei passeggeri deve essere indicato in un luogo ben visibile.
 
+20
+
+Navigazione sul lago di Costanza
+
+747.223.1
+
 Capo X: Disposizioni speciali per il Reno
 Art. 10.01
 
@@ -1232,35 +1406,19 @@ a.
 al Vecchio Reno, dal ponte tra Rheineck e Gaissau allo sbocco nel lago di
 Costanza (fine della palancolata);
 
-b.29 al settore compreso tra Frauenpfahl nella baia di Costanza ed il debarcadero
+b.37 al settore compreso tra Frauenpfahl nella baia di Costanza ed il debarcadero
 di Ermatingen;
-c.30 al settore compreso tra la linea debarcadero di Oehningen/debarcadero superiore di Eschenz, a monte della Stiegener Enge, ed il ponte stradale Sciaffusa-Feuerthalen.
-
-29
-
-30
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-
-19
-
-747.223.1
-
+c.38 al settore compreso tra la linea debarcadero di Oehningen/debarcadero superiore di Eschenz, a monte della Stiegener Enge, ed il ponte stradale Sciaffusa-Feuerthalen.
 Art. 10.02
-
-Navigazione sulle acque confinarie
 
 Disposizioni particolari
 
 1 Sui settori menzionati all’articolo 10.01, la priorità prevista all’articolo 6.05 lettera
 
 a si applica soltanto alle navi passeggeri.
-2 L’articolo 6.05 lettere b a d, come anche l’articolo 6.11 capoversi 1 e 2 non si applicano ai settori menzionati all’articolo 10.01.
+2 L’articolo 6.05 lettere b a d, come anche l’articolo 6.11 capoversi 1 e 2 non si
+
+applicano ai settori menzionati all’articolo 10.01.
 3 L’articolo 6.07 non si applica ai settori menzionati all’articolo 10.01 lettere b e c.
 
 Art. 10.03
@@ -1277,24 +1435,54 @@ b.
 
 di 10 km/h sul settore menzionato all’articolo 10.01 lettera b;
 
-c.31 di 10 km/h in navigazione contro corrente e di 20 km/h in navigazione discendente lungo il settore menzionato all’articolo 10.01 lettera c.
+c.39 di 10 km/h in navigazione contro corrente e di 20 km/h in navigazione
+discendente lungo il settore menzionato all’articolo 10.01 lettera c.
 2 In deroga al capoverso 1 lettera b, la velocità massima ammessa per le navi passeg-
 
-geri è di 10 km/h in salita e di 20 km/h in discesa.32
+geri è di 10 km/h in salita e di 20 km/h in discesa.40
+
+37
+
+38
+
+39
+
+40
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+21
+
+747.223.1
 Art. 10.04
+
+Navigazione sulle acque confinarie
 
 Incrocio e sorpasso
 
-1 In caso di incrocio, le navi devono tenere la destra. Se non è possibile possono te-
+1 In caso di incrocio, le navi devono tenere la destra. Se non è possibile possono
 
-nere la sinistra a condizione d’emettere tempestivamente il segnale acustico prescritto.
+tenere la sinistra a condizione d’emettere tempestivamente il segnale acustico
+prescritto.
 2 L’incrocio o il sorpasso è autorizzato soltanto se il canale presenta una larghezza
+
 sufficiente affinché la manovra avvenga senza pericolo.
 3 Qualora il canale non presenti una larghezza sufficiente per l’incrocio, la nave
+
 ascendente deve aspettare a valle della strettoia sinché sia passata la nave discendente. Se l’incrocio in siffatto passaggio è inevitabile, i conduttori devono prendere
 tutte le misure possibili affinché ciò avvenga in un luogo e in condizioni presentanti
 soltanto minimo pericolo.
-
 Art. 10.05
 
 Passaggio sotto i ponti
@@ -1306,28 +1494,10 @@ quest’ultimi. Se vi è da temere che delle navi abbiano a incrociarsi sotto un
 nave ascendente deve aspettare a valle del ponte il passaggio della nave discendente.
 Se richiesto dalla sicurezza della navigazione, le navi devono annunciare mediante
 «un suono prolungato» il loro avvicinarsi a un ponte.
-
-31
-
-32
-
-20
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-
-Navigazione sul lago di Costanza
-
-747.223.1
-
 2 In deroga alle disposizioni del capoverso 1, l’incrocio è autorizzato se in prossimità
+
 immediata dei ponti e sotto questi ultimi il canale presenta una larghezza sufficiente
 al passaggio simultaneo di due navi.
-
 Art. 10.06
 
 Obbligo d’attesa verso le navi passeggeri
@@ -1357,9 +1527,17 @@ Navigazione in tempo di foschia
 
 Le navi devono arrestarsi se in seguito a diminuzione della visibilità vi è pericolo per
 la navigazione.
+
+22
+
+Navigazione sul lago di Costanza
+
 Art. 10.10
 
-Segnaletica notturna degli apparecchi galleggianti, delle navi al lavoro e delle navi incagliate o affondate
+747.223.1
+
+Segnaletica notturna degli apparecchi galleggianti, delle navi al
+lavoro e delle navi incagliate o affondate
 
 1 Gli apparecchi galleggianti e le navi che effettuano lavori nell’acqua come anche le
 
@@ -1375,10 +1553,11 @@ sul o sui lati in cui il passaggio non può essere effettuato senza pericolo, un
 fuoco ordinario rosso collocato alla stessa altezza come il fuoco rosso di cui
 alla lettera a.
 
-2 I fuochi di cui al capoverso 1 devono essere collocati a un’altezza tale da essere visibili da tutti i lati. Se la posizione di una nave affondata impedisce il collocamento
+2 I fuochi di cui al capoverso 1 devono essere collocati a un’altezza tale da essere
+
+visibili da tutti i lati. Se la posizione di una nave affondata impedisce il collocamento
 dei fuochi su quest’ultima, i fuochi devono essere collocati su un canotto o in altro
 modo adeguato.
-
 Art. 10.11
 
 Segnaletica diurna di apparecchi galleggianti, navi al lavoro e navi
@@ -1387,15 +1566,10 @@ incagliate o affondate
 1 Gli apparecchi galleggianti e le navi che effettuano lavori nell’acqua come anche le
 
 navi incagliate o affondate devono recare:
-21
-
-747.223.1
-
-Navigazione sulle acque confinarie
-
 a.
 
-sul o sui lati in cui il passaggio può essere effettuato senza pericolo, una bandiera di cui la metà superiore è rossa e quella inferiore bianca oppure due
+sul o sui lati in cui il passaggio può essere effettuato senza pericolo, una
+bandiera di cui la metà superiore è rossa e quella inferiore bianca oppure due
 bandiere sovrapposte la superiore rossa e l’inferiore bianca;
 
 b.
@@ -1404,9 +1578,10 @@ sul o sui lati in cui il passaggio non può essere effettuato senza pericolo, un
 bandiera rossa collocata alla stessa altezza come la bandiera rossa e bianca o
 la bandiera rossa di cui alla lettera a.
 
-2 Le bandiere di cui al capoverso 1 devono essere collocate a un’altezza tale da essere visibili da tutti i lati. Se la posizione di una nave affondata impedisce il collocamento delle bandiere su quest’ultima si provvederà a collocarle su un canotto o in
-altro modo adeguato.
+2 Le bandiere di cui al capoverso 1 devono essere collocate a un’altezza tale da
 
+essere visibili da tutti i lati. Se la posizione di una nave affondata impedisce il collocamento delle bandiere su quest’ultima si provvederà a collocarle su un canotto o in
+altro modo adeguato.
 Art. 10.12
 
 Stazionamento vietato
@@ -1423,6 +1598,13 @@ Posa e segnalazione di attrezzi di pesca
 prioritarie, giusta l’articolo 1.15 prima frase, in prossimità dell’entrata dei porti e dei
 debarcaderi delle navi passeggeri come anche nei canali dei settori del Reno soltanto
 se non è intralciata la navigazione.
+
+23
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
 2 La posizione delle reti, delle nasse e di altri attrezzi da pesca che potessero intral-
 
 ciare la navigazione deve essere segnalata mediante boe bianche in numero sufficiente.
@@ -1430,26 +1612,21 @@ Art. 11.02
 
 Pesca al traino
 
-La pesca al traino fatta da diverse navi facenti rotta di fronte o in fila indiana è vietata.
+La pesca al traino fatta da diverse navi facenti rotta di fronte o in fila indiana è
+vietata.
 Art. 11.03
 
 Idroplani
 
 Le prescrizioni concernenti la circolazione sono applicabili agli idroplani nella misura in cui non si applica il diritto concernente la navigazione aerea.
-
-22
-
-Navigazione sul lago di Costanza
-
 Art. 11.04
 
-747.223.1
-
-Divieto di fare il bagno e d’immersione33
+Divieto di fare il bagno e d’immersione41
 
 1 Il bagno e l’immersione fuori dei bagni pubblici a meno di 100 m dalle entrate dei
+
 porti e degli imbarcaderi per le navi passeggeri è vietato, se in tal modo si intralcia la
-navigazione.34
+navigazione.42
 2 È vietato ai bagnanti di avvicinarsi a navi o di attaccarvisi senza autorizzazione.
 
 Art. 11.05
@@ -1471,9 +1648,26 @@ dall’autorità competente. L’approvazione può essere accordata soltanto se 
 compromesse la sicurezza e la fluidità della navigazione e non vi è motivo di temere
 pericoli o svantaggi a danno della navigazione.
 
+41
+
+42
+
+24
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+Navigazione sul lago di Costanza
+
+747.223.1
+
 Parte terza: Disposizioni d’ammissione
 Capo XII: Autorizzazione per condurre navi
-Art. 12.0135
+Art. 12.0143
 
 Obbligo del permesso
 
@@ -1487,41 +1681,18 @@ Licenza di condurre
 
 Categoria A:
 Categoria B:
-33
-
-34
-
-35
-
-navi motorizzate non rientranti nelle categorie B e C;
-navi passeggeri;
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-
-23
-
-747.223.1
-
 Categoria C:
 Categoria D:
 
-Navigazione sulle acque confinarie
-
+navi motorizzate non rientranti nelle categorie B e C;
+navi passeggeri;
 navi mercantili e apparecchi galleggianti muniti di mezzi
 meccanici di propulsione;
 navi a vela.
 
 2 Per condurre navi a vela dotate di motore di potenza superiore a 4,4 kW, occorre
 
-inoltre una licenza della categoria A.36
+inoltre una licenza della categoria A.44
 3 La licenza di condurre della categoria B o C è parimente valida per le navi della
 
 categoria A.
@@ -1530,20 +1701,44 @@ categoria A.
 oneri. Essa può segnatamente essere limitata a taluni tipi di navi e a taluni settori
 della via navigabile per ogni categoria.
 5 Senza pregiudizio per le disposizioni del capoverso 1, l’idoneità a condurre deve
-essere provata quando si tratta di navi di costruzione speciale (art. 14.01 cpv. 3 prima frase).
+
+essere provata quando si tratta di navi di costruzione speciale (art. 14.01 cpv. 3 prima
+frase).
 6 Per condurre una nave passeggeri con un numero massimo consentito di dodici
 
 persone è sufficiente la licenza di condurre rispettivamente della categoria A e D. In
 deroga all’articolo 12.03 capoverso 1 lettera a, il titolare della licenza di condurre
-deve avere almeno 21 anni.37
+deve avere almeno 21 anni.45
+
+43
+
+44
+
+45
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+25
+
+747.223.1
 Art. 12.03
+
+Navigazione sulle acque confinarie
 
 Condizioni generali da cui dipende il conseguimento di una licenza
 di condurre
 
 1 Il titolare di una licenza di condurre deve:
 
-a.38 aver raggiunto l’età di:
+a.46 aver raggiunto l’età di:
 per la licenza della categoria A:
 categoria B:
 categoria C:
@@ -1564,30 +1759,9 @@ aver superato gli esami prescritti (art. 12.05).
 
 2 Le condizioni di idoneità richieste giusta il capoverso 1 lettera b sono adempiute se
 
-il candidato ha un udito e un’acuità visiva sufficienti, non è affetto da daltonismo e
-la sua condotta precedente consente di presumere che egli abbia osservate le prescrizioni e che avrà cura rispetto agli altri navigatori.
-
-36
-
-37
-38
-
-24
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-
-Navigazione sul lago di Costanza
-
+il candidato ha un udito e un’acuità visiva sufficienti, non è affetto da daltonismo e la
+sua condotta precedente consente di presumere che egli abbia osservate le prescrizioni e che avrà cura rispetto agli altri navigatori.
 Art. 12.04
-
-747.223.1
 
 Tempo di navigazione richiesto per il conseguimento della licenza di
 condurre delle categorie B e C
@@ -1596,7 +1770,8 @@ condurre delle categorie B e C
 
 a.
 
-un periodo di navigazione di nove mesi di cui almeno cinque sul lago di Costanza per le navi di una capacità non superiore a 60 persone;
+un periodo di navigazione di nove mesi di cui almeno cinque sul lago di
+Costanza per le navi di una capacità non superiore a 60 persone;
 
 b.
 
@@ -1606,9 +1781,9 @@ per le navi di una capacità di più di 60 persone.
 2 Il richiedente di una licenza di condurre della categoria C deve aver compiuto un
 
 periodo di navigazione pratica di un anno di cui almeno 6 mesi sul lago di Costanza.
-3 Il periodo di navigazione deve essere trascorso a bordo di una nave dello stesso ti-
+3 Il periodo di navigazione deve essere trascorso a bordo di una nave dello stesso tipo
 
-po di quello per cui è chiesta la licenza di condurre.
+di quello per cui è chiesta la licenza di condurre.
 4 È riconosciuto come periodo di navigazione il tempo durante cui il richiedente si è
 
 trovato a bordo di una nave in servizio e ha ricevuto istruzioni concernenti i doveri
@@ -1619,6 +1794,11 @@ Esame di conduttore
 
 Il richiedente di una licenza di condurre deve provare lo propria attitudine in un
 esame teorico e pratico. Tale esame concerne segnatamente i punti seguenti:
+
+46
+
+26
+
 a.
 
 prescrizioni concernenti la polizia di navigazione;
@@ -1626,6 +1806,14 @@ prescrizioni concernenti la polizia di navigazione;
 b.
 
 comportamento nei singoli casi;
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+
+Navigazione sul lago di Costanza
+
+747.223.1
 
 c.
 
@@ -1657,45 +1845,62 @@ d.
 
 condizioni e oneri;
 
-e.39 autorità rilasciante la licenza, luogo e data dell’allestimento.
-2 Se una licenza di condurre è andata smarrita, l’autorità che l’ha rilasciata può al-
+e.47 autorità rilasciante la licenza, luogo e data dell’allestimento.
+2 Se
 
-lestire su domanda una copia designata come tale.
-
-39
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-
-25
-
-747.223.1
-
-Art. 12.0740
-
-Navigazione sulle acque confinarie
+una licenza di condurre è andata smarrita, l’autorità che l’ha rilasciata può
+allestire su domanda una copia designata come tale.
+Art. 12.0748
 
 Cambiamento di residenza abituale
 
-Se il titolare di una licenza di condurre cambia domicilio per recarsi da uno Stato costiero sul lago di Costanza nell’altro Stato costiero, o da uno Stato non costiero in
+Se il titolare di una licenza di condurre cambia domicilio per recarsi da uno Stato
+costiero sul lago di Costanza nell’altro Stato costiero, o da uno Stato non costiero in
 uno Stato costiero diverso da quello che ha rilasciato la licenza di condurre, è tenuto
-a far rinnovare la sua licenza di condurre presso l’autorità competente secondo la legislazione nazionale.
-Art. 12.0841
+a far rinnovare la sua licenza di condurre presso l’autorità competente secondo la
+legislazione nazionale.
+Art. 12.0849
 
 Revoca e limitazione della licenza di condurre
 
-La licenza di condurre può essere revocata o limitata nella misura in cui le condizioni di rilascio previste nell’articolo 12.03 capoverso 1 lettera b non sono più
-adempiute. Questa disposizione si applica parimenti se il titolare ha navigato sotto
-notevole influsso di bevande alcooliche o di altre sostanze inebrianti oppure se ha
-violato gravemente i propri doveri di conduttore.
-Art. 12.0942
+La licenza di condurre può essere revocata o limitata nella misura in cui le condizioni di rilascio previste nell’articolo 12.03 capoverso 1 lettera b non sono più adempiute. Questa disposizione si applica parimenti se il titolare ha navigato sotto notevole influsso di bevande alcooliche o di altre sostanze inebrianti oppure se ha violato
+gravemente i propri doveri di conduttore.
+Art. 12.0950
 
 Riconoscimento di altre licenze di condurre
 
 Se il conduttore di una nave di diporto è titolare di un certificato di capacità ufficiale
-rilasciato da uno Stato costiero del lago di Costanza ma non valevole per questo lago, oppure del Certificato internazionale rilasciato ai sensi della risoluzione ECE
-n. 40 TRANS/SC.3/14743, il certificato di capacità e il Certificato internazionale sono nondimeno riconosciuti come licenza di condurre giusta l’articolo 12.02 per un
+rilasciato da uno Stato costiero del lago di Costanza ma non valevole per questo lago,
+47
+
+48
+
+49
+
+50
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+
+27
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
+oppure del Certificato internazionale rilasciato ai sensi della risoluzione ECE n. 40
+TRANS/SC.3/14751, il certificato di capacità e il Certificato internazionale sono
+nondimeno riconosciuti come licenza di condurre giusta l’articolo 12.02 per un
 periodo di 30 giorni in totale nell’arco di un anno civile. I giorni per i quali il riconoscimento è valido devono essere certificati mediante attestazione dell’autorità
 competente.
 Art. 12.10
@@ -1706,37 +1911,8 @@ Licenza di condurre per il Reno
 
 boa a valle del ponte stradale all’altezza della casetta chiamata «Hettlerhäuschen») e
 il ponte stradale Sciaffusa-Feuerthalen deve comprovare di possedere una conoscenza particolareggiata delle condizioni di questo settore. L’esame pratico deve rilevare la capacità di comportarsi correttamente in navigazione su tale settore. Le disposizioni degli articoli 12.01 a 12.08 restano valide; l’articolo 12.09 non è applicabile.
-
-40
-
-41
-
-42
-
-43
-
-26
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002
-284 283).
-Il testo della risoluzione può essere richiesto, ai sensi dell’O del 21 dic. 1994 sugli
-emolumenti dell’UCFSM (RS 172.041.11), all’UFCL, Distribuzione pubblicazioni,
-3003 Berna.
-
-Navigazione sul lago di Costanza
-
-747.223.1
-
-2 Inoltre, i richiedenti della licenza di condurre delle categorie B o C devono com-
-
-provare di aver navigato su tale settore al timone di una nave almeno 20 volte a
+2 Inoltre, i richiedenti della licenza di condurre delle categorie B o C devono
+comprovare di aver navigato su tale settore al timone di una nave almeno 20 volte a
 monte e a valle durante i tre anni precedenti la domanda.
 
 Capo XIII: Costruzione ed equipaggiamento delle navi
@@ -1749,7 +1925,7 @@ Principio
 disposizioni della presente ordinanza e da garantire la sicurezza della navigazione.
 2 Se vi sono dubbi circa la costruzione e l’equipaggiamento, in occasione di sopral-
 
-luoghi possono essere richieste le prove necessarie.44
+luoghi possono essere richieste le prove necessarie.52
 Art. 13.02
 
 Galleggiabilità
@@ -1760,13 +1936,33 @@ Art. 13.03
 
 Stabilità, bordo libero e marchi di immersione
 
-La stabilità e il bordo libero delle navi devono essere sufficienti per tutte le condizioni di carico corrispondenti al loro uso; le navi passeggeri e mercantili devono recare dei marchi di immersione.
+La stabilità e il bordo libero delle navi devono essere sufficienti per tutte le condizioni di carico corrispondenti al loro uso; le navi passeggeri e mercantili devono
+recare dei marchi di immersione.
+
+51
+
+52
+
+28
+
+Il testo della risoluzione può essere richiesto, ai sensi dell’O del 21 dic. 1994 sugli
+emolumenti dell’UCFSM (RS 172.041.11), all’UFCL, Distribuzione pubblicazioni,
+3003 Berna.
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+Navigazione sul lago di Costanza
+
 Art. 13.04
+
+747.223.1
 
 Manovrabilità
 
-Ciascuna nave deve essere dotata di un impianto di governo dal funzionamento sicuro e tale da garantire una buona manovrabilità.
-Art. 13.0545 Rumore massimo ammissibile in servizio
+Ciascuna nave deve essere dotata di un impianto di governo dal funzionamento
+sicuro e tale da garantire una buona manovrabilità.
+Art. 13.0553 Rumore massimo ammissibile in servizio
 Il livello di pressione acustica delle navi, misurato secondo la norma EN 22 922
 (stato: novembre 1993), non deve superare 72 dB(A).
 Art. 13.06
@@ -1776,32 +1972,17 @@ Avvertitori acustici
 1 Le navi, eccettuate quelle a remi, devono essere dotate di un avvertitore acustico
 
 adeguato, collocato in modo da consentire la libera propagazione del suono.
+2 Gli avvertitori acustici delle navi passeggeri, delle navi mercantili, come anche
 
-44
-45
-
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-
-27
-
-747.223.1
-
-Navigazione sulle acque confinarie
-
-2 Gli avvertitori acustici delle navi passeggeri, delle navi mercantili, come anche de-
-
-gli apparecchi galleggianti devono avere un livello di pressione acustica compreso
-tra i 130 e i 140 dB (A) misurato a circa un metro innanzi al centro della fonte sonora.46
+degli apparecchi galleggianti devono avere un livello di pressione acustica compreso
+tra i 130 e i 140 dB (A) misurato a circa un metro innanzi al centro della fonte
+sonora.54
 Art. 13.07
 
 Impianti di pompaggio.
 
 1 Le navi devono essere dotate di sufficienti impianti e apparecchi di pompaggio
-2 Gli impianti di pompaggio automatici istallati nel fondo della stiva sono vietati.47
+2 Gli impianti di pompaggio automatici istallati nel fondo della stiva sono vietati.55
 
 Art. 13.08
 
@@ -1815,100 +1996,27 @@ Art. 13.09
 Apparecchi radar
 
 Gli apparecchi radar devono essere del tipo ammesso dall’autorità competente e adeguati alla navigazione sul lago di Costanza.
-Art. 13.1048
+Art. 13.1056
 
 Protezione delle acque
 
 1 Le navi devono essere costruite in modo da non alterare le acque.
-2 Le navi passeggeri, le altre navi come anche gli impianti galleggianti provvisti di
 
-impianti per cucinare e di impianti sanitari devono essere dotati dei relativi recipienti
-necessari per raccogliere le materie fecali, le acque usate e i rifiuti.49
-3 Per il ricupero dell’olio e del carburante deve essere istallato sotto i motori fissi un
-raccoglitore appropriato. Quest’ultimo non è necessario se sul davanti e sul dietro
-del motore sono istallati paratie o madieri per impedire lo scolo di olio o di carburante in altre parti della nave.
-4 Gli impianti per raccogliere le materie di cui ai capoversi 2 e 3 devono essere con-
-
-cepiti in modo da consentire l’eliminazione a terra del contenuto.
-5 La parete esterna della nave non deve costituire contemporaneamente un deposito
-
-per recipienti contenenti liquidi in grado di inquinare le acque.
-6 La vernice delle parti esteriori delle navi e degli impianti galleggianti deve essere
-
-tale da non alterare la qualità dell’acqua.
-
-46
-47
-48
-49
-
-28
-
-Per l’entrata in vigore vedi art. 16.04 cpv. 2 lett. b della presente O.
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-Per l’entrata in vigore vedi art. 16.04 cpv. 2 lett. c della presente O.
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002
-284 283).
-
-Navigazione sul lago di Costanza
-
-Art. 13.1150
-
-747.223.1
-
-Motori a miscela
-
-I motori a miscela carburante-olio-lubrificante possono essere usati solo se il carburante non contiene più del 2 per cento di olio (miscela 1:50). ...51
-Art. 13.11a52 Emissioni di gas di scarico
-1 L’allegato C alla presente ordinanza contiene le prescrizioni sui gas di scarico dei
-motori di nave.
-2 I veicoli dotati di un motore a ciclo Otto (motori ad accensione comandata) o di un
-
-motore Diesel (motore ad accensione automatica) devono essere conformi alle prescrizioni di costruzione dell’allegato C.
-3 Per quanto concerne le quantità di monossido di carbonio (CO), di idrocarburi
-
-(HC) e di ossidi d’azoto (NOx), le emissioni di gas di scarico dei motori a ciclo Otto
-o Diesel non devono oltrepassare i valori limite fissati nell’allegato C. Inoltre, la torbidezza dei gas di scarico dei motori Diesel non deve superare i valori limite fissati
-nell’allegato C.
-4 I veicoli equipaggiati con più motori a ciclo Otto o Diesel, destinati alla propul-
-
-sione, non devono superare i valori limite relativi alla potenza totale di tutti i motori.
-5 Nella procedura d’ammissione di cui all’articolo 14.01 occorre dimostrare che le
-
-prescrizioni dell’allegato C concernenti la costruzione e i valori limite sono rispettate. Questa prova sarà fornita presentando un rapporto di perizia d’omologazione
-dei gas di scarico, effettuata dalla competente autorità giusta l’allegato C, con riferimento al singolo motore, sotto forma di conferma da parte del titolare della perizia
-d’omologazione.53 Questo certificato è rilasciato sulla base di un controllo dei gas di
-scarico conformemente all’allegato C. Le prescrizioni concernenti la costruzione,
-l’esercizio, i gas di scarico e gli ulteriori controlli, come pure gli apparecchi per le
-perizie conformi ad altre disposizioni limitanti in modo almeno ugualmente severo le
-emissioni di gas e di vapori, che garantiscono il medesimo livello di protezione e che
-ottengono gli stessi risultati, possono pure essere riconosciuti dal Servizio
-d’omologazione.
-6 Sono riconosciute le perizie d’omologazione, conformi alla direttiva 1999/96/CE
-del Parlamento europeo e del Consiglio del 13 dicembre 1999 sul ravvicinamento
-delle legislazioni degli Stati membri relative ai provvedimenti da prendere contro
-l’emissione di inquinanti gassosi e di particolari prodotti dai motori ad accensione
-spontanea destinati alla propulsione di veicoli e l’emissione di inquinanti gassosi
-prodotti dai motori ad accensione comandata alimentati con gas naturale o con gas di
-
-50
-
-51
-52
 53
 
+54
+55
+
+56
+
 Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
-Per. 2 abrogato dalla Dec. della Commissione internazionale della navigazione del 4 giu.
-1991, approvata dal CF il 9 dic. 1991 (RU 1992 83 82).
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 4 giu. 1991,
-approvata dal CF il 9 dic. 1991 ed entrata in vigore il 1° gen. 1992 (RU 1992 83 82).
-Nuovo testo del per. giusta la Dec. della Commissione internazionale della navigazione
-del 23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Per l’entrata in vigore vedi art. 16.04 cpv. 2 lett. b della presente O.
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Per l’entrata in vigore vedi art. 16.04 cpv. 2 lett. c della presente O.
 
 29
 
@@ -1916,61 +2024,148 @@ del 23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996
 
 Navigazione sulle acque confinarie
 
+2 Le navi passeggeri, le altre navi come anche gli impianti galleggianti provvisti di
+
+impianti per cucinare e di impianti sanitari devono essere dotati dei relativi recipienti
+necessari per raccogliere le materie fecali, le acque usate e i rifiuti.57
+3 Per il ricupero dell’olio e del carburante deve essere istallato sotto i motori fissi un
+
+raccoglitore appropriato. Quest’ultimo non è necessario se sul davanti e sul dietro del
+motore sono istallati paratie o madieri per impedire lo scolo di olio o di carburante in
+altre parti della nave.
+4 Gli impianti per raccogliere le materie di cui ai capoversi 2 e 3 devono essere
+
+concepiti in modo da consentire l’eliminazione a terra del contenuto.
+5 La parete esterna della nave non deve costituire contemporaneamente un deposito
+
+per recipienti contenenti liquidi in grado di inquinare le acque.
+6 La vernice delle parti esteriori delle navi e degli impianti galleggianti deve essere
+
+tale da non alterare la qualità dell’acqua.
+Art. 13.1158
+
+Motori a miscela
+
+I motori a miscela carburante-olio-lubrificante possono essere usati solo se il carburante non contiene più del 2 per cento di olio (miscela 1:50). ...59
+Art. 13.11a60 Emissioni di gas di scarico
+1 L’allegato C alla presente ordinanza contiene le prescrizioni sui gas di scarico dei
+
+motori di nave.
+2 I veicoli dotati di un motore a ciclo Otto (motori ad accensione comandata) o di un
+
+motore Diesel (motore ad accensione automatica) devono essere conformi alle prescrizioni di costruzione dell’allegato C.
+3 Per quanto concerne le quantità di monossido di carbonio (CO), di idrocarburi (HC)
+
+e di ossidi d’azoto (NOx), le emissioni di gas di scarico dei motori a ciclo Otto o
+Diesel non devono oltrepassare i valori limite fissati nell’allegato C. Inoltre, la
+torbidezza dei gas di scarico dei motori Diesel non deve superare i valori limite
+fissati nell’allegato C.
+4 I veicoli equipaggiati con più motori a ciclo Otto o Diesel, destinati alla propul-
+
+sione, non devono superare i valori limite relativi alla potenza totale di tutti i motori.
+5 Nella procedura d’ammissione di cui all’articolo 14.01 occorre dimostrare che le
+
+prescrizioni dell’allegato C concernenti la costruzione e i valori limite sono rispet57
+
+58
+
+59
+60
+
+30
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Per. 2 abrogato dalla Dec. della Commissione internazionale della navigazione del
+4 giu. 1991, approvata dal CF il 9 dic. 1991 (RU 1992 83 82).
+Introdotto dalla Dec. della Commissione internazionale della navigazione del 4 giu. 1991,
+approvata dal CF il 9 dic. 1991 ed entrata in vigore il 1° gen. 1992 (RU 1992 83 82).
+
+Navigazione sul lago di Costanza
+
+747.223.1
+
+tate. Questa prova sarà fornita presentando un rapporto di perizia d’omologazione
+dei gas di scarico, effettuata dalla competente autorità giusta l’allegato C, con riferimento al singolo motore, sotto forma di conferma da parte del titolare della perizia
+d’omologazione.61 Questo certificato è rilasciato sulla base di un controllo dei gas di
+scarico conformemente all’allegato C. Le prescrizioni concernenti la costruzione,
+l’esercizio, i gas di scarico e gli ulteriori controlli, come pure gli apparecchi per le
+perizie conformi ad altre disposizioni limitanti in modo almeno ugualmente severo le
+emissioni di gas e di vapori, che garantiscono il medesimo livello di protezione e che
+ottengono gli stessi risultati, possono pure essere riconosciuti dal Servizio
+d’omologazione.
+6 Sono riconosciute le perizie d’omologazione, conformi alla direttiva 1999/96/CE
+
+del Parlamento europeo e del Consiglio del 13 dicembre 1999 sul ravvicinamento
+delle legislazioni degli Stati membri relative ai provvedimenti da prendere contro
+l’emissione di inquinanti gassosi e di particolari prodotti dai motori ad accensione
+spontanea destinati alla propulsione di veicoli e l’emissione di inquinanti gassosi
+prodotti dai motori ad accensione comandata alimentati con gas naturale o con gas di
 petrolio liquefatto destinati alla propulsione di veicoli e che modifica la direttiva
-88/77/CEE del Consiglio54, nonché altre perizie d’omologazione equivalenti che si
+88/77/CEE del Consiglio62, nonché altre perizie d’omologazione equivalenti che si
 basano su tale direttiva. Se per un motore sono già state effettuate perizie d’omologazione di questo tipo, le prescrizioni dei regolamenti su cui si basano tali perizie
-sono applicate per la domanda, la marcatura del motore, il certificato d’omologazione concernente i gas di scarico e per la procedura per esaminare la produzione.55
+sono applicate per la domanda, la marcatura del motore, il certificato d’omologazione concernente i gas di scarico e per la procedura per esaminare la produzione.63
 7 Nell’ambito del controllo ulteriore, del controllo speciale o del controllo effettuato
+
 d’ufficio secondo l’allegato C, i motori a ciclo Otto e quelli Diesel devono essere
 sottoposti ad un esame esterno. Per i motori a ciclo Otto occorrerà inoltre misurare,
 mediante apparecchi omologati o tarati, le concentrazioni di monossido di carbonio,
 d’idrocarburi e di diossido di carbonio contenute nei gas di scarico, come pure il
-numero di giri del motore. La misura dev’essere effettuata sul veicolo fermo, a motore caldo e a regime minimo. I valori di riferimento iscritti sul certificato
-d’omologazione concernente i gas di scarico non devono essere oltrepassati nel controllo ulteriore, nel controllo speciale o nel controllo effettuato d’ufficio secondo
-l’allegato C. Per i motori a ciclo Otto e per quelli Diesel, può essere richiesto il controllo di tutti i sistemi importanti per i gas di scarico. Se importanti componenti dei
-gas di scarico sono piombate ed esiste una conferma dell’avvenuta esecuzione dei
-necessari lavori di manutenzione, si può rinunciare al controllo di queste componenti. Il risultato di tale controllo dev’essere comunicato per scritto all’autorità.56
+numero di giri del motore. La misura dev’essere effettuata sul veicolo fermo, a
+motore caldo e a regime minimo. I valori di riferimento iscritti sul certificato
+d’omologazione concernente i gas di scarico non devono essere oltrepassati nel
+controllo ulteriore, nel controllo speciale o nel controllo effettuato d’ufficio secondo
+l’allegato C. Per i motori a ciclo Otto e per quelli Diesel, può essere richiesto il
+controllo di tutti i sistemi importanti per i gas di scarico. Se importanti componenti
+dei gas di scarico sono piombate ed esiste una conferma dell’avvenuta esecuzione
+dei necessari lavori di manutenzione, si può rinunciare al controllo di queste componenti. Il risultato di tale controllo dev’essere comunicato per scritto all’autorità.64
+61
 
-Art. 13.11b57 Scambio di motori
-1 I veicoli secondo l’articolo 13.11a capoverso 2 possono essere dotati solo di motori
-(motori di ricambio) che raggiungono almeno i valori limite del grado 1 delle prescrizioni sui gas di scarico.
-2 I veicoli secondo l’articolo 13.11a capoverso 2 possono essere dotati solo di motori
-(motori di ricambio) che raggiungono almeno i valori limite del grado 2 delle prescrizioni sui gas di scarico.
+62
 
-Art. 13.12
+63
 
-Tubi di scarico
+64
 
-I tubi di scarico dei motori devono essere stagni ai gas e istallati in modo da escludere qualsiasi pericolo d’incendio e qualsiasi altro pregiudizio alla salute; ove occorra, essi devono essere isolati o raffreddati.
-
-54
-
-55
-
-56
-
-57
-
-30
-
+Nuovo testo del per. giusta la Dec. della Commissione internazionale della navigazione
+del 23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
+976 984).
 GU L 044 del 16.2.2000, p. 1-155. Il testo della direttiva può essere richiesto, ai sensi
 dell’O del 21 dic. 1994 sugli emolumenti dell’UCFSM (RS 172.041.11), all’UFCL,
 Distribuzione pubblicazioni, 3003 Berna.
 Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002
-284 283).
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
 Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 28 ott.
-1992, approvata dal CF il 12 gen. 1994 ed entrata in vigore il 1° feb. 1994, eccettuato il
-cpv. 2 che entra in vigore il 1° gen. 1996 (RU 1994 194 193).
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
 
-Navigazione sul lago di Costanza
-
-Art. 13.1358
+31
 
 747.223.1
+
+Navigazione sulle acque confinarie
+
+Art. 13.11b65 Scambio di motori
+1 I veicoli secondo l’articolo 13.11a capoverso 2 possono essere dotati solo di motori
+
+(motori di ricambio) che raggiungono almeno i valori limite del grado 1 delle
+prescrizioni sui gas di scarico.
+2 I veicoli secondo l’articolo 13.11a capoverso 2 possono essere dotati solo di motori
+
+(motori di ricambio) che raggiungono almeno i valori limite del grado 2 delle
+prescrizioni sui gas di scarico.
+Art. 13.12
+
+Tubi di scarico
+
+I tubi di scarico dei motori devono essere stagni ai gas e istallati in modo da escludere qualsiasi pericolo d’incendio e qualsiasi altro pregiudizio alla salute; ove
+occorra, essi devono essere isolati o raffreddati.
+Art. 13.1366
 
 Recipienti per il carburante
 
@@ -1996,15 +2191,32 @@ Accumulatori
 1 Gli accumulatori devono essere di costruzione specialmente adeguata alle condi-
 
 zioni di esercizio a bordo.
-2 Gli accumulatori sono disposti in modo da non scostarsi in caso di movimento del-
+2 Gli accumulatori sono disposti in modo da non scostarsi in caso di movimento della
 
-la nave. Essi devono essere protetti contro i danni meccanici.
+nave. Essi devono essere protetti contro i danni meccanici.
 Art. 13.16
 
 Impianti di riscaldamento, cucina e frigoriferi
 
 Gli impianti di riscaldamento, delle cucine e quelli frigoriferi, compresi i loro accessori, devono essere in stato di buon funzionamento.
-Art. 13.1759
+65
+
+66
+
+32
+
+Introdotto dalla Dec. della Commissione internazionale della navigazione del 28 ott. 1992,
+approvata dal CF il 12 gen. 1994 ed entrata in vigore il 1° feb. 1994, eccettuato il cpv. 2
+che entra in vigore il 1° gen. 1996 (RU 1994 194 193).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+
+Navigazione sul lago di Costanza
+
+Art. 13.1767
+
+747.223.1
 
 Motori a bordo di navi passeggeri
 
@@ -2014,32 +2226,15 @@ Art. 13.18
 
 Potenza ammissibile per le navi da diporto
 
-Senza pregiudizio per l’articolo 13.11, la potenza totale dei motori delle navi da diporto deve corrispondere alla costruzione di quest’ultime.
-Art. 13.1960
+Senza pregiudizio per l’articolo 13.11, la potenza totale dei motori delle navi da
+diporto deve corrispondere alla costruzione di quest’ultime.
+Art. 13.1968
 
 Equipaggiamento minimo delle navi
 
 1 Le navi devono essere dotate degli apparecchi ottici e acustici necessari per l’emis-
 
 sione dei segnali prescritti nella seconda parte della presente ordinanza.
-
-58
-
-59
-60
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Per l’entrata in vigore vedi art. 16.04 cpv. 2 lett. c della presente O.
-Per l’entrata in vigore vedi art. 16.04 cpv. 2 lett. a della presente O.
-
-31
-
-747.223.1
-
-Navigazione sulle acque confinarie
-
 2 Devono essere dotate di estintori o di dispositivi antincendio:
 
 a.
@@ -2052,12 +2247,12 @@ le navi con motore entrobordo di potenza superiore a 4,4 kW e
 
 c.
 
-le navi con motore fuoribordo di potenza superiore a 7,4 kW.61
+le navi con motore fuoribordo di potenza superiore a 7,4 kW.69
 
-3 Eccettuate le navi a remi e quelle a vela senza zavorra fissa e con un motore di po-
+3 Eccettuate le navi a remi e quelle a vela senza zavorra fissa e con un motore di
 
-tenza non superiore a 4,4 kW, ogni nave dev’essere dotata di un dispositivo
-d’ancoraggio di tenuta sufficiente.62
+potenza non superiore a 4,4 kW, ogni nave dev’essere dotata di un dispositivo
+d’ancoraggio di tenuta sufficiente.70
 4 Le navi passeggeri e le navi mercantili a motore devono disporre inoltre:
 
 a.
@@ -2075,9 +2270,9 @@ di un megafono o di un impianto d’altoparlanti.
 5 Le disposizioni del capoverso 4 lettera c non si applicano né alle navi passeggeri di
 
 capacità inferiore alla dozzina né alle navi mercantili.
-6 Le navi a vela e le navi da diporto a motore che possono essere mosse anche me-
+6 Le navi a vela e le navi da diporto a motore che possono essere mosse anche
 
-diante pagaie o remi devono essere dotate di tali mezzi.
+mediante pagaie o remi devono essere dotate di tali mezzi.
 7 Il materiale d’equipaggiamento deve essere sempre utilizzabile e collocato in un
 
 luogo appropriato.
@@ -2087,49 +2282,46 @@ Materiale di salvataggio
 
 1 Per le navi passeggeri, l’autorità competente stabilisce il tipo e il numero di attrezzi
 
-di salvataggio.63
-2 A bordo delle navi passeggeri e mercantili e degli apparecchi galleggianti deve es-
+di salvataggio.71
+67
+68
+69
 
-sere disponibile in luogo appropriato e facilmente accessibile almeno una boa di salvataggio. A bordo delle navi che possono ospitare più di cento passeggeri deve esserci una boa di salvataggio in più per ogni gruppo di cento persone.
-3 Le navi da diporto motorizzate, le navi da pesca professionale e le navi a vela de-
+70
 
-vono disporre di un attrezzo di salvataggio adeguato per ciascuna persona che si trova a bordo, dotato di una spinta idrostatica di almeno 100 N.64
-
-61
-
-62
-
-63
-
-64
-
-32
-
+Per l’entrata in vigore vedi art. 16.04 cpv. 2 lett. c della presente O.
+Per l’entrata in vigore vedi art. 16.04 cpv. 2 lett. a della presente O.
 Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
 29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
 (RU 1989 207 211).
 Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984). I requisiti relativi alla spinta idrostatica degli attrezzi di salvataggio si applicano unicamnte agli attrezzi di salvataggio su navi ammesse per la prima volta dopo
-l’entrata in vigore della presente modificazione.
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
 
-Navigazione sul lago di Costanza
+33
 
 747.223.1
 
+Navigazione sulle acque confinarie
+
+2 A bordo delle navi passeggeri e mercantili e degli apparecchi galleggianti deve
+
+essere disponibile in luogo appropriato e facilmente accessibile almeno una boa di
+salvataggio. A bordo delle navi che possono ospitare più di cento passeggeri deve
+esserci una boa di salvataggio in più per ogni gruppo di cento persone.
+3 Le navi da diporto motorizzate, le navi da pesca professionale e le navi a vela
+
+devono disporre di un attrezzo di salvataggio adeguato per ciascuna persona che si
+trova a bordo, dotato di una spinta idrostatica di almeno 100 N.72
 4 Per i bambini d’età inferiore ai dodici anni si possono utilizzare soltanto giubbotti
-di salvataggio adeguati con colletto o collari di salvataggio.65
-5 Sulle navi a vela sono ammessi soltanto giubbotti o collari di salvataggio.66
+
+di salvataggio adeguati con colletto o collari di salvataggio.73
+5 Sulle navi a vela sono ammessi soltanto giubbotti o collari di salvataggio.74
 6 Le navi da diporto con un motore di potenza superiore a 30 kW e le navi a vela con
 
-zavorra fissa devono essere dotate, oltre che degli attrezzi di salvataggio di cui al capoverso 3, di un apparecchio di lancio di detti attrezzi con una spinta idrostatica di
-almeno 100 N e una sagola galleggiante di almeno 10 m di lunghezza.67
+zavorra fissa devono essere dotate, oltre che degli attrezzi di salvataggio di cui al
+capoverso 3, di un apparecchio di lancio di detti attrezzi con una spinta idrostatica di
+almeno 100 N e una sagola galleggiante di almeno 10 m di lunghezza.75
 
 Capo XIV: Ammissione e ispezione delle navi
 Art. 14.01
@@ -2143,20 +2335,53 @@ possono essere poste in servizio soltanto se sono state ammesse dall’autorità
 conforme alle prescrizioni. L’ammissione può essere subordinata a taluni condizioni
 e oneri. Dopo l’ispezione ufficiale è rilasciato un documento.
 2 L’ammissione di navi da diporto motorizzate scade dopo tre anni.
-3 L’autorità competente può negare l’ammissione di navi di costruzione speciale come le navi a cuscino d’aria, gli idroscivolanti, le navi a ali portanti, i sottomarini,
+
+71
+
+72
+
+73
+
+74
+
+75
+
+34
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984). I requisiti relativi alla spinta idrostatica degli attrezzi di salvataggio si applicano unicamnte agli attrezzi di salvataggio su navi ammesse per la prima volta dopo l’entrata in
+vigore della presente modificazione.
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984). I requisiti relativi alla spinta idrostatica degli attrezzi di salvataggio si applicano unicamente agli attrezzi di salvataggio su navi ammesse per la prima volta dopo l’entrata in
+vigore della presente modificazione.
+
+Navigazione sul lago di Costanza
+
+747.223.1
+
+3 L’autorità
+
+competente può negare l’ammissione di navi di costruzione speciale
+come le navi a cuscino d’aria, gli idroscivolanti, le navi a ali portanti, i sottomarini,
 ecc. se richiesto dalla sicurezza e dalla fluidità della navigazione o dalla protezione
 dell’ambiente e della pesca. Le navi che per la loro costruzione, il loro modo d’esercizio e la loro sistemazione sono essenzialmente destinate all’abitazione (ad es., navi
 abitabili) e le navi anfibie non sono ammesse.
-
 Art. 14.02
 
 Contenuto del documento d’ammissione
 
 1 Il documento d’ammissione deve contenere almeno le indicazioni seguenti:
-
-65
-66
-67
 
 a.
 
@@ -2178,25 +2403,11 @@ e.
 
 numero dei passeggeri ammessi;
 
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-I requisiti relativi alla spinta idrostatica degli attrezzi di salvataggio si applicano unicamente agli attrezzi di salvataggio su navi ammesse per la prima volta dopo l’entrata in vigore della presente modificazione.
-
-33
-
-747.223.1
-
 f.
-
-Navigazione sulle acque confinarie
 
 stazza lorda/dislocamento;
 
-g.68 genere, marca e tipo del motore, numero del motore, potenza e numero
+g.76 genere, marca e tipo del motore, numero del motore, potenza e numero
 d’omologazione dei gas di scarico;
 h.
 
@@ -2225,11 +2436,28 @@ n.
 autorità che ha rilasciato il documento, luogo e data del rilascio, firma della
 persona responsabile.
 
-o.69 numero dello scafo (numero HIN), della costruzione o della fabbricazione
-(se disponibile).
+o.77 numero dello scafo (numero HIN), della costruzione o della fabbricazione (se
+disponibile).
 2 L’articolo 12.06 capoverso 2 è applicabile per analogia.
 
+76
+
+77
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
+Introdotta dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 (RU 1996 976 984). Nuovo testo giusta la
+Dec. della Commissione internazionale della navigazione del 27 giu. 2001, approvata dal
+CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283).
+
+35
+
+747.223.1
 Art. 14.03
+
+Navigazione sulle acque confinarie
 
 Ispezione
 
@@ -2240,40 +2468,18 @@ colari dell’ispezione sono stabiliti dall’autorità competente.
 
 sta che la costruzione e l’equipaggiamento della nave sono rispondenti alle prescrizioni.
 3 Per i componenti rilevanti per la sicurezza ai sensi dell’allegato II della direttiva
-
 sulle imbarcazioni da diporto e per le imbarcazioni da diporto la cui conformità con i
 requisiti di sicurezza della direttiva sulle imbarcazioni da diporto è già stata accertata
 e che sono provviste di una marcatura CE, la prima verifica si limita a controllare
 l’ottemperanza delle prescrizioni contenute negli articoli 13.05, 13.10 e 13.11a. La
-conformità ai requisiti di sicurezza essenziali della direttiva sulle imbarcazioni da diporto e della marcatura CE deve essere certificata presentando le dichiarazioni di
+conformità ai requisiti di sicurezza essenziali della direttiva sulle imbarcazioni da
+diporto e della marcatura CE deve essere certificata presentando le dichiarazioni di
 conformità ai sensi dell’allegato XV della direttiva sulle imbarcazioni da diporto.
 L’autorità competente può riconoscere le iscrizioni nel manuale del proprietario a
 comprova che le prescrizioni degli articoli 13.05 e 13.10 sono state ottemperate,
-nella misura in cui dette iscrizioni sono equivalenti ai requisiti del RNC.70
-
-68
-
-69
-
-70
-
-34
-
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Introdotta dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 (RU 1996 976 984). Nuovo testo giusta la Dec.
-della Commissione internazionale della navigazione del 27 giu. 2001, approvata dal CF il
-21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283).
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 27 giu.
-2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283).
-
-Navigazione sul lago di Costanza
+nella misura in cui dette iscrizioni sono equivalenti ai requisiti del RNC.78
 
 Art. 14.04
-
-747.223.1
 
 Ispezione periodica, ispezione speciale, ispezione d’ufficio
 
@@ -2292,8 +2498,8 @@ L’autorità competente può fissare altre frequenze in singoli casi.
 2 La nave soggiace a un’ispezione speciale se ha subìto modificazioni essenziali o
 revisioni tali da influire sulla resistenza della chiglia, sulle caratteristiche di costruzione menzionate nei permessi di costruzione o sulla stabilità.
 3 L’autorità competente può esigere un’ispezione d’ufficio se vi è da dubitare che la
-nave sia rispondente alle prescrizioni.
 
+nave sia rispondente alle prescrizioni.
 Art. 14.05
 
 Provvedimenti in caso di deficienze
@@ -2307,6 +2513,18 @@ Revoca del documento d’ammissione
 
 L’autorità competente può revocare il documento d’ammissione se la nave non è più
 rispondente alle prescrizioni. Analogamente avviene se i proprietari o le persone che
+78
+
+36
+
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+
+Navigazione sul lago di Costanza
+
+747.223.1
+
 possono disporre della nave non si conformano, nonostante intimazioni dell’autorità
 competente, all’invito di presentarsi all’ispezione o a produrre i documenti d’ammissione.
 Art. 14.07
@@ -2319,32 +2537,29 @@ tro due settimane all’autorità che ha rilasciato il documento d’ammissione 
 fatto che richieda una modificazione di quest’ultimo.
 2 Se il luogo di stazionamento abituale della nave oppure, se la nave non ha un luogo
 
-di stazionamento abituale in uno Stato rivierasco del lago di Costanza, quando la residenza abituale del proprietario o delle persone che possono disporre della nave è
+di stazionamento abituale in uno Stato rivierasco del lago di Costanza, quando la
+residenza abituale del proprietario o delle persone che possono disporre della nave è
 trasferita nella circoscrizione di un’altra autorità competente, la domanda di rilascio
 di un nuovo documento deve essere presentata a tale autorità nel termine di due mesi
 contemporaneamente con il vecchio documento d’ammissione. In tal caso il documento d’ammissione può essere rilasciato senza ispezione della nave. All’occorrenza
 sarà stabilita la data dell’ispezione periodica successiva.
 3 Se una nave è venduta, il venditore deve annunciare, nel termine di due settimane,
 
-l’indirizzo dell’acquirente e il futuro luogo di stazionamento abituale della nave all’autorità che ha rilasciato il documento d’ammissione.
-
-35
-
-747.223.1
-
-Navigazione sulle acque confinarie
-
+l’indirizzo dell’acquirente e il futuro luogo di stazionamento abituale della nave
+all’autorità che ha rilasciato il documento d’ammissione.
 4 Se una nave è messa fuori servizio per una lunga durata o non naviga più sul lago
 
-di Costanza, il proprietario o le persone che possono disporre della nave devono annunciarlo senza indugio all’autorità che ha rilasciato il documento d’ammissione e
+di Costanza, il proprietario o le persone che possono disporre della nave devono
+annunciarlo senza indugio all’autorità che ha rilasciato il documento d’ammissione e
 presentare quest’ultimo.
-Art. 14.0871
+Art. 14.0879
 
 Ammissione alla prova e al trasferimento
 
 1 L’ammissione alla prova e al trasferimento è rilasciata a persone e aziende che fab-
 
-bricano nella loro azienda, regolarmente e a titolo professionale, navi o motori di navi, li commerciano, li riparano, li trasformano o effettuano lavori simili.
+bricano nella loro azienda, regolarmente e a titolo professionale, navi o motori di
+navi, li commerciano, li riparano, li trasformano o effettuano lavori simili.
 2 Sono autorizzati a condurre le navi a fini di prova e trasferimento:
 
 a.
@@ -2358,6 +2573,8 @@ gli esperti dell’autorità competente per l’ammissione.
 Queste persone devono essere in possesso della necessaria licenza di condurre.
 3 L’ammissione alla prova e al trasferimento può essere usata soltanto:
 
+79
+
 a.
 
 per tragitti ai fini della riparazione dei guasti e del rimorchio;
@@ -2368,9 +2585,18 @@ per il trasferimento e la prova di navi in relazione agli esami ufficiali e al
 commercio di navi nonché a riparazioni, trasformazioni e altri lavori sulle
 navi.
 
-4 Il titolare del documento d’ammissione deve tener
+Introdotto dalla Dec. della Commissione internazionale della navigazione del
+23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976
+984).
 
-sufficientemente conto degli
+37
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
+4 Il titolare del documento d’ammissione deve tener sufficientemente conto degli
+
 elevati rischi connessi con le corse a fini di prova e di trasferimento.
 
 Capo XV: Equipaggio
@@ -2382,19 +2608,12 @@ Equipaggio
 
 rezza delle persone trovantesi a bordo, della navigazione in generale e degli altri
 utenti dell’idrovia.
-2 L’autorità competente stabilisce l’effettivo minimo dell’equipaggio delle navi passeggeri e mercantili tenendo conto della grandezza, della costruzione, dell’equipaggiamento, dell’utilizzazione e della zona di navigazione della nave. Se l’equipaggio consta di più di una persona uno dei suoi membri deve essere idoneo a sostituire
-temporaneamente il conduttore. Inoltre, un membro dell’equipaggio deve essere stato formato per il servizio e la manutenzione delle macchine.
+2 L’autorità
 
-71
-
-36
-
-Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996 976 984).
-
-Navigazione sul lago di Costanza
-
-747.223.1
+competente stabilisce l’effettivo minimo dell’equipaggio delle navi
+passeggeri e mercantili tenendo conto della grandezza, della costruzione, dell’equipaggiamento, dell’utilizzazione e della zona di navigazione della nave. Se l’equipaggio consta di più di una persona uno dei suoi membri deve essere idoneo a sostituire
+temporaneamente il conduttore. Inoltre, un membro dell’equipaggio deve essere stato
+formato per il servizio e la manutenzione delle macchine.
 
 Parte quarta: Disposizioni finali
 Art. 16.01
@@ -2403,74 +2622,112 @@ Diritti speciali
 
 Le navi utilizzate a fine statale o per l’idrologia o l’idrografia come anche le navi di
 salvataggio sono dispensate dall’applicazione delle prescrizioni dei capitoli V a VII,
-X, XI e XIII a XV nella misura in cui l’adempimento dei loro compiti lo richiede assolutamente. Le navi della polizia, dell’amministrazione delle dogane, della vigilanza della pesca non sono inoltre tenute, nelle condizioni summenzionate, ad applicare le prescrizioni dell’articolo 3.06 purché non ne risulti pregiudizio per la sicurezza della navigazione.
+X, XI e XIII a XV nella misura in cui l’adempimento dei loro compiti lo richiede
+assolutamente. Le navi della polizia, dell’amministrazione delle dogane, della vigilanza della pesca non sono inoltre tenute, nelle condizioni summenzionate, ad
+applicare le prescrizioni dell’articolo 3.06 purché non ne risulti pregiudizio per la
+sicurezza della navigazione.
 Art. 16.02
 
 Eccezioni
 
-1 L’autorità competente può autorizzare, in singoli casi, deroghe alle prescrizioni de-
+1 L’autorità competente può autorizzare, in singoli casi, deroghe alle prescrizioni
 
-gli articoli 3.06, 5.02 capoversi 1, 2, 4 e 5, 6.02, 6.11, 6.15, 8.01 (limitato ai piccoli
-fusti e alla classe 1 di pericolosità per l’acqua), 9.01, 10.03, 10.08, 11.02, 11.04 capoverso 1, 12.03 capoverso 1 lettera a, 12.04, 13.03 ultima parte della frase, 13.05,
-13.06, 13.10, 13.11, 13.11a, 13.11b, 13.18, 13.19 e 14.08, se non ne risulta pregiudizio alla sicurezza ed alla fluidità della navigazione e se non vi sono da temere pericoli o intralci che potrebbero essere causati dalla navigazione.72
+degli articoli 3.06, 5.02 capoversi 1, 2, 4 e 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08,
+11.02, 11.04 capoverso 1, 12.03 capoverso 1 lettera a, 12.04, 13.03 ultima parte della
+frase, 13.05, 13.06, 13.10, 13.11, 13.11a, 13.11b, 13.18, 13.19 e 14.08, se non ne
+risulta pregiudizio alla sicurezza e alla fluidità della navigazione e se non vi sono da
+temere pericoli o intralci che potrebbero essere causati dalla navigazione.80
 2 Se manifestazioni giusta l’articolo 11.05 come anche prove e controlli di novità
+
 tecniche nel campo della navigazione sono autorizzate, l’autorità competente può,
 secondo le condizioni previste al capoverso 1, autorizzare altre eccezioni a prescrizioni della presente ordinanza.
-3 L’autorità competente può, secondo le condizioni del capoverso 1, autorizzare eccezioni alle prescrizioni dell’articolo 13.17 nei casi di navi a motore fuoribordo, di
-navi il cui numero ammissibile dei passeggeri non superi le 12 persone e di navi passeggeri dotate di nuove tecnologie di propulsione.73
-4 L’autorità competente può autorizzare eccezioni all’articolo 13.20 se la nave pre-
+80
 
-senta, in ragione della costruzione, una galleggiabilità sufficiente in caso d’avaria.
-5 L’autorità competente può autorizzare, in determinate zone presso la riva, l’im-
-
-piego di imbarcazioni da diporto che non soddisfano alle prescrizioni del capo XIII,
-quali le tavole a vela.74
-
-72
-
-73
-
-74
+38
 
 Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-23 giu. 1995, approvata dal CF il 29 nov. 1995 e in vigore dal 1° gen. 1996 (RU 1996
-976 984).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002
-284 283).
-Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
-29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
-(RU 1989 207 211).
+23 ott. 2003, approvata dal CF il 24 mar. 2004 e in vigore dal 1° mag. 2004 (RU 2004
+2081 2079).
 
-37
+Navigazione sul lago di Costanza
 
 747.223.1
 
-Art. 16.03
+3 L’autorità
 
-Navigazione sulle acque confinarie
+competente può, secondo le condizioni del capoverso 1, autorizzare
+eccezioni alle prescrizioni dell’articolo 13.17 nei casi di navi a motore fuoribordo, di
+navi il cui numero ammissibile dei passeggeri non superi le 12 persone e di navi passeggeri dotate di nuove tecnologie di propulsione.81
+
+4 L’autorità
+
+competente può autorizzare eccezioni all’articolo 13.20 se la nave
+presenta, in ragione della costruzione, una galleggiabilità sufficiente in caso d’avaria.
+
+5 L’autorità competente può autorizzare, in determinate zone presso la riva, l’im-
+
+piego di imbarcazioni da diporto che non soddisfano alle prescrizioni del capo XIII,
+quali le tavole a vela.82
+6 L’autorità competente può, alle condizioni di cui al capoverso 1, autorizzare ecce-
+
+zioni al divieto di cui all’articolo 8.01 capoverso 1. Prima che tali eccezioni siano
+autorizzate occorre stabilire, d’intesa con le autorità competenti degli altri Stati rivieraschi del Lago di Costanza, pari condizioni per il trasporto di sostanze o merci
+pericolose. Questo vale anche se il trasporto è effettuato sul territorio di un unico
+Stato rivierasco.83
+Art. 16.03
 
 Disposizioni transitorie
 
 1 Le licenze di condurre rilasciate prima dell’entrata in vigore della presente ordi-
 
 nanza permangono valide.
-2 Per le navi che, prima dell’entrata in vigore della presente ordinanza, potevano es-
+2 Per le navi che, prima dell’entrata in vigore della presente ordinanza, potevano
 
-sere pilotate senza licenza di condurre, l’obbligo della licenza secondo l’articolo
-12.0175 esiste soltanto dopo due anni.
-3 I documenti d’ammissione rilasciati prima dell’entrata in vigore della presente ordinanza permangono validi. Il documento d’ammissione di navi da diporto motorizzate perde validità, senza pregiudizio alle prescrizioni dei capitoli XIII e XIV, sei
+essere pilotate senza licenza di condurre, l’obbligo della licenza secondo l’articolo
+12.0184 esiste soltanto dopo due anni.
+3I
+
+documenti d’ammissione rilasciati prima dell’entrata in vigore della presente
+ordinanza permangono validi. Il documento d’ammissione di navi da diporto motorizzate perde validità, senza pregiudizio alle prescrizioni dei capitoli XIII e XIV, sei
 anni dopo l’entrata in vigore della presente ordinanza.
+
 4 Le navi i cui documenti d’ammissione sono stati rilasciati prima dell’entrata in vi-
 
 gore della presente ordinanza, devono essere ispezionate entro tre anni a contare da
 tale entrata in vigore a meno che sia stato assegnato un termine più corto.
 5 Le navi che prima dell’entrata in vigore della presente ordinanza potevano essere
-poste in servizio senza autorizzazione e per le quali occorre ora l’autorizzazione, devono essere ispezionate e ammesse entro un biennio a contare dall’entrata in vigore
-della presente ordinanza.
+
+poste in servizio senza autorizzazione e per le quali occorre ora l’autorizzazione,
+devono essere ispezionate e ammesse entro un biennio a contare dall’entrata in
+vigore della presente ordinanza.
+
+81
+
+82
+
+83
+84
+
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284
+283).
+Nuovo testo giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 ed entrata in vigore il 1° feb. 1989
+(RU 1989 207 211).
+Introdotto dalla Dec. della Commissione internazionale della navigazione del 23 ott. 2003,
+approvata dal CF il 24 mar. 2004 e in vigore dal 1° mag. 2004 (RU 2004 2081 2079).
+RU 1976 1706
+
+39
+
+747.223.1
+
+Navigazione sulle acque confinarie
+
 6 La segnaletica attuale della via navigabile deve essere sostituita, nel termine di tre
 
-anni a contare dall’entrata in vigore della presente ordinanza, con la segnaletica prescritta all’allegato B; fino allora, la vecchia segnaletica serba validità.
+anni a contare dall’entrata in vigore della presente ordinanza, con la segnaletica
+prescritta all’allegato B; fino allora, la vecchia segnaletica serba validità.
 Art. 16.04
 
 Entrata in vigore
@@ -2495,23 +2752,20 @@ d.
 
 l’articolo 13.11 seconda frase, il 1° aprile 1981.
 
-Disposizione finale della modificazione del 4 giugno 199176
+Disposizione finale della modificazione del 4 giugno 199185
 La presente modificazione si applica ai veicoli muniti di motori di nave che sono
 ammessi, per la prima volta, dopo il 1° gennaio 1993 in virtù dell’ordinanza per la
 navigazione sul lago di Costanza.
 
-75
-76
+85
 
-38
+40
 
-RU 1976 1706
 RU 1992 83
 
 Navigazione sul lago di Costanza
 
 747.223.1
-
 Allegato A
 
 Segnali acustici
@@ -2623,23 +2877,23 @@ Articolo
 6.16
 
 B. Segnali acustici degli impianti
-– – – – – –
-«Segnale di foschia dei porti, degli imbardue suoni brevi tre volte caderi e degli impianti avvertitori
-il minuto o rintocchi
+«Segnale di foschia dei porti, degli imbar– – – – – –
+due suoni brevi tre volte caderi e degli impianti avvertitori
 di nebbia»
+il minuto o rintocchi
 continui di campana
 
 4.03
 
-39
+41
 
 747.223.1
 
 Navigazione sulle acque confinarie
 
-Allegato B77
+Allegato B86
 
-Segnaletica dell’idrovia78
+Segnaletica dell’idrovia87
 Generalità
 1.
 
@@ -2663,16 +2917,16 @@ Due segnali luminosi
 
 b. Per le navi motorizzate
 
-77
+86
 
-78
+87
 
-40
+42
 
-Aggiornato giusta la Dec. della Commissione internazionale della navigazione del 29 apr.
-1988, approvata dal CF il 21 dic. 1988 (RU 1989 207 211), del 23 giu. 1995, approvata
-dal CF il 29 nov. 1995 (RU 1996 976 984) e del 27 giu. 2001, approvata dal CF il 21 nov.
-2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283).
+Aggiornato giusta la Dec. della Commissione internazionale della navigazione del
+29 apr. 1988, approvata dal CF il 21 dic. 1988 (RU 1989 207 211), del 23 giu. 1995,
+approvata dal CF il 29 nov. 1995 (RU 1996 976 984) e del 27 giu. 2001, approvata dal CF
+il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283).
 Per legenda dei colori vedi alla fine del presente all.
 
 Navigazione sul lago di Costanza
@@ -2689,7 +2943,7 @@ A.3 Divieto di incrociare e sorpassare
 
 A.4 Divieto di stazionare
 
-41
+43
 
 747.223.1
 
@@ -2703,7 +2957,7 @@ A.8 Divieto di cagionare urti d’onda o risucchi
 
 A.9 Divieto di navigare fuori dei limiti indicati
 
-42
+44
 
 Navigazione sulle acque confinarie
 
@@ -2726,11 +2980,11 @@ B.4 Obbligo di emettere un segnale acustico
 B.5 Obbligo di osservare una prudenza
 particolare
 
-C. Segnali di limitazione
-43
+45
 
 747.223.1
 
+C. Segnali di limitazione
 C.1 Altezza del passaggio limitata
 
 C.2 Larghezza del passaggio limitata
@@ -2745,7 +2999,7 @@ a. Nei due sensi
 b. Solo nel senso dal quale
 il segnale è visibile
 
-44
+46
 
 Navigazione sulle acque confinarie
 
@@ -2763,7 +3017,7 @@ E.2 Autorizzazione di ancorare
 
 E.3 Fine di un divieto o di un obbligo
 
-45
+47
 
 747.223.1
 
@@ -2786,7 +3040,7 @@ E.7 Segnalazione di bassifondi e ostacoli
 E.8 Gli ostacoli alla navigazione e gli sbarramenti possono anche essere segnalati
 con una luce bianca lampeggiante o intermittente.
 
-46
+48
 
 Navigazione sul lago di Costanza
 
@@ -2815,7 +3069,7 @@ sotto il segnale principale.
 Esempio:
 Arresto per la dogana
 
-47
+49
 
 747.223.1
 
@@ -2824,13 +3078,13 @@ Navigazione sulle acque confinarie
 G. Boe gialle; segnalazione dei limiti di superficie cui s’applicano
 disposizioni particolari
 
-48
+50
 
 Navigazione sul lago di Costanza
 
 747.223.1
 
-49
+51
 
 747.223.1
 
@@ -2842,8 +3096,7 @@ H.1
 Segnale d’avvertimento di vento forte
 Fuoco arancio intermittente, circa 40 volte il minuto.
 L’avviso di vento forte segnala la possibilità di forti raffiche di vento,
-di velocità compresa tra i 25 e i 33 nodi (a partire dal grado 6 della scala
-Beaufort).
+di velocità compresa tra i 25 e i 33 nodi (a partire dal grado 6 della scala Beaufort).
 
 H.2
 
@@ -2852,7 +3105,7 @@ Fuoco arancio intermittente, circa 90 volte il minuto.
 L’avviso di tempesta segnala l’arrivo di forti raffiche di vento, di velocità
 pari o superiore a 34 nodi (a partire dal grado 8 della scala Beaufort).
 
-50
+52
 
 Navigazione sul lago di Costanza
 
@@ -2874,23 +3127,23 @@ Leggenda dei colori
 
 = bianco
 
-51
+53
 
 747.223.1
 
 Navigazione sulle acque confinarie
 
-Allegato C79
+Allegato C88
 
 Prescrizioni concernenti i gas di scarico dei motori
 di nave del 4 giugno 1991
 
-79
+88
 
-52
+54
 
 Introdotto dalla Dec. della Commissione internazionale della navigazione del 4 giu. 1991,
-approvata dal CF il 9 dic. 1991 (RU 1992 83 82) e modificato dalla Dec. del 23 giu.
-1995, approvata dal CF il 29 nov. 1995 (RU 1996 976 984 2586) e del 27 giu. 2001, approvata dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283). Il testo
-del presente all. non è pubblicato nella RU, né nella RS. Estratti del’all. e delle sue modificazioni possono essere ottenuti presso l’UFCL, Distribuzione pubblicazioni,
-3003 Berna.
+approvata dal CF il 9 dic. 1991 (RU 1992 83 82) e modificato dalla Dec. del 23 giu. 1995,
+approvata dal CF il 29 nov. 1995 (RU 1996 976 984 2586) e del 27 giu. 2001, approvata
+dal CF il 21 nov. 2001 e in vigore dal 1° gen. 2002 (RU 2002 284 283). Il testo del presente all. non è pubblicato nella RU, né nella RS. Estratti del’all. e delle sue modificazioni
+possono essere ottenuti presso l’UFCL, Distribuzione pubblicazioni, 3003 Berna.
