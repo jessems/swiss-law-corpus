@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Loi du 22 mars 1991 sur la radioprotection (LRaP)"
 short: "LRaP"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20040401-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,17 @@ Loi sur la radioprotection
 814.50
 
 (LRaP)
-du 22 mars 1991 (Etat le 22
-
-juillet 2003)
+du 22 mars 1991 (Etat le 28 décembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24quinquies, 24septies, 27sexies, 64 et 64bis, de la constitution1;2
 vu le message du Conseil fédéral du 17 février 19883,
 arrête:
 
-Chapitre premier: Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 But
@@ -48,9 +49,9 @@ b.
 aux événements qui peuvent provoquer une augmentation de la radioactivité
 de l’environnement.
 
-2 Par manipulation on entend la production, la fabrication, le traitement, la commer-
+2 Par manipulation, on entend la production, la fabrication, le traitement, la commer-
 
-cialisation, le montage, l’utilisation, l’entreposage, le transport, l’élimination, l’importation, l’exportation, le transit ainsi que toute autre forme de remise à un tiers.
+cialisation, le montage, l’utilisation, l’entreposage, le transport, l’évacuation, l’importation, l’exportation, le transit ainsi que toute autre forme de remise à un tiers.4
 
 RO 1994 1933
 1
@@ -63,6 +64,9 @@ dispositions du droit fédéral en matière d’organisation, en vigueur depuis 
 (RO 2003 187 188; FF 2001 3657).
 3
 FF 1988 II 189
+4
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
 
 1
 
@@ -72,8 +76,7 @@ Protection de l'équilibre écologique
 
 3 Les art. 28 à 38 ne s’appliquent pas aux activités soumises à autorisation en vertu
 
-de la loi du 23 décembre 19594 sur l’utilisation pacifique de l’énergie atomique (loi
-sur l’énergie atomique).
+de la loi du 21 mars 2003 sur l’énergie nucléaire5.6
 4 Le Conseil fédéral peut prévoir des dérogations à la présente loi pour les substan-
 
 ces faiblement radioactives.
@@ -82,15 +85,10 @@ Art. 3
 Dispositions complémentaires
 
 Sont notamment applicables en complément à la présente loi:
-a.
-
-pour les installations atomiques, les combustibles et les résidus radioactifs, la
-loi sur l’énergie atomique5 et l’arrêté fédéral du 6 octobre 19786 concernant
-cette loi;
-
+a.7 pour les installations nucléaires, les articles nucléaires et les déchets radioactifs, la loi du 21 mars 2003 sur l’énergie nucléaire8;
 b.
 
-pour les dommages d’origine nucléaire causés par des installations nucléaires ou le transport de matières nucléaires, la loi du 18 mars 19837 sur la responsabilité civile en matière nucléaire;
+pour les dommages d’origine nucléaire causés par des installations nucléaires ou le transport de matières nucléaires, la loi du 18 mars 19839 sur la responsabilité civile en matière nucléaire;
 
 c.
 
@@ -133,16 +131,20 @@ Qualifications du personnel
 vent être confiées qu’à des personnes qualifiées.
 2 Le Conseil fédéral fixe les exigences relatives aux qualifications du personnel.
 
-4
 5
 6
 7
+8
+9
 
 2
 
-RS 732.0
-RS 732.0
-RS 732.01
+RS 732.1
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+RS 732.1
 RS 732.44
 
 Radioprotection - loi
@@ -162,7 +164,7 @@ de la radioactivité;
 
 c.
 
-la Commission de protection atomique et chimique.8
+la Commission de protection atomique et chimique.10
 
 2 Il définit leurs tâches.
 
@@ -204,7 +206,7 @@ Respect des valeurs limites de dose
 Celui qui manipule une source de radiations ou qui en est le responsable doit prendre
 toutes les mesures nécessaires pour que les valeurs limites de dose soient respectées.
 
-8
+10
 
 Nouvelle teneur selon le ch. II 9 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
@@ -255,7 +257,7 @@ exposées aux radiations
 1 Les travailleurs professionnellement exposés aux radiations qui sont assujettis à
 
 l’assurance obligatoire sont soumis aux mesures médicales de prévention des maladies professionnelles prévues aux art. 81 à 87 de la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents9.
+l’assurance-accidents11.
 2 Le Conseil fédéral peut également prescrire de telles mesures médicales pour d’au-
 
 tres personnes professionnellement exposées aux radiations.
@@ -275,7 +277,7 @@ ni les communiquer à des tiers.
 
 ainsi que la durée pendant laquelle elles doivent être conservées.
 
-9
+11
 
 4
 
@@ -340,12 +342,6 @@ l’égard d’autres substances cancérigènes.
 3 En cas de danger dû à une augmentation de la radioactivité, le Conseil fédéral fixe
 
 des valeurs limites adaptées à l’événement.
-4 En cas de dépassement des valeurs de tolérance ou des valeurs limites, des mesures
-
-sont à prendre selon la loi du 9 octobre 1992 sur les denrées alimentaires10.
-10
-
-RS 817.0
 
 5
 
@@ -353,6 +349,9 @@ RS 817.0
 
 Protection de l'équilibre écologique
 
+4 En cas de dépassement des valeurs de tolérance ou des valeurs limites, des mesures
+
+sont à prendre selon la loi du 9 octobre 1992 sur les denrées alimentaires12.
 5 Le contrôle est régi par les dispositions de la loi sur les denrées alimentaires pour
 
 autant que le Conseil fédéral ne prévoie rien d’autre.
@@ -413,6 +412,11 @@ préserver le fonctionnement des services publics indispensables.
 2 Il édicte les dispositions nécessaires pour le cas d’un danger lié à une augmentation
 
 de la radioactivité. Il fixe notamment:
+
+12
+
+6
+
 a.
 
 les doses de radiations acceptables dans des situations extraordinaires;
@@ -426,6 +430,11 @@ de leur activité professionnelle, industrielle ou commerciale usuelle, certaine
 c.
 
 les exigences relatives à l’équipement, à l’instruction et à la couverture d’assurance des personnes chargées de tâches spéciales.
+RS 817.0
+
+Radioprotection - loi
+
+814.50
 
 3 Si
 
@@ -433,14 +442,7 @@ le Conseil fédéral et l’organisation d’intervention ne sont pas à même
 d’ordonner les mesures nécessaires, les gouvernements cantonaux ou, s’il y a
 urgence, les services cantonaux compétents et, à défaut, les autorités communales
 prennent les dispositions qui s’imposent.
-
-6
-
-Radioprotection - loi
-
 Art. 21
-
-814.50
 
 Exécution des mesures
 
@@ -524,43 +526,96 @@ minées par elles qui ne seront pas réutilisées.
 substances radioactives doivent être manipulées de manière à produire le
 moins possible de déchets radioactifs.
 
-3 Les déchets radioactifs produits en Suisse doivent en principe être éliminés dans le
+3 Les déchets radioactifs produits en Suisse doivent être évacués dans le pays. Une
 
-pays. Le Conseil fédéral fixe les conditions auxquelles une autorisation d’exportation peut exceptionnellement être délivrée.
-4 Les déchets radioactifs ne provenant pas de Suisse ne peuvent être importés pour
+autorisation d’exportation pour l’évacuation de déchets radioactifs peut exceptionnellement être délivrée lorsque:
+a.
 
-être éliminés que si notre pays s’est engagé par un accord de droit international
-public à les prendre en charge.
+l’Etat destinataire a accepté par une convention internationale l’importation
+dans ce but des déchets radioactifs en question;
+
+b.
+
+l’Etat destinataire dispose d’une installation nucléaire appropriée, conforme
+à l’état de la science et de la technique au plan international;
+
+c.
+
+les Etats transitaires en ont approuvé le transit;
+
+d.
+
+l’expéditeur a formellement convenu avec le destinataire des déchets radioactifs, en accord avec l’autorité désignée par le Conseil fédéral, que l’expéditeur les reprendra si besoin est.13
+
+4 Une autorisation d’importation pour des déchets radioactifs ne provenant pas de
+
+Suisse mais destinés à être évacués en Suisse peut exceptionnellement être délivrée
+lorsque:
+a.
+
+la Suisse a approuvé, dans une convention internationale, l’importation des
+déchets radioactifs à ces fins;
+
+b.
+
+la Suisse dispose d’une installation nucléaire appropriée, conforme à l’état
+de la science et de la technique au plan international;
+
+c.
+
+les Etats transitaires en ont approuvé le transit;
+
+d.
+
+le destinataire a formellement convenu avec l’expéditeur des déchets radioactifs, en accord avec l’Etat d’origine, que l’expéditeur les reprendra si
+besoin est.14
+
 Art. 26
 
 Manipulation des déchets radioactifs dans l’entreprise et rejet
 dans l’environnement
 
-1 Dans l’entreprise, les déchets radioactifs doivent être traités et entreposés de
+1 Dans
+
+l’entreprise, les déchets radioactifs doivent être traités et entreposés de
 manière à dégager le moins possible de substances radioactives dans l’environnement.
+
 2 Le Conseil fédéral fixe les conditions auxquelles des déchets radioactifs de faible
 activité peuvent être rejetés dans l’environnement.
+13
+14
+
+8
+
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+
+Radioprotection - loi
+
+814.50
+
 3 Lorsqu’il n’est pas permis de les rejeter dans l’environnement, les déchets radio-
 
 actifs doivent être retenus d’une manière appropriée ou confinés de manière sûre, et
-au besoin être solidifiés, collectés et entreposés dans un endroit approuvé par l’autorité de surveillance, jusqu’à leur livraison ou leur élimination.
+au besoin être solidifiés, collectés et entreposés dans un endroit approuvé par
+l’autorité de surveillance jusqu’à leur livraison ou à leur exportation.15
 Art. 27
 
-Livraison et élimination
+Livraison16
 
 1 Celui qui produit des déchets radioactifs ne provenant pas de l’utilisation de l’éner-
 
 gie nucléaire doit les livrer en un lieu désigné par l’autorité compétente.
-2 Il supporte les frais de l’élimination.
-3 Le Conseil fédéral règle la collecte, l’entreposage et l’élimination de ces déchets.
-4 Si leur livraison ou leur élimination n’est pas possible immédiatement ou si elle est
+2 Il supporte les frais d’évacuation.17
+3 Le Conseil fédéral règle le traitement des déchets dans l’exploitation et leur livrai-
+
+son.18
+4 Si leur livraison ou leur évacuation n’est pas possible immédiatement ou si elle est
 
 inadéquate du point de vue de la radioprotection, les déchets sont entreposés sous
-contrôle à titre transitoire.
-
-8
-
-Radioprotection - loi
+contrôle à titre transitoire.19
 
 Chapitre 3
 
@@ -569,8 +624,6 @@ Autorisations et surveillance
 Art. 28
 
 Régime de l’autorisation
-
-814.50
 
 Doit être titulaire d’une autorisation, celui qui:
 a.
@@ -594,8 +647,31 @@ Attributions du Conseil fédéral
 Le Conseil fédéral peut:
 a.
 
+15
+16
+17
+18
+19
+
 soumettre au régime de l’autorisation toute autre activité pouvant entraîner
 une mise en danger par des rayonnements ionisants;
+
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+
+9
+
+814.50
+
+Protection de l'équilibre écologique
 
 b.
 
@@ -609,23 +685,16 @@ d’appareils contenant des substances radioactives ou pouvant émettre des
 rayonnements ionisants peuvent, après examen du modèle standard, être
 homologués ou admis de manière limitée à certaines applications.
 
-Art. 30
+Art. 3020
 
-Autorités qui délivrent les autorisations
+Autorités délivrant les autorisations
 
-Les autorités qui délivrent les autorisations sont l’Office fédéral de la santé publique,
-et pour les activités exercées dans les installations nucléaires et les essais avec des
-substances radioactives dans le cadre des mesures préparatoires au sens de l’art. 10,
-al. 2, de l’arrêté fédéral du 6 octobre 197811 concernant la loi sur l’énergie atomique,
-l’Office fédéral de l’énergie.
+Le Conseil fédéral désigne les autorités délivrant les autorisations.
 Art. 31
 
 Conditions
 
 L’autorisation est délivrée lorsque:
-
-11
-
 a.
 
 le requérant ou un expert mandaté par lui (art. 16) possède les qualifications
@@ -642,14 +711,6 @@ le requérant et les experts garantissent une exploitation sûre;
 d.
 
 l’entreprise a contracté une assurance responsabilité civile suffisante;
-
-RS 732.01
-
-9
-
-814.50
-
-Protection de l'équilibre écologique
 
 e.
 
@@ -677,6 +738,11 @@ Art. 33
 Modification
 
 L’autorisation est modifiée:
+
+20
+
+10
+
 a.
 
 à la demande du titulaire, si la modification requise répond aux conditions
@@ -687,7 +753,14 @@ b.
 d’office, si les modifications des conditions de fait ou de droit fixées à
 l’art. 31 l’exigent.
 
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+
+Radioprotection - loi
+
 Art. 34
+
+814.50
 
 Retrait et caducité
 
@@ -732,16 +805,10 @@ Obligation de déclarer et de renseigner
 de:
 a.
 
-10
-
 procéder à une modification de la construction ou du fonctionnement d’une
 installation ou d’un appareil qui pourrait avoir des effets sur la sécurité;
 
-Radioprotection - loi
-
 b.
-
-814.50
 
 utiliser des substances radioactives supplémentaires ou augmenter l’activité
 de substances radioactives autorisées.
@@ -766,6 +833,13 @@ de telles substances doit en tenir le registre.
 3 Le Conseil fédéral peut prévoir des dérogations à l’obligation de tenir un registre
 
 pour les substances de faible radioactivité.
+
+11
+
+814.50
+
+Protection de l'équilibre écologique
+
 Art. 37
 
 Surveillance
@@ -778,7 +852,7 @@ ordonner la suspension de l’exploitation ou la mise sous séquestre de substan
 appareils ou objets dangereux.
 3 Elle peut faire appel à des tiers pour l’exécution de contrôles. La loi du 14 mars
 
-1958 sur la responsabilité12 s’applique à la responsabilité pénale et financière de ces
+1958 sur la responsabilité21 s’applique à la responsabilité pénale et financière de ces
 tiers, qui sont soumis aux mêmes prescriptions que les fonctionnaires fédéraux en ce
 qui concerne le devoir de discrétion et l’obligation de témoigner.
 Art. 38
@@ -802,17 +876,6 @@ empêche une mise en service non autorisée.
 2 Au besoin, la Confédération reprend ou confisque les substances, installations,
 
 appareils ou objets et élimine les sources de danger aux frais du détenteur.
-
-12
-
-RS 170.32
-
-11
-
-814.50
-
-Protection de l'équilibre écologique
-
 3 L’autorité qui a délivré l’autorisation décide si les locaux comportant des zones
 
 contaminées ou activées ainsi que les environs de tels locaux peuvent être utilisés à
@@ -822,7 +885,7 @@ sources de danger ont été éliminées correctement.
 
 Chapitre 4
 
-Responsabilité civile13
+Responsabilité civile22
 
 Art. 39
 
@@ -833,17 +896,31 @@ Responsabilité civile
 dû à des rayonnements ionisants répond des dommages qui en résultent, à moins
 qu’il ne prouve avoir pris toutes les précautions pour éviter le dommage.
 2 S’il y a plusieurs responsables, ils répondent solidairement.
+
+21
+22
+
+12
+
+RS 170.32
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC –
+RO 1974 1051].
+
+Radioprotection - loi
+
+814.50
+
 3 Pour les dommages nucléaires provoqués par des centrales nucléaires ou lors du
 
-transport de matériaux nucléaires, la loi du 18 mars 198314) sur la responsabilité
+transport de matériaux nucléaires, la loi du 18 mars 198323 sur la responsabilité
 civile en matière nucléaire est réservée.
 Art. 40
 
 Prescription des prétentions en matière de responsabilité civile
 
 Les prétentions en matière de dommages-intérêts et de réparation du tort moral pour
-des dégâts15 occasionnés par des rayonnements ionisants et ne relevant pas de la loi
-du 18 mars 198316 sur la responsabilité civile en matière nucléaire, se prescrivent par
+des dégâts24 occasionnés par des rayonnements ionisants et ne relevant pas de la loi
+du 18 mars 198325 sur la responsabilité civile en matière nucléaire, se prescrivent par
 trois ans à compter de la date à laquelle le lésé a eu connaissance du dommage et de
 la personne civilement responsable et au plus par 30 ans à compter du moment où
 l’événement a cessé.
@@ -857,30 +934,9 @@ Art. 41
 Procédure et voies de recours
 
 La procédure et les voies de recours sont régies par les lois fédérales du 20 décembre
-1968 sur la procédure administrative17 et du 16 décembre 1943 sur l’organisation
-judiciaire18.
-
-13
-14
-15
-16
-17
-18
-
-12
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-RS 732.44
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-RS 732.44
-RS 172.021
-RS 173.110
-
-Radioprotection - loi
-
+1968 sur la procédure administrative26 et du 16 décembre 1943 sur l’organisation
+judiciaire27.
 Art. 42
-
-814.50
 
 Emoluments
 
@@ -902,25 +958,63 @@ Chapitre 6
 
 Dispositions pénales
 
-Art. 43
+Art. 4328
 
-Délits
+Exposition injustifiée de tiers à l’irradiation
 
-1 Sera puni de l’emprisonnement ou de l’amende jusqu’à concurrence de 100 000
+1 Sera puni de l’emprisonnement ou d’une amende de 100 000 francs au plus qui-
 
-francs, celui qui, intentionnellement:
+conque, intentionnellement, aura exposé un tiers à des irradiations manifestement
+injustifiées.
+
+23
+24
+25
+26
+27
+28
+
+RS 732.44
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 al. 1 LREC –
+RO 1974 1051]
+RS 732.44
+RS 172.021
+RS 173.110
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+
+13
+
+814.50
+
+Protection de l'équilibre écologique
+
+2 Sera puni de la réclusion ou de l’emprisonnement quiconque, intentionnellement,
+
+aura exposé un tiers à des irradiations manifestement injustifiées, dans le but de
+nuire à sa santé.
+3 Sera puni de l’emprisonnement ou de l’amende quiconque, par négligence, aura
+
+exposé un tiers à des irradiations manifestement injustifiées.
+Art. 43a29
+
+Manipulation illicite de substances radioactives;
+exposition injustifiée de biens à l’irradiation
+
+1 Sera puni de l’emprisonnement ou d’une amende de 100 000 francs au plus qui-
+
+conque, intentionnellement:
 a.
 
-aura, en violation des prescriptions, éliminé des substances radioactives ou
-les aura rejetées dans l’environnement; ou
+aura, en violation des prescriptions, entreposé, évacué ou rejeté dans l’environnement des substances radioactives;
 
 b.
 
-aura exposé autrui à une irradiation manifestement injustifiée.
+aura exposé des biens de grande valeur appartenant à des tiers à des irradiations manifestement injustifiées, dans le but de porter préjudice à leur utilité.
 
-2 La peine sera l’emprisonnement pour six mois au plus ou l’amende si le délinquant
+2 La peine sera l’emprisonnement pour six mois au plus ou l’amende si l’auteur agit
 
-a agi par négligence.
+par négligence.
 Art. 44
 
 Contraventions
@@ -928,10 +1022,8 @@ Contraventions
 1 Sera puni des arrêts ou de l’amende, celui qui, intentionnellement ou par négli-
 
 gence,
-a.
-
-aura exercé sans autorisation des activités soumises au régime de l’autorisation ou n’aura pas rempli des charges liées à l’autorisation,
-
+a.30 aura exercé sans autorisation des activités soumises au régime de l’autorisation, aura obtenu une autorisation de manière illicite ou n’aura pas rempli
+des conditions ou des charges liées à l’autorisation;
 b.
 
 n’aura pas pris les mesures nécessaires pour respecter les limites de dose;
@@ -961,18 +1053,27 @@ de la peine prévue au présent article.
 les infractions aux prescriptions qu’il aura édictées en prévision des cas de mise en
 danger liée à la radioactivité.
 
-13
+29
+30
 
-814.50
+14
+
+Introduit par le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+
+Radioprotection - loi
+
 Art. 45
 
-Protection de l'équilibre écologique
+814.50
 
 Application du droit pénal administratif
 
 1 Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal
 
-administratif19 (art. 14 à 18) sont applicables.
+administratif31 (art. 14 à 18) sont applicables.
 2 Les art. 6 et 7 de la loi fédérale sur le droit pénal administratif s’appliquent aux
 
 délits visés à l’art. 43.
@@ -980,11 +1081,11 @@ Art. 46
 
 Procédure et compétence
 
-1 Les délits visés à l’art. 43 relèvent du Tribunal pénal fédéral.20
+1 Les délits visés aux art. 43 et 43a relèvent de la juridiction pénale fédérale.32
 2 Les infractions visées aux art. 44 et 45, al. 1, sont poursuivies et jugées par
 
 l’autorité qui a délivré l’autorisation ou l’autorité de surveillance. La loi fédérale du
-22 mars 1974 sur le droit pénal administratif21 s’applique à la procédure.
+22 mars 1974 sur le droit pénal administratif33 s’applique à la procédure.
 
 Chapitre 7
 
@@ -997,39 +1098,53 @@ Exécution
 1 Le Conseil fédéral veille à l’exécution de la présente loi et édicte les dispositions
 
 d’application.
-2 Il peut associer les cantons à l’exécution.
+2 Il peut déléguer au département compétent ou à des services subordonnés la com-
+
+pétence d’édicter des prescriptions relatives à la radioprotection pour des activités
+pour lesquelles la loi du 21 mars 2003 sur l’énergie nucléaire34 exige une autorisation. Il tiendra compte de la portée de ces prescriptions.35
+3 Il peut associer les cantons à l’exécution.36
 
 Art. 48
 
 Modification du droit en vigueur
 
-1. La loi sur l’énergie atomique22 est modifiée comme il suit:
+1. La loi du 23 décembre 1959 sur l’énergie atomique37 est modifiée
+comme il suit:
 Titre
 ...
+
+31
+32
+33
+34
+35
+36
+37
+
+RS 313.0
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er fév. 2005 (RS 732.1).
+RS 313.0
+RS 732.1
+Introduit par le ch. II 4 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
+en vigueur depuis le 1er fév. 2005 (RS 732.1).
+Anciennement al. 2
+[RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1995 4954,
+2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 2004 4719 annexe ch. I 1].
+
+15
+
+814.50
+
+Protection de l'équilibre écologique
+
 Art. 2, al. 1
 ...
 Chapitre troisième (art. 10 et 11)
 Abrogé
 Art. 38
 ...
-19
-20
-21
-22
-
-14
-
-RS 313.0
-Nouvelle teneur selon le ch. 19 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
-RS 313.0
-RS 732.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Radioprotection - loi
-
-814.50
-
-2. La loi du 7 octobre 198323 sur la protection de l’environnement est modifiée
+2. La loi du 7 octobre 198338 sur la protection de l’environnement est modifiée
 comme il suit:
 Art. 3, al. 2
 ...
@@ -1047,18 +1162,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199424
+Date de l’entrée en vigueur: 1er octobre 199439
 
-23
-24
-
-RS 814.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-ACF du 22 juin 1994 (RO 1994 1946; FF 1988 II 189)
-
-15
-
-814.50
+38
+39
 
 16
 
-Protection de l'équilibre écologique
+RS 814.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
+ACF du 22 juin 1994 (RO 1994 1946; FF 1988 II 189)
