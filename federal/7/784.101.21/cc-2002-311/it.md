@@ -4,16 +4,18 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2003-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20030610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20030610-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-784.101.21
 Ordinanza
 dell’Ufficio federale delle comunicazioni
 sugli impianti di telecomunicazione
-del 14 giugno 2002 (Stato 10 giugno 2003)
+
+784.101.21
+
+del 14 giugno 2002 (Stato 30 dicembre 2003)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -22,7 +24,6 @@ visti gli articoli 3 capoversi 1 e 2, 7 capoverso 4, 9 capoverso 4, 11 capoverso
 capoverso 1 dell’ordinanza del 14 giugno 20022 sugli impianti di telecomunicazione
 (OIT),
 ordina:
-
 Art. 1
 
 Esigenze fondamentali e interfacce
@@ -31,9 +32,8 @@ Esigenze fondamentali e interfacce
 
 telecomunicazione o categorie in questione figurano nell’allegato 1.
 2 Le interfacce prescritte giusta l’articolo 3 OIT figurano nell’allegato 2.
-3 Le prescrizioni relative all’ubicazione delle interfacce prescritte figurano nell’alle-
+3 Le prescrizioni relative all’ubicazione delle interfacce prescritte figurano nell’allegato 1 dell’ordinanza dell’UFCOM del 9 dicembre 19973 sui servizi di telecomunicazione e gli elementi d’indirizzo.
 
-gato 1 dell’ordinanza dell’UFCOM del 9 dicembre 19973 sui servizi di telecomunicazione e gli elementi d’indirizzo.
 Art. 2
 
 Notifica degli impianti di radiocomunicazione
@@ -57,8 +57,7 @@ la marca, il tipo e il nome del fabbricante;
 
 c.
 
-la procedura di valutazione della conformità seguita (art. 13 OIT), come
-pure, se del caso, il numero d’identificazione dell’organismo di valutazione
+la procedura di valutazione della conformità seguita (art. 13 OIT), come pure, se del caso, il numero d’identificazione dell’organismo di valutazione
 della conformità (art. 21 OIT);
 
 d.
@@ -77,9 +76,9 @@ RS 784.101.113
 
 784.101.21
 
-e.
-
 Telecomunicazioni
+
+e.
 
 le prescrizioni, norme tecniche o altre specificazioni applicate al fine di
 soddisfare le esigenze fondamentali (art. 10 cpv. 4 lett. c OIT);
@@ -113,14 +112,14 @@ l.
 il tipo di traffico (simplex, semi-duplex, duplex);
 
 m. il tipo d’antenna.
-4 Se l’Ufficio federale delle comunicazioni (Ufficio federale) non dispone delle pre-
-
-scrizioni, delle norme tecniche o delle altre specificazioni applicate, l’autore della
+4 Se l’Ufficio federale delle comunicazioni (Ufficio federale) non dispone delle
+prescrizioni, delle norme tecniche o delle altre specificazioni applicate, l’autore della
 notifica è tenuto a fornirgliele temporaneamente e gratuitamente.
-5 Il termine di cui all’articolo 9 capoverso 2 OIT decorre dal momento in cui l’autore della notifica ha fornito tutte le informazioni di cui ai capoversi 3 e 4.
+5 Il termine di cui all’articolo 9 capoverso 2 OIT decorre dal momento in cui l’autore
+della notifica ha fornito tutte le informazioni di cui ai capoversi 3 e 4.
 6 La notifica deve essere redatta in una delle lingue ufficiali della Svizzera o in
-inglese.
 
+inglese.
 Art. 3
 
 Informazioni all’utente
@@ -133,13 +132,16 @@ riguardanti l’uso cui essi sono destinati.
 inoltre indicare:
 a.4 almeno sull’imballaggio, che l’impianto può essere esercitato in Svizzera,
 salvo se l’impianto fa uso di bande di frequenze armonizzate al livello internazionale e che il suo uso non sottostà a nessuna restrizione, concessione o
-autorizzazione; l’ufficio stabilisce, tenendo conto della pratica internazionale, gli impianti di radiocomunicazione che non devono essere accompagnate da questa informazione e ne stabilisce l’elenco;
+autorizzazione; l’ufficio stabilisce, tenendo conto della pratica internazionale, gli impianti di radiocomunicazione che non devono essere accompagnate
+da questa informazione e ne stabilisce l’elenco;
 b.
 
 nelle istruzioni per l’uso, sull’imballaggio o sull’impianto, che l’esercizio di
 quest’ultimo sottostà, se del caso, a restrizioni, a una concessione o a un’autorizzazione.
 
-3 Gli impianti terminali di telecomunicazione devono essere accompagnati da informazioni sufficienti per permettere d’identificare le interfacce delle reti alle quali essi
+3 Gli impianti terminali di telecomunicazione devono essere accompagnati da infor-
+
+mazioni sufficienti per permettere d’identificare le interfacce delle reti alle quali essi
 sono destinati ad essere collegati.
 4 Le informazioni di cui ai capoversi 1, 2 e 3 devono essere evidenziate.
 5 Esse devono essere redatte nelle lingue ufficiali della Svizzera.
@@ -213,7 +215,6 @@ Consegna di impianti di telecomunicazione
 essere ceduti solo contro ricevuta ad autorità militari, a organismi addetti alla protezione civile o ad altri organismi operanti in situazioni eccezionali (art. 31 cpv. 5
 LTC).
 2 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono
-
 essere ceduti unicamente:
 
 3
@@ -225,9 +226,8 @@ Telecomunicazioni
 a.
 
 ai titolari di una concessione per radioamatori ai sensi dell’articolo 23
-dell’ordinanza del 6 ottobre 19975 sulla gestione delle frequenze e sulle
-concessioni di radiocomunicazione, dietro presentazione di una ricevuta e
-della concessione stessa;
+dell’ordinanza del 6 ottobre 19975 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione, dietro presentazione di una ricevuta e della
+concessione stessa;
 
 b.
 
@@ -239,6 +239,10 @@ cazione ceduti, l’indirizzo e la firma della persona a cui essi sono stati ced
 4 Chiunque cede uno degli impianti di telecomunicazione elencati nei capoversi 1
 
 e 2 deve conservare la ricevuta per due anni.
+5 Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4 OIT possono
+
+essere offerti e ceduti unicamente ad autorità di perseguimento penale, ad autorità
+preposte all’esecuzione di pene o di misure e ad autorità di polizia.6
 Art. 7
 
 Disposizioni applicabili nel caso di modifica delle norme tecniche
@@ -247,8 +251,8 @@ Disposizioni applicabili nel caso di modifica delle norme tecniche
 
 caso di modifica delle norme tecniche, e salvo disposizione contraria di
 quest’ultime, un impianto di telecomunicazione può ancora essere offerto e immesso
-in commercio secondo le norme tecniche previgenti, se è stato oggetto di una procedura di valutazione della conformità entro un anno dall’entrata in vigore della
-modifica.
+in commercio secondo le norme tecniche previgenti, se è stato oggetto di una procedura di valutazione della conformità entro un anno dall’entrata in vigore della modifica.
+
 2 Gli impianti basati sulle norme tecniche previgenti che, allo scadere del termine
 previsto nel capoverso 1, sono oggetto di una valutazione della conformità, possono
 ancora essere offerti e immessi in commercio a condizione che la domanda inoltrata
@@ -268,27 +272,36 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 19976 sugli
+L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 19977 sugli
 impianti di telecomunicazione è abrogata.
+
+5
+6
+7
+
+4
+
+RS 784.102.1
+Introdotto dal n. I dell'O dell'UFCOM del 15 dic. 2003 (RU 2003 5193).
+[RU 1998 485, 2000 1077 3017, 2001 968 2881]
+
+Impianti di telecomunicazione - O dell’UFCOM
+
 Art 10
+
+784.101.21
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
 
 5
-6
-
-4
-
-RS 784.102.1
-[RU 1998 485, 2000 1077 3017, 2001 968 2881]
-
-Impianti di telecomunicazione - O dell’UFCOM
 
 784.101.21
 
-Allegato 1
+Telecomunicazioni
+
+Allegato 18
 (art. 1 cpv. 1)
 
 Esigenze fondamentali applicabili giusta l’articolo 7 capoverso 3
@@ -297,49 +310,67 @@ N.
 
 Titolo del documento
 
-PTA 01 Prescrizioni tecniche e amministrative relative
-Ed. 2 agli impianti di radiocomunicazione sottoposti
+Impianti di telecomunicazione o
+categorie d’impianti in questione /
+Esigenza(e) fondamentale(i)
+applicabile(i)
+
+PTA 01
+Ed. 2
+
+Prescrizioni tecniche e amministrative relative agli
+impianti di radiocomunicazione sottoposti
 all’accordo regionale concernente il servizio di
 radiotelefono nelle vie di navigazione interna.
-PTA 02 Prescrizioni tecniche e amministrative relative
-Ed. 2 agli impianti di radiocomunicazione marittimi
-destinati ad essere installati su navi marittime
-non-SOLAS al fine di partecipare al sistema
-mondiale di soccorso e sicurezza in mare
-(SMSSM) e non sottoposte alla direttiva
-96/98/CE7 del Consiglio sull’equipaggiamento
-marittimo.
-PTA 03 Prescrizioni tecniche e amministrative relative
-Ed. 2 agli impianti di ricerca in valanga (ARVA) che
-operano sulla frequenza di 457 kHz.
+Prescrizioni tecniche e amministrative relative agli
+impianti di radiocomunicazione marittimi installati
+su navi marittime non sottoposte alla convenzione
+SOLAS per partecipare al sistema mondiale di
+soccorso e sicurezza in mare (SMSSM) e che non
+sottostanno alla direttiva 96/98/CE9 del Consiglio
+sull’equipaggiamento marittimo.
+Prescrizioni tecniche e amministrative relative agli
+impianti di ricerca in valanga (ARVA) che operano
+sulla frequenza di 457 kHz.
+Prescrizioni tecniche e amministrative relative agli
+impianti di radiocomunicazione del sistema d’identificazione automatico (AIS) installati su imbarcazioni
+che non sottostanno alla convenzione SOLAS.
 
-7
+Impianti di radiocomunicazione per le vie di navigazione interna/art. 6 cpv. 3 lett. e
+OIT
+Impianti di radiocomunicazione marittimi per navi
+marittime/art. 6 cpv. 3 lett. e
+OIT
 
-Impianti di telecomunicazione o categorie
-d’impianti in questione / Esigenza(e)
-fondamentale(i) applicabile(i)
+PTA 02
+Ed. 2
 
-Impianti di radiocomunicazione
-per le vie di navigazione interna/
-art. 6 cpv. 3 lett. e OIT
-Impianti di radiocomunicazione
-marittimi destinati ad essere
-installati su navi marittime/art. 6
-cpv. 3 lett. e OIT
+PTA 03
+Ed. 2
+PTA 04
 
-Impianti di ricerca in valanga/
-art. 6 cpv. 3 lett. e OIT
+8
+9
 
+6
+
+Impianti di ricerca in
+valanga/art. 6 cpv. 3 lett. e
+OIT
+Impianti del sistema
+d’identificazione automatico
+(AIS)/art. 6 cpv. 3 lett. e
+OIT
+
+Nuovo testo giusta il n. II cpv. 1 dell'O dell'UFCOM del 15 dic. 2003 (RU 2003 5193).
 GU n. L 46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’Ufficio federale
 delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne.
 
-5
-
 784.101.21
 
-Telecomunicazioni
+Impianti di telecomunicazione - O dell’UFCOM
 
-Allegato 28
+Allegato 210
 (art. 1 cpv. 2)
 
 Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT
@@ -417,32 +448,40 @@ Applicazioni audio senza filo (SRD)
 Trasmissione video senza filo (SRD)
 Telecomando, trasmissione di dati e telemetria a potenza elevata
 
-8
-
-6
+10
 
 Edizione
+
+2
+
+2
+
+2
+2
+
+2
+
+2
+
+2
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 19 mag. 2003 (RU 2003 1490).
-
-Impianti di telecomunicazione - O dell’UFCOM
-
-Numero
-
-Titolo del documento
-
-784.101.21
-
-Edizione
-
-RIR1022 Applicazioni di bio telemetria (SRD)
-RIR1101 Impianti per radioamatori
-RIR1102 Impianti di radiocomunicazione CB
+Aggiornato giusta il n. II cpv. 2 dell'O dell'UFCOM del 15 dic. 2003 (RU 2003 5193).
 
 7
 
 784.101.21
 
+Numero
+
+Titolo del documento
+
+RIR1022 Applicazioni di bio telemetria (SRD)
+RIR1101 Impianti per radioamatori
+RIR1102 Impianti di radiocomunicazione CB
+
 8
 
 Telecomunicazioni
+
+Edizione

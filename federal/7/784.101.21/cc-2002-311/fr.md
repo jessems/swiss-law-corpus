@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2003-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20030610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20030610-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,13 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 10 juin 2003)
+du 14 juin 2002 (Etat le 30 décembre 2003)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
 vu les art. 3, al. 1 et 2, 7, al. 4, 9, al. 4, 11, al. 3, et 31, al. 1, de l’ordonnance
 du 14 juin 2002 sur les installations de télécommunication (OIT)2,
 arrête:
-
 Art. 1
 
 Exigences essentielles et interfaces
@@ -32,17 +31,17 @@ Exigences essentielles et interfaces
 télécommunication ou catégories concernées figurent à l’annexe 1.
 2 Les interfaces prescrites selon l’art. 3 OIT figurent à l’annexe 2.
 3 Les prescriptions concernant l’emplacement des interfaces prescrites figurent à
+
 l’annexe 1 de l’ordonnance de l’OFCOM du 9 décembre 1997 sur les services de
 télécommunication et les ressources d’adressage3.
-
 Art. 2
 
 Notification des installations de radiocommunication
 
-1 Lorsqu’une personne notifie une installation de radiocommunication en applica-
+1 Lorsqu’une personne notifie une installation de radiocommunication en application
 
-tion de l’art. 9 OIT, la notification est valable pour toutes les installations identiques
-de cette personne.
+de l’art. 9 OIT, la notification est valable pour toutes les installations identiques de
+cette personne.
 2 La notification est incessible et ne confère pas de droit exclusif à son auteur.
 3 Elle comprend notamment les informations suivantes:
 
@@ -68,11 +67,6 @@ e.
 les prescriptions, normes techniques ou autres spécifications appliquées afin
 de satisfaire aux exigences essentielles (art. 10, al. 4, let. c, OIT);
 
-f.
-
-les fréquences et, éventuellement les bandes de fréquences utilisées par
-l’installation;
-
 RO 2002 2111
 1
 RS 784.10
@@ -86,6 +80,11 @@ RS 784.101.113
 784.101.21
 
 Télécommunications
+
+f.
+
+les fréquences et, éventuellement les bandes de fréquences utilisées par
+l’installation;
 
 g.
 
@@ -117,7 +116,6 @@ m. le type d’antenne.
 normes techniques ou autres spécifications appliquées, l’auteur de la notification est
 tenu de les lui prêter gratuitement.
 5 Le délai mentionné à l’art. 9, al. 2, OIT commence à courir dès que l’auteur de la
-
 notification a fourni à l’office toutes les informations, citées aux al. 3 et 4.
 6 La notification doit être rédigée dans l’une des langues officielles de la Suisse ou
 
@@ -130,8 +128,8 @@ Informations à l’usager
 
 tions sur l’usage auquel elles sont destinées.
 2 Les informations accompagnant les installations de radiocommunication doivent
-en outre indiquer:
 
+en outre indiquer:
 a.4 sur l’emballage au moins, que l’installation peut être exploitée en Suisse,
 sauf si l’installation concernée utilise des bandes de fréquences harmonisées
 au niveau international et que son exploitation n’est soumise à aucune restriction, concession ou autorisation ; l’office détermine, en tenant compte de
@@ -141,18 +139,13 @@ b.
 
 dans le mode d’emploi, sur l’emballage ou sur l’installation, que l’exploitation de l’installation est soumise, le cas échéant, à des restrictions, à concession ou à autorisation.
 
-3 Il doit ressortir des informations accompagnant les installations terminales de télécommunication à quelles interfaces des réseaux de télécommunication elles peuvent
+3 Il doit ressortir des informations accompagnant les installations terminales de télé-
+
+communication à quelles interfaces des réseaux de télécommunication elles peuvent
 être raccordées.
 4 Les informations mentionnées aux al. 1, 2 et 3 doivent être mises en évidence.
 5 Elles doivent être rédigées dans les langues officielles de la Suisse.
 
-Art. 4
-
-Numéro d’identification
-
-1 La représentation graphique du numéro d’identification de l’organisme responsa-
-
-ble de l’évaluation de la conformité est, pour la procédure de contrôle interne de la
 4
 
 2
@@ -163,7 +156,13 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 19 mai 2003 (RO 2003 149
 
 Installations de télécommunication - O de l'OFCOM
 
-fabrication plus essais spécifiques (annexe III OIT), à la condition que les séries
+Art. 4
+
+Numéro d’identification
+
+1 La représentation graphique du numéro d’identification de l’organisme responsable
+
+de l’évaluation de la conformité est, pour la procédure de contrôle interne de la fabrication plus essais spécifiques (annexe III OIT), à la condition que les séries
 d’essais radio essentielles aient été choisies par l’organisme, pour la procédure du
 dossier de construction technique (annexe IV OIT) et pour la procédure d’assurance
 qualité complète (annexe V OIT):
@@ -213,18 +212,13 @@ Aucun
 
 Remise d’installations de télécommunication
 
-1 Les installations de télécommunication visées à l’art. 16, let. a, OIT ne peuvent
+1 Les installations de télécommunication visées à l’art. 16, let. a, OIT ne peuvent être
 
-être remises contre quittance qu’à des autorités militaires, à des organismes de la
-protection civile et à d’autres organismes agissant dans des situations extraordinaires
-(art. 31, al. 5, LTC).
+remises contre quittance qu’à des autorités militaires, à des organismes de la protection civile et à d’autres organismes agissant dans des situations extraordinaires (art.
+31, al. 5, LTC).
 2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
+
 neuves ou usagées, peuvent être remises uniquement:
-
-a.
-
-aux titulaires d’une concession de radioamateur au sens de l’art. 23 de
-l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les conces-
 
 3
 
@@ -232,7 +226,11 @@ l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les conces-
 
 Télécommunications
 
-sions de radiocommunication5 contre quittance et présentation de ladite concession;
+a.
+
+aux titulaires d’une concession de radioamateur au sens de l’art. 23 de
+l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication5 contre quittance et présentation de ladite concession;
+
 b.
 
 aux commerçants, contre quittance.
@@ -245,6 +243,10 @@ poste.
 4 Quiconque remet une installation de télécommunication mentionnée aux al. 1 et 2
 
 doit conserver la quittance pendant deux années.
+5 Les installations de télécommunication visées à l’art. 6, al. 4, OIT peuvent uni-
+
+quement être offertes et remises à des autorités de poursuites pénales, à des autorités
+d’exécution des peines et des mesures ainsi qu’à des autorités de police.6
 Art. 7
 
 Disposition applicable en cas de modification des normes techniques
@@ -256,10 +258,9 @@ le marché sur la base des anciennes normes techniques si elle a fait l’objet 
 procédure d’évaluation de la conformité dans le délai d’une année à compter de
 l’entrée en vigueur de la modification.
 2 Les installations qui sont basées sur les anciennes normes techniques et qui font
-l’objet d’une demande d’évaluation de la conformité pendante à l’échéance du délai
-prévu à l’al. 1 pourront encore être offertes et mises sur le marché si la demande
-déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
 
+l’objet d’une demande d’évaluation de la conformité pendante à l’échéance du délai
+prévu à l’al. 1 pourront encore être offertes et mises sur le marché si la demande déposée répond aux exigences légales et si l’installation satisfait aux normes appliquées.
 Art. 8
 
 Disposition applicable en cas d’application d’exigences essentielles
@@ -267,18 +268,7 @@ additionnelles
 
 Lorsque l’office décide que des exigences essentielles additionnelles au sens de
 l’art. 7, al. 4, OIT sont applicables, les installations de télécommunication concernées peuvent, sauf disposition contraire, encore être offertes et mises sur le marché
-sans satisfaire aux nouvelles exigences essentielles pendant un délai d’un an à
-compter de l’entrée en vigueur de la décision.
-Art. 9
-
-Abrogation du droit en vigueur
-
-L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication6 est abrogée.
-Art. 10
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 2002.
+sans satisfaire aux nouvelles exigences essentielles pendant un délai d’un an à compter de l’entrée en vigueur de la décision.
 
 5
 6
@@ -286,13 +276,34 @@ La présente ordonnance entre en vigueur le 1er juillet 2002.
 4
 
 RS 784.102.1
-[RO 1998 485, 2000 1077 3017, 2001 968 2881]
+Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193).
 
 Installations de télécommunication - O de l'OFCOM
 
+Art. 9
+
 784.101.21
 
-Annexe 1
+Abrogation du droit en vigueur
+
+L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication7 est abrogée.
+Art. 10
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juillet 2002.
+
+7
+
+[RO 1998 485, 2000 1077 3017, 2001 968 2881]
+
+5
+
+784.101.21
+
+Télécommunications
+
+Annexe 18
 (art. 1, al. 1)
 
 Exigences essentielles applicables au sens de l’art. 7, al. 3, OIT
@@ -302,39 +313,68 @@ No
 Titre du document
 
 Installations de télécommunication
-ou catégories d’installations concernées/
-Exigence(s) essentielle(s) applicable(s)
+ou catégories d’installations
+concernées/Exigence(s)
+essentielle(s) applicable(s)
 
-PTA 01 Prescriptions techniques et administratives
-Installations de radiocommuniEd. 2 concernant les équipements de radiocommunication pour la navigation intécation soumis à l’arrangement régional relatif
-rieure/art. 6, al. 3, let. e, OIT
+PTA 01
+Ed. 2
+
+Prescriptions techniques et administratives
+concernant les équipements de radiocommunication soumis à l’arrangement régional relatif
 au service radiotéléphonique sur les voies de
 navigation intérieure.
-PTA 02 Prescriptions techniques et administratives
-Installations de radiocommuniEd. 2 concernant les équipements de radiocommunication pour la navigation en
-cation marins mis à bord des navires non soumis haute-mer/art. 6, al. 3, let. e, OIT
-à la SOLAS en vue de participer au système
-mondial de détresse et de sécurité en mer
-(SMDSM) et non visés par la directive 96/98/CE7
-du Conseil relative aux équipements marins.
-PTA 03 Prescriptions techniques et administratives
-Balises avalanche/
-Ed. 2 concernant les balises d’avalanche avec une
-art. 6, al. 3, let. e, OIT
+Prescriptions techniques et administratives
+concernant les équipements de radiocommunication
+marins mis à bord des navires non soumis
+à la SOLAS en vue de participer au système mondial
+de détresse et de sécurité en mer (SMDSM) et non
+visés par la directive 96/98/CE9 du Conseil relative
+aux équipements marins.
+Prescriptions techniques et administratives
+concernant les balises d’avalanche avec une
 fréquence de travail de 457 kHz.
+Prescriptions techniques et administratives
+concernant aux équipements hertziens destinés à
+équiper des navires non-SOLAS et à participer au
+système d’identification automatique (Automatic
+Identification System: AIS).
 
-7
+Installations de radiocommunication pour la navigation
+intérieure/ art. 6, al. 3, let. e,
+OIT
 
-JO no L46 du 17.2.1997. Le texte de cette directive peut être obtenu auprès de
-l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
+PTA 02
+Ed. 2
 
-5
+PTA 03
+Ed. 2
+PTA 04
+
+8
+9
+
+6
+
+Installations de radiocommunication pour la navigation en
+haute-mer/art. 6, al. 3, let. e,
+OIT
+
+Balises avalanche/
+art. 6, al. 3, let. e, OIT
+Equipements du système
+d’identification automatique
+(AIS)/art. 6, al. 3, let. e, OIT
+
+Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 15 déc. 2003
+(RO 2003 5193).
+JO no L46 du 17.2.1997. Le texte de cette directive peut être obtenu auprès de l’Office
+fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
+
+Installations de télécommunication - O de l'OFCOM
 
 784.101.21
-
-Télécommunications
-
-Annexe 28
+Annexe 210
 (art. 1, al. 2)
 
 Interfaces prescrites selon l’art. 3, al. 1, OIT
@@ -385,20 +425,26 @@ Emetteurs de radiodiffusion terrestre
 Installations auxiliaires à la radiodiffusion (ENG/OB et SAP/SAB)
 Faisceaux hertziens point à multipoint
 Faisceaux hertziens point à point
+2
 Téléphonie digitale cellulaire
 Téléphones sans fil
 Equipements radio pour services d’urgence
 Installations de recherche de personnes (pager)
 Installations de radiocommunication PMR / PAMR
+2
 Terminaux pour le système global de détresse et de sûreté maritime
+2
 Communication maritime
+2
 Navigation maritime
 Radars météorologiques
 Stations terriennes fixes de communication par satellite
 Stations terriennes mobiles de communication par satellite
+2
 Systèmes d’alarme (SRD)
 Applications ferroviaires (SRD)
 Détection de victimes d’avalanche (SRD)
+2
 Détection de mouvement (SRD)
 Applications inductives (SRD)
 Implants médicaux (SRD)
@@ -407,37 +453,33 @@ Applications à courte portée non spécifiques
 Microphones sans fil (SRD)
 Réseaux locaux sans fil (SRD)
 Identification par fréquence radio (SRD)
+2
 Télématique des transports et du trafic routiers (SRD)
 Applications audio sans fil (SRD)
 Transmission vidéo sans fil (SRD)
 Télécommande, transmission de données et télémétrie à puissance élevée
 
-8
-
-6
+10
 
 Edition
 
-Nouvelle teneur selon le ch. II de l'O de l'OFCOM du 19 mai 2003 (RO 2003 1490).
-
-Installations de télécommunication - O de l'OFCOM
-
-Nº
-
-Titre du document
-
-784.101.21
-
-Edition
-
-RIR1022 Applications de biotélémétrie (SRD)
-RIR1101 Equipements radio amateurs
-RIR1102 Equipements radio CB
+Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
+Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193).
 
 7
 
 784.101.21
 
+Nº
+
+Titre du document
+
+RIR1022 Applications de biotélémétrie (SRD)
+RIR1101 Equipements radio amateurs
+RIR1102 Equipements radio CB
+
 8
 
 Télécommunications
+
+Edition
