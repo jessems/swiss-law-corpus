@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 27 marzo 2001)
+del 20 dicembre 2000 (Stato 28 dicembre 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20001 sul personale federale (LPers),
@@ -32,7 +32,7 @@ specializzati emanano disposizioni d’esecuzione (art. 37 LPers) o concludono c
 2 Il campo di applicazione dell’ordinanza quadro LPers per quanto concerne il per-
 
 sonale e l’estensione temporale si conforma alle disposizioni del Consiglio federale
-riguardanti l’entrata in vigore della LPers.
+riguardanti l’entrata in vigore della LPers.2
 Art. 2
 
 Datori di lavoro
@@ -58,22 +58,27 @@ Controllo della gestione
 
 disposizioni d’esecuzione (art. 37 LPers) o contratti collettivi di lavoro (art. 38
 LPers).
-2 A partire da questi obiettivi, i datori di lavoro definiscono le misure e gli strumenti
-
-concreti in modo da garantire una politica del personale sostenibile, trasparente e
-vincolante e promuovere la loro competitività e quella dei loro collaboratori sul
-mercato del lavoro.
 RU 2001 912
 1
 RS 172.220.1
+2
+Data dell’entrata in vigore per le FFS: 1° gen. 2001 (art. 1 cpv. 1 dell’O del 20 dic. 2000
+– RS 172.220.112), l’Amministrazione federale, le unità amministrative decentralizzate,
+le commissioni federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento e la Posta: 1° gen. 2002 (art. 1 cpv. 1 dell’O del 3 lug. 2001 – RS 172.220.111.2
+e del 21 nov. 2001 – RS 172.220.116).
 
 1
 
 172.220.11
 
-Art. 4
-
 Personale federale
+
+2 A partire da questi obiettivi, i datori di lavoro definiscono le misure e gli strumenti
+concreti in modo da garantire una politica del personale sostenibile, trasparente e
+vincolante e promuovere la loro competitività e quella dei loro collaboratori sul
+mercato del lavoro.
+
+Art. 4
 
 Rendiconto
 (art. 4 e 5 LPers)
@@ -120,7 +125,8 @@ il Consiglio dei PF al Dipartimento federale dell’interno (DFI);
 
 c.
 
-le unità centralizzate e decentralizzate dell’Amministrazione federale al dipartimento al quale sono aggregate o alla Cancelleria federale;
+le unità centralizzate e decentralizzate dell’Amministrazione federale al
+dipartimento al quale sono aggregate o alla Cancelleria federale;
 
 d.
 
@@ -135,30 +141,26 @@ materia di personale.
 indicazioni convenute con le commissioni parlamentari di vigilanza concernenti il
 personale del Tribunale federale e dei Servizi del Parlamento.
 
+2
+
+Ordinanza quadro
+
 Art. 5
+
+172.220.11
 
 Personale sottoposto al diritto delle obbligazioni
 (art. 6 cpv. 5 e 6 LPers)
 
 1 I datori di lavoro possono sottoporre il loro personale ausiliario, i loro stagisti non-
 
-ché i loro lavoratori a domicilio al Codice delle obbligazioni (CO)2.
-
-2
-
-2
-
-RS 220
-
-Ordinanza quadro
-
-172.220.11
-
+ché i loro lavoratori a domicilio al Codice delle obbligazioni (CO)3.
 2 Inoltre, possono sottoporre al CO il personale reclutato e impiegato all’estero, per
-quanto la legislazione vigente nel luogo di impiego lo permetta. Il contratto di lavoro designa il diritto applicabile.
-3 La Posta e le FFS convengono con le associazioni del personale gli standard mi-
+quanto la legislazione vigente nel luogo di impiego lo permetta. Il contratto di
+lavoro designa il diritto applicabile.
+3 La Posta e le FFS convengono con le associazioni del personale gli standard
 
-nimi in materia sociale e di diritto del lavoro per il personale sottoposto al CO. Ne
+minimi in materia sociale e di diritto del lavoro per il personale sottoposto al CO. Ne
 sono esclusi i quadri superiori. Il Consiglio dei PF disciplina gli standard minimi
 nelle sue disposizioni di esecuzione conformemente all’articolo 2 capoversi 2 e 3. Il
 rendiconto è disciplinato nell’articolo 4.
@@ -196,6 +198,8 @@ Stipendio
 minato la formazione professionale ammonta almeno a 38 000 franchi all’anno.
 2 I datori di lavoro possono ridurre questo ammontare come segue:
 
+3
+
 a.
 
 del 20 per cento al massimo per gli impiegati di meno di 18 anni;
@@ -204,32 +208,25 @@ b.
 
 del 50 per cento al massimo per gli impiegati che seguono la loro formazione presso la Confederazione.
 
-Art. 8
-
-Tempo di lavoro e vacanze
-(art. 17 LPers)
-
-1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 19713 sulla durata del
-
-lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 19644 sul lavoro nonché
-dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 20005.
-
-3
-4
-5
-
-RS 822.21
-RS 822.11
-RS 822.111
+RS 220
 
 3
 
 172.220.11
 
+Art. 8
+
 Personale federale
 
+Tempo di lavoro e vacanze
+(art. 17 LPers)
+
+1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 19714 sulla durata del
+
+lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 19645 sul lavoro nonché
+dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 20006.
 2 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del
-CO6.
+CO7.
 
 Art. 9
 
@@ -285,8 +282,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
+4
+5
 6
+7
 
 4
 
+RS 822.21
+RS 822.11
+RS 822.111
 RS 220
