@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20010201-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge
 sull’organizzazione del Governo e dell’Amministrazione
 (LOGA)
-del 21 marzo 1997 (Stato 23 gennaio 2001)
+del 21 marzo 1997 (Stato 28 gennaio 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;2
@@ -89,10 +89,9 @@ Art. 5
 Controllo dei compiti della Confederazione
 
 Il Consiglio federale controlla costantemente i compiti della Confederazione e
-l’adempimento dei medesimi nonché l’organizzazione dell’Amministrazione
-federale quanto alla loro necessità e corrispondenza con gli obiettivi che
-scaturiscono dalla Costituzione e dalla legge. Elabora soluzioni orientate al futuro
-per l’attività dello Stato.
+l’adempimento dei medesimi nonché l’organizzazione dell’Amministrazione federale quanto alla loro necessità e corrispondenza con gli obiettivi che scaturiscono
+dalla Costituzione e dalla legge. Elabora soluzioni orientate al futuro per l’attività
+dello Stato.
 
 Titolo secondo: Il Governo
 Capitolo 1: Il Consiglio federale
@@ -118,22 +117,24 @@ Fatto salvo il diritto d’iniziativa parlamentare, il Consiglio federale dirige
 preliminare della procedura legislativa. Sottopone all’Assemblea federale i disegni
 di modifica della Costituzione, di leggi e decreti federali ed emana le ordinanze,
 purché ne sia autorizzato dalla Costituzione o dalla legge.
-Art. 8
-
-Direzione dell’Amministrazione federale
-
-1 Il Consiglio federale definisce l’organizzazione razionale dell’Amministrazione fe-
-
-derale e la modifica quando le circostanze lo impongono.
-2 Aumenta l’efficienza dell’Amministrazione federale e ne incoraggia le capacità
-d’innovazione.
 
 2
 
 Organizzazione del Governo e dell’Amministrazione
 
+Art. 8
+
 172.010
 
+Organizzazione e direzione dell’Amministrazione federale4
+
+1 Il Consiglio federale definisce un’organizzazione razionale dell’Amministrazione
+federale e la modifica quando le circostanze lo richiedono. In questo contesto può
+derogare a disposizioni organizzative di altre leggi federali; sono esclusi i casi nei
+quali l’Assemblea federale limita espressamente la competenza organizzativa del
+Consiglio federale.5
+2 Aumenta l’efficienza dell’Amministrazione federale e ne incoraggia le capacità
+d’innovazione.
 3 Vigila costantemente e sistematicamente sull’Amministrazione federale.
 4 Controlla, conformemente alle disposizioni particolari, le unità amministrative de-
 
@@ -161,14 +162,36 @@ tazione della situazione, sulla pianificazione, sulle sue decisioni e sui suoi p
 3 Rimangono salve le disposizioni particolari relative alla salvaguardia d’interessi
 pubblici o privati preponderanti.
 
-Art. 10a4
+Art. 10a6
 
 Portavoce del Consiglio federale
 
 Il Consiglio federale designa un membro della direzione della Cancelleria federale
 quale portavoce del Consiglio federale. Quest’ultimo informa l’opinione pubblica su
 incarico del Consiglio federale. Egli coordina le attività d’informazione tra il Consiglio federale e i dipartimenti.
+
+4
+
+5
+
+6
+
+Nuovo testo giusta il n. I della LF del 22 mar. 2002 concernente l’adeguamento di
+disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187
+188; FF 2001 3431).
+Nuovo testo giusta il n. I della LF del 22 mar. 2002 concernente l’adeguamento di
+disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187
+188; FF 2001 3431).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000 2095
+2096; FF 1997 III 1291 1999 2180).
+
+3
+
+172.010
+
 Art. 11
+
+Organizzazione dell’Amministrazione federale
 
 Relazioni pubbliche
 
@@ -182,18 +205,7 @@ Principio di collegialità
 1 Il Consiglio federale prende le sue decisioni collegialmente.
 2 I membri del Consiglio federale sostengono le decisioni del Collegio.
 
-4
-
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000 2095
-2096; FF 1997 III 1291 1999 2180).
-
-3
-
-172.010
-
 Art. 13
-
-Organizzazione dell’Amministrazione federale
 
 Deliberazioni
 
@@ -234,7 +246,14 @@ Art. 17
 Riunioni e sedute speciali
 
 Il Consiglio federale organizza riunioni e sedute speciali su questioni di ampia importanza.
+
+4
+
+Organizzazione del Governo e dell’Amministrazione
+
 Art. 18
+
+172.010
 
 Presidenza e partecipanti
 
@@ -246,14 +265,7 @@ rale con voto consultivo. Ha diritto di proposta per gli affari della Cancelleri
 4 Qualora sembri opportuno per miglior cognizione e formazione della propria opi-
 
 nione, il Consiglio federale invita alle deliberazioni quadri dirigenti come pure specialisti interni ed esterni all’Amministrazione federale.
-
-4
-
-Organizzazione del Governo e dell’Amministrazione
-
 Art. 19
-
-172.010
 
 Quorum
 
@@ -275,13 +287,12 @@ Obbligo di ricusazione
 qualsiasi affare in cui abbiano un interesse personale diretto.
 2 Se si tratta di prendere decisioni o statuire su ricorsi, si applicano le disposizioni
 
-sulla ricusazione della legge federale sulla procedura amministrativa5.
+sulla ricusazione della legge federale sulla procedura amministrativa7.
 Art. 21
 
 Porte chiuse
 
-Le deliberazioni del Consiglio federale come pure la procedura di corapporto ai
-sensi dell’articolo 15 non sono pubbliche. L’informazione è retta dall’articolo 10.
+Le deliberazioni del Consiglio federale come pure la procedura di corapporto ai sensi dell’articolo 15 non sono pubbliche. L’informazione è retta dall’articolo 10.
 Art. 22
 
 Supplenza
@@ -298,7 +309,17 @@ terno. Esse di regola sono composte di tre membri.
 
 conducono trattative in nome del Collegio governativo con altre autorità interne o
 estere oppure con privati.
+7
+
+RS 172.021
+
+5
+
+172.010
+
 Art. 24
+
+Organizzazione dell’Amministrazione federale
 
 Ordinanza sull’organizzazione
 
@@ -312,16 +333,6 @@ Funzioni nel Collegio governativo
 
 1 Il presidente della Confederazione dirige il Consiglio federale.
 2 Il presidente della Confederazione:
-
-5
-
-RS 172.021
-
-5
-
-172.010
-
-Organizzazione dell’Amministrazione federale
 
 a.
 
@@ -371,7 +382,14 @@ Art. 28
 Rappresentanza
 
 Il presidente della Confederazione rappresenta il Consiglio federale nel Paese e all’estero.
+
+6
+
+Organizzazione del Governo e dell’Amministrazione
+
 Art. 29
+
+172.010
 
 Rapporti con i Cantoni
 
@@ -385,13 +403,6 @@ Funzioni
 1 Il cancelliere della Confederazione è il capo dello stato maggiore del Consiglio fe-
 
 derale.
-
-6
-
-Organizzazione del Governo e dell’Amministrazione
-
-172.010
-
 2 Il cancelliere della Confederazione:
 
 a.
@@ -442,9 +453,17 @@ e sulla gestione del Consiglio federale;
 
 e.
 
-consiglia il presidente della Confederazione e il Consiglio federale sulla direzione generale dell’Amministrazione federale e assume funzioni di vigilanza;
+consiglia il presidente della Confederazione e il Consiglio federale sulla direzione generale dell’Amministrazione federale e assume funzioni di vigi-
+
+lanza;
+
+7
+
+172.010
 
 f.
+
+Organizzazione dell’Amministrazione federale
 
 assiste il Consiglio federale nei suoi rapporti con l’Assemblea federale.
 
@@ -456,16 +475,10 @@ Coordinamento
 
 2 Cura inoltre il coordinamento con l’amministrazione del Parlamento. Consulta in
 particolare il segretario generale dell’Assemblea federale allorquando affari del Consiglio federale o di servizi ad esso subordinati concernono direttamente la procedura e
-
-7
-
-172.010
-
-Organizzazione dell’Amministrazione federale
-
 l’organizzazione della stessa o dei servizi del Parlamento. Può partecipare con voto
-consultivo alle sedute della Delegazione amministrativa dell’Assemblea federale.6
-Art. 347
+consultivo alle sedute della Delegazione amministrativa dell’Assemblea federale.8
+
+Art. 349
 
 Informazione
 
@@ -498,12 +511,9 @@ nistrazione federale e fissano le priorità.
 
 l’Amministrazione federale, li dotano delle competenze e dei mezzi necessari.
 3 Valutano le prestazioni dell’Amministrazione federale e controllano periodicamente gli obiettivi che le hanno posto.
-4 Vegliano affinché i collaboratori siano selezionati con cura e assicura il loro per-
 
-fezionamento.
-
-6
-7
+8
+9
 
 8
 
@@ -515,6 +525,10 @@ Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 200
 Organizzazione del Governo e dell’Amministrazione
 
 172.010
+
+4 Vegliano affinché i collaboratori siano selezionati con cura e assicura il loro per-
+
+fezionamento.
 
 Capitolo 2: I dipartimenti
 Sezione 1: Capi di dipartimento
@@ -566,20 +580,19 @@ Statuto
 stato maggiore generale del dipartimento. La segreteria generale può essere incaricata anche di compiti di altra natura.
 2 Il segretario generale è il capo di stato maggiore del dipartimento.
 
+9
+
+172.010
+
 Art. 42
+
+Organizzazione dell’Amministrazione federale
 
 Funzioni
 
 1 Il segretario generale assiste il capo di dipartimento nella pianificazione, nell’or-
 
 ganizzazione e nel coordinamento delle attività dipartimentali, come pure negli affari che competono al capo di dipartimento.
-
-9
-
-172.010
-
-Organizzazione dell’Amministrazione federale
-
 2 Assume compiti di vigilanza conformemente alle istruzioni del capo di diparti-
 
 mento.
@@ -635,13 +648,13 @@ Art. 46
 Conferimento del titolo di «segretario di Stato»
 
 Se le relazioni con l’estero lo richiedono, il Consiglio federale designa i gruppi e gli
-uffici il cui capo porta il titolo di «segretario di Stato». Può conferire temporaneamente tale titolo ad altri direttori e ai segretari generali che, su suo mandato, rappresentano la Svizzera in negoziati internazionali al più alto livello.
-
-10
+uffici il cui capo porta il titolo di «segretario di Stato». Può conferire temporanea10
 
 Organizzazione del Governo e dell’Amministrazione
 
 172.010
+
+mente tale titolo ad altri direttori e ai segretari generali che, su suo mandato, rappresentano la Svizzera in negoziati internazionali al più alto livello.
 
 Titolo quarto: Competenze, pianificazione e coordinamento
 Capitolo 1: Competenze
@@ -665,7 +678,7 @@ rale sull’organizzazione giudiziaria. Se il ricorso al Consiglio federale è i
 6 Spettano di diritto al dipartimento competente per materia gli affari la cui decisione
 
 è impugnabile con ricorso di diritto amministrativo al Tribunale federale ai sensi
-della legge federale sull’organizzazione giudiziaria8. Rimane salvo il ricorso di diritto amministrativo contro le decisioni del Consiglio federale di cui all’articolo 98
+della legge federale sull’organizzazione giudiziaria10. Rimane salvo il ricorso di diritto amministrativo contro le decisioni del Consiglio federale di cui all’articolo 98
 lettera a della legge federale sull’organizzazione giudiziaria.
 Art. 48
 
@@ -684,6 +697,9 @@ Diritto di firma
 1 Il capo di dipartimento può conferire alle seguenti persone il diritto di firmare in
 
 suo nome taluni atti o il mandato di firmarli:
+
+10
+
 a.
 
 al segretario generale o ai suoi supplenti;
@@ -696,13 +712,6 @@ c.
 
 ad altre persone della segreteria generale nell’ambito delle competenze del
 dipartimento quale istanza di ricorso.
-
-2 Parimenti può delegare la firma di decisioni impugnabili con ricorso di diritto am-
-
-ministrativo.
-
-8
-
 RS 173.110
 
 11
@@ -711,6 +720,9 @@ RS 173.110
 
 Organizzazione dell’Amministrazione federale
 
+2 Parimenti può delegare la firma di decisioni impugnabili con ricorso di diritto am-
+
+ministrativo.
 3 I direttori dei gruppi e degli uffici regolano il diritto di firma nel loro settore di
 
 competenza.
@@ -724,10 +736,10 @@ l’Amministrazione federale.
 2 Le relazioni con i Governi cantonali sono di competenza del Consiglio federale e
 
 dei capi di dipartimento.
-3 I direttori dei gruppi e degli uffici intrattengono relazioni dirette, nei limiti della
+3 I direttori dei gruppi e degli uffici intrattengono relazioni dirette, nei limiti della lo-
 
-loro competenza, con altre autorità e servizi federali, cantonali e comunali, nonché
-con privati.
+ro competenza, con altre autorità e servizi federali, cantonali e comunali, nonché con
+privati.
 
 Capitolo 2: Pianificazione, coordinamento e consulenza
 Art. 51
@@ -756,9 +768,9 @@ altro organo di coordinamento, specialmente nel quadro della preparazione degli 
 rarli per il Consiglio stesso.
 4 Il segretario generale dell’Assemblea federale può partecipare con voto consultivo
 
-alla Conferenza dei segretari generali.9
+alla Conferenza dei segretari generali.11
 
-9
+11
 
 12
 
@@ -775,11 +787,11 @@ Conferenza dei responsabili dell’informazione
 
 1 La Conferenza dei responsabili dell’informazione riunisce il portavoce del Consi-
 
-glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.10
+glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.12
 2 La Conferenza tratta i problemi correnti dei Dipartimenti e del Consiglio federale
 
-in materia d’informazione; coordina e pianifica l’informazione.11
-3 È presieduta dal portavoce del Consiglio federale.12
+in materia d’informazione; coordina e pianifica l’informazione.13
+3 È presieduta dal portavoce del Consiglio federale.14
 
 Art. 55
 
@@ -804,18 +816,18 @@ zazioni e persone esterne all’Amministrazione federale.
 
 la procedura delle commissioni extraparlamentari.
 
-Capitolo 3:13 Trattamento dei dati
+Capitolo 3:15 Trattamento dei dati
 Art. 57a
-1 Ogni organo federale conformemente alla legge federale del 19 giugno 199214
+1 Ogni organo federale conformemente alla legge federale del 19 giugno 199216
 
 sulla protezione dei dati può gestire un sistema d’informazione e di documentazione
 per la registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza
-e degli affari. Questo sistema può contenere dati personali degni di particolare protezione e profili della personalità, in quanto essi siano desumibili dalla corrispon10
-11
-12
+e degli affari. Questo sistema può contenere dati personali degni di particolare protezione e profili della personalità, in quanto essi siano desumibili dalla corrispon12
 13
-
 14
+15
+
+16
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000 (RU 2000
 2095 2096; FF 1997 III 1291 1999 2180).
@@ -872,8 +884,7 @@ Art. 59
 Residenza dei membri del Consiglio federale e del cancelliere
 della Confederazione
 
-I membri del Consiglio federale e il cancelliere della Confederazione possono scegliere liberamente il proprio luogo di residenza ma devono poter raggiungere in
-breve tempo la sede ufficiale.
+I membri del Consiglio federale e il cancelliere della Confederazione possono scegliere liberamente il proprio luogo di residenza ma devono poter raggiungere in breve tempo la sede ufficiale.
 Art. 60
 
 Incompatibilità professionali
@@ -887,9 +898,9 @@ dell’organo di vigilanza o dell’organo di controllo di un’organizzazione c
 un’attività economica.
 
 3 È vietato ai membri del Consiglio federale e al cancelliere della Confederazione
-esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne cavalleresche da autorità estere.15
+esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne cavalleresche da autorità estere.17
 
-15
+17
 
 14
 
@@ -914,7 +925,7 @@ coniugi, i mariti di sorelle e le mogli di fratelli.
 
 Consiglio federale.
 
-Capitolo 2: 16 Approvazione del diritto cantonale e intercantonale,
+Capitolo 2: 18 Approvazione del diritto cantonale e intercantonale,
 informazione sui trattati dei Cantoni con l’estero
 Art. 61a
 
@@ -943,7 +954,7 @@ Qualora il conflitto non possa essere composto, il Consiglio federale solleva op
 3 L’Assemblea federale decide circa l’approvazione dei trattati dei Cantoni con
 l’estero, nel caso in cui il Consiglio federale o un Cantone sollevi reclamo.
 
-16
+18
 
 Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 289; FF 1999 6784).
@@ -954,7 +965,7 @@ Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2
 
 Organizzazione dell’Amministrazione federale
 
-Capitolo 2bis:17 Accentramento delle procedure decisionali
+Capitolo 2bis:19 Accentramento delle procedure decisionali
 Art. 62a
 
 Consultazione
@@ -964,8 +975,7 @@ Consultazione
 delle decisioni presso una sola autorità (autorità direttiva), questa chiede un parere
 alle autorità specializzate interessate prima di prendere una decisione.
 2 Quando vi sono più autorità specializzate interessate, l’autorità direttiva le consulta
-simultaneamente; se ragioni particolari lo giustificano, essa può consultarle una
-dopo l’altra.
+simultaneamente; se ragioni particolari lo giustificano, essa può consultarle una dopo l’altra.
 3 L’autorità direttiva impartisce alle autorità specializzate un termine per esprimere il
 loro parere; di regola, il termine è di due mesi.
 4 L’autorità direttiva e le autorità specializzate stabiliscono di comune accordo i casi
@@ -981,8 +991,9 @@ vide, l’autorità direttiva le riunisce entro 30 giorni per un colloquio di el
 delle divergenze; a tal fine può avvalersi di altre autorità o specialisti.
 2 Se l’eliminazione delle divergenze riesce, il suo risultato è vincolante per l’autorità
 direttiva.
-3 Se l’eliminazione delle divergenze fallisce, decide l’autorità direttiva; in caso di
-divergenze sostanziali tra unità amministrative di uno stesso dipartimento, questo dà
+3 Se l’eliminazione delle divergenze fallisce, decide l’autorità direttiva; in caso di di-
+
+vergenze sostanziali tra unità amministrative di uno stesso dipartimento, questo dà
 istruzioni all’autorità direttiva sulla decisione da prendere. Se sono interessati più
 dipartimenti, questi si accordano tra di loro. I pareri divergenti vanno riportati nella
 motivazione della decisione.
@@ -996,11 +1007,9 @@ Termine
 1 Il Consiglio federale stabilisce un termine per decidere sulle procedure di appro-
 
 vazione dei piani di costruzione e degli impianti.
-2 Se uno di questi termini non può essere rispettato, l’autorità direttiva informa il
+2 Se uno di questi termini non può essere rispettato, l’autorità direttiva informa il richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
 
-richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
-
-17
+19
 
 16
 
@@ -1017,25 +1026,16 @@ Art. 63
 
 Abrogazione della legge sull’organizzazione dell’amministrazione
 
-La legge federale del 19 settembre 197818 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale (Legge sull’organizzazione dell’amministrazione ) è abrogata.
-Art. 64
-
-Deroga a particolari disposizioni organizzative di altre leggi federali
-o di decreti federali di obbligatorietà generale
-
-1 Nell’ambito della competenza organizzativa prevista dall’articolo 43 della presente
-legge, il Consiglio federale è autorizzato a derogare, per una durata limitata, a particolari disposizioni organizzative di altre leggi federali o di decreti federali di obbligatorietà generale.
-2 Il Consiglio federale propone all’Assemblea federale, entro quattro anni dall’en-
-
-trata in vigore della presente legge, i necessari adeguamenti di leggi federali o decreti federali di obbligatorietà generale.
+La legge federale del 19 settembre 197820 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale (Legge sull’organizzazione dell’amministrazione ) è abrogata.
+Art. 6421
 Art. 65
 
 Valutazione di esperienze fatte con mandati di prestazioni
 
 Al più tardi quattro anni dopo l’entrata in vigore della presente legge, il Consiglio
 federale sottopone alle Camere federali un rapporto di valutazione riguardo all’applicazione dell’articolo 44 della presente legge, dell’articolo 38a della legge federale
-del 6 ottobre 1989 sulle finanze della Confederazione19 e dell’articolo 2a della legge
-federale del 4 ottobre 197420 a sostegno di provvedimenti per migliorare le finanze
+del 6 ottobre 1989 sulle finanze della Confederazione22 e dell’articolo 2a della legge
+federale del 4 ottobre 197423 a sostegno di provvedimenti per migliorare le finanze
 federali.
 Art. 66
 
@@ -1044,18 +1044,21 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199721
+Data dell’entrata in vigore: 1° ottobre 199724
 
-18
-
-19
 20
+
 21
+22
+23
+24
 
 [RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770, 1995 978
 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050 all. n. 1, 1996
 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2]
+Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
+organizzative del diritto federale (RU 2003 187; FF 2001 3431).
 RS 611.0
 RS 611.010
 DCF del 3 set. 1997 (RU 1997 2035).
@@ -1069,28 +1072,28 @@ Organizzazione dell’Amministrazione federale
 Allegato
 
 Modifica di altre leggi federali
-1. La legge federale sulla procedura amministrativa22 è modificata come segue:
+1. La legge federale sulla procedura amministrativa25 è modificata come segue:
 Art. 47a
 ...
-2. La legge federale del 6 ott. 198923 sulle finanze della Confederazione è modificata come segue:
+2. La legge federale del 6 ott. 198926 sulle finanze della Confederazione è modificata come segue:
 Titolo prima dell’art. 37
 ...
 Art. 37 , titolo
 ...
 Art. 38a
 ...
-3. La legge federale del 4 ottobre 197424 a sostegno di provvedimenti per migliorare
+3. La legge federale del 4 ottobre 197427 a sostegno di provvedimenti per migliorare
 le finanze federali è modificata come segue:
 Art. 2a, titolo e cpv. 2
 ...
-4. La legge del 23 marzo 196225 sui rapporti fra i Consigli è modificata come segue:
+4. La legge del 23 marzo 196228 sui rapporti fra i Consigli è modificata come segue:
 Art. 22quater
 ...
 
-22
-23
-24
 25
+26
+27
+28
 
 18
 
