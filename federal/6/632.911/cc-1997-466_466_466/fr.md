@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20041201-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 29 janvier 1997 (Etat le 30 novembre 2004)
+du 29 janvier 1997 (Etat le 1er février 2005)
 
 Le Conseil fédéral suisse,
-vu l’arrêté fédéral du 9 octobre 19811, sur les préférences tarifaires,
+vu l’arrêté fédéral du 9 octobre 1981 sur les préférences tarifaires1,
 arrête:
 Art. 1
 
@@ -79,7 +79,7 @@ Restrictions
 
 Sucre brut de canne
 
-70006
+7000
 
 1201, 1202,
 1203, 1206
@@ -90,25 +90,26 @@ tournesol
 4000
 
 uniquement pour l’alimentation
-humaine, non destiné au raffinage
+humaine, non destiné au
+raffinage
 uniquement en provenance des
-pays les moins avancés
-(annexe 2, partie 2); uniquement pour l’alimentation
+PMA (annexe 2, partie 2);
+uniquement pour l’alimentation
 humaine, bruts ou travaillés,
-destinés à la
-vente au détail. En cas de transformation, uniquement destinés
-à la production destinés à la
-production d’huile pour
-l’alimentation humaine, conditionnés pour la vente au détail
-en récipients d’une contenance
-n’excédant pas 5 litres
-uniquement en provenance des
-pays les moins avancés
-(annexe 2, partie 2); uniquement pour l’alimentation
+destinés à la vente au détail. En
+cas de transformation, uniquement destinés à la production
+d’huile pour l’alimentation
 humaine, conditionnés pour la
 vente au détail en récipients
 d’une contenance n’excédant
 pas 5 litres
+uniquement en provenance des
+PMA(annexe 2, partie 2);
+uniquement pour l’alimentation
+humaine, conditionnés pour la
+vente au détail en récipients
+d’une contenance n’excédant
+pas 5 litres. 6
 
 ex 1507, ex 1508, Huile de soja, huile
 ex 1512, ex 1513 d’arachide, huile de
@@ -136,6 +137,9 @@ avec le Département fédéral des finances, les quantités maximales attribuée
 2 Lorsque les quantités requises par les importateurs dépassent le contingent annuel,
 
 les demandes sont prises en compte proportionnellement.
+3 Lorsque le contingent annuel n’est pas entièrement épuisé et qu’un importateur
+
+démontre que son contingent l’est, cet importateur a la possibilité de soumettre une
 
 5
 6
@@ -144,8 +148,8 @@ les demandes sont prises en compte proportionnellement.
 2
 
 RS 632.10 annexe
-Nouvelle quantité selon le ch. I de l’O du 31 janv. 2001, en vigueur depuis le
-1er avril 2001 (RO 2001 720).
+Nouvelle teneur selon le ch. I de l'O du 22 déc. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2005 581).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
 
@@ -153,9 +157,6 @@ Préférences tarifaires
 
 632.911
 
-3 Lorsque le contingent annuel n’est pas entièrement épuisé et qu’un importateur
-
-démontre que son contingent l’est, cet importateur a la possibilité de soumettre une
 nouvelle demande. Les quantités autorisées doivent être importées avant la fin de
 l’année.
 4 Les parts de contingents non utilisés ne peuvent pas être reportées sur l’année sui-
@@ -225,52 +226,1988 @@ Abrogation et modification du droit en vigueur
 faveur des pays en développement est abrogée.
 2. L’ordonnance du 18 octobre 199513 réglant les contributions à l’exportation de
 produits agricoles transformés est modifiée comme suit:
-Art. 1, al. 214
+Art. 1, al. 2
 ...
 Art. 8
 
-Entrée en vigueur15
+Entrée en vigueur14
 
 1 La présente ordonnance entre en vigueur le 1er mars 1997.
-2 ...16
+2 ...15
 
 12
 13
 14
 15
-16
 
 4
 
 [RO 1982 1050, 1992 1594, 1993 18 art. 5 ch. 2 1482 art. 5 ch. 2 2272 art. 5 ch. 2,
 1995 2742 4932 art. 3 ch. 11 5457]
-RS 632.111.723
-Cet al. a actuellement une nouvelle teneur.
+[RO 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579. RO 2005 533 art. 21]
 Nouvelle teneur selon le ch. I de l’O du 31 janv. 2001, en vigueur depuis le 1er avril 2001
 (RO 2001 720).
 Abrogé par le ch. I de l’O du 31 janv. 2001 (RO 2001 720).
 
-Préférences tarifaires
-
 632.911
 
-Annexe 117
+Préférences tarifaires
 
+Annexe 116
+
+Liste des préférences pour les marchandises en provenance
+de pays en développement
+N° du tarif17
+
+0101. 1011
+1021
+9011/9021
+9091
+9095
+0102. 1010
+9011
+9091
+0103. 1010
+9110/9120
+9210/9220
+0104. 1010/1020
+2010/2020
+
+Taux préférentiel
+applicable
+
+Taux normal moins
+
+Fr./pièce
+
+Fr./pièce
+
+exempt
+PMA18: exempt
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+
+Fr./100 kg brut
+
+0105. 9200/9300
+9900
+0106. 3910
+0201. 1011, 1091
+2011, 2091
+3011, 3091
+0202. 1011, 1091
+2011, 2091
+3011, 3091
+0203. 1110
+1191
+1210
+1291
+1910
+1981
+2110
+2191
+2210
+2291
+2910
+2981
+
+16
 17
+18
 
-Cette annexe et ses modifications ne sont pas reproduites au RS. Des tirés à part peuvent
-être obtenus auprès de la Direction générale des douanes ou de l’Office fédéral des
-constructions et de la logistique, Diffusion des publications, 3003 Berne
-(voir RO 1997 469, 1998 1592 art. 4, 1999 314 art. 7 1514 art. 4 3582 art. 1, 2001 2091
-annexe ch. 12, 2003 529 annexe ch. 5).
+10.00
+10.00
+33.00
+10.00
+5.00
+3.00
+Fr./100 kg brut
+
+PMA: exempt
+exempt
+PMA: exempt
+9.00
+9.00
+9.00
+9.00
+9.00
+9.00
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+13.00
+10.00
+10.00
+13.00
+10.00
+10.00
+
+Nouvelle teneur selon le ch. II al. 1 de l'O du 22 déc. 2004, en vigueur depuis le
+1er fév. 2005 (RO 2005 581).
+RS 632.10 annexe.
+PMA = Pays les moins avancés
 
 5
 
 632.911
 
+N° du tarif
+
 Régime tarifaire en faveur des pays en voie de développement
 
-Annexe 218
+Taux préférentiel
+applicable
+
+0204. 1010, 2110
+2210, 2310
+3010, 4110
+4210, 4310
+5010
+0205. 0010
+0206. 1011, 1021
+1091
+2110, 2210
+2910
+3010
+3091
+4110
+4191
+4910
+4991
+8010
+9010
+0207. 1110
+1210
+1311, 1321
+1481, 1491
+2410, 2510
+2611, 2621
+2781
+2791
+3211, 3291
+3311, 3391
+3400
+3511, 3591
+3610
+3691
+0208. 1000/2000
+3000/5000
+9010
+9080
+0209. 0011, 0020
+0210. 1110
+1191
+1210
+1291
+1910
+1991
+2010
+9100/9912
+9920
+9931, 9941
+9951, 9961
+9971, 9981
+9990
+
+6
+
+exempt
+exempt
+exempt
+
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt
+
+PMA: exempt
+
+Taux normal moins
+
+10.00
+10.00
+10.00
+10.00
+9.00
+9.00
+9.00
+9.00
+40.00
+40.00
+10.00
+30.00
+30.00
+9.00
+10.00
+PMA: 30.00 / autres: 6.00
+PMA: 30.00 / autres: 15.00
+PMA: 30.00
+PMA: 30.00 / autres: 15.00
+PMA: 30.00 / autres: 6.00
+PMA: 30.00
+PMA: 30.00 / autres: 15.00
+30.00
+PMA: 30.00 / autres: 6.00
+PMA: 30.00 / autres: 15.00
+autres: 22.50
+PMA: 30.00
+30.00
+autres: 15.00
+
+75.00
+PMA: 75.00
+75.00
+PMA: 75.00
+PMA: 30.00
+PMA: 30.00
+PMA: 30.00
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+Taux préférentiel
+applicable
+
+0301. 1000
+9200/9910
+0302. 1900, 6600
+6910, 7000
+0303. 2900, 7600
+7910, 8000
+0304. 1020
+2010/2020
+0305. 2000
+3010, 4910
+5910, 6910
+0402. 2111
+9110
+0403. 1010/1020
+9031, 9041
+9049, 9061
+9072/9079
+0405. 2011, 2091
+0406. 1010
+1020
+1090
+2010/2090
+3090
+0407. 0010
+0408. 1110, 1910
+9110
+9910
+0409. 0000
+0503. 0020/0090
+0504. 0039
+0507. 1000
+0508. 0091
+0511. 1010
+0601. 1010
+1090/2099
+0602. 1000
+2011/4010
+4091/4099
+9011/9019
+9091
+9099
+19
+20
+21
+22
+23
+
+Taux normal moins
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+19
+20
+20
+
+25.00
+5.00
+exempt + em21
+exempt + em
+exempt + em
+exempt + em
+exempt + em
+
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+
+6.00
+8.00
+10.00
+16.00
+16.00
+autres: 3.00
+autres: 16.00
+autres: 8.00
+
+22
+
+exempt
+exempt
+exempt
+10.00
+exempt
+PMA: exempt
+exempt
+exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt / autres:23
+PMA: exempt
+
+autres: 17.00
+
+autres: 20.00
+autres: 15.00
+
+ex 0305.2000: de poissons de mer, anguilles et saumons = exempt
+ex 0305.3010, 4910, 5910, 6910: d’anguilles et de saumons = exempt
+élément mobile
+0409.0000: miel d’acacias = taux normal moins fr. 30.00; autres, en pots de céramique
+jusqu’à 1 kg = fr. 19.00; autres = fr. 38.00
+0602.9091: plantes d’ornement = fr. 2.00; autres = fr. 15.00
+
+7
+
+632.911
+
+N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Taux préférentiel
+applicable
+
+0603. 1031, 1041
+1051/1059
+1071
+1091/1099
+9090
+0604. 1090, 9119
+9990
+0701. 1010
+9010
+0702. 0010
+0011
+0020
+0021
+0030
+0031
+0090
+0091
+0703. 1011/1013
+1020/1021
+1030/1031
+1040/1041
+1050/1051
+1060/1061
+1070/1071
+1080
+9010/9011
+9020/9021
+9090
+0704. 1010/1011
+1020/1021
+1090/1091
+2010/2011
+9011/9018
+9020/9021
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9063/9064
+9070/9071
+9080/9081
+9090
+0705. 1111/1118
+1120/1121
+1191/1198
+1910/1911
+1920/1921
+1930/1931
+1940/1941
+1950/1951
+1990/1991
+2110/2111
+2910/2911
+
+8
+
+Taux normal moins
+
+exempt
+PMA: exempt / autres: 20.00
+PMA: exempt
+PMA: exempt
+exempt
+exempt
+exempt
+exempt
+PMA: exempt
+autres: 3.00
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt
+autres: 5.00
+exempt
+exempt
+exempt
+PMA: exempt / autres: 5.00
+exempt
+exempt
+exempt
+exempt
+exempt
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 3.50
+PMA: exempt / autres: 3.50
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 3.50
+PMA: exempt
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+Taux préférentiel
+applicable
+
+2920/2921
+2930/2931
+2940/2941
+2950/2951
+2960/2961
+2970/2971
+2990
+0706. 1010/1011
+1020/1021
+1030/1031
+9011/9018
+9021/9028
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9090
+0707. 0010/0011
+0020/0021
+0708. 1010
+1011
+1020
+1021
+2010/2028
+2031/2038
+2041/2048
+2091/2098
+9010
+9080
+9081
+9090
+0709. 1010
+1011
+2090
+3010
+3011
+4010/4011
+4020/4021
+4090/4091
+5100/5900
+6011
+6012
+7010/7011
+7090
+9011/9018
+9020/9021
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9070/9071
+9080, 9099
+
+Taux normal moins
+
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt / autres: 2.00
+PMA: exempt / autres: 2.00
+PMA: exempt / autres: 2.00
+PMA: exempt / autres: 2.00
+PMA: exempt / autres: 3.50
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+exempt
+PMA: exempt / autres: 5.00
+exempt
+PMA: exempt / autres: 5.00
+exempt
+exempt
+exempt
+exempt
+
+10.00
+exempt
+PMA: exempt / autres: 5.00
+exempt
+exempt
+PMA: exempt / autres: 5.00
+PMA: exempt
+autres: 3.50
+exempt
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt / autres: 5.00
+PMA: exempt
+autres: 5.00
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt
+PMA: exempt
+PMA: exempt
+autres: 5.00
+
+9
+
+632.911
+
+N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Taux préférentiel
+applicable
+
+0710. 1010, 2110
+2210/2291
+2900/3011
+3090
+4000
+8011, 8090
+9011, 9021
+9090
+0711. 2000
+4000/9090
+0712. 2000
+9021
+9081/9089
+0713. 1011/1013
+1019
+1091/1092
+1099
+2091/2092
+2099
+3191/3192
+3199
+3211/3213
+3219
+3291/3292
+3299
+3311/3313
+3391/3392
+3399
+3911/3913
+3991/3992
+3999
+4091/4092
+5091/5092
+5099
+9091/9092
+9099
+0714. 1010/9090
+0801. 1100/1900
+0802. 2110/2120
+2190
+2210/2220
+
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt + em
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+
+2290
+3190, 3290
+9010/9090
+0803. 0000
+
+PMA: exempt
+exempt
+exempt
+PMA: exempt
+
+24
+25
+
+10
+
+Taux normal moins
+
+24
+
+24
+
+PMA: exempt
+PMA: exempt / autres:25
+
+autres: 10.00
+autres:25
+PMA: 0.90
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+PMA: 4.50
+PMA: 4.50
+PMA: 4.50
+PMA: 0.90
+PMA: 4.50
+PMA: 0.90
+PMA: 4.50
+PMA: 0.90
+PMA: 4.50
+PMA: 4.50
+PMA: 4.50
+PMA: 4.50
+0.75
+
+exempt
+PMA: exempt
+
+PMA: 12.00
+PMA: 12.00
+
+0712.2000: de Chine = taux normal moins 50 %; des autres pays en développement =
+exempt
+ex 0712.9081/9089: aulx et tomates, non mélangés: de Chine = taux normal moins
+50 %; des autres pays en développement = exempt
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+Taux préférentiel
+applicable
+
+0804. 1000
+2020/5000
+0805. 1000/2000
+4000, 9000
+0806. 1011/1012
+1021
+0807. 1100/1900
+0808. 1011
+1021/1022
+1031/1032
+2011
+2021/2022
+2031/2032
+0809. 1011/1018
+1091/1098
+2010/2011
+3010/3020
+4012/4013
+4015/4093
+4095
+0810. 1010/1011
+2010/2011
+2020/2021
+2030/3011
+3020
+5000/9099
+0811. 1000
+2010
+2090
+9010
+9029/9090
+0812. 1000
+9010
+9080
+0813. 1000
+3000/4011
+4020
+4081
+4092
+4099
+5012
+5019
+5021
+5029
+5089, 5099
+26
+27
+28
+29
+30
+
+exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt
+exempt
+exempt
+exempt
+PMA: exempt / autres: 2.50
+exempt
+exempt
+PMA: exempt / autres: 2.50
+exempt
+exempt
+exempt
+PMA: exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+
+Taux normal moins
+
+autres: 5.00
+
+autres: 22.50
+autres: 8.00
+autres: 22.50
+
+autres:26
+autres: 50 %
+PMA: 12.00 / autres:27
+PMA: 40.00 / autres:28
+autres:28
+PMA: 6.00 / autres: 29
+autres:29
+PMA: 12.00 / autres: 30
+autres:30
+
+0812.9080 fraises = taux normal moins fr. 2.00; autres = taux normal moins fr. 5.00
+ex 0813.4081: fruits tropicaux = taux normal moins fr. 2.00
+ex 0813.4092/4099: fruits tropicaux = taux normal moins fr. 8.00
+ex 0813.5012/5019: fruits tropicaux = taux normal moins fr. 1.00
+ex 0813.5021/5029: fruits tropicaux = taux normal moins fr. 2.00
+
+11
+
+632.911
+
+N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Taux préférentiel
+applicable
+
+0901. 1200/2200
+9020
+0904. 1200, 2090
+0906. 2000
+0908. 1090, 2090
+3090
+0909. 1000/
+0910. 9900
+1001. 1090
+1006. 1010/1020
+2010/2020
+3010/3020
+3090
+4010
+4020
+4090
+1007. 0090
+1102. 3029
+1103. 1931/1932
+1104. 3099
+1105. 1011
+2011
+1106. 1090
+2010
+3010
+1107. 1019, 2019
+1108. 1110/1120
+1190
+1210/1220
+1290
+1310/1320
+1390
+1410/1420
+1490
+1911/1912
+1919
+1991/1992
+1999
+2010/2020
+2090
+1201. 0099
+1202. 1099, 2099
+1203. 0090
+1204. 0099
+
+31
+32
+
+12
+
+Taux normal moins
+
+46.75
+15.40
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+
+0.60
+0.60
+3.00
+3.00
+
+31
+
+exempt
+exempt
+exempt
+0.50
+exempt
+PMA: exempt
+PMA: exempt
+exempt
+
+1.00
+
+32
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+PMA: 10.00 / autres: 5.00
+PMA: 10.00 / autres: 5.00
+PMA: 6.00 / autres: 3.00
+PMA: 10.00 / autres: 6.00
+PMA: 6.00 / autres: 3.00
+PMA: 10.00 / autres: 5.00
+PMA: 10.00 / autres: 5.00
+
+ex 1006.4020: non dénaturé = taux normal moins fr. 3.00
+ex 1106.3010: farine de bananes = taux normal moins fr. 4.50
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+Taux préférentiel
+applicable
+
+1205. 1031/1039
+1061/1069
+9031/9039
+9061/9069
+1206. 0031/0039
+0061/0069
+1207. 1091/1099
+2091/2099
+3091/3099
+4091/4099
+5091/5099
+6091/6099
+9118/9119
+9927/9929
+9998/9999
+1208. 1090
+9010
+9090
+1209. 1010
+2970
+9911/9919
+1212. 2010
+1404. 2090
+1501. 0018/0019
+0028/0029
+1502. 0091/0099
+1504. 1098/1099
+2091/2099
+3091/3099
+1505. 0011
+0091
+0099
+1506. 0091/0099
+1508. 1090
+9018/9019
+9098/9099
+1509. 1091/1099
+9091/9099
+1510. 0091/0099
+33
+
+34
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+PMA: exempt
+
+Taux normal moins
+
+0.50
+PMA: 0.50
+PMA: 0.50
+0.50
+
+exempt
+33
+33
+33
+33
+33
+33
+
+exempt
+
+1.00
+10.00
+
+34
+33
+33
+33
+33
+33
+33
+
+ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
+3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
+ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
+1998/1999, 2190, 2991/2999; ex 1513.1190, 1918/1919, 1998/1999, 2190, 2918/2919,
+2998/2999; ex 1514.1190, 1991, 1999, 9190, 9991, 9999; ex 1515.2190, 2991/2999,
+3091/3099, 4091/4099, 5019, 5091/5099, 9013/9019, 9028/9029, 9098/9099;
+ex 1516.1091/1099, 2092/2098; ex 1518.0019: pour usages techniques = exempt
+ex 1506.0091/0099: huile de pied de boeuf, graisse d’os et huile d’os, pour usages
+techniques = exempt
+
+13
+
+632.911
+
+N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Taux préférentiel
+applicable
+
+1511. 1090
+9018/9019
+9098/9099
+1512. 1190
+1918/1919
+1998/1999
+2190
+2991/2999
+1513. 1190
+1918/1919
+1998/1999
+2190
+2918/2919
+2998/2999
+1514. 1190, 1991
+1999, 9190
+9991, 9999
+1515. 2190
+2991/2999
+3091/3099
+4091/4099
+5019
+5091/5099
+9013/9019
+9028/9029
+9098/9099
+1516. 1091/1099
+2092/2098
+1517. 1062, 1067
+1072, 1077
+1082, 1087
+1092, 1097
+9062, 9067
+1518. 0011
+0019
+0081
+0089/0092
+0093
+0097
+1520. 0000
+1521. 9020
+1601. 0011
+0021, 0031
+0049
+1602. 1010
+2010
+2071
+2089
+3110, 3210
+3910
+4111
+
+14
+
+Taux normal moins
+
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+
+exempt + em
+exempt + em
+exempt + em
+exempt + em
+exempt + em
+33
+
+exempt
+exempt
+exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+
+2.00
+5.00
+40.00
+
+PMA: 60.00
+PMA: 75.00 / autres: 15.00
+autres: 15.00
+PMA: 85.00 / autres:42.50
+PMA: 120.00
+PMA: 50.00 / autres: 25.00
+PMA: 50.00 / autres: 25.00
+PMA: 65.00 / autres: 52.00
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+Taux préférentiel
+applicable
+
+4191, 4210
+4910
+5011
+5091, 9011
+9089
+1604. 1290, 1390
+1490, 1590
+1690, 1999
+2090
+1701. 1100/1200
+9999
+1702. .1100/2010
+3029/3032
+3038/3048
+4019/4029
+5000
+6010/6021
+6028
+9019
+9022/9028
+9031/9038
+1703. 1010/9010
+9099
+1704. 1010/9031
+9032
+1704. 9041/9093
+1802. 0010
+1802. 0090/
+1805. 0000
+1806. 1010/9069
+1901. 1011/9096
+9099
+1902. 1110/4090
+1903. 0000
+1904. 1010/9010
+9020
+9090
+1905. 1010/4029
+9025/9039
+9040
+9071/9089
+2001. 9011
+9019
+9020
+9031, 9091
+9092
+
+35
+
+PMA: exempt
+exempt
+exempt
+exempt
+exempt
+
+Taux normal moins
+
+PMA: 50.00
+PMA: 50.00
+PMA: 40.00
+PMA: 50.00
+
+22.00
+
+35
+
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt + em
+exempt
+exempt + em
+0.88
+exempt
+exempt + em
+exempt + em
+exempt
+exempt + em
+exempt
+exempt + em
+exempt
+exempt + em
+exempt + em
+exempt + em
+exempt
+exempt + em
+exempt
+PMA: exempt
+exempt + em
+PMA: exempt
+PMA: exempt
+
+ex 1701.9999: sucre cristallisé, non travaillé = taux normal moins fr. 22.00
+
+15
+
+632.911
+
+N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Taux préférentiel
+applicable
+
+9098
+2002. 1010/1020
+9010
+9029
+2003. 1000, 9000
+2004. 1012
+1013
+1014, 1092
+1093
+1094
+9011
+9013
+9018/9028
+9039
+9041
+9043
+9049/9051
+9069
+2005. 1000
+2021/2022
+2092/2093
+5110/5190
+6010
+6090
+9010/9021
+9040/9051
+2006. 0010
+0020
+0080
+2007. 1000
+9110/9120
+9911
+9919
+9921
+9929
+2008. 1190/1910
+1990
+2000
+3010
+3090/8000
+9100/9211
+9299
+9911
+36
+37
+
+38
+39
+
+16
+
+PMA: exempt / autres:36
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt + em
+PMA: exempt
+exempt + em
+PMA: exempt
+exempt + em
+PMA: exempt
+exempt + em
+PMA: exempt
+PMA: exempt
+exempt + em
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt / autres:38
+PMA: exempt / autres:39
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+PMA: exempt / autres:38
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+
+Taux normal moins
+
+37
+
+30 %
+
+autres: 30 %
+
+autres: 7.50
+autres: 12.50
+
+ex 2001.9098: câpres, en récipients n’excédant pas 5 kg = exempt
+ex 2002.9010: pulpes, purées et concentrés de tomates, en récipients hermétiquement
+fermés, d’une teneur en extrait sec de 25 % en poids ou plus, composés de tomates et
+d’eau, même additionnés de sel ou d’autres matières de conservation ou
+d’assaisonnement; pulpes, purées et concentrés de tomates, en récipients non
+hermétiquement fermés = taux normal moins 30 %
+ex 2006.0080; ex 2007.9929: ananas = exempt
+ex 2007.1000: ananas et fruits tropicaux = exempt
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+Taux préférentiel
+applicable
+
+9919
+9991
+9996
+9997
+9998
+9999
+2009. 1110/1940
+2110
+2120, 2920
+3119
+3120
+3919
+3920
+4110/4920
+5000
+6111, 6122
+6910
+7111, 7121
+7910
+8010/8028
+8031, 8041
+8081
+8089
+8098
+8099
+9011, 9029
+9031, 9041
+9051
+9061
+9069
+9071, 9081
+9098
+9099
+2101. 1100
+1211
+1219
+1291
+1299
+2011
+2019
+2091
+2099/3000
+2102. 1091
+1099
+2011
+2019
+2021
+40
+41
+42
+43
+
+Taux normal moins
+
+PMA: exempt / autres: 40
+PMA: exempt
+exempt
+PMA: exempt
+exempt + em
+PMA: exempt
+PMA: exempt
+autres: 14.00
+PMA: exempt
+PMA: exempt
+autres: 14.00
+PMA: exempt / autres:41
+PMA: exempt
+PMA: exempt / autres:41
+PMA: exempt
+exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt / autres: 50.00
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt
+PMA: exempt / autres:42
+exempt
+PMA: exempt / autres:42
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt
+autres:43
+PMA: exempt / autres:43
+PMA: exempt
+exempt
+autres:43
+PMA: exempt / autres:43
+PMA: exempt / autres:
+127.50
+exempt + em
+PMA: exempt / autres 127.50
+exempt + em
+exempt
+exempt + em
+exempt
+exempt + em
+exempt
+10.00
+exempt
+10.00
+exempt
+10.00
+
+ex 2008.9919: bananes = exempt
+ex 2009.3119, 3919: jus de citron clarifié, pour usages techniques = exempt
+ex 2009.8089, 8099: jus de dattes = exempt
+ex 2009.9069, 9099: à base d’ananas = taux normal moins 40 %, à base de dattes =
+exempt
+
+17
+
+632.911
+
+N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Taux préférentiel
+applicable
+
+2029/3000
+2103. 1000/2000
+3011
+3018/9000
+2104. 1000
+2000
+2105. 0010/0053
+2106. 1011
+1019/9010
+2106. 9021/9023
+9024
+9029/9030
+9040
+9050/9096
+9099
+2201. 1000
+2202. 1000
+9018, 9021
+9031, 9051
+9069, 9071
+9089
+9090
+2203. 0010/0039
+2204. 2150
+2941/2942
+2950
+3000
+2205. 1020, 9020
+2206. 0011, 0020
+0090
+2207. 1000/2000
+2208. 2011
+2021
+4010/4020
+5019
+6010/9010
+9021
+9022
+9099
+2309. 1021/1029
+2401. 1090, 2090
+3090
+2402. 1000
+2010/2020
+9000
+44
+45
+46
+
+18
+
+exempt
+exempt
+exempt
+exempt
+exempt + em
+exempt + em
+exempt + em
+exempt
+
+Taux normal moins
+
+5.00
+
+44
+45
+
+exempt
+exempt + em
+exempt + em
+exempt
+exempt
+exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+exempt
+exempt
+PMA: exempt
+PMA: exempt
+exempt
+exempt
+exempt
+PMA: exempt
+exempt
+exempt
+exempt
+
+17.50
+17.50
+
+29.00
+40.00
+50 %
+
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt / autres: 46
+PMA: exempt
+
+ex 2106.9021/9023: autres que ceux à base de fruits à pépins = exempt + em
+ex 2106.9024: autres que ceux à base de fruits à pépins = exempt
+ex 2402.2010/2020: «Beedies» = exempt
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+Taux préférentiel
+applicable
+
+2403. 1000
+9100/9930
+2501. 0010/
+2706. 0000
+2708. 1000/2000
+2712. 1000/
+2851. 0000
+2903. 1100/
+2904. 9090
+2905. 1190, 1290
+1300, 1490
+1590, 1690
+1700, 1990
+2299
+2999/4200
+4300
+4400/5990
+2906. 1110/
+2908. 9099
+2909. 1100, 1999
+2099, 3099
+4100, 4290
+4390, 4490
+4999, 5099
+6090
+2910. 1000/
+3403. 1100
+3403. 9100
+3404. 1000/
+3407. 0000
+3503. 0000/
+3504. 0000
+3505. 1010, 2010
+3506. 1000/9190
+9910
+9990
+3507. 1010/
+3603. 0000
+3604. 1000/9000
+3605. 0000/
+3808. 9000
+3809. 1010
+3809. 1090/
+3811. 2900
+47
+
+Taux normal moins
+
+PMA: exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt + em
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+PMA: 6.00 / autres: 1.80
+exempt
+exempt
+
+6.00
+
+exempt
+47
+
+47
+
+exempt
+4.50
+exempt
+
+3604.1000/9000: de Chine = taux normal moins 30 %; des autres pays en
+développement = exempt
+
+19
+
+632.911
+
+N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Taux préférentiel
+applicable
+
+3811. 9090/
+3813. 0000
+3814. 0090/
+3816. 0000
+3817. 0090/
+3822. 0000
+3823. 1110/1190
+1210
+1290/1300
+1910
+1990/7000
+3824. 1010
+1090/9019
+9091
+9098
+3825. 1000/6900
+9090
+3901. 1000/
+4911. 9900
+5004. 0010/
+5007. 9030
+5104. 0000/
+5109. 9000
+5110. 0010/0090
+5111. 1100/
+5112. 9090
+5113. 0000
+5204. 1100/
+5212. 2500
+5305. 9090/
+5311. 0000
+5401. 1000/
+5606. 0090
+5607. 1010/2900
+5607. 4100/5000
+9010
+5607. 9090/
+5608. 1900
+5608. 9000
+5609. 0000/
+5702. 1000
+5702. 2000
+5702. 3100/
+5704. 9000
+
+48
+
+20
+
+Taux normal moins
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+1.00
+0.50
+0.50
+1.50
+2.00
+
+exempt
+PMA: exempt
+
+autres: 50 %
+
+PMA: exempt
+exempt
+
+autres: 50 %
+
+PMA: exempt
+exempt
+
+autres: 50 %
+
+PMA: exempt
+
+autres: 50 %
+
+exempt
+PMA: exempt
+exempt
+PMA: exempt
+exempt
+
+autres: 50 %
+
+PMA: exempt
+PMA: exempt
+
+autres: 50 %
+autres:48
+
+PMA: exempt
+exempt
+
+autres: 50 %
+
+PMA: exempt
+
+autres: 50 %
+
+autres: 50 %
+
+5608.9000: de jute = taux normal moins 75 %; autres = taux normal moins 50 %
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+5705. 0000
+5801. 1000/
+6304. 9990
+6305. 1000
+6305. 2000/
+6309. 0000
+6401. 1000/
+6507. 0000
+6601. 1000/9900
+6602. 0000/
+9706. 0000
+
+49
+50
+
+Taux préférentiel
+applicable
+
+Taux normal moins
+
+PMA: exempt
+
+autres:49
+
+PMA: exempt
+exempt
+
+autres: 50 %
+
+PMA: exempt
+
+autres: 50 %
+
+exempt
+50
+
+50
+
+exempt
+
+5705.0000: de fibres de coco = taux normal moins 75 %; autres = taux normal
+moins 50 %
+6601.1000/9900: de Macao = taux normal moins 30 %; des autres pays en
+développement = exempt
+
+21
+
+632.911
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Annexe 251
 
 Partie 1: Répertoire des pays et territoires en développement
 Europe
@@ -316,9 +2253,9 @@ Gambie
 Ghana
 Guinée
 
-18
+51
 
-6
+22
 
 Guinée équatoriale
 Guinée-Bissau
@@ -347,7 +2284,7 @@ Mise à jour selon le ch. I des O du 28 sept. 1998 (RO 1998 2679), du 14 juin 19
 (RO 1999 1694), du 5 oct. 1998 (RO 1999 3584), le ch. II de l’O du 31 janv. 2001
 (RO 2001 720), le ch. I de l’O du 21 nov. 2001 (RO 2001 3380), le ch. III de l’O du
 15 juin 2001 (RO 2002 740), le ch. II al. 1 de l’O du 5 mars 2004 (RO 2004 1427) et le
-ch. I de l'O du 28 avril 2004, en vigueur depuis le 1er déc. 2004 (RO 2004 4707).
+ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er déc. 2004 (RO 2004 4707).
 
 632.911
 
@@ -372,7 +2309,7 @@ Bahreïn
 Bangladesh
 Bhoutan
 Cambodge
-Chinea)19
+Chinea)52
 Corée (Nord)b)
 Inde
 Indonésie
@@ -419,7 +2356,7 @@ Grenade
 Guatemala
 Guyane
 
-19
+52
 
 Haïti
 Honduras
@@ -443,7 +2380,7 @@ Vierges britanniques, Iles
 
 Notes de bas de page: voir à la fin de la partie 3.
 
-7
+23
 
 632.911
 
@@ -519,7 +2456,7 @@ Laos
 Amérique
 Haïti
 
-8
+24
 
 Maldives
 Myanmar (Birma)
@@ -567,13 +2504,13 @@ Le droit de douane préférentiel du numéro 2101.1100/1210 du tarif des douanes
 essences ou concentrés) applicable aux marchandises originaires de ce pays ou territoire
 est de 144.50 francs par 100 kg brut.
 
-9
+25
 
 632.911
 
 Régime tarifaire en faveur des pays en voie de développement
 
-Annexe 320
+Annexe 353
 (art. 1, al. 2)
 
 Préférences en matière agricole accordées aux PMA à partir
@@ -581,7 +2518,7 @@ du 1er avril 2004
 Produit
 
 Chapitre ou
-no du tarif21
+no du tarif54
 
 Concession pour les PMA à partir du
 1er avril 2004 (par rapport au tarif
@@ -643,10 +2580,10 @@ de froment
 
 11
 
-20
-21
+53
+54
 
-10
+26
 
 65 % de réduction par rapport au
 taux normal
@@ -784,7 +2721,7 @@ annexe I, ch. 13: 55 % de réduction
 taux normal (plus impôt sur
 l’alcool)
 
-11
+27
 
 632.911
 
@@ -824,4 +2761,4 @@ référence, le taux du droit hors contingent selon le tarif général.
 ** Les concessions plus importantes accordées jusqu’à présent dans certaines lignes tarifaires
 demeurent inchangées.
 
-12
+28
