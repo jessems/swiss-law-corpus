@@ -4,26 +4,26 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Verordnung des EFD vom 19. Juni 1995 über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050101-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung des EFD
 über die Gewährung von Zollbegünstigungen
 für landwirtschaftliche Rohstoffe im aktiven
-Veredlungsverkehr
+Veredlungsverkehr1
 
 631.149.3
 
-vom 19. Juni 1995 (Stand am 21. Dezember 2004)
+vom 19. Juni 1995 (Stand am 22. Februar 2005)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf Artikel 39 Absätze 2, 4 und 5 der Verordnung vom 10. Juli 19261
+gestützt auf Artikel 39 Absätze 2, 4 und 5 der Verordnung vom 10. Juli 19262
 zum Zollgesetz (ZV),
 im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement,
 verordnet:
-Art. 1
+Art. 13
 
 Ersatzwaren
 
@@ -38,37 +38,47 @@ b.
 
 tierische Speiseöle und Speisefette des Kapitels 15 unter sich;
 
-c.2 Saccharose, ausgenommen Roh-Rohrzucker;
-d.3 Hartweizen;
-e.4 Butter.
-2 Die inländischen Waren im Sinne von Artikel 39 Absatz 2 ZV sind im Anhang
+c.
+
+Saccharose, ausgenommen Roh-Rohrzucker;
+
+d.
+
+andere Zucker und Melassen der Zolltarifnummern 1702 und 1703 ausgenommen Zucker, Sirupe und Melassen, aromatisiert oder gefärbt sowie
+Fructose und Maltose chemisch rein;
+
+e.
+
+Hartweizen;
+
+f.
+
+Butter.
+
+2 Für Waren nach Absatz 1 Buchstabe d wird die Zollrückerstattung nur gewährt,
+
+wenn sie in Form von verarbeiteten Nahrungsmitteln der Kapitel 15–22 des Zolltarifs ausgeführt werden.
+3 Die inländischen Waren im Sinne von Artikel 39 Absatz 2 ZV sind im Anhang
 
 aufgeführt.
-Art. 2
+Art. 24
 
-Zollrückerstattung5
+Höhe der Zollrückerstattung
 
 1 Die Höhe der Zollrückerstattung wird nach dem im Zeitpunkt der letzten Ausfuhr
 
 gültigen Zollansatz für die Einfuhr berechnet. Haben die Zollansätze während der
 Gesuchsperiode geändert, so wird die Zollrückerstattung nach dem niedrigeren
 Ansatz berechnet. Die Gesuchsperiode umfasst die Ausfuhren von einem bis zu
-zwölf Monaten oder wird im Einzelfall von der Oberzolldirektion im Rahmen dieser
-Zeitspanne festgelegt.
-1bis Für verarbeitete Butter wird ein Zoll von 25.60 Franken je 100 kg netto Butterfett rückerstattet.6
-
 AS 1995 3206
 1
-SR 631.01
+Fassung gemäss Ziff. I der V vom 27. Jan. 2005 (AS 2005 1043).
 2
-Fassung gemäss Ziff. I der V des EFD vom 21. April 1997 (AS 1997 1034).
+SR 631.01
 3
-Eingefügt durch Ziff. I der V des EFD vom 18. Okt. 1995 (AS 1995 4664).
+Fassung gemäss Ziff. I der V vom 27. Jan. 2005 (AS 2005 1043).
 4
-Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3043).
-5
-Fassung gemäss Ziff. I der V des EFD vom 18. Dez. 1998 (AS 1999 1340).
+Fassung gemäss Ziff. I der V vom 27. Jan. 2005 (AS 2005 1043).
 
 1
 
@@ -76,13 +86,25 @@ Fassung gemäss Ziff. I der V des EFD vom 18. Dez. 1998 (AS 1999 1340).
 
 Grundlagen der Zollerhebung
 
-2 Für verarbeitete Speiseöle und Speisefette wird ein Zoll von 159.50 Franken je
+zwölf Monaten oder wird im Einzelfall von der Oberzolldirektion im Rahmen dieser
+Zeitspanne festgelegt.
+2 Für verarbeitete Butter wird ein Zoll von 25.60 Franken je 100 kg Eigenmasse
 
-100 kg netto (Basis Raffinat) rückerstattet.7
-2bis Gesuche um Rückerstattung sind innerhalb von zwei Jahren nach der Warenaus-
+Butterfett rückerstattet.
+3 Für verarbeitete Speiseöle und Speisefette, ausgenommen Olivenöl, wird ein Zoll
 
-fuhr einzureichen.8
-3 Die Zollrückerstattung wird nur gegen Vorlage von Zollquittungen gewährt, die
+von 159.50 Franken je 100 kg Eigenmasse (Basis Raffinat) rückerstattet.
+4 Für Waren, die vom Protokoll Nr. 2 des Abkommens vom 22. Juli 1972 zwischen
+
+der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft5 erfasst sind, gelten die dort genannten Sonderbestimmungen.
+Art. 2a6
+
+Gesuche um Zollrückerstattung
+
+1 Gesuche um Rückerstattung sind innerhalb von zwei Jahren nach der Warenaus-
+
+fuhr einzureichen.
+2 Die Zollrückerstattung wird nur gegen Vorlage von Zollquittungen gewährt, die
 
 während der Gesuchsperiode ausgestellt wurden.
 Art. 3
@@ -107,23 +129,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
+5
 6
-7
-8
 
 2
 
-Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3043).
-Fassung gemäss Ziff. I der V des EFD vom 18. Dez. 1998 (AS 1999 1340).
-Eingefügt durch Ziff. I der V des EFD vom 18. Dez. 1998 (AS 1999 1340).
+SR 0.632.401.2; BBl 2004 6303
+Eingefügt durch Ziff. I der V vom 27. Jan. 2005 (AS 2005 1043).
 
 Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im
 aktiven Veredlungsverkehr
 
 631.149.3
 
-Anhang9
+Anhang7
 
 Verzeichnis
 der inländischen Waren im Sinne von Artikel 39 Absatz 2 ZV
@@ -136,7 +155,7 @@ Weichweizen
 Ölsaaten und ölhaltige Früchte
 Frischer Rahm zur Herstellung von Speiseeis
 
-9
+7
 
 Fassung gemäss Ziff. I der V des EFD vom 22. Sept. 2000 (AS 2000 2667). Bereinigt
 gemäss Ziff. I der V des EFD vom 12. März 2002 (AS 2002 411) und vom 8. Dez. 2004
