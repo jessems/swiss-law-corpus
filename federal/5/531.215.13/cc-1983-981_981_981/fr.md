@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires d'huiles et de graisses comestibles ainsi que de leurs matières premières et produits semi-fabriqués"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20020101-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la constitution de réserves obligatoires d’huiles
 et de graisses comestibles ainsi que de leurs matières
 premières et produits semi-fabriqués
-du 6 juillet 1983 (Etat le 4 septembre 2001)
+du 6 juillet 1983 (Etat le 22 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52 et 55 de la loi sur l’approvisionnement du pays1;2
@@ -195,26 +195,26 @@ Désignation de la marchandise
 VI
 Margarine; mélanges ou préparations alimentaires de
 graisses ou d’huiles animales ou végétales ou de fractions
-de différentes graisses ou huiles du présent chapitre, autres que les graisses et huiles alimentaires et leurs fractions du no 1516, pour l’alimentation humaine4
+de différentes graisses ou huiles du présent chapitre,
+autres que les graisses et huiles alimentaires et leurs
+fractions du no 1516, pour l’alimentation humaine4
 
-2 L’Office
-fiduciaire des importateurs suisses de denrées alimentaires
-(OFIDA) est compétent pour octroyer l’autorisation. Il agit sur mandat de l’Office
-fédéral pour l’approvisionnement économique du pays (Office fédéral).
-3 Le Département fédéral de l’économie5 (DFE6) désigne, après entente avec le Département fédéral des finances (DFF), les marchandises qui au sens de la présente
+2 La réservesuisse est compétente pour octroyer des permis d’importation.5 Il agit
+sur mandat de l’Office fédéral pour l’approvisionnement économique du pays (Office fédéral).
+3 Le Département fédéral de l’économie6 (DFE7) désigne, après entente avec le Département fédéral des finances (DFF), les marchandises qui au sens de la présente
 ordonnance sont considérées comme matières premières et produits semi-fabriqués
 pour la fabrication d’huiles et de graisses comestibles.
 4 Les quantités de marchandises n’excédant pas 20 kilos brut ou 20 litres peuvent
-être importées sans permis.7
+être importées sans permis.8
 5 Dans le trafic des voyageurs et le trafic frontalier, les marchandises destinées à
-l’usage personnel sont exemptées du permis.8
+l’usage personnel sont exemptées du permis.9
 
-Art. 29
+Art. 210
 
 Procédure d’autorisation
 
 Des permis d’importation généraux sont octroyés.
-Art. 310
+Art. 311
 
 Conditions dont dépend l’octroi des permis
 
@@ -222,9 +222,6 @@ Conditions dont dépend l’octroi des permis
 
 l’exécution d’un contrat aux termes duquel l’importateur s’engage à constituer à
 l’intérieur du territoire douanier suisse, pour la durée du contrat, une réserve obligatoire de ces marchandises et à participer au renouvellement des réserves obligatoires de la Confédération.
-2 Des permis généraux pour l’importation de faibles quantités ou de marchandises
-
-non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’importateur
 
 4
 
@@ -234,10 +231,13 @@ non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’imp
 8
 9
 10
+11
 
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995 (RO 1995 1801). Mis à jour selon
 l’art. 3 ch. 1 de l’O du 25 oct. 1995 (RO 1995 4932) et le le ch. 3 de l’annexe à l’O
 du 3 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).
+Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
@@ -254,13 +254,17 @@ Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er
 
 Défense économique
 
+2 Des permis généraux pour l’importation de faibles quantités ou de marchandises
+
+non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’importateur
 s’engage par écrit à assumer les mêmes charges financières que celles qui résulteraient pour lui d’un contrat de stockage.
-Art. 411
+Art. 412
 
-Retrait de refus de permis d’importation généraux
+Retrait et refus de permis d’importation généraux
 
-L’office fédéral peut, de son propre chef ou sur proposition de l’OFIDA, retirer ou
-refuser des permis d’importation généraux lorsque l’importateur enfreint ou ne remplit pas les conditions liées à l’octroi du permis d’importation général, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation de constituer de telles réserves.
+L’Office fédéral peut, de son propre chef ou sur proposition de la réservesuisse, retirer ou refuser des permis d’importation généraux à un importateur lorsque celui-ci
+enfreint ou ne remplit pas les conditions liées à l’octroi du permis d’importation général, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation de
+constituer de telles réserves.
 Art. 5
 
 Volume et qualité des réserves obligatoires
@@ -282,7 +286,7 @@ Contrats de stockage
 Les modalités applicables à la constitution des réserves obligatoires sont réglées par
 des contrats de teneur uniforme conclus entre l’Office fédéral et les propriétaires des
 réserves obligatoires.
-Art. 712
+Art. 713
 Art. 8
 
 Obligation de déclarer
@@ -290,23 +294,39 @@ Obligation de déclarer
 Le propriétaire de la réserve obligatoire est tenu, conformément aux instructions du
 DFE, de déclarer périodiquement la totalité de ses réserves (réserves obligatoires et
 stocks constitués sur une base volontaire) comprenant des marchandises mentionnées à l’article premier.
-Art. 9
 
-Dispositions finales
-
-1 Le DFE et le DFF sont chargés de l’exécution.
-2 L’arrêté du Conseil fédéral du 16 juillet 196213 sur la constitution de réserves
-d’huiles et de graisses comestibles ainsi que des matières premières et des produits
-semi-fabriqués destinés à leur fabrication est abrogé.
-3 La présente ordonnance entre en vigueur le 1er septembre 1983.
-
-11
 12
 13
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1801).
+Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 Abrogé par le ch. I de l’O du 17 mai 1995 (RO 1995 1801).
+
+Réserves obligatoires d’huiles et graisses comestibles
+ainsi que de leurs matières premières et produits semi-fabriqués
+
+Art. 9
+
+531.215.13
+
+Dispositions finales
+
+1 Le DFE et le DFF sont chargés de l’exécution.
+2 L’arrêté du Conseil fédéral du 16 juillet 196214 sur la constitution de réserves
+d’huiles et de graisses comestibles ainsi que des matières premières et des produits
+semi-fabriqués destinés à leur fabrication est abrogé.
+3 La présente ordonnance entre en vigueur le 1er septembre 1983.
+
+14
+
 [RO 1962 892, 1967 2031 ch. I 1, 2, 1972 133 ch. I let. a]
+
+5
+
+531.215.13
+
+6
+
+Défense économique

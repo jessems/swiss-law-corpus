@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di oli e grassi commestibili, delle materie prime e dei semilavorati destinati alla loro fabbricazione"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20020101-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la costituzione di scorte obbligatorie
 di oli e grassi commestibili, delle materie prime
 e dei semilavorati destinati alla loro fabbricazione
-del 6 luglio 1983 (Stato 4 settembre 2001)
+del 6 luglio 1983 (Stato 22 luglio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge sull’approvvigionamento economico
@@ -188,20 +188,22 @@ di oli animali o vegetali o di frazioni di differenti grassi o
 oli di questo capitolo diversi dai grassi e dagli oli
 alimentari della voce 1516, per l’alimentazione umana.4
 
-2 L’Ufficio fiduciario degli importatori svizzeri di derrate alimentari (OFIDA) è
-competente per il rilascio del permesso. Esso decide su mandato dell’Ufficio federale
-per l’approvvigionamento economico del Paese (Ufficio federale).
+2 Réservesuisse è competente per il rilascio del permesso. Essa decide su mandato
+dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio
+federale).5
 3 D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento federale
-dell’economia5 (DFE) designa le merci che, giusta la presente ordinanza, sono considerate materie prime e semilavorati destinati alla fabbricazione di oli e grassi commestibili.
-4 Fino a 20 chili lordi o 20 litri di merci, l’importazione è esente dal permesso.6
-5 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso personale sono esenti dal permesso.7
+dell’economia6 (DFE) designa le merci che, giusta la presente ordinanza, sono
+considerate materie prime e semilavorati destinati alla fabbricazione di oli e grassi
+commestibili.
+4 Fino a 20 chili lordi o 20 litri di merci, l’importazione è esente dal permesso.7
+5 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso personale sono esenti dal permesso.8
 
-Art. 28
+Art. 29
 
 Procedura
 
 Sono rilasciati permessi d’importazione generali.
-Art. 39
+Art. 310
 
 Condizioni per il rilascio del permesso
 
@@ -216,7 +218,6 @@ della Confederazione.
 costituzione di scorte obbligatorie (art. 5), possono essere rilasciati permessi generali
 qualora l’importatore s’impegni per scritto ad assumere gli stessi oneri finanziari di
 quelli che gli deriverebbero dal contratto per scorte obbligatorie.
-
 4
 
 5
@@ -224,10 +225,13 @@ quelli che gli deriverebbero dal contratto per scorte obbligatorie.
 7
 8
 9
+10
 
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995 (RU 1995 1801). Aggiornato giusta
 l’art. 3 n. 1 dell’O del 25 ott. 1995 e dal n. 3 dell’all. all’O del 3 lug. 2001, in vigore dal
 1° gen. 2002 (RU 2001 2091).
+Nuovo testo giusta il n. 5 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I 3 dell’O del 7 dic. 1998 (RU 1999 303).
@@ -241,13 +245,17 @@ Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 199
 
 531.215.13
 
-Art. 410
+Art. 411
 
 Difesa economica
 
 Revoca e rifiuto di permessi d’importazione generali
 
-L’Ufficio federale può, di moto proprio o su proposta dell’OFIDA, revocare o rifiutare permessi generali qualora l’importatore violi o non adempia le condizioni connesse concernenti la costituzione di scorte obbligatorie o gli impegni assunti in connessione con l’esenzione dall’obbligo di costituire le scorte.
+L’Ufficio federale può, di moto proprio o su proposta di réservesuisse, revocare o
+rifiutare a un importatore permessi d’importazione generali qualora quest’ultimo
+violi o non adempia le condizioni connesse concernenti la costituzione di scorte
+obbligatorie o gli impegni assunti in connessione con l’esenzione dall’obbligo di
+costituire le scorte.
 Art. 5
 
 Volume e qualità delle scorte obbligatorie
@@ -268,7 +276,7 @@ Contratti per scorte obbligatorie
 
 I particolari circa la costituzione delle scorte obbligatorie sono regolati mediante
 contratti uniformi tra l’Ufficio federale e i depositari delle scorte.
-Art. 711
+Art. 712
 Art. 8
 
 Annuncio obbligatorio
@@ -281,19 +289,19 @@ Art. 9
 Disposizioni finali
 
 1 Il DFE e il DFF sono incaricati dell’esecuzione.
-2 Il decreto del Consiglio federale del 16 luglio 196212 concernente la costituzione di
+2 Il decreto del Consiglio federale del 16 luglio 196213 concernente la costituzione di
 
 scorte di oli e grassi commestibili, delle materie prime e dei semilavorati destinati
 alla loro fabbricazione è abrogato.
 3 La presente ordinanza entra in vigore il 1° settembre 1983.
 
-10
 11
 12
+13
 
 4
 
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1801).
+Nuovo testo giusta il n. 5 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 Abrogato dal n. I dell’O del 17 mag. 1995 (RU 1995 1801).
 [RU 1962 897, 1967 2025 I 1, 2, 1972 133 Ia]
