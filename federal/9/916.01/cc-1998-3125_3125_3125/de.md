@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20030801-de-pdf-a.pdf"
+version: "2003-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20030901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20030901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,16 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 7. Mai 2009)
+vom 7. Dezember 1998 (Stand am 9. September 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19981 (LwG),
-Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 19972,
-die Artikel 15 Absatz 2 und 130 des Zollgesetzes vom 18. März 20053
-und die Artikel 4 Absatz 3 Buchstabe c sowie 10 Absätze 1 und 3 des Zolltarifgesetzes vom 9. Oktober 19864,5
+Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen zur
+Verbesserung des Bundeshaushaltes,
+Artikel 142 Absatz 2 des Zollgesetzes vom 1. Oktober 19253
+und die Artikel 4 Absatz 3 Buchstabe c sowie 10 Absatz 1 des Zolltarifgesetzes
+vom 9. Oktober 19864,5
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -39,128 +40,64 @@ der Bewilligungspflicht sind im 4. Kapitel, in Anhang 1 oder in den marktordnung
 sowie Personengemeinschaften (nachfolgend alle Personen genannt) erteilt, die im
 schweizerischen Zollgebiet Wohnsitz oder Sitz haben.
 3 Die GEB ist unbefristet gültig und nicht übertragbar.
-4 Die anmeldepflichtige Person muss in der Zollanmeldung die Nummer der GEB
+4 Die zollmeldepflichtige Person muss in der Zolldeklaration die Nummer der GEB
 
-des Importeurs (GEB-Inhaber) angeben.6
+des Importeurs (GEB-Inhaber) angeben.
 
 AS 1998 3125
 1
 SR 910.1
 2
-SR 172.010
+SR 611.010
 3
 SR 631.0
 4
 SR 632.10
 5
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01; AS 2007 4631).
-6
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 26. Juni 2002 (AS 2002 1789).
 
 1
 
 916.01
+
 Art. 2
 
 Landwirtschaft
 
 Bewilligungsstelle
 
-Bewilligungsstelle ist unter Vorbehalt der Bestimmungen des Landesversorgungsgesetzes vom 8. Oktober 19827 das Bundesamt für Landwirtschaft (Bundesamt).
-Art. 38
-Art. 49
+Bewilligungsstelle ist unter Vorbehalt der Bestimmungen des Landesversorgungsgesetzes vom 8. Oktober 19826 das Bundesamt für Landwirtschaft (Bundesamt).
+Art. 3
 
-Eingaben
-
-1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
-2 Als Zeitpunkt des Eingangs der Telefax- oder der Internet-Eingabe gilt der Auf-
-
-druck der Übermittlungszeit auf dem Fax bzw. die Eingangszeit der Interneteingabe.
-3 Ist eine Eingabe unvollständig oder nicht korrekt ausgefüllt, so räumt die Behörde
-
-eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
-
-2. Kapitel: Zollansätze und Schwellenpreise10
-Art. 511
-
-Zollansätze
-
-Die Zollansätze, die vom Generaltarif12 abweichen sind in Anhang 1 festgelegt.
-Art. 5a13
-
-Zollansätze für Zucker
-
-1 Die Zollansätze der Zolltarifnummern 1701, 1702 und 1703 (im Anhang 1 Ziff. 17)
-
-werden durch das Eidgenössische Volkswirtschaftsdepartement (EVD) festgelegt.
-2 Das EVD setzt die Zollansätze in der Regel alle drei Monate so fest, dass die Preise
-
-für importierten Zucker den Marktpreisen in der EU entsprechen.
-3 Die
-
-Preise dürfen von den EU-Marktpreisen innerhalb einer Bandbreite von
-3 Franken je 100 Kilogramm nach oben und unten abweichen, ohne dass die Zollansätze angepasst werden müssen.
-
-4 Als Berechnungsgrundlage für die Ermittlung der Weltmarktpreise und der EU-
-
-Marktpreise dienen insbesondere Börseninformationen, die Preise franko Schweizergrenze, nicht veranlagt, die von der Europäischen - Kommission veröffentlichten
-Preise und die repräsentativen Preisinformationen verschiedener Handelspartner.
-7
-8
-9
-10
-11
-12
-13
-
-2
-
-SR 531
-Aufgehoben durch Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, mit Wirkung
-seit 1. Mai 2007 (SR 631.01).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 3055).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5397).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5397).
-SR 632.10 Anhang
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
-(AS 2006 2507).
-
-Agrareinfuhrverordnung
-
-Art. 5b14
-
-916.01
-
-Zollansätze für Getreide zur menschlichen Ernährung
+Elektronische Verzollung
 
 1 Die
 
-Zollansätze der Zolltarifnummern 1001.9032, 1002.0032, 1007.0021,
-1008.1021, 2021, 9022 und 9051 werden durch das EVD festgelegt.
+Verzollung der Einfuhr von landwirtschaftlichen Erzeugnissen hat mittels
+elektronischer Datenverarbeitung zu erfolgen.
+2 Die Eidgenössische Zollverwaltung kann im Einvernehmen mit dem Bundesamt
 
-2 Das EVD setzt die Zollansätze auf den 1. April und 1. Oktober so fest, dass die
+Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Verzollung gestatten.
+Art. 4
 
-Differenz zwischen dem Preis für importierten Weizen und dem Referenzpreis von
-56 Franken je 100 Kilogramm zu 60 Prozent ausgeglichen wird. Die Zollansätze und
-Garantiefondsbeiträge betragen zusammen höchstens 23 Franken je 100 kg.
-3 Die Preise für importierten Weizen, zuzüglich Zollansatz und Garantiefondsbeitrag
+Eingaben
 
-von 23 Franken je 100 Kilogramm, dürfen vom Referenzpreis innerhalb einer Bandbreite von 5 Franken je 100 Kilogramm nach oben und unten abweichen, ohne dass
-die Zollansätze angepasst werden müssen.
-4 Als
+1 Per Telefax oder E-Mail übermittelte Eingaben, wie Gesuche oder Steigerungs-
 
-Berechnungsgrundlage für die Festlegung der Zollansätze dient der Weltmarktpreis. Der Weltmarktpreis wird insbesondere auf der Grundlage der Börseninformationen, der Preise franko Schweizergrenze, nicht veranlagt, und der repräsentativen Preisinformationen verschiedener Handelspartner bestimmt.
+gebote, sind zulässig, sofern das Original oder der von der zuständigen Behörde bewilligte Datenträger am der Einreichungsfrist folgenden Werktag (massgebend ist
+der Poststempel oder der Eingangsvermerk bei persönlicher Übergabe) nachgereicht
+wird. Massgebend für die Rechtzeitigkeit der Telefax- oder der E-Mail-Eingabe ist
+der Aufdruck der Übermittlungszeit auf dem Fax bzw. die Eingangszeit des E-Mails.
+2 Ist eine Eingabe unvollständig oder nicht korrekt ausgefüllt, so räumt die Behörde
 
-5 Das EVD kann für die Zolltarifnummern 1101, 1102, 1103, 1104 und 1107 die
+eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
 
-Zollansätze aufgrund der Zollansätze und der Garantiefondsbeiträge auf den Rohstoffen bestimmen. Es kann die anhand der Ausbeuteziffern berechneten Zollansätze
-um einen Zuschlag von maximal 20 Franken je 100 kg für verarbeitetes Getreide
-erhöhen.15
+2. Kapitel: Zollansätze, Zweckbindung und Schwellenpreise
+Art. 5
+
+Zollansätze, Zweckbindung von Zollanteilen
+
+Die Zollansätze, die vom Generaltarif7 abweichen und die zweckgebundenen Zollanteile sind in Anhang 1 festgelegt.
 Art. 6
 
 Schwellenpreise
@@ -172,15 +109,25 @@ Importrichtwerte und Bandbreite
 
 Die Importrichtwerte und die Bandbreite nach Artikel 20 Absätze 3 und 4 LwG sind
 in Anhang 3 festgelegt.
-Art. 816
+Art. 8
 
-Preis franko Schweizergrenze, nicht veranlagt
+Preis franko Schweizergrenze, unverzollt
 
-1 Der Preis franko Schweizergrenze, nicht veranlagt, setzt sich zusammen aus:
+1 Der Preis franko Schweizergrenze, unverzollt, setzt sich zusammen aus:
 
 a.
+6
+7
 
-dem Preis des Importproduktes; und
+2
+
+dem Preis des Importproduktes; sowie
+SR 531
+SR 632.10 Anhang
+
+916.01
+
+Agrareinfuhrverordnung
 
 b.
 
@@ -189,24 +136,8 @@ den Kosten für Fracht und Versicherung des landwirtschaftlichen Erzeugnisses fr
 2 Die
 
 Ermittlung der Preise landwirtschaftlicher Erzeugnisse franko Schweizer
-Grenze, nicht veranlagt, wird vom Bundesamt vorgenommen. Als Berechnungsgrundlagen dienen insbesondere Börsennotierungen sowie repräsentative Preisinformationen verschiedener Handelspartner.
-
-14
-15
-16
-
-Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft vom 1. Okt. 2008 bis
-30. Juni 2013 (AS 2008 3559).
-In Kraft seit 1. Juli 2009.
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3559).
-
-3
-
-916.01
+Grenze, unverzollt, wird vom Bundesamt vorgenommen. Als Berechnungsgrundlagen dienen insbesondere Börsennotierungen sowie repräsentative Preisinformationen verschiedener Handelspartner.
 Art. 9
-
-Landwirtschaft
 
 Anpassung der Zollansätze
 
@@ -226,9 +157,10 @@ Art. 11
 Kontingentsperiode und Ausnützung
 
 1 Kontingentsperiode bildet das Kalenderjahr.
-2 Der
+2 Der Zollkontingentsanteil kann nur innerhalb
 
-Zollkontingentsanteil kann nur innerhalb der Kontingentsperiode oder der
+der Kontingentsperiode oder der
+
 zeitlich beschränkten Freigabe ausgenützt werden.
 Art. 12
 
@@ -258,43 +190,23 @@ Vereinbarung über die Ausnützung von Zollkontingentsanteilen
 1 Ein Zollkontingentanteilsinhaber kann mit anderen Zollkontingentanteilsberech-
 
 tigten vereinbaren, dass die Einfuhren von landwirtschaftlichen Erzeugnissen des
-Zollkontingentanteilsberechtigten dem Zollkontingentsanteil des Anteilsinhabers
-angerechnet werden.
-
-4
-
-Agrareinfuhrverordnung
+3
 
 916.01
 
-2 Vereinbarungen über die Ausnützung von prozentualen Zollkontingentsanteilen
+Landwirtschaft
 
-und Vereinbarungen über die Ausnützung von Zollkontingentsanteilen, die vor der
-Zuteilung des Zollkontingentanteils abgeschlossen werden, sind dem Bundesamt
-innerhalb der von ihm angesetzten Frist schriftlich zu melden.17
-3 Vereinbarungen
+Zollkontingentanteilsberechtigten dem Zollkontingentsanteil des Anteilsinhabers
+angerechnet werden.
+2 Die Vereinbarung der Ausnützung hat vor der Annahme der Zolldeklaration zu
 
-über die Ausnützung in bestimmten Mengen müssen vor der
-Annahme der Zollanmeldung erfolgen. Sie sind vom Zollkontingentanteilsinhaber
-spätestens an dem der Einfuhrveranlagung vorausgehenden Arbeitstag über den
-gesicherten Internetzugang elektronisch zu verbuchen.18
-
-4 Das
-
-Bundesamt kann für Vereinbarungen über die Ausnützung in bestimmten
-Mengen in besonderen Fällen, wie bei geringen Zollkontingentsanteilen oder einzelnen Veranlagungen, Ausnahmen von der elektronischen Verbuchung über den
-gesicherten Internetzugang gestatten. Solche Vereinbarungen sind dem Bundesamt
-innerhalb der von ihm angesetzten Frist schriftlich zu melden.19
-
-5 In
-
-der Zollanmeldung ist die GEB-Nummer derjenigen zollkontingentanteilsberechtigten Person anzugeben, die das landwirtschaftliche Erzeugnis einführt.20
-
-6 Bei der Zuteilung der Zollkontingentsanteile nach Massgabe der Einfuhren (Im-
-
-portvergleichszahlen) und bei der Zuteilung entsprechend der Reihenfolge des
+erfolgen und ist dem Bundesamt vom Zollkontingentanteilsinhaber vor der Einfuhrabfertigung schriftlich zu melden.8
+3 In der Zolldeklaration ist die GEB-Nummer derjenigen zollkontingentanteilsberechtigten Person anzugeben, welche das landwirtschaftliche Erzeugnis einführt.
+4 Bei der Zuteilung der Zollkontingentsanteile nach Massgabe der Einfuhren
+(Importvergleichszahlen) und bei der Zuteilung entsprechend der Reihenfolge des
 Eingangs der Bewilligungsgesuche (soweit Einschränkungen vorgesehen sind) wird
-die eingeführte Menge derjenigen Person angerechnet, über deren GEB das landwirtschaftliche Erzeugnis nach Absatz 5 einzuführen ist.21
+die eingeführte Menge derjenigen Person angerechnet, über deren GEB das landwirtschaftliche Erzeugnis nach Absatz 3 einzuführen ist.
+
 Art. 15
 
 Veröffentlichung
@@ -303,12 +215,6 @@ Veröffentlichung
 
 über zolltarifarische Massnahmen veröffentlicht.
 2 Veröffentlicht werden:
-
-17
-18
-19
-20
-21
 
 a.
 
@@ -329,22 +235,6 @@ die Art und Menge der ihm innert einer Periode zugeteilten landwirtschaftlichen 
 e.
 
 die Art und Menge der innerhalb des Zollkontingentsanteils tatsächlich eingeführten landwirtschaftlichen Erzeugnisse.
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5539).
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5539).
-
-5
-
-916.01
-
-Landwirtschaft
 
 2. Abschnitt: Versteigerung
 Art. 16
@@ -359,21 +249,32 @@ Steigerungsgebote
 
 1 Die Steigerungsgebote sind dem Bundesamt auf dem dafür vorgesehenen Formular
 
-oder über den gesicherten Internetzugang einzureichen. Sie müssen beim Bundesamt
-bis zu der in der Ausschreibung festgesetzten Frist eintreffen.22
+innert der in der Ausschreibung festgesetzten Frist einzureichen.
 2 Jede bietende Person kann für die ausgeschriebene Menge maximal fünf Gebote
 
 mit verschiedenen Preisen und Mengen einreichen.
-3 Die Gebote können nach Ablauf der Einreichungsfrist weder geändert noch zu-
+8
 
-rückgezogen werden.
+4
+
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2583).
+
+Agrareinfuhrverordnung
+
+916.01
+
+3 Die
+
+Gebote können nach Ablauf der Einreichungsfrist weder geändert noch
+zurückgezogen werden.
 Art. 18
 
 Zuteilung
 
 1 Die Zuteilung erfolgt, beginnend beim höchsten gebotenen Preis, in abnehmender
 
-Reihenfolge der gebotenen Preise. Ausnahmen aufgrund maximaler Zollkontingentsanteilszuteilungen sind in den marktordnungsspezifischen Produkteverordnungen geregelt.23
+Reihenfolge der gebotenen Preise.
 2 Auf dem tiefsten noch zu berücksichtigenden Preisniveau wird gegebenenfalls eine
 
 proportional gekürzte Menge zugeteilt. Falls die zugeteilte Menge kleiner ist als die
@@ -394,37 +295,14 @@ Art. 19
 Zuschlagspreis und Zahlungsfrist
 
 1 Der Zuschlagspreis entspricht dem Gebotspreis.
-2 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll gemäss Freihan-
+2 Vor der Bezahlung des gesamten Zuschlagspreises ist die Einfuhr zum Kontin-
 
-delsverordnung vom 8. März 200224 ist erst zulässig, wenn der gesamte Zuschlagspreis bezahlt worden ist.25
-22
-23
-24
-25
+gentszollansatz (KZA) oder, bei Einfuhren im Rahmen der Zollkontingente 101 und
+102 nach Anhang 2 der Freihandelsverordnung vom 8. März 20029, zum Nullzoll
+nicht zulässig.10
+3 Die Zahlungsfrist beträgt, vorbehältlich von Absatz 2, 60 Tage nach Rechtskraft
 
-6
-
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 3055).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 3559).
-[2002 1158, 2004 4599 4971, 2005 569, 2006 867 2901 2995 4659, 2007 1469 2273
-3417. AS 2008 3519 Art. 7] Siehe heute: die V vom 18. Juni 2008 (SR 632.421.0).
-Fassung gemäss Ziff. I der V vom 16. Mai 2007 (AS 2007 2327).
-
-Agrareinfuhrverordnung
-
-916.01
-
-3 Die Zahlungsfrist beträgt, vorbehältlich von Absatz 2, 90 Tage nach dem Ausstell-
-
-datum der Verfügung.26
-4 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll ist auch zulässig,
-
-wenn dem Bundesamt vor der Einfuhr eine Bankgarantie oder andere, nach Artikel 49 der Finanzhaushaltverordnung vom 5. April 200627 gestattete Garantie zugestellt worden ist. Die Sicherstellung muss dem Zuschlagspreis entsprechen.28
-5 Ausnahmen sind in den marktordnungsspezifischen Produkteverordnungen gere-
-
-gelt.29
+des Zuschlags.
 Art. 20
 
 Veröffentlichung der Zuteilung
@@ -440,14 +318,26 @@ schaftlichen Erzeugnissen handelsüblicher Qualität während eines festgelegten
 2 Eine Inlandleistung kann nur geltend gemacht werden, soweit die landwirtschaft-
 
 lichen Erzeugnisse direkt beim Produzenten übernommen und bezahlt worden sind.
+
+9
+10
+
+SR 632.421.0
+Fassung gemäss Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3486).
+
+5
+
+916.01
+
+Landwirtschaft
+
 Die Ausnahmen von der direkten Übernahme beim Produzenten sind in den Produkteverordnungen geregelt.
 3 Die Erfüllung der Qualitätsanforderungen wird vermutet, wenn die landwirtschaft-
 
 lichen Erzeugnisse den Qualitätskriterien der vom Bundesamt mit der Überwachung
-beauftragten Firmen oder Organisationen entsprechen.
-4 Ein inländisches landwirtschaftliches Erzeugnis kann insgesamt nur einmal Gegen-
-
-stand einer Inlandleistung bilden.
+beauftragten Firmen oder Organisationen entspricht.
+4 Ein inländisches landwirtschaftliches Erzeugnis kann insgesamt nur einmal Gegenstand einer Inlandleistung bilden.
 5 Ist die Einfuhr zum KZA an die Bedingung geknüpft, dass der Zollkontingent-
 
 anteilsinhaber die in einem bestimmten Mengenverhältnis stehende Inlandleistung
@@ -455,355 +345,15 @@ im Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche
 Erzeugnisse bei der Einfuhr stets der KZA, auch wenn das Zollkontingent bereits
 ausgenützt ist.
 
-26
-27
-28
-29
-
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 2507).
-SR 611.01
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5397). Fassung gemäss Ziff. I
-der V vom 16. Mai 2007 (AS 2007 2327).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5397).
-
-7
-
-916.01
-
-Landwirtschaft
-
-3a. Abschnitt:30
-Zuteilung entsprechend der Reihenfolge des Einganges
-der Bewilligungsgesuche
-Art. 21a
-
-Einreichung der Gesuche
-
-1 Werden Zollkontingentsanteile entsprechend der Reihenfolge des Eingangs der
-
-Gesuche bei der Bewilligungsstelle zugeteilt, können die Gesuche erst ab dem ersten
-Werktag im Dezember vor Beginn der Kontingentsperiode bei der Bewilligungsstelle eingereicht werden.
-2 Am selben Tag eingereichte Gesuche gelten als gleichzeitig eingereicht.31
-
-Art. 21b
-
-Zuteilung am Tag der Ausschöpfung
-
-Am Tag der Ausschöpfung des Zollkontingents wird die Restmenge proportional auf
-die an diesem Tag eingegangenen Gesuche zugeteilt.
-Art. 21c
-
-Unvollständige Ausnützung der zugeteilten Menge
-
-Führt eine Gesuchstellerin oder ein Gesuchsteller bei Kontingenten mit einem Nachfrageüberhang in der Kontingentsperiode weniger als 90 Prozent der ihr bzw. ihm
-zugeteilten Menge ein, so werden ihr bzw. ihm in der folgenden Kontingentsperiode
-höchstens diese eingeführte Menge, abzüglich der nicht eingeführten Menge, zugeteilt.
-
 4. Abschnitt: Verzicht auf die Verteilung von Zollkontingenten
 Art. 22
 Wird auf eine Regelung zur Verteilung eines bestimmten Zoll- oder Teilzollkontingentes verzichtet, können Zollkontingentanteilsberechtigte jede Einfuhr zum KZA
 tätigen.
 
-30
-31
-
-8
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5397).
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 3055).
-
-Agrareinfuhrverordnung
-
-916.01
-
-3a. Kapitel:32 Marktordnungsspezifische Vorschriften
-1. Abschnitt: Tiere der Pferdegattung
-Art. 22a
-1 Die Bestimmungen dieses Artikels gelten für Tiere der Pferdegattung der in An-
-
-hang 4a Ziffer 1 aufgeführten Zolltarifnummern. Ausgenommen davon sind
-Schlachttiere, Wildpferde und Wildesel.
-2 Zollkontingentsanteile am Zollkontingent Nr. 01 (Tiere der Pferdegattung) werden
-
-entsprechend der Reihenfolge der Annahme der Zollanmeldung zugeteilt.
-3 Fohlen bei Fuss (bis zum Alter von sechs Monaten) können ohne Ausnützung eines
-
-Zollkontingentanteils zum KZA eingeführt werden, wenn:
-a.
-
-die Mutter des Fohlens tragend im Rahmen des Zollverfahrens der vorübergehenden Verwendung ausgeführt worden ist; oder
-
-b.
-
-das Fohlen nachgewiesenermassen von der zu importierenden Stute abstammt und im Besitz eines Identifikationspapieres der entsprechenden anerkannten Zuchtorganisation ist.
-
-2. Abschnitt:
-Einfuhr von Getreide, Futtermitteln, Stroh und Waren, bei deren
-Verarbeitung Futtermittel anfallen sowie Festlegung von Zollansätzen
-Art. 22b
-
-Festlegung der Zollansätze
-
-1 Das Bundesamt berechnet die Zollansätze für die in Anhang 4a Ziffer 2 aufgeführ-
-
-ten Erzeugnisse wie folgt:
-a.
-
-Für Waren mit Schwellenpreisen ist die Differenz zwischen dem Schwellenpreis oder dem Importrichtwert und dem Warenpreis franko Schweizergrenze unverzollt sowie dem Garantiefondsbeitrag massgebend.
-
-b.
-
-Für Waren, bei deren Verarbeitung Futtermittel anfallen, ist der Zollansatz
-von Buchstabe a mit dem bei der Verarbeitung anfallenden Futtermittelanteil
-(in Prozent) zu multiplizieren.
-
-2 Die Oberzolldirektion passt gleichzeitig mit der Anpassung der Zollansätze nach
-
-Absatz 1 die Zollansätze nach Artikel 14 Absatz 3 des Zollgesetzes vom 18. März
-200533 an.
-3 Das EVD kann für ölhaltige landwirtschaftliche Erzeugnisse und Verarbeitungs-
-
-produkte aufgrund von deren Zusammensetzung Ausbeuteziffern festlegen.
-
-32
-33
-
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 6225).
-SR 631.0
-
-9
-
-916.01
-
-Landwirtschaft
-
-4 Das
-
-EVD kann für Mischfutter der Tarifnummern 2309.9011, 2309.9081,
-2309.9082 und 2309.9089 vorsehen, dass die Zollansätze aufgrund von Standardrezepturen bestimmt werden. Es kann vorsehen, dass die so berechneten Zollansätze
-um einen Zuschlag von maximal 4 Franken je 100 kg für Mischfutter und von maximal 8 Franken je 100 kg für Kälbermilch der Tarifnummer 2309.9081 erhöht
-werden.
-
-5 Ein einmal festgelegter Zuschlag für Mischfutter kann nicht erhöht werden. Der
-
-Zuschlag für Mischfutter kann bis zum 31. Dezember 2011 erhoben werden.
-Art. 22c
-
-Einfuhr von Grobgetreide zur menschlichen Ernährung
-
-1 Beim Zollkontingent Nr. 28 (Grobgetreide zur menschlichen Ernährung) wird auf
-
-eine Regelung zur Verteilung verzichtet.
-2 Schweizerische
-
-Gersten-, Hafer- und Maismüller können Grobgetreide zur
-menschlichen Ernährung der Tarifnummern 1003.0061, 1004.0031 und 1005.9021
-zum Kontingentszollansatz einführen, wenn sie:
-a.
-
-die Ware zu Mahlzwecken auf eigene Rechnung und Gefahr einführen;
-
-b.
-
-über die entsprechenden Verarbeitungsanlagen verfügen;
-
-c.
-
-die eingeführte Ware im eigenen Betrieb verarbeiten;
-
-d.
-
-Gewähr dafür bieten, dass bei üblicher Ausbeute Produkte hergestellt werden, die sich zur menschlichen Ernährung eignen;
-
-e.
-
-sich verpflichten, die Zolldifferenz nachzuzahlen, sofern die festgelegten
-Ausbeuteziffern nicht erreicht werden; und
-
-f.
-
-sich verpflichten, bei Speisehafer und Speisegerste mindestens 15 Prozent
-und bei Essmais mindestens 45 Prozent für die menschliche Ernährung zu
-verwenden.
-
-3 Das Bundesamt entscheidet mittels Verfügung über das Gesuch um die Berechti-
-
-gung.
-Art. 22d
-
-Zollkontingent Hartweizen
-
-1 Beim Zollkontingent Nr. 26 (Hartweizen) wird auf eine Regelung zur Verteilung
-
-verzichtet.
-2 Zur Einfuhr von Hartweizen zum Kontingentszollansatz ist berechtigt, wer über
-
-eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198234 verfügt.
-3 Aus dem zum Kontingentszollansatz eingeführten Hartweizen müssen im Durch-
-
-schnitt eines Kalenderquartals mindestens zu 64 Prozent Mahlprodukte hergestellt
-werden. Die Mahlprodukte müssen als Kochgriess zur menschlichen Ernährung oder
-als Dunst zur Herstellung von Teigwaren verwendet werden; der Dunst muss im
-
-34
-
-10
-
-SR 531
-
-Agrareinfuhrverordnung
-
-916.01
-
-Durchschnitt eines Kalenderquartals zu mindestens 96 Prozent zur Teigwarenherstellung verwendet werden.
-4 Die Importeure und alle Abnehmer dürfen zum Kontingentszollansatz eingeführten
-
-Hartweizen nur an Personen weiter liefern, die sich gegenüber der Zollverwaltung
-zur Einhaltung der Anforderungen nach Absatz 3 verpflichtet haben.
-Art. 22e
-
-Zollkontingent Brotgetreide
-
-1 Zollkontingentsanteile
-
-am Zollkontingent Nr. 27 (Brotgetreide) werden in der
-Reihenfolge der Annahme der Zollanmeldung zugeteilt.
-
-2 Zollkontingentanteilsberechtigt ist, wer über eine Generaleinfuhrbewilligung der
-
-réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198235
-verfügt.
-3 Das Zollkontingent wird gemäss Anhang 4b in mehreren Tranchen zeitlich gestaf-
-
-felt und zeitlich beschränkt freigeben. Das Bundesamt kann den Anhang 4b ändern.
-Es hört die interessierten Kreise vorgängig an.
-4 Das EVD kann das Zollkontingent Brotgetreide bei ungenügender Versorgung des
-
-inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.36
-Art. 22f
-
-Zollnachzahlung
-
-1 Werden die in Anhang 4a Ziffer 2 aufgeführten Waren bei der Einfuhr nicht zu
-
-Futterzwecken angemeldet, so dürfen im Durchschnitt eines Kalenderjahres je ganze
-100 kg brutto Importware maximal 10 kg zu Futterzwecken verwendet werden;
-hiervon sind diejenigen Verarbeitungsprodukte ausgenommen, für die das EVD
-Ausbeuteziffern festgelegt hat. Wird die maximale Menge überschritten, so ist auf
-der Differenzmenge der massgebende Zoll nachzuzahlen.
-2 Hält ein Verarbeitungsbetrieb die in Artikel 22c Absatz 2 Buchstabe f und in
-Artikel 22d Absatz 3 festgelegten Ausbeuten nicht ein, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig
-gewesenen Ausserkontingentszollansatz nachzuzahlen. Ist dieser Zeitpunkt nicht
-feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.
-3 Erreicht ein Verarbeitungsbetrieb die in Artikel 22d Absatz 3 festgelegten Ausbeuten aus qualitativen Gründen nicht, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen Zollansatz der Tarif-Nr. 1101.0059 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar,
-gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.
-
-35
-36
-
-SR 531
-Gilt bis 30. Juni 2008 (AS 2007 6225).
-
-11
-
-916.01
-
-Landwirtschaft
-
-4 Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund
-
-der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen
-in den Verarbeitungsbetrieben.
-Art. 22g
-
-Nachträgliche Bezahlung der Zollschuld
-
-Entsteht bei der Verarbeitung ein Minderwert, so wird die nachträgliche Bezahlung
-der Zollschuld entsprechend dem Minderwert des Futtermittels reduziert.
-
-3. Abschnitt:37
-Einfuhr von Milch und Milchprodukten, Speiseölen und Speisefetten
-sowie von Kaseinen und Kaseinaten
-Art. 22h
-
-Geltungsbereich
-
-Die Bestimmungen dieses Abschnittes gelten für:
-a.
-
-Milch und Milchprodukte der in Anhang 4 Ziffer 4 erwähnten Tarifnummern;
-
-b.
-
-die in den Kapiteln 11, 12 und 15 des Generaltarifes aufgeführten Speiseöle,
-Speisefette und die zu ihrer Herstellung dienenden Rohstoffe und Halbfabrikate;
-
-c.
-
-Kaseine, Kaseinate und andere Kaseinderivate sowie Kaseinleime der Tarifnummern 3501.1010, 1090, 9010 und 9090.
-
-Art. 22i
-
-Generaleinfuhrbewilligung
-
-Die Generaleinfuhrbewilligung (GEB) zur Einfuhr von Speiseölen, Speisefetten und
-der zu ihrer Herstellung dienenden Rohstoffe und Halbfabrikate wird von der réservesuisse erteilt.
-Art. 22j
-
-Zuteilung der Zollkontingentsanteile an den Teilzollkontingenten
-
-1 Zollkontingentsanteile am Teilzollkontingent Nr. 7.1 werden nach dem Reglement
-
-vom 22. Dezember 193338 über die Einfuhr der Erzeugnisse der Freizonen in die
-Schweiz an die Zollkontingentsanteilsberechtigten zugeteilt.
-2 Das Teilzollkontingent Nr. 7.2 wird in zwei Tranchen versteigert, die erste Tranche
-
-von 100 Tonnen zur Einfuhr innerhalb der ganzen Kontingentsperiode, die zweite
-Tranche von 200 Tonnen zur Einfuhr innerhalb des zweiten Semesters der Kontingentsperiode.
-3 Zollkontingentsanteile am Teilzollkontingent Nr. 7.3 werden entsprechend der Reihenfolge des Eingangs der Gesuche beim Bundesamt zugeteilt. Produkte, die inner-
-
-37
-38
-
-12
-
-Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3559).
-SR 0.631.256.934.953
-
-Agrareinfuhrverordnung
-
-916.01
-
-halb des Teilzollkontingents Nr. 7.3 eingeführt werden, dürfen ausschliesslich zur
-menschlichen Ernährung verwendet werden.
-4 Das Teilzollkontingent Nr. 7.4 von 100 Tonnen wird versteigert. Butter im Rah-
-
-men des Teilzollkontingents Nr. 7.4 darf nur in Grossgebinden von mindestens
-25 kg eingeführt werden.
-5 Zollkontingentsanteile am Teilzollkontingent 7.5 werden entsprechend der Reihen-
-
-folge der Annahme der Zollanmeldung zugeteilt.
-6 Beim Teilzollkontingent Nr. 7.6 wird auf eine Regelung zur Verteilung verzichtet.
-7 Beim Zollkontingent Nr. 8 wird auf eine Regelung zur Verteilung verzichtet.
-
-Art. 22k39
-
-Erhöhung von Teilzollkontingenten
-
-Das Bundesamt kann die Teilzollkontingente Nr. 7.2 und Nr. 7.4 bei ungenügender
-Versorgung des inländischen Marktes nach Anhörung der interessierten Kreise
-vorübergehend erhöhen.
-
 4. Kapitel:
 Ausnahmen von der Einfuhrbewilligungspflicht, Einfuhrtoleranzen
 1. Abschnitt: Landwirtschaftliche Erzeugnisse ohne Zollkontingent
-Art. 2340
+Art. 2311
 
 Sendungen
 
@@ -811,12 +361,26 @@ Bei landwirtschaftlichen Erzeugnissen ohne Zollkontingent können Mengen bis zu
 20 kg brutto oder 20 l ohne GEB eingeführt werden. Die Ausnahme gilt nicht für
 Sendungen von landwirtschaftlichen Erzeugnissen der Zolltarifnummer ex
 1209.9100.
-Art. 2441
+Art. 2412
 
-Reiseverkehr
+Reisendenverkehr
 
-Im Reiseverkehr sind landwirtschaftliche Erzeugnisse für den privaten Bedarf von
-der GEB ausgenommen.
+Im Reisendenverkehr sind landwirtschaftliche Erzeugnisse für den privaten Bedarf
+von der GEB ausgenommen.
+
+11
+12
+
+6
+
+Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
+(AS 2000 384).
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
+in Kraft seit 1. März 2002 (RS 631.251.1).
+
+Agrareinfuhrverordnung
+
+916.01
 
 2. Abschnitt: Landwirtschaftliche Erzeugnisse mit Zollkontingent
 Art. 25
@@ -826,106 +390,91 @@ Sendungen
 1 Landwirtschaftliche Erzeugnisse, für die ein Zollkontingent besteht, können aus-
 
 serhalb des Zollkontingents in Mengen bis 20 kg brutto oder 20 Liter ohne GEB eingeführt werden.
-39
-40
-41
-
-Gilt bis zum 30. Juni 2013.
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
-(AS 2000 384).
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-13
-
-916.01
-
-Landwirtschaft
-
 2 Die Bewilligungsstelle kann einmalige Einfuhren in geringen Mengen und auf
 
-Grund besonderer Verhältnisse, namentlich für Ausstellungen oder ähnliche Veranstaltungen sowie Einfuhren zur vorübergehenden Verwendung zu Versuchszwecken:42
+Grund besonderer Verhältnisse, namentlich für Ausstellungen oder ähnliche Veranstaltungen sowie Einfuhren mit Freipassabfertigungen zu Versuchszwecken:
 a.
 
 ohne Mengenbeschränkung von der GEB ausnehmen; und
 
 b.
 
-ohne Anrechnung an die zu verteilende Zollkontingentsmenge zum KZA zulassen.
+ohne Anrechnung an die zu verteilende Zollkontingentsmenge zum KZA
+zulassen.
 
-Art. 2643
+Art. 2613
 
-Reiseverkehr
+Reisendenverkehr
 
-1 Im Reiseverkehr ist die Einfuhr landwirtschaftlicher Erzeugnisse, für die ein Zoll-
+1 Im Reisendenverkehr ist die Einfuhr landwirtschaftlicher Erzeugnisse, für die ein
 
-kontingent besteht, für den privaten Bedarf:
+Zollkontingent besteht, für den privaten Bedarf:
 a.
 
 in den Mengen nach Anhang 5 von der GEB ausgenommen; und
 
-b.44
+b.
 
-in den Mengen nach Anhang 6 ohne Anrechnung an das Zollkontingent zu
-den Pauschalansätzen nach Anhang 1 der Zollverordnung des Eidgenössischen Finanzdepartements vom 4. April 200745 zugelassen.
+in den Mengen nach Anhang 6 ohne Anrechnung an das Zollkontingent zum
+KZA zugelassen.
 
-2 Artikel 66 der Zollverordnung vom 1. November 200646 ist nicht anwendbar auf
+2 Artikel
 
-Mengen, die zum Ausserkontingentszollansatz zollpflichtig sind.
-Art. 2747
+5 der Reisendenverkehrsverordnung vom 30. Januar 200214 ist nicht
+anwendbar auf Mengen, die zum Ausserkontingentszollansatz zollpflichtig sind.
+Art. 27
 
 Änderung der Anhänge
 
-Das EVD kann nach Rücksprache mit dem Eidgenössischen Finanzdepartement
-(Eidgenössische Zollverwaltung) die Anhänge 5 und 6 ändern.
+Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann nach Rücksprache
+mit dem Eidgenössischen Finanzdepartement (Eidgenössische Zollverwaltung) die
+Anhänge 5 und 6 ändern.
 
 5. Kapitel: Datenerhebung, Gebühren und Schutzmassnahmen
 1. Abschnitt: Erhebung notwendiger Daten
 Art. 28
-1 Soweit es für die Durchführung der Einfuhrregelung für landwirtschaftliche Er-
+1 Soweit
 
-zeugnisse oder für die Einhaltung internationaler Verpflichtungen notwendig ist,
+es für die Durchführung der Einfuhrregelung für landwirtschaftliche
+Erzeugnisse oder für die Einhaltung internationaler Verpflichtungen notwendig ist,
 können unter anderem die Produzenten, Verlader, Lagerhalter, Verarbeiter, Händler,
 Grossisten, Detaillisten, Importeure, Spediteure und deren jeweilige Organisationen
 sowie Zentralstellen zur Erhebung und Meldung von Daten über die Marktlage beigezogen werden.
 
-42
-43
-44
-45
-46
-47
-
+13
 14
 
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Ziff. I der V vom 16. Mai 2007 (AS 2007 2327).
-SR 631.011
-SR 631.01
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
-(AS 2006 2507).
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
+in Kraft seit 1. März 2002 (RS 631.251.1).
+SR 631.251.1
 
-Agrareinfuhrverordnung
+7
 
 916.01
 
-2 Die Daten müssen den zum Erhebungszeitpunkt vorliegenden Tatsachen entsprechen
-und für die mit dem Massnahmenvollzug beauftragten Amtsstellen kontrollierbar sein.
+Landwirtschaft
+
+2 Die Daten müssen den zum Erhebungszeitpunkt vorliegenden Tatsachen entsprechen und für die mit dem Massnahmenvollzug beauftragten Amtsstellen kontrollierbar sein.
 
 2. Abschnitt: Gebühren
-Art. 2948
+Art. 2915
 
-Gebührenpflicht und Gebührenansätze
+Gebührenpflicht
 
-Die Zuteilung und Verwaltung von Zollkontingentsanteilen für Einfuhren mit GEB
-sind pro veranlagte Warenpartie gebührenpflichtig. Die Gebührensätze sind in
-Anhang 7 geregelt.
-Art. 3049
-Art. 3150
-Art. 3251
+Die Löschungen von Einfuhren mit GEB sind gebührenpflichtig; als Löschung gilt
+jede einzelne verzollte Partie.
+Art. 30
+
+Allgemeine Bestimmungen
+
+Die allgemeinen Bestimmungen der Gebührenverordnung BLW vom 7. Dezember
+199816 gelten sinngemäss.
+Art. 31
+
+Gebührensätze
+
+Die Gebührensätze sind in Anhang 7 geregelt.
+Art. 3217
 
 3. Abschnitt: Schutzmassnahmen
 Art. 33
@@ -943,27 +492,26 @@ können die Schutzklauseln ausnahmsweise auch dann angerufen werden, bevor alle
 notwendigen Informationen bezüglich des tatsächlich gewährten Marktzuganges und
 die notwendigen statistischen Voraussetzungen vorliegen oder ausgewertet sind. Bei
 fehlenden statistischen Grundlagen pro Tarifnummer können Daten von landwirtschaftlichen Erzeugnissen, die gleichartig sind, herangezogen werden.
-4 Um den Besonderheiten verderblicher und saisonabhängiger landwirtschaftlicher
-
-Erzeugnisse Rechnung zu tragen, können für diese Produkte kürzere Bemessungszeiträume verwendet werden.
-48
-49
-50
-51
-
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Aufgehoben durch Ziff. IV 62 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5397).
-Aufgehoben durch Ziff. I der V vom 17. Nov. 1999 (AS 1999 3628).
 
 15
+16
+17
+
+8
+
+Fassung gemäss Ziff. I der V vom 1. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2838).
+[AS 1998 3088. AS 2000 2698 Art. 14. Ziff. 2] Siehe heute die V vom 18. Okt. 2000
+über Gebühren des BLW (SR 910.11).
+Aufgehoben durch Ziff. I der V vom 17. Nov. 1999 (AS 1999 3628).
+
+Agrareinfuhrverordnung
 
 916.01
 
-Landwirtschaft
+4 Um den Besonderheiten verderblicher und saisonabhängiger landwirtschaftlicher
+
+Erzeugnisse Rechnung zu tragen, können für diese Produkte kürzere Bemessungszeiträume verwendet werden.
 
 6. Kapitel: Schlussbestimmungen
 Art. 34
@@ -977,43 +525,61 @@ beauftragt sind.
 
 stellt dem Bundesamt die Daten über die eingeführten Mengen landwirtschaftlicher
 Erzeugnisse zur Verfügung.
-Art. 3552
+Art. 35
 
-Übergangsbestimmung zur Änderung vom 25. Juni 2008
+Übergangsbestimmungen
 
-1 Bis zum 30. Juni 2009 setzt das EVD die Zollansätze für Getreide zur mensch-
+1 Für die Umstellung auf die Einfuhrverzollung mittels elektronischer
 
-lichen Ernährung so fest, dass die Differenz zwischen dem Preis für importierten
-Weizen und dem Referenzpreis von 60 Franken je 100 Kilogramm zu 60 Prozent
-ausgeglichen wird. Die Zollansätze und Garantiefondsbeiträge betragen zusammen
-höchstens 27 Franken je 100 kg.
-2 Bis zum 30. Juni 2009 dürfen die Preise für importierten Weizen, zuzüglich Zoll-
+Datenver-
 
-ansatz und Garantiefondsbeitrag von 27 Franken je 100 Kilogramm, vom Referenzpreis innerhalb einer Bandbreite von 5 Franken je 100 Kilogramm nach oben und
-unten abweichen, ohne dass die Zollansätze angepasst werden müssen.
-Art. 35a53
+arbeitung nach Artikel 3 gilt eine Übergangsfrist bis 31. Dezember 1999.
+2 Die Zweckbindung der Zollanteile für Zucker nach Anhang 1 ist bis 30. September
+
+1999 befristet.
+Art. 35a18
+
+Übergangsbestimmungen zur Änderung vom 26. Februar 2003
+
+1 Für Zollabfertigungen zwischen dem 1. Oktober 2002 und dem 31. März 2003
+
+werden auf Gesuch hin gebührenfrei und unverzinst rückerstattet:
+a.
+
+für Waren der Tarifnummer 1702.9029 Fr. 7.— je 100 kg brutto;
+
+b.
+
+für Waren der Tarifnummer 1702.9039 Fr. 4.80 je 100 kg brutto.
+
+2 Ausgenommen
+
+von der Rückerstattung sind karamellisierte Rüben- und Rohrzucker der Tarifnummer 1702.9029 und karamellisierte Rüben- und Rohrzuckersirupe der Tarifnummer 1702.9039.
+3 Rückerstattungsgesuche
+
+sind schriftlich und unter Beilage der Originale der
+Zollausweise bis zum 31. Dezember 2003 beim Zollinspektorat, Postfach 730,
+3900 Brig, einzureichen. Auf nicht fristgerecht eingereichte Gesuche wird nicht
+eingetreten.
 Art. 36
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-52
-53
+18
 
-16
+Eingefügt durch Anhang Ziff. 6 der V vom 26. Febr. 2003, in Kraft seit 1. April 2003
+(AS 2003 529).
 
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 3559).
-Eingefügt durch Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529). Aufgehoben
-durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Okt. 2004 (AS 2004 3055).
+9
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
-Anhang 154
-(Art. 5, 5a, 5b)
+Anhang 119
+(Art. 5)
 
 Verzeichnis der anwendbaren Zollansätze bei der Einfuhr
 von Landwirtschaftsprodukten und allfälliger zweckgebundener
@@ -1021,113 +587,66 @@ Zollanteile sowie Ausnahmen von der Bewilligungspflicht
 1. Marktordnung Tiere der Pferdegattung
 Tarifnummer
 
+1993
+1994
+
 Zollansatz
 je Stück
 [1]
-
-0101. 1011
-1019
-1021
-1029
-9021
-9029
-9095
-9096
-9097
-9098
-
-120.00
-3834.00
-3.00
-1281.00
-3.00
-1281.00
-120.00
-3834.00
-2250.00
-900.00
+(Fr.)
 
 Ergänzender Text
 
-(Fr.)
+2 250.00
+900.00
 
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-
-[1]
-
-Vom Generaltarif abweichende Zollansätze sind kursiv
-und fett gedruckt
-
-54
-
-Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
-Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
-1. Nov. 2000 (AS 2000 2838), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091),
-Ziff. I der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506),
-Ziff. I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom
-16. Okt. 2002 (AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529),
-Ziff. II 1 der V vom 26. Nov. 2003 (AS 2003 5397), Ziff. II Abs. 1 der V vom
-23. Juni 2004 (AS 2004 3055), Ziff. I 1 der V vom 10. Nov. 2004 (AS 2004 5473),
-Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang
-zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
-26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539),
-Ziff. I der V vom 1. März 2006 (AS 2006 889), Ziff. II Abs. 1 der V vom 9. Juni 2006
-(AS 2006 2507), Ziff. II 11 der V vom 28. Juni 2006 (AS 2006 2995), Ziff. II Abs. 1 der
-V vom 8. Nov. 2006 (AS 2006 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007
-(AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V
-des EVD vom 22. Sept. 2008 (AS 2008 4491), Ziff. IV Abs. 1 der V vom 25. Juni 2008
-(AS 2008 3559), Ziff. I der V des EVD vom 24. März 2009 (AS 2009 1173), Ziff. I der V
-des BLW vom 22. April 2009, in Kraft seit 1. Mai 2009 (AS 2009 1671).
-
-17
-
-916.01
-
-Landwirtschaft
+[1] Vom Generaltarif abweichende Zollansätze sind
+kursiv und fett gedruckt
 
 2. Marktordnung Zucht- und Nutztiere und Rindersperma
 Tarifnummer
 
-Zollansatz
-je Stück
-[1]
-
-Ergänzender Text
-
-(Fr.)
-
 0102. 1091
 1099
-9099
 0103. 1090
 9110
 9210
 0104. 1010
 2010
-0511. 1090
+
+Zollansatz
+je Stück
 [1]
+(Fr.)
+
+Ergänzender Text
 
 2500.00
 1500.00
-1275.00
 1000.00
 33.00
 10.00
 5.00
 3.00
-5.00
 
-Vom Generaltarif abweichende Zollansätze sind kursiv
-und fett gedruckt
+[1] Vom Generaltarif abweichende Zollansätze sind
+kursiv und fett gedruckt
+
+19
+
+10
+
+Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
+Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
+1. Nov. 2000 (AS 2000 2838), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001 2091),
+Ziff. I der V vom 8. März 2002 (AS 2002 1482), vom 26. Juni 2002 (AS 2002 2506),
+Ziff. I der V des BLW vom 23. Sept. 2002 (AS 2002 3122), Ziff. II der V vom 16. Okt.
+2002 (AS 2002 3486), Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529) und
+Ziff. I der V des BLW vom 22. Aug. 2003 (AS 2003 3256).
+
+916.01
+
+Agrareinfuhrverordnung
 
 3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
 Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
@@ -1138,10 +657,268 @@ je 100 kg
 brutto
 [1]
 (Fr.)
+
+Zweckbindung
+von Zollanteilen
+
+Restliche Mittel zuhanden der allgemeinen Bundeskasse
+
+(Fr.)
+
+%
+
+für
+
+(Fr.)
+
+%
+
+80.00
+80.00
+30.00
+30.00
+30.00
+30.00
+30.00
+30.00
+20.00
+20.00
+40.00
+40.00
+
+88.9
+6.1
+31.6
+2.4
+47.6
+2.3
+75.0
+2.3
+80.0
+16.4
+93.0
+67.2
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+
+10.00
+1229.00
+65.00
+1245.00
+33.00
+1279.00
+10.00
+1279.00
+5.00
+102.00
+3.00
+19.50
+
+11.1
+93.9
+68.4
+97.6
+52.4
+97.7
+25.0
+97.7
+20.0
+83.6
+7.0
+32.8
+
+85.00
+85.00
+60.00
+60.00
+100.00
+100.00
+110.00
+110.00
+100.00
+100.00
+150.00
+150.00
+85.00
+85.00
+60.00
+60.00
+100.00
+100.00
+110.00
+110.00
+100.00
+100.00
+100.00
+100.00
+30.00
+30.00
+40.00
+40.00
+40.00
+40.00
+40.00
+30.00
+30.00
+40.00
+
+90.4
+11.2
+87.0
+7.9
+91.7
+7.3
+69.2
+8.0
+91.7
+4.5
+94.3
+6.8
+90.4
+11.2
+87.0
+7.9
+91.7
+8.1
+69.2
+8.9
+91.7
+4.9
+91.7
+4.9
+69.8
+8.6
+80.0
+7.9
+80.0
+1.7
+10.1
+69.8
+8.5
+80.0
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+
+9.00
+673.00
+9.00
+698.00
+9.00
+1268.00
+49.00
+1258.00
+9.00
+2112.00
+9.00
+2062.00
+9.00
+673.00
+9.00
+698.00
+9.00
+1133.00
+49.00
+1123.00
+9.00
+1957.00
+9.00
+1957.00
+13.00
+317.00
+10.00
+468.00
+10.00
+2264.00
+356.00
+13.00
+325.00
+10.00
+
+9.6
+88.8
+13.0
+92.1
+8.3
+92.7
+30.8
+92.0
+8.3
+95.5
+5.7
+93.2
+9.6
+88.8
+13.0
+92.1
+8.3
+91.9
+30.8
+91.1
+8.3
+95.1
+8.3
+95.1
+30.2
+91.4
+20.0
+92.1
+20.0
+98.3
+89.9
+30.2
+91.5
+20.0
+
+Ergänzender Text
+
 je Stück:
 
-0101. 9091
-9092
+0101. 1911
+1919
 0102. 9011
 9019
 0103. 9120
@@ -1165,6 +942,7 @@ je Stück:
 122.00
 43.00
 59.50
+
 je 100 kg brutto:
 
 0201. 1011
@@ -1177,37 +955,6 @@ je 100 kg brutto:
 2099
 3011
 3019
-
-18
-
-94.00
-758.00
-69.00
-758.00
-109.00
-1368.00
-159.00
-1368.00
-109.00
-2212.00
-
-Ergänzender Text
-
-916.01
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-Zollansatz
-je 100 kg
-brutto
-[1]
-
-Ergänzender Text
-
-(Fr.)
-
 3091
 3099
 0202. 1011
@@ -1232,36 +979,17 @@ Ergänzender Text
 2191
 2199
 2291
-2299
-2981
-2991
-2999
-0204. 1010
-1090
-2110
-2190
-2210
-2290
-2310
-2390
-3010
-3090
-4110
-4190
-4210
-4290
-4310
-4390
-5010
-5090
-0205. 0010
-0090
-0206. 1011
-1019
-1021
-1029
-1091
 
+94.00
+758.00
+69.00
+758.00
+109.00
+1368.00
+159.00
+1368.00
+109.00
+2212.00
 159.00
 2212.00
 94.00
@@ -1286,41 +1014,21 @@ Ergänzender Text
 43.00
 355.00
 50.00
-474.00
-50.00
-2304.00
-329.00
-30.00
-838.00
-30.00
-845.00
-30.00
-753.00
-30.00
-760.00
-30.00
-749.00
-30.00
-858.00
-30.00
-809.00
-30.00
-760.00
-49.00
-700.00
-20.00
-1459.00
-79.00
-153.00
-153.00
-919.00
-109.00
 
-19
+11
 
 916.01
 
 Tarifnummer
+
+0204.
+
+0205.
+0206.
+
+0207.
+
+12
 
 Landwirtschaft
 
@@ -1328,117 +1036,341 @@ Zollansatz
 je 100 kg
 brutto
 [1]
+
+Zweckbindung
+von Zollanteilen
+
+Restliche Mittel zuhanden der allgemeinen Bundeskasse
+
 (Fr.)
 
-1099
+(Fr.)
+
+%
+
+für
+
+(Fr.)
+
+%
+
+2299 474.00
+2981
+50.00
+2991 2304.00
+2999 329.00
+1010
+30.00
+1090 838.00
 2110
-2190
+30.00
+2190 845.00
 2210
-2290
-2910
-2990
-3091
-3099
-4191
-4199
-4991
-4999
-8010
-8090
-9010
-9090
-0207. 1110
-1210
-1311
-1321
-1481
-1491
-2410
-2510
-2611
-2621
-2781
-2791
-3211
-3291
-3311
-3391
-3511
-3591
-3610
-3691
-0209. 0011
-0019
-0210. 1191
-1199
-1291
-1299
-1991
-1999
-2010
-2090
-9911
-9912
-9919
-9931
-9941
-9951
-
-20
-
-919.00
-110.00
-153.00
-190.00
-919.00
-140.00
-919.00
-50.00
-68.00
-68.00
-68.00
-68.00
-68.00
+30.00
+2290 753.00
+2310
+30.00
+2390 760.00
+3010
+30.00
+3090 749.00
+4110
+30.00
+4190 858.00
+4210
+30.00
+4290 809.00
+4310
+30.00
+4390 760.00
+5010
 49.00
-68.00
+5090 700.00
+0010
+20.00
+0090 1459.00
+1011
+79.00
+1019 153.00
+1021 153.00
+1029 919.00
+1091 109.00
+1099 919.00
+2110 110.00
+2190 153.00
+2210 190.00
+2290 919.00
+2910 140.00
+2990 919.00
+3091
 50.00
+3099
 68.00
+4191
+68.00
+4199
+68.00
+4991
+68.00
+4999
+68.00
+8010
+49.00
+8090
+68.00
+9010
+50.00
+9090
+68.00
+1110
 30.00
+1210
 30.00
+1311
 30.00
+1321
 30.00
+1481
 30.00
+1491
 30.00
+2410
 30.00
-30.00
-30.00
-30.00
-30.00
-30.00
-30.00
-30.00
-30.00
-30.00
-30.00
-30.00
-36.33
-30.00
-55.00
-55.00
-225.00
-1530.00
-175.00
-255.00
-225.00
-935.00
-375.00
-1190.00
-146.00
-146.00
-146.00
-30.00
-30.00
-30.00
+
+40.00
+40.00
+40.00
+40.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+40.00
+40.00
+15.00
+15.00
+70.00
+70.00
+150.00
+150.00
+100.00
+100.00
+70.00
+70.00
+150.00
+150.00
+100.00
+100.00
+40.00
+40.00
+40.00
+40.00
+40.00
+40.00
+40.00
+40.00
+40.00
+40.00
+
+8.4
+80.0
+1.7
+12.2
+66.7
+2.4
+66.7
+2.4
+66.7
+2.7
+66.7
+2.6
+66.7
+2.7
+66.7
+2.3
+66.7
+2.5
+66.7
+2.6
+81.6
+5.7
+75.0
+1.0
+88.6
+45.8
+98.0
+16.3
+91.7
+10.9
+63.6
+45.8
+78.9
+16.3
+71.4
+10.9
+80.0
+58.8
+58.8
+58.8
+58.8
+58.8
+81.6
+58.8
+80.0
+58.8
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+
+434.00
+10.00
+2264.00
+289.00
+10.00
+818.00
+10.00
+825.00
+10.00
+733.00
+10.00
+740.00
+10.00
+729.00
+10.00
+838.00
+10.00
+789.00
+10.00
+740.00
+9.00
+660.00
+5.00
+1444.00
+9.00
+83.00
+3.00
+769.00
+9.00
+819.00
+40.00
+83.00
+40.00
+769.00
+40.00
+819.00
+10.00
+28.00
+28.00
+28.00
+28.00
+28.00
+9.00
+28.00
+10.00
+28.00
+
+91.6
+20.0
+98.3
+87.8
+33.3
+97.6
+33.3
+97.6
+33.3
+97.3
+33.3
+97.4
+33.3
+97.3
+33.3
+97.7
+33.3
+97.5
+33.3
+97.4
+18.4
+94.3
+25.0
+99.0
+11.4
+54.2
+2.0
+83.7
+8.3
+89.1
+36.4
+54.2
+21.1
+83.7
+28.6
+89.1
+20.0
+41.2
+41.2
+41.2
+41.2
+41.2
+18.4
+41.2
+20.0
+41.2
 
 Ergänzender Text
 
@@ -1452,82 +1384,367 @@ Zollansatz
 je 100 kg
 brutto
 [1]
+(Fr.)
 
-Ergänzender Text
+0209.
+0210.
+
+0504.
+1601.
+
+1602.
+
+2510
+30.00
+2611
+30.00
+2621
+30.00
+2781
+30.00
+2791
+30.00
+3211
+30.00
+3291
+30.00
+3311
+30.00
+3391
+30.00
+3511
+30.00
+3591
+30.00
+3610
+36.33
+3691
+30.00
+0011
+55.00
+0019
+55.00
+1191 225.00
+1199 1530.00
+1291 175.00
+1299 255.00
+1991 225.00
+1999 935.00
+2010 375.00
+2090 1190.00
+9911 146.00
+9912 146.00
+9919 146.00
+9931
+30.00
+9941
+30.00
+9951
+30.00
+9961
+30.00
+9971
+30.00
+9981
+30.00
+0039
+0.50
+0011 110.00
+0019 893.00
+0021 125.00
+0029 893.00
+0031
+75.00
+1010
+85.00
+2071 170.00
+2079 798.00
+3110
+50.00
+3210
+50.00
+3910
+50.00
+4111 115.00
+4119 850.00
+4191 100.00
+4199 850.00
+4210 100.00
+4290 850.00
+4910 100.00
+4990 850.00
+5011 130.00
+
+Zweckbindung
+von Zollanteilen
+
+Restliche Mittel zuhanden der allgemeinen Bundeskasse
 
 (Fr.)
 
-9961
-9971
-9981
-0504. 0039
-1601. 0011
-0019
-0021
-0029
-0031
-1602. 1010
-2071
-2079
-3110
-3210
-3910
-4111
-4119
-4191
-4199
-4210
-4290
-4910
-4990
-5011
+%
+
+für
+
+(Fr.)
+
+%
+
+50.00
+50.00
+150.00
+150.00
+100.00
+100.00
+150.00
+150.00
+300.00
+300.00
+145.00
+145.00
+145.00
+
+90.9
+90.9
+66.7
+9.8
+57.1
+39.2
+66.7
+16.0
+80.0
+25.2
+99.3
+99.3
+99.3
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+
+5.00
+5.00
+75.00
+1380.00
+75.00
+155.00
+75.00
+785.00
+75.00
+890.00
+1.00
+1.00
+1.00
+
+9.1
+9.1
+33.3
+90.2
+42.9
+60.8
+33.3
+84.0
+20.0
+74.8
+0.7
+0.7
+0.7
+
+0.00
+50.00
+50.00
+50.00
+50.00
+0.00
+0.00
+50.00
+50.00
+
+0.0
+45.5
+5.6
+40.0
+5.6
+0.0
+0.0
+29.4
+6.3
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+
+0.50 100.0
+60.00 54.5
+843.00 94.4
+75.00 60.0
+843.00 94.4
+75.00 100.0
+85.00 100.0
+120.00 70.6
+748.00 93.7
+
+50.00
+50.00
+50.00
+50.00
+50.00
+50.00
+50.00
+50.00
+90.00
+
+43.5
+5.9
+50.0
+5.9
+50.0
+5.9
+50.0
+5.9
+69.2
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+
+65.00
+800.00
+50.00
+800.00
+50.00
+800.00
+50.00
+800.00
+40.00
+
+Ergänzender Text
+
+keine GEB erforderlich
+
+56.5
+94.1
+50.0
+94.1
+50.0
+94.1
+50.0
+94.1
+30.8
+
+13
+
+916.01
+
+Landwirtschaft
+
+Tarifnummer
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+
 5019
 5091
 5099
 9011
 9019
 
-30.00
-30.00
-30.00
-0.50
-110.00
-893.00
-125.00
-893.00
-75.00
-85.00 keine GEB erforderlich
-170.00
-798.00
-50.00
-50.00
-50.00
-115.00
-850.00
-100.00
-850.00
-100.00
-850.00
-100.00
-850.00
-130.00
+Zweckbindung
+von Zollanteilen
+
+Restliche Mittel zuhanden der allgemeinen Bundeskasse
+
+(Fr.)
+
+(Fr.)
+
+%
+
+für
+
+(Fr.)
+
+%
+
 638.00
 140.00
 638.00
 100.00
 638.00
 
-[1] Vom Generaltarif abweichende Zollansätze sind kursiv
-und fett gedruckt
+90.00
+90.00
+90.00
+50.00
+50.00
 
-21
+14.1
+64.3
+14.1
+50.0
+7.8
 
-916.01
+[2]
+[2]
+[2]
+[2]
+[2]
 
-Landwirtschaft
+548.00
+50.00
+548.00
+50.00
+588.00
+
+85.9
+35.7
+85.9
+50.0
+92.2
+
+Ergänzender Text
+
+[1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
+[2] Fleischfonds Art. 50 LwG
 
 4. Marktordnung Milchprodukte
 Tarifnummer
+
+0401. 3020
+0402. 2120
+2920
+9110
+9120
+9910
+0403. 1020
+9091
+0404. 1000
+0406. 9051
+9059
 
 Zollansatz
 je 100 kg
@@ -1535,126 +1752,26 @@ brutto
 [1]
 (Fr.)
 
-0401. 1010
-
-18.00
-
-2010
-
-18.00
-
-3020
-0402. 2120
-2920
-9110
-9120
-9910
-
 1340.00
 1340.00
 1340.00
 223.00
 1340.00
 223.00
-
-0403. 1010
-1020
-9091
-0404. 1000
-0406. 1010
-1020
-1090
-2010
-2090
-3010
-3090
-4010
-4021
-4029
-4081
-4089
-9011
-9019
-9021
-9031
-9039
-0406. 9051
-
-[2]
-[2]
-
+102.00
 18.00
 170.00
-25.50
-264.00
-289.00
-408.00
-315.00
-230.00
-442.00
-21.30
-85.00
-289.00
-408.00
-315.00
-25.50
-289.00
-34.00
-115.00
-21.00
 50.00
-
-9059
-
 50.00
-
-9060
-9091
-9099
-
-51.00
-408.00
-315.00
 
 Ergänzender Text
 
-Keine GEB erforderlich bei Einfuhren aus
-Freizonen
-Keine GEB erforderlich bei Einfuhren aus
-Freizonen
-
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-innerhalb des besonderen Kontingents eingeführt
-Für AKZA und KZA keine GEB erforderlich
-innerhalb des besonderen Kontingents eingeführt
-Für AKZA und KZA keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
+innerhalb des besonderen Kontingentes eingeführt
+innerhalb des besonderen Kontingentes eingeführt
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
-[2] Der Zollansatz ist in der Verordnung des EFD über die anwendbaren
-beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR 632.111.722.1) geregelt.
 
-22
+14
 
 916.01
 
@@ -1667,116 +1784,397 @@ Zollansatz
 je 100 kg
 brutto
 
-Ergänzender Text
+Zweckbindung
+von Zollanteilen
+
+Restliche Mittel zuhanden der allgemeinen Bundeskasse
 
 (Fr.)
 
+(Fr.)
+
+(%)
+
+für
+
+(Fr.)
+
+(%)
+
 0407. 0010
-0090
-0408. 1110
-1190
-1910
-1990
-9110
-9190
-9910
-9990
-3502. 1110
-1190
-1910
-1990
-
 50.00
-371.00
-255.00
-500.00
+0090 371.00
+0408. 1110 255.00
+1190 500.00
+1910
 79.00
-134.00
-255.00
-500.00
+1990 134.00
+9110 255.00
+9190 500.00
+9910
 79.00
-134.00
-255.00
-1596.00
+9990 134.00
+3502. 1110 255.00
+1190 1596.00
+1910
 79.00
-420.00
+1990 420.00
 
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
+39.00
+35.00
+175.00
+175.00
+39.00
+39.00
+175.00
+175.00
+39.00
+39.00
+175.00
+175.00
+39.00
+39.00
 
-6. Lebende Pflanzen
+78.0
+9.4
+68.6
+35.0
+49.4
+29.1
+68.6
+35.0
+49.4
+29.1
+68.6
+11.0
+49.4
+9.3
+
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+[1]
+
+11.00
+336.00
+80.00
+325.00
+40.00
+95.00
+80.00
+325.00
+40.00
+95.00
+80.00
+1421.00
+40.00
+381.00
+
+22.0
+90.6
+31.4
+65.0
+50.6
+70.9
+31.4
+65.0
+50.6
+70.9
+31.4
+89.0
+50.6
+90.7
+
+Ergänzender Text
+
+[1] Zugunsten Preisausgleichskasse für Eier und Eiprodukte, Art. 53 LwG
+
+6. Pflanzenschutzabgabe
 Tarifnummer
 
 Zollansatz
 je 100 kg
 brutto
 [1]
+(Fr.)
+
+0601. 1010
+1090
+2010
+2020
+2091
+2099
+0602. 1000
+2051
+2059
+2079
+2089
+3000
+4010
+4091
+4099
+9011
+9012
+9019
+9091
+9099
+0603. 1091
+0604. 1010
+9111
+9119
+
+38.10
+39.00
+1.40
+22.00
+73.00
+39.00
+6.80
+6.80
+5.20
+22.00
+19.60
+20.00
+5.20
+23.80
+23.80
+1.40
+0.20
+5.20
+22.00
+19.60
+6.00
+0.00
+0.00
+5.00
+
+Zweckbindung
+von Zollanteilen
+
+(Fr.)
+
+Restliche Mittel
+zuhanden der
+allgemeinen
+Bundeskasse
+
+Ergänzender Text
+
+(%)
+
+für
+
+(Fr.)
+
+(%)
+
+5.00 13.1
+5.00 12.8
+1.20 85.7
+5.00 22.7
+5.00
+6.8
+5.00 12.8
+6.80 100.0
+6.80 100.0
+5.00 96.2
+7.00 31.8
+5.00 25.5
+5.00 25.0
+5.00 96.2
+7.00 29.4
+5.00 21.0
+1.20 85.7
+0.00
+–
+5.00 96.2
+7.00 31.8
+5.00 25.5
+5.00 83.3
+–
+–
+–
+–
+5.00 100.0
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+–
+[2]
+[2]
+[2]
+[2]
+–
+–
+[2]
+
+33.10
+34.00
+0.20
+17.00
+68.00
+34.00
+0.00
+0.00
+0.20
+15.00
+14.60
+15.00
+0.20
+16.80
+18.80
+0.20
+–
+0.20
+15.00
+14.60
+1.00
+–
+–
+0.00
+
+86.9
+87.2
+14.3
+77.3
+93.2
+87.2
+0.0
+0.0
+3.8
+68.2
+74.5
+75.0
+3.8
+70.6
+79.0
+14.3
+–
+3.8
+68.2
+74.5
+16.7
+–
+–
+0.0
+
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+keine GEB erforderlich
+
+15
+
+916.01
+
+Tarifnummer
+
+9190
+9910
+0713. 3319
+
+Landwirtschaft
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+
+Zweckbindung
+von Zollanteilen
+
+Restliche Mittel
+zuhanden der
+allgemeinen
+Bundeskasse
 
 Ergänzender Text
 
 (Fr.)
 
-0601. 1010
-2010
-0602. 2059
-4010
-9011
-9012
-9019
-0604. 1010
-9111
-9119
-9190
-9910
-0713. 3319
+(Fr.)
 
-38.10
-1.40
-5.20
-5.20
-1.40
-0.20
-5.20
-0.00
-0.00
-5.00
+(%)
+
+für
+
+(Fr.)
+
+(%)
+
 0.00
 0.00
 0.00
 
-keine GEB erforderlich
-keine GEB erforderlich
-keine GEB erforderlich
-keine GEB erforderlich
-keine GEB erforderlich
-keine GEB erforderlich
-keine GEB erforderlich
-keine GEB erforderlich
-keine GEB erforderlich
-keine GEB erforderlich
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+
 keine GEB erforderlich
 keine GEB erforderlich
 keine GEB erforderlich
 
-[1] Vom Generaltarif abweichende Zollansätze
-
-23
-
-916.01
-
-Landwirtschaft
+[1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
+[2] Zugunsten Pflanzenschutzfonds Art. 157 LwG
 
 7. Marktordnung Obstgehölze
 Tarifnummer
@@ -1786,159 +2184,254 @@ je 100 kg
 brutto
 [1]
 
-0602. 2011
-2019
-2021
-2029
-2031
-2039
-2041
-2049
-2071
-2072
-2081
-2082
+Zweckbindung
+von Zollanteilen
 
-500.00
-500.00
-350.00
-350.00
-400.00
-400.00
-0.00
-0.00
-225.00
-90.00
-70.00
-70.00
+Restliche Mittel
+zuhanden der
+allgemeinen
+Bundeskasse
 
 Ergänzender Text
 
 (Fr.)
 
-[1] Vom Generaltarif abweichende Zollansätze
+(Fr.)
+
+(%)
+
+für
+
+(Fr.)
+
+(%)
+
+0602. 2011 1500.00
+2019 1500.00
+2021 450.00
+2029 450.00
+2031 750.00
+2039 750.00
+2041 125.00
+2049 125.00
+2071 500.00
+2072 200.00
+2081 150.00
+2082 150.00
+
+7.00
+5.00
+7.00
+5.00
+7.00
+5.00
+7.00
+5.00
+7.00
+7.00
+5.00
+5.00
+
+0.5
+0.3
+1.6
+1.1
+0.9
+0.7
+5.6
+4.0
+1.4
+3.5
+3.3
+3.3
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+
+1493.00
+1495.00
+443.00
+445.00
+743.00
+745.00
+118.00
+120.00
+493.00
+193.00
+145.00
+145.00
+
+99.5
+99.7
+98.4
+98.9
+99.1
+99.3
+94.4
+96.0
+98.6
+96.5
+96.7
+96.7
+
+[1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
+[2] Zugunsten Pflanzenschutzfonds Art. 157 LwG
 
 8. Marktordnung Schnittblumen
 Tarifnummer
+
+0603. 1039
+1041
+1049
+1051
+1061
+1069
 
 Zollansatz
 je 100 kg
 brutto
 [1]
 
-Ergänzender Text
+Zweckbindung
+von Zollanteilen
 
 (Fr.)
 
-0603. 1110
-1120
-1120
-1120
-1120
-1120
-1120
-1120
-1120
-1120
-1120
-1220
-1220
-1220
-1220
-1220
-1220
-1220
-1220
-1220
-1220
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
+(Fr.)
 
-24
-
+1200.00
 12.50
-2450.00
-1715.00 ab 01.01.2009
-1372.00 ab 01.01.2010
-1098.00 ab 01.01.2011
-878.00 ab 01.01.2012
-702.00 ab 01.01.2013
-562.00 ab 01.01.2014
-379.00 ab 01.01.2015
-196.00 ab 01.01.2016
-12.50 ab 01.01.2017
-840.00
-588.00 ab 01.01.2009
-470.00 ab 01.01.2010
-376.00 ab 01.01.2011
-301.00 ab 01.01.2012
-241.00 ab 01.01.2013
-193.00 ab 01.01.2014
-137.00 ab 01.01.2015
-81.00 ab 01.01.2016
-25.00 ab 01.01.2017
-1540.00
-1078.00 ab 01.01.2009
-862.00 ab 01.01.2010
-690.00 ab 01.01.2011
+3500.00
+25.00
+2200.00
+2200.00
+
+–
+–
+–
+5.00
+5.00
+–
+
+(%)
+
+Restliche Mittel
+zuhanden der
+allgemeinen
+Bundeskasse
+
+Ergänzender Text
+
+für
+
+(Fr.)
+
+(%)
+
+–
+–
+–
+–
+–
+–
+20.0 [2]
+0.2 [2]
+–
+–
+
+–
+–
+–
+20.00
+2195.00
+–
+
+–
+–
+–
+80.0
+99.8
+–
+
+[1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
+[2] Zugunsten Pflanzenschutzfonds Art. 157 LwG
+
+16
 
 916.01
 
 Agrareinfuhrverordnung
 
+9. Marktordnung Kartoffeln, inklusive Saatkartoffeln sowie
+Kartoffelprodukte
 Tarifnummer
 
 Zollansatz
 je 100 kg
 brutto
 [1]
-
-Ergänzender Text
-
-(Fr.)
-
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
-
-552.00 ab 01.01.2012
-442.00 ab 01.01.2013
-354.00 ab 01.01.2014
-244.00 ab 01.01.2015
-134.00 ab 01.01.2016
-25.00 ab 01.01.2017
-
-[1] Vom Generaltarif abweichende Zollansätze sind kursiv und fettgedruckt
-
-9. Marktordnung Kartoffeln, inklusive Saatkartoffeln
-sowie Kartoffelprodukte
-Tarifnummer
-
-Zollansatz
-je 100 kg
-brutto
-[1]
-
-Ergänzender Text
-
-(Fr.)
 
 0701. 1010
+1090
 9010
 2005. 2029
 2099
 
-1.40
-6.00
-785.00 Keine GEB erforderlich
-257.30 Keine GEB erforderlich
+Zweckbindung
+von Zollanteilen
 
-[1] Vom Generaltarif abweichende Zollansätze
+(Fr.)
+
+(Fr.)
+
+1.40
+44.00
+6.00
+785.00
+257.30
+
+1.20
+1.20
+
+(%)
+
+Restliche Mittel
+zuhanden der
+allgemeinen
+Bundeskasse
+für
+
+(Fr.)
+
+(%)
+
+85.7 [2]
+2.7 [2]
+
+0.20
+42.80
+
+14.3
+97.3
+
+Ergänzender Text
+
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+
+[1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
+[2] Zugunsten Pflanzenschutzfonds Art. 157 LwG
 
 10. Marktordnung Frischgemüse (2-Phasensystem)
 Tarifnummer
@@ -1951,7 +2444,22 @@ ex 0703.
 ex
 ex
 ex
+ex
+ex
+ex
 ex 0704.
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex 0705.
+ex
+ex
+ex
+ex
 ex
 ex
 ex
@@ -1969,30 +2477,60 @@ brutto
 0039
 0099
 1029
+1039
 1059
+1069
+1079
 9019
 9029
 1099
 9019
 9029
+9039
 9049
 9059
 9062
+9079
+1119
+1129
+1199
+1919
+1929
+1939
+1949
+1959
+1999
+2919
 
 600.00
 150.00
 150.00
 150.00
 250.00
+200.00
 100.00
+96.00
+96.00
 130.00
 130.00
 120.00
 100.00
 100.00
 100.00
+100.00
 120.00
 100.00
+150.00
+150.00
+150.00
+150.00
+100.00
+400.00
+400.00
+400.00
+400.00
+400.00
+200.00
 
 Ergänzender Text
 
@@ -2010,8 +2548,23 @@ bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
 
-25
+17
 
 916.01
 
@@ -2019,13 +2572,6 @@ Landwirtschaft
 
 Tarifnummer
 
-ex
-ex 0705.
-ex
-ex
-ex
-ex
-ex
 ex
 ex
 ex
@@ -2039,19 +2585,15 @@ ex
 ex
 ex
 ex
+ex
+ex
 ex 0707.
 ex
 ex 0708.
 ex
 ex
+ex
 ex 0709.
-ex
-ex
-ex
-ex
-ex
-ex
-ex
 ex
 ex
 ex
@@ -2062,28 +2604,90 @@ brutto
 [1]
 (Fr.)
 
-9079
-1119
-1129
-1199
-1919
-1929
-1939
-1949
-1999
-2919
+Ergänzender Text
+
+250.00
+250.00
+250.00
+350.00
+350.00
+100.00
+250.00
+120.00
+150.00
+100.00
+200.00
+350.00
+200.00
+150.00
+350.00
+100.00
+100.00
+250.00
+200.00
+250.00
+200.00
+480.00
+150.00
+200.00
+200.00
+10.00
+150.00
+200.00
+100.00
+150.00
+300.00
+
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+vom 4. Juli bis 9. September
+bei Vollversorgung
+bei Vollversorgung
+
+ex
+ex
+ex
+ex
+ex
+
 2929
+2939
 2949
+2959
+2969
 2979
 1019
 1029
 1039
 9019
+9029
+9039
 9049
 9059
 9069
 0019
 0029
+1019
 1029
 2049
 2099
@@ -2093,84 +2697,27 @@ brutto
 4029
 6012
 7019
+9019
 9029
 9039
 9049
+
+ex
+ex
+ex
+
 9059
 9069
 9079
 
-150.00
-150.00
-150.00
-150.00
-100.00
-400.00
-400.00
-400.00
-400.00
-200.00
-250.00
-250.00
-100.00
-250.00
-120.00
-150.00
-100.00
-200.00
-150.00
-350.00
-100.00
-100.00
-200.00
-200.00
-200.00
-480.00
-150.00
-200.00
-200.00
-10.00
-150.00
-100.00
-150.00
-300.00
 130.00
 150.00
 700.00
 
-Ergänzender Text
+bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
 
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-Vom 4. Juli bis 9. September
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
-bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
@@ -2180,7 +2727,7 @@ bei Vollversorgung
 [1] Vom Generaltarif abweichende Zollansätze sind
 kursiv und fett gedruckt
 
-26
+18
 
 916.01
 
@@ -2188,6 +2735,12 @@ Agrareinfuhrverordnung
 
 11. Marktordnung Frischobst (2-Phasensystem)
 Tarifnummer
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+(Fr.)
 
 0808. 1021
 1022
@@ -2221,22 +2774,16 @@ ex
 3020
 0809. 4012
 4013
+ex
+4014
 4015
 0809. 4092
 4093
+ex
+4094
 4095
 ex 0810. 1019
 ex 0810. 2019
-ex 0810. 2029
-0810. 9093
-9094
-0810. 9096
-
-Zollansatz
-je 100 kg
-brutto
-[1]
-(Fr.)
 
 2.00
 2.00
@@ -2263,12 +2810,20 @@ brutto
 4.00
 3.00
 3.00
+102.00
 3.00
 10.00
 10.00
+102.00
 10.00
 450.00
 400.00
+
+ex 0810. 2029
+0810. 3010
+3011
+0810. 3020
+
 300.00
 5.00
 5.00
@@ -2285,13 +2840,17 @@ bei Vollversorgung
 bei Vollversorgung
 
 bei Vollversorgung
+
 bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
+
 bei Vollversorgung
 
 [1] Vom Generaltarif abweichende Zollansätze sind
 kursiv und fett gedruckt
 
-27
+19
 
 916.01
 
@@ -2300,19 +2859,27 @@ Landwirtschaft
 12. Marktordnung Mostobst und Obstprodukte
 Tarifnummer
 
+0808. 1011
+2011
+ex 1302. 2019
+ex
+2029
+
 Zollansatz
 je 100 kg
 brutto
 [1]
 (Fr.)
 
-0808. 1011
-2011
+2.00
+2.00
+128.00
+46.80
 
 Ergänzender Text
 
-2.00
-2.00
+innerhalb des autonomen Zollkontingentes
+innerhalb des autonomen Zollkontingentes
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett
 gedruckt
@@ -2355,271 +2922,153 @@ Tarif-Nr. Zollansatz
 1008.3010
 1008.9014
 1008.9061
-1102.1051
-1102.9052
 
-28
-
-12.00
-11.00
-9.00
-4.85
-9.00
-0.35
-0.80
-8.00
-4.85
-8.00
-0.35
-0.80
-9.00
-4.85
-5.00
-5.00
-4.00
-4.00
-3.35
-28.35
-28.35
-0.95
-51.00
-0.95
-1.25
-45.90
-0.00
-0.00 *
-13.00 *
-0.25
-0.95
-28.35
-14.00
-20.00
-3.00 *
+20
 
 Tarif-Nr. Zollansatz
 [1]
 
-0508.0091
-0708.9010
-0713.1012
-0713.2011
-0713.2092
-0713.3191
-0713.3213
-0713.3312
-0713.3911
-0713.3992
-0713.4091
-0713.5014
-0713.9012
-0714.1010
-0802.2120
-0802.3120
-0813.4092
-0813.5092
-1001.1060
-1001.9060
-1002.0060
-1003.0030
-1003.0070
-1004.0031
-1005.1000
-1005.9030
-1006.2010
-1006.4010
-1007.0040
-1008.2010
-1008.3030
-1008.9033
-1008.9071
-1102.1059
-1102.9062
+16.00 0508.0091
+15.00 0708.9010
+18.00 * 0713.1012
+4.85 0713.2011
+18.00 * 0713.2092
+0.35 0713.3191
+1.70 * 0713.3213
+17.00 * 0713.3312
+4.85 0713.3911
+17.00 * 0713.3992
+0.35 0713.4091
+1.70 * 0713.5014
+18.00 * 0713.9012
+4.85 0714.1010
+10.00 0802.2120
+10.00 0802.3120
+8.00 0813.4092
+8.00 0813.5092
+3.35 1001.1040
+28.35 1001.9040
+28.35 1002.0040
+0.95 1003.0030
+51.00 1003.0070
+0.95 1004.0031
+3.50 1005.1000
+45.90 1005.9030
+10.00 1006.2010
+11.00 1006.4010
+16.00 1007.0040
+0.35 1008.2010
+0.95 1008.3030
+28.35 1008.9031
+25.00 1008.9071
 
-11.00
-8.00
-0.90
-9.00
-4.85
-8.00
-1.25
-0.80
-8.00
-4.85
-8.00
-0.35
-0.90
-15.00 *
-0.00
-0.00
-4.00
-10.00
-14.00
-14.00
+Tarif-Nr. Zollansatz
+[1]
+
+14.00 0511.9110
+18.00 * 0709.9091
+1.80 * 0713.1013
+18.00 * 0713.2012
+4.85 0713.3111
+17.00 * 0713.3192
+1.25 0713.3291
+1.70 * 0713.3313
+17.00 * 0713.3912
+4.85 0713.4011
+17.00 * 0713.4092
+0.35 0713.5091
+1.80 * 0713.9013
+23.00 0714.2010
+9.65 * 0802.2210
+6.90 * 0802.3210
+8.00 0813.5012
+15.00 0901.9011
+17.00 * 1001.1050
+17.00 * 1001.9050
+24.00 1002.0050
+11.00 * 1003.0040
+22.00 * 1003.0080
+2.50 1004.0039
+49.00 1005.9010
+16.00 * 1005.9040
+0.95 1006.2020
+3.35 1006.4020
+0.50 1008.1010
+0.95 1008.2030
+16.00 1008.3040
+24.00 1008.9032
+0.75 1101.0012
+
+Tarif-Nr. Zollansatz
+[1]
+
+0.00 0511.9911
+16.00 * 0712.9070
+1.25 0713.1091
+1.80 * 0713.2013
+17.00 * 0713.3112
+4.85 0713.3211
+17.00 * 0713.3292
+1.25 0713.3391
+1.70 * 0713.3913
+17.00 * 0713.4012
+4.85 0713.5012
+17.00 * 0713.5092
+0.35 0713.9091
+20.00 0714.9010
+13.00 0802.2220
+13.00 0802.3220
+15.00 0813.5021
+1.00 1001.1011
+1.70 * 1001.9011
+1.70 * 1002.0011
+2.40 1003.0010
+0.65 * 1003.0061
+3.30 * 1004.0010
+45.90 1004.0040
+0.85 1005.9021
+1.60 * 1006.1010
+11.00 1006.3010
+17.00 1007.0010
+0.95 1008.1030
+3.00 1008.2040
+0.50 1008.9013
+2.40 1008.9041
+22.00 * 1101.0031
+
 15.00
-8.00
-16.00
-0.90
-43.00
-15.00 *
-0.95
-3.35
-0.40 *
-0.95
-12.00
-18.00
-0.40
-18.00
-19.00
-
-Tarif-Nr. Zollansatz
-[1]
-
-0511.9110
-0709.9091
-0713.1013
-0713.2012
-0713.3111
-0713.3192
-0713.3291
-0713.3313
-0713.3912
-0713.4011
-0713.4092
-0713.5091
-0713.9013
-0714.2010
-0802.2210
-0802.3210
-0813.5012
-0901.9011
-1001.1070
-1001.9070
-1002.0070
-1003.0040
-1003.0080
-1004.0039
-1005.9010
-1005.9040
-1006.2020
-1006.4020
-1008.1010
-1008.2030
-1008.3040
-1008.9034
-1101.0051
-1102.2020
-1103.1111
-
-0.00
-15.00 *
-1.25
-0.90
-8.00
-4.85
-8.00
-1.25
-0.80
-8.00
-4.85
-8.00
+16.00 *
+18.00 *
 0.35
-0.00
-8.00
-8.00
-10.00
-0.00
-1.40
-1.40
-1.50
-0.50
-2.40
-45.90
-0.85
-1.50 *
-0.00
-0.00 *
-0.95
-0.00
-0.35
-1.80
-19.00
+1.70 *
 17.00 *
 4.85
-
-Tarif-Nr. Zollansatz
-[1]
-
-0511.9911
-0712.9070
-0713.1091
-0713.2013
-0713.3112
-0713.3211
-0713.3292
-0713.3391
-0713.3913
-0713.4012
-0713.5012
-0713.5092
-0713.9091
-0714.9010
-0802.2220
-0802.3220
-0813.5021
-1001.1011
-1001.9011
-1002.0011
-1003.0010
-1003.0061
-1004.0010
-1004.0040
-1005.9021
-1006.1010
-1006.3010
-1007.0010
-1008.1030
-1008.2040
-1008.9013
-1008.9041
-1101.0059
-1102.9013
-1103.1112
-
-11.00
-15.00 *
-9.00
-0.35
-0.80
-8.00
-4.85
-8.00
+17.00 *
 1.25
-0.80
-8.00
+1.70 *
+17.00 *
 4.85
-9.00
-0.00
-0.00
-0.00
-10.00
+18.00 *
+18.00
+9.65 *
+6.90 *
+15.00
 11.90
-40.00
-55.00
-51.50
-3.70
-42.00
-5.00
-3.75 *
+46.00
+61.00
+56.50
+5.05 *
+48.00
+14.00
+4.00 *
 0.95
 3.35
 0.95
-9.00
-0.00
-57.00
+12.00
+0.10
+62.00
 0.95
-16.00
-21.00
-19.00
+19.00 *
 
 916.01
 
@@ -2628,123 +3077,9 @@ Agrareinfuhrverordnung
 Tarif-Nr. Zollansatz
 [1]
 
-1103.1191
-1103.1911
-1103.1931
-1103.2011
-1103.2091
-1104.1911
-1104.1991
-1104.2310
-1104.2921
-1104.2991
-1104.3021
-1104.3091
-1106.1010
-1107.1013
-1107.2013
-1108.1120
-1108.1320
-1108.1912
-1108.2020
-1201.0024
-1202.1010
-1202.1026
-1202.2023
-1203.0010
-1203.0026
-1204.0023
-1205.1010
-1205.1026
-1205.1053
-1205.9010
-1205.9026
-1205.9053
-1206.0010
-1206.0026
-1206.0053
-1207.2010
-1207.2026
-1207.4023
-1207.5010
-1207.5026
-1207.9114
-1207.9921
-1207.9925
-1207.9933
-1207.9941
-1207.9945
-1207.9953
-1207.9991
-1207.9996
-1209.1010
-1209.9912
-1212.9911
-1213.0099
-1404.9010
-1501.0023
-1503.0010
-
-38.00
-38.00
-4.85
-37.00
-10.35
-37.00
-10.35
-10.35
-10.35
-10.35
-26.30
-10.35
-12.00
-3.00
-5.00
-0.00
-0.00
-5.00
-6.00
-18.90
-13.00
-0.10
-62.65
-14.00
-0.10
-50.70
-0.00
-0.10
-60.80
-0.00
-0.10
-60.80
-0.00
-0.10
-66.45
-5.00
-0.10
-72.40
-3.00
-0.10
-57.90
-12.00
-0.10
-61.70 *
-16.00
-0.10
-36.25
-18.00
-0.10
-6.00
-1.90
-14.00
-1.00
-3.00
-18.00
-15.00
-
-Tarif-Nr. Zollansatz
-[1]
-
+1102.1011
+1102.3012
+1102.9031
 1103.1192
 1103.1912
 1103.1932
@@ -2780,320 +3115,263 @@ Tarif-Nr. Zollansatz
 1206.0021
 1206.0027
 1206.0054
-1207.2021
-1207.2027
+1207.1021
+1207.1027
+1207.2024
+1207.3021
+1207.3027
 1207.4024
 1207.5021
 1207.5027
-1207.9115
-1207.9922
-1207.9926
-1207.9934
-1207.9942
-1207.9946
-1207.9954
+1207.6024
+1207.9113
+1207.9117
+1207.9924
 1207.9993
 1207.9997
 1209.2911
 1209.9991
-1212.9922
+1212.9911
 1214.1010
-1501.0012
-1502.0011
-1504.1091
-
-19.00
-21.00
-4.00 *
-19.00
-21.00
-19.00
-25.00
-20.00 *
-2.00
-24.00
-88.55
-13.00
-18.00 *
-0.00
-0.00
-10.35
-10.35
-10.35
-0.00
-0.10
-0.10
-0.10
-57.55
-0.10
-0.10
-43.45
-0.10
-0.10
-53.60
-0.10
-0.10
-53.60
-0.10
-0.10
-59.10
-0.10
-0.10
-65.15
-0.10
-0.10
-50.70
-0.10
-0.10
-54.50 *
-0.10
-0.10
-29.00
-0.10
-0.10
-12.00
-20.00
-0.00
-0.00
-0.00 *
-2.00
-0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
-1103.1310
-1103.1921
-1103.1991
-1103.2021
-1104.1210
-1104.1921
-1104.2210
-1104.2911
-1104.2931
-1104.3011
-1104.3070
-1105.1021
-1106.3010
-1107.1094
-1107.2094
-1108.1220
-1108.1420
-1108.1992
-1201.0021
-1201.0027
-1202.1023
-1202.2010
-1202.2026
-1203.0023
-1204.0010
-1204.0026
-1205.1023
-1205.1040
-1205.1056
-1205.9023
-1205.9040
-1205.9056
-1206.0023
-1206.0040
-1206.0056
-1207.2023
-1207.4010
-1207.4026
-1207.5023
-1207.9111
-1207.9116
-1207.9923
-1207.9931
-1207.9935
-1207.9943
-1207.9951
-1207.9955
-1207.9994
-1208.1010
-1209.2912
-1212.2010
-1212.9991
-1214.9011
-1501.0013
-1502.0012
-1504.2010
+29.00 1102.1031
+20.00 1102.3021
+30.00 1103.1111
+22.00 * 1103.1310
+30.00 1103.1921
+21.00 1103.1991
+22.00 * 1103.2021
+33.00 1104.1210
+22.00 * 1104.1921
+37.00 1104.2210
+21.00 * 1104.2911
+8.00 1104.2931
+33.00 1104.3011
+92.60 1104.3070
+22.50 1105.1021
+25.00 1106.3010
+10.35 1107.1094
+10.35 1107.2094
+10.35 1108.1220
+10.35 1108.1420
+10.35 1108.1992
+14.00 * 1201.0021
+0.10 1201.0027
+0.10 1202.1023
+0.10 1202.2010
+57.55 1202.2026
+0.10 1203.0023
+0.10 1204.0010
+43.45 * 1204.0026
+0.10 1205.1023
+0.10 1205.1040
+53.60 1205.1056
+0.10 1205.9023
+0.10 1205.9040
+53.60 1205.9056
+2.15 1206.0023
+2.15 1206.0040
+61.30 1206.0056
+3.60 1207.1023
+3.60 1207.2010
+21.80 1207.2026
+0.10 1207.3023
+0.10 1207.4010
+65.15 1207.4026
+0.10 1207.5023
+0.10 1207.6010
+29.00 1207.6026
+0.10 1207.9114
+0.10 1207.9921
+43.45 1207.9925
+0.10 1207.9994
+0.10 1208.1010
+14.00 1209.2912
+24.00 1212.1091
+17.00 1212.9991
+11.00 1214.9011
 
-4.85
-10.35
-10.35
+Tarif-Nr. Zollansatz
+[1]
+
+26.00 1102.2012
+20.00 1102.9012
+4.85 1103.1112
+4.85 1103.1320
+10.35 1103.1922
+10.35 1103.1993
+38.00 1103.2022
+10.35 1104.1220
+10.35 1104.1922
+10.35 1104.2230
+37.00 1104.2912
+10.35 1104.2933
+80.25 1104.3012
+22.00 1104.3081
+17.00 1105.2021
+22.00 1107.1011
+17.00 * 1107.2011
+19.00 * 1108.1110
+0.00 * 1108.1310
+3.00 1108.1911
+5.00 1108.2010
+0.10 1201.0023
+0.10 1201.0091
+51.70 1202.1024
+19.00 1202.2021
+0.10 1202.2027
+83.95 1203.0024
+4.00 1204.0021
+0.10 * 1204.0027
+53.60 1205.1024
+6.00 1205.1051
+0.10 1205.1057
+53.60 1205.9024
+6.00 1205.9051
+0.10 1205.9057
+60.90 1206.0024
+2.50 1206.0041
+2.10 1206.0057
+64.35 1207.1024
+6.00 1207.2021
+0.10 1207.2027
+65.15 1207.3024
+15.00 1207.4021
+0.10 1207.4027
+29.00 1207.5024
+6.00 1207.6021
+0.10 1207.6027
+57.90 1207.9115
+13.00 1207.9922
+0.10 1207.9926
+72.80 1207.9995
+16.00 * 1208.9010
+1.40 1209.9911
+0.00 1212.2010
+19.00 1213.0091
+0.00 * 1214.9019
+
+Tarif-Nr. Zollansatz
+[1]
+
+18.00 * 1102.2021
+27.00 1102.9021
+22.00 * 1103.1191
+21.00 * 1103.1911
+27.00 1103.1931
+33.00 1103.2011
+30.00 1103.2091
+30.00 1104.1911
+30.00 * 1104.1991
+27.00 1104.2310
+21.00 * 1104.2921
+30.00 * 1104.2991
+74.10 1104.3021
+22.00 1104.3091
+18.00 1106.1010
+1.85 1107.1013
+1.85 1107.2013
+10.35 1108.1120
+6.35 1108.1320
+6.35 1108.1912
+10.35 1108.2020
+24.70 1201.0024
+1.40 * 1202.1010
+44.35 1202.1026
+0.10 1202.2023
+0.10 1203.0010
+78.15 1203.0026
+0.10 * 1204.0023
+0.10 * 1205.1010
+46.35 1205.1026
+0.10 1205.1053
+0.10 1205.9010
+46.35 1205.9026
+0.10 1205.9053
+0.10 1206.0010
+52.30 1206.0026
+2.30 1206.0053
+2.30 1207.1010
+57.40 1207.1026
+0.10 1207.2023
+0.10 1207.3010
+57.90 1207.3026
+0.10 1207.4023
+0.10 1207.5010
+21.80 1207.5026
+0.10 1207.6023
+0.10 1207.9111
+50.70 1207.9116
+0.10 1207.9923
+0.10 1207.9991
+65.55 1207.9996
+16.00 * 1209.1010
+22.00 1209.9912
+8.00 1212.9110
+0.00 1213.0099
+9.00 1404.9010
+
+18.00 *
+30.00
 38.00
-10.35
-10.35
+38.00
+4.85
+37.00
 10.35
 37.00
 10.35
-75.30
-13.00
-10.00
-16.00
-4.00
-6.00
+10.35
+10.35
+10.35
+34.60
+10.35
+22.00
+16.00 *
+18.00 *
+2.00 *
 0.00
-3.00
 5.00
+6.00
+18.90
+17.00
 0.10
+62.65
+15.00
 0.10
-51.70
-14.00
+50.70 *
+6.00
 0.10
-83.95
-0.00
+60.80
+6.00
 0.10
-53.60
-0.00
-0.10
-53.60
-0.00
-0.10
-59.10
-3.00
-0.10
+60.80
+2.00 *
+1.90
+68.45
+9.00
+3.30
 29.00
-14.00
+17.00
 0.10
-29.00
-12.00
+72.40
+4.00
+0.10
+36.25
+13.00
 0.10
 50.70
-8.00
-0.65 *
-65.15
-5.00
-0.10
-72.80
-0.00
-1.20
-6.00
-14.00
-2.00
-0.00 *
-1.00 *
-0.00
-
-Tarif-Nr. Zollansatz
-[1]
-
-1103.1320
-1103.1922
-1103.1993
-1103.2022
-1104.1220
-1104.1922
-1104.2230
-1104.2912
-1104.2933
-1104.3012
-1104.3081
-1105.2021
-1107.1011
-1107.2011
-1108.1110
-1108.1310
-1108.1911
-1108.2010
-1201.0023
-1201.0091
-1202.1024
-1202.2021
-1202.2027
-1203.0024
-1204.0021
-1204.0027
-1205.1024
-1205.1051
-1205.1057
-1205.9024
-1205.9051
-1205.9057
-1206.0024
-1206.0041
-1206.0057
-1207.2024
-1207.4021
-1207.4027
-1207.5024
-1207.9113
-1207.9117
-1207.9924
-1207.9932
-1207.9936
-1207.9944
-1207.9952
-1207.9956
-1207.9995
-1208.9010
-1209.9911
-1212.9110
-1213.0091
-1214.9019
-1501.0022
-1502.0019
-1504.3010
-
-20.00 *
-18.00
-21.00
-21.00
-21.00
-24.00
-21.00
-18.00
-24.00
-68.70
-13.00
-12.00
-0.00
-0.00
-10.35
-6.35
-6.35
-10.35
-24.70
-0.00
-44.35
-0.10
-0.10
-78.15
-0.10
-0.10
-46.35
-0.10
-0.10
-46.35
-0.10
-0.10
-50.25
-0.10
-0.10
-21.80
-0.10
-0.10
-21.80
-0.10
-0.10
-43.45
-0.70 *
-0.70 *
-57.90
-0.10
-0.10
-65.55
-0.00
 19.00
-10.00
-0.00
-0.00
-2.00
-1.00 *
-0.00
+0.10
+9.00
+2.20
+13.00
+6.00
+8.00
 
-29
+21
 
 916.01
 
@@ -3102,63 +3380,9 @@ Landwirtschaft
 Tarif-Nr. Zollansatz
 [1]
 
-1505.0011
-1506.0019
-1508.1010
-1509.9010
-1511.9091
-1512.2110
-1513.1991
-1514.1110
-1515.1110
-1515.3010
-1515.9021
-1516.2010
-1518.0081
-1702.4011
-1802.0010
-2102.2021
-2301.2010
-2302.4091
-2303.1018
-2305.0010
-2306.4110
-2306.9011
-2308.0040
-2309.9041
-3505.1010
-3823.1210
-
-0.00
-15.00
-0.00
-15.00
-0.00
-0.00
-0.00
-0.00
-0.00
-34.00
-34.00
-4.00 *
-15.00
-0.00
-3.00
-0.00
-0.00
-8.00
-0.00
-7.00
-1.00
-13.00
-12.00
-0.00
-0.00
-11.00
-
-Tarif-Nr. Zollansatz
-[1]
-
+1501.0012
+1502.0011
+1504.1091
 1505.0091
 1507.1010
 1508.9011
@@ -3168,71 +3392,15 @@ Tarif-Nr. Zollansatz
 1513.2110
 1514.1910
 1515.1910
-1515.5011
-1515.9031
+1515.4010
+1515.9021
 1517.1010
-1518.0093
+1518.0098
 1702.6022
 1905.9021
 2103.3011
 2302.1010
-2302.5010
-2303.2010
-2306.1010
-2306.4910
-2306.9021
-2308.0050
-2309.9081
-3505.2010
-3823.1910
-
-15.00
-0.00
-38.00
-0.00
-0.00
-15.00
-0.00
-16.00
-34.00
-0.00
-34.00
-9.00
-11.00 *
-0.00
-0.00
-14.00
-8.00
-8.00
-5.00
-1.00
-1.00
-2.00
-7.00
-167.40 *
-18.00
-0.00
-
-Tarif-Nr. Zollansatz
-[1]
-
-1506.0011
-1507.9011
-1508.9091
-1511.1010
-1512.1911
-1513.1110
-1513.2911
-1514.9110
-1515.2110
-1515.5020
-1515.9091
-1517.9010
-1702.3021
-1702.9011
-2102.1091
-2301.1011
-2302.3020
+2302.3022
 2303.1011
 2303.3010
 2306.2010
@@ -3240,96 +3408,143 @@ Tarif-Nr. Zollansatz
 2308.0020
 2308.0060
 2309.9082
-3809.1010
-
-0.00
-38.00
-18.00
-0.00
-26.00
-0.00
-25.00
-0.00
-0.00
-34.00
-34.00
-10.00 *
-0.00
-0.00
-0.00
-23.00
-8.00
-0.00
-0.00
-0.00
-0.00
-6.00
-10.00 *
-10.15 *
-24.00
-
-[1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
-
-30
+3506.9910
+3823.1910
 
 Tarif-Nr. Zollansatz
 [1]
 
-1506.0012
-1507.9091
-1509.1010
-1511.9011
-1512.1991
-1513.1911
-1513.2991
-1514.9910
-1515.2910
-1515.9011
-1516.1010
-1518.0011
-1702.3033
-1703.9091
-2102.2011
-2301.1019
-2302.4030
-2303.1012
-2304.0010
-2306.3010
-2306.6010
-2308.0030
-2309.9011
-2309.9089
-3823.1110
+0.00 1501.0013
+0.00 1502.0012
+0.00 1504.2010
+19.00 1506.0011
+0.00 1507.9011
+40.00 1508.9091
+0.00 1511.1010
+0.00 1512.1911
+16.00 1513.1110
+0.00 1513.2911
+16.00 1514.9110
+40.00 1515.2110
+0.00 1515.5011
+0.00 1515.9091
+9.00 1517.9010
+23.00 1702.3021
+0.00 1702.9011
+0.00 2102.1091
+18.00 2301.1011
+15.00 * 2302.2011
+15.00 * 2302.4021
+0.00 2303.1012
+26.00 2304.0010
+12.00 * 2306.3010
+11.00 2306.6010
+17.00 2308.0030
+10.00 2309.9011
+20.00 2309.9089
+25.00 3809.1010
+14.00 3824.1010
 
+Tarif-Nr. Zollansatz
+[1]
+
+21.00 1501.0022
+0.00 1502.0019
+0.00 1504.3010
+0.00 1506.0012
+45.00 1507.9091
+16.00 1509.1010
+0.00 1511.9011
+26.00 1512.1991
+0.00 1513.1911
+28.00 1513.2991
+0.00 1514.9910
+0.00 1515.2910
+0.00 1515.5020
+40.00 1516.1010
+15.00 1518.0011
+0.00 1702.3033
+0.00 1703.9091
+0.00 2102.2011
+27.00 2301.1019
+17.00 2302.2019
+15.00 * 2302.4022
+23.00 2303.1018
+11.00 * 2305.0010
+17.00 2306.4110
+19.00 2306.7010
+5.00 2308.0040
+20.00 2309.9041
+20.00 3505.1010
+31.00 3823.1110
+28.00 3824.9091
+
+Tarif-Nr. Zollansatz
+[1]
+
+0.00 1501.0023
+21.00 1503.0010
+0.00 1505.0011
+13.00 1506.0019
+21.00 1508.1010
+0.00 1509.9010
+26.00 1511.9091
+2.00 1512.2110
+28.50 1513.1991
+16.00 1514.1110
+16.00 1515.1110
+40.00 1515.3010
+40.00 1515.9011
+17.00 1516.2010
+32.00 1518.0081
+0.00 1702.4011
+8.00 1802.0010
+0.00 2102.2021
+27.00 2301.2010
+17.00 2302.3021
+15.00 * 2302.5010
+0.00 2303.2010
+10.00 2306.1010
+12.00 2306.4910
+16.00 2306.9010
+14.00 2308.0050
+0.00 2309.9081
+0.00 * 3505.2010
+17.00 3823.1210
+28.00 3825.9010
+
+21.00
+20.00
 0.00
-9.00
-0.00
-0.00 *
-2.00
-25.00
-15.00
-15.00
 34.00
 0.00
-17.00
+16.00
+4.00
+0.00
+16.50
 0.00
 0.00
-5.00
 0.00
-24.00
+0.00
+27.00
+16.00
+0.00
+0.00
+0.00
+0.00
+15.00 *
+15.00 *
+16.00
+1.00
 12.00
-14.00 *
-0.00
-4.00 *
-14.00 *
-0.00
-10.15 *
-10.15 *
-0.00
+2.00
+11.00
+162.00
+25.00
+17.00
+26.00
 
-916.01
-
-Agrareinfuhrverordnung
+[1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
 
 13.2 Für folgende Tarifnummern ist keine GEB erforderlich
 0713.1012
@@ -3339,23 +3554,20 @@ Agrareinfuhrverordnung
 0713.3913
 0713.4092
 0713.9012
-1001.1070
-1002.0070
-1003.0080
-1005.9010
-1006.2010
-1007.0040
-1008.2040
-1008.9034
-1103.1191
-1103.1931
-1103.2091
-1104.1991
-1104.2921
-1107.1011
-1108.1110
-1108.1911
-1209.2912
+1001.1050
+1002.0050
+1004.0020
+1006.1010
+1007.0010
+1008.2010
+1008.9014
+1103.1111
+1103.1921
+1103.2021
+1104.1921
+1104.2911
+
+22
 
 0713.1013
 0713.2092
@@ -3366,8 +3578,27 @@ Agrareinfuhrverordnung
 0713.9013
 1001.9021
 1003.0020
-1004.0020
-1005.9040
+1004.0050
+1006.2010
+1007.0040
+1008.2040
+1008.9032
+1103.1191
+1103.1931
+1103.2091
+1104.1991
+1104.2921
+
+0713.1092
+0713.3112
+0713.3213
+0713.3392
+0713.4012
+0713.5014
+0713.9092
+1001.9050
+1003.0040
+1005.9010
 1006.3010
 1008.1010
 1008.3010
@@ -3377,35 +3608,6 @@ Agrareinfuhrverordnung
 1104.1210
 1104.2210
 1104.2931
-1107.1091
-1108.1210
-1108.1991
-1209.9912
-
-0713.1092
-0713.3112
-0713.3213
-0713.3392
-0713.4012
-0713.5014
-0713.9092
-1001.9070
-1003.0040
-1004.0039
-1005.9029
-1006.4010
-1008.1040
-1008.3040
-1008.9071
-1103.1911
-1103.2011
-1104.1911
-1104.2310
-1104.2991
-1107.2011
-1108.1310
-1108.2010
-1213.0091
 
 0713.2012
 0713.3113
@@ -3415,85 +3617,192 @@ Agrareinfuhrverordnung
 0713.5092
 1001.1021
 1002.0021
-1003.0069
-1004.0050
-1006.1010
-1007.0010
-1008.2010
-1008.9014
-1103.1111
-1103.1921
-1103.2021
-1104.1921
-1104.2911
+1003.0080
+1005.9040
+1006.4010
+1008.1040
+1008.3040
+1008.9071
+1103.1911
+1103.2011
+1104.1911
+1104.2310
+1104.2991
+
+916.01
+
+Agrareinfuhrverordnung
+
 1104.3091
 1107.2091
 1108.1410
 1201.0091
 1214.9011
 
-31
+1107.1011
+1108.1110
+1108.1911
+1209.2912
+
+1107.1091
+1108.1210
+1108.1991
+1209.9912
+
+1107.2011
+1108.1310
+1108.2010
+1213.0091
+
+14. Marktordnung Getreide zur menschlichen Ernährung
+Tarifnummer
+
+1001. 1031
+9031
+1002. 0031
+1007. 0021
+1008. 1021
+2021
+9021
+9051
+1104. 2220
+2922
+2932
+3089
+1201. 0099
+1202. 1099
+1202. 2099
+1203. 0090
+1204. 0099
+1205. 0031,
+9031
+1205. 0039,
+9039
+1205. 0061,
+9061
+1205. 0069,
+9069
+1206. 0031
+1206. 0039
+1206. 0061
+1206. 0069
+1207. 1091
+1207. 1099
+1207. 2091
+1207. 2099
+1207. 3091
+1207. 3099
+1207. 4091
+1207. 4099
+1207. 5091
+1207. 5099
+1207. 6091
+1207. 6099
+1207. 9118
+1207. 9119
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+(Fr.)
+
+Ergänzender Text
+
+1.00
+29.30
+29.30
+29.30
+29.30
+29.30
+29.30
+29.30
+148.00
+148.00
+148.00
+148.00
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+GEB nur für Saatgut erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+
+–.10
+
+GEB nur für Saatgut erforderlich
+
+–.10
+
+Keine GEB erforderlich
+
+–.10
+
+GEB nur für Saatgut erforderlich
+
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+–.10
+
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+
+23
 
 916.01
 
 Landwirtschaft
 
-14. Marktordnung Getreide zur menschlichen Ernährung
 Tarifnummer
 
-1001. 1032
-9032
-1002. 0032
-1007. 0021
-1008. 1021
-2021
-9022
-9051
-1101. 0043
-0048
-1102. 1049
-2010
-9011
-9051
-9061
-1103. 1119
-1199
-1390
-1919
-1929
-1939
-1992
-1999
-2019
-2029
-2099
-1104. 1290
-1919
-1929
-1992
-1999
-2220
-2390
-2913
-2918
-2922
-2932
-2992
-2999
-3089
-1107. 1012
-1092
-1093
-2012
-2092
-2093
-2099
-1201. 0099
-1202. 1099
-1202. 2099
-1203. 0090
-
-32
+1207.
+1207.
+1207.
+1207.
+1212.
+1212.
 
 Zollansatz
 je 100 kg
@@ -3501,212 +3810,22 @@ brutto
 [1]
 (Fr.)
 
-1.00
-23.30
-23.30
-23.30
-23.30
-23.30
-23.30
-23.30
-85.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-73.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-65.00
-–.10
-–.10
-–.10
-–.10
-
-Ergänzender Text
-
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-GEB nur für Saatgut erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-
-916.01
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-Zollansatz
-je 100 kg
-brutto
-[1]
-(Fr.)
-
-Ergänzender Text
-
-1204. 0099
-1205. 1031,
-9031
-1039,
-9039
-1061,
-9061
-1069,
-9069
-
-–.10
-–.10
-
-Keine GEB erforderlich
-Keine GEB erforderlich
-
-–.10
-
-GEB nur für Saatgut erforderlich
-
-–.10
-
-Keine GEB erforderlich
-
-–.10
-
-GEB nur für Saatgut erforderlich
-
-1206. 0031
-0039
-0061
-0069
-1207. 2091
-2099
-4091
-4099
-5091
-5099
-9118
-9119
 9927
 9929
-9937
-9939
-9947
-9949
-9957
-9959
 9998
 9999
-1212. 9190
+9190
 9919
 
 –.10
 –.10
 –.10
 –.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
-–.10
 frei
 frei
 
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
+Ergänzender Text
+
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -3716,12 +3835,6 @@ Keine GEB erforderlich
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
-
-33
-
-916.01
-
-Landwirtschaft
 
 15. Marktordnung Speiseöle und -fette
 Tarifnummer
@@ -3758,27 +3871,8 @@ Tarifnummer
 9099
 1509 1091
 1099
-9091
-9099
-1510 0091
-0099
-1511 1090
-9018
-9019
-9098
-9099
-1512 1190
-1918
-1919
-1998
-1999
-2190
-2991
-2999
-1513 1190
-1918
 
-34
+24
 
 Zollansatz
 je 100 kg
@@ -3818,25 +3912,6 @@ brutto
 155.20
 101.20
 144.00
-101.20
-144.00
-134.70
-144.00
-123.20
-168.00
-178.20
-145.00
-155.20
-133.70
-168.00
-178.20
-145.00
-155.20
-133.70
-145.00
-155.20
-128.50
-168.00
 
 Ergänzender Text
 
@@ -3846,13 +3921,16 @@ Agrareinfuhrverordnung
 
 Tarifnummer
 
+1510
+1511
+
+1512
+
+1513
+
 1514
 
 1515
-
-1516
-
-1517
 
 Zollansatz
 je 100 kg
@@ -3860,6 +3938,25 @@ brutto
 [1]
 (Fr.)
 
+9091
+9099
+0091
+0099
+1090
+9018
+9019
+9098
+9099
+1190
+1918
+1919
+1998
+1999
+2190
+2991
+2999
+1190
+1918
 1919
 1998
 1999
@@ -3882,6 +3979,8 @@ brutto
 2999
 3091
 3099
+4091
+4099
 5019
 5091
 5099
@@ -3890,32 +3989,30 @@ brutto
 9019
 9028
 9029
-9038
-9039
 9098
 9099
-1091
-1099
-2092
-2093
-2097
-2098
-1063
-1068
-1073
-1078
-1083
-1088
-1093
-1098
-9020
-9063
-9068
-9071
-9079
 
 Ergänzender Text
 
+101.20
+144.00
+134.70
+144.00
+123.20
+168.00
+178.20
+145.00
+155.20
+133.70
+168.00
+178.20
+145.00
+155.20
+133.70
+145.00
+155.20
+128.50
+168.00
 178.20
 163.00
 170.40
@@ -3935,6 +4032,8 @@ Ergänzender Text
 155.20
 145.00
 155.20
+145.00
+155.20
 133.70
 145.00
 155.20
@@ -3945,8 +4044,43 @@ Ergänzender Text
 155.20
 145.00
 155.20
-145.00
-155.20
+
+25
+
+916.01
+
+Landwirtschaft
+
+Tarifnummer
+
+1516
+
+1517
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+(Fr.)
+
+1091
+1099
+2091
+2099
+1061
+1069
+1071
+1079
+1081
+1089
+1091
+1099
+9061
+9069
+9071
+9079
+9081
+
 168.00
 178.20
 168.00
@@ -3959,52 +4093,26 @@ Ergänzender Text
 108.70
 83.25
 85.80
-1.00
 245.05
 244.40
 225.50
 239.00
+204.20
 
-35
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Zollansatz
-je 100 kg
-brutto
-[1]
-(Fr.)
-
-9081
 9089
 9091
 9099
 
-Ergänzender Text
-
-204.20
 216.10
 183.00
 193.20
+
+Ergänzender Text
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
 
 16. Marktordnung Sämereien
 Tarifnummer
-
-ex
-
-Zollansatz
-je 100 kg
-brutto
-[1]
-(Fr.)
-
-Ergänzender Text
 
 0713. 5015
 5018
@@ -4014,10 +4122,18 @@ Ergänzender Text
 2300
 2400
 2500
+2600
 2919
-2960
 2970
 2980
+ex
+9100
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+(Fr.)
 
 0.00
 0.00
@@ -4031,30 +4147,27 @@ Ergänzender Text
 0.00
 0.50
 0.00
-
-Keine GEB erforderlich
-Keine GEB erforderlich
-
-9100
-
 0.00
 
+Ergänzender Text
+
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
 GEB erforderlich für Samen von Tomaten sowie von
 Zichorien der Typengruppe Radicchio rosso der Art
 Cichorium intybus L. Partim
 
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
 
-36
+26
 
 916.01
 
@@ -4063,18 +4176,11 @@ Agrareinfuhrverordnung
 17. Marktordnung Zucker
 Tarifnummer
 
-1701.
-
-1702.
-
-[1]
-
-1100
+1701. 1100
 1200
-9110
 9991
 9999
-3029
+1702. 3029
 3032
 3038
 3042
@@ -4092,31 +4198,31 @@ Tarifnummer
 9038
 
 Zollansatz
-je 100 kg brutto
+je 100 kg
+brutto
 [1]
 (Fr.)
 
-17.00
-17.00
+47.00
+47.00
 18.70
-18.70
-17.00
-7.60
+47.00
+14.00
 61.00
-10.10
-21.10
-7.70
+18.70
+39.00
+10.00
 61.00
-21.10
-17.00
-3.30
-10.10
+39.00
+47.00
+25.70
 18.70
 18.70
-8.60
-0.70
-10.00
-10.00
+18.70
+29.35
+14.80
+10.—
+10.—
 
 Ergänzender Text
 
@@ -4133,50 +4239,378 @@ Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
-Keine GEB erforderlich
 
-Vom Generaltarif abweichende Zollansätze sind kursiv
-und fett gedruckt
+[1] Vom Generaltarif abweichende Zollansätze sind
+kursiv und fett gedruckt
 
 18. Marktordnung Wein, Traubensaft und -most
 Tarifnummer
 
+2009. 6111
+
 Zollansatz
 je 100 kg
 brutto
 [1]
 
-Ergänzender Text
-
-(Fr.)
-(je hl)
-
-2009. 6119
-6129
-
-347.00
-394.00
+Zweckbindung
+von Zollanteilen
 (je 100 kg brutto)
 
-6990
-9030
+(Fr.)
 
-782.00
-782.00
+(Fr.)
 
-2202. 9019
-9049
+34.00
 
-430.00
-354.00
+(%)
+
+Restliche Mittel zuhanden der allgemeinen Bundeskasse
+für
+
+(Fr.)
+
+(%)
+
+3.40
+
+10.0 [2]
+
+30.60
+
+90.0
+
+34.70
+
+10.0 [2]
+
+312.30
+
+90.0
+
+5.00
+
+10.0 [2]
+
+45.00
+
+90.0
+
+39.40
+
+10.0 [2]
+
+354.60
+
+90.0
+
+10.00
+78.20
+
+10.0 [2]
+10.0 [2]
+
+90.00
+703.80
+
+90.0
+90.0
+
+Ergänzender Text
 
 (je hl)
 
-37
+6119
+
+347.00
+(je 100 kg
+brutto)
+
+6122
+
+50.00
+(je hl)
+
+6129
+
+394.00
+(je 100 kg
+brutto)
+
+6910
+6990
+
+100.00
+782.00
+
+27
 
 916.01
 
+Tarifnummer
+
+9030
+
 Landwirtschaft
+
+Zollansatz
+je 100 kg
+brutto
+[1]
+
+Zweckbindung
+von Zollanteilen
+(je 100 kg brutto)
+
+(Fr.)
+
+(Fr.)
+
+782.00
+
+(%)
+
+Restliche Mittel zuhanden der allgemeinen Bundeskasse
+für
+
+(Fr.)
+
+(%)
+
+78.20
+
+10.0 [2]
+
+703.80
+
+90.0
+
+5.00
+
+10.0 [2]
+
+45.00
+
+90.0
+
+43.00
+
+10.0 [2]
+
+387.00
+
+90.0
+
+3.60
+
+10.0 [2]
+
+32.40
+
+90.0
+
+35.40
+
+10.0 [2]
+
+318.60
+
+90.0
+
+9.10
+5.00
+
+10.0 [2]
+10.0 [2]
+
+81.90
+45.00
+
+90.0
+90.0
+
+30.00
+
+10.0 [2]
+
+270.00
+
+90.0
+
+3.40
+
+10.0 [2]
+
+30.60
+
+90.0
+
+24.20
+
+10.0 [2]
+
+217.80
+
+90.0
+
+5.00
+
+10.0 [2]
+
+45.00
+
+90.0
+
+24.50
+
+10.0 [2]
+
+220.50
+
+90.0
+
+2.50
+4.60
+3.40
+
+10.0 [2]
+10.0 [2]
+10.0 [2]
+
+22.50
+41.40
+30.60
+
+90.0
+90.0
+90.0
+
+32.70
+
+10.0 [2]
+
+294.30
+
+90.0
+
+4.20
+3.40
+
+10.0 [2]
+10.0 [2]
+
+37.80
+30.60
+
+90.0
+90.0
+
+10.80
+
+10.0 [2]
+
+97.20
+
+90.0
+
+(je 100 kg
+brutto)
+
+2202. 9018
+
+50.00
+(je hl)
+
+9019
+
+430.00
+(je 100 kg
+brutto)
+
+9041
+
+36.00
+(je hl)
+
+9049
+
+354.00
+(je 100 kg
+brutto)
+
+2204. 1000
+2121
+
+91.00
+50.00
+
+2129
+
+300.00
+
+(je hl)
+(je 100 kg
+brutto)
+
+2131
+
+34.00
+(je hl)
+
+2139
+
+242.00
+(je 100 kg
+brutto)
+
+2141
+
+50.00
+(je hl)
+
+2149
+
+245.00
+(je 100 kg
+brutto)
+
+2150
+2921
+2922
+
+25.00
+46.00
+34.00
+
+2929
+
+327.00
+
+(je hl)
+(je 100 kg
+brutto)
+
+2931
+2932
+
+42.00
+34.00
+
+2939
+
+108.00
+
+(je hl)
+(je 100 kg
+brutto)
+
+28
+
+Ergänzender Text
+
+916.01
+
+Agrareinfuhrverordnung
 
 Tarifnummer
 
@@ -4185,42 +4619,67 @@ je 100 kg
 brutto
 [1]
 
-Ergänzender Text
+Zweckbindung
+von Zollanteilen
+(je 100 kg brutto)
 
 (Fr.)
-(je hl)
 
-2204. 2129
-2139
-2149
-2150
-2929
-2939
-
-300.00
-242.00
-245.00
-25.00 Keine GEB erforderlich [2]
-327.00
-108.00
-(je 100 kg brutto)
+(Fr.)
 
 2941
 2942
+2950
 
 29.00
 29.00
+25.50
 
 3000
 
-34.00 keine GEB erforderlich
+34.00
+
+(%)
+
+Restliche Mittel zuhanden der allgemeinen Bundeskasse
+für
+
+(Fr.)
+
+(%)
+
+2.90
+2.90
+2.55
+
+10.0 [2]
+10.0 [2]
+10.0 [2]
+
+26.10
+26.10
+22.95
+
+90.0
+90.0
+90.0
+
+3.40
+
+10.0 [2]
+
+30.60
+
+90.0
+
+Ergänzender Text
 
 (je hl)
 
-[1] Vom Generaltarif abweichende Zollansätze sind kursiv
-und fett gedruckt
-[2] Ausgenommen Portwein im Rahmen des präferenziellen
-Zollkontingents Nr. 115
+keine GEB erforderlich
+
+[1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
+[2] Zugunsten Rebbaufonds Art. 66 LwG
 
 19. Zubereitungen der für die Tierfütterung verwendeten Art
 Tarifnummer
@@ -4249,114 +4708,82 @@ keine GEB erforderlich
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
-38
-
-916.01
-
-Agrareinfuhrverordnung
-
 20. Marktordnung Kasein
 Tarifnummer
+
+3501. 9090
 
 Zollansatz
 je 100 kg
 brutto
+[1]
 (Fr.)
-
-3501. 1010
-
-[1]
-
-1090
-
-[1]
-
-9011
-9019
-9091
-9099
-
-4.–
-[1]
-
-909.–
-[1]
 
 Ergänzender Text
 
-Für anderes als Säurekasein keine GEB
-erforderlich
-Für anderes als Säurekasein keine GEB
-erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
+10.00
 
-[1] Der Zollansatz ist in der Verordnung des EFD
-über die anwendbaren beweglichen Teilbeträge
-bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR 632.111.722.1) geregelt.
+[1] Vom Generaltarif abweichende Zollansätze sind
+kursiv und fett gedruckt
 
-39
+29
 
 916.01
 
 Landwirtschaft
 
-Anhang 255
+Anhang 220
 (Art. 6)
 
 Schwellenpreise je Produktegruppe
-Zolltarifnummer56 Warenbezeichnung
+Zolltarifnummer
+
+Warenbezeichnung
 
 Schwellenpreis Gültig für folgende Tariflinien
 Fr. je 100 kg
 
 0713.1011
 
-Erbsen, ganz, unbearbeitet,
-zu Futterzwecken.
+Erbsen, ganz, unbearbeitet, zu Futterzwecken.
 
-43.00
+49.00
 
 1003.0010
 
 Gerste, zur Aussaat
 
-87.00
+95.00
 
 1003.0070
 
 Gerste, zu Futterzwecken
 
-40.00
+46.00
 
 1201.0010
 
 Sojabohnen, zu Futterzwecken
 
-56.00
+61.00
 
 1214.1010
 
-Mehl und Agglomerate in Form
-von Pellets, von Luzerne,
-zu Futterzwecken
+Mehl und Agglomerate in Form von
+Pellets, von Luzerne, zu Futterzwecken
 
-35.00
+38.00
 
 1501.0012
 
 Schweinefett (einschliesslich
-Schweineschmalz), roh,
-zu Futterzwecken
+Schweineschmalz), roh, zu Futterzwecken
 Glucose, chemisch rein, fest,
 zu Futterzwecken
-nichtlebende Hefen,
-zu Futterzwecken
+nichtlebende Hefen, zu Futterzwecken
 Kartoffelprotein, zu Futterzwecken
 
-66.00
+72.00
 
 1702.3021
 2102.2011
@@ -4365,22 +4792,20 @@ Kartoffelprotein, zu Futterzwecken
 2304.0010
 3505.1010
 
-55
-56
+20
 
-40
+30
 
-Sojaschrot/-kuchen,
-zu Futterzwecken
+Sojaschrot/-kuchen, zu Futterzwecken
 Dextrine und andere modifizierte
 Stärke, zu Futterzwecken
 
-44.00
-54.00
-65.00
+49.00
+60.00
+76.00
 
-47.00
-45.00
+53.00
+50.00
 
 0708.9010–0813.5092
 ohne 0709.9091 und
@@ -4392,70 +4817,55 @@ ohne 0709.9091 und
 0709.9091 und
 0712.9070 sowie
 1001.1021–1008.9071
-1201.0010–1208.9010
+1201.0010 – 1208.9010
 und 2103.3011
 0901.9011 und
-1209.1010–1404.9010
+1209.1010-1404.9010
 sowie 1802.0010 und
-2308.0020–0060
-1501.0012–1518.0093,
+2308.0020-0060
+1501.0012–1518.0098,
 3823.1110–1910
-1702.3021–9011 und
-1703.9091
-2102.1091–2021
+1702.3021–1702.9011
+und 1703.9091
+2102.1091–2102.2021
 0505.9011–0511.9919,
 2301.1011–2010,
 2303.1011–3010 und
-2309.9041
+2309.9011–9089
 2304.0010–2306.9010
-1101.0051–1108.2020,
-1905.9021,
-2302.1010–5010,
-3505.1010–3809.1010
+1101.0012-1108.2020,
+1905.9021, 2302.10105010, 3505.10103809.1010, 3824.1010,
+9091 und 3825.9010
 
-Fassung gemäss Ziff. I Abs. 2 der V vom 8. Nov. 2006, in Kraft seit 1. Juli 2007
-(AS 2006 4845).
-SR 632.10 Anhang
+Fassung gemäss Ziff. I Abs. 1 der V vom 10. Jan. 2001 (AS 2001 299). Bereinigt gemäss
+Anhang Ziff. 14 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
+
+916.01
 
 Agrareinfuhrverordnung
 
-916.01
-Anhang 357
+Anhang 321
 (Art. 7)
 
 Importrichtwerte für Futtermittel
-Zolltarifnummer58 Warenbezeichnung
+Zolltarifnummer
 
-0505.
-0508.
-0511.
-
-0708.
-0709.
-0712.
-0713.
-
-0714.
-
-0802.
-
-57
-58
-59
+Warenbezeichnung
 
 Fr. je 100 kg
 
+0505.
 9011
 
 Federnmehl
 
-66.00
+73.00
 
 0091
 
 Garnelenschalen
 
-52.00
+57.00
 
 9110
 9911
@@ -4465,27 +4875,27 @@ Kleinfische
 Tierblutmehl
 Andere
 
-64.00
+71.00
+76.00
 69.00
-62.00
 
 9010
 
 Guarbohnen
 
-42.00
+48.00
 
 9091
 
 Zuckermais frisch oder gekühlt
 
-42.00
+48.00
 
 9070
 
 Zuckermais getrocknet
 
-42.00
+48.00
 
 1011
 1091
@@ -4525,24 +4935,24 @@ Puff-, Sau-, Dicke-, Pferde- oder Ackerbohnen bearbeitet
 Andere Hülsenfrüchte ganz
 Andere Hülsenfrüchte bearbeitet
 
-43.0059
-43.00
-43.00
-43.00
-42.00
-42.00
-42.00
-42.00
-42.00
-42.00
-42.00
-42.00
-42.00
-42.00
-42.00
-42.00
-43.00
-43.00
+49.00 22
+49.00
+49.00
+49.00
+48.00
+48.00
+48.00
+48.00
+48.00
+48.00
+48.00
+48.00
+48.00
+48.00
+48.00
+48.00
+49.00
+49.00
 
 1010
 2010
@@ -4552,37 +4962,201 @@ Maniokwurzeln
 Süsskartoffeln
 Topinambur
 
-41.00
-41.00
-38.00
+46.00
+46.00
+43.00
 
 2110
 2210
-3110
-3210
 
 Haselnüsse in der Schale
 Haselnüsse ohne Schale
-Walnüsse in der Schale
-Walnüsse ohne Schale
 
-59.00
-62.00
-59.00
-62.00
+65.00
+68.00
 
-Fassung gemäss Ziff. I der V des EVD vom 16. Mai 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2335).
-SR 632.10 Anhang
+0508.
+0511.
+
+0708.
+0709.
+0712.
+0713.
+
+0714.
+
+0802.
+
+21
+
+22
+
+Festgesetzt duch das Eidgenössische Volkswirtschaftsdepartement
+(vgl. Art. 20 Abs. 3 und 4 LwG). Fassung gemäss Ziff. I der V des EVD vom
+27. April 2001 (AS 2001 1326). Bereinigt gemäss Anhang Ziff. 14 der V vom
+3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
 Zugleich Schwellenpreis
 
-41
+31
 
 916.01
 
 Zolltarifnummer
 
+Landwirtschaft
+
+Warenbezeichnung
+
+Fr. je 100 kg
+
+3110
+3210
+
+Walnüsse in der Schale
+Walnüsse ohne Schale
+
+65.00
+68.00
+
+4081
+4092
+5012
+
+43.00
+43.00
+55.00
+
+5092
+
+Steinobst getrocknet
+Steinobst getrocknet
+Fruchtmischungen getrocknet, mehr als 50 % Hasel- und/oder
+Walnüsse enthaltend
+Fruchtmischungen getrocknet Hasel- und/oder Walnüsse enthaltend
+Mischungen mehr als 40 % ganze Pflaumen und gesamthaft
+nicht mehr als 20 % Aprikosen und/oder Kernobst enthaltend
+Andere, Früchte der Nr. 0813.4081 bis 0813.4099 enthaltend
+
+55.00
+
+9011
+
+Kaffeeschalen und -häutchen
+
+9.00
+
+1011
+1040
+9011
+9040
+
+Hartweizen zur Aussaat
+Hartweizen
+Weichweizen zur Aussaat
+Weichweizen
+
+110.00
+48.00
+110.00
+48.00
+
+0011
+0040
+
+Roggen zur Aussaat
+Roggen
+
+220.00
+46.00
+
+0010
+0070
+
+Gerste zur Aussaat
+Gerste
+
+95.00 23
+46.00 24
+
+0010
+0040
+
+Hafer zur Aussaat
+Hafer
+
+105.00
+42.00
+
+1000
+9030
+
+Mais zur Aussaat
+Mais
+
+850.00
+48.00
+
+1020
+2020
+3020
+4020
+
+Paddy-Reis
+Braunreis
+Reis geschliffen
+Bruchreis
+
+47.00
+48.00
+50.00
+50.00
+
+0030
+
+Körnersorghum
+
+46.00
+
+1030
+2030
+3030
+9013
+9031
+9061
+
+Buchweizen
+Hirse
+Kanariensaat
+Triticale zur Aussaat
+Triticale
+Anderes Getreide
+
+48.00
+42.00
+59.00
+100.00
+48.00
+48.00
+
+0012
+0031
+
+Weizenquellmehl
+Weizenfuttermehl
+
+53.00
+50.00
+
 0813.
+
+5021
+5081
+
+55.00
+43.00
+
+0901.
+1001.
 
 1002.
 1003.
@@ -4595,171 +5169,55 @@ Zolltarifnummer
 
 1101.
 
-60
-61
+23
+24
 
-42
-
-Fr. je 100 kg
-
-5092
-9011
-
-Kaffeeschalen und -häutchen
-
-8.00
-
-1011
-1060
-9011
-9060
-
-Hartweizen zur Aussaat
-Hartweizen
-Weichweizen zur Aussaat
-Weichweizen
-
-101.00
-42.00
-101.00
-42.00
-
-0011
-0060
-
-Roggen zur Aussaat
-Roggen
-
-205.00
-40.00
-
-0010
-0070
-
-Gerste zur Aussaat
-Gerste
-
-87.0060
-40.0061
-
-0010
-0040
-
-Hafer zur Aussaat
-Hafer
-
-96.00
-36.00
-
-1000
-9030
-
-Mais zur Aussaat
-Mais
-
-794.00
-42.00
-
-1020
-2020
-3020
-4020
-
-Reis in Strohhülse
-Reis geschält
-Reis geschliffen
-Bruchreis
-
-41.00
-42.00
-44.00
-44.00
-
-0030
-
-Körnersorghum
-
-40.00
-
-1030
-2030
-3030
-9013
-9033
-9061
-
-Buchweizen
-Hirse
-Kanariensaat
-Triticale zur Aussaat
-Triticale
-Anderes Getreide
-
-42.00
-37.00
-51.00
-92.00
-42.00
-42.00
-
-0051
-0059
-
-Weizenquellmehl
-Weizenfuttermehl
-
-47.00
-44.00
-
-5081
-
-1001.
-
-Warenbezeichnung
-
-Steinobst getrocknet
-Andere Früchte getrocknet
-Fruchtmischungen getrocknet, mehr als 50 % Hasel- und/oder
-Walnüsse enthaltend
-Fruchtmischungen getrocknet, Hasel- und/oder Walnüsse
-enthaltend
-Mischungen mehr als 40 % ganze Pflaumen und gesamthaft
-nicht mehr als 20 % Aprikosen und/oder Kernobst enthaltend
-Andere, Früchte der Nr. 0813.4081 bis 0813.4099 enthaltend
-
-4081
-4092
-5012
-5021
-
-0901.
-
-Landwirtschaft
+32
 
 Zugleich Schwellenpreis
 Zugleich Schwellenpreis
-
-39.00
-39.00
-50.00
-50.00
-39.00
-50.00
 
 Agrareinfuhrverordnung
 
 Zolltarifnummer
 
+Warenbezeichnung
+
+916.01
+
+Fr. je 100 kg
+
 1102.
+1011
+1031
+2012
+2021
+3012
+3021
+9012
+9021
+9031
 
-1103.
+Roggenquellmehl
+Roggenfuttermehl
+Maisfuttermehl nicht denaturiert
+Maisfuttermehl denaturiert
+Reisfuttermehl nicht denaturiert
+Reisfuttermehl denaturiert
+Triticalefuttermehl
+Futtermehl von anderem Getreide nicht denaturiert
+Futtermehl von anderem Getreide denaturiert
 
-1051
-1059
-2020
-9013
-9052
-9062
+51.00
+48.00
+50.00
+50.00
+53.00
+53.00
+51.00
+53.00
+53.00
+
 1112
 1192
 1320
@@ -4771,12 +5229,58 @@ Zolltarifnummer
 2022
 2092
 
-1104.
+Hartweizengrütze und -griess
+Weichweizengrütze und -griess
+Maisgrütze und -griess
+Roggen-, Mengkorn-, oder Triticalegrütze und -griess
+Hafergrütze und -griess
+Reisgrütze und -griess
+Grütze und Griess von anderem Getreide
+Weizengrütze und -griess
+Roggen-, Mengkorn-, oder Triticalegrütze und -griess
+Grütze und Griess von anderem Getreide
+
+53.00
+53.00
+53.00
+52.00
+55.00
+54.00
+55.00
+53.00
+52.00
+55.00
 
 1220
 1912
 1922
 1993
+
+Haferflocken
+Weizen-, Roggen-, Mengkorn-, oder Triticaleflocken
+Gerstenflocken
+Flocken von anderem Getreide
+Anders bearbeitete Körner (z. B. geschält, gerollt, geschnitten
+oder geschrotet):
+von Hafer
+von Mais
+von Weizen, Roggen, Mengkorn, oder Triticale
+von Hirse
+von Gerste
+von anderem Getreide
+Getreidekeime zur Herstellung von Öl
+Brotgetreidekeime
+Getreidekeime
+
+58.00
+53.00
+54.00
+59.00
+
+1103.
+
+1104.
+
 2230
 2320
 2912
@@ -4787,85 +5291,19 @@ Zolltarifnummer
 3081
 3093
 
-1105.
-1106.
-
-1107.
-
-1108.
-
-Warenbezeichnung
-
-Roggenquellmehl
-Roggenfuttermehl
-Maisfuttermehl
-Triticalefuttermehl
-Reisfuttermehl
-Futtermehl von anderem Getreide
-Grütze und Griess von:
-Hartweizen
-Weichweizen
-Mais
-Roggen, Mengkorn oder Triticale
-Hafer
-Reis
-anderem Getreide
-Agglomerate in Form von Pellets von:
-Weizen
-Roggen, Mengkorn oder Triticale
-anderem Getreide
-Gequetschte Körner oder Flocken von:
-Hafer
-Weizen, Roggen, Mengkorn oder Triticale
-Gerste
-anderem Getreide
-Anders bearbeitete Körner (z.B. geschält, gerollt, geschnitten
-oder geschrotet) von:
-Hafer
-Mais
-Weizen, Roggen, Mengkorn oder Triticale
-Hirse
-Gerste
-anderem Getreide
-Getreidekeime:
-zur Herstellung von Öl
-von Brotgetreide
-von anderem Getreide
-
-916.01
-
-Fr. je 100 kg
-
-45.00
-43.00
-44.00
-45.00
-47.00
-47.00
-47.00
-47.00
-47.00
-46.00
-49.00
-48.00
-49.00
-47.00
-46.00
-49.00
-52.00
-47.00
-48.00
+58.00
 53.00
 52.00
 47.00
-46.00
-42.00
-48.00
-52.00
-50.00
-52.00
-50.00
+54.00
+58.00
+56.00
+58.00
+56.00
 
+1105.
+1021
+2021
 1010
 2010
 3010
@@ -4873,13 +5311,13 @@ Fr. je 100 kg
 Kartoffelmehl, -griess und -pulver
 Kartoffelflocken
 Mehl, Griess und Pulver von:
-trockenen Hülsenfrüchten der Nr. 0713
+Trockenen Hülsenfrüchten der Nr. 0713
 Sagomark, von Wurzeln oder Knollen der Nr. 0714
 Mehl und Griess von Erzeugnissen des Kapitels 8
 
-46.00
-44.00
-56.00
+51.00
+48.00
+63.00
 
 1013
 1094
@@ -4891,154 +5329,226 @@ Malz nicht geröstet
 Malz geröstet, nicht zerkleinert
 Malzmehl geröstet
 
-41.00
-42.00
-43.00
-44.00
+47.00
+48.00
+49.00
+50.00
 
 1120
 1220
 1320
 1420
-1912
 
 Weizenstärke
 Maisstärke
 Kartoffelstärke
 Maniokstärke
-Reisstärke
 
-44.00
-44.00
-42.00
-42.00
-44.00
+50.00
+50.00
+48.00
+48.00
 
-1021
-2021
+1106.
 
-44.00
-46.00
+51.00
+52.00
 
-43
+1107.
+
+1108.
+
+33
 
 916.01
 
-Zolltarifnummer
-
-1201.
-1202.
-1203.
-1204.
-1205.
-
-1206.
-1207.
-
-1208.
-
-1209.
-
-1212.
-
-1213.
-
-62
-
-44
-
 Landwirtschaft
+
+Zolltarifnummer
 
 Warenbezeichnung
 
 Fr. je 100 kg
 
+1912
 1992
 2020
 
+Reisstärke
 Andere Stärken
 Inulin
 
-44.00
-45.00
-
-0010
-
-Sojabohnen ganz
-
-56.0062
-
-1010
-2010
-
-Erdnüsse in der Schale
-Erdnüsse geschält oder geschrotet
-
-56.00
-57.00
-
-0010
-
-Kopra
-
-54.00
-
-0010
-
-54.00
-48.00
-48.00
-
-9010
-9040
-
-Leinsamen
-Rübsen- oder Rapssamen mit geringem Gehalt an Erucasäure:
-Rübsensamen
-Rapssamen
-andere:
-Rübsensamen
-Rapssamen
-
-0010
-0040
-
-Sonnenblumensamen ungeschält
-Sonnenblumensamen geschält
-
-45.00
+50.00
+50.00
 51.00
 
+0010
+0021
+
+Sojabohnen ganz
+Sojabohnen zur Ölgewinnung
+
+61.00 25
+61.00
+
+1010
+1021
 2010
-4010
-5010
-9111
-9921
-9931
-9941
-9951
-9991
+2021
 
-Baumwollsamen
-Sesamsamen
-Senfsamen
-Mohnsamen
-Sheanüsse
-Palmnüsse und Palmkerne
-Rizinussamen
-Saflorsamen
-Andere, ausgenommen Bucheckern
+Erdnüsse ungeschält
+Erdnüsse ungeschält zur Ölgewinnung
+Erdnüsse geschält
+Erdnüsse geschält zur Ölgewinnung
 
-54.00
-54.00
-52.00
-52.00
-52.00
-49.00
+61.00
+61.00
+63.00
+63.00
+
+0010
+0021
+
+Kopra
+Kopra zur Ölgewinnung
+
+59.00
+59.00
+
+0010
+0021
+
+Leinsamen
+Leinsamen zur Ölgewinnung
+
+59.00
+59.00
+
+1010,
+9010
+1021,
+9021
+1040,
+9040
+1051,
+9051
+
+Rübsensamen
+
+53.00
+
+Rübsensamen zur Ölgewinnung
+
+53.00
+
+Rapssamen
+
+53.00
+
+Rapssamen zur Ölgewinnung
+
+53.00
+
+0010
+0021
+0040
+0041
+
+Sonnenblumenkerne ungeschält
+Sonnenblumenkerne ungeschält zur Ölgewinnung
+Sonnenblumenkerne geschält
+Sonnenblumenkerne geschält zur Ölgewinnung
+
+50.00
+50.00
 56.00
-45.00
-57.00
+56.00
 
+1010
+1021
+2010
+2021
+3010
+3021
+4010
+4021
+5010
+5021
+6010
+6021
+9111
+9113
+9921
+9922
+9991
+9993
+
+Palmnüsse und Palmkerne
+Palmnüsse und Palmkerne zur Ölgewinnung
+Baumwollsamen
+Baumwollsamen zur Ölgewinnung
+Rizinussamen
+Rizinussamen zur Ölgewinnung
+Sesamsamen
+Sesamsamen zur Ölgewinnung
+Senfsaat
+Senfsaat zur Ölgewinnung
+Saflorsamen
+Saflorsamen zur Ölgewinnung
+Mohnsamen
+Mohnsamen zur Ölgewinnung
+Sheanüsse
+Sheanüsse zur Ölgewinnung
+Andere, ausgenommen Bucheckern
+Andere zur Ölgewinnung
+
+54.00
+54.00
+59.00
+59.00
+61.00
+61.00
+59.00
+59.00
+57.00
+57.00
+50.00
+50.00
+57.00
+57.00
+57.00
+57.00
+63.00
+63.00
+
+1201.
+1202.
+
+1203.
+1204.
+1205.
+
+1206.
+
+1207.
+
+25
+
+34
+
+Zugleich Schwellenpreis
+
+Agrareinfuhrverordnung
+
+Zolltarifnummer
+
+Warenbezeichnung
+
+916.01
+
+Fr. je 100 kg
+
+1208.
 1010
 9010
 
@@ -5046,7 +5556,8 @@ Sojabohnenmehl
 Anderes Mehl von Ölsaaten/ölhaltigen Früchten, ausgenommen
 Senfmehl
 
-57.00
+63.00
+63.00
 
 1010
 2911
@@ -5058,28 +5569,28 @@ Wicken und Lupinen
 Tamarindenkerne
 Andere
 
-28.00
-49.00
-49.00
-50.00
+32.00
+55.00
+53.00
+55.00
 
+1091
 2010
 9110
 9911
-9922
 9991
 
+Johannisbrot
 Algenmehl
 Zuckerrüben
 Zichorienwurzeln
-Johannisbrot
-Andere pflanzliche Waren wie Lupinenmehl und -schrot
+Lupinenmehl und -schrot
 
-26.00
-38.00
 37.00
-34.00
-44.00
+29.00
+41.00
+40.00
+50.00
 
 0091
 0099
@@ -5087,23 +5598,99 @@ Andere pflanzliche Waren wie Lupinenmehl und -schrot
 Stroh unverarbeitet
 Stroh verarbeitet
 
-11.00
-15.00
+12.00
+16.00
 
 1010
-1040
+9011
+9019
 
-Zugleich Schwellenpreis
+Luzernenmehl
+Heu
+Kohl- und Runkelrüben (TS=90 %) usw.
 
-48.00
-48.00
+38.00 26
+32.00
+41.00
 
-57.00
+9010
 
-Agrareinfuhrverordnung
+Dattelkerne sowie Guarsplits
 
-Zolltarifnummer
+44.00
 
+0012
+0013
+0022
+0023
+
+Schweinefett (einschliesslich Schweineschmalz) roh
+Andere
+Geflügelfett roh
+Andere
+
+72.00 27
+93.00
+72.00
+93.00
+
+0011
+
+45.00
+
+0012
+0019
+
+Rinder-, Schaf- oder Ziegenfett weder ausgeschmolzen noch
+anders ausgezogen
+Rinder-, Schaf- oder Ziegenfett, roh
+Andere
+
+72.00
+93.00
+
+0010
+
+Schmalzstearin, -öl, Talgöl
+
+93.00
+
+1091
+2010
+3010
+
+Fischleberöle
+Fette und Öle von Fischen
+Fette und Öle von Meeressäugetieren
+
+72.00
+72.00
+72.00
+
+0011
+0091
+
+Wollfett roh
+Andere aus Wollfett stammende Fettstoffe, einschliesslich
+Lanolin
+
+72.00
+93.00
+
+0011
+
+Andere tierische Fette und Öle weder ausgeschmolzen noch
+anders ausgezogen
+Andere tierische Fette und Öle, roh
+Andere
+
+45.00
+
+1209.
+
+1212.
+
+1213.
 1214.
 
 1404.
@@ -5117,194 +5704,98 @@ Zolltarifnummer
 1505.
 
 1506.
-
-Luzernenmehl
-Heu (Grossballen)
-Grasmehl, Kohl- und Runkelrüben (TS=90 %) usw.
-
-35.0063
-27.00
-36.00
-
-9010
-
-Dattelkerne sowie Guarsplits
-
-38.00
-
-0012
-0013
-0022
-0023
-
-Schweinefett (einschliesslich Schweineschmalz), roh
-Andere (raffiniert)
-Geflügelfett, roh
-Andere (raffiniert)
-
-66.0064
-84.00
-66.00
-84.00
-
-0011
 0012
 0019
+26
+27
 
-Rinder-, Schaf- oder Ziegenfett weder ausgeschmolzen noch
-anders ausgezogen
-Rinder-, Schaf- oder Ziegenfett, roh
-Andere (raffiniert)
-
-41.00
-66.00
-84.00
-
-0010
-
-Schmalzstearin, -öl, Talgöl (raffiniert)
-
-84.00
-
-1091
-2010
-3010
-
-Fischleberöle
-Fette und Öle von Fischen
-Fette und Öle von Meeressäugetieren
-
-66.00
-66.00
-66.00
-
-0011
-0091
-
-Wollfett, roh
-Andere aus Wollfett stammende Fettstoffe, einschliesslich
-Lanolin (raffiniert)
-
-66.00
-
-0011
-
-Andere tierische Fette und Öle weder ausgeschmolzen noch
-anders ausgezogen
-Andere tierische Fette und Öle, roh
-Andere (raffiniert)
-
-1010
-9011
-9091
-
-1508.
-
-1509.
-1510.
-
-63
-64
-
-Fr. je 100 kg
-
-1010
-9011
-9019
-
-0012
-0019
-1507.
-
-Warenbezeichnung
-
-916.01
-
-1010
-9011
-
-Sojaöl, roh
-Sojaölfraktionen mit höherem Schmelzpunkt (partiell hydriert/
-fraktioniert)
-Andere (raffiniert)
-
-84.00
-41.00
-66.00
-84.00
-66.00
-104.00
-84.00
-
-9091
-
-Erdnussöl
-Erdnussölfraktionen mit höherem Schmelzpunkt (partiell
-hydriert/fraktioniert)
-Andere (raffiniert)
-
-66.00
-104.00
-84.00
-
-1010
-9010
-
-Olivenöl, roh
-Andere (raffiniert)
-
-66.00
-84.00
-
-0010
-
-Andere Öle aus Oliven, Mischungen
-
-66.00
+72.00
+93.00
 
 Zugleich Schwellenpreis
 Zugleich Schwellenpreis
 
-45
+35
 
 916.01
 
 Zolltarifnummer
 
-1511.
+Landwirtschaft
 
-1512.
-
-1515.
-
-1516.
-1517.
-
-1518.
-
-46
+Warenbezeichnung
 
 Fr. je 100 kg
 
-Palmöl, roh
-Palmölfraktionen mit höherem Schmelzpunkt (fraktioniert)
-Andere (raffiniert)
+1507.
+1010
+9011
+9091
 
-66.00
-95.00
-84.00
+Sojaöl, roh
+Sojaölfraktionen mit höherem Schmelzpunkt
+Andere
+
+72.00
+117.00
+93.00
+
+1010
+9011
+9091
+
+Erdnussöl
+Erdnussölfraktionen mit höherem Schmelzpunkt
+Andere
+
+72.00
+117.00
+93.00
+
+1010
+9010
+
+Olivenöl roh
+Andere
+
+72.00
+93.00
+
+0010
+
+Andere Öle aus Oliven, Mischungen
+
+72.00
+
+1010
+9011
+9091
+
+Palmöl roh
+Palmölfraktionen mit höherem Schmelzpunkt
+Andere
+
+72.00
+105.00
+93.00
 
 1110
 1911
+1991
+2110
+2910
 
-Sonnenblumen- oder Safloröl, roh
-Fraktionen mit höherem Schmelzpunkt (partiell hydriert/
-fraktioniert)
-Sonnenblumen- oder Safloröl, raffiniert
-Baumwollsamenöl, roh
-Baumwollsamenöl, raffiniert
+Sonnenblumen- oder Safloröl roh
+Fraktionen mit höherem Schmelzpunkt
+Andere (Sonnenblumen, Saflor)
+Baumwollsamenöl roh
+Andere (Baumwollsamen)
 
-66.00
+72.00
+117.00
+93.00
+72.00
+93.00
 
 1110
 1911
@@ -5312,63 +5803,68 @@ Baumwollsamenöl, raffiniert
 2110
 2911
 
-104.00
-84.00
-66.00
-84.00
+Kokosöl roh
+Fraktionen mit höherem Schmelzpunkt
+Andere
+Palmkern- oder Babassuöl roh
+Andere mit einem Schmelzpunkt, der über Palmkern- oder
+Babassuöl liegt
+Andere
 
+72.00
+105.00
+93.00
+72.00
+105.00
+
+1110,
 9110
+1910,
 9910
 
-Kokosöl, roh
-Fraktionen mit höherem Schmelzpunkt (fraktioniert)
-Andere (raffiniert)
-Palmkern- oder Babassuöl, roh
-Andere mit einem Schmelzpunkt, der über Palmkern- oder
-Babassuöl liegt (fraktioniert)
-Andere (raffiniert)
-Mit geringem Gehalt an Erucasäure:
-Rüb- oder Rapsöl, roh
-Rüb- oder Rapsöl (partiell hydriert/fraktioniert)
-Andere:
-Rüb-, Raps- oder Senföl, roh
-Rüb-, Raps- oder Senföl (raffiniert)
+Raps-, Rübsen- oder Senföl roh
+
+72.00
+
+Andere
+
+93.00
 
 1110
 1910
 2110
 2910
 3010
+4010
 5011
 5020
-9011
 9021
-9031
+9011
 9091
 
-Leinöl, roh
-Leinöl (partiell hydriert/fraktioniert)
-Maisöl, roh
-Maisöl (partiell hydriert/fraktioniert)
-Rizinusöl (partiell hydriert/fraktioniert)
-Sesamöl, roh
-Sesamöl (partiell hydriert/fraktioniert)
+Leinöl roh
+Anderes Leinöl, Fraktionen
+Maisöl roh
+Anderes Maisöl, Fraktionen
+Rizinusöl
+Tungöl
+Sesamöl roh
+Anderes Sesamöl, Fraktionen
+Jojoba-Öl
 Getreidekeimöl
-Jojoba-Öl und seine Fraktionen
-Tungöl (partiell hydriert/fraktioniert)
-Andere (partiell hydriert/fraktioniert)
+Anderes Getreidekeimöl, Fraktionen
 
-66.00
-104.00
-66.00
-104.00
-104.00
-66.00
-104.00
-66.00
-104.00
-104.00
-104.00
+72.00
+117.00
+72.00
+117.00
+72.00
+72.00
+72.00
+117.00
+72.00
+72.00
+117.00
 
 1010
 2010
@@ -5376,67 +5872,172 @@ Andere (partiell hydriert/fraktioniert)
 Tierische Fette/Öle hydriert
 Pflanzliche Fette/Öle hydriert
 
-102.00
-102.00
+115.00
+115.00
 
-1010
-9010
+1508.
 
-Margarine (raffiniert)
-Andere geniessbare tierische/pflanzliche Fette und Öle
-(raffiniert)
+1509.
+1510.
+1511.
 
-84.00
+1512.
 
-0011
-0081
-0093
-
-Ungeniessbare Mischungen pflanzlicher Öle
-Sojaöl epoxidiert (raffiniert)
-Andere ungeniessbare Mischungen tierischer/pflanzlicher Fette
-und Öle
-
-66.00
-84.00
-
-2991
-1514.
-
-Warenbezeichnung
-
-1010
-9011
-9091
-
-1991
-2110
-2910
 1513.
 
-Landwirtschaft
+2991
 
-1110
-1910
+93.00
 
-66.00
-95.00
-84.00
-66.00
-95.00
-84.00
-66.00
-104.00
-66.00
-84.00
+1514.
 
-84.00
+1515.
 
-66.00
+1516.
+
+36
 
 Agrareinfuhrverordnung
 
 Zolltarifnummer
+
+Warenbezeichnung
+
+916.01
+
+Fr. je 100 kg
+
+1517.
+1010
+9010
+
+Margarine
+Andere geniessbare tierische/pflanzliche Fette und Öle
+
+93.00
+93.00
+
+0011
+0081
+0098
+
+Ungeniessbare Mischungen pflanzlicher Öle
+Sojaöl epoxidiert
+Andere ungeniessbare Mischungen tierischer/pflanzlicher Fette
+und Öle
+
+72.00
+93.00
+72.00
+
+3021
+3033
+4011
+6022
+9011
+
+Glucose, fest, chemisch rein
+Andere Glucose, fest
+Glucose, fest
+Fructosesirup
+Invertzucker, fest
+
+49.00 28
+49.00
+49.00
+34.00
+49.00
+
+9091
+
+Melasse
+
+28.00
+
+0010
+
+Kakaoabfälle (Schalen)
+
+18.00
+
+9021
+
+Paniermehl
+
+50.00
+
+1091
+2011
+2021
+
+Hefen lebend
+Hefen nicht lebend
+Andere nicht lebende Mikroorganismen
+
+58.00
+60.00 29
+64.00
+
+3011
+
+Senfmehl
+
+59.00
+
+1011
+1019
+2010
+
+Grieben
+Fleischmehl 60 %
+Heringmehl 72 %
+
+69.00
+59.00
+72.00
+
+1010
+2011
+2019
+3021
+3022
+4021
+4022
+5010
+
+Maiskleie
+Reisrückstände vom Schleifen und Polieren
+Andere Reisrückstände
+Weizenkleie denaturiert
+Weizenkleie nicht denaturiert
+Andere Getreidekleie denaturiert
+Andere Getreidekleie nicht denaturiert
+Mahlrückstände von Hülsenfrüchten
+
+38.00
+43.00
+45.00
+38.00
+38.00
+38.00
+38.00
+38.00
+
+1011
+1012
+
+Kartoffelprotein
+Rückstände aus der Stärkegewinnung und ähnliche Rückstände,
+mit einem auf die Trockensubstanz berechneten Proteingehalt
+von nicht mehr als 30 Gewichtsprozent
+Andere
+Rübenschnitzel
+Treber getrocknet
+
+76.00 30
+47.00
+
+1518.
 
 1702.
 
@@ -5452,204 +6053,82 @@ Zolltarifnummer
 
 2303.
 
-2304.
-2305.
-2306.
-
-Fr. je 100 kg
-
-3021
-3033
-4011
-6022
-9011
-
-Glucose, fest, chemisch rein
-Andere Glucose, fest
-Glucose, fest
-Fructosesirup
-Invertzucker, fest
-
-44.0065
-44.00
-44.00
-31.00
-44.00
-
-9091
-
-Melasse
-
-26.00
-
-0010
-
-Kakaoabfälle (Schalen)
-
-17.00
-
-9021
-
-Paniermehl
-
-45.00
-
-1091
-2011
-2021
-
-Hefen lebend
-Hefen nicht lebend
-Andere nicht lebende Mikroorganismen
-
-52.00
-54.0066
-57.00
-
-3011
-
-Senfmehl
-
-53.00
-
-1011
-1019
-2010
-
-Grieben
-Fleischmehl 60%
-Heringmehl 72%
-
-62.00
-54.00
-65.00
-
-1010
-3020
-4030
-4091
-5010
-
-Maiskleie
-Weizenkleie
-Reisrückstände
-Andere Getreidekleie
-Mahlrückstände von Hülsenfrüchten
-
-32.00
-32.00
-36.00
-32.00
-32.00
-
-1011
-1012
-
-65.0067
-
 1018
 2010
 3010
 
-Kartoffelprotein
-Rückstände aus der Stärkegewinnung und ähnliche Rückstände,
-mit einem auf die Trockensubstanz berechneten Proteingehalt
-von nicht mehr als 30 Gewichtsprozent
-Andere
-Rübenschnitzel
-Schlempe getrocknet
+28
+29
+30
 
-41.00
-57.00
-37.00
-38.00
-
-0010
-
-Sojaschrot/-kuchen (44%)
-
-47.0068
-
-0010
-
-Erdnussschrot/-kuchen
-
-48.00
-
-1010
-2010
-3010
-
-Baumwollschrot/-kuchen
-Leinschrot/-kuchen
-Sonnenblumenschrot/-kuchen
-Mit geringem Gehalt an Erucasäure:
-Raps- oder Rübsenschrot/-kuchen
-
-39.00
+65.00
 40.00
-33.00
-
-4110
-65
-66
-67
-68
-
-Warenbezeichnung
-
-916.01
-
-34.00
+41.00
 
 Zugleich Schwellenpreis
 Zugleich Schwellenpreis
 Zugleich Schwellenpreis
-Zugleich Schwellenpreis
 
-47
+37
 
 916.01
 
 Zolltarifnummer
 
-4910
-5010
-6010
-9011
-9021
-2308.
-
-2309.
-3505.
-3809.
-3823.
-
-0020
-0030
-0040
-
 Landwirtschaft
 
 Warenbezeichnung
 
-Andere:
+2304.
+
+Fr. je 100 kg
+
+0010
+
+Sojaschrot/-kuchen (44 %)
+
+53.00 31
+
+0010
+
+Erdnussschrot/-kuchen
+
+54.00
+
+1010
+2010
+3010
+4110,
+4910
+
+Baumwollschrott/-kuchen
+Leinschrot/-kuchen
+Sonnenblumenschrot/-kuchen
 Raps- oder Rübsenschrot/-kuchen
+
+45.00
+46.00
+41.00
+39.00
+
+5010
+6010
+7010
+9010
+
 Kokosnuss-, Kopraschrot/-kuchen
 Palmnuss- oder Palmkernschrot/-kuchen
 Maiskeimkuchen
 Andere
 
-Fr. je 100 kg
+37.00
+37.00
+48.00
+48.00
 
-34.00
-33.00
-33.00
-42.00
-42.00
-
-0050
-0060
+0020
+0030
+0040
 
 Eicheln und Rosskastanien
 Trauben-, Apfel- und Birnentrester
@@ -5657,17 +6136,42 @@ Rückstände von der Gewinnung von Kaffee- und Kamillenextrakt
 Maispflanzenprodukte
 Andere
 
-23.00
-32.00
-27.00
-37.00
-31.00
+25.00
+35.00
+29.00
 
+2305.
+2306.
+
+2306.
+
+2308.
+
+0050
+0060
+
+40.00
+33.00
+
+2309.
+9011
 9041
+9081
+9082
 
+88.00
+68.00
+283.00
+88.00
+
+9089
+
+Tierfutter melassiert oder gezuckert
 Solubles von Fischen
-
-61.00
+Andere Mischungen mit Milch oder Molkepulver
+Zubereitungen aus Mineralstoffen, Spurenelementen, Vitaminen
+oder Wirkstoffen
+Andere Mischungen
 
 1010
 2010
@@ -5675,14 +6179,20 @@ Solubles von Fischen
 Dextrine und andere modifizierte Stärken
 Leime
 
-45.0069
-56.00
+50.00 32
+63.00
+
+9910
+
+Andere Klebstoffe
+
+63.00
 
 1010
 
 Appreturmittel auf der Grundlage von Stärke
 
-56.00
+63.00
 
 1110
 1210
@@ -5692,25 +6202,54 @@ Stearinsäure
 Ölsäure
 Andere technische Fettsäuren
 
-84.00
-84.00
-66.00
+93.00
+93.00
+72.00
+
+Zubereitete Bindemittel für Giessereiformen
+Andere Bindemittel
+Rückstände der chemischen Industrie
+
+63.00
+63.00
+69.00
+
+3505.
+
+88.00
+
+3506.
+3809.
+3823.
+
+3824.
+1010
+9091
+3825. 9010
+
+31
+32
+
+38
+
+Zugleich Schwellenpreis
+Zugleich Schwellenpreis
+
+Agrareinfuhrverordnung
+
+916.01
 
 Bandbreite
 Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise und
 Importrichtwerte plus/minus 3 Franken je 100 Kilogramm.
 
-69
-
-48
-
-Zugleich Schwellenpreis
+39
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
-Anhang 470
+Anhang 433
 (Art. 10)
 
 Verzeichnis der anwendbaren Zollkontingente
@@ -5736,49 +6275,26 @@ Zollkontingentes
 [1]
 
 01
+01.1
 
 Tiere der Pferdegattung
+Tiere der Pferdegattung ohne Zuchttiere, 0101.9095
+Esel, Maultiere und Maulesel
+Esel, Maultiere und Maulesel
+0101.9021
+0101.1021
+Zuchttiere
+0101.1011
 
-0101. 1011
-1021
-9021
-9095
+01.2
+01.3
 
 3322
+2922
+200
+200
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-
-70
-
-Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuhr
-(SR 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des
-BLW vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
-6. Nov. 2000 (AS 2000 2926), Ziff. I Abs. 2 der V vom 10. Jan. 2001 (AS 2001 299),
-Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 14 der V vom 3. Juli 2001
-(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), Ziff. I der V
-vom 8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789),
-Ziff. II der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II Abs. 1 der V vom 26. Nov.
-2003 (AS 2003 5397), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des
-Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche
-Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V des BLW vom 27. Sept. 2005
-(AS 2005 4697), Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539), Anhang
-Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und
-weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide
-(AS 2006 867), Ziff. I der V des BLW vom 25. Juli 2006 (AS 2006 3311), Ziff. II der V
-vom 9. Juni 2006 (AS 2006 2507), Anhang 4 Ziff. II 11 der V vom 28. Juni 2006
-(AS 2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845), Ziff. II Abs. 1
-der V vom 16. Mai 2007 (AS 2007 2327), Ziff. I der V des BLW vom 14. Juni 2007 (AS
-2007 2949), 23. Aug. 2007 (AS 2007 4131), Ziff. III 2 der V vom 27. Juni 2007
-(AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007 (AS 2007 4971), Ziff. III
-Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV Abs. 1 der V vom 25. Juni
-2008 (AS 2008 3559), Ziff. I der V vom 12. Nov. 2008 (AS 2008 5269) und Ziff. I der V
-des EVD vom 1. Mai 2009, in Kraft seit 7. Mai 2009 (AS 2009 1767).
-
-49
-
-916.01
-
-Landwirtschaft
 
 2. Marktordnung Zucht- und Nutztiere und Rindersperma
 Nummer des
@@ -5802,7 +6318,7 @@ Umfang des Zollkontingentes (Stück)
 
 02
 
-Tiere der Rindviehgattung
+Tiere der Rindergattung
 
 0102.
 
@@ -5817,20 +6333,18 @@ Tiere der Schweinegattung
 
 0103.
 
+1010
+9110
+9210
+
 100
 
 04
-04.1
-04.2
 
 Zollkontingent Nr. 04 wird wie folgt
 unterteilt:
 Tiere der Schafgattung
 Tiere der Ziegengattung
-
-1010
-9110
-9210
 
 0104.
 0104.
@@ -5840,6 +6354,46 @@ Tiere der Ziegengattung
 
 500
 100
+
+04.1
+04.2
+
+33
+
+40
+
+Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuhr
+(SR 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des BLW
+vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
+6. Nov. 2000 (AS 2000 2926), Ziff. I Abs. 2 der V vom 10. Jan. 2001 (AS 2001 299),
+Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 4 der V vom 3. Juli 2001
+(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), der V vom
+8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789), Ziff. II
+der V vom 16. Okt. 2002 (AS 2002 3486) und Ziff. I der V des EVD vom 18. Nov. 2002
+(AS 2002 3671).
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des Zollkontingentes (Stück)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
+[1]
 
 12
 
@@ -5878,21 +6432,19 @@ Zollkontingentes
 05
 
 Tiere zum Schlachten, Fleisch
-vorwiegend auf der Basis von Raufutter
-produziert, von Rind, Pferd, Schaf und
-Ziege:
+vorwiegend auf der Basis von
+Raufutter produziert, von Rind,
+Pferd, Schaf und Ziege:
 Luftgetrocknetes Trockenfleisch
 0210. 2010
-Inbegriffen im präfenziellen Zollkontingent Nr. 102 von 200 t gemäss Freihandelsverordnung vom 8. März 2002,
-SR 632.421.0
+Inbegriffen im präfenziellen Zollkontingent Nr. 102 von 200 t gemäss Freihandelsverordnung vom 8. März 2002, SR
+632.421.0
 Rindfleischkonserven
 1602. 5011
 5091
-
-22 500
-
-Koscherfleisch von Tieren der Rindvieh- 0201. 1011
-gattung
+Koscherfleisch von Tieren der
+0201. 1011
+Rindviehgattung
 1091
 2011
 2091
@@ -5903,23 +6455,45 @@ gattung
 2011
 2091
 3011
-
-295
+3091
+0206. 1011
+1021
+1091
+2110
+2210
+2910
+Koscherfleisch von Tieren der
+0204. 1010
+Schafgattung
+2110
+2210
+2310
+3010
+4110
+4210
+4310
 
 05.1
 
 05.2
 05.3
 
-50
+05.4
+
+22 500
 
 187
 
 770
+295
+
+10
+
+41
 
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Nummer des
 Zollkontingentes
@@ -5940,11 +6514,6 @@ Zollkontingentes
 
 [1]
 
-05.4
-
-Koscherfleisch von Tieren
-der Schafgattung
-
 05.5
 
 Halalfleisch von Tieren der
@@ -5957,23 +6526,10 @@ Schafgattung
 
 05.7
 
-Übriges
+Übriges:
 
-3091
-0206. 1011
-1021
-1091
-2110
-2210
-2910
-0204. 1010
-2110
-2210
-2310
-3010
-4110
-4210
-4310
+42
+
 0206. 8010
 9010
 0201. 1011
@@ -6012,20 +6568,31 @@ Schafgattung
 1091
 2011
 2091
+3011
+3091
+0202. 1011
+1091
+2011
+2091
+3011
+3091
+0204. 1010
+2110
+2210
+2310
+3010
+4110
+4210
+
+200
 
 20
 
-350
-
-175
-
-20 703
-
-51
+21 018
 
 916.01
 
-Landwirtschaft
+Agrareinfuhrverordnung
 
 Nummer des
 Zollkontingentes
@@ -6046,21 +6613,6 @@ Zollkontingentes
 
 [1]
 
-3011
-3091
-0202. 1011
-1091
-2011
-2091
-3011
-3091
-0204. 1010
-2110
-2210
-2310
-3010
-4110
-4210
 4310
 5010
 0205. 0010
@@ -6085,7 +6637,7 @@ Zollkontingentes
 
 05.712
 
-52
+05.713
 
 davon Rindfleisch der unter 05.711,
 05.712 und 05.713 folgenden Tarifnummern:
@@ -6093,56 +6645,21 @@ davon Rindfleisch der unter 05.711,
 des GATT im Sinne einer Mindestmenge siehe dazu Beilage 19 zum
 Genfer Protokoll (1979),
 SR 0.632.231.53
-0201. 2091
 davon sogenanntes US-Style-Beef:
+0201. 2091
 3091
-
-[b] im Sinne einer Mindestmenge
-davon Rindfleisch der Qualität
-«high grade» in Übereinstimmung mit
-den Bestimmungen des Bundesamtes
-der folgenden Tarifnummern:
-
-2000
-[a]
-
-700
-[b]
-
 0202. 2091
 3091
+[b] im Sinne einer Mindestmenge
+davon Rindfleisch der Qualität
 0201. 1011
+«high grade» in Übereinstimmung mit
 1091
+den Bestimmungen des Bundesamtes
 2011
-2091
+für Landwirtschaft der folgenden Tarif2091
+nummern:
 3011
-
-500
-[c]
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Warenbezeichnung
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-
-[1]
-
-[1]
-
-[1]
-
-[1]
-
 3091
 0202. 1011
 1091
@@ -6151,84 +6668,26 @@ Zollkontingentes
 3011
 3091
 [c] im Sinne einer Mindestmenge
-05.713
-
 davon Rest:
-
-05.72
-
-davon Schaffleisch der folgenden
-Tarifnummern:
-
-05.73
-06
-06.1
-
-06.2
-06.3
-
-71
-
-[d] im Sinne einer Mindestmenge
-davon Pferdefleisch der folgenden
-Tarifnummern:
-[e] im Sinne einer Mindestmenge
-Tiere zum Schlachten, Fleisch vorwiegend auf der Basis von Kraftfutter
-produziert:
-Luftgetrockneter Rohschinken
-
 0201. 2091
 3091
 0202. 2091
 3091
 0206. 1011
 2110
-0204. 1010
-2110
-2210
-2310
-3010
-4110
-4210
-4310
+
+2000
+[a]
+
+700
+[b]
+
+500
+[c]
 
 –
 
-4500
-[d]
-
-0205. 0010
-
-4000
-[e]
-54 500
-
-0210. 1191
-1991
-
-Inbegriffen im präfenziellen Zollkontingent Nr. 101 von 1000 t gemäss
-Freihandelsverordnung vom 8. März 2002
-Dosen- und Kochschinken
-1602. 4111
-4191
-4210
-1601. 0011
-Wurstwaren, einschliesslich Coppa,
-Blasenschinken und Lachsschinken
-1601. 0021
-1602. 4910
-0210. 1991
-Inbegriffen im präferenziellen Zollkontingent 301 von 3715 t netto gemäss Freihandelsverordnung vom 8. März 200271
-
-583
-
-71
-3148
-
-[2002 1158, 2004 4599 4971, 2005 569, 2006 867 2901 2995 4659, 2007 1469 2273
-3417. AS 2008 3519 Art. 7]. Siehe heute: die V vom 18. Juni 2008 (SR 632.421.0).
-
-53
+43
 
 916.01
 
@@ -6253,18 +6712,48 @@ Zollkontingentes
 
 [1]
 
-06.4
+05.72
 
+davon Schaffleisch der folgenden Tarif- 0204. 1010
+nummern:
+2110
+2210
+2310
+3010
+4110
+4210
+4310
+[d] im Sinne einer Mindestmenge
+
+4500
+[d]
+
+05.73
+
+davon Pferdefleisch der folgenden Tarif- 0205. 0010
+nummern:
+[e] im Sinne einer Mindestmenge
+Tiere zum Schlachten, Fleisch vorwiegend auf der Basis von Kraftfutter
+produziert:
+Luftgetrockneter Rohschinken
+0210. 1191
+1991
+Inbegriffen im präfenziellen Zollkontingent Nr. 101 von 1000 t gemäss Freihandelsverordnung vom 8. März 2002
+Dosen- und Kochschinken
+1602. 4111
+4191
+4210
+Wurstwaren, einschliesslich Coppa,
+1601. 0011
+Blasenschinken und Lachsschinken
+1601. 0021
+1602. 4910
+0210. 1991
 Übriges:
-von Geflügel, inkl. Geflügelkonserven
+von Geflügel, inkl. Geflügelkonserven 0207. 1110
 und Schlachtnebenprodukte von
-Geflügel
-
-vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
-Schlachtschweine (Freizonen)
-
-0207. 1110
 1210
+Geflügel
 1311
 1321
 1481
@@ -6284,6 +6773,56 @@ Schlachtschweine (Freizonen)
 3691
 0210. 9931
 9941
+
+4000
+[e]
+
+06
+06.1
+
+06.2
+06.3
+
+06.4
+
+44
+
+54 500
+583
+
+71
+3148
+
+50 698
+42 200
+[2]
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Warenbezeichnung
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
+vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
+Schlachtschweine (Freizonen)
+
 9951
 9961
 9971
@@ -6306,21 +6845,11 @@ Schlachtschweine (Freizonen)
 1602. 4210
 4910
 
-[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-[2] Richtmenge
-
-54
-
-50 698
-42 200
-[2]
-
 8498
 [2]
 
-916.01
-
-Agrareinfuhrverordnung
+[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+[2] Richtmenge
 
 4. Marktordnung Milchprodukte
 Nummer des
@@ -6359,18 +6888,14 @@ Milchpulver
 
 Verschiedene Milchprodukte
 
-07.4
-
-Butter und andere Fettstoffe aus der
-Milch
-
-07.5
-
-«Fontalkontingent»
-
-07.6
-
-Übrige Milchprodukte
+0402. 2111
+2911
+0403. 1091
+9041
+9051
+9091
+0404. 9081
+0405. 2010
 
 Umfang des
 Zollkontingentes
@@ -6378,64 +6903,18 @@ Zollkontingentes
 [1]
 
 527 000
+
 (Liter pro Tag)
 
-62 128
+60 000
 [3]
 (Tonnen)
 
-0402. 2111
-2911
-0403. 1091
-9041
-9051
-ex 0403. 9091
-0404. 9081
-0405. 2011
-2019
-0405. 1011
-1091
-9010
-ex 0406. 9051
-ex
-9059
-0401. 3010
-3020
-0402. 1000
-2120
-2920
-9110
-9120
-9910
-9920
-0403. 1020
-9031
-9039
-9061
-9069
-9072/
-9079
-0404. 1000
-9011
-9019
-9099
-0406. 1010
-1020
-1090
-2010
-2090
-3010
-3090
-
-300
+[4]
 200
+[5]
 
-100
-2 624
-[7]
-[8]
-
-55
+45
 
 916.01
 
@@ -6450,18 +6929,78 @@ Erzeugnis
 
 [1]
 
+07.4
+07.41
+07.41.1
+07.42
+07.5
+
+Butter
+frisch, nicht gesalzen
+andere
+...
+andere Fettstoffe aus der Milch
+«Fontalkontingent»
+
+07.6
+
+Inbegriffen im präfenziellen Zollkontingent Nr. 121 von 5000 t gemäss Verordnung über die Ein- und Ausfuhr von Käse
+im Verkehr mit der Europäischen
+Gemeinschaft vom 8. März 2002, SR
+632.110.411
+Übrige Milchprodukte
+
+46
+
 Tarifnummer(n)
 
 [1]
-
-ex
-ex
 
 Umfang des
 Zollkontingentes
 (Tonnen)
 [1]
 
+0405. 1011
+1091
+
+1100
+
+0405. 9010
+ex 0406. 9051
+ex
+9059
+
+10
+2 624
+[7]
+
+0401. 3010
+3020
+0402. 1000
+2120
+2920
+9110
+9120
+9910
+9920
+0403. 1020
+9031
+9039
+9061
+9069
+9071
+0404. 1000
+9011
+9019
+9099
+0406. 1010
+1020
+1090
+2010
+2090
+3010
+3090
 4010
 4021
 4029
@@ -6472,18 +7011,45 @@ Zollkontingentes
 9021
 9031
 9039
+ex
 9051
+ex
 9059
 9060
+
+[8]
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+[1]
+
+[1]
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
 9091
 9099
-
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] ohne 0401.1090, 2090; 0402.2119, 2919; 0403.1010 (Schoggigesetz); 0403.1099, 9049,
-9059, 9099; 0404.9081; 0405.1019, 1099, 2091/2099, 9090.
-[3] in Milchäquivalenten: 23 360 Tonnen
-[4] ...
-[5] ...
+9059, 9099; 0404.9081; 0405.1019, 1099, 2090, 9090.
+[3] in Milchäquivalenten: 22 560 Tonnen
+[4] Import aufgrund eines Übernahmeschlüssels
+[5] in Milchäquivalenten: 1000 Tonnen
 [6] ...
 [7] in Milchäquivalenten: 26 240 Tonnen
 [8] Die Überschreitung der Zollkontingentsmenge ist möglich
@@ -6513,54 +7079,17 @@ Zollkontingentes
 09.2
 
 Vogeleier in der Schale, davon
-0407. 0010
 Konsumeier
+Verarbeitungseier für die
+Nahrungsmittelindustrie
+
 0407. 0010
 0407. 0010
-Verarbeitungseier für die Nahrungsmittelindustrie
-Verarbeitungseier für die Nahrungs0407. 0010
-mittelindustrie für 200872
-Es dürfen ausschliesslich Eier importiert
-werden, die von Haushühnern stammen,
-die nach den Anforderungen gemäss
-Anhang 1 Tabelle 9 der Tierschutzverordnung vom 23. April 200873 gehalten
-werden.
-
-09.2.1
-
-72
-73
-
-56
-
-Gültig ab 1. Dezember 2008.
-SR 455.1
+0407. 0010
 
 33 735
-16 428
-17 307
-2 000
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarif- Umfang des Nummer des
-num- Zollkontin- Zollkontingentes
-mer(n) gentes
-(Tonnen
-brutto)
-
-[1]
-
-[1]
-
-[1]
+19 428
+14 307
 
 10
 
@@ -6582,8 +7111,6 @@ Eiprodukte andere
 
 6 866
 
-[1]
-
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 6. Marktordnung Schnittblumen
@@ -6602,17 +7129,21 @@ Zollkontingentes
 
 Schnittblumen
 
-0603. 1110
-1210
-1310
-1410
-1911
-1919
+0603. 1031
+1041
+1051
+1059
 
 4590
 [1]
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
+
+47
+
+916.01
+
+Landwirtschaft
 
 7. Marktordnung Kartoffeln, inklusive Saatkartoffeln, sowie
 Kartoffelprodukte
@@ -6621,9 +7152,13 @@ Zollkontingentes
 
 Erzeugnis
 
-Tarifnummer(n) Umfang des
+Tarifnummer(n)
+
+Umfang des
 Zollkontingentes
 (Tonnen)
+
+[1]
 
 [1]
 
@@ -6637,81 +7172,74 @@ Kartoffeln, inklusive Saatkartoffeln,
 sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 
-14.1
-14.1.1
-14.1.2
-
-74
-
-Vorübergehende Erhöhung des
-Zollkontingentes für 200974
-Vorübergehende Erhöhung des
-Zollkontingentes für 200975
-
-[1]
-
-0701. 1010
+0701.1010
 9010
-0701. 9010
-
-18 250
-
-0701. 9010
-
-4 200
-
-9 000
-
-gültig ab 3. Februar 2009
-
-57
-
-916.01
-
-14.2
-
-Landwirtschaft
-
-Kartoffelprodukte
-
-0710. 1010
+0701.1010
+9010
+0701.1010
+9010
+0701.1010
+9010
+0710.1010
 9021
-0712. 9021
-1105. 1011
+0712.9021
+1105.1011
 2011
-2001. 9031
-2004. 1012
-1013
-1092
-1093
+2001.9031
+2004.1011
+1091
 9028
 9051
-2005. 2021
+2005.2021
 2022
 2092
 2093
-9921
-9951
+9021
+9051
 
-4 000
+18 250
+
+14.1
+14.1.1
+14.1.2
+14.1.3
+14.2
+
+Vorübergehende Erhöhung des Zollkontingentes für 200234
+Vorübergehende Erhöhung des Zollkontingentes für 200235
+Vorübergehende Erhöhung des Zollkontingentes für 200236
+Kartoffelprodukte
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+
+34
+35
+36
+
+48
+
+gültig ab 3. Mai 2002
+gültig ab 1. November 2002
+gültig ab 1. Dezember 2002
+
+2 500
+2 000
+2 200
+4 000
+
+916.01
+
+Agrareinfuhrverordnung
 
 8. Marktordnung Gemüse
 Nummer des
 Zollkontingentes
 
-Erzeugnis
-
 15
 
+Erzeugnis
+
 Gemüse
-
-75
-
-gültig ab 7. Mai 2009
-
-58
 
 Tarifnummer(n)
 
@@ -6748,29 +7276,6 @@ Zollkontingentes
 9010
 9011
 9020
-
-166 076
-[2]
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-
-[1]
-
-[1]
-
 9021
 9090
 0704. 1010
@@ -6798,6 +7303,31 @@ Zollkontingentes
 9070
 9071
 9080
+
+166 076
+[2]
+
+49
+
+916.01
+
+Nummer des
+Zollkontingentes
+
+Landwirtschaft
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
 9081
 0705. 1111
 1118
@@ -6825,28 +7355,6 @@ Zollkontingentes
 2921
 2930
 2931
-
-59
-
-916.01
-
-Nummer des
-Zollkontingentes
-
-Landwirtschaft
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-
-[1]
-
-[1]
-
 2940
 2941
 2950
@@ -6873,8 +7381,30 @@ Zollkontingentes
 9051
 9060
 9061
-9090
 ex
+9090
+
+50
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
 0707. 0010
 0011
 0020
@@ -6899,31 +7429,11 @@ ex
 2098
 9080
 9081
-0709. 2010
+0709. 1010
+1011
+2010
 2011
 2090
-
-60
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-
-[1]
-
-[1]
-
 3010
 3011
 4010
@@ -6949,12 +7459,32 @@ Zollkontingentes
 9050
 9051
 9060
+
+51
+
+916.01
+
+Nummer des
+Zollkontingentes
+
+Landwirtschaft
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
 9061
 9070
 9071
 9080
-9083
-9084
 9099
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
@@ -6983,12 +7513,6 @@ Tiefkühlgemüse
 
 4500
 
-61
-
-916.01
-
-Landwirtschaft
-
 10. Marktordnung Obst
 Nummer des
 Zollkontingentes
@@ -7005,9 +7529,7 @@ Aprikosen, Kirschen, Pflaumen
 (einschliesslich Zwetschgen) und
 Schlehen, frisch
 
-19
-
-Andere Früchte, frisch
+52
 
 Tarifnummer(n)
 
@@ -7039,31 +7561,57 @@ Zollkontingentes
 4092
 4093
 4095
-ex 0810. 1010
-ex
-1011
-ex
-2010
-ex
-2011
-ex
-2020
-ex
-2021
-ex
-2030
-ex
-9093
-ex
-9094
-ex
-9096
 
 15 800
 [2]
 
 16 340
 [2]
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+19
+
+Erzeugnis
+
+Andere Früchte, frisch
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
+ex 0810.
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+ex
+
+1010
+1011
+2010
+2011
+2020
+2021
+2030
+3010
+3011
+3020
 
 13 360
 [2]
@@ -7097,15 +7645,6 @@ Zollkontingentes
 
 Obst zu Most- und Brennzwecken
 
-21
-
-Erzeugnisse aus Kernobst
-(in Kernobstäquivalenten)
-
-62
-
-ex
-
 0808. 1011
 2011
 
@@ -7114,12 +7653,59 @@ ex
 2009. 7111
 7121
 7910
+8028
+8031
+8041
+9011
+9031
+9041
+9051
+9071
+9081
+2202. 9021
+9051
+9071
+2206. 0011
 
 244
 
+ex 1302. 2019
+ex
+2029
+
+240
+
+2009. 7111
+7121
+7910
+8028
+
+3100
+
+ex
+21
+
+Erzeugnisse aus Kernobst
+(in Kernobstäquivalenten)
+
+29
+
+Pektin, Nicht zum Amidieren,
+Hydrolisieren, Verseifen,
+Standardisieren bestimmt;
+autonomes Zollkontingent
+
+31
+
+Erzeugnisse aus Kernobst
+(in Kernobstäquivalenten)
+autonomes Zollkontingent
+
+53
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaft
 
 Nummer des
 Zollkontingentes
@@ -7140,7 +7726,6 @@ Zollkontingentes
 
 [1]
 
-8028
 8031
 8041
 9011
@@ -7153,51 +7738,7 @@ Zollkontingentes
 9051
 9071
 2206. 0011
-29
-
-Pektin, Nicht zum Amidieren,
-Hydrolisieren, Verseifen,
-Standardisieren bestimmt;
-autonomes Zollkontingent
-
-ex 1302. 2019
-ex
-2029
-
-240
-
-31
-
-Erzeugnisse aus Kernobst
-(in Kernobstäquivalenten)
-autonomes Zollkontingent
-
-2009. 7111
-7121
-7910
-8028
-8031
-8041
-9011
-9031
-9041
-9051
-9071
-9081
-2202. 9021
-9051
-9071
-2206. 0011
-
-3100
-
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-
-63
-
-916.01
-
-Landwirtschaft
 
 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
 Nummer des
@@ -7214,7 +7755,9 @@ Zollkontingentes
 
 26
 
-Hartweizen, zur menschlichen Ernährung 1001. 1032
+Hartweizen, nicht denaturiert
+
+1001. 1031
 
 110 000.00
 [2]
@@ -7223,30 +7766,22 @@ Hartweizen, zur menschlichen Ernährung 1001. 1032
 
 Brotgetreide
 
+1001. 9031
+1002. 0031
+1007. 0021
+1008. 1021
+2021
+9021
+9051
+
 70 000.00
 [2]
 
-27.1
-
-Vorübergehende Erhöhung des Zollkontingentes für 2007
-Vorübergehende Erhöhung des Zollkontingentes für 2008
-
-27.2
 28
 
 Grobgetreide zur menschlichen
 Ernährung
 
-1001. 9032
-1002. 0032
-1007. 0021
-1008. 1021
-2021
-9022
-9051
-
-30 000
-30 000
 1003. 0061
 1004. 0031
 1005. 9021
@@ -7256,6 +7791,12 @@ Ernährung
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
+
+54
+
+916.01
+
+Agrareinfuhrverordnung
 
 13. Marktordnung Wein, Traubensaft und -most
 Nummer des
@@ -7299,12 +7840,6 @@ Wein
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-64
-
-916.01
-
-Agrareinfuhrverordnung
 
 14. Zubereitungen der für die Tierfütterung verwendeten Art
 Nummer des
@@ -7356,2006 +7891,23 @@ Zollkontingentes
 Kasein
 
 3501. 1010
-9010
+3501. 9010
 
 697 [1]
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-65
+55
 
 916.01
 
 Landwirtschaft
 
-Anhang 4a76
-(Art. 22a und 22b–22g)
-
-Marktordnungsspezifische Vorschriften: Unterstellte Produkte
-1. Marktordnung Tiere der Pferdegattung
-Tarifnummer
-
-Tierbezeichnung
-
-0101.
-
-Pferde, Esel, Maultiere und Maulesel, lebend:
-– reinrassige Zuchttiere:
-– – Pferde:
-– – – innerhalb des Zollkontingentes (K-Nr. 1) eingeführt
-– – – andere (ausserhalb des Zollkontingents eingeführt)
-– – Esel:
-– – – innerhalb des Zollkontingentes (K-Nr. 1) eingeführt
-– – – andere (ausserhalb des Zollkontingents eingeführt)
-– andere:
-– – Esel, Maultiere und Maulesel:
-– – – andere (als zum Schlachten sowie Wildesel):
-– – – – innerhalb des Zollkontingents (K-Nr. 1) eingeführt
-– – – – andere (ausserhalb des Zollkontingents eingeführt)
-– – andere:
-– – – andere (als zum Schlachten):
-– – – – innerhalb des Zollkontingentes (K-Nr. 1) eingeführt
-– – – – andere:
-– – – – – mit einer Widerristhöhe von mehr als 1,48 m
-– – – – – mit einer Widerristhöhe von mehr als 1,35 m, jedoch nicht mehr
-als 1,48 m
-– – – – – mit einer Widerristhöhe von nicht mehr als 1,35 m
-
-1011
-1019
-1021
-1029
-
-9021
-9029
-9095
-9096
-9097
-9098
-
-2. Marktordnung über die Einfuhr von Getreide, Futtermitteln,
-Stroh und Waren, bei deren Verarbeitung Futtermittel anfallen
-Tarifnummer
-
-0505.
-0508.
-
-Warenbezeichnung
-
-9011
-0091
-
-0511.
-
-9110
-
-76
-
-66
-
-– – Mehl und Abfälle von Federn oder Federteilen:
-– – – zu Futterzwecken
-– – Garnelenschalen, auch gemahlen, zu Futterzwecken
-Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen;
-nicht lebende Tiere der Kapitel 1 oder 3, zur menschlichen Ernährung nicht
-geeignet:
-– – Waren aus Fischen oder aus Krebstieren, Weichtieren oder anderen
-wirbellosen Wassertieren; nichtlebende Tiere des Kapitels 3:
-– – – Kleinfische (ausgenommen frische, gesalzene oder gefrorene
-Fische), Krebs- und Weichtiere, auch gemahlen, zu Futterzwecken
-
-Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 6225).
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-0708.
-0709.
-0712.
-
-916.01
-
-Warenbezeichnung
-
-9911
-9919
-
-– – andere:
-– – – zu Futterzwecken:
-– – – – Tierblut
-– – – – andere
-
-9010
-
-– – Guarbohnen, zu Futterzwecken
-
-9091
-
-– – – Zuckermais, zu Futterzwecken
-
-9070
-
-– – Zuckermais, zu Futterzwecken
-Trockene Hülsenfrüchte, ausgelöste, auch geschält oder zerkleinert:
-– Erbsen (Pisum sativum):
-– – ganz, unbearbeitet:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– – – zur Herstellung von Bier
-– – andere:
-– – – zu Futterzwecken
-– – – zur Herstellung von Bier
-– Kichererbsen:
-– – ganz, unbearbeitet:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– – – zur Herstellung von Bier
-– – andere:
-– – – zu Futterzwecken
-– – zur Herstellung von Bier
-– Bohnen (Vigna spp., Phaseolus spp.):
-– – Bohnen der Arten Vigna mungo (L.) Hepper oder Vigna radiata (L.)
-Wilczek:
-– – – ganz, unbearbeitet:
-– – – – zu Futterzwecken
-– – – – zu technischen Zwecken
-– – – – zur Herstellung von Bier
-– – – andere:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Bier
-– – Adzukibohnen (Phaseolus oder Vigna angularis):
-– – – ganz, unbearbeitet:
-– – – – zu Futterzwecken
-– – – – zu technischen Zwecken
-– – – – zur Herstellung von Bier
-– – – andere:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Bier
-– – Gartenbohnen (Phaseolus vulgaris):
-– – – ganz, unbearbeitet:
-– – – – zu Futterzwecken
-– – – – zu technischen Zwecken
-– – – – zur Herstellung von Bier
-– – – andere:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Bier
-– – andere:
-– – – ganz, unbearbeitet:
-– – – – zu Futterzwecken
-
-0713.
-1011
-1012
-1013
-1091
-1092
-2011
-2012
-2013
-2091
-2092
-
-3111
-3112
-3113
-3191
-3192
-3211
-3212
-3213
-3291
-3292
-3311
-3312
-3313
-3391
-3392
-3911
-
-67
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-3912
-3913
-3991
-3992
-4011
-4012
-4013
-4091
-4092
-
-5012
-5013
-5014
-5091
-5092
-9011
-9012
-9013
-9091
-9092
-0714.
-
-1010
-2010
-9010
-0802.
-
-2110
-2120
-2210
-2220
-3110
-3120
-3210
-
-68
-
-– – – – zu technischen Zwecken
-– – – – zur Herstellung von Bier
-– – – andere:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Bier
-– Linsen:
-– – ganz, unbearbeitet:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– – – zur Herstellung von Bier
-– – andere:
-– – – zu Futterzwecken
-– – – zur Herstellung von Bier
-– Puffbohnen, Saubohnen oder Dicke Bohnen (Vicia faba var. major)
-und Pferdebohnen oder Ackerbohnen (Vicia faba var. equina,
-Vicia faba var. minor):
-– – ganz, unbearbeitet:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– – – zur Herstellung von Bier
-– – andere:
-– – – zu Futterzwecken
-– – – zur Herstellung von Bier
-– andere:
-– – ganz, unbearbeitet:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– – – zur Herstellung von Bier
-– – andere:
-– – – zu Futterzwecken
-– – – zur Herstellung von Bier
-Wurzeln von Maniok, Maranta oder Salep, Topinambur, Süsskartoffeln
-und ähnliche Wurzeln und Knollen mit hohem Gehalt an Stärke oder
-Inulin, frisch, gekühlt, gefroren oder getrocknet, auch in Stücke zerteilt
-oder agglomeriert in Form von Pellets; Mark des Sagobaumes:
-– Wurzeln von Maniok:
-– – zu Futterzwecken
-– Süsskartoffeln:
-– – zu Futterzwecken
-– andere:
-– – zu Futterzwecken
-Andere Schalenfrüchte, frisch oder getrocknet, auch ohne Schalen oder
-enthäutet:
-– Haselnüsse (Corylus spp.):
-– – in der Schale:
-– – – zu Futterzwecken
-– – – zur Ölgewinnung
-– – ohne Schale:
-– – – zu Futterzwecken
-– – – zur Ölgewinnung
-– Walnüsse:
-– – in der Schale:
-– – – zu Futterzwecken
-– – – zur Ölgewinnung
-– – ohne Schale:
-– – – zu Futterzwecken
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-Warenbezeichnung
-
-3220
-0813.
-4081
-4092
-
-5012
-5021
-
-5081
-5092
-0901.
-
-9011
-
-1001.
-1011
-1021
-1060
-1070
-9011
-9021
-9060
-9070
-1002.
-
-0011
-0021
-0060
-0070
-
-1003.
-
-916.01
-
-0010
-0020
-0030
-0040
-0061
-0069
-0070
-
-– – – zur Ölgewinnung
-Früchte, getrocknet, andere als solche der Nrn. 0801 bis 0806; Mischungen
-von getrockneten Früchten oder von Schalenfrüchten dieses Kapitels:
-– – – Steinobst, anderes, ganz:
-– – – – zu Futterzwecken
-– – – andere:
-– – – – zu Futterzwecken
-– Mischungen von getrockneten Früchten oder von Schalenfrüchten
-dieses Kapitels:
-– – von Schalenfrüchten der Nrn. 0801 oder 0802:
-– – – mehr als 50 Gewichtsprozent Mandeln und/oder Walnüsse
-enthaltend:
-– – – – Haselnüsse und/oder Walnüsse enthaltend, zu Futterzwecken
-– – – andere:
-– – – – Haselnüsse und/oder Walnüsse enthaltend, zu Futterzwecken
-– – andere:
-– – – mehr als 40 Gewichtsprozent ganze Pflaumen und gesamthaft
-nicht mehr als 20 Gewichtsprozent Aprikosen und/oder Kernobst
-enthaltend:
-– – – – zu Futterzwecken
-– – – andere:
-– – – – Früchte der Nrn. 0813.4081 bis 0813.4099 enthaltend,
-zu Futterzwecken
-– – Kaffeeschalen oder Kaffeehäutchen:
-– – – zu Futterzwecken
-Weizen und Mengkorn:
-– Hartweizen:
-– – zur Aussaat
-– – zur Herstellung von Braumalz oder Bier
-– – anderer:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– andere:
-– – zur Aussaat
-– – zur Herstellung von Braumalz oder Bier
-– – anderer:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-Roggen:
-– zur Aussaat
-– zur Herstellung von Braumalz oder Bier
-– – anderer:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-Gerste:
-– zur Aussaat
-– zur Herstellung von Braumalz oder Bier
-– Spitzmalz oder zur Herstellung von Spitzmalz
-– zur Herstellung von Kaffee-Ersatzmitteln
-– andere:
-– – zur menschlichen Ernährung:
-– – – innerhalb des Zollkontingents (K-Nr. 28) eingeführt
-– – – andere
-– – zu Futterzwecken
-
-69
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-0080
-1004.
-
-0010
-0020
-0031
-0039
-0040
-0050
-
-1005.
-
-1000
-9010
-9021
-9029
-9030
-9040
-
-1006.
-1010
-1020
-2010
-2020
-3010
-3020
-4010
-4020
-1007.
-
-0010
-0030
-0040
-
-1008.
-1010
-1030
-1040
-2010
-2030
-2040
-3010
-3030
-3040
-
-70
-
-– – zu technischen Zwecken
-Hafer:
-– zur Aussaat
-– zur Herstellung von Braumalz oder Bier
-– anderer:
-– – zur menschlichen Ernährung:
-– – – innerhalb des Zollkontingents (K-Nr. 28) eingeführt
-– – – anderer
-– – zu Futterzwecken
-– – zu technischen Zwecken
-Mais:
-– zur Aussaat
-– anderer:
-– – zur Herstellung von Braumalz oder Bier
-– – anderer:
-– – – zur menschlichen Ernährung:
-– – – – innerhalb des Zollkontingents (K-Nr. 28) eingeführt
-– – – – anderer
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-Reis:
-– Reis in Strohhülse (Paddy-Reis):
-– – zur Herstellung von Braumalz oder Bier
-– – zu Futterzwecken
-– Reis, geschält (Cargo-Reis oder Braunreis):
-– – zur Herstellung von Braumalz oder Bier
-– – zu Futterzwecken
-– Reis, geschliffen oder halbgeschliffen, auch poliert oder glasiert:
-– – zur Herstellung von Braumalz oder Bier
-– – zu Futterzwecken
-– Bruchreis:
-– – zur Herstellung von Braumalz oder Bier
-– – zu Futterzwecken
-Körnersorghum:
-– zur Herstellung von Braumalz oder Bier
-– anderes:
-– – zu Futterzwecken
-– – zu technischen Zwecken
-Buchweizen, Hirse und Kanariensaat; anderes Getreide
-– Buchweizen:
-– – zur Herstellung von Braumalz oder Bier
-– – anderer:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– Hirse:
-– – zur Herstellung von Braumalz oder Bier
-– – andere:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– Kanariensaat:
-– – zur Herstellung von Braumalz oder Bier
-– – andere:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-916.01
-
-Warenbezeichnung
-
-9013
-9014
-9033
-9034
-9041
-9061
-9071
-1101.
-0051
-0059
-1102.
-1051
-1059
-2020
-9013
-9052
-9062
-1103.
-
-1111
-1112
-1191
-1192
-1310
-1320
-1911
-1912
-1921
-1922
-1931
-1932
-1991
-1993
-
-– anderes Getreide:
-– – Triticale:
-– – – zur Aussaat
-– – – zur Herstellung von Braumalz oder Bier
-– – – anderer:
-– – – zu Futterzwecken
-– – – zu technischen Zwecken
-– – anderes:
-– – – zur Herstellung von Braumalz oder Bier
-– – – anderes:
-– – – – zu Futterzwecken
-– – – – zu technischen Zwecken
-Mehl von Weizen oder Mengkorn:
-– zu Futterzwecken:
-– – Quellmehl
-– – anderes
-Mehl von Getreide, anderes als von Weizen oder Mengkorn:
-– Mehl von Roggen:
-– – zu Futterzwecken:
-– – – Quellmehl
-– – – anderes
-– Mehl von Mais:
-– – zu Futterzwecken
-– anderes:
-– – von Triticale:
-– – – zu Futterzwecken
-– – von Reis:
-– – – zu Futterzwecken
-– – anderes:
-– – – zu Futterzwecken
-Grütze, Griess und Agglomerate in Form von Pellets, von Getreide:
-– Grütze und Griess:
-– – von Weizen:
-– – – Hartweizengriess in Behältnissen von mehr als 5 kg:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – andere:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – von Mais:
-– – – zur Herstellung von Braumalz oder Bier
-– – – zu Futterzwecken
-– – von anderem Getreide
-– – – von Roggen, Mengkorn oder Triticale:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – von Hafer:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – von Reis:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – von anderem Getreide:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-
-71
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-2011
-2012
-2021
-2022
-2091
-2092
-1104.
-
-1210
-1220
-1911
-1912
-1921
-1922
-1991
-1993
-
-2210
-2230
-2310
-2320
-2911
-2912
-2921
-2923
-2931
-2933
-2991
-2993
-
-3011
-3012
-3021
-3039
-3070
-
-72
-
-– Agglomerate in Form von Pellets:
-– – von Weizen:
-– – – zur Herstellung von Braumalz oder Bier
-– – – zu Futterzwecken
-– – von Roggen, Mengkorn oder Triticale:
-– – – zur Herstellung von Braumalz oder Bier
-– – – zu Futterzwecken
-– – von anderem Getreide:
-– – – zur Herstellung von Braumalz oder Bier
-– – – zu Futterzwecken
-Getreidekörner, anders bearbeitet (z. B. geschält, gequetscht, in Flocken,
-gerollt, geschnitten oder geschrotet), ausgenommen Reis der Nr. 1006;
-Getreidekeime, ganz, gequetscht, in Flocken oder gemahlen:
-– Körner, gequetscht oder in Flocken:
-– – von Hafer:
-– – – zur Herstellung von Braumalz oder Bier
-– – – zu Futterzwecken
-– – von anderem Getreide:
-– – – von Weizen, Roggen, Mengkorn oder Triticale:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – von Gerste:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – von anderem Getreide:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– anders bearbeitete Körner (z.B. geschält, gerollt, geschnitten oder
-geschrotet):
-– – von Hafer:
-– – – zur Herstellung von Braumalz oder Bier
-– – – zu Futterzwecken
-– – von Mais:
-– – – zur Herstellung von Braumalz oder Bier
-– – – zu Futterzwecken
-– – von anderem Getreide:
-– – – von Weizen, Roggen, Mengkorn oder Triticale:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – von Hirse:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – von Gerste:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– – – von anderem Getreide:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-– Getreidekeime, ganz, gequetscht, in Flocken oder gemahlen:
-– – zur Herstellung von Ölen oder Fetten zu Speisezwecken oder zu
-technischen Zwecken:
-– – – Maiskeime:
-– – – – für Extraktionswerke
-– – – – für Presswerke
-– – – Weizenkeime
-– – – andere
-– – zur Herstellung von Ölen oder Fetten zu Futterzwecken
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-916.01
-
-Warenbezeichnung
-
-3081
-3091
-3093
-1105.
-1021
-2021
-1106.
-
-1010
-2010
-3010
-1107.
-1011
-1013
-1091
-1094
-2011
-2013
-2091
-2094
-1108.
-1110
-1120
-1210
-1220
-1310
-1320
-1410
-1420
-
-– – andere:
-– – – von Weizen (einschliesslich Dinkel), Roggen, Mengkorn oder
-Triticale:
-– – – – zu Futterzwecken
-– – – andere:
-– – – – zur Herstellung von Braumalz oder Bier
-– – – – zu Futterzwecken
-Mehl, Griess, Pulver, Flocken, Granulat und Agglomerate in Form von
-Pellets, von Kartoffeln:
-– Mehl, Griess und Pulver:
-– – zu Futterzwecken
-– Flocken, Granulat und Agglomerate in Form von Pellets:
-– – zu Futterzwecken
-Mehl, Griess und Pulver von trockenen Hülsenfrüchten der Nr. 0713,
-von Sagomark oder von Wurzeln oder Knollen der Nr. 0714 und von
-Erzeugnissen des Kapitels 8:
-– von trockenen Hülsenfrüchten der Nr. 0713:
-– – zu Futterzwecken
-– von Sagomark oder von Wurzeln oder Knollen der Nr. 0714:
-– – zu Futterzwecken
-– von Erzeugnissen des Kapitels 8:
-– – zu Futterzwecken
-Malz, auch geröstet:
-– nicht geröstet:
-– – nicht zerkleinert:
-– – – zur Herstellung von Bier
-– – – zu Futterzwecken
-– – anderes:
-– – – zur Herstellung von Bier
-– – anderes:
-– – – – zu Futterzwecken
-– geröstet:
-– – nicht zerkleinert:
-– – – zur Herstellung von Bier
-– – – zu Futterzwecken
-– – anderes:
-– – – zur Herstellung von Bier
-– – – anderes:
-– – – – zu Futterzwecken
-Stärke; Inulin:
-– Stärke:
-– – Weizenstärke:
-– – – zur Herstellung von Bier
-– – – zu Futterzwecken
-– – Maisstärke:
-– – – zur Herstellung von Bier
-– – – zu Futterzwecken
-– – Kartoffelstärke:
-– – – zur Herstellung von Bier
-– – – zu Futterzwecken
-– – Maniokstärke (Cassavestärke):
-– – – zur Herstellung von Bier
-– – – zu Futterzwecken
-
-73
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-1911
-1912
-1991
-1992
-2010
-2020
-1201.
-
-0010
-0021
-0023
-0024
-0026
-0027
-0091
-
-1202.
-1010
-1021
-1023
-1024
-1026
-1027
-2010
-2021
-2023
-2024
-2026
-2027
-1203.
-
-0010
-0021
-0023
-0024
-0026
-0027
-
-74
-
-– – andere Stärke:
-– – – Reisstärke:
-– – – – zur Herstellung von Bier
-– – – – zu Futterzwecken
-– – – andere:
-– – – – zur Herstellung von Bier
-– – – – zu Futterzwecken
-– Inulin:
-– – zur Herstellung von Bier
-– – zu Futterzwecken
-Sojabohnen, auch geschrotet:
-– zu Futterzwecken, andere als solche zur Ölgewinnung
-– zur Ölgewinnung:
-– – zu Futterzwecken
-– – zur Herstellung von Speiseöl:
-– – – durch Extraktion
-– – – durch Pressen
-– – andere:
-– – – durch Extraktion
-– – – durch Pressen
-– andere:
-– – zur Herstellung von Nahrungsmitteln
-Erdnüsse, weder geröstet noch auf andere Weise hitzebehandelt,
-auch geschält oder geschrotet:
-– in der Schale:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-– geschält oder geschrotet:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-Kopra:
-– zu Futterzwecken, andere als solche zur Ölgewinnung
-– zur Ölgewinnung:
-– – zu Futterzwecken
-– – zur Herstellung von Speiseöl:
-– – – durch Extraktion
-– – – durch Pressen
-– – andere:
-– – – durch Extraktion
-– – – durch Pressen
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-1204.
-
-916.01
-
-Warenbezeichnung
-
-0010
-0021
-0023
-0024
-0026
-0027
-
-1205.
-1010
-1021
-1023
-1024
-1026
-1027
-1040
-1051
-1053
-1054
-1056
-1057
-9010
-9021
-9023
-9024
-9026
-9027
-9040
-9051
-9053
-9054
-9056
-9057
-
-Leinsamen, auch geschrotet:
-– zu Futterzwecken, andere als solche zur Ölgewinnung
-– zur Ölgewinnung:
-– – zu Futterzwecken
-– – zur Herstellung von Speiseöl:
-– – – durch Extraktion
-– – – durch Pressen
-– – andere:
-– – – durch Extraktion
-– – – durch Pressen
-Rübsen- oder Rapssamen, auch geschrotet:
-– Rübsen- oder Rapssamen mit geringem Gehalt an Erucasäure:
-– – Rübsensamen:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – Rapssamen:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– andere:
-– – Rübsensamen:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – Rapssamen:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-
-75
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-1206.
-0010
-0021
-0023
-0024
-0026
-0027
-0040
-0041
-0053
-0054
-0056
-0057
-1207.
-2010
-2021
-2023
-2024
-2026
-2027
-4010
-4021
-4023
-4024
-4026
-4027
-5010
-5021
-5023
-5024
-5026
-5027
-9111
-
-76
-
-Sonnenblumensamen, auch geschrotet:
-– ungeschält:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-– geschält:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-Andere Ölsaaten und ölhaltige Früchte, auch geschrotet:
-– Baumwollsamen:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-– Sesamsamen:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-– Senfsamen:
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – zur Ölgewinnung:
-– – – zu Futterzwecken
-– – – zur Herstellung von Speiseöl:
-– – – – durch Extraktion
-– – – – durch Pressen
-– – – andere:
-– – – – durch Extraktion
-– – – – durch Pressen
-– andere:
-– – Mohnsamen:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-916.01
-
-Warenbezeichnung
-
-9113
-9114
-9115
-9116
-9117
-9921
-9922
-9923
-9924
-9925
-9926
-9931
-9932
-9933
-9934
-9935
-9936
-9941
-9942
-9943
-9944
-9945
-9946
-9951
-9952
-9953
-9954
-9955
-9956
-ex
-
-9991
-
-ex
-
-9993
-
-ex
-ex
-
-9994
-9995
-
-ex
-ex
-
-9996
-9997
-
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – Sheanüsse:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – Palmnüsse und Palmkerne:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – Rizinussamen:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – Saflorsamen:
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – andere (ausgenommen Bucheckern):
-– – – zu Futterzwecken, andere als solche zur Ölgewinnung
-– – – zur Ölgewinnung:
-– – – – zu Futterzwecken
-– – – – zur Herstellung von Speiseöl:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-– – – – andere:
-– – – – – durch Extraktion
-– – – – – durch Pressen
-
-77
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-1208.
-1010
-9010
-1209.
-1010
-
-2911
-2912
-
-9911
-9912
-9991
-1212.
-
-2010
-9110
-9911
-9922
-9991
-1213.
-0091
-0099
-1214.
-
-1010
-9011
-9019
-
-78
-
-Mehl von Ölsaaten oder ölhaltigen Früchten, ausgenommen Senfmehl:
-– von Sojabohnen:
-– – zu Futterzwecken
-– anderes:
-– – zu Futterzwecken
-Samen, Früchte und Sporen, zur Aussaat:
-– Samen von Zuckerrüben:
-– – zu Futterzwecken
-– Samen von Futterpflanzen, ausgenommen Samen von Rüben:
-– – andere:
-– – – von Wicken und Lupinen:
-– – – – zu Futterzwecken
-– – – – zu technischen Zwecken
-– andere:
-– – andere:
-– – – Tamarindenkerne:
-– – – – zu Futterzwecken
-– – – – zu technischen Zwecken
-– – – andere:
-– – – – zu Futterzwecken
-Johannisbrot, Algen, Zuckerrüben und Zuckerrohr, frisch, gekühlt,
-gefroren oder getrocknet, auch in Pulverform; Fruchtkerne und Fruchtsteine und andere pflanzliche Waren (einschliesslich Zichorienwurzeln der
-Varietät Cichorium intybus sativum, nicht geröstet), der hauptsächlich zur
-menschlichen Ernährung dienenden Art, anderweit weder genannt noch
-inbegriffen:
-– Algen:
-– – Mehl, zu Futterzwecken
-– andere:
-– – Zuckerrüben:
-– – – zu Futterzwecken
-– – andere:
-– – – Zichorienwurzeln, getrocknet:
-– – – – zu Futterzwecken
-– – – Johannisbrot, einschliesslich Johannisbrotkerne:
-– – – – andere:
-– – – – – zu Futterzwecken
-– – – andere:
-– – – – zu Futterzwecken
-Stroh und Spreu von Getreide, roh, auch gehäckselt, gemahlen, gepresst
-oder agglomeriert in Form von Pellets:
-– andere:
-– – Stroh, unverarbeitet
-– – andere
-Kohlrüben, Runkelrüben, Wurzeln zu Futterzwecken, Heu, Luzerne, Klee,
-Esparsette, Futterkohl, Lupinen, Wicken und ähnliches Futter,
-auch agglomeriert in Form von Pellets:
-– Mehl und Agglomerate in Form von Pellets, von Luzerne:
-– – zu Futterzwecken
-– andere:
-– – zu Futterzwecken:
-– – – Heu, roh
-– – – andere
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-1404.
-
-916.01
-
-Warenbezeichnung
-
-9010
-
-1501.
-
-0012
-0013
-0022
-0023
-1502.
-0011
-0012
-0019
-1503.
-0010
-1504.
-
-1091
-2010
-3010
-1505.
-0011
-0091
-1506.
-0011
-0012
-0019
-1507.
-1010
-
-9011
-9091
-
-Pflanzliche Erzeugnisse, anderweit weder genannt noch inbegriffen:
-– – Dattelkerne, Erzeugnisse und Abfälle davon, sowie Guarsplits, zu
-Futterzwecken
-Schweinefett (einschliesslich Schweineschmalz) und Geflügelfett, anderes
-als solches der Nrn. 0209 oder 1503:
-– Schweinefett (einschliesslich Schweineschmalz):
-– – zu Futterzwecken:
-– – – roh
-– – – andere
-– Geflügelfett:
-– – zu Futterzwecken:
-– – – roh
-– – – andere
-Fette von Tieren der Rindvieh-, Schaf- oder Ziegengattung, andere als
-solche der Nr. 1503:
-– zu Futterzwecken:
-– – weder ausgeschmolzen noch anders ausgezogen
-– – andere:
-– – – roh
-– – – andere
-Schmalzstearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl,
-weder emulgiert, vermischt noch in anderer Weise zubereitet:
-– zu Futterzwecken
-Fette und Öle und ihre Fraktionen, von Fischen oder Meeressäugetieren,
-auch raffiniert, aber nicht chemisch modifiziert:
-– Fischleberöle und ihre Fraktionen:
-– – andere:
-– – – zu Futterzwecken
-– Fette und Öle und ihre Fraktionen, von Fischen, ausgenommen Leberöle:
-– – zu Futterzwecken
-– Fette und Öle und ihre Fraktionen, von Meeressäugetieren:
-– – zu Futterzwecken
-Wollfett und daraus stammende Fettstoffe, einschliesslich Lanolin:
-– Wollfett, roh:
-– – zu Futterzwecken
-– andere:
-– – zu Futterzwecken
-Andere tierische Fette und Öle und ihre Fraktionen, auch raffiniert,
-aber nicht chemisch modifiziert:
-– zu Futterzwecken:
-– – weder ausgeschmolzen noch anders ausgezogen
-– – andere:
-– – – roh
-– – – andere
-Sojaöl und seine Fraktionen, auch raffiniert, aber nicht chemisch
-modifiziert:
-– rohes Öl, auch entschleimt:
-– – zu Futterzwecken
-– andere:
-– – Fraktionen mit einem Schmelzpunkt, der über demjenigen des
-Sojaöls liegt:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-
-79
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-1508.
-1010
-
-9011
-9091
-1509.
-1010
-9010
-1510.
-0010
-1511.
-1010
-
-9011
-9091
-1512.
-
-1110
-
-1911
-1991
-2110
-1513.
-
-2910
-
-1110
-
-1911
-
-80
-
-Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch
-modifiziert:
-– rohes Öl:
-– – zu Futterzwecken
-– andere:
-– – Fraktionen mit einem Schmelzpunkt, der über demjenigen des
-Erdnussöls liegt:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch
-modifiziert:
-– nicht behandelt:
-– – zu Futterzwecken
-– andere:
-– – zu Futterzwecken
-Andere ausschliesslich aus Oliven gewonnene Öle und ihre Fraktionen,
-auch raffiniert, aber nicht chemisch modifiziert, und Mischungen dieser
-Öle oder Fraktionen mit Ölen oder Fraktionen der Nr. 1509:
-– zu Futterzwecken
-Palmöl und seine Fraktionen, auch raffiniert, aber nicht chemisch
-modifiziert:
-– rohes Öl:
-– – zu Futterzwecken
-– andere:
-– – Fraktionen mit einem Schmelzpunkt, der über demjenigen des
-Palmöls liegt:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-Sonnenblumenöl, Safloröl oder Baumwollsamenöl und ihre Fraktionen,
-auch raffiniert, aber nicht chemisch modifiziert:
-– Sonnenblumenöl oder Safloröl und ihre Fraktionen:
-– – rohe Öle:
-– – – zu Futterzwecken
-– – andere:
-– – – Fraktionen mit einem Schmelzpunkt, der über demjenigen des
-Sonnenblumen- oder Safloröls liegt:
-– – – – zu Futterzwecken
-– – – andere:
-– – – – zu Futterzwecken
-– Baumwollsamenöl und seine Fraktionen:
-– – rohes Öl, auch von Gossypol befreit:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-Kokosöl (Kopraöl), Palmkernöl oder Babassuöl und ihre Fraktionen,
-auch raffiniert, aber nicht chemisch modifiziert:
-– Kokosöl (Kopraöl) und seine Fraktionen:
-– – rohes Öl:
-– – – zu Futterzwecken
-– – andere:
-– – – Fraktionen mit einem Schmelzpunkt, der über demjenigen des
-Kokosöls (Kopraöl) liegt:
-– – – – zu Futterzwecken
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-916.01
-
-Warenbezeichnung
-
-1991
-2110
-
-2911
-2991
-1514.
-
-1110
-1910
-9110
-9910
-1515.
-
-1110
-1910
-2110
-2910
-3010
-5011
-5020
-9011
-9021
-9031
-9091
-
-– – – andere:
-– – – – zu Futterzwecken
-– Palmkernöl oder Babassuöl und ihre Fraktionen:
-– – rohe Öle:
-– – – zu Futterzwecken
-– – andere:
-– – – Fraktionen mit einem Schmelzpunkt, der über demjenigen des
-Palmkern- oder Babassuöls liegt:
-– – – – zu Futterzwecken
-– – – andere:
-– – – – zu Futterzwecken
-Rüböl, Rapsöl oder Senföl und ihre Fraktionen, auch raffiniert, aber nicht
-chemisch modifiziert:
-– Rüb- oder Rapsöl mit geringem Gehalt an Erucasäure und ihre Fraktionen
-– – rohe Öle:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-– andere:
-– – rohe Öle:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-Andere pflanzliche Fette und andere fette pflanzliche Öle (einschliesslich
-Jojoba-Öl) und ihre Fraktionen, auch raffiniert, aber nicht chemisch
-modifiziert:
-– Leinöl und seine Fraktionen:
-– – rohes Öl:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-– Maisöl und seine Fraktionen:
-– – rohes Öl:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-– Rizinusöl und seine Fraktionen:
-– – zu Futterzwecken
-– Sesamöl und seine Fraktionen:
-– – rohes Öl:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-– andere:
-– – Getreidekeimöl:
-– – – zu Futterzwecken
-– – Jojoba-Öl und seine Fraktionen:
-– – – zu Futterzwecken
-– – Tungöl (Holzöl) und seine Fraktionen:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-
-81
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-1516.
-
-1010
-2010
-1517.
-
-1010
-9010
-1518.
-
-0011
-0081
-0093
-1702.
-
-3021
-
-3033
-
-4011
-
-6022
-
-82
-
-Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, ganz oder
-teilweise hydriert, umgeestert, wiederverestert oder elaidiniert,
-auch raffiniert, jedoch nicht anders zubereitet:
-– tierische Fette und Öle und ihre Fraktionen:
-– – zu Futterzwecken
-– pflanzliche Fette und Öle und ihre Fraktionen
-– – zu Futterzwecken
-Margarine; geniessbare Mischungen oder Zubereitungen von tierischen
-oder pflanzlichen Fetten oder Ölen oder von Fraktionen verschiedener
-Fette oder Öle dieses Kapitels, ausgenommen geniessbare Fette und Öle
-und ihre Fraktionen der Nr. 1516:
-– Margarine, ausgenommen flüssige Margarine
-– – zu Futterzwecken
-– andere:
-– – zu Futterzwecken
-Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, gekocht,
-oxidiert, dehydratisiert, geschwefelt, geblasen, durch Hitze im Vakuum
-oder in inertem Gas polymerisiert oder anders chemisch modifiziert,
-ausgenommen solche der Nr. 1516; nicht geniessbare Mischungen oder
-Zubereitungen von tierischen oder pflanzlichen Fetten oder Ölen oder von
-Fraktionen verschiedener Fette oder Öle dieses Kapitels, anderweit weder
-genannt noch inbegriffen:
-– nicht geniessbare Mischungen pflanzlicher Öle:
-– – zu Futterzwecken
-– Sojaöl, epoxidiert:
-– – zu Futterzwecken
-– andere:
-– – zu Futterzwecken
-Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose
-und Fructose (Lävulose), fest; Zuckersirupe ohne Zusatz von Aroma- oder
-Farbstoffen;
-Kunsthonig, auch mit natürlichem Honig vermischt; Zucker und
-Melassen, karamelisiert:
-– Glucose und Glucosesirup, keine Fructose enthaltend oder mit einem
-Gehalt an Fructose, auf die Trockensubstanz bezogen, von weniger als
-20 Gewichtsprozent:
-– – fest:
-– – – chemisch rein:
-– – – – zu Futterzwecken
-– – – andere:
-– – – – andere (andere als solche mit einem Gehalt an Fructose, auf die
-Trockensubstanz bezogen, von 10 Gewichtsprozent oder mehr):
-– – – – – zu Futterzwecken
-– Glucose und Glucosesirup, mit einem Gehalt an Fructose, auf die
-Trockensubstanz bezogen, von 20 Gewichtsprozent oder mehr, jedoch
-weniger als 50 Gewichtsprozent, ausgenommen Invertzucker:
-– – fest:
-– – – zu Futterzwecken
-– andere Fructose und Fructosesirup, mit einem Gehalt an Fructose,
-auf die Trockensubstanz bezogen, von mehr als 50 Gewichtsprozent,
-ausgenommen Invertzucker:
-– – in Sirupform:
-– – – andere:
-– – – – zu Futterzwecken
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-1703.
-
-Warenbezeichnung
-
-9011
-
-9091
-1802.
-
-0010
-
-1905.
-
-9021
-2102.
-
-1091
-2011
-2021
-2103.
-3011
-2301.
-
-.
-
-916.01
-
-1011
-1019
-2010
-
-2302.
-
-1010
-3020
-
-– andere, einschliesslich Invertzucker und andere Zucker und Zuckersirupe mit einem Gehalt an Fructose, auf die Trockensubstanz bezogen,
-von 50 Gewichtsprozent:
-– – fest:
-– – – Invertzucker:
-– – – – zu Futterzwecken
-Melasse aus der Gewinnung oder Raffination von Zucker:
-– andere:
-– – andere:
-– – – zu Futterzwecken
-Kakaoschalen, Kakaohäutchen und andere Kakaoabfälle:
-– zu Futterzwecken
-Back- oder Konditoreiwaren, auch Kakao enthaltend; Hostien, leere
-Oblatenkapseln der für Arzneiwaren verwendeten Art, Siegeloblaten,
-getrocknete Teigblätter aus Mehl oder Stärke und ähnliche Waren:
-– andere:
-– – Brot und andere gewöhnliche Backwaren, ohne Zusatz von Zucker
-oder anderen Süssstoffen, Honig, Eiern, Fett, Käse oder Früchten:
-– – – nicht in Aufmachungen für den Einzelverkauf:
-– – – – Paniermehl:
-– – – – – zu Futterzwecken
-Hefen (lebend oder nichtlebend); andere nichtlebende einzellige
-Mikroorganismen (ausgenommen Vaccine der Nr. 3002):
-– lebende Hefen:
-– – andere als Backhefe (Presshefe):
-– – – zu Futterzwecken
-– nichtlebende Hefen; andere nichtlebende einzellige Mikroorganismen:
-– – nichtlebende Hefen:
-– – – zu Futterzwecken
-– – andere nichtlebende einzellige Mikroorganismen:
-– – – zu Futterzwecken
-Zubereitungen zum Herstellen von Gewürzsaucen und zubereitete
-Gewürzsaucen;
-zusammengesetzte Würzmittel; Senfmehl, auch zubereitet und Senf:
-– – Senfmehl, auch zubereitet, zu Futterzwecken
-Mehl, Pulver und Agglomerate in Form von Pellets, von Fleisch, Schlachtnebenprodukten, Fischen, Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren, zur menschlichen Ernährung nicht geeignet; Grieben:
-– Mehl, Pulver und Agglomerate in Form von Pellets, von Fleisch oder
-Schlachtnebenprodukten:
-– – zu Futterzwecken:
-– – – Grieben
-– – – andere
-– Mehl, Pulver und Agglomerate in Form von Pellets, von Fischen,
-Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren:
-– – zu Futterzwecken
-Kleie und andere Rückstände vom Sichten, Mahlen oder von anderen
-Bearbeitungen von Getreide oder Hülsenfrüchten, auch agglomeriert in
-Form von Pellets:
-– von Mais:
-– – zu Futterzwecken
-– von Weizen:
-– – zu Futterzwecken
-– von anderem Getreide:
-– – von Reis:
-
-83
-
-916.01
-
-Landwirtschaft
-
-Tarifnummer
-
-Warenbezeichnung
-
-4030
-4091
-5010
-2303.
-
-1011
-1012
-1018
-2010
-3010
-2304.
-0010
-2305.
-0010
-2306.
-
-1010
-2010
-3010
-4110
-4910
-5010
-6010
-9011
-9021
-2308.
-
-0020
-
-84
-
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken:
-– von Hülsenfrüchten:
-– – zu Futterzwecken
-Rückstände von der Stärkegewinnung und ähnliche Rückstände,
-ausgelaugte Rübenschnitzel, Bagasse und andere Abfälle von der Zuckergewinnung, Treber und Abfälle aus Brauereien oder Brennereien,
-auch agglomeriert in Form von Pellets:
-– Rückstände von der Stärkegewinnung und ähnliche Rückstände:
-– – zu Futterzwecken:
-– – Kartoffelprotein
-– – – andere:
-– – – – mit einem auf die Trockensubstanz berechneten Proteingehalt
-von nicht mehr als 30 Gewichtsprozent
-– – – – andere
-– ausgelaugte Rübenschnitzel, Bagasse und andere Abfälle von der
-Zuckergewinnung:
-– – zu Futterzwecken
-– Treber und Abfälle aus Brauereien oder Brennereien:
-– – zu Futterzwecken
-Ölkuchen und andere feste Rückstände aus der Gewinnung von Sojaöl,
-auch zerkleinert oder agglomeriert in Form von Pellets:
-– zu Futterzwecken
-Ölkuchen und andere feste Rückstände aus der Gewinnung von Erdnussöl,
-auch zerkleinert oder agglomeriert in Form von Pellets:
-– zu Futterzwecken
-Ölkuchen und andere feste Rückstände aus der Gewinnung pflanzlicher
-Fette oder Öle, auch zerkleinert oder agglomeriert in Form von Pellets,
-ausgenommen solche der Nrn. 2304 oder 2305:
-– aus Baumwollsamen:
-– – zu Futterzwecken
-– aus Leinsamen:
-– – zu Futterzwecken
-– aus Sonnenblumensamen:
-– – zu Futterzwecken
-– aus Raps- oder Rübsensamen:
-– – aus Rübsen- oder Rapssamen mit geringem Gehalt an Erucasäure:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-– aus Kokosnüssen oder Kobra
-– – zu Futterzwecken
-– aus Palmnüssen oder Palmkernen:
-– – zu Futterzwecken
-– – aus Maiskeimen:
-– – – zu Futterzwecken
-– – andere:
-– – – zu Futterzwecken
-Pflanzliche Stoffe und pflanzliche Abfälle, pflanzliche Rückstände und
-pflanzliche Nebenprodukte der für die Tierfütterung verwendeten Art,
-auch agglomeriert in Form von Pellets, anderweit weder genannt noch
-inbegriffen:
-– zu Futterzwecken:
-– – Eicheln und Rosskastanien
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-916.01
-
-Warenbezeichnung
-
-0030
-0040
-0050
-0060
-2309.
-9011
-
-9041
-
-9081
-9082
-9089
-3505.
-
-1010
-2010
-3809.
-
-1010
-3823.
-1110
-1210
-1910
-
-– – Trauben-, Apfel- und Birnentrester
-– – Rückstände von der Gewinnung von Kaffee- oder Kamillenextrakt
-– – von Maispflanzen
-– – andere
-Zubereitungen der für die Tierfütterung verwendeten Art:
-– andere:
-– – Tierfutter, melassiert oder gezuckert; Backfutter:
-– – – für Tiere der Rindvieh-, Schaf-, Ziegen-, Schweine- und Pferdegattung sowie für Kaninchen und Hausgeflügel
-– – Solubles von Fischen oder Meeressäugetieren, unvermischt,
-eingedickt oder in Pulverform:
-– – – zu Futterzwecken
-– – andere:
-– – – für Tiere der Rindvieh-, Schaf-, Ziegen-, Schweine- und Pferdegattung sowie für Kaninchen und Hausgeflügel:
-– – – – Milch- oder Molkepulver enthaltend
-– – – – kein Milch- oder Molkepulver enthaltend:
-– – – – – Zubereitungen aus Mineralstoffen, auch mit Zusatz von
-Spurenelementen, Vitaminen oder medizinischen
-Wirkstoffen
-– – – – – andere
-Dextrine und andere modifizierte Stärken (z.B. vorgelatinierte oder
-veresterte Stärken);
-Leime auf der Grundlage von Stärken, Dextrinen oder anderen
-modifizierten Stärken:
-– Dextrine und andere modifizierte Stärken:
-– – zu Futterzwecken
-– Leime:
-– – zu Futterzwecken
-Appretur- oder Ausrüstungsmittel und andere Erzeugnisse und
-Zubereitungen (z. B. zubereitete Schlichtemittel und zubereitete
-Beizmittel), der in der Textilindustrie, der Papierindustrie, Lederindustrie
-oder in ähnlichen Industrien verwendeten Art, auf der Grundlage von
-Stärke oder Stärkederivaten, anderweit weder genannt noch inbegriffen:
-– – zu Futterzwecken
-Technische einbasische Fettsäuren; saure Öle aus der Raffination:
-– technische einbasische Fettsäuren; saure Öle aus der Raffination:
-– – Stearinsäure:
-– – – zu Futterzwecken
-– – Ölsäure:
-– – – zu Futterzwecken
-– – andere (ausgenommen Tallölfettsäuren):
-– – – zu Futterzwecken
-
-85
-
-916.01
-
-Landwirtschaft
-
-Anhang 4b77
-(Art. 22e)
-
-Freigabe des Zollkontingents Brotgetreide
-Zollkontingentsteilmenge
-
-Periode für die Einfuhr zum Kontingentszollansatz
-
-20 000 t brutto
-20 000 t brutto
-15 000 t brutto
-15 000 t brutto
-
-1. Januar – 31. Dezember
-1. April – 31. Dezember
-1. Juli – 31. Dezember
-1. Oktober – 31. Dezember
-
-77
-
-86
-
-Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007 (AS 2007 6225). Fassung
-gemäss Ziff. I der V des BLW vom 19. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2009 157).
-
-Agrareinfuhrverordnung
-
-916.01
-Anhang 578
+Anhang 537
 (Art. 26)
 
-Ausnahmen von der Generaleinfuhrbewilligungspflicht
-für Einfuhren im Reiseverkehr für den privaten Bedarf
+Ausnahmen von der Generaleinfuhrbewilligungspflicht für Einfuhren
+im Reisendenverkehr für den privaten Bedarf
 Einfuhrmenge pro Tag in kg brutto oder Liter je Person
 Erzeugnis
 
@@ -9366,6 +7918,7 @@ Fleisch, gesalzen, getrocknet oder geräuchert, sowie Fleischwaren von
 Tieren der Rindvieh-, Schweine-, Schaf- oder Ziegengattung, von Pferden,
 Eseln, Maultieren oder Mauleseln
 Fleisch und Fleischwaren von Hausgeflügel
+Käse und Quark
 Milch, weder eingedickt noch mit Zusatz von Zucker oder anderen
 Süssstoffen
 Vollmilchpulver, auch mit Zusatz von Zucker oder anderen Süssstoffen
@@ -9389,13 +7942,16 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-78
+37
+
+56
 
 Maximalmenge
 
 20 kg
 20 kg
 20 kg
+20 kg
 unbeschränkt
 unbeschränkt
 
@@ -9415,30 +7971,32 @@ unbeschränkt
 unbeschränkt
 unbeschränkt
 
-Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 6225).
+Bereinigt gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
+in Kraft seit 1. März 2002 (RS 631.251.1).
 
-87
+Agrareinfuhrverordnung
 
 916.01
 
-Landwirtschaft
-
-Anhang 679
+Anhang 638
 (Art. 26)
 
-Einfuhren im Reiseverkehr, die dem Zollkontingent
-nicht angerechnet werden
-Reiseverkehr für den privaten Bedarf
+Einfuhren im Reisendenverkehr
+Reisendenverkehr für den privaten Bedarf
 Einfuhrmenge pro Tag in kg brutto oder Liter je Person
 Erzeugnis
+
+Zulassung zum
+Kontingentszollansatz
+(KZA)
+Maximalmenge
 
 Fleisch und geniessbare Schlachtnebenprodukte von Tieren der Rindvieh-, Schweine-, Schaf- oder Ziegengattung, von Pferden, Eseln, Maultieren oder Mauleseln, frisch, gekühlt oder gefroren
 Fleisch von Tieren der Rindvieh-, Schweine-, Schaf- oder Ziegengattung,
 von Pferden, Eseln, Maultieren oder Mauleseln, gesalzen, getrocknet oder
 geräuchert;
-Fleisch und geniessbare Schlachtnebenprodukte von Hausgeflügel
-aller Art;
+Fleisch und geniessbare Schlachtnebenprodukte von Hausgeflügel aller
+Art;
 Fleischwaren und Fleischzubereitungen aus Fleisch, geniessbaren
 Schlachtnebenprodukten oder Blut von Tieren der Rindvieh-, Schweine-,
 Schaf- oder Ziegengattung, von Pferden, Eseln, Maultieren oder Mauleseln sowie von Hausgeflügel aller Art
@@ -9456,11 +8014,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-79
-
-88
-
-Maximalmenge
+38
 
 insgesamt 0,5 kg
 
@@ -9477,17 +8031,21 @@ insgesamt 2,5 kg
 insgesamt 3,0 l
 insgesamt 20,0 l
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
+in Kraft seit 1. März 2002 (RS 631.251.1).
 
-Agrareinfuhrverordnung
+57
 
 916.01
-Anhang 780
-(Art. 29)
 
-Verzeichnis der anwendbaren Gebührensätze im
-Warenverkehr mit dem Ausland
-Für Einfuhren mit Generaleinfuhrbewilligung werden folgende Verwaltungsgebühren erhoben:
+Landwirtschaft
+
+Anhang 739
+(Art. 31)
+
+Verzeichnis der anwendbaren Gebührensätze
+im Warenverkehr mit dem Ausland
+Für Einfuhren mit Generaleinfuhrbewilligung werden folgende Löschungsgebühren40 erhoben:
 Warengruppen
 
 a.
@@ -9498,134 +8056,45 @@ e.
 f.
 g.
 h.
+i.
 
-80
+j.
+k.
 
-Gebühr pro
-veranlagte Warenpartie in Franken
+39
+40
 
-Früchte und Gemüse, inkl. Tiefkühlgemüse und Setzzwiebeln
+58
+
+Früchte, und Gemüse, inkl. Tiefkühlgemüse und
+Setzzwiebeln
 Früchte zu Most- und Brennzwecken, inkl. Obstprodukte
 Kartoffeln, inkl. Saatkartoffeln und Kartoffelprodukte
 Schnittblumen
-Milchprodukte (ohne Käse und Quark)
+Setzlinge von Fruchtbäumen
+Milchprodukte und Säurekasein
 Geflügel, Geflügelfleisch inkl. Zubereitungen
-Lebende Tiere, ohne Tiere der Pferdegattung, Fleisch und Schlachtnebenprodukte, Samen der Rindviehgattung sowie Wurstwaren und
+Eier und Eiprodukte
+Lebende Tiere, Fleisch und Schlachtnebenprodukte
+sowie Samen der Pferde-, Rindvieh-, Schweine-,
+Schaf- und Ziegengattung sowie Wurstwaren und
 ähnliche Erzeugnisse, inkl. Trockenfleisch, Fleischkonserven usw.
 Weiss- und Rotwein, Süssweine und Traubensaft
+Brotgetreide
 
-5.–
-5.–
-5.–
-5.–
-5.–
-5.–
-5.–
-3.–
+Gebühr pro Löschung in Franken
+Elektronische
+Verzollung mit
+Zollmodell 90
 
-Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 6225).
+Konventionelle
+Verzollung mit
+Einheitsdokument
 
-89
+5.-
 
-916.01
+12.-
 
-Landwirtschaft
-
-Anhang 881
-(Art. 1 Abs. 1)
-
-Weitere der Generaleinfuhrbewilligungspflicht
-unterstellte landwirtschaftliche Erzeugnisse
-Tarifnummer
-
-0105. 1100
-0105. 1200
-0105. 9400
-
-1517. 1062
-1517. 1067
-
-1517. 1072
-1517. 1077
-
-1517. 1082
-1517. 1087
-
-1517. 1092
-1517. 1097
-
-81
-
-90
-
-Warenbezeichnung
-
-– mit einem Gewicht von nicht mehr als 185 g:
-– – Hühner
-– – Truthühner
-– andere
-– – Hühner, mit einem Gewicht von nicht mehr als 2000 g
-– Margarine, ausgenommen flüssige Margarine:
-– – andere, mit einem Gehalt an Fett von:
-– – – mehr als 65 Gewichtsprozent:
-– – – – in Zisternen oder Metallfässern:
-– – – – – mit einem Gehalt an Milchfett von mehr als
-10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– – – – andere:
-– – – – – mit einem Gehalt an Milchfett von mehr als
-10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– – – mehr als 41 Gewichtsprozent jedoch nicht mehr als
-65 Gewichtsprozent:
-– – – – in Zisternen oder Metallfässern:
-– – – – – mit einem Gehalt an Milchfett von mehr als
-10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– – – – andere:
-– – – – – mit einem Gehalt an Milchfett von mehr als
-10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– – – mehr als 25 Gewichtsprozent jedoch nicht mehr als
-41 Gewichtsprozent:
-– – – – in Zisternen oder Metallfässern:
-– – – – – mit einem Gehalt an Milchfett von mehr als
-10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– – – – andere:
-– – – – – mit einem Gehalt an Milchfett von mehr als
-10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– – – nicht mehr als 25 Gewichtsprozent:
-– – – – in Zisternen oder Metallfässern:
-– – – – – mit einem Gehalt an Milchfett von mehr als
-10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– – – – andere:
-– – – – – mit einem Gehalt an Milchfett von mehr als
-10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– andere:
-– – andere:
-– – – Milchfett enthaltend, mit einem Gehalt an Milchfett von:
-– – – – mehr als 10 Gewichtsprozent:
-
-Eingefügt durch Ziff. II Abs. 3 der V vom 23. Juni 2004 (AS 2004 3055). Fassung gemäss
-Ziff. IV Abs. 2 der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3559).
-
-Agrareinfuhrverordnung
-
-Tarifnummer
-
-1517. 9062
-1517. 9067
-
-916.01
-
-Warenbezeichnung
-
-– – – – – in Zisternen oder Metallfässern:
-– – – – – – mit einem Gehalt an Milchfett von mehr als 10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-– – – – – andere:
-– – – – – – mit einem Gehalt an Milchfett von mehr als 10 Gewichtsprozent, jedoch nicht mehr als 15 Gewichtsprozent
-
-91
-
-916.01
-
-92
-
-Landwirtschaft
+Fassung gemäss Ziff. II Abs. 2 der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2583).
+Als Löschung gilt jede einzelne verzollte Warenpartie.
