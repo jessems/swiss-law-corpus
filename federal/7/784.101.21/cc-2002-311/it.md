@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20040101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 30 dicembre 2003)
+del 14 giugno 2002 (Stato 1° febbraio 2005)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -57,7 +57,8 @@ la marca, il tipo e il nome del fabbricante;
 
 c.
 
-la procedura di valutazione della conformità seguita (art. 13 OIT), come pure, se del caso, il numero d’identificazione dell’organismo di valutazione
+la procedura di valutazione della conformità seguita (art. 13 OIT), come
+pure, se del caso, il numero d’identificazione dell’organismo di valutazione
 della conformità (art. 21 OIT);
 
 d.
@@ -282,7 +283,7 @@ impianti di telecomunicazione è abrogata.
 4
 
 RS 784.102.1
-Introdotto dal n. I dell'O dell'UFCOM del 15 dic. 2003 (RU 2003 5193).
+Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193).
 [RU 1998 485, 2000 1077 3017, 2001 968 2881]
 
 Impianti di telecomunicazione - O dell’UFCOM
@@ -327,7 +328,7 @@ impianti di radiocomunicazione marittimi installati
 su navi marittime non sottoposte alla convenzione
 SOLAS per partecipare al sistema mondiale di
 soccorso e sicurezza in mare (SMSSM) e che non
-sottostanno alla direttiva 96/98/CE9 del Consiglio
+sottostanno alla direttiva 96/98/EG9 del Consiglio
 sull’equipaggiamento marittimo.
 Prescrizioni tecniche e amministrative relative agli
 impianti di ricerca in valanga (ARVA) che operano
@@ -338,12 +339,12 @@ che non sottostanno alla convenzione SOLAS.
 
 Impianti di radiocomunicazione per le vie di navigazione interna/art. 6 cpv. 3 lett. e
 OIT
-Impianti di radiocomunicazione marittimi per navi
-marittime/art. 6 cpv. 3 lett. e
-OIT
+Impianti di radiocomunicazione marittimi per
+navi marittime/art. 6 cpv. 3
+lett. e OIT
 
 PTA 02
-Ed. 2
+Ed. 3
 
 PTA 03
 Ed. 2
@@ -362,9 +363,10 @@ d’identificazione automatico
 (AIS)/art. 6 cpv. 3 lett. e
 OIT
 
-Nuovo testo giusta il n. II cpv. 1 dell'O dell'UFCOM del 15 dic. 2003 (RU 2003 5193).
+Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193).
+Aggiornato giusta il n. I dell'O dell'UFCOM del 20 gen. 2005 (RU 2005 681).
 GU n. L 46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’Ufficio federale
-delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne.
+delle comunicazioni, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
 784.101.21
 
@@ -411,7 +413,6 @@ RIR1011
 RIR1012
 RIR1013
 RIR1020
-RIR1021
 
 Guida delle prescrizioni tecniche d’interfaccia
 Comunicazione aeronautica
@@ -446,27 +447,37 @@ Identificazione per frequenze radio (SRD)
 Telematica dei trasporti e del traffico stradali (SRD)
 Applicazioni audio senza filo (SRD)
 Trasmissione video senza filo (SRD)
-Telecomando, trasmissione di dati e telemetria a potenza elevata
 
 10
 
 Edizione
 
 2
-
-2
-
 2
 2
+3
+2
+2
+3
+2
+3
 
 2
-
+3
 2
-
+2
+2
+2
+2
+2
+2
+2
+3
 2
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 19 mag. 2003 (RU 2003 1490).
-Aggiornato giusta il n. II cpv. 2 dell'O dell'UFCOM del 15 dic. 2003 (RU 2003 5193).
+Aggiornato giusta il n. II cpv. 2 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193) e il
+n. I dell'O dell'UFCOM del 20 gen. 2005 (RU 2005 681).
 
 7
 
@@ -476,9 +487,15 @@ Numero
 
 Titolo del documento
 
-RIR1022 Applicazioni di bio telemetria (SRD)
-RIR1101 Impianti per radioamatori
-RIR1102 Impianti di radiocomunicazione CB
+RIR1021
+RIR1022
+RIR1101
+RIR1102
+
+Telecomando, trasmissione di dati e telemetria a potenza elevata
+Applicazioni di bio telemetria (SRD)
+Impianti per radioamatori
+Impianti di radiocomunicazione CB
 
 8
 
