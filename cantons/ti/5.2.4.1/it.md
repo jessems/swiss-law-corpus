@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.2.4.1"
 title: "Convenzione intercantonale concernente il finanziamento della formazione delle professioni sanitarie (professioni mediche escluse)"
 lang: "it"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/107341/it"
+version: "1988-06-20"
+source: "https://www.lexfind.ch/tolv/107345/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20329"
 format: "pdf"
 ---
@@ -67,9 +67,10 @@ Calcolo dei costi assunti
 Art. 8
 intercantonale di coordinamento.
 2Il costo di formazione riconosciuto è calcolato per ogni gruppo di programmi; esso si ottiene facendo la
-
 media dei costi d’ esercizio di tutti i programmi per una stessa formazione e il numero totale dei loro allievi.
+
 3Tuttavia, se il costo di formazione di una scuola è inferiore al costo medio deﬁnito al cpv. 2, è il costo
+
 minore ad essere preso in considerazione.
 Allievi provenienti da Cantoni non firmatari
 1Le spese di formazione per gli allievi provenienti da Cantoni non ﬁrmatari di questa
@@ -129,6 +130,7 @@ Sono riservate le procedure di approvazione o di ratifica di ogni Cantone.
 Pubblicata nel BU 88, 241.
 
 Note:
+
 1)
 
 Adesione del Cantone Ticino con DL 20.6.1988 - BU 88, 219.
