@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/49"
 title: "Interkantonale Vereinbarung vom 23. Oktober 1998 zum Abbau technischer Handelshemmnisse (IVTH)"
 short: "IVTH"
 lang: "de"
-version: "2003-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20030422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20030422-de-pdf-a.pdf"
+version: "2003-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/49/20031028/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-49-20031028-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Abbau technischer Handelshemmnisse
 946.513
 
 (IVTH)
-vom 23. Oktober 1998 (Stand am 27. Mai 2003)
+vom 23. Oktober 1998 (Stand am 28. Oktober 2003)
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -93,9 +93,10 @@ Technische Handelshemmnisse gebildet, das sich mittels einer Geschäftsordnung
 selbst organisiert.
 2 Jede Kantonsregierung der an der Vereinbarung teilnehmenden Kantone delegiert
 aus ihrer Mitte ein Mitglied in dieses Interkantonale Organ.
-3 Das Interkantonale Organ kann für die Vorbereitung und den Vollzug seiner
-Geschäfte
+3 Das
 
+Interkantonale Organ kann für die Vorbereitung und den Vollzug seiner
+Geschäfte
 a.
 
 einen leitenden Ausschuss;
@@ -157,7 +158,6 @@ Abbau technischer Handelshemmnisse – Interkant. Vereinbarung
 Interkantonale Vorschriften betreffend Anforderungen an Bauwerke
 Art. 6
 1 Das Interkantonale Organ erlässt Vorschriften über Anforderungen an Bauwerke,
-
 soweit der Erlass dieser Vorschriften nicht in den Kompetenzbereich des Bundes
 fällt und es sich zum Abbau technischer Handelshemmnisse als notwendig erweist.
 2 Es berücksichtigt international harmonisierte Normen. Unterschiedlichen Bedin-
@@ -176,11 +176,10 @@ Art. 7
 
 Grundsätze
 
-1 Das Interkantonale Organ erlässt auf Antrag eines Kantons oder des leitenden Aus-
+1 Das Interkantonale Organ erlässt auf Antrag eines Kantons oder des leitenden
 
-schusses Richtlinien zur Harmonisierung des Vollzugs von Vorschriften über das
-Inverkehrbringen von Produkten, soweit der Bund diesen den Kantonen übertragen
-hat.
+Ausschusses Richtlinien zur Harmonisierung des Vollzugs von Vorschriften über
+das Inverkehrbringen von Produkten, soweit der Bund diesen den Kantonen übertragen hat.
 2 Diese Richtlinien sind für die Kantone verbindlich.
 
 Art. 8
@@ -220,11 +219,10 @@ Aussenhandel
 5. Abschnitt:
 Interkantonale Vorschriften über das Inverkehrbringen von Produkten
 Art. 9
-1 Das Interkantonale Organ erlässt Vorschriften über das Inverkehrbringen von Pro-
-
-dukten, soweit der Bund nicht zuständig ist oder er keine Regelungen erlassen hat
-und es sich zum Abbau technischer Handelshemmnisse zwischen den Kantonen oder
-zwischen den Kantonen und dem Ausland als notwendig erweist.
+1 Das Interkantonale Organ erlässt Vorschriften über das Inverkehrbringen von
+Produkten, soweit der Bund nicht zuständig ist oder er keine Regelungen erlassen
+hat und es sich zum Abbau technischer Handelshemmnisse zwischen den Kantonen
+oder zwischen den Kantonen und dem Ausland als notwendig erweist.
 2 Es kann dabei auf international harmonisierte technische Normen verweisen.
 3 Diese Vorschriften sind für die Kantone verbindlich.
 
@@ -259,16 +257,18 @@ Inkrafttreten
 
 Diese Vereinbarung tritt in Kraft, wenn ihr 18 Kantone beigetreten sind und sie in
 der Amtlichen Sammlung der Bundesgesetze veröffentlicht ist; für später beigetretene Kantone tritt die Vereinbarung mit der Veröffentlichung ihres Beitritts im gleichen Organ in Kraft.
-Von der Konferenz der Kantonsregierungen beschlossen in Bern am 23. Oktober
-1998.
+
 4
 
 Abbau technischer Handelshemmnisse – Interkant. Vereinbarung
 
 946.513
 
+Von der Konferenz der Kantonsregierungen beschlossen in Bern am 23. Oktober
+1998.
+
 Beitritte
-(Stand 22. April 2003)
+(Stand 28. Oktober 2003)
 Kanton
 
 Datum des Beitrittes
@@ -295,6 +295,7 @@ Graubünden
 Aargau
 Thurgau
 Tessin
+Wallis
 Neuenburg
 Genf
 
@@ -318,6 +319,7 @@ Genf
 27.06.2000
 02.03.2003
 05.11.2001
+10.07.2003
 07.01.2003
 25.07.2001
 
@@ -341,15 +343,18 @@ Genf
 04.02.2003
 08.04.20037
 04.02.2003
-08.04.20038
+28.10.20038
+08.04.20039
 04.02.2003
 
 6
 7
 8
+9
 
 AS 2003 786 1270
 AS 2003 625
+AS 2003 3773
 AS 2003 625
 
 5
