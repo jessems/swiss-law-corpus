@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20040101-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage [OACI])
-du 31 août 1983 (Etat le 22 décembre 2003)
+du 31 août 1983 (Etat le 6 avril 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -404,9 +404,9 @@ jusqu’au terme de la procédure principale. La caisse verse l’indemnité lor
 demnité, à l’assuré en ce qui concerne les droits de celui-ci au salaire et à des dommages-intérêts, droits à établir par la procédure en cours ou reconnus par l’employeur; la caisse est tenue de faire valoir sans délai ses droits envers l’employeur.
 3 Si la procédure de recours révèle que, par son comportement et notamment par la
 
-violation des devoirs lui incombant en vertu de son contrat de travail, l’assuré a
-donné à son employeur des motifs justifiant la cessation du rapport de service, la
-caisse le suspend dans l’exercice de son droit et exige de lui qu’il rembourse les indemnités journalières reçues en trop.
+violation des devoirs lui incombant en vertu de son contrat de travail, l’assuré a donné à son employeur des motifs justifiant la cessation du rapport de service, la caisse
+le suspend dans l’exercice de son droit et exige de lui qu’il rembourse les indemnités
+journalières reçues en trop.
 
 19
 20
@@ -580,15 +580,13 @@ ne compte qu’une seule fois.
 5 S’agissant d’un ressortissant d’un Etat membre de la Communauté européenne ou
 
 de l’Association européenne de libre-échange (AELE), est applicable en outre
-l’art. 67 du Règlement (CEE) No 1408/7130 relatif à l’application des régimes de
-sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté [Règlement
-(CEE) No 1408/71]. Pour les ressortissants suisses et les ressortissants d’un Etat
-membre de la Communauté européenne, est réservé le protocole à l’annexe II de
-l’Accord du 21 juin 1999 entre la Communauté européenne, ses Etats membres et la
-Suisse concernant la libre circulation des personnes31. Pour les ressortissants d’un
-Etat membre de l’AELE, sont réservés les protocoles 1 et 2 à l’appendice 2 de
-l’annexe K de la Convention instituant l’Association européenne de libre-échange
-(AELE)32. 33
+l’art. 67 du Règlement (CEE) No 1408/7130 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres
+de leur famille qui se déplacent à l’intérieur de la Communauté [Règlement (CEE)
+No 1408/71]. Pour les ressortissants suisses et les ressortissants d’un Etat membre de
+la Communauté européenne, est réservé le protocole à l’annexe II de l’Accord du 21
+juin 1999 entre la Communauté européenne, ses Etats membres et la Suisse concernant la libre circulation des personnes31. Pour les ressortissants d’un Etat membre de
+l’AELE, sont réservés les protocoles 1 et 2 à l’appendice 2 de l’annexe K de la
+Convention instituant l’Association européenne de libre-échange (AELE)32. 33
 Art. 11a et 11b 34
 Art. 12
 
@@ -1573,9 +1571,8 @@ l’assurance-accidents non professionnels obligatoire.125
 124
 125
 
-Nouvelle dénomination selon l’art. 22 al. 1 ch. 16 de l’O du 17 nov. 1999, en vigueur
-depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
-tout le présent texte.
+Nouvelle dénomination selon l’art. 22 al. 1 ch. 16 de l’O du 17 nov. 1999, en vigueur depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout
+le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
 Abrogé par l’art. 6 al. 3 de l’O du 24 mars 1993 concernant l’arrêté fédéral sur les mesures en matière d’assurance-chômage [RO 1993 1268]. Nouvelle teneur selon le ch. I de
@@ -1918,9 +1915,9 @@ rés domiciliés dans le canton ou la partie du canton concernée.
 3 Les assurés ont droit à 520 indemnités journalières au plus pendant le délai-cadre
 
 d’indemnisation. Le délai-cadre n’est pas prolongé.
-4 Le droit à l’augmentation du nombre maximum d’indemnités journalières vaut
+4 Le droit à l’augmentation du nombre maximum d’indemnités journalières vaut jus-
 
-jusqu’au terme de la période de six mois pour laquelle l’augmentation a été accordée.
+qu’au terme de la période de six mois pour laquelle l’augmentation a été accordée.
 5 L’augmentation du nombre maximum d’indemnités journalières prend effet au dé-
 
 but du mois.
@@ -1931,6 +1928,9 @@ d’indemnités journalières à l’organe de compensation au plus tard le 10e 
 mois précédant le début de l’augmentation. S’il la présente après ce délai, le début
 de l’augmentation est reporté au mois suivant.
 
+7 La demande doit indiquer la date à partir de laquelle le nombre maximum d’indem-
+
+nités journalières doit être augmenté et, au besoin, dans quelle partie du canton il
 156
 
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon
@@ -1944,9 +1944,6 @@ le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003
 
 OACI
 
-7 La demande doit indiquer la date à partir de laquelle le nombre maximum d’indem-
-
-nités journalières doit être augmenté et, au besoin, dans quelle partie du canton il
 doit l’être; elle doit préciser en outre que le taux de chômage dans le canton ou la
 partie du canton considérée s’est élevé à 5 % en moyenne pendant la période de référence.
 Art. 42158
@@ -1992,6 +1989,10 @@ b.
 a résilié lui-même le contrat de travail, sans avoir été préalablement assuré
 d’obtenir un autre emploi, sauf s’il ne pouvait être exigé de lui qu’il conservât son ancien emploi;
 
+c.
+
+a résilié lui-même un contrat de travail vraisemblablement de longue durée
+et en a conclu un autre dont il savait ou aurait dû savoir qu’il ne serait que de
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
 Abrogé par le ch. I de l’O du 28 août 1991 (RO 1991 2132).
@@ -2008,13 +2009,8 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 
 Assurance-chômage
 
-c.
-
-a résilié lui-même un contrat de travail vraisemblablement de longue durée
-et en a conclu un autre dont il savait ou aurait dû savoir qu’il ne serait que de
 courte durée, sauf s’il ne pouvait être exigé de lui qu’il conservât son ancien
 emploi;
-
 d.
 
 a refusé un emploi convenable de durée indéterminée au profit d’un contrat
@@ -2555,8 +2551,7 @@ de travail dans une période de deux ans (art. 35, 1er al LACI).
 179
 
 Introduit par le ch. I de l’O du 25 juin 1997 (RO 1997 1547). Nouvelle teneur selon
-le ch. I de l’O du 28 mai 2003, en vigueur du 1er juillet 2003 au 31 mars 2004
-(RO 2003 1756).
+le ch. I de l’O du 24 mars 2004, en vigueur jusqu'au 30 juin 2004 (RO 2004 1715).
 
 37
 
@@ -2779,9 +2774,7 @@ mière période de décompte pour laquelle l’indemnité en cas de réduction d
 de travail ou l’indemnité en cas d’intempéries est versée.
 4 Si aucun délai-cadre d’indemnisation ne court pour l’entreprise ou le secteur d’ex-
 
-ploitation au moment où intervient une perte de travail imputable aux conditions
-météorologiques donnant droit à l’indemnité, les heures en plus accomplies par les
-travailleurs au cours des six mois précédents sont déduites de leur perte de travail.
+ploitation au moment où intervient une perte de travail imputable aux conditions météorologiques donnant droit à l’indemnité, les heures en plus accomplies par les travailleurs au cours des six mois précédents sont déduites de leur perte de travail.
 5 Pendant le délai-cadre d’indemnisation, les heures de travail en plus en plus ac-
 
 complies par les travailleurs avant une nouvelle perte de travail, mais pendant les
@@ -2840,10 +2833,10 @@ Assurance-chômage
 Avis
 (art. 45, LACI)
 
-1 L’employeur est tenu d’aviser l’autorité cantonale, au moyen de la formule du
+1 L’employeur est tenu d’aviser l’autorité cantonale, au moyen de la formule du se-
 
-seco, de la perte de travail due aux intempéries, au plus tard le cinquième jour du
-mois civil suivant.
+co, de la perte de travail due aux intempéries, au plus tard le cinquième jour du mois
+civil suivant.
 2 Lorsque l’employeur a communiqué avec retard, sans raison valable, la perte de
 
 travail due aux intempéries, le début du droit à l’indemnité est repoussé d’autant.
@@ -3028,8 +3021,8 @@ droit des poursuites.
 
 44
 
-Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991
-2132).
+Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
+(RO 1991 2132).
 
 837.02
 
@@ -3167,16 +3160,14 @@ OACI
 
 3 Les organisations, institutions et collectivités en charge des mesures relatives au
 
-marché du travail collectives présentent leur demande de subvention à l’autorité
-cantonale au moins quatre semaines avant le début de la mesure concernée. L’autorité cantonale transmet ces demandes, accompagnées de son préavis, à l’organe de
-compensation, sauf lorsqu’elle possède la compétence décisionnelle visée à l’al. 4.
-Toute demande de subvention portant sur une mesure relative au marché du travail
-organisée à l’échelle nationale doit être présentée directement à l’organe de compensation dans le même délai.
+marché du travail collectives présentent leur demande de subvention à l’autorité cantonale au moins quatre semaines avant le début de la mesure concernée. L’autorité
+cantonale transmet ces demandes, accompagnées de son préavis, à l’organe de compensation, sauf lorsqu’elle possède la compétence décisionnelle visée à l’al. 4. Toute
+demande de subvention portant sur une mesure relative au marché du travail organisée à l’échelle nationale doit être présentée directement à l’organe de compensation
+dans le même délai.
 4 L’organe de compensation peut déléguer à l’autorité cantonale la compétence de
 
-statuer sur les demandes de subventionnement des mesures de marché du travail
-collectives pour lesquelles les frais de projet à prendre en compte sont inférieurs à
-cinq millions de francs.
+statuer sur les demandes de subventionnement des mesures de marché du travail collectives pour lesquelles les frais de projet à prendre en compte sont inférieurs à cinq
+millions de francs.
 5 A la fin du troisième trimestre au plus tard, le canton rend compte à l’organe de
 compensation des décisions qu’il a prises et de sa pratique pour l’année en cours.
 L’organe de compensation rend compte selon les mêmes modalités à la commission
@@ -3841,8 +3832,7 @@ Art. 97a255
 Participation financière de l’employeur aux stages professionnels
 (art. 64b, al. 2, LACI)
 
-L’employeur prend à sa charge 25 % de l’indemnité journalière brute, mais au minimum 500 francs par mois. L’autorité cantonale peut fixer un pourcentage plus
-élevé. La caisse de chômage de l’assuré établit un décompte à l’intention de
+L’employeur prend à sa charge 25 % de l’indemnité journalière brute, mais au minimum 500 francs par mois. L’autorité cantonale peut fixer un pourcentage plus élevé. La caisse de chômage de l’assuré établit un décompte à l’intention de
 l’employeur à la fin de la mesure.
 Art. 97b256
 
@@ -4778,11 +4768,13 @@ obtenus à une commission dirigée par l’organe de compensation, dans laquelle
 caisses sont représentées.
 3 Si un fondateur ne signe pas l’accord pour une année civile, les frais à prendre en
 
-compte sont remboursés sur la base des prestations fournies. Les indicateurs de
-prestations sont mesurés conformément à l’accord de prestations visé à l’art. 92,
-al. 6, LACI que le DFE a conclu avec les autres fondateurs de caisses. Si les indicateurs de prestations d’une caisse se situent dans la zone neutre ou dans la zone de
-bonus, les frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des frais d’administration des caisses de chômage322 sont entièrement remboursés au fondateur. Si cet indice se trouve dans la zone de malus, le système de
-malus de l’accord de prestations conclu avec les autres fondateurs est appliqué.
+compte sont remboursés sur la base des prestations fournies. Les indicateurs de prestations sont mesurés conformément à l’accord de prestations visé à l’art. 92, al. 6,
+LACI que le DFE a conclu avec les autres fondateurs de caisses. Si les indicateurs de
+prestations d’une caisse se situent dans la zone neutre ou dans la zone de bonus, les
+frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des
+frais d’administration des caisses de chômage322 sont entièrement remboursés au
+fondateur. Si cet indice se trouve dans la zone de malus, le système de malus de
+l’accord de prestations conclu avec les autres fondateurs est appliqué.
 4 Le DFE définit la structure minimale propre à garantir le service minimal des cais-
 
 ses de chômage. Il fixe le coût de ce service minimal en tenant compte de la nécessité de préserver le niveau de qualification du personnel et de garantir un agrandissement rapide des structures en cas d’augmentation du nombre de demandeurs
@@ -5102,17 +5094,27 @@ Recours au Conseil fédéral
 
 Dans la mesure où la voie du recours de droit administratif au sens de l’article 129
 de la loi fédérale d’organisation judiciaire du 16 décembre 1943340 ne peut être ouverte, les décisions sur recours prises par les autorités cantonales de dernière instance ou par le DFE ainsi que les décisions de la commission de surveillance peuvent être attaquées par la voie du recours au Conseil fédéral.
+Art. 129a341
+
+Relation avec le droit européen
+(art. 121 LACI)
+
+Les Etats membres de la Communauté européenne au sens de l’art. 14, al. 3, LACI
+et des art. 11, al. 5, 20a, 25a, 33, al. 3, let. a, et 37, al. 5, OACI sont les Etats membres de la Communauté européenne auxquels s’applique l’accord du 21 juin 1999
+entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats
+membres, d’autre part, sur la libre circulation des personnes342 mentionné à
+l’art. 121 LACI.
 
 Titre 5
 
 Dispositions finales
 
-Art. 130341
+Art. 130343
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 25 février 1986 sur les décisions en cas de recours concernant
-l’indemnisation des frais d’administration de l’assurance-chômage342 est abrogée.
+l’indemnisation des frais d’administration de l’assurance-chômage344 est abrogée.
 Art. 131
 
 Dispositions transitoires
@@ -5122,29 +5124,35 @@ Dispositions transitoires
 LACI.
 2 Les prestations qu’un assuré a reçues en vertu du régime transitoire (AF du 8 oct.
 
-1976343 instituant l’assurance-chômage obligatoire) ne sont pas imputées sur les
+1976345 instituant l’assurance-chômage obligatoire) ne sont pas imputées sur les
 droits maximums selon le nouveau droit.
-3 Les jours de suspension (art. 30 LACI) qui ont fait l’objet d’une décision prise en
-
-vertu du régime transitoire et qui n’auront pas encore été subis au moment de l’entrée en vigueur de la LACI deviendront caducs le 30 juin 1984. Les jours de suspension que l’assuré aura à subir seulement après l’entrée en vigueur de la LACI seront
-imputés sur le nombre maximum des indemnités journalières selon l’article 27
-LACI.
-
 340
 341
-
-RS 173.110
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3097).
-342 [RO 1986 507]
-343 [RO 1977 208, 1982 166 1894. RO 1982 2184 art. 118 let. a]
+342
+343
+344
+345
 
 76
+
+RS 173.110
+Introduit par le ch. I de l'O du 24 mars 2004, en vigueur depuis le 1er mai 2004
+(RO 2004 1715).
+RS 0.142.112.681
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3097).
+[RO 1986 507]
+[RO 1977 208, 1982 166 1894. RO 1982 2184 art. 118 let. a]
 
 837.02
 
 OACI
 
+3 Les jours de suspension (art. 30 LACI) qui ont fait l’objet d’une décision prise en
+
+vertu du régime transitoire et qui n’auront pas encore été subis au moment de l’entrée en vigueur de la LACI deviendront caducs le 30 juin 1984. Les jours de suspension que l’assuré aura à subir seulement après l’entrée en vigueur de la LACI seront
+imputés sur le nombre maximum des indemnités journalières selon l’article 27
+LACI.
 Art. 132
 
 Entrée en vigueur
@@ -5154,22 +5162,22 @@ Entrée en vigueur
 ticle 76, 1er alinéa, lettre c, et 2e alinéa.
 2 L’article 76, 1er alinéa, lettre c, et 2e alinéa, entre en vigueur le 1er janvier 1985.
 
-Disposition finale de la modification du 25 avril 1985344
+Disposition finale de la modification du 25 avril 1985346
 La présente modification s’applique à tous les cas qui n’ont pas acquis force de
 chose jugée au moment de l’entrée en vigueur des nouvelles dispositions.
 
-Dispositions finales de la modification du 6 novembre 1996345
-1 L’ancienne version346 des articles 18 à 23, 25, 26 et 42 reste applicable tant que les
+Dispositions finales de la modification du 6 novembre 1996347
+1 L’ancienne version348 des articles 18 à 23, 25, 26 et 42 reste applicable tant que les
 cantons n’ont pas effectué le transfert des tâches prévu par la présente ordonnance
 aux offices compétents au sens du nouveau droit, mais au plus tard jusqu’au 31 décembre 1997.
 2 L’article 30, al. 2, première phrase, concernant le renvoi à l’al. 1, let. c, de la
-LACI, dans sa version du 23 juin 1995347, entre en vigueur dans la mesure fixée à
+LACI, dans sa version du 23 juin 1995349, entre en vigueur dans la mesure fixée à
 l’al. 1 de la présente disposition transitoire.
 
-344
-345
 346
 347
+348
+349
 
 RO 1985 648
 RO 1996 3071
@@ -5182,9 +5190,9 @@ RO 1996 273
 
 Assurance-chômage
 
-Appendice348
+Appendice350
 
-348
+350
 
 78
 
