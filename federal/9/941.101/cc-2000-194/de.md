@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/194"
 title: "Münzverordnung vom 12. April 2000 (MünzV)"
 short: "MünzV"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20000501-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Münzverordnung
 (MünzV)
-vom 12. April 2000 (Stand am 9. Mai 2000)
+vom 12. April 2000 (Stand am 16. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1, 4, 5 und 6 des Bundesgesetzes vom 22. Dezember 19991
@@ -22,7 +22,6 @@ gestützt auf die Artikel 1, 4, 5 und 6 des Bundesgesetzes vom 22. Dezember 1999
 sowie auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen
 zur Verbesserung des Bundeshaushaltes,
 verordnet:
-
 Art. 1
 
 Amtliche Bezeichnungen und Abkürzungen
@@ -74,7 +73,7 @@ Legierung
 
 13,2
 
-Schrift
+Schrift im Relief
 
 Kupfernickel
 
@@ -100,18 +99,12 @@ Kupfernickel
 
 20 Rp.
 10 Rp.
-20 Rp.
-10 Rp.
 5 Rp.
 
 21
 19
-21
-19
 17
 
-4
-3
 4
 3
 1,8
@@ -119,13 +112,9 @@ Kupfernickel
 glatt
 glatt
 glatt
-glatt
-glatt
 
 Kupfernickel
 Kupfernickel
-Reinnickel
-Reinnickel
 Aluminiumbronze
 
 AS 2000 1203
@@ -164,11 +153,12 @@ glatt
 
 Bronze
 
-2 Das Eidgenössische Finanzdepartement (EFD) bestimmt die genaue Zusammen-
+3
 
-setzung der Legierungen der Münzen sowie die Fehlergrenzen der Legierungen und
+2 Das Eidgenössische Finanzdepartement (EFD) bestimmt die genaue Zusammensetzung der Legierungen der Münzen sowie die Fehlergrenzen der Legierungen und
 Münzabmessungen. Das Eidgenössische Zentralamt für Edelmetallkontrolle prüft
 die neu geprägten Münzen auf ihre vorgeschriebene Beschaffenheit.
+
 Art. 3
 
 Ausserkurssetzung
@@ -195,16 +185,18 @@ Münzversorgung
 Schweizerische Post und die Schweizerischen Bundesbahnen unterstützen die
 Schweizerische Nationalbank bei der Inverkehrsetzung von Umlaufmünzen sowie
 der Rücknahme von Umlauf-, Gedenk- und Anlagemünzen.
+
 2 Abgabe und Rücknahme von Münzen durch die Schweizerische Nationalbank, die
 Schweizerische Post und die Schweizerischen Bundesbahnen erfolgen grundsätzlich
 zum Nennwert. Für Umlaufmünzen, die vom Bezüger nicht im Zahlungsverkehr
 verwendet werden und deren Herstellungskosten den Nennwert übersteigen, legt das
 EFD einen kostendeckenden Preis fest.
 3 Die Kassen der Schweizerischen Post und der Schweizerischen Bundesbahnen
-wechseln Münzen im Rahmen des jeweiligen Kassenbestandes.
-4 Für Grossbezüger und Grosseinlieferer von Münzen können besondere Regelun-
 
-gen getroffen werden.
+wechseln Münzen im Rahmen des jeweiligen Kassenbestandes.
+4 Für Grossbezüger und Grosseinlieferer von Münzen können besondere Regelungen
+
+getroffen werden.
 Art. 6
 
 Rückzug aus dem Verkehr
@@ -212,16 +204,21 @@ Rückzug aus dem Verkehr
 1 Die Schweizerische Nationalbank entzieht dem Verkehr die unansehnlichen, be-
 
 schädigten und ausser Kurs gesetzten Münzen.
-2 Für unansehnliche Münzen ist der Nennwert zu vergüten; für beschädigte Münzen
 
-kann ein Abzug gemacht werden.
+3
 
 2
+
+Fassung gemäss Art. 2 der V vom 26. Nov. 2003 über die Ausserkurssetzung von
+Umlaufmünzen, in Kraft seit 1. Jan. 2004 (SR 941.103.2).
 
 941.101
 
 Münzverordnung
 
+2 Für unansehnliche Münzen ist der Nennwert zu vergüten; für beschädigte Münzen
+
+kann ein Abzug gemacht werden.
 Art. 7
 
 Gefälschte Münzen
@@ -230,9 +227,11 @@ Gefälschte Münzen
 
 Bundesbahnen und die Polizeistellen haben gefälschte, verfälschte und verdächtige
 Münzen, die bei ihnen eingehen oder vorgewiesen werden, unverändert dem Bundesamt für Polizei einzusenden, unter Angabe des Namens und der Adresse des Einreichers und allfälliger Wahrnehmungen (Verdachtsmomente).
+
 2 Das Bundesamt für Polizei prüft, ob der Verdacht einer strafbaren Handlung gegen
 
 die Bestimmungen zum Schutz der Münzen vorliegt. Im Übrigen verfährt das Bundesamt für Polizei nach den Vorschriften der Bundesstrafrechtspflege.
+
 3 Die eidgenössische Münzstätte überprüft die verdächtigen Münzen auf ihre Echt-
 
 heit und erstellt technische Beschreibungen. Falsche und verfälschte Münzen werden von ihr unbrauchbar gemacht. Die eidgenössische Münzstätte vollzieht Entscheide der zuständigen Gerichts- und Verwaltungsbehörden über die Vernichtung
@@ -247,16 +246,16 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Münzverordnung vom 19. November 19973;
+die Münzverordnung vom 19. November 19974;
 
 b.
 
-der Bundesratsbeschluss vom 1. April 19714 über die Ausserkurssetzung der
+der Bundesratsbeschluss vom 1. April 19715 über die Ausserkurssetzung der
 Silbermünzen;
 
 c.
 
-die Verordnung vom 2. Juli 19805 über die Auswechslung der Fünfrappenstücke.
+die Verordnung vom 2. Juli 19806 über die Auswechslung der Fünfrappenstücke.
 
 Art. 9
 
@@ -264,9 +263,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2000 in Kraft.
 
-3
 4
 5
+6
 
 [AS 1997 2757, 1999 704 Ziff. II 32]
 [AS 1971 366 1293]
