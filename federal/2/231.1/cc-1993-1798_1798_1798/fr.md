@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Loi fédérale du 9 octobre 1992 sur le droit d'auteur et les droits voisins (Loi sur le droit d'auteur, LDA)"
 short: "LDA"
 lang: "fr"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20020801-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur le droit d’auteur et les droits voisins
 231.1
 
 (Loi sur le droit d’auteur, LDA)
-du 9 octobre 1992 (Etat le 23 juillet 2002)
+du 9 octobre 1992 (Etat le 23 mars 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 31bis, al. 2, 64 et 64bis de la constitution fédérale1;2
+vu les art. 31bis, al. 2, 64 et 64bis de la constitution1;2
 vu le message du Conseil fédéral du 19 juin 19893,
 arrête:
 
@@ -55,9 +55,9 @@ Art. 2
 
 Définition
 
-1 Par œuvre, quelles qu’en soient la valeur ou la destination, on entend toute créa-
+1 Par œuvre, quelles qu’en soient la valeur ou la destination, on entend toute création
 
-tion de l’esprit, littéraire ou artistique, qui a un caractère individuel.
+de l’esprit, littéraire ou artistique, qui a un caractère individuel.
 2 Sont notamment des créations de l’esprit:
 
 a.
@@ -71,8 +71,8 @@ les œuvres musicales et autres œuvres acoustiques;
 
 RO 1993 1798
 1
-[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 95, 122 et
-123 de la cst. du 18 avril 1999 (RS 101)
+[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 95, 122 et 123
+de la Constitution du 18 avril 1999 (RS 101)
 2
 Nouvelle teneur selon le ch. 9 de l’annexe à la loi du 24 mars 2000 sur les fors,
 en vigueur depuis le 1er janv. 2001 (RS 272).
@@ -83,7 +83,7 @@ FF 1989 III 465
 
 231.1
 
-Droit d’auteur
+Droit d'auteur
 
 c.
 
@@ -105,8 +105,7 @@ les œuvres des arts appliqués;
 
 g.
 
-les œuvres photographiques, cinématographiques et les autres œuvres
-visuelles ou audiovisuelles;
+les œuvres photographiques, cinématographiques et les autres œuvres visuelles ou audiovisuelles;
 
 h.
 
@@ -116,8 +115,8 @@ les œuvres chorégraphiques et les pantomimes.
 
 œuvres.
 4 Sont assimilés à des œuvres les projets, titres et parties d’œuvres s’ils constituent
-des créations de l’esprit qui ont un caractère individuel.
 
+des créations de l’esprit qui ont un caractère individuel.
 Art. 3
 
 Oeuvres dérivées
@@ -126,7 +125,9 @@ Oeuvres dérivées
 
 duel, mais qui a été conçue à partir d’une ou de plusieurs œuvres préexistantes
 reconnaissables dans leur caractère individuel.
-2 Sont notamment des œuvres dérivées les traductions et les adaptations audiovisuelles ou autres.
+2 Sont notamment des œuvres dérivées les traductions et les adaptations audiovisuel-
+
+les ou autres.
 3 Les œuvres dérivées sont protégées pour elles-mêmes.
 4 La protection des œuvres préexistantes est réservée.
 
@@ -189,7 +190,9 @@ Qualité de coauteur
 1 Lorsque plusieurs personnes ont concouru en qualité d’auteurs à la création d’une
 
 œuvre, le droit d’auteur leur appartient en commun.
-2 Sauf convention contraire, les coauteurs ne peuvent utiliser l’œuvre que d’un commun accord; aucun d’eux ne peut refuser son accord pour des motifs contraires aux
+2 Sauf convention contraire, les coauteurs ne peuvent utiliser l’œuvre que d’un com-
+
+mun accord; aucun d’eux ne peut refuser son accord pour des motifs contraires aux
 règles de la bonne foi.
 3 En cas de violation du droit d’auteur, chacun des coauteurs a qualité pour intenter
 
@@ -207,6 +210,7 @@ Présomption de la qualité d’auteur
 pseudonyme ou un signe distinctif sur les exemplaires de l’œuvre, ou lors de la
 divulgation de celle-ci, est présumée être l’auteur.
 2 Aussi longtemps que l’auteur n’est pas désigné par son nom, un pseudonyme ou un
+
 signe distinctif, la personne qui a fait paraître l’œuvre peut exercer le droit d’auteur.
 Si cette personne n’est pas nommée, celle qui a divulgué l’œuvre peut exercer ce
 droit.
@@ -235,7 +239,7 @@ par l’auteur ou avec son consentement, à un grand nombre de personnes ne cons
 
 231.1
 
-Droit d’auteur
+Droit d'auteur
 
 Art. 10
 
@@ -260,8 +264,8 @@ circulation des exemplaires de l’œuvre;
 c.
 
 de réciter, de représenter ou d’exécuter l’œuvre, directement ou par
-n’importe quel procédé, ainsi que de la faire voir ou entendre en un lieu
-autre que celui où elle est présentée;
+n’importe quel procédé, ainsi que de la faire voir ou entendre en un lieu autre
+que celui où elle est présentée;
 
 d.
 
@@ -298,7 +302,9 @@ d’une œuvre dérivée ou être incorporée dans un recueil.
 
 l’utiliser pour créer une œuvre dérivée, l’auteur peut s’opposer à toute altération de
 l’œuvre portant atteinte à sa personnalité.
-3 L’utilisation d’œuvres existantes pour la création de parodies ou d’imitations analogues est licite.
+3 L’utilisation d’œuvres existantes pour la création de parodies ou d’imitations ana-
+
+logues est licite.
 
 Section 2
 Relations entre l’auteur et le propriétaire d’un exemplaire de l’œuvre
@@ -316,13 +322,15 @@ Droit d'auteur – LF
 
 231.1
 
-1bis L’exemplaire d’une œuvre audiovisuelle ne peut être revendu ou diffusé d’une
-autre manière que si l’auteur le vend en Suisse ou s’il a approuvé la vente en
-Suisse.4
+1bis Les exemplaires d’une œuvre audiovisuelle ne peuvent être revendus ou loués
+qu’à partir du moment où l’exercice du droit de représentation de l’auteur n’en est
+plus entravé (art. 10, al. 2, let. c).4
 2 Les logiciels qui ont été aliénés par l’auteur ou avec son consentement peuvent être
-utilisés ou aliénés à nouveau.
-3 Une fois réalisées, les œuvres d’architecture peuvent être modifiées par le propriétaire; l’art. 11, al. 2, est réservé.
 
+utilisés ou aliénés à nouveau.
+3 Une fois réalisées, les œuvres d’architecture peuvent être modifiées par le proprié-
+
+taire; l’art. 11, al. 2, est réservé.
 Art. 13
 
 Location d’exemplaires d’œuvres
@@ -358,10 +366,26 @@ Droit de l’auteur d’accéder à l’œuvre et de l’exposer
 
 qu’il lui donne accès à cet exemplaire dans la mesure où cela se révèle indispensable
 à l’exercice de son droit d’auteur et à condition qu’aucun intérêt légitime du propriétaire ou du possesseur ne s’y oppose.
-2 L’auteur qui désire exposer un exemplaire de l’œuvre en Suisse peut exiger du propriétaire ou du possesseur qu’il le lui remette à cette fin à condition qu’il puisse établir un intérêt prépondérant.
-3 Le propriétaire ou le possesseur peut subordonner la remise de l’œuvre à la fourniture de sûretés en garantie de la restitution de l’exemplaire intact. Si l’exemplaire de
+2 L’auteur qui désire exposer un exemplaire de l’œuvre en Suisse peut exiger du pro-
+
+priétaire ou du possesseur qu’il le lui remette à cette fin à condition qu’il puisse établir un intérêt prépondérant.
+3 Le propriétaire ou le possesseur peut subordonner la remise de l’œuvre à la fourni-
+
+ture de sûretés en garantie de la restitution de l’exemplaire intact. Si l’exemplaire de
 l’œuvre ne peut être restitué intact, l’auteur est responsable même sans faute de sa
 part.
+
+4
+
+Introduit par l’art. 36 ch. 3 de la loi du 14 déc. 2001 sur le cinéma (RS 443.1). Nouvelle
+teneur selon le ch. II de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004
+(RO 2004 1385 1390; FF 2002 1911 5128).
+
+5
+
+231.1
+
+Droit d'auteur
 
 Art. 15
 
@@ -370,22 +394,14 @@ Protection en cas de destruction
 1 Si le propriétaire de l’unique exemplaire original d’une œuvre doit admettre que
 
 l’auteur a un intérêt légitime à la conservation de cet exemplaire, il ne peut le
-4
-
-Introduit par l'art. 36 ch. 3 de la loi du 14 déc. 2001 sur le cinéma, en vigueur depuis le
-1er août 2002 (RS 443.1).
-
-5
-
-231.1
-
-Droit d’auteur
-
 détruire sans avoir au préalable offert à l’auteur de le reprendre. Il ne peut en exiger
 plus que la valeur de la matière première.
 2 Le propriétaire doit permettre à l’auteur de reproduire l’exemplaire original d’une
+
 manière appropriée lorsque l’auteur ne peut le reprendre.
-3 S’agissant d’une œuvre d’architecture, l’auteur a seulement le droit de la photographier et d’exiger que des copies des plans lui soient remises à ses frais.
+3 S’agissant d’une œuvre d’architecture, l’auteur a seulement le droit de la photogra-
+
+phier et d’exiger que des copies des plans lui soient remises à ses frais.
 
 Chapitre 4
 
@@ -399,9 +415,9 @@ Transfert des droits
 2 Sauf convention contraire, le transfert d’un des droits découlant du droit d’auteur
 
 n’implique pas le transfert d’autres droits partiels.
-3 Le transfert de la propriété d’une œuvre, qu’il s’agisse de l’original ou d’une
+3 Le transfert de la propriété d’une œuvre, qu’il s’agisse de l’original ou d’une copie,
 
-copie, n’implique pas celui de droits d’auteur.
+n’implique pas celui de droits d’auteur.
 Art. 17
 
 Droits sur les logiciels
@@ -426,29 +442,28 @@ Utilisation de l’œuvre à des fins privées
 
 1 L’usage privé d’une œuvre divulguée est autorisé. Par usage privé, on entend:
 
+6
+
 a.
 
-toute utilisation à des fins personnelles ou dans un cercle de personnes
-étroitement liées, tels des parents ou des amis;
+toute utilisation à des fins personnelles ou dans un cercle de personnes étroitement liées, tels des parents ou des amis;
 
 b.
 
 toute utilisation d’œuvres par un maître et ses élèves à des fins pédagogiques;
 
+Droit d'auteur – LF
+
 c.
+
+231.1
 
 la reproduction d’exemplaires d’œuvres au sein des entreprises, administrations publiques, institutions, commissions et organismes analogues, à des
 fins d’information interne ou de documentation.
 
 2 La personne qui est autorisée à reproduire des exemplaires d’une œuvre pour son
 
-usage privé peut aussi en charger un tiers; les bibliothèques qui mettent à la disposi6
-
-Droit d'auteur – LF
-
-231.1
-
-tion de leurs utilisateurs un appareil pour la confection de copies sont également
+usage privé peut aussi en charger un tiers; les bibliothèques qui mettent à la disposition de leurs utilisateurs un appareil pour la confection de copies sont également
 considérées comme tiers au sens du présent al.
 3 Ne sont pas autorisés en dehors du cercle de personnes étroitement liées:
 
@@ -466,8 +481,7 @@ la reproduction de partitions d’œuvres musicales;
 
 d.
 
-l’enregistrement des interprétations, représentations ou exécutions d’une
-œuvre sur des phonogrammes, vidéogrammes ou autres supports de données.
+l’enregistrement des interprétations, représentations ou exécutions d’une œuvre sur des phonogrammes, vidéogrammes ou autres supports de données.
 
 4 Le présent article ne s’applique pas aux logiciels.
 
@@ -497,11 +511,14 @@ Décryptage de logiciels
 code du programme, des informations sur des interfaces avec des programmes développés de manière indépendante. Elle peut opérer elle-même ou mandater un tiers.
 2 Les informations sur des interfaces obtenues par le décryptage du code du pro-
 
-gramme ne peuvent être utilisées que pour développer, entretenir et utiliser des
-logiciels interopérables, pourvu qu’une telle utilisation ne porte pas atteinte à
-l’exploitation normale du programme ni ne cause un préjudice injustifié aux intérêts
-légitimes de l’ayant droit.
+gramme ne peuvent être utilisées que pour développer, entretenir et utiliser des logiciels interopérables, pourvu qu’une telle utilisation ne porte pas atteinte à l’exploitation normale du programme ni ne cause un préjudice injustifié aux intérêts légitimes de l’ayant droit.
+
+7
+
+231.1
 Art. 22
+
+Droit d'auteur
 
 Communication d’œuvres diffusées
 
@@ -514,13 +531,6 @@ d’émission ne peut être exercé que par les sociétés de gestion agréées.
 2 Il est licite de retransmettre des œuvres au moyen d’installations techniques qui
 
 sont destinées à un petit nombre d’usagers; tel est le cas d’installations qui desservent un immeuble plurifamilial ou un ensemble résidentiel.
-
-7
-
-231.1
-
-Droit d’auteur
-
 3 Le présent article ne s’applique pas à la retransmission de programmes de la télévision par abonnement ou de programmes ne pouvant être captés en Suisse.
 
 Art. 23
@@ -544,8 +554,9 @@ Exemplaires d’archives et copies de sécurité
 
 nal ou la copie sera déposé dans des archives non accessibles au public et désigné
 comme exemplaire d’archives.
-2 La personne qui a le droit d’utiliser un logiciel peut en faire une copie de sauvegarde; il ne peut être dérogé à cette prérogative par contrat.
+2 La personne qui a le droit d’utiliser un logiciel peut en faire une copie de sauve-
 
+garde; il ne peut être dérogé à cette prérogative par contrat.
 Art. 25
 
 Citations
@@ -554,11 +565,9 @@ Citations
 
 de commentaire, de référence ou de démonstration et pour autant que leur emploi en
 justifie l’étendue.
-2 La
+2 La citation doit être indiquée; la source et, pour autant qu’il y soit désigné, l’auteur,
 
-citation doit être indiquée; la source et, pour autant qu’il y soit désigné,
-l’auteur, doivent être mentionnés.
-
+doivent être mentionnés.
 Art. 26
 
 Catalogues de musées, d’expositions et de ventes aux enchères
@@ -566,7 +575,14 @@ Catalogues de musées, d’expositions et de ventes aux enchères
 Dans les catalogues édités par l’administration d’une collection accessible au public,
 il est licite de reproduire des œuvres se trouvant dans cette collection; cette règle
 s’applique également à l’édition de catalogues d’expositions et de ventes aux enchères.
+
+8
+
+Droit d'auteur – LF
+
 Art. 27
+
+231.1
 
 Oeuvres se trouvant en des endroits accessibles au public
 
@@ -574,15 +590,9 @@ Oeuvres se trouvant en des endroits accessibles au public
 
 place accessible au public; les reproductions peuvent être proposées au public, aliénées, diffusées ou, de quelque autre manière, mises en circulation.
 2 Ces œuvres ne doivent pas être reproduites en trois dimensions; les reproductions
+
 ne doivent pas pouvoir être utilisées aux mêmes fins que les originaux.
-
-8
-
-Droit d'auteur – LF
-
 Art. 28
-
-231.1
 
 Comptes rendus d’actualité
 
@@ -592,6 +602,7 @@ duire, de présenter, d’émettre et de mettre en circulation ou, de quelque au
 manière, de faire voir ou entendre les œuvres vues ou entendues lors de l’événement
 présenté.
 2 A des fins d’information sur des questions d’actualité, il est licite de reproduire, de
+
 mettre en circulation, de diffuser ou de retransmettre de courts extraits d’articles de
 presse et de reportages radiophoniques ou télévisés; l’extrait doit être indiqué; la
 source et, pour autant qu’il y soit désigné, l’auteur, doivent être mentionnés.
@@ -626,6 +637,10 @@ Coauteurs
 
 1 Si l’œuvre a été créée par plusieurs personnes (art. 7), la protection prend fin:
 
+5
+6
+7
+
 a.
 
 pour les logiciels, 50 ans après le décès du dernier coauteur survivant;6
@@ -634,12 +649,22 @@ b.
 
 pour toutes les autres œuvres, 70 ans après le décès du dernier coauteur survivant.7
 
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+
+9
+
+231.1
+
+Droit d'auteur
+
 2 Si les apports respectifs peuvent être disjoints, la protection de chacun d’eux prend
 
 fin 50 ou respectivement 70 ans après le décès de son auteur.8
 3 Pour calculer la durée de protection des films et autres œuvres audiovisuelles, on
-ne prend en considération que la date de décès du réalisateur.
 
+ne prend en considération que la date de décès du réalisateur.
 Art. 31
 
 Auteur inconnu
@@ -648,25 +673,9 @@ Auteur inconnu
 
 qu’elle a été divulguée ou, si elle l’a été par livraisons, 70 ans après la dernière
 livraison.
+2 Lorsque l’identité de l’auteur est rendue publique avant l’expiration du délai pré-
 
-5
-6
-7
-8
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-
-9
-
-231.1
-
-Droit d’auteur
-
-2 Lorsque l’identité de l’auteur est rendue publique avant l’expiration du délai précité, la protection de l’œuvre prend fin:
-
+cité, la protection de l’œuvre prend fin:
 a.
 
 pour les logiciels, 50 ans après le décès de l’auteur;9
@@ -695,6 +704,12 @@ Droits de l’artiste interprète
 participe sur le plan artistique à l’exécution d’une œuvre.
 2 L’artiste interprète a le droit exclusif:
 
+8
+9
+10
+
+10
+
 a.
 
 de faire voir ou entendre sa prestation en un lieu autre que celui où elle est
@@ -721,25 +736,27 @@ circulation les copies du support sur lequel est enregistrée sa prestation;
 e.
 
 de faire voir ou entendre sa prestation lorsqu’elle est diffusée ou retransmise.
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051].
+
+Droit d'auteur – LF
 
 Art. 34
 
+231.1
+
 Pluralité d’artistes interprètes
 
-1 Si plusieurs personnes ont participé sur
+1 Si
 
-le plan artistique à l’exécution d’une
+plusieurs personnes ont participé sur le plan artistique à l’exécution d’une
 œuvre, le droit à la protection leur appartient en commun.
+
 2 Lorsque la prestation est effectuée par un chœur ou un orchestre ou dans le cadre
 
 d’un spectacle, il suffit, pour qu’elle puisse être utilisée au sens de l’art. 33, que les
 personnes suivantes aient donné leur consentement:
-
-9
-10
-
-10
-
 a.
 
 les solistes;
@@ -747,13 +764,6 @@ les solistes;
 b.
 
 le chef d’orchestre;
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC – RS 171.11).
-
-Droit d'auteur – LF
-
-231.1
 
 c.
 
@@ -765,19 +775,22 @@ un représentant désigné par le groupe ou, à défaut, la personne qui dirige 
 groupe.
 
 3 Aussi longtemps que le groupe n’a pas désigné de représentant et que la personne
+
 qui le dirige demeure inconnue, l’organisateur, le producteur de phonogrammes, de
 vidéogrammes ou d’autres supports de données, ou encore l’organisme de diffusion,
 peut exercer, sans mandat, les droits voisins au titre de la gestion d’affaires.
-
 Art. 35
 
 Droit à rémunération pour l’utilisation de phonogrammes
 et de vidéogrammes
 
 1 Si des phonogrammes ou des vidéogrammes disponibles sur le marché sont utilisés
+
 à des fins de diffusion, de retransmission, de réception publique (art. 33, al. 2, let. e)
 ou de représentation, l’artiste a droit à une rémunération.
-2 Le producteur du support utilisé peut prétendre à une part équitable de la rémunération due à l’artiste interprète.
+2 Le producteur du support utilisé peut prétendre à une part équitable de la rémuné-
+
+ration due à l’artiste interprète.
 3 Les droits à rémunération ne peuvent être exercés que par les sociétés de gestion
 
 agréées.
@@ -804,6 +817,12 @@ b.
 
 de faire voir ou entendre son émission;
 
+11
+
+231.1
+
+Droit d'auteur
+
 c.
 
 de fixer son émission sur des phonogrammes, vidéogrammes ou autres supports de données et de reproduire de tels enregistrements;
@@ -817,16 +836,8 @@ Art. 38
 
 Transfert des droits; exécution forcée et limites
 
-L’art. 12, al. 1, et l’art. 13, ainsi que les chapitres 4 et 5 du titre 2 s’appliquent par
-analogie aux droits des artistes interprètes, des producteurs de phonogrammes ou de
+L’art. 12, al. 1, et l’art. 13, ainsi que les chap. 4 et 5 du titre 2 s’appliquent par analogie aux droits des artistes interprètes, des producteurs de phonogrammes ou de
 vidéogrammes et des organismes de diffusion.
-
-11
-
-231.1
-
-Droit d’auteur
-
 Art. 39
 
 Durée de la protection
@@ -836,6 +847,7 @@ Durée de la protection
 avec la confection des phonogrammes ou des vidéogrammes ou avec la diffusion de
 l’émission; elle prend fin après 50 ans.
 2 Le délai de protection commence à courir le 31 décembre de l’année dans laquelle
+
 s’est produit l’événement déterminant.
 
 Titre 4
@@ -856,7 +868,13 @@ l’exercice des droits à rémunération prévus aux art. 13, 20, 22 et 35.
 2 Le Conseil fédéral peut soumettre à la surveillance de la Confédération d’autres
 
 domaines de gestion, si l’intérêt public l’exige.
-3 La gestion de droits exclusifs par l’auteur lui-même ou ses héritiers n’est pas soumise à la surveillance de la Confédération.
+3 La gestion de droits exclusifs par l’auteur lui-même ou ses héritiers n’est pas sou-
+
+mise à la surveillance de la Confédération.
+
+12
+
+Droit d'auteur – LF
 
 Chapitre 2
 
@@ -866,17 +884,15 @@ Art. 41
 
 Principe
 
-La personne qui gère des droits soumis à la surveillance de la Confédération doit
-être titulaire d’une autorisation de l’Institut fédéral de la propriété intellectuelle11.
+231.1
+
+La personne qui gère des droits soumis à la surveillance de la Confédération doit être
+titulaire d’une autorisation de l’Institut fédéral de la propriété intellectuelle11.
 Art. 42
 
 Conditions
 
 1 Les autorisations ne sont accordées qu’aux sociétés de gestion:
-
-11
-
-12
 
 a.
 
@@ -895,13 +911,6 @@ d.
 
 qui concèdent aux auteurs et aux artistes interprètes un droit de participation
 approprié aux décisions de la société;
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
-
-Droit d'auteur – LF
-
-231.1
 
 e.
 
@@ -922,7 +931,9 @@ Durée; publication
 1 L’autorisation est accordée pour cinq ans; à l’expiration de chaque période, elle
 
 peut être renouvelée pour la même durée.
-2 L’octroi, le renouvellement, la modification, la révocation et le non-renouvellement d’une autorisation sont publiés.
+2 L’octroi, le renouvellement, la modification, la révocation et le non-renouvelle-
+
+ment d’une autorisation sont publiés.
 
 Chapitre 3
 
@@ -934,7 +945,18 @@ Obligation de gérer
 
 Vis-à-vis des titulaires de droits, les sociétés de gestion sont tenues d’exercer les
 droits relevant de leur domaine d’activité.
+
+11
+
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+13
+
+231.1
 Art. 45
+
+Droit d'auteur
 
 Principes de gestion
 
@@ -957,8 +979,8 @@ Tarifs
 rations.
 2 Elles négocient chaque tarif avec les associations représentatives des utilisateurs.
 3 Elles soumettent les tarifs à l’approbation de la Commission arbitrale fédérale
-(art. 55) et publient ceux qui sont approuvés.
 
+(art. 55) et publient ceux qui sont approuvés.
 Art. 47
 
 Communauté tarifaire
@@ -966,12 +988,6 @@ Communauté tarifaire
 1 Si plusieurs sociétés de gestion exercent leur activité dans le même domaine d’uti-
 
 lisation d’œuvres ou de prestations d’artistes interprètes (prestations), elles établissent selon des principes uniformes un seul et même tarif pour chaque mode d’utilisation et désignent l’une d’entre elles comme organe commun d’encaissement.
-13
-
-231.1
-
-Droit d’auteur
-
 2 Le Conseil fédéral peut édicter des dispositions complémentaires en vue de régler
 
 leur collaboration.
@@ -984,9 +1000,9 @@ Principes de répartition
 de la gestion et de le soumettre à l’approbation de l’autorité de surveillance (art. 52,
 al. 1).
 2 L’affectation d’une part du produit de la gestion à des fins de prévoyance sociale et
+
 d’encouragement d’activités culturelles requiert l’approbation de l’organe suprême
 de la société.
-
 Art. 49
 
 Répartition du produit de la gestion
@@ -999,7 +1015,15 @@ qu’on peut raisonnablement attendre d’elles pour identifier les ayants droit
 
 évaluer le rendement découlant de l’utilisation des œuvres ou des prestations; les
 évaluations doivent reposer sur des critères contrôlables et adéquats.
+
+14
+
+Droit d'auteur – LF
+
+231.1
+
 3 Le produit de la gestion doit être réparti entre le titulaire originaire et les autres
+
 ayants droit de telle manière qu’une part équitable revienne en règle générale à l’auteur et à l’artiste interprète. Une autre répartition peut être prévue lorsqu’il apparaît
 que les frais seraient excessifs.
 4 Les accords contractuels que le titulaire originaire des droits a passés avec des tiers
@@ -1018,13 +1042,11 @@ Chapitre 4
 Obligation de renseigner les sociétés de gestion
 
 Art. 51
-1 Dans la mesure où l’on peut raisonnablement l’exiger d’eux, les utilisateurs d’œuvres doivent fournir aux sociétés de gestion tous les renseignements dont elles ont
+1 Dans la mesure où l’on peut raisonnablement l’exiger d’eux, les utilisateurs d’œu-
+
+vres doivent fournir aux sociétés de gestion tous les renseignements dont elles ont
 besoin pour fixer les tarifs, les appliquer et répartir le produit de leur gestion.
 2 Les sociétés de gestion sont tenues de sauvegarder le secret des affaires.
-
-14
-
-Droit d'auteur – LF
 
 Chapitre 5
 Section 1
@@ -1035,8 +1057,6 @@ Surveillance de la gestion
 Art. 52
 
 Autorité de surveillance
-
-231.1
 
 1 La surveillance des sociétés de gestion incombe à l’Institut fédéral de la propriété
 
@@ -1050,14 +1070,19 @@ Etendue de la surveillance
 
 1 L’autorité de surveillance contrôle l’activité des sociétés de gestion et veille à ce
 
-qu’elles s’acquittent de leurs obligations. Elle examine leur rapport d’activité et
-l’approuve.
+qu’elles s’acquittent de leurs obligations. Elle examine leur rapport d’activité et l’approuve.
 2 Elle peut édicter des instructions sur l’obligation de renseigner (art. 50).
 3 Pour exercer ses attributions, l’autorité de surveillance peut aussi faire appel à des
+
 personnes étrangères à l’administration fédérale; ces personnes sont soumises à
 l’obligation de garder le secret.
 
+15
+
+231.1
 Art. 54
+
+Droit d'auteur
 
 Mesures en cas de violation des obligations
 
@@ -1088,17 +1113,6 @@ de gestion (art. 46).
 
 suivre devant la Commission arbitrale conformément aux principes de la loi fédérale
 du 20 décembre 1968 sur la procédure administrative12.
-
-12
-
-RS 172.021
-
-15
-
-231.1
-
-Droit d’auteur
-
 3 Pour ses décisions, la Commission arbitrale ne prend en considération aucune ins-
 
 truction; le personnel du secrétariat est subordonné pour cette activité au président
@@ -1125,9 +1139,19 @@ deux autres membres.
 naissance du domaine concerné. Il en désigne un parmi les membres nommés sur
 proposition des sociétés de gestion et l’autre parmi les membres nommés sur proposition des associations d’utilisateurs.
 3 Pour les membres choisis en raison de leur connaissance du domaine concerné, le
+
 fait d’appartenir à une société de gestion ou à une association d’utilisateurs ne constitue pas à lui seul un motif de récusation.
+12
+
+16
+
+RS 172.021
+
+Droit d'auteur – LF
 
 Art. 58
+
+231.1
 
 Surveillance administrative
 
@@ -1157,14 +1181,8 @@ Principe de l’équité
 
 a.
 
-16
-
 recettes obtenues par l’utilisateur grâce à l’utilisation de l’œuvre, de la prestation, du phonogramme ou du vidéogramme ou de l’émission ou, à défaut,
 frais occasionnés par l’utilisation;
-
-Droit d'auteur – LF
-
-231.1
 
 b.
 
@@ -1175,11 +1193,15 @@ c.
 rapport entre les œuvres, prestations, phonogrammes ou vidéogrammes ou
 émissions protégés et les œuvres, prestations, phonogrammes ou vidéogrammes ou émissions non protégés.
 
-2 L’indemnité s’élève en règle générale au maximum à 10 % de la recette
+2 L’indemnité
+
+s’élève en règle générale au maximum à 10 % de la recette
 d’utilisation ou des frais occasionnés par cette utilisation pour les droits d’auteur et
 au maximum à 3 % pour les droits voisins; l’indemnité doit être fixée de manière à
 ce qu’une gestion rationnelle procure aux ayants droit une rémunération équitable.
+
 3 L’utilisation de l’œuvre au sens de l’art. 19, al. 1, let. b, est soumise à des tarifs
+
 préférentiels.
 
 Titre 5
@@ -1193,13 +1215,20 @@ Art. 61
 Action en constatation
 
 A qualité pour intenter une action en constatation d’un droit ou d’un rapport juridique prévu par la présente loi toute personne qui démontre qu’elle a un intérêt légitime à une telle constatation.
+
+17
+
+231.1
+
+Droit d'auteur
+
 Art. 62
 
 Action en exécution d’une prestation
 
-1 La personne qui subit ou risque de subir une violation de son droit d’auteur ou
+1 La personne qui subit ou risque de subir une violation de son droit d’auteur ou d’un
 
-d’un droit voisin peut demander au juge:
+droit voisin peut demander au juge:
 a.
 
 de l’interdire, si elle est imminente;
@@ -1213,9 +1242,9 @@ c.
 d’exiger de l’autre partie qu’elle indique la provenance des objets confectionnés ou mis en circulation de manière illicite et qui se trouvent en sa possession.
 
 2 Sont réservées les actions intentées en vertu du code des obligations13 qui tendent
+
 au paiement de dommages-intérêts, à la réparation du tort moral ainsi qu’à la remise
 du gain selon les dispositions sur la gestion d’affaires.
-
 Art. 63
 
 Confiscation d’exemplaires
@@ -1226,23 +1255,14 @@ objets confectionnés ou utilisés de manière illicite et qui se trouvent en po
 du défendeur.
 2 Sont exceptées les œuvres d’architecture déjà réalisées.
 
-13
-
-RS 220
-
-17
-
-231.1
-
-Droit d’auteur
+Art. 64
 
 Instance cantonale unique14
 
-Art. 64
 1 et 2 ...15
-3
+3 Chaque canton désigne pour l’ensemble de son territoire un tribunal unique chargé
 
-Chaque canton désigne pour l’ensemble de son territoire un tribunal unique chargé de connaître des actions civiles.
+de connaître des actions civiles.
 Art. 65
 
 Mesures provisionnelles
@@ -1251,14 +1271,33 @@ Mesures provisionnelles
 
 de son droit d’auteur ou d’un droit voisin, et que cette violation risque de lui causer
 un préjudice difficilement réparable, peut requérir des mesures provisionnelles.
-2 Elle peut notamment exiger du juge qu’il prenne les mesures nécessaires pour
+2 Elle peut notamment exiger du juge qu’il prenne les mesures nécessaires pour assu-
 
-assurer la conservation des preuves, pour rechercher la provenance des objets confectionnés ou mis en circulation de manière illicite, pour sauvegarder l’état de fait ou
+rer la conservation des preuves, pour rechercher la provenance des objets confectionnés ou mis en circulation de manière illicite, pour sauvegarder l’état de fait ou
 pour assurer à titre provisoire l’exercice des prétentions en prévention ou en cessation du trouble.
 3 ...16
 4 Au demeurant, les art. 28c à 28f du code civil17 sont applicables par analogie.
 
+13
+14
+15
+16
+17
+
+18
+
+RS 220
+Nouvelle teneur selon le ch. 9 de l’annexe à la loi du 24 mars 2000 sur les fors,
+en vigueur depuis le 1er janv. 2001 (RS 272).
+Abrogés par le ch. 9 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Abrogé par le ch. 9 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+RS 210
+
+Droit d'auteur – LF
+
 Art. 66
+
+231.1
 
 Publication du jugement
 
@@ -1276,14 +1315,6 @@ Violation du droit d’auteur
 1 Sur plainte du lésé, sera puni de l’emprisonnement pour un an au plus ou de
 
 l’amende quiconque aura, intentionnellement et sans droit:
-
-14
-15
-16
-17
-
-18
-
 a.
 
 utilisé une œuvre sous une désignation fausse ou différente de celle décidée
@@ -1304,16 +1335,6 @@ utilisé une œuvre pour créer une œuvre dérivée;
 e.
 
 confectionné des exemplaires d’une œuvre par n’importe quel procédé;
-
-Nouvelle teneur selon le ch. 9 de l’annexe à la loi du 24 mars 2000 sur les fors,
-en vigueur depuis le 1er janv. 2001 (RS 272).
-Abrogés par le ch. 9 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-Abrogé par le ch. 9 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-RS 210
-
-Droit d'auteur – LF
-
-231.1
 
 f.
 
@@ -1355,6 +1376,13 @@ Omission de la source
 Quiconque aura, intentionnellement, omis de mentionner, dans les cas où la loi le
 prescrit (art. 25 et 28), la source utilisée et, pour autant qu’il y soit désigné, l’auteur,
 sera, sur plainte du lésé, puni de l’amende.
+
+19
+
+231.1
+
+Droit d'auteur
+
 Art. 69
 
 Violation de droits voisins
@@ -1400,11 +1428,6 @@ h.
 
 confectionné des phonogrammes ou des vidéogrammes d’une émission ou
 encore enregistré celle-ci sur un autre support de données;
-19
-
-231.1
-
-Droit d’auteur
 
 i.
 
@@ -1426,15 +1449,25 @@ Art. 70
 Exercice illicite de droits
 
 Quiconque aura, sans être titulaire de l’autorisation requise (art. 41), fait valoir des
-droits d’auteur ou des droits voisins dont la gestion est placée sous surveillance
-fédérale (art. 40) sera puni des arrêts ou de l’amende.
+droits d’auteur ou des droits voisins dont la gestion est placée sous surveillance fédérale (art. 40) sera puni des arrêts ou de l’amende.
 Art. 71
 
 Infractions commises dans la gestion d’une entreprise
 
 Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif18
 s’appliquent aux infractions commises dans la gestion d’une entreprise, par un mandataire ou d’autres organes.
+
+18
+
+20
+
+RS 313.0
+
+Droit d'auteur – LF
+
 Art. 72
+
+231.1
 
 Confiscation d’exemplaires
 
@@ -1456,22 +1489,8 @@ Commission de recours et recours de droit administratif
 
 Art. 74
 1 Les décisions de l’autorité de surveillance peuvent faire l’objet d’un recours devant
+
 la Commission de recours pour la propriété intellectuelle.
-
-18
-19
-20
-
-20
-
-RS 313.0
-RS 311.0
-RS 313.0
-
-Droit d'auteur – LF
-
-231.1
-
 2 Les décisions sur recours de la Commission de recours pour la propriété intellec-
 
 tuelle ainsi que les décisions de la Commission arbitrale peuvent faire l’objet d’un
@@ -1499,14 +1518,30 @@ Demande d’intervention
 
 permettant de soupçonner l’importation ou l’exportation imminente de produits dont
 la mise en circulation contrevient à la législation en vigueur en Suisse dans le
+
+19
+20
+21
+
+RS 311.0
+RS 313.0
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er juillet 1995 (RO 1995 1776 1777; FF 1994 IV 995).
+
+21
+
+231.1
+
+Droit d'auteur
+
 domaine du droit d’auteur ou des droits voisins, il peut demander par écrit à
 l’Administration des douanes de refuser la mise en circulation de ces produits.22
 2 Le requérant fournira à l’Administration des douanes toutes les indications dont
 
 celle-ci a besoin pour statuer sur sa demande. Il lui remettra notamment une description précise des produits.
 3 L’Administration des douanes peut percevoir un émolument pour couvrir les frais
-administratifs.
 
+administratifs.
 Art. 77
 
 Rétention d’envois
@@ -1515,36 +1550,17 @@ Rétention d’envois
 
 tration des douanes a des raisons fondées de soupçonner que l’importation ou l’exportation des produits contrevient à la législation en vigueur en Suisse dans le
 domaine du droit d’auteur ou des droits voisins, elle en informe le requérant.23
-2 Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’Administration des douanes retient les produits en cause durant dix jours ouvrables au plus à
+2 Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’Adminis-
+
+tration des douanes retient les produits en cause durant dix jours ouvrables au plus à
 compter de la communication selon l’al. 1.24
-
-21
-22
-23
-24
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er juillet 1995 (RO 1995 1776 1777; FF 1994 IV 995).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er juillet 1995 (RO 1995 1776 1777; FF 1994 IV 995).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er juillet 1995 (RO 1995 1776 1777; FF 1994 IV 995).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er juillet 1995 (RO 1995 1776 1777; FF 1994 IV 995).
-
-21
-
-231.1
-
-Droit d’auteur
-
 2bis Si les circonstances le justifient, l’Administration des douanes peut retenir les
-
 produits en cause durant un délai supplémentaire de dix jours ouvrables au plus.25
 2ter Si la rétention des produits risque d’occasionner un dommage, l’Administration
 
 des douanes peut exiger du requérant qu’il fournisse des sûretés adéquates.26
 3 Le requérant est tenu de réparer le préjudice causé par la rétention lorsque des
+
 mesures provisionnelles n’ont pas été ordonnées ou qu’elles se sont révélées infondées.
 
 Titre 6
@@ -1558,20 +1574,43 @@ Art. 78
 Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
+
+22
+23
+24
+25
+26
+
+22
+
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er juillet 1995 (RO 1995 1776 1777; FF 1994 IV 995).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er juillet 1995 (RO 1995 1776 1777; FF 1994 IV 995).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er juillet 1995 (RO 1995 1776 1777; FF 1994 IV 995).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
+(RO 1995 1776 1777; FF 1994 IV 995).
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
+(RO 1995 1776 1777; FF 1994 IV 995).
+
+Droit d'auteur – LF
+
 Art. 79
+
+231.1
 
 Abrogation de lois fédérales
 
 Sont abrogées:
 a.
 
-la loi fédérale du 7 décembre 192227 concernant le droit d’auteur sur les
-œuvres littéraires et artistiques;
+la loi fédérale du 7 décembre 1922 concernant le droit d’auteur sur les
+œuvres littéraires et artistiques27;
 
 b.
 
-la loi fédérale du 25 septembre 194028 concernant la perception de droits
-d’auteur.
+la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur28.
 
 Chapitre 2
 
@@ -1585,10 +1624,12 @@ Objets protégés sous l’empire de l’ancien droit
 
 présente loi s’applique également aux œuvres, prestations, phonogrammes,
 vidéogrammes ainsi qu’aux émissions créés avant son entrée en vigueur.
-2 Lorsque l’utilisation d’une œuvre, d’une prestation, de phonogrammes, de vidéogrammes ou d’une émission, licite sous l’empire de l’ancienne loi, est prohibée par
+
+2 Lorsque l’utilisation d’une œuvre, d’une prestation, de phonogrammes, de vidéo-
+
+grammes ou d’une émission, licite sous l’empire de l’ancienne loi, est prohibée par
 la présente, elle peut être achevée, pour autant qu’elle ait été entreprise avant
 l’entrée en vigueur du nouveau droit.
-
 Art. 81
 
 Contrats existants
@@ -1596,24 +1637,6 @@ Contrats existants
 1 Les contrats relatifs à des droits d’auteur ou à des droits voisins conclus avant l’en-
 
 trée en vigueur de la présente loi continuent de produire effet selon les règles du
-25
-26
-27
-28
-
-22
-
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
-(RO 1995 1776 1777; FF 1994 IV 995).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
-(RO 1995 1776 1777; FF 1994 IV 995).
-[RS 2 807; RO 1955 877]
-[RS 2 824]
-
-Droit d'auteur – LF
-
-231.1
-
 droit antérieur; il en va de même des actes de disposition passés sur la base de ces
 contrats.
 2 Sauf stipulation contraire, ces contrats ne s’appliquent pas aux droits instaurés par
@@ -1624,7 +1647,7 @@ Art. 82
 Autorisation de gérer des droits d’auteur
 
 Les sociétés de gestion de droits d’auteur autorisées à exercer leur activité en vertu
-de la loi fédérale du 25 septembre 194029 concernant la perception de droits d’auteur
+de la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur29
 doivent demander une nouvelle autorisation (art. 41) dans les six mois qui suivent
 l’entrée en vigueur de la présente loi.
 Art. 83
@@ -1637,8 +1660,21 @@ l’ancien droit restent en vigueur jusqu’à l’expiration de leur durée de 
 2 Les rémunérations au sens des art. 13, 20 et 35 sont dues dès l’entrée en vigueur de
 
 la présente loi; il est possible de les faire valoir dès l’acceptation du tarif correspondant.
+27
+28
+29
+
+[RS 2 807; RO 1955 877]
+[RS 2 824]
+[RS 2 824]
+
+23
+
+231.1
 
 Chapitre 3
+
+Droit d'auteur
 
 Référendum et entrée en vigueur
 
@@ -1649,18 +1685,10 @@ Art. 84
 Date de l’entrée en vigueur : 1er juillet 199330
 Article 74, 1er alinéa : 1er janvier 199431
 
-29
 30
 31
 
-[RS 2 824]
-ACF du 26 avril 1993 (RO 1993 1820)
-ACF du 26 avril 1993 (RO 1993 1820)
-
-23
-
-231.1
-
 24
 
-Droit d’auteur
+ACF du 26 avril 1993 (RO 1993 1820)
+ACF du 26 avril 1993 (RO 1993 1820)
