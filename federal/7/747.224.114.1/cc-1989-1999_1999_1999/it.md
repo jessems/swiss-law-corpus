@@ -4,8 +4,8 @@ sr: "747.224.114.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999"
 title: "Prescrizioni del 19 maggio 1989 concernenti i requisiti minimi e le modalità di prova degli impianti radar per la navigazione sul Reno"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1999_1999_1999-20030401-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1999_1999_1999-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -154,6 +154,29 @@ Se sono previste modifiche, esse vanno notificate per iscritto all’autorità d
 2. L’autorità d’esame decide se l’omologazione conserva la sua validità oppure se è
 necessario un esame supplementare o un nuovo esame di tipo. In quest’ultimo caso,
 sarà attribuito un nuovo numero di omologazione.
+§ 1.095
+
+Prescrizioni temporanee
+
+La Commissione centrale per la navigazione sul Reno potrà promulgare delle prescrizioni temporanee quando, per tener conto dell’evoluzione tecnica della navigazione interna, risulterà necessario adottare delle misure che portino delle modifiche
+urgenti alle presenti prescrizioni o che permettano delle prove senza nuocere alla
+sicurezza o alla fluidità della navigazione. Tali prescrizioni saranno pubblicate
+dall’autorità competente e avranno una validità massima di tre anni. Saranno messe
+in vigore simultaneamente in tutti gli Stati rivieraschi del Reno e in Belgio e verranno abrogate nelle stesse condizioni.
+
+4
+5
+
+Nuovo testo giusta il n. I dell’O del DFTCE del 19 dic. 1990, in vigore dal 1° apr. 1991
+(RU 1991 745).
+Introdotto dal n. I dell’O del DATEC del 19 gen. 2003, in vigore dal 1° gen. 2004
+(RU 2003 376).
+
+3
+
+747.224.114.1
+
+Navigazione interna
 
 Capitolo 2: Requisiti generali minimi degli impianti radar
 § 2.01
@@ -169,17 +192,6 @@ bussola, l’adattabilità alle condizioni climatiche, la resistenza meccanica, 
 ambientale, l’emissione fonica e la designazione delle apparecchiature, trovano
 applicazione le esigenze ed i metodi di misura fissati nella «IEC Publication 945
 Marine Navigational Equipment General Requirements».
-4
-
-Nuovo testo giusta il n. I dell’O del DFTCE del 19 dic. 1990, in vigore dal 1° apr. 1991
-(RU 1991 745).
-
-3
-
-747.224.114.1
-
-Navigazione interna
-
 Valgono inoltre le norme dell’«ITU Radio Regulation». Tutte le condizioni definite
 dalle presenti prescrizioni debbono essere soddisfatte alle temperature ambientali
 dell’apparecchio indicatore comprese tra 0° e 40 °C.
@@ -190,8 +202,8 @@ Emissioni parassite e sensibilità ai campi elettromagnetici
 1. Emissioni parassite.
 L’intensità dei campi parassiti emessi nella banda di frequenza tra 30 e 2000 MHz,
 non deve superare il limite di 500 µV/m.
-Nelle bande di frequenza 156–165 MHz, 450–570 MHz e 1,53–1,544 GHz, l’intensità di campo non deve superare il valore limite di 15 µV/m. Le suddette intensità
-di campo si intendono misurate ad una distanza di 3 m dall’apparecchiatura in
+Nelle bande di frequenza 156–165 MHz, 450–570 MHz e 1,53–1,544 GHz,
+l’intensità di campo non deve superare il valore limite di 15 µV/m. Le suddette intensità di campo si intendono misurate ad una distanza di 3 m dall’apparecchiatura in
 esame.
 2. Sensibilità ai campi elettromagnetici
 Nella banda di frequenza tra 30 e 2000 MHz, gli impianti debbono soddisfare i
@@ -201,15 +213,24 @@ misurata nelle immediate vicinanze dell’apparecchio in esame.
 
 Esercizio
 
-1. L’apparecchio non deve essere dotato di un numero di organi di comando maggiore di quello necessario ad un esercizio normale.
+1. L’apparecchio non deve essere dotato di un numero di organi di comando
+maggiore di quello necessario ad un esercizio normale.
 L’esecuzione, l’identificazione e la manipolazione devono essere tali da permettere
 un esercizio semplice, chiaro e rapido. La disposizione degli organi di comando deve
 essere tale da evitare, per quanto possibile, errori di manipolazione.
 Gli organi di comando non necessari all’esercizio normale non debbono essere direttamente accessibili.
 2. Tutti gli organi di comando e gli strumenti indicatori devono essere contrassegnati con simboli e/o con una denominazione inglese. I simboli debbono corrispondere alle disposizioni delle raccomandazioni OMI n. A. 278 (VIII) «Symbols for
+
+4
+
+747.224.114.1
+
+Impianti radar
+
 controls on marine navigational radar equipment» oppure a quelle della pubblicazione IEC n. 417. Le cifre ed i caratteri devono essere alti almeno 4 mm.
 Se per motivi tecnici fondati è impossibile adottare caratteri di 4 mm per determinate
-denominazioni e se dal punto di vista operazionale sono accettabili caratteri più piccoli, la loro altezza può essere ridotta a 3 mm.
+denominazioni e se dal punto di vista operazionale sono accettabili caratteri più
+piccoli, la loro altezza può essere ridotta a 3 mm.
 3. L’impianto deve essere realizzato in modo che eventuali errori di manipolazione
 non causino la sua messa fuori servizio.
 4. Le funzioni che vanno oltre i requisiti minimi e le possibilità di raccordo con
@@ -219,13 +240,8 @@ apparecchiature esterne devono essere tali che l’impianto soddisfi in tutte le
 Istruzioni per l’uso
 
 1. Insieme ad ogni impianto devono essere fornite dettagliate istruzioni per l’uso.
-Devono essere disponibili in tedesco, inglese, francese ed olandese e devono contenere almeno le seguenti informazioni:
-4
-
-747.224.114.1
-
-Impianti radar
-
+Devono essere disponibili in tedesco, inglese, francese ed olandese e devono
+contenere almeno le seguenti informazioni:
 a.
 
 messa in funzione ed esercizio;
@@ -250,7 +266,8 @@ Essa deve essere disponibile in tedesco, inglese, francese ed olandese.
 
 Installazione e controllo del funzionamento
 
-Per l’installazione, la sostituzione e il controllo del funzionamento valgono le prescrizioni adottate dalla Commissione centrale per la navigazione sul Reno.
+Per l’installazione, la sostituzione e il controllo del funzionamento valgono le
+prescrizioni adottate dalla Commissione centrale per la navigazione sul Reno.
 
 Capitolo 3: Requisiti operazionali minimi degli impianti radar
 § 3.01
@@ -265,6 +282,13 @@ dell’impianto e dell’osservazione dello schermo.
 Se il blocco di comando è disponibile quale unità separata, esso dovrà contenere tutti
 gli organi di comando usati direttamente per la navigazione a mezzo radar.
 Non sono ammessi i telecomandi senza cavo.
+
+5
+
+747.224.114.1
+
+Navigazione interna
+
 3. L’analisi dello schermo deve essere possibile anche in un ambiente molto chiaro.
 I dispositivi ausiliari di lettura eventualmente necessari devono essere adatti allo
 scopo e devono poter essere montati e smontati facilmente.
@@ -280,13 +304,6 @@ discriminazione minima richiesta per i settori di misura più piccoli fino a 120
 rappresentata nell’appendice 1.
 Per discriminazione minima si intende la distanza minima azimutale tra riflettori
 standard (vedi § 5.03 cifra 2) alla quale questi appaiono ancora distintamente separati.
-
-5
-
-747.224.114.1
-
-Navigazione interna
-
 2. Distanza minima e discriminazione radiale
 Per tutte le distanze comprese tra 15 e 1200 m nei settori di misura fino a 1200 m, i
 riflettori standard, posti sulla stessa direzione di rilevamento ad una distanza di 15 m
@@ -323,6 +340,13 @@ Cerchio distanziometrico variabile
 1. L’impianto deve essere munito di un cerchio distanziometrico variabile.
 2. Entro 8 secondi, il cerchio variabile deve poter essere dislocato su una qualsiasi
 delle possibili distanze.
+
+6
+
+747.224.114.1
+
+Impianti radar
+
 3. La distanza regolata con il cerchio variabile non deve modificarsi anche quando
 si passa ad un altro settore di misura.
 4. L’indicazione della distanza deve essere numerica, con un numero di tre o quattro
@@ -338,13 +362,6 @@ Linea di fede
 alla posizione dell’antenna, fino al margine estremo dello schermo.
 2. Lo spessore della linea di fede, misurato al margine estremo dello schermo, non
 deve essere superiore a 0,5 gradi.
-
-6
-
-747.224.114.1
-
-Impianti radar
-
 3. L’impianto radar deve essere dotato di un dispositivo di rettifica in grado di
 correggere qualsiasi errore dell’angolo azimutale di montaggio dell’antenna.
 4. Dopo la correzione dell’errore angolare di montaggio e dopo l’inserimento
@@ -374,6 +391,13 @@ dello schermo radar.
 2. La scala goniometrica deve essere divisa in almeno 72 suddivisioni di 5 gradi
 ognuna. I tratti corrispondenti alle suddivisioni di 10 gradi devono essere nettamente
 più lunghi di quelli delle suddivisioni di 5 gradi.
+
+7
+
+747.224.114.1
+
+Navigazione interna
+
 Il valore angolare 000 della scala deve trovarsi al centro dell’arco superiore dello
 schermo.
 3. La scala goniometrica deve essere graduata da 000 a 360 gradi in senso orario
@@ -391,11 +415,6 @@ Dispositivi di rilevamento
 a.
 
 distinguersi chiaramente dalla linea di fede;
-7
-
-747.224.114.1
-
-Navigazione interna
 
 b.
 
@@ -450,9 +469,17 @@ degli echi provocati dalle onde e dalla pioggia.
 
 Attenuazione delle perturbazioni provocate da altri impianti radar
 
-1. Deve essere disponibile un dispositivo commutabile in grado di attenuare le perturbazioni provocate da altri impianti radar.
-2. L’impiego di questo dispositivo non deve sopprimere la rappresentazione
-di obiettivi utili.
+1. Deve essere disponibile un dispositivo commutabile in grado di attenuare le
+perturbazioni provocate da altri impianti radar.
+
+8
+
+747.224.114.1
+
+Impianti radar
+
+2. L’impiego di questo dispositivo non deve sopprimere la rappresentazione di
+obiettivi utili.
 § 3.11
 
 Compatibilità con le mede a risposta radar
@@ -467,13 +494,6 @@ Regolazione dell’amplificazione
 Il campo di regolazione dell’amplificazione deve permettere, da un lato, di rendere
 visibile il movimento superficiale dell’acqua in presenza di moto ondoso fortemente
 attenuato e, d’altro lato, di occultare i forti echi radar di un piano di riflessione equivalente dell’ordine di grandezza di 10 000 m2, posto ad una distanza qualsiasi.
-
-8
-
-747.224.114.1
-
-Impianti radar
-
 § 3.13
 
 Sintonizzazione della frequenza
@@ -516,16 +536,24 @@ la rotta alla bussola.
 devono essere rappresentate in forma quasi statica ed il loro ritmo di ripetizione deve
 soddisfare le esigenze operazionali.
 4. Le esigenze cui devono rispondere la rappresentazione e l’esattezza delle informazioni nautiche sono le stesse di quelle richieste per l’apparecchiatura principale.
+
+9
+
+747.224.114.1
+
 § 3.15
+
+Navigazione interna
 
 Sensibilità del sistema
 
-La sensibilità del sistema deve essere dimensionata in modo che un riflettore standard, posto ad una distanza di 1200 m, venga riprodotto perfettamente sull’immagine
-radar ad ogni rotazione dell’antenna. In presenza di un riflettore da 1 m2, posto alla
-stessa distanza, il rapporto tra il numero di giri dell’antenna con eco radar in un
-determinato intervallo di tempo ed il numero totale di giri dell’antenna nello stesso
-intervallo di tempo non deve essere inferiore a 0,8, riferito a un numero di giri pari a
-100 (rapporto blip-scan).
+La sensibilità del sistema deve essere dimensionata in modo che un riflettore
+standard, posto ad una distanza di 1200 m, venga riprodotto perfettamente
+sull’immagine radar ad ogni rotazione dell’antenna. In presenza di un riflettore da 1
+m2, posto alla stessa distanza, il rapporto tra il numero di giri dell’antenna con eco
+radar in un determinato intervallo di tempo ed il numero totale di giri dell’antenna
+nello stesso intervallo di tempo non deve essere inferiore a 0,8, riferito a un numero
+di giri pari a 100 (rapporto blip-scan).
 § 3.16
 
 Traccia dell’obiettivo
@@ -535,13 +563,6 @@ segnalate da una traccia.
 La traccia deve presentarsi in forma quasi continua e la sua luminosità deve essere
 inferiore a quella dell’immagine dell’obiettivo corrispondente; la traccia deve avere
 il colore dell’immagine radar.
-
-9
-
-747.224.114.1
-
-Navigazione interna
-
 La persistenza della traccia può essere adattata alle esigenze operazionali ma non
 deve durare più del tempo corrispondente a due giri d’antenna. La traccia non deve
 perturbare l’immagine radar.
@@ -566,6 +587,9 @@ provocare un funzionamento difettoso devono essere protetti contro una manipolaz
 antiabbagliante, adatta a tutte le condizioni di luminosità ambiente e regolabile fino a
 zero mediante un organo indipendente.
 4. Le seguenti funzioni debbono disporre di un proprio organo di comando direttamente accessibile:
+
+10
+
 a.
 
 Stand-by/on;
@@ -581,6 +605,8 @@ Tuning;
 d.
 
 Gain;
+
+Impianti radar
 
 e.
 
@@ -602,6 +628,8 @@ i.
 
 Ship’s heading marker suppression (SHM).
 
+747.224.114.1
+
 Se le suddette funzioni vengono comandate mediante manopole, è vietato disporle in
 modo concentrico.
 5. Almeno gli organi per la regolazione dell’amplificazione e dell’attenuazione degli
@@ -610,12 +638,6 @@ effetto approssimativamente proporzionale all’angolo di rotazione.
 6. La manipolazione degli organi di comando sarà tale che i movimenti verso destra
 o verso l’alto corrispondano ad un’azione positiva sulla grandezza da regolare e i
 movimenti verso sinistra o verso il basso ad un’azione negativa.
-10
-
-747.224.114.1
-
-Impianti radar
-
 7. Nel caso di utilizzazione di pulsanti, essi saranno realizzati e disposti in modo da
 poter venire reperiti e manipolati anche a tastoni. Inoltre devono avere un punto di
 funzionamento chiaramente percettibile.
@@ -647,7 +669,8 @@ informazioni nautiche secondo il § 3.14 cifra 2.
 
 9. Se per le grandezze rappresentate le differenze di luminosità sono piccole e se i
 cerchi distanziometrici fissi e variabili e le linee di rilevamento possono essere spenti
-indipendentemente l’uno dall’altro, le grandezze rappresentate possono essere suddivise in quattro gruppi per quanto riguarda la luminosità:
+indipendentemente l’uno dall’altro, le grandezze rappresentate possono essere
+suddivise in quattro gruppi per quanto riguarda la luminosità:
 a.
 
 immagine radar e linea di fede;
@@ -670,25 +693,27 @@ a zero.
 11. Lo spegnimento della linea di fede deve avvenire tramite un interruttore a ritorno automatico.
 12. I dispositivi di attenuazione debbono poter essere regolati con continuità fino
 allo zero.
-§ 4.02
-
-Rappresentazione dell’immagine
-
-1. Per immagine radar si intende la rappresentazione in scala degli echi radar dello
-spazio circostante – con il suo movimento relativo rispetto al battello – sullo schermo dell’indicatore, conseguenti ad una rotazione completa dell’antenna, la linea di
-chiglia del battello e la linea di fede essendo in stretta correlazione tra loro.
-2. Per apparecchio indicatore si intende la parte dell’impianto comprendente lo
-schermo radar.
-3. Per schermo si intende il quadro indicatore antiriflettente, sul quale viene riprodotta l’immagine radar, sia sola sia accompagnata da informazioni nautiche supplementari.
-4. Per diametro effettivo dell’immagine radar si intende il diametro della più grande
-immagine circolare rappresentabile all’interno della scala goniometrica.
-
 11
 
 747.224.114.1
 
+§ 4.02
+
 Navigazione interna
 
+Rappresentazione dell’immagine
+
+1. Per immagine radar si intende la rappresentazione in scala degli echi radar dello
+spazio circostante – con il suo movimento relativo rispetto al battello – sullo
+schermo dell’indicatore, conseguenti ad una rotazione completa dell’antenna, la
+linea di chiglia del battello e la linea di fede essendo in stretta correlazione tra loro.
+2. Per apparecchio indicatore si intende la parte dell’impianto comprendente lo
+schermo radar.
+3. Per schermo si intende il quadro indicatore antiriflettente, sul quale viene
+riprodotta l’immagine radar, sia sola sia accompagnata da informazioni nautiche
+supplementari.
+4. Per diametro effettivo dell’immagine radar si intende il diametro della più grande
+immagine circolare rappresentabile all’interno della scala goniometrica.
 5. Per rappresentazione raster-scan si intende la rappresentazione quasi statica
 dell’immagine radar corrispondente ad una rotazione completa d’antenna, del tipo di
 un’immagine televisiva.
@@ -721,26 +746,26 @@ rappresentazione persistente, sia mediante una ripetizione periodica dell’imma
 La ripetizione periodica deve avvenire con una frequenza di almeno 50 Hz.
 3. Durante il tempo di una rotazione completa dell’antenna, la differenza di luminosità tra l’iscrizione di un’eco e l’immagine persistente della stessa deve essere la
 più piccola possibile.
-§ 4.06
-
-Linearità della rappresentazione
-
-1. L’errore di linearità dell’immagine radar non deve superare il 5 per cento.
-2. In tutti i settori fino a 2000 m, una linea costiera diritta, distante 30 m dall’antenna radar, deve essere riprodotta senza distorsione apparente, come una struttura di
-echi secondo una retta continua.
-§ 4.07
-
-Precisione delle misure di distanza e di azimut
-
-1. La determinazione della distanza di un obiettivo mediante i cerchi distanziometrici variabili o fissi deve essere ottenuta con una precisione pari a ± 10 m oppure a ±
-1,5 per cento, trovando applicazione il più grande di questi limiti.
-
 12
 
 747.224.114.1
 
 Impianti radar
 
+§ 4.06
+
+Linearità della rappresentazione
+
+1. L’errore di linearità dell’immagine radar non deve superare il 5 per cento.
+2. In tutti i settori fino a 2000 m, una linea costiera diritta, distante 30 m
+dall’antenna radar, deve essere riprodotta senza distorsione apparente, come una
+struttura di echi secondo una retta continua.
+§ 4.07
+
+Precisione delle misure di distanza e di azimut
+
+1. La determinazione della distanza di un obiettivo mediante i cerchi distanziometrici variabili o fissi deve essere ottenuta con una precisione pari a ± 10 m oppure a ±
+1,5 per cento, trovando applicazione il più grande di questi limiti.
 2. Il valore dell’angolo sotto cui viene rilevato un oggetto non deve discostarsi di
 1 grado dal valore reale.
 § 4.08
@@ -792,6 +817,12 @@ una delle bande di frequenza ammesse dalle ITU Radio-Regulations.
 7. Lo spettro di frequenza dell’energia ad alta frequenza irradiata dall’antenna deve
 soddisfare le esigenze definite dalle ITU Radio-Regulations.
 
+13
+
+747.224.114.1
+
+Navigazione interna
+
 Capitolo 5: Condizioni e procedura di prova degli impianti radar
 § 5.01
 
@@ -800,20 +831,12 @@ Sicurezza, capacità di carico e emissione di parassiti
 Le prove inerenti all’alimentazione elettrica, alla sicurezza, all’influenza reciproca
 tra gli apparecchi di bordo, alla distanza di protezione della bussola, alla resistenza
 agli influssi climatici, alla resistenza meccanica, all’impatto ambientale e all’emissione fonica avvengono conformemente alla «IEC Publication 945 Marine Navigational Equipment General Requirements».
-
-13
-
-747.224.114.1
-
 § 5.02
-
-Navigazione interna
 
 Emissioni di parassiti e sensibilità ai campi elettromagnetici
 
 1. Le misurazioni delle perturbazioni radio emesse sono eseguite conformemente
-alla «IEC Publication 945 Marine Navigational Equipment Interference», nella
-banda di frequenze compresa tra 30 e 2000 MHz.
+alla «IEC Publication 945 Marine Navigational Equipment Interference», nella banda di frequenze compresa tra 30 e 2000 MHz.
 Devono essere adempiute le condizioni di cui al § 2.02 cifra 1.
 2. La tollerabilità elettromagnetica deve adempiere le condizioni di cui al § 2.02
 cifra 2.
@@ -845,6 +868,13 @@ riflettori standard alla distanza di 5 m, perpendicolarmente all’asse di rilev
 Un riflettore con una superficie di riflessione di 300 m2 è situato perpendicolarmente
 all’asse di rilevamento, ad una distanza di 18 m dal riflettore standard posto a 300 m
 dall’antenna.
+
+14
+
+747.224.114.1
+
+Impianti radar
+
 Altri riflettori, con superfici di riflessione di 1 m2 e di 1000 m2, sono posti alla stessa
 distanza di 300 m dall’antenna, in modo da formare un angolo azimutale di almeno
 15 gradi.
@@ -855,13 +885,6 @@ ed un riflettore con una superficie di riflessione equivalente di 1 m2.
 possibile dell’immagine. L’amplificazione sarà regolata in modo che nella zona
 esterna al campo d’azione del dispositivo d’attenuazione dell’eco di prossimità non
 sia visibile nessun movimento della superficie dell’acqua.
-
-14
-
-747.224.114.1
-
-Impianti radar
-
 Il dispositivo di attenuazione dell’eco rinviata dal moto ondoso (STC) deve essere
 regolato al minimo, mentre il dispositivo di attenuazione dell’eco da pioggia (FTC)
 sarà messo fuori servizio.
@@ -875,8 +898,9 @@ tale che la loro riflessione effettiva corrisponda al valore riportato alla cifr
 chiaramente visibili e ben distinti per tutte le portate fino a 1200 m indipendentemente dalla relazione azimutale tra poligono di misura e linea di fede.
 I segnali delle mede a risposta radar secondo il § 3.11 debbono essere rappresentati
 impeccabilmente.
-Tutte le esigenze poste dalle presenti prescrizioni devono essere adempiute per qualsiasi altezza dell’antenna compresa tra 5 e 10 m; eventuali regolazioni sono ammesse
-solo tramite la manipolazione degli organi di comando dell’impianto radar.
+Tutte le esigenze poste dalle presenti prescrizioni devono essere adempiute per
+qualsiasi altezza dell’antenna compresa tra 5 e 10 m; eventuali regolazioni sono
+ammesse solo tramite la manipolazione degli organi di comando dell’impianto radar.
 § 5.04
 
 Misura delle caratteristiche delle antenne
@@ -886,13 +910,11 @@ La misura delle caratteristiche delle antenne deve avvenire conformemente al met
 II
 
 Disposizioni transitorie
-Le apparecchiature radar omologate in virtù delle prescrizioni5 adottate con la
-risoluzione 1969–II–18 si intendono omologate in base alle nuove prescrizioni fino
-al 31 dicembre 1999.
+Le apparecchiature radar omologate in virtù delle prescrizioni6 adottate con la risoluzione 1969–II–18 si intendono omologate in base alle nuove prescrizioni fino al 31
+dicembre 1999.
 III
 Le presenti prescrizioni entrano in vigore il 1° gennaio 1990.
-
-5
+6
 
 [RU 1974 1263. RS 747.224.114.4 art. 3 lett. a]
 

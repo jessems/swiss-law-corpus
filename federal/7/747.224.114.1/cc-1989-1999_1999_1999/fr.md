@@ -4,8 +4,8 @@ sr: "747.224.114.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999"
 title: "Prescriptions minimales et conditions d'essais relatives aux appareils radar de navigation pour la navigation rhénane, du 19 mai 1989"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1999_1999_1999-20030401-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1999_1999_1999-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -66,7 +66,7 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 7 juin 2002, en vigueur depu
 
 Art. 1.04
 
-Navigation intérieure
+Navigation sur le Rhin
 
 Demande d’essai préalable à l’agrément
 
@@ -104,8 +104,7 @@ Art. 1.05
 
 Agrément de type
 
-1. A la suite d’un essai de type satisfaisant, l’autorité compétente pour les essais
-délivre une attestation.
+1. A la suite d’un essai de type satisfaisant, l’autorité compétente pour les essais délivre une attestation.
 Si l’essai effectué ne donne pas satisfaction, les raisons du refus sont notifiées par
 écrit au pétitionnaire.
 L’agrément est délivré par l’autorité compétente.
@@ -159,6 +158,31 @@ Au cas où des modifications seraient envisagées, celles-ci doivent être commu
 2. L’autorité compétente pour les essais décidera du maintien de l’agrément ou si
 une vérification ou un nouvel essai est nécessaire. Dans le cas d’un nouvel agrément,
 un nouveau numéro d’agrément est attribué.
+Art. 1.095
+
+Prescriptions de caractère temporaire
+
+La Commission Centrale pour la Navigation du Rhin pourra adopter des prescriptions de caractère temporaire lorsqu’il apparaîtra nécessaire, pour tenir compte de
+l’évolution technique de la navigation intérieure, de prendre des mesures pour
+apporter des modifications urgentes aux présentes prescriptions ou pour permettre
+des essais sans nuire à la sécurité ni au bon ordre de la navigation. Ces prescriptions,
+qui seront publiées par l’autorité compétente, auront une durée de validité de trois
+ans au maximum. Elles seront mises en vigueur dans tous les Etats riverains du Rhin
+et en Belgique en même temps et abrogées dans les mêmes conditions.
+
+4
+5
+
+Nouvelle teneur selon le ch. I de l’O du DFTCE du 19 déc. 1990, en vigueur depuis le
+1er avril 1991 (RO 1991 745).
+Introduit par le ch. I de l’O du DETEC du 29 janv. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 376).
+
+3
+
+747.224.114.1
+
+Navigation sur le Rhin
 
 Chapitre 2:
 Prescriptions minimales générales relatives aux appareils radar
@@ -172,17 +196,6 @@ exploités dans la navigation rhénane.
 règles de l’art du point de vue mécanique et électrique.
 3. Pour autant que rien de particulier ne soit prescrit dans le règlement de visite des
 bateaux du Rhin ou dans les présentes prescriptions, les exigences et les méthodes de
-4
-
-Nouvelle teneur selon le ch. I de l’O du DFTCE du 19 déc. 1990, en vigueur depuis le
-1er avril 1991 (RO 1991 745).
-
-3
-
-747.224.114.1
-
-Navigation intérieure
-
 mesure relatives à l’alimentation électrique, la sécurité, l’influence réciproque des
 appareils de bord, la distance de protection du compas, la résistance aux agents climatiques, la résistance mécanique, l’influence sur l’environnement, l’émission de
 bruit et le marquage du matériel, qui sont fixées dans la publication «CEI 945
@@ -215,6 +228,13 @@ Les organes de commande qui ne sont pas nécessaires en exploitation normale ne
 doivent pas être directement accessibles.
 2. Tous les organes de commande et indicateurs doivent être pourvus de symboles
 et/ou d’un marquage en langue anglaise. Les symboles doivent répondre aux dispositions figurant dans la recommandation OMI no A.278 (VIII) «Symbols for controls
+
+4
+
+747.224.114.1
+
+Appareils radar
+
 on marine navigational radar equipment» ou dans la publication CEI no 417. Tous
 les chiffres et lettres doivent avoir au moins 4 mm de hauteur.
 Si pour des raisons techniques prouvées une hauteur de 4 mm n’est pas possible et si
@@ -223,13 +243,6 @@ marquage jusqu’à 3 mm est autorisée.
 3. L’appareil doit être réalisé de façon que les fautes de manœuvre ne puissent conduire à le mettre hors service.
 4. Les fonctions qui vont au delà des prescriptions minimales, telles que les possibilités de raccordement d’autres appareils doivent être organisées de manière que
 l’appareil satisfasse aux exigences minimales dans toutes les conditions.
-
-4
-
-747.224.114.1
-
-Appareils radar
-
 Art. 2.04
 
 Notice d’utilisation
@@ -248,7 +261,7 @@ entretien et maintenance;
 c.
 
 prescriptions générales de sécurité (dangers pour la santé, par exemple
-influence sur les stimulateurs cardiaques, etc., par rayonnement électro-magnétique);
+influence sur les stimulateurs cardiaques, etc., par rayonnement électromagnétique);
 
 d.
 
@@ -277,18 +290,17 @@ en marche. L’interruption ou l’enclenchement de l’émission doivent ensuit
 faire simultanément.
 Si le bloc de commande constitue une unité séparée, tous les organes de commande
 doivent s’y trouver.
-La télécommande sans fil n’est pas admise.
-3. L’écran doit pouvoir être lu également dans un environnement de grande luminosité. Le cas échéant, les dispositifs nécessaires appropriés doivent être disponibles;
-ils doivent pouvoir être montés et démontés de manière simple et facile.
-Ces dispositifs doivent être également utilisables par les porteurs de lunettes.
-
 5
 
 747.224.114.1
 
-Art. 3.02
+Navigation sur le Rhin
 
-Navigation intérieure
+La télécommande sans fil n’est pas admise.
+3. L’écran doit pouvoir être lu également dans un environnement de grande luminosité. Le cas échéant, les dispositifs nécessaires appropriés doivent être disponibles;
+ils doivent pouvoir être montés et démontés de manière simple et facile.
+Ces dispositifs doivent être également utilisables par les porteurs de lunettes.
+Art. 3.02
 
 Pouvoir discriminateur
 
@@ -332,10 +344,6 @@ Cercle variable de mesure des distances
 1. Il doit y avoir un cercle variable de mesure des distances.
 2. Le cercle de mesure doit pouvoir être placé sur toute distance choisie en l’espace
 de 8 secondes.
-3. La distance adoptée pour le cercle variable ne doit pas se modifier même lorsque
-d’autres échelles sont enclenchées.
-4. L’indication numérique de la distance doit être à trois ou à quatre chiffres.
-L’indication numérique doit être exacte à 10 m près jusqu’à l’échelle 2000 m comprise. Le rayon du cercle de mesure et l’indication numérique doivent concorder.
 
 6
 
@@ -343,6 +351,10 @@ L’indication numérique doit être exacte à 10 m près jusqu’à l’échell
 
 Appareils radar
 
+3. La distance adoptée pour le cercle variable ne doit pas se modifier même lorsque
+d’autres échelles sont enclenchées.
+4. L’indication numérique de la distance doit être à trois ou à quatre chiffres.
+L’indication numérique doit être exacte à 10 m près jusqu’à l’échelle 2000 m comprise. Le rayon du cercle de mesure et l’indication numérique doivent concorder.
 Art. 3.05
 
 Ligne de foi
@@ -364,9 +376,8 @@ Décentrage de l’image radar
 l’art. 3.03, ch. 1, pour permettre d’étendre la zone représentée vers l’avant.
 Ce décentrage ne doit permettre uniquement que l’extension de la zone avant et doit
 atteindre au moins 1/4 sans dépasser 1/3 du diamètre effectif de l’image.
-2. Lorsque la zone représentée est étendue vers l’avant, les cercles de distance
-doivent s’étendre et le cercle variable de mesure pouvoir s’étendre jusqu’à la limite
-de la zone représentée, la lecture des distances étant assurée.
+2. Lorsque la zone représentée est étendue vers l’avant, les cercles de distance doivent s’étendre et le cercle variable de mesure pouvoir s’étendre jusqu’à la limite de
+la zone représentée, la lecture des distances étant assurée.
 3. L’extension à demeure vers l’avant de la zone représentée, dans le sens du ch. 1
 ci-dessus, est admise s’il n’en résulte pas de réduction du diamètre effectif au sens de
 l’art. 4.03, ch. 1, pour la partie centrale de l’image radar et que la graduation goniométrique est constituée de telle sorte que les relèvements visés à l’art. 3.08 restent
@@ -382,18 +393,18 @@ limbe extérieur de l’écran.
 doivent être nettement plus longs que ceux qui correspondent à cinq degrés.
 La valeur 000 de la graduation doit être placée au milieu à la partie supérieure du
 bord de l’écran.
-3. La graduation goniométrique doit être numérotée à 3 ch. de 000 à 360 degrés,
-dans le sens des aiguilles d’une montre. La numérotation doit être apposée en chiffres arabes tous les 10 ou tous les 30 degrés.
-La numérotation correspondant à la valeur 000 peut être remplacée par la marque
-d’une flèche bien visible.
 
 7
 
 747.224.114.1
 
-Art. 3.08
+Navigation sur le Rhin
 
-Navigation intérieure
+3. La graduation goniométrique doit être numérotée à 3 ch. de 000 à 360 degrés,
+dans le sens des aiguilles d’une montre. La numérotation doit être apposée en chiffres arabes tous les 10 ou tous les 30 degrés.
+La numérotation correspondant à la valeur 000 peut être remplacée par la marque
+d’une flèche bien visible.
+Art. 3.08
 
 Dispositifs de relèvement
 
@@ -458,8 +469,6 @@ Atténuation des perturbations causées par d’autres appareils radar
 
 1. Un dispositif réglable doit permettre l’atténuation des perturbations causées par
 d’autres appareils radar.
-2. Le fonctionnement de ce dispositif ne doit pas atténuer la représentation des
-objectifs utiles.
 
 8
 
@@ -467,6 +476,8 @@ objectifs utiles.
 
 Appareils radar
 
+2. Le fonctionnement de ce dispositif ne doit pas atténuer la représentation des
+objectifs utiles.
 Art. 3.11
 
 Compatibilité avec les balises à réponse radar
@@ -523,7 +534,14 @@ l’angle de route.
 représentations quasi statiques et leur taux de renouvellement doit satisfaire aux exigences opérationnelles.
 4. Les exigences applicables à la représentation et à la précision des informations
 nautiques sont les mêmes que celles qui sont posées à l’appareil principal.
+
+9
+
+747.224.114.1
+
 Art. 3.15
+
+Navigation sur le Rhin
 
 Sensibilité du système
 
@@ -531,12 +549,6 @@ La sensibilité du système doit être telle qu’un réflecteur standard à la 
 1200 m soit reproduit sur l’image radar à chaque rotation de l’antenne. Pour un
 réflecteur de surface de diffusion équivalente de 1 m2 à la même distance, le quotient
 du nombre de tours d’antenne avec détection d’un écho dans un temps donné par le
-9
-
-747.224.114.1
-
-Navigation intérieure
-
 nombre total de tours d’antenne dans le même temps sur la base de 100 tours (rapport de visibilité; blip-scan) ne doit pas être inférieur à 0,8.
 Art. 3.16
 
@@ -570,10 +582,9 @@ manipulation peut entraîner un défaut de fonctionnement doivent être protég�
 3. Tous les organes de commande et les indicateurs doivent être pourvus d’un éclairage approprié à toutes les luminosités ambiantes sans risque d’éblouissement et
 réglable jusqu’à zéro au moyen d’un dispositif indépendant.
 4. Les fonctions suivantes doivent avoir leur propre organe de commande directement accessible:
+a.
 
 10
-
-a.
 
 Stand-by/on;
 
@@ -589,6 +600,8 @@ d.
 
 Gain;
 
+Appareils radar
+
 e.
 
 Seaclutter (STC);
@@ -600,8 +613,6 @@ Rainclutter (FTC);
 g.
 
 Variable range marker (VRM);
-
-Appareils radar
 
 h.
 
@@ -623,9 +634,8 @@ vers la droite ou vers le haut ait une action positive sur la variable et leur m
 vers la gauche ou vers le bas une action négative.
 7. Si des boutons-poussoirs sont utilisés, ils doivent pouvoir être trouvés et utilisés à
 tâtons. Ils doivent en outre avoir un déclic nettement perceptible.
-8. Les degrés de luminosité respectifs des différentes représentations suivantes
-doivent pouvoir être réglés indépendamment les uns des autres de zéro jusqu’à la
-valeur opérationnellement nécessaire:
+8. Les degrés de luminosité respectifs des différentes représentations suivantes doivent pouvoir être réglés indépendamment les uns des autres de zéro jusqu’à la valeur
+opérationnellement nécessaire:
 a.
 
 image radar;
@@ -651,8 +661,7 @@ f.
 informations nautiques visées à l’art. 3.14, ch. 2.
 
 9. Sous la condition que les différences de luminosité puissent être faibles pour certaines représentations et que le cercle de mesure fixe, le cercle de mesure variable et
-la ligne de repérage puissent être occultés indépendamment l’un de l’autre, les
-représentations peuvent être groupées sur trois régleurs de la manière suivante:
+la ligne de repérage puissent être occultés indépendamment l’un de l’autre, les représentations peuvent être groupées sur trois régleurs de la manière suivante:
 a.
 
 image radar et ligne de foi;
@@ -674,14 +683,13 @@ graduation goniométrique, ligne de repérage et informations nautiques visées
 réduite à zéro.
 11. Il doit y avoir une touche d’occultation de la ligne de foi avec retour automatique.
 12. Le réglage des dispositifs d’atténuation doit être continu jusqu’à zéro.
-
 11
 
 747.224.114.1
 
 Art. 4.02
 
-Navigation intérieure
+Navigation sur le Rhin
 
 Représentation de l’image
 
@@ -766,12 +774,12 @@ b.
 
 c.
 
-atténuation du lobe secondaire dans les ± 10 degrés autour du lobe principal:–25 dB;
+atténuation du lobe secondaire dans les ± 10 degrés autour du lobe principal:
+–25 dB;
 
 d.
 
-atténuation du lobe secondaire au-delà de ± 10 degrés autour du lobe principal:
-–32 dB.
+atténuation du lobe secondaire au-delà de ± 10 degrés autour du lobe principal: –32 dB.
 
 4. Le diagramme de rayonnement vertical de l’antenne, mesuré pour la propagation
 dans un seul sens, doit remplir les conditions suivantes:
@@ -798,7 +806,7 @@ doit satisfaire aux exigences du règlement des radiocommunications de l’UIT.
 
 747.224.114.1
 
-Navigation intérieure
+Navigation sur le Rhin
 
 Chapitre 5: Conditions et procédure d’essai des appareils radar
 Art. 5.01
@@ -867,9 +875,8 @@ d’une surface de diffusion équivalente de 1 m2.
 système d’atténuation aucun clapotis ne soit perceptible.
 Le dispositif d’atténuation de l’écho des vagues (STC) doit être réglé au minimum et
 le dispositif d’atténuation de l’écho de la pluie (FTC) doit être mis hors service.
-Tous les organes de commande ayant une influence sur la qualité de l’image ne
-doivent plus être manipulés pendant la durée de l’essai avec une hauteur déterminée
-de l’antenne et doivent être fixés de manière appropriée.
+Tous les organes de commande ayant une influence sur la qualité de l’image ne doivent plus être manipulés pendant la durée de l’essai avec une hauteur déterminée de
+l’antenne et doivent être fixés de manière appropriée.
 5. L’antenne doit être placée à n’importe quelle hauteur comprise entre 5 et 10 m
 au-dessus du plan d’eau ou de la surface du terrain. Les réflecteurs doivent être placés à une hauteur telle au-dessus du plan d’eau ou du terrain que leur réflexion
 effective corresponde à la valeur indiquée au ch. 2.
@@ -890,10 +897,10 @@ méthode de la «Publication CEI 936 Shipborne Radar».
 II
 
 Dispositions transitoires
-Les types d’appareils radar agréés en vertu des prescriptions5 adoptées par la résolution 1969–II–18 sont considérés comme agréés en vertu des nouvelles prescriptions jusqu’au 31 décembre 1999.
+Les types d’appareils radar agréés en vertu des prescriptions6 adoptées par la résolution 1969–II–18 sont considérés comme agréés en vertu des nouvelles prescriptions jusqu’au 31 décembre 1999.
 III
 Les présentes prescriptions entrent en vigueur le 1er janvier 1990.
-5
+6
 
 [RO 1974 1263; RS 747.224.114.4 art. 3 let. a]
 
@@ -901,7 +908,7 @@ Les présentes prescriptions entrent en vigueur le 1er janvier 1990.
 
 747.224.114.1
 
-Navigation intérieure
+Navigation sur le Rhin
 
 Annexe 1
 (ad art. 3.02, ch. 1)
@@ -930,4 +937,4 @@ Distance des réflecteurs par rapport à l’antenne
 
 18
 
-Navigation intérieure
+Navigation sur le Rhin
