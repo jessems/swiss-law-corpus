@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694"
 title: "Verordnung vom 20. August 1997 über den Erlass der Pharmakopöe (Pharmakopöeverordnung, PhaV)"
 short: "PhaV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1694_1694_1694-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1694_1694_1694-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.211
 
 (Pharmakopöeverordnung, PhaV)
-vom 20. August 1997 (Stand am 28. Dezember 1999)
+vom 20. August 1997 (Stand am 23. Januar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 Absatz 1 des Pharmakopöegesetzes vom 6. Oktober 19891,
@@ -26,8 +26,7 @@ Art. 1
 
 Pharmakopöe
 
-Als Pharmakopöe gelten die durch den Anhang bezeichneten Ausgaben der
-«Pharmacopoea Europaea» und der «Pharmacopoea Helvetica».
+Als Pharmakopöe gelten die durch den Anhang bezeichneten Ausgaben der «Pharmacopoea Europaea» und der «Pharmacopoea Helvetica».
 Art. 2
 
 Kurzfristige Änderungen der Pharmacopoea Europaea
@@ -70,7 +69,7 @@ SR 812.21
 
 Heilmittel
 
-Anhang 3
+Anhang3
 (Art. 1)
 
 Pharmakopöe
@@ -89,29 +88,30 @@ Als Pharmakopöe gelten folgende Ausgaben:
 
 a.
 
-Pharmacopoea Europaea, 3. Ausgabe (Ph. Eur. 3) vom Juni 1996 4,
+Pharmacopoea Europaea, 3. Ausgabe (Ph. Eur. 3) vom Juni 19964,
 Nachtrag 1998 zur Pharmacopoea Europaea vom Mai 1997,
-Nachtrag 1999 zur Pharmacopoea Europaea vom Mai 1998
-und Nachtrag 2000 zur Pharmacopoea Europaea vom April 1999 5;
+Nachtrag 1999 zur Pharmacopoea Europaea vom Mai 1998,
+Nachtrag 2000 zur Pharmacopoea Europaea vom April 1999
+und Nachtrag 2001 zur Pharmacopoea Europaea vom Mai 20005;
 
 b.
 
-Pharmacopoea Helvetica, 8. Ausgabe (Ph. Helv. 8), vom August 1997 6,
-Supplement 1998 zur Pharmacopoea Helvetica vom Juni 1998
-und Supplement 1999 zur Pharmacopoea Helvetica vom Juni 1999 7.
+Pharmacopoea Helvetica, 8. Ausgabe (Ph. Helv. 8), vom August 19976,
+Supplement 1998 zur Pharmacopoea Helvetica vom Juni 1998,
+Supplement 1999 zur Pharmacopoea Helvetica vom Juni 1999
+und Supplement 2000 zur Pharmacopoea Helvetica vom Dezember 20007.
 
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 1999 3598).
+Fassung gemäss Ziff. I der V vom 20. Dez. 2000 (AS 2001 134).
 Sie wird im Original vom Europarat herausgegeben. Die französische Originalausgabe
 sowie die deutsche und italienische Übersetzung können bei der EDMZ, 3003 Bern, zu
-den in der Gebührenordnung der EDMZ vom 21. Dezember 1994 (SR 172.041.11)
-vorgesehenen Bedingungen bezogen werden.
+den in der Gebührenordnung der EDMZ vom 21. Dez. 1994 (SR 172.041.11) vorgesehenen Bedingungen bezogen werden.
 Er wird im Original vom Europarat herausgegeben. Die französische Originalausgabe
-sowie die deutsche Übersetzung können bei EDMZ, 3003 Bern, zu den in der
-Gebührenordnung der EDMZ vom 21. Dezember 1994 (SR 172.041.11) vorgesehenen
+sowie die deutsche Übersetzung können bei der EDMZ, 3003 Bern, zu den in der
+Gebührenordnung der EDMZ vom 21. Dez. 1994 (SR 172.041.11) vorgesehenen
 Bedingungen bezogen werden.
 Sie wird vom Eidgenössischen Departement des Innern herausgegeben und kann bei der
-EDMZ, 3003 Bern, zu den in der Gebührenordnung der EDMZ vom 21. Dezember 1994
-(SR 172.041.11) vorgesehenen Bedingungen bezogen werden.
-Es wird vom Eidgenössischen Departement des Innern herausgegeben und kann bei der
-EDMZ, 3003 Bern, zu den in der Gebührenordnung der EDMZ vom 21. Dezember 1994
+EDMZ, 3003 Bern, zu den in der Gebührenordnung der EDMZ vom 21. Dez. 1994 (SR
+172.041.11) vorgesehenen Bedingungen bezogen werden.
+Es wird vom Eidgenössischen Departement des Innern herausgegeben und kann bei
+der EDMZ, 3003 Bern, zu den in der Gebührenordnung der EDMZ vom 21. Dez. 1994
 (SR 172.041.11) vorgesehenen Bedingungen bezogen werden.
