@@ -1,0 +1,525 @@
+---
+jurisdiction: "BE"
+number: "922.11"
+title: "Gesetz über Jagd und Wildtierschutz"
+lang: "de"
+version: "2003-05-01"
+source: "https://www.lexfind.ch/tolv/100432/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19596"
+format: "pdf"
+---
+
+922.11
+25. März 2002
+
+Gesetz
+über Jagd und Wildtierschutz (JWG)
+Der Grosse Rat des Kantons Bern,
+in Ausführung von Artikel 31 und 52 der Kantonsverfassung [ BSG 101.1] , gestützt auf Artikel 25 des
+Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wild lebender Säugetiere und Vögel
+(JSG) [SR 922.0] ,
+auf Antrag des Regierungsrates,
+beschliesst:
+1. Allgemeine Bestimmungen
+Art. 1
+Zweck und Wirkungsziele
+1 Das Gesetz vollzieht und ergänzt die Jagdgesetzgebung des Bundes.
+2 Es verfolgt die Ziele,
+
+a
+b
+c
+d
+e
+f
+
+durch die Jagd eine nachhaltige Nutzung des Wildes zu gewährleisten und naturnah strukturierte
+Bestände zu fördern,
+die Artenvielfalt und die Lebensräume der einheimischen und ziehenden Wildtiere zu erhalten
+und bedrohte Arten zu schützen,
+auf die Ausübung von Freizeitaktivitäten insoweit Einfluss zu nehmen, als die Bedürfnisse der
+Wildtiere zu berücksichtigen sind,
+die von Wildtieren verursachten Schäden auf ein tragbares Mass zu begrenzen,
+eine attraktive und weidgerechte Patentjagd mit einer starken Eigenverantwortung der
+Jägerinnen und Jäger zu fördern,
+die Zusammenarbeit von Jagd, Wald- und Landwirtschaft, Tourismus und Sport,
+Schutzorganisationen und Behörden zu fördern.
+
+Art. 2
+Funktionen der Jagd
+Die Jagd
+a
+b
+c
+d
+
+nutzt jagdbare Wildtiere nachhaltig,
+reguliert jagdbare Wildtierbestände nach biologischen Grundsätzen,
+bietet Jägerinnen und Jägern die Möglichkeit zu einer traditionellen und verantwortungsvollen
+Betätigung in der Natur zu Gunsten öffentlicher Interessen,
+nimmt mit ihrer jagdlichen und hegerischen Tätigkeit eine ausgleichende Stellung zwischen
+Nutzung und Schutz der Natur ein.
+
+2. Jagd
+2.1 Jagdplanung
+Art. 3
+1 Die Jagdplanung bezweckt, mit der Bejagung naturnah strukturierte Wildtierbestände sowie deren
+
+Verteilung und Nutzung zu fördern und untragbare Wildschäden zu vermeiden.
+2 Sie legt für jede Tierart mittelfristig anzustrebende Bestandesgrössen sowie die jährlichen
+
+Jagdkontingente fest. Bei zu hohen oder zu tiefen Wildbeständen werden regional differenzierte
+Kontingente festgelegt.
+3 Die zuständige Stelle der Volkswirtschaftsdirektion stellt die erforderlichen Grundlagen bereit, hört die
+
+betroffenen Kreise an und plant die Jagd. Sie informiert die betroffenen Kreise in geeigneter Weise über
+die Jagdplanung und ihre Umsetzung.
+
+2.2 Jagdberechtigung
+Art. 4
+Jagdsystem
+Der Kanton übt sein Jagdregal aus, indem er persönliche Jagdbewilligungen ausstellt (Patentjagd).
+Art. 5
+Jagdberechtigung
+1 Jagdberechtigt ist die Inhaberin oder der Inhaber einer Jagdbewilligung.
+2 Vorbehalten bleiben die vom Regierungsrat durch Verordnung zugelassenen Selbsthilfemassnahmen.
+
+Art. 6
+Persönliche Voraussetzungen
+1 Die Jagdbewilligung wird Personen erteilt, die
+
+a
+b
+c
+d
+
+handlungsfähig sind,
+auf Verlangen vor der Bewilligungserteilung mit einem Leumundszeugnis bestätigen, dass sie
+nicht wegen eines mit der Jagdausübung unvereinbaren Verhaltens bekannt sind,
+eine anerkannte Jagdprüfung bestanden und
+die vorgeschriebenen Regalabgaben und Gebühren entrichtet haben.
+
+2 Sie wird verweigert, wenn die Person durch Gerichtsurteil oder administrative Massnahmen von der Jagd
+
+ausgeschlossen worden ist oder wenn die Person aus gesundheitlichen Gründen Dritte gefährden oder die
+Jagd nicht ausüben könnte.
+3 Die zuständige Stelle der Volkswirtschaftsdirektion ist berechtigt, von der gesuchstellenden Person
+
+nötigenfalls ein vertrauensärztliches Zeugnis zu verlangen.
+2.3 Jagdbewilligungen
+Art. 7
+Jagdbewilligungen 1. Patente
+1 An eine bestimmte Person und für einen bestimmten Zeitraum werden folgende Arten von Patenten
+
+erteilt:
+a
+b
+c
+d
+e
+f
+g
+h
+
+Basispatent für jagdbare Wildtierarten ausser Gämsen, Rehen, Rothirschen, Wildschweinen und
+Wasservögeln,
+Patent A für bis zu zwei Gämsen,
+Patent B für bis zu zwei Rehen,
+Patent C für Rothirsche,
+Patent D für Wildschweine,
+Patent E für Wasservögel,
+Zusatzpatente zu Patent A,
+Zusatzpatente zu Patent B.
+
+2 Die Patente A bis E können nur zusammen mit einem Basispatent erworben werden.
+3 Eine einzelne Person kann gleichzeitig nur je ein Patent A und B erwerben.
+4 Der Regierungsrat bestimmt durch Verordnung die Wildtierarten, die mit dem Basispatent allein bzw. nur
+
+in Verbindung mit einem anderen Patent erlegt werden dürfen.
+5 Die zuständige Stelle der Volkswirtschaftsdirektion teilt die jagdbaren Tierarten in Kategorien ein und legt
+
+nach Massgabe der Jagdplanung fest, welche Kategorien mit den Patenten bejagt werden dürfen.
+Art. 8
+2. Zusatzpatente für Gämse und Reh
+1 Zu einem Patent A oder B kann für jede weitere Gämse oder jedes weitere Reh ein Zusatzpatent erteilt
+
+werden.
+
+2 Die zuständige Stelle der Volkswirtschaftsdirektion legt nach Massgabe der Jagdplanung und der
+
+voraussichtlichen Nachfrage nach Patenten die jährlichen Kontingente für Zusatzpatente fest.
+3 Sie kann den örtlichen und zeitlichen Geltungsbereich der Zusatzpatente abweichend von Patent A oder
+
+B festlegen.
+Art. 9
+3. Gästekarten
+1 Mit der Gästekarte kann eine jagdberechtigte Person einen Gast für einen Tag an ihrer
+
+Jagdberechtigung beteiligen.
+2 Der Gast muss die Voraussetzungen für die Erteilung einer Jagdbewilligung gemäss Artikel 6 erfüllen.
+3 Er darf die Jagd nur in Begleitung der gastgebenden Person ausüben.
+
+Art. 10
+4. Spezialbewilligungen
+Personen, welche die Voraussetzungen von Artikel 6 erfüllen, können innerhalb und ausserhalb der
+ordentlichen Jagdzeiten befristete Spezialbewilligungen erteilt werden für die Jagd auf einzelne Tiere oder
+Wildarten oder für einzelne Gebiete.
+2.4 Regalabgaben und Gebühren
+Art. 11
+Regalabgaben sowie Gebühren für Spezialbewilligungen und Abschüsse
+1 Für die Jagdbewilligungen werden folgende Regalabgaben erhoben:
+
+Franken
+Basispatent
+
+250
+
+Basispatent in 100
+Verbindung
+mit anderem
+Patent
+Patent A bei 200
+einem
+freigegebenen
+Tier
+Patent B bei 200
+einem
+freigegebenen
+Tier
+Patent A bei 400
+zwei
+freigegebenen
+Tieren
+Patent B bei 400
+zwei
+freigegebenen
+Tieren
+Patent C, D
+oder E
+
+400
+
+Patent C, D
+oder E in
+Verbindung
+mit weiteren
+Patenten
+ausser dem
+Basispatent
+
+50
+
+Zusatzpatent
+zu Patent A
+
+200
+
+Zusatzpatent
+zu Patent B
+
+200
+
+Gästekarte
+
+40
+
+2 Die Gebühren für Spezialbewilligungen betragen 50 bis 200 Franken.
+3 Für Wildtiere, die mit einer Spezialbewilligung abgeschossen worden sind, kann die zuständige Stelle der
+
+Volkswirtschaftsdirektion je nach dem Wert des erlegten Wildtieres zusätzlich besondere
+Abschussgebühren von 100 bis 1000 Franken erheben.
+4 Die Regalabgaben für Personen ohne Wohnsitz im Kanton Bern betragen das Dreifache der Ansätze
+
+gemäss Absatz 1.
+Art. 12
+Anpassung der Regalabgaben
+1 Der Regierungsrat kann die Regalabgaben um bis zu 20 Prozent senken oder erhöhen, wenn die Ziele
+
+der Jagdplanung infolge deutlicher Veränderung der Nachfrage nach Jagdbewilligungen nicht mehr
+erreicht werden können.
+2 Er kann die Regalabgaben überdies periodisch der Teuerung anpassen.
+
+Art. 13
+Zuschläge
+1 Zuzüglich zur Regalabgabe für das Basispatent wird zur Verhütung und Deckung von Wildschäden ein
+
+Zuschlag von bis zu 150 Franken erhoben.
+2 Zur Unterstützung von Hegemassnahmen wird von Personen mit Wohnsitz im Kanton ein Hegezuschlag
+
+von bis zu 150 Franken, von Personen mit Wohnsitz ausserhalb des Kantons ein solcher von bis zu 700
+Franken erhoben.
+2.5 Ausübung der Jagd
+Art. 14
+Weidgerechtigkeit
+1 Die Jägerinnen und Jäger wenden alle Sorgfalt an, um dem Tier unnötige Qualen und Störungen zu
+
+ersparen und seine Würde zu bewahren.
+2 Sie tragen insbesondere die Verantwortung für eine zeit- und fachgerechte Nachsuche.
+3 Die Wildhüterinnen und Wildhüter können zur Nachsuchehilfe beigezogen werden.
+
+Art. 15
+Beschränkungen der Jagd
+1 Die Jagd kann zeitlich durch die Festsetzung von Jagd- und Schusszeiten sowie Schontagen
+
+eingeschränkt werden.
+2 Die Jagd kann zudem örtlich eingeschränkt werden, wenn der Schutz von Mensch, Tier oder Kulturen
+
+oder andere wichtige Interessen dies erfordern.
+Art. 16
+Einsatz von Hunden
+Für die Jagd dürfen nur geeignete Hunde in begrenzter Zahl eingesetzt werden.
+Art. 17
+Gebrauch von Transportmitteln
+1 Der Gebrauch von Motorfahrzeugen kann zeitlich und örtlich eingeschränkt werden mit dem Zweck, den
+
+Jagdbetrieb zu beruhigen oder unnötige Störungen der Wildtiere zu vermeiden.
+2 Fluggeräte dürfen nur für den Abtransport von Tieren verwendet werden.
+
+Art. 18
+
+Hilfe bei Jagdhandlungen
+1 Personen ohne Jagdberechtigung dürfen sich nicht aktiv an der Jagd beteiligen.
+2 Ausnahmen regelt die Verordnung.
+
+Art. 19
+Kontrollpflichten
+1 Wer die Jagd ausübt, führt zuhanden der zuständigen Stelle der Volkswirtschaftsdirektion eine
+
+Abschusskontrolle.
+2 Der Regierungsrat kann auf Antrag der Kommission für Jagd und Wildtierschutz durch Verordnung die
+
+Vorweisungspflicht für erlegtes Wild einführen.
+3. Schutz
+Art. 20
+Schutz und Vernetzung der Lebensräume
+Kanton und Gemeinden sorgen für die Erhaltung und Verbesserung der Lebensräume nach den
+Bestimmungen der kantonalen Naturschutzgesetzgebung.
+Art. 21
+Schutz vor Störung, Information
+1 Die Wildtiere sind vor Störungen angemessen zu schützen.
+2 Der Regierungsrat legt die Schutzmassnahmen in Abstimmung insbesondere mit der regionalen
+
+Waldplanung und nach Anhörung der interessierten Organisationen und Behörden wo nötig
+gebietsbezogen durch Verordnung fest.
+3 Die Behörden informieren die Bevölkerung über die Auswirkungen von störenden Einflüssen auf
+
+Wildtiere.
+4. Staatsbeiträge und Spezialfinanzierung
+Art. 22
+Beiträge
+1 Der Kanton leistet angemessene Abgeltungen für Schäden, die die im Bundesrecht verzeichneten
+
+Tierarten an Wald, landwirtschaftlichen Kulturen und Nutztieren anrichten, sowie für Massnahmen zur
+Vorbeugung gegen Wildschäden.
+2 Er kann an Massnahmen im Interesse des Jagdwesens oder des Wildtierschutzes Finanzhilfen leisten.
+
+Art. 23
+Abgeltungen
+Leistungen Dritter nach Artikel 28 werden grundsätzlich nach im Voraus festgelegten Ansätzen
+abgegolten. Das eigene Interesse der Dritten an der Erfüllung der Aufgabe ist angemessen zu
+berücksichtigen.
+Art. 24
+Wildschadenfonds
+1 Der Kanton führt im Sinne einer Spezialfinanzierung einen Wildschadenfonds, der von der zuständigen
+
+Stelle der Volkswirtschaftsdirektion verwaltet wird.
+2 Der Wildschadenfonds wird geäufnet durch
+
+a
+b
+c
+
+die Zuschläge gemäss Artikel 13 Absatz 1,
+Beiträge des Bundes an Vergütungen,
+Beiträge des Kantons bei ausserordentlichen Situationen.
+
+3 Er dient der Finanzierung von Beiträgen gemäss Artikel 22 Absatz 1.
+4 Die Zuschläge gemäss Artikel 13 Absatz 1 dürfen nur für die Finanzierung von Massnahmen verwendet
+
+werden, die durch jagdbare Wildtiere verursacht worden sind.
+
+Art. 25
+Hegekasse
+1 Die zuständige Stelle der Volkswirtschaftsdirektion beauftragt eine geeignete Stelle ausserhalb der
+
+Kantonsverwaltung mit der Errichtung und Verwaltung einer Hegekasse.
+2 Sie legt die jährlichen Einnahmen aus dem Hegezuschlag in die Hegekasse ein.
+3 Die Hegekasse dient der Finanzierung von hegerischen Massnahmen, anderen Auslagen für die Hege
+
+und von jagdbedingten Aufwendungen für die Nachsuchehilfe.
+4 Die beauftragte Stelle entscheidet über Beitragsgesuche mit Verfügung, legt jährlich Rechenschaft über
+
+die Verwendung der Mittel aus der Hegekasse ab und lässt ihre Geschäftsführung von der kantonalen
+Finanzkontrolle periodisch überprüfen.
+5 Der Aufwand für die jagdbedingte Nachsuchehilfe ist entsprechend den tatsächlichen Kosten abzugelten.
+6 Mit Beendigung des Auftrags geht das Vermögen der Hegekasse an den Kanton über. Er verwendet
+
+dieses weiterhin im Sinne dieses Artikels.
+5. Vollzug und Rechtspflege
+Art. 26
+Aufgaben der kantonalen Verwaltung
+1 Die zuständige Stelle der Volkswirtschaftsdirektion stellt den Vollzug der eidgenössischen und
+
+kantonalen Gesetzgebung über Jagd und Wildtierschutz sowie die Wahrung der öffentlichen Interessen
+sicher.
+2 Die nicht jagdbedingte Nachsuche obliegt den Wildhüterinnen und Wildhütern.
+
+Art. 27
+Aufsicht
+1 Die Jagd- und Wildtieraufsicht wird ausgeübt durch die
+
+a
+b
+c
+
+Wildhüterinnen und Wildhüter,
+freiwilligen Jagdaufseherinnen und -aufseher sowie subsidiär durch die
+übrigen kantonalen und kommunalen Polizeiorgane.
+
+2 Die Aufsichtsorgane sind Teil der Strafverfolgungsbehörden.
+3 Sie vertreten sich gegenseitig, wo es die Aufgabe erlaubt oder die Situation es erfordert.
+4 Die Wildhüterinnen und Wildhüter sind berechtigt, Ordnungsbussen zu verhängen und einzuziehen.
+
+Art. 28
+Delegation von kantonalen Aufgaben
+1 Der Regierungsrat kann zur Kostenreduktion geeigneten Dritten durch Verordnung Vollzugsaufgaben
+
+aus dieser Gesetzgebung und die damit allenfalls verbundenen Verfügungskompetenzen übertragen.
+2 Er kann mit anderen Kantonen Vereinbarungen über eine gemeinsame Aufgabenerfüllung abschliessen.
+3 Die zuständige Stelle der Volkswirtschaftsdirektion kann im Rahmen des Vollzuges dieser Gesetzgebung
+
+mittels Leistungsverträgen geeignete Dritte beiziehen.
+Art. 29
+Kommission für Jagd und Wildtierschutz
+Die Volkswirtschaftsdirektion wählt für eine Amtsdauer von vier Jahren eine Kommission für Jagd und
+Wildtierschutz, bestehend aus höchstens elf Personen.
+Art. 30
+Rechtspflege
+1 Gegen Verfügungen der zuständigen Stelle der Volkswirtschaftsdirektion oder ermächtigter Dritter, die
+
+gestützt auf die Gesetzgebung über Jagd und Wildtierschutz erlassen werden, kann bei der
+Volkswirtschaftsdirektion Beschwerde geführt werden.
+2 Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege [BSG
+
+155.21] .
+
+6. Sanktionen
+Art. 31
+Übertretungen
+1 Soweit nicht bundesrechtliche Strafnormen zur Anwendung gelangen, wird mit Busse bis zu 20 000
+
+Franken bestraft,
+a
+
+b
+c
+d
+
+wer gegen die ausführenden oder ergänzenden Vorschriften des Regierungsrates oder der
+Volkswirtschaftsdirektion über die Weidgerechtigkeit, die Kontroll- oder Meldepflichten sowie den
+Gebrauch von Transportmitteln, Waffen oder Munition verstösst,
+wer durch unwahre Angaben oder Verheimlichung von Tatsachen die Erteilung einer
+Jagdbewilligung erwirkt,
+wer die verbindlichen Anordnungen zum Schutz von Wildtieren missachtet,
+wer vorsätzlich für Wildforschungsprojekte markierte Tiere erlegt.
+
+2 Der Versuch und die Gehilfenschaft sind ebenfalls strafbar.
+3 Die Strafjustizbehörden geben der zuständigen Stelle der Volkswirtschaftsdirektion von allen gestützt auf
+
+die Jagdgesetzgebung erlassenen, rechtskräftig gewordenen Urteilen unverzüglich Kenntnis.
+Art. 32
+Fehlabschüsse
+Erlegte Tiere der falschen Kategorie werden beschlagnahmt oder es wird eine Gebühr bis zur Höhe des
+Verwertungserlöses erhoben.
+Art. 33
+Administrative Massnahmen
+1 Bei Verstössen gegen diese Gesetzgebung kann die zuständige Stelle der Volkswirtschaftsdirektion die
+
+folgenden administrativen Massnahmen ergreifen:
+a
+b
+c
+
+schriftliche Ermahnung,
+Wertersatz,
+Sicherstellung und Einzug von Tieren, Waffen, Fanggeräten und Hilfsmitteln.
+
+2 Sie kann eine rechtskräftig verurteilte, wiederholt mit einer Ordnungsbusse belegte oder wiederholt
+
+schriftlich ermahnte Person bis zu drei Jahren von der Jagdbewilligung ausschliessen.
+7. Ergänzendes Recht und Ausführungsvorschriften
+Art. 34
+1 Der Regierungsrat erlässt die Ausführungsvorschriften.
+2 Er kann ergänzendes Recht erlassen betreffend
+
+a
+b
+c
+d
+e
+f
+g
+h
+i
+k
+l
+m
+
+die Liste der jagdbaren und geschützten Tierarten,
+die Verlängerung der bundesrechtlichen Schonzeiten,
+den Gebrauch von Waffen, Munition, Jagdgeräten und Hilfsmitteln sowie die Falknerei,
+die Ausbildung und den Einsatz von Jagdhunden sowie Veranstaltungen mit Hunden,
+die Kontroll- und Meldepflichten,
+den Umgang mit Fallwild,
+das Laufenlassen von Hunden und den Abschuss wildernder Hunde,
+das Prüfungswesen,
+die Rückerstattung von Gebühren,
+Jagdgruppen,
+Wildtierhaltung,
+Zusammensetzung und Aufgaben der Kommission für Jagd und Wildtierschutz.
+
+3 Er kann seine Befugnisse durch Verordnung an die Volkswirtschaftsdirektion übertragen.
+
+8. Übergangs- und Schlussbestimmungen
+Art. 35
+Auflösung von Spezialfinanzierungen
+1 Die Mittel des Jagdfonds werden entsprechend ihrer bisherigen Verwendung für Massnahmen im Sinne
+
+von Artikel 22 Absatz 2 aufgebraucht.
+2 Nach Verzehr der Mittel gilt der Jagdfonds als aufgehoben und die Aufwendungen der zuständigen Stelle
+
+der Volkwirtschaftsdirektion sind in der Laufenden Rechnung zu budgetieren.
+3 Der Hegefonds wird mit Inkrafttreten dieses Gesetzes aufgehoben. Auf den gleichen Zeitpunkt wird das
+
+Vermögen der Spezialfinanzierung in die Hegekasse nach Artikel 25 überführt.
+Art. 36
+Änderung von Erlassen
+1. Gesetz vom 12. September 1971 betreffend die Einführung des Bundesgesetzes vom 24. Juni
+1970 über Ordnungsbussen im Strassenverkehr und die Erhebung von anderen
+Ordnungsbussen [BSG 324.1] :
+2. Naturschutzgesetz vom 15. September 1992 [BSG 426.11] :
+3. Fischereigesetz vom 21. Juni 1995 (FiG) [BSG 923.11] :
+Art. 37
+Aufhebung von Erlassen
+Folgende Erlasse werden aufgehoben:
+1. Dekret vom 6. September 1972 über die Ordnungsbussen (BSG 324.11).
+2. Gesetz vom 9. April 1967 über Jagd, Wild- und Vogelschutz (BSG 922.11).
+Art. 38
+Inkrafttreten
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Bern, 25. März 2002
+Im Namen des Grossen Rates
+Die Präsidentin: Egger-Jenzer
+Der Vizestaatsschreiber: Krähenbühl
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 17.
+September 2002
+RRB Nr. 3451 vom 18. September 2002:
+Das Gesetz wird wie folgt in Kraft gesetzt:
+1. Per 1. Januar 2003: Artikel 36 Ziffer 1 und Artikel 37 Ziffer 1.
+2. Die übrigen Artikel werden zu einem späteren Zeitpunkt mit separatem Regierungsratsbeschluss
+in Kraft gesetzt.
+RRB Nr. 547 vom 26. Februar 2003
+Inkraftsetzung per 1. Mai 2003:
+Artikel 1 bis 35, Artikel 36 Ziffern 2 und 3, Artikel 37 Ziffer 2
+Anhang
+25. 3. 2002 G BAG 02–68, in Kraft am 1. 1. 2003 bzw. 1. 5. 2003
