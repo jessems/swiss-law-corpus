@@ -4,8 +4,8 @@ sr: "0.672.915.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/587"
 title: "Abkommen vom 23. April 1997 zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.)"
 lang: "de"
-version: "2000-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/587/20001123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-587-20001123-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/587/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-587-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1137,46 +1137,6 @@ Guido di Tella
 
 0.672.915.41
 
-Doppelbesteuerung
-
-Übersetzung6
-
-Zusatzprotokoll
-Abgeschlossen am 23. November 2000
-In Kraft getreten am 23. November 2000
-
-Der Vorsteher des Eidgenössischen Volkswirtschaftsdepartments, im Auftrag des
-Schweizerischen Bundesrates und der Wirtschaftsminister der Republik Argentinien,
-im Auftrag der Regierung der Republik Argentinien, kommen überein, das am
-23. April 1997 unterzeichnete Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien zur Vermeidung der Doppelbesteuerung auf
-dem Gebiet der Steuern vom Einkommen und vom Vermögen, das Protokoll zu
-diesem Abkommen sowie das am 23. November 20007 unterzeichnete Änderungsprotokoll provisorisch unter folgenden Bedingungen anzuwenden:
-a)
-
-hinsichtlich der ab 1. Januar 2001 oder nach diesem Datum an der Quelle
-erhobenen Steuern;
-
-b)
-
-hinsichtlich der übrigen Steuern auf dem Einkommen oder auf dem Vermögen für die Steuerjahre, die am oder nach dem 1. Januar 2001 beginnen.
-
-Unterzeichnet in Buenos Aires am 23. November 2000, im Doppel in spanischer und
-englischer Sprache, wobei jeder Wortlaut gleicherweise verbindlich ist.
-
-Für den
-Schweizerischen Bundesrat:
-
-Für die
-Regierung der Republik Argentinien:
-
-Pascal Couchepin
-
-José Luis Machinea
-
-AS 2007 4369
-6
-Übersetzung des englischen Originaltextes.
-7
-AS 2007 4367
-
 24
+
+Doppelbesteuerung
