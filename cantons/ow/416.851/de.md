@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.851"
 title: "Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend Erstellung und Betrieb eines landwirtschaftlichen Technikums"
 lang: "de"
-version: "2001-06-22"
-source: "https://www.lexfind.ch/tolv/65440/de"
+version: "2002-08-12"
+source: "https://www.lexfind.ch/tolv/65442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12670"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ künftigen Teiländerungen des Konkordates zuzustimmen.5
 4
 5
 
-Mit Beschluss des Konkordatsrates vom 4. Oktober 1990 wurde der Titel geändert in
+Mit Beschluss des Konkordatsrats vom 4. Oktober 1990 wurde der Titel geändert in
 „Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft“ (AS
 1993, 948). Mit der Teilrevision des Konkordats vom 22. Juni 2001 wurde der Titel
 erneut geändert in „Konkordat betreffend die Schweizerische Hochschule für
@@ -52,7 +52,7 @@ Landwirtschaft“
 LB XI, 156
 LB IV, 21
 LB XI, 158; heute „Konkordat betreffend die Schweizerische Hochschule für
-Landwirtschaft“, SR 412.191.02
+Landwirtschaft“, GDB 416.85
 Der Regierungsrat hat der Änderung vom 4. Oktober 1990 (AS 1993, 948) am 9. Juli
 1991 (LB XXI, 227), der revidierten Fassung vom 22. Juni 2001 am 12. August 2002
 (ABl 2002, 1022) zugestimmt
