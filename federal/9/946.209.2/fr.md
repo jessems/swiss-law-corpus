@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20030101-fr-pdf-a.pdf"
+version: "2004-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20040407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20040407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 10 décembre 2002)
+du 19 mars 2002 (Etat le 6 avril 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
 internationales (loi sur les embargos)1,2
 arrête:
-
 Art. 1
 
 Interdiction de fournir du matériel de guerre
@@ -29,14 +28,18 @@ Interdiction de fournir du matériel de guerre
 
 matériel connexe, y compris d’armes, de munitions, de véhicules et d’équipements
 militaires de même que leurs accessoires et pièces de rechange, sont interdits.
-2 La fourniture et la vente ainsi que le courtage à destination du Zimbabwe du matériel cité à l’annexe 1 susceptible d’être utilisé à des fins de répression interne sont
-également interdits.
-3 La fourniture au Zimbabwe d’une assistance ou d’une formation technique en rapport avec la fourniture, la fabrication, l’entretien ou l’utilisation de biens visés aux
-al. 1 et 2 est interdite.
-4 Les al. 1 et 2 ne s’appliquent que dans la mesure où la loi fédérale du 13 décembre
+2 La fourniture et la vente ainsi que le courtage à destination du Zimbabwe du maté-
 
-1996 sur le contrôle des biens3, la loi fédérale du 13 décembre 1996 sur le matériel
-de guerre4 ainsi que leurs ordonnances d’exécution ne sont pas applicables.
+riel cité à l’annexe 1 susceptible d’être utilisé à des fins de répression interne sont
+également interdits.
+3 La fourniture au Zimbabwe d’une assistance ou d’une formation technique en rap-
+
+port avec la fourniture, la fabrication, l’entretien ou l’utilisation de biens visés aux
+al. 1 et 2 est interdite.
+4 Les al. 1 et 2 ne s’appliquent que dans la mesure où la loi du 13 décembre 1996 sur
+
+le contrôle des biens3, la loi fédérale du 13 décembre 1996 sur le matériel de guerre4
+ainsi que leurs ordonnances d’exécution ne sont pas applicables.
 Art. 2
 
 Gel des avoirs et trafic des paiements
@@ -44,9 +47,9 @@ Gel des avoirs et trafic des paiements
 1 Les avoirs appartenant aux personnes citées à l’annexe 2 ou contrôlés par ces der-
 
 nières sont gelés.
-2 Il est interdit de fournir des fonds aux personnes mentionnées à l’al. 1 ou d’en
+2 Il est interdit de fournir des fonds aux personnes mentionnées à l’al. 1 ou d’en met-
 
-mettre, directement ou indirectement, à leur disposition.
+tre, directement ou indirectement, à leur disposition.
 3 Des versements prélevés sur des comptes bloqués et des transferts de biens en capi-
 
 tal gelés peuvent être autorisés à titre exceptionnel s’ils servent à protéger des intérêts suisses. Le Secrétariat d’Etat à l’économie (seco) se prononce sur ces exceptions
@@ -67,7 +70,6 @@ RS 514.51
 1
 
 946.209.2
-
 Art. 3
 
 Commerce extérieur
@@ -87,10 +89,12 @@ Entrée en Suisse et transit
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes citées à
 
 l’annexe 2.
-2 L’Office fédéral des étrangers peut accorder des exceptions s’il existe des motifs
+2 L’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)5 peut
 
-humanitaires avérés, si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant le Zimbabwe
-ou si la protection d’intérêts suisses l’exige.
+accorder des exceptions s’il existe des motifs humanitaires avérés, si la personne se
+déplace pour assister à des réunions d’organismes internationaux ou pour mener un
+dialogue politique concernant le Zimbabwe ou si la protection d’intérêts suisses
+l’exige.
 Art. 5
 
 Définitions
@@ -112,7 +116,7 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers.
 
-Art. 5a5
+Art. 5a6
 
 Contrôles
 
@@ -120,15 +124,18 @@ Contrôles
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
 5
+6
 
 2
 
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3976).
 
 Mesures à l’encontre du Zimbabwe
 
-Art. 66
+Art. 67
 
 946.209.2
 
@@ -138,21 +145,25 @@ Dispositions pénales
 
 l’art. 9 de la loi sur les embargos.
 2 Quiconque aura violé les dispositions de l’art. 3 de la présente ordonnance sera
+
 puni conformément à l’art. 10 de la loi sur les embargos.
-3 Le seco est chargé de la poursuite et du jugement des infractions au sens des art. 9
+3 Le seco est chargé de la poursuite et du jugement des infractions
+
+au sens des art. 9
 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+
 4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-Art. 7 à 107
-Art. 118
+Art. 7 à 108
+Art. 119
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 mars 2002.
 
-6
 7
 8
+9
 
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3976).
@@ -237,8 +248,8 @@ dépasse pas 240 mm en position verrouillée.
 22. Dispositifs portables conçus ou modifiés aux fins anti-émeutes ou d’autoprotection par l’administration d’une substance incapacitante (telles que gaz lacrymogènes ou pulvérisateurs de poivre), et leurs composants spécialement
 conçus.
 23. Dispositifs portables conçus ou modifiés aux fins de lutte anti-émeute ou
-d’autoprotection par l’administration d’un choc électrique (y compris les
-bâtons à choc électrique, les boucliers à choc électrique, les fusils assommoirs et les fusils à projectiles électrifiés (tasers)), et leurs composants spécialement conçus ou modifiés à cet effet.
+d’autoprotection par l’administration d’un choc électrique (y compris les bâtons à choc électrique, les boucliers à choc électrique, les fusils assommoirs
+et les fusils à projectiles électrifiés (tasers)), et leurs composants spécialement conçus ou modifiés à cet effet.
 24. Appareils électroniques capables de détecter des explosifs cachés, et leurs
 composants spécialement conçus; sauf:
 – appareils d’inspection TV ou à rayons X.
@@ -271,7 +282,7 @@ Commerce extérieur
 –
 amatol,
 –
-nitrocellulose (contenant plus de 12,5% d’azote),
+nitrocellulose (contenant plus de 12,5 % d’azote),
 –
 nitroglycol,
 –
@@ -288,260 +299,371 @@ pentaérythritol tétranitrate (PETN),
 
 Mesures à l’encontre du Zimbabwe
 
-Annexe 29
-(art. 2, al. 1 et 2 ainsi que art. 4, al. 1)
+Annexe 210
+(art. 2, al. 1 et 2, art. 4, al. 1)
 
-Liste des personnes soumises aux sanctions financières
-et à l’interdiction d’entrée et de transit
-(*: Modifications prenant effet à partir du 22 octobre 2002)
+Liste des personnes soumises aux sanctions financières et
+à l’interdiction d’entrée et de transit
+(**: Nouvelles inscriptions prenant effet à partir du 7 avril 2004)
 1. Mugabe, Robert Gabriel
-2. Buka, Flora
+2. Buka (alias Bhuka), Flora
 
-3. Charamba, George
-4. *Charumbira, Fortune
-
-5. Chigwedere, Aeneas
-6. Chihuri, Augustine
-7. Chikowore, Enos
-8. Chinamasa, Patrick
-9. Chindori-Chininga, Edward
-10. Chiwenga, Constantine
-11. Chiwewe, Willard
-12. Chombo, Ignatius
-13. Dabengwa, Dumiso
-14. Goche, Nicholas
-15. Gumbo, Rugare
-16. Hove, Richard
-17. Karimanzira, David
-18. Kasukuwere, Saviour
-19. Kuruneri, Christopher
-
-9
-
-Président, né le 21.2.1924 à Kutama
-«Minister of State» chargée du programme
-de réforme agraire (anciennement: «Minister
-of State» auprès du vice-président Muzenda),
-née le 25.2.1968
-Secrétaire permanent et porte-parole du ministre de l’information
-Vice-ministre des collectivités locales,
-des travaux publics et du logement,
-né le 10.6.1962
-Ministre de l’éducation, des sports et de la
-culture, né le 25.11.1939
+Président, né le 21.2.1924
+«Minister of State» auprès du vice-président
+(anciennement: «Minister of State» chargée du
+programme de réforme agraire au cabinet du
+Président), née le 25.2.1968
+3. **Bonyongwe, Happyton
+Directeur général des services centraux de
+renseignement, né le 6.11.1960
+4. **Chapfika, David
+Vice-ministre des finances et du développement
+économique
+5. Charamba, George
+Secrétaire permanent, Département de l’information
+et de la publicité, né le 4.4.1963
+6. Charumbira, Fortune Zefanaya
+Vice-ministre de la décentralisation, des travaux
+publics et du logement, né le 10.6.1962
+7. Chigwedere, Aeneas Soko
+Ministre de l’éducation, des sports et de la culture,
+né le 25.11.1939
+8. Chihuri, Augustine
 Préfet de police, né le 10.3.1953
-Secrétaire aux questions foncières et à la réinstallation, né en 1936
-Ministre de la justice, né le 25.1.1947
-Ministre des mines et de l’énergie,
-né le 14.3.1955
-Général de corps d’armée (Armée de terre),
-né le 25.8.1956
-Secrétaire principal au ministère des affaires
-étrangères, né le 19.3.1949
-Ministre des collectivités locales,
-né le 1.8.1952
-Membre du Senior Committee, né en 1939
-Ministre de la sécurité, né le 1.8.1946
-Vice-ministre de l’intérieur, né le 8.3.1940
-Secrétaire aux affaires économiques,
-né en 1935
-Secrétaire aux finances, né le 25.5.1947
-Secrétaire adjoint à la jeunesse,
-né le 23.10.1970
-Vice-ministre des finances et du développement économique, né le 4.4.1949
+9. Chikowore, Enos C.
+Secrétaire au Politburo de la ZANU-PF, chargé des
+questions foncières et de la réinstallation, né en 1936
+10. Chinamasa, Patrick Anthony
+Ministre de la justice et des affaires parlementaires,
+né le 25.1.1947
+11. Chindori-Chininga, Edward
+Anciennement: Ministre des mines et du
+Takaruza
+développement minier, né le 14.3.1955
+12. **Chipanga, Tongesai Shadreck
+Vice-ministre de l’intérieur
+13. Chiwenga, Constantine
+Commandant des forces de défense zimbabwéennes,
+Général (anciennement: général de Corps d’armée,
+Armée de terre), né le 25.8.1956
+14. Chiwewe, Willard
+Secrétaire principal chargé des affaires spéciales
+au cabinet du Président (anciennement: Secrétaire
+principal au ministère des affaires étrangères),
+né le 19.3.1949
+15. Chombo, Ignatius Morgan Chiminya Ministre de la décentralisation, des travaux publics
+et du logement, né le 1.8.1952
+16. Dabengwa, Dumiso
+Membre du Senior Committee du Politburo de
+la ZANU-PF, né en 1939
+17. Goche, Nicholas Tasunungurwa
+«Minister of State» chargé de la sécurité nationale
+au cabinet du Président (anciennement: Ministre de
+la sécurité), né le 1.8.1946
+18. **Gula-Ndebele, Sobuza
+Président de la Commission de surveillance
+électorale
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 22 oct. 2002 (RO 2002 3970).
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 31 mars 2004 (RO 2004 1789).
 
 7
 
 946.209.2
 
-20. Lesabe, Thenjiwe
+19. Gumbo, Rugare Eleck Ngidi
 
-Commerce extérieur
+20. Hove, Richard
+21. **Hungwe, Josaya
+(alias Josiah Dunira)
+22. **Kangai, Kumbirai
+23. Karimanzira, David Ishemunyoro
+Godi
+24. Kasukuwere, Saviour
+25. Kuruneri, Christopher Tichaona
+26. **Langa, Andrew
+27. Lesabe, Thenjiwe V
+28. Machaya, Jason (alias Jaison)
+Max Kokerai
+29. Made, Joseph Mtakwese
+30. Madzongwe, Edna (alias Edina)
+31. Mahofa, Shuvai Ben
+32. **Mahoso, Tafataona
+33. Makoni, Simbarashe
 
-Secrétaire à la condition féminine,
-née en 1933
-21. *Machaya, Jaison
-Vice-ministre des mines et du développement
-minier, né le 13.6.1952
-22. Made, Joseph
-Ministre de l’agriculture, né le 21.11.1954
-23. Madzongwe, Edna
-Secrétaire adjoint à la production et au travail,
-née le 11.7.1943
-24. Mahofa, Shuvai
-Vice-ministre de la jeunesse, de l’égalité
-entre les sexes et de la création d’emplois,
-née le 4.4.1941
-25. Makoni, Simbarashe
-Ministre des finances, né le 22.3.1950
-26. Malinga, Joshua
-Secrétaire adjoint du Politburo, Secrétaire adjoint aux personnes handicapées et défavorisées, né le 28.4.1944
-27. Mangwana, Paul
-«Minister of State» des entreprises et des organismes semi-publics (anciennement:
-vice-ministre de la justice et des affaires parlementaires), né le 10.8.1961
-28. Mangwende, Witness
-Ministre des transports et des communications
-(anciennement: Secrétaire adjoint à
-l’administration), né le 15.10.1946
-29. Manyika, Elliot
-Ministre de la jeunesse, né le 30.7.1955
-30. *Manyonda, Kenneth
-Vice-ministre de l’industrie et du commerce
-international, né le 10.8.1934
-31. *Marumahoko, Reuben
-Vice-ministre de l’énergie et du développement énergétique, né le 4.4.1948
-32. Masuku, Angeline
-Secrétaire du Politburo, Secrétaire au bien-être
-des personnes handicapées et défavorisées,
-née le 14.10.1936
-33. Mathuthu, T.
-Secrétaire adjoint aux transports et aux services sociaux
-34. *Midzi,Amos Bernard Muvenga Ministre de l’énergie et du développement
-énergétique, né le 4.7.1952
-35. Mnangagwa, Emmerson
-Président du Parlement, né le 15.9.1946
-36. Mobeshora, Swithun
-Ministre des transports et des communications, né le 20.8.1945
-37. Mohadi, Kembo
-Ministre de l’intérieur (anciennement: viceministre des collectivités locales, des travaux
-publics et du logement), né le 15.11.1949
-38. Moyo, Jonathan
-Ministre de l’information, né le 12.1.1957
-39. Moyo, July
-Ministre de la fonction publique, du travail et
-des affaires sociales, né le 7.5.1950
+34. Malinga, Joshua
+35. Mangwana, Paul Munyaradzi
+
+36. Mangwende, Witness Pasichigare
+Madunda
+37. Manyika, Elliot Tapfumanei
+38. Manyonda, Kenneth Vhundukai
 
 8
 
+Commerce extérieur
+
+«Minister of State» chargé des entreprises publiques
+et des organismes semi-publics au cabinet du Président (anciennement: Vice-ministre de l’intérieur),
+né le 8.3.1940
+Secrétaire du Politburo de la ZANU-PF, chargé des
+affaires économiques, né en 1935
+Gouverneur de la province de Masvingo, né le
+7.11.1935
+Membre du comité du Politburo de la ZANU-PF,
+né le 17.2.1938
+Secrétaire du Politburo de la ZANU-PF, chargé des
+finances, né le 25.5.1947
+Secrétaire adjoint du Politburo de la ZANU-PF,
+chargé de la jeunesse, né le 23.10.1970
+Ministre des finances et du développement économique (anciennement: Vice-ministre des finances et
+du développement économique), né le 4.4.1949
+Vice-ministre des transports et des communications
+Secrétaire du Politburo de la ZANU-PF, chargée de
+la condition féminine, née en 1933
+Vice-ministre des mines et du développement
+minier, né le 13.6.1952
+Ministre de l’agriculture et du développement rural
+(anciennement: Ministre de l’agriculture et de la
+redistribution des terres), né le 21.11.1954
+Secrétaire adjoint du Politburo de la ZANU-PF,
+chargée de la production et du travail, née le
+11.7.1943
+Vice-ministre de la jeunesse, de l’égalité entre les
+sexes et de la création d’emplois, née le 4.4.1941
+Président de la Commission des médias et de
+l’information
+Secrétaire général adjoint du Politburo de la
+ZANU-PF, chargé des affaires économiques
+(anciennement: Ministre des finances),
+né le 22.3.1950
+Secrétaire adjoint du Politburo de la ZANU-PF,
+Secrétaire adjoint aux personnes handicapées et
+défavorisées, né le 28.4.1944
+Ministre de la fonction publique, du travail et des
+affaires sociales (anciennement: Minister of State,
+chargé des entreprises publiques et des organismes
+semi-publics au cabinet du Président),
+né le 10.8.1961
+Gouverneur de la province deHarare (anciennement:
+Ministre des transports et des communications),
+né le 15.10.1946
+Ministre sans portefeuille (anciennement: Ministre
+de la jeunesse, de l’égalité entre les sexes et de la
+création d’emplois), né le 30.7.1955
+Vice-ministre de l’industrie et du commerce
+international, né le 10.8.1934
+
 Mesures à l’encontre du Zimbabwe
-
-40. Moyo, Simon Khaya
-41. Mpofu, Obert
-42. Msika, Joseph
-43. Muchena, Olivia
-
-44. Muchinguri, Oppah
-45. Mudenge, Stan
-46. Mugabe, Grace
-47. Mugabe, Sabina
-48. Mujuru, Joyce
-49. Mujuru, Solomon
-50. Mumbengegwi, Samuel
-51. Murerwa, Herbert
-
-52. Mushohwe, Christopher
-53. Mutasa, Didymus
-54. *Mutiwekuziva, Kenneth
-55. Muzenda, Simon Vengesai
-56. Muzenda, Tsitsi
-57. Muzonzini, Elisha
-58. Ncube, Abedinico
-59. Ndlovu, Naison
-60. Ndlovu, Sikhanyiso
 
 946.209.2
 
-Secrétaire adjoint aux affaires juridiques,
-né en 1945
-Secrétaire adjoint à la sécurité nationale,
-né le 12.10.1951
+39. Marumahoko, Rueben
+
+Vice-ministre de l’énergie et du développement
+énergétique, né le 4.4.1948
+40. **Masawi, Eprahim Sango
+Gouverneur de la province du Mashonaland Central
+41. Masuku, Angeline
+Gouverneur de la province du Matabeleland-Sud
+(Secrétaire du Politburo de la ZANU-PF, chargée
+des personnes handicapées et défavorisées),
+née le 14.10.1936
+42. **Mathema, Cain
+Gouverneur de la province de Bulawayo
+43. Mathuthu, T.
+Secrétaire adjoint du Politburo de la ZANU-PF,
+chargée des transports et des services sociaux
+44. Midzi, Amos Bernard (Mugenva)
+Ministre de l’énergie et du développement énergétique, né le 4.7.1952
+45. Mnangagwa, Emmerson Dambudzo Président du Parlement, né le 15.9.1946
+46. Mohadi, Kembo Campbell Dugishi Ministre de l’intérieur (anciennement: Vice-ministre
+de la décentralisation, des travaux publics et du
+logement), né le 15.11.1949
+47. Moyo, Jonathan
+«Minister of State» chargé de l’information et de la
+publicité au cabinet du Président, né le 12.1.1957
+48. Moyo, July Gabarari
+Ministre de l’énergie et du développement énergétique (anciennement: Ministre de la fonction publique,
+du travail et des affaires sociales), né le 7.5.1950
+49. Moyo, Simon Khaya
+Secrétaire adjoint du Politburo de la ZANU-PF,
+chargé des affaires juridiques, né en 1945
+50. Mpofu, Obert Moses
+Gouverneur de la province du Matabeleland-Nord
+(Secrétaire adjoint du Politburo du ZANU-PF,
+chargé de la sécurité nationale), né le 12.10.1951
+51. Msika, Joseph W.
 Vice-président, né le 6.12.1923
-«Minister of State» chargée de l’information
-et de la publicité (anciennement: «minister of
-State» auprès du vice-président Msika),
+52. **Msipa, Cephas George
+Gouverneur de la province des Midlands, né le
+7.7.1931
+53. Muchena, Olivia Nyembesi
+«Minister of State» chargée des sciences et de la
+(alias Nyembezi)
+technologie au cabinet du Président (anciennement:
+«Minister of State» auprès du vice-président Msika),
 née le 18.8.1946
-Secrétaire à l’égalité entre les sexes et à la
-culture, née le 14.12.1958
-Ministre des affaires étrangères,
-né le 17.12.1941, Réserve de Zimutu
-Épouse de Robert Mugabe, née le 23.7.1965
-Membre du Senior Committee du Politburo,
-née le 14.10.1934
-Ministre des ressources rurales et de la politique de l’eau, née le 15.4.1955
-Membre du Senior Committee, né en 1949
-Ministre de l’enseignement supérieur et de la
-technologie, né le 23.10.1942
-Ministre des finances et du développement
-économique (anciennement: ministre de
-l’industrie et du commerce international),
-né le 31.7.1941
-Vice-ministre des transports et des communications, né le 6.2.1954
-Secrétaire aux relations extérieures,
-né le 27.7.1935
-Vice-ministre du développement des petites et
-moyennes entreprises, né le 27.5.1948
-Vice-président, né le 28.10.1922
-Membre du Senior Committee du Politburo,
-né le 28.10.1922
-Général de brigade (services de renseignement), né le 24.6.1957
-Vice-ministre des affaires étrangères,
-né le 13.10.1954
-Secrétaire à la production et au travail,
-né le 22.10.1930
-Secrétaire adjoint à l’intendance,
-né le 20.9.1949
+54. Muchinguri, Oppah Chamu Zvipange Secrétaire du Politburo de la ZANU-PF, chargée
+de l’égalité entre les sexes et de la culture,
+née le 14.12.1958
+55. **Mudede, Tobaiwa (Tonneth)
+«Registrar General», né le 22.12.1942
+56. Mudenge, Isack Stanilaus Gorerazvo Ministre des affaires étrangères, né le 17.12.1941
+57. Mugabe, Grace
+Épouse de Robert Gabriel Mugabe, née le 23.7.1965
+58. Mugabe, Sabina
+Membre du Senior Committee du Politburo de la
+ZANU-PF, née le 14.10.1934
+59. Mujuru, Joyce Teurai Ropa
+Ministre des ressources hydriques et du développement des infrastructures (anciennement: Ministre des
+ressources rurales et de la politique de l’eau),
+née le 15.4.1955
+60. Mujuru, Solomon T.R.
+Membre du Senior Committee du Politburo de la
+ZANU-PF, né le 1.5.1949
+61. Mumbengegwi, Samuel Creighton
+Ministre de l’industrie et du commerce international
+(anciennement: Ministre de l’enseignement
+supérieur et de la technologie), né le 23.10.1942
 
 9
 
 946.209.2
 
-61. Nhema, Francis
-62. Nkomo, John
-
-63. Nkomo, Stephen
-64. Nyoni, Sithembiso
-
-65. Parirenyatwa, David
-66. Pote, S M
-67. *Rusere, Tinos
-68. Sakupwanya, Stanley
-69. Sekeramayi, Sidney
-70. Shamuyarira, Nathan
-71. Shiri, Perence
-72. Shumba, Isaiah
-73. Sikhosana Absolom
-74. Stamps, Timothy
-75. Tawengwa, Solomon
-76. Tungamirai, Josiah
-77. Utete, Charles
-78. Zimonte, Paradzai
-79. Zvinavashe, Vitalis
-
-10
+62. Murerwa, Herbert Muchemwa
 
 Commerce extérieur
 
+Ministre de l’enseignement supérieur et des formations complémentaires (anciennement: Ministre des
+finances et du développement économique),
+né le 31.7.1941
+63. Mushohwe, Christopher Chindoti
+Ministre des transports et des communications
+(anciennement: Viceministre des transports et des
+communications), né le 6.2.1954
+64. Mutasa, Didymus Noel
+Edwin Ministre au cabinet du Président, chargé des
+affaires spéciales, responsable du programme de
+lutte contre la corruption et les monopoles (anciennement: Secrétaire du Politburo de la ZANU-PF,
+chargé des relations extérieures, né le 27.7.1935
+65. **Mutinhiri, Ambros
+Ministre de la jeunesse, de l’égalité entre les sexes
+(alias Ambrose)
+et de la création d’emplois, général de Brigade à la
+retraite
+66. Mutiwekuziva, Kenneth Kaparadza Vice-ministre du développement des petites et
+moyennes entreprises, né le 27.5.1948
+67. Muzenda, Tsitsi V.
+Membre du Senior Committee du Politburo de la
+ZANU-PF, né le 28.10.1922
+68. Muzonzini, Elisha
+Général de Brigade (anciennement: Directeur
+général des Services de renseignement),
+né le 24.6.1957
+69. Ncube, Abedinico
+Vice-ministre des affaires étrangères,
+né le 13.10.1954
+70. Ndlovu, Naison K.
+Secrétaire du Politburo de la ZANU-PF, chargé de
+la production et du travail, né le 22.10.1930
+71. Ndlovu, Sikhanyiso
+Secrétaire adjoint du Politburo de la ZANU-PF,
+chargé de l’intendance, né le 20.9.1949
+72. Nhema, Francis
 Ministre de l’environnement et du tourisme,
 né le 17.4.1959
-Chargé des affaires spéciales au cabinet
-du président (anciennement: ministre de
-l’intérieur), né le 22.8.1934
-Membre du Senior Committee, né en 1925
-Ministre du développement des petites et
-moyennes entreprises (anciennement: «Minister of State» chargé du secteur informel), née
-le 20.9.1949
-Ministre à la santé et à l’enfance (anciennement: vice-ministre), né le 2.8.1950
-Secrétaire adjoint à l’égalité entre les sexes et
-à la culture
+73. Nkomo, John Landa
+Ministre au cabinet du Président, chargé des affaires
+spéciales, responsable de l’agriculture, de la réforme
+agraire et de la redistribution des terres,
+né le 22.8.1934
+74. **Nyambuya, Michael Reuben
+Général de Corps d’armée, Gouverneur de la
+province de Manicaland
+75. Nyoni, Sithembiso Gile Glad
+Ministre du développement des petites et moyennes
+entreprises (anciennement: «Minister of State»
+chargé du secteur informel), née le 20.9.1949
+76. Parirenyatwa, David Pagwese
+Ministre de la santé et de l’enfance (anciennement:
+Vice-ministre), né le 2.8.1950
+77. Pote, Selina M.
+Secrétaire adjoint du Politburo de la ZANU-PF,
+chargée de l’égalité entre les sexes et de la culture
+78. Rusere, Tinos
+Vice-ministre des ressources hydriques et du
+développement des infrastructures (anciennement:
 Vice-ministre des ressources rurales et de la
-politique de l’eau, né le 10.5.1945
-Secrétaire adjoint à la santé et à l’enfance
+politique de l’eau), né le 10.5.1945
+79. Sakupwanya, Stanley
+Secrétaire adjoint du Politburo de la ZANU-PF,
+chargé de la santé et de l’enfance
+80. **Samkange, Nelson Tapera Crispen Gouverneur de la province de Mashonaland West
+81. Sekeramayi, Sydney (alias Sidney)
 Ministre de la défense, né le 30.3.1944
-Secrétaire à l’information et à la publicité,
-né le 29.9.1928
-Général de corps aérien (armée de l’air),
+Tigere
+
+10
+
+Mesures à l’encontre du Zimbabwe
+
+82. **Shamu, Webster «Minister
+of State»
+83. Shamuyarira, Nathan Marwirakuwa
+84. Shiri, Perence
+85. Shumba, Isaiah Masvayamwando
+86. **Sibanda, Jabulani
+87. **Sibanda, Misheck Julius Mpande
+88. **Sibanda, Phillip Valerio
+(alias Valentine)
+89. Sikosana, Absolom
+90. Stamps, Timothy
+91. Tawengwa, Solomon Chirume
+92. Tungamirai, Josiah T.
+
+93. Utete, Charles
+94. Zimonte, Paradzai
+95. Zvinavashe, Vitalis
+
+946.209.2
+
+chargé de la mise en œuvre des politiques au cabinet
+du Président, né le 6.6.1945
+Secrétaire du Politburo de la ZANU-PF, chargé de
+l’information et de la publicité, né le 29.9.1928
+Général de Corps aérien (Armée de l’air),
 né le 1.11.1955
-Vice-ministre de l’éducation, des sports et de
-la culture, né le 3.1.1949
-Secrétaire du Politburo, Secrétaire à la jeunesse
-Ministre de la santé et de l’enfance,
+Vice-ministre de l’éducation, des sports et de la
+culture, né le 3.1.1949
+Président de l’Association nationale des anciens
+combattants, né le 31.12.1970
+Chef de cabinet (successeur de Charles Utete,
+n° 93), né le 3.5.1949
+Commandant de l’Armée nationale du Zimbabwe,
+général de Corps d’armée, né le 25.8.1956
+Secrétaire du Politburo de la ZANU-PF, chargé de
+la jeunesse
+Conseiller pour la santé au cabinet du Président,
 né le 15.10.1936
-Secrétaire adjoint du Politburo, Secrétaire adjoint aux finances, né le 15.6.1940
-Secrétaire à l’emploi et à l’indigénisation,
-né le 8.10.1948
-Chef de cabinet, né le 30.10.1938
-Directeur de l’administration pénitentiaire
-Général (chef d’état-major des armées),
-né en 1943
+Secrétaire adjoint du Politburo de la ZANU-PF,
+chargé des finances, né le 15.6.1940
+«Minister of State», chargé de l’indigénisation et
+de l’autonomisation, général de Corps aérien à la
+retraite (anciennement: Secrétaire du Politburo de
+la ZANU-PF, chargé de l’autonomisation et de
+l’indigénisation), né le 8.10.1948
+Président du comité présidentiel de révision foncière
+(anciennement: chef de cabinet), né le 30.10.1938
+Directeur de l’administration pénitentiaire,
+né le 4.3.1947
+Général à la retraite (anciennement: chef d’étatmajor des armées), né le 27.9.1943
+
+11
+
+946.209.2
+
+12
+
+Commerce extérieur
