@@ -3,160 +3,125 @@ jurisdiction: "SH"
 number: "172.102"
 title: "Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen"
 lang: "de"
-version: "1987-05-01"
-source: "https://www.lexfind.ch/tolv/73704/de"
+version: "2004-09-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.102/versions/1429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14589"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.102
 
-Geschäftsordnung
-für den Regierungsrat des Kantons Schaffhausen
-vom 31. März 1987
+Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen
+
+Vom 31.03.1987 (Stand 01.09.2004)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 18 des Organisationsgesetzes vom 18. Februar 1985 1),
-verordnet:
 
-I. Sitzungen des Regierungsrates
-§ 1
-Der Regierungsrat versammelt sich nach seiner Gesamterneuerung auf Sitzung nach
-Einladung des amtsältesten Mitgliedes. Dieses versieht die Präsidialge- Gesamterneuerung
-schäfte bis zur Wahl des Präsidenten durch den Grossen Rat.
-§ 2
-Der Regierungsrat versammelt sich ordentlicherweise jeden Dienstag zu Ordentliche
-Sitzungen
-einer Sitzung.
-§ 3
-In dringenden Fällen oder auf Verlangen eines Mitgliedes finden ausser- Ausserordentliche Sitzungen
-ordentliche Sitzungen statt.
-§ 4
-1
-Bei den Sitzungen des Regierungsrates haben sämtliche Mitglieder an- Teilnahmepflicht
-wesend zu sein.
-2
-Ist es einem der Mitglieder nicht möglich, an einer Sitzung teilzunehmen, hat es dies möglichst frühzeitig dem Regierungspräsidenten oder der
-Staatskanzlei unter Angabe der Gründe zu melden.
+gestützt auf Art. 18 des Organisationsgesetzes vom 18. Februar 1985[^1],
 
-Amtsblatt 1987, S. 335; Rechtsbuch 1964, Nr. 9b.
-Schaffhauser Rechtsbuch 1997
+beschliesst:
 
-1/2000
+# 1 Sitzungen des Regierungsrates
 
-1
+###### § 1 Sitzung nach Gesamterneuerung
 
-172.102
+<sup>1</sup> Der Regierungsrat versammelt sich nach seiner Gesamterneuerung auf Einladung des amtsältesten Mitgliedes. Dieses versieht die Präsidialgeschäfte bis zur Wahl des Präsidenten durch den Kantonsrat. \*
 
-Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen
+###### § 2 Ordentliche Sitzungen
 
-II. Geschäftsgang
+<sup>1</sup> Der Regierungsrat versammelt sich ordentlicherweise jeden Dienstag zu einer Sitzung.
 
-Zuweisung und
-Vorbereitung der
-Geschäfte
-a) Allgemeines
+###### § 3 Ausserordentliche Sitzungen
 
-b) Departementsübergreifende
-Geschäfte
+<sup>1</sup> In dringenden Fällen oder auf Verlangen eines Mitgliedes finden ausserordentliche Sitzungen statt.
 
-c) Verwaltungsrechtspflege
+###### § 4 Teilnahmepflicht
 
-Form der Anträge, Aktenzirkulation
+<sup>1</sup> Bei den Sitzungen des Regierungsrates haben sämtliche Mitglieder anwesend zu sein.
 
-2
+<sup>2</sup> Ist es einem der Mitglieder nicht möglich, an einer Sitzung teilzunehmen, hat es dies möglichst frühzeitig dem Regierungspräsidenten oder der Staatskanzlei unter Angabe der Gründe zu melden.
 
-§ 5
-Die an den Regierungsrat gerichteten Schreiben werden vom Regierungspräsidenten oder in seinem Auftrag von der Staatskanzlei in ein Geschäftsmanual eingetragen und, soweit es sich nicht um Präsidialgeschäfte
-handelt, dem zuständigen Departement zur Prüfung und Antragstellung
-zugewiesen.
-§ 6
-1
-Geschäfte, die in den Bereich mehrerer Departemente fallen, werden
-dem zur Hauptsache beteiligten Departement überwiesen, das die Federführung übernimmt.
-2
-Das federführende Departement holt von den andern beteiligten Departementen Mitberichte ein und sorgt für gegenseitige Information.
-§ 7
-1
-Rechtsmittel, die sich gegen den Entscheid eines Departementes richten,
-werden dem jeweiligen Stellvertreter des betroffenen Departementsvorstehers zur Instruktion zugewiesen.
-2
-Unter Vorbehalt der Befugnisse des Regierungsrates und des Regierungspräsidenten sind die von den Departementsvorstehern zugezogenen
-Sachbearbeiter ermächtigt, prozessleitende Verfügungen im Namen des
-zuständigen Departementsvorstehers zu unterzeichnen.
-§ 8
-1
-Die Departemente unterbreiten ihre Anträge schriftlich in der Regel in
-Form formulierter Regierungsratsbeschlüsse. Die Staatskanzlei kann Weisungen erlassen.
-2
-Die Anträge sind mit den ihnen zugrunde liegenden Akten rechtzeitig
-vor der Sitzung bei den Mitgliedern des Regierungsrates sowie dem
-Staatsschreiber und seinem Stellvertreter zirkulieren zu lassen. Dringliche
-Geschäfte bleiben vorbehalten.
-3
-Anträge und Berichte von grösserem Umfang und grösserer Tragweite,
-insbesondere Vorlagen an den Grossen Rat, Anträge betreffend allgemein
-verbindliche Erlasse des Regierungsrates sowie wichtige Vernehmlassungen sind den Mitgliedern des Regierungsrates sowie dem Staatsschreiber
-und seinem Stellvertreter rechtzeitig vor der Sitzung in Kopie zuzustellen.
+# 2 Geschäftsgang
 
-Schaffhauser Rechtsbuch 1997
+###### § 5 Zuweisung und Vorbereitung der Geschäfte: Allgemeines
 
-172.102
+<sup>1</sup> Die an den Regierungsrat gerichteten Schreiben werden vom Regierungspräsidenten oder in seinem Auftrag von der Staatskanzlei in ein Geschäftsmanual eingetragen und, soweit es sich nicht um Präsidialgeschäfte handelt, dem zuständigen Departement zur Prüfung und Antragstellung zugewiesen.
 
-Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen
+###### § 6 Zuweisung und Vorbereitung der Geschäfte: Departementsübergreifende Geschäfte
 
-§ 9
-Der Regierungspräsident bringt die Geschäfte in der Regel in nachstehen- Reihenfolge der
-der
-der Reihenfolge zur Behandlung: Präsidialgeschäfte, Bekanntgabe der Behandlung
-Geschäfte
-Neueingänge gemäss Geschäftsmanual, übrige Geschäfte unter regelmässiger Abwechslung in der Reihe der Departemente, Vorlagen an den Grossen Rat und Anträge betreffend allgemein verbindliche Erlasse.
-§ 10
-Bei den von den Departementen vorgelegten Anträgen eröffnet der zu- Diskussion
-ständige Vorsteher die Beratung.
-§ 11
-1
-Der Regierungsrat fasst seine Beschlüsse in offener Abstimmung. Bei Abstimmungsart
-Wahlen kann mit Stimmenmehrheit geheime Abstimmung beschlossen
-werden.
-2
-Ist bei Wahlen ein Losentscheid erforderlich, zieht der Regierungspräsident das Los.
-§ 12
-Gegen einen Beschluss kann jedes Mitglied bis zum Schluss der Sitzung Abweichende
-Meinung
-seine abweichende Meinung zu Protokoll geben.
-§ 13
-Das Protokoll über die Sitzungen des Regierungsrates enthält die Namen Protokoll
-des Vorsitzenden, der abwesenden Mitglieder sowie des Protokollführers
-und die gefassten Beschlüsse.
-§ 14
-Zirkulationsbeschlüsse werden an das Protokoll der nächsten Sitzung ge- Zirkulationsbeschlüsse
-nommen.
-§ 15
-Die Staatskanzlei orientiert die Öffentlichkeit über die Verhandlungen des Information
-Regierungsrates durch Pressemitteilungen.
+<sup>1</sup> Geschäfte, die in den Bereich mehrerer Departemente fallen, werden dem zur Hauptsache beteiligten Departement überwiesen, das die Federführung übernimmt.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Das federführende Departement holt von den andern beteiligten Departementen Mitberichte ein und sorgt für gegenseitige Information.
 
-1/2000
+###### § 7 Zuweisung und Vorbereitung der Geschäfte: Verwaltungsrechtspflege
 
-3
+<sup>1</sup> Rechtsmittel, die sich gegen den Entscheid eines Departementes richten, werden dem jeweiligen Stellvertreter des betroffenen Departementsvorstehers zur Instruktion zugewiesen.
 
-172.102
+<sup>2</sup> Unter Vorbehalt der Befugnisse des Regierungsrates und des Regierungspräsidenten sind die von den Departementsvorstehern zugezogenen Sachbearbeiter ermächtigt, prozessleitende Verfügungen im Namen des zuständigen Departementsvorstehers zu unterzeichnen.
 
-Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen
+###### § 8 Form der Anträge, Aktenzirkulation
 
-III. Schlussbestimmungen
+<sup>1</sup> Die Departemente unterbreiten ihre Anträge schriftlich in der Regel in Form formulierter Regierungsratsbeschlüsse. Die Staatskanzlei kann Weisungen erlassen.
 
-Inkrafttreten
+<sup>2</sup> Die Anträge sind mit den ihnen zugrunde liegenden Akten rechtzeitig vor der Sitzung bei den Mitgliedern des Regierungsrates sowie dem Staatsschreiber und seinem Stellvertreter zirkulieren zu lassen. Dringliche Geschäfte bleiben vorbehalten.
 
-§ 16
-Diese Geschäftsordnung tritt am 1. Mai 1987 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>3</sup> Anträge und Berichte von grösserem Umfang und grösserer Tragweite, insbesondere Vorlagen an den Kantonsrat, Anträge betreffend allgemein verbindliche Erlasse des Regierungsrates sowie wichtige Vernehmlassungen sind den Mitgliedern des Regierungsrates sowie dem Staatsschreiber und seinem Stellvertreter rechtzeitig vor der Sitzung in Kopie zuzustellen. \*
 
-Fussnoten:
-1) SHR 172.100.
-2) Amtsblatt 1987, S. 335.
+###### § 9 Reihenfolge der Behandlung der Geschäfte
 
-4
+<sup>1</sup> Der Regierungspräsident bringt die Geschäfte in der Regel in nachstehender Reihenfolge zur Behandlung: Präsidialgeschäfte, Bekanntgabe der Neueingänge gemäss Geschäftsmanual, übrige Geschäfte unter regelmässiger Abwechslung in der Reihe der Departemente, Vorlagen an den Kantonsrat und Anträge betreffend allgemein verbindliche Erlasse. \*
 
-Schaffhauser Rechtsbuch 1997
+###### § 10 Diskussion
+
+<sup>1</sup> Bei den von den Departementen vorgelegten Anträgen eröffnet der zuständige Vorsteher die Beratung.
+
+###### § 11 Abstimmungsart
+
+<sup>1</sup> Der Regierungsrat fasst seine Beschlüsse in offener Abstimmung. Bei Wahlen kann mit Stimmenmehrheit geheime Abstimmung beschlossen werden.
+
+<sup>2</sup> Ist bei Wahlen ein Losentscheid erforderlich, zieht der Regierungspräsident das Los.
+
+###### § 12 Abweichende Meinung
+
+<sup>1</sup> Gegen einen Beschluss kann jedes Mitglied bis zum Schluss der Sitzung seine abweichende Meinung zu Protokoll geben.
+
+###### § 13 Protokoll
+
+<sup>1</sup> Das Protokoll über die Sitzungen des Regierungsrates enthält die Namen des Vorsitzenden, der abwesenden Mitglieder sowie des Protokollführers und die gefassten Beschlüsse.
+
+###### § 14 Zirkulationsbeschlüsse
+
+<sup>1</sup> Zirkulationsbeschlüsse werden an das Protokoll der nächsten Sitzung genommen.
+
+###### § 15 Information
+
+<sup>1</sup> Die Staatskanzlei orientiert die Öffentlichkeit über die Verhandlungen des Regierungsrates durch Pressemitteilungen.
+
+# 3 Schlussbestimmungen
+
+###### § 16 Inkrafttreten
+
+<sup>1</sup> Diese Geschäftsordnung tritt am 1. Mai 1987 in Kraft. Sie ist im Amtsblatt zu veröffentlichen[^2] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 1987, S. 335
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 31.03.1987 | 01.05.1987 | Erlass | Erstfassung | Abl. 1987, S. 335 |
+| 17.05.2004 | 01.09.2004 | § 1 Abs. 1 | geändert | Abl. 2004, S. 707, S. 1263 |
+| 17.05.2004 | 01.09.2004 | § 8 Abs. 3 | geändert | Abl. 2004, S. 707, S. 1263 |
+| 17.05.2004 | 01.09.2004 | § 9 Abs. 1 | geändert | Abl. 2004, S. 707, S. 1263 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.03.1987 | 01.05.1987 | Erstfassung | Abl. 1987, S. 335 |
+| § 1 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| § 8 Abs. 3 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| § 9 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+
+[^1]: SHR 172.100.
+[^2]: Amtsblatt 1987, S. 335.
