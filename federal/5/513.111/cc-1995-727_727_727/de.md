@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/727_727_727"
 title: "Verordnung des VBS vom 19. Dezember 1994 über die Organisation der Armee (VOA-VBS)"
 short: "VOA-VBS"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020101-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des VBS1 über die Organisation der Armee
 513.111
 
 (VOA-VBS)
-vom 19. Dezember 1994 (Stand am 28. Dezember 2001)
+vom 19. Dezember 1994 (Stand am 14. Mai 2002)
 
 Das Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf die Artikel 4 Absatz 2, 5 Absatz 3, 9 Absatz 2, 12 Absatz 2, 16, 18
@@ -452,30 +452,31 @@ Nachwuchsbedarf
 1 Die Bestandesabnahmen, die in den einzelnen Formationen durch den Abgang von
 
 Militärdienstpflichtigen entstehen, werden in erster Linie durch Zuteilung von ausgebildeten Rekruten ausgeglichen.
-2 Die Untergruppe Personelles der Armee im Generalstab bestimmt in Zusammen-
+2 Die Untergruppe Personelles der Armee im Generalstab bestimmt jährlich den
 
-arbeit mit den zuständigen militärischen Stellen von Bund und Kantonen jährlich
-den Bedarf an:18
-a.
-
-männlichen Rekruten, die in den einzelnen Aushebungszonen und Aushebungskreisen für die einzelnen Truppengattungen, gewisse Dienstzweige
-(Territorialdienst, Militärpolizei, Feldpostdienst, AC-Schutzdienst, Militäreisenbahndienst, Mobilmachung) und die entsprechenden Funktionen ausgehoben werden müssen (Zahlenbuch A);
-
+Bedarf an:18
+a.19 Rekruten, die in den einzelnen Rekrutierungszentren für die Funktionen der
+Armee ausgehoben werden müssen (Zahlenbuch A);
 b.
 
 Kader für die einzelnen Truppengattungen, Dienstzweige und Funktionen.
 
 3 Sie achtet dabei insbesondere auf:
 
-a.
-
 14
 15
 16
 17
 18
+19
+
+a.
 
 einen gleichmässigen Mannschaftsersatz;
+
+b.
+
+einen möglichst optimalen altersmässigen Aufbau der Formationen im Hinblick auf deren Auftrag.
 
 Fassung des zweiten Satzes gemäss Ziff. I der V des EMD vom 5. Dez. 1995 (AS 1996
 248).
@@ -483,31 +484,31 @@ In der AS nicht veröffentlicht.
 Fassung gemäss Ziff. I der V des VBS vom 30. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS
 2000 92).
 Fassung gemäss Ziff. I der V des EMD vom 5. Dez. 1995 (AS 1996 248).
-Fassung gemäss Ziff. I der V des EMD vom 5. Dez. 1995 (AS 1996 248).
+Fassung gemäss Art. 24 Abs. 2 Ziff. 2 der V des VBS vom 16. April 2002 über die
+Rekrutierung (SR 511.110).
+Fassung gemäss Art. 24 Abs. 2 Ziff. 2 der V des VBS vom 16. April 2002 über die
+Rekrutierung (SR 511.110).
 
 7
 
 513.111
 
-b.
-
 Art. 25
 
 Organisation der Armee
 
-einen möglichst optimalen altersmässigen Aufbau der Formationen im Hinblick auf deren Auftrag.
 Neueinteilungen und Versetzungen
 
 1 Die Untergruppe Personelles der Armee im Generalstab bestimmt in Zusammen-
 
-arbeit mit den zuständigen militärischen Stellen von Bund und Kantonen:19
+arbeit mit den zuständigen militärischen Stellen von Bund und Kantonen:20
 a.
 
 den Ausgleich der Bestände unter allen Formationen der Armee, namentlich
 zwischen den Formationen des Bundes und der Kantone sowie zwischen und
 innerhalb der Truppengattungen und Dienstzweige;
 
-b.20 die Quote der Militärdienstpflichtigen, die aufgrund eines UC-Entscheides
+b.21 die Quote der Militärdienstpflichtigen, die aufgrund eines UC-Entscheides
 in eine andere Funktion, in eine andere Truppengattung oder einen anderen
 Dienstzweig oder in die Personalreserve neu einzuteilen oder zu versetzen
 sind (Zahlenbuch B);
@@ -523,7 +524,7 @@ die Neueinteilungen und Versetzungen der Angehörigen der Armee, deren
 besonderen Kenntnisse aus dem Zivilleben oder der Armee durch diese
 Massnahmen besser genutzt werden können;
 
-e.21 sämtliche Ausgleichs- und Mutationsmassnahmen für die Personalreserve.
+e.22 sämtliche Ausgleichs- und Mutationsmassnahmen für die Personalreserve.
 2 Die Ausgleichs- und Mutationsmassnahmen werden grundsätzlich jährlich geplant.
 
 Sie werden jeweils auf den 1. Januar des folgenden Jahres wirksam.
@@ -549,9 +550,9 @@ Neueinteilung oder Versetzung nicht als zweckmässig erscheinen lassen.
 
 Anspruch auf Neueinteilung oder Versetzung; massgebend ist allein der Bestandesbedarf in den Formationen des Bundes und der Kantone.
 
-19
 20
 21
+22
 
 8
 
@@ -572,41 +573,41 @@ Es werden aufgehoben:
 a.
 
 die Verfügung des Eidgenössischen Militärdepartements vom 22. September
-195122 betreffend Versetzung von Spielleuten;
+195123 betreffend Versetzung von Spielleuten;
 
 b.
 
 die Verfügung des Eidgenössischen Militärdepartements vom 29. März
-196123 über die Organisation der Stäbe und Truppen (Vf EMD OST 61);
+196124 über die Organisation der Stäbe und Truppen (Vf EMD OST 61);
 
 c.
 
 die Verfügung des Eidgenössischen Militärdepartements vom 3. März
-196624 betreffend Umteilung und Versetzung von Dienst- und Hilfsdienstpflichtigen mit besonderen im Zivilleben erworbenen Kenntnissen;
+196625 betreffend Umteilung und Versetzung von Dienst- und Hilfsdienstpflichtigen mit besonderen im Zivilleben erworbenen Kenntnissen;
 
 d.
 
 die Verfügung des Eidgenössischen Militärdepartements vom 19. Januar
-196725 betreffend die Verwendung von Überzähligen und Rekruten im Falle
+196726 betreffend die Verwendung von Überzähligen und Rekruten im Falle
 eines aktiven Dienstes;
 
 e.
 
 die Verfügung des Eidgenössischen Militärdepartements vom 3. Dezember
-196926 betreffend besondere Unterstellung von Verbänden für die Ausbildung, die Vorbereitung des Einsatzes im aktiven Dienst und die Behandlung
+196927 betreffend besondere Unterstellung von Verbänden für die Ausbildung, die Vorbereitung des Einsatzes im aktiven Dienst und die Behandlung
 der personellen Angelegenheiten;
 
 f.
 
 die Verfügung des Eidgenössischen Militärdepartements vom 3. Dezember
-196927 betreffend die Grenzen und Einzelsollbestandestabellen der Mobilmachungsplätze;
+196928 betreffend die Grenzen und Einzelsollbestandestabellen der Mobilmachungsplätze;
 
 g.
 
 die Richtlinien des Eidgenössischen Militärdepartements vom 26. Februar
-197128 betreffend Grundsätze der Heeresorganisation.
+197129 betreffend Grundsätze der Heeresorganisation.
 
-Art. 2729
+Art. 2730
 Art. 28
 
 Inkrafttreten
@@ -616,7 +617,6 @@ Inkrafttreten
 
 1997 in Kraft.
 
-22
 23
 24
 25
@@ -624,6 +624,7 @@ Inkrafttreten
 27
 28
 29
+30
 
 In der AS nicht veröffentlicht.
 In der AS nicht veröffentlicht.
@@ -640,9 +641,9 @@ Aufgehoben durch Ziff. I der V des VBS vom 30. Nov. 1999 (AS 2000 92).
 
 Organisation der Armee
 
-Anhänge30
+Anhänge31
 
-30
+31
 
 10
 

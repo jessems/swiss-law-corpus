@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/727_727_727"
 title: "Ordinanza del DDPS del 19 dicembre 1994 sull'organizzazione dell'esercito (OOE-DDPS)"
 short: "OOE-DDPS"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.111
 
 (OOE-DDPS)
-del 19 dicembre 1994 (Stato 28 dicembre 2001)
+del 19 dicembre 1994 (Stato 14 maggio 2002)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport,2
@@ -453,15 +453,10 @@ Necessità di sostituzione
 1 Le diminuzioni degli effettivi che si registrano nelle singole formazioni in seguito
 
 alla partenza di persone soggette all’obbligo di prestare servizio militare, sono compensate in primo luogo mediante l’attribuzione di reclute istruite.
-2 Il Gruppo del personale dell’esercito dello Stato maggiore generale, in collaborazione con gli organi militari competenti della Confederazione e dei Cantoni, determina annualmente il fabbisogno:19
+2 Il Gruppo del personale dell’esercito dello Stato maggiore generale determina annualmente il fabbisogno:19
 
-a.
-
-di reclute uomini che devono essere reclutate nelle singole zone e circondari
-di reclutamento per le singole Armi, determinati servizi ausiliari (servizio
-territoriale, polizia militare, servizio della posta da campo, servizio di protezione AC, servizio militare delle ferrovie, mobilitazione) e corrispondenti
-funzioni (registro dei contingenti A);
-
+a.20 di reclute che devono essere reclutate nei singoli centri di reclutamento per
+le funzioni dell’esercito (registro dei contingenti A);
 b.
 
 di quadri per le singole Armi, i singoli servizi ausiliari e le singole funzioni.
@@ -482,12 +477,12 @@ Nuove incorporazioni e trasferimenti
 
 1 Il Gruppo del personale dell’esercito dello Stato maggiore generale determina, in
 
-collaborazione con gli organi militari competenti della Confederazione e dei Cantoni:20
+collaborazione con gli organi militari competenti della Confederazione e dei Cantoni:21
 a.
 
 la compensazione degli effettivi tra tutte le formazioni dell’esercito, segnatamente tra le formazioni della Confederazione e dei Cantoni, nonché tra e all’interno delle Armi e dei servizi ausiliari;
 
-b.21 la quota di persone soggette all’obbligo di prestare servizio militare che, in
+b.22 la quota di persone soggette all’obbligo di prestare servizio militare che, in
 virtù della decisione di una CVS, devono essere incorporate o trasferite in
 un’altra funzione, in un’altra Arma o in un altro servizio ausiliario oppure
 nella riserva di personale (registro dei contingenti B);
@@ -496,6 +491,7 @@ nella riserva di personale (registro dei contingenti B);
 19
 20
 21
+22
 
 8
 
@@ -511,7 +507,10 @@ le nuove incorporazioni e i trasferimenti di militari, le cui conoscenze partico
 grazie a queste misure;
 
 Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 1995 (RU 1996 248).
-Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 1995 (RU 1996 248).
+Nuovo testo giusta l’art. 24 cpv. 2 n. 2 dell’O del DDPS del 16 apr. 2002
+sul reclutamento (RS 511.110).
+Nuovo testo giusta l’art. 24 cpv. 2 n. 2 dell’O del DDPS del 16 apr. 2002
+sul reclutamento (RS 511.110).
 Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 1995 (RU 1996 248).
 Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 1995 (RU 1996 248).
 
@@ -519,7 +518,7 @@ Nuovo testo giusta il n. I dell’O del DDPS del 5 dic. 1995 (RU 1996 248).
 
 O del DDPS
 
-e.22 l’insieme delle misure per equilibrare gli effettivi e per le mutazioni concernenti la riserva di personale.
+e.23 l’insieme delle misure per equilibrare gli effettivi e per le mutazioni concernenti la riserva di personale.
 2 Per principio, le misure per equilibrare gli effettivi e per le mutazioni sono pianifi-
 
 cate annualmente. Esse hanno effetto, ogni volta, dal 1° gennaio dell’anno successivo.
@@ -551,34 +550,34 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-22
 23
 24
 25
 26
+27
 
 a.
 
 la risoluzione del Dipartimento federale della difesa, della protezione della
-popolazione e dello sport del 22 settembre 195123 concernente il trasferimento dei trombettieri e dei tamburini;
+popolazione e dello sport del 22 settembre 195124 concernente il trasferimento dei trombettieri e dei tamburini;
 
 b.
 
 la risoluzione del Dipartimento federale della difesa, della protezione della
-popolazione e dello sport del 29 marzo 196124 sull’organizzazione degli stati
+popolazione e dello sport del 29 marzo 196125 sull’organizzazione degli stati
 maggiori e delle truppe (R DDPS OST 61);
 
 c.
 
 la risoluzione del Dipartimento federale della difesa, della protezione della
-popolazione e dello sport del 3 marzo 196625 concernente il cambiamento
+popolazione e dello sport del 3 marzo 196626 concernente il cambiamento
 d’incorporazione e il trasferimento di militari e complementari che hanno
 acquisito conoscenze speciali nella vita civile;
 
 d.
 
 la risoluzione del Dipartimento federale della difesa, della protezione della
-popolazione e dello sport del 19 gennaio 196726 concernente l’impiego di
+popolazione e dello sport del 19 gennaio 196727 concernente l’impiego di
 soprannumerari e reclute in caso di servizio attivo;
 
 Introdotta dal n. I dell’O del DDPS del 5 dic. 1995 (RU 1996 248).
@@ -596,20 +595,20 @@ Organizzazione dell’esercito
 e.
 
 la risoluzione del Dipartimento federale della difesa, della protezione della
-popolazione e dello sport del 3 dicembre 196927 concernente la subordinazione particolare di unità per l’istruzione, la preparazione dell’impiego nel
+popolazione e dello sport del 3 dicembre 196928 concernente la subordinazione particolare di unità per l’istruzione, la preparazione dell’impiego nel
 servizio attivo e il trattamento delle questioni riguardanti il personale;
 
 f.
 
 la risoluzione del Dipartimento federale della difesa, della protezione della
-popolazione e dello sport del 3 dicembre 196928 concernente i confini e le
+popolazione e dello sport del 3 dicembre 196929 concernente i confini e le
 singole tabelle dell’effettivo regolamentare delle piazze di mobilitazione;
 
 g.
 
-le direttive del Dipartimento federale della difesa, della protezione della popolazione e dello sport del 26 febbraio 197129 concernente i principi dell’organizzazione dell’esercito.
+le direttive del Dipartimento federale della difesa, della protezione della popolazione e dello sport del 26 febbraio 197130 concernente i principi dell’organizzazione dell’esercito.
 
-Art. 2730
+Art. 2731
 Art. 28
 
 Entrata in vigore
@@ -617,10 +616,10 @@ Entrata in vigore
 1 La presente ordinanza, eccettuato l’articolo 14, entra in vigore il 1° gennaio 1995.
 2 L’articolo 14 entra in vigore con il nuovo ordinamento delle truppe della mobilitazione, il 1° gennaio 1997.
 
-27
 28
 29
 30
+31
 
 10
 
@@ -633,9 +632,9 @@ O del DDPS
 
 513.111
 
-Appendici31
+Appendici32
 
-31
+32
 
 Le appendici 1 a 6 e le loro modificazioni non sono pubblicate nella RS (vedi RU 1995
 727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334).

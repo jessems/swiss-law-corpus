@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/727_727_727"
 title: "Ordonnance du DDPS du 19 décembre 1994 sur l'organisation de l'armée (OOA-DDPS)"
 short: "OOA-DDPS"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020101-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.111
 
 (OOA- DDPS)
-du 19 décembre 1994 (Etat le 28 décembre 2001)
+du 19 décembre 1994 (Etat le 14 mai 2002)
 
 Le Département fédéral de la défense, de la protection de la population et des
 sports,
@@ -60,11 +60,6 @@ Regroupement de personnel et de matériel
 
 ceux qui sont chargés de missions semblables doivent être regroupés dans les corps
 de troupe, à l’échelon du bataillon ou du groupe, de façon que la conduite et l’instruction soient garanties à tous les égards.
-2 Une incorporation individuelle est autorisée uniquement si:
-
-a.
-
-la formation ne fait pas partie d’un corps de troupe;
 
 RO 1995 727
 1
@@ -77,9 +72,15 @@ RS 513.11
 
 513.111
 
-b.
-
 Organisation de l'armée
+
+2 Une incorporation individuelle est autorisée uniquement si:
+
+a.
+
+la formation ne fait pas partie d’un corps de troupe;
+
+b.
 
 un engagement du militaire détaché n’est pas garanti pour des raisons géographiques.
 
@@ -132,14 +133,17 @@ Officiers à la disposition d’un commandant
 lui des formations qui lui sont directement subordonnées.
 2 A l’échelon du régiment et aux échelons inférieurs, le commandant ne peut toutefois avoir plus de deux officiers à sa disposition.
 
+2
+
+513.111
+
+O du DDPS
+
 Art. 9
 
 Double fonction
 
 Des doubles fonctions peuvent être créées uniquement:
-
-2
-
 a.
 
 si l’instruction peut être assurée pour les deux fonctions;
@@ -147,10 +151,6 @@ si l’instruction peut être assurée pour les deux fonctions;
 b.
 
 si les deux fonctions ne doivent pas être exercées en même temps;
-
-513.111
-
-O du DDPS
 
 c.
 
@@ -202,26 +202,25 @@ Rapports de subordination particuliers de certaines formations
 Pour l’instruction et les affaires relatives au personnel, les rapports de subordination
 particuliers de certaines formations, notamment de celles des troupes d’armée, des
 troupes de corps et des brigades, sont définis à l’appendice 13.
-Art. 13
-
-Limites des places de mobilisation
-
-1 Les limites des places de mobilisation sont définies à l’appendice 24 .
-2 Dans le périmètre de certaines communes, le chef de l’Etat-major général peut modifier ces limites.
 
 3
-4
 
-Non publié au RO.
 Non publié au RO.
 
 3
 
 513.111
 
-Art. 14
+Art. 13
 
 Organisation de l'armée
+
+Limites des places de mobilisation
+
+1 Les limites des places de mobilisation sont définies à l’appendice 24 .
+2 Dans le périmètre de certaines communes, le chef de l’Etat-major général peut modifier ces limites.
+
+Art. 14
 
 Organisation des places de mobilisation
 
@@ -275,6 +274,20 @@ Incorporations dans des formations spéciales
 1 Dans la mesure du possible, seront incorporés dans les formations d’alarme et dans
 
 les formations de mobilisation les militaires qui habitent ou qui travaillent à proximité des installations ou des secteurs d’engagement concernés.
+4
+5
+6
+
+4
+
+Non publié au RO.
+Non publié au RO.
+Non publié au RO.
+
+513.111
+
+O du DDPS
+
 2 Le personnel spécialisé des établissements des carburants civils et militaires sera
 
 incorporé dans les formations des carburants.
@@ -282,21 +295,6 @@ incorporé dans les formations des carburants.
 
 des Forces terrestres et du Groupement de l’armement sont incorporés pour occuper
 des fonctions dans les troupes de soutien ou les troupes du matériel.7
-
-5
-6
-7
-
-4
-
-Non publié au RO.
-Non publié au RO.
-Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
-
-513.111
-
-O du DDPS
-
 4 Seront attribués à la police militaire:
 
 a.
@@ -330,15 +328,14 @@ transférés comme il suit:
 a.
 
 les cuisiniers de troupe et les aides-fourriers:
+dans l’arme ou dans le service auxiliaire de leur nouvelle formation;
 
 b.
 
 les adjudants et les officiers de renseignements des corps de troupe et des
 formations:
-
 dans l’arme ou dans le service auxiliaire de leur nouvelle formation;
 
-dans l’arme ou dans le service auxiliaire de leur nouvelle formation;
 c.
 
 les officiers d’appui de feu de l’infanterie (OAF) et des troupes mécanisées
@@ -347,35 +344,37 @@ dans l’artillerie;
 
 d.10 les spécialistes en informatique, en cryptologie et de langues (seconde affectation):
 dans les troupes de transmission;
+
+7
+8
+9
+10
+
+Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 92).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 92).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 92).
+
+5
+
+513.111
+
 e.
 
 1.
 
 2.
 
-8
-9
-10
-
-les membres des états-majors et des compagnies d’état-major des régiments territoriaux et du commandement de ville (à l’exclusion des spécialistes et des aides de commandement tels que les médecins, les officiers de réparation, etc.),
-les aides de commandement du service territorial dans les états-majors
-des divisions territoriales et des brigades territoriales (tels que les chefs
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 92).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 92).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 92).
-
-5
-
-513.111
-
 3.
 
 Organisation de l'armée
 
+les membres des états-majors et des compagnies d’état-major des régiments territoriaux et du commandement de ville (à l’exclusion des spécialistes et des aides de commandement tels que les médecins, les officiers de réparation, etc.),
+les aides de commandement du service territorial dans les états-majors
+des divisions territoriales et des brigades territoriales (tels que les chefs
 du service d’assistance, du service de l’économie militaire, du service
 de sécurité, du service de police et du service juridique) ainsi que
 les chefs du service territorial des Grandes Unités:
@@ -411,6 +410,16 @@ cours techniques.
 4 L’engagement et les rapports de subordination des écoles de recrues sont réglés de
 manière spéciale.
 
+11
+
+6
+
+Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
+
+513.111
+
+O du DDPS
+
 Section 4
 
 Militaires féminins
@@ -425,18 +434,6 @@ dans lesquels sont incorporés des militaires féminins (corps d’armée de cam
 corps d’armée de montagne, Forces aériennes, divisions territoriales et brigades territoriales, brigade de transmission, brigade d’aviation, brigade d’aérodrome, brigade
 d’informatique), il convient qu’un officier supérieur féminin au moins soit incorporé
 dans une des fonctions énumérées dans les tableaux d’effectif réglementaire de
-11
-12
-
-6
-
-Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
-Non publié au RO.
-
-513.111
-
-O du DDPS
-
 l’armée, et qu’il soit désigné pour s’occuper, dans le cadre d’une double fonction,
 des intérêts des femmes incorporées.13
 3 A titre exceptionnel et après consultation préalable du chef des femmes dans l’armée, la double fonction prévue à l’al. 2 peut être exercée par le militaire féminin qui
@@ -460,6 +457,26 @@ Responsabilité de la troupe
 La troupe n’est pas déchargée de sa responsabilité en ce qui concerne sa propre protection, le maintien de l’état de préparation, l’approvisionnement et les autres tâches
 de ce genre.
 
+12
+13
+14
+15
+16
+
+Non publié au RO.
+Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 92).
+Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 92).
+Non publié au RO.
+
+7
+
+513.111
+
+Organisation de l'armée
+
 Section 6
 
 Gestion de l’effectif de l’armée et de la réserve
@@ -473,38 +490,11 @@ Relève
 
 baisse du nombre des personnes astreintes au service militaire doit être compensée
 en premier lieu par l’attribution de recrues formées.
-2 Chaque année le Groupe du personnel de l’armée de l’Etat-major général détermine en collaboration avec les organes militaires intéressés de la Confédération et
-des cantons les besoins:18
+2 Chaque année, le Groupe du personnel de l’armée de l’Etat-major général détermine les besoins:18
 
-a.
-
-13
-14
-15
-16
-17
-18
-
-en recrues masculines pour chacune des armes, pour certains services auxiliaires (service territorial, police militaire, service de la poste de campagne,
-service de protection AC, service militaire des chemins de fer, mobilisation)
-et pour certaines fonctions; ces hommes doivent être recrutés dans les zones
-de recrutement ou dans les arrondissements de recrutement (cahier des contingents A);
-Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 92).
-Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 30 nov. 1999, en vigueur depuis le 1er
-janv. 2000 (RO 2000 92).
-Non publié au RO.
-Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
-Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
-
-7
-
-513.111
-
+a.19 en recrues qui doivent être recrutées dans les centres de recrutement de
+l’armée pour assumer les fonctions de l’armée (livre des contingents A);
 b.
-
-Organisation de l'armée
 
 en cadres pour les armes, les services auxiliaires et les fonctions.
 
@@ -525,17 +515,26 @@ Réincorporations et transferts
 
 1 Le Groupe du personnel de l’armée de l’Etat-major général détermine en collabo-
 
-ration avec les organes militaires intéressés de la Confédération et des cantons:19
+ration avec les organes militaires intéressés de la Confédération et des cantons:20
 a.
 
 la compensation des effectifs concernant toutes les formations de l’armée,
 notamment entre les formations de la Confédération et celles des cantons,
 mais aussi entre les armes et les services auxiliaires et en leur sein;
 
-b.20 le pourcentage de militaires qui doivent être réincorporés ou transférés dans
+b.21 le pourcentage de militaires qui doivent être réincorporés ou transférés dans
 une autre fonction, dans une autre arme ou dans un autre service auxiliaire
 ou à la réserve de personnel en vertu d’une décision d’une CVS (cahier des
 contingents B);
+
+17
+18
+19
+20
+21
+
+8
+
 c.
 
 les réincorporations et les transferts de militaires qui ne satisfont plus aux
@@ -546,7 +545,19 @@ d.
 
 les réincorporations et les transferts de militaires dont les connaissances particulières acquises dans la vie civile ou à l’armée peuvent être mieux exploitées grâce à ces mesures;
 
-e.21 l’ensemble des mesures de compensation et de mutation concernant la réserve de personnel.
+Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
+Nouvelle teneur selon l'art. 24 al. 2 ch. 2 de l'O du DDPS du 16 avril 2002
+sur le recrutement (RS 511.110).
+Nouvelle teneur selon l'art. 24 al. 2 ch. 2 de l'O du DDPS du 16 avril 2002
+sur le recrutement (RS 511.110).
+Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
+Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
+
+513.111
+
+O du DDPS
+
+e.22 l’ensemble des mesures de compensation et de mutation concernant la réserve de personnel.
 2 Les mesures de compensation et de mutation sont en principe planifiées chaque
 
 année. Elles prennent effet au 1er janvier de l’année suivante.
@@ -572,20 +583,6 @@ justifient pas une réincorporation ou un transfert.
 d’être réincorporés ou transférés; les besoins des formations de la Confédération et
 des cantons sont le seul élément déterminant en la matière.
 
-19
-20
-21
-
-8
-
-Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
-Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
-Introduite par le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
-
-513.111
-
-O du DDPS
-
 Chapitre 3
 
 Dispositions finales
@@ -595,36 +592,57 @@ Art. 26
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+22
+23
+24
+25
+26
+27
+
 a.
 
-la décision du Département militaire fédéral du 22 septembre 195122 concernant le transfert des trompettes et tambours;
+la décision du Département militaire fédéral du 22 septembre 195123 concernant le transfert des trompettes et tambours;
 
 b.
 
-l’ordonnance du Département militaire fédéral du 29 mars 196123 sur l’organisation des états-majors et des troupes (O DMF OEMT 61);
+l’ordonnance du Département militaire fédéral du 29 mars 196124 sur l’organisation des états-majors et des troupes (O DMF OEMT 61);
 
 c.
 
-l’ordonnance du Département militaire fédéral du 3 mars 196624 concernant
+l’ordonnance du Département militaire fédéral du 3 mars 196625 concernant
 le changement d’incorporation et le transfert de militaires et de complémentaires ayant acquis des connaissances spéciales dans la vie civile;
 
 d.
 
-l’ordonnance du Département militaire fédéral du 19 janvier 196725 concernant l’emploi des surnuméraires et des recrues en cas de service actif;
+l’ordonnance du Département militaire fédéral du 19 janvier 196726 concernant l’emploi des surnuméraires et des recrues en cas de service actif;
 
 e.
 
-l’ordonnance du Département militaire fédéral du 3 décembre 196926 concernant la subordination spéciale de troupes pour l’instruction, la préparation de l’engagement en service actif et les affaires de personnel;
+l’ordonnance du Département militaire fédéral du 3 décembre 196927 concernant la subordination spéciale de troupes pour l’instruction, la préparation de l’engagement en service actif et les affaires de personnel;
+
+Introduite par le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
+Non publiée au RO.
+Non publiée au RO.
+Non publiée au RO.
+Non publiée au RO.
+Non publiée au RO.
+
+9
+
+513.111
+
+Organisation de l'armée
 
 f.
 
-l’ordonnance du Département militaire fédéral du 3 décembre 196927 concernant les limites et les tableaux d’effectif réglementaire des places de mobilisation;
+l’ordonnance du Département militaire fédéral du 3 décembre 196928 concernant les limites et les tableaux d’effectif réglementaire des places de mobilisation;
 
 g.
 
-les directives du Département militaire fédéral du 26 février 197128 concernant les principes de l’organisation de l’armée.
+les directives du Département militaire fédéral du 26 février 197129 concernant les principes de l’organisation de l’armée.
 
-Art. 2729
+Art. 2730
 Art. 28
 
 Entrée en vigueur
@@ -635,35 +653,31 @@ Entrée en vigueur
 2 L’art. 14 entre en vigueur conjointement avec la nouvelle organisation des troupes
 de mobilisation le 1er janvier 1997.
 
-22
-23
-24
-25
-26
-27
 28
 29
-
-Non publiée au RO.
-Non publiée au RO.
-Non publiée au RO.
-Non publiée au RO.
-Non publiée au RO.
-Non publiée au RO.
-Non publiées au RO.
-Abrogé par le ch. I de l’O du DDPS du 30 nov. 1999 (RO 2000 92).
-
-9
-
-513.111
-
-Organisation de l'armée
-
-Appendices30
-
 30
 
 10
 
-Les appendices 1 à 6 et leurs modifications ne sont pas publiés au RO (voir RO 1995
-727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334).
+Non publiée au RO.
+Non publiées au RO.
+Abrogé par le ch. I de l’O du DDPS du 30 nov. 1999 (RO 2000 92).
+
+O du DDPS
+
+513.111
+
+Appendices31
+
+31
+
+Les appendices 1 à 6 et leurs modifications ne sont pas publiés au RO (voir
+RO 1995 727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334).
+
+11
+
+513.111
+
+12
+
+Organisation de l'armée
