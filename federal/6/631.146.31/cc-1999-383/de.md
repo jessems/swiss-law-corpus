@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041001-de-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 12. Oktober 2004)
+vom 20. September 1999 (Stand am 14. Dezember 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -220,8 +220,8 @@ brutto
 Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt durch
 Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 2004
 1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965), vom
-30. Juni 2004 (AS 2004 3381), vom 30. Aug. 2004 (AS 2004 4127) und vom 30. Sept.
-2004 (AS 2004 4349).
+30. Juni 2004 (AS 2004 3381), vom 30. Aug. 2004 (AS 2004 4127), vom 30. Sept. 2004
+(AS 2004 4349) und vom 30. Nov. 2004 (AS 2004 4969).
 
 3
 
@@ -838,7 +838,7 @@ Ernährung
 10.—
 
 10.—
-20.40
+18.60
 —.60
 
 10.—
