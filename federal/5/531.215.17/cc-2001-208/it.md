@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Ordinanza del 25 aprile 2001 concernente la costituzione di scorte obbligatorie di cereali, cereali speciali e alimenti ricchi di energia e di proteine per l'alimentazione di animali (Ordinanza concernente la costituzione di scorte obbligatorie di cereali)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20020101-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la costituzione di scorte
 obbligatorie di cereali, cereali speciali e alimenti ricchi
 di energia e di proteine per l’alimentazione di animali
 (Ordinanza concernente la costituzione di scorte obbligatorie di cereali)
-del 25 aprile 2001 (Stato 4 settembre 2001)
+del 25 aprile 2001 (Stato 22 luglio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 52, 53, 55 e 57 della legge dell’8 ottobre 19821
@@ -36,9 +36,9 @@ Obbligo del permesso d’importazione
 1 Chi intende importare merci menzionate nell’allegato 1 deve ottenere un permesso
 
 generale d’importazione.
-2 Questo permesso è rilasciato dall’Ufficio fiduciario dei detentori svizzeri di scorte
+2 Questo permesso è rilasciato da réservesuisse su incarico dell’Ufficio federale per
 
-obbligatorie di cereali (USSOC), su incarico dell’Ufficio federale per l’approvvigionamento economico del Paese (UFAE).
+l’approvvigionamento economico del Paese (UFAE).2
 3 Possono essere importati senza permesso:
 
 a.
@@ -53,6 +53,9 @@ personale.
 RU 2001 1451
 1
 RS 531
+2
+Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 
 1
 
@@ -66,17 +69,21 @@ Condizioni per il rilascio del permesso
 
 1 Il rilascio di permessi generali d’importazione è subordinato alla conclusione di un
 
-contratto con il quale l’importatore si impegna a tenere, all’interno del territorio doganale svizzero e per la durata del contratto, una scorta obbligatoria di queste merci.
+contratto con il quale l’importatore si impegna a tenere, all’interno del territorio
+doganale svizzero e per la durata del contratto, una scorta obbligatoria di queste
+merci.
 2 Agli importatori esentati dall’obbligo di concludere un contratto per la costituzione
 
 di scorte obbligatorie (art. 7) o che importano merci per le quali non è richiesta la
 costituzione di scorte obbligatorie (art. 9) sono rilasciati permessi generali d’importazione se si impegnano per scritto ad assumere gli stessi oneri finanziari che deriverebbero loro da un corrispondente contratto per scorte obbligatorie.
-Art. 4
+Art. 43
 
 Revoca e rifiuto di permessi d’importazione
 
-L’UFAE può, di moto proprio o su proposta dell’USSOC, revocare o rifiutare permessi generali d’importazione se l’importatore viola o non adempie più le condizioni concernenti la costituzione di scorte obbligatorie o gli impegni connessi con
-l’esenzione dall’obbligo di costituire tali scorte.
+L’UFAE può, di moto proprio o su proposta di réservesuisse, revocare o rifiutare
+permessi individuali o licenze generali qualora l’importatore violi o non adempia le
+condizioni connesse concernenti la costituzione di scorte obbligatorie o gli impegni
+assunti in connessione con l’esenzione dall’obbligo di costituire le scorte.
 
 Sezione 3: Prima messa in circolazione di cereali
 Art. 5
@@ -92,34 +99,46 @@ costituzione di scorte obbligatorie (art. 8 cpv. 5 LAP).
 
 svizzero e per la durata del contratto, una scorta obbligatoria delle merci di cui al
 capoverso 1.
-3 Per territorio svizzero s’intende il territorio della Confederazione, comprese le enclavi doganali estere, ma senza le enclavi doganali svizzere.
+3 Per territorio svizzero s’intende il territorio della Confederazione, comprese le
+enclavi doganali estere, ma senza le enclavi doganali svizzere.
 4 I cereali di cui al capoverso 1 prodotti nelle zone doganali limitrofe (art. 58 della L
-del 1° ott. 19252 sulle dogane) sono considerati merci svizzere per quanto siano
+del 1° ott. 19254 sulle dogane) sono considerati merci svizzere per quanto siano
 messi in circolazione in Svizzera.
 
-Art. 6
+Art. 65
 
 Annunci obbligatori
 
 1 Il mugnaio che mette per la prima volta in circolazione cereali secondo l’articolo 5
 
-capoverso 1 deve informarne immediatamente e spontaneamente l’USSOC.
-2 I mugnai tenuti a costituire scorte obbligatorie devono, secondo le istruzioni dell’UFAE, dichiarare periodicamente all’USSOC il genere e il quantitativo di merci
-messe in circolazione.
+capoverso 1 deve informarne immediatamente e spontaneamente réservesuisse.
+
+3
+4
+5
 
 2
 
-2
-
+Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 RS 631.0
+Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 
 Scorte obbligatorie di cereali
 
 531.215.17
 
-3 Dal canto suo, l’USSOC informa l’UFAE del contenuto di questi annunci, in vista
-di concludere un contratto per scorte obbligatorie, di modificarlo o di annullarlo.
-4 In casi controversi, l’UFAE, fondandosi sugli annunci dell’USSOC, accerta mediante decisione, nei riguardi della persona che mette la merce in circolazione:
+2I
+
+mugnai tenuti a costituire scorte obbligatorie devono, secondo le istruzioni
+dell’UFAE, dichiarare periodicamente a réservesuisse il genere e il quantitativo di
+merci messe in circolazione.
+3 Dal canto suo, réservesuisse informa l’UFAE del contenuto di questi annunci, in
+
+vista di concludere un contratto per scorte obbligatorie, di modificarlo o di annullarlo.
+4 In casi controversi, l’UFAE, fondandosi sugli annunci di réservesuisse, accerta
+mediante decisione, nei riguardi della persona che mette la merce in circolazione:
 
 a.
 
@@ -128,7 +147,7 @@ per le merci di cui all’articolo 1;
 
 b.
 
-il momento in cui dev’essere costituita la scorta obbligatoria;
+il momento in cui deve essere costituita la scorta obbligatoria;
 
 c.
 
@@ -168,22 +187,25 @@ Annunci periodici
 Il depositario della scorta obbligatoria deve indicare periodicamente il quantitativo
 complessiva delle sue scorte (sia volontarie sia obbligatorie) di merci menzionate
 nell’articolo 1, conformemente alle istruzioni dell’UFAE.
-Art. 11
-
-Controlli
-
-1 Per accertare l’obbligo di costituire scorte, l’UFAE ha il diritto in qualsiasi mo-
-
-mento di consultare i documenti commerciali delle ditte e aziende interessate e di
-esaminare e controllare i loro locali commerciali, spazi, depositi, silos e mezzi di
-trasporto.
-2 L’UFAE può incaricare l’USSOC o terzi di esaminare le condizioni relative all’obbligo di costituire scorte e delegare loro le pertinenti competenze.
 
 3
 
 531.215.17
 
+Art. 11
+
 Difesa economica
+
+Controlli
+
+1 Per
+
+accertare l’obbligo di costituire scorte, l’UFAE ha il diritto in qualsiasi
+momento di consultare i documenti commerciali delle ditte e aziende interessate e di
+esaminare e controllare i loro locali commerciali, spazi, depositi, silos e mezzi di
+trasporto.
+2 L’UFAE può incaricare réservesuisse o terzi di esaminare le condizioni relative
+all’obbligo di costituire scorte e delegare loro le pertinenti competenze.6
 
 Sezione 5: Disposizioni finali
 Art. 12
@@ -200,13 +222,14 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 luglio 19833 concernente la costituzione di scorte obbligatorie di
+L’ordinanza del 6 luglio 19837 concernente la costituzione di scorte obbligatorie di
 foraggi, avena, orzo e granoturco commestibile è abrogata.
-Art. 14
+Art. 148
 
 Disposizioni transitorie
 
-Il mugnaio deve dichiarare spontaneamente all’USSOC i quantitativi di merci secondo l’articolo 5 capoverso 1 messi per la prima volta in circolazione nei tre anni
+Il mugnaio deve dichiarare spontaneamente a réservesuisse i quantitativi di merci
+secondo l’articolo 5 capoverso 1 messi per la prima volta in circolazione nei tre anni
 precedenti l’entrata in vigore della presente ordinanza.
 Art. 15
 
@@ -214,32 +237,45 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
 
-3
+6
+7
+8
 
 4
 
+Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 [RU 1983 994, 1987 2333, 1995 1805, 1996 3284, 1997 2496, 1999 314 art. 2 1707]
+Nuovo testo giusta il n. 7 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
 
 Scorte obbligatorie di cereali
 
 531.215.17
 
-Allegato 14
+Allegato 19
 (art. 1 cpv. 1)
 
 Lista delle merci
 1. Cereali
-Voce di tariffa5
-
-Designazione della merce
+Voce di tariffa10 Designazione della merce
 
 1001.
+1031
+9031
+1002. 0031
+1007. 0021
+1008.
+1021
+2021
+9021
+9051
 
 Frumento (grano) e frumento segalato:
 – frumento (grano) duro, non denaturato, importato nei limiti del
-contingente doganale (n. cont. 26)6
+contingente doganale (n. cont. 26)11
 – altri, non denaturati, importati nei limiti del contingente doganale
-(n. cont. 27)7
+(n. cont. 27)12
 Segala, non denaturata, importata nei limiti del contingente doganale
 (n. cont. 27)6
 Sorgo a grani, per l’alimentazione umana, importato nei limiti del contingente
@@ -254,16 +290,6 @@ doganale (n. cont. 27)6
 – altri cereali, per l’alimentazione umana, importati nei limiti del
 contingente doganale (n. cont. 27)6
 
-1031
-9031
-1002. 0031
-1007. 0021
-1008.
-1021
-2021
-9021
-9051
-
 2. Cereali speciali
 Voce di tariffa
 
@@ -272,7 +298,7 @@ Designazione della merce
 1003.
 
 Orzo per l’alimentazione umana:
-– importato nei limiti del contingente doganale (n. cont. 28)8
+– importato nei limiti del contingente doganale (n. cont. 28)13
 – altri
 Avena per l’alimentazione umana:
 – importato nei limiti del contingente doganale (n. cont. 28)7
@@ -290,11 +316,11 @@ Mais, per l’alimentazione umana:
 9021
 9029
 
-4
-5
-6
-7
-8
+9
+10
+11
+12
+13
 
 Aggiornato giusta il n. 4 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2091).
@@ -467,7 +493,6 @@ Sorgo a grani, per l’alimentazione di animali
 Grano saraceno, miglio e scagliola; altri cereali:
 – grano saraceno, per l’alimentazione di animali
 – miglio, per l’alimentazione di animali
-– scagliola, per l’alimentazione di animali
 
 2110
 2120
@@ -505,7 +530,6 @@ Grano saraceno, miglio e scagliola; altri cereali:
 1008.
 1030
 2030
-3030
 
 7
 
@@ -513,6 +537,7 @@ Grano saraceno, miglio e scagliola; altri cereali:
 
 Voce di tariffa
 
+3030
 9031
 9061
 1101.
@@ -547,7 +572,6 @@ Voce di tariffa
 1993
 2230
 2320
-2912
 
 8
 
@@ -555,6 +579,7 @@ Difesa economica
 
 Designazione della merce
 
+– scagliola, per l’alimentazione di animali
 – altri cereali:
 – – triticale, denaturato, per l’alimentazione di animali
 – – altri, per l’alimentazione di animali
@@ -608,13 +633,12 @@ per l’alimentazione di animali
 – – di avena, per l’alimentazione di animali
 – – di granoturco, per l’alimentazione di animali
 – – di altri cereali:
-– – – di frumento( grano), di segala, di frumento segalato o di triticale,
-per l’alimentazione di animali
 
 Scorte obbligatorie di cereali
 
 Voce di tariffa
 
+2912
 2923
 2933
 2993
@@ -652,13 +676,13 @@ Voce di tariffa
 0010
 0021
 0023
-0024
-0026
 
 531.215.17
 
 Designazione della merce
 
+– – – di frumento( grano), di segala, di frumento segalato o di triticale,
+per l’alimentazione di animali
 – – – di miglio, per l’alimentazione di animali
 – – – di orzo, per l’alimentazione di animali
 – – – di altri cereali, per l’alimentazione di animali
@@ -711,9 +735,6 @@ Fave di soia, anche frantumate:
 – – per l’alimentazione di animali
 – – per la fabbricazione di oli commestibili:
 – – – tramite estrazione
-– – – tramite pressatura
-– – altre:
-– – – tramite estrazione
 
 9
 
@@ -721,6 +742,8 @@ Fave di soia, anche frantumate:
 
 Voce di tariffa
 
+0024
+0026
 0027
 1202.
 1010
@@ -751,8 +774,6 @@ Voce di tariffa
 0027
 1205.
 1010
-1021
-1023
 
 10
 
@@ -760,6 +781,9 @@ Difesa economica
 
 Designazione della merce
 
+– – – tramite pressatura
+– – altre:
+– – – tramite estrazione
 – – – tramite pressatura
 Arachidi, non tostate né altrimenti cotte, anche sgusciate o frantumate:
 – con guscio:
@@ -811,14 +835,13 @@ Semi di ravizzone o di colza, anche frantumati:
 – – – per l’alimentazione di animali, esclusi quelli per la fabbricazione
 dell’olio
 – – – per la fabbricazione dell’olio:
-– – – – per l’alimentazione di animali
-– – – – per la fabbricazione di oli commestibili:
-– – – – – tramite estrazione
 
 Scorte obbligatorie di cereali
 
 Voce di tariffa
 
+1021
+1023
 1024
 1026
 1027
@@ -847,14 +870,14 @@ Voce di tariffa
 0024
 0026
 0027
-0040
-0041
-0053
 
 531.215.17
 
 Designazione della merce
 
+– – – – per l’alimentazione di animali
+– – – – per la fabbricazione di oli commestibili:
+– – – – – tramite estrazione
 – – – – – tramite pressatura
 – – – – – altri:
 – – – – – – tramite estrazione
@@ -906,12 +929,6 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 – sgusciati:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
-– – per la fabbricazione dell’olio:
-– – – per l’alimentazione di animali
-– – – per la fabbricazione di oli commestibili:
-– – – – tramite estrazione
 
 11
 
@@ -919,6 +936,9 @@ dell’olio
 
 Voce di tariffa
 
+0040
+0041
+0053
 0054
 0056
 0057
@@ -947,10 +967,6 @@ Voce di tariffa
 4024
 4026
 4027
-5010
-5021
-5023
-5024
 
 12
 
@@ -958,6 +974,12 @@ Difesa economica
 
 Designazione della merce
 
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
+dell’olio
+– – per la fabbricazione dell’olio:
+– – – per l’alimentazione di animali
+– – – per la fabbricazione di oli commestibili:
+– – – – tramite estrazione
 – – – – tramite pressatura
 – – – altri:
 – – – – tramite estrazione
@@ -1008,18 +1030,15 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 – semi di senape:
-– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
-dell’olio
-– – per la fabbricazione dell’olio:
-– – – per l’alimentazione di animali
-– – – per la fabbricazione di oli commestibili:
-– – – – tramite estrazione
-– – – – tramite pressatura
 
 Scorte obbligatorie di cereali
 
 Voce di tariffa
 
+5010
+5021
+5023
+5024
 5026
 5027
 6010
@@ -1046,17 +1065,18 @@ Voce di tariffa
 9995
 9996
 9997
-1208.
-1010
-9010
-1209.
-1010
-2911
 
 531.215.17
 
 Designazione della merce
 
+– – per l’alimentazione di animali, esclusi quelli per la fabbricazione
+dell’olio
+– – per la fabbricazione dell’olio:
+– – – per l’alimentazione di animali
+– – – per la fabbricazione di oli commestibili:
+– – – – tramite estrazione
+– – – – tramite pressatura
 – – – altri:
 – – – – tramite estrazione
 – – – – tramite pressatura
@@ -1106,6 +1126,19 @@ dell’olio
 – – – – – altri:
 – – – – – – tramite estrazione
 – – – – – – tramite pressatura
+
+13
+
+531.215.17
+
+Difesa economica
+
+Voce di tariffa
+
+Designazione della merce
+
+1208.
+
 Farine di semi o di frutti oleosi, diverse dalla farina di senape:
 – di fave di soia, per l’alimentazione di animali
 – altre, per l’alimentazione di animali
@@ -1113,13 +1146,23 @@ Semi, frutti e spore da sementa:
 – – semi di barbabietole da zucchero, per l’alimentazione di animali
 – – semi di di piante foraggere
 – – altre, di vecce e di lupino, per l’alimentazione di animali
+– altre:
+– – semi di tamarindo, per l’alimentazione di animali
+– – altri , per l’alimentazione di animali
+Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
+refrigerate, congelate o essiccate, anche polverizzate; noccioli e mandorle
+di frutti e altri prodotti vegetali (comprese le radici di cicoria non torrefatte
+della varietà Cichorium intybus sativum) impiegati principalmente
+nell’alimentazione umana, non nominati né compresi altrove:
+– carrube (eccetto noccioli interi), anche polverizzate (compresa la farina
+di noccioli), per l’alimentazione di animali
+– alghe, farina, per l’alimentazione di animali
 
-13
-
-531.215.17
-
-Voce di tariffa
-
+1010
+9010
+1209.
+1010
+2911
 9911
 9991
 1212.
@@ -1146,29 +1189,9 @@ Voce di tariffa
 1503. 0010
 1504.
 1091
-2010
-3010
-1505.
-0011
-0091
 
 14
 
-Difesa economica
-
-Designazione della merce
-
-– altre:
-– – semi di tamarindo, per l’alimentazione di animali
-– – altri , per l’alimentazione di animali
-Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
-refrigerate, congelate o essiccate, anche polverizzate; noccioli e mandorle
-di frutti e altri prodotti vegetali (comprese le radici di cicoria non torrefatte
-della varietà Cichorium intybus sativum) impiegati principalmente
-nell’alimentazione umana, non nominati né compresi altrove:
-– carrube (eccetto noccioli interi), anche polverizzate (compresa la farina
-di noccioli), per l’alimentazione di animali
-– alghe, farina, per l’alimentazione di animali
 – altri:
 – – barbabietole da zucchero per l’alimentazione di animali:
 – – radici di cicoria, essiccate per l’alimentazione di animali:
@@ -1202,6 +1225,47 @@ emulsionati, non mescolati né altrimenti preparati, per l’alimentazione di an
 Grassi e oli e loro frazioni, di pesci o di mammiferi marini, anche raffinati, ma
 non modificati chimicamente:
 – oli di fegato di pesci e loro frazioni, per l’alimentazione di animali
+
+Scorte obbligatorie di cereali
+
+Voce di tariffa
+
+2010
+3010
+1505.
+0011
+0091
+1506.
+0011
+0012
+0019
+1507.
+1010
+9011
+9091
+1508.
+1010
+9011
+9091
+1509.
+1010
+9010
+1510. 0010
+1511.
+1010
+9011
+9091
+1512.
+1110
+1911
+1991
+2110
+2910
+
+531.215.17
+
+Designazione della merce
+
 – grassi e oli di pesci e loro frazioni, diversi dagli oli di fegato,
 per l’alimentazione di animali
 – grassi e oli di mammiferi marini e loro frazioni:
@@ -1210,17 +1274,6 @@ di animali
 Grasso di lana e sostanze grasse derivate, compresa la lanolina:
 – grasso di lana greggio, per l’alimentazione di animali
 – altri, per l’alimentazione di animali
-
-Scorte obbligatorie di cereali
-
-531.215.17
-
-Voce di tariffa
-
-Designazione della merce
-
-1506.
-
 Altri grassi e oli animali e loro frazioni, anche raffinati, ma non modificati
 chimicamente, per l’alimentazione di animali:
 – non fusi né altrimenti estratti
@@ -1267,6 +1320,19 @@ di girasole o di cartamo, per l’alimentazione di animali
 – – olio greggio, anche depurato del gossipolo, per l’alimentazione
 di animali
 – – altri, per l’alimentazione di animali
+
+15
+
+531.215.17
+
+Difesa economica
+
+Voce di tariffa
+
+Designazione della merce
+
+1513.
+
 Oli di cocco (olio di copra), di palmisti o di babassù e loro frazioni, anche raffinati, ma non modificati chimicamente:
 – olio di cocco (olio di copra) e sue frazioni:
 – – olio greggio, per l’alimentazione di animali
@@ -1274,82 +1340,6 @@ Oli di cocco (olio di copra), di palmisti o di babassù e loro frazioni, anche r
 – – – frazioni aventi un punto di fusione più elevato di quello dell’olio
 di cocco (olio di copra), per l’alimentazione di animali
 – – – altri, per l’alimentazione di animali
-
-0011
-0012
-0019
-1507.
-1010
-9011
-9091
-1508.
-1010
-9011
-9091
-1509.
-1010
-9010
-1510. 0010
-1511.
-1010
-9011
-9091
-1512.
-1110
-1911
-1991
-2110
-2910
-1513.
-1110
-1911
-1991
-
-15
-
-531.215.17
-
-Voce di tariffa
-
-2110
-2911
-2991
-1514.
-1110
-1910
-9110
-9910
-1515.
-1110
-1910
-2110
-2910
-3010
-4010
-5011
-5020
-9011
-9021
-9091
-1516.
-1010
-2010
-1517.
-1010
-9010
-1518.
-
-0011
-0081
-0098
-1702.
-
-16
-
-Difesa economica
-
-Designazione della merce
-
 – oli di palmisti o di babassù e loro frazioni:
 – – oli greggi, per l’alimentazione di animali
 – – altri:
@@ -1395,15 +1385,49 @@ quelli della voce 1516; miscugli o preparazioni non alimentari di grassi o di ol
 animali o vegetali o di frazioni di differenti grassi o oli di questo capitolo, non
 nominati né compresi altrove:
 – miscele non alimentari di oli vegetali, per l’alimentazione di animali
-– olio di soia, epossidato, per l’alimentazione di animali
-– altri, per l’alimentazione di animali
-Altri zuccheri, compresi il lattosio, il maltosio, il glucosio e il fruttosio
-(levulosio), chimicamente puri, allo stato solido; sciroppi di zuccheri senza aggiunta di aromatizzanti o di coloranti; succedanei del miele, anche
-mescolati con miele naturale; zuccheri e melassi caramellati:
+
+1110
+1911
+1991
+2110
+2911
+2991
+1514.
+1110
+1910
+9110
+9910
+1515.
+1110
+1910
+2110
+2910
+3010
+4010
+5011
+5020
+9011
+9021
+9091
+1516.
+1010
+2010
+1517.
+1010
+9010
+1518.
+
+0011
+
+16
 
 Scorte obbligatorie di cereali
 
 Voce di tariffa
+
+0081
+0098
+1702.
 
 3021
 3033
@@ -1427,17 +1451,16 @@ Voce di tariffa
 2302.
 1010
 2011
-2019
-3021
-3022
-4021
-4022
-5010
 
 531.215.17
 
 Designazione della merce
 
+– olio di soia, epossidato, per l’alimentazione di animali
+– altri, per l’alimentazione di animali
+Altri zuccheri, compresi il lattosio, il maltosio, il glucosio e il fruttosio
+(levulosio), chimicamente puri, allo stato solido; sciroppi di zuccheri senza aggiunta di aromatizzanti o di coloranti; succedanei del miele, anche
+mescolati con miele naturale; zuccheri e melassi caramellati:
 – glucosio e sciroppo di glucosio non contenenti fruttosio o contenenti
 in peso, allo stato secco, meno di 20% di fruttosio:
 – – allo stato solido:
@@ -1483,37 +1506,20 @@ vagliatura, della molitura o di altri trattamenti dei cereali o dei legumi:
 – di granturco, per l’alimentazione di animali
 – di riso, per l’alimentazione di animali
 – – residui dell’imbiancatura o della lucidatura
-– – altri
-– di frumento, per l’alimentazione di animali:
-– – denaturati
-– – non denaturati
-– di altri cereali, per l’alimentazione di animali:
-– – denaturati
-– – non denaturati
-– di legumi, per l’alimentazione di animali
 
 17
 
 531.215.17
 
-Difesa economica
-
 Voce di tariffa
 
-Designazione della merce
-
+2019
+3021
+3022
+4021
+4022
+5010
 2303.
-
-Residui della fabbricazione degli amidi e residui simili, polpe di barbabietole, bagasse di canne da zucchero e altri cascami della fabbricazione dello
-zucchero, avanzi della fabbricazione della birra o della distillazione degli
-alcoli, anche agglomerati in forma di pellets:
-– residui della fabbricazione degli amidi e altri residui simili,
-per l’alimentazione di animali
-– – proteine di patate
-– altri:
-– – con tenore di proteine commisurato al tenore di sostanza secca non
-eccedente 30 % del peso
-– – altri
 
 1011
 1012
@@ -1541,14 +1547,31 @@ eccedente 30 % del peso
 0060
 2309.
 9011
-9041
-
-9081
-9082
-9089
 
 18
 
+Difesa economica
+
+Designazione della merce
+
+– – altri
+– di frumento, per l’alimentazione di animali:
+– – denaturati
+– – non denaturati
+– di altri cereali, per l’alimentazione di animali:
+– – denaturati
+– – non denaturati
+– di legumi, per l’alimentazione di animali
+Residui della fabbricazione degli amidi e residui simili, polpe di barbabietole, bagasse di canne da zucchero e altri cascami della fabbricazione dello
+zucchero, avanzi della fabbricazione della birra o della distillazione degli
+alcoli, anche agglomerati in forma di pellets:
+– residui della fabbricazione degli amidi e altri residui simili,
+per l’alimentazione di animali
+– – proteine di patate
+– altri:
+– – con tenore di proteine commisurato al tenore di sostanza secca non
+eccedente 30 % del peso
+– – altri
 – polpe di barbabietole, bagasse di canne da zucchero e altri cascami
 della fabbricazione dello zucchero, per l’alimentazione di animali
 – avanzi della fabbricazione della birra o della distillazione degli alcoli,
@@ -1582,6 +1605,36 @@ Preparazioni dei tipi utilizzati per l’alimentazione degli animali:
 – altri:
 – – foraggi, melassati o zuccherati; biscotti per animali della specie bovina,
 ovina, caprina, suina ed equina nonché per conigli e volatili da cortile
+
+Scorte obbligatorie di cereali
+
+Voce di tariffa
+
+9041
+
+9081
+9082
+9089
+3505.
+1010
+2010
+3506. 9910
+3809. 1010
+
+3823.
+1110
+1210
+1910
+3824.
+1010
+9091
+3825
+9010
+
+531.215.17
+
+Designazione della merce
+
 – – «solubles» di pesci o di mammiferi marini, non mescolati, anche
 concentrati o in polvere, per l’alimentazione di animali
 – – altri, per animali della specie bovina, ovina, caprina, suina ed equina
@@ -1591,17 +1644,6 @@ nonché per conigli e volatili da cortile:
 – – – – preparazioni costituite da materie minerali, anche con aggiunta
 di oligoelementi, vitamine o agenti medicinali attivi
 – – – – altri
-
-Scorte obbligatorie di cereali
-
-531.215.17
-
-Voce di tariffa
-
-Designazione della merce
-
-3505.
-
 Destrina e altri amidi e fecole modificati (p. es., amidi e fecole pregelatinizzati
 o esterificati); colle a base di amidi o di fecole, di destrina o di altri amidi e fecole modificati:
 – destrina e altri amidi e fecole modificati, per l’alimentazione di animali
@@ -1628,21 +1670,6 @@ nominati né compresi altrove; rifiuti urbani; fanghi di depurazione; altri rifi
 menzionati alla nota 6 del presente capitolo:
 – altri, per l’alimentazione di animali
 
-1010
-2010
-3506. 9910
-3809. 1010
-
-3823.
-1110
-1210
-1910
-3824.
-1010
-9091
-3825
-9010
-
 19
 
 531.215.17
@@ -1655,7 +1682,8 @@ Allegato 2
 Lista dei quantitativi per l’esenzione dall’obbligo
 di costituire scorte
 1. Cereali
-È esentato dall’obbligo di concludere un contratto per la costituzione di scorte obbligatorie chi, per anno civile:
+È esentato dall’obbligo di concludere un contratto per la costituzione di scorte
+obbligatorie chi, per anno civile:
 –
 
 come importatore, importa meno di 1000 t di cereali secondo l’allegato 1
@@ -1681,6 +1709,8 @@ l’articolo 5 capoverso 1.
 25 t di mais commestibile.
 
 3. Alimenti ricchi di energia e di proteine
-È esentato dall’obbligo di concludere un contratto per la costituzione di scorte obbligatorie chi, come importatore e per anno civile, importa meno di 2000 t di alimenti ricchi di energia e di proteine secondo l’allegato 1 numero 3.
+È esentato dall’obbligo di concludere un contratto per la costituzione di scorte
+obbligatorie chi, come importatore e per anno civile, importa meno di 2000 t di
+alimenti ricchi di energia e di proteine secondo l’allegato 1 numero 3.
 
 20
