@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20020701-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del 1995
 
 0.916.111.311
 
-(Stato 11 febbraio 2003)
+(Stato 2 settembre 2003)
 
 Preambolo
 I firmatari del presente Accordo,
@@ -45,8 +45,8 @@ RU 1996 2642; FF 1995 IV 1588
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-[[RU 1949 1656], [RU 1953 611], [RU 1957 553], [RU 1959 646], [RU 1963 71], [RU
-1968 655], [RU 1972 419]]
+[[RU 1949 1656, 1953 611, 1957 553], [RU 1959 646], [RU 1963 71], [RU 1968 655],
+[RU 1972 419]
 3
 [1987 1361]
 4
@@ -832,7 +832,7 @@ Art. 33
 
 Durata, proroga e fine della Convenzione
 
-1. La presente Convenzione resta in vigore fino al 30 giugno 19988 , a meno che non
+1. La presente Convenzione resta in vigore fino al 30 giugno 19988, a meno che non
 sia prorogata in applicazione del paragrafo 2 del presente articolo o non vi sia posto
 fine prima, in applicazione del paragrafo 3 del presente articolo, o non sia sostituita
 anteriormente alla suddetta data da un nuovo accordo negoziato in virtù dell’articolo
@@ -852,8 +852,8 @@ poteri e esercita le funzioni necessarie a tale scopo.
 
 8
 
-Prorogata fino al 30 giu. 1999, 30 giu. 2001 e 30 giu. 2003 dalle decisioni del Consiglio
-internazionale dei cereali del 9 giu. 1999 e del 13 giu. 2001 (vedi RU 2002 4109).
+Prorogata fino al 30 giu. 2005 dalla decisione del Consiglio internazionale dei cereali del
+25 giu. 2003 (vedi RU 2003 3232).
 
 17
 
@@ -2131,8 +2131,8 @@ Se la presente convenzione verrà prorogata in virtù del presente articolo, gli
 impegni dei membri di cui all’articolo III, lettera e), potranno essere sottoposti a revisione da parte dei membri prima dell’entrata in vigore di ciascuna
 
 RU 1996 2643
-Prorogato fino al 30 giu. 2003 dalla Dec. del Comitato dell’aiuto alimentare
-(RU 2003 290).
+Prorogata fino al 30 giu. 2005 dalla decisione del Comitato dell’aiuto alimentare del
+24 giu. 2003 (vedi RU 2003 3232).
 
 37
 
