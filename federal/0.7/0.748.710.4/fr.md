@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection (avec annexe)"
 lang: "fr"
-version: "1998-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/19980621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-19980621-fr-pdf-a.pdf"
+version: "2003-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20031021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20031021-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblé fédérale le 14 juin 19941
 Instrument de ratification déposé par la Suisse le 3 avril 1995
 Entrée en vigueur pour la Suisse le 21 juin 1998
 
-(Etat le 12 novembre 2002)
+(Etat le 2 mars 2004)
 
 Les Etats parties à la présente Convention,
 conscients des incidences des actes de terrorisme sur la sécurité dans le monde,
@@ -42,7 +42,8 @@ tenant compte de la Résolution A27-8 adoptée à l’unanimité par l’Assembl
 (27e session) de l’Organisation de l’aviation civile internationale, qui a approuvé, en
 lui attribuant la priorité absolue, la préparation d’un nouvel instrument international
 concernant le marquage des explosifs plastiques ou en feuilles aux fins de détection,
-notant avec satisfaction le rôle joué par le Conseil de l’Organisation de l’aviation civile internationale dans la préparation de la Convention ainsi que sa volonté
+notant avec satisfaction le rôle joué par le Conseil de l’Organisation de l’aviation
+civile internationale dans la préparation de la Convention ainsi que sa volonté
 d’assumer les fonctions liées à la mise en application de cette Convention,
 sont convenus des dispositions suivantes:
 
@@ -60,9 +61,8 @@ Art. I
 Aux fins de la présente Convention:
 1.
 
-par «explosifs», il faut entendre les produits explosifs communément appelés
-«explosifs plastiques», y compris les explosifs sous forme de feuille souple
-ou élastique, qui sont décrits dans l’annexe technique à la présente Convention;
+par «explosifs», il faut entendre les produits explosifs communément appelés «explosifs plastiques», y compris les explosifs sous forme de feuille souple ou élastique, qui sont décrits dans l’annexe technique à la présente
+Convention;
 
 2.
 
@@ -72,8 +72,7 @@ pour le rendre détectable,
 
 3.
 
-par «marquage», il faut entendre l’adjonction à un explosif d’un agent de
-détection conformément à l’annexe technique à la présente Convention,
+par «marquage», il faut entendre l’adjonction à un explosif d’un agent de détection conformément à l’annexe technique à la présente Convention,
 
 4.
 
@@ -84,7 +83,8 @@ qui aboutit à la fabrication d’explosifs,
 
 les «engins militaires dûment autorisés» comprennent, sans que la liste soit
 exhaustive, les obus, bombes, projectiles, mines, missiles, roquettes, charges
-creuses, grenades et perforateurs fabriqués exclusivement à des fins militaires ou de police conformément aux lois et règlements de l’Etat partie concerné,
+creuses, grenades et perforateurs fabriqués exclusivement à des fins militaires ou de police conformément aux lois et règlements de l’Etat partie
+concerné,
 
 6.
 
@@ -94,15 +94,17 @@ explosifs sont fabriqués.
 Art. II
 Tout Etat partie prend les mesures nécessaires et effectives pour interdire et empêcher la fabrication sur son territoire d’explosifs non marqués.
 Art. III
-1. Tout Etat partie prend les mesures nécessaires et effectives pour interdire et empêcher l’entrée sur son territoire ou la sortie de son territoire d’explosifs non marqués.
+1. Tout Etat partie prend les mesures nécessaires et effectives pour interdire et
+empêcher l’entrée sur son territoire ou la sortie de son territoire d’explosifs non
+marqués.
 2. Le paragraphe précédent ne s’applique pas aux déplacements, à des fins non
 contraires aux objectifs de la présente Convention, par les autorités d’un Etat partie
 exerçant des fonctions militaires ou de police, des explosifs non marqués sur
 lesquels cet Etat partie exerce un contrôle conformément au par. 1 de l’art. IV.
 Art. IV
 1. Tout Etat partie prend les mesures nécessaires pour exercer un contrôle strict et
-effectif sur la détention et les échanges des explosifs non marqués qui ont été fabriqués ou introduits sur son territoire avant l’entrée en vigueur de la présente Convention à l’égard de cet Etat, pour empêcher qu’ils soient détournés ou utilisés à des
-fins contraires aux objectifs de la présente Convention.
+effectif sur la détention et les échanges des explosifs non marqués qui ont été fabriqués ou introduits sur son territoire avant l’entrée en vigueur de la présente Convention à l’égard de cet Etat, pour empêcher qu’ils soient détournés ou utilisés à des fins
+contraires aux objectifs de la présente Convention.
 
 2
 
@@ -120,15 +122,20 @@ l’entrée en vigueur de la présente Convention à l’égard de cet Etat.
 stocks d’explosifs dont il est question au par. 1 du présent article qui sont détenus
 par ses autorités exerçant des fonctions militaires ou de police et qui ne sont pas
 incorporés en tant que partie intégrante dans des engins militaires dûment autorisés,
-soient détruits ou utilisés à des fins non contraires aux objectifs de la présente Convention, marqués ou rendus définitivement inoffensifs, dans un délai de quinze ans à
-partir de l’entrée en vigueur de la présente Convention à l’égard de cet Etat.
+soient détruits ou utilisés à des fins non contraires aux objectifs de la présente
+Convention, marqués ou rendus définitivement inoffensifs, dans un délai de quinze
+ans à partir de l’entrée en vigueur de la présente Convention à l’égard de cet Etat.
 4. Tout Etat partie prend les mesures nécessaires pour s’assurer de la destruction,
-dès que possible, sur son territoire, des explosifs non marqués qui peuvent y être découverts et qui ne sont pas visés par les dispositions des paragraphes précédents du
-présent article, autres que les stocks d’explosifs non marqués détenus par ses autorités exerçant des fonctions militaires ou de police et incorporés en tant que partie
-intégrante dans des engins militaires dûment autorisés à la date de l’entrée en vigueur de la présente Convention à l’égard de cet Etat.
+dès que possible, sur son territoire, des explosifs non marqués qui peuvent y être
+découverts et qui ne sont pas visés par les dispositions des paragraphes précédents
+du présent article, autres que les stocks d’explosifs non marqués détenus par ses
+autorités exerçant des fonctions militaires ou de police et incorporés en tant que
+partie intégrante dans des engins militaires dûment autorisés à la date de l’entrée en
+vigueur de la présente Convention à l’égard de cet Etat.
 5. Tout Etat partie prend les mesures nécessaires pour exercer un contrôle strict et
 effectif sur la détention et les échanges des explosifs visés au par. II de la 1re Partie
-de l’annexe technique à la présente Convention pour empêcher qu’ils ne soient détournés ou utilisés à des fins contraires aux objectifs de la présente Convention.
+de l’annexe technique à la présente Convention pour empêcher qu’ils ne soient
+détournés ou utilisés à des fins contraires aux objectifs de la présente Convention.
 6. Tout Etat partie prend les mesures nécessaires pour s’assurer de la destruction,
 dès que possible, sur son territoire, des explosifs non marqués fabriqués depuis
 l’entrée en vigueur de la présente Convention à l’égard de cet Etat et qui n’ont pas
@@ -176,7 +183,8 @@ Convention, communiquer ses observations au Conseil. Le Conseil transmet ces
 observations dès que possible à la commission afin qu’elle les examine. Le Conseil
 invite tout Etat partie qui formule des observations ou des objections au sujet de
 l’amendement proposé à consulter la commission.
-2. La commission examine les avis des Etats parties exprimés conformément au paragraphe précédent et fait rapport au Conseil. Le Conseil, après examen du rapport
+2. La commission examine les avis des Etats parties exprimés conformément au
+paragraphe précédent et fait rapport au Conseil. Le Conseil, après examen du rapport
 de la commission, et compte tenu de la nature de l’amendement et des observations
 des Etats parties, y compris les Etats producteurs, peut proposer l’amendement à
 l’adoption de tous les Etats parties.
@@ -187,7 +195,8 @@ date de la notification de l’amendement par le Conseil, il est considéré com
 période prévue dans l’amendement proposé pour les Etats parties qui ne l’auraient
 pas rejeté expressément.
 4. Les Etats parties qui auraient rejeté expressément l’amendement proposé pourront par la suite, en déposant un instrument d’acceptation ou d’approbation, exprimer leur consentement de façon à être liés par les dispositions de l’amendement.
-5. Si cinq Etats parties ou davantage s’opposent à l’amendement proposé, le Conseil le renvoie à la commission pour complément d’examen.
+5. Si cinq Etats parties ou davantage s’opposent à l’amendement proposé, le Conseil
+le renvoie à la commission pour complément d’examen.
 
 4
 
@@ -198,11 +207,13 @@ Marquage des explosifs plastiques et en feuilles aux fins de détection
 6. Si l’amendement proposé n’a pas été adopté conformément au par. 3 du présent
 article, le Conseil peut également convoquer une conférence de tous les Etats parties.
 Art. VIII
-1. Les Etats parties communiquent au Conseil, si possible, des informations qui aideraient la commission à s’acquitter de ses fonctions aux termes du par. 1 de
+1. Les Etats parties communiquent au Conseil, si possible, des informations qui
+aideraient la commission à s’acquitter de ses fonctions aux termes du par. 1 de
 l’art. VI.
 2. Les Etats parties tiennent le Conseil informé des mesures qu’ils ont prises pour
 mettre en œuvre les dispositions de la présente Convention. Le Conseil communique
-ces renseignements à tous les Etats parties et aux organisations internationales intéressées.
+ces renseignements à tous les Etats parties et aux organisations internationales
+intéressées.
 Art. IX
 Le Conseil, en coopération avec les Etats parties et les organisations internationales
 intéressées, prend les mesures appropriées pour faciliter la mise en œuvre de la
@@ -214,7 +225,8 @@ L’annexe technique à la présente Convention fait partie intégrante de celle
 Art. XI
 1. Tout différend entre les Etats parties concernant l’interprétation ou l’application
 de la présente Convention qui ne peut pas être réglé par voie de négociation est
-soumis à l’arbitrage, à la demande de l’un d’entre eux. Si, dans les six mois qui suivent la date de la demande d’arbitrage, les Parties ne parviennent pas à se mettre
+soumis à l’arbitrage, à la demande de l’un d’entre eux. Si, dans les six mois qui
+suivent la date de la demande d’arbitrage, les Parties ne parviennent pas à se mettre
 d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles peut
 soumettre le différend à la Cour internationale de justice, en déposant une requête
 conformément au Statut de la Cour.
@@ -252,12 +264,14 @@ leurs instruments par cinq Etats producteurs, la présente Convention entre en v
 d’acceptation, d’approbation ou d’adhésion du cinquième Etat producteur.
 4. Pour les autres Etats, la présente Convention entrera en vigueur soixante jours
 après la date du dépôt de leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion.
-5. Dès son entrée en vigueur, la présente Convention sera enregistrée par le dépositaire conformément aux dispositions de l’art. 102 de la Charte des Nations Unies et
-conformément aux dispositions de l’art. 83 de la Convention relative à l’aviation civile internationale2 (Chicago, 1944).
+5. Dès son entrée en vigueur, la présente Convention sera enregistrée par le dépositaire conformément aux dispositions de l’art. 102 de la Charte des Nations Unies2 et
+conformément aux dispositions de l’art. 83 de la Convention relative à l’aviation
+civile internationale3 (Chicago, 1944).
 Art. XIV
 Le dépositaire notifie sans retard à tous les signataires et Etats parties:
 
 2
+3
 
 6
 
@@ -275,13 +289,14 @@ l’Etat s’est déclare être un Etat producteur;
 
 la date d’entrée en vigueur de la présente Convention;
 
+RS 0.120
 RS 0.748.0
 
 Marquage des explosifs plastiques et en feuilles aux fins de détection
 
-0.748.710.4
-
 4.
+
+0.748.710.4
 
 la date d’entrée en vigueur de tout amendement de la présente Convention
 ou de son annexe technique;
@@ -443,7 +458,7 @@ requise, est considéré comme étant marqué.
 
 Aviation
 
-Champ d’application de la convention le 5 juillet 2002
+Champ d’application de la convention le 21 octobre 2003
 Etats parties
 
 Ratification
@@ -451,43 +466,48 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
-Afrique du Sud2
-Algérie*1
-Allemagne2
-Arabie Saoudite*1
-Argentine2
-Autriche2
-Azerbaïdjan1
-Bahreïn1
-Bélarus1
-Botswana1
-Brésil*2
-Bulgarie2
-Cameroun1
-Canada2
-Chili1
-Chine-Hong Kong1, 3
-Cuba*1
-Danemark*1
-Egypte1
-El Salvador1
-Emirats arabes unis1
-Equateur1
-Erythrée1
-Espagne2
-Estonie1
-Etats-Unis2
-Finlande2
-France2
-Gambie1
-Géorgie1
-Ghana1
-Grèce2
-Guatemala1
-Hongrie1
-Inde*2
-Japon2
-Jordanie1
+Afrique du Suda
+Algérie*b
+Allemagnea
+Arabie Saoudite*b
+Argentinea
+Autrichea
+Azerbaïdjanb
+Bahreïnb
+Barbadeb
+Bélarusb
+Bolivieb
+Botswanab
+Brésil*a
+Bulgariea
+Camerounb
+Canadaa
+Cap-Vertb
+Chilib
+Chine-Hong Kongb
+Chyprea
+Corée (Sud)*a
+Cuba*b
+Danemark*b
+Egypteb
+El Salvadorb
+Emirats arabes unisb
+Equateurb
+Erythréeb
+Espagnea
+Estonieb
+Etats-Unisa
+Finlandea
+Francea
+Gambieb
+Géorgieb
+Ghanab
+Grècea
+Grenadeb
+Guatemalab
+Hongrieb
+Inde*a
+Islandeb
 
 1er décembre
 14 novembre
@@ -497,14 +517,19 @@ Jordanie1
 31 mai
 4 juillet
 30 janvier
+12 septembre
+1er février
 1er février
 19 septembre
 4 octobre
 8 septembre
 3 juin
 29 novembre
+4 novembre
 2 août
 22 mars
+20 septembre
+2 janvier
 30 novembre
 5 octobre
 19 juillet
@@ -521,11 +546,11 @@ Jordanie1
 25 avril
 22 avril
 30 octobre
+15 janvier
 26 novembre
 11 janvier
 16 novembre
-26 septembre
-23 mai
+24 mai
 
 10
 
@@ -539,14 +564,19 @@ Entrée en vigueur
 1999
 2000 A
 1996 A
+2002 A
+2002
 2002
 2000 A
 2001
 1999
 1998 A
 1996
+2002 A
 2000
 2001
+2002 A
+2002
 2001 A
 1998
 1993
@@ -563,11 +593,11 @@ Entrée en vigueur
 2000 A
 1998
 1995
+2002 A
 1997 A
 1994
 1999 A
-1997 A
-1996
+2002 A
 
 30 janvier
 21 juin
@@ -577,14 +607,19 @@ Entrée en vigueur
 30 juillet
 2 septembre
 21 juin
+11 novembre
 7 avril
+2 avril
 18 novembre
 3 décembre
 7 novembre
 2 août
 21 juin
+3 janvier
 1er octobre
 1er juillet
+19 novembre
+3 mars
 29 janvier
 4 décembre
 21 juin
@@ -601,11 +636,11 @@ Entrée en vigueur
 24 juin
 21 juin
 21 juin
+16 mars
 21 juin
 21 juin
 15 janvier
-21 juin
-21 juin
+23 juillet
 
 2000
 1998
@@ -616,14 +651,19 @@ Entrée en vigueur
 2000
 1998
 2002
+2002
+2002
 2000
 2001
 1999
 1998
 1998
+2003
 2000
 1997
 2002
+2002
+2002
 1998
 1998
 2000
@@ -639,11 +679,11 @@ Entrée en vigueur
 2000
 1998
 1998
+2002
 1998
 1998
 2000
-1998
-1998
+2002
 
 Marquage des explosifs plastiques et en feuilles aux fins de détection
 
@@ -654,32 +694,41 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
-Kazakhstan1
-Kirghizistan1
-Koweït1
-Lettonie1
-Liban1
-Lituanie1
-Macédoine1
-Maldives1
-Mali1
-Malte1
-Maroc1
-Mexique1
-Moldova1
-Monaco1
-Mongolie1
-Norvège2
-Oman1
-Ouzbékistan1
-Palaos1
-Panama1
-Pays-Bas1
-Pérou*1
-Qatar1
-République tchèque2
-Roumanie1
-Royaume-Uni2
+Italieb
+Japona
+Jordanieb
+Kazakhstanb
+Kenyab
+Kirghizistanb
+Koweïtb
+Lettonieb
+Libanb
+Libyeb
+Liechtensteinb
+Lituanieb
+Macédoineb
+Maldivesb
+Malib
+Malteb
+Marocb
+Marshall, Ilesb
+Mexiqueb
+Moldovab
+Monacob
+Mongolieb
+Nigériab
+Norvègea
+Omanb
+Ouzbékistanb
+Palaosb
+Panamab
+Pays-Basb
+Pérou*b
+Portugalb
+Qatarb
+République tchèquea
+Roumanieb
+Royaume-Unia
 Guernesey
 Ile de Man
 Iles Cayman
@@ -687,28 +736,32 @@ Iles Falkland
 Iles Vierges britanniques
 Jersey
 Montserrat
-Samoa1
-Slovaquie2
-Slovénie1
-Soudan1
-Sri Lanka1
-Suisse2
+Saint-Kitts-et-Nevisb
+Samoab
 
+26 septembre
+26 septembre
+23 mai
 18 mai
+22 octobre
 14 juillet
 18 mars
 17 août
 26 novembre
+10 octobre
+4 décembre
 21 novembre
 21 septembre
 22 mars
 28 septembre
 15 novembre
 26 mai
+6 février
 9 avril
 1er décembre
 14 mai
 22 septembre
+10 mai
 9 juillet
 13 décembre
 9 juin
@@ -716,6 +769,7 @@ Suisse2
 12 avril
 4 mai
 7 février
+9 octobre
 9 novembre
 25 mars
 21 septembre
@@ -727,32 +781,36 @@ Suisse2
 27 novembre
 31 août
 31 août
+9 mai
 9 juillet
-20 mars
-5 juin
-25 mai
-11 octobre
-3 avril
 
 0.748.710.4
 
 Entrée en vigueur
 
+2002 A
+1997 A
+1996
 1995 A
+2002 A
 2000 A
 1996
 1999 A
 1997
+2002 A
+2002 A
 1996 A
 1998 A
 1999 A
 2000
 1994 A
 1999 A
+2003 A
 1992
 1997 A
 1998 A
 1999 A
+2002 A
 1992
 2001 A
 1999 A
@@ -760,6 +818,7 @@ Entrée en vigueur
 1996 A
 1998
 1996
+2002 A
 1998 A
 1993 S
 1998 A
@@ -771,28 +830,32 @@ Entrée en vigueur
 2000
 1999
 1999
+2002 A
 1998 A
-1995 S
-2000 A
-2000 A
-2001 A
-1995
 
+25 novembre
 21 juin
+21 juin
+21 juin
+21 décembre
 12 septembre
 21 juin
 16 octobre
 21 juin
+9 décembre
+2 février
 21 juin
 20 novembre
 21 mai
 27 novembre
 21 juin
 25 juillet
+7 avril
 21 juin
 21 juin
 13 juillet
 21 novembre
+9 juillet
 21 juin
 11 février
 8 août
@@ -800,6 +863,7 @@ Entrée en vigueur
 21 juin
 3 juillet
 21 juin
+8 décembre
 8 janvier
 21 juin
 20 novembre
@@ -811,28 +875,32 @@ Entrée en vigueur
 26 janvier
 30 octobre
 30 octobre
+8 juillet
 7 septembre
-21 juin
-4 août
-24 juillet
-10 décembre
-21 juin
 
+2002
 1998
+1998
+1998
+2002
 2000
 1998
 1999
 1998
+2002
+2003
 1998
 1998
 1999
 2000
 1998
 1999
+2003
 1998
 1998
 1998
 1999
+2002
 1998
 2002
 1999
@@ -840,6 +908,7 @@ Entrée en vigueur
 1998
 1998
 1998
+2002
 1999
 1998
 1998
@@ -851,13 +920,8 @@ Entrée en vigueur
 2001
 1999
 1999
+2002
 1998
-1998
-2000
-2000
-2001
-1998
-
 11
 
 0.748.710.4
@@ -871,13 +935,33 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
-Trinité-et-Tobago1
-Tunisie1
-Turquie*1
-Ukraine1
-Uruguay1
-Zambie1
+Singapourb
+Slovaquiea
+Slovénieb
+Soudanb
+Sri Lankab
+Suissea
+Surinameb
+Swazilandb
+Tanzanieb
+Tongaa
+Trinité-et-Tobagob
+Tunisieb
+Turquie*b
+Ukraineb
+Uruguayb
+Zambieb
 
+20 janvier
+20 mars
+5 juin
+25 mai
+11 octobre
+3 avril
+27 mars
+13 mai
+11 février
+10 décembre
 3 avril
 28 mai
 14 décembre
@@ -886,12 +970,22 @@ Zambie1
 31 mai
 
 *
-1
-2
-3
+a
+
+b
 
 Entrée en vigueur
 
+2003 A
+1995 S
+2000 A
+2000 A
+2001 A
+1995
+2003 A
+2003 A
+2003 A
+2002 A
 2001 A
 1997 A
 1994
@@ -899,6 +993,16 @@ Entrée en vigueur
 2001 A
 1995 A
 
+21 mars
+21 juin
+4 août
+24 juillet
+10 décembre
+21 juin
+26 mai
+12 juillet
+12 avril
+8 février
 2 juin
 21 juin
 21 juin
@@ -906,6 +1010,16 @@ Entrée en vigueur
 13 août
 21 juin
 
+2003
+1998
+2000
+2000
+2001
+1998
+2003
+2003
+2003
+2003
 2001
 1998
 1998
@@ -914,30 +1028,47 @@ Entrée en vigueur
 1998
 
 Réserves et déclarations, voir ci-après.
-Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention,
-qu’il n'est un Etat producteur.
-Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention,
-qu’il est un Etat producteur.
-En vertu d’une déclaration de la République populaire de Chine du 22 mars 2001,
-la convention est applicable à la Région administrative spéciale (RAS) de Hong Kong
-à partir du 1er juillet 1997.
+Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention, qu’il est un
+Etat producteur.
+Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention qu’il n'est
+pas un Etat producteur.
 
-Réserves et déclaration
+Réserves et déclarations
 Algérie
 Ne se considère pas lié par les dispositions du par. 1 de l’art. XI de la convention.
 Arabie saoudite
 Le Royaume d’Arabie saoudite n’est pas lié par le par. 1 de l’art. XI, à moins d’une
 déclaration explicite de sa part, au cas par cas.
 Brésil
-Même réserve que l’Algérie
+Même réserve que l’Algérie.
+Chine
+En vertu d’une déclaration de la République populaire de Chine du 22 mars 2001, la
+convention est applicable à la Région administrative spéciale (RAS) de Hong Kong
+à partir du 1er juillet 1997.
+
+12
+
+Marquage des explosifs plastiques et en feuilles aux fins de détection
+
+0.748.710.4
+
+Corée (Sud)
+Même réserve que l’Algérie.
 Cuba
-Même réserve que l’Algérie
+Même réserve que l’Algérie.
 Danemark
 Jusqu’à décision ultérieure la convention ne s’appliquera pas aux Iles Féroé.
 Inde
-Même réserve que l’Algérie
+Même réserve que l’Algérie.
 Pérou
-Même réserve que l’Algérie
+Même réserve que l’Algérie.
 Turquie
-Même réserve que l’Algérie
-12
+Même réserve que l’Algérie.
+
+13
+
+0.748.710.4
+
+14
+
+Aviation
