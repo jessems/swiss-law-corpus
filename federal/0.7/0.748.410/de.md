@@ -4,8 +4,8 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Abkommen vom 12. Oktober 1929 zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (mit Zusatzprotokoll)"
 lang: "de"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/19960215/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-19960215-de-pdf-a.pdf"
+version: "1998-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/19980614/de/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-19980614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ format: "pdf"
 
 Abkommen
 zur Vereinheitlichung von Regeln über
-die Beförderung im internationalen Luftverkehr2
+die Beförderung im internationalen Luftverkehr
 Abgeschlossen in Warschau am 12. Oktober 1929
-Von der Bundesversammlung genehmigt am 22. März 19343
+Von der Bundesversammlung genehmigt am 22. März 19342
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Mai 1934
 In Kraft getreten für die Schweiz am 7. August 1934
 
@@ -48,15 +48,14 @@ Seine Majestät der König von Jugoslawien,
 in der Erkenntnis der Nützlichkeit einer Vereinheitlichung der Bedingungen für die
 Beförderung im internationalen Luftverkehr, soweit sie die dafür verwendeten Beförderungsscheine und die Haftung des Luftfrachtführers betreffen,
 ernannten zu diesem Zwecke ihre Bevollmächtigten, welche, mit den erforderlichen
-Vollmachten versehen, das folgende Abkommen abgeschlossen und gezeichnet haben:
+Vollmachten versehen, das folgende Abkommen abgeschlossen und gezeichnet
+haben:
 
 1
 2
-3
 
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
-Siehe auch Zusatzprot. Nr. 1, 2 und 4 vom 25. Sept. 1975 (SR 0.748.410.3/.6).
 AS 50 437
 
 1
@@ -93,12 +92,12 @@ Art. 2
 1 Sind die Voraussetzungen des Artikels 1 gegeben, so gilt das Abkommen auch für
 
 die Beförderungen, die der Staat oder eine andere juristische Person des öffentlichen
-Rechts ausführen.4
+Rechts ausführen.3
 2 Auf Beförderungen, die unter der Herrschaft internationaler Vereinbarungen über
 
 den Postverkehr ausgeführt werden, findet dieses Abkommen keine Anwendung.
 
-4
+3
 
 2
 
@@ -151,48 +150,25 @@ Gebrauch handelt, die der Reisende in seiner Obhut behält.
 Reisenden, das andere für den Luftfrachtführer bestimmt.
 3 Der Fluggepäckschein soll folgende Angaben enthalten:
 
-a.
-
-Ort und Tag der Ausstellung;
-
-b.
-
-Abgangs- und Bestimmungsort;
-
-c.
-
-Name und Adresse des oder der Luftfrachtführer;
-
-d.
-
-die Nummer des Flugscheins;
-
-e.
-
-die Angabe, dass das Gepäck dem Inhaber des Gepäckscheins ausgeliefert
+a) Ort und Tag der Ausstellung;
+b) Abgangs- und Bestimmungsort;
+c) Name und Adresse des oder der Luftfrachtführer;
+d) die Nummer des Flugscheins;
+e) die Angabe, dass das Gepäck dem Inhaber des Gepäckscheins ausgeliefert
 wird;
-
-f.
-
-Anzahl und Gewicht der Gepäckstücke;
+f) Anzahl und Gewicht der Gepäckstücke;
 3
 
 0.748.410
 
 Luftfahrt
 
-g.
-
-den Betrag des gemäss Art. 22, Abs. 2, deklarierten Wertes;
-
-h.
-
-die Angabe, dass die Beförderung der Haftungsordnung dieses Abkommens
+g) den Betrag des gemäss Art. 22, Abs. 2, deklarierten Wertes;
+h) die Angabe, dass die Beförderung der Haftungsordnung dieses Abkommens
 unterliegt.
-
 4 Auf den Bestand und die Wirksamkeit des Beförderungsvertrages ist es ohne Einfluss, wenn der Fluggepäckschein fehlt, in Verlust gerät oder nicht ordnungsmässig
 ist; auch in diesen Fällen unterliegt der Vertrag den Vorschriften dieses Abkommens. Hat jedoch der Luftfrachtführer das Reisegepäck angenommen, ohne einen
-Fluggepäckschein auszustellen, oder enthält der Schein nicht die unter Buchstaben
+Fhiggepäckschein auszustellen, oder enthält der Schein nicht die unter Buchstaben
 d, /, h vorgesehenen Angaben, so kann der Luftfrachtführer sich nicht auf die Bestimmungen dieses Abkommens berufen, die seine Haftung ausschliessen oder beschränken.
 
 3. Abschnitt: Luftfrachtbrief
@@ -257,53 +233,23 @@ e.
 
 Name und Adresse des ersten Luftfrachtführers;
 
-f.
-
-gegebenenfalls Name und Adresse des Empfängers;
-
-g.
-
-die Art des Gutes;
-
-h.
-
-Anzahl, Art der Verpackung und die besonderen Merkzeichen oder Nummern der Frachtstücke;
-
-i.
-
-Gewicht, Menge, Raumgehalt oder Masse des Gutes;
-
-j.
-
-den äusserlich erkennbaren Zustand des Gutes und der Verpackung;
-
-k.
-
-den Beförderungspreis, wenn er vereinbart ist, sowie Zeit und Ort der Zahlung und die Person des Zahlungspflichtigen;
-
-l.
-
-bei Nachnahmesendungen: den Preis des Gutes und gegebenenfalls den Betrag der Nachnahmekosten;
-
-m. den Betrag des gemäss Art. 22, Abs. 2, deklarierten Wertes;
-n.
-
-die Angabe, in wieviel Exemplaren der Luftfrachtbrief ausgestellt ist;
-
-o.
-
-ein Verzeichnis der dem Luftfrachtführer übergebenen Begleitpapiere;
-
-p.
-
-die Beförderungsfrist und eine kurze Bezeichnung des Reiseweges (über ...),
+f) gegebenenfalls Name und Adresse des Empfängers;
+g) die Art des Gutes;
+h) Anzahl, Art der Verpackung und die besonderen Merkzeichen oder Nummern
+der Frachtstücke;
+i) Gewicht, Menge, Raumgehalt oder Masse des Gutes;
+j) den äusserlich erkennbaren Zustand des Gutes und der Verpackung;
+k) den Beförderungspreis, wenn er vereinbart ist, sowie Zeit und Ort der Zahlung
+und die Person des Zahlungspflichtigen;
+l) bei Nachnahmesendungen: den Preis des Gutes und gegebenenfalls den Betrag
+der Nachnahmekosten;
+m) den Betrag des gemäss Art. 22, Abs. 2, deklarierten Wertes;
+n) die Angabe, in wieviel Exemplaren der Luftfrachtbrief ausgestellt ist;
+o) ein Verzeichnis der dem Luftfrachtführer übergebenen Begleitpapiere;
+p) die Beförderungsfrist und eine kurze Bezeichnung des Reiseweges (über ...),
 sofern sie vereinbart sind;
-
-q.
-
-die Angabe, dass die Beförderung der Haftungsordnung dieses Abkommens
+q) die Angabe, dass die Beförderung der Haftungsordnung dieses Abkommens
 unterliegt.
-
 Art. 9
 Hat der Luftfrachtführer das Gut angenommen, ohne dass ein Luftfrachtbrief ausgestellt worden ist, oder enthält der Frachtbrief nicht alle in Art. 8, Buchstaben a bis i
 und q, bezeichneten Angaben, so kann er sich nicht auf die Bestimmungen dieses
@@ -328,9 +274,11 @@ Art. 11
 des Gutes und die Beförderungsbedingungen; der Gegenbeweis ist zulässig.
 2 Die Angaben des Luftfrachtbriefs über Gewicht, Masse und Verpackung des Gutes
 sowie über die Anzahl der Frachtstücke gelten bis zum Beweis des Gegenteils als
-richtig. Die Angaben über Menge, Raumgehalt und Zustand des Gutes erbringen gegenüber dem Luftfrachtführer nur insoweit Beweis, als dieser sie in Gegenwart des
-Absenders nachgeprüft hat und dies auf dem Frachtbrief vermerkt ist, oder wenn es
-sich um Angaben handelt, die sich auf den äusserlich erkennbaren Zustand des Gutes beziehen.
+richtig. Die Angaben über Menge, Raumgehalt und Zustand des Gutes erbringen
+gegenüber dem Luftfrachtführer nur insoweit Beweis, als dieser sie in Gegenwart
+des Absenders nachgeprüft hat und dies auf dem Frachtbrief vermerkt ist, oder wenn
+es sich um Angaben handelt, die sich auf den äusserlich erkennbaren Zustand des
+Gutes beziehen.
 
 Art. 12
 1 Der
@@ -376,7 +324,7 @@ Luftfrachtführer geltend machen.
 Art. 14
 Der Absender und der Empfänger können, gleichviel ob sie für eigene oder fremde
 Rechnung handeln, die ihnen nach den Artikeln 12 und 13 zustehenden Rechte im
-eigenen Namen geltend machen, sofern sie die Verpflichtungen aus dem Frachtverträge erfüllen.
+eigenen Namen geltend machen, sofern sie die Verpflichtungen aus dem Frachtvertrage erfüllen.
 Art. 15
 1 Die Beziehungen zwischen dem Absender und dem Empfänger sowie die Bezie-
 
@@ -431,7 +379,8 @@ Luftbeförderung von Reisenden, Gepäck oder Gütern entsteht.
 Art. 20
 1 Die Ersatzpflicht tritt nicht ein, wenn der Luftfrachtführer beweist, dass er und sei-
 
-ne Leute alle erforderlichen Massnahmen zur Verhütung des Schadens getroffen haben oder dass sie diese Massnahmen nicht treffen konnten.
+ne Leute alle erforderlichen Massnahmen zur Verhütung des Schadens getroffen
+haben oder dass sie diese Massnahmen nicht treffen konnten.
 2 Bei der Beförderung von Gütern und Reisegepäck tritt die Ersatzpflicht nicht ein,
 
 wenn der Luftfrachtführer beweist, dass der Schaden durch fehlerhafte Lenkung,
@@ -446,7 +395,7 @@ ist.
 Art. 22
 1 Bei der Beförderung von Personen haftet der Luftfrachtführer jedem Reisenden
 
-gegenüber nur bis zu einem Betrage von 125 000 Franken. Kann nach dem heimischen Recht des angerufenen Gerichts die Entschädigung in Form einer Geldrente
+gegenüber nur bis zu einem Betrage von 125 000 Franken. Kann nach dem heimischen Recht des angerufenen Gerichts die Entschädigung in Form einer Geldrentc
 festgesetzt werden, so darf der Kapitalwert der Rente diesen Höchstbetrag nicht
 übersteigen. Der Reisende kann jedoch mit dem Luftfrachtführer eine höhere
 Haftsumme besonders vereinbaren.
@@ -461,7 +410,7 @@ im internationalen Luftverkehr – Abk.
 
 Bei der Beförderung von aufgegebenem Reisegepäck oder Gütern haftet der Luftfrachtführer nur bis zu einem Betrage von 250 Franken für das Kilogramm. Diese
 Beschränkung gilt nicht, wenn der Absender bei der Aufgabe des Stückes das Interesse an der Lieferung besonders deklariert und den etwa vereinbarten Zuschlag entrichtet hat. In diesem Falle hat der Luftfrachtführer bis zur Höhe des deklarierten
-Betrages Ersatz zu leisten, sofern er nicht beweist, dass dieser höher ist als das tatsächliche Interesse des Absenders an der Lieferung.
+Betrages Ersatz zu leisten, sofern er nicht beweist, dass dieser höher ist als das tatsächliche Interesse des Absenders an der Lieferungichtigt.
 
 3 Die Haftung des Luftfrachtführers für Gegenstände, die der Reisende in seiner Ob-
 
@@ -489,9 +438,6 @@ seine Haftung ausschliessen oder beschränken.
 2 Das gleiche gilt, wenn der Schaden unter denselben Voraussetzungen von einem
 
 seiner Leute in Ausführung ihrer Verrichtungen verursacht worden ist.
-Art. 26
-1 Nimmt der Empfänger Reisegepäck oder Güter vorbehaltlos an, so wird bis zum
-Beweise des Gegenteils vermutet, dass sie in gutem Zustand und dem Beförderungsschein entsprechend abgeliefert worden sind.
 
 9
 
@@ -499,6 +445,20 @@ Beweise des Gegenteils vermutet, dass sie in gutem Zustand und dem Beförderungs
 
 Luftfahrt
 
+Art. 25A4
+1 Wird einer der Leute des Luftfrachtführers wegen eines Schadens in Anspruch ge-
+
+nommen, der unter dieses Abkommen fällt, so kann er sich auf die Haftungsbeschränkungen berufen, die nach Artikel 22 für den Luftfrachtführer gelten, sofern er
+beweist, dass er in Ausführung seiner Verrichtungen gehandelt hat.
+2 Der Gesamtbetrag, der in diesem Falle von dem Luftfrachtführer und seinen
+Leuten als Ersatz zu leisten ist, darf die genannten Haftsummen nicht übersteigen.
+3 Die Vorschriften der Absätze 1 und 2 sind nicht anzuwenden, wenn nachgewiesen
+wird, dass der Schaden durch eine Handlung oder Unterlassung der Leute des Luftfrachtführers verursacht worden ist, die entweder in der Absicht, Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein begangen wurde, dass ein Schaden
+mit Wahrscheinlichkeit eintreten werde.
+
+Art. 26
+1 Nimmt der Empfänger Reisegepäck oder Güter vorbehaltlos an, so wird bis zum
+Beweise des Gegenteils vermutet, dass sie in gutem Zustand und dem Beförderungsschein entsprechend abgeliefert worden sind.
 2 Im Falle einer Beschädigung muss der Empfänger unverzüglich nach Entdeckung
 
 des Schadens, aber jedenfalls bei Reisegepäck binnen 3 Tagen, bei Gütern spätestens
@@ -520,12 +480,27 @@ Hauptbetriebsleitung oder diejenige seiner Geschäftsstellen befindet, durch die
 Vertrag abgeschlossen worden ist, oder bei dem Gericht des Bestimmungsortes.
 2 Das Verfahren richtet sich nach den Gesetzen des angerufenen Gerichts.
 
+4
+
+10
+
+Eingefügt durch Art. XIV des Prot. vom 28. Sept. 1955, in Kraft seit 1. Aug. 1963
+(SR 0.748.410.1).
+
+Vereinheitlichung von Regeln über die Beförderung
+im internationalen Luftverkehr – Abk.
+
+0.748.410
+
 Art. 29
-1 Die Klage auf Schadenersatz kann nur binnen einer Ausschlussfrist von zwei Jahren erhoben werden. Die Frist beginnt mit dem Tage, an dem das Luftfahrzeug am
+1 Die Klage auf Schadenersatz kann nur binnen einer Ausschlussfrist von zwei Jah-
+
+ren erhoben werden. Die Frist beginnt mit dem Tage, an dem das Luftfahrzeug am
 Bestimmungsort angekommen ist oder an dem es hätte ankommen sollen oder an
 dem die Beförderung abgebrochen worden ist.
-2 Die Berechnung der Frist bestimmt sich nach den Gesetzen des angerufenen Gerichts.
+2 Die Berechnung der Frist bestimmt sich nach den Gesetzen des angerufenen Ge-
 
+richts.
 Art. 30
 1 Wird die Beförderung durch mehrere aufeinanderfolgende Luftfrachtführer ausge-
 
@@ -536,14 +511,6 @@ annimmt, den Vorschriften dieses Abkommens unterworfen; er gilt als eine der Par
 anspruchsberechtigten Personen nur den Luftfrachtführer in Anspruch nehmen, der
 die Beförderung ausgeführt hat, in deren Verlauf der Unfall oder die Verspätung
 eingetreten ist, es sei denn, dass der erste Luftfrachtführer durch ausdrückliche Vereinbarung die Haftung für die ganze Reise übernommen hat.
-
-10
-
-Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Abk.
-
-0.748.410
-
 3 Handelt es sich um Reisegepäck oder Güter, so kann der Absender den ersten, der
 
 Empfänger, der die Auslieferung verlangen kann, den letzten, und jeder von ihnen
@@ -561,6 +528,12 @@ Artikels 1 entspricht.
 
 mischten Beförderung Bedingungen für die Beförderung durch andere Verkehrsmittel in den Luftbeförderungsschein aufzunehmen, sofern hinsichtlich der Luftbeförderung die Vorschriften dieses Abkommens beachtet werden.
 
+11
+
+0.748.410
+
+Luftfahrt
+
 V. Kapitel: Allgemeine Vorschriften und Schlussbestimmungen
 Art. 32
 Alle Bestimmungen des Beförderungsvertrages und alle vor Eintritt des Schadens
@@ -576,17 +549,11 @@ Dieses Abkommen ist nicht anwendbar:
 auf internationale Luftbeförderungen, die von einem Luftfahrtunternehmen als erste
 Versuche zur Errichtung planmässig zu betreibender Luftverkehrslinien ausgeführt
 werden;
-
-11
-
-0.748.410
-
-Luftfahrt
-
 auf Beförderungen, die unter aussergewöhnlichen Umständen und nicht im Rahmen
 des gewöhnlichen Luftverkehrs ausgeführt werden.
 Art. 35
-Der Ausdruck «Tage» im Sinne dieses Abkommens umfasst auch die Sonn- und Feiertage.
+Der Ausdruck «Tage» im Sinne dieses Abkommens umfasst auch die Sonn- und
+Feiertage.
 Art. 36
 Dieses Abkommen ist in französischer Sprache in einer einzigen Urschrift abgefasst,
 die in den Archiven des Polnischen Ministeriums des Auswärtigen aufbewahrt bleiben soll. Die polnische Regierung wird der Regierung jedes der Hohen Vertragschliessenden Teile eine beglaubigte Abschrift übermitteln.
@@ -597,22 +564,7 @@ Archiven des Polnischen Ministeriums des Auswärtigen niedergelegt werden, das
 der Regierung jedes der Hohen Vertragschliessenden Teile die erfolgte Niederlegung anzeigen wird.
 2 Dieses Abkommen tritt, nachdem es von fünf Hohen Vertragschliessenden Teilen
 
-ratifiziert ist, zwischen ihnen am neunzigsten Tage nach der Niederlegung der fünften Ratifikationsurkunde in Kraft. Nach diesem Zeitpunkt tritt es zwischen den Hohen Vertragschliessenden Teilen, die es ratifiziert haben, und dem Hohen Vertragschliessenden Teil, der seine Ratifikationsurkunde hinterlegt, am neunzigsten Tage
-nach dieser Hinterlegung in Kraft.
-3 Die Regierung der Republik Polen wird der Regierung jedes der Hohen Vertragschliessenden Teile den Tag des Inkrafttretens dieses Abkommens sowie den Tag
-der Hinterlegung jeder Ratifikationsurkunde anzeigen.
-
-Art. 38
-1 Der Beitritt zu diesem Abkommen bleibt nach seinem Inkrafttreten allen Staaten
-offen.
-2 Der Beitritt erfolgt durch eine Anzeige an die Regierung der Republik Polen, welche die Regierung eines jeden der Hohen Vertragschliessenden Teile hiervon verständigen wird.
-3 Der Beitritt wird mit dem neunzigsten Tage seit der Anzeige an die Regierung der
-Republik Polen wirksam.
-
-Art. 39
-1 Jeder der Hohen Vertragschliessenden Teile kann dieses Abkommen durch schriftliche Anzeige an die Regierung der Republik Polen, welche die Regierung jedes der
-Hohen Vertragschliessenden Teile hiervon unverzüglich benachrichtigen wird, kündigen.
-
+ratifiziert ist, zwischen ihnen am neunzigsten Tage nach der Niederlegung der fünften Ratifikationsurkunde in Kraft. Nach diesem Zeitpunkt tritt es zwischen den
 12
 
 Vereinheitlichung von Regeln über die Beförderung
@@ -620,6 +572,27 @@ im internationalen Luftverkehr – Abk.
 
 0.748.410
 
+Hohen Vertragschliessenden Teilen, die es ratifiziert haben, und dem Hohen Vertragschliessenden Teil, der seine Ratifikationsurkunde hinterlegt, am neunzigsten
+Tage nach dieser Hinterlegung in Kraft.
+3 Die Regierung der Republik Polen wird der Regierung jedes der Hohen Vertrag-
+
+schliessenden Teile den Tag des Inkrafttretens dieses Abkommens sowie den Tag
+der Hinterlegung jeder Ratifikationsurkunde anzeigen.
+Art. 38
+1 Der Beitritt zu diesem Abkommen bleibt nach seinem Inkrafttreten allen Staaten
+
+offen.
+2 Der Beitritt erfolgt durch eine Anzeige an die Regierung der Republik Polen, wel-
+
+che die Regierung eines jeden der Hohen Vertragschliessenden Teile hiervon verständigen wird.
+3 Der Beitritt wird mit dem neunzigsten Tage seit der Anzeige an die Regierung der
+
+Republik Polen wirksam.
+Art. 39
+1 Jeder der Hohen Vertragschliessenden Teile kann dieses Abkommen durch schrift-
+
+liche Anzeige an die Regierung der Republik Polen, welche die Regierung jedes der
+Hohen Vertragschliessenden Teile hiervon unverzüglich benachrichtigen wird, kündigen.
 2 Diese Kündigung wird sechs Monate nach ihrer Erklärung wirksam, und zwar nur
 
 bezüglich des Vertragsteiles, der sie ausgesprochen hat.
@@ -639,6 +612,22 @@ jedes anderen unter ihrer Staatshoheit, Herrschaft oder Oberhoheit stehenden Geb
 Gesamtheit oder irgendeinen Teil ihrer Kolonien, Protektorate oder die unter ihrer
 Mandatsgewalt stehenden Gebiete oder jedes andere unter ihrer Staatshoheit, Herrschaft oder Oberhoheit stehende Gebiet gesondert kündigen.
 
+13
+
+0.748.410
+
+Luftfahrt
+
+Art. 40A5
+1 In Artikel 37, Absatz 2 und Artikel 40 Absatz 1 hat der Ausdruck «Hoher Vertrag-
+
+schliessender Teil» die Bedeutung «Staat». In allen anderen Fällen ist unter dem
+Ausdruck «Hoher Vertragschliessender Teil» ein Staat zu verstehen, dessen Ratifikation oder Beitritt zu dem Abkommen rechtswirksam und dessen Kündigung noch
+nicht rechtswirksam geworden ist.
+2 Im Sinne dieses Abkommens umfasst das Wort «Gebiet» nicht nur das Heimat-
+
+gebiet eines Staates, sondern auch alle Gebiete, für deren auswärtige Beziehungen er
+verantwortlich ist.
 Art. 41
 Jeder der Hohen Vertragschliessenden Teile ist befugt, frühestens zwei Jahre nach
 dem Inkrafttreten dieses Abkommens den Zusammentritt einer neuen internationalen
@@ -647,24 +636,20 @@ zu wenden, welche die zur Vorbereitung dieser Konferenz erforderlichen Massnahme
 Dieses Abkommen, abgeschlossen in Warschau, am 12. Oktober 1929, liegt bis zum
 31. Januar 1930 zur Zeichnung auf.
 
-13
-
-0.748.410
-
-Luftfahrt
-
 Zusatzprotokoll
 Zu Art. 2
 Die Hohen Vertragschliessenden Teile behalten sich das Recht vor, bei der Ratifikation oder dem Beitritt zu erklären, dass die Vorschrift des Artikels 2 Absatz 1 dieses
 Abkommens keine Anwendung auf internationale Luftbeförderungen finden soll, die
-unmittelbar durch den Staat, seine Kolonien, Protektorate, Mandatsgebiete oder andere unter seiner Staatshoheit, Oberhoheit oder unter seiner Herrschaft stehende Gebiete ausgeführt werden5.
+unmittelbar durch den Staat, seine Kolonien, Protektorate, Mandatsgebiete oder andere unter seiner Staatshoheit, Oberhoheit oder unter seiner Herrschaft stehende Gebiete ausgeführt werden6.
 Geschehen zu Warschau, am 12. Oktober 1929.
 (Es folgen die Unterschriften)
-
 5
+6
 
 14
 
+Eingefügt durch Art. XVII des Prot. vom 28. Sept. 1955, in Kraft seit 1. Aug. 1963
+(SR 0.748.410.1).
 Mit Zustimmung der Bundesversammlung (Art. 2 des Genehmigungsbeschlusses vom
 22. März 1934 – AS 50 437) hat der Bundesrat für die Schweiz von diesem Recht keinen
 Gebrauch gemacht. Von den übrigen Vertragsstaaten haben einzig Äthiopien und die
@@ -676,7 +661,7 @@ Luftbeförderungen, die unmittelbar durch den Staat ausgeführt werden, ausgesch
 Vereinheitlichung von Regeln über die Beförderung
 im internationalen Luftverkehr – Abk.
 
-Geltungsbereich des Übereinkommens am 1. Mai 19896
+Geltungsbereich des Übereinkommens am 1. Mai 19897
 Vertragsstaaten
 
 Ratifikation
@@ -712,7 +697,7 @@ Barbados
 Belarus
 26. September 1959 B
 Belgien
-Ruanda, Urundi
+Urundi
 13. Juli
 1936
 Benin
@@ -842,7 +827,7 @@ Inkrafttreten
 
 Vorbehalte und Erklärungen siehe hiernach.
 
-6
+7
 
 Dieses Abkommen wurde durch das Haager Protokoll vom 28. September 1955
 (AS 1963 665) geändert. Das Verzeichnis der Staaten, für welche die Änderungen des
@@ -1380,7 +1365,7 @@ Kanada
 Kanada hat erklärt, dass Artikel 2 Absatz 1 des Abkommens keine Anwendung findet auf Luftbeförderungen, die unmittelbar von Kanada oder auf irgendeinem Gebiet, das unter seiner Oberhoheit steht, ausgeführt werden.
 Kongo
 Die Regierung der Volksrepublik Kongo hat unter Bezugnahme auf das Zusatzprotokoll zu Artikel 2 des Abkommens und Artikel XXVI des Haager Protokolls
-von 19557 erklärt, dass die betreffenden Bestimmungen weder auf die unmittelbar
+von 19558 erklärt, dass die betreffenden Bestimmungen weder auf die unmittelbar
 vom Staat ausgeführten internationalen Luftbeförderungen noch auf die Beförderung
 von Personen, Gütern und Gepäck durch Militärbehörden an Bord von Luftfahrzeugen, die im Kongo eingetragen sind und deren gesamter Laderaum von diesen
 Behörden oder für ihre Rechnung reserviert worden ist, Anwendung finden.
@@ -1396,7 +1381,7 @@ Vereinigte Staaten von Amerika
 Absatz 1 von Artikel 2 des Abkommens findet keine Anwendung auf internationale
 Luftbeförderungen, die durch die Vereinigten Staaten oder durch Gebiete oder Besitzungen, die unter ihrer Oberhoheit stehen, ausgeführt werden.
 
-7
+8
 
 SR 0.748.410.1
 
