@@ -4,17 +4,15 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
 title: "Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20010101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+331
 Verordnung
 über das automatisierte Strafregister
-
-331
-
-vom 1. Dezember 1999 (Stand am 28. Dezember 2000)
+vom 1. Dezember 1999 (Stand am 30. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 360bis Absatz 6 und 397bis Absatz 1 Buchstabe h
@@ -26,11 +24,10 @@ Art. 1
 
 Gegenstand
 
-1
+1 Die zuständige Stelle des Bundesamtes für Justiz (Bundesamt) führt unter Mitwir-
 
-Die zuständige Stelle des Bundesamtes für Justiz (Bundesamt) führt unter
-Mitwirkung anderer Bundesbehörden und der Kantone ein automatisiertes
-Strafregister (Register).2
+kung anderer Bundesbehörden und der Kantone ein automatisiertes Strafregister
+(Register).2
 2 Im Register werden Daten geführt über:
 
 a.
@@ -43,8 +40,8 @@ schweizerische Staatsangehörige mit den im Ausland gegen sie ausgesprochenen St
 
 c.
 
-Gesuche von Strafjustizbehörden um Strafregisterauszug im Rahmen eines in
-der Schweiz hängigen Strafverfahrens wegen Verbrechen oder Vergehen.
+Gesuche von Strafjustizbehörden um Strafregisterauszug im Rahmen eines
+in der Schweiz hängigen Strafverfahrens wegen Verbrechen oder Vergehen.
 
 Art. 2
 
@@ -111,7 +108,12 @@ statistische Bearbeitung nach dem Bundesstatistikgesetz vom 9. Oktober
 k.
 
 Verhängung oder Aufhebung vormundschaftlicher Massnahmen oder von
-Massnahmen des fürsorgerischen Freiheitsentzuges.
+Massnahmen des fürsorgerischen Freiheitsentzuges;
+
+l.7
+
+Überprüfung der Zulassungs- und Ausschlussvoraussetzungen im Rahmen
+des Bundesgesetzes vom 6. Oktober 19958 über den zivilen Ersatzdienst.
 
 Art. 3
 
@@ -140,11 +142,19 @@ e.
 
 die Koordinationsstellen der Kantone.
 
-2 Folgende am Register nicht angeschlossene Behörden melden dem Bundesamt oder
+2 Folgende am Register nicht angeschlossene Behörden melden dem Bundesamt
 
-der zuständigen kantonalen Koordinationsstelle Verurteilungen oder nachträgliche
-Entscheide für die Eintragung in das Register:
+oder der zuständigen kantonalen Koordinationsstelle Verurteilungen oder nachträgliche Entscheide für die Eintragung in das Register:
 a.
+
+3
+4
+5
+6
+7
+8
+
+2
 
 die Behörden nach Absatz 1 Buchstaben b–d, soweit sie nicht am Register
 angeschlossen sind;
@@ -157,39 +167,31 @@ c.
 
 die Verwaltungsbehörden des Bundes.
 
-3 Folgende Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten direkt
-
-(online) abfragen:
-a. 7 die Behörden nach Absatz 1 sowie der Dienst INTERPOL des Bundesamtes
-für Polizei;
-
-3
-4
-5
-6
-7
-
-2
-
 SR 142.20
 SR 142.31
 SR 741.01
 SR 431.01
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964).
-
-331
+Eingefügt durch Anhang Ziff. 1 der V vom 5. Dez. 2003 über das Verfahren der
+Zulassung zum Zivildienst (SR 824.016).
+SR 824.0
 
 Automatisierte
 
+331
+
+3 Folgende Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten direkt
+(online) abfragen:
+
+a.9 die Behörden nach Absatz 1 sowie der Dienst INTERPOL des Bundesamtes
+für Polizei;
 b.
 
 die Bundesanwaltschaft;
 
-c. 8 das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren sowie zur Verhängung oder Aufhebung von Fernhaltemassnahmen;
+c.10 das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren sowie zur Verhängung oder Aufhebung von Fernhaltemassnahmen;
 d.
 
-die Untergruppe Personelles der Armee für Aufgaben des Ausschluss-,
-Beförderungs- und Mutationswesens;
+die Untergruppe Personelles der Armee für Aufgaben des Ausschluss-, Beförderungs- und Mutationswesens;
 
 e.
 
@@ -197,7 +199,7 @@ das Bundesamt für Flüchtlinge;
 
 f.
 
-das Bundesamt für Ausländerfragen;
+das Bundesamt für Zuwanderung, Integration und Auswanderung11;
 
 g.
 
@@ -209,14 +211,21 @@ die für den Strassenverkehr zuständigen Behörden der Kantone;
 
 i.
 
-die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 19979 über Massnahmen zur Wahrung der inneren
-Sicherheit.
+die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 199712 über Massnahmen zur Wahrung der inneren Sicherheit;
 
+j.13 die Vollzugsstelle für den Zivildienst.
 4 Folgende am Register nicht angeschlossene Behörden können zur Erfüllung ihrer
 
 gesetzlichen Aufgaben beim Bundesamt oder der kantonalen Koordinationsstelle
 einen Auszug aus dem Register einholen:
 a.
+
+9
+10
+11
+
+12
+13
 
 die Behörden nach den Absätzen 1–3, die nicht am Register angeschlossen
 sind;
@@ -246,9 +255,22 @@ g.
 
 die für die Einbürgerungsverfahren zuständigen kantonalen Behörden;
 
-h.10 die für den Vollzug des 5. Abschnittes des Bundesgesetzes vom 21. März
-1997 über Massnahmen zur Wahrung der inneren Sicherheit zuständige
-Stelle des Bundes
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Erlass vorgenommen.
+SR 120
+Eingefügt durch Anhang Ziff. 1 der V vom 5. Dez. 2003 über das Verfahren der
+Zulassung zum Zivildienst (SR 824.016).
+
+3
+
+331
+
+Strafregister
+
+h.14 die für den Vollzug des 5. Abschnittes des Bundesgesetzes vom 21. März
+1997 über Massnahmen zur Wahrung der inneren Sicherheit zuständige Stelle des Bundes
 Art. 4
 
 Oberaufsicht und Koordination durch das Bundesamt
@@ -259,20 +281,6 @@ dieser Verordnung und der gestützt darauf erlassenen Weisungen aus.
 2 Es koordiniert seine Tätigkeiten mit den am Register beteiligten Behörden des
 
 Bundes und den kantonalen Koordinationsstellen.
-8
-9
-10
-
-3
-
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964).
-SR 120
-Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964).
-
-331
-
-Strafregister
-
 3 Es erteilt die individuellen Bearbeitungsrechte für das Register.
 
 Art. 5
@@ -282,6 +290,7 @@ Sorgfaltspflichten der beteiligten Behörden
 1 Alle beteiligten Behörden sorgen in ihrem Bereich dafür, dass die Daten vor-
 
 schriftsgemäss bearbeitet werden.
+
 2 Sie vergewissern sich, dass die Daten, die sie in das System eintragen oder der
 zuständigen Stelle melden, vollständig, richtig und nachgeführt sind.
 
@@ -295,10 +304,9 @@ a.
 
 rufen periodisch die Urteile mit Probezeiten nach den Artikeln 41 Ziffer 4,
 49 Ziffer 4 und 96 Ziffer 4 StGB sowie nach den Artikeln 32 Ziffer 4 und 34
-Ziffer 4 des Militärstrafgesetzes11 (MStG) ab; sie veranlassen Entscheide
-über die Löschung und tragen sie ein; für die übrigen durch eine Behörde des
-Bundes auferlegten Probezeiten wird diese Aufgabe durch das Bundesamt
-wahrgenommen;
+Ziffer 4 des Militärstrafgesetzes15 (MStG) ab; sie veranlassen Entscheide
+über die Löschung und tragen sie ein; für die übrigen durch eine Behörde
+des Bundes auferlegten Probezeiten wird diese Aufgabe durch das Bundesamt wahrgenommen;
 
 b.
 
@@ -306,46 +314,45 @@ tragen die Urteile und nachträglichen Entscheide der nicht am Register angeschl
 
 c.
 
-erstellen Auszüge aus dem Register für nicht angeschlossene kantonale
-Behörden (Art. 3 Abs. 4);
+erstellen Auszüge aus dem Register für nicht angeschlossene kantonale Behörden (Art. 3 Abs. 4);
 
 d.
 
-nehmen die Aufgaben einer kantonalen Ansprechstelle des Bundesamtes
-bezüglich der Einhaltung dieser Verordnung und der gestützt darauf erlassenen Weisungen wahr.
+nehmen die Aufgaben einer kantonalen Ansprechstelle des Bundesamtes bezüglich der Einhaltung dieser Verordnung und der gestützt darauf erlassenen
+Weisungen wahr.
 
-2 Die Kantone können ihrer Koordinationsstelle weitere Aufgaben übertragen, insbe-
+2 Die Kantone können ihrer Koordinationsstelle weitere Aufgaben übertragen, ins-
 
-sondere die Erfassung der Urteile und nachträglichen Entscheide weiterer oder aller
-kantonalen Behörden und das Erstellen der Auszüge aus dem Register für diese
+besondere die Erfassung der Urteile und nachträglichen Entscheide weiterer oder
+aller kantonalen Behörden und das Erstellen der Auszüge aus dem Register für diese
 Behörden.
+
+14
+15
+
+4
+
+Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964).
+SR 321.0
+
+331
+
+Automatisierte
+
 Art. 7
 
 Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 10. Juni
 
-199112 über den Schutz der Informatiksysteme und -anwendungen in der Bundesverwaltung, die darauf gestützten Informatiksicherheitsweisungen des Bundesamtes für
-Informatik und die Verordnung vom 14. Juni 199313 zum Bundesgesetz über den
+199116 über den Schutz der Informatiksysteme und -anwendungen in der Bundesverwaltung, die darauf gestützten Informatiksicherheitsweisungen des Bundesamtes für
+Informatik und die Verordnung vom 14. Juni 199317 zum Bundesgesetz über den
 Datenschutz.
 2 Die angeschlossenen Behörden treffen in ihrem Bereich die daraus resultierenden
+
 organisatorischen und technischen Massnahmen.
-3 Das Bundesamt sorgt dafür, dass die Einhaltung der Informatiksicherheitsmass-
 
-nahmen bei den angeschlossenen Behörden kontrolliert wird.
-11
-12
-13
-
-4
-
-SR 321.0
-SR 172.010.59
-SR 235.11
-
-331
-
-Automatisierte
+3 Das Bundesamt sorgt dafür, dass die Einhaltung der Informatiksicherheitsmassnahmen bei den angeschlossenen Behörden kontrolliert wird.
 
 Art. 8
 
@@ -361,9 +368,9 @@ Eintragungen und Mutationen
 
 In das Register sind einzutragen:
 
-14
-
-5
+16
+17
+18
 
 a.
 
@@ -390,20 +397,29 @@ e.
 
 die Tatsache, dass eine Verurteilung mit bedingtem Strafvollzug oder einer
 vorzeitig löschbaren Busse ausgesprochen worden ist (Art. 41, 49 und 96
-StGB sowie Art. 32 und 34 MStG14);
+StGB sowie Art. 32 und 34 MStG18);
+
+[AS 1991 1288, 1993 1962 Art. 36 Ziff. 2, 1999 704 Ziff. II 1. AS 2000 1227 Anhang
+Ziff. I 2]. Heute: die Bundesinformatikverordnung vom 26. Sept. 2003 (SR 172.010.58).
+SR 235.11
+SR 321.0
+
+5
+
+331
+
+Strafregister
 
 f.
 
 die Tatsachen, die eine Änderung vorhandener Eintragungen herbeiführen:
-1. die Löschung des Urteils (Art. 41, 49, 80, 94, 95, 96 und 99 StGB
-sowie Art. 32, 34 und 59 MStG); bei Urteilen im Sinne von Artikel 49
+1. die Löschung des Urteils (Art. 41, 49, 80, 94, 95, 96 und 99 StGB sowie Art. 32, 34 und 59 MStG); bei Urteilen im Sinne von Artikel 49
 Ziffer 4 StGB auch die allfällige Ablehnung der Löschung,
 2. der Widerruf oder Nichtwiderruf des bedingten Strafvollzuges, die Verwarnung und Verlängerung der Probezeit (Art. 41 und 96 StGB sowie
 Art. 32 MStG),
-3. die Wiedereinsetzung in die Amtsfähigkeit, in die elterliche Gewalt oder
-in die Fähigkeit, Vormund zu sein, sowie die Aufhebung des Verbotes,
-einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben (Art. 77
-bis 79 StGB sowie Art. 58 MStG);
+3. die Wiedereinsetzung in die Amtsfähigkeit, in die elterliche Gewalt
+oder in die Fähigkeit, Vormund zu sein, sowie die Aufhebung des Verbotes, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben
+(Art. 77 bis 79 StGB sowie Art. 58 MStG);
 
 g.
 
@@ -413,19 +429,11 @@ die Tatsachen, die den Vollzug der Strafen oder Massnahmen betreffen:
 Ziffern 3 und 4 StGB,
 2. die Entscheide der zuständigen oder vollziehenden Behörde nach den
 Artikeln 38, 42 Ziffer 4, 43 Ziffer 4, 44 Ziffer 4, 45 Ziffern 2–4, 94,
-
-SR 321.0
-
-331
-
-Strafregister
-
-3.
-h.
-
 94bis, 95 Ziffern 4 und 5 und 100ter Ziffern 1 und 2 StGB sowie nach
 Artikel 31 MStG,
-die Begnadigung und die Amnestie;
+3. die Begnadigung und die Amnestie;
+
+h.
 
 die Gesuche von Strafjustizbehörden um Strafregisterauszug im Rahmen
 eines in der Schweiz hängigen Strafverfahrens wegen Verbrechen oder Vergehen.
@@ -436,11 +444,12 @@ Eintragung von Urteilen
 
 1 Bei der Eintragung von Urteilen sind die Hauptstrafen, die Nebenstrafen (Art. 51,
 
-53–56 StGB sowie Art. 36–38 und 40 MStG15), die sichernden Massnahmen
+53–56 StGB sowie Art. 36–38 und 40 MStG19), die sichernden Massnahmen
 (Art. 42–44 StGB) und die Massnahme nach Artikel 100bis StGB aufzunehmen.
-2
 
-Umfasst die Verurteilung auch nicht eintragungspflichtige Übertretungen nach
+2 Umfasst
+
+die Verurteilung auch nicht eintragungspflichtige Übertretungen nach
 Bundesrecht, so sind diese ebenfalls einzutragen.
 Art. 11
 
@@ -451,8 +460,20 @@ Eintragungen über Jugendliche
 oder Vergehen verhängten Massnahmen und Strafen, mit Ausnahme des Verweises,
 der Verpflichtung zu einer Arbeitsleistung und der Busse. Die wegen Vergehen
 erfolgten Eintragungen sind sofort zu löschen (Art. 361 StGB).
+
 2 Der Aufschub der Anordnung einer Strafe oder Massnahme nach Artikel 97 StGB
+
 ist nicht einzutragen.
+
+19
+
+6
+
+SR 321.0
+
+331
+
+Automatisierte
 
 Art. 12
 
@@ -460,11 +481,6 @@ Ausgeschlossene Eintragungen
 
 In das Register dürfen nicht eingetragen werden:
 a.
-
-15
-16
-
-6
 
 die Verurteilungen, bei denen von der Bestrafung abgesehen oder Umgang
 genommen worden ist;
@@ -484,7 +500,7 @@ die Umwandlung der Bussen in Haft;
 
 e.
 
-die gestützt auf das MStG16 oder andere militärstrafrechtliche Erlasse ausgesprochenen Disziplinarstrafen sowie die Verpflichtung zu einer Arbeitsleistung (Art. 226 MStG);
+die gestützt auf das MStG20 oder andere militärstrafrechtliche Erlasse ausgesprochenen Disziplinarstrafen sowie die Verpflichtung zu einer Arbeitsleistung (Art. 226 MStG);
 
 f.
 
@@ -494,37 +510,28 @@ g.
 
 die Kosten.
 
-SR 321.0
-SR 321.0
-
-331
-
-Automatisierte
-
 Art. 13
 
 Mitteilung von Urteilen gegen ausländische Staatsangehörige
 
 1 Das Bundesamt teilt Verurteilungen und nachträgliche Entscheide gegen auslän-
 
-dische Staatsangehörige dem Heimatstaat gestützt auf das Europäische Übereinkommen vom 20. April 195917 über die Rechtshilfe in Strafsachen und die bestehenden Staatsverträge mit. In Zweifelsfällen entscheidet das Eidgenössische Justiz- und
+dische Staatsangehörige dem Heimatstaat gestützt auf das Europäische Übereinkommen vom 20. April 195921 über die Rechtshilfe in Strafsachen und die bestehenden Staatsverträge mit. In Zweifelsfällen entscheidet das Eidgenössische Justiz- und
 Polizeidepartement (Departement). Es kann überdies allgemeine Weisungen über die
 Mitteilungen an Behörden des Auslandes erlassen.
 2 Ist der Heimatstaat einer verurteilten Person nicht bekannt, so werden das Urteil
-
 und die nachträglichen Entscheide lediglich im Register eingetragen.
+
 Art. 14
 
 Entfernung der Eintragungen
 
 Die Eintragungen über folgende Personen, Verurteilungen oder hängige Strafverfahren werden aus dem Register entfernt:
-
-17
-18
-
-7
-
 a.
+
+20
+21
+22
 
 Personen, deren Ableben von einer Behörde gemeldet wird;
 
@@ -536,15 +543,24 @@ c.
 
 Verurteilungen zu einer Freiheitsstrafe bis zu drei Monaten oder zu einer
 Busse: ein Jahr nach der Löschung nach den Artikeln 80 und 99 StGB oder
-Artikel 59 MStG18;
+Artikel 59 MStG22;
 
 d.
 
 Verurteilungen zu einer bedingten Freiheitsstrafe bis zu drei Monaten: fünf
 Jahre nach Ablauf der Probezeit; solche zwischen über 3 und 18 Monaten:
 zehn Jahre nach Ablauf der Probezeit, vorausgesetzt der Eintrag wurde auf
-Grund von Artikel 41 Ziffer 4 oder Artikel 96 StGB oder von Artikel 32
-Ziffer 4 MStG gelöscht;
+Grund von Artikel 41 Ziffer 4 oder Artikel 96 StGB oder von Artikel 32 Ziffer 4 MStG gelöscht;
+
+SR 321.0
+SR 0.351.1
+SR 321.0
+
+7
+
+331
+
+Strafregister
 
 e.
 
@@ -568,13 +584,6 @@ Gesuche von Strafjustizbehörden um Strafregisterauszug im Rahmen eines
 hängigen Strafverfahrens: zwei Jahre nach der Registrierung oder wenn das
 Verfahren eingestellt oder wenn auf einen Freispruch oder auf ein nicht eintragungspflichtiges Urteil erkannt wurde.
 
-SR 0.351.1
-SR 321.0
-
-331
-
-Strafregister
-
 Art. 15
 
 Löschung ausländischer Urteile
@@ -582,9 +591,9 @@ Löschung ausländischer Urteile
 1 Die Kantone bezeichnen eine Behörde, die über die Löschung von Urteilen auslän-
 
 discher Gerichte, welche ihre Kantonsbürger und -bürgerinnen betreffen, entscheidet.
-2
+2 Die
 
-Die Behörde hat bei ihrem Entscheid die Bestimmungen des StGB über die
+Behörde hat bei ihrem Entscheid die Bestimmungen des StGB über die
 Löschung sinngemäss anzuwenden.
 
 3. Abschnitt: Daten und Datenbearbeitung
@@ -593,6 +602,8 @@ Art. 16
 Daten
 
 1 Der Datensatz über Personen (Personaliensatz) enthält folgende Daten:
+
+8
 
 a.
 
@@ -642,6 +653,10 @@ l.
 
 Angabe, ob pendente Anfrage an ausländisches Strafregister;
 
+Automatisierte
+
+331
+
 m. Aufenthaltsstatus ausländischer Staatsangehöriger;
 n.
 
@@ -660,9 +675,6 @@ Geburtsdatum.
 3 Der Datensatz über Gesuche von Strafjustizbehörden um Registerauszug im Rah-
 
 men eines in der Schweiz hängigen Strafverfahrens enthält folgende Daten:
-
-8
-
 a.
 
 Nummer des Personaliensatzes;
@@ -682,10 +694,6 @@ das von der ersuchenden Behörde verwendete Referenzzeichen;
 e.
 
 Beschuldigung.
-
-Automatisierte
-
-331
 
 4 Der Datensatz über Verurteilungen enthält folgende Daten:
 
@@ -768,6 +776,11 @@ Nummer des Entscheids (fortlaufende Systemnummer);
 b.
 
 Entscheid-, Eröffnungsdatum;
+9
+
+331
+
+Strafregister
 
 c.
 
@@ -812,12 +825,6 @@ Begnadigung;
 m. nachträgliche Strafe nach Artikel 100ter StGB.
 6 Der Datensatz über Ersuchen an ausländische Strafregister enthält folgende Daten:
 
-9
-
-331
-
-Strafregister
-
 a.
 
 Grund des Ersuchens;
@@ -838,9 +845,10 @@ Art. 17
 
 Zweckbindung der Datenbearbeitung
 
-1 Die Behörden sind zu derjenigen Datenbearbeitung berechtigt, die sie zur Erfüllung
+1 Die Behörden sind zu derjenigen Datenbearbeitung berechtigt, die sie zur Erfül-
 
-ihrer gesetzlichen Aufgaben benötigen.
+lung ihrer gesetzlichen Aufgaben benötigen.
+
 2 Die Berechtigung zur Bearbeitung der Daten wird im Anhang geregelt.
 
 4. Abschnitt: Melde- und Eintragungspflicht
@@ -857,19 +865,25 @@ Melde- und Eintragungspflicht der kantonalen Behörden
 Die zuständigen kantonalen Behörden tragen die Meldungen aus ihrem Kanton ins
 Register ein oder senden diese zur Eintragung an ihre kantonale Koordinationsstelle.
 Art. 20
+1 Das
 
 Meldepflicht der Behörden des Bundes und des Auslandes
 
-1 Das Bundesstrafgericht und die Verwaltungsbehörden des Bundes senden ihre
-
+Bundesstrafgericht und die Verwaltungsbehörden des Bundes senden ihre
 Meldungen zur Eintragung ins Register an das Bundesamt.
-2 Die Militärgerichte senden ihre Meldungen zur Eintragung ins Register an die
 
+10
+
+331
+
+Automatisierte
+
+2 Die Militärgerichte senden ihre Meldungen zur Eintragung ins Register an die
 zuständige Stelle der Militärjustiz. Das Oberauditorat regelt die Einzelheiten.
 3 Meldungen über Verurteilungen von schweizerischen Staatsangehörigen im Aus-
 
 land werden dem Bundesamt nach dem Europäischen Übereinkommen vom
-20. April 195919 über die Rechtshilfe in Strafsachen und nach den bestehenden
+20. April 195923 über die Rechtshilfe in Strafsachen und nach den bestehenden
 Staatsverträgen zur Eintragung mitgeteilt.
 Art. 21
 
@@ -879,37 +893,26 @@ Ergeben sich der eintragenden Behörde Zweifel über die Richtigkeit der Angaben
 oder sind diese unvollständig, so sendet sie die Urteilsmeldung zur Nachprüfung an
 die meldende Behörde zurück oder beschafft sich durch Nachfragen die nötigen
 Ergänzungen.
-
-19
-
-10
-
-SR 0.351.1
-
-331
-
-Automatisierte
-
 Art. 22
 
 Meldung über die Nichtbewährung
 
-1 Stellt die eintragende Behörde bei der Urteilseintragung fest,
+1 Stellt
 
-dass gegen eine
+die eintragende Behörde bei der Urteilseintragung fest, dass gegen eine
 bereits im Register eingetragene verurteilte Person, welcher der bedingte Strafvollzug gewährt worden ist, für eine während der Probezeit begangene Übertretung Haft
 ausgesprochen worden ist, so meldet sie die Nichtbewährung dem Gericht, das den
 bedingten Strafvollzug angeordnet hat (Art. 41 Ziff. 3 Abs. 3 Satz 2 StGB). Bei
 Militärgerichtsurteilen ist die Nichtbewährung dem Oberauditorat zu melden.
-2
+2 Handelt es sich um eine im Ausland erfolgte, nach dem StGB oder dieser Verord-
 
-Handelt es sich um eine im Ausland erfolgte, nach dem StGB oder dieser
-Verordnung eintragungspflichtige Verurteilung zu einer Freiheitsstrafe, so erfolgt
-die Meldung nach Absatz 1 durch das Bundesamt.
+nung eintragungspflichtige Verurteilung zu einer Freiheitsstrafe, so erfolgt die
+Meldung nach Absatz 1 durch das Bundesamt.
+
 3 Die eintragende Behörde meldet die Nichtbewährung einer nach den Artikeln 38
 
 Ziffer 4, 45 Ziffer 3, 94 Ziffer 2, 94bis, 95 Ziffer 5 oder 100ter Ziffer 1 StGB sowie
-nach Artikel 31 Ziffer 4 MStG20 bedingt oder probeweise entlassenen Person der
+nach Artikel 31 Ziffer 4 MStG24 bedingt oder probeweise entlassenen Person der
 zuständigen Behörde. Bei bedingter Begnadigung meldet sie die Verurteilung wegen
 einer während der Probezeit begangenen strafbaren Handlung der zuständigen
 Begnadigungsbehörde.
@@ -918,6 +921,18 @@ Art. 23
 Auskunftspflicht der Zivilstandsämter und Einwohnerkontrollen
 
 Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den zur Bearbeitung von Daten im Register berechtigten Behörden zur Feststellung der zu bearbeitenden Personalien kostenlos Auskunft zu geben.
+
+23
+24
+
+SR 0.351.1
+SR 321.0
+
+11
+
+331
+
+Strafregister
 
 5. Abschnitt: Auszüge aus dem Register
 Art. 24
@@ -933,22 +948,14 @@ Abgabe an Privatpersonen
 1 Die Abgabe von Auszügen an Privatpersonen erfolgt ausschliesslich durch das
 
 Bundesamt.
+
 2 Jede Privatperson hat das Recht, sich einen Registerauszug über sich ausstellen zu
 
 lassen. Sie hat sich über ihre Identität auszuweisen.
+
 3 Auszüge über Dritte dürfen nur mit deren schriftlicher Einwilligung an Privatper-
 
 sonen abgegeben werden.
-
-20
-
-11
-
-SR 321.0
-
-331
-
-Strafregister
 
 4 In den Auszügen an Privatpersonen sind die gelöschten Einträge und die regis-
 
@@ -966,14 +973,25 @@ Gebühren für Registerauszüge an Privatpersonen
 Art. 27
 1 Jede Person kann beim Bundesamt den vollständigen sie betreffenden Eintrag ein-
 
-sehen; vorbehalten bleibt Artikel 9 des Bundesgesetzes vom 19. Juni 199221 über
+sehen; vorbehalten bleibt Artikel 9 des Bundesgesetzes vom 19. Juni 199225 über
 den Datenschutz.
 2 Sie hat sich über ihre Identität auszuweisen und ein schriftliches Gesuch einzurei-
 
 chen.
+
 3 Die Auskunft wird mündlich erteilt. Es darf kein Schriftstück mit den Einträgen
 
 ausgehändigt werden.
+
+25
+
+12
+
+SR 235.1
+
+331
+
+Automatisierte
 
 7. Abschnitt: Kostenaufteilung und technische Anforderungen
 Art. 28
@@ -983,9 +1001,8 @@ Aufteilung der Kosten zwischen Bund und Kantonen
 1 Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen zu
 
 einem zentralen Anschlusspunkt (Hauptverteiler) am Kantonshauptort.
-2 Die Kantone übernehmen die Installations- und Betriebskosten für die Feinvertei-
 
-lung innerhalb der Kantone.
+2 Die Kantone übernehmen die Installations- und Betriebskosten für die Feinverteilung innerhalb der Kantone.
 3 Die Kantone und die anderen am automatisierten Strafregister angeschlossenen
 
 Behörden übernehmen die Anschaffungs- und Betriebskosten ihrer Geräte.
@@ -996,17 +1013,8 @@ Technische Anforderungen
 1 Die Datenstationen der Kantone müssen den technischen Vorschriften für Compu-
 
 teranlagen des Bundes entsprechen.
+
 2 Das Rechenzentrum des Departements legt die Einzelheiten fest.
-
-21
-
-12
-
-SR 235.1
-
-331
-
-Automatisierte
 
 8. Abschnitt: Forschung, Planung und Statistik
 Art. 30
@@ -1015,7 +1023,7 @@ Grundsatz
 
 Die Bearbeitung von Personendaten aus dem Register zu Zwecken der Forschung,
 Planung und Statistik richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni
-199222 über den Datenschutz.
+199226 über den Datenschutz.
 Art. 31
 
 Datenbekanntgabe an das Bundesamt für Statistik
@@ -1034,12 +1042,25 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 21. Dezember 197323 über das Strafregister wird aufgehoben.
+Die Verordnung vom 21. Dezember 197327 über das Strafregister wird aufgehoben.
+
+26
+27
+
+SR 235.1
+[AS 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565]
+
+13
+
+331
+
+Strafregister
+
 Art. 34
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Oktober 197624 über die Zulassung von Personen und
+Die Verordnung vom 27. Oktober 197628 über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr wird wie folgt geändert:
 Art. 123 Abs. 1 Bst. c
 Aufgehoben
@@ -1049,19 +1070,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-22
-23
-24
-
-13
-
-SR 235.1
-[AS 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565]
-SR 741.51
+28
 
 14
 
-25
+SR 741.51
+
+15
+
+29
 
 MJ
 
@@ -1073,18 +1090,12 @@ UGPA
 
 BFF
 
-BFA
+IMES
 
 AIOS
 
-A
-A
-A
-A
-A
-A
-A
-A
+ZIVI
+
 A
 
 A
@@ -1098,6 +1109,36 @@ A
 A
 
 A
+A
+
+A
+
+E
+E
+E
+E
+
+E
+E
+
+E
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
 A
 
 A
@@ -1126,12 +1167,6 @@ A
 A
 A
 A
-A
-
-A
-
-Bereinigt gemäss Ziff. II der V vom 4. Dez. 2000 (AS 2000 2964).
-
 A
 
 A
@@ -1212,6 +1247,21 @@ A
 A
 
 A
+–
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
 A
 
 E
@@ -1228,7 +1278,7 @@ A
 
 SJ
 
-BFABÜR
+IMESBÜR
 
 BJSR
 
@@ -1238,27 +1288,22 @@ Kantone
 
 Bund
 
+Fassung gemäss Anhang Ziff. 1 der V vom 5. Dez. 2003 über das Verfahren der Zulassung zum Zivildienst (SR 824.016).
+
 1. Personaliensatz
-Nummer des PersonalienA
-satzes (fortlaufende Systemnummer)
-Name, Geburtsname, Vorname E
+Nummer des Personaliensatzes
+(fortlaufende Systemnummer)
+Name, Geburtsname, Vorname
 Geburtsdatum, -ort, -land
-E
 Geschlecht
-E
-Heimatort, StaatsE
-angehörigkeit
+Heimatort, Staatsangehörigkeit
 Eltern
-E
 Zivilstand, Ehepartner oder
-E
 Ehepartnerin
-Adresse, Wohnort unbekannt, E
+Adresse, Wohnort unbekannt,
 ohne festen Wohnsitz
 Angabe, ob Urteil
-A
 Angabe, ob hängiges
-A
 Strafverfahren
 
 Datenfeldnamen
@@ -1268,7 +1313,7 @@ E = Eintragung (Ersteintragung oder Mutation)
 
 Berechtigung zur Bearbeitung von Registerdaten
 
-Strafregister
+Automatisierte
 
 A
 A
@@ -1319,8 +1364,6 @@ A
 
 A
 
-FREPO
-
 A
 –
 
@@ -1336,9 +1379,10 @@ A
 
 A
 
-SVA
+FREPO SVA
 
-Anhang (Art. 17 Abs. 2) 25
+Anhang29
+(Art. 17 Abs. 2)
 
 331
 
@@ -1352,9 +1396,11 @@ UGPA
 
 BFF
 
-BFA
+IMES
 
 AIOS
+
+ZIVI
 
 A
 
@@ -1462,52 +1508,24 @@ A
 
 –
 
-E
-E
-
 A
-
-E
+A
 
 A
 
 –
 
-15
+–
+
+–
+
+16
 
 4. Verurteilungen
 Nummer des Urteils
-A
 (fortlaufende Systemnummer)
-Urteils- und Eröffnungsdatum E
+Urteils- und Eröffnungsdatum
 und verurteilende Behörde
-A
-A
-
-A
-
-A
-
-E
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -1516,6 +1534,37 @@ A
 A
 
 E
+
+A
+
+A
+E
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -1530,7 +1579,7 @@ A
 A
 –
 –
-A
+–
 Datum der Auskunft
 A
 A
@@ -1542,7 +1591,7 @@ A
 A
 –
 –
-E
+–
 Ersuchende Behörde
 A
 A
@@ -1554,7 +1603,7 @@ A
 A
 –
 –
-E
+–
 Das von der ersuchenden
 A
 A
@@ -1566,7 +1615,7 @@ A
 A
 –
 –
-E
+–
 Behörde verwendete Referenzzeichen
 Beschuldigung
 A
@@ -1579,7 +1628,7 @@ A
 A
 –
 –
-E
+–
 
 A
 A
@@ -1588,17 +1637,61 @@ A
 
 E
 
+E
+
+A
+
+A
+
+A
+
+E
+A
+
+A
+A
+A
+A
+
+E
+E
+
+A
+
+A
+
+A
+
+–
+
+SV
+
+A
+E
+E
+E
+
+E
+E
+
+A
+
+E
+
+A
+
+–
+
+Kantone
+IMESBÜR
+
 SJ
-
-BFABÜR
-
-BJSR
 
 BAPIP
 
-Kantone
-
 Bund
+
+BJSR
 
 Angabe, ob Bearbeitungsvermerk
 Angabe, ob pendentes
@@ -1609,776 +1702,102 @@ Mutationsdatum
 
 Datenfeldnamen
 
-Automatisierte
-
-A
-
-E
-
-A
-
-E
-
-A
-A
-
-A
-E
-E
-E
-
-E
-E
-
-A
-
-E
-
-A
-
-–
-
-KOST
-
-A
-A
-A
-A
-
-E
-E
-
-A
-
-A
-
-A
-
-–
-
-SV
-
-A
-
-A
-
-–
-
-–
-–
-–
-–
-
-A
-A
-
-A
-
-A
-
-A
-
-–
-
-FREPO
-
-A
-
-A
-
-–
-
-–
-–
-–
-–
-
-A
-A
-
-A
-
-–
-
-–
-
-–
-
-SVA
-
-331
-
-16
-
-MJ
-
-BA
-
-BUPO
-
-UGPA
-
-BFF
-
-BFA
-
-AIOS
-
-A
-A
-A
-A
-A
-A
-–
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-–
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-E
-E
-E
-E
-E
-E
-
-E
-
-E
-E
-E
-
-E
-
-E
-E
-
-E
-
-E
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-–
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-–
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-–
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-–
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-–
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-–
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-E
-E
-E
-E
-E
-E
-
-E
-
-E
-E
-E
-
-E
-
-A
-E
-
-E
-
-E
-
-SJ
-
-BFABÜR
-
-BJSR
-
-BAPIP
-
-Kantone
-
-Bund
-
-Datum des vorinstanzlichen
-E
-Urteils und vorinstanzliche
-Behörde
-Das von der urteilenden
-E
-Behörde verwendete
-Referenzzeichen
-Vollzugskanton
-E
-In Anwesenheit,
-E
-in contumaciam, Strafmandat
-Einsatz-, Zusatz-,
-E
-Teilzusatzurteil
-Tatart, -form
-E
-Alkoholgewichtspromille
-E
-Begehungsdatum
-E
-(Datum oder Zeitraum)
-Art und Dauer der HauptE
-strafe
-Bussenbetrag, –währung
-E
-Dauer der Probezeit
-E
-Massnahme
-E
-Dauer der Untersuchungshaft E
-Angabe, ob Weisung
-E
-Art und Dauer der NebenE
-strafe, bedingt oder unbedingt
-
-Datenfeldnamen
-
 Strafregister
 
-A
-A
-A
-A
-A
-A
+E
 
 A
 
+E
+
 A
+E
+E
+E
+
+E
+E
+
+A
+
+E
+
+A
+
 –
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-SV
-
-E
-E
-E
-E
-E
-E
-
-E
-
-E
-E
-E
-
-E
-
-A
-E
-
-E
-
-E
 
 KOST
 
 A
-A
-A
-A
-A
-A
 
 A
 
-A
 –
-A
 
-A
-
-A
-A
-
-A
-
-A
-
-FREPO
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
 –
+–
+–
+–
+
+A
 A
 
 A
 
 A
+
 A
+
+–
 
 A
 
 A
 
-SVA
+–
+
+–
+–
+–
+–
+
+A
+A
+
+A
+
+–
+
+–
+
+–
+
+FREPO SVA
 
 331
-
-E
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-6. Ersuchen an ausländische Strafregister
-Grund des Ersuchens
-E
-A
 
 17
 
-MJ
-
-BA
-
-BUPO
-
-UGPA
-
-BFF
-
-BFA
-
-AIOS
-
-E
-
-E
-E
-E
-E
-
-E
-E
-
-E
-
-E
-E
-E
-E
-
-E
-
-A
-
-E
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-E
-A
-E
-
-E
-E
-
-E
-
-E
-E
-E
-E
-
-E
-
-A
-
-E
-
-SJ
-
-BFABÜR
-
-BJSR
-
-BAPIP
-
-Kantone
-
-Bund
-
-5. Nachträgliche Entscheide
-Nummer des Entscheids
-A
-(fortlaufende Systemnummer)
-Entscheid- und EröffnungsE
-datum
-Entscheidbehörde
-E
-Entscheidtyp
-E
-Entlassungsdatum
-E
-Strafe vollzogen, nicht vollE
-zogen
-Landesverweisung vollzogen, E
-nicht vollzogen
+Datum des vorinstanzlichen
+Urteils und vorinstanzliche
+Behörde
+Das von der urteilenden
+Behörde verwendete Referenzzeichen
+Vollzugskanton
+In Anwesenheit,
+in contumaciam, Strafmandat
+Einsatz-, Zusatz-, Teilzusatzurteil
+Tatart, -form
+Alkoholgewichtspromille
+Begehungsdatum
+(Datum oder Zeitraum)
+Art und Dauer der Hauptstrafe
+Bussenbetrag, -währung
+Dauer der Probezeit
 Massnahme
-E
-Dauer der Probezeit, der
-E
-Schutzaufsicht
+Dauer der Untersuchungshaft
 Angabe, ob Weisung
-E
-Angerechnete Dauer
-E
-Begnadigung
-E
-Nachträgliche Strafe nach
-E
-Artikel 100ter StGB
-
+Art und Dauer der Nebenstrafe, bedingt oder unbedingt
 vollziehbar
 Strafzumessungsregeln
 
@@ -2386,24 +1805,340 @@ Datenfeldnamen
 
 Automatisierte
 
+MJ
+
+BA
+
+BUPO
+
+UGPA
+
+BFF
+
+IMES
+
+AIOS
+
+ZIVI
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+E
+
 E
 
 E
 E
+
+E
+
+E
+E
+E
+
+E
+
+E
+E
+E
+E
+E
+E
+
+E
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+E
+
+E
+E
+E
+E
+E
+E
+
+E
+
+E
+E
+E
+
+E
+
+E
+E
+
+E
+
+E
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+E
+
+E
+E
+E
+E
+E
+E
+
+E
+
+E
+E
+E
+
+E
+
 A
 E
 
 E
-E
 
 E
 
-E
-E
-E
-E
+Kantone
+IMESBÜR
 
-E
+SJ
+
+BAPIP
+
+Bund
+
+BJSR
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
 
 A
 
@@ -2417,13 +2152,11 @@ E
 E
 E
 E
-
 E
 E
 
 E
 
-E
 E
 E
 E
@@ -2431,23 +2164,18 @@ E
 E
 
 A
+E
+
+E
 
 E
 
 KOST
 
-E
-
-A
-A
-A
 A
 
 A
 A
-
-A
-
 A
 A
 A
@@ -2456,25 +2184,11 @@ A
 A
 
 A
-
-A
-
-FREPO
-
 –
-
-A
-A
-A
-A
-
-A
 A
 
 A
 
-A
-A
 A
 A
 
@@ -2484,31 +2198,101 @@ A
 
 A
 
-SVA
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+FREPO SVA
 
 331
 
 A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
 
 E
+E
+E
+E
+
+E
+
+E
+E
+
+E
+E
+E
+E
+
+6. Ersuchen an ausländische Strafregister
+Grund des Ersuchens
+E
+A
+Angabe, ob Haftsache
+E
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+E
+
+A
+
+A
 
 18
 
-BJ-SR:
-BAP-IP
-BFA-BÜR
 MJ
-BA
-BUPO
-UGPA
-BFF
-BFA
-AIOS
-SJ
-SV
-KOST
-FREPO
-SVA
 
 BA
 
@@ -2518,81 +2302,28 @@ UGPA
 
 BFF
 
-A
-
-A
-
-A
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-–
-
-–
-
-E
-
-E
-
-E
-
-Bundesamt für Justiz Strafregister
-Bundesamt für Polizei Interpol
-Bundesamt für Ausländer Bürgerrecht
-Militärjustiz
-Bundesanwaltschaft
-Bundespolizei
-Untergruppe Personelles der Armee
-Bundesamt für Flüchtlinge
-Bundesamt für Ausländer
-Abteilung Informations- und Objektsicherheit / Personensicherheitsprüfungen
-Kantonale Strafjustizbehörde
-Kantonale Strafvollzugsbehörde
-Kantonale Koordinationsstelle
-Kantonale Fremdenpolizei
-Kantonales Strassenverkehrsamt
-
-A
-
-E
-
-Ersuchende Behörde und
-Datum des Ersuchens
-Ersuchte ausländische
-Behörde
-
-A
-
-E
-
-Abkürzungen:
-
-MJ
-
-BFA
+IMES
 
 AIOS
 
+ZIVI
+
+E
 E
 
+E
+E
+E
+E
+
+E
+E
+
+E
+
+E
+E
+E
 E
 
 E
@@ -2600,34 +2331,422 @@ E
 A
 
 A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+–
+–
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
 
 A
 
 E
+E
 
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+E
+E
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+–
+–
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+E
 E
 
 E
+E
+A
+E
+
+E
+E
+
+E
+
+E
+E
+E
+E
+
+E
+
+A
+
+Kantone
+IMESBÜR
 
 SJ
-
-BFABÜR
-
-BJSR
 
 BAPIP
 
-Kantone
-
 Bund
 
-Angabe, ob Haftsache
+BJSR
+
+A
+
+5. Nachträgliche Entscheide
+Nummer des Entscheids
+(fortlaufende Systemnummer)
+Entscheid- und Eröffnungsdatum
+Entscheidbehörde
+Entscheidtyp
+Entlassungsdatum
+Strafe vollzogen, nicht vollzogen
+Landesverweisung vollzogen,
+nicht vollzogen
+Massnahme
+Dauer der Probezeit, der
+Schutzaufsicht
+Angabe, ob Weisung
+Angerechnete Dauer
+Begnadigung
+Nachträgliche Strafe nach
+Artikel 100ter StGB
 
 Datenfeldnamen
 
 Strafregister
 
 E
+E
+
+E
+E
+A
+E
+
+E
+E
+
+E
+
+E
+E
+E
+E
+
+E
+
+A
+
+SV
+
+E
+E
+
+E
+E
+E
+E
+
+E
+E
+
+E
+
+E
+E
+E
+E
+
+E
+
+A
+
+KOST
+
+E
+E
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+–
+–
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+FREPO SVA
+
+331
+
+MJ
+
+BA
+
+BUPO
+
+UGPA
+
+BFF
+
+19
+
+IMES
+
+AIOS
+
+ZIVI
+
+A
+
+A
+
+E
+
+E
+
+A
+
+A
+E
+
+E
+A
+
+A
+A
+
+A
+–
+
+–
+E
+
+E
+E
+
+E
+A
+
+A
+–
+
+–
+E
+
+E
+
+Kantone
+IMESBÜR
+
+SJ
+
+BAPIP
+
+Bund
+
+BJSR
+
+Abkürzungen:
+AIOS
+Abteilung Informations- und Objektsicherheit / Personensicherheitsprüfungen
+BA
+Bundesanwaltschaft
+BAP-IP
+Bundesamt für Polizei Interpol
+BFF
+Bundesamt für Flüchtlinge
+BJ-SR:
+Bundesamt für Justiz Strafregister
+BUPO
+Bundespolizei
+FREPO
+Kantonale Fremdenpolizei
+IMES
+Bundesamt für Zuwanderung, Integration und Auswanderung
+IMES-BÜR Bundesamt für Zuwanderung, Integration und Auswanderung Bürgerrecht
+KOST
+Kantonale Koordinationsstelle
+MJ
+Militärjustiz
+SJ
+Kantonale Strafjustizbehörde
+SV
+Kantonale Strafvollzugsbehörde
+SVA
+Kantonales Strassenverkehrsamt
+UGPA
+Untergruppe Personelles der Armee
+ZIVI
+Vollzugsstelle für den Zivildienst
+
+Ersuchende Behörde und
+Datum des Ersuchens
+Ersuchte ausländische
+Behörde
+
+Datenfeldnamen
+
+Automatisierte
 
 E
 
@@ -2639,24 +2758,22 @@ E
 
 E
 
-E
-
 KOST
 
 E
 
 E
 
-E
-
-FREPO
-
 –
 
 –
 
-–
-
-SVA
+FREPO SVA
 
 331
+
+Strafregister
+
+331
+
+20
