@@ -3,17 +3,17 @@ jurisdiction: "LU"
 number: "826"
 title: "Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana"
 lang: "de"
-version: "1986-10-01"
-source: "https://www.lexfind.ch/tolv/58836/de"
+version: "1995-07-01"
+source: "https://www.lexfind.ch/tolv/58837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11125"
 format: "pdf"
 ---
 
-Reglement
-für die Aufsichtskommission der Luzerner Höhenklinik Montana
+Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana
 vom 26. August 1986 *
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 63 des Gesundheitsgesetzes vom 29. Juni 1981 1,
+gestützt auf § 63 des Gesundheitsgesetzes vom 29. Juni 1981 1 ,
 auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
@@ -23,62 +23,40 @@ I. Organisation
 
 Aufsichtskommission
 
-1
+1 Die Aufsichtskommission der Luzerner Höhenklinik Montana besteht aus 7 bis 9 Mitgliedern.
 
-Die Aufsichtskommission der Luzerner Höhenklinik Montana besteht aus 7 bis 9 Mitgliedern.
+2 Der Aufsichtskommission müssen drei Ärzte angehören.
 
-2
+3 Präsident ist von Amtes wegen der Vorsteher des Gesundheits- und Sozialdepartementes 1a .
 
-Der Aufsichtskommission müssen drei Ärzte angehören.
-
-3
-
-Präsident ist von Amtes wegen der Vorsteher des Sanitätsdepartementes.
-
-4
-
-Der Protokollführer wird vom Sanitätsdepartement bestimmt.
+4 Der Protokollführer wird vom Gesundheits- und Sozialdepartement 1a bestimmt.
 
 §2
-1
 
 Wahl der Aufsichtskommission
 
-Die Aufsichtskommission wird vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt.
+1 Die Aufsichtskommission wird vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt.
 
-Die Ärztegesellschaft des Kantons Luzern und die Luzerner Asthma- und Tuberkulose-Liga haben das
+2 Die Ärztegesellschaft des Kantons Luzern und die Luzerner Asthma- und Tuberkulose-Liga haben das
+
 Recht, je ein Mitglied vorzuschlagen.
-2
-
 §3
 
 Ärztliche Aufsichtskommission
 
-1
+1 Die Ärzte der Aufsichtskommission bilden die ärztliche Aufsichtskommission.
 
-Die Ärzte der Aufsichtskommission bilden die ärztliche Aufsichtskommission.
-
-2
-
-Sie wählt aus ihrer Mitte einen Vorsitzenden.
+2 Sie wählt aus ihrer Mitte einen Vorsitzenden.
 
 §4
 
 Subkommissionen
 
-1
+1 Die Aufsichtskommission bestellt aus ihrer Mitte eine Subkommission für Beschwerdeangelegenheiten.
 
-Die Aufsichtskommission bestellt aus ihrer Mitte eine Subkommission für Beschwerdeangelegenheiten.
+2 Die Aufsichtskommission kann weitere Subkommissionen für besondere Aufgaben einsetzen.
 
-2
-
-Die Aufsichtskommission kann weitere Subkommissionen für besondere Aufgaben einsetzen.
-
-3
-
-3
-
-Die Subkommissionen wählen aus ihrer Mitte einen Vorsitzenden.
+3 Die Subkommissionen wählen aus ihrer Mitte einen Vorsitzenden.
 
 II. Aufgaben der Aufsichtskommission und Verfahren
 §5
@@ -96,34 +74,25 @@ c.
 begutachtet Entwürfe von Verordnungen und Reglementen,
 
 d. begutachtet Vorschläge für Neubauten und grössere Umbauten.
-
 §6
 
 Verfahren
 
-Die Aufsichtskommission tritt auf Einladung des Präsidenten zusammen. Sie ist vom Präsidenten
+1 Die Aufsichtskommission tritt auf Einladung des Präsidenten zusammen. Sie ist vom Präsidenten
+
 einzuberufen, wenn mindestens drei Mitglieder es verlangen.
-1
 
-2
+2 Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
 
-Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+3 Bei Abstimmungen entscheidet das einfache Mehr.
 
-3
+4 Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Präsident.
 
-Bei Abstimmungen entscheidet das einfache Mehr.
+5 Der Chefarzt, der Verwaltungsdirektor und die Leiterin des Pflegedienstes wohnen den Sitzungen der
 
-4
-
-Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Präsident.
-
-Der Chefarzt, der Verwaltungsdirektor und die Leiterin des Pflegedienstes wohnen den Sitzungen der
 Aufsichtskommission mit beratender Stimme bei und erstatten Bericht.
-5
 
-6
-
-Die Aufsichtskommission kann nach Bedarf weitere Berater zuziehen.
+6 Die Aufsichtskommission kann nach Bedarf weitere Berater zuziehen.
 
 III. Aufgaben der ärztlichen Aufsichtskommission und Verfahren
 §7
@@ -131,90 +100,72 @@ III. Aufgaben der ärztlichen Aufsichtskommission und Verfahren
 Aufgaben
 
 Die ärztliche Aufsichtskommission
+
 a.
 
 beaufsichtigt die ärztliche Betreuung der Patienten,
 
-b. nimmt Stellung zu allen wichtigen Fragen des ärztlichen Dienstes sowie zu den Wahlen des Chef- und des Oberarztes,
+b. nimmt Stellung zu allen wichtigen Fragen des ärztlichen Dienstes sowie zu den Wahlen des Chef- und
+des Oberarztes,
 c.
-
-§8
 
 entscheidet über Beschwerden, welche die ärztliche Behandlung von Patienten betreffen.
 
+§8
+
 Verfahren
 
-Die ärztliche Aufsichtskommission versammelt sich auf Einladung ihres Vorsitzenden. Sie ist vom
+1 Die ärztliche Aufsichtskommission versammelt sich auf Einladung ihres Vorsitzenden. Sie ist vom
+
 Vorsitzenden einzuberufen, wenn mindestens zwei Mitglieder es verlangen.
-1
 
-2
+2 Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
 
-Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+3 Bei Abstimmungen entscheidet das einfache Mehr.
 
-3
+4 Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
 
-Bei Abstimmungen entscheidet das einfache Mehr.
-
-4
-
-Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
-
-5
-
-Die ärztliche Aufsichtskommission kann nach Bedarf Berater zuziehen.
+5 Die ärztliche Aufsichtskommission kann nach Bedarf Berater zuziehen.
 
 IV. Aufgaben der Subkommission für Beschwerdeangelegenheiten und Verfahren der Subkommissionen
 §9
 
 Aufgaben
 
-Die Subkommission für Beschwerdeangelegenheiten behandelt Beschwerden der Patienten, soweit nicht die ärztliche Aufsichtskommission
-zuständig ist.
-
+Die Subkommission für Beschwerdeangelegenheiten behandelt Beschwerden der Patienten, soweit nicht die
+ärztliche Aufsichtskommission zuständig ist.
 § 10
 
 Verfahren
 
-Die Subkommissionen versammeln sich auf Einladung ihres Vorsitzenden. Sie sind einzuberufen, wenn
+1 Die Subkommissionen versammeln sich auf Einladung ihres Vorsitzenden. Sie sind einzuberufen, wenn
+
 mindestens zwei Mitglieder es verlangen.
-1
 
-2
+2 Sie sind bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
 
-Sie sind bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+3 Bei Abstimmungen entscheidet das einfache Mehr.
 
-3
+4 Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
 
-Bei Abstimmungen entscheidet das einfache Mehr.
-
-4
-
-Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
-
-5
-
-Die Subkommissionen können nach Bedarf Berater zuziehen.
+5 Die Subkommissionen können nach Bedarf Berater zuziehen.
 
 V. Gemeinsame Bestimmungen
 § 11
 
 Vergütung
 
-Die Vergütung der Mitglieder der Aufsichtskommission richtet sich nach der Verordnung über die Vergütungen an die Mitglieder staatlicher
-Kommissionen vom 9. Mai 1986 2.
-
+Die Vergütung der Mitglieder der Aufsichtskommission richtet sich nach der Verordnung über die
+Vergütungen an die Mitglieder staatlicher Kommissionen vom 9. Mai 1986 2 .
 § 12
 
 Aufsichtsbeschwerde
 
-Gegen die Kommissionen und ihre Mitglieder kann beim Regierungsrat Aufsichtsbeschwerde geführt
+1 Gegen die Kommissionen und ihre Mitglieder kann beim Regierungsrat Aufsichtsbeschwerde geführt
+
 werden.
-1
 
-2
-
-Die Vorschriften des Verwaltungsrechtspflegegesetzes 3 über die Aufsichtsbeschwerde finden sinngemäss
+2 Die Vorschriften des Verwaltungsrechtspflegegesetzes 3 über die Aufsichtsbeschwerde finden sinngemäss
 
 Anwendung.
 
@@ -223,8 +174,8 @@ VI. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Das Reglement über die Aufsichtskommission des Luzerner Sanatoriums in Montana vom 6. August 1956 4 wird aufgehoben.
-
+Das Reglement über die Aufsichtskommission des Luzerner Sanatoriums in Montana vom 6. August 1956 4
+wird aufgehoben.
 § 14
 
 Inkrafttreten
@@ -239,6 +190,7 @@ Der Staatsschreiber: Schwegler
 
 * G 1986 141
 1 SRL Nr. 800
+1a Departementsbezeichnung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 2 SRL Nr. 90
 3 SRL Nr. 40
 4 V XV 283
