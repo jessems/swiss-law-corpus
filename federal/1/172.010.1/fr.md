@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20010201-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 13 février 2001)
+du 25 novembre 1998 (Etat le 11 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation du
@@ -74,8 +74,7 @@ Propositions, discussions et notes d’information
 positions écrites et après la conclusion de la procédure de co-rapport (art. 5).
 2 Les membres du Conseil fédéral ont le droit de proposition; le chancelier de la
 
-Confédération dispose du même droit pour les affaires relatives à la Chancellerie
-fédérale.
+Confédération dispose du même droit pour les affaires relatives à la Chancellerie fédérale.
 3 Les autres autorités ou organes qui sont habilités par la législation fédérale à sou-
 
 mettre des affaires ou des propositions au Conseil fédéral doivent le faire par
@@ -302,8 +301,7 @@ de la dimension interdisciplinaire des affaires.
 
 Art. 13
 
-Attribution des compétences décisionnelles dans l’administration
-fédérale centrale
+Attribution des compétences décisionnelles dans l’administration fédérale centrale
 (Art. 47, al. 1, LOGA)
 
 1 La compétence décisionnelle selon l’art. 47, al. 1, LOGA est attribuée en fonction
@@ -591,20 +589,20 @@ Contrôle des tâches de la Confédération
 (Art. 5 LOGA)
 
 1
-Les unités administratives examinent périodiquement et systématiquement leurs
-tâches, leurs prestations, leurs procédures et leur organisation en appliquant le critère de la nécessité et les principes fixés aux art. 11 et 12; elles pourvoient le cas
-échéant aux adaptions et aux suppressions qui s’imposent.
+Les unités administratives examinent périodiquement et systématiquement leurs tâches, leurs prestations, leurs procédures et leur organisation en appliquant le critère
+de la nécessité et les principes fixés aux art. 11 et 12; elles pourvoient le cas échéant
+aux adaptions et aux suppressions qui s’imposent.
 2
 
 En ce qui concerne le contrôle des tâches importantes de la Confédération, la
-Chancellerie fédérale soumet pour approbation au Conseil fédéral un programme
-9
+Chancellerie fédérale soumet pour approbation au Conseil fédéral un programme ba9
 
 172.010.1
 
 Organisation de l'administration fédérale
 
-basé sur les propositions des départements. Elle adresse au Conseil fédéral un rapport qui récapitule les résultats de ce contrôle.
+sé sur les propositions des départements. Elle adresse au Conseil fédéral un rapport
+qui récapitule les résultats de ce contrôle.
 3
 Le CCF élabore la procédure pour le contrôle des tâches de la Confédération et, se
 fondant sur les informations des départements, de la Chancellerie fédérale et des offices, tient un inventaire des contrôles.
@@ -669,9 +667,9 @@ la délégation de signature.
 2 Les départements responsables ou la Chancellerie fédérale peuvent arrêter un rè-
 
 glement d’organisation commun pour les tâches interdépartementales.
-3 Les règlements d’organisation sont publics, mais ils ne sont pas publiés dans le
+3 Les règlements d’organisation sont publics, mais ils ne sont pas publiés dans le Re-
 
-Recueil officiel du droit fédéral.
+cueil officiel du droit fédéral.
 
 10
 
@@ -897,9 +895,10 @@ sur la météorologie et la climatologie (RS 429.11), le ch. II de l’O du 28 j
 (RO 2000 1849), l’art. 19 ch. 3 de l’O du 28 juin 2000 sur l’organisation du Département
 fédéral de l’intérieur (RS 172.212.1), l’art. 13 de l’O du 25 oct. 2000 sur la promotion de
 l’image de la Suisse à l’étranger (RS 194.11), l’art. 12 al. 2 de l’O du 4 déc. 2000 sur le
-renseignement (RS 510.291), le ch. II de l'O du 4 déc. 2000 (RO 2001 265) et l'art. 33 ch.
-1 de l'O du 11 déc. 2000 sur l'organisation du Département fédéral des finances, en
-vigueur depuis le 1er fév. 2001 (RS 172.215.1).
+renseignement (RS 510.291), le ch. II de l’O du 4 déc. 2000 (RO 2001 265), l’art. 33 ch.
+1 de l’O du 11 déc. 2000 sur l’organisation du Département fédéral des finances (RS
+172.215.1) et l'art. 13 ch. 1 de l'O du 28 sept. 2001 sur l'organisation de l'Institut suisse
+des produits pharmaceutiques, en vigueur depuis le 1er janv. 2002 (RS 812.216).
 
 Organisation du gouvernement et de l’administration. Ordonnance
 
@@ -1033,6 +1032,11 @@ Institut fédéral pour l’aménagement, l’épuration et la protection des ea
 Istituto federale per l’approvvigionamento, la depurazione e la protezione delle
 acque
 Institut federal per provediment, serenaziun e protecziun da las auas
+Swissmedic, Schweizerisches Heilmittelinstitut
+Swissmedic, Institut suisse des produits thérapeutiques
+Swissmedic, Istituto svizzero per gli agenti terapeutici
+Swissmedic, Institut svizzer per products terapeutics
+Swissmedic, Swiss Agency for Therapeutic Products
 
 17
 
