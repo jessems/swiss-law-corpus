@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2004-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040505/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040505-it-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 11 maggio 2004)
+del 7 dicembre 1998 (Stato 1° giugno 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -727,8 +727,8 @@ il n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1
 dell’8 mar. 2002 (RU 2002 1482), del 26 giu. 2002 (RU 2002 2506), il n. I dell’O
 dell’UFAG del 23 set. 2002 (RU 2002 3122), il n. II dell’O del 16 ott. 2002 (RU 2002
 3486), il n. 6 dell’all. all’O del 26 feb. 2003 (RU 2003 529), il n. II cpv. 1 dell’O del
-26 nov. 2003 (RU 2003 5397) e il n. I dell’O dell’UFAG del 23 apr. 2004 (RU 2004
-2197).
+26 nov. 2003 (RU 2003 5397), e il n. I dell’O dell'UFAG del 19 mag. 2004 (RU 2004
+2707).
 
 Importazione di prodotti agricoli
 
@@ -1967,31 +1967,6 @@ e semi oleosi
 Voce di
 tariffa
 
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
 0505.9011
 0511.9919
 0713.1011
@@ -2007,20 +1982,27 @@ di dazio
 0713.9011
 0713.9092
 
+Aliquota
+di dazio
+[1]
+
 16.00
 15.00
-13.00
+17.00 *
 4.85
-13.00
+17.00 *
 0.35
-1.20
-12.00
+1.60 *
+16.00 *
 4.85
-12.00
+16.00 *
 0.35
-1.20
-13.00
+1.60 *
+17.00 *
 4.85
+
+Voce di
+tariffa
 
 0508.0091
 0708.9010
@@ -2037,20 +2019,27 @@ di dazio
 0713.9012
 0714.1010
 
+Aliquota
+di dazio
+[1]
+
 14.00
-13.00
-1.30
-13.00
+17.00 *
+1.70 *
+17.00 *
 4.85
-12.00
+16.00 *
 1.25
-1.20
-12.00
+1.60 *
+16.00 *
 4.85
-12.00
+16.00 *
 0.35
-1.30
+1.70 *
 21.00
+
+Voce di
+tariffa
 
 0511.9110
 0709.9091
@@ -2067,20 +2056,27 @@ di dazio
 0713.9013
 0714.2010
 
+Aliquota
+di dazio
+[1]
+
 0.00
 16.00
 1.25
-1.30
-12.00
+1.70 *
+16.00 *
 4.85
-12.00
+16.00 *
 1.25
-1.20
-12.00
+1.60 *
+16.00 *
 4.85
-12.00
+16.00 *
 0.35
 20.00
+
+Voce di
+tariffa
 
 0511.9911
 0712.9070
@@ -2097,19 +2093,23 @@ di dazio
 0713.9091
 0714.9010
 
+Aliquota
+di dazio
+[1]
+
 15.00
 16.00
-13.00
+17.00 *
 0.35
-1.20
-12.00
+1.60 *
+16.00 *
 4.85
-12.00
+16.00 *
 1.25
-1.20
-12.00
+1.60 *
+16.00 *
 4.85
-13.00
+17.00 *
 18.00
 
 21
@@ -2194,24 +2194,24 @@ di dazio
 0.95
 51.00
 0.95
-4.00 *
+4.50 *
 45.90
 10.00
-8.00 *
+8.00
 16.00
 0.35
 0.95
 28.35
 25.00
-24.00 *
-11.00 *
+24.00
+11.00
 30.00
-21.00 *
-25.00 *
-12.00 *
-21.00 *
+23.00 *
+25.00
+12.00
+23.00 *
 33.00
-21.00 *
+23.00 *
 37.00
 21.00
 8.00
@@ -2309,12 +2309,12 @@ di dazio
 1.25
 8.00
 15.00
-16.00 *
-16.00 *
-19.00 *
-9.00 *
 18.00 *
-2.90 *
+18.00 *
+19.00
+11.00 *
+22.00 *
+3.25 *
 49.00
 16.00
 0.95
@@ -2324,8 +2324,8 @@ di dazio
 16.00
 20.00
 0.75
-21.00 *
-11.00 *
+21.00
+11.00
 4.85
 4.85
 10.35
@@ -2430,33 +2430,33 @@ di dazio
 13.00
 15.00
 1.00
-1.60 *
-1.60 *
-1.90 *
-0.55 *
-2.70 *
+1.80 *
+1.80 *
+1.90
+0.65 *
+3.30 *
 45.90
 0.85
 1.60
 7.00
-8.00 *
+8.00
 0.95
 3.00
 0.50
 2.00
-21.00 *
+23.00 *
 18.00
 23.00
-21.00 *
+23.00 *
 21.00
-29.00 *
+31.00 *
 33.00
-25.00 *
-32.00 *
-26.00 *
-32.00 *
-20.00 *
-26.00 *
+25.00
+34.00 *
+30.00 *
+34.00 *
+22.00 *
+30.00 *
 74.10
 22.00
 18.00
@@ -2554,9 +2554,9 @@ di dazio
 46.00
 61.00
 56.50
-4.15 *
+5.05 *
 48.00
-16.00 *
+18.00 *
 4.00
 0.95
 3.35
@@ -2565,7 +2565,7 @@ di dazio
 0.10
 62.00
 0.95
-18.00 *
+20.00 *
 18.00
 30.00
 38.00
@@ -2580,7 +2580,7 @@ di dazio
 10.35
 34.60
 10.35
-15.00
+19.00 *
 12.00
 14.00
 0.00
@@ -2610,6 +2610,31 @@ Importazione di prodotti agricoli
 
 Voce di
 tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 1206.0054
 1207.1021
@@ -2661,10 +2686,6 @@ tariffa
 3506.9910
 3823.1910
 
-Aliquota
-di dazio
-[1]
-
 59.10
 0.10
 0.10
@@ -2683,7 +2704,7 @@ di dazio
 14.00
 24.00
 17.00
-11.00 *
+11.00
 0.00
 0.00
 0.00
@@ -2703,8 +2724,8 @@ di dazio
 0.00
 0.00
 18.00
-12.00 *
-12.00 *
+12.00
+12.00
 0.00
 26.00
 6.00
@@ -2714,9 +2735,6 @@ di dazio
 20.00
 25.00
 14.00
-
-Voce di
-tariffa
 
 1206.0056
 1207.1023
@@ -2768,10 +2786,6 @@ tariffa
 3809.1010
 3824.1010
 
-Aliquota
-di dazio
-[1]
-
 0.10
 61.15
 6.00
@@ -2790,7 +2804,7 @@ di dazio
 1.40
 0.00
 19.00
-6.00 *
+6.00
 21.00
 0.00
 0.00
@@ -2811,7 +2825,7 @@ di dazio
 0.00
 27.00
 17.00
-12.00 *
+12.00
 17.00
 2.00
 8.00
@@ -2821,9 +2835,6 @@ di dazio
 20.00
 31.00
 28.00
-
-Voce di
-tariffa
 
 1206.0057
 1207.1024
@@ -2875,10 +2886,6 @@ tariffa
 3823.1110
 3824.9091
 
-Aliquota
-di dazio
-[1]
-
 0.10
 53.90
 0.10
@@ -2918,7 +2925,7 @@ di dazio
 0.00
 27.00
 17.00
-12.00 *
+12.00
 0.00
 10.00
 4.00
@@ -2928,9 +2935,6 @@ di dazio
 0.00
 17.00
 28.00
-
-Voce di
-tariffa
 
 1207.1010
 1207.1026
@@ -2982,10 +2986,6 @@ tariffa
 3823.1210
 3825.9010
 
-Aliquota
-di dazio
-[1]
-
 9.00
 0.10
 29.00
@@ -3018,20 +3018,20 @@ di dazio
 0.00
 0.00
 0.00
-11.00 *
+11.00
 16.00
 0.00
 0.00
 0.00
 0.00
-12.00 *
-12.00 *
+12.00
+12.00
 10.00
 1.00
 4.00
 2.00
 11.00
-172.00 *
+172.00
 25.00
 17.00
 26.00
@@ -4003,17 +4003,6 @@ Voce di tariffa33
 0712.
 0713.
 
-32
-
-33
-34
-
-32
-
-fr. per 100 kg
-
-9011
-
 Polveri di piume
 
 73.00
@@ -4122,9 +4111,24 @@ Topinambur
 46.00
 43.00
 
+Voce di tariffa
+
+32
+
+33
+34
+
+32
+
+fr. per 100 kg
+
+9011
+
 5091
 
 0714.
+
+Designazione della merce
 
 Designazione della merce
 
@@ -4132,10 +4136,11 @@ Designazione della merce
 49.00
 49.00
 
-Stabilito dal Dipartimento federale dell’economia (cfr. art. 20 cpv. 2 e 4 LAgr –
-RS 910.1). Nuovo testo giusta il n. I dell’O del DFE del 27 apr. 2001, in vigore dal
-1° lug. 2001 (RU 2001 1326). Aggiornato giusta il n. 14 dell’all. all’O del 3 lug. 2001,
-in vigore dal 1° gen. 2002 (RU 2001 2091).
+fr. per 100 kg
+
+Stabilito dal DFE (cfr. art. 20 cpv. 2 e 4 LAgr – RS 910.1). Nuovo testo giusta il n. I
+dell’O del DFE del 27 apr. 2001, in vigore dal 1° lug. 2001 (RU 2001 1326). Aggiornato
+giusta il n. 14 dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002 (RU 2001 2091).
 RS 632.10 allegato
 Nel contempo prezzo soglia.
 
@@ -5526,7 +5531,7 @@ dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del 17
 n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
 (RU 2001 2583), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482), il n. II dell’O del
 26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
-26 nov. 2003 (RU 2003 5397) e il n. I dell'O del DFE del 30 apr. 2004 (RU 2004 2413).
+26 nov. 2003 (RU 2003 5397) e il n. I dell’O del DFE del 30 apr. 2004 (RU 2004 2413).
 
 41
 
@@ -5801,6 +5806,8 @@ doganale
 
 05.713
 
+44
+
 di cui carne della specie bovina dei
 numeri 05.711, 05.712 e 05.713 delle voci
 seguenti:
@@ -5836,8 +5843,6 @@ di cui il rimanente:
 3091
 0206. 1011
 2110
-
-44
 
 2000
 [a]
