@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Verordnung vom 16. März 1998 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 955.23
 
 (MGwV)
-vom 16. März 1998 (Stand am 22. Januar 2002)
+vom 16. März 1998 (Stand am 24. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 in Ausführung von Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 19971
@@ -236,11 +236,6 @@ Sie darf Daten über Drittpersonen nur erfassen, wenn dies der Zweck nach Artike
 Bei der Eingabe der Daten bestimmt sie die Kategorien der Fälle und Vorgänge
 und qualifiziert die erfassten Vorgänge als gesichert oder ungesichert anhand ihrer
 Herkunft, der Art der Übermittlung, ihres Inhalts sowie aufgrund bereits vorhandener Daten.
-Art. 8
-
-Herkunft der Daten
-
-Die Meldestelle registriert im GEWA Daten aus:
 
 8
 
@@ -250,8 +245,13 @@ SR 311.0
 
 955.23
 
+Art. 8
+
 Geldwäscherei
 
+Herkunft der Daten
+
+Die Meldestelle registriert im GEWA Daten aus:
 a.
 
 Meldungen von Finanzintermediären nach Artikel 9 GwG;
@@ -330,16 +330,6 @@ der Projektleiter oder die Projektleiterin und die Systemadministratoren und
 3
 
 Das Departement regelt in einem Zugriffskatalog die individuellen Zugriffsberechtigungen auf die verschiedenen GEWA-Daten.
-Art. 10
-
-Weitergabe von Daten
-
-1
-
-Die Meldestelle kann den Strafverfolgungsbehörden des Bundes und der Kantone,
-der Kontrollstelle und den spezialgesetzlichen Aufsichtsbehörden die notwendigen
-Informationen und Unterlagen weitergeben, soweit dies für deren Aufgabenerfüllung
-notwendig ist.
 
 9
 
@@ -350,6 +340,17 @@ Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsver
 955.23
 
 Meldestelle
+
+Art. 10
+
+Weitergabe von Daten
+
+1
+
+Die Meldestelle kann den Strafverfolgungsbehörden des Bundes und der Kantone,
+der Kontrollstelle und den spezialgesetzlichen Aufsichtsbehörden die notwendigen
+Informationen und Unterlagen weitergeben, soweit dies für deren Aufgabenerfüllung
+notwendig ist.
 
 2
 
@@ -406,6 +407,12 @@ Bei der Weitergabe von Daten aus dem GEWA sind Verwertungsverbote zu beachten. D
 vorläufig Aufgenommene erst nach Rücksprache mit dem zuständigen Bundesamt
 an ausländische Staaten weitergeben.
 
+5
+
+955.23
+
+Geldwäscherei
+
 2
 
 Die Meldestelle verweigert eine Weitergabe von Daten aus dem GEWA, wenn
@@ -415,14 +422,7 @@ Art. 13
 Auskunftsrecht von betroffenen Personen
 
 Das Einsichtsrecht in das GEWA richtet sich nach Artikel 14 ZentG.
-
-5
-
-955.23
-
 Art. 14
-
-Geldwäscherei
 
 Aufbewahrungsdauer
 
@@ -490,6 +490,13 @@ dazugehörigen Daten und Akten dem Bundesarchiv ab.
 
 Daten und Akten, die nicht zu einem persönlichen Dossier gehören, werden ebenfalls durch die Meldestelle dem Bundesarchiv abgeliefert, spätestens nachdem der
 letzte dazugehörige Vorgang im GEWA gelöscht wurde.
+
+6
+
+955.23
+
+Meldestelle
+
 Art. 17
 
 Datensicherheit und automatische Protokollierung
@@ -498,21 +505,6 @@ Datensicherheit und automatische Protokollierung
 
 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 199310 zum Bundesgesetz über den Datenschutz und der Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200011.12
-
-10
-11
-12
-
-6
-
-SR 235.11
-SR 172.010.58
-Fassung gemäss Anhang Ziff. II 18 der Bundesinformatikverordnung vom 23. Febr.
-2000, in Kraft seit 1. April 2000 (SR 172.010.58).
-
-955.23
-
-Meldestelle
 
 2
 
@@ -585,15 +577,29 @@ ihre Aufgabenerfüllung benötigt.
 
 Der Rechenschaftsbericht dient als Grundlage für eine allfällig erforderliche Anpassung der für die Datenbearbeitung nötigen Rechtsgrundlagen.
 
-3. Abschnitt: Inkrafttreten und Geltungsdauer
-Art. 22
-Diese Verordnung tritt am 1. April 1998 in Kraft und gilt längstens bis zum
-31. Dezember 2002.
+10
+11
+12
+
+SR 235.11
+SR 172.010.58
+Fassung gemäss Anhang Ziff. II 18 der Bundesinformatikverordnung vom 23. Febr.
+2000, in Kraft seit 1. April 2000 (SR 172.010.58).
 
 7
 
 955.23
 
+Geldwäscherei
+
+3. Abschnitt: Inkrafttreten und Geltungsdauer
+Art. 2213
+Diese Verordnung tritt am 1. April 1998 in Kraft und gilt längstens bis zum
+31. Dezember 2006.
+
+13
+
 8
 
-Geldwäscherei
+Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4362).
