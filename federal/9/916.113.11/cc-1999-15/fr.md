@@ -4,8 +4,8 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Ordonnance du 7 décembre 1998 concernant la mise en valeur ainsi que l'importation et l'exportation de pommes de terre (Ordonnance sur les pommes de terre)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20030101-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -39,12 +39,16 @@ Définitions
 
 récolte.
 2 Sont réputées pommes de terre de table, les pommes de terre triées se prêtant à la
+
 consommation et destinées à l’alimentation humaine.
 3 Sont réputées pommes de terre destinées à la transformation, les pommes de terre
+
 triées, se prêtant à la transformation et servant à la fabrication industrielle de produits à base de pommes de terre.
 4 Sont réputés plants de pommes de terre, les plants de pommes de terre reconnus en
 vertu de l’art. 11 de l’ordonnance du 7 décembre 1998 sur les semences2.3
-5 Sont réputés produits à base de pommes de terre, les produits destinés à l’alimentation humaine, fabriqués entièrement ou partiellement à partir de pommes de terre
+5 Sont réputés produits à base de pommes de terre, les produits destinés à l’alimen-
+
+tation humaine, fabriqués entièrement ou partiellement à partir de pommes de terre
 destinées à la transformation.
 6 Sont réputées pommes de terre déclassées, les pommes de terre de table ou les
 pommes de terre destinées à la transformation non triées que l’on entend affourager
@@ -73,14 +77,14 @@ Art. 3
 
 Demandes
 
-1 Les demandes envoyées par fax sont licites, à condition que l’original ou le support
+1 Les demandes envoyées par fax sont licites, à condition que l’original ou le sup-
 
-électronique autorisé par l’autorité compétente parvienne à cette dernière le jour ouvrable suivant (le cachet de la poste fait foi, ou, en cas de remise personnelle, la date
-de réception). Pour déterminer si le fax ou l’E-Mail a été remis à temps, la date et
-l’heure de la transmission imprimées sur le fax ou la date et l’heure de réception figurant sur l’E-Mail font foi.
-2 Si la demande est incomplète ou erronée, l’autorité compétente accorde au requé-
-
-rant un délai supplémentaire de trois jours ouvrables pour la rectifier.
+port électronique autorisé par l’autorité compétente parvienne à cette dernière le jour
+ouvrable suivant (le cachet de la poste fait foi, ou, en cas de remise personnelle, la
+date de réception). Pour déterminer si le fax ou l’E-Mail a été remis à temps, la date
+et l’heure de la transmission imprimées sur le fax ou la date et l’heure de réception
+figurant sur l’E-Mail font foi.
+2 Si la demande est incomplète ou erronée, l’autorité compétente accorde au requérant un délai supplémentaire de trois jours ouvrables pour la rectifier.
 
 Chapitre 2
 Section 1
@@ -133,11 +137,11 @@ Section 2
 
 Mise en valeur des pommes de terre (autres que les plants)
 
-Art. 7
+Art. 74
 
 Contributions
 
-La Confédération verse, pour la période du 1er juillet 1999 au 30 juin 2003, un
+La Confédération verse, pour la période du 1er juillet 2003 au 31 décembre 2007, un
 montant forfaitaire annuel de 18 millions de francs pour la mise en valeur des pommes de terre (autres que les plants).
 Art. 8
 
@@ -160,10 +164,12 @@ terre non triées, de pommes de terre de table et de pommes de terre destinées
 à la transformation.
 
 2 Elle soutient en premier lieu l’affouragement à l’état frais et, en deuxième lieu, le
+
 stockage.
 3 Les contributions pour l’affouragement à l’état frais peuvent se monter à 15 francs
-au plus par 100 kg de pommes de terre déclassées et celles pour le stockage à 55
-francs par 100 kg de pommes de terre de table.
+
+au plus par 100 kg de pommes de terre déclassées et celles pour le stockage à
+55 francs par 100 kg de pommes de terre de table.
 4 L’organisation mandatée alloue les contributions par voie de décision.
 
 Art. 9
@@ -183,30 +189,31 @@ b.
 
 les entrepositaires qui affouragent dans l’exploitation les pommes de terre
 qu’ils ont déclassées à leurs risques et périls et pour leur propre compte ou
-qui les vendent pour l’affouragement.4
+qui les vendent pour l’affouragement.5
 
 2 Les producteurs doivent adresser leur demande de contributions à l’organisation
 mandatée, le 31 décembre de l’année en cours au plus tard, en indiquant les quantités.
 3 Les entrepositaires qui souhaitent demander des contributions doivent annoncer
 
 leurs stocks à l’office, le 30 novembre au plus tard de l’année en cours. Ils doivent
-adresser leur demande de contributions, en indiquant les quantités, à l’organisation
-mandatée, le 31 mai de l’année suivante, au plus tard.5
+
 4
 5
 
-Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er juillet 2003
 (RO 2002 4062).
-Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4062).
 
 3
 
 916.113.11
 
-Art. 10
-
 Agriculture
+
+adresser leur demande de contributions, en indiquant les quantités, à l’organisation
+mandatée, le 31 mai de l’année suivante, au plus tard.6
+Art. 10
 
 Contrôle des pommes de terre déclassées
 
@@ -217,7 +224,7 @@ indiquées.
 les pommes de terre sont pesées sous surveillance. Lorsque le résultat dépasse de
 10 % ou davantage l’estimation du contrôleur, l’organisation mandatée supporte les
 frais de pesage. Dans les autres cas, ceux-ci sont à la charge du producteur ou de
-l’entrepositaire.6
+l’entrepositaire.7
 3 Les frais de pesage sont calculés sur la base du salaire horaire usuel de la main-
 
 d’œuvre agricole ainsi que d’autres coûts attestés.
@@ -230,9 +237,10 @@ Contributions pour le stockage et la déshydratation
 stockage est limitée à 3000 t. Si ces pommes de terre de table sont affouragées ou
 déshydratées après le nouvel an, des contributions supplémentaires sont versées pour
 compenser la moins-value.
-2 Les contributions pour la déshydratation sont versées aux entreprises de déshydratation qui transforment en denrées fourragères les excédents de pommes de terre non
-triées, de pommes de terre de table et de pommes de terre destinées à la transformation.
+2 Les contributions pour la déshydratation sont versées aux entreprises de déshydra-
 
+tation qui transforment en denrées fourragères les excédents de pommes de terre non
+triées, de pommes de terre de table et de pommes de terre destinées à la transformation.
 Art. 12
 
 Attribution des mandats de stockage et de transformation
@@ -241,18 +249,22 @@ Attribution des mandats de stockage et de transformation
 
 mation les mandats de stockage et de déshydratation.
 2 Les attributions se font par procédure ouverte ou sélective. Sont applicables par
-analogie les art. 8 à 23, 26 et 27 de la loi fédérale du 16 décembre 1994 sur les marchés publics7 ainsi que les dispositions d’exécution contenues dans l’ordonnance du
-11 décembre 1995 sur les marchés publics8. Les frais de transport doivent être compris dans les offres.
-3 Les mandats de transformation ne seront attribués que si l’offrant s’engage par écrit
-envers l’organisation mandatée à payer au producteur le prix minimum qu’elle a fixé
-pour les livraisons de pommes de terre après avoir consulté les milieux intéressés.
+
+analogie les art. 8 à 23, 26 et 27 de la loi fédérale du 16 décembre 1994 sur les marchés publics8 ainsi que les dispositions d’exécution contenues dans l’ordonnance du
+11 décembre 1995 sur les marchés publics9. Les frais de transport doivent être compris dans les offres.
+3 Les mandats de transformation ne seront attribués que si l’offrant s’engage par
+écrit envers l’organisation mandatée à payer au producteur le prix minimum qu’elle
+a fixé pour les livraisons de pommes de terre après avoir consulté les milieux intéressés.
 
 6
 7
 8
+9
 
 4
 
+Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4062).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4062).
 RS 172.056.1
@@ -266,11 +278,11 @@ Section 3
 
 Mise en valeur des plants de pommes de terre
 
-Art. 13
+Art. 1310
 
 Montant forfaitaire pour la mise en valeur
 
-La Confédération verse, pour la période du 1er juillet 1999 au 30 juin 2003, un
+La Confédération verse, pour la période du 1er juillet 2003 au 31 décembre 2007, un
 montant forfaitaire annuel de 2,6 millions de francs pour la mise en valeur des plants
 de pommes de terre suisses qui n’ont pu être vendus pour être mis en culture dans le
 pays.
@@ -327,15 +339,21 @@ Contributions à l’exportation
 base de pommes de terre, convertis en équivalents de pommes de terre. Les exportations doivent être attestées au moyen d’un acquit de douane.
 2 L’office accorde les contributions en fonction des moyens dont il dispose et dans
 l’ordre d’arrivée des demandes de contributions.
-3 Le jour où le plafond des contributions ou les quantités maximales sont atteints, le
-solde des contributions est versé proportionnellement aux demandes parvenues le
-jour en question.
+10
+
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er juillet 2003
+(RO 2002 4062).
 
 5
 
 916.113.11
 
 Agriculture
+
+3 Le jour où le plafond des contributions ou les quantités maximales sont atteints, le
+
+solde des contributions est versé proportionnellement aux demandes parvenues le
+jour en question.
 
 Chapitre 3
 Section 1
@@ -359,8 +377,8 @@ b.
 CTP 14.2: produits à base de pommes de terre.
 
 2 Le CTP de pommes de terre est subdivisé en catégories de marchandises comme
-suit:
 
+suit:
 a.
 
 plants de pommes de terre;
@@ -384,7 +402,8 @@ b.
 
 produits finis.
 
-4 L’attribution des numéros du tarif douanier aux catégories de marchandises est réglementée dans l’annexe.
+4 L’attribution des numéros du tarif douanier aux catégories de marchandises est
+réglementée dans l’annexe.
 
 Art. 19
 
@@ -439,18 +458,21 @@ par les entreprises de conditionnement durant la période de référence;
 c.
 
 s’agissant des pommes de terre destinées à la transformation: la quantité de
-pommes de terre prises en charge par les entreprises de transformation durant la période de référence.
+pommes de terre prises en charge par les entreprises de transformation
+durant la période de référence.
 
 2 Est réputé période de référence, l’intervalle entre le 18e et le 7e mois précédant la
 période contingentaire concernée.
-3 Les pièces accompagnant la demande doivent apporter la preuve exacte des prestations en faveur de la production suisse.
+3 Les pièces accompagnant la demande doivent apporter la preuve exacte des presta-
 
+tions en faveur de la production suisse.
 Art. 23
 
 Demandes
 
 Les demandes de parts de contingent tarifaire doivent être présentées à l’office à
-l’aide des formules prévues à cet effet au plus tard le 30 septembre précédant la période contingentaire.
+l’aide des formules prévues à cet effet au plus tard le 30 septembre précédant la
+période contingentaire.
 Art. 24
 
 Parts de contingent tarifaire
@@ -475,7 +497,7 @@ Art. 25
 Attribution
 
 Les parts de contingent tarifaire de produits à base de pommes de terre sont attribuées par adjudication.
-Art. 269
+Art. 2611
 
 Part de contingent tarifaire maximale
 
@@ -498,17 +520,18 @@ Dispositions transitoires
 
 1 La récolte de 1998 est mise en valeur conformément aux dispositions de l’ordon-
 
-nance du 11 septembre 1974 sur l’utilisation des récoltes de pommes de terre10.
-2 Les demandes portant sur le CTP de pommes de terre pour la période contingentaire 1999 peuvent être présentées le 8 janvier 1999 au plus tard.
+nance du 11 septembre 1974 sur l’utilisation des récoltes de pommes de terre12.
+2 Les demandes portant sur le CTP de pommes de terre pour la période contingen-
 
+taire 1999 peuvent être présentées le 8 janvier 1999 au plus tard.
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-9
-10
+11
+12
 
 8
 
@@ -521,7 +544,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1
 Pommes de terre
 
 Annexe
-(art. 18, 4e al.)
+(art. 18, al. 4)
 Numéro du tarif
 douaniera)
 
@@ -530,76 +553,84 @@ Désignation de la marchandise
 Contingent tarifaire partiel de pommes de terre (plants inclus)
 Plants de pommes de terre
 0701.1010
-Plants de pommes de terre importés dans les limites du contingent
-tarifaire no 14
+Plants de pommes de terre importés dans les limites du contingent tarifaire
+no 14
 Pommes de terre de table
 0701.9010
-Pommes de terre, fraîches ou congelées (autres que les plants), importées dans les limites du contingent tarifaire no 14
+Pommes de terre, fraîches ou congelées (autres que les plants), importées
+dans les limites du contingent tarifaire no 14
 Pommes de terre destinées à la transformation
 0701.9010
-Pommes de terre, fraîches ou congelées (autres que les plants), importées dans les limites du contingent tarifaire no 14
+Pommes de terre, fraîches ou congelées (autres que les plants), importées
+dans les limites du contingent tarifaire no 14
 Contingent tarifaire partiel de produits à base de pommes de terre
 Produits semi-finis
 0710.1010
-Pommes de terre, même cuites à l’eau ou à la vapeur, congelées, importées dans les limites du contingent tarifaire no 14
+Pommes de terre, même cuites à l’eau ou à la vapeur, congelées, importées
+dans les limites du contingent tarifaire no 14
 0710.9021
-Mélanges de légumes contenant moins de 10% de pois, haricots,
-épinards, épinards de Nouvelle-Zélande, carottes, choux-fleurs,
-choux de Bruxelles, choux-brocolis, choux-raves, salsifis (scorsonères), bettes, laitues romaines, poireaux, rhubarbe, céleri, oignons
-comestibles et courgettes, contenant des pommes de terre, même
-cuites à l’eau ou à la vapeur, congelées, importées dans les limites
-du contingent tarifaire no 14
+Mélanges de légumes contenant moins de 10% de pois, haricots, épinards,
+épinards de Nouvelle-Zélande, carottes, choux-fleurs, choux de Bruxelles,
+choux-brocolis, choux-raves, salsifis (scorsonères), bettes, laitues
+romaines, poireaux, rhubarbe, céleri, oignons comestibles et courgettes,
+contenant des pommes de terre, même cuites à l’eau ou à la vapeur,
+congelées, importées dans les limites du contingent tarifaire no 14
 0712.9021
 Pommes de terre, déshydratées, même coupées en morceaux ou en
-tranches mais non autrement préparées, importées dans les limites
-du contingent tarifaire no 14
+tranches mais non autrement préparées, importées dans les limites du
+contingent tarifaire no 14
 1105.1011
 Farine, semoule et poudre de pommes de terre, pour l’alimentation
 humaine, importées dans les limites du contingent tarifaire no 14
 1105.2011
 Flocons, granulés et pellets de pommes de terre, pour l’alimentation
 humaine, importés dans les limites du contingent tarifaire no 14
+Produits finis
+2001.9031
+2004.1011, 1091
+2004.9028, 9051
+2005.2021, 2022
+
+a)
+
+Produits de pommes de terre, préparés ou conservés au vinaigre, importés
+dans les limites du contingent tarifaire no 14
+Pommes de terre, préparées ou conservées autrement qu’au vinaigre,
+congelées, importées dans les limites du contingent tarifaire no 14
+(autres que les produits confits au sucre)
+Mélanges de légumes, préparés ou conservés autrement qu’au vinaigre,
+congelés, contenant des pommes de terre importées dans les limites du
+contingent tarifaire no 14 (autres que les produits confits au sucre)
+Pommes de terre, sous forme de rondelles minces ou de bâtonnets, frites
+dans la graisse ou l’huile et les produits extrudés, non congelés, importés
+dans les limites du contingent tarifaire no 14 (autres que les produits
+confits au sucre)
+
+RS 632.10 annexe
 
 9
 
 916.113.11
 
-Numéro du tarif
-douaniera)
-
 Agriculture
 
-Désignation de la marchandise
+Tarifnummer
 
-Produits finis
-2001.9031
-Produits de pommes de terre, préparés ou conservés au vinaigre, importés dans les limites du contingent tarifaire no 14
-2004.1011,
-Pommes de terre, préparées ou conservées autrement qu’au vinaigre,
+Warenbezeichnung
+
+2005.2092, 2093
+
+Pommes de terre, préparées ou conservées autrement qu’au vinaigre, non
 congelées, importées dans les limites du contingent tarifaire no 14
-1091
-(autres que les produits confits au sucre)
-2004.9028,
-Mélanges de légumes, préparés ou conservés autrement qu’au vinai9051
-gre, congelés, contenant des pommes de terre importées dans les limites du contingent tarifaire no 14 (autres que les produits confits au
-sucre)
-2005.2021,
-Pommes de terre, sous forme de rondelles minces ou de bâtonnets,
-2022
-frites dans la graisse ou l’huile et les produits extrudés, non congelés, importés dans les limites du contingent tarifaire no 14 (autres
-que les produits confits au sucre)
-Pommes de terre, préparées ou conservées autrement qu’au vinaigre,
-2005.2092,
-non congelées, importées dans les limites du contingent tarifaire
-2093
-no 14 (autres que les préparations de pommes de terres sous forme
-de farine, semoule ou flocons, les pommes de terre sous forme de
-rondelles minces ou de bâtonnets, frites dans la graisse ou l’huile,
-les produits extrudés et les produits confits au sucre
-2005.9021,
-Mélanges de légumes, préparés ou conservés autrement qu’au vinaigre, non congelés, contenant des pommes de terre importées dans les
-9051
-limites du contingent tarifaire no 14 (autres que les légumes homogénéisés du numéro 2005.1000 et que les produits confits au sucre)
-a) RS 632.10 annexe
+(autres que les préparations de pommes de terres sous forme de farine,
+semoule ou flocons, les pommes de terre sous forme de rondelles minces
+ou de bâtonnets, frites dans la graisse ou l’huile, les produits extrudés et
+les produits confits au sucre
+Mélanges de légumes, préparés ou conservés autrement qu’au vinaigre,
+non congelés, contenant des pommes de terre importées dans les limites
+du contingent tarifaire no 14 (autres que les légumes homogénéisés du
+numéro 2005.1000 et que les produits confits au sucre)
+
+2005.9021, 9051
 
 10
