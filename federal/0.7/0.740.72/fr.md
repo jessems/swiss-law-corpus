@@ -4,14 +4,14 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageurs par rail et par route (avec annexes et acte final)"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20020601-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.740.72
+
+Texte original
 
 Accord
 entre la Confédération suisse et la Communauté
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 9 juillet 2002)
+(Etat le 10 août 2004)
 
 La Confédération suisse, ci-après dénommée «la Suisse»,
 la Communauté européenne, ci-après dénommée «la Communauté»,
@@ -30,7 +30,7 @@ toutes deux ci-après dénommées «les Parties contractantes»,
 conscientes de l’intérêt mutuel des Parties contractantes de promouvoir la coopération et les échanges, notamment en s’accordant réciproquement l’accès à leur marché des transports, comme cela est prévu dans l’art. 13 de l’accord du 2 mai 1992
 entre la Communauté économique européenne et la Confédération suisse sur le
 transport de marchandises par route et par rail2, ci-après dénommé l’accord de 1992,
-désireuses de développer une politique coordonnée des transports visant à encourager l’utilisation de moyens de transport de marchandises et de voyageurs plus respectueux de l’environnement dans le souci d’allier la protection de l'environnement
+désireuses de développer une politique coordonnée des transports visant à encourager l’utilisation de moyens de transport de marchandises et de voyageurs plus respectueux de l’environnement dans le souci d’allier la protection de l’environnement
 à l’efficacité des systèmes de transports, notamment dans la région alpine,
 désireuses d’assurer une saine concurrence entre les modes de transport en considérant que les différents modes de transport doivent couvrir les coûts qu’ils occasionnent,
 conscientes de la nécessité d’assurer la cohérence entre la politique suisse des transports et les principes généraux de la politique communautaire des transports, notamment dans le contexte de la mise en œuvre d’un cadre législatif et réglementaire
@@ -45,7 +45,6 @@ Principes et objectifs généraux
 
 1. Le présent Accord entre la Communauté et la Suisse vise, d’une part, à libéraliser
 l’accès des Parties contractantes à leur marché des transports routier et ferroviaire
-des marchandises et des voyageurs de manière à assurer un écoulement plus efficace
 RO 2002 1649; FF 1999 5440
 1
 Art. 1 al. 1 let. f de l’AF du 8 oct. 1999 (RO 2002 1527).
@@ -58,6 +57,7 @@ RS 0.740.71
 
 Réglementation générale et trafic combiné
 
+des marchandises et des voyageurs de manière à assurer un écoulement plus efficace
 du trafic sur l’itinéraire techniquement, géographiquement et économiquement le
 plus adapté pour tous les modes de transport visés par l’accord et, d’autre part, à
 déterminer les modalités d’une politique coordonnée des transports.
@@ -111,13 +111,14 @@ qu’il dépende d’une autorité ayant cette personnalité;
 
 véhicule: véhicule à moteur immatriculé dans une Partie contractante ou ensemble de véhicules dont au moins le véhicule moteur est immatriculé dans
 une Partie contractante, destiné exclusivement au transport de marchandises,
-ou tout véhicule à moteur qui d’après son type de construction et son équipement est apte à transporter plus de 9 personnes, le conducteur compris, et
-destiné à cet effet;
+ou tout véhicule à moteur qui d’après son type de construction et son équi-
 
 Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
 
+pement est apte à transporter plus de 9 personnes, le conducteur compris, et
+destiné à cet effet;
 –
 
 transport international: déplacement d’un véhicule dont le point de départ
@@ -176,17 +177,18 @@ gestionnaire de l’infrastructure: toute entité publique ou entreprise chargé
 notamment de l’établissement et de l’entretien de l’infrastructure ferroviaire,
 ainsi que de la gestion des systèmes de régulation et de sécurité;
 
+3
+
+0.740.72
+
+Réglementation générale et trafic combiné
+
 –
 
 licence: une autorisation accordée par l’autorité compétente d’une Partie
 contractante à une entreprise à laquelle la qualité d’entreprise ferroviaire est
 reconnue. Cette qualité peut être limitée à l’exploitation de certains types de
 services de transport;
-3
-
-0.740.72
-
-Réglementation générale et trafic combiné
 
 –
 
@@ -245,6 +247,9 @@ Art. 5
 Accès à la profession
 
 1. Les entreprises qui désirent exercer la profession de transporteur par route doivent remplir les trois conditions suivantes:
+
+4
+
 a.
 
 honorabilité,
@@ -253,20 +258,17 @@ b.
 
 capacité financière appropriée,
 
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+
 c.
+
+0.740.72
 
 capacité professionnelle.
 
 2. Les dispositions applicables en la matière figurent dans la section 1 de
 l’annexe 1.
-
-4
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
-
 Art. 6
-
-0.740.72
 
 Normes sociales
 
@@ -276,9 +278,9 @@ Art. 7
 
 Normes techniques
 
-1. Sous réserve des par. 2 et 3 ci-dessous, la Suisse adopte, au plus tard 6 mois
-après la signature du présent Accord, des régimes équivalents à la législation communautaire relative aux conditions techniques régissant le transport routier à
-laquelle il est fait référence dans la section 3 de l’annexe 1.
+1. Sous réserve des par. 2 et 3 ci-dessous, la Suisse adopte, au plus tard 6 mois après
+la signature du présent Accord, des régimes équivalents à la législation communautaire relative aux conditions techniques régissant le transport routier à laquelle
+il est fait référence dans la section 3 de l’annexe 1.
 2. La Suisse dispose d’une période transitoire de 2 ans à dater de l’entrée en vigueur
 du présent Accord pour rendre sa législation relative au contrôle technique des véhicules équivalente au droit communautaire.
 3. A partir du 1er janvier 2001, la limite de poids total effectif en charge pour les
@@ -286,8 +288,9 @@ véhicules articulés et les trains routiers appliquée par la Suisse est de 34 
 tous les types de trafic.
 A partir du 1er janvier 2005, la Suisse rend sa législation en matière de poids maximaux autorisés en trafic international pour ces véhicules équivalente à celle en vigueur dans la Communauté au moment de la signature de l’accord.
 4. La mise en place des redevances routières définies à l’art. 40 s’effectue en parallèle avec l’augmentation progressive de la limite de poids prévue au par. 3.
-5. Chaque Partie contractante s’engage à ne pas soumettre les véhicules homologués dans l’autre Partie contractante à des conditions plus restrictives que celles qui
-sont en vigueur dans son propre territoire.
+5. Chaque Partie contractante s’engage à ne pas soumettre les véhicules homologués
+dans l’autre Partie contractante à des conditions plus restrictives que celles qui sont
+en vigueur dans son propre territoire.
 Art. 8
 
 Régime transitoire pour le poids des véhicules
@@ -302,20 +305,22 @@ redevance pour l’utilisation de l’infrastructure, selon les modalités prév
 par. 2, 3 et 4 ci-dessous. Pour des véhicules immatriculés en Suisse, ce contingent
 peut également être utilisé pour des opérations de transport à l’intérieur du territoire
 suisse.
-2. La Communauté reçoit un contingent de 250 000 autorisations pour l’année
-2000. La Suisse reçoit un contingent de 250 000 autorisations pour l’année 2000.
-Au cas où l’entrée en vigueur de l’accord n’a pas lieu le 1er janvier 2000, le nombre
-d’autorisations prévues pour l’année 2000 sera réduit au pro rata.
-3. La Communauté reçoit un contingent de 300 000 autorisations tant pour l’année
-2001 que pour l’année 2002. La Suisse reçoit un contingent de 300 000 autorisations tant pour l’année 2001 que pour l’année 2002.
+2. La Communauté reçoit un contingent de 250 000 autorisations pour l’année 2000.
+La Suisse reçoit un contingent de 250 000 autorisations pour l’année 2000. Au cas
 5
 
 0.740.72
 
 Réglementation générale et trafic combiné
 
+où l’entrée en vigueur de l’accord n’a pas lieu le 1er janvier 2000, le nombre
+d’autorisations prévues pour l’année 2000 sera réduit au pro rata.
+3. La Communauté reçoit un contingent de 300 000 autorisations tant pour l’année
+2001 que pour l’année 2002. La Suisse reçoit un contingent de 300 000 autorisations
+tant pour l’année 2001 que pour l’année 2002.
 4. La Communauté reçoit un contingent de 400 000 autorisations tant pour l’année
-2003 que pour l’année 2004. La Suisse reçoit un contingent de 400 000 autorisations tant pour l’année 2003 que pour l’année 2004.
+2003 que pour l’année 2004. La Suisse reçoit un contingent de 400 000 autorisations
+tant pour l’année 2003 que pour l’année 2004.
 5. L’utilisation des autorisations prévues aux par. 2, 3 et 4 est soumise, pour chaque
 opérateur, suisse ou communautaire, à l’acquittement d’une redevance pour
 l’utilisation de l’infrastructure suisse, calculée et perçue selon les modalités reprises
@@ -332,8 +337,8 @@ des Parties contractantes
 1. Les transports internationaux de marchandises par route pour compte d’autrui
 ainsi que les voyages à vide effectués entre les territoires des Parties contractantes
 sont exécutés sous le couvert de la licence communautaire pour les transporteurs
-communautaires établie dans le Règlement (CEE) no 881/92, dont le modèle figure à
-l’annexe 3, et sous le couvert d’une autorisation similaire suisse pour les transporteurs suisses.
+communautaires établie dans le Règlement (CEE) no 881/923, dont le modèle figure
+à l’annexe 3, et sous le couvert d’une autorisation similaire suisse pour les transporteurs suisses.
 2. Les licences ainsi délivrées remplacent, pour les transports qui tombent dans le
 champ d’application du présent Accord, les autorisations bilatérales échangées entre
 les Etats membres de la Communauté et la Suisse et qui étaient nécessaires jusqu’à
@@ -343,7 +348,20 @@ de toute autorisation de transport.
 4. Les procédures régissant la délivrance, l’utilisation, le renouvellement et le retrait
 des licences ainsi que les procédures relatives à l’assistance mutuelle sont couvertes
 par les dispositions du Règlement (CEE)no 881/92 pour les transporteurs communautaires et par des dispositions équivalentes suisses.
+
+3
+
+6
+
+S'applique dans sa dernière version (modifié par le règlement CE no 484/2002) selon
+l'art. 3 de la D no 2/2004 du Comité des transports terrestres Communauté/Suisse
+du 22 juin 2004 - voir RO 2004 3679.
+
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+
 Art. 10
+
+0.740.72
 
 Transports de marchandises en transit à travers le territoire
 des Parties contractantes
@@ -352,14 +370,7 @@ des Parties contractantes
 ainsi que les voyages à vide effectués en transit par les territoires des Parties contractantes sont libéralisés. Ces transports sont effectués sous le couvert des licences
 visées à l’art. 9.
 2. Les par. 2, 3 et 4 de l’art. 9 sont applicables.
-
-6
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
-
 Art. 11
-
-0.740.72
 
 Transit à travers l’Autriche
 
@@ -399,10 +410,6 @@ les opérateurs communautaires et suisses pour ces transports triangulaires.
 2. Dans l’attente de la conclusion d’accords entre la Communauté et les pays tiers
 concernés, le présent Accord n’affecte pas les dispositions relatives à ces transports
 triangulaires et qui figurent dans des accords bilatéraux conclus entre les Etats
-membres de la Communauté et la Suisse concernant le transport avec les pays tiers.
-Une liste de ces droits est reprise à l’annexe 5 du présent Accord.
-3. Suite à la définition du régime visé au par. 1, la Suisse conclut ou adapte dans la
-mesure nécessaire les accords bilatéraux avec ces pays tiers.
 
 7
 
@@ -410,6 +417,10 @@ mesure nécessaire les accords bilatéraux avec ces pays tiers.
 
 Réglementation générale et trafic combiné
 
+membres de la Communauté et la Suisse concernant le transport avec les pays tiers.
+Une liste de ces droits est reprise à l’annexe 5 du présent Accord.
+3. Suite à la définition du régime visé au par. 1, la Suisse conclut ou adapte dans la
+mesure nécessaire les accords bilatéraux avec ces pays tiers.
 Art. 14
 
 Transport entre deux points situés sur le territoire d’un Etat membre
@@ -443,6 +454,9 @@ Conditions applicables aux transporteurs
 
 1. Tout transporteur pour compte d’autrui est admis à effectuer les services de
 transport définis à l’art. 1 de l’annexe 7 sans discrimination en raison de sa nationalité ou de son lieu d’établissement, à condition:
+
+8
+
 –
 
 d’être habilité dans l’Etat membre de la Communauté où le transporteur est
@@ -455,14 +469,11 @@ de services occasionnels,
 de satisfaire aux réglementations en matière de sécurité routière en ce qui
 concerne les normes applicables aux conducteurs et aux véhicules.
 
-2. Tout transporteur pour compte propre est admis à effectuer les services de transport visés à l’art. 1, point 3, de l’annexe 7 sans discrimination en raison de la nationalité ou du lieu d’établissement, à condition:
-
-8
-
 Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
 
+2. Tout transporteur pour compte propre est admis à effectuer les services de transport visés à l’art. 1, point 3, de l’annexe 7 sans discrimination en raison de la nationalité ou du lieu d’établissement, à condition:
 –
 
 d’être habilité dans l’Etat membre de la Communauté où le transporteur est
@@ -485,7 +496,8 @@ Art. 18
 
 Accès au marché
 
-1. Les services occasionnels définis à l’art. 1, point 2.1, de l’annexe 7 sont exemptés de toute autorisation.
+1. Les services occasionnels définis à l’art. 1, point 2.1, de l’annexe 7 sont exemptés
+de toute autorisation.
 2. Les services réguliers spécialisés définis à l’art. 1, point 1.2, de l’annexe 7 sont
 exemptés d’autorisation à condition d’être couverts, sur le territoire de la Communauté, par un contrat conclu entre l’organisateur et le transporteur.
 3. Les déplacements à vide des véhicules en rapport avec les transports visés aux
@@ -507,9 +519,6 @@ d’un commun accord après la conclusion de l’accord nécessaire entre, d’u
 Communauté et le pays tiers en question, ainsi que d’autre part, la Suisse et le pays
 tiers en question. Ce régime sera destiné à assurer la réciprocité de traitement entre
 les opérateurs communautaires et suisses pour ces transports triangulaires.
-2. Dans l’attente de la conclusion d’accords entre la Communauté et les pays tiers
-concernés, le présent Accord n’affecte pas les dispositions relatives au transport visé
-au par. 1 qui figurent dans des accords bilatéraux conclus entre les Etats membres de
 
 9
 
@@ -517,6 +526,9 @@ au par. 1 qui figurent dans des accords bilatéraux conclus entre les Etats memb
 
 Réglementation générale et trafic combiné
 
+2. Dans l’attente de la conclusion d’accords entre la Communauté et les pays tiers
+concernés, le présent Accord n’affecte pas les dispositions relatives au transport visé
+au par. 1 qui figurent dans des accords bilatéraux conclus entre les Etats membres de
 la Communauté et la Suisse concernant le transport avec les pays tiers. Une liste de
 ces droits est reprise à l’annexe 8 du présent Accord.
 3. Suite à la définition du régime visé au par. 1, la Suisse conclut ou adapte dans la
@@ -587,8 +599,8 @@ Art. 25
 
 Licences ferroviaires
 
-1. L’octroi d’une licence appropriée au type de service ferroviaire en question est
-un préalable à toute demande d’accès ou de transit de l’infrastructure ferroviaire et,
+1. L’octroi d’une licence appropriée au type de service ferroviaire en question est un
+préalable à toute demande d’accès ou de transit de l’infrastructure ferroviaire et,
 donc, au droit d’exploiter des services de transport. Cette licence ne donne pas droit
 par elle-même à l’accès à l’infrastructure ferroviaire.
 2. Une entreprise ferroviaire a le droit de demander une licence en Suisse ou dans
@@ -608,7 +620,6 @@ ou le retrait d’une licence sont réglées par les dispositions légales susme
 11
 
 0.740.72
-
 Art. 26
 
 Réglementation générale et trafic combiné
@@ -640,8 +651,8 @@ la procédure de répartition permette une utilisation efficace et optimale de
 l’infrastructure sous réserve des par. 3 et 4 du présent article.
 
 2. L’entreprise ferroviaire ou le regroupement international qui demande
-l’attribution d’un ou de plusieurs sillons s’adresse à l’(aux) organisme(s) de répartition de la Partie contractante sur le territoire de laquelle a lieu le départ du service
-de transport. L’organisme de répartition auquel est présentée la demande de capacité
+l’attribution d’un ou de plusieurs sillons s’adresse à l’(aux) organisme(s) de répartition de la Partie contractante sur le territoire de laquelle a lieu le départ du service de
+transport. L’organisme de répartition auquel est présentée la demande de capacité
 d’infrastructure informe immédiatement ses homologues intéressés. Ces derniers se
 prononcent au plus tard un mois après réception des informations nécessaires, chaque organisme de répartition pouvant refuser une demande. L’organisme de répartition auquel est présentée la demande se prononce, en concertation avec ses homologues intéressés, au plus tard deux mois après la date à laquelle toutes les informations nécessaires ont été transmises. Les procédures en ce qui concerne le traitement
 d’une demande de capacité d’infrastructure sont réglées par les dispositions figurant
@@ -666,9 +677,8 @@ Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
 
-des capacités d’infrastructure sur une base non discriminatoire, si ces droits sont indispensables pour assurer un bon niveau de service public ou une utilisation efficace
-de la capacité d’infrastructure, ou pour permettre le financement d’infrastructures
-nouvelles.
+des capacités d’infrastructure sur une base non discriminatoire, si ces droits sont
+indispensables pour assurer un bon niveau de service public ou une utilisation efficace de la capacité d’infrastructure, ou pour permettre le financement d’infrastructures nouvelles.
 5. Les Parties contractantes peuvent prévoir la possibilité que les demandes d’accès
 aux infrastructures s’accompagnent d’un dépôt de garantie ou qu’une sûreté comparable soit constituée.
 6. La Communauté et la Suisse arrêtent et publient les procédures de répartition des
@@ -782,8 +792,6 @@ fonction de critères relatifs au type de véhicule;
 
 Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
-0.740.72
-
 –
 
 transparence;
@@ -791,6 +799,8 @@ transparence;
 –
 
 comparabilité des conditions d’usage entre passages transalpins;
+
+0.740.72
 
 –
 
@@ -806,7 +816,8 @@ Art. 33
 Objectifs
 
 1. Les Parties contractantes conviennent de l’objectif de mettre en place une offre
-ferroviaire et de transport combiné qui soit suffisante en termes de capacité et compétitive économiquement et en qualité de service avec le transport routier pour la région alpine, tout en respectant les principes énumérés à l’art. 32 ainsi qu’en garantissant le libre jeu des forces du marché, notamment dans le cadre de l’ouverture
+ferroviaire et de transport combiné qui soit suffisante en termes de capacité et compétitive économiquement et en qualité de service avec le transport routier pour la
+région alpine, tout en respectant les principes énumérés à l’art. 32 ainsi qu’en garantissant le libre jeu des forces du marché, notamment dans le cadre de l’ouverture
 de l’accès aux infrastructures ferroviaires prévue au titre III, de même que
 l’autonomie des entreprises ferroviaires.
 2. A cette fin, les Parties contractantes:
@@ -836,7 +847,6 @@ sud à la NLFA. Elles conviennent que ces nouvelles infrastructures ferroviaires
 parmi celles prises dans le cadre de, et dans les conditions prévues à, la décision
 1692/96/CE du Parlement européen et du Conseil sur les orientations communautaires pour le développement du réseau transeuropéen de transport incluant les axes
 ferroviaires et de transport combiné à travers les Alpes, et notamment les voies
-
 15
 
 0.740.72
@@ -869,8 +879,8 @@ l’offre ferroviaire et de transport combiné et ne créent pas de distorsion d
 3. Les Parties contractantes peuvent également passer des contrats de service public
 avec les entreprises ferroviaires pour garantir des services de transport ferroviaire
 suffisants, compte tenu en particulier des facteurs sociaux et environnementaux.
-4. Les Parties contractantes veillent, chacune dans la limite de ses compétences, à
-ce que l’effet sur le marché des éventuelles aides publiques octroyées par une des
+4. Les Parties contractantes veillent, chacune dans la limite de ses compétences, à ce
+que l’effet sur le marché des éventuelles aides publiques octroyées par une des
 Parties contractantes ne soit pas contrarié par le comportement de l’autre Partie
 contractante ou d’une entité sise sur son propre territoire ou sur celui de l’autre partie.
 5. Le Comité mixte surveille l’application, par les Parties contractantes, des dispositions de cet article.
@@ -901,7 +911,7 @@ pour le transport routier, notamment en ce qui concerne les temps de conduite et
 –
 
 réduction des contrôles aux frontières pour les transports ferroviaires et report de ces contrôles au lieu d’embarquement ou de débarquement, conformément à la Convention du 20 mai 1987 entre la Communauté et la Suisse
-ainsi qu’entre les Etats de l’AELE relative à un régime de transit commun3;
+ainsi qu’entre les Etats de l’AELE relative à un régime de transit commun4;
 
 –
 
@@ -925,8 +935,7 @@ Art. 37
 Objectifs
 
 Conformément aux objectifs du Titre III de l’accord de 1992, les Parties contractantes se fixent pour objectif, dans le cadre de leurs compétences et selon leurs procédures respectives, l’introduction progressive de systèmes de redevances, orientés
-
-3
+4
 
 RS 0.631.242.04
 
@@ -944,8 +953,10 @@ Principes
 
 1. Les systèmes de redevances sont fondés sur les principes énoncés à l’art. 32, notamment la non-discrimination, la proportionnalité et la transparence.
 2 La tarification se compose des impôts sur les véhicules, des taxes sur les carburants et des redevances pour l’utilisation du réseau routier.
-3. Dans la réalisation des objectifs mentionnés à l’art. 37 sont choisies de préférence les mesures qui n’occasionnent pas de détournement de trafic par rapport à
-l’itinéraire techniquement, économiquement et géographiquement le plus adapté entre le point de départ et le point de destination finale du transport.
+3. Dans la réalisation des objectifs mentionnés à l’art. 37 sont choisies de préférence
+les mesures qui n’occasionnent pas de détournement de trafic par rapport à
+l’itinéraire techniquement, économiquement et géographiquement le plus adapté
+entre le point de départ et le point de destination finale du transport.
 4. Les mesures sont appliquées de manière à ne pas entraver la libre circulation des
 biens ou des services entre les Parties contractantes, notamment en ce qui concerne
 l’administration et la collecte des péages ou des droits d’utilisation du réseau,
@@ -986,8 +997,7 @@ possible, mais ne doit pas dépasser 15 % de la moyenne pondérée des redevance
 mentionnée au par. 4.
 3. a.
 
-Dans le système de redevances applicable dès le 1er janvier 2001, les montants maximaux ne peuvent dépasser, pour un véhicule dont le poids total
-effectif en charge n’excède pas 34 t, et qui parcourt un trajet de 300 km traversant la chaîne alpine, respectivement 205 CHF pour le véhicule ne répondant pas aux normes EURO, 172 CHF pour le véhicule répondant à la
+Dans le système de redevances applicable dès le 1er janvier 2001, les montants maximaux ne peuvent dépasser, pour un véhicule dont le poids total effectif en charge n’excède pas 34 t, et qui parcourt un trajet de 300 km traversant la chaîne alpine, respectivement 205 CHF pour le véhicule ne répondant pas aux normes EURO, 172 CHF pour le véhicule répondant à la
 norme EURO I et 145 CHF pour le véhicule répondant à la norme EURO II.
 
 b.
@@ -1000,8 +1010,8 @@ et 80 CHF en l’an 2004. La Suisse reçoit également un contingent aux mêmes 
 
 4. Dans le système de redevances applicable dès le 1er janvier 2005, la moyenne
 pondérée des redevances ne dépasse pas 325 CHF pour un véhicule dont le poids
-total effectif en charge n’excède pas 40 t et qui parcourt un trajet de 300 km traversant la chaîne alpine. La redevance pour la catégorie la plus polluante ne dépasse
-pas 380 CHF.
+total effectif en charge n’excède pas 40 t et qui parcourt un trajet de 300 km traversant la chaîne alpine. La redevance pour la catégorie la plus polluante ne dépasse pas
+380 CHF.
 5. Une partie des redevances mentionnées aux par. 3 et 4 peut être constituée par
 des péages pour l’utilisation des infrastructures spéciales alpines. Cette partie ne
 peut pas représenter plus de 15 % des redevances mentionnées aux par. 3 et 4.
@@ -1032,16 +1042,17 @@ d’inflation en Suisse pendant les deux dernières années. Aux fins de cet aju
 Réglementation générale et trafic combiné
 
 la Suisse communique au Comité mixte, au plus tard le 30 septembre de l’année
-précédant l’ajustement, les données statistiques nécessaires pour justifier l'ajustement envisagé. Le Comité mixte se réunira à la demande de la Communauté, dans
+précédant l’ajustement, les données statistiques nécessaires pour justifier l’ajustement envisagé. Le Comité mixte se réunira à la demande de la Communauté, dans
 les 30 jours suivant cette communication en vue de tenir des consultations sur
 l’ajustement envisagé.
 Au cas où, pendant la période entre la date de signature du présent Accord et le
 31 décembre 2004, le taux d’inflation moyen en Suisse dépasse 2 % annuellement,
 les niveaux maximaux des redevances déterminées à l’art. 40, par. 4, seront ajustés
 pour tenir compte uniquement de l’inflation qui dépasse le taux moyen de 2 % annuellement. La procédure prévue à l’alinéa précédent s’applique.
-2. A partir du 1er janvier 2007, le Comité mixte peut, à la demande d’une des Parties contractantes, réexaminer les niveaux maximaux des redevances déterminés à
-l’art. 40, par. 4, en vue d’une décision, prise d’un commun accord pour les ajuster.
-Cet examen se fait en fonction des critères suivants:
+2. A partir du 1er janvier 2007, le Comité mixte peut, à la demande d’une des Parties
+contractantes, réexaminer les niveaux maximaux des redevances déterminés à l’art.
+40, par. 4, en vue d’une décision, prise d’un commun accord pour les ajuster. Cet
+examen se fait en fonction des critères suivants:
 –
 
 le niveau et la structure des redevances fiscales dans les deux Parties contractantes, et notamment portant sur des passages transalpins comparables;
@@ -1067,8 +1078,8 @@ Facilitation des contrôles aux frontières
 sur le transport, en particulier dans le domaine douanier.
 2. L’accord du 21 novembre 1990 entre la Communauté économique européenne et
 la Confédération suisse relatif à la facilitation des contrôles et des formalités lors du
-transport des marchandises4, la Convention relative à un régime de transit commun
-du 20 mai 19875 ainsi que, pour le transport ferroviaire, l’accord entre compagnies
+transport des marchandises5, la Convention relative à un régime de transit commun
+du 20 mai 19876 ainsi que, pour le transport ferroviaire, l’accord entre compagnies
 de chemin de fer sur la visite technique de cession de wagons à marchandises en
 trafic international servent de base aux mesures prises par les Parties contractantes
 en application du par. 1.
@@ -1080,8 +1091,8 @@ Normes écologiques pour véhicules utilitaires
 obligations découlant de l’art. 7, les Parties contractantes visent notamment à introduire des normes écologiques assurant un niveau de protection élevé afin de réduire
 les gaz d’échappement, les particules et le bruit émis par les véhicules utilitaires
 lourds.
-4
 5
+6
 
 20
 
@@ -1094,7 +1105,8 @@ Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 2. Les Parties contractantes se consultent régulièrement lors de la préparation de ces
 normes.
-3. La catégorie d’émission (EURO) des véhicules lourds (telle que définie par la législation communautaire), si elle n’est pas mentionnée sur le certificat d’immatriculation du véhicule, est vérifiée à partir de la date de première mise en circulation
+3. La catégorie d’émission (EURO) des véhicules lourds (telle que définie par la
+législation communautaire), si elle n’est pas mentionnée sur le certificat d’immatriculation du véhicule, est vérifiée à partir de la date de première mise en circulation
 figurant sur ce certificat ou, le cas échéant, à partir d’un document additionnel spécial établi par les autorités compétentes de l’Etat de délivrance.
 Art. 45
 
@@ -1133,7 +1145,6 @@ le Comité mixte d’un commun accord.
 21
 
 0.740.72
-
 b.
 
 Réglementation générale et trafic combiné
@@ -1148,9 +1159,7 @@ d’un délai de douze mois compté à partir de la fin de l’application préc
 nouvelles mesures n’est permise qu’après l’écoulement d’un délai de
 dix-huit mois compté à partir de la fin de l’application précédente;
 – en aucun cas, il ne peut y avoir plus de deux périodes de recours à des
-mesures de sauvegarde pendant une période de cinq ans, calculée à
-partir du début de la première période d’application des mesures de
-sauvegarde.
+mesures de sauvegarde pendant une période de cinq ans, calculée à partir du début de la première période d’application des mesures de sauvegarde.
 Le Comité mixte peut décider, d’un commun accord, de déroger, dans des
 cas spécifiques, aux limitations mentionnées ci-dessus.
 
@@ -1216,7 +1225,8 @@ Comité mixte
 Communauté/Suisse», composé de représentants des Parties contractantes, qui est
 responsable de la gestion et de la bonne application du présent Accord. A cet effet, il
 formule des recommandations. Il prend des décisions dans les cas prévus à l’accord;
-l’exécution de ces décisions est effectuée par les Parties contractantes selon leurs règles propres. Le Comité mixte se prononce d’un commun accord.
+l’exécution de ces décisions est effectuée par les Parties contractantes selon leurs
+règles propres. Le Comité mixte se prononce d’un commun accord.
 2. En particulier, le Comité mixte assure le suivi et l’application des dispositions du
 présent Accord et notamment des art. 27 § 6, 33, 34, 35, 36, 39, 40, 42, 45, 46, 47 et
 54. Il met en œuvre les clauses d’adaptation et de révision visées aux art. 52 et 55.
@@ -1239,8 +1249,8 @@ Chaque Partie contractante peut demander la convocation d’une réunion.
 6. Le Comité mixte peut décider de constituer tout groupe de travail ou d’experts
 pour l’assister dans l’accomplissement de ses tâches.
 7. Ce Comité exerce également les fonctions antérieurement exercées par le Comité
-mixte, dénommé «Comité des transports terrestres Communauté/Suisse», institué par
-l’art. 18 de l’accord de 1992.
+mixte, dénommé «Comité des transports terrestres Communauté/Suisse», institué
+par l’art. 18 de l’accord de 1992.
 Art. 52
 
 Développement du droit
@@ -1259,8 +1269,7 @@ dans un délai de deux mois après la date de la demande.
 4. Le Comité mixte:
 –
 
-soit adopte une décision portant révision des annexes 1, 3, 4 et 7 ou, si nécessaire, propose la révision des dispositions du présent Accord, afin d’y
-intégrer, en tant que de besoin sur une base de réciprocité, les modifications
+soit adopte une décision portant révision des annexes 1, 3, 4 et 7 ou, si nécessaire, propose la révision des dispositions du présent Accord, afin d’y intégrer, en tant que de besoin sur une base de réciprocité, les modifications
 intervenues dans la législation concernée;
 
 –
@@ -1309,8 +1318,9 @@ Révision de l’accord
 1. Si une Partie contractante désire une révision des dispositions du présent Accord,
 elle en informe le Comité mixte. Sous réserve des par. 2 et 3 ci-dessous, la modification du présent Accord entrera en vigueur après l’accomplissement des procédures
 internes respectives.
-2. Les annexes 1, 3, 4 et 7 peuvent être modifiées, par une décision du Comité
-mixte conformément à l’art. 51, par. 1, pour tenir compte de l’évolution de la législation communautaire dans la matière.
+2. Les annexes 1, 3, 4 et 7 peuvent être modifiées, par une décision du Comité mixte
+conformément à l’art. 51, par. 1, pour tenir compte de l’évolution de la législation
+communautaire dans la matière.
 3. Les annexes 5, 6, 8, et 9 peuvent être modifiées, par une décision du Comité
 mixte conformément à l’art. 51, par. 1.
 Art. 56
@@ -1323,13 +1333,12 @@ Art. 57
 Champ d’application territorial
 
 Le présent Accord s’applique, d’une part, aux territoires où le Traité instituant la
-Communauté européenne est applicable et dans les conditions prévues dans ce
-Traité et, d’autre part, au territoire de la Suisse.
+Communauté européenne est applicable et dans les conditions prévues dans ce Traité
+et, d’autre part, au territoire de la Suisse.
 
 25
 
 0.740.72
-
 Art. 58
 
 Réglementation générale et trafic combiné
@@ -1346,27 +1355,27 @@ accord sur le transport de marchandises et de voyageurs par rail et par route,
 
 –
 
-accord sur la libre circulation des personnes6,
+accord sur la libre circulation des personnes7,
 
 –
 
-accord sur le transport aérien7,
+accord sur le transport aérien8,
 
 –
 
-accord relatif aux échanges de produits agricoles8,
+accord relatif aux échanges de produits agricoles9,
 
 –
 
-accord sur la reconnaissance mutuelle en matière d’évaluation de la conformité9,
+accord sur la reconnaissance mutuelle en matière d’évaluation de la conformité10,
 
 –
 
-accord sur certains aspects relatifs aux marchés publics10,
+accord sur certains aspects relatifs aux marchés publics11,
 
 –
 
-accord sur la coopération scientifique et technologique11.
+accord sur la coopération scientifique et technologique12.
 
 2. Le présent Accord est conclu pour une période initiale de sept ans. Il est reconduit pour une durée indéterminée à moins que la Communauté ou la Suisse ne notifie le contraire à l’autre Partie contractante, avant l’expiration de la période initiale.
 En cas de notification, les dispositions du par. 4 s’appliquent.
@@ -1390,12 +1399,12 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-6
 7
 8
 9
 10
 11
+12
 
 26
 
@@ -1470,172 +1479,203 @@ modalités d’application des redevances prévues à l’art. 40
 
 Réglementation générale et trafic combiné
 
-Annexe 1
+Annexe 113
 
 Dispositions applicables
 Conformément à l’art. 52, par. 6, du présent Accord
 la Suisse applique des dispositions légales équivalentes aux dispositions
 mentionnées ci-dessous:
 Dispositions pertinentes de l’acquis communautaire
-Section 1
+Section 1: Accès à la profession
 –
 
 Directive 96/26/CE du Conseil, du 29 avril 1996, concernant l’accès à la
 profession de transporteur de marchandises et de transporteur de voyageurs
 par route ainsi que la reconnaissance mutuelle des diplômes, certificats et
 autres titres visant à favoriser l’exercice effectif de la liberté d’établissement
-de ces transporteurs dans le domaine des transports nationaux et internationaux (Journal officiel des Communautés européennes no L 124 du
-23.5.1996, p. 1) modifié en dernier lieu par la directive 98/76/CE du Conseil, du 1er octobre 1998 (Journal officiel des Communautés européennes
-no L 277 du 14.10.1998, p. 17).
+de ces transporteurs dans le domaine des transports nationaux et internationaux (JO L 124 du 23.5.1996, p. 1) modifiée en dernier lieu par la directive
+98/76/CE du Conseil, du 1er octobre 1998 (JO L 277 du 14.10.1998, p. 17).
 
-Section 2
-
-28
-
+Section 2: Normes sociales
 –
 
 Règlement (CEE) no 3821/85 du Conseil, du 20 décembre 1985, concernant
-l’appareil de contrôle dans le domaine des transports par route (Journal officiel des Communautés européennes no L 370 du 31.12.1985, p. 8) modifié
-en dernier lieu par le règlement (CE) no 2135/98 du Conseil, du 24 septembre 1998 (Journal officiel des Communautés européennes no L 274 du
-9.10.1998, p. 1).
+l’appareil de contrôle dans le domaine des transports par route (JO L 370 du
+31.12.1985, p. 8) modifié en dernier lieu par le règlement (CE) no 2135/98
+du Conseil, du 24 septembre 1998 (JO L 274 du 9.10.1998, p. 1).
 
 –
 
-Règlement (CEE) no 3820/85 du Conseil du 20 décembre 1985 relatif à
+Règlement (CEE) no 3820/85 du Conseil, du 20 décembre 1985, relatif à
 l’harmonisation de certaines dispositions en matière sociale dans le domaine
-des transports par route (Journal officiel des Communautés européennes
-no L 370 du 31.12.1985, p. 1) ou des règles équivalentes établies par
-l’accord AETR comprenant ses amendements.
+des transports par route (JO L 370 du 31.12.1985, p. 1) ou des règles équivalentes établies par l’accord AETR14 comprenant ses amendements.
 
+–
+
+Règlement (CE) no 484/2002 du Parlement européen et du Conseil, du
+1er mars 2002, modifiant les règlements (CEE) no 881/92 et (CEE)
+no 3118/93 du Conseil afin d’instaurer une attestation de conducteur (JO
+L 76 du 19.3.2002, p. 1).
+Aux fins du présent Accord,
+a) seul l’article premier du règlement (CE) no 484/2002 est applicable;
+b) la Communauté européenne et la Confédération suisse exemptent de
+l’obligation de détenir l’attestation de conducteur tout ressortissant de
+la Confédération suisse, d’un Etat membre de la Communauté européenne et d’un Etat membre de l’Espace économique européen;
+c) la Confédération suisse ne pourra exempter des ressortissants d’autres
+Etats que ceux mentionnés au point b) ci-dessus de l’obligation de
+
+13
+14
+
+28
+
+Nouvelle teneur selon l'art. 1 de la D no 2/2004 du Comité des transports terrestres Communauté/Suisse du 22 juin 2004 (RO 2004 3679).
+RS 0.822.725.22
+
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+
+0.740.72
+
+détenir l’attestation de conducteur qu’après consultation et accord de la
+Communauté européenne.
 –
 
 Directive 88/599/CEE du Conseil, du 23 novembre 1988, sur des procédures
 uniformes concernant l’application du règlement (CEE) no 3820/85 relatif à
 l’harmonisation de certaines dispositions en matière sociale dans le domaine
 des transports par route et du règlement (CEE) no 3821/85 concernant
-l’appareil de contrôle dans le domaine des transports par route (Journal officiel des Communautés européennes no L 325 du 29.11.1988, p. 55) modifié
-en dernier lieu par le règlement (CE) no 2135/98 du Conseil, du 24 septembre 1998 (Journal officiel des Communautés européennes no L 274 du
-9.10.1998, p. 1).
+l’appareil de contrôle dans le domaine des transports par route (JO L 325 du
+29.11.1988, p. 55) modifiée en dernier lieu par le règlement (CE) no 2135/98
+du Conseil, du 24 septembre 1998 (JO L 274 du 9.10.1998, p. 1).
 
 –
 
-Directive 76/914/CEE du Conseil, du 16 décembre 1976, concernant le niveau minimal de la formation de certains conducteurs de véhicules de transport par route (Journal officiel des Communautés européennes no L 357 du
-29.12.1976, p. 36).
+Directive 76/914/CEE du Conseil, du 16 décembre 1976, concernant le
+niveau minimal de la formation de certains conducteurs de véhicules de
+transport par route (JO L 357 du 29.12.1976, p. 36).
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
-
-0.740.72
-
-Section 3
+Section 3: Normes techniques
+Véhicules à moteur
 –
 
-Directive 96/53/CE du Conseil, du 25 juillet 1996, fixant, pour certains véhicules routiers circulant dans la Communauté, les dimensions maximales
-autorisées en trafic national et international et les poids maximaux autorisés
-en trafic international (Journal officiel des Communautés européennes no L
-235 de 17.9.1996, p. 59).
-
-–
-
-Directive 96/96/CE du Conseil, du 20 décembre 1996, concernant le rapprochement des législations des Etats membres relatives au contrôle technique
-des véhicules à moteur et de leurs remorques (Journal officiel des Communautés européennes no L 46 du 17.2.1997, p. 1).
+Règlement (CE) no 2411/98 du Conseil, du 3 novembre 1998, relatif à la reconnaissance en circulation intracommunautaire du signe distinctif de l’Etat
+membre d’immatriculation des véhicules à moteur et de leurs remorques (JO
+L 299 de 10.11.1998, p. 1).
 
 –
 
 Directive 91/542/CE du Conseil, du 1er octobre 1991, modifiant la directive
 88/77/CEE concernant le rapprochement des législations des Etats membres
 relatives aux mesures contre les émissions de gaz polluants provenant des
-moteurs Diesel destinés à la propulsion des véhicules (Journal officiel des
-Communautés européennes no L 295 du 25.10.1991, p. 1).
+moteurs Diesel destinés à la propulsion des véhicules (JO L 295 du
+25.10.1991, p. 1).
 
 –
 
-Directive 92/6/CEE du Conseil, du 10 février 1992, relative à l’installation
-et à l’utilisation, dans la Communauté, de limiteurs de vitesse sur certaines
-catégories de véhicules à moteur (Journal officiel des Communautés européennes no L 57 du 23.2.1992, p. 27).
+Directive 92/6/CEE du Conseil, du 10 février 1992, relative à l’installation et
+à l’utilisation, dans la Communauté, de limiteurs de vitesse sur certaines
+catégories de véhicules à moteur (JO L 57 du 23.2.1992, p. 27) modifiée en
+dernier lieu par la directive 2002/85/CE du Parlement européen et du Conseil, du 5 novembre 2002 (JO L 327 du 4.12.2002, p. 8).
 
 –
 
 Directive 92/24/CEE du Conseil, du 31 mars 1992, relative aux dispositifs
 limiteurs de vitesse ou à des systèmes de limitation de vitesse similaires
-montés sur certaines catégories de véhicules à moteur (Journal officiel des
-Communautés européennes no L 129 du 14.5.1992, p. 154).
+montés sur certaines catégories de véhicules à moteur (JO L 129 du
+14.5.1992, p. 154).
 
 –
 
 Directive 92/97/CEE du Conseil, du 10 novembre 1992, modifiant la directive 70/157/CEE concernant le rapprochement des législations des Etats
-membres relatives au niveau sonore admissible et au dispositif
-d’échappement des véhicules à moteur (Journal officiel des Communautés
-européennes no L 371 du 19.12.1992, p. 1).
+membres relatives au niveau sonore admissible et au dispositif d’échappement des véhicules à moteur (JO L 371 du 19.12.1992, p. 1).
 
 –
 
-Directive 94/55/CE du Conseil, du 21 novembre 1994, relative au rapprochement des législations des Etats membres concernant le transport des marchandises dangereuses par route (Journal officiel des Communautés européennes no L 319 du 12.12.1994, p. 7).
-
-–
-
-Directive 95/50/CE du Conseil, du 6 octobre 1995, concernant des procédures uniformes en matière de contrôle des transports de marchandises dangereuses par route (Journal officiel des Communautés européennes no L 249
-du 17.10.1995, p. 35).
-
-–
-
-Directive 96/35/CE du Conseil, du 3 juin 1996, concernant la désignation
-ainsi que la qualification professionnelle de conseillers à la sécurité pour le
-transport par route, par rail ou par voie navigable de marchandises dangereuses (Journal officiel des Communautés européennes no L 145 du
-19.6.1996, p. 10).
-
+Directive 96/53/CE du Conseil, du 25 juillet 1996, fixant, pour certains
+véhicules routiers circulant dans la Communauté, les dimensions maximales
+autorisées en trafic national et international et les poids maximaux autorisés
+en trafic international (JO L 235 de 17.9.1996, p. 59) modifiée en dernier
+lieu par la directive 2002/7/CE du Parlement européen et du Conseil, du
+18 février 2002 (JO L 67 du 9.3.2002, p. 47).
 29
 
 0.740.72
-
 –
 
 Réglementation générale et trafic combiné
 
-Directive 96/86/CE de la Commission, du 13 décembre 1996, portant adaptation au progrès technique de la directive 94/55/CE du Conseil relative au
-rapprochement des législations des Etats membres concernant le transport
-des marchandises dangereuses par route (Journal officiel des Communautés
-européennes no L 335 du 24.12.1996, p. 43).
+Directive 96/96/CE du Conseil, du 20 décembre 1996, concernant le rapprochement des législations des Etats membres relatives au contrôle technique
+des véhicules à moteur et de leurs remorques (JO L 46 du 17.2.1997, p. 1)
+modifiée en dernier lieu par la directive 2001/11/CE de la Commission, du
+14 février 2001 (JO L 48 du 17.2.2001, p. 20).
 
-Section 4
+Transport de marchandises dangereuses par routes
 –
 
-Directive 95/18/CE du Conseil, du 19 juin 1995, concernant les licences des
-entreprises ferroviaires (Journal officiel des Communautés européennes no L
-143 du 27.6.1995, p. 70).
-
-–
-
-Directive 95/19/CE du Conseil, du 19 juin 1995, concernant la répartition
-des capacités d’infrastructure ferroviaire et la perception de redevances
-d’utilisation de l’infrastructure (Journal officiel des Communautés européennes no L 143 du 27.6.1995, p. 75).
+Directive 94/55/CE du Conseil, du 21 novembre 1994, relative au rapprochement des législations des Etats membres concernant le transport des marchandises dangereuses par route (JO L 319 du 12.12.1994, p. 7) modifiée en
+dernier lieu par la directive 2003/28/CE de la Commission, du 7 avril 2003
+(JO L 90 du 8.4.2003, p. 45).
 
 –
 
-Directive 91/440/CEE du Conseil, du 29 juillet 1991, relative au développement de chemins de fer communautaires (Journal officiel des Communautés européennes no L 237 du 24.8.1991, p. 25).
+Directive 95/50/CE du Conseil, du 6 octobre 1995, concernant des procédures uniformes en matière de contrôle des transports de marchandises dangereuses par route (JO L 249 du 17.10.1995, p. 35) modifiée en dernier lieu par
+la directive 2001/26/CE du Conseil, du 7 mai 2001 (JO L 168 du 23.6.2001,
+p. 23).
 
-Section 5
+Transport de marchandises dangereuses par chemin de fer
+–
+
+Directive 96/49/CE du Conseil, du 23 juillet 1996, relative au rapprochement des législations des Etats membres concernant le transport de marchandises dangereuses par chemin de fer (JO L 235 du 17.9.1996, p. 25)
+modifiée en dernier lieu par la directive 2003/29/CE de la Commission, du
+7 avril 2003 (JO L 90 du 8.4.2003, p. 47).
+
+Conseillers à la sécurité
+–
+
+Directive 96/35/CE du Conseil, du 3 juin 1996, concernant la désignation
+ainsi que la qualification professionnelle de conseillers à la sécurité pour le
+transport par route, par rail ou par voie navigable de marchandises dangereuses (JO L 145 du 19.6.1996, p. 10).
+
+–
+
+Directive 2000/18/CE du Parlement européen et du Conseil, du 17 avril
+2000, relative aux exigences minimales applicables à l’examen des conseillers à la sécurité pour le transport par route, par rail ou par voie navigable de
+marchandises dangereuses (JO L 118 du 19.5.2000, p. 41).
+
+Section 4: Droits d’accès et de transit ferroviaire
 
 30
 
 –
 
-Directive 92/82/CEE du Conseil, du 19 octobre 1992, concernant le rapprochement des taux d’accises sur les huiles minérales (Journal officiel des
-Communautés européennes no L 316 du 31.10.1992, p. 19).
+Directive 95/18/CE du Conseil, du 19 juin 1995, concernant les licences des
+entreprises ferroviaires (JO L 143 du 27.6.1995, p. 70).
 
 –
 
-Directive 96/49/CE du Conseil, du 23 juillet 1996, relative au rapprochement des législations des Etats membres concernant le transport de marchandises dangereuses par chemin de fer (Journal officiel des Communautés
-européennes no L 235 du 17.9.1996, p. 25).
+Directive 95/19/CE du Conseil, du 19 juin 1995, concernant la répartition
+des capacités d’infrastructure ferroviaire et la perception de redevances
+d’utilisation de l’infrastructure (JO L 143 du 27.6.1995, p. 75).
 
 –
 
-Directive 96/87/CE de la Commission, du 13 décembre 1996, portant adaptation au progrès technique de la directive 96/49/CE du Conseil relative au
-rapprochement des législations des Etats membres concernant le transport de
-marchandises dangereuses par chemin de fer (Journal officiel des Communautés européennes no L 335 du 24.12.1996, p. 45).
+Directive 91/440/CEE du Conseil, du 29 juillet 1991, relative au développement de chemins de fer communautaires (JO L 237 du 24.8.1991, p. 25).
 
 Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
+
+Section 5: Autres domaines
+–
+
+Directive 92/82/CEE du Conseil, du 19 octobre 1992, concernant le rapprochement des taux d’accises sur les huiles minérales (JO L 316 du
+31.10.1992, p. 19).
+
+31
+
+0.740.72
+
+Réglementation générale et trafic combiné
 
 Annexe 2
 
@@ -1649,22 +1689,29 @@ Suisse;
 
 –
 
-70 CHF pour un déplacement bilatéral aller-retour depuis ou vers le territoire de la Suisse.
+70 CHF pour un déplacement bilatéral aller-retour depuis ou vers le territoire
+de la Suisse.
 
-2. La redevance suisse maximale pour les véhicules disposant de l’autorisation visée à l’art. 8, par. 3, et dont le poids total effectif en charge dépasse 34 t mais ne dépasse pas 40 t, et qui parcourent un trajet de 300 km traversant la chaîne alpine,
-s’élèvera à 252 CHF pour un véhicule ne respectant pas les normes EURO,
-211 CHF pour un véhicule respectant la norme EURO I et 178 CHF pour un véhicule respectant au moins la norme EURO II. La redevance est appliquée selon les
-modalités définies à l’art. 40.
-3. La redevance suisse maximale pour les véhicules disposant de l’autorisation visée à l’art. 8, par. 4, et dont le poids total effectif en charge dépasse 34 t mais ne dépasse pas 40 t, et qui parcourent un trajet de 300 km traversant la chaîne alpine,
-s’élèvera à 300 CHF pour un véhicule ne respectant pas les normes EURO,
-240 CHF pour un véhicule respectant la norme EURO I et 210 CHF pour un véhicule respectant au moins la norme EURO II. La redevance est appliquée selon les
-modalités définies à l’art. 40.
+2. La redevance suisse maximale pour les véhicules disposant de l’autorisation visée
+à l’art. 8, par. 3, et dont le poids total effectif en charge dépasse 34 t mais ne dépasse
+pas 40 t, et qui parcourent un trajet de 300 km traversant la chaîne alpine, s’élèvera à
+252 CHF pour un véhicule ne respectant pas les normes EURO, 211 CHF pour un
+véhicule respectant la norme EURO I et 178 CHF pour un véhicule respectant au
+moins la norme EURO II. La redevance est appliquée selon les modalités définies à
+l’art. 40.
+3. La redevance suisse maximale pour les véhicules disposant de l’autorisation visée
+à l’art. 8, par. 4, et dont le poids total effectif en charge dépasse 34 t mais ne dépasse
+pas 40 t, et qui parcourent un trajet de 300 km traversant la chaîne alpine, s’élèvera à
+300 CHF pour un véhicule ne respectant pas les normes EURO, 240 CHF pour un
+véhicule respectant la norme EURO I et 210 CHF pour un véhicule respectant au
+moins la norme EURO II. La redevance est appliquée selon les modalités définies à
+l’art. 40.
 
-31
+32
 
 0.740.72
 
-Réglementation générale et trafic combiné
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 Annexe 3
 
@@ -1679,32 +1726,43 @@ Etat qui délivre la licence
 Dénomination de l’autorité ou de
 l’organisme compétent
 
-Signe distinctif du pays12
+Signe distinctif du pays15
 
 Licence No ........
 pour le transport international de marchandises par route
 pour compte d’autrui
-La présente licence autorise13 .....................................................................................
-.....................................................................................................................................
-.....................................................................................................................................
-.....................................................................................................................................
+La présente licence autorise16 .......................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
 à effectuer, sur toutes les relations de trafic, pour les trajets effectués sur le territoire
 de la Communauté, des transports internationaux de marchandises par route pour
 compte d’autrui tels que définis dans le règlement (CEE) no 881/92 du Conseil, du
 26 mars 1992, et dans les dispositions générales de cette licence.
-Observations particulières: ..........................................................................................
-.....................................................................................................................................
-.....................................................................................................................................
-La présente licence est valable du ................. au ......................................................
-Délivrée à....................................................... le........................................................
-..........................................................
-14
+Observations particulières: ...........................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+La présente licence est valable du ................. au .......................................................
+Délivrée à........................................................ le.........................................................
+............................................................
+17
+15
 
-32
+16
+17
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+Signe distinctif du pays: (A) Autriche (à partir du 1er janvier 1997), (B) Belgique,
+(DK) Danemark, (D) Allemagne, (GR) Grèce, (E) Espagne, (F) France, (FIN) Finlande,
+(IRL) Irlande, (I) Italie, (L) Luxembourg, (NL) Pays-Bas, (P) Portugal, (S) Suède,
+(UK) Royaume-Uni.
+Nom ou raison sociale et adresse complète du transporteur.
+Signature et cachet de l’autorité ou de l’organisme compétent qui délivre la licence.
+
+33
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 (Deuxième page de la licence)
 (Texte libellé dans la, les ou une des langues officielles de l’Etat membre qui délivre
@@ -1713,7 +1771,7 @@ Dispositions générales
 La présente licence est délivrée en vertu du règlement (CEE) no 881/92 du Conseil,
 du 26 mars 1992, concernant l’accès au marché des transports de marchandises par
 route dans la Communauté exécutés au départ ou à destination du territoire d’un Etat
-membre, ou traversant le territoire d’un ou de plusieurs Etats membres15.
+membre, ou traversant le territoire d’un ou de plusieurs Etats membres18.
 Elle permet d’effectuer, sur toutes les relations de trafic, pour les trajets effectués sur
 le territoire de la Communauté et, le cas échéant, dans les conditions qu’elle fixe,
 des transports internationaux de marchandises par route pour compte d’autrui:
@@ -1751,46 +1809,33 @@ fourni des informations inexactes au sujet de données qui étaient nécessaires
 pour la délivrance ou le renouvellement de la licence.
 
 L’original de la licence doit être conservé par l’entreprise de transport.
-
-12
-
-13
-14
-15
-
-Signe distinctif du pays: (A) Autriche (à partir du 1er janvier 1997), (B) Belgique,
-(DK) Danemark, (D) Allemagne, (GR) Grèce, (E) Espagne, (F) France, (FIN) Finlande,
-(IRL) Irlande, (I) Italie, (L) Luxembourg, (NL) Pays-Bas, (P) Portugal, (S) Suède,
-(UK) Royaume-Uni.
-Nom ou raison sociale et adresse complète du transporteur.
-Signature et cachet de l’autorité ou de l’organisme compétent qui délivre la licence.
-JO CE L 95 du 9.4.1992, p. 1.
-
-33
-
-0.740.72
-
-Réglementation générale et trafic combiné
-
-Une copie certifiée conforme de la licence doit se trouver à bord du véhicule16. Elle
+Une copie certifiée conforme de la licence doit se trouver à bord du véhicule19. Elle
 doit, dans le cas d’un ensemble de véhicules couplés, accompagner le véhicule à
 moteur. Elle couvre l’ensemble des véhicules couplés même si la remorque ou la
 semi-remorque n’est pas immatriculée ou admise à la circulation au nom du titulaire
 de la licence ou qu’elle est immatriculée ou admise à la circulation d’un autre Etat.
 La licence doit être présentée à toute réquisition des agents chargés du contrôle.
-Le titulaire est tenu de respecter sur le territoire de chaque Etat membre les dispositions législatives, réglementaires et administratives en vigueur dans cet Etat, notamment en matière de transport et de circulation.
-
-16
+18
+19
 
 34
 
-Par «véhicule» il faut entendre un véhicule à moteur immatriculé dans un Etat membre
-ou un ensemble de véhicules couplés dont au moins le véhicule à moteur est immatriculé
+JO CE L 95 du 9.4.1992, p. 1.
+Par «véhicule» il faut entendre un véhicule à moteur immatriculé dans un Etat membre ou
+un ensemble de véhicules couplés dont au moins le véhicule à moteur est immatriculé
 dans un Etat membre, destinés exclusivement au transport de marchandises.
 
 Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
+
+Le titulaire est tenu de respecter sur le territoire de chaque Etat membre les dispositions législatives, réglementaires et administratives en vigueur dans cet Etat, notamment en matière de transport et de circulation.
+
+35
+
+0.740.72
+
+Réglementation générale et trafic combiné
 
 Annexe 4
 
@@ -1807,8 +1852,7 @@ conditions suivantes sont remplies:
 a)
 
 les marchandises transportées doivent appartenir à l’entreprise ou avoir été
-vendues, achetées, données ou prises en location, produites, extraites,
-transformées ou réparées par elle;
+vendues, achetées, données ou prises en location, produites, extraites, transformées ou réparées par elle;
 
 b)
 
@@ -1837,12 +1881,11 @@ l’ensemble des activités de l’entreprise.
 5. Les transports de médicaments, d’appareils et d’équipements médicaux ainsi que
 d’autres articles nécessaires en cas de secours d’urgence, notamment en cas de catastrophes naturelles.
 
-35
+36
+
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
-
 Annexe 5
 
 Inventaire des dispositions contenues dans les accords bilatéraux
@@ -1853,57 +1896,45 @@ Pays
 
 Accord signé le
 
+Entrée en vigueur le
+
+Conditions
+
 Allemagne
 
-17.12.195317 1.2.1954
+17.12.195320
+
+1.2.1954
 
 Autriche
 
-22.10.195818 4.4.1959
+22.10.195821
+
+4.4.1959
 
 Belgique
 
-25.2.197519
+25.2.197522
 
 24.7.1975
 
 Danemark
 
-27.8.198120
+27.8.198123
 
 25.3.1982
 
 Espagne
 
-23.1.196321
+23.1.196324
 
 21.8.1963
 
 Finlande
 
-16.1.198022
+16.1.198025
 
 28.5.1981
-
-17
-18
-19
-20
-21
-22
-
-36
-
-RS 0.741.619.136
-RS 0.741.619.163
-RS 0.741.619.172
-RS 0.741.619.314
-RS 0.741.619.332
-RS 0.741.619.345
-
-Entrée en vigueur le
-
-Conditions
 
 art. 7
 selon le droit national: trafic triangulaire
@@ -1925,17 +1956,36 @@ Les transports au départ d’un pays tiers à
 destination de l’autre Partie contractante ou
 au départ de l’autre Partie contractante à
 destination d’un pays tiers sont soumis à
-autorisation délivrée au cas par cas par
-l’autre Partie contractante.
+autorisation délivrée au cas par cas par l’autre
+Partie contractante.
 Protocole du 29 octobre 1971
 Transport triangulaire proprement dit admis;
 transport triangulaire improprement dit
 interdit.
-art. 6, ch. 2, et Procès-verbal de la réunion
-de la Commission mixte helvético-finlandaise des 23 et 24 mai 1989 ad point 2.2:
+art. 6, ch. 2, et Procès-verbal de la réunion de
+la Commission mixte helvético-finlandaise
+des 23 et 24 mai 1989 ad point 2.2:
 trafics triangulaires proprement dit et improprement dit admis moyennant autorisation.
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+20
+21
+22
+23
+24
+25
+
+RS 0.741.619.136
+RS 0.741.619.163
+RS 0.741.619.172
+RS 0.741.619.314
+RS 0.741.619.332
+RS 0.741.619.345
+
+37
+
+0.740.72
+
+Réglementation générale et trafic combiné
 
 Pays
 
@@ -1943,13 +1993,17 @@ Accord signé le
 
 Entrée en vigueur le
 
+Conditions
+
 France
 
-20.11.195123 1.4.1952
+20.11.195126
+
+1.4.1952
 
 Grèce
 
-8.8.197024
+8.8.197027
 
 6.9.1971
 
@@ -1965,25 +2019,6 @@ Irlande
 
 ––
 
-Luxembourg 17.5.197225
-
-1.6.1972
-
-20.5.195226
-
-15.6.1952
-
-Pays-Bas
-
-23
-24
-25
-26
-
-0.740.72
-
-Conditions
-
 Selon le droit national.
 Transporteurs suisses: transports
 triangulaires proprement dit et improprement
@@ -1997,10 +2032,11 @@ s’est réunie du 11 au 13 décembre 1972 =
 transports triangulaires proprement dit et
 improprement dit admis (autorisations
 spéciales contingentées).
-Procès verbal de la réunion de la Commission mixte Suisse-Italie du 14 juin 1993
+Procès verbal de la réunion de la Commission
+mixte Suisse-Italie du 14 juin 1993
 Transporteurs suisses: autorisations contingentées pour le trafic triangulaire proprement
-dit. Le trafic triangulaire improprement dit
-est interdit.
+dit. Le trafic triangulaire improprement dit est
+interdit.
 Transporteurs italiens: transport triangulaire
 proprement dit admis sans autorisation.
 Autorisations contingentées pour le trafic
@@ -2030,16 +2066,31 @@ principe de la réciprocité). Transports
 triangulaires proprement dit et improprement
 dit admis.
 
+Luxembourg 17.5.197228
+
+1.6.1972
+
+20.5.195229
+
+15.6.1952
+
+Pays-Bas
+
+26
+27
+28
+29
+
+38
+
 RS 0.741.619.349.1
 RS 0.741.619.372
 RS 0.741.619.518
 RS 0.741.619.636
 
-37
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 Pays
 
@@ -2051,7 +2102,7 @@ Conditions
 
 Portugal
 
-28.6.197327
+28.6.197330
 
 1.1.1974
 
@@ -2067,11 +2118,15 @@ art. 4, ch. 1 et 2
 Transports triangulaires admis moyennant
 autorisation spéciale contingentée.
 
-Royaume-Uni 20.12.197428 21.11.1975
+Royaume-Uni 20.12.197431
+
+21.11.1975
+
+12.12.197332
+
+22.4.1974
 
 Suède
-
-12.12.197329 22.4.1974
 
 Trafic triangulaire proprement dit = lorsque le véhicule transite, selon l’itinéraire normal, le
 pays dans lequel il est immatriculé. P. ex. véhicule suisse effectuant un transport d’Allemagne
@@ -2080,19 +2135,19 @@ Trafic triangulaire improprement dit = lorsque le véhicule ne transite pas le p
 est immatriculé. P. ex. un véhicule suisse effectuant un transport d’Allemagne en Italie en
 transit par l’Autriche.
 
-27
-28
-29
-
-38
+30
+31
+32
 
 RS 0.741.619.654
 RS 0.741.619.367
 RS 0.741.619.714
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+39
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Annexe 6
 
@@ -2101,19 +2156,21 @@ la nuit et le dimanche
 I. Exemption à la limite de poids pendant la période se terminant
 le 31 décembre 2004
 Pour des courses en provenance de l’étranger à destination de la zone suisse proche
-de la frontière30 (et inversement), des exceptions sont autorisées, sans émolument,
+de la frontière33 (et inversement), des exceptions sont autorisées, sans émolument,
 pour des marchandises quelconques jusqu’à un poids total de 40 t et pour le transport de conteneurs ISO de 40 pieds en trafic combiné, jusqu’à concurrence de 44 t.
 Pour des raisons de construction de routes, certains bureaux de douane appliquent
 des poids inférieurs.
 II. Autres exemptions à la limite de poids
 Pour des courses en provenance de l’étranger à destination d’un lieu situé au-delà de
-la zone suisse proche de la frontière31 (et inversement) et pour le transit à travers la
+la zone suisse proche de la frontière34 (et inversement) et pour le transit à travers la
 Suisse, un poids total effectif en charge supérieur au poids maximal autorisé en
 Suisse peut aussi être autorisé, pour les transports non visés à l’art. 8:
 
-30
+33
 
-31
+34
+
+40
 
 a)
 
@@ -2148,11 +2205,9 @@ La zone proche de la frontière est définie dans l’annexe 4 au compte rendu d
 le 2 avril 1998. En règle générale, il s’agit d’une zone ayant un rayon de 10 km mesuré à
 partir du bureau de douane.
 
-39
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 III. Exemption à l’interdiction de circuler la nuit et le dimanche
 Les exceptions suivantes à l’interdiction de circuler le dimanche et la nuit sont prévues:
@@ -2180,11 +2235,11 @@ En vue de faciliter les procédures d’autorisation, des autorisations valables
 12 mois pour n’importe quel nombre de courses peuvent être délivrées pour autant
 que toutes les courses soient de même nature.
 
-40
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+41
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Annexe 7
 
@@ -2194,6 +2249,9 @@ Art. 1
 Définitions
 
 Aux fins du présent Accord, les définitions figurant ci-après s’appliquent:
+
+42
+
 1.
 
 Services réguliers
@@ -2209,8 +2267,7 @@ mesure où ces services sont effectués aux conditions indiquées au point
 1.1. De tels services sont dénommés «services réguliers spécialisés».
 Les services réguliers spécialisés comprennent notamment:
 a) le transport «domicile-travail» des travailleurs;
-b) le transport «domicile-établissement» d’enseignement des scolaires
-et étudiants;
+b) le transport «domicile-établissement» d’enseignement des scolaires et étudiants;
 c) le transport «Etat d’origine-lieu de casernement» des militaires et
 de leurs familles.
 Le caractère régulier des services spécialisés n’est pas affecté par le fait
@@ -2224,18 +2281,16 @@ existants sont soumises aux mêmes règles que ces derniers.
 2.
 
 Services occasionnels
-2.1 Les services occasionnels sont les services qui ne répondent pas à la
-définition des services réguliers, y compris les services réguliers spécialisés, et qui sont notamment caractérisés par le fait qu’ils transportent des groupes constitués à l’initiative d’un donneur d’ordre ou du
+2.1 Les services occasionnels sont les services qui ne répondent pas à la définition des services réguliers, y compris les services réguliers spécialisés, et qui sont notamment caractérisés par le fait qu’ils transportent des groupes constitués à l’initiative d’un donneur d’ordre ou du
 transporteur lui-même.
 L’organisation de services parallèles ou temporaires comparables aux
 services réguliers existants et captant la même clientèle que ces derniers
 est soumise à autorisation selon la procédure établie à la section I.
 2.2 Les services visés au présent point 2 ne perdent pas le caractère de services occasionnels par le fait qu’ils sont effectués avec une certaine fréquence.
-41
+
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 2.3 Les services occasionnels peuvent être exploités par un groupe de
 transporteurs agissant pour compte du même donneur d’ordre.
@@ -2276,8 +2331,6 @@ noms de tous les exploitants.
 3. L’autorisation détermine:
 a)
 
-42
-
 le type de service;
 
 b)
@@ -2292,12 +2345,14 @@ d)
 
 les arrêts et les horaires.
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+43
 
 0.740.72
 
+Réglementation générale et trafic combiné
+
 4. L’autorisation doit être conforme au modèle établi par le règlement (CE)
-no 2121/9832.
+no 2121/9835.
 5. L’autorisation habilite son ou ses titulaires à effectuer le service régulier sur le
 territoire des Parties contractantes.
 6. L’exploitant d’un service régulier peut utiliser des véhicules de renfort pour faire
@@ -2324,7 +2379,7 @@ Introduction des demandes d’autorisation
 est effectuée en conformité avec les dispositions de l’art. 6 du règlement (CEE)
 684/92 tel que modifié par le règlement (CE) no 11/98 et l’introduction des demandes d’autorisation par des opérateurs suisses est effectuée en conformité avec les
 dispositions du chap. 5 de l’ordonnance du 25 novembre 1998 sur les concessions
-pour le transport de voyageurs (OCTV)33. Pour les services exonérés d’autorisation
+pour le transport de voyageurs (OCTV)36. Pour les services exonérés d’autorisation
 en Suisse mais soumis à autorisation dans la Communauté, l’introduction des demandes d’autorisation par les opérateurs suisses sera effectuée auprès des autorités
 compétentes suisses si le point de départ de ces services se trouve en Suisse.
 2. Les demandes doivent être conformes au modèle établi par le règlement (CE)
@@ -2335,23 +2390,22 @@ licence communautaire pour le transport international de voyageurs par route pou
 compte d’autrui pour les transporteurs communautaires ou d’une licence similaire
 suisse pour les transporteurs suisses délivrée à l’exploitant du service régulier.
 
-32
+35
 
-33
+36
+
+44
 
 Règlement (CEE) no 2121/98 de la Commission, du 2 oct. 1998, portant modalités
-d’application des règlements (CEE) no 684/92 et (CE) no 12/98 du Conseil en ce qui
-concerne les documents pour les transports de voyageurs effectués par autocar et autobus
+d’application des règlements (CEE) no 684/92 et (CE) no 12/98 du Conseil en ce qui concerne les documents pour les transports de voyageurs effectués par autocar et autobus
 publié au Journal officiel des Communautés européennes L 268 du 3.10.1998, p. 10.
 RS 744.11
 
-43
-
-0.740.72
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 Art. 4
 
-Réglementation générale et trafic combiné
+0.740.72
 
 Procédure d’autorisation
 
@@ -2365,7 +2419,8 @@ dont l’accord a été demandé font connaître leur décision à l’autorité
 un délai de deux mois. Ce délai est calculé à partir de la date de réception de la demande d’avis qui figure dans l’accusé de réception. Si l’autorité délivrante n’a pas
 reçu de réponse dans ce délai, les autorités consultées sont réputées avoir donné leur
 accord et l’autorité délivrante accorde l’autorisation.
-3. Sous réserve des par. 7 et 8, l’autorité délivrante prend une décision dans un délai de quatre mois à compter de la date d’introduction de la demande par le transporteur.
+3. Sous réserve des par. 7 et 8, l’autorité délivrante prend une décision dans un délai
+de quatre mois à compter de la date d’introduction de la demande par le transporteur.
 4. L’autorisation est accordée à moins que:
 a)
 
@@ -2399,14 +2454,13 @@ l’autorité compétente d’une Partie contractante ne décide, sur la base d�
 analyse détaillée, que ledit service affecterait sérieusement la viabilité d’un
 service ferroviaire comparable sur les tronçons directs concernés. Toute décision prise en application de la présente disposition, ainsi que sa justification, sont notifiées aux transporteurs concernés.
 A partir du 1er janvier 2000, dans le cas où un service international par autocars et autobus existant affecte sérieusement la viabilité d’un service ferroviaire comparable sur les tronçons directs concernés, l’autorité compétente
-
-44
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+d’une Partie contractante peut, avec l’accord du Comité mixte, suspendre ou
+45
 
 0.740.72
 
-d’une Partie contractante peut, avec l’accord du Comité mixte, suspendre ou
+Réglementation générale et trafic combiné
+
 retirer l’autorisation d’exploiter le service international d’autobus et d’autocars après avoir donné un préavis de six mois au transporteur.
 Le fait qu’un transporteur offre des prix inférieurs à ceux offerts par d’autres
 transporteurs routiers, ou que la liaison en question est déjà exploitée par
@@ -2428,14 +2482,17 @@ Délivrance et renouvellement de l’autorisation
 2. Le rejet d’une demande doit être motivé. Les Parties contractantes garantissent
 aux transporteurs la possibilité de faire valoir leurs intérêts en cas de rejet de leur
 demande.
-3. L’art. 4 de la présente annexe s’applique, mutatis mutandis, aux demandes de renouvellement d’une autorisation ou de modification des conditions dans lesquelles
+3. L’art. 4 de la présente annexe s’applique, mutatis mutandis, aux demandes de
+renouvellement d’une autorisation ou de modification des conditions dans lesquelles
 les services soumis à autorisation doivent être effectués.
-Dans les cas d’une modification de moindre importance des conditions d'exploitation, en particulier d’une adaptation des fréquences, des tarifs et des horaires, il suffit que l’autorité délivrante communique ladite information aux autorités compétentes de l’autre Partie contractante.
+Dans les cas d’une modification de moindre importance des conditions
+d’exploitation, en particulier d’une adaptation des fréquences, des tarifs et des horaires, il suffit que l’autorité délivrante communique ladite information aux autorités
+compétentes de l’autre Partie contractante.
 Art. 6
 
 Caducité de l’autorisation
 
-La procédure à suivre en matière de caducité de l’autorisation est conforme aux dispositions de l’art. 9 du règlement (CEE) no 684/92 et de l’art. 44 de l’OCTV34.
+La procédure à suivre en matière de caducité de l’autorisation est conforme aux dispositions de l’art. 9 du règlement (CEE) no 684/92 et de l’art. 44 de l’OCTV37.
 Art. 7
 
 Obligations des transporteurs
@@ -2443,15 +2500,16 @@ Obligations des transporteurs
 1. Sauf cas de force majeure, l’exploitant d’un service régulier est tenu de prendre,
 jusqu’à l’échéance de l’autorisation, toutes les mesures en vue de garantir un service
 de transport répondant aux normes de continuité, de régularité et de capacité ainsi
-34
+
+37
+
+46
 
 RS 744.11
 
-45
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 qu’aux autres conditions fixées par l’autorité compétente conformément à l’art. 2,
 par. 3, de la présente annexe.
@@ -2476,8 +2534,8 @@ de route avant chaque voyage.
 3. Les carnets de feuilles de route sont délivrés par les autorités compétentes de la
 Suisse et de l’Etat membre de la Communauté dans lequel le transporteur est établi
 ou par des organismes désignés par elles.
-4. Le modèle du document de contrôle ainsi que les modalités de son utilisation
-sont déterminés par le règlement (CE) no 2121/98.
+4. Le modèle du document de contrôle ainsi que les modalités de son utilisation sont
+déterminés par le règlement (CE) no 2121/98.
 Art. 9
 
 Attestation
@@ -2493,9 +2551,6 @@ Titres de transport
 
 1. Les voyageurs utilisant un service régulier, à l’exclusion des services réguliers
 spécialisés, doivent être munis, durant tout le voyage, d’un titre de transport, individuel ou collectif, indiquant:
-
-46
-
 –
 
 les points de départ et de destination et, le cas échéant, le retour,
@@ -2503,12 +2558,12 @@ les points de départ et de destination et, le cas échéant, le retour,
 –
 
 la durée de validité du titre de transport,
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
-
-–
+47
 
 0.740.72
+–
+
+Réglementation générale et trafic combiné
 
 le prix du transport.
 
@@ -2560,11 +2615,11 @@ suisse pour les transporteurs suisses.
 conditions qui ont déterminé la délivrance de cette autorisation en vertu du présent
 Accord, et notamment lorsque les autorités compétentes de la Partie contractante où
 le transporteur est établi en fait la demande. Elle en avise immédiatement les autorités compétentes de l’autre Partie contractante.
-47
+48
+
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 4. En cas d’infraction grave ou d’infractions mineures et répétées aux réglementations relatives au transport et en matière de sécurité routière, notamment en ce qui
 concerne les normes applicables aux véhicules, les temps de conduite et de repos des
@@ -2577,11 +2632,11 @@ Ces sanctions sont déterminées en fonction de la gravité de l’infraction co
 le titulaire de la licence communautaire ou la licence similaire suisse pour les transporteurs suisses et en fonction du nombre total des copies conformes dont il dispose
 au regard de son trafic international.
 
-48
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+49
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Annexe 8
 
@@ -2593,45 +2648,55 @@ Pays
 
 Accord signé le
 
+Entrée en vigueur le
+
+Conditions
+
 Allemagne
 
-17.12.195335 1.2.1954
+17.12.195338
+
+1.2.1954
 
 Autriche
 
-22.10.195836 4.4.1959
+22.10.195839
+
+4.4.1959
 
 Belgique
 
-25.2.197537
+25.2.197540
 
 24.7.1975
 
 Danemark
 
-27.8.198138
+27.8.198141
 
 25.3.1982
 
 Espagne
 
-23.1.196339
+23.1.196342
 
 21.8.1963
 
 Finlande
 
-16.1.198040
+16.1.198043
 
 28.5.1981
 
 France
 
-20.11.195141 1.4.1952
+20.11.195144
+
+1.4.1952
 
 Grèce
 
-8.8.197042
+8.8.197045
 
 6.9.1971
 
@@ -2646,24 +2711,6 @@ Irlande
 –
 
 –
-
-Luxembourg 17.5.197243
-
-35
-36
-37
-38
-39
-40
-41
-42
-43
-
-Entrée en vigueur le
-
-1.6.1972
-
-Conditions
 
 art. 4 et 5
 – selon le droit national
@@ -2693,6 +2740,20 @@ Selon le droit national
 art. 3
 – selon le droit national
 
+Luxembourg 17.5.197246
+
+38
+39
+40
+41
+42
+43
+44
+45
+46
+
+50
+
 RS 0.741.619.136
 RS 0.741.619.163
 RS 0.741.619.172
@@ -2703,11 +2764,11 @@ RS 0.741.619.349.1
 RS 0.741.619.372
 RS 0.741.619.518
 
-49
+1.6.1972
+
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 Pays
 
@@ -2719,13 +2780,13 @@ Conditions
 
 Pays-Bas
 
-20.5.195244
+20.5.195247
 
 15.6.1952
 
 Portugal
 
-28.6.197345
+28.6.197348
 
 1.1.1974
 
@@ -2739,26 +2800,31 @@ que le transport des marchandises)
 art. 3
 – selon le droit national
 
-Royaume-Uni 20.12.197446 21.11.1975
+Royaume-Uni 20.12.197449
+
+21.11.1975
+
+12.12.197350
+
+22.4.1974
+
 Suède
 
-44
-45
-46
 47
-
+48
+49
 50
-
-12.12.197347 22.4.1974
 
 RS 0.741.619.636
 RS 0.741.619.654
 RS 0.741.619.367
 RS 0.741.619.714
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+51
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Annexe 9
 
@@ -2777,6 +2843,8 @@ et du transport ferroviaire de marchandises à travers la Suisse.
 marchandises et du transport combiné comprennent au minimum:
 –
 
+52
+
 l’adéquation des horaires et de la vitesse avec les besoins des utilisateurs;
 
 –
@@ -2792,11 +2860,9 @@ pour les utilisateurs en cas de non-respect de ces engagements par les opérateu
 
 les conditions de réservation.
 
-51
-
 0.740.72
 
-Réglementation générale et trafic combiné
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 Annexe 10
 
@@ -2807,11 +2873,11 @@ l’art. 40 sont appliquées selon les modalités suivantes:
 en Suisse.
 (b) elles sont proportionnelles à la catégorie par poids du véhicule.
 
-52
-
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+53
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Acte final
 
@@ -2821,7 +2887,8 @@ de la Communauté européenne,
 réunis le vingt et un juin de l’an mil neuf cent quatre-vingt dix neuf à Luxembourg
 pour la signature de l’accord entre la Communauté européenne et la Confédération
 suisse sur le transport de marchandises et de voyageurs par rail et par route ont
-adopté les déclarations communes mentionnées ci-après et jointes au présent acte final:
+adopté les déclarations communes mentionnées ci-après et jointes au présent acte
+final:
 Déclaration commune relative à l’art. 38, par. 6,
 Déclaration commune relative à de futures négociations additionnelles,
 Ils ont également pris acte des déclarations suivantes annexées au présent acte final:
@@ -2844,11 +2911,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-53
+54
+
+Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
 
 0.740.72
-
-Réglementation générale et trafic combiné
 
 Déclaration commune relative à l’art. 38, par. 6
 Les Parties contractantes déclarent que les dispositions de l’art. 38, par. 6, ne portent
@@ -2857,7 +2924,7 @@ pas préjudice à l’application, dans le cadre du système fédéral suisse, d
 Déclaration commune relative à de futures négociations additionnelles
 La Communauté européenne et la Confédération suisse déclarent leur intention
 d’engager des négociations en vue de conclure des accords dans les domaines
-d’intérêt commun tels que la mise à jour du Protocole 248 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
+d’intérêt commun tels que la mise à jour du Protocole 251 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
 pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces
 négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
@@ -2889,19 +2956,19 @@ votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
-la formule de l’art. 100 de l’accord EEE49.
+la formule de l’art. 100 de l’accord EEE52.
 
-48
-49
-
-54
+51
+52
 
 RS 0.632.401.2
 FF 1992 IV 655
 
-Transport de marchandises et de voyageurs par rail et par route - Ac. avec la CE
+55
 
 0.740.72
+
+Réglementation générale et trafic combiné
 
 Déclaration de la Suisse relative à l’utilisation des contingents (40 t)
 La Suisse déclare qu’au maximum 50 % des contingents prévus à l’art. 8 de l’accord
@@ -2915,14 +2982,17 @@ bilatéral.
 
 Déclaration de la Suisse relative à l’art. 40, par. 4
 l’accord, la Suisse déclare qu’elle fixera les redevances valables jusqu’à l’ouverture
-du premier tunnel de base ou jusqu’au 1er janvier 2008 au plus tard, à un niveau inférieur au montant maximum autorisé par cette disposition. Sur la base de ce calendrier, la Suisse a l’intention de fixer le montant en 2005, 2006 et 2007 à
-292.50 CHF en moyenne et à 350 CHF au maximum.
+du premier tunnel de base ou jusqu’au 1er janvier 2008 au plus tard, à un niveau inférieur au montant maximum autorisé par cette disposition. Sur la base de ce calendrier, la Suisse a l’intention de fixer le montant en 2005, 2006 et 2007 à 292.50 CHF
+en moyenne et à 350 CHF au maximum.
 
 Déclaration de la Suisse relative à la facilitation des procédures
 douanières (art. 43, par. 1)
 Afin de faciliter le dédouanement aux points de passage routiers aux frontières entre
 l’Union européenne et la Suisse, la Suisse s’engage à adopter les mesures suivantes,
 qui seront fixées à titre prioritaire au cours de l’année 1999 par le comité mixte établi en vertu de l’accord de 1992:
+
+56
+
 –
 
 assurer, en coopération avec les bureaux de douane des pays frontaliers, que
@@ -2939,11 +3009,3 @@ assurer, d’ici au 1er janvier 2000, et maintenir par la suite, en coopération
 avec les autorités douanières des pays frontaliers, un temps de dédouanement pour les poids lourds de 30 minutes lors de chaque passage entre la
 Suisse et l’Union (mesuré à partir de l’entrée au premier poste de douane
 jusqu’à la sortie du second).
-
-55
-
-0.740.72
-
-56
-
-Réglementation générale et trafic combiné
