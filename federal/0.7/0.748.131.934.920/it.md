@@ -5,7 +5,7 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225"
 title: "Scambio di note del 12/29 febbraio 1996 che costituisce il complemento n. 3 allegato II (capitolato d'oneri) della Convenzione franco-svizzera del 4 luglio 1949 relativa alla costruzione e all'esercizio dell'aeroporto di Basilea-Mulhouse a Blotzheim"
 lang: "it"
 version: "1996-02-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225/19960228/it/xml/fedlex-data-admin-ch-eli-cc-1996-1225_1225_1225-19960228-it-xml-6.xml"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225/19960229/it/xml/fedlex-data-admin-ch-eli-cc-1996-1225_1225_1225-19960229-it-xml.xml"
 format: "akn"
 ---
 

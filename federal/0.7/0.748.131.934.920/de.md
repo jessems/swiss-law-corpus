@@ -5,7 +5,7 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225"
 title: "Notenaustausch vom 12./29. Februar 1996 über den Nachtrag Nr. 3 zum Anhang II (Pflichtenheft) des französisch-schweizerischen Staatsvertrages vom 4. Juli 1949 über den Bau und Betrieb des Flughafens Basel-Mülhausen in Blotzheim"
 lang: "de"
 version: "1996-02-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225/19960228/de/xml/fedlex-data-admin-ch-eli-cc-1996-1225_1225_1225-19960228-de-xml-6.xml"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1225_1225_1225/19960229/de/xml/fedlex-data-admin-ch-eli-cc-1996-1225_1225_1225-19960229-de-xml.xml"
 format: "akn"
 ---
 
