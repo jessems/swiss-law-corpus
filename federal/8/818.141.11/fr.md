@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire"
 lang: "fr"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20010201-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les déclarations de médecin et de laboratoire
 
 818.141.11
 
-du 13 janvier 1999 (Etat le 13 février 2001)
+du 13 janvier 1999 (Etat le 28 décembre 2001)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 3, al. 3, de l’ordonnance du 13 janvier 1999 sur la déclaration1,
@@ -28,8 +28,7 @@ Objet
 
 de l’homme que les médecins et les laboratoires sont tenus de déclarer. Elle fixe les
 critères de déclaration, les délais de déclaration et les déclarations qui doivent permettre d’identifier les personnes en cause (annexe 1).
-2 Les médecins cantonaux et l’Office fédéral de la santé publique sont également
-tenus de respecter les délais de déclaration mentionnés dans les annexes.
+2 Les médecins cantonaux et l’Office fédéral de la santé publique sont également tenus de respecter les délais de déclaration mentionnés dans les annexes.
 
 Art. 2
 
@@ -149,7 +148,7 @@ No
 
 Numéro de déclaration
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
+Nouvelle teneur selon le ch. I de l’O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
 2001 (RO 2001 285).
 
 Déclarations de médecin et de laboratoire
@@ -221,26 +220,17 @@ personne a séjourné
 A déclarer dans le délai d’une semaine
 Sida
 
+3
+
 11
 
 test VIH positif et première maladie
 définissant le sida d’après les critères
 européens, et chaque décès de sida
 
-Maladie de
-Creutzfeldt-Jakob
-
-15
-
-après examen neurologique à l’hôpital
-selon critères européens de MCJ sporadique: 1. démence progressive, 2.
-résultat EEG et 3. 2 signes cliniques
-sur 4
-
-3
-
-Nouvelle teneur selon le ch. I de l'O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
-2001 (RO 2001 285).
+Nouvelle teneur selon le ch. I de l’O du DFI du 6 déc. 2000 (RO 2001 285). Mise à jour
+selon le ch. II 1 de l’O du DFI du 26 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3397).
 
 3
 
@@ -254,33 +244,21 @@ No a
 
 Critères de déclaration et compléments nécessaires
 
+Maladie de
+Creutzfeldt-Jakob
+
+15
+
+après examen neurologique à l’hôpital
+selon critères européens de MCJ sporadique: 1. démence progressive, 2. résultat EEG et 3. 2 signes cliniques sur
+4
+
 Erythème migrant
 
 16
 
 s’étendant excentriquement, avec ou
 sans anamnèse de tique
-
-Réactions
-vaccinales
-
-17
-
-indépendamment de l’examen d’une
-relation causale, il y a toujours lieu de
-déclarer les événements graves: 1. qui
-se manifestent en règle générale dans
-les 4 à 8 semaines après la vaccination
-et 2. qui sont le motif principal de la
-consultation et 3. que l’on ne peut attribuer de manière certaine à une autre
-cause
-en particulier, il y a lieu de déclarer les
-réactions locales marquées; les réactions systémiques (p. ex. fièvre
->39,5°C, urticaire); les réactions organiques (p.ex. névrite, arthrite,
-thrombopénie); les réactions donnant
-lieu à une hospitalisation, à des dommages persistants ou au décès, ainsi
-que les événements mentionnés dans
-le Compendium suisse des médicaments (spécifier)
 
 Paludisme
 
@@ -415,18 +393,12 @@ Plasmodium
 12
 
 Virus de la rougeole
-M. tuberculosis
-complexe
 
 13
 
-C G A
-
-14
-
-C
-
 4
+
+C G A
 
 C G A
 
@@ -436,11 +408,8 @@ date du prélèvement, espèce, méthode
 (microscopie, test rapide)
 S date du prélèvement, méthode sérologique,
 titre d’anticorps
-date du prélèvement, matériel, espèce,
-mise en évidence de bacilles résistant aux
-acides dans les expectorations, test de résistance
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
+Nouvelle teneur selon le ch. I de l’O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
 2001 (RO 2001 285).
 
 5
@@ -455,12 +424,22 @@ Méthodeb
 
 Commentaire et compléments nécessaires
 
+M. tuberculosis
+complexe
+
+14
+
+C
+
 Campylobacter
 
 20
 
 C
 
+date du prélèvement, matériel, espèce,
+mise en évidence de bacilles résistant aux
+acides dans les expectorations, test de résistance
 date du prélèvement, espèce
 
 C. trachomatis
@@ -504,6 +483,8 @@ Brucella
 
 35
 
+C
+
 Virus de l’encéphalite à tiques
 
 33
@@ -517,8 +498,6 @@ c
 A
 G
 C
-C
-
 C
 
 A
@@ -661,7 +640,7 @@ entérohémorragiques
 23
 24
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
+Nouvelle teneur selon le ch. I de l’O du DFI du 6 déc. 2000, en vigueur depuis le 1er fév.
 2001 (RO 2001 285).
 
 7
