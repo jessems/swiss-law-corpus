@@ -4,22 +4,25 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Verordnung des EFD vom 19. Juni 1995 über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr"
 lang: "de"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20020401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20020401-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-631.149.3
 Verordnung
-über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr
-vom 19. Juni 1995 (Stand am 26. März 2002)
+über die Gewährung von Zollbegünstigungen
+für landwirtschaftliche Rohstoffe im aktiven
+Veredlungsverkehr
+
+631.149.3
+
+vom 19. Juni 1995 (Stand am 21. Dezember 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 39 Absätze 2, 4 und 5 der Verordnung vom 10. Juli 19261
 zum Zollgesetz (ZV),
 im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement,
 verordnet:
-
 Art. 1
 
 Ersatzwaren
@@ -48,11 +51,11 @@ Zollrückerstattung5
 1 Die Höhe der Zollrückerstattung wird nach dem im Zeitpunkt der letzten Ausfuhr
 
 gültigen Zollansatz für die Einfuhr berechnet. Haben die Zollansätze während der
-Gesuchsperiode geändert, so wird die Zollrückerstattung nach dem niedrigeren Ansatz berechnet. Die Gesuchsperiode umfasst die Ausfuhren von einem bis zu zwölf
-Monaten oder wird im Einzelfall von der Oberzolldirektion im Rahmen dieser Zeitspanne festgelegt.
-1bis Für verarbeitete Butter wird ein Zoll von 25.60 Franken je 100 kg netto Butter-
-
-fett rückerstattet.6
+Gesuchsperiode geändert, so wird die Zollrückerstattung nach dem niedrigeren
+Ansatz berechnet. Die Gesuchsperiode umfasst die Ausfuhren von einem bis zu
+zwölf Monaten oder wird im Einzelfall von der Oberzolldirektion im Rahmen dieser
+Zeitspanne festgelegt.
+1bis Für verarbeitete Butter wird ein Zoll von 25.60 Franken je 100 kg netto Butterfett rückerstattet.6
 
 AS 1995 3206
 1
@@ -66,9 +69,6 @@ Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 
 (AS 1999 3043).
 5
 Fassung gemäss Ziff. I der V des EFD vom 18. Dez. 1998 (AS 1999 1340).
-6
-Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3043).
 
 1
 
@@ -92,24 +92,29 @@ Rohstoffmengen
 1 Die Zollrückerstattung wird nach dem Gewicht der Rohstoffe berechnet, die für die
 
 Herstellung der ausgeführten Erzeugnisse benötigt werden. Diese Mengen werden
-nach ihrem prozentualen Anteil gemäss Herstellungsformel für das ausgeführte Erzeugnis ermittelt.
+nach ihrem prozentualen Anteil gemäss Herstellungsformel für das ausgeführte
+Erzeugnis ermittelt.
 2 Entstehen bei der Fabrikation nachweisbar Verluste durch Verdunstung, so wird
 
 die Zollrückerstattung nach dem prozentualen Anteil der Grundstoffmengen im ausgeführten Erzeugnis berechnet.
-3 Auf Fabrikationsverlusten, die nicht durch Verdunstung entstanden sind, wird kei-
+3 Auf
 
-ne Zollrückerstattung gewährt.
+Fabrikationsverlusten, die nicht durch Verdunstung entstanden sind, wird
+keine Zollrückerstattung gewährt.
 Art. 4
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
+6
 7
 8
 
 2
 
+Eingefügt durch Ziff. I der V des EFD vom 20. Okt. 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 3043).
 Fassung gemäss Ziff. I der V des EFD vom 18. Dez. 1998 (AS 1999 1340).
 Eingefügt durch Ziff. I der V des EFD vom 18. Dez. 1998 (AS 1999 1340).
 
@@ -129,11 +134,13 @@ Stotzen vom Rind (Eckstück, Unterspälte, Fisch [runder Mocken], Nuss) zur Hers
 Eier
 Weichweizen
 Ölsaaten und ölhaltige Früchte
+Frischer Rahm zur Herstellung von Speiseeis
 
 9
 
 Fassung gemäss Ziff. I der V des EFD vom 22. Sept. 2000 (AS 2000 2667). Bereinigt
-gemäss Ziff. I der V des EFD vom 12. März 2002 (AS 2002 411).
+gemäss Ziff. I der V des EFD vom 12. März 2002 (AS 2002 411) und vom 8. Dez. 2004
+(AS 2004 5049).
 
 3
 

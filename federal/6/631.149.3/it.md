@@ -4,8 +4,8 @@ sr: "631.149.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206"
 title: "Ordinanza del DFF del 19 giugno 1995 concernente la concessione di agevolazioni doganali sui prodotti agricoli di base nel traffico di perfezionamento attivo"
 lang: "it"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20020401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20020401-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3206_3206_3206/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3206_3206_3206-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,13 @@ di perfezionamento attivo
 
 631.149.3
 
-del 19 giugno 1995 (Stato 26 marzo 2002)
+del 19 giugno 1995 (Stato 21 dicembre 2004)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 39 capoversi 2, 4 e 5 dell’ordinanza del 10 luglio 19261 della legge
 sulle dogane (OLD);
 d’intesa con il Dipartimento federale dell’economia2,
 ordina:
-
 Art. 1
 
 Merci equivalenti
@@ -49,13 +48,13 @@ Art. 2
 
 Restituzione del dazio6
 
-1 L’ammontare della restituzione del dazio viene calcolato in base all’aliquota di da-
+1 L’ammontare della restituzione del dazio viene calcolato in base all’aliquota di
 
-zio applicata all’importazione al momento dell’ultima esportazione. Se le aliquote di
-dazio sono state modificate durante il periodo di domanda, la restituzione del dazio
-viene calcolata fondandosi sull’aliquota inferiore. Il periodo di domanda oscilla tra
-uno e dodici mesi o, nel singolo caso, viene determinato dalla Direzione generale
-delle dogane in tale lasso di tempo.
+dazio applicata all’importazione al momento dell’ultima esportazione. Se le aliquote
+di dazio sono state modificate durante il periodo di domanda, la restituzione del
+dazio viene calcolata fondandosi sull’aliquota inferiore. Il periodo di domanda
+oscilla tra uno e dodici mesi o, nel singolo caso, viene determinato dalla Direzione
+generale delle dogane in tale lasso di tempo.
 
 RU 1995 3206
 1
@@ -78,8 +77,7 @@ Nuovo testo giusta il n. I dell’O del DFF del 18 dic. 1998 (RU 1999 1340).
 
 Fondamenti per la riscossione del dazio
 
-1bis
-Per il burro trasformato è restituito un dazio di franchi 25.60 per 100 kg peso
+1bis Per il burro trasformato è restituito un dazio di franchi 25.60 per 100 kg peso
 netto di grasso butirrico.7
 2 Per gli oli e i grassi alimentari trasformati è restituito un dazio di 159.50 franchi
 
@@ -87,16 +85,17 @@ per 100 kg peso netto (base prodotto raffinato).8
 2bis Le domande di restituzione vanno presentate entro 2 anni dall’esportazione della
 
 merce.9
-3 La restituzione del dazio è accordata solo verso presentazione delle quietanze doganali stese durante il periodo di domanda.
+3 La restituzione del dazio è accordata solo verso presentazione delle quietanze
 
+doganali stese durante il periodo di domanda.
 Art. 3
 
 Prodotti di base
 
-1 La restituzione del dazio viene calcolata secondo il peso dei prodotti di base ne-
+1 La restituzione del dazio viene calcolata secondo il peso dei prodotti di base neces-
 
-cessari alla fabbricazione dei prodotti esportati. Tali quantità sono stabilite fondandosi sulla loro percentuale secondo la formula di fabbricazione per il prodotto
-esportato.
+sari alla fabbricazione dei prodotti esportati. Tali quantità sono stabilite fondandosi
+sulla loro percentuale secondo la formula di fabbricazione per il prodotto esportato.
 2 Se durante la fabbricazione si verificano delle perdite comprovatamente dovute a
 
 evaporazione, la restituzione del dazio viene calcolata secondo la percentuale di
@@ -135,14 +134,15 @@ Caffè greggio
 Carne per l’approvvigionamento delle cucine dei servizi di bordo delle compagnie
 aeree
 Coscia di manzo (anca, sottofesa, girello [magatello], noce) per la produzione di carne secca
+Crema di latte, fresca, per la fabbricazione di gelati
 Grano tenero
 Semi e frutti oleosi
 Uova
 
 10
 
-Nuovo testo giusta il n. I dell’O del DFF del 22 set. 2000 (RU 2000 2667). Aggiornato
-dal n. I dell’O del DFF del 12 mar. 2002 (RU 2002 411).
+Nuovo testo giusta il n. I dell’O del DFF del 22 set. 2000 (RU 2000 2667). Aggiornato dal
+n. I dell’O del DFF del 12 mar. 2002 (RU 2002 411) e dell’8 dic. 2004 (RU 2004 5049).
 
 3
 
