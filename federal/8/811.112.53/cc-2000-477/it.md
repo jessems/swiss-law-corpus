@@ -4,8 +4,8 @@ sr: "811.112.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/477"
 title: "Ordinanza del 31 ottobre 2000 concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi in Scienze farmaceutiche del dipartimento di farmacia dell'Università di Basilea e per il diploma federale per farmacisti"
 lang: "it"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/477/20001101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-477-20001101-it-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/477/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-477-20031001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente la sperimentazione di un modulo speciale
 di insegnamento e di esame per il corso di studi
 in Scienze farmaceutiche del dipartimento di farmacia
 dell’Università di Basilea e per il diploma federale per farmacisti
-del 31 ottobre 2000 (Stato 12 dicembre 2000)
+del 31 ottobre 2000 (Stato 23 settembre 2003)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
@@ -75,9 +75,9 @@ Composizione degli studi
 
 studio professionale biennale e un anno di assistenza.
 2 Durante lo studio di base vengono svolti due esami propedeutici, durante lo studio
+
 professionale l’esame di diploma e alla fine dell’anno di assistenza l’esame finale
 che conduce al diploma federale di farmacista.
-
 Art. 5
 
 Contenuti dell’insegnamento
@@ -89,8 +89,13 @@ anatomia/fisiologia).
 2 Lo studio professionale si basa sulle conoscenze, le capacità e le tecniche dello
 
 studio di base e comprende le conoscenze, le capacità e le tecniche riguardanti tutto
-il settore dei medicinali, dall’origine delle sostanze fino all’impiego da parte del paziente.
-3 Il quinto anno comprende un’assistenza di durata annuale in una farmacia pubblica, in una farmacia d’ospedale o nell’industria farmaceutica. Nel quinto anno oltre alle conoscenze, le capacità e le tecniche dello studio di base e dello studio professionale vengono insegnati gli elementi fondamentali di tutti i settori della farmacia per l’assunzione di responsabilità farmaceutiche in qualità di professionista sanitario.
+il settore dei medicinali, dall’origine delle sostanze fino all’impiego da parte del
+paziente.
+3 Il quinto anno comprende un’assistenza di durata annuale in una farmacia pub-
+
+blica, in una farmacia d’ospedale o nell’industria farmaceutica. Nel quinto anno oltre
+alle conoscenze, le capacità e le tecniche dello studio di base e dello studio professionale vengono insegnati gli elementi fondamentali di tutti i settori della farmacia per l’assunzione di responsabilità farmaceutiche in qualità di professionista
+sanitario.
 
 Sezione 3: Esami in generale
 Art. 6
@@ -148,6 +153,8 @@ Ammissione agli esami
 dio complementare prescritti dall’Università e hanno superato le verifiche di conoscenze intermedie in essi previste.
 2 L’Università rilascia gli attestati di studio e segnala alla Giunta direttiva per gli
 esami federali per le professioni mediche (Giunta direttiva) gli studenti che non soddisfano i requisiti di cui al capoverso 1.
+3 La Giunta direttiva decide in merito all’ammissione agli esami di un candidato o
+alla revoca di un’ammissione già concessa.2
 
 Art. 8
 
@@ -188,11 +195,12 @@ L’esclusione definitiva dal modulo speciale comporta l’esclusione definitiva
 ulteriore esame comparabile nelle professioni mediche (modulo speciale o corso di
 studi tradizionale in altre facoltà).
 
-Sezione 4: Primo e secondo esame propedeutico
-Art. 13
-1 Dopo il primo anno di studi si effettua il primo esame propedeutico e dopo il se-
+2
 
-condo anno, il secondo.
+Introdotto dal n. 1. dell’all. all’O del DFI del 3 set. 2003, concernente la sperimentazione
+di un modulo speciale d’insegnamento e d’esame per il corso di studi in scienze
+farmaceutiche del dipartimento di farmacia dell’Università di Ginevra e per il diploma
+federale di farmacista (RS 811.112.55).
 
 3
 
@@ -200,6 +208,11 @@ condo anno, il secondo.
 
 Professioni sanitarie
 
+Sezione 4: Primo e secondo esame propedeutico
+Art. 13
+1 Il primo e il secondo esame propedeutico si tengono durante e/o alla fine del corri-
+
+spondente anno di studio.3
 2 Al secondo esame propedeutico sono ammessi gli studenti che:
 
 a.
@@ -213,10 +226,10 @@ hanno effettuato una pratica d’ospedale della durata di almeno sei settimane.
 3 Il primo e il secondo esame propedeutico comprendono ognuno quattro singoli
 
 esami che consistono in uno o più esami parziali.
-4 Per ogni singolo esame è assegnato un voto principale calcolato sulla media dei
+4 Per ogni singola prova d’esame viene assegnato un voto principale calcolato sulla
 
-voti parziali conseguiti negli esami parziali che lo compongono e arrotondato al
-mezzo voto.
+media ponderata dei voti dei relativi esami parziali e arrotondato al mezzo punto. Gli
+esami parziali possono essere valutati al decimo di punto.4
 5 Il primo e il secondo esame propedeutico si considerano non superati se più di due
 
 voti principali sono inferiori al 4 o un voto principale è inferiore al 3.
@@ -238,10 +251,29 @@ Tesi di diploma
 
 almeno 16 settimane.
 2 La tesi di diploma comprende un lavoro sperimentale pluridisciplinare nei settori
+
 delle scienze farmaceutiche con un rapporto conclusivo.
 3 La tesi di diploma è superata se la relativa valutazione raggiunge almeno il voto 4.
 
+3
+
+4
+
+4
+
+Nuovo testo giusta il n. 1. dell’all. all’O del DFI del 3 set. 2003, concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il corso di studi in
+scienze farmaceutiche del dipartimento di farmacia dell’Università di Ginevra e per il
+diploma federale di farmacista (RS 811.112.55).
+Nuovo testo giusta il n. 1. dell’all. all’O del DFI del 3 set. 2003, concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il corso di studi in
+scienze farmaceutiche del dipartimento di farmacia dell’Università di Ginevra e per il
+diploma federale di farmacista (RS 811.112.55).
+
+Sperimentazione di un modulo speciale in scienze farmaceutiche
+all’Università di Basilea
+
 Art. 16
+
+811.112.53
 
 Esame professionale teorico
 
@@ -255,14 +287,7 @@ voti parziali conseguiti negli esami parziali che lo compongono e arrotondato al
 mezzo voto.
 3 L’esame professionale teorico si considera non superato se più di due voti principali sono inferiori al 4 o un voto principale è inferiore al 3.
 
-4
-
-Sperimentazione di un modulo speciale in scienze farmaceutiche
-all’Università di Basilea
-
 Art. 17
-
-811.112.53
 
 Risultato complessivo dell’esame di diploma
 
@@ -279,7 +304,10 @@ Ripetizione
 1 La tesi di diploma e l’esame professionale teorico possono essere ripetuti singo-
 
 larmente ognuno una volta.
-2 Nella ripetizione dell’esame professionale teorico non è ammesso cambiare la ripartizione delle materie e le materie scelte per lo studio complementare.
+2 Nella ripetizione dell’esame professionale teorico non
+
+è ammesso cambiare la
+ripartizione delle materie e le materie scelte per lo studio complementare.
 
 Sezione 6: Esame finale
 Art. 19
@@ -301,6 +329,12 @@ Risultato e ripetizione
 
 al 4 o un voto è inferiore al 3.
 2 L’esame finale può essere ripetuto due volte.
+
+5
+
+811.112.53
+
+Professioni sanitarie
 
 Sezione 7: Tasse e indennità
 Art. 22
@@ -332,18 +366,12 @@ esame finale
 
 per la sola ripetizione dell’esame professionale specialistico viene riscossa una tassa
 di 560 franchi.
-5
-
-811.112.53
-
 Art. 23
-
-Professioni sanitarie
 
 Indennità per liberi professionisti
 
 I farmacisti liberi professionisti ricevono un supplemento del 200 per cento sulle
-indennità disciplinate dall’ordinanza del 12 novembre 19842 che stabilisce le tasse e
+indennità disciplinate dall’ordinanza del 12 novembre 19845 che stabilisce le tasse e
 le indennità riguardanti gli esami federali per le professioni mediche.
 
 Sezione 8: Disposizioni finali
@@ -361,7 +389,7 @@ Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 1° novembre 19993 concernente la sperimentazione di un modulo
+L’ordinanza del 1° novembre 19996 concernente la sperimentazione di un modulo
 speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di
 Basilea è abrogata.
 Art. 27
@@ -370,10 +398,26 @@ Disposizioni transitorie
 
 1 Il presente modulo vale per studenti del secondo anno di studi a partire dal 2001/
 
-2002, del terzo anno di studi a partire dal 2002/2003, del quarto anno di studi a partire dal 2003/2004 e del quinto anno di studi a partire dal 2004/2005. Le disposizioni concernenti la tesi di diploma sono applicabili immediatamente anche per chi
-studia secondo il diritto vigente; l’articolo 15 della presente ordinanza è applicabile
-per analogia.
+2002, del terzo anno di studi a partire dal 2002/2003, del quarto anno di studi a partire dal 2003/2004 e del quinto anno di studi a partire dal 2004/2005. Le disposizioni
+concernenti la tesi di diploma sono applicabili immediatamente anche per chi studia
+
+5
+6
+
+6
+
+RS 811.112.11
+[RU 1999 3596]
+
+Sperimentazione di un modulo speciale in scienze farmaceutiche
+all’Università di Basilea
+
+811.112.53
+
+secondo il diritto vigente; l’articolo 15 della presente ordinanza è applicabile per
+analogia.
 2 Per esami secondo il diritto vigente viene effettuata ogni anno solo una sessione
+
 d’esami se lo stesso anno viene effettuato parallelamente l’esame pertinente in base
 al modulo.
 3 Gli esami secondo il diritto vigente si svolgono l’ultima volta negli anni:
@@ -405,21 +449,7 @@ esame finale
 4 Sulla prosecuzione degli studi in base al modulo decide la Giunta direttiva su pro-
 
 posta dell’Università.
-
-2
-3
-
-6
-
-RS 811.112.11
-[RU 1999 3596]
-
-Sperimentazione di un modulo speciale in scienze farmaceutiche
-all’Università di Basilea
-
 Art. 28
-
-811.112.53
 
 Entrata in vigore
 
