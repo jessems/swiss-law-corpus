@@ -4,8 +4,8 @@ sr: "0.672.915.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/587"
 title: "Convention du 23 avril 1997 entre la Confédération suisse et la République argentine en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec protocoles)"
 lang: "fr"
-version: "2000-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/587/20001123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-587-20001123-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/587/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-587-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
