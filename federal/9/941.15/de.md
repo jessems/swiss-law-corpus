@@ -1,0 +1,46 @@
+---
+jurisdiction: "CH"
+sr: "941.15"
+eli: "https://fedlex.data.admin.ch/eli/cc/1984/845_845_845"
+title: "Bundesbeschluss vom 14. Dezember 1983 über den Beitritt zu den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds"
+lang: "de"
+version: "1983-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/845_845_845/19831214/de/xml/fedlex-data-admin-ch-eli-cc-1984-845_845_845-19831214-de-xml-5.xml"
+format: "akn"
+---
+
+941.15
+
+Bundesbeschluss <br>über den Beitritt <br>zu den Allgemeinen Kreditvereinbarungen <br>des Internationalen Währungsfonds
+
+vom 14. Dezember 1983 (Stand am 14. Dezember 1983)
+
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
+
+gestützt auf Artikel 8 der Bundesverfassung[^1], <br>nach Einsicht in eine Botschaft des Bundesrates vom 29. Juni 1983[^2]
+
+beschliesst:
+
+###### Art. 1
+
+<sup>1</sup> Der Beitritt der Schweiz zu den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds[^3] wird genehmigt.
+
+<sup>2</sup> Der Bundesrat wird ermächtigt, den Beitritt für eine Teilnahme während der neuen, fünfjährigen Laufzeit der Allgemeinen Kreditvereinbarungen zu erklären.
+
+<sup>3</sup> Die Schweizerische Nationalbank ist teilnehmende Institution der Allgemeinen Kreditvereinbarungen. Sie wirkt für die Durchführung der Teilnahme mit dem Bundesrat zusammen. Die Einzelheiten werden vom Bundesrat nach Absprache mit der Schweizerischen Nationalbank festgelegt. Der Bundesrat unterrichtet die eidgenössischen Räte über die Beteiligung der Schweiz an den Allgemeinen Kreditvereinbarungen.
+
+<sup>4</sup> Die Kreditgewährungen der Nationalbank im Rahmen der Allgemeinen Kreditvereinbarungen erfolgen ohne Garantie des Bundes.
+
+###### Art. 2
+
+Der Bundesrat wird in seiner Beitrittserklärung zu den Allgemeinen Kreditvereinbarungen[^4] zu Handen des Internationalen Währungsfonds auf die Grundsätze des Bundesgesetzes vom 19. März 1976[^5] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe hinweisen, die bei Aktionen zugunsten von Entwicklungsländern beachtet werden sollen.
+
+###### Art. 3
+
+Dieser Beschluss untersteht nicht dem Staatsvertragsreferendum.
+
+[^1]: SR 101
+[^2]: BBl 1983 II 1367
+[^3]: SR 0.941.15
+[^4]: SR 0.941.15
+[^5]: SR 974.0
