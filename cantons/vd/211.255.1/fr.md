@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.255.1"
 title: "RÈGLEMENT concernant l'administration des tutelles et curatelles"
 lang: "fr"
-version: "2002-01-21"
-source: "https://www.lexfind.ch/tolv/121909/fr"
+version: "2002-02-21"
+source: "https://www.lexfind.ch/tolv/121912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22015"
 format: "pdf"
 ---
@@ -475,7 +475,7 @@ Art. 3
 lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 210.11)
+Comm. B : Code de procédure civile du 14.12.1966 (RSV 210.11)
 
 Art. 5
 
