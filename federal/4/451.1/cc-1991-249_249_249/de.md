@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)"
 short: "NHV"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20000801-de-pdf-a.pdf"
+version: "2001-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20010501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 451.1
 
 (NHV)
-vom 16. Januar 1991 (Stand am 10. Juli 2001)
+vom 16. Januar 1991 (Stand am 15. Mai 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Bundesgesetzes vom 1. Juli 19661 über den Natur- und
@@ -1093,6 +1093,7 @@ Spierstaudenflur
 Trockenrasen, magere Wiesen und Weiden
 Alysso-Sedion
 Caricion ferrugineae
+
 72
 
 Thermophile Kalkfelsgrusflur
@@ -1343,7 +1344,7 @@ Türkenbund
 Büchsenkraut
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1869, 2001 1662).
+(AS 2000 1869).
 
 451.1
 
@@ -1418,9 +1419,10 @@ Drepanocladus vernicosus (Mitt.)
 Warnst.
 Frullania parvistipula Steph.
 Leucobryum glaucum aggr.
-Phaeoceros laevis ssp. carolinianus
-(Michx.) Prosk.
+Phaeoceros laevis (L.) Prosk.
 Riccia breidleri Steph.
+Ricciocarpos natans (L.) Corda
+Sphagnum sp.
 
 Trichterlilie, Paradieslilie
 Gewöhnliche Küchenschelle
@@ -1443,7 +1445,8 @@ ein Sack-Lebermoos
 Weissmoos, „Klumpenmoos„
 Gelbhornmoos
 Breidlers Stern-Lebermoos
-
+Schwimm-Lebermoos
+Torfmoose od. Bleichmoose, alle Arten
 19
 
 451.1
@@ -1454,17 +1457,15 @@ wissenschaftlich
 
 deutsch
 
-Ricciocarpos natans (L.) Corda
-Sphagnum sp.
 Tayloria rudolphiana (Garov.) B.,
 S. & G.
 
-Schwimm-Lebermoos
-Torfmoose od. Bleichmoose, alle Arten
 Rudolphs Trompetenmoos
 
 Lichenes
+
 Grossflechten
+
 Gyalecta ulmi (Sw.) Zahlbr.
 Heterodermia sp.
 alle Arten
@@ -1494,7 +1495,9 @@ Usnea longissima Ach.
 Engelshaarflechte
 Usnea wasmuthii (Räsänen)
 Basidiomycetes
+
 Grosspilze
+
 Boletus regius Krombholz
 Echter Königsröhrling
 Clavaria zollingeri Léveille
@@ -1621,9 +1624,9 @@ Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
 
 451.1
 
-Natur- und Heimatschutz
-
 wissenschaftlich
+
+Natur- und Heimatschutz
 
 deutsch
 
@@ -1887,6 +1890,7 @@ Saperda octopunctata (Scop.)
 Saperda perforata (Pallas)
 Saperda punctata (L.)
 Saperda similis Laich.
+
 24
 
 Eichenheldbock, Eichenspiessbock
@@ -2008,11 +2012,9 @@ Andreaea blyttii Schimp. ssp. angustata Blytts Klaffmoos
 Andreaea rothii Web. & Mohr
 Roths Klaffmoos
 Atractylocarpus alpinus (Milde) Lindb.
-Barbula rigidula ssp. verbana
-(Nich.&Dix.) Podp.
-Bryum argenteum ssp. veronense (De
+Barbula rigidula (Hedw.) Mitt.
+Bryum argenteum Hedw.
 (Silber-)Birnmoos
-Not.) Amann
 Buxbaumia viridis (Lam. & DC.)
 Grünes Koboldmoos
 Moug. & Nestl.
@@ -2041,32 +2043,32 @@ Scapania scapanioides (Mass.) Grolle
 ein Spaten-Lebermoos
 Seligeria austriaca Schauer
 ein Zwergmoos
-
+Seligeria carniolica (Breidl. & Beck)
+ein Zwergmoos
+Nyh.
+Tetrodontium ovatum (Funck) Schwaegr.
 75
 
 26
 
 Fassung gemäss Ziff. II der V vom 19. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1869, 2001 1662).
+(AS 2000 1869).
 
 451.1
 
 Verordnung
 
+Ulota rehmannii Jur. ssp. macrospora
+(Bauer & Warnst.) Podp.
+(=U. macrospora)
+
+ein Krausblattmoos
+
+Tierarten
 wissenschaftlich
 
 deutsch
 
-Seligeria carniolica (Breidl. & Beck)
-ein Zwergmoos
-Nyh.
-Tetrodontium ovatum (Funck) Schwaegr.
-Ulota rehmannii Jur. ssp. macrospora
-ein Krausblattmoos
-(Bauer & Warnst.) Podp.
-(=U. macrospora)
-
-Tierarten
 Annelida
 
 Ringelwürmer

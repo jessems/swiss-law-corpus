@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage (OPN)"
 short: "OPN"
 lang: "fr"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20000801-fr-pdf-a.pdf"
+version: "2001-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20010501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20010501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de la nature et du paysage
 451.1
 
 (OPN)
-du 16 janvier 1991 (Etat le 10 juillet 2001)
+du 16 janvier 1991 (Etat le 15 mai 2001)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du
@@ -27,7 +27,7 @@ en application de la Convention du 19 septembre 1979 relative à la conservation
 la vie sauvage et du milieu naturel de l’Europe3,4
 arrête:
 
-Section 1
+Section 1:
 Protection de la nature, protection du paysage et conservation
 des monuments historiques lors de l’accomplissement des tâches
 de la Confédération5
@@ -73,6 +73,7 @@ historiques8
 1 L’Office fédéral de l’environnement, des forêts et du paysage (OFEFP) et l’Office
 fédéral de la culture (OFC) sont à la disposition des autorités compétentes pour les
 conseiller dans l’accomplissement des tâches de la Confédération qui leur incombent.
+
 2 Les autorités compétentes de la Confédération demandent un avis aux cantons lors-
 
 qu’elles remplissent une des tâches fédérales définies à l’art. 2 LPN. La collaboration de l’OFEFP et de l’OFC est régie par l’art. 3, al. 4, LPN.9
@@ -85,7 +86,7 @@ demander en vertu de l’art. 7 LPN une expertise de la commission fédérale co
 
 Art. 312
 
-Section 2
+Section 2:
 Soutien accordé par la Confédération à la protection de la nature, à la
 protection du paysage et à la conservation des monuments historiques13
 Art. 4
@@ -144,11 +145,10 @@ c.
 De mesures prises sur la base de décisions rendues sur recours, qui ont force
 de chose jugée;
 
-4 Lorsque les mesures prévues nécessitent des modifications importantes ou entraî-
-
-nent des frais supplémentaires, il y a lieu de présenter immédiatement une demande
+4 Lorsque les mesures prévues nécessitent des modifications importantes ou entraînent des frais supplémentaires, il y a lieu de présenter immédiatement une demande
 complémentaire. Si cette demande n’est pas présentée, l’OFEFP ou l’OFC peuvent
 refuser une augmentation de la subvention fédérale allouée.16
+
 Art. 5
 
 Taux de la subvention
@@ -211,6 +211,7 @@ Pour l’ancienne teneur, voir RO 1991 249.
 Protection de la nature et du paysage
 
 3 Dans des cas fondés, les subventions accordées par des organisations qui se vouent
+
 à la protection de la nature, à la protection du paysage ou à la conservation des monuments historiques ou par des paroisses peuvent être ajoutées, avec leur accord, au
 montant alloué par le canton.19
 4 Le taux de la subvention peut être réduit, lorsque:
@@ -434,10 +435,7 @@ Recherche, formation, relations publiques
 être présentées à l’OFEFP ou à l’OFC.
 2 Pour le reste, les articles 4, 6 et 9 à 11 sont applicables par analogie.
 
-Section 3
-
-Protection de la flore et de la faune indigènes
-
+Section 3: Protection de la flore et de la faune indigènes
 Art. 13
 
 Principe
@@ -566,8 +564,8 @@ Désignation des biotopes d’importance nationale
 visés par leur protection et la fixation des délais pour prescrire les mesures de protection au sens de l’article 18a LPN sont réglées dans des ordonnances particulières
 (inventaires).
 2 Les inventaires ne sont pas exhaustifs; ils seront régulièrement réexaminés et mis à
-
 jour.
+
 34
 35
 
@@ -603,8 +601,9 @@ Art. 18
 Indemnités pour les biotopes d’importance régionale
 et locale ainsi que pour la compensation écologique
 
-1 La Confédération soutient les cantons en leur allouant des indemnités pour les
+1 La Confédération soutient les cantons en leur allouant
 
+des indemnités pour les
 biotopes d’importance régionale et locale ainsi que pour la compensation écologique. Selon la capacité financière des cantons, le taux de ces indemnités est de:
 a.
 
@@ -643,7 +642,7 @@ plantes sauvages des espèces désignées dans l’annexe 2.
 
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
-Nouvelle teneur selon l’art. 22 ch. 2 de l’O du 4 avril 2001 sur la qualité écologique
+Nouvelle teneur selon l'art. 22 ch. 2 de l’O du 4 avril 2001 sur la qualité écologique
 (RS 910.14).
 RS 910.13
 RS 910.14
@@ -667,8 +666,8 @@ De les emporter, envoyer, mettre en vente, exporter, remettre à d’autres pers
 oeufs, larves, pupes et nids, ou d’apporter son concours à de tels actes.
 
 3 L’autorité compétente peut accorder d’autres autorisations exceptionnelles, en plus
-de celles prévues par l’article 22, 1er alinéa, LPN,
 
+de celles prévues par l’article 22, 1er alinéa, LPN,
 a.
 
 Si ces mesures servent à maintenir la diversité biologique;
@@ -725,7 +724,7 @@ coordination et la simplification des procédures de décision (RO 2000 703).
 
 Ordonnance
 
-Section 3a
+Section 3a:
 Marais et sites marécageux d’une beauté particulière et d’importance
 nationale44
 Art. 21a45
@@ -753,10 +752,7 @@ pour cent au maximum. Pour le reste, les articles 4, 5, 5e alinéa, et 6 à 10 s
 de sites marécageux d’une beauté particulière et d’importance nationale est régie par
 les articles 17 et 19.
 
-Section 4
-
-Exécution
-
+Section 4: Exécution
 Art. 23
 
 Organes fédéraux
@@ -792,9 +788,9 @@ et la simplification des procédures de décision (RO 2000 703).
 Protection de la nature et du paysage
 
 2 La Commission fédérale pour la protection de la nature et du paysage (CFNP) et la
+
 Commission fédérale des monuments historiques (CFMH) sont les commissions
 consultatives compétentes de la Confédération pour les affaires touchant à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques.49
-
 Art. 2450
 
 Organisation de la CFNP et de la CFMH
@@ -807,6 +803,7 @@ représentés. Le Conseil fédéral en élit les membres et désigne le préside
 reste, les commissions sont organisées de manière autonome.
 2 L’OFEFP et l’OFC peuvent, sur la proposition de la CFNP et de la CFMH, nommer à la fonction de consultant des personnes qui possèdent des connaissances spéciales. Ces personnes conseillent les commissions, ainsi que l’OFEFP et l’OFC, dans
 leurs propres domaines d’activité.
+
 3 Le règlement interne de la CFNP est soumis à l’approbation du DETEC et celui de
 la CFMH à l’approbation du Département fédéral de l’intérieur (DFI).51
 4 L’OFEFP et l’OFC se chargent des secrétariats, dont les frais sont imputés aux lignes budgétaires correspondantes.
@@ -955,8 +952,8 @@ de la configuration du terrain dans les biotopes d’importance nationale
 (art. 18a LPN) ou les sites marécageux (art. 23b LPN).
 
 3 Lorsque la CFNP, la CFMH, l’OFEFP et l’OFC ont coopéré à un projet au sens de
-
 l’article 2, l’autorité compétente leur communique sur demande les décisions y relatives.
+
 Art. 27a64
 
 Surveillance et suivi
@@ -1029,9 +1026,9 @@ base des renseignements et des documents disponibles ne se détériore pas.
 2 Le financement de mesures en vertu du 1er alinéa, lettres a et b, est régi par l’article
 17, en vertu du 1er alinéa, lettre c, par l’article 22a.69
 3 Les autorités, services, instituts et établissements fédéraux prennent les mesures
+
 immédiates prévues au premier alinéa, lettres a et c, dans les domaines relevant de
 leur compétence en vertu de la législation fédérale spéciale y relative.70
-
 Art. 30
 
 Entrée en vigueur
@@ -1382,7 +1379,7 @@ Mélampyre des bois
 72
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1869, 2001 1662).
+(RO 2000 1869).
 
 19
 
@@ -1461,8 +1458,8 @@ Polystic à dents sétacées
 
 Bryophyta
 
-Bryophytes
-(mousses, hépatiques etanthocérotes)
+Bryophytes (mousses, hépatiques et
+anthocérotes)
 
 Barbula asperifolia Mitt.
 Breutelia chrysocoma (Hedw.) Lindb.
@@ -1470,12 +1467,12 @@ Bryum versicolor B. & S.
 Drepanocladus vernicosus (Mitt.) Warnst.
 Frullania parvistipula Steph.
 Leucobryum glaucum aggr.
-Phaeoceros laevis ssp. carolinianus
-(Michx.) Prosk.
+Phaeoceros laevis (L.) Prosk.
 Riccia breidleri Steph.
 Ricciocarpos natans (L.) Corda
 Sphagnum sp.
 Sphaigne, toutes les espèces
+Tayloria rudolphiana (Garov.) B., S. & G.
 
 20
 
@@ -1487,7 +1484,6 @@ Nom scientifique
 
 français
 
-Tayloria rudolphiana (Garov.) B., S. & G.
 Lichenes
 
 Lichens
@@ -1664,8 +1660,8 @@ français
 
 Orthoptera
 
-Orthoptères
-(sauterelles, criquets et grillons)
+Orthoptères (sauterelles, criquets et
+grillons)
 
 Aiolopus thalassinus (Fabr.)
 Calliptamus italicus (L.)
@@ -2012,10 +2008,8 @@ Andreaea blyttii Schimp. ssp. angustata
 (Limpr.) Schultze-Mot. (=A. heinemannii)
 Andreaea rothii Web. & Mohr
 Atractylocarpus alpinus (Milde) Lindb.
-Barbula rigidula spp. verbana
-(Nich.&Dix.) Podp..
-Bryum argenteum spp. veronense (De
-Not.) Amann.
+Barbula rigidula (Hedw.) Mitt.
+Bryum argenteum Hedw.
 Buxbaumia viridis (Lam. & DC.)
 Moug. & Nestl.
 Dicranum viride (Sull. & Lesq.) Lindb.
@@ -2035,11 +2029,13 @@ Scapania scapanioides (Mass.) Grolle
 Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
-
+Ulota rehmannii Jur. ssp. macrospora
+(Bauer & Warnst.) Podp.
+(=U. macrospora)
 74
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1869, 2001 1662).
+(RO 2000 1869).
 
 27
 
@@ -2047,9 +2043,6 @@ Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1
 
 Protection de la nature et du paysage
 
-Ulota rehmannii Jur. ssp. macrospora
-(Bauer & Warnst.) Podp.
-(=U. macrospora)
 Espèces animales
 Nom scientifique
 
