@@ -4,8 +4,8 @@ sr: "946.204"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/23"
 title: "Verordnung vom 25. November 1998 über Massnahmen gegenüber der UNITA"
 lang: "de"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/23/20011108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-23-20011108-de-pdf-a.pdf"
+version: "2002-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/23/20020627/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-23-20020627-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.204
 
-vom 25. November 1998 (Stand am 28. Dezember 2001)
+vom 25. November 1998 (Stand am 23. Juli 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 102 Ziffer 8 der Bundesverfassung1,2
@@ -160,11 +160,7 @@ der Abschluss oder die Erneuerung von Direktversicherungen.
 3 Im Zweifelsfall entscheidet das seco, welche Luftfahrzeuge von diesem Verbot be-
 
 troffen sind.5
-Art. 9
-
-Einreise in die Schweiz und Durchreise
-
-Die Einreise in die Schweiz oder die Durchreise durch schweizerisches Hoheitsgebiet ist den in Anhang 3 aufgeführten hochrangigen Amtsträgern der UNITA und ihren erwachsenen Familienmitgliedern verboten.
+Art. 96
 Art. 10
 
 UNITA-Büros
@@ -175,7 +171,7 @@ Art. 11
 
 Ausnahmen
 
-Das seco6 entscheidet nach Rücksprache mit der Politischen Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten und dem Bundesamt für
+Das seco7 entscheidet nach Rücksprache mit der Politischen Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten und dem Bundesamt für
 Zivilluftfahrt des Eidgenössischen Departements für Umwelt, Verkehr, Energie und
 Kommunikation über Ausnahmebewilligungen aus medizinischen und humanitären
 Gründen betreffend die in den Artikeln 3, 4 und 6–9 verhängten Verbote.
@@ -184,7 +180,7 @@ Art. 12
 Geltungsbereich der Artikel 2–4 und 8
 
 Die Artikel 2–4 und 8 gelten nur insoweit, als nicht das Güterkontrollgesetz vom
-13. Dezember 19967, das Kriegsmaterialgesetz vom 13. Dezember 19968 und deren
+13. Dezember 19968, das Kriegsmaterialgesetz vom 13. Dezember 19969 und deren
 Ausführungsverordnungen anwendbar sind.
 Art. 13
 
@@ -202,8 +198,10 @@ Franken bestraft.
 6
 7
 8
+9
 
 Fassung gemäss Ziff. I der V vom 7. Nov. 2001 (AS 2001 3583).
+Aufgehoben durch Ziff. I der V vom 26. Juni 2002 (AS 2002 1947).
 Ausdruck gemäss Art. 21 Ziff. 14 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
 SR 946.202
@@ -215,7 +213,7 @@ SR 514.51
 
 Aussenhandel
 
-5 Im Übrigen ist das Verwaltungsstrafrechtsgesetz9 anwendbar. Verstösse werden
+5 Im Übrigen ist das Verwaltungsstrafrechtsgesetz10 anwendbar. Verstösse werden
 
 unter Vorbehalt von Artikel 21 Absätze 1 und 3 dieses Gesetzes vom seco verfolgt
 und beurteilt.
@@ -226,9 +224,9 @@ Art. 14
 
 Normenkonflikt
 
-Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes10, des
-Kriegsmaterialgesetzes vom 13. Dezember 199611 oder des Güterkontrollgesetzes
-vom 13. Dezember 199612 vor, so gelten ausschliesslich die Strafbestimmungen des
+Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes11, des
+Kriegsmaterialgesetzes vom 13. Dezember 199612 oder des Güterkontrollgesetzes
+vom 13. Dezember 199613 vor, so gelten ausschliesslich die Strafbestimmungen des
 betreffenden Gesetzes.
 Art. 15
 
@@ -242,7 +240,7 @@ zusammenarbeiten.
 2 Sie können die ausländischen Behörden sowie die Vereinten Nationen namentlich
 um Herausgabe der für den Vollzug dieser Verordnung erforderlichen Daten ersuchen. Zu diesem Zweck können sie ihnen Daten bekannt geben über gesperrte Gelder und Konten, über Beschaffenheit, Menge, Bestimmungs- und Verwendungsort,
 Verwendungszweck, Empfänger der Güter, Bestandteile und Technologien sowie an
-deren Herstellung, Lieferung oder Vermittlung beteiligte Personen, sofern die ausländischen Behörden oder die Vereinten Nationen:13
+deren Herstellung, Lieferung oder Vermittlung beteiligte Personen, sofern die ausländischen Behörden oder die Vereinten Nationen:14
 
 a.
 
@@ -253,7 +251,7 @@ b.
 zusichern, dass die Daten ausschliesslich zur Bereitstellung der gewünschten
 Informationen verwendet werden.
 
-Art. 1614
+Art. 1615
 
 Amtshilfe zu Gunsten ausländischer Behörden und
 der Vereinten Nationen
@@ -263,12 +261,12 @@ der Vereinten Nationen
 können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
 Artikel 15 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:
 
-9
 10
 11
 12
 13
 14
+15
 
 4
 
@@ -304,7 +302,7 @@ e.
 
 Gegenrecht hält.
 
-2 Das Rechtshilfegesetz vom 20. März 198115 (IRSG) bleibt vorbehalten. Embargo-
+2 Das Rechtshilfegesetz vom 20. März 198116 (IRSG) bleibt vorbehalten. Embargo-
 
 verletzungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte
 im Sinne von Artikel 3 Absatz 3 IRSG.
@@ -319,7 +317,7 @@ Verordnung anfallen, nur zum Vollzug dieser Verordnung verwenden.
 
 krete Anhaltspunkte bestehen, dass die Daten in diesem Verfahren Aufschluss geben
 können.
-Art. 17a16
+Art. 17a17
 
 Nachführung der Anhänge und Verlängerung der Geltungsdauer
 
@@ -328,15 +326,15 @@ dem Eidgenössischen Finanzdepartement nachführen und die Geltungsdauer dieser
 Verordnung um eine befristete Zeitspanne verlängern.
 Art. 18
 
-Inkrafttreten und Geltungsdauer17
+Inkrafttreten und Geltungsdauer18
 
 1 Diese Verordnung tritt am 26. November 1998 in Kraft.
-2 Sie gilt bis zum 7. November 2003.18
+2 Sie gilt bis zum 7. November 2003.19
 
-15
 16
 17
 18
+19
 
 SR 351.1
 Eingefügt durch Ziff. I der V vom 7. Nov. 2001 (AS 2001 3583).
@@ -349,7 +347,7 @@ Eingefügt durch Ziff. I der V vom 7. Nov. 2001 (AS 2001 3583).
 
 Aussenhandel
 
-Anhang 119
+Anhang 120
 (Art. 2, 3, 7 Abs. 2 und 8 Abs. 1)
 
 Einfuhrorte auf angolanischem Gebiet
@@ -368,7 +366,7 @@ Soyo, Zaire Province
 
 Andere Einfuhrorte:
 
-19
+20
 
 6
 
@@ -395,17 +393,17 @@ Nharea
 
 Aussenhandel
 
-Anhang 3
+Anhang 321
 (Art. 6 und 9)
 
-Amtsträger der UNITA20
+Amtsträger der UNITA
 
-20
+21
 
 8
 
 Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Separatdrucke des Anhangs
 sind beim Staatssekretariat für Wirtschaft (seco), Ressort Exportkontrollpolitik und
 Sanktionen, Effingerstrasse 1, 3003 Bern, erhältlich. Der Anhang ist auch im Internet
-(http://www.seco-admin.ch) abrufbar. Verbindlich ist die gedruckte Fassung. Siehe AS
-2001 3583.
+(http://www.seco-admin.ch) abrufbar. Verbindlich ist die gedruckte Fassung (Siehe
+AS 2002 1947).

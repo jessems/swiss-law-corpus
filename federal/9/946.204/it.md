@@ -4,8 +4,8 @@ sr: "946.204"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/23"
 title: "Ordinanza del 25 novembre 1998 che istituisce misure nei confronti dell'UNITA"
 lang: "it"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/23/20011108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-23-20011108-it-pdf-a.pdf"
+version: "2002-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/23/20020627/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-23-20020627-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ che istituisce misure nei confronti dell’UNITA
 
 946.204
 
-del 25 novembre 1998 (Stato 28 dicembre 2001)
+del 25 novembre 1998 (Stato 23 luglio 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 102 numero 8 della Costituzione federale1,2
@@ -63,7 +63,7 @@ RU 1999 151
 [CS 1 3]. A questa disposizione corrisponde ora l’art. 184 cpv. 3 della Cost. federale del
 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. I dell'O del 7 nov. 2001 (RU 2001 3583).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2001 (RU 2001 3583).
 1
 
 1
@@ -153,11 +153,7 @@ conclusione o rinnovo di contratti d’assicurazione diretta.
 
 3 In caso di dubbio, il Seco decide a quali aeromobili si applica questo divieto.5
 
-Art. 9
-
-Entrata in Svizzera e transito
-
-L’entrata in Svizzera o il transito attraverso il territorio svizzero di dirigenti dell’UNITA e di membri adulti delle loro famiglie menzionati nell’allegato 3 sono vietati.
+Art. 96
 Art. 10
 
 Uffici dell’UNITA
@@ -174,8 +170,8 @@ Art. 12
 
 Campo d’applicazione degli articoli 2-4 e 8
 
-Gli articoli 2-4 e 8 si applicano soltanto qualora la legge del 13 dicembre 19966 sul
-controllo dei beni a duplice impiego, la legge federale del 13 dicembre 19967 sul
+Gli articoli 2-4 e 8 si applicano soltanto qualora la legge del 13 dicembre 19967 sul
+controllo dei beni a duplice impiego, la legge federale del 13 dicembre 19968 sul
 materiale bellico nonché le relative ordinanze d’applicazione non siano applicabili.
 Art. 13
 
@@ -187,7 +183,7 @@ relative decisioni è punito con l’arresto o con la multa di non oltre 500 000
 2 In caso di infrazione colposa, la multa è di non oltre 50 000 franchi.
 3 Il tentativo è punibile.
 4 L’azione penale si prescrive in cinque anni.
-5 Per il resto, la legge federale sul diritto penale amministrativo8 è applicabile. Il Se-
+5 Per il resto, la legge federale sul diritto penale amministrativo9 è applicabile. Il Se-
 
 co è incaricato del perseguimento e del giudizio delle infrazioni, fatto salvo
 l’articolo 21 capoversi 1 e 3 di detta legge.
@@ -198,8 +194,10 @@ l’articolo 21 capoversi 1 e 3 di detta legge.
 6
 7
 8
+9
 
 Nuovo testo giusta il n. I dell’O del 7 nov. 2001 (RU 2001 3583).
+Abrogato dal n. I dell’O del 26 giu. 2002 (RU 2002 1947).
 RS 946.202
 RS 514.51
 RS 313.0
@@ -213,9 +211,9 @@ Commercio con l’estero
 
 Conflitto di norme
 
-Qualora sussista simultaneamente violazione delle disposizioni della presente ordinanza e di quelle della legge federale del 1° ottobre 19259 sulle dogane, della legge
-federale del 13 dicembre 199610 sul materiale bellico o della legge federale del 13
-dicembre 199611 sul controllo dei beni a duplice impiego, sono applicabili soltanto
+Qualora sussista simultaneamente violazione delle disposizioni della presente ordinanza e di quelle della legge federale del 1° ottobre 192510 sulle dogane, della legge
+federale del 13 dicembre 199611 sul materiale bellico o della legge federale del 13
+dicembre 199612 sul controllo dei beni a duplice impiego, sono applicabili soltanto
 le disposizioni penali della legge in questione.
 Art. 15
 
@@ -230,7 +228,7 @@ messa a disposizione dei dati necessari all’esecuzione della presente ordinanz
 tale scopo possono comunicare loro dati concernenti averi e conti bloccati, la natura,
 la quantità, il luogo di destinazione e di utilizzazione, lo scopo dell’utilizzazione, i
 destinatari delle merci, degli elementi costitutivi e delle tecnologie, nonché indicazioni concernenti le persone che hanno preso parte alla loro fabbricazione, fornitura
-o mediazione, se l’autorità estera o le Nazioni Unite:12
+o mediazione, se l’autorità estera o le Nazioni Unite:13
 a.
 
 sono vincolate al segreto d’ufficio, e
@@ -239,7 +237,7 @@ b.
 
 garantiscono che questi dati saranno utilizzati unicamente per fornire le informazioni richieste.
 
-Art. 1613
+Art. 1614
 
 Assistenza amministrativa a favore di autorità estere
 e delle Nazioni Unite
@@ -249,11 +247,11 @@ e delle Nazioni Unite
 mento penale possono parimenti comunicare dati alle autorità estere competenti o
 alle Nazioni Unite, conformemente all’articolo 15 capoverso 2, se il servizio richiedente:
 
-9
 10
 11
 12
 13
+14
 
 4
 
@@ -288,7 +286,7 @@ e.
 
 accorda la reciprocità.
 
-2 La legge del 20 marzo 198114 sull’assistenza internazionale in
+2 La legge del 20 marzo 198115 sull’assistenza internazionale in
 
 materia penale
 (AIMP) rimane salva. Le violazioni dell’embargo non costituiscono infrazioni a
@@ -304,22 +302,22 @@ ne della presente ordinanza.
 2 È fatta salva l’utilizzazione nell’ambito di un altro procedimento penale, qualora si
 
 possa concretamente presumere che tali dati siano in grado di chiarirlo.
-Art. 17a15
+Art. 17a16
 
 Aggiornamento degli allegati e proroga della durata di validità
 
 Il Dipartimento federale dell’economia, dopo aver consultato il Dipartimento federale degli affari esteri e il Dipartimento federale delle finanze, può aggiornare gli allegati e prorogare per un periodo limitato la validità della presente ordinanza.
 Art. 18
 
-Entrata in vigore e durata di validità16
+Entrata in vigore e durata di validità17
 
 1 La presente ordinanza entra in vigore il 26 novembre 1998.
-2 Essa ha effetto sino al 7 novembre 2003. 17
+2 Essa ha effetto sino al 7 novembre 2003. 18
 
-14
 15
 16
 17
+18
 
 RS 351.1
 Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 3583).
@@ -332,7 +330,7 @@ Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 3583).
 
 Commercio con l’estero
 
-Allegato 118
+Allegato 119
 (Art. 2, 3, 7 cpv. 2 e 8 cpv. 1)
 
 Punti d’entrata nel territorio angolano
@@ -351,7 +349,7 @@ Soyo, Provincia di Zaire
 
 Altri punti d’entrata:
 
-18
+19
 
 6
 
@@ -378,17 +376,14 @@ Nharea
 
 Commercio con l’estero
 
-Allegato 319
-(Art. 6 e 9)
+Allegato 3 20
+(art. 6 e 9)
 
 Dirigenti dell’UNITA
 
-19
+20
 
 8
 
-Il testo di questo allegato non è pubblicato nella RU. Tirature a parte possono essere
-ottenute presso il Segretariato di Stato dell’economia (Seco), Sezione controlli
-all’esportazione e sanzioni, Effingerstrasse 1, 3003 Berna. L’allegato è pure consultabile
-su Internet (http://www.seco-admin.ch). Fa stato la versione stampata (vedi RU 2001
-3583).
+Il testo di questo allegato non è pubblicato nella RU. Tirature a parte possono essere ottenute presso il Segretariato di Stato dell’economia (Seco), Sezione controlli all’esportazione e sanzioni, Effingerstrasse 1, 3003 Berna. L’allegato è pure consultabile su Internet
+(http://www.seco-admin.ch). Fa stato la versione stampata (vedi RU 2002 1947).
