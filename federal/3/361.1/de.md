@@ -4,8 +4,8 @@ sr: "361.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/258"
 title: "Verordnung vom 31. Mai 2000 über das DNA-Profil-Informationssystem (EDNA-Verordnung)"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/258/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-258-20000701-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/258/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-258-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.1
 
 (EDNA-Verordnung)
-vom 31. Mai 2000 (Stand am 11. Juli 2000)
+vom 31. Mai 2000 (Stand am 22. Januar 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 351septies und 351octies des Strafgesetzbuches1 (StGB),
@@ -36,10 +36,9 @@ b.
 
 dem internationalen Vergleich von DNA-Profilen im Rahmen der Rechtshilfe in Strafsachen dient.
 
-2
+2 Das Informationssystem unterstützt die Fahndung nach Straftätern und die Be-
 
-Das Informationssystem unterstützt die Fahndung nach Straftätern und die
-Beweisführung in Strafverfahren.
+weisführung in Strafverfahren.
 Art. 2
 
 Verhältnis zum Strafprozess- und Polizeirecht
@@ -117,8 +116,7 @@ StGB) mit Ausnahme der Pornographie (Art. 197 StGB) und der Übertretungen gegen
 
 e.
 
-Brandstiftung (Art. 221 StGB) und Gefährdungen in verbrecherischer
-Absicht (Art. 223, 224 und 226–228 StGB);
+Brandstiftung (Art. 221 StGB) und Gefährdungen in verbrecherischer Absicht (Art. 223, 224 und 226–228 StGB);
 
 f.
 
@@ -160,8 +158,7 @@ EDNA-Verordnung
 
 a.
 
-Opfern und tatortberechtigten Personen, deren Spuren von Täterspuren
-unterschieden werden müssen;
+Opfern und tatortberechtigten Personen, deren Spuren von Täterspuren unterschieden werden müssen;
 
 b.
 
@@ -178,8 +175,7 @@ Internationale Ersuchen
 
 und
 351quinquies StGB ausländische Ersuchen vermitteln und ausländischen Stellen
-schweizerische Gesuche um Überprüfung von DNA-Profilen stellen. Es arbeitet
-dabei mit der Koordinationsstelle (Art. 8) zusammen.
+schweizerische Gesuche um Überprüfung von DNA-Profilen stellen. Es arbeitet dabei mit der Koordinationsstelle (Art. 8) zusammen.
 2 Die internationale Zusammenarbeit setzt voraus, dass die Bedingungen nach Arti-
 
 kel 5 Absätze 1 und 2 erfüllt sind und die sichere Vergleichbarkeit der DNA-Profile
@@ -195,8 +191,7 @@ Institute für Rechtsmedizin
 von Instituten für Rechtsmedizin (Institut) erstellt, die:
 a.
 
-auf dem Gebiet der forensichen Genetik nach der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 19963 akkreditiert sind;
+auf dem Gebiet der forensichen Genetik nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19963 akkreditiert sind;
 
 b.
 
@@ -240,8 +235,7 @@ Informationssystem (Abgleichung) und teilt das Ergebnis den AFIS Services
 mit.
 b.
 
-Sie arbeitet bei internationalen Ersuchen mit dem Bundesamt für Polizei
-zusammen (Art. 6).
+Sie arbeitet bei internationalen Ersuchen mit dem Bundesamt für Polizei zusammen (Art. 6).
 
 c.
 
@@ -279,23 +273,21 @@ Erkennungsdienstliche Behandlung
 
 1 Von Personen, deren DNA-Profil erstellt werden soll, werden gleichzeitig mit dem
 
-Wangenschleimhautabstrich die Fingerabdrücke genommen. Das Departement
-bezeichnet das für den Wangenschleimhautabstrich geeignete Erhebungsmaterial.
+Wangenschleimhautabstrich die Fingerabdrücke genommen. Das Departement bezeichnet das für den Wangenschleimhautabstrich geeignete Erhebungsmaterial.
 2 Der Abstrich wird mit einer Prozesskontrollnummer versehen. Diese gilt auch für
 
 die Fingerabdrücke.
-3
+3 Die Strafverfolgungs- oder Polizeibehörde, welche die erkennungsdienstliche Be-
 
-Die Strafverfolgungs- oder Polizeibehörde, welche die erkennungsdienstliche
-Behandlung angeordnet oder die Spur erhoben hat (auftraggebende Behörde), sorgt
+handlung angeordnet oder die Spur erhoben hat (auftraggebende Behörde), sorgt
 dafür, dass die betroffene Person über die Aufnahme ihres DNA-Profils im Informationssystem, über ihre Auskunftsrechte und über die Voraussetzungen der Löschung (Art. 14–16) informiert wird.
 Art. 11
 
 Abläufe
 
-1 Die auftraggebende Behörde sendet die Probe mit der Prozesskontrollnummer
+1 Die auftraggebende Behörde sendet die Probe mit der Prozesskontrollnummer ei-
 
-einem anerkannten Institut (Art. 7 Abs. 2) und die Prozesskontrollnummer mit den
+nem anerkannten Institut (Art. 7 Abs. 2) und die Prozesskontrollnummer mit den
 bekannten Personalien oder den Tatortangaben den AFIS Services. Sie leitet nur
 Daten zur Bearbeitung im Informationssystem weiter, die den Anforderungen dieser
 Verordnung entsprechen.
@@ -308,11 +300,10 @@ EDNA-Verordnung
 
 361.1
 
-3 Die AFIS Services melden das Ergebnis der Abgleichung der auftraggebenden
+3 Die AFIS Services melden das Ergebnis der Abgleichung der auftraggebenden Be-
 
-Behörde und geben allenfalls die weiteren Personendaten der identifizierten Person
-oder die Tatortangaben bekannt (Art. 13). Stimmt das DNA-Profil mit einem im
-Informationssystem aufbewahrten DNA-Profil einer Person oder Spur überein (Hit),
+hörde und geben allenfalls die weiteren Personendaten der identifizierten Person
+oder die Tatortangaben bekannt (Art. 13). Stimmt das DNA-Profil mit einem im Informationssystem aufbewahrten DNA-Profil einer Person oder Spur überein (Hit),
 dessen Analyse von einer anderen Behörde veranlasst wurde, so benachrichtigen die
 AFIS Services alle beteiligten Behörden über die Tatsache der Übereinstimmung.
 Art. 12
@@ -321,8 +312,7 @@ Aufbewahrung und Vernichtung der Proben
 
 1 Das Institut ist verpflichtet, die ihm von der auftraggebenden Behörden zugestell-
 
-ten Proben aufzubewahren, bis die auftraggebende Behörde deren Vernichtung
-anordnet.
+ten Proben aufzubewahren, bis die auftraggebende Behörde deren Vernichtung anordnet.
 2 Die auftraggebende Behörde veranlasst beim Institut die Vernichtung der Proben
 
 auf den Zeitpunkt, in welchem sie für das Verfahren nicht mehr benötigt werden.
@@ -347,8 +337,7 @@ Recht auf Auskunft
 
 1 Jede Person kann von den AFIS Services Auskunft darüber verlangen, ob über sie
 
-ein DNA-Profil bearbeitet wird. Das Auskunftsgesuch ist den AFIS Services
-zusammen mit einer Kopie eines amtlichen Ausweises schriftlich zu stellen.
+ein DNA-Profil bearbeitet wird. Das Auskunftsgesuch ist den AFIS Services zusammen mit einer Kopie eines amtlichen Ausweises schriftlich zu stellen.
 2 Die Auskunft enthält die Tatsache der Aufbewahrung eines DNA-Profils und die
 
 Personalien, die zur Prozesskontrollnummer geführt werden.
@@ -410,18 +399,13 @@ fünf Jahre nach Ablauf der Probezeit bei bedingtem Strafvollzug;
 
 d.
 
-zehn Jahre nach Ablauf der Dauer einer Haftstrafe, nach Zahlung oder
-Abverdienen einer Busse, nach Vollzug einer Erziehungsmassnahme;
+zehn Jahre nach Ablauf der Dauer einer Haftstrafe, nach Zahlung oder Abverdienen einer Busse, nach Vollzug einer Erziehungsmassnahme;
 
 e.
 
 zwanzig Jahre nach Ablauf der Dauer einer Zuchthaus- oder Gefängnisstrafe.
 
-2 In den Fällen von Absatz 1 Buchstaben b–e bedarf es
-
-für die Löschung der
-
-Zustimmung der auftraggebenden Behörde.
+2 In den Fällen von Absatz 1 Buchstaben b–e bedarf es für die Löschung der Zustimmung der auftraggebenden Behörde.
 3 Die Zustimmung zur Löschung kann verweigert werden, wenn der konkrete Ver-
 
 dacht auf eine nicht verjährte Straftat nicht behoben ist oder eine Wiederholungstat
@@ -489,40 +473,7 @@ Aufnahme bereits bestehender DNA-Profile
 
 Bereits vor Inkrafttreten dieser Verordnung bestehende DNA-Profile können in das
 Informationssystem aufgenommen werden, wenn sie den Anforderungen dieser Verordnung entsprechen.
-Art. 22
-
-Bearbeitung von weiteren Personendaten im IPAS
-
-1 Bis zur Inkraftsetzung der IPAS-Verordnung gelten für die Bearbeitung der Perso-
-
-nendaten von erkennungsdienstlich behandelten Personen durch die AFIS Services
-im IPAS sinngemäss die Bestimmungen der Verordnung vom 1. Dezember 19867
-über den Erkennungsdienst, insbesondere die Artikel 10–18.
-2 Bei der Entnahme von Wangenschleimhautabstrichen wird ein Vermerk über das
-
-Bestehen eines DNA-Profils zusätzlich zu den in Artikel 12 der Verordnung vom
-1. Dezember 1986 über den Erkennungsdienst genannten Daten in das IPAS aufgenommen.
-
-7
-
-SR 172.213.57
-
-7
-
-361.1
-
-Polizeikoordination und Dienstleistungen
-
-3 Bei einer Übereinstimmung des untersuchten erkennungsdienstlichen Materials mit
-im AFIS aufbewahrten Fingerabdrücken geben die AFIS Services der auftraggebenden Behörde und allenfalls mitbeteiligten Behörden die im IPAS aufbewahrten weiteren Personendaten bekannt.
-4 Bei der Löschung der DNA-Profile nach den Artikeln 15 und 16 werden die im
-
-IPAS aufbewahrten weiteren Daten der betroffenen Person gelöscht, wenn kein
-weiteres erkennungsdienstliches Material sich auf die gleiche Person bezieht.
-5 Können die weiteren im IPAS aufbewahrten Daten nicht gelöscht werden, so ist
-
-mit der Löschung des DNA-Profils der Vermerk nach Absatz 2 über das Bestehen
-eines solchen Profils im IPAS zu löschen.
+Art. 227
 Art. 23
 
 Inkrafttreten und Geltungsdauer
@@ -530,4 +481,15 @@ Inkrafttreten und Geltungsdauer
 Diese Verordnung tritt am 1. Juli 2000 in Kraft und gilt bis zum 31. Dezember
 2004.
 
+7
+
+Aufgehoben durch Art. 19 Ziff. 1 der IPAS-Verordnung vom 21. Nov. 2001, in Kraft seit
+1. Jan. 2002 (SR 361.2).
+
+7
+
+361.1
+
 8
+
+Polizeikoordination und Dienstleistungen
