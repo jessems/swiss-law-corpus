@@ -4,8 +4,8 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Verordnung vom 8. Mai 1995 über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20040701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Zulassung zur Eidgenössischen Technischen
 Hochschule Lausanne
-vom 8. Mai 1995 (Stand am 9. September 2003)
+vom 8. Mai 1995 (Stand am 12. Oktober 2004)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne,
 gestützt auf Artikel 28 Absatz 4 Buchstabe a des ETH-Gesetzes
@@ -153,7 +153,7 @@ Maturitäts- oder Studienausweise
 Die Inhaber und Inhaberinnen folgender Ausweise werden nach Bestehen einer
 reduzierten Aufnahmeprüfung ins erste Semester des Diplomstudiums aller Sektionen der ETHL zugelassen:14
 a.15 kantonale oder liechtensteinische Maturitätsausweise und Lehrerpatente, die
-den kriterium nach Artikel 1 nicht entsprechen;
+den Kriterien nach Artikel 1 nicht entsprechen;
 b.16 Diplome einer allgemein bildenden Schule;
 c.17 ausländische Maturitätsausweise, die die prüfungsfreie Zulassung nach Artikel 1 nicht ermöglichen, jedoch im Ausstellerland allgemein zum Hochschulstudium berechtigen. Ein offizieller Nachweis dieser Zugangsberechtigung kann verlangt werden.
 Art. 6
@@ -244,10 +244,10 @@ Englisch oder Spanisch (schriftlich und mündlich)
 2 Weist der Kandidat bzw. die Kandidatin in einzelnen dieser Fächer Kenntnisse vor,
 
 die dem Niveau einer eidgenössischen Maturität entsprechen, so kann der akademische Dekan bzw. die akademische Dekanin die entsprechenden Prüfungen erlassen.22
-Der Prüfungsstoff muss den Bildungszielen im Anhang zur Verordnung vom
-17. Dezember 197323 über die eidgenössischen Maturitätsprüfungen entsprechen.
+3 Der
 
-3
+Prüfungsstoff muss den Bildungszielen im Anhang zur Verordnung vom
+17. Dezember 197323 über die eidgenössischen Maturitätsprüfungen entsprechen.
 
 4 Das technische Wahlpflichtfach ist aus dem alljährlich von der ETHL erlassenen
 
@@ -280,54 +280,56 @@ Wechsel der Sektion oder der ETH
 
 1 Der Übertritt von einer Sektion der ETHL in ein höheres Semester einer anderen
 
-Sektion ist nur zu Beginn eines Semesters möglich. Der Vizepräsident bzw die Vizepräsidentin für Lehre kann einen solchen Studienrichtungswechsel nach Anhören der
-Vosteher bzw. der Vorsteherinnen der beiden betroffenen Sektionen bewilligen.26
+Sektion ist nur zu Beginn eines Semesters möglich. Der Vizepräsident bzw. Vizepräsidentin für akademische Angelegenheiten26 kann einen solchen Studienrichtungswechsel nach Anhören der Vorsteher bzw. der Vorsteherinnen der beiden
+betroffenen Sektionen bewilligen.27
 2 Wer an der ETHZ die Voraussetzungen für den Übertritt in ein höheres Semester
 
 erfüllt, kann auch an der ETHL ins entsprechende höhere Semester eintreten.
 3 Wer an einer Sektion eine Prüfung zweimal nicht bestanden hat, wird grundsätzlich
 
-vom Studium an den ETH ausgeschlossen. Der Vizepräsident bzw die Vizepräsidentin für Lehre kann den Übertritt in eine andere Abteilung ausnahmsweise bewilligen,
-wenn sich die Prüfungsfächer der bisher besuchten Sektion mehrheitlich von jenen
-der neuen Sektion unterscheiden.27
+vom Studium an den ETH ausgeschlossen. Der Vizepräsident bzw. Vizepräsidentin
+für akademische Angelegenheiten kann den Übertritt in eine andere Abteilung
+ausnahmsweise bewilligen, wenn sich die Prüfungsfächer der bisher besuchten
+Sektion mehrheitlich von jenen der neuen Sektion unterscheiden.28
 4 Der Übertritt in eine andere Abteilung nach Abbruch der Prüfungen oder Nicht-
 
-bestehen ist nur einmal möglich. Der Vizepräsident bzw. die Vizepräsidentin für
-Lehre entscheidet nach Anhörung der beiden betroffenen Abteilungsvorstehenden,
-in welchem Semester der oder die Studierende das Studium fortsetzen, oder von
-vorne an beginnen, darf.28
-Art. 1029
+bestehen ist nur einmal möglich. Der Vizepräsident bzw. Vizepräsidentin für akademische Angelegenheiten entscheidet nach Anhörung der beiden betroffenen
+Abteilungsvorstehenden, in welchem Semester der oder die Studierende das Studium
+fortsetzen, oder von vorne an beginnen, darf.29
+Art. 1030
 
 Aufnahme von Studierenden aus anderen Hochschulen
 
 1 Studierende aus einer anderen Hochschule, die ihre Studien an der ETHL fortset-
 
 zen möchten, müssen nachweisen:
+
+25
+26
+
+27
+28
+29
+30
+
 a.
 
 dass sie ausreichende Sprachkenntnisse besitzen;
 
 b.
 
-dass sie die Kenntnisse besitzen, die im betreffenden Semester an der sie interessierenden Abteilung nach dem Studien- und Prüfungsplan vorausgesetzt
-werden;
+dass sie die Kenntnisse besitzen, die im betreffenden Semester an der sie
+interessierenden Abteilung nach dem Studien- und Prüfungsplan vorausgesetzt werden;
 
 c.
 
 dass sie berechtigt sind, ihr Studium an der vorher besuchten Hochschule
 fortzusetzen.
 
-2 Der Vizepräsident bzw. die Vizepräsidentin für Lehre kann nach Anhörung der
-
-Abteilungsvorstehenden von diesen Studierenden verlangen, dass sie eine Ergänzungsprüfung ablegen oder dass sie innert vorgeschriebener Frist zusätzliche Krediteinheiten erwerben.
-
-25
-26
-27
-28
-29
-
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003 (AS 2003 3233).
+Ausdruck gemäss Anhang II Ziff. 1 der Ausbildungsverordnung ETHL vom
+14. Juni 2004, in Kraft seit 1. Jan. 2005 (SR 414.132.3). Diese Änd. ist im ganzen Erlass
+berücksichtigt.
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
 Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003 (AS 2003 3233).
@@ -336,32 +338,38 @@ Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003 (AS 2003 3
 5
 
 414.110.422.3
-Art. 1130
 
 Hochschule
+
+2 Der Vizepräsident bzw. Vizepräsidentin für akademische Angelegenheiten kann
+
+nach Anhörung der Abteilungsvorstehenden von diesen Studierenden verlangen,
+dass sie eine Ergänzungsprüfung ablegen oder dass sie innert vorgeschriebener Frist
+zusätzliche Krediteinheiten erwerben.
+Art. 1131
 
 Zulassung zum Master-Studium
 
 1 Die Inhaber und Inhaberinnen eines Bachelor-Titels einer ETH werden zum Mas-
 
 ter-Studium in der entsprechenden Abteilung der ETHL zugelassen.
-2 Der Vizepräsident bzw. die Vizepräsidentin für Lehre entscheidet über eine Zulas-
+2 Der Vizepräsident bzw. Vizepräsidentin für akademische Angelegenheiten ent-
 
-sung zum Master-Studium in einer anderen Abteilung.
+scheidet über eine Zulassung zum Master-Studium in einer anderen Abteilung.
 3 Wer über einen Bachelor-Titel von 180 Krediteinheiten ECTS (European Credit
 
 Transfer and Accumulation System) verfügt oder einen gleichwertigen Ausbildungsabschluss einer anderen in- oder ausländischen Hochschule nachweisen kann, kann
 durch Entscheid des Vizepräsidenten bzw. der Vizepräsidentin für Lehre zum Master-Studium zugelassen werden.
 4 In den nach den Absätzen 2 und 3 vorgesehenen Fällen kann der Vizepräsident
 
-bzw. die Vizepräsidentin für Lehre nach Anhörung der Abteilungsvorstehenden von
-den Studierenden verlangen, dass sie eine Ergänzungsprüfung ablegen oder dass sie
-vor Beginn oder spätestens bis Ende des ersten Jahres des Master-Studiums zusätzliche, dem Studienplan entsprechende Krediteinheiten erwerben.
+bzw. Vizepräsidentin für akademische Angelegenheiten nach Anhörung der Abteilungsvorstehenden von den Studierenden verlangen, dass sie eine Ergänzungsprüfung ablegen oder dass sie vor Beginn oder spätestens bis Ende des ersten Jahres des
+Master-Studiums zusätzliche, dem Studienplan entsprechende Krediteinheiten
+erwerben.
 5 Die Zulassung von Inhabern und Inhaberinnen eines Bachelor-Titels einer Hoch-
 
 schule, mit der die ETHL ein Abkommen abgeschlossen hat, wird durch dieses
 Abkommen geregelt.
-Art. 1231
+Art. 1232
 
 5. Abschnitt:
 Zulassung von Hörern und Hörerinnen, Zulassung zu
@@ -373,17 +381,10 @@ Zulassung von Hörern und Hörerinnen
 1 Der Dekan bzw. die Dekanin für die akademischen Ressourcen kann Personen, die
 
 Lehrveranstaltungen besuchen wollen, ohne einen akademischen Titel zu erwerben,
-als Hörer bzw. als Hörerinen zulassen.32
+als Hörer bzw. als Hörerinnen zulassen.33
 2 Der akademische Dekan bzw. die akademische Dekanin kann Hörer und Hörerin-
 
-nen von bestimmten Lehrveranstaltungen ausschliessen oder sie nur so weit zulassen, als sie sich über entsprechende Vorkenntnisse ausweisen und es die Raum-,
-Ausrüstungs- und Betreuungsverhältnisse erlauben. Die Zulassungsbeschränkung ist
-in den amtlichen Publikationen anzukündigen.33
-3 Besteht keine Zulassungsbeschränkung, so gilt als zugelassen, wer die Hörerge-
-
-bühr bezahlt hat.
-30
-31
+nen von bestimmten Lehrveranstaltungen ausschliessen oder sie nur so weit zulas31
 32
 33
 
@@ -394,27 +395,32 @@ Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft 
 Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003
 (AS 2003 3233).
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003 (AS 2003 3233).
-Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
 
 Zulassung zur ETHL
 
-Art. 14
-
 414.110.422.3
+
+sen, als sie sich über entsprechende Vorkenntnisse ausweisen und es die Raum-,
+Ausrüstungs- und Betreuungsverhältnisse erlauben. Die Zulassungsbeschränkung ist
+in den amtlichen Publikationen anzukündigen.34
+3 Besteht keine Zulassungsbeschränkung, so gilt als zugelassen, wer die Hörer-
+
+gebühr bezahlt hat.
+Art. 14
 
 Zulassung zu Nachdiplomstudien und zum Doktorat
 
-Die Weiterbildungsverordnung vom 14. September 198834 und die Doktoratsverordnung ETHL vom 26. Januar 199835 legen die Bedingungen für die Zulassung zum
+Die Weiterbildungsverordnung vom 14. September 198835 und die Doktoratsverordnung ETHL vom 26. Januar 199836 legen die Bedingungen für die Zulassung zum
 Nachdiplomstudium und zum Doktorat fest.
 
 2. Kapitel: Zulassungsverfahren und Zuständigkeiten
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1536
+Art. 1537
 
 Zeitpunkt des Studienbeginns
 
 Das Bachelor- oder Masterstudium kann nur am Anfang eines Semesters aufgenommen werden. Die Zulassung ins erste Semester ist nur im Herbst möglich.
-Art. 1637
+Art. 1638
 
 Entscheid über die Zulassung
 
@@ -431,9 +437,10 @@ b.
 die Zulassung von Hörern und Hörerinnen zu Lehrveranstaltungen mit
 Zulassungsbeschränkungen.
 
-2 Der Vizepräsident bzw. die Vizepräsidentin für Lehre entscheidet im Rahmen der
+2 Der Vizepräsident bzw. Vizepräsidentin für akademische Angelegenheiten ent-
 
-Artikel 1–13 und auf Grund der vorgelegten Dokumente insbesondere über:
+scheidet im Rahmen der Artikel 1–13 und auf Grund der vorgelegten Dokumente
+insbesondere über:
 a.
 
 die Zulassung von Studierenden in höhere Semester einschliesslich Auferlegung von Aufnahmeprüfungen und Festsetzung der Prüfungsfächer;
@@ -446,15 +453,13 @@ Studien und Prüfungen.
 3 Über die Zulassung ausländischer, nicht in der Schweiz wohnhafter Kandidaten
 
 und Kandidatinnen, die einen ausländischen Maturitätsausweis besitzen, entscheidet
-der akademische Dekan bzw. die akademische Dekanin zudem nach der jeweiligen
-Auslastung, die insbesondere durch die verfügbaren Lehrkräfte und Studienplätze
-bestimmt wird.
-
 34
 35
 36
 37
+38
 
+Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
 SR 414.136
 SR 414.133.2
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003 (AS 2003 3233).
@@ -466,6 +471,10 @@ Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1
 
 Hochschule
 
+der akademische Dekan bzw. die akademische Dekanin zudem nach der jeweiligen
+Auslastung, die insbesondere durch die verfügbaren Lehrkräfte und Studienplätze
+bestimmt wird.
+
 2. Abschnitt: Bestimmungen über die Aufnahmeprüfungen
 Art. 17
 
@@ -475,11 +484,11 @@ Zeitpunkt der reduzierten Aufnahmeprüfung
 
 Kandidat oder die Kandidatin die reduzierte Aufnahmeprüfung vor Studienantritt,
 nach dem Besuch eines von der ETHL durchgeführten Vorbereitungskurses oder
-spätestens bis zum Ende des ersten Studienjahres ablegt.38
+spätestens bis zum Ende des ersten Studienjahres ablegt.39
 2 Kandidaten und Kandidatinnen, die ihre reduzierte Prüfung im Laufe des ersten
+
 Studienjahres ablegen müssen, haben vor dieser Prüfung die gleichen Rechte und
 Pflichten wie die Studierenden.
-
 Art. 18
 
 An- und Abmeldung
@@ -487,19 +496,19 @@ An- und Abmeldung
 1 Der akademische Dekan bzw. die akademische Dekanin legt die Termine und die
 
 Fristen für die Anmeldung fest. Er bzw. sie organisiert die Aufnahmeprüfung in
-Zusammenarbeit mit dem Direktor bzw.der Direktorin der Kurse für Spezielle
+Zusammenarbeit mit dem Direktor bzw. der Direktorin der Kurse für Spezielle
 Mathematik und der Aufnahmekommission. Die Aufnahmeprüfungen für die Fächer
-der Gruppe 1 finden im Sommer oder im Herbst, die umfassenden Aufnahmeprüfungen und diejenigen der Gruppe 2 im Herbst statt.39
+der Gruppe 1 finden im Sommer oder im Herbst, die umfassenden Aufnahmeprüfungen und diejenigen der Gruppe 2 im Herbst statt.40
 2 Die Anmeldung kann innerhalb der vom akademischen Dekan bzw. der akademi-
 
 schen Dekanin für die akademischen Ressourcen festgesetzten Frist zurückgezogen
-werden. In diesem Fall wird die Prüfungsgebühr zurückerstattet.40
+werden. In diesem Fall wird die Prüfungsgebühr zurückerstattet.41
 3 Bei späterer Abmeldung verfällt die Prüfungsgebühr und die Prüfung gilt als nicht
 
 bestanden, wenn der Kandidat oder die Kandidatin nicht nachweisen kann, dass die
 Termine wegen einer ärztlich attestierten Krankheit oder aus Gründen höherer
 Gewalt versäumt worden sind.
-Art. 1941
+Art. 1942
 
 Ablauf der Prüfungen
 
@@ -512,11 +521,10 @@ akademischen Ressourcen ernannt werden.
 von Experten und Expertinnen begleitet; diese sehen auch die schriftlichen Arbeiten
 ein. Die Experten und Expertinnen werden vom akademischen Dekan bzw. der
 akademischen Dekanin für die akademischen Ressourcen ernannt.
-
-38
 39
 40
 41
+42
 
 8
 
@@ -539,7 +547,7 @@ Rechengeräte usw. werden den Kandidaten und Kandidatinnen schriftlich bekanntge
 2 Wer nicht zugelassene Hilfsmittel verwendet, kann vom akademischen Dekan bzw.
 
 der akademischen Dekanin für die akademischen Ressourcen von der Fortsetzung
-der Prüfung ausgeschlossen werden; in diesem Fall gilt die Prüfung als nicht bestanden.42
+der Prüfung ausgeschlossen werden; in diesem Fall gilt die Prüfung als nicht bestanden.43
 Art. 21
 
 Fernbleiben, Prüfungsabbruch und Prüfungsunterbruch
@@ -555,8 +563,8 @@ Bestehen der Prüfung, Teilerlass bei Wiederholung
 durchschnitt von 4. Es sind nur ganze und halbe Noten zulässig. Note 0 wird erteilt,
 falls der bzw. die Studierende ohne ausreichende Begründung nicht zur Prüfung
 erschienen ist oder an der Prüfung erschienen ist aber ein leeres Blatt abgegeben
-hat.43
-2 ... 44
+hat.44
+2 ...45
 3 Bei der Wiederholung einer Aufnahmeprüfung werden die Ergebnisse einer Grup-
 
 pe Prüfungsfächer nach Artikel 8 Absatz 1 angerechnet, wenn beim ersten Versuch
@@ -570,10 +578,17 @@ Prüfungswiederholung
 
 meprüfung abzulegen haben, werden zum zweiten Studienjahr nur zugelassen, wenn
 sie diese Prüfung bestanden haben.
+Art. 24
 
-42
+Entscheid über das Prüfungsergebnis, Eröffnung
+
+1 Das Prüfungsergebnis wird von der Aufnahmekommission im Einvernehmen mit
+
+den Experten und Expertinnen ermittelt.
+
 43
 44
+45
 
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
@@ -583,19 +598,13 @@ Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 1. März 2002
 9
 
 414.110.422.3
-Art. 24
 
 Hochschule
 
-Entscheid über das Prüfungsergebnis, Eröffnung
-
-1 Das Prüfungsergebnis wird von der Aufnahmekommission im Einvernehmen mit
-
-den Experten und Expertinnen ermittelt.
 2 Der akademische Dekan bzw. die akademische Dekanin teilt den Kandidaten und
 
 Kandidatinnen auf Antrag der Aufnahmekommission mittels Verfügung mit, ob sie
-bestanden haben oder nicht.45
+bestanden haben oder nicht.46
 Art. 25
 
 Verhältnis der Kurse für Spezielle Mathematik
@@ -605,27 +614,27 @@ zu den Aufnahmeprüfungen
 
 und Kandidaten, die für die Zulassung ins erste Semester des
 Bachelor-Studiums eine Aufnahmeprüfung ablegen müssen, können zu den Kursen
-für Spezielle Mathematik zugelassen werden.46 Der akademische Dekan bzw. die
+für Spezielle Mathematik zugelassen werden.47 Der akademische Dekan bzw. die
 akademische Dekanin behält sich vor, entsprechend der Anzahl verfügbarer Plätze
 und auf Grund der vorgelegten Ausweise oder der Vortests vor der Aufnahme in die
-Kurse für Spezielle Mathematik eine Auswahl zu treffen.47
+Kurse für Spezielle Mathematik eine Auswahl zu treffen.48
 2 Wer
 
 als Inhaber bzw. Inhaberin eines ausländischen Maturitätsausweises nach
 Artikel 5 Buchstabe c die Abschlussprüfung der Kurse für Spezielle Mathematik
-bestanden hat, ist von den Aufnahmeprüfungen in den mathematisch- naturwissenschaftlichen Fächern befreit.48
+bestanden hat, ist von den Aufnahmeprüfungen in den mathematisch- naturwissenschaftlichen Fächern befreit.49
 
 3 Wer einen anderen Maturitätsausweis oder aber keinen solchen Ausweis besitzt,
 
 hat sich einer Aufnahmeprüfung in den ihm oder ihr auferlegten mathematischnaturwissenschaftlichen Fächern selbst dann zu unterziehen, wenn er oder sie die
 Abschlussprüfung der Kurse für Spezielle Mathematik bestanden hat.
-Art. 2649
+Art. 2650
 
 Aufnahmekommission
 
-1 Der Vizepräsident bzw. die Vizepräsidentin für Lehre regelt die Zusammensetzung
+1 Der Vizepräsident bzw. Vizepräsidentin für akademische Angelegenheiten regelt
 
-und die Aufgaben der Aufnahmekommission für das Bachelor- und Masterstudium.
+die Zusammensetzung und die Aufgaben der Aufnahmekommission für das Bachelor- und Masterstudium.
 2 Er kann der Kommission die Kompetenz übertragen, Entscheide nach der vorlie-
 
 genden Verordnung zu treffen.
@@ -637,14 +646,17 @@ Prüfungsgebühr
 
 1 Wer sich für eine Aufnahmeprüfung anmeldet, muss eine Prüfungsgebühr nach der
 
-Gebührenverordnung ETH-Bereich vom 31. Mai 199550 entrichten.
+Gebührenverordnung ETH-Bereich vom 31. Mai 199551 entrichten.
+2 Die Prüfungsgebühren für die Zulassung zu einem höheren Semester des Diplom-
 
-45
+studiums richten sich nach Artikel 2 Absatz 1 Buchstabe c der Gebührenverordnung
+festgesetzt.
 46
 47
 48
 49
 50
+51
 
 10
 
@@ -659,28 +671,24 @@ Zulassung zur ETHL
 
 414.110.422.3
 
-2 Die Prüfungsgebühren für die Zulassung zu einem höheren Semester des Diplom-
-
-studiums richten sich nach Artikel 2 Absatz 1 Buchstabe c der Gebührenverordnung
-festgesetzt.
 3 Für die Wiederholung einer Prüfung ist die betreffende Gebühr erneut zu entrich-
 
 ten.
 4 Der akademische Dekan bzw. die akademische Dekanin kann auf Grund eines
 
 begründeten Gesuchs mittellosen Kandidaten und Kandidatinnen sowie Stipendiaten
-und Stipendiatinnen diese Gebühr erlassen.51
+und Stipendiatinnen diese Gebühr erlassen.52
 Art. 28
 
 Zulassungsgebühr
 
 1 Wer als Studierender bzw. Studierende an der ETHL zugelassen wird, muss eine
 
-Anmeldegebühr nach Gebührenverordnung ETH-Bereich vom 31. Mai 199552 entrichten. Beim Übertritt von einer ETH in die andere ist keine Zulassungsgebühr zu
+Anmeldegebühr nach Gebührenverordnung ETH-Bereich vom 31. Mai 199553 entrichten. Beim Übertritt von einer ETH in die andere ist keine Zulassungsgebühr zu
 entrichten.
 2 Die Zulassungsgebühr kann nicht erlassen werden.
 
-Art. 28a53
+Art. 28a54
 
 Übergangsbestimmungen
 
@@ -688,7 +696,7 @@ Art. 28a53
 
 die vor Inkrafttreten der vorliegenden Verordnung die Abteilung
 infolge Nichtbestehens oder Prüfungsabbruchs bereits einmal gewechselt haben,
-sind zu einem einzigen Abteilungswechsel gemäss Artikel 9 Absatz 4.berechtigt.
+sind zu einem einzigen Abteilungswechsel gemäss Artikel 9 Absatz 4 berechtigt.
 
 2 Die
 
@@ -704,9 +712,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-51
 52
 53
+54
 
 Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763).
 SR 414.131.7
