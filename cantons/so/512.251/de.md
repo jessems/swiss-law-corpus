@@ -1,0 +1,114 @@
+---
+jurisdiction: "SO"
+number: "512.251"
+title: "Vollzugsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe"
+lang: "de"
+version: "2004-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/512.251/versions/3345/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16066"
+format: "lexwork"
+---
+
+512.251
+
+Vollzugsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe
+
+(Kantonale Sprengstoffverordnung)
+
+Vom 01.05.1984 (Stand 01.04.2004)
+
+Der Regierungsrat des Kantons Solothurn
+
+gestützt auf Artikel 42 des Bundesgesetzes über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977[^1] und § 41 des Gesetzes über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches vom 14. September 1941[^2]
+
+beschliesst:
+
+###### § 1 Allgemeine Zuständigkeit
+
+<sup>1</sup> Der Vollzug der Bundesgesetzgebung über explosionsgefährliche Stoffe obliegt unter der Aufsicht des Departementes des Innern[^3] der Kantonspolizei, soweit nicht in dieser Verordnung oder in andern Erlassen eine abweichende Zuständigkeit festgelegt ist.
+
+###### § 2 Kantonspolizei
+
+<sup>1</sup> Der Kantonspolizei obliegen insbesondere
+
+- a)\* Erteilung, Widerruf und Entzug von Bewilligungen und Erwerbsscheinen für Sprengmittel, pyrotechnische Gegenstände und Schiesspulver;
+- b) Ausstellung der Zuverlässigkeitsbescheinigung;
+- c) Überwachung des Verkehrs mit Sprengmitteln und pyrotechnischen Gegenständen;
+- d) Beschlagnahmung und Rückgabe von Sprengmitteln und pyrotechnischen Gegenständen und deren sichere Einlagerung oder Vernichtung;
+- e)\* Anordnungen administrativer Massnahmen, insbesondere der Entzug des Sprengausweises nach Artikel 60 der Verordnung über explosionsgefährliche Stoffe vom 27. November 2000[^4].
+
+<sup>2</sup> Sie kann weitere Amtsstellen zur Mithilfe heranziehen, insbesondere das Arbeitsinspektorat, die Gebäudeversicherung und die Baubehörden.
+
+###### § 3 Arbeitsinspektorat
+
+<sup>1</sup>
+
+Dem Arbeitsinspektorat obliegen in Zusammenarbeit mit der Kantonspolizei
+
+- a) die Überwachung der Herstellung von Sprengmitteln und pyrotechnischen Gegenständen, insbesondere der Einhaltung der Schutz- und Sicherheitsvorschriften nach den Artikeln 17 ff. des Sprengstoffgesetzes;
+- b) die Kontrolle der Massnahmen zum Schutz der Arbeitnehmer nach den Artikeln 23 und 34 des Sprengstoffgesetzes sowie nach dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964[^5] und dem Bundesgesetz über die Unfallversicherung vom 30. März 1981[^6].
+
+###### § 4 Historische Anlässe
+
+<sup>1</sup> Die Kantonspolizei kann auf Gesuch hin ausnahmsweise die Verwendung von Schiesspulver für die Feier historischer Anlässe, für Hochzeitsschiessen oder für andere Bräuche bewilligen. Die Bewilligung wird nur erteilt, wenn eine Unfall- und eine Haftpflichtversicherung besteht.
+
+<sup>2</sup> Die Gemeindebehörde ist durch Zustellung einer Bewilligungskopie zu orientieren.
+
+###### § 5\* …
+
+###### § 6 Vorbehalt ergänzenden Rechts
+
+<sup>1</sup> Die ergänzende Anwendbarkeit bau- und feuerpolizeilicher Bestimmungen bleibt vorbehalten, ebenso ein Verbot des Abbrennens von Feuerwerk bei Brandgefahr.
+
+###### § 7 Rechtsmittel
+
+<sup>1</sup> Gegen Verfügungen der Kantonspolizei kann innert 10 Tagen Beschwerde beim Departement des Innern eingereicht werden.
+
+<sup>2</sup> Gegen Verfügungen des Arbeitsinspektorates kann innert 10 Tagen Beschwerde beim Volkswirtschafts-Departement eingereicht werden.
+
+<sup>3</sup> Gegen Verfügungen der Departemente kann innert 10 Tagen Beschwerde beim Verwaltungsgericht eingereicht werden.
+
+###### § 8 Gebühren
+
+<sup>1</sup> Die Gebühren für Verkaufsbewilligungen, Erwerbsscheine, Verwendungsausweise und besondere Kontrollen richten sich nach Bundesrecht.
+
+###### § 9 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung der Kompetenzdelegationen in den §§ 1-3 durch den Kantonsrat und nach der Genehmigung durch den Bundesrat mit der Publikation im Amtsblatt in Kraft.
+
+Kompetenzdelegationen vom Kantonsrat am 27. Juni 1984 genehmigt.
+
+Vom Bundesrat am 8. Juni 1984 genehmigt.
+
+Publiziert im Amtsblatt vom 5. Juli 1984.
+
+GS 89, 474
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 01.05.1984 | 05.07.1984 | Erlass | Erstfassung | GS 89, 474 |
+| 23.11.1999 | 01.12.1999 | § 2 Abs. 1, a) | geändert | - |
+| 23.11.1999 | 01.12.1999 | § 5 | aufgehoben | - |
+| 16.12.2003 | 01.04.2004 | § 2 Abs. 1, e) | geändert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.05.1984 | 05.07.1984 | Erstfassung | GS 89, 474 |
+| § 2 Abs. 1, a) | 23.11.1999 | 01.12.1999 | geändert | - |
+| § 2 Abs. 1, e) | 16.12.2003 | 01.04.2004 | geändert | - |
+| § 5 | 23.11.1999 | 01.12.1999 | aufgehoben | - |
+
+[^1]: SR 941.41.
+[^2]: BGS 311.1.
+[^3]: Fassung im ganzen Erlass vom 23. November 1999.
+[^4]: SR 941.411.
+[^5]: SR 822.11.
+[^6]: SR 832.20.
