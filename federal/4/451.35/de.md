@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Verordnung vom 1. Mai 1996 über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung)"
 lang: "de"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20030201-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,20 +14,21 @@ Verordnung
 über den Schutz der Moorlandschaften
 von besonderer Schönheit und von nationaler Bedeutung
 (Moorlandschaftsverordnung)
-vom 1. Mai 1996 (Stand am 4. Februar 2003)
+vom 1. Mai 1996 (Stand am 13. April 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23b Absatz 3 und 23c Absatz 1 des Bundesgesetzes
 vom 1. Juli 19661 über den Natur- und Heimatschutz (NHG),
 verordnet:
-
 Art. 1
 
 Bundesinventar
 
-1 Das Bundesinventar der Moorlandschaften von besonderer Schönheit und von na-
+1 Das
 
-tionaler Bedeutung (Moorlandschaftsinventar) umfasst die im Anhang 1 aufgezählten Objekte.
+Bundesinventar der Moorlandschaften von besonderer Schönheit und von
+nationaler Bedeutung (Moorlandschaftsinventar) umfasst die im Anhang 1 aufgezählten Objekte.
+
 2 Das Inventar ist nicht abschliessend; es ist regelmässig zu überprüfen und nachzu-
 
 führen.
@@ -110,15 +111,16 @@ c.
 
 ist auf die nach Artikel 20 der Verordnung vom 16. Januar 19913 über den
 Natur- und Heimatschutz (NHV) geschützten Pflanzen- und Tierarten sowie
-die in den vom Bundesamt erlassenen oder genehmigten Roten Listen aufgeführten, gefährdeten und seltenen Pflanzen- und Tierarten besonders Rücksicht zu nehmen;
+die in den vom Bundesamt erlassenen oder genehmigten Roten Listen aufgeführten, gefährdeten und seltenen Pflanzen- und Tierarten besonders
+Rücksicht zu nehmen;
 
 d.
 
 ist die nachhaltige moor- und moorlandschaftstypische Nutzung zu unterstützen, damit sie so weit als möglich erhalten bleibt.
 
-2 Die Objektbeschreibungen
+2 Die
 
-in Anhang 2 dienen den Kantonen als verbindliche
+Objektbeschreibungen in Anhang 2 dienen den Kantonen als verbindliche
 Grundlage für die Konkretisierung der Schutzziele.
 Art. 5
 
@@ -161,12 +163,14 @@ werden, wenn sie nationale Bedeutung haben, unmittelbar standortgebunden
 sind und den Schutzzielen nicht widersprechen;
 e.
 
-die touristische Nutzung und die Nutzung zur Erholung mit den Schutzzielen in Einklang stehen;
+die touristische Nutzung und die Nutzung zur Erholung mit den Schutzzielen
+in Einklang stehen;
 
 f.
 
 dort, wo eine Wiederherstellung nach Artikel 25a NHG nicht möglich oder
-für die Erreichung der Schutzziele unverhältnismässig ist, angemessener Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
+für die Erreichung der Schutzziele unverhältnismässig ist, angemessener
+Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
 der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV4.
 
 Art. 6
@@ -178,18 +182,22 @@ Fristen
 getroffen werden.
 2 Für die finanzschwachen und mittelstarken Kantone, die durch den Moorland-
 
-schaftsschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht gefährdet sind, sechs Jahre. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation5 bezeichnet die betreffenden Kantone.
+schaftsschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer
+Erhaltung nicht gefährdet sind, sechs Jahre. Das Eidgenössische Departement für
+Umwelt, Verkehr, Energie und Kommunikation5 bezeichnet die betreffenden Kantone.
 Art. 7
 
 Vorsorglicher Schutz
 
 Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben,
-sind in den Objekten jegliche Bauten, Anlagen und Bodenveränderungen sowie erhebliche Nutzungsänderungen verboten. Die Kantone können Ausnahmen bewilligen, sofern sie mit Artikel 5 vereinbar sind.
+sind in den Objekten jegliche Bauten, Anlagen und Bodenveränderungen sowie
+erhebliche Nutzungsänderungen verboten. Die Kantone können Ausnahmen bewilligen, sofern sie mit Artikel 5 vereinbar sind.
 Art. 8
 
 Behebung von Beeinträchtigungen
 
-Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei jeder sich bietenden Gelegenheit soweit als möglich behoben werden.
+Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei
+jeder sich bietenden Gelegenheit soweit als möglich behoben werden.
 Art. 9
 
 Pflichten des Bundes
@@ -197,9 +205,9 @@ Pflichten des Bundes
 1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
 
 sind bei ihrer Tätigkeit zur Einhaltung der Schutzziele verpflichtet.
-2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in de-
+2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in
 
-nen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
+denen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
 
 4
 5
@@ -210,7 +218,6 @@ Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsver
 3
 
 451.35
-
 Art. 10
 
 Natur- und Heimatschutz
@@ -228,7 +235,7 @@ Leistungen des Bundes
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
-dieser Verordnung richten sich nach Artikel 22 NHV6 .
+dieser Verordnung richten sich nach Artikel 22 NHV6.
 Art. 12
 
 Änderung bisherigen Rechts
@@ -236,17 +243,7 @@ Art. 12
 Die Öko-Beitragsverordnung vom 24. Januar 19967 wird wie folgt geändert:
 Art. 7 Abs. 3
 ...
-Art. 13
-
-Übergangsbestimmung
-
-1 Der Schutz des Objektes Nr. 268 Grimsel richtet sich bis zu seiner definitiven Be-
-
-reinigung nach Artikel 29 Absatz 1 Buchstabe c NHV8 sowie nach Artikel 9 dieser
-Verordnung.
-2 Das Objekt ist im Anhang 3 umschrieben.
-3 Die Leistungen des Bundes richten sich nach Artikel 11.
-
+Art. 138
 Art. 14
 
 Inkrafttreten
@@ -261,7 +258,8 @@ Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
 SR 451.1
 [AS 1996 1007, 1997 2498 Art. 35. AS 1999 295 Art. 6 Bst. b]
-SR 451.1
+Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004
+(AS 2004 1833).
 
 451.35
 
@@ -276,14 +274,13 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)
+1
 
-1996
+Rothenthurm
 
 2
-
-1996
-
+3
+5
 6
 7
 8
@@ -301,6 +298,12 @@ Gemeinde(n)
 22
 25
 27
+
+9
+
+Kanton(e)
+
+Gemeinde(n)
 
 ZG, SZ Einsiedeln, Feusisberg,
 Oberägeri, Rothenthurm
@@ -367,23 +370,20 @@ Les Pontins
 BE
 Saint-Imier, Sonvilier
 
-Aufnahme
+Aufnahme Revisionen
 
-1 Rothenthurm
+1996
 
-3
-5
-
-9
-
-Kanton(e)
-
-Revision
+2004
 
 1996
 1996
 1996
 1996
+1996
+
+2004
+
 1996
 1996
 1996
@@ -403,18 +403,27 @@ Revision
 
 1996
 
-Fassung gemäss Ziff. I 1 der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001
-1894).
+Fassung gemäss Ziff. II Abs. 1 der V vom 25. Febr. 2004, in Kraft seit 1. Mai 2004
+(AS 2004 1833).
 
 5
 
 451.35
 
+Natur- und Heimatschutz
+
 Nr.
 
 Lokalität
 
-33 Les Gurles
+Kanton(e)
+
+33
+
+Les Gurles
+
+FR
+
 35
 37
 38
@@ -442,12 +451,6 @@ Lokalität
 163
 189
 6
-
-Natur- und Heimatschutz
-
-Kanton(e)
-
-FR
 
 Gemeinde(n)
 
@@ -502,7 +505,9 @@ Châtel-Saint-Denis,
 Semsales
 La Brévine
 NE
-La Brévine, La Chaux-duMilieu, Le CerneuxPéquignot
+La Brévine,
+La Chaux-du-Milieu,
+Le Cerneux-Péquignot
 Klein Entlen
 LU
 Entlebuch, Flühli, Hasle,
@@ -526,8 +531,7 @@ UR
 Erstfeld
 Sparenmoos/Neuenberg BE
 Boltigen, Zweisimmen
-Haslerberg/Betelberg
-BE
+Haslerberg/Betelberg BE
 Lauenen, Lenk
 Unter Hüttenbüel
 SG
@@ -541,21 +545,15 @@ Lucomagno/Dötra
 TI
 Olivone
 
-Aufnahme
-
-Revision
+Aufnahme Revisionen
 
 1996
 1996
 1996
 1996
 1996
-1996
-1996
-1996
-1996
-1996
-1996
+
+2004
 
 1996
 1996
@@ -563,9 +561,9 @@ Revision
 1996
 1996
 1996
-1996
-1996
-1996
+
+2004
+
 1996
 1996
 1996
@@ -575,6 +573,19 @@ Revision
 
 2001
 
+1996
+1996
+
+2004
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
 451.35
 
 Moorlandschaftsverordnung
@@ -582,8 +593,6 @@ Moorlandschaftsverordnung
 Nr.
 
 Lokalität
-
-Kanton(e)
 
 204
 217
@@ -594,104 +603,119 @@ Kanton(e)
 251
 
 Göscheneralp
-Alp Flix
-Val Fenga
-Faninpass
-Oberbauen/Scheidegg
-Sägel/Lauerzersee
-Maschwander Allmend
-
 UR
 Göschenen
+Alp Flix
 GR
 Sur
+Val Fenga
 GR
 Ramosch, Sent
+Faninpass
 GR
 Fideris, Jenaz, Peist
-NW, UR Emmetten, Seelisberg
+Oberbauen/Scheidegg NW, UR Emmetten, Seelisberg
+Sägel/Lauerzersee
 SZ
 Arth, Lauerz, Steinen
-ZG, ZH Cham, Hünenberg,
+Maschwander Allmend ZG, ZH Cham, Hünenberg,
 Maschwanden, Obfelden
+Piano di Magadino
 TI
 Cadenazzo, Cugnasco,
 Giubiasco, Gordola, Gudo,
 Locarno, Magadino,
 S. Antonino, Sementina
+Val da Sett
 GR
 Bivio
+Tamangur
 GR
 Scuol, Valchava
+Grimsel
+BE
+Guttannen
+Petersinsel
 BE
 Erlach, Twann
+Aare/Giessen
 BE
 Allmendingen, Belp, Muri
 bei Bern, Rubigen
+Les Grangettes
 VD
 Noville
-VD
+Le Marais des Monod VD
 Apples, Ballens, Mollens,
 Montricher, Pampigny
+Val de Réchy
 VS
 Nax
+Maighels
 GR
 Tujetsch
+Riet/Tamons
 SG
 Mels
+Tratza-Pany
 GR
 Luzein
+Albrun
 VS
 Binn
+Vorder Höhi
 SG
 Alt St. Johann, Amden
+Alpe di Chièra
 TI
 Osco, Quinto
+Monti di Medeglia
 TI
 Isone, Medeglia,
 Robasacco
+Amsoldingen
 BE
 Amsoldingen, Höfen,
 Thierachern, Uebeschi
+Albrist
 BE
 St. Stephan
+Alpe Zaria
 TI
 Fusio
+Frauenwinkel
 SZ
 Freienbach
+Urnerboden
 UR, GL Linthal, Spiringen
+Plaun Segnas Sut
 GR
 Flims
+Alp da Stierva
 GR
 Mon, Salouf, Stierva
+Alp Anarosa
 GR
 Casti-Wergenstein
+Buffalora
 GR
 Tschierv
-GR
+Plan da San Franzesch GR
 Poschiavo
+Hilferenpass
 LU
-Escholzmatt, Flühli, Marbach
-ZH
-Dielsdorf, Hochfelden,
-Höri, Neerach, Niederglatt,
-Niederhasli, Stadel,
-Steinmaur
+Escholzmatt, Flühli,
+Marbach
 
-260 Piano di Magadino
+260
 
 263
 265
+268
 275
 280
-
-Val da Sett
-Tamangur
-Petersinsel
-Aare/Giessen
-
-289 Les Grangettes
-296 Le Marais des Monod
+289
+296
 302
 315
 319
@@ -700,17 +724,7 @@ Aare/Giessen
 324
 325
 326
-
-Val de Réchy
-Maighels
-Riet/Tamons
-Tratza-Pany
-Albrun
-Vorder Höhi
-Alpe di Chièra
-Monti di Medeglia
-
-336 Amsoldingen
+336
 339
 347
 351
@@ -722,24 +736,11 @@ Monti di Medeglia
 369
 370
 
-Albrist
-Alpe Zaria
-Frauenwinkel
-Urnerboden
-Plaun Segnas Sut
-Alp da Stierva
-Alp Anarosa
-Buffalora
-Plan da San Franzesch
-Hilferenpass
-
-378 Neeracher Ried
+Kanton(e)
 
 Gemeinde(n)
 
-Aufnahme
-
-Revision
+Aufnahme Revisionen
 
 1996
 1996
@@ -748,7 +749,20 @@ Revision
 1996
 1996
 1996
+
+2004
+
 1996
+
+1996
+1996
+2004
+1996
+1996
+1996
+1996
+
+2004
 
 1996
 1996
@@ -759,13 +773,9 @@ Revision
 1996
 1996
 1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
+
+2004
+
 1996
 1996
 1996
@@ -784,6 +794,8 @@ Revision
 Nr.
 
 Lokalität
+
+378 Neeracher Ried
 
 385 Lützelsee
 387
@@ -813,6 +825,10 @@ ZH
 
 Gemeinde(n)
 
+Dielsdorf, Hochfelden,
+Höri, Neerach, Niederglatt, Niederhasli, Stadel,
+Steinmaur
+ZH
 Bubikon, Gossau, Grüningen, Hombrechtikon, Stäfa
 SG
 Alt St. Johann
@@ -824,39 +840,42 @@ GR
 Conters im Prättigau,
 Langwies
 VD, FR, Autavaux, Chabrey,
-BE, NE Champmartin, CheseauxNoréaz, Chevroux, Cheyres, Châbles, Cudrefin,
-Delley, Estavayer-le-Lac,
-Font, Forel, Gampelen,
+BE, NE Champmartin, CheseauxNoréaz, Chevroux,
+Cheyres, Châbles,
+Cudrefin, Delley,
+Estavayer-le-Lac, Font,
+Forel, Gampelen,
 Gletterens, Haut-Vully,
-Ins, Marin-Epagnier, Portalban, Yverdon-les-Bains,
-Yvonand
+Ins, Marin-Epagnier,
+Portalban, Yverdon-lesBains, Yvonand
 BE
 Gadmen
 AI, SG Altstätten, Oberriet, Rüte
 GR
 Poschiavo
 
-Aufnahme
-
-Revision
+Aufnahme Revisionen
 
 1996
-1996
-1996
-1996
-1996
-1996
 
+1996
+1996
+1996
 1996
 1996
 1996
 
 2001
 
+1996
+1996
+1996
+
+2004
+
 Moorlandschaftsverordnung
 
 451.35
-
 Anhang 210
 (Art. 2 und 4)
 
@@ -866,9 +885,9 @@ und von nationaler Bedeutung
 10
 
 Der Text des Anhangs und seiner Änderung wird in der AS nicht veröffentlicht
-(AS 1996 1847, 2001 1894). Der Text kann nach Artikel 2 Absatz 2 jederzeit bei der
-Bundeskanzlei, beim Bundesamt für Umwelt, Wald und Landschaft und bei den
-Kantonen eingesehen werden.
+(AS 2001 1894, 2004 1833). Der Text kann nach Artikel 2 Absatz 2 jederzeit bei der
+Bundeskanzlei, beim Bundesamt für Umwelt, Wald und Landschaft und bei den Kantonen
+eingesehen werden.
 
 9
 
@@ -876,61 +895,11 @@ Kantonen eingesehen werden.
 
 Natur- und Heimatschutz
 
-Anhang 3
-(Art. 13)
-
-Umschreibung des nicht definitiv bereinigten Objektes Nr. 268
-Grimsel (Gemeinde Guttannen BE)11
-ML 268 Grimsel
-Die Moorlandschaft Grimsel liegt im Herzen des Aar-Massives an den linken Ufern
-von Grimselsee und Räterichsbodensee. Am meist steilen Hang haben eiszeitliche
-Gletscher die Granitfelsen geschliffen und eine Vielzahl von Verebnungen und
-Hohlformen geschaffen, die alle von Mooren eingenommen werden. Die dazwischenliegenden Felsen bilden grosse, abgerundete Kuppeln und Rücken. Grimsel ist
-damit eine typische Rundhöcker-Moorlandschaft, in welcher die Moore in einem
-engen Mosaik mit den Felsen abwechseln und aufs engste mit dem Relief und der
-Geologie verbunden sind. Neben grösseren Mooren existiert eine Unmenge von
-kleinen und kleinsten Moorflächen, oft weniger als eine Are gross, die in ununterbrochener Reihe den Hang überziehen. Es sind meistens Flachmoore, doch kommen
-auch Übergangsmoore und kleine Flächen mit Bulten aus Hochmoorvegetation vor.
-Dazwischen sind unzählige Tümpel mit prächtiger Verlandungsvegetation verstreut.
-Weil das Gebiet nicht beweidet wird, sind die Moore in einem optimalen und für die
-Moorlandschaften der Schweizer Alpen einzigartigen Erhaltungszustand. Die Vielfalt an Pflanzengesellschaften der Moore ist hoch, und auf wenigen Quadratmetern
-wachsen neben Klein- und Grosseggenriedern Torfmoospolster, Quellfluren und
-nasse Hochstaudenfluren.
-Südlich des Räterichsbodensees liegt eine unwegsame Rundhöckerflur mit einem
-grossen Flachmoor, das von einem System von mäandrierenden und in zahlreichen
-Armen dahinfliessenden Bächen überzogen ist. Auf dem angrenzenden Hügel Chessibidmer ist zwischen Felsbuckeln eine aussergewöhnliche Abfolge von kleinen,
-langgestreckten Seen entstanden. Alle Seen und Tümpel sind von Mooren und
-Schwingrasen umrahmt. Die Dichte an Mooren in den Senken und auf Terrassen ist
-hier noch höher als am Ufer des Grimselsees.
-Nicht nur die Moore, auch die übrige alpine Vegetation befindet sich in einem naturnahen Zustand. Alpine Rasen, Hochstaudenfluren, schöne Zwergstrauchbestände
-mit Wacholder, Alpenrosen, Heidelbeeren und Heidekraut, Grünerlenbestände und
-Pioniervegetation bilden ein vielfältiges Mosaik. Besonders erwähnenswert ist der
-lockere Wald aus Arven, Föhren, Lärchen und Birken am Ufer des Grimselsees, der
-als Urwald bezeichnet werden kann. Der Arvenwald gilt als der schönste des Berner
-Oberlands und prägt zusammen mit den Rundhöckern und den Mooren ein besonders malerisches Gebiet.
-Die Moorlandschaft ist reich an kleinen Bächen, welche sich durch Moore schlängeln und in kleine vermoorte Tümpel münden; beim Überfliessen der Rundhöcker
-bilden sie vielerorts Wasserfälle. Im allgemeinen werden die Bäche von Hochstaudenfluren und Gehölzen aus Erlen und Birken begleitet. Ein beeindruckender Was11
-
-10
-
-Der dazugehörige in AS 1996 1849 publizierte Kartenausschnitt wird in der vorliegenden
-Sammlung nicht wiedergegeben.
-
-Moorlandschaftsverordnung
-
-451.35
-
-serfall stürzt über die Felsen von Jüchli und ergiesst sich in den Grimselsee; es ist
-Wasser aus dem benachbarten Bächlital, das zur Speisung des Stausees umgeleitet
-wird.
-Die Moorlandschaft ist weitgehend frei von baulichen Beeinträchtigungen. Insbesondere der Hang oberhalb des Grimselsees ist unberührt; nur ein mit Granitplatten
-belegter Pfad windet sich zwischen den Rundhöckern hindurch. Die prächtige Umgebung mit dem Lauteraar-Gletscher und den Bergketten trägt zur Schönheit der
-Moorlandschaft bei.
+Anhang 311
 
 11
 
-451.35
+10
 
-12
-
-Natur- und Heimatschutz
+Aufgehoben durch Ziff. II Abs. 3 der V vom 25. Febr. 2004, mit Wirkung seit
+1. Mai 2004 (AS 2004 1833).
