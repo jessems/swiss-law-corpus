@@ -4,8 +4,8 @@ sr: "0.232.112.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/685_683_684"
 title: "Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai quali si applicano i marchi di fabbrica o di commercio, riveduto a Stoccolma il 14 luglio 1967"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20020101-it-pdf-a.pdf"
+version: "2003-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20030625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20030625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 2 dicembre 19693
 Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970
 Entrato in vigore per la Svizzera il 4 maggio 1970
 
-(Stato 8 aprile 2003)
+(Stato 23 settembre 2003)
 
 Art. 1
 
@@ -38,8 +38,7 @@ una lista delle classi,
 
 b)
 
-un repertorio alfabetico dei prodotti e dei servizi con l’indicazione delle
-classi alle quali sono assegnati.
+un repertorio alfabetico dei prodotti e dei servizi con l’indicazione delle classi alle quali sono assegnati.
 
 4) La lista e il repertorio sono quelli pubblicati nel 1935 dall’Ufficio internazionale
 per la protezione della proprietà industriale.
@@ -127,7 +126,8 @@ e delle aggiunte]
 1) Tutte le modificazioni ed aggiunte decise dal Comitato di esperti sono notificate
 alle Amministrazioni dei paesi contraenti dall’Ufficio internazionale. L’entrata in
 vigore delle decisioni avverrà, per quanto riguarda le aggiunte, alla ricezione della
-notificazione e, per quanto riguarda le modificazioni, entro sei mesi dalla data d’invio della notificazione.
+notificazione e, per quanto riguarda le modificazioni, entro sei mesi dalla data
+d’invio della notificazione.
 2) L’Ufficio internazionale, nella sua qualità di depositario della classificazione dei
 prodotti e dei servizi, v’inserisce le modificazioni e le aggiunte entrate in vigore.
 Queste modificazioni e queste aggiunte fanno l’oggetto di avvisi pubblicati nei due
@@ -157,8 +157,9 @@ i) tratta le questioni concernenti il mantenimento e lo sviluppo dell’Unione p
 ii) impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto delle osservazioni dei paesi dell’Unione particolare che non hanno ratificato il
 presente Atto o non vi hanno aderito;
 iii) esamina e approva le relazioni e le attività del Direttore generale
-dell’Organizzazione (denominato in seguito: «Direttore generale») relative all’Unione particolare e gli impartisce le necessarie direttive sulle
-questioni che sono di competenza dell’Unione particolare;
+dell’Organizzazione (denominato in seguito: «Direttore generale»)
+relative all’Unione particolare e gli impartisce le necessarie direttive
+sulle questioni che sono di competenza dell’Unione particolare;
 iv) stabilisce il programma, adotta il bilancio triennale dell’Unione particolare e ne approvai conti di chiusura;
 v) adotta il regolamento finanziario dell’Unione particolare;
 vi) crea, oltre il Comitato di esperti indicato nell’articolo 3, gli altri
@@ -181,7 +182,8 @@ b)
 
 3) a)
 
-L’Assemblea statuisce su questioni che interessano anche altre Unioni amministrate dall’Organizzazione, dopo aver consultato il Comitato di coordinamento dell’Organizzazione.
+L’Assemblea statuisce su questioni che interessano anche altre Unioni
+amministrate dall’Organizzazione, dopo aver consultato il Comitato di coordinamento dell’Organizzazione.
 Ciascun paese membro dell’Assemblea dispone di un voto.
 
 b)
@@ -190,21 +192,20 @@ La metà dei paesi membri dell’Assemblea costituisce il quorum.
 
 c)
 
-Nonostante le disposizioni del comma b), qualora il numero dei paesi rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a
-un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le
-risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura,
-divengono esecutorie solo quando siano soddisfatte le condizioni seguenti:
-L’Ufficio internazionale comunica dette risoluzioni ai paesi membri
-dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
+Nonostante le disposizioni del comma b), qualora il numero dei paesi
+rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura, divengono esecutorie solo quando siano soddisfatte le condizioni
+seguenti: L’Ufficio internazionale comunica dette risoluzioni ai paesi membri dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
 iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
 astensione. Se, allo scadere del termine, il numero dei paesi che hanno
 espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 paesi mancanti per il conseguimento del quorum durante la sessione, le dette
-risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
+risoluzioni divengono esecutorie, purché nel contempo sia acquisita la
+maggioranza necessaria.
 
 d)
 
-Riservate le disposizioni dell’articolo 8.2, l’Assemblea decide con la maggioranza dei due terzi dei voti espressi.
+Riservate le disposizioni dell’articolo 8.2, l’Assemblea decide con la
+maggioranza dei due terzi dei voti espressi.
 
 e)
 
@@ -261,8 +262,7 @@ creato.
 
 c)
 
-Il Direttore generale è il più alto funzionario dell’Unione particolare e la
-rappresenta.
+Il Direttore generale è il più alto funzionario dell’Unione particolare e la rappresenta.
 
 2) Il Direttore generale e i membri del personale da lui designati intervengono,
 senza diritto di voto, a tutte le riunioni dell’Assemblea, del Comitato di esperti e di
@@ -295,13 +295,16 @@ L’Unione particolare ha un bilancio preventivo.
 
 b)
 
-Il bilancio preventivo dell’Unione particolare comprende gli introiti e le spese proprie dell’Unione particolare, il suo contributo al bilancio delle spese
-comuni alle Unioni e, se è il caso, la somma messa a disposizione del bilancio della Conferenza dell’Organizzazione.
+Il bilancio preventivo dell’Unione particolare comprende gli introiti e le
+spese proprie dell’Unione particolare, il suo contributo al bilancio delle
+spese comuni alle Unioni e, se è il caso, la somma messa a disposizione del
+bilancio della Conferenza dell’Organizzazione.
 
 c)
 
-Sono comuni alle Unione le spese che non vengono attribuite esclusivamente all’Unione particolare bensì anche a un’altra o ad altre Unioni amministrate dall’Organizzazione. Il contributo dell’Unione particolare a tali spese
-comuni è proporzionale all’interesse che le medesime presentano per essa.
+Sono comuni alle Unione le spese che non vengono attribuite esclusivamente
+all’Unione particolare bensì anche a un’altra o ad altre Unioni amministrate
+dall’Organizzazione. Il contributo dell’Unione particolare a tali spese comuni è proporzionale all’interesse che le medesime presentano per essa.
 
 2) Il bilancio dell’Unione particolare è stabilito tenendo conto delle esigenze di
 coordinamento con i bilanci delle altre Unioni amministrate dall’Organizzazione.
@@ -314,7 +317,6 @@ ii)
 
 le tasse e le somme riscosse per servizi resi dall’Ufficio internazionale in
 relazione all’Unione particolare;
-
 5
 
 0.232.112.8
@@ -338,8 +340,8 @@ quell’Unione.
 b)
 
 Il rapporto tra l’ammontare del contributo annuo di ciascuno dei paesi
-dell’Unione particolare e il totale dei contributi annui al bilancio
-dell’Unione particolare pagati da questi paesi è uguale al rapporto tra il
+dell’Unione particolare e il totale dei contributi annui al bilancio dell’Unione
+particolare pagati da questi paesi è uguale al rapporto tra il
 numero di unità della classe in cui il paese è posto e il numero totale di unità
 dell’insieme dei paesi.
 
@@ -358,7 +360,8 @@ eccezionali e inevitabili.
 
 e)
 
-Qualora il bilancio non sia stato ancora adottato all’inizio di un nuovo esercizio, il bilancio dell’anno precedente va ripreso secondo le modalità del regolamento finanziario.
+Qualora il bilancio non sia stato ancora adottato all’inizio di un nuovo esercizio, il bilancio dell’anno precedente va ripreso secondo le modalità del
+regolamento finanziario.
 
 5) L’ammontare delle tasse e somme dovute per servizi resi dall’Ufficio internazionale in relazione all’Unione particolare è stabilito dal Direttore generale, che ne
 fa rapporto all’Assemblea.
@@ -371,8 +374,8 @@ fondo diviene insufficiente, l’Assemblea ne decide l’aumento.
 b)
 
 L’ammontare del pagamento iniziale di ciascun paese a tale fondo o della
-sua partecipazione ad un aumento è proporzionale al contributo del paese
-per l’anno in cui il fondo di cassa è costituito o l’aumento è deciso.
+sua partecipazione ad un aumento è proporzionale al contributo del paese per
+l’anno in cui il fondo di cassa è costituito o l’aumento è deciso.
 
 c)
 
@@ -411,7 +414,8 @@ essere presentate da ciascun paese membro dell’Assemblea o dal Direttore gener
 Questi comunica le proposte ai paesi membri dell’Assemblea almeno sei mesi prima
 che vengano sottoposte all’esame della medesima.
 2) Qualsiasi modificazione degli articoli elencati nell’alinea 1)va adottata dall’Assemblea. La maggioranza richiesta è dei tre quarti dei voti espressi; tuttavia, le
-modificazioni dell’articolo 5 e del presente alinea esigono la maggioranza dei quattro quinti dei voti espressi.
+modificazioni dell’articolo 5 e del presente alinea esigono la maggioranza dei
+quattro quinti dei voti espressi.
 3) Ogni modificazione degli articoli elencati nell’alinea 1)entra in vigore un mese
 dopo che il Direttore generale ha ricevuto, per iscritto, le notificazioni d’accettazione, effettuate conformemente alle rispettive regole costituzionali da parte di tre
 quarti dei paesi che erano membri dell’Assemblea al momento in cui la modificazione è stata adottata. Una modificazione degli articoli in tal modo accettata vincola
@@ -484,7 +488,8 @@ b)
 
 Tuttavia, ciascun paese dell’Unione particolare, che ha ratificato il presente
 Atto o vi ha aderito, è vincolato dall’Atto del 15 giugno 1957 nei suoi
-rapporti con i paesi dell’Unione particolare che non hanno ratificato il presente Atto o non vi hanno aderito.
+rapporti con i paesi dell’Unione particolare che non hanno ratificato il
+presente Atto o non vi hanno aderito.
 
 2) I paesi estranei all’Unione particolare, che divengono participi del presente Atto,
 l’applicano nei riguardi di ogni paese dell’Unione suddetta non partecipe del presente Atto. Tali paesi ammettono che quest’ultimo applichi, nei suoi rapporti con loro,
@@ -553,7 +558,8 @@ Art. 16
 all’Ufficio internazionale o al Direttore generale vanno intesi come fatti rispettivamente all’Ufficio dell’Unione istituita dalla Convenzione di Parigi per la protezione
 della proprietà industriale o al suo Direttore.
 2) I paesi dell’Unione particolare, che non hanno ratificato il presente Atto o non vi
-hanno aderito, possono, durante cinque anni dall’entrata in vigore della Convenzione che istituisce l’Organizzazione11, esercitare, se lo desiderano, i diritti previsti
+hanno aderito, possono, durante cinque anni dall’entrata in vigore della Convenzione
+che istituisce l’Organizzazione11, esercitare, se lo desiderano, i diritti previsti
 dagli articoli 5 a 8 del presente Atto come se fossero vincolati da questi articoli.
 Ogni paese che intenda valersi di questa facoltà, depositerà a tal fine presso il
 10
@@ -596,14 +602,15 @@ in fogli e in polvere per pittori, decoratori, tipografi e artisti.
 Classe 3. Preparati per la sbianca e altre sostanze per il bucato; preparati per pulire,
 lucidare, sgrassare e abradere; saponi; profumeria, olii essenziali, cosmetici, lozioni
 per capelli; dentifrici.
-Classe 4. Olii e grassi industriali; lubrificanti; prodotti per assorbire, bagnare e legare la polvere; combustibili (comprese le benzine per motori) e materie illuminanti;
-candele e stoppini per l’illuminazione.
+Classe 4. Olii e grassi industriali; lubrificanti; prodotti per assorbire, bagnare e
+legare la polvere; combustibili (comprese le benzine per motori) e materie illuminanti; candele e stoppini per l’illuminazione.
 Classe 5. Prodotti farmaceutici e veterinari; prodotti igienici per la medicina;
 sostanze dietetiche per uso medico, alimenti per bebé; impiastri, materiale per
 fasciature; materiali per otturare i denti e per impronte dentarie; disinfettanti;
 prodotti per la distruzione degli animali nocivi; fungicidi, erbicidi.
-Classe 6. Metalli comuni e loro leghe; materiali per costruzione metallici; costruzioni trasportabili metalliche; materiali metallici per ferrovie; cavi e fili metallici non
-elettrici; serrami e chincaglieria metallica; tubi metallici; casseforti; prodotti metallici non compresi in altre classi; minerali.
+Classe 6. Metalli comuni e loro leghe; materiali per costruzione metallici; costruzioni trasportabili metalliche; materiali metallici per ferrovie; cavi e fili metallici
+non elettrici; serrami e chincaglieria metallica; tubi metallici; casseforti; prodotti
+metallici non compresi in altre classi; minerali.
 Classe 7. Macchine e macchine-utensili; motori (eccetto quelli per veicoli terrestri);
 giunti e organi di trasmissione (eccetto quelli per veicoli terrestri); istrumenti agricoli altri che quelli azionati manualmente; incubatrici per uova.
 Classe 8. Utensili e strumenti azionati manualmente; articoli di coltelleria, forchette
@@ -613,7 +620,6 @@ soccorso (salvataggio) e d’insegnamento; apparecchi e strumenti per la condott
 distribuzione, la trasformazione, l’accumulo, la regolazione o il comando di corrente
 elettrica; apparecchi per la registrazione, la trasmissione, la riproduzione del suono o
 delle immagini; supporti di registrazione magnetica, dischi acustici; distributori
-
 12
 
 RU 2003 632
@@ -644,7 +650,8 @@ articoli per ufficio (esclusi i mobili); materiale per l’istruzione o l’inse
 (tranne gli apparecchi); materie plastiche per l’imballaggio (non comprese in altre
 classi); caratteri tipografici; clichés.
 Classe 17. Caucciù, guttaperca, gomma, amianto, mica e prodotti in tali materie non
-compresi in altre classi; prodotti in materie plastiche semilavorate; materie per turare, stoppare e isolare; tubi flessibili non metallici.
+compresi in altre classi; prodotti in materie plastiche semilavorate; materie per
+turare, stoppare e isolare; tubi flessibili non metallici.
 Classe 18. Cuoio e sue imitazioni, articoli in queste materie non compresi in altre
 classi; pelli di animali; bauli e valigie; ombrelli, ombrelloni e bastoni da passeggio;
 fruste e articoli di selleria.
@@ -656,7 +663,8 @@ madreperla, spuma di mare, succedanei di tutte queste materie o in materie plast
 Classe 21. Utensili e recipienti per il governo della casa o la cucina (né in metalli
 preziosi, né in placcato); pettini e spugne; spazzole (ad eccezione dei pannelli);
 materiali per la fabbricazione di spazzole; materiale per pulizia; paglia di ferro; vetro
-grezzo o semilavorato (tranne il vetro da costruzione); vetreria, porcellana e maiolica non comprese in altre classi.
+grezzo o semilavorato (tranne il vetro da costruzione); vetreria, porcellana e maiolica
+non comprese in altre classi.
 Classe 22. Corde, spaghi, reti, tende, teloni, vele, sacchi (non compresi in altre
 classi); materiale d’imbottitura (tranne il caucciù o le materie plastiche); fibre tessili
 grezze.
@@ -681,9 +689,8 @@ altre classi; decorazioni per alberi di Natale.
 Classe 29. Carne, pesce, pollame e selvaggina; estratti di carne; frutta e ortaggi
 conservati, essiccati e cotti; gelatine, marmellate, composte; uova, latte e prodotti
 derivati dal latte; olii e grassi commestibili.
-Classe 30. Caffè, tè, cacao, zucchero, riso, tapioca, sego, succedanei del caffè; farine e preparati fatti di cereali, pane, pasticceria e confetteria, gelati; miele, sciroppo
-di melassa; lievito, polvere per fare lievitare; sale, senape; aceto, salse (condimenti);
-spezie; ghiaccio.
+Classe 30. Caffè, tè, cacao, zucchero, riso, tapioca, sego, succedanei del caffè;
+farine e preparati fatti di cereali, pane, pasticceria e confetteria, gelati; miele, sciroppo di melassa; lievito, polvere per fare lievitare; sale, senape; aceto, salse (condimenti); spezie; ghiaccio.
 Classe 31. Prodotti agricoli, orticoli, forestali e granaglie, non compresi in altre
 classi; animali vivi; frutta e ortaggi freschi; sementi, piante e fiori naturali; alimenti
 per gli animali, malto.
@@ -701,7 +708,8 @@ Classe 39. Trasporto; imballaggio e deposito di merci; organizzazione di viaggi.
 Classe 40. Trattamento di materiali.
 Classe 41. Educazione; formazione; divertimento; attività sportive e culturali.
 Classe 42. Servizi scientifici e tecnologici e relativi servizi di ricerca e di sviluppo;
-servizi di analisi e di ricerca industriali; servizi di progettazione e sviluppo di computer e programmi informatici; servizi giuridici.
+servizi di analisi e di ricerca industriali; servizi di progettazione e sviluppo di
+computer e programmi informatici; servizi giuridici.
 
 13
 
@@ -714,190 +722,253 @@ Classe 44. Servizi medici; servizi veterinari; servizi d’igiene e di bellezza 
 persone o per animali; servizi di agricoltura, di orticoltura e di selvicoltura.
 Classe 45. Servizi personali e sociali resi da terzi per soddisfare esigenze individuali; servizi di sicurezza per la protezione di beni e di individui.
 
-Campo d’applicazione dell’accordo il 8 aprile 2003
+Campo di applicazione dell’accordo il 25 giugno 2003
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
-Algeria*
-Australia*
-Austria*
-Belgio*
-Cecoslovacchia*
-Danimarca*
-Isole Féroé
-Finlandia*
-Francia*
-Dipartimenti d’oltre mare:*
-Guiana, Guadalupa,
-Martinica, Reunion,
-St. Pierre e Miquelon
-Territori d’oltre mare:*
-Nuova Caledonia,
-Polinesia francese,
-Wallis e Futuna, Terre
-australi e antartiche
-francesi
-Germania*
-Irlanda*
-Israele
-Italia*
-Liechtenstein
-Lussemburgo*
-Marocco
-Monaco*
-Norvegia*
-Paesi Bassi*
-Regno Unito*
-Russia
-Serbia et Montenegro
-Spagna*
-Stati Uniti d’America*
-
+Algeria
 24 marzo
 10 maggio
+Australia a
 11 maggio
+Austria a
 31 ottobre
+Belgio a
+2 giugno
+Bosnia e Erzegovina a
 22 settembre
-26 gennaio
+Cecoslovacchia a
 28 luglio
+Croazia a
+26 gennaio
+Danimarca a
+Isole Féroé
 16 maggio
+Finlandia a
 2 maggio
+Francia a
+Guadalupa
+2 maggio
+Guayana francese
+2 maggio
+Isole Wallis e Futuna
+2 maggio
+Martinica
+2 maggio
+Nuova Caledonia
+2 maggio
+Polinesia francese
+2 maggio
+Riunione
+2 maggio
+St. Pierre e Miquelon
+2 maggio
+Territori Australi e Antartici
+2 maggio
+Francesi
+19 giugno
+Germania a
+27 marzo
+Irlanda a
+Israele
+30 luglio
+20 gennaio
+Italia a
+21 febbraio
+Liechtenstein a
+19 dicembre
+Lussemburgo a
+23 luglio
+Macedonia a
+Marocco
+16 ottobre
+27 giugno
+Monaco a
+8 marzo
+Norvegia a
+14
+
+Entrata in vigore
 
 1972 A
 1972 A
 1973 A
 1974
+1993 S
 1970 A
+1992 S
 1970
-1972
-1973 A
-1975
 
 5 luglio
 25 agosto
 18 agosto
 12 febbraio
+1° marzo
 29 dicembre
+8 ottobre
 4 maggio
-28 ottobre
+
+1972
+1972
+1973
+1975
+1992
+1970
+1991
+1970
+
+1973 A
+1975
+1975
+1975
+1975
+1975
+1975
+1975
+1975
+1975
+
 18 agosto
 12 agosto
+12 agosto
+12 agosto
+12 agosto
+12 agosto
+12 agosto
+12 agosto
+12 agosto
+12 agosto
 
-1972
-1972
 1973
 1975
-1970
-1970
-1972
-1973
+1975
+1975
+1975
+1975
+1975
+1975
+1975
 1975
 
-19 giugno
-27 marzo
-30 luglio
-20 gennaio
-21 febbraio
-19 dicembre
-16 ottobre
-27 giugno
-8 marzo
-4 dicembre
-26 febbraio
-8 aprile
-11 luglio
-2 febbraio
-23 febbraio
-
+1975
 1970
 1968
 1969
 1977
 1972 A
 1974 A
+1993 S
 1975
 1975
 1974
-1974
-1969
-1971 A
-1973
-1979
-1972 A
 
+12 agosto
 19 settembre
 12 novembre
 12 novembre
 24 aprile
 25 maggio
 24 marzo
+8 settembre
 24 gennaio
 4 ottobre
 13 giugno
-6 marzo
-12 novembre
-26 luglio
-16 ottobre
-9 maggio
-25 maggio
 
+1975
 1970
 1969
 1969
 1977
 1972
 1975
+1991
 1976
 1975
 1974
-1975
-1969
-1971
-1973
-1979
-1972
-
-14
-
-Entrata in vigore
-
-0.232.112.8
 
 Classificazione internazionale dei prodotti e dei servizi –
 Acc. di Nizza rivedutto a Stoccolma
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
-Svezia*
+Paesi Bassi a
+Regno Unito a
+Repubblica Ceca a
+Russia a
+Serbia e Montenegro
+Slovenia a
+Spagna a
+Stati Uniti a
+Svezia a
 Svizzera
-Ungheria*
+Ungheria a
 
+4 dicembre
+26 febbraio
+1° gennaio
+8 aprile
+14 giugno
+12 giugno
+2 febbraio
+23 febbraio
 12 agosto
 26 gennaio
 18 dicembre
 
+a
+
+0.232.112.8
+
 Entrata in vigore
 
+1974
+1969
+1993 S
+1971 A
+2001 S
+1992 S
+1979
+1972 A
 1969
 1970
 1969
 
+6 marzo
+12 novembre
+29 dicembre
+26 luglio
+27 aprile
+25 giugno
+9 maggio
+25 maggio
 12 novembre
 4 maggio
 19 aprile
 
+1975
+1969
+1970
+1971
+1992
+1991
+1979
+1972
 1969
 1970
 1970
 
-* Questo Stato ha, come la Svizzera, ratificato l’acc. di Nizza, riveduto a Ginevra nel 1977
+Questo Stato ha, come la Svizzera, ratificato l’acc. di Nizza, riveduto a Ginevra nel 1977
 (RS 0.232.112.9) o vi ha aderito. Da allora il detto acc. sostituisce il presente acc. nei
-rapporti tra la Svizzera e questo Stato
+rapporti tra la Svizzera e questo Stato.
 
 15
 
