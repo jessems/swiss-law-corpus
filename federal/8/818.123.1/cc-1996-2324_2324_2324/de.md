@@ -4,8 +4,8 @@ sr: "818.123.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324"
 title: "Verordnung vom 26. Juni 1996 über mikrobiologische und serologische Laboratorien"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20040101-de-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20040901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Laboratorien
 
 818.123.1
 
-vom 26. Juni 1996 (Stand am 22. Dezember 2003)
+vom 26. Juni 1996 (Stand am 7. September 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 des Epidemiengesetzes vom 18. Dezember 19701
@@ -50,8 +50,8 @@ SR 818.101
 2
 SR 611.010
 3
-Eingefügt durch Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
+Eingefügt durch Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
 4
 SR 832.102
 
@@ -138,7 +138,7 @@ forderlichen Apparaturen und Einrichtungen ausgestattet sein.
 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang
 Ziff. I 1]. Siehe heute das BG vom 13. Dez. 2002 (SR 412.10).
 
-Mikrobiologische und serologische Laboratorien
+Mikrobiologische und serologische Laboratorien. V
 
 818.123.1
 
@@ -194,15 +194,15 @@ a.
 10
 
 Angaben über die Ausbildung der Laborleiterin oder des Laborleiters;
-Ausdruck gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294). Diese Änd. ist im ganzen Erlass berücksichtigt.
 SR 818.141.1
-Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
+Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
+Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
+Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
 
 3
 
@@ -274,11 +274,11 @@ gemäss.
 
 4
 
-Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
+Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
 SR 311.0
 
-Mikrobiologische und serologische Laboratorien
+Mikrobiologische und serologische Laboratorien. V
 
 Art. 12
 
@@ -338,8 +338,8 @@ Arbeitskraft in der allgemeinen Bundesverwaltung mit Arbeitsplatzkosten.
 
 13
 
-Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
+Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
 
 5
 
@@ -415,7 +415,7 @@ rien gelten bis zum 31. Juli 2001 ohne Anerkennungsverfahren als anerkannt.
 
 [AS 1974 1098, 1991 370 Anhang Ziff. 11]
 
-Mikrobiologische und serologische Laboratorien
+Mikrobiologische und serologische Laboratorien. V
 
 818.123.1
 
@@ -442,6 +442,7 @@ Anhang 115
 
 Gute Praxis in mikrobiologischen und serologischen
 Laboratorien
+
 1
 
 Einleitung
@@ -478,9 +479,10 @@ Sie oder er bzw. die Stellvertreterin oder der Stellvertreter muss während der 
 
 8
 
-Bereinigt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 4835).
+Bereinigt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 4835) und Ziff. II Abs. 1 der V
+vom 18. Aug. 2004 (AS 2004 4037).
 
-Mikrobiologische und serologische Laboratorien
+Mikrobiologische und serologische Laboratorien. V
 
 211
 
@@ -591,7 +593,7 @@ Das Instrumentarium muss auf dem Stand der Technik gehalten werden. Jedes Instru
 
 10
 
-Mikrobiologische und serologische Laboratorien
+Mikrobiologische und serologische Laboratorien. V
 
 4
 
@@ -691,36 +693,47 @@ Datenträger (elektronische, Mikrofilme usw.) für die Speicherung und Archivier
 sind gegen Zerstörung durch Schadenereignisse zu sichern. Es muss jederzeit gewährleistet sein, dass davon Papierkopien erstellt werden können.
 
 45
+
+Material und Analysensysteme
+
+Es dürfen nur Analysenkits, Geräte und Reagenzien verwendet werden, die der
+Medizinprodukteverordnung vom 17. Oktober 200116 entsprechen. Soweit keine
+solchen Produkte zur Verfügung stehen und im Labor hergestellte Produkte benützt
+werden müssen, sind für die Herstellung dieser Produkte die grundlegenden Anforderungen und gegenbenfalls die harmonisierten technischen Spezifikationen (Art. 3
+bzw. 5 Abs. 3 der Richtlinie 98/79/EG17 über In vitro-Diagnostika) zu berücksichtigen.
+
+16
+17
+
+12
+
+SR 812.213
+Der Text der Richtlinie 98/79/EG kann beim Schweizerischen Informationszentrum für
+technische Regeln, Bürglistr. 29, 8400 Wintherthur oder unter der Internetadresse
+http://europa.eu.int/eur-lex/de/index.html abgerufen werden.
+
+Mikrobiologische und serologische Laboratorien. V
+
 451
 
-Materialien und Analysensysteme
+818.123.1
+
 Reagenzien und Verbrauchsmaterial
 
 Die Qualität von Reagenzien und Verbrauchsmaterialien ist sicherzustellen.
 Die Reagenzien, Kulturmedien, Qualitätskontroll-Materialien, Kalibratoren und
 Verbrauchsmaterialien sind mit den erforderlichen Angaben zu etikettieren, mit dem
 Eingangs- und Verfalldatum zu versehen und fachgerecht zu lagern. Für jedes Analysensystem wird ein Protokoll über diese Angaben geführt.
-Für die Analysen von Infektionskrankheiten dürfen nur Analysenkits verwendet
-werden, die der Verordnung vom 24. Februar 199316 über die In-vitro-Diagnostika
-entsprechen.
-
-16
-
-12
-
-[AS 1993 967, 1996 2348. AS 2001 3487 Art. 28 Bst. b]. Siehe heute die Medizinprodukteverordnung vom 17. Okt. 2001 (SR 812.213).
-
-Mikrobiologische und serologische Laboratorien
 
 451.1
-
-818.123.1
 
 Prüfung von Nährsubstraten, Reagenzien, Farblösungen
 und diagnostischen Seren; Prüfung der Wirksamkeit von
 Antibiotika
 
-Für kommerzielle Fertigprodukte kann der Hersteller durch ein Zertifikat die einwandfreie Qualität und Funktion garantieren. Eine weitere Qualitätskontrolle ist fakultativ; mindestens bei fraglichen Analysenergebnissen sollte sie durchgeführt werden.
+Für kommerzielle Fertigprodukte kann der Hersteller durch ein Zertifikat die einwandfreie Qualität und Funktion garantieren. Eine weitere Qualitätskontrolle ist
+fakultativ; mindestens bei fraglichen Analysenergebnissen sollte sie durchgeführt
+werden.
 Für selbsthergestellte Medien muss jede Charge einzeln protokolliert werden. Mögliche Fehlerquellen wie Wasserqualität, unkorrekte Einwaage, Überhitzung, unkorrekter pH, unsaubere Gefässe usw. sind zu beachten. Die Dokumentation umfasst:
 Name, Herstellungsdatum, Lot-Nummer, Ergebnisse der internen Qualitätskontrolle,
 Datum der Freigabe zum Routineeinsatz sowie Verfalldatum.
@@ -741,7 +754,13 @@ Das Laboratorium achtet darauf, dass die vom Hersteller gemachten Spezifikatione
 (Richtigkeit, Präzision, Empfindlichkeit, Spezifität, Messbereich usw.) reproduzierbar sind. Wurde ein Analysensystem modifiziert oder vom Laboratorium selbst entwickelt, so werden die Spezifikationen erarbeitet und dokumentiert, bevor Proben
 von Patientinnen oder Patienten verarbeitet werden.
 
+13
+
+818.123.1
+
 452.2
+
+Krankheitsbekämpfung
 
 Unterhalt des Analysensystems
 
@@ -750,12 +769,6 @@ Funktionstüchtigkeit zu prüfen.
 Die Instruktionen des Herstellers sind einzuhalten.
 Für modifizierte oder vom Laboratorium entwickelte Systeme gelten die vom Laboratorium schriftlich festgelegten Anforderungen.
 Für jedes Analysensystem wird ein Protokoll über den Unterhalt und die Funktionskontrolle geführt. Dazu gehören Inventarnummer, Wartung und Kontrolle, Wartungsfirma, sicherheitstechnische Prüfungen und Funktionskontrollen. Sonstige Geräte wie Mikroskope, Zentrifugen, Dosierungs- und Beimpfungseinrichtungen sind
-13
-
-818.123.1
-
-Krankheitsbekämpfung
-
 nach schriftlichen Anweisungen zu reinigen bzw. zu desinfizieren, zu kontrollieren
 sowie sicherheitstechnisch zu überprüfen. Die Kontrollen sind zu dokumentieren.
 Die Protokolle müssen enthalten: Beschreibung der Kontrollmassnahmen, Datum,
@@ -791,15 +804,17 @@ Technisches Handbuch
 
 Das Personal arbeitet nach schriftlich festgelegten Verfahren. Diese sind in einem
 technischen Handbuch gesammelt und jederzeit verfügbar.
+14
+
+Mikrobiologische und serologische Laboratorien. V
 
 461
+
+818.123.1
 
 Analysenprogramm
 
 Das technische Handbuch enthält für jede Analysentechnik:
-
-14
-
 –
 
 das Prinzip des Analysensystems;
@@ -815,10 +830,6 @@ Reagenzien (Reinheit, Zubereitung, Konservierung usw.);
 –
 
 Kalibratoren, Kalibrierung und deren Überprüfung;
-
-Mikrobiologische und serologische Laboratorien
-
-818.123.1
 
 –
 
@@ -872,7 +883,13 @@ Die Sicherheits- und Hygienemassnahmen sind Teil der Aus- und Weiterbildung der 
 Immunisierungsmassnahmen wie die Impfung gegen Hepatitis B usw. sind
 entsprechend den Tätigkeiten festzulegen. Impfungen während der Schwangerschaft sind speziell zu regeln.
 
+15
+
+818.123.1
+
 463.1
+
+Krankheitsbekämpfung
 
 Persönliche Hygiene und Sicherheit
 
@@ -890,12 +907,6 @@ Das Pipettieren mit dem Mund ist untersagt.
 Das Essen und Trinken in den Laboratorien ist untersagt. Die Lagerung von
 Ess- und Trinkwaren, persönlichen Medikamenten usw. im Laborbereich ist
 untersagt.
-
-15
-
-818.123.1
-
-Krankheitsbekämpfung
 
 463.2
 
@@ -939,6 +950,12 @@ Mit jeder Analysenserie von Patientenproben werden auch Qualitätskontrollproben
 mitgeführt, die in allen analytischen Schritten wie Patientenproben zu behandeln
 sind. Die Ergebnisse der Kontrollproben werden aufgrund der festgelegten Grenzwerte überprüft, bevor die Ergebnisse der Patientenproben freigegeben werden. Zusätzlich erfolgt eine monatliche Trendauswertung der Analysensysteme auf ihre Präzision und Richtigkeit.
 Für jedes Analysensystem wird ein Protokoll der analytischen Qualitätskontrolle geführt.
+16
+
+Mikrobiologische und serologische Laboratorien. V
+
+818.123.1
+
 Für virologische, bakteriologische, mykologische, parasitologische und immunserologische Qualitätskontrollen ist das Führen einer Stammsammlung (Referenzen)
 notwendig.
 
@@ -949,13 +966,8 @@ Korrekturmassnahmen
 Zur Sicherstellung der Dienstleistungen müssen detaillierte Instruktionen sowie eine
 Aufzeichnung der zu treffenden Massnahmen vorliegen, wenn:
 –
-16
 
 das Analysensystem von seinen Spezifikationen abweicht;
-
-Mikrobiologische und serologische Laboratorien
-
-818.123.1
 
 –
 
@@ -1001,7 +1013,13 @@ interpretierbare Ergebnisse sollten im direkten telefonischen Gespräch zwischen
 Laborleiterin bzw. dem Laborleiter und der behandelnden Ärztin bzw. dem behandelnden Arzt geklärt werden.
 Jede schriftliche Beschwerde wird nach einem festgelegten Verfahren bearbeitet.
 
+17
+
+818.123.1
+
 410
+
+Krankheitsbekämpfung
 
 Zusammenarbeit mit Lieferfirmen
 
@@ -1013,13 +1031,6 @@ Das Laboratorium erhält von den Lieferfirmen die Beschreibungen und Bedienungsa
 Zusammenarbeit mit anderen Laboratorien
 
 Bei der Ausführung von Unteraufträgen informiert das Laboratorium die Auftraggeberin oder den Auftraggeber über das verwendete Analysensystem, teilt die Ergebnisse der Qualitätskontrolle mit und erlaubt der Auftraggeberin oder dem Auftraggeber auf Verlangen eine technische Begutachtung an Ort.
-
-17
-
-818.123.1
-
-Krankheitsbekämpfung
-
 Als Auftraggeber garantiert es für die Qualitätssicherung der Auftragnehmerin oder
 des Auftragnehmers, nötigenfalls mittels technischer Begutachtung an Ort. Es erwähnt im Analysenbericht die Auftragnehmerin oder den Auftragnehmer sowie das
 verwendete Analysensystem.
@@ -1044,24 +1055,25 @@ Die einzelnen Korrekturmassnahmen werden so bald als möglich im Qualitätssiche
 
 18
 
-Mikrobiologische und serologische Laboratorien
+Mikrobiologische und serologische Laboratorien. V
 
 818.123.1
-Anhang 217
+Anhang 218
 (Art. 6)
 
 Gute Praxis in mikrobiologischen und serologischen
 Laboratorien
 Europäische Norm EN ISO/IEC 17025: 2000 (Allgemeine Anforderungen an die
 Kompetenz von Prüf- und Kalibrierlaboratorien) und EA-04/10: 2002 (Accreditation
-for Microbiological Laboratories).18
+for Microbiological Laboratories).19
 
-17
 18
+19
 
 Bereinigt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 4835).
 Der Text dieser Normen kann beim Schweizerischen Heilmittelinstitut (Swissmedic),
-Erlachstrasse 8, 3000 Bern 9, eingesehen werden. Eine Textausgabe kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur bezogen werden.
+Erlachstr. 8, 3000 Bern 9, eingesehen werden. Eine Textausgabe kann bei der
+Schweizerischen Normen-Vereinigung, Bürglistr. 29, 8400 Winterthur bezogen werden.
 
 19
 

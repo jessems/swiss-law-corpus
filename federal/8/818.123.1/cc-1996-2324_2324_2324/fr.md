@@ -4,8 +4,8 @@ sr: "818.123.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324"
 title: "Ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20040101-fr-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20040901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et de sérologie
 
 818.123.1
 
-du 26 juin 1996 (Etat le 22 décembre 2003)
+du 26 juin 1996 (Etat le 7 septembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 5 de la loi du 18 décembre 19701 sur les épidémies;
@@ -265,9 +265,9 @@ Vérification de l’autorisation ou de la reconnaissance
 fédérale compétente contrôle à intervalles réguliers si les conditions
 liées à l’autorisation ou à la reconnaissance sont remplies.
 
-2 A cet effet, elle peut effectuer des inspections. L’art. 8, al. 4, est applicable par ana-
+2 A cet effet, elle peut effectuer des inspections. L’art. 8, al. 4, est applicable par
 
-logie.
+analogie.
 
 11
 12
@@ -378,7 +378,7 @@ Les débours sont facturés en sus des émoluments pour chaque prestation de ser
 Sont considérés comme débours:
 a.
 
-les honoraires fixés par les dispositions sur les commissions extra-parlementaires;
+les honoraires fixés par les dispositions sur les commissions extraparlementaires;
 
 b.
 
@@ -469,8 +469,9 @@ médecine de laboratoire (USML).
 Pour le surplus, les directives de la SUVA sur la prévention des maladies professionnelles dans les laboratoires de diagnostic microbiologique sont applicables.
 Les laboratoires pratiquant le diagnostic du VIH doivent appliquer le concept du test
 VIH de l’OFSP.
-Les laboratoires qui analysent le coronavirus du SRAS ou d’autres agents pathogènes représentant une menace aiguë pour la santé de la population suisse doivent appliquer le concept de test SRAS élaboré par l’OFSP ou de nouveaux concepts de test
-élaborés par l’OFSP pour d’autres agents pathogènes.
+Les laboratoires qui analysent le coronavirus du SRAS ou d’autres agents pathogènes représentant une menace aiguë pour la santé de la population suisse doivent
+appliquer le concept de test SRAS élaboré par l’OFSP ou de nouveaux concepts de
+test élaborés par l’OFSP pour d’autres agents pathogènes.
 
 2
 21
@@ -483,23 +484,23 @@ doit être réglée dans chaque laboratoire.
 Si le chef de laboratoire dirige plus d’un laboratoire, il doit tenir un registre de ses
 temps de présence et de son activité dans chaque laboratoire.
 
+16
+
+8
+
+Mise à jour selon le ch. II 11 de l’O du 17 oct. 2001 (RO 2001 3294), le ch. I de l’O
+du 15 déc. 2003 (RO 2003 4835) et le ch. II al. 1 de l’O du 18 août 2004 (RO 2004 4037).
+
+Laboratoires de microbiologie et de sérologie
+
 211
+
+818.123.1
 
 Responsabilités
 
 Le chef de laboratoire est responsable de la conformité de l’équipement, des appareils et des réactifs, de même que du personnel. Il est responsable de la qualité des
 résultats des analyses.
-16
-
-8
-
-Mise à jour selon le ch. II 11 de l’O du 17 oct. 2001 (RO 2001 3294) et le ch. I de l'O du
-15 déc. 2003 (RO 2003 4835).
-
-Laboratoires de microbiologie et de sérologie
-
-818.123.1
-
 Il est permis de déléguer des fonctions du chef de laboratoire uniquement à des personnes ayant les qualités professionnelles requises.
 Le chef de laboratoire est tenu au secret professionnel pour toutes les informations
 dont il a connaissance dans l’exercice de sa profession.
@@ -544,24 +545,25 @@ connaissance dans l’accomplissement de ses tâches.
 
 Mise au courant
 
-Les nouveaux collaborateurs doivent recevoir lors de leur entrée en fonction une information complète sur le système d’assurance de qualité.
+Les nouveaux collaborateurs doivent recevoir lors de leur entrée en fonction une
+information complète sur le système d’assurance de qualité.
 Ils doivent également recevoir une description précise de leur poste de travail et de
 leurs responsabilités. Les méthodes qu’ils utiliseront sous surveillance et celles sans
 surveillance seront fixées après évaluation de leur compétence.
 L’information destinée aux collaborateurs doit être remise par écrit.
 
+9
+
+818.123.1
+
 224
+
+Lutte contre les maladies
 
 Formation continue
 
 Le chef de laboratoire doit vérifier régulièrement les qualifications des collaborateurs. Il doit leur offrir la formation continue nécessaire à l’accomplissement de
 leurs tâches.
-9
-
-818.123.1
-
-Lutte contre les maladies
-
 Le chef de laboratoire est responsable de la formation continue des collaborateurs et
 de son attestation par écrit.
 
@@ -601,7 +603,13 @@ Le TED doit être protégé de toute influence extérieure ou réciproque par sa
 Les instruments doivent être conformes à l’état de la technique. Chaque instrument
 doit comporter un mode d’emploi.
 
+10
+
+Laboratoires de microbiologie et de sérologie
+
 4
+
+818.123.1
 
 Manuel d’assurance de qualité
 
@@ -610,13 +618,7 @@ décrites toutes les activités du laboratoire. Il doit être tenu à la disposi
 personnel. Les instructions et les méthodes seront consignées par écrit, datées, signées et validées par le rédacteur et par le responsable de l’assurance de qualité lors
 de son introduction et de toute modification.
 
-10
-
-Laboratoires de microbiologie et de sérologie
-
 41
-
-818.123.1
 
 Politique de qualité
 
@@ -644,15 +646,36 @@ Des procès-verbaux doivent être tenus pour tous les travaux effectués dans le
 Demande d’analyses
 
 La demande d’analyses doit comprendre au moins les indications suivantes:
-– identification sans équivoque du patient
-– nom et adresse du prescripteur
-– analyses demandées
-– date et heure du prélèvement des échantillons
-– autres informations nécessaires à l’exécution de la demande.
+–
+
+identification sans équivoque du patient
+
+–
+
+nom et adresse du prescripteur
+
+–
+
+analyses demandées
+
+–
+
+date et heure du prélèvement des échantillons
+
+–
+
+autres informations nécessaires à l’exécution de la demande.
+
 Si l’exécution d’analyses est confiée à des laboratoires spécialisés, les laboratoires
 mandataires ainsi que les analyses effectuées et leurs résultats doivent être documentés.
 
+11
+
+818.123.1
+
 432
+
+Lutte contre les maladies
 
 Matériel à analyser
 
@@ -663,13 +686,6 @@ L’échantillon de base et les échantillons secondaires qui en proviennent ser
 analytique ou postanalytique) de retrouver leur provenance, la date du prélèvement
 et toute autre information importante.
 L’échantillon primaire et les échantillons secondaires qui en proviennent seront conservés selon des exigences consignées par écrit.
-
-11
-
-818.123.1
-
-Lutte contre les maladies
-
 Des instructions doivent être fixées pour le prélèvement, l’identification, la documentation, la conservation, le transport et la manière de traiter les résidus des échantillons.
 
 433
@@ -684,18 +700,45 @@ Traitement des données
 
 Seules les personnes autorisées ont accès aux données. Toute modification de programme ou de système ainsi que toute panne doit être documentée.
 Les supports de données (supports électroniques, microfilms, etc.) pour le stockage
-et l’archivage doivent être protégés contre la destruction et les dommages. Des dispositions doivent être prises afin qu’il soit possible d’effectuer en tout temps des tirages sur papier.
+et l’archivage doivent être protégés contre la destruction et les dommages. Des dispositions doivent être prises afin qu’il soit possible d’effectuer en tout temps des
+tirages sur papier.
 
 45
-451
 
 Matériel et systèmes d’analyse
+
+Seuls peuvent être utilisés des trousses d’analyse, appareils et réactifs conformes à
+l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux17. Si de tels dispositifs
+font défaut et qu’il y a lieu de recourir à des dispositifs fabriqués en laboratoire, la
+fabrication de ces dispositifs doit tenir compte des exigences essentielles et, le cas
+échéant, des spécifications techniques communes (art. 3 et 5, al. 3, de la directive
+98/79/CE relative aux dispositifs médicaux de diagnostic in vitro18).
+
+17
+18
+
+12
+
+RS 812.213
+La directive 98/79/CE peut être obtenue auprès du Centre suisse d’information pour les
+règles techniques, Bürglistr. 29, 8400 Winterthour, ou téléchargée à l’adresse
+http://europa.eu.int/eur-lex/fr/index.html.
+
+Laboratoires de microbiologie et de sérologie
+
+818.123.1
+
+Les performances des dispositifs utilisés doivent être conformes à l’état des connaissances techniques et scientifiques.
+Les produits destinés à des usages généraux en laboratoire selon l’art. 1, al. 2, let. b,
+par. 3, de la directive précitée ne sont pas réputés dispositifs médicaux de diagnostic
+in vitro.
+
+451
+
 Réactifs et matériel consommable
 
 La qualité des réactifs et du matériel consommable doit être garantie.
 Les réactifs, les milieux de culture, les matériels de contrôle de qualité, les calibrateurs et le matériel consommable doivent être étiquetés avec les indications indispensables, date de réception et de péremption, et conservés correctement. Un protocole de ces indications doit être tenu pour chaque système d’analyse.
-Pour les diagnostics de maladies infectieuses, seules peuvent être utilisées des trousses d’analyse conformes à l’ordonnance du 24 février 199317 concernant les trousses
-de diagnostic in vitro.
 
 451.1
 
@@ -707,18 +750,6 @@ Dans le cas des produits finis commercialisés, le vendeur peut garantir leur qu
 leur fonctionnement irréprochables par un certificat. Un contrôle supplémentaire de
 qualité est facultatif; celui-ci devrait se faire au moins lors de résultats d’analyse
 douteux.
-
-17
-
-12
-
-[RO 1993 967 1350, 1996 2348. RO 2001 3487 art. 28 let. b]. Voir actuellement l’O du
-17 oct. 2001 sur les dispositifs médicaux (RS 812.213).
-
-Laboratoires de microbiologie et de sérologie
-
-818.123.1
-
 Pour les milieux fabriqués au laboratoire, chaque lot doit être enregistré séparément.
 Il y a lieu de veiller aux éventuelles sources d’erreur, comme la qualité de l’eau, un
 pesage imprécis, une surchauffe, un pH incorrect, des récipients souillés, etc. Cette
@@ -730,8 +761,14 @@ de souches témoins). Ce contrôle porte sur la stérilité, les propriétés st
 Le contrôle sera effectué à l’aide d’organismes tests appropriés avant la première
 utilisation suivant l’achat ou la production dans le laboratoire.
 
+13
+
+818.123.1
+
 452
 452.1
+
+Lutte contre les maladies
 
 Systèmes d’analyse
 Validation du système d’analyse
@@ -756,13 +793,7 @@ Ces contrôles doivent être documentés. Les protocoles comprendront la descrip
 des contrôles, la date, le nom du vérificateur, le résultat et les éventuelles mesures
 prises.
 
-13
-
-818.123.1
-
 453
-
-Lutte contre les maladies
 
 Calibration et contrôle de la calibration
 
@@ -770,12 +801,20 @@ La calibration et son contrôle doivent être effectués selon les instructions 
 Le type, le nombre, la concentration, les limites de tolérance et la fréquence de la
 calibration doivent être précisés. La calibration sera si possible effectuée par rapport
 à un matériel ou à une méthode de référence.
-Un contrôle de calibration sera en outre effectué si un nouveau lot de réactifs est utilisé, si des travaux d’entretien importants ont été effectués ou si le contrôle de qualité l’exige, mais tous les six mois au moins.
+Un contrôle de calibration sera en outre effectué si un nouveau lot de réactifs est
+utilisé, si des travaux d’entretien importants ont été effectués ou si le contrôle de
+qualité l’exige, mais tous les six mois au moins.
 Un protocole de la calibration et de son contrôle sera tenu pour chaque système
 d’analyse.
 Les diluteurs, les distributeurs, les pipetteurs et les anses doivent être contrôlés régulièrement quant à leur constance volumique.
 
+14
+
+Laboratoires de microbiologie et de sérologie
+
 454
+
+818.123.1
 
 Problèmes de fonctionnement
 
@@ -794,27 +833,52 @@ Le personnel doit travailler selon des méthodes fixées par écrit qui seront r
 Programme d’analyses
 
 Le manuel technique contient pour chaque technique d’analyse:
-– le principe du système d’analyse:
-– la nature et la qualité de l’échantillon, les conditions de stockage et les mesures à
-prendre lorsque l’échantillon ne satisfait pas aux exigences;
-– les réactifs (pureté, préparation, conservation, etc.);
-– les calibrateurs, la calibration et leur contrôle;
-– le matériel et les procédures de contrôle;
-– des instructions détaillées pour le travail, le calcul et l’interprétation;
-– les limites analytiques (domaine utile) et les mesures à prendre en cas de dépassement;
-– les limites de plausibilité biologique, les valeurs usuelles, les domaines d’alerte
-clinique et les mesures à prendre en cas de dépassement des limites;
-– les interférences analytiques et biologiques;
-– l’enregistrement et la transmission des résultats;
+–
 
-14
+le principe du système d’analyse:
 
-Laboratoires de microbiologie et de sérologie
+–
 
-818.123.1
+la nature et la qualité de l’échantillon, les conditions de stockage et les mesures à prendre lorsque l’échantillon ne satisfait pas aux exigences;
 
-– le plan par étapes des mesures à prendre en cas de mauvais fonctionnement du
-système d’analyse.
+–
+
+les réactifs (pureté, préparation, conservation, etc.);
+
+–
+
+les calibrateurs, la calibration et leur contrôle;
+
+–
+
+le matériel et les procédures de contrôle;
+
+–
+
+des instructions détaillées pour le travail, le calcul et l’interprétation;
+
+–
+
+les limites analytiques (domaine utile) et les mesures à prendre en cas de dépassement;
+
+–
+
+les limites de plausibilité biologique, les valeurs usuelles, les domaines
+d’alerte clinique et les mesures à prendre en cas de dépassement des limites;
+
+–
+
+les interférences analytiques et biologiques;
+
+–
+
+l’enregistrement et la transmission des résultats;
+
+–
+
+le plan par étapes des mesures à prendre en cas de mauvais fonctionnement
+du système d’analyse.
+
 Notices, prospectus et manuels d’utilisateur des fabricants d’appareils et de réactifs
 peuvent être intégrés dans le manuel technique et le remplacer en partie.
 
@@ -825,50 +889,66 @@ Sous-traitance
 Pour les analyses confiées à d’autres laboratoires, le manuel technique contiendra en
 plus les instructions pour la préparation, l’étiquetage, l’emballage et le transport.
 
+15
+
+818.123.1
+
 463
+
+Lutte contre les maladies
 
 Prescriptions de sécurité et d’hygiène
 
 Des prescriptions de sécurité et d’hygiène doivent être établies par chaque laboratoire. Tous les collaborateurs doivent appliquer les mesures prescrites. Les règles
 suivantes sont notamment valables:
-– Les mesures de sécurité et d’hygiène font partie de la formation initiale et de la
-formation continue des collaborateurs.
-– Des mesures d’immunisation, telles que la vaccination contre l’hépatite B doivent
-être fixées en fonction des tâches à accomplir. Les vaccinations pendant une
-grossesse doivent faire l’objet d’une réglementation particulière.
+–
+
+Les mesures de sécurité et d’hygiène font partie de la formation initiale et de
+la formation continue des collaborateurs.
+
+–
+
+Des mesures d’immunisation, telles que la vaccination contre l’hépatite B
+doivent être fixées en fonction des tâches à accomplir. Les vaccinations pendant une grossesse doivent faire l’objet d’une réglementation particulière.
 
 463.1
 
 Hygiène et sécurité personnelles
 
-– Le port de vêtements de protection, gants, lunettes, etc., doit être réglé en
-tion des exigences de l’activité en question.
+–
 
-fonc-
+Le port de vêtements de protection, gants, lunettes, etc., doit être réglé en
+fonction des exigences de l’activité en question.
 
-– Il est interdit de pipetter à la bouche.
-– Il est interdit de manger et de boire dans les laboratoires. Le dépôt de nourriture
-et de boissons, de médicaments personnels, etc., est interdit dans la zone des laboratoires.
+–
+
+Il est interdit de pipetter à la bouche.
+
+–
+
+Il est interdit de manger et de boire dans les laboratoires. Le dépôt de nourriture et de boissons, de médicaments personnels, etc., est interdit dans la zone
+des laboratoires.
 
 463.2
 
 Hygiène d’exploitation et sécurité
 
-– Les zones du laboratoire présentant un risque particulier doivent être marquées
-comme telles.
-– Les postes de travail doivent être nettoyés. Les postes de travail contaminés doivent être désinfectés et/ou décontaminés; les liquides ou matériels infectieux répandus sur le sol doivent être évacués dans les règles de l’art.
-– Le travail sera effectué sous des hottes de sécurité pour éviter les aérosols. Les
-centrifugeuses doivent être fermées pendant la centrifugation. Les récipients doivent
-être fermés hermétiquement. Des mesures seront fixées pour contenir les aérosols
-produits.
+–
 
-15
+Les zones du laboratoire présentant un risque particulier doivent être marquées comme telles.
 
-818.123.1
+–
+
+Les postes de travail doivent être nettoyés. Les postes de travail contaminés
+doivent être désinfectés et/ou décontaminés; les liquides ou matériels infectieux répandus sur le sol doivent être évacués dans les règles de l’art.
+
+–
+
+Le travail sera effectué sous des hottes de sécurité pour éviter les aérosols.
+Les centrifugeuses doivent être fermées pendant la centrifugation. Les récipients doivent être fermés hermétiquement. Des mesures seront fixées pour
+contenir les aérosols produits.
 
 463.3
-
-Lutte contre les maladies
 
 Accidents, incidents
 
@@ -883,7 +963,13 @@ Evacuation des déchets
 L’évacuation des déchets ménagers normaux doit être réglée séparément de celle des
 déchets spéciaux, tels que le matériel infectieux ou potentiellement infectieux.
 
+16
+
+Laboratoires de microbiologie et de sérologie
+
 47
+
+818.123.1
 
 Contrôle de qualité analytique
 
@@ -892,7 +978,9 @@ Le laboratoire doit s’assurer que les limites de tolérance ne seront pas fran
 chaque série de contrôles d’échantillons de patients on joindra des échantillons de
 contrôle qui devront également passer par toutes les étapes analytiques. Les résultats
 des échantillons de contrôle seront vérifiés en fonction des limites fixées avant que
-les résultats des échantillons des patients ne soient communiqués. En outre, une analyse de tendance de la précision et de l’exactitude des systèmes d’analyses sera effectuée chaque mois.
+les résultats des échantillons des patients ne soient communiqués. En outre, une
+analyse de tendance de la précision et de l’exactitude des systèmes d’analyses sera
+effectuée chaque mois.
 Un protocole du contrôle de qualité analytique sera tenu pour chaque système
 d’analyse.
 Il est indispensable de tenir une collection de souches (références) pour les contrôles
@@ -904,33 +992,49 @@ Mesures de correction
 
 Pour assurer la continuité des prestations, des instructions détaillées et une liste des
 mesures à prendre seront établies, lorsque:
-– le système d’analyse s’écarte de ses spécifications;
-– les résultats du contrôle de qualité ou de la vérification de la calibration exigent
-l’annulation des résultats d’une série d’analyses;
-– le laboratoire a communiqué un faux résultat.
+–
+
+le système d’analyse s’écarte de ses spécifications;
+
+–
+
+les résultats du contrôle de qualité ou de la vérification de la calibration exigent l’annulation des résultats d’une série d’analyses;
+
+–
+
+le laboratoire a communiqué un faux résultat.
+
 Dans ce dernier cas, le laboratoire avertit le prescripteur et lui remet un rapport corrigé. Le résultat original ne doit pas être détruit.
 Un protocole des mesures de correction doit être tenu pour chaque système d’analyse.
 Des critères concernant les mesures de correction et la preuve de leur efficacité doivent être fixés.
 
-16
-
-Laboratoires de microbiologie et de sérologie
-
 49
 491
-
-818.123.1
 
 Collaboration avec les prescripteurs
 Demande d’analyses
 
 Le laboratoire doit fournir aux prescripteurs les informations suivantes:
-– liste des prestations;
-– instructions pour la préparation des patients, le prélèvement, l’identification, la
-conservation, l’emballage et le transport des échantillons;
-– formulaires de demande ou autres moyens de demander une analyse.
+–
+
+liste des prestations;
+
+–
+
+instructions pour la préparation des patients, le prélèvement, l’identification,
+la conservation, l’emballage et le transport des échantillons;
+
+–
+
+formulaires de demande ou autres moyens de demander une analyse.
+
+17
+
+818.123.1
 
 492
+
+Lutte contre les maladies
 
 Rapport et plaintes
 
@@ -964,13 +1068,7 @@ Le laboratoire doit se soumettre à un contrôle externe de qualité pour son do
 d’activité.
 Les analyses du contrôle externe de qualité doivent être effectuées de la même manière que les analyses des échantillons de patients.
 
-17
-
-818.123.1
-
 6
-
-Lutte contre les maladies
 
 Assurance de qualité
 
@@ -988,18 +1086,18 @@ d’assurance de qualité.
 Laboratoires de microbiologie et de sérologie
 
 818.123.1
-Annexe 218
+Annexe 219
 (art. 6)
 
 Bonnes pratiques de laboratoire de microbiologie et de sérologie
 Norme européenne EN ISO/IEC 17025: 2000 (Prescriptions générales concernant la
 compétence des laboratoires d’étalonnage et d’essais) et document EA-04/10: 2002
-(Accreditation for Microbiological Laboratories)19.
+(Accreditation for Microbiological Laboratories)20.
 
-18
 19
+20
 
-Mise à jour selon le ch. I de l'O du 15 déc. 2003 (RO 2003 4835).
+Mise à jour selon le ch. I de l’O du 15 déc. 2003 (RO 2003 4835).
 Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques
 (Swissmedic), Erlachstrasse, 3000 Berne 9. Elles peuvent être commandées à
 l’Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthur.
