@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020501-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 7. Mai 2002)
+vom 29. Januar 1997 (Stand am 25. März 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Zollpräferenzenbeschluss vom 9. Oktober 19811,
@@ -29,14 +29,14 @@ Gegenstand und Geltungsbereich
 1 Für Ursprungserzeugnisse aus Entwicklungsländern nach Anhang 2 gelten die Prä-
 
 ferenz-Zollansätze nach Anhang 1.
-2 Den ärmsten Entwicklungsländern nach Anhang 2 Teil 2 (PMA) werden ab 1. Ja-
+2 Den
 
-nuar 2002 die in Anhang 3 aufgeführten Zollpräferenzen gewährt. Sind die in Anhang 1 aufgeführten Zollpräferenzen für eine bestimmte Tarifnummer höher als die
-in Anhang 3 aufgeführten, so bleibt für die betreffende Tarifnummer die bisherige
-Präferenz bestehen.2
-3 Spätestens am 1. April 2004 sind für die PMA zusätzliche Zollreduktionen vorzu-
+ärmsten Entwicklungsländern nach Anhang 2 Teil 2 (PMA) werden ab
+1. Januar 2002 die in Anhang 3 aufgeführten Zollpräferenzen gewährt. Sind die in
+Anhang 1 aufgeführten Zollpräferenzen für eine bestimmte Tarifnummer höher als
+die in Anhang 3 aufgeführten, so bleibt für die betreffende Tarifnummer die bisherige Präferenz bestehen.2
+3 Spätestens am 1. April 2004 sind für die PMA zusätzliche Zollreduktionen vorzusehen.3
 
-sehen.3
 Art. 24
 
 Befristete Gewährung von Zollpräferenzen
@@ -246,9 +246,10 @@ Anhang 115
 
 Dieser in der AS publizierte Anhang und seine Änd. werden in der SR nicht mehr
 wiedergegeben. Die darin enthaltenen Zollansätze kommen auch im Schweizerischen
-Zolltarif vor, der bei der Eidgenössischen Zollverwaltung, 3003 Bern, bezogen werden
-kann (siehe AS 1997 469, 1998 1592 Art. 4, 1999 314 Art. 7 1514 Art. 4 3582 Art. 1,
-2001 2091 Anhang Ziff. 12).
+Zolltarif vor, der bei der Eidgenössischen Zollverwaltung, 3003 Bern oder beim BBL,
+Vertrieb Publikationen, 3003 Bern bezogen werden kann (siehe AS 1997 469, 1998 1592
+Art. 4, 1999 314 Art. 7 1514 Art. 4 3582 Art. 1, 2001 2091 Anhang Ziff. 12, 2003 529
+Anhang Ziff. 5).
 
 5
 
@@ -262,7 +263,7 @@ Teil 1: Liste der Entwicklungsländer und -gebiete,
 denen Zollpräferenzen gewährt werden
 Europa
 Gibraltar
-Jugoslawien, Bundesrepublik
+Serbien und Montenegro
 
 Malta
 
