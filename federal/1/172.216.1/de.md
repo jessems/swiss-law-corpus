@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/19990701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-19990701-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Volkswirtschaftsdepartement
 (OV–EVD)
-vom 14. Juni 1999 (Stand am 7. September 1999)
+vom 14. Juni 1999 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 55 des Regierungs- und
@@ -33,9 +33,9 @@ Ziele der Departementstätigkeiten
 menbedingungen, welche für die langfristige Entwicklung einer innovativen, wettbewerbsorientierten und Arbeitsplätze schaffenden Wirtschaft erforderlich sind. Bei
 der Verfolgung dieser Ziele trägt das Departement den schweizerischen Gegebenheiten sowie dem europäischen und globalen Umfeld Rechnung und berücksichtigt
 die nachhaltige Entwicklung.
-2 Das Departement verfolgt in seinen drei zentralen Politikbereichen insbesondere fol-
+2 Das Departement verfolgt in seinen drei zentralen Politikbereichen insbesondere
 
-gende Ziele:
+folgende Ziele:
 a.
 
 allgemeine Wirtschaftspolitik: Es fördert eine konkurrenzfähige Binnen- und
@@ -46,12 +46,14 @@ Weltwirtschaft übernimmt.
 b.
 
 Bildung, Forschung und Technologie: Es stärkt in Zusammenarbeit mit dem
-Eidgenössischen Departement des Innern (EDI) den Standort Schweiz als innovativen und konkurrenzfähigen Bildungs- und Forschungsplatz.
+Eidgenössischen Departement des Innern (EDI) den Standort Schweiz als
+innovativen und konkurrenzfähigen Bildungs- und Forschungsplatz.
 
 c.
 
 Landwirtschaft: Es fördert einen wettbewerbsfähigen und der nachhaltigen
-Entwicklung verpflichteten Agrarsektor, welcher qualitativ hochwertige tierische und pflanzliche Nahrungsmittel erzeugt und gemeinwirtschaftliche Leistungen erbringt.
+Entwicklung verpflichteten Agrarsektor, welcher qualitativ hochwertige tierische und pflanzliche Nahrungsmittel erzeugt und gemeinwirtschaftliche
+Leistungen erbringt.
 
 AS 1999 2179
 1
@@ -72,8 +74,7 @@ Das Departement verfolgt seine Ziele und erfüllt seine Aufgaben nach den allgem
 Weiteren folgende Leitgedanken:
 a.
 
-Es trifft Entscheide, welche im Einklang mit den Prinzipien der Marktwirtschaft stehen und sozialpolitischen sowie umwelt- und gesundheitspolitischen
-Anliegen Rechnung tragen.
+Es trifft Entscheide, welche im Einklang mit den Prinzipien der Marktwirtschaft stehen und sozialpolitischen sowie umwelt- und gesundheitspolitischen Anliegen Rechnung tragen.
 
 b.
 
@@ -111,7 +112,8 @@ als Mitglied des Bundesrates und Chef oder Chefin des Departements.
 
 b.
 
-Es ist betraut mit Strategie, Planung, Controlling und Koordination auf Departementsstufe.
+Es ist betraut mit Strategie, Planung, Controlling und Koordination auf
+Departementsstufe.
 
 c.
 
@@ -124,14 +126,16 @@ Es stellt Logistikdienste bereit.
 
 e.
 
-Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf Departementsstufe.
+Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf
+Departementsstufe.
 
 2 Dem Generalsekretariat unterstellt sind das Büro für Konsumentenfragen (Art. 12)
 
 und die Vollzugsstelle für den Zivildienst (Art. 14).
-Dem Generalsekretariat administrativ zugewiesen ist die Preisüberwachung
+3 Dem
+
+Generalsekretariat administrativ zugewiesen ist die Preisüberwachung
 (Art. 11).
-3
 
 2
 
@@ -146,8 +150,8 @@ Staatssekretariat für Wirtschaft
 
 1 Das Staatssekretariat für Wirtschaft (seco) ist das Kompetenzzentrum des Bundes
 
-für alle Kernfragen der Wirtschaftspolitik einschliesslich der Arbeitsmarktpolitik, der
-Aussenwirtschaftspolitik und, gemeinsam mit der Direktion für Entwicklung und
+für alle Kernfragen der Wirtschaftspolitik einschliesslich der Arbeitsmarktpolitik,
+der Aussenwirtschaftspolitik und, gemeinsam mit der Direktion für Entwicklung und
 Zusammenarbeit (DEZA) des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA), der Entwicklungspolitik und Ostzusammenarbeit.
 2 Das seco verfolgt insbesondere folgende Ziele:
 
@@ -166,8 +170,8 @@ Es steigert die Attraktivität des Wirtschaftsstandortes Schweiz.
 
 d.
 
-Es strebt die Verbesserung des Zugangs zu den ausländischen Märkten an und
-wirkt mit bei der Gestaltung einer an der Marktwirtschaft orientierten
+Es strebt die Verbesserung des Zugangs zu den ausländischen Märkten an
+und wirkt mit bei der Gestaltung einer an der Marktwirtschaft orientierten
 Weltwirtschaftsordnung.
 
 e.
@@ -219,9 +223,10 @@ Bundeskanzlei und eidgenössische Departemente
 
 Bundesamt für Berufsbildung und Technologie
 
-1 Das Bundesamt für Berufsbildung und Technologie (BBT) ist das Kompetenzzen-
+1 Das Bundesamt für Berufsbildung und Technologie (BBT) ist das Kompetenz-
 
-trum des Bundes für Fragen der Berufsbildung, der Fachhochschulen und der Technologiepolitik.
+zentrum des Bundes für Fragen der Berufsbildung, der Fachhochschulen und der
+Technologiepolitik.
 2 Das BBT verfolgt in Zusammenarbeit mit den Kantonen, der Wirtschaft und den
 
 zuständigen Organisationen insbesondere folgende Ziele:
@@ -246,10 +251,10 @@ Kompetenzzentrum für Innovationsförderung sowie Wissens- und Technologietransf
 
 Kompetenzzentrum des Bundes im Bereich der Aus- und Fortbildung der Ausbildenden in der Berufsbildung. Organisation und Aufgaben werden durch besondere
 Erlasse5 geregelt.
-5 Im Politikbereich von Bildung, Forschung und Technologie tragen das BBT und die
+5 Im Politikbereich von Bildung, Forschung und Technologie tragen das BBT und
 
-Gruppe für Wissenschaft und Forschung des EDI gemeinsam die Verantwortung für
-die strategische Leistungs- und Ressourcenplanung. Das BBT trägt die primäre
+die Gruppe für Wissenschaft und Forschung des EDI gemeinsam die Verantwortung
+für die strategische Leistungs- und Ressourcenplanung. Das BBT trägt die primäre
 Verantwortung für die Berufsbildungs-, Fachhochschul- und Technologiepolitik des
 Bundes einschliesslich der internationalen Aufgaben im Bereich der Technologiepolitik.
 Art. 7
@@ -269,11 +274,11 @@ a.
 4
 
 Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung der
+
 V vom 17. Dez. 1982 über Bundesbeiträge zur Förderung von Technologie und
 Innovation (SR 823.312).
-Art. 36 des BG vom 19. April 1978 über die Berufsbildung (SR 412.10).
-V vom 7. Sept. 1983 über das Schweizerische Institut für Berufspädagogik
-(SR 412.104.7).
+Art. 48 des BG vom 13. Dez. 2002 über die Berufsbildung (SR 412.10). V vom 7. Sept.
+1983 über das Schweizerische Institut für Berufspädagogik (SR 412.104.7).
 
 Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
@@ -285,12 +290,17 @@ b.
 Es schafft und sichert günstige Rahmenbedingungen für die Produktion und
 den Absatz landwirtschaftlicher Erzeugnisse im In- und Ausland, für ökologische Leistungen der Landwirtschaft mittels einer umweltverträglichen Bewirtschaftung und für eine sozialverträgliche Entwicklung der Landwirtschaft.
 
-3 Dem BLW sind die eidgenössischen landwirtschaftlichen Forschungsanstalten un-
+3 Dem
 
-terstellt. Sie sind die Kompetenzzentren des Bundes im Bereich der landwirtschaftlichen Forschung. Sie unterstützen die Landwirtschaft im Bestreben, qualitativ hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben werden durch
-besondere Erlasse6 geregelt.
-4 Dem BLW ist das Eidgenössische Gestüt Avenches unterstellt. Dieses ist das
+BLW sind die eidgenössischen landwirtschaftlichen Forschungsanstalten
+unterstellt. Sie sind die Kompetenzzentren des Bundes im Bereich der landwirtschaftlichen Forschung. Sie unterstützen die Landwirtschaft im Bestreben, qualitativ
+hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der
+nachhaltigen Entwicklung zu erzeugen. Ihre Organisation und ihre Aufgaben werden
+durch besondere Erlasse6 geregelt.
 
+4 Dem
+
+BLW ist das Eidgenössische Gestüt Avenches unterstellt. Dieses ist das
 Kompetenzzentrum des Bundes zur Unterstützung einer konkurrenzfähigen bäuerlichen Pferdezucht, die im Einklang steht mit dem Prinzip der nachhaltigen Entwicklung. Seine Organisation und seine Aufgaben werden durch besondere Erlasse7 geregelt.
 5 Das BLW führt das Sekretariat des nationalen Komitees der Ernährungs- und
 
@@ -302,9 +312,9 @@ Art. 8
 
 Bundesamt für Veterinärwesen
 
-1 Das Bundesamt für Veterinärwesen (BVET) ist das Kompetenzzentrum des Bundes
+1 Das Bundesamt für Veterinärwesen (BVET) ist das Kompetenzzentrum des Bun-
 
-für die Bereiche Tiergesundheit, Tierschutz und Artenschutz im internationalen
+des für die Bereiche Tiergesundheit, Tierschutz und Artenschutz im internationalen
 Handel.
 2 Das BVET verfolgt, gestützt auf die wissenschaftlichen Grundlagen, insbesondere
 
@@ -333,7 +343,7 @@ d.
 Es fördert die Öffnung der Märkte für Tiere und tierische Produkte.
 
 Art. 114 und 115 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
-V vom 8. Nov. 1995 über die landwirtschaftliche Forschung (SR 426.10).
+V vom 26. Nov. 2003 über die landwirtschaftliche Forschung (SR 915.7).
 Art. 147 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
 Art. 14 der Tierzuchtverordnung vom 7. Dez. 1998 (SR 916.310).
 SR 232.16
@@ -353,9 +363,7 @@ Impfstoffen für Tiere.
 4 Das BVET nimmt im Bereich der Lebensmittelgesetzgebung die Aufgaben im Zu-
 
 sammenhang mit der Mast, der Schlachtung und der Fleischgewinnung wahr, kontrolliert die Ein-, Durch- und Ausfuhr von Fleisch und Fleischerzeugnissen und sorgt
-für die Sicherung der Qualität der Milch und anderer Lebensmittel tierischer Herkunft;
-im Übrigen ist der Lebensmittelbereich Sache des Bundesamtes für Gesundheit
-(BAG) des EDI.
+für die Sicherung der Qualität der Milch und anderer Lebensmittel tierischer Herkunft; im Übrigen ist der Lebensmittelbereich Sache des Bundesamtes für Gesundheit (BAG) des EDI.
 Art. 9
 
 Bundesamt für wirtschaftliche Landesversorgung
@@ -369,8 +377,7 @@ Ziele:
 a.
 
 Es mindert die Risiken von Störungen der Versorgung mit lebenswichtigen
-Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der
-Kantone.
+Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der Kantone.
 
 b.
 
@@ -383,16 +390,18 @@ c.
 Es strebt bei der Versorgungssicherung eine internationale Zusammenarbeit
 und Solidarität an.
 
-3 Die Organisation der wirtschaftlichen Landesversorgung wird durch besondere
+3 Die
 
+Organisation der wirtschaftlichen Landesversorgung wird durch besondere
 Erlasse geregelt9.
+
 Art. 10
 
 Bundesamt für Wohnungswesen
 
-1 Das Bundesamt für Wohnungswesen (BWO) ist das Kompetenzzentrum des Bundes
+1 Das Bundesamt für Wohnungswesen (BWO) ist das Kompetenzzentrum des Bun-
 
-im Bereich der Wohnungspolitik; es ist für Massnahmen der Wohnbau- und
+des im Bereich der Wohnungspolitik; es ist für Massnahmen der Wohnbau- und
 Eigentumsförderung zuständig und erfüllt mietrechtliche Aufgaben.
 
 9
@@ -436,9 +445,9 @@ Art. 11
 
 Die Preisüberwachung
 
-1 Die Preisüberwachung ist das Kompetenzzentrum des Bundes zur Überwachung der
+1 Die Preisüberwachung ist das Kompetenzzentrum des Bundes zur Überwachung
 
-Preise, die nicht das Ergebnis wirksamen Wettbewerbs sind.
+der Preise, die nicht das Ergebnis wirksamen Wettbewerbs sind.
 2 Ziel der Preisüberwachung ist die Verhinderung und Beseitigung von missbräuch-
 
 lichen Preisen sowie die Schaffung von Transparenz.
@@ -460,8 +469,8 @@ sondere Erlasse12 geregelt.
 11
 12
 
-SR 101; siehe Art. 109 der von Volk und Ständen am 18. April 1999 angenommenen
-Bundesverfassung (BBl 1999 162).
+[BS 1 3; AS 1987 282]. Siehe heute: Art. 109 der Bundesverfassung vom 18. April 1999
+(SR 101).
 Preisüberwachungsgesetz vom 20. Dez. 1985 (SR 942.20).
 Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
 
@@ -506,21 +515,62 @@ e.
 Es informiert über die schweizerische Integrationspolitik, die europäische
 Integration im Allgemeinen und das Europarecht.
 
-Art. 14
+Art. 1413
 
-Die Vollzugsstelle für den Zivildienst
+Die Vollzugsstelle und die Zulassungskommission
+für den Zivildienst
 
 1 Die Vollzugsstelle für den Zivildienst (Vollzugsstelle) ist das Kompetenzzentrum
 
-des Bundes für die Behandlung der Gesuche um Zulassung zum Zivildienst und für
-den Einsatz der zivildienstpflichtigen Personen.
-2 Ziele der Vollzugsstelle sind die Gewährleistung einer raschen, sachgerechten Be-
+des Bundes für den Zivildienst. Sie sorgt für die effiziente Organisation der Einsätze
+der zivildienstpflichtigen Personen und die Sicherstellung des volkswirtschaftlichen
+Nutzens des Zivildienstes.
+2 Die Vollzugsstelle nimmt insbesondere folgende Aufgaben wahr:
 
-handlung der Gesuche, die effiziente Organisation der Einsätze der zivildienstpflichtigen Personen und die Sicherstellung des volkswirtschaftlichen Nutzens des
-Zivildienstes.
-3 Organisation und Aufgaben der Vollzugsstelle werden durch besondere Erlasse13
+a.
 
-geregelt.
+Sie nimmt Zulassungsgesuche entgegen, führt die Instruktionsverfahren
+durch und organisiert die persönlichen Anhörungen der gesuchstellenden
+Personen.
+
+b.
+
+Sie unterstützt die Zulassungskommission in ihrer Aufgabenerfüllung.
+
+c.
+
+Sie anerkennt Einsatzbetriebe.
+
+d.
+
+Sie setzt die zivildienstpflichtigen Personen ein.
+
+3 Die Zulassungskommission für den Zivildienst (Zulassungskommission) führt die
+
+persönlichen Anhörungen der gesuchstellenden Personen durch und entscheidet die
+Zulassungsgesuche. Sie gewährleistet eine rasche, sachgerechte Behandlung der
+Gesuche.
+
+13
+
+8
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4537).
+
+Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
+
+172.216.1
+
+4 Das
+
+Departement ernennt die Zulassungskommission. Es kann ihr Weisungen
+erteilen. Weisungen betreffend die Entscheidung eines Einzelfalles sind jedoch
+ausgeschlossen.
+
+5 Organisation
+
+und Aufgaben der Vollzugsstelle und der Zulassungskommission
+werden durch besondere Erlasse geregelt.
 
 3. Kapitel: Einheiten der dezentralen Bundesverwaltung
 Art. 15
@@ -530,19 +580,6 @@ Die Wettbewerbskommission
 1 Die Wettbewerbskommission (WEKO) und ihr Sekretariat sind das Kompetenz-
 
 zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes14.
-13
-14
-
-8
-
-BG vom 6. Okt. 1995 über den zivilen Ersatzdienst (SR 824.0).
-Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
-Kartellgesetz vom 6. Okt. 1995 (SR 251).
-
-Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
-
-172.216.1
-
 2 Die WEKO verfolgt insbesondere folgende Ziele:
 
 a.
@@ -553,7 +590,9 @@ b.
 
 Sie fördert den diskriminierungsfreien Zugang zum Binnenmarkt Schweiz.
 
-3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse15 geregelt.
+3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse15 gere-
+
+gelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 16
@@ -567,6 +606,11 @@ Aufhebung und Änderung bisherigen Rechts
 
 1 Es werden aufgehoben:
 
+14
+15
+16
+17
+
 a.
 
 der Bundesratsbeschluss vom 15. Januar 194616 über die Organisation des
@@ -574,12 +618,25 @@ Bundesamtes für Industrie, Gewerbe und Arbeit;
 
 b.
 
-die Verordnung vom 1. Juli 199217 über das Institut für Viruskrankheiten und
-Immunprophylaxe.
+die Verordnung vom 1. Juli 199217 über das Institut für Viruskrankheiten
+und Immunprophylaxe.
 
-2 Die Verordnung vom 9. Mai 197918 über die Aufgaben der Departemente, Gruppen
+Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
+Kartellgesetz vom 6. Okt. 1995 (SR 251).
+Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
+Kartellgesetz vom 6. Okt. 1995 (SR 251).
+[BS 1 423; AS 1948 123]
+[AS 1992 1506]
 
-und Ämter wird wie folgt geändert:
+9
+
+172.216.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+2 Die Verordnung vom 9. Mai 197918 über die Aufgaben der Departemente, Grup-
+
+pen und Ämter wird wie folgt geändert:
 7. Abschnitt (Art. 12 und 13)
 Aufgehoben
 3 Die Delegationsverordnung vom 28. März 199019 wird wie folgt geändert:
@@ -595,30 +652,34 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-15
-16
-17
 18
+
 19
 
-Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
-Kartellgesetz vom 6. Okt. 1995 (SR 251).
-[BS 1 423; AS 1948 123]
-[AS 1992 1506]
-SR 172.010.15
-SR 172.011
+10
 
-9
+[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
+Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909, 2000 243 Anhang Ziff. 3 291 Anhang
+Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1. AS 2001 267
+Art. 32 Bst. a]
+[AS 1990 606, 1996 2239, 1998 660, 1999 913, 2000 243 Anhang Ziff. 4 291 Anhang
+Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c]
+
+Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement
 
 172.216.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 Beilage
+
 ...16
 
 16
 
-10
-
 Text eingefügt in der RVOV.
+
+11
+
+172.216.1
+
+12
+
+Bundeskanzlei und eidgenössische Departemente
