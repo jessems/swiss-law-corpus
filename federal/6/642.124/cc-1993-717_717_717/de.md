@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 21. Dezember 1999)
+vom 10. Dezember 1992 (Stand am 24. April 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -32,7 +32,8 @@ Fälligkeiten
 1 Als allgemeiner Fälligkeitstermin gilt der 1. März des auf das Steuerjahr folgenden
 
 Kalenderjahres. Auf diesen Termin ist gestützt auf Artikel 162 Absatz 1 DBG eine
-definitive oder provisorische Rechnung zu erstellen.
+definitive oder provisorische Rechnung zu erstellen. Der Kanton kann aber auf die
+Erstellung provisorischer Rechnungen mit einem unter 300 Franken liegenden Betrag verzichten.3
 2 Vorbehalten bleiben die besonderen Fälligkeitstermine nach Artikel 161 Absätze 3
 
 und 4 DBG.
@@ -55,6 +56,22 @@ Verzugszins
 
 1 Die Zinspflicht beginnt 30 Tage:
 
+AS 1993 717
+1
+SR 642.11
+2
+SR 642.118
+3
+Satz eingefügt durch Ziff. I der V des EFD vom 23. März 2001, in Kraft seit 1. Jan. 2001
+(AS 2001 1057). Diese Änderung findet erstmals auf die Steuern der Steuerperiode 2001
+Anwendung (Ziff. II der genannten Änd.).
+
+1
+
+642.124
+
+Steuern
+
 a.
 
 nach der Zustellung der definitiven oder provisorischen Rechnung;
@@ -64,19 +81,7 @@ b.
 nach der ursprünglichen Fälligkeit bei Nachsteuerfällen (Art. 151 Abs. 1
 DBG);
 
-AS 1993 717
-1
-SR 642.11
-2
-SR 642.118
-
-1
-
-642.124
-
 c.
-
-Steuern
 
 nach Zustellung von Verfügungen über Bussen und Kosten im Sinne von
 Artikel 185 DBG.
@@ -135,11 +140,10 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft und findet erstmals auf die St
 
 Fälligkeit und Verzinsung der direkten Bundessteuer
 
-Anhang 3
+Anhang4
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
 
-Für das Kalenderjahr 2000 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die
-Prozentsätze gemäss nachstehender Tabelle4.
+Für das Kalenderjahr 2001 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
 Gültig für
 
 Verzugs- und
@@ -150,14 +154,7 @@ Vergütungszins für
 Vorauszahlungen
 (in Prozenten)
 
-Kalenderjahr 5
-2000
-19996
-19987
-19978
-19969
-199510
-
+4,5
 4,0
 4,0
 5,0
@@ -165,6 +162,7 @@ Kalenderjahr 5
 5,0
 5,0
 
+2,0
 1,5
 1,5
 2,0
@@ -172,25 +170,29 @@ Kalenderjahr 5
 2,5
 3,5
 
-Veranlagungsperiode 3
-1993/94 11
-1991/92 12
-1989/90 13
-
 6,0
 6,5
-5,0
 
 4,0
 5,0
-3,5
 
-3
+Kalenderjahr6
+2001
+20007
+19998
+19989
+199710
+199611
+199512
+Veranlagungsperiode13
+1993/9414
+1991/9215
 
 4
-5
 
+5
 6
+
 7
 8
 9
@@ -199,22 +201,28 @@ Veranlagungsperiode 3
 12
 13
 
+14
+15
+
 Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 26. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 1999
-3136).
+gemäss Ziff. I der V des EFD vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2862).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
 Beginnend mit den Steuern des Jahres 1995 gelten die Zinssätze für das Kalenderjahr,
 wogegen sie bis und mit Veranlagungsperiode 1993/94 für die Steuern der betreffenden
 Veranlagungsperiode gültig sind.
-Änderung vom 3. November 1998 (AS 1998 2724)
-Änderung vom 8. Dezember 1997 (AS 1997 3015)
-Änderung vom 4. Dezember 1996 (AS 1996 3430)
-Änderung vom 7. Dezember 1995 (AS 1995 5460)
-Änderung vom 29. November 1994 (AS 1994 2786)
-Verordnung vom 19. März 1993 [AS 1993 1264]
-Verordnung vom 12. April 1991 [AS 1991 980]
-Verordnung vom 20. März 1989 [AS 1989 436]
+Änderung vom 26. November 1999, AS 1999 3136
+Änderung vom 3. November 1998, AS 1998 2724
+Änderung vom 8. Dezember 1997, AS 1997 3015
+Änderung vom 4. Dezember 1996, AS 1996 3430
+Änderung vom 7. Dezember 1995, AS 1995 5460
+Änderung vom 29. November 1994, AS 1994 2786
+Beginnend mit den Steuern des Jahres 1995 gelten die Zinssätze für das Kalenderjahr,
+wogegen sie bis und mit Veranlagungsperiode 1993/94 für die Steuern der betreffenden
+Veranlagungsperiode gültig sind.
+Verordnung vom 19. März 1993, AS 1993 1264
+Verordnung vom 12. April 1991, AS 1991 980
 
 3
 
