@@ -4,8 +4,8 @@ sr: "531.215.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/981_981_981"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Speiseölen und Speisefetten sowie ihrer Rohstoffe und Halbfabrikate"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20030801-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/981_981_981/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-981_981_981-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,18 @@ und Halbfabrikate
 
 531.215.13
 
-vom 6. Juli 1983 (Stand am 22. Juli 2003)
+vom 6. Juli 1983 (Stand am 1. Februar 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52 und 55 des Landesversorgungsgesetzes1,2
 verordnet:
-
 Art. 1
 
 Grundsatz
 
-1 Zur Sicherstellung der Pflichtlagerhaltung dürfen die unten aufgeführten Waren
+1 Zur Sicherstellung der Pflichtlagerhaltung dürfen die unten aufgeführten Waren nur
 
-nur mit einer besonderen Bewilligung nach Artikel 2 eingeführt werden:
+mit einer besonderen Bewilligung nach Artikel 2 eingeführt werden:
 Tarifnummer3
 
 ex 1104.3011/3039
@@ -91,7 +90,7 @@ Siehe SR 632.10 Anhang
 
 531.215.13
 
-Tarifnummer3
+Tarifnummer
 
 ex 1501.0018, 0019
 ex 1501.0028, 0029
@@ -127,7 +126,7 @@ ex 1515. 1190, 1991, 1999, 2190,
 9018, 9019, 9028, 9029, 9098,
 9099
 ex 1516.1091, 1099,
-2091, 2099
+2093, 2098
 
 2
 
@@ -146,9 +145,7 @@ Lösungsmitteln ausgezogen
 Schmalzstearin, Schmalzöl, Oleostearin, Oleomargarin
 und Talgöl, weder emulgiert, vermischt noch in anderer
 Weise zubereitet
-Fette und Öle und ihre Fraktionen, von Fischen und
-Meersäugetieren, auch raffiniert, aber nicht chemisch
-modifiziert, ausgenommen Medizinallebertran
+Fette und Öle und ihre Fraktionen, von Fischen und Meersäugetieren, auch raffiniert, aber nicht chemisch modifiziert, ausgenommen Medizinallebertran
 Andere tierische Fette und Öle und ihre Fraktionen, auch
 raffiniert, aber nicht chemisch modifiziert
 IV
@@ -158,8 +155,7 @@ chemisch modifiziert, zu Speisezwecken:
 – Erdnussöl und seine Fraktionen
 – Olivenöl und seine Fraktionen
 – Andere ausschliesslich aus Oliven gewonnene Öle und
-ihre Fraktionen und Mischungen dieser Öle oder
-Fraktionen mit Ölen oder Fraktionen der Nr. 1509
+ihre Fraktionen und Mischungen dieser Öle oder Fraktionen mit Ölen oder Fraktionen der Nr. 1509
 – Palmöl und seine Fraktionen
 – Sonnenblumenöl, Safloröl oder Baumwollsamenöl und
 ihre Fraktionen
@@ -179,14 +175,14 @@ nicht anders zubereitet, zu Speisezwecken
 Pflichtlagerhaltung von Speiseölen und Speisefetten
 sowie ihrer Rohstoffe und Halbfabrikate
 
-Tarifnummer3
+Tarifnummer
 
 531.215.13
 
 Warenbezeichnungen
 
-ex 1517.1061/1099,
-9061/9099
+ex 1517.1062/1098,
+9062/9099
 
 VI
 Margarine; geniessbare Mischungen oder Zubereitungen
@@ -195,18 +191,22 @@ von Fraktionen verschiedener Fette oder Öle dieses
 Kapitels, ausgenommen geniessbare Fette und Öle und
 ihre Fraktionen der Nr. 1516, zu Speisezwecken.4
 
-2 Die réservesuisse ist zuständig für die Bewilligungserteilung.5 Sie verfügt im Auf-
+2 Die
 
-trag des Bundesamtes für wirtschaftliche Landesversorgung (Bundesamt).
+réservesuisse ist zuständig für die Bewilligungserteilung.5 Sie verfügt im
+Auftrag des Bundesamtes für wirtschaftliche Landesversorgung (Bundesamt).
+
 3 Das
 
 Eidgenössische Volkswirtschaftsdepartement (EVD) bezeichnet im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) die Waren, welche im
 Sinne dieser Verordnung als Rohstoffe und Halbfabrikate zur Herstellung von Speiseölen und Speisefetten betrachtet werden.
 
 4 Warenmengen bis 20 kg brutto oder 20 Liter können ohne Bewilligung eingeführt
-werden.6
-5 Im Reisenden- und Grenzverkehr sind Waren für den privaten Bedarf von der Bewilligung ausgenommen.7
 
+werden.6
+5 Im Reisenden- und Grenzverkehr sind Waren für den privaten Bedarf von der
+
+Bewilligung ausgenommen.7
 Art. 28
 
 Bewilligungsverfahren
@@ -219,11 +219,8 @@ Bedingungen für die Bewilligungserteilung
 1 Die Erteilung von Generaleinfuhrbewilligungen wird vom Abschluss und der Er-
 
 füllung eines Vertrages abhängig gemacht, worin sich der Importeur verpflichtet, innerhalb des schweizerischen Zollgebietes während der Vertragsdauer ein Pflichtlager
-an diesen Waren zu halten und sich an der Auswechslung der bundeseigenen
-Pflichtlager zu beteiligen.
-2 Für Kleinimporte sowie für Waren, die nicht auf Pflichtlager gelegt werden müssen
+an diesen Waren zu halten und sich an der Auswechslung der bundeseigenen Pflichtlager zu beteiligen.
 
-(Art. 5), können Generaleinfuhrbewilligungen erteilt werden, wenn sich der Importeur durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
 4
 
 5
@@ -233,8 +230,10 @@ Pflichtlager zu beteiligen.
 9
 
 Fassung gemäss Ziff. I der V vom 17. Mai 1995 (AS 1995 1801). Bereinigt gemäss
-Art. 3 Ziff. 1 der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4932) und
-Anhang Ziff. 3 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
+Art. 3 Ziff. 1 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 3 der V vom 3. Juli
+2001 (AS 2001 2091) und Anhang Ziff. 1 der V vom 22. Dez. 2004 über die Änderung
+des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang
+mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse, in Kraft seit 1. Febr. 2005 (AS 2005 503).
 Fassung gemäss Anhang Ziff. 5 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 Fassung gemäss Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
 Eingefügt durch Ziff. I 3 der V vom 7. Dez. 1998 (AS 1999 303).
@@ -247,13 +246,17 @@ Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
 
 531.215.13
 
-Art. 410
-
 Wirtschaftliche Verteidigung
+
+2 Für Kleinimporte sowie für Waren, die nicht auf Pflichtlager gelegt werden müssen
+
+(Art. 5), können Generaleinfuhrbewilligungen erteilt werden, wenn sich der Importeur durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
+Art. 410
 
 Entzug und Verweigerung von Generaleinfuhrbewilligungen
 
-Das Bundesamt kann von sich aus oder auf Antrag der réservesuisse einem Importeur Generaleinfuhrbewilligungen entziehen oder verweigern, wenn er die an die Generaleinfuhrbewilligung geknüpften Bedingungen betreffend Pflichtlagerhaltung
+Das Bundesamt kann von sich aus oder auf Antrag der réservesuisse einem Importeur Generaleinfuhrbewilligungen entziehen oder verweigern, wenn er die an die
+Generaleinfuhrbewilligung geknüpften Bedingungen betreffend Pflichtlagerhaltung
 oder die Verpflichtung im Zusammenhang mit der Befreiung von der Lagerhaltungspflicht verletzt oder nicht erfüllt.
 Art. 5
 
@@ -293,7 +296,6 @@ Schlussbestimmungen
 ölen, Speisefetten sowie Rohstoffen und Halbfabrikaten zu deren Herstellung wird
 aufgehoben.
 3 Diese Verordnung tritt am 1. September 1983 in Kraft.
-
 10
 11
 12
