@@ -4,21 +4,20 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Ordinanza del DFF del 1° febbraio 2002 concernente la tariffa doganale per il traffico viaggiatori"
 lang: "it"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20020301-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 631.251.11
 Ordinanza del DFF
 concernente la tariffa doganale per il traffico viaggiatori
-del 1° febbraio 2002 (Stato 12 marzo 2002)
+del 1° febbraio 2002 (Stato 22 dicembre 2003)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 5 capoverso 2 e 7 capoverso 3 dell’ordinanza del 30 gennaio 20021
 sul traffico viaggiatori,
 ordina:
-
 Art. 1
 
 Campo d’applicazione
@@ -37,15 +36,17 @@ Aliquote forfetarie
 
 i dazi, l’imposta sulla birra e sul tabacco, l’imposta sugli oli minerali nonché la tassa
 di monopolio.
-2 Le aliquote forfetarie non comprendono l’imposta sul valore aggiunto né tutte le
 
+2 Le aliquote forfetarie non comprendono l’imposta sul valore aggiunto né tutte le
 altre imposte e tasse.
+
 Art. 3
 
 Modifica del diritto vigente
 
 L’ordinanza del DFF del 20 giugno 20002 concernente l’importazione esente
-dall’imposta di beni in piccole quantità, di valore minimo o il cui ammontare d’imposta è irrilevante è modificata come segue:
+dall’imposta di beni in piccole quantità, di valore minimo o il cui ammontare
+d’imposta è irrilevante è modificata come segue:
 Art. 1 cpv. 2
 ...
 Art. 4
@@ -66,7 +67,7 @@ RS 641.201.31. La modificazione qui appresso è inserita nell’O menzionata.
 
 Ordinamento generale
 
-Allegato
+Allegato3
 (art. 1 cpv. 1)
 
 Tariffa doganale per il traffico viaggiatori
@@ -87,7 +88,8 @@ esente
 
 Carni e frattaglie commestibili di animali del gruppo
 tariffale 1, salate, secche o affumicate;
-carni e frattaglie commestibili di pollame di tutti i generi, fresche, refrigerate, congelate, salate, secche o
+carni e frattaglie commestibili di pollame di tutti i
+generi, fresche, refrigerate, congelate, salate, secche o
 affumicate;
 salsicce e prodotti simili, di carne, frattaglie commestibili o sangue di animali del gruppo tariffale 1 e di
 pollame;
@@ -120,12 +122,16 @@ Uova di volatili, in guscio:
 esente
 3.70 il kg
 
+6
+
 Fiori recisi:
 – sino a 20 kg per persona
 – quantità eccedente 20 kg
 
 esente
 35.–– il kg
+
+7
 
 Ortaggi, freschi o congelati:
 – per sorta, sino a 20 kg per persona
@@ -142,11 +148,11 @@ esente
 
 5
 
-6
-
-7
+3
 
 2
+
+Aggiornato dal n. I dell'O del DFF del 22 lug. 2003(RU 2003 4743).
 
 Aliquota forfettaria
 Franchi
@@ -184,12 +190,16 @@ Cereali, ad eccezione del riso; prodotti della macinazione:
 esente
 1.50 il kg
 
+11
+
 Oli, grassi e margarina per l’alimentazione:
 – sino a 4 kg/l per persona
 – quantità eccedente 4 kg/l
 
 esente
 2.10 il kg/l
+
+12
 
 Succhi di mele, di pere e d’uva, non fermentati, senza
 aggiunta di alcole; sidro di mele o di pere:
@@ -202,10 +212,6 @@ esente
 9
 
 10
-
-11
-
-12
 
 13
 
@@ -227,10 +233,6 @@ eccezione della sangria:
 – sino a 22 % vol.
 – oltre 22 % vol.
 
-16
-
-17
-
 Aliquota forfettaria
 Franchi
 
@@ -243,6 +245,8 @@ Franchi
 secondo il gruppo
 tariffale 16
 
+16
+
 Acquaviti, liquori e altre bevande spiritose:
 – sino a 20 % vol.
 – da 20 % vol. sino a 40 % vol.
@@ -254,13 +258,15 @@ Acquaviti, liquori e altre bevande spiritose:
 18.–– il l
 23.–– il l
 
+17
+
 Manufatti di tabacco:
 – sigari
 – sigarette
 – tabacco trinciato
 
 15.55 il kg
-93.65 il kg
+106.20 il kg
 9.90 il kg
 3
 
@@ -278,7 +284,8 @@ Franchi
 
 18
 
-Benzina, olio diesel, destinati ad essere utilizzati come carburante:
+Benzina, olio diesel, destinati ad essere utilizzati
+come carburante:
 
 –.75 il l
 

@@ -4,8 +4,8 @@ sr: "631.251.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/73"
 title: "Ordonnance du DFF du 1<sup>er</sup> février 2002 sur le tarif pour le trafic des voyageurs"
 lang: "fr"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20020301-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/73/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-73-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ sur le tarif pour le trafic des voyageurs
 
 631.251.11
 
-du 1er février 2002 (Etat le 12 mars 2002)
+du 1er février 2002 (Etat le 22 décembre 2003)
 
 Le Département fédéral des finances,
 vu les art. 5, al. 2, et 7, al. 3, de l’ordonnance du 30 janvier 2002 sur le trafic des
 voyageurs1,
 arrête:
-
 Art. 1
 
 Champ d’application
@@ -70,7 +69,7 @@ ordonnance.
 
 Régime général
 
-Annexe
+Annexe3
 (art. 1, al. 1)
 
 Tarif pour le trafic des voyageurs
@@ -112,6 +111,8 @@ groupe tarifaire 1 et de volaille;
 6
 
 7
+
+3
 
 2
 
@@ -157,6 +158,8 @@ Légumes, frais ou congelés:
 
 en franchise
 3.70 par kg
+
+Mise à jour selon le ch. I de l'O du DFF du 22 juillet 2003 (RO 2003 4743)
 
 Tarif pour le trafic des voyageurs
 
@@ -266,22 +269,26 @@ Eaux-de-vie, liqueurs et autres spiritueux:
 Tabacs fabriqués:
 – cigares
 – cigarettes
-– tabac coupé
 
 15.55 par kg
-93.65 par kg
-9.90 par kg
-
+106.20 par kg
 3
 
 631.251.11
-
-Régime général
 
 Groupe
 tarifaire
 
 Désignation des marchandises
+
+Régime général
+
+Taux forfaitaire
+Francs
+
+– tabac coupé
+
+9.90 par kg
 
 18
 
@@ -294,9 +301,6 @@ carburant:
 
 Autres marchandises:
 
-en franchise
-
 4
 
-Taux forfaitaire
-Francs
+en franchise
