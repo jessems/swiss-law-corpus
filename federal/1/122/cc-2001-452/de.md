@@ -4,8 +4,8 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen"
 lang: "de"
-version: "2002-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20020502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20020502-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ verwandter Organisationen1
 
 122
 
-vom 7. November 2001 (Stand am 9. Juli 2002)
+vom 7. November 2001 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 184 Absatz 3 und 185 Absatz 3 der Bundesverfassung2,
 verordnet:
-
 Art. 1
 
 Verbot der Gruppierung
@@ -52,8 +51,7 @@ Art. 4
 
 Mitteilung der Entscheide
 
-Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der
-Bundesanwaltschaft und dem Bundesamt für Polizei mit.
+Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft und dem Bundesamt für Polizei mit.
 
 AS 2001 3040
 1
@@ -69,12 +67,20 @@ SR 311.0
 
 122
 
-Art. 5
-
 Sicherheit der Eidgenossenschaft
+
+Art. 5
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 8. November 2001 in Kraft und gilt bis zum 31. Dezember 2003.
+1 Diese Verordnung tritt am 8. November 2001 in Kraft und gilt bis zum 31. De-
+
+zember 2003.
+
+2 Die Geltungsdauer wird bis zum 31. Dezember 2005 verlängert.5
+
+5
 
 2
+
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4485).
