@@ -4,17 +4,15 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20020801-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+431.012.1
 Ordinanza
 sull’esecuzione di rilevazioni statistiche federali
-
-431.012.1
-
-del 30 giugno 1993 (Stato 30 luglio 2002)
+del 30 giugno 1993 (Stato 15 luglio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1 e 6 capoverso 1 della legge del 9 ottobre 19921
@@ -30,13 +28,14 @@ Scopo e campo d’applicazione
 zione di rilevazioni statistiche e fissa in allegato l’elenco degli organi responsabili di
 tali rilevazioni, precisandone le condizioni di realizzazione.
 2 Essa si applica alle rilevazioni totali, parziali e campionarie della Confederazione
-con o senza questionari nonché all’utilizzazione di dati amministrativi.
 
+con o senza questionari nonché all’utilizzazione di dati amministrativi.
 Art. 2
 
 Organi di rilevazione
 
-Gli organi di rilevazione sono l’Ufficio federale di statistica in quanto servizio statistico centrale e le altre unità amministrative della Confederazione nonché le istituzioni indicate nell’allegato.
+Gli organi di rilevazione sono l’Ufficio federale di statistica (UST) in quanto servizio statistico centrale e le altre unità amministrative della Confederazione nonché le
+istituzioni indicate nell’allegato.
 Art. 3
 
 Esecuzione
@@ -45,6 +44,7 @@ Esecuzione
 
 rilevazioni; essi elaborano, previa consultazione degli ambienti interessati, i documenti di rilevazione, valutano i risultati e li pubblicano.
 2 Il Dipartimento competente disciplina, se necessario, la rilevazione e la fornitura
+
 dei dati in direttive tecniche.
 3 Le eccezioni al capoverso 1 sono indicate nell’allegato.
 
@@ -52,14 +52,10 @@ Art. 4
 
 Rilevazioni supplementari di Cantoni e Comuni
 
-Con l’accordo degli organi di rilevazione e conformemente alle loro direttive, i servizi cantonali e comunali interessati possono ampliare le rilevazioni o eseguire rilevazioni statistiche supplementari.
-Art. 5
+Con l’accordo degli organi di rilevazione e conformemente alle loro direttive, i
+servizi cantonali e comunali interessati possono ampliare le rilevazioni o eseguire
+rilevazioni statistiche supplementari.
 
-Ricorso a organizzazioni e istituti di sondaggio privati
-
-1 Gli organi di rilevazione possono ricorrere per l’esecuzione delle rilevazioni a or-
-
-ganizzazioni e istituti di sondaggio privati.
 RU 1993 2100
 1
 RS 431.01
@@ -68,11 +64,19 @@ RS 431.01
 
 431.012.1
 
+Art. 5
+
 Statistica
 
-2 Diritti e doveri di questi istituti e organizzazioni sono disciplinati in contratti spe-
+Ricorso a organizzazioni e istituti di sondaggio privati
 
-ciali. Riguardo all’utilizzazione di dati con riferimento alle persone, gli organi di rilevazione impegnano gli istituti e le organizzazioni segnatamente a:
+1 Gli organi di rilevazione possono ricorrere per l’esecuzione delle rilevazioni a
+
+organizzazioni e istituti di sondaggio privati.
+2 Diritti e doveri di questi istituti e organizzazioni sono disciplinati in contratti
+
+speciali. Riguardo all’utilizzazione di dati con riferimento alle persone, gli organi di
+rilevazione impegnano gli istituti e le organizzazioni segnatamente a:
 a.
 
 utilizzare i dati loro comunicati o da essi rilevati nel quadro del loro incarico
@@ -85,11 +89,13 @@ altre rilevazioni;
 
 c.
 
-al termine dell’incarico, restituire agli organi di rilevazione tutti i dati e cancellare i dati memorizzati elettronicamente.
+al termine dell’incarico, restituire agli organi di rilevazione tutti i dati e
+cancellare i dati memorizzati elettronicamente.
 
 3 Gli organi di rilevazione si accertano che le organizzazioni e gli istituti di sondag-
 
-gio privati abbiano preso le necessarie misure tecniche e organizzative per l’elaborazione di questi dati conformemente all’ordinanza del 14 giugno 19932 sulla protezione dei dati riguardo al trattamento dei dati affidato a terzi.
+gio privati abbiano preso le necessarie misure tecniche e organizzative per l’elaborazione di questi dati conformemente all’ordinanza del 14 giugno 19932 sulla
+protezione dei dati riguardo al trattamento dei dati affidato a terzi.
 Art. 6
 
 Partecipazione delle persone interrogate
@@ -98,12 +104,10 @@ Partecipazione delle persone interrogate
 
 a partecipare alla rilevazione. L’obbligo d’informare è disciplinato nell’allegato.
 2 Le persone fisiche e giuridiche prescelte vengono orientate sulla natura, gli scopi e
-
 lo svolgimento della rilevazione, sulla base giuridica, sull’utilizzazione dei dati ed
 eventualmente sul committente della rilevazione nonché sulle misure di protezione
 dei dati previste.
 3 Se una persona prescelta non è in grado di rispondere essa stessa alle domande per
-
 motivi di salute, si può ricorrere a rappresentanti idonei. Essi devono salvaguardare
 gli interessi della persona rappresentata. Per coloro che si trovano in istituti, ospizi e
 simili economie domestiche collettive e non sono in grado di rispondere essi stessi,
@@ -115,20 +119,12 @@ Art. 7
 
 Obbligo del segreto e dovere di diligenza
 
-1 Tutte le persone e i servizi a cui è affidata l’esecuzione delle rilevazioni sono te-
+1 Tutte le persone e i servizi a cui è affidata l’esecuzione delle rilevazioni sono
 
-nuti a trattare in maniera confidenziale i dati rilevati.
+tenuti a trattare in maniera confidenziale i dati rilevati.
 2 Essi provvedono affinché i dati rilevati vengano conservati in un luogo sicuro.
 3 L’obbligo del segreto e il dovere di diligenza delle organizzazioni e degli istituti di
 sondaggio privati sono disciplinati contrattualmente.
-
-Art. 8
-
-Utilizzazione dei dati
-
-1 I dati delle rilevazioni possono essere utilizzati solo per scopi statistici. Le ecce-
-
-zioni sono indicate nell’allegato.
 
 2
 
@@ -136,10 +132,17 @@ zioni sono indicate nell’allegato.
 
 RS 235.11
 
-Esecuzione di rilevazioni statistiche federali – O
+Esecuzione di rilevazioni statistiche federali
+
+Art. 8
 
 431.012.1
 
+Utilizzazione dei dati
+
+1 I dati delle rilevazioni possono essere utilizzati solo per scopi statistici. Le ecce-
+
+zioni sono indicate nell’allegato.
 2 I dati che, secondo l’ordinanza del 30 giugno 19933 sul registro delle imprese e
 
 degli stabilimenti, sono necessari per l’aggiornamento di tale registro possono essere
@@ -149,16 +152,19 @@ Art. 9
 
 Trasmissione di dati singoli
 
-1 Gli organi di rilevazione possono mettere a disposizione di servizi privati e pub-
+1 Gli
 
-blici e dei servizi statistici di organizzazioni internazionali i dati individuali delle rilevazioni per lavori statistici, purché:
+organi di rilevazione possono mettere a disposizione di servizi privati e
+pubblici e dei servizi statistici di organizzazioni internazionali i dati individuali
+delle rilevazioni per lavori statistici, purché:
 a.
 
 i dati trasmessi non contengano più designazioni di persone;
 
 b.
 
-il destinatario si impegni a non comunicare a terzi i dati ricevuti e a restituirli all’organo di rilevazione oppure a distruggerli al termine dei lavori;
+il destinatario si impegni a non comunicare a terzi i dati ricevuti e a
+restituirli all’organo di rilevazione oppure a distruggerli al termine dei lavori;
 
 c.
 
@@ -166,24 +172,26 @@ vengano prese le misure di sicurezza necessarie.
 
 2 Agli organi di rilevazione è consentito trasmettere ai servizi statistici della Confe-
 
-derazione, dei Cantoni e dei Comuni caratteristiche delle rilevazioni come dati individuali per lavori statistici, purché sia garantita la protezione dei dati e siano stati
-presi i necessari accordi contrattuali.
+derazione, dei Cantoni e dei Comuni caratteristiche delle rilevazioni come dati
+individuali per lavori statistici, purché sia garantita la protezione dei dati e siano
+stati presi i necessari accordi contrattuali.
 Art. 10
 
 Pubblicazione dei risultati
 
 1 I risultati delle rilevazioni sono pubblicati o resi accessibili in modo da escludere
 
-l’identificazione delle persone, delle economie domestiche, delle imprese e degli stabilimenti interrogati.
+l’identificazione delle persone, delle economie domestiche, delle imprese e degli
+stabilimenti interrogati.
 2 Le eccezioni sono indicate nell’allegato.
 
 Art. 11
 
 Distruzione dei dati
 
-1 Gli organi di rilevazione distruggono le designazioni di persone e i moduli di rile-
+1 Gli organi di rilevazione distruggono le designazioni di persone e i moduli di
 
-vazione quando non sono più necessari per la registrazione, il completamento e il
+rilevazione quando non sono più necessari per la registrazione, il completamento e il
 controllo dei dati nonché per l’elaborazione di lunghe serie temporali.
 2 Le eccezioni sono indicate nell’allegato.
 
@@ -195,7 +203,6 @@ Ripartizione dei costi
 
 preparazione e l’esecuzione delle rilevazioni, l’elaborazione e la pubblicazione dei
 risultati. I Cantoni e i Comuni assumono i costi derivanti dalla loro partecipazione.
-2 I Cantoni e i Comuni assumono i maggiori costi derivanti dalle rilevazioni supplementari secondo l’articolo 4. Le deroghe a tale disposizione sono indicate nell’allegato.
 
 3
 
@@ -205,9 +212,11 @@ RS 431.903
 
 431.012.1
 
-Art. 134
-
 Statistica
+
+2 I Cantoni e i Comuni assumono i maggiori costi derivanti dalle rilevazioni supplementari secondo l’articolo 4. Le deroghe a tale disposizione sono indicate nell’allegato.
+
+Art. 134
 
 Tasse postali per i censimenti federali
 
@@ -241,7 +250,6 @@ Sono abrogati:
 10
 11
 12
-13
 
 4
 
@@ -257,7 +265,8 @@ stato annuale della popolazione;
 
 3.
 
-l’ordinanza del 27 novembre 19857 su rilevazioni a mezzo di sondaggi presso la popolazione;
+l’ordinanza del 27 novembre 19857 su rilevazioni a mezzo di sondaggi
+presso la popolazione;
 
 4.
 
@@ -282,12 +291,8 @@ l’osservazione della congiuntura e le indagini congiunturali;
 l’ordinanza del 28 giugno 198912 concernente il rilevamento statistico del
 consumo nel 1990;
 
-9.
-
-l’ordinanza del 5 ottobre 199213 sul censimento federale del bestiame 1993;
-
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002
-2067).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002
+(RU 2002 2067).
 [RU 1986 1362]
 [RU 1980 1699]
 [RU 1985 1866]
@@ -296,17 +301,21 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 200
 [CS 3 94]
 RS 951.951
 [RU 1989 1493]
-[RU 1992 1854]
 
-Esecuzione di rilevazioni statistiche federali – O
+Esecuzione di rilevazioni statistiche federali
+
+9.
 
 431.012.1
+
+l’ordinanza del 5 ottobre 199213 sul censimento federale del bestiame 1993;
 
 10. l’ordinanza del 7 settembre 198814 sul censimento federale dei suini;
 11. l’ordinanza dell’11 marzo 199115 sul censimento degli alberi da frutta;
 12. l’ordinanza del 17 ottobre 193316 circa l’esecuzione d’una statistica svizzera
 del turismo;
-13. l’ordinanza del 16 novembre 197817 concernente la statistica del turismo paraalberghiero;
+13. l’ordinanza del 16 novembre 197817 concernente la statistica del turismo
+paraalberghiero;
 14. l’ordinanza del 17 febbraio 198818 sulle indagini statistiche nella previdenza
 professionale;
 15. l’ordinanza del 16 ottobre 199119 concernente l’inchiesta sulla salute in
@@ -325,12 +334,8 @@ un’analisi della recidiva24;
 gli infortuni;
 23. l’ordinanza del 19 dicembre 197927 sullo studio delle ripercussioni della
 galleria stradale del San Gottardo sul trasporto di merci.
-Art. 15
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° agosto 1993.
-
+13
 14
 15
 16
@@ -346,6 +351,7 @@ La presente ordinanza entra in vigore il 1° agosto 1993.
 26
 27
 
+[RU 1992 1854]
 [RU 1988 1510]
 [RU 1991 631]
 [CS 4 289; 1974 1947, RS 172.011.1 art. 1]
@@ -365,7 +371,19 @@ Non pubblicata nella RU.
 
 431.012.1
 
+Art. 15
+
 Statistica
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° agosto 1993.
+
+6
+
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Allegato 28
 Organo di rilevazione:
@@ -377,13 +395,15 @@ della popolazione (ESPOP)
 
 Oggetto della rilevazione:
 
-Dati scelti, provenienti dai registri delle persone, riguardanti l’effettivo e i movimenti
-(nascite, decessi, cambiamenti dello stato
-civile, migrazioni, acquisto della nazionalità
-svizzera, trasformazione dello statuto di
-dimora, ecc.) della popolazione svizzera e
-straniera permanente nonché della popolazione straniera non permanente (lavoratori
-stagionali, dimoranti temporanei, richiedenti l’asilo, frontalieri, ecc.)
+Dati scelti, provenienti dai registri delle
+persone, riguardanti l’effettivo e i movimenti (nascite, decessi, cambiamenti dello
+stato civile, migrazioni, acquisto della
+nazionalità svizzera, trasformazione dello
+statuto di dimora, ecc.) della popolazione
+svizzera e straniera permanente nonché
+della popolazione straniera non permanente
+(lavoratori stagionali, dimoranti temporanei,
+richiedenti l’asilo, frontalieri, ecc.)
 
 Tipo e metodo di rilevazione:
 
@@ -391,10 +411,11 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Ufficio federale degli stranieri, Ufficio
-federale dei rifugiati, Missione permanente
-della Svizzera presso le organizzazioni
-internazionali a Ginevra
+Ufficio federale dell’immigrazione,
+dell’integrazione e dell’emigrazione29,
+Ufficio federale dei rifugiati, Missione
+permanente della Svizzera presso le
+organizzazioni internazionali a Ginevra
 
 Obbligo d’informare:
 
@@ -418,25 +439,30 @@ Nessuna
 
 28
 
-6
+29
 
 Aggiornato giusta il n. I delle O del 29 giu. 1994 (RU 1994 1580), del 27 giu. 1995
 (RU 1995 3490), del 26 giu. 1996 (RU 1996 2258), il n. 2 dell’app. all’O del
-20 nov. 1996 sull’imposizione degli oli minerali (RS 641.611), il n. I dell’ O del
+20 nov. 1996 sull’imposizione degli oli minerali (RS 641.611), il n. I dell’O del
 16 giu. 1997 (RU 1997 1529), il n. II 23 dell’O del 1° dic. 1997 (RU 1997 2779), il n. I
 dell’O dell’8 giu. 1998 (RU 1998 1750), il n. II 12 dell’O del 25 nov. 1998
 (RU 1999 704), il n. I dell’O del 7 giu. 1999 (RU 1999 2117), il n. II 9 dell’all. dell’O del
 23 feb. 2000 sull’informatica nell’Amministrazione federale (RS 172.010.58), il n. I delle
 O del 13 giu. 2000 (RU 2000 1723), del 18 ott. 2000 (RU 2000 2619), del 15 giu. 2001
-(RU 2001 1695) e il n. II dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002
-(RU 2002 2067).
+(RU 2001 1695), il n. II dell’O del 14 giu. 2002 (RU 2002 2067) e il n. I dell’O del 25
+giu. 2003, in vigore dal 1° ago. 2003 (RU 2003 1955).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+tenuto conto in tutto il presente testo.
 
-Esecuzione di rilevazioni statistiche federali – O
+7
+
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica delle nascite
@@ -447,7 +473,8 @@ Dati scelti necessari alla tenuta dei registri
 nonché genere e luogo del parto, nome della
 levatrice, numero nel diario della levatrice,
 statura e peso del bambino; data di nascita e
-di matrimonio dei genitori, numero dei precedenti nati vivi e data di nascita
+di matrimonio dei genitori, numero dei
+precedenti nati vivi e data di nascita
 dell’ultimo nato vivo; stato civile e confessione della madre. Per i nati morti devono
 essere inoltre annunciati: professione e
 posizione professionale dei genitori;
@@ -478,24 +505,29 @@ Permanente
 
 Partecipanti all’esecuzione:
 
-Ufficio federale dello stato civile e altri servizi federali, autorità cantonali di vigilanza
-in materia di stato civile, Cantoni, Città
+Ufficio federale dello stato civile e altri
+servizi federali, autorità cantonali di vigilanza in materia di stato civile, Cantoni,
+Città
 
 Disposizioni speciali:
 
-L’Ufficio federale può trasmettere al medico competente, a richiesta degli interessati,
-le domande di complementi d’informazione
-presentate da servizi statistici, ricercatori o
-centri di ricerca. In deroga all’art. 11, i moduli di rilevazione dei nati morti possono
-essere conservati per ricerche mediche anche una volta terminato il loro trattamento
+L’Ufficio federale può trasmettere al
+medico competente, a richiesta degli
+interessati, le domande di complementi
+d’informazione presentate da servizi
+statistici, ricercatori o centri di ricerca. In
+deroga all’art. 11, i moduli di rilevazione
+dei nati morti possono essere conservati per
+ricerche mediche anche una volta terminato
+il loro trattamento
 
-7
+8
 
-431.012.1
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 
-Statistica
+431.012.1
 
 Ufficio federale di statistica
 
@@ -503,7 +535,8 @@ Denominazione della rilevazione: Stato di salute dei nati vivi
 Oggetto della rilevazione:
 
 Durata della gravidanza, numero delle gravidanze precedenti, trasferimento della madre o del
-figlio prima o dopo il parto, malformazioni congenite, luogo di nascita e indicazioni per un
+figlio prima o dopo il parto, malformazioni
+congenite, luogo di nascita e indicazioni per un
 possibile collegamento con la statistica delle
 nascite e la statistica medica degli stabilimenti
 ospedalieri
@@ -538,11 +571,11 @@ L’Ufficio federale può trasmettere al medico
 competente le domande di complementi d’informazione presentate da servizi statistici o
 centri di ricerca
 
-8
-
-Esecuzione di rilevazioni statistiche federali – O
+9
 
 431.012.1
+
+Statistica
 
 Denominazione della rilevazione:
 
@@ -586,14 +619,14 @@ Disposizioni speciali:
 
 Nessuna
 
-9
+10
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica delle adozioni
@@ -625,20 +658,21 @@ Permanente
 
 Partecipanti all’esecuzione:
 
-Ufficio federale degli stranieri
+Ufficio federale dell’immigrazione,
+dell’integrazione e dell’emigrazione
 
 Disposizioni speciali:
 
 Nessuna
 
-10
+11
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica dei matrimoni
@@ -680,14 +714,14 @@ Disposizioni speciali:
 
 Nessuna
 
-11
+12
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica dei divorzi, delle
@@ -726,20 +760,21 @@ Permanente
 
 Partecipanti all’esecuzione:
 
-Ufficio federale degli stranieri
+Ufficio federale dell’immigrazione,
+dell’integrazione e dell’emigrazione
 
 Disposizioni speciali:
 
 Nessuna
 
-12
+13
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica dei decessi e delle cause
@@ -755,8 +790,8 @@ dell’ultimo cambiamento dello stato civile;
 data di nascita e origine del coniuge superstite; professione e posizione professionale
 della persona defunta; causa(e) della morte
 e base della diagnosi; data degli incidenti
-della circolazione che hanno provocato (o
-contribuito a provocare) la morte; nome,
+della circolazione che hanno provocato
+(o contribuito a provocare) la morte; nome,
 indirizzo e firma del medico che ha
 notificato la causa di morte
 
@@ -786,7 +821,8 @@ Permanente
 Partecipanti all’esecuzione:
 
 Ufficio federale dello stato civile e altri
-servizi federali, autorità cantonali di vigilanza in materia di stato civile, Cantoni,
+servizi federali, autorità cantonali di
+vigilanza in materia di stato civile, Cantoni,
 Città
 
 Disposizioni speciali:
@@ -804,11 +840,11 @@ non è autorizzato a comunicare ad altri i
 dati personali. Esso li distrugge al
 termine della loro utilizzazione.
 
-13
+14
+
+Esecuzione di rilevazioni statistiche federali
 
 431.012.1
-
-Statistica
 
 2. Dopo il loro trattamento, in deroga
 all’articolo 11, i documenti di rilevazione
@@ -820,14 +856,14 @@ le domande di complementi
 d’informazione presentate da servizi
 statistici, ricercatori o centri di ricerca.
 
-14
+15
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Elenco ufficiale dei circondari
@@ -864,14 +900,14 @@ Disposizioni speciali:
 
 Nessuna
 
-15
+16
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica dei movimenti migratori
@@ -915,14 +951,14 @@ può stabilire una regolamentazione speciale
 con i Cantoni che non sono ancora in grado
 di comunicare dati individuali
 
-16
+17
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Elenco ufficiale dei Comuni
@@ -963,16 +999,16 @@ Disposizioni speciali:
 
 Nessuna
 
-17
+18
 
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
 Oggetto della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Codici degli Stati e dei territori
@@ -1010,14 +1046,14 @@ Disposizioni speciali:
 
 Nessuna
 
-18
+19
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Rilevazione sulle forze di lavoro
@@ -1065,14 +1101,14 @@ Per le persone che partecipano alla rilevazione per più anni è consentito riut
 elementi d’identificazione e risposte fornite
 precedentemente. Queste persone beneficiano di un indennizzo.
 
-19
+20
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Rilevazione su un campione
@@ -1113,8 +1149,9 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Istituti di sondaggio, Ufficio federale degli
-stranieri
+Istituti di sondaggio, Ufficio federale
+dell’immigrazione, dell’integrazione e
+dell’emigrazione
 
 Disposizioni speciali:
 
@@ -1125,16 +1162,17 @@ ogni anno presso 15’000 persone in base al
 questionario della RIFOS. Per le persone
 che partecipano alla rilevazione per più anni
 è consentito riutilizzare elementi d’identificazione e risposte fornite precedentemente.
-Queste persone beneficiano di un indennizzo.
+Queste persone beneficiano di un
+indennizzo.
 
-20
+21
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Sicurezza sociale e mercato del lavoro
@@ -1150,7 +1188,8 @@ socio-demografiche ed economiche per la
 determinazione della condizione di vita della
 persona di riferimento e dei membri
 dell’economia domestica, redditi, contributi
-come pure rendite e prestazioni delle assicurazioni sociali
+come pure rendite e prestazioni delle
+assicurazioni sociali
 
 Tipo e metodo di rilevazione:
 
@@ -1177,28 +1216,31 @@ Annuale
 Partecipanti all’esecuzione:
 
 Assicurazione contro la disoccupazione
-(COLSTA/SPAD), Ufficio federale delle assicurazioni sociali, Ufficio centrale di compensazione dell’AVS/AI
+(COLSTA/SPAD), Ufficio federale delle
+assicurazioni sociali, Ufficio centrale di
+compensazione dell’AVS/AI
 
 Disposizioni speciali:
 
 –
 
-21
+22
 
-431.012.1
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-Oggetto della rilevazione:
 
-Statistica
+431.012.1
 
 Ufficio federale di statistica
-Statistica dei contratti collettivi di
-lavoro (CCL)
-Contenuto dei contratti collettivi di lavoro,
-salari contrattuali, salari minimi, risultati
-delle trattative salariali
+Statistica dei contratti collettivi
+di lavoro (CCL)
+
+Oggetto della rilevazione:
+
+Contenuto dei contratti collettivi di lavoro, salari contrattuali, salari minimi, risultati delle
+trattative salariali
 
 Tipo e metodo di rilevazione:
 
@@ -1206,7 +1248,7 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Parti sociali e imprese
+Parti sociali, imprese e amministrazioni pubbliche
 
 Obbligo d’informare:
 
@@ -1218,7 +1260,8 @@ Data della rilevazione:
 
 Periodicità:
 
-Ogni due anni (trattative salariali: ogni anno)
+Ogni due anni (trattative salariali: ogni
+anno)
 
 Partecipanti all’esecuzione:
 
@@ -1228,14 +1271,14 @@ Disposizioni speciali:
 
 Nessuna
 
-22
+23
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Servizio centrale per la statistica
 dell’assicurazione contro gli infortuni
@@ -1294,15 +1337,15 @@ Disposizioni speciali:
 
 Nessuna
 
-23
+24
 
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 Oggetto della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Rilevazione della struttura dei salari
@@ -1339,15 +1382,15 @@ Disposizioni speciali:
 
 Nessuna
 
-24
+25
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 Oggetto della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Rilevazione sulle nuove imprese
@@ -1388,14 +1431,14 @@ In deroga all’articolo 8, vengono utilizzati i
 dati necessari per l’aggiornamento del
 Registro delle imprese e degli stabilimenti
 
-25
+26
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Censimento delle aziende
@@ -1453,29 +1496,26 @@ delle imprese, degli stabilimenti e degli
 addetti secondo il genere di attività economica, purché questi dati non contengano
 ulteriori indicazioni
 
-26
+27
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 Oggetto della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica dell’impiego
 Numero degli addetti secondo il luogo di
-lavoro, la durata del lavoro, il sesso,
-il permesso di soggiorno degli stranieri;
-numero di apprendisti, penuria ed
-eccedenza di forze lavoro secondo le
-categorie di qualificazione; prospettive
-d’impiego; numero di posti liberi
+lavoro, la durata del lavoro, il sesso;
+numero dei frontalieri, situazione
+dell’impiego e prospettive d’impiego, numero dei posti liberi
 
 Tipo e metodo di rilevazione:
 
-Indagine campionaria
+Rilevazione campionaria
 
 Fonte dei dati:
 
@@ -1505,24 +1545,26 @@ Con una partecipazione finanziaria dei
 Cantoni il campione è ampliato in modo da
 ottenere risultati cantonali.
 
-27
+28
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica dei fallimenti
 
 Oggetto della rilevazione:
 
-Numero di aperture e liquidazioni di
-fallimenti; perdite in franchi; numero di
-precetti di pagamento, di esecuzioni di
-pignoramento e di realizzazioni
+Numero di aperture e liquidazioni di fallimenti; numero di concordati fallimentari
+omologati legalmente; perdite in franchi;
+numero di precetti esecutivi, di esecuzioni
+di pignoramento e di realizzazioni. Tutte le
+indicazioni suddivise in fallimenti di società
+e fallimenti di persone private
 
 Tipo e metodo di rilevazione:
 
@@ -1552,11 +1594,11 @@ Disposizioni speciali:
 
 Nessuna
 
-28
-
-Esecuzione di rilevazioni statistiche federali – O
+29
 
 431.012.1
+
+Statistica
 
 Denominazione della rilevazione:
 
@@ -1600,14 +1642,14 @@ Disposizioni speciali:
 
 Nessuna
 
-29
+30
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Indice nazionale dei prezzi
@@ -1649,11 +1691,11 @@ Disposizioni speciali:
 
 Nessuna
 
-30
-
-Esecuzione di rilevazioni statistiche federali – O
+31
 
 431.012.1
+
+Statistica
 
 Denominazione della rilevazione:
 
@@ -1695,14 +1737,14 @@ Disposizioni speciali:
 Rilevazione nell’ambito dell’indice
 nazionale dei prezzi al consumo
 
-31
+32
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Rilevazione di prezzi per il raffronto
@@ -1747,14 +1789,14 @@ Disposizioni speciali:
 La rilevazione avviene in collaborazione
 con l’OCSE, la CE ed i Paesi partecipanti
 
-32
+33
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Pigioni, rilevazione strutturale
@@ -1792,23 +1834,26 @@ Disposizioni speciali:
 
 Nessuna
 
-33
+34
 
 431.012.1
 
-Organo di rilevazione:
+Esecuzione di rilevazioni statistiche federali
 
-Statistica
+Organo di rilevazione:
+Denominazione della rilevazione:
 
 Ufficio federale di statistica
-
-Denominazione della rilevazione: Indice svizzero dei prezzi delle
-
+Indice svizzero dei prezzi delle
 costruzioni
+
 Oggetto della rilevazione
 
-Prezzi alla produzione delle principali prestazioni riguardanti i tipi di costruzione più importanti dell’edilizia e del genio civile con risultati a
-livello svizzero e regionale
+Prezzi alla produzione delle principali
+prestazioni riguardanti i tipi di costruzione
+più importanti dell’edilizia e del genio
+civile con risultati a livello svizzero e
+regionale
 
 Tipo e metodo di rilevazione:
 
@@ -1816,9 +1861,9 @@ Rilevazione parziale
 
 Fonte dei dati:
 
-Imprese, committenti pubblici e privati, banche,
-assicurazioni, servizi delle amministrazioni
-federali e cantonali, architetti e ingegneri
+Imprese, committenti pubblici e privati,
+banche, assicurazioni, servizi delle amministrazioni federali e cantonali, architetti e
+ingegneri
 
 Obbligo d’informare:
 
@@ -1840,14 +1885,14 @@ Disposizioni speciali:
 
 Nessuna
 
-34
+35
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica della produzione,
@@ -1889,11 +1934,11 @@ Disposizioni speciali:
 
 Nessuna
 
-35
+36
 
 431.012.1
 
-Statistica
+Esecuzione di rilevazioni statistiche federali
 
 Denominazione della rilevazione:
 
@@ -1937,14 +1982,14 @@ Disposizioni speciali:
 
 Nessuna
 
-36
+37
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Cifre d’affari del commercio al
@@ -1986,7 +2031,57 @@ Disposizioni speciali:
 
 Nessuna
 
-37
+38
+
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
+
+Organo di rilevazione:
+Denominazione della rilevazione:
+
+Ufficio federale di statistica
+Cifre d’affari del commercio
+al dettaglio, rilevazione strutturale
+
+Oggetto della rilevazione:
+
+Cifre d’affari nominali del commercio al
+dettaglio e rami economici affini per gruppo
+di prodotti, superficie di vendita e numero
+di addetti
+
+Tipo e metodo di rilevazione:
+
+Rilevazione campionaria, rilevazione totale
+tra le maggiori imprese
+
+Fonte dei dati:
+
+Imprese e aziende del commercio al
+dettaglio
+
+Obbligo d’informare:
+
+Informazione obbligatoria
+
+Data della rilevazione:
+
+–
+
+Periodicità:
+
+Pluriennale
+
+Partecipanti all’esecuzione:
+
+Mandatari privati
+
+Disposizioni speciali:
+
+Nessuna
+
+39
 
 431.012.1
 
@@ -1995,37 +2090,6 @@ Denominazione della rilevazione:
 Oggetto della rilevazione:
 
 Statistica
-
-Ufficio federale di statistica
-Cifre d’affari del commercio al
-dettaglio, rilevazione strutturale
-Cifre d’affari nominali del commercio al
-dettaglio e rami economici affini per gruppo di
-prodotti, superficie di vendita e numero di
-addetti
-
-Fonte dei dati:
-
-Imprese e aziende del commercio al dettaglio
-
-Tipo e metodo di rilevazione:
-
-Rilevazione campionaria, rilevazione totale tra
-le maggiori imprese
-
-Partecipanti all’esecuzione:
-
-Mandatari privati
-
-38
-
-Esecuzione di rilevazioni statistiche federali – O
-
-Organo di rilevazione:
-Denominazione della rilevazione:
-Oggetto della rilevazione:
-
-431.012.1
 
 Ufficio federale di statistica
 Indagine sul reddito e sul consumo
@@ -2063,14 +2127,14 @@ Disposizioni speciali:
 
 Nessuna
 
-39
+40
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Indice dei premi assicurativi
@@ -2109,69 +2173,6 @@ Disposizioni speciali:
 
 Nessuna
 
-40
-
-Esecuzione di rilevazioni statistiche federali – O
-
-Organo di rilevazione:
-Denominazione della rilevazione:
-
-431.012.1
-
-Ufficio federale di statistica
-Rilevazione delle strutture agricole
-
-Oggetto della rilevazione:
-
-Superficie aziendale, effettivo del bestiame,
-manodopera e altri dati delle rilevazioni
-complementari sui dati della struttura
-aziendale. Rilevazione supplementare del
-2003 sulla meccanizzazione, l’equipaggiamento e lo sviluppo agricolo.
-
-Tipo e metodo di rilevazione:
-
-Rilevazione totale, coordinata con le rilevazioni per l’applicazione delle misure di politica agricola, in base all’ordinanza del 22
-giugno 199429 concernente la rilevazione e
-il trattamento di dati sulle aziende agricole
-(RU 1994 1688, 1997 704)
-
-Fonte dei dati:
-
-Aziende agricole secondo le norme dell’UST
-
-Obbligo d’informare:
-
-Informazione obbligatoria
-
-Data della rilevazione:
-
-Rilevazione di base nel mese di maggio,
-rilevazione supplementare nell’ottobre
-2003.
-
-Periodicità:
-
-Annuale
-
-Partecipanti all’esecuzione:
-
-Cantoni, Comuni (partecipazione
-obbligatoria)
-
-Disposizioni speciali:
-
-In deroga all’articolo 8, vengono utilizzati i
-dati necessari per l’aggiornamento del
-Registro delle imprese e degli stabilimenti.
-Nel 2003 il censimento sarà denominato
-«Censimento federale delle aziende agricole
-2003» (LBZ03).
-
-29
-
-Vedi ora l’O del 7 dicembre 1998 sui dati agricoli (RS 919.117.71).
-
 41
 
 431.012.1
@@ -2182,23 +2183,85 @@ Denominazione della rilevazione:
 Statistica
 
 Ufficio federale di statistica
+Rilevazione delle strutture agricole
+
+Oggetto della rilevazione:
+
+Superficie aziendale, effettivo del bestiame,
+manodopera e altri dati delle rilevazioni
+complementari sui dati della struttura
+aziendale. Rilevazione supplementare nel
+2003 sulla meccanizzazione,
+l’equipaggiamento e lo sviluppo agricolo
+
+Tipo e metodo di rilevazione:
+
+Rilevazione totale, coordinata con le rilevazioni per l’applicazione delle misure di
+politica agricola, in base all’ordinanza del
+30 dicembre 199830 concernente la rilevazione e il trattamento di dati sulle aziende
+agricole (RU 1994 1688, 1997 704)
+
+Fonte dei dati:
+
+Aziende agricole secondo le norme
+dell’UST
+
+Obbligo d’informare:
+
+Informazione obbligatoria
+
+Data della rilevazione:
+
+Rilevazione di base in primavera, rilevazione supplementare in autunno.
+
+Periodicità:
+
+Annuale, rilevazioni supplementari a intervalli irregolari
+
+Partecipanti all’esecuzione:
+
+Cantoni, Comuni (partecipazione
+obbligatoria)
+
+Disposizioni speciali:
+
+In deroga all’articolo 8, vengono utilizzati
+i dati necessari per l’aggiornamento del
+Registro delle imprese e degli stabilimenti.
+I Cantoni sono tenuti ad inviare i dati
+amministrativi necessari alla statistica entro
+il 30 settembre di ogni anno.
+
+30
+
+42
+
+RS 919.117.71
+
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
+
+Organo di rilevazione:
+Denominazione della rilevazione:
+
+Ufficio federale di statistica
 Censimento federale delle aziende del
 settore primario
 
 Oggetto della rilevazione:
 
-Imprese, addetti, equipaggiamento, coordinate
-degli edifici
+Imprese, addetti, equipaggiamento,
+coordinate degli edifici
 
 Tipo e metodo di rilevazione:
 
-Rilevazione totale (O del 7 dic. 1998 concernente la rilevazione e il trattamento di dati
-agricoli; SR 919.117.71).
+Rilevazione totale
 
 Fonte dei dati:
 
-Aziende agricole, orticole, forestali, di pesca e
-di caccia
+Aziende agricole, orticole, forestali, di
+pesca e di caccia
 
 Obbligo d’informare:
 
@@ -2218,18 +2281,17 @@ Amministrazioni cantonali e comunali
 
 Disposizioni speciali:
 
-In deroga all’articolo 8, i dati della rilevazione
-sono utilizzati per la tenuta del Registro delle
-imprese e degli stabilimenti
+In deroga all’articolo 8, i dati della rilevazione sono utilizzati per la tenuta del
+Registro delle imprese e degli stabilimenti
 
-42
+43
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Bilancia del mercato della carne e del
@@ -2242,12 +2304,13 @@ del consumo e del mercato della carne
 
 Tipo e metodo di rilevazione:
 
-Rilevazione diretta delle macellazioni basata su
-un campione d’imprese
+Rilevazione diretta delle macellazioni
+basata su un campione d’imprese
 
 Fonte dei dati:
 
 Imprese di macellazione
+Servizi veterinari cantonali
 
 Obbligo d’informare:
 
@@ -2260,10 +2323,8 @@ Data della rilevazione:
 Periodicità:
 
 Mensile (statistica delle macellazioni)
-
-Servizi veterinari cantonali
-
 Annuale (bilancia del mercato della carne)
+
 Partecipanti all’esecuzione:
 
 Ufficio federale dell’agricoltura, Ufficio
@@ -2274,14 +2335,14 @@ Disposizioni speciali:
 
 Nessuna
 
-43
+44
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica forestale
@@ -2326,14 +2387,14 @@ Disposizioni speciali:
 
 Nessuna
 
-44
+45
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Rilevazione federale della
@@ -2373,15 +2434,15 @@ Disposizioni speciali:
 
 –
 
-45
+46
 
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 Oggetto della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica delle costruzioni
@@ -2419,23 +2480,24 @@ Disposizioni speciali:
 
 I Cantoni e i Comuni sono tenuti a fornire
 all’Ufficio federale di statistica nel quadro
-della statistica delle costruzioni e dell’edilizia abitativa anche i dati necessari all’aggiornamento del Registro federale degli
-edifici e delle abitazioni, sempreché non
-siano già noti all’Ufficio federale di
+della statistica delle costruzioni e dell’edilizia abitativa anche i dati necessari
+all’aggiornamento del Registro federale
+degli edifici e delle abitazioni, sempreché
+non siano già noti all’Ufficio federale di
 statistica da altre fonti (art. 7 cpv. 2 e 3
 dell’O del 31 mag. 2000 sul registro
 federale degli edifici e delle abitazioni –
 RS 431.841). Contiene anche informazioni
 secondo l’articolo 45 capoverso 2 dell’ordinanza del 28 giugno 2000 sulla pianificazione del territorio, OPT (RS 700.1)
 
-46
+47
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica dell’edilizia abitativa
@@ -2475,18 +2537,20 @@ Disposizioni speciali:
 
 Nessuna
 
-47
+48
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-Oggetto della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Censimento delle abitazioni vuote
+
+Oggetto della rilevazione:
+
 Numero e caratteristiche delle abitazioni
 vuote
 
@@ -2519,14 +2583,14 @@ Disposizioni speciali:
 
 Nessuna
 
-48
+49
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica del settore alberghiero
@@ -2579,14 +2643,14 @@ se necessario, a verificare sul posto i dati
 forniti dagli assoggettati all’obbligo
 d’informare
 
-49
+50
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica del settore paralberghiero
@@ -2600,22 +2664,20 @@ degli ospiti
 Tipo e metodo di rilevazione:
 
 Case e abitazioni di vacanza, chalet,
-bungalow e camere private: rilevazione
-totale nei Cantoni BE, OW, GR, TI, VS e in
-alcune località prescelte di altri Cantoni.
-Altre forme di alloggio (rilevazione totale):
-campeggi; accampamenti per turisti, alloggi
-di massa, dormitori, alloggi di associazioni
-e club, capanne di montagna, nonché altri
-alloggi collettivi per gruppi organizzati
-(colonie di vacanza, corsi per il tempo
-libero e simili); ostelli per la gioventù
+bungalow e camere private: rilevazione totale nei Cantoni BE, OW, GR, TI, VD, VS
+e in alcune località prescelte di altri Cantoni. Altre forme di alloggio (rilevazione totale): campeggi; accampamenti
+per turisti, alloggi di massa, dormitori, alloggi di associazioni e club, capanne di
+montagna e del CAS nonché altri alloggi
+collettivi per gruppi organizzati (colonie di
+vacanza, corsi per il tempo libero e simili);
+ostelli per la
+gioventù
 
 Fonte dei dati:
 
-Proprietari o gerenti di alberghi ed esercizi
-simili nonché stabilimenti di cura (case di
-cura, sanatori, bagni termali, ecc.)
+Proprietari e/o gerenti di alberghi ed
+esercizi simili nonché stabilimenti di cura
+(case di cura, sanatori, bagni termali, ecc.)
 
 Obbligo d’informare:
 
@@ -2640,14 +2702,14 @@ La ripartizione del finanziamento tra la
 Confederazione, i Cantoni e le organizzazioni turistiche dev’essere regolata con un
 contratto specifico
 
-50
+51
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Bilancia turistica
@@ -2687,14 +2749,14 @@ Disposizioni speciali:
 
 Nessuna
 
-51
+52
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Immatricolazioni di veicoli nuovi
@@ -2707,8 +2769,8 @@ tipo e le caratteristiche tecniche
 
 Tipo e metodo di rilevazione:
 
-Utilizzazione statistica della banca dati
-centrale del Controllo federale dei veicoli,
+Elaborazione statistica della banca dati
+centrale del Controllo federale dei veicoli;
 rilevazione totale
 
 Fonte dei dati:
@@ -2729,34 +2791,35 @@ Mensile e annuale
 
 Partecipanti all’esecuzione:
 
-Stato maggiore generale/Logistica, Sezione
-del controllo federale dei veicoli
+Ufficio federale delle strade, Controllo
+federale dei veicoli
 
 Disposizioni speciali:
 
 Nessuna
 
-52
+53
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Parco veicoli stradali
 
 Oggetto della rilevazione:
 
-Veicoli stradali immatricolati al 30 settembre secondo il genere di veicolo, il Paese
-d’origine, il Cantone, la marca, il tipo e le
-caratteristiche tecniche
+Veicoli stradali immatricolati al
+30 settembre secondo il genere di veicolo, il
+Paese d’origine, il Cantone, la marca, il tipo
+e le caratteristiche tecniche
 
 Tipo e metodo di rilevazione:
 
-Utilizzazione statistica della banca dati
+Elaborazione statistica della banca dati
 centrale del Controllo federale dei veicoli,
 rilevazione totale
 
@@ -2778,21 +2841,21 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Stato maggiore generale/Logistica, Sezione
-del controllo federale dei veicoli
+Ufficio federale delle strade, Controllo
+federale dei veicoli
 
 Disposizioni speciali:
 
 Nessuna
 
-53
+54
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Rilevazione del trasporto merci su
@@ -2840,14 +2903,14 @@ Rilevazione complementare: trasporto merci
 alla frontiera svizzera (esecuzione: Ufficio
 federale di statistica)
 
-54
+55
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Trasporto internazionale di merci
@@ -2892,14 +2955,14 @@ Disposizioni speciali:
 Complemento alla rilevazione del trasporto
 merci su strada
 
-55
+56
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Incidenti della circolazione stradale
@@ -2942,14 +3005,14 @@ Disposizioni speciali:
 
 Nessuna
 
-56
+57
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Conto stradale
@@ -2990,21 +3053,19 @@ Disposizioni speciali:
 
 Conformemente alla legge federale del
 22 marzo 1985 concernente l’utilizzazione
-dell’imposta sugli oli minerali a destinazione vincolata (RS 725.116.2), all’ordinanza
-del 9 dicembre 1985 sulla ripartizione delle
-quote dell’imposta sugli oli minerali non
-direttamente vincolate alle opere
-(RS 725.116.25) ed al decreto del Consiglio
-federale de 25 giugno 1986
+dell’imposta sugli oli minerali a destinazione vincolata (RS 725.116.2),
+all’ordinanza del 9 dicembre 1985 sulla ripartizione delle quote dell’imposta sugli oli
+minerali non direttamente vincolate alle
+opere (RS 725.116.25).
 
-57
+58
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Entrata in Svizzera dei veicoli
@@ -3043,14 +3104,14 @@ Disposizioni speciali:
 
 Nessuna
 
-58
+59
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica dei trasporti pubblici
@@ -3088,14 +3149,14 @@ Disposizioni speciali:
 
 –
 
-59
+60
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Conto ferroviario
@@ -3133,14 +3194,14 @@ Disposizioni speciali:
 
 –
 
-60
+61
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Statistica delle casse pensioni
@@ -3187,15 +3248,15 @@ Disposizioni speciali:
 Le modifiche del questionario vengono
 comunicate prima dell’anno di rilevazione
 
-61
+62
 
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 Oggetto della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica degli stabilimenti sanitari
@@ -3236,8 +3297,9 @@ Disposizioni speciali:
 I Cantoni provvedono all’esecuzione della
 rilevazione nel loro territorio. Comunicano
 all’Ufficio federale l’apertura e la chiusura
-degli stabilimenti. Conformemente agli articoli 49-51, 53-56, 58 e 59 della legge del
-18 marzo 1994 sull’assicurazione malattie
+degli stabilimenti. Conformemente agli
+articoli 49–51, 53–56, 58 e 59 della legge
+del 18 marzo 1994 sull’assicurazione malattie
 (RS 832.10) e all’art. 30 dell’ordinanza del
 27 giugno 1995 sull’assicurazione malattie
 (RS 832.102), i dati vengono utilizzati per i
@@ -3247,24 +3309,25 @@ sociali. A richiesta degli stabilimenti,
 i Cantoni possono chiedere al Dipartimento
 federale dell’interno di differirne l’introduzione di 1–2 anni
 
-62
-
-Esecuzione di rilevazioni statistiche federali – O
-
-Organo di rilevazione:
+63
 
 431.012.1
 
-Ufficio federale di statistica
+Organo di rilevazione:
+Denominazione della rilevazione:
 
-Denominazione della rilevazione: Statistica ospedaliera
+Statistica
+
+Ufficio federale di statistica
+Statistica ospedaliera
+
 Oggetto della rilevazione:
 
-Forma giuridica, genere di attività, impianti ed
-equipaggiamento, possibilità di formazione, letti,
-giorni di degenza e prestazioni. Numero e
-struttura degli addetti e dei pazienti. Conto
-d’esercizio e conto degli investimenti
+Forma giuridica, genere di attività, impianti
+ed equipaggiamento, possibilità di formazione, letti, giorni di degenza e prestazioni.
+Numero e struttura degli addetti e dei
+pazienti. Conto d’esercizio e conto degli
+investimenti
 
 Tipo e metodo di rilevazione:
 
@@ -3292,28 +3355,30 @@ Cantoni, Comuni, associazioni sanitarie
 
 Disposizioni speciali:
 
-I Cantoni provvedono all’esecuzione della rilevazione nel loro territorio. Comunicano
-all’Ufficio federale l’apertura e la chiusura di
-stabilimenti. Conformemente agli articoli 49–51,
-53–56, e 59 della legge del 18 marzo 1994
-sull’assicurazione (RS 832.10) e all’art. 30
-dell’ordinanza del 27 giugno 1995
-sull’assicurazione malattie
+I Cantoni provvedono all’esecuzione della
+rilevazione nel loro territorio. Comunicano
+all’Ufficio federale l’apertura e la chiusura
+di stabilimenti. Conformemente agli articoli
+49–51, 53–56, e 59 della legge del
+18 marzo 1994 sull’assicurazione
+(RS 832.10) e all’art. 30 dell’ordinanza del
+27 giugno 1995 sull’assicurazione malattie
 (RS 832.102), i dati vengono utilizzati per i
 compiti di sorveglianza e di controllo
-dell’Ufficio federale delle assicurazioni sociali.
-A richiesta degli stabilimenti, i Cantoni possono
-chiedere al Dipartimento federale dell’interno di
-differirne l’introduzione di 1–2 anni
+dell’Ufficio federale delle assicurazioni
+sociali. A richiesta degli stabilimenti,
+i Cantoni possono chiedere al Dipartimento
+federale dell’interno di differirne
+l’introduzione di 1–2 anni
 
-63
+64
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica medica degli stabilimenti
@@ -3361,14 +3426,14 @@ ai codici a 4 cifre dell’edizione svizzera
 della Classificazione americana delle
 operazioni, ICD-9-CM-Vol. 3.
 
-64
+65
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
 Inventario dei dati cantonali
@@ -3409,65 +3474,14 @@ Disposizioni speciali:
 
 Nessuna
 
-65
-
-431.012.1
-
-Organo di rilevazione:
-Denominazione della rilevazione:
-
-Statistica
-
-Ufficio federale di statistica
-Statistica del trattamento e
-dell’assistenza ambulatoriale
-nel campo dell’alcolismo e
-altre tossicodipendenze
-
-Oggetto della rilevazione:
-
-Entrate e uscite; stato di salute e caratteristiche socio-demografiche dei pazienti nonché
-problemi di alcolismo e di tossicomania
-
-Tipo e metodo di rilevazione:
-
-Rilevazione totale
-
-Fonte dei dati:
-
-Istituzioni specializzate nella cura e
-nell’assistenza di alcolizzati e tossicomani
-
-Obbligo d’informare:
-
-Informazione facoltativa
-
-Data della rilevazione:
-
-−
-
-Periodicità:
-
-Mensile
-
-Partecipanti all’esecuzione:
-
-Ufficio federale della sanità pubblica,
-Istituto svizzero di profilassi dell’alcolismo
-e di altre tossicomanie
-
-Disposizioni speciali:
-
-Nessuna
-
 66
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-431.012.1
 
 Ufficio federale di statistica
 Indagine sulla salute in Svizzera
@@ -3479,13 +3493,14 @@ economiche, stato di salute, atteggiamenti e
 abitudini di vita, comportamenti rispetto
 alla salute, handicap e infermità, offerta e
 ricorso alle prestazioni della sanità pubblica
-e della sicurezza sociale, condizioni assicurative e sicurezza sociale
+e della sicurezza sociale, condizioni
+assicurative e sicurezza sociale
 
 Tipo e metodo di rilevazione:
 
-Indagine campionaria presso almeno 16 000
-persone. Indagine telefonica, orale o scritta,
-rilevazione indiretta
+Indagine campionaria presso almeno
+16 000 persone. Indagine telefonica, orale o
+scritta, rilevazione indiretta
 
 Fonte dei dati:
 
@@ -3533,11 +3548,11 @@ diagnosticato
 Oggetto della rilevazione:
 
 Caratteristiche sociodemografiche, dati
-sull’ospedalizzazione, codici delle diagnosi e
-delle operazioni, importo fatturato, numero di
-prestazioni secondo la posizione GRAT/INFRA
-delle persone in trattamento stazionario,
-semistazionario o ambulatoriale
+sull’ospedalizzazione, codici delle diagnosi
+e delle operazioni, importo fatturato,
+numero di prestazioni secondo la posizione
+GRAT/INFRA delle persone in trattamento
+stazionario, semistazionario o ambulatoriale
 
 Tipo e metodo di rilevazione:
 
@@ -3567,20 +3582,21 @@ Disposizioni speciali:
 
 Le diagnosi ed i problemi di salute similari
 devono essere codificati in base ai codici a
-4 cifre della Classificazione internazionale delle
-malattie (ICD), 10a revisione, gli interventi
-diagnostici e operativi in base ai codici a 4 cifre
-dell’edizione svizzera della Classificazione
-americana delle operazioni, ICD-9-CM-Vol. 3
+4 cifre della Classificazione internazionale
+delle malattie (ICD), 10a revisione, gli
+interventi diagnostici e operativi in base ai
+codici a 4 cifre dell’edizione svizzera della
+Classificazione americana delle operazioni,
+ICD-9-CM-Vol. 3
 
 68
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-431.012.1
 
 Ufficio federale di statistica
 Statistica dei beneficiari
@@ -3639,7 +3655,8 @@ Persone in formazione
 Oggetto della rilevazione:
 
 Allievi, studenti, classi, contratti di apprendistato (solo professioni UFFPT),
-certificati. Caratteristiche scolastiche e sociodemografiche
+certificati. Caratteristiche scolastiche e
+sociodemografiche
 
 Tipo e metodo di rilevazione:
 
@@ -3671,31 +3688,32 @@ Nessuna
 
 70
 
-Esecuzione di rilevazioni statistiche federali – O
-
-Organo di rilevazione:
-
 431.012.1
 
-Ufficio federale di statistica
+Esecuzione di rilevazioni statistiche federali
 
-Denominazione della rilevazione: Misura delle competenze dei quindicenni
+Organo di rilevazione:
+Denominazione della rilevazione:
+
+Ufficio federale di statistica
+Misura delle competenze dei
+quindicenni (PISA: «Programme for
+International Student Assessment»)
+
 Oggetto della rilevazione
 
-Inchiesta principale: profili delle prestazioni
-degli studenti quindicenni; capacità e
-conoscenze in ambiti di competenza specifici
-(lettura, matematica, scienze naturali) e generali.
-Inchieste successive: passaggio dalla formazione
-all’attività professionale
+Profili delle prestazioni degli allievi
+quindicenni; capacità e conoscenze in
+ambiti di competenza specifici (lettura,
+matematica, scienze naturali) e generali.
 
 Tipo e metodo di rilevazione:
 
-Indagine campionaria
+Rilevazione campionaria
 
 Fonte dei dati:
 
-Scolari e studenti, scuole
+Allievi, scuole
 
 Obbligo d’informare:
 
@@ -3703,24 +3721,20 @@ Informazione facoltativa
 
 Data della rilevazione:
 
-Inchiesta principale: la prima volta nel 2000
-Inchieste successive: subito dopo l’inchiesta
-principale
+La prima volta nel 2000
 
 Periodicità:
 
-Inchiesta principale: ogni tre anni
+Ogni tre anni
 
 Partecipanti all’esecuzione:
 
-CDPE, Cantoni, Scuole, istituti di sondaggio
-(solo per le inchieste successive)
+CDPE, Cantoni, scuole, istituti di
+sondaggio
 
 Disposizioni speciali:
 
-È consentito conservare i nomi e gli indirizzi
-degli interrogati dell’inchiesta principale per le
-inchieste successive
+Nessuna
 
 71
 
@@ -3777,12 +3791,12 @@ Disposizioni speciali:
 
 72
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-431.012.1
 
 Ufficio federale di statistica
 Statistica delle maturità
@@ -3841,18 +3855,16 @@ Statistica
 
 Ufficio federale di statistica
 Personale insegnante
-non universitario
 
 Oggetto della rilevazione:
 
 Insegnanti (caratteristiche demografiche,
 statuto, formazione) e loro prestazioni
-d’insegnamento
+d’insegnamento (senza scuole universitarie)
 
 Tipo e metodo di rilevazione:
 
-Rilevazione totale (statistica secondaria
-questionari)
+Rilevazione totale
 
 Fonte dei dati:
 
@@ -3880,12 +3892,12 @@ Nessuna
 
 74
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-431.012.1
 
 Ufficio federale di statistica
 Studenti universitari in Svizzera
@@ -3961,27 +3973,30 @@ Denominazione della rilevazione:
 Statistica
 
 Ufficio federale di statistica
-Rilevazione tra i diplomati delle scuole
-universitarie sul passaggio dallo studio
-alla professione
+Rilevazione tra i diplomati delle
+scuole universitarie sul passaggio
+dallo studio alla professione
 
 Oggetto della rilevazione:
 
 Studio, ricerca di un lavoro al termine degli
-studi, svolgimento dell’attività lavorativa sotto
-il profilo particolare della situazione professionale un anno e cinque anni dopo il conseguimento del diploma, il perfezionamento e
-l’impegno extraprofessionale nel corso del
-tempo
+studi, svolgimento dell’attività lavorativa
+sotto il profilo particolare della situazione
+professionale un anno e quattro anni dopo il
+conseguimento del diploma, il perfezionamento e l’evoluzione della carriera
+professionale nel corso del tempo
 
 Tipo e metodo di rilevazione:
 
-Rilevazione totale, panel
+Rilevazione totale, panel, collegamento con
+le informazioni del registro svizzero degli
+studenti SIUS
 
 Fonte dei dati:
 
-Diplomati delle università, dei politecnici e
-delle scuole universitarie professionali (incluse
-le scuole professionali superiori)
+Diplomati delle università, dei politecnici
+e delle scuole universitarie professionali
+(incluse le scuole professionali superiori)
 
 Obbligo d’informare:
 
@@ -3989,34 +4004,35 @@ Informazione facoltativa
 
 Data della rilevazione:
 
-Prima inchiesta: nell’anno successivo al conseguimento del diploma
-Seconda inchiesta: alcuni anni dopo il conseguimento del diploma
-Seconda inchiesta: cinque anni dopo il conseguimento del diploma
+Prima inchiesta: nell’anno successivo al
+conseguimento del diploma
+Seconda inchiesta: alcuni anni dopo il
+conseguimento del diploma
 
 Periodicità:
 
 Prima inchiesta: ogni due anni dal 1977
 (università e politecnici) rispettivamente dal
 1993 (scuole universitarie professionali);
+seconda inchiesta: ogni due anni dal 2002
 
 Partecipanti all’esecuzione:
 
-Istituti di sondaggio
+Università, politecnici federali, scuole universitarie professionali, istituti di
+sondaggio
 
 Disposizioni speciali:
 
 Nessuna
 
-Seconda inchiesta: ogni due anni dal 2001
-
 76
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-431.012.1
 
 Ufficio federale di statistica
 Personale delle università in Svizzera
@@ -4024,7 +4040,8 @@ Personale delle università in Svizzera
 Oggetto della rilevazione:
 
 Prestazioni delle persone impiegate nelle
-università svizzere (incluse le scuole universitarie professionali)
+università svizzere (incluse le scuole
+universitarie professionali)
 
 Tipo e metodo di rilevazione:
 
@@ -4049,7 +4066,8 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Conferenza dei segretari generali delle università svizzere, Conferenza dei direttori
+Conferenza dei segretari generali delle
+università svizzere, Conferenza dei direttori
 della pubblica educazione, UFFPT
 
 Disposizioni speciali:
@@ -4071,7 +4089,8 @@ Statistica delle finanze universitarie
 
 Oggetto della rilevazione:
 
-Entrate ed uscite, finanziamento delle università (comprese le scuole universitarie
+Entrate ed uscite, finanziamento delle
+università (comprese le scuole universitarie
 professionali)
 
 Tipo e metodo di rilevazione:
@@ -4110,12 +4129,12 @@ Nessuna
 
 78
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-431.012.1
 
 Ufficio federale di statistica
 Rilevazione sulla ricerca e lo sviluppo
@@ -4203,23 +4222,23 @@ Nessuna
 
 80
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della
 rilevazione:
 
-431.012.1
-
 Ufficio federale di statistica
-Rilevazione sulla ricerca e lo sviluppo nel
-settore terziario
+Rilevazione sulla ricerca e lo sviluppo
+nel settore terziario
 
 Oggetto della rilevazione:
 
-Mezzi finanziari e personale impiegati per la
-ricerca e lo sviluppo nelle istituzioni del settore
-terziario
+Mezzi finanziari e personale impiegati per
+la ricerca e lo sviluppo nelle istituzioni del
+settore terziario
 
 Tipo e metodo di rilevazione:
 
@@ -4227,8 +4246,7 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Università, scuole universitarie professionali e
-scuole specializzate superiori
+Università, scuole universitarie professionali e scuole specializzate superiori
 
 Obbligo d’informare:
 
@@ -4271,12 +4289,12 @@ pubblico, finanze, personale, ecc.
 
 Tipo e metodo di rilevazione:
 
-Rilevazioni totali e/o rilevazioni campionarie
+Rilevazioni totali e/o rilevazioni
+campionarie
 
 Fonte dei dati:
 
-Biblioteche, produttori e distributori di film,
-sale cinematografiche, media
+Biblioteche, musei, media
 
 Obbligo d’informare:
 
@@ -4294,10 +4312,11 @@ Partecipanti all’esecuzione:
 
 Ufficio federale della cultura, Associazione
 svizzera degli editori di giornali e periodici,
-Procinema, Cineteca svizzera, Società
-svizzera di radiotelevisione (SSR), Ricerca
-sui mezzi pubblicitari SA (WEMF),
-Suissimage
+Associazione delle Biblioteche e dei
+Bibliotecari svizzeri (BBS), Associazione
+dei musei svizzeri(AMS), Società svizzera
+di radiotelevisione (SSR), Ricerca sui mezzi
+pubblicitari SA (WEMF), Suissimage
 
 Disposizioni speciali:
 
@@ -4305,17 +4324,60 @@ Nessuna
 
 82
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
+Ufficio federale di statistica
+Finanziamento pubblico della cultura
+
+Oggetto della rilevazione:
+
+Spese dei poteri pubblici in favore della
+cultura
+
+Tipo e metodo di rilevazione:
+
+Utilizzazione della statistica finanziaria
+
+Fonte dei dati:
+
+Amministrazioni pubbliche
+
+Obbligo d’informare:
+
+Informazione obbligatoria
+
+Data della rilevazione:
+
+–
+
+Periodicità:
+
+Annuale
+
+Partecipanti all’esecuzione:
+
+Amministrazione federale delle finanze
+
+Disposizioni speciali:
+
+Nessuna
+
+83
+
 431.012.1
 
+Organo di rilevazione:
+Denominazione della rilevazione:
+
+Statistica
+
 Ufficio federale di statistica
-Rilevazione sull’impegno finanziario
-delle imprese private per la
-promozione della cultura
+Finanziamento privato della cultura
 
 Oggetto della rilevazione:
 
@@ -4324,7 +4386,7 @@ per la promozione della cultura
 
 Tipo e metodo di rilevazione:
 
-Indagine campionaria; questionario scritto
+Rilevazione campionaria tra le imprese
 
 Fonte dei dati:
 
@@ -4341,7 +4403,7 @@ Data della rilevazione:
 
 Periodicità:
 
-Da 3 a 5 anni
+Ogni 3–5 anni
 
 Partecipanti all’esecuzione:
 
@@ -4349,16 +4411,16 @@ Ufficio federale della cultura
 
 Disposizioni speciali:
 
-–
+Nessuna
 
-83
+84
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Elezioni al Consiglio nazionale
@@ -4397,11 +4459,11 @@ Disposizioni speciali:
 
 Nessuna
 
-84
-
-Esecuzione di rilevazioni statistiche federali – O
+85
 
 431.012.1
+
+Statistica
 
 Denominazione della rilevazione:
 
@@ -4444,25 +4506,25 @@ Disposizioni speciali:
 
 Nessuna
 
-85
+86
 
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-Statistica
-
-Ufficio federale di statistica
+Ufficio federale di polizia
 Statistica criminale di polizia
+Statistica sugli stupefacenti
 
 Oggetto della rilevazione:
 
 Principali violazioni del Codice penale
-(RS 311.0), autori identificati. Denuncie e
-modalità di reato nei casi di violazione della
-legge del 3 ottobre 1951 sugli stupefacenti
-(RS 812.121)
+(RS 311.0), persone indiziate, denunce nei
+casi di violazione della legge sugli stupefacenti (RS 812.121), reati, caratteristiche
+sociodemografiche delle persone
 
 Tipo e metodo di rilevazione:
 
@@ -4486,32 +4548,31 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di polizia, Comandi di
+Ufficio federale di statistica, comandi di
 polizia cantonali
 
 Disposizioni speciali:
 
 Nessuna
 
-86
+87
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
-Statistica svizzera
-delle condanne penali
+Statistica delle condanne penali
 
 Oggetto della rilevazione:
 
-Persone di oltre 18 anni d’età condannate
-con sentenza cresciuta in giudicato e iscritte
-nel Casellario giudiziale centrale. Codici
-d’identificazione, caratteristiche sociodemografiche, reati e sanzioni
+Persone di 18 anni e più condannate con
+sentenza cresciuta in giudicato e iscritte nel
+casellario giudiziale; codici d’identificazione, caratteristiche sociodemografiche,
+reati e sanzioni
 
 Tipo e metodo di rilevazione:
 
@@ -4535,20 +4596,20 @@ Permanente
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di polizia
+Ufficio federale di giustizia
 
 Disposizioni speciali:
 
 Nessuna
 
-87
+88
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica delle condanne penali
@@ -4557,7 +4618,7 @@ dei minorenni
 Oggetto della rilevazione:
 
 Condanne di giovani cresciute in giudicato;
-codice d’identificazione, caratteristiche
+codici d’identificazione, caratteristiche
 sociodemografiche, reati e sanzioni
 
 Tipo e metodo di rilevazione:
@@ -4566,8 +4627,8 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Autorità cantonali dei tribunali per i
-minorenni
+Tribunali cantonali per i minorenni e altre
+autorità cantonali competenti
 
 Obbligo d’informare:
 
@@ -4590,52 +4651,6 @@ Disposizioni speciali:
 
 Nessuna
 
-88
-
-Esecuzione di rilevazioni statistiche federali – O
-
-Organo di rilevazione:
-Denominazione della rilevazione:
-
-431.012.1
-
-Ufficio federale di statistica
-Rilevazione sul carcere preventivo
-
-Oggetto della rilevazione:
-
-Effettivo delle persone in carcere preventivo
-
-Tipo e metodo di rilevazione:
-
-Rilevazione parziale
-
-Fonte dei dati:
-
-Penitenziari, carceri regionali e distrettuali,
-carceri giudiziarie
-
-Obbligo d’informare:
-
-Informazione facoltativa
-
-Data della rilevazione:
-
-–
-
-Periodicità:
-
-Annuale
-
-Partecipanti all’esecuzione:
-
-Istituzioni implicate nell’esecuzione del
-carcere preventivo
-
-Disposizioni speciali:
-
-Nessuna
-
 89
 
 431.012.1
@@ -4647,11 +4662,59 @@ Oggetto della rilevazione:
 Statistica
 
 Ufficio federale di statistica
-Statistica penitenziaria svizzera
-Tutte le persone di 18 anni e più detenute in
-uno stabilimento d’esecuzione di pene o
-misure. Codici d’identificazione, caratteristiche sociodemografiche, data
-dell’incarcerazione e della scarcerazione
+Rilevazione sulla detenzione
+preventiva
+Numero delle persone in detenzione
+preventiva e in privazione della libertà
+
+Tipo e metodo di rilevazione:
+
+Rilevazione parziale
+
+Fonte dei dati:
+
+Istituti per l’esecuzione delle pene e delle
+misure, carceri regionali, distrettuali e preventive
+
+Obbligo d’informare:
+
+Informazione obbligatoria
+
+Data della rilevazione:
+
+–
+
+Periodicità:
+
+Annuale
+
+Partecipanti all’esecuzione:
+
+Istituti per l’esecuzione della detenzione
+preventiva e della privazione della libertà
+
+Disposizioni speciali:
+
+Nessuna
+
+90
+
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
+
+Organo di rilevazione:
+Denominazione della rilevazione:
+Oggetto della rilevazione:
+
+Ufficio federale di statistica
+Statistica penitenziaria
+Tutte le persone di 18 anni e più detenute
+in un istituto per l’esecuzione delle pene e
+delle misure; codici d’identificazione,
+caratteristiche sociodemografiche,
+caratteristiche dell’incarcerazione e della
+scarcerazione
 
 Tipo e metodo di rilevazione:
 
@@ -4659,7 +4722,8 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Penitenziari, carceri regionali e distrettuali
+Istituti per l’esecuzione delle pene e delle
+misure, carceri regionali e distrettuali
 
 Obbligo d’informare:
 
@@ -4675,56 +4739,8 @@ Permanente
 
 Partecipanti all’esecuzione:
 
-Istituzioni destinate all’esecuzione delle
-pene e delle misure
-
-Disposizioni speciali:
-
-Nessuna
-
-90
-
-Esecuzione di rilevazioni statistiche federali – O
-
-Organo di rilevazione:
-Denominazione della rilevazione:
-
-431.012.1
-
-Ufficio federale di statistica
-Catalogo degli stabilimenti
-
-Oggetto della rilevazione:
-
-Struttura e capienza, compiti e loro concezione, personale e offerta nel settore del
-lavoro, del tempo libero, dell’assistenza e
-delle cure
-
-Tipo e metodo di rilevazione:
-
-Rilevazione totale
-
-Fonte dei dati:
-
-Cantoni, carceri regionali, pretoriali,
-distrettuali e giudiziarie
-
-Obbligo d’informare:
-
-Informazione obbligatoria
-
-Data della rilevazione:
-
-La prima volta nel 1993
-
-Periodicità:
-
-Ogni tre anni
-
-Partecipanti all’esecuzione:
-
-Istituzioni destinate all’esecuzione delle
-pene e delle misure
+Istituti per l’esecuzione delle pene e delle
+misure
 
 Disposizioni speciali:
 
@@ -4740,13 +4756,62 @@ Denominazione della rilevazione:
 Statistica
 
 Ufficio federale di statistica
-Statistica del lavoro di utilità
-pubblica
+Catalogo degli stabilimenti
 
 Oggetto della rilevazione:
 
-Tutte le persone che scontano pene privative della libertà senza condizionale in forma
-di lavoro di utilità pubblica; codice
+Struttura e capienza, compiti e loro
+concezione, personale e offerta nel settore
+del lavoro, del tempo libero, dell’assistenza
+e delle cure
+
+Tipo e metodo di rilevazione:
+
+Rilevazione totale
+
+Fonte dei dati:
+
+Cantoni, carceri regionali, pretoriali,
+distrettuali e preventive
+
+Obbligo d’informare:
+
+Informazione obbligatoria
+
+Data della rilevazione:
+
+Permanente
+
+Periodicità:
+
+Permanente
+
+Partecipanti all’esecuzione:
+
+Istituti privativi della libertà
+
+Disposizioni speciali:
+
+Nessuna
+
+92
+
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
+
+Organo di rilevazione:
+Denominazione della rilevazione:
+
+Ufficio federale di statistica
+Statistica del lavoro di pubblica
+utilità
+
+Oggetto della rilevazione:
+
+Tutte le persone che scontano una pena
+privativa della libertà senza condizionale in
+forma di lavoro di pubblica utilità; codici
 d’identificazione, caratteristiche sociodemografiche, reati commessi e durata della
 pena, indicazioni sulla durata e il genere
 dell’impiego e dei settori d’impiego
@@ -4757,8 +4822,8 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Servizi cantonali per il lavoro di utilità
-pubblica o autorità cantonali di esecuzione
+Servizi cantonali per il lavoro di pubblica
+utilità o autorità cantonali di esecuzione
 
 Obbligo d’informare:
 
@@ -4774,38 +4839,38 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di giustizia, autorità
-cantonali di esecuzione
+Ufficio federale di giustizia, autorità cantonali di esecuzione
 
 Disposizioni speciali:
 
 Art. 5 dell’ordinanza 3 del 16 dicembre
-1985 sul Codice penale svizzero
+1995 sul Codice penale svizzero
 (RS 311.03)
 
-92
+93
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
-Statistica dell’esecuzione della pena con
-sorveglianza elettronica (EM)
+Statistica dell’esecuzione della pena
+con sorveglianza elettronica (EM)
 
 Oggetto della rilevazione:
 
-Tutte le persone condannate a una pena privativa
-della libertà senza condizionale, che scontano
-questa pena o periodi di essa in forma sostitutiva
-di esecuzione della pena con sorveglianza
-elettronica («Electronic Monitoring»: EM);
-codice d’identificazione, caratteristiche sociodemografiche, reati commessi e durata della
-pena, indicazioni sull’inizio, sulla fine o
-sull’interruzione dell’esecuzione con sorveglianza elettronica
+Tutte le persone condannate a una pena privativa della libertà senza condizionale, che
+scontano questa pena o una parte di essa in
+forma sostitutiva di esecuzione della pena
+con sorveglianza elettronica («Electronic
+Monitoring»: EM); codici d’identificazione,
+caratteristiche sociodemografiche, reati
+commessi e durata della pena, indicazioni
+sull’inizio, sulla fine o sull’interruzione
+dell’esecuzione con sorveglianza elettronica
 
 Tipo e metodo di rilevazione:
 
@@ -4813,8 +4878,8 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Servizi cantonali per la reintegrazione sociale o
-uffici di patronato
+Servizi cantonali per l’assistenza
+riabilitativa o uffici di patronato
 
 Obbligo d’informare:
 
@@ -4831,34 +4896,34 @@ Annuale
 Partecipanti all’esecuzione:
 
 Autorità cantonali di esecuzione, Ufficio
-federale di giustizia (autorità sovvenzionatrici
-delle sperimentazioni)
+federale di giustizia
 
 Disposizioni speciali:
 
 Autorizzazione del Consiglio federale ai
-Cantoni per effettuare l’esecuzione della pena
-con sorveglianza elettronica
+Cantoni per effettuare l’esecuzione della
+pena con sorveglianza elettronica
 
-93
+94
 
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-Statistica
-
 Ufficio federale di statistica
-Statistica degli aiuti alle vittime di reati
+Statistica degli aiuti alle vittime
+di reati
 
 Oggetto della rilevazione:
 
-Tutti i contatti con un consultorio per vittime
-di reati in un anno; tutte le persone che hanno
-chiesto a un’autorità un indennizzo o una
-riparazione morale; caratteristiche sociodemografiche delle vittime e degli autori, rapporto
-autore-vittima, genere di reato, genere di aiuto
+Tutti i contatti con un consultorio per vittime di reati in un anno; tutte le persone che
+hanno chiesto a un’autorità un indennizzo o
+una riparazione morale;
+caratteristiche sociodemografiche delle vittime e degli autori, rapporto autore-vittima,
+genere di reato, genere di aiuto
 
 Tipo e metodo di rilevazione:
 
@@ -4866,9 +4931,9 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Consultori, autorità cantonali d’indennizzo o di
-riparazione morale, servizi cantonali per la
-reintegrazione sociale o uffici di patronato
+Consultori per vittime di reati, autorità
+cantonali d’indennizzo o di riparazione
+morale
 
 Obbligo d’informare:
 
@@ -4890,32 +4955,31 @@ Disposizioni speciali:
 
 Nessuna
 
-94
+95
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di statistica
-Rilevazione sull’assistenza
-riabilitatrice
+Statistica dell’assistenza riabilitativa
 
 Oggetto della rilevazione:
 
-Consistenza e variazione dei clienti; risorse
-umane e finanziarie
+Numero e movimenti dei clienti; risorse
+personali e finanziarie
 
 Tipo e metodo di rilevazione:
 
-Rilevazione totale su base cantonale di dati
+Rilevazione totale a livello cantonale di dati
 aggregati
 
 Fonte dei dati:
 
-Servizi cantonali di assistenza riabilitatrice o
+Servizi cantonali di assistenza riabilitativa o
 uffici di patronato
 
 Obbligo d’informare:
@@ -4932,21 +4996,20 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Associazione svizzera dei servizi di
-assistenza riabilitatrice
+Associazione svizzera di patronato
 
 Disposizioni speciali:
 
 Nessuna
 
-95
+96
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di statistica
 Statistica dei procedimenti penali
@@ -4954,9 +5017,11 @@ Statistica dei procedimenti penali
 Oggetto della rilevazione:
 
 Persone per le quali sono notificate nel
-casellario giudiziale l’apertura e la conclusione di un procedimento penale. Codice
-d’identificazione, caratteristiche sociodemografiche, reati commessi; desistenza e genere
-di conclusione del procedimento
+casellario giudiziale l’apertura e la
+conclusione di un procedimento penale.
+Codice d’identificazione, caratteristiche sociodemografiche, reati commessi;
+desistenza e genere di conclusione del
+procedimento
 
 Tipo e metodo di rilevazione:
 
@@ -4980,20 +5045,66 @@ Annuale
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di polizia
+Ufficio federale di giustizia
 
 Disposizioni speciali:
 
 Nessuna
 
-96
+97
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
+Statistica
+
+Ufficio federale di statistica
+Statistica svizzera del cinema (SSCin)
+
+Oggetto della rilevazione:
+
+Film distribuiti e proiettati in pubblico in
+Svizzera (diversità dell’offerta e promozione dei film svizzeri – Succès Cinéma)
+
+Tipo e metodo di rilevazione:
+
+Rilevazione totale
+
+Fonte dei dati:
+
+Imprese di produzione e di distribuzione,
+proprietari di sale cinematografiche
+
+Obbligo d’informare:
+
+Informazione obbligatoria
+
+Data della rilevazione:
+
+–
+
+Periodicità:
+
+Mensile
+
+Partecipanti all’esecuzione:
+
+Ufficio federale della cultura, Procinema
+
+Disposizioni speciali:
+
+–
+
+98
+
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
+
+Organo di rilevazione:
+Denominazione della rilevazione:
 
 Direzione politica del Dipartimento
 federale degli affari esteri
@@ -5035,7 +5146,7 @@ Disposizioni speciali:
 
 –
 
-97
+99
 
 431.012.1
 
@@ -5043,6 +5154,52 @@ Organo di rilevazione:
 Denominazione della rilevazione:
 
 Statistica
+
+Ufficio federale di statistica
+Microcensimento trasporti
+
+Oggetto della rilevazione:
+
+Mezzi di trasporto utilizzati dalla
+popolazione residente e tragitti percorsi
+
+Tipo e metodo di rilevazione:
+
+Rilevazione campionaria
+
+Fonte dei dati:
+
+Economie domestiche e persone
+
+Obbligo d’informare:
+
+Informazione facoltativa
+
+Data della rilevazione:
+
+1974–1994, 2000
+
+Periodicità:
+
+Ogni cinque anni
+
+Partecipanti all’esecuzione:
+
+Ufficio federale dello sviluppo territoriale,
+istituti di sondaggio
+
+Disposizioni speciali:
+
+Nessuna
+
+100
+
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
+
+Organo di rilevazione:
+Denominazione della rilevazione:
 
 Direzione dello sviluppo e della
 cooperazione
@@ -5084,20 +5241,21 @@ effettivamente versato contributi
 
 Partecipanti all’esecuzione:
 
-Institut universitaire d’études du développement (IUED), Ginevra
+Institut universitaire d’études du
+développement (IUED), Ginevra
 
 Disposizioni speciali:
 
 Nessuna
 
-98
+101
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Direzione dello sviluppo e
 della cooperazione
@@ -5142,63 +5300,16 @@ Disposizioni speciali:
 
 I singoli risultati di questa rilevazione
 vengono pubblicati con il consenso degli
-interellati
+interpellati
 
-99
+102
 
 431.012.1
 
-Statistica
-
-Denominazione della rilevazione:
-
-Ufficio federale della cultura
-Pluralità dei film proiettati
-in pubblico
-
-Oggetto della rilevazione:
-
-Film proiettati per il pubblico in Svizzera
-
-Tipo e metodo di rilevazione:
-
-Rilevazione totale
-
-Fonte dei dati:
-
-Imprese di distribuzione, produzione e
-proprietari di sale cinematografiche
-
-Obbligo d’informare:
-
-Informazione obbligatoria
-
-Data della rilevazione:
-
-–
-
-Organo di rilevazione:
-
-Periodicità:
-
-Annuale
-
-Partecipanti all’esecuzione:
-
-Organizzazioni private
-
-Disposizioni speciali:
-
-–
-
-100
-
-Esecuzione di rilevazioni statistiche federali – O
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-431.012.1
 
 Ufficio federale dell’ambiente,
 delle foreste e del paesaggio
@@ -5215,7 +5326,8 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Fabbriche di carta, cellulosa, pannelli di particelle e pannelli di fibre di legno
+Fabbriche di carta, cellulosa, pannelli di
+particelle e pannelli di fibre di legno
 
 Obbligo d’informare:
 
@@ -5237,7 +5349,7 @@ Disposizioni speciali:
 
 Nessuna
 
-101
+103
 
 431.012.1
 
@@ -5283,14 +5395,14 @@ Disposizioni speciali:
 
 Nessuna
 
-102
+104
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-431.012.1
 
 Ufficio federale dell’ambiente,
 delle foreste e del paesaggio
@@ -5330,7 +5442,7 @@ Disposizioni speciali:
 
 Nessuna
 
-103
+105
 
 431.012.1
 
@@ -5376,11 +5488,11 @@ Disposizioni speciali:
 
 Nessuna
 
-104
-
-Esecuzione di rilevazioni statistiche federali – O
+106
 
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Denominazione della rilevazione:
 
@@ -5424,14 +5536,66 @@ Disposizioni speciali:
 
 Nessuna
 
-105
+107
 
 431.012.1
 
-Organo di rilevazione:
+Statistica
+
 Denominazione della rilevazione:
 
-Statistica
+Ufficio federale dell’ambiente,
+delle foreste e del paesaggio
+Statistica dei rifiuti speciali
+
+Oggetto della rilevazione:
+
+Rifiuti speciali e loro trattamento
+
+Tipo e metodo di rilevazione:
+
+Elaborazione delle bollette di scorta che
+devono accompagnare ogni trasporto di
+rifiuti speciali conformemente all’ordinanza
+del 12 novembre 1986 sul traffico dei rifiuti
+speciali (OTRS) (RS 814.610)
+
+Fonte dei dati:
+
+Fornitori, destinatari e trasportatori dei
+rifiuti speciali
+
+Obbligo d’informare:
+
+Informazione obbligatoria
+
+Zeitpunkt der Durchführung:
+
+–
+
+Organo di rilevazione:
+
+Periodicità:
+
+Annuale
+
+Partecipanti all’esecuzione:
+
+Servizi cantonali della protezione
+dell’ambiente
+
+Disposizioni speciali:
+
+Nessuna
+
+108
+
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
+
+Organo di rilevazione:
+Denominazione della rilevazione:
 
 Ufficio federale della sanità
 pubblica
@@ -5439,9 +5603,10 @@ Malattie infettive
 
 Oggetto della rilevazione:
 
-Registrazione di malattie infettive (tubercolosi, epatite A, B, ecc.) con indicazioni
-circa la persona, la clinica, la diagnostica e
-l’epidemiologia
+Registrazione di malattie infettive
+(tubercolosi, epatite A, B, ecc.) con
+indicazioni circa la persona, la clinica,
+la diagnostica e l’epidemiologia
 
 Tipo e metodo di rilevazione:
 
@@ -5475,14 +5640,14 @@ Ordinanza del 13 gennaio 1999 concernente
 la dichiarazione delle malattie trasmissibili
 dell’uomo (RS 818.141.1)
 
-106
+109
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale della sanità pubblica
 Statistica sulla dosimetria
@@ -5523,14 +5688,14 @@ Disposizioni speciali:
 
 Nessuna
 
-107
+110
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale della sanità pubblica
 Rapporti dei Cantoni in materia
@@ -5571,14 +5736,14 @@ Disposizioni speciali:
 
 Nessuna
 
-108
+111
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale della sanità pubblica
 Sentinella
@@ -5619,14 +5784,14 @@ Disposizioni speciali:
 Programma di registrazione annuale,
 parzialmente soggetto a modifiche
 
-109
+112
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale della sanità pubblica
 Mortalità per cancro conseguente
@@ -5670,17 +5835,17 @@ Disposizioni speciali:
 Direttive del 21 marzo 1994 sul rilevamento
 e sull’applicazione di dati radioepidemiologici riguardanti la mortalità per cancro
 conseguente a un’esposizione ai raggi
-dettata da motivi professionali (FF 1994
-II 411)
+dettata da motivi professionali
+(FF 1994 II 411)
 
-110
+113
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale della sanità pubblica
 Swiss Paediatric Surveillance Unit
@@ -5690,7 +5855,8 @@ Oggetto della rilevazione:
 
 Registrazione di malattie rare di bambini
 ospedalizzati (rosolia congenita, paralisi
-flaccida acuta, sindrome uremico-emorraica, ecc.)
+flaccida acuta, sindrome uremico-emorraica,
+ecc.)
 
 Tipo e metodo di rilevazione:
 
@@ -5724,22 +5890,25 @@ e 16 dell’ordinanza del 13 gennaio 1999
 concernente la dichiarazione delle malattie
 trasmissibili dell’uomo (RS 818.141.1)
 
-111
+114
 
 431.012.1
 
-Organo di rilevazione:
+Esecuzione di rilevazioni statistiche federali
 
-Statistica
+Organo di rilevazione:
+Denominazione della rilevazione:
 
 Ufficio federale della sanità pubblica
+Statistica nazionale sul metadone
 
-Denominazione della rilevazione: Statistica nazionale sul metadone
 Oggetto della rilevazione
 
-Indicazioni sulla persona (caratteristiche sociodemografiche fondamentali), sul trattamento di
-sostituzione al metadone, su precedenti trattamenti di sostituzione e sul consumo attuale di
-droghe
+Indicazioni sulla persona (caratteristiche
+sociodemografiche fondamentali),
+sul trattamento di sostituzione al metadone,
+su precedenti trattamenti di sostituzione e
+sul consumo attuale di droghe
 
 Tipo e metodo di rilevazione:
 
@@ -5769,15 +5938,15 @@ Disposizioni speciali:
 
 Nessuna
 
-112
+115
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 Oggetto della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale delle assicurazioni
 sociali
@@ -5813,14 +5982,14 @@ Disposizioni speciali:
 
 Nessuna
 
-113
+116
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale delle assicurazioni
 sociali
@@ -5862,14 +6031,14 @@ Disposizioni speciali:
 
 Nessuna
 
-114
+117
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale delle assicurazioni
 sociali
@@ -5913,14 +6082,14 @@ Disposizioni speciali:
 
 Nessuna
 
-115
+118
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale dello sport
 Statistica delle attitudini fisiche
@@ -5959,14 +6128,14 @@ Disposizioni speciali:
 
 Nessuna
 
-116
+119
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Commissione per gli «ch-x»
 Sondaggi federali «ch-x» fra i giovani
@@ -6009,11 +6178,11 @@ Disposizioni speciali:
 
 –
 
-117
+120
 
 431.012.1
 
-Statistica
+Esecuzione di rilevazioni statistiche federali
 
 Denominazione della rilevazione:
 
@@ -6029,6 +6198,8 @@ Tipo e metodo di rilevazione:
 
 Rilevazione totale
 
+Organo di rilevazione:
+
 Fonte dei dati:
 
 Cantoni, registri fondiari
@@ -6040,8 +6211,6 @@ Informazione obbligatoria
 Data della rilevazione:
 
 –
-
-Organo di rilevazione:
 
 Periodicità:
 
@@ -6056,14 +6225,14 @@ Disposizioni speciali:
 
 Nessuna
 
-118
+121
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di polizia
 Morti per droga
@@ -6105,12 +6274,13 @@ I dati sono messi a disposizione dell’Ufficio
 federale di statistica nell’ambito della
 statistica delle cause di morte
 
-119
+122
 
 431.012.1
 
-Statistica
+Esecuzione di rilevazioni statistiche federali
 
+Organo di rilevazione:
 Denominazione della rilevazione:
 
 Ufficio federale delle assicurazioni
@@ -6122,8 +6292,6 @@ di assicurazione operanti in Svizzera
 Oggetto della rilevazione:
 
 Bilancio degli istituti di assicurazione
-
-Organo di rilevazione:
 
 Tipo e metodo di rilevazione:
 
@@ -6154,14 +6322,14 @@ Disposizioni speciali:
 
 Nessuna
 
-120
+123
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Amministrazione federale
 delle finanze
@@ -6204,14 +6372,14 @@ Disposizioni speciali:
 
 Nessuna
 
-121
+124
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Amministrazione federale
 delle finanze
@@ -6255,14 +6423,14 @@ Disposizioni speciali:
 
 Nessuna
 
-122
+125
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Amministrazione federale
 delle contribuzioni
@@ -6304,14 +6472,14 @@ Disposizioni speciali:
 Fornitura dei dati da parte dei Cantoni su
 supporti informatici o liste
 
-123
+126
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Amministrazione federale
 delle contribuzioni
@@ -6352,14 +6520,14 @@ Disposizioni speciali:
 Fornitura dei dati da parte dei Cantoni su
 supporti informatici o liste
 
-124
+127
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Amministrazione federale
 delle contribuzioni
@@ -6399,14 +6567,14 @@ Disposizioni speciali:
 
 Nessuna
 
-125
+128
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Amministrazione federale
 delle contribuzioni
@@ -6447,14 +6615,14 @@ Disposizioni speciali:
 Fornitura dei dati da parte dei Cantoni su
 supporti dati o liste
 
-126
+129
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Amministrazione federale
 delle contribuzioni
@@ -6498,14 +6666,14 @@ Disposizioni speciali:
 
 Nessuna
 
-127
+130
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Amministrazione federale
 delle dogane
@@ -6550,14 +6718,14 @@ voci della tariffa doganale svizzera
 (RS 632.10 all.); in certi casi i dati possono
 essere raggruppati
 
-128
+131
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Amministrazione federale
 delle dogane
@@ -6571,14 +6739,14 @@ trasporto e zone di transito
 
 Tipo e metodo di rilevazione:
 
-Rilevazione totale, analisi di documenti di
-trasporto o di transito
+Rilevazione totale, elaborazione di
+documenti di trasporto o di transito
 
 Fonte dei dati:
 
-Transito ferroviario: FFS; transito stradale:
-persone assoggettate alla dichiarazione
-doganale
+Transito ferroviario: imprese ferroviarie,
+transito stradale: persone assoggettate alla
+dichiarazione doganale
 
 Obbligo d’informare:
 
@@ -6600,14 +6768,14 @@ Disposizioni speciali:
 
 Nessuna
 
-129
+132
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Definizione della rilevazione:
-
-Statistica
 
 Amministrazione federale delle
 dogane
@@ -6649,14 +6817,14 @@ Disposizioni speciali:
 
 –
 
-130
+133
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Segretariato di Stato dell’economia
 Conflitti di lavoro collettivi
@@ -6693,14 +6861,14 @@ Disposizioni speciali:
 
 Nessuna
 
-131
+134
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Segretariato di Stato dell’economia
 Servizi di collocamento privati
@@ -6745,14 +6913,14 @@ Disposizioni speciali:
 
 Nessuna
 
-132
+135
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Segretariato di Stato dell’economia
 Licenziamenti e chiusure di imprese
@@ -6794,17 +6962,17 @@ Conformemente all’articolo 10
 dell’ordinanza del 14 dicembre 1992 sul
 sistema d’informazione in materia di
 servizio di collocamento e di statistica del
-mercato del lavoro,O-COLSTA
+mercato del lavoro, O-COLSTA
 (RS 823.114)
 
-133
+136
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Segretariato di Stato dell’economia
 Statistica riguardante l’assicurazione
@@ -6813,7 +6981,8 @@ l’indennità d’insolvenza
 
 Oggetto della rilevazione:
 
-Finanze e ammontare delle prestazioni dell’assicurazione contro la disoccupazione:
+Finanze e ammontare delle prestazioni
+dell’assicurazione contro la disoccupazione:
 contributi, prestazioni, prestiti, fondi di
 garanzia, spese amministrative;
 caratteristiche dei beneficiari di prestazioni
@@ -6844,19 +7013,20 @@ Casse di disoccupazione
 
 Disposizioni speciali:
 
-Conformemente all’articolo 6 dell’ordinanza del 28 novembre 1983 sui sistemi
-d’informazione e di pagamento
+Conformemente all’articolo 6
+dell’ordinanza del 28 novembre 1983 sui
+sistemi d’informazione e di pagamento
 dell’assicurazione contro la disoccupazione
 (RS 837.063.1)
 
-134
+137
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Segretariato di Stato dell’economia
 Lavoro ridotto
@@ -6898,17 +7068,17 @@ Conformemente all’articolo 10
 dell’ordinanza del 14 dicembre 1992 sul
 sistema d’informazione in materia di
 servizio di collocamento e di statistica del
-mercato del lavoro,O-COLSTA
+mercato del lavoro, O-COLSTA
 (RS 823.114)
 
-135
+138
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Segretariato di Stato dell’economia
 Posti liberi
@@ -6943,19 +7113,21 @@ Uffici del lavoro cantonali e comunali
 
 Disposizioni speciali:
 
-Conformemente all’articolo l0 dell’ordinanza del 14 dicembre 1992 sul sistema
-d’informazione in materia di servizio di
-collocamento e di statistica del mercato del
-lavoro,O-COLSTA (RS 823.114)
+Conformemente all’articolo l0
+dell’ordinanza del 14 dicembre 1992 sul
+sistema d’informazione in materia di
+servizio di collocamento e di statistica del
+mercato del lavoro, O-COLSTA
+(RS 823.114)
 
-136
+139
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Segretariato di Stato dell’economia
 Disoccupati registrati e persone
@@ -6994,19 +7166,21 @@ Uffici del lavoro cantonali e comunali
 
 Disposizioni speciali:
 
-Conformemente all’articolo l0 dell’ordinanza del 14 dicembre 1992 sul sistema
-d’informazione in materia di servizio di
-collocamento e di statistica del mercato del
-lavoro,O-COLSTA (RS 823.114)
+Conformemente all’articolo l0
+dell’ordinanza del 14 dicembre 1992 sul
+sistema d’informazione in materia di
+servizio di collocamento e di statistica del
+mercato del lavoro, O-COLSTA
+(RS 823.114)
 
-137
+140
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Segretariato di Stato dell’economia
 Provvedimenti inerenti al mercato
@@ -7050,28 +7224,30 @@ Conformemente all’articolo 10
 dell’ordinanza del 14 dicembre 1992 sul
 sistema d’informazione in materia di
 servizio di collocamento e di statistica del
-mercato del lavoro,O-COLSTA
+mercato del lavoro, O-COLSTA
 (RS 823.114)
 
-138
+141
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Segretariato di Stato dell’economia
 Indice del clima di consumo
 
 Oggetto della rilevazione:
 
-Valutazione della situazione e dell’evoluzione congiunturali
+Valutazione della situazione e
+dell’evoluzione congiunturali
 
 Tipo e metodo di rilevazione:
 
-Rilevazione campionaria; sondaggio telefonico
+Rilevazione campionaria; sondaggio
+telefonico
 
 Fonte dei dati:
 
@@ -7097,14 +7273,14 @@ Disposizioni speciali:
 
 Nessuna
 
-139
+142
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale della formazione
 professionale e della tecnologia
@@ -7145,14 +7321,14 @@ Disposizioni speciali:
 
 –
 
-140
+143
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale della formazione
 professionale e della tecnologia
@@ -7192,15 +7368,15 @@ Disposizioni speciali:
 
 Nessuna
 
-141
+144
 
 431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale dell’agricoltura
 (Stazione federale di ricerche in
@@ -7210,7 +7386,8 @@ contabili
 
 Oggetto della rilevazione:
 
-Risultati contabili e informazioni supplementari di aziende agricole
+Risultati contabili e informazioni
+supplementari di aziende agricole
 
 Tipo e metodo di rilevazione:
 
@@ -7244,14 +7421,14 @@ dell’elaborazione centralizzata dei dati
 contabili agricoli (contratto di
 collaborazione).
 
-142
+145
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale dell’agricoltura
 Frutticoltura in Svizzera
@@ -7292,14 +7469,14 @@ Disposizioni speciali:
 
 Le SCF sono indennizzate per il loro lavoro
 
-143
+146
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale dell’agricoltura
 Rendimento delle colture di mele
@@ -7342,14 +7519,14 @@ Disposizioni speciali:
 
 –
 
-144
+147
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale dell’agricoltura
 Statistica della viticoltura
@@ -7387,18 +7564,20 @@ Cantoni
 
 Disposizioni speciali:
 
-I dati della statistica della viticoltura provengono dai dati rilevati dai Cantoni nel quadro
-dell’ordinanza del 7 dicembre 1998 concernente la viticoltura e l’importazione di vino
-(RS 916.140)
+I dati della statistica della viticoltura
+provengono dai dati rilevati dai Cantoni nel
+quadro dell’ordinanza del 7 dicembre 1998
+concernente la viticoltura e l’importazione
+di vino (RS 916.140)
 
-145
+148
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale dell’agricoltura
 Stima del rendimento delle colture
@@ -7411,10 +7590,11 @@ Varietà principali
 
 Tipo e metodo di rilevazione:
 
-Indagine campionaria mediante osservazioni sul terreno. Determinazione del carico
-degli alberi e delle dimensioni dei frutti.
-Elaborazione di previsioni sulla scorta della
-statistica «Frutticoltura in Svizzera»
+Indagine campionaria mediante osservazioni sul terreno. Determinazione del
+carico degli alberi e delle dimensioni dei
+frutti. Elaborazione di previsioni sulla
+scorta della statistica «Frutticoltura in
+Svizzera»
 
 Fonte dei dati:
 
@@ -7440,14 +7620,14 @@ Disposizioni speciali:
 
 Le SCF sono indennizzate per il loro lavoro
 
-146
+149
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di veterinaria
 Statistica delle epizoozie
@@ -7484,14 +7664,14 @@ Disposizioni speciali:
 
 Nessuna
 
-147
+150
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale di veterinaria
 Statistica del controllo delle carni
@@ -7530,14 +7710,14 @@ Disposizioni speciali:
 
 Nessuna
 
-148
+151
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale di veterinaria
 Statistica degli esperimenti
@@ -7578,14 +7758,14 @@ Disposizioni speciali:
 
 Nessuna
 
-149
+152
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale delle abitazioni
 Attività delle autorità paritetiche
@@ -7626,14 +7806,14 @@ Disposizioni speciali:
 
 Nessuna
 
-150
+153
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale dello sviluppo
 territoriale
@@ -7642,8 +7822,9 @@ in Svizzera
 
 Oggetto della rilevazione:
 
-Dati tecnici di impianti di trasporto a fune con
-concessione federale nonché di impianti di
+Dati tecnici di impianti di trasporto a fune
+con concessione federale nonché di impianti
+di
 trasporto a fune e ski-lift cantonali
 
 Tipo e metodo di rilevazione:
@@ -7670,21 +7851,21 @@ Ogni tre-cinque anni
 
 Partecipanti all’esecuzione:
 
-Ufficio federale dei trasporti, Ufficio federale
-di statistica
+Ufficio federale dei trasporti, Ufficio
+federale di statistica
 
 Disposizioni speciali:
 
 Nessuna
 
-151
+154
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale dello sviluppo
 territoriale
@@ -7732,51 +7913,7 @@ Disposizioni speciali:
 
 Nessuna
 
-152
-
-Esecuzione di rilevazioni statistiche federali – O
-
-Organo di rilevazione:
-Denominazione della rilevazione:
-Oggetto della rilevazione:
-
-431.012.1
-
-Ufficio federale dello sviluppo
-territoriale
-Trasporto internazionale di merci
-su strada
-Veicoli pesanti per il trasporto di merci
-immatricolati all’estero al momento del
-passaggio della frontiera
-
-Tipo e metodo di rilevazione:
-
-Rilevazione campionaria (nei giorni feriali)
-
-Fonte dei dati:
-
-Autisti di veicoli pesanti per il trasporto di
-merci
-
-Obbligo d’informare:
-
-Informazione facoltativa
-
-Data della rilevazione:
-
-La prima volta nel 1993
-
-Periodicità:
-
-Ogni cinque anni
-
-Partecipanti all’esecuzione:
-
-Ufficio federale di statistica, Direzione
-generale delle dogane, mandatari privati
-
-153
+155
 
 431.012.1
 
@@ -7819,76 +7956,33 @@ Ogni cinque anni
 
 Partecipanti all’esecuzione:
 
-Ufficio federale di statistica, Ufficio federale delle strade, Ufficio federale dei trasporti,
-Amministrazione federale delle dogane,
-FFS, Cantoni, mandatari privati
+Ufficio federale di statistica, Ufficio
+federale delle strade, Ufficio federale dei
+trasporti, Amministrazione federale delle
+dogane, FFS, Cantoni, mandatari privati
 
 Disposizioni speciali:
 
 Nessuna
 
-154
+156
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
-
 Ufficio federale dello sviluppo
 territoriale
-Microcensimento trasporti
-
-Oggetto della rilevazione:
-
-Mezzi di trasporto utilizzati dalla popolazione residente e tragitti percorsi
-
-Tipo e metodo di rilevazione:
-
-Rilevazione su campione rappresentativo
-
-Fonte dei dati:
-
-Economie domestiche private e persone
-
-Obbligo d’informare:
-
-Informazione facoltativa
-
-Data della rilevazione:
-
-1974–1994, 2000
-
-Periodicità:
-
-Ogni cinque anni
-
-Partecipanti all’esecuzione:
-
-Ufficio federale di statistica, istituti di
-sondaggio
-
-Disposizioni speciali:
-
-Nessuna
-
-155
-
-431.012.1
-
-Statistica
-
-Ufficio federale dello sviluppo
-territoriale
-Denominazione della rilevazione: Rilevazione periodica delle distanze
+Rilevazione periodica delle distanze
 percorse
-Organo di rilevazione:
 
 Oggetto della rilevazione:
 
-Dati concernenti le distanze percorse dal traffico
-su strada privato
+Dati concernenti le distanze percorse dal
+traffico su strada privato
 
 Tipo e metodo di rilevazione:
 
@@ -7919,22 +8013,22 @@ Disposizioni speciali:
 
 Nessuna
 
-156
+157
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale dell’aviazione civile
 Statistica del traffico aereo
 
 Oggetto della rilevazione:
 
-Movimenti di aeromobili, passeggeri, merci,
-posta secondo la provenienza e la
+Movimenti di aeromobili, passeggeri,
+merci, posta secondo la provenienza e la
 destinazione
 
 Tipo e metodo di rilevazione:
@@ -7960,20 +8054,20 @@ Mensile
 
 Partecipanti all’esecuzione:
 
-–
+Ufficio federale di statistica
 
 Disposizioni speciali:
 
 Nessuna
 
-157
+158
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale delle acque
 e della geologia
@@ -8020,14 +8114,14 @@ Svizzera e vengono conservati di
 conseguenza; in deroga all’articolo 10,
 i nomi delle aziende sono pubblicati
 
-158
+159
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Ufficio federale dell’energia
 Statistica dell’elettricità
@@ -8066,26 +8160,34 @@ Disposizioni speciali:
 
 –
 
-159
+160
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Ufficio federale dell’energia
 Statistica globale dell’energia
 
 Oggetto della rilevazione:
 
-Centrali di riscaldamento a distanza,
-imprese industriali e commerciali, economie
-domestiche, gestori di impianti nei settori
+Produzione, consumo, importazione ed
+esportazione di petrolio, elettricità, gas
+naturale, carbone, calore a distanza e rifiuti
+industriali. Produzione di elettricità e di
+calore a partire da nuove energie rinnovabili
+mediante rilevazioni statistiche nei settori
 dell’energia del legno, dell’energia solare,
-del biogas, degli inceneritori e delle pompe
-di calore
+del biogas, del gas di depurazione, gas di
+discarica, vento, pompe di calore, inceneritori di rifiuti, inceneritori speciali.
+Numero, vendite e prestazioni fisse degli
+impianti energetici di energie rinnovabili.
+Prezzi dell’energia; spese dei consumatori
+finali, altri dati economici rilevanti
+sull’energia
 
 Tipo e metodo di rilevazione:
 
@@ -8094,16 +8196,15 @@ Rilevazioni complete e parziali
 Fonte dei dati:
 
 Centrali di riscaldamento a distanza,
-aziende industriali, economie domestiche,
-gestori di impianti nei settori dell’energia
-dal legno, dell’energia solare, del biogas,
-degli inceneritori e delle pompe di calore
+imprese dei settori secondario e terziario,
+economie domestiche, gestori di impianti
+nei settori dell’energia del legno,
+dell’energia solare, del biogas, degli
+inceneritori e delle pompe di calore
 
 Obbligo d’informare:
 
-Informazione facoltativa; informazione
-obbligatoria per le imprese industriali e
-commerciali
+Informazione obbligatoria
 
 Data della rilevazione:
 
@@ -8115,63 +8216,11 @@ Mensile, annuale
 
 Partecipanti all’esecuzione:
 
-Istituti di sondaggio, associazioni del
-settore
+Istituti di sondaggio, associazioni specializzate
 
 Disposizioni speciali:
 
 Nessuna
-
-160
-
-Esecuzione di rilevazioni statistiche federali – O
-
-Organo di rilevazione:
-Denominazione della rilevazione:
-
-431.012.1
-
-Ufficio federale delle strade
-Censimento automatico della
-circolazione stradale
-
-Oggetto della rilevazione:
-
-Numero dei veicoli, censimento della
-circolazione stradale effettuato automaticamente in stazioni di conteggio permanenti;
-misure complementari di lunghezze, pesi e
-velocità
-
-Tipo e metodo di rilevazione:
-
-Conteggio mediante rivelatori ad anello e
-sensori del peso dell’asse
-
-Fonte dei dati:
-
-Senza sondaggi
-
-Obbligo d’informare:
-
-–
-
-Data della rilevazione:
-
-–
-
-Periodicità:
-
-Permanente
-
-Partecipanti all’esecuzione:
-
-Ufficio federale dell’informatica e delle
-telecomunicazioni, uffici cantonali del
-genio civile
-
-Disposizioni speciali:
-
-–
 
 161
 
@@ -8181,6 +8230,53 @@ Organo di rilevazione:
 Denominazione della rilevazione:
 
 Statistica
+
+Ufficio federale delle strade
+Censimento automatico della
+circolazione stradale
+
+Oggetto della rilevazione:
+
+Rilevazione del traffico effettuata automaticamente in stazioni di conteggio permanenti; numero dei veicoli, misurazioni complementari di lunghezze, pesi e velocità
+
+Tipo e metodo di rilevazione:
+
+Rilevazione mediante rivelatori ad anello e
+sensori del peso dell’asse
+
+Fonte dei dati:
+
+Senza inchieste
+
+Obbligo d’informare:
+
+–
+
+Data della rilevazione:
+
+Rilevazione continua
+
+Periodicità:
+
+Permanente
+
+Partecipanti all’esecuzione:
+
+Uffici cantonali del
+genio civile
+
+Disposizioni speciali:
+
+Nessuna
+
+162
+
+431.012.1
+
+Esecuzione di rilevazioni statistiche federali
+
+Organo di rilevazione:
+Denominazione della rilevazione:
 
 Ufficio federale delle strade
 Censimenti svizzeri della circolazione
@@ -8226,14 +8322,14 @@ Disposizioni speciali:
 
 –
 
-162
+163
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Banca nazionale svizzera
 Bilancia degli utili (bilancia
@@ -8262,7 +8358,8 @@ Informazione obbligatoria per le persone
 giuridiche, se il valore di transazione supera
 al trimestre i 100 000 franchi per oggetto
 rilevato; l’obbligo di informare è rispettato
-anche se la banca che partecipa alla transazione provvede a comunicarla
+anche se la banca che partecipa alla
+transazione provvede a comunicarla
 
 Data della rilevazione:
 
@@ -8280,14 +8377,14 @@ Disposizioni speciali:
 
 Nessuna
 
-163
+164
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Banca nazionale svizzera
 Bilancia dei movimenti di capitali
@@ -8332,14 +8429,14 @@ Disposizioni speciali:
 
 Nessuna
 
-164
+165
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Banca nazionale svizzera
 Crediti e debiti finanziari nei
@@ -8353,12 +8450,13 @@ Rilevazione dei crediti e debiti finanziari
 investimenti diretti della Svizzera all’estero
 e degli investimenti diretti stranieri in
 Svizzera conformemente alle direttive del
-Fondo monetario internazionale; ripartizione per Stati, entità e rami economici; la
-rilevazione degli investimenti diretti
-comprende anche indicazioni in merito
-all’attività delle aziende di investimento
-diretto (effettivi del personale all’estero e/o
-in Svizzera)
+Fondo monetario internazionale;
+ripartizione per Stati, entità e rami
+economici; la rilevazione degli investimenti
+diretti comprende anche indicazioni in
+merito all’attività delle aziende di
+investimento diretto (effettivi del personale
+all’estero e/o in Svizzera)
 
 Tipo e metodo di rilevazione:
 
@@ -8392,14 +8490,14 @@ Disposizioni speciali:
 
 Nessuna
 
-165
+166
 
 431.012.1
 
+Esecuzione di rilevazioni statistiche federali
+
 Organo di rilevazione:
 Denominazione della rilevazione:
-
-Statistica
 
 Istituto svizzero di profilassi
 dell’alcolismo e di altre tossicomanie
@@ -8443,14 +8541,14 @@ Disposizioni speciali:
 
 Nessuna
 
-166
+167
 
-Esecuzione di rilevazioni statistiche federali – O
+431.012.1
 
 Organo di rilevazione:
 Denominazione della rilevazione:
 
-431.012.1
+Statistica
 
 Centro di ricerche congiunturali
 del Politecnico federale di Zurigo
@@ -8490,10 +8588,4 @@ Disposizioni speciali:
 
 Nessuna
 
-167
-
-431.012.1
-
 168
-
-Statistica
