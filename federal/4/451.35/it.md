@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Ordinanza del 1° maggio 1996 sulla protezione delle zone palustri di particolare bellezza e di importanza nazionale (Ordinanza sulle zone palustri)"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20010801-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,21 +16,22 @@ di particolare bellezza e di importanza nazionale
 451.35
 
 (Ordinanza sulle zone palustri)
-del 1° maggio 1996 (Stato 14 agosto 2001)
+del 1° maggio 1996 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
-visti gli articoli 23b capoverso 3 e 23c capoverso 1 della legge federale del 1° luglio
-19661 sulla protezione della natura e del paesaggio (LPN),
+visti gli articoli 23b capoverso 3 e 23c capoverso 1 della legge federale
+del 1° luglio 19661 sulla protezione della natura e del paesaggio (LPN),
 ordina:
 
 Art. 1
 
 Inventario federale
 
-1 L’inventario federale delle zone palustri di particolare bellezza e d’importanza na-
+1 L’inventario
 
-zionale (inventario delle zone palustri) comprende gli oggetti enumerati nell’allegato
-1.
+federale delle zone palustri di particolare bellezza e d’importanza
+nazionale (inventario delle zone palustri) comprende gli oggetti enumerati nell’allegato 1.
+
 2 L’inventario non è esaustivo; è regolarmente controllato e aggiornato.
 
 Art. 2
@@ -40,9 +41,9 @@ Descrizione degli oggetti
 1 La descrizione degli oggetti è pubblicata separatamente. In quanto allegato 2, que-
 
 sta pubblicazione è parte integrante della presente ordinanza.
-2 La pubblicazione può essere consultata in ogni momento presso la Cancelleria fe-
+2 La pubblicazione può essere consultata in ogni momento presso l’Ufficio federale
 
-derale, l’Ufficio federale dell’ambiente, delle foreste e del paesaggio e i Cantoni.
+dell’ambiente, delle foreste e del paesaggio (Ufficio federale) e presso i Cantoni.2
 Questi ultimi designano i servizi interessati.
 Art. 3
 
@@ -70,13 +71,13 @@ e.
 
 le organizzazioni che hanno diritto di ricorrere in virtù dell’articolo 12 capoverso 2 LPN.
 
-2 Nel settore delle concezioni e dei piani settoriali della Confederazione che si riferi-
-
-scono a costruzioni e impianti, i Cantoni sentono anche i servizi federali competenti.
-
 RU 1996 1839
 1
 RS 451
+2
+Nuovo testo giusta il n. I 5 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
+consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
+all’art. 18a LPN (RU 2003 249).
 
 1
 
@@ -84,6 +85,9 @@ RS 451
 
 Protezione della natura e del paesaggio
 
+2 Nel settore delle concezioni e dei piani settoriali della Confederazione che si riferi-
+
+scono a costruzioni e impianti, i Cantoni sentono anche i servizi federali competenti.
 3 Se il perimetro preciso non è ancora stato fissato, l’autorità cantonale competente
 
 prende su domanda una decisione di accertamento dell’appartenenza di un fondo a
@@ -108,7 +112,7 @@ tradizionali costruzioni e strutture dell’insediamento;
 
 c.
 
-si ha particolarmente riguardo delle piante e degli animali delle specie protette in virtù dell’articolo 20 dell’ordinanza del 16 gennaio 19912 sulla protezione della natura e del paesaggio (OPN), nonché delle specie vegetali e
+si ha particolarmente riguardo delle piante e degli animali delle specie protette in virtù dell’articolo 20 dell’ordinanza del 16 gennaio 19913 sulla protezione della natura e del paesaggio (OPN), nonché delle specie vegetali e
 animali minacciate e rare che figurano nelle Liste rosse pubblicate o approvate dall’Ufficio federale;
 
 d.
@@ -128,7 +132,7 @@ Provvedimenti di protezione e di manutenzione
 menti di protezione e di manutenzione necessari per conseguire gli scopi di protezione.
 2 Essi provvedono segnatamente affinché:
 
-2
+3
 
 2
 
@@ -150,8 +154,7 @@ la configurazione e l’utilizzazione ammissibili secondo l’articolo 23d capov
 d.
 
 costruzioni e impianti diversi da quelli relativi alla configurazione e all’utilizzazione disciplinati nella lettera c e che non servono né alla manutenzione
-dei biotopi, né al mantenimento dell’insediamento tipico, siano eretti o ingranditi soltanto se hanno un’importanza nazionale, sono di ubicazione
-strettamente vincolata e non contraddicono gli obiettivi della protezione;
+dei biotopi, né al mantenimento dell’insediamento tipico, siano eretti o
 
 RS 451.1
 
@@ -159,12 +162,14 @@ O sulle zone palustri
 
 451.35
 
+ingranditi soltanto se hanno un’importanza nazionale, sono di ubicazione
+strettamente vincolata e non contraddicono gli obiettivi della protezione;
 e.
 
 l’utilizzazione turistica e l’utilizzazione a fini ricreativi siano in accordo con
 gli scopi della protezione;
 
-f.3
+f.4
 
 laddove il ripristino dello stato originario giusta l’articolo 25b LPN non è
 possibile o è sproporzionato per il conseguimento degli scopi della protezione, si fornisca una sostituzione o una compensazione adeguate, in particolare creando, ingrandendo e rivitalizzando biotopi, rivalorizzando elementi e strutture caratteristiche delle zone palustri, migliorando lo sfruttamento sostenibile, tipico delle paludi e delle zone palustri o con provvedimenti di compensazione ecologica secondo l’articolo 15 OPN6.
@@ -179,7 +184,8 @@ presi entro il termine di 3 anni.
 2 Per i Cantoni di media e debole capacità finanziaria, per i quali la protezione delle
 
 zone palustri rappresenta un onere considerevole, questo termine è di sei anni quando si tratta di oggetti la cui conservazione non è minacciata. Il Dipartimento federale
-dell’interno designa i Cantoni interessati.
+dell’ambiente, dei trasporti, dell’energia e delle comunicazioni5 designa i Cantoni
+interessati.
 Art. 7
 
 Protezione precauzionale
@@ -204,28 +210,31 @@ rispettare gli obiettivi della protezione.
 2 Prendono i provvedimenti previsti negli articoli 5, 7 e 8 nei settori di loro compe-
 
 tenza in virtù della legislazione speciale federale applicabile.
+
+4
+6
+5
+
+Nuovo testo giusta il n. III dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000
+1869).
+RS 451.1
+La designazione del’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15
+giu. 1998 sulle pubblicazioni ufficali (RS 170.512.1).
+
+3
+
+451.35
+
 Art. 10
+
+Protezione della natura e del paesaggio
 
 Resoconto
 
 Fintantoché non hanno preso i provvedimenti necessari giusta l’articolo 3 capoverso
 1 e l’articolo 5, alla fine di ogni anno i Cantoni stendono una relazione per l’Ufficio
 federale sullo stato della protezione delle zone palustri sul loro territorio.
-
-3
-6
-
-Nuovo testo giusta il n. III dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000
-1869).
-RS 451.1
-
-3
-
-451.35
-
 Art. 11
-
-Protezione della natura e del paesaggio
 
 Prestazioni della Confederazione
 
@@ -234,12 +243,12 @@ Prestazioni della Confederazione
 previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per i provvedimenti previsti negli articoli 3, 5 e
 
-8 della presente ordinanza sono rette dall’articolo 22 OPN4 .
+8 della presente ordinanza sono rette dall’articolo 22 OPN6 .
 Art. 12
 
 Modificazione del diritto previgente
 
-L’ordinanza del 24 gennaio 19965 sui contributi a fini ecologici è modificata come
+L’ordinanza del 24 gennaio 19967 sui contributi a fini ecologici è modificata come
 segue:
 Art. 7 cpv. 3
 ...
@@ -249,7 +258,7 @@ Disposizione transitoria
 
 1 Fino alla messa a punto definitiva dello stesso, la protezione dell’oggetto n. 268
 
-Grimsel è retta dall’articolo 29 capoverso 1 lettera c OPN6 nonché dall’articolo 9
+Grimsel è retta dall’articolo 29 capoverso 1 lettera c OPN8 nonché dall’articolo 9
 della presente ordinanza.
 2 L’oggetto è descritto nell’allegato 3
 3 Le prestazioni della Confederazione sono rette dall’articolo 11.
@@ -260,9 +269,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1996.
 
-4
-5
 6
+7
+8
 
 4
 
@@ -274,7 +283,7 @@ RS 451.1
 
 O sulle zone palustri
 
-Allegato 17
+Allegato 19
 (art. 1)
 
 Lista delle zone palustri di particolare bellezza
@@ -306,7 +315,7 @@ Località
 27 Les Pontins
 33 Les Gurles
 
-7
+9
 
 Cantoni
 
@@ -350,7 +359,7 @@ Châtelat, Saicourt
 BE
 Gsteig, Lauenen
 VD
-L'Abbaye, Le Chenit
+L’Abbaye, Le Chenit
 SG
 Grabs
 SZ
@@ -481,7 +490,7 @@ LU
 Entlebuch, Flühli, Hasle,
 Schüpfheim
 VD
-Château-d'Oex, OrmontDessous
+Château-d’Oex, OrmontDessous
 ZG
 Unterägeri, Zug
 ZH
@@ -766,13 +775,13 @@ O sulle zone palustri
 
 451.35
 
-Allegato 28
+Allegato 210
 (art. 2 e 4)
 
 Descrizione delle zone palustri di particolare bellezza
 e d’importanza nazionale
 
-8
+10
 
 Il testo del presente allegato e delle sue modifiche, non è pubblicato nella Raccolta ufficiale delle leggi federali (vedi RU 1996 1847, 2001 1894). Conformemente all’art. 2 cpv.
 2, può essere consultato in ogni momento presso la Cancelleria federale, l’Ufficio federale dell’ambiente, delle foreste e del paesaggio e i Cantoni.
@@ -783,13 +792,13 @@ Il testo del presente allegato e delle sue modifiche, non è pubblicato nella Ra
 
 Protezione della natura e del paesaggio
 
-Allegato 39
+Allegato 311
 (art. 13)
 
 Descrizione dell’oggetto n. 268 Grimsel la cui messa a punto
 non è terminata (Comune di Guttannen BE)
 
-9
+11
 
 10
 
