@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordinanza dell'11 settembre 1996 sull'istituzione e la gestione delle scuole universitarie professionali (Ordinanza sulle scuole universitarie professionali, OSUP)"
 short: "OSUP"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20020601-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -63,6 +63,7 @@ Lingue di insegnamento e cultura generale
 (art. 4 LSUP)
 
 1 L’insegnamento è impartito nelle lingue nazionali. L’inglese è ammesso quale lingua di
+
 insegnamento supplementare.
 
 RU 1996 2598
@@ -102,9 +103,8 @@ Art. 5
 Titoli protetti
 (art. 7 cpv. 4 LSUP)
 
-1 Nei settori dell’ingegneria,
+1 Nei settori dell’ingegneria, dell’architettura e della pianificazione del territorio,
 
-dell’architettura e della pianificazione del territorio,
 della chimica, dell’agricoltura e della selvicoltura sono conferiti i seguenti titoli
 protetti:
 a.
@@ -152,10 +152,10 @@ completato con l’indicazione del ciclo di studio.5
 2
 
 Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1358).
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1358).
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1358).
 
 Scuole universitarie professionali – O
 
@@ -190,7 +190,8 @@ conoscenze all’evoluzione in corso in alcuni settori specifici. Ai partecipant
 una scuola universitaria o di una scuola specializzata superiore. Essi consentono agli
 studenti di approfondire le proprie conoscenze in un settore specifico o di acquisire
 conoscenze specifiche in un nuovo settore. Gli studi postdiploma si concludono con
-un esame. La scuola universitaria professionale rilascia a chi ha superato l’esame finale un «postdiploma» riconosciuto a livello federale.
+un esame. La scuola universitaria professionale rilascia a chi ha superato l’esame
+finale un «postdiploma» riconosciuto a livello federale.
 4 Il dipartimento emana direttive in merito al riconoscimento degli studi postdiploma
 
 e tiene un elenco degli studi postdiploma riconosciuti.
@@ -201,15 +202,17 @@ Ricerca applicata e sviluppo, servizi
 
 1 Gli organi responsabili delle scuole universitarie professionali garantiscono che i
 
-progetti di ricerca applicata e sviluppo siano eseguiti di regola in stretta collaborazione con le cerchie economiche, amministrative o con altri ambienti interessati. I risultati dei lavori di ricerca e di sviluppo finanziati con fondi pubblici devono essere
-pubblicati in modo adeguato.
+progetti di ricerca applicata e sviluppo siano eseguiti di regola in stretta collaborazione con le cerchie economiche, amministrative o con altri ambienti interessati. I
+risultati dei lavori di ricerca e di sviluppo finanziati con fondi pubblici devono
+essere pubblicati in modo adeguato.
 2 Le scuole universitarie professionali forniscono in particolare servizi quali consu-
 
-lenze, studi e perizie, attività di perfezionamento professionale conformemente all’articolo 6, corsi di perfezionamento professionale all’interno delle aziende nonché
-ricerca applicata e sviluppo.
-3 I servizi sono di principio fatturati ai prezzi praticati sul mercato. Gli organi re-
+lenze, studi e perizie, attività di perfezionamento professionale conformemente
+all’articolo 6, corsi di perfezionamento professionale all’interno delle aziende nonché ricerca applicata e sviluppo.
+3 I servizi
 
-sponsabili delle scuole universitarie professionali garantiscono trasparenza nella
+sono di principio fatturati ai prezzi praticati sul mercato. Gli organi
+responsabili delle scuole universitarie professionali garantiscono trasparenza nella
 struttura dei prezzi.
 
 6
@@ -253,7 +256,8 @@ centri di informazione e di documentazione;
 
 e.
 
-disporre di un numero sufficiente di posti di lavoro per gli studenti e gli insegnanti;
+disporre di un numero sufficiente di posti di lavoro per gli studenti e gli
+insegnanti;
 
 Art. 9
 
@@ -324,7 +328,8 @@ all’adempimento dei compiti e agli obiettivi fissati dalla Confederazione;
 
 b.
 
-allo sviluppo di settori di specializzazione in materia di formazione e di ricerca;
+allo sviluppo di settori di specializzazione in materia di formazione e di
+ricerca;
 
 c.
 
@@ -363,7 +368,6 @@ per il finanziamento, i mezzi investiti da terzi e la struttura dei costi e dell
 spese.
 
 2 Il dipartimento stabilisce, d’intesa con l’Ufficio federale di statistica, modalità di
-
 rilevazione unitarie per quanto concerne le liste e le definizioni delle caratteristiche,
 la periodicità e le scadenze.
 
@@ -377,151 +381,312 @@ Capitolo 2: Sussidi federali
 Sezione 1: Diritto ai sussidi7
 Art. 14
 
-... 8
+...8
 (art. 15 e 18 cpv. 2 e 3 LSUP)
 
 Nell’autorizzare l’istituzione e l’esercizio di una scuola universitaria professionale si
 stabilisce per quali cicli di studio e settori di ricerca la scuola universitaria professionale ha diritto ai sussidi federali.
+
+Sezione 2:9 Sussidi per i costi d’esercizio legati all’insegnamento
+(art. 18 cpv. 1 e art. 19 LSUP)
+
 Art. 15
 
-Spese di esercizio e d’investimento
-(art. 18 cpv. 1, art. 19 cpv. 1 e art. 20 cpv. 1 LSUP)
+Base di calcolo
 
-1 Sono considerate spese di esercizio le retribuzioni, le spese amministrative, le spe-
+1 L’ammontare dei sussidi per l’insegnamento è calcolato in base ai corsi di eserci-
 
-se di locazione, di manutenzione degli edifici e del materiale didattico, le spese
-energetiche, le spese per il materiale di consumo e le tasse per lo smaltimento dei rifiuti della scuola universitaria professionale.
-2 Per gli aventi diritto, sono considerate spese d’investimento a favore dell’insegnamento, della ricerca applicata e dello sviluppo le spese per:
+zio legati all’insegnamento. Sono considerati costi d’esercizio le spese di personale,
+le spese di materiale e di prestazioni di servizio, nonché gli altri costi d’esercizio
+come le spese accessorie, le spese di pulizia e le spese di manutenzione di impianti e
+immobili. Le spese di infrastruttura non sono considerate spese di esercizio.
+2 Sono considerati costi di infrastruttura i costi per l’affitto di oggetti propri o
+appartenenti a terzi, gli interessi effettivi o contabili e gli ammortamenti di investimenti per quanto questi ultimi siano stati cofinanziati da indennità a fondo perso.
+3 Il Dipartimento può stabilire che le spese amministrative sono prese in considera-
 
-a.
-
-l’acquisto, la costruzione e il rinnovamento di edifici, incluso l’arredamento;
-
-b.
-
-il materiale didattico che rimane di proprietà della scuola universitaria professionale, ossia
-1. l’acquisto di apparecchi e dispositivi, inclusa l’installazione,
-2. l’acquisto di mezzi informatici, incluse l’installazione e le licenze di
-software,
-3. la costruzione o l’ampliamento straordinario di biblioteche, raccolte e
-altri supporti di informazione.
-
+zione soltanto fino a una determinata quota dei costi totali d’esercizio.
 Art. 16
 
-Costi computabili
-(art. 19 cpv. 1 LSUP)
+Calcolo dei sussidi
 
-1 Per determinare i costi di esercizio computabili, dagli oneri complessivi dei cicli di
+I sussidi per l’insegnamento sono calcolati in base alla media svizzera dei costi
+d’esercizio delle scuole universitarie professionali per lo stesso ciclo di studi di
+diploma o per un ciclo comparabile. Per assicurare una migliore comparabilità dei
+costi d’esercizio, le scuole universitarie professionali utilizzano il manuale sul calcolo dei costi dell’Ufficio federale della formazione professionale e della tecnologia
+(Ufficio federale).
+Art. 16a
 
-studio e dei settori di ricerca che hanno diritto ai sussidi sono detratte le tasse di
-iscrizione e le entrate provenienti dai servizi. Non sono riconosciuti gli ammortamenti sugli investimenti che sono stati parzialmente finanziati con sussidi non rimborsabili.
-2 Il computo degli investimenti edilizi è effettuato, per principio, secondo le direttive
-per il calcolo dei sussidi edilizi della Confederazione (direttive di calcolo).
-3 Il dipartimento può stabilire che le spese amministrative non superino una deter-
+Sussidi per il perfezionamento
 
-minata quota delle spese di esercizio globali.
+1 Il Dipartimento fissa annualmente l’importo destinato a sussidiare il perfeziona-
+
+mento. Il sussidio copre al massimo il 20 per cento dei costi d’esercizio della scuola
+universitaria professionale nell’ambito dell’insegnamento.
 
 7
 8
+9
 
 6
 
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1358).
 Rubrica abrogata dal n. I dell’O del 24 apr. 2002 (RU 2002 1358).
+Originario avanti l'art.17. Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal
+1° gen. 2003 (RU 2002 1358).
 
 Scuole universitarie professionali – O
 
 414.711
 
-Sezione 2: Procedura di assegnazione dei sussidi
-(art. 19 cpv. 2 LSUP)
+2 L’importo è ripartito tra le scuole universitarie professionali in funzione degli attestati di corso postdiploma rilasciati nell’anno precedente.
 
-Art. 17
+Sezione 3:10 Sussidi d’esercizio per la ricerca applicata e per lo sviluppo
+(art. 18 cpv. 1 e art. 19 LSUP)
 
-Domande di sussidi federali
+Art. 16b
+1 Il Dipartimento fissa ogni anno l’importo dei sussidi d’esercizio per la ricerca
+applicata e lo sviluppo.
+2 I sussidi accordati alle scuole universitarie professionali sono calcolati nel modo
 
-Le domande di sussidi federali e per l’autorizzazione di progetti d’investimento sono
-presentate al Cantone di sede, a destinazione dell’Ufficio della formazione professionale e della tecnologia9 (ufficio federale).
-Art. 18
+seguente:
+a.
 
-Domande di sussidi per le spese di esercizio
+il 60 per cento dell’importo del sussidio è ripartito in funzione delle attività
+d’insegnamento, di ricerca applicata e di sviluppo. Sono prese in considerazione nel calcolo soltanto le persone la cui attività in questi campi equivale
+ad almeno il 50 per cento di un posto intero, per quanto esse dedichino
+l’equivalente di almeno il 20 per cento di un posto intero all’insegnamento e
+almeno la stessa parte alla ricerca applicata e altrettanto allo sviluppo. Il sussidio è accordato alla scuola universitaria professionale in funzione della
+percentuale di posti in rapporto all’ammontare totale destinato all’insegnamento, alla ricerca applicata e allo sviluppo;
 
-Il dipartimento disciplina la procedura concernente la concessione di sussidi per le
-spese di esercizio. Esso può esigere che le scuole universitarie professionali sottopongano il loro preventivo all’ufficio federale per approvazione.
-Art. 19
+b.
 
-Domande di sussidi per gli investimenti
+il 40 per cento dell’importo del sussidio è ripartito in funzione dei fondi
+apportati da terzi. Il sussidio è accordato alla scuola universitaria professionale in funzione della sua quota nell’ammontare totale dei fondi apportati da
+terzi.
 
-1 La domanda indica lo scopo e le caratteristiche del progetto, gli utenti, i bisogni,
+Sezione 4:11
+Sussidi per i costi d’esercizio delle misure di qualificazione per
+lo sviluppo di competenze in materia di ricerca e di perfezionamento
+(art. 18 cpv. 1 e art. 19 LSUP)
 
-l’adempimento delle esigenze relative alla cooperazione fra scuole universitarie, la
-spesa prevista e il finanziamento.
-2 Le domande per gli investimenti che non superano 300 000 franchi devono essere
+Art. 16c
+1 Il Dipartimento destina al massimo il 5 per cento dei crediti autorizzati a misure di
 
-inoltrate con le domande di sussidi per le spese di esercizio.
-3 Se chiede un sussidio per il materiale didattico giusta l’articolo 15 capoverso 2 let-
+qualificazione volte a sviluppare competenze in materia di ricerca e di perfezionamento.
+2 Sono segnatamente considerate misure di qualificazione:
 
-tera b e le spese globali superano 3 milioni di franchi, la scuola universitaria professionale sottopone la documentazione all’ufficio federale indicando le spese annuali
-prevedibili. L’ufficio federale decide in base al parere espresso dalla Commissione
-federale delle scuole universitarie professionali e trasmette al richiedente una decisione formale.
-4 Se chiede un sussidio per un investimento edilizio le cui spese prevedibili superano
+10
+11
 
-10 milioni di franchi, la scuola universitaria professionale sottopone all’ufficio federale, prima dell’elaborazione dei piani, il programma di progettazione degli spazi per
-l’esame preliminare, indicando le spese annuali prevedibili. In base al risultato dell’esame preliminare e al parere espresso dalla Commissione federale delle scuole
-universitarie professionali, l’ufficio federale invita la scuola universitaria professionale a presentare il progetto preliminare, il programma di progettazione degli spazi e
-il preventivo. I sussidi federali sono assegnati in base al progetto di costruzione.
-5 Se gli investimenti edilizi non superano 10 milioni di franchi, il programma di pro-
+a.
 
-gettazione degli spazi è presentato all’ufficio federale per approvazione prima dell’elaborazione dei piani. Se l’approvazione è accordata, all’ufficio federale sono sottoposti il progetto di costruzione, il programma di progettazione degli spazi, la descrizione e il preventivo.
-6 Con la domanda, la scuola universitaria professionale presenta l’accordo di massima
-dell’organo responsabile per l’assunzione della propria quota finanziaria. Essa fornisce
-inoltre la prova che a livello nazionale non vi sono più infrastrutture disponibili.
+l’elaborazione di misure di perfezionamento didattico e metodologico destinate agli insegnanti;
 
-9
+b.
 
-Nuova espressione giusta l’art. 24 cpv.1 lett. d dell’O del 22 giu. 1998, in vigore dal
-1° ago. 1998 (RU 1998 1822).
+la promozione delle nuove leve accademiche.
+
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
 
 7
 
 414.711
 
-Art. 20
+Scuola universitaria
+
+3 I sussidi sono calcolati in base ai costi d’esercizio di questo campo secondo l’articolo 15 capoverso 1.
+4 I sussidi ammontano al 50 per cento al massimo dei costi d’esercizio computabili.
+
+Sezione 5:12
+Sussidi ai costi d’esercizio per la locazione di oggetti appartenenti
+a terzi
+(art. 18 cpv. 1 e art. 19 LSUP)
+
+Art. 16d
+1 Possono essere versati sussidi di esercizio per la locazione di locali e di edifici
+appartenenti a terzi, per quanto detti locali ed edifici non siano già stati cofinanziati
+come investimenti immobiliari.
+2 Il calcolo è effettuato per m2 di superficie utile (forfait per unità di superficie) in
+base al contratto di locazione, senza tener conto del terreno. Secondo il caso, i costi
+determinanti per il calcolo del sussidio possono essere limitati dal forfait per unità di
+superficie.
+3 L’Ufficio federale emana direttive sulla procedura di presentazione delle domande,
+di calcolo e di pagamento.
+
+Sezione 6: Sussidi per gli investimenti13
+(art. 18 cpv. 1 e art. 19 LSUP)
+
+Art. 1714
+
+Condizioni
+
+1 Danno diritto a un sussidio per gli investimenti i progetti di costruzione unitari,
+
+chiaramente delimitati nel tempo e nello spazio, che non eccedono 300 000 franchi.
+2 Sono considerati progetti di costruzione l’acquisizione, la costruzione e la trasfor-
+
+mazione di edifici, comprese le loro prime attrezzature.
+Art. 1815
+
+Importo del sussidio
+
+1 Il sussidio è di massima calcolato in modo forfettario in base al programma dei
+
+locali approvato (forfait per unità di superficie). Il Dipartimento stabilisce i criteri di
+calcolo.
+
+12
+13
+14
+15
+
+8
+
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
+(RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
+(RU 2002 1358).
+
+Scuole universitarie professionali – O
+
+414.711
+
+2 L’Ufficio federale può eccezionalmente calcolare l’importo del sussidio fondandosi sui costi di costruzione computabili in base al progetto di costruzione e al preventivo dei costi.
+3 Emana direttive sulla procedura di presentazione delle domande, di calcolo e di
+
+pagamento. Di massima sono applicate le direttive per la determinazione dei sussidi
+federali per le costruzioni.
+
+Sezione 7: Procedura di concessione dei sussidi16
+(art. 19 cpv. 2 LSUP)
+
+Art. 1917
+
+Presentazione della domanda
+
+La domanda di sussidio è presentata all’Ufficio federale.
+Art. 2018
+
+Domanda di sussidio per gli investimenti
+
+1 La domanda di sussidio per gli investimenti deve contenere le indicazioni seguenti:
+
+a.
+
+lo scopo e le caratteristiche del progetto di investimento;
+
+b.
+
+gli utenti;
+
+c.
+
+i bisogni;
+
+d.
+
+la prova della collaborazione con altre scuole universitarie professionali;
+
+e.
+
+i costi e il finanziamento previsti.
+
+2 La scuola universitaria professionale che domanda un sussidio per un investimento
+
+edile i cui costi previsti ammontano a più di 10 milioni di franchi sottopone il programma dei locali all’Ufficio federale, prima dell’elaborazione dei piani, indicando
+le spese susseguenti prevedibili annue. Esaminata la domanda e sulla base della
+valutazione della Commissione federale delle scuole universitarie professionali,
+l’Ufficio federale invita la scuola universitaria professionale a sottoporgli, per
+approvazione, il progetto preliminare, il programma dei locali e la valutazione dei
+costi. L’assegnazione dei contributi federali si conforma al progetto di costruzione.
+3 Per gli investimenti edili non superiori a 10 milioni di franchi, la scuola universita-
+
+ria professionale presenta, per approvazione, il programma dei locali all’Ufficio
+federale prima dell’elaborazione dei piani. Se l’Ufficio federale l’approva, essa gli
+presenta il progetto edile, il programma dei locali, la descrizione del progetto e un
+preventivo.
+
+16
+17
+18
+
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
+(RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
+(RU 2002 1358).
+
+9
+
+414.711
 
 Scuola universitaria
 
-Consultazione degli organi competenti in materia di politica
-delle scuole universitarie e della ricerca
-(art. 24 cpv. 2 lett. b LSUP)
+4 La domanda deve essere accompagnata dall’attestazione scritta secondo cui l’or-
 
-1 Il Consiglio svizzero della scienza, il Consiglio svizzero delle scuole universitarie
+gano responsabile ha dato il suo consenso di principio di assumere la propria parte
+di finanziamento. Inoltre, la scuola universitaria professionale deve fornire la prova
+che non vi sono più infrastrutture disponibili a livello regionale.
+Art. 2119
 
-professionali, la Conferenza svizzera delle scuole universitarie e i servizi interessati
-della Confederazione sono consultati se un progetto d’investimento concerne questioni
-fondamentali relative alla politica della scienza, in particolare alla politica della ricerca
-o della tecnologia, o se sorgono problemi di coordinamento a livello nazionale.
-2 I suddetti organi competenti in materia di politica delle scuole universitarie e della
+Audizione di organi competenti in materia di politica delle scuole
+universitarie e di ricerca su progetti di investimento
+(art. 24 cpv. 3 LSUP)
 
-ricerca sono consultati di regola soltanto una volta per un progetto. Una seconda
-consultazione ha luogo se un progetto è stato modificato in maniera sostanziale.
-Art. 21
+1 Quando un progetto d’investimento solleva questioni fondamentali di politica della
 
-Pagamento dei sussidi
+scienza, segnatamente di politica della ricerca o di politica della tecnologia o quando
+ne risultano problemi di coordinamento a livello nazionale, sono sentiti i seguenti
+organi:
+a.
 
-1 I sussidi per le spese di esercizio inclusi i sussidi per gli investimenti che non su-
+la Commissione federale delle scuole universitarie professionali;
 
-perano 300 000 franchi sono versati sotto forma di acconti dopo che è stato presentato il preventivo annuale. Il pagamento finale avviene solo dopo che l’ufficio federale ha esaminato la contabilità d’esercizio approvata.
-2 Per gli investimenti, i pagamenti sono effettuati conformemente alla decisione di
+b.
 
-assegnazione.
+il Consiglio svizzero della scienza e della tecnologia;
+
+c.
+
+gli organi responsabili delle scuole universitarie professionali e i loro organi
+comuni;
+
+d.
+
+le direzioni delle scuole universitarie professionali;
+
+e.
+
+la Conferenza universitaria svizzera;
+
+f.
+
+i servizi interessati della Confederazione.
+
+2 Gli organi di cui nel capoverso 1 sono di regola sentiti una sola volta su un determinato progetto. Si tiene una seconda audizione se un progetto è stato essenzialmente modificato.
 
 Capitolo 3: Cicli di studio nel settore di competenza dei Cantoni
 (art. 20 LSUP)
 
 Art. 22
 Per l’assegnazione di aiuti finanziari a cicli di studio promossi dalla Confederazione
-secondo l’articolo 1 capoverso 3 LSUP, oltre ai criteri enunciati nell’articolo 20 capoverso 2 LSUP, occorre che il mandato degli istituti, le condizioni di ammissione al ciclo di studio e gli obiettivi di formazione siano paragonabili a quelli delle scuole universitarie professionali che rientrano nel settore di competenza della Confederazione.
+secondo l’articolo 1 capoverso 3 LSUP, oltre ai criteri enunciati nell’articolo 20 capoverso 2 LSUP, occorre che il mandato degli istituti, le condizioni di ammissione al
+ciclo di studio e gli obiettivi di formazione siano paragonabili a quelli delle scuole universitarie professionali che rientrano nel settore di competenza della Confederazione.
+
+19
+
+10
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
+(RU 2002 1358).
+
+Scuole universitarie professionali – O
+
+414.711
 
 Capitolo 4: Esecuzione
 Sezione 1: Commissione federale delle scuole universitarie professionali
@@ -536,13 +701,7 @@ composta di 20 membri al massimo. Vi sono rappresentati la Confederazione, i
 Cantoni, le cerchie economiche e scientifiche e le scuole universitarie professionali.
 2 Il Consiglio federale elegge il presidente e i membri per un periodo di quattro anni.
 
-8
-
-Scuole universitarie professionali – O
-
 Art. 24
-
-414.711
 
 Regolamento, funzionamento e segretariato
 (art. 24 cpv. 1 LSUP)
@@ -562,7 +721,7 @@ Art. 25
 3 Le domande sono presentate entro il termine stabilito dal dipartimento.
 
 Capitolo 5: Disposizioni finali
-Art. 2610
+Art. 2620
 
 Disposizioni transitorie
 (art. 25 cpv. 1 LSUP)
@@ -575,33 +734,33 @@ SSED o le persone che hanno ottenuto negli anni 1998, 1999 o 2000 il diploma
 della Scuola alberghiera di Losanna possono chiedere, dopo il riconoscimento dei
 primo diploma di scuola universitaria professionale, il corrispondente titolo di
 scuola universitaria professionale, nella misura in cui possano dimostrare di aver
+20
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1358).
+
+11
+
+414.711
+
+Scuola universitaria
+
 svolto per almeno cinque anni un’attività professionale riconosciuta o di aver frequentato un corso postdiploma a livello universitario. Il Dipartimento disciplina i
 particolari.
 2 Le persone che hanno ottenuto il titolo protetto di «Gestalter FH/Gestalterin FH»
 sono autorizzate a usare il titolo protetto di «designer SUP».
 3 Le persone che hanno ottenuto il titolo protetto di «designer SUP, specializzato in
 
-conservazione e restaurazione» sono autorizzate a usare il titolo di «conservatore restauratore SUP».
-
-10
-
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002
-1358).
-
-9
-
-414.711
-
+conservazione e restaurazione» sono autorizzate a usare il titolo di «conservatore
+restauratore SUP».
 Art. 27
-
-Scuola universitaria
 
 Entrata in vigore
 (art. 25 cpv. 1 LSUP)
 
 La presente ordinanza entra in vigore il 1° ottobre 1996.
 
-10
+12
 
 Scuole universitarie professionali – O
 
@@ -613,8 +772,9 @@ Allegato
 Obiettivi fissati dalla Confederazione per la fase d’istituzione
 (1996–2003)
 Gli obiettivi fissati dal Consiglio federale servono a definire l’evoluzione, su scala
-nazionale, delle scuole universitarie professionali conformemente all’articolo 1 capoverso 1 LSUP per quanto concerne il loro mandato, i settori di specializzazione in
-materia di formazione e di ricerca e la politica regionale e della ricerca.
+nazionale, delle scuole universitarie professionali conformemente all’articolo 1
+capoverso 1 LSUP per quanto concerne il loro mandato, i settori di specializzazione
+in materia di formazione e di ricerca e la politica regionale e della ricerca.
 1.
 
 In Svizzera sono istituite circa dieci scuole universitarie professionali che
@@ -632,7 +792,8 @@ sovraregionale.
 
 4.
 
-Nel determinare i settori di specializzazione in materia di formazione e di ricerca occorre badare che l’offerta in materia di formazione sia ripartita in
+Nel determinare i settori di specializzazione in materia di formazione e di
+ricerca occorre badare che l’offerta in materia di formazione sia ripartita in
 modo equo fra tutte le parti del Paese e tutte le regioni linguistiche.
 
 5.
@@ -662,17 +823,20 @@ studio nei settori di formazione menzionati nel punto 6.
 
 L’istituzione di settori di specializzazione tiene conto degli obiettivi fissati
 dalla Confederazione in materia di politica delle scuole universitarie e della
-ricerca per il periodo 2000-2003.
+ricerca per il periodo 2000–2003.
 
-11
+13
 
 414.711
 
+9.
+
 Scuola universitaria
 
-9. L’offerta in materia di attività di perfezionamento professionale (corsi postdiploma e studi postdiploma) continuerà ad essere ampliata.
+L’offerta in materia di attività di perfezionamento professionale (corsi postdiploma e studi postdiploma) continuerà ad essere ampliata.
+
 10. Le scuole universitarie professionali istituiscono centri di trasferimento che
 propongono servizi e offrono consulenza all’economia. Gli organi responsabili provvedono a offrire condizioni quadro favorevoli in vista della negoziazione di contratti.
 11. Le scuole universitarie professionali adottano provvedimenti volti a promuovere la parità dei sessi e ad aumentare la quota delle donne.
 
-12
+14
