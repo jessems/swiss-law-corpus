@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20010101-fr-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20010201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20010201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -553,8 +553,7 @@ italiques gras
 
 Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999 (RO 1999 3628). Mise à jour selon
 le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II al. 1 de l’O du 1er nov. 2000
-(RO 2000 2838), le ch. I des O de l’OFAG du 20 déc. 2000 (RO 2001 18) et du 26 janv.
-2001 (RO 2001 306).
+(RO 2000 2838), le ch. I de l'O de l’OFAG du 26 janv. 2001 (RO 2001 306).
 
 10
 
@@ -6470,7 +6469,7 @@ Mise à jour selon l’art. 8 de l’O de l’OFAG du 30 mars 1999 concernant l�
 beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch. I de l’O
 du DFE du 14 fév. 2000 (RO 2000 620), des O de l’OFAG du 18 sept. 2000 (RO 2000
 2378), du 17 oct. 2000 (RO 2000 2580), le ch. II al. 2 de l’O du 1er nov. 2000 (RO 2000
-2838), le ch. I de l’O de l’OFAG du 6 nov. 2000 (RO 2000 2926) et le ch. I al. 2 de l'O
+2838), le ch. I de l’O de l’OFAG du 6 nov. 2000 (RO 2000 2926) et le ch. I al. 2 de l’O
 du 10 janv. 2001 (RO 2001 299).
 
 50
