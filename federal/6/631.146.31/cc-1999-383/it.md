@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030101-it-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 21 gennaio 2003)
+del 20 settembre 1999 (Stato 18 marzo 2003)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -222,8 +222,8 @@ del 29 ott. 2001 (RU 2001 2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 20
 27 mar. 2002 (RU 2002 568), del 29 mag. 2002 (RU 2002 1472), del 31 mag. 2002
 (RU 2002 1473 1475), del 27 giu. 2002 (RU 2002 1768), del 28 giu. 2002 (RU 2002
 1927), del 20 ago. 2002 (RU 2002 2711), del 13 set. 2002 (RU 2002 3000), del 30 set.
-2002 (RU 2002 3173), del 30 ott. 2002 (RU 2002 3479) e del 31 dic. 2002
-(RU 2003 135).
+2002 (RU 2002 3173), del 30 ott. 2002 (RU 2002 3479), del 31 dic. 2002
+(RU 2003 135) e del 28 feb. 2003 (RU 2003 467).
 
 3
 
@@ -925,7 +925,7 @@ umana, senza residui
 per il foraggiamento
 per usi tecnici
 
-17.40
+19.80
 
 per l’alimentazione
 umana, ma non per la

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030101-de-pdf-a.pdf"
+version: "2003-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 21. Januar 2003)
+vom 20. September 1999 (Stand am 18. März 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -218,7 +218,8 @@ Ziff. I der V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 200
 (AS 2002 1472), vom 31. Mai 2002 (AS 2002 1473 1475), vom 27. Juni 2002 (AS 2002
 1768), vom 28. Juni 2002 (AS 2002 1927), vom 20. Aug. 2002 (AS 2002 2711), vom
 13. Sept. 2002 (AS 2002 3000), vom 30. Sept. 2002 (AS 2002 3173), vom 30. Okt. 2002
-(AS 2002 3479) und vom 31. Dez. 2002 (AS 2003 135).
+(AS 2002 3479), vom 31. Dez. 2002 (AS 2003 135) und vom 28. Febr. 2003 (AS 2003
+467).
 
 3
 
@@ -883,7 +884,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-17.40
+19.80
 10.—
 10.—
 10.—
