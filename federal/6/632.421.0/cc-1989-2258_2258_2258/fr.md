@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/2258_2258_2258"
 title: "Ordonnance du 18 octobre 1989 sur les droits de douane applicables aux marchandises dans le trafic avec l'AELE et les CE (Ordonnance sur le libre-échange)"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2258_2258_2258/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2258_2258_2258-20000401-fr-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2258_2258_2258/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2258_2258_2258-20010701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,36 +17,30 @@ et les CE1
 632.421.0
 
 (Ordonnance sur le libre échange)
-du 18 octobre 1989 (Etat le 25 avril 2000)
+du 18 octobre 1989 (Etat le 26 juin 2001)
 
 Le Conseil fédéral suisse,
-vu les articles 3 à 5, 7 et 11 de l'accord du 22 juillet 19722 entre la Confédération
-suisse et la Communauté économique européenne;
-vu les articles 3 à 6 et 8 de la convention du 4 janvier 19603 instituant l'Association
-européenne de libre-échange;
+vu les art. 3 à 5, 7 et 11 de l’accord du 22 juillet 19722 entre la Confédération suisse
+et la Communauté économique européenne;
+vu les art. 3 à 6 et 8 de la convention du 4 janvier 19603 instituant l’Association européenne de libre-échange;
 en application des protocoles additionnels4 aux accords du 22 juillet 1972 entre la
 Confédération suisse et la Communauté économique européenne5 ainsi que les Etats
-membres de la Communauté européenne du charbon et de l'acier6;
-en application de l'échange de lettres du 14 juillet 19867 entre la Suisse et la
-Commission des CE concernant les adaptations des accords agricoles existants et
-les concessions réciproques sur certains produits agricoles;
-vu l'article 3 de la loi fédérale du 25 juin 19828 sur les mesures économiques
-extérieures;
-vu les articles 4, 5 et 10 de la loi sur le tarif des douanes9,10
+membres de la Communauté européenne du charbon et de l’acier6;
+en application de l’échange de lettres du 14 juillet 19867 entre la Suisse et la Commission des CE concernant les adaptations des accords agricoles existants et les concessions réciproques sur certains produits agricoles;
+vu l’art. 3 de la loi fédérale du 25 juin 19828 sur les mesures économiques extérieures;
+vu les art. 4, 5 et 10 de la loi fédérale du 9 octobre 1986 sur le tarif des douanes9,10
 arrête:
 
 Art. 1
 
-Droits de douane à l'importation
+Droits de douane à l’importation
 
 1 Les marchandises provenant des Communautés européennes, qui bénéficient du
 
-régime préférentiel au sens de l'article 3, chiffre 2, de l'accord du 22 juillet 197211
-entre la Suisse et la Communauté économique européenne ou au sens de l'article 2,
-chiffre 2, de l'accord du 22 juillet 197212 entre la Suisse et les Etats membres de la
-Communauté européenne du charbon et de l'acier, sont passibles des taux des droits
-de douane indiqués dans la colonne «Taux pour les produits CE» de l'annexe 1 à la
-présente ordonnance.
+régime préférentiel au sens de l’art. 3, ch. 2, de l’accord du 22 juillet 197211 entre la
+Suisse et la Communauté économique européenne ou au sens de l’art. 2, ch. 2, de
+l’accord du 22 juillet 197212 entre la Suisse et les Etats membres de la Communauté
+européenne du charbon et de l’acier, sont passibles des taux des droits de douane
 
 RO 1989 2258
 1
@@ -80,12 +74,14 @@ RS 0.632.402
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-2 Les marchandises des Etats membres de l'Association européenne de libre-échange
-bénéficiant du régime préférentiel au sens de l'article 4 de la convention du 4 janvier
-196013 instituant l'Association européenne de libre-échange sont grevées de droits
-de douane selon les taux indiqués dans la colonne «Taux pour les produits AELE»
-de l'annexe 1 à la présente ordonnance.
+indiqués dans la colonne «Taux pour les produits CE» de l’annexe 1 à la présente
+ordonnance.
+2 Les marchandises des Etats membres de l’Association européenne de libre-échange
 
+bénéficiant du régime préférentiel au sens de l’art. 4 de la convention du 4 janvier
+196013 instituant l’Association européenne de libre-échange sont grevées de droits
+de douane selon les taux indiqués dans la colonne «Taux pour les produits AELE»
+de l’annexe 1 à la présente ordonnance.
 3 Les
 
 marchandises pour l’alimentation des animaux sont grevées des droits de
@@ -93,37 +89,35 @@ douane au taux normal, déduction faite du taux préférentiel figurant à l’a
 la présente ordonnance.14
 Art. 2
 
-Droits de douane à l'exportation
+Droits de douane à l’exportation
 
 1 Les marchandises exportées dans la Communauté économique européenne pour
 
-être utilisées dans la Communauté même, dans les Etats membres de l'AELE ou dans
-d'autres Etats avec lesquels ont été conclus des accords de libre-échange, qui
-bénéficient du régime préférentiel au sens de l'article 7 de l'accord du 22 juillet
-197215 entre la Confédération suisse et la Communauté économique européenne,
-sont passibles de droits de douane selon les taux indiqués dans la colonne «Taux
-pour les produits CE» de l'annexe 2.16
-2 Les marchandises exportées dans les Etats membres de l'Association européenne
+être utilisées dans la Communauté même, dans les Etats membres de l’AELE ou
+dans d’autres Etats avec lesquels ont été conclus des accords de libre-échange, qui
+bénéficient du régime préférentiel au sens de l’art. 7 de l’accord du 22 juillet 197215
+entre la Confédération suisse et la Communauté économique européenne, sont passibles de droits de douane selon les taux indiqués dans la colonne «Taux pour les
+produits CE» de l’annexe 2.16
+2 Les marchandises exportées dans les Etats membres de l’Association européenne
 
 de libre-échange pour être utilisées dans ces Etats mêmes, qui bénéficient du régime
-préférentiel au sens de l'article 8 de la convention du 4 janvier 196017 instituant l'Association européenne de libre-échange, sont passibles de droits de douane selon les
-taux indiqués dans la colonne «Taux pour les produits AELE» de l'annexe 2 à la
+préférentiel au sens de l’art. 8 de la convention du 4 janvier 196017 instituant l’Association européenne de libre-échange, sont passibles de droits de douane selon les
+taux indiqués dans la colonne «Taux pour les produits AELE» de l’annexe 2 à la
 présente ordonnance.
 Art. 318
 
-Mesures de protection à l'exportation
+Mesures de protection à l’exportation
 
 1 En accord avec le Département fédéral des finances, le Département fédéral de
 
-l'économie19 peut suspendre l'application des taux préférentiels de l'annexe 2 ou
-subordonner l'exportation de marchandises à certaines conditions ou charges, afin
-d'empêcher d'éluder, par la réexportation vers des Etats non membres de la Communauté économique européenne ou de l'Association européenne de libre-échange ou
-avec lesquels aucun accord de libre-échange n'a été conclu, les droits de douane du
-tarif suisse d'exportation applicables à ces Etats.
+l’économie19 peut suspendre l’application des taux préférentiels de l’annexe 2 ou
+subordonner l’exportation de marchandises à certaines conditions ou charges, afin
+d’empêcher d’éluder, par la réexportation vers des Etats non membres de la Communauté économique européenne ou de l’Association européenne de libre-échange ou
+avec lesquels aucun accord de libre-échange n’a été conclu, les droits de douane du
+tarif suisse d’exportation applicables à ces Etats.
 2 La suspension des taux préférentiels ou les autres mesures prises en vertu du 1er
 
 alinéa seront supprimées dès que les circonstances le permettront.
-
 13
 14
 15
@@ -135,8 +129,8 @@ alinéa seront supprimées dès que les circonstances le permettront.
 2
 
 RS 0.632.31
-Introduit par le ch. I de l’O du 26 mai 1999, en vigueur depuis le 1er juillet 1999 (RO
-1999 1720).
+Introduit par le ch. I de l’O du 26 mai 1999, en vigueur depuis le 1er juillet 1999
+(RO 1999 1720).
 RS 0.632.401
 Nouvelle teneur selon l’art. 5 ch. 2 de l’O du 24 juin 1992 [RO 1992 1315].
 RS 0.632.31
@@ -150,18 +144,18 @@ Art. 420
 
 632.421.0
 
-Dispositions relatives à l'origine
+Dispositions relatives à l’origine
 
 Les taux des droits de douane figurant dans les annexes à la présente ordonnance ne
-s'appliquent qu'aux marchandises qui satisfont aux dispositions relatives à l'origine
-fixées au protocole n° 321 de l'accord entre la Suisse et la Communauté économique
-européenne ou à l'annexe B de la convention du 4 janvier 196022 instituant l'Association européenne de libre-échange.
+s’appliquent qu’aux marchandises qui satisfont aux dispositions relatives à l’origine
+fixées au protocole no 321 de l’accord entre la Suisse et la Communauté économique
+européenne ou à l’annexe B de la convention du 4 janvier 196022 instituant l’Association européenne de libre-échange.
 Art. 4a23
 
 Modification de la présente ordonnance
 
-Le Département fédéral de l'économie est habilité à modifier les annexes dans la
-mesure où cette compétence ressort d'une loi ou d'une ordonnance.
+Le Département fédéral de l’économie est habilité à modifier les annexes dans la
+mesure où cette compétence ressort d’une loi ou d’une ordonnance.
 Art. 5
 
 Dispositions finales
@@ -170,12 +164,12 @@ Dispositions finales
 
 1.
 
-L'ordonnance du 28 mars 197324 sur les droits de douane applicables aux
-marchandises provenant de l'AELE et des CE;
+L’ordonnance du 28 mars 197324 sur les droits de douane applicables aux
+marchandises provenant de l’AELE et des CE;
 
 2.
 
-L'ordonnance n° 5 du 27 avril 196225 concernant l'Association européenne
+L’ordonnance no 5 du 27 avril 196225 concernant l’Association européenne
 de libre-échange.
 
 2 La présente ordonnance entre en vigueur le 1er janvier 1990.
@@ -206,24 +200,106 @@ Annexe 126
 
 4
 
-Cette annexe n'est pas publiée au RS. Pour sa teneur, voir RO 1995 2731 4322 4932 art.3
-ch. 9, 5215 ch. II al. 1, 5453, 1996 1673 ch. II al. 1 1974 2683, 1997 209 900 1545 2150,
-1998 106 857 1592 art. 3 1758 2630 2833, 1999 314 art. 6 592 687 749 1514 art. 3 1720
-ch. II al. 1 1770, 2000 1018; RS 641.511 annexe ch. 3. Les taux qui y sont mentionnés
-figurent également dans le tarif des douanes suisses qui peut être obtenu auprès de la
-Direction générale des douanes, 3003 Berne.
-
-Ordonnance sur le libre-échange
+Cette annexe n’est pas publiée au RS. Pour sa teneur, voir RO 1995 2731 4322 4932
+art.3 ch. 9, 5215 ch. II al. 1, 5453, 1996 1673 ch. II al. 1 1974 2683, 1997 209 900 1545
+2150, 1998 106 857 1592 art. 3 1758 2630 2833, 1999 314 art. 6 592 687 749 1514
+art. 3 1720 ch. II al. 1 1770, 2000 1018, 2001 1577; RS 641.511 annexe ch. 3. Les taux
+qui y sont mentionnés figurent également dans le tarif des douanes suisses qui peut être
+obtenu auprès de la Direction générale des douanes, 3003 Berne.
 
 632.421.0
 
+Ordonnance sur le libre-échange
+
 Annexe 227
+(art. 2)
+No du tarif d’exportation28
+
+2
+3
+5
+6
+7
+8
+35
+36
 
 27
+28
 
-Cette annexe n'est pas publiée au RS. Pour sa teneur, voir RO 1995 2731. Les taux qui y
-sont mentionnés figurent également dans le tarif des douanes suisses qui peut être obtenu
-auprès de la Direction générale des douanes, 3003 Berne.
+Taux
+
+No du tarif d’exportation
+
+Taux
+
+CE
+
+AELE
+
+CE
+
+AELE
+
+Fr. par
+100 kg brut
+
+Fr. par
+100 kg brut
+
+Fr. par
+100 kg brut
+
+Fr. par
+100 kg brut
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+37
+38
+41
+42
+43
+44
+45
+46
+
+Nouvelle teneur selon le ch. II de l’O du 27 juin 1995 (RO 1995 2731).
+RS 632.10 annexe
 
 5
 
@@ -231,12 +307,12 @@ auprès de la Direction générale des douanes, 3003 Berne.
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
-Annexe 328
+Annexe 329
 (art. 1, al. 3)
 No du tarif
 
 Droit de douane préférentiel en fr. par 100 kg brut
-pour les États CE
+pour les Etats CE
 applicable
 
 1515.6010
@@ -260,11 +336,11 @@ applicable
 39
 61
 
-28
+29
 
 6
 
-pour les États AELE
+pour les Etats AELE
 Tarif normal moins
 
 applicable
@@ -310,5 +386,5 @@ ex 1516.2010 huile de ricin hydrogénée (résine opal) = fr. 35.–, autres = T
 ex 1518.0098 linoxyne = exempt, autres = TN
 ex 3505.1010 amidons estérifiés ou éthérifiés = fr. 6.–, autres = fr. 1.20
 
-Introduite par le ch. II al. 2 de l'O du 26 mai 1999, en vigueur depuis le 1er juillet 1999
+Introduite par le ch. II al. 2 de l’O du 26 mai 1999, en vigueur depuis le 1er juillet 1999
 (RO 1999 1720).
