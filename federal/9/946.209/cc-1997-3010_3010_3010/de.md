@@ -4,8 +4,8 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Verordnung vom 8. Dezember 1997 über Massnahmen gegenüber Sierra Leone"
 lang: "de"
-version: "2003-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20031016/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20031016-de-pdf-a.pdf"
+version: "2004-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20040407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20040407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ Verordnung
 
 946.209
 
-vom 8. Dezember 1997 (Stand am 28. Oktober 2003)
+vom 8. Dezember 1997 (Stand am 6. April 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
 über die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG),2
 verordnet:
-
 Art. 13
 
 Warenverkauf und Warenausfuhr
@@ -79,11 +78,12 @@ Art. 3
 
 Einreise und Durchreise
 
-1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz ist den in An-
+1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz ist den in
 
-hang 2 aufgeführten natürlichen Personen untersagt.8
-2 Das Bundesamt für Zuwanderung, Integration und Auswanderung9 kann Ausnahmen gewähren aus erwiesenen humanitären Gründen oder zum Zwecke der Wiedereinsetzung der demokratisch gewählten Regierung und der Rückkehr zur Verfassungsordnung Sierra Leones.
+Anhang 2 aufgeführten natürlichen Personen untersagt.8
+2 Das Bundesamt für Zuwanderung, Integration und Auswanderung9 kann Ausnah-
 
+men gewähren aus erwiesenen humanitären Gründen oder zum Zwecke der Wiedereinsetzung der demokratisch gewählten Regierung und der Rückkehr zur Verfassungsordnung Sierra Leones.
 Art. 3a10
 
 Kontrolle
@@ -174,8 +174,7 @@ Bo-Waterside und Koindu von der Republik Liberia her
 
 –
 
-internationaler Flughafen von Lungi, Lungi, und Seehafen Quai Reine
-Elisabeth II, Cline Town, Freetown (Sierra Leone)
+internationaler Flughafen von Lungi, Lungi, und Seehafen Quai Reine Elisabeth II, Cline Town, Freetown (Sierra Leone)
 
 Eingefügt durch Ziff. I der V vom 20. März 2000 (AS 2000 1118).
 
@@ -194,21 +193,23 @@ Name
 Title
 
 ADAMS, George/Sergeant
-Arrested
 BANGURA, Kandeh Sorie-Sebba/Mr.
 BANGURA, K./Sergeant
 BANGURA, Momoh/Corporal
 BOB-LAHAI, Hector/Lance Corporal
-BOKARIE, Sam/Colonel, aka Comman- Revolutionary United Front (RUF)
-der Moskita
 BRIMA, Alex Tamba/Staff Sergeant
+
+Arrested
+
+CATER-TARAWALLIE, J.B./Major
+COLLINS, Eldred/Lieutenant
+
 Principal Liaison Officer II, Works and
 Labour, Sierra Tel, Customs and Excise,
 SALPOST
-CATER-TARAWALLIE, J.B./Major
-COLLINS, Eldred/Lieutenant
 Secretary of State, Works, Energy &
 Power (RUF, Liberian)
+
 CONTEH, Franklyn/Warrant Officer II
 KABIA, Moses/Staff Sergeant
 Chief Security Officer
@@ -232,14 +233,14 @@ Member of the People’s Army Leadership
 MASSAQUOI, Gibril/Colonel
 Arrested
 MUNU, Abdulai Michael/Mr.
-SANKOH, Foday Sayabana/Corporal
-Deputy Chairman of the Supreme Council
-of AFRC, Deputy Head of State and
-Deputy Commander-in-Chief
 SANKOH, Haroun S./Mr.
+SESAY, Abdul M./Lance Corporal
+SESAY, Ibrahim D./Lance Corporal
+SESAY, Issa H./Colonel
 18
 
-Eingefügt durch Ziff. II der V vom 15. Okt. 2003 (AS 2003 3767).
+Eingefügt durch Ziff. II der V vom 15. Okt. 2003 (AS 2003 3767). Fassung gemäss Ziff. I
+der V des EVD vom 31. März 2004 (AS 2004 1785).
 
 5
 
@@ -247,9 +248,6 @@ Eingefügt durch Ziff. II der V vom 15. Okt. 2003 (AS 2003 3767).
 
 Name
 
-SESAY, Abdul M./Lance Corporal
-SESAY, Ibrahim D./Lance Corporal
-SESAY, Issa H./Colonel
 TURAY, Sulaiman/Sergeant
 WOMANDIA, Lawrence S./Captain
 
@@ -274,8 +272,7 @@ International Cooperation
 Secretary of State, Religious Affairs
 Secretary of State, Information, Tourism
 and Cultural Affairs
-Secretary of State,
-Development & Economic Planning
+Secretary of State, Development & Economic Planning
 Secretary of State, Northern Region
 Secretary of State, Education
 
@@ -297,22 +294,26 @@ Attorney General & Secretary of State,
 Judicial Matters
 MANSARAY, A.Y.K./Captain
 Secretary of State, Eastern Region
-OSHO-WILLIAMS, Cecil Akindele/Mr. Secretary of State,
-Transport & Communications
+OSHO-WILLIAMS, Cecil Akindele/Mr. Secretary of State, Transport & Communications
 SESAY, UmaruDin/Mr.
 Secretary of State, Recreational Sports
 THOMAS, Paul/Captain
 Secretary of State, Marine Resources
 
 Others
+Name
+
+Title
+
 KAMARA, Allieu Badara/Mr.
+
+Under-Secretary of State, Information &
+Spokesman
+Under-Secretary of State, Foreign Affairs
+& International Cooperation
+Acting Director of Information
+
 TURAY, Gabriel/Major
 MILTON, John E./Major
 
 6
-
-Under-Secretary of State,
-Information & Spokesman
-Under-Secretary of State, Foreign Affairs
-& International Cooperation
-Acting Director of Information
