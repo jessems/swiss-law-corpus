@@ -1,0 +1,62 @@
+---
+jurisdiction: "GR"
+number: "500.330"
+title: "Verordnung über die öffentlichen Bäder und Whirlpools --> 507.210"
+lang: "it"
+version: "1998-12-01"
+source: "https://www.lexfind.ch/tolv/45728/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8537"
+format: "pdf"
+---
+
+500.330 Ordinanza sui bagni pubblici e whirlpool
+emanata dal Governo il 27 ottobre 1998
+ai sensi dell'art. 5 della legge sull'igiene pubblica del Cantone dei Grigioni del 2 dicembre 1984 1
+Art.
+
+1
+
+Obbligo di permesso
+
+1 Per l'esercizio di bagni pubblici e whirlpool è necessario un permesso rilasciato dal dipartimento competente.
+2 Se l'esercizio di un bagno pubblico o di un pool non soddisfa le prescrizioni della presente ordinanza, il dipartimento
+
+può disporre una sospensione dell'esercizio.
+Art.
+
+2
+
+Requisiti
+
+I bagni e i whirlpool devono ottemperare, in materia di igiene e di qualità dell'acqua, alla norma 385/1 della Società
+svizzera degli ingegneri e degli architetti (SIA).
+Art.
+
+3
+
+Autocontrollo
+
+Tramite l'autocontrollo va garantito che durante l'esercizio i bagni e i whirlpool soddisfino i requisiti della presente
+ordinanza.
+Art.
+
+4
+
+Autorità degli organi di controllo
+
+Le persone incaricate dal dipartimento (organi di controllo) sono autorizzate, in ogni momento, ovunque e senza
+preavviso o previo accordo, ad effettuare controlli nonché prelevare mezzi di prova. A tale scopo gli organi di controllo
+possono visionare i locali commerciali e tecnici nonché la documentazione relativa.
+Art.
+
+5
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1o dicembre 1998.
+2 A tale data viene abrogata l'ordinanza sui bagni pubblici del 22 novembre 1976.
+
+Note finali
+1
+
+CSC 500.000
