@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Ordonnance du 21 octobre 1987 concernant l'encouragement de la gymnastique et des sports (Ordonnance sur l'encouragement des sports)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20030101-fr-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20041201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et des sports
 415.01
 
 (Ordonnance sur l’encouragement des sports)1
-du 21 octobre 1987 (Etat le 17 décembre 2002)
+du 21 octobre 1987 (Etat le 23 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 2, de la loi fédérale du 17 mars 19722 encourageant la gymnastique et
@@ -39,12 +39,16 @@ Principe
 
 du niveau de développement des élèves, de promouvoir à la fois leurs qualités de
 coordination, leur condition physique et leurs compétences sociales.
-3 Les cantons veillent à ce que l’enseignement de l’éducation physique
+3 Les
+
+cantons veillent à ce que l’enseignement de l’éducation physique
 s’accompagne d’activités sportives complémentaires sous forme de journées sportives, de camps de sport ou de semaines hors cadre consacrées au thème du sport.
-4 L’enseignement de l’éducation physique est fondé sur un plan d’études cadre
-édicté par le Département fédéral de la défense, de la protection de la population et
-des sports (département). Les cantons seront consultés avant la publication de ce
-plan d’études cadre. Il sera tenu compte de leur avis.
+
+4 L’enseignement de l’éducation physique est fondé sur un plan d’études cadre édicté
+
+par le Département fédéral de la défense, de la protection de la population et des
+sports (département). Les cantons seront consultés avant la publication de ce plan
+d’études cadre. Il sera tenu compte de leur avis.
 
 RO 1987 1703
 1
@@ -59,7 +63,6 @@ Nouvelle teneur selon le ch. I de l’O du 25 sept. 2000, en vigueur depuis le 1
 1
 
 415.01
-
 Art. 1a4
 
 Gymnastique et sports
@@ -70,7 +73,9 @@ Prise en compte d’activités sportives complémentaires
 
 activités sportives complémentaires peuvent être imputées pour moitié au
 maximum comme enseignement ordinaire conformément à l’art. 1, al. 1.
+
 2 Les activités sportives complémentaires sont imputables à raison de quatre leçons
+
 par jour au maximum.
 3 La moyenne définie à l’art. 1, al. 1, peut être calculée sur deux ans au degré secon-
 
@@ -165,8 +170,9 @@ Formation des maîtres d’éducation physique
 
 et terminer avec succès les cours dispensés par les universités et les stages complémentaires organisés par l’Office fédéral du sport (OFSPO)9, division Ecole fédérale
 de sport de Macolin (EFSM)10, selon l’ordonnance du 21 octobre 198711 sur la formation des maîtres d’éducation physique dans les universités.
-2 L’organisation d’études en sciences sportives aboutissant à la licence ou au doctorat relève des universités.
+2 L’organisation d’études en sciences sportives aboutissant à la licence ou au docto-
 
+rat relève des universités.
 Art. 9
 
 Formation continue
@@ -204,7 +210,6 @@ RS 415.023
 3
 
 415.01
-
 d.
 
 Gymnastique et sports
@@ -253,8 +258,7 @@ la santé et la sécurité des participants, de même que l’environnement, ne 
 
 c.
 
-les objectifs théoriques et pédagogiques des disciplines sportives doivent
-correspondre aux principes éthiques de la société.
+les objectifs théoriques et pédagogiques des disciplines sportives doivent correspondre aux principes éthiques de la société.
 
 2 Le département fixe les disciplines sportives J+S.
 
@@ -273,7 +277,7 @@ pour garantir la sécurité et préserver la santé des participants.
 4
 
 Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
-Nouvelle teneur selon le ch. I de l'O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4003).
 
 Encouragement des sports - O
@@ -296,6 +300,7 @@ habiletés sportives de façon régulière, ciblée et dirigée au sein d’un g
 régularité des activités dépend des conditions extérieures, notamment du vent, de
 l’eau ou de la neige.
 4 Les offres J+S du GU 3 proviennent d’associations de jeunesse. L’encadrement des
+
 jeunes recouvre le développement des aspects sociaux et la découverte du jeu et du
 sport sous la direction de personnes compétentes pendant la durée d’un camp.
 5 Les offres J+S du GU 4 proviennent de la Confédération, des cantons, des commu-
@@ -372,12 +377,14 @@ Participants à la formation des jeunes
 ils atteignent l’âge de 10 ans jusqu’au 31 décembre de l’année où ils atteignent l’âge
 de 20 ans, les citoyens suisses et liechtensteinois ainsi que les ressortissants étrangers
 domiciliés en Suisse.
-2 Les jeunes qui sont dans leur 10e année au début d’un cours J+S peuvent y participer à condition qu’ils atteignent l’âge de 10 ans pendant le cours. Les jeunes qui
+2 Les jeunes qui sont dans leur 10e année au début d’un cours J+S peuvent y partici-
+
+per à condition qu’ils atteignent l’âge de 10 ans pendant le cours. Les jeunes qui
 atteignent l’âge de 20 ans pendant un cours ou un camp J+S peuvent terminer le
 cours ou le camp qu’ils ont commencé.
 3 D’autres personnes peuvent également participer à la formation des jeunes mais,
-pour elles, aucune prestation financière n’est versée par la Confédération.
 
+pour elles, aucune prestation financière n’est versée par la Confédération.
 Art. 19
 
 Cadres
@@ -418,6 +425,7 @@ Coachs J+S
 
 le département.
 2 Les coachs J+S représentent l’organisateur à l’égard des services cantonaux J+S et
+
 de l’OFSPO. Ils sont annoncés par l’organisateur au service cantonal compétent ou à
 l’OFSPO.
 3 Le département fixe les tâches des coachs J+S et règle la procédure d’admission
@@ -529,7 +537,7 @@ base fixe de 2500 francs par an.
 
 8
 
-RS 613.11
+[RO 2001 2974. RO 2003 4337]. Voir actuellement l'O du 5 nov. 2003 (RS 613.11).
 
 Encouragement des sports - O
 
@@ -543,8 +551,9 @@ Subsides pour la formation des jeunes
 
 peuvent être alloués dans le cadre des crédits approuvés.
 2 Les subsides sont versés aux organisateurs des offres J+S .
-3 L’OFSPO peut réduire les subsides versés à un organisateur ou refuser leur versement:
+3 L’OFSPO peut réduire les subsides versés à un organisateur ou refuser leur verse-
 
+ment:
 a.
 
 si ses organes, le coach ou un moniteur commettent, intentionnellement ou
@@ -590,9 +599,9 @@ Art. 23c
 
 Subsides pour les camps J+S des GU 3 et 4
 
-1 Les subsides pour les camps J+S des GU 3 et 4 sont calculés en fonction du nom-
+1 Les subsides pour les camps J+S des GU 3 et 4 sont calculés en fonction du nombre
 
-bre de participants et du nombre de jours de camp.
+de participants et du nombre de jours de camp.
 2 Le montant des subsides est fixé dans l’annexe 1.
 
 Art. 23d
@@ -617,7 +626,6 @@ d’une indemnité supplémentaire qui dépend de la fréquence des entraînemen
 Gymnastique et sports
 
 2 Les subsides pour les camps J+S du GU 5 sont calculés en fonction du nombre de
-
 participants et du nombre de jours de camp. Leur montant varie en outre selon que le
 camp J+S est organisé pendant les vacances ou pendant la période scolaire.
 3 Le montant des subsides selon al. 1 et 2 est fixé dans l’annexe 1.
@@ -652,9 +660,12 @@ Indemnisation des coachs J+S
 
 des subsides alloués à l’offre J+S. Elle s’élève à 10 % au maximum de cette somme
 globale. Elle est versée à l’organisateur.
-2 L’indemnisation des coachs J+S du GU 3 dépend de l’offre J+S, du travail
+2 L’indemnisation
+
+des coachs J+S du GU 3 dépend de l’offre J+S, du travail
 d’assistance et des visites effectués dans les camps. Elle s’élève à 10 % au maximum
 de la somme globale.
+
 3 Les collaborateurs des services cantonaux J+S ou de l’OFSPO qui exercent une
 
 fonction de coach dans le cadre de leur activité professionnelle ne perçoivent pas
@@ -669,6 +680,7 @@ niveau fédéral. Elle verse une indemnité aux organisateurs qui réalisent les
 offres de formation des cadres.
 2 Le montant des indemnités est fixé dans l’annexe 3.
 3 La formation des cadres organisée par les associations de jeunesse est indemnisée
+
 sur la base des subsides fixés dans la loi fédérale du 6 octobre 1989 concernant
 l’encouragement des activités de jeunesse extra-scolaires15.
 
@@ -781,10 +793,13 @@ leurs clubs, des prestations qu’elles fournissent dans le domaine des cours et
 engagement dans le sport de compétition. Les fédérations doivent utiliser ces subsides pour la formation des moniteurs et des compétiteurs ainsi que pour couvrir les
 frais de planification et d’organisation qui en découlent.
 3 Les subsides alloués à d’autres organisations encourageant le sport de la jeunesse et
+
 des adultes et pour d’autres efforts déployés dans ce secteur sont forfaitaires. Ils doivent en particulier être utilisés pour la formation des moniteurs et pour couvrir les
 frais de planification et d’organisation qui en découlent.
 4 ...17
-5 Le département règle les détails de la répartition et de l’utilisation des subsides fédéraux.
+5 Le département règle les détails de la répartition et de l’utilisation des subsides fé-
+
+déraux.
 
 16
 
@@ -793,9 +808,9 @@ frais de planification et d’organisation qui en découlent.
 12
 
 Nouvelle dénomination selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er
-janv. 1997 (RO 1996 3018). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Abrogé par le ch. I de l'O du 6 nov. 2002 (RO 2002 4003).
+janv. 1997 (RO 1996 3018). Il a été tenu compte de cette modification dans tout le présent
+texte.
+Abrogé par le ch. I de l’O du 6 nov. 2002 (RO 2002 4003).
 
 Encouragement des sports - O
 
@@ -850,18 +865,15 @@ Chapitre 5
 Installations de gymnastique et de sport
 
 Art. 29
-1 La Confédération peut accorder des subventions à la construction ou à l’agrandissement d’installations destinées à la formation sportive, à condition que:
+1 La Confédération peut accorder des subventions à la construction ou à l’agrandis-
+
+sement d’installations destinées à la formation sportive, à condition que:
+a.
 
 18
 
-a.
-
 Les installations répondent à un besoin d’importance nationale, tant du point
 de vue technique qu’en ce qui concerne leur planification et leur fonctionnement;
-
-b.
-
-Leur construction et leur exploitation soient garanties financièrement;
 
 RS 420.1
 
@@ -870,6 +882,10 @@ RS 420.1
 415.01
 
 Gymnastique et sports
+
+b.
+
+Leur construction et leur exploitation soient garanties financièrement;
 
 c.
 
@@ -906,10 +922,12 @@ Décision
 
 1 Le département décide, sur proposition de la CFS et avec l’accord de l’Administra-
 
-tion fédérale des finances, de l’octroi de garanties en cas de déficit pour les manifestations sportives de niveau européen ou international ayant lieu en Suisse.19
+tion fédérale des finances, de l’octroi de subsides ou de garanties en cas de déficit
+pour les manifestations sportives de niveau européen ou international ayant lieu en
+Suisse.19
 2 Le département décide, sur proposition de la CFS, de l’octroi de subsides fédéraux
-destinés:20
 
+destinés:20
 a.
 
 Aux fédérations civiles de gymnastique et de sport et aux autres organisations sportives;
@@ -934,17 +952,14 @@ Versement des subsides
 
 1 Après l’achèvement du projet, un décompte détaillé doit être envoyé à l’OFSPO.
 2 Après avoir vérifié le décompte et l’exécution du projet, l’OFSPO verse le subside.
-3 Dans des cas dûment motivés, l’OFSPO peut effectuer un versement anticipé allant
 
-jusqu’à 80 pour cent du montant définitif du subside.
 19
 20
 21
 
 14
 
-Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3018).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004 (RO 2004 4593).
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3018).
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
@@ -952,9 +967,15 @@ Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1e
 
 Encouragement des sports - O
 
-Art. 33
-
 415.01
+
+3 Dans des cas dûment motivés, l’OFSPO peut effectuer un versement anticipé allant
+
+jusqu’à 80 pour cent du montant définitif du subside.
+4 Les subsides de la Confédération ne sont versés que si les cantons ont déjà payé un
+
+montant équivalant au moins au double ou en ont garanti le versement.22
+Art. 33
 
 Révocation et obligation de rembourser
 
@@ -992,40 +1013,43 @@ l’occupation des loisirs.
 2 Il traite, pour la Confédération, toutes les questions relatives à la gymnastique et
 
 aux sports. Il dirige notamment le mouvement J+S. En collaboration avec le Grpa, il
-participe à l’examen des aptitudes physiques lors du recrutement.22
-2bis Il propose une filière d’études fédérale HES (haute école spécialisée) dans le domaine du sport en collaboration avec la Haute école spécialisée bernoise. La Confédération et le canton de Berne fixent les termes de cette collaboration dans un accord.23
-3 Il assume les tâches administratives de la CFS et désigne des délégués qui collaborent dans les groupes de travail et les groupes de projet.24
-4 Il traite des questions techniques relatives à l’éducation physique dans les écoles
-professionnelles à l’attention de l’Office fédéral de la formation professionnelle et de
-la technologie25 ainsi que de l’Office fédéral de l’agriculture.
-5 Il acquiert le matériel de gymnastique et de sport de la Confédération.
+participe à l’examen des aptitudes physiques lors du recrutement.23
+2bis Il propose une filière d’études fédérale HES (haute école spécialisée) dans le domaine du sport en collaboration avec la Haute école spécialisée bernoise. La Confédération et le canton de Berne fixent les termes de cette collaboration dans un accord.24
+3 Il assume les tâches administratives de la CFS et désigne des délégués qui collabo-
+
+rent dans les groupes de travail et les groupes de projet.25
 
 22
 23
 24
 25
 
-Nouvelle teneur selon le ch. 2 de l'appendice 2 à l'O du 10 avril 2002 sur le recrutement
+Introduit par le ch. I de l’O du 10 nov. 2004 (RO 2004 4593).
+Nouvelle teneur selon le ch. 2 de l’appendice 2 à l’O du 10 avril 2002 sur le recrutement
 (RS 511.11).
 Introduit par le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1).
 
 15
 
 415.01
 
-Art. 36
-
 Gymnastique et sports
+
+4 Il traite des questions techniques relatives à l’éducation physique dans les écoles
+
+professionnelles à l’attention de l’Office fédéral de la formation professionnelle et de
+la technologie26 ainsi que de l’Office fédéral de l’agriculture.
+5 Il acquiert le matériel de gymnastique et de sport de la Confédération.
+
+Art. 36
 
 Centre de formation et de cours
 
 1 L’OFSPO organise, de manière autonome ou en collaboration avec les institutions
 
 compétentes, les filières de formation et cours suivants:
-a.26 des offres de formation de cadres J+S;
+a.27 des offres de formation de cadres J+S;
 b.
 
 une filière d’études fédérale HES comportant des études de diplôme en sport,
@@ -1046,13 +1070,15 @@ des congrès nationaux ou internationaux;
 
 f.
 
-des cours de cadres pour le sport militaire.27
+des cours de cadres pour le sport militaire.28
 
 2 L’OFSPO élabore les programmes de formation des cadres du sport militaire. Il
+
 planifie et organise les cours de sport militaire ordonnés par le chef de l’instruction
 de l’armée, ainsi que ceux des corps des gardes-fortifications et des gardes-frontière.
 Il veille à coordonner l’acquisition du matériel de sport destiné à l’armée et à J+S.
 3 L’OFSPO met ses installations à la disposition des fédérations de gymnastique et
+
 de sport pour la formation supérieure des moniteurs. Il les met aussi à la disposition
 des équipes nationales et des équipes de relève.
 4 L’OFSPO traite certaines questions générales relatives au développement de la gy-
@@ -1061,45 +1087,44 @@ mnastique et des sports. Il peut éditer des manuels d’enseignement, mettre de
 plan technique avec les centres sportifs régionaux.
 Art. 37
 
-Etudes de diplôme en sport28
+Etudes de diplôme en sport29
 
 1 L’OFSPO, division EFSM organise, dans le cadre de la filière d’études fédérale
 
-HES, des études de diplôme d’une durée de trois ans destinées à former des spécialistes dans les différents domaines du sport.29
-2 L’OFSPO, division EFSM peut délivrer un brevet de spécialisation dans une discipline sportive particulière lorsque l’étudiant:
+HES, des études de diplôme d’une durée de trois ans destinées à former des spécialistes dans les différents domaines du sport.30
+2 L’OFSPO, division EFSM peut délivrer un brevet de spécialisation dans une disci-
 
-a.
-
-Est au bénéfice d’un diplôme d’une fédération sportive privée qui l’habilite à
-exercer une activité de formation dans la discipline concernée; et
-
-b.30 A achevé au moins la première année des études prévues au 1er alinéa et a
-réussi le premier examen propédeutique.31
-
+pline sportive particulière lorsque l’étudiant:
 26
 27
 28
 29
 30
-31
 
 16
 
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4003).
 Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
-Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995 (RO 1995 4424).
 
 Encouragement des sports - O
 
+a.
+
 415.01
 
+Est au bénéfice d’un diplôme d’une fédération sportive privée qui l’habilite à
+exercer une activité de formation dans la discipline concernée; et
+
+b.31 A achevé au moins la première année des études prévues au 1er alinéa et a
+réussi le premier examen propédeutique.32
 3 Le département règle l’admission aux études de diplôme, la matière à étudier et les
 
-examens.32
+examens.33
 4 Les titres protégés suivants sont décernés aux étudiants de la HES qui terminent
 
 avec succès les études de diplôme en sport:
@@ -1109,11 +1134,11 @@ maître de sport HES;
 
 b.
 
-manager de sport HES.33
+manager de sport HES.34
 
 5 Le titre protégé peut être complété par la mention «diplômé». La spécialisation peut
 
-également être précisée dans le titre.34
+également être précisée dans le titre.35
 Art. 38
 
 Tâches de documentation, de consultation et d’encadrement
@@ -1131,25 +1156,17 @@ Chapitre 8
 
 Commission fédérale de sport
 
-Art. 4035
+Art. 4036
 
 Composition, nominations et subordination
 
 1 La CFS est composée de représentants des cantons, des communes, des domaines
 
 de l’école et de la formation, de la recherche, de l’AOS, des fédérations de gymnastique et de sport, de l’armée, ainsi que d’autres personnalités compétentes.
-2 Le département nomme le président et les membres de la CFS. ...36
+2 Le département nomme le président et les membres de la CFS. ...37
 3 La CFS est subordonnée directement au chef du département.
 
-Art. 41
-
-Tâches assumées en tant qu’organe technique
-
-1 En sa qualité d’organe technique de la Confédération, la CFS37 assume notamment
-
-les tâches suivantes:
-a.
-
+31
 32
 33
 34
@@ -1157,25 +1174,33 @@ a.
 36
 37
 
-Elle conseille le département dans toutes les questions fondamentales concernant la gymnastique et les sports;
-
+Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995 (RO 1995 4424).
 Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Introduit par le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Introduit par le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3018).
 Phrase abrogée par le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
-Nouvelle dénomination selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er
-janv. 1997 (RO 1996 3018). Il a été tenu compte de cette modification dans tout le
-présent texte.
 
 17
 
 415.01
 
-b.
-
 Gymnastique et sports
+
+Art. 41
+
+Tâches assumées en tant qu’organe technique
+
+1 En sa qualité d’organe technique de la Confédération, la CFS38 assume notamment
+
+les tâches suivantes:
+a.
+
+Elle conseille le département dans toutes les questions fondamentales concernant la gymnastique et les sports;
+
+b.
 
 Elle se tient au courant de l’évolution de la gymnastique et des sports en
 Suisse et à l’étranger, participe aux travaux des organisations nationales et
@@ -1184,35 +1209,64 @@ internationales spécialisées et soutient les congrès nationaux et internation
 2 La CFS accomplit sa tâche consultative sur mandat du département ou de manière
 
 discrétionnaire. Le département doit la consulter avant toute décision importante.
-Art. 4238
+Art. 4239
 
 Tâches assumées par la CFS en qualité d’organe de surveillance et de
-consultation de la division de l’EFSM et de la Haute école spécialisée fédérale de sport39
+consultation de la division de l’EFSM et de la Haute école spécialisée fédérale de sport40
 
 1 La CFS exerce la surveillance sur la division de l’EFSM, en particulier en ce qui
-concerne la Haute école spécialisée fédérale de sport.40 Elle y effectue des visites
+
+concerne la Haute école spécialisée fédérale de sport.41 Elle y effectue des visites
 périodiques et elle est tenue au courant des affaires importantes.
-
 2 La CFS est consultée sur toute question fondamentale ayant trait à l’organisation et
-aux tâches de l’EFSM et elle fait rapport au département.41
 
-Art. 4342
+aux tâches de l’EFSM et elle fait rapport au département.42
+Art. 4343
 
 Surveillance de J+S
 
 1 La CFS s’assure du bon fonctionnement de J+S.
 
-2 Elle désigne un délégué, qui fait régulièrement rapport à la commission.43
+2 Elle désigne un délégué, qui fait régulièrement rapport à la commission.44
 
 Art. 44
 
 Haute surveillance exercée en matière de formation
 des maîtres d’éducation physique
 
-La CFS coordonne et surveille la formation des maîtres d’éducation physique au
-sens de l’ordonnance du 21 octobre 198744 sur la formation des maîtres d’éducation
-physique dans les universités.
-Art. 4545
+La CFS coordonne et surveille la formation des maîtres d’éducation physique au sens
+de l’ordonnance du 21 octobre 198745 sur la formation des maîtres d’éducation physique dans les universités.
+
+38
+
+39
+40
+41
+42
+43
+44
+45
+
+18
+
+Nouvelle dénomination selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er
+janv. 1997 (RO 1996 3018). Il a été tenu compte de cette modification dans tout le présent
+texte.
+Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3018).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
+Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3018).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
+RS 415.023
+
+Encouragement des sports - O
+
+Art. 4546
+
+415.01
 
 Haute surveillance exercée en matière d’éducation physique
 dans les écoles professionnelles
@@ -1223,42 +1277,15 @@ fessionnelles, en collaboration avec l’Office fédéral de la formation profes
 et de la technologie.
 2 A cet effet, la CFS peut désigner un délégué qui lui présente régulièrement des
 
-comptes rendus.46
-38
-39
-40
-41
-42
-43
-44
-45
-46
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3018).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
-Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3018).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
-RS 415.023
-Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
-Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
-
-Encouragement des sports - O
-
+comptes rendus.47
 Art. 46
-
-415.01
 
 Tâches en matière d’éducation physique dans les écoles primaires
 et dans les écoles secondaires inférieures et supérieures
 
-1 La CFS édite des manuels et organise périodiquement la CRSE.47
+1 La CFS édite des manuels et organise périodiquement la CRSE.48
 2 Elle coordonne la formation des enseignants chargés de l’éducation physique dans
+
 les écoles primaires.
 3 Elle surveille les manifestations et les cours centraux de perfectionnement organi-
 
@@ -1269,7 +1296,7 @@ Art. 47
 Coordination de la recherche scientifique en matière de sport
 
 La CFS coordonne la recherche scientifique en matière de sport et collabore en particulier avec la Conférence universitaire suisse.
-Art. 4848
+Art. 4849
 
 Organisation
 
@@ -1294,14 +1321,16 @@ juridiction
 
 Art. 49
 1 Les décisions prises en première instance par l’OFSPO peuvent faire l’objet d’un
+
 recours devant le département dans les 30 jours à compter de leur notification.
-2 Les recours contre les décisions de première instance prises par le département et
 
-contre les décisions qu’il a prises sur recours ainsi que les recours contre les décisions prises en dernière instance par les cantons sont régis par les dispositions générales sur la juridiction fédérale.
-
+46
 47
 48
+49
 
+Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3018).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
@@ -1312,6 +1341,10 @@ Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
 
 Gymnastique et sports
 
+2 Les recours contre les décisions de première instance prises par le département et
+
+contre les décisions qu’il a prises sur recours ainsi que les recours contre les décisions prises en dernière instance par les cantons sont régis par les dispositions générales sur la juridiction fédérale.
+
 Chapitre 10 Dispositions finales
 Art. 50
 
@@ -1320,22 +1353,22 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-L’ordonnance du 26 juin 197249 concernant la loi fédérale sur
+L’ordonnance du 26 juin 197250 concernant la loi fédérale sur
 l’encouragement de la gymnastique et des sports;
 
 2.
 
-L’ordonnance du DMF du 21 décembre 197250 sur l’éducation physique à
+L’ordonnance du DMF du 21 décembre 197251 sur l’éducation physique à
 l’école;
 
 3.
 
-L’ordonnance du 20 décembre 197251 réglant l’octroi de subventions pour
+L’ordonnance du 20 décembre 197252 réglant l’octroi de subventions pour
 les places de sport;
 
 4.
 
-L’ordonnance du DMF du 27 février 197352 concernant les demandes de
+L’ordonnance du DMF du 27 février 197353 concernant les demandes de
 subventions pour les places de sport.
 
 Art. 51
@@ -1344,10 +1377,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1988.
 
-49
 50
 51
 52
+53
 
 20
 
@@ -1382,16 +1415,13 @@ La présente ordonnance entre en vigueur le 1er janvier 1988.
 2
 400.00
 
-3
-600.00
-
-Introduite par l'O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4003).
+Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4003).
 
 Maximum
 
 Jour de camp
 
-53
+54
 
 Catégorie
 Maximum
@@ -1444,6 +1474,9 @@ Groupe d’utilisateurs 1
 Montant des subsides pour la formation des jeunes
 
 Encouragement des sports - O
+
+3
+600.00
 
 70.00
 
@@ -1539,7 +1572,7 @@ CA/CS
 
 CA/CS
 
-Annexe 153
+Annexe 154
 (art. 23b à 23e)
 
 415.01
@@ -1658,8 +1691,6 @@ Gymnastique et sports
 
 CA/CS
 
-½ CS
-
 × 0.125
 –
 –
@@ -1672,6 +1703,8 @@ CA/CS
 –
 
 4–7
+
+½ CS
 
 415.01
 
@@ -1726,6 +1759,8 @@ Maximum
 × 0.5
 –
 
+8–16
+
 Taille du groupe
 
 8–16
@@ -1733,7 +1768,6 @@ Taille du groupe
 ≥90’
 
 ≥90’
-8–16
 
 Durée d’une leçon
 
@@ -1967,14 +2001,13 @@ JK
 Encouragement des sports - O
 
 415.01
-
-Annexe 254
+Annexe 255
 (art. 23f)
 
 Indemnisation des guides de montagne patentés
 au bénéfice d’une reconnaissance J+S
 
-54
+55
 
 1.
 
@@ -1995,7 +2028,7 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 Gymnastique et sports
 
-Annexe 355
+Annexe 356
 (art. 23h)
 
 Subsides pour la formation des cadres
@@ -2030,9 +2063,8 @@ Les participants ont droit:
 2.2
 
 La Confédération verse aux organisateurs les indemnités suivantes:
-– 40 francs par jour par participant à un cours de formation ou à un
-module de formation continue pour moniteur ou coach J+S et
-100 francs par jour par participant à un cours central;
+– 40 francs par jour par participant à un cours de formation ou à un module de formation continue pour moniteur ou coach J+S et 100 francs par
+jour par participant à un cours central;
 – 100 francs par jour par chef de cours participant à un cours de formation
 si celui-ci est engagé en supplément du contingent d’experts fixé par
 l’OFSPO;
@@ -2050,7 +2082,7 @@ La Confédération verse aux organisateurs les indemnités suivantes:
 pour moniteur ou coach J+S;
 – des bons demi-tarif pour les déplacements des participants, de la direction et du personnel des cours avec les transports publics.
 
-55
+56
 
 26
 
@@ -2060,12 +2092,12 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 Encouragement des sports - O
 
-Annexe 456
+Annexe 457
 (art. 23i)
 
 Indemnisation des commissions consultatives
 
-56
+57
 
 1.
 
@@ -2094,7 +2126,7 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 Gymnastique et sports
 
-Annexe 557
+Annexe 558
 (art. 23j)
 
 Indemnisation forfaitaire des fédérations
@@ -2110,7 +2142,7 @@ b.
 c.
 2.
 
-57
+58
 
 28
 
