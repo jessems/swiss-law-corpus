@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/505_505_505"
 title: "Convenzione del 9 maggio 1980 relativa ai trasporti internazionali per ferrovia (COTIF 1980) (con Protocollo e appendici)"
 short: "COTIF"
 lang: "it"
-version: "2004-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20040706/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20040706-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 24 giugno 19832
 Istrumento di ratificazione depositato dalla Svizzera il 8 novembre 1983
 Entrata in vigore per la Svizzera il 1o maggio 1985
 
-(Stato 8 marzo 2005)
+(Stato 10 agosto 2004)
 
 Le parti contraenti
 riunite in applicazione dell’articolo 69, § 1 della Convenzione internazionale concernente il trasporto delle merci per ferrovia (CIM)3 e dell’articolo 64, § 1 della
@@ -4891,124 +4891,107 @@ in vigore dal 1° giu. 1991 (RU 1991 1592).
 
 Ferrovie
 
-Campo d'applicazione della convenzione il 6 luglio 2004
+Campo d’applicazione della Convenzione il 1° aprile 1993
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 
 Albania*
-Algeria
 Austria*
 Belgio
-Bosnia e Erzegovina
-Bulgaria
-Croazia
-Danimarca
+Bulgaria*
+Cecoslovacchia*
+Danimarca*
 Finlandia*
 Francia
-Germania*
+Germania
+Gran Bretagna
 Grecia
 Iran*
 Iraq*
 Irlanda
 Italia
-Lettonia*
+Jugoslavia
 Libano
 Liechtenstein
-Lituania
 Lussemburgo
-Macedonia
 Marocco
 Monaco
 Norvegia
-Paesi Bassi
-Polonia
+Paesi Bassi*
+Polonia*
 Portogallo*
-Regno Unito
-Repubblica Ceca*
 Romania*
-Serbia e Montenegro
 Siria
-Slovacchia*
-Slovenia
 Spagna
 Svezia*
 Svizzera
 Tunisia
 Turchia
-Ucraina*
 Ungheria
 
 1° giugno
-28 novembre
 8 marzo
 2 giugno
-5 agosto
 15 luglio
-30 settembre
+28 gennaio
 18 giugno
 15 agosto
 3 settembre
 27 febbraio
+10 maggio
 23 settembre
 12 aprile
 8 novembre
 9 settembre
 1° marzo
-23 febbraio
+2 agosto
 1° dicembre
 30 gennaio
-22 settembre
 27 luglio
-27 febbraio
 2 giugno
 6 dicembre
 12 settembre
 15 gennaio
 7 gennaio
 7 luglio
-10 maggio
-13 dicembre
 14 giugno
-24 gennaio
 11 ottobre
-24 marzo
-15 dicembre
 15 gennaio
 25 marzo
 8 novembre
 2 luglio
 20 giugno
-11 settembre
 14 gennaio
 
+*
+
 90
+
+Con le riserve e dichiarazione menzionate.
 
 Entrata in vigore
 
 1984 A
-1991
 1983
 1983
-1996 A
 1982
-1992 A
+1983
 1981
 1984
 1982
 1985
+1983
 1986
 1985
 1984
 1986
 1985
-2000 A
+1982
 1983
 1985
-1995 A
 1983
-1996 A
 1987
 1989 A
 1984
@@ -5016,42 +4999,33 @@ Entrata in vigore
 1985
 1986
 1983
-1993 A
-1983
-2001 A
 1985
-1994 A
-1992 A
 1982
 1985
 1983
 1984
 1985
-2003 A
 1982
 
 1° maggio
-1° marzo
 1° maggio
 1° maggio
+1° maggio
+1° maggio
+1° maggio
+1° maggio
+1° maggio
+1° maggio
+1° maggio
+1° novembre
 1° ottobre
 1° maggio
-1° dicembre
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° novembre
-1° ottobre
-1° maggio
 1° novembre
 1° maggio
-1° settembre
 1° maggio
 1° maggio
-1° novembre
 1° maggio
-1° giugno
+1° maggio
 1° agosto
 1° febbraio
 1° maggio
@@ -5059,42 +5033,33 @@ Entrata in vigore
 1° maggio
 1° novembre
 1° maggio
-1° febbraio
-1° maggio
-1° agosto
 1° giugno
-1° giugno
-1° febbraio
 1° maggio
 1° maggio
 1° maggio
 1° maggio
 1° ottobre
-1° gennaio
 1° maggio
 
 1985
-1992
 1985
 1985
-1996
-1985
-1992
 1985
 1985
+1985
+1985
+1985
+1985
+1985
+1986
 1985
 1985
 1986
 1985
 1985
-1986
-1985
-2000
 1985
 1985
-1995
 1985
-1996
 1987
 1990
 1985
@@ -5102,39 +5067,76 @@ Entrata in vigore
 1985
 1986
 1985
-1994
-1985
-2001
 1986
-1994
-1993
 1985
 1985
 1985
 1985
 1985
-2004
 1985
 
 Trasporti internazionali – Conv.
 
-*
-
-a
-
 0.742.403.1
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet dell’Organizzazione intergovernativa per i trasporti
-internazionali per ferrovia (OTIF): www.otif.org oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Pubblicazione in seguito al ritiro totale delle riserve e dichiarazioni di questo Stato.
+Riserve e dichiarazioni
+Albania
+1. La Repubblica popolare socialista di Albania dichiara che, per sottoporre una
+controversia ad arbitrato, è necessario l’accordo di tutte le parti in causa in ciascun
+caso particolare.
+2. Le linee ferroviarie della Repubblica popolare socialista d’Albania sono aperte
+soltanto al traffico internazionale di merci.
+3. L’adesione della Repubblica popolare socialista d’Albania diverrà effettiva dopo
+il collegamento delle ferrovie albanesi alla rete ferroviaria internazionale.
+Austria
+La Repubblica d’Austria si riserva il diritto, conformemente all’articolo 3 paragrafo 1 dell’appendice A della convenzione, di non applicare le disposizioni sulla
+responsabilità della ferrovia in caso di morte e ferimento di viaggiatori, quando
+l’incidente è avvenuto sul suo territorio e il viaggiatore è cittadino austriaco o risiede
+abitualmente in Austria.
+Bulgaria
+Conformemente all’articolo 12 paragrafo 3 della convenzione, la Bulgaria dichiara
+che non si considera vincolata dall’articolo 12 paragrafo 1 della convenzione, secondo cui ogni controversia tra gli Stati partecipanti può essere sottoposta a un tribunale
+arbitrale.
+La Bulgaria si riserva il diritto, conformemente all’articolo 3 paragrafo 1 dell’appendice A della convenzione, di non applicare le disposizioni sulla responsabilità
+della ferrovia in caso di morte e ferimento di viaggiatori, quando l’incidente è avvenuto sul suo territorio e il viaggiatore è cittadino bulgaro o risiede abitualmente in
+Bulgaria.
+Cecoslovacchia
+Stessa riserva della Bulgaria.
+Danimarca
+Stessa riserva dell’Austria.
+Finlandia
+Stessa riserva dell’Austria.
+Iran
+Stessa riserva dell’Austria.
+Iraq
+Stessa riserva della Bulgaria.
 
 91
 
 0.742.403.1
 
-92
-
 Ferrovie
+
+Paesi Bassi
+La convenzione s’applica al Regno in Europa.
+Polonia
+La Repubblica popolare di Polonia dichiara, in virtù dell’articolo 12 paragrafo 3
+della convenzione, che non applicherà le disposizioni dei paragrafi 1 e 2 del detto
+articolo.
+La Repubblica popolare di Polonia dichiara, in virtù dell’articolo 3 paragrafo 1
+dell’appendice A della convenzione, che non applicherà l’insieme delle disposizioni
+relative alla responsabilità della ferrovia in caso di morte e di ferimento di viaggiatori, quando l’incidente si verificasse sul suo territorio e il viaggiatore fosse cittadino
+polacco o risiedesse abitualmente in Polonia.
+Portogallo
+1. Conformemente all’articolo 12 paragrafo 3 della COTIF, non è ammesso il
+ricorso all’arbitrato per dirimere i litigi derivanti dall’applicazione delle Regole uniformi CIV e delle Regole uniformi CIM, giusta il paragrafo 2 dello stesso articolo.
+2. Conformemente all’articolo 3 paragrafo 1 delle Regole uniformi CIV, l’insieme
+delle disposizioni sulla responsabilità della ferrovia nel caso di morte o di ferimento
+di viaggiatori non è applicabile per incidenti sopravvenuti sul territorio portoghese
+allorché le vittime siano cittadini portoghesi oppure stranieri residenti in Portogallo.
+Romania
+Stessa riserva della Bulgaria.
+Svezia
+Stessa riserva dell’Austria.
+
+92

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/505_505_505"
 title: "Convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF 1980) (avec prot. et appendices)"
 short: "COTIF"
 lang: "fr"
-version: "2004-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20040706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20040706-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Approuvée par l’Assemblée fédérale le 24 juin 19831
 Instrument de ratification déposé par la Suisse le 8 novembre 1983
 Entrée en vigueur pour la Suisse le 1er mai 1985
 
-(Etat le 8 mars 2005)
+(Etat le 10 août 2004)
 
 Les parties contractantes,
 réunies en application de l’art. 69, § 1 de la Convention internationale concernant le
@@ -862,7 +862,7 @@ Convention.
 § 2. L’entrée en vigueur de la Convention entraîne l’abrogation des Conventions
 internationales concernant le transport par chemins de fer des marchandises (CIM)15
 et des voyageurs et des bagages (CIV) du 7 février 197016 ainsi que de la Convention additionnelle à la CIV relative à la responsabilité du chemin de fer pour la mort
-et les blessures de voyageurs du 26 février 196617.
+et les blessures de voyageurs du 26 février l96617.
 Art. 25
 
 Dénonciation de la Convention
@@ -893,7 +893,7 @@ l’art. 24;
 
 c)
 
-du dépôt des instruments de ratification, d’acceptation ou d’approbation des
+du dépôt des instruments de ratification , d’acceptation ou d’approbation des
 protocoles visés à l’art. 20.
 
 [RO 1975 189]
@@ -1403,18 +1403,18 @@ Horaires et utilisation des trains
 connaissance du public.
 § 2. Les horaires ou les tarifs doivent indiquer les restrictions dans l’utilisation de
 certains trains ou de certaines classes de voiture.
-Art. 10
-
-Exclusion du transport. Admission sous condition
-
-§ 1. Sont exclues du transport ou peuvent en être exclues en cours de route:
 
 26
 
 Transports internationaux – Conv.
 
+Art. 10
+
 0.742.403.1
 
+Exclusion du transport. Admission sous condition
+
+§ 1. Sont exclues du transport ou peuvent en être exclues en cours de route:
 a)
 
 les personnes en état d’ivresse, celles qui se conduisent d’une manière
@@ -1474,15 +1474,16 @@ un billet unique au sens des Règles uniformes.
 n’est pas nominatif et si le voyage n’a pas commencé.
 § 6. Le voyageur doit s’assurer, à la réception du billet, que celui-ci a été établi
 selon ses indications.
-§ 7. La durée de validité des billets et les arrêts en cours de route sont réglés par les
-tarifs internationaux.
 
 27
 
 0.742.403.1
-Art. 12
 
 Chemin de fer
+
+§ 7. La durée de validité des billets et les arrêts en cours de route sont réglés par les
+tarifs internationaux.
+Art. 12
 
 Droit au transport. Voyageur sans billet valable
 
@@ -1521,7 +1522,6 @@ réglées par les prescriptions applicables par le chemin de fer.22
 § 2. Dans les conditions fixées par les tarifs internationaux, le voyageur peut utiliser
 une place d’une classe supérieure ou un train d’une catégorie de prix supérieure à
 celles mentionnées sur le billet ou faire modifier l’itinéraire.
-
 22
 
 28
@@ -1749,7 +1749,7 @@ doit être invité à assister à la vérification. S’il ne se présente pas o
 atteint, la vérification doit se faire en présence de deux témoins étrangers au chemin
 de fer.
 § 3. Si une infraction est constatée, le voyageur doit payer les frais occasionnés par
-la vérification. En cas d’infraction aux art. 17 et 18, le chemin de fer peut percevoir
+la vérification. En cas d’infraction aux art. l7 et 18, le chemin de fer peut percevoir
 une surtaxe fixée par les tarifs internationaux, sans préjudice du paiement de la
 différence du prix de transport et d’une indemnité pour le dommage éventuel.
 Art. 23
@@ -1812,17 +1812,17 @@ administratives, tant en ce qui concerne sa personne et les animaux qu’il pren
 lui que la visite de ses colis à main et bagages. Il doit assister à cette visite, sauf
 exception prévue par les lois et règlements de chaque Etat. Le chemin de fer n’est
 pas responsable, à l’égard du voyageur, du dommage résultant du fait que le voyageur ne tient pas compte de ces obligations.
+
+33
+
+0.742.403.1
 Art. 25
+
+Chemin de fer
 
 Remboursement, restitution et paiement supplémentaire
 
 § 1. Le prix de transport est remboursé en totalité ou en partie, lorsque:
-33
-
-0.742.403.1
-
-Chemin de fer
-
 a)
 
 le billet n’a pas été utilisé ou l’a été partiellement;
@@ -1868,14 +1868,13 @@ le voyageur séjourne dans les véhicules, qu’il y entre ou qu’il en sort.
 Le chemin de fer est, en outre, responsable du dommage résultant de la perte totale
 ou partielle ou de l’avarie des objets que le voyageur victime d’un tel accident avait,
 soit sur lui, soit avec lui comme colis à main, y compris les animaux.
-§ 2. Le chemin de fer est déchargé de cette responsabilité:
-
 34
 
 Transports internationaux – Conv.
 
 0.742.403.1
 
+§ 2. Le chemin de fer est déchargé de cette responsabilité:
 a)
 
 si l’accident a été causé par des circonstances extérieures à l’exploitation que
@@ -2043,8 +2042,8 @@ Art. 36
 
 Charge de la preuve
 
-§ 1. La preuve que la perte, l’avarie ou le retard à la livraison a eu pour cause un des
-faits prévus à l’art. 35, § 2, incombe au chemin de fer.
+§ 1. La preuve que la perte, l’avarie ou le retard à la livraison, a eu pour cause un
+des faits prévus à l’art. 35, § 2, incombe au chemin de fer.
 § 2. Lorsque le chemin de fer établit que la perte ou l’avarie a pu résulter, étant
 donné les circonstances de fait, d’un ou de plusieurs des risques particuliers prévus à
 37
@@ -2215,8 +2214,6 @@ Responsabilité en cas d’accident nucléaire
 Le chemin de fer est déchargé de la responsabilité qui lui incombe en vertu des
 Règles uniformes lorsque le dommage a été causé par un accident nucléaire et qu’en
 application des lois et règlements d’un Etat réglant la responsabilité dans le domaine
-de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre personne
-qui lui est substituée est responsable de ce dommage.
 25
 26
 
@@ -2227,9 +2224,11 @@ Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
 
 Transports internationaux – Conv.
 
-Art. 45
-
 0.742.403.1
+
+de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre personne
+qui lui est substituée est responsable de ce dommage.
+Art. 45
 
 Responsabilité du chemin de fer pour ses agents
 
@@ -2273,15 +2272,14 @@ que possible, l’importance du dommage, sa cause et le moment où il s’est pr
 Une copie de ce procès-verbal doit être remise gratuitement à l’ayant droit.
 § 2. Lorsque l’ayant droit n’accepte pas les constatations du procès-verbal, il peut
 demander que l’état et la masse des bagages ainsi que la cause et le montant du
-dommage soient constatés par un expert nommé par les parties ou par voie judiciaire. La procédure est soumise aux lois et règlements de l’Etat où la constatation a
-lieu.
-
-41
+dommage soient constatés par un expert nommé par les parties ou par voie judi41
 
 0.742.403.1
 
 Chemin de fer
 
+ciaire. La procédure est soumise aux lois et règlements de l’Etat où la constatation a
+lieu.
 § 3. En cas de perte de colis, l’ayant droit doit, pour faciliter les recherches du
 chemin de fer, donner une description aussi exacte que possible des colis perdus.
 Art. 49
@@ -2336,9 +2334,6 @@ le demandeur a le choix entre eux.
 § 2. L’action judiciaire en répétition d’une somme payée en vertu du contrat de
 transport peut être exercée contre le chemin de fer qui a perçu cette somme ou contre
 celui au profit duquel elle a été perçue.
-§ 3. Les autres actions judiciaires qui naissent du contrat de transport peuvent être
-exercées contre le chemin de fer de départ, le chemin de fer de destination ou contre
-celui sur lequel s’est produit le fait générateur de l’action.
 
 42
 
@@ -2346,6 +2341,9 @@ Transports internationaux – Conv.
 
 0.742.403.1
 
+§ 3. Les autres actions judiciaires qui naissent du contrat de transport peuvent être
+exercées contre le chemin de fer de départ, le chemin de fer de destination ou contre
+celui sur lequel s’est produit le fait générateur de l’action.
 Le chemin de fer de destination peut être actionné, même s’il n’a pas reçu les bagages.
 § 4. Si le demandeur a le choix entre plusieurs chemins de fer, son droit d’option
 s’éteint dès que l’action est intentée contre l’un d’eux.
@@ -2382,13 +2380,20 @@ l’art. 49, § 1.27
 Lorsque l’ayant droit signale verbalement l’accident au chemin de fer, celui-ci doit
 lui délivrer une attestation de cet avis verbal.
 § 2. Toutefois, l’action n’est pas éteinte si:
+a)
 
 27
 
-a)
-
 dans le délai prévu au § 1, l’ayant droit a présenté une réclamation auprès de
 l’un des chemins de fer désignés à l’art. 49, § 1;
+
+Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
+
+43
+
+0.742.403.1
+
+Chemin de fer
 
 b)
 
@@ -2399,14 +2404,6 @@ par une autre voie, de l’accident survenu au voyageur;
 c)
 
 l’accident n’a pas été signalé ou a été signalé tardivement, à la suite de circonstances qui ne sont pas imputables à l’ayant droit;
-
-Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
-
-43
-
-0.742.403.1
-
-Chemin de fer
 
 d)
 
@@ -2466,6 +2463,13 @@ du voyageur, sans que ce délai puisse toutefois dépasser cinq ans à compter
 du lendemain de l’accident.
 
 § 2. Les autres actions qui naissent du contrat de transport sont prescrites par un an.
+
+44
+
+Transports internationaux – Conv.
+
+0.742.403.1
+
 Toutefois, la prescription est de deux ans s’il s’agit de l’action fondée:
 a)
 
@@ -2476,16 +2480,6 @@ b)
 sur un cas de fraude.28
 
 § 3. La prescription prévue au § 2 court pour l’action:
-28
-
-44
-
-Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
-
-Transports internationaux – Conv.
-
-0.742.403.1
-
 a)
 
 en indemnité pour perte totale: du quatorzième jour qui suit l’expiration du
@@ -2535,7 +2529,17 @@ Règlement des comptes entre chemins de fer
 
 Tout chemin de fer doit payer aux chemins de fer intéressés la part qui leur revient
 sur un prix de transport qu’il a encaissé ou qu’il aurait dû encaisser.
+
+28
+
+Voir aussi la modification de cette disposition au RS 0.742.403.11 art. II.
+
+45
+
+0.742.403.1
 Art. 57
+
+Chemin de fer
 
 Recours en cas de perte ou d’avarie
 
@@ -2545,12 +2549,6 @@ chemins de fer ayant participé au transport conformément aux dispositions suiv
 a)
 
 le chemin de fer qui a causé le dommage en est seul responsable;
-
-45
-
-0.742.403.1
-
-Chemin de fer
 
 b)
 
@@ -2589,7 +2587,14 @@ est saisi.
 § 4. Les chemins de fer actionnés ne peuvent exercer aucun recours ultérieur.
 § 5. Des recours ne peuvent pas être introduits dans l’instance relative à la demande
 en indemnité exercée par l’ayant droit au contrat de transport.
+
+46
+
+Transports internationaux – Conv.
+
 Art. 60
+
+0.742.403.1
 
 Compétence pour les recours
 
@@ -2598,14 +2603,7 @@ exclusivement compétente pour toutes les actions en recours.
 § 2. Lorsque l’action doit être intentée contre plusieurs chemins de fer, le chemin de
 fer demandeur a le droit de choisir, entre les juridictions compétentes en vertu du
 § 1, celle devant laquelle il porte sa demande.
-
-46
-
-Transports internationaux – Conv.
-
 Art. 61
-
-0.742.403.1
 
 Accords au sujet des recours
 
@@ -3479,7 +3477,7 @@ Art. 26
 Accomplissement des formalités administratives
 
 § 1. En cours de route, les formalités exigées par les douanes ou d’autres autorités
-administratives sont accomplies par le chemin de fer. Néanmoins, celui-ci peut en
+administratrives sont accomplies par le chemin de fer. Néanmoins, celui-ci peut en
 confier le soin à un mandataire.
 § 2. Dans l’accomplissement de ces formalités, le chemin de fer répond de sa faute
 ou de celle de son mandataire; toutefois, l’indemnité éventuelle ne doit jamais excéder celle prévue en cas de perte de la marchandise.
@@ -4431,7 +4429,7 @@ a)
 1. retiré la lettre de voiture,
 2. accepté la marchandise, ou
 3. fait valoir les droits qui lui appartiennent en vertu de l’art. 28, § 4 ou de
-l’art. 31;
+l’art. 3l;
 
 b)
 
@@ -4441,7 +4439,7 @@ au destinataire à partir du moment où il a:
 3. fait valoir les droits qui lui appartiennent en vertu de l’art. 28, § 4, ou
 4. fait valoir les droits qui lui appartiennent en vertu de l’art. 31; toutefois,
 le droit d’exercer cette action est éteint dès que la personne désignée
-par le destinataire conformément à l’art. 31, § 1 c) a retiré la lettre de
+par le destinataire conformément à l’art. 3l, § 1 c) a retiré la lettre de
 voiture, accepté la marchandise ou fait valoir les droits qui lui appartiennent en vertu de l’art. 28, § 4.
 
 § 4. L’expéditeur, pour exercer les actions, doit produire le duplicata de la lettre de
@@ -4847,7 +4845,7 @@ Règlement concernant le transport international ferroviaire
 des wagons de particuliers (RIP)
 Cette Annexe reçoit la version que la Commission d’experts arrête, selon l’art. 69,
 § 4 de la Convention internationale concernant le transport des marchandises par
-chemins de fer (CIM) du 7 février 197040, pour le Règlement international concernant le transport des wagons de particuliers (RIP), Annexe IV à la CIM. La Commission d’experts en adapte également le texte, du point de vue rédactionnel, à celui
+chemins de fer (CIM) du 7 février l97040, pour le Règlement international concernant le transport des wagons de particuliers (RIP), Annexe IV à la CIM. La Commission d’experts en adapte également le texte, du point de vue rédactionnel, à celui
 de la Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
 
 40
@@ -4867,7 +4865,7 @@ Règlement concernant le transport international ferroviaire
 des conteneurs (RICo)
 Cette Annexe reçoit la version que la Commission d’experts arrête, selon l’art. 69,
 § 4 de la Convention internationale concernant le transport des marchandises par
-chemins de fer (CIM) du 7 février 197041, pour le Règlement international concernant le transport des conteneurs (RICo), Annexe V à la CIM. La Commission d’experts en adapte également le texte, du point de vue rédactionnel, à celui de la Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
+chemins de fer (CIM) du 7 février l97041, pour le Règlement international concernant le transport des conteneurs (RICo), Annexe V à la CIM. La Commission d’experts en adapte également le texte, du point de vue rédactionnel, à celui de la Convention relative aux transports internationaux ferroviaires du 9 mai 1980.
 
 41
 
@@ -4936,184 +4934,162 @@ Nouvelle teneur de la phrase selon les décisions de la Commission de révision 
 
 Chemin de fer
 
-Champ d’application de la convention le 6 juillet 2004
+Champ d’application de la convention le 1er avril 1993
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie*
-Algérie
 Allemagne
 Autriche*
 Belgique
-Bosnie et Herzégovine
-Bulgarie
-Croatie
-Danemark
+Bulgarie*
+Danemark*
 Espagne
 Finlande*
 France
+Grande-Bretagne
 Grèce
 Hongrie
+Irak*
 Iran*
-Iraq*
 Irlande
 Italie
-Lettonie*
 Liban
 Liechtenstein
-Lituanie
 Luxembourg
-Macédoine
 Maroc
 Monaco
 Norvège
 Pays-Bas*
-Pologne
+Pologne*
 Portugal*
-République tchèque*
 Roumanie*
-Royaume-Uni
-Serbie-et-Monténégro
-Slovaquie*
-Slovénie
 Suède*
 Suisse
 Syrie
+Tchécoslovaquie*
+Tunisie*
+Turquie
+Yougoslavie
 
 1er juin
-28 novembre
 27 février
 8 mars
 2 juin
-5 août
 15 juillet
-30 septembre
 18 juin
 15 janvier
 15 août
 3 septembre
+10 mai
 23 septembre
 14 janvier
-12 avril
 8 novembre
+12 avril
 9 septembre
 1er mars
-23 février
 1er décembre
 30 janvier
-22 septembre
 27 juillet
-27 février
 2 juin
 6 décembre
 12 septembre
 15 janvier
 7 janvier
 7 juillet
-13 décembre
 14 juin
-10 mai
-24 janvier
-24 mars
-15 décembre
 25 mars
 8 novembre
 11 octobre
+28 janvier
+2 juillet
+20 juin
+2 août
+
+*
 
 90
+
+Réserves et déclarations, voir ci-après
 
 Entrée en vigueur
 
 1984 A
-1991
 1985
 1983
 1983
-1996 A
 1982
-1992 A
 1981
 1982
 1984
 1982
+1983
 1986
 1982
-1985
 1984
+1985
 1986
 1985
-2000 A
 1983
 1985
-1995 A
 1983
-1996 A
 1987
 1989 A
 1984
 1982
 1985
 1986
-1993 A
 1983
-1983
-2001 A
-1994 A
-1992 A
 1985
 1983
 1985
+1983
+1984
+1985
+1982
 
 1er mai
-1er mars
 1er mai
+1er mai
+1er mai
+1er mai
+1er mai
+1er mai
+1er mai
+1er mai
+1er mai
+1er novembre
 1er mai
 1er mai
 1er octobre
-1er mai
-1er décembre
-1er mai
-1er mai
-1er mai
-1er mai
 1er novembre
 1er mai
-1er octobre
-1er mai
-1er novembre
-1er mai
-1er septembre
 1er mai
 1er mai
-1er novembre
 1er mai
-1er juin
 1er août
 1er février
 1er mai
 1er mai
 1er mai
 1er novembre
-1er février
 1er mai
-1er mai
-1er août
-1er juin
-1er février
 1er mai
 1er mai
 1er juin
+1er mai
+1er mai
+1er octobre
+1er mai
 
 1985
-1992
 1985
 1985
 1985
-1996
 1985
-1992
+1985
 1985
 1985
 1985
@@ -5124,72 +5100,88 @@ Entrée en vigueur
 1985
 1986
 1985
-2000
 1985
 1985
-1995
 1985
-1996
 1987
 1990
 1985
 1985
 1985
 1986
-1994
 1985
-1985
-2001
-1994
-1993
 1985
 1985
 1986
-
-0.742.403.1
+1985
+1985
+1985
+1985
 
 Transports internationaux – Conv.
 
-Etats parties
+0.742.403.1
 
-Ratification
-Adhésion (A)
-
-Tunisie
-Turquie
-Ukraine*
-
-2 juillet
-20 juin
-11 septembre
-
-*
-
-Entrée en vigueur
-
-1984
-1985
-2003 A
-
-1er mai
-1er octobre
-1er janvier
-
-1985
-1985
-2004
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
-intergouvernementale pour les transports internationaux ferroviaires: www.otif.org
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Réserves et déclarations
+Albanie
+1. La République populaire socialiste d’Albanie déclare que, pour soumettre un
+différend à l’arbitrage, l’accord de toutes les parties au différend est nécessaire dans
+chaque cas particulier.
+2. Les lignes ferroviaires de la République populaire socialiste d’Albanie sont
+ouvertes seulement pour le trafic international des marchandises.
+3. L’adhésion de la République populaire socialiste d’Albanie sera effective après la
+liaison des chemins de fer albanais avec le réseau ferroviaire international.
+Autriche
+La République d’Autriche se réserve le droit, conformément à l’art. 3, par. 1, de
+l’appendice A de la convention, de ne pas appliquer les dispositions concernant la
+responsabilité du chemin de fer en cas de mort et de blessures de voyageurs, lorsque
+l’accident est survenu sur son territoire et que le voyageur est ressortissant autrichien
+ou séjourne en Autriche de façon habituelle.
+Bulgarie
+Conformément à l’art. 12, par. 3, de la convention, la Bulgarie déclare qu’elle ne se
+considère pas liée par l’art. 12, par. 1, de la convention, selon lequel tout différend
+entre les Etats parties peut être soumis à un tribunal arbitral.
+La Bulgarie se réserve le droit, conformément à l’art. 3, par.e 1, de l’appendice A de
+la convention, de ne pas appliquer les dispositions concernant la responsabilité du
+chemin de fer en cas de mort et de blessures de voyageurs, lorsque l’accident aurait
+lieu sur son territoire et que le voyageur est ressortissant de la Bulgarie ou a sa
+résidence habituelle en Bulgarie.
+Danemark
+Même réserve que l’Autriche.
+Finlande
+Même réserve que l’Autriche.
+Irak
+Mêmes réserves que la Bulgarie.
+Iran
+Même réserve que l’Autriche.
+Pays-Bas
+La convention s’applique au Royaume en Europe.
 
 91
 
 0.742.403.1
 
-92
-
 Chemin de fer
+
+Pologne
+La République populaire de Pologne déclare, en vertu de l’art. 12, par. 3, de la
+convention, qu’elle n’appliquera pas les dispositions contenues dans les par. 1 et 2
+dudit article.
+La République populaire de Pologne déclare, en vertu de l’art. 3, par. 1, de l’appendice A de la convention, qu’elle n’appliquera pas l’ensemble des dispositions relatives à la responsabilité du chemin de fer en cas de mort et de blessures de voyageurs,
+lorsque l’accident aurait lieu sur son territoire et que le voyageur est ressortissant
+polonais ou a sa résidence habituelle en Pologne.
+Portugal
+1. Conformément à l’art. 12, par. 3, de la COTIF, le recours à l’arbitrage ne sera pas
+admis pour régler des différends découlant de l’application des Règles uniformes
+CIV et des Règles uniformes CIM, selon le par. 2 du même article.
+2. Conformément à l’art. 3, par. 1, des Règles uniformes CIV, l’ensemble des dispositions de ces Règles sur la responsabilité du chemin de fer en cas de mort ou de
+blessures de voyageurs ne sera pas applicable pour des accidents survenant en territoire portugais, lorsque les personnes sinistrées sont des ressortissants nationaux ou
+des étrangers résidant habituellement au Portugal.
+Roumanie
+Mêmes réserves que la Bulgarie.
+Suède
+Même réserve que l’Autriche.
+Tchécoslovaquie
+Mêmes réserves que la Bulgarie.
+
+92
