@@ -4,8 +4,8 @@ sr: "747.224.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936"
 title: "Rheinschifffahrtspolizeiverordnung"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20011001-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ SR 747.224.111
 Diese Anordnungen werden in der AS nicht veröffentlicht und sind daher in der
 vorliegenden Sammlung nicht enthalten. Separatdrucke sind bei der EDMZ, 3003 Bern,
 erhältlich (siehe AS 1997 675, 1998 1128 2006 2033, 1999 1188 2165 2166,
-2000 547 2118, 2001 445 447 448 2308 - 2310 3388).
+2000 547 2118, 2001 445 447 448 2308 - 2310 3388 3389).
 
 1
 
