@@ -1,0 +1,56 @@
+---
+jurisdiction: "FR"
+number: "131.5.22"
+title: "Verordnung über die Zuteilung der Gemeinde Courtepin zum 5. Friedensgerichtskreis des Seebezirks"
+lang: "de"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/22012/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/5024"
+format: "pdf"
+---
+
+131.5.22
+Verordnung
+vom 5. Mai 2003
+
+über die Zuteilung der Gemeinde Courtepin zum 5.
+Friedensgerichtskreis des Seebezirks
+
+Der Staatsrat des Kantons Freiburg
+gestützt auf das Gesetz vom 9. Mai 1848 über die Einteilung der
+friedensrichterlichen Kreise;
+gestützt auf das Gesetz vom 22. November 1949 über die
+Gerichtsorganisation;
+gestützt auf das Dekret vom 14. November 2002 über den
+Zusammenschluss der Gemeinden Courtaman und Courtepin;
+gestützt auf die Stellungnahme des Kantonsgerichts vom 28. Februar 2003;
+in Erwägung:
+Die Gemeinden Courtaman und Courtepin haben sich per 1. Januar 2003
+zu einer Gemeinde zusammengeschlossen, die den Namen Courtepin trägt.
+Die Fusionsvereinbarung, die vom Grossen Rat angenommen wurde, sieht
+vor, dass die neue Gemeinde Courtepin zweisprachig ist.
+Die Gemeinde Courtaman gehörte bis anhin dem zweisprachigen
+5. Friedensgerichtskreis des Seebezirks an (Sitz des Friedensgerichts:
+Gurmels), während die Gemeinde Courtepin dem französischsprachigen
+1. Friedensgerichtskreis desselben Bezirks (Sitz des Friedensgerichts:
+Misery) angehörte.
+Nach dem Zusammenschluss der Gemeinden gilt es nun, die neue
+Gemeinde Courtepin einem Friedensgerichtskreis zuzuteilen, in dem beide
+Amtssprachen der Gemeinde verwendet werden, also dem 5. Kreis.
+Diese Einteilung hat provisorischen Charakter, da infolge eines Postulats
+von Grossrat Boivin, das vom Grossen Rat erheblich erklärt wurde,
+gegenwärtig eine Reorganisation der Friedensgerichte geprüft wird.
+Auf Antrag der Sicherheits- und Justizdirektion,
+
+1
+
+131.5.22
+beschliesst:
+Art. 1
+Die Gemeinde Courtepin wird dem 5. Friedensgerichtskreis des Seebezirks
+zugeteilt.
+Art. 2
+Diese Verordnung wird rückwirkend auf den 1. Januar 2003 in Kraft
+gesetzt.
+
+2
