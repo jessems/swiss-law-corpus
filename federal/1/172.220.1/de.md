@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
 short: "BPG"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20020101-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalgesetz
 172.220.1
 
 (BPG)
-vom 24. März 2000 (Stand am 28. Dezember 2001)
+vom 24. März 2000 (Stand am 22. Juli 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -59,14 +59,10 @@ e.
 der dezentralisierten Verwaltungseinheiten nach Artikel 2 Absatz 3 RVOG,
 sofern die spezialgesetzlichen Bestimmungen nichts anderes vorsehen;
 
-f.
+f.7
 
-der eidgenössischen Schieds- und Rekurskommissionen nach den Artikeln 71a–71c des Verwaltungsverfahrensgesetzes vom 20. Dezember 19687;
-
-g.
-
-des Bundesgerichtes nach dem Bundesrechtspflegegesetz vom 16. Dezember
-19438.
+des Bundesstrafgerichts, soweit das Strafgerichtsgesetz vom 4. Oktober
+20028 nichts anderes vorsieht, und der eidgenössischen Schieds- und
 
 AS 2001 894
 1
@@ -82,15 +78,23 @@ SR 783.1
 6
 SR 742.31
 7
-SR 172.021
+Fassung gemäss Anhang Ziff. 5 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. Aug. 2003 (SR 173.71).
 8
-SR 173.110
+SR 173.71
 
 1
 
 172.220.1
 
 Bundespersonal
+
+Rekurskommissionen nach den Artikeln 71a–71c des Bundesgesetzes vom
+20. Dezember 19689 über das Verwaltungsverfahren;
+g.
+
+des Bundesgerichtes nach dem Bundesrechtspflegegesetz vom 16. Dezember
+194310.
 
 2 Es gilt nicht:
 
@@ -101,7 +105,7 @@ gewählten Personen;
 
 b.
 
-für Lehrlinge, die dem Bundesgesetz vom 19. April 19789 über die Berufsbildung unterstehen.
+für Lehrlinge, die dem Bundesgesetz vom 19. April 197811 über die Berufsbildung unterstehen.
 
 Art. 3
 
@@ -131,19 +135,28 @@ das Bundesgericht.
 
 2 Die eidgenössischen Schieds- und Rekurskommissionen, die Departemente, die
 
-Bundeskanzlei, die Gruppen und Ämter sowie die dezentralisierten Verwaltungseinheiten gelten als Arbeitgeber, soweit ihnen der Bundesrat die entsprechenden Befugnisse überträgt.
+Bundeskanzlei, die Gruppen und Ämter sowie die dezentralisierten Verwaltungseinheiten gelten als Arbeitgeber, soweit ihnen der Bundesrat die entsprechenden
+Befugnisse überträgt.
+3 Das Bundesstrafgericht gilt als Arbeitgeber, soweit ihm das Gesetz oder der Bundesrat die entsprechenden Befugnisse überträgt.12
+
 Art. 4
 
 Personalpolitik
 
-1 Die Ausführungsbestimmungen (Art. 37 und 38), die Arbeitsverträge (Art. 8) so-
+1 Die
 
-wie die Massnahmen und Entscheide sind so auszugestalten, dass sie zur Konkurrenzfähigkeit des Bundes auf dem Arbeitsmarkt und zur Erreichung der in den Absätzen 2 und 3 genannten Ziele beitragen.
+Ausführungsbestimmungen (Art. 37 und 38), die Arbeitsverträge (Art. 8)
+sowie die Massnahmen und Entscheide sind so auszugestalten, dass sie zur Konkurrenzfähigkeit des Bundes auf dem Arbeitsmarkt und zur Erreichung der in den
+Absätzen 2 und 3 genannten Ziele beitragen.
+
 2 Die Arbeitgeber setzen ihr Personal auf zweckmässige, wirtschaftliche und sozial
 
 verantwortbare Weise ein; sie treffen geeignete Massnahmen:
 
 9
+10
+11
+12
 
 2
 
@@ -158,6 +171,15 @@ zur persönlichen und beruflichen Entwicklung, zur Weiterbildung und Motivierung
 c.
 
 zur Kaderförderung und Managemententwicklung;
+SR 172.021
+SR 173.110
+SR 412.10
+Eingefügt durch Anhang Ziff. 5 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. Aug. 2003 (SR 173.71).
+
+Gesetz
+
+172.220.1
 
 d.
 
@@ -180,12 +202,6 @@ zum Schutz der Persönlichkeit und der Gesundheit sowie zur Arbeitssicherheit ih
 h.
 
 zur Förderung eines umweltbewussten Verhaltens am Arbeitsplatz;
-
-SR 412.10
-
-172.220.1
-
-Gesetz
 
 i.
 
@@ -215,7 +231,7 @@ prüft periodisch, ob die Ziele dieses Gesetzes erreicht werden; er erstattet de
 Massnahmen. Er vereinbart mit den parlamentarischen Aufsichtskommissionen
 Form und Inhalt der Berichterstattung.
 2 Er sorgt dafür, dass die Arbeitgeber ein geeignetes Controlling-System anwenden.
-3 Der Bundesrat kann das Personalwesen der nach Artikel 2 Absatz 4 RVOG10 mit
+3 Der Bundesrat kann das Personalwesen der nach Artikel 2 Absatz 4 RVOG13 mit
 
 Verwaltungsaufgaben betrauten Organisationen und Dritten durch eine geeignete
 Fachstelle koordinieren lassen.
@@ -231,13 +247,24 @@ geregelten Rechten und Pflichten.
 2 Soweit dieses Gesetz und andere Bundesgesetze nichts Abweichendes bestimmen,
 
 gelten für das Arbeitsverhältnis sinngemäss die einschlägigen Bestimmungen des
-Obligationenrechts11 (OR).
+Obligationenrechts14 (OR).
 3 Das Arbeitsverhältnis wird im Rahmen der Bestimmungen nach Absatz 2 durch
 
 Ausführungsbestimmungen (Art. 37), insbesondere den
 (Art. 38), und den Arbeitsvertrag (Art. 8) näher geregelt.
+13
+14
 
 Gesamtarbeitsvertrag
+
+SR 172.010
+SR 220
+
+3
+
+172.220.1
+
+Bundespersonal
 
 4 Bei
 
@@ -253,18 +280,6 @@ diese Arbeitsverhältnisse erlassen.
 6 Die Arbeitgeber können in begründeten Einzelfällen Angestellte dem OR unter-
 
 stellen.
-10
-11
-
-SR 172.010
-SR 220
-
-3
-
-172.220.1
-
-Bundespersonal
-
 7 Bei Streitigkeiten aus dem Arbeitsverhältnis des dem OR unterstellten Personals
 
 sind die zivilen Gerichte zuständig.
@@ -312,26 +327,22 @@ ren geschlossen werden. Dauert es länger, so gilt es als unbefristet. Ohne Unte
 aneinander gereihte befristete Arbeitsverhältnisse gelten ebenfalls nach fünf Jahren
 als unbefristet. Der Bundesrat kann für bestimmte Berufskategorien Ausnahmen
 vorsehen.
-3 Die Mitglieder der eidgenössischen Schieds- und Rekurskommissionen werden für
-
-die Amtsdauer nach Artikel 71c Absatz 4 des Verwaltungsverfahrensgesetzes vom
-20. Dezember 196812 gewählt.
-4 Die Bundesversammlung und das Bundesgericht können je für ihren Bereich
-regeln, welches Personal auf Amtsdauer gewählt wird.
-5 Der Bundesrat kann durch Verordnung für weiteres Personal, das vom Anstel-
-
-lungsorgan unabhängig sein muss, die Wahl auf Amtsdauer vorsehen.
-
-12
 
 4
-
-SR 172.021
 
 172.220.1
 
 Gesetz
 
+3 Die Mitglieder der eidgenössischen Schieds- und Rekurskommissionen werden für
+
+die Amtsdauer nach Artikel 71c Absatz 4 des Verwaltungsverfahrensgesetzes vom
+20. Dezember 196815 gewählt.
+4 Die Bundesversammlung und das Bundesgericht können je für ihren Bereich
+regeln, welches Personal auf Amtsdauer gewählt wird.
+5 Der Bundesrat kann durch Verordnung für weiteres Personal, das vom Anstel-
+
+lungsorgan unabhängig sein muss, die Wahl auf Amtsdauer vorsehen.
 6 Die Wahlbehörde kann das Dienstverhältnis der nach den Absätzen 3–5 gewählten
 
 Personen aus wichtigen Gründen vor Ablauf der Amtsdauer umgestalten oder auflösen.
@@ -347,7 +358,7 @@ auf jeden Zeitpunkt beendigen.
 a.
 
 beim Erreichen der Altersgrenze nach Artikel 21 des Bundesgesetzes vom
-20. Dezember 194613 über die Alters- und Hinterlassenenversicherung
+20. Dezember 194616 über die Alters- und Hinterlassenenversicherung
 (AHVG);
 
 b.
@@ -389,6 +400,18 @@ ab dem dritten Monat auf Ende des der Kündigung folgenden Monats.
 3 Nach Ablauf der Probezeit kann das Arbeitsverhältnis auf Ende jedes Monats
 
 ordentlich gekündigt werden. Dabei gelten folgende Mindestfristen:
+15
+16
+
+SR 172.021
+SR 831.10
+
+5
+
+172.220.1
+
+Bundespersonal
+
 a.
 
 drei Monate in den ersten fünf Dienstjahren;
@@ -407,16 +430,6 @@ Absätze 2 und 3 vorsehen.
 5 Der Arbeitgeber kann den Angestellten im Einzelfall eine kürzere Kündigungsfrist
 
 zugestehen, wenn keine wesentlichen Interessen entgegenstehen.
-13
-
-SR 831.10
-
-5
-
-172.220.1
-
-Bundespersonal
-
 6 Nach Ablauf der Probezeit gelten als Gründe für die ordentliche Kündigung durch
 
 den Arbeitgeber:
@@ -448,10 +461,11 @@ f.
 
 der Wegfall einer gesetzlichen oder vertraglichen Anstellungsbedingung.
 
-7 Als Grund für die fristlose Kündigung durch die Vertragsparteien gilt jeder Um-
+7 Als
 
-stand, bei dessen Vorhandensein der kündigenden Partei nach Treu und Glauben die
-Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
+Grund für die fristlose Kündigung durch die Vertragsparteien gilt jeder
+Umstand, bei dessen Vorhandensein der kündigenden Partei nach Treu und Glauben
+die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
 Art. 13
 
 Formvorschriften
@@ -476,6 +490,13 @@ Folgen bei Verletzung der Bestimmungen über die Auflösung
 
 möglich ist, eine zumutbare andere Arbeit an, wenn sie innert 30 Tagen nach Kenntnisnahme eines mutmasslichen Nichtigkeitsgrundes beim Arbeitgeber schriftlich und
 glaubhaft geltend macht, die Kündigung sei nichtig, weil sie:
+
+6
+
+172.220.1
+
+Gesetz
+
 a.
 
 wichtige Formvorschriften verletzt;
@@ -486,22 +507,11 @@ nach Artikel 12 Absätze 6 und 7 nicht begründet ist; oder
 
 c.
 
-zur Unzeit nach Artikel 336c OR14 erfolgt ist.
+zur Unzeit nach Artikel 336c OR17 erfolgt ist.
 
 2 Verlangt der Arbeitgeber bei der Beschwerdeinstanz nicht innert 30 Tagen nach
 
 Eingang der geltend gemachten Nichtigkeit die Feststellung der Gültigkeit der Kündigung, so ist die Kündigung nichtig und die betroffene Person wird mit der bisherigen oder, wenn dies nicht möglich ist, mit einer anderen zumutbaren Arbeit weiterbeschäftigt.
-
-14
-
-6
-
-SR 220
-
-172.220.1
-
-Gesetz
-
 3 Der Arbeitgeber bietet der betroffenen Person die bisherige oder, wenn dies nicht
 
 möglich ist, eine zumutbare andere Arbeit an, wenn er oder die Beschwerdeinstanz
@@ -513,7 +523,7 @@ missbräuchlich nach Artikel 336 OR ist; oder
 b.
 
 diskriminierend nach Artikel 3 oder 4 des Gleichstellungsgesetzes vom
-24. März 199515 ist.
+24. März 199518 ist.
 
 4 Für die Kündigung zur Unzeit durch die angestellte Person gilt Artikel 336d OR.
 5 Vorbehalten bleibt die Entschädigung nach Artikel 19 des vorliegenden Gesetzes.
@@ -544,8 +554,20 @@ Teuerungsausgleich
 
 1 Der Arbeitgeber richtet den Angestellten auf den Lohn oder einzelne Lohnanteile
 
-sowie auf weitere Leistungen einen angemessenen Teuerungsausgleich aus. Er berücksichtigt dabei seine wirtschaftliche und finanzielle Lage sowie die Verhältnisse
-auf dem Arbeitsmarkt.
+sowie auf weitere Leistungen einen angemessenen Teuerungsausgleich aus. Er
+berücksichtigt dabei seine wirtschaftliche und finanzielle Lage sowie die Verhältnisse auf dem Arbeitsmarkt.
+17
+18
+
+SR 220
+SR 151.1
+
+7
+
+172.220.1
+
+Bundespersonal
+
 2 Die Ausführungsbestimmungen regeln die Grundsätze.
 3 Wo das Arbeitsverhältnis durch Gesamtarbeitsvertrag (Art. 38) geregelt ist, enthält
 dieser Bestimmungen über den Teuerungsausgleich. Können sich die Vertragsparteien nicht über dessen Umfang einigen, so legt ihn das Schiedsgericht (Art. 38
@@ -558,19 +580,9 @@ Arbeitszeit, Ferien und Urlaub
 1 Die Ausführungsbestimmungen regeln die Arbeitszeit sowie die Ferien und den
 
 Urlaub; sie regeln ferner Umfang und Ausgleich von Mehrarbeit und Überzeit.
-15
-
-SR 151.1
-
-7
-
-172.220.1
-
-Bundespersonal
-
 2 Der Bundesrat regelt die maximale Normalarbeitszeit, die Mindestferien sowie den
-Mutterschaftsurlaub.
 
+Mutterschaftsurlaub.
 Art. 18
 
 Weitere Leistungen des Arbeitgebers
@@ -578,7 +590,8 @@ Weitere Leistungen des Arbeitgebers
 1 Die
 
 Ausführungsbestimmungen regeln die Ausrüstung des Personals mit den
-Geräten, den Dienstkleidern und dem Material, die zur Erfüllung der Aufgaben erforderlich ist.
+Geräten, den Dienstkleidern und dem Material, die zur Erfüllung der Aufgaben
+erforderlich ist.
 
 2 Sie regeln ferner den Ersatz der Auslagen und die Vergütung für Inkonvenienzen.
 
@@ -612,6 +625,13 @@ bisherigen Arbeit weiterbeschäftigen kann.
 5 Der Bundesrat kann durch Verordnung für weiteres Personal Entschädigungen
 
 vorsehen. Er regelt den Rahmen für allfällige Abgangsentschädigungen bei Beendigung im gegenseitigen Einvernehmen nach Artikel 10 Absatz 1.
+
+8
+
+172.220.1
+
+Gesetz
+
 6 Die Ausführungsbestimmungen regeln:
 
 a.
@@ -638,12 +658,6 @@ Wahrung der Interessen der Arbeitgeber
 1 Die Angestellten haben die ihnen übertragene Arbeit mit Sorgfalt auszuführen und
 
 die berechtigten Interessen des Bundes beziehungsweise ihres Arbeitgebers zu wahren.
-8
-
-172.220.1
-
-Gesetz
-
 2 Während der Dauer des Arbeitsverhältnisses dürfen die Angestellten keine Arbeit
 
 gegen Entgelt für Dritte leisten, soweit sie dadurch ihre Treuepflicht verletzen.
@@ -690,7 +704,14 @@ Amtsgeheimnis.
 2 Die Ausführungsbestimmungen regeln die Schweigepflicht in Ergänzung der Spe-
 
 zialgesetzgebung.
+
+9
+
+172.220.1
+
 Art. 23
+
+Bundespersonal
 
 Nebenbeschäftigung
 
@@ -716,13 +737,8 @@ vorgesehenen Einschränkungen hinaus beschränken;
 b.
 
 dem Personal über den Arbeitsvertrag hinausgehende Pflichten auferlegen.
-9
-
-172.220.1
 
 Art. 25
-
-Bundespersonal
 
 Verletzung der arbeitsrechtlichen Pflichten
 
@@ -740,9 +756,10 @@ Art. 26
 
 Vorsorgliche Massnahmen
 
-1 Der Arbeitgeber trifft die notwendigen vorsorglichen Massnahmen, wenn der ge-
+1 Der
 
-ordnete Vollzug der Aufgaben gefährdet ist.
+Arbeitgeber trifft die notwendigen vorsorglichen Massnahmen, wenn der
+geordnete Vollzug der Aufgaben gefährdet ist.
 2 Ist der Vollzug von Aufgaben durch Gründe gefährdet, die in der angestellten Per-
 
 son liegen, so kann der Arbeitgeber insbesondere das Arbeitsverhältnis mit dieser
@@ -758,10 +775,17 @@ Datenbearbeitung
 1 Der Arbeitgeber bearbeitet die für die Personal- und Lohnbewirtschaftung notwen-
 
 digen Personendaten.
+
+10
+
+172.220.1
+
+Gesetz
+
 2 Die
 
 Ausführungsbestimmungen regeln im Rahmen des Bundesgesetzes vom
-19. Juni 199216 über den Datenschutz:
+19. Juni 199219 über den Datenschutz:
 a.
 
 die Voraussetzungen und die Zuständigkeit für die Bearbeitung besonders
@@ -782,17 +806,6 @@ die Datensicherheit; sie können den Datenzugriff im Abrufverfahren vorsehen.
 3 Die zuständigen Stellen dürfen Personendaten an Dritte nur weitergeben, wenn
 
 dafür eine rechtliche Grundlage besteht oder die betroffene Person der Datenweitergabe schriftlich zugestimmt hat.
-
-16
-
-10
-
-SR 235.1
-
-172.220.1
-
-Gesetz
-
 Art. 28
 
 Gesundheitsdaten
@@ -812,6 +825,8 @@ so darf die Weitergabe nur mit Ermächtigung der in den Ausführungsbestimmungen
 zu bezeichnenden Stelle erfolgen.
 4 Die Ermächtigung nach Absatz 3 wird verweigert, wenn:
 
+19
+
 a.
 
 die Person, über die Auskunft verlangt wird, ein überwiegendes Interesse an
@@ -819,11 +834,20 @@ der Geheimhaltung hat; oder
 
 b.
 
-diese den Arbeitgeber in der Durchführung seiner Aufgaben wesentlich beeinträchtigen würde; oder
+diese den Arbeitgeber in der Durchführung seiner Aufgaben wesentlich
+beeinträchtigen würde; oder
 
 c.
 
 öffentliche Interessen es verlangen.
+
+SR 235.1
+
+11
+
+172.220.1
+
+Bundespersonal
 
 4. Abschnitt: Massnahmen zu Gunsten des Personals
 Art. 29
@@ -835,9 +859,7 @@ Arbeitsverhinderung und Tod
 Ausführungsbestimmungen regeln die Leistungen der Arbeitgeber an die
 Angestellten bei Arbeitsverhinderung wegen Krankheit, Unfall, Invalidität, Militär-,
 Zivilschutz- und Zivildienst sowie bei Mutterschaft.
-2 Sie regeln die Leistungen an die Hinterbliebenen beim Tod der angestellten Per-
-
-son.
+2 Sie regeln die Leistungen an die Hinterbliebenen beim Tod der angestellten Person.
 3 Sie regeln ferner die Anrechnung der Leistungen obligatorischer in- und ausländischer Sozialversicherungen an den Lohn und weitere Leistungen.
 
 Art. 30
@@ -851,14 +873,7 @@ haften, tritt der Arbeitgeber im Zeitpunkt des Ereignisses bis zur Höhe seiner 
 
 Person, ihre Verwandten in auf- und absteigender Linie oder mit ihr in häuslicher
 Gemeinschaft lebende Personen nur zu, wenn sie die Arbeitsverhinderung absichtlich oder grobfahrlässig herbeigeführt haben.
-
-11
-
-172.220.1
-
 Art. 31
-
-Bundespersonal
 
 Sozialmassnahmen und Sozialleistungen
 
@@ -880,7 +895,15 @@ Arbeitsverhältnis durch Gesamtarbeitsvertrag (Art. 38) geregelt ist, legen die 
 einigen, so legt das Schiedsgericht (Art. 38 Abs. 3) den Sozialplan fest.
 5 Die Ausführungsbestimmungen können weitere Massnahmen und Leistungen zur
 
-sozialen Sicherung des Personals vorsehen, insbesondere die Unterstützung bei beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung.
+sozialen Sicherung des Personals vorsehen, insbesondere die Unterstützung bei
+beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung.
+
+12
+
+172.220.1
+
+Gesetz
+
 Art. 32
 
 Weitere Massnahmen und Leistungen
@@ -918,14 +941,8 @@ Vergünstigungen auf Leistungen und Erzeugnissen des Bundes.
 5. Abschnitt: Mitwirkung und Sozialpartnerschaft
 Art. 33
 1 Die Arbeitgeber informieren das Personal und seine Organisationen rechtzeitig und
+
 umfassend über alle wichtigen Personalangelegenheiten.
-
-12
-
-172.220.1
-
-Gesetz
-
 2 Sie konsultieren das Personal und seine Organisationen insbesondere:
 
 a.
@@ -948,13 +965,23 @@ Betriebsteils auf einen Dritten;
 
 e.
 
-im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 196417.
+im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 196420.
 
 3 Sie führen mit den Organisationen des Personals Verhandlungen.
 4 Die Ausführungsbestimmungen regeln die Mitwirkung des Personals und seiner
 
 Organisationen. Sie können Beratungs-, Schlichtungs- und Entscheidungsorgane
 vorsehen, die paritätisch zusammengesetzt sein können.
+
+20
+
+SR 822.11
+
+13
+
+172.220.1
+
+Bundespersonal
 
 6. Abschnitt: Verfahren
 Art. 34
@@ -964,11 +991,8 @@ Streitigkeiten aus dem Arbeitsverhältnis
 1 Kommt bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande, so
 
 erlässt der Arbeitgeber eine Verfügung.
-2 Das erstinstanzliche Verfahren sowie das Beschwerdeverfahren nach
+2 Das erstinstanzliche Verfahren sowie das Beschwerdeverfahren nach den Artikeln 35 und 36 sind kostenlos, ausser bei Mutwilligkeit.
 
-den Arti-
-
-keln 35 und 36 sind kostenlos, ausser bei Mutwilligkeit.
 Art. 35
 
 Interne Beschwerde
@@ -986,26 +1010,20 @@ Art. 36
 Personalrekurskommission und besondere richterliche
 Beschwerdeinstanzen
 
-1 Die Beschwerdeentscheide der internen Beschwerdeinstanz nach Artikel 35 Ab-
-
-satz 1 sowie die Verfügungen der Organe nach Artikel 35 Absatz 2 können bei der
-eidgenössischen Personalrekurskommission angefochten werden.
+1 Die Beschwerdeentscheide der internen Beschwerdeinstanz nach Artikel 35
+Absatz 1 sowie die Verfügungen der Organe nach Artikel 35 Absatz 2 können bei
+der eidgenössischen Personalrekurskommission angefochten werden.
 2 Beschwerden
 
-gegen Verfügungen, die ein Arbeitsverhältnis bei der eidgenössischen Personalrekurskommission oder beim Eidgenössischen Versicherungsgericht betreffen, werden vom Bundesgericht beurteilt. Beschwerden gegen Verfü17
-
-SR 822.11
-
-13
-
-172.220.1
-
-Bundespersonal
-
-gungen, die ein Arbeitsverhältnis beim Bundesgericht betreffen, werden vom Eidgenössischen Versicherungsgericht beurteilt.
+gegen Verfügungen, die ein Arbeitsverhältnis bei der eidgenössischen Personalrekurskommission oder beim Eidgenössischen Versicherungsgericht betreffen, werden vom Bundesgericht beurteilt. Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesgericht betreffen, werden vom Eidgenössischen Versicherungsgericht beurteilt.
 3 Streitigkeiten
 
-über leistungsabhängige Lohnanteile unterliegen nicht der Beschwerde an die eidgenössische Personalrekurskommission.
+über leistungsabhängige Lohnanteile unterliegen
+Beschwerde an die eidgenössische Personalrekurskommission.
+
+nicht
+
+der
 
 7. Abschnitt: Ausführungsbestimmungen
 Art. 37
@@ -1020,6 +1038,13 @@ die Arbeitgeber in der zur Aufgabenerfüllung notwendigen Autonomie nicht einsch
 Parlamentsdienste und des Bundesgerichts, soweit die Bundesversammlung oder das
 Bundesgericht für ihr Personal nicht ergänzende oder abweichende Bestimmungen
 erlassen.
+
+14
+
+172.220.1
+
+Gesetz
+
 3 Der Bundesrat kann die Zuständigkeit zum Erlass von Ausführungsbestimmungen
 
 an die Arbeitgeber, oder, wo sich dies sachlich aufdrängt, an geeignete Fachstellen
@@ -1037,11 +1062,10 @@ vom Bundesrat dazu ermächtigten Arbeitgeber schliessen für ihren Bereich mit d
 Personalverbänden Gesamtarbeitsverträge (GAV) ab.
 2 Der GAV gilt grundsätzlich für sämtliches Personal des betreffenden Arbeitgebers.
 3 Der GAV sieht ein Schiedsgericht vor. Dieses entscheidet bei Uneinigkeit der
+
 Vertragsparteien über den Umfang des Teuerungsausgleichs und über die gesamtarbeitsvertragliche Regelung des Sozialplans. Die Vertragsparteien können im GAV
 dem Schiedsgericht Entscheidbefugnisse in weiteren Fällen von Uneinigkeit übertragen.
 4 Die Vertragsparteien können im GAV insbesondere vorsehen:
-
-14
 
 a.
 
@@ -1054,11 +1078,8 @@ b.
 
 die Erhebung von Beiträgen für den Vollzug des GAV.
 
-172.220.1
-
-Gesetz
-
 5 Kommt zwischen den Sozialpartnern kein GAV zu Stande, so rufen sie bezüglich
+
 der strittigen Fragen eine Schlichtungskommission an. Diese unterbreitet ihnen
 Lösungsvorschläge.
 
@@ -1067,23 +1088,34 @@ Art. 39
 
 Aufhebung bisherigen Rechts
 
-1 Das Beamtengesetz vom 30. Juni 192718 wird aufgehoben.
+1 Das Beamtengesetz vom 30. Juni 192721 wird aufgehoben.
 2 Artikel 48 Absätze 1–5ter des Beamtengesetzes vom 30. Juni 1927 bleibt weiterhin
 
 in Kraft.
 3 Der Bundesrat kann vorsehen, dass weitere Bestimmungen des Beamtengesetzes
 
 vom 30. Juni 1927 für beschränkte Zeit weiterhin in Kraft bleiben.
+
+21
+
+SR 172.221.10
+
+15
+
+172.220.1
+
 Art. 40
+
+Bundespersonal
 
 Änderung bisherigen Rechts
 
-1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196819 wird wie folgt geändert:
+1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196822 wird wie folgt geändert:
 Ingress
 ...
 Art. 71c Abs. 4
 ...
-2. Das Bundesgesetz vom 6. Oktober 198920 über Besoldung und berufliche
+2. Das Bundesgesetz vom 6. Oktober 198923 über Besoldung und berufliche
 Vorsorge der Magistratspersonen wird wie folgt geändert:
 Ingress
 ...
@@ -1091,34 +1123,34 @@ Art. 1 Abs. 1 und 4
 1 ...
 4 Aufgehoben
 
-18
-19
-20
-
-SR 172.221.10
-SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 172.121. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-15
-
-172.220.1
-
-Bundespersonal
-
-3. Das Bundesrechtspflegegesetz vom 16. Dezember 194321 wird wie folgt geändert:
+3. Das Bundesrechtspflegegesetz vom 16. Dezember 194324 wird wie folgt geändert:
 Ingress
 ...
 Art. 100 Abs. 1 Bst. e
 ...
 Art. 104 Bst. c Ziff. 2
 Aufgehoben
-4. Das Bundesgesetz vom 4. Oktober 197422 über Massnahmen zur Verbesserung
+
+22
+23
+24
+
+16
+
+SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 172.121. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+172.220.1
+
+Gesetz
+
+4. Das Bundesgesetz vom 4. Oktober 197425 über Massnahmen zur Verbesserung
 des Bundeshaushaltes wird wie folgt geändert:
 Ingress
 ...
 Art. 2 und 2a
 Aufgehoben
-
 Art. 41
 
 Übergangsbestimmungen
@@ -1127,30 +1159,38 @@ Art. 41
 
 rungsbestimmungen nach Artikel 37 oder des GAV nach Artikel 38 richtet sich das
 Arbeitsverhältnis:
-
-21
-22
-23
-
-24
-25
-
-16
-
 a.
 
-bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195923;
+bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195926;
 
 b.
 
 bei den Schweizerischen Bundesbahnen nach der Angestelltenordnung der
-SBB vom 2. Juli 199324;
+SBB vom 2. Juli 199327;
 
 c.
 
-bei der Schweizerischen Post nach der Angestelltenordnung Post25.
+bei der Schweizerischen Post nach der Angestelltenordnung Post28.
 
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+2 Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz
+
+vom 30. Juni 192729 stützten, zeitlich begrenzt für anwendbar erklären.
+3 Wurde zu einer Streitigkeit über Ansprüche aus dem Arbeitsverhältnis vor dem
+
+Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Beschwerdeverfahren nach dem alten Recht.
+4 Arbeitsverhältnisse, die vor Inkrafttreten dieses Gesetzes gemäss dem Beamten-
+
+gesetz vom 30. Juni 1927 bestehen, gelten automatisch nach dem neuen Recht, es
+sei denn, sie seien durch ordentliche Kündigung oder Nichtwiederwahl gemäss
+altem Recht aufgelöst worden.
+
+25
+26
+
+27
+28
+29
+
 SR 611.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
@@ -1160,50 +1200,35 @@ SR 611.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 2958. AS 2001 2197 Anhang Ziff. I 4]
 SR 742.389.21
 SR 781.611/.637
-
-172.220.1
-
-Gesetz
-
-2 Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz
-vom 30. Juni 192726 stützten, zeitlich begrenzt für anwendbar erklären.
-3 Wurde zu einer Streitigkeit über Ansprüche aus dem Arbeitsverhältnis vor dem In-
-
-krafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Beschwerdeverfahren nach dem alten Recht.
-4 Arbeitsverhältnisse, die vor Inkrafttreten dieses Gesetzes gemäss dem Beamten-
-
-gesetz vom 30. Juni 1927 bestehen, gelten automatisch nach dem neuen Recht, es
-sei denn, sie seien durch ordentliche Kündigung oder Nichtwiederwahl gemäss altem Recht aufgelöst worden.
-Art. 42
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten; er kann das Gesetz zeitlich und nach
-
-Personalkategorien gestaffelt in Kraft setzen.
-
-Datum des Inkrafttretens:
-für die SBB: 1. Januar 200127
-für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, die eidgenössischen
-Rekurs- und Schiedskommissionen, das Bundesgericht und die Parlamentsdienste28 sowie die
-Post29:
-1. Januar 2002
-
-26
-27
-28
-29
-
 SR 172.221.10
-Art. 1 Abs. 1 der V vom 20. Dez. 2000 (SR 172.220.112)
-Art. 1 Abs. 1 der V vom 3. Juli 2001 (SR 172.220.111.2)
-Art. 1 Abs. 1 der V vom 21. Nov. 2001 (SR 172.220.116)
 
 17
 
 172.220.1
 
-18
+Art. 42
 
 Bundespersonal
+
+Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten; er kann das Gesetz zeitlich und nach
+Personalkategorien gestaffelt in Kraft setzen.
+
+Datum des Inkrafttretens:
+für die SBB: 1. Januar 200130
+für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, die eidgenössischen
+Rekurs- und Schiedskommissionen, das Bundesgericht und die Parlamentsdienste31 sowie die
+Post32:
+1. Januar 2002
+
+30
+31
+32
+
+18
+
+Art. 1 Abs. 1 der V vom 20. Dez. 2000 (SR 172.220.112)
+Art. 1 Abs. 1 der V vom 3. Juli 2001 (SR 172.220.111.2)
+Art. 1 Abs. 1 der V vom 21. Nov. 2001 (SR 172.220.116)
