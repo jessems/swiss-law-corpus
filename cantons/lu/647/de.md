@@ -1,0 +1,844 @@
+---
+jurisdiction: "LU"
+number: "647"
+title: "Gesetz über die Grundstückgewinnsteuer"
+lang: "de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/51494/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9764"
+format: "pdf"
+---
+
+Gesetz
+über die Grundstückgewinnsteuer
+vom 31. Oktober 1961 *
+
+Der Grosse Rat des Kantons Luzern,
+auf den Antrag des Regierungsrates 1 und den Bericht einer Kommission,
+
+beschliesst:
+
+1. Steuerpflicht
+
+§12
+
+Gegenstand der Steuer 3
+
+Der Grundstückgewinnsteuer unterliegen Gewinne aus Veräusserung von Grundstücken oder von Anteilen
+an solchen; ausgenommen sind Gewinne aus Veräusserung von Geschäftsvermögen, die der Einkommensoder Gewinnsteuer unterliegen.
+1
+
+2
+
+Der Grundstückgewinnsteuer unterliegen ferner:
+
+1. Gewinne aus der Veräusserung land- und forstwirtschaftlicher Grundstücke durch natürliche Personen,
+soweit sie nach diesem Gesetz bemessen werden und nicht der Einkommenssteuer unterliegen; 4
+2. Gewinne aus dem Handel mit Grundstücken, wenn im Kanton lediglich eine Steuerpflicht aus
+Grundeigentum besteht.
+
+Die Grundstückgewinnsteuer wird gemeinsam vom Kanton und der Einwohnergemeinde erhoben, in der das
+veräusserte Grundstück gelegen ist.
+3
+
+§2
+1
+
+Begriff des Grundstücks
+
+Grundstücke im Sinn dieses Gesetzes sind:
+
+1. die Liegenschaften, mit Einschluss der Fahrnisbauten, die dem Grundeigentümer gehören und mit dem
+Grundstück derart verbunden sind, dass sie mit ihm eine wirtschaftliche Einheit bilden;
+2. die in das Grundbuch aufgenommenen selbständigen und dauernden Rechte;
+3. die Bergwerke.
+
+Grundstücke, die eine wirtschaftliche Einheit bilden, werden bei der Berechnung der
+Grundstückgewinnsteuer als Ganzes behandelt.
+2
+
+§3
+
+Steuerbegründende Veräusserung 5
+
+Als Veräusserung gelten: 5
+
+1. die Übertragung des Eigentums an einem Grundstück oder des Anteils an gemeinschaftlichem Eigentum;
+2. die Übertragung der wirtschaftlichen Verfügungsmacht über ein Grundstück, insbesondere durch
+Veräusserung von Beteiligungen an Immobiliengesellschaften; 6
+3. die Veräusserung des Kaufsrechts, Vorkaufsrechts oder Rückkaufsrechts an einem Grundstück. Als
+Veräusserung gilt auch der entgeltliche Verzicht auf eines dieser Rechte; 5
+4. der Eintritt eines Dritten in einen Kaufvertrag oder Kaufvorvertrag um ein Grundstück. Als Veräusserung
+gilt auch der entgeltliche Verzicht auf die Rechte aus Kaufvertrag oder Kaufvorvertrag; 5
+5. die Belastung von Grundstücken mit privatrechtlichen Dienstbarkeiten oder öffentlich-rechtlichen
+Eigentumsbeschränkungen, wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert der
+Grundstücke dauernd und wesentlich beeinträchtigen und die Belastung gegen Entgelt erfolgt. Die
+Besteuerung als Grundstückgewinn unterbleibt, soweit das Entgelt der Einkommenssteuer unterliegt; 5
+6. die Überführung von Grundstücken oder Anteilen an solchen vom Privatvermögen in das
+Geschäftsvermögen; 5
+7. die Übertragung von Beteiligungsrechten des Privatvermögens an Immobiliengesellschaften, wenn diese
+Beteiligungsrechte ein Sondernutzungsrecht (z.B. ein Wohnrecht) an einer Wohneinheit verkörpern 7 .
+§48
+1
+
+Steueraufschiebende Veräusserung
+
+Die Besteuerung wird aufgeschoben
+
+1. bei Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug und Schenkung
+unter Vorbehalt von § 17 Absatz 3;
+2. bei Eigentumswechsel unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung
+ausserordentlicher Beiträge eines Ehegatten an den Unterhalt der Familie (Art. 165 ZGB 9 ) und zur
+Abgeltung scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
+3. bei Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung
+landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder bei drohender
+Enteignung;
+4. bei Veräusserung durch eine nach § 70 Absatz 1e–i des Steuergesetzes steuerbefreite Institution, soweit
+der Veräusserungserlös zum Erwerb eines Ersatzobjektes in der Schweiz verwendet wird. Die Bestimmungen
+von § 78 des Steuergesetzes gelten sinngemäss;
+5. bei Umstrukturierungen im Sinn der §§ 26 und 75 des Steuergesetzes in Fällen, die dem Geltungsbereich
+dieses Gesetzes (§ 1) unterliegen; 10
+6. bei vollständiger oder teilweiser Veräusserung eines selbstbewirtschafteten land- oder
+forstwirtschaftlichen Grundstücks, soweit der Veräusserungserlös ein Jahr vor oder zwei Jahre nach der
+Veräusserung zum Erwerb eines ertragsmässig gleichwertigen, selbstbewirtschafteten Ersatzgrundstücks in
+der Schweiz oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen
+Grundstücke verwendet wird;
+7. bei Veräusserung einer dauernd und ausschliesslich selbstgenutzten Wohnliegenschaft (Einfamilienhaus
+oder Eigentumswohnung mit Ausnahme von Ferien- und Zweitwohnungen), soweit der Veräusserungserlös
+ein Jahr vor oder zwei Jahre nach der Veräusserung zum Erwerb oder zum Bau einer gleich genutzten
+Ersatzliegenschaft in der Schweiz verwendet wird.
+
+Bei Veräusserung eines Grundstücks, bei dessen Erwerb oder für dessen Verbesserung ein Steueraufschub
+gemäss Absatz 1 Ziffer 4, 6 oder 7 gewährt wurde, ist der wieder angelegte Gewinn von den Anlagekosten
+abzurechnen.
+2
+
+Wird ein Aufschub gemäss Absatz 1 Ziffer 6 oder 7 gewährt, kann die Frist von zwei Jahren in begründeten
+Fällen auf höchstens vier Jahre erstreckt werden.
+3
+
+Bei einer steuerbegründenden Veräusserung des in einem andern Kanton gelegenen Ersatzgrundstücks kann
+der im Kanton Luzern aufgeschobene Gewinn im Sinn von Absatz 2 nachbesteuert werden, soweit der
+andere Kanton im analogen Fall die Nachbesteuerung beansprucht. Der Regierungsrat kann darüber mit
+andern Kantonen Gegenrechtsvereinbarungen abschliessen.
+4
+
+§ 5 11
+1
+
+Steuerbefreiung
+
+Von der Grundstückgewinnsteuer sind befreit:
+
+1. Der Bund und seine Anstalten nach Massgabe des Bundesrechts; 12
+2. Gewinne aus Veräusserung durch den Staat Luzern, eine luzernische Einwohner-, Bürger- oder
+Kirchgemeinde, sofern das Grundstück innerhalb der betreffenden Gemeinde liegt.
+Ziffer 3 12
+
+Absatz 2 12
+§6
+
+Steuerschuldner
+
+Die Grundstückgewinnsteuer wird vom Veräusserer geschuldet. Stand das Grundstück in
+gemeinschaftlichem Eigentum, so haften die Veräusserer bei Gesamteigentum solidarisch, bei Miteigentum
+nach Massgabe ihrer Beteiligung.
+1
+
+Die vertragliche Vergütung der Grundstückgewinnsteuer durch den Erwerber befreit den Veräusserer nicht
+von der Steuerpflicht.
+2
+
+2. Grundlagen der Steuerbemessung
+
+§7
+
+Grundstückgewinn
+
+Als Grundstückgewinn gilt der Mehrbetrag des Veräusserungswerts gegenüber dem Anlagewert des
+Grundstücks.
+1
+
+Bei Erwerb durch steueraufschiebende Veräusserung wird für die Berechnung des Anlagewerts auf die
+letzte steuerbegründende Veräusserung abgestellt. 13
+2
+
+§8
+
+Anlagewert
+
+Der Anlagewert ergibt sich aus dem Erwerbspreis und den gesetzlichen Anrechnungen.
+§9
+
+Erwerbspreis
+
+a. Grundsatz
+Als Erwerbspreis gilt der Wert der Leistungen, die für den Erwerb des Grundstücks erbracht worden sind.
+Sofern keine Nachsteuer mehr erhoben werden kann und die erwerbende Person die ungenügende
+Versteuerung mitverursacht hat, sind bei der Veranlagung der letzten steuerbegründenden Veräusserung
+nicht berücksichtigte Leistungen nicht anrechenbar. 14
+1
+
+Ist der Erwerbspreis nicht feststellbar, so gilt als solcher der Verkehrswert im Zeitpunkt des Erwerbs durch
+den Veräusserer oder den Rechtsvorgänger. 15
+2
+
+Sachleistungen neben dem zahlenmässig vereinbarten Erwerbspreis sind zum Verkehrswert im Zeitpunkt
+des Erwerbs anzurechnen, Leistungen auf Lebenszeit einer Person zum Barwert.
+3
+
+Zahlungen für Fahrhabe, Wert der Geschäftskundschaft und dergleichen sind nicht Bestandteil des
+Erwerbspreises.
+4
+
+§ 10 16
+
+b. Besondere Fälle
+
+Absatz 1 17
+
+Bei Veräusserung von Grundstücken, die vorher vom Geschäfts- ins Privatvermögen überführt worden sind,
+gilt der für die Einkommensbesteuerung massgebliche Überführungswert als Erwerbspreis, sofern die
+Überführung Gegenstand einer Einkommenssteuerveranlagung war.
+2
+
+§ 11
+
+c. Altbesitz
+
+Liegt der massgebende Erwerb über 30 Jahre zurück, so gilt die vor 30 Jahren bestehende Katasterschatzung
+mit einem Zuschlag von 25 Prozent als Erwerbspreis. Ergibt jedoch der Erwerbspreis beim massgebenden
+Erwerb, mit Einbezug der über 30 Jahre zurückliegenden Posten nach den §§ 12 und 13 18 , einen grösseren
+Wert, so wird der Anlagewert aufgrund des massgebenden Erwerbs ermittelt.
+1
+
+Kein Zuschlag erfolgt bei nichtlandwirtschaftlichen Grundstücken, deren Katasterwert nach dem
+Schatzungsgesetz vom 27. Juni 1961, in der Fassung vom 21. Juni 1988, neu ermittelt wurde. 19
+2
+
+§ 12
+
+Anrechnungen zum Erwerbspreis
+
+a. Abzüge
+Vom Erwerbspreis wird abgezogen das Entgelt für Errichtung einer Dienstbarkeit oder Grundlast auf dem
+Grundstück oder für den Verzicht auf eine Dienstbarkeit oder Grundlast zugunsten des Grundstücks.
+§ 13
+1
+
+b. Zuschläge für Aufwendungen
+
+Zum Erwerbspreis werden hinzugerechnet:
+
+1. die Kosten des Erwerbs, wie Beurkundungskosten, grundbuchamtliche Kosten, Kosten für die Errichtung
+von Grundpfandrechten, Handänderungssteuern; 20
+2. Auslagen für die Durchführung des Erwerbsgeschäfts, insbesondere übliche Mäklerprovisionen; 20
+3. Aufwendungen für dauernde Wertvermehrung;
+4. Aufwendungen für Behebung der beim Erwerb vorhandenen grossen Verwahrlosung des Grundstücks;
+5. Kosten der baulichen Erschliessung des Grundstücks;
+6. die Entschädigung für die Errichtung einer Dienstbarkeit oder Grundlast zugunsten des Grundstücks oder
+für die Ablösung einer Dienstbarkeit oder Grundlast auf dem Grundstück;
+7. Beiträge an die Erstellung oder Korrektion von Strassen und Trottoiren, an Gewässerverbauungen, an die
+Erstellung von Wasserleitungen und Kanalisationen usw.
+Ziffer 8 21
+
+Aufwendungen, die bei der Einkommenssteuer als Abzüge berücksichtigt worden sind, und der Wert
+eigener Arbeit, der nicht als Einkommen versteuert worden ist, können nicht geltend gemacht werden. Die
+eigene Arbeit des Eigentümers wird, sofern sie zum Erwerbspreis hinzuzurechnen ist, zu dem Betrag
+eingesetzt, der für die Ausführung durch einen Dritten hätte ausgelegt werden müssen. 20
+2
+
+Versicherungsleistungen sowie Beiträge von Bund, Kanton und Gemeinde, für die der Veräusserer nicht
+ersatz- oder rückerstattungspflichtig ist, werden vom Anlagewert abgerechnet. 20
+3
+
+§§ 14 und 15 22
+§ 16
+
+Anlagewert bei Teilveräusserung
+
+Wird nur ein Teil des Grundstücks veräussert, so berechnet sich sein Anlagewert nach Massgabe seines
+wertmässigen Anteils am Gesamtanlagewert.
+1
+
+Waren beim Erwerb die Teile des Gesamtgrundstücks ungleichwertig, so wird es bei der ersten
+Teilveräusserung in Wertzonen gegliedert. Diese Festsetzung der Teilanlagewerte ist bei späteren
+Teilveräusserungen verbindlich.
+2
+
+§ 17
+1
+
+Veräusserungswert
+
+Der Veräusserungswert ist gleich dem Veräusserungspreis, vermindert um die gesetzlichen Abzüge.
+
+Bei Überführung von Grundstücken oder von Anteilen an solchen aus dem Privatvermögen in das
+Geschäftsvermögen gilt als Veräusserungswert der Wert, zu dem das Vermögensobjekt in der Unternehmung
+aktiviert wird. 23
+2
+
+Bei der ganz oder teilweise unentgeltlichen Zuwendung eines Grundstücks an eine Person, die der
+Gewinnsteuer unterliegt, gilt als Veräusserungswert der Wert, zu dem das Grundstück bei dieser Person
+3
+
+aktiviert wird. 24
+§ 18
+1
+
+Veräusserungspreis
+
+Als Veräusserungspreis gelten alle Leistungen des Erwerbers. 25
+
+Beim Tausch gilt der Verkehrswert des eingetauschten Grundstücks im Zeitpunkt des Tausches als
+Veräusserungspreis, zuzüglich eine empfangene und abzüglich eine geleistete Aufzahlung. Als Verkehrswert
+gilt der Preis, der bei einer Veräusserung im gewöhnlichen Geschäftsverkehr mutmasslich erzielt werden
+könnte. 26
+2
+
+3
+
+Die Bestimmungen von § 9 Absatz 2–4 finden sinngemäss Anwendung. 26
+
+Die Verpflichtung des Veräusserers gegenüber dem Erwerber des Grundstücks, bestimmte künftige
+Leistungen zu machen, wie die Erstellung einer Erschliessungsstrasse, einer Kanalisation und dergleichen,
+wird berücksichtigt, wenn die Leistung im Zeitpunkt der Steuerfestsetzung masslich bestimmbar und die
+Ausführung gewiss ist. 26
+4
+
+Vergütungen für Nachteile, die dem Veräusserer aus der Veräusserung entstehen, wie Minderwert des
+Restgrundstücks, notwendige bauliche Aufwendungen und dergleichen, sind nicht Bestandteil des
+Veräusserungspreises. 26
+5
+
+§ 19
+1
+
+Abzüge vom Veräusserungspreis
+
+Vom Veräusserungspreis werden abgezogen:
+
+1. der Wert des Mehrbestands von Kulturen, insbesondere von Wald, gegenüber dem Wert des Bestands im
+Zeitpunkt des massgebenden Erwerbs; 27
+2. die Kosten der Handänderung, wie Beurkundungskosten, grundbuchamtliche Kosten, Kosten für die
+Errichtung von Grundpfandrechten, Handänderungsgebühren usw.;
+3. Auslagen für die Durchführung des Veräusserungsgeschäfts, insbesondere übliche Mäklerprovisionen 27 .
+
+Wegen wirtschaftlicher Nachteile, die dem Veräusserer nach der Veräusserung entstehen, z.B. Minderwert
+der Restliegenschaft, darf unter Vorbehalt von § 18 Absatz 4 kein Abzug gemacht werden.
+2
+
+§ 20
+
+Übernahme der Grundstückgewinnsteuer durch den Erwerber
+
+Hat sich der Erwerber zur Vergütung der Grundstückgewinnsteuer verpflichtet, so wird bei der
+Steuerberechnung der Veräusserungspreis so erhöht, dass sich nach Abzug der hieraus errechneten
+Grundstückgewinnsteuer der vertragliche Veräusserungspreis ergibt.
+§ 21
+
+Verlustausgleich
+
+Der Verlust bei einer Teilveräusserung kann vom Grundstückgewinn bei der nächsten und bei späteren
+Teilveräusserungen abgezogen werden.
+1
+
+Der Verlustausgleich ist nur zulässig bei Veräusserungen, die binnen 30 Jahren nach Abschluss des
+Verlustgeschäfts getätigt werden. 28
+2
+
+3. Steuermass
+
+§ 22 29
+
+Steuerberechnung
+
+a. Steuersatz
+Die einfache Steuer wird nach dem Einkommenssteuertarif (§ 57 Absätze 1 und 3 des Steuergesetzes) zu
+dem Satz berechnet, der sich für den Gewinn allein ergibt.
+1
+
+2
+
+Gewinne bis Fr. 13 000.– werden nicht besteuert. 30
+
+§ 23 31
+
+b. Steuerfuss
+
+Der Steuerfuss beträgt 4,2 Einheiten.
+§ 24 32
+
+c. Zuschläge und Ermässigungen
+
+War das Grundstück während weniger als sechs Jahren im Besitz des Veräusserers, so wird der Steuerbetrag
+mit jedem vollen Jahr, um das die Besitzesdauer kürzer ist, um 10 Prozent erhöht. Die Steuer darf jedoch 40
+Prozent des Grundstückgewinns nicht übersteigen.
+1
+
+War das Grundstück während mehr als acht Jahren im Besitz des Veräusserers, so wird der Steuerbetrag für
+jedes weitere volle Jahr um 1 Prozent ermässigt, höchstens aber um 25 Prozent.
+2
+
+Bei der Berechnung der Besitzdauer ist auf den massgebenden Erwerb beziehungsweise die massgebende
+Veräusserung abzustellen. Als massgebender Erwerb gilt die letzte steuerbegründende Veräusserung.
+Stichtag ist der Eintrag in das Grundbuch (Tagebuch) oder der Tag des Vertragsabschlusses, sofern kein
+Grundbucheintrag erfolgt. 33
+3
+
+Für die Veräusserung nach erfolgter Überführung des Grundstücks vom Geschäfts- ins Privatvermögen gilt:
+Ein Zuschlag nach Absatz 1 entfällt, sofern das Grundstück mindestens fünf Jahre im Geschäftsvermögen
+war; für die Ermässigung nach Absatz 2 ist der Zeitpunkt der Überführung ins Privatvermögen massgebend.
+4
+
+33
+
+4. Steuerfestsetzung 34
+
+§ 25 35
+1
+
+Veranlagungsbehörde und Delegation
+
+Der Gemeinderat ist Veranlagungsbehörde.
+
+Er kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine Verwaltungsstelle
+bezeichnen.
+2
+
+3
+
+Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
+
+§ 26
+
+Selbsteinschätzung
+
+Der Gemeinderat fordert, sobald er von der Veräusserung Kenntnis erhalten hat, den Veräusserer auf,
+binnen 30 Tagen die zur Berechnung der Grundstückgewinnsteuer notwendigen Angaben zu machen und die
+entsprechenden Beweismittel aufzulegen. Die Frist kann erstreckt werden. 36
+1
+
+In den Fällen, in denen kein Grundbucheintrag erfolgt, hat der Veräusserer innert 30 Tagen seit der
+Veräusserung dem Gemeinderat den Abgabetatbestand zu melden und die entsprechenden Beweismittel
+vorzulegen. Die Frist für die Vorlage von Beweismitteln kann erstreckt werden. 36
+2
+
+Absätze 3–5 37
+§ 27 38
+
+Veranlagung
+
+Die Veranlagungsbehörde überprüft die Selbsteinschätzung, nimmt die erforderlichen Untersuchungen vor
+und setzt die Grundstückgewinnsteuer fest. Wurde trotz Mahnung keine Selbstdeklaration eingereicht oder
+kann die Steuer mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, wird die Veranlagung
+nach pflichtgemässem Ermessen vorgenommen.
+1
+
+2
+
+Der Veranlagungsentscheid soll enthalten:
+
+1. die Grundlagen der Steuerberechnung und die Abweichungen von der Selbsteinschätzung;
+2. den Steuerbetrag;
+3. die Feststellung des gesetzlichen Grundpfandrechts (§ 32);
+4. die Rechtsmittelbelehrung.
+
+Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person
+sowie für die Bescheinigungs-, Auskunfts- und Meldepflicht Dritter gelten zusätzlich die Bestimmungen des
+Steuergesetzes sinngemäss.
+3
+
+§ 27a 39
+§ 28 40
+
+Einsprache
+
+Gegen die Veranlagung kann bei der Veranlagungsbehörde innert 30 Tagen nach Zustellung schriftlich
+Einsprache erhoben werden. Die Bestimmungen von § 154 des Steuergesetzes gelten sinngemäss.
+1
+
+2
+
+Einspracheberechtigt sind der Veräusserer, die kantonale Steuerverwaltung, der Regierungsstatthalter sowie
+
+der Erwerber, der vertraglich die Vergütung der Grundstückgewinnsteuer übernommen hat.
+
+3
+
+Wird das gesetzliche Pfandrecht beansprucht, ist auch der Grundeigentümer einspracheberechtigt.
+
+§ 29 41
+
+Beteiligung mehrerer Gemeinden
+
+Liegen Grundstücke, welche eine wirtschaftliche Einheit bilden, in mehreren Gemeinden, ist die
+Veranlagung und der Bezug von jener Gemeinde vorzunehmen, in welcher der wertmässig grösste Teil liegt.
+1
+
+Sind die Gemeinden uneinig über die Zuständigkeit zur Veranlagung, entscheidet darüber die kantonale
+Steuerverwaltung endgültig.
+2
+
+Der Steuerertrag wird im Verhältnis der auf die einzelnen Grundstücke entfallenden Steuern unter die
+Gemeinden verteilt.
+3
+
+Die Verteilung des Steuerertrags kann von den übrigen Gemeinden innert 30 Tagen mittels Einsprache
+angefochten werden.
+4
+
+§ 30 42
+
+Aufsicht über den Vollzug
+
+Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über
+das Grundstückgewinnsteuerwesen aus.
+1
+
+Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen.
+Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit
+den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
+2
+
+Sie kann für die Veranlagungsbehörde verbindliche Vorbescheide erlassen. Die Veranlagungsbehörde ist in
+der Regel vorher anzuhören.
+3
+
+5. Bestand der Steuerforderung
+
+§ 31 43
+1
+
+Fälligkeit und Verzinsung
+
+Die Steuerforderung wird mit der Rechtskraft der Veranlagung fällig.
+
+Nach Ablauf der Einsprachefrist ist der Steuerbetrag nach einem vom Regierungsrat festzusetzenden
+Zinssatz zu verzinsen. Einsprache und Verwaltungsgerichtsbeschwerde hemmen den Zinsenlauf nicht.
+2
+
+3
+
+Ist sechs Monate nach der steuerbegründenden Veräusserung keine Veranlagung ergangen, wird eine
+
+Akontozahlung nach dem mutmasslich geschuldeten Steuerbetrag in Rechnung gestellt. Die Bestimmungen
+des Steuergesetzes über die Akontozahlung und die Verzinsung gelten sinngemäss.
+§ 31a 44 Zahlungserleichterungen und Erlass
+Für Zahlungserleichterungen und Erlass sind die Bestimmungen des Steuergesetzes sinngemäss
+anzuwenden.
+1
+
+Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet
+endgültig über die Gewährung von Zahlungserleichterungen.
+2
+
+Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat
+festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit
+in den übrigen Fällen.
+3
+
+§ 32
+
+Pfandrecht
+
+Für die Steuerforderung samt Verzugszins besteht vom Zeitpunkt der Veräusserung an ein den übrigen
+Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht, jedoch längstens für die Dauer von zwei Jahren
+seit Eintritt der Fälligkeit. 45
+1
+
+Absatz 2 45
+
+Wer ein konkretes Kaufsinteresse an einem Grundstück nachweist, kann von der Veranlagungsbehörde
+Auskunft über den Bestand und die mutmassliche Höhe der auf dem Grundstück haftenden Pfandrechte für
+Grundstückgewinnsteuerforderungen verlangen. 46
+3
+
+§ 33 47
+
+Veranlagungsverjährung
+
+Das Recht, die Steuer zu veranlagen, verjährt fünf Jahre, nachdem die steuerbegründende Veräusserung
+stattfand. Vorbehalten bleiben die §§ 38a und 39.
+1
+
+2
+
+Für Beginn, Stillstand und Unterbrechung der Verjährung gelten die Bestimmungen des Steuergesetzes.
+
+3
+
+Das Recht, die Steuer zu veranlagen, ist fünfzehn Jahre nach der Veräusserung auf jeden Fall verjährt.
+
+§ 34 48
+
+Bezugsverjährung
+
+1
+
+Die Steuerforderung verjährt fünf Jahre nach ihrer rechtskräftigen Veranlagung.
+
+2
+
+Für Beginn, Stillstand und Unterbrechung der Verjährung gelten die Bestimmungen des Steuergesetzes.
+
+3
+
+Die Verjährung tritt in jedem Fall zehn Jahre, nachdem die Steuer rechtskräftig festgesetzt worden ist, ein.
+
+6. Revision und Berichtigung der Steuerfestsetzung
+
+§ 34a 49 1. Revision
+a. allgemein
+Für die Revision sind unter Vorbehalt der Regelung dieses Gesetzes die Bestimmungen des Steuergesetzes
+sinngemäss anzuwenden.
+§ 35
+
+b. auf Begehren des Steuerpflichtigen
+
+Der Steuerpflichtige kann bei der Veranlagungsbehörde die Revision einer rechtskräftigen Steuerfestsetzung
+und gegebenenfalls die Rückerstattung der bezahlten Steuer verlangen, 50
+1. wenn sich die Grundlagen der Steuerberechnung durch Aufhebung des Veräusserungsgeschäfts oder
+durch nachträgliche Abänderung der vertraglichen Verpflichtungen verändert haben, sofern diese Vorgänge
+nicht zur Steuerumgehung erfolgt sind;
+2. wenn der Steuerpflichtige vertraglich künftige Leistungen, die nicht gemäss § 18 Absatz 4 berücksichtigt
+werden konnten, vorgenommen hat; 51
+3. wenn ein Verlust bei Teilverkauf nicht gemäss § 21 ausgeglichen werden kann. In diesem Fall erstreckt
+sich die Revision auf die vorausgehenden gewinnbringenden Veräusserungen;
+4. wenn eine Ersatzbeschaffung nach § 4 Absatz 1 Ziffer 4, 6 oder 7 vorgenommen wurde 50 .
+§ 36
+
+c. von Amtes wegen
+
+Die Veranlagungsbehörde widerruft eine rechtskräftige Steuerfestsetzung und erlässt einen neuen
+Veranlagungsentscheid, 52
+1. wenn sich die Grundlagen der Steuerberechnung durch nachträgliche Abänderung der vertraglichen
+Verpflichtungen verändern;
+2. wenn vertragliche künftige Leistungen, die gemäss § 18 Absatz 4 berücksichtigt worden waren, nicht
+vorgenommen worden sind; 53
+3. wenn der Grundstückgewinn nachträglich der Einkommens- oder der Gewinnsteuer unterworfen wird.
+Die Veranlagungsbehörde für die Einkommens- oder die Gewinnsteuer hat innert fünf Jahren nach
+Rechtskraft der Grundstückgewinnsteuerveranlagung bei der Veranlagungsbehörde für die
+Grundstückgewinnsteuer deren Revision zu beantragen. Diese eröffnet den Antrag der steuerpflichtigen
+Person und setzt das Revisionsverfahren bis zur Rechtskraft der Einkommens- und Gewinnsteuerveranlagung
+aus 52 .
+§ 37
+
+d. Befristung
+
+Der Anspruch auf Revision erlischt in den Fällen von § 35 Ziffer 1, 2 und 4 und § 36 Ziffer 1 und 2 ein Jahr
+nach dem Zeitpunkt, in dem er entstanden ist, jedenfalls aber fünf Jahre nach Rechtskraft der Veranlagung. 54
+1
+
+Die Revision gemäss § 35 Ziffer 3 ist binnen einem Jahr, nachdem sie sich als notwendig herausgestellt hat,
+zu verlangen und erstreckt sich auf Steuerfestsetzungen, die nicht mehr als fünf Jahre vor dem mit Verlust
+2
+
+getätigten Rechtsgeschäft zurückliegen.
+
+3
+
+Vorbehalten bleiben Nachsteuer und Busse gemäss den §§ 38a und 39. 54
+
+§ 38 55
+
+2. Berichtigung
+
+Rechnungsfehler und Schreibversehen in rechtskräftigen Entscheiden können innert fünf Jahren nach der
+Eröffnung auf Antrag oder von Amtes wegen von der Behörde berichtigt werden, der sie unterlaufen sind.
+1
+
+Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid
+ergriffen werden.
+2
+
+§ 38 bis 56
+§ 38a 57 3. Nachsteuer
+Für die Nachsteuer sind die Bestimmungen des Steuergesetzes anzuwenden. Zuständig ist die
+Veranlagungsbehörde.
+1
+
+2
+
+Für das Verfahren gelten sinngemäss die §§ 26–30, für Fälligkeit und Verzinsung § 31.
+
+Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach der steuerbegründenden
+Veräusserung, für welche eine Veranlagung zu Unrecht unterblieben ist oder keine vollständige
+rechtskräftige Veranlagung vorgenommen wurde.
+3
+
+4
+
+Das Recht, die Nachsteuer festzusetzen, erlischt fünfzehn Jahre nach der steuerbegründenden Veräusserung.
+
+Für die Nachsteuer besteht das gesetzliche Pfandrecht nach § 32 längstens zwei Jahre nach der Rechtskraft
+der ursprünglichen Veranlagung. Gegenüber dem bösgläubigen Grundeigentümer kann es längstens zwei
+Jahre nach Rechtskraft der Nachsteuerveranlagung geltend gemacht werden.
+5
+
+7. Strafbestimmungen 58
+
+§ 39 59
+
+Steuerstrafrecht
+
+1
+
+Für das Steuerstrafrecht sind die Bestimmungen des Steuergesetzes anzuwenden.
+
+2
+
+Die Busse wird von der Veranlagungsbehörde oder der Beschwerdeinstanz ausgesprochen.
+
+3
+
+Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach der
+
+steuerbegründenden Veräusserung, für welche die Steuer nicht oder unvollständig veranlagt wurde, oder
+zehn Jahre nachdem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde.
+
+4
+
+Für die Bezugsverjährung gilt § 34.
+
+§ 40 60
+§ 41 61
+
+Höchstbetrag
+
+Nachsteuer, Bussen und Kosten dürfen den steuerbaren Grundstückgewinn nicht übersteigen.
+§ 42 62
+
+Verfahren
+
+Für das Verfahren gelten die §§ 26–30 dieses Gesetzes und die Bestimmungen des Steuergesetzes.
+§ 43 63
+
+Fälligkeit und Verzinsung
+
+Für Fälligkeit und Verzinsung der Busse gilt § 31.
+§§ 44–46 64
+
+8. Rechtsmittel
+
+§ 47 65
+
+Verwaltungsgerichtsbeschwerde
+
+Gegen die Einspracheentscheide der Veranlagungsbehörde ist innert 30 Tagen seit Zustellung die
+Verwaltungsgerichtsbeschwerde zulässig. Das Beschwerderecht steht den Einspracheberechtigten zu. 66
+1
+
+2
+
+Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+
+Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der
+direkten Steuern der Kantone und Gemeinden können die betroffene Person, die kantonale Steuerverwaltung,
+die Einwohnergemeinde und die Eidgenössische Steuerverwaltung gegen den Entscheid des
+Verwaltungsgerichts Verwaltungsgerichtsbeschwerde beim Bundesgericht erheben. 66
+3
+
+§ 48 67
+
+9. Aufteilung des Steuerertrags 68
+
+§ 49 69
+
+Aufteilung
+
+Der Anteil der Einwohnergemeinde am Steuerertrag einschliesslich der Bussen beträgt sieben Neuntel,
+derjenige des Kantons zwei Neuntel.
+1
+
+Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat
+festzulegende Veranlagungs- und Inkassoprovision.
+2
+
+Erwirbt eine Einwohnergemeinde Grundstücke für öffentliche Zwecke, fällt dieser auch der Staatsanteil an
+der Grundstückgewinnsteuer zu.
+3
+
+§ 50 70
+
+Verantwortung der Gemeinden
+
+Die Einwohnergemeinden sind dem Kanton für die rechtzeitige Veranlagung, den richtigen Bezug und die
+rechtzeitige Ablieferung der Steuern verantwortlich. Sie haften unmittelbar für schuldhafte Handlungen und
+Unterlassungen der damit beauftragten Gemeindeorgane. 71
+1
+
+Die eingegangenen Steuerbeträge sind von den Gemeinden auf Jahresende der Staatskasse zu überweisen.
+Übersteigen die eingegangenen Steuerbeträge insgesamt 50 000 Franken, sind sie innert Monatsfrist zu
+überweisen. Das Finanzdepartement kann ergänzende Bestimmungen erlassen. Es ist insbesondere befugt,
+diesen Betrag periodisch der Geldwertveränderung anzupassen. 71
+2
+
+3
+
+Bei verspäteter Ablieferung wird ein Verzugszins erhoben.
+
+§ 51 72
+
+Verzeichnis der Grundstückgewinnsteuerveranlagungen
+
+Die Gemeinden haben ein Verzeichnis über die jährlich veranlagten Grundstückgewinnsteuern zu führen.
+
+10. Übergangs- und Schlussbestimmungen 73
+
+§ 52 74
+
+Anwendbares Recht
+
+Die vor Inkrafttreten dieses Gesetzes erfolgten Handänderungen werden, ohne Rücksicht auf den Zeitpunkt
+der Steuerfestsetzung, nach dem bisherigen Recht besteuert. Für das Verfahren, einschliesslich des
+Rekursverfahrens, gelten die bisherigen Bestimmungen.
+§ 52a 75 Übergangsbestimmung der Änderung vom 22. November 1999
+Die vor Inkrafttreten dieser Änderung erfolgten Veräusserungen werden ohne Rücksicht auf den Zeitpunkt
+der Veranlagung nach dem bisherigen Recht besteuert. Stichtag ist der Tag der Anmeldung beim Grundbuch
+oder der Tag des jeweiligen Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt. Für das Verfahren
+gelten die neuen Bestimmungen.
+1
+
+Bei Veräusserung von Grundstücken, die als Realersatz gemäss § 4 Absatz 1 Ziffer4 in der vom 1. Januar
+1975 bis 31. Dezember 2000 gültigen Fassung erworben wurden, ist der wieder angelegte Gewinn vom
+Anlagewert abzurechnen.
+2
+
+Nachsteuern werden für Veräusserungen, welche vor dem 1. Januar 2001 erfolgen, nach altem Recht
+festgesetzt. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach
+altem Recht noch nicht eingetreten ist.
+3
+
+4
+
+Bussen nach § 39 werden für Veräusserungen, die vor dem 1. Januar 2001 erfolgen, nach altem Recht
+
+ausgesprochen, wenn das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt neues
+Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 noch nicht eingetreten ist.
+§ 53 76
+
+Inkrafttreten
+
+Mit diesem Gesetz werden die §§ 20–32 des Gesetzes vom 28. Juli 1919 betreffend die teilweise
+Abänderung des Steuergesetzes vom 30. November 1892 77 aufgehoben.
+1
+
+2
+
+Das Gesetz tritt am 1. Januar 1962 in Kraft.
+
+3
+
+Es ist vom Regierungsrat zu veröffentlichen 78 und zu vollziehen.
+
+Luzern, 31. Oktober 1961
+
+Im Namen des Grossen Rates
+Der Präsident: Hans Lehner
+Die Sekretäre: P. Brünisholz, A. Lischer
+
+Übergangsbestimmung der Änderung vom 12. Mai 1986 79
+
+Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Grundstücken werden, ohne
+Rücksicht auf den Zeitpunkt der Steuerfestsetzung, nach dem bisherigen Recht besteuert.
