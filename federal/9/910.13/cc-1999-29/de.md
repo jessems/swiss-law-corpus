@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/29"
 title: "Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20020101-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.13
 
 (Direktzahlungsverordnung, DZV)
-vom 7. Dezember 1998 (Stand am 28. Mai 2002)
+vom 7. Dezember 1998 (Stand am 15. Juli 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absätze 5 und 6, 73 Absätze 4 und 5, 74 Absätze 4 und 5,
@@ -111,7 +111,8 @@ den Stimmrechten verfügt;
 b.
 
 sie den Betrieb im Namen der AG oder der GmbH persönlich leitet, ihre
-Funktion als Bewirtschafter wahrnimmt und regelmässig auf dem Betrieb arbeitet;
+Funktion als Bewirtschafter wahrnimmt und regelmässig auf dem Betrieb
+arbeitet;
 
 c.
 
@@ -251,9 +252,10 @@ Geregelte Fruchtfolge
 1 Die Fruchtfolgen sind so festzulegen, dass Schädlingen und Krankheiten vorge-
 
 beugt wird.
-2 Die Kulturanteile und die Fruchtfolgen sind so anzulegen, dass Erosion, Bodenverdichtung und Bodenschwund sowie Versickerung und Abschwemmung von
-Düngern und von Pflanzenbehandlungsmitteln möglichst vermieden werden.
+2 Die Kulturanteile und die Fruchtfolgen sind so anzulegen, dass Erosion, Boden-
 
+verdichtung und Bodenschwund sowie Versickerung und Abschwemmung von
+Düngern und von Pflanzenbehandlungsmitteln möglichst vermieden werden.
 Art. 9
 
 Geeigneter Bodenschutz
@@ -261,10 +263,11 @@ Geeigneter Bodenschutz
 1 Zum geeigneten Bodenschutz gehören insbesondere das Vermeiden von Erosion
 
 und von chemischen Bodenbelastungen.
-2 Der Bodenschutz wird gefördert durch eine optimale Bodenbedeckung, durch
+2 Der
+
+Bodenschutz wird gefördert durch eine optimale Bodenbedeckung, durch
 Massnahmen zur Verhinderung von Talwegerosion und durch die Verwendung
 bodenschonender Dünger und Pflanzenbehandlungsmittel.
-
 Art. 10
 
 Auswahl und gezielte Anwendung der Pflanzenbehandlungsmittel
@@ -276,19 +279,21 @@ die natürlichen Regulationsmechanismen sowie biologische und mechanische Verfah
 
 Empfehlungen von Prognose- und Warndiensten berücksichtigt werden. Bei der
 Auswahl der Pflanzenbehandlungsmittel sind Entscheidungshilfen, welche auf Risikoprofilen beruhen, zu berücksichtigen.
-3 Bestimmte Pflanzenschutzmethoden oder bestimmte Typen von Pflanzenbehandlungsmitteln sind nach dem Anhang vorgeschrieben oder verboten.
+3 Bestimmte Pflanzenschutzmethoden oder bestimmte Typen von Pflanzenbehand-
 
-Art. 11
+lungsmitteln sind nach dem Anhang vorgeschrieben oder verboten.
 
-Ökologischer Leistungsnachweis im biologischen Landbau
-
-Der ökologische Leistungsnachweis ist im biologischen Landbau erbracht, wenn:
 4
 
 Direktzahlungsverordnung
 
+Art. 11
+
 910.13
 
+Ökologischer Leistungsnachweis im biologischen Landbau
+
+Der ökologische Leistungsnachweis ist im biologischen Landbau erbracht, wenn:
 a.
 
 die Vorschriften der Artikel 3, 6–16 und 38–39 der Bio-Verordnung vom
@@ -356,7 +361,6 @@ die Enteignung eines grösseren Teils der Betriebsfläche, wenn die Enteignung b
 c.
 
 die Zerstörung von Stallgebäuden des Betriebs;
-
 SR 910.18
 
 5
@@ -382,10 +386,13 @@ oder ausserordentliche meteorologische Bedingungen.
 
 2. Abschnitt: Nachweis
 Art. 16
-1 Bewirtschafter oder Bewirtschafterinnen, welche Direktzahlungen beantragen,
+1 Bewirtschafter
+
+oder Bewirtschafterinnen, welche Direktzahlungen beantragen,
 müssen der kantonalen Behörde den Nachweis erbringen, dass sie den gesamten
 Betrieb nach den Anforderungen des ökologischen Leistungsnachweises oder nach
 vom Bundesamt anerkannten Regeln bewirtschaften.
+
 2 Die Bestätigung einer vom Kanton beigezogenen Kontrollorganisation oder einer
 
 vom Bundesamt für Metrologie und Akkreditierung7 nach EN 45004 akkreditierten
@@ -520,22 +527,27 @@ Begrenzung der Direktzahlungen auf Grund des massgeblichen
 Einkommens
 
 1 Die Summe der Direktzahlungen wird ab einem massgeblichen Einkommen von
+
 80 000 Franken gekürzt. Massgeblich ist das steuerbare Einkommen nach dem Bundesgesetz vom 14. Dezember 199013 über die direkte Bundessteuer, vermindert um
 30 000 Franken für verheiratete Bewirtschafterinnen oder Bewirtschafter.
 2 Die Kürzung beträgt einen Zehntel der Differenz zwischen dem massgeblichen
+
 Einkommen des Bewirtschafters oder der Bewirtschafterin und dem Betrag von
 80 000 Franken.
-3 Übersteigt das massgebliche Einkommen des Bewirtschafters oder der Bewirtschafterin 120 000 Franken, so beträgt die Kürzung mindestens die Differenz zwischen dem massgeblichen Einkommen und dem Betrag von 120 000 Franken.
+3 Übersteigt das
+
+massgebliche Einkommen des Bewirtschafters oder der Bewirtschafterin 120 000 Franken, so beträgt die Kürzung mindestens die Differenz zwischen dem massgeblichen Einkommen und dem Betrag von 120 000 Franken.
+
 4 Wird ein Betrieb durch eine Personengesellschaft bewirtschaftet, so ist für die Be-
 
 rechnung der Einkommensgrenze das massgebliche Einkommen der einzelnen Bewirtschafter oder Bewirtschafterinnen zu addieren und anschliessend durch deren
 Anzahl zu dividieren. Dies gilt nur, wenn die Gesellschafter oder Gesellschafterinnen ihre Funktion als Mitbewirtschafter beziehungsweise Mitbewirtschafterinnen
 wahrnehmen und nicht mehr als 75 Prozent ausserhalb des Betriebes arbeiten.
 5 Als massgebliches Einkommen des Bewirtschafters oder der Bewirtschafterin im
+
 Sinne von Artikel 2 Absatz 3 gelten das massgebliche Einkommen nach Absatz 1
 und der im Verhältnis seiner oder ihrer Beteiligung berechnete Reingewinn der
 Kapitalgesellschaft abzüglich seiner oder ihrer Dividende.
-
 Art. 23
 
 Begrenzung der Direktzahlungen auf Grund des massgeblichen
@@ -547,9 +559,11 @@ Franken pro Standard-Arbeitskraft und um 200 000 Franken für verheiratete Bewir
 2 Die Summe der Direktzahlungen wird ab einem massgeblichen Vermögen von
 800 000 Franken bis zu einem massgeblichen Vermögen von 1 Million Franken gekürzt. Die Kürzung beträgt einen Zehntel der Differenz zwischen dem massgeblichen Vermögen des Bewirtschafters oder der Bewirtschafterin und dem Betrag von
 800 000 Franken.
-3 Übersteigt das massgebliche Vermögen 1 Million Franken, so werden keine Di-
+3 Übersteigt
 
-rektzahlungen ausgerichtet.
+das massgebliche Vermögen 1 Million Franken, so werden keine
+Direktzahlungen ausgerichtet.
+
 4 Wird ein Betrieb durch eine Personengesellschaft bewirtschaftet, so ist für die Be-
 
 rechnung der Vermögensgrenze das massgebliche Vermögen der einzelnen Bewirtschafter oder Bewirtschafterinnen zu addieren und anschliessend durch deren Anzahl zu dividieren. Dies gilt nur, wenn die Gesellschafter oder Gesellschafterinnen
@@ -632,7 +646,9 @@ Art. 2720
 Flächenbeiträge
 
 1 Der Flächenbeitrag beträgt pro Hektare und Jahr 1200 Franken.
-2 Für das offene Ackerland und die Dauerkulturen wird ein Zusatzbeitrag von
+2 Für
+
+das offene Ackerland und die Dauerkulturen wird ein Zusatzbeitrag von
 400 Franken pro Hektare und Jahr ausgerichtet.
 
 2. Kapitel: Beiträge für die Haltung Raufutter verzehrender Nutztiere
@@ -644,6 +660,7 @@ Beitragsberechtigung
 
 ist, wer mindestens eine Raufuttergrossvieheinheit (RGVE)
 Raufutter verzehrende Nutztiere auf seinem Betrieb hält.
+
 2 Beiträge werden für Raufutter verzehrende Nutztiere ausgerichtet, die während der
 
 Winterfütterung auf dem Betrieb gehalten werden.
@@ -984,6 +1001,7 @@ Landwirtschaft
 3. Abschnitt: Bestimmung der Flächen für die Hangbeiträge
 Art. 39
 1 Die Kantone bestimmen die Flächen in Hanglagen sowie die Terrassenlagen einer
+
 Weinbauregion, für die Beiträge ausgerichtet werden.
 2 Sie erstellen nach Gemeinden geordnete Verzeichnisse, die für jede bewirtschaftete
 
@@ -1144,7 +1162,8 @@ Wiesen
 
 1 Es dürfen keine Dünger und Pflanzenbehandlungsmittel ausgebracht werden. Ein-
 
-zelstockbehandlungen von Problempflanzen sind zulässig, sofern diese nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.
+zelstockbehandlungen von Problempflanzen sind zulässig, sofern diese nicht mit
+einem angemessenen Aufwand mechanisch bekämpft werden können.
 2 Die Flächen müssen jährlich mindestens einmal gemäht werden. Der erste Schnitt
 
 darf vorgenommen werden:27
@@ -1336,8 +1355,10 @@ mindestens 3 m breit sind.
 
 2 Es dürfen keine Dünger und Pflanzenbehandlungsmittel ausgebracht werden. Ein-
 
-zelstockbehandlungen von Problempflanzen sind zulässig, sofern diese nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.
+zelstockbehandlungen von Problempflanzen sind zulässig, sofern diese nicht mit
+einem angemessenen Aufwand mechanisch bekämpft werden können.
 3 Die Buntbrache muss mindestens zwei Jahre und darf maximal sechs Jahre am
+
 gleichen Standort bestehen bleiben.
 
 31
@@ -1491,6 +1512,7 @@ nommen bei jungen Bäumen von weniger als fünf Jahren.
 
 ein Beitrag beansprucht werden kann, müssen je Betrieb mindestens
 20 Bäume vorhanden sein, welche zu Beiträgen berechtigen.
+
 5 Der Beitrag beträgt je Baum und Jahr 15 Franken.
 
 34
@@ -1836,6 +1858,7 @@ Gesuchs- und Anmeldetermin
 
 Gesuch für Direktzahlungen ist der zuständigen Behörde zwischen dem
 15. April und dem 15. Mai einzureichen.
+
 2 Die Kantone können innerhalb der Frist nach Absatz 1 einen Gesuchstermin fest-
 
 legen.
@@ -1932,8 +1955,9 @@ nung vom 7. Dezember 199851.
 3 Der Beitrag pro Beitragsart wird entsprechend den Grössenklassen in Artikel 20
 
 berechnet.
-4 Zur Berechnung des Gesamtbetrags, der dem Bewirtschafter oder der Bewirtschafterin ausbezahlt wird, ist die folgende Reihenfolge zu beachten:
+4 Zur
 
+Berechnung des Gesamtbetrags, der dem Bewirtschafter oder der Bewirtschafterin ausbezahlt wird, ist die folgende Reihenfolge zu beachten:
 a.
 
 Begrenzung auf Grund der Standard-Arbeitskraft;
@@ -1954,7 +1978,9 @@ Art. 68
 1 Das Bundesamt kontrolliert die Auszahlungsliste des Kantons und überweist die-
 
 sem den bewilligten Gesamtbetrag.
-2 Beiträge, die nicht zugestellt werden können, verfallen nach fünf Jahren. Der
+2 Beiträge,
+
+die nicht zugestellt werden können, verfallen nach fünf Jahren. Der
 Kanton muss sie dem Bundesamt zurückerstatten.
 3 Der Kanton zahlt die Beiträge an die Gesuchsteller oder die Gesuchstellerinnen bis
 
@@ -2065,8 +2091,9 @@ Landwirtschaft
 
 2 Die Dauer, während der für extensiv genutzte Wiesen, extensiv genutzte Wiesen
 
-auf stillgelegtem Ackerland, wenig intensiv genutzte Wiesen, Streueflächen, Hecken, Feld- und Ufergehölze sowie Buntbrachen auf Grund der Öko-Beitragsverordnung vom 24. Januar 199653 Beiträge ausgerichtet wurden, wird an die Verpflichtungsperiode nach den Artikeln 44 Absatz 2 und 50 Absatz 3 angerechnet, sofern die
-Flächen nach dem Inkrafttreten dieser Verordnung weiterhin entsprechend bewirtschaftet werden.
+auf stillgelegtem Ackerland, wenig intensiv genutzte Wiesen, Streueflächen,
+Hecken, Feld- und Ufergehölze sowie Buntbrachen auf Grund der Öko-Beitragsverordnung vom 24. Januar 199653 Beiträge ausgerichtet wurden, wird an die Verpflichtungsperiode nach den Artikeln 44 Absatz 2 und 50 Absatz 3 angerechnet, sofern die Flächen nach dem Inkrafttreten dieser Verordnung weiterhin entsprechend
+bewirtschaftet werden.
 3 Betriebe,
 
 die den ökologischen Leistungsnachweis nicht erfüllen, erhalten die
@@ -2074,6 +2101,7 @@ Direktzahlungen noch bis zum 31. Dezember 2001. Der Flächenbeitrag nach Artikel
 4 Juristische Personen erhalten die Direktzahlungen noch bis zum 31. Dezember
 2000.
 5 Für extensiv genutzte Wiesen auf stillgelegtem Ackerland nach den Artikeln 14
+
 und 16 der Öko-Beitragsverordnung vom 24. Januar 1996, für welche 1998 Beiträge
 ausgerichtet wurden, werden Beiträge von 3000 Franken pro Hektare bis zum Ablauf der sechsjährigen Verpflichtungsperiode, längstens jedoch bis zum 31. Dezember 2000 ausgerichtet.
 6 Für 1999 gilt der ökologische Leistungsnachweis als erfüllt, wenn:
@@ -2097,12 +2125,11 @@ für den ökologischen Ausgleich die Anforderungen nach Artikel 7 eingehalten we
 satz 1 können 1999 höchstens 2 Prozent an nachwachsenden Rohstoffen angerechnet werden. Anrechenbar sind Hanf als nachwachsende Rohstoffe und Faserpflanzen
 nach Artikel 1 Absatz 1 Buchstabe a und c, sowie Ölsaaten nach Artikel 17 Absatz 2
 der Ackerbaubeitragsverordnung vom 7. Dezember 199855.
-8 Für Grünbrachen nach Artikel 14 der Verordnung Produktionslenkung im Pflanzenbau vom 2. Dezember 199156, für welche die Verpflichtungsdauer am 15. August
+8 Für Grünbrachen nach Artikel 14 der Verordnung Produktionslenkung im Pflan-
+
+zenbau vom 2. Dezember 199156, für welche die Verpflichtungsdauer am 15. August
 1999 ausläuft, wird für das Jahr 1999 ein Beitrag von 2000 Franken pro Hektare
 ausgerichtet.
-9 Nährstoffbilanzen auf Basis des Formulares «Gesamtbetrieblicher Nährstoffhaus-
-
-halt» der landwirtschaftlichen Beratungszentralen Lindau (LBL-KIP) und Lausanne
 
 53
 54
@@ -2121,8 +2148,14 @@ Direktzahlungsverordnung
 
 910.13
 
+9 Nährstoffbilanzen auf Basis des Formulares «Gesamtbetrieblicher Nährstoffhaus-
+
+halt» der landwirtschaftlichen Beratungszentralen Lindau (LBL-KIP) und Lausanne
 (SRVA-PIOCH) in der Version von 1998 oder gleichwertige Berechnungsmethoden
 werden bis längstens am 31. Dezember 2003 anerkannt.57
+10 In Abweichung von Artikel 45 Absatz 2 Buchstabe c (Bergzone III und IV) darf
+
+der erste Schnitt im Jahre 2003 nicht vor dem 5. Juli vorgenommen werden.58
 Art. 74
 
 Inkrafttreten
@@ -2130,9 +2163,11 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 57
+58
 
 Eingefügt durch Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3539).
+Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 1998).
 
 29
 
@@ -2140,7 +2175,7 @@ Eingefügt durch Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002 (A
 
 Landwirtschaft
 
-Anhang58
+Anhang59
 (1. Tit., 3. Kap.)
 
 Ökologischer Leistungsnachweis: technische Regeln
@@ -2191,7 +2226,7 @@ bestandes zur Folge haben, erstellt, so muss nachgewiesen werden, dass mit dem
 neuen Nutztierbestand und nach Einbezug von technischen Massnahmen und
 Abnahmeverträgen für Hofdünger eine ausgeglichene Phosphorbilanz ohne Fehlerbereich erreicht wird.
 
-58
+59
 
 30
 
@@ -2232,7 +2267,8 @@ Bodenanalysen
 1 Damit die Düngerverteilung auf die einzelnen Parzellen optimiert werden kann,
 
 muss die Nährstoffversorgung des Bodens (Phosphor, Kalium) bekannt sein. Deshalb müssen auf allen Parzellen mindestens alle zehn Jahre Bodenuntersuchungen
-durchgeführt werden. Davon ausgenommen sind alle Flächen mit Düngeverbot, wenig intensiv genutzte Wiesen nach Artikel 46 sowie Dauerweiden.
+durchgeführt werden. Davon ausgenommen sind alle Flächen mit Düngeverbot,
+wenig intensiv genutzte Wiesen nach Artikel 46 sowie Dauerweiden.
 2 Die Analysen müssen durch ein zugelassenes Labor nach anerkannten Methoden
 
 ausgeführt werden. Beim Feldbau müssen sie mindestens die Parameter pH-Wert,
@@ -2288,11 +2324,11 @@ Die nachfolgend beschriebenen ökologischen Ausgleichsflächen sind an den ökol
 Bedingungen und Auflagen eingehalten werden. Sie müssen auf der Betriebsfläche
 sowie in einer maximalen Fahrdistanz von 15 km zum Betriebszentrum oder einer
 Produktionsstätte liegen und im Eigentum oder auf dem Pachtland des Bewirtschafters oder der Bewirtschafterin sein. Nicht anrechenbar sind Flächen, welche nach
-Artikel 16 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199859
+Artikel 16 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199860
 von der landwirtschaftlichen Nutzfläche ausgeschlossen sind oder nach Artikel 42
 Absatz 1 von der Beitragsberechtigung ausgeschlossen sind.
 
-59
+60
 
 32
 
@@ -2350,7 +2386,7 @@ Traditionelle, als Weide und Wald gemischte Nutzungsformen (insbesondere
 Jura und Alpensüdseite)
 Bedingungen und Auflagen:
 
-60
+61
 
 –
 
@@ -2363,7 +2399,7 @@ Hofdünger, Kompost und nicht stickstoffhaltige Mineraldünger nur mit Bewilligu
 –
 
 PBM nur mit Bewilligung der für die Forstwirtschaft zuständigen kantonalen
-Stellen (Waldverordnung60).
+Stellen (Waldverordnung vom 30. November 199261).
 
 –
 
@@ -2583,8 +2619,8 @@ festgelegt werden.
 
 –
 
-Die ordentliche Bewirtschaftung der Reben hinsichtlich Stockpflege, Bodenunterhalt, Pflanzenschutz, Traubenbehang und Ernte muss gewährleistet
-sein.
+Die ordentliche Bewirtschaftung der Reben hinsichtlich Stockpflege,
+Bodenunterhalt, Pflanzenschutz, Traubenbehang und Ernte muss gewährleistet sein.
 
 3.1.2.11
 
@@ -2715,16 +2751,19 @@ Familie eine Anbaupause von mindestens zwei Jahren eingehalten werden.
 
 910.13
 
-4.3
-
 Landwirtschaft
+
+4.3
 
 Anerkennung von gleichwertigen Regelungen
 
-1 Anerkennt das Bundesamt Regeln, welche anstelle des maximalen Anteils der
+1 Anerkennt
+
+das Bundesamt Regeln, welche anstelle des maximalen Anteils der
 Hauptkulturen eine Regelung der Anbaupausen enthalten, so muss gewährleistet
 sein, dass die maximalen Anteile der Kulturen nach Punkt 4.2 nicht überschritten
 werden.
+
 2 Der
 
 Bewirtschafter oder die Bewirtschafterin darf frühestens nach Ablauf von
@@ -2735,6 +2774,7 @@ fünf Jahren von den Regelungen nach Punkt 4.1 und Punkt 4.2 zum System Anbaupau
 Mindestanforderungen an die Fruchtfolge im Gemüsebau
 
 1 Im Freiland beträgt die Anbaupause zwischen zwei Hauptkulturen der gleichen
+
 Familie mindestens 24 Monate.
 2 Als Hauptkulturen gelten Kulturen mit einer Feldbelegung von über zwölf Wochen
 
@@ -3000,6 +3040,7 @@ Massnahmen zur Erosionsbekämpfung fehlen. Als angepasste Massnahme gelten
 insbesondere die Anlage von mindestens 3 m breiten Wiesenstreifen entlang von
 Wegen bei geneigten offenen Ackerflächen oder oberirdische Wasserableitungsoder -durchleitungsmassnahmen zur Vermeidung von Talwegerosion.
 2 Obst-, Beeren- und Rebbau: Die anerkannten kulturspezifischen Richtlinien der
+
 Fachorganisationen zum Schutze des Bodens von Obstanlagen, Beerenkulturen sowie Rebanlagen müssen beachtet werden.
 
 6
@@ -3013,13 +3054,16 @@ Allgemeine Vorschriften
 
 enden Geräte müssen mindestens alle vier Jahre von einer berechtigten Stelle getestet werden.
 2 Mindestens ein unbehandeltes Kontrollfenster pro Kultur ist ausser im Falle von
+
 Epidemien in den folgenden Fällen anzulegen: Beim Einsatz von Wachstumsregulatoren in Getreide, beim Fungizideinsatz im Raps und beim Pflanzenbehandlungsmitteleinsatz auf Grund von Sonderbewilligungen.
 
 6.2
 
 Vorschriften für den Acker-, Futter- und Gemüsebau
 
-1 Der Einsatz von Herbiziden im Vorauflauf-Verfahren, von insektiziden Spritzmitteln sowie von insektiziden und nematiziden Granulaten ist nur in den folgenden
+1 Der Einsatz von Herbiziden im Vorauflauf-Verfahren, von insektiziden Spritzmit-
+
+teln sowie von insektiziden und nematiziden Granulaten ist nur in den folgenden
 Fällen gestattet:
 
 40
@@ -3133,12 +3177,16 @@ Sonderbewilligungen: siehe Punkt 6.4
 Landwirtschaft
 
 2 Der Einsatz von Totalherbiziden im Vorauflauf-Verfahren oder vor der Saat oder
+
 Pflanzung einer Kultur ist bei Mulch-, Streifen- oder Direktsaaten von Hauptkulturen erlaubt.
 3 Der Einsatz von Ködern gegen Schnecken, Erdraupen und Erdschnaken ist in allen
+
 Kulturen nur beim Auftreten kritischer Schäden erlaubt oder wenn auf Grund von
 Fängen feststeht, dass die Schadschwelle erreicht wird. Es dürfen lediglich befallene
 oder bedrohte Flächen behandelt werden.
-4 Der Einsatz von Chlormequat (CCC) und Cholinchlorid (CC) im Getreide ist verboten.
+4 Der Einsatz von Chlormequat (CCC) und Cholinchlorid (CC) im Getreide ist ver-
+
+boten.
 
 6.3
 
@@ -3166,6 +3214,7 @@ nahmen Sonderbewilligungen ausstellen. Sie führen eine Liste der erteilten Sond
 len in Form von Einzelbewilligungen oder in epidemischen Fällen als regionale Bewilligungen für räumlich klar begrenzte Gebiete erteilt werden. Sie müssen schriftlich erteilt und zeitlich befristet werden. Einzelbewilligungen sind in der Regel mit
 einer Beratung zu verbinden.
 3 Der Bewirtschafter oder die Bewirtschafterin muss die Sonderbewilligung vor der
+
 Behandlung einholen.
 
 7

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/29"
 title: "Ordinanza del 7 dicembre 1998 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD)"
 short: "OPD"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20020101-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente i pagamenti diretti all’agricoltura
 (Ordinanza sui pagamenti diretti, OPD)
-del 7 dicembre 1998 (Stato 28 maggio 2002)
+del 7 dicembre 1998 (Stato 15 luglio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 70 capoversi 5 e 6, 73 capoversi 4 e 5, 74 capoversi 4 e 5, 75
@@ -96,14 +96,16 @@ la Confederazione, i Cantoni e i Comuni;
 c.
 
 i gestori i cui effettivi di animali superano i limiti dell’ordinanza del
-7 dicembre 19982 concernente gli effettivi massimi per la produzione di carne e di uova.
+7 dicembre 19982 concernente gli effettivi massimi per la produzione di
+carne e di uova.
 
 3 Hanno diritto ai contributi le persone fisiche o le società di persone che gestiscono
 
 l’azienda di una SA o di una S. a g. l., se:
 a.
 
-nella SA possiedono, mediante azioni nominative, almeno due terzi del capitale azionario e dei diritti di voto e, nella S. a g. l., almeno tre quarti del
+nella SA possiedono, mediante azioni nominative, almeno due terzi del
+capitale azionario e dei diritti di voto e, nella S. a g. l., almeno tre quarti del
 capitale sociale e dei diritti di voto;
 
 b.
@@ -118,7 +120,8 @@ o nella S. a g. l. è assunto collettivamente in parti uguali da tutti i parteci
 d.
 
 il valore contabile della sostanza dell’affittuario e, se la SA o la S. a g. l. è
-proprietaria, il valore contabile dell’azienda o delle aziende corrisponde almeno ai due terzi degli attivi della SA o della S. a g. l.3
+proprietaria, il valore contabile dell’azienda o delle aziende corrisponde
+almeno ai due terzi degli attivi della SA o della S. a g. l.3
 
 4 Non hanno diritto ai contributi le persone fisiche o le società di persone che gestiscono l’azienda di una SA o di una S. a g. l., se la SA o la S. a g. l. ha preso in affitto
 tale azienda:
@@ -131,7 +134,8 @@ tale azienda:
 
 a.
 
-da una persona non avente diritto ai contributi o da una persona i cui contributi sarebbero ridotti o rifiutati in virtù degli articoli 19, 22 o 23, se tale persona o il suo rappresentante:
+da una persona non avente diritto ai contributi o da una persona i cui contributi sarebbero ridotti o rifiutati in virtù degli articoli 19, 22 o 23, se tale
+persona o il suo rappresentante:
 1. svolge una funzione dirigenziale nella SA o nella S. a g. l., oppure
 2. detiene oltre il 50 per cento del capitale totale della SA o della S. a g. l.;
 
@@ -139,13 +143,14 @@ b.
 
 da una persona giuridica in cui la persona fisica o la società di persone:
 1. svolge una funzione dirigenziale, oppure
-2. partecipa per oltre il 30 per cento al capitale azionario, al capitale sociale oppure ai diritti di voto.4
+2. partecipa per oltre il 30 per cento al capitale azionario, al capitale
+sociale oppure ai diritti di voto.4
 
 RS 916.344
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3539).
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3539).
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3539).
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3539).
 
 O sui pagamenti diretti
 
@@ -167,21 +172,24 @@ Art. 3
 
 Azienda pastorizia
 
-Nel caso di aziende pastorizie, il pastore ha diritto ai pagamenti diretti per la superficie agricola utile necessaria ad assicurare la base foraggera al proprio bestiame detenuto durante il foraggiamento invernale.
+Nel caso di aziende pastorizie, il pastore ha diritto ai pagamenti diretti per la superficie agricola utile necessaria ad assicurare la base foraggera al proprio bestiame
+detenuto durante il foraggiamento invernale.
 Art. 4
 
 Superfici che danno diritto ai pagamenti diretti
 
 1 Dà diritto ai pagamenti diretti la superficie agricola utile, ad eccezione delle super-
 
-fici sulle quali si trovano vivai, piante forestali, piante ornamentali e serre con fondamenta fisse.
-2 Le superfici nella zona limitrofa estera coltivate per tradizione familiare danno di-
+fici sulle quali si trovano vivai, piante forestali, piante ornamentali e serre con
+fondamenta fisse.
+2 Le superfici nella zona limitrofa estera coltivate per tradizione familiare danno
 
-ritto unicamente a contributi di superficie, contributi per l’agricoltura biologica e
-contributi per la produzione estensiva di cereali e colza. Le quote dei contributi ammontano al 75 per cento delle quote nazionali.
-3 Nel caso di contributi per la detenzione di animali da reddito che consumano fo-
+diritto unicamente a contributi di superficie, contributi per l’agricoltura biologica e
+contributi per la produzione estensiva di cereali e colza. Le quote dei contributi
+ammontano al 75 per cento delle quote nazionali.
+3 Nel caso di contributi per la detenzione di animali da reddito che consumano
 
-raggio grezzo e per la detenzione di animali in condizioni difficili di produzione
+foraggio grezzo e per la detenzione di animali in condizioni difficili di produzione
 viene computata unicamente la superficie coltivata per tradizione familiare nella
 zona limitrofa estera.
 4 Le superfici all’estero non coltivate per tradizione familiare non danno diritto a
@@ -224,16 +232,22 @@ Quota adeguata di superfici di compensazione ecologica
 
 1 Le superfici di compensazione ecologica devono rappresentare almeno il 3,5 per
 
-cento della superficie agricola utile messa a colture speciali e il 7 per cento della rimanente superficie agricola utile dell’azienda.
+cento della superficie agricola utile messa a colture speciali e il 7 per cento della
+rimanente superficie agricola utile dell’azienda.
 2 Sono computabili le superfici di compensazione ecologica menzionate nel numero
+
 3.1 dell’allegato.
-3 Gli alberi giusta l’articolo 54 e i numeri 3.1.2.3 e 3.1.2.4 dell’allegato sono computabili nella misura di un’ara per albero, ma al massimo 100 alberi per ettaro di superficie
+3 Gli alberi giusta l’articolo 54 e i numeri 3.1.2.3 e 3.1.2.4 dell’allegato sono computa-
+
+bili nella misura di un’ara per albero, ma al massimo 100 alberi per ettaro di superficie
 alberata.
 4 Gli alberi presi in considerazione giusta il capoverso 3 non possono rappresentare
-più della metà della superficie di compensazione ecologica secondo il capoverso 1.
-5 Lungo corsi d’acqua in superficie, siepi, boschetti rivieraschi e campestri e ai margini delle foreste, dev’essere creata una fascia di superficie inerbita o da strame a
-coltura estensiva di almeno 3 metri di larghezza.
 
+più della metà della superficie di compensazione ecologica secondo il capoverso 1.
+5 Lungo corsi d’acqua in superficie, siepi, boschetti rivieraschi e campestri e ai
+
+margini delle foreste, dev’essere creata una fascia di superficie inerbita o da strame a
+coltura estensiva di almeno 3 metri di larghezza.
 Art. 8
 
 Avvicendamento disciplinato delle colture
@@ -242,10 +256,10 @@ Avvicendamento disciplinato delle colture
 
 malattie.
 2 Le quote delle colture e le rotazioni colturali devono essere concepite in modo da
+
 evitare il più possibile l’erosione, la compattazione del suolo e la perdita di suolo
 nonché l’infiltrazione e il ruscellamento di concimi e di prodotti per il trattamento
 delle piante.
-
 Art. 9
 
 Adeguata protezione del suolo
@@ -253,8 +267,10 @@ Adeguata protezione del suolo
 1 Per adeguata protezione del suolo s’intende in particolare la prevenzione dell’ero-
 
 sione e dell’uso eccessivo di sostanze chimiche.
-2 La protezione del suolo è favorita mediante una copertura ottimale del suolo, mediante misure atte a impedire l’erosione a valle e mediante l’uso di concimi e di prodotti per il trattamento delle piante rispettosi del suolo.
+2 La protezione del suolo è favorita mediante una copertura ottimale del suolo,
 
+mediante misure atte a impedire l’erosione a valle e mediante l’uso di concimi e di
+prodotti per il trattamento delle piante rispettosi del suolo.
 Art. 10
 
 Selezione e utilizzazione mirata dei prodotti per il trattamento
@@ -263,18 +279,20 @@ delle piante
 1 Nella protezione delle colture dai parassiti, dalle malattie e dall’invasione delle
 malerbe, va data la priorità all’utilizzazione di meccanismi naturali di regolazione e
 ai procedimenti biologici e meccanici.
-2 Nel caso di provvedimenti fitosanitari diretti devono essere tenute in considerazione le soglie nocive nonché le raccomandazioni dei servizi di previsione e di avvertimento. Per la selezione dei prodotti per il trattamento delle piante si ricorre a
-criteri decisionali basati sul profilo dei rischi.
+2 Nel caso di provvedimenti fitosanitari diretti devono essere tenute in considera-
 
+zione le soglie nocive nonché le raccomandazioni dei servizi di previsione e di
+avvertimento. Per la selezione dei prodotti per il trattamento delle piante si ricorre a
+criteri decisionali basati sul profilo dei rischi.
 4
 
 O sui pagamenti diretti
 
 910.13
 
-3 Determinati tipi di intervento o di prodotti per il trattamento delle piante sono pre-
+3 Determinati tipi di intervento o di prodotti per il trattamento delle piante sono
 
-scritti o vietati conformemente all’allegato.
+prescritti o vietati conformemente all’allegato.
 Art. 11
 
 Prova che le esigenze ecologiche sono rispettate nell’agricoltura
@@ -321,16 +339,18 @@ Regole tecniche
 1 Le regole tecniche relative alla prova che le esigenze ecologiche sono rispettate
 
 sono descritte nell’allegato.
-2 L’Ufficio federale dell’agricoltura (Ufficio federale) può riconoscere regole con-
+2 L’Ufficio
 
-formi alle prescrizioni concernenti la prova che le esigenze ecologiche sono rispettate o a prescrizioni almeno equivalenti.
+federale dell’agricoltura (Ufficio federale) può riconoscere regole
+conformi alle prescrizioni concernenti la prova che le esigenze ecologiche sono
+rispettate o a prescrizioni almeno equivalenti.
 Art. 15
 
 Eccezioni
 
-1 Colture secondarie su superfici il cui totale non supera le 20 are possono essere ge-
+1 Colture secondarie su superfici il cui totale non supera le 20 are possono essere
 
-stite diversamente rispetto a quanto previsto dalle regole relative alla prova che le
+gestite diversamente rispetto a quanto previsto dalle regole relative alla prova che le
 esigenze ecologiche sono rispettate.
 2 In caso di forza maggiore, il Cantone può tollerare inadempienze alle prescrizioni
 
@@ -348,7 +368,8 @@ Agricoltura
 
 3 Il caso di forza maggiore deve essere notificato per scritto all’autorità cantonale
 
-competente, allegando le relative prove, entro dieci giorni dal momento in cui il gestore ne è venuto a conoscenza.
+competente, allegando le relative prove, entro dieci giorni dal momento in cui il
+gestore ne è venuto a conoscenza.
 4 Sono in particolare considerati casi di forza maggiore:
 
 a.
@@ -357,7 +378,8 @@ la morte del gestore;
 
 b.
 
-l’espropriazione di una parte importante della superficie dell’azienda se questa espropriazione non era prevedibile il giorno della presentazione della
+l’espropriazione di una parte importante della superficie dell’azienda se
+questa espropriazione non era prevedibile il giorno della presentazione della
 domanda;
 
 c.
@@ -371,7 +393,8 @@ al gestore e che danneggia in modo importante la superficie dell’azienda;
 
 e.
 
-una epizoozia che colpisce interamente o parzialmente l’effettivo degli animali dell’azienda;
+una epizoozia che colpisce interamente o parzialmente l’effettivo degli
+animali dell’azienda;
 
 f.
 
@@ -382,8 +405,10 @@ Art. 16
 1 Il gestore che chiede i pagamenti diretti deve fornire all’autorità cantonale la prova
 
 che gestisce l’intera azienda conformemente alle prescrizioni relative alla prova che
-le esigenze ecologiche sono rispettate o alle regole riconosciute dall’Ufficio federale.
-2 L’attestazione di un’organizzazione di controllo designata dal Cantone o di un servizio accreditato dall’Ufficio federale di metrologia e accreditamento7 conformemente alla norma EN 45004 vale come prova.
+le esigenze ecologiche sono rispettate o alle regole riconosciute dall’Ufficio
+federale.
+2 L’attestazione di un’organizzazione di controllo designata dal Cantone o di un
+servizio accreditato dall’Ufficio federale di metrologia e accreditamento7 conformemente alla norma EN 45004 vale come prova.
 
 Capitolo 4:
 Valori limite relativi ai pagamenti diretti, limitazione
@@ -392,7 +417,8 @@ Art. 17
 
 Superficie utile minima necessaria
 
-I pagamenti diretti sono versati unicamente al gestore che dirige un’azienda di almeno un ettaro di superficie che dà diritto ai pagamenti diretti conformemente
+I pagamenti diretti sono versati unicamente al gestore che dirige un’azienda di
+almeno un ettaro di superficie che dà diritto ai pagamenti diretti conformemente
 all’articolo 4; questo limite è di 50 are per le aziende con colture speciali e di 30 are
 per le aziende con vigneti situati in zone in forte pendenza e zone terrazzate.
 
@@ -423,7 +449,8 @@ le superfici che danno diritto ai pagamenti diretti ai sensi dell’articolo 4;
 b.
 
 gli animali da reddito che consumano foraggio grezzo di cui agli articoli 28 e
-29, nonché il numero medio degli altri animali da reddito detenuti nell’azienda durante i dodici mesi precedenti il giorno di riferimento;
+29, nonché il numero medio degli altri animali da reddito detenuti
+nell’azienda durante i dodici mesi precedenti il giorno di riferimento;
 
 c.
 
@@ -438,7 +465,8 @@ Limiti d’età
 
 del 1° gennaio dell’anno di contribuzione.
 2 Se un’azienda è gestita da una società di persone, è determinante l’età del gestore
-più giovane. Questa disposizione è applicabile unicamente se i soci assumono la cogestione e non lavorano al di fuori dell’azienda per più del 75 per cento.10
+più giovane. Questa disposizione è applicabile unicamente se i soci assumono la
+cogestione e non lavorano al di fuori dell’azienda per più del 75 per cento.10
 
 Art. 20
 
@@ -480,11 +508,11 @@ oltre 135 UBG
 100 %
 
 2 Si distinguono i seguenti tipi di contributi: contributi di superficie, contributi per la
-detenzione di animali da reddito che consumano foraggio grezzo, contributi per la detenzione di animali in condizioni difficili di produzione, contributi di declività generali,
-contributi di declività per vigneti, contributi per la compensazione ecologica, contributi
-per la produzione estensiva di cereali e colza, contributi per l’agricoltura biologica,
-contributi per i sistemi di stabulazione particolarmente rispettosi degli animali nonché
-contributi per l’uscita regolare all’aperto.
+detenzione di animali da reddito che consumano foraggio grezzo, contributi per la
+detenzione di animali in condizioni difficili di produzione, contributi di declività generali, contributi di declività per vigneti, contributi per la compensazione ecologica,
+contributi per la produzione estensiva di cereali e colza, contributi per l’agricoltura
+biologica, contributi per i sistemi di stabulazione particolarmente rispettosi degli
+animali nonché contributi per l’uscita regolare all’aperto.
 8
 9
 10
@@ -518,12 +546,20 @@ Limitazione dei pagamenti diretti in base al reddito determinante
 legge federale del 14 dicembre 199013 sull’imposta federale diretta, dopo deduzione
 di 30 000 franchi per gestori coniugati.
 2 La riduzione ammonta a un decimo della differenza fra il reddito determinante del
+
 gestore e l’importo di 80 000 franchi.
-3 Se il reddito determinante del gestore supera i 120 000 franchi, la riduzione ammonta almeno alla differenza fra il reddito determinante del gestore e l’importo di
+3 Se
+
+il reddito determinante del gestore supera i 120 000 franchi, la riduzione
+ammonta almeno alla differenza fra il reddito determinante del gestore e l’importo di
 120 000 franchi.
 4 Se un’azienda è gestita da una società di persone, il limite di reddito si calcola
-sommando il reddito determinante dei singoli gestori e dividendo l’importo così ottenuto per il loro numero. Questa disposizione è applicabile unicamente se i soci assumono la cogestione e non lavorano al di fuori dell’azienda per più del 75 per cento.
-5 Per reddito determinante del gestore ai sensi dell’articolo 2 capoverso 3 s’intendono il reddito determinante in base al capoverso 1 e l’utile netto della società di capitali in proporzione alla sua partecipazione e dopo deduzione del suo dividendo.
+sommando il reddito determinante dei singoli gestori e dividendo l’importo così
+ottenuto per il loro numero. Questa disposizione è applicabile unicamente se i soci
+assumono la cogestione e non lavorano al di fuori dell’azienda per più del 75 per
+cento.
+5 Per reddito determinante del gestore ai sensi dell’articolo 2 capoverso 3 s’intendono il reddito determinante in base al capoverso 1 e l’utile netto della società di
+capitali in proporzione alla sua partecipazione e dopo deduzione del suo dividendo.
 
 Art. 23
 
@@ -534,9 +570,12 @@ Limitazione dei pagamenti diretti in base alla sostanza determinante
 franchi per unità standard di manodopera e 200 000 franchi per i gestori coniugati.14
 2 La somma dei pagamenti diretti è ridotta a partire da una sostanza determinante di
 
-800’000 franchi fino a una sostanza determinante di un milione di franchi. La riduzione ammonta a un decimo della differenza fra la sostanza determinante del gestore
-e l’importo di 800 000 franchi.
-3 Se la sostanza determinante supera un milione di franchi, non vengono versati pagamenti diretti.
+800’000 franchi fino a una sostanza determinante di un milione di franchi. La
+riduzione ammonta a un decimo della differenza fra la sostanza determinante del
+gestore e l’importo di 800 000 franchi.
+3 Se la sostanza determinante supera un milione di franchi, non vengono versati
+
+pagamenti diretti.
 
 11
 12
@@ -559,16 +598,18 @@ sommando la sostanza determinante dei singoli gestori e dividendo l’importo co
 ottenuto per il loro numero. Questa disposizione è applicabile unicamente se i soci
 assumono la cogestione e non lavorano al di fuori dell’azienda per più del 75 per
 cento.15
-5 Per sostanza determinante del gestore ai sensi dell’articolo 2 capoverso 3 s’intendono la sostanza determinante in base al capoverso 1 e il capitale proprio della società di capitali calcolato in proporzione alla sua partecipazione dopo deduzione del
-capitale azionario o del capitale sociale.16
+5 Per sostanza determinante del gestore ai sensi dell’articolo 2 capoverso 3 s’intendono la sostanza determinante in base al capoverso 1 e il capitale proprio della
+società di capitali calcolato in proporzione alla sua partecipazione dopo deduzione
+del capitale azionario o del capitale sociale.16
 
 Art. 2417
 
 Tassazione
 
-Fanno stato i dati fiscali degli ultimi due anni, che sono stati oggetto di una tassazione definitiva passata in giudicato entro la fine dell’anno di contribuzione. Se questi risalgono a più di quattro anni prima, si prende in considerazione la tassazione
-provvisoria. Se questa è divenuta definitiva, si verifica l’importo del pagamento diretto. Per quanto riguarda la deduzione dei gestori coniugati, è determinante lo stato
-civile durante gli anni fiscali considerati.
+Fanno stato i dati fiscali degli ultimi due anni, che sono stati oggetto di una tassazione definitiva passata in giudicato entro la fine dell’anno di contribuzione. Se
+questi risalgono a più di quattro anni prima, si prende in considerazione la tassazione provvisoria. Se questa è divenuta definitiva, si verifica l’importo del pagamento
+diretto. Per quanto riguarda la deduzione dei gestori coniugati, è determinante lo
+stato civile durante gli anni fiscali considerati.
 Art. 25
 
 Valori limite, graduazioni e limitazioni dei pagamenti diretti
@@ -576,7 +617,8 @@ nel caso di comunità aziendali
 
 1 Nel caso di comunità aziendali i contributi sono calcolati in base al numero delle
 
-aziende associate. Le superfici e gli animali sono suddivisi equamente fra le aziende associate.
+aziende associate. Le superfici e gli animali sono suddivisi equamente fra le aziende
+associate.
 2 Il diritto ai contributi decade per l’azienda associata il cui gestore ha raggiunto il
 
 limite d’età.
@@ -620,9 +662,8 @@ Art. 2720
 Contributi di superficie
 
 1 Il contributo di superficie ammonta a 1200 franchi all’anno per ettaro.
-2 Un contributo supplementare di 400 franchi all’anno per ettaro è accordato per ter-
-
-reni aperti e colture perenni.
+2 Un contributo supplementare di 400 franchi all’anno per ettaro è accordato per
+terreni aperti e colture perenni.
 
 Capitolo 2:
 Contributi per la detenzione di animali da reddito che consumano
@@ -659,10 +700,11 @@ c.
 animali per i quali si può dimostrare che hanno sostituito quelli venduti o
 macellati per necessità durante questo periodo.
 
-2 I vitelli da ingrasso sono considerati per il calcolo dei contributi soltanto se
+2I
+
+vitelli da ingrasso sono considerati per il calcolo dei contributi soltanto se
 nell’azienda sono tenute vacche. Per una vacca tenuta il giorno di riferimento si
 computano al massimo quattro vitelli da ingrasso.
-
 Art. 30
 
 Limitazione dei contributi
@@ -756,8 +798,9 @@ Deduzione per il latte commercializzato
 e 30 è ridotto di un’UBGFG per ogni 4400 kg di latte commercializzato.22
 2 L’anno lattiero trascorso è determinante per le quantità di latte. Se la produzione
 lattiera è interrotta fra il 1° gennaio e il giorno di riferimento dell’anno di contribuzione, la quantità di latte determinante equivale a un terzo del latte commercializzato
-nel corso dell’anno lattiero trascorso. Non vi è deduzione per il latte commercializzato se la produzione di latte è interrotta prima del 1° gennaio dell’anno lattiero trascorso. Se la produzione lattiera è avviata o ripresa prima del giorno di riferimento,
-si fa capo proporzionalmente al contingente lattiero dell’anno lattiero in corso.23
+nel corso dell’anno lattiero trascorso. Non vi è deduzione per il latte commercializzato se la produzione di latte è interrotta prima del 1° gennaio dell’anno lattiero
+trascorso. Se la produzione lattiera è avviata o ripresa prima del giorno di riferimento, si fa capo proporzionalmente al contingente lattiero dell’anno lattiero in
+corso.23
 3 Non sono considerate le comunità per la detenzione di animali intese a eludere
 
 questa riduzione.
@@ -817,7 +860,11 @@ b.
 
 detiene nella sua azienda almeno un’UBGFG giusta l’articolo 28 capoverso 2.
 
-2 Per il calcolo dei contributi è determinante l’effettivo di animali giusta l’articolo 29.
+2 Per
+
+il calcolo dei contributi è determinante l’effettivo di animali giusta
+l’articolo 29.
+
 3 I contributi sono versati per un massimo di 20 UBGFG per azienda.24
 
 Art. 34
@@ -867,20 +914,18 @@ Art. 35
 
 Diritto ai contributi
 
-1 I contributi di declività generali sono versati per superfici che danno diritto ai pa-
+1 I contributi di declività generali sono versati per superfici che danno diritto ai
 
-gamenti diretti giusta l’articolo 4 nella regione di montagna e nella zona collinare
+pagamenti diretti giusta l’articolo 4 nella regione di montagna e nella zona collinare
 con una declività pari o superiore al 18 per cento (zone declive e zone in forte pendenza).
 2 Non sono versati contributi di declività generali per:
 
 a.
-
 24
 
 12
 
 siepi, boschetti campestri e rivieraschi;
-
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2002
 (RU 2002 1139).
 
@@ -926,9 +971,9 @@ Diritto ai contributi
 1 Contributi di declività per vigneti sono versati per zone in forte pendenza e zone
 
 terrazzate con almeno 30 per cento di declività naturale del terreno.
-2 Per zone terrazzate s’intendono i vigneti che sono terrazzati con regolarità me-
+2 Per zone terrazzate s’intendono i vigneti che sono terrazzati con regolarità
+mediante muri di sostegno e adempiono le seguenti condizioni:
 
-diante muri di sostegno e adempiono le seguenti condizioni:
 a.
 
 le superfici presentano un terrazzamento minimo;
@@ -939,15 +984,16 @@ l’area della zona terrazzata ammonta ad almeno un ettaro;
 
 c.
 
-l’altezza dei muri di sostegno misura almeno un metro. Non vengono computati muri in cemento convenzionali.
+l’altezza dei muri di sostegno misura almeno un metro. Non vengono
+computati muri in cemento convenzionali.
 
 3 L’Ufficio federale stabilisce i criteri per la classificazione delle zone terrazzate.
 4 Se all’interno di un’area vi sono superfici non coltivate o con lieve declività, i
 contributi vengono versati al massimo per il 10 per cento di esse, ma al massimo per
 1000 m2.
-5 I contributi sono versati unicamente se il vigneto gestito per il quale possono es-
+5 I contributi sono versati unicamente se il vigneto gestito per il quale possono
 
-sere richiesti contributi misura più di 10 are per azienda e più di 2 are per particella.
+essere richiesti contributi misura più di 10 are per azienda e più di 2 are per particella.
 Art. 38
 
 Importo dei contributi
@@ -968,11 +1014,11 @@ declività
 
 3000
 
+c.
+
 per vigneti in zone terrazzate, 30 per cento e oltre di declività
 
 5000
-
-c.
 
 2 I contributi per zone in forte pendenza e per zone terrazzate non sono cumulabili.
 
@@ -986,8 +1032,12 @@ Sezione 3:
 Determinazione delle superfici che danno diritto ai contributi
 di declività
 Art. 39
-1 I Cantoni determinano le superfici in zone declive e le zone terrazzate di una regione viticola per le quali sono versati contributi.
-2 Essi allestiscono elenchi articolati per Comune, i quali indicano, per ogni superficie gestita con numero o nome di particella o unità di gestione, le dimensioni delle
+1 I Cantoni determinano le superfici in zone declive e le zone terrazzate di una
+
+regione viticola per le quali sono versati contributi.
+2 Essi allestiscono elenchi articolati per Comune, i quali indicano, per ogni superfi-
+
+cie gestita con numero o nome di particella o unità di gestione, le dimensioni delle
 superfici per le quali possono essere richiesti contributi e la categoria dei contributi.
 I Cantoni li aggiornano.
 
@@ -1033,8 +1083,11 @@ h.
 
 alberi da frutto ad alto fusto nei campi.
 
-2 Possono essere versati contributi per analisi ed esperimenti volti a migliorare la
+2
+
+Possono essere versati contributi per analisi ed esperimenti volti a migliorare la
 qualità delle superfici di compensazione ecologica.
+
 3 Chi annuncia superfici di compensazione ecologica per l’ottenimento dei contri-
 
 buti è responsabile della registrazione di tutte le superfici di compensazione ecologica della sua azienda su un piano corografico o su una carta. Gli alberi da frutto ad
@@ -1057,7 +1110,8 @@ articoli 17 e 18 dell’ordinanza del 16 gennaio 199125 sulla protezione della n
 del paesaggio (OPN) è disciplinato dall’articolo 19 OPN.26
 2 Non sono versati contributi secondo il presente capitolo per le superfici sottoposte
 a obblighi di protezione della natura in virtù degli articoli 18a, 18b, 23c e 23d LPN,
-se non è stato concluso un accordo con i loro gestori o proprietari in vista di un indennizzo adeguato.
+se non è stato concluso un accordo con i loro gestori o proprietari in vista di un
+indennizzo adeguato.
 
 Art. 42
 
@@ -1066,12 +1120,14 @@ Esclusione dai contributi
 Non vengono versati contributi:
 a.
 
-per superfici o parti di superfici con una presenza importante di piante problematiche (ad es. romici, stoppioni o «cardi dei campi», avena selvatica,
+per superfici o parti di superfici con una presenza importante di piante
+problematiche (ad es. romici, stoppioni o «cardi dei campi», avena selvatica,
 agropiro o «gramigna»);
 
 b.
 
-per alberi da frutto ad alto fusto nei campi che non sono situati né sulla superficie agricola utile propria né su quella affittata;
+per alberi da frutto ad alto fusto nei campi che non sono situati né sulla
+superficie agricola utile propria né su quella affittata;
 
 c.
 
@@ -1085,9 +1141,8 @@ Altri gestori che hanno diritto ai contributi
 1 I gestori esclusi dai pagamenti diretti in virtù dell’articolo 2 hanno diritto ai contri-
 
 buti per la compensazione ecologica.
-2 I gestori esclusi dai pagamenti diretti in virtù degli articoli 22 o 23, o i cui paga-
-
-menti diretti sono ridotti in virtù di questi stessi articoli, hanno diritto almeno ai
+2 I gestori esclusi dai pagamenti diretti in virtù degli articoli 22 o 23, o i cui
+pagamenti diretti sono ridotti in virtù di questi stessi articoli, hanno diritto almeno ai
 contributi per la compensazione ecologica.
 3 I contributi per la compensazione ecologica sono versati per al massimo il 50 per
 
@@ -1118,8 +1173,8 @@ Nuovo testo giusta l’art. 22 n. 1 dell’O del 4 apr. 2001 sulla qualità ecol
 Agricoltura
 
 3 Previa consultazione del servizio cantonale di protezione della natura, i Cantoni
-possono autorizzare una durata minima ridotta per la gestione indicata se:
 
+possono autorizzare una durata minima ridotta per la gestione indicata se:
 a.
 
 la stessa superficie viene impiantata in un altro luogo come superficie di
@@ -1127,18 +1182,21 @@ compensazione ecologica conformemente al capitolo 1; e
 
 b.
 
-il nuovo impianto favorisce la biodiversità e la protezione delle risorse naturali.
+il nuovo impianto favorisce la biodiversità e la protezione delle risorse
+naturali.
 
 4 La vegetazione tagliata deve essere asportata. Si possono tuttavia formare mucchi
-di rami e di strame per motivi di protezione della natura.
 
+di rami e di strame per motivi di protezione della natura.
 Art. 45
 
 Condizioni e oneri particolari per i prati sfruttati in modo estensivo
 
 1 Non devono essere utilizzati né concimi né prodotti per il trattamento delle piante.
 
-Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche, sempreché queste non possano essere rimosse meccanicamente con un aggravio ragionevole.
+Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche,
+sempreché queste non possano essere rimosse meccanicamente con un aggravio
+ragionevole.
 2 Le superfici devono essere falciate almeno una volta all’anno. Il primo sfalcio è
 autorizzato:27
 
@@ -1154,10 +1212,10 @@ c.
 
 il 15 luglio, al più presto, nelle zone di montagna III e IV.
 
-2bis Previa consultazione del servizio di protezione della natura, il Cantone può anti-
+2bis Previa consultazione del servizio di protezione della natura,
 
-cipare di due settimane al massimo le date di sfalcio nelle regioni a sud delle Alpi
-caratterizzate da una vegetazione particolarmente precoce.28
+il Cantone può
+anticipare di due settimane al massimo le date di sfalcio nelle regioni a sud delle Alpi caratterizzate da una vegetazione particolarmente precoce.28
 3 Le superfici possono essere soltanto falciate; l’ultima crescita può tuttavia servire
 
 al pascolo al più tardi fino al 30 novembre se le condizioni del suolo sono favorevoli
@@ -1195,10 +1253,11 @@ O sui pagamenti diretti
 
 910.13
 
-4 Nel caso di superfici con una composizione botanica insoddisfacente e previa con-
+4 Nel caso di superfici con una composizione botanica insoddisfacente e previa
 
-sultazione del servizio cantonale di protezione della natura, l’autorità cantonale può
-autorizzare la rimozione meccanica o chimica della vegetazione allo scopo di procedere a una risemina.
+consultazione del servizio cantonale di protezione della natura, l’autorità cantonale
+può autorizzare la rimozione meccanica o chimica della vegetazione allo scopo di
+procedere a una risemina.
 5 Per la risemina dev’essere utilizzata una miscela di graminacee e specie erbacee
 
 con aggiunta di fiori di prato raccomandata dalle stazioni federali di ricerche o
@@ -1217,8 +1276,9 @@ sull’insieme dell’azienda sono disponibili sistemi per spandere il liquame c
 è ammesso liquame completo diluito in piccole dosi (al massimo 15 kg N per ettaro
 e per dose), tuttavia non prima del primo sfalcio. Per ettaro e all’anno è ammessa
 una concimazione con al massimo 30 kg di azoto assimilabile.
-3 Per il resto, sono applicabili le condizioni e gli oneri previsti nell’articolo 45 capoversi 2–5.
+3 Per il resto, sono applicabili le condizioni e gli oneri previsti nell’articolo 45
 
+capoversi 2–5.
 Art. 47
 
 Condizioni e oneri particolari per i terreni da strame
@@ -1227,7 +1287,8 @@ Condizioni e oneri particolari per i terreni da strame
 2 I terreni da strame non possono essere falciati prima del 1° settembre.
 3 Alle superfici che sono oggetto di una convenzione scritta di utilizzazione o di
 
-protezione stipulata con il servizio cantonale per la protezione della natura, si applicano le date di utilizzazione ivi stabilite.
+protezione stipulata con il servizio cantonale per la protezione della natura, si
+applicano le date di utilizzazione ivi stabilite.
 Art. 48
 
 Condizioni e oneri particolari per le siepi, i boschetti campestri
@@ -1239,9 +1300,9 @@ nuta lungo le siepi, i boschetti campestri e rivieraschi. Questa fascia non è r
 se non può trovarsi sulla superficie agricola utile propria o in affitto, o se la siepe, il
 boschetto campestre o rivierasco fiancheggia una strada, un sentiero, un muro o un
 corso d’acqua.
-2 La fascia di superficie inerbita o da strame deve essere falciata almeno ogni tre an-
+2 La fascia di superficie inerbita o da strame deve essere falciata almeno ogni tre
 
-ni conformemente alle date previste all’articolo 45 capoverso 2 e vi è ammessa la
+anni conformemente alle date previste all’articolo 45 capoverso 2 e vi è ammessa la
 pascolazione conformemente ai periodi previsti all’articolo 45 capoverso 3. Se essa
 confina con i pascoli, vi è ammessa la pascolazione conformemente ai periodi previsti all’articolo 45 capoverso 2.
 
@@ -1252,12 +1313,14 @@ confina con i pascoli, vi è ammessa la pascolazione conformemente ai periodi pr
 Agricoltura
 
 3 Nelle siepi, nei boschetti campestri e rivieraschi e sulle fasce di superficie inerbita
+
 o da strame non devono essere utilizzati né concimi né prodotti per il trattamento
 delle piante. Sulle fasce di superficie inerbita o da strame sono ammessi i trattamenti
-pianta per pianta in caso di piante problematiche, sempreché queste non possano essere rimosse meccanicamente con un aggravio ragionevole.
+pianta per pianta in caso di piante problematiche, sempreché queste non possano
+essere rimosse meccanicamente con un aggravio ragionevole.
 4 Le siepi, i boschetti campestri e rivieraschi devono essere curati adeguatamente. La
-cura deve essere effettuata durante il riposo vegetativo.
 
+cura deve essere effettuata durante il riposo vegetativo.
 Art. 49
 
 Contributi
@@ -1355,7 +1418,9 @@ O sui pagamenti diretti
 
 2 Non devono essere utilizzati né concimi né prodotti per il trattamento delle piante.
 
-Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche, sempreché queste non possano essere rimosse meccanicamente con un aggravio ragionevole.
+Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche,
+sempreché queste non possano essere rimosse meccanicamente con un aggravio
+ragionevole.
 3 Un maggese fiorito deve sussistere nello stesso luogo per almeno due e al massimo
 
 sei anni.
@@ -1371,7 +1436,8 @@ Condizioni e oneri per i maggesi da rotazione
 
 a.
 
-seminate con una miscela di sementi raccomandata per i maggesi da rotazione dalle stazioni federali di ricerche;
+seminate con una miscela di sementi raccomandata per i maggesi da
+rotazione dalle stazioni federali di ricerche;
 
 b.
 
@@ -1391,7 +1457,9 @@ che misurano almeno 6 metri di larghezza e comprendono almeno 20 are.
 quello di contribuzione e mantenute tali fino al 15 febbraio dell’anno seguente
 quello di contribuzione (maggese da rotazione annuale) oppure seminate prima del
 30 aprile dell’anno di contribuzione e mantenute tali fino al 15 settembre di due anni
-dopo quello di contribuzione (maggese da rotazione biennale). I maggesi da rotazione annuali e biennali possono essere prolungati al massimo di un periodo di vegetazione.32
+dopo quello di contribuzione (maggese da rotazione biennale). I maggesi da
+rotazione annuali e biennali possono essere prolungati al massimo di un periodo di
+vegetazione.32
 3 Previa consultazione del servizio cantonale di protezione della natura, le autorità
 
 cantonali possono autorizzare su superfici appropriate un inerbimento spontaneo o
@@ -1400,7 +1468,10 @@ una semina con una miscela speciale.
 messa a maggese da rotazione al più presto nel quarto ciclo vegetativo.
 5 Non devono essere utilizzati né concimi né prodotti per il trattamento delle piante.
 
-Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche, sempreché queste non possano essere rimosse meccanicamente con un aggravio ragionevole. L’autorità cantonale può concedere un’autorizzazione speciale per combattere le malerbe con sostanze chimiche.
+Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche,
+sempreché queste non possano essere rimosse meccanicamente con un aggravio
+ragionevole. L’autorità cantonale può concedere un’autorizzazione speciale per
+combattere le malerbe con sostanze chimiche.
 6 I maggesi da rotazione possono essere falciati fra il 1° ottobre e il 15 marzo. Il
 
 Cantone può autorizzare uno sfalcio supplementare dopo il 1° luglio per le superfici
@@ -1443,15 +1514,19 @@ d.
 seminate con cereali, colza, girasole o leguminose a granelli.
 
 2 Non devono essere utilizzati insetticidi né concimi azotati.
-3 È vietato combattere le malerbe con mezzi meccanici e sostanze chimiche ad ampio raggio. Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche, sempreché queste non possano essere rimosse meccanicamente con un aggravio ragionevole.
+3 È vietato combattere le malerbe con mezzi meccanici e sostanze chimiche ad
+ampio raggio. Sono ammessi i trattamenti pianta per pianta in caso di piante problematiche, sempreché queste non possano essere rimosse meccanicamente con un
+aggravio ragionevole.
 4 In casi motivati l’autorità cantonale può ammettere una lotta meccanica contro le
 
 malerbe sull’intera superficie. In questo caso il diritto al contributo cessa per l’anno
 corrispondente.
-5 Le fasce di colture estensive in campicoltura devono prevedere sulla stessa superficie almeno due colture principali susseguenti.
-6 Le colture impiantate sulle fasce di colture estensive in campicoltura devono essere
-trebbiate una volta giunte a maturazione.
+5 Le fasce di colture estensive in campicoltura devono prevedere sulla stessa superfi-
 
+cie almeno due colture principali susseguenti.
+6 Le colture impiantate sulle fasce di colture estensive in campicoltura devono essere
+
+trebbiate una volta giunte a maturazione.
 Art. 53
 
 Contributi
@@ -1481,7 +1556,8 @@ Art. 54
 
 a.
 
-alberi da frutto a nocciolo e alberi da frutto a granella, il cui numero per ettaro è inferiore al numero degli alberi di un frutteto;
+alberi da frutto a nocciolo e alberi da frutto a granella, il cui numero per
+ettaro è inferiore al numero degli alberi di un frutteto;
 
 b.
 
@@ -1504,7 +1580,9 @@ O sui pagamenti diretti
 3 Non è autorizzato l’impiego di erbicidi ai piedi del tronco, eccezion fatta per alberi
 
 di meno di cinque anni.
-4 Per poter chiedere un contributo, l’azienda deve contare almeno 20 alberi che danno diritto ai contributi.
+4 Per poter chiedere un contributo, l’azienda deve contare almeno 20 alberi che
+
+danno diritto ai contributi.
 5 Il contributo annuo per albero ammonta a 15 franchi.
 
 Capitolo 2: Produzione estensiva di cereali e colza
@@ -1512,9 +1590,9 @@ Art. 55
 
 Condizioni e oneri
 
-1 Per produzione estensiva di cereali e colza s’intende la loro coltivazione senza al-
+1 Per produzione estensiva di cereali e colza s’intende la loro coltivazione senza
 
-cun impiego di:
+alcun impiego di:
 a.
 
 regolatori della crescita;
@@ -1541,7 +1619,8 @@ di cereali; oppure
 
 b.
 
-avena, orzo e triticale nonché miscela di questi tipi di cereali o miscela di tipi di cereali conformemente alle lettere a e b; oppure
+avena, orzo e triticale nonché miscela di questi tipi di cereali o miscela di
+tipi di cereali conformemente alle lettere a e b; oppure
 
 c.
 
@@ -1561,9 +1640,10 @@ Art. 57
 
 Principio
 
-1 La Confederazione concede contributi ai gestori che applicano nell’azienda le di-
+1 La Confederazione concede contributi
 
-sposizioni degli articoli 3, 6–16 e 38–39 dell’ordinanza del 22 settembre 199737
+ai gestori che applicano nell’azienda le
+disposizioni degli articoli 3, 6–16 e 38–39 dell’ordinanza del 22 settembre 199737
 sull’agricoltura biologica.
 35
 36
@@ -1579,8 +1659,9 @@ RS 910.18
 
 Agricoltura
 
-2 Un gestore che rinuncia all’agricoltura biologica, non può richiedere i relativi contributi nei due anni successivi.
+2 Un gestore che rinuncia all’agricoltura biologica, non può richiedere i relativi
 
+contributi nei due anni successivi.
 Art. 5838
 
 Contributi
@@ -1618,18 +1699,22 @@ Principio
 stalle particolarmente idonee alla specie o che fanno regolarmente uscire gli animali
 all’aperto.
 2 I contributi sono versati unicamente se le categorie di animali annunciate per il
-programma corrispondente comprendono almeno un’unità di bestiame grosso.
-3 Se determinate categorie di animali sono annunciate per l’ottenimento dei contributi giusta gli articoli 60 o 61, tutti gli animali che appartengono a queste categorie
-devono essere tenuti secondo le pertinenti regole.
-4 Il Dipartimento federale dell’economia (DFE) definisce le categorie di animali, tenendo conto della propensione degli animali a formare gruppi.
 
+programma corrispondente comprendono almeno un’unità di bestiame grosso.
+3 Se determinate categorie di animali sono annunciate per l’ottenimento dei contri-
+
+buti giusta gli articoli 60 o 61, tutti gli animali che appartengono a queste categorie
+devono essere tenuti secondo le pertinenti regole.
+4 Il Dipartimento federale dell’economia (DFE) definisce le categorie di animali,
+
+tenendo conto della propensione degli animali a formare gruppi.
 Art. 60
 
 Sistemi di stabulazione particolarmente rispettosi degli animali
 
-1 Per sistemi di stabulazione particolarmente rispettosi degli animali s’intendono si-
+1 Per sistemi di stabulazione particolarmente rispettosi degli animali s’intendono
 
-stemi di stabulazione ad aree multiple:
+sistemi di stabulazione ad aree multiple:
 a.
 
 nei quali gli animali sono tenuti liberi in gruppi;
@@ -1811,7 +1896,8 @@ i tipi di pagamenti diretti giusta l’articolo 1 di cui fa richiesta;
 
 b.
 
-la prova che le esigenze ecologiche sono rispettate giusta il titolo 1 capitolo 3;
+la prova che le esigenze ecologiche sono rispettate giusta il titolo 1
+capitolo 3;
 
 c.
 
@@ -1844,7 +1930,8 @@ controllo.
 
 2 Il Cantone allestisce liste riassuntive dei pagamenti diretti per l’insieme del territorio cantonale. L’Ufficio federale emana le direttive in merito.
 3 Il Cantone invia ogni anno all’Ufficio federale le distinte di pagamento su supporti
-elettronici di dati. L’Ufficio federale fissa, in collaborazione con i Cantoni, le modalità tecniche e organizzative della trasmissione dei dati.
+elettronici di dati. L’Ufficio federale fissa, in collaborazione con i Cantoni, le
+modalità tecniche e organizzative della trasmissione dei dati.
 
 Art. 65
 
@@ -1877,7 +1964,12 @@ I Cantoni sorvegliano i controlli. Gli enti di certificazione mettono a disposiz
 dei Cantoni i documenti necessari per decidere del contributo.
 3 Il Cantone o l’organizzazione verifica i dati forniti dal gestore, l’osservanza delle
 condizioni e degli oneri nonché il diritto ai contributi.
-4 I Cantoni dispongono affinché ognuno dei provvedimenti menzionati nella presente ordinanza nonché la prova che le esigenze ecologiche sono rispettate conformemente al capitolo 3 siano controllati nel corso dell’anno di contribuzione in:
+4I
+
+Cantoni dispongono affinché ognuno dei provvedimenti menzionati nella
+presente ordinanza nonché la prova che le esigenze ecologiche sono rispettate
+conformemente al capitolo 3 siano controllati nel corso dell’anno di contribuzione
+in:
 
 49
 
@@ -1903,6 +1995,7 @@ RS 910.18
 Agricoltura
 
 5 Nel caso di irregolarità o di dati inesatti riscontrati durante il controllo, il Cantone
+
 o l’organizzazione informa immediatamente il gestore. In caso di contestazione dei
 risultati del controllo, il gestore può chiedere, entro i successivi tre giorni lavorativi,
 che il Cantone o l’organizzazione proceda, entro 48 ore, a un ulteriore controllo
@@ -1926,6 +2019,7 @@ di riferimento.50
 2 Il giorno di riferimento è la data della rilevazione conformemente all’ordinanza del
 7 dicembre 199851 sui dati agricoli.
 3 Il contributo per tipo di contributo è calcolato in base alle classi di dimensioni di
+
 cui all’articolo 20.
 4 Per calcolare l’importo totale da versare al gestore, va osservato il seguente ordine:
 
@@ -1951,10 +2045,13 @@ federale controlla le distinte di pagamento del Cantone e versa a
 quest’ultimo l’importo totale approvato.
 2 I contributi che non possono essere versati decadono dopo cinque anni. Il Cantone
 deve restituirli all’Ufficio federale.
-3 Il Cantone paga i contributi ai richiedenti al più tardi entro il 31 dicembre del-
+3 Il
 
-l’anno di contribuzione. Alla fine del primo semestre può versare un acconto corrispondente, al massimo, al 50 per cento dell’intero importo o del contributo concesso
-l’anno precedente e richiederne il versamento anticipato all’Ufficio federale.
+Cantone paga i contributi ai richiedenti al più tardi entro il 31 dicembre
+dell’anno di contribuzione. Alla fine del primo semestre può versare un acconto
+corrispondente, al massimo, al 50 per cento dell’intero importo o del contributo
+concesso l’anno precedente e richiederne il versamento anticipato all’Ufficio
+federale.
 
 50
 51
@@ -1971,7 +2068,8 @@ O sui pagamenti diretti
 4 Il Cantone comunica entro il 1° dicembre dell’anno di contribuzione il conteggio
 
 principale unitamente alla lista riassuntiva ed entro il 1° marzo dell’anno seguente il
-conteggio finale con le distinte di pagamento relative a tutti i tipi di pagamenti diretti.
+conteggio finale con le distinte di pagamento relative a tutti i tipi di pagamenti
+diretti.
 
 Capitolo 3:
 Ritiro della domanda, sanzioni amministrative
@@ -1980,7 +2078,10 @@ Art. 69
 
 Ritiro della domanda
 
-Il gestore che non intende o non può più rispettare le condizioni e gli oneri deve ritirare immediatamente la sua domanda. Deve informarne per scritto l’autorità competente designata dal Cantone prima di intraprendere qualsiasi intervento ad essa relativo.
+Il gestore che non intende o non può più rispettare le condizioni e gli oneri deve
+ritirare immediatamente la sua domanda. Deve informarne per scritto l’autorità
+competente designata dal Cantone prima di intraprendere qualsiasi intervento ad
+essa relativo.
 Art. 70
 
 Riduzione e diniego dei contributi
@@ -2007,19 +2108,21 @@ esigenze impostegli;
 
 e.
 
-non ha osservato le prescrizioni rilevanti per l’agricoltura previste dalla legge sulla protezione delle acque, dalla legge sulla protezione dell’ambiente e
-dalla legge sulla protezione della natura e del paesaggio.
+non ha osservato le prescrizioni rilevanti per l’agricoltura previste dalla
+legge sulla protezione delle acque, dalla legge sulla protezione dell’ambiente
+e dalla legge sulla protezione della natura e del paesaggio.
 
 2 L’inosservanza di prescrizioni giusta il capoverso 1 lettera e va constatata con una
 decisione definitiva.
-3 In caso di violazione intenzionale o ripetuta di prescrizioni, i Cantoni possono ne-
+3 In caso di violazione intenzionale o ripetuta di prescrizioni, i Cantoni possono
 
-gare il versamento di contributi per cinque anni al massimo.
+negare il versamento di contributi per cinque anni al massimo.
 Art. 71
 
 Notifica di decisioni
 
-I Cantoni notificano le loro decisioni su ricorso all’Ufficio federale; le decisioni relative ai contributi sono notificate solo su richiesta.
+I Cantoni notificano le loro decisioni su ricorso all’Ufficio federale; le decisioni
+relative ai contributi sono notificate solo su richiesta.
 
 27
 
@@ -2044,18 +2147,24 @@ Disposizioni transitorie
 
 1 Ai gestori che nel 1998 hanno ottenuto un contributo conformemente all’ordinanza
 
-del 20 dicembre 198952 sui contributi ai detentori di vacche e hanno diritto ai contributi per la detenzione di animali da reddito che consumano foraggio grezzo in base al titolo 2 capitolo 2, è versato, per al massimo cinque anni dall’entrata in vigore
-della presente ordinanza, un contributo corrispondente almeno all’importo dei contributi per vacche e vitelli d’ingrasso pagati nel 1998; questo contributo è ridotto
-annualmente del cinque per cento. In caso di modifica sostanziale della situazione
-dell’azienda, il diritto a contributi più elevati decade.
-2 Il periodo durante il quale sono versati contributi per prati sfruttati in modo estensivo, per prati sfruttati in modo estensivo su superfici coltive di cui è cessata la gestione, per prati sfruttati in modo poco intensivo, per terreni da strame, per siepi, boschetti campestri e rivieraschi nonché per maggesi fioriti in base all’ordinanza del 24
-gennaio 199653 sui contributi a fini ecologici, è computato sul periodo obbligatorio
-giusta l’articolo 44 capoverso 2 e l’articolo 50 capoverso 3, sempreché dopo
+del 20 dicembre 198952 sui contributi ai detentori di vacche e hanno diritto ai
+contributi per la detenzione di animali da reddito che consumano foraggio grezzo in
+base al titolo 2 capitolo 2, è versato, per al massimo cinque anni dall’entrata in
+vigore della presente ordinanza, un contributo corrispondente almeno all’importo
+dei contributi per vacche e vitelli d’ingrasso pagati nel 1998; questo contributo è
+ridotto annualmente del cinque per cento. In caso di modifica sostanziale della situazione dell’azienda, il diritto a contributi più elevati decade.
+2 Il periodo durante il quale sono versati contributi per prati sfruttati in modo esten-
+
+sivo, per prati sfruttati in modo estensivo su superfici coltive di cui è cessata la
+gestione, per prati sfruttati in modo poco intensivo, per terreni da strame, per siepi,
+boschetti campestri e rivieraschi nonché per maggesi fioriti in base all’ordinanza del
+24 gennaio 199653 sui contributi a fini ecologici, è computato sul periodo obbligatorio giusta l’articolo 44 capoverso 2 e l’articolo 50 capoverso 3, sempreché dopo
 l’entrata in vigore della presente ordinanza le superfici continuino a essere gestite in
 modo corrispondente.
-3 Le aziende che non possono provare che le esigenze ecologiche sono rispettate, ricevono i pagamenti diretti fino al 31 dicembre 2001. Per queste aziende il contributo
-di superficie secondo l’articolo 27 capoverso 1 ammonta a 400 franchi per ettaro,
-mentre non è accordato il contributo supplementare di cui al capoverso 2.54
+3 Le aziende che non possono provare che le esigenze ecologiche sono rispettate,
+
+ricevono i pagamenti diretti fino al 31 dicembre 2001. Per queste aziende il contributo di superficie secondo l’articolo 27 capoverso 1 ammonta a 400 franchi per
+ettaro, mentre non è accordato il contributo supplementare di cui al capoverso 2.54
 4 Alle persone giuridiche sono versati i pagamenti diretti soltanto fino al 31 dicembre 2000.
 5 Per i prati sfruttati in modo estensivo su superfici coltive di cui è cessata la ge-
 
@@ -2081,7 +2190,8 @@ O sui pagamenti diretti
 a.
 
 l’intera azienda è gestita secondo le regole riconosciute della produzione
-integrata o dell’agricoltura biologica conformemente all’ordinanza sui contributi a fini ecologici del 24 gennaio 1996;
+integrata o dell’agricoltura biologica conformemente all’ordinanza sui
+contributi a fini ecologici del 24 gennaio 1996;
 
 b
 
@@ -2093,11 +2203,11 @@ c.
 le esigenze di cui all’articolo 7 concernenti la compensazione ecologica sono
 soddisfatte.
 
-7 Nel 1999 può essere computato al massimo il due per cento di materie prime rin-
-
-novabili quale quota adeguata di superfici di compensazione ecologica conformemente all’articolo 7 capoverso 1. Sono computabili la canapa quale materia prima
+7 Nel 1999 può essere computato al massimo il due per cento di materie prime
+rinnovabili quale quota adeguata di superfici di compensazione ecologica conformemente all’articolo 7 capoverso 1. Sono computabili la canapa quale materia prima
 rinnovabile e le piante da fibra secondo l’articolo 1 capoverso 1 lettere a e c
-dell’ordinanza del 7 dicembre 199855 sui contributi nella campicoltura, nonché i semi oleosi giusta l’articolo 17 capoverso 2 della stessa ordinanza.
+dell’ordinanza del 7 dicembre 199855 sui contributi nella campicoltura, nonché i
+semi oleosi giusta l’articolo 17 capoverso 2 della stessa ordinanza.
 8 Per i maggesi verdi conformemente all’articolo 14 dell’ordinanza del 2 dicembre
 
 199156 sull’orientamento della produzione vegetale, per i quali il periodo obbligatorio termina il 15 agosto 1999, per il 1999 è versato un contributo di 2000 franchi per
@@ -2106,6 +2216,9 @@ ettaro.
 
 consulenza di Lindau (LBL-KIP) e Losanna (SRVA-PIOCH) «Stima dell’equilibrio
 della concimazione» nella versione del 1998 o mediante metodi di calcolo equivalenti sono riconosciuti fino 31 dicembre 2003 al massimo.57
+10 In deroga all’articolo 45 capoverso 2 lettera c (zone di montagna III e IV), nel
+
+2003 il primo sfalcio non può essere effettuato prima del 5 luglio.58
 Art. 74
 
 Entrata in vigore
@@ -2115,11 +2228,13 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 55
 56
 57
+58
 
 RS 910.17
 [RU 1991 2614, 1993 1591, 1994 682 1688 all. 2 n. 5, 1995 920 5518 art. 1 n. 2,
 1996 770, 1998 690]
 Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 3539).
+Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 1998).
 
 29
 
@@ -2127,7 +2242,7 @@ Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2
 
 Agricoltura
 
-Allegato58
+Allegato59
 (Titolo 1, capitolo 3)
 
 Prova che le esigenze ecologiche sono rispettate:
@@ -2138,7 +2253,8 @@ regole tecniche
 Disposizioni generali
 Principio
 
-Il presente allegato elenca le regole tecniche relative alla prova che le esigenze ecologiche sono rispettate. Serve anche come base per riconoscere le regole di organizzazioni specializzate.
+Il presente allegato elenca le regole tecniche relative alla prova che le esigenze
+ecologiche sono rispettate. Serve anche come base per riconoscere le regole di organizzazioni specializzate.
 
 1.2
 
@@ -2152,7 +2268,8 @@ superficie dell’azienda, superficie agricola utile, piano delle particelle;
 
 b.
 
-elenco delle particelle con dati concernenti le colture, la lavorazione del terreno, la concimazione e la protezione dei vegetali;
+elenco delle particelle con dati concernenti le colture, la lavorazione del
+terreno, la concimazione e la protezione dei vegetali;
 
 c.
 
@@ -2169,6 +2286,7 @@ Bilancio di concimazione equilibrato
 Bilancio delle sostanze nutritive
 
 1 La concimazione azotata e fosforica è valutata mediante un bilancio delle sostanze
+
 nutritive. Questo bilancio deve dimostrare che l’apporto di fosforo o di azoto non è
 stato eccessivo. È calcolato sulla base del metodo delle centrali di consulenza di
 Lindau e Losanna «Suisse-Bilanz» dedotto dalle «Direttive di concimazione in campicoltura e foraggicoltura, versione 2001» delle Stazioni di ricerche agronomiche o
@@ -2177,7 +2295,7 @@ mediante metodi di calcolo equivalenti.
 
 tano un aumento dell’effettivo di animali, deve essere provato che, con il nuovo effettivo di animali e includendo provvedimenti tecnici e contratti di ritiro di concimi aziendali, il bilancio fosforico rimane equilibrato, senza margine di tolleranza.
 
-58
+59
 
 30
 
@@ -2192,7 +2310,8 @@ O sui pagamenti diretti
 di errore di +10 per cento. Le aziende che, sulla base di analisi del suolo effettuate
 da un laboratorio autorizzato in base a metodi riconosciuti, forniscono la prova che
 il suolo è sottoconcimato, possono far valere, sulla base di un piano di concimazione
-completo, un fabbisogno maggiore. In questo caso i prati sfruttati in modo poco intensivo non possono essere concimati.
+completo, un fabbisogno maggiore. In questo caso i prati sfruttati in modo poco
+intensivo non possono essere concimati.
 3 Su tutta l’azienda il bilancio dell’apporto di azoto non deve superare un margine di
 errore di +10 per cento. L’azoto assimilabile nei concimi aziendali viene valutato
 come segue: deiezioni organiche degli animali, previa deduzione delle inevitabili
@@ -2208,7 +2327,9 @@ dell’anno di applicazione.
 
 norma, dal calcolo del bilancio delle sostanze nutritive esteso all’insieme
 dell’azienda sono dispensate le aziende che non utilizzano alcun concime azotato o
-fosforico e che non superano i seguenti valori di carico di bestiame per ettaro di superficie fertilizzabile: 1,7 unità di bestiame grosso fertilizzante (UBGF)/ha nella zona campicola e nelle zone intermedie; 1,4 UBGF/ha nella zona collinare;
+fosforico e che non superano i seguenti valori di carico di bestiame per ettaro di
+superficie fertilizzabile: 1,7 unità di bestiame grosso fertilizzante (UBGF)/ha nella
+zona campicola e nelle zone intermedie; 1,4 UBGF/ha nella zona collinare;
 1,2 UBGF/ha nella zona di montagna I; 1,0 UBGF/ha nella zona di montagna II;
 0,8 UBGF/ha nelle zone di montagna III e IV. In casi particolari, ad esempio per
 aziende con colture speciali e allevamento di animali senza base foraggera, i Cantoni
@@ -2221,13 +2342,15 @@ Analisi del suolo
 
 1 Affinché la ripartizione di concime tra le singole particelle sia ottimale, l’approvvigionamento in sostanze nutritive del terreno (fosforo, potassio) deve essere noto.
 Per questo motivo tutte le particelle devono essere sottoposte ad analisi del suolo
-almeno una volta ogni 10 anni. Fanno eccezione le superfici con divieto di concimazione, i prati sfruttati in modo poco intensivo conformemente all’articolo 46 e i pascoli perenni.
+almeno una volta ogni 10 anni. Fanno eccezione le superfici con divieto di concimazione, i prati sfruttati in modo poco intensivo conformemente all’articolo 46 e i
+pascoli perenni.
 2 Le analisi devono essere effettuate da un laboratorio autorizzato e secondo metodi
 
 riconosciuti. Nella campicoltura devono comprendere almeno i parametri dei valori
-pH, fosforo e potassio. Al fine di appurare variazioni del tenore di humus, per le superfici coltive deve inoltre essere fatta analizzare la sostanza organica. Per le colture
-speciali le direttive dell’organizzazione specializzata devono contenere prescrizioni
-sugli intervalli e la portata delle analisi.
+pH, fosforo e potassio. Al fine di appurare variazioni del tenore di humus, per le
+superfici coltive deve inoltre essere fatta analizzare la sostanza organica. Per le
+colture speciali le direttive dell’organizzazione specializzata devono contenere
+prescrizioni sugli intervalli e la portata delle analisi.
 
 31
 
@@ -2236,18 +2359,24 @@ sugli intervalli e la portata delle analisi.
 Agricoltura
 
 3 L’Ufficio federale è competente per il riconoscimento dei laboratori e dei metodi
-di analisi. A questo scopo procede regolarmente ad analisi circolari e pubblica annualmente un elenco dei laboratori e dei metodi d’analisi riconosciuti.
+di analisi. A questo scopo procede regolarmente ad analisi circolari e pubblica
+annualmente un elenco dei laboratori e dei metodi d’analisi riconosciuti.
 
 3
 
 Quota adeguata di superfici di compensazione ecologica
 
-1 Nel caso di aziende con superfici all’estero, le superfici di compensazione ecologica in Svizzera devono rappresentare almeno il 3,5 per cento della superficie agricola utile messa a colture speciali nel Paese e il 7 per cento della rimanente superficie agricola utile dell’azienda gestita nel Paese.
-2 Nell’assegnazione di superfici di compensazione ecologica a diversi gestori, il servizio competente delimita i diversi elementi e specifica le superfici parziali attribuite
-ai singoli gestori.
+1 Nel caso di aziende con superfici all’estero, le superfici di compensazione ecolo-
+
+gica in Svizzera devono rappresentare almeno il 3,5 per cento della superficie
+agricola utile messa a colture speciali nel Paese e il 7 per cento della rimanente superficie agricola utile dell’azienda gestita nel Paese.
+2 Nell’assegnazione di superfici di compensazione ecologica a diversi gestori, il
+servizio competente delimita i diversi elementi e specifica le superfici parziali attribuite ai singoli gestori.
 3 Lungo i sentieri devono essere mantenute strisce inerbite di almeno 0,5 metri di
+
 larghezza.
 4 Sulle fasce di superficie inerbita o da strame di almeno 3 metri di larghezza lungo
+
 le acque superficiali, i bordi del bosco, le siepi, i boschetti campestri e rivieraschi
 sono vietati la concimazione e l’uso di prodotti per il trattamento delle piante. Salvo
 su una fascia di 3 metri di larghezza lungo le acque superficiali, sono ammessi i
@@ -2265,9 +2394,9 @@ b.
 
 la siepe non è ubicata sulla superficie aziendale in proprietà.
 
-6 Sulle superfici che sono oggetto di autorizzazione cantonale conformemente al ca-
+6 Sulle superfici che sono oggetto di autorizzazione cantonale conformemente al
 
-poverso 5 sono vietati la concimazione e l’uso di prodotti per il trattamento delle
+capoverso 5 sono vietati la concimazione e l’uso di prodotti per il trattamento delle
 piante.
 
 3.1
@@ -2275,12 +2404,14 @@ piante.
 Superfici di compensazione ecologica computabili
 
 Le superfici di compensazione ecologica illustrate di seguito sono computabili sulla
-compensazione ecologica conformemente all’articolo 7 capoverso 1, sempreché siano rispettate le rispettive condizioni e oneri. Devono far parte della superficie aziendale nonché essere situate entro una distanza di percorso di 15 km al massimo dal
-centro aziendale o da un’unità di produzione ed essere di proprietà del gestore o da
-lui affittate. Non sono computabili le superfici escluse dalla superficie agricola utile
-conformemente all’articolo 16 dell’ordinanza del 7 dicembre 199859 sulla
+compensazione ecologica conformemente all’articolo 7 capoverso 1, sempreché
+siano rispettate le rispettive condizioni e oneri. Devono far parte della superficie
+aziendale nonché essere situate entro una distanza di percorso di 15 km al massimo
+dal centro aziendale o da un’unità di produzione ed essere di proprietà del gestore o
+da lui affittate. Non sono computabili le superfici escluse dalla superficie agricola
+utile conformemente all’articolo 16 dell’ordinanza del 7 dicembre 199860 sulla
 
-59
+60
 
 32
 
@@ -2362,8 +2493,8 @@ Agricoltura
 
 –
 
-PTP solo su autorizzazione degli organi forestali cantonali competenti (ordinanza
-sulle foreste60).
+PTP solo su autorizzazione degli organi forestali cantonali competenti (O del 30
+novembre 1992 sulle foreste61).
 
 –
 
@@ -2413,7 +2544,7 @@ Siepi basse, siepi arbustive (arbusti o alberi indigeni e adatti al luogo), siep
 siepi frangivento, boschetti, rive e scarpate boscate.
 Condizioni e oneri:
 
-60
+61
 
 34
 
@@ -2545,9 +2676,11 @@ o da strame.
 
 –
 
-Fasce di superficie inerbita o da strame: almeno 1 m su ogni lato della superficie carrozzabile, non può trattarsi di terreni aperti.
+Fasce di superficie inerbita o da strame: almeno 1 m su ogni lato della
+superficie carrozzabile, non può trattarsi di terreni aperti.
 
-Larghezza: calcolare una larghezza standard di 3 m. Per i sentieri al limite della superficie aziendale: 1,5 m.
+Larghezza: calcolare una larghezza standard di 3 m. Per i sentieri al limite della
+superficie aziendale: 1,5 m.
 
 3.1.2.10
 
@@ -2599,12 +2732,13 @@ O sui pagamenti diretti
 Avvicendamento disciplinato delle colture
 Numero di culture
 
-1 Le aziende con oltre 3 ha di terre aperte devono annoverare almeno 4 colture di-
+1 Le aziende con oltre 3 ha di terre aperte devono annoverare almeno 4 colture
 
-verse all’anno.
+diverse all’anno.
 2 Affinché una coltura sia presa in considerazione, deve coprire almeno il 10 per
 cento della superficie coltiva. Le colture che coprono meno del 10 per cento possono
-essere addizionate e venire considerate come una coltura se superano questa percentuale.
+essere addizionate e venire considerate come una coltura se superano questa
+percentuale.
 3 Se almeno il 20 per cento della superficie coltiva è utilizzato sotto forma di prati
 
 artificiali, questi contano come due colture; se tale quota è almeno del 30 per cento,
@@ -2697,9 +2831,9 @@ pisello proteico
 
 15
 
-2 Per le restanti colture campicole, tra due colture principali della stessa famiglia de-
+2 Per le restanti colture campicole, tra due colture principali della stessa famiglia
 
-ve essere rispettata una pausa di coltivazione di almeno 2 anni.
+deve essere rispettata una pausa di coltivazione di almeno 2 anni.
 
 37
 
@@ -2711,8 +2845,12 @@ Agricoltura
 
 Riconoscimento di regole equivalenti
 
-1 Se l’Ufficio federale riconosce regole che disciplinano, al posto di una quota massima delle colture principali, le pause di coltivazione, occorre garantire che la quota
-massima di cui al punto 4.2 non sia superata.
+1 Se l’Ufficio federale riconosce regole che disciplinano, al
+
+posto di una quota
+massima delle colture principali, le pause di coltivazione, occorre garantire che la
+quota massima di cui al punto 4.2 non sia superata.
+
 2 Il gestore può passare dai disciplinamenti di cui ai punti 4.1 e 4.2 al sistema di
 
 pause di coltivazione di cui al punto 4.3 o viceversa al più presto una volta trascorsi
@@ -2723,11 +2861,14 @@ pause di coltivazione di cui al punto 4.3 o viceversa al più presto una volta t
 Esigenze minime per l’avvicendamento delle colture
 in orticoltura
 
-1 In pieno campo la pausa di coltivazione tra due colture principali della stessa famiglia deve durare almeno 24 mesi.
+1 In pieno campo la pausa di coltivazione tra due colture principali della stessa fami-
+
+glia deve durare almeno 24 mesi.
 2 Per colture principali s’intendono le colture che occupano il suolo per più di
 
 12 settimane o più colture brevi della stessa famiglia nel corso dell’anno. Gli spinaci
-autunnali, la valerianella svernante e il cicorino svernante non sono considerati come colture principali.
+autunnali, la valerianella svernante e il cicorino svernante non sono considerati
+come colture principali.
 3 I piani di avvicendamento delle colture devono coprire almeno 3 anni.
 
 5
@@ -2737,14 +2878,20 @@ Protezione adeguata del suolo
 Principio
 
 1 Le aziende con oltre 3 ha di terre aperte che si trovano nella zona campicola, nelle
+
 zone intermedie, nella zona collinare e nella zona di montagna I devono raggiungere
-per le stesse un indice medio di protezione del suolo ponderato in funzione della superficie di almeno 50 punti per le colture campicole e 30 punti per le colture orticole.
+per le stesse un indice medio di protezione del suolo ponderato in funzione della
+superficie di almeno 50 punti per le colture campicole e 30 punti per le colture orticole.
 2 Le date di riferimento sono il 15 novembre e il 15 febbraio.
 3 Le aziende con colture campicole e orticole devono raggiungere un indice misto
+
 ponderato in funzione della superficie.
 4 Se il 15 novembre l’intera superficie delle terre aperte è coperta da una coltura
+
 autunnale sviluppatasi normalmente oppure da sovesci invernali o colture intercalari
-seminati prima del 1° settembre e la cui raccolta non è prevista prima del 15 febbraio, non è necessario raggiungere l’indice di protezione del suolo di cui ai capoversi 1 e 3.
+seminati prima del 1° settembre e la cui raccolta non è prevista prima del
+15 febbraio, non è necessario raggiungere l’indice di protezione del suolo di cui ai
+capoversi 1 e 3.
 
 38
 
@@ -2979,8 +3126,11 @@ senza coltura precedente che copre il suolo
 Protezione contro l’erosione
 
 1 Le superfici sulle quali non è stato preso alcun provvedimento adeguato contro
+
 l’erosione non devono presentare segni evidenti di perdita di suolo. Per provvedimenti adeguati s’intendono in particolare l’inerbimento di strisce larghe almeno
-3 metri lungo le vie di passaggio nel caso di terre aperte e in pendenza oppure l’evacuazione o l’incanalamento delle acque superficiali per prevenire l’erosione a valle.
+3 metri lungo le vie di passaggio nel caso di terre aperte e in pendenza oppure
+l’evacuazione o l’incanalamento delle acque superficiali per prevenire l’erosione a
+valle.
 2 Frutticoltura, coltivazione di bacche e viticoltura: devono essere osservate le direttive specifiche riconosciute, emanate da organizzazioni specializzate, per la protezione del suolo di frutteti, colture di bacche e vigneti.
 
 40
@@ -2996,7 +3146,8 @@ Selezione e utilizzazione mirata dei prodotti
 per il trattamento delle piante
 Prescrizioni generali
 
-1 Le irroratrici a presa di forza o semoventi utilizzate per la protezione dei vegetali devono essere controllate almeno una volta ogni quattro anni da un servizio autorizzato.
+1 Le irroratrici a presa di forza o semoventi utilizzate per la protezione dei vegetali
+devono essere controllate almeno una volta ogni quattro anni da un servizio autorizzato.
 2 Eccezion fatta per i casi di epidemia, deve essere riservata almeno una finestra di
 
 controllo non trattata per ogni coltura nei seguenti casi: impiego di regolatori della
@@ -3008,7 +3159,8 @@ trattamento delle piante sulla base di autorizzazioni speciali.
 Prescrizioni per la campicoltura, la foraggicoltura e
 l’orticoltura
 
-1 L’impiego di erbicidi in pre-emergenza, di insetticidi da irrorare e di granulati insetticidi e nematocidi è autorizzato solo nei seguenti casi:
+1 L’impiego di erbicidi in pre-emergenza, di insetticidi da irrorare e di granulati
+insetticidi e nematocidi è autorizzato solo nei seguenti casi:
 Coltura
 
 Erbicidi in pre-emergenza
@@ -3060,8 +3212,6 @@ Trattamento sulla fila.
 proteico,
 favette,
 soia,
-girasole,
-tabacco
 
 Autorizzato il trattamento su
 tutta la superficie.
@@ -3080,7 +3230,6 @@ speciale.*
 Una volta raggiunta la soglia
 nociva con aficidi specifici
 (ad es. Pirimicarb, Pymetrozin) contro gli afidi; contro
-altri insetti solo con autorizzazione speciale.*
 
 Solo con autorizzazione speciale.*
 Nessuno.
@@ -3102,9 +3251,12 @@ Insetticidi da irrorare
 
 Granulati
 
+girasole,
+tabacco
 7. Ortaggi Autorizzato il trattamento su
 tutta la superficie
 
+altri insetti solo con autorizzazione speciale.*
 Se è possibile ricorrere a
 Autorizzati, ad
 metodi selettivi, essi vanno
@@ -3127,9 +3279,11 @@ un’autorizzazione speciale* nel quadro di un piano di risanamento su più anni
 Autorizzazioni speciali: vedi punto 6.4.
 
 2 L’impiego di erbicidi non selettivi in pre-emergenza o prima della semina o della
-piantagione di una coltura è autorizzato per semine su lettiera, semine a strisce o semine dirette di colture principali.
-3 L’impiego di esche contro lumache, agrotidi o tipule è autorizzato in tutte le colture solo in caso di apparizione manifesta di danni o se, in base a catture effettuate,
-appare chiaro che si raggiunge la soglia nociva. Possono essere trattate solo le superfici infestate o minacciate.
+piantagione di una coltura è autorizzato per semine su lettiera, semine a strisce o
+semine dirette di colture principali.
+3 L’impiego di esche contro lumache, agrotidi o tipule è autorizzato in tutte le
+colture solo in caso di apparizione manifesta di danni o se, in base a catture effettuate, appare chiaro che si raggiunge la soglia nociva. Possono essere trattate solo le
+superfici infestate o minacciate.
 4 L’impiego di chlormequat (CCC) e cloruro di colina (CC) sui cereali è vietato.
 
 6.3
@@ -3137,12 +3291,13 @@ appare chiaro che si raggiunge la soglia nociva. Possono essere trattate solo le
 Prescrizioni per altre colture speciali e superfici riservate
 a esperimenti
 
-1 Colture speciali: oltre ai capoversi 1–2 del punto 6.1 devono essere rispettate le di-
+1 Colture speciali: oltre ai capoversi 1–2 del punto 6.1 devono essere rispettate le
 
-rettive specifiche riconosciute volte a ridurre, nelle diverse colture, le conseguenze
+direttive specifiche riconosciute volte a ridurre, nelle diverse colture, le conseguenze
 negative degli interventi fitosanitari diretti. Queste direttive si basano sul principio
 della soglia economica nociva e favoriscono metodi biologici o biotecnici.
 2 Le restrizioni non sono applicate sulle superfici riservate a esperimenti che servono
+
 alla messa a punto di metodologie.
 
 6.4
@@ -3151,7 +3306,8 @@ Autorizzazioni speciali
 
 1 I servizi fitosanitari cantonali possono rilasciare autorizzazioni speciali per inter-
 
-venti fitosanitari. Allestiscono un elenco delle autorizzazioni speciali concesse contenente informazioni sulle aziende, sulle colture, sulle superfici e sugli organismi
+venti fitosanitari. Allestiscono un elenco delle autorizzazioni speciali concesse
+contenente informazioni sulle aziende, sulle colture, sulle superfici e sugli organismi
 coinvolti. Annualmente inoltrano gli elenchi all’Ufficio federale.
 2 Le autorizzazioni speciali per interventi fitosanitari possono essere rilasciate in casi
 debitamente motivati, sotto forma di autorizzazioni individuali o, in caso di epidemia, di autorizzazioni accordate a una regione chiaramente delimitata. Devono
