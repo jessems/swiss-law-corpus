@@ -5,921 +5,319 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1432_1432_1432"
 title: "Protokoll vom 13. Februar 1987 über die Vorrechte und Immunitäten der Europäischen Fernmeldesatellitenorganisation (EUTELSAT)"
 short: "EUTELSAT"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1432_1432_1432/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1432_1432_1432-20041001-de-pdf-a.pdf"
-format: "pdf"
+version: "2004-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1432_1432_1432/20041013/de/xml/fedlex-data-admin-ch-eli-cc-1992-1432_1432_1432-20041013-de-xml-9.xml"
+format: "akn"
 ---
 
 0.192.110.978.41
 
-Übersetzung1
+<sup></sup>AS **1992** 1432
 
-Protokoll
-über die Vorrechte und Immunitäten
-der Europäischen Fernmeldesatellitenorganisation
-(EUTELSAT) 2
-Abgeschlossen in Paris am 13. Februar 1987
-Schweizerische Ratifikationsurkunde hinterlegt am 9. April 1992
-In Kraft getreten für die Schweiz am 9. Mai 1992
+Übersetzung
 
-(Stand am 15. Februar 2005)
+Protokoll<br>über die Vorrechte und Immunitäten <br>der Europäischen Fernmeldesatellitenorganisation <br>(EUTELSAT)<sup>[^1]</sup>
+
+Abgeschlossen in Paris am 13. Februar 1987 <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. April 1992 <br>In Kraft getreten für die Schweiz am 9. Mai 1992
+
+(Stand am 13. Oktober 2004)
 
 Die Vertragsstaaten dieses Protokolls
-im Hinblick auf das Übereinkommen und die Betriebsvereinbarung über die Europäische Fernmeldesatellitenorganisation (EUTELSAT), die am 15. Juli 19823 4 in Paris
-zur Unterzeichnung aufgelegt wurden, insbesondere auf Artikel IV und Artikel XVII
-Buchstabe c des Übereinkommens;
-in Anbetracht dessen, dass die EUTELSAT mit der Regierung der Französischen
-Republik am 15. November 1985 ein Sitzabkommen geschlossen hat;
-in der Erwägung, dass dieses Protokoll zum Ziel hat, die Erreichung des Zweckes
-der EUTELSAT zu erleichtern und die wirksame Wahrnehmung ihrer Aufgaben zu
-gewährleisten –
-sind wie folgt übereingekommen:
-Art. 1
 
-Begriffsbestimmungen
+im Hinblick auf das am 15. Juli 1982[^2] in Paris zur Unterzeichnung aufgelegte Übereinkommen zur Gründung der Europäischen Fernmeldesatellitenorganisation (EUTELSAT) in der abgeänderten Fassung und insbesondere auf Artikel XII Buchstabe c des Übereinkommens,
+
+im Hinblick auf das durch die Organisation mit der Regierung der Französischen Republik abgeschlossene Sitzabkommen;
+
+in der Erwägung, dass dieses Protokoll zum Ziel hat, die Erreichung des Zweckes der Organisation zu erleichtern und die wirksame Wahrnehmung ihrer Aufgaben zu gewährleisten,[^3]
+
+sind wie folgt übereingekommen:
+
+###### Art. 1[^4] Begriffsbestimmungen
 
 In diesem Protokoll haben die nachstehenden Ausdrücke folgende Bedeutung:
-a)
 
-«Übereinkommen» bezeichnet das am 15. Juli 1982 in Paris zur Unterzeichnung aufgelegte Übereinkommen zur Gründung der Europäischen Fernmeldesatellitenorganisation (EUTELSAT) einschliesslich seiner Anlagen;
+- a) «Übereinkommen» bezeichnet das am 15. Juli 1982 in Paris zur Unterzeichnung aufgelegte Übereinkommen zur Gründung der Europäischen Fernmeldesatellitenorganisation einschliesslich seiner Anlagen;
+- b) «Vertragspartei des Übereinkommens» bezeichnet einen Staat, für den das Übereinkommen in Kraft getreten ist;
+- c) «Sitzpartei» bezeichnet die Vertragspartei des Übereinkommens, in deren Hoheitsgebiet die Organisation ihren Sitz errichtet hat;
+- d) «Vertragspartei des Protokolls» bezeichnet einen Staat, für den je nach Fall dieses Protokoll oder die abgeänderte Fassung dieses Protokolls in Kraft getreten ist;
+- e) «Mitglied des Personals» bezeichnet den geschäftsführenden Sekretär und jede Person, die vollzeitlich von der EUTELSAT beschäftigt und deren Personalstatut unterstellt ist;
+- f) «Vertreter» bezeichnet im Fall der Vertragsparteien des Protokolls und der Sitzpartei die Vertreter bei der EUTELSAT einschliesslich der Delegationsleiter, Stellvertreter und Berater;
+- g) «Archive» bezeichnet alle Unterlagen, die sich im Eigentum oder Besitz der EUTELSAT befinden, wie z. B. Manuskripte, Schriftwechsel, Dokumente, Fotografien, Filme, optische und magnetische Unterlagen, Datenaufzeichnungen, grafische Darstellungen und Computerprogramme;
+- h) «amtliche Tätigkeit» der EUTELSAT bezeichnet die von der Organisation im Rahmen ihrer in dem Übereinkommen festgelegten Ziele ausgeübte Tätigkeit einschliesslich ihrer Verwaltungstätigkeit;
+- i) «Sachverständiger» bezeichnet eine Person, die nicht Mitglied des Personals ist und die ernannt wurde, um für die EUTELSAT oder in ihrem Namen und auf ihre Kosten eine bestimmte Aufgabe durchzuführen;
+- j) «Vermögenswert» bezeichnet alles, was Eigentum sein kann, einschliesslich vertraglicher Rechte;
+- k) «geschäftsführender Sekretär» bezeichnet den geschäftsführenden Sekretär der EUTELSAT.
 
-b)
+###### Art. 2 Unverletzlichkeit der Archive
 
-« Betriebsvereinbarung» bezeichnet die am 15. Juli 1982 in Paris zur Unterzeichnung aufgelegte Betriebsvereinbarung über die Europäische Fernmeldesatellitenorganisation (EUTELSAT) einschliesslich ihrer Anlagen;
+Die Archive der EUTELSAT sind unverletzlich, gleichviel wo und in wessen Besitz sie sich befinden.
 
-c)
+###### Art. 3[^5] Immunität der EUTELSAT von der Gerichtsbarkeit und <br>Vollstreckung
 
-«Vertragspartei des Übereinkommens» bezeichnet einen Staat, für den das
-Übereinkommen in Kraft getreten ist oder auf den es vorläufig angewendet
-wird;
+<sup>1.</sup>
 
-AS 1992 1432
-1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
-Siehe auch die Änderungsvereinb. vom 12. Juni 2001 zum Protokoll über die
-Vorrechte und Immunitäten der Europäischen Fernmeldesatellitenorganisation
-(SR 0.192.110.978.411).
-3
-SR 0.784.602
-4
-SR 0.784.602.1
+Sofern die EUTELSAT im Einzelfall nicht ausdrücklich auf die Immunität verzichtet hat, geniesst sie bei der Ausübung ihrer amtlichen Tätigkeit Immunität von der Gerichtsbarkeit ausser in folgenden Fällen:
 
-1
+- a) hinsichtlich jeglicher kommerziellen Tätigkeit;
+- b) wenn wegen Schäden aufgrund eines Unfalls, der durch ein der EUTELSAT gehörendes oder für die EUTELSAT betriebenes Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde, von einem Dritten ein Zivilverfahren angestrengt wird oder im Fall eines Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug oder Verkehrsmittel beteiligt ist;
+- c) im Fall der durch eine endgültige gerichtliche Entscheidung angeordneten Pfändung von Gehältern und sonstigen Bezügen einschliesslich Versorgungsansprüchen, welche die EUTELSAT einem Mitglied oder früheren Mitglied des Personals schuldet;
+- d) im Fall einer Widerklage, die in unmittelbarem Zusammenhang mit einem von der EUTELSAT angestrengten gerichtlichen Verfahren steht;
+- e) im Fall der Vollstreckung eines nach Artikel XV des Übereinkommens ergangenen Schiedsspruchs.
 
-0.192.110.978.41
+<sup>2.</sup> Ungeachtet des Absatzes 1 darf gegen die EUTELSAT keine Klage vor den Gerichten der Vertragsparteien des Protokolls durch Vertragsparteien des Übereinkommens oder Personen, die für sie handeln oder von ihnen Ansprüche ableiten, im Zusammenhang mit den sich aus dem Übereinkommen ergebenden Rechten und Pflichten erhoben werden.
 
-Internationale Organisationen
+<sup>3.</sup>
 
-d)
+Die Vermögenswerte und Guthaben der EUTELSAT, gleichviel wo und in wessen Besitz sie sich befinden, geniessen Immunität von jeder Durchsuchung, Beschränkung, Beschlagnahme, Pfändung, Einziehung, Enteignung, Zwangsverwaltung oder Vollstreckung, sei es durch Massnahmen der Exekutive, der Verwaltung oder der Gerichte, ausser im Hinblick auf:
 
-«Sitzpartei» bezeichnet die Vertragspartei des Übereinkommens, in deren
-Hoheitsgebiet die EUTELSAT ihren Sitz errichtet hat;
+- a) eine Pfändung oder Vollstreckung zur Erfüllung einer endgültigen gerichtlichen Entscheidung, die mit irgendeinem aufgrund Absatz 1 gegen die EUTELSAT angestrengten Verfahren in Zusammenhang steht;
+- b) jede in Übereinstimmung mit dem Recht des betreffenden Staates ergriffene Massnahme, die zur Verhinderung oder Untersuchung von Unfällen, an denen der EUTELSAT gehörende oder für die EUTELSAT betriebene Kraftfahrzeuge oder sonstige Verkehrsmittel beteiligt sind, vorübergehend erforderlich ist;
+- c) Enteignung von Liegenschaften im öffentlichen Interesse und gegen umgehende Zahlung einer angemessenen Entschädigung, sofern diese Enteignung die Aufgaben und die Geschäftstätigkeit der EUTELSAT nicht beeinträchtigt.
 
-e)
+###### Art. 4[^6] Steuer‑ und Zollbestimmungen
 
-«Unterzeichner» bezeichnet den Fernmelde-Rechtsträger oder die Vertragspartei, welche die Betriebsvereinbarung unterzeichnet haben und für die jene
-Vereinbarung in Kraft getreten ist oder auf die sie vorläufig angewendet
-wird;
+<sup>1.</sup> Im Rahmen ihrer amtlichen Tätigkeit sind die EUTELSAT, ihre Vermögenswerte und ihr Einkommen von allen direkten Steuern befreit.
 
-f)
+<sup>2.</sup> Wenn die EUTELSAT in grösserem Umfang Waren erwirbt oder Dienstleistungen in Anspruch nimmt, die zur Durchführung ihrer amtlichen Tätigkeit erforderlich sind und in deren Preis Steuern oder sonstige Abgaben enthalten sind, ergreift die betreffende Vertragspartei des Protokolls die erforderlichen Massnahmen, um diese Steuern oder sonstigen Abgaben zu erstatten.
 
-«Vertragspartei des Protokolls» bezeichnet einen Staat, für den dieses Protokoll in Kraft getreten ist;
+<sup>3.</sup> Die von oder für Rechnung der EUTELSAT im Rahmen ihrer amtlichen Tätigkeit erworbenen Waren sind von allen Einfuhr‑ oder Ausfuhrverboten und ‑beschränkungen befreit.
 
-g)
+<sup>4.</sup> Keine Befreiung wird gewährt in bezug auf Steuern und sonstige Abgaben, die eine Vergütung für besondere Dienstleistungen darstellen.
 
-«Mitglied des Personals» bezeichnet den Generaldirektor und jedes von der
-EUTELSAT eingestellte sonstige Mitglied des Personals, das ausschliesslich
-von ihr beschäftigt wird, von ihr bezahlt wird und ihrem Personalstatut unterliegt;
+<sup>5.</sup> Keine Befreiung wird gewährt für Waren oder Dienstleistungen, welche die EUTELSAT zum persönlichen Nutzen der Mitglieder des Personals erwirbt oder in Anspruch nimmt.
 
-h)
+<sup>6.</sup> Die nach diesem Artikel befreiten Waren dürfen nur in Übereinstimmung mit den von der Vertragspartei des Protokolls, welche die Befreiung gewährt hat, festgelegten Bedingungen dauernd oder zeitweilig übertragen, vermietet oder verliehen oder aber verkauft werden. Diese Einschränkung gilt nicht für die Übertragung von Waren zwischen verschiedenen EUTELSAT‑Betrieben.
 
-«Vertreter» bezeichnet die Vertreter der Vertragsparteien des Übereinkommens und die Vertreter der Unterzeichner einschliesslich ihrer jeweiligen
-Delegationsleiter, Stellvertreter und Berater;
+###### Art. 5 Geldmittel, Devisen und Wertpapiere
 
-i)
+Die EUTELSAT kann im Rahmen jeder amtlichen Tätigkeit jede Art von Geldmitteln, Devisen oder Wertpapieren in Empfang nehmen und besitzen und darüber frei verfügen. Sie kann Konten in jeder beliebigen Währung in dem für die Durchführung ihrer amtlichen Tätigkeit erforderlichen Umfang besitzen.
 
-«Archive» bezeichnet alle Unterlagen, die sich im Eigentum oder Besitz der
-EUTELSAT befinden, wie z. B. Dokumente, Schriftwechsel, Fotografien,
-Computerprogramme, Filme und sonstige Bild-, Ton- und Datenaufzeichnungen;
+###### Art. 6 Amtlicher Nachrichtenverkehr und amtliche Veröffentlichungen
 
-j)
+<sup>1.</sup> Bei ihrem amtlichen Nachrichtenverkehr und der Verbreitung aller ihrer Schriftstücke hat die EUTELSAT im Hoheitsgebiet jeder Vertragspartei des Protokolls Anspruch auf eine nicht weniger günstige Behandlung, als sie allgemein entsprechenden zwischenstaatlichen Organisationen in bezug auf Prioritäten, Posttarife und ‑gebühren und alle Arten von Fernmeldeverbindungen gewährt wird, soweit dies mit internationalen Übereinkünften vereinbar ist, denen diese Vertragspartei des Protokolls angehört.
 
-«amtliche Tätigkeit» bezeichnet die von der EUTELSAT im Rahmen ihrer
-in dem Übereinkommen festgelegten Ziele ausgeübte Tätigkeit;
+<sup>2.</sup> Bei ihrem amtlichen Nachrichtenverkehr kann die EUTELSAT alle geeigneten Nachrichtenmittel einschliesslich verschlüsselter oder chiffrierter Nachrichten einsetzen. Die Vertragsparteien des Protokolls erlegen dem amtlichen Nachrichtenverkehr der EUTELSAT und der Verbreitung ihrer amtlichen Veröffentlichungen keinerlei Beschränkungen auf. Dieser Nachrichtenverkehr und diese Veröffentlichung unterliegen nicht der Zensur.
 
-k)
+<sup>3.</sup> Errichtung und Benutzung einer Funkstation durch EUTELSAT im Hoheitsgebiet einer Vertragspartei des Protokolls werden im Rahmen der im betreffenden Hoheitsgebiet geltenden Rechtsvorschriften genehmigt und erfolgen im Rahmen dieser Rechtsvorschriften.
 
-«Sachverständiger» bezeichnet eine Person, die nicht Mitglied des Personals
-ist und die ernannt wurde, um für die EUTELSAT oder in ihrem Namen und
-auf ihre Kosten eine bestimmte Aufgabe durchzuführen;
+###### Art. 7 Vertreter der Vertragsparteien
 
-l)
+<sup>1.</sup>
 
-«EUTELSAT-Weltraumsegment» bezeichnet das Weltraumsegment, das der
-EUTELSAT gehört oder von ihr gemietet ist, wie es in dem Übereinkommen
-festgelegt ist;
+Die Vertreter der Vertragsparteien des Übereinkommens geniessen bei der Wahrnehmung ihrer amtlichen Aufgaben und während ihrer Reisen nach oder vor dem Ort, an dem sie diese Aufgaben wahrnehmen, folgende Vorrechte und Immunitäten:
 
-m) «Vermögenswert» bezeichnet alles, was Eigentum sein kann, einschliesslich
-vertraglicher Rechte;
-n)
-Art. 2
+- a) Immunität von Festnahme oder Haft und von der Beschlagnahme ihres persönlichen Gepäcks, ausser im Fall eines schweren Verbrechens oder wenn sie auf frischer Tat betroffen werden;
+- b) Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrags, hinsichtlich der von ihnen bei der Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Fall eines von einem Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines Unfalls, der durch ein einem Vertreter gehörendes oder von einem Vertreter geführtes Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde, oder im Fall eines von einem Vertreter begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist;
+- c) Unverletzlichkeit aller amtlichen Papiere und Dokumente, die sich auf die amtliche Tätigkeit der EUTELSAT beziehen;
+- d) Befreiung von Einwanderungsbeschränkungen und der Ausländermeldepflicht;
+- e) dieselbe Behandlung in bezug auf die Währungs‑ und Devisenkontrolle, wie sie den Vertretern ausländischer Regierungen bei zeitlich begrenzten amtlichen Aufträgen gewährt wird;
+- f) dieselbe Behandlung in bezug auf Zölle für ihr persönliches Gepäck, wie sie Vertretern ausländischer Regierungen bei zeitlich begrenzten amtlichen Aufträgen gewährt wird.
 
-«Generaldirektor» bezeichnet den Generaldirektor der EUTELSAT.
-Unverletzlichkeit der Archive
+<sup>2.</sup> Absatz 1 gilt nicht für die Beziehungen zwischen einer Vertragspartei des Protokolls und ihren Vertretern. Ausserdem gilt Absatz 1 Buchstaben a, d, e und f nicht für die Beziehungen zwischen einer Vertragspartei des Protokolls und ihren eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet.
 
-Die Archive der EUTELSAT sind unverletzlich, gleichviel wo und in wessen Besitz
-sie sich befinden.
-Art. 3
+###### Art. 8[^7] Mitglieder des Personals
 
-Immunität der EUTELSAT von der Gerichtsbarkeit und
-Vollstreckung
+<sup>1.</sup>
 
-1) Die EUTELSAT geniesst bei der Ausübung ihrer amtlichen Tätigkeit Immunität
-von der Gerichtsbarkeit ausser in folgenden Fällen:
-a)
+Die Mitglieder des Personals geniessen folgende Vorrechte und Immunitäten:
 
-2
+- a) Immunität von der Gerichtsbarkeit, auch nach ihrem Ausscheiden aus dem Dienst der EUTELSAT, hinsichtlich der von ihnen bei der Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Fall eines von einem Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines Unfalls, der durch ein einem Mitglied des Personals gehörendes oder von einem Mitglied des Personals geführtes Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde, oder im Fall eines von einem Mitglied des Personals begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist;
+- b) Befreiung für sich selbst und für die in ihrem Haushalt lebenden Familienangehörigen von allen Verpflichtungen zur nationalen Dienstleistung einschliesslich des Militärdienstes;
+- c) Unverletzlichkeit aller amtlichen Papiere und Dokumente, die sich auf die amtliche Tätigkeit der EUTELSAT beziehen;
+- d) Befreiung für sich selbst und für die in ihrem Haushalt lebenden Familienangehörigen von Einwanderungsbeschränkungen und der Ausländermeldepflicht;
+- e) dieselbe Behandlung in bezug auf die Währungs‑ und Devisenkontrolle, wie sie im allgemeinen den Mitgliedern des Personals zwischenstaatlicher Organisationen gewährt wird;
+- f) für sich selbst und für die in ihrem Haushalt lebenden Familienangehörigen dieselben Erleichterungen bezüglich der Heimschaffung in Zeiten internationaler Krisen, wie sie den Mitgliedern des Personals zwischenstaatlicher Organisationen gewährt werden;
+- g) das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände einschliesslich eines Kraftfahrzeugs bei Antritt ihres Dienstes im Hoheitsgebiet einer Vertragspartei des Protokolls abgabenfrei in das Hoheitsgebiet des betreffenden Staates einzuführen und bei Beendigung dieses Dienstes abgabenfrei auszuführen, jedoch jeweils im Einklang mit den Gesetzen und sonstigen Vorschriften des betreffenden Staates. Die nach diesem Buchstaben befreiten Waren dürfen jedoch nur nach Massgabe dieser Gesetze und sonstigen Vorschriften dauernd oder zeitweilig übertragen, vermietet oder verliehen oder aber verkauft werden.
 
-wenn der Generaldirektor im Einzelfall ausdrücklich auf diese Immunität
-verzichtet;
+<sup>2.</sup> Die von der EUTELSAT an Mitglieder des Personals gezahlten Gehälter und sonstigen Bezüge sind von der Einkommensteuer befreit von dem Zeitpunkt an, an dem sie einer von der EUTELSAT für eigene Rechnung erhobenen Steuer unterworfen werden. Die Vertragsparteien des Protokolls können diese Gehälter und sonstigen Bezüge bei der Festsetzung des auf Einkommen aus anderen Quellen zu erhebenden Steuerbetrags berücksichtigen. Die Vertragsparteien des Protokolls sind nicht verpflichtet, für die Einkommensteuer in bezug auf die an frühere Mitglieder des Personals gezahlten Pensionen und Renten Befreiung zu gewähren.
 
-Vorrechte und Immunitäten der EUTELSAT - Prot.
+<sup>3.</sup> Sofern die Mitglieder des Personals von einem System der sozialen Sicherheit <br>der EUTELSAT erfasst werden, das ausreichende Leistungen vorsieht, sind die EUTELSAT und die Mitglieder ihres Personals von allen Pflichtbeiträgen zu nationalen Systemen der sozialen Sicherheit befreit; dies gilt vorbehaltlich der nach Artikel 21 mit der betreffenden Vertragspartei des Protokolls zu schliessenden Übereinkünfte oder anderer im Hoheitsgebiet dieser Vertragspartei des Protokolls in Kraft befindlicher diesbezüglicher Bestimmungen. Diese Befreiung schliesst eine freiwillige Beteiligung an einem nationalen System der sozialen Sicherheit in Übereinstimmung mit dem Recht der betreffenden Vertragspartei des Protokolls nicht aus. Sie verpflichtet eine Vertragspartei des Protokolls auch nicht, Leistungen im Rahmen der Systeme der sozialen Sicherheit an Mitglieder des Personals zu zahlen, die nach diesem Absatz befreit und nicht, wie oben gesagt, freiwillig beteiligt sind.
 
-0.192.110.978.41
-
-b)
+<sup>4.</sup> Die Vertragsparteien des Protokolls sind nicht verpflichtet, ihren eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet die in Absatz 1 Buchstaben b, d, e, f und g vorgesehenen Vorrechte und Immunitäten zu gewähren.
 
-wenn wegen Schäden aufgrund eines Unfalls, der durch ein der EUTELSAT
-gehörendes oder für die EUTELSAT betriebenes Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde, von einem Dritten ein Zivilverfahren
-angestrengt wird oder im Fall eines Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug oder Verkehrsmittel beteiligt ist;
+###### Art. 9 Geschäftsführender Sekretär[^8]
 
-c)
+<sup>1.</sup>
 
-im Fall der durch eine endgültige gerichtliche Entscheidung angeordneten
-Pfändung von Gehältern und sonstigen Bezügen einschliesslich Versorgungsbezügen, welche die EUTELSAT einem Mitglied oder früheren Mitglied des Personals schuldet;
+Zusätzlich zu den für die Mitglieder des Personals nach Artikel 9 vorgesehenen Vorrechten und Immunitäten geniesst der geschäftsführende Sekretär:
 
-d)
+- a) Immunität von Festnahme und Haft, ausser wenn er auf frischer Tat betroffen wird;
+- b) Immunität von der Zivil‑ und Verwaltungsgerichtsbarkeit und Vollstreckung, wie sie Diplomaten geniessen, und volle Immunität von der Strafgerichtsbarkeit; diese Immunitäten gelten jedoch nicht im Fall eines von einem Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines Unfalls, der durch ein dem geschäftsführenden Sekretär gehörendes oder von ihm geführtes Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde, oder im Fall eines vom geschäftsführenden Sekretär begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist; Buchstabe a bleibt vorbehalten;
+- c) dieselben Erleichterungen hinsichtlich der Zollkontrolle für sein persönliches Gepäck, wie sie Diplomaten gewährt werden.
 
-im Fall einer Widerklage, die in unmittelbarem Zusammenhang mit einem
-von der EUTELSAT angestrengten gerichtlichen Verfahren steht;
+<sup>2.</sup> Die Vertragsparteien des Protokolls sind nicht verpflichtet, ihren eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet die in diesem Artikel vorgesehenen Immunitäten und Erleichterungen zu gewähren.
 
-e)
+###### Art. 10 Sachverständige
 
-im Fall der Vollstreckung eines nach Artikel XX des Übereinkommens oder
-Artikel 20 der Betriebsvereinbarung ergangenen Schiedsspruchs.
+<sup>1.</sup>
 
-2) Ungeachtet des Absatzes 1 darf gegen die EUTELSAT keine Klage vor den
-Gerichten der Vertragsparteien des Protokolls durch Vertragsparteien des Übereinkommens oder Unterzeichner oder aber Personen, die für sie handeln oder von ihnen
-Ansprüche ableiten, im Zusammenhang mit den sich aus dem Übereinkommen oder
-der Betriebsvereinbarung ergebenden Rechten und Pflichten erhoben werden.
-(3) a) Das EUTELSAT-Weltraumsegment, gleichviel wo und in wessen Besitz es
-sich befindet, geniesst Immunität von jeder Durchsuchung, Beschränkung,
-Beschlagnahme, Pfändung, Einziehung, Enteignung, Zwangsverwaltung
-oder Vollstreckung, sei es durch Massnahmen der Exekutive, der Verwaltung oder der Gerichte.
-b)
+Die Sachverständigen geniessen bei der Wahrnehmung ihrer Aufgaben im Zusammenhang mit der Arbeit der EUTELSAT und während ihrer Reisen nach und von ihrem Auftragsort folgende Vorrechte und Immunitäten:
 
-Art. 4
+- a) Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrags, hinsichtlich der von ihnen bei der Wahrnehmung ihrer amtlichen Aufgaben vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Fall eines von einem Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines Unfalls, der durch ein einem Sachverständigen gehörendes oder von einem Sachverständigen geführtes Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde, oder im Fall eines von einem Sachverständigen begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist;
+- b) Unverletzlichkeit aller amtlichen Papiere und Dokumente, die sich auf die amtliche Tätigkeit der EUTELSAT beziehen;
+- c) dieselbe Behandlung in bezug auf die Währungs‑ und Devisenkontrolle, wie sie den Mitgliedern des Personals zwischenstaatlicher Organisationen gewährt wird;
+- d) Befreiung von Einwanderungsbeschränkungen und der Ausländermeldepflicht.
 
-Alle sonstigen Vermögenswerte der EUTELSAT, gleichviel wo und in wessen Besitz sie sich befinden, geniessen die in Absatz 3 Buchstabe a vorgesehene Immunität ausser im Hinblick auf
-i) eine Pfändung oder Vollstreckung zur Erfüllung einer endgültigen gerichtlichen Entscheidung, die mit irgendeinem nach Absatz 1 gegen die
-EUTELSAT angestrengten Verfahren in Zusammenhang steht;
-ii) jede in Übereinstimmung mit dem Recht des betreffenden Staates ergriffene Massnahme, die zur Verhinderung oder Untersuchung von Unfällen, an denen der EUTELSAT gehörende oder für die EUTELSAT
-betriebene Kraftfahrzeuge oder sonstige Verkehrsmittel beteiligt sind,
-vorübergehend erforderlich ist;
-iii) Enteignung von Liegenschaften im öffentlichen Interesse und gegen
-umgehende Zahlung einer angemessenen Entschädigung, sofern diese
-Enteignung die Aufgaben und die Geschäftstätigkeit der EUTELSAT
-nicht beeinträchtigt.
-Steuer- und Zollbestimmungen
+<sup>2.</sup> Die Vertragsparteien des Protokolls sind nicht verpflichtet, ihren eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet die in Absatz 1 Buchstaben c und d vorgesehenen Vorrechte und Immunitäten zu gewähren.
 
-1) Im Rahmen ihrer amtlichen Tätigkeit sind die EUTELSAT, ihre Vermögenswerte
-und ihr Einkommen von allen direkten Steuern befreit.
+###### Art. 11 Schiedsrichter und sonstige Personen, die an Schiedsverfahren<br>teilnehmen
 
-3
+Wenn nach Artikel XX des Übereinkommens eine Streitigkeit einem Schiedsverfahren unterworfen wird, werden die Vorrechte und Immunitäten für die Schiedsrichter und sonstigen Personen, die am Schiedsverfahren teilnehmen, in einer besonderen Übereinkunft zwischen den Parteien des Schiedsverfahrens und der Vertragspartei, in deren Hoheitsgebiet das Verfahren stattfinden soll, festgelegt.
 
-0.192.110.978.41
+###### Art. 12 Notifikation betreffend die Mitglieder des Personals <br>und die Sachverständigen
 
-Internationale Organisationen
+Der geschäftsführende Sekretär unterrichtet eine Vertragspartei des Protokolls, wenn ein Mitglied des Personals oder ein Sachverständiger seinen Dienst im Hoheitsgebiet dieser Vertragspartei aufnimmt oder beendet. Ferner notifiziert der geschäftsführende Sekretär in regelmässigen Zeitabständen allen Vertragsparteien des Übereinkommens Namen und Staatsangehörigkeit der Mitglieder des Personals, auf die Artikel 9 Anwendung findet.
 
-2) Wenn die EUTELSAT in grösserem Umfang Waren erwirbt oder Dienstleistungen in Anspruch nimmt, die zur Durchführung ihrer amtlichen Tätigkeit erforderlich
-sind und in deren Preis Steuern oder sonstige Abgaben enthalten sind, ergreift die
-betreffende Vertragspartei des Protokolls die erforderlichen Massnahmen, um diese
-Steuern oder sonstigen Abgaben zu erstatten.
-3) Im Rahmen ihrer amtlichen Tätigkeit ist die EUTELSAT von Zöllen und Steuern
-auf das EUTELSAT-Weltraumsegment und auf Ausrüstung befreit, die im Zusammenhang mit dem Start von Satelliten zur Verwendung im EUTELSAT-Weltraumsegment ein- oder ausgeführt wird.
-4) Die von oder für Rechnung der EUTELSAT im Rahmen ihrer amtlichen Tätigkeit erworbenen Waren sind von allen Einfuhr- oder Ausfuhrverboten und
--beschränkungen befreit.
-5) Keine Befreiung wird gewährt in bezug auf Steuern und sonstige Abgaben, die
-eine Vergütung für besondere Dienstleistungen darstellen.
-6) Keine Befreiung wird gewährt für Waren oder Dienstleistungen, welche die
-EUTELSAT zum persönlichen Nutzen der Mitglieder des Personals erwirbt oder in
-Anspruch nimmt.
-7) Die nach diesem Artikel befreiten Waren dürfen nur in Übereinstimmung mit den
-von der Vertragspartei des Protokolls, welche die Befreiung gewährt hat, festgelegten Bedingungen dauernd oder zeitweilig übertragen, vermietet oder verliehen oder
-aber verkauft werden. Diese Einschränkung gilt nicht für die Übertragung von
-Waren zwischen verschiedenen EUTELSAT-Betrieben.
-8) Zahlungen der EUTELSAT an einen Unterzeichner aufgrund der Betriebsvereinbarung sind durch jede Vertragspartei des Protokolls mit Ausnahme der Vertragspartei, die den betreffenden Unterzeichner bestimmt hat, von nationalen Steuern befreit.
-Art. 5
+###### Art. 13[^9] Aufhebung
 
-Geldmittel, Devisen und Wertpapiere
+<sup>1.</sup> Die in diesem Protokoll vorgesehenen Vorrechte, Befreiungen und Immunitäten werden nicht zum persönlichen Vorteil einzelner, sondern zur wirksamen Wahrnehmung ihrer amtlichen Aufgaben gewährt.
 
-Die EUTELSAT kann im Rahmen jeder amtlichen Tätigkeit jede Art von Geldmitteln, Devisen oder Wertpapieren in Empfang nehmen und besitzen und darüber frei
-verfügen. Sie kann Konten in jeder beliebigen Währung in dem für die Durchführung ihrer amtlichen Tätigkeit erforderlichen Umfang besitzen.
-Art. 6
+<sup>2.</sup>
 
-Amtlicher Nachrichtenverkehr und amtliche Veröffentlichungen
+Wenn nach Ansicht der nachfolgend aufgeführten Stellen die Gefahr besteht, dass Vorrechte und Immunitäten verhindern, dass der Gerechtigkeit Genüge geschieht, und wenn sie ohne Beeinträchtigung der Zwecke, zu denen sie gewährt wurden, aufgehoben werden können, haben diese Stellen das Recht und die Pflicht, diese Vorrechte und Immunitäten aufzuheben:
 
-1) Bei ihrem amtlichen Nachrichtenverkehr und der Verbreitung aller ihrer Schriftstücke hat die EUTELSAT im Hoheitsgebiet jeder Vertragspartei des Protokolls
-Anspruch auf eine nicht weniger günstige Behandlung, als sie allgemein entsprechenden zwischenstaatlichen Organisationen in bezug auf Prioritäten, Posttarife und
--gebühren und alle Arten von Fernmeldeverbindungen gewährt wird, soweit dies mit
-internationalen Übereinkünften vereinbar ist, denen diese Vertragspartei des Protokolls angehört.
-2) Bei ihrem amtlichen Nachrichtenverkehr kann die EUTELSAT alle geeigneten
-Nachrichtenmittel einschliesslich verschlüsselter oder chiffrierter Nachrichten einsetzen. Die Vertragsparteien des Protokolls erlegen dem amtlichen Nachrichtenver4
+- a) die Vertragsparteien des Protokolls hinsichtlich ihrer Vertreter;
+- b) die Versammlung, die nötigenfalls zu einer ausserordentlichen Tagung einberufen wird, hinsichtlich der EUTELSAT oder des geschäftsführenden Sekretärs;
+- c) der geschäftsführende Sekretär hinsichtlich der Mitglieder des Personals und der Sachverständigen.
 
-Vorrechte und Immunitäten der EUTELSAT - Prot.
+###### Art. 14 Einreise, Aufenthalt und Ausreise
 
-0.192.110.978.41
+Die Vertragsparteien des Protokolls ergreifen alle geeigneten Massnahmen zur Erleichterung der Einreise, des Aufenthalts und der Ausreise der Vertreter, der Mitglieder des Personals und der Sachverständigen.
 
-kehr der EUTELSAT und der Verbreitung ihrer amtlichen Veröffentlichungen
-keinerlei Beschränkungen auf. Dieser Nachrichtenverkehr und diese Veröffentlichung unterliegen nicht der Zensur.
-3) Errichtung und Benutzung einer Funkstation durch EUTELSAT im Hoheitsgebiet einer Vertragspartei des Protokolls werden im Rahmen der im betreffenden
-Hoheitsgebiet geltenden Rechtsvorschriften genehmigt und erfolgen im Rahmen
-dieser Rechtsvorschriften.
-Art. 7
+###### Art. 15 Einhaltung der Gesetze und sonstigen Vorschriften
 
-Vertreter der Vertragsparteien
+Die EUTELSAT und alle Personen, die nach diesem Protokoll Vorrechte und Immunitäten geniessen, beachten die Gesetze und sonstigen Vorschriften der betreffenden Vertragsparteien des Protokolls und arbeiten jederzeit mit den zuständigen Behörden dieser Vertragsparteien zusammen, um die Einhaltung ihrer Gesetze und sonstigen Vorschriften zu gewährleisten und jeden Missbrauch der in diesem Protokoll vorgesehenen Vorrechte und Immunitäten zu verhindern.
 
-1) Die Vertreter der Vertragsparteien des Übereinkommens geniessen bei der
-Wahrnehmung ihrer amtlichen Aufgaben und während ihrer Reisen nach oder vor
-dem Ort, an dem sie diese Aufgaben wahrnehmen, folgende Vorrechte und Immunitäten:
-a)
+###### Art. 16 Sicherheit
 
-Immunität von Festnahme oder Haft und von der Beschlagnahme ihres persönlichen Gepäcks, ausser im Fall eines schweren Verbrechens oder wenn
-sie auf frischer Tat betroffen werden;
+Jede Vertragspartei des Protokolls behält sich das Recht vor, alle Massnahmen zu ergreifen, die sie im Interesse ihrer Sicherheit für erforderlich hält.
 
-b)
+###### Art. 17 Beilegung von Streitigkeiten
 
-Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrags,
-hinsichtlich der von ihnen bei der Wahrnehmung ihrer amtlichen Aufgaben
-vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Fall eines von einem Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines
-Unfalls, der durch ein einem Vertreter gehörendes oder von einem Vertreter
-geführtes Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde,
-oder im Fall eines von einem Vertreter begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist;
+Jede Streitigkeit zwischen der EUTELSAT und einer Vertragspartei des Protokolls oder zwischen zwei oder mehr Vertragsparteien des Protokolls über die Auslegung oder Anwendung dieses Protokolls, die nicht durch Verhandlungen beigelegt wird, wird auf Ersuchen einer Streitpartei in Übereinstimmung mit Artikel XV und Anlage B des Übereinkommens einem Schiedsverfahren unterworfen.[^10]
 
-c)
+###### Art. 18 Schiedsklausel in schriftlichen Verträgen
 
-Unverletzlichkeit aller amtlichen Papiere und Dokumente, die sich auf die
-amtliche Tätigkeit der EUTELSAT beziehen;
+Beim Abschluss anderer schriftlicher Verträge als den in Übereinstimmung mit dem Personalstatut geschlossenen oder denjenigen, in denen der geschäftsführende Sekretär ausdrücklich auf die Immunität der EUTELSAT von der Gerichtsbarkeit verzichtet hat, hat die EUTELSAT ein Schiedsverfahren vorzusehen. Die Schiedsklausel ist ein Mittel zur Festlegung des anwendbaren Rechts und Verfahrens, der Zusammensetzung des Gerichts, des Verfahrens für die Bestellung der Schiedsrichter und des Sitzes des Gerichts. Die Vollstreckung des Schiedsspruchs richtet sich nach den Regeln, die in dem Staat in Kraft sind, in dessen Hoheitsgebiet der Spruch vollstreckt werden soll.
 
-d)
+###### Art. 19 Beilegung von Streitigkeiten in bezug auf Schäden, <br>auf nichtvertragliche Haftung oder auf Mitglieder des Personals <br>oder auf Sachverständige
 
-Befreiung von Einwanderungsbeschränkungen und der Ausländermeldepflicht;
+Jede Vertragspartei des Übereinkommens kann in Übereinstimmung mit Artikel XV und Anlage B des Übereinkommens jede Streitigkeit einem Schiedsverfahren unterwerfen:[^11]
 
-e)
+- a) die durch einen von der EUTELSAT verursachten Schaden entsteht;
+- b) die sich auf eine andere nichtvertragliche Haftung der EUTELSAT bezieht;
+- c) die sich auf ein Mitglied des Personals oder einen Sachverständigen bezieht und bei der die betreffende Person Immunität von der Gerichtsbarkeit beanspruchen kann, sofern diese Immunität nicht aufgehoben wird.
 
-dieselbe Behandlung in bezug auf die Währungs- und Devisenkontrolle, wie
-sie den Vertretern ausländischer Regierungen bei zeitlich begrenzten amtlichen Aufträgen gewährt wird;
+###### Art. 20 Ergänzungsabkommen
 
-f)
+Die EUTELSAT kann mit jeder Vertragspartei des Protokolls zur Durchführung dieses Protokolls in bezug auf diese Vertragspartei oder zur Gewährleistung der wirksamen Tätigkeit der EUTELSAT Ergänzungsabkommen oder sonstige Übereinkünfte schliessen.
 
-dieselbe Behandlung in bezug auf Zölle für ihr persönliches Gepäck, wie sie
-Vertretern ausländischer Regierungen bei zeitlich begrenzten amtlichen Aufträgen gewährt wird.
+###### Art. 21 Unterzeichnung, Ratifikation, Beitritt und Vorbehalte
 
-2) Absatz 1 gilt nicht für die Beziehungen zwischen einer Vertragspartei des Protokolls und ihren Vertretern. Ausserdem gilt Absatz 1 Buchstaben a, d, e und f nicht
-für die Beziehungen zwischen einer Vertragspartei des Protokolls und ihren eigenen
-Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet.
+<sup>1.</sup> Dieses Protokoll liegt vom 13. Februar 1987 bis zum 31. Dezember 1987 in Paris zur Unterzeichnung auf.
 
-5
+<sup>2.</sup>
 
-0.192.110.978.41
-Art. 8
+Alle Vertragsparteien des Übereinkommens ausser der Sitzpartei können Vertragsparteien dieses Protokolls werden:
 
-Internationale Organisationen
+- a) indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnen;
+- b) indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnen und später ratifizieren, annehmen oder genehmigen oder
+- c) indem sie ihm beitreten.
 
-Vertreter der Unterzeichner
+<sup>3.</sup> Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt erfolgt durch die Hinterlegung der entsprechenden Urkunde bei dem in Artikel 24 bestimmten Verwahrer.[^12]
 
-1) Die Vertreter der Unterzeichner geniessen bei der Wahrnehmung ihrer amtlichen
-Aufgaben im Zusammenhang mit der Arbeit der EUTELSAT und während ihrer
-Reisen nach oder von ihrem Arbeitsort folgende Vorrechte und Immunitäten:
-a)
+<sup>4.</sup> Vorbehalte zu diesem Protokoll können in Übereinstimmung mit dem Völkerrecht gemacht und jederzeit durch eine an den Verwahrer gerichtete entsprechende Erklärung zurückgenommen werden.
 
-Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrags,
-hinsichtlich der von ihnen bei der Wahrnehmung ihrer amtlichen Aufgaben
-vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Fall eines von einem Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines
-Unfalls, der durch ein einem Vertreter gehörendes oder von einem Vertreter
-geführtes Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde,
-oder im Fall eines von einem Vertreter begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist;
+###### Art. 22 Inkrafttreten und Geltungsdauer des Protokolls
 
-b)
+<sup>1.</sup> Dieses Protokoll tritt am dreissigsten Tag nach dem Zeitpunkt in Kraft, zu dem fünf Vertragsparteien des Übereinkommens die Erfordernisse des Artikels 24 Absatz 2 dieses Protokolls erfüllt haben.[^13]
 
-Unverletzlichkeit aller amtlichen Papiere und Dokumente, die sich auf die
-amtliche Tätigkeit der EUTELSAT beziehen;
+<sup>2.</sup> Dieses Protokoll tritt zu dem Zeitpunkt ausser Kraft, zu dem das Übereinkommen ausser Kraft tritt.
 
-c)
+###### Art. 23 Inkrafttreten und Geltungsdauer für einen Staat
 
-Befreiung von Einwanderungsbeschränkungen und der Ausländermeldepflicht.
+<sup>1.</sup> Nach Inkrafttreten dieses Protokolls tritt dieses Protokoll für einen Staat, der die Erfordernisse des Artikels 24 Absatz 2 erfüllt hat, am dreissigsten Tag nach der Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung bzw. der Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde beim Verwahrer in Kraft.[^14]
 
-2) Absatz 1 gilt nicht für die Beziehungen zwischen einer Vertragspartei des Protokolls und dem Vertreter des von ihr bestimmten Unterzeichners. Ausserdem gilt
-Absatz 1 Buchstabe c nicht für die Beziehungen zwischen einer Vertragspartei des
-Protokolls und ihren eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet.
-Art. 9
+<sup>2.</sup> Jede Vertragspartei des Protokolls kann das Protokoll durch eine an den Verwahrer gerichtete schriftliche Notifikation kündigen. Die Kündigung wird zwölf Monate nach ihrem Eingang beim Verwahrer oder bei Ablauf eines in der Notifikation festgelegten längeren Zeitraums wirksam.
 
-Mitglieder des Personals
+<sup>3.</sup> Eine Vertragspartei des Protokolls scheidet als Vertragspartei des Protokolls zu dem Zeitpunkt aus, in dem sie als Vertragspartei des Übereinkommens ausscheidet.
 
-1) Die Mitglieder des Personals geniessen folgende Vorrechte und Immunitäten:
+###### Art. 24 Verwahrer
 
-6
+<sup>1.</sup> Der geschäftsführende Sekretär ist Verwahrer dieses Protokolls.
 
-a)
+<sup>2.</sup>
 
-Immunität von der Gerichtsbarkeit, auch nach ihrem Ausscheiden aus dem
-Dienst der EUTELSAT, hinsichtlich der von ihnen bei der Wahrnehmung
-ihrer amtlichen Aufgaben vorgenommenen Handlungen einschliesslich ihrer
-mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch
-nicht im Fall eines von einem Dritten angestrengten Zivilverfahrens wegen
-Schäden aufgrund eines Unfalls, der durch ein einem Mitglied des Personals
-gehörendes oder von einem Mitglied des Personals geführtes Kraftfahrzeug
-oder sonstiges Verkehrsmittel verursacht wurde, oder im Fall eines von einem Mitglied des Personals begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist;
+Der Verwahrer notifiziert umgehend allen Vertragsparteien des Übereinkommens insbesondere:
 
-b)
+- a) jede Unterzeichnung dieses Protokolls;
+- b) die Hinterlegung jeder Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde;
+- c) den Zeitpunkt des Inkrafttretens dieses Protokolls;
+- d) den Zeitpunkt des Ausscheidens eines Staates als Vertragspartei dieses Protokolls;
+- e) alle anderen Mitteilungen im Zusammenhang mit diesem Protokoll.
 
-Befreiung für sich selbst und für die in ihrem Haushalt lebenden Familienangehörigen von allen Verpflichtungen zur nationalen Dienstleistung einschliesslich des Militärdienstes;
+<sup>3.</sup> Sogleich nach Inkrafttreten dieses Protokolls übermittelt der Verwahrer dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift der Urschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^15].
 
-c)
+###### Art. 25 Verbindliche Wortlaute
 
-Unverletzlichkeit aller amtlichen Papiere und Dokumente, die sich auf die
-amtliche Tätigkeit der EUTELSAT beziehen;
+Dieses Protokoll ist in einer Urschrift in englischer und französischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist; es wird beim Verwahrer hinterlegt; dieser übermittelt jeder Vertragspartei des Übereinkommens eine beglaubigte Abschrift.
 
-d)
+*Zu Urkund dessen* haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 
-Befreiung für sich selbst und für die in ihrem Haushalt lebenden Familienangehörigen von Einwanderungsbeschränkungen und der Ausländermeldepflicht;
-
-Vorrechte und Immunitäten der EUTELSAT - Prot.
-
-0.192.110.978.41
-
-e)
-
-dieselbe Behandlung in bezug auf die Währungs- und Devisenkontrolle, wie
-sie im allgemeinen den Mitgliedern des Personals zwischenstaatlicher Organisationen gewährt wird;
-
-f)
-
-für sich selbst und für die in ihrem Haushalt lebenden Familienangehörigen
-dieselben Erleichterungen bezüglich der Heimschaffung in Zeiten internationaler Krisen, wie sie den Mitgliedern des Personals zwischenstaatlicher
-Organisationen gewährt werden;
-
-g)
-
-das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände einschliesslich eines Kraftfahrzeugs bei Antritt ihres Dienstes
-im Hoheitsgebiet einer Vertragspartei des Protokolls abgabenfrei in das Hoheitsgebiet des betreffenden Staates einzuführen und bei Beendigung dieses
-Dienstes abgabenfrei auszuführen, jedoch jeweils im Einklang mit den Gesetzen und sonstigen Vorschriften des betreffenden Staates. Die nach diesem
-Buchstaben befreiten Waren dürfen jedoch nur nach Massgabe dieser Gesetze und sonstigen Vorschriften dauernd oder zeitweilig übertragen, vermietet
-oder verliehen oder aber verkauft werden.
-
-2) Die von der EUTELSAT an Mitglieder des Personals gezahlten Gehälter und
-sonstigen Bezüge sind von der Einkommensteuer befreit von dem Zeitpunkt an, an
-dem sie einer von der EUTELSAT für eigene Rechnung erhobenen Steuer unterworfen werden. Die Vertragsparteien des Protokolls können diese Gehälter und sonstigen Bezüge bei der Festsetzung des auf Einkommen aus anderen Quellen zu erhebenden Steuerbetrags berücksichtigen. Die Vertragsparteien des Protokolls sind
-nicht verpflichtet, für die Einkommensteuer in bezug auf die an frühere Mitglieder
-des Personals gezahlten Pensionen und Renten Befreiung zu gewähren.
-3) Sofern die Mitglieder des Personals von einem System der sozialen Sicherheit
-der EUTELSAT erfasst werden, das ausreichende Leistungen vorsieht, sind die
-EUTELSAT und die Mitglieder ihres Personals von allen Pflichtbeiträgen zu nationalen Systemen der sozialen Sicherheit befreit; dies gilt vorbehaltlich der nach
-Artikel 21 mit der betreffenden Vertragspartei des Protokolls zu schliessenden
-Übereinkünfte oder anderer im Hoheitsgebiet dieser Vertragspartei des Protokolls in
-Kraft befindlicher diesbezüglicher Bestimmungen. Diese Befreiung schliesst eine
-freiwillige Beteiligung an einem nationalen System der sozialen Sicherheit in Übereinstimmung mit dem Recht der betreffenden Vertragspartei des Protokolls nicht
-aus. Sie verpflichtet eine Vertragspartei des Protokolls auch nicht, Leistungen im
-Rahmen der Systeme der sozialen Sicherheit an Mitglieder des Personals zu zahlen,
-die nach diesem Absatz befreit und nicht, wie oben gesagt, freiwillig beteiligt sind.
-4) Die Vertragsparteien des Protokolls sind nicht verpflichtet, ihren eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet die in
-Absatz 1 Buchstaben b, d, e, f und g vorgesehenen Vorrechte und Immunitäten zu
-gewähren.
-Art. 10
-
-Generaldirektor
-
-1) Zusätzlich zu den für die Mitglieder des Personals nach Artikel 9 vorgesehenen
-Vorrechten und Immunitäten geniesst der Generaldirektor
-
-7
-
-0.192.110.978.41
-
-Internationale Organisationen
-
-a)
-
-Immunität von Festnahme und Haft, ausser wenn er auf frischer Tat betroffen wird;
-
-b)
-
-Immunität von der Zivil- und Verwaltungsgerichtsbarkeit und Vollstreckung, wie sie Diplomaten geniessen, und volle Immunität von der Strafgerichtsbarkeit; diese Immunitäten gelten jedoch nicht im Fall eines von einem
-Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines Unfalls, der durch ein dem Generaldirektor gehörendes oder von ihm geführtes
-Kraftfahrzeug oder sonstiges Verkehrsmittel verursacht wurde, oder im Fall
-eines vom Generaldirektor begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist; Buchstabe a bleibt
-vorbehalten;
-
-c)
-
-dieselben Erleichterungen hinsichtlich der Zollkontrolle für sein persönliches Gepäck, wie sie Diplomaten gewährt werden.
-
-2) Die Vertragsparteien des Protokolls sind nicht verpflichtet, ihren eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet die in
-diesem Artikel vorgesehenen Immunitäten und Erleichterungen zu gewähren.
-Art. 11
-
-Sachverständige
-
-1) Die Sachverständigen geniessen bei der Wahrnehmung ihrer Aufgaben im Zusammenhang mit der Arbeit der EUTELSAT und während ihrer Reisen nach und
-von ihrem Auftragsort folgende Vorrechte und Immunitäten:
-a)
-
-Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrags,
-hinsichtlich der von ihnen bei der Wahrnehmung ihrer amtlichen Aufgaben
-vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Fall eines von
-einem Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines
-Unfalls, der durch ein einem Sachverständigen gehörendes oder von einem
-Sachverständigen geführtes Kraftfahrzeug oder sonstiges Verkehrsmittel
-verursacht wurde, oder im Fall eines von einem Sachverständigen begangenen Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches
-Fahrzeug beteiligt ist;
-
-b)
-
-Unverletzlichkeit aller amtlichen Papiere und Dokumente, die sich auf die
-amtliche Tätigkeit der EUTELSAT beziehen;
-
-c)
-
-dieselbe Behandlung in bezug auf die Währungs- und Devisenkontrolle, wie
-sie den Mitgliedern des Personals zwischenstaatlicher Organisationen gewährt wird;
-
-d)
-
-Befreiung von Einwanderungsbeschränkungen und der Ausländermeldepflicht.
-
-2) Die Vertragsparteien des Protokolls sind nicht verpflichtet, ihren eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt in ihrem Hoheitsgebiet die in
-Absatz 1 Buchstaben c und d vorgesehenen Vorrechte und Immunitäten zu gewähren.
-
-8
-
-Vorrechte und Immunitäten der EUTELSAT - Prot.
-
-Art. 12
-
-0.192.110.978.41
-
-Schiedsrichter und sonstige Personen, die an Schiedsverfahren
-teilnehmen
-
-Wenn nach Artikel XX des Übereinkommens eine Streitigkeit einem Schiedsverfahren unterworfen wird, werden die Vorrechte und Immunitäten für die Schiedsrichter
-und sonstigen Personen, die am Schiedsverfahren teilnehmen, in einer besonderen
-Übereinkunft zwischen den Parteien des Schiedsverfahrens und der Vertragspartei,
-in deren Hoheitsgebiet das Verfahren stattfinden soll, festgelegt.
-Art. 13
-
-Notifikation betreffend die Mitglieder des Personals
-und die Sachverständigen
-
-Der Generaldirektor unterrichtet eine Vertragspartei des Protokolls, wenn ein Mitglied des Personals oder ein Sachverständiger seinen Dienst im Hoheitsgebiet dieser
-Vertragspartei aufnimmt oder beendet. Ferner notifiziert der Generaldirektor in
-regelmässigen Zeitabständen allen Vertragsparteien des Übereinkommens Namen
-und Staatsangehörigkeit der Mitglieder des Personals, auf die Artikel 9 Anwendung
-findet.
-Art. 14
-
-Aufhebung
-
-1) Die in diesem Protokoll vorgesehenen Vorrechte und Immunitäten werden nicht
-zum persönlichen Vorteil einzelner, sondern zur wirksamen Wahrnehmung ihrer
-amtlichen Aufgaben gewährt.
-2) Wenn die Gefahr besteht, dass Vorrechte und Immunitäten verhindern, dass der
-Gerechtigkeit Genüge geschieht, und wenn sie ohne Beeinträchtigung der Zwecke,
-zu denen sie gewährt wurden, aufgehoben werden können, haben die nachfolgend
-aufgeführten Stellen das Recht und die Pflicht, diese Vorrechte und Immunitäten
-aufzuheben:
-a)
-
-die Vertragsparteien des Protokolls hinsichtlich ihrer Vertreter und der Vertreter ihrer Unterzeichner;
-
-b)
-
-die Versammlung der Vertragsparteien der EUTELSAT, die nötigenfalls zu
-einer ausserordentlichen Tagung einberufen wird, hinsichtlich der EUTELSAT;
-
-c)
-
-der EUTELSAT-Unterzeichnerrat hinsichtlich des Generaldirektors,
-
-d)
-
-der Generaldirektor hinsichtlich der Mitglieder des Personals und der Sachverständigen.
-
-Art. 15
-
-Einreise, Aufenthalt und Ausreise
-
-Die Vertragsparteien des Protokolls ergreifen alle geeigneten Massnahmen zur
-Erleichterung der Einreise, des Aufenthalts und der Ausreise der Vertreter, der
-Mitglieder des Personals und der Sachverständigen.
-
-9
-
-0.192.110.978.41
-Art. 16
-
-Internationale Organisationen
-
-Einhaltung der Gesetze und sonstigen Vorschriften
-
-Die EUTELSAT und alle Personen, die nach diesem Protokoll Vorrechte und Immunitäten geniessen, beachten die Gesetze und sonstigen Vorschriften der betreffenden Vertragsparteien des Protokolls und arbeiten jederzeit mit den zuständigen
-Behörden dieser Vertragsparteien zusammen, um die Einhaltung ihrer Gesetze und
-sonstigen Vorschriften zu gewährleisten und jeden Missbrauch der in diesem Protokoll vorgesehenen Vorrechte und Immunitäten zu verhindern.
-Art. 17
-
-Sicherheit
-
-Jede Vertragspartei des Protokolls behält sich das Recht vor, alle Massnahmen zu
-ergreifen, die sie im Interesse ihrer Sicherheit für erforderlich hält.
-Art. 18
-
-Beilegung von Streitigkeiten
-
-Jede Streitigkeit zwischen der EUTELSAT und einer Vertragspartei des Protokolls
-oder zwischen zwei oder mehr Vertragsparteien des Protokolls über die Auslegung
-oder Anwendung dieses Protokolls, die nicht durch Verhandlungen beigelegt wird,
-wird auf Ersuchen einer Streitpartei in Übereinstimmung mit Artikel XX und Anlage
-B des Übereinkommens einem Schiedsverfahren unterworfen.
-Art. 19
-
-Schiedsklausel in schriftlichen Verträgen
-
-Beim Abschluss anderer schriftlicher Verträge als den in Übereinstimmung mit dem
-Personalstatut geschlossenen oder denjenigen, in denen der Generaldirektor ausdrücklich auf die Immunität der EUTELSAT von der Gerichtsbarkeit verzichtet hat,
-hat die EUTELSAT ein Schiedsverfahren vorzusehen. Die Schiedsklausel ist ein
-Mittel zur Festlegung des anwendbaren Rechts und Verfahrens, der Zusammensetzung des Gerichts, des Verfahrens für die Bestellung der Schiedsrichter und des
-Sitzes des Gerichts. Die Vollstreckung des Schiedsspruchs richtet sich nach den
-Regeln, die in dem Staat in Kraft sind, in dessen Hoheitsgebiet der Spruch vollstreckt werden soll.
-Art. 20
-
-Beilegung von Streitigkeiten in bezug auf Schäden,
-auf nichtvertragliche Haftung oder auf Mitglieder des Personals
-oder auf Sachverständige
-
-Jede Vertragspartei des Übereinkommens kann in Übereinstimmung mit Artikel XX
-und Anlage B des Übereinkommens jede Streitigkeit einem Schiedsverfahren unterwerfen,
-
-10
-
-a)
-
-die durch einen von der EUTELSAT verursachten Schaden entsteht;
-
-b)
-
-die sich auf eine andere nichtvertragliche Haftung der EUTELSAT bezieht;
-
-c)
-
-die sich auf ein Mitglied des Personals oder einen Sachverständigen bezieht
-und bei der die betreffende Person Immunität von der Gerichtsbarkeit beanspruchen kann, sofern diese Immunität nicht aufgehoben wird.
-
-Vorrechte und Immunitäten der EUTELSAT - Prot.
-
-Art. 21
-
-0.192.110.978.41
-
-Ergänzungsabkommen
-
-Die EUTELSAT kann mit jeder Vertragspartei des Protokolls zur Durchführung
-dieses Protokolls in bezug auf diese Vertragspartei oder zur Gewährleistung der
-wirksamen Tätigkeit der EUTELSAT Ergänzungsabkommen oder sonstige Übereinkünfte schliessen.
-Art. 22
-
-Unterzeichnung, Ratifikation, Beitritt und Vorbehalte
-
-1) Dieses Protokoll liegt vom 13. Februar 1987 bis zum 31. Dezember 1987 in Paris
-zur Unterzeichnung auf.
-2) Alle Vertragsparteien des Übereinkommens ausser der Sitzpartei können Vertragsparteien dieses Protokolls werden,
-a)
-
-indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
-unterzeichnen;
-
-b)
-
-indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
-unterzeichnen und später ratifizieren, annehmen oder genehmigen oder
-
-c)
-
-indem sie ihm beitreten.
-
-3) Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt erfolgt durch
-die Hinterlegung der entsprechenden Urkunde bei dem in Artikel 25 bestimmten
-Verwahrer.
-4) Vorbehalte zu diesem Protokoll können in Übereinstimmung mit dem Völkerrecht gemacht und jederzeit durch eine an den Verwahrer gerichtete entsprechende
-Erklärung zurückgenommen werden.
-Art. 23
-
-Inkrafttreten und Geltungsdauer des Protokolls
-
-1) Dieses Protokoll tritt am dreissigsten Tag nach dem Zeitpunkt in Kraft, zu dem
-fünf Vertragsparteien des Übereinkommens die Erfordernisse des Artikels 22 Absatz
-2 dieses Protokolls erfüllt haben.
-2) Dieses Protokoll tritt zu dem Zeitpunkt ausser Kraft, zu dem das Übereinkommen
-ausser Kraft tritt.
-Art. 24
-
-Inkrafttreten und Geltungsdauer für einen Staat
-
-1) Nach Inkrafttreten dieses Protokolls tritt dieses Protokoll für einen Staat, der die
-Erfordernisse des Artikels 22 Absatz 2 erfüllt hat, am dreissigsten Tag nach der
-Unterzeichnung ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung bzw.
-der Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Verwahrer in Kraft.
-2) Jede Vertragspartei des Protokolls kann das Protokoll durch eine an den Verwahrer gerichtete schriftliche Notifikation kündigen. Die Kündigung wird zwölf Monate
-nach ihrem Eingang beim Verwahrer oder bei Ablauf eines in der Notifikation
-festgelegten längeren Zeitraums wirksam.
-
-11
-
-0.192.110.978.41
-
-Internationale Organisationen
-
-3) Eine Vertragspartei des Protokolls scheidet als Vertragspartei des Protokolls zu
-dem Zeitpunkt aus, in dem sie als Vertragspartei des Übereinkommens ausscheidet.
-Art. 25
-
-Verwahrer
-
-1) Der Generaldirektor ist Verwahrer dieses Protokolls.
-2) Der Verwahrer notifiziert umgehend allen Vertragsparteien des Übereinkommens
-insbesondere
-a)
-
-jede Unterzeichnung dieses Protokolls;
-
-b)
-
-die Hinterlegung jeder Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
-
-c)
-
-den Zeitpunkt des Inkrafttretens dieses Protokolls;
-
-d)
-
-den Zeitpunkt des Ausscheidens eines Staates als Vertragspartei dieses Protokolls;
-
-e)
-
-alle anderen Mitteilungen im Zusammenhang mit diesem Protokoll.
-
-3) Sogleich nach Inkrafttreten dieses Protokolls übermittelt der Verwahrer dem
-Sekretariat der Vereinten Nationen eine beglaubigte Abschrift der Urschrift zur
-Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten
-Nationen5.
-Art. 26
-
-Verbindliche Wortlaute
-
-Dieses Protokoll ist in einer Urschrift in englischer und französischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist; es wird beim Verwahrer
-hinterlegt; dieser übermittelt jeder Vertragspartei des Übereinkommens eine beglaubigte Abschrift.
-Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu Paris am 13. Februar 1987.
+
 (Es folgen die Unterschriften)
 
-5
-
-12
-
-SR 0.120
-
-0.192.110.978.41
-
-Vorrechte und Immunitäten der EUTELSAT - Prot.
-
 Geltungsbereich des Protokolls am 1. Oktober 2004
-Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Belgien
-Dänemark
-Deutschland*
-Finnland
-Griechenland
-Heiliger Stuhl
-Irland
-Island
-Italien*
-Serbien und Montenegro*
-Libanon
-Liechtenstein
-Malta
-Monaco
-Niederlande*
-Norwegen*
-Polen
-Portugal
-Österreich*
-Rumänien
-Schweden
-Schweiz*
-Slowakei
-Spanien*
-Vereinigtes Königreich
-Zypern
-
-11. Februar
-11. März
-26. Mai
-18. Oktober
-23. März
-9. Juli
-5. August
-28. April
-7. Februar
-11. September
-27. November
-22. Februar
-28. April
-4. Januar
-10. Dezember
-13. März
-13. Juli
-27. Oktober
-21. März
-2. April
-18. Juli
-9. April
-31. Oktober
-2. Juli
-14. Oktober
-20. Mai
-
-*
-
-In-Kraft-Treten
-
-1992
-1988
-1989
-1988
-1995
-1991
-1993 B
-1987 U
-1991
-1989
-1995 B
-1993
-1987 U
-1989
-1987 U
-1991 B
-1995 B
-2003
-1989
-1992 B
-1988
-1992
-2001
-1992
-1988
-1992
-
-12. März
-17. August
-25. Juni
-17. November
-22. April
-8. August
-4. September
-17. August
-9. März
-11. Oktober
-27. Dezember
-24. März
-17. August
-3. Februar
-17. August
-12. April
-12. August
-26. November
-20. April
-2. Mai
-17. August
-9. Mai
-30. November
-1. August
-13. November
-19. Juni
-
-1992
-1988
-1989
-1988
-1995
-1991
-1993
-1988
-1991
-1989
-1995
-1993
-1988
-1989
-1988
-1991
-1995
-2003
-1989
-1992
-1988
-1992
-2001
-1992
-1988
-1992
-
-Vorbehalte und Erklärungen siehe hiernach.
+| Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Belgien | 11. Februar | 1992 | 12. März | 1992 |
+| Dänemark | 11. März | 1988 | 17. August | 1988 |
+| Deutschland* | 26. Mai | 1989 | 25. Juni | 1989 |
+| Finnland | 18. Oktober | 1988 | 17. November | 1988 |
+| Griechenland | 23. März | 1995 | 22. April | 1995 |
+| Heiliger Stuhl | 9. Juli | 1991 | 8. August | 1991 |
+| Irland | 5. August | 1993 B | 4. September | 1993 |
+| Island | 28. April | 1987 U | 17. August | 1988 |
+| Italien* | 7. Februar | 1991 | 9. März | 1991 |
+| Serbien und Montenegro* | 11. September | 1989 | 11. Oktober | 1989 |
+| Libanon | 27. November | 1995 B | 27. Dezember | 1995 |
+| Liechtenstein | 22. Februar | 1993 | 24. März | 1993 |
+| Malta | 28. April | 1987 U | 17. August | 1988 |
+| Monaco | 4. Januar | 1989 | 3. Februar | 1989 |
+| Niederlande* | 10. Dezember | 1987 U | 17. August | 1988 |
+| Norwegen* | 13. März | 1991 B | 12. April | 1991 |
+| Polen | 13. Juli | 1995 B | 12. August | 1995 |
+| Portugal | 27. Oktober | 2003 | 26. November | 2003 |
+| Österreich* | 21. März | 1989 | 20. April | 1989 |
+| Rumänien | 2. April | 1992 B | 2. Mai | 1992 |
+| Schweden | 18. Juli | 1988 | 17. August | 1988 |
+| Schweiz* | 9. April | 1992 | 9. Mai | 1992 |
+| Slowakei | 31. Oktober | 2001 | 30. November | 2001 |
+| Spanien* | 2. Juli | 1992 | 1. August | 1992 |
+| Vereinigtes Königreich | 14. Oktober | 1988 | 13. November | 1988 |
+| Zypern | 20. Mai | 1992 | 19. Juni | 1992 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
-Deutschland
-Die in Artikel 9 Absatz 2 des Protokolls vorgesehene Befreiung von der Einkommenssteuer gilt nicht für Personen, die einen Wohnsitz oder ihren gewöhnlichen
-Aufenthalt in der Bundesrepublik Deutschland haben.
 
-13
-
-0.192.110.978.41
-
-Internationale Organisationen
-
-Italien
-Italien wird seine eigenen Staatsangehörigen und die in seinem eigenen Staatsgebiet
-dauernd wohnhaften Personen nicht in den Genuss der in Artikel 9 Absatz 2 vorgesehenen Steuerbefreiungen kommen lassen.
-Niederlande
-Das Königreich der Niederlande wird Artikel 8 Absatz 1 Buchstaben a und c des
-Protokolls nicht anwenden, wenn der Unterzeichner ein privater Rechtsträger ist.
-Norwegen
-Gemäss den Artikeln 9 Absatz 4, 10 Absatz 2 und 11 Absatz 2 wird Norwegen seine
-eigenen Staatsangehörigen und die in seinem Staatsgebiet dauernd wohnhaften
-Personen nicht in den Genuss der in jenen Artikeln genannten Vorrechte und Immunitäten kommen lassen.
-Österreich
-Artikel 4 Absatz 2 wird mit der Massgabe angewendet, dass sich daraus für die
-Republik Österreich keine Verpflichtung ergibt, die über die Umsatzsteuervergütung
-hinausgeht. Die Umsatzsteuervergütung wird unter sinngemässer Anwendung jener
-Bestimmungen erfolgen, die für die Umsatzsteuervergütung an die in Österreich
-errichteten ausländischen Vertretungsbehörden gelten. Eine Umsatzsteuervergütung
-ist nur in jenen Fällen erforderlich, in denen eine Umsatzsteuerentlastung nicht
-bereits nach den innerstaatlichen Rechtsvorschriften über Ausfuhrumsätze möglich
-war.
 Schweiz
-Die Schweiz betrachtet als feststellbare Warenumsatzsteuer im Sinne von Artikel 4
-Absatz 2 des Protokolls die Steuer, die auf der Lieferung von Waren im Werte von
-mehr als 500 Schweizerfranken an die EUTELSAT erhoben wird.
-Serbien und Montenegro
-1. Die Regierung der Sozialistischen Föderativen Republik Jugoslawien erklärt,
-dass sie die in Artikel 6 Absatz 2 des Protokolls über die Vorrechte und Immunitäten
-der EUTELSAT enthaltene Bestimmung nicht annehmen kann, und behält sich das
-Recht vor, EUTELSAT zu ermächtigen, für ihren amtlichen Nachrichtenverkehr alle
-geeigneten Nachrichtenmittel einschliesslich verschlüsselter oder chiffrierter Nachrichten zu verwenden sowie ihre amtlichen Veröffentlichungen gemäss der rechtskräftigen Landesgesetzgebung Jugoslawiens zu verbreiten.
-2. Die Regierung der Sozialistischen Föderativen Republik Jugoslawien erklärt,
-dass sie die in Artikel 9 Absatz 1 b) enthaltene Bestimmung, welche für die Mitglieder des Personals selbst und die in ihrem Haushalt lebenden Familienangehörigen
-die Befreiung von allen Verpflichtungen zur nationalen Dienstleistung einschliesslich des Militärdienstes vorsieht, nicht annehmen kann, und sie behält sich das Recht
-vor, in diesem Fall die rechtskräftige Landesgesetzgebung anzuwenden.
 
-14
+Die Schweiz betrachtet als feststellbare Warenumsatzsteuer im Sinne von Artikel 4 Absatz 2 des Protokolls die Steuer, die auf der Lieferung von Waren im Werte von mehr als 500 Schweizerfranken an die EUTELSAT erhoben wird.
 
-Vorrechte und Immunitäten der EUTELSAT - Prot.
-
-0.192.110.978.41
-
-3. Die Regierung der Sozialistischen Föderativen Republik Jugoslawien behält sich
-das Recht vor, die Bestimmungen der Artikel 7d), 8c), 9d) und 11 d), welche für die
-Vertreter der Vertragsparteien, die Vertreter der Unterzeichner, die Mitglieder des
-Personals und die Sachverständigen die «Befreiung von Einwanderungsbeschränkungen und der Ausländermeldepflicht» vorsehen, gemäss der rechtskräftigen Landesgesetzgebung Jugoslawiens anzuwenden.
-Spanien
-1. Das Königreich Spanien erklärt betreffend die in Artikel 4 Absatz 2 des Protokolls erwähnten Steuerbestimmungen, dass es die Steuern und sonstigen Abgaben
-erstatten wird.
-2. Das Königreich Spanien erklärt, dass es gestützt auf die Bestimmungen von
-Artikel 9 Absatz 4 und Artikel 10 Absatz 2 des Protokolls nicht verpflichtet ist,
-eigenen Staatsangehörigen oder Personen mit ständigem Aufenthalt die in Artikel 9
-Absatz 1 Buchstaben b), d), e), f) und g) des Protokolls vorgesehenen Vorrechte und
-Immunitäten zu gewähren.
-
-15
-
-0.192.110.978.41
-
-16
-
-Internationale Organisationen
+[^1]: Die Änd. vom 12. Juni 2001 (SR 0.192.110.978.411; AS 2004 4463) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihre eigenen Geltungsbereiche.
+[^2]: SR 0.784.602
+[^3]: Fassung gemäss Art. I der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^4]: Fassung gemäss Art. II der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^5]: Fassung gemäss Art. III der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^6]: Bereinigt gemäss Art. IV der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^7]: Umnumerierung der Art. 9–26 zu 8–25 (s. Art. XVI der Änderungsvereinbarung) aufgrund der Aufhebung von Art. 8 durch Art. V der Änderungsvereinbarung vom 12. Juni 2001, mit Wirkung für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^8]: Ausdruck gemäss Art. VI, VII, X und XV der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: Fassung gemäss Art. VIII der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^10]: Bereinigt gemäss Art. IX der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^11]: Bereinigt gemäss Art. XI der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^12]: Bereinigt gemäss Art. XII der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^13]: Bereinigt gemäss Art. XIII der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^14]: Bereinigt gemäss Art. XIV der Änderungsvereinbarung vom 12. Juni 2001, in Kraft für die Schweiz seit 13. Okt. 2004 (AS 2004 4463).
+[^15]: SR 0.120
