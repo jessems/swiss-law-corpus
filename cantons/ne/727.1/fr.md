@@ -1,0 +1,252 @@
+---
+jurisdiction: "NE"
+number: "727.1"
+title: "Arrêté concernant les concessions sur les grèves des lacs et cours d'eau faisant partie du domaine de l'Etat"
+lang: "fr"
+version: "2002-11-13"
+source: "https://www.lexfind.ch/tolv/60967/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11537"
+format: "pdf"
+---
+
+727.1
+13
+novembre
+2002
+
+Arrêté
+concernant les concessions
+sur les grèves des lacs et cours d'eau
+faisant partie du domaine de l'Etat
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi sur les eaux, du 24 mars 19531);
+vu la loi sur l'utilisation du domaine public, du 25 mars 19962);
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du
+territoire,
+arrête:
+
+Principe
+
+Article premier 1Le Département de la gestion du territoire (ci-après: le
+département) peut concéder à des particuliers ou à des corporations de droit
+public, aux conditions prévues par le présent arrêté, le droit d'occuper une ou
+plusieurs parcelles sur les grèves des lacs et cours d'eau faisant partie du
+domaine de l'Etat.
+2
+
+Les conditions d'installation et d'exploitation des ports, de débarcadères et
+des bains publics restent fixées par le Conseil d'Etat et sont soustraites à
+l'application du présent arrêté.
+Objet
+
+Art. 2 Les lieux sur lesquels porte la concession font l'objet d'un relevé par
+les soins de l'office de la conservation de la nature (ci-après: l'office).
+
+Contenu
+
+Art. 3 Les droits et obligations du concédant et du concessionnaire sont
+précisés dans l'acte de concession.
+
+Durée
+
+Art. 4 1L'acte de concession est accordé, à bien plaire et à titre personnel,
+pour une durée de cinq ans; il est renouvelable de cinq ans en cinq ans.
+2
+
+Lors du renouvellement, le département a la faculté de modifier l'acte de
+concession au vu des circonstances.
+Taxe d'octroi, de
+transfert et de
+modification
+
+Art. 5 1Tout acte portant octroi ou transfert d'une concession donne lieu à la
+perception d'une taxe unique égale au montant de la redevance annuelle
+perçue en application des articles 6 et 7.
+2
+
+En cas de modification d'un acte de concession, sans transfert, la taxe est
+fixée entre 60 et 150 francs.
+
+FO 2002 No 87
+1)
+RSN 731.101
+2)
+RSN 727.0
+
+1
+
+727.1
+Redevance
+annuelle:
+a) En général
+
+Art. 6 1La redevance annuelle à payer par le concessionnaire est fixée comme
+suit:
+a) Fr.
+
+4,20 le mètre carré de surface aménagée, cultivée ou clôturée;
+
+b) Fr.
+
+6,30 le mètre carré de surface bâtie;
+
+c) Fr.
+
+12,60 le mètre carré pour une jetée, un môle ou une digue, de
+construction massive;
+
+d) Fr.
+
+8,40 le mètre carré pour un ponton ou un ouvrage de même
+genre, de construction en bois ou en métal, non massive;
+
+e) Fr.
+
+1,50 le mètre surface en cas d'occupation sans modification de la
+nature du terrain (grève, plan d'eau, etc.);
+
+f) Fr.
+
+2,80 le mètre linéaire en cas d'installation d'une conduite d'eau,
+d'égout, de gaz, d'électricité ou autre;
+
+g) Fr.
+
+1.— le mètre carré de l'ensemble de la surface occupée par une
+exploitation de pêcheur professionnel (barque, port,
+étendage, etc.);
+
+h) Fr.
+
+100.— pour support de planche à voile.
+
+2
+
+Pour les places d'amarrage, la redevance annuelle est fixée comme suit:
+
+a) Fr.
+
+13.— le mètre carré de surface du bateau;
+
+b) Fr.
+
+40.— par objet indépendant tel que barres d'amarrage pour un
+bateau, coffre de pêcheur, escalier d'accès à un bateau, treuil
+de commande, vivier, ou tout autre objet du même genre.
+
+3
+
+La redevance annuelle perçue pour les concessions octroyées aux
+corporations de droit public, dans un but d'utilité publique, est fixée entre 60 et
+100 francs.
+b) Constructions
+antérieures à
+1930 (grands
+ports)
+
+c) Mode de calcul
+
+Art. 7 La redevance annuelle, à payer par les titulaires d'une concession
+délivrée pour une construction érigée avant le 1er janvier 1930, est fixée
+comme suit:
+a) Fr.
+
+4,20 par mètre carré de surface modifiée par l'ouvrage;
+
+b) Fr.
+
+–.70 par mètre carré de surface occupée sans modification de la
+nature du terrain.
+
+Art. 8 1Les redevances annuelles calculées conformément aux articles 6 et 7
+sont arrondies au franc supérieur.
+2
+
+Elles ne peuvent pas être inférieures à 60 francs.
+
+3
+
+Les fractions de mètre carré ou linéaire comptent pour une unité.
+
+d) Exonération
+
+Art. 9 L'installation d'une simple planche mobile en bois, destinée à faciliter
+l'accès à un bateau, n'est pas considérée comme constitution d'une jetée, d'un
+môle, d'une digue ou d'un ponton, au sens du présent arrêté.
+
+e) Emprise illicite
+
+Art. 10 Toute emprise constituée sans droit sur le domaine de l'Etat, en
+dehors de la surface concédée, donne lieu à la perception d'une redevance
+supplémentaire de 10 francs par mètre carré et par année, sans préjudice du
+droit, pour l'office, d'exiger la suppression de l'emprise illicite ou, pour le
+département, de mettre fin à la concession.
+
+2
+
+727.1
+Participation au
+gain
+
+Art. 11 Dans l'éventualité où l'octroi de la concession permet au
+concessionnaire de réaliser un gain, une participation de l'Etat à celui-ci est
+fixée de cas en cas.
+
+Interdictions
+
+Art. 12 1Le concessionnaire ne peut, sans l'autorisation de l'office, procéder à
+une modification quelconque des lieux.
+2
+
+Il ne doit en aucun cas entraver la circulation du public sur les grèves.
+
+Remise en état
+des lieux
+
+Art. 13 A la fin de la concession et sauf accord contraire de l'office, les lieux
+doivent être rétablis dans leur état primitif, aux frais du concessionnaire.
+
+Disposition
+transitoire
+
+Art. 14 1Tous les actes de concession délivrés jusqu'à la date d'entrée en
+vigueur du présent arrêté et portant sur une parcelle du domaine de l'Etat
+seront adaptés dès que possible, mais au plus tard lors de leur
+renouvellement, aux dispositions du présent arrêté.
+2
+
+La taxe prévue à l'article 5 ne sera pas perçue à cette occasion.
+
+Exécution
+
+Art. 15 1Le Département de la gestion du territoire est chargé de l'application
+du présent arrêté.
+2
+
+L'office est l'organe d'exécution du département.
+
+Abrogation
+
+Art. 16 L'arrêté concernant les concessions sur les grèves des lacs et cours
+d'eau faisant partie du domaine de l'Etat, du 22 décembre 19933), est abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 17
+
+1
+
+Le présent arrêté entre en vigueur immédiatement.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+3)
+
+FO 1993 N° 101
+
+3
