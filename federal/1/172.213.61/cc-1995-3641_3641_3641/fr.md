@@ -4,8 +4,8 @@ sr: "172.213.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641"
 title: "Ordonnance du 19 juin 1995 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20030101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ informatisées de police
 172.213.61
 
 (Ordonnance RIPOL)
-du 19 juin 1995 (Etat le 15 octobre 2002)
+du 19 juin 1995 (Etat le 17 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 351bis, al. 4, du code pénal suisse1 (CP),
@@ -34,7 +34,9 @@ Objet
 
 fédérales et avec les cantons, un système de recherches informatisées de police
 (RIPOL).
-2 Le RIPOL seconde les autorités de la Confédération et des cantons dans l’accomplissement des tâches légales mentionnées à l’art. 2, en favorisant la rationalisation
+2 Le RIPOL seconde les autorités de la Confédération et des cantons dans l’accom-
+
+plissement des tâches légales mentionnées à l’art. 2, en favorisant la rationalisation
 des opérations, l’échange d’informations et de données ainsi que l’élaboration de
 statistiques.
 3 Le RIPOL comprend:
@@ -79,9 +81,8 @@ Chancellerie fédérale et départements fédéraux
 
 d.
 
-contrôle des mesures d’éloignement prises contre des étrangers en vertu de la
-loi fédérale du 26 mars 19312 sur le séjour et l’établissement des étrangers,
-ainsi que des expulsions administratives et judiciaires;
+contrôle des mesures d’éloignement prises contre des étrangers en vertu de
+la loi fédérale du 26 mars 19312 sur le séjour et l’établissement des étrangers, ainsi que des expulsions administratives et judiciaires;
 
 e.
 
@@ -105,21 +106,21 @@ Art. 3
 
 Autorités concernées
 
-1 Les autorités suivantes peuvent communiquer à l’office, en vue de leur introduction
+1 Les autorités suivantes peuvent communiquer à l’office, en vue de leur introduc-
 
-dans le RIPOL, des signalements se rapportant aux buts énoncés à l’art. 2:
+tion dans le RIPOL, des signalements se rapportant aux buts énoncés à l’art. 2:
 a.
 
 le Ministère public de la Confédération;
 
-b.3 l’Office fédéral de la justice;
-c.
+b.3
 
-l’Office fédéral des étrangers;
+l’Office fédéral de la justice;
 
+c.4 l’Office fédéral des migrations;
 d.
 
-l’Office fédéral des réfugiés;
+...5
 
 e.
 
@@ -129,20 +130,14 @@ f.
 
 les autorités de la justice militaire;
 
-g.4 L’organe fédéral chargé de l’exécution du service civil;
-h.5 les autorités cantonales civiles et de police.
+g.6 L’organe fédéral chargé de l’exécution du service civil;
+h.7 les autorités cantonales civiles et de police.
 2 Dans le cadre des tâches légales, les autorités suivantes peuvent également intro-
 
 duire directement des signalements dans le système:
-a.6 l’Office fédéral de la police, à des fins de lutte contre le crime organisé, dans
+a.8 l’Office fédéral de la police, à des fins de lutte contre le crime organisé, dans
 le cadre des mesures d’éloignement concernant les étrangers qui menacent la
-sûreté intérieure ou extérieure de la Suisse et, sur demande d’une autorité
-fédérale ou cantonale, pour les buts énoncés à l’art. 2;
-b.7 le Ministère public de la Confédération, dans le cadre de ses compétences en
-matière de répression de crimes et de délits internationaux, et en matière de
-poursuite d’infractions relevant de la juridiction fédérale;
-c.8 l’Office fédéral de la justice, à des fins d’entraide judiciaire internationale et
-de lutte contre l’enlèvement international d’enfants;
+sûreté intérieure ou extérieure de la Suisse et, sur demande d’une autorité fédérale ou cantonale, pour les buts énoncés à l’art. 2;
 
 2
 3
@@ -156,24 +151,28 @@ de lutte contre l’enlèvement international d’enfants;
 
 RS 142.20
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
+Abrogée par le ch. 8 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er janv. 2005
+(RO 2004 4813).
 Introduite par le ch. 3 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil
 (RS 824.01).
 Anciennement let. g.
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
 
 172.213.61
 
 RIPOL
 
-d.
-
-l’Office fédéral des étrangers, dans les buts énoncés à l’art. 2, let. d;
-
+b.9 le Ministère public de la Confédération, dans le cadre de ses compétences en
+matière de répression de crimes et de délits internationaux, et en matière de
+poursuite d’infractions relevant de la juridiction fédérale;
+c.10 l’Office fédéral de la justice, à des fins d’entraide judiciaire internationale et
+de lutte contre l’enlèvement international d’enfants;
+d.11 l’Office fédéral des migrations, dans les buts énoncés à l’art. 2, let. d;
 e.
 
-l’Office fédéral des réfugiés, dans les buts énoncés à l’art. 2, let. d;
+...12
 
 f.
 
@@ -190,21 +189,28 @@ d’objets;
 
 b.
 
-les représentations suisses à l’étranger assumant des tâches consulaires, en ce
-qui concerne les signalements de personnes ainsi que les infractions non élucidées, y compris la recherche d’objets;
+les représentations suisses à l’étranger assumant des tâches consulaires, en
+ce qui concerne les signalements de personnes ainsi que les infractions non
+élucidées, y compris la recherche d’objets;
 
-c.9 l’Office fédéral de la justice, le Service des recours du Département fédéral
-de justice et police et les autorités de la justice militaire, en ce qui concerne
-les signalements de personnes;
-d.
+c.13 l’Office fédéral de la justice, le Service des recours du Département fédéral
+de justice et police (DFJP) et les autorités de la justice militaire, en ce qui
+concerne les signalements de personnes;
+d.14 l’Office fédéral des migrations;
 
-l’Office fédéral des étrangers et l’Office fédéral des réfugiés;
+9
+10
+11
+12
+13
+14
+15
 
 e.
 
-le seco10, ainsi que les autorités cantonales et communales de police des
-étrangers et de l’emploi, afin de vérifier si un étranger est inscrit dans le
-RIPOL;
+le Secrétariat d’Etat à l’économie (seco)15, ainsi que les autorités cantonales
+et communales de police des étrangers et de l’emploi, afin de vérifier si un
+étranger est inscrit dans le RIPOL;
 
 f.
 
@@ -214,34 +220,17 @@ g.
 
 les services étrangers d’Interpol, en ce qui concerne la recherche de véhicules et d’objets, à l’exclusion des données se rapportant à des personnes;
 
-h.11 les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des
-personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure12;
-i.13 les autorités d’établissement selon la loi du 22 juin 2001 sur les documents
-d’identité14, afin de déterminer d’éventuels motifs de refus.
-Art. 4
-
-Responsabilités
-
-1 L’office est responsable du RIPOL. Il coordonne ses activités avec les autorités qui
-
-participent au RIPOL. Il délivre à l’utilisateur les autorisations nécessaires à l’emploi
-du système et veille à ce que la présente ordonnance et les instructions y relatives
-soient respectées.
-9
-10
-11
-12
-13
-14
-
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
+Abrogée par le ch. 8 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er janv. 2005
+(RO 2004 4813).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
-Introduite par le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
-RS 120
-Introduite par l'art. 60 ch. 3 de l'O du 20 sept. 2002 sur les documents d'identité,
-en vigueur depuis le 1er janv. 2003 (RS 143.11).
-RS 143.1
 
 3
 
@@ -249,10 +238,23 @@ RS 143.1
 
 Chancellerie fédérale et départements fédéraux
 
+h.16 les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des
+personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure17;
+i.18 les autorités d’établissement selon la loi du 22 juin 2001 sur les documents
+d’identité19, afin de déterminer d’éventuels motifs de refus.
+Art. 4
+
+Responsabilités
+
+1 L’office est responsable du RIPOL. Il coordonne ses activités avec les autorités qui
+
+participent au RIPOL. Il délivre à l’utilisateur les autorisations nécessaires à
+l’emploi du système et veille à ce que la présente ordonnance et les instructions y
+relatives soient respectées.
 2 Les autorités concernées sont responsables du traitement, au sein du RIPOL, des
+
 données qui relèvent de leur domaine. Elles sont en particulier responsables de
 l’exactitude des données qu’elles communiquent ou introduisent.
-
 Art. 5
 
 Obligation de renseigner incombant aux offices de l’état civil
@@ -278,6 +280,24 @@ RIPOL est réglé en annexe.
 droit d’accès des utilisateurs. Les mises en garde (alarmes) au sens de l’art. 10,
 1er alinéa, ne peuvent être consultées que par l’office, les autorités de police et les
 postes frontières.
+
+16
+17
+18
+19
+
+4
+
+Introduite par le ch. I de l’O du 4 déc. 2000 (RO 2000 2951).
+RS 120
+Introduite par l’art. 60 ch. 3 de l’O du 20 sept. 2002 sur les documents d’identité,
+en vigueur depuis le 1er janv. 2003 (RS 143.11).
+RS 143.1
+
+172.213.61
+
+RIPOL
+
 Art. 7
 
 Contenu de la banque de données concernant des personnes
@@ -329,9 +349,6 @@ l.
 date de saisie;
 
 m. statut;
-
-4
-
 n.
 
 révocation (seulement identité complémentaire);
@@ -339,10 +356,6 @@ révocation (seulement identité complémentaire);
 o.
 
 détenteur des données;
-
-172.213.61
-
-RIPOL
 
 p.
 
@@ -408,6 +421,12 @@ o.
 
 adresse;
 
+5
+
+172.213.61
+
+Chancellerie fédérale et départements fédéraux
+
 p.
 
 profession;
@@ -470,13 +489,8 @@ motif de la recherche;
 k.
 
 indications liées à la recherche;
-5
-
-172.213.61
 
 l.
-
-Chancellerie fédérale et départements fédéraux
 
 genre de recherche;
 
@@ -496,6 +510,9 @@ indices de révocation.
 4 La diffusion active des recherches «autres messages» contient les données suivan-
 
 tes:
+
+6
+
 a.
 
 numéro de référence;
@@ -523,6 +540,10 @@ date de révocation;
 g.
 
 message.
+
+172.213.61
+
+RIPOL
 
 Art. 8
 
@@ -575,9 +596,6 @@ l.
 date de révocation;
 
 m. auteurs (seulement le nombre);
-
-6
-
 n.
 
 date de saisie;
@@ -601,10 +619,6 @@ assurance;
 s.
 
 lieu, rue et date de la découverte, autorité;
-
-172.213.61
-
-RIPOL
 
 t.
 
@@ -659,11 +673,15 @@ alarme;
 l.
 
 indices de recherche.
+7
 
+172.213.61
 Art. 9
 
-Banque de données concernant les infractions non élucidées et la
-recherche d’objets
+Chancellerie fédérale et départements fédéraux
+
+Banque de données concernant les infractions non élucidées et
+la recherche d’objets
 
 1 L’entité principale «Evénements» contient les données suivantes:
 
@@ -728,14 +746,11 @@ q.
 
 liaison et motif de liaison (liens avec d’autres événements).
 
-7
-
-172.213.61
-
-Chancellerie fédérale et départements fédéraux
-
 2 L’entité principale «Lésés, témoins, représentants légaux, détenteurs, inventeurs»
+
 contient les données suivantes:
+
+8
 
 a.
 
@@ -780,6 +795,10 @@ téléphone, assurance;
 l.
 
 date et motif de la révocation.
+
+172.213.61
+
+RIPOL
 
 3 L’entité principale «Signalement» contient les données suivantes:
 
@@ -843,8 +862,6 @@ date et lieu de la découverte.
 
 4 L’entité principale «Objet» contient les données suivantes:
 
-8
-
 a.
 
 numéro de l’objet (attribué automatiquement par le système);
@@ -856,10 +873,6 @@ date, heure et auteur de la saisie;
 c.
 
 détenteur original et détenteur actif des données;
-
-172.213.61
-
-RIPOL
 
 d.
 
@@ -909,6 +922,11 @@ date et motif de la révocation;
 q.
 
 date et lieu de la découverte.
+9
+
+172.213.61
+
+Chancellerie fédérale et départements fédéraux
 
 5 L’entité principale «Traces» contient les données suivantes:
 
@@ -946,7 +964,8 @@ genre de préservation et lieu de prélèvement;
 
 i.
 
-archivage, résultat, référence de la semelle, système automatique d’identification des empreintes digitales AFIS (à disposition dans AFIS: oui ou non);
+archivage, résultat, référence de la semelle, système automatique d’identification des empreintes digitales AFIS (à disposition dans AFIS: oui ou
+non);
 
 k.
 
@@ -964,6 +983,9 @@ date et motif de la révocation.
 6 L’entité principale «Données concernant le véhicule relatives à l’auteur et à la vic-
 
 time» contient les données suivantes:
+
+10
+
 a.
 
 numéro du véhicule (attribué automatiquement par le système);
@@ -983,11 +1005,6 @@ date, heure et responsable de la mutation;
 e.
 
 traitement;
-9
-
-172.213.61
-
-Chancellerie fédérale et départements fédéraux
 
 f.
 
@@ -1012,6 +1029,10 @@ date et motif de la révocation;
 l.
 
 date et lieu de la découverte.
+
+172.213.61
+
+RIPOL
 
 Art. 10
 
@@ -1136,36 +1157,35 @@ Signalements nationaux et régionaux
 
 1 Selon leur importance, les signalements se rapportant aux buts énoncés à l’art. 2,
 
-lettres a à c et h, sont diffusés dans tout le pays ou uniquement dans l’une des
-10
-
-172.213.61
-
-RIPOL
-
-régions que l’office détermine d’entente avec les autorités cantonales compétentes
-(diffusion régionale). Le Département fédéral de justice et police (département)
-règle, dans ses instructions, les conditions que requiert la diffusion nationale.
+lettres a à c et h, sont diffusés dans tout le pays ou uniquement dans l’une des régions que l’office détermine d’entente avec les autorités cantonales compétentes
+(diffusion régionale). Le DFJP règle, dans ses instructions, les conditions que requiert la diffusion nationale.
 2 Les signalements se rapportant aux buts énoncés à l’art. 2, let. d à g, sont diffusés
 
 dans l’ensemble de la Suisse (recherches nationales).
-3 Les signalements nationaux sont introduits dans le RIPOL par l’autorité requérante.
+3 Les signalements nationaux sont introduits dans le RIPOL par l’autorité requé-
 
-Les signalements nationaux de personnes connues nominalement ne sont diffusés
-qu’après avoir été contrôlés par l’office.
+rante. Les signalements nationaux de personnes connues nominalement ne sont diffusés qu’après avoir été contrôlés par l’office.
+11
+
+172.213.61
+
+Chancellerie fédérale et départements fédéraux
+
 4 Les signalements nationaux se rapportant à des infractions non élucidées et à la
 
-recherche d’objets, ainsi que les signalements régionaux sont diffusés dans le RIPOL
-dès leur saisie par l’autorité requérante. L’office contrôle les signalements par sondage.
+recherche d’objets, ainsi que les signalements régionaux sont diffusés dans le
+RIPOL dès leur saisie par l’autorité requérante. L’office contrôle les signalements
+par sondage.
 Art. 12
 
 Diffusion active des recherches
 
 1 Les signalements urgents peuvent être introduits dans le RIPOL avec la mention
 
-«diffusion active de recherches». Une telle diffusion est en outre confirmée, par télex
-ou sous une autre forme appropriée, aux autorités cantonales de police et aux postes
-frontières. L’office règle dans ses instructions les conditions requises pour la diffusion active des recherches.
+«diffusion active de recherches». Une telle diffusion est en outre confirmée, par
+télex ou sous une autre forme appropriée, aux autorités cantonales de police et aux
+postes frontières. L’office règle dans ses instructions les conditions requises pour la
+diffusion active des recherches.
 2 S’ils portent la mention «diffusion active de recherches», les signalements natio-
 
 naux, régionaux et cantonaux sont diffusés dans le RIPOL immédiatement après leur
@@ -1188,20 +1208,9 @@ signalement est maintenu, l’office le contrôle et confirme le caractère déf
 recherche dans le RIPOL.
 2 L’office indique dans le Système de gestion des véhicules à moteur de la Confédé-
 
-ration (MOFIS) de l’Office fédéral des armes et des services de la logistique15 les
+ration (MOFIS) de l’Office fédéral des armes et des services de la logistique20 les
 véhicules dont le signalement figure dans le RIPOL.
-
-15
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-
-11
-
-172.213.61
-
 Art. 14
-
-Chancellerie fédérale et départements fédéraux
 
 Infractions non élucidées et recherche d’objets
 
@@ -1210,6 +1219,10 @@ Infractions non élucidées et recherche d’objets
 élucidées et la recherche d’objets sont diffusés dans le RIPOL immédiatement après
 leur saisie par l’autorité requérante.
 2 Les données peuvent être consultées selon les critères suivants:
+
+20
+
+12
 
 a.
 
@@ -1226,6 +1239,12 @@ canton de l’utilisateur;
 d.
 
 canton choisi.
+
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+172.213.61
+
+RIPOL
 
 Section 4
 
@@ -1262,7 +1281,8 @@ services étrangers d’Interpol;
 
 f.
 
-autres autorités judiciaires ou administratives accomplissant des tâches énoncées à l’art. 2.
+autres autorités judiciaires ou administratives accomplissant des tâches
+énoncées à l’art. 2.
 
 2 L’office, la Direction générale des douanes et les autorités cantonales de police
 
@@ -1275,18 +1295,13 @@ autorités mentionnées à l’art. 3, al. 3;
 
 b.
 
-autres autorités judiciaires ou administratives accomplissant des tâches énoncées à l’art. 2.
+autres autorités judiciaires ou administratives accomplissant des tâches
+énoncées à l’art. 2.
 
 3 La communication de données doit être assortie d’une remarque précisant que les
 
 renseignements doivent être traités de manière confidentielle et qu’ils ne peuvent
 être transmis à d’autres intéressés.
-
-12
-
-172.213.61
-
-RIPOL
 
 Section 5
 
@@ -1298,14 +1313,25 @@ Droits des personnes concernées
 
 1 Les droits des personnes concernées, notamment le droit à la consultation, à la rec-
 
-tification et à la suppression de données, sont régis par les dispositions de la loi fédérale du 19 juin 199216 sur la protection des données.
+tification et à la suppression de données, sont régis par les dispositions de la loi fédérale du 19 juin 199221 sur la protection des données.
 2 Pour faire valoir ses droits, la personne concernée doit justifier de son identité et
+
 présenter une demande écrite à l’office ou à une autorité cantonale de police.
 3 Les autorités de la Confédération et des cantons statuent après avoir consulté l’au-
 
 torité requérante et notifient leur décision en indiquant les voies de recours. Elles
 informent l’office de leur décision.
+
+21
+
+RS 235.1
+
+13
+
+172.213.61
 Art. 17
+
+Chancellerie fédérale et départements fédéraux
 
 Sécurité des données
 
@@ -1317,6 +1343,7 @@ chiffrée.
 
 les et techniques qui s’imposent conformément aux dispositions légales sur la protection des données.
 3 L’accès au RIPOL est protégé au moyen de profils individuels d’utilisateurs et de
+
 mots de passe.
 4 Les
 
@@ -1346,24 +1373,12 @@ Durée de conservation
 1 Dès qu’un signalement de personne ou un avis de recherche de véhicule devient
 
 sans objet, les données y relatives sont radiées du RIPOL.
-
-16
-
-RS 235.1
-
-13
-
-172.213.61
-
-Chancellerie fédérale et départements fédéraux
-
 2 Les dispositions suivantes s’appliquent aux signalements de personnes:
 
 a.
 
 Les données relatives à des signalements de personnes sont conservées au
-plus tard jusqu’à l’expiration du délai de prescription légale de l’action
-pénale ou de la peine.
+plus tard jusqu’à l’expiration du délai de prescription légale de l’action pénale ou de la peine.
 
 b.
 
@@ -1374,9 +1389,8 @@ concernée.
 
 c.
 
-Les données relatives aux mesures d’éloignement prises contre des étrangers,
-visées à l’art. 2, let. d, sont conservées jusqu’à l’expiration de la mesure,
-mais au plus tard jusqu’au 80e anniversaire de l’étranger concerné.
+Les données relatives aux mesures d’éloignement prises contre des étrangers, visées à l’art. 2, let. d, sont conservées jusqu’à l’expiration de la
+mesure, mais au plus tard jusqu’au 80e anniversaire de l’étranger concerné.
 
 d.
 
@@ -1387,12 +1401,15 @@ dix ans au plus.
 3 Les données relatives à la recherche de véhicules sont conservées pendant dix ans
 
 au plus.
+14
+
+172.213.61
+
+RIPOL
+
 4 Les dispositions suivantes s’appliquent aux infractions non élucidées et à la recher-
 
 che d’objets:
-
-14
-
 a.
 
 Les signalements peuvent être consultés au plus tard jusqu’à ce que:
@@ -1409,22 +1426,16 @@ Lorsque l’une des conditions énoncées au al. 4, let. a, ch. 1 à 3, est remp
 les données peuvent encore être consultées pendant une année sous la même
 forme de diffusion. Durant cette période, l’autorité requérante peut opérer
 des mutations dans les données (suppression, modification, complément,
-etc.), conformément aux instructions du département. A l’échéance de ce
-délai, les données ne peuvent plus faire l’objet de mutations et seul le canton
-requérant est encore admis à les consulter. Les données sont encore conservées dans le système pendant cinq ans au maximum si elles concernent une
-infraction dont l’auteur est passible de l’emprisonnement pour cinq ans au
+etc.), conformément aux instructions du DFJP. A l’échéance de ce délai, les
+données ne peuvent plus faire l’objet de mutations et seul le canton requérant est encore admis à les consulter. Les données sont encore conservées
+dans le système pendant cinq ans au maximum si elles concernent une infraction dont l’auteur est passible de l’emprisonnement pour cinq ans au
 plus, et pendant dix ans au maximum si elles concernent une infraction dont
-l’auteur est passible de l’emprisonnement pour cinq ans ou plus ou de la
-réclusion.
+l’auteur est passible de l’emprisonnement pour cinq ans ou plus ou de la réclusion.
 
 c.
 
 Les contraventions sont radiées après une année, conformément à la let. b.
 Les données relatives à des témoins, à des représentants légaux et à des titulaires de documents d’identité doivent être radiées dans le même délai.
-
-172.213.61
-
-RIPOL
 
 Section 6
 
@@ -1439,7 +1450,6 @@ Principe
 enregistrées dans le RIPOL est régi par les dispositions légales sur la protection des
 données.
 2 Seules les données rendues anonymes peuvent être traitées à des fins de contrôle et
-
 de planification internes des affaires. Elles doivent être détruites après usage.
 3 Les données utilisées et publiées à des fins de statistique doivent être traitées de
 
@@ -1450,6 +1460,12 @@ Communication de données pour l’établissement de statistiques
 
 L’office tient à la disposition de l’Office fédéral de la statistique, après les avoir rendues anonymes, les données du RIPOL dont cet office a besoin pour accomplir ses
 tâches.
+
+15
+
+172.213.61
+
+Chancellerie fédérale et départements fédéraux
 
 Section 7
 
@@ -1467,33 +1483,27 @@ un dispositif central de connexion (distributeur principal) sis dans le chef-lie
 canton. Les cantons assument les frais d’installation et d’exploitation du réseau de
 redistribution sur leur territoire.
 2 Les terminaux prévus pour un usage externe à la Confédération doivent répondre
-aux exigences techniques des ordinateurs de la Confédération. Le département édicte
-les prescriptions de détail.
 
+aux exigences techniques des ordinateurs de la Confédération. Le DFJP édicte les
+prescriptions de détail.
 Art. 23
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L’ordonnance RIPOL du 27 juin 199017 est abrogée.
+1 L’ordonnance RIPOL du 27 juin 199022 est abrogée.
 2 La présente ordonnance entre en vigueur le 1er août 1995.
 
-17
+22
+
+16
 
 [RO 1990 1070 1591 ch. I 4, 1993 1962 art. 36 ch. 6 3293]
-
-15
-
-M
 
 M
 
 Date, lieu, pays de naissance:
 
-16
-
-OFE
-
-ODR
+17
 
 SR
 
@@ -1517,10 +1527,6 @@ A
 
 A
 
-A
-
-A
-
 B
 
 A
@@ -1537,20 +1543,9 @@ C
 
 C
 
-POCA POLET
-
-OFJ
-
-OFP
-
-MPC
-
-Annexe
-(art. 6, al. 1)
-
-172.213.61
-
 OCR
+
+Communes
 
 B
 
@@ -1568,7 +1563,25 @@ C
 
 OCIAMT POMUU POCO POLET
 
-Communes
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).
+
+M
+
+23
+
+ODM
+
+Cantons
+OFJ
+
+POCA POLET
+
+MPC
+
+Annexe23
+(art. 6, al. 1)
+
+172.213.61
 
 A
 
@@ -1589,7 +1602,7 @@ Polices communales
 Représentations suisses à l’étranger
 I Services d’INTERPOL
 
-Cantons
+OFP
 
 POCA
 POLET
@@ -1602,16 +1615,19 @@ IP
 
 Confédération
 
-1. Banque de données de
-personnes
+a. Schéma de données de personnes:
+Nom, prénom:
+
+1. Banque de données de personnes
 B = RIPOL
 Contrôle si enregistré ou pas
-a) Schéma de données
-de personnes:
-Nom, prénom:
 
 Nom du champ de données
 
+A = visualisation
+B = contrôle si enregistré ou pas
+C = visualisation uniquement des étrangers enregistrés
+M = mutation
 Abréviations:
 OFP
 Office fédéral de la police
@@ -1619,10 +1635,8 @@ MPC
 Ministère public de la Confédération
 OFJ
 Office fédéral de la justice
-OFE
-Office fédéral des étrangers
-ODR
-Office fédéral des réfugiés
+ODM
+Office fédéral des migrations
 SR
 Service des recours du DFJP
 DGD
@@ -1632,14 +1646,9 @@ Secrétariat d’Etat à l’économie
 JM
 Autorités de la justice militaire
 
-A = visualisation
-B = contrôle si enregistré ou pas
-C = visualisation uniquement des étrangers enregistrés
-M = mutation
-
 Autorisation de traiter ou de visualiser les données enregistrées dans le RIPOL
 
-Chancellerie fédérale et départements fédéraux
+RIPOL
 
 M
 
@@ -1696,9 +1705,7 @@ Alarme:
 
 Indices d’identification:
 
-17
-
-ODR
+18
 
 SR
 
@@ -1820,32 +1827,6 @@ A
 
 –
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
 –
 
 –
@@ -1949,12 +1930,12 @@ C
 C
 
 C
+
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -1967,7 +1948,7 @@ Sexe:
 
 Nom du champ de données
 
-RIPOL
+Chancellerie fédérale et départements fédéraux
 
 OCR
 
@@ -2092,6 +2073,8 @@ IP
 Etranger
 
 172.213.61
+
+M
 
 M
 
@@ -2123,16 +2106,15 @@ Ordre de recherche, motif de la
 recherche et de la publication:
 
 Date de contrôle, d’expiration
-d’impression, d’échéance et de
-la décision:
+d’impression, d’échéance et de la
+décision:
 Date saisie de la recherche:
 
 Publication:
 
 Autorité, numéro de dossier:
 
-Plaque d’immatriculation
-et catégorie:
+Plaque d’immatriculation et catégorie:
 
 Code d’erreur:
 
@@ -2141,395 +2123,10 @@ Statut de la recherche:
 Date de révocation de la
 recherche, motif de révocation:
 
-18
-
-ODR
-
-SR
-
-DGD
-
-seco
-
-JM
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-–
-
-–
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-–
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-POCA POLET
-
-OFE
-
-Cantons
-OFJ
-
-OFP
-
-MPC
-
-Confédération
-
-b) Schéma de données de la
-recherche et de la publication:
-Indice:
-
-Nom du champ de données
-
-Chancellerie fédérale et départements fédéraux
-
-OCR
-
-Communes
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-OCIAMT POMUU POCO POLET
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-RE
-
-IP
-
-Etranger
-
-172.213.61
-
-M
-
-M
-
-Indices en relation avec l’ordre
-de publication:
-
-Ordre de recherche:
-
-M
-
-Tribunal, date du jugement:
-
-M
-
-M
-
-Lieu et date du délit:
-
-Priorité:
-
-M
-
-Autorité requérante, référence,
-mandat d’arrêt/décision:
-
-M
-
-M
-
-Profession:
-
-Diffusion:
-
-M
-
-Adresse:
-
-M
-
-M
-
-Indices de révocation et de
-recherche:
-
-c) Diffusion active des
-recherches selon personnes
-connues nominalement:
-Numéro de référence:
-
-M
+Peine:
 
 19
 
-ODR
-
 SR
 
 DGD
@@ -2538,37 +2135,13 @@ seco
 
 JM
 
-M
+A
 
-M
-
-M
-
-M
+–
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
+–
 
 A
 
@@ -2588,7 +2161,11 @@ A
 
 A
 
+–
+
 A
+
+–
 
 A
 
@@ -2608,7 +2185,11 @@ A
 
 A
 
+–
+
 A
+
+–
 
 A
 
@@ -2628,25 +2209,11 @@ A
 
 A
 
-A
+–
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+–
 
 A
 
@@ -2672,10 +2239,28 @@ A
 
 –
 
+A
+
+A
+
+A
+
 –
 
+A
+
 –
 
+A
+
+A
+
+A
+
+–
+
+A
+
 –
 
 A
@@ -2694,18 +2279,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 M
 
 M
@@ -2732,7 +2305,11 @@ M
 
 C
 
+–
+
 C
+
+–
 
 C
 
@@ -2750,15 +2327,11 @@ C
 
 C
 
-C
-
-C
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -2767,7 +2340,9 @@ MPC
 
 Confédération
 
-Peine:
+b. Schéma de données de la recherche
+et de la publication:
+Indice:
 
 Nom du champ de données
 
@@ -2777,6 +2352,177 @@ OCR
 
 Communes
 
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+C
+
+–
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+OCIAMT POMUU POCO POLET
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+IP
+
+Etranger
+
+172.213.61
+
+M
+
+M
+
+M
+
+Ordre de recherche:
+
+Indice:
+
+Référence interne:
+
+M
+
+Indices en relation avec l’ordre
+de publication:
+
+M
+
+M
+
+Tribunal, date du jugement:
+
+Priorité:
+
+M
+
+Lieu et date du délit:
+
+M
+
+M
+
+Autorité requérante, référence, mandat
+d’arrêt/décision:
+
+Diffusion:
+
+M
+
+Profession:
+
+M
+
+M
+
+Adresse:
+
+c. Diffusion active des
+recherches selon personnes connues
+nominalement:
+Numéro de référence:
+
+M
+
+20
+
+SR
+
+DGD
+
+seco
+
+JM
+
 M
 
 M
@@ -2785,6 +2531,72 @@ M
 
 M
 
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -2824,6 +2636,178 @@ A
 A
 
 A
+
+A
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+Cantons
+ODM
+
+POCA POLET
+
+OFJ
+
+OFP
+
+MPC
+
+Confédération
+
+Indices de révocation et de
+recherche:
+
+Nom du champ de données
+
+Chancellerie fédérale et départements fédéraux
+
+OCR
+
+Communes
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+C
 
 C
 
@@ -2850,6 +2834,8 @@ C
 C
 
 OCIAMT POMUU POCO POLET
+
+A
 
 A
 
@@ -2910,10 +2896,6 @@ M
 M
 
 M
-
-Référence interne:
-
-Statut:
 
 Signalement:
 
@@ -2932,7 +2914,7 @@ Lieux de référence:
 
 Indices de révocation:
 
-d) Diffusion active des
+d. Diffusion active des
 recherches, autres messages:
 Numéro de référence:
 
@@ -2940,9 +2922,11 @@ Diffusion:
 
 Priorité:
 
-20
+Référence interne:
 
-ODR
+Statut:
+
+21
 
 SR
 
@@ -3008,31 +2992,7 @@ M
 
 M
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 –
-
-A
 
 A
 
@@ -3060,7 +3020,7 @@ A
 
 –
 
-A
+–
 
 A
 
@@ -3088,7 +3048,7 @@ A
 
 –
 
-A
+–
 
 A
 
@@ -3116,7 +3076,7 @@ A
 
 –
 
-A
+–
 
 A
 
@@ -3143,10 +3103,6 @@ A
 A
 
 –
-
-A
-
-A
 
 M
 
@@ -3194,15 +3150,11 @@ C
 
 –
 
-C
-
-C
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -3211,11 +3163,11 @@ MPC
 
 Confédération
 
-Indice:
+Statut:
 
 Nom du champ de données
 
-Chancellerie fédérale et départements fédéraux
+RIPOL
 
 OCR
 
@@ -3249,6 +3201,10 @@ M
 
 M
 
+–
+
+A
+
 A
 
 A
@@ -3273,10 +3229,6 @@ A
 
 –
 
-A
-
-A
-
 C
 
 C
@@ -3294,13 +3246,13 @@ C
 C
 
 –
-
-C
-
-C
 
 OCIAMT POMUU POCO POLET
 
+–
+
+A
+
 A
 
 A
@@ -3324,10 +3276,6 @@ A
 A
 
 –
-
-A
-
-A
 
 RE
 
@@ -3341,19 +3289,12 @@ M
 
 M
 
-M
-
-M
-
-Statut:
-
-Date de révocation:
-
 Message:
 
-M
+A
 
-M
+No de châssis (préfixe, numéro d’ordre, M
+chiffre terminal):
 
 M
 
@@ -3365,10 +3306,13 @@ M
 
 A
 
-Marque, type:
+M
 
-No de châssis (préfixe, numéro
-d’ordre, chiffre terminal):
+M
+
+M
+
+M
 
 Numéro de matricule:
 
@@ -3380,18 +3324,52 @@ Lieu et date du délit:
 
 Autorité:
 
-21
+Numéro de dossier:
+
+Date d’échéance:
+
+Date de révocation:
+
+Auteurs (seulement le nombre):
+
+22
+
+A
 
 M
 
-a) Schéma de données
-de véhicules:
+Marque, type:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+M
+
+a. Schéma de données de véhicules:
 Genre, groupe de véhicule:
 
-2. Banque de données des
-véhicules
-
-ODR
+2. Banque de données des véhicules
 
 SR
 
@@ -3401,6 +3379,12 @@ seco
 
 JM
 
+M
+
+M
+A
+
+A
 A
 
 A
@@ -3413,6 +3397,25 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 A
 
 A
@@ -3424,70 +3427,6 @@ M
 M
 
 M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-–
-
-A
 
 A
 
@@ -3509,15 +3448,11 @@ M
 
 M
 
-M
-
-M
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -3526,11 +3461,19 @@ MPC
 
 Confédération
 
-Référence interne:
+Date de révocation:
 
 Nom du champ de données
 
-RIPOL
+Chancellerie fédérale et départements fédéraux
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -3552,6 +3495,14 @@ OCR
 
 Communes
 
+M
+
+M
+
+M
+
+M
+
 A
 
 M
@@ -3572,10 +3523,6 @@ M
 
 M
 
-M
-
-M
-
 A
 
 A
@@ -3596,7 +3543,11 @@ A
 
 A
 
-–
+A
+
+A
+
+A
 
 A
 
@@ -3606,11 +3557,15 @@ A
 
 A
 
-–
+RE
 
 A
 
-RE
+A
+
+A
+
+A
 
 A
 
@@ -3634,31 +3589,33 @@ Etranger
 
 172.213.61
 
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
 A
 
-A
-
 M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-Auteurs (seulement le nombre):
-
-Date saisie:
 
 Statut:
 
@@ -3675,51 +3632,21 @@ Alarme:
 
 Indices cantonaux:
 
-b) Schéma de données de la
-plaque de contrôle:
-Genre, catégorie (texte), groupe: M
+b. Schéma de données de la plaque de
+contrôle:
+Genre, catégorie (texte), groupe:
 
 Numéro et nationalité:
 
-M
-
-A
-
-M
-
-Date de révocation:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
 Date d’échéance:
 
-A
+Motif de la recherche:
 
-M
+Autorité:
 
-22
+Numéro de dossier:
 
-ODR
+23
 
 SR
 
@@ -3757,7 +3684,37 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 M
+
+A
 
 M
 
@@ -3783,13 +3740,11 @@ M
 
 M
 
-M
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -3798,11 +3753,11 @@ MPC
 
 Confédération
 
-Numéro de dossier:
+Date saisie:
 
 Nom du champ de données
 
-Chancellerie fédérale et départements fédéraux
+RIPOL
 
 A
 
@@ -3838,7 +3793,7 @@ Communes
 
 M
 
-M
+A
 
 M
 
@@ -3924,27 +3879,11 @@ M
 
 M
 
-A
-
 M
 
 M
 
 M
-
-M
-
-M
-
-M
-
-Motif de la recherche:
-
-Autorité:
-
-Numéro de dossier:
-
-Date saisie:
 
 Statut:
 
@@ -3954,644 +3893,17 @@ Alarme:
 
 Indices de recherche:
 
-SR
-
-DGD
-
-23
-
-M
-
-Détenteur actif et original:
-
-A
-
-A
-
-A
-
-Date, heure et auteur de la
-saisie:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-a) Entité principale événement:
-No d’événement:
-A
-
-3. BD des infractions non
-élucidées et recherches
-d’objets
-
-ODR
-
-seco
-
-JM
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-POCA POLET
-
-OFE
-
-Cantons
-OFJ
-
-OFP
-
-MPC
-
-Confédération
-
-Date d’échéance:
-
-Nom du champ de données
-
-RIPOL
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCR
-
-Communes
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-A
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
-
-A
-
-A
-
-A
-
-RE
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-IP
-
-Etranger
-
-172.213.61
-
-A
-
-M
-
-M
-
-M
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-Date plainte:
-
-Diffusion (nationale ou
-régionale), traitement,
-publication:
-
-Responsable et date du rapport:
-Service, documents fédéraux,
-documents cantonaux et
-numéro:
-
-Autorité requérante:
-
-Lieu et date du délit, rue,
-endroit:
-
-Alarme:
-
-Article de loi, prescription,
-mode opératoire, moyen
-auxiliaire utilisé:
-
-Butin et montant du délit,
-dégâts, remarque:
-
-Date et motif de la révocation:
-
-24
-
-ODR
-
-SR
-
-DGD
-
-seco
-
-JM
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-M
-
-M
-
-M
-
-A
-
-POCA POLET
-
-OFE
-
-Cantons
-OFJ
-
-OFP
-
-MPC
-
-Confédération
-
-Date, heure et responsable de la
-mutation:
-
-Nom du champ de données
-
-Chancellerie fédérale et départements fédéraux
-
-OCR
-
-Communes
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-RE
-
-IP
-
-Etranger
-
-172.213.61
-
-ODR
-
-SR
-
-DGD
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-Détenteur actif et original:
-
-Date, heure et responsable de la
-mutation:
-
-Genre d’identité:
-
-Noms, prénoms, raisons
-sociales:
-
-Date naissance, nationalité, lieu
-d’origine:
-
-Sexe:
-
-25
-
-A
-
-Date, heure et auteur de la
-saisie:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Liaison et motif de liaison (liens M
-avec d’autres événements):
-
-A
-
-A
-
-b) Entité principale lésés
-témoins, représentants légaux,
-détenteurs, trouveurs:
-Numéro du lésé (attribué automatiquement par le système):
-
-seco
-
-JM
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-POCA POLET
-
-OFE
-
-Cantons
-OFJ
-
-OFP
-
-MPC
-
-Confédération
-
-M
-
-Date et indice d’élucidation,
-remarque:
-
-Nom du champ de données
-
-RIPOL
-
-OCR
-
-Communes
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-RE
-
-IP
-
-Etranger
-
-172.213.61
-
-ODR
-
-SR
-
-DGD
-
-A
-
-A
-
 A
 
 M
 
-c) Entité principale
-signalement:
-Numéro personne et signalement A
-(attribué automatiquement par le
-système):
-
-A
-
-A
-
 A
-
-M
 
 M
 
 M
 
 M
-
-Date et motif de la révocation:
 
 Date, heure et auteur de la saisie:
 
@@ -4600,50 +3912,38 @@ Détenteur actif et original:
 Date, heure et responsable de la
 mutation:
 
-Traitement:
+Date plainte:
 
-Genre de signalement:
+Diffusion (nationale ou régionale),
+traitement, publication:
 
-Taille, corpulence, âge, sexe,
-type, couleur de peau:
+Responsable et date du rapport:
 
-Photo, visage, barbe:
-
-A
+24
 
 A
 
-A
+a. Entité principale événement:
+No d’événement:
 
-A
+3. BD des infractions non
+élucidées et recherches d’objets
 
-A
+SR
 
-A
-
-A
-
-M
-
-Téléphone, assurance:
-
-A
-
-M
-
-26
+DGD
 
 seco
 
 JM
 
-M
+A
 
-M
+A
 
-M
+A
 
-M
+A
 
 A
 
@@ -4653,17 +3953,53 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+A
+
+M
+
+A
+
+A
+
+M
+
 M
 
 M
 
 M
+
+M
+
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -4672,12 +4008,19 @@ MPC
 
 Confédération
 
-Adresse (en Suisse et à
-l’étranger):
+Date saisie:
 
 Nom du champ de données
 
 Chancellerie fédérale et départements fédéraux
+
+A
+
+A
+
+A
+
+A
 
 OCR
 
@@ -4689,21 +4032,25 @@ M
 
 M
 
+A
+
 M
 
 A
 
 A
 
+M
+
+M
+
+M
+
 A
 
+M
+
 A
-
-M
-
-M
-
-M
 
 A
 
@@ -4743,15 +4090,15 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
 RE
+
+A
+
+A
+
+A
+
+A
 
 IP
 
@@ -4773,9 +4120,30 @@ M
 
 M
 
-A
+M
 
-A
+Autorité requérante:
+
+Lieu et date du délit, rue, endroit:
+
+Alarme:
+
+Article de loi, prescription, mode
+opératoire, moyen auxiliaire utilisé:
+
+Butin et montant du délit,
+dégâts, remarque:
+
+Date et motif de la révocation:
+
+Date et indice d’élucidation, remarque:
+
+Liaison et motif de liaison (liens avec
+d’autres événements):
+
+25
+
+Date, heure et auteur de la saisie:
 
 A
 
@@ -4783,36 +4151,10 @@ A
 
 M
 
-Couleur yeux, lunettes:
-
-Langue, mots prononcés:
-
-Autres détails:
-
-Caractéristique corporelle
-particulière, partie du corps,
-position et description:
-
-Date et motif de la révocation:
-
-Date et lieu de découverte:
-
-d) Entité principale objet:
-Numéro objet (attribué automatiquement par le système):
-
-Date, heure et auteur de la
-saisie:
-
-Détenteur actif et original:
-
-Date, heure et responsable de la
-mutation:
-
-Traitement:
-
-27
-
-ODR
+b. Entité principale lésés
+témoins, représentants légaux,
+détenteurs, trouveurs:
+Numéro du lésé (attribué automatiquement par le système):
 
 SR
 
@@ -4846,14 +4188,6 @@ A
 
 A
 
-M
-
-A
-
-A
-
-A
-
 A
 
 M
@@ -4869,12 +4203,16 @@ M
 M
 
 M
+
+M
+
+M
+
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -4883,8 +4221,8 @@ MPC
 
 Confédération
 
-Couleur, ton et longueur des
-cheveux:
+Service, documents fédéraux,
+documents cantonaux et numéro:
 
 Nom du champ de données
 
@@ -4894,12 +4232,6 @@ OCR
 
 Communes
 
-M
-
-A
-
-A
-
 A
 
 A
@@ -4917,6 +4249,221 @@ M
 M
 
 M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+OCIAMT POMUU POCO POLET
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+IP
+
+Etranger
+
+172.213.61
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+Date, heure et responsable de la
+mutation:
+
+Genre d’identité:
+
+Noms, prénoms, raisons sociales:
+
+Date naissance, nationalité, lieu
+d’origine:
+
+Sexe:
+
+Adresse (en Suisse et à l’étranger):
+
+Téléphone, assurance:
+
+Date et motif de la révocation:
+
+c. Entité principale
+signalement:
+Numéro personne et signalement
+(attribué automatiquement par le
+système):
+
+Date, heure et auteur de la saisie:
+
+Détenteur actif et original:
+
+26
+
+SR
+
+DGD
+
+seco
+
+JM
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+Cantons
+ODM
+
+POCA POLET
+
+OFJ
+
+OFP
+
+MPC
+
+Confédération
+
+Détenteur actif et original:
+
+Nom du champ de données
+
+Chancellerie fédérale et départements fédéraux
+
+OCR
+
+Communes
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
 
 A
 
@@ -4953,6 +4500,233 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+IP
+
+Etranger
+
+172.213.61
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+Traitement:
+
+Genre de signalement:
+
+Taille, corpulence, âge, sexe, type,
+couleur de peau:
+
+Photo, visage, barbe:
+
+Couleur, ton et longueur des cheveux:
+
+Couleur yeux, lunettes:
+
+Langue, mots prononcés:
+
+Autres détails:
+
+Caractéristique corporelle particulière,
+partie du corps, position et description:
+
+Date et motif de la révocation:
+
+Date et lieu de découverte:
+
+d. Entité principale objet:
+Numéro objet (attribué automatiquement par le système):
+
+27
+
+SR
+
+DGD
+
+seco
+
+JM
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+Cantons
+ODM
+
+POCA POLET
+
+OFJ
+
+OFP
+
+MPC
+
+Confédération
+
+Date, heure et responsable de la
+mutation:
+
+Nom du champ de données
+
+RIPOL
+
+OCR
+
+Communes
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+OCIAMT POMUU POCO POLET
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -4973,36 +4747,29 @@ RE
 
 A
 
-A
-
-A
-
-A
-
-A
-
 IP
 
 Etranger
 
 172.213.61
 
-ODR
-
-SR
-
-DGD
+A
 
 A
-A
-A
-A
+
 A
 
 M
 
-Marque, type, numéro, genre de M
-numéro:
+M
+
+M
+
+M
+
+M
+
+M
 
 M
 
@@ -5014,52 +4781,78 @@ M
 
 M
 
-Gravure/inscription:
-
-Grandeur, calibre, matière, cou- M
-leur de l’objet:
-
 M
+
+Détenteur actif et original:
+
+Date, heure et responsable de la
+mutation:
+
+Traitement:
+
+Code des objets, date d’échéance:
+
+Nombre, indication objet:
 
 Provenance (nation, canton):
 
+Marque, type, numéro, genre de
+numéro:
+
+Gravure/inscription:
+
+Grandeur, calibre, matière, couleur de
+l’objet:
+
 Numéraire (monnaie et montant):
 
-Description, oeuvre de, valeur,
-photo:
+Description, oeuvre de, valeur, photo:
 
-Nombre, genre et couleur de
-pierres:
+Nombre, genre et couleur de pierres:
 
 Date et motif de la révocation:
 
 Date et lieu de découverte:
 
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-Nombre, indication objet:
-
-A
-
-M
-
 28
+
+SR
+
+DGD
 
 seco
 
 JM
 
-M
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M
 
@@ -5080,12 +4873,22 @@ M
 M
 
 M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -5094,8 +4897,7 @@ MPC
 
 Confédération
 
-Code des objets, date
-d’échéance:
+Date, heure et auteur de la saisie:
 
 Nom du champ de données
 
@@ -5127,6 +4929,22 @@ M
 
 M
 
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -5173,7 +4991,23 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
 RE
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -5225,8 +5059,9 @@ M
 
 M
 
-Date, heure et auteur de la
-saisie:
+M
+
+Date, heure et auteur de la saisie:
 
 Détenteur actif et original:
 
@@ -5242,17 +5077,17 @@ Genre de trace:
 Genre de préservation et lieu de
 prélèvement:
 
-Archivage, résultat, référence
-semelle, AFIS (à disposition
-dans AFIS oui ou non):
+Archivage, résultat, référence semelle,
+AFIS (à disposition dans AFIS oui ou
+non):
 
 Grandeur, calibre:
 
 Couleur, dessin, photo:
 
-29
+Autre description:
 
-ODR
+29
 
 SR
 
@@ -5284,6 +5119,10 @@ A
 
 A
 
+A
+
+M
+
 M
 
 M
@@ -5305,12 +5144,12 @@ A
 A
 
 A
+
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -5319,7 +5158,7 @@ MPC
 
 Confédération
 
-e) Entité principale trace:
+e. Entité principale trace:
 Numéro trace (attribué automatiquement par le système):
 
 Nom du champ de données
@@ -5344,6 +5183,10 @@ M
 
 M
 
+M
+
+A
+
 A
 
 A
@@ -5398,6 +5241,8 @@ A
 
 A
 
+A
+
 RE
 
 IP
@@ -5406,18 +5251,21 @@ Etranger
 
 172.213.61
 
-ODR
-
 SR
 
 DGD
 
-M
-
-A
 A
 A
 
+f. Entité principale données du véhicule relatives à l’auteur/ à la victime:
+Numéro véhicule (attribué automatique- A
+ment par le système):
+
+A
+
+A
+
 A
 
 M
@@ -5425,57 +5273,56 @@ M
 M
 
 M
+
+M
+
+M
+
+M
+
+M
+
+Date, heure et auteur de la saisie:
+
+Détenteur actif et original:
+
+Date, heure et responsable de la
+mutation:
 
 Traitement:
 
 Code véhicule:
 
-Genre de véhicule, marque, type, M
+Genre de véhicule, marque, type,
 couleur:
-
-M
-
-Date, heure et responsable de la
-mutation:
 
 Plaque d’immatriculation:
 
 Remarque:
 
-A
-
-A
-
-A
-
-A
-
-A
-
-Détenteur actif et original:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Date, heure et auteur de la
-saisie:
-
-f) Entité principale données du
-véhicule relatives à l’auteur/
-à la victime:
-Numéro véhicule (attribué auA
-tomatiquement par le système):
-
-M
-
 Date et motif de la révocation:
+
+Date et lieu de découverte:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 30
 
@@ -5493,6 +5340,10 @@ M
 
 M
 
+M
+
+M
+
 A
 
 A
@@ -5503,13 +5354,11 @@ A
 
 M
 
-M
+Cantons
+ODM
 
 POCA POLET
 
-OFE
-
-Cantons
 OFJ
 
 OFP
@@ -5518,135 +5367,13 @@ MPC
 
 Confédération
 
-Autre description:
-
-Nom du champ de données
-
-Chancellerie fédérale et départements fédéraux
-
-OCR
-
-Communes
-
 M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-RE
-
-IP
-
-Etranger
-
-172.213.61
-
-M
-
-M
-
-Date et lieu de découverte:
-
-31
-
-ODR
-
-SR
-
-DGD
-
-seco
-
-JM
-
-A
-
-A
-M
-
-M
-
-POCA POLET
-
-OFE
-
-Cantons
-OFJ
-
-OFP
-
-MPC
-
-Confédération
 
 Date et motif de la révocation:
 
 Nom du champ de données
 
-RIPOL
+Chancellerie fédérale et départements fédéraux
 
 OCR
 
@@ -5655,11 +5382,72 @@ Communes
 M
 
 M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
 
 OCIAMT POMUU POCO POLET
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -5672,9 +5460,3 @@ IP
 Etranger
 
 172.213.61
-
-172.213.61
-
-32
-
-Chancellerie fédérale et départements fédéraux
