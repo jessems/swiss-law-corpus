@@ -4,14 +4,15 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "1996-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/19961215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-19961215-de-pdf-a.pdf"
+version: "2004-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20040614/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20040614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.814.021.2
+
 Übersetzung1
 
-0.814.021.2
 Änderung des Montrealer Protokolls
 über Stoffe, die zu einem Abbau der Ozonschicht führen
 Angenommen in Kopenhagen am 25. November 1992 an der vierten Tagung
@@ -20,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 10. September 2002)
+(Stand am 24. August 2004)
 
 Art. 1
 
@@ -46,7 +47,6 @@ sofern der gesamte berechnete Umfang des zusammengefassten Verbrauchs der
 betreffenden Vertragsparteien, die in Artikel 2F festgelegten Verbrauchsgrenzen
 nicht übersteigt. Eine solche Übertragung des Verbrauchs wird dem Sekretariat von
 jeder der betroffenen Vertragsparteien unter Angabe der Bedingungen der Übertragung und des Zeitraums, für den sie gelten soll, notifiziert.
-
 AS 2002 2793; BBl 1996 I 541
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -87,8 +87,8 @@ Gruppe I der Anlage A von 1989 und
 
 b)
 
-dem berechneten Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I
-der Anlage C von 1989
+dem berechneten Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe
+I der Anlage C von 1989
 
 nicht übersteigt.
 2. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
@@ -126,15 +126,14 @@ alternative Stoffe oder Verfahren nicht vorhanden sind;
 
 b)
 
-dass die Verwendung geregelter Stoffe in Gruppe I der Anlage C nicht
-ausserhalb der Anwendungsbereiche erfolgt, in denen gegenwärtig die geregelten Stoffe in den Anlagen A, B und C verwendet werden, ausser in seltenen Fällen zum Schutz des menschlichen Lebens oder der menschlichen
-Gesundheit;
+dass die Verwendung geregelter Stoffe in Gruppe I der Anlage C nicht ausserhalb der Anwendungsbereiche erfolgt, in denen gegenwärtig die geregelten Stoffe in den Anlagen A, B und C verwendet werden, ausser in seltenen
+Fällen zum Schutz des menschlichen Lebens oder der menschlichen Gesundheit;
 
 c)
 
 dass die geregelten Stoffe in Gruppe I der Anlage C im Hinblick auf ihre
-Verwendung so ausgewählt werden, dass sie nicht nur anderen Umwelt-,
-Sicherheits- und Wirtschaftsbelangen gerecht werden, sondern auch möglichst wenig zum Abbau der Ozonschicht beitragen.
+Verwendung so ausgewählt werden, dass sie nicht nur anderen Umwelt-, Sicherheits- und Wirtschaftsbelangen gerecht werden, sondern auch möglichst
+wenig zum Abbau der Ozonschicht beitragen.
 
 H. Artikel 2G: Teilhalogenierte Fluorbromkohlenwasserstoffe
 Nach Artikel 2F des Protokolls wird folgender Artikel eingefügt:
@@ -142,33 +141,34 @@ Art. 2G
 
 Teilhalogenierte Fluorbromkohlenwasserstoffe
 
-Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der
-berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe II der Anlage C Null nicht übersteigt. Jede Vertragspartei, welche die Stoffe herstellt, sorgt
-während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion
-der Stoffe Null nicht übersteigt. Dieser Absatz findet Anwendung, soweit nicht die
-Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu
-gestatten, der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich erachtet werden.
+Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der
+am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe II der Anlage C Null
+nicht übersteigt. Jede Vertragspartei, welche die Stoffe herstellt, sorgt während
+derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion der Stoffe
+Null nicht übersteigt. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten,
+der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als
+wesentlich erachtet werden.
 I. Artikel 2H: Methylbromid
 Nach Artikel 2G des Protokolls wird folgender Artikel eingefügt:
 Art. 2H
 
 Methylbromid
 
-Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 1995 beginnt, und in jedem Zwölfmonatszeitraum danach der
-berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Anlage E jährlich
-denjenigen von 1991 nicht übersteigt. Jede Vertragspartei, die den Stoff herstellt,
-sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion dieses Stoffes jährlich denjenigen von 1991 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese
-Grenze um bis zu 10 v.H. desjenigen von 1991 übersteigen. Der berechnete Umfang
-des Verbrauchs und der Produktion nach diesem Artikel schliesst nicht die Mengen
+Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der
+am 1. Januar 1995 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Anlage E jährlich denjenigen von 1991 nicht übersteigt. Jede Vertragspartei, die den Stoff herstellt, sorgt
+während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion
+dieses Stoffes jährlich denjenigen von 1991 nicht übersteigt. Zur Befriedigung der
+grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um
+bis zu 10 v.H. desjenigen von 1991 übersteigen. Der berechnete Umfang des
+Verbrauchs und der Produktion nach diesem Artikel schliesst nicht die Mengen ein,
 3
 
 0.814.021.2
 
 Schutz des ökologischen Gleichgewichts
 
-ein, die von der Vertragspartei in Quarantänefällen und vor dem Transport verwendet werden.
+die von der Vertragspartei in Quarantänefällen und vor dem Transport verwendet
+werden.
 J. Artikel 3
 In Artikel 3 des Protokolls werden die Worte «2A bis 2E» durch die Worte «2A bis
 2H» und die Worte «oder Anlage B» jedesmal, wenn dieser Ausdruck vorkommt,
@@ -190,12 +190,13 @@ der Anlage C enthalten. Vertragsparteien, die gegen die Anlage nicht Einspruch
 nach diesen Verfahren eingelegt haben, verbieten innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls sind.
 N. Artikel 4 Absatz 4ter
 Nach Artikel 4 Absatz 4bis des Protokolls wird folgender Absatz eingefügt:
-4ter. Innerhalb von fünf Jahren nach Inkrafttreten dieses Absatzes befinden die Vertragsparteien darüber, ob es durchführbar ist, die Einfuhr von Erzeugnissen, die mit
-geregelten Stoffen in Gruppe II der Anlage C hergestellt werden, jedoch keine solchen Stoffe enthalten, aus Staaten, die nicht Vertragsparteien des Protokolls sind, zu
-verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird, erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen
-Verfahren in einer Anlage eine Liste solcher Erzeugnisse. Vertragsparteien, die
-gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten
-4
+4ter. Innerhalb von fünf Jahren nach Inkrafttreten dieses Absatzes befinden die
+Vertragsparteien darüber, ob es durchführbar ist, die Einfuhr von Erzeugnissen, die
+mit geregelten Stoffen in Gruppe II der Anlage C hergestellt werden, jedoch keine
+solchen Stoffe enthalten, aus Staaten, die nicht Vertragsparteien des Protokolls sind,
+zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird,
+erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste solcher Erzeugnisse. Vertragsparteien,
+die gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, ver4
 
 4
 
@@ -205,8 +206,9 @@ Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 0.814.021.2
 
-oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuhr
-dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls sind.
+bieten oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die
+Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls
+sind.
 O. Artikel 4 Absätze 5, 6 und 7
 In Artikel 4 Absätze 5, 6 und 7 des Protokolls werden die Worte «geregelter Stoffe»
 durch folgende Worte ersetzt: «geregelter Stoffe in den Anlagen A und B und in
@@ -233,28 +235,31 @@ wurden, auf die in diesem Absatz bezeichneten Vertragsparteien Anwendung, nachde
 auf die Schlussfolgerungen dieser Überprüfung.»
 S. Artikel 5 Absatz 1bis
 Nach Artikel 5 Absatz 1 des Protokolls wird folgender Absatz eingefügt:
-1bis. Unter Berücksichtigung der Überprüfung nach Absatz 8 des vorliegenden Artikels, der Bewertungen nach Artikel 6 und aller anderen zweckdienlichen Informationen beschliessen die Vertragsparteien bis zum 1. Januar 1996 nach dem in Artikel 2 Absatz 9 dargelegten Verfahren
+1bis. Unter Berücksichtigung der Überprüfung nach Absatz 8 des vorliegenden
+Artikels, der Bewertungen nach Artikel 6 und aller anderen zweckdienlichen Informationen beschliessen die Vertragsparteien bis zum 1. Januar 1996 nach dem in
+Artikel 2 Absatz 9 dargelegten Verfahren
 a)
 
 in bezug auf Artikel 2F Absätze 1 bis 6 das Bezugsjahr, die Ausgangsmengen, die Regelungszeitpläne und die Auslauffristen für den Verbrauch der
-geregelten Stoffe in Gruppe I der Anlage C, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung finden;
+
 5
 
 0.814.021.2
 
 Schutz des ökologischen Gleichgewichts
 
+geregelten Stoffe in Gruppe I der Anlage C, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung finden;
 b)
 
-in bezug auf Artikel 2G, die Auslauffrist für die Produktion und den Verbrauch der geregelten Stoffe in Gruppe II der Anlage C, die auf die in
+in bezug auf Artikel 2G, die Auslauffrist für die Produktion und den
+Verbrauch der geregelten Stoffe in Gruppe II der Anlage C, die auf die in
 Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung findet, und
 
 c)
 
-in bezug auf Artikel 2H das Bezugsjahr, die Ausgangsmengen und die
-Regelungszeitpläne für die Produktion und den Verbrauch des geregelten
-Stoffes in Anlage E, die auf die in Absatz 1 des vorliegenden Artikels
-bezeichneten Vertragsparteien Anwendung finden.
+in bezug auf Artikel 2H das Bezugsjahr, die Ausgangsmengen und die Regelungszeitpläne für die Produktion und den Verbrauch des geregelten Stoffes
+in Anlage E, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten
+Vertragsparteien Anwendung finden.
 
 T. Artikel 5 Absatz 4
 In Artikel 5 Absatz 4 des Protokolls werden die Worte «Artikeln 2A bis 2E» durch
@@ -277,22 +282,23 @@ X. Artikel 7 Absätze 2 und 3
 Die Absätze 2 und 3 des Artikels 7 des Protokolls werden durch folgende Absätze
 ersetzt:
 2. Jede Vertragspartei übermittelt dem Sekretariat spätestens drei Monate nach dem
-Tag, an dem die in dem Protokoll für die Stoffe in den Anlagen B, C beziehungsweise E festgelegten Bestimmungen für diese Vertragspartei in Kraft treten, statistische Daten über ihre Produktion, ihre Einfuhren und ihre Ausfuhren jedes der geregelten Stoffe
+Tag, an dem die in dem Protokoll für die Stoffe in den Anlagen B, C beziehungsweise E festgelegten Bestimmungen für diese Vertragspartei in Kraft treten, statistische
+Daten über ihre Produktion, ihre Einfuhren und ihre Ausfuhren jedes der geregelten
+Stoffe
 –
+6
 
 in den Anlagen B und C für das Jahr 1989,
 
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+
 –
+
+0.814.021.2
 
 in Anlage E für das Jahr 1991
 
 oder, wenn solche Daten nicht vorliegen, bestmögliche Schätzungen.
-6
-
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
-
-0.814.021.2
-
 3. Jede Vertragspartei übermittelt dem Sekretariat statistische Daten über ihre jährliche Produktion (im Sinne des Artikels 1 Nummer 5) jedes der in den Anlagen A, B,
 C und E geregelten Stoffe sowie gesondert für jeden Stoff über
 –
@@ -328,15 +334,22 @@ festgelegten Regelungsmassnahmen» folgende Worte eingefügt: «sowie aller in d
 Artikeln 2F bis 2H festgelegten Regelungsmassnahmen, die nach Artikel 5 Absatz 1bis beschlossen worden sind,».
 CC. Artikel 11 Absatz 4 Buchstabe g
 In Artikel 11 Absatz 4 Buchstabe g des Protokolls werden folgende Worte gestrichen: «und die Lage im Hinblick auf Übergangsstoffe».
-DD. Artikel 17
-In Artikel 17 des Protokolls werden die Worte «2A bis 2E» durch folgende Worte
-ersetzt: «2A bis 2H».
+
 7
 
 0.814.021.2
 
 Schutz des ökologischen Gleichgewichts
 
+DD. Artikel 17
+In Artikel 17 des Protokolls werden die Worte «2A bis 2E» durch folgende Worte
+ersetzt: «2A bis 2H».
+
+8
+
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+
+0.814.021.2
 EE. Anlagen
 
 1. Anlage C
@@ -463,8 +476,6 @@ C3H2FCl5
 
 **
 
-8
-
 Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
 Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
 Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf
@@ -474,9 +485,11 @@ dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des Oz
 Bezeichnet die wirtschaftlich bedeutendsten Stoffe samt Ozonabbaupotentialwerten, die
 für die Zwecke des Protokolls verwendet werden sollen.
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+9
 
 0.814.021.2
+
+Schutz des ökologischen Gleichgewichts
 
 Gruppe
 
@@ -614,6 +627,8 @@ C3H2FBr5
 C3H2F2Br4
 *
 
+10
+
 (R 22B1)
 
 Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
@@ -623,11 +638,7 @@ Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe vo
 Isomeren. Der obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit
 dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 
-9
-
-0.814.021.2
-
-Schutz des ökologischen Gleichgewichts
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 Gruppe
 
@@ -647,6 +658,8 @@ C3H5FBr2
 C3H5F2Br
 C3H6FBr
 *
+
+0.814.021.2
 
 Anzahl der Isomere
 
@@ -714,38 +727,37 @@ Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dieser Änderun
 hinterlegen, ohne eine solche Urkunde zu der auf der zweiten Tagung der Vertragsparteien am 29. Juni 1990 in London angenommenen Änderung zuvor hinterlegt zu
 haben oder gleichzeitig zu hinterlegen.
 
-10
-
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
-
-Art. 3
+11
 
 0.814.021.2
+Art. 3
+
+Schutz des ökologischen Gleichgewichts
 
 Inkrafttreten
 
 1. Diese Änderung tritt am 1. Januar 1994 in Kraft, sofern mindestens zwanzig
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden zu dieser Änderung von Staaten oder Organisationen der regionalen Wirtschaftsintegration hinterlegt sind, die Vertragsparteien des Montrealer Protokolls über Stoffe, die zu einem
-Abbau der Ozonschicht5 führen, sind. Ist diese Bedingung bis zu dem genannten
-Tag nicht erfüllt, so tritt die Änderung am neunzigsten Tag nach dem Zeitpunkt in
-Kraft, zu dem sie erfüllt worden ist.
+Abbau der Ozonschicht5 führen, sind. Ist diese Bedingung bis zu dem genannten Tag
+nicht erfüllt, so tritt die Änderung am neunzigsten Tag nach dem Zeitpunkt in Kraft,
+zu dem sie erfüllt worden ist.
 2. Für die Zwecke des Absatzes 1 zählt eine von einer Organisation der regionalen
 Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von
 den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
-3. Nach Inkrafttreten dieser Änderung gemäss Absatz 1 tritt sie für jede andere Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung
-ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
+3. Nach Inkrafttreten dieser Änderung gemäss Absatz 1 tritt sie für jede andere
+Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 
 5
 
+12
+
 SR 0.814.021
 
-11
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 0.814.021.2
 
-Schutz des ökologischen Gleichgewichts
-
-Geltungsbereich der Änderung am 13. August 2002
+Geltungsbereich der Änderung am 14. Juni 2004
 Vertragsstaaten
 
 Ratifikation
@@ -755,6 +767,7 @@ Beitritt (B)
 Algerien
 Antigua und Barbuda
 Argentinien
+Armenien
 Aserbaidschan
 Australien
 Bahamas
@@ -765,6 +778,7 @@ Belgien
 Belize
 Benin
 Bolivien
+Bosnien und Herzegowina
 Botswana
 Brasilien
 Bulgarien
@@ -773,7 +787,10 @@ Burundi
 Chile
 China*
 Hongkong
+Macau
+Cook-Inseln
 Costa Rica
+Côte d’Ivoire
 Dänemark*
 Deutschland
 Dominikanische Republik
@@ -789,16 +806,12 @@ Gabun
 Georgien
 Ghana
 Grenada
-Griechenland
-Guatemala
-Guyana
-Haiti
-Honduras
 
 28. Juni
 31. Mai
 19. Juli
 20. April
+26. November
 12. Juni
 30. Juni
 4. Mai
@@ -809,78 +822,19 @@ Honduras
 9. Januar
 21. Juni
 3. Oktober
+11. August
 13. Mai
 25. Juni
 28. April
 12. Dezember
 18. Oktober
 14. Januar
-
-1994
-2000
-1993 B
-1995 B
-1996 B
-1994
-1993 B
-2001
-2000
-1994
-1997
-1998 B
-2000
-1994 B
-1997 B
-1997
-1999
-1995
-2001
-1994
-
-26. September
-29. August
-14. Juni
-19. Juli
-10. September
-28. September
-14. Juni
-11. Juni
-25. Februar
-18. Oktober
-5. November
-9. April
-19. September
-1. Januar
-11. August
-23. September
-27. Juli
-11. März
-16. Januar
-14. Juni
-
-1994
-2000
-1994
-1995
-1996
-1994
-1994
-2001
-2001
-1994
-1997
-1998
-2000
-1995
-1997
-1997
-1999
-1996
-2002
-1994
-
+22. April
 6. Juni
+22. April
+22. Dezember
 11. November
+8. Oktober
 21. Dezember
 28. Dezember
 24. Dezember
@@ -896,14 +850,37 @@ Honduras
 12. Juli
 9. April
 20. Mai
-30. Januar
-21. Januar
-23. Juli
-29. März
-24. Januar
 
+In-Kraft-Treten
+
+1994
+2000
+1993 B
+1995 B
+2003 B
+1996 B
+1994
+1993 B
+2001
+2000
+1994
 1997
+1998 B
+2000
+1994 B
+2003 B
+1997 B
+1997
+1999
+1995
+2001
+1994
+2003 B
+1997
+2003 B
+2003 B
 1998
+2003
 1993
 1993
 2001 B
@@ -919,14 +896,35 @@ Honduras
 2000 B
 2001
 1999 B
-1995
-2002 B
-1999 B
-2000 B
-2002
 
+26. September
+29. August
+14. Juni
+19. Juli
+24. Februar
+10. September
+28. September
+14. Juni
+11. Juni
+25. Februar
+18. Oktober
+5. November
+9. April
+19. September
+1. Januar
+9. November
+11. August
+23. September
+27. Juli
+11. März
+16. Januar
+14. Juni
+21. Juli
 1. Juli
+21. Juli
+21. März
 9. Februar
+6. Januar
 14. Juni
 14. Juni
 24. März
@@ -942,14 +940,35 @@ Honduras
 10. Oktober
 8. Juli
 18. August
-30. April
-21. April
-21. Oktober
-27. Juni
-24. April
 
+1994
+2000
+1994
+1995
+2004
+1996
+1994
+1994
+2001
+2001
+1994
+1997
+1998
+2000
+1995
+2003
+1997
 1997
 1999
+1996
+2002
+1994
+2003
+1997
+2003
+2004
+1999
+2004
 1994
 1994
 2002
@@ -965,29 +984,31 @@ Honduras
 2000
 2001
 1999
-1995
-2002
-1999
-2000
-2002
+13
 
-12
+0.814.021.2
 
-In-Kraft-Treten
-
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Griechenland
+Guatemala
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Indien
 Indonesien
 Iran
 Irland
 Island
 Israel
 Italien
+Jamaika
 Japan
 Jemen
 Jordanien
@@ -996,7 +1017,9 @@ Kanada
 Kapverden
 Katar
 Kenia
+Kirgisistan
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -1014,26 +1037,24 @@ Madagaskar
 Malawi
 Malaysia
 Malediven
+Mali
+Malta
 Marokko
-Marshallinseln
-Mauritius
-Mazedonien
-Mexiko
-Mikronesien
-Moldova
-Monaco
-Mongolei
-Mosambik
-Neuseeland
-Tokelau
-Nicaragua
 
+30. Januar
+21. Januar
+12. November
+23. Juli
+29. März
+24. Januar
+3. März
 10. Dezember
 4. August
 16. April
 15. März
 5. April
 4. Januar
+6. November
 20. Dezember
 23. April
 30. Juni
@@ -1042,7 +1063,9 @@ Nicaragua
 31. Juli
 22. Januar
 27. September
+13. Mai
 5. August
+2. Dezember
 19. Oktober
 30. November
 17. Juni
@@ -1060,30 +1083,28 @@ Nicaragua
 28. Februar
 5. August
 27. September
-28. Dezember
-24. Mai
-30. November
-9. November
-16. September
-27. November
-25. Juni
-15. Juni
 7. März
-9. September
-4. Juni
-4. Juni
-13. Dezember
+22. Dezember
+28. Dezember
 
-0.814.021.2
+14
 
 In-Kraft-Treten
 
+1995
+2002 B
+2002 B
+1999 B
+2000 B
+2002
+2003 B
 1998 B
 1997
 1996
 1994
 1995
 1995
+1997
 1994
 2001 B
 1995
@@ -1092,7 +1113,9 @@ In-Kraft-Treten
 2001 B
 1996 B
 1994
+2003
 1997
+2002 B
 2001 B
 1994 B
 1999 B
@@ -1110,26 +1133,24 @@ In-Kraft-Treten
 1994
 1993 B
 2001
+2003
+2003 B
 1995 B
-1993 B
-1993
-1998
-1994
-2001 B
-2001 B
-1999
-1996 B
-1994 B
-1993
-1993
-1999
 
+30. April
+21. April
+10. Februar
+21. Oktober
+27. Juni
+24. April
+1. Juni
 10. März
 2. November
 15. Juli
 14. Juni
 4. Juli
 4. April
+4. Februar
 20. März
 22. Juli
 28. September
@@ -1138,7 +1159,9 @@ In-Kraft-Treten
 29. Oktober
 21. April
 26. Dezember
+11. August
 3. November
+2. März
 17. Januar
 28. Februar
 15. September
@@ -1156,26 +1179,24 @@ In-Kraft-Treten
 14. Juni
 14. Juni
 26. Dezember
-27. März
-14. Juni
-14. Juni
-7. Februar
-15. Dezember
-25. Februar
-23. September
-13. September
 5. Juni
-8. Dezember
-14. Juni
-14. Juni
-12. März
+21. März
+27. März
 
+1995
+2002
+2003
+1999
+2000
+2002
+2003
 1999
 1997
 1996
 1994
 1995
 1995
+1998
 1995
 2001
 1995
@@ -1184,7 +1205,9 @@ In-Kraft-Treten
 2001
 1996
 1994
+2003
 1997
+2003
 2002
 1995
 1999
@@ -1202,7 +1225,175 @@ In-Kraft-Treten
 1994
 1994
 2001
+2003
+2004
 1996
+
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+
+0.814.021.2
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Marshallinseln
+Mauritius
+Mazedonien
+Mexiko
+Mikronesien
+Moldova
+Monaco
+Mongolei
+Mosambik
+Namibia
+Neuseeland
+Tokelau
+Nicaragua
+Niederlande*
+Niger
+Nigeria
+Niue
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Salomon-Inseln
+Samoa
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die
+Grenadinen
+Sao Tome und Principe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Seychellen
+Sierra Leone
+Simbabwe
+
+24. Mai
+30. November
+9. November
+16. September
+27. November
+25. Juni
+15. Juni
+7. März
+9. September
+28. Juli
+4. Juni
+4. Juni
+13. Dezember
+25. April
+8. Oktober
+27. September
+22. Dezember
+3. September
+5. August
+19. September
+17. Februar
+29. Mai
+4. Oktober
+7. Oktober
+27. April
+7. Juni
+15. Juni
+2. Oktober
+24. Februar
+7. Januar
+28. November
+17. August
+4. Oktober
+8. Juli
+24. August
+
+1993 B
+1993
+1998
+1994
+2001 B
+2001 B
+1999
+1996 B
+1994 B
+2003
+1993
+1993
+1999
+1994
+1999
+2001
+2003 B
+1993
+1999 B
+1996
+1995
+2001 B
+1996 B
+2003 B
+2001
+1999 B
+2001
+1996 B
+1998
+2004 B
+2000
+1999 B
+2001
+1998 B
+1999 B
+
+14. Juni
+14. Juni
+7. Februar
+15. Dezember
+25. Februar
+23. September
+13. September
+5. Juni
+8. Dezember
+26. Oktober
+14. Juni
+14. Juni
+12. März
+24. Juli
+6. Januar
+26. Dezember
+23. März
+14. Juni
+3. November
+18. Dezember
+18. Mai
+27. August
+2. Januar
+5. Januar
+26. Juli
+5. September
+13. September
+31. Dezember
+25. Mai
+6. April
+26. Februar
+15. November
+2. Januar
+6. Oktober
+22. November
+
 1994
 1994
 1999
@@ -1212,10 +1403,73 @@ In-Kraft-Treten
 1999
 1996
 1994
+2003
 1994
 1994
 2000
-13
+1994
+2000
+2001
+2004
+1994
+1999
+1996
+1995
+2001
+1997
+2004
+2001
+1999
+2001
+1997
+1998
+2004
+2001
+1999
+2002
+1998
+1999
+
+2. Dezember
+19. November
+1. März
+9. August
+16. September
+12. August
+27. Mai
+29. August
+3. Juni
+
+1996 B
+2001 B
+1993 B
+1993
+1996
+1999 B
+1993
+2001 B
+1994
+
+2. März
+17. Februar
+14. Juni
+14. Juni
+15. Dezember
+10. November
+14. Juni
+27. November
+1. September
+
+1997
+2002
+1994
+1994
+1996
+1999
+1994
+2001
+1994
+15
 
 0.814.021.2
 
@@ -1226,247 +1480,24 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Niederlande*
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan
-Palau
-Panama
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Rumänien
-Salomon-Inseln
-Samoa
-Sao Tome und Principe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Seychellen
-Sierra Leone
-Simbabwe
 Singapur
 Slowakei
 Slowenien
 Somalia
 Spanien
 Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die
-Grenadinen
 Südafrika
 Sudan
 Syrien
+Tansania
 Thailand
 Togo
+Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
 Türkei
-
-25. April
-8. Oktober
-27. September
-3. September
-5. August
-19. September
-17. Februar
-29. Mai
-4. Oktober
-27. April
-7. Juni
-15. Juni
-2. Oktober
-24. Februar
-28. November
-17. August
-4. Oktober
-19. November
-1. März
-9. August
-16. September
-12. August
-27. Mai
-29. August
-3. Juni
-22. September
-8. Januar
-13. November
-1. August
-5. Juni
-7. Juli
-8. Juli
-24. August
-
-1994
-1999
-2001
-1993
-1999 B
-1996
-1995
-2001 B
-1996 B
-2001
-1999 B
-2001
-1996 B
-1998
-2000
-1999 B
-2001
-2001 B
-1993 B
-1993
-1996
-1999 B
-1993
-2001 B
-1994
-2000 B
-1998 B
-1998
-2001 B
-1995
-1997 B
-1998 B
-1999 B
-
-24. Juli
-6. Januar
-26. Dezember
-14. Juni
-3. November
-18. Dezember
-18. Mai
-27. August
-2. Januar
-26. Juli
-5. September
-13. September
-31. Dezember
-25. Mai
-26. Februar
-15. November
-2. Januar
-17. Februar
-14. Juni
-14. Juni
-15. Dezember
-10. November
-14. Juni
-27. November
-1. September
-21. Dezember
-8. April
-11. Februar
-30. Oktober
-3. September
-5. Oktober
-6. Oktober
-22. November
-
-1994
-2000
-2001
-1994
-1999
-1996
-1995
-2001
-1997
-2001
-1999
-2001
-1997
-1998
-2001
-1999
-2002
-2002
-1994
-1994
-1996
-1999
-1994
-2001
-1994
-2000
-1998
-1999
-2001
-1995
-1997
-1998
-1999
-
-2. Dezember
-13. März
-2. Januar
-30. November
-1. Dezember
-6. Juli
-10. Juni
-30. Mai
-18. Dezember
-2. Februar
-10. November
-
-1996 B
-2001 B
-2002 B
-1999 B
-1995
-1998
-1999
-2001
-1996 B
-1995 B
-1995
-
-2. März
-11. Juni
-2. April
-28. Februar
-29. Februar
-4. Oktober
-8. September
-28. August
-18. März
-3. Mai
-8. Februar
-
-1997
-2001
-2002
-2000
-1996
-1998
-1999
-2001
-1997
-1995
-1996
-
-14
-
-In-Kraft-Treten
-
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
 Tuvalu
 Uganda
 Ukraine
@@ -1476,12 +1507,31 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Staaten
-Vereinigtes Königreich
+Vereinigtes Königreich*
 Britische Jungferninseln
 Guernsey
 Jersey
 Vietnam
+Zypern
 
+22. September
+8. Januar
+13. November
+1. August
+5. Juni
+7. Juli
+13. März
+2. Januar
+30. November
+6. Dezember
+1. Dezember
+6. Juli
+26. November
+10. Juni
+30. Mai
+18. Dezember
+2. Februar
+10. November
 31. August
 22. November
 4. April
@@ -1496,13 +1546,32 @@ Vietnam
 4. Januar
 4. Januar
 26. Januar
+2. Juni
 
 *
 
-0.814.021.2
+16
 
 In-Kraft-Treten
 
+2000 B
+1998 B
+1998
+2001 B
+1995
+1997 B
+2001 B
+2002 B
+1999 B
+2002
+1995
+1998
+2003
+1999
+2001
+1996 B
+1995 B
+1995
 2000
 1999 B
 2002
@@ -1517,7 +1586,26 @@ In-Kraft-Treten
 1995
 1995
 1994 B
+2003
 
+21. Dezember
+8. April
+11. Februar
+30. Oktober
+3. September
+5. Oktober
+11. Juni
+2. April
+28. Februar
+6. März
+29. Februar
+4. Oktober
+24. Februar
+8. September
+28. August
+18. März
+3. Mai
+8. Februar
 29. November
 20. Februar
 3. Juli
@@ -1532,7 +1620,26 @@ In-Kraft-Treten
 4. April
 4. April
 14. Juni
+31. August
 
+2000
+1998
+1999
+2001
+1995
+1997
+2001
+2002
+2000
+2003
+1996
+1998
+2004
+1999
+2001
+1997
+1995
+1996
 2000
 2000
 2002
@@ -1547,26 +1654,10 @@ In-Kraft-Treten
 1995
 1995
 1994
+2003
 
 Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-China
-Vom 4. April 1995 bis zum 30. Juni 1997 war die Änderung auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
-dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist
-die Änderung seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Dänemark
-Die Änderung des Montrealer Protokolls vom 25. November 1992 gilt nicht für die
-Färoer-Inseln.
-Niederlande
-Die Änderung gilt für das Königreich in Europa.
-
-15
-
-0.814.021.2
-
-16
-
-Schutz des ökologischen Gleichgewichts
+Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
