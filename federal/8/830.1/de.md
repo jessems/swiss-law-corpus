@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)"
 short: "ATSG"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
