@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Verordnung des EDI vom 13. Januar 1999 über Arzt- und Labormeldungen"
 lang: "de"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20010201-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 818.141.11
 
-vom 13. Januar 1999 (Stand am 13. Februar 2001)
+vom 13. Januar 1999 (Stand am 28. Dezember 2001)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 3 Absatz 3 der Melde-Verordnung vom 13. Januar 19991,
@@ -54,8 +54,7 @@ Inkrafttreten
 Diese Verordnung tritt am 1. März 1999 in Kraft.
 
 AS 1999 1100
-1
-SR 818.141.1
+1 SR 818.141.1
 
 1
 
@@ -219,24 +218,15 @@ Innerhalb einer Woche
 melden
 AIDS
 
-11
-
-Pos. HIV-Test und erste AIDS-definierende Krankheit nach
-Eurokriterien, sowie jeden AIDSTodesfall.
-
-Creutzfeldt-JakobKrankheit
-
-15
-
-Stationär-neurologisch abgeklärt
-und nach Eurokriterien für sporadische
-CJD: 1. progressive Demenz, 2. EEGBefund und 3. ≥2 von 4 klinischen
-Zeichen.
-
 3
 
-Fassung gemäss Ziff. I der V des EDI vom 6. Dez. 2000, in Kraft seit 1. Febr. 2001
-(AS 2001 285).
+11
+
+Pos. HIV-Test und erste AIDS-definierende Krankheit nach Eurokriterien, sowie jeden AIDS-Todesfall.
+
+Fassung gemäss Ziff. I der V des EDI vom 6. Dez. 2000 (AS 2001 285). Bereinigt
+gemäss Ziff. II 1 der V des EDI vom 26. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3397).
 
 3
 
@@ -250,37 +240,21 @@ Nr.a
 
 Meldekriterien und benötigte Zusatzangaben
 
+Creutzfeldt-JakobKrankheit
+
+15
+
+Stationär-neurologisch abgeklärt
+und nach Eurokriterien für sporadische
+CJD: 1. progressive Demenz, 2. EEGBefund und 3. ≥2 von 4 klinischen
+Zeichen.
+
 Erythema migrans
 
 16
 
 Wandert zentrifugal; mit oder ohne
 Zecken-Anamnese.
-
-Impfreaktionen
-
-17
-
-Unabhängig von der Beurteilung eines
-kausalen Zusammenhangs, sind alle
-schweren Ereignisse zu melden:
-1. die im allgemeinen innerhalb von
-4–8 Wochen nach Impfung auftreten
-und 2. Hauptanlass sind für eine
-Konsultation und 3. keine eindeutige
-andere Ursache haben. Zu melden sind
-insbesondere:
-ausgeprägte Lokalreaktionen;
-systemische Reaktionen (z.B. Fieber
-≥39,5 °C, Urticaria)
-Organreaktionen (z.B. Neuritis,
-Arthritis, Thrombopenie)
-Reaktionen, die gefolgt sind von
-Hospitalisation, bleibenden
-Schädigungen oder Tod
-sowie alle im Arzneimittelkompendium der Schweiz
-aufgeführten Ereignisse (Einzelheiten
-angeben).
 
 Malaria
 
@@ -317,9 +291,8 @@ Tuberkulose
 Beginn einer Behandlung mit
 ≥3 verschiedenen Antituberkulotika
 oder kultureller Nachweis von
-Mykobakterien des M. tuberculosisKomplexes (präventive
-Chemotherapie oder pos.
-Tuberkulinreaktion nicht melden)
+Mykobakterien des M. tuberculosisKomplexes (präventive Chemotherapie oder pos. Tuberkulinreaktion nicht
+melden)
 
 a
 
@@ -381,21 +354,25 @@ V. cholerae
 9
 Y. pestis
 10
-B. anthracis
-34
-Wöchentlich melden
-HIV
-11
 
 C G
 C
 C G
+
+B. anthracis
+
+C
+
+34
+
+Wöchentlich melden
+HIV
+11
 
 S
 S Lediglich hohe Ak-Titer nicht melden;
 Entnahmedatum
 
-C
 C
 C
 
@@ -418,13 +395,10 @@ M. tuberculosisKomplex
 C
 
 Campylobacter
-C. trachomatis
 
 20
-21
 
 C
-C G A
 
 4
 
@@ -440,16 +414,12 @@ Entnahmedatum, Material, Typ, ToxinNachweis
 
 S Gemäss Testkonzept (Bull BAG
 1998;27.4.:7 und 1999;29.11.:890); Typ.
-Entnahmedatum, Species, Methode
-(mikroskopisch, Schnelltest).
+Entnahmedatum, Species, Methode (mikroskopisch, Schnelltest).
 S Entnahmedatum, serologische Methode,
 Antikörper-Titer.
 Entnahmedatum, Material, Species,
-Nachweis säurefester Stäbchen im
-Sputum, Resistenzprüfung.
+Nachweis säurefester Stäbchen im Sputum, Resistenzprüfung.
 Entnahmedatum, Species
-Nur von Genitaltrakt; Entnahmedatum,
-Material, Methode.
 
 Fassung gemäss Ziff. I der V des EDI vom 6. Dez. 2000, in Kraft seit 1. Febr. 2001
 (AS 2001 285).
@@ -457,6 +427,8 @@ Fassung gemäss Ziff. I der V des EDI vom 6. Dez. 2000, in Kraft seit 1. Febr. 2
 5
 
 818.141.11
+
+C. trachomatis
 
 Krankheitsbekämpfung
 
@@ -466,20 +438,13 @@ Methodeb
 
 Kommentar und Benötigte Zusatzangaben
 
-Verotoxin-pos.
-22
-EHEC
-Hepatitis-A-Virus 23
-Hepatitis-B-Virus 24
+21
 
-C G
+C G A
 
-Hepatitis-C-Virus 25
-
-G
-
-Entnahmedatum, Methode, Serotyp,
-Toxintyp.
+Nur von Genitaltrakt; Entnahmedatum,
+Material, Methode.
+Entnahmedatum, Methode, Serotyp, Toxintyp.
 Anti-HAV-IgM; Entnahmedatum.
 HBsAg oder anti-HBcIgM;
 Entnahmedatum.
@@ -497,6 +462,18 @@ Material, Typ.
 Entnahmedatum, Species, Material,
 Resultat.
 Entnahmedatum, Methode, Resultat.
+
+Verotoxin-pos.
+22
+EHEC
+Hepatitis-A-Virus 23
+Hepatitis-B-Virus 24
+
+C G
+
+Hepatitis-C-Virus 25
+
+G
 
 Influenzavirus
 Legionella
