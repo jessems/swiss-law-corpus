@@ -1,0 +1,69 @@
+---
+jurisdiction: "GR"
+number: "720.400"
+title: "Gesetz über die Erhebung einer Kultussteuer von den juristischen Personen"
+lang: "it"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/42900/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8051"
+format: "pdf"
+---
+
+720.400 Legge sull'assoggettamento delle persone giuridiche a un'imposta di culto
+accettata dal Popolo il 26 ottobre 1958 1
+Art.
+
+1
+
+1 Sono soggette all'imposta di culto le società anonime, le società in accomandita per azioni, le società a garanzia
+
+limitata, le società cooperative, le associazioni, le fondazioni, gli enti e istituti di diritto pubblico tenuti a versare
+un'imposta sulla sostanza e sul reddito a norma della legge cantonale sulle imposte 2 .
+2 Sono esenti dall'imposta di culto le persone giuridiche a scopo confessionale, nonché le scuole, gli ospedali, le case di
+
+riposo e simili su base confessionale, che non hanno scopi lucrativi.
+Art.
+
+2 3
+
+1 4 Contemporaneamente alle imposte cantonali il Cantone riscuote dalle persone giuridiche previste nell'articolo 1 una
+
+sovrimposta annua del 10,5 percento delle imposte cantonali sugli utili e sul capitale, a favore delle Chiese riconosciute
+dallo Stato.
+2 Si applicano per analogia le disposizioni della legge cantonale sulle imposte. 5
+
+Art.
+
+3
+
+1 Il ricavo della sovrimposta va ripartito fra le due Chiese in ragione del numero dei loro adepti nel Cantone quale risulta
+
+dall'ultimo censimento federale.
+2 Gli organi competenti delle Chiese regolano l'uso di questi mezzi finanziari.
+
+Art.
+
+4
+
+Questa legge entra in vigore il 1° gennaio 1959.
+Note finali
+1
+
+M 17 mar. 1958, 1; PGC 1958, 77, 116
+
+2
+
+CSC 720.000
+
+3
+
+Testo giusta art. 184 della legge sulle imposte, CSC 720.000
+
+4
+
+Testo giusta decisione popolare del 30 nov. 2003; M dell'11 mar. 2003 sul riesame delle strutture e delle prestazioni per
+il risanamento delle finanze cantonali, 3; PGC 2003/2004, 264; entrato in vigore il 1° gen. 2004
+
+5
+
+CSC 720.000
