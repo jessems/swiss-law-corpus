@@ -1,0 +1,36 @@
+---
+jurisdiction: "CH"
+sr: "747.224.131.2"
+eli: "https://fedlex.data.admin.ch/eli/cc/1995/3937_3937_3937"
+title: "Rheinschiffuntersuchungsordnung"
+lang: "de"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3937_3937_3937/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3937_3937_3937-20000401-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Rheinschiffsuntersuchungsordnung1
+Anordnungen vorübergehender Art
+
+747.224.131.2
+
+(Stand am 21. März 2000)
+
+Das Bundesamt für Wasserwirtschaft,
+verordnet:2
+
+AS 1995 3937
+1
+SR 747.224.131
+2
+Diese Anordnungen werden in der AS nicht veröffentlicht und sind daher in der vorliegenden Sammlung nicht enthalten. Separatdrucke sind bei der EDMZ, 3003 Bern,
+erhältlich (siehe AS 1996 652, 1997 1669, 1998 2007 2041, 1999 1189, 1312 2167,
+2000 673).
+
+1
+
+747.224.131.2
+
+2
+
+Rheinschiffahrt
