@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868"
 title: "Ordinanza del 6 ottobre 1997 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC)"
 short: "OGC"
 lang: "it"
-version: "2001-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20011115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20011115-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2868_2868_2868/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2868_2868_2868-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,12 @@ di radiocomunicazione
 784.102.1
 
 (OGC)
-del 6 ottobre 1997 (Stato 20 novembre 2001)
+del 6 ottobre 1997 (Stato 30 luglio 2002)
 
 Il Consiglio federale svizzero,
-visti gli articoli 22, 24, 26, 62 e 64 della legge del 30 aprile 19971 sulle telecomunicazioni (LTC);
-visti gli articoli 8 e 74 della legge federale del 21 giugno 19912 sulla radiotelevisione,
+visti gli articoli 22 capoverso 3, 24 capoverso 2, 26 capoverso 2, 62 e 64 della legge
+del 30 aprile 19971 sulle telecomunicazioni (LTC),2
+visti gli articoli 8 e 74 della legge federale del 21 giugno 19913 sulla radiotelevisione,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -35,12 +36,11 @@ le concessioni per l’utilizzazione delle frequenze.
 2 Se le frequenze sono utilizzate per fornire servizi di telecomunicazione in conces-
 
 sione, sono fatte salve le disposizioni derogatorie dell’ordinanza del 31 ottobre
-20013 sui servizi di telecomunicazione.4
+20014 sui servizi di telecomunicazione.5
 3 Se le frequenze sono utilizzate per diffondere o ridiffondere senza filo programmi
 
 radiotelevisivi, rimangono salve le disposizioni derogatorie della legge federale del
-21 giugno 19915 sulla radiotelevisione e dell’ordinanza del 6 ottobre 19976 sulla
-radiotelevisione.
+21 giugno 1991 sulla radiotelevisione e dell’ordinanza del 6 ottobre 19976 sulla radiotelevisione.
 4 La presente ordinanza si applica in particolare all’utilizzazione di:
 
 a.
@@ -60,13 +60,13 @@ RU 1997 2868
 1
 RS 784.10
 2
-RS 784.40
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2121).
 3
-RS 784.101.1
-4
-Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2725).
-5
 RS 784.40
+4
+RS 784.101.1
+5
+Nuovo testo giusta il n. I dell’O del 31 ott. 2001 (RU 2001 2725).
 6
 RS 784.401
 
@@ -84,11 +84,10 @@ impianti di radiocomunicazione installati su satelliti, che la Svizzera ha il di
 Definizioni
 
 Nella presente ordinanza si intende per:
-a.
-
-impianto di radiocomunicazione: uno o più trasmettitori o ricevitori, oppure
-un insieme di trasmettitori e ricevitori, compresi gli equipaggiamenti ausiliari, necessari per l’utilizzazione di frequenze o per applicazioni di radioastronomia in un determinato luogo;
-
+a.7 impianto di radiocomunicazione: uno o più trasmettitori o ricevitori, oppure
+un insieme di trasmettitori e ricevitori, compresi gli equipaggiamenti ausiliari, o un componente pertinente (modulo) necessari per trasmettere o ricevere
+informazioni su onde hertziane o per applicazioni di radioastronomia in un
+determinato luogo;
 b.
 
 interferenza: l’effetto, sulla ricezione in un sistema di radiocomunicazione,
@@ -107,7 +106,7 @@ terminate bande di frequenze per l’utilizzazione per uno o più scopi (service
 2 L’Ufficio federale delle comunicazioni (Ufficio federale) stabilisce il piano nazionale di attribuzione delle frequenze e lo sottopone per approvazione alla Commissione delle comunicazioni (Commissione).
 3 Il piano di attribuzione delle frequenze è basato sul Regolamento internazionale
 
-del 21 dicembre 1959 delle radiocomunicazioni7 e su altri accordi internazionali. Le
+del 21 dicembre 1959 delle radiocomunicazioni8 e su altri accordi internazionali. Le
 esigenze dell’esercito sono adeguatamente considerate.
 4 Il piano è regolarmente adeguato e reso accessibile al pubblico in modo appro-
 
@@ -125,9 +124,11 @@ o più Paesi o zone geografiche, secondo condizioni stabilite con precisione.
 nell’ambito di accordi internazionali.
 
 7
+8
 
 2
 
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2121).
 RS 0.784.403
 
 Gestione delle frequenze e concessioni
@@ -191,13 +192,13 @@ Eccezioni all’obbligo di concessione
 
 1 Sono esentate dall’obbligo di concessione le utilizzazioni di frequenze con:
 
-a.8 impianti di radiocomunicazione utilizzati su determinate frequente collettive;
+a.9 impianti di radiocomunicazione utilizzati su determinate frequente collettive;
 b.
 
 impianti di radiocomunicazione utilizzati in Svizzera per un periodo non superiore a tre mesi da persone con domicilio o sede all’estero, se l’Ufficio federale ha concluso un corrispondente accordo con la competente amministrazione delle telecomunicazioni estera;
 
-c.9 impianti che in qualità di telefoni senza cordone sono utilizzati sulle corrispondenti frequenze esclusivamente in connessione con una rete di telecomunicazione collegata per filo, quale prolungamento senza filo del collegamento per filo;
-d.10 impianti di radiocomunicazione utilizzati esclusivamente per la ricezione di
+c.10 impianti che in qualità di telefoni senza cordone sono utilizzati sulle corrispondenti frequenze esclusivamente in connessione con una rete di telecomunicazione collegata per filo, quale prolungamento senza filo del collegamento per filo;
+d.11 impianti di radiocomunicazione utilizzati esclusivamente per la ricezione di
 frequenze pubbliche, ad esempio per la radiocomunicazione aeronautica, per
 i radioamatori o per la radiocomunicazione a uso generale;
 e.
@@ -205,8 +206,8 @@ e.
 impianti di radiocomunicazione utilizzati esclusivamente per le chiamate
 d’emergenza sulle frequenze appositamente assegnate.
 
-2 L’Ufficio federale designa le frequenze collettive secondo il capoverso 1 lettera a e
-le frequenze secondo il capoverso 1 lettere c e d.11
+2 L’Ufficio determina le frequenze collettive conformemente al capoverso 1 lettera a
+e le frequenze esclusive conformemente al capoverso 1 lettere c, d ed e.12
 
 Art. 9
 
@@ -232,10 +233,10 @@ vono essere identificate ai fini del controllo tecnico. Le emissioni con un’id
 chiaro oppure trasmette dati o voce digitalizzata, l’autorità concedente stabilisce nel
 singolo caso come deve aver luogo l’identificazione.
 
-8
 9
 10
 11
+12
 
 4
 
@@ -245,7 +246,8 @@ Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 199
 376).
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999
 376).
-Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 376).
+Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 376). Nuovo testo giusta il n. I
+dell’O del 14 giu. 2002 (RU 2002 2121).
 
 784.102.1
 
@@ -284,11 +286,10 @@ radiocomunicazione.
 il diritto di utilizzare lo spettro delle frequenze di radiocomunicazione.
 Art. 14
 
-Utilizzazione dell’impianto di radiocomunicazione a bordo di
-aeromobili
+Utilizzazione dell’impianto di radiocomunicazione a bordo di aeromobili
 
 Gli impianti di radiocomunicazione che non sono destinati esclusivamente alla partecipazione alle radiocomunicazioni aeronautiche o al sistema di corrispondenza
-pubblica da o verso aeromobili ai sensi del Regolamento internazionale del 21 dicembre 1959 delle radiocomunicazioni12 possono essere esercitati in un aeromobile
+pubblica da o verso aeromobili ai sensi del Regolamento internazionale del 21 dicembre 1959 delle radiocomunicazioni13 possono essere esercitati in un aeromobile
 solo con l’autorizzazione dell’autorità concedente e fino a un’altezza di volo di 300
 m. Rimangono salve le disposizioni sulle concessioni per le radiocomunicazioni dei
 radioamatori.
@@ -299,14 +300,11 @@ Prevenzione di interferenze
 Il concessionario deve evitare emissioni inutili e utilizzare per le prove di trasmissione, se possibile, un’antenna di sostituzione non irradiante.
 Art. 16
 
-Interferenze nel traffico delle telecomunicazioni o della
-radiodiffusione
+Interferenze nel traffico delle telecomunicazioni o della radiodiffusione
 
 1 L’Ufficio federale cerca, su richiesta, di determinare la causa di un’interferenza.
-2 Se la causa dell’interferenza è da ascrivere al fatto che l’impianto che interferisce o
 
-subisce interferenze non corrisponde allo stato attuale della tecnica o non è stato
-12
+13
 
 RS 0.784.403
 
@@ -316,6 +314,9 @@ RS 0.784.403
 
 Telecomunicazioni
 
+2 Se la causa dell’interferenza è da ascrivere al fatto che l’impianto che interferisce o
+
+subisce interferenze non corrisponde allo stato attuale della tecnica o non è stato
 utilizzato secondo le prescrizioni vigenti, l’Ufficio federale mette in conto al gestore
 o al concessionario un emolumento per i costi provocati dagli accertamenti.
 3 Se gli impianti corrispondono allo stato attuale della tecnica, l’Ufficio federale decide in merito ai provvedimenti da prendere. Se l’impianto che subisce interferenze
@@ -330,8 +331,7 @@ municazione, sono applicabili le disposizioni dell’ordinanza sui servizi di te
 2 Se la concessione di radiocomunicazione è richiesta per diffondere o ridiffondere
 
 programmi radiotelevisivi, sono applicabili le disposizioni della legge federale del
-21 giugno 199113 sulla radiotelevisione e dell’ordinanza del 6 ottobre 199714 sulla
-radiotelevisione.
+21 giugno 1991 sulla radiotelevisione e dell’ordinanza del 6 ottobre 199714 sulla radiotelevisione.
 3 Chi vuole ottenere una concessione deve inoltrare una domanda scritta all’autorità
 
 concedente.
@@ -358,12 +358,10 @@ libere.
 
 concessione.
 
-13
 14
 
 6
 
-RS 784.40
 RS 784.401
 
 Gestione delle frequenze e concessioni
@@ -420,8 +418,7 @@ esercita il diritto che gli è stato accordato per un periodo di oltre sei mesi,
 concedente può revocare la concessione.
 Art. 22
 
-Disposizioni speciali per le radiocomunicazioni aeronautiche e
-marittime e la navigazione interna
+Disposizioni speciali per le radiocomunicazioni aeronautiche e marittime e la navigazione interna
 
 L’Ufficio federale determina le condizioni particolari per l’utilizzazione di:
 
@@ -456,10 +453,14 @@ Contenuto
 pianto di radiocomunicazione mediante telegrafia Morse, telescrivente, trasmissione
 di dati a pacchetti (packet radio), radiotelefonia, facsimile e televisione sulle bande
 di frequenze assegnate ai radioamatori.
-2 La concessione per radioamatori 2 autorizza il concessionario a utilizzare un impianto di radiocomunicazione mediante telegrafia Morse, telescrivente, trasmissione
+2 La concessione per radioamatori 2 autorizza il concessionario a utilizzare un im-
+
+pianto di radiocomunicazione mediante telegrafia Morse, telescrivente, trasmissione
 di dati a pacchetti (packet radio), radiotelefonia, facsimile e televisione sulle bande
 di frequenze superiori a 30 Mhz assegnate ai radioamatori.17
-3 La concessione per radioamatori 3 autorizza il concessionario a utilizzare un impianto di radiocomunicazione mediante telescrivente, trasmissione di dati a pacchetti
+3 La concessione per radioamatori 3 autorizza il concessionario a utilizzare un im-
+
+pianto di radiocomunicazione mediante telescrivente, trasmissione di dati a pacchetti
 (packet radio), radiotelefonia e facsimile sulle bande di frequenze 144-146 MHz e
 430-440 MHz.18
 4 La potenza massima all’uscita del trasmettitore non deve superare 1000 Watt per le
@@ -475,8 +476,8 @@ di radioamatori.
 2 La concessione per l’utilizzazione di impianti di radiocomunicazione incustoditi è
 accordata soltanto alle associazioni di radioamatori.
 3 Le persone fisiche che vogliono ottenere una concessione per radioamatori devono
-essere titolari di uno dei seguenti certificati di capacità:
 
+essere titolari di uno dei seguenti certificati di capacità:
 a.
 
 per la concessione per radioamatori 1, del certificato di radiotelegrafista per
@@ -523,9 +524,10 @@ Art. 27
 
 Utilizzazione dell’impianto di radiocomunicazione
 
-1 Il concessionario può utilizzare il suo impianto di radiocomunicazione solo per
+1 Il concessionario può utilizzare il suo impianto di radiocomunicazione solo per tra-
 
-trasmettere informazioni di carattere tecnico sulle prove di trasmissione e di ricezione, per messaggi personali e per messaggi in casi di emergenza.21
+smettere informazioni di carattere tecnico sulle prove di trasmissione e di ricezione,
+per messaggi personali e per messaggi in casi di emergenza.21
 2 Non sono ammessi:
 
 a.
@@ -751,5 +753,5 @@ La presente ordinanza entra in vigore il 1° gennaio 1998.
 [RU 1992 873, 1993 2548, 1995 747 5239]
 [RU 1992 1093, 1993 2795, 1994 1764 1932, 1995 1212 3546 5500]
 [RU 1992 889, 1995 3548]
-RU 747.201.1
+RS 747.201.1
 [RU 1992 873, 1993 2548, 1995 747 5239]
