@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Verordnung vom 7. Dezember 1998 für den Übergang zur neuen Milchmarktordnung (Übergangsverordnung Milch)"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20020501-de-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für den Übergang zur neuen Milchmarktordnung
 916.350.3
 
 (Übergangsverordnung Milch)
-vom 7. Dezember 1998 (Stand am 5. Februar 2002)
+vom 7. Dezember 1998 (Stand am 19. November 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 und 187 Absätze 2, 3, 5, und 14
@@ -709,6 +709,34 @@ preise sind monatlich zu publizieren.
 Art. 25
 Einnahmen und Ausgaben des Bundes ab 1. November 1998, die gestützt auf bisheriges Recht entstehen, werden in einer separaten Pro-rata-Milchrechnung verbucht.
 
+Kapitel 6a:25
+Massnahme im Zusammenhang mit der Swiss Dairy Food AG
+Art. 25a
+1 Den Vertragslieferanten mit Dauerschuldverhältnissen (Produzenten, Sammelstel-
+
+len, Käser und Händler) von Milch, Rahm und Frischkäse werden gegen Abtretung
+der reinen Milchgeldforderungen vom 1. August 2002 bis zum 22. September 2002
+gegenüber der Swiss Dairy Food AG 85 Prozent des Forderungsbetrages bezahlt.
+Die Auszahlung erfolgt nur, wenn die ganze Forderung gegenüber der Swiss Dairy
+Food AG dem Bund abgetreten wird.
+2 Das Bundesamt prüft die Abtretung der Forderungen und zahlt die Beträge bis zum
+
+31. Dezember 2002 aus. In Ausnahmefällen erfolgt die Auszahlung nach diesem
+Zeitpunkt.
+25
+
+10
+
+Eingefügt durch Ziff. I der V vom 30. Sept. 2002 (AS 2002 3575).
+
+Übergangsverordnung Milch
+
+916.350.3
+
+3 Die Swiss Dairy Food AG stellt dem Bundesamt die notwendigen Unterlagen zur
+
+Verfügung.
+
 7. Kapitel : Schlussbestimmungen
 Art. 26
 
@@ -719,22 +747,23 @@ Art. 27
 
 Administration der Beihilfen, Zulagen und Kostenbeiträge
 
-Soweit nichts anderes vermerkt, richtet sich die Administration der Beihilfen, Zulagen und Kostenbeiträge nach Abschnitt 5 der MSV25.
+Soweit nichts anderes vermerkt, richtet sich die Administration der Beihilfen, Zulagen und Kostenbeiträge nach Abschnitt 5 der MSV26.
 Art. 28
 
 Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 2 Sie gilt bis zum 30. April 2004.
-25
 
-10
+26
 
 SR 916.350.2
 
+11
+
 916.350.3
 
-Übergangsverordnung Milch
+Landwirtschaft
 
 Anhang 1
 (Art. 13 und 14)
@@ -777,6 +806,18 @@ Hefen
 10 000 KBE/g
 Phosphatase-Nachweis
 negativ
+1
+2
+3
+
+Messmethode und Bewertung nach JANZ, bei 15 °C
+gemäss Bewertungsschema im Anhang 2
+bei gesäuerter Butter sind die Fremdkeime zu bestimmen
+(A) Anteil Sirtenrahm- oder Käsereibutter
+(B) LMV: – Vorzugsbutter max. 12 mmol NaOH/kg Fett
+– Buttermischungen max. 15 mmol NaOH/kg Fett
+
+12
 
 Anforderungen
 Buttermischungen
@@ -793,22 +834,9 @@ Wator-Note max. 3
 50 000 KBE/g
 negativ
 
-1
-2
-3
-
-Messmethode und Bewertung nach JANZ, bei 15 °C
-gemäss Bewertungsschema im Anhang 2
-bei gesäuerter Butter sind die Fremdkeime zu bestimmen
-(A) Anteil Sirtenrahm- oder Käsereibutter
-(B) LMV: – Vorzugsbutter max. 12 mmol NaOH/kg Fett
-– Buttermischungen max. 15 mmol NaOH/kg Fett
-
-11
-
 916.350.3
 
-Landwirtschaft
+Übergangsverordnung Milch
 
 Anhang 2
 (Art. 13)
@@ -897,9 +925,15 @@ Vorzugsbutter
 Schmelzrohbutter
 Verdorben
 
-12
-
 > 4 Punkte
 > 3 Punkte
 > 0,5 Punkte
 < 0,5 Punkte
+
+13
+
+916.350.3
+
+14
+
+Landwirtschaft

@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Ordonnance du 7 décembre 1998 concernant la réorganisation du marché laitier (Ordonnance de transition dans le domaine du lait)"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20020501-fr-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernant la réorganisation du marché laitier
 
 916.350.3
 
-du 7 décembre 1998 (Etat le 5 février 2002)
+du 7 décembre 1998 (Etat le 19 novembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 177 et 187, al. 2, 3, 5 et 14, de la loi du 29 avril 1998 sur l’agriculture1,
@@ -27,9 +27,9 @@ Art. 1
 Commercialisation des fromages de l’Union par l’Union suisse
 du commerce de fromage
 
-1 A partir du 1er mai 1999, l’Union suisse du commerce de fromage SA (USF)
+1 A partir du 1er mai 1999, l’Union suisse du commerce de fromage SA (USF) ac-
 
-accomplit les tâches suivantes conformément au droit en vigueur:
+complit les tâches suivantes conformément au droit en vigueur:
 a.
 
 elle prend en charge le fromage de l’Union fabriqué avec du lait commercialisé avant le 1er mai 1999;
@@ -45,13 +45,11 @@ prennent en charge ou jusqu’au moment où elle le vend elle-même;
 
 d.
 
-elle vend le fromage non vendu par les maisons membres après avoir
-entendu les maisons de commerce dans le pays et à l’étranger;
+elle vend le fromage non vendu par les maisons membres après avoir entendu les maisons de commerce dans le pays et à l’étranger;
 
 e.
 
-elle verse les subventions à l’exportation de fromage pris en charge et
-exporté.
+elle verse les subventions à l’exportation de fromage pris en charge et exporté.
 
 2 L’USF doit avoir cessé les activités visées à l’al. 1 et recouvré ses créances le
 31 décembre 1999.
@@ -172,10 +170,8 @@ l’arrêté sur l’économie laitière 19884;
 
 d.
 
-les contributions destinées à réduire les prix de conserves de lait et de
-yogourt visées dans l’ordonnance concernant l’arrêté sur le statut du lait, la
-loi sur la commercialisation du fromage et l’arrêté sur l’économie laitière
-1988;
+les contributions destinées à réduire les prix de conserves de lait et de yogourt visées dans l’ordonnance concernant l’arrêté sur le statut du lait, la loi
+sur la commercialisation du fromage et l’arrêté sur l’économie laitière 1988;
 
 e.
 
@@ -237,22 +233,19 @@ annexe ch. 29, 1979 1414, 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 
 
 Agriculture
 
-2 Les indemnités dues au titre de l’encaissement des taxes à affectation spéciale,
+2 Les indemnités dues au titre de l’encaissement des taxes à affectation spéciale, vi-
 
-visées dans l’ordonnance du 26 novembre 1982 concernant l’indemnisation de
-l’encaissement des taxes sur le lait et la crème de consommation8 et l’indemnité
-visée dans l’ordonnance du 20 décembre 1989 concernant la teneur en matière
-grasse du lait écrémé et des produits laitiers écrémés, ainsi que la taxe y relative9,
-sont versées au prorata du temps.
+sées dans l’ordonnance du 26 novembre 1982 concernant l’indemnisation de
+l’encaissement des taxes sur le lait et la crème de consommation8 et l’indemnité visée dans l’ordonnance du 20 décembre 1989 concernant la teneur en matière grasse
+du lait écrémé et des produits laitiers écrémés, ainsi que la taxe y relative9, sont versées au prorata du temps.
 Art. 7
 
 Succédanés du lait
 
-1 Si l’Office fédéral de l’agriculture (office) constate que les succédanés du lait
+1 Si l’Office fédéral de l’agriculture (office) constate que les succédanés du lait fa-
 
-fabriqués durant la période de contrôle allant du 1er avril 1998 au 30 avril 1999 présentent une trop faible teneur en poudre de lait écrémé, il peut prendre en compte,
-s’il existe, l’excédent de production des douze derniers mois précédant ladite
-période. Cette prise en compte n’est autorisée que si la part de poudre de lait écrémé
+briqués durant la période de contrôle allant du 1er avril 1998 au 30 avril 1999 présentent une trop faible teneur en poudre de lait écrémé, il peut prendre en compte,
+s’il existe, l’excédent de production des douze derniers mois précédant ladite période. Cette prise en compte n’est autorisée que si la part de poudre de lait écrémé
 n’est pas inférieure à 53 % durant la période de contrôle.
 2 Si une prise en compte n’est pas possible, le fabricant doit ajouter, le 31 décembre
 1999 au plus tard, la part requise de poudre de lait écrémé à la production courante
@@ -269,8 +262,7 @@ Art. 8
 Contributions demandées après le 31 juillet 1999
 
 Les contributions prévues par le droit en vigueur et demandées après le 31 juillet
-1999 seront versées selon les dispositions du nouveau droit et aux taux fixés par
-celui-ci.
+1999 seront versées selon les dispositions du nouveau droit et aux taux fixés par celui-ci.
 
 Chapitre 2
 Mesures portant sur le lait commercialisé après le 1er mai 1999
@@ -545,9 +537,9 @@ Suppléments de prix pour regroupement de la production fromagère
 regroupement de la production fromagère octroyés en vertu de l’art. 8 de l’ordonnance du 19 octobre 1983 sur le classement selon des zones et l’encouragement de
 la production de fromage22, bien que cet article ait été abrogé par la modification du
 12 avril 1995.
-2 Les demandes de versement des suppléments doivent être adressées en mai et
+2 Les demandes de versement des suppléments doivent être adressées en mai et no-
 
-novembre au service administratif.
+vembre au service administratif.
 Art. 2023
 
 Contributions aux frais visant à garantir la production de fromage en
@@ -569,9 +561,9 @@ Art. 20a24
 
 Décompte et péremption du droit aux suppléments
 
-1 Le décompte des suppléments et des contributions aux frais est établi pour la
+1 Le décompte des suppléments et des contributions aux frais est établi pour la pé-
 
-période du 1er novembre au 31 octobre.
+riode du 1er novembre au 31 octobre.
 
 2 Le droit aux suppléments et aux contributions aux frais s’éteint si la demande n’est
 pas déposée le 15 décembre au plus tard.
@@ -615,24 +607,23 @@ a.
 
 pour l’emmental:
 
-70 Prozent des arriérés;
+70 pour cent des arriérés;
 
 b.
 
 pour le gruyère:
 
-80 Prozent des arriérés;
+80 pour cent des arriérés;
 
 c.
 
 pour le sbrinz:
 
-250 Prozent des arriérés.
+250 pour cent des arriérés.
 
 3 Les demandes doivent être adressées à l’Administration fédérale des finances, tré-
 
-sorerie de la Confédération. Elles doivent notamment être accompagnées d’une
-garantie bancaire ou d’autres garanties équivalentes correspondant au prêt demandé.
+sorerie de la Confédération. Elles doivent notamment être accompagnées d’une garantie bancaire ou d’autres garanties équivalentes correspondant au prêt demandé.
 4 Les maisons membres doivent rembourser jusqu’au 31 octobre 1999 l’ensemble de
 leurs dettes envers l’USF résultant des achats de fromage.
 
@@ -649,18 +640,16 @@ compte des variations saisonnières futures de la production du beurre, de la ba
 prévisible des prix de revient du fromage et des délais de paiement à fixer au début
 de la période considérée. Pour ce faire, elle se fonde sur les indications fournies par
 l’office.
-3 Les demandes doivent être adressées à l’Administration fédérale des finances, Trésorerie de la Confédération. Elles doivent notamment être accompagnées d’une
-garantie bancaire ou d’autres garanties équivalentes correspondant au prêt demandé.
+3 Les demandes doivent être adressées à l’Administration fédérale des finances, Trésorerie de la Confédération. Elles doivent notamment être accompagnées d’une garantie bancaire ou d’autres garanties équivalentes correspondant au prêt demandé.
 
 Chapitre 5 Calcul du prix moyen du lait
 Art. 23
 
 Perception
 
-1 Les prix payés aux producteurs doivent être relevés tous les mois par sondage
+1 Les prix payés aux producteurs doivent être relevés tous les mois par sondage au-
 
-auprès des utilisateurs de lait. La taille de l’échantillon est déterminée selon des
-méthodes statistiques.
+près des utilisateurs de lait. La taille de l’échantillon est déterminée selon des méthodes statistiques.
 
 9
 
@@ -708,6 +697,31 @@ Les recettes et les dépenses de la Confédération intervenant à partir du 1er
 1998 en vertu de l’ancien droit sont comptabilisées dans un compte laitier à part au
 prorata du temps.
 
+Chapitre 6a25
+
+Mesure en relation avec Swiss Dairy Food SA
+
+Art. 25a
+1 85 % du montant de la créance contre Swiss Dairy Food SA seront versés aux
+fournisseurs de lait, de crème et de fromage frais, avec contrat à durée indéterminée
+(producteurs, centres collecteurs, fromagers et commerçants) contre la cession de
+ladite créance, exigible uniquement au titre de la paie du lait due pour la période du
+1er août 2002 au 22 septembre 2002. Le versement est subordonné à la cession de
+l’intégralité de la créance contre Swiss Dairy Food SA à la Confédération.
+2 L’office examine la cession des créances et verse les montants dus d’ici au
+31 décembre 2002. Exceptionnellement, il procède au versement après cette date.
+3 Swiss Dairy Food SA met à la disposition de l’office les documents nécessaires.
+
+25
+
+10
+
+Introduit par le ch. I de l’O du 30 sept. 2002 (RO 2002 3575).
+
+Réorganisation du marché laitier
+
+916.350.3
+
 Chapitre 7 Dispositions finales
 Art. 26
 
@@ -719,22 +733,23 @@ Art. 27
 Administration des aides, des suppléments et des contributions
 aux frais
 
-Sauf dispositions contraires, l’administration des aides, des suppléments et des contributions aux frais est régie par la section 5 OSL25.
+Sauf dispositions contraires, l’administration des aides, des suppléments et des contributions aux frais est régie par la section 5 OSL26.
 Art. 28
 
 Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur le 1er mai 1999.
 2 Elle a effet jusqu’au 30 avril 2004.
-25
 
-10
+26
 
 RS 916.350.2
 
+11
+
 916.350.3
 
-Réorganisation du marché laitier
+Agriculture
 
 Annexe 1
 (art. 13 et 14)
@@ -793,6 +808,7 @@ Levures
 10 000 UFC/g
 Phosphatase
 négative
+1
 
 pointage Wator max. 3
 > 3 points
@@ -801,8 +817,6 @@ pointage Wator max. 3
 10 UFC/g
 50 000 UFC/g
 négative
-
-1
 
 Méthode de mesure et notation de Janz, à 15°C
 Selon schéma officiel de taxation figurant à l’annexe 2
@@ -814,11 +828,11 @@ S’agissant du beurre acidifié, il convient d’établir la teneur en germes �
 2
 3
 
-11
+12
 
 916.350.3
 
-Agriculture
+Réorganisation du marché laitier
 
 Annexe 2
 (art. 13)
@@ -889,9 +903,15 @@ Beurre de choix
 Beurre pour la fonte
 Avarié
 
-12
-
 > 4 points
 > 3 points
 > 0,5 point
 < 0,5 point
+
+13
+
+916.350.3
+
+14
+
+Agriculture
