@@ -4,15 +4,15 @@ sr: "916.404.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/185"
 title: "Ordonnance du 28 mars 2001 concernant les émoluments liés au trafic des animaux"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.404.2
 Ordonnance
 concernant les émoluments liés au trafic des animaux
-du 28 mars 2001 (Etat le 24 décembre 2002)
+du 28 mars 2001 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 15b de la loi du 1er juillet 1966 sur les épizooties1,
@@ -26,6 +26,7 @@ Objet
 présente ordonnance régit les émoluments perçus auprès des détenteurs
 d’animaux pour l’identification et l’enregistrement des animaux à onglons et pour
 l’enregistrement du trafic des animaux dans la banque de données centrale.
+
 2 Elle n’est pas applicable aux prestations de la banque de données centrale par les-
 
 quelles des résultats sont confiés à des tiers pour une exploitation commerciale. De
@@ -49,6 +50,7 @@ les rappels des factures non payées.
 
 3 Les frais d’expédition des marques auriculaires sont facturés séparément.
 4 L’exploitant de la banque de données centrale (exploitant) au sens de l’art. 4 de
+
 l’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
 animaux4 facture les émoluments aux détenteurs d’animaux sur mandat de l’Office
 fédéral de l’agriculture.
@@ -68,7 +70,6 @@ RS 916.404
 1
 
 916.404.2
-
 Art. 3
 
 Agriculture
@@ -79,6 +80,7 @@ Voies de droit
 
 fédéral de l’agriculture de rendre une décision d’émolument.5
 2 La décision d’émolument peut être déférée dans les 30 jours à la Commission de
+
 recours du Département fédéral de l’économie.
 3 Pour le reste, les dispositions de la procédure administrative fédérale sont applica-
 
@@ -105,8 +107,8 @@ Prescription
 
 1 La créance d’émoluments se prescrit par cinq ans à compter de l’échéance.
 2 La prescription est interrompue par tout acte administratif invoquant la créance
-auprès de l’assujetti.
 
+auprès de l’assujetti.
 Art. 6
 
 Avance
@@ -131,8 +133,7 @@ Art. 7
 
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4323).
-RS 916.404. Les dispositions mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+RS 916.404. Les dispositions mentionnées ci-dessous sont insérées dans ladite ordonnance.
 
 Trafic des animaux. Emoluments
 
@@ -154,14 +155,16 @@ Annexe7
 (art. 2)
 
 Emoluments liés au trafic des animaux
-1. Emolument sur les marques auriculaires ayant un délai de livraison de six semaines:
+1. Emolument perçu sur les marques auriculaires, le délai de livraison étant de trois
+semaines:
 Francs
 
 a.
 
-pour les animaux de l’espèce bovine y compris les buffles
+pour les animaux de l’espèce bovine (double marque
+auriculaire), y compris les buffles
 
-5.––*
+5.—
 
 b.
 
@@ -177,65 +180,82 @@ pour les animaux de l’espèce porcine
 
 d.
 
-pour le gibier de l’ordre des artiodactyles détenu en enclos,
-à l’exception des animaux de zoo
+pour le gibier de l’ordre des artiodactyles détenu en
+enclos, à l’exception des animaux de zoo
 
 –.35
 
-2. Si le délai de livraison demandé est plus court que six semaines, un supplément
-est perçu par marque auriculaire (par double marque auriculaire dans les cas des bovins) comme suit:
+2. Si le délai de livraison demandé est inférieur à trois semaines, il est perçu un
+supplément par marque auriculaire (par double marque auriculaire s’agissant des
+bovins) qui est fixé comme suit:
 Francs
 
 a.
 
-3 semaines
+5 jours ouvrables
 
-2.50
+5.—
 
 b.
-
-3 jours
-
-5.––
-
-c.
 
 24 heures
 
 7.50
+Francs
 
-3. Remplacement de marques auriculaires
-perdues, par pièce
+3. Emolument pour le remplacement de marques auriculaires
+perdues dans un délai de livraison de cinq jours ouvrables, par
+pièce
 
 2.50
 
-3bis. Emolument par bovin abattu
+3bis. Supplément pour l’envoi des marques auriculaires de
+remplacement dans un délai de 24 heures
 
-2.–
+7.50
 
-3ter. Emolument de traitement prévu à l’art. 2, al. 2
+3ter. Emolument pour un animal de l’espèce bovine abattu
+
+5.—
+
+3quater. Emolument de traitement visé à l’art. 2, al. 2
+
+selon le temps
+consacré, à un
+taux horaire max.
+de 75 francs
 
 4. Forfait pour la facturation,
 frais de port en sus selon le tarif postal
+
+7
+
+4
+
+1.50
+
+Mise à jour selon le ch. II de l’O du 20 nov. 2002 (RO 2002 4323) et le ch. I de l'O du
+26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4953).
+
+Trafic des animaux. Emoluments
+
 5. Emoluments pour les renseignements visés
 à l’art. 7 de l’ordonnance du 18 août 1999
 concernant la banque de données sur le trafic
 des animaux8
 
-selon le temps consacré,
-à un tarif de 75 francs
-l’heure au maximum
-1.50
+8
+
+916.404.2
 
 selon le temps consacré
 
-* Double marque auriculaire
-
-7
-8
-
-4
-
-Mise à jour selon le ch. II de l'O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4323).
 RS 916.404
+
+5
+
+916.404.2
+
+6
+
+Agriculture
