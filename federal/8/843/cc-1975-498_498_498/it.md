@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
 title: "Legge federale del 4 ottobre 1974 che promuove la costruzione d'abitazioni e l'accesso alla loro proprietà (LCAP)"
 short: "LCAP"
 lang: "it"
-version: "2000-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20000315-it-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-498_498_498-20000901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e l'accesso alla loro proprietà
 843
 
 (LCAP)1
-del 4 ottobre 1974 (Stato 14 marzo 2000)
+del 4 ottobre 1974 (Stato 2 agosto 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34sexies della Costituzione federale2;3
@@ -60,7 +60,7 @@ RU 1975 498
 Abbreviazione introdotta dal n. I della LF dell’8 ott. 1999. in vigore dal 15 mar. 2000
 (RU 2000 618 619; FF 1999 3054).
 2
-[CS 1 3; RU 1972 1681]. A questa disposizione corrisponde ora l’articolo 108 della Cost.
+[CS 1 3; RU 1972 1681]. Questa disposizione corrisponde ora all’art. 108 della Cost.
 federale del 18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta il n. I della LF dell'8 ott. 1999. in vigore dal 15 mar. 2000 (RU 2000
@@ -97,8 +97,7 @@ rami principali degli impianti di urbanizzazione segnatamente alle condotte dell
 accessi che servono direttamente il territorio urbanizzabile.
 2 L'urbanizzazione particolare comprende il raccordo dei singoli fondi ai rami prin-
 
-cipali degli impianti di urbanizzazione, nonché alle strade di quartiere aperte al
-pubblico e alle canalizzazioni pubbliche.
+cipali degli impianti di urbanizzazione, nonché alle strade di quartiere aperte al pubblico e alle canalizzazioni pubbliche.
 Art. 5
 
 Obbligo d'urbanizzazione
@@ -161,8 +160,7 @@ Obbligo di costruire
 
 1 Se i rapporti di proprietà sono ridisciplinati conformemente all'articolo 8, l'asse-
 
-gnazione dei fondi può essere vincolata all'obbligo da parte del proprietario di edificarli entro un congruo termine oppure di metterli a disposizione per scopi utili
-all'edificazione (obbligo di costruire).
+gnazione dei fondi può essere vincolata all'obbligo da parte del proprietario di edificarli entro un congruo termine oppure di metterli a disposizione per scopi utili all'edificazione (obbligo di costruire).
 2 L'obbligo di costruire dev'essere menzionato a registro fondiario.
 
 Art. 10
@@ -195,8 +193,7 @@ Competenza e procedura
 
 1 Il diritto cantonale disciplina la competenza e la procedura come anche, nell’ambito
 
-del diritto federale, i principi materiali per il raggruppamento di terreni da costruzione e la correzione dei confini. Esso assicura segnatamente l’esecuzione
-dell’obbligo di costruire e ne disciplina la protezione giuridica.
+del diritto federale, i principi materiali per il raggruppamento di terreni da costruzione e la correzione dei confini. Esso assicura segnatamente l’esecuzione dell’obbligo di costruire e ne disciplina la protezione giuridica.
 2 Per il raggruppamento di terreni da costruzione e la correzione di confini secondo
 
 gli articoli 8 a 10 non possono essere riscosse tasse di mutazione o contributi
@@ -378,9 +375,8 @@ il calcolo del plusvalore.
 
 fondiario come limitazione di diritto pubblico della proprietà. Essi possono essere
 ceduti ai Cantoni, ai Comuni, come anche agli imprenditori e alle organizzazioni che
-si occupano della costruzione d'abitazioni d'utilità pubblica. Alle condizioni da
-definire nelle prescrizioni d'esecuzione l'ufficio federale competente può rinunciare
-al diritto di compera.
+si occupano della costruzione d'abitazioni d'utilità pubblica. Alle condizioni da definire nelle prescrizioni d'esecuzione l'ufficio federale competente può rinunciare al
+diritto di compera.
 5 Le presenti disposizioni reggono per analogia i rapporti di diritto di superficie.
 6 I fondi acquistati mediante l'aiuto della Confederazione non possono essere gravati
 
@@ -395,10 +391,10 @@ Art. 25
 
 Principio
 
-Confederazione può promuovere la ricerca sul mercato delle abitazioni.9
-Quest'ultima deve segnatamente migliorare la conoscenza delle condizioni di mercato, accertare le tendenze dell'offerta e della domanda e chiarire il bisogno di abitazione.
-1 La
+1 La Confederazione può promuovere la ricerca sul mercato delle abitazioni.9 Que-
 
+st'ultima deve segnatamente migliorare la conoscenza delle condizioni di mercato,
+accertare le tendenze dell'offerta e della domanda e chiarire il bisogno di abitazione.
 2 La Confederazione coordina l'attività di ricerca e i rilevamenti statistici.
 
 Art. 26
@@ -545,9 +541,9 @@ cento la pigione iniziale sufficiente a coprire i costi nel caso di abitazioni p
 anziani, invalidi e bisognosi di cure, incluso il personale necessario, come
 anche nel caso di abitazioni per persone che stanno ricevendo una formazione.
 
-3 Il numero annuo delle abitazioni le cui pigioni sono destinate ad essere ridotte
+3 Il numero annuo delle abitazioni le cui pigioni sono destinate ad essere ridotte me-
 
-mediante l'aiuto federale è stabilito secondo i bisogni del mercato e i mezzi a disposizione.
+diante l'aiuto federale è stabilito secondo i bisogni del mercato e i mezzi a disposizione.
 
 Titolo secondo: Riduzione di base
 Art. 36
@@ -623,8 +619,7 @@ contributi a fondo perso. Se necessario possono essere differiti i rimborsi di a
 
 e interessi ancora dovuti dopo
 30 anni. Un condono prima dei 30 anni è possibile se le condizioni di mercato lo
-richiedono e se si possono ridurre o evitare perdite da fideiussioni o impegni
-debitori oppure in caso di realizzazione forzata di immobili.13
+richiedono e se si possono ridurre o evitare perdite da fideiussioni o impegni debitori oppure in caso di realizzazione forzata di immobili.13
 
 3 Il Consiglio federale disciplina i particolari.
 
@@ -633,9 +628,8 @@ Art. 41
 Garanzia riguardante il differimento della riscossione dell'interesse
 sul capitale proprio
 
-Ai proprietari di case che, per ridurre ulteriormente le pigioni, hanno differito la riscossione dell'interesse sul capitale proprio e, per motivi gravi sono costretti a vendere l'immobile o l'abitazione la Confederazione garantisce un prezzo di vendita
-corrispondente a quello cui essa potrebbe acquistare l'immobile o l'abitazione se
-esercitasse il diritto di compera e prelazione giusta l'articolo 50 capoverso 2. Il capitale proprio computabile è aumentato degli interessi differiti.
+Ai proprietari di case che, per ridurre ulteriormente le pigioni, hanno differito la riscossione dell'interesse sul capitale proprio e, per motivi gravi sono costretti a vendere l'immobile o l'abitazione la Confederazione garantisce un prezzo di vendita corrispondente a quello cui essa potrebbe acquistare l'immobile o l'abitazione se esercitasse il diritto di compera e prelazione giusta l'articolo 50 capoverso 2. Il capitale
+proprio computabile è aumentato degli interessi differiti.
 
 13
 
@@ -679,10 +673,8 @@ Art. 45
 Vigilanza sulle pigioni
 
 Le pigioni ridotte in virtù della presente legge soggiacciono a vigilanza ufficiale fino
-a completo rimborso delle anticipazioni federali e degli interessi, almeno però
-durante 25 anni rispettivamente fino al momento del condono delle anticipazioni e
-degli interessi (art. 40). Durante questo periodo le pigioni stabilite dalle autorità
-competenti possono essere modificate soltanto nell'ambito degli adeguamenti di pigione ordinati dal Consiglio federale.
+a completo rimborso delle anticipazioni federali e degli interessi, almeno però durante 25 anni rispettivamente fino al momento del condono delle anticipazioni e degli interessi (art. 40). Durante questo periodo le pigioni stabilite dalle autorità competenti possono essere modificate soltanto nell'ambito degli adeguamenti di pigione
+ordinati dal Consiglio federale.
 Art. 46
 
 Conservazione della destinazione
@@ -728,9 +720,9 @@ di patrimonio proprio o di reddito dal lavoro non dispongono del capitale necess
 
 tese analoghe a quelle attinenti al diritto di proprietà, come anche per la proprietà
 collettiva.
-3 Il promovimento presuppone da parte del proprietario, la prestazione di una ga-
+3 Il promovimento presuppone da parte del proprietario, la prestazione di una garan-
 
-ranzia adeguata contro i rischi inerenti al servizio degli interessi e all'ammortamento
+zia adeguata contro i rischi inerenti al servizio degli interessi e all'ammortamento
 delle ipoteche di grado inferiore.
 Art. 48
 
@@ -767,8 +759,7 @@ proprietà il cui acquisto è promosso dalla Confederazione a senso degli artico
 2 Per gravi motivi, l'autorità federale competente può consentire che gli appartamenti
 
 in proprietà per cui non sono ancora state completamente rimborsate le anticipazioni
-per la riduzione di base siano convertiti in abitazioni locabili le cui pigioni
-beneficiano della riduzione di base a senso dell'articolo 35 capoverso 2 lettera a.
+per la riduzione di base siano convertiti in abitazioni locabili le cui pigioni beneficiano della riduzione di base a senso dell'articolo 35 capoverso 2 lettera a.
 Art. 50
 
 Garanzia
@@ -787,8 +778,7 @@ che si occupano della costruzione d'abitazioni di pubblica utilità.
 3 Il divieto di distrazione dalla destinazione e il divieto di alienazione, come anche il
 
 diritto di compera e di prelazione vincolato a tali divieti, devono essere menzionati,
-per la durata della loro validità, a registro fondiario come limitazioni di diritto
-pubblico della proprietà.
+per la durata della loro validità, a registro fondiario come limitazioni di diritto pubblico della proprietà.
 4 Nel rimanente, il Consiglio federale disciplina i particolari, segnatamente definisce
 
 le condizioni cui deve essere permessa la libera alienazione.
@@ -827,16 +817,16 @@ Procacciamento dei mezzi
 1 L’Assemblea federale stanzia, mediante un credito d’impegno pluriennale, i fondi
 
 necessari a carico del conto finanziario.15
-2 In quanto i mezzi siano da attingere dal conto capitale, il Consiglio federale ne
+2 In quanto i mezzi siano da attingere dal conto capitale, il Consiglio federale ne sta-
 
-stabilisce i limiti.
+bilisce i limiti.
 3 L’Assemblea federale può prevedere, mediante decreto federale semplice, che le
 
 prestazioni della Confederazione secondo l’articolo 37 siano addebitate direttamente
 al conto capitale.16
-4 Stanzia, a partire dal 2001, crediti di pagamento annui per il versamento delle
+4 Stanzia, a partire dal 2001, crediti di pagamento annui per il versamento delle anti-
 
-anticipazioni relative alla riduzione di base.17
+cipazioni relative alla riduzione di base.17
 Art. 54
 
 Ufficio federale per l'abitazione
@@ -904,12 +894,10 @@ Competenza e procedura in materia di sussidi federali
 1 Le domande di sussidio federale sono dirette all’Ufficio federale. Quest’ultimo de-
 
 cide dopo aver chiarito l'adempimento delle condizioni e le possibilità finanziarie.
-2 Il richiedente deve comunicare all'Ufficio
+2 Il richiedente deve comunicare all'Ufficio federale per scritto entro i 30 giorni dal-
 
-federale per scritto entro i 30 giorni
-dall'entrata in vigore della promessa di sussidio se assume gli impegni vincolati a
-tale promessa. L'accettazione deve avvenire senza riserve.
-
+l'entrata in vigore della promessa di sussidio se assume gli impegni vincolati a tale
+promessa. L'accettazione deve avvenire senza riserve.
 3 Accettati da parte del richiedente gli impegni vincolati alla promessa di sussidio
 
 sorge un rapporto contrattuale di diritto pubblico conforme alla decisione dell'Ufficio federale.
@@ -925,9 +913,8 @@ Diritto all'aiuto federale
 Il diritto all'aiuto federale sorge soltanto con la decisione definitiva della promessa
 d'aiuto.
 Art. 5918 Rimedi giuridici
-Le decisioni dell'Ufficio federale sono impugnabili dinanzi alla commissione di
-ricorso DFE19; le decisioni di questa sono definitive, in quanto non sia ammissibile
-il ricorso diritto amministrativo al Tribunale federale.
+Le decisioni dell'Ufficio federale sono impugnabili dinanzi alla commissione di ricorso DFE19; le decisioni di questa sono definitive, in quanto non sia ammissibile il
+ricorso diritto amministrativo al Tribunale federale.
 Art. 60
 
 Diritto completivo
@@ -942,8 +929,8 @@ problemi non risolti dalla presente legge o dalle sue disposizioni esecutive e c
 
 16
 
-Nuovo testo giusta il n. 41 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU
-1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+Nuovo testo giusta il n. 41 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 RS 210
 RS 220
@@ -969,13 +956,32 @@ all'oggetto degli aiuti federali e, su domanda, consentire l'esame dei libri, co
 altri documenti.
 2 Soggiacciono al medesimo obbligo d'informazione le persone, gli organi o i rap-
 
-presentanti di imprese che si occupano della pianificazione, del finanziamento,
-dell'esecuzione o dell'amministrazione di lavori d'urbanizzazione e di costruzione di
+presentanti di imprese che si occupano della pianificazione, del finanziamento, dell'esecuzione o dell'amministrazione di lavori d'urbanizzazione e di costruzione di
 abitazioni.
 3 In caso di violazione dell'obbligo di informare, l'amministrazione competente può
 rifiutare la promessa o il pagamento dell'aiuto federale e esigere il rimborso di prestazioni già effettuate.
 4 Resta riservata l'applicazione dell'articolo 292 del Codice penale svizzero22.
 
+Art. 62a23
+
+Trattamento dei dati
+
+1 L’Ufficio federale gestisce un sistema d’informazione. Esso può contenere dati
+
+personali degni di particolare protezione concernenti la salute o misure d’assistenza
+sociale. I dati servono a esaminare il diritto all’aiuto federale.
+2 L’Ufficio federale può comunicare dati ad altre autorità federali, cantonali e comu-
+
+nali nonché a scuole universitarie e istituzioni finanziarie solo se è necessario per
+l’esecuzione della legge e i richiedenti lo comprovano. I dati personali degni di particolare protezione non possono in nessun caso essere comunicati.
+3 I dati personali che non sono degni di particolare protezione possono essere resi
+
+accessibili anche mediante una procedura di richiamo.
+4 Il Consiglio federale disciplina in particolare la gestione del sistema d’informa-
+
+zione, la responsabilità per il trattamento dei dati, le categorie di dati da rilevare e la
+loro durata di conservazione, il diritto di accesso e di trattamento e la sicurezza dei
+dati.
 Art. 63
 
 Indicazioni fallaci
@@ -984,8 +990,21 @@ Indicazioni fallaci
 
 torità sono state indotte o si è tentato di indurle in errore mediante indicazioni fallaci
 o dissimulazione di fatti; le prestazioni già effettuate devono essere rimborsate.
-2 I richiedenti o altri interessati colpevoli possono essere esclusi dall'aiuto federale
+22
+23
 
+RS 311.0
+Introdotto dal n. VII 2 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+
+17
+
+843
+
+Condizioni d’abitazione
+
+2 I richiedenti o altri interessati colpevoli possono essere esclusi dall’aiuto federale
 secondo la presente legge o altre disposizioni federali, nonché dall'aggiudicazione di
 lavori della Confederazione.
 3 Rimane riservato il perseguimento penale.
@@ -1003,16 +1022,6 @@ per i proprietari.
 
 denti possono essere autorizzati dalle autorità che hanno concesso i sussidi a procedere a aumenti limitati delle pigioni, al fine di costituire un capitale. Tali fondi suppletivi devono essere esclusivamente impiegati per il finanziamento di nuove abitazioni a prezzo ridotto o per il rinnovo di abitazioni. Il Consiglio federale disciplina i
 particolari concernenti la destinazione di questi fondi.
-22
-
-RS 311.0
-
-17
-
-843
-
-Condizioni d’abitazione
-
 Art. 65
 
 Disposizioni transitorie
@@ -1020,28 +1029,44 @@ Disposizioni transitorie
 1 L'aiuto federale previsto nella presente legge può, su domanda, essere parimente
 
 concesso per lavori di costruzione di abitazioni già iniziati o eseguiti e per i quali
-sono stati promessi contributi e prestazioni federali dopo il 1° gennaio 1972 in applicazione della legge federale del 19 marzo 196523 per promuovere la costruzione
+sono stati promessi contributi e prestazioni federali dopo il 1° gennaio 1972 in applicazione della legge federale del 19 marzo 196524 per promuovere la costruzione
 d'abitazioni.
 2 Ciò vale anche per i progetti di costruzioni a beneficio di una promessa d'aiuto fe-
 
 derale sul fondamento della legge precitata.
-3 Fino al momento dell'entrata in vigore della legge federale sulla pianificazione del
+3 Fino al momento dell'entrata in vigore della legge federale del 22 giugno 197925
 
-territorio24, la Confederazione concede sul fondamento della presente legge contributi alle spese di pianificazione a livello nazionale, regionale e locale nella misura in
-cui è promosso un insediamento adeguato a lunga scadenza.
+sulla pianificazione del territorio, la Confederazione concede sul fondamento della
+presente legge contributi alle spese di pianificazione a livello nazionale, regionale e
+locale nella misura in cui è promosso un insediamento adeguato a lunga scadenza.
 4 Fin che i Cantoni dispongono di fondi destinati al promovimento della costruzione
 
 di abitazioni nell'ambito della legge del 19 marzo 1965, ma al più tardi fino al 31
 dicembre 1976, l'aiuto federale può essere promesso sul fondamento di detta legge.
 Per tale scopo è messa a disposizione una somma supplettiva di 50 milioni di franchi
-per contributi secondo l'articolo 7 capoversi 1 a 325 e l'articolo 9 capoverso 3 della
+per contributi secondo l'articolo 7 capoversi 1 a 326 e l'articolo 9 capoverso 3 della
 legge federale del 19 marzo 1965.
 Art. 66
 
 Cooperazione dei Cantoni
 
 1 I Cantoni sono chiamati a collaborare all'esecuzione della presente legge.
-2 ...26
+
+24
+25
+26
+
+18
+
+RS 842
+RS 700
+Il cpv. 3 è abrogato.
+
+Costruzione d'abitazioni e accesso alla loro proprietà – LF 1974
+
+843
+
+2 ...27
 
 Art. 67
 
@@ -1056,19 +1081,19 @@ Referendum e entrata in vigore
 1 La presente legge soggiace al referendum facoltativo.
 2 Il Consiglio federale stabilisce la data d'entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 197527
+Data dell'entrata in vigore: 1° gennaio 197528
 
-23
-24
-25
-26
 27
+28
 
-18
-
-RS 842
-RS 700
-Il cpv. 3 è abrogato.
 Abrogato dal n. II 416 della LF del 15 dic. 1989 concernente l'approvazione di atti
 legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
 DCF del 10 mar. 1975 (RU 1975 518).
+
+19
+
+843
+
+20
+
+Condizioni d’abitazione
