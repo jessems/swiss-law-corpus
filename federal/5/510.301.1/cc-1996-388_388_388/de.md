@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Verordnung des VBS1
 (VVA-VBS )
 VBS
 
-vom 12. Dezember 1995 (Stand am 18. Januar 2000)
+vom 12. Dezember 1995 (Stand am 28. Dezember 2000)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 171 der Verordnung vom 29. November 19952 über die
@@ -46,13 +46,13 @@ Fr.
 
 a.
 
+b.
+
 Stäbe der Bataillone, Abteilungen, Betriebsgruppen,
 Zielfliegerkorps, Armeelawinendienste für jede während
 des Dienstes unterstellte Einheit:
 
 100.—
-
-b.
 
 Einheiten und Detachemente aller Truppengattungen:
 
@@ -146,22 +146,23 @@ Verpflegungszubereitung
 
 1 Für die Zubereitung der Verpflegung durch Gaststätten oder Private beträgt die
 
-Entschädigung inkl. Küchenbenützung und Brennmaterial:
-Fr.
+Entschädigung inklusive Küchenbenützung und Brennmaterial:
+
+Franken
 
 a.
 
-je Person und Verpflegungstag
-(Frühstück 1.20 Fr., Mittag- und Nachtessen je 2.40 Fr.)
+pro Person und Verpflegungstag (bis 20 Personen):
+(Frühstück Fr. 1.20, Mittag- und Nachtessen je Fr. 2.40)
 
-6.—
+6.–
 
 b.
 
-pro Kurs oder Detachement und je Tag jedoch höchstens
-(Frühstück 24 Fr., Mittag- und Nachtessen je 48 Fr.)
+Ab 21 Personen jedoch höchstens pro Tag:
+(Frühstück Fr. 24.–, Mittag- und Nachtessen je Fr. 48.–)
 
-120.—
+120.–.7
 
 2 In besonderen Fällen kann das Bundesamt für Betriebe des Heeres die Ansätze an-
 
@@ -172,7 +173,7 @@ gemessen erhöhen.
 Art. 8
 
 Strohberechtigung
-(Art. 42 Abs. 2 BVA7)
+(Art. 42 Abs. 2 BVA8)
 
 1 Die Truppe hat Anrecht auf folgende Mengen Stroh:
 
@@ -201,6 +202,7 @@ Strohverrechnung
 Das Stroh ist wie folgt zu verrechnen:
 
 7
+8
 
 a.
 
@@ -211,6 +213,8 @@ b.
 bei Kantonnementen: Stroh zu je 50 Prozent zu Lasten des Bundes und der
 Gemeinde. Nach Verwendung bleibt das Stroh Eigentum der Gemeinde.
 
+Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS
+2000 2978).
 SR 510.30
 
 3
@@ -255,9 +259,10 @@ Fr.
 a.
 
 Einmalige Entschädigung
+
 50.—
 
-b.8
+b.9
 
 für Bereitstellung, Übernahme und Übergabe der Anlage,
 sofern keine Stundenentschädigung nach Buchstabe b
@@ -276,7 +281,7 @@ für die Benützung der Schiessanlage, des Scheiben- und
 Zeigermaterials inkl. Aufziehen von neuen Scheibenbildern,
 Verbrauch an Kleister, Schusslochkleber, Strom usw.
 
-8
+9
 
 4
 
@@ -304,7 +309,7 @@ bei elektronischen Trefferanzeigeanlagen, pro Schuss
 
 2 Der Zeiger- und Sicherungsdienst hat durch die Truppe selbst zu erfolgen.
 
-4. Abschnitt: 9 ...
+4. Abschnitt: 10 ...
 Art. 13
 
 5. Kapitel: Reisen und Transporte
@@ -323,9 +328,8 @@ Art. 15
 Inkonvenienzentschädigung
 (Art. 127 VVA)
 
-1 Für die Inkonvenienzen beim Einsatz von Angehörigen der Sanitätstruppen in Zi-
+1 Für die Inkonvenienzen beim Einsatz von Angehörigen der Sanitätstruppen in Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
 
-vilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
 a.
 
 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch die UG Sanität angeordnet bzw. bewilligt wird;
@@ -340,7 +344,7 @@ Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
 gung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der
 Spitalwäsche und sonstige Nebenauslagen sowie in der Regel die Haftpflichtversicherung inbegriffen.
 
-9
+10
 
 Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
 
@@ -436,7 +440,6 @@ Garageeinrichtungen
 1 Für die Benützung von privaten Garageeinrichtungen werden bezahlt:
 
 a.
-b.
 
 einmalige Benützung von Waschplatz inkl. Schlauchmaterial und
 Wasser
@@ -444,6 +447,8 @@ Zuschlag für:
 – Benützung des Liftes
 – Verwendung einer
 Hochdruckwasserpumpe
+
+b.
 
 Motorrad
 Motorfahrzeug
@@ -464,12 +469,15 @@ Gesamtgewicht
 5.—
 
 –
-–
 
-2.50
 2.50
 
 3.—
+
+–
+
+2.50
+
 3.—
 
 Fr.
@@ -478,13 +486,11 @@ Fr.
 
 Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 von der Truppe nicht entschädigt werden.
-Art. 25
+Art. 2511
 
-Entschädigung für Fahrräder
+11
 
-Das Mietgeld für Fahrräder, die weibliche Angehörige der Armee mit Bewilligung
-des Bundesamtes für Betriebe des Heeres in den Dienst mitnehmen, beträgt
-50 Rappen pro Diensttag.
+Aufgehoben durch Ziff. I der V des VBS vom 22. Nov. 2000 (AS 2000 2978).
 
 7
 
@@ -497,7 +503,7 @@ Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 15. August 198610 über die Verwaltung der Armee
+Die Verordnung des EMD vom 15. August 198612 über die Verwaltung der Armee
 wird aufgehoben.
 Art. 27
 
@@ -505,7 +511,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-10
+12
 
 8
 
