@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/341"
 title: "Verordnung vom 25. April 2001 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes (PKBV 2)"
 short: "PKBV 2"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/341/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-341-20020101-de-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/341/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-341-20020801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Pensionskasse des Bundes
 172.222.034.2
 
 (PKBV 2)
-vom 25. April 2001 (Stand am 2. Oktober 2001)
+vom 25. April 2001 (Stand am 27. August 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 20 des Bundesgesetzes vom 23. Juni 20001
@@ -604,12 +604,11 @@ die versicherte Person stirbt.
 
 vollendeten 62. Altersjahr dem zu diesem Zeitpunkt vorhandenen Altersguthaben,
 multipliziert mit dem Umwandlungssatz gemäss Anhang 3.
-4 Bei Pensionierung vor dem vollendeten 62. Altersjahr wird die auf das Alter 62,
-ohne Berücksichtigung der bis dahin noch fehlenden Altersgutschriften, projizierte
-Altersrente im Zeitpunkt des effektiven Rücktrittes für jeden Monat um 0,3 Prozent
-reduziert. Dabei wird vom versicherten Verdienst im Zeitpunkt der Pensionierung
-ausgegangen. Bei den gemäss Artikel 11 Absatz 3 versicherten Personen ist der
-zwölffache Betrag des durchschnittlichen monatlichen versicherten Verdienstes, berechnet auf höchstens die letzten zwölf Monate, massgebend.
+4 Bei der Pensionierung vor dem 62. Altersjahr wird die Altersrente nach dem
+Umwandlungssatz für das Alter 62 berechnet und für jeden bis zum vollendeten
+62. Altersjahr fehlenden Monat um 0,3 Prozent reduziert. Dabei ist auf das im
+effektiven Rücktrittszeitpunkt vorhandene Altersguthaben abzustellen, aufgezinst bis
+zum Alter 62.14
 5 PUBLICA gewährt der versicherten Person bis zum Zeitpunkt der Pensionierung
 
 die Möglichkeit, die Kürzung gemäss Absatz 4 mit Einmaleinlagen ganz oder teilweise auszukaufen.
@@ -618,7 +617,12 @@ weiter, so kann die Altersrente auf schriftlichen Antrag der versicherten Person
 Person die Altersrente aufgrund des dannzumal verzinslich angesammelten Altersguthabens und des entsprechenden Umwandlungssatzes bestimmt. Für die Zeit nach
 dem Alter 65 werden keine Altersgutschriften vorgenommen.
 
+14
+
 10
+
+Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002
+2669).
 
 Versicherung im Ergänzungsplan der Pensionskasse
 
@@ -1288,7 +1292,7 @@ Zeitlicher Geltungsbereich des Ergänzungsplanes
 
 1 Die Bestimmungen dieser Verordnung gelten für die von der Einlegerkasse gemäss
 
-der Verordnung vom 24. August 199414 über die Pensionskasse des Bundes zu
+der Verordnung vom 24. August 199415 über die Pensionskasse des Bundes zu
 PUBLICA übertretenden versicherten Personen ab Übertrittsdatum.
 2 Liegt der Beginn der Arbeitsunfähigkeit, die zu einer späteren Invalidität nach
 
@@ -1322,7 +1326,7 @@ folgen aufgrund der Bestimmungen dieser Verordnung.
 Art. 64
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-14
+15
 
 22
 
@@ -1336,7 +1340,7 @@ Anhang 1
 (Art. 14 Abs. 2 und 4 sowie 27)
 
 Beiträge, Staffelung nach Alter, Aufteilung zwischen
-Arbeitgeber und versicherter Person15 (in Prozent)
+Arbeitgeber und versicherter Person16 (in Prozent)
 Alter
 
 Altersgutschrift total
@@ -1404,6 +1408,8 @@ Arbeitgeber
 
 0,5
 
+22–34
+
 3,75
 
 3,0
@@ -1455,8 +1461,6 @@ versicherte Person
 
 22–34
 
-22–34
-
 6,75
 
 0
@@ -1487,7 +1491,7 @@ versicherte Person
 
 10,70
 
-15
+16
 
 Die Tabellenwerte sind nach den Grundlagen EVK 2000 berechnet.
 
@@ -1500,7 +1504,7 @@ Bundespersonal
 Anhang 2
 (Art. 16 Abs. 2)
 
-Tabelle für den Einkauf in die vollen Leistungen16 (in Prozent)
+Tabelle für den Einkauf in die vollen Leistungen17 (in Prozent)
 Alter
 
 Altersgutschriften
@@ -1516,6 +1520,7 @@ max.
 Altersguthaben
 
 22
+23
 
 10,500
 
@@ -1526,8 +1531,6 @@ Altersguthaben
 20,000
 
 331,50
-
-23
 
 10,500
 
@@ -1773,7 +1776,7 @@ Altersguthaben
 
 311,50
 
-16
+17
 
 24
 
@@ -1815,7 +1818,7 @@ Bundespersonal
 Anhang 3
 (Art. 28 Abs. 3)
 
-Umwandlungssätze17
+Umwandlungssätze18
 Alter
 
 Umwandlungssatz in Prozent
@@ -1844,7 +1847,7 @@ Umwandlungssatz in Prozent
 
 6,88
 
-17
+18
 
 26
 
@@ -1857,7 +1860,7 @@ Versicherung im Ergänzungsplan der Pensionskasse
 Anhang 4
 (Art. 31 Abs. 3
 
-Tarif für die Rückzahlung der Überbrückungsrente18
+Tarif für die Rückzahlung der Überbrückungsrente19
 Monatliche Kürzung der Altersrente infolge Bezuges einer Überbrückungsrente von
 1000 Franken
 Alter zu Beginn der Auszahlung
@@ -1904,7 +1907,7 @@ Monatliche Altersrente: 3000 Franken
 Überbrückungsrente: 1200 Franken, ausgerichtet von 62–65 Jahren
 Monatliche Kürzung der Altersrente ab Alter 65: Fr. 134.30 = 1200/1000 x 111.90
 
-18
+19
 
 Die Tabellenwerte sind nach den Grundlagen EVK 2000 berechnet.
 
