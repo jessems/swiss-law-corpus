@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/517_517_517"
 title: "Verordnung des UVEK vom 22. Dezember 1997 über Verwaltungsgebühren im Fernmeldebereich"
 lang: "de"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20020401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20020401-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ im Fernmeldebereich
 
 784.106.12
 
-vom 22. Dezember 1997 (Stand am 5. Februar 2002)
+vom 22. Dezember 1997 (Stand am 18. März 2003)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -30,6 +30,7 @@ die Verwaltungsgebühren nach der aufgewendeten Zeit berechnet, so
 beinhaltet der angegebene Stundenansatz denjenigen Vollkostenanteil, welcher dem
 Objekt der Verwaltungsgebühr zugerechnet werden kann; gegebenenfalls sind die
 Kosten der Eidgenössischen Kommunikationskommission (Kommission) sowie diejenigen des Bundesamtes für Kommunikation (Bundesamt), die mit der Frequenzverwaltung in Zusammenhang stehen, eingeschlossen.
+
 2 Die zuständige Behörde erhebt für die Behandlung von Eingaben bei der Gesuch-
 
 stellerin eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem
@@ -37,6 +38,7 @@ für die betreffende Handlung festgelegten Stundenansatz; speziellere Bestimmung
 bleiben vorbehalten. Wird für eine Handlung der zuständigen Behörde keine spezifische Verwaltungsgebühr festgelegt, so erhebt diese die Verwaltungsgebühr nach der
 aufgewendeten Zeit bei einem Stundenansatz, der für eine der betreffenden Handlung entsprechende Handlungsart oder -gruppe gilt.3
 3 Bei geringfügigen Verwaltungsgebühren kann die zuständige Behörde auf deren
+
 Erhebung verzichten.
 
 AS 1998 517
@@ -252,11 +254,11 @@ Verwaltungsgebühren im Fernmeldebereich
 
 das Bundesamt bei der Konzessionärin eine jährliche Verwaltungsgebühr von
 250 Franken pro Basisstation, mindestens aber von 2000 Franken.
+Art. 5
+
 Konzessionen für Mobilfunk und Funkrufdienste15
 
-Art. 5
 1 ...16
-
 2 Für die Erteilung einer Mobilfunkkonzession oder einer Konzession für Funkrufdienste erhebt die Konzessionsbehörde bei der Konzessionsempfängerin eine Verwaltungsgebühr von mindestens 300 Franken, berechnet nach der aufgewendeten
 Zeit bei einem Stundenansatz von 300 Franken.17
 3 Für die Änderung und die Aufhebung der Konzession erhebt die Konzessions-
@@ -283,19 +285,13 @@ Faktor multipliziert.
 6 Für einen Fernmeldedienst mittels eines Digital European Cordless Telecommuni-
 
 cations System (DECT) im Frequenzbereich 1880–1900 mHz beträgt die Verwaltungsgebühr für die Verwaltung und die technische Kontrolle des Frequenzspektrums 100 Franken pro Jahr und Basisstation.20
-Art. 621
 
-Konzessionen für feste Satellitendienste
-
-1 Für die Erteilung einer Konzession für feste Satellitendienste erhebt die Konzes-
-
-sionsbehörde bei der Konzessionsempfängerin eine Verwaltungsgebühr von mindes15
+15
 16
 17
 18
 19
 20
-21
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Aufgehoben durch Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
@@ -304,15 +300,20 @@ Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Fassung gemäss Ziff. I der V des UVEK vom 18. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 386).
-Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 
 5
 
 784.106.12
 
+Art. 621
+
 Fernmeldeverkehr
 
-tens 310 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz
+Konzessionen für feste Satellitendienste
+
+1 Für die Erteilung einer Konzession für feste Satellitendienste erhebt die Konzes-
+
+sionsbehörde bei der Konzessionsempfängerin eine Verwaltungsgebühr von mindestens 310 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz
 von 310 Franken.
 2 Für die Änderung und die Aufhebung der Konzession erhebt die Konzessionsbehörde bei der Konzessionärin eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 290 Franken.
 3 Für die Verwaltung und die technische Kontrolle des Frequenzspektrums und der
@@ -345,17 +346,13 @@ von 290 Franken.
 das Bundesamt bei der Konzessionärin eine jährliche Verwaltungsgebühr von
 110 Franken pro zugeteilten Funkkanal.
 
-Art. 7
-
-Im Versteigerungsverfahren erteilte Konzessionen
-
-Die im Rahmen eines Versteigerungsverfahrens nach Artikel 39 Absatz 3 FMG
-erhobenen Verwaltungsgebühren decken Aufsicht, Änderung und Aufhebung der
+21
 22
 23
 
 6
 
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Eingefügt durch Ziff. I der V des UVEK vom 18. Dez. 1998 (AS 1999 386).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Eingefügt durch Ziff. I der V des UVEK vom 18. Dez. 1998 (AS 1999 386).
@@ -363,8 +360,14 @@ Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 
 Verwaltungsgebühren im Fernmeldebereich
 
+Art. 7
+
 784.106.12
 
+Im Versteigerungsverfahren erteilte Konzessionen
+
+Die im Rahmen eines Versteigerungsverfahrens nach Artikel 39 Absatz 3 FMG
+erhobenen Verwaltungsgebühren decken Aufsicht, Änderung und Aufhebung der
 Konzession und Verwaltung und technische Kontrolle des Frequenzspektrums sowie
 der Orbitalpositionen von Satelliten nicht ab.
 Art. 8–924
@@ -413,16 +416,6 @@ a.29 200 Franken für Funkanlagen, die auf Exklusivfrequenzen benützt werden;
 28
 29
 
-b.
-
-150 Franken für Funkanlagen, die auf Gemeinschaftsfrequenzen benützt
-werden sollen;
-
-c.
-
-50 Franken für Funkanlagen, die auf Sammelfrequenzen benützt werden
-sollen.
-
 Aufgehoben durch Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Eingefügt durch Ziff. I der V des UVEK vom 18. Dez. 1998 (AS 1999 386). Aufgehoben
 durch Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
@@ -438,6 +431,16 @@ Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 784.106.12
 
 Fernmeldeverkehr
+
+b.
+
+150 Franken für Funkanlagen, die auf Gemeinschaftsfrequenzen benützt
+werden sollen;
+
+c.
+
+50 Franken für Funkanlagen, die auf Sammelfrequenzen benützt werden
+sollen.
 
 1bis Die Gebühr für die Änderung der Konzession beträgt die Hälfte der in Absatz 1
 
@@ -708,11 +711,12 @@ die Zuteilung einer einzelnen Rufnummer erhebt das Bundesamt bei der
 Gesuchstellerin eine Verwaltungsgebühr von 60 Franken.
 2 Für die Verwaltung einer einzelnen Rufnummer erhebt es bei der Inhaberin eine
 
-jährliche Verwaltungsgebühr von 12 Franken.
+jährliche Verwaltungsgebühr von 12 Franken. Diese Gebühr wird bei einem Verzicht auf die Zuteilung während des laufenden Kalenderjahres nicht anteilsmässig
+zurückerstattet.50
 3 Für den Widerruf einer einzelnen Rufnummer erhebt es bei der Inhaberin eine
-
 Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.
-Art. 2250
+
+Art. 2251
 
 Kurznummern
 
@@ -726,21 +730,23 @@ Verwaltungsgebühr von 1500 Franken.
 
 gebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
 260 Franken.
-
 48
 49
 50
+51
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Eingefügt durch Ziff. I der V des UVEK vom 13. April 2000 (AS 2000 1100).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
+Fassung gemäss Ziff. I der V des UVEK vom 24. Febr. 2003, in Kraft seit 1. April 2003
+(AS 2003 475).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 
 11
 
 784.106.12
 
-Art. 22a51
+Art. 22a52
 
 Fernmeldeverkehr
 
@@ -755,19 +761,19 @@ Verwaltungsgebühr von 750 Franken.
 3 Für den Widerruf eines CS-Codes erhebt es bei der Inhaberin eine Verwaltungs-
 
 gebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
-260 Franken.52
-Art. 2353
+260 Franken.53
+Art. 2354
 
-DNIC54
+DNIC55
 
 1 Für die Zuteilung eines Zehntel-DNIC erhebt das Bundesamt bei der Gesuchstelle-
 
 rin eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem
-Stundenansatz von 260 Franken.55
+Stundenansatz von 260 Franken.56
 2 Für die Verwaltung eines Zehntel-DNIC erhebt es bei der Inhaberin eine jährliche
 Verwaltungsgebühr von 1000 Franken.
 3 Für den Widerruf eines Zehntel-DNIC erhebt es bei der Inhaberin eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
-260 Franken.56
+260 Franken.57
 
 Art. 24
 
@@ -776,20 +782,20 @@ ADMD-Namen
 1 Für die Zuteilung eines ADMD-Namens erhebt das Bundesamt bei der Gesuch-
 
 stellerin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der
-aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.57
+aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.58
 2 Für die Verwaltung eines ADMD-Namens erhebt es bei der Inhaberin eine jährliche Verwaltungsgebühr von 500 Franken.
 3 Für den Widerruf eines ADMD-Namens erhebt es bei der Inhaberin eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
-260 Franken.58
+260 Franken.59
 
-51
 52
 53
 54
-
 55
+
 56
 57
 58
+59
 
 12
 
@@ -817,41 +823,41 @@ PRMD-Namen
 1 Für die Zuteilung eines PRMD-Namens erhebt das Bundesamt bei der Gesuch-
 
 stellerin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der
-aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.59
+aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.60
 2 Für die Verwaltung eines PRMD-Namens erhebt es bei der Inhaberin eine jährliche Verwaltungsgebühr von 100 Franken.
 3 Für den Widerruf eines PRMD-Namens erhebt es bei der Inhaberin eine Verwal-
 
 tungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
-260 Franken.60
+260 Franken.61
 Art. 26
 
 RDN-Namen
 
 1 Für die Zuteilung eines RDN-Namens erhebt das Bundesamt bei der Gesuchstelle-
 
-rin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.61
+rin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.62
 2 Für die Verwaltung eines RDN-Namens erhebt es bei der Inhaberin eine jährliche
 
 Verwaltungsgebühr von 100 Franken.
 3 Für den Widerruf eines RDN-Namens erhebt es bei der Inhaberin eine Verwal-
 
 tungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
-260 Franken.62
+260 Franken.63
 Art. 27
 
 NSAP-Adressen
 
 1 Für die Zuteilung einer NSAP-Adresse erhebt das Bundesamt bei der Gesuchstel-
 
-lerin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.63
+lerin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.64
 2 Für die Verwaltung einer NSAP-Adresse erhebt es bei der Inhaberin eine jährliche
 
 Verwaltungsgebühr von 100 Franken.
 3 Für den Widerruf einer NSAP-Adresse erhebt es bei der Inhaberin eine Verwal-
 
 tungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
-260 Franken.64
-Art. 2865
+260 Franken.65
+Art. 2866
 
 ICD
 
@@ -859,13 +865,13 @@ ICD
 
 Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.
 
-59
 60
 61
 62
 63
 64
 65
+66
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
@@ -891,12 +897,12 @@ Objektbezeichner
 1 Für die Zuteilung eines Objektbezeichners erhebt das Bundesamt bei der Gesuch-
 
 stellerin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der
-aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.66
+aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.67
 2 Für die Verwaltung eines Objektbezeichners erhebt es bei der Inhaberin eine jährliche Verwaltungsgebühr von 100 Franken.
 3 Für den Widerruf eines Objektbezeichners erhebt es bei der Inhaberin eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz
-von 260 Franken.67
+von 260 Franken.68
 
-Art. 3068
+Art. 3069
 
 IIN
 
@@ -906,7 +912,7 @@ Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten 
 2 Für den Widerruf einer IIN erhebt es bei der Inhaberin eine Verwaltungsgebühr,
 
 berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.
-Art. 3169
+Art. 3170
 
 ISPC
 
@@ -925,14 +931,14 @@ NSPC
 
 1 Für die Zuteilung eines NSPC erhebt das Bundesamt bei der Gesuchstellerin eine
 
-Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.70
+Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.71
 2 Für die Verwaltung eines NSPC erhebt es bei der Inhaberin eine jährliche Verwaltungsgebühr von 100 Franken.
 
-66
 67
 68
 69
 70
+71
 
 14
 
@@ -948,26 +954,26 @@ Verwaltungsgebühren im Fernmeldebereich
 
 3 Für den Widerruf eines NSPC erhebt es bei der Inhaberin eine Verwaltungsgebühr,
 
-berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.71
-Art. 32a72
+berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.72
+Art. 32a73
 
 MNC
 
 1 Für die Zuteilung eines MNC erhebt das Bundesamt bei der Gesuchstellerin eine
 
-Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.73
+Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.74
 2 Für die Verwaltung eines MNC erhebt es bei der Inhaberin eine jährliche Verwaltungsgebühr von 100 Franken.
 3 Für den Widerruf eines MNC erhebt es bei der Inhaberin eine Verwaltungsgebühr,
 
-berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.74
-Art. 32b75
+berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.75
+Art. 32b76
 
 CUG Interlock Code
 
 1 Für die Zuteilung eines Sechzehntel-CUG Interlock Codes erhebt das Bundesamt
 
 bei der Gesuchstellerin eine Verwaltungsgebühr von mindestens 520 Franken,
-berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.76
+berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.77
 2 Für die Verwaltung eines Sechzehntel-CUG Interlock Codes erhebt es bei der
 
 Inhaberin eine jährliche Verwaltungsgebühr von 100 Franken.
@@ -975,8 +981,8 @@ Inhaberin eine jährliche Verwaltungsgebühr von 100 Franken.
 
 den Widerruf eines Sechzehntel-CUG Interlock Codes erhebt es bei der
 Inhaberin eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei
-einem Stundenansatz von 260 Franken.77
-Art. 32c78
+einem Stundenansatz von 260 Franken.78
+Art. 32c79
 
 T-MNC
 
@@ -991,7 +997,6 @@ waltungsgebühr von 100 Franken.
 gebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
 260 Franken.
 
-71
 72
 73
 74
@@ -999,6 +1004,7 @@ gebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
 76
 77
 78
+79
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Eingefügt durch Ziff. I der V des UVEK vom 18. Dez. 1998, in Kraft seit 1. Febr. 1999
@@ -1016,7 +1022,7 @@ Eingefügt durch Ziff. I der V des UVEK vom 20. Aug. 2001, in Kraft seit
 
 784.106.12
 
-Art. 32d79
+Art. 32d80
 
 Fernmeldeverkehr
 
@@ -1059,10 +1065,10 @@ Herstellercode
 
 1 Für die Zuteilung eines Herstellercodes erhebt das Bundesamt bei der Gesuchstel-
 
-lerin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.80
+lerin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.81
 
-79
 80
+81
 
 16
 
@@ -1080,23 +1086,23 @@ Verwaltungsgebühr von 100 Franken.
 3 Für den Widerruf eines Herstellercodes erhebt es bei der Inhaberin eine Verwal-
 
 tungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von
-260 Franken.81
-Art. 3482
+260 Franken.82
+Art. 3483
 
 Unternehmercode
 
 1 Für die Zuteilung eines Unternehmercodes erhebt das Bundesamt bei der Gesuch-
 
 stellerin eine Verwaltungsgebühr von mindestens 520 Franken, berechnet nach der
-aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.83
+aufgewendeten Zeit bei einem Stundenansatz von 260 Franken.84
 2 Für die Verwaltung eines Unternehmercodes erhebt es bei der Inhaberin eine jährliche Verwaltungsgebühr von 100 Franken.
 3 Für den Widerruf eines Unternehmercodes erhebt es bei der Inhaberin eine Ver-
 
 waltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz
-von 260 Franken.84
+von 260 Franken.85
 
 5. Kapitel: Fernmeldeanlagen
-Art. 3585
+Art. 3586
 
 Zulassung von Fernmeldeanlagen
 
@@ -1110,19 +1116,19 @@ eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stunden
 3 Für den Widerruf der Zulassung einer Fernmeldeanlage erhebt es bei der Inhaberin
 
 eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 240 Franken.
-Art. 3686
+Art. 3687
 
 Meldung von Funkanlagen
 
 Für die Meldung einer Funkanlage erhebt das Bundesamt bei der meldenden Person
 eine Verwaltungsgebühr von mindestens 120 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 240 Franken.
 
-81
 82
 83
 84
 85
 86
+87
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Fassung gemäss Ziff. I der V des UVEK vom 13. April 2000 (AS 2000 1100).
@@ -1143,50 +1149,46 @@ Fernmeldeverkehr
 
 Für die Änderung der Kennzeichnung zugelassener Fernmeldeanlagen erhebt das
 Bundesamt bei der Zulassungsinhaberin eine Verwaltungsgebühr von 250 Franken.
-Art. 3887
+Art. 3888
 
 Versuchsbewilligung
 
 Für die Bewilligung zum Erstellen und Betreiben einer leitungsgebundenen Anlage
 zu technischen Versuchszwecken erhebt das Bundesamt bei der Gesuchstellerin eine
 Verwaltungsgebühr von mindestens 120 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 240 Franken.
-Art. 3988
+Art. 3989
 
 Meldung von Fachmessen
 
 Für die Erfassung der Meldung einer Fachmesse, an der leitungsgebundene Fernmeldeendeinrichtungen Gegenstand von Vorführungen sind, erhebt das Bundesamt
 beim Veranstalter oder bei der Veranstalterin der Fachmesse eine Verwaltungsgebühr von mindestens 120 Franken, berechnet nach der aufgewendeten Zeit bei einem
 Stundenansatz von 240 Franken.
-Art. 4089
+Art. 4090
 
 Expertise zur Konformität von Fernmeldeanlagen
 
 Für eine Expertise zur Konformität einer Fernmeldeanlage erhebt das Bundesamt bei
 der Gesuchstellerin eine Verwaltungsgebühr von mindestens 480 Franken, berechnet
 nach der aufgewendeten Zeit bei einem Stundenansatz von 240 Franken.
-Art. 4190
+Art. 4191
 
 Nachträgliche Kontrolle
 
 1 Wird bei der nachträglichen Kontrolle festgestellt, dass die Fernmeldeanlage den
 
-Vorschriften nach Artikel 3b, 5, 5a und 26 FAV nicht entspricht, so erhebt das Bundesamt bei der kontrollierten Person eine Verwaltungsgebühr von mindestens
-240 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz
-von 240 Franken.
+Vorschriften nach Artikel 3b, 5, 5a und 26 der V vom 6. Oktober 1997 über
+Fernmeldeanlagen92 nicht entspricht, so erhebt das Bundesamt bei der kontrollierten
+Person eine Verwaltungsgebühr von mindestens 240 Franken, berechnet nach der
+aufgewendeten Zeit bei einem Stundenansatz von 240 Franken.
 2 Wird bei der nachträglichen Kontrolle festgestellt, dass die Fernmeldeanlage nicht
 konform ist, so erhebt es bei der kontrollierten Person für die Prüfung der Konformität und die Entscheidung über die Nichtkonformität eine Verwaltungsgebühr von
 mindestens 480 Franken, berechnet nach der aufgewendeten Zeit bei einem Stundenansatz von 240 Franken, Artikel 45b bleibt vorbehalten.
 
-Art. 4291
-
-Verfügung im Hinblick auf die Störungsbehebung
-
-Für eine Verfügung im Hinblick auf das Beheben von Störungen des Fernmeldeverkehrs und des Rundfunks erhebt das Bundesamt bei der Betreiberin oder dem
-Betreiber der Fernmeldeanlage, die für die Störung verantwortlich ist, eine Verwal87
 88
 89
 90
 91
+92
 
 18
 
@@ -1194,22 +1196,28 @@ Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
-Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
+[AS 1997 2853, 1999 370, 2000 1058 3012. AS 2002 2086 Art. 32]. Siehe heute die V
+vom 14. Juni 2002 (SR 784.101.2).
 
 Verwaltungsgebühren im Fernmeldebereich
 
+Art. 4293
+
 784.106.12
 
-tungsgebühr von mindestens 560 Franken, berechnet nach der aufgewendeten Zeit
+Verfügung im Hinblick auf die Störungsbehebung
+
+Für eine Verfügung im Hinblick auf das Beheben von Störungen des Fernmeldeverkehrs und des Rundfunks erhebt das Bundesamt bei der Betreiberin oder dem
+Betreiber der Fernmeldeanlage, die für die Störung verantwortlich ist, eine Verwaltungsgebühr von mindestens 560 Franken, berechnet nach der aufgewendeten Zeit
 bei einem Stundenansatz von 280 Franken.
-Art. 4392
+Art. 4394
 
 Teilnahme an der Begutachtung bei der Akkreditierung
 
 Für die Gutachtertätigkeiten im Rahmen der Akkreditierung erhebt das Bundesamt
 bei der Schweizerischen Akkreditierungsstelle eine Verwaltungsgebühr, berechnet
 nach der aufgewendeten Zeit bei einem Stundenansatz von 240 Franken.
-Art. 4493
+Art. 4495
 
 Festlegung der wesentlichen Funktestreihen
 
@@ -1217,13 +1225,13 @@ Für die Festlegung der im Rahmen des Verfahrens interne Fertigungskontrolle und
 spezifische Geräteprüfungen als wesentlich geltenden Funktestreihen erhebt das
 Bundesamt bei der Gesuchstellerin eine Verwaltungsgebühr, berechnet nach der
 aufgewendeten Zeit bei einem Stundenansatz von 240 Franken.
-Art. 44a94
+Art. 44a96
 
 Prüfen der Konstruktionsunterlagen
 
 Für das Prüfen der Konstruktionsunterlagen erhebt das Bundesamt bei der Gesuchstellerin eine Verwaltungsgebühr, berechnet nach der aufgewendeten Zeit bei einem
 Stundenansatz von 240 Franken.
-Art. 4595
+Art. 4597
 
 Bescheinigung für die umfassende Qualitätssicherung
 
@@ -1231,8 +1239,8 @@ Für das Ausstellen einer Bescheinigung für die umfassende Qualitätssicherung
 erhebt das Bundesamt bei der Gesuchstellerin eine Verwaltungsgebühr, berechnet
 nach der aufgewendeten Zeit bei einem Stundenansatz von 240 Franken.
 
-5a. Kapitel:96 Auskünfte und weitere Verwaltungshandlungen
-Art. 45a97
+5a. Kapitel:98 Auskünfte und weitere Verwaltungshandlungen
+Art. 45a99
 
 Auskünfte und weitere Dienstleistungen des Bundesamtes
 
@@ -1240,12 +1248,28 @@ Auskünfte und weitere Dienstleistungen des Bundesamtes
 
 Zeit bei einem Stundenansatz von 220 Franken, erheben für:
 
-92
 93
 94
 95
 96
 97
+98
+99
+
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
+Eingefügt durch Ziff. I der V des UVEK vom 13. April 2000 (AS 2000 1100). Fassung
+gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
+Eingefügt durch Ziff. I der V des UVEK vom 13. April 2000 (AS 2000 1100).
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
+
+19
+
+784.106.12
+
+Fernmeldeverkehr
 
 a.
 
@@ -1260,21 +1284,7 @@ c.
 
 die Bereitstellung und Wiedergabe von statistischen Ergebnissen;
 
-Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
-Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
-Eingefügt durch Ziff. I der V des UVEK vom 13. April 2000 (AS 2000 1100). Fassung
-gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
-Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
-Eingefügt durch Ziff. I der V des UVEK vom 13. April 2000 (AS 2000 1100).
-Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
-
-19
-
-784.106.12
-
 d.
-
-Fernmeldeverkehr
 
 weitere Verwaltungshandlungen, insbesondere betreffend die Einsichtnahme
 in Dokumente, die Auskunftspflicht im Sinne von Artikel 13 FMG sowie die
@@ -1289,7 +1299,7 @@ solidarisch.
 
 bezahlen keine Verwaltungsgebühren nach Absatz 1, wenn die Dienstleistung zur
 eigenen Verwendung bestimmt ist.
-Art. 45b98
+Art. 45b100
 
 Verwaltungsmassnahmen und -sanktionen
 
@@ -1305,18 +1315,18 @@ Vollzug und Delegation
 1 Das Bundesamt ist mit dem Vollzug dieser Verordnung beauftragt.
 2 Es legt die Gebühren fest für:
 
-98
-99
+100
+101
 
 a.
 
-die Einsicht in die Vereinbarungen und Entscheide im Bereich Interkonnektion (Art. 42 Abs. 2 der V vom 6. Okt. 199799 über Fernmeldedienste);
+die Einsicht in die Vereinbarungen und Entscheide im Bereich Interkonnektion (Art. 42 Abs. 2 der V vom 6. Okt. 1997101 über Fernmeldedienste);
 
 b.
 
 die Nachforschungskosten im Hinblick auf das Aufdecken der Ursache von
 Störungen des Fernmeldeverkehrs und des Rundfunks (Art. 16 Abs. 2
-FKV100);
+FKV102);
 
 c.
 
@@ -1325,30 +1335,30 @@ die Funkerprüfungen;
 d.
 
 die Kosten, die entstehen, wenn die Konzessionärin die für die Gebührenberechnung erforderlichen Angaben nicht zustellt (Art. 3 Abs. 2 der V vom
-6. Okt. 1997101 über Gebühren im Fernmeldebereich);
-
-e.
-
-die Abgabe von Drucksachen, wie technischen und administrativen Vorschriften, Listen von Fernmeldeanlagen oder Amateurfunkverzeichnis
-(Art. 31 Abs. 1 FKV).
+6. Okt. 1997103 über Gebühren im Fernmeldebereich);
 
 Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2000 (AS 2000 3036).
 [AS 1997 2833, 2000 1044. AS 2001 2759 art. 83]. Siehe heute die V vom 31. Okt. 2001
 (SR 784.101.1).
-100 SR 784.102.1
-101 SR 784.106
+102 SR 784.102.1
+103 SR 784.106
 
 20
 
 Verwaltungsgebühren im Fernmeldebereich
 
-Art. 47
+e.
 
 784.106.12
 
+die Abgabe von Drucksachen, wie technischen und administrativen Vorschriften, Listen von Fernmeldeanlagen oder Amateurfunkverzeichnis
+(Art. 31 Abs. 1 FKV).
+
+Art. 47
+
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVED vom 17. September 1993102 über Teilnehmeranlagen
+Die Verordnung des EVED vom 17. September 1993104 über Teilnehmeranlagen
 wird aufgehoben.
 Art. 48
 
@@ -1362,7 +1372,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-102
+104
 
 [AS 1993 2796, 1995 5504]
 
