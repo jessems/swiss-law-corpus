@@ -1,0 +1,206 @@
+---
+jurisdiction: "VS"
+number: "172.432"
+title: "Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Strassen- und Flussbau festlegt"
+lang: "fr"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/95466/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/18879"
+format: "pdf"
+---
+
+172.432
+-1-
+
+Règlement
+fixant les indemnités diverses et de déplacement
+à verser au personnel ouvrier et aux cantonniers du
+Service des routes et des cours d’eau
+du 17 décembre 1997
+
+Le Conseil d’Etat du canton du Valais
+vu les articles 25 et 26 de la loi du 12 novembre 1982 fixant le traitement des
+fonctionnaires et employés de l’Etat du Valais;
+sur la proposition des Départements des transports, de l’équipement et de
+l’environnement et des finances et de l’économie,
+arrête:
+
+Article premier But des indemnités
+Les indemnités prévues par le présent règlement ont pour but de dédommager
+le personnel ouvrier et cantonnier des dépenses supplémentaires occasionnées
+par l’exécution de sa tâche en dehors du lieu de rassemblement (centre
+d’entretien et cantonnement) qui est en règle générale considéré comme lieu
+habituel de travail.
+Art. 21,2
+Déplacements ouvriers et cantonniers
+1
+Abrogé.
+2
+Les courses de service exceptionnelles, effectuées avec un véhicule privé sont
+indemnisées conformément à l’annexe du règlement du 9 septembre 1987 fixant
+les indemnités à verser aux fonctionnaires pour leurs déplacements de service
+et pour l’utilisation d’un véhicule à moteur privé (règlement sur les indemnités
+de déplacements).
+3
+L’ouvrier qui ne peut rentrer chez lui chaque soir a droit au remboursement
+des frais de déplacement du domicile au centre d’entretien et du centre au domicile une fois par semaine.
+4
+Pour le surplus, les indemnités de déplacements pour les jours de travail sont
+réglées conformément aux normes suivantes:
+Personnel ouvrier occupé sur les chantiers:
+Les déplacements du centre d’entretien aux chantiers seront effectués au
+moyen de véhicules de service. Lorsqu’un véhicule privé transporte d’autres
+ouvriers, le propriétaire a droit aux indemnités kilométriques fixées à l’annexe
+du règlement sur les indemnités de déplacements du 9 septembre 1987. Les
+passagers n’ont droit à aucune indemnité.
+
+172.432
+-25
+
+L’ouvrier de chantier travaillant occasionnellement au centre d’entretien, pendant la période où le chantier est fermé, est assimilé, quant aux indemnités de
+déplacement, aux ouvriers du centre.
+6
+En principe, le cantonnier n’a pas droit à une indemnité de déplacement lorsqu’il travaille dans son cantonnement.
+7
+Une indemnité de cantonnement forfaitaire de 140 francs par mois est allouée
+aux cantonniers ne disposant pas de véhicule de service. Pour les cantonniers
+travaillant à temps partiel, l’indemnité de cantonnement forfaitaire sera calculée en fonction du taux d’activité du cantonnier.
+8
+Si pour des courses exceptionnelles à l’extérieur de son cantonnement, le cantonnier doit utiliser son véhicule privé, il a droit aux indemnités kilométriques
+fixées à l’annexe du règlement sur les indemnités de déplacements du 9 septembre 1987 pour autant qu’aucun véhicule de service ne soit disponible.
+Art. 3
+Indemnités de repas et de logement
+Les indemnités aux ouvriers pour les jours de travail sont réglées conformément aux normes suivantes:
+1. Chantiers
+Les responsables décideront, d’entente avec le chef de service, selon
+l’éloignement du chantier au lieu habituel de travail, quand les ouvriers ont
+droit aux indemnités de repas et de découcher.
+2. Centres d’entretiens
+a) L’ouvrier travaillant régulièrement au centre d’entretien ne reçoit aucune
+indemnité de repas et de découcher, le centre étant considéré comme lieu
+habituel de travail.
+b) L’ouvrier travaillant régulièrement au centre d’entretien, déplacé pour des
+raisons de service sur un chantier, a droit aux indemnités de repas et de découcher.
+c) Pour des raisons exceptionnelles, l’ouvrier peut être logé gratuitement au
+centre d’entretien.
+d) L’ouvrier travaillant occasionnellement au centre d’entretien pendant la
+période où le chantier est fermé, est assimilé, quant aux indemnités de repas
+et de découcher, aux ouvriers réguliers du centre.
+3. Cantonnements
+En principe, le cantonnier n’a pas droit à une indemnité de repas dans son
+cantonnement.
+En dehors de son cantonnement, le cantonnier a droit aux indemnités de repas
+fixées à l’annexe du règlement sur les indemnités de déplacements du 9 septembre 1987.
+Art. 4
+Heures supplémentaires et travail de nuit
+1
+Les heures supplémentaires excédant la durée réglementaire de travail et effectuées entre 6 h et 20 h y compris le samedi jusqu’à 18 h, sont compensées en
+congé, à raison de 100 pour cent.
+2
+Le travail de nuit, de 20 h à 6 h, du samedi dès 18 h, du dimanche ou des jours
+fériés est compensé, en congé, à raison de 125 pour cent.
+
+172.432
+-3Art. 52,3
+Permanence et service de piquet
+1
+La permanence peut s’assurer depuis le lieu de travail ou, lorsque la situation
+le permet, depuis le domicile du responsable.
+2
+Le service de piquet oblige l’ouvrier à se tenir à disposition, en dehors de
+l’horaire normal de travail, de manière à ce qu’il soit immédiatement en service
+en cas de nécessité.
+3
+Le service de permanence ou de piquet peut être:
+1. un service de présence
+L’ouvrier doit se trouver au lieu de travail ou dans un local de repos déterminé.
+Le temps d’intervention est considéré comme temps de travail et compensé, en congé, à raison de 100 pour cent.
+L’indemnité est fixée à six francs par heure.
+2. un service d’attente
+L’ouvrier doit se tenir à disposition, à son domicile ou aux environs et doit
+être atteignable.
+Le temps de déplacement et d’intervention est compensé, en congé, à raison
+de 125 pour cent.
+L’indemnité est fixée à 1,25 franc par heure. Cette indemnité tombe en cas
+d’intervention.
+4
+Pour les cantonniers, lorsque la situation l’exige, un service d’attente ou de
+surveillance à domicile est organisé par secteur et planifié par le voyer
+d’arrondissement, selon une rotation.
+5
+Une indemnité de piquet forfaitaire de 12,50 francs est versée au cantonnier
+qui assure le service d’attente à domicile, pour une durée de plus de huit heures, la nuit entre 20 heures et 6 heures.
+Une indemnité de service de piquet d'attente de 1,25 franc par heure est versée
+au cantonnier le samedi dès 6 heures, le dimanche, les jours fériés ou chômés
+jusqu'au prochain jour ouvrable à 6 heures.
+6
+Le cumul des compensations horaires et des indemnités prévues à l’article 5
+n’est pas autorisé.
+Art. 6
+Collation de nuit
+Le personnel ouvrier ainsi que les cantonniers occupés à des travaux spéciaux
+(déblaiement des neiges, sablage, salage, éboulement et autres), entre 20 h et
+6 h et en dehors d’un service de piquet, reçoit une indemnité unique et forfaitaire de six francs, pour un minimum de trois heures consécutives de travail.
+Art. 7
+Habillement
+1
+L’Etat fournit gratuitement à l’ouvrier et au cantonnier les habits de travail
+nécessaires à l’accomplissement de sa fonction.
+2
+L’entretien des habits de travail est à la charge des ouvriers et des cantonniers.
+
+172.432
+-4Art. 8
+Décompte
+Le décompte pour les frais de déplacement est établi directement par
+l’intéressé, sur formule spéciale, le dernier jour de chaque mois.
+Art. 9
+Cas non prévus
+1
+Tous les cas non prévus dans le présent règlement seront traités selon les
+dispositions du règlement du 9 septembre 1987 du Conseil d’Etat fixant les
+indemnités à verser aux fonctionnaires pour leurs déplacements de service et
+pour l’utilisation d’un véhicule à moteur (règlement sur les indemnités de déplacements).
+2
+Les cas litigieux seront tranchés par le Conseil d’Etat.
+Art. 10
+Entrée en vigueur
+Le présent règlement entre en vigueur le 1er janvier 1998 et abroge toutes les
+dispositions et décisions qui lui sont contraires, notamment l’arrêté du 9 septembre 1987 fixant les indemnités diverses et de déplacement à verser au personnel ouvrier du service de l’entretien des routes ainsi que la décision du
+Conseil d’Etat du 14 septembre 1988.
+Ainsi arrêté en Conseil d’Etat à Sion, le 17 décembre 1997.
+Le président du Conseil d’Etat: Wilhelm Schnyder
+Le chancelier d’Etat: Henri v. Roten
+Intitulé et modifications
+
+R fixant les indemnités diverses et de
+déplace ment à verser au personnel ou vrier et aux cantonniers du Service des
+routes et des cours d'eau du 17 décembre
+1997
+1
+modification du 7 juillet 1999; a.: art. 2, al. 1
+2
+modification du 14 mars 2001: n.t.: art. 2, 5
+3
+modification du 15 octobre 2003 / 24 novembre 2004: n.t.: art. 5
+a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+
+Publication
+
+Entrée
+en
+vigueur
+
+RO/VS 1998, 277
+
+1.1.1998
+
+RO/VS 1999, 262
+RO/VS 2001, 185
+
+1.7.1999
+1.1.2001
+
+BO No 49/2004
+
+1.1.2005
