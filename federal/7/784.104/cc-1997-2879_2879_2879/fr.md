@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT)"
 short: "ORAT"
 lang: "fr"
-version: "2003-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20030301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20030301-fr-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20030401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -175,11 +175,9 @@ Informations sur les ressources d’adressage
 
 sage qu’il a attribuées, sur leur affectation et sur le nom et l’adresse de leur titulaire.
 Il peut rendre accessible ces informations par procédure d’appel.6
-2 Lorsqu’un usager ayant recouru aux prestations de services du titulaire d’un
-numéro de télékiosque (090x) attribué individuellement parvient à démontrer de
-manière vraisemblable que le titulaire de ce numéro pourrait avoir enfreint le droit
-en vigueur, notamment des dispositions civiles, pénales ou relevant de la concurrence déloyale, ou que le numéro concerné a été d’une autre manière utilisé abusivement, l’office peut, sur demande, révéler l’identité du titulaire.7
+2 Dans le domaine des numéros attribués individuellement, le principe de la publi-
 
+cité ne vaut pas pour la catégorie de numéros 0878.7
 Art. 10
 
 Décisions de l’office
@@ -191,22 +189,22 @@ Révocation
 
 1 L’office peut révoquer l’attribution de ressources d’adressage:
 
+a.
+
 6
 7
 
+si une modification des plans de numérotation ou des prescriptions de gestion des paramètres de communication l’exige;
+
 Phrase introduite par le ch. I de l’O du 31 oct. 2001 (RO 2001 2726).
 Introduit par le ch. I de l’O du 5 avril 2000 (RO 2000 1093). Nouvelle teneur selon
-le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er avril 2002 (RO 2002 273).
+le ch. I de l’O du 19 fév. 2003, en vigueur depuis le 1er avril 2003 (RO 2003 397).
 
 3
 
 784.104
 
-a.
-
 Télécommunications
-
-si une modification des plans de numérotation ou des prescriptions de gestion des paramètres de communication l’exige;
 
 b.8 si le titulaire des ressources d’adressage ne respecte pas le droit applicable,
 en particulier les dispositions de la présente ordonnance, les prescriptions de
