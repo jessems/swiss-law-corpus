@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Concordato intercantonale del 25 novembre 1994/15 marzo 2001 sugli appalti pubblici (CIAP)"
 short: "CIAP"
 lang: "it"
-version: "2003-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030805-it-pdf-a.pdf"
+version: "2003-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20031202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20031202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli appalti pubblici
 172.056.5
 
 (CIAP)
-dei 25 novembre 1994/15 marzo 2001 (Stato 5 agosto 2003)
+dei 25 novembre 1994/15 marzo 2001 (Stato 2 dicembre 2003)
 Conformemente alla decisione dell’Organo intercantonale per gli appalti pubblici (OiAp)
 e con l’approvazione dei membri della Conferenza svizzera dei direttori delle pubbliche
 costruzioni, della pianificazione del territorio e della protezione dell’ambiente (DCPA) del
@@ -27,13 +27,11 @@ Art. 1
 
 Scopo1
 
-1 Il presente concordato disciplina l’apertura reciproca degli
+1 Il presente concordato disciplina l’apertura reciproca degli appalti pubblici da parte
 
-appalti pubblici da
-parte dei Cantoni, dei Comuni e di altri enti preposti a compiti cantonali o comunali.
-Esso coinvolge anche terzi, sempre che questi siano vincolati da accordi internazionali.
+dei Cantoni, dei Comuni e di altri enti preposti a compiti cantonali o comunali. Esso
+coinvolge anche terzi, sempre che questi siano vincolati da accordi internazionali.
 2 Esso intende armonizzare le norme di aggiudicazione cantonali mediante principi
-
 stabiliti di comune accordo, come pure trasporre nel diritto cantonale gli impegni
 derivanti in particolare dal "Government Procurement Agreement" (GPA)2 e
 dall’Accordo tra la Confederazione svizzera e la Comunità europea su alcuni aspetti
@@ -63,8 +61,7 @@ Riserva di altre convenzioni4
 I Cantoni concordatari si riservano il diritto di:
 a.
 
-concludere tra loro altre convenzioni bilaterali o multilaterali al fine di
-estendere il campo di applicazione del presente concordato, o consolidare
+concludere tra loro altre convenzioni bilaterali o multilaterali al fine di estendere il campo di applicazione del presente concordato, o consolidare
 ulteriormente la loro collaborazione in altro modo;
 
 b.
@@ -73,31 +70,30 @@ concludere convenzioni con le regioni confinanti e gli Stati limitrofi.
 
 RU 2003 196
 1
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 2
 RS 0.632.231.422
 3
 RS 0.172.052.68
 4
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 1
 
 172.056.5
+Art. 3
 
-Regolamenti per l’amministrazione
+Regolamenti per l'amministrazione
 
 Esecuzione5
-
-Art. 3
 
 Le autorità competenti di ogni Cantone promulgano le disposizioni di esecuzione,
 che devono essere conformi al concordato.
 
 Sezione 2: ...6
-Organo intercantonale7
-
 Art. 4
+
+Organo intercantonale7
 
 1 L’Organo intercantonale per gli appalti pubblici (OiAp) è costituito dai membri
 
@@ -146,9 +142,12 @@ la designazione di delegati cantonali in organismi nazionali e internazionali,
 nonché l’approvazione di regolamenti.
 
 3 L’Organo intercantonale prende le sue decisioni a maggioranza di tre quarti dei
+
 presenti, purché sia rappresentata almeno la metà dei Cantoni. Ogni Cantone partecipante ha diritto ad un voto, che viene espresso da un membro del competente
 governo cantonale.
-4 L’Organo intercantonale collabora con le Conferenze dei Direttori cantonali
+4 L’Organo
+
+intercantonale collabora con le Conferenze dei Direttori cantonali
 interessate e con la Confederazione.
 
 5
@@ -157,17 +156,17 @@ interessate e con la Confederazione.
 
 2
 
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
-Titolo stralciato dalla decisione dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Titolo stralciato dalla dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
+
+Art. 5
 
 172.056.5
 
 ...8
-
-Art. 5
 
 Sezione 3: Campo d’applicazione
 Art. 5bis
@@ -175,6 +174,7 @@ Art. 5bis
 Delimitazione9
 
 1 Si distingue fra settore dei trattati internazionali e settore non contemplato da
+
 trattati internazionali.
 2 Nel settore dei trattati internazionali, gli impegni derivanti da questi ultimi sono
 
@@ -182,13 +182,13 @@ trasposti nel diritto cantonale.
 3 Nel settore non contemplato da trattati internazionali, le disposizioni cantonali
 
 interne vengono armonizzate.
-Tipi di commesse10
-
 Art. 6
 
-1 Nel settore dei
+Tipi di commesse10
 
-trattati internazionali, il presente concordato è applicabile alle
+1 Nel
+
+settore dei trattati internazionali, il presente concordato è applicabile alle
 commesse definite nei trattati internazionali, in particolare:
 a.
 
@@ -212,11 +212,12 @@ Valori soglia11
 
 1 I valori soglia per il settore dei trattati internazionali figurano nell’allegato 1.
 1bis I valori soglia per il settore non contemplato dai trattati internazionali figurano
-
 nell’allegato 2.
 1ter L’imposta sul valore aggiunto non è considerata nella stima del valore della
+
 commessa.
 2 Nel settore dei trattati internazionali, se per la realizzazione dell’opera edile sono
+
 aggiudicate diverse commesse, fa fede il valore globale dei lavori di sopra e sotto
 struttura. Commesse edili relative al settore dei trattati internazionali, che singolarmente non raggiungono il valore di due milioni di franchi e insieme non superano il
 20 per cento del valore dell’intera opera edile, devono essere aggiudicate almeno
@@ -227,20 +228,19 @@ secondo le disposizioni applicabili al settore non contemplato dai trattati inte
 10
 11
 
-Abrogato dalla decisione dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Abrogato dalla dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 3
 
 172.056.5
+Art. 8
 
-Regolamenti per l’amministrazione
+Regolamenti per l'amministrazione
 
 Committente12
-
-Art. 8
 
 1 Nel settore dei trattati internazionali sottostanno al presente concordato:
 
@@ -278,16 +278,18 @@ oggetti e prestazioni sussidiati per più del 50 per cento dei costi complessivi
 
 3 Le aggiudicazioni, a cui partecipano diversi committenti secondo i capoversi 1 e 2,
 
-sottostanno al diritto del luogo di sede del committente principale. Le aggiudicazioni da parte di un ente comune sottostanno al diritto del luogo di sede dell’ente. Se
-quest’ultimo non ha una sede, è applicabile il diritto del luogo dell’attività principale o dell’esecuzione del lavoro. Rimangono riservati accordi deroganti.
+sottostanno al diritto del luogo di sede del committente principale. Le aggiudicazioni
+da parte di un ente comune sottostanno al diritto del luogo di sede dell’ente. Se
+quest’ultimo non ha una sede, è applicabile il diritto del luogo dell’attività principale
+o dell’esecuzione del lavoro. Rimangono riservati accordi deroganti.
 4 Le aggiudicazioni di commesse di un committente secondo i capoversi 1 e 2, la cui
 
 esecuzione non ha luogo nel territorio giuridico della sua sede, sottostanno al diritto
 del luogo della sede del committente o, a titolo sostitutivo, del luogo dell’attività
 principale.
-Offerenti; reciprocità13
-
 Art. 9
+
+Offerenti; reciprocità13
 
 Il presente concordato è applicabile a offerte di offerenti che hanno sede o domicilio:
 
@@ -302,15 +304,15 @@ in un Cantone concordatario;
 
 b.
 
-in uno Stato che è tenuto in virtù di un trattato internazionale ad applicare
-un regime di appalti pubblici.
+in uno Stato che è tenuto in virtù di un trattato internazionale ad applicare un
+regime di appalti pubblici.
 
 c.
 
 ...
 
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
 
@@ -348,8 +350,8 @@ per la costruzione di infrastrutture belliche e di comando nell’ambito della
 difesa nazionale e dell’esercito.
 
 2 Il committente non è tenuto ad aggiudicare una commessa conformemente alle
-disposizioni del presente concordato:
 
+disposizioni del presente concordato:
 a.
 
 se con ciò sono in pericolo l’ordine pubblico o la sicurezza pubblica;
@@ -369,9 +371,10 @@ Art. 11
 Principi generali
 
 Nell’aggiudicazione delle commesse vengono osservati i seguenti principi:
-a.
 
 14
+
+a.
 
 non discriminazione e parità di trattamento tra gli offerenti;
 
@@ -400,17 +403,16 @@ g.
 
 trattamento confidenziale delle informazioni.
 
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 5
 
 172.056.5
+Art. 12
 
-Regolamenti per l’amministrazione
+Regolamenti per l'amministrazione
 
 Tipi di procedura15
-
-Art. 12
 
 1 Si distinguono i seguenti tipi di procedura:
 
@@ -437,11 +439,11 @@ l’incarico diretto, con cui il committente aggiudica una commessa direttamente
 
 2 ...
 3 Chi indice un concorso di pianificazione o per prestazioni globali, stabilisce la
+
 procedura caso per caso conformemente ai principi del presente concordato. Al
 riguardo, il committente può rinviare in tutto o in parte alle disposizioni pertinenti di
 associazioni specializzate, sempre che simili disposizioni non siano contrarie ai
 principi del presente concordato.
-
 Art. 12bis
 
 Scelta delle procedure16
@@ -451,9 +453,11 @@ Scelta delle procedure16
 scelta, nell’ambito del pubblico concorso o della procedura selettiva. In casi particolari, possono essere aggiudicate mediante incarico diretto conformemente ai
 trattati internazionali.
 2 Le commesse relative al settore non contemplato dai trattati internazionali possono
+
 essere aggiudicate anche nell’ambito di una procedura mediante invito o per incarico
 diretto, tenuto conto dei valori soglia riportati nell’allegato 2.
 3 Nel settore non contemplato dai trattati internazionali, i Cantoni possono fissare
+
 valori soglia più bassi per le procedure. Questo fatto non implica il diritto alla reciprocità.
 
 15
@@ -461,8 +465,8 @@ valori soglia più bassi per le procedure. Questo fatto non implica il diritto a
 
 6
 
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 Appalti pubblici - Conc. intercantonale 2001
 
@@ -553,14 +557,14 @@ c.
 
 la decisione sulla scelta dei partecipanti nella procedura selettiva;
 
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 7
 
 172.056.5
 
-Regolamenti per l’amministrazione
+Regolamenti per l'amministrazione
 
 d.
 
@@ -571,11 +575,15 @@ e.
 l’attribuzione dell’appalto, la relativa revoca o l’interruzione della procedura
 d’aggiudicazione.
 
-2 I ricorsi devono essere inoltrati in forma scritta, debitamente motivati, entro
-10 giorni dalla notifica delle decisioni.
-2bis Le ferie giudiziarie non valgono.
-3 In mancanza di disposizioni d’esecuzione cantonali, il Tribunale federale è competente per i ricorsi relativi all’applicazione del presente concordato.
+2I
 
+ricorsi devono essere inoltrati in forma scritta, debitamente motivati, entro
+10 giorni dalla notifica delle decisioni.
+
+2bis Le ferie giudiziarie non valgono.
+3 In mancanza di disposizioni d’esecuzione cantonali, il Tribunale federale è compe-
+
+tente per i ricorsi relativi all’applicazione del presente concordato.
 Art. 16
 
 Motivi di ricorso
@@ -592,23 +600,26 @@ l’accertamento errato o incompleto di fatti giuridicamente rilevanti.
 
 2 Non può essere addotto il motivo dell’inadeguatezza.
 3 In mancanza di disposizioni d’esecuzione cantonali, possono essere fatte valere
-direttamente le disposizioni del presente concordato.
 
+direttamente le disposizioni del presente concordato.
 Art. 17
 
 Effetto sospensivo
 
 1 Il ricorso non ha effetto sospensivo.
 2 L’istanza di ricorso può, su richiesta o d’ufficio, accordare l’effetto sospensivo
+
 qualora il ricorso appaia sufficientemente motivato e non vi si oppongano interessi
 prevalenti, siano essi pubblici o privati.
 3 Se l’effetto sospensivo viene accordato su richiesta del ricorrente e se ciò può
-causare un notevole pregiudizio, il ricorrente può, entro un termine ragionevole, essere obbligato a prestare garanzie per le spese processuali e per eventuali ripetibili.
+
+causare un notevole pregiudizio, il ricorrente può, entro un termine ragionevole,
+essere obbligato a prestare garanzie per le spese processuali e per eventuali ripetibili.
 Se la garanzia non viene prestata in termine utile, la decisione sull’effetto sospensivo
 decade.
 4 Il ricorrente è tenuto a risarcire il danno derivante dalla concessione dell’effetto
-sospensivo, se ha agito intenzionalmente o con grave negligenza.
 
+sospensivo, se ha agito intenzionalmente o con grave negligenza.
 Art. 18
 
 Decisione
@@ -618,6 +629,7 @@ Decisione
 decisione e decidere essa stessa nel merito oppure può rinviare la decisione, con o
 senza condizioni vincolanti, al committente.
 2 Se il contratto è già stato concluso ed il ricorso è fondato, l’istanza di ricorso
+
 constata il carattere illegale della decisione.
 
 8
@@ -669,20 +681,21 @@ Diritto transitorio
 
 messe a concorso o aggiudicate dopo la sua entrata in vigore.
 2 In caso di recesso, il concordato esplica i suoi effetti per l’aggiudicazione delle
+
 commesse che sono state messe a concorso prima della fine dell’anno civile in cui il
 recesso acquista efficacia.
 
 19
 20
 
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 RS 172.056.4
 
 9
 
 172.056.5
 
-Regolamenti per l’amministrazione
+Regolamenti per l'amministrazione
 
 Al presente concordato hanno aderito i seguenti Cantoni:
 Cantone
@@ -693,6 +706,7 @@ Berna
 Friburgo
 Basilea Città
 Sciaffusa
+Appenzello Esterno
 San Gallo
 Vallese
 
@@ -700,6 +714,7 @@ Vallese
 1 gennaio
 1 gennaio
 15 aprile
+13 novembre
 1 gennaio
 10 luglio
 
@@ -711,11 +726,13 @@ Entrata in vigore
 2003
 2003
 2003
+2003
 
 28 gennaio
 28 gennaio
 28 gennaio
 6 maggio
+2 dicembre
 28 gennaio
 5 agosto
 
@@ -723,14 +740,16 @@ Entrata in vigore
 2003
 2003
 200321
-2003
 200322
+2003
+200323
 
-Allegati23
+Allegati24
 
 21
 22
 23
+24
 
 10
 
@@ -743,8 +762,9 @@ Valori soglia per il settore dei trattati internazionali
 Valori soglia e procedura per il settore non contemplato dai trattati internazionali
 
 RU 2003 939
+RU 2003 4119
 RU 2003 2373
-Nuovo testo giusta la decisione dell’OIAP del 15 mar. 2001.
+Nuovo testo giusta la dec. dell’OIAP del 15 mar. 2001.
 
 172.056.5
 
@@ -756,9 +776,16 @@ Valori soglia per il settore dei trattati internazionali
 a.
 
 Secondo il "Government Procurement Agreement" GPA (Accordo OMC
-relativo agli appalti pubblici)24
+relativo agli appalti pubblici)25
 
 Committente
+
+Cantoni
+Autorità e imprese pubbliche nei
+settori dell’approvvigionamento
+idrico ed energetico, dei trasporti e
+delle telecomunicazioni
+b.
 
 Valore della commessa in CHF
 (valore della commessa in DSP)
@@ -779,9 +806,7 @@ di servizio
 383 000
 (200 000)
 
-Autorità e imprese pubbliche nei
-settori dell’approvvigionamento idrico ed energetico, dei trasporti e delle 9 575 000
-telecomunicazioni
+9 575 000
 (5 000 000)
 
 766 000
@@ -790,12 +815,8 @@ telecomunicazioni
 766 000
 (400 000)
 
-Cantoni
-
-b.
-
 Secondo l’Accordo bilaterale tra la Comunità europea e la Confederazione
-svizzera25, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
+svizzera26, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
 
 Committente
 
@@ -860,8 +881,8 @@ esclusivo nel settore delle telecomunicazioni
 
 Comuni/Distretti
 
-24
 25
+26
 
 RS 0.632.231.422
 RS 0.172.052.68
@@ -870,7 +891,7 @@ RS 0.172.052.68
 
 172.056.5
 
-Regolamenti per l’amministrazione
+Regolamenti per l'amministrazione
 
 Allegato 2
 
