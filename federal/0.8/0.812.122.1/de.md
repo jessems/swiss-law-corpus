@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,18 +20,21 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 29. Juli 2003)
+(Stand am 9. März 2004)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
 des Europäischen Kulturabkommens3 und die anderen Staaten,
 die dieses Übereinkommen unterzeichnen –
-in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um die Ideale und Grundsätze, die ihr gemeinsames Erbe sind, zu wahren und zu fördern und ihren wirtschaftlichen und sozialen Fortschritt zu erleichtern;
+in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um die Ideale und Grundsätze, die ihr
+gemeinsames Erbe sind, zu wahren und zu fördern und ihren wirtschaftlichen und
+sozialen Fortschritt zu erleichtern;
 in dem Bewusstsein, dass Sport für die Erhaltung der Gesundheit, die geistige und
 körperliche Erziehung und die Förderung der internationalen Verständigung eine
 wichtige Rolle spielen soll;
 besorgt über die zunehmende Anwendung von Dopingwirkstoffen und -methoden
-durch Sportler und Sportlerinnen im gesamten Sportbereich und die sich daraus ergebenden Folgen für die Gesundheit der Sportler und die Zukunft des Sports;
+durch Sportler und Sportlerinnen im gesamten Sportbereich und die sich daraus
+ergebenden Folgen für die Gesundheit der Sportler und die Zukunft des Sports;
 im Hinblick darauf, dass dieses Problem die ethischen Grundsätze und erzieherischen Werte gefährdet, die in der Olympischen Charta, in der Internationalen Charta
 der UNESCO4 für Sport und Leibeserziehung und in der Entschliessung (76) 41 des
 Ministerkomitees des Europarats, auch bekannt als die «Europäische Charta des
@@ -44,7 +47,8 @@ Gesundheit derjenigen, die an diesen Sportveranstaltungen teilnehmen;
 
 AS 1993 1238; BBl 1992 II 1345
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1993 1237
 3
@@ -66,19 +70,20 @@ unter Hinweis auf die Entschliessung Nr. 1, die auf der 6. Konferenz in Reykjavi
 angenommen wurde;
 unter Hinweis darauf, dass das Ministerkomitee des Europarats bereits die Entschliessung (67) 12 über Doping von Sportlern, die Empfehlung Nr. R (79) 8 über
 Doping im Sport, die Empfehlung Nr. R (84) 19 über die Europäische Charta gegen
-Doping im Sport und die Empfehlung Nr. R (88) 12 über die Einrichtung nicht angekündigter Dopingkontrollen ausserhalb von Wettkämpfen angenommen hat;
+Doping im Sport und die Empfehlung Nr. R (88) 12 über die Einrichtung nicht
+angekündigter Dopingkontrollen ausserhalb von Wettkämpfen angenommen hat;
 unter Hinweis auf die Empfehlung Nr. 5 über Doping, die von der zweiten von der
 UNESCO veranstalteten Internationalen Konferenz der für den Sport und die Leibeserziehung zuständigen Minister und Leitenden Beamten in Moskau (1988) angenommen wurde;
 jedoch entschlossen, eine weitere und engere Zusammenarbeit zu verfolgen, die darauf gerichtet ist, Doping im Sport zu verringern und endgültig auszumerzen, wobei
 die in diesen Übereinkünften enthaltenen ethischen Werte und praktischen Massnahmen als Grundlage dienen sollen –
 sind wie folgt übereingekommen:
-
 Art. 1
 
 Ziel des Übereinkommens
 
 Die Vertragsparteien verpflichten sich, im Hinblick auf die Verringerung und
-schliesslich die endgültige Ausmerzung des Dopings im Sport innerhalb der Grenzen ihrer jeweiligen verfassungsrechtlichen Bestimmungen die für die Anwendung
+schliesslich die endgültige Ausmerzung des Dopings im Sport innerhalb der Grenzen
+ihrer jeweiligen verfassungsrechtlichen Bestimmungen die für die Anwendung
 dieses Übereinkommens notwendigen Massnahmen zu ergreifen.
 Art. 2
 
@@ -120,7 +125,8 @@ Innerstaatliche Koordinierung
 und anderer staatlicher Stellen, die sich mit der Bekämpfung des Dopings im Sport
 befassen, aufeinander ab.
 (2) Sie sorgen dafür, dass dieses Übereinkommen praktische Anwendung findet
-und insbesondere die Vorschriften des Artikels 7 eingehalten werden, indem sie gegebenenfalls eine zu diesem Zweck bezeichnete staatliche oder nichtstaatliche, für
+und insbesondere die Vorschriften des Artikels 7 eingehalten werden, indem sie
+gegebenenfalls eine zu diesem Zweck bezeichnete staatliche oder nichtstaatliche, für
 den Sport zuständige Stelle oder eine Sportorganisation mit der Durchführung einiger Bestimmungen des Übereinkommens betrauen.
 Art. 4
 
@@ -138,8 +144,8 @@ a)
 
 ihre Sportorganisationen bei der Finanzierung von Dopingkontrollen und
 -analysen entweder durch unmittelbare Fördermittel oder Zuschüsse oder
-durch Anrechnung der Kosten solcher Kontrollen und Analysen bei der
-Festlegung der gesamten Fördermittel oder Zuschüsse, die diesen Organisationen zukommen sollen, unterstützen;
+durch Anrechnung der Kosten solcher Kontrollen und Analysen bei der Festlegung der gesamten Fördermittel oder Zuschüsse, die diesen Organisationen
+zukommen sollen, unterstützen;
 
 b)
 
@@ -149,8 +155,7 @@ sind, für die Dauer des Ausschlusses zu versagen;
 
 c)
 
-die Durchführung von Dopingkontrollen durch ihre nationalen Sportorganisationen, die von den betreffenden internationalen Sportorganisationen sowohl während als auch ausserhalb der Wettkämpfe gefordert werden, fördern
-und, soweit angebracht, erleichtern;
+die Durchführung von Dopingkontrollen durch ihre nationalen Sportorganisationen, die von den betreffenden internationalen Sportorganisationen sowohl während als auch ausserhalb der Wettkämpfe gefordert werden, fördern und, soweit angebracht, erleichtern;
 
 d)
 
@@ -174,7 +179,8 @@ a)
 
 in ihrem Hoheitsgebiet mindestens ein Dopingkontrollaboratorium einzurichten oder dessen Einrichtung zu erleichtern, das geeignet ist, nach den
 Kriterien anerkannt zu werden, die von den betreffenden internationalen
-Sportorganisationen angenommen und von der beobachtenden Begleitgruppe nach Artikel 11 Absatz 1 Buchstabe b bestätigt wurden, oder
+Sportorganisationen angenommen und von der beobachtenden Begleitgruppe
+nach Artikel 11 Absatz 1 Buchstabe b bestätigt wurden, oder
 
 b)
 
@@ -258,8 +264,8 @@ gegen ergangene Urteile gegeben sein;
 e)
 
 Verfahren zur Verhängung wirksamer Strafen für Verantwortliche, Ärzte,
-Tierärzte, Betreuer, Physiotherapeuten und für andere Personen, die für
-Verletzungen der Vorschriften gegen Doping durch Sportler und Sportlerinnen verantwortlich oder daran beteiligt sind;
+Tierärzte, Betreuer, Physiotherapeuten und für andere Personen, die für Verletzungen der Vorschriften gegen Doping durch Sportler und Sportlerinnen
+verantwortlich oder daran beteiligt sind;
 
 f)
 
@@ -277,13 +283,15 @@ Weise durchzuführen, und die Personen, die einem Test oder einem Wiederholungst
 b)
 
 Vereinbarungen mit Sportorganisationen anderer Länder zu treffen, wonach
-es erlaubt ist, die in einem andern Land trainierenden Sportler und Sportlerinnen einem Test durch eine ordnungsgemäss befugte Dopingkontrollgruppe jenes Landes unterziehen zu lassen;
+es erlaubt ist, die in einem andern Land trainierenden Sportler und Sport-
+
 5
 
 0.812.122.1
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+lerinnen einem Test durch eine ordnungsgemäss befugte Dopingkontrollgruppe jenes Landes unterziehen zu lassen;
 c)
 
 die Vorschriften über die Berechtigung zur Teilnahme an Sportveranstaltungen zu klären und aufeinander abzustimmen, darunter auch die Kriterien gegen Doping;
@@ -323,9 +331,8 @@ eingerichteten oder betriebenen Dopingkontrollaboratorien zu fördern;
 
 c)
 
-die zweiseitige und mehrseitige Zusammenarbeit zwischen ihren zuständigen
-Stellen, Behörden und Organisationen in die Wege zu leiten, um auch auf
-internationaler Ebene die in Artikel 4 Absatz 1 genannten Ziele zu erreichen.
+die zweiseitige und mehrseitige Zusammenarbeit zwischen ihren zuständigen Stellen, Behörden und Organisationen in die Wege zu leiten, um auch
+auf internationaler Ebene die in Artikel 4 Absatz 1 genannten Ziele zu erreichen.
 
 (3) Die Vertragsparteien, die über die nach Artikel 5 eingerichteten oder betriebenen Laboratorien verfügen, verpflichten sich, anderen Vertragsparteien behilflich zu
 sein, die für die Einrichtung eigener Laboratorien notwendigen Erfahrungen, Kenntnisse und Techniken zu erwerben.
@@ -336,17 +343,18 @@ Weitergabe von Informationen
 Jede Vertragspartei übermittelt dem Generalsekretär des Europarats in einer der
 Amtssprachen des Europarats alle einschlägigen Informationen über gesetzgeberische und sonstige Massnahmen, die sie ergriffen hat, um den Bestimmungen dieses
 Übereinkommens gerecht zu werden.
-Art. 10
 
-Beobachtende Begleitgruppe
-
-(1) Für die Zwecke dieses Übereinkommens wird hiermit eine beobachtende Begleitgruppe eingesetzt.
 6
 
 Übereinkommen gegen Doping
 
+Art. 10
+
 0.812.122.1
 
+Beobachtende Begleitgruppe
+
+(1) Für die Zwecke dieses Übereinkommens wird hiermit eine beobachtende Begleitgruppe eingesetzt.
 (2) Jede Vertragspartei kann in dieser beobachtenden Begleitgruppe durch einen
 oder mehrere Delegierte vertreten sein. Jede Vertragspartei hat eine Stimme.
 (3) Jeder in Artikel 14 Absatz 1 bezeichnete Staat, der nicht Vertragspartei dieses
@@ -355,7 +363,8 @@ oder mehrere Delegierte vertreten sein. Jede Vertragspartei hat eine Stimme.
 Nichtmitgliedstaat des Europarats, der nicht Vertragspartei dieses Übereinkommens
 ist, sowie jede einschlägige Sportorganisation oder andere Fachorganisation einladen, sich auf einer oder mehreren Sitzungen durch einen Beobachter vertreten zu
 lassen.
-(5) Die beobachtende Begleitgruppe wird vom Generalsekretär einberufen. Ihre erste Sitzung findet so bald wie möglich statt, in jedem Fall innerhalb eines Jahres
+(5) Die beobachtende Begleitgruppe wird vom Generalsekretär einberufen. Ihre
+erste Sitzung findet so bald wie möglich statt, in jedem Fall innerhalb eines Jahres
 nach Inkrafttreten dieses Übereinkommens. Danach tritt sie bei Bedarf auf Veranlassung des Generalsekretärs oder einer Vertragspartei zusammen.
 (6) Die beobachtende Begleitgruppe ist beschlussfähig, wenn die Mehrheit der
 Vertragsparteien auf einer Sitzung vertreten ist.
@@ -386,6 +395,12 @@ e)
 
 geeignete Massnahmen empfehlen, um die betreffenden internationalen Organisationen und die Öffentlichkeit über die im Rahmen dieses Übereinkommens durchgeführten Schritte auf dem laufenden zu halten;
 
+7
+
+0.812.122.1
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
 f)
 
 Empfehlungen an das Ministerkomitee über die Einladung an Nichtmitgliedstaaten des Europarats richten, diesem Übereinkommen beizutreten;
@@ -394,12 +409,6 @@ g)
 
 Vorschläge zur Verbesserung der Wirksamkeit dieses Übereinkommens
 machen.
-
-7
-
-0.812.122.1
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 (2) In Erfüllung ihrer Aufgaben kann die beobachtende Begleitgruppe von sich aus
 Zusammenkünfte von Sachverständigengruppen veranlassen.
@@ -412,11 +421,13 @@ Art. 13
 
 (1) Änderungen der Artikel dieses Übereinkommens können von einer Vertragspartei, dem Ministerkomitee des Europarats oder der beobachtenden Begleitgruppe
 vorgeschlagen werden.
-(2) Jeder Änderungsvorschlag wird vom Generalsekretär des Europarats den in Artikel 14 genannten Staaten und jedem Staat übermittelt, der diesem Übereinkommen
-beigetreten ist oder nach Artikel 16 zum Beitritt eingeladen wurde.
+(2) Jeder Änderungsvorschlag wird vom Generalsekretär des Europarats den in
+Artikel 14 genannten Staaten und jedem Staat übermittelt, der diesem Übereinkommen beigetreten ist oder nach Artikel 16 zum Beitritt eingeladen wurde.
 (3) Jede von einer Vertragspartei oder dem Ministerkomitee vorgeschlagene Änderung wird der beobachtenden Begleitgruppe mindestens zwei Monate vor der
 Sitzung übermittelt, auf der die Änderung geprüft werden soll. Die beobachtende
-Begleitgruppe legt dem Ministerkomitee gegebenenfalls nach Konsultierung der betreffenden Sportorganisationen ihre Stellungnahme zu dem Änderungsvorschlag vor.
+Begleitgruppe legt dem Ministerkomitee gegebenenfalls nach Konsultierung der
+betreffenden Sportorganisationen ihre Stellungnahme zu dem Änderungsvorschlag
+vor.
 (4) Das Ministerkomitee prüft den Änderungsvorschlag und jede von der beobachtenden Begleitgruppe vorgelegte Stellungnahme: es kann die Änderung beschliessen.
 (5) Der Wortlaut jeder vom Ministerkomitee nach Absatz 4 beschlossenen Änderung wird den Vertragsparteien zur Annahme übermittelt.
 (6) Jede nach Absatz 4 beschlossene Änderung tritt am ersten Tag des Monats in
@@ -426,12 +437,19 @@ Vertragsparteien dem Generalsekretär ihre Annahme der Änderung mitgeteilt habe
 Schlussklauseln
 Art. 14
 (1) Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, für andere
-Vertragsstaaten des Europäischen Kulturabkommens5 sowie für Nichtmitgliedstaaten, die an der Ausarbeitung des Übereinkommens beteiligt waren, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
+Vertragsstaaten des Europäischen Kulturabkommens5 sowie für Nichtmitglied-
 
 5
 
 8
 
+SR 0.440.1
+
+Übereinkommen gegen Doping
+
+0.812.122.1
+
+staaten, die an der Ausarbeitung des Übereinkommens beteiligt waren, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
 a)
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
@@ -441,12 +459,6 @@ b)
 
 indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
 unterzeichnen und später ratifizieren, annehmen oder genehmigen.
-
-SR 0.440.1
-
-Übereinkommen gegen Doping
-
-0.812.122.1
 
 (2) Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 Art. 15
@@ -468,9 +480,6 @@ Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen tritt für
 dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
 von einem Monat nach Eingang der Erklärung beim Generalsekretär folgt.
-(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
-darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
-wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 
 6
 
@@ -482,6 +491,9 @@ SR 0.192.030
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
+darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
+wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 Art. 18
 (1) Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
 Generalsekretär des Europarats gerichtete Notifikation kündigen.
@@ -498,8 +510,7 @@ jede Unterzeichnung nach Artikel 14;
 
 b)
 
-jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde nach Artikel 14 oder 16;
+jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde nach Artikel 14 oder 16;
 
 c)
 
@@ -532,22 +543,25 @@ jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-Geschehen zu Strassburg am 16. November 1989 in englischer und französischer
-Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
-im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens8, den Nichtmitgliedstaaten, die an der Ausarbeitung dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
+
 7
-8
 
 10
 
-SR 0.440.1
 SR 0.440.1
 
 Übereinkommen gegen Doping
 
 0.812.122.1
 
+Geschehen zu Strassburg am 16. November 1989 in englischer und französischer
+Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
+im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens8, den Nichtmitgliedstaaten, die an der Ausarbeitung dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
+
+8
+
+SR 0.440.1
 
 11
 
@@ -566,131 +580,136 @@ von Doping-Wirkstoffen und von Dopingmethoden
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
-2532 Magglingen erhältlich (siehe AS 1999 2857, 2000 2584, 2002 473, 2003 2371).
+2532 Magglingen erhältlich (siehe AS 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004
+1307).
 
 0.812.122.1
 
 Übereinkommen gegen Doping
 
-Geltungsbereich des Übereinkommens am 16. Juli 2003
+Geltungsbereich des Übereinkommens am 6. Januar 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Aserbaidschan
+4. November
+Australien
+5. Oktober
+Belgien
+30. November
+Bosnien und Herzegowina
+29. Dezember
+Bulgarien
+1. Juni
+Deutschland
+28. April
+Dänemark*
+16. November
+Estland
+20. November
+Finnland
+26. April
+Frankreich
+21. Januar
+Europäische Departemente,
+Überseeische Departemente
+und Überseeische Gebiete 21. Januar
+Georgien
+22. Mai
+Griechenland
+6. März
+Irland
+29. Januar
+Island
+25. März
+Italien
+12. Februar
+Kanada
+6. März
+Kroatien
+27. Januar
+Lettland
+23. Januar
+Liechtenstein
+22. Mai
+Litauen
+17. Mai
+Luxemburg
+21. Juni
+Mazedonien
+30. März
+Niederlande*
+11. April
+Norwegen
+16. November
+Österreich
+10. Juli
+Polen
+7. September
+Portugal
+17. März
+Rumänien
+7. Dezember
+Russland
+12. Februar
+San Marino
+31. Januar
+Schweden
+29. Juni
+Schweiz
+5. November
+Serbien und Montenegro
+28. Februar
+Slowakei
+6. Mai
+Slowenien
+2. Juli
+Spanien
+20. Mai
+Tschechische Republik
+28. April
+Türkei
+22. November
 
 In-Kraft-Treten
 
-Australien
-Belgien
-Bosnien und Herzegowina
-Bulgarien
-Dänemark*
-Deutschland
-Estland
-Finnland
-Frankreich
-Europäische Departemente,
-Überseeische Departemente und Überseeische
-Gebiete
-Georgien
-Griechenland
-Irland
-Island
-Italien
-Jugoslawien
-Kanada
-Kroatien
-Lettland
-Liechtenstein
-Litauen
-Luxemburg
-Mazedonien
-Niederlande*
-Norwegen
-Österreich
-Polen
-Portugal
-Rumänien
-Russland
-San Marino
-Schweden
-Schweiz
-Slowakei
-Slowenien
-Spanien
-Tschechische Republik
-Türkei
-
-5. Oktober
-30. November
-29. Dezember
-1. Juni
-16. November
-28. April
-20. November
-26. April
-21. Januar
-
+2003
 1994 B
 2001
 1994 B
 1992
-1989 U
 1994
+1989 U
 1997
 1990
 1991
 
+1. Januar
 1. Dezember
 1. Januar
 1. Februar
 1. August
-1. März
 1. Juni
+1. März
 1. Januar
 1. Juni
 1. März
 
+2004
 1994
 2002
 1995
 1992
-1990
 1994
+1990
 1998
 1990
 1991
-
-21. Januar
-22. Mai
-6. März
-29. Januar
-25. März
-12. Februar
-28. Februar
-6. März
-27. Januar
-23. Januar
-22. Mai
-17. Mai
-21. Juni
-30. März
-11. April
-16. November
-10. Juli
-7. September
-17. März
-7. Dezember
-12. Februar
-31. Januar
-29. Juni
-5. November
-6. Mai
-2. Juli
-20. Mai
-28. April
-22. November
 
 1991
 2003
@@ -698,7 +717,6 @@ Türkei
 2003
 1991 U
 1996
-2001 B
 1996 U
 1993 B
 1997
@@ -716,6 +734,7 @@ Türkei
 1990
 1990
 1992
+2001 B
 1993 U
 1992 B
 1992
@@ -727,7 +746,6 @@ Türkei
 1. Mai
 1. März
 1. Mai
-1. April
 1. April
 1. Mai
 1. März
@@ -746,6 +764,7 @@ Türkei
 1. März
 1. August
 1. Januar
+1. April
 1. Juli
 1. September
 1. Juli
@@ -753,12 +772,11 @@ Türkei
 1. Januar
 
 1991
-2000
+0200
 1996
 2003
 1991
 1996
-2001
 1996
 1993
 1997
@@ -776,12 +794,12 @@ Türkei
 1990
 1990
 1993
+2001
 1993
 1992
 1992
 1995
 1994
-
 13
 
 0.812.122.1
@@ -792,7 +810,9 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
 
 Ukraine
 Ungarn
