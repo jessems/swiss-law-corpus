@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011001-de-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 16. Oktober 2001)
+vom 20. September 1999 (Stand am 6. November 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -230,8 +230,8 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom
 29. Sept. 2000 (AS 2000 2533), II der V des EFD vom 5. Dez. 2000 (AS 2001 129), I der
 V des EFD vom 8. Jan. 2001 (AS 2001 321), vom 29. März 2001 (AS 2001 984 1070),
 vom 25. Mai 2001 (AS 2001 1487), vom 29. Juni 2001 (AS 2001 1651), vom 31. Juli
-2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268) und vom 28. Sept. 2001
-(AS 2001 2448).
+2001 (AS 2001 1974), vom 28. Aug. 2001 (AS 2001 2268), vom 28. Sept. 2001
+(AS 2001 2448) und vom 29. Okt. 2001 (AS 2001 2556).
 
 3
 
@@ -690,7 +690,7 @@ und geschliffen
 
 14.40
 10.—
-12.00
+10.80
 15.60
 —.60
 

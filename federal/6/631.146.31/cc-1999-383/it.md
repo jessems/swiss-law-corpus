@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011001-it-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20011101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20011101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 16 ottobre 2001)
+del 20 settembre 1999 (Stato 6 novembre 2001)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -232,7 +232,8 @@ O del DFF del 19 gen. 2000 (RU 2000 321), del 30 mar. 2000 (RU 2000 1016), del 7
 dell’O del DFF del 5 dic. 2000 (RU 2001 129), dal n. I delle O del DFF dell’8 gen. 2001
 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del 25 mag. 2001 (RU 2001
 1487), del 29 giu. 2001 (RU 2001 1651), del 31 lug. 2001 (RU 2001 1974), del 28 ago.
-2001 (RU 2001 2268) e del 28 set. 2001 (RU 2001 2448).
+2001 (RU 2001 2268), del 28 set. 2001 (RU 2001 2448) e del 29 ott. 2001 (RU 2001
+2556).
 
 3
 
@@ -725,7 +726,7 @@ residui per il foraggiamento
 10.—
 
 10.—
-12.00
+10.80
 15.60
 
 7
@@ -1071,8 +1072,10 @@ per usi tecnici
 90 99
 1507.
 Frazioni dell’olio di soia, non modificate per la fabbricazione
-*90 18 chimicamente, aventi un punto di fusio- di grassi o di oli
-*90 19 ne più elevato di quello dell’olio di soia commestibili
+*90 18 chimicamente, aventi un punto di fudi grassi o di oli
+*90 19 sione più elevato di quello dell’olio di
+commestibili
+soia
 – semiraffinati
 – raffinati
 
