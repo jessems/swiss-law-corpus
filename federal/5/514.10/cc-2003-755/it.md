@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordinanza del 5 dicembre 2003 sull'equipaggiamento personale dei militari (OEPM)"
 short: "OEPM"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20040101-it-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20050401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’equipaggiamento personale dei militari
 514.10
 
 (OEPM)
-del 5 dicembre 2003 (Stato 30 dicembre 2003)
+del 5 dicembre 2003 (Stato 22 marzo 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 110 capoverso 3, 113, 114 capoversi 2 e 3 nonché 150 capoverso 1
@@ -219,13 +219,12 @@ Equipaggiamento
 
 DDPS stabilisce quali altri oggetti possono essere esclusi dalla cessione in
 proprietà.
-Art. 11
+Art. 112
 
-Cessione del fucile d’assalto 57
+Cessione del fucile d’assalto
 
-1 Quando lasciano l’esercito, i militari ricevono gratuitamente in proprietà il fucile
+1 Quando lasciano l’esercito, i militari, ricevono in proprietà il fucile d’assalto se:
 
-d’assalto 57 se:
 a.
 
 hanno diritto all’equipaggiamento o a parti di esso (art. 10);
@@ -238,51 +237,66 @@ li hanno fatti iscrivere nel libretto di tiro o nel libretto delle prestazioni m
 c.
 
 non vi sono motivi medici d’inabilità al servizio che si oppongono alla
-cessione dell’arma personale. Il DDPS designa i pertinenti motivi d’inabilità
+cessione del fucile d’assalto. Il DDPS designa i pertinenti motivi d’inabilità
 al servizio;
 
 d.
 
 non sussistono motivi d’impedimento ai sensi dell’articolo 8 capoverso 2
-della legge sulle armi del 20 giugno 19972.
+della legge sulle armi del 20 giugno 19973.
 
-2 In casi eccezionali giustificati, le esigenze summenzionate possono essere soddi-
+2 Chi adempie le condizioni di cui al capoverso 1, contro pagamento di un contributo
+riceve in proprietà il fucile d’assalto con il quale è stato equipaggiato nella scuola
+reclute. Il contributo ammonta a:
 
-sfatte nell’anno che segue l’uscita dall’esercito. La decisione spetta alla Base logistica dell’esercito (BLEs).
-3 Chi è equipaggiato con il fucile d’assalto 90 e adempie le condizioni di cui al
-capoverso 1, restituendo tale arma riceve gratuitamente in proprietà un fucile
-d’assalto 57.
-4 Prima della cessione, il fucile d’assalto è trasformato dalla BLEs, a spese della
+a.
 
-Confederazione, in un’arma da fuoco semiautomatica per il tiro colpo per colpo.
+60 franchi per il fucile d’assalto 57;
+
+b.
+
+100 franchi per il fucile d’assalto 90.
+
+3 Prima
+
+della cessione, il fucile d’assalto è trasformato dalla Base logistica
+dell’esercito (BLEs) in un’arma da fuoco semiautomatica per il tiro colpo per colpo.
 Art. 12
 
 Cessione della pistola
 
-La pistola diventa, senza attestato di tiro, proprietà dei militari se:
-
-2
-3
-
-4
+1 La pistola diventa, senza attestato di tiro, proprietà dei militari se:
 
 a.
 
 hanno diritto all’equipaggiamento o a parti di esso (art. 10);
 
-b.
+b.4
 
 non vi sono motivi medici d’inabilità al servizio che si oppongono alla
-cessione dell’arma personale. Il DDPS designa i pertinenti motivi d’inabilità
-al servizio;
+cessione della pistola. Il DDPS designa i pertinenti motivi d’inabilità al
+servizio;
 
 c.
 
 non sussistono motivi d’impedimento ai sensi dell’articolo 8 capoverso 2
-della legge sulle armi del 20 giugno 19973.
+della legge sulle armi del 20 giugno 19975.
 
+2 La pistola è ceduta ai militari contro pagamento di un contributo di 30 franchi.6
+
+2
+3
+4
+5
+6
+
+4
+
+Nuovo testo giusta il n. I dell'O del'11 mar. 2005 (RU 2005 1413).
 RS 514.54
+Nuovo testo giusta il n. I dell'O del'11 mar. 2005 (RU 2005 1413).
 RS 514.54
+Introdotto dal n. I dell'O dell'11 mar. 2005 (RU 2005 1413).
 
 Equipaggiamento personale dei militari – O
 
@@ -307,7 +321,7 @@ al servizio;
 c.
 
 non sussistono motivi d’impedimento ai sensi dell’articolo 8 capoverso 2
-della legge sulle armi del 20 giugno 19974.
+della legge sulle armi del 20 giugno 19977.
 
 Art. 14
 
@@ -354,7 +368,7 @@ Esecuzione
 
 Il DDPS emana prescrizioni completive ed esecutive concernenti segnatamente:
 
-4
+7
 
 a.
 
@@ -389,14 +403,14 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 ottobre 19955 sull’equipaggiamento personale (OEper) è abrogata.
+L’ordinanza del 25 ottobre 19958 sull’equipaggiamento personale (OEper) è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º gennaio 2004.
 
-5
+8
 
 6
 
