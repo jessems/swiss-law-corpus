@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)"
 short: "IVöB"
 lang: "de"
-version: "2003-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20031202/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20031202-de-pdf-a.pdf"
+version: "2004-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040224/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040224-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Interkantonale Vereinbarung
 172.056.5
 
 (IVöB)
-vom 25. November 1994/15. März 2001 (Stand am 2. Dezember 2003)
+vom 25. November 1994/15. März 2001 (Stand am 24. Februar 2004)
 Gemäss Beschluss des Interkantonalen Organs (InöB) und mit Zustimmung der Mitglieder
 der Schweizerischen Bau-, Planungs- und Umweltschutzdirektoren-Konferenz (BPUK)
 vom 15. März 2001
@@ -690,12 +690,14 @@ SR 172.056.4
 Weisungen an die Verwaltung
 
 Dem Konkordat sind folgende Kantone beigetreten:
-(Stand 2. Dezember 2003)
+(Stand 24. Februar 2004)
 Kanton
 
 Beitritt
 
+Zürich
 Bern
+Obwalden
 Freiburg
 Basel-Stadt
 Schaffhausen
@@ -703,7 +705,9 @@ Appenzell A. Rh.
 St. Gallen
 Wallis
 
+11. Dezember
 1. Januar
+20. Januar
 1. Januar
 1. Januar
 15. April
@@ -714,6 +718,8 @@ Wallis
 Inkrafttreten
 
 2003
+2003
+2004
 2002
 2003
 2003
@@ -721,7 +727,9 @@ Inkrafttreten
 2003
 2003
 
+24. Februar
 28. Januar
+24. Februar
 28. Januar
 28. Januar
 6. Mai
@@ -729,20 +737,24 @@ Inkrafttreten
 28. Januar
 05. August
 
+200421
 2003
+200422
 2003
-2003
-200321
-200322
 2003
 200323
+200324
+2003
+200325
 
-Anhänge24
+Anhänge26
 
 21
 22
 23
 24
+25
+26
 
 10
 
@@ -755,6 +767,8 @@ Schwellenwerte im Staatsvertragsbereich
 Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten
 Bereich
 
+AS 2004 919
+AS 2004 919
 AS 2003 939
 AS 2003 4119
 AS 2003 2373
@@ -768,7 +782,7 @@ Anhang 1
 Schwellenwerte im Staatsvertragsbereich
 a.
 
-Government Procurement Agreement GPA25 (WTO-Übereinkommen über
+Government Procurement Agreement GPA27 (WTO-Übereinkommen über
 das öffentliche Beschaffungswesen)
 
 Auftraggeberin
@@ -809,7 +823,7 @@ Energie, Verkehr und Telekommunikation
 b.
 
 Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft
-und der Schweizerischen Eidgenossenschaft26 sind auch folgende Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
+und der Schweizerischen Eidgenossenschaft28 sind auch folgende Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
 
 Auftraggeberin
 Auftraggeber
@@ -872,8 +886,8 @@ im Bereich der Telekommunikation
 
 Gemeinden/Bezirke
 
-25
-26
+27
+28
 
 SR 0.632.231.422
 SR 0.172.052.68

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Concordato intercantonale del 25 novembre 1994/15 marzo 2001 sugli appalti pubblici (CIAP)"
 short: "CIAP"
 lang: "it"
-version: "2003-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20031202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20031202-it-pdf-a.pdf"
+version: "2004-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20040224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20040224-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli appalti pubblici
 172.056.5
 
 (CIAP)
-dei 25 novembre 1994/15 marzo 2001 (Stato 2 dicembre 2003)
+dei 25 novembre 1994/15 marzo 2001 (Stato 24 febbraio 2004)
 Conformemente alla decisione dell’Organo intercantonale per gli appalti pubblici (OiAp)
 e con l’approvazione dei membri della Conferenza svizzera dei direttori delle pubbliche
 costruzioni, della pianificazione del territorio e della protezione dell’ambiente (DCPA) del
@@ -61,7 +61,8 @@ Riserva di altre convenzioni4
 I Cantoni concordatari si riservano il diritto di:
 a.
 
-concludere tra loro altre convenzioni bilaterali o multilaterali al fine di estendere il campo di applicazione del presente concordato, o consolidare
+concludere tra loro altre convenzioni bilaterali o multilaterali al fine di
+estendere il campo di applicazione del presente concordato, o consolidare
 ulteriormente la loro collaborazione in altro modo;
 
 b.
@@ -702,7 +703,9 @@ Cantone
 
 Adesione
 
+Zurigo
 Berna
+Obwaldo
 Friburgo
 Basilea Città
 Sciaffusa
@@ -710,7 +713,9 @@ Appenzello Esterno
 San Gallo
 Vallese
 
+11 dicembre
 1 gennaio
+20 gennaio
 1 gennaio
 1 gennaio
 15 aprile
@@ -721,6 +726,8 @@ Vallese
 Entrata in vigore
 
 2003
+2003
+2004
 2002
 2003
 2003
@@ -728,7 +735,9 @@ Entrata in vigore
 2003
 2003
 
+24 febbraio
 28 gennaio
+24 febbraio
 28 gennaio
 28 gennaio
 6 maggio
@@ -736,20 +745,24 @@ Entrata in vigore
 28 gennaio
 5 agosto
 
+200421
 2003
+200422
 2003
-2003
-200321
-200322
 2003
 200323
+200324
+2003
+200325
 
-Allegati24
+Allegati26
 
 21
 22
 23
 24
+25
+26
 
 10
 
@@ -761,6 +774,8 @@ Valori soglia per il settore dei trattati internazionali
 
 Valori soglia e procedura per il settore non contemplato dai trattati internazionali
 
+RU 2004 919
+RU 2004 919
 RU 2003 939
 RU 2003 4119
 RU 2003 2373
@@ -776,7 +791,7 @@ Valori soglia per il settore dei trattati internazionali
 a.
 
 Secondo il "Government Procurement Agreement" GPA (Accordo OMC
-relativo agli appalti pubblici)25
+relativo agli appalti pubblici)27
 
 Committente
 
@@ -816,7 +831,7 @@ di servizio
 (400 000)
 
 Secondo l’Accordo bilaterale tra la Comunità europea e la Confederazione
-svizzera26, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
+svizzera28, anche i seguenti committenti rientrano nel settore dei trattati internazionali:
 
 Committente
 
@@ -881,8 +896,8 @@ esclusivo nel settore delle telecomunicazioni
 
 Comuni/Distretti
 
-25
-26
+27
+28
 
 RS 0.632.231.422
 RS 0.172.052.68
