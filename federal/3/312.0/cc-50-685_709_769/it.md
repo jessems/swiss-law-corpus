@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/685_709_769"
 title: "Legge federale del 15 giugno 1934 sulla procedura penale"
 short: "PP"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20010101-it-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/685_709_769/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-685_709_769-20010201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla procedura penale
 
 312.0
 
-del 15 giugno 1934 (Stato 5 dicembre 2000)
+del 15 giugno 1934 (Stato 23 gennaio 2001)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 106, 112 e 114 della Costituzione federale1;2
@@ -1042,12 +1042,18 @@ altre persone, onde chiarire l’origine di tracce.
 X. Dei testimoni e delle vittime71
 Art. 74
 Di regola, nessuno può sottrarsi all’obbligo di testimoniare.
-Art. 75
+Art. 7572
 Possono rifiutare di testimoniare:
-i parenti e gli affini dell’imputato in linea diretta,
-i fratelli e le sorelle, i cognati e le cognate, inoltre il coniuge, anche divorziato, ed il
-fidanzato dell’imputato,
-i genitori adottivi ed i figli adottivi.
+a.
+
+i parenti e gli affini dell’imputato in linea diretta, i fratelli e le sorelle, i cognati e le cognate, inoltre il coniuge, anche divorziato, ed il fidanzato
+dell’imputato, i genitori adottivi ed i figli adottivi;
+
+b.
+
+le persone nei confronti delle quali, secondo l’articolo 27bis del Codice penale73, non possono essere inflitte pene né presi provvedimenti processuali
+qualora rifiutino di testimoniare.
+
 Art. 76
 1 Il giudice deve avvertire il testimonio della facoltà di rifiutare di deporre, facendo
 
@@ -1055,13 +1061,12 @@ menzione dell’avvertimento nel processo verbale.
 2 Se il testimonio si è dichiarato nondimeno disposto a deporre, ha facoltà di revo-
 
 care questa dichiarazione nel corso del suo interrogatorio. Le deposizioni fatte restano.
-Art. 77
-Non possono essere obbligati a deporre su segreti loro confidati nell’esercizio del
-proprio ministero o della propria professione: gli ecclesiastici, gli avvocati, i notai, i
-medici, i farmacisti, le levatrici, e i loro ausiliari.
 
 70
 71
+72
+
+73
 
 20
 
@@ -1069,11 +1074,19 @@ Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1
 1998; FF 1990 III 1001).
 Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
 di reati, in vigore dal 1° gen. 1993 (RS 312.5).
+Nuovo testo giusta il n. I 3 della LF del 23 giu. 2000 concernente l’adeguamento della
+legislazione federale alla garanzia del segreto redazionale, in vigore dal 1° feb. 2001 (RU
+2001 118 120; FF 1999 6784).
+RS 311.0
 
 Organizzazione giudiziaria in materia penale
 
 312.0
 
+Art. 77
+Non possono essere obbligati a deporre su segreti loro confidati nell’esercizio del
+proprio ministero o della propria professione: gli ecclesiastici, gli avvocati, i notai, i
+medici, i farmacisti, le levatrici, e i loro ausiliari.
 Art. 78
 Nessun funzionario può, senza il consenso dell’autorità da cui dipende, essere interrogato come testimonio intorno ad un segreto d’ufficio o essere obbligato a produrre
 documenti ufficiali. Sono del resto applicabili a questo proposito le disposizioni del
@@ -1101,13 +1114,6 @@ considerata come nulla.
 2 Deve pure essere considerata come nulla la deposizione richiesta al testimonio in
 
 violazione dell’articolo 77.
-Art. 84
-1 Il giudice stabilisce le generalità e altre circostanze personali del testimonio e de-
-
-termina particolarmente i suoi vincoli coll’imputato e colla parte lesa, in quanto possano influire sulla sua credibilità.
-2 Egli deve constatare se esistono circostanze che danno al testimonio il diritto di
-
-rifiutare la sua deposizione.
 
 21
 
@@ -1115,6 +1121,13 @@ rifiutare la sua deposizione.
 
 Procedura penale federale
 
+Art. 84
+1 Il giudice stabilisce le generalità e altre circostanze personali del testimonio e de-
+
+termina particolarmente i suoi vincoli coll’imputato e colla parte lesa, in quanto possano influire sulla sua credibilità.
+2 Egli deve constatare se esistono circostanze che danno al testimonio il diritto di
+
+rifiutare la sua deposizione.
 3 Egli non ha il diritto di domandare al testimonio se sia già stato condannato. Se si
 
 afferma che in un caso determinato sia stata pronunciata una pena non radiata dal
@@ -1137,10 +1150,10 @@ Art. 86
 mare la sua deposizione con giuramento o, se lo chiede, con affermazione solenne.
 2 Per il giuramento la formula che il presidente legge al testimonio è la seguente:
 
-«Giuro d’aver detto in tutta coscienza la pura verità e di non aver nulla dissimulato».72
+«Giuro d’aver detto in tutta coscienza la pura verità e di non aver nulla dissimulato».74
 3 Dopo di ciò il testimonio alzando la mano destra pronuncia le parole:
 
-«Lo giuro, così come è vero che desidero che Dio mi sia propizio».73
+«Lo giuro, così come è vero che desidero che Dio mi sia propizio».75
 4 Per l’affermazione solenne la formula che il presidente legge al testimonio è la se-
 
 guente: «Consapevole del mio dovere di dire la verità, affermo che la mia deposizione è sincera e senza reticenze».
@@ -1149,8 +1162,8 @@ guente: «Consapevole del mio dovere di dire la verità, affermo che la mia depo
 «Lo affermo».
 Il giuramento e l’affermazione solenne non possono essere imposti:
 
-72
-73
+74
+75
 
 22
 
@@ -1162,6 +1175,13 @@ alle persone che sono autorizzate a rifiutare di deporre;
 
 alle persone che non hanno compiuto gli anni diciotto;
 
+Nei testi tedesco e francese i cpv. 2 e 3 costituiscono un solo capoverso.
+Nei testi tedesco e francese i cpv. 2 e 3 costituiscono un solo capoverso.
+
+Organizzazione giudiziaria in materia penale
+
+312.0
+
 3.
 
 alle persone incapaci di discernimento, nonchè a quelle la cui percezione
@@ -1170,13 +1190,6 @@ sensitiva o la cui memoria sia molto debole;
 4.
 
 alle persone che sono state private dei loro diritti politici da una sentenza penale.
-
-Nei testi tedesco e francese i cpv. 2 e 3 costituiscono un solo capoverso.
-Nei testi tedesco e francese i cpv. 2 e 3 costituiscono un solo capoverso.
-
-Organizzazione giudiziaria in materia penale
-
-312.0
 
 Art. 87
 Di regola, i testimoni non sono obbligati a confermare con giuramento o affermazione solenne la loro deposizione se non al dibattimento. Possono essere costretti a
@@ -1192,9 +1205,9 @@ solenne la sua deposizione. L’arresto cessa tosto che lo scopo ne sia consegui
 confermare con giuramento o affermazione solenne la sua deposizione, il giudice lo
 punisce con una multa disciplinare fino a trecento franchi o con l’arresto fino a dieci
 giorni. Il testimonio deve pagare le spese cagionate dal suo rifiuto.
-Art. 88bis 74
+Art. 88bis 76
 La protezione e i diritti della vittima sono disciplinati dalle disposizioni degli articoli
-da 5 a 7, 8 capoverso 2 e 10 della legge federale del 4 ottobre 199175 concernente
+da 5 a 7, 8 capoverso 2 e 10 della legge federale del 4 ottobre 199177 concernente
 l’aiuto alle vittime di reati.
 
 XI. Delle ispezioni oculari e delle perizie
@@ -1203,13 +1216,8 @@ Art. 89
 2 Quando vi sia probabilità di trovare tracce del reato nel luogo dove è stato commesso, il giudice procede senz’indugio all’ispezione oculare.
 3 L’ispezione dev’essere fatta, possibilmente, in presenza dell’imputato, del difensore, del procuratore generale e della parte lesa.
 
-Art. 90
-1 Il processo verbale dell’ispezione oculare deve dare un’idea quanto più possibile
-esatta dell’oggetto ispezionato.
-2 Occorrendo, il processo verbale sarà corredato di disegni, piani e fotografie.
-
-74
-75
+76
+77
 
 Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RS 312.5).
@@ -1220,6 +1228,11 @@ RS 312.5
 312.0
 
 Procedura penale federale
+
+Art. 90
+1 Il processo verbale dell’ispezione oculare deve dare un’idea quanto più possibile
+esatta dell’oggetto ispezionato.
+2 Occorrendo, il processo verbale sarà corredato di disegni, piani e fotografie.
 
 Art. 91
 1 Ogni qualvolta l’opera di periti possa contribuire a far luce sulle circostanze della
@@ -1259,7 +1272,7 @@ Organizzazione giudiziaria in materia penale
 312.0
 
 XII. Della lingua da usarsi nel dibattimento
-Art. 9776
+Art. 9778
 1 Il dibattimento davanti alla Corte penale federale si svolge nella lingua dell’imputato, se questi parla tedesco, francese o italiano. Se vi sono più imputati o nei casi
 dubbi decide il presidente.
 2 Davanti alla Corte penale federale, il procuratore generale ha il diritto di parlare in
@@ -1275,7 +1288,7 @@ interprete. Le dichiarazioni o deposizioni importanti sono inserite nel processo
 XIII. Dell’esclusione e della ricusa, dei termini e della restituzione
 Art. 99
 1 L’esclusione e la ricusa di funzionari giudiziari, come pure i termini e la restituzione per inosservanza di termine, sono retti dalla legge federale del 22 marzo
-189377 sull’organizzazione giudiziaria federale.
+189379 sull’organizzazione giudiziaria federale.
 2 Le disposizioni sull’esclusione e sulla ricusa si applicano anche ai periti ed agli
 interpreti.
 
@@ -1290,8 +1303,8 @@ federale.
 blico della Confederazione o a un agente della polizia giudiziaria. Ne deve essere
 steso processo verbale.
 
-76
-77
+78
+79
 
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
@@ -1311,13 +1324,13 @@ virtù della legislazione federale.
 
 petente attende la presentazione della denuncia. Nei casi urgenti possono essere
 prese anticipatamente delle misure provvisionali.
-Art. 101bis 78
+Art. 101bis 80
 La polizia giudiziaria può richiedere informazioni orali o scritte o interrogare persone tenute a dare informazioni. Chi ha il diritto di rifiutare la testimonianza deve
 prima essere avvertito della facoltà di non deporre.
 Art. 102
 Gli agenti della polizia giudiziaria rilevano le tracce dei reati e provvedono alla loro
 sicura custodia. Essi compiono gli atti di istruttoria che non possono essere differiti.
-Art. 102bis 79
+Art. 102bis 81
 1 Ogni persona può chiedere al Ministero pubblico della Confederazione quali dati
 
 che la concernono sono trattati dalla polizia giudiziaria.
@@ -1338,17 +1351,17 @@ lo esigono interessi preponderanti di un terzo.
 
 3 Ogni persona interessata può esigere che la polizia giudiziaria rettifichi dati ine-
 
-satti80.
+satti82.
 4 La prova dell’esattezza dei dati dev’essere fornita dalla polizia giudiziaria. Se non
 può essere provata né l’esattezza né l’inesattezza, ne vien fatta menzione negli atti.
 
-Art. 102ter 81
+Art. 102ter 83
 Se il procuratore generale della Confederazione respinge una domanda d’informazione, rettifica o distruzione, il richiedente può impugnare entro dieci giorni la decisione con ricorso alla Camera d’accusa del Tribunale federale.
 
-78
-79
 80
 81
+82
+83
 
 26
 
@@ -1364,7 +1377,7 @@ Organizzazione giudiziaria in materia penale
 
 312.0
 
-Art. 102quater 82
+Art. 102quater 84
 1 Prima che sia aperta l’istruzione preparatoria, i dati risultanti dalla procedura delle
 indagini preliminari della polizia giudiziaria possono essere comunicati alle autorità
 e agli organi seguenti:
@@ -1375,7 +1388,7 @@ al Consiglio federale;
 
 b.
 
-agli organi di polizia giudiziaria, alle autorità giudiziarie nonché ad altre autorità amministrative federali e cantonali incaricate di compiti di polizia83, se
+agli organi di polizia giudiziaria, alle autorità giudiziarie nonché ad altre autorità amministrative federali e cantonali incaricate di compiti di polizia85, se
 essi hanno bisogno dei dati per un procedimento;
 
 c.
@@ -1386,7 +1399,7 @@ d.
 
 agli organi di polizia giudiziaria e ad altri organi amministrativi incaricati di
 compiti di polizia degli Stati esteri, nell’ambito dell’articolo 19 della legge
-federale del 19 giugno 199284 sulla protezione dei dati;
+federale del 19 giugno 199286 sulla protezione dei dati;
 
 e.
 
@@ -1414,7 +1427,7 @@ venire un pericolo imminente.
 
 altre
 leggi in senso formale giusta l’articolo 3 lettera k della legge federale del 19 giugno
-199285 sulla protezione dei dati.
+199287 sulla protezione dei dati.
 Art. 103
 1 Le operazioni della polizia giudiziaria, particolarmente gli arresti e le perquisizioni,
 
@@ -1422,10 +1435,10 @@ sono soggette alle disposizioni della presente legge, anche quando esse siano es
 2 Il funzionario inquirente ha piena facoltà di permettere all’imputato detenuto di
 conferire col proprio difensore.
 
-82
-83
 84
 85
+86
+87
 
 Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1993
 1998; FF 1990 III 1001).
@@ -1448,7 +1461,7 @@ Art. 105
 Se si tratta di reati politici, la risoluzione per promuovere l’azione giudiziaria spetta
 al Consiglio federale. Fino a questa risoluzione, il procuratore generale prende, in
 unione cogli agenti della polizia giudiziaria, le misure provvisionali necessarie.
-Art. 105bis 86
+Art. 105bis 88
 1 Gli atti della polizia giudiziaria possono essere impugnati con ricorso al procura-
 
 tore generale.
@@ -1470,21 +1483,21 @@ il perseguimento penale o altri importanti interessi pubblici lo esigano, o
 
 b.
 
-terze persone siano altrimenti esposte a grave pericolo.87
+terze persone siano altrimenti esposte a grave pericolo.89
 
 1bis Notifica parimenti questa sospensione alla vittima di un reato secondo l’articolo 2
 
-della legge federale del 4 ottobre 199188 concernente l’aiuto alle vittime di reati.
+della legge federale del 4 ottobre 199190 concernente l’aiuto alle vittime di reati.
 Contro la sospensione delle indagini la vittima può ricorrere entro dieci giorni alla
-Camera d’accusa del Tribunale federale.89
+Camera d’accusa del Tribunale federale.91
 2 Le spese straordinarie cagionate dalle dette indagini vanno a carico della cassa fe-
 
 derale. Il Dipartimento federale di giustizia e polizia decide le contestazioni.
 
-86
-87
 88
 89
+90
+91
 
 28
 
@@ -1503,7 +1516,7 @@ Organizzazione giudiziaria in materia penale
 Art. 107
 Se l’affare penale compete alla giurisdizione cantonale o se il Consiglio federale deferisce all’autorità cantonale l’incarico di perseguire e di giudicare un caso che rientra nella competenza della Corte penale federale, il procuratore generale trasmette gli
 atti all’autorità cantonale competente.
-Art. 107bis 90
+Art. 107bis 92
 1 Al termine della procedura federale o cantonale, il Ministero pubblico della Confe-
 
 derazione distrugge o archivia gli atti, nella misura in cui non debbano essere consegnati all’Archivio federale.
@@ -1532,7 +1545,7 @@ provoca una decisione della Camera d’accusa. Questa decide dopo aver udito il 
 
 gatorio per il giudice istruttore.
 
-90
+92
 
 Introdotto dal n. I della LF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1993
 1998; FF 1990 III 1001).
@@ -1569,7 +1582,7 @@ cazione del motivo.
 Art. 115
 1 L’imputato, la parte lesa ed il procuratore generale possono chiedere al giudice
 
-istruttore di procedere a determinati atti d’istruzione.91 Lo stesso diritto spetta alla
+istruttore di procedere a determinati atti d’istruzione.93 Lo stesso diritto spetta alla
 parte lesa nella misura necessaria per la tutela delle sue ragioni civili.
 2 Il giudice istruttore decide sulle richieste delle parti.
 
@@ -1578,7 +1591,7 @@ Il procuratore generale ha il diritto di esaminare gli atti. Quando lo scopo
 dell’istruzione non ne sia pregiudicato, il giudice istruttore può permettere l’esame
 degli atti al difensore ed all’imputato; a quest’ultimo, occorrendo, sotto sorveglianza.
 
-91
+93
 
 30
 
@@ -1603,13 +1616,13 @@ d’istruzione. Su queste richieste, decide egli stesso.
 2 Le parti hanno il diritto di prendere conoscenza degli atti completi; l’imputato, occorrendo, sotto sorveglianza.
 3 Decise tutte le richieste, il giudice istruttore chiede l’istruzione preparatoria dandone avviso alla Camera d’accusa e trasmettendo al procuratore generale gli atti accompagnati dal suo rapporto finale.
 
-Art. 12092
+Art. 12094
 1 Il procuratore generale può, nel corso dell’istruzione preparatoria o dopo la chiusu-
 
 ra di essa, desistere dal procedimento. Egli deve motivare brevemente questa decisione e comunicarla al giudice istruttore. Quest’ultimo sospende allora l’istruzione
 riferendosi alla decisione motivata del procuratore generale e ne informa la Camera
 d’accusa, il procuratore generale, l’imputato, la parte lesa nonché la vittima di un
-reato secondo l’articolo 2 della legge federale del 4 ottobre 199193 concernente
+reato secondo l’articolo 2 della legge federale del 4 ottobre 199195 concernente
 l’aiuto alle vittime di reati.
 2 Contro la sospensione dell’istruzione la parte lesa può ricorrere entro dieci giorni
 
@@ -1620,8 +1633,8 @@ La cassa federale sopporta le spese dell’istruzione sospesa. Il giudice istrut
 metterle totalmente o parzialmente a carico dell’imputato, s’egli abbia determinato
 per sua colpa l’apertura dell’istruzione o se abbia con raggiri intralciato notevolmente il procedimento.
 
-92
-93
+94
+95
 
 Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
 di reati, in vigore dal 1° gen. 1993 (RS 312.5).
@@ -1731,7 +1744,7 @@ Procedura penale federale
 Art. 132
 1 Se la Camera d’accusa dà corso all’accusa, essa trasmette gli atti alla giurisdizione
 
-competente.94
+competente.96
 2 Il decreto di rinvio non è motivato.
 
 Art. 133
@@ -1741,34 +1754,33 @@ Se nuove prove o nuovi fatti rendono verosimile la colpevolezza dell’accusato,
 Camera d’accusa può, a richiesta del procuratore generale, chiedere la riapertura
 dell’istruzione.
 
-IV. 95 Della preparazione del dibattimento
+IV. 97 Della preparazione del dibattimento
 ...
-Art. 13596
+Art. 13598
 Dopo il deposito dell’atto d’accusa, la Corte penale federale designa il suo presidente.
-Art. 13697
+Art. 13699
 Se l’accusato non ha ancora un difensore, il presidente lo avverte che ha il diritto di
 provvederselo e gli designa, se è il caso, un difensore d’ufficio.
 Art. 137
 1 Il presidente fissa all’accusato e alla parte lesa un termine per indicare i mezzi di
-prova. Sì l’uno che l’altra sono tenuti a precisare nei loro memoriali i fatti che suffragano di prove. ...98
+prova. Sì l’uno che l’altra sono tenuti a precisare nei loro memoriali i fatti che suffragano di prove. ...100
 
-94
-95
 96
 97
-98
-
-34
 
 Nuovo testo giusta l’art. 168 n. I OG, in vigore dal 1° gen. 1945 (RS 173.110).
 Nuovo testo. giusta il n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+98
 Nuovo testo giusta il n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
+99
 Nuovo testo giusta il n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-Ultimo per. abrogato dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle
+100 Ultimo per. abrogato dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle
 vittime di reati (RS 312.5).
+
+34
 
 Organizzazione giudiziaria in materia penale
 
@@ -1795,7 +1807,7 @@ giudici delegati o incaricati. È data facoltà, se possibile, alle parti di ass
 all’operazione. Se non vi assistono, deve essere loro comunicato il processo verbale
 prima del dibattimento.
 Art. 140
-1 Il presidente fa circolare gli atti tra i membri della Corte penale federale.99
+1 Il presidente fa circolare gli atti tra i membri della Corte penale federale.101
 2 Egli stabilisce il luogo, il giorno e l’ora d’apertura del dibattimento.
 3 Emette le citazioni; di regola, queste sono notificate al più tardi sette giorni prima
 
@@ -1803,14 +1815,14 @@ del dibattimento.
 4 L’accusato a piede libero è citato sotto comminatoria d’essere tradotto con la forza
 
 pubblica se rimane assente senza una giustificazione sufficiente.
-Art. 141100
+Art. 141102
 La Corte penale federale può, se lo reputa utile e dopo aver consultato le parti, istituire dibattimenti distinti per singoli accusati.
 
-99
+101
 
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-100 Nuovo testo giusta il n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle
+102 Nuovo testo giusta il n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 
 35
@@ -1819,10 +1831,10 @@ Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 
 Procedura penale federale
 
-...101
+...103
 Art. 142 a 145
 
-V. Del dibattimento102
+V. Del dibattimento104
 Art. 146
 1 Il presidente dirige il dibattimento e prende le disposizioni che non sono riservate
 
@@ -1853,11 +1865,11 @@ Art. 149
 Se il difensore non si presenta al dibattimento, questo viene dalla Corte rimandato. È
 riservato l’articolo 25.
 
-101
+103
 
 Abrogato dal n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle Assise
 federali (RU 2000 505; FF 1999 6784).
-102 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
+104 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 
 36
@@ -2046,7 +2058,7 @@ quest’ultima interamente o in parte le proprie spese.
 2 Se le pretese della parte civile sono respinte, questa deve, a richiesta dell’accusato,
 
 rimborsare una parte adeguata delle spese delle parti.
-3 ...103
+3 ...105
 
 Art. 176
 In caso di assoluzione, la Corte decide, in conformità dell’articolo 122 capoverso 1,
@@ -2084,7 +2096,7 @@ le conclusioni delle parti.
 
 1.
 
-103
+105
 
 in caso di condanna:
 a. i fatti ritenuti provati;
@@ -2140,10 +2152,10 @@ l’osservanza delle formalità prescritte. Riproduce le istanze e le conclusion
 parti e le decisioni prese a questo proposito, nonchè il dispositivo della sentenza.
 2 In via eccezionale, il presidente può ordinare altre inserzioni nel processo verbale.
 
-VI. ...104
+VI. ...106
 Art. 182 a 209
 
-104
+106
 
 42
 
@@ -2155,7 +2167,7 @@ Organizzazione giudiziaria in materia penale
 312.0
 
 VII. Delle pretese di diritto civile
-Art. 210105
+Art. 210107
 1 Le pretese civili derivanti da un reato possono essere fatte valere nella procedura
 
 penale federale. Esse sono giudicate dai tribunali penali federali nella misura in cui
@@ -2176,9 +2188,9 @@ Art. 212
 ricorso per cassazione importa la nullità della decisione sulle pretese di diritto civile.
 2 Se la causa penale è ripresa, l’azione civile può essere riproposta.
 
-Art. 213106
+Art. 213108
 Il giudice istruttore ed il presidente della giurisdizione federale penale possono accordare alla parte lesa il patrocinio gratuito e farla assistere da un avvocato (art. 152
-OG107).
+OG109).
 
 Capo terzo: Dei mezzi di ricorso
 I. Del reclamo
@@ -2188,12 +2200,12 @@ Art. 214
 
 l’omissione abbia cagionato ingiustamente un danno.
 
-105
+107
 
 Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
 di reati, in vigore dal 1° gen. 1993 (RS 312.5).
-106 Nuovo testo giusta l’art. 168 n. I OG, in vigore dal 1° gen. 1945 (RS 173.110).
-107 RS 173.110
+108 Nuovo testo giusta l’art. 168 n. I OG, in vigore dal 1° gen. 1945 (RS 173.110).
+109 RS 173.110
 
 43
 
@@ -2228,9 +2240,9 @@ a carico del reclamante se il reclamo è stato fatto con leggerezza.
 
 II. Del ricorso per cassazione
 Art. 220
-1 Il ricorso per cassazione è ammesso contro le sentenze della Corte penale federale:108
+1 Il ricorso per cassazione è ammesso contro le sentenze della Corte penale federale:110
 
-108
+110
 
 1.
 
@@ -2242,11 +2254,11 @@ se il tribunale non è stato costituito nel modo richiesto dalla legge;
 
 3.
 
-...109
+...111
 
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-109 Abrogato dal n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle Assise
+111 Abrogato dal n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle Assise
 federali (RU 2000 505; FF 6784).
 
 44
@@ -2269,17 +2281,17 @@ nale per falsa applicazione della legge.
 Art. 221
 1 Possono ricorrere per cassazione il procuratore generale, l’accusato e il condan-
 
-nato.110
+nato.112
 1bis La parte lesa può ricorrere in cassazione se era già parte nella procedura e nella
 
 misura in cui la sentenza riguardi le sue pretese civili oppure possa influenzare il
-giudizio in merito a quest’ultime.111
+giudizio in merito a quest’ultime.113
 2 È applicabile per analogia l’articolo 215.
 
 Art. 222
 1 Il ricorso deve essere presentato
 
-per iscritto al presidente della Corte di cassazione112 entro dieci giorni dall’intimazione della sentenza.
+per iscritto al presidente della Corte di cassazione114 entro dieci giorni dall’intimazione della sentenza.
 
 2 Esso deve contenere la precisa indicazione dei motivi di nullità e dei fatti sui quali
 
@@ -2300,13 +2312,13 @@ Art. 224
 A richiesta d’una delle parti, il presidente può ordinare un dibattimento orale. Le
 parti sono libere di comparire o di presentare dei memoriali.
 
-110
+112
 
 Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
 di reati, in vigore dal 1° gen. 1993 (RS 312.5).
-111 Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+113 Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RS 312.5).
-112 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
+114 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
 
 45
 
@@ -2322,7 +2334,7 @@ rappresentare, il cancelliere dà lettura della dichiarazione di ricorso e delle
 3 Le altre parti rispondono a voce; altrimenti vien data lettura delle loro obiezioni.
 
 Art. 226
-1 La Corte di cassazione113 esamina in che misura i motivi di nullità addotti nella di-
+1 La Corte di cassazione115 esamina in che misura i motivi di nullità addotti nella di-
 
 chiarazione di ricorso siano fondati. In conformità annulla la sentenza impugnata e il
 procedimento.
@@ -2331,14 +2343,14 @@ procedimento.
 dicare il merito, la Corte di cassazione rinvia la causa alla giurisdizione competente.
 Se la giurisdizione che ha giudicato si è dichiarata a torto incompetente, la Corte di
 cassazione le rinvia la causa.
-3 ...114
+3 ...116
 4 Negli altri casi, la Corte di cassazione rinvia la causa alla Corte penale federale.
 
-Quest’ultima è vincolata dai considerandi della sentenza di cassazione.115
-5 ...116
+Quest’ultima è vincolata dai considerandi della sentenza di cassazione.117
+5 ...118
 
 Art. 227
-1 Se il procuratore generale ricorre per nullità, la Corte di cassazione117 può annul-
+1 Se il procuratore generale ricorre per nullità, la Corte di cassazione119 può annul-
 
 lare o modificare la sentenza anche a favore dell’accusato o del condannato.
 2 Se il ricorso è presentato da un’altra parte, la sentenza non può essere annullata nè
@@ -2348,16 +2360,16 @@ Art. 228
 1 Le spese vanno a carico della parte soccombente.
 2 Se il ricorso dell’accusato o della parte lesa è dichiarato fondato o quello del procu-
 
-ratore generale infondato, non vengono assegnate spese.118
+ratore generale infondato, non vengono assegnate spese.120
 3 Può essere assegnata un’indennità all’accusato, al condannato o alla parte lesa se il
 suo ricorso è stato dichiarato fondato o quello della controparte infondato. Se la
 
-113
-114
 115
 116
 117
 118
+119
+120
 
 46
 
@@ -2377,12 +2389,12 @@ Organizzazione giudiziaria in materia penale
 312.0
 
 parte lesa è ricorrente o controparte, la parte soccombente può essere condannata a
-rimborsare le spese alla cassa del Tribunale federale.119
-4 ...120
+rimborsare le spese alla cassa del Tribunale federale.121
+4 ...122
 
 III. Della revisione
 Art. 229
-La revisione di una sentenza della Corte penale federale passata in giudicato può essere domandata:121
+La revisione di una sentenza della Corte penale federale passata in giudicato può essere domandata:123
 1.
 
 a favore del condannato, in ogni tempo:
@@ -2401,17 +2413,17 @@ sottoposti al tribunale giudicante, stabiliscono la sua colpevolezza o dimostran
 
 se la sentenza è stata pronunciata in conseguenza di atti punibili;
 
-4.122 se la Corte europea dei diritti dell’uomo o il Comitato dei Ministri del Consiglio d’Europa ha accolto un ricorso individuale per violazione della Convenzione del 4 novembre 1950123 per la salvaguardia dei diritti dell’uomo e
+4.124 se la Corte europea dei diritti dell’uomo o il Comitato dei Ministri del Consiglio d’Europa ha accolto un ricorso individuale per violazione della Convenzione del 4 novembre 1950125 per la salvaguardia dei diritti dell’uomo e
 delle libertà fondamentali o dei suoi protocolli e la riparazione è possibile
 soltanto mediante revisione; in tal caso, la domanda di revisione deve essere
 presentata entro 90 giorni dalla notificazione della decisione delle autorità
 europee da parte dell’Ufficio federale di giustizia.
 
-119
-120
 121
 122
 123
+124
+125
 
 Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
 di reati, in vigore dal 1° gen. 1993 (RS 312.5).
@@ -2456,28 +2468,28 @@ dal condannato o, dopo la sua morte, dai suoi parenti od affini in linea ascende
 
 c.
 
-dal danneggiato, se era già parte nella procedura e nella misura in cui la sentenza riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a quest’ultime.124
+dal danneggiato, se era già parte nella procedura e nella misura in cui la sentenza riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a quest’ultime.126
 
 2 È applicabile per analogia l’articolo 215.
 
 Art. 232
 1 La domanda di revisione dev’essere presentata per iscritto al presidente della Corte
-di cassazione125.
+di cassazione127.
 2 Essa deve indicare i motivi e le prove che la giustificano.
 3 La domanda di revisione non sospende l’esecuzione della sentenza che se la Corte
 lo ordini.
 
 Art. 233
 Se la domanda di revisione è conforme alle norme della legge, il presidente della
-Corte di cassazione126 la comunica alle altre parti ed assegna loro un termine per la
+Corte di cassazione128 la comunica alle altre parti ed assegna loro un termine per la
 presentazione delle loro osservazioni scritte.
 
-124
+126
 
 Nuovo testo giusta il n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime
 di reati, in vigore dal 1° gen. 1993 (RS 312.5).
-125 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
-126 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
+127 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
+128 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
 
 48
 
@@ -2486,8 +2498,8 @@ Organizzazione giudiziaria in materia penale
 312.0
 
 Art. 234
-La Corte di cassazione127 ordina, se ne è il caso, l’assunzione di prove. Può incaricare di ciò uno de’ suoi membri o rivolgersi, per rogatoria, all’autorità cantonale. La
-Corte di cassazione128 dà alle parti la facoltà di assistere all’assunzione delle prove.
+La Corte di cassazione129 ordina, se ne è il caso, l’assunzione di prove. Può incaricare di ciò uno de’ suoi membri o rivolgersi, per rogatoria, all’autorità cantonale. La
+Corte di cassazione130 dà alle parti la facoltà di assistere all’assunzione delle prove.
 Art. 235
 1 Esaurita l’assunzione delle prove, il presidente fissa alle parti un termine per la pre-
 
@@ -2498,10 +2510,10 @@ libere di comparire personalmente o di presentare per iscritto dei memoriali.
 Art. 236
 1 Se la domanda di revisione è fondata, la Corte di cassazione annulla la sentenza e
 
-rinvia l’accusato davanti alla Corte penale federale, la quale ordina un nuovo dibattimento.129
+rinvia l’accusato davanti alla Corte penale federale, la quale ordina un nuovo dibattimento.131
 2 Se la domanda di revisione concerne esclusivamente le pretese di diritto civile o è
 fatta nell’interesse di un condannato che sia morto o colpito da malattia mentale, la
-Corte di cassazione130 giudica essa stessa.
+Corte di cassazione132 giudica essa stessa.
 
 Art. 237
 1 Se, nella procedura di revisione, il condannato è assolto o se il verdetto toglie il
@@ -2510,26 +2522,26 @@ procedimento iniziato contro di lui, egli deve essere reintegrato in tutti i suo
 Le multe e le spese gli sono rimborsate. A sua richiesta, gli viene assegnata
 un’indennità adeguata, e la sentenza è pubblicata, a spese della Confederazione, nel
 Foglio federale e, se il tribunale lo reputa indicato, in altri giornali.
-2 Se il condannato è morto, la Corte di cassazione131 può, a richiesta degli interessati,
+2 Se il condannato è morto, la Corte di cassazione133 può, a richiesta degli interessati,
 
 assegnare un’adeguata indennità alle persone verso le quali il condannato aveva obblighi di assistenza o che hanno subito un torto particolare a cagione della sua condanna.
 Art. 238
 1 Se la domanda di revisione è respinta, le spese di procedura possono essere messe a
 
 carico del richiedente.
-2 Può essere assegnata un’indennità alla controparte.132
+2 Può essere assegnata un’indennità alla controparte.134
 
-127
-128
 129
+130
+131
 
 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-130 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
-131 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
-132 Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+132 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
+133 Ora: Corte di cassazione straordinaria (art. 12 cpv. 2 OG - RS 173.110).
+134 Introdotto dal n. 2 dell’all. della LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RS 312.5).
 
 49
@@ -2543,7 +2555,7 @@ Art. 239
 1 Le sentenze della Corte penale federale acquistano forza di cosa giudicata quando il
 
 termine di ricorso per cassazione è spirato senza che ne sia stato fatto uso o quando
-il ricorso è stato respinto.133
+il ricorso è stato respinto.135
 2 Quando si tratta di una pena di reclusione o d’un condannato che potrebbe sottrarsi
 all’esecuzione della pena o frapporvi ostacoli, il tribunale può ordinare l’immediata
 incarcerazione.
@@ -2559,7 +2571,7 @@ ritto federale non disponga altrimenti. L’alta vigilanza spetta alla Confedera
 Art. 241
 1 Il tribunale giudicante designa il Cantone incaricato d’eseguire una pena privativa
 
-della libertà o una misura.134
+della libertà o una misura.136
 2 La Confederazione rimborsa al Cantone le spese di mantenimento dei detenuti. La
 
 Camera d’accusa decide le contestazioni.
@@ -2573,11 +2585,11 @@ Art. 243
 Art. 244
 Le spese processuali che il condannato non avesse pagate entro il termine fissato saranno riscosse dalla cassa del Tribunale federale in via esecutiva.
 
-133
+135
 
 Nuovo testo giusta il n. I 3 della LF dell’8 ott. 1999 concernente la soppressione delle
 Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
-134 Nuovo testo giusta il n. III 4 della LF del 18 mar. 1971 che modifica il CP, in vigore dal
+136 Nuovo testo giusta il n. III 4 della LF del 18 mar. 1971 che modifica il CP, in vigore dal
 1° lug. 1971 (RS 311.0 in fine, disp. fin. mod. 18 mar. 1971).
 
 50
@@ -2587,10 +2599,10 @@ Organizzazione giudiziaria in materia penale
 312.0
 
 Capo quinto: Delle spese processuali
-Art. 245135
+Art. 245137
 Le spese sono stabilite secondo gli articoli da 146 a 161 della legge federale
-sull’organizzazione giudiziaria136, in quanto la presente legge non contenga disposizioni contrarie.
-Art. 246137
+sull’organizzazione giudiziaria138, in quanto la presente legge non contenga disposizioni contrarie.
+Art. 246139
 
 Parte terza:
 Procedura davanti ai tribunali cantonali in materia penale federale
@@ -2611,15 +2623,15 @@ L’autorità giudicante valuta liberamente le prove; essa non è vincolata da r
 concernenti le prove legali.
 Art. 250
 Il tribunale che, in caso di concorso di più reati o di più disposizioni penali, deve
-applicare simultaneamente la legge penale della Confederazione e quella del Cantone, commisurerà la pena a norma dell’articolo 21138.
+applicare simultaneamente la legge penale della Confederazione e quella del Cantone, commisurerà la pena a norma dell’articolo 21140.
 
-135
+137
 
 Nuovo testo giusta il n. 15 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 (RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. h; FF 1991 II 413).
-136 RS 173.110
-137 Abrogato dal n. 15 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-138 L’art. 21 è abrogato. Ora: a norma dell’art. 68 n. 1 CP (RS 311.0).
+138 RS 173.110
+139 Abrogato dal n. 15 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+140 L’art. 21 è abrogato. Ora: a norma dell’art. 68 n. 1 CP (RS 311.0).
 
 51
 
@@ -2635,12 +2647,12 @@ quando essa è stata fatta.
 2 In tutti i casi devono essere indicati i termini e le autorità di ricorso.
 3 Alla parte che ne fa richiesta sarà rilasciata gratuitamente copia della decisione.
 
-Art. 252139
+Art. 252141
 1 Nelle cause di diritto penale federale le autorità d’un Cantone devono prestare il
 
 loro concorso a quelle degli altri Cantoni, tanto durante il procedimento quanto per
 l’esecuzione della sentenza.
-2 ...140
+2 ...142
 3 La Camera d’accusa del Tribunale federale decide le contestazioni circa il rifiuto di
 assistenza o il rimborso di spese.
 
@@ -2663,8 +2675,8 @@ Art. 255
 Le sentenze di prima e di ultima istanza, nonchè le dichiarazioni di non doversi procedere, devono essere comunicate senz’indugio ed in copia integrale al Consiglio
 federale.
 
-139
-140
+141
+142
 
 52
 
@@ -2689,17 +2701,17 @@ contro leggi federali che conferiscono alla Confederazione un diritto di alta vi
 Art. 259
 Nei casi di procedimento per reati contro leggi federali che conferiscono alla Confederazione un diritto particolare di alta vigilanza, il procuratore generale può ordinare indagini, se gli atti punibili sono stati totalmente o parzialmente commessi
 all’estero o in più Cantoni.
-Art. 260 e 261141
+Art. 260 e 261143
 Art. 262
-1 e 2 ...142
+1 e 2 ...144
 3 Per quanto concerne il foro in caso di reati commessi da più coautori, la Camera
 
 d’accusa del Tribunale federale può derogare alle norme dell’articolo 349 del Codice
-penale svizzero.143
+penale svizzero.145
 
-141
-142
 143
+144
+145
 
 Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
 Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
@@ -2712,12 +2724,12 @@ Nuovo testo giusta l’art. 399 lett. d CP, in vigore dal 1° gen. 1942 (RS 311.
 Procedura penale federale
 
 Art. 263
-1 e 2 ...144
+1 e 2 ...146
 3 Per quanto concerne il foro in caso di concorso di reati, la Camera d’accusa del
-Tribunale federale può derogare alle norme dell’articolo 350 del Codice penale svizzero.145
-4 ...146
+Tribunale federale può derogare alle norme dell’articolo 350 del Codice penale svizzero.147
+4 ...148
 
-Art. 264147
+Art. 264149
 Se esiste contestazione sul foro competente tra le autorità di più Cantoni ovvero se
 l’accusato contesta la giurisdizione di un Cantone, la Camera d’accusa del Tribunale
 federale designa il Cantone in cui devono aver luogo il procedimento e il giudizio.
@@ -2738,14 +2750,14 @@ preso dal Consiglio federale in applicazione dell’articolo 265 capoverso 1 pre
 dall’autorità cantonale.
 Art. 267
 Entro dieci giorni, a contare dalla comunicazione della sentenza o della risoluzione
-del Consiglio federale148, il procuratore generale notifica per iscritto il suo ricorso
+del Consiglio federale150, il procuratore generale notifica per iscritto il suo ricorso
 all’autorità designata dalla legislazione cantonale come competente per riceverlo.
 
-144
-145
 146
 147
 148
+149
+150
 
 54
 
@@ -2761,8 +2773,8 @@ Organizzazione giudiziaria in materia penale
 312.0
 
 V. Del ricorso per cassazione alla Corte di cassazione del Tribunale
-federale149
-Art. 268150
+federale151
+Art. 268152
 Il ricorso alla Corte di cassazione del Tribunale federale è ammissibile:
 1.
 
@@ -2783,7 +2795,7 @@ Art. 269
 federale.
 2 È riservato il ricorso di diritto pubblico per violazione di diritti costituzionali.
 
-Art. 270151
+Art. 270153
 Possono ricorrere per cassazione:
 a.
 
@@ -2810,17 +2822,17 @@ e.
 
 la vittima se:
 1. era già parte nella procedura, nella misura in cui la decisione concerna
-le sue pretese civili o possa influenzare il giudizio in merito a queste ultime (art. 8 cpv. 1 lett. c della legge federale del 4 ottobre 1991152 concernente l’aiuto alle vittime di reati), o
+le sue pretese civili o possa influenzare il giudizio in merito a queste ultime (art. 8 cpv. 1 lett. c della legge federale del 4 ottobre 1991154 concernente l’aiuto alle vittime di reati), o
 
-149
-150
+151
+152
 
 Nuovo testo giusta l’art. 168 n. II OG, in vigore dal 1° gen. 1945 (RS 173.110).
 Nuovo testo giusta il n. I della LF del 25 giu. 1965, in vigore dal 1° gen. 1966
 (RU 1965 907 908; FF 1964 2047).
-151 Nuovo testo giusta il n. II 3 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+153 Nuovo testo giusta il n. II 3 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2719 2724; FF 1999 8431 8512).
-152 RS 312.5
+154 RS 312.5
 
 55
 
@@ -2857,30 +2869,30 @@ sizioni applicabili ai ricorsi per riforma in materia civile, non raggiunge l’
 necessario e non si tratta di una pretesa per la quale il ricorso per riforma in materia
 civile è ammissibile senza riguardo al valore litigioso, il ricorso per cassazione sulle
 conclusioni civili non è ammesso se non nel caso che la Corte di cassazione sia stata
-adita anche dell’azione penale.153
+adita anche dell’azione penale.155
 3 Il ricorso per cassazione è ammissibile senza questa restrizione, ove sia stato appli-
 
 cato il diritto cantonale invece di quello federale.
-4 Sono applicabili per analogia le disposizioni concernenti il ricorso adesivo.154
+4 Sono applicabili per analogia le disposizioni concernenti il ricorso adesivo.156
 
 Art. 272
 1 Il ricorso per cassazione deve essere depositato presso il Tribunale federale con-
 
 formemente all’articolo 273 entro 30 giorni dalla notifica del testo integrale della
-decisione.155
-2 ...156
+decisione.157
+2 ...158
 3 Se l’accusato muore prima della scadenza di questo termine, esso è computato dalla
 
-sua morte.157
+sua morte.159
 4 Se le conclusioni civili non possono formare l’oggetto di un ricorso per cassazione
 che congiuntamente con quelle penali (art. 271 cpv. 2), il termine per presentare e
 motivare il ricorso è prorogato, in favore della parte che impugna la decisione sol-
 
-153
-154
 155
 156
 157
+158
+159
 
 56
 
@@ -2902,7 +2914,7 @@ tanto sulle conclusioni civili, di dieci giorni dalla comunicazione del ricorso 
 altro interessato sulle conclusioni penali.
 5 Per il procuratore generale della Confederazione, il termine decorre dal giorno in
 
-cui l’autorità federale competente ha ricevuto il testo integrale della decisione impugnata.158
+cui l’autorità federale competente ha ricevuto il testo integrale della decisione impugnata.160
 6 Le parti devono poter consultare gli atti prima di presentare la motivazione del ri-
 
 corso.
@@ -2929,9 +2941,9 @@ prevalersi della violazione del diritto cantonale.
 2 L’atto di motivazione che non è conforme a queste regole, può essere rimandato e
 la parte diffidata a modificarlo entro un breve termine con la comminatoria
 d’inammissibilità del ricorso. È applicabile l’articolo 30 capoversi 2 e 3 della legge
-federale sulla organizzazione giudiziaria159.
+federale sulla organizzazione giudiziaria161.
 
-Art. 274160
+Art. 274162
 1 La Corte di cassazione comunica il ricorso all’istanza inferiore e le assegna un termine per depositare gli atti e le sue eventuali osservazioni.
 2 Le decisioni impugnabili con ricorso per cassazione devono essere motivate per
 
@@ -2944,12 +2956,12 @@ Art. 275
 1 Quando contro la decisione impugnata è pendente davanti all’autorità cantonale
 
 competente un ricorso per cassazione fondato sulla violazione del diritto cantonale o
-158
+160
 
 Nuovo testo giusta il n. II 3 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2719 2724; FF 1999 8431 8512).
-159 RS 173.110
-160 Nuovo testo giusta il n. II 3 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+161 RS 173.110
+162 Nuovo testo giusta il n. II 3 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2719 2724; FF 1999 8431 8512).
 
 57
@@ -2972,19 +2984,19 @@ di atti. La Corte di cassazione deve tenerne conto nella sua sentenza.
 5 Di regola, la Corte di cassazione soprassiede parimente alla sentenza sul ricorso per
 
 cassazione fino a decisione di un ricorso di diritto pubblico.
-Art. 275bis 161
+Art. 275bis 163
 È fatta salva la procedura semplificata secondo l’articolo 36a della legge federale
-sull’organizzazione giudiziaria162.
+sull’organizzazione giudiziaria164.
 Art. 276
 1 Se ordina uno scambio di scritti, la Corte di cassazione comunica l’atto di ricorso
 
-agli interessati e assegna loro un termine per presentare le osservazioni scritte.163
+agli interessati e assegna loro un termine per presentare le osservazioni scritte.165
 2 In via eccezionale, può essere consentito uno scambio ulteriore di scritti oppure un
 
 dibattimento.
 3 Ha luogo un dibattimento sul ricorso in cassazione per ciò che concerne le conclu-
 
-sioni civili, quando il valore ancora litigioso davanti all’ultima giurisdizione cantonale raggiunge 15 000 franchi almeno.164
+sioni civili, quando il valore ancora litigioso davanti all’ultima giurisdizione cantonale raggiunge 15 000 franchi almeno.166
 4 Le parti sono libere di presentarsi al dibattimento o di mandare al tribunale una
 
 memoria.
@@ -2993,14 +3005,14 @@ Quando la decisione impugnata è così difettosamente redatta che è impossibile
 senza comunicare l’atto di motivazione agli interessati e rinvia la causa all’autorità
 cantonale per nuovo giudizio.
 
-161
+163
 
 Nuovo testo giusta il n. 15 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 (RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. h; FF 1991 II 413).
-162 RS 173.110
-163 Nuovo testo giusta il n. 15 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+164 RS 173.110
+165 Nuovo testo giusta il n. 15 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 (RU 1992 288; RS 173.110.0 art. 2 cpv. 1 lett. h; FF 1991 II 413).
-164 Nuovo testo giusta il n. III della LF del 19 giu. 1959, in vigore dal 1° gen. 1960
+166 Nuovo testo giusta il n. III della LF del 19 giu. 1959, in vigore dal 1° gen. 1960
 (RU 1959 921 926).
 
 58
@@ -3037,25 +3049,25 @@ cantonale perchè decida di nuovo.
 Art. 278
 1 Le spese sono a carico della parte soccombente. Esse sono determinate giusta
 l’articolo 245. La Corte di cassazione, quando decide sulle conclusioni civili nel ricorso per cassazione, applica le tasse concernenti il ricorso per riforma in materia
-civile.165
+civile.167
 2 Se sono soccombenti, l’accusatore pubblico e il procuratore generale della Confe-
 
-derazione sono dispensati dal pagamento delle spese.166
+derazione sono dispensati dal pagamento delle spese.168
 3 Alla parte vincente può essere assegnata un’indennità a carico della cassa del Tri-
 
 bunale federale. L’accusatore pubblico del Cantone e il procuratore generale della
 Confederazione non hanno diritto ad indennità. La parte soccombente può essere
 condannata a rimborsare le spese alla cassa del Tribunale federale. L’accusatore
 pubblico del Cantone e il procuratore generale della Confederazione non sono in
-nessun caso tenuti a rimborsare le spese.167
+nessun caso tenuti a rimborsare le spese.169
 
-165
+167
 
 Nuovo testo giusta il n. III della LF del 19 giu. 1959, in vigore dal 1° gen. 1960
 (RU 1959 921 926).
-166 Introdotto dal n. III della LF del 19 giu. 1959, in vigore dal 1° gen. 1960
+168 Introdotto dal n. III della LF del 19 giu. 1959, in vigore dal 1° gen. 1960
 (RU 1959 921 926).
-167 Primitivo cpv. 2. Nuovo testo giusta il n. II 3 della LF del 23 giu. 2000, in vigore dal
+169 Primitivo cpv. 2. Nuovo testo giusta il n. II 3 della LF del 23 giu. 2000, in vigore dal
 1° gen. 2001 (RU 2000 2719 2724; FF 1999 8431 8512).
 
 59
@@ -3064,20 +3076,20 @@ Nuovo testo giusta il n. III della LF del 19 giu. 1959, in vigore dal 1° gen. 1
 
 Procedura penale federale
 
-Art. 278bis 168
-La revisione e l’interpretazione di sentenze della Corte di cassazione sono disciplinate dagli articoli 136-145 della legge federale sull’organizzazione giudiziaria169.
+Art. 278bis 170
+La revisione e l’interpretazione di sentenze della Corte di cassazione sono disciplinate dagli articoli 136-145 della legge federale sull’organizzazione giudiziaria171.
 
-Parte quarta: 170 ...
+Parte quarta: 172 ...
 Art. 279 a 320
 
-Parte quinta: 171 ...
+Parte quinta: 173 ...
 Art. 321 a 326
 
 Parte sesta: Riabilitazione. Sospensione della pena
 I. Della riabilitazione
-Art. 327 a 330172
+Art. 327 a 330174
 Art. 331
-1 Se la sentenza è stata pronunciata dalla Corte penale federale, la domanda di riabilitazione deve essere presentata a tale Corte.173
+1 Se la sentenza è stata pronunciata dalla Corte penale federale, la domanda di riabilitazione deve essere presentata a tale Corte.175
 2 Il presidente della Corte penale federale assume le informazioni necessarie.
 3 Egli sottopone, per preavviso, la domanda e gli atti al procuratore generale.
 
@@ -3088,12 +3100,12 @@ Art. 333
 
 Foglio federale ed in altri giornali.
 
-168
-169
 170
 171
 172
 173
+174
+175
 
 60
 
@@ -3119,15 +3131,15 @@ competente decide circa la domanda di riabilitazione in conformità delle dispos
 della presente legge.
 
 II. Della sospensione della pena
-Art. 335 a 338174
-Art. 339175
+Art. 335 a 338176
+Art. 339177
 Art. 340
 Se il tribunale deve applicare simultaneamente la legge penale della Confederazione
 e quella di un Cantone, la sospensione dell’esecuzione della pena deve essere regolata dalle disposizioni della legge applicabile al reato più grave.
 Art. 341
 1 Nelle cause giudicate dalla Corte penale federale, la revoca è pronunciata, a richie-
 
-sta del procuratore generale e dopo aver sentito il condannato, da tale Corte.176
+sta del procuratore generale e dopo aver sentito il condannato, da tale Corte.178
 2 I Cantoni designano le autorità competenti e regolano la procedura per la revoca
 nelle cause di diritto penale federale giudicate dalle loro autorità.
 
@@ -3135,16 +3147,15 @@ Parte settima: Disposizioni finali
 Art. 342
 1 A contare dall’entrata in vigore della presente legge sono abrogate le disposizioni
 contrarie emanate dalla Confederazione e dai Cantoni.
-2 Sono particolarmente abrogati:
 
-1.
+176
+177
+178
 
-la legge federale del 30 giugno 1849177 sul modo di procedere nei casi di
-contravvenzione alle leggi fiscali e di polizia della Confederazione;
-
-2.
-
-la legge federale del 27 agosto 1851178 sulla procedura penale federale;
+Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
+Abrogato dal n. 2 dell’all. al DPA (RS 313.0).
+Nuovo testo giusta il n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle
+Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 
 61
 
@@ -3152,44 +3163,45 @@ la legge federale del 27 agosto 1851178 sulla procedura penale federale;
 
 Procedura penale federale
 
+2 Sono particolarmente abrogati:
+
+1.
+
+la legge federale del 30 giugno 1849179 sul modo di procedere nei casi di
+contravvenzione alle leggi fiscali e di polizia della Confederazione;
+
+2.
+
+la legge federale del 27 agosto 1851180 sulla procedura penale federale;
+
 3.
 
-gli articoli 73 e 76 del Codice penale federale del 4 febbraio 1853179;
+gli articoli 73 e 76 del Codice penale federale del 4 febbraio 1853181;
 
 4.
 
 l’articolo 10 e il capitolo III (art. 105 a 174), nonchè l’articolo 220 numero 2
-della legge del 22 marzo 1893180 sull’organizzazione giudiziaria federale.
+della legge del 22 marzo 1893182 sull’organizzazione giudiziaria federale.
 
 Art. 343
-Con l’attuazione del Codice penale svizzero181, le disposizioni della presente legge
+Con l’attuazione del Codice penale svizzero183, le disposizioni della presente legge
 relative alla confisca (art. 71 e 72), alla competenza locale (art. 260 a 263), alla riabilitazione (art. 327 a 330) ed alla sospensione dell’esecuzione della pena (art. 335
 a 338) saranno sostituite dalle corrispondenti disposizioni di esso Codice.
 Art. 344
 Il Consiglio federale fissa il giorno in cui la presente legge entrerà in vigore.
-Data dell’entrata in vigore: 1° gennaio 1935182
+Data dell’entrata in vigore: 1° gennaio 1935184
 
-174
-175
-176
-177
-178
 179
 180
 181
-182
 
-62
-
-Abrogati(o) dall’art. 398 cpv. 2 lett. o CP (RS 311.0).
-Abrogato dal n. 2 dell’all. al DPA (RS 313.0).
-Nuovo testo giusta il n. I 3 della LF dell'8 ott. 1999 concernente la soppressione delle
-Assise federali, in vigore dal 1° mar. 2000 (RU 2000 505 511; FF 1999 6784).
 [RU I 88, 28 127 art. 227 cpv. 2]
 [RU II 734]
 [RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6. RU 54 799 art. 398 cpv. 2
 lett. a]
-[RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749; CS 1 148 art. 16 lett. c e in fine,
+182 [RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749; CS 1 148 art. 16 lett. c e in fine,
 disp. fin. mod. 20 giu. 1947. CS 3 499 art. 169]
-RS 311.0
-DCF del 2 ott. 1934 (RU 50 842).
+183 RS 311.0
+184 DCF del 2 ott. 1934 (RU 50 842).
+
+62
