@@ -4,8 +4,8 @@ sr: "747.224.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936"
 title: "Règlement de police pour la navigation du Rhin"
 lang: "fr"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20001001-fr-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3936_3936_3936/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3936_3936_3936-20010401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,18 @@ pour la navigation du Rhin1
 747.224.111.2
 
 Prescriptions temporaires
-(Etat le 29 août 2000)
+(Etat le 27 février 2001)
 
-L'Office fédéral de l'économie des eaux,
+L’Office fédéral de l’économie des eaux,
 arrête:2
 
 RO 1995 742
 1
 RS 747.224.111
 2
-N'étant pas publiées au RO, ces prescriptions temporaires ne figurent pas dans le présent
-recueil. Des tirés à part peuvent être obtenus auprès de l'EDMZ, 3003 Berne (voir RO
-1997 675, 1998 1128 2006 2033, 1999 1188 2165 2166, 2000 547 2118).
+N’étant pas publiées au RO, ces prescriptions temporaires ne figurent pas dans le présent
+recueil. Des tirés à part peuvent être obtenus auprès de l’EDMZ, 3003 Berne (voir RO
+1997 675, 1998 1128 2006 2033, 1999 1188 2165 2166, 2000 547 2118, 2001 447 448).
 
 1
 
