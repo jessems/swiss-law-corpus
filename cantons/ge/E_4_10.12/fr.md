@@ -1,0 +1,130 @@
+---
+jurisdiction: "GE"
+number: "E 4 10.12"
+title: "Règlement de l'office cantonal du casier judiciaire"
+lang: "fr"
+version: "1994-01-01"
+source: "https://www.lexfind.ch/tolv/171537/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31047"
+format: "pdf"
+---
+
+Règlement de l'office cantonal du casier judiciaire
+
+E 4 10.12
+
+Tableau historique
+du 19 décembre 1941
+(Entrée en vigueur : 1 er janvier 1942)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu les articles 62 et 359 à 364 du code pénal;
+vu l'ordonnance du Conseil fédéral sur le casier judiciaire, du 21 décembre 1973; (4)
+vu l'article 8 de la loi pénale genevoise, du 20 septembre 1941; (5)
+vu l'article 13, lettre i, de la loi d'application du code pénal et de la loi fédérale sur le droit pénal administratif, du 14 mars 1975, (5)
+arrête :
+Art. 1
+L'office cantonal du casier judiciaire, placé sous la direction du département des institutions, est rattaché au greffe de la Cour de justice.
+Art. 2
+1 Tous les jugements rendus dans le canton, contradictoirement ou par défaut, non frappés d'opposition et soumis à l'inscription à teneur des articles 62, 360 et 361 du code pénal, 9 à
+12 de l'ordonnance du Conseil fédéral, du 21 décembre 1973, et 8 de la loi pénale genevoise, du 20 septembre 1941, sont communiqués immédiatement à l'office cantonal du casier
+judiciaire par l'autorité qui a prononcé.(4)
+2 Il en est de même des décisions qui entraînent une modification des inscriptions ou concernent l'exécution des peines ou mesures de sûreté.
+Art. 3 (4)
+1 L'office inscrit au casier judiciaire les faits donnant lieu à inscription. Il procède à la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, 49, ch. 4, al. 2 du code pénal).
+Les communications sont transmises dans le délai d'un mois au bureau central suisse de police.
+2 Conformément à l'article 22 de l'ordonnance fédérale, les condamnations prononcées en vertu de la loi pénale genevoise font l'objet d'un contrôle spécial. Elles sont inscrites sur des
+fiches séparées. Ces condamnations sont éventuellement communiquées au bureau central suisse de police en vue de leur transmission au casier judiciaire du canton d'origine des
+condamnés.
+Art. 4
+Ce contrôle spécial est allégé par l'élimination et la destruction des fiches concernant :
+a) les personnes dont le décès a été communiqué par l'office cantonal de la population; (7)
+b) les personnes ayant 80 ans révolus.
+Art. 5
+1 Les communications se font au moyen de formules prévues à l'article 19 (4) de l'ordonnance fédérale.
+2 Elles sont établies, savoir :
+a) pour les infractions au code pénal ou à d'autres lois fédérales : en deux exemplaires s'il s'agit de ressortissants du canton et en trois exemplaires si elles concernent des
+ressortissants d'un autre canton ou des étrangers;
+b) pour les infractions à la loi pénale genevoise : en deux exemplaires.
+Art. 6
+L'office cantonal de la population (7) communique chaque mois à l'office la liste des personnes décédées dans le canton.
+Art. 7
+1 Toute personne de nationalité genevoise, justifiant de son identité et se présentant elle-même ou par mandataire spécialement autorisé, peut obtenir, sur sa demande, délivrance d'un
+extrait général de son casier judiciaire.
+2 Cet extrait ne vaut que depuis la date de l'acquisition de la nationalité genevoise. Mention en est faite expressément sur ledit extrait.
+3 L'extrait contient :
+a) l'état civil du titulaire;
+b) les condamnations ou mesures de sûreté;
+c) les décisions entraînant une modification des inscriptions figurant au casier;
+d) la juridiction qui a prononcé.
+4 Il ne contient pas :
+a) les condamnations radiées;
+b) les peines d'amende seules prononcées en vertu de la loi pénale genevoise;
+c) les condamnations prononcées avec sursis en vertu de la même loi à moins qu'elles ne soient devenues effectives par une condamnation postérieure pour infraction aux lois
+fédérales ou cantonales.
+5 S'il n'existe aucune fiche au nom du requérant ou que celui-ci soit au bénéfice d'une des causes prévues à l'alinéa 4, l'office délivre un extrait sans mention en traçant, sur l'espace
+réservé à l'indication des condamnations, une barre transversale.
+Art. 8
+1 L'office du casier judiciaire délivre à toute personne qui n'est pas ressortissante du canton ou qui a acquis la nationalité genevoise par naturalisation ou mariage, sur sa demande, un
+certificat constatant s'il y a lieu, qu'elle n'a pas subi de condamnation à Genève.
+2 Ce certificat mentionne expressément qu'il ne concerne que le casier judiciaire cantonal.
+3 S'il existe une fiche de condamnation, l'office délivre un extrait établi conformément à l'article 6.
+Art. 9
+1 Le coût de l'extrait ou du certificat prévus aux articles 7 et 8 est de 15 F. (6)
+2 Ces pièces sont dispensées du timbre et de l'enregistrement.
+3 Les indigents peuvent les obtenir gratuitement.
+4 Elles ne peuvent, en aucun cas, être délivrées à un tiers.
+Art. 10(4)
+Les extraits délivrés aux autorités le sont gratuitement, sous la réserve prévue à l'article 18, chiffre 2, de l'ordonnance fédérale.
+Art. 11
+1 L'office signale immédiatement au département des institutions les cas où il y a doute au sujet de la mention à insérer dans les extraits délivrés ou sur le droit du requérant à
+demander la délivrance d'un extrait.
+2 Le département statue, sous réserve de recours au Tribunal administratif. (2)
+Art. 12
+Est abrogé le règlement d'exécution de la loi du 17 mars 1900 sur l'organisation d'un office du casier judiciaire, du 29 juin 1900.
+Art. 13
+Le présent règlement entre en vigueur le 1 er janvier 1942.
+
+RSG
+
+Intitulé
+
+E 4 10.12
+
+R de l'office cantonal du casier judiciaire
+
+Date d'adoption
+
+Entrée en vigueur
+
+19.12.1941
+
+01.01.1942
+
+10.08.1966
+01.06.1971
+05.02.1975
+06.08.1975
+25.08.1976
+01.12.1982
+24.02.1993
+22.12.1993
+
+18.08.1966
+21.06.1971
+13.02.1975
+14.08.1975
+02.09.1976
+09.12.1982
+25.05.1993
+01.01.1994
+
+Modifications :
+1. n.t. : 9/1
+2. n.t. : 11/2
+3. n.t. : 9/1
+4. n.t. : 2°-3°cons., 2/1, 3, 5/1, 10
+5. n. : 4°cons.; n.t. : 3°cons.
+6. n.t. : 9/1
+7. n.t. : 4/a, 6
+8. n.t. : dénomination du département (1, 11)
