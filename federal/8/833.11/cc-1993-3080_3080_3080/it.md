@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20010101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 28 dicembre 2000)
+del 10 novembre 1993 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
-visto l’articolo 108 della legge federale del 19 giugno 19921 sull’assicurazione militare (LAM);
-visto l’articolo 61 capoverso 1 della legge sull’organizzazione dell’amministrazione
-(LOA)2,3
+visto l’articolo 108 della legge federale del 19 giugno 19921
+sull’assicurazione militare (LAM);
+visto l’articolo 61 capoverso 1 della legge sull’organizzazione
+dell’amministrazione (LOA)2,3
 ordina:
 
 Sezione 1: Presupposti della responsabilità della Confederazione
@@ -58,7 +59,7 @@ Nuovo testo giusta il n. I dell’O del 6 giu. 1994 (RU 1994 1400).
 RS 510.10
 5
 [RU 1994 2907, 1996 1182, 1997 143, 1998 1587, 1999 1223. RU 1999 2903 art. 120
-lett. b]. Vedi ora l'O del 20 sett. 1999 (RS 512.21).
+lett. b]. Vedi ora l’O del 20 sett. 1999 (RS 512.21).
 6
 [RU 1994 2951, 1995 703 5338, 1997 244 2826, 1999 941 art. 150 1295. RU 1999 2903
 art. 120 lett. c]
@@ -139,11 +140,25 @@ seguenti corsi o collabora come monitore, funzionario o personale ausiliario:
 12
 13
 14
+
 15
 16
 17
 
 2
+
+Nuovo testo giusta il n. I dell’O del 23 giu. 1999 (RU 1999 2172).
+RS 510.10
+[RU 1990 1943, 1992 388 art. 14 cpv. 2 lett. b, 1995 113, 1996 161, 1997 13, 1999 2903
+art. 121 n. 2, 2000 2429 n. II 2, 2001 190 n. I art. 121 n. 2. RO 2001 2197 allegato n. I
+29]
+[RU 1997 171, 2000 2858. RU 2001 2197 allegato n. I 28]
+Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
+Introdotto dal n. I dell’O del 23 giu. 1999 (RU 1999 2172).
+
+833.11
+
+Ordinanza
 
 a.
 
@@ -152,17 +167,6 @@ corsi d’istruzione premilitare al tiro (corsi per giovani tiratori);
 b.
 
 corsi d’identificazione di aerei;
-
-Nuovo testo giusta il n. I dell’O del 23 giu. 1999 (RU 1999 2172).
-RS 510.10
-RS 512.41
-RS 510.22
-Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
-Introdotto dal n. I dell’O del 23 giu. 1999 (RU 1999 2172).
-
-833.11
-
-Ordinanza
 
 c.
 
@@ -238,16 +242,11 @@ Attività militare volontaria o sportiva militare fuori servizio
 1 È considerato partecipante a un’attività militare volontaria o sportiva militare fuori
 
 servizio ai sensi dell’articolo 1 capoverso 1 lettera g numero 3 della legge, segnatamente, chiunque è autorizzato, conformemente alle prescrizioni, a partecipare o collabora come monitore, funzionario o personale ausiliario a:
+a.
 
 18
 
-a.
-
 corsi fuori servizio, gare ed esercizi della truppa;
-
-b.
-
-corsi, esercizi, esami e gare nazionali, regionali, cantonali e locali delle associazioni, delle società e delle organizzazioni militari;
 
 RS 512.31
 
@@ -255,7 +254,11 @@ RS 512.31
 
 833.11
 
+b.
+
 Assicurazione militare
+
+corsi, esercizi, esami e gare nazionali, regionali, cantonali e locali delle associazioni, delle società e delle organizzazioni militari;
 
 c.
 
@@ -304,13 +307,6 @@ Servizio civile
 ottobre 199523 sul servizio civile e all’ordinanza dell’11 settembre 199624 sul servizio civile.
 2 L’assicurazione militare esplica i suoi effetti parimenti durante un congedo e durante l’interruzione di un periodo di impiego.25
 
-Art. 8
-
-Assicurazione facoltativa
-
-1 È considerato pensionato ai sensi dell’articolo 2 capoverso 1 della legge chiunque
-
-è pensionato regolarmente o anticipatamente.
 19
 20
 21
@@ -333,6 +329,13 @@ Introdotto dal n. I dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2
 
 Ordinanza
 
+Art. 8
+
+Assicurazione facoltativa
+
+1 È considerato pensionato ai sensi dell’articolo 2 capoverso 1 della legge chiunque
+
+è pensionato regolarmente o anticipatamente.
 2 La domanda di
 
 adesione all’assicurazione facoltativa deve essere notificata per
@@ -371,21 +374,16 @@ medico civile e in stabilimenti a cui è ricorso il servizio medico della truppa
 oppure in quelli a cui è ricorso direttamente l’assicurato nei casi urgenti.29
 3 L’assicurazione militare risarcisce le spese per visite di accertamento nonché per
 misure profilattiche durante il servizio o per accertamenti medici effettuati su richiesta di organi delle commissioni per la visita sanitaria.
-4 Finché un militare o una persona che presta servizio di protezione civile o servizio
 
-civile ha diritto al soldo, a un importo per le piccole spese personali e a indennità
-secondo la legge federale del 25 settembre 195230 sulle indennità di perdita di guadagno in caso di servizio militare, servizio civile o servizio di protezione civile, il
 26
 27
 28
 29
-30
 
 Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
 RS 832.20
 Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
 Nuovo testo giusta il n.8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
-RS 834.1
 
 5
 
@@ -393,6 +391,10 @@ RS 834.1
 
 Assicurazione militare
 
+4 Finché un militare o una persona che presta servizio di protezione civile o servizio
+
+civile ha diritto al soldo, a un importo per le piccole spese personali e a indennità
+secondo la legge federale del 25 settembre 195230 sulle indennità di perdita di guadagno in caso di servizio militare, servizio civile o servizio di protezione civile, il
 diritto all’indennità giornaliera dell’assicurazione militare è sospeso.31 La perdita
 d’indennità secondo la legge federale sulle indennità di perdita di guadagno non è
 risarcita in caso di licenziamento anticipato dal servizio.
@@ -423,22 +425,15 @@ I chiropratici, le levatrici, le persone che dispensano cure previa prescrizione
 sensi degli articoli 44, 45, 47 a 50, 53 e 54 dell’ordinanza del 27 giugno 199533 sull’assicurazione malattie, possono praticare anche per l’assicurazione militare. Il Dipartimento federale dell’interno (Dipartimento) può designare altre persone come
 personale paramedico, che possono esercitare per l’assicurazione militare nel quadro
 dell’autorizzazione cantonale.
-Art. 13
 
-Convenzioni
-
-1 Le convenzioni sulla collaborazione e sulle tariffe conformemente all’articolo 26
-
-della legge stipulate tra l’assicurazione militare e i medici, i dentisti, i chiropratici e
-il personale paramedico vanno concluse a livello nazionale.
-2 Le convenzioni sulla collaborazione e sulle tariffe stipulate tra l’assicurazione militare e gli stabilimenti ospedalieri, di cura e di ricovero devono inoltre regolare la
-
+30
 31
 32
 33
 
 6
 
+RS 834.1
 Nuovo testo giusta il n.8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
 Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare, in
 vigore dal 1° gen. 1996 (RS 832.102).
@@ -448,6 +443,15 @@ RS 832.102
 
 Ordinanza
 
+Art. 13
+
+Convenzioni
+
+1 Le convenzioni sulla collaborazione e sulle tariffe conformemente all’articolo 26
+
+della legge stipulate tra l’assicurazione militare e i medici, i dentisti, i chiropratici e
+il personale paramedico vanno concluse a livello nazionale.
+2 Le convenzioni sulla collaborazione e sulle tariffe stipulate tra l’assicurazione militare e gli stabilimenti ospedalieri, di cura e di ricovero devono inoltre regolare la
 fatturazione supplementare per la cura degli assicurati che, su loro richiesta o su richiesta dei loro congiunti, non sono ricoverati nel reparto comune.
 3 Il termine per la disdetta delle convenzioni sulla collaborazione o sulle tariffe è di
 almeno un anno.
@@ -481,17 +485,6 @@ d’invalidità secondo l’articolo 40 capoverso 3 della legge ammonta a 125 63
 
 considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro
 secondo l’articolo 28 capoverso 3 o del grado d’invalidità secondo l’articolo 40 capoverso 4 della legge.
-Art. 16
-
-Guadagno assicurato in caso d’indennità giornaliera
-
-1 È considerato guadagno assicurato la somma delle prestazioni dovute all’assicurato
-
-come rimunerazione di un’attività lucrativa principale o accessoria. È convertito in
-guadagno annuo e diviso per 365.
-2 È considerato guadagno assicurato per i dipendenti il salario al lordo dei contributi
-del lavoratore alle assicurazioni sociali. I contributi del datore di lavoro non sono
-considerati.
 
 34
 35
@@ -508,8 +501,19 @@ dell’assicurazione militare all’evoluzione dei salari e dei prezzi, in vigor
 
 833.11
 
+Art. 16
+
 Assicurazione militare
 
+Guadagno assicurato in caso d’indennità giornaliera
+
+1 È considerato guadagno assicurato la somma delle prestazioni dovute all’assicurato
+
+come rimunerazione di un’attività lucrativa principale o accessoria. È convertito in
+guadagno annuo e diviso per 365.
+2 È considerato guadagno assicurato per i dipendenti il salario al lordo dei contributi
+del lavoratore alle assicurazioni sociali. I contributi del datore di lavoro non sono
+considerati.
 3 È considerato guadagno assicurato per gli indipendenti il reddito netto aziendale,
 che nella contabilità commerciale risulta dal bilancio di esercizio e negli altri casi
 dal reddito lordo detratti i costi di produzione e, se del caso, gli ammortamenti, le
@@ -554,11 +558,6 @@ militare risarcisce al datore di lavoro, insieme all’indennità giornaliera, i
 del datore di lavoro inerenti a quest’ultima per l’AVS, l’assicurazione per
 l’invalidità, l’ordinamento delle indennità di perdita di guadagno e l’assicurazione
 contro la disoccupazione.
-2 L’assicurazione militare deduce dall’indennità giornaliera che in via eccezionale
-versa direttamente all’assicurato i contributi del lavoratore all’AVS,
-all’assicurazione per l’invalidità, all’ordinamento delle indennità di perdita di guadagno e all’assicurazione contro la disoccupazione e assume i contributi del datore
-di lavoro. Versa i contributi alla Cassa federale di compensazione e li conteggia con
-quest’ultima.
 
 8
 
@@ -566,6 +565,11 @@ quest’ultima.
 
 Ordinanza
 
+2 L’assicurazione militare deduce dall’indennità giornaliera che in via eccezionale
+versa direttamente all’assicurato i contributi del lavoratore all’AVS, all’assicurazione per l’invalidità, all’ordinamento delle indennità di perdita di guadagno e
+all’assicurazione contro la disoccupazione e assume i contributi del datore di lavoro.
+Versa i contributi alla Cassa federale di compensazione e li conteggia con
+quest’ultima.
 3 Le disposizioni dell’articolo 6quater e dell’articolo 8bis dell’ordinanza del 31 ottobre
 
 194737 sull’assicurazione per la vecchiaia e per i superstiti (OAVS) concernenti i
@@ -588,6 +592,12 @@ dell’assicurazione militare
 1 La deduzione in caso di ricovero temporaneo in uno stabilimento ospedaliero, in
 
 un centro di accertamento medico o in centri di integrazione (esclusi il giorno d’entrata e d’uscita) ammonta, per giorno di soggiorno, al:
+
+37
+38
+39
+40
+
 a.
 
 20 per cento dell’indennità giornaliera o della rendita integrale d’invalidità,
@@ -600,20 +610,6 @@ b.
 ma al massimo 10 franchi per i coniugati e per le persone sole con obblighi
 di sostentamento o di assistenza.
 
-2 La deduzione in caso di ricovero prolungato in uno stabilimento ospedaliero, in
-
-una clinica psichiatrica, in una casa per anziani e di cura o in un istituto analogo
-ammonta, per giorno di soggiorno, al:
-a.
-
-37
-38
-39
-40
-
-40 per cento dell’indennità giornaliera o della rendita integrale d’invalidità,
-ma al massimo 40 franchi per le persone sole senza obblighi di sostentamento o di assistenza;
-
 RS 831.101
 Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000
 2637).
@@ -625,9 +621,18 @@ Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 200
 
 833.11
 
-b.
-
 Assicurazione militare
+
+2 La deduzione in caso di ricovero prolungato in uno stabilimento ospedaliero, in
+
+una clinica psichiatrica, in una casa per anziani e di cura o in un istituto analogo
+ammonta, per giorno di soggiorno, al:
+a.
+
+40 per cento dell’indennità giornaliera o della rendita integrale d’invalidità,
+ma al massimo 40 franchi per le persone sole senza obblighi di sostentamento o di assistenza;
+
+b.
 
 30 per cento dell’indennità giornaliera o della rendita integrale d’invalidità,
 ma al massimo 30 franchi per i coniugati e le persone sole con obblighi di
@@ -671,13 +676,6 @@ rendita secondo l’anno determinante.
 se dell’importo massimo del guadagno annuo assicurato, sono adeguate in funzione
 del guadagno che sarebbe determinante se non fosse considerato il guadagno massimo.
 4 Le rendite fissate per un tempo determinato non vengono adeguate.
-5 Tutte le rendite che non sono adeguate e che finora erano calcolate sull’importo
-massimo del guadagno annuo assicurato sono ricalcolate sul guadagno annuo che
-avrebbe dovuto servire da base per la determinazione della rendita senza considerare
-il guadagno massimo assicurato.
-6 Il nuovo importo massimo del guadagno annuo assicurato va tutt’al più considerato
-
-per tutte le rendite.
 
 41
 
@@ -690,9 +688,16 @@ Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 200
 
 Ordinanza
 
-7 La comunicazione dell’adeguamento delle rendite avviene senza formalità secondo
-l’articolo 96 della legge. Su richiesta dell’assicurato, la comunicazione avviene secondo la procedura definita negli articoli 97 a 99 della legge.
+5 Tutte le rendite che non sono adeguate e che finora erano calcolate sull’importo
+massimo del guadagno annuo assicurato sono ricalcolate sul guadagno annuo che
+avrebbe dovuto servire da base per la determinazione della rendita senza considerare
+il guadagno massimo assicurato.
+6 Il nuovo importo massimo del guadagno annuo assicurato va tutt’al più considerato
 
+per tutte le rendite.
+7 La comunicazione dell’adeguamento delle rendite avviene senza formalità secondo
+
+l’articolo 96 della legge. Su richiesta dell’assicurato, la comunicazione avviene secondo la procedura definita negli articoli 97 a 99 della legge.
 Art. 25
 
 Determinazione di rendite per menomazione dell’integrità
@@ -728,14 +733,6 @@ Riscatto della rendita per menomazione dell’integrità
 Il valore attuale della rendita viene calcolato fondandosi sull’importo annuo che serve da base per il calcolo delle rendite, applicato al momento dell’emanazione della
 decisione. Se una rendita è concessa retroattivamente, le quote mensili della rendita
 devono essere pagate successivamente.
-Art. 28
-
-Visita medica prima del reclutamento
-
-1 Gli organi militari competenti rendono attenti i reclutandi al momento dell’iscri-
-
-zione o dell’informazione sul reclutamento che, prima dello stesso, possono sottoporsi a una visita medica a carico dell’assicurazione militare ai sensi dell’articolo 63
-della legge.
 42
 
 Nuovo testo giusta l’art. 7 dell’O 01 dell’8 nov. 2000 sull’adeguamento delle prestazioni
@@ -746,13 +743,23 @@ dell’assicurazione militare all’evoluzione dei salari e dei prezzi, in vigor
 
 833.11
 
+Art. 28
+
 Assicurazione militare
 
+Visita medica prima del reclutamento
+
+1 Gli
+
+organi militari competenti rendono attenti i reclutandi al momento
+dell’informazione preliminare o alla giornata informativa che, prima delle giornate
+di reclutamento, possono sottoporsi a una visita medica a carico dell’assicurazione
+militare ai sensi dell’articolo 63 della legge.43
 2 Chiunque desidera sottoporsi a una tale visita deve inviare una domanda scritta al
-Gruppo della sanità.43
+Gruppo della sanità.44
 3 Il Gruppo della sanità decide in merito alla domanda e determina tipo ed entità
 
-della visita medica.44
+della visita medica.45
 
 Sezione 3: Rapporti con terzi
 Art. 29
@@ -764,8 +771,7 @@ Spese supplementari e perdita di guadagno dei congiunti
 deve essere diminuita delle spese di trattamento o di assistenza provocate all’assicurato dall’evento assicurato e della perdita di guadagno dei suoi congiunti, nella misura in cui tali spese e perdite non siano coperte da altre prestazioni dell’assicurazione militare.
 2 L’assicurazione militare tiene conto dei danni supplementari fatti valere giusta il
 capoverso 1 operando, secondo le circostanze, una diminuzione dell’importo della
-riduzione ordinaria o accordando un risarcimento diretto dei danni supplementari
-fino all’importo della riduzione ordinaria annuale.
+riduzione ordinaria o accordando un risarcimento diretto dei danni supplementari fino all’importo della riduzione ordinaria annuale.
 
 Art. 30
 
@@ -784,16 +790,15 @@ Coordinamento con l’assicurazione contro gli infortuni
 ge, l’assicuratore che deve accordare prestazioni a causa dell’effettivo aggravamento
 dell’affezione.
 2 Finché è tenuto a versare prestazioni per l’effettivo aggravamento dell’affezione,
-l’assicuratore deve pure accordare prestazioni per le conseguenze tardive e le ricadute di un infortunio anteriore. Le prestazioni saranno in seguito accordate dall’assicuratore tenuto alle prestazioni per l’infortunio anteriore.
-3 Se il beneficiario di una rendita accordata per un infortunio precedente è vittima di
+l’assicuratore deve pure accordare prestazioni per le conseguenze tardive e le ricadu-
 
-un nuovo infortunio che modifica il grado d’invalidità, l’assicuratore tenuto alle prestazioni per il primo infortunio deve continuare a versare la rendita assegnata fino ad
-allora. Il secondo assicuratore deve accordare una rendita corrispondente alla differenza tra l’invalidità effettiva e quella esistente prima del secondo infortunio. Se
 43
 44
+45
 
 12
 
+Nuovo testo giusta il n. 7 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
 Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
 Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2751).
 
@@ -801,6 +806,11 @@ Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 199
 
 Ordinanza
 
+te di un infortunio anteriore. Le prestazioni saranno in seguito accordate dall’assicuratore tenuto alle prestazioni per l’infortunio anteriore.
+3 Se il beneficiario di una rendita accordata per un infortunio precedente è vittima di
+
+un nuovo infortunio che modifica il grado d’invalidità, l’assicuratore tenuto alle prestazioni per il primo infortunio deve continuare a versare la rendita assegnata fino ad
+allora. Il secondo assicuratore deve accordare una rendita corrispondente alla differenza tra l’invalidità effettiva e quella esistente prima del secondo infortunio. Se
 l’assicurazione militare, giusta l’articolo 4 capoverso 3 della legge, accorda la rendita intera per l’affezione al secondo organo doppio, l’assicuratore contro gli infortuni che dovrebbe pagare una rendita per questa seconda affezione le versa il valore
 capitalizzato di questa rendita, senza indennità di rincaro, calcolata secondo le disposizioni legali a lui applicabili.
 4 Se l’infortunio è connesso con un’affezione preesistente, l’assicuratore competente
@@ -820,10 +830,8 @@ contro gli infortuni
 razione per la vecchiaia e i superstiti, dell’assicurazione per l’invalidità e dell’assicurazione contro gli infortuni, sono computate integralmente, fatti salvi i capoversi 2 e 3:
 a.
 
-le rendite dell’assicurazione per la vecchiaia e i superstiti e
-dell’assicurazione per l’invalidità (incluse le rendite suppletive) e quelle
-dell’assicurazione contro gli infortuni che concorrono con le rendite
-dell’assicurazione militare; le rendite vedovili e per orfani sono cumulate;
+le rendite dell’assicurazione per la vecchiaia e i superstiti e dell’assicurazione per l’invalidità (incluse le rendite suppletive) e quelle dell’assicurazione contro gli infortuni che concorrono con le rendite dell’assicurazione
+militare; le rendite vedovili e per orfani sono cumulate;
 
 b.
 
@@ -831,15 +839,14 @@ le indennità di rincaro;
 
 c.
 
-i redditi di un’attività lucrativa che il beneficiario di una rendita
-dell’assicurazione militare e dell’assicurazione per l’invalidità o
-dell’assicurazione contro gli infortuni riscuote o potrebbe ancora riscuotere
-in virtù della sua capacità parziale di guadagno.
+i redditi di un’attività lucrativa che il beneficiario di una rendita dell’assicurazione militare e dell’assicurazione per l’invalidità o dell’assicurazione
+contro gli infortuni riscuote o potrebbe ancora riscuotere in virtù della sua
+capacità parziale di guadagno.
 
-2 ...45
+2 ...46
 3 Gli assegni e le indennità per grandi invalidi non sono computati.
 
-45
+46
 
 Abrogato dal n. I dell’O del 18 set. 2000 (RU 2000 2637).
 
@@ -877,14 +884,14 @@ scelta.
 4 È esclusa una restituzione da parte dell’assicurato delle spese relative di patrocinio
 gratuito cui avrebbe diritto.
 
-Art. 3446
+Art. 3447
 
 Opposizione
 
 L’opposizione prevista dall’articolo 99 della legge può essere fatta per iscritto o durante un colloquio personale e deve essere motivata. L’assicurazione militare iscrive
 le opposizioni presentate oralmente in un verbale che l’opponente deve firmare.
 
-Sezione 4a:47 Comunicazione di dati
+Sezione 4a:48 Comunicazione di dati
 Art. 34a
 
 Spese di comunicazione e di pubblicazione dei dati
@@ -892,15 +899,15 @@ Spese di comunicazione e di pubblicazione dei dati
 1 Nei casi di cui all’articolo 95a capoverso 6 della legge, è riscosso un emolumento
 
 se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche
-particolari. L’importo di questo emolumento corrisponde a quelli fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 196948 sulle tasse e spese nella procedura amministrativa.
+particolari. L’importo di questo emolumento corrisponde a quelli fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 196949 sulle tasse e spese nella procedura amministrativa.
 2 Per le pubblicazioni di cui all’articolo 95a capoverso 4 della legge è riscosso un
 emolumento a copertura delle spese.
 3 L’emolumento può essere ridotto o condonato se l’assoggettato è indigente o per
 altri motivi giustificati.
 
-46
 47
 48
+49
 
 14
 
@@ -917,9 +924,9 @@ Art. 34b
 Contestazioni
 
 L’assicurazione militare decide mediante decisione incidentale le contestazioni relative alla comunicazione di dati.
-Art. 3549
+Art. 3550
 
-Sezione 5:50
+Sezione 5:51
 Compiti e organizzazione dell’Ufficio federale dell’assicurazione
 militare
 Art. 35a
@@ -931,9 +938,9 @@ Compiti
 litare.
 2 In caso di richieste di risarcimento per affezioni di civili che, secondo la legge mi-
 
-litare del 3 febbraio 199551, sono a carico della Confederazione, l’Ufficio chiarisce i
+litare del 3 febbraio 199552, sono a carico della Confederazione, l’Ufficio chiarisce i
 fatti per il Dipartimento federale della difesa, della protezione della popolazione e
-dello sport e, eventualmente, effettua una valutazione medica. Le disposizioni procedurali del diritto dell’assicurazione militare sono applicabili.52
+dello sport e, eventualmente, effettua una valutazione medica. Le disposizioni procedurali del diritto dell’assicurazione militare sono applicabili.53
 3 L’Ufficio gestisce una clinica a Novaggio, che assicura l’esame, la cura e la riabilitazione dei pazienti a carico dell’assicurazione militare e dei pazienti civili.
 4 La Clinica fornisce, inoltre, prestazioni per l’esercito nei limiti delle proprie competenze.
 
@@ -941,18 +948,18 @@ Art. 35b
 
 Organizzazione
 
-L’Ufficio è decentralizzato e gestisce unità amministrative con sede a Berna, Ginevra, San Gallo e Bellinzona, nonché la clinica federale di riabilitazione di Novaggio.53
+L’Ufficio è decentralizzato e gestisce unità amministrative con sede a Berna, Ginevra, San Gallo e Bellinzona, nonché la clinica federale di riabilitazione di Novaggio.54
 
 1
 
 2 Esso disciplina l’organizzazione interna delle sue unità amministrative e ne stabilisce le competenze in materia di procedura amministrativa e di procedura giudiziaria
 ai sensi degli articoli 85 a 107 della legge.
 
-49
 50
 51
 52
 53
+54
 
 Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2919).
 Introdotto dal n. I dell’O del 6 giu. 1994 (RU 1994 1400).
@@ -966,39 +973,39 @@ Nuovo testo giusta il n. I dell’O del 19 nov. 1997, in vigore dal 1° gen. 199
 
 Assicurazione militare
 
-Sezione 6:54 Disposizioni finali
+Sezione 6:55 Disposizioni finali
 Art. 36
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 20 marzo 196455 sull’assicurazione militare e il decreto federale
-dell’8 maggio 196856 che mette i civili al beneficio dell’assicurazione militare sono
+L’ordinanza del 20 marzo 196456 sull’assicurazione militare e il decreto federale
+dell’8 maggio 196857 che mette i civili al beneficio dell’assicurazione militare sono
 abrogati.
 Art. 37
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 28 ottobre 199257 concernente l’adeguamento delle prestazioni
+1. L’ordinanza del 28 ottobre 199258 concernente l’adeguamento delle prestazioni
 dell’assicurazione militare all’evoluzione dei salari e dei prezzi è modificata come
 segue:
 Art. 5 e 7
 Abrogati
-2. L’ordinanza del 22 febbraio 198958 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è modificata come segue:
+2. L’ordinanza del 22 febbraio 198959 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è modificata come segue:
 Art. 8 cpv. 1 e 3
 ...
-Art. 3859
+Art. 3860
 Art. 39
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
-54
 55
 56
 57
 58
 59
+60
 
 16
 
