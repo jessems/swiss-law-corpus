@@ -4,21 +4,21 @@ sr: "916.351.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/312"
 title: "Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der Milchproduktion"
 lang: "de"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/312/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-312-20001101-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/312/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-312-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung dse EVD
 über die Qualitätssicherung
-bei der Milchproduktion
+bei der Milchproduktion1
 
 916.351.021.1
 
-vom 13. April 1999 (Stand am 28. November 2000)
+vom 13. April 1999 (Stand am 18. Februar 2003)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 4 der Milchqualitätsverordnung vom 7. Dezember 19981,
+gestützt auf Artikel 4 der Milchqualitätsverordnung vom 7. Dezember 19982,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -39,7 +39,7 @@ Kuhmilch produzieren und diese oder daraus hergestellte Produkte vermarkten.
 2 Die
 
 Betriebs- und Gemeinschaftsformen bestimmen sich nach dem 2. Kapitel
-2. Abschnitt der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19982.
+2. Abschnitt der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19983.
 Weitere Begriffe, die in dieser Verordnung verwendet werden, sind im Anhang 1
 umschrieben.
 Art. 3
@@ -57,11 +57,13 @@ eingesetzten Mittel und Hilfsstoffe bestimmungsgemäss verwendet werden.
 Produzentin oder Produzent.
 
 AS 1999 1930
-SR 916.351.0
-SR 910.91
-
-1
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
 2
+SR 916.351.0
+3
+SR 910.91
+1
 
 1
 
@@ -74,7 +76,7 @@ Art. 4
 1 Die Futterflächen dürfen nicht übertrieben, einseitig oder zur falschen Zeit gedüngt
 
 werden. Bei der Nutzung von Futterflächen darf das Futter nicht mit Hof- und Abfalldünger verschmutzt sein.
-2 Die Lieferscheine für Klärschlamm sind zwei Jahre aufzubewahren.
+2 Die Lieferscheine für Klärschlamm sind drei Jahre aufzubewahren.4
 3 Bei der Feldrand-Kompostierung sind die Weisungen und Empfehlungen des Instituts für Umweltschutz und Landwirtschaft der Eidgenössischen Forschungsanstalt
 für Agrarökologie und Landbau sowie die Richtlinien der zuständigen kantonalen
 Stelle zu beachten.
@@ -116,21 +118,26 @@ zur Fütterung bereitgestellt wird, eine Nachgärung auftritt.
 4 Fehlerhafte Silage darf nur nach dem Melken verfüttert werden. Schlechte Silage
 
 darf Milchkühen nicht verfüttert werden und ist aus dem Bereich Milchviehställe zu
-entfernen. Die Silagequalität bestimmt sich nach den Richtlinien der Eidgenössischen Forschungsanstalt für Milchwirtschaft (FAM).
+
+4
 
 2
 
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+
 Qualitätssicherung bei der Milchproduktion
 
-Art. 7
-
 916.351.021.1
+
+entfernen. Die Silagequalität bestimmt sich nach den Richtlinien der Eidgenössischen Forschungsanstalt für Milchwirtschaft (FAM).
+Art. 7
 
 Fütterung ohne Silage
 
 1 Wird Milch zur Käseherstellung nach Artikel 3 der Milchpreisstützungsverord-
 
-nung vom 7. Dezember 19983 produziert, so darf den laktierenden Kühen keine Silage verfüttert werden.
+nung vom 7. Dezember 19985 produziert, so darf den laktierenden Kühen keine Silage verfüttert werden.
 2 Anhang 3 Ziffer 1 legt die Anforderungen für die Fütterung ohne Silage fest.
 3 Zusätzlich dürfen neben den Futtermitteln nach Anhang 2 in den vier Wochen vor
 
@@ -173,11 +180,8 @@ und in gutem Zustand zu halten.
 
 und andere geeignete Einstreu wie Riedstreue, Laub oder trockenes Sägemehl in
 einwandfreiem Zustand erlaubt.
-3 Zur Fliegenbekämpfung mit Mitteln auf Insektizidbasis dürfen nur die von der
 
-FAM zu diesem Zweck anerkannten Produkte eingesetzt werden.
-
-3
+5
 
 SR 916.350.2
 
@@ -185,9 +189,12 @@ SR 916.350.2
 
 916.351.021.1
 
-Art. 11
-
 Landwirtschaft
+
+3 Zur Fliegenbekämpfung mit Mitteln auf Insektizidbasis dürfen nur die von der
+
+FAM zu diesem Zweck anerkannten Produkte eingesetzt werden.
+Art. 11
 
 Haltung und Pflege der Tiere
 
@@ -230,11 +237,23 @@ Bestossung durchzuführen.
 gemelk, die von den Viehzuchtverbänden durchgeführt werden, oder die permanente, viertelsweise Leitfähigkeitsmessung als Kontrolle herangezogen werden. Ist
 die Zellzahl der Milch einer Kuh höher als 150 000 oder weicht die Leitfähigkeit der
 Milch eines Viertels um 50 Prozent von der Norm ab, so ist der Schalmtest durchzuführen.
-Art. 13
+Art. 136
 
 Aufzeichnung der Kontrollergebnisse
 
-Die Ergebnisse der Kontrollen nach Artikel 12 sind schriftlich festzuhalten und während zwei Jahren aufzubewahren.
+Die Ergebnisse der Kontrollen nach Artikel 12 sind schriftlich festzuhalten und drei
+Jahre aufzubewahren.
+
+6
+
+4
+
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+
+Qualitätssicherung bei der Milchproduktion
+
+916.351.021.1
 
 6. Abschnitt: Behandlung mit Arzneimitteln
 Art. 14
@@ -243,13 +262,7 @@ Behandlung von Kühen
 
 Eine Behandlung mit rezeptpflichtigen Arzneimitteln darf nur vom Tierarzt oder in
 dessen Einvernehmen durchgeführt werden.
-4
-
-Qualitätssicherung bei der Milchproduktion
-
 Art. 15
-
-916.351.021.1
 
 Aufzeichnungen über die Anwendung von Arzneimitteln
 
@@ -259,7 +272,7 @@ rung erfordern, sind die Nummer des Tieres, das Datum der Behandlung, der Name
 der Tierärztin oder des Tierarztes, der Name des Arzneimittels, die vorgeschriebene
 Sperrfrist sowie das Datum der erneuten Milchablieferung in einem Journal, einer
 Tiergesundheitskarte für Milchvieh oder in anderer geeigneter Form schriftlich festzuhalten.
-2 Die Aufzeichnungen sind zwei Jahre aufzubewahren.
+2 Die Aufzeichnungen sind drei Jahre aufzubewahren.7
 
 Art. 16
 
@@ -287,6 +300,8 @@ Milch, die nicht in Verkehr gebracht werden darf
 
 1 Verboten ist insbesondere das Inverkehrbringen von:
 
+7
+
 a.
 
 Milch von Kühen, die Anzeichen einer auf den Menschen übertragbaren
@@ -298,6 +313,15 @@ Milch sämtlicher Viertel von Kühen, die mit Arzneimitteln behandelt wurden, di
 nachteilig beeinflussen, während der Behandlung und der vorgeschriebenen
 Sperrfrist;
 
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+
+5
+
+916.351.021.1
+
+Landwirtschaft
+
 c.
 
 Milch aus offensichtlich entzündeten Eutervierteln und Milch aus Eutervierteln, die im Schalmtest positiv reagiert (++, +++);
@@ -306,18 +330,13 @@ d.
 
 Milch von Kühen, die an einer Krankheit leiden, welche die Milch negativ
 beeinflussen kann wie Infektionen oder Durchfall mit Fieber, Acetonämie,
-Eierstockzysten, Infektionen des Genitalapparates mit Ausfluss, offene eiternde Wunden am oder in der Nähe des Euters;
+Eierstockzysten, Infektionen des Genitalapparates mit Ausfluss, offene
+eiternde Wunden am oder in der Nähe des Euters;
 
 e. Milch, die in den ersten acht Tagen nach dem Kalben gewonnen wird;
 f.
 
 Milch von Kühen, die weniger als zweimal pro Tag gemolken werden;
-
-5
-
-916.351.021.1
-
-Landwirtschaft
 
 g.
 
@@ -363,7 +382,13 @@ und während dem Melken sauber zu halten.
 im Melkbereich zu sorgen.
 6 Allfällige Wunden sind mit einem wasserfesten Verband abzudecken.
 
+6
+
+Qualitätssicherung bei der Milchproduktion
+
 Art. 20
+
+916.351.021.1
 
 Melken
 
@@ -373,13 +398,6 @@ werden, welche die Milchqualität nachteilig beeinflussen können. Das gilt insb
 2 Vor dem Melken ist allfälliges Restwasser aus den von der Milch berührten Anla-
 
 geteilen und Behältnissen zu entfernen.
-
-6
-
-Qualitätssicherung bei der Milchproduktion
-
-916.351.021.1
-
 3 Zu Beginn des Melkens ist die Milch der einzelnen Viertel auf Veränderungen zu
 
 prüfen (Vorgemelk). Es ist ein Vormelkbecher oder eine andere geeignete Vorrichtung zu benützen.
@@ -395,18 +413,17 @@ Zweck anerkannten Mittel verwendet werden.
 7 Für das Handmelken dürfen nur von der FAM anerkannte, saubere Melkfette ver-
 
 wendet werden.
-8 Für die Zitzendesinfektion dürfen nur von der Interkantonalen Kontrollstelle für
+8 Für die Zitzendesinfektion dürfen nur vom Schweizerischen Heilmittelinstitut zu-
 
-Heilmittel zugelassene Mittel verwendet werden.
+gelassene Mittel verwendet werden.8
 
 9. Abschnitt:
 Reinigung und Entkeimung von Melkanlagen und Milchgerätschaften
-Art. 21
+Art. 219
 
 Grundsatz
 
-Melkanlagen und Milchgerätschaften sind unmittelbar nach Gebrauch so zu reinigen
-und zu unterhalten, dass die Milchqualität nicht beeinträchtigt wird.
+Melkanlagen und Milchgerätschaften sind so zu reinigen, zu entkeimen und zu unterhalten, dass die Milchqualität nicht beeinträchtigt wird.
 Art. 22
 
 Reinigungs- und Entkeimungsmittel
@@ -415,9 +432,24 @@ Reinigungs- und Entkeimungsmittel
 
 chemische Mittel verwendet werden, die von der FAM zu diesem Zweck anerkannt
 sind.
+
+8
+9
+
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+
+7
+
+916.351.021.1
+
+Landwirtschaft
+
 2 Reinigungs- und Entkeimungsmittel müssen in den Originalpackungen oder in Be-
 
-hältnissen, die nach dem Giftgesetz vom 21. März 19694 ausgestattet und gekennzeichnet sind, gut verschlossen und von Lebens- und Futtermitteln genügend getrennt aufbewahrt werden.
+hältnissen, die nach dem Giftgesetz vom 21. März 196910 ausgestattet und gekennzeichnet sind, gut verschlossen und von Lebens- und Futtermitteln genügend getrennt aufbewahrt werden.
 3 Stoffe der Giftklasse 2 sind unter Verschluss zu lagern.
 
 Art. 23
@@ -430,17 +462,7 @@ logisch Trinkwasserqualität aufweisen.
 2 Wasser darf sporenbildende Bakterien nicht in einem Ausmass enthalten, dass die
 
 Qualität von Hart- oder Halbhartkäse beeinträchtigt wird.
-4
-
-SR 813.0
-
-7
-
-916.351.021.1
-
 Art. 24
-
-Landwirtschaft
 
 Hilfsgerätschaften und Verbrauchsmaterial
 
@@ -465,11 +487,26 @@ mittelbar nach dem Melken gründlich zu reinigen. Anschliessend sind die milchf�
 Wasser und einem von der FAM anerkannten Reinigungs- und Entkeimungsmittel
 zu reinigen und zu entkeimen. Exponierte Anlageteile wie Hahnen, Dichtungsringe,
 Entleerungsventile, Filterrohrverschraubungen und Schwämme sind wenn nötig manuell zu reinigen und zu entkeimen.
-4 Bei Rohrmelkanlagen in Anbindeställen und Melkständen sind die Reinigungszeit,
+4 Bei Rohrmelkanlagen in Anbindeställen und Melkständen mit vollautomatischer
 
+Reinigung oder automatischer Reinigungsmitteldosierung sind die Reinigungszeit,
 die Reinigungstemperatur am Anfang und Ende sowie die Reinigungsmittelmenge
 regelmässig zu prüfen und monatlich mindestens einmal schriftlich aufzuzeichnen.
-Die Aufzeichnungen sind während zwei Jahren aufzubewahren.
+Die Aufzeichnungen sind drei Jahre aufzubewahren.11
+
+10
+11
+
+8
+
+SR 813.0
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+
+Qualitätssicherung bei der Milchproduktion
+
+916.351.021.1
+
 5 Rohrmelkanlagen in Anbindeställen und Melkständen können auch dauernd oder
 abwechslungsweise mit kochendem Wasser im Durchlaufverfahren (rein/raus) unter
 Zusatz einer im Rahmen des Verfahrens vorgeschriebenen Säure gereinigt und entkeimt werden (Kochendwasser-/Säurereinigung).
@@ -492,14 +529,7 @@ Nachspülen
 
 Unmittelbar nach der Reinigung sind alle Reinigungsmittelrückstände mit Wasser
 nach Artikel 23 gründlich zu entfernen.
-
-8
-
-Qualitätssicherung bei der Milchproduktion
-
 Art. 28
-
-916.351.021.1
 
 Aufbewahren von Melkzeugen und Milchgerätschaften
 
@@ -531,6 +561,13 @@ Fördern der Milch ab Melkanlage
 und Lagerbehälter zu leiten.
 2 Die Schaumbildung ist gering zu halten, so dass keine qualitätsbeeinträchtigende
 Fettschädigung eintreten kann.
+
+9
+
+916.351.021.1
+
+Landwirtschaft
+
 3 Das Milchfördersystem ist regelmässig auf Dichtheit, Sauberkeit und Abnutzung
 
 zu prüfen. Defekte, poröse oder überalterte Teile sind zu ersetzen.
@@ -540,10 +577,9 @@ Filtrieren der Milch
 
 1 Die Milch ist während oder sofort nach dem Melken mit einem lebensmitteltaug-
 
-lichen Filtriergerät und Watte- oder Vliesfilter zu filtrieren. Zulässig sind nur Einmalfilter, die für jede Melkzeit zu ersetzen sind. Drahtsiebeinsätze sind verboten.
-2 Bei anderen lebensmitteltauglichen Filtertypen haben Produzentinnen und Produ-
-
-zenten vom Hersteller oder Lieferanten den Nachweis zu verlangen, dass die Filtration mit gleicher Wirkung erfolgt.
+lichen Filtriergerät und Watte oder Vliesfilter zu filtrieren. Zulässig sind nur Einmalfilter, die für jede Melkzeit zu ersetzen sind.12
+2 Bei anderen lebensmitteltauglichen Filtertypen haben Produzentinnen und Produzenten vom Hersteller oder Lieferanten den Nachweis zu verlangen, dass die Filtration mit gleicher Wirkung erfolgt. Der Einsatz von Filtern, welche die Zellzahl
+beeinflussen, ist verboten.13
 3 Bei täglich zweimaliger direkter Ablieferung von Käsereimilch kann zwischen dem
 Milchverarbeiter und der Produzentin oder dem Produzenten schriftlich vereinbart
 werden, dass die Milch bei der Milchannahme in der Käserei filtriert wird.
@@ -555,32 +591,17 @@ Milchablieferungsintervall und Anforderungen an die Lagerung
 1 Die Milch ist grundsätzlich täglich zweimal unmittelbar nach dem Melken abzu-
 
 liefern.
-
-9
-
-916.351.021.1
-
-Landwirtschaft
-
-2 Abweichungen bedürfen einer schriftlichen Vereinbarung zwischen Milchverarbeiter und Produzentin oder Produzent oder Milchproduzentenorganisation. Abweichungen sind nur unter den folgenden Voraussetzungen zulässig:
+2 Abweichungen sind nur unter folgenden Voraussetzungen zulässig:14
 
 a.
 
 Die Milch muss nach Artikel 33 Absatz 2 gekühlt und in einem Milchlagerraum oder einer Milchkammer nach Artikel 40 gelagert werden können.
 
-b.
-
-Ist die Milch zur Herstellung von Käse aus nicht pasteurisierter Milch oder
-zur Ablieferung in eine örtliche Zentrifugierstelle bestimmt, darf das erste
-Gemelk beim Produzenten höchstens 22 Stunden gelagert werden.
-
-c.
-
-Wird die Milch in einen zentralen Verarbeitungsbetrieb geliefert und nicht
-zu Käse aus nicht pasteurisierter Milch verarbeitet, darf das erste Gemelk bis
+b.15 Wird die Milch für Konsummilch oder Produkte aus pasteurisierter, ultrahocherhitzter oder sterilisierter Milch verwendet, darf das erste Gemelk bis
 zum Abtransport in den Verarbeitungsbetrieb höchstens 48 Stunden gelagert
 werden.
-
+c.16 Ist die Milch für die Verarbeitung zu Produkten aus roher oder thermisierter
+Milch bestimmt, richtet sich die Lagerdauer nach den Anweisungen der Betriebsleiterin oder des Betriebsleiters des Verarbeitungsbetriebes.
 Art. 33
 
 Kühlen der Milch
@@ -589,7 +610,33 @@ Kühlen der Milch
 
 mit fliessendem, kaltem Wasser wirkungsvoll vorzukühlen. Der Milchverarbeiter
 kann Abweichungen festlegen.
-2 Wird die Milch einmal pro Tag oder alle zwei Tage abgeliefert, so ist sie unmittelbar nach dem Melken innerhalb von zwei Stunden mindestens auf 8 °C bei täglicher
+
+12
+13
+14
+15
+16
+
+10
+
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+Fassung gemäss Ziff. I der V des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003
+(AS 2003 343).
+
+Qualitätssicherung bei der Milchproduktion
+
+916.351.021.1
+
+2 Wird die Milch einmal pro Tag oder alle zwei Tage abgeliefert, so ist sie unmittel-
+
+bar nach dem Melken innerhalb von zwei Stunden mindestens auf 8 °C bei täglicher
 Ablieferung und auf 6 °C bei Ablieferung alle zwei Tage zu kühlen und bei dieser
 Temperatur zu lagern. Die Produzentin oder der Produzent hat die Kühlzeit und Lagertemperatur regelmässig zu überprüfen. Während der Kühlung und Lagerung darf
 keine qualitätsbeeinträchtigende Fettschädigung auftreten. Bei Käsereimilch kann
@@ -617,13 +664,6 @@ Milchtransport
 
 ren. Das Transportfahrzeug ist stets sauber zu halten. Zusammen mit der Milch dürfen keine Tiere und milchfremde Gegenstände transportiert werden, welche die
 Qualität der Milch beeinträchtigen können.
-
-10
-
-Qualitätssicherung bei der Milchproduktion
-
-916.351.021.1
-
 2 Wird Milch ausserhalb des Hofes zum Abtransport bereitgestellt, so ist sie zu be-
 
 aufsichtigen.
@@ -645,6 +685,12 @@ a.
 
 Stall und Melkplatz müssen vom Miststock und von den Toilettenräumen
 räumlich getrennt sein.
+
+11
+
+916.351.021.1
+
+Landwirtschaft
 
 b.
 
@@ -691,16 +737,9 @@ Melkanlagen
 1 Sämtliche Anlageteile, die mit Milch in Berührung kommen, müssen korrosions-
 
 beständig und leicht zu reinigen sein. Sie dürfen die Milchqualität nicht beeinträchtigen.
-
-11
-
-916.351.021.1
-
-Landwirtschaft
-
 2 Melkanlagen, Melkanlageteile und Ersatzteile müssen mindestens der ISO-Norm
 
-57075 entsprechen.
+570717 entsprechen.
 3 Rohrmelkanlagen sind nach den Weisungen der FAT zu installieren.
 
 Art. 39
@@ -731,8 +770,18 @@ genügend Warmwasser (Trinkwasserqualität) zur Reinigung der Anlage und
 der verwendeten Gerätschaften.
 
 2 Abstellplätze für Weidemelkstände sind sauber zu halten.
+17
+
+12
+
+Zu beziehen bei der Schweizerischen Normen-Vereinigung, Mühlebachstrasse 54, 8008
+Zürich
+
+Qualitätssicherung bei der Milchproduktion
 
 Art. 40
+
+916.351.021.1
 
 Milchlagerräume und Milchkammern
 
@@ -762,11 +811,6 @@ eine gute Beleuchtung.
 3 Räume, die der Lagerung von Milch dienen, die nicht täglich zweimal abgeliefert
 
 wird, müssen folgende Anforderungen erfüllen:
-
-5
-
-12
-
 a.
 
 Sie müssen vom Milchviehstall und Melkstand räumlich getrennt sein. Bei
@@ -781,12 +825,6 @@ zu Dusche und WC vorhanden sein.
 c.
 
 Die Räume müssen trocken sein. Die Einrichtungsgegenstände sowie sämtliche Raumoberflächen müssen für eine einwandfreie Reinigung leicht zugänglich sein.
-Zu beziehen bei der Schweizerischen Normen-Vereinigung, Mühlebachstrasse 54, 8008
-Zürich
-
-Qualitätssicherung bei der Milchproduktion
-
-916.351.021.1
 
 d.
 
@@ -822,15 +860,22 @@ Für die Aufbewahrung von Milchgerätschaften müssen zweckmässige Halterungen 
 4 Alle Räume nach den Absätzen 1–3 dürfen nur für milchspezifische Tätigkeiten
 
 genutzt werden; nicht der Gewinnung, Kühlung und Lagerung von Milch dienende
-Einrichtungen sind untersagt. Auf Sömmerungsbetrieben ist die Lagerung von Lebensmitteln in verschlossenen Behältern gestattet.
+Einrichtungen sind untersagt. Auf Sömmerungsbetrieben ist die Lagerung von
+Lebensmitteln in verschlossenen Behältern gestattet.
 5 Für Sömmerungsbetriebe gelten nicht: Absatz 3 Buchstaben a letzter Satz, c erster
 
 Satz, d und i.
+13
+
+916.351.021.1
+
 Art. 41
+
+Landwirtschaft
 
 Milchkühlanlage
 
-Die Kühlanlage muss mindestens der ISO-Norm 57086 entsprechen. Die Leistung
+Die Kühlanlage muss mindestens der ISO-Norm 570818 entsprechen. Die Leistung
 muss so bemessen sein, dass sich die Milch innerhalb von zwei Stunden auf 3–5 °C
 kühlen lässt.
 Art. 42
@@ -851,16 +896,6 @@ sserhalb des Stalles und vom Miststock und von der Güllengrube genügend weit
 entfernt sein. Melkzeuge dürfen in Melkständen aufbewahrt werden, sofern dies hygienisch einwandfrei erfolgt.
 4 Die Aufbewahrungsvorrichtung muss sauber und hygienisch sein. Sie hat Gewähr
 dafür zu bieten, dass die Gerätschaften rasch trocknen und bis zum nächsten Gebrauch trocken bleiben.
-6
-
-Zu beziehen bei der Schweizerischen Normen-Vereinigung, Mühlebachstrasse 54,
-8008 Zürich
-
-13
-
-916.351.021.1
-
-Landwirtschaft
 
 12. Abschnitt: Schlussbestimmungen
 Art. 43
@@ -882,7 +917,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 
+18
+
 14
+
+Zu beziehen bei der Schweizerischen Normen-Vereinigung, Mühlebachstrasse 54,
+8008 Zürich
 
 Qualitätssicherung bei der Milchproduktion
 
@@ -953,7 +993,7 @@ Qualitätssicherung bei der Milchproduktion
 
 916.351.021.1
 
-Anhang 27
+Anhang 219
 (Art. 5 Abs. 4)
 
 Verbotene oder nur beschränkt einsetzbare Futtermittel
@@ -1013,13 +1053,17 @@ Zwiebelgewächse
 –
 
 Futtermittel, welche die Anforderungen der Futtermittelbuch-Verordnung
-vom 21. März 19958 nicht erfüllen
+vom 21. März 199520 nicht erfüllen
 
 –
 
 Mischfuttermittel, die nicht für Milchkühe bestimmt sind
 
 2 Mengenmässig begrenzt einsetzbare Futtermittel
+
+19
+20
+
 –
 
 Kohlrüben, Weissrüben, Zichorienwurzeln: max. 10 kg Frischsubstanz pro
@@ -1034,21 +1078,21 @@ Wickgemenge: insgesamt max. 1/3 der gesamten Ration (Trockensubstanz)
 
 Lebertran und Lebertranprodukte: max. 50 g pro Tier und Tag
 
-3 Zeitlich begrenzt einsetzbare Futtermittel
-–
-7
-8
-
-Rübenblattsilage: während der Vegetationsperiode verboten.
-Bereinigt durch Ziff. I der V des EVD vom 28. Sept. 2000, in Kraft seit 1. Nov. 2000
-(AS 2000 2707).
-SR 916.307.1
+Bereinigt durch Ziff. I der V des EVD vom 28. Sept. 2000 (AS 2000 2707) und II der V
+des EVD vom 20. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 343).
+[AS 1995 1065. AS 1999 2084 Art. 31]. Siehe heute die V vom 10. Juni 1999
+(SR 916.307.1).
 
 17
 
 916.351.021.1
 
 Landwirtschaft
+
+3 Zeitlich begrenzt einsetzbare Futtermittel
+–
+
+Rübenblattsilage: während der Vegetationsperiode verboten.
 
 4 Verfütterung von Schotte und anderen flüssigen Milchnebenprodukten
 Bei Verfütterung von Schotte und anderen flüssigen Milchnebenprodukten sind
@@ -1069,38 +1113,42 @@ unter Beachtung der Gewässerschutzvorschriften möglich, aber der Sickerbereich
 Die Tränkeeinrichtung und die Lagerbehälter sind aus Chromnickel-Stahl
 oder Kunststoff.
 
-4.2 Auflagen
-
-18
-
+4.2 Allgemeine Auflagen
 –
 
-Der Bezug von Schotte oder anderen flüssigen Milchnebenprodukten erfolgt
-nur vom Verarbeitungsbetrieb, welcher die Milch des Milchproduktionsbetriebes verarbeitet. Konservierungsmittel dürfen nicht eingesetzt werden.
-
-–
-
-Keine Verfütterung über Selbsttränkeeinrichtungen.
-
-–
-
-Der Platz, auf dem Schotte oder andere flüssige Milchnebenprodukte verfüttert werden, ist täglich zu reinigen.
-
-–
-
-Tränkeeinrichtungen, Lager- und Transportbehälter sind täglich vollständig
-zu entleeren, mit Wasser zu reinigen und mindestens einmal wöchentlich zu
-entkeimen.
+Unpasteurisierte Schotte oder andere unpasteurisierte flüssige Milchnebenprodukte dürfen nur vom Verarbeitungsbetrieb, welcher die Milch des
+Milchproduktionsbetriebes verarbeitet, bezogen werden.
 
 –
 
 Milchtransportbehälter dürfen zur Rücknahme, jedoch nicht zur Lagerung
 von Schotte und anderen flüssigen Milchnebenprodukten verwendet werden.
-Sie müssen unmittelbar nach dem Transport gereinigt und entkeimt werden.
+Sie sind unmittelbar nach dem Transport zu reinigen und zu entkeimen.
 
 –
 
-Am Abend des Vortages oder am Morgen bezogene Schotte und andere flüssige Milchnebenprodukte müssen bis spätestens am Mittag (in Sömmerungsbetrieben gleichentags) verfüttert werden.
+Die Lager- und übrigen Transportbehälter sind nach der Entleerung zu reinigen und mindestens einmal wöchentlich zu entkeimen.
+
+–
+
+Die Verfütterung über Selbsttränkeeinrichtungen ist untersagt.
+
+–
+
+Die Tränkeeinrichtungen sind täglich vollständig zu entleeren, mit Wasser
+zu reinigen und mindestens einmal wöchentlich zu entkeimen.
+
+–
+
+Der Platz, auf dem Schotte oder andere flüssige Milchnebenprodukte verfüttert werden, ist sauber zu halten.
+
+4.3 Spezifische Auflagen bei der Verfütterung nicht konservierter Schotte oder
+nicht konservierter anderer flüssiger Milchnebenprodukte
+Am Abend des Vortages oder am Morgen bezogene Schotte und andere flüssige
+Milchnebenprodukte müssen bis spätestens am Mittag (in Sömmerungsbetrieben
+gleichentags) verfüttert werden.
+
+18
 
 Qualitätssicherung bei der Milchproduktion
 
