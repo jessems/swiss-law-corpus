@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF)"
 short: "LAF"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20020101-it-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20020601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Legge Federale
+Legge federale
 sugli assegni familiari nell’agricoltura (LAF)1
 
 836.1
 
-del 20 giugno 1952 (Stato 28 dicembre 2001)
+del 20 giugno 1952 (Stato 7 maggio 2002)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 31bis capoverso 3 lettera b, 34quinquies capoverso 2, e 64bis della Costituzione federale2;3
+visti gli articoli 31bis capoverso 3 lettera b e 64bis della Costituzione federale2;3
 visto il messaggio del Consiglio federale del 15 febbraio 19524,
 decreta:
 
@@ -55,11 +55,12 @@ Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 198
 276 280; FF 1979 II 693). Secondo la medesima disp. i titoli marginali diventano titoli
 centrali.
 2
-[CS 1 3; RU 1996 2502]
+[CS 1 3; RU 1996 2502]. A queste disposizioni corrispondono gli art. 104 e 123 della
+Cost. federale del 18 apr. 1999 (RS 101).
 3
-Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980 (RU 1980
-276 280; FF 1979 II 693). Secondo la medesima disp. i titoli marginali diventano titoli
-centrali.
+Nuovo testo giusta il n. I 11 della LF del 8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera, da una parte, e la CE ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722;
+FF 1999 5092).
 4
 FF 1952 129
 5
@@ -541,8 +542,70 @@ Disposizioni penali
 Gli articoli 87 a 91 della legge sull’AVS sono applicabili alle persone che violano le
 prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
-V. Disposizioni esecutive e finali
-Art. 2438
+V.38 Relazione con il diritto europeo
+Art. 23a39
+Per le persone designate nell’articolo 2 del regolamento n. 1408/7140 e in relazione
+con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
+a.
+
+35
+36
+37
+38
+
+39
+
+40
+
+41
+42
+
+43
+
+l’Accordo del 21 giugno 199941 tra la Comunità europea ed i suoi Stati
+membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera
+circolazione delle persone, il suo allegato II e i regolamenti n. 1408/71 e
+n. 574/7242 nella loro versione aggiornata43;
+
+RS 173.110
+Nuovo testo giusta il n. I della LF del 14 dic. 1973, in vigore dal 1° apr. 1974 (RU 1974
+689; FF 1973 I 1151).
+Ora alla procedura innanzi il TFA sono applicabili gli art. 132 a 135 OG, nel testo del 20
+dic. 1968 (RS 173.110).
+Introdotto dal n. I 11 della LF dell'8 ott. 1999 concernente l’Acc. tra la Confederazione
+Svizzera da una parte, e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
+delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
+Nuovo testo giusta il n. I 10 della LF del 14 dic. 2001 relativa alle disposizioni
+concernenti la libera circolazione delle persone dell'Acc. di emendamento della Conv.
+istitutiva dell'AELS, in vigore dal 1° giu. 2002 (RU 2002 685 700; FF 2001 4435).
+Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
+dei regimi di sicurezza sociale ai lavoratori subordinati e ai loro familiari che si spostano
+all’interno della Comunità (GU L 149 del 5 lug. 1971) (consolidato dal regolamento (CE)
+n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997); modificato l’ultima
+volta dal regolamento (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12
+feb. 1999).
+RS 0.142.112.681; FF 1999 5978
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
+di applicazione del regolamento (CEE) n. 1408/71 (GU L 74 del 27 mar. 1972) (consolidato dal regolamento (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen.
+1997); modificato l’ultima volta dal regolamento (CE) n. 307/1999 del Consiglio, dell’8
+feb. 1999, GU L 38 del 12 feb. 1999.
+RS 0.831.109.268.1/.11
+La versione provvisoria e consolidata del testo dei regolamenti n. 1408/71 e n. 574/72,
+con le modifiche introdotte dal regolamento (CE) n. 307/1999 del Consiglio, è ottenibile
+presso l’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa tuttavia fede unicamente il testo pubblicato nella Gazzetta ufficiale delle CE.
+
+9
+
+836.1
+
+Assegni familiari
+
+b.
+
+l’Accordo del 21 giugno 200144 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio, il suo allegato O, l’appendice 2 dell’allegato O e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata45.
+
+VI.46 Disposizioni esecutive e finali
+Art. 2447
 
 Relazione con il diritto cantonale
 
@@ -574,23 +637,15 @@ Entrata in vigore ed esecuzione
 1 La presente legge entra in vigore il 1° gennaio 1953.
 2 Il Consiglio federale è incaricato di eseguirla; esso emana le disposizioni esecutive.
 
-35
-36
-37
-38
-
-RS 173.110
-Nuovo testo giusta il n. I della LF del 14 dic. 1973, in vigore dal 1° apr. 1974 (RU 1974
-689; FF 1973 I 1151).
-Ora alla procedura innanzi il TFA sono applicabili gli art. 132 a 135 OG, nel testo del 20
-dic. 1968 (RS 173.110).
-Nuovo testo giusta il n. I della LF del 16 mar. 1962, in vigore dal 1° lug. 1962 (RU 1962
-815 818).
-
-9
-
-836.1
+44
+45
+46
+47
 
 10
 
-Assegni familiari
+RS 0.632.31; FF 2001 4499
+RS 0.831.106.1/.11
+Originaria sezione V.
+Nuovo testo giusta il n. I della LF del 16 mar. 1962, in vigore dal 1° lug. 1962 (RU 1962
+815 818).
