@@ -1,0 +1,40 @@
+---
+jurisdiction: "TI"
+number: "9.1.7.2.1"
+title: "Decreto legislativo concernente l' aumento del capitale di dotazione dell' Azienda Elettrica Ticinese da 20 a 40 milioni di franchi"
+lang: "it"
+version: "1972-09-08"
+source: "https://www.lexfind.ch/tolv/102409/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19846"
+format: "pdf"
+---
+
+9.1.7.2.1
+Decreto legislativo
+concernente l’aumento del capitale di dotazione dell’Azienda
+Elettrica Ticinese da 20 a 40 milioni di franchi1
+(del 4 luglio 1972)
+IL GRAN CONSIGLIO
+DELLA REPUBBLICA E CANTONE DEL TICINO
+richiamato l’art. 3 della Legge istituente l’Azienda Elettrica Ticinese del 25 giugno 1958;
+visto il messaggio 22 dicembre 1971 n. 1782 del Consiglio di Stato,
+decreta:
+Art. 1
+Il capitale di dotazione fornito dallo Stato all’Azienda Elettrica Ticinese (AET) è aumentato
+da 20 a 40 milioni di franchi.
+Art. 2
+La prima quota di fr. 5’000’000.-- sarà versata all’AET entro il 1973. Le quote successive,
+su richiesta dell’AET con preavviso di 6 mesi, saranno versate a partire dal 1974.
+Art. 3
+L’AET dovrà bonificare annualmente allo Stato l’interesse sul capitale di dotazione. Tale
+interesse corrisponderà a quello pagato dallo Stato per la provvista del capitale.
+Art. 4
+Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto legislativo è
+pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore immediatamente.
+Pubblicato nel BU dell’8 settembre 1972.
+
+1
+
+Il DL che fissava in 20 milioni il capitale di dotazione dell’AET è del 19 dicembre 1963 - BU 1964, 30.
+
+1
