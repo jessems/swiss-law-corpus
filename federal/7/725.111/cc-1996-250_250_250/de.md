@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/250_250_250"
 title: "Verordnung vom 18. Dezember 1995 über die Nationalstrassen (NSV)"
 short: "NSV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/250_250_250/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-250_250_250-20000301-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/250_250_250/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-250_250_250-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 725.111
 
 (NSV)
-vom 18. Dezember 1995 (Stand am 28. März 2000)
+vom 18. Dezember 1995 (Stand am 4. Juni 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 7 Absatz 2, 21 Absatz 2, 41 Absatz 2, 44 Absatz 2 und 60
@@ -111,6 +111,9 @@ Lawinen-, Steinschlag- und Hangverbauungen, Einrichtungen und Bauten
 für den Hochwasserschutz, Einrichtungen gegen Schneeverwehungen, soweit sie überwiegend der Nationalstrasse dienen;
 
 m. Bauten und Anlagen zum Schutz der Umwelt;
+n.5 Zentren für die Schwerverkehrskontrollen, einschliesslich Zu- und Wegfahrten sowie die zur Kontrolle notwendigen Bauten und technischen Einrichtungen wie Waagen oder Labors;
+o.6 Abstellspuren und -flächen im Bereich der Nationalstrassen, einschliesslich
+Zu- und Wegfahrten.
 Art. 4
 
 Nebenanlagen
@@ -118,38 +121,41 @@ Nebenanlagen
 1 Nebenanlagen sind Tankstellen, Versorgungs-, Verpflegungs- und Beherbergungs-
 
 betriebe sowie die dazugehörigen Parkplätze (Raststätten). Tankstellen sowie Versorgungs-, Verpflegungs- und Beherbergungsbetriebe können je allein errichtet oder
-örtlich miteinander verbunden werden.5
+örtlich miteinander verbunden werden.7
 2 Die Tankstellen sind mit genügend Einfüllgeräten zu versehen, an denen die ge-
 
 bräuchlichen Treibstoffe getankt werden können. Es sind die gebräuchlichsten Ölarten zur Verfügung zu halten. Die Nebenanlagen haben eine öffentliche, behindertengerechte Toilette und einen öffentlichen, behindertengerechten Telefonanschluss
-aufzuweisen. Tankstellen, Toiletten und Telefonanschluss sind täglich während
-24 Stunden offenzuhalten.
-3 Die Versorgungs-, Verpflegungs- und Beherbergungsbetriebe haben in Ausgestal-
-
-tung und Angebot den Bedürfnissen der Strassenbenützer zu entsprechen. Alkohol
-darf nicht ausgeschenkt oder verkauft werden.
-
 3
 4
 5
+6
+7
 
 2
 
 Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
+Eingefügt durch Ziff. I der V vom 8. Mai 2002 (AS 2002 1177).
+Eingefügt durch Ziff. I der V vom 8. Mai 2002 (AS 2002 1177).
 Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 
 725.111
 
 Nationalstrassen - V
 
+aufzuweisen. Tankstellen, Toiletten und Telefonanschluss sind täglich während
+24 Stunden offenzuhalten.
+3 Die Versorgungs-, Verpflegungs- und Beherbergungsbetriebe haben in Ausgestal-
+
+tung und Angebot den Bedürfnissen der Strassenbenützer zu entsprechen. Alkohol
+darf nicht ausgeschenkt oder verkauft werden.
 4 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion6 (Departement) bestimmt nach Anhören der Kantone die Standorte, die Art und
+tion8 (Departement) bestimmt nach Anhören der Kantone die Standorte, die Art und
 den Zeitpunkt der Ausführung der Nebenanlagen auf dem Nationalstrassennetz.
 5 Der Bund leistet keine Beiträge an die Kosten der Nebenanlagen.
 
-Art. 4a7
+Art. 4a9
 
 Rastplätze
 
@@ -175,7 +181,7 @@ Art. 5
 Kennzeichnung der Baustellen
 
 Die Baustellen der Nationalstrassen müssen gekennzeichnet werden. Im übrigen
-gelten die Vorschriften der Signalisationsverordnung vom 5. September 19798
+gelten die Vorschriften der Signalisationsverordnung vom 5. September 197910
 (SSV).
 Art. 6
 
@@ -183,11 +189,13 @@ Baulinienabstände
 
 1 Die Abstände der Baulinien von der Strassenachse betragen in der Regel bei:
 
+8
+9
+10
+
 a.
 
 Nationalstrassen erster Klasse
-
-25 m
 
 b.
 
@@ -197,7 +205,18 @@ Nationalstrassen zweiter Klasse, deren späterer Ausbau
 je nach Strassenquerschnitt
 
 25 m
+25 m
 20–25 m
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
+SR 741.21
+
+3
+
+725.111
+
+Öffentliche Werke
 
 c.
 
@@ -214,20 +233,6 @@ Nationalstrassen im Gebiet von Städten
 2 Bei Anschlüssen und Verzweigungen sind die Baulinien in der Regel so zu ziehen,
 
 dass deren Abstände vom Strassenkörper den Abständen nach Absatz 1 entsprechen.
-6
-7
-8
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-SR 741.21
-
-3
-
-725.111
-
-Öffentliche Werke
-
 3 Wo es die Verhältnisse erfordern, können abweichende Baulinienabstände festge-
 
 setzt oder die Baulinien vertikal begrenzt werden.
@@ -287,7 +292,7 @@ Nationalstrassen - V
 725.111
 
 3. Abschnitt: Projektierung
-Art. 109
+Art. 1011
 
 Generelles Projekt
 
@@ -295,11 +300,11 @@ Generelles Projekt
 
 terirdischen Strassenführung, die Anschlussstellen, die Kreuzungsbauwerke und die
 Anzahl Fahrspuren.
-2 Es ist so auszuarbeiten und im Bereinigungsverfahren derart festzulegen, dass
+2 Es ist so auszuarbeiten und im Bereinigungsverfahren derart festzulegen, dass kei-
 
-keine wesentlichen Verschiebungen und Änderungen mehr zu erwarten sind. Es
-muss mit dem kantonalen Richtplan abgestimmt sein.
-Art. 1110
+ne wesentlichen Verschiebungen und Änderungen mehr zu erwarten sind. Es muss
+mit dem kantonalen Richtplan abgestimmt sein.
+Art. 1112
 
 Zuständigkeit
 
@@ -348,16 +353,16 @@ Vorschläge des Kantons und die Stellungnahmen der Gemeinden;
 
 h.
 
-Mitbericht der kantonalen Umweltschutz- und Raumplanungsfachstelle sowie der vom Kanton mit Natur- und Heimatschutz und Archäologie betrauten Stellen.11
+Mitbericht der kantonalen Umweltschutz- und Raumplanungsfachstelle sowie der vom Kanton mit Natur- und Heimatschutz und Archäologie betrauten Stellen.13
 
 2 Der Bundesrat entscheidet über strittige Fragen im Rahmen der Genehmigung.
 
 3 Wird bei der Erarbeitung des Ausführungsprojekts festgestellt, dass dessen Kosten
 
 jene des generellen Projekts um mehr als 10 Prozent ohne Berücksichtigung der
-9
-10
 11
+12
+13
 
 Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
@@ -369,8 +374,8 @@ Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 
 Öffentliche Werke
 
-Teuerung überschreiten, so sind die Kostensteigerungen dem Bundesrat zum Entscheid vorzulegen. Bei Projekten unter 100 Millionen Franken sind Kostensteigerungen von über 10 Millionen Franken (ohne Teuerung) vom Bundesrat zu genehmigen.12
-Art. 1313
+Teuerung überschreiten, so sind die Kostensteigerungen dem Bundesrat zum Entscheid vorzulegen. Bei Projekten unter 100 Millionen Franken sind Kostensteigerungen von über 10 Millionen Franken (ohne Teuerung) vom Bundesrat zu genehmigen.14
+Art. 1315
 
 Ausführungsprojekt
 
@@ -382,7 +387,7 @@ Monaten bekannt, welche Projektbestandteile nicht vom Bund finanziert werden.
 
 ment das Projekt zur Plangenehmigung so ein, wie es vom Bundesamt als vom Bund
 finanzierbar beurteilt wurde.
-Art. 13a14
+Art. 13a16
 
 Plangenehmigungsgesuch
 
@@ -442,21 +447,19 @@ m. Unterlagen für weitere Bewilligungen, für die der Bund zuständig ist.
 übermittelt sie anschliessend dem Kanton zur Stellungnahme und zur öffentlichen
 Auflage.
 
-12
-13
 14
+15
+16
 
 6
 
 Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-Fassung gemäss Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 Nationalstrassen - V
 
-Art. 13b15
+Art. 13b17
 
 725.111
 
@@ -465,9 +468,7 @@ Aussteckung
 Für die Aussteckung nach Art. 27a NSG gelten folgende Vorschriften:
 a.
 
-Die Umrisslinien von zu erwerbendem Grundeigentum sowie alle dazu
-gehörenden Flächen, die für ökologische Ersatzmassnahmen beansprucht
-werden, sind kenntlich zu machen.
+Die Umrisslinien von zu erwerbendem Grundeigentum sowie alle dazu gehörenden Flächen, die für ökologische Ersatzmassnahmen beansprucht werden, sind kenntlich zu machen.
 
 b.
 
@@ -479,7 +480,7 @@ c.
 Muss gerodet werden, so sind die zu rodende Fläche bzw. die Bäume, die
 entfernt werden müssen, zu bezeichnen.
 
-Art. 13c16
+Art. 13c18
 
 Vorgehen bei wesentlichen Projektänderungen
 
@@ -495,35 +496,33 @@ Detailprojekt
 nehmigung einzureichen sind.
 2 Der Kanton kann zur Begutachtung von Detailprojekten Prüfingenieure beiziehen.
 
-Diese Begutachtung stellt keine Werkabnahme dar und entbindet den projektierenden Ingenieur nicht von seiner Haftung.17
+Diese Begutachtung stellt keine Werkabnahme dar und entbindet den projektierenden Ingenieur nicht von seiner Haftung.19
 Art. 15
 
-Umweltverträglichkeitsprüfung und ökologische Bauabnahme18
+Umweltverträglichkeitsprüfung und ökologische Bauabnahme20
 
 1 Bei der Planung und Projektierung der Nationalstrassen wird die Umweltverträg-
 
-lichkeit nach der Ziffer 11.1 des Anhangs zur Verordnung vom 19. Oktober 198819
+lichkeit nach der Ziffer 11.1 des Anhangs zur Verordnung vom 19. Oktober 198821
 über die Umweltverträglichkeitsprüfung mehrstufig geprüft.
 2 In jeder Projektphase sind die technischen Grundlagen und die ökologischen Aus-
 
-wirkungen soweit abzuklären, als sie für den Entscheid über das Projekt stufengerecht notwendig sind.20
+wirkungen soweit abzuklären, als sie für den Entscheid über das Projekt stufengerecht notwendig sind.22
 3 Das Departement kann die Genehmigung des Ausführungsprojekts mit der Auflage
 
 verbinden, dass spätestens drei Jahre nach Inbetriebnahme festgestellt wird, ob die
-verfügten Massnahmen zum Schutz der Umwelt sachgerecht umgesetzt und die beabsichtigten Wirkungen erzielt worden sind.21
+verfügten Massnahmen zum Schutz der Umwelt sachgerecht umgesetzt und die beabsichtigten Wirkungen erzielt worden sind.23
 
-15
-16
 17
 18
 19
 20
 21
+22
+23
 
-Eingefügt durch Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 SR 814.011
@@ -534,7 +533,7 @@ Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 
 725.111
 
-Art. 15a22
+Art. 15a24
 
 Öffentliche Werke
 
@@ -565,8 +564,7 @@ Fristen
 reinigung der erhaltenen Unterlagen mit dem Kanton dem Bundesrat zum Entscheid.
 2 Das Departement genehmigt das Ausführungsprojekt innert sechs Monaten nach
 
-Abschluss des Instruktionsverfahrens. Es teilt den Parteien den Abschluss des
-Instruktionsverfahrens mit.23
+Abschluss des Instruktionsverfahrens. Es teilt den Parteien den Abschluss des Instruktionsverfahrens mit.25
 3 Das
 
 Bundesamt entscheidet über die Detailprojekte innert zwei Monaten nach
@@ -579,14 +577,13 @@ Der freihändige Landerwerb ist zulässig, wenn das Grundstück höchstens zum V
 Landpreise der betreffenden Gegend sowie die Lage und die Nutzungsmöglichkeit
 des Grundstückes angemessen zu berücksichtigen.
 
-22
-23
+24
+25
 
 8
 
 Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-Fassung gemäss Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 Nationalstrassen - V
 
@@ -611,7 +608,8 @@ Art. 20
 Schätzung von Verkehrswerten und Entschädigungen
 
 Die Kantone können in ihren Ausführungsbestimmungen für die Schätzung des
-Verkehrswertes von Land, das im Landumlegungsverfahren dem Strassenbau abzutreten ist, oder die Schätzung von Inkonvenienzen, die sich nicht bei der Neuzuteilung abgelten lassen, die Anwendung des Enteignungsgesetzes24 (EntG) vorschreiben.
+Verkehrswertes von Land, das im Landumlegungsverfahren dem Strassenbau abzutreten ist, oder die Schätzung von Inkonvenienzen, die sich nicht bei der Neuzuteilung abgelten lassen, die Anwendung des Enteignungsgesetzes vom 20. Juni
+193026 (EntG) vorschreiben.
 Art. 21
 
 Befreiung vom Zweckentfremdungsverbot und von der
@@ -627,11 +625,7 @@ Ausnahmen vom Landumlegungsverfahren
 Vermag das Landumlegungsverfahren berechtigten Ersatzansprüchen eines Grundeigentümers für ein bestimmtes Grundstück offensichtlich nicht zu genügen, so ist
 auf Antrag des Eigentümers oder von Amtes wegen das Enteignungsverfahren einzuleiten.
 
-3. Abschnitt: Enteignung
-Art. 23
-1 Wird der Landerwerb auf dem Enteignungsweg durchgeführt, so übermittelt das
-
-Departement dem Präsidenten der zuständigen Schätzungskommission die geneh24
+26
 
 SR 711
 
@@ -641,8 +635,12 @@ SR 711
 
 Öffentliche Werke
 
-migten Planvorlagen.25 Zudem sind dem Präsidenten der Schätzungskommission der
-in Artikel 27 Absatz 2 des EntG vorgeschriebene Enteignungsplan und die
+3. Abschnitt: Enteignung
+Art. 23
+1 Wird der Landerwerb auf dem Enteignungsweg durchgeführt, so übermittelt das
+
+Departement dem Präsidenten der zuständigen Schätzungskommission die genehmigten Planvorlagen.27 Zudem sind dem Präsidenten der Schätzungskommission der
+in Artikel 27 Absatz 2 des EntG28 vorgeschriebene Enteignungsplan und die
 Grunderwerbstabelle einzureichen.
 2 Das enteignungsrechtliche Planauflageverfahren dient lediglich zur Anmeldung der
 
@@ -660,45 +658,44 @@ Art. 24
 und Bereinigung der dinglichen Rechte dürfen Gebühren nach den entsprechenden
 Ansätzen der kantonalen Tarife in Grundbuchsachen erhoben werden. Dagegen
 dürfen für die Eintragungen in das Grundbuch keine Gebühren erhoben werden
-(Art. 954 ZGB26), es sei denn, die Eintragungen sind einzig durch den Strassenbau
+(Art. 954 ZGB29), es sei denn, die Eintragungen sind einzig durch den Strassenbau
 bedingt oder betreffen nicht landwirtschaftliche Betriebe.
 2 Die Gebühren für die grundbuchliche Behandlung von Enteignungen, die im Zu-
 
 sammenhang mit dem Nationalstrassenbau notwendig sind, werden nach den bundesrechtlichen Bestimmungen über die Gebühren und Entschädigungen im Enteignungsverfahren erhoben.
 
-3. Kapitel: Bau27
-Art. 24a28
+3. Kapitel: Bau30
+Art. 24a31
 
 Jährliches Bauprogramm
 
 Das Departement legt das jährliche Bauprogramm fest.
+
+27
+28
+29
+30
+31
+
+10
+
+Fassung gemäss Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+SR 711
+SR 210
+Ursprünglich vor Art. 25.
+Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
+
+Nationalstrassen - V
+
 Art. 25
+
+725.111
 
 Beginn und Fortschritt der Arbeiten
 
 1 Mit den Bauarbeiten darf erst begonnen werden, wenn die notwendigen Genehmi-
 
-gungen des Bundesamtes für das Projekt samt allfälligen Vereinbarungen mit Dritten sowie Vergabe vorliegen.29
-
-25
-26
-27
-28
-29
-
-10
-
-Fassung gemäss Ziff. II 3 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 210
-Ursprünglich vor Art. 25.
-Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-
-Nationalstrassen - V
-
-725.111
-
+gungen des Bundesamtes für das Projekt samt allfälligen Vereinbarungen mit Dritten sowie Vergabe vorliegen.32
 2 Das Bundesamt ist von den Kantonen über den Stand der Bauarbeiten periodisch
 
 zu informieren. Es kann Form und Inhalt des Berichts in Weisungen festlegen.
@@ -716,12 +713,12 @@ holen.
 3 Werden Pläne geändert oder Kosten überschritten, so muss dies dem Bundesamt
 
 vor Beginn der Arbeiten gemeldet werden.
-Art. 2730
+Art. 2733
 
 Schlussabrechnung und ausführungsgetreue Pläne
 
 Die Kantone haben dem Bundesamt für jedes erstellte Objekt eine Schlussabrechnung einzureichen. Sie sorgen innert zwei Jahren nach Inbetriebnahme für die Anfertigung der ausführungsgetreuen Pläne aller Objekte und technischen Einrichtungen sowie für deren Archivierung; die Pläne sind nach jeder Änderung nachzuführen.
-Art. 27a31
+Art. 27a34
 
 Wartungspläne
 
@@ -737,25 +734,24 @@ Bauliche und verkehrstechnische Umgestaltung von Nationalstrassen
 die Umgestaltung von Nationalstrassen gelten die Bestimmungen über die
 Ausarbeitung und die Genehmigung der generellen Projekte und der Ausführungsprojekte sowie die Bestimmungen über den Bau der Nationalstrassen.
 
-2 Für verkehrstechnische Massnahmen, wie die Anbringung, Entfernung oder Ände-
-
-rung von Signalen und Markierungen, gelten die Bestimmungen der SSV32. Wesentliche Massnahmen sind vom Bundesamt zu genehmigen, ausgenommen vorübergehende Massnahmen im Interesse des Unterhalts und des Polizeidienstes.
-
-30
-31
 32
+33
+34
 
 Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
+Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 Eingefügt durch Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-SR 741.21
 
 11
 
 725.111
 
-Art. 29
-
 Öffentliche Werke
+
+2 Für verkehrstechnische Massnahmen, wie die Anbringung, Entfernung oder Ände-
+
+rung von Signalen und Markierungen, gelten die Bestimmungen der SSV35. Wesentliche Massnahmen sind vom Bundesamt zu genehmigen, ausgenommen vorübergehende Massnahmen im Interesse des Unterhalts und des Polizeidienstes.
+Art. 29
 
 Bauvorhaben Dritter innerhalb der Baulinien
 
@@ -779,7 +775,7 @@ Geländeveränderungen, wie die Anlage von Kiesgruben.
 2 Über Bewilligungsgesuche entscheiden unter Vorbehalt der Artikel 34 und 35 die
 
 von den Kantonen bezeichneten Behörden. Die Bewilligung muss vom Bundesamt
-genehmigt werden.33
+genehmigt werden.36
 3 Die Bewilligungsbehörde veranlasst die Massnahmen, die zur Sicherheit des Ver-
 
 kehrs auf der Nationalstrasse sowie zur Vermeidung der Gefahr für Personen und
@@ -805,6 +801,18 @@ dem Dritten im Einzelfall zu regeln. Diese Vereinbarung unterliegt der Genehmigu
 
 gutgeschrieben.
 
+35
+36
+
+12
+
+SR 741.21
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
+
+Nationalstrassen - V
+
+725.111
+
 5. Kapitel:
 Besondere Vorschriften zur Wahrung der Interessen von Bundesstellen
 und öffentlichen Transportanstalten
@@ -813,18 +821,7 @@ Art. 31
 Geltungsbereich
 
 Die Vorschriften dieses Abschnittes gelten für Bundesstellen und öffentliche Transportunternehmungen, soweit die letzteren der Aufsicht einer Bundesbehörde unterstellt sind.
-
-33
-
-12
-
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-
-Nationalstrassen - V
-
 Art. 32
-
-725.111
 
 Strassenbauten im Interessenbereich von Bundesstellen
 
@@ -857,7 +854,14 @@ Nationalstrassen
 oder Geländeveränderungen in Projektierungszonen, innerhalb der Baulinien oder
 sonst im Bereich von Nationalstrassen wird in dem für sie anwendbaren Plangenehmigungsverfahren im Einvernehmen mit dem Bundesamt entschieden. Der Gebietskanton ist vorgängig anzuhören. Kommt keine Einigung zustande, entscheidet das
 Departement.
+
+13
+
+725.111
+
 Art. 36
+
+Öffentliche Werke
 
 Bau und Unterhalt von Kreuzungsbauwerken
 
@@ -865,12 +869,6 @@ Die technische Durchführung der Bau- und Unterhaltsarbeiten für Bauwerke, Anla
 öffentlicher Transportunternehmungen dienen, ist vor Baubeginn durch Vereinbarung näher zu ordnen. Anstände zur Frage der Notwendigkeit der Ausführung von
 Arbeiten oder der Anordnungen von Sicherheitsmassnahmen entscheiden die für die
 öffentlichen Transportunternehmungen zuständigen Aufsichtsbehörden im Einvernehmen mit dem Bundesamt.
-
-13
-
-725.111
-
-Öffentliche Werke
 
 6. Kapitel: Unterhalt
 Art. 37
@@ -881,7 +879,7 @@ Zuständigkeiten
 
 sätzlich Sache des Gebietskantons. Dieser sorgt für einen technisch ausreichenden
 und kostengünstigen Unterhalt, überprüft periodisch den Zustand der Strassenanlage
-und plant in Zusammenarbeit mit dem Bundesamt die Unterhaltsmassnahmen.34
+und plant in Zusammenarbeit mit dem Bundesamt die Unterhaltsmassnahmen.37
 2 Für bestimmte Nationalstrassenstrecken oder einzelne Kunstbauten kann das De-
 
 partement im Einvernehmen mit den beteiligten Kantonen den Unterhalt einem
@@ -915,27 +913,25 @@ eine kurze Bauzeit ermöglichen.
 2 Auf den einzelnen Baustellen ist eine gute Koordination zwischen Bauablauf und
 
 Verkehrsregelung sicherzustellen. Mehrere aufeinanderfolgende Verkehrsbehinderungen sind zu vermeiden.
+37
+
+14
+
+Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
+
+Nationalstrassen - V
+
+725.111
+
 3 Die Anordnung von Verkehrsmassnahmen für Unterhaltsarbeiten richtet sich nach
 
-der SSV35.
+der SSV38.
 Art. 40
 
 Abgrenzung
 
 Das Bundesamt grenzt nach Anhören der Kantone den Bereich räumlich ab, der für
 den Unterhalt massgebend ist.
-
-34
-35
-
-14
-
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-SR 741.21
-
-Nationalstrassen - V
-
-725.111
 
 7. Kapitel: Betrieb
 Art. 41
@@ -968,6 +964,16 @@ Abgrenzung
 Das Bundesamt grenzt nach Anhören der Kantone den Bereich räumlich ab, der für
 den Betrieb massgebend ist. Dieser Bereich deckt sich mit demjenigen des Unterhalts, soweit nicht Abweichungen aus arbeitstechnischen Gründen nötig sind.
 
+38
+
+SR 741.21
+
+15
+
+725.111
+
+Öffentliche Werke
+
 3. Titel: Beschaffungswesen und Finanzierung der Nationalstrassen
 1. Kapitel: Beschaffungswesen
 Art. 44
@@ -985,13 +991,7 @@ a.
 
 Bauaufträge ab 2 Millionen Franken;
 
-15
-
-725.111
-
-Öffentliche Werke
-
-b.36 Liefer- und Dienstleistungsaufträge ab 383 000 Franken.
+b.39 Liefer- und Dienstleistungsaufträge ab 383 000 Franken.
 2 Folgende Aufträge können auf Einladung vergeben werden, wobei wenn möglich
 
 mindestens drei Angebote eingeholt werden müssen:
@@ -999,7 +999,7 @@ a.
 
 Bauaufträge ab 500 000 Franken;
 
-b.37 Liefer- und Dienstleistungsaufträge ab 248 950 Franken.
+b.40 Liefer- und Dienstleistungsaufträge ab 248 950 Franken.
 3 Die andern Aufträge können freihändig vergeben werden.
 4 Das wirtschaftlich günstigste Angebot erhält den Zuschlag.
 
@@ -1020,11 +1020,25 @@ a.
 beim Bau ab 2 Millionen Franken und beim Unterhalt ab 1 Million Franken
 für Bauleistungen;
 
-b.38 beim Bau und Unterhalt ab 248 950 Franken für Lieferungen und Dienstleistungen.
+b.41 beim Bau und Unterhalt ab 248 950 Franken für Lieferungen und Dienstleistungen.
 2 Das Bundesamt entscheidet über die Genehmigung innert einem Monat.
 3 Die andern Aufträge sind dem Bundesamt vor Beginn der Bauarbeiten bzw. Liefe-
 
 rung oder Dienstleistungserbringung zur Kenntnis zu bringen.
+
+39
+40
+41
+
+16
+
+Fassung gemäss Ziff. I der V vom 22. Jan. 1997 (AS 1997 557).
+Fassung gemäss Ziff. I der V vom 22. Jan. 1997 (AS 1997 557).
+Fassung gemäss Ziff. I der V vom 22. Jan. 1997 (AS 1997 557).
+
+Nationalstrassen - V
+
+725.111
 
 2. Kapitel: Finanzierung
 1. Abschnitt: Bundesanteile
@@ -1042,29 +1056,10 @@ diesen Strassen und ihrer Finanzkraft.
 rechnen sich die Beitragssätze nach folgenden Indikatoren:
 a.
 
-36
-37
-38
-
-16
-
 Belastung:
-
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997 (AS 1997 557).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997 (AS 1997 557).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997 (AS 1997 557).
-
-Nationalstrassen - V
-
-1.
-
-2.
-
-725.111
-
-beim Unterhalt die nach Klassen, Brücken und Tunnels gewichteten
+1. beim Unterhalt die nach Klassen, Brücken und Tunnels gewichteten
 Strassenlängen nach Fertigstellung des Nationalstrassennetzes je Einwohner,
-beim Betrieb der geschätzte Betriebsaufwand je Einwohner im Jahr vor
+2. beim Betrieb der geschätzte Betriebsaufwand je Einwohner im Jahr vor
 der periodischen Überprüfung der Beitragssätze;
 
 b.
@@ -1073,7 +1068,7 @@ Interesse: der kantonale Fahrzeugbestand je Strassenkilometer nach Fertigstellun
 
 c.
 
-Finanzkraft: der Index nach der jeweils geltenden Verordnung über die Festsetzung der Finanzkraft der Kantone39.
+Finanzkraft: der Index nach der jeweils geltenden Verordnung über die Festsetzung der Finanzkraft der Kantone42.
 
 3 Für die Ermittlung der Beitragssätze werden das Interesse mit dem Faktor 1 sowie
 
@@ -1101,6 +1096,16 @@ Unterhalt
 
 1 Anrechenbar sind die Kosten:
 
+42
+
+SR 613.11
+
+17
+
+725.111
+
+Öffentliche Werke
+
 a.
 
 der Bestandteile der Nationalstrassen nach Artikel 3, ausgenommen Nebenanlagen;
@@ -1118,22 +1123,19 @@ genehmigen.
 3 Das Bundesamt bestimmt nach Anhören der Kantone im Einzelfall die anrechenba-
 
 ren Kosten.
-39
-
-SR 613.11
-
-17
-
-725.111
-
-Art. 5240
-
-Öffentliche Werke
+Art. 5243
 
 Betrieb
 
-Beim betrieblichen Unterhalt sind die Kosten der Bestandteile der Nationalstrassen
-nach Artikel 3, ausgenommen die Fahrbahn eines unter- oder überführenden Verkehrsweges und die Nebenanlagen, anrechenbar, bei den Schadenwehren der nationalstrassenbedingte Aufwand.
+Anrechenbar sind:
+a.
+
+die Kosten der Bestandteile der Nationalstrassen nach Artikel 3, ausgenommen
+die Fahrbahn eines unter- oder überführenden Verkehrsweges, die Nebenanlagen und die polizeilichen Betriebsmittel der Zentren für Schwerverkehrskontrollen;
+
+b.
+
+bei den Schadenwehren: der nationalstrassenbedingtre Aufwand.
 
 3. Abschnitt: Abrechnung und Auszahlung der Beiträge
 Art. 53
@@ -1148,7 +1150,18 @@ Betrieb eine nach einheitlichen betriebswirtschaftlichen Grundsätzen aufgebaute
 Fahrzeugen, Maschinen und Geräten werden von den Kantonen vorgenommen. Dazu gehören insbesondere Lastwagen, Tanklöschfahrzeuge samt Ausrüstung, Spezialfahrzeuge, Personenwagen, Geräte des Winterdienstes, Reinigungsmaschinen, einschliesslich allfälliger Sonderausstattungen für den Einsatz. Die Rückerstattung dieser Investitionen erfolgt über die jährlichen Abschreibungen zu Lasten der Betriebsabrechnung. In begründeten Fällen, insbesondere dort, wo es zur Sicherstellung des
 Betriebs notwendig ist, kann das Bundesamt im Einvernehmen mit der Eidgenössischen Finanzverwaltung die Beschaffung von Fahrzeugen, Maschinen und Geräten
 vorfinanzieren; in diesen Fällen sind die jährlichen Abschreibungen von den beitragsberechtigten Kosten abzuziehen.
+
+43
+
+18
+
+Fassung gemäss Ziff. I der V vom 8. Mai 2002 (AS 2002 1177).
+
+Nationalstrassen - V
+
 Art. 54
+
+725.111
 
 Auszahlung
 
@@ -1168,16 +1181,6 @@ Bankkosten oder Zinsen, die durch das Zahlungsverfahren entstehen.
 lungen ausgerichtet. Die Schlusszahlung erfolgt im Folgejahr aufgrund der Betriebsabrechnungen. Für die Schlusszahlungen sind von den zuständigen kantonalen
 Organen Zahlungsanweisungen zu erstellen. Die Beiträge für die Schadenwehren
 werden jeweils Mitte Jahr aufgrund der von den Kantonen erstellten Ausgabenanweisungen ausbezahlt.
-40
-
-18
-
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-
-Nationalstrassen - V
-
-725.111
-
 4 Das Bundesamt kann im Einvernehmen mit der Eidgenössischen Finanzverwaltung
 
 im Einzelfall andere Zahlungsverfahren zulassen.
@@ -1198,11 +1201,18 @@ Die Kantone sind befugt, die Projektierung, den Bau und den Unterhalt von Nation
 durch das NSG und diese Verordnung übertragenen Aufgaben zu erfüllen; sie sind
 zu einer dauernden, engen Zusammenarbeit mit dem Kanton und, durch dessen
 Vermittlung, mit dem Bundesamt und den übrigen interessierten Bundesstellen verpflichtet.
+
+19
+
+725.111
+
 Art. 57
+
+Öffentliche Werke
 
 Vorbereitende Handlungen
 
-Die für die Planung, die Projektierung, den Bau und den Unterhalt sowie den Betrieb der Nationalstrassen zuständigen Organe sind befugt, im Rahmen von Artikel 15 des EntG41 die notwendigen Handlungen wie Begehungen, Geländeaufnahmen, Sondierungen, Aussteckungen und Vermessungen im Gelände vorzunehmen.
+Die für die Planung, die Projektierung, den Bau und den Unterhalt sowie den Betrieb der Nationalstrassen zuständigen Organe sind befugt, im Rahmen von Artikel 15 des EntG44 die notwendigen Handlungen wie Begehungen, Geländeaufnahmen, Sondierungen, Aussteckungen und Vermessungen im Gelände vorzunehmen.
 Art. 58
 
 Vollzugsvorschriften
@@ -1214,26 +1224,13 @@ schriften.
 
 erlassen, insbesondere über die Ausarbeitung, öffentliche Auflage und Einreichung
 der generellen Projekte und der Ausführungsprojekte sowie über Nebenanlagen und
-Rastplätze.42
+Rastplätze.45
 3 Das Bundesamt kann Weisungen und nach Anhören der Kantone Richtlinien erlas-
 
 sen, insbesondere über die Ausarbeitung und Genehmigung von Detailprojekten und
 Unterhaltsmassnahmen, die Ausschreibung, Vergabe und Vertragsgestaltung der
 Aufträge, die bautechnische Ausführung, die Vornahme von Messungen und Verwertung der Messergebnisse sowie den Betrieb der Nationalstrassen.
-
-41
-42
-
-SR 711
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
-
-19
-
-725.111
-
 Art. 59
-
-Öffentliche Werke
 
 Übergangsbestimmungen
 
@@ -1248,24 +1245,28 @@ Art. 60
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. März 196443 über die Nationalstrassen wird aufgehoben.
+Die Verordnung vom 24. März 196446 über die Nationalstrassen wird aufgehoben.
 Art. 61
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-43
+44
+45
+46
 
 20
 
+SR 711
+Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 345).
 [AS 1964 307, 1972 2609, 1978 180, 1993 43. AS 1983 1055 Art. 2 Bst. a, 7]
 
 725.111
 
 Nationalstrassen - V
 
-Anhang44
+Anhang47
 (Art. 48)
 
 Beitragssätze
@@ -1299,7 +1300,7 @@ NE
 GE
 JU
 
-44
+47
 
 ausserhalb
 von Städten
