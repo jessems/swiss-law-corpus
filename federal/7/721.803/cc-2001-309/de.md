@@ -4,8 +4,8 @@ sr: "721.803"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/309"
 title: "Verordnung vom 3. Juli 2001 über die Gebühren des Bundesamtes für Wasser und Geologie"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/309/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-309-20020101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/309/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-309-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für Wasser und Geologie
 
 721.803
 
-vom 3. Juli 2001 (Stand am 4. September 2001)
+vom 3. Juli 2001 (Stand am 14. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 52a des Wasserrechtsgesetzes vom 22. Dezember 19161 (WRG)
@@ -44,6 +44,7 @@ Gebührenfreiheit
 Bundesbehörden sowie den Transportunternehmungen und Anstalten des
 Bundes werden keine Gebühren auferlegt. Die Gebühren sind aber geschuldet, wenn
 die Daten an Dritte weitergegeben oder kommerziell verwertet werden.
+
 2 Keine Gebühren werden erhoben für die Konsultation von Daten via Internet.
 
 Art. 3
@@ -64,7 +65,6 @@ SR 611.010
 1
 
 721.803
-
 Art. 4
 
 Öffentliche Werke
@@ -78,9 +78,10 @@ Art. 5
 
 Gebührenermässigung und Gebührenerlass
 
-1 Das Bundesamt kann die Gebühren aus wichtigen Gründen herabsetzen oder erlas-
+1 Das
 
-sen, namentlich für:
+Bundesamt kann die Gebühren aus wichtigen Gründen herabsetzen oder
+erlassen, namentlich für:
 a.
 
 Kantone und Gemeinden, die dem Bundesamt eine entsprechende Gegenleistung erbringen;
@@ -106,7 +107,8 @@ geologischen Dokumente unentgeltlich zur Verfügung stellen;
 
 f.
 
-Staaten oder internationale Organisationen zur Förderung der internationalen oder regionalen Zusammenarbeit beim Austausch von Informationen.
+Staaten oder internationale Organisationen zur Förderung der internationalen
+oder regionalen Zusammenarbeit beim Austausch von Informationen.
 
 2 Die Gebühren werden nur dann ermässigt oder erlassen, wenn die Daten nicht an
 
@@ -226,7 +228,6 @@ staatsvertraglicher Vereinbarungen.
 3
 
 721.803
-
 Art. 11
 
 Öffentliche Werke
@@ -266,11 +267,17 @@ die Benützung der Kalibrierstelle.
 2 Das Bundesamt kann für die in Absatz 1 aufgeführten Dienstleistungen Mengen-
 
 rabatte gewähren.
-Art. 13
+Art. 133
 
-Geologische Unterlagen
+Geologische Dienstleistungen
 
-Das Bundesamt erhebt Gebühren für die Einsichtnahme und die Kopie:
+1 Das
+
+Bundesamt erhebt Gebühren für geologische Dienstleistungen, die es im
+Auftrag Dritter erbringt.
+
+2 Es erhebt weiter Gebühren für die Einsichtnahme und die Kopie:
+
 a.
 
 von geologischen Karten und Kartenmaterial;
@@ -294,9 +301,18 @@ Bundesamt verfügt die Gebühr, einschliesslich der Auslagen, unmittelbar
 nachdem es die Dienstleistung erbracht hat. Die Aufsichtsgebühren werden einmal
 pro Kalenderjahr, spätestens bis 31. März des folgenden Jahres, verfügt.
 
-2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde erhoben werden:
+3
 
 4
+
+Fassung gemäss Ziff. I der V vom 26. Sept. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 3677).
+
+Gebühren des Bundesamtes für Wasser und Geologie
+
+721.803
+
+2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde erhoben werden:
 
 a.
 
@@ -307,17 +323,13 @@ b.
 
 beim Departement in den übrigen Fällen.
 
-Gebühren des Bundesamtes für Wasser und Geologie
-
 Art. 15
-
-721.803
 
 Fälligkeit
 
-1 Die Gebühren und die Auslagen werden mit der Rechtskraft der Gebührenverfü-
+1 Die Gebühren und die Auslagen werden mit der Rechtskraft der Gebührenver-
 
-gung fällig.
+fügung fällig.
 2 Die Zahlungsfrist beträgt 30 Tage ab Fälligkeit.
 
 Art. 16
@@ -335,12 +347,12 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 4. November 19983 über die Gebühren des Bundesamtes
+Verordnung vom 4. November 19984 über die Gebühren des Bundesamtes
 für Wasserwirtschaft;
 
 2.
 
-Verordnung vom 17. März 19864 über die Gebühren der Landeshydrologie
+Verordnung vom 17. März 19865 über die Gebühren der Landeshydrologie
 und -geologie.
 
 Art. 18
@@ -354,8 +366,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-3
 4
+5
 
 [AS 1999 12]
 [AS 1986 546, 1992 469, 1996 967]
@@ -484,23 +496,20 @@ Dienstleistung
 in Franken
 
 Bearbeitungsgebühr pro Bestellung
+100.–
 zusätzlich pro Station, Messparameter und Jahr
+1.–
 – für Tagesmittel, monatliche Mittel- oder Extremwerte, je
 zusätzlich pro Station, Messparameter und Monat
+1.–
 – für stündliche Mittelwerte oder Ganglinienwerte, je
 zusätzlich für Extremwertstatistiken nach Standardverfahren,
-– je Zeitreihe
-zusätzlich für spezielle Auswertungen, Grafiken und Zusammenstellungen
-
-100.–
-
-3
-
-1.–
-1.–
 15.–
-Zeitaufwand
+– je Zeitreihe
+zusätzlich für spezielle Auswertungen, Grafiken und Zusammenstel- Zeitaufwand
 (Art. 3 Abs. 2)
+lungen
+3
 
 Anschluss an den Hochwasseralarm und Abgabe der Messdaten
 
@@ -533,7 +542,6 @@ Abgabe des Messsignals
 7
 
 721.803
-
 4
 
 Öffentliche Werke
@@ -555,16 +563,16 @@ Jahresabonnement für die Vorhersage per Fax nur im
 definierten Hochwasserfall, je nach Anforderungen
 des Kunden
 
-300.– bis 1500.–
+300.– bis
+1500.–
 
 Bezug von Vorhersagen per Fax über eine beschränkte Zeitperiode:
 – Bearbeitungsgebühr pro Bestellung
 – zusätzlich pro Vorhersage
+5
 
 100.–
 15.–
-
-5
 
 Durchführung von Wassermessungen
 
