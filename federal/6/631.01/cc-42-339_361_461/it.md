@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/42/339_361_461"
 title: "Ordinanza del 10 luglio 1926 della legge sulle dogane (OLD)"
 short: "OLD"
 lang: "it"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/339_361_461/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-339_361_461-20010201-it-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/339_361_461/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-339_361_461-20020301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ della legge sulle dogane (OLD)1
 
 631.01
 
-del 10 luglio 1926 (Stato 13 febbraio 2001)
+del 10 luglio 1926 (Stato 12 marzo 2002)
 
 Il Consiglio federale svizzero,
-visto l’articolo 142 della legge federale sulle dogane del 1° ottobre 19252 (detta qui
-di seguito «LD»),
+visto l’articolo 142 della legge federale sulle dogane del 1° ottobre 19252
+(detta qui di seguito «LD»),
 decreta:
 
 1
@@ -58,12 +58,12 @@ doganale che vigono nel territorio incluso nella linea doganale e alla esecuzion
 delle quali gli organi della dogana devono cooperare. Gli agenti doganali possono, a
 RU 42 464 e CS 6 523
 1
-Nuovo tit. giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651). Secondo la medesima disp. i cap. sono stati numerati secondo una classificazione
-decimale, i tit. marg. sono stati accentrati, nella numerazione degli art. aggiuntivi agli
-avverbi numerali sono state sostituite le lettere minuscole. Essendo stato modificato il
-titolo, alla parola «regolamento», usata per citarlo nel presente testo, è stata sostituita la
-parola «ordinanza».
+Nuovo tit. giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651). Secondo la medesima disp. i cap. sono stati numerati secondo una
+classificazione decimale, i tit. marg. sono stati accentrati, nella numerazione degli
+art. aggiuntivi agli avverbi numerali sono state sostituite le lettere minuscole.
+Essendo stato modificato il titolo, alla parola «regolamento», usata per citarlo nel
+presente testo, è stata sostituita la parola «ordinanza».
 2
 RS 631.0
 
@@ -82,9 +82,7 @@ politico, purchè non vi ostino esplicite disposizioni di accordi internazionali
 Costruzioni di confine
 
 Art. 3
-1 I proprietari di terreni situati nelle vicinanze della linea doganale devono provve-
-
-dere a che nei loro fondi nessuna costruzione intralci la regolare sorveglianza del
+1 I proprietari di terreni situati nelle vicinanze della linea doganale devono provvedere a che nei loro fondi nessuna costruzione intralci la regolare sorveglianza del
 varco di confine da parte degli organi doganali.
 2 Il rilascio di permessi secondo l’articolo 27 capoverso 2 LD è demandato alla Di-
 
@@ -113,11 +111,8 @@ sbarramento nelle acque di confine.4
 quando si tratti di aprire nuovi varchi, al pagamento di un importo unico alle spese
 di sorveglianza del nuovo varco.5
 3 Il permesso della Direzione generale delle dogane è invece richiesto per costruire
-
 terrazze, strade, canali, condutture e simili nelle immediate vicinanze della linea doganale, per modificare tali costruzioni, come pure per erigere pontili di approdo e fare impianti balneari, ecc. sulla riva delle acque di confine.
-4 Le domande per ottenere i permessi anzidetti devono essere insinuate alla Dire-
-
-zione di circondario competente, corredate dei piani e delle descrizioni occorrenti.
+4 Le domande per ottenere i permessi anzidetti devono essere insinuate alla Direzione di circondario competente, corredate dei piani e delle descrizioni occorrenti.
 
 13
 
@@ -125,7 +120,6 @@ Zone economiche
 
 Art. 4
 1 La zona economica stabilita per agevolare il traffico di vicinato (art. 28 LD) si
-
 estende per dieci chilometri al di qua e al di là dalla linea doganale, misurati in linea
 3
 4
@@ -146,7 +140,6 @@ OLD
 
 d’aria. La Direzione generale determina le zone economiche e designa le singole località e le proprietà rurali incluse in queste zone tenendo conto delle particolari condizioni locali.
 2 Sono esplicitamente riservate le eventuali maggiori agevolezze previste dai trattati
-
 di commercio con gli Stati limitrofi.
 
 14
@@ -154,7 +147,9 @@ di commercio con gli Stati limitrofi.
 Strade doganali, punti d’approdo e di partenza
 
 Art. 5
-1 Le strade doganali, i punti d’approdo e di partenza doganali designati dalla Direzione generale delle dogane (art. 4 cpv. 1 LD) devono essere riconoscibili come tali.
+1 Le strade doganali, i punti d’approdo e di partenza doganali designati dalla Dire-
+
+zione generale delle dogane (art. 4 cpv. 1 LD) devono essere riconoscibili come tali.
 2 Qualora si tratti del trasporto di merci soggette a dazio, la concessione di valersi
 
 eccezionalmente di altre strade o punti di approdo è data dalle Direzioni di circondario; negli altri casi, la concessione è data dall’ufficio doganale principale competente. La domanda relativa deve sempre essere inoltrata all’ufficio doganale principale competente. La concessione ha la durata massima di un anno, ma può essere
@@ -174,17 +169,16 @@ Orario per il transito di confine
 1 Le persone che non conducono nè portano merci possono varcare la frontiera in
 
 ogni tempo.
-2 È parimenti concesso in ogni tempo il transito delle merci trasportate dalle pubbli-
-
-che imprese di trasporto.
+2 È parimenti concesso in ogni tempo il transito delle merci trasportate dalle pubbliche imprese di trasporto.
 3 Gli altri trasporti di merci devono, di regola, varcare il confine per tempo, così da
+
 giungere alla dogana di confine entro le ore regolamentari d’ufficio. Le merci che,
 per le strade doganali, giungono alla dogana di confine prima o dopo le ore regolamentari di servizio, possono, se l’ufficio dispone di spazio sufficiente, essere accettate in deposito sotto controllo doganale, a rischio e pericolo del contribuente, sino
 alla riapertura dell’ufficio. I conducenti che transitano di notte per le strade doganali
 devono munire il veicolo di una lanterna accesa, ben visibile, fermarsi davanti all’ufficio doganale e annunciarsi.
-4 Sono riservate le disposizioni relative al traffico viaggiatori e di confine (art. 111
+4 Sono riservate le disposizioni relative al traffico viaggiatori e di confine (art. 111 e
 
-e 115).
+115).
 6
 
 RS 631.152.1
@@ -208,8 +202,10 @@ dal 1° ottobre a fine marzo: dalle ore 8 alle 12 e dalle 13 alle 18;
 dal 1° aprile al 30 settembre: dalle 7 alle 12 e dalle 13 alle 18; durante il meriggio (dalle 12 alle 13) gli agenti non sono tenuti ad eseguire operazioni doganali.
 Le merci destinate al commercio (comprese quelle trattate con carta di passo
 o con semplice annotazione) possono essere sdoganate soltanto durante il seguente orario:
-da lunedì a venerdì dalle ore 0800 alle 1200 e
-dalle ore 1400 alle 1800
+da lunedì a venerdì
+
+dalle ore 0800 alle 1200 e dalle ore 1400 alle 1800
+
 sabato
 dalle ore 0800 alle 1200.7
 Non sono soggetti a tale restrizione il piccolo traffico di mercato, il traffico
@@ -218,13 +214,11 @@ limitrofa. Gli uffici doganali possono, in casi speciali, accordare delle eccezi
 La Direzione generale delle dogane ha facoltà di modificare, secondo i bisogni locali, l’orario doganale e di chiudere in certe ore le strade doganali che
 fanno capo alle dogane secondarie con debole traffico.
 L’orario di servizio è reso noto al pubblico mediante avviso affisso in vicinanza d’ogni ufficio stradale.
-
 b.9 negli altri traffici:
 per gli uffici doganali nelle stazioni e ai debarcaderi di confine, negli aeroporti, nell’interno e presso i depositi doganali, l’orario di servizio è fissato
 dalla Direzione generale delle dogane secondo i bisogni del traffico e pubblicato ufficialmente. Circa l’orario nel traffico ferroviario e nel traffico coi
 battelli, la Direzione generale si accorda con le imprese di trasporto.
 2 La domenica e i giorni festivi officiali le merci destinate al commercio non sono
-
 sdoganate. Sono riservate le eccezioni previste per le merci facilmente deperibili, le
 merci speciali (art. 108) e i traffici speciali (traffico viaggiatori, ferroviario e di confine, art. 111, 112 e 115).
 3 Per lo sdoganamento delle merci fuori dell’orario regolamentare si riscuotono le
@@ -241,8 +235,8 @@ tasse fissate nell’ordinanza sulle tasse10, riservate le eccezioni previste pe
 
 Nuovo testo di questo comma giusta il n. I del DCF del 18 dic. 1961 (RU 1961 1226).
 Nuovo testo di questo comma giusta il n. I del DCF del 18 dic. 1961 (RU 1961 1226).
-Nuovo testo giusta il n. II 15 dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU
-1999 704).
+Nuovo testo giusta il n. II 15 dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
+(RU 1999 704).
 RS 631.152.1
 
 631.01
@@ -254,8 +248,12 @@ OLD
 Informazioni sulla tariffa
 
 Art. 8
-1 Le informazioni sulla classificazione delle merci non nominate nella tariffa doganale11 e non classificate con decisione del Consiglio federale sono date dalla Direzione generale delle dogane.
-2 Le domande d’informazione sulla tariffa devono, di regola, essere inoltrate alla Direzione generale delle dogane con formulario officiale, corredate dei campioni occorrenti. I formulari sono forniti dagli uffici doganali al prezzo di costo.
+1 Le informazioni sulla classificazione delle merci non nominate nella tariffa doga-
+
+nale11 e non classificate con decisione del Consiglio federale sono date dalla Direzione generale delle dogane.
+2 Le domande d’informazione sulla tariffa devono, di regola, essere inoltrate alla Di-
+
+rezione generale delle dogane con formulario officiale, corredate dei campioni occorrenti. I formulari sono forniti dagli uffici doganali al prezzo di costo.
 3 Se, a cagione dello stato particolare di una data merce, non è possibile prelevare
 
 campioni, si esige la presentazione di disegni nel numero voluto o una descrizione
@@ -267,12 +265,14 @@ richiedente con l’informazione domandata.
 dei campioni possono essere accollate totalmente o parzialmente al richiedente. Per
 le informazioni può essere richiesta l’anticipazione delle spese.
 5 Se il richiedente non è soddisfatto dell’informazione della Direzione generale, può
+
 invocare dal Consiglio federale la classificazione della merce (art. 22 LD). La domanda deve essere inoltrata per iscritto alla Direzione generale delle dogane.
 6 Se in conseguenza della classificazione di una merce da parte del Consiglio fede-
 
 rale viene modificata a danno di un contribuente un’informazione di tariffa a questi
-data dalla Direzione generale e il contribuente può provare di avere stipulato in
-buona fede, in base alla precedente informazione, un contratto d’acquisto impegnativo, la Direzione generale delle dogane stessa può accordare l’applicazione del dazio anteriore alle merci consegnate, in esecuzione del detto contratto, entro tre mesi
+data dalla Direzione generale e il contribuente può provare di avere stipulato in buona fede, in base alla precedente informazione, un contratto d’acquisto impegnativo,
+la Direzione generale delle dogane stessa può accordare l’applicazione del dazio
+anteriore alle merci consegnate, in esecuzione del detto contratto, entro tre mesi
 dalla pubblicazione della nuova classificazione. È esclusa ogni concessione in tale
 senso se si tratta di modificazioni della legge o della tariffa.
 7 Le informazioni relative alla classificazione delle merci che furono già classificate
@@ -315,14 +315,28 @@ estero usa reciprocità (art. 19 LD).13
 3 Per la determinazione del domicilio in Svizzera o all’estero, valgono le disposizioni degli articoli 23 e seguenti del Codice civile svizzero14.15
 
 Art. 9a16
-1 Sono ammesse in franchigia le merci nelle quantità e con il valore o importo di
+1 Sono ammesse in franchigia le merci nelle quantità e con il valore o importo di da-
 
-dazio seguenti (art. 14 n. 2 LD):
-a.17 le merci importate da viaggiatori e da frontalieri per il fabbisogno privato,
-semprechè il loro valore complessivo non superi il valore di vendita al minuto di cento18 franchi. Sono eccettuate le bevande alcoliche e i manufatti di
-tabacco, nonchè le quantità di merci che rivestono il carattere di scorte. Se il
-valore complessivo delle merci supera cento19 franchi, tutta la quantità importata è soggetta a dazio. Non va incluso nell’importo di cento20 franchi il
-valore delle merci che sono esenti da dazio in virtù di disposizioni particolari;
+zio seguenti (art. 14 n. 2 LD):
+a.
+
+...17
+
+b.
+
+...18
+
+c.
+
+...19
+
+d.
+
+...20
+
+e.21 i regali di genere e quantità usuali, fino ad un valore di vendita al minuto di
+cento franchi, spediti da persone private domiciliate all’estero a persone private in Svizzera, però al massimo cinquecento grammi di burro, duecento sigarette, oppure cinquanta sigari, oppure duecentocinquanta grammi di tabacco da pipa, un litro di bevande alcoliche d’un titolo di 25 gradi al massimo, un quarto di litro di bevande d’un titolo alcolico superiore ai 25 gradi;
+f.22 i campioni di merci destinati alla raccolta di ordinazioni a scopo d’importazione:
 
 13
 14
@@ -334,58 +348,47 @@ valore delle merci che sono esenti da dazio in virtù di disposizioni particolar
 20
 21
 22
-23
 
 6
 
-b.
-
-...21
-
-c.
-
-...22
-
-d.
-
-...23
-
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
 RS 210
 Introdotto dal n. I del DCF del 16 dic. 1957 (RU 1957 1040).
 Introdotto dal n. I del DCF del 23 feb. 1960, in vigore dal 1° apr. 1960 (RU 1960 267).
-Nuovo testo giusta il n. I del DCF del 10 gen. 1972, in vigore dal 1° mar. 1972 (RU 1972
-160).
-Nuovo importo giusta il n. I dell’O del 15 mar. 1993 (RU 1993 1054).
-Nuovo importo giusta il n. I dell’O del 15 mar. 1993 (RU 1993 1054).
-Nuovo importo giusta il n. I dell’O del 15 mar. 1993 (RU 1993 1054).
+Abrogata dal n. 1 dell’all. 2 all’O del 30 gen. 2002 sul traffico viaggiatori
+(RS 631.251.1).
 Abrogata dal n. I dell’O dell’11 apr. 1973 (RU 1973 651).
 Abrogata dal n. I del DCF del 10 gen. 1972 (RU 1972 160).
 Abrogata dal n. I dell’O dell’11 apr. 1973 (RU 1973 651).
+Nuovo testo giusta il n. I del DCF del 10 gen. 1972, in vigore dal 1° mar. 1972
+(RU 1972 160).
+Nuovo testo giusta il n. I dell’O del 15 mar. 1993 (RU 1993 1054).
 
 631.01
 
 OLD
 
-e.24 i regali di genere e quantità usuali, fino ad un valore di vendita al minuto di
-cento franchi, spediti da persone private domiciliate all’estero a persone private in Svizzera, però al massimo cinquecento grammi di burro, duecento sigarette, oppure cinquanta sigari, oppure duecentocinquanta grammi di tabacco da pipa, un litro di bevande alcoliche d’un titolo di 25 gradi al massimo, un quarto di litro di bevande d’un titolo alcolico superiore ai 25 gradi;
-f.25 i campioni di merci destinati alla raccolta di ordinazioni a scopo d’importazione:
-1. trattandosi di merci consumabili: sino ad un valore di 50 franchi per
+1.
+2.
+3.
+
+trattandosi di merci consumabili: sino ad un valore di 50 franchi per
 campione,
-2. trattandosi di merci non consumabili: sino ad un valore di 50 franchi
+trattandosi di merci non consumabili: sino ad un valore di 50 franchi
 per ogni genere e qualità,
-3. trattandosi di manufatti di tabacco, bevande alcoliche, medicamenti e
+trattandosi di manufatti di tabacco, bevande alcoliche, medicamenti e
 cosmetici: sino ad un valore di 50 franchi per invio;
-g.26 i saggi di merci, a condizione che non siano immessi nel consumo;
-h.27 le scorte di viveri e di bevande trasportate nelle carrozze ristoranti dei treni
+
+g.23 i saggi di merci, a condizione che non siano immessi nel consumo;
+h.24 le scorte di viveri e di bevande trasportate nelle carrozze ristoranti dei treni
 internazionali, a condizione che provengano dal libero commercio di un
 Paese percorso dal treno e siano consumate sul treno stesso, escluse le bevande spiritose ed i manufatti di tabacco, con riserva di particolari provvedimenti di controllo.
 2 I limiti di franchigia secondo il capoverso 1 lettere a a e si riferiscono alla quantità
 
 totale di merci importate contemporaneamente per il medesimo destinatario e sono
 concessi alla stessa persona solamente una volta al giorno.
-Art. 1028
+Art. 1025
 
 Merci destinate a enti diplomatici, consolari e internazionali
 
@@ -394,90 +397,7 @@ missioni particolari, a organizzazioni interstatali e uffici internazionali aven
 Svizzera e con i quali fu concluso un corrispondente accordo, a missioni permanenti
 presso tali organizzazioni, nonchè al loro personale (art. 14 n. 4 e 5 LD), fanno stato
 i vigenti regolamenti.
-Art. 1129
-
-Effetti da viaggio
-
-1 Gli effetti personali usati, portati seco per il loro uso da viaggiatori, da impiegati
-
-delle imprese pubbliche di trasporto, ecc. o spediti loro allo stesso scopo, prima o
-24
-25
-26
-27
-28
-29
-
-Nuovo testo giusta il n. I del DCF del 10 gen. 1972, in vigore dal 1° mar. 1972 (RU 1972
-160).
-Nuovo testo giusta il n. I dell’O del 15 mar. 1993 (RU 1993 1054).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-Nuovo testo giusta l’art. 4 del DCF del 9 mag. 1967 concernente agevolazioni tributarie
-nel traffico viaggiatori (RS 631.251.1).
-
-7
-
-631.01
-
-Ordinamento generale
-
-dopo la loro venuta in Svizzera, ed inoltre le provviste da viaggio (cibi, bevande, tabacco) nelle quantità previste dai regolamenti, sono ammessi in franchigia (art. 14
-n. 6 LD).
-2 Sono reputati effetti personali usati tutti gli oggetti occorrenti durante il viaggio,
-
-che le persone domiciliate in Svizzera hanno preso seco all’atto della loro uscita dal
-territorio doganale svizzero o dovuto acquistare e utilizzare all’estero per effetto di
-circostanze imprevedibili, oppure che le persone domiciliate all’estero intendono riesportare dopo il loro soggiorno in Svizzera. Non sono reputati effetti personali usati
-i veicoli diversi dai velocipedi, dai sandolini e dai canotti pneumatici a remi senza
-motore e senza dispositivi per la navigazione a vela.
-3 La franchigia per le provviste da viaggio (cibi, bevande e tabacco) è concessa limi-
-
-tatamente alla quantità corrispondente al consumo giornaliero di una persona. Per le
-bevande alcoliche ed i manufatti di tabacco, la franchigia doganale è accordata soltanto alle persone dell’età minima di 17 anni e nei limiti delle seguenti quantità massime:
-
-a.
-
-bevande alcoliche:
-– d’un tenore alcolico di più di 15°
-– d’un tenore alcolico sino a 15°
-
-Viaggiatori domiciliati
-in Europa
-(compresa la Svizzera)
-
-fuori
-dell’Europa
-
-2 litri
-1 litro
-
-2 litri
-1 litro
-
-Non hanno diritto alla franchigia doganale per le bevande alcoliche d’un
-tenore alcolico di più di 15° le persone che entrano in Svizzera nella loro
-qualità di conducenti o accompagnatori di veicoli impiegati per trasporti
-professionali.
-b. manufatti di tabacco:
-– sigarette
-– o sigari
-– o tabacco da pipa
-
-200 pezzi
-50 pezzi
-250 grammi
-
-400 pezzi
-100 pezzi
-500 grammi
-
-Per i frontalieri, la franchigia doganale prevista in questo capoverso è limitata, nel
-traffico fra zone economiche limitrofe, a un litro di bevande alcoliche d’un titolo sino a 15 gradi, 40 sigarette o 10 sigari o 50 grammi di tabacco da pipa.30
+Art. 1126
 Art. 12
 
 Utensili manuali e di artisti
@@ -486,73 +406,78 @@ Utensili manuali e di artisti
 
 liati nel Paese portano seco per l’esercizio della loro professione durante la loro dimora temporanea in Isvizzera, sono ammessi in franchigia (art. 14 n. 7 LD) purchè
 non siano alienati.
-30
-
-8
-
-Nuovo testo giusta il n. I dell’O del 19 dic. 1983, in vigore dal 1° giu. 1984 (RU 1984
-150).
-
-631.01
-
-OLD
-
 2 Fra gli oggetti da ammettere in franchigia conformemente al capoverso 1, sono
 
 compresi anche i costumi teatrali degli artisti del teatro di canto, di prosa e di varietà
 nonché gli eventuali altri strumenti e attrezzi usati inerenti alla loro professione; godono pure della franchigia gli istrumenti musicali che i musicanti professionisti dimoranti all’estero portano seco per l’esercizio della loro professione durante un soggiorno temporaneo in Isvizzera; ne sono esclusi i pianoforti verticali e a coda e gli
-altri strumenti di grandi dimensioni, i quali sono trattati con carta di passo. La franchigia è inoltre estesa alle mole degli arrotini ambulanti, alle incudini dei calderai,
-ecc.
-3 Il materiale consumato nell’esercizio della professione, come chiodi, viti, cemento,
-legno, ecc., è soggetto a dazio; sono pure soggetti a dazio gli affissi-réclame, i prospetti, i programmi, le fotografie, ecc. che gli artisti ambulanti portano con sè.
-4 Il materiale da impresario è trattato secondo le disposizioni dell’articolo 36.31
-5 Gli artigiani e gli artisti domiciliati in Isvizzera che per esercitare il rispettivo me-
+23
+24
+25
+26
 
-stiere si recano temporaneamente all’estero con gli attrezzi, utensili e istrumenti necessari, possono, per evitare contestazioni al ritorno, domandare l’annotazione doganale per i detti oggetti.
-Art. 1332 Masserizie degli immigranti
-1 Le masserizie usate degli immigranti, destinate al loro proprio uso ulteriore, sono
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+Abrogato dal n. 1 dell’all. 2 all’O del 30 gen. 2002 sul traffico viaggiatori
+(RS 631.251.1).
 
-ammesse in franchigia (art. 14 n. 8 LD).
-2 Sono reputate immigranti le persone fisiche che abbandonano il loro domicilio al-
-
-l’estero e si stabiliscono in Svizzera.
-3 Sono reputate masserizie di trasloco le merci che l’immigrante ha usato all’estero
-
-durante almeno sei mesi personalmente, oppure per l’esercizio della sua propria professione o della sua propria azienda e continuerà ad usarle personalmente in Svizzera, nonchè le provviste casalinghe di genere corrente e in quantità usuali, le bevande
-alcoliche d’un titolo superiore a 25 gradi, tuttavia al massimo 12 litri. Per le automobili, i motoscafi e gli aeroplani la franchigia è concessa soltanto se dopo lo sdoganamento in esenzione da dazio l’immigrante si impegna ad usarli ulteriormente
-nel medesimo modo durante almeno un anno. Per i veicoli ammessi in franchigia,
-destinati ad essere alienati prima che sia trascorso detto termine, il Dipartimento federale delle finanze33 può, tenendo conto della vetustà dei veicoli, prevedere una
-riduzione dell’importo doganale dovuto posticipatamente, oppure anche la
-franchigia.
-4 Le masserizie di trasloco devono essere importate in diretta correlazione cronolo-
-
-gica con il trasferimento del domicilio. Se l’immigrante fornisce la prova che l’importazione è impedita, la franchigia gli può essere concessa dopo la cessazione dell’impedimento, al più tardi però entro tre anni a contare dal trasferimento del domi-
-
-31
-32
-33
-
-Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973 (RU 1973 651).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
-
-9
+7
 
 631.01
 
 Ordinamento generale
 
-cilio. Per le masserizie importate più tardi può essere concessa un’adeguata riduzione di dazio, quando le circostanze sembrino giustificare il ritardo.
+altri strumenti di grandi dimensioni, i quali sono trattati con carta di passo. La franchigia è inoltre estesa alle mole degli arrotini ambulanti, alle incudini dei calderai,
+ecc.
+3 Il materiale consumato nell’esercizio della professione, come chiodi, viti, cemento,
+legno, ecc., è soggetto a dazio; sono pure soggetti a dazio gli affissi-réclame, i prospetti, i programmi, le fotografie, ecc. che gli artisti ambulanti portano con sè.
+4 Il materiale da impresario è trattato secondo le disposizioni dell’articolo 36.27
+5 Gli artigiani e gli artisti domiciliati in Isvizzera che per esercitare il rispettivo me-
+
+stiere si recano temporaneamente all’estero con gli attrezzi, utensili e istrumenti necessari, possono, per evitare contestazioni al ritorno, domandare l’annotazione doganale per i detti oggetti.
+Art. 1328
+
+Masserizie degli immigranti
+
+1 Le masserizie usate degli immigranti, destinate al loro proprio uso ulteriore, sono
+
+ammesse in franchigia (art. 14 n. 8 LD).
+2 Sono reputate immigranti le persone fisiche che abbandonano il loro domicilio all’estero e si stabiliscono in Svizzera.
+3 Sono reputate masserizie di trasloco le merci che l’immigrante ha usato all’estero
+durante almeno sei mesi personalmente, oppure per l’esercizio della sua propria professione o della sua propria azienda e continuerà ad usarle personalmente in Svizzera, nonchè le provviste casalinghe di genere corrente e in quantità usuali, le bevande
+alcoliche d’un titolo superiore a 25 gradi, tuttavia al massimo 12 litri. Per le automobili, i motoscafi e gli aeroplani la franchigia è concessa soltanto se dopo lo sdoganamento in esenzione da dazio l’immigrante si impegna ad usarli ulteriormente
+nel medesimo modo durante almeno un anno. Per i veicoli ammessi in franchigia,
+destinati ad essere alienati prima che sia trascorso detto termine, il Dipartimento federale delle finanze29 può, tenendo conto della vetustà dei veicoli, prevedere una riduzione dell’importo doganale dovuto posticipatamente, oppure anche la franchigia.
+4 Le masserizie di trasloco devono essere importate in diretta correlazione cronologica con il trasferimento del domicilio. Se l’immigrante fornisce la prova che l’importazione è impedita, la franchigia gli può essere concessa dopo la cessazione dell’impedimento, al più tardi però entro tre anni a contare dal trasferimento del domicilio. Per le masserizie importate più tardi può essere concessa un’adeguata riduzione di dazio, quando le circostanze sembrino giustificare il ritardo.
 5 La franchigia dev’essere chiesta all’atto dell’importazione. Gli invii susseguenti
 vanno notificati in occasione della prima importazione.
-6 Le masserizie domestiche, gli oggetti d’uso personale e le provviste casalinghe appartenenti a persone che senza abbandonare il loro domicilio in Svizzera hanno soggiornato all’estero durante almeno un anno, sono trattati come masserizie di trasloco.
+6 Le masserizie domestiche, gli oggetti d’uso personale e le provviste casalinghe appartenenti a persone che senza abbandonare il loro domicilio in Svizzera hanno sog-
+
+27
+28
+29
+
+8
+
+Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973 (RU 1973 651).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
+
+631.01
+
+OLD
+
+giornato all’estero durante almeno un anno, sono trattati come masserizie di trasloco.
 7 Le masserizie domestiche e gli oggetti d’uso personale appartenenti a persone domiciliate all’estero che acquistano o prendono in affitto in Svizzera una casa o un
 appartamento per il loro uso esclusivo, sono trattati come masserizie di trasloco se
 prima dell’acquisto o dell’affitto della casa o dell’appartamento sono stati usati durante almeno sei mesi nella propria economia domestica all’estero e l’importazione è
 effettuata in diretta correlazione cronologica con l’acquisto o l’affitto dei locali.
 
-Art. 1434
+Art. 1430
 
 Corredi nuziali
 
@@ -578,38 +503,44 @@ vanno notificati in occasione della prima importazione.
 6 Gli oggetti d’uso casalingo appartenenti a coniugi immigranti il cui matrimonio risale a meno di sei mesi dal trasferimento del domicilio in Svizzera sono trattati come
 corredi nuziali. L’importazione dev’essere effettuata entro tre mesi a contare dal trasferimento del domicilio.
 
-34
+Art. 1531
 
-10
+Oggetti ereditati
 
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-
-631.01
-
-OLD
-
-Art. 1535 Oggetti ereditati
 1 Gli oggetti usati provenienti dalla successione di un disponente che aveva il suo
 
 ultimo domicilio all’estero, devoluti agli eredi legali, istituiti o fruenti di un legato,
 domiciliati in Svizzera, sono ammessi in franchigia (art. 14 n. 10 LD).
 2 Ha diritto alla franchigia soltanto l’erede o il legatario che alla morte del disponente e all’atto dell’importazione degli oggetti ereditati è domiciliato in Svizzera.
+30
+31
+
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+
+9
+
+631.01
+
+Ordinamento generale
+
 3 Sono reputati oggetti ereditati le masserizie domestiche, gli oggetti d’uso personale, gli oggetti per l’esercizio personale di una professione o per l’esercizio di
 un’azienda propria e i veicoli di cui il disponente era proprietario e faceva uso. Le
 scorte di merci non beneficiano della franchigia prevista per gli oggetti ereditati.
 4 Gli oggetti ereditati devono essere importati in diretta correlazione cronologica con
-
 la devoluzione dell’eredità. Se l’erede o il legatario fornisce la prova che l’importazione è impedita, la franchigia gli può essere concessa dopo la cessazione dell’impedimento, al più tardi però entro tre anni a contare dalla devoluzione dell’eredità. Per
 gli oggetti ereditati importati più tardi può essere concessa un adeguata riduzione di
 dazio, quando le circostanze sembrino giustificare il ritardo.
-5 Le domande di esenzione dal dazio devono essere presentate, prima dell’importa-
-
-zione, alla Direzione di circondario delle dogane nella cui circoscrizione il richiedente ha il suo domicilio. Per gli invii il cui valore non supera 1000 franchi la franchigia può essere chiesta all’atto dell’importazione.
+5 Le domande di esenzione dal dazio devono essere presentate, prima dell’importazione, alla Direzione di circondario delle dogane nella cui circoscrizione il richiedente ha il suo domicilio. Per gli invii il cui valore non supera 1000 franchi la franchigia può essere chiesta all’atto dell’importazione.
 6 Gli oggetti casalinghi che il disponente ha utilizzato durante almeno sei mesi e che,
-in vita, assegna ad un erede conteggiandoli sulla sua eredità, sono trattati come oggetti ereditati.
 
-Art. 1636 Doni per indigenti e danneggiati; veicoli a motore per invalidi
+in vita, assegna ad un erede conteggiandoli sulla sua eredità, sono trattati come oggetti ereditati.
+Art. 1632
+
+Doni per indigenti e danneggiati; veicoli a motore per invalidi
+
 1 Sono ammessi in franchigia le merci spedite dall’estero in dono a indigenti o a per-
 
 sone danneggiate da eventi straordinari oppure a opere caritative affinchè siano consegnate a tali persone, nonchè i veicoli a motore per invalidi che a causa delle loro
@@ -625,25 +556,28 @@ Salme e ornamenti funebri
 1 Le casse mortuarie con le salme, le urne contenenti le ceneri delle salme cremate,
 
 compresi gli ornamenti funebri, nonchè le corone mortuarie portate da persone che
-vengono in Svizzera per partecipare a un funerale, sono ammessi in franchigia (art.
-14 n. 12 LD).
-35
-36
+vengono in Svizzera per partecipare a un funerale, sono ammessi in franchigia
+(art. 14 n. 12 LD).
+2 L’ammissione in franchigia delle casse mortuarie con le salme è subordinata alla
+presentazione del lasciapassare prescritto per la libera entrata delle salme in Svizzera, la cui forma e il cui tenore sono fissati dal regolamento del 6 ottobre 189133 sul
+trasporto dei cadaveri.
 
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
+32
+33
 
-11
+10
+
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+[CS 4 416; RU 1959 2098, 1963 380. RU 1974 1106 art. 19]. Ora: dall’O del
+17 giu. 1974 concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di
+contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione
+di quest’ultimo (RS 818.61).
 
 631.01
 
-Ordinamento generale
+OLD
 
-2 L’ammissione in franchigia delle casse mortuarie con le salme è subordinata alla
-presentazione del lasciapassare prescritto per la libera entrata delle salme in Svizzera, la cui forma e il cui tenore sono fissati dal regolamento del 6 ottobre 189137 sul
-trasporto dei cadaveri.
 3 L’importazione in franchigia delle urne con le ceneri delle salme cremate e i relativi ornamenti funebri non è vincolata alla presentazione di un lascia-passare o ad
 altre misure sanitarie. In caso di dubbio, si può esigere dal crematorio un atto certificante la provenienza e la destinazione.
 
@@ -664,44 +598,38 @@ loro stato speciale, non hanno un valore intrinseco.
 mento intermedio con carta di passo, oppure devono essere sminuzzati o resi inservibili sotto controllo doganale, in modo da escludere l’uso per altri scopi che non
 siano quelli indicati nel capoverso 2.
 4 Le illustrazioni grafiche delle merci e i campionari ordinati all’estero e importati
-
 come merce destinata al commercio non godono della franchigia prevista per i campioni e i saggi.
-5 In casi di dubbio, dev’essere invocata la decisione della Direzione generale; que-
+5 In casi di dubbio, dev’essere invocata la decisione della Direzione generale; quest’ultima può accordare, ove occorra, agevolezze anche per i campioni di certe materie gregge, commestibili e bevande (coloniali, vino, ecc.).
 
-st’ultima può accordare, ove occorra, agevolezze anche per i campioni di certe materie gregge, commestibili e bevande (coloniali, vino, ecc.).
-Art. 1938 Oggetti per esposizione, per l’insegnamento e per cure mediche
+Art. 1934
+
+Oggetti per esposizione, per l’insegnamento e per cure mediche
+
 1 Sono ammessi in franchigia, a condizione che siano importati dai destinatari o di-
 
 rettamente per loro conto e non siano ceduti a terzi all’interno del Paese: gli oggetti
 d’arte e gli oggetti da collezione per esposizioni pubbliche, gli oggetti per l’insegnamento e la ricerca destinati a istituti di pubblica istruzione o di pubblica utilità, gli
 istrumenti e gli apparecchi impiegati per l’esame e il trattamento di pazienti, destinati a ospedali e case di cura pubblici o di pubblica utilità (al. 14 n. 14 LD).
 2 Sono parificati agli istituti d’istruzione le istituzioni pubbliche o di pubblica utilità
-
 che impartiscono l’insegnamento in modo regolare.
-
-37
-
-38
-
-12
-
-[CS 4 416; RU 1959 2098, 1963 380. RU 1974 1106 art. 19]. Ora: dall’O del 17 giu.
-1974 concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio,
-come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di
-quest’ultimo (RS 818.61).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-
-631.01
-
-OLD
-
 3 Sono esclusi dalla franchigia il materiale ausiliario, d’esercizio o destinato ad essere consumato, nonchè tutti gli oggetti che non servono direttamente agli scopi indicati al capoverso 1 (p. es. oggetti d’insediamento d’uso corrente).
 4 Le domande di esenzione dal dazio devono essere presentate dai destinatari, prima
 
 dell’importazione, alla Direzione di circondario delle dogane nella cui circoscrizione
 il richiedente ha il suo domicilio.
+
+34
+
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+
+11
+
+631.01
+
 Art. 20
+
+Ordinamento generale
 
 Studi ed opere di cultori d’arte
 
@@ -709,13 +637,11 @@ Studi ed opere di cultori d’arte
 
 di cultura artistica sono ammessi in franchigia (art. 14 n. 15 LD).
 2 Sono tratta come tali i lavori originali aventi carattere artistico, eseguiti durante la
-
 dimora temporanea all’estero a scopo di studio da studiosi o artisti di nazionalità
 svizzera. I lavori devono recare la firma dell’autore.
 3 La franchigia è subordinata al permesso della Direzione del circondario competente, alla quale ogni invio ha da essere notificato prima dell’importazione. Occorrendo, sarà unita alla notifica un’attestazione circa la qualità dell’autore.
-4 In mancanza del permesso della Direzione di circondario, gli oggetti sono, al con-
+4 In mancanza del permesso della Direzione di circondario, gli oggetti sono, al confine, sottoposti a sdoganamento intermedio (art. 40 e segg. LD).
 
-fine, sottoposti a sdoganamento intermedio (art. 40 e segg. LD).
 Art. 21
 
 Premi di onore, medaglie e ricordi
@@ -724,6 +650,7 @@ Premi di onore, medaglie e ricordi
 
 quanto siano importati dalla persona stessa che ne fu insignita o siano ad essa spediti; i doni d’onore mandati da persone residenti all’estero in occasione di feste svizzere sono ammessi in franchigia (art. 14 n. 16 LD).
 2 Per ottenere la franchigia per i premi d’onore, le medaglie e i ricordi di esposizioni
+
 e gare pubbliche estere il destinatario deve provare mediante certificati di essere
 stato insignito della distinzione in causa (lettera accompagnatoria, dedica, ecc.). Se
 sono prodotti documenti giustificativi sufficienti, gli uffici doganali possono accordare la franchigia; in caso contrario, gli oggetti sono sottoposti a sdoganamento intermedio, in attesa della decisione della Direzione di circondario (art. 40 e segg.
@@ -741,25 +668,26 @@ che non sia rivenduto nel Paese (art. 14 n. 17 LD).
 2 Un regolamento speciale elencherà gli oggetti in questione e stabilirà il trattamento
 
 doganale ad essi applicabile.
-
-13
-
-631.01
-
 Art. 23
-
-Ordinamento generale
 
 Imballaggi marcati provenienti dal libero traffico interno
 
 1 Gli imballaggi marcati provenienti dal libero traffico interno, compresi i tubetti e i
 
 rocchetti, che sono rinviati vuoti al mittente dopo aver servito a spedire merce all’estero, sono ammessi in franchigia (art. 14 n. 18 LD).
-2 Gli
+2 Gli imballaggi marcati, pieni, che dalla libera circolazione interna passano all’estero, per poi ritornare in Svizzera, devono essere notificati per il ritorno all’uf-
 
-imballaggi marcati, pieni, che dalla libera circolazione interna passano all’estero, per poi ritornare in Svizzera, devono essere notificati per il ritorno all’ufficio doganale svizzero da cui escono. Si ritengono senz’altro notificati se i documenti di scorta recano un’avvertenza in tal senso.
+12
+
+631.01
+
+OLD
+
+ficio doganale svizzero da cui escono. Si ritengono senz’altro notificati se i documenti di scorta recano un’avvertenza in tal senso.
 3 Se la notificazione pel ritorno fu omessa all’atto dell’esportazione, si può eccezionalmente accordare la franchigia in base a un’altra prova dell’origine.
-4 I tubetti e i rocchetti usati - se è provato che hanno servito per l’esportazione di filati dalla Svizzera e ritornano quindi al fabbricante possono essere ammessi in franchigia anche se non furono dichiarati per il ritorno, purchè siano muniti della marca
+4 I tubetti e i rocchetti usati - se è provato che hanno servito per l’esportazione di fi-
+
+lati dalla Svizzera e ritornano quindi al fabbricante possono essere ammessi in franchigia anche se non furono dichiarati per il ritorno, purchè siano muniti della marca
 (ditta) del detto fabbricante.
 5 Questi oggetti devono essere reimportati entro un anno dall’esportazione.
 
@@ -779,9 +707,9 @@ nella zona economica estera e reimportano poi.
 l’annotazione all’atto dell’esportazione e ripresentate all’ufficio doganale entro il
 termine assegnato.
 4 La dogana non deve ostacolare il traffico agricolo nei fondi intersecati dalla linea
-
 doganale e coltivati da persone domiciliate in Svizzera se le case e i fabbricati rurali
 d’esercizio sono situati entro la zona economica svizzera.
+
 Art. 25
 
 Traffico di mercato: mercanti girovaghi
@@ -791,34 +719,34 @@ Traffico di mercato: mercanti girovaghi
 recisi, sono ammessi in franchigia, purchè siano importati nel traffico stradale e venduti sul mercato o a domicilio (da casa a casa) da mercanti girovaghi agli abitanti
 della zona economica di confine (art. 28 LD) per il loro proprio uso e non per commercio. È però posta la condizione che l’importatore sia domiciliato nella zona economica estera e la merce provenga da questa zona (art. 14 n. 20 LD).
 2 La franchigia non è concessa se non per le merci importate e vendute dai produttori
+
 o dai raccoglitori e non per quelle acquistate da terzi per essere rivendute.
 3 La quantità totale che può essere importata giornalmente in franchigia da una sola
 
 e stessa persona è limitata a 100 kg lordi.
-
-14
-
-631.01
-
-OLD
-
 4 Le Direzioni di circondario prendono i provvedimenti atti a conservare a questo
 
 traffico il carattere di piccolo traffico di mercato e a impedire l’abuso della franchigia.
 5 Sono riservati gli accordi internazionali per certe regioni di confine, come pure
+
 quelle maggiori agevolezze che il Consiglio federale dovesse concedere in virtù dell’articolo 58 della LD.
 
+13
+
+631.01
+
 Art. 26
+
+Ordinamento generale
 
 Importazione di latte nel traffico di confine
 
 1 Il latte fresco prodotto nella zona economica estera, in quanto sia necessario all’ap-
 
 provvigionamento di località della zona economica svizzera, è ammesso in franchigia (art. 14 n. 21 LD).
-2 La franchigia è accordata dalla Direzione circondariale competente se l’importa-
-
-zione è resa necessaria dall’insufficiente produzione locale. Il richiedente deve ciò
+2 La franchigia è accordata dalla Direzione circondariale competente se l’importazione è resa necessaria dall’insufficiente produzione locale. Il richiedente deve ciò
 provare mediante dichiarazione in tal senso dell’autorità comunale del luogo di destinazione. Il richiedente deve inoltre provare mediante i contratti d’acquisto o attestazioni officiali che il latte proviene dalla zona economica estera limitrofa.
+
 Art. 27
 
 Importazione di pesci nel traffico di confine
@@ -827,9 +755,9 @@ Importazione di pesci nel traffico di confine
 
 svizzere sono ammessi in franchigia (art. 14 n. 22 LD).
 2 Gli abitanti della riva svizzera che intendono rivendicare la franchigia sono tenuti a
-
 provare che hanno il permesso di pescare e hanno osservato le disposizioni sulla
 pesca.
+
 Art. 28
 
 Prodotti greggi del suolo: importazione nel traffico rurale di confine
@@ -839,31 +767,25 @@ Prodotti greggi del suolo: importazione nel traffico rurale di confine
 eccettuati quelli della vigna provenienti da fondi situati
 nella zona economica estera e coltivati dai loro proprietari, usufruttuari o affittuari,
 sono ammessi in franchigia, semprechè il coltivatore sia domiciliato nella zona economica svizzera e importi questi prodotti egli stesso o per mezzo dei propri dipendenti (art. 14 n. 23 LD).
-
 2 Sono considerati prodotti greggi del suolo i prodotti dei campi, dei prati, degli orti,
-
 dei frutteti, come pure la legna e la torba, in quanto non abbiano subito altra manipolazione all’infuori di quella necessaria per raccoglierli e trasportarli. In virtù dell’articolo 58 della LD, il Consiglio federale può concedere eccezionalmente la franchigia pel carbone di legno e pel sidro.
 3 Sono esclusi dalla franchigia tutti gli altri prodotti agricoli che non possono essere
-
 considerati come prodotti greggi del suolo (bestiame giovane da macello, latte, formaggio, lana, pollame, uova, miele, gamberi, pesci e simili).
 4 Sono invece ammessi in franchigia i prodotti greggi del suolo e i prodotti agricoli
-
 provenienti dai fondi intersecati dalla linea doganale se le case e i fabbricati rurali
 d’esercizio sono situati nella zona economica svizzera (cfr. art. 24 cpv. 4).
+5 Le persone nominate nel capoverso 1, che intendono usufruire della franchigia, devono presentare alla Direzione di circondario competente, entro il mese di aprile di
+ogni anno, un certificato officiale comprovante la loro qualità di proprietarie, usufruttuarie o affittuarie; inoltre, la dichiarazione circa il raccolto presumibile delle
+singole coltivazioni indicando l’ufficio doganale dal quale i prodotti saranno importati. I moduli relativi si possono avere presso la rispettiva Direzione di circondario.
 
-15
+14
 
 631.01
 
-Ordinamento generale
+OLD
 
-5 Le persone nominate nel capoverso 1, che intendono usufruire della franchigia, de-
-
-vono presentare alla Direzione di circondario competente, entro il mese di aprile di
-ogni anno, un certificato officiale comprovante la loro qualità di proprietarie, usufruttuarie o affittuarie; inoltre, la dichiarazione circa il raccolto presumibile delle
-singole coltivazioni indicando l’ufficio doganale dal quale i prodotti saranno importati. I moduli relativi si possono avere presso la rispettiva Direzione di circondario.
 Il coltivatore ha inoltre l’obbligo di provare di essere legalmente domiciliato (art. 23
-CC39) nella zona economica svizzera limitrofa.
+CC35) nella zona economica svizzera limitrofa.
 6 I detentori d’un permesso d’importazione in franchigia pel sidro devono notificare
 all’ufficio doganale competente, al più tardi 14 giorni prima della raccolta delle
 frutta, la quantità presumibile di sidro che sarà ottenuta dal raccolto.
@@ -892,11 +814,9 @@ totale di quarantadue quintali metrici o il vino nuovo che se ne è ottenuto, fi
 una quantità di trenta ettolitri quando siano importati nell’anno stesso della vendemmia dai proprietari od usufruttuari indicati nell’articolo 28 capoverso 1, o dai loro dipendenti, sono ammessi in franchigia.
 2 Per quantità maggiori di quelle sopraindicate il dazio è ridotto come segue:
 
+35
+
 a.
-
-39
-
-16
 
 per il vino nuovo:
 aa. per quantità di oltre trenta ettolitri sino a cento ettolitri è riscosso un
@@ -905,11 +825,6 @@ bb. per quantità di oltre cento ettolitri sino a duecento ettolitri è riscossa
 metà del dazio stabilito nella tariffa;
 cc. per quantità di oltre duecento ettolitri sino a mille ettolitri sono riscossi
 tre quarti del dazio stabilito nella tariffa.
-RS 210
-
-OLD
-
-631.01
 
 b.
 
@@ -917,9 +832,17 @@ Per l’uva:
 aa. per quantità di oltre quarantadue sino a centoquaranta quintali metrici è
 riscosso un ottavo del dazio stabilito nella tariffa;
 bb. per quantità di oltre centoquaranta sino a duecent’ottanta quintali metrici è riscosso un quarto del dazio stabilito nella tariffa;
+
+RS 210
+
+15
+
+631.01
+
+Ordinamento generale
+
 cc. per quantità di oltre duecent’ottanta sino a millequattrocento quintali
 metrici sono riscossi tre ottavi del dazio stabilito nella tariffa.
-
 c.
 
 Per l’uva, in quantità di oltre millequattrocento quintali metrici, o per il vino
@@ -947,29 +870,28 @@ Animali e veicoli stranieri
 che siano le condizioni prescritte, gli animali da tiro e da sella provenienti dall’estero, i veicoli di ogni genere coi necessari animali e finimenti, organi propulsori,
 pezzi di arredamento e di ricambio, in quanto i veicoli servano al trasporto di persone o merci al di qua del confine ed escano poscia dalla Svizzera, sono ammessi in
 franchigia (art. 15 n. 1 LD).
-2 Il foraggio occorrente per gli animali da soma, da tiro e da sella, durante il tra-
-
-sporto, può essere ammesso in franchigia, il foraggio così importato non deve tuttavia, normalmente, eccedere due razioni giornaliere.
+2 Il foraggio occorrente per gli animali da soma, da tiro e da sella, durante il trasporto, può essere ammesso in franchigia, il foraggio così importato non deve tuttavia, normalmente, eccedere due razioni giornaliere.
 3 Per quanto riguarda le formalità sanitarie al confine, si richiamano le istruzioni relative dell’Ufficio veterinario federale.
-4 Al confine gli animali ed i mezzi di trasporto nominati nel capoverso 1 sono sottoposti allo sdoganamento intermedio. Il trattamento doganale deve conformarsi alle
+4 Al confine gli animali ed i mezzi di trasporto nominati nel capoverso 1 sono sotto-
+
+posti allo sdoganamento intermedio. Il trattamento doganale deve conformarsi alle
 condizioni, al genere del traffico, nonchè alle circostanze. Di regola, si rilascerà una
 carta di passo. Tuttavia, nel traffico stradale e segnatamente nel traffico rurale di
 confine, si potrà ammettere la semplice annotazione con o senza garanzia del dazio,
 se nulla v’è da temere e alla condizione che gli animali e i veicoli siano riesportati
-
-17
-
-631.01
-
-Ordinamento generale
-
 sotto controllo doganale entro 48 ore dallo sdoganamento. I carri e i cassoni per il
 trasporto delle masserizie sono trattati con carta di passo.
 5 Lo sdoganamento dei velocipedi, delle motociclette e delle automobili, nel traffico
-
 viaggiatori e turistico, è disciplinato da ordinanza speciale. Lo sdoganamento dei
 veicoli ferroviari, del materiale di carico e di protezione (copertoni, ecc.), nonchè
-delle parti di ricambio relative, è disciplinato dall’ordinanza sullo sdoganamento degli invii per ferrovia40.
+
+16
+
+631.01
+
+OLD
+
+delle parti di ricambio relative, è disciplinato dall’ordinanza sullo sdoganamento degli invii per ferrovia36.
 6 Per quanto riguarda il traffico aereo, sono riservate le disposizioni degli articoli
 
 113 e 114.
@@ -992,11 +914,10 @@ trasporto delle masserizie sono sempre trattati con carta di passo.
 3 Lo sdoganamento dei velocipedi, delle motociclette e delle automobili nel traffico
 
 viaggiatori e turistico è disciplinato da un’ordinanza speciale. Lo sdoganamento dei
-veicoli ferroviari, del materiale di carico e di protezione, nonchè delle parti di ricambio relative, è disciplinato dall’ordinanza sullo sdoganamento degli invii per ferrovia41.
+veicoli ferroviari, del materiale di carico e di protezione, nonchè delle parti di ricambio relative, è disciplinato dall’ordinanza sullo sdoganamento degli invii per ferrovia37.
 4 L’ammissione in franchigia è subordinata alla condizione che gli animali da soma e
 da sella, nonchè i veicoli dichiarati all’ufficio doganale per la reimportazione, siano
-gli stessi che furono esportati e vengano reimportati nel termine utile; inoltre, gli oggetti nominati nel capoverso 1 non devono aver subito alcuna modificazione in
-corso di viaggio.
+gli stessi che furono esportati e vengano reimportati nel termine utile; inoltre, gli oggetti nominati nel capoverso 1 non devono aver subito alcuna modificazione in corso di viaggio.
 5 Per quanto riguarda il traffico aereo, sono riservate le disposizioni degli articoli
 
 113 e 114.
@@ -1006,51 +927,46 @@ Recipienti e imballaggi esteri
 
 1 Riservate le misure di controllo previste nel capoverso 3, e adempite che siano le
 
-condizioni prescritte, gli imballaggi marcati, compresi i tubetti e i rocchetti, che sono importati vuoti in Isvizzera per essere rispediti pieni al mittente o per essere ri-
-
-40
-41
-
-18
-
-RS 631.252.1
-RS 631.252.1
-
-631.01
-
-OLD
-
-esportati per conto di quest’ultimo a un altro destinatario all’estero sono ammessi in
+condizioni prescritte, gli imballaggi marcati, compresi i tubetti e i rocchetti, che sono importati vuoti in Isvizzera per essere rispediti pieni al mittente o per essere riesportati per conto di quest’ultimo a un altro destinatario all’estero sono ammessi in
 franchigia (art. 15 n. 3 LD).
 2 I recipienti e gli imballaggi vuoti, importati per essere riempiti e quindi riesportati
 
 pieni, devono essere dichiarati esplicitamente come tali, sia all’entrata che all’uscita.
-3 Il trattamento doganale dipende dal genere e dallo stato degli oggetti. Di regola,
 
+36
+37
+
+RS 631.252.1
+RS 631.252.1
+
+17
+
+631.01
+
+Ordinamento generale
+
+3 Il trattamento doganale dipende dal genere e dallo stato degli oggetti. Di regola,
 viene rilasciata una carta di passo. In tal modo sono trattati specialmente i recipienti
 nuovi ed usati di vetro, di argilla e di metallo, i recipienti nuovi di legno ed i sacchi
 nuovi, la cui identità al ritorno possa essere garantita. Degli imballaggi usati diversi
 da quelli nominati è semplicemente presa nota.
 4 Si trattano pure con carta di passo i recipienti e gli imballaggi importati pieni, se
-
 dalla natura del contenuto risulta evidente l’intenzione di eludere il dazio secondo il
 rimando loro proprio.
+
 Art. 34
 
 Animali, macchine, attrezzi e simili, importati dalla zona economica
 limitrofa estera
 
 1 Riservate le misure di controllo previste nel capoverso 4 e adempite che siano le
-
 condizioni prescritte, gli animali, le macchine agricole, gli attrezzi e gli altri oggetti
 importati da abitanti della zona economica estera per coltivare dei fondi situati nella
 zona economica svizzera e quindi riesportati sono ammessi in franchigia (art. 15
 n. 4 LD).
 2 Analogamente l’articolo 15 numero 4 della LD, si applica al bestiame che gli abitanti della zona economica estera mandano a pascolare nei fondi situati nella zona
 economica svizzera limitrofa (bestiame da pascolo) e quindi riesportano.
-3 Non vi è obbligo di riesportazione per i concimi, le sementi, i piantoni e le barba-
-
-telle, i pali per piante, i pali da vite, usati per la coltivazione di questi fondi; inoltre,
+3 Non vi è obbligo di riesportazione per i concimi, le sementi, i piantoni e le barbatelle, i pali per piante, i pali da vite, usati per la coltivazione di questi fondi; inoltre,
 per cibi e le bevande per il consumo giornaliero degli operai sul lavoro.
 4 Di regola, gli oggetti citati nei capoversi 1 e 2, per i quali è rivendicata la franchi-
 
@@ -1068,17 +984,12 @@ Traffico attraverso territorio estero
 
 condizioni prescritte, le merci provenienti dal libero traffico in Isvizzera che, per
 giungere per la via più breve possibile da un luogo situato nel territorio doganale
-svizzero a un altro luogo dello stesso territorio, devono passare per brevi tratti di
-territorio estero, sono esonerate dal dazio e dalla tassa di monopolio (art. 15
-n. 5 LD).
-
-19
-
-631.01
-
-Ordinamento generale
-
+svizzero a un altro luogo dello stesso territorio, devono passare per brevi tratti di territorio estero, sono esonerate dal dazio e dalla tassa di monopolio (art. 15 n. 5 LD).
 2 Si possono trasportare merci attraverso territorio estero:
+
+38
+
+18
 
 a.
 
@@ -1086,30 +997,34 @@ nel traffico stradale, viaggiatori e per acqua, per brevi tratti;
 
 b.
 
-nel traffico ferroviario, sui tratti specificati nell’ordinanza sullo sdoganamento degli invii per ferrovia42.
+nel traffico ferroviario, sui tratti specificati nell’ordinanza sullo sdoganamento degli invii per ferrovia38.
 
-3 All’uscita le merci citate nel capoverso 1 sono, di regola, trattate con carta di
-passo. Nel traffico stradale e viaggiatori è tuttavia ammessa la semplice annotazione.
-Per il controllo del traffico di confine attraverso brevi tratti di territorio estero,
-piccole enclaves oppure acque di confine, si possono emettere certificati per la
-reimportazione in franchigia. Gli effetti personali, come pure le merci soggette a
-dazio, esportati dalla Svizzera nel traffico viaggiatori, in borse, bauli, pacchi e simili, per essere reimportati direttamente in Svizzera attraverso territorio estero, possono essere trattati, se la natura dei colli lo consente, con carta di passo o con semplice
-annotazione, oppure, secondo le circostanze, con sistemi di controllo più semplici
-ancora.
+RS 631.252.1
+
+631.01
+
+OLD
+
+3 All’uscita le merci citate nel capoverso 1 sono, di regola, trattate con carta di pas-
+
+so. Nel traffico stradale e viaggiatori è tuttavia ammessa la semplice annotazione.
+Per il controllo del traffico di confine attraverso brevi tratti di territorio estero, piccole enclaves oppure acque di confine, si possono emettere certificati per la reimportazione in franchigia. Gli effetti personali, come pure le merci soggette a dazio,
+esportati dalla Svizzera nel traffico viaggiatori, in borse, bauli, pacchi e simili, per
+essere reimportati direttamente in Svizzera attraverso territorio estero, possono essere trattati, se la natura dei colli lo consente, con carta di passo o con semplice annotazione, oppure, secondo le circostanze, con sistemi di controllo più semplici ancora.
 4 Qualora venga omessa la dichiarazione all’ufficio doganale di uscita, la merce è
-
 trattata, quando rientra, come se fosse proveniente dall’estero a meno che l’origine
 svizzera non sia sufficientemente provata. Ciò vale anche per gli invii ai quali sia
 stata tolta o alterata la chiusura doganale.
-Art. 3643 Altre merci per uso temporaneo
-1 Riservate le misure di controllo previste per lo sdoganamento con carta di passo
 
+Art. 3639
+
+Altre merci per uso temporaneo
+
+1 Riservate le misure di controllo previste per lo sdoganamento con carta di passo
 (art. 103 e segg.) e adempiute che siano le condizioni prescritte, le merci diverse da
 quelle indicate negli articoli 31 a 35 che sono importate per uso temporaneo in Svizzera o che ritornano in Svizzera dopo un uso temporaneo all’estero (art. 15 n. 6 LD)
 sono esentate dall’obbligo di pagamento dei tributi doganali e delle tasse di monopolio.
-2 La Direzione generale delle dogane può, per motivi economici, ricusare il tratta-
-
-mento con carta di passo e dare istruzioni a questo riguardo alle Direzioni di circondario e agli uffici doganali.
+2 La Direzione generale delle dogane può, per motivi economici, ricusare il trattamento con carta di passo e dare istruzioni a questo riguardo alle Direzioni di circondario e agli uffici doganali.
 
 3
 31
@@ -1117,27 +1032,14 @@ mento con carta di passo e dare istruzioni a questo riguardo alle Direzioni di c
 Traffico di merci fruenti di agevolezze doganali
 Merci di ritorno
 
-Art. 3744 Merci svizzere di ritorno
+Art. 3740
+
+Merci svizzere di ritorno
+
 1 Le merci esportate, provenienti dal libero traffico interno, rispedite intatte al mit-
 
 tente in Svizzera, sono ammesse in franchigia. La franchigia è concessa anche se la
 rispedizione è effettuata all’indirizzo di un terzo per ordine e conto del mittente in
-
-42
-43
-44
-
-20
-
-RS 631.252.1
-Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-
-631.01
-
-OLD
-
 Svizzera. I dazi riscossi all’uscita sono restituiti; gli importi rifusi per effetto dell’esportazione vanno nuovamente pagati.
 2 Le merci esportate per il deposito, nonchè gli animali esportati temporaneamente
 
@@ -1145,60 +1047,83 @@ sono esclusi dalla franchigia.
 3 Le domande intese ad ottenere la franchigia e la restituzione di dazi d’uscita ri-
 
 scossi devono essere presentate all’atto dello sdoganamento all’importazione. Può
-essere tenuto conto delle domande posticipate d’esenzione dal dazio se entro il
-termine di ricorso esse sono presentate per iscritto alla Direzione di circondario delle
-dogane nella cui circoscrizione è stata effettuata l’importazione.
-4 Per le restituzioni è riscossa la tassa fissata nella rispettiva ordinanza45.
+39
+40
 
-Art. 3846 Merci estere di ritorno
-1 È rimborsato il dazio sulle merci estere sdoganate all’importazione che, a causa di
-rifiuto del destinatario o di rescissione del contratto di vendita o di commissione, o
-perchè rimaste invendute, ritornano intatte al mittente all’estero; non è riscosso un
-dazio d’uscita. La restituzione e l’esenzione dal dazio sono concesse anche se il rinvio è effettuato per ordine e conto del mittente all’estero, all’indirizzo di un terzo, o
-se le merci sono distrutte sotto controllo doganale.
-2 La riesportazione o la distruzione devono essere effettuate entro due anni a contare
+Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
 
-dallo sdoganamento all’importazione. Se la merce è ritirata a causa di un difetto e
-sostituita gratuitamente, il termine è di tre anni.
-3 Le domande di restituzione devono essere presentate all’atto dello sdoganamento
-all’esportazione. Può essere tenuto conto delle domande posticipate di restituzione
-se entro 60 giorni a contare dallo sdoganamento alla esportazione esse sono presentate per iscritto alla Direzione di circondario delle dogane nella cui circoscrizione è
-stata effettuata la riesportazione e l’identità della merce è accertata in modo irreprensibile.
-4 Per le restituzioni è riscossa la tassa fissata nella rispettiva ordinanza47.
-
-32
-
-Traffico di perfezionamento48
-
-Art. 3949 Agevolazioni doganali e franchigia di dazio
-1 L’Amministrazione delle dogane concede agevolazioni doganali o la franchigia di
-dazio per merci soggette a dazio importate o esportate temporaneamente per la lavorazione, la trasformazione o la riparazione.
-
-45
-46
-47
-48
-49
-
-RS 631.152.1
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-RS 631.152.1
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° luglio 1995 (RU 1995
-1818).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° luglio 1995 (RU 1995
-1818).
-
-21
+19
 
 631.01
 
 Ordinamento generale
 
+essere tenuto conto delle domande posticipate d’esenzione dal dazio se entro il termine di ricorso esse sono presentate per iscritto alla Direzione di circondario delle
+dogane nella cui circoscrizione è stata effettuata l’importazione.
+4 Per le restituzioni è riscossa la tassa fissata nella rispettiva ordinanza41.
+
+Art. 3842
+
+Merci estere di ritorno
+
+1 È rimborsato il dazio sulle merci estere sdoganate all’importazione che, a causa di
+
+rifiuto del destinatario o di rescissione del contratto di vendita o di commissione, o
+perchè rimaste invendute, ritornano intatte al mittente all’estero; non è riscosso un
+dazio d’uscita. La restituzione e l’esenzione dal dazio sono concesse anche se il rinvio è effettuato per ordine e conto del mittente all’estero, all’indirizzo di un terzo, o
+se le merci sono distrutte sotto controllo doganale.
+2 La riesportazione o la distruzione devono essere effettuate entro due anni a contare
+dallo sdoganamento all’importazione. Se la merce è ritirata a causa di un difetto e
+sostituita gratuitamente, il termine è di tre anni.
+3 Le domande di restituzione devono essere presentate all’atto dello sdoganamento
+
+all’esportazione. Può essere tenuto conto delle domande posticipate di restituzione
+se entro 60 giorni a contare dallo sdoganamento alla esportazione esse sono presentate per iscritto alla Direzione di circondario delle dogane nella cui circoscrizione è
+stata effettuata la riesportazione e l’identità della merce è accertata in modo irreprensibile.
+4 Per le restituzioni è riscossa la tassa fissata nella rispettiva ordinanza43.
+
+32
+
+Traffico di perfezionamento44
+
+Art. 3945
+
+Agevolazioni doganali e franchigia di dazio
+
+L’Amministrazione delle dogane concede agevolazioni doganali o la franchigia di
+dazio per merci soggette a dazio importate o esportate temporaneamente per la lavorazione, la trasformazione o la riparazione.
 2 L’Amministrazione delle dogane concede agevolazioni doganali o la franchigia di
 dazio per merci importate soggette a dazio se al loro posto vengono esportate come
 prodotti lavorati o trasformati merci svizzere, nella stessa quantità e della medesima
-qualità e natura. D’intesa con il Dipartimento federale dell’economia50, il Dipartimento federale delle finanze designa le materie prime agricole considerate prodotti
+qualità e natura. D’intesa con il Dipartimento federale dell’economia46, il Diparti-
+
+41
+42
+43
+44
+45
+46
+
+20
+
+RS 631.152.1
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+RS 631.152.1
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° luglio 1995
+(RU 1995 1818).
+Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° luglio 1995
+(RU 1995 1818).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
+
+631.01
+
+OLD
+
+mento federale delle finanze designa le materie prime agricole considerate prodotti
 analoghi a tenore del presente capoverso.
 3 L’Amministrazione delle dogane accorda per principio la franchigia di dazio. Se
 gli interessi dei fabbricanti svizzeri lo richiedono, essa può riscuotere un dazio ridotto. In tal caso essa tiene conto segnatamente del valore aggiunto durante le precedenti fasi di trasformazione.
@@ -1211,50 +1136,57 @@ federale delle finanze ne fissa i quantitativi d’intesa con il Dipartimento fe
 zione del dazio per determinate materie agricole di base che dopo un primo perfezionamento sono rivendute per essere lavorate o trasformate sul territorio doganale
 svizzero, allorquando il traffico giusta l’articolo 39c capoverso 1 è terminato. Il Dipartimento federale delle finanze designa tali materie di base d’intesa con il Dipartimento federale dell’economia e stabilisce i principi per il calcolo della restituzione
 del dazio.
-Art. 39a51 Sdoganamento di sottoprodotti, cascami e perdite
+Art. 39a47
+
+Sdoganamento di sottoprodotti, cascami e perdite
+
 1 I sottoprodotti, i cascami e le perdite risultanti dalla lavorazione, dalla trasforma-
 
 zione o dalla riparazione, nonché i materiali aggiunti alla merce nell’ambito della lavorazione, della trasformazione o della riparazione, sono soggetti allo sdoganamento.
 2 Se lo ritiene opportuno per motivi economici o di altra natura, la Direzione genera-
 
 le delle dogane può concedere agevolazioni o la franchigia di dazio.
-Art. 39b52 Autorizzazione
+Art. 39b48
+
+Autorizzazione
+
 1 Nel traffico delle merci destinate ad essere lavorate o trasformate, l’agevolazione
 
 doganale o la franchigia di dazio sono accordate in base ad un’autorizzazione della
 Direzione generale delle dogane. L’autorizzazione è rilasciata unicamente a persone
 che hanno la loro sede o il loro domicilio nel territorio doganale svizzero e che eseguono esse stesse il lavoro o che lo fanno eseguire da terzi. I richiedenti, che sollecitano la restituzione del dazio a tenore dell’articolo 39 capoverso 5, possono agire in
 comune.
+2 L’autorizzazione è valida per un determinato genere di merce e un determinato genere di perfezionamento. Essa può essere vincolata a condizioni ed essere limitata
+quantitativamente e nel tempo.
+3 Invece dello sdoganamento con carta di passo l’autorizzazione può prevedere la re-
 
-50
-51
-52
+stituzione o la sospensione condizionale dei dazi conformemente alle disposizioni
+procedurali generali e prescrivere, per la sorveglianza del traffico, la tenuta della
+contabilità nonché, in determinati casi, l’immagazzinamento e la trasformazione se47
+48
 
-22
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo..
 Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° luglio 1995 (RU 1995 1818).
 Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° luglio 1995 (RU 1995 1818).
+
+21
 
 631.01
 
-OLD
+Ordinamento generale
 
-2 L’autorizzazione è valida per un determinato genere di merce e un determinato genere di perfezionamento. Essa può essere vincolata a condizioni ed essere limitata
-quantitativamente e nel tempo.
-3 Invece dello sdoganamento con carta di passo l’autorizzazione può prevedere la
-restituzione o la sospensione condizionale dei dazi conformemente alle disposizioni
-procedurali generali e prescrivere, per la sorveglianza del traffico, la tenuta della
-contabilità nonché, in determinati casi, l’immagazzinamento e la trasformazione separati delle merci importate. Sono salvi i controlli aziendali da parte degli organi
+parati delle merci importate. Sono salvi i controlli aziendali da parte degli organi
 doganali.
-4 Qualora il traffico di perfezionamento non sia disciplinato da accordi internazionali, prima di rilasciare l’autorizzazione la Direzione generale delle dogane chiede
+4 Qualora il traffico di perfezionamento non sia disciplinato da accordi internazio-
+
+nali, prima di rilasciare l’autorizzazione la Direzione generale delle dogane chiede
 se necessario il parere di periti in materia economica.
+Art. 39c49
 
-Art. 39c53 Disposizioni procedurali particolari
+Disposizioni procedurali particolari
+
 1 Su domanda, nel traffico attivo l’agevolazione doganale o la franchigia di dazio
-sono accordate definitivamente secondo le disposizioni procedurali generali, se:
 
+sono accordate definitivamente secondo le disposizioni procedurali generali, se:
 a.
 
 la merce importata o la merce di sostituzione è stata esportata entro il termine prescritto sotto forma di prodotto lavorato o trasformato; e
@@ -1269,15 +1201,10 @@ Direzione generale delle dogane per l’ottenimento dell’agevolazione doganale
 della franchigia di dazio, se si tratta di merci d’origine estera per le quali è comprovato che possono essere riparate soltanto dal fornitore estero o per le quali il traffico
 di riparazione è disciplinato da un accordo internazionale. In entrambi i casi l’ufficio
 doganale accorda la franchigia indipendentemente dalle condizioni economiche.
-3 Nel traffico di riparazione attivo gli uffici doganali concedono la franchigia di da-
-
-zio, sempre che interessi particolari non vi si oppongano.
+3 Nel traffico di riparazione attivo gli uffici doganali concedono la franchigia di dazio, sempre che interessi particolari non vi si oppongano.
 4 Se le condizioni locali lo richiedono, gli uffici doganali concedono la franchigia di
-
 dazio nel traffico di confine (art. 58 LD), conformemente alle prescrizioni sul traffico con carta di passo (art. 103 segg.), per le seguenti merci importate o esportate
 temporaneamente:
-
-53
 
 a.
 
@@ -1291,28 +1218,30 @@ b.
 materiali per la confezione di capi d’abbigliamento e oggetti da riparare,
 perfezionare o modificare a condizione che le merci siano destinate al fabbisogno dell’abitante della zona limitrofa che fa eseguire il lavoro.
 
-Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° luglio 1995 (RU 1995 1818).
-
-23
-
-631.01
-
-Ordinamento generale
-
 33
 
 Trattamento doganale differenziale secondo l’uso
 
-Art. 4054
-1 Riservate le eccezioni qui appresso, per le merci che secondo il loro uso sono soggette a differenti aliquote di dazio (art. 18 LD), la proposta di ammissione al dazio
+Art. 4050
+1 Riservate le eccezioni qui appresso, per le merci che secondo il loro uso sono sog-
+
+gette a differenti aliquote di dazio (art. 18 LD), la proposta di ammissione al dazio
+
+49
+50
+
+22
+
+Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° luglio 1995 (RU 1995 1818).
+Nuovo testo giusta il n. I del DCF del 18 dic. 1961 (RU 1961 1226).
+
+631.01
+
+OLD
+
 ridotto e la prova dell’uso, devono essere presentate all’atto dello sdoganamento in
 entrata.
-2 La prova dell’uso dev’essere fornita sia rendendo la merce inservibile a scopi diversi da quelli che giustificano l’applicazione del tasso ridotto, sia in altro modo
-ritenuto sufficiente dalla Direzione generale delle dogane. Ove le circostanze lo
-motivino, si potrà accettare, al posto della prova dell’uso, un impegno di garanzia
-(impegno circa l’uso, «Revers»). In questi casi, l’Amministrazione delle dogane può
-chiedere delle prove posticipate sull’uso della merce per scopi che giustificano il
-trattamento doganale di favore.
+2 La prova dell’uso dev’essere fornita sia rendendo la merce inservibile a scopi diversi da quelli che giustificano l’applicazione del tasso ridotto, sia in altro modo ritenuto sufficiente dalla Direzione generale delle dogane. Ove le circostanze lo motivino, si potrà accettare, al posto della prova dell’uso, un impegno di garanzia (impegno circa l’uso, «Revers»). In questi casi, l’Amministrazione delle dogane può chiedere delle prove posticipate sull’uso della merce per scopi che giustificano il trattamento doganale di favore.
 3 Se all’atto dello sdoganamento in entrata è fatto valere il diritto di ammissione al
 
 dazio ridotto, ma non è fornita la prova dell’uso e non è dato neppure l’impegno di
@@ -1327,10 +1256,6 @@ questo. Chiunque contrae un impegno di garanzia (per consumatore o per commercia
 scopo non corrispondente alla riduzione di dazio, oppure sia impiegata in qualsiasi
 altro modo contrario all’impegno di garanzia.
 5 Il Dipartimento federale delle finanze ha la facoltà:
-
-54
-
-24
 
 a.
 
@@ -1348,20 +1273,20 @@ c.
 di escludere che talune merci, sdoganate al dazio ridotto, possano essere impiegate, mediante pagamento posticipato della differenza di dazio, ad uno
 scopo non corrispondente alla riduzione daziaria;
 
-Nuovo testo giusta il n. I del DCF del 18 dic. 1961 (RU 1961 1226).
-
-OLD
-
-631.01
-
 d.
 
 di stabilire condizioni più particolareggiate, in tutti i casi di sdoganamento
 differenziale secondo l’uso, di chiedere prove suppletive, di emanare prescrizioni speciali di procedura, nonchè di prevedere misure di controllo e di sicurezza.
 
+23
+
+631.01
+
 4
 41
 411
+
+Ordinamento generale
 
 Disposizioni generali relative alle operazioni doganali
 Denunzia e documenti giustificativi
@@ -1369,10 +1294,8 @@ Denunzia all’atto dell’importazione
 
 Art. 41
 1 Le merci che, importate od esportate, attraversano la linea doganale, devono essere
-
 condotte alla dogana di confine più vicina e poste sotto controllo doganale, in conformità delle disposizioni dell’articolo 30 della LD.
 2 Nelle acque di confine i natanti carichi di merce non devono fermarsi e far scalo se
-
 non ai punti d’approdo della riva svizzera specialmente designati. Se sono costretti
 ad approdare altrove per forza maggiore o pericolo imminente, ne deve essere subito
 dato avviso all’uso doganale o al posto di guardie più vicino. Il carico può essere
@@ -1389,8 +1312,10 @@ sono, a scelta del contribuente e a sue spese, ricondotti sotto scorta doganale 
 del confine oppure condotti a un ufficio competente (art. 34 cpv. 1 LD).
 
 413
+
 Documenti giustificativi per il trasporto delle merci
 in vicinanza della linea doganale
+
 Art. 43
 Gli organi doganali hanno facoltà di esigere dai vettori che circolano nelle vicinanze
 della linea doganale un documento giustificativo circa la provenienza della merce
@@ -1398,27 +1323,26 @@ della linea doganale un documento giustificativo circa la provenienza della merc
 ufficio doganale o da un posto di guardie di frontiera dal quale risulti il genere, il peso e la provenienza della merce trasportata. Eccezionalmente anche l’autorità comunale può rilasciare tali certificati. Questi devono portare la data, e il termine di validità vi deve essere indicato. Presso gli uffici doganali al confine ed i posti di guardie sarà affisso un elenco delle strade e dei sentieri sui quali è ammesso il transito
 delle merci soltanto in base a tali certificati.
 
-25
+24
 
 631.01
+
+OLD
 
 42
 421
 
-Ordinamento generale
-
 Sdoganamento
 Competenze degli uffici
 
-Art. 4455
+Art. 4451
 1 Gli uffici doganali sono suddivisi secondo la loro importanza in uffici principali e
 
 in uffici secondari.
 2 Gli uffici principali sono abilitati a tutti gli sdoganamenti, mentre gli uffici secon-
 
 dari sono abilitati allo svolgimento delle operazioni doganali nel traffico di confine e
-viaggiatori, nonchè agli sdoganamenti, scevri di particolari difficoltà, delle merci
-destinate al commercio nel traffico delle zone di frontiera.
+viaggiatori, nonchè agli sdoganamenti, scevri di particolari difficoltà, delle merci destinate al commercio nel traffico delle zone di frontiera.
 3 La Direzione generale delle dogane ha la facoltà di limitare le competenze degli
 
 uffici principali e di estendere o restringere quelle degli uffici secondari, quando le
@@ -1430,12 +1354,13 @@ Luogo delle operazioni
 
 Art. 45
 1 Come luogo delle operazioni, nel senso dell’articolo 33 della LD, sono considerati
+
 i locali e le piazze all’uopo officialmente designati. Tutte le merci soggette a sdoganamento devono essere, di regola, presentate nel luogo officine delle operazioni.
 Nelle stazioni ferroviarie il luogo è stabilito di comune accordo colle autorità ferroviarie.
 2 Se per ragioni plausibili il contribuente chiede lo sdoganamento di una data merce
 
 fuori del luogo officiale delle operazioni, si può accedere alla domanda, purchè l’ufficio disponga del personale necessario. Sarà, in tal caso, riscossa la tassa stabilita
-nell’ordinanza sulle tasse56.
+nell’ordinanza sulle tasse52.
 
 423
 
@@ -1443,21 +1368,22 @@ Ordine delle operazioni
 
 Art. 46
 1 Le merci poste sotto controllo doganale (art. 33 LD) sono sdoganate nell’ordine in
+
 cui le dichiarazioni sono presentate dai dichiaranti all’ufficio doganale per la bollatura. Se la dichiarazione è restituita per essere completata o rettificata, fa stato, per
 l’ordine delle operazioni, il momento in cui è ripresentata completata o corretta.
 2 Sono riservate le disposizioni speciali previste per il traffico viaggiatori (art. 111).
 
-55
-56
-
-26
+51
+52
 
 Nuovo testo giusta il n. I del DCF del 18 dic. 1961 (RU 1961 1226).
 RS 631.152.1
 
+25
+
 631.01
 
-OLD
+Ordinamento generale
 
 424
 
@@ -1467,9 +1393,8 @@ Art. 47
 
 Allestimento
 
-1 La persona soggetta all’obbligo della denunzia deve proporre lo
+1 La persona soggetta all’obbligo della denunzia deve proporre lo sdoganamento
 
-sdoganamento
 delle merci sotto controllo, presentando, conformemente all’articolo 31 della LD,
 una dichiarazione doganale.
 2 La dichiarazione è fatta, di regola, per iscritto e deve essere firmata con inchiostro
@@ -1477,35 +1402,31 @@ una dichiarazione doganale.
 o con matita copiativa. Nel traffico di confine (art. 58 LD) e nel traffico viaggiatori
 (art. 48 LD) basta tuttavia la dichiarazione verbale. La dichiarazione verbale impegna il dichiarante come la dichiarazione scritta e nella stessa misura. Per l’importazione dei prodotti greggi del suolo e del vino (art. 28 e 29) occorre una dichiarazione scritta.
 3 La dichiarazione doganale deve essere stesa sul formulario officiale previsto per il
-
 genere d’operazione di cui si tratta. I formulari sono forniti dagli uffici doganali al
 prezzo di costo e possono essere disposti in modo che, stendendo la dichiarazione,
 risulti, riprodotta a decalco, anche la quietanza.
 4 Quando la persona soggetta all’obbligo della denunzia non sia in grado di stendere
 la dichiarazione prescritta, l’agente doganale può, eccezionalmente, se richiesto, allestirla egli stesso secondo le indicazioni dell’interessato, apponendovi però un’osservazione in tal senso. La dichiarazione deve essere firmata; se il dichiarante è illetterato, vi apporrà una croce, che, autenticata dalla dogana, terrà luogo di firma.
 5 Colla dichiarazione doganale devono essere presentati, oltre i documenti previsti
-
 dalla legge, anche le lettere di vettura, le polizze di carico, i manifesti, le dichiarazioni originali e gli altri documenti simili di spedizione, come pure i certificati
 d’analisi officiali e la dichiarazione riguardante il risultato della visita. Inoltre, devono essere prodotti tutti i documenti allegati dal mittente, in quanto possano essere
 presentati alle autorità, e le attestazioni e gli altri documenti officiali che permettano
 o facilitano lo sdoganamento.
 6 Nel traffico stradale la dichiarazione deve essere presentata, di regola, entro le
-
 ventiquattro ore che seguono immediatamente il collocamento della merce sotto
 controllo doganale. Per gli uffici doganali interni è concesso un termine di sei giorni. Questi termini possono, ove le circostanze del traffico lo richiedano, essere prorogati col consenso della Direzione di circondario. Nel traffico ferroviario e per acqua i termini sono stabiliti con ordinanze speciali. Le merci non dichiarate entro il
 termine stabilito sono d’officio respinte, a spese del contribuente, oltre il confine,
-oppure spedite al deposito doganale più vicino o custodite dalla dogana se questa
-dispone delle installazioni necessarie.
+oppure spedite al deposito doganale più vicino o custodite dalla dogana se questa dispone delle installazioni necessarie.
 7 Prima di consegnare la dichiarazione alla dogana la persona soggetta all’obbligo
 
 della denunzia può, in conformità dell’articolo 32 della LD, chiedere gli schiarimenti opportuni all’ufficio doganale e consultare la tariffa, il repertorio delle merci e
 le diverse leggi doganali.
 
-27
+26
 
 631.01
 
-Ordinamento generale
+OLD
 
 8 La persona soggetta all’obbligo della denunzia ha facoltà di esaminare o far esaminare da un suo procuratore, senza il concorso della dogana, a proprie spese e rischio,
 le merci poste sotto controllo doganale (art. 32 LD). È però assolutamente vietato, in
@@ -1544,24 +1465,22 @@ ne è fatta esplicita richiesta prima che sia ordinata la visita e prima dell’
 della bolletta doganale. Se la bolletta doganale è stata stesa, l’ufficio doganale può
 accogliere delle domande di ammissione al dazio di favore, di esenzione dal dazio o
 di modificazione del genere di sdoganamento qualora l’invio si trovi ancora sotto
-custodia della dogana, della posta o della ferrovia. In tal caso è riscossa la tassa fissata nella rispettiva ordinanza57.58
-3 Dei documenti giustificativi (come certificati, attestazioni, ecc.) occorrenti per ese-
-
-guire lo sdoganamento e che rimangono temporaneamente o definitivamente presso
+custodia della dogana, della posta o della ferrovia. In tal caso è riscossa la tassa fissata nella rispettiva ordinanza53.54
+3 Dei documenti giustificativi (come certificati, attestazioni, ecc.) occorrenti per eseguire lo sdoganamento e che rimangono temporaneamente o definitivamente presso
 l’ufficio deve essere fatto cenno nella dichiarazione doganale (art. 47). Questi documenti sono bollati dalla dogana come la dichiarazione. 426 Visita
 
-57
-58
-
-28
+53
+54
 
 RS 631.152.1
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+
+27
 
 631.01
 
-OLD
+Ordinamento generale
 
 426
 
@@ -1580,27 +1499,22 @@ tutte le disposizioni dell’ufficio doganale tendenti a stabilire la quantità 
 (contando, misurando, ecc.). Se fu disposto per una semplice visita a scelta, si devono designare esplicitamente i colli che si vogliono visitare; ciò non pregiudica il diritto di estendere più tardi la visita ad altri colli. Se si tratta di carri carichi di merce
 d’un sol genere, l’agente che procede alla visita decide circa l’estensione e l’eseguimento delle operazioni di revisione.
 2 Di regola la dogana riconosce i pesi accertati officialmente dalla ferrovia. In casi
-
 speciali può controllarli.
-3 L’ufficio doganale fa eseguire le analisi e gli esperimenti necessari per la classifi-
-
-cazione delle merci.
+3 L’ufficio doganale fa eseguire le analisi e gli esperimenti necessari per la classificazione delle merci.
 4 L’agente che ha eseguito la visita ne attesta il risultato sulla dichiarazione doganale, la quale, se del caso, sarà da lui rettificata (art. 35 cpv. 4 LD). È riservata l’azione
 penale in caso di contravvenzione.
 5 Se i colli sono muniti di serratura, la verificazione del contenuto è differita fin
 
 tanto che il dichiarante non si sia procurate le chiavi. Se il dichiarante forza la serratura, risponde egli solo di tutte le conseguenze.
-6 Terminata la visita, spetta al dichiarante imballare, chiudere e preparare per la ri-
+6 Terminata la visita, spetta al dichiarante imballare, chiudere e preparare per la rispedizione, a proprio rischio e a proprie spese, i colli visitati.
 
-spedizione, a proprio rischio e a proprie spese, i colli visitati.
 Art. 51
 
 Prelevamento di campioni
 
 1 Se per determinare il dazio o per altre ragioni occorre prelevare campioni (prele-
 
-vamento di campioni, art. 36 cpv. 2 LD), l’operazione deve essere compiuta dal dichiarante in presenza dell’agente doganale delegato alla visita oppure da quest’ultimo in presenza del dichiarante. Tale operazione deve limitarsi allo stretto necessario per stabilire l’ammontare del dazio, eseguire altre indagini officiali o servire
-come mezzo di prova in caso di ricorso. I campioni non consumati totalmente
+vamento di campioni, art. 36 cpv. 2 LD), l’operazione deve essere compiuta dal dichiarante in presenza dell’agente doganale delegato alla visita oppure da quest’ultimo in presenza del dichiarante. Tale operazione deve limitarsi allo stretto necessario per stabilire l’ammontare del dazio, eseguire altre indagini officiali o servire come mezzo di prova in caso di ricorso. I campioni non consumati totalmente
 nell’esame saranno possibilmente reintegrati nel rispettivo invio, in quanto non debbano essere conservati dall’ufficio doganale.
 2 L’ufficio doganale che preleva campioni deve prenderne debita nota. I campioni
 conservati dall’ufficio devono essere classificati, muniti, cioè, di chiare annotazioni
@@ -1608,41 +1522,41 @@ circa l’invio dal quale furono tolti e la dichiarazione alla quale si riferisc
 poi consegnati al dichiarante, se ne fa domanda, oppure trattenuti per la collezione
 officiale o distrutti.
 
-29
+28
 
 631.01
 
-Art. 52
+OLD
 
-Ordinamento generale
+Art. 52
 
 Pesatura delle merci
 
 1 Per le merci trasportate dalle Ferrovie federali svizzere, dalla Posta Svizzera e dalle
 
 imprese date in concessione non si devono accettare dichiarazioni doganali senza
-l’indicazione del peso.59 Se nelle dichiarazioni presentate negli altri traffici il peso
+l’indicazione del peso.55 Se nelle dichiarazioni presentate negli altri traffici il peso
 non è esposto, la dogana procede essa stessa alla pesatura.
 2 Il peso è determinato in base alle norme stabilite dalla legge federale del 10 ottobre
-190260 sulla tariffa doganale svizzera.
-3 Per la pesatura si riscuotono, di regola, le tasse fissate nell’ordinanza sulle tasse61.
-Questa disposizione vale soltanto per le merci destinate al commercio, il cui peso
-superi dieci chilogrammi e il cui dazio importi almeno un franco. La dogana non
-riscuote tasse di pesatura nelle relazioni con le Ferrovie federali svizzere, con la Posta Svizzera e con le imprese di trasporto concessionarie e neppure nel traffico viaggiatori e nel traffico di confine, nel traffico con carta di passo e con bolletta di cauzione, salvo che si debba ricorrere alle bilance stradali a ponte bilico di proprietà
-della dogana. 62 Non si riscuote tassa di pesatura per il controllo del peso se questo
-risulta esposto esattamente nella dichiarazione. Per quanto riguarda le tasse di pesatura nei depositi doganali, si rimanda alle disposizioni dell’articolo 82 capoverso 3.
-4 Se una merce ha da essere trasportata, per la pesatura, alla bilancia pubblica più
-vicina, si deve farla scortare dalla dogana. Per tale operazione il vettore è tenuto a
-pagare la tassa speciale prevista nell’ordinanza sulle tasse63 .
 
+190256 sulla tariffa doganale svizzera.
+3 Per la pesatura si riscuotono, di regola, le tasse fissate nell’ordinanza sulle tasse57.
+
+Questa disposizione vale soltanto per le merci destinate al commercio, il cui peso
+superi dieci chilogrammi e il cui dazio importi almeno un franco. La dogana non riscuote tasse di pesatura nelle relazioni con le Ferrovie federali svizzere, con la Posta
+Svizzera e con le imprese di trasporto concessionarie e neppure nel traffico viaggiatori e nel traffico di confine, nel traffico con carta di passo e con bolletta di cauzione, salvo che si debba ricorrere alle bilance stradali a ponte bilico di proprietà
+della dogana. 58 Non si riscuote tassa di pesatura per il controllo del peso se questo
+risulta esposto esattamente nella dichiarazione. Per quanto riguarda le tasse di pesatura nei depositi doganali, si rimanda alle disposizioni dell’articolo 82 capoverso 3.
+4 Se una merce ha da essere trasportata, per la pesatura, alla bilancia pubblica più vi-
+
+cina, si deve farla scortare dalla dogana. Per tale operazione il vettore è tenuto a pagare la tassa speciale prevista nell’ordinanza sulle tasse59.
 Art. 53
 
 Visita personale
 
 1 La visita delle persone sospette di portare indosso merci proibite o soggette a dazio
 
-(art. 36 cpv. 5 LD) deve sempre essere fatta in locali adatti, chiusi e riscaldati d’inverno. Si procederà col massimo tatto. Le donne devono essere visitate da una
-donna.
+(art. 36 cpv. 5 LD) deve sempre essere fatta in locali adatti, chiusi e riscaldati d’inverno. Si procederà col massimo tatto. Le donne devono essere visitate da una donna.
 2 Se la visita fa scoprire merci soggette a dazio o proibite, che la persona soggetta
 
 all’obbligo della denunzia non ha dichiarato per lo sdoganamento, si eleva contravvenzione conformemente alle disposizioni relative della legge sulle dogane.
@@ -1656,16 +1570,14 @@ Visita dei veicoli e dei carichi
 doganale (art. 43). Analogamente possono essere visitati i carichi portati da persone
 o da animali.
 
+55
+56
+57
+58
 59
-60
-61
-62
-63
 
-30
-
-Nuovo testo giusta il n. II 35 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU
-1997 2779).
+Nuovo testo giusta il n. II 35 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2779).
 [CS 6 711. RU 1959 1397 art. 12 cpv. 2]. Ora: in base alle norme della LF del 9 ott. 1986
 sulla tariffa delle dogane (RS 632.10).
 RS 631.152.1
@@ -1673,17 +1585,18 @@ Nuovo testo del per. giusta il n. II 35 dell’O del 1° dic. 1997, in vigore da
 (RU 1997 2779).
 RS 631.152.1
 
+29
+
 631.01
 
-OLD
+Ordinamento generale
 
 2 Qualora il conducente si opponga alla visita, il veicolo o il carico sono sequestrati
-
 e condotti all’ufficio doganale più vicino per gli ulteriori accertamenti. Se questi non
 portano alla scoperta di merci soggette a dazio o proibite, la Direzione di circondario
-può, in base al rapporto ricevuto, infliggere al conducente un’ammenda (art. 10564
+può, in base al rapporto ricevuto, infliggere al conducente un’ammenda (art. 10560
 LD) o trasmettere gli atti alla Direzione generale per la decisione. È riservata in ogni
-caso la procedura penale in base all’articolo 47 del Codice penale federale del 4 febbraio 185365.
+caso la procedura penale in base all’articolo 47 del Codice penale federale del 4 febbraio 185361.
 3 Se la visita rivela merci passibili di dazio o proibite, che la persona soggetta all’obbligo della denunzia non ha dichiarato, si procede per contravvenzione in conformità
 delle relative disposizioni della legge sulle dogane.
 
@@ -1692,7 +1605,7 @@ Art. 55
 Sequestro di oggetti di carattere immorale
 
 Se nell’eseguire la visita vengono scoperti oggetti di carattere immorale (art. 36 cpv.
-4 LD), l’ufficio doganale li sequestra provvisoriamente (art. 11966 avvisandone immediatamente per il tramite di servizio, la Direzione generale che, a sua volta, informa il Ministero pubblico federale. Al suo rapporto l’ufficio doganale unisce possibilmente dei campioni. Il Ministero pubblico federale decide se il sequestro deve
+4 LD), l’ufficio doganale li sequestra provvisoriamente (art. 11962 avvisandone immediatamente per il tramite di servizio, la Direzione generale che, a sua volta, informa il Ministero pubblico federale. Al suo rapporto l’ufficio doganale unisce possibilmente dei campioni. Il Ministero pubblico federale decide se il sequestro deve
 essere mantenuto.
 
 427
@@ -1700,27 +1613,25 @@ essere mantenuto.
 Determinazione dell’importo del dazio
 
 Art. 56
-1 In base ai dati della dichiarazione doganale o al risultato della visita, la dogana de-
-
-termina l’importo del dazio.
+1 In base ai dati della dichiarazione doganale o al risultato della visita, la dogana determina l’importo del dazio.
 2 L’agente doganale che sia in dubbio circa la voce di tariffa da applicare, chiede
-
 istruzioni all’autorità preposta. Se il contribuente lo domanda, si può, nel frattempo,
 procedere allo sdaziamento provvisorio, facendo garantire il dazio maggiore. Parimenti, se la merce è trattata con bolletta di cauzione o con carta di passo (art. 69
 segg. e 103 segg.), si fa garantire il dazio massimo che può entrare in considerazione. In base alle istruzioni ricevute, l’ufficio procede allo sdaziamento definitivo o
 alla determinazione dell’ammontare della garanzia. Le istruzioni sono comunicate al
 contribuente, il quale ha facoltà di ricorso, conformemente all’articolo 109 numero 1
-della LD 67.
+della LD 63.
 3 Se il contribuente contesta il dazio determinato dall’agente doganale, può ricorrere
-conformemente alle disposizioni dell’articolo 109 numero 1 della LD68 . A sua richiesta, si può eseguire, nel frattempo, lo sdoganamento provvisorio dietro garanzia
+conformemente alle disposizioni dell’articolo 109 numero 1 della LD64 . A sua richiesta, si può eseguire, nel frattempo, lo sdoganamento provvisorio dietro garanzia
 della somma stabilita dall’agente.
+60
+61
 
+62
+63
 64
-65
 
-66
-67
-68
+30
 
 Ora: art. 104.
 [RU III 335, VI 284 art. 5; CS 3 286 art. 342 cpv. 2 n. 3, 4 art. 61, 7 698 art. 69 n. 4 813
@@ -1730,14 +1641,12 @@ Ora, questo articolo è abrogato.
 CS 6 475. Ora: conformemente all’art. 49 PA (RS 172.021).
 CS 6 475. Ora: conformemente all’art. 49 PA (RS 172.021).
 
-31
-
 631.01
+
+OLD
 
 43
 431
-
-Ordinamento generale
 
 Pagamento del dazio
 Pagamento delle altre tasse
@@ -1746,19 +1655,16 @@ Art. 57
 1 Se dalla dichiarazione accettata o dalla visita della merce risulta un credito di tri-
 
 buti, si stacca una bolletta doganale (art. 37 LD) e l’ammontare dell’importo dovuto
-è notificato al contribuente. La bolletta doganale non è allestita e il credito non è rivendicato se l’importo non supera cinque69 franchi. Sono eccettuati i casi in cui tale
+è notificato al contribuente. La bolletta doganale non è allestita e il credito non è rivendicato se l’importo non supera cinque65 franchi. Sono eccettuati i casi in cui tale
 rinunzia implicasse degli abusi. Per le merci che sino ad una determinata quantità o
 ad un determinato valore sono esenti da tributi sulla scorta di speciali prescrizioni, fa
-esclusivamente stato l’ordinamento particolare.70
-2 La bolletta doganale può essere intestata anche alle ditte, comprese le persone giu-
-
-ridiche. Se la bolletta non è rilasciata, il contribuente può chiedere un duplo della dichiarazione doganale bollato dalla dogana.
+esclusivamente stato l’ordinamento particolare.66
+2 La bolletta doganale può essere intestata anche alle ditte, comprese le persone giuridiche. Se la bolletta non è rilasciata, il contribuente può chiedere un duplo della dichiarazione doganale bollato dalla dogana.
 3 Il dazio e le altre tasse sono pagati alla cassa dell’ufficio doganale. La Direzione
-generale determina i casi e le condizioni in cui è ammesso, conformemente all’articolo 61 capoverso 2 della LD, il pagamento in buoni delle Strade ferrate federali71 o
-in assegni postali72 e bancari.
-4 La cassa rimette
+generale determina i casi e le condizioni in cui è ammesso, conformemente all’articolo 61 capoverso 2 della LD, il pagamento in buoni delle Strade ferrate federali67 o
+in assegni postali68 e bancari.
+4 La cassa rimette al dichiarante o al suo mandatario la bolletta doganale come
 
-al dichiarante o al suo mandatario la bolletta doganale come
 quietanza o un altro titolo attestante il pagamento. Tali documenti danno al detentore il diritto di ritirare le merci poste sotto controllo doganale (art. 39 cpv. 1 e art.
 62 cpv. 2 LD). Le merci non possono essere consegnate prima che siano pagati i diritti dovuti, salvo il caso di concessa dilazione di pagamento (art. 58).
 
@@ -1772,40 +1678,37 @@ come le Società ferroviarie e di navigazione e le case di spedizione, si può c
 essa stabiliti, di pagare il dazio e gli altri diritti in una sola volta. Queste imprese devono fornire una garanzia corrispondente all’ammontare massimo del credito loro
 aperto, sia con una fideiussione generale sia con un deposito di titoli. Sono applicabili gli articoli 65 e 66 capoverso 6.
 
-69
-70
-71
-72
-
-32
+65
+66
+67
+68
 
 Nuovo importo giusta il n. I dell’O del 15 mar. 1993 (RU 1993 1054)
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
 Ora: Ferrovie federali svizzere, conformemente all’art. 1 della LF del 23 giu. 1944 sulle
 FFS (RS 742.31).
 Nuova denominazione (n. II cpv. 2 della LF del 21 dic. 1966 che modifica quella sul
 servizio delle poste – RS 783.0 in fine, disp. fin. mod. 21 dic. 1966).
 
-631.01
+31
 
-OLD
+631.01
 
 44
 441
-delle
+
+Ordinamento generale
 
 Garanzia
 Eccezioni all’obbligo di prestare garanzia e restituzione
-garanzie73
+delle garanzie69
 
 Art. 59
 1 La dogana può rinunciare alla garanzia di cui all’articolo 65 della LD, nel traffico
 postale (art. 57 LD), nel traffico di confine (art. 58 LD) e così pure quando la merce
 è oggetto di semplice annotazione o è trattata in un modo anche più semplice, ritenuto che l’esazione del dazio non sia compromessa.
-2 Le garanzie svincolate sono rimesse nelle mani di chi le ha prestate. Possono essere
-
-consegnate a terzi, solo se questi provino di essere autorizzati a riceverle.74
+2 Le garanzie svincolate sono rimesse nelle mani di chi le ha prestate. Possono essere consegnate a terzi, solo se questi provino di essere autorizzati a riceverle.70
 
 442
 
@@ -1822,7 +1725,7 @@ a.
 dall’ufficio doganale competente per tutte le garanzie previste dalla legge a
 dipendenza di operazioni intermedie di sdoganamento (sdaziamenti provvisori, traffico con bolletta di cauzione, con carta di passo); inoltre a garanzia
 delle multe e delle spese, conformemente all’articolo 2 capoverso 2 della
-legge federale del 30 giugno 184975 sul modo di procedere nei casi di contravvenzione alle leggi fiscali e di polizia della Confederazione (detta qui di
+legge federale del 30 giugno 184971 sul modo di procedere nei casi di contravvenzione alle leggi fiscali e di polizia della Confederazione (detta qui di
 seguito «legge federale del 30 giugno 1849») e a titolo di garanzia per la liberazione di pegni doganali (art. 121 cpv. 3 LD);
 
 b.
@@ -1853,24 +1756,22 @@ per tasse, interessi e multe dovuti.
 3 L’importo delle fideiussioni generali, nonchè la natura dei crediti che possono es-
 
 sere garantiti da una data fideiussione, sono determinati dalla Direzione di circondario competente, in quanto si tratti di crediti accesi a dipendenza di operazioni doganali compiute dagli uffici a cui è preposta. Se, invece, si tratta di garantire crediti che
-73
-74
-75
+69
+70
+71
+
+32
 
 Nuovo testo giusta il n. I del DCF del 25 lug. 1927 (RU 43 297).
 Introdotto dal n. 1 del DCF del 25 lug. 1927 (RU 43 297).
 [RU I 88, 28 127 art. 227 cpv. 2; CS 3 286 art. 342 cpv. 2 n. 1].
 
-33
-
 631.01
 
-Ordinamento generale
+OLD
 
 interessano uffici di diversi circondari, l’importo della fideiussione è fissato dalla
-Direzione generale. In tal caso dev’essere determinato l’importo massimo della
-fideiussione generale a garanzia dei crediti che possono risultare dalle operazioni
-eseguite presso un dato ufficio.
+Direzione generale. In tal caso dev’essere determinato l’importo massimo della fideiussione generale a garanzia dei crediti che possono risultare dalle operazioni eseguite presso un dato ufficio.
 4 Se un ufficio nota che i crediti risultanti dalle sue operazioni raggiungono l’importo della fideiussione generale per la parte che gli spetta, ne avverte la Direzione
 di circondario. Se l’ammontare dei crediti raggiunge l’importo totale della fideiussione generale, la Direzione di circondario invita il debitore ad aumentare adeguatamente la garanzia. Nel frattempo l’ufficio non deve accordare nuovi crediti, nè
 ammettere altre garanzie in conto della fideiussione generale.
@@ -1883,7 +1784,7 @@ Prestazione della fideiussione
 
 chiarazione di fideiussione sul modulo officiale. La firma deve essere autenticata da
 un organo officiale oppure da un notaio, conformemente alla legge cantonale vigente
-(tit. fin. art. 55 CC76.
+(tit. fin. art. 55 CC72.
 2 Il modulo per l’atto di fideiussione è stabilito dalla Direzione generale.
 3 Le disposizioni della legge cantonale circa la registrazione e il bollo degli atti di fi-
 
@@ -1904,29 +1805,28 @@ Direzione loro preposta le osservazioni fatte.
 2 Se un fideiussore muore o fallisce oppure se uno dei requisiti per la validità della
 
 fideiussione viene a mancare, la Direzione di circondario assegna al debitore principale, con lettera raccomandata, un termine di quattordici giorni per prestare una
-nuova fideiussione o fare un deposito in contanti. Spirato tale termine, devesi iniziare la procedura di esecuzione per l’ammontare del debito, anche se il debitore ha ottenuto una dilazione per il pagamento. È riservata la responsabilità degli eredi del fideiussore, conformemente all’articolo 70 capoverso 3 della LD. La Direzione di circondario provvede anche all’insinuazione dei propri crediti nel fallimento e così
-pure nella successione del fideiussore, in caso di beneficio d’inventario. Se si tratta
-di crediti accesi a dipendenza di operazioni intermedie di sdoganamento, si inizia la
+nuova fideiussione o fare un deposito in contanti. Spirato tale termine, devesi iniziare la procedura di esecuzione per l’ammontare del debito, anche se il debitore ha ottenuto una dilazione per il pagamento. È riservata la responsabilità degli eredi del fideiussore, conformemente all’articolo 70 capoverso 3 della LD. La Direzione di circondario provvede anche all’insinuazione dei propri crediti nel fallimento e così pure nella successione del fideiussore, in caso di beneficio d’inventario. Se si tratta di
+crediti accesi a dipendenza di operazioni intermedie di sdoganamento, si inizia la
 procedura per mancata prestazione della nuova garanzia.
-3 Se il debitore principale fallisce, spetta al fideiussore provvedere alla debita insi-
 
-nuazione dei crediti. All’uopo l’autorità doganale che ha accettata la fideiussione gli
-76
-
-34
+72
 
 RS 210
 
+33
+
 631.01
 
-OLD
+Ordinamento generale
 
+3 Se il debitore principale fallisce, spetta al fideiussore provvedere alla debita insinuazione dei crediti. All’uopo l’autorità doganale che ha accettata la fideiussione gli
 rilascia una dichiarazione attestante l’importo del credito garantito. Questa, a norma
 dell’articolo 68 capoverso 4 della LD, gli serve come titolo di credito verso la massa
 fallimentare. In caso di morte del debitore principale, spetta pure al fideiussore far
 valere il suo credito nell’eventuale procedura di beneficio d’inventario. All’uopo gli
 è rilasciato un certificato conformemente alle disposizioni precedenti. Il fideiussore
 risponde egli stesso della insinuazione dei crediti.
+
 Art. 63
 
 Azione contro il fideiussore
@@ -1942,8 +1842,8 @@ sono iniziati contro l’uno o contro l’altro gli atti esecutivi. Questi posso
 promossi contro entrambi simultaneamente. Se opposizione è fatta, se ne chiede il
 rigetto definitivo in base alle disposizioni e alle decisioni esecutorie emanate relativamente a quel credito (art. 69 cpv. 3 LD).
 3 Allorchè un pegno doganale (art. 121 LD) si trova in possesso della dogana, si può
-
 realizzarlo, esigendolo le circostanze, anche prima di esaurire gli atti esecutivi contro il fideiussore. Si può pure iniziare l’esecuzione nei confronti del debitore principale indipendentemente da quella iniziata contro il fideiussore.
+
 Art. 64
 
 Pagamento da parte del fideiussore
@@ -1954,10 +1854,10 @@ dito doganale a cui il pagamento si riferisce. Tale certificato sostituisce la b
 doganale nel senso degli articoli 37 e 62 della LD e serve in pari tempo come titolo
 di credito esecutorio del fideiussore verso il debitore principale (art. 68 cpv. 5 LD).
 2 I pegni doganali trattenuti dalla dogana sono consegnati ai fideiussori che hanno
-
-assolto il debito. Della consegna è fatta esplicita menzione nel certificato e il fideiussore ha diritto di ritenzione sugli oggetti, conformemente all’articolo 895 del CC77.
+assolto il debito. Della consegna è fatta esplicita menzione nel certificato e il fideiussore ha diritto di ritenzione sugli oggetti, conformemente all’articolo 895 del CC73.
 La presentazione di una fideiussione doganale implica da parte del debitore principale il consenso alla consegna del pegno al fideiussore secondo le disposizioni succitate. L’accettazione della fideiussione è condizionata a questo consenso, il quale
 deve esplicitamente risultare dall’atto di fideiussione.
+
 Art. 65
 
 Interessi
@@ -1965,17 +1865,17 @@ Interessi
 1 Per le somme garantite con fideiussione decorre un interesse annuo di 5 per cento
 
 dal giorno dell’operazione doganale relativa (art. 71 LD). Questo interesse è conteggiato regolarmente al momento dell’allibramento definitivo delle somme garantite.
-2 Non è riscosso interesse:
+73
 
-77
+34
 
 RS 210
 
-35
-
 631.01
 
-Ordinamento generale
+OLD
+
+2 Non è riscosso interesse:
 
 a.
 
@@ -1984,8 +1884,7 @@ ove siano sdaziate per l’importazione entro sei giorni dall’arrivo;
 
 b.
 
-se garantisce il dazio gravante merci sdaziate provvisoriamente perchè di
-incerta classificazione (art. 56);
+se garantisce il dazio gravante merci sdaziate provvisoriamente perchè di incerta classificazione (art. 56);
 
 c.
 
@@ -2009,11 +1908,12 @@ Deposito di titoli
 
 Art. 66
 1 Sono accettati in deposito (art. 72 LD) i titoli designati dalla Direzione generale al
-corso da essa fissato.
-2 La domanda di costituire un deposito in titoli deve essere inoltrata alla Direzione di
 
-circondario; occorre indicare i titoli e i crediti da garantire presso i diversi uffici. Se
-i titoli offerti sono accettati il richiedente è invitato a deporli presso la Banca nazionale svizzera in Berna.
+corso da essa fissato.
+2 La domanda di costituire un deposito in titoli deve essere inoltrata alla Direzione
+
+di circondario; occorre indicare i titoli e i crediti da garantire presso i diversi uffici.
+Se i titoli offerti sono accettati il richiedente è invitato a deporli presso la Banca nazionale svizzera in Berna.
 3 I titoli sono conservati e amministrati secondo le disposizioni relative della Banca
 
 nazionale. Per quanto riguarda la scadenza, il sorteggio, il rimborso, ecc. dei titoli, il
@@ -2033,14 +1933,15 @@ quattordici giorni gli e assegnato per il pagamento. Se paga entro tale termine,
 gli sono restituiti contro quietanza; in caso contrario, si procede alla realizzazione
 dei titoli in conformità delle disposizioni dell’articolo 139 e seguenti. Se il ricavo
 dalla vendita non copre totalmente il credito, si procede in via esecutiva per la differenza dovuta.
-6 Al pagamento degli interessi maturati sulle somme garantite da un deposito sono
 
-applicabili, per analogia, le disposizioni dell’articolo 65.
-36
+35
 
 631.01
 
-OLD
+Ordinamento generale
+
+6 Al pagamento degli interessi maturati sulle somme garantite da un deposito sono
+applicabili, per analogia, le disposizioni dell’articolo 65.
 
 5
 51
@@ -2070,9 +1971,8 @@ della scadenza del termine, la dogana svincola d’officio il garante dandoglien
 eventuali depositi in contanti sono allibrati. Se fu prestata garanzia mediante fideiussione o deposito di titoli, la somma dovuta è incassata in conformità degli articoli
 63 e 66 capoverso 5.
 3 Qualora una merce venga daziata provvisoriamente per il motivo che la Direzione
-
 generale ha da pronunciarsi circa lo sdaziamento definitivo, secondo l’articolo 36
-capoverso 678, o perchè si attendono istruzioni conformemente all’articolo 56, lo
+capoverso 674, o perchè si attendono istruzioni conformemente all’articolo 56, lo
 sdoganamento definitivo segue tosto che l’ufficio abbia ricevuto le istruzioni. Il contribuente ne è avvisato e l’ufficio, conformemente alle disposizioni del capoverso 2,
 allibra il deposito o incassa la somma garantita mediante fideiussione o deposito di
 titoli. Se fu fatto un deposito in contanti, l’eventuale eccedenza è restituita d’officio.
@@ -2081,22 +1981,23 @@ titoli. Se fu fatto un deposito in contanti, l’eventuale eccedenza è restitui
 sta il dazio applicato, lo sdaziamento definitivo segue appena emanata la decisione
 esecutoria provocata dal ricorso del contribuente o tosto spirato il termine di ricorso.
 Per l’allibramento dei depositi in contanti e per l’incasso delle somme garantite mediante fideiussione o deposito di titoli si deve procedere in conformità delle disposizioni del capoverso 3.
+
+74
+
+36
+
+Questa disp. è abrogata.
+
+631.01
+
+OLD
+
 5 Sono riservate le disposizioni degli articoli 65 e 66, relativamente alla riscossione
 
 dell’interesse per le somme garantite mediante fideiussione o deposito di titoli.
 
-78
-
-Questa disp. è abrogata.
-
-37
-
-631.01
-
 53
 531
-
-Ordinamento generale
 
 Traffico con bolletta di cauzione
 Proposta di sdoganamento con bolletta di cauzione
@@ -2111,41 +2012,42 @@ denunzia doganale deve dichiarare le merci secondo la tariffa. Per gli invii pos
 sotto chiusura doganale, scortati dalla dogana o trasportati da un’impresa pubblica
 di trasporto (art. 74), l’Amministrazione delle dogane può prescindere da una dichiarazione conforme alla tariffa e contentarsi di una designazione sommaria delle
 merci, quando in essa sia possibile riscontrare se l’invio contiene merci soggette a
-monopolio, a divieti d’importazione, d’esportazione o di transito o ad altre limitazioni.79
-4 Chiunque rivendica le agevolezze concesse dall’articolo 81 per riesportare la merce
-
-in più colli, deve allegare alla dichiarazione una distinta specificata dei colli, in doppio, indicando le marche, i numeri e il peso di ciascuno. La distinta è quindi attaccata alla bolletta di cauzione e bollata in modo da non potere esserne staccata senza
-ledere il bollo; il duplo è attaccato alla dichiarazione.
+monopolio, a divieti d’importazione, d’esportazione o di transito o ad altre limitazioni.75
+4 Chiunque rivendica le agevolezze concesse dall’articolo 81 per riesportare la merce in più colli, deve allegare alla dichiarazione una distinta specificata dei colli, in
+doppio, indicando le marche, i numeri e il peso di ciascuno. La distinta è quindi attaccata alla bolletta di cauzione e bollata in modo da non potere esserne staccata
+senza ledere il bollo; il duplo è attaccato alla dichiarazione.
 
 532
 
 Emissione della bolletta di cauzione
 
 Art. 70
-1 Se la dichiarazione è conforme alle disposizioni, viene emessa la bolletta di cauzione.
+1 Se la dichiarazione è conforme alle disposizioni, viene emessa la bolletta di cau-
+
+zione.
 2 Gli invii dichiarati per lo sdoganamento con bolletta di cauzione possono essere
 
-sottoposti alla visita (art. 36 LD).80
-3 Per il transito per ferrovia, fanno norma le disposizioni dell’ordinanza sullo sdoganamento degli invii per ferrovia81, per il transito postale, fa stato l’ordinanza sullo
-sdoganamento degli invii postali82.
+sottoposti alla visita (art. 36 LD).76
+3 Per il transito per ferrovia, fanno norma le disposizioni dell’ordinanza sullo sdoganamento degli invii per ferrovia77, per il transito postale, fa stato l’ordinanza sullo
+sdoganamento degli invii postali78.
 
-79
-80
-81
-82
-
-38
+75
+76
+77
+78
 
 Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
 Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
 RS 631.252.1
 RS 631.255.1
 
+37
+
 631.01
 
-OLD
-
 533
+
+Ordinamento generale
 
 Rimessa della bolletta di cauzione
 
@@ -2164,12 +2066,13 @@ Sostituzione di bollette di cauzione smarrite
 
 Art. 72
 1 Se una bolletta di cauzione va smarrita dopo essere stata rimessa al dichiarante,
-
 l’ufficio emittente può rilasciare, dietro domanda scritta, una nuova bolletta, purchè
 non sia spirato il termine di validità. Inoltre, dev’essere pagata la tassa prevista. Del
 nuovo documento deve essere data quietanza sulla dichiarazione. Per le merci giacenti nei depositi privati (merci di speculazione) non si rilasciano dupli di bollette di
 cauzione.
-2 Per le merci dichiarate per l’esportazione all’ufficio di destinazione prima dell’emissione della nuova bolletta è prescritta la visita avanti l’esportazione e l’ufficio
+2 Per le merci dichiarate per l’esportazione all’ufficio di destinazione prima del-
+
+l’emissione della nuova bolletta è prescritta la visita avanti l’esportazione e l’ufficio
 deve prendere esatta nota nella dichiarazione del risultato della visita. Se la merce è
 soggetta a dazio d’uscita, è fatto garantire l’importo del dazio. La nuova bolletta che
 fosse presentata dopo l’esportazione potrà essere scaricata e la garanzia liberata. Ciò
@@ -2182,6 +2085,8 @@ Termini di validità delle bollette di cauzione
 
 Art. 73
 1 I termini di validità delle bollette di cauzione sono fissati come segue:
+
+38
 
 a.
 
@@ -2200,11 +2105,9 @@ d.
 
 dieci giorni: nel traffico aereo;
 
-39
+OLD
 
 631.01
-
-Ordinamento generale
 
 e.
 
@@ -2259,20 +2162,20 @@ per circostanze speciali, sia concessa la scorta doganale degli invii, fino all�
 
 Gli uffici doganali possono prescrivere la chiusura doganale anche per gli invii che
 sono trasportati da un’impresa pubblica di trasporto, quando una tale misura sia da
-essi reputata opportuna o necessaria.83
+essi reputata opportuna o necessaria.79
 
-83
-
-40
+79
 
 Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
 
+39
+
 631.01
 
-OLD
+Ordinamento generale
 
 2 L’ufficio doganale cui è presentata la dichiarazione per lo sdoganamento con bolletta di cauzione stabilisce quale procedura indicata nel capoverso 1 debba essere
-applicata.84
+applicata.80
 3 Le bollette di cauzione per il bestiame possono essere scaricate soltanto dagli uffici
 
 aperti al traffico del bestiame. Soltanto le dogane nelle stazioni ferroviarie sono
@@ -2285,9 +2188,7 @@ Apposizione. Modi
 
 goli colli se il genere e lo stato dei carichi o dei colli offrono sufficiente sicurezza.
 Se l’imballaggio o l’ammagliatura non si prestano alla chiusura doganale o sembrano insufficienti, la dogana dispone che siano completati o sostituiti.
-2 Per la chiusura doganale si fa generalmente uso di piombi; ai carri ferroviari si ap-
-
-pongono anche lucchetti invece di piombi. In casi speciali, segnatamente quando si
+2 Per la chiusura doganale si fa generalmente uso di piombi; ai carri ferroviari si appongono anche lucchetti invece di piombi. In casi speciali, segnatamente quando si
 tratta di bevande spiritose o di altri liquidi in fusti, si appongono anche sigilli. La
 dogana fissa il numero dei piombi, dei lucchetti o dei sigilli che devono essere apposti.
 3 Il vettore provvede, a proprie spese, all’ammagliatura necessaria in conformità del
@@ -2295,8 +2196,8 @@ regolamento relativo. Nel traffico stradale e viaggiatori la dogana può essa st
 richiesta, eseguire l’operazione, ma sempre a spese del vettore.
 4 Il vettore deve pure procurare i copertoni e applicarli ai carri scoperti.
 5 Ai carichi e ai colli isolati sotto chiusura doganale è applicata per contrassegno
-un’etichetta officiale.
 
+un’etichetta officiale.
 Art. 76
 
 Indicazione della bolletta di cauzione e tasse
@@ -2305,8 +2206,7 @@ Indicazione della bolletta di cauzione e tasse
 
 piombi, dei lucchetti e dei sigilli apposti.
 2 Per l’apposizione della chiusura o del contrassegno doganale l’ufficio riscuote la
-
-tassa fissata nell’ordinanza sulle tasse85, indicandola nella bolletta di cauzione.
+tassa fissata nell’ordinanza sulle tasse81, indicandola nella bolletta di cauzione.
 
 537
 
@@ -2315,26 +2215,28 @@ con bolletta di cauzione
 
 Art. 77
 1 Il detentore della bolletta deve provvedere a che gl’invii ai quali fu applicata la
-chiusura doganale giungano alla dogana di destinazione coll’ammagliatura e colla
-chiusura intatte.86
 
-84
-85
-86
+chiusura doganale giungano alla dogana di destinazione coll’ammagliatura e colla
+chiusura intatte.82
+80
+81
+82
+
+40
 
 Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
 RS 631.152.1
 Primitivo cpv. 2. Il primitivo cpv. 1 è stato abrogato dal n. I del DCF del 16 dic. 1957
 (RU 1957 1040).
 
-41
-
 631.01
 
-Ordinamento generale
+OLD
 
-2 La persona alla quale la bolletta è rimessa designa la dogana dalla quale l’invio deve essere riesportato. Essa deve quindi accertarsi, sotto sua responsabilità, che l’ufficio prescelto abbia la competenza di procedere allo scarico. Se l’ufficio non ha tale
-competenza, rifiuta lo scarico.87
+2 La persona alla quale la bolletta è rimessa designa la dogana dalla quale l’invio de-
+
+ve essere riesportato. Essa deve quindi accertarsi, sotto sua responsabilità, che l’ufficio prescelto abbia la competenza di procedere allo scarico. Se l’ufficio non ha tale
+competenza, rifiuta lo scarico.83
 
 538
 
@@ -2372,21 +2274,19 @@ e.
 sdaziando la merce in entrata in base a una dichiarazione definitiva o provvisoria (art. 47 e 68).
 
 2 Lo scarico d’una bolletta di cauzione mediante emissione di un’altra bolletta di
-
 cauzione è ammesso soltanto nel caso previsto alla lettera c.
 3 Per ottenere lo scarico, il contribuente deve presentare la merce all’ufficio dogana-
 
 le destinatario entro il termine indicato, produrre la bolletta di cauzione relativa, i
 documenti di scorta e la dichiarazione di scarico. Per quanto riguarda la sostituzione
 di bollette di cauzione smarrite o la giustificazione dell’eventuale presentazione dei
-documenti dopo la scadenza, si richiamano le disposizioni degli articoli 72 e 73
-capoverso 3.
+documenti dopo la scadenza, si richiamano le disposizioni degli articoli 72 e 73 capoverso 3.
 4 Le domande di scaricamento posticipato di una bolletta di cauzione (art. 41 cpv. 2
 
 LD) devono essere presentate per iscritto alla Direzione di circondario delle dogane
 nella cui circoscrizione è stata effettuata la riesportazione. Per comprovare la riesportazione e l’identità della merce dev’essere di regola presentata l’attestazione di
 un’autorità doganale estera. Per lo scarico posticipato è riscossa la tassa fissata nella
-rispettiva ordinanza88.89
+rispettiva ordinanza84.85
 Art. 79
 
 Modo di procedere per lo scarico
@@ -2394,37 +2294,36 @@ Modo di procedere per lo scarico
 1 L’ufficio doganale al quale fu proposto lo scarico esamina la propria competenza e
 
 si assicura che la bolletta di cauzione non è scaduta, non è stata alterata nè alterate
-87
-88
-89
-
-42
+83
+84
+85
 
 Primitivo cpv. 3.
 RS 631.152.1
 Introdotto dal n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973 651).
 
+41
+
 631.01
 
-OLD
+Ordinamento generale
 
 furono le merci in essa descritte e che nè l’imballaggio nè la chiusura doganale, se
 chiusura fu apposta, presentano tracce di manomissione.
 2 La merce può essere visitata d’officio o a richiesta del contribuente. Se si riscontra
+
 una differenza di peso, la nuova operazione di sdoganamento è eseguita in base al
 peso constatato dalla dogana, eccetto che non si possa escludere che la merce fu
 modificata o sostituita durante il trasporto. Se il contribuente contesta l’esattezza del
 dazio esposto nella bolletta, può esigere che la merce sia visitata e sdaziata in base al
 risultato della visita.
-3 Se gli accertamenti non danno luogo a contestazioni e sono ossequiate le condi-
-
-zioni dell’articolo 78, la bolletta di cauzione è scaricata. Il modo di scarico e la data
+3 Se gli accertamenti non danno luogo a contestazioni e sono ossequiate le condizioni dell’articolo 78, la bolletta di cauzione è scaricata. Il modo di scarico e la data
 devono essere indicati.
 4 Se dal nuovo sdoganamento risulta che il dazio non è dovuto o non raggiunge la
+
 somma garantita, la dogana destinataria rimborsa la corrispondente eccedenza del
 deposito in contanti, facendosi dare quietanza sulla bolletta. I titoli depositati e gli
 atti di fideiussione sono restituiti dalla dogana d’entrata in base ad analogo certificato della dogana destinataria sulla bolletta di cauzione.
-
 Art. 80
 
 Procedura in caso di constatate irregolarità
@@ -2434,13 +2333,12 @@ Procedura in caso di constatate irregolarità
 nella bolletta di cauzione, deve rifiutare lo scarico e avvisare l’ufficio d’importazione, salvo che sia provato essere stato il termine officialmente prorogato o provata
 la giustificazione del ritardo (art. 73 cpv. 2 e 3).
 2 Se nella bolletta si riscontrano raschiature o correzioni non approvate, lo scarico
-
 del documento e la nuova operazione doganale sono differiti. L’ufficio doganale
 d’importazione è invitato a riferire. Se le raschiature o le correzioni sono state fatte
 da quell’ufficio, la dogana destinataria ne informa per il tramite di servizio la propria
 Direzione circondariale. Se è giustificata la supposizione che le alterazioni sono
 opera del contribuente, si può procedere per contravvenzione contro quest’ultimo,
-riservate le disposizioni del Codice penale federale del 4 febbraio 185390 relative
+riservate le disposizioni del Codice penale federale del 4 febbraio 185386 relative
 alla falsificazione di atti officiali federali.
 3 Se all’atto di scaricare la cauzione l’invio vincolato alla medesima presenta tracce
 di manomissione nell’imballaggio o nella chiusura doganale, la dogana di destinazione deve eseguire la visita e rifiutare lo scarico fino a tanto che i fatti non siano
@@ -2450,19 +2348,19 @@ invece, dalla verifica del collo risulta che il contenuto è intatto e che la le
 chiusura non ha avuto per effetto di eludere o compromettere il dazio dovuto, la dogana di destinazione si limita a riferirne alla propria Direzione di circondario, la
 quale ha, in tal caso, facoltà di accordare lo scarico della bolletta e può, all’occor-
 
-90
+86
+
+42
 
 [RU III 335, VI 284 art. 5; CS 3 286 art. 342 cpv. 2 n. 3, 4 art. 61, 7 698 art. 69 n. 4 813
-art. 48, 19 250, 28 127 art. 227 cpv. 1 n. 6, 54 799 art. 398 cpv. 2 lett. a]. Ora: le
-disposizioni dell’art. 15 DPA (RS 313.0).
-
-43
+art. 48, 19 250, 28 127 art. 227 cpv. 1 n. 6, 54 799 art. 398 cpv. 2 lett. a].
+Ora: le disposizioni dell’art. 15 DPA (RS 313.0).
 
 631.01
 
-Ordinamento generale
+OLD
 
-renza, infliggere un’ammenda al contribuente. Sono riservate le disposizioni speciali dell’ordinanza sullo sdoganamento degli invii per ferrovia91.
+renza, infliggere un’ammenda al contribuente. Sono riservate le disposizioni speciali dell’ordinanza sullo sdoganamento degli invii per ferrovia87.
 4 Allorchè una merce vincolata a bolletta di cauzione è distrutta, minorata, o dan-
 
 neggiata (avaria) da sinistro o forza maggiore, durante il trasporto, il vettore deve
@@ -2470,7 +2368,7 @@ procurarsi un certificato d’un ufficio doganale o di un’altra autorità fede
 difetto, di una autorità cantonale o comunale del luogo in cui il fatto si è prodotto e
 rimetterlo con la bolletta di cauzione alla dogana che la bolletta ha emesso. L’ufficio
 doganale trasmette gli atti alla propria Direzione di circondario, la quale decide se
-ed in quale misura la bolletta di cauzione può essere scaricata. Sono riservate le disposizioni dell’ordinanza sullo sdoganamento degli invii per ferrovia92 .
+ed in quale misura la bolletta di cauzione può essere scaricata. Sono riservate le disposizioni dell’ordinanza sullo sdoganamento degli invii per ferrovia88.
 
 539
 
@@ -2500,30 +2398,30 @@ spetta provvedere allo scarico completo entro il termine di due anni assegnato.
 4 Se una bolletta di cauzione è scaricata parzialmente, la dogana che procede allo
 
 scarico la restituisce dietro quietanza al detentore, al quale spetta poi provvedere allo
-scarico completo prima della scadenza. È applicabile per analogia l’articolo 73 capoverso 3.93
-91
-92
-93
-
-44
+scarico completo prima della scadenza. È applicabile per analogia l’articolo 73 capoverso 3.89
+87
+88
+89
 
 RS 631.252.1
 RS 631.252.1
 Nuovo testo dell’ultimo periodo giusta il n. 2 del DCF del 25 lug. 1927 (RU 43 297).
 
+43
+
 631.01
 
-OLD
+Ordinamento generale
 
 5 La garanzia prestata all’atto dell’emissione della bolletta di cauzione resta invariata, anche in caso di scarichi parziali, fino a completo scarico della bolletta. Determinando definitivamente l’obbligo di pagare il dazio, è tenuto conto degli scarichi
 parziali qualora la bolletta di cauzione sia presentata all’ufficio doganale emittente
-entro il termine di un anno a contare dalla scadenza del termine di validità.94
+entro il termine di un anno a contare dalla scadenza del termine di validità.90
 
 539.1
 
 Sdoganamento di merci trasportate in oleodotti
 
-Art. 81a95
+Art. 81a91
 1 Le merci che attraversano il confine in oleodotti sono reputate sdoganate con bol-
 
 letta di cauzione a contare dal passaggio del confine sino alla loro riesportazione o
@@ -2547,7 +2445,7 @@ prestare per tutti gli obblighi derivanti da tale genere di sdoganamento;
 
 d.
 
-gli oneri finanziari per le spese particolari dell’Amministrazione delle dogane, calcolate secondo le aliquote dell’ordinanza sulle tasse96,
+gli oneri finanziari per le spese particolari dell’Amministrazione delle dogane, calcolate secondo le aliquote dell’ordinanza sulle tasse92,
 
 saranno fissate nella decisione della Direzione generale delle dogane, mediante la
 quale un oleodotto è dichiarato via doganale (art. 4 cpv. 1 LD).
@@ -2558,7 +2456,7 @@ quale un oleodotto è dichiarato via doganale (art. 4 cpv. 1 LD).
 Traffico di deposito
 Disposizioni comuni
 
-Art. 8297
+Art. 8293
 
 Istituzione e amministrazione
 
@@ -2566,23 +2464,23 @@ Istituzione e amministrazione
 
 federali) a tenore dell’articolo 42 della LD sono autorizzati quando ne sia comprovata la necessità e sia fornita la garanzia che il deposito è aperto a ognuno alle medesime condizioni. In via straordinaria si può rinunziare all’adempimento della seconda premessa qualora esistano circostanze particolari. Circa l’opportunità di isti-
 
-94
-95
-96
-97
+90
+91
+92
+93
+
+44
 
 Introdotto dal n. 2 del DCF del 25 lug. 1927 (RU 43 297). Nuovo testo giusta il n. I
 dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973 651).
 Introdotto dal n. I del DCF del 22 ott. 1965 (RU 1965 917).
 RS 631.152.1
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-
-45
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
 
 631.01
 
-Ordinamento generale
+OLD
 
 tuire dei magazzini di deposito è sentito, se necessario, il parere delle cerchie interessate.
 2 Nell’autorizzazione del Dipartimento delle finanze sono fissate le esigenze poste
@@ -2601,7 +2499,6 @@ zione del dazio in tutti i depositi doganali. Essa sorveglia, apre e chiude le p
 d’entrata e d’uscita, regola la circolazione dei veicoli e stabilisce l’orario d’accesso
 per il pubblico e per gli impiegati del deposito.
 2 Le Direzioni di circondario possono vietare l’accesso ai magazzini alle persone che
-
 non ottemperano alle disposizioni del servizio doganale, si comportano male o sono
 sospette o convinte di contravvenzione doganale. Le persone sospette di contravvenzione doganale possono essere perquisite all’uscire dai magazzini.
 3 Il personale doganale ha facoltà di accedere in ogni tempo, a scopo di controllo, a
@@ -2632,14 +2529,13 @@ Modo di introdurre le merci in deposito
 non sdaziate che debbono esservi introdotte sono trattate con bolletta di cauzione.
 Le merci trattate con carta di passo o con semplice annotazione possono essere dirette su un deposito doganale per lo scarico di questi documenti entro il termine di
 validità prescritto.
-2 Per ottenere l’ammissione in deposito il vettore deve presentare all’ufficio dogana-
+2 Per ottenere l’ammissione in deposito il vettore deve presentare all’ufficio doganale del deposito la merce e, se del caso, il documento relativo allo sdoganamento intermedio. È inoltre tenuto, se richiesto, a prestar garanzia per le tasse. Nel deposito
 
-le del deposito la merce e, se del caso, il documento relativo allo sdoganamento intermedio. È inoltre tenuto, se richiesto, a prestar garanzia per le tasse. Nel deposito
-46
+45
 
 631.01
 
-OLD
+Ordinamento generale
 
 si accettano merci soltanto durante l’orario fissato dalla Direzione generale delle dogane. La domenica e gli altri giorni festivi il magazzino resta chiuso. Soltanto in casi
 urgenti e con il permesso dell’ufficio doganale principale si possono, dietro pagamento di una tassa speciale, ritirare merci fuori dell’orario o in domenica e in altri
@@ -2656,9 +2552,9 @@ Modi d’introduzione in deposito
 1 Le merci non sdaziate che si vogliono introdurre in deposito devono essere presen-
 
 tate dal contribuente all’ufficio doganale del magazzino colla bolletta di sdoganamento intermedio e, se il magazzino è esercito dall’Amministrazione delle dogane,
-nella dichiarazione per l’introduzione in deposito dev’essere indicata anche la
-somma per la quale si desidera assicurare la merce.
+nella dichiarazione per l’introduzione in deposito dev’essere indicata anche la somma per la quale si desidera assicurare la merce.
 2 Se l’ufficio doganale constata che le condizioni alle quali è subordinato lo scarico
+
 del documento doganale relativo allo sdoganamento intermedio (art. 79 e 110) e così
 pure le condizioni relative alla introduzione in deposito (art. 84) sono ossequiate, dà
 corso allo scarico e registra la merce nel giornale di deposito. Il giornale di deposito
@@ -2667,10 +2563,8 @@ deve essere sempre a disposizione degli organi competenti della dogana ed è con
 in buon stato. Gli imballaggi difettosi o danneggiati devono essere riparati, a spese
 del proprietario, prima dell’introduzione in deposito. I colli che giungono a un magazzino di deposito colla chiusura doganale intatta possono, a richiesta del contribuente, essere ammessi in deposito senza visita e colla chiusura doganale se non vi è
 motivo di sospettare che contengano merci la cui accettazione in deposito sia vietata;
-nel certificato e nel giornale di deposito è indicato il modo di chiusura. In questo
-caso la dogana non è obbligata a considerare come esatta l’indicazione del contenuto. Se i colli depositati con chiusura doganale sono destinati alla riesportazione in
-transito, il modo di chiusura dev’essere indicato nella bolletta di cauzione che viene
-rilasciata all’uscire della merce dal deposito.
+nel certificato e nel giornale di deposito è indicato il modo di chiusura. In questo caso la dogana non è obbligata a considerare come esatta l’indicazione del contenuto.
+Se i colli depositati con chiusura doganale sono destinati alla riesportazione in transito, il modo di chiusura dev’essere indicato nella bolletta di cauzione che viene rilasciata all’uscire della merce dal deposito.
 
 Art. 87
 
@@ -2687,11 +2581,11 @@ la merce. È vietato reintrodurre in deposito merci che, esportate allo spirare 
 giacenza non sia oltrepassato. Quattordici giorni prima della scadenza invita l’avente
 diritto a ritirare la merce in tempo utile.
 
-47
+46
 
 631.01
 
-Ordinamento generale
+OLD
 
 4 Se la merce non è ritirata in tempo utile, l’amministrazione del deposito ne informa
 
@@ -2700,11 +2594,9 @@ all’asta pubblica, a norma dell’articolo 45 capoverso 5 della LD. Se è da p
 che il ricavo dell’asta sul luogo del deposito non sarà soddisfacente, si può disporre
 che la merce sia messa all’asta in altro luogo. Dalla somma ricavata si deducono,
 qualora non siano sopportate dall’aggiudicatario, le spese d’incanto; colla somma rimanente si pagano le tasse (dazi, ecc.) nell’ordine previsto nell’articolo 120 della
-LD. Se il ricavo non basta a coprire queste tasse e le eventuali spese d’incanto,
-risponde per la somma mancante la persona alla quale incombe il pagamento del
-dazio (art. 13 LD). Se terze persone rivendicano diritti sulla merce o sul ricavo della
-vendita della medesima, l’eventuale somma residuante, dopo il pagamento delle
-tasse e delle spese d’incanto, è rimessa in deposito all’autorità giudiziaria.
+LD. Se il ricavo non basta a coprire queste tasse e le eventuali spese d’incanto, risponde per la somma mancante la persona alla quale incombe il pagamento del dazio
+(art. 13 LD). Se terze persone rivendicano diritti sulla merce o sul ricavo della vendita della medesima, l’eventuale somma residuante, dopo il pagamento delle tasse e
+delle spese d’incanto, è rimessa in deposito all’autorità giudiziaria.
 Art. 88
 
 Certificato di deposito
@@ -2712,14 +2604,16 @@ Certificato di deposito
 1 Al depositante è rilasciato un certificato di deposito in base alla dichiarazione rela-
 
 tiva. Il certificato è intestato al nome del depositante o alla sua ditta; il termine massimo di giacenza e la somma per la quale la merce è assicurata vi sono indicati.
-2 La persona alla quale il certificato di deposito è intestato si considera dall’amministrazione delle dogane e dall’amministrazione del magazzino di deposito come autorizzata a disporre della merce e in pari tempo come soggetta all’obbligo doganale.
+2 La persona alla quale il certificato di deposito è intestato si considera dall’ammini-
+
+strazione delle dogane e dall’amministrazione del magazzino di deposito come autorizzata a disporre della merce e in pari tempo come soggetta all’obbligo doganale.
 3 La cessione o la girata di un certificato di deposito, conformemente all’articolo 44
 capoverso 2 della LD, conferisce al nuovo detentore il diritto a disporre della merce
 appena il trasferimento è stato notificato per iscritto all’ufficio doganale del magazzino di deposito. Il nuovo detentore risponde, unitamente al depositante primitivo,
 dell’adempimento degli obblighi verso la dogana e del pagamento delle tasse di deposito. Del trasferimento è presa nota nel giornale di deposito.
 4 I certificati di deposito smarriti possono essere annullati conformemente alle vi-
 
-genti disposizioni del Codice delle obbligazioni98. Avvenuto l’annullamento nella
+genti disposizioni del Codice delle obbligazioni94. Avvenuto l’annullamento nella
 debita forma, si rilascia un nuovo certificato di deposito e se ne prende nota nel
 giornale. Per il nuovo documento è riscossa una tassa. Non è lecito disporre della
 merce prima che siano compiute queste formalità.
@@ -2730,26 +2624,22 @@ Trattamento delle merci depositate
 1 Di regola, non è lecito manipolare nè lavorare le merci depositate oltre lo stretto
 
 necessario per la loro conservazione. La Direzione generale delle dogane può ammettere eccezioni, ove le circostanze lo giustifichino.
-2 Sotto sorveglianza della dogana è lecito prelevare dei campioni della merce deposi-
+2 Sotto sorveglianza della dogana è lecito prelevare dei campioni della merce depositata.95
 
-tata.99
-
-98
-99
-
-48
+94
+95
 
 RS 220
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+
+47
 
 631.01
 
-OLD
+Ordinamento generale
 
-3 I singoli colli possono essere frazionati soltanto in presenza del personale dogana-
-
-le. Non è lecito frazionarli in quantità inferiori a cinque chilogrammi.
+3 I singoli colli possono essere frazionati soltanto in presenza del personale doganale. Non è lecito frazionarli in quantità inferiori a cinque chilogrammi.
 4 Il raggruppare più colli, legandoli o avvolgendoli in tela da imballaggio, è am-
 
 messo; ma l’imballaggio originale non dev’essere alterato. Il raggruppamento in altro modo non è permesso. È in facoltà della Direzione generale di emanare, tenendo
@@ -2769,11 +2659,11 @@ condurla all’interessato a sue spese e rischio nel caso che l’invito non fos
 Qualora l’interessato fosse assente o comunque irreperibile o rifiutasse la merce, si
 procederà all’incanto in conformità dell’articolo 87.
 2 Se la merce perisce per sinistro o forza maggiore, l’amministrazione del deposito
+
 stende verbale coll’assistenza degli organi doganali. Copia del verbale è rimessa all’avente diritto con invito a mandare il certificato di deposito per lo scarico all’ufficio doganale del magazzino. Se all’invito non è dato seguito, la dogana prende
 nota d’officio dello scarico nel giornale di deposito. In ogni caso la dogana stabilisce
 la somma dovuta per le tasse di deposito, del qual credito essa può coprirsi con
 l’eventuale garanzia prestata.
-
 Art. 91
 
 Uscita dal deposito
@@ -2791,23 +2681,23 @@ Art. 92
 
 Inventario delle merci in giacenza
 
-Almeno due volte all’anno l’ufficio doganale erige l’inventario delle merci depositate nei magazzini di deposito federali, assicurandosi che le partite esistenti in magazzino corrispondono effettivamente alle registrazioni e verificando lo stato della
+Almeno due volte all’anno l’ufficio doganale erige l’inventario delle merci depositate nei magazzini di deposito federali, assicurandosi che le partite esistenti in magazzino corrispondono effettivamente alle registrazioni e verificando lo stato della mer-
 
-49
+48
 
 631.01
 
-Ordinamento generale
+OLD
 
-merce. Queste operazioni devono essere fatte ogni qualvolta si cambia il funzionario
-al quale incombe la sorveglianza del deposito.
+ce. Queste operazioni devono essere fatte ogni qualvolta si cambia il funzionario al
+quale incombe la sorveglianza del deposito.
 Art. 93
 
 Depositi privati nei magazzini di deposito federali
 
-1 Nei magazzini di deposito federali la dogana può consentire l’istituzione di de-
+1 Nei magazzini di deposito federali la dogana può consentire l’istituzione di depo-
 
-positi privati in locali suscettibili di chiusura (cabine, cantine e simili). La Direzione
+siti privati in locali suscettibili di chiusura (cabine, cantine e simili). La Direzione
 generale stabilisce le condizioni per l’uso delle cabine e fissa anche la pigione per le
 cabine affittate nei magazzini di deposito federali eserciti dall’Amministrazione
 delle dogane. Ai magazzini di deposito federali eserciti dalle ferrovie, dai Comuni,
@@ -2832,8 +2722,8 @@ sono applicabili per analogia le prescrizioni degli articoli 86, 90 e 91 relativ
 cio, in quanto non risultino già dalle bollette relative allo sdoganamento intermedio
 o dai documenti di scorta.
 3 La dogana non visita le merci presentate pel deposito nè controlla quelle giacenti
-se non per ragioni di polizia doganale.
 
+se non per ragioni di polizia doganale.
 Art. 95
 
 Termine di giacenza
@@ -2853,19 +2743,19 @@ ballaggio.
 2 È pure lecito esaminare, analizzare, dividere, cernere e mescolare la merce, nonchè
 
 prelevarne dei campioni. Rimangono tuttavia riservate le disposizioni dell’articolo
-97 qui appresso.100
-100
+97 qui appresso.96
+96
 
-50
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
 
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
+49
 
 631.01
 
-OLD
-
 Art. 97
+
+Ordinamento generale
 
 Manipolazione e lavorazione
 
@@ -2873,22 +2763,18 @@ Manipolazione e lavorazione
 
 o il loro stato in relazione alla classificazione nella tariffa doganale può essere eseguita senza esplicita autorizzazione della Direzione generale delle dogane. Le domande per ottenere tale autorizzazione devono essere presentate alla Direzione di
 circondario, scortate dai documenti giustificativi.
-2 Vietate sono le manipolazioni e la lavorazione per effetto delle quali la merce sa-
-
-rebbe assoggettata a un dazio inferiore a quello che sarebbe stato applicabile nel
+2 Vietate sono le manipolazioni e la lavorazione per effetto delle quali la merce sarebbe assoggettata a un dazio inferiore a quello che sarebbe stato applicabile nel
 momento in cui fu introdotta in deposito; vietate sono pure le manipolazioni che
 possono deteriorare le altre merci o metterle in pericolo.
-3 Questa restrizione non riguarda le merci delle quali sia provata la futura riesporta-
-
-zione in transito. Per queste merci quindi sono permesse – riservate certe misure di
+3 Questa restrizione non riguarda le merci delle quali sia provata la futura riesportazione in transito. Per queste merci quindi sono permesse – riservate certe misure di
 controllo prescritte dalla Direzione generale delle dogane – le manipolazioni commerciali usuali, anche se ne consegue una modificazione della loro classificazione
 nella tariffa doganale.
 4 Non è ammessa entro l’area del distretto franco la lavorazione che abbia per iscopo
+
 di trasformare le materie prime e i prodotti di prima fabbricazione depositati in prodotti semilavorati o finiti. La Direzione generale delle dogane ha tuttavia facoltà di
 accordare eccezioni in via generale o di volta in volta quando si tratti di fabbricare e
 riparare materiale da imballaggio per l’uso proprio del depositante.
 5 Impianti industriali per il perfezionamento delle merci sono ammessi nel distretto
-
 franco solo col consenso del Dipartimento federale delle finanze. Nel decidere, questa autorità si informa ai criteri che servono di base per la concessione del traffico di
 perfezionamento attivo.
 
@@ -2898,29 +2784,27 @@ perfezionamento attivo.
 Immissione di merci in magazzini di deposito privati
 Ammissione
 
-Art. 98101
+Art. 9897
 1 La Direzione generale delle dogane designa in una lista delle merci in deposito pri-
 
-vato102 le categorie di merci del commercio all’ingrosso che in conformità dell’articolo 42 capoverso 2 della LD possono essere depositate in magazzini privati. La lista indicherà le quantità minime che possono essere immesse e asportate.
-2 Le domande intese ad ottenere che certe categorie di merci siano comprese nella
-
-lista, nonché le domande d’immissione di merci in magazzini di deposito privati,
-presentate in singoli casi, devono essere sottoposte per iscritto alla Direzione generale delle dogane.
+vato98 le categorie di merci del commercio all’ingrosso che in conformità dell’articolo 42 capoverso 2 della LD possono essere depositate in magazzini privati. La lista indicherà le quantità minime che possono essere immesse e asportate.
+2 Le domande intese ad ottenere che certe categorie di merci siano comprese nella lista, nonché le domande d’immissione di merci in magazzini di deposito privati, presentate in singoli casi, devono essere sottoposte per iscritto alla Direzione generale
+delle dogane.
 3 Per il deposito privato nei magazzini di deposito federali è applicabile l’articolo 93.
+97
+98
 
-101
+50
 
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-102 RS 631.243.11
-
-51
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+RS 631.243.11
 
 631.01
 
-552
+OLD
 
-Ordinamento generale
+552
 
 Termine di giacenza
 
@@ -2943,9 +2827,7 @@ principali.
 2 Per lo sdoganamento definitivo fa stato il peso determinato al momento in cui la
 
 merce è introdotta in deposito (art. 46 cpv. 2 LD).
-3 È in facoltà della Direzione generale delle dogane di apportare le opportune restri-
-
-zioni al trattamento con bolletta di cauzione per merci in deposito privato quando
+3 È in facoltà della Direzione generale delle dogane di apportare le opportune restrizioni al trattamento con bolletta di cauzione per merci in deposito privato quando
 tale modo di sdoganamento dia luogo ad abusi o comprometta il pagamento del
 dazio.
 
@@ -2969,33 +2851,26 @@ peso medio dei pani, dei sacchi, ecc.
 denza e quindi dirette su un’altra dogana merci destinate a deposito privato, la dogana di destinazione ha facoltà di emettere, a richiesta, bollette di cauzione a lunga
 scadenza sia per l’intiero invio, sia per una parte, a condizione tuttavia che la domanda venga presentata prima della scadenza del termine indicato nella prima bolletta.
 
-52
+51
 
 631.01
 
-OLD
+Ordinamento generale
 
-4 Non è lecito sostituire con dupli le bollette di cauzione per merci in deposito pri-
-
-vato. Non è neppure lecito sostituire, in base all’articolo 72, le bollette di cauzione
+4 Non è lecito sostituire con dupli le bollette di cauzione per merci in deposito privato. Non è neppure lecito sostituire, in base all’articolo 72, le bollette di cauzione
 smarrite. Tuttavia, qualora siano allibrate o incassate in via d’esecuzione le somme
 garantite, si può tener conto degli scarichi parziali già eseguiti sulla bolletta di cauzione in conformità dell’articolo 81, a condizione però che sia fornita in tempo utile
 la prova della riesportazione dei quantitativi corrispondenti.
 5 Del resto, le disposizioni degli articoli 69 a 81 si applicano pure alle bollette di
-
 cauzione per merci in deposito privato.
 
 555
 
-Conto corrente103
+Conto corrente99
 
 Art. 102
-1 Lo sdoganamento di merci in deposito privato mediante registrazione in conto cor-
-
-rente è subordinato all’autorizzazione della Direzione generale delle dogane.104
-2 Le condizioni per l’apertura e la tenuta di questi conti correnti come pure gli obbli-
-
-ghi dei correntisti sono fissati di volta in volta secondo l’importanza del traffico e il
+1 Lo sdoganamento di merci in deposito privato mediante registrazione in conto corrente è subordinato all’autorizzazione della Direzione generale delle dogane.100
+2 Le condizioni per l’apertura e la tenuta di questi conti correnti come pure gli obblighi dei correntisti sono fissati di volta in volta secondo l’importanza del traffico e il
 genere della merce. La concessione può essere ritirata in ogni tempo in caso d’abuso
 o se altre ragioni lo giustificassero.
 
@@ -3007,81 +2882,846 @@ Oggetto
 
 Art. 103
 1 Le merci nominate negli articoli 15 e 17 della LD possono essere trattate con carta
+di passo all’importazione o all’esportazione se hanno i requisiti richiesti dagli articoli 31 a 36 e 39 e quelli indicati nelle tabelle annesse.
+2 Sono riservate, per lo sdoganamento con carta di passo nel traffico di perfezionamento, le prescrizioni speciali relative.
 
-di passo all’importazione o all’esportazione se hanno i requisiti richiesti dagli
-articoli 31 a 36 e 39 e quelli indicati nelle tabelle annesse.
-2 Sono riservate, per lo sdoganamento con carta di passo nel traffico di perfeziona-
+99
 
-mento, le prescrizioni speciali relative.
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+100 Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
+
+52
+
+631.01
+
+OLD
 
 562
 
 Competenze
 
-Art. 104105
+Art. 104101
 1 La competenza di concedere il trattamento con carta di passo è determinata nelle
 
 tabelle A e B qui appresso. Gli uffici doganali possono accordare permessi soltanto
-
-103
-
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-104 Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-105 Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
-
-53
-
-631.01
-
-Ordinamento generale
-
 laddove abbiano facoltà di procedere al trattamento con carta di passo secondo l’articolo 44.
 2 L’ufficio che accorda il permesso e l’ufficio doganale che procede allo sdoganamento possono prescrivere la riesportazione o la reimportazione della merce da un
 determinato ufficio doganale.
 
+101
+
+Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
+
+53
+
+Veicoli ferroviari e loro
+accessori
+
+Attacchi e veicoli, animali da
+soma e da sella
+
+4.
+
+5.
+
 54
+
+RS 631.253.1
+RS 631.252.1
+
+Furgoni e cassoni per il
+trasporto di masserizie
+
+3.
+
+102
+103
+
+Biciclette, motociclette e automobili
+
+2.
+
+Mezzi di trasporto
+
+Natanti
+
+1.
+
+I.
+
+Oggetto del trattamento con carta di passo
+
+Tabella A. Importazione temporanea
+
+Traffico con carta di passo
 
 OLD
 
+31
+
+31
+
+31
+
+31
+
+31
+
+OLD
+art.
+
+Secondo l’ordinanza sullo
+sdoganamento degli invii per
+ferrovia103
+
+Il trattamento doganale delle biciclette, motociclette ed automobili, nel traffico viaggiatori e
+di confine, è disciplinato da un
+regolamento speciale
+
+Secondo l’ordinanza sul
+trattamento doganale degli
+invii per via d’acqua102
+
+Competenza e osservazioni
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Ufficio
+competente
+
+richiesta
+
+richiesta
+
+richiesta
+
+richiesta
+
+Secondo la durata probabile
+dell’uso
+
+Secondo la reciprocità accordata dallo Stato di provenienza
+
+Secondo la durata probabile
+dell’uso o secondo il genere
+del certificato doganale
+speciale
+
+Secondo la durata probabile
+dell’uso e secondo il genere
+del certificato doganale
+speciale
+
+Reciprocità
+Termine (art. 109)
+dello Stato di provenienza
+
 631.01
+
+RS 631.254.1
+
+Macchine, apparecchi e
+strumenti per esperimenti
+
+3.
+
+104
+
+–
+
+2.
+
+Altre merci per uso temporaneo
+
+Modelli da fonderia
+
+V.
+
+1.
+
+–
+
+Bestiame da pascolo estero
+
+2.
+
+IV.
+
+Animali, macchine agricole,
+attrezzi e altri oggetti per la
+coltivazione di fondi situati
+nella zona economica limitrofa
+svizzera
+
+Traffico rurale di confine
+
+III.
+
+1.
+
+Recipienti e imballaggi da
+riempire o da vuotare
+
+Aeromobili
+
+II.
+
+6.
+
+Oggetto del trattamento con carta di passo
+
+OLD
+
+36
+
+–
+
+36
+
+–
+
+34
+
+34
+
+33
+
+31
+
+OLD
+art.
+
+La prova dell’uso di tali merci
+dev’essere fornita mediante la
+presentazione di corrispondenze o in altro modo.
+
+–
+
+–
+
+Pascolo giornaliero
+
+Secondo l’ordinanza doganale
+sulla navigazione aerea104
+
+Competenza e osservazioni
+
+Gli uffici
+doganali
+
+–
+
+Gli uffici
+doganali
+
+–
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Ufficio
+competente
+
+non
+richiesta
+
+–
+
+non
+richiesta
+
+–
+
+non
+richiesta
+
+non
+richiesta
+
+non
+richiesta
+
+richiesta
+
+Secondo la durata probabile
+degli esperimenti
+
+–
+
+1 anno
+
+–
+
+Secondo la durata probabile
+del pascolo
+
+Secondo la durata probabile
+dell’uso
 
 55
 
+Secondo il tempo prevedibile
+di permanenza in Svizzera
+
+Reciprocità
+Termine (art. 109)
+dello Stato di provenienza
+
 631.01
+
+Oggetti per esposizioni pubbliche
+
+5.
 
 56
 
-Ordinamento generale
+Materiali per la prova di macchine di fabbricazione svizzera
+
+4.
+
+Oggetto del trattamento con carta di passo
 
 OLD
 
+36
+
+36
+
+OLD
+art.
+
+Sono considerate «pubbliche»
+le esposizioni stabilite da enti
+di diritto pubblico o da istituzioni di utilità pubblica che
+non perseguono uno scopo di
+lucro. L’uso cui gli oggetti saranno destinati deve ordinariamente essere provato mediante un certificato della direzione dell’esposizione. Le
+merci importate per la mostra
+in negozi (di oggetti d’arte,
+bazar, ecc.) sono trattate come
+merci per la vendita incerta o
+come campioni soggetti al
+dazio
+
+La prova dell’uso dev’essere
+fornita mediante la presentazione di corrispondenze o in
+altro modo
+
+Le macchine, gli apparecchi e
+gli strumenti che il destinatario
+sottopone a prova in previsione di acquisto sono compresi nelle «merci per la
+vendita incerta»
+
+Competenza e osservazioni
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Ufficio
+competente
+
+non
+richiesta
+
+non
+richiesta
+
+Fino a 1 mese dopo la chiusura
+dell’esposizione
+
+Secondo la durata probabile
+delle prove
+
+Reciprocità
+Termine (art. 109)
+dello Stato di provenienza
+
 631.01
+
+Oggetti pubblicitari per la mostra in vetrine e simili
+
+Merci per la vendita incerta
+
+Campioni di merci soggetti a
+dazio
+
+6.
+
+7.
+
+8.
+
+Oggetto del trattamento con carta di passo
+
+OLD
+
+36
+
+36
+
+36
+
+OLD
+art.
+
+A condizione che i campioni:
+– concernano merci che
+devono essere importate
+dall’estero;
+– siano usati nella mostra e
+per raccogliere ordinazioni
+(anche da parte di persone
+domiciliate in Svizzera),
+– non siano destinati alla
+vendita
+
+A condizione che la merce:
+– non sia importata in esecuzione di un contratto di
+vendita già conchiuso,
+– all’atto dell’importazione
+non sia proprietà di una persona domiciliata in Svizzera
+
+A condizione che la merce:
+– non diventi inservibile per
+effetto dell’uso e sia
+riesportata intatta,
+– sia messa gratuitamente a
+disposizione dal proprietario per far conoscere sè e
+il suo prodotto in Svizzera
+
+Competenza e osservazioni
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Ufficio
+competente
+
+non
+richiesta
+
+non
+richiesta
+
+non
+richiesta
 
 57
 
+Secondo la durata probabile di
+permanenza in Svizzera
+
+Secondo la durata probabile di
+permanenza in Svizzera
+
+Secondo la durata probabile
+della mostra
+
+Reciprocità
+Termine (art. 109)
+dello Stato di provenienza
+
 631.01
+
+–
+36
+
+12. –
+
+13. Costumi teatrali e decorazioni
+per teatro
 
 58
 
-Ordinamento generale
+–
+
+11. –
+
+36
+
+36
+
+Bestiame per l’alpeggio e lo
+svernamento
+
+OLD
+art.
+
+10. Cavalli da corsa e da concorso
+
+9.
+
+Oggetto del trattamento con carta di passo
 
 OLD
 
+Alla condizione:
+– che il materiale sia importato temporaneamente da
+gruppi d’artisti esteri, da società teatrali estere, ecc. per
+le loro rappresentazioni o
+– che sia preso a prestito o a
+nolo direttamente all’estero
+da persone o società siffatte,
+domiciliate in Svizzera, per
+
+–
+
+–
+
+A condizione che:
+– i cavalli siano importati
+temporaneamente per partecipare a determinate corse e
+concorsi di salto,
+– l’importazione avvenga, il
+piú presto, un mese avanti la
+prima manifestazione alla
+quale i cavalli devono partecipare
+
+Secondo le prescrizioni speciali stabilite dal Dipartimento
+federale delle finanze
+
+Competenza e osservazioni
+
+non
+richiesta
+
+Gli uffici
+doganali
+
+–
+
+–
+non
+richiesta
+
+–
+
+–
+Secondo la durata probabile
+dell’uso
+
+–
+
+–
+
+Fino a 7 giorni dopo l’ultima
+prova prevista ma, il piú tardi,
+fino a sei mesi dopo
+l’importazione
+
+Secondo le prescrizioni
+stabilite dal Dipartimento
+federale delle finanze
+
+Reciprocità
+Termine (art. 109)
+dello Stato di provenienza
+
+Gli uffici
+non
+doganali
+richiesta
+nell’ambito
+delle loro
+competenze di
+sdoganamento
+
+Gli uffici
+doganali
+
+Ufficio
+competente
+
 631.01
 
+39
+cpv. 5
+
+–
+39
+
+VII. Traffico di confine di riparazione e di perfezionamento
+
+VIII. Casi diversi da quelli menzionati qui sopra
+1. –
+2. Traffico di perfezionamento
+
+39
+
+36
+
+16. Clichés per la stampa
+
+Traffico di riparazione
+
+36
+
+15. Filmi da copiare
+
+VI.
+
+36
+
+OLD
+art.
+
+14. Filmi e diapositive da proiezione
+
+Oggetto del trattamento con carta di passo
+
+OLD
+
+–
+
+A condizione che si tratti di
+clichés a prestito importati
+temporaneamente per la riproduzione di stampati destinati
+all’estero
+
+A condizione che la proiezione
+non sia fatta a scopo lucrativo
+
+le loro rappresentazioni e
+non possa essere ottenuto a
+prestito o a nolo, in Svizzera, al momento della manifestazione
+
+Competenza e osservazioni
+
+non
+richiesta
+
+non
+richiesta
+
+non
+richiesta
+
+non
+richiesta
+
+non
+richiesta
+
 59
+
+–
+Secondo la durata probabile
+del lavoro di perfezionamento
+
+Secondo la durata probabile
+del lavoro
+
+Secondo la durata probabile
+del lavoro di riparazione
+
+Secondo la durata probabile
+dei lavori di stampa
+
+Secondo la durata probabile
+dei lavori di copiatura
+
+Secondo la durata probabile
+delle proiezioni
+
+Reciprocità
+Termine (art. 109)
+dello Stato di provenienza
+
+–
+–
+La Direzione non
+generale delle richiesta
+dogane. Per
+piccole
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Ufficio
+competente
 
 631.01
 
 60
 
-Ordinamento generale
+3.
+
+Altri traffici con carta di passo
+
+Oggetto del trattamento con carta di passo
 
 OLD
 
+36
+
+OLD
+art.
+
+Competenza e osservazioni
+
+Secondo la durata probabile
+dell’impiego
+
+Reciprocità
+Termine (art. 109)
+dello Stato di provenienza
+
+La Direzione Secondo le
+generale delle circostanze
+dogane.
+Nel traffico
+viaggiatori e di
+confine, per
+piccoli oggetti
+isolati destinati
+all’uso personale: gli uffici
+doganali
+
+quantità di
+merci isolate:
+le direzioni di
+circondario
+delle dogane
+
+Ufficio
+competente
+
 631.01
+
+Biciclette, motociclette e automobili
+
+Furgoni e cassoni per il trasporto
+di masserizie
+
+Veicoli ferroviari e loro accessori
+
+Attacchi e veicoli, animali da soma
+e da sella
+
+Aeromobili
+
+RS 631.252.1
+RS 631.254.1
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+105
+106
+
+Mezzi di trasporto
+
+Natanti
+
+1.
+
+I.
+
+Oggetto del trattamento con carta di passo
+
+Tabella B. Esportazione temporanea
+
+Traffico con carta di passo
+
+OLD
+
+32
+
+32
+
+32
+
+32
+
+32
+
+32
+
+OLD
+art.
+
+Secondo l’ordinanza doganale
+sulla navigazione aerea106
+
+Secondo l’ordinanza sullo sdoganamento degli invii per ferrovia105
+
+Il trattamento doganale delle biciclette, delle motociclette e delle
+automobili, nel traffico dei viaggiatori e di confine, è disciplinato
+da un regolamento speciale
+
+Competenza e osservazioni
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Ufficio competente
+
+Secondo la durata probabile
+dell’uso
+
+1 anno
+
+1 anno o secondo il genere del
+certificato doganale speciale
+
+1 anno o secondo il genere del
+certificato doganale speciale
+
+Termine (art. 109)
 
 61
 
@@ -3089,55 +3729,418 @@ OLD
 
 62
 
-Ordinamento generale
+Materiale da impresari
+
+2.
+
+Altre merci per uso temporaneo
+
+Modelli da fonderia
+
+V.
+
+1.
+
+Traffico attraverso territorio estero
+
+Bestiame svizzero da pascolo
+
+2.
+
+IV.
+
+Animali, macchine e attrezzi agricoli e altri oggetti per la coltivazione di fondi situati nella zona
+economica limitrofa estera
+
+1.
+
+36
+
+36
+
+35
+
+24
+
+24
+
+–
+
+II.
+III.
+
+–
+Traffico rurale di confine
+
+OLD
+art.
+
+Oggetto del trattamento con carta di passo
 
 OLD
 
+Sono comprese le macchine, il
+materiale mobile e gli attrezzi destinati all’esecuzione di costruzioni all’estero. Sono esclusi dal
+trattamento con carta di passo i
+materiali impiegati nella costruzione
+
+I modelli lignei da fonderia devono, all’uscita, essere contrassegnati
+dall’ufficio doganale.
+All’importazione essi sono ammessi in franchigia di dazio sul
+fondamento di siffatti contrassegni
+
+Pascolo giornaliero
+
+–
+
+Competenza e osservazioni
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+–
+
+Ufficio competente
+
+1 anno
+
+1 anno
+
+Secondo il genere del certificato
+doganale
+
+Secondo la durata probabile del
+pascolo
+
+1 anno
+
+–
+
+Termine (art. 109)
+
 631.01
+
+Oggetti per esposizioni pubbliche
+
+Oggetti pubblicitari per la mostra
+in vetrine e simili
+
+Merci per la vendita incerta
+
+Campioni di merci soggetti al dazio
+
+Bestiame per l’alpeggio e lo svernamento
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+36
+36
+
+11. Oggetti per spettacoli ambulanti
+
+36
+
+36
+
+36
+
+36
+
+36
+
+36
+
+36
+
+OLD
+art.
+
+10. Cavalli da corsa e da concorso
+
+4.
+
+Macchine, apparecchi e strumenti
+per esperimenti
+Materiale per la prova di macchine
+di fabbricazione estera
+
+3.
+
+Oggetto del trattamento con carta di passo
+
+OLD
+
+Secondo le prescrizioni speciali
+stabilite dal Dipartimento federale
+delle finanze
+
+I materiali che, dopo la reimportazione, non sono destinati ad essere
+conservati come modelli o a essere
+distrutti ma sono immessi nel consumo, sono esclusi dal trattamento
+con carta di passo
+
+Competenza e osservazioni
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+Gli uffici
+doganali
+
+Ufficio competente
+
+1 anno
+
+1 anno
 
 63
 
+Secondo le prescrizioni stabilite
+dal Dipartimento federale delle finanze
+
+1 anno
+
+1 anno
+
+1 anno
+
+1 anno
+
+Secondo la durata probabile della
+prova
+
+1 anno
+
+Termine (art. 109)
+
 631.01
+
+–
+36
+
+15. –
+
+16. Clichés per stampati
 
 64
 
-Ordinamento generale
+1.
+
+Traffico di riparazione
+
+VIII. Altri casi non menzionati qui
+sopra
+
+VII. Traffico di confine di riparazione
+e di perfezionamento
+
+39
+
+39
+cpv. 5
+
+39
+
+36
+
+14. Filmi e diapositive da proiezione
+
+Traffico di riparazione
+
+36
+
+13. Costumi teatrali e decorazioni per
+teatro
+
+VI.
+
+36
+
+OLD
+art.
+
+12. Materiale per sale di festa
+
+Oggetto del trattamento con carta di passo
 
 OLD
 
+A condizione:
+– che la merce sia di origine
+estera e possa essere correttamente riparata soltanto dal
+fornitore estero o
+– che il traffico di riparazione sia
+previsto da accordo internazionale
+
+–
+
+Competenza e osservazioni
+
+La Direzione
+generale delle
+dogane
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+
+–
+
+Gli uffici
+doganali
+
+Gli uffici
+doganali
+Gli uffici
+doganali
+
+Ufficio competente
+
+Secondo la durata probabile del
+lavoro di riparazione
+
+Secondo la durata probabile del
+lavoro
+
+Secondo la durata probabile del
+lavoro di riparazione
+
+1 anno
+
+–
+
+1 anno
+
+1 anno
+
+1 anno
+
+Termine (art. 109)
+
 631.01
+
+Traffico di perfezionamento
+
+Altro traffico con carta di passo
+
+2.
+
+3.
+
+Oggetto del trattamento con carta di passo
+
+OLD
+
+39
+
+39
+
+OLD
+art.
+
+Competenza e osservazioni
+
+Termine (art. 109)
+
+Le Direzioni
+Secondo la durata probabile
+di circondario
+dell’impiego
+delle dogane.
+Nel traffico viaggiatori e nel traffico di confine,
+per piccoli oggetti isolati destinati all’uso, personale: gli uffici
+doganali
+
+La Direzione
+Secondo la durata probabile del
+generale delle
+lavoro di perfezionamento
+dogane.
+Per piccole
+quantità di merci
+isolate: le Direzioni di circondario delle
+dogane
+
+Ufficio competente
 
 65
 
 631.01
 
-66
-
-Ordinamento generale
-
 631.01
 
-OLD
+Ordinamento generale
 
 563
 
 Modo di procedere allo sdoganamento
 
-Art. 105 Proposta di sdoganamento
+Art. 105
+
+Proposta di sdoganamento
+
 1 Per le merci delle quali si chiede il trattamento con carta di passo (art. 47 LD) si
 
 presenta alla dogana una dichiarazione su modulo speciale (art. 47).
 2 In pari tempo si deve indicare il modo come si intende garantire l’importo del da-
 
 zio.
-3 Se si tratta di merci uscenti dalla libera circolazione e per le quali, ai fini del-
-
-l’esportazione temporanea, è chiesto il trattamento con carta di passo presso un magazzino di deposito, un ufficio interno oppure un ufficio di confine che non sia
+3 Se si tratta di merci uscenti dalla libera circolazione e per le quali, ai fini dell’esportazione temporanea, è chiesto il trattamento con carta di passo presso un magazzino di deposito, un ufficio interno oppure un ufficio di confine che non sia
 quello d’uscita, il richiedente deve presentare la dichiarazione doganale in due
 esemplari. Un esemplare è poi presentato all’ufficio d’uscita per far constatare
 l’esportazione.
-Art. 106 Identificazione
+
+Art. 106
+
+Identificazione
+
 1 Lo sdoganamento con carta di passo non è, di regola, ammesso se non per le merci
+
 la cui identità può essere controllata e stabilita senza gravi difficoltà, conformemente
 alle disposizioni che seguono. Le merci provenienti dall’estero che non rispondono
 a queste condizioni sono sdaziate o respinte.
@@ -3146,33 +4149,33 @@ identificare la merce.
 3 Affinchè l’identità sia riconosciuta al ritorno, gli oggetti vengono di regola, contrassegnati, a giudizio della dogana, con bolli, piombi, sigilli, ecc.; gli oggetti minuti, come gli articoli di gioielleria, sono fissati in fila con fili o cordicelle su cartoni
 o sul fondo dei compartimenti del campionario e si suggellano i capi dei fili o cordicelle, così che nessun oggetto possa essere levato senza rompere o ledere il sigillo.
 4 Qualora i contrassegni di riconoscimento non possano essere applicati nel modo
-
 sopra descritto o vi si oppongano troppe difficoltà, sono ammessi la descrizione
 esatta di ogni singolo oggetto, il prelevamento di campioni, l’annotazione del numero, del peso, delle marche e numeri di fabbrica, ecc. Per il bestiame basta l’indicazione della specie, del numero dei capi, del colore e dei segni particolari.
 5 Per le merci del traffico di mercato, per le merci recate da merciai ambulanti e per i
-
-campioni è obbligatorio l’elenco particolareggiato; e devono esservi indicati il genere e i segni distintivi che permettano l’identificazione di ogni articolo. La dogana
-verifica ogni oggetto in base a tale elenco in calce al quale appone il proprio benestare. Se l’elenco si compone di più fogli, questi si devono numerare in lettere progressivamente e quindi riunire con un filo i cui capi sono poi suggellati col sigillo
+campioni è obbligatorio l’elenco particolareggiato; e devono esservi indicati il genere e i segni distintivi che permettano l’identificazione di ogni articolo. La dogana verifica ogni oggetto in base a tale elenco in calce al quale appone il proprio benestare.
+Se l’elenco si compone di più fogli, questi si devono numerare in lettere progressivamente e quindi riunire con un filo i cui capi sono poi suggellati col sigillo
 officiale, in modo che nessun foglio possa essere tolto senza spezzare o ledere il filo
 o il sigillo. Nell’elenco devono essere sempre partitamente designati gli oggetti contrassegnati singolarmente e gli oggetti contrassegnati collettivamente (su cartoni, sul
 fondo dei compartimenti, ecc.).
 
-67
+66
 
 631.01
 
-Ordinamento generale
+OLD
 
 6 Il modo adottato pel contrassegno è indicato tanto sulla dichiarazione che sulla
 
 carta di passo e, all’occorrenza, anche sul permesso per lo sdoganamento con carta
 di pasto. Se una distinta è unita alla carta di passo, i diversi contrassegni apposti agli
-oggetti vi devono essere indicati. In calce alla distinta l’ufficio applica il bollo
-doganale.
+oggetti vi devono essere indicati. In calce alla distinta l’ufficio applica il bollo doganale.
 7 Il contribuente è tenuto a coadiuvare, secondo le loro istruzioni, gli organi doga-
 
-nali nelle operazioni necessarie per identificare più tardi la merce. La dogana riscuote per queste operazioni le tasse stabilite nell’ordinanza sulle tasse106.
-Art. 107 Sdoganamento
+nali nelle operazioni necessarie per identificare più tardi la merce. La dogana riscuote per queste operazioni le tasse stabilite nell’ordinanza sulle tasse107.
+Art. 107
+
+Sdoganamento
+
 1 Esaminata e accettata la dichiarazione per lo sdoganamento con carta di passo e
 
 stabilita l’identità della merce, la dogana emette la carta di passo e la fa controfirmare dal contribuente.
@@ -3186,13 +4189,17 @@ delle carte di passo smarrite. Le merci che, dirette da e per una località situ
 territorio doganale svizzero, sono fatte transitare attraverso corto tratto di territorio
 estero onde seguire la via più breve, possono essere munite di chiusura doganale, in
 analoga applicazione degli articoli 74 a 76.
-Art. 108 Disposizioni speciali per lo sdoganamento di campioni atti alla vendita
-1 I campioni atti alla vendita, recati dai viaggiatori di commercio (art. 36 cpv. 2 lett.
+Art. 108
 
-c107 e possono essere sdoganati soltanto nei giorni feriali entro le ore regolamentari
-di servizio. È però in facoltà della dogana di riservarsi il tempo necessario per eseguire il controllo, apporre i contrassegni, ecc.; in ogni caso è sempre data la precedenza ai lavori correnti dell’ufficio. Se un viaggiatore di commercio non può o non
-vuole assoggettarsi alle formalità prescritte, la dogana deve rifiutare il trattamento
-con carta di passo e sdaziare o respingere la merce oltre il confine.
+Disposizioni speciali per lo sdoganamento di campioni atti alla
+vendita
+
+1 I campioni atti alla vendita, recati dai viaggiatori di commercio (art. 36 cpv. 2
+
+lett. c108 e possono essere sdoganati soltanto nei giorni feriali entro le ore regolamentari di servizio. È però in facoltà della dogana di riservarsi il tempo necessario
+per eseguire il controllo, apporre i contrassegni, ecc.; in ogni caso è sempre data la
+precedenza ai lavori correnti dell’ufficio. Se un viaggiatore di commercio non può o
+non vuole assoggettarsi alle formalità prescritte, la dogana deve rifiutare il trattamento con carta di passo e sdaziare o respingere la merce oltre il confine.
 2 Al viaggiatore è consentito, entro il termine di validità della carta di passo, di var-
 
 care a piacimento il confine colla merce, purchè faccia attestare dalla dogana ogni
@@ -3201,32 +4208,33 @@ volta, sul documento, l’entrata o l’uscita.
 
 ore regolamentari e anche in domenica e negli altri giorni festivi, le operazioni di
 scarico per le carte di passo emesse per campioni atti alla vendita. In tal caso sono
-riscosse le tasse previste nell’ordinanza sulle tasse108 .
+riscosse le tasse previste nell’ordinanza sulle tasse109.
 
-106
 107
 108
-
-68
+109
 
 RS 631.152.1
 Questa disp. è abrogata.
 RS 631.152.1
 
-631.01
+67
 
-OLD
+631.01
 
 564
 
+Ordinamento generale
+
 Termini di validità delle carte di passo
 
-Art. 109109
+Art. 109110
 1 Il termine di validità delle carte di passo e dei certificati d’annotazione è stabilito
-secondo le tabelle annesse all’articolo 104. Per le carte di passo all’importazione,
-esso dev’essere limitato al tempo necessario per l’uso temporaneo. Il termine di
-validità delle carte di passo è di un anno al massimo.
-2 Nella determinazione del termine di validità delle carte di passo, il giorno di emissione delle medesime oppure dell’annotazione non è computato.
+
+secondo le tabelle annesse all’articolo 104. Per le carte di passo all’importazione, esso dev’essere limitato al tempo necessario per l’uso temporaneo. Il termine di validità delle carte di passo è di un anno al massimo.
+2 Nella determinazione del termine di validità delle carte di passo, il giorno di emis-
+
+sione delle medesime oppure dell’annotazione non è computato.
 3 Qualora vi siano motivi di forza maggiore, il termine di validità delle carte di passo
 
 può essere prorogato, se ne è fatta domanda in tempo utile. La competenza degli uffici doganali a concedere proroghe siffatte è stabilita dalla Direzione generale delle
@@ -3238,13 +4246,11 @@ Scarico della carta di passo
 
 Art. 110
 1 La domanda per lo scarico deve essere presentata per iscritto, su modulo officiale,
-
 insieme con la carta di passo e con la merce che ne è l’oggetto. Analogamente si
 procede per lo scarico delle annotazioni conformemente all’articolo 107 capoverso
 2.
-2 Per lo scarico delle carte di passo sono applicabili le prescrizioni degli articoli
-
-78 a 80.110
+2 Per lo scarico delle carte di passo sono applicabili le prescrizioni degli articoli 78 a
+80.111
 3 Se la merce non è presentata in tempo utile, la dogana deve rifiutare lo scarico
 
 della carta di passo o dell’annotazione, a meno che non si tratti d’un ritardo non imputabile al vettore o d’un caso di forza maggiore. L’articolo 73 capoverso 3 è applicato per analogia. Se lo scarico del documento è rifiutato, il dazio garantito resta acquisito alla cassa doganale; al detentore della carta di passo è rimessa una bolletta
@@ -3255,21 +4261,21 @@ collezioni e per dimostrazione, i quali, dapprima destinati a pubbliche esposizi
 siano poi acquistati per uno scopo pubblico o per collezioni pubbliche o istituti di
 pubblica istruzione. Sono riservati gli articoli 37 e 38.
 
-109
 110
+111
+
+68
 
 Nuovo testo giusta il n. I del DCF del 16 dic. 1957 (RU 1957 1040).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973 (RU 1973
-651).
-
-69
+Nuovo testo giusta il n. I dell’O dell’11 apr. 1973, in vigore dal 1° giu. 1973
+(RU 1973 651).
 
 631.01
 
+OLD
+
 6
 61
-
-Ordinamento generale
 
 Traffici speciali
 Traffico viaggiatori
@@ -3305,92 +4311,101 @@ quando la domanda è specificativa, cioè viene, per esempio, chiesto all’inte
 se abbia seco tabacco, bevande, profumi, abiti nuovi, ecc.
 7 Lo sdoganamento dei bagagli non dichiarati può essere differito sino al momento
 
-in cui sia terminato quello dei colli specificatamente dichiarati. L’ammissione in
-franchigia degli effetti da viaggio è regolata dall’articolo 11.
+in cui sia terminato quello dei colli specificatamente dichiarati. La franchigia doganale per gli effetti da viaggio è disciplinata nell’articolo 2 dell’ordinanza del 30 gennaio 2002112 sul traffico viaggiatori.113
 8 Le disposizioni degli articoli 31 e 32 si applicano allo sdoganamento dei cavalli e
 
 degli altri animali usati come animali da sella e degli animali da tiro attaccati alle
 vetture da viaggio, nonchè ai veicoli d’ogni sorta, eccettuati i velocipedi, le motociclette e le automobili i quali formano oggetto di regolamento speciale.
-9 Per il pagamento dei tributi possono essere accettate carte di credito e di addebito.
-La Direzione generale delle dogane designa gli uffici doganali competenti.111
 
-111
+112
+113
 
-70
+RS 631.251.1
+Nuovo testo dell’ultimo periodo giusta il n. 1 dell’all. 2 all’O del 30 gen. 2002 sul traffico
+viaggiatori, in vigore dal 1° mar. 2002 (RS 631.251.1).
 
-Introdotto dal n. I dell’O del 25 giu. 1997 (RU 1997 1630).
+69
 
 631.01
 
-OLD
+Ordinamento generale
+
+9 Per il pagamento dei tributi possono essere accettate carte di credito e di addebito.
+
+La Direzione generale delle dogane designa gli uffici doganali competenti.114
 
 62
 
 Traffico per ferrovia, per posta e per acqua
 
 Art. 112
-Il controllo doganale nel traffico ferroviario e nel traffico dei battelli a vapore è regolato dall’ordinanza sullo sdoganamento degli invii per ferrovia112; pel traffico postale fa norma l’ordinanza sullo sdoganamento degli invii postali113. Sono riservate
+Il controllo doganale nel traffico ferroviario e nel traffico dei battelli a vapore è regolato dall’ordinanza sullo sdoganamento degli invii per ferrovia115; pel traffico postale fa norma l’ordinanza sullo sdoganamento degli invii postali116. Sono riservate
 le stipulazioni speciali con certe imprese di navigazione.
 
 63
 
 Traffico aereo
 
-Art. 113 Prescrizioni relative alla circolazione
+Art. 113
+
+Prescrizioni relative alla circolazione
+
 1 Le prescrizioni che seguono si applicano tanto al traffico degli aeromobili dirigibili
 
 (palloni dirigibili, aeroplani) che sorvolano la linea doganale quanto ai palloni liberi
 che compiono ascensioni al di sopra del confine (art. 53 a 56 LD). Gli aeromobili
-delle Strade ferrate federali114 e delle imprese di trasporto date in concessione che
+delle Strade ferrate federali117 e delle imprese di trasporto date in concessione che
 servono a trasportare viaggiatori o merci sono trattati doganalmente come i carri ferroviari usati per tale traffico.
-2 Salvo contrarie disposizioni relative alla navigazione aerea, gli aeromobili dirigi-
-
-bili che giungono in Svizzera devono seguire le vie aeree prescritte e atterrare negli
+2 Salvo contrarie disposizioni relative alla navigazione aerea, gli aeromobili dirigibili che giungono in Svizzera devono seguire le vie aeree prescritte e atterrare negli
 aeroporti doganali pubblicamente designati. Non è lecito al pilota di un aeromobile
 che giunga dall’estero e sorvoli il territorio doganale svizzero, di gettare fuori bordo,
 salvo il caso di pericolo, se non gli oggetti esplicitamente designati (sacchi della posta-lettere per gli aeromobili postali). Il pilota di un aeromobile in pericolo, che sia
 costretto a gettare oggetti entro il territorio doganale svizzero deve, al primo approdo, avvertirne la dogana alla quale è tenuto a presentarsi. I piloti devono ottemperare senz’altro all’ingiunzione di approdare fatta loro dagli agenti doganali.
-3 Il pilota di un aeromobile dirigibile che sia costretto, per cause inevitabili ad atter-
-
-rare prima di aver raggiunto l’aeroporto doganale, deve annunciarsi immediatamente
+3 Il pilota di un aeromobile dirigibile che sia costretto, per cause inevitabili ad atterrare prima di aver raggiunto l’aeroporto doganale, deve annunciarsi immediatamente
 all’ufficio doganale o al posto di guardie più vicino oppure all’autorità comunale del
 luogo ove ha atterrato. Quest’ultima circostanza è attestata nei documenti di bordo.
 L’autorità comunale alla quale un pilota si annunciasse in tali condizioni avvertirà
-immediatamente e col mezzo più rapido l’ufficio doganale più vicino e, salvo istruzioni contrarie, sorveglierà i passeggeri e il carico sino all’arrivo dell’agente doganale. Essa è esonerata dall’obbligo di avvertire la dogana se l’aeromobile giunto dall’estero, riprende, dopo un atterramento forzato di breve durata, la sua rotta col medesimo carico e con tutti i passeggeri.
-4 L’agente doganale delegato sul luogo dell’atterramento ha facoltà di salire a bordo
-dell’apparecchio e si esigere i documenti di bordo, quindi di visitare l’apparecchio e
-di prendere tutti i provvedimenti che ritiene necessari, salvo a procedere sul posto
+immediatamente e col mezzo più rapido l’ufficio doganale più vicino e, salvo istruzioni contrarie, sorveglierà i passeggeri e il carico sino all’arrivo dell’agente doganale. Essa è esonerata dall’obbligo di avvertire la dogana se l’aeromobile giunto dal-
 
-112
-113
 114
+115
+116
+117
 
+70
+
+Introdotto dal n. I dell’O del 25 giu. 1997 (RU 1997 1630).
 RS 631.252.1
 RS 631.255.1
 Ora: Ferrovie federali svizzere, conformemente all’art. 1 della LF del 23 giu. 1944 sulle
 FFS (RS 742.31).
 
-71
-
 631.01
 
-Ordinamento generale
+OLD
 
+l’estero, riprende, dopo un atterramento forzato di breve durata, la sua rotta col medesimo carico e con tutti i passeggeri.
+4 L’agente doganale delegato sul luogo dell’atterramento ha facoltà di salire a bordo
+dell’apparecchio e si esigere i documenti di bordo, quindi di visitare l’apparecchio e
+di prendere tutti i provvedimenti che ritiene necessari, salvo a procedere sul posto
 alle operazioni doganali definitive se lo ritiene opportuno. Di tutte queste operazioni
 la dogana stende verbale.
 5 Il pilota è tenuto a risarcire la dogana e l’autorità comunale di tutte le spese causate
 
 loro da un eventuale approdo non permesso.
-Art. 114 Formalità doganali
+Art. 114
+
+Formalità doganali
+
 1 Le disposizioni generali sul controllo doganale si applicano anche al traffico aereo,
 
 con riserva delle prescrizioni speciali che seguono.
-2 Gli aeromobili che giungono dall’estero e che servono unicamente al
+2 Gli aeromobili che giungono dall’estero e che servono unicamente al trasporto
 
-trasporto
 delle persone sono soggetti alle prescrizioni disciplinanti il traffico viaggiatori (art.
 111).
 3 Per essere ammessi in franchigia al ritorno, gli aeromobili diretti all’estero per via
+
 aerea devono essere dichiarati, di regola, a un aeroporto doganale per il trattamento
 con carta di passo.
 4 Per recarsi all’estero partendo da un punto che non sia dichiarato aeroporto doga-
@@ -3421,40 +4436,38 @@ nome e domicilio dai destinatari.
 
 destinate al commercio, è tenuto, appena approdato, a rimettere senza esserne richiesto, all’ufficio doganale dell’aeroporto, il manifesto relativo alle provvigioni e alle
 merci trasportate e i documenti di scorta; quindi deve presentare la dichiarazione
-doganale o farla presentare da un suo procuratore. Il carico non deve più subire,
-dopo l’approdo, nessun mutamento. In caso di scalo intermedio, se non è seguito lo
+doganale o farla presentare da un suo procuratore. Il carico non deve più subire, dopo l’approdo, nessun mutamento. In caso di scalo intermedio, se non è seguito lo
 sdoganamento definitivo, non è lecito modificare il carico se non per salvarlo da distruzione e salvare l’apparecchio o per sfuggire un pericolo imminente. Tutte le modificazioni intervenute in simili circostanze devono essere denunciate all’atto dell’approdo e ne è data attestazione officiale nei documenti di bordo.
 
-72
+71
 
 631.01
 
-OLD
-
 64
+
+Ordinamento generale
 
 Traffico di confine
 
 Art. 115
 1 Per determinare la misura delle agevolezze di traffico fra gli abitanti delle zone
-
 economiche limitrofe fanno norma anzitutto i trattati internazionali, poi valgono le
 concessioni locali già accordate e consacrate dall’uso, le quali, fino a contraria disposizione devono essere mantenute. Per il resto fanno norma le disposizioni seguenti.
 2 Gli abitanti di frontiera che non conducono nè portano su di sè alcuna merce non
+
 sono tenuti ad osservare le prescrizioni circa l’ora e la strada per il passaggio della
 frontiera, semprechè vigenti divieti d’importazione o di esportazione non impongano rigorose misure di controllo sul transito dei pedoni.
 3 Con le medesime riserve è consentito agli abitanti delle zone di confine che non
+
 conducono nè portano seco merci soggette a dazio o vietate di compiere in ogni
 momento le operazioni doganali presso le dogane e i posti di guardie.
 4 Gli abitanti delle zone di confine che invece varcano la linea doganale con merci
-
 soggette a dazio sono tenuti a osservare le prescrizioni regolamentari (art. 5 a 7); è
 tuttavia riservata la facoltà di accordare, in via generale oppure di volta in volta, la
 dispensa dall’obbligo di seguire le strade doganali, di osservare l’orario di servizio e
 di presentarsi alla dogana.
 5 Gli uffici doganali stradali possono sdoganare, prima e dopo le ore di servizio, le
-
-merci soggette a dazio, riscuotendo le tasse stabilite nell’ordinanza sulle tasse115; nel
+merci soggette a dazio, riscuotendo le tasse stabilite nell’ordinanza sulle tasse118; nel
 traffico rurale di confine e così pure nel traffico di mercato e del latte non si riscuotono tasse per gli sdoganamenti eseguiti tra le ore 4 e le 21.
 6 Gli uffici di confine hanno poi facoltà di dispensare gli abitanti della zona econo-
 
@@ -3467,113 +4480,119 @@ presenta al Consiglio federale, per il tramite del Dipartimento federale delle f
 le proposte che stima opportune per rimediare alla situazione.
 7bis Per il pagamento dei tributi possono essere accettate carte di credito e di adde-
 
-bito. La Direzione generale delle dogane designa gli uffici doganali competenti.116
+bito. La Direzione generale delle dogane designa gli uffici doganali competenti.119
 8 Per il resto spetta alle Direzioni di circondario prescrivere, nella sfera delle loro at-
 
 tribuzioni e tenendo conto delle condizioni locali, le formalità più particolareggiate
 relativamente alle operazioni doganali del traffico di confine.
 
-115
-116
+118
+119
+
+72
 
 RS 631.152.1
 Introdotto dal n. I dell’O del 25 giu. 1997 (RU 1997 1630).
 
-73
-
 631.01
+
+OLD
 
 7
 71
 
-Ordinamento generale
-
 Procedura penale
 Denunzia
 
-Art. 116117
+Art. 116120
 
 72
 
 Inchiesta
 
-Art. 117 a 121118
-Art. 122119 Processo verbale finale
-Il processo verbale finale (art. 61 DPA120 deve menzionare i dazi e gli altri tributi in
+Art. 117 a 121121
+Art. 122122
+
+Processo verbale finale
+
+Il processo verbale finale (art. 61 DPA123 deve menzionare i dazi e gli altri tributi in
 correlazione con l’infrazione, nonchè, trattandosi di infrazione dei divieti, il valore
 della merce sul mercato interno.
-Art. 123121 Decisione sull’obbligo di pagamento
+Art. 123124
+
+Decisione sull’obbligo di pagamento
+
 1 Se i dazi e gli altri tributi in correlazione con l’infrazione non sono già stati deter-
 
 minati all’atto dello sdoganamento, il funzionario inquirente decide sull’obbligo di
-pagamento (art. 12 e 63 DPA122.
+pagamento (art. 12 e 63 DPA125.
 2 La decisione sull’obbligo di pagamento è notificata all’imputato unitamente al pro-
 
 cesso verbale finale. Se in via straordinaria la decisione è rinviata ad una data ulteriore, l’imputato dev’esserne informato.
 3 La decisione sull’obbligo di pagamento può essere impugnata con ricorso giusta
 
 l’articolo 109 capoversi 1 e 3 della LD.
-Art. 124123
+Art. 124126
 
 Decisione d’accertamento
 
 1 L’imputato che, pur non essendo stato dichiarato obbligato al pagamento, non rico-
 
 nosce le basi del conteggio dei tributi menzionate nel processo verbale finale o, in
-caso d’infrazione dei divieti, la classificazione tariffale, può, nel termine fissato all’articolo 61 capoverso 3 della legge federale sul diritto penale amministrativo124 ,
+caso d’infrazione dei divieti, la classificazione tariffale, può, nel termine fissato all’articolo 61 capoverso 3 della legge federale sul diritto penale amministrativo127 ,
 chiedere una decisione d’accertamento.
 
-117
-118
-119
 120
 121
 122
 123
 124
-
-74
+125
+126
+127
 
 Abrogato (i) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
 Abrogato (i) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
-Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
+Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
 RS 313.0
-Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
+Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
 RS 313.0
-Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
+Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
 RS 313.0
+
+73
 
 631.01
 
-OLD
+Ordinamento generale
 
 2 Il funzionario inquirente emana d’ufficio una decisione d’accertamento a tenore
+
 del capoverso 1, allorchè entra in linea di conto una corresponsabilità dell’imputato
 giusta l’articolo 12 capoverso 3 della legge federale sul diritto penale amministrativo
 o allorchè le circostanze sembrano altrimenti esigerlo.
-
-Art. 125125
+Art. 125128
 
 73
 
 Decisione amministrativa
 
-Art. 126 a 128126
+Art. 126 a 128129
 
 74
 
 Giudizio dei tribunali
 
-Art. 129 e 130127
+Art. 129 e 130130
 
 75
 
 Esecuzione della pena
 
-Art. 131128
+Art. 131131
 
 Esecuzione della pena, competenza
 
@@ -3581,40 +4600,43 @@ I decreti e le decisioni dell’Amministrazione delle dogane, nonchè le sentenz
 tribunali che non dispongono pene o misure privative della libertà sono eseguiti
 dalla Direzione di circondario nella cui circoscrizione è stata svolta l’inchiesta
 penale.
-Art. 132129 Diffida di pagamento
+Art. 132132
+
+Diffida di pagamento
+
 1 Se il procedimento penale è cresciuto in giudicato, il condannato a una prestazione
 
 pecuniaria è diffidato a pagare entro quattordici giorni.
 2 La diffida di pagamento è fatta mediante lettera raccomandata, con indicazione
 
 delle conseguenze giuridiche di un mancato pagamento.
-Art. 133 e 134130
+Art. 133 e 134133
 
-125
-126
-127
 128
+129
+130
+131
 
 Abrogato (i) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
 Abrogato (i) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
 Abrogato (i) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
-Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
-129 Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
-130 Abrogati (o) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
+Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
+132 Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
+133 Abrogati (o) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
 
-75
+74
 
 631.01
 
-76
+OLD
 
-Ordinamento generale
+76
 
 Sequestro e realizzazione di oggetti trovati
 
-Art. 135131
+Art. 135134
 1 Se i funzionari o gli impiegati dell’Amministrazione delle dogane trovano in vicinanza del confine oggetti dei quali è da supporre che siano stati importati trasgredendo gli obblighi doganali o i divieti, questi oggetti sono provvisoriamente sequestrati. Successivamente, la competente Direzione di circondario prende le misure
 previste all’articolo 102 capoverso 4 della LD, al fine di determinare il proprietario.
 Si procederà allo stesso modo allorchè non è possibile scoprire l’autore di un’infrazione accertata ma la merce importata si trova in possesso dell’Amministrazione
@@ -3623,19 +4645,20 @@ delle dogane.
 circondario, se reputa che la prova non è stata addotta, assegna all’interessato un
 termine di trenta giorni per far valere le sue pretese dinanzi ai competenti tribunali
 civili. Se è controverso a chi, fra diversi pretendenti, dev’essere restituito l’oggetto o
-consegnato il ricavo, l’Amministrazione delle dogane può liberarsene mediante
-deposito giudiziale.
+consegnato il ricavo, l’Amministrazione delle dogane può liberarsene mediante deposito giudiziale.
 3 La persona che la Direzione di circondario riconosce come proprietario assume
 
 l’esclusiva responsabilità rispetto ad un terzo che vantasse diritti maggiori. L’oggetto o il ricavo è consegnato al proprietario soltanto verso rilascio di un’attestazione che svincoli la dogana da ogni responsabilità.
-4 Se nel termine fissato nel pubblico avviso nessuno rivendica la proprietà degli oggetti trovati, gli stessi saranno realizzati secondo le prescrizioni degli articoli 138 a
+4 Se nel termine fissato nel pubblico avviso nessuno rivendica la proprietà degli og-
+
+getti trovati, gli stessi saranno realizzati secondo le prescrizioni degli articoli 138 a
 145. Riservati i diritti di proprietà rivendicati e riconosciuti posticipatamente, si disporrà del ricavo della vendita in conformità dell’articolo 103 della LD.
 
 77
 
 Trasgressioni
 
-Art. 136132
+Art. 136135
 
 8
 81
@@ -3648,24 +4671,28 @@ Art. 137
 2 Se il credito si fonda su una decisione di altra autorità, la Direzione di circondario
 
 competente designa l’ufficio doganale che deve procedere all’esazione.
-131
+134
 
-Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
-132 Abrogati (o) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
+Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
+135 Abrogati (o) dal n. I dell’O del 25 nov. 1974 (RU 1974 1949).
 
-76
+75
 
 631.01
 
-OLD
+Ordinamento generale
 
 82
 
 Realizzazione del pegno doganale
 
-Art. 138133 Sequestro del pegno doganale
+Art. 138136
+
+Sequestro del pegno doganale
+
 1 Gli oggetti costituenti pegno doganale a tenore dell’articolo 120 della LD e non
+
 custoditi dall’Amministrazione delle dogane devono essere sequestrati.
 2 Il sequestro può essere effettuato anche quando terzi hanno diritti di proprietà o di
 
@@ -3673,7 +4700,10 @@ pegno sull’oggetto o allorchè questo è stato pignorato, sequestrato o inclus
 massa fallimentare in virtù della legislazione su l’esecuzione e il fallimento. Dato il
 caso, e semprechè siano noti, i terzi che vantassero diritti sull’oggetto devono essere
 informati del sequestro.
-Art. 139 Modo di procedere alla realizzazione
+Art. 139
+
+Modo di procedere alla realizzazione
+
 1 Se il credito garantito dal pegno è divenuto esigibile (art. 117 LD) e il termine as-
 
 segnato al debitore e ai suoi fideiussori per il pagamento (art. 63 e 132) è spirato, il
@@ -3698,25 +4728,30 @@ rimessa, se hanno un domicilio noto in Svizzera, copia dell’avviso con lettera
 di chiamata (oggetti offerti isolatamente o a lotti), il modo di pagamento, nonchè il
 prezzo minimo di aggiudicazione. Questo deve, di regola, raggiungere la cifra del
 credito garantito dal pegno. Gli oggetti sono, di regola, consegnati dietro versamento
-del prezzo in contanti. Eccezionalmente si può accordare una dilazione di pagamento di un mese al massimo se è fornita sufficiente garanzia. Infine, nelle condizioni di incanto si deve stabilire che, a termini dell’articolo 234 capoverso 3 del Codice delle obbligazioni134, nessuna garanzia è data per gli oggetti aggiudicati.
+del prezzo in contanti. Eccezionalmente si può accordare una dilazione di pagamento di un mese al massimo se è fornita sufficiente garanzia. Infine, nelle condizioni di incanto si deve stabilire che, a termini dell’articolo 234 capoverso 3 del Codice delle obbligazioni137, nessuna garanzia è data per gli oggetti aggiudicati.
 
-133
+136
 
-Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
-134 RS 220
+Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
+137 RS 220
 
-77
+76
 
 631.01
 
-Ordinamento generale
+OLD
 
 3 L’avviso inerente alle condizioni d’incanto è pubblicato in conformità delle prescrizioni del diritto cantonale. In mancanza di tali prescrizioni è data lettura delle
 condizioni all’inizio dell’incanto.
 
-Art. 141 Modo di procedere per la vendita all’incanto
-1 La vendita all’incanto è eseguita a norma della procedura prescritta dal diritto cantonale e, all’occorrenza, coll’assistenza degli agenti pubblici indicati dalla legge. In
+Art. 141
+
+Modo di procedere per la vendita all’incanto
+
+1 La vendita all’incanto è eseguita a norma della procedura prescritta dal diritto can-
+
+tonale e, all’occorrenza, coll’assistenza degli agenti pubblici indicati dalla legge. In
 ogni caso si osserveranno le seguenti disposizioni.
 2 Dopo tre chiamate, gli oggetti in vendita sono aggiudicati al maggior offerente,
 
@@ -3728,38 +4763,45 @@ sembri opportuna a cagione dello stato degli oggetti stessi. Circa il modo di co
 3 Dell’incanto è steso un verbale nel quale è fatto cenno delle formalità seguite, del
 prezzo di delibera, nonchè delle disposizioni circa la consegna degli oggetti. Il verbale è firmato dagli agenti incaricati dell’operazione ed è conservato dalla dogana.
 4 L’incanto può essere impugnato in conformità dell’articolo 230 del Codice delle
-obbligazioni135 .
+obbligazioni138 .
 
-Art. 142 Pagamento del prezzo della delibera
+Art. 142
+
+Pagamento del prezzo della delibera
+
 1 L’offerente al quale è fatta la delibera è vincolato dalla propria offerta (art. 231
-CO136 . Egli deve, secondo le condizioni d’incanto, pagare subito in contanti o subito garantire il prezzo al quale gli oggetti vennero aggiudicati. L’autorità che ordinò
+
+CO139 . Egli deve, secondo le condizioni d’incanto, pagare subito in contanti o subito garantire il prezzo al quale gli oggetti vennero aggiudicati. L’autorità che ordinò
 l’incanto giudica, riservato il ricorso a tenore dell’articolo 109 numero 3 della
-LD137, se la garanzia offerta può considerarsi sufficiente. L’oggetto aggiudicato non
+LD140, se la garanzia offerta può considerarsi sufficiente. L’oggetto aggiudicato non
 è consegnato se non dopo il pagamento o dopo la prestazione d’una garanzia ed è
 nel frattempo conservato dalla dogana per conto e a rischio del deliberatario.
 2 Se il deliberatario non osserva i propri impegni puntualmente, la dogana può, a suo
 
 giudizio, sia rescindere il contratto di vendita sia esigere il prezzo ricorrendo alla garanzia in sue mani. La rescissione del contratto è notificata con lettera raccomandata.
 Alla dogana è riservato il diritto al risarcimento dei danni.
-Art. 143 Secondo incanto
+Art. 143
+
+Secondo incanto
+
 1 Se non vi fu aggiudicazione o se il contratto di vendita fu rescisso, la dogana ordi-
 
 na un secondo incanto osservando le prescrizioni degli articoli 140 a 142. In questo
 secondo incanto non si fissa però il prezzo minimo di delibera e gli oggetti sono aggiudicati al maggior offerente.
 
-135
-136
-137
-
-78
+138
+139
+140
 
 RS 220
 RS 220
 CS 6 475. Ora: a tenore dell’articolo 49 lettera c PA (RS 172.021).
 
+77
+
 631.01
 
-OLD
+Ordinamento generale
 
 2 È in facoltà dell’Amministrazione doganale di realizzare a suo grado, liberamente,
 il pegno nel caso in cui lo stato del medesimo non permetta di differirne la vendita o
@@ -3767,78 +4809,91 @@ il secondo incanto abbia avuto esito negativo. Il debitore, i fideiussori e, se 
 i terzi che vantassero un diritto di proprietà sugli oggetti devono essere avvisati.
 Della vendita è steso verbale.
 
-Art. 144 Uso del ricavo
+Art. 144
+
+Uso del ricavo
+
 1 Dal ricavo della vendita si deducono anzitutto le spese incontrate per la conserva-
 
 zione e la realizzazione del pegno. Il resto serve a coprire i crediti di cui è cenno
 nell’articolo 120 capoverso 2 della LD e nell’ordine dal medesimo indicato.
 2 L’eccedenza eventuale è messa a disposizione dell’avente diritto, eccetto che non
 sia stata ordinata la confisca della merce a tenore dell’articolo 58 del Codice penale
-svizzero138.139
+svizzero141.142
 3 Circa l’impiego del ricavo della vendita, sarà allestito un conto finale esatto.
 
-Art. 145 Consegna del pegno doganale o del ricavo
+Art. 145
+
+Consegna del pegno doganale o del ricavo
+
 1 Il proprietario del pegno doganale che non risponda personalmente dei crediti da
 
 questo garantiti e voglia opporsi alla realizzazione (art. 122 cpv. 2 LD) deva fare
 opposizione per scritto presso la competente Direzione di circondario. Egli deve
 provare che gli oggetti gli appartengono e furono usati senza sua colpa per commettere l’infrazione oppure ch’egli ne ha acquisito la proprietà o il diritto di acquisirla
-ignorando che non era stato adempito l’obbligo di pagare il dazio.140
+ignorando che non era stato adempito l’obbligo di pagare il dazio.143
 2 Riguardo alla prova della proprietà si applica per analogia l’articolo 135 capoversi
-2 e 3141
+
+2 e 3144
 3 Se l’istanza è ammessa, gli oggetti sono consegnati al proprietario dietro pagamento delle spese di custodia. Se gli oggetti sono già realizzati, si rimette al proprietario la somma ricavata, dedotte le spese incontrate per la custodia e per la realizzazione.
 
 83
 
 Esecuzione
 
-Art. 146 Inizio
+Art. 146
+
+Inizio
+
 1 Se un credito doganale divenuto esigibile non è garantito da un pegno o non fu co-
 
 perto interamente col ricavo della vendita del pegno stesso, e il termine di pagamento assegnato al contribuente e ai suoi fideiussori (art. 63 e 132) è spirato, si procede per esecuzione in via di pignoramento (art. 119 cpv. 1 LD). Tutte le persone
-138
-139
+141
+142
 
 RS 311.0
-Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
-140 Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
-141 Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974
-1949).
+Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
+143 Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
+144 Nuovo testo giusta il n. I dell’O del 25 nov. 1974, in vigore dal 1° gen. 1975
+(RU 1974 1949).
 
-79
+78
 
 631.01
 
-Ordinamento generale
+OLD
 
 che rispondono solidalmente si escutono contemporaneamente come condebitrici
-(art. 70 cpv. 2 LEF142) a meno che le circostanze non consentano la previsione di un
+(art. 70 cpv. 2 LEF145) a meno che le circostanze non consentano la previsione di un
 risultato favorevole pur limitando l’esecuzione a talune di esse.
-2 La procedura d’esecuzione può essere promossa anche prima dell’inizio o della
-fine dell’esecuzione in via di realizzazione del pegno, qualora ciò sembri necessario
-per garantire la copertura di un credito. Tuttavia, se il credito è coperto colla realizzazione del pegno prima che sia terminata la procedura d’esecuzione, quest’ultima
-è abbandonata oppure limitata alla rimanenza del credito eventualmente ancora scoperto. Se la somma di cui la dogana è creditrice viene interamente pagata in seguito
-agli atti esecutivi, si tralascia o si sospende, secondo i casi, l’esecuzione in via di
-realizzazione del pegno. In tal caso l’oggetto del pegno è consegnato all’avente
-diritto, semprechè la ritenzione non sia giustificata da disposizioni legali speciali.
+2 La procedura d’esecuzione può essere promossa anche prima dell’inizio o della fi-
 
-Art. 147 Insinuazione dei crediti nel fallimento
+ne dell’esecuzione in via di realizzazione del pegno, qualora ciò sembri necessario
+per garantire la copertura di un credito. Tuttavia, se il credito è coperto colla realizzazione del pegno prima che sia terminata la procedura d’esecuzione, quest’ultima è
+abbandonata oppure limitata alla rimanenza del credito eventualmente ancora scoperto. Se la somma di cui la dogana è creditrice viene interamente pagata in seguito
+agli atti esecutivi, si tralascia o si sospende, secondo i casi, l’esecuzione in via di
+realizzazione del pegno. In tal caso l’oggetto del pegno è consegnato all’avente diritto, semprechè la ritenzione non sia giustificata da disposizioni legali speciali.
+Art. 147
+
+Insinuazione dei crediti nel fallimento
+
 1 In caso di fallimento di un debitore o di un fideiussore l’intero credito deve essere
+
 insinuato nel fallimento anche se è garantito da un pegno doganale o se fu promossa
 la procedura d’esecuzione in via di pignoramento contro un coobbligato. Il credito
 così insinuato nel fallimento deve essere ammesso in graduatoria e la percentuale
 fallimentare versata alla dogana senza tener conto dell’eventuale ricavo della realizzazione del pegno doganale o dell’esecuzione in via di pignoramento (Art. 119
 cpv. 1 LD).
 2 Se prima della ripartizione fallimentare il credito doganale è interamente coperto
+
 mediante la realizzazione del pegno o l’esecuzione in via di pignoramento, l’insinuazione del credito nel fallimento va ritirata. Se il credito è coperto soltanto parzialmente, se ne avverte l’amministrazione del fallimento e la percentuale fallimentare relativa al credito della dogana sarà versata soltanto fino a concorrenza dell’ammontare del credito ancora scoperto. L’amministrazione del fallimento può chiedere
 sia presentato il conto finale, stabilito in conformità dell’articolo 144 capoverso 3, e,
-se ne contesta l’esattezza, può inoltrare ricorso in conformità dell’articolo 109
-numero 2 della LD143. Il credito doganale pel quale fossero iniziati o da iniziare gli
-atti esecutivi o la procedura in via di realizzazione del pegno sarà diminuito della
-quota che, nel frattempo, fosse assegnata a titolo di riparto, nella liquidazione della
-massa fallimentare.
+se ne contesta l’esattezza, può inoltrare ricorso in conformità dell’articolo 109 numero 2 della LD146. Il credito doganale pel quale fossero iniziati o da iniziare gli atti
+esecutivi o la procedura in via di realizzazione del pegno sarà diminuito della quota
+che, nel frattempo, fosse assegnata a titolo di riparto, nella liquidazione della massa
+fallimentare.
 
 84
 
@@ -3850,17 +4905,17 @@ dalla dogana, è in facoltà di questa di chiedere la garanzia prevista nell’a
 della LD, anche se i crediti non sono ancora divenuti esigibili a termini dell’articolo
 117 della LD.
 
-142
-143
-
-80
+145
+146
 
 RS 281.1
 CS 6 475. Ora: in conformità dell’articolo 49 PA (RS 172.021).
 
+79
+
 631.01
 
-OLD
+Ordinamento generale
 
 2 Qualora l’autorità doganale competente a riscuotere definitivamente il credito stimi
 che ricorra, per la prestazione di garanzia, una delle condizioni accennate all’articolo
@@ -3868,13 +4923,12 @@ che ricorra, per la prestazione di garanzia, una delle condizioni accennate all�
 (motivo, importo presumibile del credito, domicilio e luogo di dimora del debitore),
 indicando, in pari tempo, i beni sequestrabili ad essa noti.
 3 Nell’ordine di prestare garanzia si deve indicare l’ammontare della garanzia come
-pure il motivo della decisione e accennare alla facoltà del debitore di ricorrere, a tenore dell’articolo 109 numero 2 della LD144, entro dieci giorni145 dall’intimazione
+pure il motivo della decisione e accennare alla facoltà del debitore di ricorrere, a tenore dell’articolo 109 numero 2 della LD147, entro dieci giorni148 dall’intimazione
 della decisione.
-4 Emanando l’ordine di prestar garanzia la dogana inoltra domanda di sequestro all’autorità competente, in conformità dell’articolo 271 della legge federale dell’11
-aprile 1889146 sulla esecuzione e sul fallimento. Alla domanda si unisce: una copia
-dell’ordine di prestare garanzia; un’attestazione circa i motivi legali del provvedimento con l’indicazione dell’ammontare presumibile del credito da garantire; infine,
-un elenco degli oggetti da sequestrare con l’indicazione del luogo ove si trovano. Intimato l’ordine di sequestro, si inizia immediatamente la procedura di esecuzione in
-via di pignoramento nel luogo del sequestro.
+4 Emanando l’ordine di prestar garanzia la dogana inoltra domanda di sequestro all’autorità competente, in conformità dell’articolo 271 della legge federale
+dell’11 aprile 1889149 sulla esecuzione e sul fallimento. Alla domanda si unisce: una
+copia dell’ordine di prestare garanzia; un’attestazione circa i motivi legali del provvedimento con l’indicazione dell’ammontare presumibile del credito da garantire;
+infine, un elenco degli oggetti da sequestrare con l’indicazione del luogo ove si trovano. Intimato l’ordine di sequestro, si inizia immediatamente la procedura di esecuzione in via di pignoramento nel luogo del sequestro.
 5 Se un eventuale ricorso contro l’ordine di prestar garanzia è accolto, il sequestro e
 
 l’esecuzione vengono sospesi.
@@ -3885,31 +4939,29 @@ Restituzione dei diritti
 
 Art. 149
 1 Se la verificazione officiale delle scritturazioni attinenti alle operazioni doganali fa
-
 scoprire errori a danno del contribuente, le somme pagate di troppo gli saranno rimborsate d’officio (art. 125 cpv. 1 LD) purchè le indicazioni negli atti posseduti dalla
 dogana permettano di rintracciarlo. È considerata verificazione officiale nel senso di
 questa disposizione il controllo periodico eseguito dai revisori delle Direzioni di circondario.
 2 Sono parimenti rimborsate d’officio le eccedenze a favore dei contribuenti, risultanti da errori analoghi accertati dagli uffici doganali; in questo caso è però necessaria, pel rimborso, l’autorizzazione della Direzione di circondario; questa appone ai
-documenti che le sono sottoposti (dichiarazione doganale, ecc.), un’annotazione
-circa il rimborso.
+documenti che le sono sottoposti (dichiarazione doganale, ecc.), un’annotazione circa il rimborso.
 3 Se l’avente diritto ha un domicilio conosciuto in Svizzera, gli si rimette l’importo
 unitamente a una nota di liquidazione.
 
-144
-145
-146
+147
+148
+149
+
+80
 
 CS 6 475. Ora: in conformità dell’articolo 49 PA (RS 172.021).
 Ora: entro 30 giorni (art. 50 PA – RS 172.021 – e 106 cpv. 1 OG – RS 173.110).
 RS 281.1
 
-81
-
 631.01
 
-86
+OLD
 
-Ordinamento generale
+86
 
 Domanda di restituzione dei diritti
 
@@ -3928,12 +4980,24 @@ troppo.
 Riscossione posticipata
 
 Art. 151
+
+Riscossione posticipata dell’amministrazione delle dogane150
+
 1 Si prescinde dal riscuotere posticipatamente il dazio e le altre tasse a norma del-
 
 l’articolo 126 della LD oltre che nei casi stabiliti dalla legge, anche quando il diritto
 di esigere il dazio e le altre tasse è prescritto per legge, oppure quando il contribuente non può più essere rintracciato.
 2 Il supplemento di diritto è esigibile a tenore dell’articolo 117 capoverso 1 della
+
 LD.
+Art. 151a151
+
+Riscossione posticipata dell’Ufficio federale dell’agricoltura
+
+Trattandosi di importazioni di prodotti agricoli per i quali sono fissate aliquote di
+dazio contingentali e che sono stati ammessi illecitamente a tali aliquote o a un’aliquota ridotta, l’Ufficio federale dell’agricoltura può fatturare la differenza di tributi
+per ordine dell’amministrazione delle dogane. L’Ufficio federale dell’agricoltura
+informa in merito l’amministrazione delle dogane.
 
 88
 
@@ -3944,22 +5008,29 @@ Art. 152
 L’ufficio trasmette gli atti per il tramite di servizio alla Direzione generale, la quale
 decide se le condizioni richieste pel condono possono ritenersi ossequiate; in caso
 affermativo, decide circa la misura del condono.
+
+150
+151
+
+Introdotto dal n. I dell’O del 13 feb. 2002 (RU 2002 326).
+Introdotto dal n. I dell’O del 13 feb. 2002 (RU 2002 326).
+
+81
+
+631.01
+
+Ordinamento generale
+
 2 È considerato controllo officiale nel senso dell’articolo 127 della LD non soltanto
 il controllo doganale, ma anche il controllo postale e ferroviario.
 3 Quale prova della distruzione totale o parziale è richiesto un verbale steso da
+
 un’autorità federale, cantonale o comunale. Hanno facoltà di stendere il verbale, oltre le autorità federali e cantonali, le autorità comunali del luogo ove la merce andò
 totalmente o parzialmente distrutta. Se ivi si trova un ufficio doganale, a questo incombe di stabilire i fatti e di stendere il verbale. Dal verbale dovrà potersi rilevare
 l’entità dell’avaria: se cioè la merce è andata completamente distrutta oppure se ha
 subito soltanto danni che non ne escludono però l’uso per determinati scopi. Questi
 scopi devono essere specificati. Nell’un caso come nell’altro l’autorità doganale ha
 il diritto di delegare sul posto i suoi agenti, a spese della parte, per i rilievi opportuni
-
-82
-
-631.01
-
-OLD
-
 in merito allo stato e al possibile uso della merce. Nel caso che questa, per disposizione officiale, debba essere totalmente o parzialmente distrutta o respinta, sarà allegata al verbale, in originale o in copia, tale disposizione.
 
 9
@@ -3978,36 +5049,31 @@ Disposizioni abrogate
 
 Art. 154
 Coll’entrata in vigore della presente ordinanza sono abrogati:
+
+152
+153
+
 a.
 
-l’istruzione per le Autorità svizzere dei dazi del 4 gennaio 1860147 sulla esecuzione della legge sui dazi del 27 agosto 1851 e del relativo regolamento
+l’istruzione per le Autorità svizzere dei dazi del 4 gennaio 1860152 sulla esecuzione della legge sui dazi del 27 agosto 1851 e del relativo regolamento
 d’esecuzione emanato dal Consiglio federale il 30 novembre 1857;
 
 b.
 
-il regolamento d’esecuzione del 12 febbraio 1895148 della legge federale
+il regolamento d’esecuzione del 12 febbraio 1895153 della legge federale
 sulle dogane del 28 giugno 1893;
 
 c.
 
-il decreto del Consiglio federale del 12 aprile 1918149 concernente la repressione delle contravvenzioni ai divieti d’esportazione;
+il decreto del Consiglio federale del 12 aprile 1918154 concernente la repressione delle contravvenzioni ai divieti d’esportazione;
 
 d.
 
 tutte le altre prescrizioni doganali contrarie alla presente ordinanza.
 
-147
-148
-
 [RU VI 343]
-[RU 15 23 475 575, 17 53 752, 18 276 651, 20 38, 22 772, 23 66 149 808, 27 296, 28
-93, 29 276, 30 80, 31 247, 34 1345, 35 1274, 37 104 389 554 957]
-149 [RU 34 509 671 1092, 36 201]
+[RU 15 23 475 575, 17 53 752, 18 276 651, 20 38, 22 772, 23 66 149 808, 27 296,
+28 93, 29 276, 30 80, 31 247, 34 1345, 35 1274, 37 104 389 554 957]
+154 [RU 34 509 671 1092, 36 201]
 
-83
-
-631.01
-
-84
-
-Ordinamento generale
+82
