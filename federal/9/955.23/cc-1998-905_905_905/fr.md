@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/905_905_905"
 title: "Ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/905_905_905/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-905_905_905-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en matière de blanchiment d’argent
 955.23
 
 (OBCBA)
-du 16 mars 1998 (Etat le 22 janvier 2002)
+du 16 mars 1998 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 23 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)1;
@@ -31,7 +31,7 @@ d’argent
 Art. 1
 
 Tâches du Bureau de communication en matière de blanchiment
-d'argent
+d’argent
 
 Les tâches du Bureau de communication en matière de blanchiment d’argent (bureau) sont les suivantes:
 a.
@@ -88,7 +88,7 @@ l’Office fédéral de la police);
 
 c.3 le système informatisé de gestion et d’indexation de dossiers et de personnes
 de l’Office fédéral de la police (IPAS);
-d.4 le système informatisé de la police judiciaire fédérale (JANUS;
+d.4 le système informatisé de la police judiciaire fédérale (JANUS);
 e.
 
 ...5
@@ -599,8 +599,13 @@ Section 3
 
 Entrée en vigueur et durée de validité
 
-Art. 22
+Art. 2211
 La présente ordonnance entre en vigueur le 1er avril 1998 et a effet au plus tard
-jusqu’au 31 décembre 2002.
+jusqu’au 31 décembre 2006.
+
+11
 
 8
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4362).
