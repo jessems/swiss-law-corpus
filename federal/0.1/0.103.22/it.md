@@ -1,0 +1,491 @@
+---
+jurisdiction: "CH"
+sr: "0.103.22"
+eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
+title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
+lang: "it"
+version: "2003-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20030821/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20030821-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Traduzione1
+
+0.103.22
+
+Secondo Protocollo facoltativo
+al Patto internazionale relativo ai diritti civili
+e politici, volto ad abolire la pena di morte
+Concluso a Nuova York il 15 dicembre 1989
+Approvato dall’Assemblea federale il 17 dicembre 19932
+Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
+Entrato in vigore per la Svizzera il 16 settembre 1994
+
+(Stato 11 novembre 2003)
+
+Gli Stati parte al presente Protocollo,
+Persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
+umana e lo sviluppo progressivo dei diritti dell’uomo,
+Richiamando l’articolo 3 della Dichiarazione universale dei diritti dell’uomo adottata il 10 dicembre 1948 come pure l’articolo 6 del Patto internazionale relativo ai
+diritti civili e politici adottato il 16 dicembre 19663
+Rilevando che l’articolo 6 dei Patto internazionale relativo ai diritti civili e politici fa
+riferimento all’abolizione della pena di morte in termini che ne suggeriscono
+inecluivocabilmente l’auspicabilità,
+Persuasi che ogni misura adottata in vista dell’abolizione della pena di morte è da
+considerare un progresso riguardo alla tutela del diritto alla vita,
+Animati dal desiderio d’assumere, con il presente Protocollo, l’impegno internazionale per l’abolizione della pena di morte;
+Hanno convenuto quanto segue:
+Art. 1
+1. Nessuna persona soggetta alla giurisdizione di uno Stato parte al presente Protocollo può essere giustiziata.
+2. Ogni Stato parte adotta tutte le misure necessarie ai fini dell’abolizione della
+pena di morte nella sua giurisdizione.
+Art. 2
+1. Non è ammessa alcuna riserva al presente Protocollo, fatta salva quella formulata in occasione della ratifica o dell’adesione, che prevede l’applicazione della pena
+di morte in tempo di guerra a seguito di una condanna per un crimine di carattere
+militare, di estrema gravità, commesso in tempo di guerra.
+RU 1994 2202; FF 1993 I 787
+1
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
+2
+RU 1994 2201
+3
+RS 0.103.2
+
+1
+
+0.103.22
+
+Diritti dell’uomo e libertà fondamentali
+
+2. Lo Stato parte che formula tale riserva comunicherà al Segretario generale delle
+Nazioni Unite, in occasione della ratifica o dell’adesione, le pertinenti disposizioni
+della sua legislazione interna che trovano applicazione in tempo di guerra.
+3. Lo Stato parte che formula tale riserva notificherà al Segretario generale delle
+Nazioni Unite la dichiarazione o la revoca dello stato di guerra sul proprio territorio.
+Art. 3
+Gli Stati parte al presente Protocollo menzioneranno, nei rapporti che presentano in
+virtù dell’articolo 40 del Patto al Comitato dei diritti dell’uomo4 le misure che hanno
+adottato ai fini dell’esecuzione del presente Protocollo.
+Art. 4
+Per quanto concerne gli Stati parte al Patto5 che hanno fatto la dichiarazione prevista
+all’articolo 41, la competenza del Comitato dei diritti dell’uomo di ricevere ed
+esaminare comunicazioni nelle quali uno Stato parte pretenda che un altro Stato
+parte non adempie i propri obblighi si estende alle disposizioni del presente Protocollo, a meno che lo Stato in causa non abbia fatto una dichiarazione in senso contrario al momento della ratifica o dell’adesione.
+Art. 5
+Per quanto concerne gli Stati parte al primo Protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici adottato il 16 dicembre 1966, la competenza
+del Comitato dei diritti dell’uomo di ricevere ed esaminare comunicazioni di privati
+cittadini soggetti alla loro giurisdizione s’estende alle disposizioni del presente
+Protocollo, a meno che lo Stato parte in causa non abbia fatto una dichiarazione in
+senso contrario al momento della ratifica o dell’adesione.
+Art. 6
+1. Le disposizioni del presente Protocollo s’applicano in quanto disposizioni
+aggiuntive al Patto6.
+2. Impregiudicata la possibilità di formulare la riserva ai sensi dell’articolo 2 del
+presente Protocollo, il diritto garantito dall’articolo 1 paragrafo 1 del presente Protocollo non può essere oggetto di nessuna delle deroghe contemplate dall’articolo 4 del
+Patto.
+
+4
+5
+6
+
+2
+
+RS 0.103.2
+RS 0.103.2
+RS 0.103.2
+
+Diritti civili e politici
+
+0.103.22
+
+Art. 7
+1.
+
+Il presente Protocollo è aperto alla firma di ogni Stato firmatario del Patto7.
+
+2. Il presente Protocollo è soggetto alla ratifica di ogni Stato fra quelli che abbiano
+ratificato o aderito al Patto. Gli strumenti di ratifica saranno depositati presso il
+Segretario generale delle Nazioni Unite.
+3. Il presente Protocollo sarà aperto all’adesione di ogni Stato che abbia ratificato
+il Patto o che vi abbia aderito.
+4. L’adesione si effettuerà mediante deposito di uno strumento d’adesione presso il
+Segretario generale delle Nazioni Unite.
+5. Il Segretario generale delle Nazioni Unite informerà tutti gli Stati che hanno
+firmato o aderito al presente Protocollo del deposito di ogni strumento di ratifica o
+d’adesione.
+Art. 8
+1. li presente Protocollo entrerà in vigore tre mesi dopo la data dei deposito presso
+il Segretario generale delle Nazioni Unite del secondo strumento di ratifica o
+d’adesione.
+2. Per ogni Stato che procederà alla ratifica o adesione successivamente al deposito
+del secondo strumento di ratifica o d’adesione, il presente Protocollo entrerà in
+vigore tre mesi dopo la data dei deposito dello strumento di ratifica o d’adesione.
+Art. 9
+Le disposizioni del presente Protocollo s’applicano senza eccezione o limitazione
+alcuna a tutte le unità costitutive degli Stati federali.
+Art. 10
+Il Segretario generale delle Nazioni Unite informerà tutti gli Stati indicati all’articolo
+48 paragrafo 1 del Patto8:
+
+7
+8
+
+a)
+
+delle riserve, comunicazioni e notifiche ricevute secondo l’articolo 2 del
+presente Protocollo;
+
+b)
+
+delle dichiarazioni fatte in virtù degli articoli 4 e 5 del presente Protocollo;
+
+e)
+
+delle firme apposte al presente Protocollo e degli strumenti di ratifica e
+d’adesione depositati conformemente all’articolo 7 del presente Protocollo;
+
+d)
+
+della data in cui il presente Protocollo entrerà in vigore in conformità
+all’articolo 8.
+
+RS 0.103.2
+RS 0.103.2
+
+3
+
+0.103.22
+
+Diritti dell’uomo e libertà fondamentali
+
+Art. 11
+1. Il presente Protocollo, di cui i testi arabo, cinese, francese, inglese, russo e
+spagnolo fanno egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
+2. Il Segretario generale delle Nazioni Unite trasmetterà copie autenticate del
+presente Protocollo a tutti gli Stati indicati all’articolo 48 del Patto9.
+(Seguono le firme)
+
+9
+
+4
+
+RS 0.103.2
+
+0.103.22
+
+Diritti civili e politici
+
+Campo d'applicazione del protocollo il 21 agosto 2003
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Australia
+Austria
+Azerbaigian*
+Belgio
+Bosnia e Erzegovina
+Bulgaria
+Capo Verde
+Cipro
+Colombia
+Costa Rica
+Croazia
+Danimarca
+Ecuador
+Finlandia*
+Georgia
+Germania*
+Gibuti
+Grecia*
+Irlanda
+Islanda
+Italia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Malta
+Monaco
+Mozambico
+Namibia
+Nepal
+Norvegia
+Nuova Zelanda
+Paesi Bassi*
+Antille olandesi
+Aruba
+Panama
+Paraguay
+Portogallo
+Regno Unito
+Guernesey
+Isola di Man
+Jersey
+Romania
+
+2 ottobre
+2 marzo
+22 gennaio
+8 dicembre
+16 marzo
+10 agosto
+19 maggio
+10 settembre
+5 agosto
+5 giugno
+12 ottobre
+24 febbraio
+23 febbraio
+4 aprile
+22 marzo
+18 agosto
+5 novembre
+5 maggio
+18 giugno
+2 aprile
+14 febbraio
+10 dicembre
+27 marzo
+12 febbraio
+26 gennaio
+29 dicembre
+28 marzo
+21 luglio
+28 novembre
+4 marzo
+5 settembre
+22 febbraio
+26 marzo
+26 marzo
+26 marzo
+21 gennaio
+18 agosto
+17 ottobre
+10 dicembre
+10 dicembre
+10 dicembre
+10 dicembre
+27 febbraio
+
+Entrata in vigore
+
+1990 A
+1993
+1999 A
+1998
+2001
+1999
+2000 A
+1999 A
+1997 A
+1998
+1995 A
+1994
+1993 A
+1991
+1999 A
+1992
+2002 A
+1997 A
+1993 A
+1991
+1995
+1998 A
+2002
+1992
+1995 A
+1994 A
+2000 A
+1993 A
+1994 A
+1998 A
+1991
+1990
+1991
+1991
+1991
+1993 A
+2003 A
+1990
+1999
+1999
+1999
+1999
+1991
+
+11 luglio
+2 giugno
+22 aprile
+8 marzo
+16 giugno
+10 novembre
+19 agosto
+10 dicembre
+5 novembre
+5 settembre
+12 gennaio
+24 maggio
+23 maggio
+11 luglio
+22 giugno
+18 novembre
+5 febbraio
+5 agosto
+18 settembre
+11 luglio
+14 maggio
+10 marzo
+27 giugno
+12 maggio
+26 aprile
+29 marzo
+28 giugno
+21 ottobre
+28 febbraio
+4 giugno
+5 dicembre
+11 luglio
+11 luglio
+11 luglio
+11 luglio
+21 aprile
+18 novembre
+11 luglio
+10 marzo
+10 marzo
+10 marzo
+10 marzo
+11 luglio
+
+1991
+1993
+1999
+1999
+2001
+1999
+2000
+1999
+1997
+1998
+1996
+1994
+1993
+1991
+1999
+1992
+2003
+1997
+1993
+1991
+1995
+1999
+2002
+1992
+1995
+1995
+2000
+1993
+1995
+1998
+1991
+1991
+1991
+1991
+1991
+1993
+2003
+1991
+2000
+2000
+2000
+2000
+1991
+5
+
+0.103.22
+
+Diritti dell’uomo e libertà fondamentali
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Seychelles
+Serbia e Montenegro
+Slovacchia
+Slovenia
+Spagna
+Sudafrica
+Svezia*
+Svizzera
+Turkmenistan
+Ungheria
+Uruguay
+Venezuela
+
+15 dicembre
+6 settembre
+22 giugno
+10 marzo
+11 aprile
+28 agosto
+11 maggio
+16 giugno
+11 gennaio
+24 febbraio
+21 gennaio
+22 febbraio
+
+*
+
+6
+
+Entrata in vigore
+
+1994 A
+2001 A
+1999
+1994
+1991
+2002 A
+1990
+1994 A
+2000 A
+1994 A
+1993
+1993
+
+15 marzo
+6 dicembre
+22 settembre
+10 giugno
+11 luglio
+28 novembre
+11 luglio
+16 settembre
+11 aprile
+24 maggio
+21 aprile
+22 maggio
+
+1995
+2001
+1999
+1994
+1991
+2002
+1991
+1994
+2000
+1994
+1993
+1993
+
+Le riserve, dichiarazioni e obbiezioni non sono pubblicate nella RU. I testi francese e
+inglese, possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ o ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
