@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordinanza del 1<sup>o</sup> ottobre 1984 sull'acquisto di fondi da parte di persone all'estero (OAFE)"
 short: "OAFE"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20040701-it-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20050401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di persone all’estero
 211.412.411
 
 (OAFE)
-del 1° ottobre 1984 (Stato 1° giugno 2004)
+del 1° ottobre 1984 (Stato 22 marzo 2005)
 
 Il Consiglio federale svizzero,
 visto l’articolo 36 capoverso 1 della legge federale del 16 dicembre 19831
@@ -37,8 +37,10 @@ effettivo è l’acquisto di fondi (art. 4 cpv. 1 lett. e LAFE) che non possono
 essere acquistati senza autorizzazione in virtù dell’articolo 2 capoverso 2 lettera a LAFE;
 b.4 l’assunzione di un fondo, il cui acquisto non è possibile senza autorizzazione
 in virtù dell’articolo 2 capoverso 2 lettera a LAFE, congiuntamente a un
-patrimonio o a un’azienda (art. 181 CO5) oppure mediante fusione, scissione, trasformazione di società o trasferimento di patrimonio in virtù della legge del 3 ottobre 20036 sulla fusione (LFus), se ciò porta all’aumento dei
-diritti dell’acquirente su questo fondo;
+patrimonio o a un’azienda (art. 181 Codice delle obbligazioni5) oppure
+mediante fusione, scissione, trasformazione di società o trasferimento di
+patrimonio in virtù della legge del 3 ottobre 20036 sulla fusione (LFus), se
+ciò porta all’aumento dei diritti dell’acquirente su questo fondo;
 c.
 
 l’acquisto di quote in una società proprietaria di un’abitazione, che serve
@@ -301,7 +303,7 @@ Art. 11
 
 Condizioni e oneri
 
-1 Se l’acquirente, il coniuge o un suo figlio minore di 20 anni sono già proprietari di
+1 Se l’acquirente, il coniuge o un suo figlio minore di 18 anni sono già proprietari di
 
 un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c LAFE, di
 un’abitazione di vacanza o di un’unità di abitazione in apparthotel, l’acquisto di un
@@ -335,8 +337,7 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 (RU 2003 1635).
 Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1115).
-Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1115).
+Nuovo testo giusta il n. I dell’O del 4 mar. 2005 (RU 2005 1341).
 
 5
 
