@@ -4,8 +4,8 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/164"
 title: "Regolamento interno del Consiglio dei Politecnici federali del 25 gennaio 2001 (Regolamento interno del Consiglio dei PF)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del Consiglio dei Politecnici federali
 414.110.2
 
 (Regolamento interno del Consiglio dei PF)
-del 25 gennaio 2001 (Stato 5 febbraio 2002)
+del 25 gennaio 2001 (Stato 17 dicembre 2002)
 
 Il Consiglio dei PF,
 visto l’articolo 25 capoverso 1 lettera i della legge federale del 4 ottobre 19911 sui
@@ -46,11 +46,12 @@ necessario.
 3 I partecipanti alle sedute ricevono gli incarti degli affari che sono trattati in loro
 
 presenza.
-4 L’ordine del giorno è fissato in base agli affari pronti per una decisione al mo-
+4 L’ordine
 
-mento della seduta e alle proposte inoltrate antecedentemente dal Consiglio dei PF,
-dai presidenti dei PF, dai direttori degli istituti di ricerca e dai rappresentanti delle
-assemblee delle scuole politecniche.
+del giorno è fissato in base agli affari pronti per una decisione al
+momento della seduta e alle proposte inoltrate antecedentemente dal Consiglio dei
+PF, dai presidenti dei PF, dai direttori degli istituti di ricerca e dai rappresentanti
+delle assemblee delle scuole politecniche.
 Art. 3
 
 Partecipanti alle sedute
@@ -71,9 +72,8 @@ RS 414.110
 
 Scuola universitaria
 
-3 Le questioni concernenti il personale e l’attività giurisdizionale nonché le que-
-
-stioni che esigono discrezione per garantire la protezione della personalità, sono
+3 Le questioni concernenti il personale e l’attività giurisdizionale nonché le
+questioni che esigono discrezione per garantire la protezione della personalità, sono
 trattate nella composizione prevista dal capoverso 1.
 4 Le nomine dei professori sono trattate in presenza dei presidenti dei PF.
 5 Per trattare determinati affari, il presidente può farsi accompagnare da collabora-
@@ -91,6 +91,12 @@ Diritto di proposta e di voto
 2 I presidenti dei PF, i direttori degli istituti di ricerca e i rappresentanti delle assemblee della scuola hanno il diritto di presentare proposte conformemente alle competenze attribuite loro dalla legge e dall’ordinanza.
 3 Gli altri partecipanti alle sedute dispongono di un voto consultivo.
 
+Art. 4a2
+
+Quorum
+
+Il Consiglio può deliberare se sono presenti alla riunione almeno cinque dei suoi
+membri.
 Art. 5
 
 Svolgimento delle sedute
@@ -103,16 +109,23 @@ motivata e l’accordo di due terzi dei membri del Consiglio dei PF presenti all
 3 È tenuto un processo verbale di ogni seduta in cui è riassunto l’esito delle votazioni e sono riportate testualmente le proposte e le decisioni.
 4 I membri del Consiglio dei PF, i presidenti dei PF ed i direttori degli istituti di ricerca ricevono il verbale integrale. I rappresentanti delle assemblee di scuola ricevono il verbale relativo agli affari trattati in loro presenza (seduta con invitati).
 5 Ogni affare deve essere concluso con una decisione presa in base ad una proposta
-motivata per scritto e a un progetto scritto di un dispositivo di decisione che descrive le misure d’esecuzione.
-6 Il Consiglio dei PF decide a maggioranza semplice dei votanti. In caso di parità, è
-
-determinante il voto del presidente.
+motivata per scritto e a un progetto scritto di un dispositivo di decisione che
+descrive le misure d’esecuzione.
 
 2
+
+2
+
+Introdotto dal n. I dell’O del Consiglio dei PF del 14 nov. 2002, in vigore dal 1° gen.
+2003 (RU 2002 4000).
 
 Regolamento interno del Consiglio dei PF
 
 414.110.2
+
+6 Il Consiglio dei PF decide a maggioranza semplice dei votanti. In caso di parità, è
+
+determinante il voto del presidente.
 
 Sezione 2: Decisioni per circolazione degli atti
 Art. 6
@@ -160,13 +173,9 @@ d.
 trasferisce ai PF ed agli istituti di ricerca i crediti iscritti nelle rubriche del
 preventivo del Consiglio dei PF;
 
-e.2 è responsabile della costituzione, della modifica e della risoluzione dei rapporti di lavoro degli impiegati del Consiglio dei PF nonché di tutte le decisioni concernenti i suddetti rapporti di lavoro; egli può delegare questa competenza al vicepresidente;
-f.
+e.3 è responsabile della costituzione, della modifica e della risoluzione dei rapporti di lavoro degli impiegati del Consiglio dei PF nonché di tutte le
+3
 
-2
-
-decide su tutti gli affari che, la legge e l’ordinanza, non affidano a un altro
-organo.
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 15 nov. 2001, in vigore dal
 1° gen. 2002 (RU 2002 205).
 
@@ -175,6 +184,13 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 15 nov. 2001, in vi
 414.110.2
 
 Scuola universitaria
+
+decisioni concernenti i suddetti rapporti di lavoro; egli può delegare questa
+competenza al vicepresidente;
+f.
+
+decide su tutti gli affari che, la legge e l’ordinanza, non affidano a un altro
+organo.
 
 2 Informa il Consiglio dei PF sulle decisioni importanti al più tardi in occasione
 
@@ -190,7 +206,7 @@ gestisce gli affari operativi del Consiglio dei PF;
 
 b.
 
-istituisce gli stati maggiori del Consiglio dei PF;
+...4
 
 c.
 
@@ -206,6 +222,23 @@ e.
 
 assiste il presidente nell’adempimento dei suoi compiti.
 
+Art. 9a5
+
+Segretario generale
+
+Il segretario generale:
+a.
+
+dirige la segreteria generale;
+
+b.
+
+nomina gli stati maggiori del Consiglio dei PF;
+
+c.
+
+rappresenta i delegati.
+
 Sezione 5: Conferenza presidenziale
 Art. 10
 
@@ -219,7 +252,20 @@ d’impedimento possono farsi rappresentare da un membro della direzione del lor
 istituto.
 2 La conferenza presidenziale è diretta dal delegato del Consiglio dei PF.
 
+4
+5
+
+4
+
+Abrogata n. I dell’O del Consiglio dei PF del 14 nov. 2002 (RU 2002 4000).
+Introdotto dal n. I dell’O del Consiglio dei PF del 14 nov. 2002, in vigore dal 1° gen.
+2003 (RU 2002 4000).
+
+Regolamento interno del Consiglio dei PF
+
 Art. 11
+
+414.110.2
 
 Compiti
 
@@ -227,8 +273,8 @@ Compiti
 
 segnatamente quelli che riguardano il coordinamento.
 2 In particolare tratta tutti gli affari previsti per le sedute del Consiglio dei PF in base
-all’ordine del giorno provvisorio.
 
+all’ordine del giorno provvisorio.
 Art. 12
 
 Sedute
@@ -237,16 +283,10 @@ Sedute
 
 ma almeno prima di ogni seduta del Consiglio dei PF.
 2 Sedute straordinarie possono essere convocate dal presidente o dal delegato del
+
 Consiglio dei PF o su proposta del presidente di un PF o del direttore di un istituto
 di ricerca.
-
-4
-
-Regolamento interno del Consiglio dei PF
-
 Art. 13
-
-414.110.2
 
 Altre riunioni
 
@@ -275,17 +315,8 @@ Partecipazione
 secondo gli stessi principi.
 2 Ove si tratti di decisioni da adottare, i documenti posti in consultazione devono
 
-contenere almeno i progetti di una proposta motivata e di un dispositivo di decisione.
-
-Sezione 7: Informazione
-Art. 16
-1 Le persone toccate da una decisione sono informate in ogni caso.
-2 Salvo che il Consiglio dei PF non decida altrimenti, possono essere divulgate in-
-
-formazioni circa le sedute.
-3 Al termine di ogni seduta, il Consiglio dei PF decide se i media debbano essere
-
-informati. In caso affermativo, definisce il contenuto dell’informazione.
+contenere almeno i progetti di una proposta motivata e di un dispositivo di
+decisione.
 
 5
 
@@ -293,12 +324,20 @@ informati. In caso affermativo, definisce il contenuto dell’informazione.
 
 Scuola universitaria
 
+Sezione 7: Informazione
+Art. 16
+1 Le persone toccate da una decisione sono informate in ogni caso.
+2 Salvo che il Consiglio dei PF non decida altrimenti, possono essere divulgate
+informazioni circa le sedute.
+3 Al termine di ogni seduta, il Consiglio dei PF decide se i media debbano essere
+informati. In caso affermativo, definisce il contenuto dell’informazione.
+
 Sezione 8: Disposizioni finali
 Art. 17
 
 Diritto previgente: abrogazione
 
-Il Regolamento interno del Consiglio dei Politecnici federali del 26 gennaio 19943 è
+Il Regolamento interno del Consiglio dei Politecnici federali del 26 gennaio 19946 è
 abrogato.
 Art. 18
 
@@ -306,7 +345,7 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° febbraio 2001.
 
-3
+6
 
 6
 

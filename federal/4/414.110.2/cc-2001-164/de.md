@@ -4,8 +4,8 @@ sr: "414.110.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/164"
 title: "Geschäftsordnung des Rates der eidgenössischen Technischen Hochschulen vom 25. Januar 2001 (Geschäftsordnung ETH-Rat)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/164/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-164-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Eidgenössischen Technischen Hochschulen
 414.110.2
 
 (Geschäftsordnung ETH-Rat)
-vom 25. Januar 2001 (Stand am 5. Februar 2002)
+vom 25. Januar 2001 (Stand am 17. Dezember 2002)
 
 Der ETH-Rat,
 gestützt auf Artikel 25 Absatz 1 Buchstabe i des ETH-Gesetzes
@@ -42,9 +42,9 @@ Sitzungsvorbereitung
 
 gabe von Zeit und Ort der Sitzung zusammen mit den Akten spätestens 14 Tage vor
 der Sitzung zugestellt.
-2 Eine Verkürzung dieser Zustellfrist ist nur zulässig, wenn es die Dringlichkeit ei-
+2 Eine Verkürzung dieser Zustellfrist ist nur zulässig, wenn es die Dringlichkeit
 
-nes Geschäftes erfordert.
+eines Geschäftes erfordert.
 3 Die Sitzungsteilnehmerinnen und -teilnehmer erhalten die Akten zu denjenigen
 
 Geschäften, die in ihrer Anwesenheit behandelt werden.
@@ -95,6 +95,11 @@ Vertreterinnen und Vertreter der Hochschulversammlungen haben gemäss ihrer Zust
 3 Die übrigen Teilnehmerinnen und Teilnehmer an der Sitzung haben beratende
 Stimme.
 
+Art. 4a2
+
+Beschlussfähigkeit
+
+Der ETH-Rat ist beschlussfähig, wenn mindestens fünf seiner Mitglieder an der Sitzung anwesend sind.
 Art. 5
 
 Sitzungsablauf
@@ -106,6 +111,18 @@ Streichung von Traktanden werden mit dem einfachen Mehr der stimmenden Mitgliede
 2 Die Aufnahme eines neuen Traktandums bedarf eines schriftlichen begründeten
 Antrages sowie der Zustimmung von zwei Dritteln der anwesenden Mitglieder des
 ETH-Rates.
+
+2
+
+2
+
+Eingefügt durch Ziff. I der V des ETH-Rates vom 14. Nov. 2002, in Kraft seit 1. Jan.
+2003 (AS 2002 4000).
+
+Geschäftsordnung ETH-Rat
+
+414.110.2
+
 3 Über die Sitzungen wird ein Protokoll geführt, das die abgegebenen Voten in Zu-
 
 sammenfassung und die Anträge und Beschlüsse im Wortlaut festhält.
@@ -114,13 +131,6 @@ sammenfassung und die Anträge und Beschlüsse im Wortlaut festhält.
 der Forschungsanstalten erhalten das vollständige Protokoll. Die Vertreter der
 Hochschulversammlungen erhalten das Protokoll zu denjenigen Geschäften, die in
 ihrer Anwesenheit behandelt worden sind (Sitzung mit Gästen).
-
-2
-
-Geschäftsordnung ETH-Rat
-
-414.110.2
-
 5 Zu jedem Geschäft wird aufgrund eines schriftlich begründeten Antrages und eines
 schriftlichen Entwurfes zu einem Beschlussesdispositiv, das auch Auskunft über den
 Vollzug gibt, Beschluss gefasst.
@@ -158,6 +168,11 @@ Vollzug nicht direkt beauftragt sind;
 b.
 
 vertritt den ETH-Bereich beziehungsweise den ETH-Rat nach aussen;
+3
+
+414.110.2
+
+Hochschule
 
 c.
 
@@ -167,13 +182,7 @@ d.
 
 überträgt den ETH und den Forschungsanstalten Kredite aus den beim ETHRat eingestellten Kreditrubriken des Voranschlages;
 
-3
-
-414.110.2
-
-Hochschule
-
-e.2 ist zuständig für die Begründung, Aenderung und Beendigung der Arbeitsverhältnisse der Angestellten des ETH-Rates sowie für sämtliche mit den
+e.3 ist zuständig für die Begründung, Aenderung und Beendigung der Arbeitsverhältnisse der Angestellten des ETH-Rates sowie für sämtliche mit den
 Arbeitsverhältnissen zusammenhängenden Entscheide; er kann diese Befugnis an den Vizepräsidenten abtreten;
 f.
 
@@ -194,7 +203,7 @@ leitet die dem ETH-Rat obliegenden operativen Geschäfte;
 
 b.
 
-setzt die Stäbe des ETH-Rates ein;
+... 4
 
 c.
 
@@ -210,6 +219,23 @@ e.
 
 unterstützt den Präsidenten bei der Erfüllung seiner Aufgaben.
 
+Art. 9a5
+
+Generalsekretär
+
+Der Generalsekretär:
+a.
+
+leitet das Generalsekretariat;
+
+b.
+
+setzt die Stäbe des ETH-Rates ein;
+
+c.
+
+vertritt den Delegierten.
+
 5. Abschnitt: Präsidialkonferenz
 Art. 10
 
@@ -218,6 +244,22 @@ Zusammensetzung und Organisation
 1 An der Präsidialkonferenz nehmen die Präsidenten der ETH, die Direktoren der
 
 Forschungsanstalten, der Präsident, der Delegierte und der Generalsekretär des
+3
+4
+5
+
+4
+
+Fassung gemäss Ziff. I der V des ETH-Rates vom 15. Nov. 2001, in Kraft seit 1. Jan.
+2002 (AS 2002 205).
+Aufgehoben durch Ziff. I der V des ETH-Rates vom 14. Nov. 2002 (AS 2002 4000).
+Eingefügt durch Ziff. I der V des ETH-Rates vom 14. Nov. 2002, in Kraft seit 1. Jan.
+2003 (AS 2002 4000).
+
+Geschäftsordnung ETH-Rat
+
+414.110.2
+
 ETH-Rates sowie eine Protokollführerin oder ein Protokollführer teil. Die Teilnehmenden können sich an den Sitzungen von Mitarbeitenden und Fachleuten begleiten
 lassen. Die Präsidenten der ETH und die Direktoren der Forschungsanstalten können sich im Falle ihrer Verhinderung durch ein Mitglied der Schuhl- bzw. Anstaltsleitung vertreten lassen.
 2 Die Präsidialkonferenz wird vom Delegierten des ETH-Rates geleitet.
@@ -226,26 +268,15 @@ Art. 11
 
 Aufgaben
 
-1 Die Präsidialkonferenz behandelt alle wichtigen Geschäfte des ETH-Bereichs, na-
+1 Die
 
-mentlich diejenigen, welche die Koordination betreffen.
+Präsidialkonferenz behandelt alle wichtigen Geschäfte des ETH-Bereichs,
+namentlich diejenigen, welche die Koordination betreffen.
+
 2 Insbesondere behandelt sie alle für die Sitzungen des ETH-Rates traktandierten
 
 Geschäfte aufgrund einer provisorischen Traktandenliste.
-
-2
-
-4
-
-Fassung gemäss Ziff. I der V des ETH-Rates vom 15. Nov. 2001, in Kraft seit 1. Jan.
-2002
-(AS 2002 205).
-
-Geschäftsordnung ETH-Rat
-
 Art. 12
-
-414.110.2
 
 Sitzungen
 
@@ -284,6 +315,13 @@ Mitwirkung
 1 Nach den gleichen Regeln werden die Vernehmlassungen bei den Angehörigen der
 
 Anstalten, die das Gesetz vorschreibt, durchgeführt.
+
+5
+
+414.110.2
+
+Hochschule
+
 2 Die Vernehmlassungsunterlagen enthalten, soweit Beschlüsse beabsichtigt sind,
 
 mindestens die Entwürfe zu einem begründeten Antrag und zu einem Beschlussesdispositiv.
@@ -298,25 +336,19 @@ werden.
 
 den. Findet eine Information statt, legt er den Inhalt fest.
 
-5
-
-414.110.2
-
-Hochschule
-
 8. Abschnitt: Schlussbestimmungen
 Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung ETH-Rat vom 26. Januar 19943 wird aufgehoben.
+Die Geschäftsordnung ETH-Rat vom 26. Januar 19946 wird aufgehoben.
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2001 in Kraft.
 
-3
+6
 
 6
 
