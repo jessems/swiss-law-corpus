@@ -4,14 +4,15 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocollo del 1978 relativo alla Convenzione internazionale del 1973 per la prevenzione dell'inquinamento da parte delle navi, del 17 febbraio 1978 (con allegati)"
 lang: "it"
-version: "2003-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20030927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20030927-it-pdf-a.pdf"
+version: "2005-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20050121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20050121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.814.288.2
+
 Traduzione1
 
-0.814.288.2
 Protocollo del 1978
 relativo alla Convenzione internazionale del 1973
 per la prevenzione dell’inquinamento da parte delle navi
@@ -20,11 +21,12 @@ Approvato dall’Assemblea federale il 9 marzo 19872
 Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
 Entrato in vigore per la Svizzera il 15 marzo 1988
 
-(Stato 2 settembre 2003)
+(Stato 12 aprile 2005)
 
 Le Parti contraenti del presente Protocollo,
-Riconoscendo il significativo contributo che può essere dato, dalla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi, alla
-protezione dell’ambiente marino contro l’inquinamento da parte delle navi,
+Riconoscendo il significativo contributo che può essere dato, dalla Convenzione
+internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi,
+alla protezione dell’ambiente marino contro l’inquinamento da parte delle navi,
 Riconoscendo altresì la necessità di migliorare ulteriormente la prevenzione ed il
 controllo dell’inquinamento marino da parte delle navi e in particolare delle navi
 petroliere,
@@ -33,9 +35,10 @@ presto e il più ampiamente possibile,
 Essendo consce però della necessità di rimandare l’applicazione dell’Annesso II
 della suddetta Convenzione fino a quando siano stati soddisfacentemente risolti certi
 problemi tecnici,
-Considerando che questi obiettivi possono ottimamente essere raggiunti con la stipula di un Protocollo relativo alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi,
+Considerando che questi obiettivi possono ottimamente essere raggiunti con la
+stipula di un Protocollo relativo alla Convenzione internazionale del 1973 per la
+prevenzione dell’inquinamento da parte delle navi,
 Hanno convenuto quanto segue:
-
 Art. I
 
 Obblighi generali
@@ -46,26 +49,25 @@ a)
 al presente Protocollo ed al suo Annesso3 allegato che ne costituisce parte
 integrante; e
 
-b)
-
-alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi (da qui in avanti indicata come «la Convenzione»)
-con le modifiche e le aggiunte stabilite nel presente Protocollo.
-
 RU 1988 1652; FF 1986 II 541
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
 2
 Art. 3 lett. a del DF del 17 feb. 1978 (RU 1988 1240).
 3
-Il testo di tale Annesso e le sue modificazioni, non è pubblicato nella Raccolta delle leggi
-federali. Estratti possono essere ottenuti presso l’Ufficio centrale federale degli stampati e
-del materiale, 3000 Berna (vedi RU 1989 636, 1993 2522).
+Il testo di tale annesso e le sue modificazioni, non è pubblicato nella RU. Estratti possono
+essere ottenuti presso l’UFCL, vendita di pubblicazioni ufficiali, 3003 Berna (vedi RU
+1989 636, 1993 2522).
 
 1
 
 0.814.288.2
+b)
 
 Protezione dell’equilibrio ecologico
+
+alla Convenzione internazionale del 1973 per la prevenzione dell’inquinamento da parte delle navi (da qui in avanti indicata come «la Convenzione»)
+con le modifiche e le aggiunte stabilite nel presente Protocollo.
 
 2. Le disposizioni della Convenzione e del presente Protocollo devono essere lette e
 interpretate come un unico strumento.
@@ -102,16 +104,22 @@ Art. IV
 
 Firma, ratifica, accettazione, approvazione e adesione
 
-1. Il presente Protocollo sarà aperto presso la sede dell’Organizzazione, per la firma, dal 1° giugno 1978 al 1° maggio 1979 e rimarrà indi aperto per l’adesione. Gli
-Stati possono divenire Parti contraenti del presente Protocollo mediante:
-
+1. Il presente Protocollo sarà aperto presso la sede dell’Organizzazione, per la firma,
+dal 1° giugno 1978 al 1° maggio 1979 e rimarrà indi aperto per l’adesione. Gli Stati
+possono divenire Parti contraenti del presente Protocollo mediante:
+a)
 4
 
 2
 
-a)
-
 firma senza riserva per ratifica, accettazione o approvazione; oppure
+
+Dopo il 22 maggio 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima
+Internazionale».
+
+Inquinamento da parte delle navi – Conv..
+
+0.814.288.2
 
 b)
 
@@ -122,14 +130,8 @@ c)
 
 adesione.
 
-Dopo il 22 maggio 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima
-Internazionale».
-
-Inquinamento da parte delle navi – Conv..
-
-0.814.288.2
-
-2. Ratifica, accettazione, approvazione o adesione saranno effettuate mediante deposito di uno strumento a tale effetto presso la Segreteria generale dell’Organizzazione.
+2. Ratifica, accettazione, approvazione o adesione saranno effettuate mediante
+deposito di uno strumento a tale effetto presso la Segreteria generale dell’Organizzazione.
 Art. V
 
 Entrata in vigore
@@ -148,57 +150,68 @@ Art. VI
 Modifiche
 
 Le procedure indicate nell’articolo 16 della Convenzione circa le modifiche agli
-articoli, ad un Annesso e ad una Appendice ad un Annesso della Convenzione si applicheranno rispettivamente alle modifiche agli articoli, all’Annesso e ad un’Appendice all’Annesso del presente Protocollo.
+articoli, ad un Annesso e ad una Appendice ad un Annesso della Convenzione si
+applicheranno rispettivamente alle modifiche agli articoli, all’Annesso e ad un’Appendice all’Annesso del presente Protocollo.
 Art. VII
 
 Denuncia
 
-1. Il presente Protocollo può essere denunciato da qualsiasi Parte contraente del
-presente Protocollo in qualsiasi data dopo trascorsi 5 anni dalla data in cui il Protocollo è entrato in vigore per quella Parte.
-2. La denuncia deve avvenire mediante deposito di uno strumento di denuncia presso la Segreteria dell’Organizzazione.
+1. Il presente Protocollo può essere denunciato da qualsiasi Parte contraente del presente Protocollo in qualsiasi data dopo trascorsi 5 anni dalla data in cui il Protocollo
+è entrato in vigore per quella Parte.
+2. La denuncia deve avvenire mediante deposito di uno strumento di denuncia
+presso la Segreteria dell’Organizzazione.
 3. Una denuncia avrà effetto 12 mesi dopo il ricevimento della notifica da parte
-della Segreteria generale dell’Organizzazione o dopo il termine di qualsiasi altro periodo più lungo eventualmente indicato nella notifica.
+della Segreteria generale dell’Organizzazione o dopo il termine di qualsiasi altro
+periodo più lungo eventualmente indicato nella notifica.
 Art. VIII
 
 Depositario
 
 1. Il presente Protocollo sarà depositato presso la Segreteria generale dell’Organizzazione (da qui in avanti indicata come «il Depositario»).
 2. Il Depositario deve:
-a)
 
-informare tutti gli Stati che hanno firmato il presente Protocollo o che vi
-hanno aderito su:
-i) ogni nuova firma o nuovo deposito di uno strumento di ratifica, accettazione, approvazione o adesione, insieme con la relativa data;
-ii) data di entrata in vigore del presente Protocollo;
 3
 
 0.814.288.2
 
 Protezione dell’equilibrio ecologico
 
+a)
+
+informare tutti gli Stati che hanno firmato il presente Protocollo o che vi
+hanno aderito su:
+i) ogni nuova firma o nuovo deposito di uno strumento di ratifica, accettazione, approvazione o adesione, insieme con la relativa data;
+ii) data di entrata in vigore del presente Protocollo;
 iii) deposito di ogni strumento di denuncia del presente Protocollo insieme
-con la data in cui esso è stato ricevuto e la data alla quale la denuncia
-ha effetto;
-iv) ogni decisione presa secondo l’articolo II paragrafo 1 del presente
-Protocollo;
+con la data in cui esso è stato ricevuto e la data alla quale la denuncia ha
+effetto;
+iv) ogni decisione presa secondo l’articolo II paragrafo 1 del presente Protocollo;
+
 b)
 
 trasmettere copie autentiche legalizzate del presente Protocollo a tutti gli
 Stati che hanno firmato il presente Protocollo o vi hanno aderito.
 
 3. Appena il presente Protocollo entrerà in vigore, una copia autentica legalizzata di
-esso sarà trasmessa dal Depositario al Segretariato delle Nazioni Unite per registrazione e pubblicazione secondo l’articolo 102 della Carta delle Nazioni Unite.
+esso sarà trasmessa dal Depositario al Segretariato delle Nazioni Unite per registrazione e pubblicazione secondo l’articolo 102 della Carta delle Nazioni Unite5.
 Art. IX
 
 Lingue
 
 Il presente Protocollo viene redatto in originale unico nelle lingue inglese, francese,
-russa e spagnola, ogni testo essendo ugualmente autentico. Saranno preparate, e depositate con l’originale firmato, traduzioni ufficiali nelle lingue araba, tedesca, italiana e giapponese.
-In fede di che, i sottoscritti, debitamente a ciò autorizzati dai rispettivi governi, hanno firmato il presente Protocollo.
+russa e spagnola, ogni testo essendo ugualmente autentico. Saranno preparate, e
+depositate con l’originale firmato, traduzioni ufficiali nelle lingue araba, tedesca,
+italiana e giapponese.
+In fede di che, i sottoscritti, debitamente a ciò autorizzati dai rispettivi governi,
+hanno firmato il presente Protocollo.
 Fatto a Londra il 7 febbraio 1978.
 (Seguono le firme)
 
+5
+
 4
+
+RS 0.120
 
 Inquinamento da parte delle navi – Conv..
 
@@ -212,41 +225,39 @@ Consce della necessità di proteggere l’ambiente in generale e l’ambiente ma
 particolare,
 Riconoscendo che gli scarichi deliberati, per negligenza o accidentali, di idrocarburi
 ed altre sostanze nocive da parte di navi costituiscono una grave fonte di inquinamento,
-Riconoscendo anche l’importanza della Convenzione internazionale del 19545 per la
+Riconoscendo anche l’importanza della Convenzione internazionale del 19546 per la
 prevenzione dell’inquinamento delle acque marine provocato da idrocarburi, primo
-strumento multilaterale che abbia avuto per obiettivo essenziale la protezione dell’ambiente, e sensibili al notevole contributo che tale Convenzione ha dato alla preservazione dei mari e dei litorali dall’inquinamento,
+strumento multilaterale che abbia avuto per obiettivo essenziale la protezione dell’ambiente, e sensibili al notevole contributo che tale Convenzione ha dato alla
+preservazione dei mari e dei litorali dall’inquinamento,
 Desiderose di porre fine all’inquinamento intenzionale dell’ambiente marino causato
 da idrocarburi e da altre sostanze nocive e di ridurre al massimo gli scarichi accidentali di questo tipo di sostanze,
 Ritenendo che il mezzo migliore per realizzare tale obiettivo sia di fissare delle
 norme di portata universale e che non si limitino all’inquinamento causato da idrocarburi,
 Hanno convenuto quanto segue:
-
 Art. 1
 
 Obblighi generali derivanti dalla Convenzione
 
 1. Le Parti della Convenzione si impegnano a dare efficacia alle disposizioni della
-presente Convenzione, nonché a quelle degli Allegati6 dai quali sono vincolate al fine di prevenire l’inquinamento dell’ambiente marino dovuto allo scarico di sostanze
-nocive o di effluenti contenenti tali sostanze che contravvengono alle disposizioni
+presente Convenzione, nonché a quelle degli Allegati7 dai quali sono vincolate al
+fine di prevenire l’inquinamento dell’ambiente marino dovuto allo scarico di sostanze nocive o di effluenti contenenti tali sostanze che contravvengono alle disposizioni
 della Convenzione.
 2. Salvo espressa disposizione in senso contrario, ogni riferimento alla presente
 Convenzione costituisce al tempo stesso un riferimento ai suoi Protocolli e Allegati.
 
-5
 6
+7
 
 RS 0.814.288.1
 Il testo di tali Annessi non è pubblicato nella RU. Estratti possoono esere ottenuti, sotto il
-titolo «Conv. internazionale del 2 nov. 1973 per la prevenzione dell’inquinamentio
-causato da navi (Convenzione MARPOL 73/78). Annessi I – V con appendici», presso
-l’UFCL, Diffusione pubblicazioni, 3003 Berna, o all’indirizzo Internet
+titolo «Conv. internazionale del 2 nov. 1973 per la prevenzione dell’inquinamentio causato da navi (Convenzione MARPOL 73/78). Annessi I – V con appendici», presso l’UFCL,
+vendita di pubblicazioni ufficiali, 3003 Berna, o all’indirizzo Internet
 «www.bbl.admin.ch/bundespublikationen». (vedi RU 1989 866, 1990 1366, 1991 2077,
 1992 937, 1996 943, 2003 3229).
 
 5
 
 0.814.288.2
-
 Art. 2
 
 Protezione dell’equilibrio ecologico
@@ -260,8 +271,7 @@ Ai fini della presente Convenzione, salvo espressa disposizione in senso contrar
 
 2.
 
-«Sostanza nociva» indica ogni sostanza la cui introduzione in mare è suscettibile di mettere in pericolo la salute umana, di nuocere alle risorse biologiche, alla fauna ed alla flora marina, di recar pregiudizio alle attrattive del
-paesaggio o di ostacolare ogni altra legittima utilizzazione del mare, ed
+«Sostanza nociva» indica ogni sostanza la cui introduzione in mare è suscettibile di mettere in pericolo la salute umana, di nuocere alle risorse biologiche, alla fauna ed alla flora marina, di recar pregiudizio alle attrattive del paesaggio o di ostacolare ogni altra legittima utilizzazione del mare, ed
 include ogni sostanza sottoposta a controllo in base alla presente Convenzione.
 
 3.
@@ -270,20 +280,17 @@ a)
 
 b)
 
-7
 8
+9
 
 6
 
-«Rigetto», quando si riferisce alle sostanze nocive o ai liquidi contenenti tali sostanze, indica ogni scarico comunque proveniente da una
-nave, qualunque ne sia la causa, e comprende ogni scarico, evacuazione, versamento, fuga, scarico mediante pompaggio, emanazione o
-spurgo.
+«Rigetto», quando si riferisce alle sostanze nocive o ai liquidi contenenti tali sostanze, indica ogni scarico comunque proveniente da una nave,
+qualunque ne sia la causa, e comprende ogni scarico, evacuazione, versamento, fuga, scarico mediante pompaggio, emanazione o spurgo.
 Il «rigetto» non include:
 i) lo scarico secondo il significato della Convenzione sulla prevenzione dell’inquinamento marino causato dallo scarico di rifiuti o
-altre materie, adottata a Londra il 13 novembre 19727; né
-ii) gli scarichi di sostanze nocive che derivano direttamente dall’esposizione, dallo sfruttamento e dal trattamento connesso, al largo
-delle coste, delle risorse minerali del fondo dei mari e degli oceani;
-né
+altre materie, adottata a Londra il 13 novembre 19728; né
+ii) gli scarichi di sostanze nocive che derivano direttamente dall’esposizione, dallo sfruttamento e dal trattamento connesso, al largo delle coste, delle risorse minerali del fondo dei mari e degli oceani; né
 iii) gli scarichi di sostanze nocive effettuati ai fini di lecite ricerche
 scientifiche miranti a ridurre o a combattere l’inquinamento.
 
@@ -309,7 +316,7 @@ scarico in mare di una sostanza nociva o di effluenti contenenti una tale sostan
 
 7.
 
-«Organizzazione» indica l’Organizzazione8 intergovernativa consultiva della
+«Organizzazione» indica l’Organizzazione9 intergovernativa consultiva della
 navigazione marittima.
 
 RS 0.814.287
@@ -334,8 +341,10 @@ b.
 alle navi che non sono autorizzate a battere la bandiera di una Parte ma che
 operano sotto l’autorità di tale Parte.
 
-2. Nessuna disposizione del presente articolo potrebbe essere interpretata come suscettibile di recare pregiudizio ai diritti sovrani delle Parti sul fondo dei mari e sul
-sottosuolo adiacente alle coste ai fini dell’esplorazione e dello sfruttamento delle risorse naturali o come suscettibile di estendere tali diritti, in conformità del diritto
+2. Nessuna disposizione del presente articolo potrebbe essere interpretata come
+suscettibile di recare pregiudizio ai diritti sovrani delle Parti sul fondo dei mari e sul
+sottosuolo adiacente alle coste ai fini dell’esplorazione e dello sfruttamento delle
+risorse naturali o come suscettibile di estendere tali diritti, in conformità del diritto
 internazionale.
 3. La presente Convenzione non si applica né alle navi da guerra o alle navi da
 guerra ausiliarie né alle altre navi appartenenti ad uno Stato o gestite da tale Stato
@@ -349,10 +358,11 @@ Art. 4
 Violazioni
 
 1. Ogni violazione alle disposizioni della presente Convenzione è punita dalla legge
-dell’Autorità da cui dipende la nave in questione, qualunque sia il luogo in cui avviene l’infrazione. Se l’Autorità è informata di una tale infrazione ed è convinta che
-esistono prove sufficienti per permetterle di iniziare dei procedimenti per la presunta
-infrazione, essa inizia tali procedimenti al più presto possibile in conformità delle
-proprie leggi.
+dell’Autorità da cui dipende la nave in questione, qualunque sia il luogo in cui
+avviene l’infrazione. Se l’Autorità è informata di una tale infrazione ed è convinta
+che esistono prove sufficienti per permetterle di iniziare dei procedimenti per la
+presunta infrazione, essa inizia tali procedimenti al più presto possibile in conformità
+delle proprie leggi.
 2. Ogni violazione alle disposizioni della presente Convenzione commessa sotto la
 giurisdizione di una Parte della Convenzione è punita dalle leggi di tale Parte. Ogni
 qualvolta abbia luogo una tale infrazione, la Parte deve:
@@ -362,8 +372,8 @@ iniziare dei procedimenti conformemente alle proprie leggi; o
 
 b)
 
-fornire all’Autorità da cui dipende la nave le prove che possono essere in
-suo possesso per dimostrare che è avvenuta un’infrazione.
+fornire all’Autorità da cui dipende la nave le prove che possono essere in suo
+possesso per dimostrare che è avvenuta un’infrazione.
 
 3. Quando sono fornite all’Autorità da cui dipende la nave delle informazioni o
 delle prove relative ad un’infrazione della Convenzione da parte di una nave, tale
@@ -375,30 +385,33 @@ devono essere, per il loro rigore, di natura tale da scoraggiare gli eventuali t
 7
 
 0.814.288.2
-
 Art. 5
 
 Protezione dell’equilibrio ecologico
 
 Certificati e norme speciali concernenti l’ispezione della nave
 
-1. Subordinatamente alle disposizioni del paragrafo 2 del presente articolo, i certificati rilasciati dall’Autorità di una Parte della Convenzione conformemente alle disposizioni delle norme devono essere accettati dalle altre Parti contraenti e ritenuti, a
-tutti i fini previsti dalla presente Convenzione, come aventi la stessa validità di un
+1. Subordinatamente alle disposizioni del paragrafo 2 del presente articolo, i certificati rilasciati dall’Autorità di una Parte della Convenzione conformemente alle
+disposizioni delle norme devono essere accettati dalle altre Parti contraenti e ritenuti,
+a tutti i fini previsti dalla presente Convenzione, come aventi la stessa validità di un
 certificato rilasciato da loro stesse.
 2. Ogni nave che sia tenuta ad essere in possesso di un certificato rilasciato conformemente alle disposizioni contenute nelle norme è sottoposta, nei porti o nei terminali al largo, sotto la giurisdizione di un’altra Parte, ad una ispezione effettuata da
 funzionari debitamente autorizzati a tale scopo dalla detta Parte. Ogni ispezione di
 tal genere ha il solo scopo di verificare la presenza a bordo di un certificato in corso
 di validità, a meno che tale Parte non abbia precisi motivi per ritenere che le caratteristiche della nave o del suo equipaggiamento differiscano sensibilmente da quelle
 che sono scritte sul certificato. In tal caso, o ove non esista a bordo della nave un
-certificato in corso di validità, lo Stato che compie l’ispezione adotta le misure necessarie per impedire alla nave di salpare prima che possa farlo senza danno eccessivo per l’ambiente marino. Tuttavia, la detta Parte può autorizzare la nave a lasciare
-il porto o il terminale al largo per recarsi nell’appropriato cantiere di riparazione più
-vicino.
+certificato in corso di validità, lo Stato che compie l’ispezione adotta le misure
+necessarie per impedire alla nave di salpare prima che possa farlo senza danno
+eccessivo per l’ambiente marino. Tuttavia, la detta Parte può autorizzare la nave a
+lasciare il porto o il terminale al largo per recarsi nell’appropriato cantiere di riparazione più vicino.
 3. Se una Parte vieta ad una nave straniera l’accesso ad un porto o ad un terminale
 al largo che si trovi sotto la propria giurisdizione, o ove essa proceda ad un qualsiasi
 intervento nei confronti di tale nave prendendo a pretesto il fatto che la nave non è
 conforme alle disposizioni della presente Convenzione, la Parte avverte immediatamente il console o il rappresentante diplomatico della Parte di cui la nave è autorizzata a battere bandiera, o, in caso di impossibilità, l’Autorità da cui dipende la nave
-in questione. Prima di formulare un tale divieto e prima di procedere ad un tale intervento, la Parte chiede di consultare l’Autorità da cui dipende la nave. Viene anche
-avvertita l’Autorità quando una nave non ha a bordo un certificato in corso di validità conforme alle disposizioni contenute nelle norme.
+in questione. Prima di formulare un tale divieto e prima di procedere ad un tale
+intervento, la Parte chiede di consultare l’Autorità da cui dipende la nave. Viene
+anche avvertita l’Autorità quando una nave non ha a bordo un certificato in corso di
+validità conforme alle disposizioni contenute nelle norme.
 4. Le Parti applicano alle navi degli Stati che non sono Parti della Convenzione le
 norme della presente Convenzione nella misura in cui ciò è necessario per non far
 beneficiare tali navi di condizioni più favorevoli.
@@ -427,8 +440,8 @@ disposizioni contenute nelle norme. Nella misura del possibile, tale infrazione 
 portata a conoscenza del capitano della nave da parte dell’Autorità competente di
 tale Parte.
 4. Al ricevimento di tale prova, l’Autorità esamina la questione e può chiedere
-all’altra Parte di fornirle dati di fatto più completi o più conclusivi sull’infrazione.
-Se l’Autorità ritiene che la prova è sufficiente per permetterle di iniziare un procedimento, essa inizia un procedimento appena possibile e in conformità delle proprie
+all’altra Parte di fornirle dati di fatto più completi o più conclusivi sull’infrazione. Se
+l’Autorità ritiene che la prova è sufficiente per permetterle di iniziare un procedimento, essa inizia un procedimento appena possibile e in conformità delle proprie
 leggi. L’Autorità informa al più presto la Parte che le ha segnalato la presunta infrazione, nonché l’Organizzazione, dei procedimenti iniziati.
 5. Una Parte può ispezionare ogni nave, alla quale si applichi la presente Convenzione, che faccia scalo in un porto o in un terminale al largo sotto la propria giurisdizione quando un’altra Parte le chieda di procedere a tale indagine fornendo prove
 sufficienti che la nave ha scaricato in un qualunque luogo delle sostanze nocive o
@@ -488,13 +501,14 @@ Art. 9
 Altri Trattati ed interpretazione
 
 1. Con la sua entrata in vigore, la presente Convenzione sostituisce la Convenzione
-internazionale del 19549 per la prevenzione dell’inquinamento delle acque del mare da
+internazionale del 1954 per la prevenzione dell’inquinamento delle acque del mare da
 idrocarburi, ed emendamenti, nei confronti delle Parti della presente Convenzione.
 2. Nessuna disposizione della presente Convenzione pregiudica la codificazione e
 l’elaborazione del diritto del mare da parte della Convenzione delle Nazioni Unite
 sul diritto del mare indetta in base alla Risoluzione 2750 C (XXV) dell’Assemblea
 generale delle Nazioni Unite, né le rivendicazioni e le posizioni giuridiche presenti o
-future di ogni Stato riguardanti il diritto del mare e la natura e l’estensione della giurisdizione dello Stato rivierasco e dello Stato di bandiera.
+future di ogni Stato riguardanti il diritto del mare e la natura e l’estensione della
+giurisdizione dello Stato rivierasco e dello Stato di bandiera.
 3. Nella presente Convenzione, il termine «giurisdizione» viene interpretato conformemente al diritto internazionale in vigore al momento dell’applicazione o
 dell’interpretazione della presente Convenzione.
 Art. 10
@@ -516,10 +530,8 @@ a)
 il testo delle leggi, ordinanze, decreti, regolamenti ed altri strumenti promulgati sulle diverse questioni che entrano nel campo di applicazione della presente Convenzione;
 
 b)10 la lista degli organismi non governativi abilitati ad agire in loro nome per
-tutto ciò che riguarda la concezione, la costruzione e l’equipaggiamento
-delle navi che trasportino delle sostanze nocive conformemente alle disposizioni contenute nelle norme;
+tutto ciò che riguarda la concezione, la costruzione e l’equipaggiamento delle navi che trasportino delle sostanze nocive conformemente alle disposizioni contenute nelle norme;
 
-9
 10
 
 10
@@ -532,7 +544,6 @@ d)
 
 un elenco degli impianti di raccolta comprendente la loro ubicazione, capacità, disponibilità ed altre caratteristiche;
 
-RS 0.814.288.1
 Vedi anche l’art. III del prot. del 1978 all’inizio.
 
 Inquinamento da parte delle navi – Conv..
@@ -549,8 +560,8 @@ f)
 un rapporto annuo che presenti, in una forma resa standardizzata da parte
 dell’Organizzazione, le statistiche relative alle sanzioni effettivamente inflitte per le infrazioni della presente Convenzione.
 
-2. L’Organizzazione informa le Parti di ogni comunicazione ricevuta in base al presente articolo e diffonde a tutte le Parti le informazioni che le sono state comunicate,
-ai sensi delle alinee da b) a f) del paragrafo 1 del presente articolo.
+2. L’Organizzazione informa le Parti di ogni comunicazione ricevuta in base al
+presente articolo e diffonde a tutte le Parti le informazioni che le sono state comunicate, ai sensi delle alinee da b) a f) del paragrafo 1 del presente articolo.
 Art. 12
 
 Incidenti sopraggiunti alle navi
@@ -560,7 +571,9 @@ avvenga ad una qualsiasi delle sue navi soggetta alle disposizioni contenute nel
 norme, quando tale sinistro abbia avuto, per l’ambiente marino, un grave deleterio
 effetto.
 2. Ogni Parte della Convenzione si impegna a fornire all’Organizzazione delle
-informazioni sui risultati di tale indagine quando essa ritiene che questi possono servire a determinare le modifiche che sarebbe auspicabile apportare alla presente Convenzione.
+informazioni sui risultati di tale indagine quando essa ritiene che questi possono
+servire a determinare le modifiche che sarebbe auspicabile apportare alla presente
+Convenzione.
 Art. 13
 
 Firma, ratifica, accettazione, approvazione ed adesione
@@ -580,8 +593,8 @@ adesione.
 
 2. La ratifica, l’accettazione, l’approvazione o l’adesione avvengono mediante il
 deposito di uno strumento a tale scopo presso il Segretario generale dell’Organizzazione.
-3. Il Segretario generale dell’Organizzazione informa tutti gli Stati che hanno firmato la presente Convenzione o che vi abbiano aderito di ogni firma o del deposito
-di ogni nuovo strumento di ratifica, di accettazione, di approvazione o di adesione
+3. Il Segretario generale dell’Organizzazione informa tutti gli Stati che hanno firmato la presente Convenzione o che vi abbiano aderito di ogni firma o del deposito di
+ogni nuovo strumento di ratifica, di accettazione, di approvazione o di adesione
 nonché della data di tale deposito.
 Art. 14
 
@@ -597,31 +610,38 @@ o l’insieme di essi della presente Convenzione. Con riserva di quanto precede,
 
 Protezione dell’equilibrio ecologico
 
-Parti della Convenzione sono vincolate da uno qualsiasi degli Allegati nella sua interezza.11
+Parti della Convenzione sono vincolate da uno qualsiasi degli Allegati nella sua
+interezza.11
 2. Uno Stato che abbia dichiarato di non essere vincolato da un Allegato facoltativo
 può accettare in ogni momento tale Allegato depositando, presso l’Organizzazione,
 uno strumento del tipo previsto dal paragrafo 2 dell’articolo 13.
 3. Uno Stato che faccia una dichiarazione in base al paragrafo 1 del presente articolo su di un Allegato facoltativo e che non accetti tale Allegato in seguito, in conformità del paragrafo 2 del presente articolo, non si assume alcun obbligo e non ha il
 diritto di godere di alcun beneficio derivante dalla Convenzione per quanto attiene
-alle questioni che dipendono da tale Allegato; nella presente Convenzione, tutti i riferimenti alle Parti non costituiscono riferimento a tale Stato per quanto attiene alle
+alle questioni che dipendono da tale Allegato; nella presente Convenzione, tutti i
+riferimenti alle Parti non costituiscono riferimento a tale Stato per quanto attiene alle
 questioni che dipendono da tale Allegato.
 4. L’Organizzazione informa gli Stati che hanno firmato la presente Convenzione o
 che vi hanno aderito, di ogni dichiarazione fatta in base al presente articolo, nonché
-del ricevimento di ogni strumento depositato in conformità alle disposizioni del paragrafo 2 del presente articolo.
+del ricevimento di ogni strumento depositato in conformità alle disposizioni del
+paragrafo 2 del presente articolo.
 Art. 15
 
 Entrata in vigore
 
-1. La presente Convenzione entra in vigore dodici mesi dopo la data in cui non meno di 15 Stati le cui flotte mercantili rappresentino in totale non meno del 50 per
+1. La presente Convenzione entra in vigore dodici mesi dopo la data in cui non
+meno di 15 Stati le cui flotte mercantili rappresentino in totale non meno del 50 per
 cento del tonnellaggio lordo di tutta la flotta mercantile mondiale, sono divenute
 Parti della presente Convenzione conformemente alle disposizioni in accordo con
 l’articolo 13.
-2. Un Allegato facoltativo entra in vigore dodici mesi dopo la data in cui le condizioni enunciate al paragrafo 1 del presente articolo siano state soddisfatte per il presente Allegato.
+2. Un Allegato facoltativo entra in vigore dodici mesi dopo la data in cui le condizioni enunciate al paragrafo 1 del presente articolo siano state soddisfatte per il
+presente Allegato.
 3. L’Organizzazione informa gli Stati che hanno firmato la presente Convenzione o
-che vi hanno aderito, della data della sua entrata in vigore conformemente alle disposizioni del paragrafo 2 del presente articolo.
+che vi hanno aderito, della data della sua entrata in vigore conformemente alle
+disposizioni del paragrafo 2 del presente articolo.
 4. Per gli Stati che hanno depositato uno strumento di ratifica, di accettazione, di
 approvazione della Convenzione o di un qualsiasi Allegato facoltativo o di adesione
-ad essi dopo che le condizioni che regolano la loro entrata in vigore siano state soddisfatte ma prima della loro entrata in vigore, la ratifica, l’accettazione, l’approvazione o l’adesione hanno efficacia al momento dell’entrata in vigore della Convenzione o dell’Allegato facoltativo o tre mesi dopo la data del deposito dello strumento, ove quest’ultima data sia posteriore.
+ad essi dopo che le condizioni che regolano la loro entrata in vigore siano state
+soddisfatte ma prima della loro entrata in vigore, la ratifica, l’accettazione, l’approvazione o l’adesione hanno efficacia al momento dell’entrata in vigore della Convenzione o dell’Allegato facoltativo o tre mesi dopo la data del deposito dello strumento, ove quest’ultima data sia posteriore.
 5. Per gli Stati che hanno depositato uno strumento di ratifica, di accettazione, di
 approvazione della Convenzione o di un Allegato facoltativo, o di adesione ad essi
 dopo la loro entrata in vigore, la Convenzione o l’Allegato facoltativo acquistano
@@ -637,13 +657,15 @@ Inquinamento da parte delle navi – Conv..
 
 0.814.288.2
 
-6. Ogni strumento di ratifica, di accettazione, di approvazione o di adesione depositato dopo la data in cui siano state osservate tutte le condizioni previste all’articolo 16 per l’entrata in vigore di un emendamento alla presente Convenzione o ad
-un Allegato facoltativo, si applica al testo modificato della Convenzione o dell’Allegato facoltativo.
+6. Ogni strumento di ratifica, di accettazione, di approvazione o di adesione depositato dopo la data in cui siano state osservate tutte le condizioni previste all’articolo 16 per l’entrata in vigore di un emendamento alla presente Convenzione o ad un
+Allegato facoltativo, si applica al testo modificato della Convenzione o dell’Allegato
+facoltativo.
 Art. 16
 
 Emendamenti
 
-1. La presente Convenzione può essere emendata mediante una qualsiasi delle procedure definite nei seguenti paragrafi.
+1. La presente Convenzione può essere emendata mediante una qualsiasi delle
+procedure definite nei seguenti paragrafi.
 2. Emendamenti successivi all’esame da parte dell’Organizzazione:
 a)
 
@@ -663,8 +685,7 @@ sono autorizzate a partecipare ai lavori dell’Organizzazione competente;
 
 d)
 
-gli emendamenti vengono adottati a maggioranza dei due terzi delle sole
-Parti della Convenzione, presenti e votanti;
+gli emendamenti vengono adottati a maggioranza dei due terzi delle sole Parti della Convenzione, presenti e votanti;
 
 e)
 
@@ -679,8 +700,8 @@ i) un emendamento ad un articolo della Convenzione si ritiene accettato
 alla data in cui è stato accettato dai due terzi delle Parti le cui flotte
 mercantili rappresentino in totale almeno il 50 per cento del tonnellaggio lordo di tutta la flotta mercantile mondiale;
 ii) un emendamento ad un Allegato della Convenzione si ritiene accettato
-conformemente alla procedura definita al paragrafo f) iii) a meno che, al
-momento della sua adozione, l’organo competente non decida che
+conformemente alla procedura definita al paragrafo f) iii) a meno che,
+al momento della sua adozione, l’organo competente non decida che
 l’emendamento si ritiene accettato alla data in cui è stato accettato dai
 due terzi delle Parti le cui flotte mercantili rappresentino in totale almeno il 50 per cento del tonnellaggio lordo di tutta la flotta mercantile
 mondiale; tuttavia, in ogni momento prima dell’entrata in vigore di un
@@ -690,7 +711,6 @@ il Segretario generale porta la notifica e la data del suo ricevimento a
 conoscenza delle Parti;
 iii) un emendamento ad un’appendice di un Allegato della Convenzione si
 ritiene accettato allo spirare di un termine che viene fissato dall’organo
-
 13
 
 0.814.288.2
@@ -699,19 +719,17 @@ Protezione dell’equilibrio ecologico
 
 competente al momento della sua adozione ma che non deve essere inferiore a dieci mesi, a meno che non sia stata comunicata un’obiezione
 all’Organizzazione, durante tale periodo, da almeno un terzo delle Parti
-o da Parti le cui flotte mercantili rappresentino in totale almeno il 50
-per cento del tonnellaggio lordo di tutta la flotta mercantile mondiale, e
+o da Parti le cui flotte mercantili rappresentino in totale almeno il 50 per
+cento del tonnellaggio lordo di tutta la flotta mercantile mondiale, e
 comunque qualunque di tali due condizioni si presenti;
-iv) un emendamento al Protocollo I della Convenzione viene sottoposto
-alle stesse procedure degli emendamenti degli Allegati della Convenzione, conformemente ai precedenti paragrafi f) ii) o f) iii);
+iv) un emendamento al Protocollo I della Convenzione viene sottoposto alle stesse procedure degli emendamenti degli Allegati della Convenzione, conformemente ai precedenti paragrafi f) ii) o f) iii);
 v) un emendamento al Protocollo II della Convenzione viene sottoposto
 alle stesse procedure degli emendamenti di un articolo della Convenzione, conformemente al precedente paragrafo f) i);
 g)
 
 l’entrata in vigore dell’emendamento interviene alle seguenti condizioni;
-i) se si tratta di un emendamento ad un articolo della Convenzione, al
-Protocollo II o al Protocollo I o ad un Allegato della Convenzione che
-non sia accettato conformemente alla procedura di cui all’alinea f) iii),
+i) se si tratta di un emendamento ad un articolo della Convenzione, al Protocollo II o al Protocollo I o ad un Allegato della Convenzione che non
+sia accettato conformemente alla procedura di cui all’alinea f) iii),
 l’emendamento accettato conformemente alle disposizioni che precedono entra in vigore sei mesi dopo la data della sua accettazione nei confronti delle Parti che hanno dichiarato di averlo accettato;
 ii) se si tratta di un emendamento al Protocollo I, ad un’appendice di un
 Allegato o ad un Allegato della Convenzione che sia accettato conformemente alla procedura definita nell’alinea f) iii), l’emendamento ritenuto accettato alle condizioni che precedono entra in vigore sei mesi
@@ -801,8 +819,8 @@ Denuncia
 una qualsiasi delle Parti della Convenzione in ogni momento dopo lo spirare di un
 periodo di cinque anni a partire dalla data in cui la Convenzione o un tale Allegato
 entri in vigore nei confronti di tale Paese.
-2. La denuncia è effettuata mediante notifica scritta indirizzata al Segretario generale dell’Organizzazione che comunica il tenore e la data di tale notifica nonché la
-data in cui la denuncia acquista efficacia a tutte le altre Parti.
+2. La denuncia è effettuata mediante notifica scritta indirizzata al Segretario generale dell’Organizzazione che comunica il tenore e la data di tale notifica nonché la data
+in cui la denuncia acquista efficacia a tutte le altre Parti.
 
 15
 
@@ -822,25 +840,30 @@ firmato la presente Convenzione o vi aderiranno.
 2. A partire dall’entrata in vigore della presente Convenzione, il Segretario generale
 dell’Organizzazione ne trasmetterà copia certificata conforme al Segretario generale
 delle Nazioni Unite al fine della registrazione e pubblicazione in conformità
-dell’Articolo 102 della Carta delle Nazioni Unite.
+dell’Articolo 102 della Carta delle Nazioni Unite12.
 Art. 20
 
 Lingue
 
 La presente Convenzione viene redatta in un unico esemplare nelle lingue inglese,
-francese, russa e spagnola, i quattro testi facenti ugualmente fede. Traduzioni ufficiali saranno redatte nelle lingue araba, tedesca, italiana e giapponese e saranno depositate con l’originale firmato.
-In fede di che i sottoscritti, debitamente autorizzati dai loro rispettivi governi a tale
+francese, russa e spagnola, i quattro testi facenti ugualmente fede. Traduzioni ufficiali saranno redatte nelle lingue araba, tedesca, italiana e giapponese e saranno
+depositate con l’originale firmato.
+In fede di che, i sottoscritti, debitamente autorizzati dai loro rispettivi governi a tale
 scopo hanno firmato la presente Convenzione.
 Fatto a Londra il 2 novembre 1973.
 (Seguono le firme)
 
+12
+
 16
+
+RS 0.120
 
 Inquinamento da parte delle navi – Conv..
 
 0.814.288.2
 
-Protocollo I12
+Protocollo I13
 Disposizioni concernenti l’invio di rapporti sugli eventi comportanti
 o suscettibili di comportare lo scarico di sostanze nocive
 (in applicazione dell’articolo 8 della Convenzione)
@@ -863,8 +886,7 @@ Redazione del rapporto
 a)
 
 lo scarico o la probabilità di scarico di idrocarburi o sostanze liquide nocive
-trasportate alla rinfusa, a seguito di un’avaria della nave o della sua attrezzatura oppure per garantire la sicurezza della nave o di salvaguardare vite
-umane in mare; o
+trasportate alla rinfusa, a seguito di un’avaria della nave o della sua attrezzatura oppure per garantire la sicurezza della nave o di salvaguardare vite umane in mare; o
 
 b)
 
@@ -874,7 +896,8 @@ ferroviari o in chiatte; o
 
 c)
 
-lo scarico, nel corso dell’esercizio della nave, d’idrocarburi o di sostanze liquide nocive che superano la quantità o il tasso istantaneo autorizzati ai sensi della Convenzione.
+lo scarico, nel corso dell’esercizio della nave, d’idrocarburi o di sostanze liquide nocive che superano la quantità o il tasso istantaneo autorizzati ai sensi
+della Convenzione.
 
 2) Ai fini del presente protocollo:
 a)
@@ -891,7 +914,7 @@ oppure
 
 c)
 
-12
+13
 
 Le «sostanze nocive» in colli di cui al capoverso 1 b) del presente articolo
 designano le sostanze identificate come inquinanti marini nel Codice marittimo internazionale delle merci pericolose.
@@ -901,7 +924,6 @@ Nuovo testo giusta l’emendamento adattato il 5 dic. 1985 (RU 1989 492).
 17
 
 0.814.288.2
-
 Art. III
 
 Protezione dell’equilibrio ecologico
@@ -944,11 +966,13 @@ Art. V
 
 Procedure di notifica
 
-1) Attraverso le vie di telecomunicazione più rapide a disposizione viene fatto rapporto, con la massima priorità, allo Stato costiero più vicino.
+1) Attraverso le vie di telecomunicazione più rapide a disposizione viene fatto
+rapporto, con la massima priorità, allo Stato costiero più vicino.
 2) Ai fini dell’applicazione delle disposizioni del presente Protocollo le Parti alla
 Convenzione, fondandosi sulle direttive elaborate dall’Organizzazione, emanano o
 fanno emanare regole o istruzioni sulle procedure da seguire qualora venga fatto
-rapporto su eventi comportanti o suscettibili di comportare lo scarico di sostanze nocive.
+rapporto su eventi comportanti o suscettibili di comportare lo scarico di sostanze
+nocive.
 
 18
 
@@ -963,7 +987,8 @@ Art. I
 A meno che le Parti in controversia non decidano altrimenti, il procedimento arbitrale viene condotto conformemente alle disposizioni del presente Protocollo.
 Art. II
 1. Viene costituito un tribunale arbitrale su domanda indirizzata da una Parte della
-Convenzione ad un’altra Parte in applicazione dell’articolo 10 della presente Convenzione. La domanda di arbitrato contiene l’oggetto della richiesta nonché ogni documento giustificativo in appoggio all’esposizione del caso.
+Convenzione ad un’altra Parte in applicazione dell’articolo 10 della presente Convenzione. La domanda di arbitrato contiene l’oggetto della richiesta nonché ogni
+documento giustificativo in appoggio all’esposizione del caso.
 2. La Parte richiedente informa il Segretario generale dell’Organizzazione del fatto
 che essa ha richiesto la costituzione di un tribunale, del nome delle Parti in controversia nonché degli articoli della Convenzione o delle norme la cui interpretazione o
 applicazione dia luogo, a proprio avviso, alla disputa. Il Segretario generale trasmette tali informazioni a tutte le Parti.
@@ -971,15 +996,21 @@ Art. III
 Il tribunale è composto di tre membri: un arbitro nominato da ogni Parte in controversia ed un terzo arbitro designato di comune accordo dai primi due, che assume la
 presidenza del tribunale.
 Art. IV
-1. Se allo scadere di un termine di sessanta giorni a partire dalla nomina del secondo arbitro, il presidente del tribunale non è stato nominato, il Segretario generale
+1. Se allo scadere di un termine di sessanta giorni a partire dalla nomina del secondo
+arbitro, il presidente del tribunale non è stato nominato, il Segretario generale
 dell’Organizzazione, su richiesta della Parte più diligente, procede, entro un nuovo
-termine di sessanta giorni, alla sua designazione, scegliendolo da una lista di persone qualificate, redatta in anticipo dal consiglio dell’Organizzazione.
-2. Se, entro un termine di sessanta giorni a partire dalla data di ricevimento della richiesta, una delle Parti non ha proceduto alla designazione di un membro del tribunale che è tenuta a fare, l’altra Parte può investire direttamente il Segretario generale
-dell’Organizzazione che provvede alla designazione del presidente del tribunale entro un termine di sessanta giorni scegliendolo dalla lista di cui al paragrafo 1 del presente articolo.
+termine di sessanta giorni, alla sua designazione, scegliendolo da una lista di persone
+qualificate, redatta in anticipo dal consiglio dell’Organizzazione.
+2. Se, entro un termine di sessanta giorni a partire dalla data di ricevimento della
+richiesta, una delle Parti non ha proceduto alla designazione di un membro del
+tribunale che è tenuta a fare, l’altra Parte può investire direttamente il Segretario
+generale dell’Organizzazione che provvede alla designazione del presidente del
+tribunale entro un termine di sessanta giorni scegliendolo dalla lista di cui al paragrafo 1 del presente articolo.
 3. Il presidente del tribunale, dal momento della sua nomina, chiede alla Parte che
-non ha nominato l’arbitro di farlo nelle stesse forme e condizioni. Ove essa non proceda alla designazione che le viene così richiesta, il presidente del tribunale chiede
-al Segretario generale dell’Organizzazione di provvedere a tale designazione nelle
-forme e condizioni previste al paragrafo precedente.
+non ha nominato l’arbitro di farlo nelle stesse forme e condizioni. Ove essa non
+proceda alla designazione che le viene così richiesta, il presidente del tribunale
+chiede al Segretario generale dell’Organizzazione di provvedere a tale designazione
+nelle forme e condizioni previste al paragrafo precedente.
 
 19
 
@@ -987,11 +1018,16 @@ forme e condizioni previste al paragrafo precedente.
 
 Protezione dell’equilibrio ecologico
 
-4. Il presidente del tribunale, ove venga nominato in base alle disposizioni del presente articolo, non deve possedere o aver posseduto la nazionalità di una delle Parti,
-a meno che l’altra Parte non vi consente.
+4. Il presidente del tribunale, ove venga nominato in base alle disposizioni del
+presente articolo, non deve possedere o aver posseduto la nazionalità di una delle
+Parti, a meno che l’altra Parte non vi consente.
 5. In caso di decesso o di assenza di un arbitro la cui designazione spettava ad una
-Parte, quest’ultima nomina il suo sostituto entro un termine di sessanta giorni a partire dalla data di decesso o di assenza. Ove essa non lo faccia, il procedimento continua con gli arbitri che restano. In caso di decesso o di assenza del presidente del tribunale, il suo sostituto viene nominato alle condizioni previste dal precedente articolo III, o, in mancanza di accordo tra i membri del tribunale, entro sessanta giorni
-dal decesso o dall’assenza, alle condizioni previste dal presente articolo.
+Parte, quest’ultima nomina il suo sostituto entro un termine di sessanta giorni a
+partire dalla data di decesso o di assenza. Ove essa non lo faccia, il procedimento
+continua con gli arbitri che restano. In caso di decesso o di assenza del presidente del
+tribunale, il suo sostituto viene nominato alle condizioni previste dal precedente
+articolo III, o, in mancanza di accordo tra i membri del tribunale, entro sessanta
+giorni dal decesso o dall’assenza, alle condizioni previste dal presente articolo.
 Art. V
 Il tribunale può conoscere e decidere delle domande riconvenzionali direttamente
 connesse all’oggetto della controversia.
@@ -1012,7 +1048,8 @@ riunioni sia su ogni controversia che gli venga sottoposta, vengono adottate all
 maggioranza dei voti dei suoi membri; l’assenza o l’astensione di uno dei membri
 del tribunale designati dalle Parti non impedisce al tribunale di deliberare. In caso di
 parità, il voto del presidente è decisivo.
-2. Le Parti facilitano i lavori del tribunale; a tale fine, conformemente alla loro legislazione e facendo uso di tutti i mezzi di cui dispongono, le Parti:
+2. Le Parti facilitano i lavori del tribunale; a tale fine, conformemente alla loro
+legislazione e facendo uso di tutti i mezzi di cui dispongono, le Parti:
 
 20
 
@@ -1031,9 +1068,11 @@ Inquinamento da parte delle navi – Conv..
 
 3. L’assenza o la mancanza di una Parte non ostacola il procedimento.
 Art. X
-1. Il tribunale pronuncia la propria sentenza entro un termine di cinque mesi a partire dalla data della propria costituzione, a meno che non decida, in caso di necessità, di prorogare tale termine per un ulteriore periodo di tempo non superiore a tre
-mesi. La sentenza del tribunale viene motivata. Essa è definitiva e inappellabile e
-viene comunicata al Segretario generale dell’Organizzazione. Le Parti devono uniformarvisi senza indugio.
+1. Il tribunale pronuncia la propria sentenza entro un termine di cinque mesi a partire
+dalla data della propria costituzione, a meno che non decida, in caso di necessità, di
+prorogare tale termine per un ulteriore periodo di tempo non superiore a tre mesi. La
+sentenza del tribunale viene motivata. Essa è definitiva e inappellabile e viene comunicata al Segretario generale dell’Organizzazione. Le Parti devono uniformarvisi
+senza indugio.
 2. Ogni controversia che potrebbe sorgere fra le Parti sull’interpretazione o sull’esecuzione di una sentenza, può essere sottoposta dalla Parte più diligente al giudizio
 del tribunale che l’ha resa o, se quest’ultimo non può esserne investito, di un tribunale costituito a tale scopo nello stesso modo del primo.
 
@@ -1043,129 +1082,354 @@ del tribunale che l’ha resa o, se quest’ultimo non può esserne investito, d
 
 Protezione dell’equilibrio ecologico
 
-Campo di applicazione, il 31 gennaio 1996, del Protocollo del
-1978 e della Convenzione del 1973, emendata dal Protocollo
-medesimo, complemento
+Campo d’applicazione del protocollo del 1978 e della convenzione del
+1973 il 21 gennaio 2005
 Stati partecipanti
 
-Ratifica del Protocollo
-Adesione al Protocollo (A)
-Successione (S)
-Firma del Protocollo senza
-Riserva di ratificazione (Fi)
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
 
-Entrata in vigore
-del Protocollo e della
-Convenzione emendata
-
-Algeria* 1
-Antigua e Barbuda
-Argentina* 2
-Australia3
-Austria
-Bahamas3
-Barbados3
-Belgio* 4
-Belize3
-Bielorussia2
-Brasile* 1
-Brunei1
-Bulgaria* 2
-Cambogia2
-Canada*
-Cile5
-Cina3
-Cipro8
-Colombia
-Corea (Nord)
-Corea (Sud)1
-Costa d’Avorio
-Croazia2
-Cuba
-Danimarca*
-Ecuador
-Egitto
-Estonia2
-Finlandia
-Francia*
-Gabon2
-Gambia2
-Georgia2
-Germania** 6
-Ghana1
-Giamaica
-Giappone*
-Gibuti1
-Grecia
+Algeria* a
+Angolaa
+Antigua e Barbudaa
+Argentina* a
+Australiaa
+Austriaa
+Azerbaigiana
+Bahamasb c
+Bangladesha
+Barbadosa
+Belarusa
+Belgio* a
+Belizea
+Benina
+Boliviaa
+Brasile* a
+Bruneid
+Bulgaria* a
+Cambogiaa
+Canada* e
+Capo Verdea
+Cile* f
+Cinab c
+Hong Kongg h
+Macaoi j
+Ciproc k
+Colombiaa
+Comorea
+Congo (Kinshasa)
+Corea (Nord)a
+Corea (Sud)* a
+Croaziaa
+Cubal
+Côte d'Ivoirea
+Danimarca* a
+Groenlandiam
+Isole Faeröern
+Dominicab
+Ecuadora
 
 31 gennaio
+4 ottobre
 29 gennaio
 31 agosto
 14 ottobre
 27 maggio
+16 luglio
 7 giugno
+18 dicembre
 6 maggio
+7 gennaio
 6 marzo
 26 maggio
-7 gennaio
+11 febbraio
+4 giugno
 29 gennaio
 23 ottobre
 12 dicembre
 28 novembre
 16 novembre
+4 luglio
 10 ottobre
 1° luglio
+20 giugno
+10 dicembre
 22 giugno
 27 luglio
+22 novembre
+7 settembre
 1° maggio
 23 luglio
-5 ottobre
 27 luglio
 21 dicembre
+5 ottobre
 27 novembre
+1° gennaio
+22 aprile
+21 giugno
 18 maggio
-7 agosto
-16 dicembre
-20 settembre
-25 settembre
-26 aprile
-1° novembre
-8 novembre
-21 gennaio
-3 giugno
-13 marzo
-9 giugno
-1° marzo
-23 settembre
+
+22
+
+Entrata in vigore
+
+1989 A
+2001 A
+1988 A
+1993 A
+1987
+1988 A
+2000 A
+1983 A
+2002 A
+1994 A
+1994 A
+1984 A
+1995 A
+2000 A
+1999 A
+1988
+1986 A
+1984 A
+1994 A
+1992 A
+2003 A
+1994 A
+1983 A
+1997
+1999
+1989 A
+1981 A
+2000 A
+2004 A
+1985 A
+1984 A
+1992 S
+1992 A
+1987 A
+1980 A
+1997
+1985
+2000 A
+1990 A
 
 1° maggio
+4 gennaio
 29 aprile
 1° dicembre
 14 gennaio
 27 agosto
+16 ottobre
 2 ottobre
+18 marzo
 6 agosto
+7 aprile
 6 giugno
 26 agosto
-7 aprile
+11 maggio
+4 settembre
 29 aprile
 23 gennaio
 12 marzo
 28 febbraio
 16 febbraio
+4 ottobre
 10 gennaio
 2 ottobre
+1° luglio
+20 dicembre
 22 settembre
 2 ottobre
+22 febbraio
+7 dicembre
 1° agosto
 23 ottobre
-5 gennaio
 8 ottobre
 21 marzo
+5 gennaio
 2 ottobre
+1° gennaio
+22 aprile
+21 settembre
 18 agosto
+
+1989
+2002
+1988
+1993
+1988
+1988
+2004
+1983
+2003
+1994
+1994
+1984
+1995
+2000
+1999
+1988
+1987
+1985
+1995
+1993
+2003
+1995
+1983
+1997
+1999
+1989
+1983
+2001
+2004
+1985
+1984
+1991
+1993
+1988
+1983
+1997
+1985
+2000
+1990
+
+Inquinamento da parte delle navi – Conv..
+
+0.814.288.2
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
+
+Egittoa
+Estonia* a
+Filippinea
+Finlandiaa
+Francia* a
+Gabona
+Gambiaa
+Georgiaa
+Germania** a
+Ghanad
+Giamaicaa
+Giappone* a
+Gibutid
+Greciaa
+Guatemalaa
+Guineaa
+Guinea equatorialea
+Guyanaa
+Hondurasl k
+Indiaa
+Indonesia* d
+Iranl k
+Irlandab
+Islandab c
+Isole Marshalla
+Israele* e
+Italia** a
+Kazakstana
+Kenyaa
+Lettoniaa
+Libanoa
+Liberiab c
+Lituaniaa
+Lussemburgoa
+Malawia
+Malaysial k
+Maltab c
+Maroccoa
+Mauritaniaa
+Maurizioa
+Messicol k
+Monacoa
+
+7 agosto
+1986 A
+16 dicembre 1991 A
+15 giugno
+2001 A
+20 settembre 1983 A
+25 settembre 1981
+26 aprile
+1983 A
+1° novembre 1991 A
+8 novembre 1994 A
+21 gennaio
+1982
+3 giugno
+1991 A
+13 marzo
+1991 A
+9 giugno
+1983 A
+1° marzo
+1990 A
+23 settembre 1982 A
+3 novembre 1997 A
+2 ottobre
+2002 A
+24 aprile
+1996 A
+10 dicembre 1997 A
+21 agosto
+2001 A
+24 settembre 1986 A
+21 ottobre
+1986 A
+25 ottobre
+2002 A
+6 gennaio
+1995 A
+25 giugno
+1985 A
+26 aprile
+1988 A
+31 agosto
+1983 A
+1° ottobre
+1982 A
+7 marzo
+1994 A
+15 dicembre 1992 A
+20 maggio
+1992 A
+18 luglio
+1983 A
+28 ottobre
+1980
+4 dicembre 1991 A
+14 febbraio
+1991 A
+17 dicembre 2001 A
+31 gennaio
+1997 A
+21 giugno
+1991 A
+12 ottobre
+1993 A
+24 novembre 1997 A
+6 aprile
+1995 A
+23 aprile
+1992
+20 agosto
+1992 A
+
 7 novembre
 16 marzo
+15 settembre
 2 ottobre
 2 ottobre
 2 ottobre
@@ -1177,199 +1441,17 @@ Grecia
 2 ottobre
 1° giugno
 2 ottobre
-
-22
-
-1989 A
-1988 A
-1993 A
-1987
-1988 A
-1983 A
-1994 A
-1984 A
-1995 A
-1994 A
-1988
-1986 A
-1984 A
-1994 A
-1992 A
-1994 A
-1983 A
-1989 A
-1981 A
-1985 A
-1984 A
-1987 A
-1992 S
-1992 A
-1980 A
-1990 A
-1986 A
-1991 A
-1983 A
-1981
-1983 A
-1991 A
-1994 A
-1982
-1991 A
-1991 A
-1983 A
-1990 A
-1982 A
-
-1989
-1988
-1993
-1988
-1988
-1983
-1994
-1984
-1995
-1994
-1988
-1987
-1985
-1995
-1993
-1995
-1983
-1989
-1983
-1985
-1984
-1988
-1991
-1993
-1983
-1990
-1986
-1992
-1983
-1983
-1983
-1992
-1995
-1983
-1991
-1991
-1983
-1990
-1983
-
-0.814.288.2
-
-Inquinamento da parte delle navi – Conv..
-
-Stati partecipanti
-
-Ratifica del Protocollo
-Adesione al Protocollo (A)
-Successione (S)
-Firma del Protocollo senza
-Riserva di ratificazione (Fi)
-
-Entrata in vigore
-del Protocollo e della
-Convenzione emendata
-
-India1
-Indonesia* 1
-Irlanda1 4
-Islanda4
-Isole Marshall
-Israele1
-Italia**
-Jugoslavia
-Kazakstan2
-Kenya2
-Lettonia2
-Libano
-Liberia6
-Lituania2
-Lussemburgo
-Malta1 4
-Marocco2
-Mauritius3
-Messico1 4
-Monaco2
-Myanmar1
-Norvegia** 6
-Oman* 4
-Paesi Bassi* ** 4 6
-Pakistan2
-Panama
-Papuasia Nuova Guinea2
-Perù
-Polonia
-Portogallo
-Regno Unito4
-Bermuda7
-Gibilterra8
-Hong Kong9
-Isole Cayman7
-Isole Falkland10
-Isola di Man11
-Repubblica Ceca2
-Romania2
-Russia
-San Vincenzo e Grenadine
-Seychelles1
-Singapore1
-
-24 settembre
-21 ottobre
-6 gennaio
-25 giugno
-26 aprile
-31 agosto
-1° ottobre
-31 ottobre
-7 marzo
-15 dicembre
-20 maggio
-18 luglio
-28 ottobre
-4 dicembre
-14 febbraio
-21 giugno
-12 ottobre
-6 aprile
-23 aprile
-20 agosto
-4 maggio
-15 luglio
-13 marzo
-30 giugno
-22 novembre
-20 febbraio
-25 ottobre
-25 aprile
-1° aprile
-22 ottobre
-22 maggio
-8 giugno
-1° novembre
-17 gennaio
-8 giugno
-14 novembre
-2 aprile
-19 ottobre
-15 aprile
-3 novembre
-28 ottobre
-28 novembre
-1° novembre
-
+3 febbraio
+2 gennaio
+24 luglio
+10 marzo
+21 novembre
 24 dicembre
 21 gennaio
+25 gennaio
 6 aprile
 25 settembre
 26 luglio
-2 ottobre
 2 ottobre
 2 ottobre
 7 giugno
@@ -1379,15 +1461,200 @@ Singapore1
 2 ottobre
 4 marzo
 14 maggio
+17 marzo
+1° maggio
 21 settembre
 12 gennaio
+24 febbraio
 6 luglio
 23 luglio
 20 novembre
+
+1986
+1992
+2001
+1983
+1983
+1983
+1992
+1995
+1983
+1991
+1991
+1983
+1990
+1983
+1998
+2003
+1996
+1998
+2001
+1986
+1987
+2003
+1995
+1985
+1988
+1983
+1983
+1994
+1993
+1992
+1983
+1983
+1992
+1991
+2002
+1997
+1991
+1994
+1998
+1995
+1992
+1992
+23
+
+0.814.288.2
+
+Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
+
+Mongoliaa
+Myanmard
+Namibiab c
+Nicaraguaa
+Nigeriaa
+Norvegia** a c
+Nuova Zelandab o
+Oman* a
+Paesi Bassi* ** b c
+Antille olandesip
+Arubap
+Pakistana
+Panamaa
+Papua Nuova Guineaa
+Perùa
+Poloniaa
+Portogallo* a
+Regno Unito* a
+Bermudaq
+Gibilterraq
+Isola di Manr
+Isole Caimaneq
+Isole Falklandq
+Repubblica Cecaa
+Repubblica Dominicanaa
+Romanial k
+Russiaa
+Saint Kitts e Nevis* a
+Saint Luciaa
+Saint Vincent e Grenadinea
+Salomone, Isolea
+Samoaa
+São Tomé e Príncipea
+Seicelled
+Senegala
+Serbia e Montenegroa s
+Sierra Leonea
+Singaporeb c
+Siria* d
+Slovacchia* a
+Sloveniaa
+Spagnaa
+
+15 ottobre
+2003 A
+4 maggio
+1988 A
+18 dicembre 2002 A
+1° febbraio 2001 A
+24 maggio
+2002 A
+15 luglio
+1980 A
+25 settembre 1998 A
+13 marzo
+1984 A
+30 giugno
+1983
+30 giugno
+1983
+1° gennaio 1986
+22 novembre 1994 A
+20 febbraio
+1985 A
+25 ottobre
+1993 A
+25 aprile
+1980 A
+1° aprile
+1986
+22 ottobre
+1987
+22 maggio
+1980
+8 giugno
+1988
+1° novembre 1988
+2 aprile
+1986
+9 maggio
+1988
+14 novembre 1995
+19 ottobre
+1993 S
+24 giugno
+1999 A
+15 aprile
+1993 A
+3 novembre 1983 A
+24 dicembre 1997 A
+12 luglio
+2000 A
+28 ottobre
+1983 A
+30 giugno
+2004 A
+7 febbraio
+2002 A
+29 ottobre
+1998 A
+28 novembre 1990 A
+16 gennaio
+1997 A
+27 aprile
+1992 S
+26 luglio
+2001 A
+1° novembre 1990 A
+9 novembre 1988 A
+30 gennaio
+1995 S
+12 novembre 1992 S
+6 luglio
+1984
+
+15 gennaio
 4 agosto
+18 marzo
+1° maggio
+24 agosto
 2 ottobre
+25 dicembre
 13 giugno
 2 ottobre
+2 ottobre
+1° gennaio
 22 febbraio
 20 maggio
 25 gennaio
@@ -1397,85 +1664,42 @@ Singapore1
 2 ottobre
 23 giugno
 1° dicembre
-11 aprile
+1° luglio
 23 giugno
 14 novembre
-1° luglio
 1° gennaio
+24 settembre
 15 luglio
 3 febbraio
+24 marzo
+12 ottobre
 28 gennaio
+30 settembre
+7 maggio
+29 gennaio
 28 febbraio
+16 aprile
+2 ottobre
+26 ottobre
 1° febbraio
+9 febbraio
+1° gennaio
+25 giugno
+6 ottobre
 
-1986 A
-1986 A
-1995 A
-1985 A
-1988 A
-1983 A
-1982 A
-1980 A
-1994 A
-1992 A
-1992 A
-1983 A
-1980
-1991 A
-1991 A
-1991 A
-1993 A
-1995 A
-1992
-1992 A
-1988 A
-1980 A
-1984 A
-1983
-1994 A
-1985 A
-1993 A
-1980 A
-1986
-1987
-1980
-1988
-1988
-1985
-1988
-1995
-1986
-1993 S
-1993 A
-1983 A
-1983 A
-1990 A
-1990 A
+24
 
-1986
-1987
-1995
-1985
+2004
 1988
+2003
+2001
+2002
 1983
-1983
-1983
-1994
-1993
-1992
-1983
-1983
-1992
-1991
-1991
-1994
-1995
-1992
-1992
-1988
-1983
+1998
 1984
 1983
+1983
+1986
 1995
 1985
 1994
@@ -1485,65 +1709,70 @@ Singapore1
 1983
 1988
 1988
-1985
+1986
 1988
 1995
-1986
 1993
+1999
 1993
 1984
+1998
+2000
 1984
+2004
+2002
+1999
 1991
+1997
+1983
+2001
 1991
-
-23
+1989
+1993
+1991
+1984
 
 0.814.288.2
 
-Protezione dell’equilibrio ecologico
+Inquinamento da parte delle navi – Conv..
 
 Stati partecipanti
 
-Ratifica del Protocollo
-Adesione al Protocollo (A)
-Successione (S)
-Firma del Protocollo senza
-Riserva di ratificazione (Fi)
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
 
-Entrata in vigore
-del Protocollo e della
-Convenzione emendata
+Sri Lankaa
+Stati Uniti* b c
+Sudafricab c
+Surinamea
+Svezia** a
+Svizzeraa t
+Togoa
+Tongaa
+Trinidad e Tobagoa
+Tunisiaa
+Turchial k
+Tuvalua
+Ucrainaa
+Ungheriab
+Uruguaya
+Vanuatua
+Venezuelaa
+Vietnamd
 
-Siria* 1 2
-Slovacchia2
-Slovenia2
-Spagna
-Stati Uniti d’America* 4 6
-Sud-Africa1
-Surinam
-Svezia**
-Svizzera2
-Togo
-Tunisia
-Turchia12
-Tuvalu
-Ucraina2
-Ungheria
-Uruguay
-Vanuatu4
-Venezuela2
-Vietnam1
-
-9 novembre
-30 gennaio
-12 novembre
-6 luglio
+24 giugno
 12 agosto
 28 novembre
 4 novembre
 9 giugno
 15 dicembre
 9 febbraio
+1° febbraio
+6 marzo
 10 ottobre
 10 ottobre
 22 agosto
@@ -1554,16 +1783,36 @@ Vietnam1
 29 luglio
 29 maggio
 
-9 febbraio
-1° gennaio
-26 giugno
-6 ottobre
+Entrata in vigore
+
+1997 A
+1980
+1984 A
+1988 A
+1980
+1987 A
+1990 A
+1996 A
+2000 A
+1980 A
+1990 A
+1985 A
+1993 A
+1985 A
+1979 F
+1989 A
+1994 A
+1991 A
+
+24 settembre
 2 ottobre
 28 febbraio
 4 febbraio
 2 ottobre
 15 marzo
 9 maggio
+1° maggio
+6 giugno
 2 ottobre
 10 gennaio
 22 novembre
@@ -1574,51 +1823,15 @@ Vietnam1
 29 ottobre
 29 agosto
 
-*
-**
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-
-1988 A
-1995 S
-1992 S
-1984
-1980
-1984 A
-1988 A
-1980
-1987 A
-1990 A
-1980 A
-1990 A
-1985 A
-1993 A
-1985 A
-1979 Fi
-1989 A
-1994 A
-1991 A
-
-1989
-1993
-1991
-1984
+1997
 1983
 1985
 1989
 1983
 1988
 1990
+1996
+2000
 1983
 1991
 1985
@@ -1629,165 +1842,73 @@ Vietnam1
 1994
 1991
 
-Con le riserve e dichiarazioni qui appresso.
-Con le obiezioni qui appresso.
-Questo Stato non ha accettato gli allegati III, IV e V della Convenzione.
-Questo Stato ha accettato gli allegati III, IV e V della Convenzione.
-Questo Stato ha accettato gli allegati II e V della Convenzione.
-Questo Stato non ha accettato l’allegato IV della Convenzione.
-Questo Stato ha accettato gli allegati III e IV della Convenzione.
-La ratifica vale soltanto per gli allegati I e II della Convenzione.
-La ratifica vale soltanto per gli allegati I, II, III e IV della Convenzione.
-La ratifica concerne unicamente gli allegati I, II, III e V della Convenzione.
-L’allegato III della Convenzione si applica anche a Hong Kong.
-La ratifica vale soltanto per gli allegati I, II, III e V della Convenzione.
-Gli allegati III e V della Convenzione si applicano anche all’Isola di Man.
-Questo Stato non ha accettato gli allegati III e IV della Convenzione.
+*
+**
 
-Riserve e dichiarazioni
-Algeria
-Il Governo della Repubblica democratica e popolare algerina dichiara che il ricorso
-all’arbitrato di cui all’articolo 10 della Convenzione potrà essere applicato unicamente con il consenso di tutte le parti in causa.
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
+essere consultati sul sito internet dell’Organizzazione internazionale marittima (IMO):
+http://www.imo.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-24
+a
+b
+c
+d
+e
+f
+g
+h
 
-Inquinamento da parte delle navi – Conv..
+Questo Stato ha accettato gli Allegati III, IV e V della Convenzione.
+Questo Stato ha accettato gli Allegati III e V della Convenzione.
+Questo Stato non ha accettato l’Allegato IV della Convenzione.
+Questo Stato non ha accettato gli Allegati III, IV e V della Convenzione.
+Questo Stato non ha accettato gli Allegati IV e V della Convenzione.
+Questo Stato ha accettato gli Allegati III e IV della Convenzione.
+Gli Allegati III e V si applicano a Hong Kong.
+Dall’11 aprile 1985 al 30 giugno 1997 la Convenzione era applicabile a Hong Kong in
+base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° luglio 1997 Hong
+Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
+Cinese. In virtù della dichiarazione cinese del 20 giugno 1997 la Convenzione è
+applicabile dal 1° luglio 1997 anche alla RAS Hong Kong.
+Gli Allegati III e V si applicano a Macao.
+Dal 24 agosto1999 al 19 dicembre 1999 la Convenzione era applicabile a Macao in base a
+una dichiarazione d’estensione territoriale del Portogallo. Il 20 dicembre 1999 Macao è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 10 dicembre 1999 la Convenzione è applicabile dal
+20 dicembre 1999 anche alla RAS Macao.
+Questo Stato ha accettato l’Allegato V della Convenzione.
+Questo Stato non ha accettato gli Allegati III e IV della Convenzione.
+Gli Allegati III e V si applicano anche alla Groenlandia.
 
-0.814.288.2
+i
+j
 
-Argentina
-La repubblica Argentina mantiene la propria posizione nei confronti della disposizione secondo cui ogni controversia concernente l’interpretazione o l’applicazione
-della Convenzione per quanto concerne l’esercizio da parte di uno Stato rivierasco
-dei propri diritti sovrani o della propria giurisdizione può essere composta soltanto
-secondo le procedure di arbitrato di cui all’articolo 10 e al Protocollo II qualora si
-presuma che uno Stato rivierasco abbia infranto le regole e norme internazionali
-sancite dalla Convenzione tese a proteggere e a preservare l’ambiente marino e applicantisi allo Stato rivierasco.
-La Repubblica argentina riserva la propria posizione nella misura in cui non possieda ancora gli impianti prescritti alla regola 10 dell’Allegato IV e alla regola 7 dell’Allegato V e qualora non possa assumere gli obblighi formulati in dette norme.
-Belgio
-Il Belgio dichiara che le disposizioni dell’allegato I saranno applicato conformemente alle raccomandazioni formulate nelle circolari diffuse dal Comitato della
-protezione dell’ambiente marino dell’Organizzazione marittima internazionale, coi
-riferimenti MEPC/Circ. 97 e MEPC/Circ. 99.
-Brasile
-Il Brasile fa delle riserve riguardo l’articolo 10 della Convenzione e del suo Protocollo n. II, nella misura in cui sono in contraddizione con l’articolo 15 della legge
-d’applicazione del Codice civile brasiliano.
-Bulgaria
-La Bulgaria non ritiene di essere tenuta a rispettare le disposizioni enunciate
-nell’articolo 10 della Convezione. Il Governo bulgaro dichiara che, in ogni caso, è
-necessario il consenso di tutte le parti in controversia perché questa possa essere
-sottoposta ad arbitrato internazionale.
-Canada
-Acque artiche
-Il Canada formula le seguenti dichiarazioni all’articolo 234 della Convenzione delle
-Nazioni Unite sul diritto del mare, firmata dal Canada il 10 dicembre 1982:
-a)
-
-Il Governo canadese considera un proprio diritto adottare e fare applicare
-leggi e regolamenti non discriminatori onde prevenire, ridurre e combattere
-l’inquinamento dell’ambiente marino da parte delle navi nelle zone coperte
-di ghiaccio ove le condizioni climatiche particolarmente rigorose e il fatto
-che dette zone siano ricoperte di ghiaccio per quasi tutto l’anno sono di ostacolo alla navigazione o la rendono eccessivamente pericolosa, e che l’inquinamento dell’ambiente marino rischia di pregiudicare gravemente l’equilibrio ecologico o di perturbarlo irrimediabilmente.
+k
+l
+m
 
 25
 
 0.814.288.2
-
-b)
-
-Protezione dell’equilibrio ecologico
-
-Di conseguenza, il Canada è del parere che la sua adesione al Protocollo del
-1978, come modificato, relativo alla convenzione internazionale del 1973
-per la prevenzione dell’inquinamento da parte delle navi (MARPOL 73/78),
-non pregiudica le leggi e regolamenti canadesi esistenti o futuri concernenti
-le acque artiche del Canada o adiacenti al Canada.
-
-Danimarca
-L’adesione è estesa alle Isole Färöer a partire dal 22 aprile 1985.
-Fino a nuova notifica, l’adesione della Danimarca è soggetta a una riserva circa gli
-obblighi della Groenlandia conformemente al Protocollo.
-Francia
-Per quanto riguarda la sola area del Mediterraneo, il disposto dell’articolo 10
-(par. 2) dell’allegato I della Convenzione potrà essere applicato alle navi cisterna
-che effettuano viaggi all’interno del Mediterraneo solo nella misura in cui il Porto di
-destinazione di tali navi è provvisto degli impianti di raccolta previsti dall’articolo 12 della Convenzione.
-Giappone
-Dando efficacia alle disposizioni della Convenzione internazionale del 1973 per la
-prevenzione dell’inquinamento casato da navi conformemente al relativo Protocollo
-del 1978, il Giappone si riserva il diritto di:
-1.
-
-dispensarsi dai suoi obblighi giusta le disposizioni dell’allegato I della Convenzione conformemente alle raccomandazioni che figurano nelle circolari
-diffuse dal Comitato della protezione dell’ambiente marino dell’Organizzazione marittima internazionale (MEPC/Circ. 97 e MEPC/Circ. 99) sull’applicazione di dette disposizioni; e
-
-2.
-
-dispensarsi dai suoi obblighi giusta le disposizioni del paragrafo 3 della regola 13, delle appendici II e V dell’allegato II della Convenzione conformemente alle raccomandazioni precisate nei documenti, della stessa natura
-delle circolari, citati nel paragrafo 1, che il Comitato della protezione dell’ambiente marino adotterà sull’applicazione di dette disposizioni e appendici.
-
-Indonesia
-L’Indonesia interpreta le parole «diritto internazionale» che figurano nel paragrafo 9
-della regola 1 dell’allegato I di MARPOL 73/78 (Regole relative alla prevenzione
-dell’inquinamento da idrocarburi) come un riferimento alla Convenzione delle Nazioni Unite del 1982 sul diritto del mare.
-Oman
-Ai fini della presente Convenzione, l’espressione «sotto la giurisdizione» viene interpretata nel senso della giurisdizione attualmente stabilita dal Governo del Sultanato di Oman in virtù della legge nazionale del 1974 sull’inquinamento dei mari e
+n
+o
+p
+q
+r
+s
+t
 
 26
 
-Inquinamento da parte delle navi – Conv..
-
-0.814.288.2
-
-che si estende su una distanza di 50 miglia marine a partire dalle linee di base utilizzate per misurare l’ampiezza del mare territoriale.
-Paesi Bassi
-1. L’approvazione si applica anche alle Antille olandesi e, dal 1° gennaio 1986, ad
-Aruba.
-2. Il Governo del Regno dei Paesi Bassi riconosce che le navi potranno soddisfare,
-da tutti i punti di vista, quanto è prescritto nell’allegato I in materia di scarico se, e
-solo se, sono disponibili adeguati impianti di raccolta delle scorie di idrocarburi,
-come l’esige detto allegato, e si dichiara vivamente preoccupato dal fatto che, a
-tutt’oggi, tali impianti non sono sufficienti in molti porti del mondo.
-3. Il disposto dell’allegato I sarà applicato conformemente alle raccomandazioni
-formulate nelle circolari diffuse dal Comitato della protezione dell’ambiente marino
-dell’Organizzazione marittima internazionale coi riferimenti MEPC (Circ. 97 e
-MEPC/Circ. 99.
-Siria
-1. Il Governo della Repubblica araba siriana non si considera vincolato dalle disposizioni dell’articolo 10 della Convenzione.
-2. Il Governo della Repubblica araba siriana dichiara che, nella misura del possibile, si adopererà e farà uso di tutti i propri mezzi materiali per garantire il rispetto
-delle regole 10–12 dell’Allegato I della Convenzione riguardo alla costruzione di
-impianti di raccolta nei porti e terminali petroliferi siriani.
-Stati Uniti d’America
-Gli Stati Uniti ritengono che gli allegati I e II del Protocollo si applichino solo alle
-navi oceaniche.
-
-Obiezioni
-Germania
-La Repubblica federale di Germania dichiara che, secondo la sua interpretazione, la
-giurisdizione esercitata dal Sultanato di Oman in virtù della legge nazionale del
-1974 sull’inquinamento dei mari al di là dei limiti del mare territoriale non può
-estendersi oltre la giurisdizione riconosciuta dal diritto internazionale.
-Italia
-Il Governo italiano solleva un’obiezione contro la riserva formulata dalla Francia.
-Tale riserva è contraria allo spirito e alla lettera della regola 10 dell’allegato I della
-Convenzione, in considerazione segnatamente dei paragrafi 2 e 7, in base alla quale
-è obbligatoria la creazione di impianti di raccolta nelle categorie di porti precisati
-nel documento. D’altronde la riserva fatta dalla Francia introduce una nozione di disposizioni facoltative là dove invece hanno esecutività, conformemente all’allegato I
-
-27
-
-0.814.288.2
-
 Protezione dell’equilibrio ecologico
 
-di MARPOL 73/78, e pare incompatibile con la legislazione italiana in materia che
-stabilisce dei principi molto restrittivi.
-Norvegia
-Il Governo norvegese considera la comunicazione fatta dalla Francia una dichiarazione e non una riserva alle disposizioni della Convenzione con le conseguenze giuridiche di una riserva presentata in debita forma e ricavabile riguardo l’allegato I.
-Paesi Bassi
-La stessa obiezione della Germania.
-Svezia
-Il Governo svedese considera la comunicazione fatta dalla Francia una riserva che
-non è conforme al paragrafo 1 dell’articolo 14 della Convenzione del 1973 e non
-compatibile con gli scopi di MARPOL 73/78. Di conseguenza il Governo svedese
-non può accettare la dichiarazione fatta dal Governo francese.
-
-28
+Gli Allegati III, IV e V si applicano anche alle Isole Faeröer.
+Questo Stato non ha accettato l’Allegato IV, salvo per l’Antartide.
+Gli Allegati III e V si applicano anche alle Antille Olandesi e Aruba.
+La ratifica vale soltanto per gli Allegati I, II, III e V della Convenzione.
+Gli Allegati I, II, III e V della Convenzione si applicano anche all’Isola di Man.
+31.10.1980: adesione dalla Repubblica federale socialista di Jugoslavia. 4.2.2003:
+la Repubblica federativa di Jugoslavia diventa Serbia e Montenegro.
+L’Allegato IV è entrato in vigore per la Svizzera il 27 settembre 2003 (RU 2003 3229)
