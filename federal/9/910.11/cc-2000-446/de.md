@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Verordnung vom 18. Oktober 2000 über Gebühren des Bundesamtes für Landwirtschaft (GebV BLW)"
 short: "GebV BLW"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20010701-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.11
 
 (GebV BLW)
-vom 18. Oktober 2000 (Stand am 8. Mai 2001)
+vom 18. Oktober 2000 (Stand am 21. Januar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -240,7 +240,7 @@ Gebühren des BLW
 
 910.11
 
-Anhang
+Anhang8
 
 Gebühren für Dienstleistungen und Verfügungen
 in Anwendung folgender Verordnungen:
@@ -333,11 +333,13 @@ b. Asche allein, Gravimetrie
 50
 80
 
+8
 7
 8
 9
 10
 
+Bereinigt durch Ziff. II der V vom 18. Dez. 2002 (AS 2003 152).
 SR 910.12
 SR 910.18
 SR 912.1
@@ -618,10 +620,7 @@ Grundgebühr für die Behandlung eines Gesuchs für die
 Anerkennung von
 
 11.2
-
-17
-
-8
+12
 
 a. chemischen Mitteln für die kombinierte Reinigung und
 Entkeimung (Art. 29 Abs. 1, 64 Abs. 1 und 92 Abs. 1)
@@ -643,4 +642,15 @@ Inhaberin oder des Inhabers der Erstanerkennung
 
 330
 
+Milchkontingentierungsverordnung vom 7. Dezember 19989:
+Bearbeitungsgebühr für eine Nachmeldung (Art. 11 Abs. 2bis)
+
+17
+9
+
+8
+
 SR 916.351.021.3
+SR 916.350.1
+
+25

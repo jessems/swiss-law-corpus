@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Ordinanza del 18 ottobre 2000 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20010701-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 18 ottobre 2000 (Stato 8 maggio 2001)
+del 18 ottobre 2000 (Stato 21 gennaio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981 sull’agricoltura;
@@ -233,7 +233,7 @@ Ordinanza sulle tasse UFAG
 
 910.11
 
-Allegato
+Allegato10
 (art. 5)
 
 Tasse per particolari prestazioni di servizio e decisioni
@@ -242,14 +242,14 @@ Fr.
 
 1
 
-Ordinanza DOP/IGP del 28 maggio 199710:
+Ordinanza DOP/IGP del 28 maggio 199711:
 Consultazione del registro (art. 13)
 
 20
 
 2
 
-Ordinanza del 22 settembre 199711 sull’agricoltura
+Ordinanza del 22 settembre 199712 sull’agricoltura
 biologica:
 
 2.1
@@ -285,7 +285,7 @@ alimenti conformemente alla vecchia legislazione (art. 36)
 
 3
 
-Ordinanza del 7 dicembre 199812 sulle zone agricole:
+Ordinanza del 7 dicembre 199813 sulle zone agricole:
 
 3.1
 
@@ -299,7 +299,7 @@ secondo la portata (art. 6)
 
 4
 
-Ordinanza dell’UFAG del 7 dicembre 199813 concernente
+Ordinanza dell’UFAG del 7 dicembre 199814 concernente
 il controllo dei mosti d’uva, dei succhi d’uva e dei vini
 destinati all’esportazione:
 
@@ -321,10 +321,12 @@ e del mosto d’uva parzialmente fermentato (art. 2)
 11
 12
 13
+14
 
 300
 200-1500
 
+Aggiornato dal n. II dell’O del 18 dic. 2002 (RU 2003 152).
 RS 910.12
 RS 910.18
 RS 912.1
@@ -349,7 +351,7 @@ b. cenere sola, gravimetria
 
 5
 
-Ordinanza del 7 dicembre 199814 sulle sementi:
+Ordinanza del 7 dicembre 199815 sulle sementi:
 
 5.1
 
@@ -378,7 +380,7 @@ b. specie di trifogli e di graminacee
 
 6
 
-Ordinanza del DFE del 7 dicembre 199815 sulle sementi
+Ordinanza del DFE del 7 dicembre 199816 sulle sementi
 e i tuberi-seme:
 
 6.1
@@ -414,7 +416,7 @@ Controllo colturale, per campione
 
 7
 
-Ordinanza del 23 giugno 199916 sui prodotti fitosanitari:
+Ordinanza del 23 giugno 199917 sui prodotti fitosanitari:
 
 7.1
 
@@ -437,9 +439,9 @@ prima autorizzazione (art. 14)
 
 1400
 
-14
 15
 16
+17
 
 6
 
@@ -468,7 +470,7 @@ Rilascio di certificati d’esportazione (art. 9 cpv. 5)
 
 8
 
-Ordinanza del 26 gennaio 199417 sui concimi:
+Ordinanza del 26 gennaio 199418 sui concimi:
 
 8.1
 
@@ -505,7 +507,7 @@ depurazione
 
 9
 
-Ordinanza del 26 maggio 199918 sugli alimenti per
+Ordinanza del 26 maggio 199919 sugli alimenti per
 animali:
 
 9.1
@@ -553,8 +555,8 @@ Tassa di base per il controllo degli alimenti per animali
 
 70
 
-17
 18
+19
 
 RS 916.171
 RS 916.307
@@ -569,7 +571,7 @@ Fr.
 
 10
 
-Ordinanza del 13 aprile 199919 sull’assicurazione
+Ordinanza del 13 aprile 199920 sull’assicurazione
 della qualità nell’economia lattiera:
 
 10.1
@@ -593,7 +595,7 @@ del titolare del primo riconoscimento
 
 11
 
-Ordinanza del 13 aprile 199920 concernente
+Ordinanza del 13 aprile 199921 concernente
 l’assicurazione della qualità nella trasformazione
 artigianale del latte:
 
@@ -610,16 +612,24 @@ c. prodotti chimici di disinfezione
 
 11.2
 
-19
-20
-
-8
-
 Concessione di un secondo riconoscimento con il consenso
 del titolare del primo riconoscimento
 
+12
+
+Ordinanza del 7 dicembre 199822 sul contingentamento lattiero:
+Tassa per lavori amministrativi in relazione a una notifica
+tardiva (art. 11 cpv. 2bis)
+
+20
+21
+22
+
+8
+
 RS 916.351.021.1
 RS 916.351.021.3
+RS 916.350.1
 
 650
 500
@@ -632,3 +642,5 @@ RS 916.351.021.3
 500
 650
 330
+
+25
