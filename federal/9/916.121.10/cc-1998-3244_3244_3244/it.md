@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20000301-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 22 febbraio 2000)
+del 7 dicembre 1998 (Stato 19 dicembre 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
@@ -43,7 +43,7 @@ Un permesso generale d’importazione (PGI) è necessario soltanto per l’impor
 delle merci enumerate nell’allegato 1.
 Art. 3
 
-Condizione particolare per l’attribuzione di una quota del conti ngente doganale
+Condizione particolare per l’attribuzione di una quota del contingente doganale
 
 È attribuita una quota del contingente doganale soltanto a persone che importano
 merci a titolo professionale nel settore considerato.
@@ -81,10 +81,9 @@ dall’Ufficio federale e sino alle stesse. Queste ultime sono determinate in ba
 all’offerta presunta di merce indigena dello stesso genere e di qualità commerciale. Sono considerate merci dello stesso genere, indipendentemente dal tipo
 d’imballaggio, i prodotti che figurano nello stesso numero di tariffa e,
 all’occorrenza, nella stessa chiave statistica.
-2 Al di fuori dei periodi di cui al capoverso 1 lettere a e b, la verdura e la frutta fre-
-
-sche possono essere importate all’ADC, sempre che l’Ufficio federale abbia liberato
+2 Al di fuori dei periodi di cui al capoverso 1 lettere a e b, la verdura e la frutta fresche possono essere importate all’ADC, sempre che l’Ufficio federale abbia liberato
 parti del contingente doganale per l’importazione.
+
 Art. 5
 
 Liberazione di parti del contingente doganale per l’importazione
@@ -131,7 +130,7 @@ la proporzione della merce importata da quest’ultimo all’ADC e all’ADFC
 
 RS 632.10 allegato
 RS 916.01
-Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
+Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
 392).
 Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 (RU 2000
 392).
@@ -159,11 +158,11 @@ di riparto delle quote del contingente doganale in funzione della prestazione
 all’interno del Paese durante il periodo in cui la parte del contingente doganale è stata liberata per l’importazione.
 
 2 Le parti del contingente doganale liberate per l’importazione secondo l’articolo 5
-
 capoverso 3 sono assegnate proporzionalmente ai quantitativi richiesti. L’Ufficio
 federale può vincolare l’assegnazione delle quote a oneri intesi a garantire che le
 merci importate siano destinate alla trasformazione industriale. Le importazioni effettuate seguendo la suddivisione in funzione dei quantitativi richiesti non sono tenute in considerazione ai fini della ripartizione secondo i criteri di cui al capoverso
 1.
+
 Art. 76
 
 Oneri
@@ -205,6 +204,7 @@ Nuovo testo giusta il n. I dell'O del 12 gen. 2000, in vigore dal 1° mar. 2000 
 3
 
 916.121.10
+
 Art. 8
 
 Agricoltura
@@ -222,7 +222,6 @@ Controllo della qualità per l’esportazione
 norme della Commissione economica delle Nazioni Unite per l’Europa (CEE/ONU),
 enumerate nello stesso allegato.
 2 L’Ufficio federale adegua le indicazioni dell’allegato 2 all’ultimo stato delle norme
-
 CEE/ONU.
 
 Sezione 2
@@ -274,9 +273,8 @@ Art. 12
 Contingente doganale
 
 1 Il periodo di contingente va dal 1° maggio al 25 ottobre.
-2 I fiori freschi recisi possono essere importati all’ADC, sempre che l’Ufficio fede-
+2 I fiori freschi recisi possono essere importati all’ADC, sempre che l’Ufficio federale liberi parti del contingente doganale per l’importazione.
 
-rale liberi parti del contingente doganale per l’importazione.
 4
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
@@ -284,8 +282,8 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 3 A seconda del fabbisogno del mercato e dell’offerta indigena, l’Ufficio federale
-
 può aumentare il contingente doganale n. 13.
+
 Art. 13
 
 Scaglionamento temporale del contingente doganale
@@ -303,11 +301,8 @@ ritto in base alle importazioni all’ADC e all’ADFC da essi effettuate durant
 aprile. Se il peso totale delle quote di un avente diritto è inferiore a 3000 kg lordi,
 queste possono essere utilizzate liberamente nel periodo dal 1° maggio al 25 ottobre.
 3 L’Ufficio federale assegna una quota di 450 kg lordi all’avente diritto che, per la
-
 prima volta, intende importare merci durante il periodo dal 1° maggio al 25 ottobre.
-4 I quantitativi supplementari di cui all’articolo 12 capoverso 3 sono ripartiti in fun-
-
-zione della prestazione all’interno del Paese. L’Ufficio federale stabilisce una chiave
+4 I quantitativi supplementari di cui all’articolo 12 capoverso 3 sono ripartiti in funzione della prestazione all’interno del Paese. L’Ufficio federale stabilisce una chiave
 di riparto delle quote del contingente doganale per il periodo in cui l’aumento del
 contingente doganale è stato liberato per l’importazione e per contratti di compravendita di merci svizzere. I contratti di compra-vendita devono pervenire all’Ufficio
 federale entro un termine fissato dallo stesso.
@@ -324,7 +319,6 @@ Aumento del contingente doganale
 
 in caso di insufficiente approvvigionamento del mercato indigeno.
 2 L’Ufficio federale libera quantitativi supplementari in funzione dei bisogni del
-
 mercato.
 3 I quantitativi supplementari sono ripartiti secondo i criteri applicati per la riparti-
 
@@ -343,6 +337,7 @@ mestre. Il contingente doganale n. 21 è suddiviso in parti uguali sui due semes
 5
 
 916.121.10
+
 Art. 17
 
 Agricoltura
@@ -356,13 +351,9 @@ l’ordine di arrivo delle domande sino a un quantitativo di 5 tonnellate per av
 diritto e domanda. Il titolare di una quota può presentare una seconda domanda, non
 appena ha importato la prima quota, e così di seguito. Le quote o il saldo delle quote
 non utilizzate nel termine impartito non sono più valide e possono essere riassegnate.
-2 Esso
-
-attribuisce quote del contingente doganale n. 31 secondo la prestazione
+2 Esso attribuisce quote del contingente doganale n. 31 secondo la prestazione
 all’interno del Paese fornita nell’ambito dell’esportazione.
-
 3 Le quote del contingente doganale n. 31 sono assegnate soltanto ai richiedenti, che
-
 hanno effettuato preliminarmente e per proprio conto le esportazioni compensatorie
 richieste.
 
@@ -412,9 +403,7 @@ Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-3 I costi del controllo di conformità sono assunti dall’Ufficio federale e dall’or-
-
-ganizzazione.
+3 I costi del controllo di conformità sono assunti dall’Ufficio federale e dall’organizzazione.
 4 Per coprire i costi del controllo di conformità, l’organizzazione è autorizzata a ri-
 
 scuotere tasse. Il loro importo dev’essere uguale per tutti gli assoggettati.
@@ -430,7 +419,7 @@ Art. 21
 
 Rilevazione dei dati
 
-I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 1998 9 sulle importazioni agricole.
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 19989 sulle importazioni agricole.
 Art. 22
 
 Servizi di coordinazione
@@ -439,8 +428,7 @@ Servizi di coordinazione
 
 Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
 2 Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente
-
-all’articolo 28 dell’ordinanza del 7 dicembre 1998 10 sulle importazioni agricole.
+all’articolo 28 dell’ordinanza del 7 dicembre 199810 sulle importazioni agricole.
 3 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato
@@ -515,9 +503,9 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
+
 Allegato 1
 (art. 1 e 2)
-
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
 
@@ -682,7 +670,7 @@ simili del genere Brasicca, freschi o refrigerati:
 – – Pak-Choi
 – – cavoli rapa
 – – cavoli ricci senza testa
-Lattughe (Lactuca sativa) e cicorie (Cichorium spp.), fresche o refr igerate:
+Lattughe (Lactuca sativa) e cicorie (Cichorium spp.), fresche o refrigerate:
 – lattughe:
 – – a cappuccio:
 – – – lattuga iceberg, senza corona
@@ -754,7 +742,7 @@ Voce di tariffa
 – – – cicoria da taglio
 – – – cicoria bianca di Milano
 Carote, navoni, barbabietole da insalata, scorzonera (salsefrica),
-sedani-rapa, rapanelli e simili radici commestibili, freschi o refrig erati:
+sedani-rapa, rapanelli e simili radici commestibili, freschi o refrigerati:
 – carote e navoni:
 – – carote
 – – rape bianche
@@ -847,7 +835,7 @@ Mele, pere e cotogne, fresche:
 – – altre pere e cotogne:
 – – – alla rinfusa o in imballaggio aperto
 – – – in altro imballaggio
-Albicocche, ciliegie, pesche (comprese le pesche noci), prugne e pr ugnole, fresche, escluse quelle che si sono deteriorate o che, durante il
+Albicocche, ciliegie, pesche (comprese le pesche noci), prugne e prugnole, fresche, escluse quelle che si sono deteriorate o che, durante il
 trasporto, hanno iniziato a fermentare o si sono schiacciate:
 – albicocche:
 – – alla rinfusa o in imballaggio aperto
@@ -858,7 +846,7 @@ trasporto, hanno iniziato a fermentare o si sono schiacciate:
 – – – susine (comprese le prugne)
 – – in altro imballaggio:
 – – – susine (comprese le prugne)
-Altre frutta fresche, escluse quelle che si sono deteriorate o che, d urante il trasporto, hanno iniziato a fermentare o si sono schiacciate:
+Altre frutta fresche, escluse quelle che si sono deteriorate o che, durante il trasporto, hanno iniziato a fermentare o si sono schiacciate:
 – fragole
 – lamponi
 – more di rovo o di gelso
@@ -924,14 +912,15 @@ ex 0808.2011/2019
 2009.9051/9059
 2009.9071/9079
 2009.9081/9089
-2202.
 
 Mele, pere e cotogne, fresche:
 – mele:
 – – da sidro e da distillazione
 – pere:
 – – da sidro e da distillazione
-Succhi e estratti vegetali; sostanze pectiche, pectinati e pectati; agaragar e altre mucillagini e ispessenti derivati da vegetali, anche m odificati:
+Succhi e estratti vegetali; sostanze pectiche, pectinati e pectati;
+agar-agar e altre mucillagini e ispessenti derivati da vegetali, anche
+modificati:
 – sostanze pectiche, pectinati e pectati:
 – – pectina, solida:
 – – – per l’amidazione, l’idrolizzazione, la saponificazione,
@@ -942,7 +931,7 @@ la strandardizzazione
 la standardizzazione
 – – – altra
 Succhi di frutta (compresi i mosti di uva) o di ortaggi o legumi, non
-fermentati, senza aggiunta di alcole, con o senza aggiunta di zuc cheri o di altri dolcificanti:
+fermentati, senza aggiunta di alcole, con o senza aggiunta di zuccheri o di altri dolcificanti:
 – succhi di mela
 – – non concentrati, in recipienti di capacità eccedente 3 l
 – – non concentrati, in recipienti di capacità non eccedente 3 l
@@ -962,15 +951,33 @@ fermentati, senza aggiunta di alcole, con o senza aggiunta di zuc cheri o di alt
 – – – altri, con aggiunta di zuccheri o di altri dolcificanti:
 – – – – contenenti succhi di frutta a granella, concentrati
 – – – – contenenti succhi di frutta a granella, non concentrati
-Acque, comprese le acque minerali e le acque gassate, con aggiunta
-di zuccheri o di altri dolcificanti o aromatizzate, e altre bevande non
-alcoliche, esclusi i succhi di frutta o di ortaggi o legumi della voce
 
 13
 
 916.121.10
+
+Agricoltura
+
 Organizzazione del mercato
 Voce di tariffa
+
+Designazione della merce
+
+2202.
+
+Acque, comprese le acque minerali e le acque gassate, con aggiunta
+di zuccheri o di altri dolcificanti o aromatizzate, e altre bevande non
+alcoliche, esclusi i succhi di frutta o di ortaggi o legumi della voce
+2009:
+– altri:
+– – succhi di frutta o di ortaggi o legumi, diluiti con acqua o gassati:
+– – – succhi di frutta a granelli, in recipienti di capacità non eccedente 2l
+– – – altri, esclusi i succhi di ortaggi o legumi:
+– – – – senza aggiunta di zuccheri o di altri dolcificanti:
+– – – – – succhi di frutta a granelli e miscugli contenenti succhi
+di frutta a granelli
+– – – succhi di ortaggi o legumi:
+– – – – miscugli contenenti succhi di frutta a granelli
 
 2202.9021/9029
 
@@ -981,20 +988,6 @@ Voce di tariffa
 
 14
 
-Agricoltura
-
-Designazione della merce
-
-2009:
-– altri:
-– – succhi di frutta o di ortaggi o legumi, diluiti con acqua o gassati:
-– – – succhi di frutta a granelli, in recipienti di capacità non ecc edente 2l
-– – – altri, esclusi i succhi di ortaggi o legumi:
-– – – – senza aggiunta di zuccheri o di altri dolcificanti:
-– – – – – succhi di frutta a granelli e miscugli contenenti succhi
-di frutta a granelli
-– – – succhi di ortaggi o legumi:
-– – – – miscugli contenenti succhi di frutta a granelli
 Altre bevande fermentate (p. es. sidro, sidro di pere, idromele);
 miscugli di bevande fermentate e miscugli di bevande fermentate
 e di bevande non alcoliche, non nominati né compresi altrove:
@@ -1003,9 +996,9 @@ e di bevande non alcoliche, non nominati né compresi altrove:
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-Allegato 2
-(art. 1 e 9)
 
+Allegato 211
+(art. 1 e 9)
 Organizzazione del mercato
 N. di tariffa
 
@@ -1036,13 +1029,13 @@ FFV-09
 FFV-48
 FFV-44
 
-1997
+2000
 1988
 1991
-1996
+2000
 1988
-1988
-1998
+2000
+1999
 1991
 
 lattuga, cicoria riccia e scarola
@@ -1083,15 +1076,15 @@ FFV-41
 1996
 1988
 1989
-1998
-1998
-1996
-1993
+2000
+2000
+1999
+2000
 1995
 1988
-1988
+2000
 1996
-1988
+2000
 
 mele e pere
 albicocche
@@ -1107,10 +1100,10 @@ FFV-29
 FFV-35
 FFV-32
 
-1996
+2000
 1992
 1988
-1998
+1999
 1992
 1988
 
@@ -1146,6 +1139,11 @@ Legumi freschi e frutti freschi
 0809.4012/4094
 0810.1010/1019
 0810.2010/2019
+
+11
+
+Nuovo testo giusta il n. I dell’O dell'UFAG del 24 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2928).
 
 15
 

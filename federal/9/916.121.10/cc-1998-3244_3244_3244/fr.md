@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20000301-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 22 février 2000)
+du 7 décembre 1998 (Etat le 19 décembre 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 21, al. 2 et 4, art. 177, 180, al. 3, art. 181, al. 3, et 185, al. 3, de la loi
-sur l’agriculture1,
+du 29 avril 1998 sur l’agriculture1,
 arrête:
 
 Chapitre 1: Dispositions générales
@@ -40,7 +40,7 @@ Seule l’importation des marchandises énumérées dans l’annexe 1 est subord
 un permis général d’importation (PGI).
 Art. 3
 
-Condition particulière requise pour l’attribution d’une part de con tingent tarifaire
+Condition particulière requise pour l’attribution d’une part de contingent tarifaire
 
 Une part de contingent tarifaire n’est attribuée qu’aux personnes qui importent à titre professionnel dans la branche considérée.
 
@@ -56,7 +56,7 @@ Echelonnement dans le temps des contingents tarifaires
 a.
 
 durant la période non soumise au taux hors contingent (THC) conformément
-à l’annexe 1 du tarif douanier 2;
+à l’annexe 1 du tarif douanier2;
 
 RO 1998 3244
 1
@@ -105,7 +105,7 @@ b.
 
 du 1er avril jusqu’au 14 juin, des parties de contingents tarifaires de pommes
 des positions tarifaires 0808.1022 et 0808.1032, dans la limite de 2500 t,
-lorsqu’il convient d’élargir l’assortiment. 4
+lorsqu’il convient d’élargir l’assortiment.4
 
 Art. 6
 
@@ -175,17 +175,16 @@ le jour suivant la date fixée selon l’art. 4, al. 1, let. b, ou
 
 c.
 
-le jour suivant la fin de la période, de durée limitée, durant laquelle l’importation de la partie de contingent tarifaire est autorisée sans attribution
-(annexe 2 de l’O du 7 déc. 1998 sur l’autorisation des importations relative à
+le jour suivant la fin de la période, de durée limitée, durant laquelle l’importation de la partie de contingent tarifaire est autorisée sans attribution (annexe 2 de l’O du 7 déc. 1998 sur l’autorisation des importations relative à
 l’OIELFP7).
 
 2 On entend par quantités de marchandises disponibles celles qui sont dans le circuit
+
 de commercialisation à la date considérée; ne sont pas prises en compte les quantités
 de marchandises qui se trouvent dans les locaux de vente pour la consommation finale des commerces de détail ainsi que les réserves qui couvrent le besoin de deux
 jours au maximum. Ces réserves doivent toutefois être épuisées en deux jours. Le
 besoin est calculé en fonction des importations réalisées durant la période d’un mois
 au plus précédant la date considérée.
-
 Art. 8
 
 Tolérances particulières à l’importation pour les envois
@@ -258,7 +257,7 @@ Art. 12
 
 Contingent tarifaire
 
-1 La période contingentaire court du 1 er mai au 25 octobre.
+1 La période contingentaire court du 1er mai au 25 octobre.
 2 Les fleurs coupées fraîches peuvent être importées au TC si l’office autorise à
 l’importation des parties du contingent tarifaire.
 3 Selon les besoins du marché et l’offre suisse, l’office peut augmenter le contingent
@@ -285,9 +284,9 @@ Attribution des parts de contingent tarifaire
 des importations qu’ils ont effectuées au TC et au THC durant les périodes de
 l’année précédente fixées selon l’art. 13.
 2 Il attribue les parts du contingent tarifaire no 13 au cours du mois d’avril. Lorsque
-le poids total des parts d’un ayant droit est inférieur à 3000 kg bruts, les parts peuvent être utilisées librement pendant la période allant du 1 er mai au 25 octobre.
+le poids total des parts d’un ayant droit est inférieur à 3000 kg bruts, les parts peuvent être utilisées librement pendant la période allant du 1er mai au 25 octobre.
 3 L’office attribue une part de 450 kg bruts à l’ayant droit qui entend importer pour
-la première fois des marchandises pendant la période allant du 1 er mai au 25 octobre.
+la première fois des marchandises pendant la période allant du 1er mai au 25 octobre.
 4 Les quantités supplémentaires prévues à l’art. 12, al. 3, sont réparties selon la
 prestation en faveur de la production suisse. L’office fixe un barème d’attribution
 des parts de contingent tarifaire pour la période durant laquelle l’augmentation du
@@ -310,19 +309,18 @@ répartition des contingents tarifaires.
 
 Art. 16
 
-Attribution des parts des contingents tarifaires n os 20 et 21
+Attribution des parts des contingents tarifaires nos 20 et 21
 
 1 L’office répartit les contingents tarifaires nos 20 et 21 selon la procédure de la mise
 
 aux enchères.
-2 Il
-
-attribue les parts du contingent tarifaire du contingent no 20 au cours du
+2 Il attribue les parts du contingent tarifaire du contingent no 20 au cours du
 deuxième semestre. Le contingent tarifaire no 21 est réparti à parts égales sur les
 deux semestres.
+
 Art. 17
 
-Attribution des parts des contingents tarifaires n os 29 et 31
+Attribution des parts des contingents tarifaires nos 29 et 31
 
 1 L’office attribue les parts du contingent tarifaire no 29 selon l’ordre de réception
 
@@ -364,6 +362,7 @@ Service du contrôle de conformité
 
 aux normes de la CEE/ONU.
 2 Le mandat de prestation est attribué par contrat, pour une période maximum de
+
 quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de contrôle de conformité.
 3 Les frais du contrôle de conformité sont à la charge de l’office et de l’organisation.
 4 L’organisation est autorisée à percevoir un émolument pour couvrir les frais de
@@ -388,7 +387,7 @@ Art. 21
 Relevé des données
 
 Les cantons répondent du relevé des données prévues à l’art. 28 de l’ordonnance du
-7 décembre 1998 sur les importations agricoles 9.
+7 décembre 1998 sur les importations agricoles9.
 Art. 22
 
 Services de coordination
@@ -397,7 +396,8 @@ Services de coordination
 
 l’art. 21 et d’effectuer d’autres tâches.
 2 Il peut charger les services de coordination de relever les données prévues à l’art.
-28 de l’ordonnance du 7 décembre 1998 sur les importations agricoles 10.
+
+28 de l’ordonnance du 7 décembre 1998 sur les importations agricoles10.
 3 Le mandat de prestation est attribué par contrat, pour une période maximum de
 quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de prestation.
 4 L’office peut verser des indemnités à cet effet.
@@ -458,7 +458,7 @@ des critères suivants:
 précédente.
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er janvier 1999.
+La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 8
 
@@ -523,13 +523,13 @@ Fleurs coupées
 0603.1059
 
 Fleurs et boutons de fleurs, coupés, pour bouquets ou pour
-ornements, frais, séchés, blanchis, teints, imprégnés ou au trement préparés:
+ornements, frais, séchés, blanchis, teints, imprégnés ou autrement préparés:
 – frais:
-– – du 1 er mai au 25 octobre:
+– – du 1er mai au 25 octobre:
 – – – oeillets
 – – – roses
 – – – autres:
-– – – – dans les limites du contingent tarifaire (c. n o 13):
+– – – – dans les limites du contingent tarifaire (c. no 13):
 – – – – – ligneux
 – – – – – autres
 9
@@ -584,7 +584,7 @@ n’excédant pas 35 mm
 variétés rouges et blanches, autres que ceux des
 nos 0703.1030/1039
 0703.1070/1079
-– – – autres (sans les échalotes du n o 0703.1080)
+– – – autres (sans les échalotes du no 0703.1080)
 – poireaux et autres légumes alliacés:
 0703.9010/9019
 – – poireaux à hautes tiges (verts sur le 1/6 de la longueur de
@@ -917,10 +917,10 @@ n’excédant pas 3 l
 – – concentrés
 – jus de poire:
 2009.8028/8029
-– – non concentrés, en récipients d’une contenance exédant
+– – non concentrés, en récipients d’une contenance excédant
 3l
+– – non concentrés, en récipients d’une contenance n'excédant
 2009.8031/8039
-– – non concentrés, en récipients d’une contenance n’exédant
 pas 3 l
 2009.8041/8049
 – – concentrés
@@ -964,9 +964,9 @@ Désignation de la marchandise
 – – – autres, additionnés de sucre ou d’autres édulcorants:
 – – – – contenant du jus de fruits à pépins, concentrés
 – – – – contenant du jus de fruits à pépins, non concentrés
-Eau, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre ou d’autres édulcorants ou aromatisées, et
-autres boissons non alcooliques, à l’exclusion des jus de fruits
-ou de légumes du n o 2009:
+Eau, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre ou d’autres édulcorants ou aromatisées,
+et autres boissons non alcooliques, à l’exclusion des jus de
+fruits ou de légumes du no 2009:
 – autres:
 – – jus de fruits ou de légumes, dilués avec de l’eau ou
 gazéifiés:
@@ -978,7 +978,7 @@ n’excédant pas 2 l
 de fruits à pépins
 – – – jus de légumes:
 – – – – mélanges contenant du jus de fruits à pépins
-Autres boissons fermentées (cidre, poiré, hydromel, par exemple); mélanges de boissons fermentées et mélanges de boissons fermentées et de boissons non alcooliques, non dénom més ni compris ailleurs:
+Autres boissons fermentées (cidre, poiré, hydromel, par exemple); mélanges de boissons fermentées et mélanges de boissons fermentées et de boissons non alcooliques, non dénommés ni compris ailleurs:
 – cidre et poiré
 
 15
@@ -987,7 +987,7 @@ Autres boissons fermentées (cidre, poiré, hydromel, par exemple); mélanges de
 
 Agriculture
 
-Annexe 2
+Annexe 211
 (art. 1 et 9)
 Organisation de marché
 No du tarif
@@ -996,129 +996,141 @@ Normes CEE/ONU concernant les fruits et légumes frais
 Marchandise
 
 No de la
-Norme
-
-Légumes frais et fruits frais
-0702.0010/0099
-tomates
-FFV-36
-0703.1020/1079
-oignons
-FFV-25
-0703.9010/9029
-poireaux
-FFV-21
-0704.1010/1099
-choux-fleurs
-FFV-11
-0704.2010/2019
-choux de Bruxelles
-FFV-08
-0704.9011/9049
-choux pommés
-FFV-09
-0704.9050/9059
-choux-brocolis
-FFV-48
-0704.9060/9062
-choux chinois
-FFV-44
-0705.1111/1999 et
-0705.2910/2929
-laitues, chicorées frisées et scaroles
-FFV-22
-0705.2110/2119
-witloof (Cichorium intybus var. foliosum) FFV-38
-0706.1010/1029
-carottes
-FFV-10
-0706.9021/9029
-salsifis (scorsonères)
-FFV-33
-0706.9050/9069
-radis
-FFV-43
-0707.0010/0049
-concombres
-FFV-15
-0708.1010/1029
-pois à écosser
-FFV-27
-0708.2021/2099
-haricots
-FFV-06
-0709.2010/2090
-asperges
-FFV-04
-0709.3010/3019
-aubergines
-FFV-05
-0709.4010/4099
-céleris à côtes
-FFV-12
-0709.7010/7019
-épinards
-FFV-34
-0709.9020/9029
-fenouils
-FFV-16
-0709.9030/9039
-rhubarbe
-FFV-40
-0709.9050/9059
-courgettes
-FFV-41
-0808.1021/1039 et
-0808.2021/2039
-pommes et poires
-FFV-01
-0809.1011/1099
-abricots
-FFV-02
-0809.2010/2019
-cerises
-FFV-13
-0809.4012/4094
-prunes
-FFV-29
-0810.1010/1019
-fraises
-FFV-35
-0810.2010/2019
-framboises
-FFV-32
-
-16
+norme
 
 Dernière
 révision
 
-1997
+FFV-36
+FFV-25
+FFV-21
+FFV-11
+FFV-08
+FFV-09
+FFV-48
+FFV-44
+
+2000
 1988
 1991
-1996
+2000
 1988
-1988
-1998
+2000
+1999
 1991
+
+laitues, chicorées frisées et scaroles
+FFV-22
+witloof (Cichorium intybus var. foliosum) FFV-38
+carottes
+FFV-10
+salsifis (scorsonères)
+FFV-33
+radis
+FFV-43
+concombres
+FFV-15
+pois à écosser
+FFV-27
+haricots
+FFV-06
+asperges
+FFV-04
+aubergines
+FFV-05
+céleris à côtes
+FFV-12
+épinards
+FFV-34
+fenouils
+FFV-16
+rhubarbe
+FFV-40
+courgettes
+FFV-41
+
 1991
 1992
 1998
 1996
 1988
 1989
-1998
-1998
-1996
-1993
+2000
+2000
+1999
+2000
 1995
 1988
-1988
+2000
 1996
-1988
-1996
+2000
+
+pommes et poires
+abricots
+cerises
+prunes
+fraises
+framboises
+
+2000
 1992
 1988
-1998
+1999
 1992
 1988
+
+Légumes frais et fruits frais
+0702.0010/0099
+0703.1020/1079
+0703.9010/9029
+0704.1010/1099
+0704.2010/2019
+0704.9011/9049
+0704.9050/9059
+0704.9060/9062
+0705.1111/1999 et
+0705.2910/2929
+0705.2110/2119
+0706.1010/1029
+0706.9021/9029
+0706.9050/9069
+0707.0010/0049
+0708.1010/1029
+0708.2021/2099
+0709.2010/2090
+0709.3010/3019
+0709.4010/4099
+0709.7010/7019
+0709.9020/9029
+0709.9030/9039
+0709.9050/9059
+0808.1021/1039 et
+0808.2021/2039
+0809.1011/1099
+0809.2010/2019
+0809.4012/4094
+0810.1010/1019
+0810.2010/2019
+
+11
+
+16
+
+tomates
+oignons
+poireaux
+choux-fleurs
+choux de Bruxelles
+choux pommés
+choux-brocolis
+choux chinois
+
+FFV-01
+FFV-02
+FFV-13
+FFV-29
+FFV-35
+FFV-32
+
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 24 nov. 2000, en vigueur depuis le 1er
+janv. 2001 (RO 2000 2928).
