@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS)"
 short: "OAA-DDPS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301.1
 
 (OAA–DDPS)
-du 12 décembre 1995 (Etat le 27 juillet 2004)
+du 12 décembre 1995 (Etat le 28 décembre 2004)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -47,7 +47,8 @@ la couronne ou les fleurs;
 
 b.
 
-les avis mortuaires de la troupe dans les quotidiens, conformément aux usages locaux: en règle générale pas plus de trois et six au plus dans les cas exceptionnels dûment motivés;
+les avis mortuaires de la troupe dans les quotidiens, conformément aux usages locaux: en règle générale pas plus de trois et six au plus dans les cas
+exceptionnels dûment motivés;
 
 c.
 
@@ -99,7 +100,7 @@ b.
 10 francs dans les écoles de sous-officiers pour sergents chefs de groupe, les
 stages de formation technique de sergents-majors technique, les écoles
 d’aspirants officiers, les stages de formation d’officiers, les cours de cadres
-des stages pratiques ainsi que dans les stages pratiques en qualité de sous-officiers;
+des stages pratiques ainsi que dans les stages pratiques en qualité de sousofficiers;
 
 c.
 
@@ -135,7 +136,7 @@ suit.
 
 2
 
-Introduit par le ch. I de l'O du DDPS du 25 juin 2004, en vigueur depuis le 1er janv. 2004
+Introduit par le ch. I de l’O du DDPS du 25 juin 2004, en vigueur depuis le 1er janv. 2004
 (RO 2004 3515).
 RS 512.21
 
@@ -159,17 +160,14 @@ payée au cantinier qui sert l’ordinaire de la troupe est de 8 fr., par jour a
 officier ou sous-officier supérieur.
 Art. 68
 
-Subsistance fournie aux employés de l’administration fédérale
-(art. 71, al. 1, let. b, OAA)
+Subsistance des employés de l’administration fédérale
+(art. 71, al. 1, let. b, OOA)
 
-1 Les employés de l’administration fédérale et les militaires de métier, exceptés les
-
-militaires contractuels, qui prennent leurs repas avec la troupe paient une pension
-journalière de 50 francs (déjeuner 10 francs, dîner ou souper 20 francs). Ils paient
-10 francs par subsistance intermédiaire fournie par la troupe.
-2 La contribution pour le militaire contractuel s’élève au maximum à 60 % du mon-
-
-tant fixé à l’al. 1. La Base logistique de l’armée fixe le montant au cas par cas.
+Les employés de l’administration fédérale, y compris les militaires de métier et les
+militaires contractuels compris, conformément à l’art. 47 de la loi fédérale du
+3 février 1995 sur l’armée et l’administration militaire9, qui apportent la preuve
+qu’ils prennent leur repas avec la troupe à des fins de service, paient 7 francs par
+déjeuner et 10 francs par dîner ou par souper.
 Art. 7
 
 Préparation de la subsistance
@@ -180,8 +178,6 @@ Préparation de la subsistance
 utilisation de la cuisine et combustible compris, est de:
 a.
 
-Fr.
-
 par personne et jour du subsistance
 (mais au maximum 20 personnes):
 (déjeuner Fr. 1.20, dîner ou souper chacun Fr. 2.40)
@@ -191,9 +187,11 @@ b.
 dès 21 personnes par jour au maximum:
 (déjeuner Fr. 24.–, dîner ou souper chacun Fr. 48.–)
 
+Fr.
+
 6.–
 
-120.–.9
+120.–.10
 
 2 Dans des cas particuliers, l’Office fédéral des exploitations des Forces terrestres
 
@@ -202,10 +200,11 @@ peut augmenter le taux de ces indemnités dans de justes proportions.
 7
 8
 9
+10
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 28 oct. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4059).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 20 déc. 2004 (RO 2004 5295).
+RS 510.10
 Nouvelle teneur selon le I de l’O du DDPS du 22 nov. 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2978).
 
@@ -224,8 +223,7 @@ Cantonnements
 Art. 8
 
 Droit à la paille
-
-(art. 42, al. 2, de l’AF du 30 mars 1949 concernant l’administration de l’armée (AFAA)10
+(art. 42, al. 2, de l’AF du 30 mars 1949 concernant l’administration de l’armée (AFAA)11
 
 1 La troupe a droit aux quantités de paille suivantes:
 
@@ -276,11 +274,11 @@ cantonnement.
 
 vend au meilleur prix possible. La recette est comptabilisée dans la caisse de service.
 
-10
+11
 
 4
 
-RS 510.30. Actuellement «O de l’Ass. féd. (OAdma».
+RS 510.30. Actuellement «O de l’Ass. féd. (OAdma)».
 
 Administration de l’armée - O du DDPS
 
@@ -315,7 +313,7 @@ pour la préparation, la prise en charge et la remise de
 l’installation, si aucune indemnité horaire selon la let. b n’est
 demandée:
 
-b.11
+b.12
 
 indemnité horaire
 pour la surveillance, pendant le tir, d’installations électriques de
@@ -344,14 +342,14 @@ par coup:
 
 2 Le marquage et la sécurité sont du ressort de la troupe.
 
-Section 412
+Section 413
 
 ...
 
 Art. 13
 
-11
 12
+13
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 21 oct. 1997, en vigueur depuis le
 1er janv. 1998 (RO 1997 2623).
@@ -363,7 +361,7 @@ Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
 
 Organisation et administration
 
-Chapitre 513 ...
+Chapitre 514 ...
 Art. 14
 
 Chapitre 6
@@ -378,7 +376,7 @@ Indemnité pour inconvénients
 1 Lorsque du personnel des troupes sanitaires est en service dans des hôpitaux civils,
 
 l’indemnité pour inconvénients, par homme et par jour, est de:
-a.14 2 francs s’il s’agit d’un engagement technique, à l’occasion d’un service
+a.15 2 francs s’il s’agit d’un engagement technique, à l’occasion d’un service
 dans un corps de troupe, ordonné ou autorisé par l’Etat-major de conduite de
 l’armée;
 b.
@@ -390,7 +388,7 @@ b.
 
 le nettoyage des locaux de travail, le prêt, le blanchissage et la remise en état du
 linge d’hôpital, les autres frais accessoires, ainsi que, en général, l’assurance-responsabilité civile.
-Art. 1615
+Art. 1616
 
 Contribution des hôtes
 (art. 128 OAA)
@@ -414,9 +412,9 @@ Litière
 boucherie.
 2 Le jour du licenciement ou de l’abattage ne donne pas droit à la litière.
 
-13
 14
 15
+16
 
 6
 
@@ -435,7 +433,8 @@ Art. 18
 Mise en compte
 (42, al. 2, AFAA)
 
-La litière est à 100 % à la charge de la Confédération. La litière grasse restante appartient au bailleur du cantonnement.
+La litière est à 100 % à la charge de la Confédération. La litière grasse restante
+appartient au bailleur du cantonnement.
 Art. 19
 
 Paille de litière au bivouac
@@ -472,7 +471,7 @@ Chapitre 8
 
 Véhicules
 
-Art. 2316
+Art. 2317
 
 Indemnité kilométrique
 (art. 145 OAA)
@@ -480,7 +479,7 @@ Indemnité kilométrique
 Les indemnités pour l’usage de véhicules à moteur privés sont, par kilomètre de
 voyage de service et indépendamment de la cylindrée, de:
 
-16
+17
 
 a.
 
@@ -544,13 +543,13 @@ Fr.
 
 5.––
 
-––
+–
 
 2.50
 
 3.––
 
-––
+–
 
 2.50
 
@@ -561,7 +560,7 @@ Fr.
 2 La troupe n’indemnise pas l’utilisation des installations de graissage à haute pres-
 
 sion ni des installations de jets de vapeur.
-Art. 2517
+Art. 2518
 
 Chapitre 9
 
@@ -571,7 +570,7 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS18 du 15 août 198619 sur l’administration de l’armée est
+L’ordonnance du DDPS19 du 15 août 198620 sur l’administration de l’armée est
 abrogée.
 Art. 27
 
@@ -579,9 +578,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-17
 18
 19
+20
 
 8
 

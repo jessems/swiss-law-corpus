@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS)"
 short: "OAE-DDPS"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301.1
 
 (OAE-DDPS)
-del 12 dicembre 1995 (Stato 27 luglio 2004)
+del 12 dicembre 1995 (Stato 28 dicembre 2004)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -123,10 +123,11 @@ g.
 per gli ufficiali subalterni, alla funzione di comandante d’unità o di aiuto di
 comando a livello di corpo di truppa.
 
-2 I fine settimana tra due servizi d’istruzione di base conformemente all’articolo
+2 I fine settimana tra due servizi d’istruzione di base conformemente all’articolo 13
 
-13 capoverso 1 dell’ordinanza del 19 novembre 20036 concernente l’obbligo di
-prestare servizio militare (OOPSM) danno diritto al supplemento di soldo del servizio d’istruzione di base successivo.
+capoverso 1 dell’ordinanza del 19 novembre 20036 concernente l’obbligo di prestare
+servizio militare (OOPSM) danno diritto al supplemento di soldo del servizio
+d’istruzione di base successivo.
 3 Durante i congedi generali di lunga durata di cui all’articolo 40 OOPSM non
 
 sussiste alcun diritto al supplemento di soldo.
@@ -155,17 +156,13 @@ compresa l’imposta sul valore aggiunto all’aliquota normale, è di al massim
 Art. 68
 
 Sussistenza agli impiegati dell’Amministrazione federale
-(art. 71 cpv. 1 lett. b OAE)
+(Art. 71 cpv. 1 lett. b OAE)
 
-1 Gli impiegati dell’Amministrazione federale e i militari di professione, eccettuati i
-
-militari a contratto temporaneo, che ritirano la sussistenza dalla truppa devono
-pagare 50 franchi per razione giornaliera (colazione fr. 10, pranzo o cena fr. 20). Per
-ogni sussistenza intermedia fornita dalla truppa pagano 10 franchi.
-2 Per i militari a contratto temporaneo il contributo ammonta al 60 per cento al
-massimo dell’importo di cui al capoverso 1. La Base logistica dell’esercito stabilisce
-il contributo per i singoli casi.
-
+Gli impiegati dell’Amministrazione federale, compresi i militari di professione e i
+militari a contratto temporaneo ai sensi dell’articolo 47 della legge federale del
+3 febbraio 19959 sull’esercito e sull’amministrazione militare, che forniscono la
+prova del ritiro, nell’interesse del servizio, della sussistenza dalla truppa, pagano
+7 franchi per ogni colazione e 10 franchi per ogni pranzo e ogni cena.
 Art. 7
 
 Preparazione delle vivande
@@ -187,7 +184,7 @@ per persona e giorno di sussistenza (fino a 20 persone):
 tuttavia, a partire da 21 persone, per giorno al massimo:
 (colazione fr. 24.–, pranzo o cena fr. 48.–)
 
-120.–.9
+120.–.10
 
 2 In casi speciali, l’Ufficio federale delle intendenze delle forze terrestri può aumen-
 
@@ -196,11 +193,12 @@ tare adeguatamente questi importi.
 7
 8
 9
+10
 
 Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
-Nuovo testo giusta il n. I dell’O del DDPS del 28 ott. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4059).
-Nuovo testo giusta il n.. I dell’O del DDPS del 22 nov. 2000, in vigore dal 1° gen. 2001
+Nuovo testo giusta il n. I dell’O del DDPS del 20 dic. 2004 (RU 2004 5295).
+RS 510.10
+Nuovo testo giusta il n. I dell’O del DDPS del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2978).
 
 3
@@ -214,8 +212,7 @@ Sezione 1: Accantonamenti
 Art. 8
 
 Diritto alla paglia
-
-(art. 42 cpv. 2 dell’AF del 30 mar. 1949 sull’amministrazione dell’esercito - DAE10)
+(art. 42 cpv. 2 dell’AF del 30 mar. 1949 sull’amministrazione dell’esercito - DAE11)
 
 1 La truppa ha diritto al seguente quantitativo di paglia:
 
@@ -249,8 +246,7 @@ in alloggi militari: la paglia è interamente a carico della Confederazione;
 
 b.
 
-in accantonamenti: la paglia è addebitata per il 50 per cento alla Confederazione e per il 50 per cento al Comune. Dopo l’uso la paglia rimane di
-proprietà del Comune.
+in accantonamenti: la paglia è addebitata per il 50 per cento alla Confederazione e per il 50 per cento al Comune. Dopo l’uso la paglia rimane di proprietà del Comune.
 
 Sezione 2: Bivacco
 Art. 10
@@ -266,7 +262,7 @@ negli accantonamenti.
 duta dalla truppa alle migliori condizioni possibili. Il ricavo della vendita è versato
 alla cassa di servizio.
 
-10
+11
 
 4
 
@@ -304,7 +300,7 @@ Fr.
 
 50. –
 
-b.11 Indennità oraria
+b.12 Indennità oraria
 Per la sorveglianza durante il tiro in impianti elettrici con bersagli
 scorrevoli o di duello come pure in impianti elettrici, per ora
 c.
@@ -326,11 +322,11 @@ per colpo
 
 2 La marcatura e il servizio di sicurezza sono assicurati dalla truppa stessa.
 
-Sezione 4:12...
+Sezione 4:13...
 Art. 13
 
-11
 12
+13
 
 Nuovo testo giusta il n. I dell’O del DDPS del 21 ott. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2623).
@@ -342,7 +338,7 @@ Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
 
 Organizzazione e amministrazione
 
-Capitolo 5:13...
+Capitolo 5:14...
 Art. 14
 
 Capitolo 6: Servizio sanitario
@@ -354,7 +350,7 @@ Indennità per le inconvenienze
 1 Per le inconvenienze arrecate dai militari delle truppe sanitarie che prestano servi-
 
 zio negli ospedali civili è pagata, per persona e giorno, un’indennità globale di:
-a.14 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
+a.15 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
 corpo di truppa è ordinato o autorizzato dallo stato maggiore di condotta
 dell’esercito;
 b.
@@ -367,7 +363,7 @@ di pratica ospedaliera compiuta durante la scuola reclute sanitaria (prestazioni
 uffici, la pulizia dei locali di lavoro, la fornitura, la pulizia e la riparazione della
 biancheria d’ospedale e le altre spese accessorie, come pure, di regola, le spese per
 l’assicurazione di responsabilità civile.
-Art. 1615
+Art. 1616
 
 Contributo degli ospiti
 (art. 128 OAE)
@@ -388,9 +384,9 @@ per ogni animale da macello.
 2 Per il giorno del licenziamento o della macellazione il diritto alla razione di paglia
 
 da lettiera cade.
-13
 14
 15
+16
 
 6
 
@@ -443,14 +439,14 @@ Per l’attività fuori del servizio con i cani militari, il Gruppo della logist
 maggiore generale paga al conducente del cane un’indennità annua di 200 franchi.
 
 Capitolo 8: Veicoli
-Art. 2316
+Art. 2317
 
 Indennità chilometrica
 (art. 145 OAE)
 
 Per l’uso di veicoli civili in servizio, per ogni chilometro percorso, indipendentemente dalla cilindrata del veicolo, le indennità sono di:
 
-16
+17
 
 a.
 
@@ -505,7 +501,7 @@ Fr.
 
 2. –
 
-4. –
+4. ––
 
 5. –
 
@@ -521,14 +517,14 @@ Fr.
 2 La truppa non indennizza l’uso di installazioni per lubrificare ad alta pressione e di
 
 apparecchi d’evaporizzazione.
-Art. 2517
+Art. 2518
 
 Capitolo 9: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 15 agosto 198618 concernente l’amministrazione
+L’ordinanza del DDPS del 15 agosto 198619 concernente l’amministrazione
 dell’esercito è abrogata.
 Art. 27
 
@@ -536,8 +532,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio l996.
 
-17
 18
+19
 
 8
 
