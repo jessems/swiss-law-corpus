@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordinanza del 22 settembre 1997 sull'agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull'agricoltura biologica)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20010101-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ biologicamente1
 910.18
 
 (Ordinanza sull’agricoltura biologica)
-del 22 settembre 1997 (Stato 15 maggio 2001)
+del 22 settembre 1997 (Stato 6 marzo 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 1 lettera a, 15 e 177 della legge del 29 aprile 19982
@@ -1609,9 +1609,10 @@ Art. 39a71
 
 Esonero dall’obbligo di osservare determinate esigenze in materia di detenzione di animali
 
-1 Se non si può ragionevolmente esigere da un’azienda o da un’impresa di trasformazione che essa rispetti, a partire dal 1° gennaio 2001, tutte le prescrizioni in materia di detenzione di animali o di fabbricazione di prodotti di origine animale,
-l’Ufficio federale può, su domanda, esonerare l’azienda o l’impresa dall’obbligo di
-rispettare singole prescrizioni fino al 31 dicembre 2001 al più tardi.
+Se non si può ragionevolmente esigere da un’azienda o da un’impresa di trasformazione che essa rispetti, a partire dal 1° gennaio 2001, tutte le prescrizioni in materia
+di detenzione di animali o di fabbricazione di prodotti di origine animale, l’Ufficio
+federale può, su domanda, esonerare l’azienda o l’impresa dall’obbligo di rispettare
+singole prescrizioni fino al 31 dicembre 2001 al più tardi.
 
 67
 68
@@ -1632,12 +1633,7 @@ Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2
 
 Agricoltura
 
-2 Per singole categorie di animali da reddito, le aziende biologiche possono derogare
-alle disposizioni della presente ordinanza fino al 31 dicembre 2001. Gli animali da
-reddito detenuti in questo modo e i loro prodotti non possono essere contrassegnati
-come prodotti biologici.72
-
-Art. 39b73
+Art. 39b72
 
 Termini di conversione
 
@@ -1646,7 +1642,7 @@ hanno rispettato le norme generalmente ammesse dell’agricoltura biologica nell
 detenzione di animali è computato nei termini di conversione di cui agli articoli 8 e
 9, se gli esercenti provano all’ente di certificazione che il loro sistema di detenzione
 era conforme alle norme durante detto lasso.
-Art. 39c74
+Art. 39c73
 
 Rispetto di norme generalmente ammesse per la detenzione
 di animali
@@ -1654,7 +1650,7 @@ di animali
 Le norme generalmente ammesse dell’agricoltura biologica sono rispettate fino
 all’emanazione di prescrizioni relative alla detenzione di animali secondo l’articolo
 15 capoverso 3.
-Art. 39d75
+Art. 39d74
 
 Stabulazione fissa
 
@@ -1669,7 +1665,7 @@ b.
 siano tenuti su superfici coperte di una lettiera abbondante e siano governati
 individualmente.
 
-Art. 39e76
+Art. 39e75
 
 Rispetto delle norme generalmente ammesse in materia
 di alimenti per animali
@@ -1677,7 +1673,7 @@ di alimenti per animali
 Le norme generalmente ammesse devono essere rispettate in questo campo fino
 all’emanazione delle prescrizioni in materia di designazione e di controllo per gli
 alimenti per animali secondo l’articolo 1 capoverso 1 lettera c.
-Art. 39f77
+Art. 39f76
 
 Acquisto di animali da reddito
 
@@ -1692,20 +1688,8 @@ aziende non biologiche per costituire un nuovo effettivo:
 74
 75
 76
-77
 
 24
-
-Introdotto dal n. I dell’O del 4 apr. 2001, in vigore dal 1° gen. 2001 (RU 2001 1321).
-Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-
-O sull’agricoltura biologica
-
-910.18
 
 a.
 
@@ -1721,6 +1705,14 @@ c.
 gli animali delle specie Bubalus e Bison a partire dal loro svezzamento fino
 all’età di 6 mesi;
 
+Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+
+O sull’agricoltura biologica
+
 d.
 
 i vitelli a partire dal loro svezzamento e fino all’età di 6 mesi;
@@ -1728,6 +1720,8 @@ i vitelli a partire dal loro svezzamento e fino all’età di 6 mesi;
 e.
 
 gli equini a partire dal loro svezzamento e fino all’età di 9 mesi;
+
+910.18
 
 f.
 
@@ -1748,7 +1742,7 @@ b.
 
 3 mesi per gli animali da latte.
 
-Art. 39g78
+Art. 39g77
 
 Utilizzazione ulteriore di marchi
 
@@ -1767,7 +1761,7 @@ Sezione 4: Entrata in vigore
 Art. 40
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-78
+77
 
 Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
 
@@ -1777,14 +1771,14 @@ Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2
 
 Agricoltura
 
-Allegato 179
+Allegato 178
 (art. 9 cpv. 3, 25 cpv. 2, 26 cpv. 3, 27 cpv. 2, 27a cpv. 2 e 28 cpv. 2)
 
 Disposizioni relative alla procedura di controllo
 A.
 A.I.
 
-79
+78
 
 26
 
@@ -1895,7 +1889,7 @@ caratteristiche che permettono di distinguere ogni raccolta (p. es. qualità, co
 A.II. Animali e prodotti animali derivanti dalla detenzione di animali
 da reddito
 
-80
+79
 
 28
 
@@ -1945,7 +1939,7 @@ quanto concerne il pollame e i piccoli mammiferi.
 
 7.
 
-In virtù dell’ordinanza del 18 agosto 199980 concernente la banca dati sul
+In virtù dell’ordinanza del 18 agosto 199979 concernente la banca dati sul
 traffico di animali (stato 26 ottobre 1999), qualsiasi detentore di animali
 deve tenere un registro di tutti gli ungulati tenuti nella sua azienda. Per gli
 
@@ -2069,10 +2063,10 @@ O sull’agricoltura biologica
 
 910.18
 
-Allegato 281
+Allegato 280
 (art. 32)
 
-81
+80
 
 Abrogato dal n. II dell’O del 7 dic. 1998 (RU 1999 399).
 
