@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2002-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20020415/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20020415-it-pdf-a.pdf"
+version: "2002-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20020715/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20020715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 13 dicembre 1946
 Ratificazione depositata dalla Svizzera il 6 febbraio 1947
 Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 3 settembre 2002)
+(Stato 20 agosto 2002)
 
 Preambolo
 Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le nazioni ed i popoli e che, per contro, qualsiasi abuso può diventare un pericolo per la
@@ -1349,14 +1349,13 @@ Adozione ed emendamento degli Allegati
 
 a) Gli Allegati menzionati nell’articolo 54 capoverso 1) saranno adottati dal Consiglio a maggioranza dei due terzi, in una riunione convocata a tale scopo e saranno
 in seguito sottoposti dal Consiglio a ciascuno Stato contraente. Tali Allegati e gli
-9
+emendamenti alle loro disposizioni avranno effetto entro tre mesi dalla loro notifica9
 
 Non pubblicati nella RU. Questi allegati non figurano nella presente Raccolta. Il loro
 testo e quello delle loro modificazioni possono essere consultati presso l’Ufficio federale
-dell’aviazione civile oppure ottenuti presso l’Organizzazione dell’aviazione civile internazionale:
-Organisation de l’aviation civile internationale, Groupe de la vente des documents
-999, rue de l’Université Montréal, Québec, Canada H3C 5H7 (vedi RU 1999 2691 2692,
-2002 2604 2726).
+dell’aviazione civile oppure ottenuti presso l’Organizzazione dell’aviazione civile internazionale (Organisation de l’aviation civile internationale, Groupe de la vente des
+documents, 999, rue de l’Université Montréal, Québec, Canada H3C 5H7 (vedi RU 1999
+2691 2692, 2002 2604).
 
 25
 
@@ -1364,7 +1363,7 @@ Organisation de l’aviation civile internationale, Groupe de la vente des docum
 
 Aviazione civile internazionale
 
-emendamenti alle loro disposizioni avranno effetto entro tre mesi dalla loro notificazione agli Stati contraenti o ad una data ulteriore che’ fisserà il Consiglio, a meno
+zione agli Stati contraenti o ad una data ulteriore che’ fisserà il Consiglio, a meno
 che nel frattempo la maggioranza degli Stati contraenti si sia manifestata contraria
 mediante comunicazione al Consiglio.
 b) Il Consiglio avvertirà immediatamente tutti gli Stati contraenti dell’entrata in vigore di ogni Allegato o di ogni emendamento.
@@ -1400,20 +1399,19 @@ Riservata l’approvazione da parte di qualsiasi organizzazione internazionale g
 siano quelli cui s’applicano gli articoli 91 e 92 a), potranno essere ammessi a partecipare alla presente Convenzione, mediante voto dei quattro quinti dell’Assemblea
 ed alle condizioni che quest’ultima potrà prescrivere, purché per ogni singolo caso
 ogni Stato invaso od aggredito durante la guerra attuale dallo Stato richiedente, abbia dato il suo consenso.
-
-26
-
-Aviazione civile internazionale
-
 Art. 94
-
-0.748.0
 
 Emendamento alla Convenzione
 
 a) Ogni proposta d’emendamento alla presente Convenzione deve essere approvata
 dai due terzi dell’Assemblea ed entra in vigore, per gli Stati che hanno ratificato
 l’emendamento, dopo ratificazione da parte di un numero di Stati contraenti fissato
+26
+
+Aviazione civile internazionale
+
+0.748.0
+
 dall’Assemblea. Tale numero non può essere inferiore ai due terzi del numero totale
 degli Stati contraenti.
 b) Se stima che un emendamento è tale da giustificare un simile provvedimento, l’Assemblea può, nella raccomandazione d’adozione, prevedere che uno Stato il quale non
@@ -1479,6 +1477,8 @@ Stati partecipanti
 Ratificazione
 Adesione (A)
 
+Entrata in vigore
+
 Afganistan
 Algeria
 Antigua e Barbuda
@@ -1512,15 +1512,16 @@ Cipro
 Colombia
 Comores
 Congo (Rep. di Brazzaville)
+Congo (Kinshasa v. Rep.
+dello Zaire)
 Corea (Nord)
 Corea (Sud)
 Costa d’Avorio
-Costa Rica
+Costarica
 Cuba
 Danimarca
 Ecuador
 Egitto
-Emirati (Arabia Unita)
 
 4 aprile
 7 maggio
@@ -1555,17 +1556,6 @@ Emirati (Arabia Unita)
 31 ottobre
 15 gennaio
 26 aprile
-16 agosto
-11 novembre
-31 ottobre
-1o maggio
-11 maggio
-28 febbraio
-20 agosto
-13 marzo
-25 aprile
-
-Entrata in vigore
 
 1947
 1963 A
@@ -1600,15 +1590,6 @@ Entrata in vigore
 1947
 1985 A
 1962 A
-1977 A
-1952 A
-1960 A
-1958
-1949
-1947
-1954
-1947
-1972 A
 
 4 maggio
 6 giugno
@@ -1643,15 +1624,6 @@ Entrata in vigore
 30 novembre
 14 febbraio
 26 maggio
-15 settembre
-11 dicembre
-30 novembre
-31 maggio
-10 giugno
-4 aprile
-19 settembre
-12 aprile
-25 maggio
 
 1947
 1963
@@ -1686,6 +1658,38 @@ Entrata in vigore
 1947
 1985
 1962
+
+27 luglio
+16 agosto
+11 novembre
+31 ottobre
+1o maggio
+11 maggio
+28 febbraio
+20 agosto
+13 marzo
+
+1961 A
+1977 A
+1952 A
+1960 A
+1958
+1949
+1947
+1954
+1947
+
+26 agosto
+15 settembre
+11 dicembre
+30 novembre
+31 maggio
+10 giugno
+4 aprile
+19 settembre
+12 aprile
+
+1961
 1977
 1952
 1960
@@ -1694,8 +1698,6 @@ Entrata in vigore
 1947
 1954
 1947
-1972
-
 29
 
 0.748.0
@@ -1707,6 +1709,7 @@ Stati partecipanti
 Ratificazione
 Adesione (A)
 
+Emirati (Arabia Unita)
 Etiopia
 Figi
 Filippine
@@ -1720,6 +1723,7 @@ Giamaica
 Giappone
 Gibuti
 Giordania
+Gran Bretagna
 Grecia
 Grenada
 Guatemala
@@ -1750,9 +1754,8 @@ Liberia
 Libia
 Lussemburgo
 Madagascar
-Malaysia
-Malawi
 
+25 aprile
 1o marzo
 5 marzo
 1o marzo
@@ -1766,6 +1769,7 @@ Malawi
 8 settembre
 30 giugno
 18 marzo
+1o marzo
 13 marzo
 31 agosto
 28 aprile
@@ -1796,13 +1800,12 @@ Malawi
 29 gennaio
 28 aprile
 14 aprile
-7 aprile
-11 settembre
 
 30
 
 Entrata in vigore
 
+1972 A
 1947
 1973 A
 1947
@@ -1816,6 +1819,7 @@ Entrata in vigore
 1953 A
 1978 A
 1947 A
+1947
 1947
 1981 A
 1947
@@ -1846,9 +1850,8 @@ Entrata in vigore
 1953 A
 1948
 1962 A
-1958 A
-1964 A
 
+25 maggio
 4 aprile
 4 aprile
 4 aprile
@@ -1862,6 +1865,7 @@ Entrata in vigore
 8 ottobre
 30 luglio
 17 aprile
+4 aprile
 12 aprile
 30 settembre
 28 maggio
@@ -1892,9 +1896,8 @@ Entrata in vigore
 28 febbraio
 28 maggio
 14 maggio
-7 maggio
-11 ottobre
 
+1972
 1947
 1973
 1947
@@ -1907,6 +1910,7 @@ Entrata in vigore
 1963
 1953
 1978
+1947
 1947
 1947
 1981
@@ -1938,8 +1942,6 @@ Entrata in vigore
 1953
 1948
 1962
-1958
-1964
 
 0.748.0
 
@@ -1950,6 +1952,8 @@ Stati partecipanti
 Ratificazione
 Adesione (A)
 
+Malaysia
+Malawi
 Maldives
 Mali
 Malta
@@ -1976,12 +1980,10 @@ Paraguay
 Perù
 Polonia
 Portogallo
-Regno Unito
 Rep. Centro Africana
 Rep. Dominicana
 Romania
 Ruanda
-Russia
 Salvador
 Santa Lucia
 San Marino
@@ -1994,6 +1996,8 @@ Sierra Leone
 Siria
 Somalia
 
+7 aprile
+11 settembre
 12 marzo
 8 novembre
 5 gennaio
@@ -2020,12 +2024,10 @@ Somalia
 8 aprile
 6 aprile
 27 febbraio
-1o marzo
 28 giugno
 25 gennaio
 30 aprile
 3 febbraio
-15 ottobre
 11 giugno
 20 novembre
 13 maggio
@@ -2042,6 +2044,8 @@ Somalia
 
 Entrata in vigore
 
+1958 A
+1964 A
 1974 A
 1960 A
 1965 A
@@ -2068,12 +2072,10 @@ Entrata in vigore
 1946
 1945
 1947
-1947
 1961 A
 1946
 1965 A
 1964 A
-1970 A
 1947
 1979 A
 1988 A
@@ -2086,6 +2088,8 @@ Entrata in vigore
 1949
 1964 A
 
+7 maggio
+11 ottobre
 11 aprile
 8 dicembre
 4 febbraio
@@ -2112,12 +2116,10 @@ Entrata in vigore
 4 aprile
 4 aprile
 4 aprile
-4 aprile
 28 luglio
 4 aprile
 30 maggio
 4 marzo
-14 novembre
 11 luglio
 20 dicembre
 12 giugno
@@ -2130,6 +2132,8 @@ Entrata in vigore
 20 gennaio
 1o aprile
 
+1958
+1964
 1974
 1960
 1965
@@ -2156,12 +2160,10 @@ Entrata in vigore
 1947
 1947
 1947
-1947
 1961
 1947
 1965
 1964
-1970
 1947
 1979
 1988
@@ -2205,12 +2207,13 @@ Tunisia
 Turchia
 Uganda
 Ungheria
+Unione Sovietica
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
-Yemen
-Zaire
+Yemen (Sana)
+Yemen (Aden)
 Zambia
 Zimbabwe
 
@@ -2232,16 +2235,15 @@ Zimbabwe
 20 dicembre
 10 aprile
 30 settembre
+15 ottobre
 14 gennaio
 17 agosto
 1o aprile
 13 marzo
 17 aprile
-27 luglio
+28 gennaio
 30 ottobre
 11 febbraio
-
-*
 
 Entrata in vigore
 
@@ -2263,12 +2265,13 @@ Entrata in vigore
 1945
 1967 A
 1969 A
+1970 A
 1954
 1983 A
 1947 A
 1980 A
 1964 A
-1961 A
+1970 A
 1964 A
 1981 A
 
@@ -2290,12 +2293,13 @@ Entrata in vigore
 4 aprile
 10 maggio
 30 ottobre
+14 novembre
 13 febbraio
 16 settembre
 1o maggio
 12 aprile
 17 maggio
-26 agosto
+27 febbraio
 29 novembre
 13 marzo
 
@@ -2317,16 +2321,15 @@ Entrata in vigore
 1947
 1967
 1969
+1970
 1954
 1983
 1947
 1980
 1964
-1961
+1970
 1964
 1981
-
-Riserve e dichiarazioni, vedi qui di seguito.
 
 Riserve e dichiarazioni
 Panama. All’atto del deposito dello strumento d’adesione, il 18 gennaio 1960, la
