@@ -1,0 +1,1209 @@
+---
+jurisdiction: "CH"
+sr: "0.211.230.02"
+eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
+title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
+lang: "de"
+version: "2003-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20031009/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20031009-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.211.230.02
+
+Übereinkommen
+über die zivilrechtlichen Aspekte
+internationaler Kindesentführung
+Abgeschlossen in Den Haag am 25. Oktober 1980
+Von der Bundesversammlung genehmigt am 21. Juni 19832
+Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
+In Kraft getreten für die Schweiz am 1. Januar 1984
+
+(Stand am 28. Oktober 2003)
+
+Die Unterzeichnerstaaten dieses Übereinkommens,
+in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
+Sorgerechts von vorrangiger Bedeutung ist;
+in dem Wunsch, das Kind vor den Nachteilen eines widerrechtlichen Verbringens
+oder Zurückhaltens international zu schützen und Verfahren einzuführen, um seine
+sofortige Rückgabe in den Staat seines gewöhnlichen Aufenthalts sicherzustellen
+und den Schutz des Rechts zum persönlichen Umgang mit dem Kind zu gewährleisten,
+haben beschlossen, zu diesem Zweck ein Übereinkommen zu schliessen, und haben
+die folgenden Bestimmungen vereinbart:
+
+Kapitel I
+Anwendungsbereich des Übereinkommens
+Art. 1
+Ziel dieses Übereinkommens ist es,
+a)
+
+die sofortige Rückgabe widerrechtlich in einen Vertragsstaat verbrachter
+oder dort zurückgehaltener Kinder sicherzustellen, und
+
+b)
+
+zu gewährleisten, dass das in einem Vertragsstaat bestehende Sorge- und
+Besuchsrecht in den anderen Vertragsstaaten tatsächlich beachtet wird.
+
+Art. 2
+Die Vertragsstaaten treffen alle geeigneten Massnahmen, um in ihrem Hoheitsgebiet
+die Ziele des Übereinkommens zu verwirklichen. Zu diesem Zweck wenden sie ihre
+schnellstmöglichen Verfahren an.
+
+AS 1983 1694; BBl 1983 I 101
+1
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
+2
+Art. 1 Bst. b des BB vom 21. Juni 1983 (AS 1983 1680)
+
+1
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Art. 3
+Das Verbringen oder Zurückhalten eines Kindes gilt als widerrechtlich, wenn
+a)
+
+dadurch das Sorgerecht verletzt wird, das einer Person, Behörde oder sonstigen Stelle allein oder gemeinsam nach dem Recht des Staates zusteht, in
+dem das Kind unmittelbar vor dem Verbringen oder Zurückhalten seinen
+gewöhnlichen Aufenthalt hatte, und
+
+b)
+
+dieses Recht im Zeitpunkt des Verbringens oder Zurückhaltens allein oder
+gemeinsam tatsächlich ausgeübt wurde oder ausgeübt worden wäre, falls das
+Verbringen oder Zurückhalten nicht stattgefunden hätte.
+
+Das unter Buchstabe a genannte Sorgerecht kann insbesondere kraft Gesetzes,
+aufgrund einer gerichtlichen oder behördlichen Entscheidung oder aufgrund einer
+nach dem Recht des betreffenden Staates wirksamen Vereinbarung bestehen.
+Art. 4
+Das Übereinkommen wird auf jedes Kind angewendet, das unmittelbar vor einer
+Verletzung des Sorge- oder Besuchsrechts seinen gewöhnlichen Aufenthalt in einem
+Vertragsstaat hatte. Das Übereinkommen wird nicht mehr angewendet, sobald das
+Kind das 16. Lebensjahr vollendet hat.
+Art. 5
+Im Sinn dieses Übereinkommens umfasst
+a)
+
+das «Sorgerecht» die Sorge für die Person des Kindes und insbesondere das
+Recht, den Aufenthalt des Kindes zu bestimmen;
+
+b)
+
+das «Besuchsrecht» das Recht, das Kind für eine begrenzte Zeit an einen anderen Ort als seinen gewöhnlichen Aufenthaltsort zu bringen.
+
+Kapitel II
+Zentrale Behörden
+Art. 6
+Jeder Vertragsstaat bestimmt eine zentrale Behörde, welche die ihr durch dieses
+Übereinkommen übertragenen Aufgaben wahrnimmt.
+Einem Bundesstaat, einem Staat mit mehreren Rechtssystemen oder einem Staat, der
+aus autonomen Gebietskörperschaften besteht, steht es frei, mehrere zentrale Behörden zu bestimmen und deren räumliche Zuständigkeit festzulegen. Macht ein Staat
+von dieser Möglichkeit Gebrauch, so bestimmt er die zentrale Behörde, an welche
+die Anträge zur Übermittlung an die zuständige zentrale Behörde in diesem Staat
+gerichtet werden können.
+
+2
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+0.211.230.02
+
+Art. 7
+Die zentralen Behörden arbeiten zusammen und fördern die Zusammenarbeit der
+zuständigen Behörden ihrer Staaten, um die sofortige Rückgabe von Kindern sicherzustellen und auch die anderen Ziele dieses Übereinkommens zu verwirklichen.
+Insbesondere treffen sie unmittelbar oder mit Hilfe anderer alle geeigneten Massnahmen, um
+a)
+
+den Aufenthaltsort eines widerrechtlich verbrachten oder zurückgehaltenen
+Kindes ausfindig zu machen;
+
+b)
+
+weitere Gefahren von dem Kind oder Nachteile von den betroffenen Parteien
+abzuwenden, indem sie vorsorgliche Massnahmen treffen oder veranlassen;
+
+c)
+
+die freiwillige Rückgabe des Kindes sicherzustellen oder eine gütliche Regelung der Angelegenheit herbeizuführen;
+
+d)
+
+soweit zweckdienlich Auskünfte über die soziale Lage des Kindes auszutauschen;
+
+e)
+
+im Zusammenhang mit der Anwendung des Übereinkommens allgemeine
+Auskünfte über das Recht ihrer Staaten zu erteilen;
+
+f)
+
+ein gerichtliches oder behördliches Verfahren einzuleiten oder die Einleitung
+eines solchen Verfahrens zu erleichtern, um die Rückgabe des Kindes zu erwirken sowie gegebenenfalls die Durchführung oder die wirksame Ausübung des Besuchsrechts zu gewährleisten;
+
+g)
+
+soweit erforderlich die Bewilligung von unentgeltlicher Rechtshilfe und
+Rechtsberatung, einschliesslich der Beiordnung eines Rechtsanwalts, zu veranlassen oder zu erleichtern;
+
+h)
+
+durch etwa notwendige und geeignete behördliche Vorkehrungen die sichere
+Rückgabe des Kindes zu gewährleisten;
+
+i)
+
+einander über die Wirkungsweise des Übereinkommens zu unterrichten und
+Hindernisse, die seiner Anwendung entgegenstehen, soweit wie möglich
+auszuräumen.
+
+Kapitel III
+Rückgabe von Kindern
+Art. 8
+Macht eine Person, Behörde oder sonstige Stelle geltend, ein Kind sei unter Verletzung des Sorgerechts verbracht oder zurückgehalten worden, so kann sie sich entweder an die für den gewöhnlichen Aufenthalt des Kindes zuständige zentrale Behörde oder an die zentrale Behörde eines anderen Vertragsstaats wenden, um mit
+deren Unterstützung die Rückgabe des Kindes sicherzustellen.
+
+3
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Der Antrag muss enthalten
+a)
+
+Angaben über die Identität des Antragstellers, des Kindes und der Person,
+die das Kind angeblich verbracht oder zurückgehalten hat;
+
+b)
+
+das Geburtsdatum des Kindes, soweit es festgestellt werden kann;
+
+c)
+
+die Gründe, die der Antragsteller für seinen Anspruch auf Rückgabe des
+Kindes geltend macht;
+
+d)
+
+alle verfügbaren Angaben über den Aufenthaltsort des Kindes und die Identität der Person, bei der sich das Kind vermutlich befindet.
+
+Der Antrag kann wie folgt ergänzt oder es können ihm folgende Anlagen beigefügt
+werden:
+e)
+
+eine beglaubigte Ausfertigung einer für die Sache erheblichen Entscheidung
+oder Vereinbarung;
+
+f)
+
+eine Bescheinigung oder eidesstattliche Erklärung (Affidavit) über die einschlägigen Rechtsvorschriften des betreffenden Staates; sie muss von der
+zentralen Behörde oder einer sonstigen zuständigen Behörde des Staates, in
+dem sich das Kind gewöhnlich aufhält, oder von einer dazu befugten Person
+ausgehen;
+
+g)
+
+jedes sonstige für die Sache erhebliche Schriftstück.
+
+Art. 9
+Hat die zentrale Behörde, bei der ein Antrag nach Artikel 8 eingeht, Grund zu der
+Annahme, dass sich das Kind in einem anderen Vertragsstaat befindet, so übermittelt
+sie den Antrag unmittelbar und unverzüglich der zentralen Behörde dieses Staates;
+sie unterrichtet davon die ersuchende zentrale Behörde oder gegebenenfalls den
+Antragsteller.
+Art. 10
+Die zentrale Behörde des Staates, in dem sich das Kind befindet, trifft oder veranlasst alle geeigneten Massnahmen, um die freiwillige Rückgabe des Kindes zu
+bewirken.
+Art. 11
+In Verfahren auf Rückgabe von Kindern haben die Gerichte oder Verwaltungsbehörden eines jeden Vertragsstaats mit der gebotenen Eile zu handeln.
+Hat das Gericht oder die Verwaltungsbehörde, die mit der Sache befasst sind, nicht
+innerhalb von sechs Wochen nach Eingang des Antrags eine Entscheidung getroffen,
+so kann der Antragsteller oder die zentrale Behörde des ersuchten Staates von sich
+aus oder auf Begehren der zentralen Behörde des ersuchenden Staates eine Darstellung der Gründe für die Verzögerung verlangen. Hat die zentrale Behörde des ersuchten Staates die Antwort erhalten, so übermittelt sie diese der zentralen Behörde
+des ersuchenden Staates oder gegebenenfalls dem Antragsteller.
+
+4
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+0.211.230.02
+
+Art. 12
+Ist ein Kind im Sinn des Artikels 3 widerrechtlich verbracht oder zurückgehalten
+worden und ist bei Eingang des Antrags bei dem Gericht oder der Verwaltungsbehörde des Vertragsstaats, in dem sich das Kind befindet, eine Frist von weniger als
+einem Jahr seit dem Verbringen oder Zurückhalten verstrichen, so ordnet das zuständige Gericht oder die zuständige Verwaltungsbehörde die sofortige Rückgabe
+des Kindes an.
+Ist der Antrag erst nach Ablauf der in Absatz 1 bezeichneten Jahresfrist eingegangen, so ordnet das Gericht oder die Verwaltungsbehörde die Rückgabe des Kindes
+ebenfalls an, sofern nicht erwiesen ist, dass das Kind sich in seine neue Umgebung
+eingelebt hat.
+Hat das Gericht oder die Verwaltungsbehörde des ersuchten Staates Grund zu der
+Annahme, dass das Kind in einen anderen Staat verbracht worden ist, so kann das
+Verfahren ausgesetzt oder der Antrag auf Rückgabe des Kindes abgelehnt werden.
+Art. 13
+Ungeachtet des Artikels 12 ist das Gericht oder die Verwaltungsbehörde des ersuchten Staates nicht verpflichtet, die Rückgabe des Kindes anzuordnen, wenn die
+Person, Behörde oder sonstige Stelle, die sich der Rückgabe des Kindes widersetzt,
+nachweist,
+a)
+
+dass die Person, Behörde oder sonstige Stelle, der die Sorge für die Person
+des Kindes zustand, das Sorgerecht zur Zeit des Verbringens oder Zurückhaltens tatsächlich nicht ausgeübt, dem Verbringen oder Zurückhalten zugestimmt oder dieses nachträglich genehmigt hat, oder
+
+b)
+
+dass die Rückgabe mit der schwerwiegenden Gefahr eines körperlichen oder
+seelischen Schadens für das Kind verbunden ist oder das Kind auf andere
+Weise in eine unzumutbare Lage bringt.
+
+Das Gericht oder die Verwaltungsbehörde kann es ferner ablehnen, die Rückgabe
+des Kindes anzuordnen, wenn festgestellt wird, dass sich das Kind der Rückgabe
+widersetzt und dass es ein Alter und eine Reife erreicht hat, angesichts deren es
+angebracht erscheint, seine Meinung zu berücksichtigen.
+Bei Würdigung der in diesem Artikel genannten Umstände hat das Gericht oder die
+Verwaltungsbehörde die Auskünfte über die soziale Lage des Kindes zu berücksichtigen, die von der zentralen Behörde oder einer anderen zuständigen Behörde des
+Staates des gewöhnlichen Aufenthalts des Kindes erteilt worden sind.
+Art. 14
+Haben die Gerichte oder Verwaltungsbehörden des ersuchten Staates festzustellen,
+ob ein widerrechtliches Verbringen oder Zurückhalten im Sinn des Artikels 3 vorliegt, so können sie das im Staat des gewöhnlichen Aufenthalts des Kindes geltende
+Recht und die gerichtlichen oder behördlichen Entscheidungen, gleichviel ob sie
+dort förmlich anerkannt sind oder nicht, unmittelbar berücksichtigen; dabei brauchen
+5
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+sie die besonderen Verfahren zum Nachweis dieses Rechts oder zur Anerkennung
+ausländischer Entscheidungen, die sonst einzuhalten wären, nicht zu beachten.
+Art. 15
+Bevor die Gerichte oder Verwaltungsbehörden eines Vertragsstaats die Rückgabe
+des Kindes anordnen, können sie vom Antragsteller die Vorlage einer Entscheidung
+oder sonstigen Bescheinigung der Behörden des Staates des gewöhnlichen Aufenthalts des Kindes verlangen, aus der hervorgeht, dass das Verbringen oder Zurückhalten widerrechtlich im Sinn des Artikels 3 war, sofern in dem betreffenden Staat
+eine derartige Entscheidung oder Bescheinigung erwirkt werden kann. Die zentralen
+Behörden der Vertragsstaaten haben den Antragsteller beim Erwirken einer derartigen Entscheidung oder Bescheinigung soweit wie möglich zu unterstützen.
+Art. 16
+Ist den Gerichten oder Verwaltungsbehörden des Vertragsstaats in den das Kind
+verbracht oder in dem es zurückgehalten wurde, das widerrechtliche Verbringen
+oder Zurückhalten des Kindes im Sinn des Artikels 3 mitgeteilt worden, so dürfen
+sie keine Sachentscheidung über das Sorgerecht treffen, solange nicht entschieden
+ist, dass das Kind aufgrund dieses Übereinkommens nicht zurückzugeben ist, oder
+sofern innerhalb angemessener Frist nach der Mitteilung kein Antrag nach dem
+Übereinkommen gestellt wird.
+Art. 17
+Der Umstand, dass eine Entscheidung über das Sorgerecht im ersuchten Staat ergangen oder dort anerkennbar ist, stellt für sich genommen keinen Grund dar, die Rückgabe eines Kindes nach Massgabe dieses Übereinkommens abzulehnen; die Gerichte
+oder Verwaltungsbehörden des ersuchten Staates können jedoch bei der Anwendung
+des Übereinkommens die Entscheidungsgründe berücksichtigen.
+Art. 18
+Die Gerichte oder Verwaltungsbehörden werden durch die Bestimmungen dieses
+Kapitels nicht daran gehindert, jederzeit die Rückgabe des Kindes anzuordnen.
+Art. 19
+Eine aufgrund dieses Übereinkommens getroffene Entscheidung über die Rückgabe
+des Kindes ist nicht als Entscheidung über das Sorgerecht anzusehen.
+Art. 20
+Die Rückgabe des Kindes nach Artikel 12 kann abgelehnt werden, wenn sie nach
+den im ersuchten Staat geltenden Grundwerten über den Schutz der Menschenrechte
+und Grundfreiheiten unzulässig ist.
+
+6
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+0.211.230.02
+
+Kapitel IV
+Besuchsrecht
+Art. 21
+Der Antrag auf Durchführung oder wirksame Ausübung des Besuchsrechts kann in
+derselben Weise an die zentrale Behörde eines Vertragsstaats gerichtet werden wie
+ein Antrag auf Rückgabe des Kindes.
+Die zentralen Behörden haben aufgrund der in Artikel 7 genannten Verpflichtung
+zur Zusammenarbeit die ungestörte Ausübung des Besuchsrechts sowie die Erfüllung aller Bedingungen zu fördern, denen die Ausübung dieses Rechts unterliegt.
+Die zentralen Behörden unternehmen Schritte, um soweit wie möglich alle Hindernisse auszuräumen, die der Ausübung dieses Rechts entgegenstehen.
+Die zentralen Behörden können unmittelbar oder mit Hilfe anderer die Einleitung
+eines Verfahrens vorbereiten oder unterstützen mit dem Ziel, das Besuchsrecht
+durchzuführen oder zu schützen und zu gewährleisten, dass die Bedingungen, von
+denen die Ausübung dieses Rechts abhängen kann, beachtet werden.
+
+Kapitel V
+Allgemeine Bestimmungen
+Art. 22
+In gerichtlichen oder behördlichen Verfahren, die unter dieses Übereinkommen
+fallen, darf für die Zahlung von Kosten und Auslagen eine Sicherheitsleistung oder
+Hinterlegung gleich welcher Bezeichnung nicht auferlegt werden.
+Art. 23
+Im Rahmen dieses Übereinkommens darf keine Beglaubigung oder ähnliche Förmlichkeit verlangt werden.
+Art. 24
+Anträge, Mitteilungen oder sonstige Schriftstücke werden der zentralen Behörde des
+ersuchten Staates in der Originalsprache zugesandt; sie müssen von einer Übersetzung in die Amtssprache oder eine der Amtssprachen des ersuchten Staates oder,
+wenn eine solche Übersetzung nur schwer erhältlich ist, von einer Übersetzung ins
+Französische oder Englische begleitet sein.
+Ein Vertragsstaat kann jedoch einen Vorbehalt nach Artikel 42 anbringen und darin
+gegen die Verwendung des Französischen oder Englischen, jedoch nicht beider
+Sprachen, in den seiner zentralen Behörde übersandten Anträgen, Mitteilungen oder
+sonstigen Schriftstücken Einspruch erheben.
+
+7
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Art. 25
+Angehörigen eines Vertragsstaats und Personen, die ihren gewöhnlichen Aufenthalt
+in einem solchen Staat haben, wird in allen mit der Anwendung dieses Übereinkommens zusammenhängenden Angelegenheiten unentgeltliche Rechtshilfe und
+Rechtsberatung in jedem anderen Vertragsstaat zu denselben Bedingungen bewilligt
+wie Angehörigen des betreffenden Staates, die dort ihren gewöhnlichen Aufenthalt
+haben.
+Art. 26
+Jede zentrale Behörde trägt ihre eigenen Kosten, die bei der Anwendung dieses
+Übereinkommens entstehen.
+Für die nach diesem Übereinkommen gestellten Anträge erheben die zentralen
+Behörden und andere Behörden der Vertragsstaaten keine Gebühren. Insbesondere
+dürfen sie vom Antragsteller weder die Bezahlung von Verfahrenskosten noch der
+Kosten verlangen, die gegebenenfalls durch die Beiordnung eines Rechtsanwalts
+entstehen. Sie können jedoch die Erstattung der Auslagen verlangen, die durch die
+Rückgabe des Kindes entstanden sind oder entstehen.
+Ein Vertragsstaat kann jedoch einen Vorbehalt nach Artikel 42 anbringen und darin
+erklären, dass er nur insoweit gebunden ist, die sich aus der Beiordnung eines
+Rechtsanwalts oder aus einem Gerichtsverfahren ergebenden Kosten im Sinn des
+Absatzes 2 zu übernehmen, als diese Kosten durch sein System der unentgeltlichen
+Rechtshilfe und Rechtsberatung gedeckt sind.
+Wenn die Gerichte oder Verwaltungsbehörden aufgrund dieses Übereinkommens die
+Rückgabe des Kindes anordnen oder Anordnungen über das Besuchsrecht treffen,
+können sie, soweit angezeigt, der Person, die das Kind verbracht oder zurückgehalten oder die die Ausübung des Besuchsrechts vereitelt hat, die Erstattung der dem
+Antragsteller selbst oder für seine Rechnung entstandenen notwendigen Kosten
+auferlegen; dazu gehören insbesondere die Reisekosten, alle Kosten oder Auslagen
+für das Auffinden des Kindes, Kosten der Rechtsvertretung des Antragstellers und
+Kosten für die Rückgabe des Kindes.
+Art. 27
+Ist offenkundig, dass die Voraussetzungen dieses Übereinkommens nicht erfüllt sind
+oder dass der Antrag sonstwie unbegründet ist, so ist eine zentrale Behörde nicht
+verpflichtet, den Antrag anzunehmen. In diesem Fall teilt die zentrale Behörde dem
+Antragsteller oder gegebenenfalls der zentralen Behörde, die ihr den Antrag übermittelt hat, umgehend ihre Gründe mit.
+Art. 28
+Eine zentrale Behörde kann verlangen, dass dem Antrag eine schriftliche Vollmacht
+beigefügt wird, durch die sie ermächtigt wird, für den Antragsteller tätig zu werden
+oder einen Vertreter zu bestellen, der für ihn tätig wird.
+
+8
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+0.211.230.02
+
+Art. 29
+Dieses Übereinkommen hindert Personen, Behörden oder sonstige Stellen, die eine
+Verletzung des Sorgerechts oder des Besuchsrechts im Sinn des Artikels 3 oder 21
+geltend machen, nicht daran, sich unmittelbar an die Gerichte oder Verwaltungsbehörden eines Vertragsstaats zu wenden, gleichviel ob dies in Anwendung des Übereinkommens oder unabhängig davon erfolgt.
+Art. 30
+Jeder Antrag, der nach diesem Übereinkommen an die zentralen Behörden oder
+unmittelbar an die Gerichte oder Verwaltungsbehörden eines Vertragsstaats gerichtet
+wird, sowie alle dem Antrag beigefügten oder von einer zentralen Behörde beschafften Schriftstücke und sonstigen Mitteilungen sind von den Gerichten oder
+Verwaltungsbehörden der Vertragsstaaten ohne weiteres entgegenzunehmen.
+Art. 31
+Bestehen in einem Staat auf dem Gebiet des Sorgerechts für Kinder zwei oder mehr
+Rechtssysteme, die in verschiedenen Gebietseinheiten gelten, so ist
+a)
+
+eine Verweisung auf den gewöhnlichen Aufenthalt in diesem Staat als Verweisung auf den gewöhnlichen Aufenthalt in einer Gebietseinheit dieses
+Staates zu verstehen;
+
+b)
+
+eine Verweisung auf das Recht des Staates des gewöhnlichen Aufenthalts als
+Verweisung auf das Recht der Gebietseinheit dieses Staates zu verstehen, in
+der das Kind seinen gewöhnlichen Aufenthalt hat.
+
+Art. 32
+Bestehen in einem Staat auf dem Gebiet des Sorgerechts für Kinder zwei oder mehr
+Rechtssysteme, die für verschiedene Personenkreise gelten, so ist eine Verweisung
+auf das Recht dieses Staates als Verweisung auf das Rechtssystem zu verstehen, das
+sich aus der Rechtsordnung dieses Staates ergibt.
+Art. 33
+Ein Staat, in dem verschiedene Gebietseinheiten ihre eigenen Rechtsvorschriften auf
+dem Gebiet des Sorgerechts für Kinder haben, ist nicht verpflichtet, dieses Übereinkommen anzuwenden, wenn ein Staat mit einheitlichem Rechtssystem dazu nicht
+verpflichtet wäre.
+Art. 34
+Dieses Übereinkommen geht im Rahmen seines sachlichen Anwendungsbereichs
+dem Übereinkommen vom 5. Oktober 19613 über die Zuständigkeit der Behörden
+3
+
+SR 0.211.231.01
+
+9
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen vor,
+soweit die Staaten Vertragsparteien beider Übereinkommen sind. Im übrigen beschränkt dieses Übereinkommen weder die Anwendung anderer internationaler
+Übereinkünfte, die zwischen dem Ursprungsstaat und dem ersuchten Staat in Kraft
+sind, noch die Anwendung des nichtvertraglichen Rechts des ersuchten Staates,
+wenn dadurch die Rückgabe eines widerrechtlich verbrachten oder zurückgehaltenen
+Kindes erwirkt oder die Durchführung des Besuchsrechts bezweckt werden soll.
+Art. 35
+Dieses Übereinkommen findet zwischen den Vertragsstaaten nur auf ein widerrechtliches Verbringen oder Zurückhalten Anwendung, das sich nach seinem Inkrafttreten
+in diesen Staaten ereignet hat.
+Ist eine Erklärung nach Artikel 39 oder 40 abgegeben worden, so ist die in Absatz 1
+des vorliegenden Artikels enthaltene Verweisung auf einen Vertragsstaat als Verweisung auf die Gebietseinheit oder die Gebietseinheiten zu verstehen, auf die das
+Übereinkommen angewendet wird.
+Art. 36
+Dieses Übereinkommen hindert zwei oder mehr Vertragsstaaten nicht daran, Einschränkungen, denen die Rückgabe eines Kindes unterliegen kann, dadurch zu
+begrenzen, dass sie untereinander vereinbaren, von solchen Bestimmungen des
+Übereinkommens abzuweichen, die eine derartige Einschränkung darstellen könnten.
+
+Kapitel VI
+Schlussbestimmungen
+Art. 37
+Dieses Übereinkommen liegt für die Staaten zur Unterzeichnung auf, die zum Zeitpunkt der Vierzehnten Tagung der Haager Konferenz für Internationales Privatrecht
+Mitglied der Konferenz waren.
+Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Ministerium für Auswärtige
+Angelegenheiten des Königreichs der Niederlande hinterlegt.
+Art. 38
+Jeder andere Staat kann dem Übereinkommen beitreten.
+Die Beitrittsurkunde wird beim Ministerium für Auswärtige Angelegenheiten des
+Königreichs der Niederlande hinterlegt.
+Das Übereinkommen tritt für den beitretenden Staat am ersten Tag des dritten Kalendermonats nach Hinterlegung seiner Beitrittsurkunde in Kraft.
+
+10
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+0.211.230.02
+
+Der Beitritt wirkt nur in den Beziehungen zwischen dem beitretenden Staat und den
+Vertragsstaaten, die erklären, den Beitritt anzunehmen. Eine solche Erklärung ist
+auch von jedem Mitgliedstaat abzugeben, der nach dem Beitritt das Übereinkommen
+ratifiziert, annimmt oder genehmigt. Diese Erklärung wird beim Ministerium für
+Auswärtige Angelegenheiten des Königreichs der Niederlande hinterlegt; dieses
+Ministerium übermittelt jedem Vertragsstaat auf diplomatischem Weg eine beglaubigte Abschrift.
+Das Übereinkommen tritt zwischen dem beitretenden Staat und dem Staat, der
+erklärt hat, den Beitritt anzunehmen, am ersten Tag des dritten Kalendermonats nach
+Hinterlegung der Annahmeerklärung in Kraft.
+Art. 39
+Jeder Staat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass sich das Übereinkommen auf alle oder
+auf einzelne der Hoheitsgebiete erstreckt, deren internationale Beziehungen er
+wahrnimmt. Eine solche Erklärung wird wirksam, sobald das Übereinkommen für
+den betreffenden Staat in Kraft tritt.
+Eine solche Erklärung sowie jede spätere Erstreckung wird dem Ministerium für
+Auswärtige Angelegenheiten des Königreichs der Niederlande notifiziert.
+Art. 40
+Ein Vertragsstaat, der aus zwei oder mehr Gebietseinheiten besteht, in denen für die
+in diesem Übereinkommen behandelten Angelegenheiten unterschiedliche Rechtssysteme gelten, kann bei der Unterzeichnung, der Ratifikation, der Annahme, der
+Genehmigung oder dem Beitritt erklären, dass das Übereinkommen auf alle seine
+Gebietseinheiten oder nur auf eine oder mehrere davon erstreckt wird; er kann diese
+Erklärung durch Abgabe einer neuen Erklärung jederzeit ändern.
+Jede derartige Erklärung wird dem Ministerium für Auswärtige Angelegenheiten des
+Königreichs der Niederlande unter ausdrücklicher Bezeichnung der Gebietseinheiten
+notifiziert, auf die das Übereinkommen angewendet wird.
+Art. 41
+Hat ein Vertragsstaat eine Staatsform, aufgrund deren die vollziehende, die rechtsprechende und die gesetzgebende Gewalt zwischen zentralen und anderen Organen
+innerhalb des betreffenden Staates aufgeteilt sind, so hat die Unterzeichnung oder
+Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder der Beitritt
+zu dem Übereinkommen oder die Abgabe einer Erklärung nach Artikel 40 keinen
+Einfluss auf die Aufteilung der Gewalt innerhalb dieses Staates.
+Art. 42
+Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung
+oder dem Beitritt oder bei Abgabe einer Erklärung nach Artikel 39 oder 40 einen der
+11
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+in Artikel 24 und Artikel 26 Absatz 3 vorgesehenen Vorbehalte oder beide anbringen. Weitere Vorbehalte sind nicht zulässig.
+Jeder Staat kann einen von ihm angebrachten Vorbehalt jederzeit zurücknehmen.
+Die Rücknahme wird dem Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande notifiziert.
+Die Wirkung des Vorbehalts endet am ersten Tag des dritten Kalendermonats nach
+der in Absatz 2 genannten Notifikation.
+Art. 43
+Das Übereinkommen tritt am ersten Tag des dritten Kalendermonats nach der in den
+Artikeln 37 und 38 vorgesehenen Hinterlegung der dritten Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunde in Kraft.
+Danach tritt das Übereinkommen in Kraft
+1.
+
+für jeden Staat, der es später ratifiziert, annimmt, genehmigt oder ihm später
+beitritt, am ersten Tag des dritten Kalendermonats nach Hinterlegung seiner
+Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
+
+2.
+
+für jedes Hoheitsgebiet oder jede Gebietseinheit, auf die es nach Artikel 39
+oder 40 erstreckt worden ist, am ersten Tag des dritten Kalendermonats nach
+der in dem betreffenden Artikel vorgesehenen Notifikation.
+
+Art. 44
+Das Übereinkommen bleibt für die Dauer von fünf Jahren in Kraft, vom Tag seines
+Inkrafttretens nach Artikel 43 Absatz 1 an gerechnet, und zwar auch für die Staaten,
+die es später ratifiziert, angenommen oder genehmigt haben oder ihm später beigetreten sind.
+Die Geltungsdauer des Übereinkommens verlängert sich, ausser im Fall der Kündigung, stillschweigend um jeweils fünf Jahre.
+Die Kündigung wird spätestens sechs Monate vor Ablauf der fünf Jahre dem Ministerium für Auswärtige Angelegenheiten des Königsreichs der Niederlande notifiziert. Sie kann sich auf bestimmte Hoheitsgebiete oder Gebietseinheiten beschränken, auf die das Übereinkommen angewendet wird.
+Die Kündigung wirkt nur für den Staat, der sie notifiziert hat. Für die anderen Vertragsstaaten bleibt das Übereinkommen in Kraft.
+Art. 45
+Das Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande
+notifiziert den Mitgliedstaaten der Konferenz sowie den Staaten, die nach Artikel 38
+beigetreten sind,
+
+12
+
+1.
+
+jede Unterzeichnung, Ratifikation, Annahme und Genehmigung nach Artikel 37;
+
+2.
+
+jeden Beitritt nach Artikel 38;
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+0.211.230.02
+
+3.
+
+den Tag, an dem das Übereinkommen nach Artikel 43 in Kraft tritt;
+
+4.
+
+jede Erstreckung nach Artikel 39;
+
+5.
+
+jede Erklärung nach den Artikeln 38 und 40;
+
+6.
+
+jeden Vorbehalt nach Artikel 24 und Artikel 26 Absatz 3 und jede Rücknahme von Vorbehalten nach Artikel 42;
+
+7.
+
+jede Kündigung nach Artikel 44.
+
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+Geschehen in Den Haag am 25. Oktober 1980 in französischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
+Archiv der Regierung des Königreichs der Niederlande hinterlegt und von der jedem
+Staat, der während der Vierzehnten Tagung der Haager Konferenz für Internationales Privatrecht Mitglied der Konferenz war, auf diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
+(Es folgen die Unterschriften)
+
+13
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Beilage
+Musterformular
+
+Antrag auf Rückgabe
+Haager Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte
+internationaler Kindesentführung
+Ersuchende zentrale Behörde
+oder Antragsteller
+
+Ersuchte Behörde
+
+Betrifft das Kind
+,
+das am
+
+19 . . das 16. Lebensjahr vollendet.
+
+Anmerkung:
+Die folgenden Spalten sollen so ausführlich wie möglich ausgefüllt werden.
+I.
+
+Identität des Kindes und seiner Eltern
+
+1
+
+Kind
+Name und Vornamen
+Geburtsdatum und -ort
+Gewöhnlicher Aufenthaltsort vor dem Verbringen
+oder Zurückhalten
+Nummer des Reisepasses oder Personalausweises,
+falls vorhanden
+Personenbeschreibung und wenn möglich Lichtbild
+(siehe Anlagen)
+
+2
+2.1
+
+Eltern
+Mutter: Name und Vornamen
+Geburtsdatum und -ort
+Staatsangehörigkeit
+Beruf
+Gewöhnlicher Aufenthaltsort
+Nummer des Reisepasses oder Personalausweises, falls vorhanden
+Vater: Name und Vornamen
+Geburtsdatum und -ort
+Staatsangehörigkeit
+Beruf
+Gewöhnlicher Aufenthaltsort
+Nummer des Reisepasses oder Personalausweises, falls vorhanden
+Datum und Ort der Eheschliessung
+
+2.2
+
+2.3
+
+14
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+II.
+3
+
+0.211.230.02
+
+Antragstellende Person oder Behörde
+(die das Sorgerecht vor dem Verbringen oder Zurückhalten tatsächlich ausgeübt hat)
+Name und Vornamen
+Staatsangehörigkeit des Antragstellers
+(falls natürliche Person)
+Beruf des Antragstellers (falls natürliche Person)
+Anschrift
+Nummer des Reisepasses oder Personalausweises,
+falls vorhanden
+Beziehung zum Kind
+Name und Anschrift des Rechtsanwalts,
+falls vorhanden
+
+III.
+4.1
+
+4.2
+
+Ort, an dem sich das Kind vermutlich befindet
+Angaben über die Person, die das Kind angeblich
+verbracht oder zurückgehalten hat
+Name und Vornamen
+Geburtsdatum und -ort, falls bekannt
+Staatsangehörigkeit, falls bekannt
+Beruf
+Letzte bekannte Anschrift
+Nummer des Reisepasses oder Personalausweises,
+falls vorhanden, Personenbeschreibung und wenn
+möglich Lichtbild (siehe Anlagen)
+Anschrift des Kindes
+
+4.3
+
+Andere Personen, die in der Lage sein könnten, zusätzliche
+Angaben über den Aufenthaltsort des Kindes zu machen
+
+IV.
+
+Zeitpunkt, Ort, Datum und Umstände des widerrechtlichen Verbringens oder
+Zurückhaltens
+
+V.
+
+Tatsächliche oder rechtliche Gründe, die den Antrag rechtfertigen
+
+15
+
+0.211.230.02
+
+VI.
+
+Anhängige Zivilverfahren
+
+VII.
+a)
+
+Das Kind ist zurückzugeben an
+Name und Vornamen
+Geburtsdatum und -ort
+Anschrift
+
+b)
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Telefonnummer
+Vorschläge, wie die Rückgabe des Kindes
+durchgeführt werden soll
+
+VIII. Sonstige Bemerkungen
+
+IX.
+
+Verzeichnis der beigefügten Schriftstücke4
+
+Datum
+Ort
+Unterschrift und/oder Siegel der ersuchenden zentralen Behörde oder
+des Antragstellers
+
+4
+
+16
+
+Z. B. beglaubigte Ausfertigung einer für die Sache erheblichen Entscheidung oder
+Vereinbarung über das Sorgerecht oder das Besuchsrecht; Bescheinigung oder
+eidesstattliche Erklärung (Affidavit) über das anzuwendende Recht; Auskunft über die
+soziale Lage des Kindes; Vollmacht für die zentrale Behörde, für den Antragsteller tätig
+zu werden.
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+0.211.230.02
+
+Verzeichnes der Zentralen Behörden, welche die ihr durch dieses
+Übereinkommen übertragenen Aufgaben gemäss
+Artikel 6 wahrnehmen5
+Schweiz
+Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartements
+
+5
+
+AS 2003 3781. Das französische und englische Verzeichnis der Zentralen Behörden der
+andern Vertragsstaaten können auf der Internet-Seite der Haager Konferenz:
+http://www.hcch.net/e/authorities/caabduct.html eingesehen werden.
+
+17
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Geltungsbereich des Übereinkommens am 9. Oktober 2003
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Argentinien
+Australien*
+Bahamas* a b
+Belarus* a b
+Belize* a b
+Bosnien und Herzegowina
+Brasilien* a
+Burkina Fasoa b
+Chile* a b
+China-Hongkong*
+China-Macau*
+Costa Ricaa b
+Dänemark*
+Deutschland*
+Ecuadora b
+Estland* a
+Fidschia
+Finnland*
+Frankreich*
+Georgiena
+Griechenland*
+Guatemala* a
+Honduras* a b
+Irland
+Island* a b
+Israel*
+Italien
+Kanada*
+Kolumbiena b
+Kroatien
+Lettlanda
+Luxemburg*
+Maltaa b
+Mauritius* a b
+Mazedonien
+Mexikoa b
+Monaco* a b
+Neuseeland* a b
+Niederlande*
+Norwegen*
+Österreich
+Panama* a b
+
+19. März
+29. Oktober
+1. Oktober
+12. Januar
+22. Juni
+1. Oktober
+19. Oktober
+25. Mai
+23. Februar
+16. Juni
+26. November
+9. November
+17. April
+27. September
+22. Januar
+18. April
+16. März
+25. Mai
+16. September
+24. Juli
+19. März
+6. Februar
+20. Dezember
+16. Juli
+14. August
+4. September
+22. Februar
+2. Juni
+13. Dezember
+23. April
+15. November
+8. Oktober
+26. Oktober
+23. März
+23. September
+20. Juni
+12. November
+31. Mai
+12. Juni
+9. Januar
+14. Juli
+2. Februar
+
+18
+
+In-Kraft-Treten
+
+1991
+1986
+1993 B
+1998 B
+1989 B
+1993 N
+1999 B
+1992 B
+1994 B
+1997
+1999
+1998 B
+1991
+1990
+1992 B
+2001 B
+1999 B
+1994
+1982
+1997 B
+1993
+2002 B
+1993 B
+1991
+1996 B
+1991
+1995
+1983
+1995 B
+1993 N
+2001 B
+1986
+1999 B
+1993 B
+1993 N
+1991 B
+1992 B
+1991 B
+1990
+1989
+1988
+1994 B
+
+1. Juni
+1. Januar
+1. Oktober
+1. Februar
+1. September
+6. März
+1. November
+1. Oktober
+1. Oktober
+1. September
+20. Dezember
+1. Februar
+1. Juli
+1. Dezember
+1. September
+1. November
+1. November
+1. August
+1. Dezember
+1. November
+1. Juni
+1. November
+1. Oktober
+1. Oktober
+1. Mai
+1. Dezember
+1. Mai
+1. Dezember
+1. Mai
+1. Dezember
+1. November
+1. Januar
+1. Februar
+1. Oktober
+1. Dezember
+1. September
+1. Oktober
+1. September
+1. September
+1. April
+1. Oktober
+1. Oktober
+
+1991
+1987
+1994
+2001
+1992
+1992
+2003
+1994
+1994
+1997
+1999
+2001
+1991
+1990
+1992
+2003
+2003
+1994
+1983
+2003
+1993
+2003
+1994
+1991
+1997
+1991
+1995
+1983
+1997
+1991
+2003
+1987
+2001
+1994
+1991
+1992
+1994
+1992
+1990
+1989
+1988
+1994
+
+0.211.230.02
+
+Anerkennung und Vollstreckung von Entscheidungen
+über das Sorgerecht für Kinder
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Paraguaya
+Peru
+Polena b
+Portugal
+Rumäniena b
+Schweden*
+Schweiz
+Serbien und Montenegro
+Simbabwe* a b
+Slowakei*
+Sloweniena b
+Spanien
+Sri Lanka* a
+St. Kitts und Nevis* a b
+Südafrika* a b
+Thailand* a
+Tschechische Republik
+Türkei*
+Turkmenistana b
+Ungarna b
+Uruguaya b
+Usbekistan* a b
+Venezuela*
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Bermudas
+Falklandinseln*
+Insel Man
+Kaimaninseln
+Montserrat
+Zyperna b
+
+13. Mai
+28. Mai
+10. August
+29. September
+20. November
+22. März
+11. Oktober
+26. April
+4. April
+7. November
+22. März
+16. Juni
+28. September
+31. Mai
+8. Juli
+14. August
+15. Dezember
+31. Mai
+29. Dezember
+7. April
+16. November
+31. Mai
+16. Oktober
+29. April
+20. Mai
+21. Dezember
+26. März
+28. Juni
+8. Mai
+10. Dezember
+4. November
+
+*
+
+a
+
+b
+
+In-Kraft-Treten
+
+1998 B
+2001 B
+1992 B
+1983
+1992 B
+1989
+1983
+2001 N
+1995 B
+2000
+1994 B
+1987
+2001 B
+1994 B
+1997 B
+2002 B
+1997
+2000
+1997 B
+1986 B
+1999 B
+1999 B
+1996
+1988
+1986
+1998
+1998
+1991
+1998
+1998
+1994 B
+
+1. November
+1. November
+1. Oktober
+1. Dezember
+1. Oktober
+1. Juni
+1. Januar
+1. Dezember
+1. Mai
+1. Februar
+1. Oktober
+1. September
+1. November
+1. Mai
+1. August
+1. November
+1. März
+1. August
+1. Februar
+1. September
+1. Februar
+1. Februar
+1. Januar
+1. Juli
+1. August
+1. März
+1. Juni
+1. September
+1. August
+1. März
+1. Mai
+
+2003
+2003
+1994
+1983
+1994
+1989
+1984
+1991
+1997
+2001
+1994
+1987
+2003
+1997
+1998
+2003
+1998
+2000
+2001
+1992
+2001
+2001
+1997
+1988
+1986
+1999
+1998
+1991
+1998
+1999
+1997
+
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internet-Seite der Haager
+Konferenz: www.hcch.net/f/status eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem
+beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt
+haben.
+Datum des In-Kraft-Tretens zwischen der Schweiz und diesem Staat. Eine Übersicht der
+Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten können auch auf der
+Internet- Seite der Haager Konferenz bezogen werden.
+
+19
+
+0.211.230.02
+
+20
+
+Personen-, Familien-, Erb- und Sachenrecht
