@@ -4,8 +4,8 @@ sr: "818.123.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324"
 title: "Verordnung vom 26. Juni 1996 über mikrobiologische und serologische Laboratorien"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20020101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Laboratorien
 
 818.123.1
 
-vom 26. Juni 1996 (Stand am 28. Dezember 2001)
+vom 26. Juni 1996 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 des Epidemiengesetzes vom 18. Dezember 19701
@@ -32,15 +32,15 @@ schen und serologischen Laboratorien.
 
 a.
 
-das Bundesamt für Gesundheit (BAG) im Zusammenhang mit Anerkennungen von Laboratorien im Sinne von Artikel 5 Absatz 1 des Epidemiengesetzes vom 18. Dezember 19703;
+das Bundesamt für Gesundheit (BAG) im Zusammenhang mit Anerkennungen von Laboratorien im Sinne von Artikel 5 Absatz 1 des Epidemiengesetzes vom 18. Dezember 1970;
 
 b.
 
-das Schweizerische Heilmittelinstitut (Institut) im Zusammenhang mit Bewilligungen von Laboratorien im Sinne von Artikel 5 Absatz 1bis des Epidemiengesetzes vom 18. Dezember 1970.4
+das Schweizerische Heilmittelinstitut (Institut) im Zusammenhang mit Bewilligungen von Laboratorien im Sinne von Artikel 5 Absatz 1bis des Epidemiengesetzes vom 18. Dezember 1970.3
 
 2 Laboratorien, die ausschliesslich Analysen der Grundversorgung nach Artikel 62
 
-der Verordnung vom 27. Juni 19955 über die Krankenversicherung durchführen,
+der Verordnung vom 27. Juni 19954 über die Krankenversicherung durchführen,
 fallen nicht unter diese Verordnung, es sei denn, dass diese Analysen bewilligungspflichtige Tätigkeiten nach Artikel 5 Absatz 1bis des Epidemiengesetzes vom
 18. Dezember 1970 beinhalten.
 
@@ -50,11 +50,9 @@ SR 818.101
 2
 SR 611.010
 3
-SR 818.101
-4
 Eingefügt durch Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
-5
+4
 SR 832.102
 
 1
@@ -119,7 +117,7 @@ b.
 
 eine abgeschlossene Berufsausbildung als Biologielaborantin oder -laborant
 mit eidgenössischem Fähigkeitszeugnis nach dem Bundesgesetz vom
-19. April 19786 über die Berufsbildung oder eine gleichartige Ausbildung.
+19. April 19785 über die Berufsbildung oder eine gleichartige Ausbildung.
 
 2 Mindestens die Hälfte der mit Analysen beauftragten Personen müssen über min-
 
@@ -131,18 +129,22 @@ Räumlichkeiten und Einrichtung
 1 Das Laboratorium muss über geeignete Räumlichkeiten verfügen und mit den er-
 
 forderlichen Apparaturen und Einrichtungen ausgestattet sein.
-2 Es muss räumlich getrennt sein von Bereichen, in denen andere Tätigkeiten ausge-
-
-übt werden.
-6
+5
 
 2
 
-SR 412.10
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Abs. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2, Anhang Ziff. 1,
+1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang
+Ziff. I 1]. Siehe heute das BG vom 13. Dez. 2002 (SR 412.10).
 
 Mikrobiologische und serologische Laboratorien
 
 818.123.1
+
+2 Es muss räumlich getrennt sein von Bereichen, in denen andere Tätigkeiten ausge-
+
+übt werden.
 
 3. Abschnitt: Pflichten
 Art. 6
@@ -155,19 +157,24 @@ schen Laboratorien durchgeführt werden. Als Gute Praxis gelten die Bestimmungen
 von Anhang 1 oder 2.
 2 Die Laboratorien müssen sich einer externen Qualitätskontrolle unterziehen. Sie
 
-müssen deren Ergebnisse während mindestens fünf Jahren aufbewahren und der zuständigen Bundesbehörde7 auf Verlangen zur Verfügung stellen.
-3 Die Dokumente der internen Qualitätskontrolle, die Laborprotokolle und die Analysenberichte sind während mindestens zwei Jahren aufzubewahren. Für Laborprotokolle und Analysenberichte im Blutspendewesen beträgt die Frist 20 Jahre.
+müssen deren Ergebnisse während mindestens fünf Jahren aufbewahren und der
+zuständigen Bundesbehörde6 auf Verlangen zur Verfügung stellen.
+3 Die Dokumente der internen Qualitätskontrolle, die Laborprotokolle und die Ana-
 
+lysenberichte sind während mindestens zwei Jahren aufzubewahren. Für Laborprotokolle und Analysenberichte im Blutspendewesen beträgt die Frist 20 Jahre.
 Art. 7
 
 Meldungen
 
 1 Die Laboratorien sind verpflichtet, ihre Analysenergebnisse nach der Melde-Ver-
 
-ordnung vom 13. Januar 19998 zu melden.9
-2 Sie melden der zuständigen Bundesbehörde jede Änderung der Adresse, jede Ver-
+ordnung vom 13. Januar 19997 zu melden.8
+2 Sie
 
-legung der Räumlichkeiten sowie jeden Wechsel der Laborleiterin oder des Laborleiters und machen dabei die notwendigen Angaben über deren oder dessen Ausbildung.
+melden der zuständigen Bundesbehörde jede Änderung der Adresse, jede
+Verlegung der Räumlichkeiten sowie jeden Wechsel der Laborleiterin oder des
+Laborleiters und machen dabei die notwendigen Angaben über deren oder dessen
+Ausbildung.
 
 4. Abschnitt: Verfahren
 Art. 8
@@ -176,33 +183,19 @@ Bewilligungs- oder Anerkennungsgesuch
 
 1 Das Gesuch um Bewilligung eines Laboratoriums muss dem Institut eingereicht
 
-werden. Das Gesuch um Anerkennung eines Laboratoriums muss dem Standortkanton eingereicht werden.10
-2 Das Gesuch muss enthalten:11
+werden. Das Gesuch um Anerkennung eines Laboratoriums muss dem Standortkanton eingereicht werden.9
+2 Das Gesuch muss enthalten:10
 
+a.
+6
 7
 8
 9
 10
-11
-
-a.
 
 Angaben über die Ausbildung der Laborleiterin oder des Laborleiters;
-
-b.
-
-Angaben über die Ausbildung des mit Analysen beauftragten Personals;
-
-c.
-
-Pläne des Laboratoriums und der wichtigsten Einrichtungen;
-
-d.
-
-eine Liste der vorgesehenen Analysen.
-
-Ausdruck gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS
-2001 3294). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294). Diese Änd. ist im ganzen Erlass berücksichtigt.
 SR 818.141.1
 Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
@@ -217,32 +210,48 @@ Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 
 
 Krankheitsbekämpfung
 
+b.
+
+Angaben über die Ausbildung des mit Analysen beauftragten Personals;
+
+c.
+
+Pläne des Laboratoriums und der wichtigsten Einrichtungen;
+
+d.
+
+eine Liste der vorgesehenen Analysen.
+
 3 Der Standortkanton leitet das Gesuch und die Unterlagen mit seinem Antrag an das
+
 BAG weiter.
 4 Die zuständige Bundesbehörde prüft das Gesuch und den Antrag des Kantons und
 
 stellt durch eine Inspektion fest, ob die Voraussetzungen für die Bewilligung oder
 Anerkennung erfüllt sind. Die zuständige kantonale Behörde kann an der Inspektion
 teilnehmen. Die zuständige Bundesbehörde kann die Inspektion von Laboratorien an
-die Kantone oder an Dritte delegieren.12
+die Kantone oder an Dritte delegieren.11
 Art. 9
 
 Beizug von Sachverständigen
 
 Die zuständige Bundesbehörde kann für die Prüfung der Gesuche Sachverständige
 beiziehen. Diese unterstehen den für die Bundesbeamten geltenden Vorschriften
-über die Amtsverschwiegenheit und die Zeugnispflicht. Zuständige vorgesetzte Behörde nach Artikel 320 Ziffer 2 des Strafgesetzbuches13 ist das Eidgenössische Departement des Innern.
+über die Amtsverschwiegenheit und die Zeugnispflicht. Zuständige vorgesetzte
+Behörde nach Artikel 320 Ziffer 2 des Strafgesetzbuches12 ist das Eidgenössische
+Departement des Innern.
 Art. 10
 
 Bewilligung und Anerkennung
 
-1 Die zuständige Bundesbehörde erteilt die Bewilligung oder Anerkennung für ma-
+1 Die
 
-ximal fünf Jahre. Es entscheidet, ob die Anerkennung generell oder für einzelne
+zuständige Bundesbehörde erteilt die Bewilligung oder Anerkennung für
+maximal fünf Jahre. Es entscheidet, ob die Anerkennung generell oder für einzelne
 Fachgebiete erteilt wird. Die Bewilligung oder Anerkennung ist nicht übertragbar.
-2 Das Gesuch um Erneuerung der
 
-Bewilligung oder Anerkennung ist spätestens
+2 Das Gesuch um Erneuerung der Bewilligung oder Anerkennung ist spätestens
+
 sechs Monate vor ihrem Ablauf einzureichen. Dem Gesuch sind alle Angaben über
 Änderungen bezüglich Leitung, Personal, Räumlichkeiten, Einrichtungen und Betrieb des Laboratoriums beizufügen.
 3 Verfügt ein Laboratorium über eine Akkreditierung für medizinische Mikrobiolo-
@@ -259,7 +268,21 @@ Bewilligung oder die Anerkennung noch erfüllt sind.
 2 Es kann zu diesem Zweck Inspektionen durchführen. Artikel 8 Absatz 4 gilt sinn-
 
 gemäss.
+
+11
+12
+
+4
+
+Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+SR 311.0
+
+Mikrobiologische und serologische Laboratorien
+
 Art. 12
+
+818.123.1
 
 Entzug, Widerruf oder Änderung
 
@@ -268,20 +291,7 @@ Entzug, Widerruf oder Änderung
 nung widerrufen, wenn:
 a.
 
-12
-13
-
-4
-
 die Ergebnisse der externen Qualitätskontrolle wiederholt zu Beanstandungen Anlass geben;
-
-Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-SR 311.0
-
-818.123.1
-
-Mikrobiologische und serologische Laboratorien
 
 b.
 
@@ -302,7 +312,7 @@ Art. 13
 
 Veröffentlichungen
 
-Die zuständigen Bundesbehörden veröffentlichen einmal jährlich die Liste der bewilligten bzw. anerkannten Laboratorien und ihrer Laborleiterinnen oder Laborleiter.14
+Die zuständigen Bundesbehörden veröffentlichen einmal jährlich die Liste der bewilligten bzw. anerkannten Laboratorien und ihrer Laborleiterinnen oder Laborleiter.13
 Änderungen, die im Laufe des Jahres eintreten, werden unverzüglich veröffentlicht.
 Art. 14
 
@@ -325,20 +335,8 @@ nerhalb des Gebührenrahmens nach Zeitaufwand und unter Berücksichtigung der er
 die Höhe der Gebühr nach Zeitaufwand. Der Stundenansatz richtet sich nach den
 von der Eidgenössischen Finanzverwaltung ermittelten durchschnittlichen Kosten je
 Arbeitskraft in der allgemeinen Bundesverwaltung mit Arbeitsplatzkosten.
-Art. 16
 
-Gebührenansätze
-Franken
-
-Die zuständige Bundesbehörde erhebt folgende Gebühren:
-a. Bewilligung oder Anerkennung (Erteilung, Änderung,
-Entzug, Widerruf)
-b. Inspektionen
-
-14
-
-200–1000
-500–3000
+13
 
 Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
 3294).
@@ -346,10 +344,22 @@ Fassung gemäss Ziff. II 11 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 
 5
 
 818.123.1
-
-Art. 17
+Art. 16
 
 Krankheitsbekämpfung
+
+Gebührenansätze
+
+Die zuständige Bundesbehörde erhebt folgende Gebühren:
+a. Bewilligung oder Anerkennung (Erteilung, Änderung,
+Entzug, Widerruf)
+b. Inspektionen
+Art. 17
+
+Franken
+
+200–1000
+500–3000
 
 Auslagen
 
@@ -374,8 +384,8 @@ Art. 18
 
 Strafbestimmung
 
-Nach Artikel 35 des Epidemiengesetzes vom 18. Dezember 197015 wird bestraft,
-wer vorsätzlich oder fahrlässig den Bestimmungen von Artikel 6 oder 7 zuwiderhandelt.
+Nach Artikel 35 des Epidemiengesetzes vom 18. Dezember 1970 wird bestraft, wer
+vorsätzlich oder fahrlässig den Bestimmungen von Artikel 6 oder 7 zuwiderhandelt.
 Art. 19
 
 Änderung der Anhänge
@@ -385,7 +395,7 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Juni 197416 über die mikrobiologischen und serologischen
+Die Verordnung vom 17. Juni 197414 über die mikrobiologischen und serologischen
 Untersuchungslaboratorien wird aufgehoben.
 Art. 21
 
@@ -395,26 +405,27 @@ Art. 21
 
 nach bisherigem Recht ausgesprochenen Anerkennungen bleiben bis zum
 31. Juli 2001 gültig. Absatz 3 bleibt vorbehalten.
-2 Die Hochschullaboratorien und die mit diesen gleichwertigen amtlichen Laboratorien gelten bis zum 31. Juli 2001 ohne Anerkennungsverfahren als anerkannt.
-3 Bewilligungspflichtige
 
-Laboratorien müssen das Bewilligungsgesuch bis zum
-31. Januar 1997 einreichen. Entspricht die Ausbildung der Laborleiterin oder des
-Laborleiters nicht den Anforderungen dieser Verordnung, so kann das BAG für deren Erfüllung eine Frist von höchstens drei Jahren gewähren.
+2 Die Hochschullaboratorien und die mit diesen gleichwertigen amtlichen Laborato-
 
-15
-16
+rien gelten bis zum 31. Juli 2001 ohne Anerkennungsverfahren als anerkannt.
+14
 
 6
 
-SR 818.101
 [AS 1974 1098, 1991 370 Anhang Ziff. 11]
 
 Mikrobiologische und serologische Laboratorien
 
-Art. 22
-
 818.123.1
+
+3 Bewilligungspflichtige
+
+Laboratorien müssen das Bewilligungsgesuch bis zum
+31. Januar 1997 einreichen. Entspricht die Ausbildung der Laborleiterin oder des
+Laborleiters nicht den Anforderungen dieser Verordnung, so kann das BAG für
+deren Erfüllung eine Frist von höchstens drei Jahren gewähren.
+Art. 22
 
 Inkrafttreten
 
@@ -426,7 +437,7 @@ Diese Verordnung tritt am 1. August 1996 in Kraft.
 
 Krankheitsbekämpfung
 
-Anhang 1
+Anhang 115
 (Art. 6)
 
 Gute Praxis in mikrobiologischen und serologischen
@@ -435,14 +446,21 @@ Laboratorien
 
 Einleitung
 
-Die Gute Praxis in mikrobiologischen und serologischen Laboratorien soll den Laboratorien erlauben, nach gleichen Grundregeln und messbaren Normen zu arbeiten.
-Die Gute Praxis dient der zuständigen Bundesbehörde als Grundlage für die Bewilligung oder Anerkennung von Laboratorien nach Artikel 1 der Verordnung.
+Die Gute Praxis in mikrobiologischen und serologischen Laboratorien soll den
+Laboratorien erlauben, nach gleichen Grundregeln und nach messbaren Normen zu
+arbeiten. Die Gute Praxis dient der zuständigen Bundesbehörde als Grundlage für
+die Bewilligung oder die Anerkennung von Laboratorien nach Artikel 1 der Verordnung.
 Die Gute Praxis in mikrobiologischen und serologischen Laboratorien stützt sich auf
-die Europäischen Normen EN 45001 und EAL-G18 unter Berücksichtigung der
-Kriterien zum Betrieb von medizinisch-analytischen Laboratorien (KBMAL) der
-Schweizerischen Union für Laboratoriumsmedizin (SULM).
-Im übrigen gelten die Richtlinien der SUVA über die Verhütung von Berufskrankheiten in diagnostisch-mikrobiologischen Laboratorien.
+die Europäischen Normen EN ISO/IEC 17025 und das Dokument der European
+co-operation for Accreditation EA-04/10 unter Berücksichtigung der Kriterien zum
+Betrieb von medizinisch-analytischen Laboratorien (KBMAL) der Schweizerischen
+Union für Laboratoriumsmedizin (SULM).
+Im Übrigen gelten die Richtlinien der SUVA über die Verhütung von Berufskrankheiten in diagnostisch-mikrobiologischen Laboratorien.
 Laboratorien, die in der HIV-Diagnostik tätig sind, halten sich an das HIV-TestKonzept des BAG.
+Laboratorien, die das SARS-Coronavirus oder andere Erreger analysieren, die eine
+akute Bedrohung für die Gesundheit der Bevölkerung der Schweiz darstellen, halten
+sich an das SARS-Test-Konzept des BAG respektive an neue Testkonzepte des
+BAG für die anderen Erreger.
 
 2
 21
@@ -456,23 +474,27 @@ Betreut die Laborleiterin oder der Laborleiter mehr als ein Laboratorium, so mus
 sie oder er über die Präsenz und Tätigkeit im jeweiligen Laboratorium Buch führen.
 Sie oder er bzw. die Stellvertreterin oder der Stellvertreter muss während der Betriebszeiten erreichbar sein.
 
+15
+
+8
+
+Bereinigt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 4835).
+
+Mikrobiologische und serologische Laboratorien
+
 211
+
+818.123.1
 
 Verantwortungsbereich
 
-Die Laborleiterin oder der Laborleiter ist verantwortlich für die Konformität der
-Einrichtungen, Geräte und Reagenzien sowie für das Personal. Sie oder er ist zuständig für die Qualität der Analysenergebnisse.
+Die Laborleiterin oder der Laborleiter ist verantwortlich für die Konformität der Einrichtungen, Geräte und Reagenzien sowie für das Personal. Sie oder er ist zuständig
+für die Qualität der Analysenergebnisse.
 Funktionen der Laborleiterin oder des Laborleiters dürfen nur an Personen mit ausreichender Fachqualifikation delegiert werden.
 Die Laborleiterin oder der Laborleiter ist für alle Informationen, die sie oder er in
 Ausübung des Berufes erhält, an das Berufsgeheimnis gebunden.
 
-8
-
-Mikrobiologische und serologische Laboratorien
-
 212
-
-818.123.1
 
 Weiterbildung
 
@@ -517,24 +539,23 @@ Sie müssen eine genaue Stellenbeschreibung mit ihrer jeweiligen Verantwortung e
 nach der Beurteilung ihrer Kompetenz festgelegt.
 Die Mitarbeiterinformation muss schriftlich abgegeben werden.
 
+9
+
+818.123.1
+
 224
+
+Krankheitsbekämpfung
 
 Weiterbildung
 
 Die Fähigkeiten der Angestellten müssen von der Laborleiterin oder vom Laborleiter
 regelmässig überprüft werden. Den Angestellten muss die für ihren Aufgabenbereich
 nötige Weiterbildung geboten werden.
-Die Laborleiterin oder der Laborleiter ist für die Weiterbildung und für deren
-schriftlichen Nachweis verantwortlich.
-
-9
-
-818.123.1
+Die Laborleiterin oder der Laborleiter ist für die Weiterbildung und für deren schriftlichen Nachweis verantwortlich.
 
 3
 31
-
-Krankheitsbekämpfung
 
 Einrichtungen und Materialien
 Räumlichkeiten
@@ -568,7 +589,13 @@ Die EDV muss durch ihre Konstruktion und Disposition gegen gegenseitige oder
 äussere Beeinflussung geschützt sein.
 Das Instrumentarium muss auf dem Stand der Technik gehalten werden. Jedes Instrument ist mit einer Gebrauchsanweisung zu versehen.
 
+10
+
+Mikrobiologische und serologische Laboratorien
+
 4
+
+818.123.1
 
 Qualitätssicherungs-Handbuch
 
@@ -578,13 +605,7 @@ Personal zur Verfügung. Die Vorschriften und Verfahren sind schriftlich festgeh
 von der oder dem Verantwortlichen für die Qualitätssicherung bei ihrer Einführung
 und bei jeder Änderung unterschrieben und freigegeben.
 
-10
-
-Mikrobiologische und serologische Laboratorien
-
 41
-
-818.123.1
 
 Qualitätspolitik
 
@@ -597,8 +618,7 @@ Es ist eine Person zu bezeichnen, die für die Qualitätssicherung verantwortlic
 
 Angaben über das Laboratorium
 
-Die Angaben umfassen die Adresse(n), den Katalog der Dienstleistungen, die
-Struktur und das Organigramm, die Angestellten und die Verantwortlichkeiten.
+Die Angaben umfassen die Adresse(n), den Katalog der Dienstleistungen, die Struktur und das Organigramm, die Angestellten und die Verantwortlichkeiten.
 
 43
 
@@ -606,8 +626,8 @@ Auftragsbearbeitung
 
 Die Vorbereitung der Patientin oder des Patienten, die Probenentnahme, die Probenannahme, die Identifikation, Konservierung, der Transport und die Verarbeitung
 der Probe ebenso wie die Ausarbeitung des Analysenberichtes werden nach schriftlich niedergelegten Verfahren durchgeführt.
-Es sind über alle durchgeführten Laborarbeiten Protokolle zu erstellen. Diese sind
-zu unterschreiben.
+Es sind über alle durchgeführten Laborarbeiten Protokolle zu erstellen. Diese sind zu
+unterschreiben.
 
 431
 
@@ -636,7 +656,13 @@ andere Informationen, die zur Bearbeitung des Auftrags notwendig sind.
 
 Werden Analysen an spezialisierte Laboratorien weitergegeben, so sind die beauftragten Laboratorien sowie deren Analysen und Analysenbefunde zu dokumentieren.
 
+11
+
+818.123.1
+
 432
+
+Krankheitsbekämpfung
 
 Analysengut
 
@@ -644,12 +670,6 @@ Das Laboratorium stellt vor der Analyse die Konformität des Analysengutes siche
 Wird die Analyse nicht sofort durchgeführt, so werden alle notwendigen Massnahmen getroffen, um die Integrität des Analysengutes sicherzustellen.
 Die Primärprobe und die daraus gewonnenen Sekundärproben werden so identifiziert, dass es jederzeit –während der präanalytischen, der analytischen und der
 postanalytischen Phase – möglich ist, Herkunft, Datum der Entnahme und alle weiteren relevanten Informationen festzustellen.
-11
-
-818.123.1
-
-Krankheitsbekämpfung
-
 Die Primärprobe und die daraus gewonnenen Sekundärproben werden gemäss den
 schriftlich festgelegten Anforderungen aufbewahrt.
 Es sind Instruktionen zu Probenentnahme, Probenidentifikation, Dokumentation,
@@ -681,28 +701,26 @@ Die Reagenzien, Kulturmedien, Qualitätskontroll-Materialien, Kalibratoren und
 Verbrauchsmaterialien sind mit den erforderlichen Angaben zu etikettieren, mit dem
 Eingangs- und Verfalldatum zu versehen und fachgerecht zu lagern. Für jedes Analysensystem wird ein Protokoll über diese Angaben geführt.
 Für die Analysen von Infektionskrankheiten dürfen nur Analysenkits verwendet
-werden, die der Verordnung vom 24. Februar 199317 über die In-vitro-Diagnostika
+werden, die der Verordnung vom 24. Februar 199316 über die In-vitro-Diagnostika
 entsprechen.
 
+16
+
+12
+
+[AS 1993 967, 1996 2348. AS 2001 3487 Art. 28 Bst. b]. Siehe heute die Medizinprodukteverordnung vom 17. Okt. 2001 (SR 812.213).
+
+Mikrobiologische und serologische Laboratorien
+
 451.1
+
+818.123.1
 
 Prüfung von Nährsubstraten, Reagenzien, Farblösungen
 und diagnostischen Seren; Prüfung der Wirksamkeit von
 Antibiotika
 
 Für kommerzielle Fertigprodukte kann der Hersteller durch ein Zertifikat die einwandfreie Qualität und Funktion garantieren. Eine weitere Qualitätskontrolle ist fakultativ; mindestens bei fraglichen Analysenergebnissen sollte sie durchgeführt werden.
-
-17
-
-12
-
-[AS 1993 967, 1996 2348. AS 2001 3487 Art. 28 Bst. b]. Siehe heute die
-Medizinprodukteverordnung vom 17. Okt. 2001 (SR 812.213).
-
-Mikrobiologische und serologische Laboratorien
-
-818.123.1
-
 Für selbsthergestellte Medien muss jede Charge einzeln protokolliert werden. Mögliche Fehlerquellen wie Wasserqualität, unkorrekte Einwaage, Überhitzung, unkorrekter pH, unsaubere Gefässe usw. sind zu beachten. Die Dokumentation umfasst:
 Name, Herstellungsdatum, Lot-Nummer, Ergebnisse der internen Qualitätskontrolle,
 Datum der Freigabe zum Routineeinsatz sowie Verfalldatum.
@@ -732,18 +750,18 @@ Funktionstüchtigkeit zu prüfen.
 Die Instruktionen des Herstellers sind einzuhalten.
 Für modifizierte oder vom Laboratorium entwickelte Systeme gelten die vom Laboratorium schriftlich festgelegten Anforderungen.
 Für jedes Analysensystem wird ein Protokoll über den Unterhalt und die Funktionskontrolle geführt. Dazu gehören Inventarnummer, Wartung und Kontrolle, Wartungsfirma, sicherheitstechnische Prüfungen und Funktionskontrollen. Sonstige Geräte wie Mikroskope, Zentrifugen, Dosierungs- und Beimpfungseinrichtungen sind
+13
+
+818.123.1
+
+Krankheitsbekämpfung
+
 nach schriftlichen Anweisungen zu reinigen bzw. zu desinfizieren, zu kontrollieren
 sowie sicherheitstechnisch zu überprüfen. Die Kontrollen sind zu dokumentieren.
 Die Protokolle müssen enthalten: Beschreibung der Kontrollmassnahmen, Datum,
 Name der Prüferin oder des Prüfers, Ergebnis und allfällige Massnahmen.
 
-13
-
-818.123.1
-
 453
-
-Krankheitsbekämpfung
 
 Kalibrierung und Überprüfung der Kalibrierung
 
@@ -798,6 +816,10 @@ Reagenzien (Reinheit, Zubereitung, Konservierung usw.);
 
 Kalibratoren, Kalibrierung und deren Überprüfung;
 
+Mikrobiologische und serologische Laboratorien
+
+818.123.1
+
 –
 
 Material und Kontrollverfahren;
@@ -809,10 +831,6 @@ detaillierte Arbeitsanleitung, Berechnung und Interpretation;
 –
 
 analytische Grenzen (Messbereich) und Massnahmen bei deren Überschreitung;
-
-Mikrobiologische und serologische Laboratorien
-
-818.123.1
 
 –
 
@@ -873,6 +891,12 @@ Das Essen und Trinken in den Laboratorien ist untersagt. Die Lagerung von
 Ess- und Trinkwaren, persönlichen Medikamenten usw. im Laborbereich ist
 untersagt.
 
+15
+
+818.123.1
+
+Krankheitsbekämpfung
+
 463.2
 
 Betriebliche Hygiene und Sicherheit
@@ -883,23 +907,16 @@ Laborbereiche mit besonderem Risiko sind zu kennzeichnen.
 
 –
 
-Die Arbeitsplätze sind zu reinigen. Kontaminierte Arbeitsplätze sind zu
-desinfizieren und/oder zu dekontaminieren; verschüttete infektiöse Flüssigkeiten oder Materialien sind fachgerecht zu entsorgen.
-
-15
-
-818.123.1
+Die Arbeitsplätze sind zu reinigen. Kontaminierte Arbeitsplätze sind zu desinfizieren und/oder zu dekontaminieren; verschüttete infektiöse Flüssigkeiten oder Materialien sind fachgerecht zu entsorgen.
 
 –
-
-463.3
-
-Krankheitsbekämpfung
 
 Zur Vermeidung von Aerosolen ist an Sicherheitswerkbänken zu arbeiten.
 Zentrifugen sind während der Zentrifugation zu schliessen. Behälter sind
 hermetisch zu verschliessen. Für den Umgang mit entstandenen Aerosolen
 sind Massnahmen festzulegen.
+
+463.3
 
 Unfälle, Zwischenfälle
 
@@ -931,12 +948,14 @@ Korrekturmassnahmen
 
 Zur Sicherstellung der Dienstleistungen müssen detaillierte Instruktionen sowie eine
 Aufzeichnung der zu treffenden Massnahmen vorliegen, wenn:
-
+–
 16
 
-–
-
 das Analysensystem von seinen Spezifikationen abweicht;
+
+Mikrobiologische und serologische Laboratorien
+
+818.123.1
 
 –
 
@@ -946,10 +965,6 @@ die Verwerfung der Ergebnisse einer Analysenserie erfordern;
 –
 
 das Laboratorium ein falsches Ergebnis übermittelt hat.
-
-Mikrobiologische und serologische Laboratorien
-
-818.123.1
 
 In letzterem Fall warnt das Laboratorium die Auftraggeberin oder den Auftraggeber
 und übermittelt einen korrigierten Bericht. Der Originalbefund darf nicht vernichtet
@@ -998,16 +1013,18 @@ Das Laboratorium erhält von den Lieferfirmen die Beschreibungen und Bedienungsa
 Zusammenarbeit mit anderen Laboratorien
 
 Bei der Ausführung von Unteraufträgen informiert das Laboratorium die Auftraggeberin oder den Auftraggeber über das verwendete Analysensystem, teilt die Ergebnisse der Qualitätskontrolle mit und erlaubt der Auftraggeberin oder dem Auftraggeber auf Verlangen eine technische Begutachtung an Ort.
-Als Auftraggeber garantiert es für die Qualitätssicherung der Auftragnehmerin oder
-des Auftragnehmers, nötigenfalls mittels technischer Begutachtung an Ort. Es erwähnt im Analysenbericht die Auftragnehmerin oder den Auftragnehmer sowie das
-verwendete Analysensystem.
+
 17
 
 818.123.1
 
-5
-
 Krankheitsbekämpfung
+
+Als Auftraggeber garantiert es für die Qualitätssicherung der Auftragnehmerin oder
+des Auftragnehmers, nötigenfalls mittels technischer Begutachtung an Ort. Es erwähnt im Analysenbericht die Auftragnehmerin oder den Auftragnehmer sowie das
+verwendete Analysensystem.
+
+5
 
 Externe Qualitätskontrolle
 
@@ -1030,19 +1047,21 @@ Die einzelnen Korrekturmassnahmen werden so bald als möglich im Qualitätssiche
 Mikrobiologische und serologische Laboratorien
 
 818.123.1
-
-Anhang 2
+Anhang 217
 (Art. 6)
 
 Gute Praxis in mikrobiologischen und serologischen
 Laboratorien
-Europäische Norm SN EN 45001: 1990 (Allgemeine Kriterien zum Betreiben von
-Prüflaboratorien) und EAL-G18: 1995 (Akkreditierung für mikrobiologische Laboratorien).18
+Europäische Norm EN ISO/IEC 17025: 2000 (Allgemeine Anforderungen an die
+Kompetenz von Prüf- und Kalibrierlaboratorien) und EA-04/10: 2002 (Accreditation
+for Microbiological Laboratories).18
 
+17
 18
 
-Der Text dieser Normen kann beim Bundesamt für Gesundheitswesen, 3001 Bern,
-eingesehen werden. Eine Textausgabe kann bei der Schweizerischen NormenVereinigung, Kirchweg 4, Postfach, 8032 Zürich bezogen werden.
+Bereinigt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 4835).
+Der Text dieser Normen kann beim Schweizerischen Heilmittelinstitut (Swissmedic),
+Erlachstrasse 8, 3000 Bern 9, eingesehen werden. Eine Textausgabe kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur bezogen werden.
 
 19
 
