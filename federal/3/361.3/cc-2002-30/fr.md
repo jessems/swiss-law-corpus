@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20020101-fr-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20040601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le traitement des données signalétiques
 
 361.3
 
-du 21 novembre 2001 (Etat le 29 janvier 2002)
+du 21 novembre 2001 (Etat le 25 mai 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 351septies, al. 3, du code pénal1,
@@ -62,12 +62,14 @@ Art. 3
 
 Tâches de l’office
 
-Les services compétents de l’office traitent des données signalétiques lorsqu’ils accomplissent les tâches suivantes:
+Les services compétents de l’office traitent des données signalétiques lorsqu’ils
+accomplissent les tâches suivantes:
 a.
 
 gestion du système automatique d’identification des empreintes digitales
-(AFIS) aux fins d’enregistrer et d’exploiter de manière centralisée les empreintes digitales, les empreintes palmaires et les traces relevées sur les lieux
-de délits;
+(AFIS) aux fins d’enregistrer et d’exploiter de manière centralisée les
+empreintes digitales, les empreintes palmaires et les traces relevées sur les
+lieux de délits;
 
 RO 2002 171
 1
@@ -123,8 +125,9 @@ le service de l’Office fédéral des réfugiés (ODR) compétent pour l’iden
 
 c.
 
-les services de l’Office fédéral des étrangers (OFE) compétents pour
-l’examen des conditions d’entrée et pour les procédures de police des étrangers;
+les services de l’Office fédéral de l’immigration, de l’intégration et de
+l’émigration (IMES)3 compétents pour l’examen des conditions d’entrée et
+pour les procédures de police des étrangers;
 
 d.
 
@@ -149,12 +152,17 @@ Art. 5
 Droit d’être renseigné
 
 Le droit d’être renseigné est régi par les art. 8 et 9 de la loi fédérale du 19 juin 1992
-sur la protection des données3. Les demandes de renseignements doivent être adressées par écrit à l’office; la personne requérante doit justifier de son identité.
+sur la protection des données4. Les demandes de renseignements doivent être adressées par écrit à l’office; la personne requérante doit justifier de son identité.
 
 3
 
+4
+
 2
 
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
 RS 235.1
 
 Traitement des données signalétiques
@@ -245,8 +253,8 @@ ou connus sous une fausse identité;
 
 d.
 
-les empreintes digitales de requérants d’asile relevées conformément à la législation en matière d’asile;
-
+les empreintes digitales de requérants d’asile relevées conformément à la
+législation en matière d’asile;
 3
 
 361.3
@@ -262,7 +270,8 @@ voyage faux ou falsifié;
 voyage qu’elles présentent;
 3. refusent de justifier de leur identité lors du passage de la frontière ou ne
 sont pas en mesure de le faire;
-4. présentent des pièces justificatives fausses ou falsifiées.
+4. présentent des pièces justificatives fausses ou falsifiées;
+5.5 entrent en Suisse illégalement.
 
 Art. 9
 
@@ -279,24 +288,29 @@ Art. 11
 
 Sécurité des données
 
-La sécurité des données est régie par l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données4 et par les recommandations de
+La sécurité des données est régie par l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données6 et par les recommandations de
 l’Unité de stratégie informatique de la Confédération.
 
 Section 3
 Traitement des données dans d’autres systèmes d’information
 Art. 12
-1 Le numéro de contrôle du processus, ainsi que les données personnelles correspondantes ou les informations sur les lieux de délits, sont traités dans le système informatisé de gestion et d’indexation de dossiers et de personnes (IPAS) de l’office,
+1 Le numéro de contrôle du processus, ainsi que les données personnelles corres-
+
+pondantes ou les informations sur les lieux de délits, sont traités dans le système
+informatisé de gestion et d’indexation de dossiers et de personnes (IPAS) de l’office,
 dans le système d’enregistrement automatisé des personnes (AUPER) de l’ODR ou
-dans le Registre central des étrangers (RCE) de l’OFE.
+dans le Registre central des étrangers (RCE) de l’IMES.
 2 Le service chargé de la gestion d’AFIS relie le numéro de contrôle du processus
 
 aux autres données personnelles ou relatives à une trace contenues dans IPAS,
 AUPER ou RCE.
 
-4
+5
+6
 
 4
 
+Introduit par le ch. I de l'O du 12 mai 2004 (RO 2004 2577).
 RS 235.11
 
 Traitement des données signalétiques
@@ -369,8 +383,9 @@ nationalité,
 numéro de contrôle du processus,
 autorité, lieu et date du relevé des empreintes digitales.
 
-2 Lorsque des empreintes digitales relevées par des services de police étrangers concordent avec celles enregistrées par l’ODR, ce dernier décide s’il est licite de transmettre les résultats aux autorités étrangères.
+2 Lorsque des empreintes digitales relevées par des services de police étrangers con-
 
+cordent avec celles enregistrées par l’ODR, ce dernier décide s’il est licite de transmettre les résultats aux autorités étrangères.
 Art. 14
 
 Transmission des données
@@ -417,8 +432,8 @@ après 30 ans, excepté les traces de crimes imprescriptibles.
 
 3 Les données sont effacées au plus tard après 50 ans.
 4 Lors de l’effacement des empreintes des dix doigts et des empreintes palmaires, les
-autres données signalétiques relatives à la personne concernée sont également effacées.
 
+autres données signalétiques relatives à la personne concernée sont également effacées.
 Art. 16
 
 Demande d’effacement des données dans le secteur policier
@@ -456,7 +471,9 @@ e.
 
 20 ans après la libération suite à une peine privative de liberté ou à un internement, ou après l’exécution d’une mesure thérapeutique.
 
-2 Dans les cas énoncés à l’al. 1, let. a et b, les empreintes ne sont pas effacées lorsque l’acquittement ou le classement de la procédure a été décidé pour cause
+2 Dans les cas énoncés à l’al. 1, let. a et b, les empreintes ne sont pas effacées lors-
+
+que l’acquittement ou le classement de la procédure a été décidé pour cause
 d’irresponsabilité de l’auteur.
 3 Le consentement de l’autorité qui a ordonné la mesure est requis dans les cas
 
@@ -464,15 +481,15 @@ d’irresponsabilité de l’auteur.
 subsiste un soupçon concret relatif à un crime ou un délit non prescrit ou s’il y a lieu
 de craindre une récidive. Le consentement d’une autorité étrangère n’est pas requis.
 4 Lors de l’effacement des empreintes des dix doigts et des empreintes palmaires, les
-autres données signalétiques relatives à la personne concernée sont également effacées.
 
+autres données signalétiques relatives à la personne concernée sont également effacées.
 Art. 17
 
 Effacement des données dans le domaine de l’asile et des étrangers
 
 1 L’effacement de données de personnes du domaine de l’asile est régi par l’art. 99
 
-de la loi du 26 juin 1998 sur l’asile5.
+de la loi du 26 juin 1998 sur l’asile7.
 2 Les empreintes des deux doigts visées à l’art. 8, let. e, sont effacées après deux ans.
 
 Section 6
@@ -483,14 +500,14 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1986 concernant le Service d’identification6 est
+L’ordonnance du 1er décembre 1986 concernant le Service d’identification8 est
 abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
 L’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration d’arrivée des
-étrangers7 est modifiée comme suit:
+étrangers9 est modifiée comme suit:
 Art. 9a
 ...
 Art. 20
@@ -499,9 +516,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-5
-6
 7
+8
+9
 
 RS 142.31
 [RO 1986 2346, 1990 1591 ch. I 5 1879, 1992 1618 annexe ch. 6, 1993 1962 art. 36

@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Verordnung vom 21. November 2001 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20020101-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ Verordnung
 
 361.3
 
-vom 21. November 2001 (Stand am 29. Januar 2002)
+vom 21. November 2001 (Stand am 25. Mai 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 351septies Absatz 3 des Strafgesetzbuches1
-und auf Artikel 22c Absatz 3 des Bundesgesetzes vom 26. März 19312 über
-Aufenthalt und Niederlassung der Ausländer,
+und auf Artikel 22c Absatz 3 des Bundesgesetzes vom 26. März 19312
+über Aufenthalt und Niederlassung der Ausländer,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -117,8 +117,7 @@ der für die Identifikation von Asylsuchenden und Schutzbedürftigen zuständige
 
 c.
 
-die für die Prüfung der Einreisevoraussetzungen sowie für fremdenpolizeiliche Verfahren zuständigen Dienste des Bundesamtes für Ausländerfragen
-(BFA);
+die für die Prüfung der Einreisevoraussetzungen sowie für fremdenpolizeiliche Verfahren zuständigen Dienste des Bundesamtes für Zuwanderung, Integration und Auswanderung (IMES)3;
 
 d.
 
@@ -143,7 +142,7 @@ Art. 5
 Recht auf Auskunft
 
 Das Recht auf Auskunft richtet sich nach den Artikeln 8 und 9 des Bundesgesetzes
-vom 19. Juni 19923 über den Datenschutz. Das Auskunftsgesuch ist dem Bundesamt
+vom 19. Juni 19924 über den Datenschutz. Das Auskunftsgesuch ist dem Bundesamt
 schriftlich einzureichen; die Gesuchstellenden müssen sich über ihre Identität ausweisen.
 Art. 6
 
@@ -152,18 +151,22 @@ Anbietepflicht von Akten
 1 Sämtliche nicht mehr benötigten oder zur Löschung bestimmten Daten und Unter-
 
 lagen werden dem Bundesarchiv zur Archivierung angeboten.
-2 Die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten und Unterlagen
-
-werden vernichtet.
 3
+
+4
 
 2
 
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
 SR 235.1
 
 Bearbeitung erkennungsdienstlicher Daten
 
 361.3
+
+2 Die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten und Unterlagen
+
+werden vernichtet.
 
 2. Abschnitt: AFIS
 Art. 7
@@ -232,25 +235,31 @@ Finger- und Handballenabdrücke von unbekannten oder unter falscher Identität b
 
 d.
 
-Fingerabdrücke, die Asybewerbern aufgrund der Asylgesetzgebung abgenommen wurden;
+Fingerabdrücke, die Asylbewerbern aufgrund der Asylgesetzgebung abgenommen wurden;
 
 e.
 
 Zweifingerabdrücke, die Ausländern aufgrund der Ausländergesetzgebung
 abgenommen wurden, sofern die betroffene Person:
 1. sich mit einem gefälschten oder verfälschten Identitäts- oder Reisedokument ausweist,
-2. das vorgewiesene Identitäts- oder Reisedokument nicht rechtmässig besitzt,
-3. sich beim Grenzübertritt weigert oder nicht in der Lage ist, die Identität
-zu belegen,
-4. gefälschte oder verfälschte Belege einreicht.
+
 3
 
 361.3
 
 Polizeikoordination und Dienstleistungen
 
+2.
+3.
+4.
+5.5
 Art. 9
 
+das vorgewiesene Identitäts- oder Reisedokument nicht rechtmässig besitzt,
+sich beim Grenzübertritt weigert oder nicht in der Lage ist, die Identität
+zu belegen,
+gefälschte oder verfälschte Belege einreicht,
+illegal in die Schweiz einreist.
 Zugriff des BFF
 
 Die Mitarbeitenden des für die Identifikation zuständigen Dienstes des BFF können
@@ -264,13 +273,15 @@ Art. 11
 
 Datensicherheit
 
-Die Datensicherheit richtet sich nach Artikel 20 der Verordnung vom 14. Juni 19934
+Die Datensicherheit richtet sich nach Artikel 20 der Verordnung vom 14. Juni 19936
 zum Bundesgesetz über den Datenschutz und den Empfehlungen des Informatikstrategieorgans Bund.
 
 3. Abschnitt: Datenbearbeitung in anderen Informationssystemen
 Art. 12
-1 Die Prozesskontrollnummer und die entsprechenden Personendaten oder Tatortangaben werden im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) des Bundesamtes, im automatisierten Personenregistratursystem
-(AUPER) des BFF oder im Zentralen Ausländerregister (ZAR) des BFA bearbeitet.
+1 Die Prozesskontrollnummer und die entsprechenden Personendaten oder Tatort-
+
+angaben werden im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) des Bundesamtes, im automatisierten Personenregistratursystem (AUPER) des BFF oder im Zentralen Ausländerregister (ZAR) des IMES
+bearbeitet.
 2 Die
 
 Prozesskontrollnummer wird vom für die Führung des AFIS zuständigen
@@ -285,11 +296,18 @@ Datenbekanntgabe
 1 Bei der Bekanntgabe des Ergebnisses nach Artikel 3 Buchstabe e teilt das Bundes-
 
 amt folgende Daten mit:
+
+5
+6
+
+4
+
+Eingefügt durch Ziff. I der V vom 12. Mai 2004 (AS 2004 2577).
+SR 235.11
+
+Bearbeitung erkennungsdienstlicher Daten
+
 a.
-
-4
-
-4
 
 aus IPAS:
 1. Namen,
@@ -300,27 +318,13 @@ aus IPAS:
 6. Geburtsort,
 7. Staatsangehörigkeit,
 8. Elternnamen,
-SR 235.11
-
-Bearbeitung erkennungsdienstlicher Daten
-
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-
-361.3
-
-Aliasnamen,
-Prozesskontrollnummer,
-Grund der erkennungsdienstlichen Behandlung (kodiert),
-Behörde, Ort und Datum der erkennungsdienstlichen Behandlung,
-Angaben über vorhandene Fotos und DNA-Profile,
-Angaben zu Ausweisen,
-Massnahmen;
+9. Aliasnamen,
+10. Prozesskontrollnummer,
+11. Grund der erkennungsdienstlichen Behandlung (kodiert),
+12. Behörde, Ort und Datum der erkennungsdienstlichen Behandlung,
+13. Angaben über vorhandene Fotos und DNA-Profile,
+14. Angaben zu Ausweisen,
+15. Massnahmen;
 
 b.
 
@@ -347,20 +351,22 @@ aus ZAR:
 7. Prozesskontrollnummer,
 8. Behörde, Ort und Datum der Fingerabdruckabnahme.
 
+361.3
+
 2 Stimmen Fingerabdruckbogen ausländischer Polizeistellen mit denjenigen des BFF
+
 überein, so entscheidet dieses, ob die Weiterleitung der Ergebnisse an die ausländischen Behörden zulässig ist.
-
-Art. 14
-
-Datenübermittlung
-
-Die Übermittlung der Daten kann auf gesichertem elektronischen Weg erfolgen.
 
 5
 
 361.3
+Art. 14
 
 Polizeikoordination und Dienstleistungen
+
+Datenübermittlung
+
+Die Übermittlung der Daten kann auf gesichertem elektronischen Weg erfolgen.
 
 5. Abschnitt: Löschung der Daten
 Art. 15
@@ -426,42 +432,47 @@ e.
 20 Jahre nach der Entlassung aus einer Freiheitsstrafe oder Verwahrung oder
 nach dem Vollzug einer therapeutischen Massnahme.
 
-2 In Fällen nach Absatz 1 Buchstaben a und b wird nicht gelöscht, wenn der Freispruch oder die Verfahrenseinstellung wegen Schuldunfähigkeit des Täters erfolgte.
-3 In Fällen nach Absatz 1 Buchstaben c–e wird die Zustimmung der auftraggeben-
+2 In Fällen nach Absatz 1 Buchstaben a und b wird nicht gelöscht, wenn der Frei-
 
-den Behörde eingeholt. Diese kann die Zustimmung verweigern, wenn der konkrete
+spruch oder die Verfahrenseinstellung wegen Schuldunfähigkeit des Täters erfolgte.
+3 In Fällen nach Absatz 1 Buchstaben c–e wird die Zustimmung der auftraggebenden
+
+Behörde eingeholt. Diese kann die Zustimmung verweigern, wenn der konkrete
+6
+
+Bearbeitung erkennungsdienstlicher Daten
+
+361.3
+
 Verdacht auf ein nicht verjährtes Verbrechen oder Vergehen nicht behoben ist oder
 eine Wiederholungstat befürchtet wird. Auf die Einholung der Zustimmung einer
 ausländischen Behörde kann verzichtet werden.
 4 Bei der Löschung der Zehnfinger- und Handballenabdrücke werden auch die wei-
 
 teren vorhandenen erkennungsdienstlichen Daten der betroffenen Person gelöscht.
-6
-
-Bearbeitung erkennungsdienstlicher Daten
-
 Art. 17
-
-361.3
 
 Löschung der Daten im Asyl- und Ausländerbereich
 
 1 Die Löschung der Daten von Personen aus dem Asylbereich richtet sich nach Arti-
 
-kel 99 des Asylgesetzes vom 26. Juni 19985.
-2 Die Zweifingerabdrücke nach Artikel 8 Buchstabe e werden nach zwei Jahren gelöscht.
+kel 99 des Asylgesetzes vom 26. Juni 19987.
+2 Die
+
+Zweifingerabdrücke nach Artikel 8 Buchstabe e werden nach zwei Jahren
+gelöscht.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 19866 über den Erkennungsdienst wird aufgehoben.
+Die Verordnung vom 1. Dezember 19868 über den Erkennungsdienst wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 14. Januar 19987 über Einreise und Anmeldung von Ausländerinnen und Ausländern wird wie folgt geändert:
+Die Verordnung vom 14. Januar 19989 über Einreise und Anmeldung von Ausländerinnen und Ausländern wird wie folgt geändert:
 Art. 9a
 ...
 Art. 20
@@ -470,9 +481,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-5
-6
 7
+8
+9
 
 SR 142.31
 [AS 1986 2346, 1990 1591 Ziff. I 5 1879, 1992 1618 Anhang Ziff. 6, 1993 1962 Art. 36
