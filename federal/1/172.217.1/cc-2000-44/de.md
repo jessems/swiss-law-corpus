@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Organisationsverordnung vom 6. Dezember 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (OV-UVEK)"
 short: "OV-UVEK"
 lang: "de"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20001101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verkehr, Energie und Kommunikation
 172.217.1
 
 (OV-UVEK)
-vom 6. Dezember 1999 (Stand am 14. November 2000)
+vom 6. Dezember 1999 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 43 Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -88,10 +88,7 @@ f.
 
 Schutz vor Naturgefahren;
 
-g.3
-
-Raumordnung und Raumentwicklung.
-
+g.3 Raumordnung und Raumentwicklung.
 Art. 2
 
 Grundsätze der Departementstätigkeiten
@@ -105,8 +102,7 @@ und den Sozialpartnern zusammen.
 
 b.
 
-Es beachtet den Grundsatz der Subsidiarität und achtet auf administrativ
-einfache Lösungen und rasche Verfahren.
+Es beachtet den Grundsatz der Subsidiarität und achtet auf administrativ einfache Lösungen und rasche Verfahren.
 
 c.
 
@@ -132,8 +128,8 @@ von Staatsverträgen mit.
 1. Abschnitt: Das Generalsekretariat
 Art. 5
 1 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt
-folgende Kernfunktionen wahr:
 
+folgende Kernfunktionen wahr:
 a.
 
 3
@@ -152,8 +148,7 @@ Organisationsverordnung für das UVEK
 
 b.
 
-Es ist betraut mit Strategie, Planung, Controlling und Koordination auf
-Departementsstufe.
+Es ist betraut mit Strategie, Planung, Controlling und Koordination auf Departementsstufe.
 
 c.
 
@@ -228,7 +223,6 @@ Neubaustrecken;
 e.
 
 Steigerung der Effizienz des öffentlichen Verkehrs;
-
 Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2611).
 SR 783.0
 SR 783.1
@@ -237,7 +231,6 @@ SR 784.10
 3
 
 172.217.1
-
 f.
 
 Bundeskanzlei und eidgenössische Departemente
@@ -250,8 +243,7 @@ und Fahrzeuge der Unternehmungen des öffentlichen Verkehrs.
 
 a.
 
-Es bereitet die Entscheidungen für eine kohärente Politik im Bereich des
-öffentlichen Verkehrs, mit Ausnahme der Luftfahrt, des Strassen- und des
+Es bereitet die Entscheidungen für eine kohärente Politik im Bereich des öffentlichen Verkehrs, mit Ausnahme der Luftfahrt, des Strassen- und des
 Wasserstrassenbaus, vor und setzt sie um.
 
 b.
@@ -350,16 +342,14 @@ Gewährleistung eines hohen Sicherheitsstandards der Stauanlagen;
 e.
 
 Gewährleistung der Einheit des Rheinregimes im Bereich der technischen
-und sicherheitspolitischen Vorschriften im Rahmen der internationalen
-Zusammenarbeit.
+und sicherheitspolitischen Vorschriften im Rahmen der internationalen Zusammenarbeit.
 
 3 Zur Verfolgung dieser Ziele nimmt das BWG folgende Funktionen wahr:
 
 a.
 
 Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
-Wasserwirtschaft vor und setzt sie um. Dazu gehören insbesondere die
-Regulierung der Seen, die Nutzbarmachung der Wasserkräfte, die Pumpspeicherungen, die Binnenwasserstrassen und die Grossschifffahrt in Verbindung mit dem Meer.
+Wasserwirtschaft vor und setzt sie um. Dazu gehören insbesondere die Regulierung der Seen, die Nutzbarmachung der Wasserkräfte, die Pumpspeicherungen, die Binnenwasserstrassen und die Grossschifffahrt in Verbindung mit dem Meer.
 
 b.
 
@@ -481,19 +471,17 @@ a.
 
 Es bereitet Entscheidungen für eine kohärente Politik im Bereich des Strassenverkehrs, einschliesslich des Strassengüterverkehrs, und der Verkehrssicherheit auf nationaler und internationaler Ebene vor und setzt sie um. Dazu
 gehören insbesondere: Bau, Unterhalt und Betrieb der Nationalstrassen;
-Vollzug der Regelung über die Verwendung des für den Strassenverkehr
-bestimmten Anteils an der Mineralölsteuer; Anforderungen an Fahrzeuge
-und Personen im Strassenverkehr, Verhalten im Strassenverkehr, Fuss- und
-Wanderwege, Velowege und historische Verkehrswege (Langsamverkehr).
+Vollzug der Regelung über die Verwendung des für den Strassenverkehr bestimmten Anteils an der Mineralölsteuer; Anforderungen an Fahrzeuge und
 
 Organisationsverordnung für das UVEK
 
 172.217.1
 
+Personen im Strassenverkehr, Verhalten im Strassenverkehr, Fuss- und
+Wanderwege, Velowege und historische Verkehrswege (Langsamverkehr).
 b.
 
-Es hat die Oberaufsicht über die Strassen von gesamtschweizerischer
-Bedeutung.
+Es hat die Oberaufsicht über die Strassen von gesamtschweizerischer Bedeutung.
 
 c.
 
@@ -510,10 +498,7 @@ meldewesen und für die elektronische Massen- und Individualkommunikation.
 
 a.
 
-Sicherstellung der landesweiten Grundversorgung, welche sowohl den
-Erfordernissen der Informationsgesellschaft als auch der publizistischen
-Vielfalt und der politischen Information Rechnung trägt und die kulturelle
-Vielfalt fördert;
+Sicherstellung der landesweiten Grundversorgung, welche sowohl den Erfordernissen der Informationsgesellschaft als auch der publizistischen Vielfalt und der politischen Information Rechnung trägt und die kulturelle Vielfalt fördert;
 
 b.
 
@@ -553,8 +538,6 @@ Bundesamt für Umwelt, Wald und Landschaft
 1 Das Bundesamt für Umwelt, Wald und Landschaft (BUWAL) ist die Fachbehörde
 
 für den Schutz der Umwelt.
-2 Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele:
-
 9
 
 SR 741.01
@@ -565,18 +548,18 @@ SR 741.01
 
 Bundeskanzlei und eidgenössische Departemente
 
+2 Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele:
+
 a.
 
-langfristige Erhaltung, nachhaltige Nutzung und Behebung bestehender
-Beeinträchtigungen der natürlichen Lebensgrundlagen (Boden, Wasser,
-Wald, Luft, Klima, biologische und landschaftliche Vielfalt);
+langfristige Erhaltung, nachhaltige Nutzung und Behebung bestehender Beeinträchtigungen der natürlichen Lebensgrundlagen (Boden, Wasser, Wald,
+Luft, Klima, biologische und landschaftliche Vielfalt);
 
 b.
 
 Schutz der Menschen vor übermässiger Belastung (insbesondere durch
-Lärm, schädliche Organismen und Stoffe, nichtionisierende Strahlung,
-Abfälle, Altlasten und Störfälle) und vor Lawinen, Rutschungen, Erosionen
-und Steinschlag.
+Lärm, schädliche Organismen und Stoffe, nichtionisierende Strahlung, Abfälle, Altlasten und Störfälle) und vor Lawinen, Rutschungen, Erosionen und
+Steinschlag.
 
 3 Zur Verfolgung dieser Ziele obliegen dem BUWAL folgende Funktionen:
 
@@ -639,17 +622,13 @@ Koordination zwischen den Verkehrsträgern.
 
 3 Zur Verfolgung dieser Ziele nimmt das ARE folgende Funktionen wahr:
 
+a.
+
 10
 
 8
 
-a.
-
 Es erarbeitet Grundlagen und Strategien in den Bereichen Raumentwicklung, Gesamtverkehr sowie nachhaltige Entwicklung.
-
-b.
-
-Es sorgt dafür, dass sich die Interessenabwägung bei der Erfüllung von Bundesaufgaben an den Grundsätzen der Nachhaltigkeit orientiert, und unter-
 
 Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2611).
 
@@ -657,7 +636,10 @@ Organisationsverordnung für das UVEK
 
 172.217.1
 
-stützt dabei die Bestrebungen zum Schutz und allenfalls zur Wiederherstellung einer intakten Landschaft.
+b.
+
+Es sorgt dafür, dass sich die Interessenabwägung bei der Erfüllung von Bundesaufgaben an den Grundsätzen der Nachhaltigkeit orientiert, und unterstützt dabei die Bestrebungen zum Schutz und allenfalls zur Wiederherstellung einer intakten Landschaft.
+
 c.
 
 Es sorgt bei der Erfüllung von raum- und verkehrswirksamen Aufgaben für
@@ -678,8 +660,7 @@ f.
 
 Es sucht die internationale Zusammenarbeit, wirkt in europäischen Koordinationsgremien mit und übernimmt bundesintern die Federführung für die
 transnationale Zusammenarbeit auf dem Gebiet der Raumentwicklung und
-im Bereich des Gesamtverkehrs sowie für die Umsetzung der
-Alpenkonvention.
+im Bereich des Gesamtverkehrs sowie für die Umsetzung der Alpenkonvention.
 
 g.
 
@@ -694,7 +675,30 @@ Unabhängige Untersuchungsorgane
 
 Das Büro für Flugunfalluntersuchungen (Art. 25 Luftfahrtgesetz vom 21. Dez.
 194811, LFG) und das Büro für Eisenbahnunfalluntersuchungen (Art. 15 Eisenbahngesetz vom 20. Dez. 195712; EBG) sind dem Generalsekretariat administrativ zugewiesen.
+Art. 13a13
+
+Postregulationsbehörde
+
+Die Postregulationsbehörde (Art. 40 Postverordnung vom 26. Nov. 200314, VPG) ist
+administrativ dem Generalsekretariat zugewiesen.
+
+11
+12
+13
+14
+
+SR 748.0
+SR 742.101
+Eingefügt durch Art. 46 der Postverordnung vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(SR 783.01).
+SR 783.01
+
+9
+
+172.217.1
 Art. 14
+
+Bundeskanzlei und eidgenössische Departemente
 
 Sekretariate von unabhängigen Kommissionen
 
@@ -708,52 +712,28 @@ zugewiesen.
 
 nistrativ zugewiesen.
 
-11
-12
-
-SR 748.0
-SR 742.101
-
-9
-
-172.217.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 2. Abschnit: Behördenkommissionen
 Art. 15
 
 Zugewiesene Beschwerdeorgane
 
-1 Die
+1 Die Eidgenössische Flugunfallkommission (Art. 26 LFG15) ist dem Generalsekre-
 
-Eidgenössische Flugunfallkommission
-Generalsekretariat administrativ zugewiesen.
-
-(Art.
-
-26
-
-LFG13)
-
-ist
-
-dem
-
+tariat administrativ zugewiesen.
 2 Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (Art. 58 Bundesge-
 
-setz vom 21. Juni 199114 über Radio und Fernsehen; RTVG) ist dem Generalsekretariat administrativ zugewiesen.
+setz vom 21. Juni 199116 über Radio und Fernsehen; RTVG) ist dem Generalsekretariat administrativ zugewiesen.
 Art. 16
 
 Kommunikationskommission
 
-Die Kommunikationskommission (Art. 56 FMG15) ist dem BAKOM administrativ
+Die Kommunikationskommission (Art. 56 FMG17) ist dem BAKOM administrativ
 zugewiesen.
 Art. 17
 
 Schiedskommission im Eisenbahnverkehr
 
-Die Schiedskommission im Eisenbahnverkehr (Art. 40a EBG16) ist dem BAV administrativ zugewiesen.
+Die Schiedskommission im Eisenbahnverkehr (Art. 40a EBG18) ist dem BAV administrativ zugewiesen.
 
 4. Kapitel: Schlussbestimmungen
 Art. 18
@@ -767,10 +747,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-13
-14
 15
 16
+17
+18
 
 10
 
@@ -782,38 +762,42 @@ SR 742.101
 Organisationsverordnung für das UVEK
 
 172.217.1
-
 Anhang
 (Art. 18)
 
 Aufhebung und Änderung bisherigen Rechts
 1. Die Verordnung des Eidgenössischen Departement des Innern vom 12. Juni
-199517 über die Landeshydrologie und -geologie wird aufgehoben.
+199519 über die Landeshydrologie und -geologie wird aufgehoben.
 2. Die Regierungs- und Verwaltungsorganisationsverordnung vom 25. November
-199818 wird wie folgt geändert:
+199820 wird wie folgt geändert:
 Anhang
 ...
-3. Die Verordnung vom 9. Mai 197919 über die Aufgaben der Departemente, Gruppen und Ämter wird wie folgt geändert:
+3. Die Verordnung vom 9. Mai 197921 über die Aufgaben der Departemente, Gruppen und Ämter wird wie folgt geändert:
 Art. 4 Bst. i
 Aufgehoben
 8. Abschnitt (Art. 14 und 15)
 Aufgehoben
-4. Die Verordnung vom 28. März 199020 über die Zuständigkeit der Departemente
+4. Die Verordnung vom 28. März 199022 über die Zuständigkeit der Departemente
 und der ihnen unterstellten Amtsstellen zur selbständigen Erledigung von Geschäften wird wie folgt geändert:
 Art. 7
 Aufgehoben
 7. Abschnitt (Art. 22–26)
 Aufgehoben
 
-17
-18
 19
 20
+21
+
+22
 
 [AS 1995 3186]
 SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 172.010.15
-SR 172.011
+[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
+Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 291 Anhang
+Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1. AS 2001 267
+Art. 32 Bst. a]
+[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 291 Anhang
+Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art. 32 Bst. c]
 
 11
 
@@ -821,22 +805,22 @@ SR 172.011
 
 Bundeskanzlei und eidgenössische Departemente
 
-5. Die Verordnung vom 2. November 199421 über den Wasserbau wird wie folgt
+5. Die Verordnung vom 2. November 199423 über den Wasserbau wird wie folgt
 geändert:
 Art. 18a
 ...
 Art. 26 Abs. 2
 ...
-6. Die Verkehrsregelnverordnung vom 13. November 196222 wird wie folgt geändert:
+6. Die Verkehrsregelnverordnung vom 13. November 196224 wird wie folgt geändert:
 Ersatz von Ausdrücken
 1 Im Artikel 67 Absatz 9 wird der Ausdruck «das Eidgenössische Departement für
 Umwelt, Verkehr, Energie und Kommunikation» durch «Bundesamt für Strassen
 (ASTRA)» ersetzt.
 2 In den Artikeln 77 Absatz 3, 83 Absatz 2 dritter Satz und Artikel 84 Absatz 1 wird
+
 der Ausdruck «das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation» durch «ASTRA» ersetzt.
 3 Im Artikel 78 Absatz 3 wird der Ausdruck «Bundesamt für Strassen (ASTRA)»
-
 durch «ASTRA» ersetzt.
 4 Betrifft nur den französischen Text.
 
@@ -844,14 +828,14 @@ Art. 83 Abs. 3
 ...
 Art. 97 Abs. 1 zweiter Satz
 ...
-7. Die Verordnung vom 11. Januar 191823 betreffend Einrichtung und Führung des
+7. Die Verordnung vom 11. Januar 191825 betreffend Einrichtung und Führung des
 Pfandbuches über die Verpfändung von Eisenbahn- und Schifffahrtsunternehmungen wird wie folgt geändert:
 Gliederungstitel vor Art. 21a
 ...
 
-21
-22
 23
+24
+25
 
 12
 
@@ -865,7 +849,7 @@ Organisationsverordnung für das UVEK
 
 Art. 21a
 ...
-8. Die Signalisationsverordnung vom 5. September 197924 wird wie folgt geändert:
+8. Die Signalisationsverordnung vom 5. September 197926 wird wie folgt geändert:
 Ersatz von Ausdrücken
 1 In den Artikeln 12 Absatz 3, 29 Absatz 1, 58 Absatz 4 Buchstabe c, 61, 89 Absatz 8
 
@@ -874,27 +858,27 @@ und 109 Absatz 2 wird der Ausdruck «UVEK» durch «ASTRA» ersetzt.
 
 Art. 115
 ...
-9. Die Durchgangsstrassenverordnung vom 18. Dezember 199125 wird wie folgt
+9. Die Durchgangsstrassenverordnung vom 18. Dezember 199127 wird wie folgt
 geändert:
 Art. 6 Abs. 2
 ...
-10. Die Verkehrsversicherungsverordnung vom 20. November 195926 wird wie folgt
+10. Die Verkehrsversicherungsverordnung vom 20. November 195928 wird wie folgt
 geändert:
 Ersatz eines Ausdrucks
-In den Artikeln 76a Absatz 1 erster Satz, in Anhang 2 Buchstabe A Ziffer 2,
-Anhang 3 Buchstabe A Ziffer 2 Buchstabe d sowie Ziffer 7 wird der Ausdruck
-«Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation»
-durch «Bundesamt für Strassen» ersetzt.
-11. Die Verordnung vom 27. Oktober 197627 über die Zulassung von Personen und
+In den Artikeln 76a Absatz 1 erster Satz, in Anhang 2 Buchstabe A Ziffer 2, Anhang 3 Buchstabe A Ziffer 2 Buchstabe d sowie Ziffer 7 wird der Ausdruck «Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation» durch
+«Bundesamt für Strassen» ersetzt.
+11. Die Verordnung vom 27. Oktober 197629 über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr wird wie folgt geändert:
 Ersatz von Ausdrücken
 1 In den Artikeln 14 Absatz 4, 17c, 19 Absätze 3 und 4 Buchstabe d, 50 Absatz 1, 51
 
 Absatz 1 Einleitungssatz und Absatz 4, 55 Absatz 3, 57 zweiter Satz, 83 Absätze 1
-24
-25
+zweiter Satz und 4, 133, 137 Absatz 2, 141 Absatz 1 zweiter Satz und 150 Absatz 6
+wird der Ausdruck «Departement» durch «Bundesamt» ersetzt.
 26
 27
+28
+29
 
 SR 741.21. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 741.272. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -907,10 +891,7 @@ SR 741.51. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Bundeskanzlei und eidgenössische Departemente
 
-zweiter Satz und 4, 133, 137 Absatz 2, 141 Absatz 1 zweiter Satz und 150 Absatz 6
-wird der Ausdruck «Departement» durch «Bundesamt» ersetzt.
 2 In Artikel 3 Absatz 3 Buchstabe h wird der Ausdruck «Bundesamt für Strassen
-
 (ASTRA)» durch «Bundesamt» ersetzt.
 3 In Artikel 150 Absätze 2 und 7 wird der Ausdruck «ASTRA» durch «Bundesamt»
 
@@ -929,15 +910,15 @@ Art. 94 Abs. 7
 ...
 Art. 130 Abs. 4
 ...
-12. Die Verordnung vom 19. Juni 199528 über die Typengenehmigung von Strassenfahrzeugen wird wie folgt geändert:
+12. Die Verordnung vom 19. Juni 199530 über die Typengenehmigung von Strassenfahrzeugen wird wie folgt geändert:
 Art. 45 Abs. 1
 ...
-13. Die Verordnung vom 6. Mai 198129 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personaltransportfahrzeugen und schweren Personenwagen wird wie folgt geändert:
+13. Die Verordnung vom 6. Mai 198131 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personaltransportfahrzeugen und schweren Personenwagen wird wie folgt geändert:
 Art. 32
 ...
 
-28
-29
+30
+31
 
 14
 
