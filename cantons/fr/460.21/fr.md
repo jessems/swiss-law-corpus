@@ -1,0 +1,78 @@
+---
+jurisdiction: "FR"
+number: "460.21"
+title: "Verordnung über den kantonalen Sportfonds"
+lang: "fr"
+version: "2003-06-01"
+source: "https://www.lexfind.ch/tolv/19775/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4573"
+format: "pdf"
+---
+
+460.21
+Ordonnance
+du 27 mai 2003
+
+relative au Fonds cantonal du sport
+
+Le Conseil d’Etat du canton de Fribourg
+Vu l’article 11 al. 4 de la loi du 14 décembre 2000 sur les loteries ;
+Vu l’article 1 al. 2 de l’arrêté du 6 février 1995 relatif au Service du sport
+et à la Commission cantonale du sport et de l’éducation physique ;
+Considérant :
+Les montants provenant des jeux et des loteries destinés à la promotion du
+sport rendent nécessaire la création immédiate d’un Fonds cantonal du
+sport, bien qu’une base légale formelle autorisant ce Fonds fasse
+actuellement défaut. Il sera remédié à cette situation transitoire lors de
+l’élaboration de la future loi sur le sport, prévue en 2005.
+Sur la proposition de la Direction de l’instruction publique, de la culture et
+du sport,
+
+Arrête :
+Art. 1
+Constitution
+Un Fonds cantonal du sport (ci-après : le Fonds) est constitué.
+Art. 2
+Buts
+Le Fonds a pour buts :
+a) de promouvoir les espoirs et les talents (bénéficiaires), prioritairement
+dans le domaine scolaire ; les bénéficiaires doivent être domiciliés dans
+le canton depuis trois ans et appartenir à un cadre régional ou national
+et/ou être titulaires d’une équipe de ligue nationale A ;
+b) de promouvoir, de façon générale ou spécifique, le sport dans des
+domaines qui ne sont pas, ou d’une manière insuffisante, couverts par
+J+S et le Sport-Toto.
+
+1
+
+460.21
+Art. 3
+Ressources
+Le Fonds est alimenté par :
+a) les montants prévus au budget de la Direction de l’instruction publique,
+de la culture et du sport (ci-après : la Direction), provenant des taxes
+sur les jeux et les loteries ;
+b) les legs, dons et libéralités consentis en sa faveur ;
+c) le produit de la fortune du Fonds ;
+d) toutes les autres ressources qui peuvent lui être affectées.
+Art. 4
+Compétence
+La Direction décide de l’utilisation du Fonds. L’attribution d’un montant
+supérieur à 10 000 francs relève toutefois de la compétence du Conseil
+d’Etat.
+Art. 5
+Demandes
+Les demandes dûment motivées doivent être présentées par écrit au
+Service du sport.
+2 Le Service les transmet, avec son préavis, à la Direction.
+3 Le Service peut lui-même proposer à la Direction l’octroi d’une aide.
+1
+
+Art. 6
+Gestion
+Le Fonds est géré par l’Administration des finances.
+Art. 7
+Entrée en vigueur
+Cette ordonnance entre en vigueur le 1er juin 2003.
+
+2
