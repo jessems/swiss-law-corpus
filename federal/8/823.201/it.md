@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20040601-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui lavoratori distaccati in Svizzera
 823.201
 
 (ODist)
-del 21 maggio 2003 (Stato 3 giugno 2003)
+del 21 maggio 2003 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 4, 6, 7, 9, 14 e 15 della legge federale dell’8 ottobre 19991
@@ -29,7 +29,8 @@ Art. 1
 
 Retribuzione minima
 
-Sono disposizioni relative alla retribuzione minima ai sensi dell’articolo 2 capoverso 1 lettera a della legge quelle contemplate da leggi federali, ordinanze del Consiglio federale, contratti collettivi di obbligatorietà generale e contratti normali di lavoro ai sensi dell’articolo 360a del Codice delle obbligazioni (CO)2 che disciplinano:
+Sono disposizioni relative alla retribuzione minima ai sensi dell’articolo 2 capoverso 1 lettera a della legge quelle contemplate da leggi federali, ordinanze del Consiglio federale, contratti collettivi di obbligatorietà generale e contratti normali di
+lavoro ai sensi dell’articolo 360a del Codice delle obbligazioni (CO)2 che disciplinano:
 a.
 
 il salario minimo ponderato in funzione della durata normale del lavoro e
@@ -76,7 +77,6 @@ RS 220
 1
 
 823.201
-
 Art. 2
 
 Mercato del lavoro e occasioni di lavoro
@@ -107,11 +107,11 @@ Lavori di esigua entità
 
 1 Per lavori di esigua entità ai sensi dell’articolo 4 capoverso 1 lettera a della legge
 
-s’intendono i lavori che, per ogni anno civile, rappresentano un massimo di
-15 giorni lavorativi.
+s’intendono i lavori che, per ogni anno civile, rappresentano un massimo di 15 giorni
+lavorativi.
 2 Il numero determinante di giorni lavorativi si ottiene moltiplicando il numero dei
-lavoratori distaccati per il numero dei giorni di lavoro prestato sul territorio svizzero.
 
+lavoratori distaccati per il numero dei giorni di lavoro prestato sul territorio svizzero.
 Art. 4
 
 Assemblaggio e prima installazione
@@ -138,8 +138,9 @@ d.
 
 che sono eseguiti da lavoratori qualificati o specializzati dell’impresa di fornitura o di un suo subappaltatore.
 
-2 L’assemblaggio o la prima installazione comprendono anche lavori di garanzia effettuati dall’impresa di fornitura o da un subappaltatore concernenti un bene fornito.
+2 L’assemblaggio o la prima installazione comprendono anche lavori di garanzia
 
+effettuati dall’impresa di fornitura o da un subappaltatore concernenti un bene fornito.
 Art. 5
 
 Edilizia, ingegneria civile e rami accessori dell’edilizia
@@ -148,9 +149,10 @@ Edilizia, ingegneria civile e rami accessori dell’edilizia
 
 nonché i rami accessori dell’edilizia comprendono tutte le attività del settore della
 costruzione volte alla realizzazione, riparazione, manutenzione, modifica o eliminazione di costruzioni, e in modo particolare i seguenti lavori:
-1.
 
 2
+
+1.
 
 scavo;
 
@@ -162,7 +164,7 @@ sterro;
 
 costruzione in senso stretto;
 
-Lavoratori distaccati - O
+Lavoratori distaccati – O
 
 4.
 
@@ -203,8 +205,9 @@ Notifica
 1 La procedura di notifica ai sensi dell’articolo 6 della legge è obbligatoria per tutti i
 
 lavori che durano più di otto giorni.
-2 Nel caso di attività nei seguenti settori la notifica deve essere effettuata indipendentemente dalla durata dei lavori:
+2 Nel caso di attività nei seguenti settori la notifica deve essere effettuata indipen-
 
+dentemente dalla durata dei lavori:
 a.
 
 edilizia, ingegneria e rami accessori dell’edilizia;
@@ -224,9 +227,9 @@ servizio di sorveglianza e di sicurezza.
 3 La notifica avviene per mezzo di un modulo ufficiale al massimo una settimana
 
 prima dell’inizio previsto dei lavori in Svizzera.
-4 In casi urgenti come riparazioni, incidenti, catastrofi naturali o altri eventi non pre-
+4 In casi urgenti come riparazioni, incidenti, catastrofi naturali o altri eventi non
 
-vedibili, la notifica può avvenire eccezionalmente al più tardi il giorno stesso
+prevedibili, la notifica può avvenire eccezionalmente al più tardi il giorno stesso
 dell’inizio dei lavori.
 5 La notifica comprende quanto segue:
 
@@ -260,9 +263,8 @@ del datore di lavoro.
 Mercato del lavoro e occasioni di lavoro
 
 6 Per i lavoratori distaccati non cittadini dell’Unione europea o dell’AELS la dichiarazione comprende pure il loro statuto di soggiorno nel paese di provenienza.
-7 Su richiesta del datore di lavoro l’autorità deve confermare la ricezione della noti-
-
-fica. La conferma della notifica è soggetta a pagamento.
+7 Su richiesta del datore di lavoro l’autorità deve confermare la ricezione della
+notifica. La conferma della notifica è soggetta a pagamento.
 8 È applicabile l’articolo 19 dell’ordinanza del 23 novembre 19943 sul Registro
 
 centrale degli stranieri.
@@ -299,21 +301,28 @@ legge da parte del datore di lavoro.
 
 Capitolo 2: Finanziamento delle commissioni paritetiche
 Art. 9
-1 Gli interlocutori sociali che sono parte contraente di un contratto collettivo di lavoro (CCL) di obbligatorietà generale hanno diritto a un’indennità per le spese causate
-dall’applicazione della legge in aggiunta all’esecuzione abituale del CCL.
-2 L’indennità è a carico della Confederazione se si tratta di una dichiarazione di carattere obbligatorio generale pronunciata dalla Confederazione; se si tratta di una dichiarazione di carattere obbligatorio cantonale, è a carico del Cantone che ha pronunciato la decisione.
+1 Gli interlocutori sociali che sono parte contraente di un contratto collettivo di
 
+lavoro (CCL) di obbligatorietà generale hanno diritto a un’indennità per le spese
+causate dall’applicazione della legge in aggiunta all’esecuzione abituale del CCL.
+2 L’indennità è a carico della Confederazione se si tratta di una dichiarazione di
+
+carattere obbligatorio generale pronunciata dalla Confederazione; se si tratta di una
+dichiarazione di carattere obbligatorio cantonale, è a carico del Cantone che ha
+pronunciato la decisione.
 3
 
 4
 
 RS 142.215
 
-Lavoratori distaccati - O
+Lavoratori distaccati – O
 
 823.201
 
-3 L’importo e le modalità del diritto all’indennità sono fissati dalla Direzione del lavoro del Segretariato di Stato dell’economia (Seco) o dall’autorità designata a tale
+3 L’importo e le modalità del diritto all’indennità sono fissati dalla Direzione del
+
+lavoro del Segretariato di Stato dell’economia (Seco) o dall’autorità designata a tale
 scopo dal Cantone.
 
 Capitolo 3: Commissioni tripartite
@@ -355,8 +364,7 @@ obbligatorio generale al contratto collettivo;
 
 d.
 
-esaminare i casi individuali e cercare un accordo con il datore di lavoro,
-conformemente all’articolo 360b capoverso 3 CO;
+esaminare i casi individuali e cercare un accordo con il datore di lavoro, conformemente all’articolo 360b capoverso 3 CO;
 
 e.
 
@@ -374,8 +382,7 @@ collaborare con altri organi di controllo, conformemente all’articolo 8 capove
 
 h.
 
-notificare le infrazioni, conformemente all’articolo 9 capoverso 1 della
-legge;
+notificare le infrazioni, conformemente all’articolo 9 capoverso 1 della legge;
 
 i.
 
@@ -415,10 +422,16 @@ Collaborazione, coordinamento e formazione
 
 sioni paritetiche istituite da convenzioni collettive di lavoro dichiarate di obbligatorietà generale cooperano tra loro. In particolare esse si scambiano gratuitamente le
 informazioni e i documenti necessari alla loro attività.
-2 La Confederazione favorisce questi scambi con mezzi adeguati, in particolare
+2 La
+
+Confederazione favorisce questi scambi con mezzi adeguati, in particolare
 mettendo a disposizione il materiale necessario e creando opportune basi di scambio.
-3 La formazione di base e la formazione continua dei membri delle commissioni tripartite e paritetiche interessate è a carico della Confederazione.
+
+3 La formazione di base e la formazione continua dei membri delle commissioni
+
+tripartite e paritetiche interessate è a carico della Confederazione.
 4 La commissione tripartita della Confederazione può, se del caso, creare un gruppo
+
 di coordinamento Confederazione-Cantoni ad hoc o permanente.
 
 Sezione 2: Finanziamento delle commissioni tripartite
@@ -426,23 +439,25 @@ Art. 14
 
 Commissioni tripartite dei Cantoni
 
-1 Ogni Cantone assume i costi generati dall’esercizio della sua commissione tripar-
+1 Ogni Cantone assume i costi generati dall’esercizio della sua commissione triparti-
 
-tita. Assume in particolare i costi di segretariato. Esso disciplina inoltre l’indennità
+ta. Assume in particolare i costi di segretariato. Esso disciplina inoltre l’indennità
 degli interlocutori sociali.
-2 Se più Cantoni hanno creato una commissione tripartita comune, essi se ne spartiscono i costi.
+2 Se più Cantoni hanno creato una commissione tripartita comune, essi se ne sparti-
 
+scono i costi.
 Art. 15
 
 Commissione tripartita della Confederazione
 
 1 La Confederazione assume i costi della sua commissione tripartita.
 2 La Confederazione mette a disposizione della sua commissione tripartita i locali, il
+
 personale e il materiale necessari alla sua attività.
 
 6
 
-Lavoratori distaccati - O
+Lavoratori distaccati – O
 
 823.201
 
@@ -466,9 +481,10 @@ all’approvazione del Dipartimento federale dell’economia.
 Capitolo 4: Autorità federali competenti
 Art. 17
 1 L’autorità federale competente ai sensi degli articoli 9 capoverso 3 e 14 della legge
-
 è la Direzione del lavoro del Seco.
-2 La commissione di ricorso del Dipartimento federale dell’economia è l’autorità federale competente per trattare i litigi che sorgono dall’esecuzione di controlli da
+2 La commissione di ricorso del Dipartimento federale dell’economia è l’autorità
+
+federale competente per trattare i litigi che sorgono dall’esecuzione di controlli da
 parte della commissione tripartita ai sensi dell’articolo 360b capoverso 5 CO7.
 
 Capitolo 5: Disposizioni finali
@@ -478,8 +494,6 @@ Le seguenti ordinanze sono modificate come segue:
 1. Ordinanza del 23 novembre 19948 sul Registro centrale degli stranieri
 (Ordinanza RCS)
 Art 2 cpv. 1 lett. e
-...
-Art. 4 cpv. 1 lett. m
 ...
 
 7
@@ -493,6 +507,9 @@ RS 142.215. Le modificazioni qui appresso sono state inserite nell’O menzionat
 823.201
 
 Mercato del lavoro e occasioni di lavoro
+
+Art. 4 cpv. 1 lett. m
+...
 
 Art. 7 cpv. 2 lett. h
 ...
@@ -511,13 +528,12 @@ Art. 19
 
 8
 
-RS 142.241. La modificazione qui appresso è stata inserita nell'O menzionata.
+RS 142.241. La modificazione qui appresso è stata inserita nell’O menzionata.
 
-Lavoratori distaccati - O
+Lavoratori distaccati – O
 
 823.201
-
-Allegato
+Allegato10
 (art. 3 cpv. 3)
 
 Spiegazione dei segni
@@ -539,12 +555,14 @@ Vuoto:
 
 Consultazione
 Consultazione limitata a persone con entrata e soggiorno disciplinati
-dalle autorità di polizia degli stranieri nonché persone che sono oggetto di rapporti di controllo alla frontiera
+dalle autorità di polizia degli stranieri nonché persone che sono
+oggetto di rapporti di controllo alla frontiera
 Consultazione limitata a persone colpite da misure di respingimento
 Consultazione limitata alla procedura in materia di rilascio di visti
 Consultazione limitata a persone con entrata e soggiorno disciplinati
 dalle autorità di polizia degli stranieri, a persone che sono oggetto di
-un rapporto di controllo alla frontiera nonché alla procedura in materia di rilascio di visti
+un rapporto di controllo alla frontiera nonché alla procedura in
+materia di rilascio di visti
 Domande concernenti lavoratori distaccati
 Trattamento
 Consultazione. Trattamento esclusivamente nel contesto di rapporti
@@ -553,13 +571,14 @@ visti
 Consultazione. Trattamento limitato a persone colpite da misure di
 respingimento
 Consultazione. Trattamento limitato ai dati personali per il rilascio
-dei documenti d’identità per richiedenti l’asilo, per stranieri ammessi provvisoriamente e per persone bisognose di protezione nonché
-alla procedura in materia di rilascio di visti che rientra nel campo del
+dei documenti d’identità per richiedenti l’asilo, per stranieri ammessi
+provvisoriamente e per persone bisognose di protezione nonché alla
+procedura in materia di rilascio di visti che rientra nel campo del
 diritto d’asilo
 Trattamento limitato alla procedura in materia di rilascio di visti
 Nessun accesso
 
-Unità operazionali:
+Unità organizzative:
 CP:
 CRA:
 COM:
@@ -569,8 +588,8 @@ PS:
 RSE:
 SR/DFGP:
 SSC Berna:
-UCC/CSC:
-UCL:
+
+10
 
 Comandi cantonali e comunali di polizia
 Commissione svizzera di ricorso in materia d’asilo
@@ -581,44 +600,54 @@ Autorità cantonali, regionali e comunali di polizia degli stranieri,
 autorità di polizia degli stranieri del Principato del Liechtenstein
 Rappresentanze svizzere all’estero
 Servizio dei ricorsi DFGP
-Polizia cantonale di Berna, Servizio degli stranieri e della cittadinanza del Cantone di Berna
-Ufficio centrale di compensazione e Cassa svizzera di compensazione (AVS/AI)
-Uffici cantonali e comunali del lavoro
+Polizia cantonale di Berna, Servizio degli stranieri e della
+cittadinanza del Cantone di Berna
+
+Nuovo testo giusta il n. 13 dell'all. all'O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
 
 9
 
 823.201
-
-Mercato del lavoro e occasioni di lavoro
-
-UFDS:
+UCC/CSC:
+UCL:
+UFM:
 – I:
 – II:
 – III:
+– IV:
 UFG:
-
-Ufficio federale degli stranieri
-Registro centrale degli stranieri
-Collaboratore responsabile
-Servizio dei fascicoli
-Ufficio federale di giustizia, Divisione assistenza giudiziaria internazionale
-Ufficio federale di polizia
-Servizio degli stranieri
-Polizia giudiziaria federale
-Ufficio centrale nazionale Interpol, Servizio permanente su 24 ore,
-Centrale d’intervento PGF, Sezione documenti d’identità e ricerche
-di persone scomparse, AFIS Services
-Sezione RIPOL
-Ufficio federale dei rifugiati
-
 UFP:
 – I:
 – II:
 – III:
 – IV:
-UFR:
+
+11
 
 10
+
+Mercato del lavoro e occasioni di lavoro
+
+Ufficio centrale di compensazione e Cassa svizzera di
+compensazione (AVS/AI)
+Uffici cantonali e comunali del lavoro
+Ufficio federale della migrazione
+Registro centrale degli stranieri
+Collaboratore responsabile in materia di stranieri
+Servizio dei fascicoli
+Collaboratore responsabile in materia d’asilo
+Ufficio federale di giustizia, Divisione assistenza giudiziaria
+internazionale
+Ufficio federale di polizia11
+Servizio degli stranieri
+Polizia giudiziaria federale
+Ufficio centrale nazionale INTERPOL, Servizio permanente su
+24 ore, Centrale d’intervento PGF, Sezione documenti d’identità e
+ricerche di persone scomparse, AFIS Services
+Sezione RIPOL
+
+Designazione secondo il DCF del 19 dicembre 1997, non pubblicato.
 
 11
 
@@ -628,10 +657,10 @@ Accesso e campo dati EVA
 
 1. Identità
 N. RCS
-Numero personale UFR
+Numero personale AUPER
 Data della prima registrazione
 Statuto personale (codice)
-Nome «alias» (codice)
+Nome «appellativo» (codice)
 N. AVS
 N. assicurazione sociale
 straniera
@@ -719,57 +748,67 @@ B
 
 A
 
-III
+A
 
 A
+A
+A
+A
+B
+B
+B
+
+III
+
+B2
+A
+A
+A
+
+B2
+B2
+B2
+B2
+B2
+A
+A
+
+A
+A
+A
+A
+B3
+A
+
+IV
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+B
+A
+B
+
+*
 
 II
 
-I
-
-*
-
-A
-A
-A
-A
-B
-B
-B
-
-*
-
-*
-
-UFDS
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-B
-A
-B
-
-*
-
-PS
-
 B
 B
 B
@@ -792,8 +831,6 @@ A
 B
 
 A
-
-UCL
 
 B1
 B1
@@ -818,7 +855,22 @@ A
 
 OCF
 
-Partner dell’UFDS
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
 
 A4
 
@@ -857,32 +909,6 @@ A1
 
 A
 
-B2
-A
-A
-A
-
-B2
-B2
-B2
-B2
-B2
-A
-A
-
-A
-A
-A
-A
-B3
-A
-
-*
-
-SSC
-UFR
-Berna
-
 A
 A
 A
@@ -902,7 +928,8 @@ A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 A
@@ -1041,21 +1068,23 @@ A3
 
 *
 
+DFAE
+
+A
+
+A
+A
+A
+A
 A
 
 A
 A
 A
-A
-A
-
-A
-A
-A
 
 A
 
-DFAE CRA
+CRA
 
 A
 A
@@ -1138,17 +1167,127 @@ B
 
 B
 
-II
+B
 
-I
+A
+
+A
+
+B
+B
+B
+
+B
+B
+A
+
+B
+B
+
+B
+
+III
+
+A1
+
+A1
+
+B3
+B3
+B2
+B3
+B3
+
+A
+A
+A
+
+A
+B3
+A
+
+A
+
+IV
+
+B
+
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+A
+
+B
+B
+B
 
 B
 
 *
 
+II
+
+B
+
+B
+
+B
+
+B
+B
+B
+
+A
+A
+
+B
+B
+B
+
+B
+
+B1
+
+B1
+
+B1
+B1
+B1
+
+A
+
+A4
+B1
+A4
+
 *
 
-UFDS
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
 
 * B
 
@@ -1183,94 +1322,7 @@ N. di controllo del processo
 
 Campi dati RCS
 
-823.201
-
-A
-
-A
-
-B
-B
-B
-
-B
-B
-A
-
-B
-B
-
-B
-
-III
-
-*
-
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-A
-
-B
-B
-B
-
-B
-
-*
-
-PS
-
-B
-
-B
-
-B
-
-B
-B
-B
-
-A
-A
-
-B
-B
-B
-
-B
-
-UCL
-
-B1
-
-B1
-
-B1
-B1
-B1
-
-A
-
-A4
-B1
-A4
-
-*
-
-OCF
-
-Partner dell’UFDS
+Mercato del lavoro e occasioni di lavoro
 
 A4
 
@@ -1299,32 +1351,6 @@ A
 A1
 B2
 
-A1
-
-A1
-
-B3
-B3
-B2
-B3
-B3
-
-A
-A
-A
-
-A
-B3
-A
-
-A
-
-*
-
-SSC
-UFR
-Berna
-
 A
 
 A
@@ -1339,7 +1365,8 @@ A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 
@@ -1444,11 +1471,13 @@ B4
 
 *
 
+DFAE
+
 A
 A
 A
 
-DFAE CRA
+CRA
 
 A
 
@@ -1468,7 +1497,7 @@ A5
 
 COM
 
-Mercato del lavoro e occasioni di lavoro
+823.201
 
 13
 
@@ -1494,6 +1523,9 @@ B
 B
 
 B
+* B
+
+B
 
 B
 
@@ -1511,8 +1543,137 @@ B
 
 B
 B
+B
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+III
+
+B3
+
+B3
+
+A
+
+A
+B2
+
+A1
+A1
+A1
+
+IV
 
 B
+
+B
+
+B
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+B
+
+*
+
+II
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+A
+
+B
+B
+B
+
+A4
+
+B1
+
+B1
+
+B1
+B1
+B1
+
+B1
+
+B1
+
+A4
+
+A4
+B1
+
+B1
+B1
+B1
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
+
+* B
+* B
 * B
 
 Accesso e campo dati EVA
@@ -1538,139 +1699,14 @@ Ospite/partner d’affari
 Dichiarazione di garanzia
 sì/no
 
-* B
-* B
-
+Data del rilascio
 Durata di validità
 Numero
-
-B
-
-II
-
-I
-
-* B
-
-*
-
-*
-
-*
-
-UFDS
-
-Data del rilascio
 
 Campi dati RCS
 
 823.201
 
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-III
-
-*
-
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-
-B
-
-*
-
-PS
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-A
-
-B
-B
-
-B
-
-UCL
-
-A4
-
-B1
-
-B1
-
-B1
-B1
-B1
-
-B1
-
-B1
-
-A4
-
-A4
-B1
-
-B1
-B1
-
-B1
-
-*
-
-OCF
-
-Partner dell’UFDS
-
 A4
 
 A4
@@ -1679,7 +1715,6 @@ A4
 
 A4
 A4
-
 A4
 
 CP
@@ -1700,27 +1735,26 @@ B3
 
 B3
 B3
-
 B3
 
-B3
+A4
 
-B3
+A4
+A4
+
+A4
+
+A4
+
+A4
 
 A
-
 A
-B2
+A
 
-A1
-A1
+I
 
-A1
-
-*
-
-SSC
-UFR
+SSC UFP
 Berna
 
 A4
@@ -1730,33 +1764,12 @@ A4
 
 A4
 
-A4
-
-A4
-
-A
-A
-
-A
-
-I
-
-UFP
-
-A4
-
-A4
-A4
-
-A4
-
 A
 
 A4
 
 A
 A
-
 A
 
 II
@@ -1771,7 +1784,6 @@ A4
 
 A
 A
-
 A
 
 III
@@ -1792,7 +1804,6 @@ A
 
 A
 A
-
 A
 
 A
@@ -1807,7 +1818,6 @@ A
 
 A
 A
-
 A
 
 A3
@@ -1830,7 +1840,6 @@ B4
 
 B4
 B4
-
 B4
 
 *
@@ -1859,12 +1868,13 @@ B4
 
 B4
 B4
-
 B4
 
 *
 
-DFAE CRA
+DFAE
+
+CRA
 
 A4
 
@@ -1879,7 +1889,6 @@ A4
 
 A
 A
-
 A
 
 UFG
@@ -1892,13 +1901,6 @@ Lavoratori distaccati in Svizzera - O
 
 *
 
-A
-B
-B
-B
-
-B
-
 B
 
 B
@@ -1907,21 +1909,39 @@ B
 B
 B
 A
+B
 
 * B
 
 * B
-
-* B
 * B
 
+*
+*
+*
+*
+
+B
+B
+A
+B
+
+B
+
 * B
-* B
-* A
 
 B
 
 B
+
+A
+B
+B
+B
+
+B
+
+* B
 
 A
 B
@@ -1939,23 +1959,113 @@ B
 
 B
 
-* B
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+III
+
+B3
+
+IV
+
+B
+B
+A
+B
+
+B
+B
+
+B
+
+B
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+B
+
+*
 
 II
 
+A
+
+B1
+B1
+A4
+B1
+
+B1
+B1
+
+B1
+
+B1
+
+B1
+B1
+B1
+
+B1
+
+B1
+
+B1
+
+B1
+
+*
+
+OCF
+
 I
 
-B
+UCL
 
+PS
+
+*
+
+Partner dell’UFM
 *
 
 *
 
-UFDS
+UFM
+
+*
 
 * B
-
-*
 
 Accesso e campo dati EVA
 
@@ -1983,99 +2093,14 @@ di visto
 Tipo del visto
 Scopo del visto
 Numero del visto
+Dati complementari
+concernenti il visto
 
 Campi dati RCS
 
-823.201
+Mercato del lavoro e occasioni di lavoro
 
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-III
-
-*
-
-B
-B
-A
-
-B
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-
-B
-
-B
-
-*
-
-PS
-
-A
-
-UCL
-
-B1
-B1
 A4
-
-B1
-B1
-
-B1
-
-B1
-
-B1
-B1
-B1
-
-B1
-
-B1
-
-B1
-
-B1
-
-*
-
-OCF
-
-Partner dell’UFDS
-
 A4
 A4
 A4
@@ -2090,6 +2115,7 @@ CP
 B3
 B3
 A3
+B3
 
 B3
 B3
@@ -2109,14 +2135,7 @@ B3
 
 B3
 
-B3
-
-*
-
-SSC
-UFR
-Berna
-
+A4
 A4
 A4
 A4
@@ -2128,8 +2147,10 @@ A4
 
 I
 
-UFP
+SSC UFP
+Berna
 
+A4
 A4
 A4
 A4
@@ -2139,6 +2160,7 @@ A4
 
 II
 
+A4
 A4
 A4
 A4
@@ -2160,6 +2182,7 @@ A
 B4
 B4
 A3
+B4
 
 B4
 B4
@@ -2189,6 +2212,7 @@ DFGP CSC
 B4
 B4
 A3
+B4
 
 B4
 B4
@@ -2212,8 +2236,11 @@ B4
 
 *
 
-DFAE CRA
+DFAE
 
+CRA
+
+A4
 A4
 A4
 A4
@@ -2227,7 +2254,7 @@ UFG
 
 COM
 
-Mercato del lavoro e occasioni di lavoro
+823.201
 
 15
 
@@ -2263,6 +2290,7 @@ B
 B
 
 B
+B
 
 A
 B
@@ -2272,6 +2300,7 @@ B
 B
 
 B
+* B
 
 B
 B
@@ -2279,6 +2308,64 @@ B
 B
 B
 
+B
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+
+III
+
+A
+A1
+
+A
+A
+
+A
+B3
+A
+
+IV
+
+B
+B
+
+B
+B
+
+A
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+
+B
 B
 
 B
@@ -2287,15 +2374,56 @@ B
 
 II
 
-I
-
+B
 B
 
+A
+A
+
+A
+B
+A
+
+A
+
+A4
+
+A4
+A4
+
+B1
+A4
+B1
+B1
+B1
+
+B1
+
+B1
+B1
+
+B1
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
 *
 
 *
 
-UFDS
+UFM
+
+*
 
 * B
 
@@ -2310,9 +2438,9 @@ Data cambiamento status
 Motivo della data
 determinante
 Data di notificazione
+Autorizzazione valida
+dal/al
 
-Dati complementari
-concernenti il visto
 Numero massimo di giorni
 del soggiorno
 Durata di validità del visto
@@ -2330,98 +2458,7 @@ Campi dati RCS
 
 823.201
 
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-III
-
-*
-
-B
-
-B
-B
-
-A
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-
-B
-
-B
-
-*
-
-PS
-
-B
-
-A
-A
-
-A
-B
-A
-
-A
-
-UCL
-
 A4
-A4
-
-B1
-A4
-B1
-B1
-B1
-
-B1
-
-B1
-B1
-
-B1
-
-B1
-
-*
-
-OCF
-
-Partner dell’UFDS
 
 A4
 A4
@@ -2431,46 +2468,31 @@ A4
 A4
 
 A4
-A4
-
 A4
 
 A4
 
 CP
 
-A
-A
-
 B3
-B3
-B3
-B3
-B3
-
-B3
-
-B3
-B3
-
-B3
-
-B3
-
-A
 
 A
 A
 
-A
 B3
+B3
+B3
+B3
+B3
+
+B3
+
+B3
+B3
+
+B3
+
 A
-
-*
-
-SSC
-UFR
-Berna
 
 A
 A
@@ -2483,15 +2505,16 @@ A4
 A4
 
 A4
-A4
-
 A4
 
 A4
 
 I
 
-UFP
+SSC UFP
+Berna
+
+A
 
 A
 A
@@ -2505,8 +2528,6 @@ A4
 A4
 
 A4
-A4
-
 A4
 
 A4
@@ -2514,6 +2535,8 @@ A4
 II
 
 A
+
+A
 A
 
 A4
@@ -2521,8 +2544,6 @@ A4
 A4
 
 A4
-A4
-
 A4
 
 A4
@@ -2535,17 +2556,6 @@ A
 IV
 
 A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-
 A
 
 A
@@ -2556,6 +2566,21 @@ A
 A
 
 A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A3
 
 B4
 A3
@@ -2570,14 +2595,14 @@ B4
 
 B4
 
-B4
-
 *
 
 SR/
 UCC/ RSE
 DFGP CSC
 
+A3
+
 B4
 B4
 B4
@@ -2587,25 +2612,29 @@ B4
 B4
 
 B4
-B4
-
 B4
 
 B4
 
 *
 
-A
+DFAE
+
 A
 
 A
 A
-A
-
-DFAE CRA
 
 A
 A
+A
+
+CRA
+
+A
+
+A
+A
 
 A4
 A4
@@ -2616,8 +2645,6 @@ A4
 A4
 
 A4
-A4
-
 A4
 
 A4
@@ -2634,15 +2661,12 @@ Lavoratori distaccati in Svizzera - O
 
 Accesso e campo dati EVA
 
-Autorizzazione valida
-dal/al
 Tipo dell’ammissione
-*
 *
 (codice)
 Scopo del soggiorno
 *
-Approvazione UFDS
+Approvazione UFM
 (codice e data)
 Cambiamento luogo domicilio
 (codice e data)
@@ -2664,33 +2688,6 @@ quale permesso di dimora»
 
 Campi dati RCS
 
-823.201
-
-A
-A
-A
-B
-
-B
-B
-B
-B
-
-A
-
-B
-B
-
-B
-B
-A
-A
-A
-A
-
-A
-A
-
 A
 
 A
@@ -2700,24 +2697,7 @@ B
 
 B
 B
-
 B
-
-B
-A
-
-B
-B
-B
-B
-
-B
-
-B
-
-A
-A
-
 B
 
 A
@@ -2725,6 +2705,22 @@ A
 A
 A
 
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+
+B3
+B3
+B3
+
 B
 B
 
@@ -2733,42 +2729,81 @@ B
 
 A
 
-B
+A1
+A
 
-*
-
-PS
-
-B
+A
+A
+A
+A
 
 B
 
 B
 
 A
+A
+
+B3
+
+B
+B
+
+B
+B
+
+A
+
+IV
+
+A
+
+B
+
+B
 
 III
 
+B
+B
+B
+B
+
+B
+
+A
+A
+A
+B
+
+B
+B
+
+B
+
+B
+A
+
+B
+
 *
 
-A
-A
-A
-B
-
-B
-B
+II
 
 A
+A
+A
+B
+
+B
+B
+
+A
 
 B
 A
 
 B
-
-B
-
-UCL
 
 A4
 
@@ -2776,31 +2811,28 @@ A4
 
 A3
 
-A4
-
 *
 
 OCF
 
-Partner dell’UFDS
-
-A
-
-B
-
-II
-
 I
 
-B
+UCL
 
+PS
+
+*
+
+Partner dell’UFM
 *
 
 *
 
-UFDS
+UFM
 
-A4
+*
+
+Mercato del lavoro e occasioni di lavoro
 
 A4
 
@@ -2819,37 +2851,6 @@ B3
 
 B3
 
-B3
-
-B3
-B3
-B3
-
-B3
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A1
-A
-
-A1
-
-*
-
-SSC
-UFR
-Berna
-
-A
-
 A
 
 A
@@ -2858,9 +2859,8 @@ A
 
 I
 
-UFP
-
-A
+SSC UFP
+Berna
 
 A
 
@@ -2869,8 +2869,6 @@ A
 A
 
 II
-
-A
 
 A
 
@@ -2903,15 +2901,8 @@ A
 A
 
 A
-
 A
 A
-A
-A
-
-A
-A
-
 A
 
 A
@@ -2920,9 +2911,9 @@ A
 A
 
 A
+A
 
-A3
-
+A
 A3
 
 A3
@@ -2937,24 +2928,20 @@ A3
 
 A3
 
-A3
-
 *
 
-A
-
-A
-
-A
-A
+DFAE
 
 A
 
 A
 
-DFAE CRA
+A
+A
 
 A
+
+CRA
 
 A
 
@@ -2966,7 +2953,7 @@ UFG
 
 COM
 
-Mercato del lavoro e occasioni di lavoro
+823.201
 
 A
 A
@@ -2996,6 +2983,8 @@ B
 B
 B
 
+B
+B
 B
 B
 B
@@ -3004,6 +2993,8 @@ B
 Attività esercitata
 Posizione professionale
 Inizio e fine dell’impiego
+Paese di lavoro
+Attività lucrativa secondaria
 
 17
 
@@ -3014,20 +3005,121 @@ B
 B
 B
 B
+B
+B
 
 B
+
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+
+A
+
+III
+
+B3
+B3
+B3
+A
+B3
+
+IV
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+B
+
+*
 
 II
 
-I
+B
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+
+A
+A
+B
+A
+A
+A
+A
 
 B
 
+B
+
+B1
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
 *
 
 *
 
-UFDS
+UFM
+
+*
 
 6. Decisioni preliminari
 in funzione del mercato
@@ -3054,111 +3146,18 @@ Campi dati RCS
 
 823.201
 
-A
-A
-A
-
-B
-B
-B
-
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-
-III
-
-*
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-B
-
-*
-
-PS
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-A
-B
-A
-A
-A
-A
-
-B
-
-B
-
-UCL
-
-B1
-
-*
-
-OCF
-
-Partner dell’UFDS
-
 A4
 
 CP
 
 B2
 
-B3
-B3
-B3
-
-*
-
-SSC
-UFR
-Berna
-
 A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 
@@ -3175,14 +3174,6 @@ IV
 A
 A
 A
-
-A
-A
-A
-
-A
-
-A
 A
 A
 
@@ -3193,7 +3184,19 @@ A
 A
 
 A
+A
+A
 
+A
+A
+A
+
+A
+
+A
+
+A
+A
 A
 A
 A
@@ -3210,10 +3213,15 @@ B4
 
 *
 
+DFAE
+
 A
 A
 
-DFAE CRA
+A
+A
+
+CRA
 
 A
 
@@ -3229,15 +3237,7 @@ Lavoratori distaccati in Svizzera - O
 
 18
 
-9. Misure d’allontanamento
-e di respingimento
-Data di notificazione
-Valevole dal
-Valevole fino
-Abrogato il
-Motivazione
-Ramo economico
-
+B
 B
 B
 B
@@ -3264,13 +3264,27 @@ Indirizzo
 Agglomerazione
 Gruppo economico
 Comune di lavoro
-Notificato all’UFDS
+Notificato all’UST
 Ultima mutazione (utente, data)
 Paese (codice)
 N. collettivo delle aziende
 Effettivo mass. ballerine
 per impresa
 
+9. Misure d’allontanamento
+e di respingimento
+Data di notificazione
+Valevole dal
+Valevole fino
+Abrogato il
+Motivazione
+Ramo economico
+Domanda del
+
+B
+B
+
+B
 B
 B
 B
@@ -3291,34 +3305,9 @@ B
 B
 
 B
-B
-B
 A
 
-II
-
-I
-
-B
-B
-B
-B
-
-*
-
-*
-
-UFDS
-
-Paese di lavoro
-Attività lucrativa secondaria
-N. ore di lavoro settimanali
-Luogo di distacco (NAP)
-
-Campi dati RCS
-
-823.201
-
+A
 A
 A
 A
@@ -3338,20 +3327,59 @@ A
 A
 B
 
-A
-A
 A
 
 III
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+B3
+B3
+B3
+B3
+B3
+A
+A
+B3
+B3
+
+A
+
+IV
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+B
+B
+B
+B
+B
+A
+A
+B
+B
+A
+
+B
+B
+
 *
 
-B
-B
-B
-B
-B
-B
+II
 
 A
 B
@@ -3367,32 +3395,8 @@ A
 
 B
 B
-B
-B
 
-*
-
-PS
-
-A
-B
-B
-B
-B
-B
-A
-A
-B
-B
-A
-
-B
-B
-B
-B
-
-UCL
-
+B2
 B2
 B2
 B2
@@ -3407,7 +3411,29 @@ A4
 
 OCF
 
-Partner dell’UFDS
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
+
+N. ore di lavoro settimanali
+Luogo di distacco (NAP)
+
+Campi dati RCS
+
+Mercato del lavoro e occasioni di lavoro
 
 A4
 A4
@@ -3420,37 +3446,10 @@ B2
 B2
 B2
 B2
+B2
 
 A1
 A1
-
-A
-A
-A
-A
-A
-A
-
-A
-B3
-B3
-B3
-B3
-B3
-A
-A
-B3
-B3
-
-A
-B3
-A
-
-*
-
-SSC
-UFR
-Berna
 
 A
 
@@ -3459,7 +3458,8 @@ A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 
@@ -3490,20 +3490,6 @@ A
 A
 A
 A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
 A
 
 A
@@ -3518,7 +3504,18 @@ A
 A
 
 A
+
 A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 A
 
 *
@@ -3528,6 +3525,8 @@ UCC/ RSE
 DFGP CSC
 *
 
+DFAE
+
 A
 
 A
@@ -3535,10 +3534,8 @@ A
 A
 
 A
-A
-A
 
-DFAE CRA
+CRA
 
 A
 
@@ -3562,7 +3559,7 @@ A5
 
 COM
 
-Mercato del lavoro e occasioni di lavoro
+823.201
 
 19
 
@@ -3572,8 +3569,8 @@ Accesso e campo dati EVA
 
 10. Rapporto di controllo
 alla frontiera
-*
 N. posto di confine
+*
 Designazione posto
 *
 di confine/funzionario
@@ -3586,8 +3583,8 @@ Motivo del trattenimento
 Passaggio di frontiera
 osservato da/non osservato
 Fatti
+Osservazioni interne
 
-Domanda del
 Termine di partenza
 Proroga del termine
 di partenza fino
@@ -3613,22 +3610,11 @@ A
 A
 
 A
+A
 
 B
 
 B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-
 B
 B
 B
@@ -3640,21 +3626,23 @@ B
 B
 B
 B
-
-II
-
-I
+B
 
 B
 B
 B
+B
 
-*
+B
+B
 
-*
+B
+B
 
-UFDS
+B
+B
 
+A
 A
 
 A
@@ -3673,45 +3661,59 @@ A
 A
 A
 
-A
 A
 A
 
 III
 
+A
+A
+
+A
+
+A1
+A1
+
+A
+A
+A
+A
+
+A
+A
+
+IV
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+
 *
 
-A
-
-A
-A
-A
-A
-A
-
-A
+II
 
 A
 A
 
-B
-B
-B
-B
-
-B
-B
-B
-
-*
-
-PS
-
-A
-A
-
-UCL
-
+B1
 B1
 
 B1
@@ -3730,7 +3732,6 @@ B2
 B2
 B2
 
-B2
 B2
 B2
 
@@ -3738,7 +3739,22 @@ B2
 
 OCF
 
-Partner dell’UFDS
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
 
 A1
 A1
@@ -3765,30 +3781,6 @@ B2
 
 B2
 B2
-B2
-
-A
-A
-
-A
-
-A1
-A1
-
-A
-A
-A
-A
-
-A
-A
-A
-
-*
-
-SSC
-UFR
-Berna
 
 A
 A
@@ -3806,7 +3798,8 @@ A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 A
@@ -3857,7 +3850,7 @@ A
 
 A
 A
-A
+
 A
 A
 
@@ -3875,7 +3868,9 @@ A3
 
 *
 
-DFAE CRA
+DFAE
+
+CRA
 
 A
 A
@@ -3903,6 +3898,50 @@ Lavoratori distaccati in Svizzera - O
 
 Accesso e campo dati EVA
 
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+B
+B
+
+A
+
+A
+
+B
+B
+
+A
+
+A
+
 11. Osservazioni strutturate
 Data del matrimonio
 Primo soggiorno in Svizzera
@@ -3918,140 +3957,93 @@ Decisione del … è abrogata
 Incarto precedente: cfr. n. rif.
 Codici d’osservazione
 
-Osservazioni interne
-Descrizione della
-falsificazione
+A
+
+A
+A
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A1
+
+A
+
+A1
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
 *
+
+A
+
+IV
+
+Descrizione della
+B
+falsificazione
 Data e ora del
+* B
 respingimento
 Stesura rapporto di polizia
+B
 (sì/no)
-Motivi del respingimento *
+Motivi del respingimento
+* B
 (codice)
 Data e ora della consegna
+B
 dell’interessato alla polizia
-
-Campi dati RCS
-
-823.201
-
-B
-B
-B
-
-B
-B
-B
-
-A
-
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-
-B
-
-B
-B
-
-A
-
-B
-
-B
-B
-
-A
-A
-
-II
-
-I
-
-B
-B
-
-*
-
-*
-
-UFDS
-
-A
-A
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
 
 III
 
-*
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-*
-
-PS
+II
 
 B
 B
@@ -4066,8 +4058,6 @@ A
 
 A
 A
-
-UCL
 
 B1
 
@@ -4077,14 +4067,32 @@ B1
 
 B1
 
-B1
 B1
 
 *
 
 OCF
 
-Partner dell’UFDS
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
+
+Campi dati RCS
+
+Mercato del lavoro e occasioni di lavoro
 
 A1
 
@@ -4105,34 +4113,6 @@ A1
 A
 
 A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A1
-
-A
-
-A1
-
-*
-
-SSC
-UFR
-Berna
-
-A
 
 A
 
@@ -4142,7 +4122,8 @@ A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 
@@ -4217,7 +4198,9 @@ A3
 
 *
 
-DFAE CRA
+DFAE
+
+CRA
 
 A
 
@@ -4231,16 +4214,27 @@ UFG
 
 COM
 
-Mercato del lavoro e occasioni di lavoro
+823.201
 
-B
-B
-B
+21
 
-B
-B
-B
+*
 
+Accesso e campo dati EVA
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
 A
 A
 A
@@ -4252,53 +4246,128 @@ Tipo di mutazione
 Utente
 Data della mutazione
 Data dell’evento
+Data allestimento del doc.
 
-21
-
-Accesso e campo dati EVA
+A
+A
+A
+A
+A
 
 B
 
 B
+
+B
+B
+B
+
+B
+
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
 
 *
 
 B
 
-B
-
-A
-A
-A
 A
 
 B
+B
+B
+
+B
+
+IV
 
 B
 
 B
 
 B
+B
+B
+
+B
+B
+B
+
+B
+
+B
+
+B
+
+III
 
 II
 
-I
+A
+A
+A
+A
+A
 
 B
 
+B
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+B1
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
 *
 
 *
 
-UFDS
+UFM
+
+*
 
 13. Tasse
-*
 Tasse della polizia degli
+* B
 stranieri
 Tasse dell’ufficio cantonale
+B
 del lavoro
 Saldo cassa
+B
 
 12. Domande d’indirizzi
 Richiedente
@@ -4315,96 +4384,14 @@ Campi dati RCS
 
 823.201
 
-A
-A
-A
-A
-
-A
-
-B
-B
-B
-
-B
-
-III
-
-*
-
-A
-A
-A
-A
-
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-
-*
-
-PS
-
-A
-A
-A
-A
-
-B
-
-B
-
-A
-A
-A
-
-A
-
-UCL
-
-A
-A
-A
-A
-
-B1
-
-*
-
-OCF
-
-Partner dell’UFDS
 CP
 
 B3
 
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-*
-
-SSC
-UFR
-Berna
 I
 
-UFP
+SSC UFP
+Berna
 II
 
 III
@@ -4415,21 +4402,24 @@ A
 A
 A
 A
-
-A
-A
-A
-
 A
 
 A
 A
 A
+
+A
+
+A
+A
+A
+A
 A
 
 A
 A
 
+A3
 A3
 A3
 A3
@@ -4447,12 +4437,15 @@ A3
 A3
 A3
 A3
+A3
 
 B4
 
 *
 
-DFAE CRA
+DFAE
+
+CRA
 
 UFG
 
@@ -4484,6 +4477,7 @@ B
 B
 B
 B
+B
 
 B
 B
@@ -4497,9 +4491,11 @@ B
 B
 B
 A
+A
 
 B
 B
+A
 A
 
 B
@@ -4513,20 +4509,112 @@ B
 
 B
 
+A
+
 B
+
+A
+
+A
+
+A
 
 B
 A
 B
 B
 B
+
+A
+
+A
+
+III
+
+A
+B3
+A
+A
+A
+
+A
+
+A
+
+IV
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+B
+B
+B
+B
+
+A
+
+A
+
+*
+
+II
+
+B
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+*
+
+OCF
+
+I
+
+UCL
+
+PS
+
+*
+
+Partner dell’UFM
+*
+
+*
+
+UFM
+
+*
 
 Accesso e campo dati EPOS
 
 15. Gestione dei fascicoli
+N. fascicolo EPOS
 **
-N. fascicolo UFDS
-N. fascicolo UFR
+N. fascicolo AUPER
 N. rif. cantonale
 N. rif. comunale
 Fascicolo (ubicazine/
@@ -4552,96 +4640,16 @@ Identificazione
 **
 Data di apertura
 **
+Data di riservazione
+(dal … al …)
 
-A
-
-A
-
-III
-
-A
-A
-
-II
-
-I
-
-*
-
-A
-A
-
-*
-
-*
-
-UFDS
-
-Data allestimento del doc.
-A
-Autorità decisionale e autorità A
+Autorità decisionale e autorità
 richiedente
 Tipo di decisione
-A
 
 Campi dati RCS
 
-823.201
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-B
-B
-B
-B
-
-A
-
-A
-A
-
-*
-
-PS
-
-B
-A
-A
-
-A
-
-A
-
-A
-A
-
-UCL
-
-A
-
-A
-
-A
-
-A
-A
-
-*
-
-OCF
-
-Partner dell’UFDS
+Mercato del lavoro e occasioni di lavoro
 
 A4
 
@@ -4659,23 +4667,6 @@ A
 A1
 
 A
-B3
-A
-A
-A
-
-A
-
-A
-A
-
-*
-
-SSC
-UFR
-Berna
-
-A
 
 A
 
@@ -4683,7 +4674,8 @@ A
 
 I
 
-UFP
+SSC UFP
+Berna
 
 A
 
@@ -4711,23 +4703,13 @@ IV
 A
 A
 A
-
-A
-A
-A
-A
-A
-A
 A
 
 A
 A
 A
-
 A
-
 A
-
 A
 A
 
@@ -4740,15 +4722,23 @@ A
 A
 
 A
+
+A
+A
 A
 
-A3
+A
+
+A
+
+A
 
 A3
 
 A3
 
 A3
+
 A3
 
 *
@@ -4764,16 +4754,17 @@ A3
 A3
 
 A3
-A3
 
 *
 
+DFAE
+
 A
 A
 
 A
 
-DFAE CRA
+CRA
 
 A
 
@@ -4785,25 +4776,23 @@ UFG
 
 COM
 
-Mercato del lavoro e occasioni di lavoro
+823.201
 
 23
 
-**
-
-A
-
-A
-A
-A
-A
-A
+*
 
 **
 **
 **
 **
 **
+
+A
+A
+A
+A
+A
 
 A
 B
@@ -4811,24 +4800,49 @@ B
 A
 A
 
-B
+A
+A
+A
+A
+A
+
+III
+
+IV
+
+A
+A
+A
+A
+A
+
+*
 
 II
 
+*
+
+OCF
+
 I
 
-**
+UCL
 
+PS
+
+*
+
+Partner dell’UFM
 *
 
 *
 
-UFDS
+UFM
+
+*
 
 Accesso e campo dati EPOS
 
-Data di riservazione
-(dal … al …)
 N. di riservazioni
 Qualifica
 Accesso fino al
@@ -4839,45 +4853,11 @@ Campi dati RCS
 
 823.201
 
-A
-A
-A
-A
-A
-
-A
-
-III
-
-*
-
-A
-A
-A
-A
-A
-
-A
-
-*
-
-PS
-
-UCL
-*
-
-OCF
-
-Partner dell’UFDS
 CP
-*
-
-SSC
-UFR
-Berna
 I
 
-UFP
+SSC UFP
+Berna
 II
 
 III
@@ -4890,8 +4870,6 @@ A
 A
 A
 
-A
-
 *
 
 SR/
@@ -4899,12 +4877,18 @@ UCC/ RSE
 DFGP CSC
 *
 
-DFAE CRA
+DFAE
+
+CRA
 
 UFG
 
 COM
 
 Lavoratori distaccati in Svizzera - O
+
+823.201
+
+Mercato del lavoro e occasioni di lavoro
 
 24

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20040601-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les travailleurs détachés en Suisse
 823.201
 
 (Odét)
-du 21 mai 2003 (Etat le 3 juin 2003)
+du 21 mai 2003 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 4, 6, 7, 9, 14 et 15 de la loi fédérale du 8 octobre 1999
@@ -81,7 +81,6 @@ RS 220
 1
 
 823.201
-
 Art. 2
 
 Marché du travail et possibilité de travail
@@ -113,9 +112,10 @@ Travaux de faible ampleur
 1 Par travaux de faible ampleur au sens de l’art. 4, al. 1, let. a, de la loi, on entend les
 
 travaux qui, par année civile, représentent un maximum de 15 jours ouvrés.
-2 Le nombre de jours ouvrés déterminant est obtenu en multipliant le nombre de travailleurs détachés par le nombre de jours que dure la prestation de services sur le
-territoire suisse.
+2 Le nombre de jours ouvrés déterminant est obtenu en multipliant le nombre de tra-
 
+vailleurs détachés par le nombre de jours que dure la prestation de services sur le
+territoire suisse.
 Art. 4
 
 Travaux de montage et d’installation initiale
@@ -143,15 +143,17 @@ d.
 qui sont exécutés par des travailleurs qualifiés ou spécialisés de l’entreprise
 de fourniture ou par un sous-traitant de celle-ci.
 
-2 Les travaux de montage ou d’installation initiale comprennent également les travaux de garantie effectués par l’entreprise de fourniture ou un sous-traitant par rapport au bien fourni.
+2 Les travaux de montage ou d’installation initiale comprennent également les tra-
 
+vaux de garantie effectués par l’entreprise de fourniture ou un sous-traitant par rapport au bien fourni.
 Art. 5
 
 Construction, génie civil et second oeuvre
 
 Par prestations de service relevant des secteurs de la construction et du génie civil,
 ainsi que du second œuvre, on entend toutes les activités qui visent la réalisation, la
-remise en état, l’entretien, la modification ou l’élimination de constructions, et notamment les travaux suivants:
+remise en état, l’entretien, la modification ou l’élimination de constructions, et
+notamment les travaux suivants:
 
 2
 
@@ -231,15 +233,19 @@ d.
 du secteur de la surveillance et de la sécurité.
 
 3 L’annonce visée doit être faite au moyen d’un formulaire officiel au plus tard une
+
 semaine avant le début prévu des travaux en Suisse.
 4 Exceptionnellement et dans les cas d’urgence tels que le dépannage, un accident,
+
 une catastrophe naturelle ou un autre événement non prévisible, l’annonce pourra
 intervenir au plus tard le jour du début des travaux.
 5 L’annonce portera sur:
 
 a.
 
-les nom, prénoms, nationalité, sexe et date de naissance des travailleurs détachés en Suisse ainsi que leur numéro d’enregistrement aux assurances sociales de l’Etat dans lequel l’employeur a son siège;
+les nom, prénoms, nationalité, sexe et date de naissance des travailleurs
+détachés en Suisse ainsi que leur numéro d’enregistrement aux assurances
+sociales de l’Etat dans lequel l’employeur a son siège;
 
 b.
 
@@ -264,8 +270,12 @@ contact qui doit être désignée par l’employeur.
 
 Marché du travail et possibilité de travail
 
-6 Pour les travailleurs détachés non-ressortissants d’un pays de la Communauté européenne ou de l’AELE, l’annonce mentionnera également leur statut de séjour dans
-le pays de provenance.
+6 Pour
+
+les travailleurs détachés non-ressortissants d’un pays de la Communauté
+européenne ou de l’AELE, l’annonce mentionnera également leur statut de séjour
+dans le pays de provenance.
+
 7 A la demande de l’employeur, l’autorité confirme la réception de l’annonce. La
 
 confirmation est soumise à émolument.
@@ -280,13 +290,15 @@ Exceptions à l’annonce obligatoire
 
 l’entrée en Suisse des travailleurs détachés est soumise à une procédure d’autorisation en vertu de la législation sur le séjour et l’établissement des étrangers en Suisse.
 2 Dans ce cas, les autorités qui délivrent les autorisations remettront une copie des
+
 autorisations accordées à l’autorité cantonale chargée de recevoir les annonces.
 
 Section 3
 Preuve du versement des contributions sociales à l’étranger
 Art. 8
 Les organes de contrôle peuvent exiger de l’employeur étranger qu’il prouve par un
-document qu’il a effectivement versé des contributions sociales à l’étranger en faveur de ses travailleurs:
+document qu’il a effectivement versé des contributions sociales à l’étranger en
+faveur de ses travailleurs:
 a.
 
 si un contrôle au sens de l’art. 7 de la loi a établi que l’employeur n’a pas
@@ -314,7 +326,6 @@ l’application de la loi en sus de l’exécution habituelle de la CCT.
 2 L’indemnité est prise en charge par la Confédération s’il s’agit d’une déclaration
 de force obligatoire prononcée par la Confédération et par le canton qui a rendu la
 décision s’il s’agit d’une déclaration de force obligatoire cantonale.
-
 3
 
 4
@@ -376,14 +387,12 @@ examiner les cas individuels et rechercher un accord avec l’employeur concern�
 e.
 
 formuler des propositions aux autorités cantonales et aux autorités fédérales
-quant à l’adoption d’un contrat-type de travail, à la déclaration de force
-obligatoire d’une convention collective de travail et à la modification ou à
+quant à l’adoption d’un contrat-type de travail, à la déclaration de force obligatoire d’une convention collective de travail et à la modification ou à
 l’abrogation de tels actes;
 
 f.
 
-contrôler le respect des salaires minimaux fixés par les contrats-types de
-travail, conformément à l’art. 7, al. 1, let. b, de la loi;
+contrôler le respect des salaires minimaux fixés par les contrats-types de travail, conformément à l’art. 7, al. 1, let. b, de la loi;
 
 g.
 
@@ -401,10 +410,9 @@ RS 221.215.311
 5
 
 823.201
+i.
 
 Marché du travail et possibilité de travail
-
-i.
 
 examiner les possibilités d’abus ou d’infraction, tels les faux indépendants,
 les séjours inférieurs à trois mois, etc.;
@@ -456,8 +464,9 @@ Commissions tripartites cantonales
 1 Chaque canton supporte les frais découlant du fonctionnement de sa commission
 
 tripartite. Il assume en particulier les frais de secrétariat. Il règle au surplus l’indemnisation des partenaires sociaux.
-2 Si plusieurs cantons ont créé une commission tripartite commune, ils s’en répartissent les frais de fonctionnement.
+2 Si plusieurs cantons ont créé une commission tripartite commune, ils s’en répartis-
 
+sent les frais de fonctionnement.
 Art. 15
 
 Commission tripartite fédérale
@@ -465,9 +474,9 @@ Commission tripartite fédérale
 1 La Confédération supporte les frais découlant du fonctionnement de la commission
 
 tripartite fédérale.
-2 La Confédération met à la disposition de la commission tripartite fédérale les lo-
+2 La Confédération met à la disposition de la commission tripartite fédérale les
 
-caux, le personnel et le matériel nécessaires à son activité.
+locaux, le personnel et le matériel nécessaires à son activité.
 
 6
 
@@ -486,13 +495,15 @@ Organisation
 1 Le Conseil fédéral nomme au début de chaque période législative les membres de
 
 la commission tripartite fédérale.
-2 La commission tripartite fédérale se compose de 18 membres, à savoir de six re-
+2 La commission tripartite fédérale se compose de 18 membres, à savoir de six
 
-présentants des associations de travailleurs, de six représentants des associations
-d’employeurs ainsi que de quatre représentants de la Confédération et de deux représentants des cantons.
+représentants des associations de travailleurs, de six représentants des associations
+d’employeurs ainsi que de quatre représentants de la Confédération et de deux
+représentants des cantons.
 3 La commission tripartite fédérale est placée sous la présidence d’un membre de la
 
-Direction du travail du Secrétariat d’Etat à l’économie, laquelle assure aussi le secrétariat. Elle se constitue au surplus elle-même. Elle édicte un règlement qui fixe
+Direction du travail du Secrétariat d’Etat à l’économie, laquelle assure aussi le
+secrétariat. Elle se constitue au surplus elle-même. Elle édicte un règlement qui fixe
 les détails de son organisation et notamment ses compétences, celles des sous-commissions, des membres et de la présidence. Elle soumet son règlement à l’approbation du Département de l’économie.
 
 Chapitre 4
@@ -524,8 +535,7 @@ Art. 2, al. 1, let. e
 8
 
 RS 220
-RS 142.215. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+RS 142.215. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 
 7
 
@@ -559,12 +569,10 @@ RS 142.241. La modification mentionnée ci-dessous est insérée dans ladite ord
 Travailleurs détachés - O
 
 823.201
-
-Annexe
+Annexe10
 (art. 3, al. 3)
 
 Liste des abréviations
-
 Niveaux d’accès:
 A:
 A1:
@@ -601,7 +609,8 @@ contrôle à la frontière et de la procédure en matière d’octroi de visas
 Consulter. Traiter: limité aux personnes sanctionnées d’une mesure
 d’éloignement
 Consulter. Traiter: limité aux données personnelles nécessaires à
-l’impression des livrets pour les requérants d’asile, les étrangers admis provisoirement et les personnes à protéger ainsi qu’à la
+l’impression des livrets pour les requérants d’asile, les étrangers
+admis provisoirement et les personnes à protéger ainsi qu’à la
 procédure en matière d’octroi de visas relevant du droit d’asile
 Traiter: limité à la procédure en matière d’octroi de visas
 Pas d’accès
@@ -614,13 +623,13 @@ COM:
 DFAE:
 OCF:
 OCT:
-ODR:
-OFE:
+ODM:
 – I:
 – II:
-– III:
+10
 
-Centrale de compensation et caisse suisse de compensation (AVS/AI)
+Centrale de compensation et caisse suisse de compensation
+(AVS/AI)
 Commandements de la police des cantons et des communes
 Commission suisse de recours en matière d’asile
 Commissions tripartites
@@ -628,79 +637,55 @@ Département fédéral des affaires étrangères, Secrétariat d’Etat et
 Direction politique
 Organes fédéraux et cantonaux de contrôle à la frontière
 Offices cantonaux et communaux du travail
-Office fédéral des réfugiés
-Office fédéral des étrangers
+Office fédéral des migrations
 Registre central des étrangers
-Collaborateurs spécialisés
-Service des dossiers
+Collaborateurs spécialisés domaine des étrangers
+
+Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
 
 9
 
 823.201
-
+– III:
+– IV:
 OFJ:
+OFP:
+– I:
+– II:
+– III:
+– IV:
+PE:
+RSE:
+SEN Berne:
+SR/DFJP:
+
+10
 
 Marché du travail et possibilité de travail
 
+Service des dossiers
+Collaborateurs spécialisés domaine de l’asile
 Office fédéral de la justice, Division de l’entraide judiciaire
 internationale
-OFP:
 Office fédéral de la police
-– I:
 Service des étrangers
-– II:
 Police judiciaire fédérale
-– III:
 Bureau central national Interpol, Permanence 24h/24h, Centrale
-d’engagement PJF, Section des documents d’identité et des recherches
-de personnes disparues, AFIS Services
-– IV:
+d’engagement PJF, Section des documents d’identité et des
+recherches de personnes disparues, AFIS Services
 Section RIPOL
-PE:
 Autorités cantonales, régionales et communales de police des
 étrangers, police des étrangers de la Principauté de Liechtenstein
-RSE:
 Représentations suisses à l’étranger
-SEN Berne: Police cantonale de Berne, Service des étrangers et des naturalisations
-du canton de Berne
-SR/DFJP: Service des recours du DFJP
-
-10
+Police cantonale de Berne, Service des étrangers et des
+naturalisations du canton de Berne
+Service des recours du DFJP
 
 11
 
 *
 
-A
-
-A
-
-A
-B
-A
-A
-B
-B
-B
-B
-B
-B
-B
-A
-
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-B
-B
 B
 B
 B
@@ -715,6 +700,17 @@ B
 B
 B
 A
+B2
+A
+A
+
+B2
+B2
+B2
+B2
+B2
+A
+A
 
 B
 B
@@ -723,6 +719,46 @@ B
 B
 B
 B
+
+A
+B
+A
+A
+B
+B
+B
+B
+B
+B
+B
+A
+
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+B3
+A
+
+A
+
+A
+
+A
+A
+A
+
+IV
 
 A
 B
@@ -819,17 +855,19 @@ PE
 
 *
 
-Partenaires de l’OFE
-
-OFE
+*
 
 *
+
+Partenaires de l’ODM
+
+ODM
 
 Accès et champs de données EVA
 
 1. Identité
 Numéro RCE
-Numéro personnel de l’ODR
+Numéro personnel AUPER
 Date du premier
 enregistrement
 Statut de la personne (code)
@@ -848,7 +886,8 @@ Nationalité
 *
 Pays de provenance
 Lieu de provenance
-Statut dans le pays de provenance
+Statut dans le pays de
+provenance
 Nationalité du conjoint
 *
 Lieu de naissance
@@ -899,30 +938,6 @@ A
 
 SEN
 Berne
-
-B2
-A
-A
-
-B2
-B2
-B2
-B2
-B2
-A
-A
-
-A
-B3
-A
-
-A
-A
-A
-
-*
-
-ODR
 
 A
 A
@@ -1163,6 +1178,10 @@ B
 
 B
 
+* B
+
+B
+
 A
 
 B
@@ -1189,6 +1208,8 @@ B
 
 B
 B
+
+A
 
 B
 B
@@ -1206,6 +1227,30 @@ B
 B
 
 III
+
+A1
+
+B3
+B3
+B2
+B3
+B3
+
+A
+
+A
+A
+
+A
+B3
+A
+
+A
+A
+
+IV
+
+B
 
 B
 B
@@ -1230,6 +1275,10 @@ B
 
 II
 
+I
+
+B
+
 B
 
 B
@@ -1245,6 +1294,8 @@ B
 
 B
 B
+
+B1
 
 B1
 B1
@@ -1262,28 +1313,32 @@ A4
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 Accès et champs de données EVA
+
+3. Documents de voyage
+Genre de la pièce de
+légitimation
 
 2. Adresses
 Adresse en Suisse
 Commune de résidence
-*
 Adresse à l’étranger
+*
 Adresse postale
 Adresse valable à partir du
 Adresse à l’étranger ou en
@@ -1307,6 +1362,8 @@ Champ de données du RCE
 Marché du travail et possibilité de travail
 
 A4
+
+A4
 A4
 A4
 
@@ -1317,6 +1374,8 @@ A4
 A4
 
 CP
+
+B3
 
 B2
 B2
@@ -1332,27 +1391,7 @@ A1
 SEN
 Berne
 
-B3
-B3
-B2
-B3
-B3
-
 A
-
-A
-A
-
-A
-B3
-A
-
-A
-A
-
-*
-
-ODR
 
 A
 A
@@ -1369,6 +1408,8 @@ I
 OFP
 
 A
+
+A
 A
 A
 
@@ -1379,6 +1420,8 @@ A
 A
 
 II
+
+A
 
 A
 A
@@ -1403,6 +1446,8 @@ A2
 IV
 
 A
+
+A
 A
 A
 
@@ -1421,6 +1466,8 @@ SR/
 DFJP
 
 A
+
+A
 A
 A
 
@@ -1437,6 +1484,8 @@ CC/
 CSC
 
 B4
+
+B4
 B4
 B4
 
@@ -1447,6 +1496,8 @@ B4
 *
 
 RSE
+
+B4
 
 B4
 B4
@@ -1465,6 +1516,8 @@ A
 A
 
 CRA
+
+A
 
 A
 A
@@ -1489,53 +1542,59 @@ COM
 *
 
 B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+
+B
+
+B
+* B
+
+* B
+* B
+
+* B
+* B
+
+B
+
+* B
+
 B
 B
 B
+B
+
+A
+B
+
+B
+B
+B
+B
+
+B
+* B
 
 *
 *
 *
 *
 
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-
-B
-B
-
-* B
-* B
-
-* B
-* B
-
-*
+A
 
 A
-B
-
-B
-* B
-
-B
-B
-B
-B
-
-B
-
-* B
 
 A
 A
@@ -1553,13 +1612,28 @@ A
 A
 A
 A
-A
-
 A
 
 III
 
+B3
+
+B3
+
+A
+
+A
+B2
+
+A1
+A1
+A1
+A1
+
+IV
+
 B
+
 B
 
 B
@@ -1569,6 +1643,9 @@ B
 B
 
 B
+B
+
+B
 
 B
 B
@@ -1576,14 +1653,16 @@ B
 B
 B
 B
-B
-
 B
 
 *
 
 II
 
+I
+
+A
+
 A
 
 A
@@ -1599,7 +1678,9 @@ B
 B
 B
 
-B
+A4
+
+B1
 
 B1
 B1
@@ -1618,28 +1699,26 @@ B1
 B1
 B1
 B1
-B1
-
 B1
 
 *
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 Accès et champs de données EVA
 
@@ -1659,10 +1738,11 @@ Suisse
 Durée de séjour demandée
 Couverture des frais de
 séjour
+Hôte/partenaire en affaires
+(nom, adresse)
+Déclaration de garantie
+oui/non
 
-3. Documents de voyage
-Genre de la pièce de
-légitimation
 Autorité émettrice
 Date de délivrance
 Durée de validité
@@ -1683,9 +1763,9 @@ A4
 A4
 A4
 
-A4
-
 CP
+
+B3
 
 B3
 B3
@@ -1702,30 +1782,12 @@ B3
 B3
 B3
 B3
-B3
-
 B3
 
 SEN
 Berne
 
-B3
-
-A
-
-A
-B2
-
-A1
-A1
-A1
-A1
-
-A1
-
-*
-
-ODR
+A4
 
 A4
 A4
@@ -1739,8 +1801,6 @@ A4
 A
 A
 A
-A
-
 A
 
 I
@@ -1748,6 +1808,8 @@ I
 OFP
 
 A4
+
+A4
 A4
 
 A4
@@ -1759,8 +1821,6 @@ A4
 A
 A
 A
-A
-
 A
 
 II
@@ -1776,8 +1836,6 @@ A4
 A
 A
 A
-A
-
 A
 
 III
@@ -1800,8 +1858,6 @@ A
 A
 A
 
-A
-
 SR/
 DFJP
 
@@ -1819,10 +1875,12 @@ A
 A
 A
 
-A
-
 CC/
 CSC
+
+A3
+
+B4
 
 B4
 B4
@@ -1840,14 +1898,16 @@ B4
 B4
 B4
 B4
-B4
-
 B4
 
 *
 
 RSE
 
+A3
+
+B4
+
 B4
 B4
 
@@ -1864,8 +1924,6 @@ B4
 B4
 B4
 B4
-B4
-
 B4
 
 *
@@ -1875,6 +1933,8 @@ DFAE
 CRA
 
 A4
+
+A4
 A4
 
 A4
@@ -1886,8 +1946,6 @@ A4
 A
 A
 A
-A
-
 A
 
 OFJ
@@ -1900,17 +1958,6 @@ COM
 
 *
 
-B
-
-B
-
-B
-B
-
-B
-
-B
-
 A
 B
 B
@@ -1925,22 +1972,9 @@ B
 B
 B
 A
-
 B
 
-* B
-
-* B
-* B
-
-* B
-
 B
-
-* A
-* B
-* B
-* B
 
 * B
 * B
@@ -1948,18 +1982,42 @@ B
 * B
 * B
 
+B
+B
+A
+B
+
+*
+*
+*
+*
+
+* B
+
+B
+
+B
+
+A
+B
+B
+B
+
+B
+
+* B
+
+*
+*
+*
+*
+
+B
+B
+
 * B
 * B
-* A
 
-A
-A
-A
-
-A
-A
-
-A
 A
 
 A
@@ -1968,23 +2026,34 @@ A
 A
 
 A
-
 A
 
 A
 A
 
 A
+A
+A
+A
 
+A
+
+A
+
+A
 A
 
 III
 
+B3
+
+IV
+
+B
+
 B
 B
 A
-
-B
 B
 
 B
@@ -1992,6 +2061,9 @@ B
 
 B
 B
+
+B
+B
 B
 
 B
@@ -1999,25 +2071,21 @@ B
 B
 
 B
-B
-
-B
-
 B
 
 *
 
 II
 
-A
+I
 
 A
 
 B1
+
+B1
 B1
 A4
-
-B1
 B1
 
 B1
@@ -2025,6 +2093,9 @@ B1
 
 B1
 B1
+
+B1
+B1
 B1
 
 B1
@@ -2032,37 +2103,29 @@ B1
 B1
 
 B1
-B1
-
-A4
-
 B1
 
 *
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 Accès et champs de données EVA
 
-Hôte/partenaire en affaires
-(nom, adresse)
-Déclaration de garantie
-oui/non
 Garant (nom/adresse)
 Date de délivrance de la
 déclaration de garantie
@@ -2075,7 +2138,8 @@ conjoint
 Préavis
 Arrivée de (lieu)
 Pays de destination
-Visa du pays de destination valable jusqu’au
+Visa du pays de destination
+valable jusqu’au
 Numéro du billet d’avion
 Avis temporaire de
 transmission
@@ -2085,11 +2149,18 @@ visa
 Type de visa
 But du visa
 Numéro du visa
+Données complémentaires
+concernant le visa
+Nombre de jours
+maximum du séjour
 
 Champ de données du RCE
 
 Marché du travail et possibilité de travail
 
+A4
+
+A4
 A4
 A4
 A4
@@ -2102,8 +2173,11 @@ A4
 CP
 
 B3
+
+B3
 B3
 A3
+B3
 
 B3
 B3
@@ -2121,26 +2195,17 @@ B3
 B3
 B3
 
-B3
-
 SEN
 Berne
 
-B3
+A4
 
-B3
-
-*
-
-ODR
-
+A4
 A4
 A4
 A4
 
 A4
-A4
-
 A4
 
 A4
@@ -2150,16 +2215,20 @@ I
 OFP
 
 A4
+
+A4
+A4
 A4
 A4
 
 A4
-A4
-
 A4
 
 II
 
+A4
+
+A4
 A4
 A4
 A4
@@ -2185,10 +2254,10 @@ CC/
 CSC
 
 B4
+
+B4
 B4
 A3
-
-B4
 B4
 
 B4
@@ -2196,6 +2265,9 @@ B4
 
 B4
 B4
+
+B4
+B4
 B4
 
 B4
@@ -2203,10 +2275,6 @@ B4
 B4
 
 B4
-B4
-
-A3
-
 B4
 
 *
@@ -2214,29 +2282,28 @@ B4
 RSE
 
 B4
+
+B4
 B4
 A3
-
-B4
 B4
 
 B4
-B4
-
-A3
-B4
-B4
-B4
-
-B4
-
 B4
 
 B4
 B4
 
 A3
+B4
+B4
+B4
 
+B4
+
+B4
+
+B4
 B4
 
 *
@@ -2246,12 +2313,13 @@ DFAE
 CRA
 
 A4
+
+A4
+A4
 A4
 A4
 
 A4
-A4
-
 A4
 
 A4
@@ -2266,19 +2334,9 @@ B
 
 B
 B
-
-B
-
 B
 B
 B
-B
-B
-
-* B
-
-* B
-* B
 
 * B
 
@@ -2290,18 +2348,13 @@ B
 
 15
 
-A
-B
+*
 
 B
 
 B
 
 B
-
-A
-B
-
 B
 
 B
@@ -2310,25 +2363,27 @@ B
 
 B
 B
+
+Accès et champs de données EVA
+
+A
+B
+
+A
+B
+
 B
 B
 B
+B
+B
 
+B
 B
 
 A
-
 A
 
-A
-
-A
-A
-
-A
-A
-A
-A
 A
 
 A
@@ -2337,11 +2392,31 @@ A
 A
 
 A
+A
+A
+A
+A
 
+A
+
+A
 A
 
 III
 
+A
+A
+
+A
+
+A
+
+A
+B3
+
+IV
+
+B
 B
 
 B
@@ -2360,17 +2435,16 @@ B
 B
 
 B
-B
-
-B
-
 B
 
 *
 
 II
 
+I
+
 A
+B
 
 A
 
@@ -2395,29 +2469,26 @@ B1
 B1
 B1
 
-B1
-
-B1
-
 *
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
+ODM
 
-*
-
+* B
 * B
 
 5. Séjour en Suisse et départ
@@ -2430,11 +2501,8 @@ l’autorisation d’établissement
 Date du changement
 d’autorisation
 Motif de la date déterminante
+Date de l’annonce
 
-Données complémentaires
-concernant le visa
-Nombre de jours
-maximum du séjour
 Durée de validité du visa
 Nombre d’entrées en
 Suisse autorisées
@@ -2460,10 +2528,6 @@ A4
 A4
 A4
 
-A4
-
-A4
-
 CP
 
 A
@@ -2480,27 +2544,10 @@ B3
 B3
 B3
 
-B3
-
-B3
-
 SEN
 Berne
 
 A
-
-A
-
-A
-
-A
-B3
-
-*
-
-ODR
-
-A
 A
 
 A4
@@ -2511,10 +2558,6 @@ A4
 A4
 
 A4
-A4
-
-A4
-
 A4
 
 I
@@ -2536,10 +2579,6 @@ A4
 A4
 A4
 
-A4
-
-A4
-
 II
 
 A
@@ -2552,10 +2591,6 @@ A4
 A4
 A4
 
-A4
-
-A4
-
 III
 
 A
@@ -2563,6 +2598,7 @@ A
 
 IV
 
+A
 A
 
 A
@@ -2578,6 +2614,7 @@ A
 SR/
 DFJP
 
+A
 A
 
 A
@@ -2603,10 +2640,6 @@ B4
 B4
 B4
 
-B4
-
-B4
-
 *
 
 RSE
@@ -2620,10 +2653,6 @@ B4
 B4
 
 B4
-B4
-
-B4
-
 B4
 
 *
@@ -2655,10 +2684,6 @@ A4
 A4
 A4
 
-A4
-
-A4
-
 OFJ
 
 COM
@@ -2669,16 +2694,7 @@ COM
 
 *
 
-B
-
 A
-
-B
-B
-A
-A
-A
-B
 
 A
 
@@ -2689,11 +2705,18 @@ A
 A
 A
 
-B
+A
+A
+A
+A
+A
+A
 
-B
-B
-B
+A
+
+B3
+B3
+B3
 
 B
 B
@@ -2711,8 +2734,7 @@ B
 
 A
 
-B
-B
+A1
 A
 
 A
@@ -2727,10 +2749,9 @@ A
 A
 A
 
-B
-B
+A1
 
-B
+B3
 
 B
 B
@@ -2741,22 +2762,46 @@ B
 B
 
 A
-A
 
-*
+IV
 
 A
 
 B
-B
 
-B
 B
 
 III
 
+B
+
+B
+B
+B
+
+B
+
+B
+B
+A
+A
+A
+B
+
+B
+
+B
+B
+A
+
+B
+
+*
+
 II
 
+I
+
 B
 B
 A
@@ -2770,7 +2815,6 @@ B
 B
 A
 
-B
 B
 
 A4
@@ -2784,31 +2828,30 @@ A4
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 Accès et champs de données EVA
 
-Date de l’annonce
-*
 Autorisation valable à
+*
 partir du/jusqu’au
 Genre d’admission (code) *
 But du séjour
 *
-Approbation de l’OFE
+Approbation de l’ODM
 (genre et date)
 Changement du lieu de
 résidence (code et date)
@@ -2856,31 +2899,6 @@ B3
 SEN
 Berne
 
-B3
-B3
-B3
-
-B3
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A1
-A
-
-A
-A1
-
-*
-
-ODR
-
 A
 
 A
@@ -2934,7 +2952,6 @@ A
 A
 
 A
-A
 
 SR/
 DFJP
@@ -2952,7 +2969,6 @@ A
 A
 A
 
-A
 A
 
 CC/
@@ -3007,6 +3023,22 @@ B
 B
 B
 B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
 
 7. Activité lucrative
 Activité exercée
@@ -3017,30 +3049,9 @@ Activité lucrative secondaire
 
 17
 
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
 A
 A
-A
-A
-A
-
-A
-A
+B
 A
 
 A
@@ -3054,13 +3065,42 @@ B
 B
 B
 
+B
+B
+
+B
+B
+
+A
+A
+A
 A
 A
 
 B
 B
+B
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+A
 
 III
+
+B3
+B3
+B3
+A
+B3
+
+IV
 
 B
 B
@@ -3087,6 +3127,8 @@ A
 *
 
 II
+
+I
 
 B
 B
@@ -3116,50 +3158,39 @@ B1
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 6. Décisions préalables en
 fonction du marché du
 travail
-Référence du bureau du travail B
+Référence du bureau du travail
 Durée de validité de la
-B
 décision
 Genre de contingent
-A
 Numéro de contingent
-A
 Période de contingent
-B
 Nombre d’unités du
-A
 contingent
 Date d’enregistrement
-B
 Date de la demande
-B
 Article (demandé/autorisé)
-B
-Nombre de mois (max./min.) B
+Nombre de mois (max./min.)
 Etat du traitement
-B
 Motif
-B
 Référence de la firme
-B
 
 Champ de données du RCE
 
@@ -3173,16 +3204,6 @@ B2
 
 SEN
 Berne
-
-B3
-B3
-B3
-A
-B3
-
-*
-
-ODR
 
 A
 
@@ -3276,6 +3297,7 @@ Valable à partir du
 Valable jusqu’au
 Abrogée le
 Motifs
+Branche économique
 
 8. Entreprises,
 établissements
@@ -3304,9 +3326,6 @@ B
 B
 B
 B
-
-B
-B
 B
 
 B
@@ -3316,18 +3335,12 @@ B
 B
 B
 B
-B
-B
 
-A
 B
 B
 B
 B
 B
-A
-A
-
 B
 
 A
@@ -3336,11 +3349,23 @@ B
 B
 B
 B
+A
+A
+
+B
+
+A
+B
+B
+B
+B
+B
 B
 A
 
 B
 
+A
 A
 A
 A
@@ -3364,6 +3389,30 @@ A
 
 III
 
+A
+A
+A
+A
+A
+A
+
+B3
+B3
+
+A
+B3
+B3
+B3
+B3
+B3
+A
+A
+
+A
+
+IV
+
+B
 B
 B
 B
@@ -3389,6 +3438,8 @@ B
 
 II
 
+I
+
 B
 B
 A
@@ -3404,6 +3455,7 @@ A
 
 B
 
+B2
 B2
 B2
 B2
@@ -3417,20 +3469,20 @@ A4
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 Marché du travail et possibilité de travail
 
@@ -3444,36 +3496,13 @@ B2
 B2
 B2
 B2
+B2
 
 A1
 A1
 
 SEN
 Berne
-
-A
-A
-A
-A
-A
-
-B3
-B3
-
-A
-B3
-B3
-B3
-B3
-B3
-A
-A
-
-A
-
-*
-
-ODR
 
 A
 
@@ -3503,9 +3532,11 @@ A2
 A2
 A2
 A2
+A2
 
 IV
 
+A
 A
 A
 A
@@ -3600,6 +3631,7 @@ A
 A
 
 A
+A
 
 B
 
@@ -3609,6 +3641,7 @@ B
 B
 B
 
+B
 B
 
 B
@@ -3632,33 +3665,31 @@ B
 B
 B
 B
-B
 
 B
 B
 B
-B
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
 
 A
 
 A
 A
 A
-A
-A
 
-A
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
 A
 A
 A
@@ -3666,6 +3697,27 @@ A
 III
 
 A
+A
+
+A
+
+A1
+A1
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+IV
+
+A
+A
 
 A
 A
@@ -3684,7 +3736,6 @@ B
 B
 B
 
-B
 B
 B
 B
@@ -3693,29 +3744,31 @@ B
 
 II
 
+I
+
 A
 A
 
 B1
-
-B1
-B1
-B1
-B1
-B1
-
 B1
 
 B1
 B1
+B1
+B1
+B1
 
-B2
+B1
 
-B2
-B2
+B1
+B1
+
 B2
 
 B2
+B2
+B2
+
 B2
 B2
 B2
@@ -3724,20 +3777,20 @@ B2
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 Accès et champs de données EVA
 
@@ -3756,8 +3809,8 @@ Motif de la rétention
 Franchissement de la frontière
 observé par/non observé
 Faits
+Remarques internes
 
-Branche économique
 Demande du
 Délai de départ
 Prolongation du délai de
@@ -3799,33 +3852,9 @@ B2
 B2
 B2
 B2
-B2
 
 SEN
 Berne
-
-A
-A
-
-A
-
-A1
-A1
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-*
-
-ODR
 
 A
 A
@@ -3877,8 +3906,6 @@ A
 
 III
 
-A2
-
 IV
 
 A
@@ -3895,7 +3922,6 @@ A
 A
 A
 
-A
 A
 A
 A
@@ -3947,6 +3973,182 @@ COM
 
 20
 
+*
+
+B
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+A
+
+B
+
+B
+B
+
+A
+
+B
+
+B
+B
+
+A
+
+B
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+III
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A1
+
+A
+
+A1
+
+IV
+
+B
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+A
+
+A
+
+A
+
+A
+A
+
+*
+
+II
+
+I
+
+A
+B
+
+A
+
+A
+
+A
+
+A
+B
+
+A
+A
+
+B1
+
+B1
+
+B1
+
+B1
+B1
+
+*
+
+OCF
+
+PE
+
+OCT
+
+Partenaires de l’ODM
+*
+
+*
+
+*
+
+*
+
+ODM
+
+Accès et champs de données EVA
+
 11. Remarques structurées
 Date du mariage
 Premier séjour en Suisse à
@@ -3961,12 +4163,9 @@ contrôle
 Séjour à l’étranger à partir
 du/jusqu’au
 Motif du séjour à l’étranger
-La décision du . . .
+La décision du …
 est annulée.
-Dossier précédent: voir le
-no de réf.
 
-Remarques internes
 Description de la falsification
 Date et heure du
 *
@@ -3980,166 +4179,6 @@ Date et heure de la remise de
 l’intéressé(e) à la police
 
 Champ de données du RCE
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-
-A
-
-B
-
-B
-B
-
-A
-
-B
-
-B
-B
-
-A
-
-B
-
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-III
-
-B
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-*
-
-II
-
-B
-
-A
-B
-
-A
-
-A
-
-A
-
-A
-B
-
-A
-A
-
-B1
-
-B1
-
-B1
-
-B1
-B1
-B1
-
-*
-
-OCF
-
-I
-
-OCT
-
-Partenaires de l’OFE
-PE
-
-*
-
-*
-
-OFE
-
-*
 
 Marché du travail et possibilité de travail
 
@@ -4163,35 +4202,6 @@ A
 
 SEN
 Berne
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A1
-
-A
-
-A1
-
-*
-
-ODR
 
 A
 
@@ -4228,8 +4238,6 @@ III
 IV
 
 A
-
-A
 A
 
 A
@@ -4254,8 +4262,6 @@ A
 
 SR/
 DFJP
-
-A
 
 A
 A
@@ -4315,6 +4321,20 @@ B
 B
 B
 
+21
+
+*
+
+Accès et champs de données EVA
+
+A
+A
+A
+
+A
+A
+A
+
 A
 A
 A
@@ -4324,40 +4344,42 @@ Genres de mutations
 Utilisateur
 Date de la mutation
 
-21
+A
+A
+A
 
-Accès et champs de données EVA
+B
 
 B
 
 B
+B
+B
+
+B
+B
+
+B
+
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
 
 *
 
 B
 
-B
-
-A
-A
-A
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-
-A
-A
-A
-
 A
 
 B
@@ -4365,31 +4387,34 @@ B
 B
 
 B
+B
+
+A
+
+IV
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+
 B
 
 III
 
-A
-A
-A
-
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-B
-
-*
-
 II
 
+I
+
 A
 A
 A
@@ -4404,6 +4429,8 @@ A
 
 A
 A
+
+B
 
 A
 A
@@ -4415,34 +4442,38 @@ B1
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 13. Taxes
-*
 Taxes de la police des
+* B
 étrangers
 Taxes de l’office cantonal du
+B
 travail
 Balance de caisse
+B
 
 12. Demandes d’adresses
 Requérant (nom et adresse:
 seulement pour le décompte
 des taxes)
 
+Dossier précédent: voir le
+no de réf.
 Codes d’observation
 Codes d’observation valables
 à partir du/jusqu’au
@@ -4460,21 +4491,6 @@ B3
 
 SEN
 Berne
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-*
-
-ODR
 I
 
 OFP
@@ -4495,6 +4511,8 @@ A
 A
 A
 
+A
+
 SR/
 DFJP
 
@@ -4503,6 +4521,8 @@ A
 A
 
 A
+A
+
 A
 
 CC/
@@ -4546,17 +4566,12 @@ B
 
 B
 
-B
-
 A
 B
 B
 B
 A
 B
-B
-
-A
 B
 
 B
@@ -4572,24 +4587,6 @@ B
 A
 B
 B
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-A
-A
-
-A
-A
 
 B
 B
@@ -4611,6 +4608,28 @@ B
 
 A
 
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+A
+
+B
+A
+B
+
+A
 A
 
 A
@@ -4619,6 +4638,23 @@ A
 III
 
 A
+
+A
+
+A
+B3
+A
+
+A
+
+A
+
+A
+A
+
+IV
+
+A
 A
 A
 A
@@ -4630,10 +4666,9 @@ B
 
 B
 
-B
-B
-
 A
+B
+B
 
 A
 
@@ -4645,6 +4680,8 @@ A
 *
 
 II
+
+I
 
 A
 
@@ -4676,35 +4713,34 @@ A
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 Accès et champs de données EPOS
 
 15. Gestion des dossiers
-**
-Numéro de dossier de
-l’OFE
-Numéro de dossier de l’ODR
+Numéro de dossier EPOS **
+Numéro de dossier AUPER
 Numéro de référence du
 canton
 Numéro de référence de la
 commune
 Emplacement du dossier
-(lieu/date/du . . . au . . .)
-Collaborateur spécialisé chargé du dossier
+(lieu/date/du … au …)
+Collaborateur spécialisé
+chargé du dossier
 Catégorie du document
 **
 Désignation du dossier
@@ -4749,26 +4785,6 @@ A1
 
 SEN
 Berne
-
-A
-
-A
-
-B3
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-*
-
-ODR
 
 A
 
@@ -4902,11 +4918,21 @@ COM
 
 **
 
-A
 B
 B
 A
 A
+
+A
+A
+A
+A
+A
+
+**
+**
+**
+**
 
 **
 **
@@ -4915,8 +4941,8 @@ A
 **
 
 A
-A
-A
+B
+B
 A
 A
 
@@ -4924,11 +4950,6 @@ B
 B
 B
 B
-
-** B
-** B
-** A
-** A
 A
 A
 A
@@ -4941,6 +4962,8 @@ A
 A
 
 III
+
+IV
 
 A
 A
@@ -4957,24 +4980,26 @@ A
 
 II
 
+I
+
 *
 
 OCF
 
-I
+PE
 
 OCT
 
-Partenaires de l’OFE
-PE
+Partenaires de l’ODM
+*
+
+*
 
 *
 
 *
 
-OFE
-
-*
+ODM
 
 Accès et champs de données EPOS
 
@@ -4982,7 +5007,7 @@ Prénom du collaborateur
 Organisation
 Date d’ouverture
 Date de réservation
-(du . . . au . . .
+(du … au …)
 Nombre de réservations
 Qualification
 Accès jusqu’au
@@ -4997,9 +5022,6 @@ CP
 
 SEN
 Berne
-*
-
-ODR
 I
 
 OFP
