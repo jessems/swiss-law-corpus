@@ -4,8 +4,8 @@ sr: "0.632.401.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/177"
 title: "Accordo in forma di scambio di lettere del 17 marzo 2000 tra la Confederazione Svizzera, da una parte, e la Comunità europea dall'altra, riguardante il Protocollo n. 2 dell'Accordo tra la Confederazione Svizzera e la Comunità economica europea (con verbale concordato)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20010101-it-pdf-a.pdf"
+version: "2002-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20021127/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20021127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ tra la Confederazione Svizzera e la Comunità economica europea
 Concluso a Bruxelles il 17 marzo 2000
 Approvato dall’Assemblea federale il 15 dicembre 20001
 Ratificato dalla Svizzera con strumenti depositati il 20 dicembre 2000
-Entrato in vigore per la Svizzera il 1° gennaio 2001
+Entrato in vigore per la Svizzera il 20 dicembre 2000
 
-(Stato 8 maggio 2001)
+(Stato 28 ottobre 2003)
 
 Traduzione2
 Missione svizzera presso
@@ -37,7 +37,8 @@ Mi pregio di comunicarle di aver ricevuto in data odierna la Sua lettera così r
 concordato» allegato alla presente riguardante una serie di adeguamenti ai
 regimi di importazione applicati rispettivamente dalla Comunità e dalla
 Confederazione Svizzera a taluni prodotti agricoli trasformati che rientrano,
-in parte, nell’ambito di applicazione del Protocollo n. 23 dell’accordo di libero scambio del 19724. Tali modifiche precedono una completa revisione
+in parte, nell’ambito di applicazione del Protocollo n. 23 dell’accordo di
+libero scambio del 19724. Tali modifiche precedono una completa revisione
 del Protocollo n. 2, che sarà avviata entro breve termine.
 La prego di confermarmi se il Governo della Confederazione Svizzera è
 d’accordo sul contenuto della presente lettera.»
@@ -50,8 +51,8 @@ RU 2001 1291; FF 2000 4324
 1
 RU 2001 1290
 2
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 3
 RS 0.632.401.2
 4
@@ -68,14 +69,18 @@ I
 
 Introduzione
 
-Dato il notevole aumento delle esportazioni svizzere di gazose nella Comunità europea, sono state organizzate un certo numero di riunioni fra i funzionari della Commissione europea e quelli della Confederazione Svizzera.
+Dato il notevole aumento delle esportazioni svizzere di gazose nella Comunità
+europea, sono state organizzate un certo numero di riunioni fra i funzionari della
+Commissione europea e quelli della Confederazione Svizzera.
 In seguito a tali riunioni è stato convenuto di presentare alle rispettive autorità, per
-approvazione, una serie di adeguamenti ai regimi di importazione applicati rispettivamente dalla Comunità e dalla Confederazione Svizzera ai prodotti agricoli trasformati che rientrano, in parte, nell’ambito di applicazione del Protocollo n. 25
+approvazione, una serie di adeguamenti ai regimi di importazione applicati rispettivamente dalla Comunità e dalla Confederazione Svizzera ai prodotti agricoli
+trasformati che rientrano, in parte, nell’ambito di applicazione del Protocollo n. 25
 dell’accordo di libero scambio del 19726.
-Tali adeguamenti entrano in vigore il 1° aprile 2000. Per quanto riguarda la Svizzera, in attesa che siano completate le procedure interne di ratifica, l’accordo è applicato in via provvisoria a decorrere dal 1° aprile 2000.
+Tali adeguamenti entrano in vigore il 1° aprile 2000. Per quanto riguarda la Svizzera, in attesa che siano completate le procedure interne di ratifica, l’accordo è
+applicato in via provvisoria a decorrere dal 1° aprile 2000.
 In merito alle bibite rinfrescanti, le due parti hanno facoltà di decidere, entro la fine
 del secondo anno a partire dalla data di entrata in vigore dell’accordo, di prorogare
-le misure ivi previste, sulla base delle disposizioni dell’accordo di libero scambio.
+le misure ivi previste, sulla base delle disposizioni dell’accordo di libero scambio.7
 II
 
 Regime di importazione svizzero
@@ -89,7 +94,8 @@ Designazione delle merci
 
 Volume dei contingenti
 
-Dazi doganali
+Dazi
+doganali
 applicabili
 
 0505.1090
@@ -132,14 +138,16 @@ Esente
 2403.1000
 
 2. L’anno successivo i contingenti sono aumentati del 10 per cento.
-
 5
 6
+7
 
 2
 
 RS 0.632.401.2
 RS 0.632.401
+Giusta la Dec. del Comitato misto del 27 nov. 2002 le misure sono prorogate fino al
+31 dic. 2003 (RU 2003 3793).
 
 Protocollo n. 2 - Acc. in forma di scambio di lettere con la CEE
 
@@ -149,7 +157,8 @@ III
 
 Regime di importazione comunitario
 
-1. La Comunità apre ogni anno in favore della Svizzera i contingenti tariffari di seguito indicati:
+1. La Comunità apre ogni anno in favore della Svizzera i contingenti tariffari di
+seguito indicati:
 Codice NC
 
 Designazione delle merci
@@ -185,7 +194,8 @@ o fecola
 
 Volume dei contingenti
 
-Dazi doganali
+Dazi
+doganali
 applicabili
 
 Esente
@@ -199,24 +209,28 @@ Esente
 
 IV
 
-7
+8
 
 –
 
 La Comunità apre, in favore della Confederazione Svizzera, un contingente
-annuale, in esenzione di dazio, per i prodotti delle voci NC 2202 10 00 (acque, comprese le acque minerali e le acque gassate, con aggiunta di zucchero
-o di altri dolcificanti o di aromatizzanti) ed ex 2202 90 10 (altre bibite contenenti zucchero), per la seguente quantità: 75 milioni di litri.
+annuale, in esenzione di dazio, per i prodotti delle voci NC 2202 10 00
+(acque, comprese le acque minerali e le acque gassate, con aggiunta di
+zucchero o di altri dolcificanti o di aromatizzanti) ed ex 2202 90 10 (altre
+bibite contenenti zucchero), per la seguente quantità: 75 milioni di litri.
 
 –
 
-Ai quantitativi importati oltre il contingente indicato si applica un diritto
-pari al 9,1 per cento.
+Ai quantitativi importati oltre il contingente indicato si applica un diritto pari
+al 9,1 per cento.
 
 –
 
-Ogni anno, se esaurito, il contingente è aumentato del 10 per cento per l’anno successivo. Se il contingente non è esaurito, è ripristinato il libero scambio delle bibite rinfrescanti.
+Ogni anno, se esaurito, il contingente è aumentato del 10 per cento per
+l’anno successivo. Se il contingente non è esaurito, è ripristinato il libero
+scambio delle bibite rinfrescanti.
 In materia di regole d’origine si applicano le disposizioni del Protocollo
-n. 37 dell’accordo di libero scambio fra Svizzera e CE.
+n. 38 dell’accordo di libero scambio fra Svizzera e CE.
 
 RS 0.632.401.3
 
