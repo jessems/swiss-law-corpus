@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS)"
 short: "OAA-DDPS"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,19 +15,20 @@ sur l’administration de l’armée
 
 510.301.1
 
-(OAA–DMF)
-du 12 décembre 1995 (Etat le 28 décembre 2000)
+(OAA–DDPS)
+du 12 décembre 1995 (Etat le 20 novembre 2001)
 
-Le Département fédéral de la défense, de la protection de la population et des
-sports,
-vu l’article 171 de l’ordonnance du 29 novembre 19952
-sur l’administration de l’armée (OAA);
+Le Département fédéral de la défense, de la protection de la population et
+des sports,
+vu l’art. 171 de l’ordonnance du 29 novembre 19952 sur l’administration de l’armée
+(OAA);
 après entente avec le Département fédéral des finances,
 arrête:
 
-Chapitre premier: Caisses
+Chapitre 1
 Art. 1
 
+Caisses
 Contribution à la caisse d’unité
 (art. 20, let. a, OAA)
 
@@ -49,37 +50,38 @@ a.
 
 b.
 
+1
+2
+3
+4
+
 états-majors de bataillon, de groupe, de groupe d’exploitation,
 du corps des pilotes de pointage, du service des avalanches de
 l’armée, pour chaque unité subordonnée pendant le service.
 
-100.––
+100.—
 
 unités et détachements de toutes les armes
 
-75.––
+75.—
 
-RO 1996 388
-1
 Nouvelle dénomination selon l’ACF du 19 nov. 1997 (non publié). Il a été tenu compte
 de cette modification dans tout le présent texte.
-2
 RS 510.301
-3
-Nouvelle teneur selon le ch. I de l’O du DDPS du 2 oct. 1996, en vigueur depuis le 1er
-janv. 1997 (RO 1996 2756).
-4
+Nouvelle teneur selon le ch. I de l’O du DDPS du 2 oct. 1996, en vigueur depuis
+le 1er janv. 1997 (RO 1997 2756).
 Abrogées par le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
 
 1
 
 510.301.1
 
-Organisation et administration
-
-Chapitre 2: Cas particuliers
+Chapitre 2
 Art. 3
 
+Organisation et administration
+
+Cas particuliers
 Frais d’inhumation
 (art. 58 OAA)
 
@@ -92,7 +94,9 @@ la couronne ou les fleurs;
 
 b.
 
-les avis mortuaires de la troupe dans les quotidiens, conformément aux usages locaux: en règle générale pas plus de trois et six au plus dans les cas exceptionnels dûment motivés;
+les avis mortuaires de la troupe dans les quotidiens, conformément aux
+usages locaux: en règle générale pas plus de trois et six au plus dans les cas
+exceptionnels dûment motivés;
 
 c.
 
@@ -110,7 +114,10 @@ pas aumôniers militaires, ainsi que les organistes et les sacristains sont inde
 selon l’usage local, sur les fonds de la caisse de service. Ils ont en outre droit au
 remboursement des frais de transport (billet de première classe).
 
-Chapitre 3: Subsistance en nature
+Chapitre 3
+
+Subsistance en nature
+
 Art. 56
 
 Indemnité de service de table
@@ -122,18 +129,11 @@ officier ou sous-officier supérieur.
 Art. 6
 
 Subsistance service à des agents de la Confédération
-(art. 71, 1er al., let. b, OAA)
+(art. 71, al. 1, let. b, OAA)
 
 Les agents de la Confédération en civil ou en uniforme qui prennent leurs repas avec
 la troupe paient une pension journalière de 30 francs (déjeuner 6 fr., dîner ou souper
 12 fr.). Ils paient 6 francs par subsistance intermédiaire fournie par la troupe.
-Art. 7
-
-Préparation de la subsistance
-(art. 73, let. a, ch. 1, OAA)
-
-1 L’indemnité payée au restaurateur ou au particulier pour la préparation des vivres,
-utilisation de la cuisine et combustible compris, est de:
 
 5
 6
@@ -143,10 +143,18 @@ utilisation de la cuisine et combustible compris, est de:
 Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
 
-Administration de l’armée - O du DMF
+Administration de l’armée - O du DDPS
+
+Art. 7
 
 510.301.1
 
+Préparation de la subsistance
+(art. 73, let. a, ch. 1, OAA)
+
+1 L’indemnité payée au restaurateur ou au particulier pour la préparation des vivres,
+
+utilisation de la cuisine et combustible compris, est de:
 Fr.
 
 a.
@@ -156,24 +164,25 @@ b.
 par personne et jour du subsistance
 (mais au maximum 20 personnes):
 (déjeuner Fr. 1.20, dîner ou souper chacun Fr. 2.40)
-
-6.–0
-
 dès 21 personnes par jour au maximum:
 (déjeuner Fr. 24.–, dîner ou souper chacun Fr. 48.–)
 
-120.– 7
+6.–
+
+120.–.7
 
 2 Dans des cas particuliers, l’Office fédéral des exploitations des Forces terrestres
 
 peut augmenter le taux de ces indemnités dans de justes proportions.
 
-Chapitre 4: Logement
-Section 1: Cantonnements
+Chapitre 4
+Section 1
 Art. 8
 
+Logement
+Cantonnements
 Droit à la paille
-(art. 42, 2e al., AFAA8)
+(art. 42, al. 2, AFAA8)
 
 1 La troupe a droit aux quantités de paille suivantes:
 
@@ -189,13 +198,13 @@ b.
 
 personne et par période de cinq nuits ou fraction d’une telle période peut en outre
 être accordé. La paille peut être renouvelée au plus tôt après 20 nuits si le stationnement ne change pas. La ration est alors de nouveau de 8 kg.
-3 Les droits mentionnés au 1er et au 2e alinéas s’appliquent également aux paillasses.
-Si la troupe reste au même endroit pendant un mois, ce droit est de 12 kg au maximum.
+3 Les droits mentionnés à l’al. 1 et à l’al. 2 s’appliquent également aux paillasses. Si
 
+la troupe reste au même endroit pendant un mois, ce droit est de 12 kg au maximum.
 Art. 9
 
 Mise en compte
-(art. 42, 2e al., AFAA)
+(art. 42, al. 2, AFAA)
 
 La paille est facturée comme suit:
 
@@ -204,39 +213,41 @@ La paille est facturée comme suit:
 
 a.
 
-en cas de logement en caserne: 100 pour cent de la paille à la charge de la
-Confédération;
+en cas de logement en caserne: 100 % de la paille à la charge de la Confédération;
 
 b.
 
-en cas de logement en cantonnement: 50 pour cent de la paille à la charge de
-la Confédération et 50 pour cent à la charge de la commune. Après utilisation, la paille reste la propriété de la commune.
+en cas de logement en cantonnement: 50 % de la paille à la charge de la
+Confédération et 50 % à la charge de la commune. Après utilisation, la paille
+reste la propriété de la commune.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 22 nov. 2000, en vigueur depuis le 1er
-janv. 2001 (RO 2000 2978).
+Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2978).
 RS 510.30
 
 3
 
 510.301.1
 
-Organisation et administration
-
-Section 2: Bivouacs
+Section 2
 Art. 10
 
+Organisation et administration
+
+Bivouacs
 Droit à la paille pour les bivouacs
-(art. 42, 2e al., AFAA)
+(art. 42, al. 2, AFAA)
 
 1 Au bivouac, la troupe dispose normalement de la même quantité de paille qu’au
 cantonnement.
-2 La paille est à 100 pour cent à la charge de la Confédération; après usage, la troupe
+2 La paille est à 100 % à la charge de la Confédération; après usage, la troupe la
 
-la vend au meilleur prix possible. La recette est comptabilisée dans la caisse de service.
+vend au meilleur prix possible. La recette est comptabilisée dans la caisse de service.
 
-Section 3: Cas particuliers
+Section 3
 Art. 11
 
+Cas particuliers
 Recours aux propriétaires de cabanes et de places de tir
 (art. 101 OAA)
 
@@ -258,65 +269,66 @@ Fr.
 a.
 
 Indemnité forfaitaire
-Pour la préparation, la prise en charge et la remise de l’installation, si aucune indemnité horaire selon la lettre b n’est
+Pour la préparation, la prise en charge et la remise de
+l’installation, si aucune indemnité horaire selon la lettre b n’est
 demandée:
 
-50.–
+50.—
 
 b.9 Indemnité horaire
-Pour la surveillance, pendant le tir, d’installations électriques
-de cibles-navette ou de cibles-duel ou encore de cibles à
+Pour la surveillance, pendant le tir, d’installations électriques de
+cibles-navette ou de cibles-duel ou encore de cibles à
 marquage électronique, par heure:
-
-25.–
-
 c.
+
+25.—
+
+Indemnité par coup
+Pour l’utilisation de l’installation de tir, des cibles et du matériel
+de marquage, collage de nouvelles cibles, colle, ronds de papier,
+courant électrique, etc. compris:
 
 9
 
 4
 
-Indemnité par coup
-Pour l’utilisation de l’installation de tir, des cibles et du matériel de marquage, collage de nouvelles cibles, colle, ronds de
-papier, courant électrique, etc. compris:
-– installations ordinaires (mouvement vertical de la cible),
-par coup:
+Nouvelle teneur selon le ch. I de l’O du DDPS du 21 oct. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2623).
 
-–.12
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 21 oct. 1997, en vigueur depuis le 1er
-janv. 1998 (RO 1997 2623).
-
-Administration de l’armée - O du DMF
+Administration de l’armée - O du DDPS
 
 510.301.1
-
 Fr.
 
+– installations ordinaires (mouvement vertical de la cible),
+par coup:
 – installations électriques de cibles-navette ou de cibles-duel,
 par coup:
 – installations à marquage électronique, par coup:
 
+–.12
 –.20
 –.25
 
 2 Le marquage et la sécurité sont du ressort de la troupe.
 
-Section 4:10 ...
+Section 410 ...
 Art. 13
 
-Chapitre 5: Voyages et transports
+Chapitre 5
 Art. 14
 
+Voyages et transports
 Prix des billets pour les parcours à l’étranger
-(art. 117, 2e al., OAA)
+(art. 117, al. 2, OAA)
 
 Le prix des billets (aller et retour) pour les parcours à l’étranger des militaires qui
 accomplissent un service d’instruction autre que l’école de recrues peuvent être remboursés par l’Office fédéral des exploitations des Forces terrestres jusqu’à concurrence de 800 francs.
 
-Chapitre 6: Service sanitaire
+Chapitre 6
 Art. 15
 
+Service sanitaire
 Indemnité pour inconvénients
 (art. 127 OAA)
 
@@ -346,22 +358,24 @@ Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
 
 510.301.1
 
-Art. 16
+Art. 1611
 
 Organisation et administration
 
-Contribution des invalides
+Contribution des hôtes
 (art. 128 OAA)
 
-La contribution requise par la Confédération pour la subsistance et le logement dans
-les camps pour handicapés est de 13 francs par personne et par jour.
+La Confédération demande une contribution de 18 francs par personne et par jour
+pour la subsistance et le logement dans les camps de l’armée pour handicapés.
 
-Chapitre 7: Animaux de l’armée
-Section 1: Chevaux et mulets
+Chapitre 7
+Section 1
 Art. 17
 
+Animaux de l’armée
+Chevaux et mulets
 Litière
-(art. 42, 2e al., AFAA)
+(art. 42, al. 2, AFAA)
 
 1 La litière est de 4 kg par jour et par cheval ou mulet et de 1 kg par tête de bétail de
 boucherie.
@@ -370,20 +384,21 @@ boucherie.
 Art. 18
 
 Mise en compte
-(42, 2e al., AFAA)
+(42, al. 2, AFAA)
 
-La litière est à 100 pour cent à la charge de la Confédération. La litière grasse restante appartient au bailleur du cantonnement.
+La litière est à 100 % à la charge de la Confédération. La litière grasse restante appartient au bailleur du cantonnement.
 Art. 19
 
 Paille de litière au bivouac
-(art. 42, 2e al., AFAA)
+(art. 42, al. 2, AFAA)
 
 Au bivouac, la paille de litière pour les chevaux et mulets peut, au besoin, être délivrée sur ordre du commandant de troupe. Après usage, la troupe la vend au meilleur
 prix possible. La recette est comptabilisée dans la caisse de service.
 
-Section 2: Chiens militaires
+Section 2
 Art. 20
 
+Chiens militaires
 Indemnité de louage
 (art. 135 OAA)
 
@@ -396,11 +411,16 @@ Subsistance
 La subsistance en nature ou en espèces pour les chiens militaires est de 5 francs par
 chien et par jour.
 
+11
+
 6
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 29 oct. 2001, en vigueur depuis
+le 1er janv. 2002 (RO 2001 2708).
 
 510.301.1
 
-Administration de l’armée - O du DMF
+Administration de l’armée - O du DDPS
 
 Art. 22
 
@@ -411,9 +431,10 @@ L’indemnité annuelle allouée au conducteur de chien par le Groupe de la logi
 de l’Etat-major général, pour les activités hors du service avec un chien militaire, est
 de 200 francs.
 
-Chapitre 8: Véhicules
+Chapitre 8
 Art. 23
 
+Véhicules
 Indemnité kilométrique
 (art. 145 OAA)
 
@@ -485,11 +506,11 @@ Fr.
 
 2 La troupe n’indemnise pas l’utilisation des installations de graissage à haute pression ni des installations de jets de vapeur.
 
-Art. 2511
+Art. 2512
 
-11
+12
 
-Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2978).
+Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2798).
 
 7
 
@@ -497,12 +518,15 @@ Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2978).
 
 Organisation et administration
 
-Chapitre 9: Dispositions finales
+Chapitre 9
+
+Dispositions finales
+
 Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS12 du 15 août 198613 sur l’administration de l’armée est
+L’ordonnance du DDPS13 du 15 août 198614 sur l’administration de l’armée est
 abrogée.
 Art. 27
 
@@ -510,8 +534,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-12
 13
+14
 
 8
 

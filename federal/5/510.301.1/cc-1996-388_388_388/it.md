@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS)"
 short: "OAE-DDPS"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ concernente l’amministrazione dell’esercito
 510.301.1
 
 (OAE-DDPS)
-del 12 dicembre 1995 (Stato 28 dicembre 2000)
+del 12 dicembre 1995 (Stato 20 novembre 2001)
 
-Il Dipartimento federale della difesa, della protezione della popolazione e dello
-sport,
-visto l’articolo 171 dell’ordinanza del 29 novembre 19952 concernente l’amministrazione dell’esercito (OAE);
+Il Dipartimento federale della difesa, della protezione della popolazione e
+dello sport,
+visto l’articolo 171 dell’ordinanza del 29 novembre 19952concernente
+l’amministrazione dell’esercito (OAE);
 con l’approvazione del Dipartimento federale delle finanze,
 ordina:
 
@@ -40,6 +41,7 @@ Indennità per il materiale d’ufficio
 
 La cassa di servizio può versare le seguenti indennità alla cassa dell’unità per il materiale d’ufficio acquistato a spese di quest’ultima:
 Fr.
+
 a.
 
 stati maggiori di battaglione, di gruppo, di gruppo d’esercizio,
@@ -56,12 +58,13 @@ unità e distaccamenti di tutte le armi
 
 RU 1996 388
 1
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
 2
 RS 510.301
 3
-Nuovo testo giusta il n. I dell’O del DDPS del 2 ott. 1996, in vigore dal 1° gen. 1997 (RU
-1996 2756).
+Nuovo testo giusta il n. I dell’O del DDPS del 2 ott. 1996, in vigore dal 1° gen. 1997
+(RU 1996 2756).
 4
 Abrogata dal n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
 
@@ -86,8 +89,9 @@ la corona o i fiori;
 
 b.
 
-gli annunci mortuari della truppa nei quotidiani, secondo l’uso locale: di regola, non più di tre annunci; in casi eccezionali debitamente giustificati, fino
-a sei annunci al massimo;
+gli annunci mortuari della truppa nei quotidiani, secondo l’uso locale: di
+regola, non più di tre annunci; in casi eccezionali debitamente giustificati,
+fino a sei annunci al massimo;
 
 c.
 
@@ -141,6 +145,7 @@ Preparazione delle vivande
 
 te indennità, compreso l’uso della cucina e il combustibile:
 Fr.
+
 a.
 b.
 
@@ -150,9 +155,9 @@ per persona e giorno di sussistenza (fino a 20 persone):
 6.–
 
 tuttavia, a partire da 21 persone, per giorno al massimo:
-(colazione fr. 24.-, pranzo o cena fr. 48.-)
+(colazione fr. 24.–, pranzo o cena fr. 48.–)
 
-120.–7
+120.–.7
 
 2 In casi speciali, l’Ufficio federale delle intendenze delle forze terrestri può aumen-
 
@@ -203,8 +208,8 @@ b.
 
 in accantonamenti: la paglia è addebitata per il 50 per cento alla Confederazione e per il 50 per cento al Comune. Dopo l’uso la paglia rimane di proprietà del Comune.
 
-Nuovo testo giusta il n. I dell’O del DDPS del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2978).
+Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2978).
 RS 510.30
 
 3
@@ -247,53 +252,47 @@ Impianti di tiro
 seguenti:
 a.
 
+Indennità unica
+Per la preparazione, la consegna e la ripresa degli impianti, se non
+viene richiesta un’indennità oraria secondo la lettera b
+
+Fr.
+
 50.—
 
 b.9 Indennità oraria
 Per la sorveglianza durante il tiro in impianti elettrici con bersagli
 scorrevoli o di duello come pure in impianti elettrici, per ora
+c.
 
 25.—
 
-c.
+Indennità per colpo
+Per l’uso degli impianti di tiro, dei bersagli e del materiale per il
+marcatore, compresi l’incollatura di nuovi fogli di bersaglio,
+la colla, i bollini autocollanti, l’elettricità, ecc.:
+– per impianti semplici, per colpo
+– per impianti elettrici con bersagli scorrevoli o di duello,
+per colpo
+– per impianti elettronici, per colpo
 
+–.12
+–.20
+–.25
+
+2 La marcatura e il servizio di sicurezza sono assicurati dalla truppa stessa.
 9
 
 4
-
-Fr.
-
-Indennità unica
-Per la preparazione, la consegna e la ripresa degli impianti, se non
-viene richiesta un’indennità oraria secondo la lettera b
-
-Indennità per colpo
-Per l’uso degli impianti di tiro, dei bersagli e del materiale per il
-marcatore, compresi l’incollatura di nuovi fogli di bersaglio, la
-colla, i bollini autocollanti, l’elettricità, ecc.:
-– per impianti semplici, per colpo
-– per impianti elettrici con bersagli scorrevoli o di duello, per
-colpo
-
-—.12
-—.20
 
 Nuovo testo giusta il n. I dell’O del DDPS del 21 ott. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2623).
 
 Amministrazione dell’esercito − O del DMF
 
-–
-
-per impianti elettronici, per colpo
-
 510.301.1
 
-—.25
-
-2 La marcatura e il servizio di sicurezza sono assicurati dalla truppa stessa.
-
-Sezione 4:10 ...
+Sezione 4:10...
 Art. 13
 
 Capitolo 5: Viaggi e trasporti
@@ -312,8 +311,9 @@ Art. 15
 Indennità per le inconvenienze
 (art. 127 OAE)
 
-1 Per le inconvenienze arrecate dai militari delle truppe sanitarie che prestano servizio negli ospedali civili è pagata, per persona e giorno, un’indennità globale di:
+1 Per le inconvenienze arrecate dai militari delle truppe sanitarie che prestano servi-
 
+zio negli ospedali civili è pagata, per persona e giorno, un’indennità globale di:
 a.
 
 franchi 2 se l’impiego tecnico in occasione di un servizio nell’ambito di un
@@ -329,17 +329,20 @@ uffici, la pulizia dei locali di lavoro, la fornitura, la pulizia e la riparazio
 biancheria d’ospedale e le altre spese accessorie, come pure, di regola, le spese per
 l’assicurazione di responsabilità civile.
 
-Art. 16
+Art. 1611
 
-Contributo degli invalidi
+Contributo degli ospiti
 (art. 128 OAE)
 
-Il contributo da versare alla Confederazione per la sussistenza e l’alloggio in campi
-di invalidi è di 13 franchi per persona e giorno.
+Il contributo da versare alla Confederazione per la sussistenza e l’alloggio nel campo
+dell’esercito per handicappati è di 18 franchi per persona e giorno.
 
 10
+11
 
 Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
+Nuovo testo giusta il n. I dell’O del DDPS del 29 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2708).
 
 5
 
@@ -355,10 +358,11 @@ Paglia da lettiera
 (art. 42 cpv. 2 DAE)
 
 1 La razione giornaliera di paglia da lettiera è di 4 kg per cavallo o mulo e di 1 kg
+
 per ogni animale da macello.
 2 Per il giorno del licenziamento o della macellazione il diritto alla razione di paglia
-
 da lettiera cade.
+
 Art. 18
 
 Conteggio
@@ -425,22 +429,23 @@ Impianti delle autorimesse
 
 1 Per l’utilizzazione degli impianti delle autorimesse private è pagato:
 
-a.
-
-Utilizzazione, una sola volta, del piazzale,
-tubo e acqua compresi
-Supplemento per:
-– uso dell’elevatore (ascensore)
-– utilizzazione della pompa dell’acqua ad
-alta pressione
-
-b.
-
 Moto e
 rimorchi delle
 autovetture
 fuoristrada
 Fr.
+
+a.
+
+Utilizzazione, una sola volta, del piazzale, 2.—
+tubo e acqua compresi
+Supplemento per:
+– uso dell’elevatore (ascensore)
+–
+– utilizzazione della pompa dell’acqua ad –
+alta pressione
+
+b.
 
 Veicoli a
 motore
@@ -454,14 +459,9 @@ di più di 3,5 t
 di peso totale
 Fr.
 
-2.—
-
 4.—
 
 5.—
-
-–
-–
 
 2.50
 2.50
@@ -470,16 +470,16 @@ Fr.
 3.—
 
 2 La truppa non indennizza l’uso di installazioni per lubrificare ad alta pressione e di
-
 apparecchi d’evaporizzazione.
-Art. 2511
+
+Art. 2512
 
 Capitolo 9: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 15 agosto 198612 concernente l’amministrazione
+L’ordinanza del DDPS del 15 agosto 198613 concernente l’amministrazione
 dell’esercito è abrogata.
 Art. 27
 
@@ -487,8 +487,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio l996.
 
-11
 12
+13
 
 Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2978).
 [RU 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
