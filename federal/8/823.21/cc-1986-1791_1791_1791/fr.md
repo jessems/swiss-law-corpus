@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE)"
 short: "OLE"
 lang: "fr"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20021101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ limitant le nombre des étrangers
 823.21
 
 (OLE)
-du 6 octobre 1986 (Etat le 19 novembre 2002)
+du 6 octobre 1986 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 19311
@@ -735,8 +735,8 @@ Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 Abrogé par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-Introduit par le ch. I de l’O du 23 mai 2001 (RO 2001 1472). Abrogé par le ch. I de l'O du
-30 oct. 2002 (RO 2002 3571).
+Introduit par le ch. I de l’O du 23 mai 2001 (RO 2001 1472). Abrogé par le ch. I de l’O
+du 30 oct. 2002 (RO 2002 3571).
 
 Limitation du nombre des étrangers
 
@@ -761,7 +761,7 @@ Nombres maximums dont disposent les cantons
 rée d’un an au plus, dans les limites des nombres maximums fixés dans l’appendice
 2, al. 1, let. a. 59
 2 ... 60
-3 Indépendamment des nombres maximums fixés à l’appendice 2, les cantons peuvent, dans les limites du nombre total fixé selon l' al. 4, accorder des autorisations de
+3 Indépendamment des nombres maximums fixés à l’appendice 2, les cantons peuvent, dans les limites du nombre total fixé selon l’ al. 4, accorder des autorisations de
 séjour, pour une durée de huit mois au maximum par année civile, à des danseuses
 de cabaret qui se produisent dans un spectacle. Le séjour sans activité lucrative en
 Suisse est imputé sur ce délai et ne peut s’élever qu’à un mois au maximum.61
@@ -797,7 +797,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er
 (RO 2002 1769).
 Abrogé par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869). Nouvelle teneur selon le
-ch. I de l'O du 30 oct. 2002 (RO 2002 3571).
+ch. I de l’O du 30 oct. 2002 (RO 2002 3571).
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869). Nouvelle teneur selon
 le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
@@ -1203,13 +1203,11 @@ e.
 
 dispose des moyens financiers nécessaires.
 
-Art. 35
+Art. 3597
 
-Enfants placés ou adoptifs
+Enfants placés
 
-Des autorisations de séjour peuvent être accordées à des enfants placés ou adoptifs si
-les conditions du code civil suisse97 sur le placement des enfants et l’adoption sont
-remplies.
+Des autorisations de séjour peuvent être accordées à des enfants placés si les conditions auxquelles le code civil suisse98 soumet l'accueil de ces enfants sont remplies.
 Art. 36
 
 Autres étrangers sans activité lucrative
@@ -1227,10 +1225,13 @@ pour l’admission d’étrangers sans activité lucrative.
 95
 96
 97
+98
 
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
+Nouvelle teneur selon le ch. II de l'O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4167).
 RS 210
 
 17
@@ -1252,12 +1253,12 @@ Principe
 son conjoint et ses enfants célibataires âgés de moins de 18 ans dont il a la charge.
 2 Les titulaires d’une autorisation de séjour de courte durée, les stagiaires, les étu-
 
-diants et les curistes ne peuvent en général pas faire venir les membres de leur famille. 98
+diants et les curistes ne peuvent en général pas faire venir les membres de leur famille. 99
 Art. 39
 
 Conditions
 
-1 L’étranger peut être autorisé à faire venir sa famille sans délai d’attente lorsque:99
+1 L’étranger peut être autorisé à faire venir sa famille sans délai d’attente lorsque:100
 
 a.
 
@@ -1278,7 +1279,7 @@ si la garde des enfants ayant encore besoin de la présence des parents est assu
 
 2 Une habitation est convenable si elle correspond aux normes applicables aux ressortissants suisses dans la région où l’étranger veut habiter.
 
-Art. 40100
+Art. 40101
 
 Chapitre 5
 Section 1
@@ -1296,13 +1297,12 @@ l’office cantonal de l’emploi décide en la matière.
 2 En cas de doute, l’office cantonal de l’emploi soumet le cas, pour décision, à
 l’OFE.
 
-98
+99
 
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
-99
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1993 (RO 1993 2944).
-100 Abrogé par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944)
+100 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1993 (RO 1993 2944).
+101 Abrogé par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944)
 
 18
 
@@ -1341,7 +1341,7 @@ peuvent, malgré une décision préalable positive, refuser l’autorisation si 
 travail l’exigent.
 5 L’autorité cantonale du marché du travail transmet à l’OFE, pour approbation, les
 décisions préalables relatives aux autorisations de séjour à l’année selon l’art. 14 et
-aux autorisations de séjour de courte durée selon l’art. 20.101
+aux autorisations de séjour de courte durée selon l’art. 20.102
 
 Art. 43
 
@@ -1370,17 +1370,17 @@ de séjour dans un autre canton (art. 8, al. 2, LSEE);
 
 e.
 
-... 102
+... 103
 
-f.103 l’assentiment à l’exercice d’une activité temporaire hors du canton qui lui a
+f.104 l’assentiment à l’exercice d’une activité temporaire hors du canton qui lui a
 délivré l’autorisation pour frontalier.
 
-101
+102
 
 Introduit par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
-102 Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-103 Introduite par le ch. I de l’O du 16 oct. 1991 (RO 1991 2236).
+103 Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
+104 Introduite par le ch. I de l’O du 16 oct. 1991 (RO 1991 2236).
 
 19
 
@@ -1391,7 +1391,7 @@ Marché du travail et possibilités de travail
 2 Les offices cantonaux de l’emploi examinent en principe, pour donner leur avis, les
 mêmes conditions que pour prendre la décision préalable à une autorisation. Pour
 l’exercice d’une activité lucrative hors du canton qui a délivré l’autorisation,
-l’autorité du marché du travail du deuxième canton peut se baser sur la décision préalable du canton qui a délivré l’autorisation.104
+l’autorité du marché du travail du deuxième canton peut se baser sur la décision préalable du canton qui a délivré l’autorisation.105
 3 Les offices cantonaux de l’emploi peuvent donner, d’entente avec l’OFE, en lieu et
 place d’avis sur chaque cas particulier au sens de l’al. 1, une approbation de principe
 pour certaines catégories de personnes et de demandes.
@@ -1409,7 +1409,7 @@ Art. 45
 
 Procédure relative aux décisions de l’OFE
 
-1 et 2 ... 105
+1 et 2 ... 106
 3 Les stagiaires doivent présenter leur demande aux services de l’emploi de leur pays
 d’origine. Ceux-ci la transmettront à l’OFE pour décision. Au demeurant, la procédure est fixée dans les accords bilatéraux.
 
@@ -1430,15 +1430,15 @@ Section 2
 
 Contrôle des autorisations par l’OFE
 
-Art. 47106
-1 L’OFE effectue, conformément à l’ordonnance du 23 novembre 1994107 sur le Re-
+Art. 47107
+1 L’OFE effectue, conformément à l’ordonnance du 23 novembre 1994108 sur le Re-
 
 gistre central des étrangers (RCE), un contrôle automatisé des décisions d’entrée et
 des autorisations de séjour.
-104
 105
 106
 107
+108
 
 20
 
@@ -1451,10 +1451,10 @@ Limitation du nombre des étrangers
 
 823.21
 
-2 Il contrôle notamment l’observation des nombres maximums.108
+2 Il contrôle notamment l’observation des nombres maximums.109
 3 L’assurance d’autorisation de séjour et l’autorisation habilitant à délivrer un visa,
-doivent être établis à l’aide du RCE.109
-4 L’assurance d’autorisation de séjour n’est valable que si elle a été établie sur un papier de sécurité agréé par l’OFE.110
+doivent être établis à l’aide du RCE.110
+4 L’assurance d’autorisation de séjour n’est valable que si elle a été établie sur un papier de sécurité agréé par l’OFE.111
 
 Section 3
 
@@ -1476,16 +1476,15 @@ Art. 49
 
 Offices cantonaux de l’emploi
 
-1 Les autorités cantonales du marché du travail sont compétentes en matière de: 111
+1 Les autorités cantonales du marché du travail sont compétentes en matière de: 112
 
-a.112 décisions imputables sur les nombres maximums du canton touchant les autorisations à l’année (art. 14) et les autorisations de séjour de courte durée
+a.113 décisions imputables sur les nombres maximums du canton touchant les autorisations à l’année (art. 14) et les autorisations de séjour de courte durée
 (art. 20);
-a.bis ... 113
-a.ter ... 114
-b.115 fixation par établissement du nombre maximum de danseuses de cabaret,
+a.bis ... 114
+a.ter ... 115
+b.116 fixation par établissement du nombre maximum de danseuses de cabaret,
 d’entente avec les autorités cantonales de police des étrangers (art. 20, al. 4);
 
-108
 109
 110
 111
@@ -1493,6 +1492,7 @@ d’entente avec les autorités cantonales de police des étrangers (art. 20, al
 113
 114
 115
+116
 
 c.
 
@@ -1541,26 +1541,26 @@ Art. 50
 
 OFE
 
-L’OFE est compétent dans les domaines suivants:116
-a.117 approbation de nombres maximums par établissement de danseuses de cabaret (art. 20, al. 4);
-b.118 décisions en matière d’autorisations imputables sur les nombres maximums
+L’OFE est compétent dans les domaines suivants:117
+a.118 approbation de nombres maximums par établissement de danseuses de cabaret (art. 20, al. 4);
+b.119 décisions en matière d’autorisations imputables sur les nombres maximums
 en faveur des stagiaires (art. 22);
 c.
 
-... 119
+... 120
 
 d.
 
-...120
+...121
 
-e.121 décisions relatives à la prolongation d’autorisations pour stagiaires (art. 22 et
+e.122 décisions relatives à la prolongation d’autorisations pour stagiaires (art. 22 et
 25, al. 5);
-... 122
+... 123
 
 f.
 
-g.123 décisions relatives à la notion d’activité lucrative (art. 41, al. 2);
-h. et i. ... 124
+g.124 décisions relatives à la notion d’activité lucrative (art. 41, al. 2);
+h. et i. ... 125
 
 Section 5
 
@@ -1573,9 +1573,8 @@ Autorités cantonales de police des étrangers
 Les autorités cantonales de police des étrangers sont compétentes en matière d’octroi
 et de prolongation d’autorisations. Elles ne peuvent délivrer des autorisations à des
 étrangers exerçant une activité lucrative qu’au vu de la décision préalable ou de
-l’avis de l’office de l’emploi. Est réservée l’approbation de l’OFE.125
+l’avis de l’office de l’emploi. Est réservée l’approbation de l’OFE.126
 
-116
 117
 118
 119
@@ -1585,6 +1584,7 @@ l’avis de l’office de l’emploi. Est réservée l’approbation de l’OFE.
 123
 124
 125
+126
 
 22
 
@@ -1611,7 +1611,7 @@ Art. 52
 OFE
 
 L’OFE est compétent en matière:
-a.126 d’exceptions aux mesures de limitation du nombre des étrangers selon
+a.127 d’exceptions aux mesures de limitation du nombre des étrangers selon
 l’art. 13, let. b, f, et l;
 b.
 
@@ -1636,20 +1636,20 @@ Art. 53
 donnance.
 2 Le Département fédéral de justice et police est autorité de recours pour les déci-
 
-sions de première instance de l’OFE.127
+sions de première instance de l’OFE.128
 3 La procédure des autorités cantonales est régie par le droit cantonal. La procédure
 
-des autorités fédérales est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative128 et la loi fédérale d’organisation judiciaire du 16 décembre
-1943129.
+des autorités fédérales est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative129 et la loi fédérale d’organisation judiciaire du 16 décembre
+1943130.
 4 L’employeur a également qualité pour recourir.
 
-126
+127
 
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
-127 Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
-128 RS 172.021
-129 RS 173.110
+128 Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
+129 RS 172.021
+130 RS 173.110
 
 23
 
@@ -1684,7 +1684,7 @@ Chapitre 8
 
 Dispositions finales
 
-Art. 56130
+Art. 56131
 
 Surveillance
 
@@ -1695,27 +1695,27 @@ Abrogation et modification du droit en vigueur
 
 1 Sont abrogées:
 
-130
 131
 132
 133
+134
 
 24
 
 1.
 
-l’ordonnance du 26 octobre 1983131 limitant le nombre des étrangers qui
+l’ordonnance du 26 octobre 1983132 limitant le nombre des étrangers qui
 exercent une activité lucrative;
 
 2.
 
-l’ordonnance du Département fédéral de l’économie du 26 octobre 1983132
+l’ordonnance du Département fédéral de l’économie du 26 octobre 1983133
 limitant le nombre des étrangers qui exercent une activité lucrative;
 
 3.
 
 l’ordonnance du Département fédéral de justice et police du 26 octobre
-1983133 limitant le nombre des étrangers;
+1983134 limitant le nombre des étrangers;
 
 Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
 [RO 1983 1446, 1985 1590, 1986 4 ch. I 7]
@@ -1728,12 +1728,12 @@ Limitation du nombre des étrangers
 
 823.21
 
-l’ordonnance du Département fédéral de justice et police du 21 mars 1949134
+l’ordonnance du Département fédéral de justice et police du 21 mars 1949135
 concernant le changement de place des travailleurs étrangers.
 
-5.135 l’arrêté du Conseil fédéral du 17 mai 1949 136 concernant la révocabilité des
+5.136 l’arrêté du Conseil fédéral du 17 mai 1949 137 concernant la révocabilité des
 autorisations de séjour accordées aux travailleurs étrangers.
-2 Le règlement d’exécution du 1er mars 1949137 de la LSEE est modifié comme il
+2 Le règlement d’exécution du 1er mars 1949138 de la LSEE est modifié comme il
 suit:
 
 Suppression d’une expression
@@ -1744,10 +1744,10 @@ Abrogé
 Art. 13, al. 4
 ...
 Art. 18, al. 7, et 24, al. 1 et 2
-Abrogés138
-3 ...139
+Abrogés139
+3 ...140
 
-Art. 58140
+Art. 58141
 
 Dispositions transitoires
 
@@ -1761,19 +1761,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 1986.
 
-134
 135
 136
 137
+138
 
 [RO 1972 204, 1984 ch. I 4]
 Introduit par le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
 [RO 1949 456]
 RS 142.201. Les modifications mentionnées ci-dessous ont été insérées dans ledit
 règlement.
-138 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
-139 Abrogé par le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
-140 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+139 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
+140 Abrogé par le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
+141 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 
 25
@@ -1782,7 +1782,7 @@ règlement.
 
 Marché du travail et possibilités de travail
 
-Appendice 1141
+Appendice 1142
 (art. 14 et 15)
 
 1 Les nombres maximums des autorisations à l’année initiales permettant d’exercer
@@ -1853,12 +1853,12 @@ Nombres maximums pour la Confédération: 2000
 
 2 Les nombres maximums sont valables du 1er novembre 2002 au 31 octobre 2003.
 3 S’ils ne sont pas encore épuisés, les nombres maximums libérés conformément à la
-modification du 22 mai 2002142 de l’ordonnance du Conseil fédéral, peuvent encore
+modification du 22 mai 2002143 de l’ordonnance du Conseil fédéral, peuvent encore
 être utilisés. Ils seront imputés sur les nombres maximums de la Confédération (al. 1,
 let. b).
 
-141
 142
+143
 
 26
 
@@ -1869,7 +1869,7 @@ RO 2002 1778
 
 Limitation du nombre des étrangers
 
-Appendice 2143
+Appendice 2144
 (art. 20 et 21)
 
 1 Les nombres maximums des autorisations pour des séjours de courte durée sont
@@ -1940,12 +1940,12 @@ Les nombres maximums pour la Confédération: 2500
 
 2 Les nombres maximums sont valables du 1er novembre 2002 au 31 octobre 2003.
 3 S’ils ne sont pas encore épuisés, les nombres maximums libérés conformément à la
-modification du 22 mai 2002144 de l’ordonnance du Conseil fédéral, peuvent encore
+modification du 22 mai 2002145 de l’ordonnance du Conseil fédéral, peuvent encore
 être utilisés. Ils seront imputés sur les nombres maximums de la Confédération (al. 1,
 let. b).
 
-143
 144
+145
 
 Nouvelle teneur selon le ch. II de l’O du 30 oct. 2002 (RO 2002 3571).
 RO 2002 1778
@@ -1956,10 +1956,10 @@ RO 2002 1778
 
 Marché du travail et possibilités de travail
 
-Appendice 3145
+Appendice 3146
 (art. 20 et 21)
 
-145
+146
 
 28
 
