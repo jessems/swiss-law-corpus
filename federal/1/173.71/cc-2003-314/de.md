@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/314"
 title: "Bundesgesetz vom 4. Oktober 2002 über das Bundesstrafgericht (Strafgerichtsgesetz, SGG)"
 short: "SGG"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20031201-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -209,10 +209,9 @@ Art. 12
 Beschäftigungsgrad und Rechtsstellung
 
 1 Die Richter und Richterinnen üben ihr Amt mit Voll- oder Teilpensum aus.
-2 Das Gericht kann in begründeten Fällen eine Veränderung des Beschäftigungs-
+2 Das Gericht kann in begründeten Fällen eine Veränderung des Beschäftigungsgra-
 
-grades während der Amtsdauer bewilligen, wenn die Summe der Stellenprozente
-insgesamt nicht verändert wird.
+des während der Amtsdauer bewilligen, wenn die Summe der Stellenprozente insgesamt nicht verändert wird.
 3 Die
 
 Bundesversammlung regelt das Arbeitsverhältnis und die Besoldung der
@@ -644,10 +643,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 1. Bundesgesetz vom 21. März 199719 über Massnahmen zur Wahrung
 der inneren Sicherheit
 Art. 13 Abs. 4
-4 Anstände innerhalb der Bundesverwaltung entscheidet das zuständige Departement
-
-oder der Bundesrat, Anstände zwischen Organen des Bundes und der Kantone die
-Beschwerdekammer des Bundesstrafgerichts.
+...
 
 2. Archivierungsgesetz vom 26. Juni 199820
 Art. 1 Abs. 1 Bst. d
@@ -667,7 +663,7 @@ Betrifft nur den französischen und den italienischen Text.
 20
 21
 
-SR 120
+SR 120. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 152.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 [BS I 152, AS 1962 773 Art. 60 Abs. 2, 1977 2249 I 121, 1987 226, 2000 273 Anhang
 Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]
@@ -718,9 +714,6 @@ Strafgerichtsgesetz
 
 7. Bundesrechtspflegegesetz vom 16. Dezember 194325
 Art. 12 Abs. 1 Bst. d, f und g sowie Abs. 2
-1 Das Bundesgericht bestellt aus seiner Mitte für die Dauer von zwei Kalenderjahren
-
-folgende Abteilungen:
 d.
 
 Aufgehoben
@@ -729,39 +722,33 @@ f.
 
 Aufgehoben
 
-g.
-
-den Kassationshof in Strafsachen zur Beurteilung der Nichtigkeitsbeschwerden gegen Entscheide kantonaler Straf- und Überweisungsbehörden und
-Entscheide der Strafkammer des Bundesstrafgerichts.
-
 2 Aufgehoben
 
 Art. 13 Abs. 4
 Aufgehoben
 Art. 22 Abs. 1 Einleitungssatz
-1 Ein Mitglied oder nebenamtlicher Richter des Bundesgerichts darf sein Amt nicht
-
-ausüben: ...
+...
 Art. 23 Einleitungssatz
-Ein Mitglied oder nebenamtlicher Richter des Bundesgerichts kann von den Parteien
-abgelehnt werden oder selbst seinen Ausstand verlangen: ...
+...
 Art. 26 Abs. 1
-1 Ist ein Ausstandsgrund (Art. 22 und 23) streitig, so entscheidet darüber die Ge-
-
-richtsabteilung unter Ausschluss der betroffenen Richter.
+...
 Art. 27
 Aufgehoben
 
 8. Strafgesetzbuch26
 Art. 340 Ziff. 3
-3. Die in besonderen Bundesgesetzen enthaltenen Vorschriften über
-die Zuständigkeit des Bundesstrafgerichts bleiben vorbehalten.
-
+...
+Art. 351
+...
+Art. 357
+...
+Art. 372 Ziff. 1 3. Lemma
+...
 25
 26
 
-SR 173.110
-SR 311.0
+SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 13
 
@@ -769,70 +756,15 @@ SR 311.0
 
 Eidgenössische richterliche Behörden
 
-Art. 351
-Streitiger
-Gerichtsstand
-
-Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so
-bezeichnet das Bundesstrafgericht den Kanton, der zur Verfolgung
-und Beurteilung berechtigt und verpflichtet ist.
-Art. 357
-
-Anstände
-zwischen
-Kantonen
-
-Anstände in der Rechtshilfe zwischen Bund und Kantonen oder zwischen Kantonen entscheidet das Bundesstrafgericht. Bis dieser Entscheid erfolgt, sind angeordnete Sicherheitsmassregeln aufrechtzuerhalten.
-Art. 372 Ziff. 1 3. Lemma
-Bestehen zwischen Kantonen Anstände über die Zuständigkeit, so
-entscheidet das Bundesstrafgericht.
 Art. 381 Abs. 2
-2 In
-
-den von der Strafkammer des Bundesstrafgerichts beurteilten
-Fällen verfügt darüber der Bund.
+...
 Art. 394 Bst. a
-
-Das Recht auf Begnadigung mit Bezug auf Urteile, die auf Grund
-dieses oder eines anderen Bundesgesetzes ergangen sind, wird ausgeübt:
-a.
-
-in den Fällen, in denen die Strafkammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt
-hat, durch die Bundesversammlung;
+...
 
 9. Bundesgesetz vom 15. Juni 193427 über die Bundesstrafrechtspflege
 Ersatz von Ausdrücken
-1 Der Begriff «Anklagekammer» wird in folgenden Artikeln durch «Beschwerdekammer» ersetzt: Art. 27 Abs. 5, 51 Abs. 1 und 2, 52 Abs. 2, 54 Abs. 2, 69 Abs. 3,
-73 Abs. 2, 102ter, 105bis Abs. 2, 109, 110 Abs. 1, 111, 112, 119 Abs. 3, 124, 218,
-241 Abs. 2.
-2 Der
-
-Begriff «Anklagekammer des Bundesgerichts» wird in folgenden Artikeln
-durch «Beschwerdekammer des Bundesstrafgerichts» ersetzt: Art. 17 Abs. 1, 18
-Abs. 4, 100 Abs. 5, 252 Abs. 3, 254 Abs. 2, 260, 262 Abs. 3, 263 Abs. 3.
-
-27
-
-14
-
-SR 312.0
-
-Strafgerichtsgesetz
-
-173.71
-
-3 Der Begriff «Bundesstrafgericht» wird in folgenden Artikeln durch «Strafkammer»
-
-ersetzt: Art. 140 Abs. 1, 141, 148 Abs. 3, 331 Abs. 2.
+...
 Art. 1 Abs. 1 Ziff. 1 und 3–6
-1 Die
-
-Strafrechtspflege des Bundes wird durch folgende eidgenössische Strafgerichtsbehörden ausgeübt:
-1.
-
-das Bundesstrafgericht, bestehend aus Strafkammern und Beschwerdekammern, deren Zuständigkeiten im Strafgerichtsgesetz vom 4. Oktober 200228
-geregelt sind;
-
 3.
 
 Aufgehoben
@@ -840,10 +772,6 @@ Aufgehoben
 4.
 
 Aufgehoben
-
-5.
-
-den Kassationshof des Bundesgerichts zur Beurteilung von Nichtigkeitsbeschwerden.
 
 6.
 
@@ -854,332 +782,99 @@ Aufgehoben
 Art. 7–11
 Aufgehoben
 Art. 12
-Der Kassationshof entscheidet unter Mitwirkung von fünf Richtern über Nichtigkeitsbeschwerden gegen in Bundesstrafsachen erlassene Urteile kantonaler Strafgerichte, Straferkenntnisse kantonaler Verwaltungsbehörden, Einstellungsbeschlüsse
-kantonaler Überweisungsbehörden und Entscheide der Strafkammer des Bundesstrafgerichts. Vorbehalten bleibt Artikel 275bis.
+...
 Ziff. III (Art. 13)
 Aufgehoben
 Art. 18 Abs. 3 zweiter Satz
 Aufgehoben
-
-28
-
-SR 173.71
-
-15
-
-173.71
-
-Eidgenössische richterliche Behörden
-
 Art. 18bis
-1 In einfachen Fällen kann der Bundesanwalt den kantonalen Behörden auch eine
+...
 
-Bundesstrafsache nach den Artikeln 340 Ziffer 2 oder 340bis des Strafgesetzbuches29
-zur Untersuchung und Beurteilung übertragen.
-2 Artikel 18 Absätze 2 und 4 gilt sinngemäss.
+27
 
-Art. 27 Abs. 6
-6 Im Übrigen sind für die Rechtshilfe die Artikel 352–358 des Strafgesetzbuches30
+14
 
-anwendbar.
-Art. 38 Abs. 1
-1 Die Entschädigung des amtlichen Verteidigers wird durch das Gericht, im Falle der
-
-Einstellung des Verfahrens durch den Bundesanwalt (Art. 106, 121), festgesetzt.
-Gliederungstitel vor Art. 99
-Betrifft nur den französischen und den italienischen Text.
-Art. 99
-1 Für die Ausschliessung und Ablehnung von Gerichtspersonen sowie für die Fristen
-
-und für die Wiedereinsetzung gegen die Folgen einer Fristversäumnis gelten die
-Bestimmungen des Bundesrechtspflegegesetzes vom 16. Dezember 194331.
-2 Betrifft nur den französischen und den italienischen Text.
-3 Für die Ausschliessung und Ablehnung des Bundesanwalts sowie der eidgenössi-
-
-schen Untersuchungsrichter und ihrer Gerichtsschreiber gelten die Artikel 22
-Absatz 1, 23–25 und 26 Absatz 2 des Bundesrechtspflegegesetzes vom
-16. Dezember 1943 sinngemäss. Über streitige Ausstandsbegehren entscheidet die
-Beschwerdekammer des Bundesstrafgerichts.
-Art. 102 Abs. 2
-2 Der Bundesanwalt entscheidet über die Anträge. Artikel 18 Absätze 1 und 2 sowie
-
-Artikel 18bis Absatz 1 bleiben vorbehalten.
-Art. 106 Abs. 1bis
-1bis Ebenso benachrichtigt er den Geschädigten und das Opfer im Sinne von Artikel 2 des Opferhilfegesetzes vom 4. Oktober 199132. Diese können die Einstellung
-der Ermittlungen innert zehn Tagen mit Beschwerde bei der Beschwerdekammer des
-Bundesstrafgerichts anfechten.
-29
-30
-31
-32
-
-16
-
-SR 311.0
-SR 311.0
-SR 173.110
-SR 312.5
+SR 312.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Strafgerichtsgesetz
 
 173.71
 
+Art. 27 Abs. 6
+...
+Art. 38 Abs. 1
+...
+Gliederungstitel vor Art. 99
+Betrifft nur den französischen und den italienischen Text.
+Art. 99
+...
+Art. 102 Abs. 2
+...
+Art. 106 Abs. 1bis
+...
 Gliederungstitel vor Art. 120
-
-III. Einstellung und Anklageerhebung
+...
 Art. 120
-1 Der Bundesanwalt kann im Laufe oder nach Schluss der Voruntersuchung die
-
-Einstellung des Verfahrens verfügen.
-2 Die Einstellungsverfügung ist kurz zu begründen.
-3 Sie ist mitzuteilen:
-
-1.
-
-dem Beschuldigten;
-
-2.
-
-dem Geschädigten;
-
-3.
-
-dem Opfer im Sinne von Artikel 2 des Opferhilfegesetzes vom 4. Oktober
-199133;
-
-4.
-
-dem Untersuchungsrichter;
-
-5.
-
-der Beschwerdekammer.
-
-4 Der Geschädigte und das Opfer, unabhängig davon, ob es Zivilansprüche geltend
-
-macht, können gegen die Einstellung des Verfahrens innert zehn Tagen bei der
-Beschwerdekammer Beschwerde führen.
+...
 Art. 120bis
-1 Bei Einstellung der Voruntersuchung ist der Bundesanwalt zur Einziehung von
-
-Gegenständen und Vermögenswerten zuständig. Er eröffnet seine Verfügung mit
-einer kurzen Begründung dem Betroffenen schriftlich.
-2 Gegen die Einziehungsverfügung kann innert zehn Tagen bei der Beschwerde-
-
-kammer Beschwerde erhoben werden.
+...
 Art. 121 zweiter Satz
-... Der Bundesanwalt kann sie ganz oder teilweise dem Beschuldigten auferlegen,
-wenn dieser die Einleitung der Untersuchung durch schuldhaftes Benehmen verursacht oder das Verfahren durch trölerisches Verhalten wesentlich erschwert hat.
+...
 Art. 122 Abs. 3
-3 Der Bundesanwalt legt die Akten mit seinem Antrag der Beschwerdekammer zur
-
-Entscheidung vor. Die beteiligten Personen erhalten Gelegenheit zur Vernehmlassung.
+...
 Gliederungstitel vor Art. 125
 Aufgehoben
-33
 
-SR 312.5
-
-17
+15
 
 173.71
-
-Eidgenössische richterliche Behörden
-
 Art. 126
-1 Die Anklageschrift bezeichnet:
-
-1.
-
-den Angeklagten;
-
-2.
-
-das strafbare Verhalten, dessen er beschuldigt wird, nach seinen tatsächlichen und gesetzlichen Merkmalen;
-
-3.
-
-die Bestimmungen des Strafgesetzes, die anzuwenden sind;
-
-4.
-
-die Beweismittel für die Hauptverhandlung;
-
-5.
-
-die Besetzung der Strafkammer (Art. 27 des Strafgerichtsgesetzes vom
-4. Oktober 200234).
-
-2 Sie enthält keine weitere Begründung.
-
+...
 Art. 127
-1 Der Bundesanwalt stellt die Anklageschrift zu:
-
-1.
-
-jedem Angeklagten und Verteidiger;
-
-2.
-
-dem Geschädigten;
-
-3.
-
-dem Opfer im Sinne von Artikel 2 des Opferhilfegesetzes vom 4. Oktober
-199135;
-
-4.
-
-der Strafkammer zusammen mit den Akten;
-
-5.
-
-dem Untersuchungsrichter;
-
-2 Gegen die Anklageerhebung besteht kein Rechtsmittel.
-
+...
 Art. 128–134
 Aufgehoben
 Art. 135
 Aufgehoben
 Art. 136
-1 Hat der Angeklagte noch keinen Verteidiger, so weist der Präsident der Strafkam-
-
-mer ihn auf sein Recht hin, einen solchen beizuziehen.
-2 Macht
-
-der Angeklagte von diesem Recht innert der angesetzten Frist keinen
-Gebrauch, so ernennt der Präsident der Strafkammer einen amtlichen Verteidiger.
+...
 Art. 162
 Aufgehoben
-34
-35
-
-18
-
-SR 173.71
-SR 312.5
-
-Strafgerichtsgesetz
-
-173.71
-
 Art. 169 Abs. 2
-2 Es berücksichtigt die während des Vorverfahrens und in der Hauptverhandlung
-
-gemachten Feststellungen.
+...
 Art. 181
-1 Das Protokoll der Hauptverhandlung gibt an:
-
-1.
-
-Ort und Zeit der Verhandlung;
-
-2.
-
-die Namen der Richter, des Vertreters der Bundesanwaltschaft, des Gerichtsschreibers, des Angeklagten und seines Verteidigers, des Geschädigten und
-seines Rechtsbeistandes oder Vertreters sowie das in der Anklage bezeichnete Vergehen;
-
-3.
-
-eine Zusammenfassung der Aussagen der angehörten Personen und der
-wesentlichen Fragen des Präsidenten, den Gang der Verhandlung und die
-Beobachtung der Formen, die Anträge der Parteien, die darüber gefällten
-Entscheide und den Urteilsspruch.
-
-2 Der Präsident kann von Amtes wegen oder auf Antrag einer Partei anordnen, dass
-
-eine Erklärung vollständig protokolliert wird, wenn ihrem Wortlaut eine besondere
-Bedeutung zukommt.
+...
 Art. 212 Abs. 1
-1 Wird
-
-das Strafurteil infolge Revision oder Beschwerde an das Bundesgericht
-aufgehoben, so fällt auch der Entscheid über den privatrechtlichen Anspruch dahin.
+...
 Art. 213
-Der Untersuchungsrichter und der Präsident der Strafkammer können dem Geschädigten unter den Voraussetzungen von Artikel 152 des Bundesrechtspflegegesetzes
-vom 16. Dezember 194336 die unentgeltliche Rechtspflege bewilligen.
-
+...
 Art. 216
-Die Beschwerde ist dem Bundesstrafgericht schriftlich einzureichen. Ein Verhafteter
-kann sie der Gefängnisleitung übergeben; diese ist verpflichtet, sie sofort dem Bundesstrafgericht zukommen zu lassen.
+...
 Art. 219 Abs. 1 und 2
-1 Erweist sich die Beschwerde nicht sofort als unzulässig oder unbegründet, so teilt
+...
 
-der Präsident der Beschwerdekammer oder der von ihm bezeichnete Richter sie dem
-Untersuchungsrichter zur Äusserung innert bestimmter Frist mit. Nach Ablauf der
-Frist fällt die Beschwerdekammer den Entscheid.
-
-36
-
-SR 173.110
-
-19
-
-173.71
+16
 
 Eidgenössische richterliche Behörden
 
-2 Wird die Beschwerde begründet erklärt, so trifft die Beschwerdekammer die erfor-
-
-derlichen Anordnungen.
-Ziff. II (Art. 220–228)
-Aufgehoben
-Art. 229 Einleitungssatz und Ziff. 4
-Um Revision eines rechtskräftigen Urteils der Strafkammer des Bundesstrafgerichts
-kann nachgesucht werden:
-4.
-
-wenn der Europäische Gerichtshof für Menschenrechte in einem endgültigen
-Urteil festgestellt hat, dass die Konvention vom 4. November 195037 zum
-Schutze der Menschenrechte und Grundfreiheiten oder die Protokolle dazu
-verletzt worden sind, sofern eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen, und die Revision notwendig ist, um die
-Verletzung zu beseitigen; in diesem Fall muss das Revisionsgesuch innert
-90 Tagen, seit das Urteil des Gerichtshofs für Menschenrechte nach Artikel 44 der Konvention endgültig ist, eingereicht werden.
-
-Art. 232 Abs. 1 und 3
-1 Das Revisionsgesuch ist dem Bundesstrafgericht schriftlich einzureichen.
-3 Das Gesuch hemmt den Vollzug des Urteils nur, wenn die Strafkammer es verfügt.
-
-Art. 233
-Entspricht das Gesuch den gesetzlichen Vorschriften, so stellt die Strafkammer des
-Bundesstrafgerichts es den anderen Parteien zu und bestimmt ihnen eine Frist zur
-Einreichung schriftlicher Erklärungen.
-Art. 234
-Die Strafkammer ordnet eine Beweisaufnahme an, wenn es erforderlich ist. Sie kann
-ein Mitglied der Kammer damit betrauen oder kantonale Behörden darum ersuchen.
-Die Strafkammer gibt den Parteien Gelegenheit, der Beweisaufnahme beizuwohnen.
-Art. 236
-Ist das Revisionsgesuch begründet, so hebt die Strafkammer das frühere Urteil auf
-und entscheidet neu.
-
-37
-
-20
-
-SR 0.101
-
 Strafgerichtsgesetz
 
 173.71
 
+Ziff. II (Art. 220–228)
+Aufgehoben
+Art. 229 Einleitungssatz und Ziff. 4
+...
+Art. 232 Abs. 1 und 3
+...
+Art. 233
+...
+Art. 234
+...
+Art. 236
+...
 Art. 239 Abs. 1
-1 Ein Entscheid der Strafkammer des Bundesstrafgerichts ist vollstreckbar, wenn:
-
-1.
-
-die Frist zur Einreichung einer Beschwerde an das Bundesgericht unbenützt
-verstrichen ist;
-
-2.
-
-der Beschwerde an das Bundesgericht von Gesetzes wegen oder auf Anordnung des Bundesgerichts keine aufschiebende Wirkung zukommt;
-
-3.
-
-das Bundesgericht eine gegen den Entscheid eingereichte Beschwerde
-abgewiesen hat oder darauf nicht eingetreten ist.
-
+...
 Art. 244
 Aufgehoben
 Art. 264
@@ -1187,239 +882,126 @@ Aufgehoben
 Ziff. IIIbis (Art. 265bis–265quinquies)
 Aufgehoben
 Gliederungstitel vor Art. 279
-
-Vierter Teil: Anstände betreffend die Zuständigkeit und die
-innerstaatliche Rechtshilfe
+...
 Art. 279
-1 Im Falle von Anständen zwischen Bund und Kantonen oder zwischen Kantonen
+...
 
-betreffend die Zuständigkeit unterbreitet die Strafverfolgungsbehörde, die zuerst mit
-dem Fall befasst war, die Angelegenheit der Beschwerdekammer des Bundesstrafgerichts.
-2 Gegen den Entscheid der kantonalen Strafverfolgungsbehörde oder des Bundes-
-
-anwalts über die Gerichtsbarkeit des Bundes oder des betreffenden Kantons sowie
-wegen Säumnis beim Erlass eines solchen Entscheids kann bei der Beschwerdekammer Beschwerde geführt werden. Die Artikel 214–219 sind sinngemäss anwendbar.
-3 Bei Anständen über die innerstaatliche Rechtshilfe sind die beteiligten Behörden
-
-des Bundes und der Kantone berechtigt, die Beschwerdekammer anzurufen.
-
-21
+17
 
 173.71
 
 Eidgenössische richterliche Behörden
 
-10. Bundesgesetz vom 22. März 197438 über das Verwaltungsstrafrecht
+10. Bundesgesetz vom 22. März 197428 über das Verwaltungsstrafrecht
 Ersatz von Ausdrücken
-1 Der Begriff «Bundesgericht» wird in Art. 22 Abs. 2 ersetzt durch den Begriff
-
-«Bundesstrafgericht».
-2 Der Begriff «Anklagekammer» bzw. «Anklagekammer des Bundesgerichts» wird
-
-in folgenden Artikeln durch den Begriff «Beschwerdekammer» bzw. «Beschwerdekammer des Bundesstrafgerichts» ersetzt: Art. 25 Randtitel und Abs. 1–4, 26
-Abs. 1–3, 27 Abs. 3, 29 Abs. 2, 30 Abs. 5, 33 Abs. 3, 50 Abs. 3, 51 Abs. 6, 88 Abs.
-4, 96 Abs. 1, 98 Abs. 2, 100 Abs. 4 und 102 Abs. 3.
+...
 3 Betrifft nur den französischen und den italienischen Text.
 
 Art. 41 Abs. 2
-2 Auf die Vernehmung und die Entschädigung der Zeugen sind die
-
-Artikel 74–85 des Bundesgesetzes vom 15. Juni 193439 über die
-Bundesstrafrechtspflege und Artikel 48 des Bundesgesetzes vom
-4. Dezember 194740 über den Bundeszivilprozess sinngemäss anwendbar; verweigert ein Zeuge ohne gesetzlichen Grund die Aussage,
-zu der er unter Hinweis auf Artikel 292 des Strafgesetzbuches41 und
-dessen Strafdrohung aufgefordert worden ist, so ist er wegen Ungehorsams gegen diese Verfügung an den Strafrichter zu überweisen.
+...
 Art. 43 Abs. 2
-2 Dem Beschuldigten ist Gelegenheit zu geben, sich zur Wahl und zu
-
-den vorzulegenden Fragen zu äussern. Im Übrigen gelten für die
-Ernennung der Sachverständigen sowie für ihre Rechte und Pflichten
-die Artikel 92–96 des Bundesgesetzes vom 15. Juni 193442 über die
-Bundesstrafrechtspflege und Artikel 61 des Bundesgesetzes vom
-4. Dezember 194743 über den Bundeszivilprozess sinngemäss.
+...
 Art. 83 Abs. 2
 Aufgehoben
+Art. 93 Abs. 2
+...
 
-38
-39
-40
-41
-42
-43
+11. Militärstrafgesetz vom 13. Juni 192729
+Art. 223 Abs. 1 und 2
+...
+Art. 232b Bst. b
+...
 
-22
+12. Militärstrafprozess vom 23. März 197930
+Art. 21
+...
+Art. 136 Abs. 2
+...
 
-SR 313.0
-SR 312.0
-SR 273
-SR 311.0
-SR 312.0
-SR 273
+28
+29
+30
 
-173.71
+18
+
+SR 313.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 321.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 322.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Strafgerichtsgesetz
 
-Art. 93 Abs. 2
-2 Lehnt
-
-die beteiligte Verwaltung einen nach Artikel 59 Ziffer 1
-Absatz 2 des Strafgesetzbuches44 beanspruchten Anteil am Verwertungserlös eines eingezogenen Gegenstandes oder Vermögenswertes
-ab, so erlässt sie eine Verfügung nach dem Bundesgesetz vom
-20. Dezember 196845 über das Verwaltungsverfahren.
-
-11. Militärstrafgesetz vom 13. Juni 192746
-Art. 223 Abs. 1 und 2
-1 Anstände über die Zuständigkeit der militärischen und der zivilen
-
-Gerichtsbarkeit werden vom Bundesstrafgericht endgültig entschieden.
-2 Das Bundesstrafgericht hebt Verfahren oder Urteile auf, die einen
-
-Übergriff der zivilen in die militärische Gerichtsbarkeit oder der
-militärischen in die zivile Gerichtsbarkeit enthalten. Es trifft nötigenfalls vorsorgliche Massnahmen.
-Art. 232b Bst. b
-Bei Urteilen nach dem Militärstrafgesetz wird das Recht der Begnadigung ausgeübt:
-b.
-
-wenn das Bundesstrafgericht geurteilt hat, von der Bundesversammlung;
-
-12. Militärstrafprozess vom 23. März 197947
-Art. 21
-
-Streitigkeiten
-
-Streitigkeiten wegen Verweigerung der Rechtshilfe entscheidet das Bundesstrafgericht.
-Art. 136 Abs. 2
-2 Das Gericht lehnt von Amtes wegen seine Zuständigkeit ab, wenn der Straffall
-
-nicht der Militärgerichtsbarkeit unterliegt. Die nach Artikel 223 des Militärstrafgesetzes vom 13. Juni 192748 vom Bundesstrafgericht getroffenen Entscheidungen
-sind für das Gericht und die Parteien verbindlich.
-44
-45
-46
-47
-48
-
-SR 311.0
-SR 172.021
-SR 321.0
-SR 322.1
-SR 321.0
-
-23
-
 173.71
 
-Eidgenössische richterliche Behörden
-
-13. Rechtshilfegesetz vom 20. März 198149
+13. Rechtshilfegesetz vom 20. März 198131
 Art. 48 Abs. 2
-2 Gegen diese Verfügungen kann innert zehn Tagen ab der schriftlichen Eröffnung
+...
 
-des Auslieferungshaftbefehls Beschwerde bei der Beschwerdekammer des Bundesstrafgerichts geführt werden. Die Artikel 214–219 des Bundesgesetzes vom 15. Juni
-193450 über die Bundesstrafrechtspflege gelten sinngemäss.
-
-14. Bundesgesetz vom 22. Juni 200151 über die Zusammenarbeit
+14. Bundesgesetz vom 22. Juni 200132 über die Zusammenarbeit
 mit dem internationalen Strafgerichtshof
 Art. 19 Abs. 4 erster Satz
-4 Gegen den Überstellungshaftbefehl kann innert zehn Tagen ab der schriftlichen
-
-Eröffnung beim Bundesstrafgericht Beschwerde geführt werden. ...
+...
 Art. 20 Abs. 2 vierter Satz
-2 ... Gegen den Entscheid der Zentralstelle kann innert zehn Tagen ab der schrift-
+...
 
-lichen Eröffnung beim Bundesstrafgericht Beschwerde geführt werden. ...
-
-15. Bundesbeschluss vom 21. Dezember 199552 über die
+15. Bundesbeschluss vom 21. Dezember 199533 über die
 Zusammenarbeit mit den Internationalen Gerichten zur Verfolgung
 von schwerwiegenden Verletzungen des humanitären Völkerrechts
 Art. 12 Abs. 2
-2 Gegen diesen Haftbefehl kann innert zehn Tagen ab dem Zeitpunkt der schrift-
+...
 
-lichen Eröffnung Beschwerde bei der Beschwerdekammer des Bundesstrafgerichts
-geführt werden. Die Artikel 214–219 des Bundesgesetzes vom 15. Juni 193453 über
-die Bundesstrafrechtspflege gelten sinngemäss.
-
-49
-50
-51
-52
-53
-
-24
-
-SR 351.1
-SR 312.0
-SR 351.6
-SR 351.20
-SR 312.0
-
-Strafgerichtsgesetz
-
-173.71
-
-16. Bundesgesetz vom 7. Oktober 199454 über kriminalpolizeiliche
+16. Bundesgesetz vom 7. Oktober 199434 über kriminalpolizeiliche
 Zentralstellen des Bundes
 Art. 4 Abs. 2
-2 Über
+...
 
-Anstände innerhalb der Bundesverwaltung entscheidet die übergeordnete
-Behörde, über Anstände zwischen Organen des Bundes und der Kantone die
-Beschwerdekammer des Bundesstrafgerichts.
-
-17. Seeschifffahrtsgesetz vom 23. September 195355
+17. Seeschifffahrtsgesetz vom 23. September 195335
 Art. 15 Abs. 1
 Betrifft nur den französischen und den italienischen Text.
 
-18. Bundesgesetz vom 6. Oktober 200056 betreffend die Überwachung
-des Post- und Fernmeldeverkehrs
-Art. 7 Abs. 1 Bst. a
-1 Die Überwachung muss folgenden Behörden zur Genehmigung unterbreitet wer-
+31
+32
+33
+34
+35
 
-den:
-a.
-
-von den zivilen Behörden des Bundes: der Präsidentin oder dem Präsidenten
-der Beschwerdekammer des Bundesstrafgerichts;
-
-19. Strahlenschutzgesetz vom 22. März 199157
-Art. 46 Abs. 1
-Betrifft nur den französischen und den italienischen Text.
-
-54
-55
-56
-57
-
-SR 360
+SR 351.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 351.6. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 351.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 360. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 747.30
-SR 780.1
-SR 814.50
 
-25
+19
 
 173.71
 
 Eidgenössische richterliche Behörden
 
-20. Bundesgesetz vom 8. Juni 192358 betreffend die Lotterien und die
+18. Bundesgesetz vom 6. Oktober 200036 betreffend die Überwachung
+des Post- und Fernmeldeverkehrs
+Art. 7 Abs. 1 Bst. a
+...
+
+19. Strahlenschutzgesetz vom 22. März 199137
+Art. 46 Abs. 1
+Betrifft nur den französischen und den italienischen Text.
+
+20. Bundesgesetz vom 8. Juni 192338 betreffend die Lotterien und die
 gewerbsmässigen Wetten
 Art. 51
-V. Streitiger
-Gerichtsstand
+...
 
-Ist der Gerichtsstand unter den Behörden mehrerer Kantone streitig, so
-entscheidet die Beschwerdekammer des Bundesstrafgerichts sowohl
-über die Berechtigung als auch über die Pflicht zur Strafverfolgung.
-
-21. Kautionsgesetz vom 4. Februar 191959
+21. Kautionsgesetz vom 4. Februar 191939
 Art. 20 Abs. 1
-Betrifft nur den französischen und den italienischen Text
+Betrifft nur den französischen und den italienischen Text.
 
-58
-59
+36
+37
+38
+39
 
-26
+20
 
-SR 935.51
-SR 961.02
+SR 780.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 814.50
+SR 935.51. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 961.02. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
