@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040401-fr-pdf-a.pdf"
+version: "2004-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20040428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20040428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -2478,7 +2478,8 @@ Art. 3
 (1) Les végétaux, produits végétaux et autres objets ne figurant pas explicitement
 dans l’appendice 1 visé à l’article premier et n’étant pas soumis à des mesures
 phytosanitaires dans aucune des deux Parties peuvent être échangés entre les deux
-Parties sans contrôle en relation avec des mesures phytosanitaires (contrôles documentaires, contrôles d’identité, contrôles phytosanitaires).
+Parties sans contrôle en relation avec des mesures phytosanitaires (contrôles
+documentaires, contrôles d’identité, contrôles phytosanitaires).
 
 30
 
@@ -18381,8 +18382,7 @@ sont réservées exclusivement aux boissons spiritueuses et boissons aromatisée
 intellectuelle qui touchent au commerce, figurant à l’annexe 1C de l’Accord instituant l’Organisation mondiale du commerce44 (ci-après dénommé accord ADPIC),
 les Parties prennent toutes les mesures nécessaires, conformément à la présente
 annexe, pour assurer la protection réciproque des dénominations visées à l’art. 4 et
-utilisées pour désigner des boissons spiritueuses ou des boissons aromatisées
-originaires du territoire des Parties. Chaque Partie fournit aux Parties intéressées les
+utilisées pour désigner des boissons spiritueuses ou des boissons aromatisées originaires du territoire des Parties. Chaque Partie fournit aux Parties intéressées les
 moyens juridiques d’empêcher l’utilisation d’une dénomination pour désigner des
 boissons spiritueuses ou des boissons aromatisées non originaires du lieu désigné
 par ladite dénomination ou du lieu où ladite dénomination est utilisée traditionnellement.
@@ -19317,7 +19317,8 @@ Qualiservice
 Kapellenstrasse 5
 CH-3011 Berne
 
-Nouvelle teneur selon l'art. 1 de la D no 2/2004 du 18 mars 2004 (RO 2004 5235).
+Nouvelle teneur selon l'art. 1 de la D no 2/2004 du Comité du 18 mars 2004
+(RO 2004 5235).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -22066,7 +22067,7 @@ d’application aux mouvements de bovins destinés à pâturer durant l’été 
 320
 
 Nouvelle teneur selon l’art. 1 de la D No 2/2003 du comité du 25 nov. 2003
-(RO 2004 2255). Mise à jour selon la D no 1/2004 du Comité mixte vétérinaire du
+(RO 2004 2255). Mise à jour selon l'annexe 1 de la D no 1/2004 du Comité du
 28 avril 2004 (RO 2004 5239).
 
 Echanges de produits agricoles - Ac. avec la CE
@@ -22670,6 +22671,8 @@ d
 
 e
 
+330
+
 Numéro attribué par l’autorité compétente
 Numéro du certificat sanitaire utilisé pour le mouvement d’entrée dans la zone de pacage.
 Biffer les mentions inutiles.
@@ -22679,15 +22682,13 @@ les identifiants doivent être rayés de la liste initiale et cette dernière do
 vétérinaire officiel.
 A compléter par le vétérinaire officiel.»
 
-IV. Règles spécifiques
-A. Pour les animaux d’abattage destinés à l’abattoir de Bâle, seul un contrôle
-documentaire sera effectué à l’un des points d’entrée sur le territoire suisse. Cette
-330
-
 Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
+IV. Règles spécifiques
+A. Pour les animaux d’abattage destinés à l’abattoir de Bâle, seul un contrôle
+documentaire sera effectué à l’un des points d’entrée sur le territoire suisse. Cette
 règle vaut uniquement pour les animaux originaires du Département du Haut-Rhin
 ou des Landkreise Lörrach, Waldshut, Breisgau-Hochschwarzwald et de la ville de
 Fribourg i.B. Cette disposition pourra être étendue à d’autres abattoirs situés le long
@@ -22722,18 +22723,17 @@ A. Pour les animaux vivants originaires de la Communauté ou de la Suisse, desti
 
 contrôles documentaires.
 
-B. Pour les animaux vivants des pays autres que ceux relevant de la présente annexe,
-qui ont fait l’objet de contrôles prévus par la Directive 91/496/CEE, modifiée en
-dernier lieu par la Directive 96/43/CE du Conseil (JO L 162 du 1.7.1996 p. 1), les
-contrôles suivants sont à effectuer:
-
 331
 
 0.916.026.81
 
-–
-
 Agriculture
+
+B. Pour les animaux vivants des pays autres que ceux relevant de la présente annexe,
+qui ont fait l’objet de contrôles prévus par la Directive 91/496/CEE, modifiée en
+dernier lieu par la Directive 96/43/CE du Conseil (JO L 162 du 1.7.1996 p. 1), les
+contrôles suivants sont à effectuer:
+–
 
 contrôles documentaires.
 
@@ -22752,15 +22752,9 @@ Pour la France:
 – Ferney-Voltaire/Genève
 – Saint-Louis/Bâle
 
-332
-
 route
 air
 air, route;
-
-0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Pour l’Italie:
 – Campocologno
@@ -22823,6 +22817,12 @@ route
 route
 rail.
 
+332
+
+Echanges de produits agricoles - Ac. avec la CE
+
+0.916.026.81
+
 Chapitre 2
 Importations des pays tiers
 I. Législation
@@ -22837,12 +22837,6 @@ II. Modalités d’application
 A. Aux fins de l’application de l’art. 6 de la directive 91/496/CEE, les postes
 d’inspection frontaliers sont les suivants: Bâle-Mulhouse Aéroport, Ferney-Voltaire/Genève Aéroport et Zurich Aéroport. Les modifications ultérieures relèvent du
 Comité mixte vétérinaire.
-333
-
-0.916.026.81
-
-Agriculture
-
 B. La mise en œuvre des contrôles sur place relève du Comité mixte vétérinaire, sur
 la base notamment de l’art. 19 de la directive 91/496/CEE et de l’art. 57 de la loi sur
 les épizooties.
@@ -22858,6 +22852,12 @@ Bâle Aéroport feront l’objet de consultations au sein du Comité mixte vét�
 
 Pour la Suisse, les cas de Genève-Cointrin aéroport et de Bâle-Mulhouse
 aéroport feront l’objet de consultations au sein du Comité mixte vétérinaire.
+
+333
+
+0.916.026.81
+
+Agriculture
 
 I. Assistance mutuelle
 A. Législation
