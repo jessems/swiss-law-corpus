@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordinanza del DFF del 10 dicembre 1992 sulla scadenza e gli interessi nell'imposta federale diretta"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nell’imposta federale diretta
 
 642.124
 
-del 10 dicembre 1992 (Stato 18 dicembre 2001)
+del 10 dicembre 1992 (Stato 17 dicembre 2002)
 
 Il Dipartimento delle finanze,
 visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 19901
@@ -89,8 +89,7 @@ LIFD.
 
 2 Il Dipartimento federale delle finanze fissa il tasso d’interesse di mora per ogni anno civile e lo pubblica in un’appendice alla presente ordinanza.
 3 Il tasso d’interesse si applica a tutti i crediti fiscali, multe e spese del relativo anno
-civile. Il tasso d’interesse applicabile all’inizio di una procedura d’esecuzione
-rimane tuttavia valido sino alla chiusura della stessa.
+civile. Il tasso d’interesse applicabile all’inizio di una procedura d’esecuzione rimane tuttavia valido sino alla chiusura della stessa.
 
 Art. 4
 
@@ -142,20 +141,19 @@ Imposta federale diretta. Scadenza e interessi
 
 Appendice4
 (art. 3 cpv. 2, 4 cpv. 3 e 5 cpv. 2)
-
-Per l’anno civile 2002, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
+Per l’anno civile 2003, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
 (art. 4 cpv. 3) e agli interessi sulle eccedenze d’imposta da restituire (art. 5 cpv. 2) si
 applicano i tassi indicati nella seguente tabella5.
 In vigore per
 
-Interesse di mora e sulle
-eccedenze d’imposta
-da restituire
+Interesse di mora e sulle eccedenze d’imposta da restituire
 (in %)
 
-Interesse rimunerativo sui
-pagamenti anticipati
+Interesse rimunerativo
+sui pagamenti anticipati
+(in %)
 
+4,0
 4,0
 4,5
 4,0
@@ -166,6 +164,7 @@ pagamenti anticipati
 5,0
 
 1,5
+1,5
 2,0
 1,5
 1,5
@@ -174,21 +173,22 @@ pagamenti anticipati
 2,5
 3,5
 
-(in %)
+6,0
+
+4,0
 
 Anno civile6
-2002
-20017
-20008
-19999
-199810
-199711
-199612
-199513
-
-Periodo di tassazione14
-1993/9415
-1991/9216
+2003
+20027
+20018
+20009
+199910
+199811
+199712
+199613
+199514
+Periodo di tassazione15
+1993/9416
 
 4
 5
@@ -202,34 +202,28 @@ Periodo di tassazione14
 12
 13
 14
-
 15
+
 16
 
-6,0
-6,5
-
-4,0
-5,0
-
 Introdotta dal n. I dell’O del DFF del 29 nov. 1994 (RU 1994 2786). Nuovo testo giusta il
-n. I dell’O del DFF del 28 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3088).
+n. I dell’O del DFF del 19 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4055).
 La tabella contiene ugualmente, per pro memoria, i tassi d’interesse fissati precedentemente, i quali vengono ancora frequentemente utilizzati.
 I tassi d’interesse sono d’ora in poi fissati per anno civile, la prima volta per le imposte
 del 1995. Fino a e compreso il periodo di tassazione 1993/94 essi sono stati determinati
 per le imposte dei relativi periodi di tassazione.
-Modifica del 27 nov. 2000 (RU 2000 2862).
-Modifica del 26 nov. 1999 (RU 1999 3136).
-Modifica del 3 nov. 1998 (RU 1998 2724).
-Modifica dell’8 dic. 1997 (RU 1997 3015).
-Modifica del 4 dic. 1996 (RU 1996 3430).
-Modifica del 7 dic. 1995 (RU 1995 5460).
-Modifica del 29 nov. 1994 (RU 1994 2786).
+Modifica del 28 novembre 2001, RU 2001 3088
+Modifica del 27 novembre 2000, RU 2000 2862
+Modifica del 26 novembre 1999, RU 1999 3136
+Modifica del 3 novembre 1998, RU 1998 2724
+Modifica dell’8 dicembre 1997, RU 1997 3015
+Modifica del 4 dicembre 1996, RU 1996 3430
+Modifica del 7 dicembre 1995, RU 1995 5460
+Modifica del 29 novembre 1994, RU 1994 2786
 I tassi d’interesse sono d’ora in poi fissati per anno civile, la prima volta per le imposte
 del 1995. Fino a e compreso il periodo di tassazione 1993/94 essi sono stati determinati
 per le imposte dei relativi periodi di tassazione
-Ordinanza del 19 mar. 1993 (RU 1993 1264).
-Ordinanza del 12 apr. 1991 (RU 1991 980).
+Ordinanza del 19 marzo 1993 [RU 1993 1264]
 
 3
 
