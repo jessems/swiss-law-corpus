@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG)"
 short: "LFG"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20030801-de-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20040901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 748.0
 
 (Luftfahrtgesetz, LFG)1
-vom 21. Dezember 1948 (Stand am 22. Juli 2003)
+vom 21. Dezember 1948 (Stand am 24. August 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 36 und 37ter der Bundesverfassung2,3
@@ -36,9 +36,11 @@ staatlichen Vereinbarungen gestattet.
 2 Als Luftfahrzeuge gelten Fluggeräte, die sich durch Einwirkungen
 
 der Luft, jedoch ohne die Wirkung von Luft gegen den Boden (Luftkissenfahrzeuge), in der Atmosphäre halten können.
-3 Als Flugkörper gelten Fluggeräte, die nicht den Luftfahrzeugen zu-
+3 Als
 
-gehören.
+Flugkörper gelten Fluggeräte, die nicht den Luftfahrzeugen
+zugehören.
+
 4 Unter Flugsicherungsdienst sind die Dienste zu verstehen, die eine
 
 sichere, geordnete und flüssige Abwicklung des Luftverkehrs gewährleisten.
@@ -48,8 +50,8 @@ AS 1950 471
 Abkürzung eingefügt gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
 (AS 1977 2110 2115; BBl 1976 III 1232).
 2
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 87 und 92 der BV
-vom 18. April 1999 (SR 101).
+[BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 87 und 92 der BV vom
+18. April 1999 (SR 101).
 3
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2001
 (AS 2001 1678 1679; BBl 1998 5596).
@@ -108,15 +110,19 @@ Art. 3
 II. Bundesaufsicht
 1. Eidgenössische Behörden
 
-1 Der Bundesrat hat die Aufsicht über die Luftfahrt im gesamten Ge-
+1 Der
 
-biet der Schweizerischen Eidgenossenschaft. Er übt sie durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation7 (Departement) aus.8
+Bundesrat hat die Aufsicht über die Luftfahrt im gesamten
+Gebiet der Schweizerischen Eidgenossenschaft. Er übt sie durch das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und
+Kommunikation7 (Departement) aus.8
+
 2 Für die unmittelbare Aufsicht wird beim Departement9 eine beson-
 
 dere Abteilung, das Bundesamt10 , gebildet.
-3 Das Nähere bestimmt der Bundesrat; insbesondere setzt er die zu er-
+3 Das Nähere bestimmt der Bundesrat; insbesondere setzt er die zu
 
-hebenden Gebühren fest.
+erhebenden Gebühren fest.
 
 6
 7
@@ -171,9 +177,9 @@ der Aufsicht
 1 Das Bundesamt kann einzelne Aufsichtsbereiche oder -befugnisse an
 
 Flugplatzleitungen und mit deren Einverständnis an Kantone, Gemeindebehörden oder geeignete Organisationen übertragen.
-2 Vor der
+2 Vor
 
-Übertragung an Gemeindebehörden sind die zuständigen
+der Übertragung an Gemeindebehörden sind die zuständigen
 kantonalen Regierungen anzuhören.
 Art. 5
 
@@ -182,9 +188,7 @@ Art. 5
 1 Der Bundesrat ernennt für die Begutachtung wichtiger Fragen der
 
 Luftfahrt eine Luftfahrtkommission von mindestens sieben Mitgliedern.
-2 Zusammensetzung, Zuständigkeit und Arbeitsweise dieser Kommis-
-
-sion werden durch Verordnung geregelt.
+2 Zusammensetzung, Zuständigkeit und Arbeitsweise dieser Kommission werden durch Verordnung geregelt.
 
 11
 12
@@ -246,6 +250,7 @@ für die Luftfahrt
 
 Der Bundesrat kann mit Rücksicht auf die öffentliche Ordnung und
 Sicherheit oder aus militärischen Gründen die Benützung des schweizerischen Luftraumes oder das Überfliegen bestimmter Gebiete dauernd oder zeitweise verbieten oder einschränken.
+Art. 821
 
 2. Flugplätze,
 Flugräume
@@ -253,17 +258,15 @@ und Flugwege
 
 1 Luftfahrzeuge dürfen unter Vorbehalt der vom Bundesrat zu bestim-
 
-Art. 821
 menden Ausnahmen nur auf Flugplätzen abfliegen oder landen.
 2 Für Aussenlandungen von Luftfahrzeugen mit motorischem Antrieb
 
 ist eine im Einzelfall oder auf eine bestimmte Zeit zu erteilende Bewilligung erforderlich.
 3 Aussenlandungen im Gebirge zu Ausbildungs- und Übungszwecken
+
 sowie zur Personenbeförderung zu touristischen Zwecken dürfen nur
 auf Landeplätzen erfolgen, die vom Departement im Einverständnis
-mit dem Eidgenössischen Departement für Verteidigung, Bevölke-
-
-17
+mit dem Eidgenössischen Departement für Verteidigung, Bevölke17
 18
 
 19
@@ -292,9 +295,13 @@ bezeichnet werden.
 4 Die Zahl solcher Landeplätze ist zu beschränken; es sind Ruhezonen
 
 auszuscheiden.
-5 Das Departement kann im Einvernehmen mit den zuständigen Be-
+5 Das
 
-hörden des Kantons und der Gemeinde bei wichtigen Gründen für kurze Zeit Ausnahmen von den im Absatz 3 enthaltenen Vorschriften bewilligen.
+Departement kann im Einvernehmen mit den zuständigen
+Behörden des Kantons und der Gemeinde bei wichtigen Gründen für
+kurze Zeit Ausnahmen von den im Absatz 3 enthaltenen Vorschriften
+bewilligen.
+
 6 Der Bundesrat erlässt besondere Vorschriften über Aussenlandungen
 
 im Gebirge zur Weiterbildung von Personen, die im Dienste schweizerischer Rettungsorganisationen stehen.
@@ -302,6 +309,7 @@ im Gebirge zur Weiterbildung von Personen, die im Dienste schweizerischer Rettun
 
 Bundesamt kann bestimmte Flugräume oder Flugwege vorschreiben, welche die Luftfahrzeuge zu benützen haben. Die Regierungen der interessierten Kantone sind anzuhören.
 Art. 9
+
 3. Zollflugplätze
 
 1 Beim Luftverkehr über die Landesgrenze dürfen Abflug und Lan-
@@ -318,16 +326,20 @@ der Landesgrenze
 Das Bundesamt kann im Einvernehmen mit der Oberzolldirektion
 Punkte bestimmen, zwischen denen die Landesgrenze nicht überflogen
 werden darf.
-Art. 1123
 
 IV. Räumliche
 Geltung
 der Gesetze
 
 1 Im Luftraum über der Schweiz gilt das schweizerische Recht.
-2 Für ausländische Luftfahrzeuge kann der Bundesrat Ausnahmen zu-
 
-lassen, soweit dadurch die Vorschriften dieses Gesetzes über die Haftpflicht und die Strafbestimmungen nicht berührt werden.
+Art. 1123
+2 Für
+
+ausländische Luftfahrzeuge kann der Bundesrat Ausnahmen
+zulassen, soweit dadurch die Vorschriften dieses Gesetzes über die
+Haftpflicht und die Strafbestimmungen nicht berührt werden.
+
 3 An Bord schweizerischer Luftfahrzeuge im Ausland gilt das schwei-
 
 zerische Recht, soweit nicht das Recht des Staates, in oder über welchem sie sich befinden, zwingend anzuwenden ist.
@@ -349,18 +361,20 @@ Luftfahrt
 4 Die
 
 Bestimmungen der zwischenstaatlichen Vereinbarungen, die
-anerkannten Regeln des Völkerrechts und die Vorschriften dieses Gesetzes über die räumliche Geltung der Strafbestimmungen bleiben in
-allen Fällen vorbehalten.
+anerkannten Regeln des Völkerrechts und die Vorschriften dieses
+Gesetzes über die räumliche Geltung der Strafbestimmungen bleiben
+in allen Fällen vorbehalten.
 
 Zweiter Abschnitt:
 Die Benützung des Luftraums und
 Sicherheitsmassnahmen24
 Art. 11a25
+I. Missbräuchliche Verwendung
+von Luftfahrzeugen
+
 1 Untersagt ist jede Benützung des schweizerischen Luftraums, die mit
-I. Missbräuchliche
-26 über die
-Verwendung von den Zielen des Übereinkommens vom 7. Dezember 1944
-Luftfahrzeugen
+
+den Zielen des Übereinkommens vom 7. Dezember 194426 über die
 internationale Zivilluftfahrt nicht vereinbar ist.
 2 Diese Bestimmung gilt sinngemäss auch im Ausland für die Verwen-
 
@@ -380,8 +394,8 @@ Vorschriften
 
 1 Der Bundesrat erlässt polizeiliche Vorschriften, namentlich zur Wah-
 
-rung der Flugsicherheit, zur Verhinderung von Anschlägen, zur Bekämpfung von Lärm, Luftverunreinigungen und anderen schädlichen
-oder lästigen Einwirkungen des Betriebes von Luftfahrzeugen.
+rung der Flugsicherheit, zur Verhinderung von Anschlägen, zur
+Bekämpfung von Lärm, Luftverunreinigungen und anderen schädlichen oder lästigen Einwirkungen des Betriebes von Luftfahrzeugen.
 2 Er erlässt ferner Vorschriften zum Schutze der Natur.
 3 Die Regierungen der interessierten Kantone sind vor Erlass von Vor-
 
@@ -448,9 +462,9 @@ Art. 1730
 landen, so hat der Kommandant nach der Landung die Weisungen der
 zuständigen Luftpolizeibehörde durch Vermittlung der Ortsbehörde
 einzuholen.
-2 Bis zum Eintreffen dieser Weisungen bleibt das Luftfahrzeug mit In-
+2 Bis zum Eintreffen dieser Weisungen bleibt das Luftfahrzeug mit
 
-sassen und Inhalt unter Aufsicht der Ortsbehörden.
+Insassen und Inhalt unter Aufsicht der Ortsbehörden.
 Art. 18
 III. Landungszwang31
 
@@ -482,14 +496,16 @@ Luftfahrt
 
 hiezu berechtigt zu sein, hat auf dem nächstgelegenen Zollflugplatz zu
 landen und sich einer Kontrolle durch die zuständigen Behörden zu
-unterziehen. Es bleibt beschlagnahmt, bis es vom Bundesamt die Bewilligung zum Verkehr erhalten hat.
+unterziehen. Es bleibt beschlagnahmt, bis es vom Bundesamt die
+Bewilligung zum Verkehr erhalten hat.
 Art. 1932
 IV. Flüge im
 Ausland
 
 1 Das Bundesamt kann Flüge schweizerischer Luftfahrzeuge im Aus-
 
-land einschränken oder untersagen, wenn es die Betriebssicherheit erfordert; dasselbe gilt für Flüge ausländischer Luftfahrzeuge, deren
+land einschränken oder untersagen, wenn es die Betriebssicherheit
+erfordert; dasselbe gilt für Flüge ausländischer Luftfahrzeuge, deren
 Halter ihren Hauptgeschäftssitz oder ständigen Aufenthalt in der
 Schweiz haben.
 2 Erfordern politische Gründe Massnahmen nach Absatz 1, so trifft sie
@@ -558,7 +574,8 @@ Massnahmen
 
 1 Flugunfälle sind dem Departement auf dem raschesten Wege zu mel-
 
-den; verpflichtet hierzu sind das beteiligte Luftfahrtpersonal, die Organe der Luftpolizei und die Ortsbehörden.
+den; verpflichtet hierzu sind das beteiligte Luftfahrtpersonal, die
+Organe der Luftpolizei und die Ortsbehörden.
 2 Die Ortsbehörden sorgen dafür, dass, abgesehen von den notwendi-
 
 gen Rettungs- und Bergungsarbeiten, keine Veränderungen auf der
@@ -571,15 +588,16 @@ a. Allgemeines
 
 zur Vermeidung ähnlicher Unfälle wird eine Unfalluntersuchung
 durchgeführt.
-2 Der Bundesrat kann Ausnahmen anordnen, namentlich für nichtge-
+2 Der
 
-werbsmässige Flüge.
+Bundesrat kann Ausnahmen anordnen, namentlich für nichtgewerbsmässige Flüge.
+
 3 Er kann Flugunfalluntersuchungen für Vorfälle vorsehen, die zwar
 
 nicht zu einem Unfall, aber zu einer erheblichen Gefährdung der Flugsicherheit geführt haben.
-4 Die rechtliche Würdigung der Umstände und Ursachen von Flugun-
+4 Die rechtliche Würdigung der Umstände und Ursachen von Flug-
 
-fällen ist nicht Sache der Flugunfalluntersuchung.
+unfällen ist nicht Sache der Flugunfalluntersuchung.
 5 Wer ein begründetes Interesse am Untersuchungsergebnis hat, kann
 
 Akteneinsicht beanspruchen, sofern nicht wesentliche öffentliche oder
@@ -595,7 +613,6 @@ angegliedert.
 
 re Verfahren zuständigen Gerichts- und Verwaltungsbehörden, die
 Untersuchungen und erstellt einen Untersuchungsbericht.
-
 36
 37
 38
@@ -616,10 +633,12 @@ Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 
 Luftfahrt
 
-3 Wird keine Prüfung des Untersuchungsberichts nach Artikel 26 Ab-
+3 Wird
 
-satz 2 verlangt, so gilt er als Schlussbericht.
+keine Prüfung des Untersuchungsberichts nach Artikel 26
+Absatz 2 verlangt, so gilt er als Schlussbericht.
 Art. 2640
+
 c. Flugunfallkommission
 
 1 Der
@@ -644,23 +663,30 @@ kann nicht angefochten werden.
 
 berichtes wesentliche neue Tatsachen zum Vorschein, so nimmt das
 Büro von sich aus oder auf Antrag das Verfahren wieder auf. Gegen
-die Ablehnung eines Antrags auf Wiederaufnahme kann innert 30 Tagen Beschwerde an die Kommission erhoben werden; diese entscheidet endgültig.
-3 Die Kommission entscheidet auch endgültig über Beschwerden gegen Untersuchungshandlungen und wegen Säumnis in der Führung
-von Untersuchungen.
+die Ablehnung eines Antrags auf Wiederaufnahme kann innert
+30 Tagen Beschwerde an die Kommission erhoben werden; diese
+entscheidet endgültig.
+3 Die
 
+Kommission entscheidet auch endgültig über Beschwerden
+gegen Untersuchungshandlungen und wegen Säumnis in der Führung
+von Untersuchungen.
 Art. 26b42
+
 e. Durchführungsvorschriften
 
-1 Der Bundesrat regelt das Untersuchungsverfahren, die Veröffentli-
+1 Der
 
-chung der Untersuchungsergebnisse und das Verfahren vor der Kommission.
+Bundesrat regelt das Untersuchungsverfahren, die Veröffentlichung der Untersuchungsergebnisse und das Verfahren vor der Kommission.
+
 2 Er kann Hausdurchsuchungen, Beschlagnahmungen, Autopsien, Gut-
 
 achten sowie Vorladungen, Vorführungen und Einvernahmen von
 Auskunftspersonen und Zeugen vorsehen.
-3 Im übrigen ist das Bundesstrafrechtspflegegesetz43 anwendbar, so-
+3 Im
 
-weit nicht Besonderheiten des Untersuchungsverfahrens Abweichungen erfordern.
+Übrigen ist das Bundesstrafrechtspflegegesetz vom 15. Juni
+193443 anwendbar, soweit nicht Besonderheiten des Untersuchungsverfahrens Abweichungen erfordern.
 40
 41
 42
@@ -709,12 +735,15 @@ mit Sitz in der
 Schweiz
 a. Betriebsbewilligung
 
-1 Unternehmen mit Sitz in der Schweiz, die mit Luftfahrzeugen ge-
+1 Unternehmen
 
-werbsmässig Personen oder Güter befördern, brauchen eine Betriebsbewilligung des Bundesamtes. Der Bundesrat legt fest, in welchem
-Umfang diese Unternehmen im Eigentum und unter der Kontrolle von
-schweizerischen Staatsangehörigen stehen müssen.
-2 Die Bewilligung wird erteilt, wenn das Unternehmen in bezug auf
+mit Sitz in der Schweiz, die mit Luftfahrzeugen
+gewerbsmässig Personen oder Güter befördern, brauchen eine
+Betriebsbewilligung des Bundesamtes. Der Bundesrat legt fest, in
+welchem Umfang diese Unternehmen im Eigentum und unter der
+Kontrolle von schweizerischen Staatsangehörigen stehen müssen.
+
+2 Die Bewilligung wird erteilt, wenn das Unternehmen in Bezug auf
 
 die beabsichtigte Betriebsart:
 
@@ -796,7 +825,6 @@ Art. 2947
 mit Sitz im
 Ausland
 a. Betriebsbewilligung
-
 46
 47
 
@@ -850,8 +878,8 @@ eine Betriebsbewilligung nach Artikel 29 besitzt.
 gen festgelegten Voraussetzungen erfüllt sind.
 3 Der Bundesrat regelt die Voraussetzungen, unter denen das Depar-
 
-tement ausländischen Unternehmen Verkehrsrechte erteilen kann, soweit staatsvertragliche Regelungen fehlen. Dabei ist besonders darauf
-zu achten, dass entsprechendes Gegenrecht gewährt wird.
+tement ausländischen Unternehmen Verkehrsrechte erteilen kann,
+soweit staatsvertragliche Regelungen fehlen. Dabei ist besonders darauf zu achten, dass entsprechendes Gegenrecht gewährt wird.
 4 Beim Abschluss von bilateralen und multilateralen Abkommen strebt
 
 der Bund die Mehrfachbezeichnung (multiple designation) an.
@@ -893,27 +921,26 @@ Luftfahrt
 Art. 3351
 4. Schulen
 
-1 Unternehmen,
+1 Unternehmen, die Luftfahrtpersonal ausbilden, benötigen eine Schul-
 
-die Luftfahrtpersonal ausbilden, benötigen eine
-Schulbewilligung des Bundesamtes.
+bewilligung des Bundesamtes.
+2 Die Bewilligung wird erteilt, wenn der Bewerber über eine Betriebs-
 
-2 Die Bewilligung wird erteilt, wenn der Bewerber über eine Betriebsorganisation mit ausgewiesenen Lehrkräften verfügt, die eine zweckmässige Ausbildung gewährleisten, und auf einem geeigneten Flugplatz die erforderlichen Benützungsrechte besitzt.
-3 Der Bundesrat regelt die Einzelheiten und das Verfahren für die Er-
+organisation mit ausgewiesenen Lehrkräften verfügt, die eine zweckmässige Ausbildung gewährleisten, und auf einem geeigneten Flugplatz die erforderlichen Benützungsrechte besitzt.
+3 Der
 
-teilung der Bewilligungen.
+Bundesrat regelt die Einzelheiten und das Verfahren für die
+Erteilung der Bewilligungen.
 Art. 3452
+
 Art. 3553
 
 Dritter Abschnitt: Die Infrastruktur54
 Art. 3655
-I. Flugplätze
-1. Zuständigkeit,
-Wasserflugplätze
-
 1 Der Bundesrat erlässt nähere Vorschriften über Bau und Betrieb von
-
-Flugplätzen.
+I. Flugplätze
+1. Zuständigkeit, Flugplätzen.
+Wasserflugplätze
 2 Er kann die Zahl der Wasserflugplätze beschränken.
 
 Art. 36a56
@@ -962,15 +989,18 @@ und für die dafür erforderliche Infrastruktur zu sorgen.
 3 Die Konzession kann mit Zustimmung des Departements auf einen
 
 Dritten übertragen werden. Sollen nur einzelne Rechte oder Pflichten
-übertragen werden, so ist der Konzessionär dem Bund gegenüber weiterhin für die Erfüllung der durch Gesetz oder Konzession begründeten Pflichten verantwortlich.
+übertragen werden, so ist der Konzessionär dem Bund gegenüber weiterhin für die Erfüllung der durch Gesetz oder Konzession begründeten
+Pflichten verantwortlich.
 4 Dem Konzessionär steht das Enteignungsrecht zu.
 
 Art. 36b57
 b. Betriebsbewilligung
 
-1 Für den Betrieb aller anderen Flugplätze (Flugfelder) ist eine Be-
+1 Für
 
-triebsbewilligung erforderlich. Diese wird vom Bundesamt erteilt.
+den Betrieb aller anderen Flugplätze (Flugfelder) ist eine
+Betriebsbewilligung erforderlich. Diese wird vom Bundesamt erteilt.
+
 2 In der Betriebsbewilligung werden die Rechte und Pflichten für den
 
 Betrieb eines Flugfeldes festgelegt.
@@ -993,11 +1023,10 @@ die An- und Abflugverfahren sowie die besonderen Vorschriften für die Benützun
 3 Der Flugplatzhalter unterbreitet das Betriebsreglement dem Bundes-
 
 amt zur Genehmigung.
-4 Erstellt oder ändert der Flugplatzhalter das Betriebsreglement im Zu-
+4 Erstellt
 
-sammenhang mit der Erstellung oder Änderung von Flugplatzanlagen,
-so genehmigt das Bundesamt das Betriebsreglement frühestens im
-Zeitpunkt, in dem die Plangenehmigung erteilt wird.
+oder ändert der Flugplatzhalter das Betriebsreglement im
+Zusammenhang mit der Erstellung oder Änderung von Flugplatzanlagen, so genehmigt das Bundesamt das Betriebsreglement frühestens im Zeitpunkt, in dem die Plangenehmigung erteilt wird.
 
 57
 
@@ -1034,12 +1063,12 @@ fenen Kantone und Gemeinden zu publizieren und während 30 Tagen
 
 Bereinigungsverfahren in der Bundesverwaltung richtet sich
 nach Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199760.
-4 Wer
 
-nach den Vorschriften des Verwaltungsverfahrensgesetzes61
-Partei ist, kann während der Auflagefrist beim Bundesamt Einsprache
-erheben. Wer keine Einsprache erhebt, ist vom weiteren Verfahren
-ausgeschlossen.
+4 Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes vom
+
+20. Dezember 196861 Partei ist, kann während der Auflagefrist beim
+Bundesamt Einsprache erheben. Wer keine Einsprache erhebt, ist vom
+weiteren Verfahren ausgeschlossen.
 5 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
 Art. 3762
@@ -1063,18 +1092,17 @@ bei Flugfeldern das Bundesamt.
 3 Mit der Plangenehmigung werden sämtliche nach Bundesrecht erfor-
 
 derlichen Bewilligungen erteilt.
-5 Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum
+4 Kantonale
 
-und Umwelt auswirken, setzt grundsätzlich einen Sachplan nach dem
-Bundesgesetz vom 22. Juni 197963 über die Raumplanung voraus.
+Bewilligungen und Pläne sind nicht erforderlich. Das
+kantonale Recht ist zu berücksichtigen, soweit es den Bau und Betrieb
+des Flugplatzes nicht unverhältnismässig einschränkt.
 
 59
 
 60
 61
 62
-
-63
 
 16
 
@@ -1086,19 +1114,16 @@ SR 172.021
 Fassung gemäss Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
-SR 700
 
 748.0
 
 Luftfahrtgesetz
 
-4 Kantonale
+5 Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum
 
-Bewilligungen und Pläne sind nicht erforderlich. Das
-kantonale Recht ist zu berücksichtigen, soweit es den Bau und Betrieb
-des Flugplatzes nicht unverhältnismässig einschränkt.
+und Umwelt auswirken, setzt grundsätzlich einen Sachplan nach dem
+Bundesgesetz vom 22. Juni 197963 über die Raumplanung voraus.
 Art. 37a64
-
 b. Anwendbares
 Recht
 
@@ -1113,15 +1138,17 @@ Einleitung
 
 Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen
 bei der Genehmigungsbehörde einzureichen. Diese prüft die Unterlagen auf ihre Vollständigkeit und verlangt allenfalls Ergänzungen.
+Art. 37c67
 
 d. Aussteckung
 
-1 Vor der öffentlichen Auflage des Gesuchs muss die ersuchende Un-
+1 Vor
 
-Art. 37c67
-ternehmung die Veränderungen, die das geplante Werk im Gelände
+der öffentlichen Auflage des Gesuchs muss die ersuchende
+Unternehmung die Veränderungen, die das geplante Werk im Gelände
 bewirkt, sichtbar machen, indem sie diese aussteckt; bei Hochbauten
 hat sie Profile aufzustellen.
+
 2 Aus wichtigen Gründen, insbesondere zur Wahrung der Flugsicher-
 
 heit und von geordneten Betriebsabläufen, kann die Genehmigungsbehörde ganz oder teilweise von der Pflicht nach Absatz 1 befreien.
@@ -1129,6 +1156,7 @@ heit und von geordneten Betriebsabläufen, kann die Genehmigungsbehörde ganz od
 
 sind sofort, jedenfalls aber vor Ablauf der Auflagefrist bei der Genehmigungsbehörde vorzubringen.
 
+63
 64
 
 65
@@ -1136,6 +1164,7 @@ sind sofort, jedenfalls aber vor Ablauf der Auflagefrist bei der Genehmigungsbeh
 
 67
 
+SR 700
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1994 3010; BBl 1992 I 607).
 Fassung gemäss Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
@@ -1165,8 +1194,7 @@ und Auflage
 Kantonen und fordert sie auf, innerhalb von drei Monaten dazu Stellung zu nehmen. Sie kann die Frist in begründeten Fällen ausnahmsweise verlängern.
 2 Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen
 
-Kantone und Gemeinden zu publizieren und während 30 Tagen
-öffentlich aufzulegen.
+Kantone und Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
 3 Die öffentliche Auflage hat bei Flughäfen den Enteignungsbann nach
 
 den Artikeln 42–44 EntG69 zur Folge.
@@ -1181,10 +1209,10 @@ Art. 37f72
 
 g. Einsprache
 
-nach den Vorschriften des Verwaltungsverfahrensgesetzes73
-oder des EntG74 Partei ist, kann während der Auflagefrist bei der Genehmigungsbehörde Einsprache erheben. Wer keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
-1 Wer
-
+1 Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes73
+oder des EntG74 Partei ist, kann während der Auflagefrist bei der
+Genehmigungsbehörde Einsprache erheben. Wer keine Einsprache
+erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2 Bei Flughafenanlagen sind innerhalb der Auflagefrist auch sämtliche
 
 enteignungsrechtlichen Einwände sowie Begehren um Entschädigung
@@ -1231,19 +1259,18 @@ Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach
 Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes
 vom 21. März 199776.
 
-4. Plangenehmigung;
-Geltungsdauer
+4. Plangenehmigung; Geltungsdauer
 
 1 Mit
 
 Art. 37h77
 der Plangenehmigung für Flughafenanlagen entscheidet das
-Departement gleichzeitig auch über die enteignungsrechtlichen
-Einsprachen.
+Departement gleichzeitig auch über die enteignungsrechtlichen Einsprachen.
 
 2 Die Plangenehmigung erlischt, wenn fünf Jahre nach ihrer rechts-
 
-kräftigen Erteilung mit der Ausführung des Bauvorhabens nicht begonnen worden ist.
+kräftigen Erteilung mit der Ausführung des Bauvorhabens nicht
+begonnen worden ist.
 3 Die Genehmigungsbehörde kann die Geltungsdauer der Plangeneh-
 
 migung aus wichtigen Gründen um höchstens drei Jahre verlängern.
@@ -1268,11 +1295,14 @@ c.
 Flugplatzanlagen, die spätestens nach drei Jahren wieder entfernt werden.
 
 2 Detailpläne, die sich auf ein bereits genehmigtes Projekt stützen,
-werden im vereinfachten Verfahren genehmigt.
-3 Die Genehmigungsbehörde kann die Aussteckung anordnen. Das Ge-
 
-such wird nicht publiziert und nicht öffentlich aufgelegt. Die Genehmigungsbehörde unterbreitet die Planvorlage den Betroffenen, soweit
-sie nicht vorher schriftlich ihre Einwilligung gegeben haben; deren
+werden im vereinfachten Verfahren genehmigt.
+3 Die
+
+Genehmigungsbehörde kann die Aussteckung anordnen. Das
+Gesuch wird nicht publiziert und nicht öffentlich aufgelegt. Die
+Genehmigungsbehörde unterbreitet die Planvorlage den Betroffenen,
+
 75
 
 76
@@ -1297,10 +1327,11 @@ BBl 1998 2591).
 
 Luftfahrt
 
-Einsprachefrist beträgt 30 Tage. Die Genehmigungsbehörde kann bei
-Kantonen und Gemeinden Stellungnahmen einholen. Sie setzt dafür
-eine angemessene Frist.
-4 Im übrigen gelten die Bestimmungen für das ordentliche Verfahren.
+soweit sie nicht vorher schriftlich ihre Einwilligung gegeben haben;
+deren Einsprachefrist beträgt 30 Tage. Die Genehmigungsbehörde
+kann bei Kantonen und Gemeinden Stellungnahmen einholen. Sie setzt
+dafür eine angemessene Frist.
+4 Im Übrigen gelten die Bestimmungen für das ordentliche Verfahren.
 
 Im Zweifelsfall wird dieses durchgeführt.
 Art. 37k79
@@ -1314,9 +1345,10 @@ den Bestimmungen des EntG80 durchgeführt. Es werden nur angemeldete Forderungen
 
 mission die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die angemeldeten Forderungen.
 3 Der Präsident der Schätzungskommission kann gestützt auf einen
-vollstreckbaren Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird vermutet, dass dem Enteigner ohne die
-vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im übrigen gilt Artikel 76 EntG.
 
+vollstreckbaren Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird vermutet, dass dem Enteigner ohne die
+vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im
+übrigen gilt Artikel 76 EntG.
 Art. 37l81
 7. Landumlegung.
 Zuständigkeit
@@ -1377,12 +1409,12 @@ der Unternehmung an diese abgetreten wird, ist dem Landumlegungsunternehmen zum 
 4 Sieht das kantonale Recht kein besonderes Verfahren vor, so gilt das
 
 Verfahren der Baulandumlegung beziehungsweise der Güter- oder
-Waldzusammenlegung; das Umlegungsgebiet und der Umfang Können
-auf den Zweck der Landumlegung für den Flughafenbau beschränkt
-werden.
+Waldzusammenlegung; das Umlegungsgebiet und der Umfang Können auf den Zweck der Landumlegung für den Flughafenbau
+beschränkt werden.
 5 Dem Flughafenbau werden die von ihm verursachten Mehrkosten
 
-zugerechnet. Ist die Landumlegung nur wegen des Flughafenbaus nötig, so trägt die ersuchende Unternehmung sämtliche Kosten.
+zugerechnet. Ist die Landumlegung nur wegen des Flughafenbaus
+nötig, so trägt die ersuchende Unternehmung sämtliche Kosten.
 Art. 37m82
 8. Nebenanlagen
 
@@ -1390,7 +1422,11 @@ Art. 37m82
 
 ganz oder überwiegend dem Flugplatzbetrieb dienen (Nebenanlagen),
 unterstehen dem kantonalen Recht.
-2 Vor dem Entscheid über die Baubewilligung hört die kantonale Behörde das Bundesamt an.
+2 Vor
+
+dem Entscheid über die Baubewilligung hört die kantonale
+Behörde das Bundesamt an.
+
 3 Das Bauvorhaben darf die Flugsicherheit nicht gefährden und den
 
 Flugplatzbetrieb nicht beeinträchtigen.
@@ -1435,10 +1471,11 @@ Angabe der Beschwerdefrist in den betroffenen Gemeinden zu veröffentlichen. Bes
 Art. 37o84
 b. Wirkung
 
-In den Projektierungszonen dürfen keine baulichen Veränderungen vorgenommen werden, die deren Zweck widersprechen. Ausgenommen sind
-Vorkehren, die dem Unterhalt oder der Beseitigung von Gefahren und
-schädlichen Einwirkungen dienen. In Ausnahmefällen können weitergehende Vorkehren gestattet werden, wenn der Eigentümer auf jede
-spätere Entschädigung für den entstandenen Mehrwert verzichtet.
+In den Projektierungszonen dürfen keine baulichen Veränderungen vorgenommen werden, die deren Zweck widersprechen. Ausgenommen
+sind Vorkehren, die dem Unterhalt oder der Beseitigung von Gefahren
+und schädlichen Einwirkungen dienen. In Ausnahmefällen können
+weitergehende Vorkehren gestattet werden, wenn der Eigentümer auf
+jede spätere Entschädigung für den entstandenen Mehrwert verzichtet.
 Art. 37p85
 
 c. Aufhebung
@@ -1456,12 +1493,23 @@ oder teilweise gleichem Perimeter festgelegt werden.
 auf Antrag des Flughafenhalters, des Kantons oder der Gemeinde auf,
 wenn feststeht, dass die geplante Flughafenanlage nicht ausgeführt
 wird.
-3 Verfügungen über die Aufhebung von Projektierungszonen sind un-
+3 Verfügungen
 
-ter Angabe der Beschwerdefrist in den betroffenen Gemeinden zu veröffentlichen.
+über die Aufhebung von Projektierungszonen sind
+unter Angabe der Beschwerdefrist in den betroffenen Gemeinden zu
+veröffentlichen.
 Art. 37q86
+
 B. Baulinien
 a. Festlegung
+
+84
+
+85
+
+86
+
+22
 
 1 Das
 
@@ -1471,16 +1519,6 @@ Kantone und Gemeinden sowie die betroffenen Grundeigentümer sind
 anzuhören. Die Anhörung der Gemeinden und der Grundeigentümer
 ist Sache der Kantone. Die Baulinien müssen dem voraussichtlichen
 Endausbau entsprechen und der Raumplanung sowie dem Umweltschutz Rechnung tragen. Sie können vertikal begrenzt werden.
-2 Die Baulinien dürfen erst auf Grund genehmigter Pläne festgelegt
-
-werden.
-84
-
-85
-
-86
-
-22
 
 Eingefügt durch Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
@@ -1496,6 +1534,9 @@ BBl 1998 2591).
 
 Luftfahrtgesetz
 
+2 Die Baulinien dürfen erst auf Grund genehmigter Pläne festgelegt
+
+werden.
 3 Verfügungen über die Festlegung von Baulinien sind unter Angabe
 
 der Beschwerdefrist in den betroffenen Gemeinden zu veröffentlichen.
@@ -1509,14 +1550,16 @@ oder der Beseitigung von Gefahren und schädlichen Einwirkungen
 dienen. In Ausnahmefällen können weitergehende Vorkehren gestattet
 werden, wenn der Eigentümer auf jede spätere Entschädigung für den
 entstandenen Mehrwert verzichtet.
+Art. 37s88
 
 c. Aufhebung
 
-1 Das Bundesamt hebt gegenstandslos gewordene Baulinien von Am-
+1 Das
 
-Art. 37s88
-tes wegen oder auf Antrag des Flugplatzhalters, des Kantons oder der
-Gemeinde auf.
+Bundesamt hebt gegenstandslos gewordene Baulinien von
+Amtes wegen oder auf Antrag des Flugplatzhalters, des Kantons oder
+der Gemeinde auf.
+
 2 Verfügungen über die Aufhebung von Baulinien sind unter Angabe
 
 der Beschwerdefrist in den betroffenen Gemeinden zu veröffentlichen.
@@ -1527,12 +1570,6 @@ Art. 37t89
 C. Vorbereitende
 Handlungen
 
-In den festgelegten oder vorgesehenen Projektierungszonen sowie innerhalb der festgelegten oder vorgesehenen Baulinien dürfen vorbereitende Handlungen vorgenommen werden. Artikel 15 EntG90 gilt
-sinngemäss.
-Art. 38
-
-10.91 Benützungsrecht
-
 87
 
 88
@@ -1540,11 +1577,10 @@ Art. 38
 89
 
 90
-91
 
-1 Soweit es die militärischen Interessen erlauben, sind die bundeseige-
-
-nen Flugplätze auch für die Benützung durch die Zivilluftfahrt freigegeben.
+In den festgelegten oder vorgesehenen Projektierungszonen sowie
+innerhalb der festgelegten oder vorgesehenen Baulinien dürfen vorbereitende Handlungen vorgenommen werden. Artikel 15 EntG90 gilt
+sinngemäss.
 
 Eingefügt durch Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
@@ -1556,7 +1592,6 @@ Eingefügt durch Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
 SR 711
-Ursprünglich Ziff. 3.
 
 23
 
@@ -1564,9 +1599,17 @@ Ursprünglich Ziff. 3.
 
 Luftfahrt
 
-2 Die Luftfahrzeuge im Dienste der Armee, der Zollverwaltung und der
+Art. 38
+10.91 Benützungsrecht
 
-Polizei können die vom Bunde subventionierten Zivilflugplätze unentgeltlich benützen, soweit dadurch die zivile Luftfahrt nicht beeinträchtigt wird.
+1 Soweit es die militärischen Interessen erlauben, sind die bundeseige-
+
+nen Flugplätze auch für die Benützung durch die Zivilluftfahrt freigegeben.
+2 Die Luftfahrzeuge im Dienste der Armee, der Zollverwaltung und
+
+der Polizei können die vom Bunde subventionierten Zivilflugplätze
+unentgeltlich benützen, soweit dadurch die zivile Luftfahrt nicht
+beeinträchtigt wird.
 3 Besondere Vereinbarungen über die Benützungsrechte gemäss den
 
 Absätzen 1 und 2 bleiben vorbehalten.
@@ -1580,10 +1623,8 @@ Flugplätze, soweit sie für die Benützung der Anlagen durch den Luftverkehr er
 
 die unterschiedliche Lärmerzeugung und Schadstoffemission der Luftfahrzeuge.
 Art. 4094
-II. Flugsicherung
+II. Flugsicherung 1 Der Bundesrat ordnet den Flugsicherungsdienst.
 1. Allgemeines
-
-1 Der Bundesrat ordnet den Flugsicherungsdienst.
 2 Er kann den zivilen und den militärischen Flugsicherungsdienst ganz
 
 oder teilweise einer nicht gewinnorientierten, gemischtwirtschaftlichen
@@ -1591,24 +1632,21 @@ Aktiengesellschaft (Gesellschaft) übertragen, an welcher der Bund
 mehrheitlich beteiligt ist und deren Statuten der Genehmigung des
 Bundesrates bedürfen. Der zivile und der militärische Flugsicherungsdienst sind entsprechend den Bedürfnissen aufeinander abzustimmen.
 Der Bund ist für die hoheitliche Funktion verantwortlich.95
-2bis Der Bund sorgt für eine angemessene Kapitalausstattung der Gesellschaft. Erzielt die Gesellschaft einen Gewinn, so kann sie daraus
+2bis Der Bund sorgt für eine angemessene Kapitalausstattung der
+Gesellschaft. Erzielt die Gesellschaft einen Gewinn, so kann sie daraus
 Reserven bilden; diese dienen zur Finanzierung von Investitionen und
 zur Deckung allfälliger Verluste.96
-2ter Der Bund kann die zusätzlichen Verpflichtungen der Gesellschaft
 
-gegenüber ihren Vorsorgeeinrichtungen, die sich aufgrund der Rechnungslegung nach international anerkannten Standards ergeben, erstmals ganz oder teilweise finanzieren.97
-2quater Der Bund finanziert ganz oder teilweise zugunsten der Vorsor-
-
-geeinrichtungen der Gesellschaft das zusätzliche Deckungskapital, das
+91
 92
 93
 94
 95
 96
-97
 
 24
 
+Ursprünglich Ziff. 3.
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
 Ursprünglich Ziff. 4.
@@ -1618,13 +1656,15 @@ Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 2179 2180; BBl 2002 4430).
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 2179 2180; BBl 2002 4430).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003
-(AS 2003 2179 2180; BBl 2002 4430).
 
 748.0
 
 Luftfahrtgesetz
 
+2ter Der Bund kann die zusätzlichen Verpflichtungen der Gesellschaft
+
+gegenüber ihren Vorsorgeeinrichtungen, die sich aufgrund der Rechnungslegung nach international anerkannten Standards ergeben, erstmals ganz oder teilweise finanzieren.97
+2quater Der Bund finanziert ganz oder teilweise zugunsten der Vorsorgeeinrichtungen der Gesellschaft das zusätzliche Deckungskapital, das
 nach bisherigem Recht für die militärischen Flugverkehrsleiterinnen
 und Flugverkehrsleiter bei der vorzeitigen Pensionierung bereitgestellt
 worden ist.98
@@ -1633,14 +1673,17 @@ worden ist.98
 Zeitpunkt und den Umfang der Finanzierung der Gesellschaft und der
 Zahlungen an deren Vorsorgeeinrichtungen.99
 3 Die Gesellschaft ist von jeder Besteuerung durch Bund, Kantone und
+
 Gemeinden befreit.
 4 Mit Bewilligung des Bundesamtes können örtliche Flugsicherungs-
 
 dienste vom Flugplatzhalter durchgeführt werden; wenn es die Flugsicherheit erfordert, kann ihn das Bundesamt auch dazu verpflichten.
 5 ...100
-6 Die räumliche Abgrenzung der Tätigkeitsbereiche der Flugsicherungsdienste ist nicht an die Landesgrenzen gebunden.
+6 Die
 
+räumliche Abgrenzung der Tätigkeitsbereiche der Flugsicherungsdienste ist nicht an die Landesgrenzen gebunden.
 Art. 40a101
+
 2. Anlagen
 
 1 Flugsicherungsanlagen dürfen nur mit einer Plangenehmigung des
@@ -1650,42 +1693,22 @@ Bundesamtes gebaut oder wesentlich geändert werden.
 3 Der Unternehmung, die um eine Plangenehmigung für Vorkehren zur
 
 Flugsicherung nachsucht, steht das Enteignungsrecht zu.
-Art. 40b102
-3. Inanspruchnahme von
-fremdem Eigentum
 
-Der Bund und die Gesellschaft sind berechtigt, für Flugsicherungsanlagen öffentliches und privates Eigentum in Anspruch zu nehmen.
+97
 
-III. Luftfahrthindernisse
-
-1 Der Bundesrat kann Vorschriften aufstellen, um die Entstehung von
-
-Art. 41103
-
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003
+(AS 2003 2179 2180; BBl 2002 4430).
 98
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003
+(AS 2003 2179 2180; BBl 2002 4430).
 99
-100
-101
-
-102
-103
-
-Luftfahrthindernissen zu verhindern und um bereits bestehende Luftfahrthindernisse zu beseitigen oder an die Bedürfnisse der Sicherheit
-der Luftfahrt anzupassen.
-
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 2179 2180; BBl 2002 4430).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Aug. 2003
-(AS 2003 2179 2180; BBl 2002 4430).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003 (AS 2003 2179; BBl 2002 4430).
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1994 3010; BBl 1992 I 607).
+100 Aufgehoben durch Ziff. I des BG vom 21. März 2003 (AS 2003 2179; BBl 2002 4430).
+101 Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1994 3010; BBl 1992 I 607).
 Fassung gemäss Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
 
 25
 
@@ -1693,6 +1716,19 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
 
 Luftfahrt
 
+Art. 40b102
+3. Inanspruchnahme von
+fremdem Eigentum
+
+Der Bund und die Gesellschaft sind berechtigt, für Flugsicherungsanlagen öffentliches und privates Eigentum in Anspruch zu nehmen.
+Art. 41103
+
+III. Luftfahrthindernisse
+
+1 Der Bundesrat kann Vorschriften aufstellen, um die Entstehung von
+
+Luftfahrthindernissen zu verhindern und um bereits bestehende Luftfahrthindernisse zu beseitigen oder an die Bedürfnisse der Sicherheit
+der Luftfahrt anzupassen.
 2 Für die völlige oder teilweise Beseitigung von Luftfahrthindernissen
 
 gilt die Bundesgesetzgebung über die Enteignung.
@@ -1723,32 +1759,23 @@ schweizerischem Hoheitsgebiet auch für öffentliche Flugplätze, Flugsicherungs
 3 Die räumliche Ausdehnung und die Art der Eigentumsbeschränkun-
 
 gen zugunsten eines öffentlichen Flugplatzes im Inland sind durch den
-Flugplatzhalter in Zonenpläne aufzunehmen; die Regierungen der interessierten Kantone, das Bundesamt und das Bundesamt für Umwelt,
-Wald und Landschaft106 sind anzuhören.107
-4 Für die öffentlichen Flugplätze im Ausland tritt bei Absatz 3 das
+Flugplatzhalter in Zonenpläne aufzunehmen; die Regierungen der
+interessierten Kantone, das Bundesamt und das Bundesamt für
+Umwelt, Wald und Landschaft106 sind anzuhören.107
 
-Bundesamt an die Stelle des Flugplatzhalters; es handelt im Einvernehmen mit den übrigen interessierten Bundesstellen.108
-5 Vorbehalten bleiben die Lärmvorschriften der Bundesgesetzgebung
-über den Umweltschutz.109
-
-Art. 43110
-b. Verfahren
-
+102
+103
 104
 105
 106
 107
-108
-109
-110
 
 26
 
-1 Die
-
-Zonenpläne sind unter Ansetzung einer Einsprachefrist von
-30 Tagen in den Gemeinden öffentlich aufzulegen, und zwar zugunsten eines Flugplatzes im Inland vom Flugplatzhalter und zugunsten
-
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
 (AS 1973 1738 1750; BBl 1971 I 266).
 Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
@@ -1756,20 +1783,28 @@ Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
 (AS 1977 2110 2115; BBl 1976 III 1232).
-Eingefügt durch Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
-(AS 1977 2110 2115; BBl 1976 III 1232).
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
 
 748.0
 
 Luftfahrtgesetz
 
+4 Für die öffentlichen Flugplätze im Ausland tritt bei Absatz 3 das
+
+Bundesamt an die Stelle des Flugplatzhalters; es handelt im Einvernehmen mit den übrigen interessierten Bundesstellen.108
+5 Vorbehalten bleiben die Lärmvorschriften der Bundesgesetzgebung
+
+über den Umweltschutz.109
+Art. 43110
+b. Verfahren
+
+1 Die
+
+Zonenpläne sind unter Ansetzung einer Einsprachefrist von
+30 Tagen in den Gemeinden öffentlich aufzulegen, und zwar zugunsten eines Flugplatzes im Inland vom Flugplatzhalter und zugunsten
 eines Flugplatzes im Ausland, einer Flugsicherungsanlage oder eines
 Flugweges vom Bundesamt. Von der Auflage an darf ohne Bewilligung des Auflegers keine Verfügung über ein belastetes Grundstück
 mehr getroffen werden, welche dem Zonenplan widerspricht.111
+
 2 Werden Einsprachen erhoben und ist darüber eine Einigung nicht
 
 möglich, so leitet die zuständige kantonale Behörde die Einsprachen
@@ -1783,20 +1818,44 @@ nalen Amtsblatt verbindlich.
 Art. 44112
 c. Entschädigungen
 
-1 Die Beschränkung des Grundeigentums durch den Zonenplan be-
+1 Die
 
-gründet einen Anspruch auf Entschädigung, wenn sie in ihrer Wirkung
-einer Enteignung gleichkommt.
+Beschränkung des Grundeigentums durch den Zonenplan
+begründet einen Anspruch auf Entschädigung, wenn sie in ihrer Wirkung einer Enteignung gleichkommt.
+
 2 Für die Entstehung des Anspruchs und die Bemessung der Entschä-
 
 digung sind die Verhältnisse bei der Veröffentlichung des Zonenplans
 im kantonalen Amtsblatt massgebend.
-3 Der Betroffene hat seine Ansprüche innert fünf Jahren seit der Veröffentlichung des Zonenplanes anzumelden
+3 Der Betroffene hat seine Ansprüche innert fünf Jahren seit der Ver-
 
+öffentlichung des Zonenplanes anzumelden
 a.
+108
+109
+110
+111
+112
 
 beim Halter des Flugplatzes, wenn der Zonenplan zugunsten
 eines Flugplatzes im Inland besteht;
+
+Eingefügt durch Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
+(AS 1977 2110 2115; BBl 1976 III 1232).
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
+Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
+(AS 1977 2110 2115; BBl 1976 III 1232).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
+
+27
+
+748.0
+
+Luftfahrt
 
 b.
 
@@ -1806,23 +1865,6 @@ Flugweges besteht.113
 4 Werden die Ansprüche in Bestand oder Umfang bestritten, so ist das
 
 in der Bundesgesetzgebung über die Enteignung vorgesehene Schätzungsverfahren sinngemäss anwendbar.
-
-111
-
-Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
-(AS 1977 2110 2115; BBl 1976 III 1232).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
-113 Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
-(AS 1977 2110 2115; BBl 1976 III 1232).
-112
-
-27
-
-748.0
-
-Luftfahrt
-
 Art. 44a114
 d. ...
 
@@ -1859,9 +1901,7 @@ die Entschädigungen nach Artikel 44 Absatz 1, wenn der Flugplatz im Inland lieg
 
 3 ...119
 
-Art. 46
-2. Luftverkehrsunternehmungen
-
+113
 114
 115
 116
@@ -1871,11 +1911,8 @@ Art. 46
 
 28
 
-Zur Tragung besonderer Kosten des Flugsicherungsdienstes, die durch
-den Betrieb bestimmter Luftverkehrslinien verursacht werden, können
-auch die betreffenden Luftverkehrsunternehmungen herangezogen
-werden.
-
+Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
+(AS 1977 2110 2115; BBl 1976 III 1232).
 Ursprünglich Art. 44bis.
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
 (AS 1973 1738 1750; BBl 1971 I 266).
@@ -1891,12 +1928,21 @@ Aufgehoben durch Ziff. I 62 des BG vom 14. Dez. 1984 über die Sparmassnahmen 19
 
 Luftfahrtgesetz
 
+Art. 46
+2. Luftverkehrsunternehmungen
+
+Zur Tragung besonderer Kosten des Flugsicherungsdienstes, die durch
+den Betrieb bestimmter Luftverkehrslinien verursacht werden, können
+auch die betreffenden Luftverkehrsunternehmungen herangezogen
+werden.
 Art. 47120
+
 3. Dritte
 
 1 Werden später durch Dritte neue Anlagen erstellt, so fallen die Kos-
 
-ten der Anpassung an die Bedürfnisse der Sicherheit der Luftfahrt ausschliesslich zu Lasten dieser Dritten.
+ten der Anpassung an die Bedürfnisse der Sicherheit der Luftfahrt
+ausschliesslich zu Lasten dieser Dritten.
 2 Ist die Anpassung einer notwendigen neuen Anlage mit übermässig
 
 hohen Kosten verbunden, kann der Bund eine besondere Entschädigung ausrichten.
@@ -1912,7 +1958,8 @@ für die Flugsicherung, soweit sie nicht der Gesellschaft übertragen ist;
 
 b.
 
-für die Beseitigung oder Anpassung bestehender Luftfahrthindernisse im Inland ausserhalb des Flugplatzbereichs oder zugunsten eines Flugplatzes im Ausland;
+für die Beseitigung oder Anpassung bestehender Luftfahrthindernisse im Inland ausserhalb des Flugplatzbereichs oder
+zugunsten eines Flugplatzes im Ausland;
 
 c.
 
@@ -1929,8 +1976,6 @@ Grundsätzen zu bestimmen.
 4 Die von der Gesellschaft erhobenen Gebühren bedürfen der Geneh-
 
 migung des Departements.
-Art. 49122
-Art. 50123
 
 120
 
@@ -1938,15 +1983,15 @@ Fassung gemäss Ziff. I 62 des BG vom 14. Dez. 1984 über die Sparmassnahmen 198
 in Kraft seit 1. Jan. 1986 (AS 1985 660; BBl 1984 I 1253).
 121 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
-122 Aufgehoben durch Ziff. I des BG vom 17. Dez. 1971 (AS 1973 1738; BBl 1971 I 266).
-123 Aufgehoben durch Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
 
 29
 
 748.0
 
 Luftfahrt
+
+Art. 49122
+Art. 50123
 
 Zweiter Titel: Luftfahrzeuge und Luftfahrtpersonal
 Erster Abschnitt: Die Luftfahrzeuge
@@ -1980,6 +2025,10 @@ II. Luftfahrzeugregister
 2 Ein Luftfahrzeug wird im schweizerischen Luftfahrzeugregister nur
 
 eingetragen, wenn:
+
+122
+123
+
 a.
 
 es in keinem ausländischen staatlichen Luftfahrzeugregister
@@ -1991,30 +2040,28 @@ es die Voraussetzungen für die Zulassung zu den vorgeschriebenen Prüfungen erf
 
 c.
 
-die Eigentumsverhältnisse am Luftfahrzeug den vom Bundesrat festgelegten Bedingungen entsprechen. In bezug auf Angehörige ausländischer Staaten kann der Bundesrat, soweit keine
+die Eigentumsverhältnisse am Luftfahrzeug den vom Bundesrat festgelegten Bedingungen entsprechen. In Bezug auf Angehörige ausländischer Staaten kann der Bundesrat, soweit keine
 internationalen Verpflichtungen entgegenstehen, die Bedingungen vom Gegenrecht abhängig machen, welches diese
-Staaten der Schweiz gewähren. Er kann hierzu mit den ausländischen Staaten Vereinbarungen abschliessen.126
 
-3 Neben dem Eigentümer kann im Luftfahrzeugregister auch ein Halter
-
-eingetragen werden, wenn er die Voraussetzungen des Eintrages, abgesehen vom Eigentum, erfüllt.
-4 Der Bundesrat erlässt die näheren Vorschriften über die Vorausset-
-
-zungen, den Inhalt, die Änderung und die Löschung von Einträgen.
-124
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1971 (AS 1973 1738; BBl 1971 I 266).
+Aufgehoben durch Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
+124 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
 125 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
 (AS 1973 1738 1750; BBl 1971 I 266).
-126 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
-(AS 1994 733 734; BBl 1993 I 805).
 
 30
 
 748.0
 
 Luftfahrtgesetz
+
+Staaten der Schweiz gewähren. Er kann hierzu mit den ausländischen Staaten Vereinbarungen abschliessen.126
+3 Neben dem Eigentümer kann im Luftfahrzeugregister auch ein Halter
+
+eingetragen werden, wenn er die Voraussetzungen des Eintrages, abgesehen vom Eigentum, erfüllt.
+4 Der Bundesrat erlässt die näheren Vorschriften über die Voraussetzungen, den Inhalt, die Änderung und die Löschung von Einträgen.
 
 Art. 53–54127
 2.–3. ...
@@ -2052,18 +2099,7 @@ das Lärm- und Schadstoffzeugnis zu vereinigen.132
 
 schriften über die Erteilung, die Gültigkeitsdauer, die Erneuerung und
 den Entzug der Ausweise und Zeugnisse.134
-Art. 57135
-IV. Herstellung
-und Betrieb von
-Luftfahrzeugen
-
-1 Das Departement erlässt insbesondere zur Gewährleistung der Flug-
-
-sicherheit Vorschriften über die Herstellung, den Betrieb, den Unterhalt und die Ausrüstung der Luftfahrzeuge sowie über die mitzuführenden Bordpapiere.
-2 Es kann Vorschriften über die Herstellung bestimmter Luftfahrzeug-
-
-teile erlassen.
-
+126
 127
 128
 129
@@ -2072,8 +2108,9 @@ teile erlassen.
 132
 133
 134
-135
 
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
+(AS 1994 733 734; BBl 1993 I 805).
 Aufgehoben durch Ziff. I des BG vom 18. Juni 1993 (AS 1994 733; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
 (AS 1973 1738 1750; BBl 1971 I 266).
@@ -2087,8 +2124,6 @@ Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 Aufgehoben durch Ziff. I des BG vom 18. Juni 1993 (AS 1994 3010; BBl 1992 I 607).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
 
 31
 
@@ -2096,6 +2131,17 @@ Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 
 Luftfahrt
 
+Art. 57135
+IV. Herstellung
+und Betrieb von
+Luftfahrzeugen
+
+1 Das Departement erlässt insbesondere zur Gewährleistung der Flug-
+
+sicherheit Vorschriften über die Herstellung, den Betrieb, den Unterhalt und die Ausrüstung der Luftfahrzeuge sowie über die mitzuführenden Bordpapiere.
+2 Es kann Vorschriften über die Herstellung bestimmter Luftfahrzeug-
+
+teile erlassen.
 3 Hersteller- und Unterhaltsbetriebe bedürfen einer Bewilligung des
 
 Bundesamtes.
@@ -2107,10 +2153,14 @@ Luftfahrtgeräten
 
 getragenen Luftfahrzeuge sowie die Lärmentwicklung und Schadstoffemission der Luftfahrzeuge mit motorischem Antrieb sind zu prüfen.137
 2 Das Departement erlässt Bestimmungen über die Anforderungen an
-die Lufttüchtigkeit sowie über die Begrenzung der Lärm- und Schadstoffemissionen der Luftfahrzeuge mit motorischem Antrieb.138
-3 Das Bundesamt erlässt eine Prüfordnung. Es bestimmt, welche Ge-
 
-räte, die nicht Luftfahrzeuge sind, einer entsprechenden Prüfung unterliegen.
+die Lufttüchtigkeit sowie über die Begrenzung der Lärm- und Schadstoffemissionen der Luftfahrzeuge mit motorischem Antrieb.138
+3 Das
+
+Bundesamt erlässt eine Prüfordnung. Es bestimmt, welche
+Geräte, die nicht Luftfahrzeuge sind, einer entsprechenden Prüfung
+unterliegen.
+
 4 Die Kosten der Prüfung trägt der Antragsteller.
 
 Art. 59
@@ -2124,6 +2174,24 @@ deutliche Kennzeichen zu tragen.
 Bundesamt bestimmt die Art der Kennzeichen, soweit diese
 nicht durch zwischenstaatliche Vereinbarungen festgesetzt sind.
 
+135
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+136 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
+137 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+138 Fassung gemäss Anh. Ziff. II 8 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187 188; BBl 2001 3845).
+
+32
+
+748.0
+
+Luftfahrtgesetz
+
 Zweiter Abschnitt: Das Luftfahrtpersonal
 Art. 60
 I. Persönliche
@@ -2132,28 +2200,14 @@ Erlaubnis
 1 Die Führer von Luftfahrzeugen, das zur Führung eines Luftfahrzeu-
 
 ges erforderliche Hilfspersonal, insbesondere Navigatoren, Bordfunker, Bordmechaniker sowie Personen, die Luftfahrtpersonal ausbilden
-wollen, bedürfen zur Ausübung ihrer Tätigkeit einer periodisch zu erneuernden Erlaubnis des Bundesamtes.
-2 Der Bundesrat bestimmt, welche Kategorien des übrigen Luftfahrtpersonals für die Ausübung ihrer Tätigkeit einer Erlaubnis bedürfen.
+wollen, bedürfen zur Ausübung ihrer Tätigkeit einer periodisch zu
+erneuernden Erlaubnis des Bundesamtes.
+2 Der Bundesrat bestimmt, welche Kategorien des übrigen Luftfahrt-
+
+personals für die Ausübung ihrer Tätigkeit einer Erlaubnis bedürfen.
 3 Er erlässt die Vorschriften über die Erteilung, die Erneuerung und
 
 den Entzug der Erlaubnis.
-
-136
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
-137 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-138 Fassung gemäss Anh. Ziff. II 8 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
-188; BBl 2001 3845).
-
-32
-
-748.0
-
-Luftfahrtgesetz
-
 Art. 61
 II. Lernausweis
 
@@ -2164,13 +2218,12 @@ ausgestellten Lernausweises.
 2 ...139
 
 Art. 62
-III. Ausländische
+III. Ausländische 1 Über
 Ausweise
-
-1 Über
 
 die Anerkennung ausländischer Ausweise entscheidet 1 das
 Bundesamt, sofern nicht zwischenstaatliche Vereinbarungen massgebend sind.
+
 2 Das Bundesamt ist berechtigt, den von einem ausländischen Staat
 
 einem schweizerischen Staatsangehörigen ausgestellten Ausweis für
@@ -2180,8 +2233,18 @@ IV. Rechte und
 Pflichten des
 Luftfahrtpersonals
 
+139
+
 Der Bundesrat ordnet in der Vollziehungsverordnung oder in besonderen Reglementen die Rechte und Pflichten des Luftfahrtpersonals im
 Rahmen der zwischenstaatlichen Vereinbarungen und der Bundesgesetzgebung. Die Arbeitsbedingungen werden vertraglich geregelt.
+
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 1971 (AS 1973 1738; BBl 1971 I 266).
+
+33
+
+748.0
+
+Luftfahrt
 
 Zweiter Teil:
 Rechtsbeziehungen aus dem Betrieb der Luftfahrt
@@ -2197,15 +2260,12 @@ Schäden, die von einem im Fluge befindlichen Luftfahrzeug
 einer Person oder Sache auf der Erde zugefügt werden, ist durch den
 Halter des Luftfahrzeuges Ersatz zu leisten, sofern feststeht, dass der
 Schaden entstanden und vom Luftfahrzeug verursacht worden ist.
-2 Diese Bestimmung gilt auch für:
 
-139
+2 Diese Bestimmung gilt auch für:
 
 a.
 
-Schäden, die durch einen aus dem Luftfahrzeug fallenden
-Körper verursacht werden, selbst bei erlaubtem Abwurf von
-Ballast oder bei einem Abwurf, der in Not erfolgt;
+Schäden, die durch einen aus dem Luftfahrzeug fallenden Körper verursacht werden, selbst bei erlaubtem Abwurf von Ballast oder bei einem Abwurf, der in Not erfolgt;
 
 b.
 
@@ -2213,18 +2273,12 @@ Schäden, die durch eine an Bord des Luftfahrzeuges befindliche Person verursach
 bis zum Betrage der Sicherstellung, zu der er gemäss den Artikeln 70 und 71 verpflichtet ist, wenn diese Person nicht zur
 Besatzung gehört.
 
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 1971 (AS 1973 1738; BBl 1971 I 266).
+3 Das
 
-33
-
-748.0
-
-Luftfahrt
-
-3 Das Luftfahrzeug gilt als im Fluge befindlich vom Beginn der Ab-
-
-flugsmanöver bis zur Beendigung der Ankunftsmanöver.
+Luftfahrzeug gilt als im Fluge befindlich vom Beginn der
+Abflugsmanöver bis zur Beendigung der Ankunftsmanöver.
 Art. 65
+
 2. Bei Schwarzfahrten
 
 Wer das Luftfahrzeug ohne Wissen und Willen des Halters benützt, ist
@@ -2233,7 +2287,8 @@ mit, aber nur bis zum Betrage der Sicherstellung, zu der er gemäss den
 Artikeln 70 und 71 verpflichtet ist.
 Art. 66
 
-3. Bei Zusammenstoss
+3. Bei
+Zusammenstoss
 
 Wird ein Schaden auf der Erde dadurch verursacht, dass zwei oder
 mehrere Luftfahrzeuge zusammenstossen, so sind die Halter dieser
@@ -2252,6 +2307,12 @@ III. Verjährung
 
 Art. 68
 falles. Beweist der Geschädigte, dass er von dem Schaden oder dessen
+34
+
+748.0
+
+Luftfahrtgesetz
+
 Umfang oder von der Person des Haftpflichtigen keine Kenntnis haben
 konnte, so beginnt der Lauf der Verjährungsfrist mit dem Tage, an
 dem er diese Kenntnis haben konnte.
@@ -2263,7 +2324,8 @@ IV. Vorbehalt
 des Vertragsrechtes
 
 Die Bestimmungen dieses Titels gelten nicht für Schäden auf der Erde,
-deren Ersatz sich nach einem Vertrag bestimmt, der zwischen dem Geschädigten und dem gemäss diesem Gesetz Ersatzpflichtigen abgeschlossen ist.
+deren Ersatz sich nach einem Vertrag bestimmt, der zwischen dem
+Geschädigten und dem gemäss diesem Gesetz Ersatzpflichtigen abgeschlossen ist.
 Art. 70
 
 V. Sicherstellung 1 Jeder Halter eines im schweizerischen Luftfahrzeugregister eingetrader Haftpflichtgenen Luftfahrzeugs muss unter Vorbehalt von Artikel 71 gegen die
@@ -2271,12 +2333,6 @@ ansprüche
 1. VersicheFolgen seiner Haftpflicht gegenüber Drittpersonen bei einer vom Bunrungspflicht
 
 desrat für diesen Geschäftszweig in der Schweiz zugelassenen Versicherungsunternehmung versichert sein.
-
-34
-
-748.0
-
-Luftfahrtgesetz
 
 2 Die Versicherung hat auch die Haftpflicht der vom Halter mit der
 
@@ -2295,11 +2351,13 @@ durch Hinterlegung von leicht verwertbaren Realsicherheiten bei einer
 durch Solidarbürgschaft einer solchen Bank oder einer vom Bundesrat
 zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsunternehmung.
 
-2 Die Realsicherheit und die Bürgschaft müssen ergänzt werden, so-
+2 Die
 
-bald sich die Möglichkeit ergibt, dass die Höhe der Sicherheit um den
-Betrag einer Schadenersatzleistung vermindert wird.
+Realsicherheit und die Bürgschaft müssen ergänzt werden,
+sobald sich die Möglichkeit ergibt, dass die Höhe der Sicherheit um
+den Betrag einer Schadenersatzleistung vermindert wird.
 Art. 72
+
 3. Luftfahrzeuge
 des Bundes und
 der Kantone
@@ -2312,9 +2370,15 @@ Art. 73
 Luftfahrzeuge
 
 Für ausländische Luftfahrzeuge richtet sich die Sicherstellungspflicht
-nach den geltenden zwischenstaatlichen Vereinbarungen. Soweit solche nicht bestehen, kann das Bundesamt die Benützung des schweizerischen Luftraumes von der vorherigen Leistung einer Sicherheit abhängig machen.
-Art. 74140
+nach den geltenden zwischenstaatlichen Vereinbarungen. Soweit solche nicht bestehen, kann das Bundesamt die Benützung des schweize35
 
+748.0
+
+Luftfahrt
+
+rischen Luftraumes von der vorherigen Leistung einer Sicherheit
+abhängig machen.
+Art. 74140
 5. Weitere
 Vorschriften
 
@@ -2326,21 +2390,10 @@ Geltungsdauer der geleisteten Sicherheiten.
 2 Er kann die Sicherstellungspflicht ausdehnen auf bestimmte Katego-
 
 rien von schweizerischen Luftfahrzeugen, die nicht im Luftfahrzeugregister eingetragen sind.
-3 In bezug auf Schäden, die durch unbekannte oder nichtversicherte
+3 In Bezug auf Schäden, die durch unbekannte oder nichtversicherte
 
 Luftfahrzeuge verursacht werden, kann der Bundesrat in Anlehnung an
 die Regelung der Strassenverkehrsgesetzgebung Vorschriften erlassen.
-
-140
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-
-35
-
-748.0
-
-Luftfahrt
 
 Zweiter Titel: Das Lufttransportrecht
 Art. 75141
@@ -2358,7 +2411,9 @@ internationalen Übereinkommen.
 gen zulassen.
 3 Für den internationalen Verkehr, der nicht unter die für die Schweiz
 
-verbindlichen internationalen Übereinkommen über die Transporthaftpflicht fällt, und für den Binnenverkehr kann der Bundesrat die Begrenzung der Haftpflicht zugunsten der Geschädigten abweichend regeln.
+verbindlichen internationalen Übereinkommen über die Transporthaftpflicht fällt, und für den Binnenverkehr kann der Bundesrat die
+Begrenzung der Haftpflicht zugunsten der Geschädigten abweichend
+regeln.
 4 Soweit
 
 die Übereinkommen eine vertragliche Erhöhung der Haftungsgrenzen vorbehalten, kann der Bundesrat vorschreiben, dass
@@ -2367,7 +2422,20 @@ bestimmte höhere Haftungssumme anbieten.
 
 5 Der Bundesrat kann Vorschriften erlassen über die Bildung eines
 
-Entschädigungssystems durch eine Versicherung, die bei summenmässiger Begrenzung der Haftpflicht ergänzend für volle oder teilweise
+Entschädigungssystems durch eine Versicherung, die bei summenmäs140
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+141 Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
+(AS 1977 2110 2115; BBl 1976 III 1232).
+
+36
+
+748.0
+
+Luftfahrtgesetz
+
+siger Begrenzung der Haftpflicht ergänzend für volle oder teilweise
 Deckung von Ersatzansprüchen bei Tod oder Körperverletzung sorgt;
 er kann vorsehen, dass beim Verkauf von Flugscheinen entsprechende
 Prämien erhoben werden.142
@@ -2377,59 +2445,67 @@ Postgesetzgebung
 
 Für die Beförderung von Postsendungen auf dem Luftwege bleiben die
 besondern Bestimmungen der Postgesetzgebung vorbehalten.
+Art. 76a143
 
 III. Sicherstellung
 
 1 Schweizerische Unternehmen der gewerbsmässigen Luftfahrt haben
 
-Art. 76a143
-
-141
-
 sich gegen die Folgen ihrer Haftpflicht als Lufttransportführer bis zu
 den vom Bundesrat festzusetzenden Summen zu versichern.
-
-Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
-(AS 1977 2110 2115; BBl 1976 III 1232).
-142 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-143 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-
-36
-
-748.0
-
-Luftfahrtgesetz
-
 2 Der Bundesrat kann unter Vorbehalt der für die Schweiz verbind-
 
-lichen internationalen Vereinbarungen die Erteilung von Konzessionen und Bewilligungen an ausländische Unternehmungen der gewerbsmässigen Luftfahrt vom Bestand einer genügenden Versicherung
-ihrer Haftpflicht als Transportführer abhängig machen.
+lichen internationalen Vereinbarungen die Erteilung von Konzessionen
+und Bewilligungen an ausländische Unternehmungen der gewerbsmässigen Luftfahrt vom Bestand einer genügenden Versicherung ihrer
+Haftpflicht als Transportführer abhängig machen.
 
 Dritter Titel:
 Gemeinsame Bestimmungen über die Haftpflicht
 Art. 77
-I. Eidgenössische 1 Die Ansprüche aus diesem Gesetz bleiben Geschädigten, die nach
-Unfallversichedem Unfallversicherungsgesetz vom 20. März 1981144 versichert sind,
-rung
+I. Eidgenössische Unfallversicherung
 
+1 Die Ansprüche aus diesem Gesetz bleiben Geschädigten, die nach
+
+dem Unfallversicherungsgesetz vom 20. März 1981144 versichert sind,
 gewahrt. Den Versicherern steht der Rückgriff nach den Artikeln 72–
 75 des Bundesgesetzes vom 6. Oktober 2000145 über den Allgemeinen
 Teil des Sozialversicherungsrechts zu.146
 2 Weitergehende Ansprüche aus dem Flugunfall bleiben dem Verletz-
 
 ten oder den Hinterlassenen des Getöteten gewahrt.
+
+142
+143
+144
+145
+146
+
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+SR 832.20
+SR 830.1
+Fassung gemäss Anhang Ziff. 5 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+
+37
+
+748.0
+
+Luftfahrt
+
 Art. 78
 II. Militärversicherung
 
-Wird eine der Militärversicherung unterstellte Person durch den Betrieb eines schweizerischen Militärluftfahrzeuges verletzt oder getötet,
-so findet ausschliesslich die Bundesgesetzgebung über die Militärversicherung Anwendung.
+Wird eine der Militärversicherung unterstellte Person durch den
+Betrieb eines schweizerischen Militärluftfahrzeuges verletzt oder getötet, so findet ausschliesslich die Bundesgesetzgebung über die Militärversicherung Anwendung.
 Art. 79
 
 III. Obligationenrecht
 
-Soweit die Artikel 64–78 sowie die zu ihrer Ausführung vom Bundesrate erlassenen Vorschriften nichts anderes bestimmen, gelten die Bestimmungen des Obligationenrechtes147.
+Soweit die Artikel 64–78 sowie die zu ihrer Ausführung vom Bundesrate erlassenen Vorschriften nichts anderes bestimmen, gelten die
+Bestimmungen des Obligationenrechtes147.
 
 Vierter Titel:
 Die Sicherungsbeschlagnahme von Luftfahrzeugen
@@ -2438,30 +2514,13 @@ I. Begriff
 
 Unter Sicherungsbeschlagnahme im Sinne der nachfolgenden Artikel
 ist jede wie auch immer benannte Massnahme zu verstehen, durch die
-ein Luftfahrzeug wegen privater Interessen zugunsten eines Gläubi-
-
-144
-145
-146
-
-SR 832.20
-SR 830.1
-Fassung gemäss Anhang Ziff. 5 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-147 SR 220
-
-37
-
-748.0
-
-Luftfahrt
-
-gers, des Eigentümers oder des Inhabers eines auf dem Luftfahrzeug
+ein Luftfahrzeug wegen privater Interessen zugunsten eines Gläubigers, des Eigentümers oder des Inhabers eines auf dem Luftfahrzeug
 lastenden dinglichen Rechtes festgehalten wird, ohne dass derjenige,
 der die Beschlagnahme betreibt, sich auf eine zuvor im ordentlichen
 Verfahren erlangte vollstreckbare gerichtliche Entscheidung oder auf
 einen gleichwertigen vollstreckbaren Titel berufen könnte.
 Art. 81
+
 II. Ausschluss
 
 1 Der Sicherungsbeschlagnahme sind nicht unterworfen:
@@ -2485,12 +2544,21 @@ sind und es sich nicht etwa um eine für diese Reise eingegangene Schuld oder um
 2 Dieser Artikel bezieht sich nicht auf die Sicherungsbeschlagnahme,
 
 die ein Eigentümer nachsucht, wenn ihm der Besitz seines Luftfahrzeuges durch eine unerlaubte Handlung entzogen worden ist.
+147
+
+38
+
+SR 220
+
+748.0
+
+Luftfahrtgesetz
+
 Art. 82
 III. Abwendung
 durch Sicherheitsleistung
 
 1 Durch eine ausreichende Sicherheitsleistung wird die Beschlagnahme
-
 abgewendet oder das Recht auf ihre sofortige Aufhebung begründet.
 2 Die Sicherheit ist ausreichend, wenn sie den Betrag der Schuld und
 
@@ -2507,18 +2575,6 @@ zu entscheiden.
 2 Die Kantonsregierungen stellen durch Verordnung die hiefür not-
 
 wendigen Verfahrensbestimmungen auf ...148.
-
-148
-
-38
-
-Zweiter Halbsatz aufgehoben durch Ziff. II 33 des BG vom 15. Dez. 1989 über die
-Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
-
-748.0
-
-Luftfahrtgesetz
-
 Art. 84
 V. Schadenersatzpflicht bei
 ungerechtfertigter Sicherungsbeschlagnahme
@@ -2539,9 +2595,22 @@ Art. 85
 VI. Vorbehalte
 
 Die vorstehenden Bestimmungen gelten nicht für Sicherungsmassnahmen, die auf Grund von konkursrechtlichen, verwaltungsrechtlichen oder strafrechtlichen Vorschriften getroffen werden.
-Art. 86
 
-VII. Ausländische Luftfahrzeuge
+148
+
+Zweiter Halbsatz aufgehoben durch Ziff. II 33 des BG vom 15. Dez. 1989 über die
+Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+149 SR 220
+
+39
+
+748.0
+
+Luftfahrt
+
+Art. 86
+VII. Ausländische
+Luftfahrzeuge
 
 Die Bestimmungen der Artikel 80–85 gelten auch für ausländische
 Luftfahrzeuge, sofern der Staat, in dessen Luftfahrzeugregister sie eingetragen sind, Gegenrecht hält.
@@ -2560,22 +2629,11 @@ Art. 88
 I. Vergehen
 1. Verkehrssperren
 
-149
-
 1 Wer in Verletzung einer auf Grund von Artikel 7 verfügten Ver-
 
 kehrssperre vorsätzlich in den schweizerischen Luftraum einfliegt oder
 in der Schweiz abfliegt oder ein gesperrtes Gebiet der Schweiz überfliegt, wird mit Gefängnis bis zu einem Jahr oder mit Busse bis zu
 10 000 Franken bestraft.
-
-SR 220
-
-39
-
-748.0
-
-Luftfahrt
-
 2 Verletzt der Täter überdies die in Artikel 18 aufgestellten Vorschrif-
 
 ten über den Landungszwang, so ist die Strafe Gefängnis bis zu zwei
@@ -2601,8 +2659,19 @@ Busse bis zu 20 000 Franken bestraft.
 Monaten oder Busse bis zu 10 000 Franken.
 4 Der Täter ist auch strafbar, wenn er ausserhalb der Schweiz ein Luft-
 
-fahrzeug mit schweizerischen Kennzeichen führt oder führen lässt, ohne dazu berechtigt zu sein. Artikel 4 Absatz 2 des Strafgesetzbuches150
-findet Anwendung.
+fahrzeug mit schweizerischen Kennzeichen führt oder führen lässt,
+ohne dazu berechtigt zu sein. Artikel 4 Absatz 2 des Strafgesetzbuches150 findet Anwendung.
+
+150
+
+40
+
+SR 311.0
+
+748.0
+
+Luftfahrtgesetz
+
 Art. 89a151
 2a. Missachtung
 von Weisungen
@@ -2629,26 +2698,11 @@ Art. 90
 3. Gefährdung
 durch die Luftfahrt
 
-150
-151
-
 1 Wer während eines Fluges als Kommandant des Luftfahrzeuges, als
 
 Mitglied der Besatzung oder als Passagier die gesetzlichen Vorschriften oder anerkannte Regeln des Verkehrs vorsätzlich missachtet und
 dadurch wissentlich Leib oder Gut Dritter auf der Erdoberfläche in
 Gefahr bringt, wird mit Gefängnis bis zu drei Jahren bestraft.
-
-SR 311.0
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-152 SR 311.0
-
-40
-
-748.0
-
-Luftfahrtgesetz
-
 2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs
 
 Monaten oder Busse bis zu 10 000 Franken.
@@ -2660,21 +2714,38 @@ Bewusstsein
 
 Wer in angetrunkenem Zustand oder unter dem Einfluss von Betäubungsmitteln oder psychotropen Substanzen als Flugbesatzungsmitglied tätig ist,
 wer sich vorsätzlich einer amtlich angeordneten Blutprobe oder einer
-zusätzlichen ärztlichen Untersuchung widersetzt oder entzieht oder
-den Zweck dieser Massnahmen vereitelt,
+zusätzlichen ärztlichen Untersuchung widersetzt oder entzieht oder den
+Zweck dieser Massnahmen vereitelt,
 wird mit Gefängnis oder mit Busse bestraft.
 Art. 91154
 
 II. Übertretungen
 
-1. Wer vorsätzlich oder fahrlässig den Bestimmungen dieses Gesetzes,
-zwischenstaatlicher Vereinbarungen über die Luftfahrt, der Vollziehungsvorschriften oder einer auf Grund solcher Bestimmungen unter
-Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt,
-wer eine Auflage nicht einhält, welche in einer Konzession oder Bewilligung enthalten ist, die gestützt auf dieses Gesetz, die Vollziehungsvorschriften dieses Gesetzes oder eine zwischenstaatliche Vereinbarung über die Luftfahrt erteilt wurde,
-wird mit Haft oder mit Busse bis 20000 Franken bestraft.
-2.155 In besonders leichten Fällen kann von einer Strafe Umgang genommen werden.
-Art. 91bis156
+1. Wer vorsätzlich oder fahrlässig den Bestimmungen dieses Gesetzes, zwischenstaatlicher Vereinbarungen über die Luftfahrt, der Vollziehungsvorschriften oder einer auf Grund solcher Bestimmungen
+unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt,
 
+151
+
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+152 SR 311.0
+153 Eingefügt durch Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
+154 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
+
+41
+
+748.0
+
+Luftfahrt
+
+wer eine Auflage nicht einhält, welche in einer Konzession oder
+Bewilligung enthalten ist, die gestützt auf dieses Gesetz, die Vollziehungsvorschriften dieses Gesetzes oder eine zwischenstaatliche Vereinbarung über die Luftfahrt erteilt wurde,
+wird mit Haft oder mit Busse bis 20000 Franken bestraft.
+2.155 In besonders leichten Fällen kann von einer Strafe Umgang
+genommen werden.
+Art. 91bis156
 IIa. Weitere
 Strafbestimmungen
 
@@ -2685,52 +2756,46 @@ Art. 92
 III. Administrative Massnahmen
 1. Im allgemeinen
 
-153
-154
-155
-
-156
-157
-
 Bei der Verletzung der Bestimmungen dieses Gesetzes oder der von
 den zuständigen Behörden gestützt darauf erlassenen Verordnungen
 und weiteren Vorschriften oder der Bestimmungen einer zwischenstaatlichen Vereinbarung über die Luftfahrt kann das Bundesamt,
-
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
-Eingefügt durch Ziff. I des BG vom 24. Juni 1977 (AS 1977 2110; BBl 1976 III 1232).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-Eingefügt durch Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
-
-41
-
-748.0
-
-Luftfahrt
-
 unabhängig von der Einleitung und vom Ausgang eines allfälligen
 Strafverfahrens, folgende Massnahmen verfügen:
 a.
 
-den zeitweiligen oder dauernden Entzug oder eine Einschränkung des Geltungsbereiches von erteilten Bewilligungen, Erlaubnissen und Ausweisen;
+den zeitweiligen oder dauernden Entzug oder eine Einschränkung des Geltungsbereiches von erteilten Bewilligungen,
+Erlaubnissen und Ausweisen;
 
 b.
 
-die Beschlagnahme von Luftfahrzeugen, deren weiterer Gebrauch die öffentliche Sicherheit gefährden würde oder deren
-missbräuchliche Verwendung zu befürchten ist.
+die Beschlagnahme von Luftfahrzeugen, deren weiterer
+Gebrauch die öffentliche Sicherheit gefährden würde oder deren missbräuchliche Verwendung zu befürchten ist.
 
 Art. 93158
 2. Konzessionsentzug
 
+155
+
 Eine auf Grund von Artikel 28, 30 oder 37 erteilte Konzession kann
 bei schwerer oder wiederholter Verletzung der Pflichten des Konzessionärs jederzeit ohne Entschädigung zurückgezogen werden.
-IV. ...
+
+Eingefügt durch Ziff. I des BG vom 24. Juni 1977 (AS 1977 2110; BBl 1976 III 1232).
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+156 Eingefügt durch Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+157 SR 313.0
+158 Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 15. Nov. 1998
+(AS 1998 2566 2569; BBl 1997 III 1181).
+
+42
+
+748.0
+
+Luftfahrtgesetz
 
 Art. 94159
+IV. ...
+
 Art. 95160
 V. Allgemeine
 Bestimmungen
@@ -2749,36 +2814,12 @@ Geltung der
 Strafbestimmungen
 1. Grundsatz
 
-158
-159
-160
-161
-162
-163
-164
-
-42
-
 Soweit die Artikel 89 Absatz 4, 97 und 97bis dieses Gesetzes oder die
 Artikel 4–6 des Strafgesetzbuches164 nichts anderes vorsehen, ist den
 Strafbestimmungen nur unterworfen, wer im Inland eine strafbare
 Handlung verübt.
-
-Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 15. Nov. 1998
-(AS 1998 2566 2569; BBl 1997 III 1181).
-Aufgehoben durch Ziff. 15 des Anhangs zum VStrR (SR 313.0).
-Fassung gemäss Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
-(AS 1977 2110 2115; BBl 1976 III 1232).
-SR 311.0
-
-748.0
-
-Luftfahrtgesetz
-
 Art. 97165
+
 2. Strafbare
 Handlungen
 an Bord von
@@ -2795,7 +2836,32 @@ stehen dem schweizerischen Strafrecht, auch wenn sie die Tat ausserhalb des Luft
 
 der Schweiz befindet und nicht an das Ausland ausgeliefert wird oder
 wenn er der Eidgenossenschaft wegen dieser Tat ausgeliefert wird.
-4 Artikel 6 Ziffer 2 des Strafgesetzbuchs166 gilt ungeachtet der Staatsangehörigkeit des Täters.
+4 Artikel 6 Ziffer 2 des Strafgesetzbuchs166 gilt ungeachtet der Staats-
+
+angehörigkeit des Täters.
+
+159
+160
+161
+162
+163
+
+Aufgehoben durch Ziff. 15 des Anhangs zum VStrR (SR 313.0).
+Fassung gemäss Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+SR 313.0
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
+(AS 1977 2110 2115; BBl 1976 III 1232).
+164 SR 311.0
+165 Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
+(AS 1977 2110 2115; BBl 1976 III 1232).
+166 SR 311.0
+
+43
+
+748.0
+
+Luftfahrt
 
 Art. 98
 II. Gerichtsbarkeit
@@ -2803,11 +2869,13 @@ II. Gerichtsbarkeit
 1 Die an Bord eines Luftfahrzeuges begangenen strafbaren Handlungen
 
 unterstehen unter Vorbehalt von Absatz 2 der Bundesstrafgerichtsbarkeit.167
-2 Übertretungen im Sinne von Artikel 91 werden nach den Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes168 durch das Bundesamt verfolgt und beurteilt.169
+2 Übertretungen im Sinne von Artikel 91 werden nach den Verfah-
+
+rensvorschriften des Verwaltungsstrafrechtsgesetzes168 durch das Bundesamt verfolgt und beurteilt.169
 3 Sind die strafbaren Handlungen an Bord ausländischer Luftfahrzeuge
+
 über der Schweiz oder an Bord schweizerischer Luftfahrzeuge ausserhalb der Schweiz verübt worden, so kann die für die Strafverfolgung
 zuständige schweizerische Behörde von der Durchführung des Strafverfahrens absehen.170
-
 Art. 99
 III. Aufgabe des
 Kommandanten
@@ -2819,19 +2887,31 @@ notwendigen Massnahmen zu treffen.171
 2 Er nimmt bis zum Eingreifen der zuständigen Behörde die Unter-
 
 suchungshandlungen vor, die keinen Aufschub ertragen.172
+3 Er ist berechtigt, Fluggäste und Besatzungsmitglieder zu durchsu-
 
-165
-166
+chen und Gegenstände, die als Beweismittel dienen können, zu
+beschlagnahmen.173
+4 Ist Gefahr im Verzug, so steht dem Kommandanten das Recht zu,
+
+Verdächtige vorläufig festzunehmen.174
+5 Die Artikel 39, 40 und 45–52 des Verwaltungsstrafrechtsgesetzes175
+
+über die Vernehmung des Beschuldigten, die Einholung mündlicher
+Auskünfte, die Durchführung von Zwangsmassnahmen, die Beschlagnahme, Durchsuchung und vorläufige Festnahme gelten sinngemäss.176
+
 167
 168
 169
 170
 171
 172
+173
+174
+175
+176
 
-Fassung gemäss Ziff. I des BG vom 24. Juni 1977, in Kraft seit 1. Jan. 1978
-(AS 1977 2110 2115; BBl 1976 III 1232).
-SR 311.0
+44
+
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
 (AS 1973 1738 1750; BBl 1971 I 266).
 SR 313.0
@@ -2840,29 +2920,21 @@ Fassung gemäss Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 3
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
 (AS 1973 1738 1750: BBl 1971 I 266).
 Fassung gemäss Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-
-43
+Fassung gemäss Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Fassung gemäss Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+SR 313.0
+Eingefügt durch Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 
 748.0
 
-Luftfahrt
-
-3 Er ist berechtigt, Fluggäste und Besatzungsmitglieder zu durchsu-
-
-chen und Gegenstände, die als Beweismittel dienen können, zu beschlagnahmen.173
-4 Ist Gefahr im Verzug, so steht dem Kommandanten das Recht zu,
-
-Verdächtige vorläufig festzunehmen.174
-5 Die Artikel 39, 40 und 45–52 des Verwaltungsstrafrechtsgesetzes175
-über die Vernehmung des Beschuldigten, die Einholung mündlicher
-Auskünfte, die Durchführung von Zwangsmassnahmen, die Beschlagnahme, Durchsuchung und vorläufige Festnahme gelten sinngemäss.176
+Luftfahrtgesetz
 
 Art. 100
 IV. Meldepflicht
 
-Alle Polizei- und Gerichtsstellen sind verpflichtet, dem Bundesamt jede strafbare Handlung zu melden, die zum Entzug von Bewilligungen,
-Erlaubnissen und Ausweisen im Sinne von Artikel 92 Anlass geben
-könnte.
+Alle Polizei- und Gerichtsstellen sind verpflichtet, dem Bundesamt
+jede strafbare Handlung zu melden, die zum Entzug von Bewilligungen, Erlaubnissen und Ausweisen im Sinne von Artikel 92 Anlass
+geben könnte.
 Art. 100bis 177
 
 V. Massnahmen
@@ -2879,32 +2951,13 @@ Massnahmen zu unterstützen.
 2 Bestehen Verdachtsgründe, dass ein solcher Anschlag durch Luft-
 
 postsendungen oder Luftfracht ausgeführt werden könnte, ist der in
-Absatz 1 genannte Polizeikommandant befugt, eine Kontrolle und nötigenfalls eine Durchsuchung der in Betracht fallenden Post- und
-Frachtsendungen anzuordnen. Die Schweizerische Post und deren Beauftragte sind verpflichtet, der Kantonspolizei die fraglichen Postsendungen auszuliefern.178
+Absatz 1 genannte Polizeikommandant befugt, eine Kontrolle und
+nötigenfalls eine Durchsuchung der in Betracht fallenden Post- und
+Frachtsendungen anzuordnen. Die Schweizerische Post und deren
+Beauftragte sind verpflichtet, der Kantonspolizei die fraglichen Postsendungen auszuliefern.178
 3 Bestehen Verdachtsgründe, dass ein Anschlag während des Fluges
 
-ausgeführt werden könnte, ist der in Absatz 1 genannte Polizeikommandant befugt, eine Durchsuchung der Fluggäste und des Handgepäcks nach Waffen und Sprengstoffen anzuordnen. Erhebt ein Flug173
-174
-175
-176
-177
-
-Fassung gemäss Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-Fassung gemäss Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-SR 313.0
-Eingefügt durch Ziff. 15 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
-178 Fassung gemäss Anhang Ziff. 18 des Postorganisationsgesetzes vom 30. April 1997, in
-Kraft seit 1. Jan. 1998 (SR 783.1).
-
-44
-
-748.0
-
-Luftfahrtgesetz
-
-gast gegen diese Massnahme Einspruch, so kann er ohne Entschädigung vom betreffenden Fluge ausgeschlossen werden.
+ausgeführt werden könnte, ist der in Absatz 1 genannte Polizeikommandant befugt, eine Durchsuchung der Fluggäste und des Handgepäcks nach Waffen und Sprengstoffen anzuordnen. Erhebt ein Fluggast gegen diese Massnahme Einspruch, so kann er ohne Entschädigung vom betreffenden Fluge ausgeschlossen werden.
 4 Die Kontrollen und Durchsuchungen nach den Absätzen 1 bis 3 sind
 
 unter grösster Schonung des Privatgeheimnisses durchzuführen. Auf
@@ -2914,6 +2967,20 @@ nehmen. Die Zollbehandlung muss gewährleistet bleiben.
 
 Haftung für Schäden, die bei Kontrollmassnahmen eintreten,
 richtet sich nach den Bestimmungen des Verantwortlichkeitsgesetzes179.
+
+177
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
+178 Fassung gemäss Anhang Ziff. 18 des Postorganisationsgesetzes vom 30. April 1997,
+in Kraft seit 1. Jan. 1998 (SR 783.1).
+179 SR 170.32
+
+45
+
+748.0
+
+Luftfahrt
 
 Art. 100ter 180
 VI. Feststellung
@@ -2934,36 +3001,12 @@ die anderen Massnahmen gegenüber den Strassenbenützern sind sinngemäss anwend
 
 Dritter Teil: Förderung der Luftfahrt
 Art. 101181
-I. Leistungen des
-Bundes
-1. An Linienbetriebe182
-
-1 Der Bund kann der schweizerischen Luftfahrt an den Betrieb regel-
-
+I. Leistungen des 1 Der Bund kann der schweizerischen Luftfahrt an den Betrieb regelBundes
 mässig beflogener Linien Beiträge oder Darlehen gewähren.183
+1. An Linienbetriebe182
 2 In jedem Fall ist die finanzielle Lage des Empfängers zu berücksich-
 
 tigen.
-
-179
-180
-
-SR 170.32
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
-181 Fassung gemäss Ziff. I 62 des BG vom 14. Dez. 1984 über die Sparmassnahmen 1984,
-in Kraft seit 1. Jan. 1986 (AS 1985 660; BBl 1984 I 1253).
-182 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-183 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-
-45
-
-748.0
-
-Luftfahrt
-
 Art. 101a184
 2. An Flugplätze
 
@@ -2973,13 +3016,38 @@ Bund kann zins- und amortisationsgünstige Darlehen bis zu
 25 Prozent der Baukosten an die Verbesserung oder Erweiterung der
 Flughäfen Basel-Mülhausen, Genf und Zürich gewähren; liegen wichtige Gründe vor, so kann die Grenze von 25 Prozent ausnahmsweise
 überschritten werden.
+
 2 Der Bund kann zinsgünstige Darlehen bis zu 25 Prozent gewähren:
 
 a.
 
+180
+181
+182
+183
+184
+
+46
+
 an die Kosten für den Bau, die Einrichtung, die Verbesserung
-oder Erweiterung von Flugplätzen, die in erster Linie dem gewerbsmässigen Regionalverkehr oder in erheblichem Ausmass
-der fliegerischen Aus- und Weiterbildung oder der Schweizerischen Luftverkehrsschule dienen;
+oder Erweiterung von Flugplätzen, die in erster Linie dem
+gewerbsmässigen Regionalverkehr oder in erheblichem Ausmass der fliegerischen Aus- und Weiterbildung oder der
+Schweizerischen Luftverkehrsschule dienen;
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
+Fassung gemäss Ziff. I 62 des BG vom 14. Dez. 1984 über die Sparmassnahmen 1984,
+in Kraft seit 1. Jan. 1986 (AS 1985 660; BBl 1984 I 1253).
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+
+748.0
+
+Luftfahrtgesetz
 
 b.
 
@@ -2990,11 +3058,40 @@ II. Beteiligungen
 
 Der Bund kann sich an Flugplatz- oder Luftverkehrsunternehmungen
 beteiligen, wenn dies im allgemeinen Interesse liegt.
-
-III. ...
-
 Art. 103186
-Art. 103a187
+
+III. Überprüfung
+von Beihilfen
+
+1 Die Wettbewerbskommission prüft, ob mit Artikel 13 des Abkom-
+
+mens vom 21. Juni 1999187 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr
+vereinbar sind:
+a.
+
+die Entwürfe zu Beschlüssen des Bundesrates, welche
+bestimmte Unternehmen oder Produktionszweige im Anwendungsbereich des Abkommens begünstigen, insbesondere
+Leistungen und Beteiligungen nach den Artikeln 101, 101a
+und 102 dieses Gesetzes;
+
+b.
+
+gleichartige Unterstützungsmassnahmen von Kantonen und
+Gemeinden oder anderen schweizerischen öffentlich-rechtlichen oder gemischt-wirtschaftlichen Körperschaften oder
+Anstalten;
+
+c.
+
+gleichartige Unterstützungsmassnahmen der Europäischen
+Gemeinschaft oder ihrer Mitgliedstaaten.
+
+2 Die Wettbewerbskommission ist bei der Prüfung vom Bundesrat und
+
+von der Verwaltung unabhängig.
+3 Die für den Beschluss zuständigen Behörden berücksichtigen das
+
+Ergebnis der Prüfung.
+Art. 103a188
 IV. Fliegerische
 Aus- und
 Weiterbildung
@@ -3004,6 +3101,24 @@ Weiterbildung
 welche als Militärpiloten, Berufspiloten, Fluglehrer oder Fernspäher in
 Betracht kommen.
 2 Die Ausbildung erfolgt zur Hauptsache in privaten Schulen.
+
+185
+
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
+(AS 1973 1738 1750; BBl 1971 I 266).
+186 Aufgehoben durch Ziff. I des BG vom 26. Juni 1998 (AS 1998 2566; BBl 1997 III 1181).
+Fassung gemäss Ziff. I des BG vom 19. März 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 3867 3868; BBl 2003 6241).
+187 SR 0.748.127.192.68
+188 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+
+47
+
+748.0
+
+Luftfahrt
+
 3 Der Bundesrat kann die administrative Leitung, die Aufklärung über
 
 die Möglichkeiten der fliegerischen Laufbahn und die Werbung Organisationen der Luftfahrt übertragen. Der Bund übernimmt deren Aufwendungen zu den Selbstkosten. Die Einzelheiten werden vertraglich
@@ -3011,42 +3126,28 @@ geregelt.
 4 Der Bundesrat ordnet die Aufsicht und setzt ein Organ ein, welches
 
 die Interessen der beteiligten Stellen aufeinander abstimmt.
-
-184
-
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-185 Fassung gemäss Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
-(AS 1973 1738 1750; BBl 1971 I 266).
-186 Aufgehoben durch Ziff. I des BG vom 26. Juni 1998 (AS 1998 2566; BBl 1997 III 1181).
-187 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-
-46
-
-748.0
-
-Luftfahrtgesetz
-
-Art. 103b188
+Art. 103b189
 V. Schweizerische Luftverkehrsschule
 1. Allgemeines
 
-1 Der Bund errichtet eine Schweizerische Luftverkehrsschule oder lässt
+1 Der
 
-eine solche auf seine Rechnung betreiben.
+Bund errichtet eine Schweizerische Luftverkehrsschule oder
+lässt eine solche auf seine Rechnung betreiben.
+
 2 Die
 
 Schweizerische Luftverkehrsschule dient der Ausbildung des
 Luftfahrtpersonals, welches zur Ausübung seiner Tätigkeit einer persönlichen Erlaubnis des Bundesamtes bedarf.
+
 3 Der Bundesrat bestimmt das Nähere über die Aufgaben, die Aufnah-
 
 mebedingungen, den Betrieb und die Verteilung der Kosten.
-Art. 103c189
+Art. 103c190
 2. Aufsicht
 
 Die Schule untersteht der Aufsicht des Bundesamtes.
-Art. 103d190
+Art. 103d191
 
 3. Finanzielle
 Leistungen
@@ -3055,7 +3156,7 @@ Das Departement regelt die finanziellen Leistungen der Schüler und
 der Luftfahrtunternehmen an die Schule.
 
 Vierter Teil: Anwendungs- und Schlussbestimmungen
-Art. 104191
+Art. 104192
 I. Vorbehalt
 der Fernmeldegesetzgebung
 
@@ -3069,6 +3170,23 @@ Zollgesetzgebung
 2 Die Flugplatzhalter sind zur Bereitstellung der für die Zollabferti-
 
 gung notwendigen Räume verpflichtet.
+189
+
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+190 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+191 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+192 Fassung gemäss Anhang Ziff. 18 des Postorganisationsgesetzes vom 30. April 1997,
+in Kraft seit 1. Jan. 1998 (SR 783.1).
+
+48
+
+748.0
+
+Luftfahrtgesetz
+
 Art. 106
 III. Anwendung
 des Gesetzes auf
@@ -3079,29 +3197,13 @@ Militärluftfahrzeuge
 
 luftfahrzeug einer Person oder Sache auf der Erde zugefügt werden,
 ausschliesslich gemäss den Artikeln 64–74 und 77–79 dieses Gesetzes.
-2 Im übrigen gelten die Bestimmungen dieses Gesetzes für Militärluft-
+2 Im Übrigen gelten die Bestimmungen dieses Gesetzes für Militärluft-
 
 fahrzeuge nur, soweit sie vom Bundesrat ausdrücklich als anwendbar
 erklärt werden.
-188
-
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-189 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-190 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-191 Fassung gemäss Anhang Ziff. 18 des Postorganisationsgesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (SR 783.1).
-
-47
-
-748.0
-
-Luftfahrt
-
 Art. 107
-2. Verkehrsregeln und Signalordnung
+2. Verkehrsregeln und
+Signalordnung
 
 Über die Beachtung der im Interesse der Verkehrssicherheit aufgestellten Verkehrsregeln und der Signalordnung im Militärflugbetrieb
 trifft die zuständige Abteilung des Eidgenössischen Departements für
@@ -3110,12 +3212,10 @@ dem Bundesamt die erforderlichen Anordnungen. Soweit solche
 Regeln durch von der Schweiz abgeschlossene zwischenstaatliche
 Vereinbarungen festgelegt werden, sind sie auch im Militärflugbetrieb
 ohne weiteres verbindlich.
+Art. 107a193
 
-IIIa. Datenschutz
+IIIa. Datenschutz 1 Das Bundesamt bearbeitet die für die Anwendung dieses Gesetzes
 
-1 Das Bundesamt bearbeitet die für die Anwendung dieses Gesetzes
-
-Art. 107a192
 erforderlichen Personendaten einschliesslich der Daten:
 a.
 
@@ -3132,12 +3232,13 @@ dieses Gesetzes erforderlich ist.
 3 Es kann die Daten elektronisch aufbewahren.
 
 Art. 108
-IV. Sonderregeln
-
-1 Der Bundesrat kann vorsehen, dass einzelne Bestimmungen dieses
+IV. Sonderregeln 1 Der Bundesrat kann vorsehen, dass einzelne Bestimmungen dieses
 
 Gesetzes auf Luftfahrzeuge besonderer Kategorien keine Anwendung
 finden. Als solche gelten:
+
+193
+
 a.
 
 Staatsluftfahrzeuge, die nicht Militärluftfahrzeuge sind;
@@ -3150,30 +3251,25 @@ c.
 
 unbemannte motorisch angetriebene Luftfahrzeuge;
 
+Eingefügt durch Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+
+49
+
+748.0
+
+Luftfahrt
+
 d.
 
 bemannte motorisch angetriebene Luftfahrzeuge mit geringem
-Gewicht oder geringer Flächenbelastung.193
+Gewicht oder geringer Flächenbelastung.194
 
 2 Er kann gegebenenfalls für diese Arten von Luftfahrzeugen Sonder-
 
 regeln aufstellen. Dabei dürfen jedoch die Vorschriften dieses Gesetzes über die Haftpflicht und die Strafbestimmungen nicht geändert
 werden.
-
-192
-
-Eingefügt durch Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-193 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
-(AS 1994 3010 3024; BBl 1992 I 607).
-
-48
-
-748.0
-
-Luftfahrtgesetz
-
 Art. 109
 V. Durchführung
 von zwischenstaatlichen Vereinbarungen und
@@ -3201,56 +3297,61 @@ Art. 110
 VI. Aufhebung
 früherer Erlasse
 
-Mit dem Inkrafttreten dieses Gesetzes sind alle widersprechenden Bestimmungen aufgehoben, namentlich:
+Mit dem Inkrafttreten dieses Gesetzes sind alle widersprechenden
+Bestimmungen aufgehoben, namentlich:
 a.
 
-der Bundesratsbeschluss vom 27. Januar 1920194 betreffend
-die Ordnung des Luftverkehrs in der Schweiz und die gestützt
-darauf vom Eidgenössischen Post- und Eisenbahndepartement
+der Bundesratsbeschluss vom 27. Januar 1920195 betreffend die
+Ordnung des Luftverkehrs in der Schweiz und die gestützt darauf vom Eidgenössischen Post- und Eisenbahndepartement
 und vom Eidgenössischen Luftamt erlassenen Vorschriften;
 
 b.
 
 die vom Bundesrate erlassenen Vorschriften vom 24. Januar
-1921195 betreffend den Verkehr von Luftfahrzeugen auf und
+1921196 betreffend den Verkehr von Luftfahrzeugen auf und
 über Gewässern.
 
 Art. 111
 VII. Inkrafttreten; Vollzug
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes; er wird mit dessen Vollzug beauftragt.
-Datum des Inkrafttretens: 15. Juni 1950196
+Datum des Inkrafttretens: 15. Juni 1950197
 
 194
-195
-196
 
-[AS 36 171]
-[AS 37 77]
-BRB vom 5. Juni 1950 (AS 1950 I 495)
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
+(AS 1994 3010 3024; BBl 1992 I 607).
+195 [AS 36 171]
+196 [AS 37 77]
+197 BRB vom 5. Juni 1950 (AS 1950 I 495)
 
-49
+50
 
 748.0
 
-Luftfahrt
+Luftfahrtgesetz
 
 Schlussbestimmungen der Änderung
-vom 17. Dezember 1971197
+vom 17. Dezember 1971198
+III
 1 Bei der Anwendung von Artikel 44 sind bauliche Vorkehren, die in
+
 der Umgebung bestehender Flugplätze nach dem 1. Januar 1971 im
 Hinblick auf die Bildung von Sicherheits- oder Lärmzonen getroffen
 worden sind, mit zu berücksichtigen.
 2 Verfahren im Sinne von Artikel 44, die im Zeitpunkt des Inkrafttre-
 
-tens dieses Gesetzes198 zur Durchsetzung von Lärmzonen unter kantonalem Recht eingeleitet sind, werden nach kantonalem Recht zu Ende
+tens dieses Gesetzes199 zur Durchsetzung von Lärmzonen unter kantonalem Recht eingeleitet sind, werden nach kantonalem Recht zu Ende
 geführt.
-IV–V199
+IV–V200
 
-Schlussbestimmungen der Änderung vom 26. Juni 1998200
-1 Nach bisherigem Recht erteilte Betriebsbewilligungen bleiben bis
+Schlussbestimmungen der Änderung vom 26. Juni 1998201
+1 Nach
+
+bisherigem Recht erteilte Betriebsbewilligungen bleiben bis
 zum Ablauf ihrer Dauer in Kraft. Sie können nicht mehr geändert oder
 erneuert werden.
+
 2 Rechte aus bestehenden Konzessionen bleiben erhalten, soweit sie
 
 zum Zeitpunkt des Inkrafttretens dieser Änderung tatsächlich genutzt
@@ -3259,19 +3360,27 @@ dem Bund abgeleitet werden. Unter dem Vorbehalt einer allfälligen
 Entschädigung können bestehende Konzessionsrechte entzogen oder
 beschränkt werden.
 
-Schlussbestimmungen der Änderung vom 18. Juni 1999201
-1 Baukonzessions- und Baubewilligungsverfahren, die im Zeitpunkt
-des Inkrafttretens dieser Änderung hängig sind, werden als Plangenehmigungsverfahren weitergeführt. Bei Enteignungen ist nötigenfalls das Einspracheverfahren nachzuholen.
-2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
+Schlussbestimmungen der Änderung vom 18. Juni 1999202
+1 Baukonzessions-
 
-197
+und Baubewilligungsverfahren, die im Zeitpunkt
+des Inkrafttretens dieser Änderung hängig sind, werden als Plangenehmigungsverfahren weitergeführt. Bei Enteignungen ist nötigenfalls das Einspracheverfahren nachzuholen.
+
+2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 198
+199
 
 AS 1973 1738; BBl 1971 I 266
 Dieses Gesetz ist am 1. Jan. 1974 in Kraft getreten, mit Ausnahme des Art. 34, der am
 23. Nov. 1973 in Kraft getreten ist (AS 1973 1738).
-199 Aufgehoben durch Ziff. II des BG vom 18. Juni 1993 (AS 1994 3010; BBl 1992 I 607).
-200 AS 1998 2566; BBl 1997 III 1181
-201 AS 1999 3071; BBl 1998 2591
+200 Aufgehoben durch Ziff. II des BG vom 18. Juni 1993 (AS 1994 3010; BBl 1992 I 607).
+201 AS 1998 2566; BBl 1997 III 1181
+202 AS 1999 3071; BBl 1998 2591
 
-50
+51
+
+748.0
+
+52
+
+Luftfahrt
