@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040401-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -98,12 +98,11 @@ Kokosöl
 
 nur zu Speisezwecken, nicht zur
 Raffination
-nur aus den ärmsten Entwicklungsländern (Anhang 2 Teil 2); nur
-zu Speisezwecken, roh oder nach
+nur aus den ärmsten Entwicklungsländern (Anhang 2 Teil 2); nur zu
+Speisezwecken, roh oder nach
 Bearbeitung für den Detailverkauf
-bestimmt; bei Verarbeitung nur zur
-Herstellung von Öl zu
-Speisezwecken in Einzelverkaufspackungen bis 5 Liter
+bestimmt; bei Verarbeitung nur
+zur Herstellung von Öl zu Speisezwecken in Einzelverkaufspackungen bis 5 Liter
 nur aus den ärmsten Entwicklungsländern (Anhang 2 Teil 2); nur zu
 Speisezwecken in Einzelverkaufspackungen bis 5 Liter
 
@@ -244,8 +243,8 @@ Anhang 115
 
 Dieser in der AS publizierte Anhang und seine Änd. werden in der SR nicht mehr
 wiedergegeben. Die darin enthaltenen Zollansätze kommen auch im Schweizerischen
-Zolltarif vor, der bei der Eidgenössischen Zollverwaltung, 3003 Bern oder beim BBL,
-Vertrieb Publikationen, 3003 Bern bezogen werden kann (siehe AS 1997 469,
+Zolltarif vor, der bei der Eidgenössischen Zollverwaltung, 3003 Bern oder beim
+BBL, Vertrieb Publikationen, 3003 Bern bezogen werden kann (siehe AS 1997 469,
 1998 1592 Art. 4, 1999 314 Art. 7 1514 Art. 4 3582 Art. 1, 2001 2091 Anhang Ziff. 12,
 2003 529 Anhang Ziff. 5).
 
@@ -303,7 +302,6 @@ Guinea-Bissau
 Kamerun
 Kap Verde
 Kenia
-Komoren
 16
 
 6
@@ -332,7 +330,6 @@ Somalia
 Südafrika
 Sudan
 Swasiland
-Tansania
 
 Bereinigt gemäss Ziff. I der V vom 28. Sept. 1998 (AS 1998 2679), der V vom
 14. Juni 1999 (AS 1999 1694), der V vom 5. Okt. 1999 (AS 1999 3584), Ziff. II
@@ -344,11 +341,13 @@ in Kraft für die Streichung von Malta seit 1. Mai 2004 (AS 2004 1427).
 
 Zollpräferenzverordnung
 
+Komoren
 Togo
 Tschad
 Tunesien
 Uganda
 
+Tansania
 Westsahara
 Zaïre
 Zentralafrikanische Republik
@@ -576,17 +575,13 @@ Konzession für PMA ab 1.4.2004
 Kapitel oder
 Nummer des Tarifs20 (im Verhältnis zum Normaltarif)**
 
-lebende Tiere und Waren tierischen
-Ursprungs
 Fleisch und geniessbare Schlachtnebenprodukte
 (Fische, Krebstiere, Weichtiere und
 andere wirbellose Wassertiere)
 Milch und Milchprodukte
 
-01
 02
 03
-0401 bis 0406
 
 Vogeleier
 
@@ -623,6 +618,8 @@ Inulin, Kleber von Weizen
 Ölsaaten und ölhaltige Früchte,
 verschiedene Samen und Früchte,
 Pflanzen zum Gewerbe- und Heilgebrauch
+lebende Tiere und Waren tierischen
+Ursprungs
 (Gummis, Harze und andere
 Pflanzensäfte und -auszüge)
 
@@ -633,8 +630,8 @@ Pflanzensäfte und -auszüge)
 
 10
 
-55 % Zollreduktion gegenüber
-Normaltarif
+0401 bis 0406
+
 55 % Zollreduktion gegenüber
 Normaltarif
 Zollfrei
@@ -670,8 +667,11 @@ Normaltarif
 
 12
 
+01
 13
 
+55 % Zollreduktion gegenüber
+Normaltarif
 Zollfrei
 
 Eingefügt durch Ziff. II der V vom 27. Juni 2001 (AS 2001 2387). Fassung gemäss
@@ -685,8 +685,7 @@ Zollpräferenzverordnung
 Produkt
 
 Kapitel oder
-Konzession für PMA ab 1.4.2004
-Nummer des Tarifs20 (im Verhältnis zum Normaltarif)**
+Nummer des Tarifs
 
 Flechtstoffe und andere Waren
 pflanzlichen Ursprungs
@@ -747,6 +746,9 @@ Nahrungsmittelindustrie
 22
 
 Tabak
+
+Konzession für PMA ab 1.4.2004
+(im Verhältnis zum Normaltarif)**
 
 23
 

@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040401-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -41,10 +41,10 @@ Art. 3
 
 Contingenti doganali
 
-1 Nel quadro dei contingenti tariffari e delle condizioni elencati qui di seguito, l’im-
+1 Nel quadro dei contingenti tariffari e delle condizioni elencati qui di seguito,
 
-portazione dei seguenti prodotti originari provenienti da Paesi in sviluppo è esente
-dai dazi doganali:
+l’importazione dei seguenti prodotti originari provenienti da Paesi in sviluppo è
+esente dai dazi doganali:
 
 RU 1997 466
 1
@@ -104,8 +104,7 @@ lavorazione destinato alla
 vendita al dettaglio, in caso di
 trasformazione solo fabbricazione di olio a uso commestibile in imballaggi di vendita
 singoli fino a 5 litri
-fino a 5 litri solo dai Paesi
-meno progrediti (allegato 2,
+fino a 5 litri solo dai Paesi meno progrediti (allegato 2,
 parte 2); solo a uso commestibile in imballaggi di vendita
 singoli fino a 5 litri
 
@@ -243,10 +242,10 @@ Allegato 116
 16
 
 Questo all. (e le sue modificazioni) non è pubblicato nella RS. Per il suo testo,
-vedi RU 1997 469, 1998 1592 art. 4, 1999 314 art 7, 1514 art. 4, 3582 art. 1,
-2001 2091 all. n. 12, 2003 529 allegato n. 5. Le aliquote menzionate figurano parimente
-nella Tariffa delle dogane svizzere che può essere ottenuta presso la Direzione generale
-delle dogane, 3003 Berna o presso l’UFCL, Distribuzioni pubblicazioni, 3003 Berna.
+vedi RU 1997 469, 1998 1592 art. 4, 1999 314 art 7, 1514 art. 4, 3582 art. 1, 2001 2091
+all. n. 12, 2003 529 allegato n. 5. Le aliquote menzionate figurano parimente nella Tariffa
+delle dogane svizzere che può essere ottenuta presso la Direzione generale delle dogane,
+3003 Berna o presso l’UFCL, Distribuzioni pubblicazioni, 3003 Berna.
 
 5
 
@@ -256,16 +255,13 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Allegato 217
 
-Parte 1:
-Elenco dei Paesi e territori in sviluppo cui sono accordate
+Parte 1: Elenco dei Paesi e territori in sviluppo cui sono accordate
 le aliquote di dazio preferenziali
 Europa
 Albania
-
-Gibilterra
-
 Bosnia-Erzegovina
 
+Gibilterra
 Serbia e Montenegro
 
 Stati della CSI
@@ -303,6 +299,8 @@ Etiopia
 Gabon
 Gambia
 Ghana
+Gibuti
+
 17
 
 6
@@ -329,18 +327,18 @@ Sahara occidentale
 Sant’Elena
 São Tomé e Principe
 Senegal
+Seychelles
 
 Aggiornato giusta il n. I dell’O del 28 set. 1998 (RU 1998 2679), il n. I dell’O del
 14 giu. 1999 (RU 1999 1694), il n. I dell’O del 5 ott. 1998 (RU 1999 3584), il n. II dell’O
-del 31 gen. 2001 (RU 2001 720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380), il n. III
-2 dell’O del 15 giugno 2001 (RU 2002 740) e il n. II dell'O del 5 mar. 2004, in vigore,
-per il ritiro di Malta, dal 1° mag. 2004 (2004 1427).
+del 31 gen. 2001 (RU 2001 720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380),
+il n. III 2 dell’O del 15 giugno 2001 (RU 2002 740) e il n. II dell’O del 5 mar. 2004, in
+vigore, per il ritiro di Malta, dal 1° mag. 2004 (2004 1427).
 
 632.911
 
 Ordinanza sulle preferenze tariffali
 
-Gibuti
 Sierra Leone
 Somalia
 Sudan
@@ -348,7 +346,6 @@ Swaziland
 Tanzania
 Terre australi francesi
 
-Seychelles
 Togo
 Tunisia
 Uganda
@@ -407,7 +404,8 @@ Dominicana, Repubblica
 Ecuador
 El Salvador
 Georgia del Sud e Isole Sandwich
-
+Giamaica
+Grenada
 18
 
 Guatemala
@@ -428,19 +426,16 @@ Trinidad e Tobago
 Turks e Caicos, Isole
 Uruguay
 Venezuela
+Vergini americane, Isole
+Vergini britanniche, Isole
 
 Note a piè di pagina vedi alla fine dell’allegato.
 
 7
 
 632.911
-Giamaica
-Grenada
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
-
-Vergini americane, Isole
-Vergini britanniche, Isole
 
 Australia e Oceania
 Cook, Isole
@@ -465,8 +460,7 @@ Tuvalu
 Vanuatu
 Wallis e Futuna, Isole
 
-Parte 2:
-Elenco dei Paesi in sviluppo meno progrediti (PMP)
+Parte 2: Elenco dei Paesi in sviluppo meno progrediti (PMP)
 Africa
 Angola
 Benin
@@ -510,6 +504,8 @@ Bangladesh
 Butan
 Cambogia
 Laos
+America
+Haiti
 
 8
 
@@ -522,8 +518,6 @@ Yemen
 
 Ordinanza sulle preferenze tariffali
 
-America
-Haiti
 Australia e Oceania
 Kiribati
 Salomon, Isole
@@ -556,8 +550,7 @@ Le aliquote di dazio preferenziali dei cap. da 50 a 63 e delle voci 6401 a 6404 
 6405.9010 (materie tessili, lavori di dette materie e calzature) nonché della voce
 9405.9912 (paralumi) della tariffa delle dogane svizzere, non sono applicabili ai prodotti
 provenienti da questo Paese.
-Le aliquote di dazio preferenziali dei cap. da 50 a 64 (materie tessili, lavori di dette
-materie e calzature) e della voce 9405.9912 (paralumi) della tariffa delle dogane svizzere
+Le aliquote di dazio preferenziali dei cap. da 50 a 64 (materie tessili, lavori di dette materie e calzature) e della voce 9405.9912 (paralumi) della tariffa delle dogane svizzere
 non sono applicabili ai prodotti provenienti da questo Paese.
 Le aliquote di dazio preferenziali delle voci 0901.1200/2200 (caffè) della tariffa delle
 dogane svizzere non sono applicabili ai prodotti provenienti da questo Paese.
@@ -582,8 +575,8 @@ a partire dal 1° aprile 2004
 Designazione della merce
 
 Capitolo o voce della Concessioni accordate ai PMP a partire dal
-1.4.2004 (rispetto all’aliquota normale)**
 tariffa doganale21
+1.4.2004 (rispetto all’aliquota normale)**
 
 Animali vivi e prodotti del regno
 animale
@@ -633,7 +626,7 @@ esenti da dazio doganale
 all’aliquota normale
 75 % di riduzione rispetto
 all’aliquota normale
-75 % di riduzione rispetto all’aliquota normale *; tranne foraggi
+75 % di riduzione rispetto all’aliquota normale*; tranne foraggi
 giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
 allegato I, n. 13: 55 % di riduzione
 
@@ -658,8 +651,6 @@ frumento
 Semi e frutti oleosi; semi, sementi e
 frutti diversi; piante industriali o
 medicinali
-(Gomme, resine e altri succhi e
-estratti vegetali)
 
 11
 
@@ -679,10 +670,6 @@ all’aliquota normale
 55 % di riduzione rispetto
 all’aliquota normale
 
-13
-
-esenti da dazio doganale
-
 Introdotto dal n. II dell’O del 27 giu. 2001 (RU 2001 2387). Nuovo testo giusta il n. II
 dell’O del 5 mar. 2004 (RU 2004 1427).
 RS 632.10
@@ -697,10 +684,12 @@ Capitolo o voce della Concessioni accordate ai PMP a partire dal
 tariffa doganale
 1.4.2004 (rispetto all’aliquota normale)**
 
-Materie da intreccio e altri prodotti di
-origine vegetale
+(Gomme, resine e altri succhi e
+estratti vegetali)
+Materie da intreccio e altri prodotti
+di origine vegetale
 
-14
+13
 
 Grassi e oli animali
 
@@ -709,6 +698,10 @@ Preparazioni di carne
 (Preparazioni di pesci, crostacei,
 molluschi e altri invertebrati)
 Zuccheri e prodotti a base di zuccheri
+
+esenti da dazio doganale
+
+14
 
 75 % di riduzione rispetto all’aliquota normale; tranne foraggi
 giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
@@ -732,8 +725,8 @@ Cacao e sue preparazioni
 
 18
 
-Preparazioni a base di cereali,
-di farine, di amidi o di latte;
+Preparazioni a base di cereali, di
+farine, di amidi o di latte;
 prodotti della pasticceria
 
 19
@@ -750,15 +743,6 @@ Bevande, liquidi alcolici e aceti
 
 22
 
-Residui e cascami delle industrie
-alimentari
-
-23
-
-Tabacchi
-
-24
-
 75 % di riduzione rispetto all’aliquota normale; tranne foraggi
 giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
 allegato I, n. 13: 55 % di riduzione
@@ -774,23 +758,38 @@ allegato I, n. 13: 55 % di riduzione
 75 % di riduzione rispetto
 all’aliquota normale (più imposta
 sull’alcol)
-75 % di riduzione rispetto all’aliquota normale; tranne foraggi
-giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
-allegato I, n. 13: 55 % di riduzione
-75 % di riduzione rispetto
-all’aliquota normale (più imposta
-sul tabacco)
-
-*
-
-Per le linee di tariffa con contingenti doganali, si applica quale aliquota di riferimento
-l’aliquota di dazio fuori contingente secondo la tariffa generale.
-** Le concessioni più elevate accordate finora in alcune linee di tariffa rimangono invariate.
 
 11
 
 632.911
 
-12
-
 Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Designazione della merce
+
+Capitolo o voce della Concessioni accordate ai PMP a partire dal
+tariffa doganale
+1.4.2004 (rispetto all’aliquota normale)**
+
+Residui e cascami delle industrie
+alimentari
+
+23
+
+Tabacchi
+
+24
+
+*
+
+75 % di riduzione rispetto all’aliquota normale; tranne foraggi
+giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
+allegato I, n. 13: 55 % di riduzione
+75 % di riduzione rispetto all’aliquota normale (più imposta sul
+tabacco)
+
+Per le linee di tariffa con contingenti doganali, si applica quale aliquota di riferimento
+l’aliquota di dazio fuori contingente secondo la tariffa generale.
+** Le concessioni più elevate accordate finora in alcune linee di tariffa rimangono invariate.
+
+12
