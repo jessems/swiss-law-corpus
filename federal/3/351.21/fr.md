@@ -4,21 +4,22 @@ sr: "351.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318"
 title: "Ordonnance du 1<sup>er</sup> décembre 1986 concernant le Bureau central national Interpol Bern (Ordonnance Interpol)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2318_2318_2318-20020101-fr-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2318_2318_2318-20050401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 concernant le Bureau central national
-INTERPOL Suisse
+Interpol Bern
 
 351.21
 
-du 1er décembre 1986 (Etat le 28 décembre 2001)
+(Ordonnance Interpol)1
+du 1er décembre 1986 (Etat le 22 mars 2005)
 
 Le Conseil fédéral suisse
-vu les art. 351ter, 351quater, 351quinquies et 351sexies du code pénal suisse1 (CP),2
+vu les art. 351ter, 351quater, 351quinquies et 351sexies du code pénal suisse2 (CP),3
 arrête:
 
 Section 1
@@ -29,7 +30,7 @@ Art. 1
 
 Organisation
 
-1 L’Office fédéral de la police3 est chargé des tâches d’un Bureau central national
+1 L’Office fédéral de la police4 est chargé des tâches d’un Bureau central national
 
 (BCN) au sens de l’art. 32 du statut de l’Organisation internationale de police criminelle (annexe 1). Ledit bureau assure les liaisons:
 a.
@@ -44,7 +45,7 @@ c.
 
 Avec le Secrétariat général de l’Organisation.
 
-2 ...4
+2 ...5
 
 Art. 2
 
@@ -56,33 +57,36 @@ a.
 
 il coopère à la prévention et à la répression des actes délictueux en procédant
 à des échanges d’informations de police judiciaire avec les BCN d’autres
-Etats et le Secrétariat général d’INTERPOL, d’une part, et avec les autorités
+Etats et le Secrétariat général d’Interpol6, d’une part, et avec les autorités
 suisses de poursuite pénale, d’autre part;
-
-b.
-
-il coordonne l’échange d’informations et de données signalétiques (notamment les empreintes digitales, les profils d’ADN et les photographies) entre
-les BCN d’autres Etats et le Secrétariat général d’INTERPOL, d’une part, et
-les autorités suisses de poursuite pénale, d’autre part;
 
 RO 1986 2318
 1
-RS 311.0
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
 2
-Introduit par l’art. 36 ch. 7 de l’O du 14 juin 1993 relative à la loi fédérale sur la
-protection des données (RS 235.11).
+RS 311.0
 3
-Nouveau terme selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
-du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618]. Il a été
-tenu compte de cette modification dans tout le présent texte.
+Introduit par l’art. 36 ch. 7 de l’O du 14 juin 1993 relative à la loi fédérale sur la protection des données (RS 235.11).
 4
-Abrogé par le ch. I de l'O du 21 nov. 2001 (RO 2001 3316).
+Nouveau terme selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
+du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618]. Il a été tenu compte de cette modification dans tout le présent texte.
+5
+Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2001 3316).
+6
+Nouveau terme selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351). Il a été tenu
+compte de cette modification dans tout le présent texte.
 
 1
 
 351.21
 
 Entraide judiciaire
+
+b.
+
+il coordonne l’échange d’informations et de données signalétiques (notamment les empreintes digitales, les profils d’ADN et les photographies) entre
+les BCN d’autres Etats et le Secrétariat général d’Interpol, d’une part, et les
+autorités suisses de poursuite pénale, d’autre part;
 
 c.
 
@@ -93,8 +97,8 @@ documents d’identité;
 d.
 
 il assure une permanence 24 heures sur 24 pour la réception de toutes les
-demandes INTERPOL et leur transmission aux services concernés de
-l’Office fédéral de la police, d’une part, et pour le traitement et la coordination des affaires de police judiciaire urgentes, d’autre part;
+demandes Interpol et leur transmission aux services concernés de l’Office
+fédéral de la police, d’une part, et pour le traitement et la coordination des affaires de police judiciaire urgentes, d’autre part;
 
 e.
 
@@ -102,21 +106,69 @@ il assure la transmission de toutes les demandes d’entraide judiciaire interna
 
 f.
 
-il participe aux travaux d’’INTERPOL, à la définition de ses objectifs et à
-leur mise en œuvre sur le plan national;
+il participe aux travaux d’’Interpol, à la définition de ses objectifs et à leur
+mise en œuvre sur le plan national;
 
 g.
 
 il délègue un ou plusieurs agents de liaison auprès du Secrétariat général
-d’INTERPOL.5
+d’Interpol.7
 
-2 Par «information de police» on entend celle qui est définie à l’art. 2, let. b, du
+2 Le règlement du 1er octobre 2003 sur le traitement d’informations pour la coopéra-
 
-règlement d’INTERPOL du 14 février 1984 relatif à la protection des données
-(annexe 2).
-3 Dans son activité, le BCN respecte les dispositions sur l’entraide internationale en
-matière pénale, le statut d’INTERPOL (annexe 1) et les règlements spécifiques
-d’INTERPOL.6
+tion policière internationale (annexe 2 de la présente ordonnance) est applicable à
+l’échange d’informations de police entre le BCN et le Secrétariat général d’Interpol,
+d’une part, ainsi qu’entre le BCN et les BCN d’autres Etats, d’autre part, à moins que
+la présente ordonnance n’en dispose autrement.8
+3 Dans son activité, le BCN est responsable du respect des dispositions du droit
+
+national et prend le cas échéant les mesures nécessaires.9
+Art. 2a10
+
+Echange d’informations par le système d’information policière
+d’Interpol
+
+1 Le
+
+BCN peut procéder à l’échange d’informations avec le Secrétariat général
+d’Interpol et les BCN d’autres Etats par l’intermédiaire du système d’information
+policière d’Interpol et télécharger en outre des données provenant des banques de
+données du Secrétariat général.
+
+2 Le BCN est en droit de rendre accessible au moyen d’une procédure d’appel des
+
+données relatives à des personnes et à des objets. Les données sensibles et les profils
+de la personnalité ne peuvent être rendus accessibles que si une base légale suffisante
+le prévoit.
+
+7
+8
+9
+
+10
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3316).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+Abrogé par le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation du Bureau
+central de police dans l’Office fédéral de la police [RO 1992 1618]. Nouvelle teneur selon
+le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+
+Ordonnance Interpol
+
+351.21
+
+3 Le BCN est en droit d’enregistrer directement des données relatives à des person-
+
+nes et à des objets dans une banque de données autonome du Secrétariat général
+d’Interpol. Les données sensibles et les profils de la personnalité ne peuvent être
+enregistrés que si une base légale suffisante le prévoit.
+4 Le BCN peut permettre aux autorités de poursuite pénale de la Confédération et des
+cantons d’accéder au système d’information policière d’Interpol. Les modalités sont
+fixées dans un règlement d’utilisation.
 
 Art. 3
 
@@ -124,53 +176,42 @@ Echange d’informations avec des autorités étrangères de poursuite
 pénale
 
 1 Le BCN communique aux autorités étrangères de poursuite pénale des informations
+
 utiles à la prévention et à la poursuite d’actes délictueux, ou encore à l’exécution de
 peines et de mesures.
 2 S’il ne peut répondre lui-même à une demande de renseignements, il la transmet
-aux autorités suisses de poursuite pénale qu’il juge compétentes. Celles-ci communiquent au BCN les renseignements désirés.
 
+aux autorités suisses de poursuite pénale qu’il juge compétentes. Celles-ci communiquent au BCN les renseignements désirés.
 Art. 4
 
 Echange d’informations avec les autorités cantonales de poursuite
 pénale
 
 1 Si, pour la prévention ou la répression d’actes délictueux ou pour l’exécution de
+
 peines ou de mesures, un canton a besoin d’informations d’autorités étrangères de
-poursuite pénale, il peut s’adresser au BCN en le priant de transmettre sa demande
-de renseignements au BCN d’autres pays, ou au Secrétariat général d’INTERPOL.
-
-5
-6
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3316).
-Abrogé par le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation du
-Bureau central de police dans l’Office fédéral de la police [RO 1992 1618]. Nouvelle
-teneur selon le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3316).
-
-Bureau central national INTERPOL Suisse
-
-351.21
-
+poursuite pénale, il peut s’adresser au BCN en le priant de transmettre sa demande de
+renseignements au BCN d’autres pays, ou au Secrétariat général d’Interpol.
 2 La compétence des cantons de correspondre directement avec des organes de police
 
 étrangers dans les limites de l’art. 35, al. 2, de l’ordonnance du 24 février 1982 sur
-l’entraide pénale internationale7 demeure garantie.
+l’entraide pénale internationale11 demeure garantie.
 Art. 5
 
 Collaboration avec les autorités fédérales
 
 Le Ministère public de la Confédération peut demander des informations à d’autres
-pays par l’entremise du BCN dans les procédures pénales conduites selon la loi fédérale du 15 juin 1934 sur la procédure pénale8 ainsi qu’aux fins de prévenir des actes
+pays par l’entremise du BCN dans les procédures pénales conduites selon la loi fédérale du 15 juin 1934 sur la procédure pénale12 ainsi qu’aux fins de prévenir des actes
 délictueux soumis à la juridiction fédérale.
 Art. 6
 
 Collaboration avec le secteur privé
 
 Pour prévenir ou élucider des actes délictueux, le BCN peut donner des renseignements à des personnes physiques et morales, et leur demander des informations:
+
+11
+12
+
 a.
 
 Pour parer à un danger imminent; ou
@@ -180,39 +221,8 @@ b.
 Si la communication est dans l’intérêt des personnes en cause et si celles-ci
 ont donné leur accord ou si les circonstances permettent de le présumer.
 
-Art. 79
-
-Système informatisé de gestion et d’indexation de dossiers et
-de personnes (IPAS)
-
-Le BCN est relié au système informatisé de gestion et d’indexation de dossiers et de
-personnes (IPAS) de l’Office fédéral de la police, dans lequel sont enregistrés les
-échanges d’informations relatifs aux affaires traitées dans le cadre d’INTERPOL.
-Art. 8
-
-Casier judiciaire informatisé10
-
-1 Les services du BCN chargés de la correspondance INTERPOL sont reliés au casier judiciaire informatisé de l’Office fédéral de la justice.11
-2 ...12
-3 Le BCN donne des renseignements tirés du casier judiciaire dans les limites des
-dispositions sur l’entraide internationale en matière pénale et sur le casier judiciaire.
-
-7
-8
-9
-10
-11
-12
-
 RS 351.11
 RS 312.0
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3316).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3316).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3316).
-Abrogé par le ch. I de l’O du 2 déc. 1996 (RO 1996 3097).
 
 3
 
@@ -220,6 +230,25 @@ Abrogé par le ch. I de l’O du 2 déc. 1996 (RO 1996 3097).
 
 Entraide judiciaire
 
+Art. 713
+
+Système informatisé de gestion et d’indexation de dossiers et
+de personnes (IPAS)
+
+Le BCN est relié au système informatisé de gestion et d’indexation de dossiers et de
+personnes (IPAS) de l’Office fédéral de la police, dans lequel sont enregistrés les
+échanges d’informations relatifs aux affaires traitées dans le cadre d’Interpol.
+Art. 8
+
+Casier judiciaire informatisé14
+
+1 Les services du BCN chargés de la correspondance Interpol sont reliés au casier
+
+judiciaire informatisé de l’Office fédéral de la justice.15
+2 ...16
+3 Le BCN donne des renseignements tirés du casier judiciaire dans les limites des
+
+dispositions sur l’entraide internationale en matière pénale et sur le casier judiciaire.
 Art. 9
 
 Système informatisé de véhicules à moteur (MOFIS)
@@ -228,10 +257,10 @@ Système informatisé de véhicules à moteur (MOFIS)
 
 (MOFIS) du Groupe de la logistique de l’Etat-major général du Département fédéral
 de la défense, de la protection de la population et des sports, en vue de la recherche
-internationale des véhicules à moteur volés.13
-2 Pour procéder aux comparaisons avec les avis de recherche, le BCN peut obtenir
+internationale des véhicules à moteur volés.17
+2 Pour procéder aux comparaisons avec les avis de recherche, le BCN peut obtenir du
 
-du MOFIS les données suivantes:
+MOFIS les données suivantes:
 a.
 
 Marque, numéro de châssis et signe distinctif;
@@ -249,32 +278,11 @@ Dernier détenteur connu: nom, prénom, date de naissance et adresse.
 communique ce fait aux autorités étrangères de poursuite pénale qui ont lancé l’avis
 de recherche.
 
-Section 2
-
-Traitement des informations de police
-
-Art. 1014
-
-Modalités de l’échange d’informations
-
-1 Les échanges d’information n’ont trait qu’à des informations de police au sens de
-
-l’art. 2, let. b, du règlement d’INTERPOL du 14 février 1984 relatif à la protection
-des données (annexe 2).
-2 Le règlement d’INTERPOL du 14 février 1984 relatif à la protection des données
-
-(annexe 2) s’applique à l’échange d’informations de police entre le BCN et le Secrétariat général d’INTERPOL.
-3 Le BCN ne peut communiquer à des Etats étrangers des données concernant des
-
-demandeurs d’asile, des réfugiés ou des personnes provisoirement admises qu’après
-consultation de l’office fédéral compétent.
-4 Le destinataire des informations ne peut utiliser celles-ci que dans le but en vue
-duquel elles lui ont été communiquées. Il doit être prévenu des restrictions d’emploi
-et du fait que le BCN se réserve le droit d’exiger des informations sur l’utilisation
-qui aura été faite de ces données.
-
 13
 14
+15
+16
+17
 
 4
 
@@ -282,30 +290,122 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2001 3316).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3316).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3316).
+Abrogé par le ch. I de l’O du 2 déc. 1996 (RO 1996 3097).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3316).
 
-Bureau central national INTERPOL Suisse
+Ordonnance Interpol
 
-Art. 11
+Section 2
+
+Traitement des informations de police
+
+Art. 1018
+
+Modalités de l’échange d’informations
 
 351.21
 
+1 Les échanges d’informations n’ont trait qu’à des informations de police au sens de
+
+l’art. 1, let. b, du règlement du 1er octobre 2003 sur le traitement d’informations pour
+la coopération policière internationale (annexe 2 de la présente ordonnance).
+2 Le destinataire des informations ne peut traiter celles-ci que dans le but en vue
+
+duquel elles lui ont été communiquées. Lors de chaque communication de données,
+il doit être prévenu de cette restriction d’utilisation et du fait que le BCN se réserve
+le droit d’exiger des informations sur l’utilisation qui aura été faite de ces données.
+3 En outre, le BCN informe le Secrétariat général d’Interpol et les BCN d’autres
+
+Etats, soit lors de chaque communication de données, soit à l’avance dans une communication générale pour certaines catégories de données:
+a.
+
+du fait que la transmission de données à des services n’ayant pas qualité
+d’autorités étrangères exerçant des tâches de poursuite pénale et de police
+n’est autorisée qu’avec l’accord exprès du BCN au cas par cas;
+
+b.
+
+de toutes les autres restrictions de traitement imposées au BCN en vertu de la
+législation fédérale et de la législation cantonale.
+
+4 L’accord selon l’al. 3, let. a, est donné conformément au droit national. Son octroi
+
+incombe au chef du BCN.
+5 Le BCN ne peut communiquer à des Etats étrangers des données concernant des
+
+requérants d’asile, des réfugiés, des personnes à protéger ou des personnes provisoirement admises qu’après consultation de l’Office fédéral des migrations.
+Art. 10a19
+
+Demandes du Secrétariat général d’Interpol
+
+1 Le BCN est tenu de répondre aux demandes du Secrétariat général d’Interpol dans
+
+le délai fixé conformément au droit national. Cette règle est notamment valable pour
+les demandes concernant:
+
+18
+19
+
+a.
+
+la destruction de données de la Suisse enregistrées auprès du Secrétariat
+général;
+
+b.
+
+la communication de données de la Suisse, enregistrées auprès du Secrétariat
+général, à des entités allogènes selon l’art. 1, let. i, du règlement du 1er octobre 2003 sur le traitement d’informations pour la coopération policière internationale (annexe 2 de la présente ordonnance);
+
+c.
+
+l’accès de nouveaux services à des données de la Suisse enregistrées auprès
+du Secrétariat général;
+
+d.
+
+le téléchargement, par de nouveaux services, de données de la Suisse enregistrées auprès du Secrétariat général.
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+
+5
+
+351.21
+
+Entraide judiciaire
+
+2 La décision relative aux demandes visées à l’al. 1, let. b à d, nécessite l’accord du
+
+chef du BCN.
+3 Un service ne peut accéder à des données de la Suisse enregistrées auprès du Secré-
+
+tariat général ou ne peut les télécharger que si leur communication à ce service est
+également autorisée.
+Art. 11
+
 Exactitude des informations de police
 
-1 Le BCN garantit l’exactitude et l’actualité des informations de police, conformé-
+1 Le BCN garantit l’exactitude et l’actualité des informations de police qu’il trans-
 
-ment à l’art. 5, al. 2, du règlement d’INTERPOL relatif à la protection des données.
+met.20
 2 Si une information de police se révèle être inexacte ou dépassée, le BCN demande
-au Secrétariat général d’INTERPOL et aux BCN des autres pays de la modifier, pour
-autant qu’il la leur a transmise.
-3 Le BCN communique aux organes suisses compétents les rectifications apportées
-par le Secrétariat général d’INTERPOL.
 
-Art. 1215
+au Secrétariat général d’Interpol et aux BCN des autres pays de la modifier, pour
+autant qu’il la leur a transmise. Le BCN signale au Secrétariat général d’Interpol que
+les données à détruire doivent être intégralement éliminées et que la conservation de
+certains éléments de données dans une banque de données distincte n’est pas autorisée.21
+3 Le BCN communique aux organes suisses compétents les rectifications apportées
+
+par le Secrétariat général d’Interpol.
+Art. 1222
 
 Archivage des dossiers du BCN
 
 Tous les dossiers dont le BCN n’a plus besoin en permanence sont proposés aux Archives fédérales en vue de leur archivage, conformément à la loi fédérale du 26 juin
-1998 sur l’archivage16.
+1998 sur l’archivage23.
 
 Section 3
 
@@ -317,90 +417,92 @@ Droit d’accès
 
 1 Toute personne peut demander au BCN des renseignements sur les informations de
 
-police la concernant. A cet effet elle adressera à l’Office fédéral de la police17 une
+police la concernant. A cet effet elle adressera à l’Office fédéral de la police24 une
 requête par écrit, accompagnée d’une pièce de légitimation officielle (passeport,
 carte d’identité, permis de conduire).
 2 La communication de renseignements est régie par le droit de la collectivité publi-
 
 que (autre Etat, Confédération, canton) dont les autorités mènent ou ont mené
 l’enquête pénale. L’Office fédéral de la police transmet la requête à l’autorité compétente pour décision.
-3 Si l’Office fédéral de la police a conduit la procédure et qu’elle n’a pas été délé-
-
-guée à un canton, c’est l’Office fédéral de la police qui statue sur la requête.18
-4 Un renseignement peut être refusé si une poursuite pénale, l’exécution de la peine
-
-ou la prévention des crimes par la police l’exige.
-5 Le droit d’accès aux informations de recherche est régi par l’ordonnance du 16 dé-
-
-cembre 198519 sur le système de recherches informatisées de police (RIPOL).
-
-15
-16
-17
-18
-19
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3316).
-RS 152.1
-Nouveau terme selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3097). Il a été tenu compte
-de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
-du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618].
-[RO 1986 7. RO 1990 1070 art. 15 al. 1]. Actuellement «par l’O du 19 juin 1995»
-(RS 172.213.61).
-
-5
-
-351.21
-
-Art. 14
-
-Entraide judiciaire
-
-Droit à la rectification et à la destruction
-
-1 Toute personne concernée peut demander au BCN la rectification ou la destruction
-
-des informations de police la concernant, si elle rend vraisemblable qu’elles sont inexactes ou qu’elles ont été versées à tort dans les dossiers de police.20
-2 A cet effet elle adressera à l’Office fédéral de la police une requête par écrit, ac-
-
-compagnée d’une pièce de légitimation officielle (passeport, carte d’identité, permis
-de conduire).
-3 Le traitement de la requête est régi par le droit de la collectivité publique (autre
-Etat, Confédération, canton) dont les autorités mènent ou ont mené l’enquête pénale.
-L’Office fédéral de la police transmet la requête à l’autorité compétente pour décision.
-4 Si l’Office fédéral de la police a conduit la procédure et qu’elle n’a pas été délé-
-
-guée à un canton, c’est l’Office fédéral de la police qui statue sur la requête.21
-5 La rectification
-
-et la destruction des informations de recherche sont régies par
-l’ordonnance du 16 décembre 198522 sur le système de recherches informatisées de
-police (RIPOL).
-Art. 15
-
-Procédure
-
-1 L’Office fédéral de la police, le Ministère public de la Confédération et les autori-
-
-tés cantonales compétentes communiquent par écrit leurs décisions aux requérants
-qui demandent un renseignement, la rectification ou la destruction d’informations.
-En cas de refus, ils indiquent brièvement les motifs et les voies de droit.23
-2 Les autorités cantonales communiquent leurs décisions définitives à l’Office fédé-
-
-ral de la police.
-3 Les dispositions générales de la procédure fédérale s’appliquent aux recours contre
-
-les décisions des autorités fédérales ainsi qu’aux recours contre les décisions cantonales de dernière instance.
 
 20
 21
 22
 23
+24
 
 6
 
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+Phrase introduite par le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3316).
+RS 152.1
+Nouveau terme selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3097). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
+Ordonnance Interpol
+
+351.21
+
+3 Si l’Office fédéral de la police a conduit la procédure et qu’elle n’a pas été délé-
+
+guée à un canton, c’est l’Office fédéral de la police qui statue sur la requête.25
+4 Un renseignement peut être refusé si une poursuite pénale, l’exécution de la peine
+
+ou la prévention des crimes par la police l’exige.
+5 Le droit d’accès aux informations de recherche est régi par l’ordonnance du 16 dé-
+
+cembre 198526 sur le système de recherches informatisées de police (RIPOL).
+6 Le droit d’accès aux données déposées au Secrétariat général d’Interpol est régi par
+
+le règlement du 7 octobre 2004 relatif au contrôle des informations et à l’accès aux
+fichiers d’Interpol (annexe 3 de la présente ordonnance).27
+Art. 14
+
+Droit à la rectification et à la destruction
+
+1 Toute personne concernée peut demander au BCN la rectification ou la destruction
+
+des informations de police la concernant, si elle rend vraisemblable qu’elles sont inexactes ou qu’elles ont été versées à tort dans les dossiers de police.28
+2 A cet effet elle adressera à l’Office fédéral de la police une requête par écrit, ac-
+
+compagnée d’une pièce de légitimation officielle (passeport, carte d’identité, permis
+de conduire).
+3 Le traitement de la requête est régi par le droit de la collectivité publique (autre
+
+Etat, Confédération, canton) dont les autorités mènent ou ont mené l’enquête pénale.
+L’Office fédéral de la police transmet la requête à l’autorité compétente pour décision.
+4 Si l’Office fédéral de la police a conduit la procédure et qu’elle n’a pas été délé-
+
+guée à un canton, c’est l’Office fédéral de la police qui statue sur la requête.29
+5 La
+
+rectification et la destruction des informations de recherche sont régies par
+l’ordonnance du 16 décembre 198530 sur le système de recherches informatisées de
+police (RIPOL).
+Art. 15
+
+Procédure
+
+1 L’Office fédéral de la police, le Ministère public de la Confédération et les autorités
+
+cantonales compétentes communiquent par écrit leurs décisions aux requérants qui
+demandent un renseignement, la rectification ou la destruction d’informations. En
+cas de refus, ils indiquent brièvement les motifs et les voies de droit.31
+25
+26
+27
+28
+29
+30
+31
+
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
+du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618].
+[RO 1986 7. RO 1990 1070 art. 15 al. 1]. Actuellement «par l’O du 19 juin 1995»
+(RS 172.213.61).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
 Nouvelle teneur selon l’art. 36 ch. 7 de l’O du 14 juin 1993 relative à la loi fédérale sur la
 protection des données (RS 235.11).
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
@@ -409,41 +511,6 @@ du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618
 (RS 172.213.61).
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
 du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618].
-
-Bureau central national INTERPOL Suisse
-
-Section 4
-
-351.21
-
-Surveillance et sécurité des données
-
-Art. 16
-1 Le conseiller à la protection des données près l’Office fédéral de la police exerce la
-surveillance du traitement des données personnelles par le BCN.24
-2 L’Office fédéral de la police règle les autorisations d’accès aux données et aux locaux de travail et veille à les rendre inaccessibles aux personnes non autorisées.
-
-Section 5
-
-Dispositions finales
-
-Art. 17
-1 L’arrêté du Conseil fédéral du 26 janvier 196225 concernant la prise en charge par
-
-le Ministère public de la Confédération des tâches d’un «Bureau central national»
-OIPC (Interpol) est abrogé.
-2 La présente ordonnance entre en vigueur le 1er janvier 1987 ...26.27
-
-24
-25
-26
-27
-
-Nouvelle teneur selon l’art. 36 ch. 7 de l’O du 14 juin 1993 relative à la loi fédérale sur la
-protection des données (RS 235.11).
-Non publié au RO.
-Partie de phrase abrogée par le ch. I de l’O du 15 juin 1998 (RO 1998 1561).
-Nouvelle teneur selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3097).
 
 7
 
@@ -451,19 +518,65 @@ Nouvelle teneur selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3097).
 
 Entraide judiciaire
 
+2 Les autorités cantonales communiquent leurs décisions définitives à l’Office fédé-
+
+ral de la police.
+3 Les dispositions générales de la procédure fédérale s’appliquent aux recours contre
+
+les décisions des autorités fédérales ainsi qu’aux recours contre les décisions cantonales de dernière instance.
+
+Section 4
+
+Surveillance et sécurité des données
+
+Art. 16
+1 Le conseiller à la protection des données près l’Office fédéral de la police exerce la
+
+surveillance du traitement des données personnelles par le BCN.32
+2 L’Office fédéral de la police règle les autorisations d’accès aux données et aux lo-
+
+caux de travail et veille à les rendre inaccessibles aux personnes non autorisées.
+
+Section 5
+
+Dispositions finales
+
+Art. 17
+1 L’arrêté du Conseil fédéral du 26 janvier 196233 concernant la prise en charge par
+le Ministère public de la Confédération des tâches d’un «Bureau central national»
+OIPC (Interpol) est abrogé.
+2 La présente ordonnance entre en vigueur le 1er janvier 1987 ...34.35
+
+32
+33
+34
+35
+
+8
+
+Nouvelle teneur selon l’art. 36 ch. 7 de l’O du 14 juin 1993 relative à la loi fédérale sur la
+protection des données (RS 235.11).
+Non publié au RO.
+Partie de phrase abrogée par le ch. I de l’O du 15 juin 1998 (RO 1998 1561).
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 1996 (RO 1996 3097).
+
+Ordonnance Interpol
+
+351.21
 Annexe 1
+
 Texte original
 
 Statut
 de l’Organisation internationale de police criminelle
-(INTERPOL)
+(Interpol)
 Entré en vigueur le 13 juin 1956
 
 Dispositions générales
 Art. 1
 L’Organisation dite «Commission internationale de police criminelle» se dénomme
-désormais: «Organisation internationale de police criminelle (INTERPOL)». Son
-siège est en France.
+désormais: «Organisation internationale de police criminelle (Interpol)». Son siège
+est en France.
 Art. 2
 Elle a pour buts:
 a.
@@ -485,15 +598,15 @@ de police dont les fonctions entrent dans le cadre des activités de l’Organis
 La demande d’adhésion doit être présentée au Secrétaire général par l’autorité gouvernementale compétente. L’adhésion ne deviendra définitive qu’après approbation
 par l’Assemblée générale à la majorité des deux tiers.
 
-8
-
-Bureau central national INTERPOL Suisse
+9
 
 351.21
 
+Entraide judiciaire
+
 Structure et fonctionnement
 Art. 5
-L’Organisation internationale de police criminelle (INTERPOL) comprend:
+L’Organisation internationale de police criminelle (Interpol) comprend:
 –
 
 l’Assemblée générale,
@@ -537,6 +650,9 @@ des spécialistes dans les questions inscrites à l’ordre du jour.
 
 Art. 8
 Les fonctions de l’Assemblée générale sont les suivantes:
+
+10
+
 a.
 
 assumer les charges prévues par le présent Statut;
@@ -557,11 +673,9 @@ e.
 
 élire les personnalités aux fonctions prévues par le Statut;
 
-9
+Ordonnance Interpol
 
 351.21
-
-Entraide judiciaire
 
 f.
 
@@ -599,11 +713,11 @@ Le Comité exécutif est composé du Président de l’Organisation, de trois Vi
 Les treize membres du Comité exécutif devront appartenir à des pays différents, en
 tenant compte de la répartition géographique.
 
-10
-
-Bureau central national INTERPOL Suisse
+11
 
 351.21
+
+Entraide judiciaire
 
 Art. 16
 L’Assemblée générale élit parmi les délégués le Président et trois Vice-présidents de
@@ -645,11 +759,11 @@ Art. 20
 Le Comité exécutif se réunit au moins une fois par an sur convocation du Président
 de l’Organisation.
 
-11
+12
+
+Ordonnance Interpol
 
 351.21
-
-Entraide judiciaire
 
 Art. 21
 Dans l’exercice de leurs fonctions, toutes les personnalités composant le Comité
@@ -690,9 +804,6 @@ Art. 25
 Les services permanents de l’Organisation constituent le Secrétariat général.
 Art. 26
 Le Secrétariat général:
-
-12
-
 a.
 
 met en application les décisions de l’Assemblée générale et du Comité exécutif;
@@ -710,9 +821,11 @@ d.
 
 assure l’administration générale de l’Organisation;
 
-Bureau central national INTERPOL Suisse
+13
 
 351.21
+
+Entraide judiciaire
 
 e.
 
@@ -761,15 +874,16 @@ Il participe de plein droit aux débats de l’Assemblée générale, du Comité
 de tous les autres organes qui en dépendent.
 Dans l’exercice de ses fonctions, il représente l’Organisation et non un pays déterminé.
 
-13
+14
+
+Ordonnance Interpol
 
 351.21
 
-Entraide judiciaire
-
 Art. 30
 Dans l’exercice de leurs fonctions, le Secrétaire général et le personnel ne solliciteront, ni n’accepteront d’instructions d’aucun Gouvernement ou d’aucune autorité
-étrangère à l’Organisation. Ils s’abstiendront de toute action qui puisse porter atteinte à leur mission internationale.
+étrangère à l’Organisation. Ils s’abstiendront de toute action qui puisse porter atteinte
+à leur mission internationale.
 De son côte, chaque Membre de l’Organisation s’engage à respecter le caractère exclusivement international de la mission du Secrétaire général et du personnel et à ne
 pas les influencer dans l’exécution de leur tâche.
 Chaque Membre de l’Organisation fera également son possible pour accorder au Secrétaire général et au personnel toutes les facilités pour l’exercice de leurs fonctions.
@@ -802,11 +916,11 @@ Art. 34
 Pour l’étude des questions scientifiques, l’Organisation peut s’adresser à des «Conseillers».
 Art. 35
 Le rôle des Conseillers est uniquement consultatif.
-14
-
-Bureau central national INTERPOL Suisse
+15
 
 351.21
+
+Entraide judiciaire
 
 Art. 36
 Les Conseillers sont désignés pour trois ans par le Comité exécutif. Leur désignation
@@ -840,15 +954,14 @@ Relations avec d’autres organisations
 Art. 41
 Chaque fois qu’elle l’estimera souhaitable, compte tenu des buts et objectifs précisés
 dans le Statut, l’Organisation établira des relations et collaborera avec d’autres organisations internationales, intergouvernementales ou non-gouvernementales.
+Tout texte prévoyant des relations permanentes avec des organisations internationales, intergouvernementales ou non-gouvernementales n’engagera l’Organisation
+qu’après approbation par l’Assemblée générale.
+16
 
-15
+Ordonnance Interpol
 
 351.21
 
-Entraide judiciaire
-
-Tout texte prévoyant des relations permanentes avec des organisations internationales, intergouvernementales ou non-gouvernementales n’engagera l’Organisation
-qu’après approbation par l’Assemblée générale.
 L’Organisation pourra, sur toutes questions de sa compétence, prendre l’avis des organisations internationales non-gouvernementales, ou des organisations nationales
 gouvernementales ou non-gouvernementales.
 Sous réserve d’approbation par l’Assemblée générale, le Comité exécutif ou, en cas
@@ -868,16 +981,20 @@ L’application du présent Statut est fixée par l’Assemblée générale dans
 deux tiers.
 
 Dispositions transitoires
-Art. 45
+Art. 4536
 Tous les organismes qui ont représenté les pays mentionnés à l’appendice sont considérés comme Membres de l’Organisation à moins que, dans un délai de six mois, à
 partir de la mise en vigueur du présent Statut, ils ne déclarent, par l’intermédiaire de
 l’autorité gouvernementale compétente, ne pouvoir accepter le présent Statut.
 
-16
+36
 
-Bureau central national INTERPOL Suisse
+RO 1987 279
+
+17
 
 351.21
+
+Entraide judiciaire
 
 Art. 46
 A la première élection, le mandat d’un des deux Vice-présidents élus cessera au bout
@@ -930,79 +1047,97 @@ Délégué (au singulier) ou Délégués (au pluriel) désigne la ou les personn
 Art. 50
 Le présent Statut entrera en vigueur le 13 juin 1956.
 
-17
+18
 
 351.21
 
-Entraide judiciaire
+Ordonnance Interpol
 
-Appendice28
+Appendice37
 
 Liste des pays auxquels seront applicables
 les dispositions de l’art. 45 du Statut
-Sont membres de l’Organisation au 1er janvier 1987 des services des pays ci-dessous:
+Sont membres de l’Organisation au 1er janvier 2005 des services des pays ci-dessous:
+Afghanistan
+Afrique du Sud
+Albanie
 Algérie
-Allemagne (Rép. féd. d’)
+Allemagne
+Andorre
 Angola
-Antigua-Barbuda
+Antigua et Barbuda
 Antilles néerlandaises
 Arabie saoudite
 Argentine
+Arménie
+Aruba
 Australie
 Autriche
+Azerbaïdjan
 Bahamas
-Bahrein
+Bahreïn
 Bangladesh
 Barbade
+Bélarus
 Belgique
+Belize
 Bénin
-Birmanie
 Bolivie
+Bosnie et Herzégovine
 Botswana
 Brésil
-Brunei
-Burkina-Faso
+Brunéi Darussalam
+Bulgarie
+Burkina Faso
 Burundi
+Cambodge
 Cameroun
 Canada
-Rép. centrafricaine
+Cap-Vert
+République centrafricaine
 Chili
-Chine (Rép. pop. de)
+37
+
+Chine
 Chypre
 Colombie
-Congo
-Corée (Rép. de)
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
+Croatie
 Cuba
-28
-
-18
-
-RO 1987 279
-
 Danemark
 Djibouti
 République dominicaine
 Dominique
 Egypte
+El Salvador
 Emirats arabes unis
 Equateur
+Erythrée
 Espagne
+Estonie
 Etats-Unis d’Amérique
 Ethiopie
-Fidji
+Iles Fidji
 Finlande
 France
 Gabon
 Gambie
+Georgie
 Ghana
+Grande-Bretagne
 Grèce
 Grenade
-Guatémala
+Guatemala
 Guinée
+Guinée Bissau
 Guinée équatoriale
-Guyane
+
+Guyana
 Haïti
 Honduras
 Hongrie
@@ -1015,20 +1150,22 @@ Islande
 Israël
 Italie
 Jamaïque
-
 Japon
 Jordanie
-Kampuchéa
+Kazakhstan
 Kenya
-Kiribati
-Koweit
+Kirghizistan
+Koweït
 Laos
 Lesotho
+Lettonie
 Liban
 Libéria
 Libye
 Liechtenstein
+Lituanie
 Luxembourg
+Macédoine
 Madagascar
 Malaisie
 Malawi
@@ -1036,10 +1173,22 @@ Maldives
 Mali
 Malte
 Maroc
+Iles Marshall
 Maurice
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 11 mars 2005 (RO 2005 1351).
+
+19
+
+351.21
 Mauritanie
 Mexique
+Moldova
 Monaco
+Mongolie
+Mozambique
+Myanmar
+Namibie
 Nauru
 Népal
 Nicaragua
@@ -1049,522 +1198,1778 @@ Norvège
 Nouvelle-Zélande
 Oman
 Ouganda
+Ouzbékistan
 Pakistan
-
-351.21
-
-Bureau central national INTERPOL Suisse
-
 Panama
 Papouasie-NouvelleGuinée
 Paraguay
 Pays-Bas
+
+20
+
+Entraide judiciaire
+
 Pérou
 Philippines
+Pologne
 Portugal
 Qatar
 Roumanie
-Royaume-Uni de
-Grande-Bretagne
-et d’Irlande
-du Nord
+Russie
 Rwanda
 Saint-Lucie
-
-Saint Vincent et
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les
 Grenadines
+Sao Tomé-et-Principe
 Sénégal
+Serbie-et-Monténegro
 Seychelles
-Sierra-Leone
+Sierra Leone
 Singapour
+Slovaquie
+Slovénie
 Somalie
 Soudan
 Sri Lanka
 Suède
+
 Suisse
-Surinam
+Suriname
 Swaziland
 Syrie
+Tadjikistan
 Tanzanie
 Tchad
-
+République tchèque
 Thaïlande
+Timor-este
 Togo
 Tonga
-Trinité et Tobago
+Trinité-et-Tobago
 Tunisie
 Turquie
+Ukraine
 Uruguay
 Venezuela
+Vietnam
 Yémen
-(Rép. arabe du)
-Yougoslavie
-Zaïre
 Zambie
 Zimbabwe
 
-19
+Ordonnance Interpol
 
 351.21
+Annexe 238
 
-Entraide judiciaire
-
-Annexe 2
 Texte original
 
-Règlement
-relatif à la coopération policière internationale
-et au contrôle interne des fichiers
-de l’O.I.P.C. – INTERPOL
-Entré en vigueur le 14 février 1984
+Règlement sur le traitement d’informations
+pour la coopération policière internationale
+Approuvé par l’Assemblée Générale d’Interpol le 1er octobre 2003
+Entré en vigueur le 1er janvier 2004
 
-Première partie:
-Traitement et communication d’informations de police
-dans le cadre du système de coopération policière internationale
-mis en place par l’O.I.P.C. – INTERPOL
-Dispositions générales
 Art. 1
-1 La coopération policière internationale dans le cadre de l’O.I.P.C. – INTERPOL
 
-s’exerce conformément aux buts de l’Organisation énoncés à l’art. 2 de son Statut.
-2 Le présent règlement a pour objectif de protéger contre tout abus les informations
+38
 
-de police traitées et communiquées au sein du système de coopération policière internationale mis en place par l’O.I.P.C. – INTERPOL, notamment en vue de prévenir
-toute atteinte aux droits des individus. A cet effet, il détermine les procédures à observer par les Bureaux centraux nationaux et le Secrétariat général, en ce qui concerne le traitement et la communication des informations de police dans le cadre de
-ce système de coopération.
-Art. 2
-Aux fins du présent règlement, les expressions suivantes s’entendent comme il est
-précisé ci-dessous:
+Définitions
 
-20
+a)
 
-a.
+Une infraction pénale de droit commun: toute infraction visée à l’art. 2 b) du
+Statut et ne tombant pas sous le coup de son art. 3.
 
-«Traitement d’informations»: l’ensemble des opérations relatives à la collecte, l’enregistrement, l’exploitation, la vérification, la modification, la conservation et la destruction d’informations, quel que soit le moyen par lequel
-sont effectuées ces opérations;
+b)
 
-b.
+Une information: toute donnée ou ensemble de données, quelles que soient
+leurs sources et qu’elles présentent un caractère personnel ou non, portant sur
+des faits constitutifs d’infractions pénales de droit commun (conformément à
+l’art. 1 a) ci-dessus), les investigations les concernant, la prévention, la poursuite et la sanction de ces infractions, la disparition de personnes ou
+l’identification de cadavres.
 
-«Information de police»: toute information portant sur des faits constitutifs
-d’infractions pénales de droit commun au sens de l’art. 2, par. (b) du Statut
-et ne tombant pas sous le coup de l’art. 3 du Statut, les investigations les
-concernant, la prévention, la poursuite et la sanction de ces infractions, la
-disparition de personnes ou l’identification de cadavres, à l’exception des informations qui ne concernent aucune affaire pénale individualisée et qui, si
+c)
 
-Bureau central national INTERPOL Suisse
+Une information à caractère personnel: toute donnée concernant une personne physique identifiée ou identifiable, une personne physique identifiable
+étant une personne qu’il est possible d’identifier, directement ou indirectement, en particulier par un numéro d’identification, par un ou plusieurs éléments caractéristiques de son identité, ou encore par ses caractéristiques physiologiques, psychiques, économiques et sociales.
 
-351.21
+d)
 
-elles s’appliquent à une personne physique ou morale, ne permettent en aucune manière de l’identifier.
+Une information particulièrement sensible: toute information à caractère
+personnel révélant l’origine raciale ou ethnique, les opinions politiques, les
+convictions philosophiques, la religion ou autres croyances, ou encore relative à la santé ou à la vie sexuelle.
 
-Traitement d’informations de police par le Secrétariat général
-Art. 3
-1 Aux termes de l’art. 26, al. (b), du Statut, le Secrétariat général fonctionne comme
+e)
 
-centre international dans la lutte contre la criminalité de droit commun. A ce titre, il
-est chargé du traitement d’informations de police.
-2 Sans préjudice des art. 22, par. (d), et 29, al. 1, du Statut de l’O.I.P.C. –
-INTERPOL, le Secrétaire général de l’Organisation détermine la nature et la structure des fichiers tenus par le Secrétariat général et comportant des informations de
-police.
-3 Le traitement d’informations de police par le Secrétariat général à l’intérieur des
+Un Bureau central national: tout organe prévu aux art. 32 et 33 du Statut de
+l’Organisation.
 
-bâtiments et locaux du siège de l’O.I.P.C. – INTERPOL n’est assujetti à aucune législation nationale. Il est effectué conformément aux dispositions du présent règlement et des accords conclus avec l’Etat du siège.
-4 Le traitement d’informations de police par le Secrétariat général s’exerce dans un
+f)
 
-but de prévention et de répression d’infractions pénales de droit commun, au sens de
-l’art. 2, par. (b) du Statut et ne tombant pas sous le coup de l’art. 3 du Statut, dans
-l’intérêt des investigations les concernant, pour la recherche de personnes disparues,
-ainsi que pour l’identification de cadavres. Ces informations peuvent être exploitées
-également dans un but de gestion interne.
-5 Des éléments d’informations de police peuvent faire l’objet d’un traitement dans un
-but de recherche et de publication scientifiques ou dans tout autre but légitime.
-Toutes précautions doivent cependant être prises pour que l’identification des personnes éventuellement concernées soit rendue impossible. En outre, toute information de police ayant fait l’objet d’une publication peut être traitée aux fins d’exploitation bibliothécaire.
+Un service national autorisé: tout service national ou entité ayant une mission de service public et intervenant dans l’application de la loi pénale, ou
+susceptibles d’apporter une aide effective à la coopération policière internationale, qui ont été autorisés par le Bureau central national (art. 1 e) cidessus) de leur pays à traiter directement des informations par le canal de
+l’Organisation et qui ont conclu un accord avec elle à cet effet.
 
-Art. 4
-1 Le Secrétariat général prend les précautions nécessaires afin de préserver le secret
+Nouvelle teneur selon le ch. II al. 2 de l’O du 11 mars 2005 (RO 2005 1351).
 
-et la sécurité des informations de police et d’empêcher que ces informations ne
-soient traitées ou communiquées d’une façon illicite ou abusive.
-2 Les personnels du Secrétariat général sont tenus au secret professionnel.
-
-Art. 5
-1 Le Secrétariat général effectue le traitement des informations de police qui lui sont
-
-communiquées par les Bureaux centraux nationaux ou, avec le consentement du Bureau central national de leur pays, par d’autres services officiels intervenant dans
-l’application de la loi pénale. Ce consentement peut revêtir un caractère général et
-concerner certains de ces services ou certaines catégories d’informations.
 21
 
 351.21
 
 Entraide judiciaire
 
-2 Les Bureaux centraux nationaux doivent entreprendre toute démarche appropriée
-en vue de s’assurer de l’exactitude et de l’actualité des informations de police qui
-sont communiquées par eux ou avec leur consentement au Secrétariat général. Ces
-informations doivent clairement distinguer entre les faits, d’une part, et les déductions et appréciations, d’autre part. Lorsqu’un Bureau central national constate
-qu’une telle information n’est pas ou n’est plus exacte, il doit demander au Secrétariat général de la modifier ou, le cas échéant, de la détruire. A cette fin, il conserve
-pendant une période appropriée, une trace des communications au Secrétariat général, effectuées par lui ou avec son consentement.
-3 Le Secrétariat général n’est que dépositaire des informations de police qui lui sont
-communiquées par un Bureau central national ou avec son consentement. En dehors
-du cas visé à l’al. (5) ci-dessous, il lui est interdit de modifier ou de détruire ces informations de sa propre initiative. Il doit les modifier ou les détruire à la demande de
-ce Bureau central national; il peut les modifier ou les détruire avec son autorisation.
-4 Lorsqu’une même information de police a été communiquée au Secrétariat général
+g)
 
-par plusieurs Bureaux centraux nationaux ou avec leur consentement, et que l’un
-d’eux en demande la modification ou la destruction, le Secrétariat général transmet
-cette demande aux autres Bureaux centraux nationaux concernés. Si l’un de ces derniers ne consent pas à la modification ou à la destruction de l’information, le Secrétariat général prend acte de la demande, maintient l’enregistrement de l’information
-et en informe les Bureaux centraux nationaux concernés et les Bureaux centraux nationaux qui ont obtenu communication de l’information par le Secrétariat général.
-Toute communication ultérieure de l’information par le Secrétariat général sera accompagnée d’une copie de ladite demande.
-5 La destruction, par le Secrétariat général, d’informations de police considérées
+Une entité internationale autorisée: toute entité visée à l’art. 41 du Statut de
+l’Organisation et ayant conclu un accord avec l’Organisation l’autorisant à
+traiter directement des informations par le canal de l’Organisation.
 
-comme périmées en fonction de certains critères généraux sera déterminée par un
-règlement particulier approuvé par l’Assemblée générale.
-Art. 6
-1 Le Secrétariat général peut effectuer un traitement d’informations de police qui:
+h)
 
-a.
+Une entité privée autorisée: toute entité autre que le Secrétariat général et
+celles visées aux points 1 e) à 1 g) ci-dessus et ayant conclu un accord avec
+l’Organisation l’autorisant à traiter directement des informations par le canal
+de l’Organisation.
 
-proviennent de sources accessibles au public;
+i)
 
-b.
+Une entité allogène: toute entité autre que le Secrétariat général et celles
+visées aux art. 1 e) à 1 h) ci-dessus, n’ayant pas conclu d’accord avec
+l’Organisation l’autorisant à traiter directement des informations par son
+canal, et susceptible de recevoir une information du Secrétariat général ou de
+lui en communiquer une.
 
-lui sont adressées:
-aa. par un service officiel, intervenant dans l’application de la loi pénale,
-d’un Etat non membre de l’Organisation, soit de sa propre initiative,
-soit en réponse à une requête formulée par l’Organisation, à la demande
-d’un Bureau central national, auprès d’une mission diplomatique de cet
-Etat;
-bb. par une organisation intergouvernementale dans l’exercice de ses attributions officielles.
+j)
 
-2 Lorsque le Secrétariat général traite une information de police provenant d’une des
+La source de l’information: l’entité ou la personne qui communique
+l’information par le canal de l’Organisation.
 
-sources mentionnées à l’al. (1) ci-dessus, le Secrétariat général la modifie ou, le cas
-échéant, la détruit, lorsqu’il constate qu’elle n’est pas ou n’est plus exacte. S’il en est
-besoin, il entreprend toute démarche appropriée en vue de s’assurer de l’exactitude
-ou de l’actualité de ces informations.
+k)
+
+Le système d’information policière: l’ensemble des bases de données et des
+réseaux de l’Organisation permettant le traitement d’informations par son
+canal pour les besoins de la coopération policière internationale.
+
+l)
+
+Le traitement d’une information: toute opération ou tout ensemble d’opérations appliqué à une information, de manière automatisée ou non, sous quelque forme et sur quelque support que ce soit, de sa réception à sa destruction,
+en passant par son échange.
+
+m) L’intérêt concret pour la police au niveau international: toute information,
+au sens de l’art. 1 b) ci-dessus, susceptible d’intéresser la police ou les autorités chargées de l’application de la loi, en raison de son lien direct avec les
+buts de l’Organisation, telles que définis à l’art. 3.1 ci-après.
+n)
+
+Une notice: tout avis international de l’Organisation, compilant un ensemble
+d’informations enregistrées dans le système d’information policière et émis
+par le Secrétariat général, pour une finalité visée à l’art. 3.1 a) ci-après.
+
+o)
+
+Une analyse criminelle: toute opération de recherche et de mise en évidence
+méthodiques de relations, d’une part entre des données de criminalité ellesmêmes, et d’autre part entre des données de criminalité et d’autres données
+significatives possibles, à des fins de poursuites et de pratiques judiciaire et
+policière.
+
+Art. 2
+a)
+
 22
 
-Bureau central national INTERPOL Suisse
+L’objet et le champ d’application du règlement
+Le présent règlement fixe les conditions et les principales modalités suivant
+lesquelles les informations sont traitées par l’Organisation ou par son canal,
+pour les besoins de la coopération policière internationale (art. 3.1 ci-après),
+voire pour tout autre but légitime (art. 3.2 ci-après), dans le respect des droits
+fondamentaux des individus, conformément à l’art. 2 du Statut de
+l’Organisation et à la Déclaration Universelle des Droits de l’Homme auquel
+ledit article renvoie.
+
+Ordonnance Interpol
 
 351.21
 
-3 Lorsque le Secrétariat général reçoit des informations de police émanant de per-
+b)
 
-sonnes physiques ou morales autres que celles mentionnées à l’al. (1) ci-dessus, et
-étant entendu qu’il lui est interdit de solliciter auprès de ces personnes la communication desdites informations, il enregistre ces informations, et peut les communiquer, accompagnées éventuellement des éléments pertinents en sa possession, aux
-Bureaux centraux nationaux des Etats intéressés. Cette communication faite, ces Bureaux centraux nationaux entreprennent, s’il en est besoin, toute démarche appropriée en vue de s’assurer de l’exactitude et de l’actualité de l’information; celle-ci est
-traitée et communiquée selon les mêmes règles qu’une information de police communiquée au Secrétariat général par ces Bureaux centraux nationaux.
+Le présent règlement s’applique à toute opération de traitement d’informations, par voie automatisée ou dans des fichiers manuels structurés, sur
+quelque support et sous quelque forme que ce soit.
 
-Communication d’informations de police par le Secrétariat général
-Art. 7
-1 Le Secrétariat général donne communication d’informations de police, ou les pu-
+c)
 
-blie, dans les conditions prévues par le présent règlement.
-2 Tout Bureau central national qui communique une information de police au Secré-
+Le Secrétariat général, les Bureaux centraux nationaux, les services nationaux autorisés, les entités internationales autorisées et les entités privées
+autorisées utilisant le système d’information policière et les informations qui
+y transitent, sont tenus de respecter les dispositions du présent Règlement et
+des textes auxquels il renvoie.
 
-tariat général, ou consent à cette communication (art. 5, al. [1]), est réputé avoir consenti à ce que cette information fasse l’objet de communications, dans les conditions
-prévues au présent règlement, par le Secrétariat général, ou par les Bureaux centraux
-nationaux ayant reçu communication de l’information par celui-ci.
-3 L’al. (2) ci-dessus ne s’applique pas à des informations ayant été désignées expres-
+Art. 3
 
-sément, par le Bureau central national ou le service officiel originaire de
-l’information, comme destinées uniquement au Secrétariat général. Dans ce cas, le
-Secrétariat général ne peut donner communication que des éléments de l’information
-strictement nécessaires pour permettre au destinataire de ce renseignement de solliciter la communication de l’information complète auprès du Bureau central national
-compétent.
-4 La communication d’informations de police par le Secrétariat général doit être effectuée sans déformer le contenu de l’information et en indiquant sa source. Lorsque
-le Secrétariat général donne communication d’un résumé élaboré à partir des informations traitées, ou de ses propres déductions ou appréciations, il doit faire en sorte
-que ces renseignements puissent être clairement distingués des informations ellesmêmes.
+Les finalités du traitement de l’information
 
-Art. 8
-1 Les demandes de communication d’informations de police adressées au Secrétariat
-général par un Bureau central national doivent être motivées. Il en est de même pour
-les demandes émanant d’un service officiel intervenant dans l’application de la loi
-pénale, et transmise avec le consentement du Bureau central national de son pays. Ce
-consentement peut revêtir un caractère général et concerner certains services ou certaines catégories de demandes. Le Secrétariat général peut exiger la transmission
-d’un résumé descriptif des faits justifiant l’accès aux informations. Il en refuse la
-communication lorsque la demande n’est pas suffisamment motivée ou qu’elle n’est
+3.1
 
+Le traitement à des fins de coopération policière internationale
+a) Le traitement d’informations par l’Organisation ou par son canal doit
+s’exercer dans un but de prévention, de répression et d’exercice de
+l’action publique relativement aux infractions pénales de droit commun,
+au sens de l’art. 1 a) ci-dessus, dans l’intérêt des investigations les
+concernant et pour les finalités suivantes:
+1. la recherche d’une personne en vue de son arrestation,
+2. l’obtention de renseignements sur une personne qui a commis ou a
+participé, ou qui est susceptible de commettre ou d’avoir participé,
+directement ou indirectement, à une infraction pénale de droit
+commun,
+3. l’information préventive des autorités de police sur les activités
+criminelles d’une personne,
+4. la recherche d’une personne disparue,
+5. la recherche de témoins ou de victimes,
+6. l’identification d’une personne ou d’un cadavre,
+7. la recherche ou l’identification d’objets,
+8. la description ou l’identification des modes opératoires, des infractions commises par des inconnus, des caractéristiques de falsifications ou des contrefaçons, ou encore la saisie d’objets en relation
+avec un trafic.
+b) Le traitement d’informations, tel que visé au point a) du présent article,
+peut également s’effectuer dans le but d’identifier des menaces et des
+réseaux de criminels.
+c) Pour chaque base de données, la finalité du traitement doit être déterminée et explicite.
+
+3.2
+
+Le traitement dans tout autre but légitime
+a) Le Secrétariat général peut, par ailleurs, traiter une information, en
+dehors du système d’information policière, dans tout autre but légitime,
+c’est-à-dire pour des besoins administratifs, ou de recherche et de
+publication scientifiques (historiques, statistiques ou journalistiques), ou
+encore pour la défense des intérêts de l’Organisation, de ceux de ses
+membres ou de son personnel, dans un procès, une transaction, un précontentieux, après une décision de justice ou dans une procédure de
+recours, conformément à l’art. 10.4 ci-après.
 23
 
 351.21
 
 Entraide judiciaire
 
-pas conforme aux buts énoncés à l’art. 3, al. (4) et (5); dans toute autre hypothèse, il
-communique au Bureau central national les informations qui répondent à sa demande. Dans le cas d’une demande émanant d’un service officiel avec le consentement du Bureau central national, la réponse est adressée au Bureau central national,
-sauf si celui-ci a consenti à une réponse directe au service demandeur.
-2 Le Secrétariat général doit, de sa propre initiative, communiquer des informations
+b)
 
-de police à un Bureau central national s’il estime que celui-ci doit intervenir conformément au but énoncé à l’art. 3, al. (4), première phrase. Un Bureau central national
-peut autoriser le Secrétariat général à communiquer, dans ce cas, certaines catégories
-d’informations non seulement au Bureau central national, mais encore à certains autres services officiels de son pays qui interviennent dans l’application de la loi pénale.
-3 Dans les cas visés aux al.
+Art. 4
 
-(1) et (2) ci-dessus, le Secrétariat général adresse copie
-de la communication aux Bureaux centraux nationaux habilités à disposer de
-l’information aux termes de l’art. 5, al. (3) et (4). Dans les cas visés à l’al. (1) cidessus, le Secrétariat général adresse à ces Bureaux centraux nationaux, s’il l’estime
-utile, copie de la demande.
+Un tel traitement fera l’objet d’un règlement d’application au sens de
+l’art. 22 b) 3 ci-après, qui précisera notamment les conditions et les
+délais de conservation des informations ainsi traitées.
+Le rôle du Secrétariat général
 
-4 En dehors des cas visés aux al. (1) et (2) ci-dessus, le Secrétariat général ne peut
+4.1
 
-donner communication d’informations de police traitées en vertu de l’art. 6, al. (1),
-par. (b), ou les publier, qu’après avoir consulté la source de l’information et tenu
-compte de son avis.
-5 Dans toute autre hypothèse, le Secrétariat général ne peut donner communication
+Dispositions générales
+a) Aux termes de l’art. 26 b) du Statut, le Secrétariat général fonctionne
+comme centre international dans la lutte contre la criminalité internationale de droit commun. A ce titre, il est chargé, dans les limites et
+les conditions fixées au présent Règlement, de:
+1. traiter les informations qui lui sont communiquées ou qu’il collecte, en conformité avec la réglementation dont s’est dotée
+l’Organisation en la matière,
+2. veiller au respect des dispositions du présent Règlement et des textes auxquels il renvoie, lors de toute opération de traitement
+d’informations par le canal de l’Organisation,
+3. déterminer la nature et la structure du réseau de télécommunications de l’Organisation et de ses bases de données, sans préjudice
+des art. 22 d) et 29, premier alinéa du Statut de l’Organisation,
+4. développer et maintenir ce réseau de télécommunications et ces bases de données, ainsi que les moyens nécessaires pour permettre
+aux Bureaux centraux nationaux, aux services nationaux autorisés,
+aux entités internationales autorisées et aux entités privées autorisées d’y accéder,
+5. développer et contrôler la sécurité de ce réseau de télécommunications et de ces bases de données,
+6. héberger à l’intérieur de ses locaux les bases de données de
+l’Organisation.
+b) Le Secrétariat général est par ailleurs habilité à entreprendre toute mesure appropriée susceptible de contribuer efficacement à la lutte contre
+la criminalité internationale de droit commun, dans les limites des missions qui lui sont confiées et des dispositions du présent Règlement. A
+ce titre, il peut notamment solliciter une information (art. 4.2 ci-après)
+ou conclure des accords de coopération impliquant l’échange d’informations (art. 4.3 ci-après).
 
-d’une information de police, ni la publier, sans autorisation préalable des Bureaux
-centraux nationaux habilités à disposer de cette information aux termes de l’art. 5,
-al. (3) et (4). Cette autorisation peut revêtir un caractère général et porter sur certaines catégories d’informations et de communications.
-Art. 9
-1 Le Secrétariat général doit conserver une trace des demandes de communication
+4.2
 
-d’informations de police qui lui sont adressées et des communications d’informations de police qu’il effectue, pendant un délai fixé par le règlement visé à l’art. 5,
-al. (5).
-2 Lorsqu’une information de police est modifiée dans ses éléments substantiels ou
-
-détruite en application de l’art. 5, al. (3), ou de l’art. 6, al. (2), le Secrétariat général
-doit en aviser tous les services, organismes et personnes auxquels il a donné communication de l’information, tant qu’il a conservé une trace de cette communication.
-3 Le règlement visé à l’art. 5, al. (5), détermine les conditions dans lesquelles les services, organismes et personnes ayant obtenu communication d’une information de
-police par le Secrétariat général, et les Bureaux centraux nationaux habilités à disposer de l’information aux termes de l’art. 5, al. (3) et (4), doivent être avisés de la
-destruction de cette information, effectuée en vertu dudit règlement.
-4 Lorsqu’il est procédé à la modification d’une information de police à caractère personnel, conformément à l’art. 25, al. (1), le Secrétariat général doit en aviser les Bureaux centraux nationaux habilités à disposer de l’information aux termes de l’art. 5,
+La sollicitation d’informations
+Conformément aux dispositions de l’art. 4.1 b) ci-dessus et sous réserve des
+dispositions de l’art. 4.3 ci-dessous, le Secrétariat général peut solliciter des
+informations notamment dans les cas suivants:
+a) il a des raisons d’estimer que cela est nécessaire pour la poursuite des
+objectifs de l’Organisation et proportionné aux buts poursuivis;
+b) sa démarche s’inscrit dans le cadre d’une affaire ou d’un projet déterminé;
 
 24
 
-Bureau central national INTERPOL Suisse
+Ordonnance Interpol
+
+c)
+d)
+
+e)
 
 351.21
 
-al. (3) et (4), ainsi que tous les services, organismes et personnes auxquels il a donné
-communication de l’information, tant qu’il a conservé une trace de cette communication.
-Art. 10
-Dans la mesure où des informations de police ont fait l’objet d’une publication, leur
-communication dans le cadre de l’exploitation bibliothécaire et leur publication par
-le Secrétariat général ne sont pas soumises aux conditions de l’art. 8, al. (4) et (5).
-Les procédures prévues par l’art. 9 ne sont pas applicables dans ces circonstances.
+sa sollicitation est motivée par le souci de s’assurer de la conformité du
+traitement d’une information au présent Règlement ou de la qualité de
+l’information;
+auprès d’un service national ayant une mission de police ou de justice et
+intervenant dans l’application de la loi pénale, si dans les 45 jours suivant la notification adressée par le Secrétariat général au Bureau central
+national du pays auquel appartient ce service, ledit Bureau ne s’est pas
+opposé à ce que le Secrétariat général sollicite des informations directement auprès dudit service, étant entendu que ce Bureau conserve la
+possibilité de s’y opposer à tout moment.
+la sollicitation d’informations auprès d’une entité allogène n’est pas de
+nature à porter préjudice à l’indépendance de l’Organisation.
 
-Communication d’informations de police
-entre Bureaux centraux nationaux
-Traitement d’informations de police
-par les Bureaux centraux nationaux
-Art. 11
-Les Bureaux centraux nationaux traitent et se communiquent les informations de police dans le respect des législations de leurs Etats, des traités internationaux auxquels
-ceux-ci sont parties, et du Statut de l’O.I.P.C. – INTERPOL. Cette coopération entre
-Bureaux centraux nationaux fera en outre l’objet d’un règlement particulier, approuvé par l’Assemblée générale.
+4.3
 
-Traitement informatisé d’informations de police
-Art. 12
-1 Les art. 3 à 10 du présent règlement sont applicables au traitement d’informations
+La conclusion d’accords de coopération
+a) En cas d’échanges réguliers d’informations avec une entité allogène, ou
+simplement de sollicitation régulière d’informations auprès d’une entité
+allogène, le Secrétariat général doit conclure un accord de coopération à
+cette fin avec ladite entité, aux conditions ci-après visées.
+b) Les dispositions de tout accord de coopération portant sur un traitement
+d’informations doivent être conformes aux dispositions du présent
+règlement et des textes auxquels il renvoie.
+c) Le Secrétariat général sollicite l’avis de la Commission de contrôle des
+fichiers sur la poursuite de la sollicitation d’informations auprès de toute
+entité allogène et sur tout accord de coopération impliquant des opérations de traitement d’informations à caractère personnel, conformément
+au Règlement sur le contrôle des informations à caractère personnel et
+l’accès aux dites informations. Il en sera notamment ainsi pour les cas
+visés aux art. 20.3 a) et 21 a) 5 ci-dessous.
+d) Le Secrétariat général transmet l’avis de la Commission de contrôle des
+fichiers au Comité exécutif qui peut demander l’aménagement de la
+coopération entamée dans le cadre d’un projet ou s’opposer à une telle
+coopération si elle n’a pas encore été mise en œuvre. Il en sera notamment ainsi pour les cas visés aux art. 20.3 b), 21 a) 6 ci-dessous.
+e) Pour toute coopération régulière avec une organisation internationale,
+visée à l’art. 41 du Statut, le Secrétariat général doit obtenir l’autorisation d’y procéder de l’Assemblée générale, et se conformer aux dispositions du Règlement portant sur l’accès au réseau de télécommunications
+et aux bases de données d’Interpol par une organisation intergouvernementale.
+f) Tous les ans, le Secrétariat général dressera la liste des entités avec lesquelles des accords de coopération impliquant un traitement d’informations auront été conclus, et la communiquera à l’Assemblée générale
+et à la Commission de contrôle des fichiers pour information.
 
-de police au moyen d’un système informatisé avec un centre de traitement installé au
-Secrétariat général et ne comportant que des terminaux et des périphériques exploités
-par celui-ci, ainsi qu’à la communication et à la publication des informations ainsi
-traitées.
-2 La création de tout système informatisé international de traitement d’informations
+4.4
 
-de police autre que celui mentionné à l’al. (1), ci-dessus, et comportant un centre de
-traitement installé au Secrétariat général, est subordonnée à l’approbation de
-l’Assemblée générale. La mise en oeuvre d’un tel système fera l’objet d’un règlement particulier approuvé par l’Assemblée générale.
-
+Obligation d’information des entités autorisées
+a) Le Secrétariat général informe les Bureaux centraux nationaux, les services nationaux autorisés, les entités internationales autorisées et les
 25
 
 351.21
 
 Entraide judiciaire
 
-Procédure à suivre en cas de difficultés
-Art. 13
-Les difficultés entre Bureaux centraux nationaux ou entre un Bureau central national
-et le Secrétariat général soulevées par l’application du présent règlement sont en
-principe résolues par voie de concertation. Si celle-ci n’aboutit pas, le Comité exécutif et, si nécessaire, l’Assemblée générale peuvent être saisis.
+b)
 
-Communication d’informations de police dans des circonstances
-particulières
-Art. 14
-Rien dans le présent règlement ne préjuge de la possibilité de communiquer, lorsque
-ceci est justifié par des circonstances particulières, des informations de police provenant d’un Etat membre de l’Organisation, aux organismes et autorités du même Etat
-auxquels les services de cet Etat, intervenant dans l’application de la loi pénale, doivent rendre compte de leurs actes en vertu de la loi.
-
-Deuxième partie
-Contrôle interne des fichiers de l’O.I.P.C. – INTERPOL
-Art. 15
-Une Commission de contrôle est instituée en vue du contrôle interne des fichiers de
-l’O.I.P.C. – INTERPOL. Elle est constituée et fonctionne conformément à l’Echange
-de lettres entre le Gouvernement de la République française et l’O.I.P.C. –
-INTERPOL relatif à l’organisation du contrôle interne des fichiers de cette dernière.
-Art. 16
-La Commission de contrôle est composée de cinq membres de nationalité différente,
-à savoir:
+Art. 5
 
 26
 
-a.
+entités privées autorisées, de toute nouvelle entité ayant conclu un
+accord avec l’Organisation et des droits d’accès et d’utilisation du système d’information policière ainsi octroyés, afin de permettre aux entités sources des informations traitées par ce système de s’opposer éventuellement à l’accès ou à l’utilisation par ces nouvelles entités des
+informations qu’elles communiquent. Il en sera notamment ainsi pour
+les cas visés aux art. 5 b), 17.1 a) 5 et 20.1 b) ci-après.
+A chaque fois que cela s’avère nécessaire et au moins une fois par an, le
+Secrétariat général rappelle aux Bureaux centraux nationaux, aux services nationaux autorisés, aux entités internationales autorisées et aux
+entités privées autorisées, leur rôle et leurs responsabilités liées aux
+informations qu’ils traitent par le canal d’Interpol, notamment au regard
+de l’exactitude de l’information communiquée et de sa pertinence par
+rapport à la finalité recherchée, conformément à l’art. 5 ci-après.
+Le rôle des entités sources d’une information
 
-trois personnalités désignées soit en raison de leur indépendance et de leur
-compétence dans le domaine de la protection des données, soit en raison des
-hautes fonctions qu’elles exercent ou ont exercées dans le domaine judiciaire;
+a)
 
-b.
+Les Bureaux centraux nationaux, les services nationaux autorisés, les entités
+internationales autorisées et les entités privées autorisées restent responsables
+des informations qu’ils communiquent par le système d’information policière
+et qui peuvent être enregistrées dans les fichiers de l’Organisation. A ce titre,
+ils sont tenus:
+1. d’entreprendre toute démarche appropriée afin de s’assurer que ces
+informations remplissent toujours les conditions requises par le présent
+Règlement et les textes auxquels il renvoie, pour pouvoir être traitées
+par l’Organisation,
+2. d’entreprendre toute mesure appropriée afin de garantir l’exactitude et
+la pertinence de l’information et d’informer le Secrétariat général de
+toute modification ou destruction requise de ces informations, ou d’y
+procéder s’ils les ont enregistrées eux-mêmes dans une base de données
+de l’Organisation.
 
-un membre du Comité exécutif de l’Organisation ou son suppléant désignés
-par le Comité exécutif;
+b)
 
-c.
+Les Bureaux centraux nationaux, les services nationaux autorisés, les entités
+internationales autorisées et les entités privées autorisées conservent la maîtrise des informations qu’ils communiquent par le système d’information
+policière et qui peuvent être enregistrées dans les fichiers de l’Organisation.
+A ce titre, ils conservent le contrôle des droits d’accès à ces informations,
+sous réserve des restrictions supplémentaires qui pourraient être imposées
+par le Secrétariat général, conformément à l’art, 8 b) ci-après.
+1. A compter de la notification du Secrétariat général, la source de l’information dispose de 45 jours pour s’opposer:
+i) à l’accès par une nouvelle entité (Bureau central national, service
+national autorisé, entité internationale autorisée ou entité privée autorisée) à une information qu’elle a communiquée,
+ii) au téléchargement d’une information d’une base de données
+d’Interpol dans une base de données nationale.
 
-un expert en informatique ou son suppléant.
+Ordonnance Interpol
 
-Bureau central national INTERPOL Suisse
+2.
+c)
+
+Art. 6
+6.1
 
 351.21
 
-Art. 17
-1 Les personnalités mentionnées à l’art. 16, par. (a), ainsi que leurs suppléants doi-
+La source de l’information conserve la possibilité de s’opposer à tout
+moment à l’une des opérations mentionnées au point 1 ci-dessus.
 
-vent être ressortissants d’un Etat membre de l’Organisation.
-2 Ces personnalités sont désignées selon la procédure suivante: l’une d’entre elles est
+Avant toute utilisation d’une information obtenue par le système d’information policière, les Bureaux centraux nationaux, les services nationaux autorisés, les entités internationales autorisées et les entités privées autorisées
+ayant obtenu une information par le canal d’Interpol s’assurent auprès du Secrétariat général et de la source de l’information qu’elle est toujours exacte et
+pertinente.
+Les bases de données de l’organisation
+Les différentes catégories de bases de données
+Le système d’information policière est composé des bases de données suivantes dans lesquelles peuvent être enregistrées les informations échangées
+par le réseau de l’Organisation.
+a) La base de données centrale: elle est la principale base de données de
+l’Organisation dans laquelle sont a priori traitées les informations reçues
+ou obtenues par le Secrétariat général, et les éléments d’informations
+qui permettent de la gérer conformément à la présente réglementation et
+aux textes auxquels elle renvoie.
+b) Les bases de données spécialisées:
+1. Les bases de données annexes à la base de données centrale: elles
+sont reliées à la base de données centrale par un système d’index,
+conformément à l’art. 6.1 d) ci-après, et contiennent des informations qui, en raison de leur spécificité, ne peuvent pas être enregistrées directement dans la base de données centrale.
+2. Les extractions: il s’agit de bases de données, éventuellement
+reliées au système d’index, conformément à l’art. 6.1 d) ci-après,
+qui contiennent des informations traitées dans une autre base de
+données de l’Organisation, puis recopiées dans lesdites bases.
+3. Les bases de données autonomes: elles ne sont pas reliées à la base
+de données centrale par le système d’index, dans un but de sécurité.
+c) Les fichiers d’analyse: il s’agit de fichiers de travail créés aux fins de
+procéder à une analyse criminelle au sens de l’art. 1 o) ci-dessus.
+d) Le système d’index: il s’agit d’une application automatisée permettant
+de relier entre elles les informations et les bases de données du système
+d’information policière afin de faciliter la gestion et la recherche
+d’informations ou encore d’informer l’utilisateur sur le lieu où une
+information peut être enregistrée, notamment pour la coordination des
+travaux d’analyse dont l’information fait l’objet, dans le respect des restrictions d’accès à l’information imposées par sa source, conformément
+à l’art. 5 b) ci-dessus.
 
-choisie par l’Organisation, l’autre par le Gouvernement de l’Etat du siège et la troisième d’un commun accord par les deux autres. Cette dernière personnalité, qui préside la Commission de contrôle, est choisie en raison des hautes fonctions qu’elle
-exerce ou a exercées dans le domaine judiciaire. A défaut d’accord, la troisième personnalité est désignée par le Secrétaire général de la Cour permanente d’arbitrage.
-Chacune de ces personnalités a un suppléant désigné dans les mêmes conditions.
-3 L’expert en informatique et son suppléant mentionnés à l’art. 16, par. (c), sont dé-
+6.2
 
-signés par le Président de la Commission sur une liste de cinq candidats proposée
-par l’Organisation.
-Art. 18
-1 La personnalité à choisir par l’Organisation conformément à l’art. 17, al. (2), ainsi
-que son suppléant, sont désignés par le Comité exécutif parmi les candidats présentés
-par les Etats membres de l’Organisation. Les candidatures doivent comporter les renseignements permettant d’apprécier la conformité de la candidature avec l’art. 16,
-par. (a).
-2 La liste des cinq candidats experts en informatique, à proposer par l’Organisation
-
-conformément à l’art. 17, al. (3), est dressée par le Comité exécutif. Les candidats
-sont désignés parmi les experts en informatique dont la candidature est présentée par
-les Etats membres de l’Organisation. Ces candidatures doivent comporter les renseignements permettant d’apprécier la qualification des candidats en tant qu’experts en
-informatique.
-3 Les membres de la Commission doivent connaître au moins l’une des langues de
-
-travail du Secrétariat général de l’Organisation.
-4 La durée du mandat des membres de la Commission et de leurs suppléants est de
-trois ans, à compter de la date de désignation du cinquième membre de la Commission. Ce mandat est renouvelable une fois.
-5 Les
-
-suppléants remplacent les membres titulaires de la Commission en cas
-d’empêchement.
-6 Lorsqu’un membre de la Commission n’est plus en mesure d’exercer sa fonction,
-ou a démissionné, son suppléant devient membre de la Commission à sa place. Dans
-ce cas, il est procédé à la désignation d’un nouveau suppléant pour la durée du mandat qui reste à courir. Il en est de même lorsqu’un suppléant n’est plus en mesure
-d’exercer sa fonction ou a démissionné.
-
-Art. 19
-1 Dans l’exercice de leurs fonctions, les membres de la Commission ne solliciteront
-ni n’accepteront des instructions de quiconque.
-
+Conditions de création et de suppression de bases de données
+a) Pour toute nouvelle base de données ou toute suppression de bases de
+données, le Secrétariat général informe:
 27
 
 351.21
 
 Entraide judiciaire
 
-2 Sans préjudice de l’art. 23, ph. 1, les membres de la Commission sont tenus au se-
+1.
 
-cret professionnel en ce qui concerne les faits dont ils ont obtenu connaissance dans
-l’exercice ou à l’occasion de l’exercice de leur fonction.
-Art. 20
-La liste des fichiers informatisés ou non et leur finalité sont communiquées à la
-Commission de contrôle par le Secrétaire général.
-Art. 21
-1 La Commission se réunit au moins une fois par an. Elle est convoquée par son Pré-
+b)
 
-sident après consultation du Secrétaire général ou de son représentant.
-2 La Commission ne peut siéger que lorsqu’au moins quatre de ses membres, dont le
+c)
 
-Président ou son suppléant, sont présents.
-3 La Commission prend ses décisions à la majorité simple. En cas d’égalités des
-voix, celle de son Président est prépondérante.
-4 Le Secrétaire général de l’Organisation ou son représentant prête son concours à la
+d)
+e)
 
-Commission de contrôle.
-5 Le Secrétariat général assure le secrétariat de la Commission.
-6 Le Secrétariat général conserve, pour une période de temps appropriée, une trace
-
-de toute vérification, de tout acte d’investigation et de toute décision de la Commission.
-Art. 22
-La Commission de contrôle s’assure que les informations à caractère personnel contenues dans les fichiers sont:
-a.
-
-obtenues et traitées conformément au Statut de l’Organisation et à l’interprétation qui en est donnée par les organes compétents de l’Organisation;
-
-b.
-
-enregistrées pour des finalités déterminées et ne sont pas utilisées de manière
-incompatible avec ces finalités;
-
-c.
-
-exactes;
-
-d.
-
-conservées pendant une durée limitée dans les conditions fixées par l’Organisation.
-
-Art. 23
-La Commission tient à la disposition de tout ressortissant ou résident permanent
-d’un Etat membre de l’Organisation la liste des fichiers mentionnée à l’art. 20. A
-leur demande, elle vérifie que les informations à caractère personnel éventuellement
-détenues par l’Organisation à leur sujet répondent aux conditions énumérées à
-l’art. 22. Elle notifie au demandeur que ces vérifications ont été opérées.
+Art. 7
 
 28
 
-Bureau central national INTERPOL Suisse
+la Commission de contrôle des fichiers, si la base contient ou est
+reliée à des informations à caractère personnel, et sollicite son avis,
+et
+2. le Comité exécutif, à qui le Secrétariat général transmet, le cas
+échéant, l’avis de la Commission de contrôle des fichiers, et qui
+conserve la possibilité de demander la suppression ou la modification de toute base.
+Tous les ans, le Secrétariat général transmet à l’Assemblée générale et à
+la Commission de contrôle des fichiers la liste de toutes les nouvelles
+bases de données développées, en indiquant notamment leur place dans
+l’ensemble du système d’information policière, leur finalité, la nature
+des informations qu’elles accueillent et les droits d’accès attachés à
+chaque base.
+La création de bases de données spécialisées, au sens de l’art. 6.1 b)
+ci-dessus, doit être réservée aux seuls cas où:
+1. cela s’avère nécessaire et pertinent pour des questions techniques,
+juridiques, ou de sécurité, ou encore pour faciliter le traitement
+d’une information, sécuriser la gestion des droits d’accès à ladite
+information, voire son étude dans le cadre d’un projet concernant
+le renseignement ou l’analyse criminelle;
+2. cela n’est pas susceptible de porter atteinte à l’intégrité, la sécurité,
+l’actualité ou la pertinence de l’information traitée dans ces bases.
+Tel pourra notamment être le cas pour le traitement d’informations particulièrement sensibles ou en raison de la sensibilité particulière du sujet
+traité.
+Les conditions additionnelles de création et de suppression des bases de
+données seront déterminées dans un règlement d’application, tel que
+visé à l’art. 22 ci-après.
+Le droit de traiter une information
+
+a)
+
+Toute information transmise par le canal de l’Organisation ou obtenue par le
+Secrétariat général peut être traitée dans les fichiers de l’Organisation, si et
+seulement si:
+1. les conditions de traitement visées au présent Règlement et aux textes
+auxquels il renvoie sont réunies, et
+2. sous réserve des restrictions liées à son traitement, imposées par la
+source de l’information.
+
+b)
+
+Les dispositions du présent règlement ne s’appliquent pas aux demandes
+d’accès des particuliers aux fichiers de l’Organisation, lesquelles:
+1. doivent être transmises à la Commission de contrôle des fichiers,
+conformément au Règlement relatif au contrôle des informations à
+caractère personnel et à l’accès aux dites informations, visé à l’art. 24
+ci-après, et
+2. ne doivent pas être traitées dans le système d’information policière.
+
+Ordonnance Interpol
+
+Art. 8
 
 351.21
 
-Art. 24
-1 En vue du contrôle prévu à l’art. 22, la Commission a libre accès aux fichiers de
+La confidentialité d’une information
 
-l’Organisation.
-2 Pour mener à bien les vérifications prévues aux art. 22 et 23, la Commission peut
+a)
 
-consulter le Secrétaire général, tout membre du Secrétariat général, le Comité exécutif et les Bureaux centraux nationaux.
-3 La Commission ne peut demander au Comité exécutif de faire procéder à la modi-
+La source de l’information, qu’il s’agisse d’un Bureau central national, d’un
+service national autorisé, de l’entité internationale autorisée ou de l’entité
+privée autorisée, détermine son niveau de confidentialité, et ce faisant, elle
+classifie l’information.
 
-fication d’informations, conformément à l’art. 25, al. (1), qu’après avoir entendu le
-Secrétaire général ou son représentant, et consulté les Bureaux centraux nationaux
-des Etats éventuellement concernés.
-4 Lorsque, dans les cas visés à l’art. 23, ph. 2, la saisie de la Commission est manifestement abusive, notamment en raison du nombre ou du caractère répétitif ou systématique des demandes, la Commission peut s’abstenir de procéder aux vérifications et n’est pas tenue de répondre au demandeur.
+b)
 
-Art. 25
-1 La Commission de contrôle fait part au Comité exécutif de l’Organisation du ré-
+Le Secrétariat général peut attribuer à l’information un niveau de confidentialité supérieur à celui indiqué par sa source, au regard des risques que son
+traitement, et plus particulièrement sa divulgation, peuvent faire courir à la
+coopération policière internationale ou à l’Organisation, son personnel et ses
+pays membres.
 
-sultat de ses investigations afin que les organes compétents de l’Organisation procèdent aux modifications nécessaires.
-2 La Commission de contrôle dresse annuellement, pour l’information du Comité
-exécutif et transmission éventuelle à l’Assemblée générale, un rapport de ses activités.
+c)
 
-Art. 26
-La Commission détermine elle-même sa procédure, dans la mesure où celle-ci n’est
-pas réglée dans le présent règlement.
+Le Secrétariat général détermine, de la même manière, le niveau de confidentialité de la plus value qu’il apporte à l’information, notamment lorsqu’il réalise un travail d’analyse ou émet une notice, étant entendu qu’il doit respecter les restrictions à la retransmission de l’information imposées par la source
+de l’information mentionnée dans l’analyse.
 
-Dispositions finales
-Art. 27
-1 Le présent règlement constitue une annexe au Règlement général de l’Organisation.
-2 Le présent règlement entre en vigueur le même jour29 que l’Echange de lettres entre
-le Gouvernement de la République française et l’O.I.P.C. – INTERPOL relatif à
-l’organisation du contrôle interne des fichiers de cette dernière.
-3 Toute disposition interne de l’Organisation est abrogée dans la mesure où elle est
+d)
 
-incompatible avec le présent règlement.
+Le Secrétariat général peut également classifier une base de données dans les
+mêmes conditions que celles indiquées ci-dessus.
 
-29
+e)
 
-14 fév. 1984
+Le Secrétariat général pourra établir, en coordination avec les entités concernées, des tables d’équivalence entre les niveaux de classification qu’il applique et ceux appliqués par les Bureaux centraux nationaux, les services nationaux autorisés, les entités internationales autorisées et les entités privées
+autorisées, chaque fois que cela s’avèrera nécessaire.
 
+f)
+
+Des règles d’application détermineront les différents niveaux de confidentialité des informations et préciseront les conditions attachées à chacun d’entre
+eux.
+
+Art. 9
+
+La sécurité du traitement
+
+a)
+
+Le Secrétariat général entreprend toute mesure appropriée afin de préserver
+la sécurité, c’est à dire l’intégrité et la confidentialité, des informations
+communiquées et traitées par le système d’information policière.
+
+b)
+
+Pour ce faire, il doit notamment développer les outils techniques, juridiques
+et procéduraux appropriés pour que seules les personnes autorisées puissent
+accéder à une information.
+
+c)
+
+Le Secrétariat général entreprend toute démarche appropriée en vue de:
+1. n’autoriser l’accès à une information ou à une base de données qu’aux
+seules personnes dont les fonctions ou attributions sont liées à la finalité
+du traitement de l’information concernée ou dans la base concernée,
+2. protéger l’information qu’il traite contre toute forme de traitement non
+autorisé ou accidentel, tels que son altération (sa modification, sa destruction, sa perte) ou l’accès et l’utilisation non autorisés de ladite
+information,
+3. vérifier et déterminer que seules les personnes autorisées ont effectivement accédé à l’information,
 29
 
 351.21
+
+Entraide judiciaire
+
+4.
+d)
+
+En cas d’intrusion ou de tentative d’intrusion grave dans le réseau ou dans
+une base de données de l’Organisation, ou encore d’atteinte ou de tentative
+d’atteinte à l’intégrité ou à la confidentialité d’une information, le Secrétariat
+général est tenu d’en informer le Bureau central national ou l’entité autorisée, visée aux art. 1 e) à 1 g) qui en est la source, le Comité exécutif et la
+Commission de contrôle des fichiers.
+
+e)
+
+Le personnel de l’Organisation est tenu de protéger la confidentialité et la
+sécurité des informations traitées par l’Organisation. Le Secrétariat général
+élabore des règles d’application établissant les obligations du personnel
+d’Interpol relativement à la protection et au contrôle de la confidentialité et
+de la sécurité des informations détenues, conformément à l’art. 22 b) 1
+ci-dessous.
+
+Art. 10
+10.1
 
 30
+
+être à même de restaurer dans les plus brefs délais ses bases de données,
+en cas d’avarie sur le système d’information policière.
+
+Les conditions générales de traitement d’une information
+Dispositions générales
+a) Le traitement d’une information par le canal d’Interpol ne peut s’effectuer qu’aux conditions cumulatives suivantes:
+1. il est conforme au Statut et aux règles de l’Organisation applicables
+en la matière;
+2. il répond à l’une des finalités visées à l’art. 3 du présent règlement
+et aux exigences de l’art. 2 dudit règlement;
+3. il est pertinent et lié à des affaires présentant un intérêt concret
+pour la police au niveau international;
+4. le traitement n’est pas de nature à porter atteinte aux buts de
+l’Organisation, à son image ou à ses intérêts, à la confidentialité
+(conformément à l’art. 8 ci-avant) ou à la sécurité (conformément à
+l’art. 9 ci-avant) des informations;
+5. l’information a été traitée par sa source dans le cadre des lois existant dans son pays, conformément aux conventions internationales
+auxquelles ce dernier est partie et au Statut de l’O.I.P.C.-Interpol.
+b) L’information est a priori considérée comme exacte et pertinente, lorsqu’elle est communiquée par un Bureau central national, un service
+national autorisé, une entité internationale autorisée ou une entité privée
+autorisée.
+c) En cas de doutes quant au respect des critères, ci-dessus énumérés,
+autorisant le traitement d’une information le Secrétariat général consulte
+sa source, voire – conformément à l’art. 12 a) ci-dessous – le Bureau
+central national concerné par l’information s’il n’est pas la source de
+l’information, et entreprend toute autre démarche appropriée en vue de
+s’assurer que ces critères sont effectivement remplis. Dans ce cas,
+l’information peut être enregistrée en vue d’obtenir des informations
+complémentaires susceptibles d’autoriser sa conservation dans le sys-
+
+Ordonnance Interpol
+
+d)
+
+e)
+
+351.21
+
+tème d’information policière. Tel peut notamment être le cas lorsque
+l’information provient d’une entité allogène.
+Le Secrétariat général prend toute mesure conservatoire appropriée afin
+de prévenir tout préjudice direct ou indirect que pourrait causer
+l’information aux pays membres, à l’Organisation ou à son personnel, et
+ce, dans le respect des droits fondamentaux des personnes que
+l’information concerne, conformément à l’art. 2 du Statut de l’Organisation et à la Déclaration universelle des droits de l’homme.
+Le traitement d’informations dans la base de données centrale et dans
+les bases de données spécialisées, notamment pour les fichiers d’analyse
+criminelle, fera l’objet de règles d’application destinées à déterminer la
+finalité de la base concernée, la nature des informations pouvant y être
+enregistrées et les modalités de traitement d’informations dans ladite
+base, conformément à l’art. 22 b) 2 ci-après.
+
+10.2
+
+Dispositions propres aux informations particulièrement sensibles
+a) Une information particulièrement sensible ne peut être traitée, sous
+quelque forme et sur quelque support que ce soit, que si:
+1. elle est pertinente et présente une valeur criminalistique particulièrement importante pour la poursuite des buts de l’Organisation
+et des finalités du traitement, visées à l’art. 3.1 a) du présent
+Règlement,
+2. elle est toujours liée à une ou plusieurs autres informations traitées
+par l’Organisation,
+3. elle est décrite sous une forme objective et ne comporte aucun
+jugement ou commentaire discriminatoire.
+b) Le traitement de ces informations fera l’objet de règles d’application,
+conformément à l’art. 22 b) 4 ci-après.
+
+10.3
+
+Dispositions propres aux informations extraites
+Le Secrétariat général ne peut recopier une information dans une extraction
+(comme il a été défini à l’art. 6.1 b) 2 ci-dessus) que si les conditions suivantes sont réunies:
+a) Le Bureau central national, le service national autorisé, l’entité internationale autorisée ou l’entité privée autorisée qui est la source de
+l’information, ne s’est pas opposé à la copie de l’information dans
+l’extraction concernée.
+b) La copie de l’information dans une extraction n’est pas susceptible de
+porter atteinte aux buts de l’Organisation, à son image, à ses intérêts, ou
+encore à l’intégrité, la sécurité, l’actualité ou la pertinence de l’information recopiée, et est effectuée dans le respect des droits fondamentaux des personnes que l’information concerne, conformément à l’art. 2
+du Statut de l’Organisation et à la Déclaration universelle des droits de
+l’homme.
+c) L’information concernée est recopiée à l’identique.
+
+10.4
+
+Dispositions propres au traitement dans tout autre but légitime (cf. art. 3.2 cidessus)
+31
+
+351.21
+
+Entraide judiciaire
+
+a)
+
+b)
+
+10.5
+
+Art. 11
+
+32
+
+Une information ne peut être conservée par le Secrétariat général dans
+tout autre but légitime visé à l’art. 3.2 ci-dessus, que si elle est traitée
+dans une base de données autonome, hors du système d’information
+policière. Elle ne peut alors pas être utilisée à des fins de coopération
+policière.
+Des règles d’application préciseront les conditions et les modalités de
+traitement d’une information dans tout autre but légitime, conformément à l’art. 22 ci-après.
+
+Les dispositions propres au traitement des notices
+a) Les notices sont émises par le Secrétariat général, soit de sa propre initiative, soit à la demande d’un Bureau central national, d’un service
+national autorisé ou d’une entité internationale autorisée, conformément
+à l’art. 1 n) ci-dessus et aux règles d’application visées à l’art. 22 b) 5
+ci-après.
+b) Avant d’émettre une notice et de la diffuser, notamment à des entités
+autres que les Bureaux centraux nationaux, le Secrétariat général évalue
+la nécessité et l’opportunité d’y procéder au regard des art. 2 et 3 du
+présent règlement et des mesures de sécurité qui s’imposent, en tenant
+compte des risques qu’une telle diffusion de la notice peut faire courir à
+la coopération policière internationale, à l’Organisation, son personnel
+et ses pays membres.
+Les modalités générales de traitement d’une information
+
+a)
+
+Quels que soient le support ou la forme du traitement d’une information, le
+Secrétariat général y procède:
+1. de manière à distinguer les informations d’origine, d’une part, et les
+déductions et appréciations qui en découlent, d’autre part, notamment
+dans le cadre des travaux de renseignement et d’analyses criminelles,
+2. sans en déformer son contenu,
+3. en indiquant:
+i) la (les) source(s) de l’information,
+ii) le niveau de confidentialité de l’information, en détaillant l’étendue
+de l’accès et de l’utilisation, ou les restrictions d’accès et
+d’utilisation de l’information qui sont requises par sa source, voire
+par le Secrétariat général,
+iii) le statut de la personne concernée par l’information, conformément
+aux dispositions à déterminer dans des règles d’application,
+iv) la date limite d’examen de la nécessité de conserver l’information,
+calculée conformément aux dispositions de l’art. 13 ci-dessous.
+
+b)
+
+Lorsque le Secrétariat général traite une ou plusieurs informations concernant une ou plusieurs personnes impliquées, ou susceptibles d’être impliquées, dans une même affaire ou dans plusieurs affaires criminelles liées
+entre elles, qu’il traite également, il lie ces informations, sauf en cas
+d’opposition expresse de sa source.
+
+Ordonnance Interpol
+
+Art. 12
+
+351.21
+
+La sollicitation par le Secrétariat général de la source
+de l’information traitée
+
+Le Secrétariat général doit solliciter la source de l’information dans les cas suivants:
+a)
+
+lorsque le Secrétariat général a des raisons de penser que ne sont plus réunies
+les conditions de traitement visées au présent règlement et aux textes auxquels il renvoie, conformément à l’art. 10.1 ci-dessus;
+
+b)
+
+au plus tard, six mois avant l’échéance de la date limite d’examen de la
+nécessité de conserver une information concernant une personne faisant
+l’objet d’une notice ou recherchée, pour demander à la source de l’information si elle estime que son maintien dans les fichiers de l’Organisation
+reste nécessaire et pertinent, et
+
+c)
+
+si trois mois avant la date limite d’examen de la nécessité de conserver une
+information concernant une personne faisant l’objet d’une notice ou recherchée, la source de l’information n’a pas répondu à la sollicitation du Secrétariat général, ce dernier lui adresse une nouvelle sollicitation.
+
+Art. 13
+
+Le calcul de la date limite d’examen de la nécessité de conserver
+une information
+
+a)
+
+Le point de départ du calcul de la date limite d’examen de la nécessité de
+conserver une information est la date de réception de l’information enregistrée.
+
+b)
+
+La nécessité de conserver une information à caractère personnel est examinée au plus tard tous les 5 ans, sous réserve de délais plus courts requis,
+notamment par la source de l’information.
+
+c)
+
+La date limite d’examen de la nécessité de conserver une information, sur
+quelque support et sous quelque forme que ce soit, concernant une personne
+recherchée ou faisant l’objet d’une demande de renseignements au niveau international est reportée de la durée pendant laquelle la personne se trouve
+privée de sa liberté, dans le cadre d’une procédure judiciaire pénale.
+
+Art. 14
+
+Les cas de report de la date limite d’examen de la nécessité
+de conserver une information
+
+a)
+
+Lorsqu’une information est liée à un ensemble d’autres informations concernant une même ou plusieurs mêmes personnes, impliquées ou susceptibles
+d’être impliquées dans une même affaire ou un ensemble d’affaires liées
+entre elles, le Secrétariat général peut reporter la date limite d’examen de la
+nécessité de conserver ladite information jusqu’à la date limite d’examen de
+la nécessité de conserver ces autres informations.
+
+b)
+
+Le Secrétariat général peut reporter de 5 ans maximum la date limite
+d’examen de la nécessité de conserver une information pour l’un des cas suivants:
+
+33
+
+351.21
+
+Entraide judiciaire
+
+1.
+2.
+
+3.
+
+4.
+
+c)
+
+En tout état de cause, le report de la date limite d’examen de la nécessité de
+conserver une information, sous quelque forme et sur quelque support que ce
+soit, n’est possible que si restent réunies les conditions de son traitement prévues au présent règlement et aux textes auxquels il renvoie.
+
+d)
+
+Lorsque le Secrétariat général peut appliquer l’une des dispositions du présent article il doit indiquer les faits ou les motifs justifiant le report de la date
+limite d’examen de la nécessité de conserver une information.
+
+e)
+
+A chaque fois que survient une date limite d’examen de la nécessité de
+conserver une information, le Secrétariat général applique les art. 14 a) à
+14 d) ci-dessus.
+
+Art. 15
+15.1
+
+34
+
+dans les six derniers mois précédant cette date limite, la source de
+l’information a informé le Secrétariat général que la conservation de
+ladite information dans les fichiers de l’Organisation est nécessaire;
+la source de l’information n’a pas demandé le report de la date limite
+d’examen de la nécessité de la conserver, mais le Secrétariat général
+estime que l’information reste pertinente et présente toujours un intérêt
+concret pour la police au niveau international; toutefois, tel ne pourra
+pas être le cas si la source de l’information a émis une opposition de
+principe à la possibilité pour le Secrétariat général de reporter la date
+limite d’examen de la nécessité de conserver l’information en cas de
+silence de sa part;
+la source de l’information ou le pays auquel la source est rattachée,
+n’est plus susceptible de la mettre à jour, du fait de circonstances techniques, mécaniques ou autres empêchant toute transmission, et le Secrétariat général estime que l’information reste pertinente et présente toujours un intérêt concret pour la police au niveau international;
+conformément à l’art. 15.2 c) 2 ci-après et sous réserve des dispositions
+de l’art. 15.2 c) 3 ci-dessous, est atteinte la finalité première pour
+laquelle l’information, concernant une personne recherchée ou faisant
+l’objet d’une demande de renseignements, a été enregistrée, mais le
+Secrétariat général estime, dans des circonstances exceptionnelles, que
+ladite information reste pertinente et présente toujours un intérêt concret
+pour la police au niveau international.
+
+Les cas de modification, de verrouillage ou de destruction
+d’une information
+A l’initiative de la source d’une information
+a) Le Secrétariat général modifie, verrouille ou détruit l’accès à une
+information lorsque la source le lui demande, sous réserve des autres
+dispositions du présent art. 15, conformément et dans les limites du présent Règlement.
+b) Lorsque plusieurs entités sont la source d’une même information et
+qu’une seule d’entre elles demande sa modification, son verrouillage ou
+sa destruction, le Secrétariat général demande aux autres sources visées
+aux art. 1 e) à 1 h) ci-dessus si elles souhaitent également y procéder:
+
+Ordonnance Interpol
+
+1.
+2.
+
+15.2
+
+351.21
+
+si tel est le cas, l’information est modifiée, verrouillée ou détruite
+comme requis;
+dans le cas contraire, la demande de modification, de verrouillage
+ou de destruction doit être indiquée; en cas de demande de destruction de l’information, le nom de la source qui procède à cette
+demande doit être retiré de la liste des sources de l’information.
+
+A l’initiative d’une entité autre que la source de l’information
+a) Lorsque la demande de modification, de verrouillage ou de destruction
+de l’information est communiquée par une entité autre que la source de
+l’information, le Secrétariat général évalue d’abord si les conditions de
+traitement de ladite information sont réunies. Ensuite, il consulte la
+source de l’information, voire tout Bureau central national éventuellement concerné, et entreprend toute autre démarche appropriée en vue de
+déterminer la possibilité et la nécessité de procéder à l’action requise.
+b) Après consultation de la source de l’information, voire du Bureau central national concerné, conformément aux art. 10.1 c) et 12 a) ci-dessus,
+le Secrétariat général modifie, verrouille ou détruit de son initiative une
+information s’il dispose d’éléments pertinents et concrets permettant de
+considérer que la conservation en l’état de l’information ou des droits
+d’accès à ladite information risqueraient de contrevenir à l’un des critères de traitement d’une information visés au présent règlement et aux
+textes auxquels il renvoie, ou de porter préjudice à la coopération policière internationale, à l’Organisation, à son personnel ou aux droits fondamentaux de la personne que l’information concerne, conformément à
+l’art. 2 du Statut de l’Organisation.
+c) Par ailleurs, sous réserve des dispositions de l’art. 16.2 ci-après, le
+Secrétariat général détruit une information, sous toutes ses formes, dans
+les cas suivants:
+1. la finalité pour laquelle l’information a été traitée est atteinte, sous
+réserve des dispositions de l’art. 14 b) 4 ci-dessus et du point 2
+ci-après,
+2. au maximum 5 ans après le report de la date limite d’examen de la
+nécessité de conserver une information qui a été effectué en vertu
+de l’art. 14 b) 4 ci-dessus;
+3. le Secrétariat général dispose d’éléments concrets permettant de
+considérer que la personne recherchée ou faisant l’objet d’une
+demande de renseignements au niveau international a été mise hors
+de cause pour les faits ayant justifié l’enregistrement d’informations la concernant, ou bien est décédée, ou encore était disparue et
+a été retrouvée vivante ou décédée en cas de recherche dans
+l’intérêt des familles; il est entendu que dans ce cas, le Secrétariat
+général a préalablement entrepris toute autre démarche appropriée
+en vue d’obtenir la confirmation des éléments en question auprès
+de la source de l’information concernée, conformément à l’art. 15.2
+a) ci-dessus;
+
+35
+
+351.21
+
+Entraide judiciaire
+
+4.
+5.
+
+15.3
+
+Art. 16
+16.1
+
+36
+
+la source de l’information ou le pays auquel cette source est rattachée n’est plus susceptible de la mettre à jour, sous réserve de l’art.
+14 b) 3 ci-dessus,
+la date limite d’examen de la nécessité de conserver une information est arrivée à échéance, l’entité ayant demandé son émission
+n’a pas manifesté la nécessité de la maintenir, et le Secrétariat
+général n’a pas estimé nécessaire ou possible l’application de
+l’art. 14 b) 3 ci-dessus.
+
+Dispositions propres aux notices
+a) Lorsque les informations à l’origine d’une notice sont modifiées, le
+Secrétariat général évalue la nécessité de conserver ladite notice. Le cas
+échéant, il modifie la notice.
+b) Lorsque les informations à l’origine d’une notice sont détruites, le
+Secrétariat général doit également détruire la notice.
+c) Lorsque le Secrétariat général annule une notice, il peut conserver les
+informations à l’origine de ladite notice ou dudit signalement pendant
+une période de 5 ans maximum, conformément aux dispositions de l’art.
+14 a) 5 ci-dessus, sauf dans le cas visé au point 15.2 c) 3 ci-dessus.
+Les conséquences de la modification, du verrouillage
+ou de la destruction d’une information
+Les actions entreprises par le Secrétariat général
+a) Lorsque le Secrétariat général modifie, verrouille ou détruit, en vertu de
+l’art. 15.2 b), une information communiquée par un Bureau central
+national, un service national autorisé, une entité internationale autorisée
+ou encore une entité privée autorisée, et concernant une personne
+recherchée ou faisant l’objet d’une demande de renseignement:
+1. il en informe la source de l’information, et explique les raisons
+ayant motivé l’opération, sauf lorsque:
+i) la modification, le verrouillage ou la destruction de l’information lui aurait été annoncée dans les 3 mois précédant la date
+effective de ladite destruction,
+ii) la destruction porte sur une information ne présentant pas un
+caractère personnel;
+2. il indique les raisons pour lesquelles il a modifié, verrouillé ou
+détruit l’information;
+3. il modifie, verrouille ou détruit de la même manière toute copie de
+l’information dans toute autre base de données du système
+d’information policière de l’Organisation;
+4. il évalue les conséquences de cette action sur l’ensemble des opérations de traitement de l’information concernée et de celles qui lui
+sont liées. Si nécessaire, il prend toute mesure qui s’imposerait
+alors.
+
+Ordonnance Interpol
+
+351.21
+
+16.2
+
+La conservation d’éléments d’une information
+a) Lorsque le Secrétariat général détruit une information, il peut néanmoins conserver:
+1. les éléments strictement nécessaires à l’identification de la personne qu’elle concerne, le nom de sa source et le type de criminalité en question, dans le but d’orienter une entité demanderesse vers
+la source de l’information, sauf si cette source s’est expressément
+opposée à la conservation de tels éléments d’information;
+2. les éléments d’une information permettant d’éviter tout traitement
+non autorisé ou erroné de ladite information;
+3. les informations nécessaires à la poursuite de tout but légitime, au
+sens de l’art. 3.2 ci-dessus.
+b) Lorsque la destruction d’éléments d’une information s’avère impossible
+en raison du coût et du volume de travail ainsi occasionnés, le Secrétariat général prend toute mesure appropriée afin de rendre l’information
+concernée illisible, d’empêcher l’accès à ladite information et de s’en
+servir aux fins d’une enquête criminelle, ou de mentionner clairement
+que l’information doit désormais être considérée comme inexistante.
+c) Une copie de la notification par le Secrétariat général de la destruction
+d’une information d’une base de données de l’Organisation ou du
+document annonçant sa destruction dans les trois mois à venir est
+conservée dans une base de données administrative, pour la défense des
+intérêts de l’Organisation, de ses membres ou de son personnel, tel que
+prévu à l’art. 3.2 ci-dessus. Il est interdit au Secrétariat général de se
+servir de ces copies de notification aux fins d’une enquête criminelle.
+
+Art. 17
+
+Les conditions et les cas de communication d’une information
+
+17. 1
+
+Dispositions générales
+a) Sous réserve du respect des dispositions du présent règlement et des textes auxquels il renvoie, le Secrétariat général peut communiquer une information aux conditions cumulatives suivantes:
+1. pour répondre aux finalités de la coopération policière internationale visées à l’art. 3 du présent règlement, et dans les limites de
+son art. 2,
+2. soit sur demande motivée, soit de sa propre initiative, à un Bureau
+central national, un service national autorisé, une entité internationale autorisée ou une entité privée autorisée, étant entendu que:
+i) en cas de demande motivée, le Secrétariat général peut néanmoins exiger de l’entité demanderesse un résumé descriptif
+des faits justifiant ladite demande,
+ii) en cas d’accès direct, la motivation est réputée acquise,
+iii) pour communiquer une information de sa propre initiative aux
+entités visées ci-dessus, le Secrétariat général doit estimer
+leurs interventions nécessaires au regard des buts de l’Organisation; dans ce cas, il précise à quelle(s) fin(s) il y procède;
+
+37
+
+351.21
+
+Entraide judiciaire
+
+3.
+
+b)
+c)
+
+d)
+
+e)
+
+f)
+
+g)
+
+17.2
+
+38
+
+sous réserve que les entités demanderesses se soient préalablement
+engagées à respecter les principes fondamentaux de traitement
+d’une information visés au présent Règlement et aux textes auxquels il renvoie;
+4. sous réserve des éventuelles restrictions imposées par les sources
+des informations en vertu de l’art. 5 c) ci-dessus;
+5. avec l’autorisation préalable expresse de la source de l’information
+avant toute communication à une entité allogène.
+Le Secrétariat général est seul juge de la nécessité de communiquer une
+information fournie par une entité allogène.
+Le Secrétariat général ne peut communiquer une information particulièrement sensible que si cela est pertinent et présente une valeur particulière en matière criminalistique pour la poursuite des buts de l’Organisation et des finalités du traitement, visées à l’art. 3.1 a) du présent
+Règlement, sous réserve des restrictions imposées par la source de
+l’information, comme prévu à l’art. 17.1 a) ci-dessus.
+Rien dans le présent règlement ne préjuge de la possibilité pour le
+Secrétariat général de communiquer une information, sans même avoir
+obtenu l’autorisation préalable de sa source, dans les cas suivants:
+1. l’information est devenue publique,
+2. il y a urgence, telle que définie à l’art. 17.2 ci-dessous,
+3. la communication est nécessaire pour la défense des intérêts de
+l’Organisation, de ses membres ou de ses agents, au sens de
+l’art. 3.2 ci-dessous.
+Aucune disposition du présent règlement ne préjuge de la possibilité de
+communiquer, lorsque ceci est justifié par des circonstances particulières, des informations de police provenant d’un pays membre de
+l’Organisation, aux organismes et autorités du même pays auxquels les
+services de cet Etat, intervenant dans l’application de la loi pénale, doivent rendre compte de leurs actes en vertu de la loi.
+Lorsque le Secrétariat général n’est pas habilité à communiquer une
+information à une entité demanderesse en vertu de restrictions imposées
+par sa source, comme prévu à l’art. 17.1 a) 4 ci-dessus, le Secrétariat
+général peut transmettre la demande à la source de l’information susceptible d’apporter une réponse à la question posée.
+Les Bureaux centraux nationaux se communiquent les informations de
+police dans le cadre des lois existant dans leurs pays, conformément aux
+conventions internationales auxquelles ces derniers sont parties, et du
+Statut de l’O.I.P.C.-Interpol (voir l’art. 10.1 a) 5 ci-dessus).
+
+la communication d’informations en cas d’urgence
+a) Il y a urgence lorsque le Secrétaire Général estime qu’il existe une
+menace réelle et imminente à l’encontre de l’Organisation ou d’un
+membre de son personnel, d’un pays membre, de ses citoyens ou de ses
+résidents, laquelle menace est susceptible de mettre en danger l’intégrité
+physique des individus.
+
+Ordonnance Interpol
+
+b)
+
+c)
+d)
+
+Art. 18
+
+351.21
+
+Lorsqu’il y a urgence, le Secrétariat général est habilité à retransmettre à
+tout Bureau central national, toute information liée à la menace, après
+avoir notifié la source de l’information et si elle ne s’y est pas expressément opposé dans le délai requis par le Secrétariat général au regard
+de ladite menace.
+Par ailleurs, le Secrétariat général est tenu d’informer dans les plus brefs
+délais le Comité exécutif ainsi que la Commission de contrôle des fichiers de la mise en œuvre de la procédure d’urgence.
+La procédure de mise en œuvre de l’urgence pourra être précisée dans
+des règles d’application.
+Les modalités de la communication
+
+a)
+
+Lorsque le Secrétariat général communique une information, s’il l’estime nécessaire ou si la source de l’information le requiert, il transmet une copie de
+la communication à la source de l’information concernée, ainsi qu’une copie
+de la demande.
+
+b)
+
+Lorsqu’il communique une information, le Secrétariat général indique:
+1. sa source,
+2. les restrictions de communication et d’accès dont l’information est frappée,
+3. les conditions de sa destruction,
+4. la date de sa réception,
+5. la date maximum au-delà de laquelle il convient d’évaluer la nécessité
+de la conserver,
+6. les principaux rectificatifs et mises à jour apportés à l’information,
+7. le statut de la personne qu’elle concerne, en cas d’information à caractère personnel.
+
+Art. 19
+
+La conservation des demandes de communications
+et des communications
+
+Le Secrétariat général peut conserver une trace des demandes de communication
+d’informations qui lui sont adressées et des communications d’informations qu’il
+effectue:
+a)
+
+dans le système d’information policière, jusqu’à la date de destruction de
+l’information sur laquelle portait la demande, sous réserve des dispositions
+de l’art. 16.2 a) ci-dessus,
+
+b)
+
+ou en dehors du système d’information policière, pour la défense des intérêts
+de l’Organisation, de ses pays membres ou de son personnel, conformément
+à l’art. 3.2 ci-dessus.
+
+39
+
+351.21
+Art. 20
+20.1
+
+40
+
+Entraide judiciaire
+
+L’accès direct, le téléchargement et l’interconnexion
+Dispositions générales
+a) Le Secrétariat général peut autoriser un Bureau central national, un service national autorisé (sur proposition du Bureau central national du
+pays auquel il appartient), une entité internationale autorisée ou une
+entité privée autorisée, ci-après appelés «les bénéficiaires», à accéder
+directement au système d’information policière, à télécharger une
+information d’une base de données de l’Organisation, ou encore à procéder à des interconnexions avec le réseau et des bases de données de
+l’Organisation, aux conditions cumulatives suivantes:
+1. l’Organisation s’est dotée de règles d’application (conformément à
+l’art. 22 b) 6 ci-après) portant sur ces opérations et précisant les
+conditions et les modalités requises pour y procéder,
+2. une telle opération est conforme aux dispositions du présent
+règlement, et notamment est pertinente et présente un intérêt
+concret par rapport aux buts de l’Organisation et aux finalités du
+traitement, telles que délimitées par les art. 2 et 3 du présent
+Règlement,
+3. il n’y a pas de restrictions imposées par les sources des informations concernées, tel que prévu à l’art. 5 b) ci-dessus,
+4. les bénéficiaires se sont engagés contractuellement vis à vis de
+l’Organisation à:
+i) respecter et faire respecter les règles d’utilisation du système
+d’information policière et de traitement d’informations visées
+au présent règlement et aux textes auxquels il renvoie,
+ii) ne permettre qu’aux personnes expressément autorisées de
+bénéficier de ces possibilités d’accès direct, de téléchargement
+et d’interconnexion,
+iii) procéder à la modification, le verrouillage ou la destruction
+d’une information si l’Organisation le lui demande, sur les bases des dispositions du présent règlement,
+5. sous réserve des dispositions ci-dessus concernant la conclusion
+d’accords de coopération (art. 4.3) et des dispositions ci-après propres à l’accès direct, au téléchargement, et à l’interconnexion
+(art. 20.2 et 20.3).
+b) Le Secrétariat général informe les bénéficiaires de toute nouvelle entité
+susceptible d’accéder directement ou de télécharger des informations
+que ces premiers auraient communiquées, ou encore de participer à
+l’interconnexion de réseaux et de bases de données avec l’Organisation
+pour leur permettre d’exercer leurs droits de restriction visés à l’art. 5 b)
+ci-dessus. Il tient à jour la liste de l’ensemble de ces entités et la communique au moins une fois par an à tous les bénéficiaires.
+c) Le Secrétariat général tient un journal de consultation des bases de données à accès direct, des opérations de téléchargement et d’interconnexion, dont la gestion sera déterminée par des règles d’application,
+conformément à l’art. 22. ci-après.
+
+Ordonnance Interpol
+
+20.2
+
+351.21
+
+Dispositions propres à l’accès direct
+L’accès direct au système d’information policière par une organisation intergouvernementale ayant conclu un accord de coopération avec l’Organisation
+doit faire l’objet d’un accord ou de dispositions particulières, conformément
+au Règlement portant sur l’accès au réseau de télécommunication et aux
+bases de données d’Interpol par une organisation intergouvernementale.
+
+20.3
+
+Dispositions propres au téléchargement et a l’interconnexion
+a) Le Secrétariat général informe et sollicite l’avis la Commission de
+contrôle des fichiers pour toute coopération portant sur le téléchargement ou l’interconnexion, impliquant des informations à caractère personnel.
+b) Le Secrétariat général transmet l’avis de la Commission de contrôle des
+fichiers au Comité exécutif, conformément et pour les buts visés à
+l’art. 4.3 d) ci-dessus.
+c) Chaque année, le Secrétariat général transmet à l’Assemblée générale et
+à la Commission de contrôle des fichiers la liste actualisée de toutes les
+bases de données susceptibles d’être téléchargées et des bases de données interconnectées au système d’information policière, ainsi que leur
+finalité, la nature des informations qu’elles accueillent, et les droits
+d’accès attachés à chaque base.
+
+Art. 21
+
+L’enregistrement d’informations dans une base de données
+autonome, directement par un bénéficiaire
+
+a)
+
+Le Secrétariat général peut créer et héberger une base de données autonome,
+conformément aux dispositions de l’art. 6.1 b) 3 ci-dessus, aux conditions
+suivantes:
+1. la base est destinée à être alimentée directement par un Bureau central
+national, un service national autorisé (sur proposition du Bureau central
+national du pays auquel il appartient), une entité internationale autorisée
+ou une entité privée autorisée, ci-après appelés «les bénéficiaires»;
+2. une telle opération est conforme aux dispositions du présent règlement,
+et notamment est pertinente et présente un intérêt concret par rapport
+aux buts de l’Organisation et aux finalités du traitement, telles que
+délimitées par les art. 2 et 3 du présent Règlement;
+3. l’Organisation s’est dotée de règles d’application portant sur cette question (conformément à l’art. 22 b) 6 ci-après);
+4. lors de l’accès à une information, il apparaît clairement qu’elle a été
+enregistrée par un bénéficiaire et non par le Secrétariat général;
+5. le Secrétariat général informe et sollicite l’avis la Commission de
+contrôle des fichiers pour toute coopération portant sur le traitement
+d’informations à caractère personnel directement par un bénéficiaire;
+6. le Secrétariat général transmet l’avis de la Commission de contrôle des
+fichiers au Comité Exécutif, conformément et pour les buts visés à
+l’art. 4.3 d) ci-dessus.
+41
+
+351.21
+
+Entraide judiciaire
+
+b)
+
+Un bénéficiaire peut être autorisé à procéder lui-même à l’enregistrement
+d’une information dans une base de données autonome de l’Organisation s’il
+s’est engagé par écrit, vis à vis de l’Organisation à:
+1. respecter et faire respecter les règles d’utilisation du système
+d’information policière et de traitement d’informations visées au présent
+Règlement et aux textes auxquels il renvoie,
+2. ne permettre qu’aux personnes expressément autorisées par le Secrétariat général d’alimenter directement la base de données concernée,
+3. permettre à l’Organisation et à la Commission de contrôle des fichiers
+d’Interpol de contrôler les informations qu’elle aura enregistrées dans la
+base de données; pour ce faire, elle devra être en mesure de fournir toute
+pièce à l’origine de l’enregistrement d’une information ou justifiant sa
+conservation dans la base de données,
+4. procéder ou permettre à l’Organisation de procéder à la modification, au
+verrouillage ou à la destruction d’une information si l’Organisation le
+lui demande, sur la base des dispositions du présent règlement.
+
+c)
+
+Le bénéficiaire ne peut émettre des restrictions d’accès que sur les informations à caractère personnel qu’il enregistre dans une telle base.
+
+d)
+
+Le Secrétariat général tient un journal de consultation des bases de données
+alimentées directement par un bénéficiaire et dont la gestion sera déterminée
+par des règles d’application, conformément à l’art. 22 ci-après.
+
+e)
+
+Tous les ans, le Secrétariat général transmet à l’Assemblée générale et à la
+Commission de contrôle des fichiers la liste actualisée de toutes les bases de
+données alimentées directement par des bénéficiaires, ainsi que leur finalité,
+la nature des informations qu’elles accueillent, et les droits d’accès attachés à
+chaque base.
+
+Art. 22
+
+La mise en œuvre des principes généraux énoncés au présent
+règlement
+
+a)
+
+La mise en œuvre des principes de coopération policière et de protection des
+données énoncés au présent Règlement, ainsi que l’adoption de modalités
+particulières et/ou procédurales de traitement d’informations, notamment sur
+certains supports ou sous certaines formes, sont déterminées dans des règles
+d’application, soumises à la Commission de contrôle des fichiers (art. 24)
+pour avis.
+
+b)
+
+Les règles d’application portant sur les sujets suivants devront être approuvées par l’Assemblée générale:
+1. la confidentialité et la sécurité de l’information (cf. art. 8 et 9 ci-dessus),
+2. les modalités de traitement d’informations dans chaque catégorie de
+base de données, notamment pour les fichiers d’analyse criminelle (cf.
+art. 10.1 e) ci-dessus),
+3. les modalités de traitement d’informations dans tout autre but légitime
+(cf. art. 3.2 b) ci-dessus),
+
+42
+
+Ordonnance Interpol
+
+4.
+5.
+6.
+
+Art. 23
+
+351.21
+
+les modalités de traitement d’informations particulièrement sensibles
+(cf. art. 10.2 b) ci-dessus),
+le traitement des notices (cf. art. 10.5 ci-dessus),
+l’accès direct, le téléchargement, l’interconnexion et le traitement
+d’information directement par un bénéficiaire (cf. art. 20.1 a) 1
+ci-dessus).
+Le règlement des différends
+
+Les différends entre Bureaux centraux nationaux, services nationaux autorisés,
+Entités internationales autorisées, Entités privées autorisées, ou entre une de ces
+entités et le Secrétariat général soulevées par l’application du présent Règlement et
+des règlements d’application auxquels il renvoie sont en principe résolues par voie
+de concertation. Si celle-ci n’aboutit pas, le Comité exécutif et, si nécessaire,
+l’Assemblée générale peuvent être saisis, conformément à la procédure qui sera
+établie en la matière.
+Art. 24
+
+Le contrôle du traitement et l’accès aux fichiers de l’organisation
+
+Le contrôle de la conformité avec le présent Règlement du traitement des informations par l’Organisation, ainsi que l’accès par les personnes physiques et morales aux
+fichiers de l’Organisation est déterminé dans un règlement relatif au contrôle des
+informations à caractère personnel et l’accès aux dites informations.
+Art. 25
+
+Entrée en vigueur du présent règlement
+
+Le présent règlement entrera en vigueur au 1er janvier 2004.
+
+43
+
+351.21
+
+Entraide judiciaire
+
+Annexe 339
+Texte original
+
+Règlement
+relatif au contrôle des informations et à l’accès
+aux fichiers d’Interpol
+Approuvé par l’Assemblée Générale d’Interpol le 7 octobre 2004
+Entré en vigueur le 1er janvier 2005
+
+Préambule
+Le présent Règlement est destiné à organiser le contrôle indépendant des fichiers de
+l’Organisation. Il établit ainsi une Commission de contrôle des fichiers dont il régit
+la composition, le rôle et le fonctionnement. Le présent Règlement détermine également les conditions générales selon lesquelles une personne peut avoir accès aux
+fichiers de l’Organisation.
+
+Chapitre 1
+
+La Commission de contrôle des fichiers d’Interpol
+
+Art. 1
+
+Le rôle de la Commission
+
+39
+
+44
+
+a)
+
+La Commission contrôle que les règles et les opérations de traitement par
+l’Organisation d’informations à caractère personnel, et notamment ses projets de création de nouveaux fichiers ou de nouveaux modes de diffusion
+d’informations à caractère personnel, sont conformes aux règles dont celle-ci
+s’est dotée en la matière et qu’elles ne portent pas atteinte aux droits fondamentaux des individus, visés à l’art. 2 du Statut d’Interpol qui renvoie à la
+Déclaration universelle des Droits de l’Homme, ou aux principes généraux
+en matière de protection des données.
+
+b)
+
+La Commission conseille l’Organisation dans tout projet, toute opération,
+toute réglementation ou toute autre question impliquant un traitement
+d’informations à caractère personnel.
+
+c)
+
+La Commission traite les demandes d’accès aux fichiers d’Interpol et répond
+aux requérants. Elle tient à la disposition des ressortissants ou résidents permanents d’un Etat membre de l’Organisation la liste des fichiers d’Interpol.
+
+Introduite par le ch. II al. 3 de l’O du 11 mars 2005 (RO 2005 1351).
+
+Ordonnance Interpol
+
+Art. 2
+
+351.21
+
+La composition de la Commission
+
+a)
+
+La Commission compte cinq membres désignés en raison de leur expertise et
+de façon à permettre à la Commission d’exercer ses missions en toute indépendance:
+– un Président, exerçant ou ayant exercé de hautes fonctions judiciaires ou
+dans le domaine de la protection des données,
+– deux experts en protection des données, exerçant ou ayant exercé de
+hautes fonctions dans ce domaine,
+– un expert en informatique, exerçant ou ayant exercé de hautes fonctions
+dans ce domaine,
+– un membre du Comité exécutif.
+
+b)
+
+La désignation des membres s’effectue comme suit:
+– Les experts en protection des données et l’expert en informatique sont
+désignés par l’Assemblée générale, parmi les candidatures transmises
+par les Etats membres et sélectionnées par le Comité exécutif.
+– Le membre du Comité exécutif est désigné par le Comité exécutif.
+– Le Président est désigné par les quatre autres membres.
+
+c)
+
+Les membres de la Commission doivent être des ressortissants d’un Etat
+membre d’Interpol et connaître au moins l’une des langues de travail du
+Secrétariat général de l’Organisation. A cet effet, les candidatures transmises
+par les Etats membres doivent être suffisamment détaillées pour permettre
+d’apprécier la qualification des candidats.
+
+d)
+
+Dans la mesure du possible, les membres sont de nationalité différente et
+représentent au moins deux régions.
+
+Art. 3
+
+Le mandat des membres de la Commission
+
+a)
+
+La durée du mandat de chaque membre de la Commission est de trois ans, à
+compter de la date de désignation du Président de la Commission, étant
+entendu que la Commission est réputée être composée à la date à laquelle son
+Président a été désigné.
+
+b)
+
+Le mandat d’un membre, aux mêmes fonctions, en la même qualité, est
+renouvelable une fois. Il peut néanmoins être renouvelé une seconde fois si le
+Comité exécutif l’estime opportun compte tenu des circonstances.
+
+c)
+
+Sauf en cas de force majeure, les mandats des membres de la Commission
+ne sont pas tous renouvelés en même temps.
+
+d)
+
+Lorsqu’un membre de la Commission n’est plus en mesure d’exercer sa
+fonction ou a démissionné au cours d.un mandat, il est procédé à la désignation d’un nouveau membre pour la durée du mandat restant à courir. S’il
+s’agit d’un membre désigné par l’Assemblée générale, un remplaçant temporaire peut être désigné par le Comité exécutif en attendant la prochaine
+Assemblée générale.
+
+45
+
+351.21
+Art. 4
+
+La saisine de la Commission
+
+a)
+
+La Commission peut être saisie par toute personne désirant accéder aux
+informations à caractère personnel la concernant ou concernant la personne
+qu’elle représente, conformément aux conditions de recevabilité des requêtes.
+
+b)
+
+Le Secrétariat général doit consulter la Commission dans tous les cas visés
+au Règlement sur le traitement d’informations pour la coopération policière
+internationale.
+
+c)
+
+Elle peut par ailleurs être consultée par le Secrétariat général sur toute question, tout projet ou toute opération concernant le traitement d’une information à caractère personnel, notamment pour l’interprétation d’une règle existante, l’adoption d’une nouvelle règle ou de règles d’application, ou encore
+pour la création de bases de données ou la conclusion d’accords avec des
+partenaires, impliquant une opération de traitement d’informations à caractère personnel.
+
+d)
+
+La Commission peut également décider elle-même de procéder à des contrôles dans le cadre de vérifications d’office.
+
+Art. 5
+
+46
+
+Entraide judiciaire
+
+Le fonctionnement de la Commission
+
+a)
+
+La Commission exerce les missions qui lui sont attribuées en toute indépendance.
+
+b)
+
+La Commission détermine le lieu et le nombre de ses sessions annuelles,
+étant entendu qu’elle se réunit au minimum trois fois par an, de façon à pouvoir mener à bien sa mission, sur convocation de son Président.
+
+c)
+
+Les sessions de la Commission se tiennent à huis clos. Seuls les membres de
+la Commission et son Secrétariat sont habilités à siéger en permanence au
+sein de la Commission. Pour discuter un point à l’ordre du jour, la Commission peut néanmoins inviter toute tierce personne dont elle estime la présence
+nécessaire.
+
+d)
+
+La Commission détermine elle-même ses règles de fonctionnement, dans la
+mesure où elles ne sont pas fixées dans le présent règlement.
+
+e)
+
+La Commission entreprend toute démarche appropriée pour mener à bien sa
+mission et garantir son indépendance. A cet effet, il est convenu de ce qui
+suit.
+1. Dans l’exercice de leurs fonctions, les membres de la Commission ne
+sollicitent ni n’acceptent d’instructions de quiconque, et sont tenus au
+secret professionnel.
+2. La Commission dispose d’un droit d’accès, libre et sans réserve, à toutes les données à caractère personnel traitées par Interpol, et à tout système de traitement de ces informations, quel que soit le lieu, la forme ou
+le support dudit traitement. Dans la mesure du possible, la Commission
+exerce ce droit d’accès de manière à ne pas interférer inutilement dans
+le travail quotidien du Secrétariat général.
+
+Ordonnance Interpol
+
+3.
+4.
+5.
+f)
+
+Art. 6
+
+351.21
+
+La Commission consulte le Secrétariat général et peut demander à
+entendre ses représentants.
+La Commission consulte également les Bureaux centraux nationaux ou
+les autres sources des informations concernés, voire le Comité exécutif.
+La Commission peut demander au Comité exécutif à être entendue par
+l’Assemblée générale conformément à l’art. 6 d) ci-après.
+
+Pour lui permettre de mener à bien sa mission, le Secrétariat général:
+1. transmet à la Commission toute requête qu’elle reçoit dès sa réception,
+étant entendu que les requêtes transmises par l’Organisation à la Commission et les échanges de correspondances entre l’Organisation et la
+Commission ne sont pas enregistrés dans les fichiers de l’Organisation,
+sauf sur recommandation de la Commission pour actualiser une information figurant déjà dans les fichiers d’Interpol;
+2. communique à la Commission toute information nécessaire ou requise
+par la Commission, et notamment la liste des fichiers, informatisés ou
+non, comportant des données à caractère personnel, ainsi que leur structure et les droits d’accès qui y sont attachés;
+3. fournit à la Commission l’assistance nécessaire, notamment pour lui
+faciliter la tenue de ses sessions et pour garantir son indépendance;
+4. informe la Commission de toute nouvelle mesure concernant le traitement d’informations à caractère personnel;
+5. peut également demander à être entendu par la Commission pour élaborer ou défendre sa position, notamment en cas de désaccord avéré avec
+une recommandation de ladite Commission.
+Les résultats des travaux de la Commission
+
+a)
+
+La Commission, éventuellement par l’intermédiaire de son Secrétariat:
+1. fait part de ses investigations et adresse ses avis et recommandations au
+Secrétariat général, afin qu’ils puissent être portés à la connaissance des
+entités et des personnes concernées, voire mis en œuvre;
+2. si elle l’estime opportun, communique au Secrétariat général certaines
+informations tirées des requêtes ou certains documents élaborés par son
+Secrétariat à sa demande dans le but d’appréhender et de contrôler le
+traitement des informations à caractère personnel par l’Organisation.
+
+b)
+
+Si le Secrétariat général estime ne pas pouvoir suivre une recommandation
+de la Commission:
+1. il entreprend toute démarche appropriée en vue de s’assurer que le traitement par Interpol des informations à caractère personnel concernées
+est conforme aux règles dont s’est dotée l’Organisation en matière de
+traitement d’informations, et
+2. il remet à la session suivante de la Commission, un rapport exposant et
+motivant ses choix.
+
+47
+
+351.21
+
+Entraide judiciaire
+
+c)
+
+En cas de désaccord avec le Secrétariat général sur une opération ou un projet de traitement d’informations à caractère personnel, la Commission peut
+en informer le Comité exécutif, afin qu’il puisse éventuellement prendre
+toute mesure appropriée.
+
+d)
+
+La Commission dresse annuellement un rapport de ses activités pour
+l’information du Comité exécutif et transmission à l’Assemblée générale, accompagné des éventuels commentaires de ce dernier. Avec l’autorisation du
+Comité exécutif, elle peut le présenter à l’Assemblée générale.
+
+e)
+
+La Commission décide de la réponse à adresser aux requérants et leur
+adresse sa réponse.
+
+f)
+
+La Commission est habilitée à faire des déclarations publiques, et notamment
+à divulguer son rapport d’activités annuel.
+
+Art. 7
+
+Le secrétariat de la Commission
+
+a)
+
+Le Secrétariat général assure le secrétariat de la Commission. Il nomme un
+Secrétaire qui exerce les fonctions ainsi attribuées en toute indépendance visà-vis du Secrétariat général et, en cas d’indisponibilité, il désigne un remplaçant.
+
+b)
+
+Le Secrétariat de la Commission entreprend toute mesure appropriée,
+notamment pour:
+1. procéder ou faire procéder à toute opération requise, concernant
+l’administration de la Commission,
+2. assurer l’interface et la coordination entre la Commission et les services
+permanents de l’Organisation,
+3. instruire les requêtes et réaliser les études et autres travaux requis par la
+Commission,
+4. exécuter toute autre tâche que la Commission ou son Président peut lui
+confier.
+
+c)
+
+Le secrétariat de la Commission prête son concours au Secrétariat général en
+vue d’assurer la composition de la Commission, conformément au présent
+règlement.
+
+Art. 8
+
+Le budget de la Commission
+
+Le Secrétariat général met à la disposition de la Commission le budget nécessaire à
+son fonctionnement.
+
+48
+
+Ordonnance Interpol
+
+351.21
+
+Chapitre 2
+L’accès par les requérants aux informations à caractère personnel
+traitées par Interpol
+Art. 9
+
+Les conditions et les modalités d’accès
+
+a)
+
+Toute personne le désirant peut gratuitement et librement exercer son droit
+d’accès aux informations à caractère personnel la concernant, enregistrées
+dans les fichiers d’Interpol.
+
+b)
+
+La Commission accuse réception de toute requête et la traite dans les meilleurs délais.
+
+c)
+
+Pour être recevables, les demandes d’accès aux informations à caractère personnel doivent émaner des personnes qui feraient l’objet de ces informations
+ou de leurs mandataires dûment constitués, ou encore de leurs représentants
+légaux.
+
+d)
+
+Lorsque la saisine de la Commission est manifestement abusive, notamment
+en raison du nombre ou du caractère répétitif ou systématique des requêtes,
+la Commission peut s’abstenir de procéder aux vérifications d’office et n’est
+pas tenue de répondre au requérant.
+
+Art. 10
+
+Le contrôle exercé par la Commission
+
+a)
+
+La Commission vérifie, à la réception d’une requête recevable, que les
+informations à caractère personnel éventuellement détenues par l’Organisation au sujet du requérant ou de la personne qu’il représente, répondent aux
+conditions de traitement d’une information qui s’imposent à l’Organisation.
+
+b)
+
+Conformément aux dispositions de l’art. 6 ci-dessus, la Commission adresse
+également ses éventuelles recommandations au Secrétariat général si elle
+estime qu’une action de sa part est nécessaire.
+
+Art. 11
+
+Les résultats du traitement d’une requête
+
+a)
+
+Avec l’accord de la source éventuelle de l’information sollicitée, la Commission peut communiquer au demandeur l’information que l’Organisation détiendrait à son sujet en provenance de ladite source.
+
+b)
+
+Quelle que soit l’issue de ses travaux, mais sous réserve de l’art. 9 d)
+ci-dessus, la Commission notifie au demandeur qu’elle a procédé aux vérifications requises.
+
+Art. 12
+
+Dispositions finales et mesures transitoires
+
+a)
+
+Le présent Règlement, qui constitue une annexe au Règlement général de
+l’Organisation, entre en vigueur au 1er janvier 2005.
+
+b)
+
+Les définitions visées à l’art. 1 du Règlement sur le traitement d’informations pour la coopération policière internationale s’appliquent au présent
+règlement.
+49
+
+351.21
+
+50
 
 Entraide judiciaire
