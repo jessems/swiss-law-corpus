@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV)"
 short: "VZV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20010101-de-pdf-a.pdf"
+version: "2001-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20010601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20010601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zum Strassenverkehr
 741.51
 
 (VZV)
-vom 27. Oktober 1976 (Stand am 12. Dezember 2000)
+vom 27. Oktober 1976 (Stand am 22. Mai 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12–15, 25, 55, 57 und 103–106 des Strassenverkehrsgesetzes
@@ -257,8 +257,10 @@ g.
 der Führerausweis der Kategorie F zum Führen von Motorfahrzeugen der
 Kategorie G;
 
-h.23 der Führerausweis der Kategorie G zum Führen von Landwirtschaftstraktoren mit einer Höchstgeschwindigkeit von 40 km/h, sofern der Inhaber an einem vom Bundesamt24 anerkannten Traktorfahrkurs teilgenommen hat.
-Diese Berechtigungen sind im Führerausweis einzutragen.25
+h.23 der Führerausweis der Kategorie G zum Führen von landwirtschaftlichen
+Ausnahmefahrzeugen und Landwirtschaftstraktoren mit einer Höchstgeschwindigkeit von 40 km/h, sofern der Inhaber an einem vom Bundesamt
+anerkannten Traktorfahrkurs teilgenommen hat.
+Diese Berechtigungen sind im Führerausweis einzutragen.24
 4 Ohne Führerausweis der Kategorie E berechtigen:
 
 a.
@@ -266,44 +268,40 @@ a.
 Führerausweis der Kategorien B, C und D zum Mitführen eines Anhängers
 mit einem Gesamtgewicht bis 750 kg;
 
-b.26 Führerausweis der Kategorie C zum Mitführen von landwirtschaftlichen Anhängern oder Anhängern der Feuerwehr, der Polizei und des Zivilschutzes.27
+b.25 Führerausweis der Kategorie C zum Mitführen von landwirtschaftlichen Anhängern oder Anhängern der Feuerwehr, der Polizei und des Zivilschutzes.26
 5
 
 Für die Beförderung von Kranken, Verletzten und Behinderten in dazu eingerichteten Motorfahrzeugen ist entsprechend dem Gesamtgewicht der Führerausweis der
 Kategorien D1 oder C1 mit D1 erforderlich. Bei leichten Motorwagen genügt der
 Führerausweis der Kategorie B, bei schweren Motorwagen derjenige der Kategorie
-C1:28
-a.29 wenn ausschliesslich kranke, verletzte oder behinderte Betriebsangehörige in
+C1:27
+a.28 wenn ausschliesslich kranke, verletzte oder behinderte Betriebsangehörige in
 betriebseigenen Fahrzeugen befördert werden;
 b.
 
 für Angehörige der Polizei, der Militärverwaltung, des Zivilschutzes oder der
-Feuerwehr im Rahmen ihrer dienstlichen Tätigkeit, wenn dies von der Behörde bewilligt wurde.30
+Feuerwehr im Rahmen ihrer dienstlichen Tätigkeit, wenn dies von der Behörde bewilligt wurde.29
 
 6
 
 Für Transporte nach Artikel 4 Absatz 1 Buchstabe d der Verordnung vom 6. Mai
-198131 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2) mit Leichtmotorfahrzeugen genügt der Führerausweis der Kategorie F, mit Klein- und dreirädrigen
+198130 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2) mit Leichtmotorfahrzeugen genügt der Führerausweis der Kategorie F, mit Klein- und dreirädrigen
 
 22
 23
 24
-
 25
 26
 27
 28
 29
 30
-31
 
 4
 
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
-Eingefügt durch Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352).
-Ausdruck gemäss Anhang Ziff. 11 der Organisationsverordnung vom 6. Dez. 1999 für
-das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(SR 172.217.1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Eingefügt durch Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352). Fassung
+gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001(AS 2001 1387).
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
@@ -324,11 +322,11 @@ Zulassung von Personen und Fahrzeugen
 
 Motorfahrzeugen derjenige der Kategorie A2, mit leichten Motorwagen derjenige
 der Kategorie B bzw. D2 und mit schweren Personenwagen derjenige der Kategorie
-C1.32
+C1.31
 7
 
-Für die nichtberufsmässige Beförderung von Personen in Gesellschaftswagen genügt im Binnenverkehr der Führerausweis der Kategorie C.33 Ebenso genügt dieser
-Ausweis zum Führen von leeren Trolleybussen.34
+Für die nichtberufsmässige Beförderung von Personen in Gesellschaftswagen genügt im Binnenverkehr der Führerausweis der Kategorie C.32 Ebenso genügt dieser
+Ausweis zum Führen von leeren Trolleybussen.33
 
 Art. 4
 
@@ -336,7 +334,7 @@ Ausnahmen von der Ausweispflicht
 
 1 Keinen Lernfahrausweis benötigen:
 
-a.35 die Bewerber um den Führerausweis der Kategorie D1;
+a.34 die Bewerber um den Führerausweis der Kategorie D1;
 b.
 
 die Inhaber des Führerausweises der Kategorie C, die sich um den Ausweis
@@ -377,15 +375,15 @@ b.
 
 16 Jahre für Führer von Motorfahrzeugen der Kategorie F und von Motorfahrzeugen, für die ein Führerausweis nicht erforderlich ist;
 
-c.36 18 Jahre für Führer von Motorfahrzeugen der Kategorien A1, A2, B, B+E, C,
+c.35 18 Jahre für Führer von Motorfahrzeugen der Kategorien A1, A2, B, B+E, C,
 C+E, C1, C1+E, D2 und D2+E;
 d.
 
+31
 32
 33
 34
 35
-36
 
 21 Jahre für Führer von Motorfahrzeugen der Kategorie D.
 
@@ -412,10 +410,10 @@ nach vollendetem 18. Altersjahr erteilt werden.
 3 Die kantonale Behörde kann Behinderten, die auf ein Motorfahrzeug angewiesen
 
 und zu dessen sicheren Führung fähig sind, den Führerausweis der Kategorie A2, B
-oder F aufgrund eines ärztlichen Gutachtens vor Erreichen des Mindestalters erteilen.37
+oder F aufgrund eines ärztlichen Gutachtens vor Erreichen des Mindestalters erteilen.36
 4 Inhaber des Führerausweises der Kategorie G dürfen Motorfahrzeuge, für die kein
 
-Führerausweis erforderlich ist, schon vor dem 16. Altersjahr führen.38
+Führerausweis erforderlich ist, schon vor dem 16. Altersjahr führen.37
 Art. 6
 
 Medizinische Anforderungen
@@ -445,7 +443,7 @@ wenn Zweifel über die körperliche oder psychische Eignung bestehen.
 oder einer Spezialuntersuchungsstelle ist erforderlich:
 a.
 
-für Bewerber um den Führerausweis der Kategorien ...39, C, D und D1;
+für Bewerber um den Führerausweis der Kategorien ...38, C, D und D1;
 
 b.
 
@@ -463,9 +461,9 @@ für Gehörlose.
 
 a.
 
+36
 37
 38
-39
 
 6
 
@@ -508,7 +506,7 @@ Besondere Gebrechen
 
 1 Gehörlose werden als Fahrzeugführer der dritten Gruppe (Anhang 1) zum Verkehr
 
-zugelassen, wenn sie die Mindestanforderungen im übrigen erfüllen.40
+zugelassen, wenn sie die Mindestanforderungen im übrigen erfüllen.39
 2 Körperbehinderten Bewerbern der zweiten und dritten Gruppe (Anhang 1) kann der
 
 Führerausweis erteilt werden, wenn eine mit Spezialuntersuchungen betraute Stelle
@@ -516,7 +514,7 @@ oder eine Spezialstelle der Invalidenhilfe die psychische Eignung feststellt.
 3 Epileptiker werden nur aufgrund eines Eignungsgutachtens eines Neurologen oder
 
 eines Spezialarztes für Epilepsie zum Verkehr zugelassen.
-Art. 941
+Art. 940
 
 Eignungsabklärung
 
@@ -537,8 +535,8 @@ Amtsgeheimnis; Anerkennung der Eignungsgutachten
 1 Die Mitglieder, Beamten und Angestellten der Strassenverkehrsbehörden und Be-
 
 schwerdeinstanzen haben über die ihnen bekanntgegebenen Befunde, Meldungen
+39
 40
-41
 
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
@@ -570,16 +568,16 @@ Fahrpraxis
 
 zwei Jahren regelmässig zweirädrige Fahrzeuge der Kategorie A1 geführt haben.
 Dies gilt nicht für Motorradmechaniker-Lehrlinge, die durch Inhaber des FahrlehrerAusweises der Kategorie IV ausgebildet werden, oder Bewerber, die in Kursen der
-Armee oder der Polizei auf Motorrädern ausgebildet werden.42
+Armee oder der Polizei auf Motorrädern ausgebildet werden.41
 2 Der Bewerber um den Führerausweis der Kategorie D1 muss während mindestens
-eines Jahres regelmässig Motorwagen der Kategorie B oder D2 geführt haben.43
+eines Jahres regelmässig Motorwagen der Kategorie B oder D2 geführt haben.42
 3 Der Bewerber um den Führerausweis der Kategorie D hat nachzuweisen, dass er in
 
 den der Bewerbung vorangehenden zwei Jahren einen Lastwagen oder Trolleybus
-insgesamt während eines Jahres geführt hat.44
+insgesamt während eines Jahres geführt hat.43
 4 Vom Erfordernis der Fahrpraxis nach Absatz 3 ist jener Bewerber um den Führer-
 
-ausweis der Kategorie D befreit, der lediglich im regionalen Linienverkehr Gesellschaftswagen zu führen gedenkt, wenn:45
+ausweis der Kategorie D befreit, der lediglich im regionalen Linienverkehr Gesellschaftswagen zu führen gedenkt, wenn:44
 a.
 
 er auf dieser Strecke im Linienverkehr ein Jahr lang einen Motorwagen der
@@ -590,16 +588,16 @@ b.
 er regelmässig einen Lastwagen oder Trolleybus während mindestens drei
 Monaten geführt hat;
 
-c.46 er während zwei Jahren regelmässig Motorwagen der Kategorien B, C1 oder
-D2 geführt hat.47
+c.45 er während zwei Jahren regelmässig Motorwagen der Kategorien B, C1 oder
+D2 geführt hat.46
 5 In den Fällen von Absatz 4 wird der Führerausweis der Kategorie D nach bestan-
 
-dener Prüfung auf die Strecke beschränkt. Der Führer kann zur praktischen Führerprüfung nach Artikel 26 Absatz 5 erst zugelassen werden, wenn er einen Gesell42
+dener Prüfung auf die Strecke beschränkt. Der Führer kann zur praktischen Führerprüfung nach Artikel 26 Absatz 5 erst zugelassen werden, wenn er einen Gesell41
+42
 43
 44
 45
 46
-47
 
 8
 
@@ -619,14 +617,11 @@ Zulassung von Personen und Fahrzeugen
 741.51
 
 schaftswagen im regionalen Linienverkehr während mindestens eines Jahres geführt
-hat.48
-6 Der
-
-Bewerber darf ferner während der in den Absätzen 1–5 vorgeschriebenen
-Dauer der Fahrpraxis vor der Bewerbung um den Ausweis und bis zur Erteilung des
+hat.47
+6 Der Bewerber darf ferner während der in den Absätzen 1–5 vorgeschriebenen Dauer der Fahrpraxis vor der Bewerbung um den Ausweis und bis zur Erteilung des
 Lernfahrausweises oder, wenn ein solcher nicht erforderlich ist, bis zur Zulassung
 zur Führerprüfung keine verkehrsgefährdende Verletzung von Verkehrsregeln mit
-einem Motorfahrzeug begangen haben.49
+einem Motorfahrzeug begangen haben.48
 
 Art. 12
 
@@ -644,7 +639,7 @@ Kantone bestimmen deren Anzahl.
 
 und der Motorradmechaniker-Lehrling haben mit
 dem Gesuch eine Bestätigung des kantonalen Lehrlingsamtes über den Abschluss
-des Lehrvertrages beizubringen.50
+des Lehrvertrages beizubringen.49
 
 Art. 13
 
@@ -657,12 +652,12 @@ Wohnsitzkantonen Informationen ein.
 
 suchstellers zum Führen von Motorfahrzeugen vorliegen und ob der Gesuchsteller
 im Register der Verwaltungsmassnahmen (Art. 118) aufgeführt ist. Sie kann sich einen Auszug aus dem Zentralstrafregister besorgen. In Zweifelsfällen holt sie einen
-polizeilichen Führungsbericht ein oder ordnet eine ärztliche oder verkehrspsychologische Untersuchung an.51
+polizeilichen Führungsbericht ein oder ordnet eine ärztliche oder verkehrspsychologische Untersuchung an.50
 
+47
 48
 49
 50
-51
 
 Fassung gemäss Ziff. I der V vom 13. Jan. 1999 (AS 1999 1186).
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
@@ -691,11 +686,11 @@ Erteilung
 chen Kategorien ausgestellt wie der Führerausweis.
 2 Der Lernfahrausweis der Kategorien A1, A2 und F wird nach bestandener theoreti-
 
-scher Führerprüfung erteilt.52
+scher Führerprüfung erteilt.51
 3 Der Lernfahrausweis der Kategorie A wird dem Inhaber des Ausweises der Katego-
 
 rie A1 erteilt, der die Voraussetzungen von Artikel 11 Absätze 1 und 6 erfüllt.
-4 Das vom Bundesamt53 herausgegebene Handbuch der Verkehrsregeln ist von der
+4 Das vom Bundesamt52 herausgegebene Handbuch der Verkehrsregeln ist von der
 
 kantonalen Behörde allen Personen abzugeben, die sich erstmals um einen schweizerischen Lernfahr- oder Führerausweis bewerben und keinen Führerausweis für Motorfahrräder besitzen.
 5 Der Lernfahrausweis kann mit den gleichen Beschränkungen und Auflagen ver-
@@ -704,7 +699,7 @@ bunden werden wie der Führerausweis (Art. 26).
 6 Die Inhaber haben unter Vorlage des Lernfahrausweises der Behörde innert 14 Ta-
 
 gen jede Tatsache zu melden, die eine Änderung oder Ersetzung des Ausweises erfordert.
-Art. 1554
+Art. 1553
 
 Gültigkeit
 
@@ -725,10 +720,10 @@ Kategorie erteilt werden. Eine Wartefrist von zwei Jahren besteht allerdings dan
 wenn der Bewerber alle Prüfungsmöglichkeiten (Art. 23 Abs. 3) ohne Erfolg ausgenützt hat; diese fällt dahin, wenn ein die Eignung bejahendes Gutachten beigebracht
 wird.
 
+51
 52
-53
 
-54
+53
 
 10
 
@@ -755,20 +750,20 @@ Lernfahrausweises sein muss.
 
 ter unternommen werden, der das dreiundzwanzigste Altersjahr vollendet hat und
 seit wenigstens drei Jahren den schweizerischen oder einen gültigen ausländischen
-Führerausweis der entsprechenden Kategorie besitzt.55
+Führerausweis der entsprechenden Kategorie besitzt.54
 3 Der Lernfahrausweis der Kategorie A, A1, A2 und F berechtigt zu Lernfahrten oh-
 
-ne Begleitperson.56
+ne Begleitperson.55
 4 Mit dem Lernfahrausweis der Kategorie E dürfen Lernfahrten ohne Begleitperson
 
-auf schweren Anhängerzügen durchgeführt werden, wenn der Führer den Führerausweis der Kategorie C besitzt.57
+auf schweren Anhängerzügen durchgeführt werden, wenn der Führer den Führerausweis der Kategorie C besitzt.56
 5 Lastwagenführer-Lehrlinge dürfen Lernfahrten nur in Begleitung eines Fahrlehrers
 
 oder befugten Ausbilders ausführen. Gehörlose und Invalide dürfen auf Lernfahrten
 nur von einem Fahrlehrer oder von einem behördlich anerkannten Ausbilder begleitet sein. Diese Auflage ist im Lernfahrausweis einzutragen.
 6 Lernfahrten gelten nicht als Fahrpraxis im Sinne von Artikel 11. Fahrschüler dürfen
 
-zudem keine gewerbsmässigen Personentransporte ausführen.58
+zudem keine berufsmässigen Personentransporte ausführen.57 58
 Art. 17
 
 Ausbildung von Lastwagenführer-Lehrlingen
@@ -790,8 +785,9 @@ regelmässig begleitet hat, die Führerprüfung auf Lastwagen bestanden hat.
 
 hen und sich über die erforderlichen Verkehrskenntnisse (Art. 20 Abs. 3) auszuweisen. Das Bundesamt erlässt Richtlinien für die Instruktionskurse.
 
-55
+54
 
+55
 56
 57
 58
@@ -803,6 +799,8 @@ Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS
 982).
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
+Fassung des Satzes gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni
+2001(AS 2001 1387).
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 
@@ -1008,13 +1006,13 @@ Regeln im Anhang zum Handbuch.68
 4 Die Bewerber um den Führerausweis der Kategorien C sowie D nach den Voraus-
 
 setzungen des Artikels 11 Absatz 4 Buchstaben a und c haben sich überdies über
-technische Kenntnisse der Fahrzeuge und ihrer Ausrüstung auszuweisen, soweit
-diese für die Überprüfung der Betriebsbereitschaft und -sicherheit erforderlich
-sind.69
+technische Kenntnisse der Fahrzeuge und ihrer Ausrüstung auszuweisen, soweit diese für die Überprüfung der Betriebsbereitschaft und -sicherheit erforderlich sind.69
 5 Die Bewerber um den Führerausweis der Kategorien F und G haben eine den Ei-
 
 genarten der Fahrzeugkategorie angepasste, vereinfachte theoretische Prüfung abzulegen.
+6 Die theoretische Prüfung verfällt mit dem Ablauf der Gültigkeit des Lernfahraus-
 
+weises. Wer indessen bereits einen Führerausweis der Kategorie A, A1, A2, B, C,
 67
 68
 69
@@ -1030,9 +1028,6 @@ Zulassung von Personen und Fahrzeugen
 
 741.51
 
-6 Die theoretische Prüfung verfällt mit dem Ablauf der Gültigkeit des Lernfahraus-
-
-weises. Wer indessen bereits einen Führerausweis der Kategorie A, A1, A2, B, C,
 C1, D, D1 oder D2 besitzt, ist – unter Vorbehalt von Absatz 3 Buchstabe b und Absatz 4 – beim Erwerb des Führerausweises einer andern Kategorie von der theoretischen Führerprüfung befreit.70
 Art. 21
 
@@ -1065,15 +1060,15 @@ Art. 23
 
 Wiederholung der Führerprüfung
 
-1 Wer die praktische Führerprüfung nicht besteht, kann sie frühestens nach einem
+1 Wer die praktische Führerprüfung nicht besteht, kann sie in der Regel frühestens
 
-Monat wiederholen.
+nach einem Monat wiederholen.71
 2 Die Wiederholung erstreckt sich bei der praktischen Prüfung auf den Teil, den der
 
 Kandidat nicht bestanden hat. Bestandene Teilprüfungen verfallen jedoch mit dem
 Ablauf der Gültigkeit des Lernfahrausweises. Stellt sich bei der praktischen Prüfung
 heraus, dass der Kandidat die Verkehrsregeln nicht genügend kennt, so hat er auch
-die theoretische Prüfung zu wiederholen.71
+die theoretische Prüfung zu wiederholen.72
 3 Wird
 
 die Führerprüfung dreimal nicht bestanden und ist das Prüfungsversagen
@@ -1082,9 +1077,12 @@ weiteren Prüfung nur aufgrund eines die Eignung bejahenden verkehrspsychologisc
 
 70
 71
+72
 
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001(AS 2001
+1387).
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 
@@ -1106,13 +1104,13 @@ der Praxis oder am fahrtechnischen Können zweifeln lassen.
 
 Teil oder auf beide Teile beziehen. Wird die neue Führerprüfung im Zusammenhang
 mit einem Führerausweisentzug verfügt, so kann sie in der Regel frühestens nach einem Monat seit Ablauf des Entzuges abgelegt werden; dem Betroffenen ist in diesem
-Falle ein Lernfahrausweis abzugeben.72
+Falle ein Lernfahrausweis abzugeben.73
 3 Besteht der Betroffene die neue Führerprüfung nicht, so ist Artikel 23 sinngemäss
 
 anwendbar.
 4 Das Datum der neuen Führerprüfung wird im Führerausweis nicht eingetragen.
 
-Art. 24a73
+Art. 24a74
 
 Kontrollfahrt
 
@@ -1138,9 +1136,7 @@ Abgabe
 
 so hat ihm der neue Wohnsitzkanton einen neuen Führerausweis auszustellen und
 die zur Kontrolle erforderlichen Unterlagen anzufertigen.
-2 Inhabern eines eidgenössischen Führerausweises ist der kantonale Ausweis der ent-
-
-sprechenden Kategorie ohne Führerprüfung abzugeben.
+2 ...75
 3 Artikel 14 Absatz 6 gilt sinngemäss.
 
 Art. 26
@@ -1151,50 +1147,51 @@ Eintragungen
 
 rechtigungen nur nach Massgabe der Absätze 2–4 verbunden werden.
 
-72
 73
+74
+75
 
 16
 
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 726).
+Aufgehoben durch Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
 
 Zulassung von Personen und Fahrzeugen
 
 741.51
 
-2 Folgende von der Verkehrspolizei zu kontrollierende Beschränkungen und Auflagen sind im Führerausweis oder in einem Anhang zum Führerausweis einzutragen:74
+2 Folgende von der Verkehrspolizei zu kontrollierende Beschränkungen und Auflagen sind im Führerausweis oder in einem Anhang zum Führerausweis einzutragen:76
 
 a.
 
 die Pflicht zum Tragen der Brille oder der Kontaktschalen;
 
-b.75 die Beschränkung auf Fahrzeuge, die der Behinderung oder Körpergrösse
+b.77 die Beschränkung auf Fahrzeuge, die der Behinderung oder Körpergrösse
 angepasst sind;
-c.76 die Beschränkung auf eine bestimmte Strecke nach Artikel 11;
-d.77 die Beschränkung auf Motorfahrzeuge mit Schalterleichterung, auf Kleinfahrzeuge der Kategorie B, auf Fahrzeuge der Kategorie A2 oder F bei der
-Kategorie D1 oder auf Fahrzeuge mit elektrischem Batterieantrieb;
-e.78 das Verbot, Anhänger der Kategorie E an Motorwagen der Kategorie C mitzuführen;
-f.79 die Beschränkung des Führerausweises der Kategorie D1 auf Fahrten nach
+c.78 die Beschränkung auf eine bestimmte Strecke nach Artikel 11;
+d.79 die Beschränkung auf Motorfahrzeuge mit Schalterleichterungen, auf Fahrzeuge der Kategorie A2 oder F bei der Kategorie D1 oder auf Fahrzeuge mit
+elektrischem Batterieantrieb;
+e.80 das Verbot, Anhänger der Kategorie E an Motorwagen der Kategorie C mitzuführen;
+f.81 die Beschränkung des Führerausweises der Kategorie D1 auf Fahrten nach
 Artikel 4 Absatz 1 Buchstabe a, b oder c ARV 2.
 3 Bei andern Auflagen, z.B. medizinischer Art, ist im Führerausweis lediglich der
 
-Vermerk «Auflage» einzutragen, sofern die Behörde deren Kontrolle nicht auf andere Weise sicherstellt.80
+Vermerk «Auflage» einzutragen, sofern die Behörde deren Kontrolle nicht auf andere Weise sicherstellt.82
 4 Den auf Antrag der kantonalen Ärztegesellschaft bezeichneten Notfallärzten ist die
 
 Berechtigung zur Verwendung des Kennzeichens «Arzt/Notfall» im Führerausweis
 einzutragen.
 5 Die im Führerausweis eingetragenen Beschränkungen nach Absatz 2 Buchstaben
 
-c–e sind aufzuheben, wenn der Inhaber des Ausweises durch eine praktische Führerprüfung die Fähigkeit zur uneingeschränkten Führung von Fahrzeugen der entsprechenden Kategorie nachgewiesen hat.81
+c–e sind aufzuheben, wenn der Inhaber des Ausweises durch eine praktische Führerprüfung die Fähigkeit zur uneingeschränkten Führung von Fahrzeugen der entsprechenden Kategorie nachgewiesen hat.83
 6 Die Berechtigung zum Führen von Trolleybussen gemäss Artikel 17 Absatz 3 der
 
-Trolleybus-Verordnung vom 6. Juli 195182 ist im Führerausweis als behördliche
-Verfügung einzutragen.83
+Trolleybus-Verordnung vom 6. Juli 195184 ist im Führerausweis als behördliche
+Verfügung einzutragen.85
 
-74
-75
 76
 77
 78
@@ -1203,14 +1200,16 @@ Verfügung einzutragen.83
 81
 82
 83
+84
+85
 
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 Fassung gemäss Ziff. I der V vom 13. Jan. 1999 (AS 1999 1186).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
 Eingefügt durch Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 Eingefügt durch Anhang Ziff. 4 der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS
@@ -1227,7 +1226,7 @@ Eingefügt durch Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (A
 
 741.51
 
-Art. 26a84
+Art. 26a86
 
 Strassenverkehr
 
@@ -1235,6 +1234,12 @@ Mitführen des Ausweises
 
 Führer von landwirtschaftlichen Motorfahrzeugen müssen auf Fahrten zwischen Hof,
 Feld und Wald den Führerausweis nicht mit sich führen.
+Art. 26b87
+
+Besondere Bewilligung
+
+Die Inhaber einer besonderen Bewilligung haben unter Vorlage der Bewilligung der
+Behörde innert 14 Tagen jede Tatsache zu melden, die eine Änderung oder Ersetzung der Bewilligung erfordert.
 
 12
 
@@ -1244,7 +1249,7 @@ Art. 27
 
 Führerausweis für Motorfahrräder; Führerprüfung
 
-1 Wer ein Motorfahrrad führt, bedarf des Führerausweises für Motorfahrräder.85 Dies
+1 Wer ein Motorfahrrad führt, bedarf des Führerausweises für Motorfahrräder.88 Dies
 
 gilt nicht für Personen, die den Führerausweis irgendeiner Kategorie nach Artikel 3
 besitzen.
@@ -1255,8 +1260,8 @@ Prüfung das Handbuch der Verkehrsregeln ab. Die Erteilung eines Lernfahrausweis
 3 Die kantonale Behörde kann Motorfahrradfahrer einer praktischen Prüfung unter-
 
 ziehen, wenn über ihre Eignung Zweifel bestehen.
-4 Die Artikel 23 Absatz 3, 25 und 26 sind sinngemäss anwendbar.86
-5 Der Führerausweis für Motorfahrräder ist stets mitzuführen.87
+4 Die Artikel 23 Absatz 3, 25 und 26 sind sinngemäss anwendbar.89
+5 Der Führerausweis für Motorfahrräder ist stets mitzuführen.90
 
 Art. 28
 
@@ -1268,23 +1273,19 @@ Mindestalter
 eines andern Verkehrsmittels nach den örtlichen Verhältnissen ausgeschlossen oder
 nicht zumutbar ist, kann die kantonale Behörde den Führerausweis für Motorfahrräder vor Erreichung des 14. Altersjahres aufgrund einer vereinfachten theoretischen
 und einer praktischen Führerprüfung erteilen.
-Art. 29
 
-Allgemeine Anforderungen
-
-Motorfahrräder dürfen von Personen nicht geführt werden, die sich infolge körperlicher oder geistiger Krankheiten oder Gebrechen, wegen Trunksucht oder anderer
-Süchte oder sonst nicht dafür eignen. Im Zweifelsfall kann die Behörde die zur Abklärung der Eignung notwendigen Massnahmen anordnen. Artikel 6 Absatz 2 gilt
-sinngemäss.
-
-84
-85
 86
 87
+88
+89
+90
 
 18
 
 Eingefügt durch Ziff. I der V vom 17. Okt. 1979, in Kraft seit 1. Jan. 1980 (AS 1979
 1753).
+Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
 Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352).
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
@@ -1292,6 +1293,16 @@ Eingefügt durch Ziff. I der V vom 17. Okt. 1979, in Kraft seit 1. Jan. 1980 (AS
 1753).
 
 Zulassung von Personen und Fahrzeugen
+
+Art. 29
+
+741.51
+
+Allgemeine Anforderungen
+
+Motorfahrräder dürfen von Personen nicht geführt werden, die sich infolge körperlicher oder geistiger Krankheiten oder Gebrechen, wegen Trunksucht oder anderer
+Süchte oder sonst nicht dafür eignen. Im Zweifelsfall kann die Behörde die zur Abklärung der Eignung notwendigen Massnahmen anordnen. Artikel 6 Absatz 2 gilt
+sinngemäss.
 
 13
 131
@@ -1302,8 +1313,6 @@ Führerausweisentzug
 Art. 30
 
 Allgemeines
-
-741.51
 
 1 Sicherungsentzüge dienen der Sicherung des Verkehrs vor ungeeigneten Führern.
 
@@ -1341,6 +1350,13 @@ Obligatorische Entzugsgründe
 zungen des SVG oder dieser Verordnung zur Erteilung nicht mehr erfüllt, einen der
 in Artikel 16 Absatz 3 SVG genannten Tatbestände verwirklicht oder ein Motorfahrzeug während der Dauer eines rechtmässigen Ausweisentzuges geführt hat.
 2 In schwerer Weise gefährdet den Verkehr im Sinne von Artikel 16 Absatz 3 Buchstabe a SVG der Führer, der durch grobe Verletzung der Verkehrsregeln eine ernstliche Gefahr für die Sicherheit anderer hervorruft oder in Kauf nimmt.
+
+19
+
+741.51
+
+Strassenverkehr
+
 3 Der
 
 Lernfahrausweis ist dem Lastwagenführer-Lehrling zu entziehen, wenn die
@@ -1354,14 +1370,8 @@ Dauer des Entzugs
 
 medizinischen Ausschlussgrunds angeordnet, so kann der Betroffene um Erteilung
 des Ausweises nachsuchen, sobald der Eignungsmangel behoben ist. In den andern
-19
-
-741.51
-
-Strassenverkehr
-
 Fällen ist in der Entzugsverfügung eine Probezeit von mindestens einem Jahr anzusetzen; vor deren Ablauf darf der Führerausweis auch bedingt (Art. 17 Abs. 3 SVG)
-nicht ausgehändigt werden.88
+nicht ausgehändigt werden.91
 2 Die Dauer des Warnungsentzugs richtet sich vor allem nach der Schwere des Ver-
 
 schuldens, dem Leumund als Motorfahrzeugführer sowie nach der beruflichen Notwendigkeit, ein Motorfahrzeug zu führen.
@@ -1396,11 +1406,8 @@ oder schutzwürdige private Interessen dies erfordern.
 
 schriftlich zu eröffnen. Sie müssen sich mit den wesentlichen Einwendungen des
 Betroffenen kurz auseinandersetzen und eine Rechtsmittelbelehrung enthalten.
-3 Bis zur Abklärung von Ausschlussgründen kann der Führerausweis sofort vorsorg-
 
-lich entzogen werden.
-
-88
+91
 
 20
 
@@ -1408,6 +1415,12 @@ Fassung des letzten Satzes gemäss Ziff. IV der V vom 3. Dez. 1990, in Kraft sei
 1991 (AS 1991 78).
 
 Zulassung von Personen und Fahrzeugen
+
+741.51
+
+3 Bis zur Abklärung von Ausschlussgründen kann der Führerausweis sofort vorsorg-
+
+lich entzogen werden.
 
 132
 
@@ -1417,8 +1430,6 @@ Fahrverbot
 Art. 36
 
 Gründe
-
-741.51
 
 1 Die Verwaltungsbehörde des Wohnsitzkantons hat Personen, die sich infolge kör-
 
@@ -1431,7 +1442,7 @@ kann eine Verwarnung ausgesprochen werden.
 3 Der Entzug des Führerausweises für Motorfahrräder oder ein Fahrverbot ist für
 
 mindestens einen Monat anzuordnen gegenüber Personen, die ein in Absatz 1 genanntes Fahrzeug
-a.89 in angetrunkenem Zustand geführt oder sich vorsätzlich einer Blutprobe, die
+a.92 in angetrunkenem Zustand geführt oder sich vorsätzlich einer Blutprobe, die
 angeordnet wurde oder mit deren Anordnung sie rechnen mussten, oder einer
 zusätzlichen ärztlichen Untersuchung widersetzt oder entzogen haben oder
 den Zweck dieser Massnahmen vereitelt haben:
@@ -1463,12 +1474,8 @@ Umfang der Massnahmen; Verfahren
 1 Der Entzug des Führerausweises für Motorfahrräder und das Fahrverbot gelten nur
 
 für die Fahrzeugarten, für die sie in der Verfügung angeordnet sind.
-2 Gegen den Entzug des Führerausweises für Motorfahrräder und gegen Fahrverbote
 
-kann nach Artikel 24 SVG Beschwerde geführt werden. Auf das Verfahren findet
-Artikel 35 sinngemäss Anwendung.
-
-89
+92
 
 Fassung gemäss Ziff. IV der V vom 3. Dez. 1990, in Kraft seit 1. Febr. 1991 (AS 1991
 78).
@@ -1478,6 +1485,11 @@ Fassung gemäss Ziff. IV der V vom 3. Dez. 1990, in Kraft seit 1. Febr. 1991 (AS
 741.51
 
 Strassenverkehr
+
+2 Gegen den Entzug des Führerausweises für Motorfahrräder und gegen Fahrverbote
+
+kann nach Artikel 24 SVG Beschwerde geführt werden. Auf das Verfahren findet
+Artikel 35 sinngemäss Anwendung.
 
 133
 
@@ -1555,31 +1567,31 @@ Verfahren
 1 Die Abnahme des Führerausweises ist von der Polizei schriftlich zu bestätigen un-
 
 ter Hinweis auf die gesetzliche Wirkung dieser Massnahme.
+22
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
 2 Abgenommene Führerausweise sind innert fünf Tagen mit dem Polizeirapport der
 
 Entzugsbehörde zu übermitteln. Diese entscheidet unverzüglich über den Entzug;
 Artikel 35 ist anwendbar.
 
-22
-
-Zulassung von Personen und Fahrzeugen
-
 134
 
-Verkehrsunterricht zur Nachschulung90
+Verkehrsunterricht zur Nachschulung93
 
 Art. 40
 
 Allgemeines
 
-741.51
-
 1 Die Kantone führen den Verkehrsunterricht nach Artikel 25 Absatz 3 Buchstabe e
 
-SVG unter Beachtung folgender Bestimmungen ein.91
+SVG unter Beachtung folgender Bestimmungen ein.94
 2 Durch eine gezielte Nachschulung sollen die Kursteilnehmer zu korrektem Verhal-
 
-ten im Strassenverkehr veranlasst werden.92
+ten im Strassenverkehr veranlasst werden.95
 3 Zum Verkehrsunterricht können Motorfahrzeugführer, Führer von Motorfahrrädern
 
 und Radfahrer aufgeboten werden, die wiederholt in verkehrsgefährdender Weise
@@ -1596,25 +1608,18 @@ Organisation; Verfahren
 
 1 Der Verkehrsunterricht ist unter Beizug von Fachleuten durchzuführen. Die Kan-
 
-tone können regionale Kurse vereinbaren oder geeignete Organisationen damit beauftragen.93
-2 Die Dauer des Kurses richtet sich nach Art und Gestaltung, beträgt aber in der Regel acht Stunden.94
+tone können regionale Kurse vereinbaren oder geeignete Organisationen damit beauftragen.96
+2 Die Dauer des Kurses richtet sich nach Art und Gestaltung, beträgt aber in der Regel acht Stunden.97
 3 Ergeben sich beim Verkehrsunterricht Zweifel an der Eignung eines Teilnehmers
 
 als Fahrzeugführer, so ist der kantonalen Behörde Meldung zu erstatten. Diese trifft
-die notwendigen Massnahmen; sie kann unter anderem die Wiederholung des Kurses, Fahrunterricht oder eine neue Führerprüfung (Art. 24) anordnen.95
-4 Die Vorladung zum Verkehrsunterricht ist unter Hinweis auf die begangenen Ver-
-
-kehrswiderhandlungen zu begründen.
-5 Wird der Vorladung unentschuldigt keine Folge gegeben, so setzt die kantonale
-
-Behörde einen neuen Termin fest; der Betroffene hat die Kosten für den versäumten
-Verkehrsunterricht zu tragen.
-90
-91
-92
+die notwendigen Massnahmen; sie kann unter anderem die Wiederholung des Kurses, Fahrunterricht oder eine neue Führerprüfung (Art. 24) anordnen.98
 93
 94
 95
+96
+97
+98
 
 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
@@ -1635,6 +1640,13 @@ Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS
 
 Strassenverkehr
 
+4 Die Vorladung zum Verkehrsunterricht ist unter Hinweis auf die begangenen Ver-
+
+kehrswiderhandlungen zu begründen.
+5 Wird der Vorladung unentschuldigt keine Folge gegeben, so setzt die kantonale
+
+Behörde einen neuen Termin fest; der Betroffene hat die Kosten für den versäumten
+Verkehrsunterricht zu tragen.
 6 Die Verfügung über den Besuch des Verkehrsunterrichts unterliegt der Beschwerde
 
 nach Artikel 24 SVG. Die Anfechtung neuer Vorladungen, die wegen Vereinbarung
@@ -1658,15 +1670,16 @@ einen gültigen nationalen Führerausweis oder
 b.
 
 einen gültigen internationalen Führerausweis nach dem Abkommen vom 24.
-April 192696 über Kraftfahrzeugverkehr oder nach den Abkommen vom 19.
-September 194997 oder nach jenem vom 8. November 196898 über den Strassenverkehr besitzen.99
+April 192699 über Kraftfahrzeugverkehr oder nach den Abkommen vom 19.
+September 1949100 oder nach jenem vom 8. November 1968101 über den
+Strassenverkehr besitzen.102
 
 2 Der ausländische nationale oder internationale Führerausweis berechtigt den Inha-
 
 ber zur Führung aller Motorfahrzeugkategorien in der Schweiz, für die der Ausweis
 ausgestellt ist.
 3 Führer von Motorfahrrädern, Kleinmotorrädern, landwirtschaftlichen Motorfahrzeugen und Arbeitsmotorfahrzeugen aus dem Ausland benötigen keinen Führerausweis, sofern in ihrem Herkunftsland kein Ausweis verlangt wird. Solche Führer haben stets einen Identitätsausweis mit Foto auf sich zu tragen und dürfen nur das
-Fahrzeug führen, mit dem sie in die Schweiz eingereist sind.100
+Fahrzeug führen, mit dem sie in die Schweiz eingereist sind.103
 3bis Einen schweizerischen Führerausweis benötigen:
 
 a.
@@ -1678,33 +1691,31 @@ im Ausland aufgehalten haben;
 b.
 
 Personen, die berufsmässig in der Schweiz immatrikulierte Motorfahrzeuge
-der Führerausweiskategorien C, D oder D1 führen.101
+der Führerausweiskategorien C, D oder D1 führen.104
 
 4 Ausländische Führerausweise, die der Führer unter Umgehung der Bestimmungen
 
 dieser Verordnung über den Erwerb des schweizerischen Führerausweises oder der
-in seinem Wohnsitzstaat geltenden Zuständigkeitsbestimmungen erworben hat, dürfen in der Schweiz nicht verwendet werden.
-
-96
-97
-98
+99
+100
+101
 
 SR 0.741.11
 Nicht ratifiziert von der Schweiz.
 SR 0.741.10. Siehe auch das Europäische Zusatzübereinkommen vom 1. Mai 1971
 (SR 0.741.101).
-99
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
-100 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
-101 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 726).
+102 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
+103 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
+104 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 726).
 
 24
 
 Zulassung von Personen und Fahrzeugen
 
-Art. 43
-
 741.51
+
+in seinem Wohnsitzstaat geltenden Zuständigkeitsbestimmungen erworben hat, dürfen in der Schweiz nicht verwendet werden.
+Art. 43
 
 Mindestalter
 
@@ -1721,7 +1732,7 @@ sie mindestens 16 Jahre alt sind und keine Ausschlussgründe vorliegen.
 3 Das Bundesamt kann in begründeten Fällen Ausnahmen vom Mindestalter auslän-
 
 discher Fahrzeugführer bewilligen.
-Art. 44102
+Art. 44105
 
 Erwerb des schweizerischen Führerausweises
 
@@ -1755,9 +1766,7 @@ Aberkennung; Entzug
 
 1 Ausländische Führerausweise können nach den gleichen Bestimmungen aberkannt
 
-werden, die für den Entzug des schweizerischen Führerausweises gelten. Sie sind ausserdem auf unbestimmte Zeit abzuerkennen, wenn sie in Umgehung der schweizerischen oder ausländischen Zuständigkeitsbestimmungen im Ausland erworben worden sind. Die Aberkennung eines ausländischen Führerausweises ist der zuständigen
-ausländischen Behörde direkt oder durch Vermittlung des Bundesamtes mitzuteilen.
-102
+werden, die für den Entzug des schweizerischen Führerausweises gelten. Sie sind au105
 
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
 
@@ -1767,6 +1776,8 @@ Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
 
 Strassenverkehr
 
+sserdem auf unbestimmte Zeit abzuerkennen, wenn sie in Umgehung der schweizerischen oder ausländischen Zuständigkeitsbestimmungen im Ausland erworben worden sind. Die Aberkennung eines ausländischen Führerausweises ist der zuständigen
+ausländischen Behörde direkt oder durch Vermittlung des Bundesamtes mitzuteilen.
 2 Mit dem Entzug des schweizerischen Führerausweises ist immer auch die Aber-
 
 kennung allfälliger ausländischer Führerausweise zu verfügen.
@@ -1784,7 +1795,7 @@ b.
 
 auf Verlangen beim Verlassen der Schweiz, wenn er hier keinen Wohnsitz
 hat. Bei unbefristeter Aberkennung kann die Ungültigkeit in der Schweiz
-vermerkt werden, wenn die Gefahr von Missbräuchen besteht.103
+vermerkt werden, wenn die Gefahr von Missbräuchen besteht.106
 
 5 Kann die Aberkennung dem Betroffenen in der Schweiz nicht eröffnet werden, so
 
@@ -1800,7 +1811,7 @@ den aberkannten Ausweis ausgestellt hat; oder
 
 b.
 
-einen gültigen Ausweis im neuen Wohnsitzstaat erworben hat.104
+einen gültigen Ausweis im neuen Wohnsitzstaat erworben hat.107
 
 7 Die von ausländischen Behörden verfügten Entzüge von ausländischen Führeraus-
 
@@ -1812,29 +1823,30 @@ Internationale Führerausweise
 1 Internationale Führerausweise dürfen nur Inhabern nationaler schweizerischer oder
 
 ausländischer Ausweise erteilt werden. Aufgrund schweizerischer Ausweise ausgestellte internationale Führerausweise sind in der Schweiz ungültig.
-2 ...105
-3 Zuständig für die Erteilung internationaler Führerausweise ist der Kanton, der den
+2 ...108
 
-nationalen Ausweis erteilt hat oder auf dessen Gebiet sich der Inhaber eines ausländischen Ausweises aufhält. Die Kantone können die Ausstellung internationaler Führerausweise an Inhaber schweizerischer Führerausweise Strassenbenützerverbänden
-übertragen, unter Vorbehalt der Gegenzeichnung.106
-4 Wird ein nationaler Führerausweis entzogen oder aberkannt, so ist für die Dauer
+106
+107
+108
 
-der Massnahme auch ein allfälliger internationaler Führerausweis einzuziehen.
-
-103
-104
-105
+26
 
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
 Aufgehoben durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge (SR 741.41).
-106 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-26
 
 Zulassung von Personen und Fahrzeugen
+
+741.51
+
+3 Zuständig für die Erteilung internationaler Führerausweise ist der Kanton, der den
+
+nationalen Ausweis erteilt hat oder auf dessen Gebiet sich der Inhaber eines ausländischen Ausweises aufhält. Die Kantone können die Ausstellung internationaler Führerausweise an Inhaber schweizerischer Führerausweise Strassenbenützerverbänden
+übertragen.109 110
+4 Wird ein nationaler Führerausweis entzogen oder aberkannt, so ist für die Dauer
+
+der Massnahme auch ein allfälliger internationaler Führerausweis einzuziehen.
 
 15
 151
@@ -1845,8 +1857,6 @@ Fahrlehrerausweis
 Art. 47
 
 Erfordernis
-
-741.51
 
 1 Des
 
@@ -1860,7 +1870,7 @@ sitz des Fahrlehrerausweises sein, wenn der Fahrunterricht die ausschliessliche 
 vorwiegende Tätigkeit im Betrieb darstellt.
 3 Wer Fahrunterricht in den Kategorien F, G oder für Motorfahrräder erteilt, benötigt
 
-keinen Fahrlehrerausweis.107
+keinen Fahrlehrerausweis.111
 4 Als Fahrunterricht gilt die Ausbildung von Fahrschülern im Hinblick auf den Er-
 
 werb eines Führerausweises.
@@ -1879,7 +1889,23 @@ in einen andern Kanton, so wird ihm der Fahrlehrerausweis von diesem Kanton
 durch einen neuen Ausweis ersetzt.
 3 Es werden folgende Kategorien von Fahrlehrerausweisen ausgestellt:
 
-a.108 Kategorie I Motorfahrzeuge – ausgenommen Motorräder – mit einem Gesamtgewicht von nicht mehr als 3500 kg;
+a.112 Kategorie I Motorfahrzeuge – ausgenommen Motorräder – mit einem Gesamtgewicht von nicht mehr als 3500 kg;
+
+109
+
+Fassung des Satzes gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1387).
+110 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+111 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
+112 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+27
+
+741.51
+
+Strassenverkehr
+
 b.
 
 Kategorie II
@@ -1896,7 +1922,7 @@ d.
 
 Kategorie IV
 
-Motorräder.109
+Motorräder.113
 
 152
 
@@ -1910,22 +1936,8 @@ Anforderungen
 
 Bewerber um den Fahrlehrerausweis hat bei der zuständigen Behörde des
 Wohnsitzkantons vor der Zulassung zur Ausbildung ein Gesuch mit Lebenslauf und
-
-107
-108
-
-Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-109 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-
-27
-
-741.51
-
-Strassenverkehr
-
 Angaben über die gewünschte Ausweiskategorie und die bisherige Ausbildung einzureichen. Dem Gesuch sind Berufszeugnisse beizulegen.
+
 2 Der Bewerber wird zur Ausbildung zugelassen, wenn er
 
 a.
@@ -1960,10 +1972,13 @@ die Vorprüfung nach Anhang 5 bestanden hat.
 
 3 Sachverständige, die sich um den Fahrlehrerausweis bewerben, haben in der Aus-
 
-bildung und Prüfung die praktischen Fächer nachzuholen.
+bildung und Prüfung die Fächer nachzuholen, auf die sich die Sachverständigenprüfung nicht bezogen hat.114
 4 Die Inhaber gültiger ausländischer Fahrlehrerausweise sind von der Vorprüfung
 
 und vom Besuch der Berufsschule befreit. Sie können zur Fahrlehrerprüfung zugelassen werden, wenn
+
+113
+
 a.
 
 sie das 22. Altersjahr vollendet haben;
@@ -1971,6 +1986,17 @@ sie das 22. Altersjahr vollendet haben;
 b.
 
 sie seit mindestens zwei Jahren im Besitz des ausländischen oder schweizerischen Führerausweises sind und während dieser Zeit ein Motorfahrzeug geführt haben, ohne eine verkehrsgefährdende Verletzung von Verkehrsvorschriften begangen zu haben;
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+114 Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+
+28
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
 
 c.
 
@@ -1997,18 +2023,11 @@ andere Weise erworben hat.
 
 und IV die für einen zweckmässigen Unterricht erforderlichen Kenntnisse in den
 Prüfungsfächern nach Anhang 6 vermitteln und ihn befähigen, theoretischen und
-
-28
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
-praktischen Fahrunterricht zu erteilen und die Leistungen der Schüler zu beurteilen.110
+praktischen Fahrunterricht zu erteilen und die Leistungen der Schüler zu beurteilen.115
 3 Der Bewerber um den Fahrlehrerausweis der Kategorien I, II und IV erteilt im
 
 Rahmen des Lehrplanes übungshalber nach Anleitung und unter Aufsicht Fahrunterricht in der Berufsschule oder bei einem für die Berufsschule als Instruktor tätigen
-Fahrlehrer. Sonstigen berufsmässigen Fahrunterricht (Art. 47) darf er bis zur Erlangung des Fahrlehrerausweises nicht erteilen.111
+Fahrlehrer. Sonstigen berufsmässigen Fahrunterricht (Art. 47) darf er bis zur Erlangung des Fahrlehrerausweises nicht erteilen.116
 4 Die Ausbildung hat den Bewerber um den Fahrlehrerausweis der Kategorie III zur
 
 Erteilung von theoretischem Fahrunterricht und zur Beurteilung der Schüler zu befähigen. Sie erstreckt sich auf die Kenntnis des Strassenverkehrsrechts, die Verkehrskunde, die grundlegenden Elemente der Fahrzeugtechnik sowie auf Pädagogik, Methodik und Psychologie.
@@ -2036,6 +2055,19 @@ d.
 
 der Lehrplan und der gebotene Lehrstoff die vorgeschriebene Ausbildung gewährleisten.
 
+115
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+116 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+
+29
+
+741.51
+
+Strassenverkehr
+
 2 Die Berufsschulen haben dafür zu sorgen, dass die Ausbildung die für Fahrlehrer
 
 erforderlichen Kenntnisse und pädagogischen Fähigkeiten vermittelt. Sie haben für
@@ -2048,21 +2080,7 @@ Berufsschule dem Wohnsitzkanton die Verweigerung des Fahrlehrerausweises.
 
 aussetzungen zur Erteilung nicht mehr gegeben sind oder wenn die Schule während
 mehr als zwei Jahren keine Ausbildungskurse durchgeführt hat.
-
-110
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-111 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-
-29
-
-741.51
-
 Art. 52
-
-Strassenverkehr
 
 Fahrlehrerprüfungen
 
@@ -2070,7 +2088,7 @@ Fahrlehrerprüfungen
 
 Kategorie I, II und IV mündlich und schriftlich eine theoretische Prüfung in den im
 Anhang 6 aufgeführten Fachgruppen zu bestehen. Ferner hat er in der praktischen
-Prüfung probeweise theoretischen und praktischen Fahrunterricht zu erteilen und anschliessend den Fahrschüler zu beurteilen.112
+Prüfung probeweise theoretischen und praktischen Fahrunterricht zu erteilen und anschliessend den Fahrschüler zu beurteilen.117
 2 Der Bewerber um den Fahrlehrerausweis der Kategorie III hat die theoretische Prü-
 
 fung mündlich und schriftlich in den Fachgruppen abzulegen, in denen er ausgebildet werden muss (Art. 50 Abs. 4). In der praktischen Prüfung hat er probeweise
@@ -2082,7 +2100,7 @@ nach Anhang 6 Ziffer 2 oder 3 sowie eine praktische Fahrlehrerprüfung abzulegen
 Zur Erlangung des Fahrlehrerausweises der Kategorie I, II oder IV hat der Inhaber
 der Kategorie III die Ausbildung in denjenigen Fachgruppen, die er für die bisherige
 Tätigkeit nicht benötigt hat, zu ergänzen und in diesen Fachgruppen eine Prüfung zu
-bestehen.113
+bestehen.118
 4 Bei der Beurteilung der Fahrlehrerprüfung sind die Erfahrungsnoten der Berufs-
 
 schulen zu berücksichtigen.
@@ -2090,7 +2108,21 @@ schulen zu berücksichtigen.
 
 gabe der Schlussnoten pro Fachgruppe, der Gesamtnote und, im Falle des Nichtbestehens, der Rechtsmittelbelehrung schriftlich zu eröffnen. Sie teilt das Ergebnis der
 Prüfung auch dem Wohnsitzkanton des Kandidaten mit.
+
+117
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+118 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+
+30
+
+Zulassung von Personen und Fahrzeugen
+
 Art. 53
+
+741.51
 
 Wiederholung der Prüfungen
 
@@ -2100,29 +2132,13 @@ am nächsten Prüfungstermin wiederholen und kann sich, wenn er sie das zweite M
 nicht besteht, frühestens nach fünf Jahren wieder um den Fahrlehrerausweis bewerben. Wer die Vorprüfung nach Anhang 5 Ziffer 25 oder 26 nicht bestanden hat, kann
 sie innert 14 Tagen wiederholen; besteht er sie das zweite Mal nicht, so wird er am
 nächsten Prüfungstermin zu einer dritten Prüfung zugelassen und kann sich, wenn er
-auch diese nicht besteht, frühestens nach fünf Jahren wieder um den Fahrlehrerausweis bewerben.114
+auch diese nicht besteht, frühestens nach fünf Jahren wieder um den Fahrlehrerausweis bewerben.119
 2 Wer die Fahrlehrerprüfung nicht bestanden hat, wird frühestens nach Ablauf eines
 
 halben Jahres nochmals zur Prüfung zugelassen. Besteht der Kandidat auch die
 zweite Prüfung nicht, so wird er frühestens nach Ablauf eines weiteren halben Jahres
-
-112
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-113 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-114 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-
-30
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
 und nach Absolvierung von Ergänzungskursen zu einer dritten und letzten Prüfung
-zugelassen.115
+zugelassen.120
 3 Die zweite Fahrlehrerprüfung bezieht sich nur auf die Fachgruppen, in denen das
 
 Ergebnis ungenügend war, die dritte dagegen auf alle Fächer der zweiten Prüfung.
@@ -2130,9 +2146,9 @@ Art. 54
 
 Prüfungskommissionen
 
-1 Das Departement bestellt nach Anhören der Kantone kantonale oder interkantonale
+1 Die Kantone setzen kantonale oder interkantonale Prüfungskommissionen ein. Die-
 
-Prüfungskommissionen. Zu ernennen sind mehrheitlich Vertreter der Kantone. Weitere Fachleute, namentlich Pädagogen und Fahrlehrer, müssen beigezogen werden.
+se müssen mehrheitlich aus Vertretern der Kantone sowie weiteren Fachleuten, namentlich Psychologen, Pädagogen und Fahrlehrern, zusammengesetzt sein.121
 2 Die Prüfungskommissionen führen die Vorprüfungen, die Fahrlehrer- und die Kon-
 
 trollprüfungen durch.
@@ -2143,6 +2159,21 @@ sind. Kandidaten, die eine auswärtige Berufsschule besuchen, legen die Fahrlehr
 Prüfungskommission, in der der Wohnsitzkanton des Kandidaten vertreten ist, kann
 in diesem Fall ein Mitglied an die Prüfung abordnen.
 4 Die Prüfungskommissionen überwachen die Berufsschulen.
+
+119
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+120 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+121 Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+
+31
+
+741.51
+
+Strassenverkehr
 
 153
 
@@ -2155,7 +2186,7 @@ Melde- und Bewilligungspflicht
 1 Der Leiter einer Fahrschule hat sowohl deren Eröffnung als auch deren Aufgabe
 
 sowie den Ein- und Austritt angestellter Fahrlehrer der zuständigen Behörde des
-Kantons zu melden, in dem der Sitz der Fahrschule liegt.116
+Kantons zu melden, in dem der Sitz der Fahrschule liegt.122
 2 Wer eine Fahrschule eröffnen will, ohne im Besitz des Fahrlehrerausweises zu sein,
 
 bedarf einer kantonalen Bewilligung. Diese wird erteilt, wenn der Bewerber nach
@@ -2164,21 +2195,7 @@ seinem bisherigen Verhalten für eine einwandfreie Betriebsführung Gewähr biet
 
 Die Ausbildung mit Simulatoren bedarf für jedes System einer gesonderten Bewilligung. Diese wird vom Bundesamt erteilt, wenn die mit Hilfsmitteln, wie Filmen u.
 a., vermittelte Ausbildung auf das schweizerische Strassenverkehrsrecht zugeschnitten ist und der Unterricht eine Förderung des Fahrschülers bewirkt.
-
-115
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-116 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-
-31
-
-741.51
-
 Art. 56
-
-Strassenverkehr
 
 Tätigkeit
 
@@ -2212,6 +2229,17 @@ an Sonn- und gesetzlichen Feiertagen untersagt.
 2 Die Fahrlehrer dürfen im Tag durchschnittlich neun Stunden, jedoch höchstens elf
 
 Stunden praktischen Fahrunterricht erteilen, mit Ausgleich innert sechs Monaten.
+122
+
+32
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
 Für unselbständigerwerbende Fahrlehrer beträgt die Arbeitszeit (Erteilung von theoretischem und praktischem Fahrunterricht) höchstens 55 Stunden in der Woche.
 Beim Fahrlehrer im Nebenberuf ist jede andere Tätigkeit voll anzurechnen.
 3 Jeder Fahrlehrer hat folgende Kontrollmittel zu führen:
@@ -2235,14 +2263,7 @@ Gesamtarbeitszeitkontrollen sind während zweier Jahre aufzubewahren und der Auf
 5 Den Fahrlehrern ist der Genuss alkoholischer Getränke während der Arbeitszeit
 
 und innert sechs Stunden vor Beginn der Arbeit untersagt.
-
-32
-
-Zulassung von Personen und Fahrzeugen
-
 Art. 59
-
-741.51
 
 Berufliche Weiterbildung
 
@@ -2265,7 +2286,7 @@ d.
 
 Fahrtechnik;
 
-e.117 Verkehrssinnbildung und Gefahrenlehre.
+e.123 Verkehrssinnbildung und Gefahrenlehre.
 Die Kantone legen im Einvernehmen mit dem Bundesamt die Anforderungen an die
 Weiterbildungskurse fest. Die Organisatoren haben die vorgeschriebene Weiterbildung vollumfänglich zu gewährleisten.
 2 Weiterbildungskurse können von Berufsverbänden, Berufsschulen und den Kanto-
@@ -2275,7 +2296,19 @@ nen durchgeführt werden.
 
 Weiterbildungskurses abzugeben. Diese Bestätigung darf nur Fahrlehrern ausgestellt
 werden, die den ganzen Kurs besucht haben.
+
+123
+
+Eingefügt durch Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+
+33
+
+741.51
+
 Art. 60
+
+Strassenverkehr
 
 Aufsicht
 
@@ -2301,20 +2334,10 @@ dauer auf Lernfahrten nicht mitwirken.
 
 a.
 
-117
-
 wenn der Gesundheitszustand oder das vorgerückte Alter des Fahrlehrers die
 sichere Durchführung der Lernfahrten nicht mehr gewährleisten; je nach dem
 ärztlichen Befund kann der Fahrlehrerausweis auf die Erteilung theoretischen
 Fahrunterrichts beschränkt werden;
-Eingefügt durch Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-
-33
-
-741.51
-
-Strassenverkehr
 
 b.
 
@@ -2327,17 +2350,28 @@ wenn sich der Fahrlehrer aufgrund einer nach Artikel 60 Absatz 2 angeordneten Pr
 
 3 Beachtet ein Fahrlehrer die Vorschriften über die Berufsausübung trotz vorange-
 
-gangener Verwarnung nicht, so kann ihm der Fahrlehrerausweis entzogen werden.118
+gangener Verwarnung nicht, so kann ihm der Fahrlehrerausweis entzogen werden.124
 4 Dem Fahrlehrer, der den Beruf während mehr als fünf Jahren nicht mehr ausgeübt
 
 hat und in der Zwischenzeit die vorgeschriebenen Weiterbildungskurse nicht besucht
 hat, ist der Fahrlehrerausweis zu entziehen. Vor der Wiedererteilung des Ausweises
-muss er eine Kontrollprüfung ablegen.119
+muss er eine Kontrollprüfung ablegen.125
 5 Die Bewilligung nach Artikel 55 Absatz 2 ist nach erfolgloser Verwarnung zu ent-
 
 ziehen, wenn Missstände vorliegen, die eine zweckmässige Ausbildung oder eine
 einwandfreie Geschäftsführung in Frage stellen.
 6 Die Artikel 17 Absatz 3 und 23 Absatz 3 SVG gelten sinngemäss.
+
+124
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+125 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+
+34
+
+Zulassung von Personen und Fahrzeugen
 
 154
 
@@ -2346,6 +2380,8 @@ Besondere Bestimmungen
 Art. 62
 
 Erfahrungsaustausch
+
+741.51
 
 1 Die Kantone können von sich aus oder auf Antrag der Fahrlehrer oder Fahrlehrer-
 
@@ -2357,36 +2393,20 @@ Art. 63
 
 Fahrlehrer des Bundes
 
-1 Das Departement und das Eidgenössische Departement für Verteidigung, Bevölke-
+1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
-rungsschutz und Sport können ihre Fahrlehrer nach den gleichen Bedingungen ausbilden, die für Bewerber um den kantonalen Fahrlehrerausweis gelten. Die Fahrlehrerprüfungen werden von den in Artikel 54 vorgesehenen Prüfungskommissionen
-abgenommen. Die Departemente können einen Vertreter an die Prüfung abordnen.120
+(VBS) kann seine Fahrlehrer nach den gleichen Bedingungen ausbilden, die für Bewerber um den kantonalen Fahrlehrerausweis gelten. Die Fahrlehrerprüfungen werden von den in Artikel 54 vorgesehenen Prüfungskommissionen abgenommen. Das
+VBS kann einen Vertreter an die Prüfung abordnen.126
 2 Inhabern des kantonalen Fahrlehrerausweises wird der eidgenössische Fahrlehrer-
 
 ausweis ohne Prüfung abgegeben, und umgekehrt.
 3 Die Aufsicht über die Fahrlehrer des Bundes obliegt den für die Erteilung des eid-
 
 genössischen Führerausweises zuständigen Bundesstellen.
+4 Der eidgenössische Fahrlehrerausweis wird eingezogen, wenn der Inhaber im Bun-
 
-118
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-119 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-120 Fassung gemäss Art. 4 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998 (AS 1998
-1796).
-
-34
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
-4 Der eidgenössische Fahrlehrerausweis kann ausser in den Fällen des Artikels 61
-
-auch entzogen werden, wenn der Inhaber im Bundesdienst nicht mehr als Fahrlehrer
-eingesetzt wird. In diesem Falle veranlasst die Abgabestelle die Erteilung des kantonalen Fahrlehrerausweises.
+desdienst nicht mehr als Fahrlehrer eingesetzt wird. 127 In diesem Falle veranlasst die
+Abgabestelle die Erteilung des kantonalen Fahrlehrerausweises.
 Art. 64
 
 Verfahren
@@ -2406,6 +2426,20 @@ rer- und Kontrollprüfungen ist die Beschwerde an die kantonale oder eidgenössi
 Behörde zulässig, die für die Erteilung des Fahrlehrerausweises zuständig ist. Die
 Prüfungskommission hat in diesem Fall Parteistellung. Der Entscheid der letzten
 kantonalen Instanz bzw. der eidgenössischen Behörde kann innert 30 Tagen seit der
+
+126
+
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+127 Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+
+35
+
+741.51
+
+Strassenverkehr
+
 Eröffnung an das Departement weitergezogen werden. Artikel 24 SVG ist anwendbar.
 
 16
@@ -2443,12 +2477,6 @@ e.
 
 ein die verkehrspsychologische Eignung bestätigendes Gutachten beibringen.
 
-35
-
-741.51
-
-Strassenverkehr
-
 3 Der Sachverständige für Führerprüfungen hat sich anstelle von Absatz 2 Buch-
 
 stabe b über eine abgeschlossene Lehre in irgendeinem Beruf oder über eine andere
@@ -2472,6 +2500,13 @@ Fahrzeugprüfungen, der Sachverständiger für Führer- und Fahrzeugprüfungen w
 Sachverständigen auszurichten. In der praktischen Ausbildung wird der angehende
 Sachverständige in den technischen und administrativen Betriebsablauf der Zulassungsbehörde eingeführt und zur selbständigen Abnahme von Führer- und/oder
 Fahrzeugprüfungen befähigt.
+
+36
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
 3 Die Ausbildung in den theoretischen Fachgruppen erfolgt in Kursen durch fachlich
 
 und pädagogisch geschulte Lehrkräfte.
@@ -2498,13 +2533,6 @@ Art. 68
 Wiederholung der Prüfung
 
 1 Die Sachverständigenprüfung kann insgesamt dreimal abgelegt werden.
-
-36
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
 2 Wer die Prüfung nicht bestanden hat, wird jeweils frühestens nach Ablauf eines
 
 halben Jahres nochmals zur Prüfung zugelassen.
@@ -2524,10 +2552,21 @@ angehören.
 
 rer- und Fahrzeugprüfungen zuständigen Bundesstellen nach den Anforderungen
 dieser Verordnung ausgebildet und geprüft. Die Ausbildung und Prüfung der Sachverständigen des Bundes können im gegenseitigen Einvernehmen den Kantonen
-übertragen werden. Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport kann im Einvernehmen mit dem Departement die Anforderungen an Sachverständige des Bundes, die nur Fahrzeugnachprüfungen oder Führerprüfungen auf militärischen Raupenfahrzeugen durchführen, erleichtern.121
+übertragen werden. Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport kann im Einvernehmen mit dem Departement die Anforderungen an Sachverständige des Bundes, die nur Fahrzeugnachprüfungen oder Führerprüfungen auf militärischen Raupenfahrzeugen durchführen, erleichtern.128
+128
+
+Fassung des dritten Satzes gemäss Art. 4 der V vom 22. Juni 1998, in Kraft seit 1. Jan.
+1998 (AS 1998 1796).
+
+37
+
+741.51
+
+Strassenverkehr
+
 3 Die Kantone und, soweit die Ausbildung und Prüfung nicht den Kantonen übertra-
 
-gen wird, die zuständigen Bundesstellen, erlassen ein Ausbildungs- und Prüfungsreglement.122
+gen wird, die zuständigen Bundesstellen, erlassen ein Ausbildungs- und Prüfungsreglement.129
 4 Die Kantone und die zuständigen Bundesstellen sind für die Weiterbildung ihrer
 
 Sachverständigen besorgt. Ihnen obliegt insbesondere die Weiterausbildung der
@@ -2544,19 +2583,6 @@ Art. 70
 Verzeichnisse zu führen. Er hat den Kontrollorganen auf Verlangen Einsicht in diese
 Verzeichnisse zu gewähren.
 2 Die Verzeichnisse sind während zweier Jahre aufzubewahren.
-
-121
-
-Fassung des dritten Satzes gemäss Art. 4 der V vom 22. Juni 1998, in Kraft seit 1. Jan.
-1998 (AS 1998 1796).
-122 Fassung gemäss Anhang Ziff. 4 der V vom 30. Jan. 1991 über die Genehmigung
-kantonaler Erlasse durch den Bund (SR 172.068).
-
-37
-
-741.51
-
-Strassenverkehr
 
 2
 21
@@ -2586,7 +2612,7 @@ das Fahrzeug nach AStG versteuert oder von der Steuer befreit ist;
 
 d.
 
-das im Ausland hergestellte Fahrzeug verzollt oder von der Verzollung befreit ist.123
+das im Ausland hergestellte Fahrzeug verzollt oder von der Verzollung befreit ist.130
 
 2 Für die Erteilung von Tagesausweisen und Kollektiv-Fahrzeugausweisen sowie die
 
@@ -2595,7 +2621,21 @@ Abgabe von entsprechenden Kontrollschildern (Art. 20–26 VVV) ist eine Bewillig
 4 Fahrzeugausweise sind – unter Vorbehalt der Abgabe eines Duplikats – stets im
 
 Original mitzuführen. Sie müssen bei landwirtschaftlichen Fahrzeugen auf Fahrten
-zwischen Hof, Feld und Wald sowie bei Anhängern der Feuerwehr und des Zivilschutzes auf Fahrten innerhalb des Gemeindegebietes nicht mitgeführt werden.124
+
+129
+
+Fassung gemäss Anhang Ziff. 4 der V vom 30. Jan. 1991 über die Genehmigung
+kantonaler Erlasse durch den Bund (SR 172.068).
+130 Fassung gemäss Anhang Ziff. 5 der Automobilsteuerverordnung vom 20. Nov. 1996, in
+Kraft seit 1. Jan. 1997 (SR 641.511).
+
+38
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
+zwischen Hof, Feld und Wald sowie bei Anhängern der Feuerwehr und des Zivilschutzes auf Fahrten innerhalb des Gemeindegebietes nicht mitgeführt werden.131
 Art. 72
 
 Ausnahmen
@@ -2611,35 +2651,14 @@ b.
 
 Motorhandwagen;
 
-c.125 folgende Anhänger, unter Ausschluss der Ausnahmeanhänger:
-1.
-
-2.
-
-3.
-4.
-
-123
-
-landwirtschaftliche Anhänger mit einer Höchstgeschwindigkeit von
+c.132 folgende Anhänger, unter Ausschluss der Ausnahmeanhänger:
+1. landwirtschaftliche Anhänger mit einer Höchstgeschwindigkeit von
 30 km/h an Traktoren sowie an Motorfahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit von 30 km/h,
-landwirtschaftliche Anhänger mit einer Höchstgeschwindigkeit von
+2. landwirtschaftliche Anhänger mit einer Höchstgeschwindigkeit von
 30 km/h und einem Garantiegewicht von höchstens 1500 kg an Motorfahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit von mehr
 als 30 km/h und Allradantrieb,
-Anhänger an Motor- und Arbeitskarren,
-Anhänger und Nachlaufachsen an Motoreinachsern;
-
-Fassung gemäss Anhang Ziff. 5 der Automobilsteuerverordnung vom 20. Nov. 1996, in
-Kraft seit 1. Jan. 1997 (SR 641.511).
-124 Fassung gemäss Ziff. III der V vom 7. April 1982 (AS 1982 531).
-125 Fassung gemäss Anhang 1 Ziff.3 der V vom 2. Sept. 1998 (AS 1998 2352).
-
-38
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
+3. Anhänger an Motor- und Arbeitskarren,
+4. Anhänger und Nachlaufachsen an Motoreinachsern;
 d.
 
 Arbeitsfahrzeuge auf begrenzten, aber dem Verkehr nicht völlig verschlossenen Strassenbaustellen;
@@ -2653,12 +2672,34 @@ f.
 
 Abschlepprollis;
 
-g.126 Fahrbare Transportbehälter; die Bewilligung für das Schleppen von und zur
+g.133 Fahrbare Transportbehälter; die Bewilligung für das Schleppen von und zur
 Verladestation wird auf das Zugfahrzeug ausgestellt und auf bestimmte Arten von Behältern beschränkt;
-h.127 geschleppte Motorfahrzeuge.
+h.134 geschleppte Motorfahrzeuge;
+i.135 Fahrzeuge, die auf einem Transportmotorwagen oder einem Anhänger transportiert und beim Auf- und Abladen gefahren werden, sofern der Halter des
+Transportfahrzeugs eine Versicherung nach Artikel 27 Absatz 1 VVV abgeschlossen hat;
+
+131
+132
+133
+
+Fassung gemäss Ziff. III der V vom 7. April 1982 (AS 1982 531).
+Fassung gemäss Anhang 1 Ziff.3 der V vom 2. Sept. 1998 (AS 1998 2352).
+Aufgehoben durch Ziff. III der V vom 7. April 1982 (AS 1982 531). Fassung gemäss Ziff.
+II 4 der V vom 7. März 1994 (AS 1994 816).
+134 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 726).
+135 Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+
+39
+
+741.51
+
+Strassenverkehr
+
+j.136 Fahrzeuge, die durch Unternehmen des Motorfahrzeuggewerbes auf dem betriebsinternen Areal verschoben werden, sofern eine Versicherung nach Artikel 27 Absatz 1 VVV besteht.
 2 Für die in Absatz 1 Buchstaben a und b genannten Motorfahrzeuge ist ein Versi-
 
-cherungskennzeichen nach Artikel 37 VVV128 erforderlich.
+cherungskennzeichen nach Artikel 37 VVV137 erforderlich.
 3 Die Kantone können bei Hinterlegung des entsprechenden Versicherungsnachwei-
 
 ses die Überführung eines Fahrzeugs zur Fahrzeugprüfung auf dem kürzesten Weg
@@ -2703,41 +2744,43 @@ Erteilung
 1 Der Standortkanton erteilt den Fahrzeugausweis dem Halter, wenn dieser den ent-
 
 sprechenden Versicherungsnachweis und folgende Unterlagen beibringt:
+
+136
+
 a.
 
 bei der erstmaligen Zulassung eines Fahrzeugs schweizerischer Herkunft
 oder bei der Zulassung eines Fahrzeugs ausländischer Herkunft:
 1. den Prüfungsbericht (Form. 13.20 A) gegebenenfalls mit Zollstempel
 oder mit separater Zollbewilligung,
-
-126
-
-Aufgehoben durch Ziff. III der V vom 7. April 1982 (AS 1982 531). Fassung gemäss Ziff.
-II 4 der V vom 7. März 1994 (AS 1994 816).
-127 Eingefügt durch Ziff. I der V vom 7. März 1994 (AS 1994 726).
-128 Verweis gemäss Ziff. II der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990 (AS 1989
-1189).
-
-39
-
-741.51
-
-Strassenverkehr
-
-2.
+2. bei einem nicht typengenehmigten oder nicht generell von der Typengenehmigung befreiten Fahrzeug zudem den vom Bundesamt ausgestellten
+Nachweis der Einzelbefreiung;
 
 b.
-
-bei einem nicht typengenehmigten oder nicht generell von der Typengenehmigung befreiten Fahrzeug zudem den vom Bundesamt ausgestellten
-Nachweis der Einzelbefreiung;
 
 bei der Zulassung bereits immatrikulierter Fahrzeuge nach Verlegung des
 Standortkantons oder Halterwechsel:
 1. den alten Fahrzeugausweis,
-2. beim Halterwechsel eines unverzollten Fahrzeugs zudem eine auf den
-neuen Halter lautende Bewilligung der Zollbehörden.129
 
-2 Der Bewerber um den Tagesausweis muss nicht Halter des Fahrzeugs sein.
+Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+137 Verweis gemäss Ziff. II der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990 (AS 1989
+1189).
+
+40
+
+Zulassung von Personen und Fahrzeugen
+
+2.
+
+741.51
+
+beim Halterwechsel eines unverzollten Fahrzeugs zudem eine auf den
+neuen Halter lautende Bewilligung der Zollbehörden.138
+
+2 Der Bewerber um den Tagesausweis muss nicht Halter des Fahrzeugs sein, und das
+
+Fahrzeug muss nicht im Standortkanton zugelassen werden.139
 3 Der Kollektiv-Fahrzeugausweis wird vom Kanton, in dem das Unternehmen seinen
 
 Sitz hat, auf das Unternehmen oder dessen verantwortlichen Leiter ausgestellt.
@@ -2765,7 +2808,7 @@ vom Hersteller oder vom Importeur zu unterzeichnen.
 brauch direkt einführen. In diesem Fall füllt der Sachverständige den Prüfungsbericht bei der Einzelprüfung aus.
 3 Für die Meldung technischer Änderungen (Art. 34 Abs. 2 VTS) ist ein besonderer
 
-Prüfungsbericht (Form. 13.20 B) erforderlich.130
+Prüfungsbericht (Form. 13.20 B) erforderlich.140
 4 Die
 
 Prüfungsberichte oder deren Inhalt sowie die technischen Angaben in den
@@ -2777,19 +2820,21 @@ der Fahrzeuge aufzubewahren.
 Oberzolldirektion gestaltet das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport den Prüfungsbericht und erlässt Weisungen für das
 Ausfüllen des Prüfungsberichtes.
 
-129
+138
 
 Fassung gemäss Anhang Ziff. 5 der Automobilsteuerverordnung vom 20. Nov. 1996, in
 Kraft seit 1. Jan. 1997 (SR 641.511).
-130 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+139 Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+140 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 
-40
-
-Zulassung von Personen und Fahrzeugen
-
-Art. 76131
+41
 
 741.51
+
+Strassenverkehr
+
+Art. 76141
 
 Verzollungs- und Versteuerungskontrolle
 
@@ -2852,16 +2897,16 @@ ausweis sind unbefristet gültig.
 für die provisorische Zulassung und des Tagesausweises richtet sich nach der VVV;
 für die Gültigkeit der Sonderbewilligung ist die VRV massgebend.
 
-131
+141
+
+42
 
 Fassung gemäss Anhang Ziff. 5 der Automobilsteuerverordnung vom 20. Nov. 1996, in
 Kraft seit 1. Jan. 1997 (SR 641.511).
 
-41
+Zulassung von Personen und Fahrzeugen
 
 741.51
-
-Strassenverkehr
 
 3 Der Fahrzeugausweis für die provisorische Zulassung unverzollter Fahrzeuge darf
 
@@ -2881,24 +2926,74 @@ b.
 
 die Eintragungen über die zulässigen Höchstgewichte und Masse der Fahrzeuge;
 
-c.132 die Eintragungen über die Platzzahl, ausgenommen für Kinder unter sieben
+c.142 die Eintragungen über die Platzzahl, ausgenommen für Kinder unter sieben
 Jahren auf den Sitzen hinter dem Führer.
 2
 
-Die gewerbsmässige Vermietung an Selbstfahrer sowie die Verwendung eines
-Fahrzeugs zum berufsmässigen Personentransport nach Artikel 3 ARV 2, ausgenommen Fahrzeuge nach Artikel 4 Absatz 1 Buchstabe d ARV 2, wird im Fahrzeugausweis eingetragen.133
-
+Die Verwendung eines Fahrzeugs zum berufsmässigen Personentransport nach Artikel 3 ARV 2, ausgenommen Fahrzeuge nach Artikel 4 Absatz 1 Buchstabe d
+ARV 2, wird im Fahrzeugausweis eingetragen.143
 3 Bei Ausnahmefahrzeugen wird im Fahrzeugausweis das Erfordernis der Sonderbe-
 
 willigung eingetragen. Bei Fahrzeugen, die zum Ziehen besonders schwerer Anhänger bestimmt sind, werden die vom SVG abweichenden Zuggewichte als Verfügung
 der Behörde im Fahrzeugausweis vermerkt.
-Art. 81
+4 Ein Halter, der sein Fahrzeug least oder häufig oder dauernd Dritten überlässt,
+
+kann bei der Zulassungsbehörde mit einem amtlichen Formular beantragen, dass ein
+Halterwechsel seiner oder der Zustimmung einer zusätzlichen im Formular erwähnten Person bedarf. Die Zulassungsbehörde trägt diese Beschränkung im Fahrzeugausweis ein.144
+5 Die Zulassungsbehörde bewahrt das Formular im Original oder auf andere Weise
+
+reproduzierbar auf, solange der Eintrag besteht.145
+Art. 81146
 
 Annullierung
 
-Wird ein Fahrzeug ausser Verkehr gesetzt oder durch ein anderes Fahrzeug ersetzt,
-so hat der Halter den Fahrzeugausweis und ein allfälliges Duplikat durch die Behörde annullieren zu lassen. Kommt der Halter dieser Pflicht nicht nach, so werden
-ihm die im Ausweis vermerkten Schilder nicht mehr zugeteilt, ausser wenn er nachweist, dass das Fahrzeug verschrottet oder auf einen andern Halter zugelassen wurde.
+1 Wird ein Fahrzeug ausser Verkehr gesetzt oder durch ein anderes Fahrzeug ersetzt,
+
+so hat der Halter den Fahrzeugausweis und ein allfälliges Duplikat durch die Behörde annullieren zu lassen. Kommt der Halter dieser Pflicht nicht nach, so werden ihm
+
+142
+143
+
+Fassung gemäss Ziff. II 4 der V vom 7. März 1994 (AS 1994 816).
+Aufgehoben durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge (SR 741.41). Fassung gemäss Ziff. I der V vom
+11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1387).
+144 Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+145 Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+146 Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+
+43
+
+741.51
+
+Strassenverkehr
+
+die im Ausweis vermerkten Schilder nicht mehr zugeteilt, ausser wenn er nachweist,
+dass das Fahrzeug verschrottet oder auf einen andern Halter zugelassen wurde.
+2 Wird der Zulassungsbehörde ein Fahrzeugausweis vorgelegt, der einen Eintrag
+nach Artikel 80 Absatz 4 enthält, so verweigert sie:
+
+a.
+
+die Annullierung des Fahrzeugausweises;
+
+b.
+
+die Ausstellung des Fahrzeugausweises auf einen neuen Halter;
+
+c.
+
+die Löschung des Eintrags.
+
+3 Die Verweigerung ist hinfällig, wenn die schriftliche Zustimmung der im Formular
+
+genannten Person oder Personen oder ein rechtskräftiges Gerichtsurteil über die Eigentumsverhältnisse vorliegt.
+4 Muss die Behörde einen Fahrzeugausweis entziehen, der einen Eintrag nach Arti-
+
+kel 80 Absatz 4 enthält, so teilt sie dies den im Formular genannten Personen mit.
 
 213
 
@@ -2910,21 +3005,7 @@ Arten von Kontrollschildern
 
 1 Es werden abgegeben:
 
-132
-133
-
-42
-
-Fassung gemäss Ziff. II 4 der V vom 7. März 1994 (AS 1994 816).
-Aufgehoben durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge (SR 741.41). Fassung gemäss Anhang Ziff. 4 der V
-vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998 1188).
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
-a.134 Kontrollschilder mit weissem Grund und schwarzer Schrift für Motorwagen,
+a.147 Kontrollschilder mit weissem Grund und schwarzer Schrift für Motorwagen,
 Motorräder, Klein- und dreirädrige Motorfahrzeuge, Motoreinachser und
 Anhänger;
 b.
@@ -2935,15 +3016,33 @@ c.
 
 Kontrollschilder mit hellbraunem Grund und schwarzer Schrift für Ausnahmefahrzeuge;
 
-d.135Kontrollschilder mit hellgrünem Grund und schwarzer Schrift für landwirtschaftliche Fahrzeuge;
-e.136Kontrollschilder mit gelbem Grund und schwarzer Schrift für Kleinmotorräder und Leichtmotorfahrzeuge;
+d.148Kontrollschilder mit hellgrünem Grund und schwarzer Schrift für landwirtschaftliche Fahrzeuge;
+e.149Kontrollschilder mit gelbem Grund und schwarzer Schrift für Kleinmotorräder und Leichtmotorfahrzeuge;
+
+147
+148
+
 f.
 
 Kontrollschilder mit schattenschwarzem Grund und weisser Schrift für Armeefahrzeuge; lassen sich diese Kontrollschilder nicht zweckmässig anbringen, so werden Wappen, Buchstabe und Nummer in einem schattenschwarzen Feld auf die Karosserie aufgemalt;
 
 g.
 
-...137
+...150
+
+Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+149 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+150 Aufgehoben durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge (SR 741.41).
+
+44
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
 
 2 Besonders gekennzeichnet werden:
 
@@ -2953,13 +3052,13 @@ die Schilder für die provisorische Zulassung nach Artikel 18 VVV;
 
 b.
 
-die Schilder für Mietwagen mit dem Buchstaben «V»;
+...151
 
 c.
 
 die Händlerschilder mit dem Buchstaben «U»;
 
-d.138 die Schilder für Fahrzeuge von Haltern mit diplomatischen oder konsularischen Vorrechten und Immunitäten mit dem Zeichen «CD», «CC» oder
+d.152 die Schilder für Fahrzeuge von Haltern mit diplomatischen oder konsularischen Vorrechten und Immunitäten mit dem Zeichen «CD», «CC» oder
 «AT» auf dunkelgrünem oder dunkelblauem Feld.
 3 Wechselt ein Fahrzeug seine Einteilung für mehr als drei zusammenhängende Mo-
 
@@ -2973,47 +3072,51 @@ Material; Ausführung
 
 einem rückstrahlenden Belag versehen sein. Das Bundesamt kann andere geeignete
 Materialien zulassen und Minimalanforderungen für das rückstrahlende Material
-festlegen.139
-134
-135
-136
-137
-138
-139
+festlegen.153
+2 Wappen, Buchstaben und Zahlen sind auf 1,5 mm erhaben gepresst. Die Wappen
 
-Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Aufgehoben durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge (SR 741.41).
+müssen der offiziellen Gestaltung entsprechen.154
+3 Die Kontrollschilder weisen folgende Formate auf, wobei die Ecken mit einem Ra-
+
+dius von 1 cm abgerundet sind:
+a.155 das vordere Schild für Motorwagen sowie das Schild für Motoreinachser,
+landwirtschaftliche Fahrzeuge und für Arbeitsanhänger haben eine Länge
+von 30 cm und eine Höhe von 8 cm;
+b.156 das hintere Schild für Motorwagen sowie das Schild für Transportanhänger
+an Motorwagen haben entweder eine Länge von 30 cm und eine Höhe von
+16 cm (Hochformat) oder eine Länge von 50 cm und eine Höhe von 11 cm
+(Langformat);
+c.157 das Schild für Motorräder, Kleinmotorräder, Leicht-, Klein- und dreirädrige
+Motorfahrzeuge sowie für ihre Anhänger hat eine Länge von 18 cm und eine
+Höhe von 14 cm.158
+
+151
+152
+153
+154
+155
+156
+157
+158
+
+Aufgehoben durch Ziff. I der V vom 11. April 2001 (AS 2001 1387).
 Eingefügt durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 Fassung gemäss Ziff. I der V vom 15. April 1987 (AS 1987 628).
+Fassung gemäss Ziff. I der V vom 15. April 1987 (AS 1987 628).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1988 (AS 1988 2352).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 15. April 1987 (AS 1987 628).
 
-43
+45
 
 741.51
 
 Strassenverkehr
 
-2 Wappen, Buchstaben und Zahlen sind auf 1,5 mm erhaben gepresst. Die Wappen
-
-müssen der offiziellen Gestaltung entsprechen.140
-3 Die Kontrollschilder weisen folgende Formate auf, wobei die Ecken mit einem Ra-
-
-dius von 1 cm abgerundet sind:
-a.141 das vordere Schild für Motorwagen sowie das Schild für Motoreinachser,
-landwirtschaftliche Fahrzeuge und für Arbeitsanhänger haben eine Länge
-von 30 cm und eine Höhe von 8 cm;
-b.142 das hintere Schild für Motorwagen sowie das Schild für Transportanhänger
-an Motorwagen haben entweder eine Länge von 30 cm und eine Höhe von
-16 cm (Hochformat) oder eine Länge von 50 cm und eine Höhe von 11 cm
-(Langformat);
-c.143 das Schild für Motorräder, Kleinmotorräder, Leicht-, Klein- und dreirädrige
-Motorfahrzeuge sowie für ihre Anhänger hat eine Länge von 18 cm und eine
-Höhe von 14 cm.144
 4 Für
 
 Fahrzeuge von Haltern mit diplomatischen oder konsularischen Vorrechten
@@ -3021,7 +3124,7 @@ und Immunitäten kann das Bundesamt das Format der Schilder abweichend regeln.
 
 5 Bei Militäranhängern entspricht das zweizeilige Schild dem Schildformat für Mo-
 
-torräder und das einzeilige Schild dem vordern Motorwagenschild.145
+torräder und das einzeilige Schild dem vordern Motorwagenschild.159
 Art. 84
 
 Numerierungssystem
@@ -3067,27 +3170,6 @@ ZG
 Freiburg
 
 FR
-
-140
-141
-142
-143
-144
-145
-
-44
-
-Fassung gemäss Ziff. I der V vom 15. April 1987 (AS 1987 628).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1988 (AS 1988 2352).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 15. April 1987 (AS 1987 628).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-Zulassung von Personen und Fahrzeugen
 
 Solothurn
 
@@ -3151,14 +3233,18 @@ GE
 
 Jura
 
-JU146
+JU160
+
+46
+
+Zulassung von Personen und Fahrzeugen
 
 741.51
 
 2 Die Numerierung beginnt für Motorwagen, Motoreinachser und Anhänger einer-
 
 seits und Motorräder, Klein- und dreirädrige Motorfahrzeuge anderseits separat sowie für jede Schilderart nach Grundfarbe und besonderer Kennzeichnung getrennt in
-der Regel mit der Zahl 1.147
+der Regel mit der Zahl 1.161
 3 Die Kontrollschilder des Bundes tragen nur das eidgenössische Wappen und erhal-
 
 ten Buchstaben und Zahlen wie folgt:
@@ -3180,65 +3266,33 @@ A7 ...
 Kommunikation
 A8 ...
 = Bundeskanzlei
-
-146
-
-Kanton eingefügt durch Ziff. I der V vom 15. Nov. 1978, in Kraft seit 1. Jan. 1979 (AS
-1978 1805).
-147 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-45
-
-741.51
-
 P ...
+= Schweizerische Post und Schweizerische Bundesbahnen162
 M ...
-
-Strassenverkehr
-
-= Schweizerische Post und Schweizerische Bundesbahnen148
-= Militärfahrzeuge.149
-
+= Militärfahrzeuge.163
 4 Die Kontrollschilder für Fahrzeuge von Haltern mit diplomatischen oder konsulari-
 
-schen Vorrechten und Immunitäten enthalten keine Wappen, jedoch Kantonsbuchstaben in schwarzer Farbe.150 Zeichen und Buchstaben können unverwischbar fotografisch ins Metall eingelassen werden.151 Die Zahlen und der Punkt in schwarzer
+schen Vorrechten und Immunitäten enthalten keine Wappen, jedoch Kantonsbuchstaben in schwarzer Farbe.164 Zeichen und Buchstaben können unverwischbar fotografisch ins Metall eingelassen werden.165 Die Zahlen und der Punkt in schwarzer
 Farbe können im gleichen Verfahren angebracht werden oder aus gestanzten, auf das
 Schild aufgenieteten Aluminiumstücken bestehen. Von den beiden durch einen
 Punkt getrennten Zahlengruppen gilt die erste als Ordnungsnummer innerhalb der
 Mission, des Postens, der Delegation oder der Organisation, und die zweite bezeichnet den einzelnen Staat oder die Organisation. Die ersten Zahlen der Ordnungsnummer sind dem Chef der Vertretung oder der Organisation und seinen Stellvertretern
 vorbehalten.
-Art. 85
 
-Anordnung; Schriftart
+159
+160
+161
+162
+163
+164
+165
 
-1 Auf dem vordern Schild für Motorwagen und auf dem Schild für Motoreinachser,
-
-landwirtschaftliche Fahrzeuge und Arbeitsanhänger sind von links nach rechts die
-zugeteilten Buchstaben, ein Punkt auf halber Höhe und die Zahlen aufzutragen.152
-2 Das hintere Schild im Hochformat für Motorwagen sowie das Schild für Motorrä-
-
-der, Kleinmotorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge, Transportund Ausnahmeanhänger müssen im oberen Teil von links nach rechts das eidgenössische Wappen, die Kantonsbuchstaben und das Kantonswappen, im unteren Teil die
-Kontrollnummer tragen.153 Das hintere Schild im Langformat für Motorwagen und
-ihre Anhänger muss von links nach rechts das eidgenössische Wappen, die Kantonsbuchstaben, einen Punkt auf halber Höhe, die Kontrollnummer und das Kantonswappen tragen.154
-3 Auf dem zweizeiligen Schild für Militäranhänger werden die ersten zwei Zahlen im
-
-obern Teil neben dem zugeteilten Buchstaben aufgeführt; auf dem einzeiligen Schild
-wird ein grösserer Abstand zwischen der zweiten und dritten Zahl gemacht.155 Das
-Wappen fällt weg.
-4 Auf dem vordern sowie auf dem hinteren Schild im Langformat für Fahrzeuge di-
-
-plomatischer oder konsularischer Vertretungen und ständiger Delegationen oder in148
-149
-150
-151
-152
-153
-154
-155
-
-46
-
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Kanton eingefügt durch Ziff. I der V vom 15. Nov. 1978, in Kraft seit 1. Jan. 1979 (AS
+1978 1805).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 Fassung gemäss Ziff. II 47 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
 2779).
 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
@@ -3247,30 +3301,54 @@ Fassung des Satzes gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über di
 technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 Fassung des Satzes gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die
 technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Ziff. I der V vom 15. April 1987 (AS 1987 628).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
 
-Zulassung von Personen und Fahrzeugen
+47
 
 741.51
 
-ternationaler Organisationen sind von links nach rechts das Feld mit einem der drei
+Strassenverkehr
+
+Art. 85
+
+Anordnung; Schriftart
+
+1 Auf dem vordern Schild für Motorwagen und auf dem Schild für Motoreinachser,
+
+landwirtschaftliche Fahrzeuge und Arbeitsanhänger sind von links nach rechts die
+zugeteilten Buchstaben, ein Punkt auf halber Höhe und die Zahlen aufzutragen.166
+2 Das hintere Schild im Hochformat für Motorwagen sowie das Schild für Motorrä-
+
+der, Kleinmotorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge, Transportund Ausnahmeanhänger müssen im oberen Teil von links nach rechts das eidgenössische Wappen, die Kantonsbuchstaben und das Kantonswappen, im unteren Teil die
+Kontrollnummer tragen.167 Das hintere Schild im Langformat für Motorwagen und
+ihre Anhänger muss von links nach rechts das eidgenössische Wappen, die Kantonsbuchstaben, einen Punkt auf halber Höhe, die Kontrollnummer und das Kantonswappen tragen.168
+3 Auf dem zweizeiligen Schild für Militäranhänger werden die ersten zwei Zahlen im
+
+obern Teil neben dem zugeteilten Buchstaben aufgeführt; auf dem einzeiligen Schild
+wird ein grösserer Abstand zwischen der zweiten und dritten Zahl gemacht.169 Das
+Wappen fällt weg.
+4 Auf dem vordern sowie auf dem hinteren Schild im Langformat für Fahrzeuge di-
+
+plomatischer oder konsularischer Vertretungen und ständiger Delegationen oder internationaler Organisationen sind von links nach rechts das Feld mit einem der drei
 Zeichen, die Kantonsbuchstaben und die durch einen Punkt getrennten zwei Zahlengruppen anzubringen. Auf dem hintern Schild im Hochformat befinden sich im
 obern Teil das Feld mit dem Zeichen und die Kantonsbuchstaben, im untern Teil die
-beiden Zahlengruppen.156
+beiden Zahlengruppen.170
 5 Das Bundesamt bestimmt das Schriftbild und die Abmessungen für Buchstaben
 
-und Zahlen.157
+und Zahlen.171
 Art. 86
 
 CD-, CC- und AT-Zeichen
 
 1 Das Zeichen «CD» ist bestimmt:
+
+166
+167
+168
+169
+170
+171
+
+48
 
 a.
 
@@ -3283,7 +3361,24 @@ für Dienstwagen ständiger Delegationen bei internationalen Organisationen
 und für Motorfahrzeuge der Mitglieder des diplomatischen Personals dieser
 Delegationen;
 
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Ziff. I der V vom 15. April 1987 (AS 1987 628).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Fassung gemäss Anhang Ziff. 11 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR
+172.217.1).
+
+Zulassung von Personen und Fahrzeugen
+
 c.
+
+741.51
 
 für Dienstwagen der internationalen Organisationen und für Motorfahrzeuge
 der höchstgestellten Beamten dieser Organisationen.
@@ -3308,33 +3403,32 @@ anderer Nummern ist zulässig, wenn die Schilder länger als ein Jahr hinterlegt
 entzogen worden sind; sie erfolgt überdies nach Artikel 81.
 2 Der Verlust von Kontrollschildern ist vom Halter unverzüglich der Behörde zu
 
-melden, die Kontrollschilder mit anderer Nummer zuteilt und die vermissten Schilder im Schweizerischen Polizeianzeiger ausschreiben kann.
+melden, welche Kontrollschilder mit anderer Nummer zuteilt und die vermissten
+Schilder im automatisierten Fahndungssystem RIPOL ausschreiben kann.172
 3 Die Hersteller dürfen keine Schilder direkt an Halter abgeben.
 4 Die Kontrollschilder mit Zeichen «CD», «CC» und «AT» werden im Einvernehmen
 
 mit dem Eidgenössischen Departement für auswärtige Angelegenheiten abgegeben.
-156
-
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-157 Fassung gemäss Anhang Ziff. 11 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR
-172.217.1).
-
-47
-
-741.51
-
-Strassenverkehr
-
 5 Die Kontrollschilder, mit Ausnahme der Schilder für die provisorische Zulassung,
 
 bleiben Eigentum der Behörde.
-Art. 87a158
+Art. 87a173
 
 Abgabe von Kontrollschildern mit reflektierendem Belag
 
 Die Kantone stellen Schilder mit reflektierendem Belag zur Verfügung. Sie entscheiden, ob solche Schilder für alle Fahrzeuge oder nur auf Ersuchen des Halters abgegeben oder umgetauscht werden.
+
+172
+
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+173 Eingefügt durch Ziff. I der V vom 15. April 1987 (AS 1987 628).
+
+49
+
+741.51
+
+Strassenverkehr
 
 22
 
@@ -3350,8 +3444,8 @@ a.
 
 Kategorie A:
 
-b.159 Kategorie A1
-c.160 Kategorie A2
+b.174 Kategorie A1
+c.175 Kategorie A2
 d.
 
 Kategorie B/D2:
@@ -3360,10 +3454,9 @@ e.
 
 Kategorie C:
 
-f.161 Kategorie C1
+f.176 Kategorie C1
 
-158
-159
+174
 
 g.
 
@@ -3372,6 +3465,10 @@ Kategorie D:
 h.
 
 Kategorie D1:
+
+i.
+
+Kategorie C + E:
 
 ein zweirädriges Motorrad mit oder ohne Seitenwagen, mit einem Hubraum von mehr als 240 cm3. Die
 Behörde kann zwei Sitzplätze verlangen;
@@ -3389,47 +3486,37 @@ oder ein Fahrschullastwagen;
 ein Gesellschaftswagen mit mindestens 4,5 m Achsabstand und mindestens 2,5 m hinterem Überhang;
 ein leichter Motorwagen für den Personentransport
 mit einem Leergewicht von mindestens 900 kg;
+ein Sattelmotorfahrzeug oder ein Lastwagen mit einem zwei- oder mehrachsigen Anhänger, der mindestens 4 m Achsabstand aufweist; die Fahrzeugkombination muss ein Gesamtzugsgewicht von mindestens 21 t und ein Betriebsgewicht von mindestens
+15 t aufweisen.177
 
-Eingefügt durch Ziff. I der V vom 15. April 1987 (AS 1987 628).
 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-160 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+175 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-161 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+176 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+177 Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
 
-48
+50
 
 Zulassung von Personen und Fahrzeugen
 
-i.
-
-Kategorie C + E:
-
 741.51
-
-ein Sattelmotorfahrzeug oder ein Lastwagen mit einem zwei- oder mehrachsigen Anhänger, der mindestens 4 m Achsabstand aufweist; die Fahrzeugkombination muss ein Gesamtzugsgewicht von mindestens 21 t und ein Betriebsgewicht von mindestens
-15 t aufweisen.162
 
 2 Die
 
 Führerprüfung kann für alle Führerausweis-Kategorien auf Fahrzeugen mit
 Schalterleichterungen oder mit elektrischem Batterieantrieb, für die Kategorie D1
-zudem auf Fahrzeugen der Kategorien A2 oder F, für die Kategorie B auf leichten
-Motorwagen, die in anderer Hinsicht den Anforderungen nicht entsprechen, abgelegt
-werden. In diesen Fällen ist eine Beschränkung im Führerausweis einzutragen
-(Art. 26 Abs. 2 Bst. d).163
+zudem auf Fahrzeugen der Kategorie A2 oder F, abgelegt werden.178 In diesen Fällen ist eine Beschränkung im Führerausweis einzutragen (Art. 26 Abs. 2 Bst. d).179
 
-3 Der nach Absatz 2 auf Kleinfahrzeuge beschränkte Führerausweis der Kategorie B
-
-berechtigt zum Führen von leichten Motorwagen mit einem Leergewicht bis 800 kg;
-unbeachtlich sind Gewichtsüberschreitungen, die nur wegen des automatischen Getriebes entstehen.
+3 ...180
 4 Die Prüfungsfahrzeuge dürfen nicht mit aussergewöhnlichen Fahrhilfen, wie Trot-
 
 toirfühlern, versehen sein.
 5 Die Prüfungsfahrzeuge der Kategorien A, B/D2, C, D und D1 müssen eine Ge-
 
-schwindigkeit von 80 km/h erreichen können und Autobahnen befahren dürfen.164
+schwindigkeit von 80 km/h erreichen können und Autobahnen befahren dürfen.181
 Art. 89
 
 Fahrschulfahrzeuge
@@ -3454,31 +3541,21 @@ Rechtsstellung; Zulassung
 1 Die Motorfahrräder unterstehen unter Vorbehalt der nachfolgenden Bestimmungen
 
 den Vorschriften über die Fahrräder.
-
-162
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-163 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-164 Eingefügt durch Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-
-49
-
-741.51
-
-Strassenverkehr
-
 2 Motorfahrräder sind zum Verkehr zugelassen, wenn sie mit dem Fahrzeugausweis
 
 für Motorfahrräder und dem im Fahrzeugausweis genannten, gültigen Kontrollschild
-versehen sind.165
+versehen sind.182
 Art. 91
 
 Fahrzeugausweis
 
 1 Der Fahrzeugausweis wird erteilt, wenn
+
+178
+179
+180
+181
+182
 
 a.
 
@@ -3492,13 +3569,27 @@ c.
 
 das Motorfahrrad, das im Ausland hergestellt wurde, nachgewiesenermassen
 verzollt oder von der Verzollung befreit ist.
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Aufgehoben durch Ziff. I der V vom 11. April 2001 (AS 2001 1387).
+Eingefügt durch Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1988 (AS 1988 2352).
+
+51
+
+741.51
+
+Strassenverkehr
 
 2 Der Fahrzeugausweis wird aufgrund einer gruppenweisen Prüfung der Motorfahr-
 
 räder beim Hersteller oder Importeur nach Artikel 92 oder aufgrund einer Einzelprüfung nach Artikel 93 abgegeben. Er ist unbefristet gültig.
 3 Zuständig für die Abgabe des Fahrzeugausweises ist bei der gruppenweisen Prü-
 
-fung die Zulassungsbehörde des Kantons, in dem der Betrieb liegt. Artikel 105 Absatz 3 ist sinngemäss anwendbar.
+fung die Zulassungsbehörde des Kantons, in dem der Betrieb liegt. ...183
 4 Der Fahrzeugausweis für Motorfahrräder ist stets mitzuführen.
 
 Art. 92
@@ -3523,18 +3614,7 @@ Einsichtnahme in die kantonalen Kontrollen befugt.
 geprüfte Motorfahrräder dürfen nur mit den für sie bestimmten
 Fahrzeugausweisen in den Handel gebracht werden. Für abhanden gekommene Fahrzeugausweise erteilt der für die Abgabe zuständige Kanton (Art. 91 Abs. 3 erster
 Satz) aufgrund der Verzeichnisse neue Ausweise.
-
-165
-
-50
-
-Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1988 (AS 1988 2352).
-
-Zulassung von Personen und Fahrzeugen
-
 Art. 93
-
-741.51
 
 Einzelprüfung
 
@@ -3549,6 +3629,17 @@ oder der Halter den Kauf des Fahrzeugs in der Schweiz oder im Fürstentum Liecht
 3 Wird an ein Fahrrad nachträglich ein Hilfsmotor angebaut, so gibt die kantonale
 Behörde den Fahrzeugausweis ab, wenn sie aufgrund einer Prüfung festgestellt hat,
 dass das Fahrzeug den Anforderungen an Motorfahrräder entspricht.
+
+183
+
+52
+
+Satz aufgehoben durch Ziff. I der V vom 11. April 2001 (AS 2001 1387).
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
 4 In den Fällen der Absätze 1 3 beschriftet die Zulassungsbehörde den Fahrzeugaus-
 
 weis vollständig und bestätigt darin die Typen- oder Vorschriftskonformität.
@@ -3563,9 +3654,9 @@ Kontrollschild
 
 1 Bei gruppenweise geprüften Motorfahrrädern wird das Kontrollschild vom Stand-
 
-ortkanton abgegeben, wenn der Halter den Fahrzeugausweis nach Artikel 92 Absatz 3 dieser Verordnung und den Nachweis der Versicherung nach Artikel 38 Absatz 2 VVV166 beibringt.
+ortkanton abgegeben, wenn der Halter den Fahrzeugausweis nach Artikel 92 Absatz 3 dieser Verordnung und den Nachweis der Versicherung nach Artikel 38 Absatz 2 VVV184 beibringt.
 2 Bei einzeln geprüften Motorfahrrädern erteilt der Standortkanton das Kontrollschild und den Fahrzeugausweis, wenn der Halter den Nachweis der Versicherung
-nach Artikel 38 Absatz 2 VVV167 beibringt.
+nach Artikel 38 Absatz 2 VVV185 beibringt.
 3 Die Kontrollschilder für Motorfahrräder werden ab 1. Januar des Jahres erteilt, des-
 
 sen Zahl sie tragen; sie bleiben gültig bis zum 31. Mai des folgenden Jahres.
@@ -3574,19 +3665,6 @@ sen Zahl sie tragen; sie bleiben gültig bis zum 31. Mai des folgenden Jahres.
 gen. Das Kontrollschild ist unter Vorbehalt von Absatz 5 nicht auf andere Fahrzeuge
 übertragbar.
 5 Ohne dass ein neuer Nachweis der Versicherung vorzulegen ist, darf
-
-166
-
-Verweis gemäss Ziff. II der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990 (AS 1989
-1189).
-167 Verweis gemäss Ziff. II der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990 (AS 1989
-1189).
-
-51
-
-741.51
-
-Strassenverkehr
 
 a.
 
@@ -3608,8 +3686,24 @@ Schrift erhaben eingepresst.
 
 7 Das Bundesamt bestimmt das Schriftbild und die Abmessungen für Buchstaben
 
-und Zahlen.168
+und Zahlen.186
+184
+
+Verweis gemäss Ziff. II der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990 (AS 1989
+1189).
+185 Verweis gemäss Ziff. II der V vom 24. Mai 1989, in Kraft seit 1. Jan. 1990 (AS 1989
+1189).
+186 Fassung gemäss Anhang Ziff. 11 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR
+172.217.1).
+
+53
+
+741.51
+
 Art. 95
+
+Strassenverkehr
 
 Kontrollen
 
@@ -3642,20 +3736,9 @@ Motorfahrräder des Bundes und der Kantone
 
 a.
 
-168
-
-52
-
 die Kontrollschilder werden von den für die Erteilung der Fahrrad-Kennzeichen zuständigen Amtsstellen abgegeben und tragen die den Fahrrad-Kennzeichen entsprechenden Buchstaben (Anhang 3 VVV). Sie sind unbefristet
-Fassung gemäss Anhang Ziff. 11 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR
-172.217.1).
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
 gültig und tragen im obern Drittel von links nach rechts ein weisses Schweizer Kreuz und die zugeteilten Buchstaben;
+
 b.
 
 der Nachweis der Versicherung entfällt;
@@ -3674,13 +3757,19 @@ Anhänger an Motorfahrrädern und Fahrrädern
 
 Anhänger an Motorfahrrädern und Fahrrädern benötigen weder einen Fahrzeugausweis noch ein Kontrollschild oder ein Versicherungskennzeichen.
 
+54
+
+Zulassung von Personen und Fahrzeugen
+
 24
 241
+
+741.51
 
 Fahrzeugprüfungen
 ...
 
-Art. 98 - 104169
+Art. 98 - 104187
 
 242
 
@@ -3690,27 +3779,12 @@ Art. 105
 1 Als Einzelprüfung gelten die Prüfungen vor der ersten Zulassung und die Nach-
 
 prüfungen.
-2 - 3 ...170
+2 - 3 ...188
 4 Die Einzelprüfungen werden – unter Vorbehalt der Artikel 29–31 VTS – unter den
 
-Zulassungsbehörden anerkannt. Fahrzeugprüfungen von Lieferanten (Art. 32 VTS)
-werden unter den Zulassungsbehörden anerkannt, wenn der Prüfungsbericht von der
-für die Bewilligung der Selbstabnahme zuständigen Behörde abgestempelt ist.171
-
-169
-
-Aufgehoben durch Art. 46 der V vom 19. Juni 1995 über die Typengenehmigung von
-Strassenfahrzeugen (SR 741.511).
-170 Aufgehoben durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge (SR 741.41).
-171 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-53
-
-741.51
-
-Strassenverkehr
+Zulassungsbehörden anerkannt. Ebenso anerkannt werden Fahrzeugprüfungen von
+Lieferanten (Art. 32 VTS), wenn sie nachweisen, dass sie vom Standortkanton zur
+Selbstabnahme ermächtigt sind.189 190
 
 25
 251
@@ -3748,10 +3822,27 @@ c.
 
 die Fahrzeugsteuern oder -gebühren nicht entrichtet wurden.
 
+187
+
+Aufgehoben durch Art. 46 der V vom 19. Juni 1995 über die Typengenehmigung von
+Strassenfahrzeugen (SR 741.511).
+188 Aufgehoben durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge (SR 741.41).
+189 Fassung des Satzes gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1387).
+190 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+55
+
+741.51
+
+Strassenverkehr
+
 3 Mit dem Entzug des Fahrzeugausweises sind immer auch die Kontrollschilder zu
 
 entziehen. Bei Wechselschildern können die Schilder für ein Fahrzeug belassen werden. Die Sicherstellung von Fahrzeugen richtet sich nach Artikel 221 Absätze 3 und
-4 VTS.172
+4 VTS.191
 Art. 107
 
 Dauer und Vollzug
@@ -3781,14 +3872,6 @@ Rechtsmittelbelehrung enthalten.
 
 Fahrzeugausweis sofort vorsorglich entzogen werden.
 
-172
-
-54
-
-Fassung des Satzes gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-Zulassung von Personen und Fahrzeugen
-
 252
 
 Fahrzeuge ohne Ausweis
@@ -3797,11 +3880,9 @@ Art. 109
 
 Verwendungsverbot
 
-741.51
-
 Wird bei einer Prüfung oder Kontrolle festgestellt, dass Fahrzeuge, die nach Artikel
 72 keinen Fahrzeugausweis benötigen, nicht betriebssicher oder nicht in vorschriftsgemässem Zustand sind, so kann die Behörde deren Weiterverwendung bis zur Behebung der Mängel verbieten. Die Sicherstellung solcher Fahrzeuge richtet sich nach
-Artikel 221 Absätze 3 und 4 VTS.173
+Artikel 221 Absätze 3 und 4 VTS.192
 Art. 110
 
 Verfahren
@@ -3812,6 +3893,14 @@ schriftlich zu eröffnen und zu begründen.
 2 Gegen das Verbot der Weiterverwendung von Fahrzeugen ohne Ausweis kann nach
 
 Artikel 24 SVG Beschwerde geführt werden.
+191
+
+Fassung des Satzes gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+192 Fassung des Satzes gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+56
+
+Zulassung von Personen und Fahrzeugen
 
 253
 
@@ -3820,6 +3909,8 @@ Befugnisse der Polizei
 Art. 111
 
 Abnahme des Fahrzeugausweises
+
+741.51
 
 1 Der Fahrzeugausweis ist
 
@@ -3849,16 +3940,6 @@ Verfahren
 
 der Polizei schriftlich zu bestätigen unter Hinweis auf die gesetzliche Wirkung dieser
 Massnahmen.
-173
-
-Fassung des Satzes gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-55
-
-741.51
-
-Strassenverkehr
-
 2 Abgenommene Fahrzeugausweise und Kontrollschilder sind innert fünf Tagen mit
 
 dem Polizeirapport der Entzugsbehörde zu übermitteln. Diese entscheidet unverzüglich über den Entzug; Artikel 108 ist anwendbar.
@@ -3879,9 +3960,16 @@ Anerkennung der Zulassung
 
 Motorfahrzeuge und Anhänger dürfen in der Schweiz verkehren,
 wenn sie im Zulassungsstaat verkehrsberechtigt sind und
+
+57
+
+741.51
+
+Strassenverkehr
+
 a.
 
-mit einem gültigen nationalen Fahrzeugausweis oder internationalen Zulassungsschein nach dem Abkommen vom 24. April 1926174 über Kraftfahrzeugverkehr sowie
+mit einem gültigen nationalen Fahrzeugausweis oder internationalen Zulassungsschein nach dem Abkommen vom 24. April 1926193 über Kraftfahrzeugverkehr sowie
 
 b.
 
@@ -3890,11 +3978,11 @@ versehen sind.
 
 2 Ausländische Motorfahrräder, Kleinmotorräder, Motorräder mit einem Zylinderinhalt bis 125 cm3, landwirtschaftliche Motorfahrzeuge, Arbeitsmotorfahrzeuge und
 Anhänger, für die in ihrem Herkunftsland Fahrzeugausweise und Kontrollschilder
-nicht erforderlich sind, dürfen ohne solche Schilder in der Schweiz verkehren.175
+nicht erforderlich sind, dürfen ohne solche Schilder in der Schweiz verkehren.194
 Anstelle des Fahrzeugausweises ist ein Dokument mit den wesentlichen Angaben
 über das Fahrzeug und den Halter erforderlich.
 3 Für ausländische Motorfahrzeuge aus Staaten, die kein vorderes Schild abgeben,
-genügt das hintere Kontrollschild.176
+genügt das hintere Kontrollschild.195
 4 Ausländische Fahrzeuge müssen das Unterscheidungszeichen des Zulassungsstaa-
 
 tes tragen.
@@ -3907,23 +3995,8 @@ Schweizerische Zulassung
 zeugausweis und schweizerischen Kontrollschildern versehen werden, wenn
 a.
 
-174
-
 ihr Standort sich seit mehr als einem Jahr ohne Unterbruch von mehr als drei
 zusammenhängenden Monaten in der Schweiz befindet;
-
-SR 0.741.11. Heute: auch nach dem Übereink. vom 8. Nov. 1968 über den Strassenverkehr (SR 0.741.10) und dem Europäischen Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101).
-175 Fassung gemäss Ziff. I der V vom 13. Nov. 1991, in Kraft seit 1. Jan. 1992 (AS 1991
-2536).
-176 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-56
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
 
 b.
 
@@ -3936,20 +4009,36 @@ der Halter mit rechtlichem Wohnsitz in der Schweiz sich für weniger als
 zwölf zusammenhängende Monate im Ausland aufhält und das Fahrzeug
 langer als einen Monat hier verwendet;
 
-d.177 sie zur entgeltlichen Beförderung von in der Schweiz aufgenommenen und
+d.196 sie zur entgeltlichen Beförderung von in der Schweiz aufgenommenen und
 hier wieder abzusetzenden Personen oder Gütern (Binnentransporte) verwendet werden;
 e.
 
+193
+
 sie die Erfordernisse des Artikels 114 Absätze 1 und 2 nicht erfüllen.
 
-2 Ist die Gültigkeitsdauer einer ausländischen Zulassung im Ausland abgelaufen, so
+SR 0.741.11. Heute: auch nach dem Übereink. vom 8. Nov. 1968 über den Strassenverkehr (SR 0.741.10) und dem Europäischen Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101).
+194 Fassung gemäss Ziff. I der V vom 13. Nov. 1991, in Kraft seit 1. Jan. 1992 (AS 1991
+2536).
+195 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+196 Fassung gemäss Art. 59 Ziff. 3 der Schwerverkehrsabgabeverordnung vom 6. März 2000,
+in Kraft seit 1. Jan. 2001 (SR 641.811).
 
+58
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
+2 Ist die Gültigkeitsdauer einer ausländischen Zulassung im Ausland abgelaufen, so
 können die Zollämter bei der Einreise die Verwendung des Fahrzeugs in der
 Schweiz für höchstens einmal 30 aufeinanderfolgende Tage bewilligen; nach Ablauf
 dieser Frist muss das Fahrzeug in der Schweiz immatrikuliert werden.
-3 ...178
+3 ...197
 4 Ausländische Motorfahrräder sind als Motorräder oder Kleinmotorräder zuzulassen, sofern sie nicht einem in der Schweiz anerkannten Motorfahrrad-Typ in allen
-Teilen entsprechen.179
+Teilen entsprechen.198
 5 Ausländische Fahrzeuge sind vor der schweizerischen Zulassung amtlich zu prüfen.
 6 Bei der Erteilung der schweizerischen Fahrzeugausweise und Kontrollschilder sind
 
@@ -3957,7 +4046,7 @@ die ausländischen Ausweise und Kontrollschilder einzuziehen. Die kantonale Beh�
 sendet die Ausweise an die Zulassungsbehörde unter Hinweis auf die schweizerische
 Zulassung und die Vernichtung oder Entwertung der Kontrollschilder. Der Halter
 kann verlangen, dass ihm entwertete Kontrollschilder zurückgegeben werden oder
-die Vernichtung bestätigt wird.180
+die Vernichtung bestätigt wird.199
 Art. 116
 
 Massnahmen
@@ -3970,25 +4059,9 @@ ausländischen Fahrzeugen zulässig, wenn sie sich offensichtlich in einem nicht
 
 Aberkennung ausländischer Fahrzeugausweise und Kontrollschilder ist auch bei deren missbräuchlichen Verwendung zulässig. Artikel 60 Ziffer 4 Absatz 2 VVV bleibt vorbehalten.
 
-177
-
-Fassung gemäss Art. 59 Ziff. 3 der Schwerverkehrsabgabeverordnung vom 6. März 2000,
-in Kraft seit 1. Jan. 2001 (SR 641.811).
-178 Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 726).
-179 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-180 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-57
-
-741.51
-
-Strassenverkehr
-
 3 Für das Verfahren gelten die Artikel 108, 110 und 113 dieser Verordnung und Ar-
 
-tikel 221 Absätze 3 und 4 VTS.181
+tikel 221 Absätze 3 und 4 VTS.200
 4 Die nach Absatz 1 angeordneten Massnahmen sind aufzuheben, wenn sich das be-
 
 anstandete Fahrzeug wieder in betriebssicherem Zustand befindet; andernfalls gilt
@@ -3996,7 +4069,25 @@ Artikel 115 Absatz 6 sinngemäss.
 5 Der Vollzug des von ausländischen Behörden verfügten Entzuges ausländischer
 
 Fahrzeugausweise und Kontrollschilder ist vom Bundesamt anzuordnen, sofern Entzugsverfügungen nicht direkt an den Kanton gehen.
+
+197
+198
+
+Aufgehoben durch Ziff. I der V vom 7. März 1994 (AS 1994 726).
+Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+199 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+200 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+59
+
+741.51
+
 Art. 117
+
+Strassenverkehr
 
 Besteuerung
 
@@ -4012,7 +4103,7 @@ Meldewesen, Statistik, Verkehrskontrollen
 Meldewesen
 ...
 
-Art. 118182
+Art. 118201
 
 312
 
@@ -4032,21 +4123,7 @@ Akten vom früheren Wohnsitzkanton einzuverlangen.
 3 Die in den Wohnsitzkantonen erstellten Akten oder deren Inhalt sind zu Kontroll-
 
 zwecken mindestens zehn Jahre aufzubewahren.
-
-181
-
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-182 Aufgehoben durch Art. 22 der ADMAS-Register-Verordnung vom 18. Okt. 2000
-(SR 741.55).
-
-58
-
-Zulassung von Personen und Fahrzeugen
-
 Art. 120
-
-741.51
 
 Standortwechsel
 
@@ -4057,7 +4134,7 @@ Kontrollschilder der ausstellenden Behörde des früheren Standortkantons zurüc
 2 Der frühere Standortkanton hat dem neuen Standortkanton auf Ersuchen den Prü-
 
 fungsbericht für das Fahrzeug und für einen allfälligen Fahrtschreiber oder eine beglaubigte Kopie zu übermitteln.
-Art. 121183
+Art. 121202
 
 Eidgenössische Fahrzeugkontrolle VBS
 
@@ -4066,13 +4143,23 @@ Eidgenössische Fahrzeugkontrolle VBS
 Eidgenössische Fahrzeugkontrolle VBS führt eine Kontrolle über die zum
 Verkehr zugelassenen Motorfahrzeuge und ihre Anhänger.
 
+201
+
+Aufgehoben durch Art. 22 der ADMAS-Register-Verordnung vom 18. Okt. 2000
+(SR 741.55).
+202 Fassung gemäss Ziff. II 1 der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5465).
+
+60
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
 2 Die
 
 Zulassungsbehörden der Kantone und die zur Ausstellung eidgenössischer
 Fahrzeugausweise zuständigen Bundesstellen haben wöchentlich der Eidgenössischen Fahrzeugkontrolle VBS zu melden:
-
-183
-
 a.
 
 die erstmaligen Zulassungen mittels Prüfungsbericht (Form. 13.20A) und einer Kopie des Versicherungsnachweises oder mittels eines anderen von der
@@ -4106,16 +4193,7 @@ jede technische Änderung des Fahrzeuges, die der Halter der Behörde nach
 Artikel 34 Absatz 2 VTS zu melden hat, mittels Prüfungsbericht
 (Form. 13.20B) oder mittels eines anderen von der Eidgenössischen Fahrzeugkontrolle VBS bestimmten elektronischen Meldeverfahrens;
 
-Fassung gemäss Ziff. II 1 der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5465).
-
-59
-
-741.51
-
 g.
-
-Strassenverkehr
 
 die endgültigen Ausserverkehrsetzungen mittels einer Kopie des Versicherungsnachweises oder mittels eines anderen von der Eidgenössischen Fahrzeugkontrolle VBS bestimmten elektronischen Meldeverfahrens; gibt der
 Halter den Abbruch des Fahrzeugs bekannt, so ist der Versicherungsnachweis mit dem Vermerk «Abbruch» zu versehen.
@@ -4131,9 +4209,15 @@ Eidgenössische Fahrzeugkontrolle VBS ist berechtigt, die Richtigkeit und
 Vollständigkeit der Meldungen nachzuprüfen; sie sendet die Prüfungsberichte nach
 der Registrierung den Kantonen oder den Bundesstellen zurück. Sie kann eine Frist
 für die Löschung der ausser Verkehr gesetzten Fahrzeuge in der Kontrolle (Datenbank) festlegen. Im Einvernehmen mit dem Bundesamt, der Oberzolldirektion und
+
+61
+
+741.51
+
+Strassenverkehr
+
 den Kantonen kann die Eidgenössische Fahrzeugkontrolle VBS das Meldeverfahren
 abweichend regeln.
-
 5 Die Eidgenössische Fahrzeugkontrolle VBS kann nach Bedarf eine Bestandesauf-
 
 nahme der in jedem Kanton stehenden Fahrzeuge anordnen.
@@ -4145,7 +4229,7 @@ Zustimmung der Eidgenössischen Fahrzeugkontrolle VBS für Abfragen auch direkt
 (on-line) an das Motorfahrzeuginformationssystem (MOFIS) angeschlossen werden.
 Das für die Eidgenössische Fahrzeugkontrolle VBS zuständige Amt erlässt im Einvernehmen mit dem Bundesamt und dem Eidgenössischen Datenschutzbeauftragten
 Weisungen über das Meldeverfahren und den automatisierten Datenaustausch.
-Art. 122184
+Art. 122203
 
 Kontrolle durch die eidgenössische Oberzolldirektion
 
@@ -4158,22 +4242,11 @@ vorzunehmen.
 die Kantone die von der Eidgenössischen Oberzolldirektion verlangten Unterlagen
 über die Befreiung an die Eidgenössische Fahrzeugkontrolle VBS. Die Eidgenössische Oberzolldirektion kann im Einvernehmen mit der Eidgenössischen Fahrzeugkontrolle VBS ein elektronisches Meldeverfahren vorsehen.
 
-184
-
-60
-
-Fassung gemäss Anhang Ziff. 5 der Automobilsteuerverordnung vom 20. Nov. 1996, in
-Kraft seit 1. Jan. 1997 (SR 641.511).
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
 313
 
 Meldung von Widerhandlungen und andern Tatsachen
 
-Art. 123185
+Art. 123204
 
 Meldung an Strassen Verkehrsbehörde
 
@@ -4190,11 +4263,26 @@ die Strafbehörden auf Verlangen im Einzelfall Urteile wegen Widerhandlungen geg
 
 c.
 
-...186
+...205
 
 2 Die für den Strassenverkehr zuständige Behörde vernichtet Meldungen über Ver-
 
 zeigungen und Verurteilungen nach Absatz 1, wenn feststeht, dass sie nicht zu einer
+203
+
+Fassung gemäss Anhang Ziff. 5 der Automobilsteuerverordnung vom 20. Nov. 1996, in
+Kraft seit 1. Jan. 1997 (SR 641.511).
+204 Fassung gemäss Ziff. I der V vom 13. Nov. 1991, in Kraft seit 1. Jan. 1992 (AS 1991
+2536).
+205 Aufgehoben durch Art. 34 der V vom 1. Dez. 1999 über das automatisierte Strafregister
+(SR 331).
+
+62
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
 Massnahme führen. Die Aufbewahrung im Hinblick auf eine spätere Verweigerung
 des Lernfahr- und Führerausweises wird dem Betroffenen schriftlich mitgeteilt und
 ist auf zwei Jahre beschränkt.
@@ -4202,7 +4290,7 @@ ist auf zwei Jahre beschränkt.
 
 schwerer Krankheit oder Süchten, die zur Verweigerung oder zum Entzug des Ausweises führen können, so benachrichtigt sie die für den Strassenverkehr zuständige
 Behörde.
-Art. 124187
+Art. 124206
 
 314
 
@@ -4226,22 +4314,7 @@ gen, die seine Person oder sein Fahrzeug betreffen, wenn er sich ausweist.
 4 Über die Auskunftserteilung aus den Strafkontrollen der für den Strassenverkehr
 
 zuständigen Behörden und aus den Strafregistern gelten die Bestimmungen des
-
-185
-
-Fassung gemäss Ziff. I der V vom 13. Nov. 1991, in Kraft seit 1. Jan. 1992 (AS 1991
-2536).
-186 Aufgehoben durch Art. 34 der V vom 1. Dez. 1999 über das automatisierte Strafregister
-(SR 331).
-187 Aufgehoben durch Ziff. I der V vom 13. Nov. 1991 (AS 1991 2536).
-
-61
-
-741.51
-
-Strassenverkehr
-
-Strafgesetzbuchs188 und der Verordnung vom 21. Dezember 1973189 über das Strafregister.
+Strafgesetzbuchs207 und der Verordnung vom 21. Dezember 1973208 über das Strafregister.
 Art. 126
 
 Auskünfte über Fahrzeugzulassungen
@@ -4258,7 +4331,22 @@ zu erteilen.
 Personen bekanntgegeben werden, die im Hinblick auf ein Verfahren ein zureichendes Interesse geltend machen.
 4 Die Eidgenössische Fahrzeugkontrolle VBS teilt dem nationalen Versicherungs-
 
-büro (Art. 74 Abs. 1 SVG) zur Abklärung von Unfällen mit schweizerischer Beteiligung im Ausland auf Anfrage mit, welcher Versicherer an welchem Tag für ein bestimmtes Kontrollschild oder Fahrzeug deckungspflichtig war.190
+büro (Art. 74 Abs. 1 SVG) zur Abklärung von Unfällen mit schweizerischer Beteili206
+207
+208
+
+Aufgehoben durch Ziff. I der V vom 13. Nov. 1991 (AS 1991 2536).
+SR 311.0
+[AS 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565. AS 1999 3509 Art. 33]. Siehe
+heute die V vom 1. Dez. 1999 über das automatisierte Strafregister (SR 331).
+
+63
+
+741.51
+
+Strassenverkehr
+
+gung im Ausland auf Anfrage mit, welcher Versicherer an welchem Tag für ein bestimmtes Kontrollschild oder Fahrzeug deckungspflichtig war.209
 
 32
 
@@ -4268,14 +4356,10 @@ Art. 127
 
 Fahrzeugstatistik
 
-1 Die Statistik über die Fahrzeuge wird vom Bundesamt für Statistik191 erstellt.
+1 Die Statistik über die Fahrzeuge wird vom Bundesamt für Statistik210 erstellt.
 2 Die Fahrzeugstatistik umfasst:
 
-a.192 den Bestand der am 30. September in Verkehr stehenden Motorfahrzeuge;
-
-188
-189
-
+a.211 den Bestand der am 30. September in Verkehr stehenden Motorfahrzeuge;
 b.
 
 die Zahl der monatlich neu zugelassenen Motorfahrzeuge nach Buchstabe a:
@@ -4293,29 +4377,12 @@ e.
 die Zahl der monatlich eingeführten Motorfahrräder und Motorfahrzeuge
 nach Buchstabe a.
 
-SR 311.0
-[AS 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565. AS 1999 3509 Art. 33]. Siehe
-heute die V vom 1. Dez. 1999 über das automatisierte Strafregister (SR 331).
-190 Eingefügt durch Ziff. II 1 der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5465).
-191 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
-Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
-192 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-62
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
 3 Nach Massgabe des Bundesamtes für Statistik werden Unterlagen für die Statistik
 
 über Motorfahrzeuge nach Absatz 2 Buchstaben a und b von der Eidgenössischen
 Fahrzeugkontrolle VBS, über die Anhänger sowie Motorfahrräder und Fahrräder
 (Abs. 2 Bst. c und d) von den Kantonen und über die Einfuhren (Abs. 2 Bst. e) von
-der Eidgenössischen Oberzolldirektion zur Verfügung gestellt.193
+der Eidgenössischen Oberzolldirektion zur Verfügung gestellt.212
 4 Die für die Erhebungen notwendigen Formulare werden vom Bundesamt für Stati-
 
 stik abgegeben. Das Bundesamt kann auf Antrag des Bundesamtes für Statistik das
@@ -4333,13 +4400,35 @@ a.
 
 die polizeilich registrierten Unfälle mit Personenschäden;
 
-b.194 die polizeilich registrierten Unfälle mit Sachschäden.
+b.213 die polizeilich registrierten Unfälle mit Sachschäden.
+
+209
+
+Eingefügt durch Ziff. II 1 der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5465).
+Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
+Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
+Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
+211 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+212 Fassung gemäss Ziff. II 1 der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
+5465).
+213 Fassung gemäss Ziff. I der V vom 13. Nov. 1991, in Kraft seit 1. Jan. 1992 (AS 1991
+2536).
+210
+
+64
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
 3 Die Kantone haben monatlich die Strassenverkehrsunfälle auf ihrem Kantonsgebiet
 
 nach Absatz 2 auf den vom Bundesamt für Statistik abgegebenen Erhebungsformularen zu melden.
 4 Die Unfallstatistik ist jährlich zu veröffentlichen.
 
-Art. 129195
+Art. 129214
 
 33
 331
@@ -4354,37 +4443,14 @@ Grundsätze
 1 Die Kontrolle des öffentlichen Strassenverkehrs obliegt der nach kantonalem Recht
 
 zuständigen Polizei. Vorbehalten bleiben der Artikel 136 dieser Verordnung sowie
-die Verordnung vom 24. Februar 1967196 über den militärischen Strassenverkehr.
+die Verordnung vom 24. Februar 1967215 über den militärischen Strassenverkehr.
 2 Die Polizeiorgane wirken helfend und verkehrserziehend, verhindern Widerhand-
 
 lungen und verzeigen Fehlbare nach festgestellten Widerhandlungen. Das Verfahren
-nach dem Ordnungsbussengesetz vom 24. Juni 1970197 bleibt vorbehalten.
-
-193
-194
-195
-196
-197
-
-Fassung gemäss Ziff. II 1 der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-5465).
-Fassung gemäss Ziff. I der V vom 13. Nov. 1991, in Kraft seit 1. Jan. 1992 (AS 1991
-2536).
-Aufgehoben durch Art. 22 der ADMAS-Register-Verordnung vom 18. Okt. 2000
-(SR 741.55).
-[AS 1967 261, 1968 350, 1970 23, 1972 2969, 1974 1837, 1980 115. AS 1983 627
-Art. 87 Ziff. 1]. Heute: die V vom 17. Aug. 1994 (SR 510.710).
-SR 741.03
-
-63
-
-741.51
-
-Strassenverkehr
-
+nach dem Ordnungsbussengesetz vom 24. Juni 1970216 bleibt vorbehalten.
 3 Die Polizeibehörden führen regelmässig systematische Verkehrskontrollen durch.
 
-4 Das Bundesamt erlässt Weisungen über die Durchführung automatischer Verkehrskontrollen ohne Anhalteposten und regelt das Verfahren.198
+4 Das Bundesamt erlässt Weisungen über die Durchführung automatischer Verkehrskontrollen ohne Anhalteposten und regelt das Verfahren.217
 
 Art. 131
 
@@ -4402,8 +4468,28 @@ Art. 132
 Gewichtskontrollen
 
 Die Polizeiorgane können Motorfahrzeuge und Anhänger zum Wägen auf amtlichen
-Waagen umleiten.199 Bei Gewichtsüberschreitungen ist das Entladen des Fahrzeugs
+Waagen umleiten.218 Bei Gewichtsüberschreitungen ist das Entladen des Fahrzeugs
 auf das zulässige Gewicht anzuordnen und zu überwachen; die Fehlbaren sind zu
+214
+
+Aufgehoben durch Art. 22 der ADMAS-Register-Verordnung vom 18. Okt. 2000
+(SR 741.55).
+[AS 1967 261, 1968 350, 1970 23, 1972 2969, 1974 1837, 1980 115. AS 1983 627
+Art. 87 Ziff. 1]. Heute: die V vom 17. Aug. 1994 (SR 510.710).
+216 SR 741.03
+217 Fassung gemäss Anhang Ziff. 11 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR
+172.217.1).
+218 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+215
+
+65
+
+741.51
+
+Strassenverkehr
+
 verzeigen. Die Waaggebühren können dem Führer, dem Halter oder dem für die
 Überladung Verantwortlichen nur bei einer Widerhandlung gegen die Gewichtsvorschriften auferlegt werden.
 Art. 133
@@ -4412,45 +4498,19 @@ Geschwindigkeitskontrollen
 
 Das Bundesamt erlässt Weisungen über die Durchführung der polizeilichen Geschwindigkeitskontrollen und über die Messverfahren. Es regelt die Verwendung
 automatischer Geschwindigkeitsmessgeräte.
-Art. 133a200
+Art. 133a219
 
 Abgas-Wartungskontrolle
 
 1 Die
 
 Polizeiorgane kontrollieren anhand des Abgas-Wartungsdokuments (Art. 35
-Abs. 4 VTS), ob der Halter die Abgaswartung (Art. 59a VRV) durchgeführt hat.201
+Abs. 4 VTS), ob der Halter die Abgaswartung (Art. 59a VRV) durchgeführt hat.220
 Bei Missachtung der Abgas-Wartungspflicht ordnen sie an, dass die Wartung nachgeholt wird; sie sprechen Ordnungsbussen aus oder verzeigen den Fehlbaren.
 2 Die Polizeiorgane können in Zusammenarbeit mit der Zulassungsbehörde im Ver-
 
-kehr Abgas-Nachkontrollen nach Artikel 36 VTS durchführen.202
-
-198
-
-199
-200
-201
-202
-
-64
-
-Fassung gemäss Anhang Ziff. 11 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR
-172.217.1).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Eingefügt durch Ziff. III der V vom 13. Nov. 1985 (AS 1985 1841). Fassung gemäss Ziff.
-III der V vom 22. Dez. 1993, in Kraft seit 1. Juli 1994 (AS 1994 167).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
-
-Zulassung von Personen und Fahrzeugen
-
+kehr Abgas-Nachkontrollen nach Artikel 36 VTS durchführen.221
 Art. 134
-
-741.51
 
 Kontrolle von Diplomaten und Personen mit ähnlichem Statut
 
@@ -4478,6 +4538,18 @@ Tatbestandsaufnahme
 Die Polizei nimmt den Tatbestand auf bei Verkehrsunfällen, die nach Artikel 51
 SVG und den Artikeln 54–56 VRV zu melden sind. In andern Fällen hat sie den Tatbestand aufzunehmen, wenn ein Beteiligter es verlangt; Artikel 130 Absatz 2 bleibt
 vorbehalten.
+219
+
+Eingefügt durch Ziff. III der V vom 13. Nov. 1985 (AS 1985 1841). Fassung gemäss Ziff.
+III der V vom 22. Dez. 1993, in Kraft seit 1. Juli 1994 (AS 1994 167).
+220 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+221 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+66
+
+Zulassung von Personen und Fahrzeugen
 
 332
 
@@ -4486,6 +4558,8 @@ Kontrolle durch die Zollämter
 Art. 136
 
 Zuständigkeit der Zollämter
+
+741.51
 
 1 Im
 
@@ -4510,15 +4584,10 @@ Verfahren
 
 bei verkehrspolizeilichen Kontrollen Widerhandlungen festgestellt oder
 wird den Anordnungen der Zollämter nicht Folge geleistet, so verweigern die Zollämter die Weiterfuhrt und bieten die nächstgelegene kantonale Polizei auf. Ist die
-65
-
-741.51
-
-Strassenverkehr
-
 kantonale Polizei nicht erreichbar, so erstellen die Zollämter die Verzeigungsrapporte und übergeben sie mit den vorhandenen Beweismitteln, wie Waagscheinen,
 Zolldokumente und dergleichen, dem zuständigen Polizeikommando zur Einleitung
 des Strafverfahrens.
+
 2 Das Bundesamt erlässt im Einvernehmen mit der Eidgenössischen Oberzolldirek-
 
 tion Weisungen über die Durchführung verkehrspolizeilicher Kontrollen durch die
@@ -4544,6 +4613,12 @@ welche von mehreren Personen ein Fahrzeug geführt hat, so können alle zur Blut
 
 suchungen wird abgesehen, wenn die Atemprobe einen Alkoholgehalt von weniger
 als 0,6 Gewichtspromille ergibt.
+67
+
+741.51
+
+Strassenverkehr
+
 4 Verweigert ein Verdächtigter die Blutentnahme oder die zusätzliche ärztliche Untersuchung, so ist er auf die Folgen aufmerksam zu machen (Art. 91 Abs. 3 SVG).
 5 Wenn wichtige Gründe vorliegen, kann die Blutprobe gegen den Widerstand des
 
@@ -4567,12 +4642,6 @@ bestätigt. Der beauftragte Arzt entscheidet, ob ausnahmsweise wegen des Gesundh
 3 Das Blut muss mit Instrumenten entnommen werden, die durch Auskochen oder
 
 mit Heissluft, durch Gammastrahlen, Ultraschall oder andere physikalische Methoden sterilisiert sind; es ist alles zu vermeiden, was das Ergebnis der Analyse verfälschen könnte.
-66
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
 4 Behauptet der Verdächtige, eine halbe bis dreiviertel Stunde vor der Blutentnahme
 
 noch Alkohol zu sich genommen zu haben, so ist er nach frühestens einer Viertelstunde einer zweiten Blutentnahme zu unterziehen.
@@ -4600,8 +4669,14 @@ Das Bundesamt bezeichnet auf Antrag der Kantone die Institute, die diese Vorauss
 
 Analyse hat nach zwei grundlegend verschiedenen Methoden zu erfolgen.
 Weichen die Resultate wesentlich voneinander ab, so ist die Analyse zu wiederholen.
-Über die einzelnen Stadien der Analyse ist ein Protokoll zu führen. Die Alkoholkonzentration ist in Gewichtspromillen anzugeben.
 
+68
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
+Über die einzelnen Stadien der Analyse ist ein Protokoll zu führen. Die Alkoholkonzentration ist in Gewichtspromillen anzugeben.
 3 Zum Ergebnis der Blutanalyse ist auf Verlangen des Verdächtigten und in Zwei-
 
 felsfällen das Gutachten eines gerichtlich-medizinischen Sachverständigen einzuholen.
@@ -4629,12 +4704,6 @@ Art. 143
 Motorfahrzeugführer; Kontrollschilder
 
 1. Wer vor Erreichung des Mindestalters ein Motorfahrzeug führt, für das ein Führerausweis nicht erforderlich ist, wird mit Busse bestraft.
-67
-
-741.51
-
-Strassenverkehr
-
 2. Wer ein Motorfahrzeug, für das ein Führerausweis nicht erforderlich ist, trotz
 Fahrverbot führt, wird mit Haft und mit Busse bestraft.
 3. Der Inhaber eines Lernfahr-, Führer- oder Fahrzeugausweises oder einer Bewilligung, der die Tatsachen nicht fristgemäss meldet, die eine Änderung oder Ersetzung
@@ -4651,7 +4720,14 @@ Art. 144
 Lastwagenführer-Lehre
 
 Der Lehrmeister, der die Auflösung des Lehrverhältnisses mit dem LastwagenführerLehrling nicht meldet, wird mit Busse bestraft.
+
+69
+
+741.51
+
 Art. 145
+
+Strassenverkehr
 
 Motorfahrradfahrer
 
@@ -4660,29 +4736,21 @@ wer ein Motorfahrrad einer Person überlässt, die ein solches Fahrzeug nicht f�
 darf,
 wird mit Haft oder mit Busse bestraft.
 2. Wer ein Motorfahrrad führt, obwohl ihm der Führerausweis für Motorfahrräder
-verweigert oder entzogen oder das Führen solcher Fahrzeuge untersagt wurde, wird
-mit Haft und mit Busse bestraft.
+verweigert oder entzogen oder das Führen solcher Fahrzeuge untersagt wurde,
+wird mit Haft und mit Busse bestraft.
 3. Wer ohne den erforderlichen Fahrzeugausweis oder das Kontrollschild ein Motorfahrrad führt,
 wer ein Motorfahrrad ohne Fahrzeugausweis oder Kontrollschild einem andern
 überlässt,
 wer ein Motorfahrrad verwendet, das unrechtmässig mit einem Fahrzeugausweis versehen worden ist,
 wird mit Haft oder mit Busse bestraft.
-4.203 Wer ein Motorfahrrad führt, für das die vorgeschriebene Haftpflichtversicherung nicht besteht, wird mit Haft und mit Busse bestraft. In leichten Fällen wird der
-Fehlbare mit Busse bestraft.
-5. Der Halter eines Motorfahrrads, der den Halter- oder Fahrzeugwechsel nicht fristgemäss meldet, wird mit Busse bis 100 Franken bestraft.
-
-203
-
-68
-
-Fassung gemäss Ziff. I der V vom 13. Nov. 1991, in Kraft seit 1. Jan. 1992 (AS 1991
-2536).
-
-Zulassung von Personen und Fahrzeugen
-
+4. Wer ein Motorfahrrad führt, für das die vorgeschriebene Haftpflichtversicherung
+nicht besteht,
+wer ein Motorfahrrad, für das die vorgeschriebene Haftpflichtversicherung nicht besteht, einer anderen Person zum Gebrauch überlässt,
+wird mit Busse bestraft.222
+5. Der Halter eines Motorfahrrads, der den Halter- oder Fahrzeugwechsel nicht fristgemäss meldet,
+der Inhaber eines Führerausweises für Motorfahrräder, welcher der Behörde Tatsachen, die eine Änderung oder Ersetzung dieses Dokuments erfordern, nicht fristgerecht meldet,
+wird mit Busse bestraft.223
 Art. 146
-
-741.51
 
 Verkehrsunterricht
 
@@ -4695,11 +4763,24 @@ Führer aus dem Ausland
 1. Wer ein Fahrzeug mit ausländischem Führerausweis oder mit ausländischem
 Fahrzeugausweis und ausländischen Kontrollschildern führt, obwohl er die schweizerischen Ausweise und Kontrollschilder hätte erwerben müssen,
 wer ein ausländisches Motorfahrrad, Kleinmotorrad oder Motorrad mit einem Hubraum bis 125 cm3 oder einen ausländischen Anhänger ohne Fahrzeugausweis und
+222
+
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+223 Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
+
+70
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
 Kontrollschilder führt, obwohl er die schweizerischen Ausweise und Kontrollschilder hätte erwerben müssen,
 wer ein ausländisches Fahrzeug führt, das nicht mit dem Unterscheidungszeichen des
 Zulassungsstaates versehen ist,
-wird mit Busse bestraft.204
-2. ...205
+wird mit Busse bestraft.224
+2. ...225
 Art. 148
 
 Fahrlehrer
@@ -4726,18 +4807,6 @@ Vermieter von Motorfahrzeugen
 Wer gewerbsmässig Motorfahrzeuge an Selbstfahrer vermietet und die vorgeschriebenen Mieterverzeichnisse nicht führt oder sich weigert, den Kontrollorganen darin
 Einsicht zu gewähren, wird mit Haft oder mit Busse bestraft.
 
-204
-205
-
-Fassung des letzten Satzteiles gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
-Aufgehoben durch Ziff. II der V vom 7. April 1982 (AS 1982 535).
-
-69
-
-741.51
-
-Strassenverkehr
-
 5
 
 Schlussbestimmungen
@@ -4752,6 +4821,10 @@ Vollzug
 2 Das Bundesamt erlässt Weisungen hinsichtlich der Anforderungen an Form, Inhalt,
 
 Gestaltung, Material und Druck für die:
+
+224
+225
+
 a.
 
 Lernfahrausweise;
@@ -4759,6 +4832,15 @@ Lernfahrausweise;
 b.
 
 Führerausweise inkl. Motorfahrradführerausweise;
+
+Fassung des letzten Satzteiles gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
+Aufgehoben durch Ziff. II der V vom 7. April 1982 (AS 1982 535).
+
+71
+
+741.51
+
+Strassenverkehr
 
 c.
 
@@ -4774,7 +4856,7 @@ Ausbildungsbewilligungen für Ausbilder von Lastwagenführer-Lehrlingen;
 
 f.
 
-Sonderbewilligungen.206
+Sonderbewilligungen.226
 
 3 Eintragungen in die Ausweise und Bewilligungen dürfen nur von Behörden oder
 
@@ -4783,7 +4865,7 @@ auf eine besondere, dem Inhaber eröffnete und unterzeichnete Verfügung stütze
 sind mit Amtsstempel und Unterschrift der zuständigen Behörde zu versehen.
 4 Ein Duplikat des Lernfahr-, Führer- oder Fahrzeugausweises, das die Behörde als
 
-solches kennzeichnen kann, darf an Personen in der Schweiz nur bei schriftlich bestätigtem Verlust des Originals erteilt werden.207 Der Inhaber ist verpflichtet, das
+solches kennzeichnen kann, darf an Personen in der Schweiz nur bei schriftlich bestätigtem Verlust des Originals erteilt werden.227 Der Inhaber ist verpflichtet, das
 Duplikat der Behörde innert 14 Tagen seit Auffindung des Originals zurückzugeben.
 An Personen im Ausland wird in der Regel nur eine Bestätigung darüber abgegeben,
 dass ein schweizerischer Ausweis erteilt worden ist.
@@ -4808,21 +4890,7 @@ d.
 
 die Anforderungen festlegen, denen Motorfahrzeugführer in verkehrspsychologischer Hinsicht genügen müssen;
 
-e.208 die Anerkennungsfristen für ausländische Ausweise und Kontrollschilder ändern sowie auf die Kontrollfahrt nach Artikel 44 Absatz 1 und die Theorieprüfung nach Artikel 44 Absatz 2 verzichten gegenüber Führern aus Staaten,
-206
-207
-
-Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352).
-Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
-982).
-208 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
-
-70
-
-Zulassung von Personen und Fahrzeugen
-
-741.51
-
+e.228 die Anerkennungsfristen für ausländische Ausweise und Kontrollschilder ändern sowie auf die Kontrollfahrt nach Artikel 44 Absatz 1 und die Theorieprüfung nach Artikel 44 Absatz 2 verzichten gegenüber Führern aus Staaten,
 die in bezug auf Ausbildung und Prüfung der Schweiz entsprechende Anforderungen stellen;
 f.
 
@@ -4837,9 +4905,24 @@ mit Fachleuten.
 
 Buchstabe h Weiterbildungskurse, in welchen den Teilnehmern das für das Fahren
 im Verkehr erforderliche Grundverständnis der Fahrdynamik und die Beherrschung
-des Fahrzeugs gelehrt wird. Das Bundesamt erlässt Weisungen über die Durchführung dieser Kurse.209
+
+226
+227
+
+Fassung gemäss Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352).
+Fassung gemäss Ziff. I der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
+982).
+228 Fassung gemäss Ziff. I der V vom 7. März 1994 (AS 1994 726).
+
+72
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
+des Fahrzeugs gelehrt wird. Das Bundesamt erlässt Weisungen über die Durchführung dieser Kurse.229
 8 Die Eidgenössische Zollverwaltung kann in begründeten Fällen in Abweichung
-von Artikel 115 Absatz 1 Buchstabe d Binnentransporte mit ausländischen Fahrzeugen bewilligen, sofern die Erhebung der geschuldeten Abgaben sichergestellt ist.210
+von Artikel 115 Absatz 1 Buchstabe d Binnentransporte mit ausländischen Fahrzeugen bewilligen, sofern die Erhebung der geschuldeten Abgaben sichergestellt ist.230
 
 Art. 151
 
@@ -4851,7 +4934,7 @@ Verordnung abgegeben werden; sie müssen ab 1. Juli 1977 erteilt werden. Die nac
 altem Recht ausgestellten Ausweise berechtigen zum Führen von Fahrzeugen im
 bisherigen Umfang; sie sind gegen Ausweise nach Anhang 10 auszutauschen, wenn
 die Behörde den Inhaber dazu auffordert; die Kantone sorgen dafür, dass spätestens
-bis zum 31. Dezember 1995 alle nach altem Recht ausgestellten Ausweise ausgetauscht sind.211 Bei der Erteilung neuer Führerausweise an bisherige Fahrzeugführer
+bis zum 31. Dezember 1995 alle nach altem Recht ausgestellten Ausweise ausgetauscht sind.231 Bei der Erteilung neuer Führerausweise an bisherige Fahrzeugführer
 sind folgende Regeln zu beachten:
 a.
 
@@ -4874,65 +4957,51 @@ Führerausweis-Kategorie ohne Führerprüfung zu erteilen und auf Arbeitsmaschin
 e.
 
 Bisherigen Führern landwirtschaftlicher Motorfahrzeuge, die nicht im Besitz
-des Führerausweises irgendeiner Kategorie sind, wird der nach dieser Ver-
+des Führerausweises irgendeiner Kategorie sind, wird der nach dieser Verordnung erforderliche Führerausweis ohne Prüfung abgegeben, sofern sie
+sich innerhalb fünf Jahren seit Inkrafttreten dieser Verordnung darum bewerben; nach Ablauf dieser Frist wird ihnen der Führerausweis nur aufgrund
+einer vereinfachten theoretischen Führerprüfung erteilt.
 
-209
-210
+2 Führerausweise für Motorfahrräder sind erforderlich für Führer, die das 14. Alters-
+
+jahr nach dem 30. Juni 1977 vollenden und nicht im Besitz des Führerausweises irgendeiner Kategorie sind. Motorfahrradfahrer, die vor dem 1. Juli 1977 das
+14. Altersjahr vollendet haben und keinen Führerausweis irgendeiner Kategorie besitzen, müssen sich bis zum 1. Januar 1980 um den Führerausweis für Motorfahrräder bewerben, der ihnen innerhalb dieser Frist ohne Prüfung erteilt wird; nach Ab-
+
+229
+230
 
 Eingefügt durch Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352).
 Eingefügt durch Art. 59 Ziff. 3 der Schwerverkehrsabgabeverordnung vom 6. März 2000,
 in Kraft seit 1. Jan. 2001 (SR 641.811).
-211 Fassung von Satz 2 gemäss Ziff. III Abs. 3 der V vom 15. April 1987 (AS 1987 628).
+231 Fassung von Satz 2 gemäss Ziff. III Abs. 3 der V vom 15. April 1987 (AS 1987 628).
 
-71
+73
 
 741.51
 
 Strassenverkehr
 
-ordnung erforderliche Führerausweis ohne Prüfung abgegeben, sofern sie
-sich innerhalb fünf Jahren seit Inkrafttreten dieser Verordnung darum bewerben; nach Ablauf dieser Frist wird ihnen der Führerausweis nur aufgrund
-einer vereinfachten theoretischen Führerprüfung erteilt.
-2 Führerausweise für Motorfahrräder sind erforderlich für Führer, die das 14. Alters-
-
-jahr nach dem 30. Juni 1977 vollenden und nicht im Besitz des Führerausweises irgendeiner Kategorie sind. Motorfahrradfahrer, die vor dem 1. Juli 1977 das
-14. Altersjahr vollendet haben und keinen Führerausweis irgendeiner Kategorie besitzen, müssen sich bis zum 1. Januar 1980 um den Führerausweis für Motorfahrräder bewerben, der ihnen innerhalb dieser Frist ohne Prüfung erteilt wird; nach Ablauf dieser Frist wird ihnen der Führerausweis für Motorfahrräder nach den Bestimmungen dieser Verordnung erteilt.
+lauf dieser Frist wird ihnen der Führerausweis für Motorfahrräder nach den Bestimmungen dieser Verordnung erteilt.
 3 Die Betriebs- und Bundesfahrlehrern nach bisherigem Recht erteilten Ermächtigungen zur Ausübung ihrer Tätigkeit ohne Fahrlehrerausweis gelten weiterhin.
 4 Kontrollschilder mit besonderer Kennzeichnung nach Artikel 82 Absatz 2 Buchsta-
 
 ben b und c werden ab 1. Juli 1977 abgegeben. Die bisherigen Schilder für Mietwagen, Händler- und Versuchsschilder sind innerhalb dreier Jahre seit Inkrafttreten dieser Verordnung gegen Schilder mit besonderer Kennzeichnung auszutauschen.
 5 Kontrollschilder früherer Formate sind zu ersetzen, wenn die zuständige Behörde
-den Fahrzeughalter dazu auffordert.212
+den Fahrzeughalter dazu auffordert.232
 6 Die ab 1. Januar 1978 importierten oder in der Schweiz hergestellten Motorfahrrä-
 
-der müssen mit Fahrzeugausweis und Kontrollschild nach dieser Verordnung versehen sein.213 Die vor diesem Zeitpunkt importierten Motorfahrräder werden bis zum
+der müssen mit Fahrzeugausweis und Kontrollschild nach dieser Verordnung versehen sein.233 Die vor diesem Zeitpunkt importierten Motorfahrräder werden bis zum
 31. Dezember 1983 nach bisherigem Recht (Etikette, übertragbares Versicherungskennzeichen) zugelassen, sofern der Halter jeweils den altrechtlichen Ausweis oder
 das Motorfahrrad mit Etikette beibringt; ab 1. Januar 1984 werden auch diese Motorfahrräder aufgrund einer Nachprüfung nach dieser Verordnung zugelassen. Die
 Kantone können diese Verordnung auf Motorfahrräder, die nach bisherigem Recht
 zugelassen sind und bei Kontrollen beanstandet werden, schon vor dem 1. Januar
 1984 anwenden. Wurde ein Motorfahrrad nach bisherigem Recht aufgrund eines
-Kontrollausweises zugelassen, so ist dieser Ausweis stets mitzuführen.214
+Kontrollausweises zugelassen, so ist dieser Ausweis stets mitzuführen.234
 7 Das Departement kann aus zwingenden Gründen die Fristen dieser Übergangsbestimmungen verlängern und nötigenfalls in andern Fällen Übergangsregelungen
 treffen.
 8 Soweit nach den Übergangsbestimmungen bisherige Regelungen gelten, finden
 auch die bisherigen Massnahmen und Strafen Anwendung.
 
-212
-213
-
-Fassung gemäss Ziff. III Abs. 3 der V vom 15. April 1987 (AS 1987 628).
-Fassung gemäss Ziff. I der V vom 17. Okt. 1979, in Kraft seit 1. Jan. 1980 (AS 1979
-1753).
-214 Letzter Satz eingefügt durch Ziff. I der V vom 17. Okt. 1979, in Kraft seit 1. Jan. 1980
-(AS 1979 1753).
-
-72
-
-Zulassung von Personen und Fahrzeugen
-
-Art. 151a215
-
-741.51
+Art. 151a235
 
 Übergangsbestimmungen zur Änderung vom 19. Juni 1995
 
@@ -4945,12 +5014,37 @@ von der Behörde den Eintrag der Berechtigung zum Führen von Fahrzeugen mit ein
 3 Für vor dem 1. Oktober 1995 in Verkehr gesetzte Motorfahrzeuge, die nach neuem
 
 Recht als Leicht-, Klein- oder dreirädrige Motorfahrzeuge bezeichnet werden, können die bisherigen Vorschriften weiterhin angewendet werden.
+232
+233
+
+Fassung gemäss Ziff. III Abs. 3 der V vom 15. April 1987 (AS 1987 628).
+Fassung gemäss Ziff. I der V vom 17. Okt. 1979, in Kraft seit 1. Jan. 1980 (AS 1979
+1753).
+234 Letzter Satz eingefügt durch Ziff. I der V vom 17. Okt. 1979, in Kraft seit 1. Jan. 1980
+(AS 1979 1753).
+235 Eingefügt durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
+Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+
+74
+
+Zulassung von Personen und Fahrzeugen
+
+741.51
+
+Art. 151b 236 Übergangsbestimmungen zur Änderung vom 11. April 2001
+1 Inhaber
+
+des Führerausweises der Kategorie B, der auf Kleinfahrzeuge eingeschränkt ist, können für Fahrten im internationalen Verkehr die Löschung des
+Codes 05 verlangen. Die Beschränkung entfällt im Binnenverkehr auch ohne Löschung.
+2 Kontrollschilder, die mit dem Buchstaben "V" gekennzeichnet sind, müssen bis
+spätestens ein Jahr nach dem Inkrafttreten des geänderten Artikels 82 Absatz 2 durch
+Kontrollschilder der ordentlichen Serie ersetzt werden. Der Halter kann die Löschung des Eintrages "Mietfahrzeug" verlangen.
 
 Art. 152
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 20. November 1959216 über Haftpflicht und Versicherungen
+1. Die Verordnung vom 20. November 1959237 über Haftpflicht und Versicherungen
 im Strassenverkehr wird wie folgt geändert:
 Art. 10 Abs. 4
 ...
@@ -4958,41 +5052,40 @@ Art. 13 Abs. 2
 ...
 Art. 16 Abs. 1
 ...
-Art. 22 Abs. 1 Einleitungssatz und Abs. 2 und 3217
+Art. 22 Abs. 1 Einleitungssatz und Abs. 2 und 3238
 ...
-Art. 23 Abs. 1 und 2 Einleitungssätze218
+Art. 23 Abs. 1 und 2 Einleitungssätze239
 ...
-Art. 24–25219
+Art. 24–25240
 ...
+Art. 26 Abs. 2
+236
+237
+238
+239
+240
 
-215
-216
-217
-218
-219
-
-Eingefügt durch Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
-Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (SR 741.41).
+Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
+1387).
 SR 741.31. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 Diese Bestimmungen haben heute eine neue Fassung.
 Diese Bestimmungen haben heute eine neue Fassung.
 Diese Bestimmungen haben heute eine neue Fassung.
 
-73
+75
 
 741.51
 
 Strassenverkehr
 
-Art. 26 Abs. 2
 ...
-Art. 38 Abs. 1, 3 und 4220
+Art. 38 Abs. 1, 3 und 4241
 ...
-Art. 51 Abs. 3221
+Art. 51 Abs. 3242
 ...
-Art. 60 Ziff. 2 Abs. 3222 und Ziff. 3 Abs. 1
+Art. 60 Ziff. 2 Abs. 3243 und Ziff. 3 Abs. 1
 ...
-2. Die Vollziehungsverordnung vom 6. Juli 1951223 zum Bundesgesetz über die
+2. Die Vollziehungsverordnung vom 6. Juli 1951244 zum Bundesgesetz über die
 Trolleybusunternehmungen wird wie folgt geändert:
 Art. 17 Abs. 3 erster und zweiter Satz
 ...
@@ -5002,40 +5095,46 @@ Aufhebung bisherigen Rechts
 
 Es werden insbesondere aufgehoben:
 
-220
-221
-222
-223
-224
-225
-226
-227
-228
+241
+242
+243
+244
+245
+246
+247
+248
+249
+250
 
-74
+76
 
 a.
 
-Bundesratsbeschluss vom 10. Mai 1957224 über den internationalen Motorfahrzeugverkehr;
+Bundesratsbeschluss vom 10. Mai 1957245 über den internationalen Motorfahrzeugverkehr;
 
 b.
 
-Bundesratsbeschluss vom 21. Oktober 1960225 über Kontrollmassnahmen im
+Bundesratsbeschluss vom 21. Oktober 1960246 über Kontrollmassnahmen im
 Strassenverkehr;
 
 c.
 
-Bundesratsbeschluss vom 3. Dezember 1965226 über die Anforderungen an
+Bundesratsbeschluss vom 3. Dezember 1965247 über die Anforderungen an
 Prüfungs- und Fahrschulfahrzeuge;
 
 d.
 
-Bundesratsbeschluss vom 28. Januar 1966227 über Motorfahrzeuge und Motorfahrzeugführer aus dem Ausland;
+Bundesratsbeschluss vom 28. Januar 1966248 über Motorfahrzeuge und Motorfahrzeugführer aus dem Ausland;
 
 e.
 
-Bundesratsbeschluss vom 10. Januar 1967228 über Lernfahrausweise für
+Bundesratsbeschluss vom 10. Januar 1967249 über Lernfahrausweise für
 Lastwagenführer-Lehrlinge;
+
+f.
+
+Bundesratsbeschluss vom 10. November 1967250 über die Gestaltung der
+Ausweise für Motorfahrzeuge und ihre Führer;
 
 Diese Bestimmungen haben heute eine neue Fassung.
 Der erste Satz hat heute eine neue Fassung.
@@ -5046,38 +5145,34 @@ SR 744.211. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 [AS 1965 1041]
 [AS 1966 343]
 [AS 1967 42 68, 1973 948 Ziff. II]
+[AS 1967 1671]
 
 Zulassung von Personen und Fahrzeugen
 
 741.51
 
-f.
-
-Bundesratsbeschluss vom 10. November 1967229 über die Gestaltung der
-Ausweise für Motorfahrzeuge und ihre Führer;
-
 g.
 
-Bundesratsbeschluss vom 14. Februar 1968230 über die Feststellung der Angetrunkenheit von Strassenbenützern;
+Bundesratsbeschluss vom 14. Februar 1968251 über die Feststellung der Angetrunkenheit von Strassenbenützern;
 
 h.
 
-Bundesratsbeschluss vom 22. Januar 1969231 über Kontrollschilder für Motorfahrzeuge von Haltern mit diplomatischen und konsularischen Vorrechten
+Bundesratsbeschluss vom 22. Januar 1969252 über Kontrollschilder für Motorfahrzeuge von Haltern mit diplomatischen und konsularischen Vorrechten
 und Immunitäten;
 
 i.
 
-Bundesratsbeschluss vom 2. Juli 1969232 über Fahrlehrer und Fahrschulen;
+Bundesratsbeschluss vom 2. Juli 1969253 über Fahrlehrer und Fahrschulen;
 
 k.
 
-Bundesratsbeschluss vom 27. August 1969233 über administrative Ausführungsbestimmungen zum Strassenverkehrsgesetz;
+Bundesratsbeschluss vom 27. August 1969254 über administrative Ausführungsbestimmungen zum Strassenverkehrsgesetz;
 
 l.
 
-Bundesratsbeschluss vom 28. April 1971234 über die medizinischen Mindestanforderungen an Fahrzeugführer und die ärztliche Untersuchung;
+Bundesratsbeschluss vom 28. April 1971255 über die medizinischen Mindestanforderungen an Fahrzeugführer und die ärztliche Untersuchung;
 
-m. Artikel 20 der Trolleybus-Verordnung vom 6. Juli 1951235.
+m. Artikel 20 der Trolleybus-Verordnung vom 6. Juli 1951256.
 Art. 154
 
 Inkrafttreten
@@ -5087,29 +5182,29 @@ Inkrafttreten
 zur Führerprüfung angemeldet haben.
 2 Diese Verordnung tritt am 1. Januar 1977 in Kraft.
 
-Schlussbestimmungen der Änderung vom 15. April 1987236
+Schlussbestimmungen der Änderung vom 15. April 1987257
 1 Die Kantone stellen spätestens ab 1. Januar 1988 Kontrollschilder mit reflektieren-
 
 dem Belag zur Verfügung.
 2 Kontrollschilder für provisorisch immatrikulierte Fahrzeuge mit dem Verfalljahr
 1988 können nach den bisherigen Vorschriften abgegeben werden.
 
-Schlussbestimmungen der Änderung vom 13. Februar 1991237
+Schlussbestimmungen der Änderung vom 13. Februar 1991258
 1 Personen, die vor dem 1. Januar 1993 das Gesuch um Erteilung eines Lernfahraus-
 
 weises der Kategorie A, A1, A2, B, C, C1 oder D2 einreichen und das Mindestalter
 für die betreffende Fahrzeugkategorie vor diesem Zeitpunkt erreichen, sind nicht
-229
-230
-231
-232
-233
-234
-235
-236
-237
+verpflichtet, den Kurs über Verkehrskunde nach Artikel 17a oder die praktische
+Grundschulung nach Artikel 17b zu besuchen.
+251
+252
+253
+254
+255
+256
+257
+258
 
-[AS 1967 1671]
 [AS 1968 245]
 [AS 1969 158]
 [AS 1969 469 524]
@@ -5120,14 +5215,12 @@ SR 744.211
 AS 1987 628
 AS 1991 982
 
-75
+77
 
 741.51
 
 Strassenverkehr
 
-verpflichtet, den Kurs über Verkehrskunde nach Artikel 17a oder die praktische
-Grundschulung nach Artikel 17b zu besuchen.
 2 Vor dem 1. Januar 1992 ausgestellte Fahrlehrerausweise berechtigen unter Vorbehalt von Ziffer 3 – zum Erteilen von Fahrunterricht im bisherigen Umfang, wenn die
 Inhaber bis zum 31. Dezember 1992 einen Kurs über Verkehrskunde im Rahmen der
 beruflichen Weiterbildung besucht haben. Die Bescheinigung über den Besuch des
@@ -5148,7 +5241,7 @@ noch bis zum 31. Dezember 1995 verwendet werden; die für die Führerprüfung de
 Kategorie C + E verwendete Fahrzeugkombination muss dabei ein Betriebsgewicht
 von mindestens 15 t aufweisen.
 
-Schlussbestimmungen der Änderung vom 13. November 1991238
+Schlussbestimmungen der Änderung vom 13. November 1991259
 1 In das ADMAS beim Bundesamt für Strassen werden Verwarnungen aufgenommen, die ab 1. Januar 1993 verfügt werden. Die Gerichtsbehörden im Strafverfahren
 wegen Strassenverkehrsdelikten und die für die Erteilung und den Entzug der Führerausweise zuständigen Verwaltungsbehörden des Bundes und der Kantone können
 sich zur Beurteilung des automobilistischen Leumundes früher angeordnete Verwarnungen von der Strassenverkehrsbehörde am aktuellen oder früheren Wohnsitz des
@@ -5159,9 +5252,9 @@ Auch vor diesem Zeitpunkt dürfen solche Eintragungen den Gerichtsbehörden nich
 mehr gemeldet und von den Strassenverkehrsbehörden nicht mehr berücksichtigt
 werden, wenn zwischen der Begehung der aktuellen und der früheren Widerhandlung mehr als fünf Jahre liegen.
 
-238
+259
 
-76
+78
 
 AS 1991 2536
 
@@ -5169,19 +5262,19 @@ Zulassung von Personen und Fahrzeugen
 
 741.51
 
-Schlussbestimmung der Änderung vom 7. März 1994239
+Schlussbestimmung der Änderung vom 7. März 1994260
 Die Kantone dürfen Sonderbewilligungsformulare nach bisherigem Recht noch zwei
 Jahre weiterverwenden.
 
-239
+260
 
 AS 1994 726
 
-77
+79
 
-78
+80
 
-240
+261
 
 Buchstabe a: 155 cm
 Keine Geisteskrankheiten. Keine Nervenkrankheiten mit dauernder Behinderung. Kein Schwachsinn. Keine Psychopathien. Keine periodischen Bewusstseinstrübungen oder -verluste.
@@ -5215,7 +5308,7 @@ Dämmerungssehens. Kein Doppelsehen. Keine wesentliche Einschränkung
 1. Gruppe
 Führerausweis-Kategorie D
 
-Anhang 1240
+Anhang 1261
 
 741.51
 
@@ -5251,7 +5344,7 @@ Medizinische Mindestanforderungen
 
 Strassenverkehr
 
-79
+81
 
 6 Atmungsorgane
 
@@ -5325,7 +5418,7 @@ Keine ernstliche Blutdruckanomalie.
 
 1. Gruppe
 
-80
+82
 
 9 Gliedmassen
 
@@ -5415,7 +5508,7 @@ Der Bewerber macht den Eindruck eines gesunden*/kranken* Menschen
 
 * Zutreffendes unterstreichen.
 
-81
+83
 
 741.51
 
@@ -5505,7 +5598,7 @@ Urogenitalorgane inkl. Urinuntersuchung auf Eiweiss und Zucker:
 Endokrines System:
 Hernien, Prolaps:
 
-82
+84
 
 links:
 
@@ -5532,13 +5625,13 @@ Unterschrift des Arztes:
 
 * Zutreffendes unterstreichen.
 
-83
+85
 
 741.51
 
 Strassenverkehr
 
-Anhang 3241
+Anhang 3262
 
 Ärztliches Gutachten
 (Art. 7, 49 und 65)
@@ -5586,9 +5679,9 @@ Ja/Nein*
 
 * Zutreffendes unterstreichen.
 
-241
+262
 
-84
+86
 
 Bereinigt gemäss Ziff. II der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982.)
@@ -5627,13 +5720,13 @@ Unterschrift des Arztes:
 
 * Zutreffendes unterstreichen.
 
-85
+87
 
 741.51
 
 Strassenverkehr
 
-Anhang 4242
+Anhang 4263
 
 Gesuch um die Erteilung eines Lernfahr- oder Führerausweises
 (Art. 12)
@@ -5687,9 +5780,9 @@ Haben Sie eine Entziehungskur für Rauschgift durchgemacht?
 25
 26
 
-242
+263
 
-86
+88
 
 Fassung gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995 über die technischen
 Anforderungen an Strassenfahrzeuge (SR 741.41).Bereinigt gemäss Anhang 1 Ziff. 3 der
@@ -5756,7 +5849,7 @@ Motorräder mit einem Hubraum von mehr als 125 cm3;
 A1
 Motorräder mit einem Hubraum bis 125 cm3;
 
-87
+89
 
 741.51
 
@@ -5800,13 +5893,13 @@ Beilagen:
 Passphotos (Format 35 × 45 mm)
 Ausländerausweis und ausländischer Führerausweis (für Ausländer)
 
-88
+90
 
 Zulassung von Personen und Fahrzeugen
 
 741.51
 
-Anhang 5243
+Anhang 5264
 
 Vorprüfung für Fahrlehrer
 (Art. 49)
@@ -5845,12 +5938,12 @@ Besondere Bestimmung
 31 Der Inhaber des Fahrlehrerausweises der Kategorie I, III oder IV, der sich
 um die Kategorie II bewirbt, hat vor der Ausbildung nur die praktische Füh-
 
-243
+264
 
 Bereinigt gemäss Ziff. II der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 
-89
+91
 
 741.51
 
@@ -5861,13 +5954,13 @@ nach Ziffer 26 Buchstabe b abzulegen.
 32 Der Inhaber des Fahrlehrerausweises der Kategorie I, II oder III, der sich um
 die Kategorie IV bewirbt, hat vor der Ausbildung nur die praktische Führerprüfung nach Ziffer 25 Buchstabe c abzulegen.
 
-90
+92
 
 Zulassung von Personen und Fahrzeugen
 
 741.51
 
-Anhang 6244
+Anhang 6265
 
 Fachgruppen der theoretischen Fahrlehrer-Prüfungen
 (Art. 50 und 52)
@@ -5902,18 +5995,18 @@ Aufbau und Funktion der Bremsanlagen bei schweren Motorwagen und ihren
 Anhängern, der Kraftübertragung und der Kippmechanik; Arten und Arbeitsweise der Motoren in schweren Motorwagen; Anhängerbetrieb; Bereifung und
 Felgen; Fahrtschreiber; Fahrphysik.
 
-244
+265
 
 Bereinigt gemäss Ziff. II der V vom 13. Febr. 1991, in Kraft seit 1. Juni 1991 (AS 1991
 982).
 
-91
+93
 
 741.51
 
 3
 
-92
+94
 
 Strassenverkehr
 
@@ -5927,7 +6020,7 @@ Zulassung von Personen und Fahrzeugen
 
 741.51
 
-Anhang 7245
+Anhang 7266
 
 Fachgruppen der Sachverständigen-Prüfungen
 (Art. 66 und 67)
@@ -5956,12 +6049,12 @@ oder leichtes Sattelmotorfahrzeug) mit Erstellung der Prüfungsunterlagen.
 21 Theoretische Kenntnisse
 1. Fachgruppe: Recht
 Grundzüge des Verwaltungsrechts; Rechte und Pflichten des Sachverständigen;
-Verkehrsregeln und Signalisation; Haftpflicht und Versicherungen; verwaltungsrechtliche Massnahmen; Grundzüge und Tatbestände des Verkehrsstraf245
+Verkehrsregeln und Signalisation; Haftpflicht und Versicherungen; verwaltungsrechtliche Massnahmen; Grundzüge und Tatbestände des Verkehrsstraf266
 
 Bereinigt gemäss Anhang 1 Ziff. II 10 der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
 (SR 741.41).
 
-93
+95
 
 741.51
 
@@ -5992,7 +6085,7 @@ Nach den Vorschriften über Bau und Ausrüstung der Strassenfahrzeuge.
 5 Fachgruppe: Technische Prüfung eines leichten Motorwagens (Lieferwagen
 oder leichtes Sattelmotorfahrzeug) mit Erstellen der Prüfungsunterlagen.
 
-94
+96
 
 741.51
 
@@ -6038,7 +6131,7 @@ Geht an:
 – das GMI bzw. Labor für Blutproben in Kopie
 * Zutreffendes unterstreichen.
 
-95
+97
 
 741.51
 
@@ -6116,7 +6209,7 @@ Dosis:
 
 * Zutreffendes unterstreichen.
 
-96
+98
 
 741.51
 
@@ -6141,16 +6234,16 @@ Unterschrift:
 
 * Zutreffendes unterstreichen.
 
-97
+99
 
 741.51
 
 Strassenverkehr
 
-Anhang 10246
+Anhang 10267
 
-246
+267
 
-98
+100
 
 Aufgehoben durch Anhang 1 Ziff. 3 der V vom 2. Sept. 1998 (AS 1998 2352).
