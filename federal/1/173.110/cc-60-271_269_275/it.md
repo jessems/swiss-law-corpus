@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/60/271_269_275"
 title: "Legge federale del 16 dicembre 1943 sull'organizzazione giudiziaria (Organizzazione giudiziaria, OG)"
 short: "OG"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/60/271_269_275/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-60-271_269_275-20040501-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/60/271_269_275/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-60-271_269_275-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione giudiziaria
 173.110
 
 (Organizzazione giudiziaria [OG])1
-del 16 dicembre 1943 (Stato 13 aprile 2004)
+del 16 dicembre 1943 (Stato 28 dicembre 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 103 e 106–114bis della Costituzione federale2,
@@ -825,7 +825,7 @@ c.
 
 dal 18 dicembre al 1° gennaio incluso.44
 
-2 Questa regola non si applica in materia penale nè di esecuzione e fal-
+2 Questa regola non si applica in materia penale né di esecuzione e fal-
 
 limenti.
 Art. 35
@@ -854,7 +854,7 @@ suo libero apprezzamento, quale sia questo valore; occorrendo, consulterà un pe
 3 Nella determinazione del valore litigioso non entrano in linea di
 
 conto gli interessi, i frutti, le spese giudiziarie e ripetibili fatti valere
-come pretese accessorie, nè i diritti riservati, nè la pubblicazione della
+come pretese accessorie, né i diritti riservati, né la pubblicazione della
 sentenza.
 4 Le rendite e le prestazioni periodiche hanno il valore del capitale che
 
@@ -1412,7 +1412,7 @@ esecutiva
 
 che ha emanato la decisione, entro il termine di trenta giorni85 dal
 ricevimento della comunicazione scritta della decisione stessa (art. 51
-lett. d). Il termine non è prorogato nè se è proposto un rimedio straordinario di diritto cantonale nè se al rimedio è stato conferito, mediante
+lett. d). Il termine non è prorogato né se è proposto un rimedio straordinario di diritto cantonale né se al rimedio è stato conferito, mediante
 ordinanza, effetto sospensivo.
 
 RS 281.1
@@ -1456,7 +1456,7 @@ essere presentate conclusioni nuove;
 c.88 la motivazione delle conclusioni. Essa deve esporre in modo
 conciso quali sono le norme di diritto federale violate dalla
 decisione impugnata e in che consiste la violazione. Non deve
-criticare accertamenti di fatto, nè addurre fatti nuovi, nè proporre eccezioni, contestazioni e mezzi di prova nuovi, nè prevalersi della violazione del diritto cantonale;
+criticare accertamenti di fatto, né addurre fatti nuovi, né proporre eccezioni, contestazioni e mezzi di prova nuovi, né prevalersi della violazione del diritto cantonale;
 d.
 
 quando è impugnato come dovuto manifestamente ad una svista l’accertamento di un fatto che la giurisdizione cantonale
@@ -1621,10 +1621,11 @@ b. Accertamenti
 di fatto
 incompleti
 
-1 Se è necessario completare gli accertamenti di fatto dell’autorità can-
+1 Se è necessario completare gli accertamenti di fatto dell’autorità
 
-tonale, il Tribunale annulla, con decisione motivata, la sentenza impugnata e rimanda la causa all’autorità cantonale perché completi, se
-occorre, gli atti e decida di nuovo.
+cantonale, il Tribunale annulla, con decisione motivata, la sentenza
+impugnata e rimanda la causa all’autorità cantonale perché completi,
+se occorre, gli atti e decida di nuovo.
 2 Se si tratta di completarli su punti puramente accessori, il Tribunale
 
 può tuttavia procedervi esso medesimo, per quanto sia possibile con la
@@ -1771,9 +1772,9 @@ conformità del diritto cantonale.
 
 della decisione, il ricorso può ancora essere interposto entro trenta
 giorni101 da questa notificazione.
-3 I termini non sono prorogati nè se è proposto un rimedio straordina-
+3 I termini non sono prorogati né se è proposto un rimedio straordina-
 
-rio di diritto cantonale, nè se al rimedio è stato conferito mediante
+rio di diritto cantonale, né se al rimedio è stato conferito mediante
 ordinanza effetto sospensivo.
 Art. 70
 Forza di cosa
@@ -2390,7 +2391,7 @@ d.127 il rilascio o il rifiuto di concessioni, al cui ottenimento la legislazion
 decisioni di conferimento o di rifiuto del diritto di espropriazione ai concessionari e l’autorizzazione o il rifiuto di trasferire queste concessioni;
 e.128 il rilascio o il rifiuto di permessi di costruire o di mettere in
 esercizio impianti tecnici o veicoli, fatti salvi gli impianti per
-la navigazione aerea;
+la navigazione aerea e gli impianti nucleari;
 f.129 le decisioni sul risultato degli esami conformemente alla legge
 federale del 13 dicembre 2002130 sulla formazione professionale o di altri esami di capacità;
 125
@@ -2412,8 +2413,8 @@ conferimento dell’obbligatorietà generale, in vigore dal 1° mar. 1996 (RU 19
 FF 1993 III 753).
 Nuovo testo giusta il n. 4 dell’appendice alla LF del 3 feb. 1995 sull’esercito e
 sull’amministrazione militare, in vigore dal 1° gen. 1996 (RS 510.10).
-Nuovo testo giusta il n. II 3 della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
+Nuovo testo giusta il n. II 1 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in
+vigore dal 1° feb. 2005 (RS 732.1).
 Nuovo testo giusta il n. 1 dell’all. alla LF del 13 dic. 2002 sulla formazione professionale,
 in vigore dal 1° gen. 2004 (RS 412.10).
 RS 412.10
@@ -2645,15 +2646,20 @@ misura in cui il diritto federale preveda che il Consiglio federale giudichi com
 t.156 in materia di protezione dell’ambiente:
 le decisioni del Consiglio federale sullo smaltimento dei rifiuti
 u.157 in materia di energia nucleare:
-le decisioni su autorizzazioni concernenti impianti nucleari o
-provvedimenti preparativi;
+1. le decisioni su autorizzazioni di massima concernenti
+impianti nucleari,
+2. le decisioni sulla chiusura di depositi in strati geologici
+profondi,
+3. le decisioni sull’esigenza del nullaosta o sulla modifica di
+una licenza o una decisione,
+4. le decisioni sull’approvazione di un piano di accantonamento per i costi di smaltimento risultanti dalla messa
+fuori esercizio degli impianti nucleari,
+5. i nullaosta.
 v.158 in materia di formazione professionale:
 le decisioni concernenti l’ammissione a esami e corsi e le
 decisioni sul risultato di esami.
 w.159 in materia di protezione dei marchi:
 le decisioni nell’ambito della procedura di opposizione;
-x.160 decisioni in materia di acquisti pubblici;
-y.161 decisioni in materia di promozione delle esportazioni.
 
 154
 
@@ -2661,10 +2667,9 @@ y.161 decisioni in materia di promozione delle esportazioni.
 156
 
 157
+
 158
 159
-160
-161
 
 40
 
@@ -2676,21 +2681,20 @@ Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 Introdotta dal n. I della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
 Nuovo testo giusta il n. 6 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
-Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
+Introdotta dal n. I della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Nuovo testo
+giusta il n. II 1 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal
+1° feb. 2005 (RS 732.1; RU 2004 5391).
 Introdotta dal n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 (RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
 Introdotto dall’art. 75 n. 1 della LF del 28 ago. 1992 sulla protezione dei marchi e delle
 indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
-Introdotta dall’art. 36 della LF del 16 dic. 1994 sugli acquisti pubblici, in vigore
-dal 1° gen. 1996 (RU 1996 508 517; FF 1994 IV 923).
-Introdotta dall’art. 11 cpv. 2 della LF del 6 ott. 2000 sulla promozione delle esportazioni,
-in vigore dal 1° mar. 2001 (RS 946.14).
 
 Organizzazione giudiziaria
 
 173.110
 
+x.160 decisioni in materia di acquisti pubblici;
+y.161 decisioni in materia di promozione delle esportazioni.
 2 Il capoverso 1 non si applica:
 
 a.
@@ -2737,8 +2741,33 @@ Per il rimanente, il ricorso di diritto amministrativo non è ammissibile
 se è data la possibilità:
 a.
 
+160
+161
+162
+163
+
+164
+
 dell’azione di diritto amministrativo, conformemente all’articolo 116, o di ogni altra azione o ricorso davanti al Tribunale
 federale, salvo il ricorso di diritto pubblico;
+
+Introdotta dall’art. 36 della LF del 16 dic. 1994 sugli acquisti pubblici, in vigore
+dal 1° gen. 1996 (RU 1996 508 517; FF 1994 IV 923).
+Introdotta dall’art. 11 cpv. 2 della LF del 6 ott. 2000 sulla promozione delle esportazioni,
+in vigore dal 1° mar. 2001 (RS 946.14).
+Inserito dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
+Introdotto dal n. 4 dell’appendice alla LF del 3 feb. 1995 sull’esercito e
+sull’amministrazione militare (RS 510.10). Nuovo testo giusta il n. 2 dell’all. della
+LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996
+(RU 1996 1498 1503; FF 1993 I 987).
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
+
+41
+
+173.110
+
+Autorità giudiziarie federali
 
 b.
 
@@ -2753,25 +2782,6 @@ c.
 d.
 
 di ogni altro ricorso o opposizione preliminari.
-
-162
-163
-
-Inserito dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
-Introdotto dal n. 4 dell’appendice alla LF del 3 feb. 1995 sull’esercito e
-sull’amministrazione militare (RS 510.10). Nuovo testo giusta il n. 2 dell’all. della
-LF del 24 mar. 1995 sulla parità dei sessi, in vigore dal 1° lug. 1996
-(RU 1996 1498 1503; FF 1993 I 987).
-164 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
-165 Abrogata dal n. I 2 della LF dell’8 ott. 1999 concernente la soppressione delle Assise
-federali (RU 2000 416; FF 1999 6784).
-
-41
-
-173.110
-
-Autorità giudiziarie federali
 
 Art. 103
 IV. Procedura
@@ -2818,18 +2828,12 @@ c.166 l’inadeguatezza:
 2. ...167
 3. altre decisioni, qualora il diritto federale preveda tra i
 motivi di ricorso l’inadeguatezza.
-Art. 105
-3. Accertamenti
-di fatto
 
-166
+165
 
-1 Il
-
-Tribunale federale può verificare d’ufficio gli accertamenti di
-fatto.
-
-Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+Abrogata dal n. I 2 della LF dell’8 ott. 1999 concernente la soppressione delle Assise
+federali (RU 2000 416; FF 1999 6784).
+166 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 (RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
 167 Abrogato dall’art. 40 n. 3 della LF del 24 mar. 2000 sul personale federale
 (RS 172.220.1).
@@ -2839,6 +2843,15 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 Organizzazione giudiziaria
 
 173.110
+
+Art. 105
+3. Accertamenti
+di fatto
+
+1 Il
+
+Tribunale federale può verificare d’ufficio gli accertamenti di
+fatto.
 
 2 L’accertamento dei fatti vincola il Tribunale federale, se l’istanza
 
@@ -2886,9 +2899,7 @@ essere allegati la decisione impugnata e i documenti indicati come
 mezzi di prova, se sono in possesso del ricorrente.
 3 Se gli allegati mancano o se le conclusioni o i motivi del ricorrente
 
-non sono sufficientemente chiari, e il ricorso non sembra manifestamente inammissibile, l’autorità di ricorso assegna al ricorrente un
-breve termine suppletorio per rimediarvi, con la comminatoria d’inammissibilità.
-168
+non sono sufficientemente chiari, e il ricorso non sembra manifesta168
 
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 (RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
@@ -2901,6 +2912,8 @@ in vigore dal 1° lug. 1978 (RS 161.1).
 
 Autorità giudiziarie federali
 
+mente inammissibile, l’autorità di ricorso assegna al ricorrente un
+breve termine suppletorio per rimediarvi, con la comminatoria d’inammissibilità.
 Art. 109170
 6. ...
 
@@ -2940,13 +2953,9 @@ niaria, ha effetto sospensivo.
 
 presidente della Corte giudicante lo accorda, d’ufficio o su domanda
 di una parte; sono riservate le disposizioni contrarie del diritto federale.173
-Art. 112174
-9. Dibattimento
 
 170
 171
-
-Il presidente può ordinare un dibattimento.
 
 Abrogato dal n. I della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
@@ -2955,8 +2964,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
 (RU 2000 2719 2724; FF 1999 8431 8512).
 173 Nuovo testo giusta il n. I della LF del 6 ott. 1978, in vigore dal 1° feb. 1979
 (RU 1979 42 45; FF 1978 I 1165).
-174 Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
 
 44
 
@@ -2964,7 +2971,12 @@ Organizzazione giudiziaria
 
 173.110
 
+Art. 112174
+9. Dibattimento
+
+Il presidente può ordinare un dibattimento.
 Art. 113
+
 10. Altre norme
 di procedura
 
@@ -3008,14 +3020,21 @@ legge federale del 20 giugno 1930177 sull’espropriazione.
 ricorsi di diritto amministrativo contro le decisioni di altre autorità in
 materia d’espropriazione.
 
+174
 175
 
+176
+177
+178
+
+Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288; RS 173.110.0 art. 1 cpv. 1; FF 1991 II 413).
 Ora: è regolata dagli articoli 104 a 109 della presente L, in quanto la LF del 20 giu. 1930
 sulla espropriazione non stabilisca altrimenti (art. 77 cpv. 2 di tale L, nel testo del
 18 mar. 1971 – RS 711).
-176 Ora: gli articoli 77 a 82, 86 e 116.
-177 RS 711
-178 RS 711
+Ora: gli articoli 77 a 82, 86 e 116.
+RS 711
+RS 711
 
 45
 
@@ -3786,7 +3805,7 @@ sono oggetto di ricorso.
 
 3 Quando nessuna delle parti ha interamente vinto la causa o quando la
 
-parte soccombente fu spinta in buona fede a piatire, le spese possono
+parte soccombente fu spinta in buona fede a petire, le spese possono
 essere ripartite proporzionalmente tra di esse.
 4 ...217
 5 Quando, in materia disciplinare, il ricorso è ritirato o quando la deci-
@@ -4169,7 +4188,7 @@ Consiglio federale stabilisce il giorno in cui la presente legge entra in
 vigore257.
 2 Essa non è applicabile alle cause di diritto amministrativo pendenti
 
-davanti al Tribunale federale o al Tribunale federale delle assicurazioni alla data della sua entrata in vigore nè ai ricorsi o altri rimedi
+davanti al Tribunale federale o al Tribunale federale delle assicurazioni alla data della sua entrata in vigore né ai ricorsi o altri rimedi
 giuridici presentati contro decisioni anteriori alla sua entrata in vigore.
 3 Ai casi menzionati nel capoverso 2 rimangono applicabili le prece-
 
@@ -4252,9 +4271,6 @@ Tribunale federale o al Tribunale federale delle assicurazioni dopo la
 sua entrata in vigore. Ai procedimenti di ricorso è però applicabile
 soltanto se anche la decisione impugnata è posteriore alla sua entrata
 in vigore.
-2 Gli articoli 15, 36a, 36b, 150, 153 e 153a della presente legge sono
-
-inoltre applicabili a tutti i procedimenti pendenti innanzi al Tribunale
 
 260
 
@@ -4266,6 +4282,9 @@ Organizzazione giudiziaria
 
 173.110
 
+2 Gli articoli 15, 36a, 36b, 150, 153 e 153a della presente legge sono
+
+inoltre applicabili a tutti i procedimenti pendenti innanzi al Tribunale
 federale o al Tribunale federale delle assicurazioni al momento della
 sua entrata in vigore.
 3 I Cantoni ed il Consiglio federale emanano disposizioni transitorie
