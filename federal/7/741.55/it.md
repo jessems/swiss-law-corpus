@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Ordinanza del 18 ottobre 2000 concernente il registro automatizzato delle misure amministrative (Ordinanza sul registro ADMAS)"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20030401-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ amministrative
 741.55
 
 (Ordinanza sul registro ADMAS)
-del 18 ottobre 2000 (Stato 22 ottobre 2002)
+del 18 ottobre 2000 (Stato 15 giugno 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 104b della legge federale del 19 dicembre 19581 sulla circolazione
@@ -139,9 +139,8 @@ il Controllo federale dei veicoli per il rilascio e la revoca di licenze di cond
 (online) ad ADMAS, ricevono dalle autorità competenti per la revoca delle licenze
 le informazioni in esso contenute necessarie per l’adempimento dei propri compiti
 legali.
-3 Le autorità con diritto d’accesso designano le persone che hanno diritto a consul-
+3 Le autorità con diritto d’accesso designano le persone che hanno diritto a consultare dati.
 
-tare dati.
 Art. 6
 
 Conferimento del diritto d’accesso
@@ -160,16 +159,16 @@ Art. 7
 
 Misure da registrare
 
-Devono essere registrate tutte le decisioni passate in giudicato riguardanti le
-seguenti misure amministrative:
+Devono essere registrate tutte le decisioni passate in giudicato riguardanti le seguenti
+misure amministrative:
 a.
 
 rifiuto e revoca di:
 1. licenze per allievo conducente e licenze di condurre (art. 14 cpv. 2 e
-art. 16 LCStr),
-2. licenze per maestro conducente (art. 61 dell’ordinanza del 27 ottobre
-19763 sull’ammissione alla circolazione di persone e veicoli, OAC),
-3.4 permessi per formare apprendisti conducenti di autocarri (art. 20 OAC);
+art. 16 LCStr3),
+2. licenze per maestro conducente (art. 61 dell’O del 27 ott. 19764
+sull’ammissione alla circolazione di persone e veicoli, OAC),
+3.5 permessi per formare apprendisti conducenti di autocarri (art. 20 OAC);
 
 b.
 
@@ -188,7 +187,7 @@ e.
 
 ammonimento (art. 16 cpv. 2 LCStr e art. 31 cpv. 2 OAC);
 
-f.5
+f.6
 
 prescrizione di un esame medico o psicologico in materia di circolazione
 stradale (art. 7 cpv. 1, 9 cpv. 1, 11a, 11b cpv. 1 lett. a e b nonché 27 cpv. 1
@@ -199,8 +198,8 @@ g.
 imposizione di condizioni speciali (art. 10 cpv. 3 LCStr) nell’ambito di un
 procedimento amministrativo;
 
-h.6 ordine di sottoporsi ad un nuovo esame di conducente (art. 14 cpv. 3 LCStr
-e art. 28 cpv. 1 e 2 OAC);
+h.7 ordine di sottoporsi ad un nuovo esame di conducente (art. 14 cpv. 3 LCStr e
+art. 28 cpv. 1 e 2 OAC);
 i.
 
 convocazione a partecipare ad un corso d’educazione stradale come formazione complementare (art. 40 OAC);
@@ -219,6 +218,7 @@ In ADMAS sono raccolti i seguenti dati:
 4
 5
 6
+7
 
 a.
 
@@ -228,6 +228,7 @@ b.
 
 numero di riferimento cantonale;
 
+RS 741.01
 RS 741.51
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
 (RU 2002 3320).
@@ -254,7 +255,8 @@ dati personali:
 7. nazionalità,
 8. professione (facoltativo),
 9. lingua ufficiale da utilizzare,
-10. qualora sussista il rischio di confondere persone: indicazioni più precise in merito all’identità, ad esempio i cognomi dei genitori;
+10. qualora sussista il rischio di confondere persone: indicazioni più precise
+in merito all’identità, ad esempio i cognomi dei genitori;
 
 d.
 
@@ -276,16 +278,17 @@ dati relativi alle misure amministrative:
 5. menzione se trattasi di recidiva,
 6. menzione del tipo di veicolo con cui è stata commessa l’infrazione,
 7. data dell’infrazione,
-8. autorità cui compete la decisione e data della stessa.
+8. autorità cui compete la decisione e data della stessa,
+9.8 menzione se l’infrazione è stata giudicata grave, mediamente grave o
+leggera.
 
 Art. 9
 
 Raccolta dei dati e correzione delle registrazioni lacunose
 
-1 I dati sono registrati in ADMAS
+1 I dati sono registrati in ADMAS dalle autorità cantonali e del Principato del Lie-
 
-dalle autorità cantonali e del Principato del
-Liechtenstein competenti per la revoca delle licenze.
+chtenstein competenti per la revoca delle licenze.
 2 Se le autorità competenti per la revoca delle licenze constatano registrazioni lacu-
 
 nose, esse correggono, completano o eliminano i dati corrispondenti.
@@ -295,19 +298,23 @@ nose, esse correggono, completano o eliminano i dati corrispondenti.
 tenti per la revoca delle licenze di procedere alla correzione, al completamento o
 all’eliminazione oppure, dopo aver consultato tali autorità, effettua esso stesso i
 necessari adeguamenti.
+8
+
+4
+
+Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2871).
+
+O sul registro ADMAS
+
 Art. 10
+
+741.55
 
 Rimozione di misure
 
 1 Il rifiuto, la revoca e il divieto di fare uso della licenza per allievo conducente,
 
 della licenza di condurre o della licenza per maestro conducente nonché i divieti di
-4
-
-O sul registro ADMAS
-
-741.55
-
 circolare sono rimossi da ADMAS dieci anni dopo la loro scadenza o abrogazione,
 se sono stati decisi:
 a.
@@ -319,9 +326,9 @@ b.
 quale misura di ammonimento a seguito di guida in stato di ebrietà, elusione
 del prelievo del sangue o guida sotto l’effetto di stupefacenti o medicinali.
 
-2 Rifiuti, revoche e divieti di fare uso della licenza per allievo conducente, della li-
+2 Rifiuti, revoche e divieti di fare uso della licenza per allievo conducente, della
 
-cenza di condurre o della licenza per maestro conducente, diversi da quelli menzionati nel capoverso 1, nonché i divieti di circolare sono rimossi da ADMAS cinque
+licenza di condurre o della licenza per maestro conducente, diversi da quelli menzionati nel capoverso 1, nonché i divieti di circolare sono rimossi da ADMAS cinque
 anni dopo la loro abrogazione o scadenza.
 3 Le seguenti misure devono essere rimosse da ADMAS cinque anni dopo che sono
 
@@ -384,7 +391,6 @@ b.
 
 il rilascio di informazioni alle autorità preposte al perseguimento penale e
 alle autorità giudiziarie penali in merito ai precedenti di un conducente.
-
 5
 
 741.55
@@ -396,20 +402,23 @@ Art. 13
 
 Diritto degli interessati all’informazione e alla correzione dei dati
 
-1 Chiunque
+1 Chiunque ha il diritto di chiedere all’autorità competente per la revoca delle licen-
 
-ha il diritto di chiedere all’autorità competente per la revoca delle
-licenze del suo luogo di domicilio informazioni sui dati concernenti la propria persona. Se l’interessato è incapace di discernimento, il diritto all’informazione può
-essere esercitato anche dal suo rappresentante legale, tuttavia esclusivamente in suo
-nome e nel suo interesse. La persona che richiede informazioni o il suo rappresentante legale deve provare la sua identità e presentare la richiesta per scritto.
+ze del suo luogo di domicilio informazioni sui dati concernenti la propria persona.
+Se l’interessato è incapace di discernimento, il diritto all’informazione può essere
+esercitato anche dal suo rappresentante legale, tuttavia esclusivamente in suo nome e
+nel suo interesse. La persona che richiede informazioni o il suo rappresentante legale
+deve provare la sua identità e presentare la richiesta per scritto.
 2 L’autorità comunica i dati in modo completo, gratuito e generalmente per scritto
 
 entro 30 giorni dalla ricezione della richiesta di informazioni.
 3 Le persone di cui al capoverso 1 possono chiedere che i dati che le riguardano
-vengano corretti, completati o rimossi dal registro. Esse devono presentare la richiesta per scritto all’autorità competente.
-4 Le richieste di informazione e di correzione presentate da privati domiciliati
-all’estero sono inoltrate dall’Ufficio federale all’autorità che ha deciso per ultima.
 
+vengano corretti, completati o rimossi dal registro. Esse devono presentare la richiesta per scritto all’autorità competente.
+4 Le
+
+richieste di informazione e di correzione presentate da privati domiciliati
+all’estero sono inoltrate dall’Ufficio federale all’autorità che ha deciso per ultima.
 Art. 14
 
 Diritti e procedura
@@ -421,8 +430,9 @@ Comunicazione di dati ad autorità di polizia
 
 L’autorità cantonale o del Principato del Liechtenstein competente per la revoca
 delle licenze comunica in singoli casi alle autorità di polizia incaricate del controllo
-della circolazione stradale se la licenza per allievo conducente, la licenza di condurre o la licenza per maestro conducente di una persona sospetta è in quel momento
-stata revocata, ne è stato vietato l’uso o è stata rifiutata.
+della circolazione stradale se la licenza per allievo conducente, la licenza di condurre
+o la licenza per maestro conducente di una persona sospetta è in quel momento stata
+revocata, ne è stato vietato l’uso o è stata rifiutata.
 Art. 16
 
 Comunicazione di dati ad autorità estere
@@ -438,35 +448,35 @@ Sorveglianza del trattamento dei dati
 1 Le autorità abilitate assicurano che nel loro settore il trattamento dei dati si svolga
 
 conformemente alle prescrizioni.
-2 Esse garantiscono in particolare che solo dati esatti e completamente aggiornati
-siano registrati in ADMAS o notificati all’organo competente.
 
 6
 
 O sul registro ADMAS
 
-Art. 18
-
 741.55
+
+2 Esse garantiscono in particolare che solo dati esatti e completamente aggiornati
+
+siano registrati in ADMAS o notificati all’organo competente.
+Art. 18
 
 Misure organizzative e tecniche
 
-1 Le
+1 Le autorità abilitate prendono le necessarie misure organizzative e tecniche secon-
 
-autorità abilitate prendono le necessarie misure organizzative e tecniche
-secondo le disposizioni in materia di protezione dei dati, affinché questi ultimi siano
+do le disposizioni in materia di protezione dei dati, affinché questi ultimi siano
 protetti contro la perdita, il trattamento, la consultazione o la sottrazione da parte di
 persone non autorizzate. Esse disciplinano in particolare l’accesso alle sedi in cui
 sono trattati i dati e controllano che i locali di lavoro non siano accessibili a persone
 non autorizzate.
-2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 19937
+2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 19939
 
-sulla protezione dei dati e gli articoli 14 e 15 dell’ordinanza del 23 febbraio 20008
-sull’informatica nell’Amministrazione federale.
+relativa alla legge federale sulla protezione dei dati e gli articoli 14 e 15
+dell’ordinanza del 23 febbraio 200010 sull’informatica nell’Amministrazione federale.
 3 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile per la
+
 manutenzione tecnica e per l’osservanza dei requisiti di sicurezza nonché per la
 gestione delle autorizzazioni di accesso.
-
 Art. 19
 
 Aggiornamento automatico
@@ -486,27 +496,17 @@ Art. 21
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione dei dati raccolti nel registro ADMAS a fini statistici o di ricerca
-si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 19939 sulla protezione dei dati e della legge federale del 9 ottobre 199210 sulla statistica federale.
+si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199311 sulla protezione dei dati e della legge federale del 9 ottobre 199212 sulla statistica federale.
 
-Sezione 7: Disposizioni finali
-Art. 22
-
-Modifica del diritto vigente
-
-L’ordinanza del 27 ottobre 197611 sull’ammissione alla circolazione di persone e
-veicoli è modificata come segue:
-
-7
-8
 9
 10
 11
+12
 
 RS 235.11
-RS 172.010.58
+[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003 (RS 172.010.58).
 RS 235.11
 RS 431.01
-RS 741.51
 
 7
 
@@ -514,6 +514,13 @@ RS 741.51
 
 Circolazione stradale
 
+Sezione 7: Disposizioni finali
+Art. 22
+
+Modifica del diritto vigente
+
+L’ordinanza del 27 ottobre 197613 sull’ammissione alla circolazione di persone e
+veicoli è modificata come segue:
 Art. 118 e 129
 Abrogati
 Art. 23
@@ -522,4 +529,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
+13
+
 8
+
+RS 741.51
