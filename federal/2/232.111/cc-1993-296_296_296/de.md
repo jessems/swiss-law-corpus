@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV)"
 short: "MSchV"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20020701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Markenschutzverordnung
 232.111
 
 (MSchV)
-vom 23. Dezember 1992 (Stand am 28. Mai 2002)
+vom 23. Dezember 1992 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 38 Absätze 2 und 3, 39 Absatz 3, 51 und 73 des
@@ -36,8 +36,8 @@ Eigentum (Institut).4
 2 Ausgenommen sind die Artikel 70–72 MSchG und die Artikel 54–57 dieser Ver-
 
 ordnung, deren Vollzug der Eidgenössischen Zollverwaltung obliegt.
-Fristberechnung
 Art. 25
+Fristberechnung
 Berechnet sich eine Frist nach Monaten oder Jahren, so endet sie im letzten Monat
 an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem sie zu laufen begann. Fehlt
 ein entsprechender Tag, so endet die Frist am letzten Tag des letzten Monats.
@@ -48,9 +48,7 @@ Sprache
 1 Eingaben an das Institut6 müssen in einer schweizerischen Amtssprache abgefasst
 
 sein. Vorbehalten bleibt Artikel 47 Absatz 3.
-2 Von Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, kann das
 
-Institut eine Übersetzung sowie eine Bescheinigung ihrer Richtigkeit verlangen;
 AS 1993 296
 1
 SR 232.11
@@ -75,6 +73,9 @@ Ausdruck gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 
 Gewerblicher Rechtsschutz
 
+2 Von Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, kann das
+
+Institut eine Übersetzung sowie eine Bescheinigung ihrer Richtigkeit verlangen;
 vorbehalten bleibt Artikel 14 Absatz 3. Wird die Übersetzung oder die Bescheinigung trotz Aufforderung nicht eingereicht, so bleibt die Urkunde unberücksichtigt.
 Art. 47
 
@@ -83,8 +84,9 @@ Vertretung bei mehreren Hinterlegern oder Inhabern einer Marke
 1 Sind mehrere Personen Hinterleger einer Marke oder Inhaber eines Markenrechts,
 
 so fordert das Institut sie auf, einen gemeinsamen Vertreter zu bestimmen.
-2 Solange kein Vertreter bestimmt wurde, haben die Markenhinterleger oder Markeninhaber gegenüber dem Institut gemeinschaftlich zu handeln.
+2 Solange kein Vertreter bestimmt wurde, haben die Markenhinterleger oder Mar-
 
+keninhaber gegenüber dem Institut gemeinschaftlich zu handeln.
 Art. 58
 
 Vertretungsvollmacht
@@ -103,26 +105,20 @@ Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete
 Eingabe innerhalb eines Monats nach Aufforderung durch das Institut nachgereicht
 wird.
 3 Das Eintragungsgesuch muss nicht unterzeichnet sein. Das Institut kann weitere
-Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.
 
+Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.
 Art. 710
 
 Gebühren
 
 Für die Gebühren, die nach dem MSchG oder nach dieser Verordnung zu bezahlen
 sind, gilt die Verordnung vom 25. Oktober 199511 über die Gebühren des Eidgenössischen Instituts für Geistiges Eigentum.
-Art. 7a12
-
-Elektronische Kommunikation
-
-1 Das Institut kann die elektronische Kommunikation zulassen.
 
 7
 8
 9
 10
 11
-12
 
 2
 
@@ -136,16 +132,17 @@ Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5158).
 [AS 1995 5174, 1997 773]. Siehe heute die Gebührenordnung des Eidgenössischen
 Instituts für Geistiges Eigentum vom 28. April 1997 (SR 232.148).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
 
 Markenschutzverordnung
 
+Art. 7a12
+
 232.111
 
-2 Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Wei-
+Elektronische Kommunikation
 
-se.13
+1 Das Institut kann die elektronische Kommunikation zulassen.
+2 Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.13
 
 2. Kapitel: Eintragung der Marken
 1. Abschnitt: Eintragungsverfahren
@@ -173,6 +170,13 @@ Eintragungsgesuch
 
 1 Das Eintragungsgesuch umfasst:
 
+12
+13
+14
+15
+16
+17
+
 a.
 
 den Antrag auf Eintragung der Marke;
@@ -188,28 +192,10 @@ Angabe der Zahlungsart;
 
 d.
 
-... 17.
+...17.
 
-2 Es ist gegebenenfalls zu ergänzen mit:
-
-13
-14
-15
-16
-17
-
-a.
-
-dem Namen und der Adresse des Vertreters;
-
-b.
-
-der Prioritätserklärung (Art. 12–14);
-
-c.
-
-der Angabe, dass es sich um eine Garantie- oder eine Kollektivmarke handelt;
-
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
 Eingefügt durch Ziff. II der V vom 31. März 1999, in Kraft seit 1. Mai 1999
 (AS 1999 1443).
 SR 0.232.112.1
@@ -225,6 +211,20 @@ Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1119).
 
 Gewerblicher Rechtsschutz
 
+2 Es ist gegebenenfalls zu ergänzen mit:
+
+a.
+
+dem Namen und der Adresse des Vertreters;
+
+b.
+
+der Prioritätserklärung (Art. 12–14);
+
+c.
+
+der Angabe, dass es sich um eine Garantie- oder eine Kollektivmarke handelt;
+
 d.18 einem Nachweis über die Löschung der internationalen Registrierung und
 der Schutzausdehnung auf die Schweiz. Wird die Priorität der gelöschten
 internationalen Registrierung beansprucht, so ist kein weiterer Prioritätsbeleg erforderlich.
@@ -232,13 +232,16 @@ Art. 1019
 
 Wiedergabe der Marke
 
-1 Die Marke muss grafisch darstellbar sein.
+1 Die Marke muss grafisch darstellbar sein. Das Institut kann für besondere Marken-
+
+typen weitere Arten der Darstellung zulassen.20
 2 Wird für die Marke eine farbige Ausführung beansprucht, so ist die entsprechende
 
 Farbe oder Farbkombination anzugeben. Das Institut kann zusätzlich verlangen, dass
 farbige Wiedergaben der Marke eingereicht werden.
-3 Handelt es sich um einen besonderen Markentyp, beispielsweise ein dreidimensionales Zeichen, so muss dies im Eintragungsgesuch vermerkt werden.
+3 Handelt es sich um einen besonderen Markentyp, beispielsweise ein dreidimensio-
 
+nales Zeichen, so muss dies im Eintragungsgesuch vermerkt werden.
 Art. 11
 
 Waren- und Dienstleistungsverzeichnis
@@ -246,13 +249,12 @@ Waren- und Dienstleistungsverzeichnis
 1 Die Waren und Dienstleistungen, für welche die Marke beansprucht wird, sind prä-
 
 zise zu bezeichnen.
-2 Die Waren und Dienstleistungen
+2 Die Waren und Dienstleistungen sind in Gruppen zusammenzufassen, die den
 
-sind in Gruppen zusammenzufassen, die den
-internationalen Klassen nach dem Abkommen von Nizza vom 15. Juni 195720 über
+internationalen Klassen nach dem Abkommen von Nizza vom 15. Juni 195721 über
 die internationale Klassifikation von Waren und Dienstleistungen entsprechen. Den
 Gruppen ist die Nummer der Klasse dieser Klassifikation voranzustellen, und jede
-Gruppe ist in der Reihenfolge der Klassen dieser Klassifikation anzuordnen.21
+Gruppe ist in der Reihenfolge der Klassen dieser Klassifikation anzuordnen.22
 Art. 12
 
 Priorität nach der Pariser Verbandsübereinkunft
@@ -260,7 +262,29 @@ Priorität nach der Pariser Verbandsübereinkunft
 1 Die
 
 Erklärung für die Priorität nach der Pariser Verbandsübereinkunft vom
-20. März 188322 zum Schutz des gewerblichen Eigentums umfasst folgende Angaben:
+20. März 188323 zum Schutz des gewerblichen Eigentums umfasst folgende Angaben:
+
+18
+19
+20
+21
+22
+23
+
+4
+
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1119).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5019).
+SR 0.232.112.7/.9
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+SR 0.232.01/.04
+
+Markenschutzverordnung
+
 a.
 
 das Datum der Ersthinterlegung;
@@ -269,35 +293,16 @@ b.
 
 das Land, in dem oder für das diese Hinterlegung erfolgt ist.
 
+232.111
+
 2 Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Behörde über
 
 die Ersthinterlegung, mit der Angabe der Hinterlegungs- oder Eintragungsnummer
 der Marke.
 3 Das Institut führt ein Verzeichnis derjenigen Staaten, die der Schweiz Gegenrecht
+
 nach Artikel 7 Absatz 2 MSchG halten.
-
-18
-19
-20
-21
-22
-
-4
-
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-SR 0.232.112.7/.9
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-SR 0.232.01/.04
-
-Markenschutzverordnung
-
 Art. 13
-
-232.111
 
 Ausstellungspriorität
 
@@ -342,8 +347,15 @@ formalen Erfordernissen nicht entspricht, so setzt das Institut dem Hinterleger 
 Frist zur Behebung des Mangels an.
 2 Wird der Mangel nicht fristgerecht behoben, so wird das Eintragungsgesuch ganz
 
-oder teilweise zurückgewiesen. Das Institut kann ausnahmsweise weitere Fristen ansetzen.
+oder teilweise zurückgewiesen. Das Institut kann ausnahmsweise weitere Fristen
+ansetzen.
+
+5
+
+232.111
 Art. 17
+
+Gewerblicher Rechtsschutz
 
 Materielle Prüfung
 
@@ -356,14 +368,7 @@ MSchG vor, so setzt das Institut dem Hinterleger eine Frist zur Behebung des Man
 
 oder teilweise zurückgewiesen. Das Institut kann ausnahmsweise weitere Fristen
 ansetzen.
-
-5
-
-232.111
-
-Art. 17a23
-
-Gewerblicher Rechtsschutz
+Art. 17a24
 
 Weiterbehandlung bei Fristversäumnis
 
@@ -373,41 +378,31 @@ Art. 18
 
 Hinterlegungs- und Zuschlagsgebühr
 
-1 Der Hinterleger hat innerhalb einer vom Institut angesetzten Frist die Hinterle-
+1 Der
 
-gungsgebühr zu bezahlen.24
+Hinterleger hat innerhalb einer vom Institut angesetzten Frist die Hinterlegungsgebühr zu bezahlen.25
 2 Umfasst das Waren- oder Dienstleistungsverzeichnis der hinterlegten Marke mehr
 
 als zwei Klassen, so hat der Hinterleger für jede weitere Klasse eine Zuschlagsgebühr (Klassengebühr) zu entrichten. Das Institut bestimmt die Anzahl der gebührenpflichtigen Klassen nach der Klasseneinteilung des Abkommens von Nizza vom
-15. Juni 195725 über die internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Fabrik- oder Handelsmarken (Nizzaer Klassifikationsabkommen).
+15. Juni 195726 über die internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Fabrik- oder Handelsmarken (Nizzaer Klassifikationsabkommen).
 3 Die Klassengebühr ist innerhalb einer vom Institut angesetzten Frist zu bezahlen.
 
-Sie wird zurückerstattet, wenn keine Eintragung erfolgt.26
-Art. 18a27
+Sie wird zurückerstattet, wenn keine Eintragung erfolgt.27
+Art. 18a28
 
 Beschleunigung der Prüfung
 
 1 Der Hinterleger kann die beschleunigte Durchführung der Prüfung beantragen.
 2 Der Antrag gilt erst dann als gestellt, wenn zusätzlich zur Hinterlegungsgebühr die
-Gebühr für die beschleunigte Durchführung der Prüfung bezahlt ist.28
 
-Art. 19
+Gebühr für die beschleunigte Durchführung der Prüfung bezahlt ist.29
 
-Eintragung und Veröffentlichung
-
-1 Liegen keine Zurückweisungsgründe vor, so trägt das Institut die Marke im Mar-
-
-kenregister ein und veröffentlicht die Eintragung.
-2 Es stellt dem Markeninhaber eine Eintragungsurkunde aus, welche die im Register
-
-eingetragenen Angaben enthält.
-
-23
 24
 25
 26
 27
 28
+29
 
 6
 
@@ -425,7 +420,18 @@ Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
 
 Markenschutzverordnung
 
+Art. 19
+
 232.111
+
+Eintragung und Veröffentlichung
+
+1 Liegen keine Zurückweisungsgründe vor, so trägt das Institut die Marke im Mar-
+
+kenregister ein und veröffentlicht die Eintragung.
+2 Es stellt dem Markeninhaber eine Eintragungsurkunde aus, welche die im Register
+
+eingetragenen Angaben enthält.
 
 2. Abschnitt: Widerspruchsverfahren
 Art. 20
@@ -462,14 +468,14 @@ Vertretung der Parteien
 1 Muss
 
 der Widersprechende nach Artikel 42 Absatz 1 MSchG einen Vertreter
-bestellen, so hat er innerhalb der Widerspruchsfrist oder einer vom Institut angesetzten Nachfrist den Namen und die Adresse des Vertreters anzugeben und eine
-Vollmacht einzureichen. Kommt er dieser Verpflichtung nicht nach, so wird auf den
-Widerspruch nicht eingetreten.29
+bestellen, so hat er innerhalb der Widerspruchsfrist oder einer vom Institut angesetzten Nachfrist den Namen und die Adresse des Vertreters anzugeben und eine Vollmacht einzureichen. Kommt er dieser Verpflichtung nicht nach, so wird auf den
+Widerspruch nicht eingetreten.30
+
 2 Muss der Widerspruchsgegner einen Vertreter bestellen, so hat er innerhalb einer
+
 vom Institut angesetzten Frist den Namen und die Adresse des Vertreters anzugeben
 und eine Vollmacht einzureichen. Kommt er dieser Verpflichtung nicht nach, so
 wird er vom Verfahren ausgeschlossen.
-
 Art. 22
 
 Schriftenwechsel
@@ -480,6 +486,18 @@ Institut bringt einen nicht offensichtlich unzulässigen Widerspruch dem
 Widerspruchsgegner zur Kenntnis und setzt ihm eine Frist zur Stellungnahme an.
 
 2 Die Stellungnahme des Widerspruchsgegners ist in zwei Exemplaren einzureichen.
+
+30
+
+Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+
+7
+
+232.111
+
+Gewerblicher Rechtsschutz
+
 3 Der Widerspruchsgegner muss in seiner ersten Stellungnahme gegebenenfalls den
 
 Nichtgebrauch der Marke des Widersprechenden nach Artikel 12 Absatz 1 MSchG
@@ -494,60 +512,42 @@ Mehrere Widersprüche, Aussetzung des Entscheids
 
 so bringt das Institut die Widersprüche allen Widersprechenden zur Kenntnis. Es
 kann die Behandlung der Widersprüche in einem Verfahren vereinigen.
-29
+2 Hält das Institut es für zweckmässig, so kann es zuerst einen von mehreren Wider-
 
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-
-7
-
-232.111
-
-Gewerblicher Rechtsschutz
-
-2 Hält das Institut es für zweckmässig, so kann es zuerst einen von mehreren Widersprüchen prüfen und darüber entscheiden und die Behandlung der übrigen Widersprüche aussetzen.
+sprüchen prüfen und darüber entscheiden und die Behandlung der übrigen Widersprüche aussetzen.
 3 Stützt sich der Widerspruch auf eine Markenhinterlegung, so kann das Institut den
-Entscheid über den Widerspruch aussetzen, bis die Marke eingetragen ist.
 
+Entscheid über den Widerspruch aussetzen, bis die Marke eingetragen ist.
 Art. 24
 
-Parteientschädigung und Widerspruchsgebühr30
+Parteientschädigung und Widerspruchsgebühr31
 
 1 Für die Bemessung von Parteientschädigungen, die das Institut zuspricht, ist Arti-
 
-kel 8 der Verordnung vom 10. September 196931 über Kosten und Entschädigungen
+kel 8 der Verordnung vom 10. September 196932 über Kosten und Entschädigungen
 im Verwaltungsverfahren sinngemäss anwendbar.
 2 Beantragt der Widerspruchsgegner innerhalb der Frist von Artikel 22 Absatz 1 die
-Löschung der angefochtenen Markeneintragung, so wird die Hälfte der Widerspruchsgebühr zurückerstattet.32
+
+Löschung der angefochtenen Markeneintragung, so wird die Hälfte der Widerspruchsgebühr zurückerstattet.33
 
 3. Abschnitt: Verlängerung der Markeneintragung
-Art. 2533
+Art. 2534
 Mitteilung über den Ablauf der Gültigkeitsdauer
 Das Institut kann den im Register eingetragenen Inhaber oder dessen Vertreter sechs
 Monate vor Ablauf der Gültigkeitsdauer der Eintragung an das Datum des Ablaufs
 erinnern. Das Institut kann auch Mitteilungen ins Ausland versenden.
 Art. 26
 
-Verfahren34
+Verfahren35
 
 1 Der Antrag auf Verlängerung der Markeneintragung kann frühestens zwölf Monate
 
-vor Ablauf der Gültigkeitsdauer gestellt werden.35
-2 Die Verlängerung wird mit dem Ablauf der vorangegangenen Gültigkeitsdauer
-
-wirksam.
-3 Das Institut bescheinigt dem Markeninhaber die Verlängerung der Eintragung.
-4 Für die Verlängerung ist die Verlängerungsgebühr sowie gegebenenfalls eine Klas-
-
-sengebühr (Art. 18 Abs. 2) zu bezahlen.36
-
-30
+vor Ablauf der Gültigkeitsdauer gestellt werden.36
 31
 32
 33
 34
 35
-36
 
 8
 
@@ -560,19 +560,22 @@ Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
 (AS 2002 1119).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
 (AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158).
 
 Markenschutzverordnung
 
 232.111
 
+2 Die Verlängerung wird mit dem Ablauf der vorangegangenen Gültigkeitsdauer
+
+wirksam.
+3 Das Institut bescheinigt dem Markeninhaber die Verlängerung der Eintragung.
+4 Für die Verlängerung ist die Verlängerungsgebühr sowie gegebenenfalls eine Klas-
+
+sengebühr (Art. 18 Abs. 2) zu bezahlen.37
 5 Wird der Verlängerungsantrag nach Ablauf der Gültigkeitsdauer eingereicht, so ist
 
-eine zusätzliche Gebühr zu entrichten.37
-Art. 2738
+eine zusätzliche Gebühr zu entrichten.38
+Art. 2739
 
 Rückerstattung der Klassengebühr und der Verlängerungsgebühr
 
@@ -619,9 +622,25 @@ Lizenz
 1 Der Antrag auf Eintragung der Lizenz ist vom Markeninhaber oder vom Lizenz-
 
 nehmer zu stellen und umfasst:
-
+36
 37
 38
+39
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1119).
+Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5158).
+Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5158).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1119).
+
+9
+
+232.111
+
+Gewerblicher Rechtsschutz
 
 a.
 
@@ -642,20 +661,9 @@ d.
 bei einer teilweisen Lizenz die Angabe der Waren und Dienstleistungen oder
 des Gebiets, für welche die Lizenz erteilt wird.
 
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-
-9
-
-232.111
-
-Gewerblicher Rechtsschutz
-
 2 Für die Eintragung einer Unterlizenz gilt Absatz 1. Ausserdem muss nachgewiesen
-werden, dass der Lizenznehmer zur Erteilung von Unterlizenzen berechtigt ist.
 
+werden, dass der Lizenznehmer zur Erteilung von Unterlizenzen berechtigt ist.
 Art. 30
 
 Sonstige Änderungen der Markeneintragung
@@ -685,36 +693,43 @@ Art. 32
 
 Berichtigungen
 
-1 Fehlerhafte Eintragungen werden auf Antrag des Markeninhabers
-
-unverzüglich
+1 Fehlerhafte Eintragungen werden auf Antrag des Markeninhabers unverzüglich
 
 berichtigt.
 2 Beruht der Fehler auf einem Versehen des Institutes, so erfolgt die Berichtigung
-von Amtes wegen.
 
-Art. 3339
+von Amtes wegen.
+Art. 3340
 
 Antrag und Gebühren
 
-1 Der Antrag auf Änderung oder Berichtigung der Markeneintragung ist schriftlich
+1 ...41
+2 Der Antrag auf Änderung oder Berichtigung der Markeneintragung ist gebühren-
 
-zu stellen.
-2 Er ist gebührenpflichtig.
-3 Wird
+pflichtig.42
+3 Wird für dieselbe Marke gleichzeitig die Eintragung mehrerer Änderungen bean-
 
-für dieselbe Marke gleichzeitig die Eintragung mehrerer Änderungen
-beantragt, so ist nur die einfache Gebühr zu entrichten.
+tragt, so ist nur die einfache Gebühr zu entrichten.
+40
+41
+42
+
+10
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1119).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5019).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5019).
+
+Markenschutzverordnung
+
 Art. 34
+
+232.111
 
 Gebührenfreie Änderungen
 
 Folgende Änderungen sind gebührenfrei:
-
-39
-
-10
-
 a.
 
 die Eintragung der erstmaligen Bestellung eines Vertreters und die Löschung
@@ -734,20 +749,10 @@ d.
 
 Berichtigungen, wenn der Fehler auf einem Versehen des Institutes beruht.
 
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-
-Markenschutzverordnung
-
-232.111
-
 5. Abschnitt: Löschung der Markeneintragung
-Art. 3540
-1 Der Antrag auf Löschung der Markeneintragung ist schriftlich zu stellen.
-2 Die
-
-vollständige Löschung ist gebührenfrei. Für eine Teillöschung erhebt das
-Institut eine Gebühr.
+Art. 3543
+1 Die vollständige Löschung der Markeneintragung ist gebührenfrei.
+2 Für eine Teillöschung erhebt das Institut eine Gebühr.
 
 3. Kapitel: Aktenheft und Markenregister
 1. Abschnitt: Das Aktenheft
@@ -759,15 +764,30 @@ Inhalt
 
 Aktenheft, aus dem der Verlauf des Eintragungsverfahrens und eines allfälligen
 Widerspruchsverfahrens, die Verlängerung und die Löschung der Eintragung, die
-Tatsache einer allfälligen internationalen Registrierung, Änderungen im Markenrecht sowie sonstige Änderungen der Markeneintragung ersichtlich sind.41
+Tatsache einer allfälligen internationalen Registrierung, Änderungen im Markenrecht sowie sonstige Änderungen der Markeneintragung ersichtlich sind.44
 2 Das Reglement einer Garantie- oder Kollektivmarke ist ebenfalls Bestandteil des
 Aktenhefts.
 3 Beweisurkunden, die Fabrikations- oder Geschäftsgeheimnisse offenbaren, werden
 
 auf Antrag oder von Amtes wegen ausgesondert. Die Aussonderung wird im Aktenheft vermerkt.
-4 Das Aktenheft kann in elektronischer Form geführt werden.42
+4 ...45
 
+43
+44
+45
+
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5019).
+Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
+der V vom 3. Dez. 2004 (AS 2004 5019).
+
+11
+
+232.111
 Art. 37
+
+Gewerblicher Rechtsschutz
 
 Akteneinsicht
 
@@ -787,31 +807,17 @@ c.
 andere Personen, mit ausdrücklicher Zustimmung des Hinterlegers oder seines Vertreters.
 
 2 Die in Absatz 1 genannten Personen dürfen auch in die Akten zurückgezogener
+
 oder zurückgewiesener Eintragungsgesuche Einsicht nehmen.
+3 Nach der Eintragung der Marke kann jede Person Einsicht in das Aktenheft neh-
 
-40
-41
-42
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-
-11
-
-232.111
-
-Gewerblicher Rechtsschutz
-
-3 Nach der Eintragung der Marke kann jede Person Einsicht in das Aktenheft nehmen.
+men.
 4 Über die Einsicht in ausgesonderte Beweisurkunden (Art. 36 Abs. 3) entscheidet
+
 das Institut nach Anhörung des Hinterlegers oder des Inhabers der Marke.
 5 Auf Antrag und gegen Kostenersatz wird die Einsichtnahme durch Abgabe von
-Kopien gewährt.
 
+Kopien gewährt.
 Art. 38
 
 Auskünfte über Eintragungsgesuche
@@ -834,7 +840,18 @@ Original oder in Kopie noch während fünf Jahren nach der Löschung.
 che sowie vollständig widerrufener Eintragungen (Art. 33 MSchG) im Original oder
 in Kopie noch während fünf Jahren nach der Zurückziehung, der Zurückweisung
 oder dem Widerruf, mindestens aber während zehn Jahren nach der Hinterlegung.
-3 Die Aktenaufbewahrung kann in elektronischer Form erfolgen.43
+3 ...46
+
+46
+
+12
+
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
+der V vom 3. Dez. 2004 (AS 2004 5019).
+
+Markenschutzverordnung
+
+232.111
 
 2. Abschnitt: Das Markenregister
 Art. 40
@@ -842,11 +859,6 @@ Art. 40
 Registerinhalt
 
 1 Die Eintragung der Marke im Markenregister enthält:
-
-43
-44
-
-12
 
 a.
 
@@ -872,31 +884,29 @@ f.
 
 die Waren und Dienstleistungen, für welche die Marke beansprucht wird, in
 der Reihenfolge und mit der Angabe der Klassen nach der Klasseneinteilung
-des Nizzaer Klassifikationsabkommens44;
+des Nizzaer Klassifikationsabkommens47;
 
 g.
 
 das Datum der Veröffentlichung der Eintragung.
 
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-SR 0.232.112.7/.9
+h.48
 
-Markenschutzverordnung
-
-232.111
-
-h.45 Angaben über die Ersetzung einer früheren nationalen Eintragung durch eine
+Angaben über die Ersetzung einer früheren nationalen Eintragung durch eine
 internationale Registrierung;
-i.46 das Datum der Eintragung;
-k.47 die Nummer des Eintragungsgesuchs.
+
+i.49 das Datum der Eintragung;
+k.50 die Nummer des Eintragungsgesuchs.
 2 Die Eintragung wird gegebenenfalls ergänzt mit:
 
 a.
 
 der Angabe der beanspruchten Farbe oder Farbkombination;
 
-b.48 dem Vermerk «Dreidimensionale Marke» oder einer anderen Angabe, welche den besonderen Typ der Marke präzisiert;
+b.51
+
+dem Vermerk «Dreidimensionale Marke» oder einer anderen Angabe, welche den besonderen Typ der Marke präzisiert;
+
 c.
 
 dem Vermerk «Durchgesetzte Marke»;
@@ -912,10 +922,34 @@ Angaben über die Inanspruchnahme einer Priorität nach den Artikeln 7 und
 
 f.
 
-...49
+...52
 
 3 Ferner werden im Markenregister, jeweils mit dem Datum der Veröffentlichung,
+
 eingetragen:
+47
+48
+49
+50
+51
+52
+
+SR 0.232.112.7/.9
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
+(AS 2002 1119).
+Aufgehoben durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865).
+
+13
+
+232.111
+
+Gewerblicher Rechtsschutz
 
 a.
 
@@ -960,37 +994,7 @@ der Hinweis auf eine Änderung des Markenreglements.
 
 4 Das Institut kann weitere Angaben von öffentlichem Interesse eintragen.
 
-45
-46
-47
-48
-49
-
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Aufgehoben durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865).
-
-13
-
-232.111
-
-Art. 40a50
-
-Gewerblicher Rechtsschutz
-
-Elektronisches Markenregister
-
-1 Das Institut kann ein elektronisches Markenregister führen.
-2 Das
-
-Institut kann seine Datenbestände gegen Bezahlung Dritten zugänglich
-machen.
+Art. 40a53
 Art. 41
 
 Einsichtnahme; Registerauszüge
@@ -1001,14 +1005,14 @@ nahme offen.
 2 Gegen Zahlung einer Gebühr erteilt das Institut Auskünfte über den Inhalt des
 
 Markenregisters und erstellt Auszüge aus dem Register.
-Art. 41a51
+Art. 41a54
 
 Prioritätsbeleg für schweizerische Ersthinterlegungen
 
 Das Institut erstellt einen Prioritätsbeleg, sofern ein entsprechender Antrag vorliegt
 und die dafür in Rechnung gestellte Gebühr gezahlt worden ist.
 
-4. Kapitel: Veröffentlichungen des Amtes
+4. Kapitel: Veröffentlichungen des Instituts55
 Art. 42
 
 Gegenstand der Veröffentlichung
@@ -1016,8 +1020,23 @@ Gegenstand der Veröffentlichung
 Das Institut veröffentlicht:
 a.
 
+53
+54
+55
+
+14
+
 die Eintragung der Marken, mit den Angaben nach Artikel 40 Absatz 1
 Buchstaben a–f und Absatz 2 Buchstaben a–e;
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997(AS 1997 865). Aufgehoben durch Ziff. I
+der V vom 3. Dez. 2004 (AS 2004 5019).
+Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5158).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5019).
+
+Markenschutzverordnung
+
+232.111
 
 b.
 
@@ -1028,38 +1047,20 @@ c.
 die Angaben nach Artikel 40 Absatz 4, soweit deren Veröffentlichung
 zweckmässig erscheint.
 
-Art. 4352
+Art. 4356
 
-Publikationsorgan, Publikationsform und massgebliche
-Veröffentlichung
+Publikationsorgan
 
 1 Das Institut bestimmt das Publikationsorgan.
-2 Die Veröffentlichung kann auch in elektronischer Form erfolgen.
-3 Die elektronische Veröffentlichung ist nur dann massgebend, wenn die Daten ausschliesslich elektronisch veröffentlicht werden.
+2 Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich
 
-50
-51
-52
-
-14
-
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-
-Markenschutzverordnung
-
-232.111
-
-Art. 4453
+elektronisch veröffentlichten Daten.
+Art. 4457
 
 5. Kapitel: ...
-Art. 45–4654
+Art. 45–4658
 
-6. Kapitel: Internationale Markenregistrierung55
+6. Kapitel: Internationale Markenregistrierung59
 1. Abschnitt: Gesuch um internationale Registrierung
 Art. 47
 
@@ -1068,38 +1069,27 @@ Einreichung des Gesuchs
 1 Das Gesuch um internationale Registrierung einer Marke oder eines Eintragungs-
 
 gesuchs ist beim Institut einzureichen, wenn die Schweiz Ursprungsland im Sinne
-von Artikel 1 Absatz 3 des Madrider Abkommens vom 14. Juli 196756 über die
+von Artikel 1 Absatz 3 des Madrider Abkommens vom 14. Juli 196760 über die
 internationale Registrierung von Marken (Madrider Markenabkommen) oder im
-Sinne von Artikel 2 Absatz 1 des Protokolls vom 27. Juni 198957 zum Madrider
+Sinne von Artikel 2 Absatz 1 des Protokolls vom 27. Juni 198961 zum Madrider
 Abkommen über die internationale Registrierung von Marken (Madrider Protokoll)
-ist.58
+ist.62
 2 Für die Einreichung des Gesuchs muss das amtliche Formular oder ein vom Institut
 
 zugelassenes privates Formular verwendet werden.
 3 Das Institut legt die Sprache fest, in welcher die Waren und Dienstleistungen, für
-welche die Marke oder das Eintragungsgesuch beansprucht wird, anzugeben sind.59
-4 Die nationale Gebühr (Art. 45 Abs. 2 MSchG) ist nach Aufforderung durch das
 
-Institut zu bezahlen.60
-Art. 48
-
-Prüfung durch das Institut
-
-1 Wenn ein beim Institut eingereichtes Gesuch den formalen Erfordernissen, die es
-
-nach MSchG, dieser Verordnung oder der Ausführungsordnung vom 18. Januar
-199661 zum Madrider Markenabkommen und zum Madrider Protokoll erfüllen
-
-53
-54
-55
+welche die Marke oder das Eintragungsgesuch beansprucht wird, anzugeben sind.63
 56
 57
 58
 59
 60
 61
+62
+63
 
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5019).
 Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1119).
 Aufgehoben durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5158).
 Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
@@ -1110,9 +1100,6 @@ Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
 (AS 1997 865).
 Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
 (AS 1997 865).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-SR 0.232.112.21
 
 15
 
@@ -1120,8 +1107,19 @@ SR 0.232.112.21
 
 Gewerblicher Rechtsschutz
 
-muss, nicht entspricht oder wenn die vorgeschriebenen Gebühren nicht bezahlt sind,
-setzt das Institut dem Gesuchsteller eine Frist zur Behebung des Mangels an.62
+4 Die nationale Gebühr (Art. 45 Abs. 2 MSchG) ist nach Aufforderung durch das
+
+Institut zu bezahlen.64
+Art. 48
+
+Prüfung durch das Institut
+
+1 Wenn ein beim Institut eingereichtes Gesuch den formalen Erfordernissen, die es
+
+nach MSchG, dieser Verordnung oder der Ausführungsordnung vom 18. Januar
+199665 zum Madrider Markenabkommen und zum Madrider Protokoll erfüllen muss,
+nicht entspricht oder wenn die vorgeschriebenen Gebühren nicht bezahlt sind, setzt
+das Institut dem Gesuchsteller eine Frist zur Behebung des Mangels an.66
 2 Wird der Mangel nicht fristgerecht behoben, so wird das Gesuch zurückgewiesen.
 
 Das Institut kann ausnahmsweise weitere Fristen ansetzen.
@@ -1132,7 +1130,7 @@ Aktenheft
 1 Das Institut führt ein Aktenheft für jede international registrierte Marke, deren
 
 Ursprungsland die Schweiz ist.
-2 Das Aktenheft kann in elektronischer Form geführt werden.63
+2 ...67
 
 2. Abschnitt: Wirkung der internationalen Registrierung
 in der Schweiz
@@ -1147,9 +1145,31 @@ laufen, der dem Monat der Veröffentlichung in dem vom Internationalen Büro her
 2 Das Institut führt ein Aktenheft, aus dem der Verlauf des Widerspruchsverfahrens
 
 ersichtlich ist.
-3 Das Aktenheft kann in elektronischer Form geführt werden.64
+3 ...68
+
+64
+65
+66
+67
+68
+
+16
+
+Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+SR 0.232.112.21
+Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
+der V vom 3. Dez. 2004 (AS 2004 5019).
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
+der V vom 3. Dez. 2004 (AS 2004 5019).
+
+Markenschutzverordnung
 
 Art. 51
+
+232.111
 
 Aussetzung des Entscheides
 
@@ -1159,29 +1179,9 @@ einer vorläufigen Schutzverweigerung durch das Institut ist, so kann dieses den
 entschieden ist.
 2 Fällt die internationale Registrierung dahin und ist nach Artikel 46a MSchG eine
 Umwandlung in ein Eintragungsgesuch möglich, so kann das Institut den Entscheid
-über den Widerspruch bis zur Umwandlung aussetzen.65
-
-62
-63
-64
-65
-
-16
-
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-
-Markenschutzverordnung
+über den Widerspruch bis zur Umwandlung aussetzen.69
 
 Art. 52
-
-232.111
 
 Schutzverweigerung und Schutzentziehung
 
@@ -1204,9 +1204,9 @@ hungen durch das Institut.
 Art. 53
 1 Schweizerische Uhren und Uhrwerke im Sinne der Verordnung vom 23. Dezember
 
-197166 über die Benützung des Schweizer Namens für Uhren müssen mit dem
-Kennzeichen ihres Herstellers versehen sein. Bei Uhren ist das Kennzeichen auf
-dem Gehäuse oder auf dem Zifferblatt anzubringen.
+197170 über die Benützung des Schweizer Namens für Uhren müssen mit dem
+Kennzeichen ihres Herstellers versehen sein. Bei Uhren ist das Kennzeichen auf dem
+Gehäuse oder auf dem Zifferblatt anzubringen.
 2 Das Produzentenkennzeichen muss gut sichtbar und dauerhaft angebracht sein.
 
 Anstatt des Produzentenkennzeichens kann der Firmenname oder eine Marke des
@@ -1219,25 +1219,11 @@ zeichen zu und führt ein entsprechendes Register.
 
 tenkennzeichen.
 
-8. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 54
+69
+70
 
-Zollager
-
-Die Hilfeleistung der Zollverwaltung erstreckt sich auf die Ein- und Ausfuhr von
-widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren sowie
-auf die Lagerung solcher Waren in einem Zollager.
-Art. 55
-
-Antrag auf Hilfeleistung
-
-1 Der Berechtigte muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stel-
-
-len. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden,
-bei dem widerrechtlich gekennzeichnete Waren ein- oder ausgeführt werden sollen.
-
-66
-
+Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
+(AS 1997 865).
 SR 232.119
 
 17
@@ -1246,6 +1232,22 @@ SR 232.119
 
 Gewerblicher Rechtsschutz
 
+8. Kapitel: Hilfeleistung der Zollverwaltung
+Art. 54
+
+Zollager
+
+Die Hilfeleistung der Zollverwaltung erstreckt sich auf die Ein- und Ausfuhr von
+widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren
+sowie auf die Lagerung solcher Waren in einem Zollager.
+Art. 55
+
+Antrag auf Hilfeleistung
+
+1 Der Berechtigte muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stel-
+
+len. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden,
+bei dem widerrechtlich gekennzeichnete Waren ein- oder ausgeführt werden sollen.
 2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
@@ -1263,13 +1265,13 @@ zur Verfügung über die Ware Berechtigte kann an der Besichtigung teilnehmen.
 
 schon vor Ablauf der Frist nach Artikel 72 Absatz 2 beziehungsweise
 Absatz 2bis MSchG fest, dass der Antragsteller vorsorgliche Massnahmen nicht
-erwirken kann, so werden die Waren sogleich freigegeben.67
+erwirken kann, so werden die Waren sogleich freigegeben.71
 Art. 57
 
 Gebühren
 
 Die Gebühren für die Behandlung des Antrags auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Waren richten sich nach der Verordnung vom 22. August
-198468 über die Gebühren der Zollverwaltung.
+198472 über die Gebühren der Zollverwaltung.
 
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
@@ -1277,11 +1279,26 @@ Art. 58
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 24. April 192969 über den Schutz der Fabrik- und Handelsmarken (MSchV);
+71
+72
+73
+
+18
+
+die Verordnung vom 24. April 192973 über den Schutz der Fabrik- und Handelsmarken (MSchV);
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1783).
+SR 631.152.1
+[BS 2 856; AS 1951 905, 1959 2100, 1962 1060, 1968 601, 1972 2444, 1977 1989,
+1983 1478 Ziff. III 2, 1986 526]
+
+Markenschutzverordnung
 
 b.
 
-der Bundesratsbeschluss vom 4. November 196670 betreffend die Ausführung des Madrider Abkommens über die internationale Registrierung von
+232.111
+
+der Bundesratsbeschluss vom 4. November 196674 betreffend die Ausführung des Madrider Abkommens über die internationale Registrierung von
 Fabrik- und Handelsmarken.
 
 2. Abschnitt: Übergangsbestimmungen
@@ -1291,26 +1308,7 @@ Fristen
 
 Vom Institut angesetzte Fristen, die am Tag des Inkrafttretens dieser Verordnung
 laufen, bleiben unverändert.
-
-67
-68
-69
-70
-
-18
-
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1783).
-SR 631.152.1
-[BS 2 856; AS 1951 905, 1959 2100, 1962 1060, 1968 601, 1972 2444, 1977 1989,
-1983 1478 Ziff. III 2, 1986 526]
-[AS 1966 1413, 1973 1839, 1977 1992]
-
-Markenschutzverordnung
-
 Art. 60
-
-232.111
 
 Gebrauchspriorität
 
@@ -1327,6 +1325,10 @@ veröffentlicht.
 3. Abschnitt: Inkrafttreten
 Art. 61
 Diese Verordnung tritt am 1. April 1993 in Kraft.
+
+74
+
+[AS 1966 1413, 1973 1839, 1977 1992]
 
 19
 

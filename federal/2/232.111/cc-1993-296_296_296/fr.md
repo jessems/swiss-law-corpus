@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordonnance du 23 décembre 1992 sur la protection des marques et des indications de provenance (OPM)"
 short: "OPM"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20020701-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sur la protection des marques
 232.111
 
 (OPM)
-du 23 décembre 1992 (Etat le 28 mai 2002)
+du 23 décembre 1992 (Etat le 21 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 38, al. 2 et 3, 39, al. 3, 51 et 73 de la loi fédérale
-du 28 août 19921 sur la protection des marques et des indications de provenance
-(loi sur la protection des marques, LPM);
-vu l’art. 13 de la loi fédérale du 24 mars 19952 sur le statut et les tâches
-de l’Institut fédéral de la Propriété intellectuelle (LIPI),3
+du 28 août 1992 sur la protection des marques et des indications de provenance
+(loi sur la protection des marques, LPM)1,
+vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches
+de l’Institut fédéral de la Propriété intellectuelle (LIPI)2,3
 arrête:
 
 Chapitre 1
@@ -38,23 +38,17 @@ Compétence
 
 nistratifs découlant de la LPM et de la présente ordonnance.4
 2 Les art. 70 à 72 LPM et les art. 54 à 57 de la présente ordonnance sont du ressort
-de l’Administration fédérale des douanes.
 
+de l’Administration fédérale des douanes.
 Art. 25
 
 Calcul des délais
 
 Lorsqu’un délai se calcule en mois ou en années, il prend fin le jour du dernier mois
-dont la date correspond au jour à partir duquel il a commencé à courir. S’il n’y a
-pas, dans le dernier mois, de jour correspondant, le délai prend fin le dernier jour
-dudit mois.
-Art. 3
+dont la date correspond au jour à partir duquel il a commencé à courir. S’il n’y a pas,
+dans le dernier mois, de jour correspondant, le délai prend fin le dernier jour dudit
+mois.
 
-Langue
-
-1 Les écrits adressés à l’Institut6 doivent être rédigés dans une langue officielle
-
-suisse. L’art. 47, al. 3, est réservé.
 RO 1993 296
 1
 RS 232.11
@@ -69,22 +63,24 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1e
 5
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
 (RO 2002 1119).
-6
-Nouvelle expression selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5158). Il a été tenu compte de cette modification dans tout le
-présent texte.
 
 1
 
 232.111
+Art. 3
 
 Propriété industrielle
 
+Langue
+
+1 Les écrits adressés à l’Institut6 doivent être rédigés dans une langue officielle
+
+suisse. L’art. 47, al. 3, est réservé.
 2 L’Institut peut exiger que les documents remis à titre de preuve qui ne sont pas
+
 rédigés dans une langue officielle soient traduits et que l’exactitude de la traduction
 soit attestée; l’art. 14, al. 3, est réservé. Lorsque, malgré l’injonction, la traduction
 ou l’attestation n’est pas produite, le document n’est pas pris en considération.
-
 Art. 47
 
 Représentation d’une pluralité de déposants ou de titulaires
@@ -93,8 +89,9 @@ Représentation d’une pluralité de déposants ou de titulaires
 
 sur une marque, l’Institut les invite à désigner un mandataire commun pour les
 représenter devant lui.
-2 Aussi longtemps qu’ils n’ont pas désigné de mandataire, les codéposants ou cotitulaires doivent agir en commun devant l’Institut.
+2 Aussi longtemps qu’ils n’ont pas désigné de mandataire, les codéposants ou cotitu-
 
+laires doivent agir en commun devant l’Institut.
 Art. 58
 
 Procuration
@@ -107,16 +104,20 @@ Signature
 
 1 Les documents doivent être signés.
 2 Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été
+
 présenté est reconnue à condition qu’un document au contenu identique et signé soit
 fourni dans le délai d’un mois suivant l’injonction de l’Institut.
-3 Il n’est pas obligatoire de signer la demande d’enregistrement. L’Institut peut désigner d’autres documents qui ne doivent pas obligatoirement être signés.
+3 Il n’est pas obligatoire de signer la demande d’enregistrement. L’Institut peut dési-
 
+gner d’autres documents qui ne doivent pas obligatoirement être signés.
 Art. 710
 
 Taxes
 
-L’ordonnance du 25 octobre 199511 sur les taxes de l’Institut fédéral de la Propriété
-intellectuelle s’applique aux taxes prévues par la loi ou par la présente ordonnance.
+L’ordonnance du 25 octobre 1995 sur les taxes de l’Institut fédéral de la Propriété
+intellectuelle11 s’applique aux taxes prévues par la loi ou par la présente ordonnance.
+
+6
 
 7
 8
@@ -126,6 +127,9 @@ intellectuelle s’applique aux taxes prévues par la loi ou par la présente or
 
 2
 
+Nouvelle expression selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 5158). Il a été tenu compte de cette modification dans tout le
+présent texte.
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
 (RO 2002 1119).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
@@ -159,7 +163,7 @@ Dépôt
 
 1 Le dépôt doit être présenté au moyen du formulaire officiel, au moyen d’un formu-
 
-laire agréé par l’Institut ou au moyen d’un formulaire conforme au règlement d’exécution relatif au Traité du 27 octobre 199414 sur le droit des marques.15
+laire agréé par l’Institut ou au moyen d’un formulaire conforme au règlement d’exécution relatif au Traité du 27 octobre 1994 sur le droit des marques14.15
 2 L’Institut délivre un certificat de dépôt au déposant.
 
 Art. 8a16
@@ -224,7 +228,6 @@ Abrogée par le ch. I de l’O du 8 mars 2002 (RO 2002 1119).
 3
 
 232.111
-
 c.
 
 Propriété industrielle
@@ -237,7 +240,9 @@ Art. 1019
 
 Reproduction de la marque
 
-1 La marque doit pouvoir être représentée graphiquement.
+1 La marque doit pouvoir être représentée graphiquement. L’Institut peut autoriser
+
+d’autres modes de représentation pour des formes de marques particulières.20
 2 Lorsqu’une représentation en couleur de la marque est revendiquée, la couleur ou
 
 la combinaison de couleurs doit être indiquée. L’Institut peut en outre exiger la
@@ -254,15 +259,25 @@ Liste des produits et des services
 quée doivent être désignés en termes précis.
 2 Les produits et les services doivent être répartis dans des groupes qui correspon-
 
-dent aux classes internationales selon l’Arrangement de Nice du 15 juin 195720 concernant la classification internationale des produits et des services auxquels s’appliquent les marques de fabrique ou de commerce. Le numéro de la classe doit précéder
-les groupes et chaque groupe doit être rangé dans l’ordre des classes de cette classification.21
+dent aux classes internationales selon l’Arrangement de Nice du 15 juin 1957 concernant la classification internationale des produits et des services auxquels s’appliquent les marques de fabrique ou de commerce21. Le numéro de la classe doit précéder les groupes et chaque groupe doit être rangé dans l’ordre des classes de cette
+classification.22
 Art. 12
 
 Priorité au sens de la Convention de Paris
 
-1 La déclaration de priorité au sens de la Convention de Paris du 20 mars 188322
+1 La déclaration de priorité au sens de la Convention de Paris du 20 mars 1883 pour
 
-pour la protection de la propriété industrielle comprend les indications suivantes:
+la protection de la propriété industrielle23 comprend les indications suivantes:
+
+18
+19
+20
+21
+22
+23
+
+4
+
 a.
 
 la date du premier dépôt;
@@ -271,24 +286,11 @@ b.
 
 le pays dans lequel ou pour lequel ce dépôt a été effectué.
 
-2 Le document de priorité, délivré par les autorités compétentes, atteste le premier
-dépôt et indique le numéro de dépôt ou le numéro d’enregistrement.
-3 L’Institut tient une liste des Etats qui accordent la réciprocité à la Suisse au sens de
-
-l’art. 7, al. 2, LPM.
-
-18
-19
-20
-21
-22
-
-4
-
 Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
 (RO 1997 865).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
 (RO 2002 1119).
+Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004 (RO 2004 5019).
 RS 0.232.112.7/.9
 Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
 (RO 1997 865).
@@ -296,9 +298,15 @@ RS 0.232.01/.04
 
 Protection des marques – O
 
-Art. 13
-
 232.111
+
+2 Le document de priorité, délivré par les autorités compétentes, atteste le premier
+
+dépôt et indique le numéro de dépôt ou le numéro d’enregistrement.
+3 L’Institut tient une liste des Etats qui accordent la réciprocité à la Suisse au sens de
+
+l’art. 7, al. 2, LPM.
+Art. 13
 
 Priorité découlant d’une exposition
 
@@ -353,37 +361,32 @@ impartit un délai au déposant pour corriger le défaut.
 2 Lorsque le défaut n’est pas corrigé dans le délai fixé par l’Institut, la demande
 
 d’enregistrement est rejetée totalement ou partiellement. L’Institut peut exceptionnellement impartir des délais supplémentaires.
-Art. 17a23
-
-Poursuite de la procédure
-
-En cas de requête en poursuite de la procédure d’une demande rejetée pour inobservation d’un délai (art. 41 LPM), une taxe de poursuite de la procédure est due.
-
-23
-
-Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5158).
 
 5
 
 232.111
-
-Art. 18
+Art. 17a24
 
 Propriété industrielle
 
+Poursuite de la procédure
+
+En cas de requête en poursuite de la procédure d’une demande rejetée pour inobservation d’un délai (art. 41 LPM), une taxe de poursuite de la procédure est due.
+Art. 18
+
 Taxe de dépôt et taxe supplémentaire
 
-1 Le déposant doit payer la taxe de dépôt dans un délai fixé par l’Institut.24
-2 Lorsque la liste des produits et services concernant la marque déposée contient
-plus de deux classes, le déposant doit s’acquitter d’une taxe supplémentaire (taxe de
+1 Le déposant doit payer la taxe de dépôt dans un délai fixé par l’Institut.25
+2 Lorsque la liste des produits et services concernant la marque déposée contient plus
+de deux classes, le déposant doit s’acquitter d’une taxe supplémentaire (taxe de
 classe) pour chaque classe en plus. L’Institut détermine le nombre de classes sujettes
-à taxation selon l’Arrangement de Nice du 15 juin 195725 concernant la classification internationale des produits et des services auxquels s’appliquent les marques de
-fabrique ou de commerce (classification de Nice).
+à taxation selon l’Arrangement de Nice du 15 juin 1957 concernant la classification
+internationale des produits et des services auxquels s’appliquent les marques de
+fabrique ou de commerce (classification de Nice)26.
 3 Le déposant doit payer la taxe de classe dans un délai fixé par l’Institut. Cette
-somme lui est restituée lorsque la demande n’aboutit pas à un enregistrement.26
 
-Art. 18a27
+somme lui est restituée lorsque la demande n’aboutit pas à un enregistrement.27
+Art. 18a28
 
 Procédure accélérée
 
@@ -391,8 +394,8 @@ Procédure accélérée
 
 lérée.
 2 La demande n’est réputée présentée que lorsque la taxe pour procédure d’examen
-accélérée et la taxe de dépôt ont été payées.28
 
+accélérée et la taxe de dépôt ont été payées.29
 Art. 19
 
 Enregistrement et publication
@@ -404,33 +407,17 @@ l’enregistrement.
 
 indications portées au registre.
 
-Section 2
-
-Procédure d’opposition
-
-Art. 20
-
-Forme et contenu
-
-L’opposition doit être présentée en deux exemplaires et contenir:
-
 24
 25
 26
 27
 28
+29
 
 6
 
-a.
-
-le nom et le prénom ou la raison de commerce ainsi que l’adresse de l’opposant;
-
-b.
-
-le numéro de l’enregistrement ou le numéro du dépôt sur lequel se fonde
-l’opposition;
-
+Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5158).
 Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
 (RO 1997 865).
 RS 0.232.112.7/.9
@@ -443,7 +430,25 @@ Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er
 
 Protection des marques – O
 
+Section 2
+
+Procédure d’opposition
+
+Art. 20
+
+Forme et contenu
+
 232.111
+
+L’opposition doit être présentée en deux exemplaires et contenir:
+a.
+
+le nom et le prénom ou la raison de commerce ainsi que l’adresse de l’opposant;
+
+b.
+
+le numéro de l’enregistrement ou le numéro du dépôt sur lequel se fonde
+l’opposition;
 
 c.
 
@@ -465,10 +470,10 @@ Représentation des parties
 
 indiquera le nom et l’adresse de celui-ci et produira une procuration dans le délai
 d’opposition ou dans un délai fixé par l’Institut. Si l’opposant ne satisfait pas à ces
-obligations, il ne sera pas entré en matière sur l’opposition.29
+obligations, il ne sera pas entré en matière sur l’opposition.30
 2 Lorsque le défendeur doit instituer un mandataire, il indiquera le nom et l’adresse
-de celui-ci et produira une procuration dans le délai fixé par l’Institut. Si le défendeur ne satisfait pas à ces obligations, il est exclu de la procédure.
 
+de celui-ci et produira une procuration dans le délai fixé par l’Institut. Si le défendeur ne satisfait pas à ces obligations, il est exclu de la procédure.
 Art. 22
 
 Echanges de mémoires
@@ -486,32 +491,16 @@ Art. 23
 
 Pluralité d’oppositions; suspension de la procédure
 
-1 Lorsque plusieurs
+1 Lorsque
 
-oppositions sont introduites contre le même enregistrement,
+plusieurs oppositions sont introduites contre le même enregistrement,
 l’Institut donne connaissance des oppositions à tous les opposants. Il peut réunir les
 oppositions dans une seule procédure.
-2 Si l’Institut l’estime opportun, il peut tout d’abord traiter l’une des oppositions,
-statuer sur celle-ci et suspendre la procédure concernant les autres oppositions.
-3 Lorsque l’opposition repose sur un dépôt de marque, l’Institut peut suspendre la
-procédure d’opposition jusqu’à ce que la marque ait été enregistrée.
 
-Art. 24
-
-Dépens et taxe d’opposition30
-
-1 L’Institut fixe le montant des dépens qu’il octroie en vertu de l’art. 8 de l’ordon-
-
-nance du 10 septembre 196931 sur les frais et indemnités en procédure administrative.
-29
 30
-31
 
 Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
 (RO 1997 865).
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-RS 172.041.0
 
 7
 
@@ -519,60 +508,58 @@ RS 172.041.0
 
 Propriété industrielle
 
+2 Si l’Institut l’estime opportun, il peut tout d’abord traiter l’une des oppositions, sta-
+
+tuer sur celle-ci et suspendre la procédure concernant les autres oppositions.
+3 Lorsque l’opposition repose sur un dépôt de marque, l’Institut peut suspendre la
+
+procédure d’opposition jusqu’à ce que la marque ait été enregistrée.
+Art. 24
+
+Dépens et taxe d’opposition31
+
+1 L’Institut fixe le montant des dépens qu’il octroie en vertu de l’art. 8 de l’ordon-
+
+nance du 10 septembre 1969 sur les frais et indemnités en procédure administrative32.
 2 Si, dans le délai prévu à l’art. 22, al. 1, le défendeur conclut à la radiation de
 
-l’enregistrement attaqué, la moitié de la taxe d’opposition est restituée.32
+l’enregistrement attaqué, la moitié de la taxe d’opposition est restituée.33
 
 Section 3
 
 Prolongation de l’enregistrement
 
-Art. 2533
+Art. 2534
 Communication de l’échéance de l’enregistrement
-L’Institut peut rappeler au titulaire inscrit dans le registre ou à son mandataire la
-date de l’échéance de l’enregistrement six mois avant cette échéance. Il peut également envoyer des avis à l’étranger.
-Procédure34
-
+L’Institut peut rappeler au titulaire inscrit dans le registre ou à son mandataire la date
+de l’échéance de l’enregistrement six mois avant cette échéance. Il peut également
+envoyer des avis à l’étranger.
 Art. 26
 
-1 La demande de prolongation
+Procédure35
 
-peut être déposée au plus tôt douze mois avant
+1 La
 
-l’échéance de l’enregistrement.35
-2 La prolongation déploie ses effets à l’échéance de la période de protection précédente.
+demande de prolongation peut être déposée au plus tôt douze mois avant
+l’échéance de l’enregistrement.36
+
+2 La prolongation déploie ses effets à l’échéance de la période de protection précé-
+
+dente.
 3 L’Institut délivre une attestation de prolongation au titulaire.
-4 Pour la prolongation de l’enregistrement, la taxe de prolongation et, le cas échéant,
 
-une taxe de classe (art. 18, al. 2) sont dues.36
-5 Si la demande de prolongation est présentée après l’échéance de l’enregistrement,
-une surtaxe est due.37
-
-Art. 2738
-
-Restitution de la taxe de classe et de la classe de prolongation
-
-Lorsqu’une demande de prolongation est déposée mais que l’enregistrement n’est
-pas prolongé, l’Institut restitue:
-
+31
 32
 33
 34
 35
 36
-37
-38
 
 8
 
-a.
-
-la taxe de classe;
-
-b.
-
-la taxe de prolongation, après déduction d’une taxe pour travaux administratifs.
-
+Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
+(RO 1997 865).
+RS 172.041.0
 Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
 (RO 1997 865).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
@@ -581,14 +568,30 @@ Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er
 (RO 2002 1119).
 Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
 (RO 2002 1119).
-Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5158).
-Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5158).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
-(RO 2002 1119).
 
 Protection des marques – O
+
+232.111
+
+4 Pour la prolongation de l’enregistrement, la taxe de prolongation et, le cas échéant,
+
+une taxe de classe (art. 18, al. 2) sont dues.37
+5 Si la demande de prolongation est présentée après l’échéance de l’enregistrement,
+
+une surtaxe est due.38
+Art. 2739
+
+Restitution de la taxe de classe et de la classe de prolongation
+
+Lorsqu’une demande de prolongation est déposée mais que l’enregistrement n’est
+pas prolongé, l’Institut restitue:
+a.
+
+la taxe de classe;
+
+b.
+
+la taxe de prolongation, après déduction d’une taxe pour travaux administratifs.
 
 Section 4
 
@@ -598,11 +601,9 @@ Art. 28
 
 Transfert
 
-232.111
+1 La demande d’enregistrement du transfert doit être déposée par l’ancien titulaire ou
 
-1 La demande d’enregistrement du transfert doit être déposée par l’ancien titulaire
-
-ou par l’acquéreur et comprendre:
+par l’acquéreur et comprendre:
 a.
 
 la déclaration expresse de l’ancien titulaire ou un autre document attestant
@@ -616,8 +617,9 @@ c.
 
 en cas de cession partielle, l’indication des produits ou des services pour lesquels la marque a été transmise.
 
-2 En cas de cession partielle, la période de protection concernant la partie de l’enregistrement qui a été transmise prend fin en même temps que celle concernant la partie qui est restée enregistrée au nom de l’ancien titulaire.
+2 En cas de cession partielle, la période de protection concernant la partie de l’enre-
 
+gistrement qui a été transmise prend fin en même temps que celle concernant la partie qui est restée enregistrée au nom de l’ancien titulaire.
 Art. 29
 
 Licence
@@ -625,15 +627,32 @@ Licence
 1 La demande d’enregistrement d’une licence doit être déposée par le titulaire de la
 
 marque ou par le licencié et comprendre:
+
+37
+38
+39
+
 a.
 
-une déclaration expresse du titulaire de la marque ou un autre document
-suffisant selon lequel le titulaire autorise le licencié à utiliser la marque;
+une déclaration expresse du titulaire de la marque ou un autre document suffisant selon lequel le titulaire autorise le licencié à utiliser la marque;
 
 b.
 
 le nom et le prénom ou la raison de commerce ainsi que l’adresse du licencié
 et, le cas échéant, de son mandataire;
+
+Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5158).
+Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5158).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
+(RO 2002 1119).
+
+9
+
+232.111
+
+Propriété industrielle
 
 c.
 
@@ -645,14 +664,13 @@ en cas de licence partielle, l’indication des produits ou des services, ou du
 territoire pour lesquels la licence a été octroyée.
 
 2 L’al. 1 s’applique également à l’enregistrement de sous-licences. Au surplus, le
-droit du licencié de concéder des sous-licences doit être établi.
 
+droit du licencié de concéder des sous-licences doit être établi.
 Art. 30
 
 Autres modifications de l’enregistrement
 
-Sur présentation d’une déclaration du titulaire ou d’un autre document valable,
-l’Institut enregistre:
+Sur présentation d’une déclaration du titulaire ou d’un autre document valable, l’Institut enregistre:
 a.
 
 l’usufruit et le droit de gage grevant la marque;
@@ -673,13 +691,7 @@ Radiation de droits appartenant à des tiers
 Sur demande du titulaire de la marque, l’Institut radie le droit enregistré au profit
 d’un tiers lorsqu’une déclaration de renonciation expresse émanant du titulaire de ce
 droit ou un autre document valable est présenté.
-9
-
-232.111
-
 Art. 32
-
-Propriété industrielle
 
 Rectifications
 
@@ -688,15 +700,14 @@ Rectifications
 retard.
 2 Lorsque l’erreur est imputable à l’Institut, elle est rectifiée d’office.
 
-Art. 3339
+Art. 3340
 
 Demande et taxes
 
-1 La demande de modification ou de rectification doit être présentée par écrit.
-2 Elle est soumise à une taxe.
-3 Lorsque, pour une même marque, l’enregistrement simultané de plusieurs modifi-
+1 ... 41
+2 La demande de modification ou de rectification est soumise à une taxe.42
+3 Lorsque, pour une même marque, l’enregistrement simultané de plusieurs modifications est requis, la taxe n’est perçue qu’une seule fois.
 
-cations est requis, la taxe n’est perçue qu’une seule fois.
 Art. 34
 
 Exemptions de taxe
@@ -704,8 +715,23 @@ Exemptions de taxe
 Les modifications suivantes sont exemptes de taxe:
 a.
 
+40
+41
+42
+
+10
+
 l’enregistrement de la première désignation d’un mandataire et la radiation
 de mandataires inscrits;
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
+(RO 2002 1119).
+Abrogé par le ch. I de l'O du 3 déc. 2004 (RO 2004 5019).
+Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004 (RO 2004 5019).
+
+Protection des marques – O
+
+232.111
 
 b.
 
@@ -724,10 +750,9 @@ Section 5
 
 Radiation de l’enregistrement
 
-Art. 3540
-1 La demande de radiation doit être présentée par écrit.
-2 La radiation totale n’est soumise à aucune taxe. Pour une radiation partielle,
-l’Institut prélève une taxe.
+Art. 3543
+1 La radiation totale n’est soumise à aucune taxe.
+2 Pour une radiation partielle, l’Institut prélève une taxe.
 
 Chapitre 3
 Section 1
@@ -741,35 +766,27 @@ Contenu
 
 1 L’Institut tient pour chaque marque déposée ou enregistrée un dossier qui rend
 
-compte du déroulement de la procédure de dépôt et d’une éventuelle procédure
-39
-40
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
-(RO 2002 1119).
-
-Protection des marques – O
-
-232.111
-
-d’opposition, de la prolongation et de la radiation de l’enregistrement, d’un éventuel
+compte du déroulement de la procédure de dépôt et d’une éventuelle procédure d’opposition, de la prolongation et de la radiation de l’enregistrement, d’un éventuel
 enregistrement international, des modifications au droit à la marque ainsi que de
-toute autre modification de l’enregistrement.41
+toute autre modification de l’enregistrement.44
 2 Le règlement d’une marque collective ou d’une marque de garantie fait également
+
 partie du dossier.
 3 Lorsqu’un document justificatif contient des secrets de fabrication ou d’affaires, il
-est, sur demande ou d’office, classé à part. Ce fait est mentionné dans le dossier.42
-4 Le dossier peut être tenu sous forme électronique.43
+
+est, sur demande ou d’office, classé à part. Ce fait est mentionné dans le dossier.45
+4 ...46
 
 Art. 37
 
 Consultation des pièces
 
 1 Avant l’enregistrement de la marque, sont autorisés à consulter le dossier:
+
+43
+44
+45
+46
 
 a.
 
@@ -780,19 +797,28 @@ b.
 les personnes en mesure de prouver que le déposant leur fait grief de violer
 son droit à la marque ou qu’il les met en garde contre une telle violation;
 
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5019).
+Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
+(RO 1997 865).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
+(RO 2002 1119).
+Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
+3 déc. 2004 (RO 2004 5019).
+
+11
+
+232.111
 c.
+
+Propriété industrielle
 
 les autres personnes au bénéfice d’une autorisation expresse du déposant ou
 de son mandataire.
 
-2 Les personnes mentionnées à l’al. 1 sont aussi autorisées à consulter les actes rela-
-
-tifs aux demandes retirées ou rejetées.
+2 Les personnes mentionnées à l’al. 1 sont aussi autorisées à consulter les actes relatifs aux demandes retirées ou rejetées.
 3 Après l’enregistrement, le dossier peut être consulté par chacun.
 4 Lorsque la consultation de documents justificatifs classés à part est requise (art. 36,
-
-al. 3), l’Institut se prononce après avoir entendu le déposant ou le titulaire de la
-marque.
+al. 3), l’Institut se prononce après avoir entendu le déposant ou le titulaire de la marque.
 5 Sur demande et moyennant le remboursement des frais, les pièces à consulter sont
 
 délivrées sous forme de copies.
@@ -813,30 +839,12 @@ Conservation des documents
 1 Pour les documents relatifs à des enregistrements radiés totalement, l’Institut con-
 
 serve l’original ou la copie pendant cinq ans à compter de la radiation.
+2 Pour les documents relatifs à des demandes retirées ou rejetées ainsi qu’à des enre-
 
-41
-42
-43
-
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
-(RO 2002 1119).
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-
-11
-
-232.111
-
-Propriété industrielle
-
-2 Pour les documents relatifs à des demandes retirées ou rejetées ainsi qu’à des
-
-enregistrements révoqués totalement (art. 33 LPM), il conserve l’original ou la copie
+gistrements révoqués totalement (art. 33 LPM), il conserve l’original ou la copie
 pendant cinq ans à compter du retrait, du rejet ou de la révocation, mais pendant au
 moins dix ans à compter du dépôt.
-3 Les documents peuvent être conservés sous forme électronique.44
+3 ...47
 
 Section 2
 
@@ -847,6 +855,10 @@ Art. 40
 Contenu du registre
 
 1 L’enregistrement de la marque comprend:
+
+47
+
+12
 
 a.
 
@@ -864,6 +876,13 @@ d.
 
 le cas échéant, le nom et l’adresse du mandataire;
 
+Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
+3 déc. 2004 (RO 2004 5019).
+
+Protection des marques – O
+
+232.111
+
 e.
 
 la reproduction de la marque;
@@ -871,56 +890,33 @@ la reproduction de la marque;
 f.
 
 les produits ou les services auxquels la marque est destinée, dans l’ordre et
-avec l’indication des classes selon la classification de Nice45;
+avec l’indication des classes selon la classification de Nice48;
 
 g.
 
 la date de publication de l’enregistrement;
 
-h.46 des
+h.49
 
-indications concernant le remplacement d’un ancien enregistrement
+des indications concernant le remplacement d’un ancien enregistrement
 national par un enregistrement international;
 
-i.47 la date de l’enregistrement;
-k.48 le numéro de la demande d’enregistrement.
-2 L’enregistrement est, le cas échéant, complété par:49
+i.50 la date de l’enregistrement;
+k.51 le numéro de la demande d’enregistrement.
+2 L’enregistrement est, le cas échéant, complété par:52
 
 a.
 
 l’indication de la couleur ou de la combinaison de couleurs revendiquées;
 
-b.50 l’indication «marque tridimensionnelle» ou tout autre indication précisant le
-type particulier de la marque;
-c.
-44
-45
-46
-47
-48
-49
-50
+b.53
 
-12
+l’indication «marque tridimensionnelle» ou tout autre indication précisant le
+type particulier de la marque;
+
+c.
 
 l’indication «marque imposée»;
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-RS 0.232.112.7/.9
-Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
-(RO 2002 1119).
-
-Protection des marques – O
-
-232.111
 
 d.
 
@@ -933,9 +929,17 @@ LPM;
 
 f.
 
-...51.
+...54.
 
 3 Sont en outre inscrits au registre avec la date de publication:
+
+48
+49
+50
+51
+52
+53
+54
 
 a.
 
@@ -960,6 +964,25 @@ l’octroi d’une licence, le cas échéant, l’indication qu’il s’agit d�
 exclusive, et en cas de licence partielle, l’indication de la liste des produits
 ou des services, ou le territoire pour lesquels la licence est octroyée;
 
+RS 0.232.112.7/.9
+Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
+(RO 1997 865).
+Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
+(RO 1997 865).
+Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
+(RO 1997 865).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
+(RO 2002 1119).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
+(RO 2002 1119).
+Abrogée par le ch. I de l’O du 22 janv. 1997 (RO 1997 865).
+
+13
+
+232.111
+
+Propriété industrielle
+
 f.
 
 l’usufruit et le droit de gage grevant la marque;
@@ -979,14 +1002,7 @@ le renvoi à une modification du règlement de la marque.
 
 4 L’Institut peut enregistrer d’autres indications d’intérêt public.
 
-Art. 40a52
-
-Registre électronique des marques
-
-1 L’Institut peut tenir un registre électronique des marques.
-2 L’Institut peut autoriser des tiers à accéder à ses banques de données moyennant
-rémunération.
-
+Art. 40a55
 Art. 41
 
 Consultation du registre et remise d’extraits
@@ -995,22 +1011,9 @@ Consultation du registre et remise d’extraits
 
 registre des marques.
 2 Moyennant le paiement d’une taxe, l’Institut communique des renseignements sur
+
 le contenu du registre des marques et en établit des extraits.
-
-51
-52
-
-Abrogée par le ch. I de l’O du 22 janv. 1997 (RO 1997 865).
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-
-13
-
-232.111
-
-Art. 41a53
-
-Propriété industrielle
+Art. 41a56
 
 Document de priorité relatif au premier enregistrement
 en Suisse
@@ -1027,10 +1030,16 @@ Art. 42
 Objet de la publication
 
 L’Institut publie:
+
+55
+56
+
+14
+
 a.
 
-l’enregistrement de la marque et les indications prévues à l’art. 40, al. 1, let.
-a à f, et al. 2, let. a à e;
+l’enregistrement de la marque et les indications prévues à l’art. 40, al. 1,
+let. a à f, et al. 2, let. a à e;
 
 b.
 
@@ -1041,36 +1050,27 @@ c.
 les indications selon l’art. 40, al. 4, pour autant que la publication de ces
 indications semblent utiles.
 
-Art. 4354
-
-Organe de publication, forme de la publication et publication
-déterminante
-
-1 L’Institut détermine l’organe de publication.
-2 La publication peut se faire par voie électronique.
-3 La publication électronique ne fait foi que lorsque les données sont publiées exclu-
-
-sivement sous forme électronique.
-Art. 4455
-
-Chapitre 5 ...
-Art. 45 et 4656
-
-53
-54
-55
-56
-
-14
-
+Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
+3 déc. 2004 (RO 2004 5019).
 Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5158).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juillet 2002
-(RO 2002 1119).
-Abrogé par le ch. I de l’O du 8 mars 2002 (RO 2002 1119).
-Abrogés par le ch. I de l’O du 25 oct. 1995 (RO 1995 5158).
 
 Protection des marques – O
+
+Art. 4357
+
+232.111
+
+Organe de publication
+
+1 L’Institut détermine l’organe de publication.
+2 Sur demande et contre indemnisation des frais, l’Institut établit des copies sur
+papier de données publiées exclusivement sous forme électronique.
+
+Art. 4458
+
+Chapitre 5 ...
+Art. 45 et 4659
 
 Chapitre 6
 Section 1
@@ -1082,40 +1082,18 @@ Art. 47
 
 Dépôt de la demande
 
-232.111
-
 1 La demande d’enregistrement international d’une marque ou d’une demande d’en-
 
-registrement doit être déposée auprès de l’Institut lorsque la Suisse est le pays d’origine au sens de l’art. 1, al. 3, de l’Arrangement de Madrid du 14 juillet 196757 concernant l’enregistrement international des marques (Arrangement de Madrid) ou au
-sens de l’art. 2, al. 1 du Protocole du 27 juin 198958 relatif à l’Arrangement de
-Madrid concernant l’enregistrement international des marques (Protocole de
-Madrid).59
+registrement doit être déposée auprès de l’Institut lorsque la Suisse est le pays d’origine au sens de l’art. 1, al. 3, de l’Arrangement de Madrid du 14 juillet 1967 concernant l’enregistrement international des marques (Arrangement de Madrid)60 ou au
+sens de l’art. 2, al. 1 du Protocole du 27 juin 1989 relatif à l’Arrangement de Madrid
+concernant l’enregistrement international des marques (Protocole de Madrid)61.62
 2 La demande doit être présentée au moyen du formulaire officiel ou au moyen d’un
+
 formulaire agréé par l’Institut.
 3 L’Institut détermine la langue dans laquelle les produits et les services revendiqués
-par la marque ou la demande de dépôt doivent être indiqués.60
-4 La taxe nationale (art. 45, al. 2, LPM) doit être payée sur injonction de l’Institut.61
 
-Art. 48
-
-Examen par l’Institut
-
-1 Lorsqu’une demande déposée auprès de l’Institut ne satisfait pas aux exigences
-
-formelles prévues par la LPM, par la présente ordonnance ou par le règlement d’exécution du 18 janvier 199662 de l’Arrangement et du Protocole de Madrid, ou lorsque
-les taxes prescrites n’ont pas été payées, l’Institut impartit un délai au requérant pour
-corriger le défaut.63
-2 Lorsque le défaut n’est pas corrigé dans le délai fixé par l’Institut, la demande est
-rejetée. L’Institut peut exceptionnellement impartir des délais supplémentaires.
-
-Art. 49
-
-Le dossier
-
-1 L’Institut tient un dossier pour chaque marque inscrite au registre international et
-
-dont la Suisse est le pays d’origine.
-2 Le dossier peut être tenu sous forme électronique.64
+par la marque ou la demande de dépôt doivent être indiqués.63
+4 La taxe nationale (art. 45, al. 2, LPM) doit être payée sur injonction de l’Institut.64
 
 57
 58
@@ -1126,6 +1104,9 @@ dont la Suisse est le pays d’origine.
 63
 64
 
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5019).
+Abrogé par le ch. I de l’O du 8 mars 2002 (RO 2002 1119).
+Abrogés par le ch. I de l’O du 25 oct. 1995 (RO 1995 5158).
 RS 0.232.112.3
 RS 0.232.112.4
 Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
@@ -1134,17 +1115,32 @@ Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1
 (RO 1997 865).
 Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
 (RO 1997 865).
-RS 0.232.112.21
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
 
 15
 
 232.111
+Art. 48
 
 Propriété industrielle
+
+Examen par l’Institut
+
+1 Lorsqu’une demande déposée auprès de l’Institut ne satisfait pas aux exigences
+
+formelles prévues par la LPM, par la présente ordonnance ou par le règlement d’exécution du 18 janvier 1996 de l’Arrangement et du Protocole de Madrid65, ou lorsque
+les taxes prescrites n’ont pas été payées, l’Institut impartit un délai au requérant pour
+corriger le défaut.66
+2 Lorsque le défaut n’est pas corrigé dans le délai fixé par l’Institut, la demande est
+
+rejetée. L’Institut peut exceptionnellement impartir des délais supplémentaires.
+Art. 49
+
+Le dossier
+
+1 L’Institut tient un dossier pour chaque marque inscrite au registre international et
+
+dont la Suisse est le pays d’origine.
+2 ...67
 
 Section 2
 
@@ -1162,7 +1158,7 @@ publication.
 2 L’Institut tient un dossier qui rend compte du déroulement de la procédure d’oppo-
 
 sition.
-3 Le dossier peut être tenu sous forme électronique.65
+3 ...68
 
 Art. 51
 
@@ -1171,11 +1167,33 @@ Suspension de la procédure
 1 Lorsque l’opposition repose sur un enregistrement international qui fait l’objet
 
 d’un refus de protection provisoire par l’Institut, ce dernier peut suspendre la procédure d’opposition jusqu’à ce qu’il ait été définitivement statué sur le refus de protection.
-2 Si l’enregistrement international devient caduc et qu’une transformation en une de-
+2 Si l’enregistrement international devient caduc et qu’une transformation en une
 
-mande d’enregistrement national selon l’art. 46a LPM est possible, l’Institut peut
-suspendre la procédure d’opposition jusqu’à la date de la transformation.66
+demande d’enregistrement national selon l’art. 46a LPM est possible, l’Institut peut
+suspendre la procédure d’opposition jusqu’à la date de la transformation.69
+65
+66
+67
+68
+69
+
+16
+
+RS 0.232.112.21
+Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
+(RO 1997 865).
+Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
+3 déc. 2004 (RO 2004 5019).
+Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
+3 déc. 2004 (RO 2004 5019).
+Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
+(RO 1997 865).
+
+Protection des marques – O
+
 Art. 52
+
+232.111
 
 Refus de protection et invalidation
 
@@ -1184,8 +1202,8 @@ Refus de protection et invalidation
 a.
 
 le refus de protection remplace le rejet de la demande d’enregistrement au
-sens de l’art. 30, al. 2, let. c et d, LPM et la révocation de l’enregistrement
-au sens de l’art. 33 LPM;
+sens de l’art. 30, al. 2, let. c et d, LPM et la révocation de l’enregistrement au
+sens de l’art. 33 LPM;
 
 b.
 
@@ -1198,26 +1216,8 @@ Chapitre 7
 Signe d’identification du producteur sur les montres
 et mouvements de montres
 Art. 53
-1 Les
-
-montres suisses et les mouvements suisses au sens de l’ordonnance du
-23 décembre 197167 réglant l’utilisation du nom «Suisse» pour les montres doivent
-65
-66
-67
-
-16
-
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-RS 232.119
-
-Protection des marques – O
-
-232.111
-
+1 Les montres suisses et les mouvements suisses au sens de l’ordonnance du
+23 décembre 1971 réglant l’utilisation du nom «Suisse» pour les montres70 doivent
 être munis du signe d’identification de leur producteur. Pour les montres, le signe
 d’identification doit figurer sur la boîte ou le cadran.
 2 Le signe d’identification du producteur doit être apposé de manière indélébile et
@@ -1228,6 +1228,7 @@ bien visible. Il peut être remplacé par la raison de commerce ou la marque du 
 
 producteur et en tient le registre.
 5 Les motifs d’exclusion prévus à l’art. 3, al. 1, LPM s’appliquent également aux
+
 signes d’identification du producteur.
 
 Chapitre 8
@@ -1239,7 +1240,17 @@ Art. 54
 Entrepôts douaniers
 
 L’intervention de l’administration des douanes s’étend à l’importation et à l’exportation de marchandises munies d’une marque ou d’une indication de provenance illicites ainsi qu’à l’entreposage de telles marchandises dans un entrepôt douanier.
+
+70
+
+RS 232.119
+
+17
+
+232.111
 Art. 55
+
+Propriété industrielle
 
 Demande d’intervention
 
@@ -1249,8 +1260,8 @@ rale des douanes. Dans les cas urgents, il peut déposer la demande directement
 auprès du bureau de douane par lequel les produits portant illicitement une marque
 ou une indication de provenance doivent être importés ou exportés.
 2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
-plus courte. Elle peut être renouvelée.
 
+plus courte. Elle peut être renouvelée.
 Art. 56
 
 Rétention
@@ -1259,30 +1270,19 @@ Rétention
 
 le paiement d’une taxe ou confie cette tâche à un tiers au frais du requérant.
 2 Le requérant est autorisé à examiner les produits retenus. La personne en droit de
+
 disposer des produits ou son mandataire peut assister à l’examen.
 3 Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 72, al. 2 et 2bis,
 
 LPM, que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les
-produits sont alors libérés.68
-
-68
-
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1783).
-
-17
-
-232.111
-
+produits sont alors libérés.71
 Art. 57
-
-Propriété industrielle
 
 Taxes
 
 Les taxes perçues pour une demande d’intervention ainsi que pour l’entreposage des
-produits retenus sont fixées dans l’ordonnance du 22 août 198469 sur les taxes de
-l’Administration des douanes.
+produits retenus sont fixées dans l’ordonnance du 22 août 1984 sur les taxes de
+l’Administration des douanes72.
 
 Chapitre 9
 Section 1
@@ -1292,16 +1292,32 @@ Abrogation du droit en vigueur
 
 Art. 58
 Sont abrogés:
+
+71
+72
+73
+74
+
+18
+
 a.
 
-l’ordonnance du 24 avril 192970 sur la protection des marques de fabrique et
-de commerce (OMF);
+l’ordonnance du 24 avril 1929 sur la protection des marques de fabrique et
+de commerce (OMF)73;
 
 b.
 
-l’arrêté du Conseil fédéral du 4 novembre 196671 relatif à l’exécution de
-l’Arrangement de Madrid concernant l’enregistrement international des
-marques de fabrique ou de commerce.
+l’arrêté du Conseil fédéral du 4 novembre 1966 relatif à l’exécution de l’Arrangement de Madrid concernant l’enregistrement international des marques
+de fabrique ou de commerce74.
+
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
+(RO 1995 1783).
+RS 631.152.1
+[RS 2 849; RO 1951 908, 1959 2164, 1962 1095, 1968 625, 1972 2498, 1977 1989,
+1983 1478 ch. III 2, 1986 526]
+[RO 1966 1463, 1973 1839, 1977 1992]
+
+Protection des marques – O
 
 Section 2
 
@@ -1310,6 +1326,8 @@ Dispositions transitoires
 Art. 59
 
 Délais
+
+232.111
 
 Les délais fixés par l’Institut qui ne sont pas échus au jour de l’entrée en vigueur de
 la présente ordonnance restent valables.
@@ -1332,13 +1350,11 @@ Entrée en vigueur
 
 Art. 61
 La présente ordonnance entre en vigueur le 1er avril 1993
-69
-70
-71
 
-18
+19
 
-RS 631.152.1
-[RS 2 849; RO 1951 908, 1959 2164, 1962 1095, 1968 625, 1972 2498, 1977 1989,
-1983 1478 ch. III 2, 1986 526]
-[RO 1966 1463, 1973 1839, 1977 1992]
+232.111
+
+20
+
+Propriété industrielle
