@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordinanza del 1<sup>o</sup> ottobre 1984 sull'acquisto di fondi da parte di persone all'estero (OAFE)"
 short: "OAFE"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20010101-it-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20020601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ di persone all’estero
 211.412.411
 
 (OAFE)
-del 1° ottobre 1984 (Stato 19 dicembre 2000)
+del 1° ottobre 1984 (Stato 28 maggio 2002)
 
 Il Consiglio federale svizzero,
-visto l’articolo 36 capoverso 1 della legge federale del 16 dicembre 19831 sull’acquisto di fondi da parte di persone all’estero (LAFE),
+visto l’articolo 36 capoverso 1 della legge federale del 16 dicembre 19831
+sull’acquisto di fondi da parte di persone all’estero (LAFE),
 ordina:
 
 Capitolo 1: Obbligo dell’autorizzazione
@@ -71,7 +72,8 @@ Disposizioni di complemento e d’applicazione del CC
 
 b.
 
-il finanziamento dell’acquisto o dell’edificazione di un fondo qualora gli accordi, l’ammontare dei crediti o la situazione finanziaria del debitore pongano l’acquirente o il committente dell’opera in un particolare rapporto di
+il finanziamento dell’acquisto o dell’edificazione di un fondo qualora gli
+accordi, l’ammontare dei crediti o la situazione finanziaria del debitore pongano l’acquirente o il committente dell’opera in un particolare rapporto di
 dipendenza dal creditore;
 
 c.
@@ -79,21 +81,27 @@ c.
 la costituzione di divieti di costruzione e di restrizioni analoghe del diritto di
 proprietà con effetti reali o contrattuali e che concernono un fondo vicino.
 
-Art. 2
+Art. 26
 
 Persone all’estero
 
-1 Sono considerate persone fisiche che non hanno il diritto di stabilirsi in Svizzera
+1 I cittadini degli Stati membri della Comunità europea (CE) o dell’Associazione eu-
 
-(art. 5 cpv. 1 lett. a LAFE) gli stranieri senza un valido permesso di domicilio (permesso C, art. 6 e 9 cpv. 3 della LF del 26 mar. 19316 concernente la dimora e il domicilio degli stranieri [LDDS]). Gli stranieri che per il soggiorno conforme alla
-legge non necessitano di un’autorizzazione della polizia degli stranieri (art. 5 cpv. 3)
-sottostanno all’obbligo dell’autorizzazione per l’acquisto di fondi come gli stranieri
-che necessitano di un’autorizzazione della polizia degli stranieri.
-2 ...7
-3 ...8
+ropea di libero scambio (AELS) non sono considerati persone all’estero (art. 5
+cpv. 1 lett. a LAFE) se hanno il domicilio in Svizzera giusta gli articoli 23, 24 capoverso 1, 25 e 26 del Codice civile7 (CC).
+2 La legittimità del domicilio presuppone inoltre un permesso per dimoranti tempo-
+
+ranei, di dimora o di domicilio CE-AELS valido (art. 4 cpv. 1 e 5 dell’O del 23 mag.
+20018 sull’introduzione della libera circolazione delle persone, OLCP) per la costituzione di un domicilio.
+3 Sono considerate persone che non hanno il diritto di stabilirsi in Svizzera (art. 5
+
+cpv. 1 lett. abis LAFE) gli stranieri senza un permesso di domicilio valido (permesso C, art. 6 e 9 cpv. 3 della LF del 26 mar. 19319 concernente la dimora e il domicilio degli stranieri, LDDS).
+4 Gli stranieri che per il soggiorno conforme alla legge non necessitano di un’autorizzazione della polizia degli stranieri (art. 5 cpv. 3) sottostanno all’obbligo
+dell’autorizzazione per l’acquisto di fondi come gli stranieri che necessitano di
+un’autorizzazione della polizia degli stranieri.
 
 Capitolo 2: Motivi per la concessione e il diniego dell’autorizzazione
-Art. 39
+Art. 310
 
 Costruzione e locazione a titolo professionale di abitazioni
 
@@ -105,42 +113,47 @@ Caso di rigore
 
 1 L’alienante che fa valere un caso di rigore (art. 8 cpv. 3 LAFE) deve provare, oltre
 
-alla situazione d’emergenza, che ha inutilmente offerto l’abitazione al prezzo di costo a persone non sottostanti all’obbligo dell’autorizzazione; il prezzo di costo è aumentato di un importo uguale a un’adeguata corresponsione d’interessi qualora
+alla situazione d’emergenza, che ha inutilmente offerto l’abitazione al prezzo di
+costo a persone non sottostanti all’obbligo dell’autorizzazione; il prezzo di costo è
+6
+7
+8
+9
+10
+
+2
+
+Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1115).
+RS 210
+RS 142.203
+RS 142.20
+Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
+
+Acquisto di fondi da parte di persone all'estero – O
+
+211.412.411
+
+aumentato di un importo uguale a un’adeguata corresponsione d’interessi qualora
 l’abitazione appartenga da oltre tre anni all’alienante.
 2 L’acquisto di un’abitazione di vacanza o di un’unità d’abitazione in un apparthotel
 può, anche in un caso di rigore, essere autorizzato soltanto in luoghi turistici giusta
 il diritto vigente (art. 9 cpv. 3 LAFE) o previgente (art. 21 cpv. 2).
 
-6
-7
-8
-9
-
-2
-
-RS 142.20
-Abrogato dal n. I dell’O del 23 nov. 1988 (RU 1988 1998).
-Abrogato dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
-
-Acquisto di fondi da parte di persone all'estero – O
-
 Art. 5
-
-211.412.411
 
 Abitazione principale
 
 1 Il domicilio che giustifica l’acquisto senza autorizzazione di un’abitazione princi-
 
 pale (art. 2 cpv. 2 lett. b LAFE) è determinato dagli articoli 23, 24 capoverso 1, 25 e
-26 del Codice civile10(CC).11
+26 CC11.12
 2 La legittimità del domicilio presuppone inoltre la validità del permesso di dimora
-(permesso B, art. 5 e 9 cpv. 1 LDDS12 ), oppure un’autorizzazione corrispondente.
+(permesso B, art. 5 e 9 cpv. 1 LDDS13 ), oppure un’autorizzazione corrispondente.
 3 Sono considerate al beneficio di un’autorizzazione corrispondente, quando sono
 d’altronde date le premesse del domicilio, le persone al servizio di:
 
-a.13 missioni diplomatiche, rappresentanze consolari, organizzazioni internazionali con sede in Svizzera e missioni permanenti presso tali organizzazioni
+a.14 missioni diplomatiche, rappresentanze consolari, organizzazioni internazionali con sede in Svizzera e missioni permanenti presso tali organizzazioni
 (carta di legittimazione del Dipartimento federale degli affari esteri);
 b.
 
@@ -162,23 +175,22 @@ Art. 7
 
 Apparthotel
 
-1 ...14
+1 ...15
 2 L’esercizio alberghiero permanente (art. 10 lett. b LAFE) è assicurato se l’atto di
 costituzione ed il regolamento d’amministrazione e d’utilizzazione (art. 712d segg.
-CC15) obbligano i comproprietari a mettere le loro unità d’abitazione a disposizione
+CC16) obbligano i comproprietari a mettere le loro unità d’abitazione a disposizione
 dell’esercente; le autorizzazioni accordate dovranno essere gravate degli oneri prescritti appositamente (art. 11 cpv. 2 lett. g).
-3 Sono fatte salve le autorizzazioni necessarie per l’esercizio alberghiero giusta il
-diritto cantonale.
 
-10
 11
 12
 13
 14
 15
+16
 
 RS 210
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
+Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1115).
 RS 142.20
 Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
 Abrogato dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
@@ -188,16 +200,19 @@ RS 210
 
 211.412.411
 
-Art. 816
-
 Disposizioni di complemento e d’applicazione del CC
+
+3 Sono fatte salve le autorizzazioni necessarie per l’esercizio alberghiero giusta il di-
+
+ritto cantonale.
+Art. 817
 
 Acquisto di un’abitazione da parte di una persona fisica
 
 È considerato acquisto di un’abitazione da parte di una persona fisica (art. 2 cpv. 2
-lett. b, 8 cpv. 3 e 9 cpv. 1 lett. c e cpv. 2 LAFE) l’acquisto diretto in proprio nome e,
-quando si tratti di società di azionisti-inquilini costituite prima del 1° febbraio 1974,
-l’acquisto di quote in ragione corrispondente.
+lett. b, 7 lett. j, 8 cpv. 3 e 9 cpv. 1 lett. c e cpv. 2 LAFE) l’acquisto diretto in proprio
+nome e, quando si tratti di società di azionisti-inquilini costituite prima del
+1° febbraio 1974, l’acquisto di quote in ragione corrispondente.
 Art. 9
 
 Contingenti d’autorizzazioni
@@ -212,33 +227,28 @@ mento dell’assicurazione data all’alienante (autorizzazione di massima) o, q
 non ci fosse assicurazione, al momento del rilascio all’acquirente.
 3 Le unità di contingente non utilizzate in un anno sono riportate all’anno succes-
 
-sivo.17
-4 Se non vengono utilizzate nemmeno entro il 31 ottobre dell’anno successivo, l’Uf-
-
-ficio federale di giustizia le ripartisce fra i Cantoni che hanno esaurito il loro contingente entro tale data e che hanno richiesto l’attribuzione di unità supplementari.18
+sivo.18
+4 Se non vengono utilizzate nemmeno entro il 31 ottobre dell’anno successivo, l’Ufficio federale di giustizia le ripartisce fra i Cantoni che hanno esaurito il loro contingente entro tale data e che hanno richiesto l’attribuzione di unità supplementari.19
 5 Il numero di unità supplementari attribuite ad un Cantone non può superare la metà
 
-del suo contingente annuale (allegato 1).19
+del suo contingente annuale (allegato 1).20
 6 Se i Cantoni richiedono più unità supplementari di quante ve ne siano a disposi-
 
 zione, la ripartizione viene effettuata proporzionalmente ai contingenti annuali dei
-Cantoni richiedenti.20
+Cantoni richiedenti.21
 7 Le unità riportate all’anno successivo (cpv. 3) e le unità supplementari distribuite
 
 dall’Ufficio federale di giustizia (cpv. 4) decadono se non vengono utilizzate entro il
-31 dicembre di tale anno.21
+31 dicembre di tale anno.22
 Art. 10
 
 Superficie ammessa
 
-1 ...22
-2 La superficie abitabile netta delle abitazioni secondarie, di vacanza e delle unità
+1 ...23
 
-d’abitazione in apparthotel non deve superare di regola i 100 m2; essa si determina
-in questi limiti secondo le necessità dell’acquirente, e degli stretti congiunti qualora
-questi ultimi usino regolarmente l’abitazione in comune.23
+2 La superficie abitabile netta delle abitazioni secondarie ai sensi dell’articolo 9
+capoverso 1 lettera c LAFE, delle abitazioni di vacanza e delle unità d’abitazione in
 
-16
 17
 18
 19
@@ -249,7 +259,8 @@ questi ultimi usino regolarmente l’abitazione in comune.23
 
 4
 
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
+Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1115).
 Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996
 2117).
 Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
@@ -257,16 +268,16 @@ Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1
 Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
 Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
 Abrogato dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
 
 Acquisto di fondi da parte di persone all'estero – O
 
 211.412.411
 
-3 Inoltre, per le abitazioni secondarie e di vacanza che non sottostanno al regime
-
-della proprietà per piani, la superficie totale del fondo non deve di regola eccedere i
-1000 m2.24
+apparthotel non deve superare di regola i 100 m2; essa si determina in questi limiti
+secondo le necessità dell’acquirente, e degli stretti congiunti qualora questi ultimi
+usino regolarmente l’abitazione in comune.24
+3 Inoltre, per le abitazioni secondarie ai sensi dell’articolo 9 capoverso 1 lettera c
+LAFE e le abitazioni di vacanza che non sono costituite in proprietà per piani, la superficie totale del fondo non deve di regola eccedere i 1000 m2.25
 4 Un successivo acquisto aggiuntivo può avvenire soltanto nei limiti della superficie
 
 ammessa.
@@ -278,10 +289,12 @@ Art. 11
 
 Condizioni e oneri
 
-1 Se l’acquirente, il suo coniuge o un suo figlio minore di 20 anni sono già proprie-
+1 Se l’acquirente, il coniuge o un suo figlio minore di 20 anni sono già proprietari di
 
-tari di un’abitazione secondaria, di vacanza o di un’unità di abitazione in apparthotel, l’acquisto di un altro fondo di tale genere può essere autorizzato unicamente alla
-condizione che il primo fondo venga precedentemente alienato (art. 12 lett. d LAFE).
+un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c LAFE, di
+un’abitazione di vacanza o di un’unità di abitazione in apparthotel, l’acquisto di un
+altro fondo di tale genere può essere autorizzato unicamente alla condizione che il
+primo fondo venga precedentemente alienato (art. 12 lett. d LAFE).26
 2 Le autorizzazioni sono di regola subordinate almeno ai seguenti oneri da menzio-
 
 nare nel registro fondiario (art. 14 LAFE):
@@ -296,19 +309,36 @@ b.
 per i terreni edificabili, l’obbligo di cominciare la costruzione entro un dato
 termine e di chiedere il consenso dell’autorità di prima istanza per ogni modifica rilevante dei piani di costruzione;
 
-c.25 per i fondi che servono come investimento di capitali di assicuratori stranieri, per la previdenza in favore del personale, per scopi di utilità pubblica
+c.27 per i fondi che servono come investimento di capitali di assicuratori stranieri, per la previdenza in favore del personale, per scopi di utilità pubblica
 oppure per la costruzione di abitazioni sociali, un divieto di alienazione decennale a contare dall’acquisto;
 d.
 
 per i fondi concernenti le abitazioni sociali, il divieto all’acquirente di usare
 personalmente le abitazioni;
 
-e.26 per le abitazioni secondarie, l’obbligo di alienarle entro due anni qualora
-l’acquirente non le usi più come tali (art. 9 cpv. 1 lett. c LAFE);
-
+e.28 per le abitazioni secondarie ai sensi dell’articolo 9 capoverso 1 lettera c LAFE,
+l’obbligo di alienarle entro due anni qualora l’acquirente non le usi più come tali;
 24
 25
 26
+27
+28
+
+Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1115).
+Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1115).
+Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1115).
+Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
+Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1115).
+
+5
+
+211.412.411
+
+Disposizioni di complemento e d’applicazione del CC
 
 f.
 
@@ -323,19 +353,9 @@ per la gestione alberghiera in conformità con l’atto di costituzione della pr
 h.
 
 per l’acquisto di quote di società immobiliari, il divieto di alienare o costituire in pegno le quote durante il divieto di alienazione (lett. c) e l’obbligo di
-
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
-
-5
-
-211.412.411
-
-Disposizioni di complemento e d’applicazione del CC
-
 depositare irrevocabilmente i titoli a nome dell’acquirente presso una cassa
 di depositi designata dal Cantone.
+
 3 L’autorità di prima istanza può imporre ulteriori oneri per assicurare che il fondo
 
 sia usato conformemente allo scopo fatto valere dall’acquirente.
@@ -357,10 +377,11 @@ questo termine qualora l’acquirente lo richieda prima della scadenza.
 3 I Cantoni determinano la decadenza delle assicurazioni riguardanti le autorizza-
 
 zioni agli alienanti (autorizzazioni di massima).
-4 Le autorizzazioni di massima che non prevedono una scadenza decadono il 31 di-
+4 Le
 
-cembre 2000, nella misura in cui non siano state utilizzate.27
-Art. 13 e 1428
+autorizzazioni di massima che non prevedono una scadenza decadono il
+31 dicembre 2000, nella misura in cui non siano state utilizzate.29
+Art. 13 e 1430
 
 Capitolo 3: Autorità e procedura
 Art. 15
@@ -371,7 +392,22 @@ Accertamento dell’obbligo dell’autorizzazione
 
 chiede una decisione d’accertamento all’autorità di prima istanza
 quando l’obbligo dell’autorizzazione (art. 2 e 4–7 LAFE) non può essere escluso a
-priori (art. 17 cpv. 1 LAFE).29
+priori (art. 17 cpv. 1 LAFE).31
+
+29
+30
+31
+
+6
+
+Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
+Abrogati dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
+Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
+
+Acquisto di fondi da parte di persone all'estero – O
+
+211.412.411
+
 2 Qualora la decisione sia di competenza di un’autorità federale (art. 7 lett. h, 16
 
 cpv. 1 lett. a e cpv. 2 LAFE), l’acquirente invia la propria richiesta all’autorità cantonale di prima istanza a destinazione dell’autorità federale.
@@ -382,22 +418,8 @@ l’autorità di prima istanza accerta se vi sia obbligo dell’autorizzazione
 quando:
 a.
 
-27
-28
-29
-
-6
-
 l’acquirente lo richieda, dietro ingiunzione dell’ufficiale del registro fondiario, dell’ufficiale del registro di commercio o dell’autorità dell’incanto
 (art. 18 e 19 LAFE);
-
-Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
-Abrogati dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
-Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
-
-Acquisto di fondi da parte di persone all'estero – O
-
-211.412.411
 
 b.
 
@@ -433,38 +455,22 @@ Esame e assunzione delle prove
 stro di commercio e l’autorità dell’incanto lasciano all’autorità di prima istanza, a
 cui rinviano il richiedente (art. 18 cpv. 1 e 2 e 19 cpv. 2 LAFE; art. 15 cpv. 3 lett. a),
 la cura di procedere ad un esame approfondito dell’obbligo dell’autorizzazione e, se
-del caso, all’assunzione delle prove.30
+del caso, all’assunzione delle prove.32
 2 I pubblici documenti fanno piena prova dei fatti che attestano se il pubblico uffi-
 
-ciale vi certifica d’averli verificati di persona e nulla venga ad infirmare la loro pertinenza (art. 9 CC31).
+ciale vi certifica d’averli verificati di persona e nulla venga ad infirmare la loro pertinenza (art. 9 CC33).
 3 Dichiarazioni generiche che contestano unicamente l’esistenza delle condizioni
 dell’obbligo dell’autorizzazione o che affermano l’adempimento delle condizioni
 per ottenere l’autorizzazione, non hanno in alcun caso forza probante; restano salve
-le dichiarazioni relative al previsto utilizzo del fondo (art. 18a).32
-4 Sono libri commerciali (art. 22 cpv. 3 LAFE) anche il libro delle azioni (art. 68533
+le dichiarazioni relative al previsto utilizzo del fondo (art. 18a).34
 
-CO34), il libro delle quote (art. 790 CO) e l’elenco dei soci (art. 835 CO).
-Art. 18a35
-
-Esame da parte dell’ufficio del registro fondiario e dell’autorità
-dell’incanto
-
-1 Nel caso di un acquisto secondo l’articolo 2 capoverso 2 lettera a LAFE (stabili-
-
-menti d’impresa), l’ufficio del registro fondiario e l’autorità dell’incanto rinunciano
-30
-31
 32
 33
 34
-35
 
 Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
 RS 210
 Per. introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
-Ora: art. 686
-RS 220
-Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
 
 7
 
@@ -472,6 +478,17 @@ Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
 
 Disposizioni di complemento e d’applicazione del CC
 
+4 Sono libri commerciali (art. 22 cpv. 3 LAFE) anche il libro delle azioni (art. 68535
+
+CO36), il libro delle quote (art. 790 CO) e l’elenco dei soci (art. 835 CO).
+Art. 18a37
+
+Esame da parte dell’ufficio del registro fondiario e dell’autorità
+dell’incanto
+
+1 Nel caso di un acquisto secondo l’articolo 2 capoverso 2 lettera a LAFE (stabili-
+
+menti d’impresa), l’ufficio del registro fondiario e l’autorità dell’incanto rinunciano
 al rinvio dell’acquirente all’autorità di prima istanza per l’accertamento dell’obbligo
 dell’autorizzazione (art. 18 cpv. 1) se:
 a.
@@ -503,23 +520,57 @@ c.
 
 la superficie del fondo non supera i 3000 m2.
 
-Art. 18b36
+3 Nel caso di un acquisto di un’abitazione secondaria da parte di un frontaliere nella
+
+regione del suo luogo di lavoro (art. 7 lett. j LAFE), si rinuncia al rinvio se:
+a.
+
+l’acquirente presenta un permesso per frontalieri CE-AELS valido (art. 4
+cpv. 1 OLCP38);
+
+b.
+
+l’acquirente dichiara in forma scritta di acquistare il fondo quale abitazione
+secondaria;
+
+c.
+
+la superficie del fondo non supera i 1000 m2.39
+
+Art. 18b40
 
 Esame da parte dell’ufficio del registro di commercio
 
 L’ufficio del registro di commercio rinvia il richiedente all’autorità di prima istanza
 (art. 18 cpv. 1) di regola solamente se l’iscrizione nel registro di commercio è legata
-alla partecipazione di una persona all’estero ad una società senza personalità giuridica ma con capacità patrimoniale oppure ad una persona giuridica, il cui scopo effettivo è l’acquisto di fondi (art. 4 cpv. 1 lett. b ed e LAFE; art. 1 cpv. 1 lett. a e b)
+alla partecipazione di una persona all’estero ad una società senza personalità giuridica ma con capacità patrimoniale oppure ad una persona giuridica, il cui scopo
+35
+36
+37
+38
+39
+40
+
+8
+
+Ora: art. 686
+RS 220
+Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
+RS 142.203
+Introdotto dal n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
+
+Acquisto di fondi da parte di persone all'estero – O
+
+211.412.411
+
+effettivo è l’acquisto di fondi (art. 4 cpv. 1 lett. b ed e LAFE; art. 1 cpv. 1 lett. a e b)
 che non possono essere acquistati senza autorizzazione in virtù dell’articolo 2 capoverso 2 lettera a LAFE.
 Art. 19
 
 Pareri di altre autorità
 
 1 Prima di prendere una decisione, l’autorità di prima istanza chiede il parere:
-
-36
-
-8
 
 a.
 
@@ -534,27 +585,18 @@ lett. b LAFE) o quando si tratti di revoca di oneri (art. 11 cpv. 4);
 
 c.
 
-dell’autorità fiscale cantonale, che accerta se l’acquirente sia esente dall’imposta federale diretta per il fondo in questione, quando quest’ultimo sia uti-
+dell’autorità fiscale cantonale, che accerta se l’acquirente sia esente dall’imposta federale diretta per il fondo in questione, quando quest’ultimo sia utilizzato per la previdenza in favore del personale di stabilimenti d’impresa
+indigeni oppure per scopi d’utilità pubblica (art. 8 cpv. 1 lett. c LAFE);
 
-Introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
-
-Acquisto di fondi da parte di persone all'estero – O
-
-211.412.411
-
-lizzato per la previdenza in favore del personale di stabilimenti d’impresa indigeni oppure per scopi d’utilità pubblica (art. 8 cpv. 1 lett. c LAFE);
 d.
 
 dell’autorità cantonale competente, quando si tratti di un fondo che serve per
 la costruzione di abitazioni sociali o che è appena stato edificato con siffatte
 abitazioni (art. 9 cpv. 1 lett. a LAFE);
 
-e.
-
-delle autorità cantonale e federale competenti quando si tratti di stabilire se
-esistano interessi che giustificano l’acquisto di una abitazione secondaria
-(art. 6 cpv. 1).
-
+e.41 delle autorità cantonale e federale competenti quando si tratti di stabilire se
+esistano interessi che giustificano l’acquisto di una abitazione secondaria ai
+sensi dell’articolo 9 capoverso 1 lettera c LAFE.
 2 L’autorità di prima istanza può chiedere il parere di altre autorità federali o canto-
 
 nali per accertare i fatti (art. 22 cpv. 1 e 24 cpv. 1 LAFE).
@@ -565,27 +607,24 @@ Statistica
 1 La statistica sull’acquisto di fondi da parte di persone all’estero (art. 24 cpv. 3
 
 LAFE) verte su:
-a.37 il numero di autorizzazioni per l’acquisto di abitazioni di vacanza e unità
+a.42 il numero di autorizzazioni per l’acquisto di abitazioni di vacanza e unità
 d’abitazione in apparthotel, il luogo, il tipo di fondo, la superficie, la cittadinanza dell’acquirente ed i relativi trasferimenti di proprietà;
+
+41
+42
+43
+44
+
 b.
 
-...38
+...43
 
-c.39 il riacquisto svizzero di abitazioni di vacanza e unità d’abitazione in apparthotel.
-2 L’ufficiale del registro fondiario comunica senza indugi e gratuitamente le relative
-iscrizioni all’Ufficio federale di giustizia, tramite modulo procuratogli da quest’ultimo; i Cantoni possono stabilire che le comunicazioni vengano trasmesse dalle autorità di prima istanza o dall’autorità legittimata a ricorrere.
-3 L’Ufficio federale di giustizia pubblica ogni anno un compendio dei dati statistici
-ne «La Vie économique».
-4 Il compendio dei dati statistici verte anche sull’acquisto di fondi da parte di stra-
+c.44
 
-nieri, esclusi i trasferimenti di proprietà tra acquirenti e alienanti stranieri e i riacquisti svizzeri (incremento netto).
-5 L’uso dei dati personali per scopi diversi da quello statistico è ammissibile solo se
-è contemplato dalla legge.
+il riacquisto svizzero di abitazioni di vacanza e unità d’abitazione in apparthotel.
 
-37
-38
-39
-
+Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1115).
 Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
 Abrogata dal n. I dell’O del 23 nov. 1988 (RU 1988 1998).
 Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
@@ -596,6 +635,16 @@ Nuovo testo giusta il n. I dell’O del 10 set. 1997 (RU 1997 2122).
 
 Disposizioni di complemento e d’applicazione del CC
 
+2 L’ufficiale del registro fondiario comunica senza indugi e gratuitamente le relative
+iscrizioni all’Ufficio federale di giustizia, tramite modulo procuratogli da quest’ultimo; i Cantoni possono stabilire che le comunicazioni vengano trasmesse dalle autorità di prima istanza o dall’autorità legittimata a ricorrere.
+3 L’Ufficio federale di giustizia pubblica ogni anno un compendio dei dati statistici
+ne «La Vie économique».
+4 Il compendio dei dati statistici verte anche sull’acquisto di fondi da parte di stra-
+
+nieri, esclusi i trasferimenti di proprietà tra acquirenti e alienanti stranieri e i riacquisti svizzeri (incremento netto).
+5 L’uso dei dati personali per scopi diversi da quello statistico è ammissibile solo se
+è contemplato dalla legge.
+
 Capitolo 4: Disposizioni finali
 Art. 21
 
@@ -605,33 +654,36 @@ Abrogazione di disposizioni
 
 a.
 
-l’ordinanza del 21 dicembre 197340 sull’acquisto di fondi da parte di persone all’estero;
+l’ordinanza del 21 dicembre 197345 sull’acquisto di fondi da parte di persone all’estero;
 
 b.
 
-l’ordinanza del 25 marzo 196441 del Dipartimento militare federale concernente l’acquisto di fondi situati in prossimità di opere militari importanti, da
+l’ordinanza del 25 marzo 196446 del Dipartimento militare federale concernente l’acquisto di fondi situati in prossimità di opere militari importanti, da
 parte di persone all’estero.
 
 2 Gli oneri derivanti da autorizzazioni rilasciate conformemente al diritto previgente
 
-(DF del 23 mar. 196142 sull’acquisto di fondi da parte di persone all’estero, DCF del
-26 giu. 197243 che vieta l’investimento di capitali stranieri in immobili svizzeri e O
-del 10 nov. 197644 sull’acquisto di fondi in luoghi turistici da parte di persone
-all’estero), restano in vigore; resta salvo il numero III capoverso 2 della modifica del
-30 aprile 199745 della LAFE.46
+(DF del 23 mar. 196147 sull’acquisto di fondi da parte di persone all’estero, DCF del
+26 giu. 197248 che vieta l’investimento di capitali stranieri in immobili svizzeri e O
+del 10 nov. 197649 sull’acquisto di fondi in luoghi turistici da parte di persone
+all’estero), restano in vigore; rimangono salvi il capoverso 2 delle disposizioni finali
+della modifica del 30 aprile 199750 e le disposizioni finali della modifica dell’
+8 ottobre 199951 e del 14 dicembre 200152 della LAFE.53
 Art. 22
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1985.
 
-40
-41
-42
-43
-44
 45
 46
+47
+48
+49
+50
+51
+52
+53
 
 10
 
@@ -642,13 +694,16 @@ La presente ordinanza entra in vigore il 1° gennaio 1985.
 [RU 1972 1238. RU 1974 95 art. 26]
 [RU 1976 2389, 1979 806, 1980 1875, 1981 2070, 1983 1614]
 RU 1997 2086
-Per. introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122).
+RU 2002 702
+RU 2002 685
+Per. introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122). Nuovo testo giusta il n. I
+dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
 
 Acquisto di fondi da parte di persone all'estero – O
 
 211.412.411
 
-Allegato 147
+Allegato 154
 
 Contingenti d’autorizzazioni
 1 Il numero massimo, previsto per l’insieme del Paese, delle autorizzazioni per l’ac-
@@ -671,7 +726,7 @@ Soletta
 Basilea Campagna
 Sciaffusa
 
-47
+54
 
 125
 50
