@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "332.31-A1"
 title: "Kantonsratsbeschluss über die Errichtung und den Betrieb einer interkantonalen Strafanstalt im Bostadel"
 lang: "de"
-version: "1990-12-07"
-source: "https://www.lexfind.ch/tolv/117873/de"
+version: "1998-12-22"
+source: "https://www.lexfind.ch/tolv/117878/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21426"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 19, 539
 
 1
 
-332.31
+332.31-A1
 §3
 Der Regierungsrat wird ermächtigt, an den Parzellen Nummern 1–12 der
 Liegenschaften «Bostadel» und «Unterer Mühlistock» in der Gemeinde Menzingen, haltend 116 810 m2, mit dem Kanton Basel-Stadt ein Miteigentumsverhältnis mit 3⁄4-Anteil Kanton Basel-Stadt und 1⁄4-Anteil Kanton Zug zu begründen. Der Miteigentumsbegründung ist ein Grundstückwert von Fr. 6.–
