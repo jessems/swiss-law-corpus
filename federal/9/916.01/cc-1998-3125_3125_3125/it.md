@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020801-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 27 agosto 2002)
+del 7 dicembre 1998 (Stato 8 ottobre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -36,7 +36,8 @@ Permesso generale d’importazione
 1 Per l’importazione di prodotti agricoli delle voci di tariffa doganale riportate in
 
 uno degli allegati della presente ordinanza o in un’ordinanza concernente l’importazione di prodotti specifici occorre un permesso. Il permesso è rilasciato sotto forma di permesso generale d’importazione (PGI) per determinati prodotti. Le deroghe
-all’obbligo del permesso sono stabilite nel capitolo 4, nell’allegato 1 o nelle ordinanze concernenti l’importazione di prodotti specifici.
+all’obbligo del permesso sono stabilite nel capitolo 4, nell’allegato 1 o nelle
+ordinanze concernenti l’importazione di prodotti specifici.
 2 Il PGI è rilasciato su richiesta scritta a persone fisiche e giuridiche come pure a
 
 comunità di persone (in seguito persone) con domicilio o sede sul territorio doganale svizzero.
@@ -75,9 +76,10 @@ Sdoganamento elettronico
 1 Lo sdoganamento dei prodotti agricoli importati deve avvenire mediante elabora-
 
 zione dati elettronica.
-2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può concedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
-importazioni occasionali.
+2 D’intesa con l’Ufficio federale, l’Amministrazione federale delle dogane può con-
 
+cedere deroghe allo sdoganamento elettronico, ad esempio nel caso di piccoli invii e
+importazioni occasionali.
 Art. 4
 
 Invii
@@ -107,7 +109,8 @@ Art. 7
 
 Valori indicativi d’importazione e fascia di fluttuazione
 
-I valori indicativi d’importazione e la fascia di fluttuazione di cui all’articolo 20 capoversi 3 e 4 della LAgr sono stabiliti nell’allegato 3.
+I valori indicativi d’importazione e la fascia di fluttuazione di cui all’articolo 20
+capoversi 3 e 4 della LAgr sono stabiliti nell’allegato 3.
 
 6
 7
@@ -145,14 +148,16 @@ Art. 9
 
 Adeguamento delle aliquote di dazio
 
-Di norma ogni tre mesi l’Ufficio federale adegua in base ai prezzi franco vagone dogana svizzera delle merci le aliquote di dazio per prodotti agricoli con prezzo soglia
-o valore indicativo d’importazione.
+Di norma ogni tre mesi l’Ufficio federale adegua in base ai prezzi franco vagone
+dogana svizzera delle merci le aliquote di dazio per prodotti agricoli con prezzo
+soglia o valore indicativo d’importazione.
 
 Capitolo 3: Contingenti doganali
 Sezione 1: Disposizioni generali
 Art. 10
 
-Contingenti doganali, contingenti doganali parziali e quantitativi indicativi
+Contingenti doganali, contingenti doganali parziali e quantitativi
+indicativi
 
 I contingenti doganali, i contingenti doganali parziali e i quantitativi indicativi sono
 stabiliti nell’allegato 4.
@@ -187,6 +192,7 @@ Condizione generale per l’attribuzione di quote di contingente
 doganale
 
 1 Le quote di contingente doganale possono essere attribuite a persone con domicilio
+
 o sede sul territorio doganale svizzero.
 2 Per l’attribuzione di una quota di contingente doganale è necessario un PGI.
 
@@ -194,18 +200,19 @@ Art. 14
 
 Accordo sull’utilizzazione di quote di contingente doganale
 
-1 Il titolare di una quota di contingente doganale può accordarsi con altri aventi di-
+1 Il titolare di una quota di contingente doganale può accordarsi con altri aventi
 
-ritto a una quota di contingente doganale affinché l’importazione di prodotti agricoli
-da parte dell’avente diritto a una quota di contingente doganale sia addebitata alla
-quota di contingente doganale del titolare.
+diritto a una quota di contingente doganale affinché l’importazione di prodotti agricoli da parte dell’avente diritto a una quota di contingente doganale sia addebitata
+alla quota di contingente doganale del titolare.
 2 L’accordo sull’utilizzazione deve avvenire prima dell’accettazione della dichiarazione doganale e deve essere annunciato per scritto dal titolare di una quota di contingente doganale all’Ufficio federale prima delle operazioni di sdoganamento.8
 3 Nella dichiarazione doganale occorre riportare il numero di PGI della persona
 
 avente diritto a una quota di contingente doganale che importa il prodotto agricolo.
 4 Nell’attribuzione di quote di contingente doganale in funzione delle importazioni
-(cifre comparative d’importazione) e nell’attribuzione in funzione dell’ordine di entrata delle domande di permesso (sempreché siano previste limitazioni) il quantitativo importato è addebitato alla persona sulla base del cui PGI doveva essere importato il prodotto agricolo, conformemente al capoverso 3.
 
+(cifre comparative d’importazione) e nell’attribuzione in funzione dell’ordine di
+entrata delle domande di permesso (sempreché siano previste limitazioni) il quantitativo importato è addebitato alla persona sulla base del cui PGI doveva essere
+importato il prodotto agricolo, conformemente al capoverso 3.
 Art. 15
 
 Pubblicazione
@@ -258,9 +265,10 @@ Art. 17
 
 Offerte
 
-1 Le offerte devono essere inoltrate sull’apposito formulario all’Ufficio federale en-
+1 Le
 
-tro i termini fissati nel bando.
+offerte devono essere inoltrate sull’apposito formulario all’Ufficio federale
+entro i termini fissati nel bando.
 2 Per la quantità oggetto del bando, ogni offerente può inoltrare al massimo cinque
 
 offerte con prezzi e quantità differenti.
@@ -275,7 +283,8 @@ Attribuzione
 dei prezzi offerti.
 2 Se del caso, al livello più basso che può essere preso in considerazione l’attribu-
 
-zione avviene per un quantitativo ridotto proporzionalmente. Se il quantitativo è inferiore al quantitativo minimo l’offerente può ritirare la sua offerta.
+zione avviene per un quantitativo ridotto proporzionalmente. Se il quantitativo è
+inferiore al quantitativo minimo l’offerente può ritirare la sua offerta.
 3 Se il quantitativo di contingente doganale oggetto del bando non è utilizzato total-
 
 mente, il quantitativo restante può:
@@ -314,22 +323,28 @@ Art. 21
 1 La prestazione all’interno del Paese è il ritiro di prodotti agricoli svizzeri dello
 
 stesso tipo, di qualità commerciale, durante un periodo prestabilito.
-2 Una prestazione all’interno del Paese può essere fatta valere solo se i prodotti agricoli sono acquistati e pagati direttamente al produttore. Le eccezioni al ritiro diretto
+2 Una prestazione all’interno del Paese può essere fatta valere solo se i prodotti agri-
+
+coli sono acquistati e pagati direttamente al produttore. Le eccezioni al ritiro diretto
 presso il produttore sono disciplinate nelle ordinanze concernenti l’importazione di
 prodotti specifici.
 3 Le esigenze qualitative sono rispettate quando i prodotti agricoli corrispondono ai
+
 criteri qualitativi formulati dalle ditte o delle organizzazioni che l’Ufficio federale ha
 incaricato della vigilanza.
 4 Un prodotto agricolo indigeno può essere oggetto una sola volta di una prestazione
 
 all’interno del Paese.
 5 Se l’importazione all’ADC è vincolata alla condizione che il titolare della quota di
-contingente doganale fornisca una prestazione all’interno del Paese entro una determinata quantità ed entro il periodo di contingentamento, l’importatore ha la possibilità di continuare ad importare prodotti agricoli all’ADC, anche se il contingente doganale è già esaminato.
+
+contingente doganale fornisca una prestazione all’interno del Paese entro una determinata quantità ed entro il periodo di contingentamento, l’importatore ha la possibilità di continuare ad importare prodotti agricoli all’ADC, anche se il contingente
+doganale è già esaminato.
 
 Sezione 4: Rinuncia alla ripartizione di contingenti doganali
 Art. 22
 Se si rinuncia a disciplinare la ripartizione di un determinato contingente doganale
-intero o parziale, gli aventi diritto a una quota di contingente doganale possono effettuare ogni importazione all’ADC.
+intero o parziale, gli aventi diritto a una quota di contingente doganale possono
+effettuare ogni importazione all’ADC.
 
 Capitolo 4:
 Eccezioni all’obbligo del permesso d’importazione,
@@ -432,13 +447,18 @@ Art. 28
 
 prodotti agricoli o il rispetto di impegni internazionali lo richiedano, produttori,
 spedizionieri, magazzinieri, addetti alla trasformazione, commercianti, grossisti,
-dettaglianti, importatori, mittenti della merce, le loro organizzazioni nonché gli uffici centrali possono essere consultati per la rilevazione e la notifica di dati relativi
+dettaglianti, importatori, mittenti della merce, le loro organizzazioni nonché gli
+uffici centrali possono essere consultati per la rilevazione e la notifica di dati relativi
 alla situazione del mercato.
-2 I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed essere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
+2 I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed
+
+essere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
 
 Sezione 2: Tasse
 Art. 2913
+
 Obbligo di versare le tasse
+
 Lo scarico di importazioni con PGI sottostà al versamento di una tassa; per scarico si
 intende ogni singolo lotto sdoganato.
 Art. 30
@@ -475,13 +495,10 @@ Importazione di prodotti agricoli
 
 2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
 federale, il DFE decide dell’applicazione.
-3 Se si può supporre che tutte le relative condizioni siano soddisfatte, è possibile ri-
+3 Se si può supporre che tutte le relative condizioni siano soddisfatte, è possibile
 
-correre alle clausole di salvaguardia in via eccezionale anche se tutte le informazioni
-relative all’accesso al mercato effettivamente accordato e i dati statistici necessari
-non sono ancora disponibili o valutati integralmente. Se mancano le basi statistiche
-riguardanti una voce di tariffa si possono utilizzare dati relativi a prodotti agricoli
-analoghi.
+ricorrere alle clausole di salvaguardia in via eccezionale anche se tutte le informazioni relative all’accesso al mercato effettivamente accordato e i dati statistici necessari non sono ancora disponibili o valutati integralmente. Se mancano le basi statistiche riguardanti una voce di tariffa si possono utilizzare dati relativi a prodotti
+agricoli analoghi.
 4 Per tenere conto delle particolarità di prodotti agricoli deperibili e di stagione, nei
 
 loro confronti possono essere applicati periodi di calcolo più corti.
@@ -581,8 +598,9 @@ che divergono dalla tariffa generale
 Nuovo testo giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628). Aggiornato giusta
 il n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1° nov. 2000
 (RU 2000 2838), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. I dell’O
-dell’8 marzo 2002 (RU 2002 1482) e dell’O dell’UFAG del 23 lug. 2002 (RU 2002
-2677).
+dell’8 marzo 2002 (RU 2002 1482), dell’O dell’UFAG del 23 lug. 2002 (RU 2002 2677),
+il n. I dell’O del 26 giu. 2002 (RU 2002 2506) e il n. I dell’O dell’UFAG del 23 set. 2002
+(RU 2002 3122).
 
 916.01
 
@@ -1959,8 +1977,8 @@ per
 7.00 29.4
 5.00 21.0
 1.20 85.7
-–
 0.00
+–
 5.00 96.2
 7.00 31.8
 5.00 25.5
@@ -3023,17 +3041,17 @@ tariffa
 
 16.00 0508.0091
 15.00 0708.9010
-20.00 0713.1012
+18.00 * 0713.1012
 4.85 0713.2011
-20.00 0713.2092
+18.00 * 0713.2092
 0.35 0713.3191
-1.90 0713.3213
-19.00 0713.3312
+1.70 * 0713.3213
+17.00 * 0713.3312
 4.85 0713.3911
-19.00 0713.3992
+17.00 * 0713.3992
 0.35 0713.4091
-1.90 0713.5014
-20.00 0713.9012
+1.70 * 0713.5014
+18.00 * 0713.9012
 4.85 0714.1010
 10.00 0802.2120
 10.00 0802.3120
@@ -3045,7 +3063,7 @@ tariffa
 0.95 1003.0030
 49.00 1003.0070
 0.95 1004.0031
-3.25 * 1005.1000
+3.25 1005.1000
 43.90 1005.9030
 10.00 1006.2010
 13.00 1006.4010
@@ -3054,7 +3072,7 @@ tariffa
 0.95 1008.3030
 28.35 1008.9031
 25.00 1008.9071
-31.00 * 1102.1031
+31.00 1102.1031
 19.00 1102.3021
 
 Aliquota
@@ -3065,39 +3083,39 @@ Voce di
 tariffa
 
 14.00 0511.9110
-20.00 0709.9091
-2.00 0713.1013
-20.00 0713.2012
+18.00 * 0709.9091
+1.80 * 0713.1013
+18.00 * 0713.2012
 4.85 0713.3111
-19.00 0713.3192
+17.00 * 0713.3192
 1.25 0713.3291
-1.90 0713.3313
-19.00 0713.3912
+1.70 * 0713.3313
+17.00 * 0713.3912
 4.85 0713.4011
-19.00 0713.4092
+17.00 * 0713.4092
 0.35 0713.5091
-2.00 0713.9013
+1.80 * 0713.9013
 23.00 0714.2010
-11.40 0802.2210
-8.15 0802.3210
+9.65 * 0802.2210
+6.90 * 0802.3210
 8.00 0813.5012
 15.00 0901.9011
 25.00 1001.1050
 25.00 1001.9050
-26.00 * 1002.0050
-13.50 * 1003.0040
-27.00 * 1003.0080
-6.50 * 1004.0039
+26.00 1002.0050
+13.50 1003.0040
+27.00 1003.0080
+6.50 1004.0039
 49.00 1005.9010
-23.00 * 1005.9040
+25.00 * 1005.9040
 0.95 1006.2020
 3.35 1006.4020
 0.50 1008.1010
 0.95 1008.2030
 16.00 1008.3040
-25.00 * 1008.9032
+25.00 1008.9032
 0.75 1101.0012
-28.00 * 1102.2012
+28.00 1102.2012
 19.00 1102.9012
 
 Aliquota
@@ -3108,17 +3126,17 @@ Voce di
 tariffa
 
 0.00 0511.9911
-23.00 * 0712.9070
+25.00 * 0712.9070
 1.25 0713.1091
-2.00 0713.2013
-19.00 0713.3112
+1.80 * 0713.2013
+17.00 * 0713.3112
 4.85 0713.3211
-19.00 0713.3292
+17.00 * 0713.3292
 1.25 0713.3391
-1.90 0713.3913
-19.00 0713.4012
+1.70 * 0713.3913
+17.00 * 0713.4012
 4.85 0713.5012
-19.00 0713.5092
+17.00 * 0713.5092
 0.35 0713.9091
 20.00 0714.9010
 13.00 0802.2220
@@ -3127,51 +3145,51 @@ tariffa
 1.00 1001.1011
 2.50 1001.9011
 2.50 1002.0011
-2.60 * 1003.0010
-0.80 * 1003.0061
-4.05 * 1004.0010
+2.60 1003.0010
+0.80 1003.0061
+4.05 1004.0010
 43.90 1004.0040
 0.85 1005.9021
-2.30 * 1006.1010
+2.50 * 1006.1010
 11.00 1006.3010
 16.00 1007.0010
 0.95 1008.1030
 3.00 1008.2040
 0.50 1008.9013
-2.50 * 1008.9041
+2.50 1008.9041
 30.00 1101.0031
-25.00 * 1102.2021
-28.00 * 1102.9021
+27.00 * 1102.2021
+28.00 1102.9021
 
 Aliquota
 di dazio
 [1]
 
 15.00
-23.00 *
-20.00
+25.00 *
+18.00 *
 0.35
-1.90
-19.00
+1.70 *
+17.00 *
 4.85
-19.00
+17.00 *
 1.25
-1.90
-19.00
+1.70 *
+17.00 *
 4.85
-20.00
+18.00 *
 18.00
-11.40
-8.15
+9.65 *
+6.90 *
 15.00
 11.90
 46.00
 61.00
 56.50
-15.40 *
+15.40
 48.00
-13.00 *
-10.35 *
+13.00
+11.25 *
 0.95
 3.35
 0.95
@@ -3180,7 +3198,7 @@ di dazio
 62.00
 0.95
 27.00
-25.00 *
+27.00 *
 30.00
 
 916.01
@@ -3253,22 +3271,15 @@ di dazio
 Voce di
 tariffa
 
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
 30.00 1103.1111
 30.00 1103.1310
-32.00 * 1103.1921
+32.00 1103.1921
 20.00 1103.1991
 30.00 1103.2021
 33.00 1104.1210
 30.00 1104.1921
 37.00 1104.2210
-28.00 * 1104.2911
+30.00 * 1104.2911
 8.00 1104.2931
 33.00 1104.3011
 92.60 1104.3070
@@ -3279,7 +3290,7 @@ tariffa
 10.35 1108.1220
 10.35 1108.1420
 10.35 1108.1992
-17.00 1201.0021
+14.00 * 1201.0021
 0.10 1201.0027
 0.10 1202.1023
 0.10 1202.2010
@@ -3296,8 +3307,8 @@ tariffa
 0.10 1206.0023
 0.10 1206.0040
 59.10 1206.0056
-1.25 1207.1023
-1.25 1207.2010
+2.40 * 1207.1023
+2.40 * 1207.2010
 21.80 1207.2026
 0.10 1207.3023
 0.10 1207.4010
@@ -3316,117 +3327,68 @@ tariffa
 11.00 1214.9011
 0.00 1501.0013
 
-4.85
-4.85
-10.35
-10.35
-38.00
-10.35
-10.35
-10.35
-37.00
-10.35
-80.25
-22.00
-17.00
-22.00
-20.00
-22.00
-0.00
-3.00
-5.00
-0.10
-0.10
-51.70
-19.00
-0.10
-83.95
-4.00
-0.10
-53.60
-6.00
-0.10
-53.60
-6.00
-0.10
-59.10
-1.50
-0.10
-62.20
-6.00
-0.10
-65.15
-15.00
-0.10
-29.00
-6.00
-0.10
-57.90
-13.00
-0.10
-72.80
-17.00
-1.90
-0.00
-19.00
-11.00
-21.00
+Aliquota
+di dazio
+[1]
 
-1103.1112
-1103.1320
-1103.1922
-1103.1993
-1103.2022
-1104.1220
-1104.1922
-1104.2230
-1104.2912
-1104.2933
-1104.3012
-1104.3081
-1105.2021
-1107.1011
-1107.2011
-1108.1110
-1108.1310
-1108.1911
-1108.2010
-1201.0023
-1201.0091
-1202.1024
-1202.2021
-1202.2027
-1203.0024
-1204.0021
-1204.0027
-1205.1024
-1205.1051
-1205.1057
-1205.9024
-1205.9051
-1205.9057
-1206.0024
-1206.0041
-1206.0057
-1207.1024
-1207.2021
-1207.2027
-1207.3024
-1207.4021
-1207.4027
-1207.5024
-1207.6021
-1207.6027
-1207.9115
-1207.9922
-1207.9926
-1207.9995
-1208.9010
-1209.9911
-1212.2010
-1213.0091
-1214.9019
-1501.0022
+Voce di
+tariffa
+
+4.85 1103.1112
+4.85 1103.1320
+10.35 1103.1922
+10.35 1103.1993
+38.00 1103.2022
+10.35 1104.1220
+10.35 1104.1922
+10.35 1104.2230
+37.00 1104.2912
+10.35 1104.2933
+80.25 1104.3012
+22.00 1104.3081
+17.00 1105.2021
+22.00 1107.1011
+22.00 * 1107.2011
+24.00 * 1108.1110
+0.00 1108.1310
+3.00 1108.1911
+5.00 1108.2010
+0.10 1201.0023
+0.10 1201.0091
+51.70 1202.1024
+19.00 1202.2021
+0.10 1202.2027
+83.95 1203.0024
+4.00 1204.0021
+0.10 1204.0027
+53.60 1205.1024
+6.00 1205.1051
+0.10 1205.1057
+53.60 1205.9024
+6.00 1205.9051
+0.10 1205.9057
+59.10 1206.0024
+4.50 * 1206.0041
+0.10 1206.0057
+63.25 * 1207.1024
+6.00 1207.2021
+0.10 1207.2027
+65.15 1207.3024
+15.00 1207.4021
+0.10 1207.4027
+29.00 1207.5024
+6.00 1207.6021
+0.10 1207.6027
+57.90 1207.9115
+13.00 1207.9922
+0.10 1207.9926
+72.80 1207.9995
+16.00 * 1208.9010
+1.90 1209.9911
+0.00 1212.2010
+19.00 1213.0091
+11.00 1214.9019
+21.00 1501.0022
 
 Aliquota
 di dazio
@@ -3435,20 +3397,16 @@ di dazio
 Voce di
 tariffa
 
-Aliquota
-di dazio
-[1]
-
 30.00 1103.1191
-28.00 * 1103.1911
-26.00 * 1103.1931
+30.00 * 1103.1911
+26.00 1103.1931
 33.00 1103.2011
-32.00 * 1103.2091
-29.00 * 1104.1911
-35.00 * 1104.1991
-22.00 * 1104.2310
+32.00 1103.2091
+29.00 1104.1911
+35.00 1104.1991
+22.00 1104.2310
 29.00 1104.2921
-30.00 * 1104.2991
+30.00 1104.2991
 74.10 1104.3021
 22.00 1104.3091
 18.00 1106.1010
@@ -3459,7 +3417,7 @@ di dazio
 6.35 1108.1912
 10.35 1108.2020
 24.70 1201.0024
-1.70 1202.1010
+1.40 * 1202.1010
 44.35 1202.1026
 0.10 1202.2023
 0.10 1203.0010
@@ -3475,7 +3433,7 @@ di dazio
 50.25 1206.0026
 0.10 1206.0053
 0.10 1207.1010
-55.05 1207.1026
+56.20 * 1207.1026
 0.10 1207.2023
 0.10 1207.3010
 57.90 1207.3026
@@ -3488,12 +3446,16 @@ di dazio
 0.10 1207.9923
 0.10 1207.9991
 65.55 1207.9996
-19.00 1209.1010
+16.00 * 1209.1010
 22.00 1209.9912
 8.00 1212.9110
 0.00 1213.0099
 9.00 1404.9010
 0.00 1501.0023
+
+Aliquota
+di dazio
+[1]
 
 38.00
 38.00
@@ -3508,8 +3470,8 @@ di dazio
 34.60
 10.35
 22.00
-19.00
-21.00
+21.00 *
+23.00 *
 2.00
 0.00
 5.00
@@ -3531,7 +3493,7 @@ di dazio
 0.10
 66.45
 9.00
-1.15
+2.20 *
 29.00
 17.00
 0.10
@@ -3612,20 +3574,20 @@ tariffa
 0.00 1515.9091
 9.00 1517.9010
 23.00 1702.3021
-3.00 * 1702.9011
+3.00 1702.9011
 2.00 2102.1091
 18.00 2301.1011
-18.00 * 2302.2011
-18.00 * 2302.4021
+18.00 2302.2011
+18.00 2302.4021
 0.00 2303.1012
 26.00 2304.0010
-8.00 2306.3010
+10.00 * 2306.3010
 11.00 2306.6010
 17.00 2308.0030
 10.00 2309.9011
 20.00 2309.9089
 25.00 3809.1010
-11.00 * 3824.1010
+11.00 3824.1010
 
 Aliquota
 di dazio
@@ -3647,17 +3609,17 @@ tariffa
 0.00 1515.2910
 0.00 1515.5020
 40.00 1516.1010
-9.00 1518.0011
+12.00 * 1518.0011
 0.00 1702.3033
 0.00 1703.9091
 0.00 2102.2011
 27.00 2301.1019
 17.00 2302.2019
-18.00 * 2302.4022
+18.00 2302.4022
 23.00 2303.1018
-13.00 2305.0010
+11.00 * 2305.0010
 13.00 2306.4110
-15.00 2306.7010
+17.00 * 2306.7010
 6.00 2308.0040
 20.00 2309.9041
 20.00 3505.1010
@@ -3686,18 +3648,18 @@ tariffa
 17.00 1516.2010
 32.00 1518.0081
 0.00 1702.4011
-0.00 1802.0010
+8.00 * 1802.0010
 0.00 2102.2021
 27.00 2301.2010
 17.00 2302.3021
-18.00 * 2302.5010
+18.00 2302.5010
 0.00 2303.2010
 10.00 2306.1010
 12.00 2306.4910
 16.00 2306.9010
 14.00 2308.0050
 0.00 2309.9081
-3.00 3505.2010
+0.00 * 3505.2010
 17.00 3823.1210
 28.00 3825.9010
 
@@ -3717,19 +3679,19 @@ di dazio
 0.00
 0.00
 0.00
-18.00
+21.00 *
 16.00
 0.00
 0.00
 0.00
 0.00
+18.00
+18.00
 18.00 *
-18.00 *
-10.00
 1.00
 12.00
 2.00
-12.00
+15.00 *
 162.00
 25.00
 17.00
@@ -5055,7 +5017,8 @@ Topinambur
 20
 21
 
-Stabilito dal Dipartimento federale dell’economia (cfr. art. 20 cpv. 2 e 4 LAgr RS 910.1). Nuovo testo giusta il n. I dell’O del DFE del 27 apr. 2001, in vigore dal
+Stabilito dal Dipartimento federale dell’economia (cfr. art. 20 cpv. 2 e 4 LAgr –
+RS 910.1). Nuovo testo giusta il n. I dell’O del DFE del 27 apr. 2001, in vigore dal
 1° lug. 2001 (RU 2001 1326). Aggiornato giusta il n. 14 dell’all. all’O del 3 lug. 2001,
 in vigore dal 1° gen. 2002 (RU 2001 2091).
 RS 632.10 allegato
@@ -5284,12 +5247,14 @@ animali
 Semole e semolini di frumento (grano)
 Semole e semolini di grano tenero
 Semole e semolini di granoturco
-Semole e semolini di segala, di frumento segalato e di triticale
+Semole e semolini di segala, di frumento segalato e di
+triticale
 Semole e semolini di avena
 Semole e semolini di riso
 Semole e semolini di altri cereali
 Semole e semolini di cereali
-Semole e semolini di segala, di frumento segalato e di triticale
+Semole e semolini di segala, di frumento segalato e di
+triticale
 Semole e semolini di altri cereali
 
 53.00
@@ -5349,7 +5314,8 @@ Semole e semolini di altri cereali
 
 Fiocchi di orzo
 Fiocchi di avena
-Fiocchi di frumento (grano), di segala, di frumento segalato o di triticale
+Fiocchi di frumento (grano), di segala, di frumento
+segalato o di triticale
 Fiocchi di altri cereali
 Altri cereali lavorati (per esempio mondati, perlati, tagliati
 o spezzati):
@@ -5778,7 +5744,8 @@ fr. per 100 kg
 0091
 
 Grasso di lana greggio
-Altre sostanze derivate dal grasso di lana, compresa la lanolina
+Altre sostanze derivate dal grasso di lana, compresa la
+lanolina
 
 72.00
 93.00
@@ -5799,7 +5766,8 @@ Altri
 9011
 
 Olio di soia, greggio
-Frazioni di olio di soia aventi un punto di fusione più elevato
+Frazioni di olio di soia aventi un punto di fusione più
+elevato
 Altri
 
 72.00
@@ -6140,8 +6108,9 @@ fr. per 100 kg
 3010
 
 Proteine di patate
-Residui della fabbricazione degli amidi e residui simili, il
-cui tenore proteico, calcolato rispetto alla materia essiccata, non supera il 30 % del peso
+Residui della fabbricazione degli amidi e residui simili,
+il cui tenore proteico, calcolato rispetto alla materia
+essiccata, non supera il 30 % del peso
 Altri
 Polpe di barbabietole
 Avanzi della fabbricazione della birra, essiccati
@@ -6191,7 +6160,8 @@ Altri
 
 Ghiande di quercia e castagne d’India
 Vinacce di uva e trebbie di mele e di pere
-Residui della fabbricazione di estratti del caffè e della camomilla
+Residui della fabbricazione di estratti del caffè e della
+camomilla
 Materie vegetali di piante di granoturco
 Altri
 
@@ -6210,7 +6180,8 @@ Foraggi melassati o zuccherati
 "Solubles" di pesci
 Altri miscugli contenenti polvere di latte o di siero di latte
 Preparazioni costituite da materie prime naturali, anche
-con aggiunta di oligoelementi, vitamine o agenti medicinali attivi
+con aggiunta di oligoelementi, vitamine o agenti
+medicinali attivi
 Altri miscugli
 
 1010
@@ -6691,29 +6662,38 @@ doganale
 
 05.713
 
-05.72
-
-05.73
-
 di cui carne della specie bovina dei
 numeri 05.711, 05.712 e 05.713
 delle voci seguenti:
-[a] Obbligo in materia di quantità minima scaturito dal Tokyo Round del
-GATT, cfr. allegato 19 del Protocollo
-di Ginevra (1979), RS 0.632.231.53
-di cui carne del cosiddetto US-Style0201. 2091
-Beef
+[a] Obbligo in materia di quantità
+minima scaturito dal Tokyo Round
+del GATT, cfr. allegato 19 del
+Protocollo di Ginevra (1979),
+RS 0.632.231.53
+di cui carne del cosiddetto US-StyleBeef
+[b] quantità minima
+di cui carne della specie bovina della
+qualità «high grade», conforme alle
+disposizioni dell’Ufficio federale
+dell’agricoltura delle voci seguenti:
+
+[c] quantità minima
+di cui il rimanente:
+
+2000
+[a]
+
+0201. 2091
 3091
 0202. 2091
 3091
-[b] quantità minima
-di cui carne della specie bovina della
+
+700
+[b]
+
 0201. 1011
-qualità «high grade», conforme alle
 1091
-disposizioni dell’Ufficio federale
 2011
-dell’agricoltura delle voci seguenti:
 2091
 3011
 3091
@@ -6723,35 +6703,6 @@ dell’agricoltura delle voci seguenti:
 2091
 3011
 3091
-[c] quantità minima
-di cui il rimanente:
-0201. 2091
-3091
-0202. 2091
-3091
-0206. 1011
-2110
-di cui carne ovina delle voci
-0204. 1010
-seguenti:
-2110
-2210
-2310
-3010
-4110
-4210
-4310
-[d] quantità minima
-di cui carne equina delle voci
-0205. 0010
-seguenti:
-[e] quantità minima
-
-2000
-[a]
-
-700
-[b]
 
 500
 [c]
@@ -6763,6 +6714,35 @@ seguenti:
 
 4000
 [e]
+
+05.72
+
+di cui carne ovina delle voci
+seguenti:
+
+0201. 2091
+3091
+0202. 2091
+3091
+0206. 1011
+2110
+0204. 1010
+2110
+2210
+2310
+3010
+4110
+4210
+4310
+
+05.73
+
+[d] quantità minima
+di cui carne equina delle voci
+seguenti:
+[e] quantità minima
+
+0205. 0010
 
 43
 
@@ -6798,7 +6778,8 @@ di foraggio concentrato:
 Prosciutto crudo essiccato all’aria
 Compreso nel contingente doganale
 preferenziale n. 101 di 1000 t secondo
-l’ordinanza dell’8 marzo 2002 sul libero scambio
+l’ordinanza dell’8 marzo 2002 sul
+libero scambio
 Prosciutto in scatola e altre conserve
 di carne suina
 
@@ -8128,7 +8109,8 @@ del contingente (ADC)
 Quantitativo massimo
 
 Carni e frattaglie commestibili di animali delle specie bovina,
-suina, ovina, caprina, equina, asinina o mulesca, fresche, refrigerate o congelate
+suina, ovina, caprina, equina, asinina o mulesca, fresche,
+refrigerate o congelate
 Carni di animali delle specie bovina, suina, ovina, caprina,
 equina, asinina o mulesca, salate, secche o affumicate;
 carni e frattaglie commestibili di pollame di tutti i generi;

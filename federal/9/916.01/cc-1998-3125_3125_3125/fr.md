@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020801-fr-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20021001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 27 août 2002)
+du 7 décembre 1998 (Etat le 8 octobre 2002)
 
 Le Conseil fédéral suisse,
-vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril
-1998 sur l’agriculture (LAgr)1,
+vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
+29 avril 1998 sur l’agriculture (LAgr)1,
 vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées à
 améliorer les finances fédérales2,
 vu l’art 142, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes3,
@@ -90,12 +90,11 @@ Messages
 
 1 La transmission du courrier par télécopie ou message électronique, par exemple
 
-des demandes ou des offres, est admise à condition que l’original ou le support informatique autorisé par les autorités compétentes soit envoyé au destinataire le jour
-ouvrable suivant l’échéance du délai (le timbre postal fait foi ou, en cas de remise
-personnelle, la date de réception). Pour déterminer si la télécopie ou le message
-électronique a été remis à temps, la date et l’heure de la transmission imprimée sur
-la télécopie ou la date et l’heure de réception figurant sur le message électronique
-fait foi.7
+des demandes ou des offres, est admise à condition que l’original ou le support
+informatique autorisé par les autorités compétentes soit envoyé au destinataire le
+jour ouvrable suivant l’échéance du délai (le timbre postal fait foi ou, en cas de
+remise personnelle, la date de réception). Pour déterminer si la télécopie ou le message électronique a été remis à temps, la date et l’heure de la transmission imprimée
+sur la télécopie ou la date et l’heure de réception figurant sur le message électronique fait foi.7
 2 Si le message est incomplet ou incorrect, l’autorité compétente accorde au requé-
 
 rant un délai supplémentaire de trois jours ouvrables pour l’adapter.
@@ -220,7 +219,8 @@ douane: le détenteur de la part de contingent tarifaire doit l'annoncer à l’
 3 Le numéro du PGI de l’ayant droit à une part de contingent tarifaire qui importe le
 produit agricole doit être indiqué dans la déclaration en douane.
 4 Lorsque les parts de contingent tarifaire sont attribuées en fonction des quantités
-importées (chiffres comparatifs d’importation) ou d’après l’ordre d’arrivée des demandes de permis, sauf restriction, la quantité importée est imputée à la personne
+importées (chiffres comparatifs d’importation) ou d’après l’ordre d’arrivée des
+demandes de permis, sauf restriction, la quantité importée est imputée à la personne
 dont le PGI doit servir à l’importation du produit agricole selon l’al. 3.
 
 Art. 15
@@ -294,7 +294,8 @@ Attribution
 plus élevé offert.
 2 Au prix le plus bas pouvant être pris en considération, les attributions se feront, le
 cas échéant, en fonction de quantités réduites proportionnellement. Si la quantité
-attribuée est plus petite que la quantité minimale, l’enchérisseur peut retirer son offre.
+attribuée est plus petite que la quantité minimale, l’enchérisseur peut retirer son
+offre.
 3 Lorsque le contingent tarifaire mis en adjudication n’a pas été entièrement attribué,
 le solde peut:
 
@@ -365,13 +366,14 @@ Envois
 
 Peuvent être importées sans PGI, des quantités n’excédant pas 20 kg brut ou 20 l
 lorsqu’il s’agit de produits agricoles qui ne font pas l’objet d’un contingent tarifaire.
-L’exception ne concerne pas les envois de produits de la position tarifaire ex
-1209.9100.
+L’exception ne concerne pas les envois de produits de la position tarifaire
+ex 1209.9100.
 Art. 2411
 
 Trafic des voyageurs
 
-Dans le trafic des voyageurs, l’importation de produits agricoles destinés aux besoins privés n’est pas soumise au PGI.
+Dans le trafic des voyageurs, l’importation de produits agricoles destinés aux
+besoins privés n’est pas soumise au PGI.
 
 10
 11
@@ -431,7 +433,8 @@ Art. 27
 
 Modification des annexes
 
-Le Département fédéral de l’économie (DFE) peut, après avoir consulté le Département fédéral des finances (Administration fédérale des douanes), modifier les annexes 5 et 6.
+Le Département fédéral de l’économie (DFE) peut, après avoir consulté le Département fédéral des finances (Administration fédérale des douanes), modifier les
+annexes 5 et 6.
 
 Chapitre 5:
 Relevé des données, émoluments et mesures de sauvegarde
@@ -616,8 +619,8 @@ en caractères italiques gras
 Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999 (RO 1999 3628). Mise à jour selon
 le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II al. 1 de l’O du 1er nov. 2000
 (RO 2000 2838), le ch. 14 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I
-de l'O du 8 mars 2002 (RO 2002 1482) et le ch. I de l'O de l'OFAG du 23 juillet 2002
-(RO 2002 2677).
+des O du 8 mars 2002 (RO 2002 1482), du 26 juin 2002 (RO 2002 2506) et le ch. I de
+l'O de l'OFAG du 23 sept. 2002 (RO 2002 3122).
 
 916.01
 
@@ -2198,8 +2201,6 @@ destinés à la
 caisse générale
 de la Confédération
 
-Texte complémentaire
-
 (Fr.)
 
 (Fr.)
@@ -2253,6 +2254,8 @@ pour
 –
 –
 –
+
+Texte complémentaire
 
 pas de PGI exigé
 pas de PGI exigé
@@ -2269,251 +2272,112 @@ en caractères italiques gras
 Numéro du
 tarif
 
-ex 0602. 2011
-ex
-2011
-ex
-2019
-ex
-2019
-ex
-2021
-ex
-2021
-ex
-2029
-ex
-2029
-ex
-2031
-ex
-2031
-ex
-2039
-ex
-2039
-ex
-2041
-ex
-2041
-ex
-2049
-ex
-2049
-ex
-2071
-ex
-2071
-ex
-2072
-ex
-2072
-ex
-2081
-ex
-2081
-ex
-2082
-ex
-2082
-
 Droit de
 douane par
 100 kg brut
 [1]
 
 Parts des droits
-de douane
-à affectation
+de douane à affectation
 spéciale
+
+(Fr.)
+
+(Fr.)
+
+(%) pour
+
+0602. 2011 1500.00
+2019 1500.00
+2021 450.00
+2029 450.00
+2031 750.00
+2039 750.00
+2041 125.00
+2049 125.00
+2071 500.00
+2072 200.00
+2081 150.00
+2082 150.00
+
+7.00
+5.00
+7.00
+5.00
+7.00
+5.00
+7.00
+5.00
+7.00
+7.00
+5.00
+5.00
+
+0.5
+0.3
+1.6
+1.1
+0.9
+0.7
+5.6
+4.0
+1.4
+3.5
+3.3
+3.3
+
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
+[2]
 
 Fonds résiduels
 destinés à la
 caisse générale
 de la Confédération
+(Fr.)
+
+(%)
+
+1493.00
+1495.00
+443.00
+445.00
+743.00
+745.00
+118.00
+120.00
+493.00
+193.00
+145.00
+145.00
+
+99.5
+99.7
+98.4
+98.9
+99.1
+99.3
+94.4
+96.0
+98.6
+96.5
+96.7
+96.7
 
 Texte complémentaire
 
-(Fr.)
-
-(Fr.)
-
-(%)
-
-pour
-
-(Fr.)
-
-(%)
-
-1743.00
-7.00
-1743.00
-5.00
-510.00
-7.00
-510.00
-5.00
-1743.00
-7.00
-1743.00
-5.00
-510.00
-7.00
-510.00
-5.00
-1875.00
-7.00
-1875.00
-5.00
-200.00
-7.00
-200.00
-5.00
-
-7.00
-7.00
-5.00
-5.00
-7.00
-7.00
-5.00
-5.00
-7.00
-7.00
-5.00
-5.00
-7.00
-7.00
-5.00
-5.00
-7.00
-7.00
-7.00
-5.00
-5.00
-7.00
-5.00
-5.00
-
-0.4
-100.0
-0.3
-100.0
-1.4
-100.0
-1.0
-100.0
-0.4
-100.0
-0.3
-100.0
-1.4
-100.0
-1.0
-100.0
-0.4
-100.0
-0.4
-100.0
-2.5
-100.0
-2.5
-100.0
-
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-[2]
-
-1736.00
-0.00
-1738.00
-0.00
-503.00
-0.00
-505.00
-0.00
-1736.00
-0.00
-1738.00
-0.00
-503.00
-0.00
-505.00
-0.00
-1868.00
-0.00
-1868.00
-0.00
-195.00
-0.00
-195.00
-0.00
-
-99.6
-0.0
-99.7
-0.0
-98.6
-0.0
-99.0
-0.0
-99.6
-0.0
-99.7
-0.0
-98.6
-0.0
-99.0
-0.0
-99.6
-0.0
-99.6
-0.0
-97.5
-0.0
-97.5
-0.0
-
-[3]
-[3]
-[3]
-[3]
-[3]
-[3]
-[3]
-[3]
-[3]
-[3]
-[3]
-[3]
-
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
+[1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
+gras
 [2] Fonds pour la protection des plantes, art. 157 LAgr
-[3] Dans le cadre d’une importation selon l’art. 18 de l’O du 7 déc. 1998 sur l’importation et
-l’exportation de légumes, de fruits et de plantes horticoles (RS 916.121.10)
 
 16
 
@@ -3152,20 +3016,6 @@ aliments pour animaux et oléagineux
 Numéro
 du tarif
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
 0505.9011
 0511.9919
 0713.1011
@@ -3182,70 +3032,6 @@ du tarif
 0713.9092
 0802.2110
 
-16.00
-15.00
-20.00
-4.85
-20.00
-0.35
-1.90
-19.00
-4.85
-19.00
-0.35
-1.90
-20.00
-4.85
-10.00
-
-0508.0091
-0708.9010
-0713.1012
-0713.2011
-0713.2092
-0713.3191
-0713.3213
-0713.3312
-0713.3911
-0713.3992
-0713.4091
-0713.5014
-0713.9012
-0714.1010
-0802.2120
-
-14.00
-20.00
-2.00
-20.00
-4.85
-19.00
-1.25
-1.90
-19.00
-4.85
-19.00
-0.35
-2.00
-23.00
-11.40
-
-0511.9110
-0709.9091
-0713.1013
-0713.2012
-0713.3111
-0713.3192
-0713.3291
-0713.3313
-0713.3912
-0713.4011
-0713.4092
-0713.5091
-0713.9013
-0714.2010
-0802.2210
-
 20
 
 Droit de
@@ -3255,18 +3041,64 @@ douane
 Numéro
 du tarif
 
+16.00 0508.0091
+15.00 0708.9010
+18.00 * 0713.1012
+4.85 0713.2011
+18.00 * 0713.2092
+0.35 0713.3191
+1.70 * 0713.3213
+17.00 * 0713.3312
+4.85 0713.3911
+17.00 * 0713.3992
+0.35 0713.4091
+1.70 * 0713.5014
+18.00 * 0713.9012
+4.85 0714.1010
+10.00 0802.2120
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+14.00 0511.9110
+18.00 * 0709.9091
+1.80 * 0713.1013
+18.00 * 0713.2012
+4.85 0713.3111
+17.00 * 0713.3192
+1.25 0713.3291
+1.70 * 0713.3313
+17.00 * 0713.3912
+4.85 0713.4011
+17.00 * 0713.4092
+0.35 0713.5091
+1.80 * 0713.9013
+23.00 0714.2010
+9.65 * 0802.2210
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
 0.00 0511.9911
-23.00 * 0712.9070
+25.00 * 0712.9070
 1.25 0713.1091
-2.00 0713.2013
-19.00 0713.3112
+1.80 * 0713.2013
+17.00 * 0713.3112
 4.85 0713.3211
-19.00 0713.3292
+17.00 * 0713.3292
 1.25 0713.3391
-1.90 0713.3913
-19.00 0713.4012
+1.70 * 0713.3913
+17.00 * 0713.4012
 4.85 0713.5012
-19.00 0713.5092
+17.00 * 0713.5092
 0.35 0713.9091
 20.00 0714.9010
 13.00 0802.2220
@@ -3276,20 +3108,20 @@ douane
 [1]
 
 15.00
-23.00 *
-20.00
+25.00 *
+18.00 *
 0.35
-1.90
-19.00
+1.70 *
+17.00 *
 4.85
-19.00
+17.00 *
 1.25
-1.90
-19.00
+1.70 *
+17.00 *
 4.85
-20.00
+18.00 *
 18.00
-11.40
+9.65 *
 
 916.01
 
@@ -3370,7 +3202,7 @@ du tarif
 0.95 1003.0030
 49.00 1003.0070
 0.95 1004.0031
-3.25 * 1005.1000
+3.25 1005.1000
 43.90 1005.9030
 10.00 1006.2010
 13.00 1006.4010
@@ -3379,17 +3211,17 @@ du tarif
 0.95 1008.3030
 28.35 1008.9031
 25.00 1008.9071
-31.00 * 1102.1031
+31.00 1102.1031
 19.00 1102.3021
 30.00 1103.1111
 30.00 1103.1310
-32.00 * 1103.1921
+32.00 1103.1921
 20.00 1103.1991
 30.00 1103.2021
 33.00 1104.1210
 30.00 1104.1921
 37.00 1104.2210
-28.00 * 1104.2911
+30.00 * 1104.2911
 8.00 1104.2931
 33.00 1104.3011
 92.60 1104.3070
@@ -3400,7 +3232,7 @@ du tarif
 10.35 1108.1220
 10.35 1108.1420
 10.35 1108.1992
-17.00 1201.0021
+14.00 * 1201.0021
 0.10 1201.0027
 0.10 1202.1023
 0.10 1202.2010
@@ -3424,25 +3256,25 @@ douane
 Numéro
 du tarif
 
-8.15 0802.3210
+6.90 * 0802.3210
 8.00 0813.5012
 15.00 0901.9011
 25.00 1001.1050
 25.00 1001.9050
-26.00 * 1002.0050
-13.50 * 1003.0040
-27.00 * 1003.0080
-6.50 * 1004.0039
+26.00 1002.0050
+13.50 1003.0040
+27.00 1003.0080
+6.50 1004.0039
 49.00 1005.9010
-23.00 * 1005.9040
+25.00 * 1005.9040
 0.95 1006.2020
 3.35 1006.4020
 0.50 1008.1010
 0.95 1008.2030
 16.00 1008.3040
-25.00 * 1008.9032
+25.00 1008.9032
 0.75 1101.0012
-28.00 * 1102.2012
+28.00 1102.2012
 19.00 1102.9012
 4.85 1103.1112
 4.85 1103.1320
@@ -3458,8 +3290,8 @@ du tarif
 22.00 1104.3081
 17.00 1105.2021
 22.00 1107.1011
-20.00 1107.2011
-22.00 1108.1110
+22.00 * 1107.2011
+24.00 * 1108.1110
 0.00 1108.1310
 3.00 1108.1911
 5.00 1108.2010
@@ -3478,7 +3310,7 @@ du tarif
 6.00 1205.9051
 0.10 1205.9057
 59.10 1206.0024
-1.50 1206.0041
+4.50 * 1206.0041
 
 Droit de
 douane
@@ -3492,31 +3324,31 @@ du tarif
 1.00 1001.1011
 2.50 1001.9011
 2.50 1002.0011
-2.60 * 1003.0010
-0.80 * 1003.0061
-4.05 * 1004.0010
+2.60 1003.0010
+0.80 1003.0061
+4.05 1004.0010
 43.90 1004.0040
 0.85 1005.9021
-2.30 * 1006.1010
+2.50 * 1006.1010
 11.00 1006.3010
 16.00 1007.0010
 0.95 1008.1030
 3.00 1008.2040
 0.50 1008.9013
-2.50 * 1008.9041
+2.50 1008.9041
 30.00 1101.0031
-25.00 * 1102.2021
-28.00 * 1102.9021
+27.00 * 1102.2021
+28.00 1102.9021
 30.00 1103.1191
-28.00 * 1103.1911
-26.00 * 1103.1931
+30.00 * 1103.1911
+26.00 1103.1931
 33.00 1103.2011
-32.00 * 1103.2091
-29.00 * 1104.1911
-35.00 * 1104.1991
-22.00 * 1104.2310
+32.00 1103.2091
+29.00 1104.1911
+35.00 1104.1991
+22.00 1104.2310
 29.00 1104.2921
-30.00 * 1104.2991
+30.00 1104.2991
 74.10 1104.3021
 22.00 1104.3091
 18.00 1106.1010
@@ -3527,7 +3359,7 @@ du tarif
 6.35 1108.1912
 10.35 1108.2020
 24.70 1201.0024
-1.70 1202.1010
+1.40 * 1202.1010
 44.35 1202.1026
 0.10 1202.2023
 0.10 1203.0010
@@ -3547,16 +3379,16 @@ Droit de
 douane
 [1]
 
-8.15
+6.90 *
 15.00
 11.90
 46.00
 61.00
 56.50
-15.40 *
+15.40
 48.00
-13.00 *
-10.35 *
+13.00
+11.25 *
 0.95
 3.35
 0.95
@@ -3565,7 +3397,7 @@ douane
 62.00
 0.95
 27.00
-25.00 *
+27.00 *
 30.00
 38.00
 38.00
@@ -3580,8 +3412,8 @@ douane
 34.60
 10.35
 22.00
-19.00
-21.00
+21.00 *
+23.00 *
 2.00
 0.00
 5.00
@@ -3670,8 +3502,8 @@ Numéro
 du tarif
 
 59.10 1206.0056
-1.25 1207.1023
-1.25 1207.2010
+2.40 * 1207.1023
+2.40 * 1207.2010
 21.80 1207.2026
 0.10 1207.3023
 0.10 1207.4010
@@ -3704,20 +3536,20 @@ du tarif
 0.00 1515.9091
 9.00 1517.9010
 23.00 1702.3021
-3.00 * 1702.9011
+3.00 1702.9011
 2.00 2102.1091
 18.00 2301.1011
-18.00 * 2302.2011
-18.00 * 2302.4021
+18.00 2302.2011
+18.00 2302.4021
 0.00 2303.1012
 26.00 2304.0010
-8.00 2306.3010
+10.00 * 2306.3010
 11.00 2306.6010
 17.00 2308.0030
 10.00 2309.9011
 20.00 2309.9089
 25.00 3809.1010
-11.00 * 3824.1010
+11.00 3824.1010
 
 Droit de
 douane
@@ -3727,7 +3559,7 @@ Numéro
 du tarif
 
 0.10 1206.0057
-62.20 1207.1024
+63.25 * 1207.1024
 6.00 1207.2021
 0.10 1207.2027
 65.15 1207.3024
@@ -3740,7 +3572,7 @@ du tarif
 13.00 1207.9922
 0.10 1207.9926
 72.80 1207.9995
-17.00 1208.9010
+16.00 * 1208.9010
 1.90 1209.9911
 0.00 1212.2010
 19.00 1213.0091
@@ -3759,17 +3591,17 @@ du tarif
 0.00 1515.2910
 0.00 1515.5020
 40.00 1516.1010
-9.00 1518.0011
+12.00 * 1518.0011
 0.00 1702.3033
 0.00 1703.9091
 0.00 2102.2011
 27.00 2301.1019
 17.00 2302.2019
-18.00 * 2302.4022
+18.00 2302.4022
 23.00 2303.1018
-13.00 2305.0010
+11.00 * 2305.0010
 13.00 2306.4110
-15.00 2306.7010
+17.00 * 2306.7010
 6.00 2308.0040
 20.00 2309.9041
 20.00 3505.1010
@@ -3788,7 +3620,7 @@ Numéro
 du tarif
 
 0.10 1207.1010
-55.05 1207.1026
+56.20 * 1207.1026
 0.10 1207.2023
 0.10 1207.3010
 57.90 1207.3026
@@ -3801,7 +3633,7 @@ du tarif
 0.10 1207.9923
 0.10 1207.9991
 65.55 1207.9996
-19.00 1209.1010
+16.00 * 1209.1010
 22.00 1209.9912
 8.00 1212.9110
 0.00 1213.0099
@@ -3822,18 +3654,18 @@ du tarif
 17.00 1516.2010
 32.00 1518.0081
 0.00 1702.4011
-0.00 1802.0010
+8.00 * 1802.0010
 0.00 2102.2021
 27.00 2301.2010
 17.00 2302.3021
-18.00 * 2302.5010
+18.00 2302.5010
 0.00 2303.2010
 10.00 2306.1010
 12.00 2306.4910
 16.00 2306.9010
 14.00 2308.0050
 0.00 2309.9081
-3.00 3505.2010
+0.00 * 3505.2010
 17.00 3823.1210
 28.00 3825.9010
 
@@ -3842,7 +3674,7 @@ douane
 [1]
 
 9.00
-1.15
+2.20 *
 29.00
 17.00
 0.10
@@ -3873,19 +3705,19 @@ douane
 0.00
 0.00
 0.00
-18.00
+21.00 *
 16.00
 0.00
 0.00
 0.00
 0.00
+18.00
+18.00
 18.00 *
-18.00 *
-10.00
 1.00
 12.00
 2.00
-12.00
+15.00 *
 162.00
 25.00
 17.00
@@ -4414,9 +4246,6 @@ Droit de
 douane par
 100 kg brut
 [1]
-
-Texte complémentaire
-
 (Fr.)
 
 1701. 1100
@@ -4430,34 +4259,35 @@ Texte complémentaire
 3048
 4019
 4029
-9019
+1702. 9019
 9029
 9032
 9039
 
-40.00
-40.00
+47.00
+47.00
 18.70
-40.00
+47.00
 14.00
-40.00
+47.00
 18.70
-24.55
+29.35
 10.00
-40.00
-24.55
-40.00
-18.70
-24.55
-10.00
+47.00
+29.35
+47.00
+25.70
+29.35
+14.80
+
+Texte complémentaire
 
 pas de PGI exigé
 pas de PGI exigé
 pas de PGI exigé
 pas de PGI exigé
 
-[1] Les droits de douane qui s’écartent du tarif général sont imprimés
-en caractères italiques gras
+[1] Les droits de douane qui s’écartent du tarif général sont imprimés en caractères italiques gras
 
 18. Organisation du marché: vin, jus de raisin et moût de raisin
 Numéro du
@@ -4564,6 +4394,16 @@ pour
 
 90.0
 
+43.00
+
+10.0
+
+[2]
+
+387.00
+
+90.0
+
 Texte complémentaire
 
 (par hl)
@@ -4600,6 +4440,10 @@ brut)
 50.00
 (par hl)
 
+9019
+
+430.00
+
 27
 
 916.01
@@ -4607,14 +4451,13 @@ brut)
 Numéro du
 tarif
 
-9019
-
 Agriculture
 
 Droit de
 douane par
 100 kg brut
 [1]
+(Fr.)
 
 Parts des droits
 de douane
@@ -4628,8 +4471,6 @@ de la Confédération
 
 (Fr.)
 
-(Fr.)
-
 (%)
 
 pour
@@ -4637,18 +4478,6 @@ pour
 (Fr.)
 
 (%)
-
-430.00
-
-43.00
-
-10.0
-
-[2]
-
-387.00
-
-90.0
 
 3.60
 
@@ -7273,25 +7102,6 @@ ex
 916.01
 
 Importations agricoles
-
-Numéro du
-contingent
-tarifaire
-[1]
-
-Produit
-
-Numéro(s)
-du tarif
-
-[1]
-
-[1]
-
-Volume du
-contingent
-tarifaire (t)
-[1]
 
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
