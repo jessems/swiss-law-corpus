@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020101-it-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 28 dicembre 2001)
+del 7 dicembre 1998 (Stato 12 marzo 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -349,14 +349,14 @@ Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1o mar. 2000
 
 Importazione di prodotti agricoli
 
-Art. 24
+Art. 249
 
 916.01
 
-Traffico viaggiatori e di confine
+Traffico viaggiatori
 
-Nel traffico viaggiatori e di confine i prodotti agricoli destinati ad uso privato sono
-esenti da PGI.
+Nel traffico viaggiatori i prodotti agricoli destinati ad uso privato sono esenti da
+PGI.
 
 Sezione 2: Prodotti agricoli con contingente doganale
 Art. 25
@@ -381,13 +381,13 @@ b.
 autorizzare l’importazione all’ADC senza computo nel contingente doganale
 da ripartire importazioni uniche in quantitativi esigui e in condizioni particolari.
 
-Art. 26
+Art. 2610
 
-Traffico viaggiatori e di confine
+Traffico viaggiatori
 
-1 Nel traffico viaggiatori e di confine l’importazione di prodotti agricoli per i quali è
+1 Nel traffico viaggiatori l’importazione di prodotti agricoli per i quali è previsto un
 
-previsto un contingente doganale è permessa per uso privato:
+contingente è permessa per uso privato:
 a.
 
 senza PGI nelle quantità di cui all’allegato 5 e
@@ -396,11 +396,9 @@ b.
 
 all’ADC senza computo nel contingente nelle quantità di cui all’allegato 6.
 
-2 L’articolo 9a capoverso 1 lettera a dell’ordinanza del 10 luglio 19269 sulle dogane
+2 L’articolo 5 dell’ordinanza del 30 gennaio 200211 sul traffico viaggiatori non si
 
-e l’articolo 1 del decreto del Consiglio federale del 9 maggio 196710 concernente
-agevolazioni tributarie nel traffico viaggiatori non si applicano alle merci soggette a
-dazio doganale secondo l’aliquota di dazio fuori contingente.
+applica ai quantitativi soggetti a dazio secondo l’aliquota di dazio fuori contingente.
 Art. 27
 
 Modifica degli allegati
@@ -411,8 +409,12 @@ e 6.
 
 9
 10
+11
 
-RS 631.01
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 30 gen. 2002 sul traffico viaggiatori,
+in vigore dal 1° mar. 2002 (RS 631.251.1).
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 30 gen. 2002 sul traffico viaggiatori,
+in vigore dal 1° mar. 2002 (RS 631.251.1).
 RS 631.251.1
 
 7
@@ -433,7 +435,7 @@ alla situazione del mercato.
 2 I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed essere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
 
 Sezione 2: Tasse
-Art. 2911
+Art. 2912
 Obbligo di versare le tasse
 Lo scarico di importazioni con PGI sottostà al versamento di una tassa; per scarico si
 intende ogni singolo lotto sdoganato.
@@ -441,22 +443,22 @@ Art. 30
 
 Disposizioni generali
 
-Sono applicabili per analogia le disposizioni generali dell’ordinanza sulle tasse dell’UFAG del 7 dicembre 199812.
+Sono applicabili per analogia le disposizioni generali dell’ordinanza sulle tasse dell’UFAG del 7 dicembre 199813.
 Art. 31
 
 Aliquote di tassa
 
 Le aliquote di tassa sono stabilite nell’allegato 7.
-Art. 3213
+Art. 3214
 
 Sezione 3: Provvedimenti di salvaguardia
 Art. 33
 1 D’intesa con il Dipartimento federale delle finanze (Amministrazione federale
 delle dogane) il DFE adotta i provvedimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle clausole di salvaguardia previste da accordi internazionali nel settore agricolo.
 
-11
 12
 13
+14
 
 8
 
@@ -515,7 +517,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 Agricoltura
 
-Allegato 114
+Allegato 115
 (art. 5)
 
 Elenco delle aliquote di dazio applicabili all’importazione
@@ -570,14 +572,14 @@ Testo complementare
 [1] In corsivo e grassetto le aliquote di dazio
 che divergono dalla tariffa generale
 
-14
+15
 
 10
 
 Nuovo testo giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628). Aggiornato giusta il
 n. I dell’O del 13 dic. 1999 (RU 1999 3622), il n. II cpv. 1 dell’O del 1° nov. 2000
 (RU 2000 2838), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091) e il n. I dell’O
-dell’UFAG del 17 dic. 2001 (RU 2001 3548).
+dell’UFAG del 22 feb. 2002 (RU 2002 343).
 
 916.01
 
@@ -3063,7 +3065,7 @@ tariffa
 0.95 1003.0030
 49.00 1003.0070
 0.95 1004.0031
-1.50 * 1005.1000
+1.50 1005.1000
 43.90 1005.9030
 10.00 1006.2010
 13.00 1006.4010
@@ -3072,8 +3074,8 @@ tariffa
 0.95 1008.3030
 28.35 1008.9031
 20.00 1008.9071
-23.00 * 1102.1031
-20.00 1102.3021
+27.00 * 1102.1031
+17.00 * 1102.3021
 
 Aliquota
 di dazio
@@ -3100,23 +3102,23 @@ tariffa
 4.40 0802.3210
 8.00 0813.5012
 15.00 0901.9011
-22.00 * 1001.1050
-22.00 * 1001.9050
-19.00 * 1002.0050
-11.50 1003.0040
-23.00 1003.0080
-3.00 * 1004.0039
+22.00 1001.1050
+22.00 1001.9050
+23.00 * 1002.0050
+10.50 * 1003.0040
+21.00 * 1003.0080
+3.00 1004.0039
 49.00 1005.9010
-25.00 * 1005.9040
+25.00 1005.9040
 0.95 1006.2020
 3.35 1006.4020
 0.50 1008.1010
 0.95 1008.2030
 16.00 1008.3040
-20.00 * 1008.9032
+20.00 1008.9032
 0.60 1101.0012
-20.00 * 1102.2012
-20.00 1102.9012
+24.00 * 1102.2012
+17.00 * 1102.9012
 
 Aliquota
 di dazio
@@ -3126,7 +3128,7 @@ Voce di
 tariffa
 
 0.00 0511.9911
-25.00 * 0712.9070
+25.00 0712.9070
 1.25 0713.1091
 1.50 0713.2013
 14.00 0713.3112
@@ -3143,30 +3145,30 @@ tariffa
 13.00 0802.3220
 15.00 0813.5021
 1.00 1001.1011
-2.20 * 1001.9011
-2.20 * 1002.0011
-1.90 * 1003.0010
-0.70 1003.0061
-3.45 1004.0010
+2.20 1001.9011
+2.20 1002.0011
+2.30 * 1003.0010
+0.65 * 1003.0061
+3.15 * 1004.0010
 43.90 1004.0040
 0.85 1005.9021
-2.50 * 1006.1010
+2.50 1006.1010
 11.00 1006.3010
-17.00 1007.0010
+14.00 * 1007.0010
 0.95 1008.1030
 3.00 1008.2040
 0.50 1008.9013
-2.00 * 1008.9041
-27.00 * 1101.0031
-28.00 * 1102.2021
-23.00 * 1102.9021
+2.00 1008.9041
+27.00 1101.0031
+28.00 1102.2021
+23.00 1102.9021
 
 Aliquota
 di dazio
 [1]
 
 15.00
-25.00 *
+25.00
 15.00
 0.35
 1.40
@@ -3186,10 +3188,10 @@ di dazio
 46.00
 61.00
 56.50
-13.10
+11.95 *
 48.00
-6.00 *
-11.25 *
+6.00
+11.25
 0.95
 3.35
 0.95
@@ -3197,8 +3199,8 @@ di dazio
 0.10
 62.00
 0.95
-24.00 *
-28.00 *
+24.00
+28.00
 25.00
 
 916.01
@@ -3271,19 +3273,26 @@ di dazio
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
 25.00 1103.1111
-27.00 * 1103.1310
-24.00 * 1103.1921
-21.00 1103.1991
-27.00 * 1103.2021
+27.00 1103.1310
+28.00 * 1103.1921
+18.00 * 1103.1991
+27.00 1103.2021
 28.00 1104.1210
-27.00 * 1104.1921
+27.00 1104.1921
 32.00 1104.2210
-30.00 * 1104.2911
+30.00 1104.2911
 8.00 1104.2931
 30.00 1104.3011
 92.60 1104.3070
-22.50 * 1105.1021
+22.50 1105.1021
 25.00 1106.3010
 10.35 1107.1094
 10.35 1107.2094
@@ -3327,6 +3336,118 @@ tariffa
 11.00 1214.9011
 0.00 1501.0013
 
+4.85
+4.85
+10.35
+10.35
+38.00
+10.35
+10.35
+10.35
+37.00
+10.35
+80.25
+22.00
+17.00
+22.00
+17.00
+19.00
+0.00
+3.00
+5.00
+0.10
+0.10
+52.70
+19.00
+1.15
+84.70
+4.00
+0.10
+53.60
+6.00
+0.10
+53.60
+6.00
+0.10
+60.00
+1.50
+1.10
+62.20
+6.00
+0.10
+65.15
+15.00
+0.10
+29.00
+6.00
+0.10
+57.90
+13.00
+0.10
+72.80
+14.00
+1.90
+0.00
+19.00
+11.00
+21.00
+
+1103.1112
+1103.1320
+1103.1922
+1103.1993
+1103.2022
+1104.1220
+1104.1922
+1104.2230
+1104.2912
+1104.2933
+1104.3012
+1104.3081
+1105.2021
+1107.1011
+1107.2011
+1108.1110
+1108.1310
+1108.1911
+1108.2010
+1201.0023
+1201.0091
+1202.1024
+1202.2021
+1202.2027
+1203.0024
+1204.0021
+1204.0027
+1205.1024
+1205.1051
+1205.1057
+1205.9024
+1205.9051
+1205.9057
+1206.0024
+1206.0041
+1206.0057
+1207.1024
+1207.2021
+1207.2027
+1207.3024
+1207.4021
+1207.4027
+1207.5024
+1207.6021
+1207.6027
+1207.9115
+1207.9922
+1207.9926
+1207.9995
+1208.9010
+1209.9911
+1212.2010
+1213.0091
+1214.9019
+1501.0022
+
 Aliquota
 di dazio
 [1]
@@ -3334,79 +3455,20 @@ di dazio
 Voce di
 tariffa
 
-4.85 1103.1112
-4.85 1103.1320
-10.35 1103.1922
-10.35 1103.1993
-38.00 1103.2022
-10.35 1104.1220
-10.35 1104.1922
-10.35 1104.2230
-37.00 1104.2912
-10.35 1104.2933
-80.25 1104.3012
-22.00 1104.3081
-17.00 1105.2021
-22.00 1107.1011
-17.00 1107.2011
-19.00 1108.1110
-0.00 1108.1310
-3.00 1108.1911
-5.00 1108.2010
-0.10 1201.0023
-0.10 1201.0091
-52.70 1202.1024
-19.00 1202.2021
-1.15 1202.2027
-84.70 1203.0024
-4.00 1204.0021
-0.10 1204.0027
-53.60 1205.1024
-6.00 * 1205.1051
-0.10 1205.1057
-53.60 1205.9024
-6.00 * 1205.9051
-0.10 1205.9057
-60.00 1206.0024
-1.50 1206.0041
-1.10 1206.0057
-62.20 1207.1024
-6.00 1207.2021
-0.10 1207.2027
-65.15 1207.3024
-15.00 1207.4021
-0.10 1207.4027
-29.00 1207.5024
-6.00 1207.6021
-0.10 1207.6027
-57.90 1207.9115
-13.00 1207.9922
-0.10 1207.9926
-72.80 1207.9995
-14.00 1208.9010
-1.90 1209.9911
-0.00 * 1212.2010
-19.00 1213.0091
-11.00 1214.9019
-21.00 1501.0022
-
 Aliquota
 di dazio
 [1]
 
-Voce di
-tariffa
-
-27.00 * 1103.1191
-30.00 * 1103.1911
-13.00 * 1103.1931
+27.00 1103.1191
+30.00 1103.1911
+13.00 1103.1931
 28.00 1103.2011
-24.00 * 1103.2091
-17.00 * 1104.1911
-28.00 1104.1991
-13.00 * 1104.2310
-26.00 * 1104.2921
-24.00 1104.2991
+28.00 * 1103.2091
+17.00 1104.1911
+26.00 * 1104.1991
+13.00 1104.2310
+26.00 1104.2921
+22.00 * 1104.2991
 74.10 1104.3021
 22.00 1104.3091
 18.00 1106.1010
@@ -3453,10 +3515,6 @@ tariffa
 9.00 1404.9010
 0.00 1501.0023
 
-Aliquota
-di dazio
-[1]
-
 38.00
 38.00
 4.85
@@ -3483,10 +3541,10 @@ di dazio
 15.00
 0.85
 50.70
-6.00 *
+6.00
 0.10
 60.80
-6.00 *
+6.00
 0.10
 60.80
 0.00
@@ -3559,6 +3617,13 @@ di dazio
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
 0.00 1502.0012
 0.00 1504.2010
 19.00 1506.0011
@@ -3567,15 +3632,15 @@ tariffa
 0.00 1511.1010
 0.00 1512.1911
 16.00 1513.1110
-3.00 1513.2911
+0.00 * 1513.2911
 16.00 1514.9110
 40.00 1515.2110
 0.00 1515.5011
 0.00 1515.9091
 9.00 1517.9010
-19.00 1702.3021
+23.00 * 1702.3021
 0.00 1702.9011
-2.00 * 2102.1091
+2.00 2102.1091
 18.00 2301.1011
 13.00 2302.2011
 13.00 2302.4021
@@ -3587,44 +3652,67 @@ tariffa
 10.00 2309.9011
 20.00 2309.9089
 25.00 3809.1010
-13.00 * 3824.1010
+8.00 * 3824.1010
 
-Aliquota
-di dazio
-[1]
+0.00
+0.00
+0.00
+45.00
+16.00
+0.00
+26.00
+0.00
+28.00
+0.00
+0.00
+0.00
+40.00
+9.00
+0.00
+0.00
+0.00
+27.00
+17.00
+13.00
+21.00
+7.00
+11.00
+15.00
+0.00
+20.00
+20.00
+31.00
+28.00
 
-Voce di
-tariffa
-
-0.00 1502.0019
-0.00 1504.3010
-0.00 1506.0012
-45.00 1507.9091
-16.00 1509.1010
-0.00 * 1511.9011
-26.00 1512.1991
-0.00 * 1513.1911
-28.00 1513.2991
-0.00 1514.9910
-0.00 1515.2910
-0.00 1515.5020
-40.00 1516.1010
-9.00 1518.0011
-0.00 1702.3033
-0.00 1703.9091
-0.00 2102.2011
-27.00 2301.1019
-17.00 2302.2019
-13.00 2302.4022
-21.00 2303.1018
-7.00 2305.0010
-11.00 2306.4110
-15.00 2306.7010
-0.00 2308.0040
-20.00 2309.9041
-20.00 3505.1010
-31.00 3823.1110
-28.00 3824.9091
+1502.0019
+1504.3010
+1506.0012
+1507.9091
+1509.1010
+1511.9011
+1512.1991
+1513.1911
+1513.2991
+1514.9910
+1515.2910
+1515.5020
+1516.1010
+1518.0011
+1702.3033
+1703.9091
+2102.2011
+2301.1019
+2302.2019
+2302.4022
+2303.1018
+2305.0010
+2306.4110
+2306.7010
+2308.0040
+2309.9041
+3505.1010
+3823.1110
+3824.9091
 
 Aliquota
 di dazio
@@ -3638,15 +3726,15 @@ tariffa
 13.00 1506.0019
 21.00 1508.1010
 0.00 1509.9010
-15.00 1511.9091
+25.00 * 1511.9091
 2.00 1512.2110
-33.00 * 1513.1991
+28.50 * 1513.1991
 16.00 1514.1110
 16.00 1515.1110
 40.00 1515.3010
 40.00 1515.9011
-6.00 1516.2010
-26.00 * 1518.0081
+21.00 * 1516.2010
+26.00 1518.0081
 0.00 1702.4011
 0.00 1802.0010
 0.00 2102.2021
@@ -3659,7 +3747,7 @@ tariffa
 16.00 2306.9010
 14.00 2308.0050
 0.00 2309.9081
-1.00 * 3505.2010
+1.00 3505.2010
 17.00 3823.1210
 28.00 3825.9010
 
@@ -3674,12 +3762,12 @@ di dazio
 16.00
 5.00
 0.00
-21.00 *
+16.50 *
 0.00
 0.00
 0.00
 0.00
-29.00
+23.00 *
 16.00
 0.00
 0.00
@@ -3687,7 +3775,7 @@ di dazio
 0.00
 13.00
 13.00
-10.00 *
+10.00
 1.00
 6.00
 2.00
@@ -4744,11 +4832,11 @@ che divergono dalla tariffa generale
 
 Agricoltura
 
-Allegato 215
+Allegato 216
 (art. 6)
 
 Prezzi soglia per gruppo di prodotti
-Voce di tariffa16
+Voce di tariffa17
 
 Designazione della merce
 
@@ -4828,9 +4916,9 @@ nonché 1802.0010 e
 2304. 0010
 3505. 1010
 
-15
-
 16
+
+17
 
 30
 
@@ -4877,11 +4965,11 @@ Importazione di prodotti agricoli
 
 916.01
 
-Allegato 317
+Allegato 318
 (art. 7)
 
 Valori indicativi d’importazione per foraggi
-Voce di tariffa18
+Voce di tariffa19
 
 Designazione della merce
 
@@ -4946,7 +5034,7 @@ Granoturco dolce, essiccato
 4091
 5012
 
-49.00 19
+49.00 20
 49.00
 49.00
 49.00
@@ -5012,10 +5100,10 @@ Topinambur
 
 0714.
 
-17
-
 18
+
 19
+20
 
 Stabilito dal Dipartimento federale dell’economia (cfr. art. 20 cpv. 2 e 4 LAgr RS 910.1). Nuovo testo giusta il n. I dell’O del DFE del 27 apr. 2001, in vigore dal
 1° lug. 2001 (RU 2001 1326). Aggiornato giusta il n. 14 dell’all. all’O del 3 lug. 2001,
@@ -5110,8 +5198,8 @@ Segala
 Orzo da semina
 Orzo
 
-95.00 20
-46.00 21
+95.00 21
+46.00 22
 
 0010
 0040
@@ -5193,8 +5281,8 @@ Altri cereali
 1007.
 1008.
 
-20
 21
+22
 
 32
 
@@ -5421,7 +5509,7 @@ Inulina
 Fave di soia intiere
 Fave di soia per la fabbricazione dell’olio
 
-61.00 22
+61.00 23
 61.00
 
 1010
@@ -5541,7 +5629,7 @@ Semi di cartamo
 
 1207.
 
-22
+23
 
 34
 
@@ -5641,7 +5729,7 @@ Fieno
 Navoni-rutabaga e barbabietole da foraggio (SS=90 %)
 ecc.
 
-38.00 23
+38.00 24
 32.00
 41.00
 
@@ -5661,7 +5749,7 @@ Altri grassi di maiale
 Grassi di volatili, greggi
 Altri grassi di volatili
 
-72.00 24
+72.00 25
 93.00
 72.00
 93.00
@@ -5717,8 +5805,8 @@ Grassi e oli di mammiferi marini
 1503.
 1504.
 
-23
 24
+25
 
 Nel contempo prezzo soglia.
 Nel contempo prezzo soglia.
@@ -5977,7 +6065,7 @@ Glucosio, allo stato solido
 Sciroppo di fruttosio
 Zucchero invertito, allo stato solido
 
-49.00 25
+49.00 26
 49.00
 49.00
 34.00
@@ -6010,7 +6098,7 @@ Lieviti morti
 Altri microrganismi monocellulari morti
 
 58.00
-60.00 26
+60.00 27
 64.00
 
 3011
@@ -6074,8 +6162,8 @@ Residui di molitura di legumi
 
 2302.
 
-25
 26
+27
 
 Nel contempo prezzo soglia.
 Nel contempo prezzo soglia.
@@ -6094,7 +6182,7 @@ Designazione della merce
 
 fr. per 100 kg
 
-76.00 27
+76.00 28
 47.00
 
 1018
@@ -6112,7 +6200,7 @@ Avanzi della fabbricazione della birra, essiccati
 
 Pannelli di soia (44 %)
 
-53.00 28
+53.00 29
 
 0010
 
@@ -6181,7 +6269,7 @@ Altri miscugli
 Destrina e altri amidi e fecole modificati
 Colle
 
-50.00 29
+50.00 30
 63.00
 
 9910
@@ -6242,9 +6330,9 @@ Altri acidi grassi industriali
 3809.
 3823.
 
-27
 28
 29
+30
 
 38
 
@@ -6284,7 +6372,7 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi di importazi
 
 Agricoltura
 
-Allegato 430
+Allegato 431
 (art. 10)
 
 Elenco
@@ -6402,7 +6490,7 @@ doganale
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
-30
+31
 
 40
 
@@ -7229,7 +7317,7 @@ Patate, comprese patate da semina
 14.2
 
 Aumento temporaneo del contingente doganale
-per il 200131
+per il 200132
 Prodotti a base di patate
 
 0701. 1010
@@ -7255,7 +7343,7 @@ Prodotti a base di patate
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
-31
+32
 
 48
 
@@ -8001,12 +8089,11 @@ Caseina
 
 Agricoltura
 
-Allegato 5
+Allegato 533
 (art. 26)
 
 Eccezioni all’obbligo di detenere un permesso generale
 d’importazione per importazioni private nel traffico viaggiatori
-e di confine
 Quantità giornaliera importata in chilogrammi lordi o litri, per persona
 Prodotto
 
@@ -8036,6 +8123,8 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o gassato
 Vino naturale bianco o rosso
 
+33
+
 56
 
 Quantitativo
@@ -8063,71 +8152,79 @@ illimitato
 illimitato
 illimitato
 
+Aggiornato giusta il n. 2 dell’all. 2 all’O del 30 gen. 2002 sul traffico viaggiatori,
+in vigore dal 1° mar. 2002 (RS 631.251.1).
+
 916.01
 
 Importazione di prodotti agricoli
 
-Allegato 6
+Allegato 634
 (art. 26)
 
-Importazioni private nel traffico viaggiatori e di confine
-Quantità giornaliera importata in chilogrammi lordi o litri, per persona
+Importazioni di merci per uso privato nel traffico viaggiatori
+Quantitativi ammessi all’importazione per giorno e persona in kg lordi o litri
 Prodotto
-
-Carni e frattaglie commestibili di animali della specie
-bovina, suina, ovina, caprina, equina, asinina o mulesca
-fresche, refrigerate o congelate
-Carni salate, secche o affumicate e prodotti di carne della specie
-bovina, suina, ovina o caprina, equina, asinina o mulesca
-Carne e prodotti di carne di volatili domestici
-Latte non concentrato e senza aggiunta di zuccheri
-o di altri dolcificanti
-Polvere di latte intero, anche con aggiunta di zuccheri
-o di altri dolcificanti
-Latticello, latte e crema coagulati, iogurt, chefir e altri tipi
-di latte e creme fermentati o acidificati, anche concentrati
-o con aggiunta di zuccheri o di altri dolcificanti o con aggiunta
-di aromatizzanti, di frutta o di cacao
-Burro
-Uova di volatili, in guscio
-Fiori recisi, freschi
-Legumi e ortaggi, freschi
-Legumi e ortaggi, congelati
-Patate
-Prodotti a base di patate
-Frutta fresca
-Prodotti di frutta
-Cereali panificabili
-Cereali speciali (orzo, avena, granoturco)
-Uve fresche per la torchiatura
-Succo d’uva, anche diluito con acqua o gassato
-Vino naturale bianco o rosso, invecchiato per almeno 17 anni
 
 Ammissione all’aliquota di dazio
 del contingente (ADC)
 Quantitativo massimo
 
-0.5 kg
-1.0 kg
-2.5 kg
-3.0 kg
-20.0 kg
+Carni e frattaglie commestibili di animali delle specie bovina,
+suina, ovina, caprina, equina, asinina o mulesca, fresche, refrigerate o congelate
+Carni di animali delle specie bovina, suina, ovina, caprina,
+equina, asinina o mulesca, salate, secche o affumicate;
+carni e frattaglie commestibili di pollame di tutti i generi;
+preparazioni di carne, frattaglie commestibili o sangue di
+animali delle specie bovina, suina, ovina, caprina, equina,
+asinina o mulesca nonché di pollame di tutti i generi
+Burro e crema di latte
+Latte e altri prodotti a base di latte
+Uova di volatili, in guscio
+Fiori recisi, freschi
+Ortaggi, freschi o congelati
+Frutta fresca
+Prodotti a base di patate
+Cereali e prodotti della macinazione, ad eccezione del riso
+Uve per la torchiatura
+Succhi di mele, di pere e d’uva, non fermentati,
+senza aggiunta di alcole; sidro di mele o di pere
+Vini naturali rossi e bianchi, importati da persone di età
+superiore ai 17 anni
 
-1.0 kg
-0.5 kg
-2.5 kg
-20.0 kg
-20.0 kg
-20.0 kg
-5.0 kg
-2.5 kg
-20.0 kg
-2.5 kg
-20.0 kg
-20.0 kg
-20.0 kg
-illimitato
-complessivi 20.0 l
+34
+
+complessivamente
+
+0,5 kg
+
+complessivamente
+complessivamente
+complessivamente
+
+3,5 kg
+1,0 kg
+5,0 kg
+2,5 kg
+20,0 kg
+20,0 kg
+20,0 kg
+2,5 kg
+20,0 kg
+20,0 kg
+
+complessivamente
+
+complessivamente
+
+3,0 l
+
+complessivamente
+
+20,0 l
+
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 30 gen. 2002 sul traffico viaggiatori,
+in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 57
 
@@ -8135,12 +8232,12 @@ complessivi 20.0 l
 
 Agricoltura
 
-Allegato 732
+Allegato 735
 (art. 31)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
 con l’estero
-Per importazioni con PGI sono riscosse le seguenti tasse di scarico33:
+Per importazioni con PGI sono riscosse le seguenti tasse di scarico36:
 Gruppi di merci
 
 Tassa per scarico in franchi
@@ -8167,8 +8264,8 @@ secca, conserve di carne ecc.
 j. Vino bianco e rosso, vini dolci e succo d’uva
 k. Cereali panificabili
 
-32
-33
+35
+36
 
 58
 
