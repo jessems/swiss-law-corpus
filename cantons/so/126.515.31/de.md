@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.515.31"
 title: "Verordnung über die Besoldungen der Ober-, Abteilungs- und Assistenzärzte der Kantonalen Psychiatrischen Klinik, des Kantonsspitals Olten und des Psychiatrischen Dienstes für Kinder und Jugendliche"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/75667/de"
+version: "2001-08-01"
+source: "https://www.lexfind.ch/tolv/75668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15078"
 format: "pdf"
 ---
@@ -19,9 +19,9 @@ Jugendliche
 RRB vom 10. November 1987
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 45 Absatz 1 des Gesetzes über das Staatspersonal vom 23.
+gestützt auf § 45 Absatz 1 des Gesetzes über das Staatspersonal vom
 1
-November 1941 )
+23. November 1941 )
 beschliesst:
 2
 
@@ -42,11 +42,12 @@ Spital und zu 35% an den Vertreter.
 3
 
 §§ 2-3. ... )
-§ 4. Als Ober- und Abteilungsärzte können nur Ärzte gewählt werden, die
-berechtigt sind, den Titel eines Spezialarztes FMH für das betreffende
+4
+
+§ 4. ) Als Ober- und Abteilungsarzt können nur Ärzte angestellt werden,
+die berechtigt sind, den Titel eines Spezialarztes FMH für das betreffende
 Fachgebiet zu führen. In besonderen Fällen können auch Bewerber mit
-anderen gleichwertigen Voraussetzungen gewählt werden. Die Wahl
-erfolgt durch den Regierungsrat auf Vorschlag des SanitätsDepartementes.
+andern gleichwertigen Voraussetzungen angestellt werden. Der Regierungsrat ist Anstellungsbehörde.
 § 5. Die Anfangsbesoldung ist unter Berücksichtigung der bisherigen Tätigkeit, der Ausbildung und des Alters festzusetzen. Dienstjahre in der
 gleichen Funktion in anderen Anstalten sind bei der Festsetzung der Anfangsbesoldung in der Regel voll anzurechnen.
 
@@ -56,13 +57,15 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
 
 BGS 126.1.
 § 1 Abs. 1 und 2 aufgehoben am 17. Mai 1995; GS 93, 543.
 §§ 2 und 3 aufgehoben am 17. Mai 1995.
+§ 4 Fassung vom 27. März 2001.
 
 1
 
@@ -113,30 +116,39 @@ Antritt des Ferien- oder Frei-Tages erfolgt.
 1
 
 § 9. ... )
-2
 
-§ 10. Die Verordnung tritt am 1. Januar 1988 in Kraft. ) Die Verordnung
-über die Besoldungen der Ober-, Abteilungs- und Assistenzärzte der
-Kantonalen Psychiatrischen Klinik, des Kantonsspitals Olten und des
-Psychiatrischen Dienstes für Kinder und Jugendliche vom 16. Dezember
-3
-1986 ) wird aufgehoben.
-_______________
+________________
 1
-
-)
-)
-
-2
-
-3
 
 )
 
 2
 
 § 9 aufgehoben am 17. Mai 1995; GS 93, 543.
+
+126.515.31
+1
+
+§ 10. Die Verordnung tritt am 1. Januar 1988 in Kraft. ) Die Verordnung
+über die Besoldungen der Ober-, Abteilungs- und Assistenzärzte der
+Kantonalen Psychiatrischen Klinik, des Kantonsspitals Olten und des
+Psychiatrischen Dienstes für Kinder und Jugendliche vom 16. Dezember
+2
+1986 ) wird aufgehoben.
+
+________________
+1
+
+)
+
+2
+
+)
+
 Inkrafttreten der Änderungen vom:
 - 29. Oktober 1990 am 1. Januar 1991;
-- 17. Mai 1995 am 1. Januar 1996.
+- 17. Mai 1995 am 1. Januar 1996;
+- 27. März 2001 am 1. August 2001.
 GS 90, 682.
+
+3
