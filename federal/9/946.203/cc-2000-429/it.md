@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2003-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20031219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20031219-it-pdf-a.pdf"
+version: "2004-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 30 dicembre 2003)
+del 2 ottobre 2000 (Stato 20 gennaio 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),3
@@ -233,10 +233,10 @@ Abrogato dal n. III cpv. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
 Commercio con l’estero
 
 Allegato 225
-(art. 1, 3 cpv. 1 e 2, 4 e 4a)
+(art. 1, 3 cpv 1 e 2, 4 e 4a)
 
-Persone fisiche e giuridiche, gruppi e organizzazioni soggetti
-ai provvedimenti previste agli articoli 1, 3, 4 et J
+Persone fisiche e giuridiche, gruppi e organizzazioni soggetti ai
+provvedimenti previste agli articoli 1, 3, 4 e 4a
 
 25
 
@@ -246,8 +246,8 @@ Il testo del presente allegato non è pubblicato nella RU. L’estratto è otten
 Segretariato di Stato dell’economia (Seco), settore Politica di controllo delle esportazioni
 e sanzioni, Belpstrasse 18, 3003 Berna. L’allegato può essere consultato anche su
 Internet: http://www.seco.admin.ch, accessibile tramite: Politica economica esterna,
-Sanzioni/Embarghi, Sanzioni della Svizzera. Fa fede soltanto la versione stampata
-(vedi RU 2003 5509).
+Sanzioni/Embarghi, Sanzioni della Svizzera. Fa fede soltanto la versione stampata.
+(RU 2004 337).
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
