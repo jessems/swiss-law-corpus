@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445"
 title: "Verordnung des EDI vom 26. Juni 1995 über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal (Hygieneverordnung, HyV)"
 short: "HyV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20000301-de-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20000701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ format: "pdf"
 Verordnung
 über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal1
 (Hygieneverordnung, HyV)
-vom 26. Juni 1995 (Stand am 22. Februar 2000)
+vom 26. Juni 1995 (Stand am 11. Juli 2000)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 10 Absatz 2 und 17 Absatz 4 der Lebensmittelverordnung
 vom 1. März 19952 (LMV)
-sowie Artikel 2 Absatz 2 der Verordnung vom 1. März 19953 über Gebrauchsgegenstände,
+sowie Artikel 2 Absatz 2 der Verordnung vom 1. März 19953
+über Gebrauchsgegenstände,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -104,25 +105,9 @@ Art. 4
 
 Untersuchungsmethoden
 
-Die amtliche Prüfung der Proben wird nach den Methoden von Kapitel 56
-«Mikrobiologie» (Ausgabe 1985 mit Nachtrag 1988) des Schweizerischen Lebensmittelbuches8 durchgeführt (Referenzmethoden). Andere Untersuchungsmethoden
-sind zulässig, wenn sie nachweislich zu gleichen Beurteilungen führen wie die Referenzmethoden.9
-
-7
-8
-9
-
-2
-
-Aufgehoben durch Ziff. I der V des EDI vom 31. Jan. 2000 (AS 2000 368).
-In der AS nicht veröffentlicht; zu beziehen bei der Eidgenössischen Drucksachen- und
-Materialzentrale, 3000 Bern.
-Fassung des Satzes gemäss Ziff. I der V des EDI vom 31. Jan. 2000, in Kraft seit 1. März
-2000 (AS 2000 368).
-
-Hygieneverordnung
-
-817.051
+Die amtliche Prüfung der Proben wird nach den Methoden von Kapitel 56 „Mikrobiologie„ (Ausgabe 2000) des Schweizerischen Lebensmittelbuches8 durchgeführt
+(Referenzmethoden).9 Andere Untersuchungsmethoden sind zulässig, wenn sie
+nachweislich zu gleichen Beurteilungen führen wie die Referenzmethoden.10
 
 2. Abschnitt: Hygiene-Anforderungen beim Umgang mit Lebensmitteln
 Art. 5
@@ -130,11 +115,28 @@ Art. 5
 Räume und Installationen
 
 Die der Herstellung, Verarbeitung, Lagerung oder Abgabe von Lebensmitteln dienenden Räume und Installationen sowie die für den Transport von Lebensmitteln
+7
+8
+9
+10
+
+2
+
+Aufgehoben durch Ziff. I der V des EDI vom 31. Jan. 2000 (AS 2000 368).
+In der AS nicht veröffentlicht; zu beziehen bei der EDMZ, 3003 Bern.
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2000 (AS 2000 1764).
+Fassung des Satzes gemäss Ziff. I der V des EDI vom 31. Jan. 2000, in Kraft seit 1. März
+2000 (AS 2000 368).
+
+Hygieneverordnung
+
+817.051
+
 verwendeten Fahrzeuge müssen sauber und instand gehalten sein. Sie müssen so
 konzipiert und gebaut sein, dass:
-a.10 eine angemessene Reinigung und, wenn nötig, eine Desinfektion möglich
+a.11 eine angemessene Reinigung und, wenn nötig, eine Desinfektion möglich
 ist;
-b.11 geeignete, kontrollierbare Temperaturbedingungen herrschen;
+b.12 geeignete, kontrollierbare Temperaturbedingungen herrschen;
 c.
 
 eine hinreichende natürliche oder mechanische Belüftung vorhanden ist,
@@ -178,16 +180,23 @@ Art. 6
 Mobile Lebensmittelauslagen
 
 Für Marktstände und ähnliche mobile Lebensmittelauslagen gelten folgende Anforderungen:
-a.12 Sie müssen über geeignete Bedienungswerkzeuge sowie nötigenfalls über
+a.13 Sie müssen über geeignete Bedienungswerkzeuge sowie nötigenfalls über
 eine Waschgelegenheit und eine Vorrichtung für die Aufnahme von Abfällen verfügen.
-b.
 
-10
 11
 12
+13
+
+b.
 
 Die Arbeits- und Verkaufstische müssen:
 1. aus glattem, gut zu reinigendem Material bestehen,
+2. geeignete Schutzvorrichtungen aufweisen, um die Waren vor dem
+Publikum, vor Tieren und vor Umwelteinflüssen zu schützen.
+
+c.
+
+Zur Vorratshaltung leichtverderblicher oder einer Kühlvorschrift unterstellter Lebensmittel muss ein Kühlgerät vorhanden sein.
 
 Fassung gemäss Ziff. I der V des EDI vom 31. Jan. 2000, in Kraft seit 1. März 2000 (AS
 2000 368).
@@ -198,24 +207,15 @@ Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 321).
 
 817.051
 
+Art. 714
+
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-2.
-
-geeignete Schutzvorrichtungen aufweisen, um die Waren vor dem
-Publikum, vor Tieren und vor Umwelteinflüssen zu schützen.
-
-c.
-
-Zur Vorratshaltung leichtverderblicher oder einer Kühlvorschrift unterstellter Lebensmittel muss ein Kühlgerät vorhanden sein.
-
-Art. 713
 
 Kühlhaltung
 
 Die Kühlhaltung von Lebensmitteln muss mit geeigneten Temperaturmessgeräten
 sowie Kühl- und Tiefkühleinrichtungen jederzeit gesichert und im Rahmen der
-Selbstkontrolle (Art. 23 des Lebensmittelgesetzes14) kontrolliert werden.
+Selbstkontrolle (Art. 23 des Lebensmittelgesetzes15) kontrolliert werden.
 Art. 8
 
 Halten und Mitführen von Tieren
@@ -264,9 +264,10 @@ kommt, muss die für Trinkwasser geltenden Anforderungen erfüllen.
 
 deren Zwecken verwendet wird, die in keinem Zusammenhang mit Lebensmitteln
 stehen, ist gesondert zu- und abzuleiten. Die separaten Leitungssysteme müssen
+leicht identifizierbar sein, und es darf weder eine Verbindung zur Trinkwasserleitung noch die Möglichkeit des Rückflusses in diese bestehen.
 
-13
 14
+15
 
 4
 
@@ -276,8 +277,6 @@ SR 817.0
 Hygieneverordnung
 
 817.051
-
-leicht identifizierbar sein, und es darf weder eine Verbindung zur Trinkwasserleitung noch die Möglichkeit des Rückflusses in diese bestehen.
 
 3. Abschnitt:
 Lebensmittelsicherheit, Rohstoff- und Produktehygiene
@@ -341,18 +340,18 @@ wahren, welche die Vermehrung gesundheitsgefährdender oder verderbniserregender
 
 trennt aufzubewahren. Bei der Verarbeitung und Zubereitung (waschen, rüsten,
 usw.) sind zur Abgrenzung geeignete Vorkehrungen zu treffen.
+3 Rohstoffe, die mikrobielle Verderbnis zeigen oder mikrobielle Toxine enthalten,
+
+dürfen nicht mehr zu Lebensmitteln verarbeitet werden. Sie müssen als ungeniessbar
+bezeichnet und in separaten und gesicherten Behältnissen entsorgt werden.
 
 5
 
 817.051
 
+Art. 1316
+
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-3 Rohstoffe, die mikrobielle Verderbnis zeigen oder mikrobielle Toxine enthalten,
-
-dürfen nicht mehr zu Lebensmitteln verarbeitet werden. Sie müssen als ungeniessbar
-bezeichnet und in separaten und gesicherten Behältnissen entsorgt werden.
-Art. 1315
 
 Konserven
 
@@ -379,7 +378,7 @@ e.
 die Produkte eine atypische Sensorik aufweisen (z.B. bezüglich Geruch,
 Geschmack oder Farbe).
 
-Art. 1416
+Art. 1417
 
 Lebensmitteltemperaturen
 
@@ -403,7 +402,7 @@ Art. 15
 Lagerung und Transport
 
 Lebensmittel müssen so gelagert und transportiert werden, dass Kontaminationen
-soweit als möglich vermieden werden.17 In Behältnissen, welche auch für andere
+soweit als möglich vermieden werden.18 In Behältnissen, welche auch für andere
 Waren verwendet werden, dürfen sie nur dann transportiert oder gelagert werden,
 wenn jede Verunreinigung oder nachteilige Beeinflussung des Lebensmittels ausgeschlossen ist.
 Art. 16
@@ -412,9 +411,11 @@ Auslage und Verkauf
 
 Unverpackte Lebensmittel, die an Verkaufstellen oder in Verpflegungsstätten offen
 zur Selbstbedienung angeboten werden oder die den Konsumentinnen oder Konsumenten sonst zugänglich sind, dürfen dadurch nicht nachteilig beeinflusst werden.
-Zur Selbstbedienung müssen geeignete Bedienungswerkzeuge und Verpackungsma15
+Zur Selbstbedienung müssen geeignete Bedienungswerkzeuge und Verpackungsmaterialien vorhanden sein. Selbstbedienungsstellen dieser Art müssen durch das Verkaufspersonal überwacht werden.
+
 16
 17
+18
 
 6
 
@@ -424,10 +425,9 @@ Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 321).
 
 Hygieneverordnung
 
-817.051
-
-terialien vorhanden sein. Selbstbedienungsstellen dieser Art müssen durch das Verkaufspersonal überwacht werden.
 Art. 17
+
+817.051
 
 Entsorgung von Abfällen
 
@@ -474,9 +474,9 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Juli 198718 über die hygienisch-mikrobiologischen Anforderungen an Lebensmittel, Gebrauchs- und Verbrauchsgegenstände wird aufgehoben.
+Die Verordnung vom 1. Juli 198719 über die hygienisch-mikrobiologischen Anforderungen an Lebensmittel, Gebrauchs- und Verbrauchsgegenstände wird aufgehoben.
 
-18
+19
 
 [AS 1987 903, 1988 386]
 
@@ -504,19 +504,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-Schlussbestimmungen der Änderung vom 30. Januar 199819
+Schlussbestimmungen der Änderung vom 30. Januar 199820
 1
 
 Lebensmittel dürfen noch bis zum 31. Dezember 1999 nach bisherigem Recht
-(Fassung vom 26. Juni 199520) hergestellt, importiert und an Konsumentinnen und
+(Fassung vom 26. Juni 199521) hergestellt, importiert und an Konsumentinnen und
 Konsumenten abgegeben werden.
 2
 
 In Abweichung von Absatz 1 müssen die in den Anhängen 1 und 2 zu dieser Verordnung aufgeführten neuen Grenz- und Toleranzwerte unmittelbar ab Inkrafttreten
 eingehalten werden.
 
-19
 20
+21
 
 8
 
@@ -527,7 +527,7 @@ AS 1995 3445
 
 Hygieneverordnung
 
-Anhang 121
+Anhang 122
 (Art. 3 Abs. 1)
 
 Grenzwerte für Mikroorganismen
@@ -540,7 +540,7 @@ aw-Wert
 
 Methoden:
 
-Kapitel 56 «Mikrobiologie» des Schweizerischen Lebensmittelbuches22
+Kapitel 56 «Mikrobiologie» des Schweizerischen Lebensmittelbuches23
 
 Mikroorganismen
 
@@ -567,8 +567,8 @@ Salmonella spp.
 
 Koagulasepositive Staphylokokken
 
-21
 22
+23
 
 – nicht genussfertige Lebensmittel
 – genussfertige Lebensmittel, ausgenommen
@@ -629,7 +629,7 @@ In der AS nicht veröffentlicht; zu beziehen bei der EDMZ, 3003 Bern.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 223
+Anhang 224
 (Art. 3 Abs. 2)
 
 A. Toleranzwerte für Produkte
@@ -640,7 +640,7 @@ nn
 = nicht nachweisbar
 KBE = koloniebildende Einheit
 Kapitel 56 «Mikrobiologie» des Schweizerischen
-Lebensmittelbuches24
+Lebensmittelbuches25
 
 Produkt
 
@@ -726,8 +726,8 @@ oder Fonduemischungen aus Hartkäse
 8
 81
 
-23
 24
+25
 
 10
 
@@ -1039,12 +1039,6 @@ Koagulasepositive Staphylokokken
 Aerobe, mesophile Keime
 100 000/g
 
-13
-
-817.051
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 B. Toleranzwerte für Trinkwasser
 Produkt
 
@@ -1073,6 +1067,9 @@ nn/100ml
 nn/100ml
 nn/100ml
 nn/100ml
+20/ml
+nn/100 ml
+nn/100 ml
 
 11
 
@@ -1100,41 +1097,50 @@ Escherichia coli
 Enterokokken
 – im Verteilernetz
 wie 12
-– abgefüllt in
-wie 13
-Behältnisse
-Mineralwasser
-– an der Quelle
-Aerobe, mesophile Keime
-Escherichia coli
-Enterokokken
-Pseudomonas aeruginosa
-– abgefüllt in
-Escherichia coli
-Behältnisse
-Enterokokken
-Pseudomonas aeruginosa
-Eis als Zusatz zu
-Aerobe, mesophile Keime
-Speisen oder
-Escherichia coli
-Getränken
-Enterokokken
-Pseudomonas aeruginosa
 
 22
+
+Bemerkungen
+
+13
+
+817.051
+
 23
 3
 31
 
+– abgefüllt in
+Behältnisse
+Mineralwasser
+– an der Quelle
+
 32
+
+– abgefüllt in
+Behältnisse
+
 4
 
-14
+Eis als Zusatz zu
+Speisen oder
+Getränken
 
-20/ml
-nn/100 ml
-nn/100 ml
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+wie 13
+
+Aerobe, mesophile Keime
+Escherichia coli
+Enterokokken
+Pseudomonas aeruginosa
+Escherichia coli
+Enterokokken
+Pseudomonas aeruginosa
+Aerobe, mesophile Keime
+Escherichia coli
+Enterokokken
+Pseudomonas aeruginosa
 
 100/ml
 nn/100ml
@@ -1147,12 +1153,6 @@ nn/100ml
 nn/100ml
 nn/100ml
 nn/100ml
-
-Bemerkungen
-
-817.051
-
-Hygieneverordnung
 
 C. Toleranzwerte für Produktegruppen
 Produkt
@@ -1197,6 +1197,8 @@ Koagulasepositive Staphylokokken
 
 4
 
+14
+
 Toleranzwerte KBE
 
 Aerobe, mesophile Keime
@@ -1206,6 +1208,12 @@ Escherichia coli
 Koagulasepositive Staphylokokken
 1000/g
 Schimmelpilze
+
+von
+blossem
+Auge
+sichtbar
+verschimmelt
 
 Bemerkungen
 
@@ -1219,17 +1227,3 @@ festgelegt sind.
 wie unter Pkt. 1.
 
 wie unter Pkt. 1.
-
-von
-blossem
-Auge
-sichtbar
-verschimmelt
-
-15
-
-817.051
-
-16
-
-Lebensmittelpolizei und Gebrauchsgegenstände
