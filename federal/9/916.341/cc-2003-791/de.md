@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Verordnung vom 26. November 2003 über den Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)"
 short: "SV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.341
 
 (Schlachtviehverordnung, SV)
-vom 26. November 2003 (Stand am 30. Dezember 2003)
+vom 26. November 2003 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2, 23 Absatz 1, 48 Absatz 2, 49, 51 Absatz 1 und
@@ -446,21 +446,24 @@ sowie Festlegung der Einfuhrmengen
 
 1 Das Bundesamt legt höchstens einmal für jede Einfuhrperiode unter Berücksichti-
 
-gung der Marktlage mittels Verfügung die Menge der Fleisch- und Fleischwarenkategorien oder der darin enthaltenen Fleischstücke fest, die in der jeweiligen Einfuhrperiode eingeführt werden kann; es hört vorgängig die interessierten Kreise, die in
-der Regel durch die mit den Aufgaben nach Artikel 26 beauftragten Organisationen
-vertreten werden, an. Als Nierstücke gelten bei der Festlegung der Fleischstücke
+gung der Marktlage mittels Verfügung die Menge der Fleisch- und Fleischwarenkategorien oder der darin enthaltenen Fleischstücke fest, die in der jeweiligen Einfuhrperiode eingeführt werden kann; es hört vorgängig die interessierten Kreise, die
+in der Regel durch die mit den Aufgaben nach Artikel 26 beauftragten Organisationen vertreten werden, an. Als Nierstücke gelten bei der Festlegung der Fleischstücke
 Nierstücke ganz oder in gleicher Zahl zerlegt in Filet, Huft und Roastbeef.
 2 Ausgenommen von Absatz 1 sind die Fleisch- und Fleischwarenkategorien 5.77
 
 und 6.43.
 3 Als Einfuhrperiode gilt:
 
-6
-
 a.
+
+6
 
 für Fleisch von Tieren der Rindergattung sowie Schweinefleisch in Hälften:
 vier Wochen; die Einfuhrperioden dürfen sich zeitlich nicht überschneiden;
+
+Schlachtviehverordnung
+
+916.341
 
 b.
 
@@ -470,10 +473,6 @@ sowie für Schlachtnebenprodukte von Tieren der Rinder-, Schweine-, Pferde-, Sch
 c.
 
 für alle anderen Fleisch- und Fleischwarenkategorien: das Kalenderjahr.
-
-Schlachtviehverordnung
-
-916.341
 
 4 Das Bundesamt kann in begründeten Ausnahmefällen:
 
@@ -534,6 +533,12 @@ b.
 sich verpflichten, das einzuführende Fleisch ausschliesslich über eine eigene
 anerkannte Verkaufsstelle selbst zu vermarkten.
 
+7
+
+916.341
+
+Landwirtschaft
+
 2 Das Bundesamt anerkennt eine Verkaufsstelle, wenn sie:
 
 a.
@@ -541,12 +546,7 @@ a.
 gewerbsmässig ausschliesslich Fleisch rituell geschlachteter Tiere und daraus hergestellte Fleischerzeugnisse verkauft und mit einem Verkaufsladen
 oder -stand der Öffentlichkeit zugänglich ist;
 
-7
-
-916.341
 b.
-
-Landwirtschaft
 
 dafür sorgt, dass an gut sichtbarer Stelle der Hinweis «Koscher» oder
 «Koscherfleisch» bzw. «Halal» oder «Halalfleisch» in leicht lesbarer und
@@ -586,6 +586,10 @@ zugeteilten Zollkontingentsanteils.
 
 3 Die Zahlungsfrist beträgt vorbehältlich von Absatz 1 und 2:
 
+4
+
+8
+
 a.
 
 bei Zollkontingentsanteilen, die für die Dauer einer Kontingentsperiode
@@ -599,7 +603,13 @@ b.
 bei den übrigen Zollkontingentsanteilen 30 Tage nach Eröffnung des
 Zuschlags.
 
+SR 632.421.0
+
+Schlachtviehverordnung
+
 Art. 20
+
+916.341
 
 Sicherstellung
 
@@ -611,18 +621,6 @@ nach Artikel 43 der Finanzhaushaltverordnung vom 11. Juni 19905 gestattete Garan
 
 Umsatz, den sie aufgrund der Zollkontingentsanteile Schlachtvieh und Fleisch im
 zweiten Jahr vor der betreffenden Kontingentsperiode erzielte.
-4
-5
-
-8
-
-SR 632.421.0
-SR 611.01
-
-Schlachtviehverordnung
-
-916.341
-
 3 Bei Personen, die im zweiten Jahr vor der betreffenden Kontingentsperiode nicht
 
 Zollkontingentanteilsinhaber waren, richtet sich die Sicherstellung nach dem Durchschnitt des massgebenden Zuschlagspreises der betreffenden Kontingentsperiode.
@@ -662,37 +660,36 @@ Gesuche um Zollkontingentsanteile
 
 Gesuche um Zollkontingentsanteile sind dem Bundesamt auf dem dafür vorgesehenen Formular bis spätestens zum 15. August vor Beginn der Kontingentsperiode
 einzureichen.
+5
+
+SR 611.01
+
+9
+
+916.341
 Art. 24
+
+Landwirtschaft
 
 Ausnützung der Zollkontingentsanteile
 
 Zollkontingentanteilsinhaberinnen und -inhaber können die vom Bundesamt nach
 Artikel 16 festgelegten Einfuhrmengen entsprechend den ihnen zugeteilten Zollkontingentsanteilen ausnützen.
 
-9
-
-916.341
-
-Landwirtschaft
-
 4. Abschnitt: Verzicht auf die Verteilung
 Art. 25
-1 Bei Pâtés und Fleischgranulaten zur industriellen Herstellung von Fertigsuppen
+1 Bei Pâté, Terrinen, Fleischgranulat zur industriellen Herstellung von Fertigsuppen
 
-und -saucen (ex 1602.2071, ex 1602.4191, ex 1602.4210, ex 1602.4910, ex
-1602.5091, ex 1602.9011, ex 0210.1991, ex 0210.2010, ex 0210.9911 und
-ex 0210.9912), bei Fleisch und geniessbaren Schlachtnebenprodukten getrocknet
-und geniessbarem Mehl und Pulver von Fleisch und Schlachtnebenprodukten von
-Geflügel (ex 0210.9931, ex 0210.9941, ex 0210.9951, ex 0210.9961, ex 0210.9971
-und ex 0210.9981) und bei Diät- und Kindernährmittel (ex 1602.3110, ex 1602.3210
-und ex 1602.3910) der T-K Nrn. 5.7 und 6.4 wird auf eine Regelung zur Verteilung
-verzichtet.
+und -saucen, Mehl, Pulver und dergleichen (ex 0210.1991, ex 0210.2010,
+0210.9911, 0210.9912, ex 0210.9961, ex 0210.9971, ex 0210.9981, 1602.2071,
+ex 1602.3110, ex 1602.3210, ex 1602.3910, ex 1602.4910, ex 1602.5091,
+1602.9011) der Zollkontingente Nrn. 05 und 06 wird auf eine Regelung zur Verteilung verzichtet.6
 2 Bei
 
 genusstauglichen Schlachtnebenprodukten für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine (ex 0206.3091, ex 0206.4191 und
 ex 0206.4991) des T-K Nr. 5.7 wird auf eine Regelung zur Verteilung verzichtet.
 Die Einfuhren unterliegen den Reversbestimmungen von Artikel 18 des Zollgesetzes
-vom 1. Oktober 19256.
+vom 1. Oktober 19257.
 
 6. Kapitel: Übertragung von Aufgaben
 Art. 26
@@ -718,7 +715,20 @@ die Organisation von Einlagerungs- und Verbilligungsaktionen.
 
 2 Es schreibt die Aufgaben im Schweizerischen Handelsamtsblatt aus.
 
+6
+7
+
+10
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4913).
+SR 631.0
+
+Schlachtviehverordnung
+
 Art. 27
+
+916.341
 
 Leistungsvereinbarungen
 
@@ -729,21 +739,10 @@ einbarungen. Umfang, Verfahren, Bedingungen und Vergütung der verlangten Leistu
 3 Die
 
 Leistungserbringerinnen müssen rechtlich, organisatorisch und finanziell
-unabhängig von den einzelnen Organisationen und Unternehmungen der Fleisch-
-
-6
-
-10
-
-SR 631.0
-
-Schlachtviehverordnung
-
-916.341
-
-wirtschaft sein. Sie müssen eine Betriebsbuchhaltung mit einer Kostenstellen- und
+unabhängig von den einzelnen Organisationen und Unternehmungen der Fleischwirtschaft sein. Sie müssen eine Betriebsbuchhaltung mit einer Kostenstellen- und
 Kostenträgerrechnung führen, die eine Zuteilung der Aufwände und Erträge auf die
 Leistungsvereinbarungen zulässt.
+
 4 Die Leistungserbringerinnen unterstehen der Aufsicht des Bundesamtes.
 
 7. Kapitel: Schlussbestimmungen
@@ -757,7 +756,7 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19987 über den Schlachtvieh- und Fleischmarkt
+Die Verordnung vom 7. Dezember 19988 über den Schlachtvieh- und Fleischmarkt
 wird aufgehoben.
 Art. 30
 
@@ -785,7 +784,17 @@ im Jahr 2006 zu 66 Prozent.
 2 Die Zahlungsfristen richten sich nach Artikel 19. Bei der Beurteilung, ob Arti-
 
 kel 19 Absatz 1 oder 2 erfüllt ist, wird davon ausgegangen, dass in einer Einfuhrperiode der versteigerte Anteil immer vor dem nach Artikel 32 Absatz 5 ausgenützten Anteil eingeführt wird.
+
+8
+
+[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
+
+11
+
+916.341
 Art. 32
+
+Landwirtschaft
 
 Übergangsbestimmungen für die Zuteilung
 der Zollkontingentsanteile in den Jahren 2005 und 2006
@@ -797,17 +806,8 @@ Rindergattung ohne zugeschnittene Rindsbinden und von Tieren der Schafgattung
 werden wie folgt zugeteilt:
 a.
 
-7
-
 im Jahr 2005 zu 10 Prozent nach der Zahl der freien Käufe von inländischen
 Tieren der entsprechenden Gattung ab überwachten öffentlichen Märkten;
-[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
-
-11
-
-916.341
-
-Landwirtschaft
 
 b.
 
@@ -837,9 +837,8 @@ Art. 33
 in den Jahren 2005 und 2006
 
 1 Als Inlandleistung gilt die Menge der kontrollierten, direkten Zukäufe (Zukäufe)
-von inländischem Geflügelfleisch nach Schlachtgewicht ab inländischen Schlachtbetrieben, einschliesslich Innereien, ausgenommen Suppenhühner. Geflügelfleischteile
-und -zubereitungen werden beim Zukauf ab Schlachtbetrieb mit dem Faktor 1,65 in
-ganzes Geflügel umgerechnet.
+von inländischem Geflügelfleisch nach Schlachtgewicht ab inländischen Schlachtbetrieben, einschliesslich Innereien, ausgenommen Suppenhühner. Geflügelfleischteile und -zubereitungen werden beim Zukauf ab Schlachtbetrieb mit dem Faktor
+1,65 in ganzes Geflügel umgerechnet.
 2 Die Bemessungsperiode der Inlandleistung liegt zwischen dem 1. Oktober und dem
 
 30. September vor der betreffenden Kontingentsperiode.
@@ -857,6 +856,12 @@ gemachten Inlandleistung zugeteilt.
 Schlachtbetriebe müssen auf Verlangen des Bundesamtes ihren Ausstoss
 anhand des Lebendgewichteingangs belegen.
 
+12
+
+Schlachtviehverordnung
+
+916.341
+
 6 Eine Ersatzabgabe kann je Kontingentsperiode bis maximal 1000 Kilogramm für
 im Inland nicht erhältliche Spezialitäten geleistet werden. Die Abgabe beträgt
 3.15 Franken pro Kilogramm netto und fällt in die allgemeine Bundeskasse.
@@ -866,13 +871,7 @@ Art. 34
 Übergangsbestimmungen für die Marktabräumung
 
 Die Marktabräumung in Schlachtbetrieben und ab überwachten öffentlichen Märkten richtet sich bis zum 31. Dezember 2006 nach bisherigem Recht.
-12
-
-Schlachtviehverordnung
-
 Art. 35
-
-916.341
 
 Übergangsbestimmungen für Leistungsvereinbarungen
 
@@ -893,9 +892,9 @@ Kraft.
 
 Landwirtschaft
 
-Anhang
+Anhang9
 (Art. 1)
-Tarifnummer8
+Tarifnummer10
 
 Warenbezeichnung
 
@@ -942,15 +941,17 @@ gefroren
 0209.0011, 0019
 Schweinespeck ohne magere Teile, Schweinefett, weder
 ausgeschmolzen noch anders ausgezogen, frisch, gekühlt,
-gefroren, gesalzen oder in Salzlake, getrocknet oder geräuchert
+gefroren, gesalzen oder in Salzlake, getrocknet oder
+geräuchert
 0210.1191, 1199, 0210.1291,
 Fleisch und geniessbare Schlachtnebenprodukte von den in
 1299, 0210.1991, 1999
-den Tarifnummern 0101–0104 genannten Tieren (ausge0210.2010, 2090
-nommen von Wildschweinen), gesalzen oder in Salzlake,
+den Tarifnummern 0101–0104 genannten Tieren
+0210.2010, 2090
+(ausgenommen von Wildschweinen), gesalzen oder in
 0210.9911, 9912, 9919
-getrocknet oder geräuchert; geniessbares Mehl und Pulver
-von Fleisch oder Schlachtnebenprodukten
+Salzlake, getrocknet oder geräuchert; geniessbares Mehl
+und Pulver von Fleisch oder Schlachtnebenprodukten
 3. Andere Zubereitungen und Konserven aus Fleisch, Schlachtnebenprodukten oder Blut von
 den in den Tarifnummern 0101–0104 genannten Tieren (ausgenommen von Wildschweinen
 sowie Diät- und Kindernährmittel)
@@ -960,14 +961,18 @@ Schlachtnebenprodukten von den in den Tarifnummern
 0101–0104 genannten Tieren enthaltend (ausgenommen
 von Wildschweinen sowie Diät- und Kindernährmittel)
 1602.4111/4990
-Zubereitungen und Konserven von Schweinen (ausgenommen von Wildschweinen)
+Zubereitungen und Konserven von Schweinen
+(ausgenommen von Wildschweinen)
 1602.5011/5099
 Zubereitungen und Konserven von Tieren der Rindergattung
 
-8
+9
+10
 
 14
 
+Bereinigt gemäss Ziff. II der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4913).
 SR 632.10 Anhang
 
 916.341
@@ -989,29 +994,28 @@ Kindernährmittel)
 4. Wurstwaren, einschliesslich Coppa, Blasenschinken und Lachsschinken (ausgenommen von
 Wildschweinen)
 1601.0011/0029
-Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen auf
-der Grundlage dieser Erzeugnisse
-5. Geflügel
+Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen
+auf der Grundlage dieser Erzeugnisse
+5. Geflügel (ausgenommen Diät- und Kindernährmittel)
 0207.1110/3399
+Fleisch und geniessbare Schlachtnebenprodukte von
+Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
 0207.3511/3599
+Fleisch und geniessbare Schlachtnebenprodukte von
+Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
 0207.3691/3699
+Fleisch und geniessbare Schlachtnebenprodukte von
+Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
 0210.9931/9989
-
-1601.0031/0039
-1602.3110/3990
-
-Fleisch und geniessbare Schlachtnebenprodukte von
-Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
-Fleisch und geniessbare Schlachtnebenprodukte von
-Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
-Fleisch und geniessbare Schlachtnebenprodukte von
-Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
 Fleisch und geniessbare Schlachtnebenprodukte, gesalzen
 oder in Salzlake, getrocknet oder geräuchert; geniessbares
 Mehl und Pulver von Fleisch oder Schlachtnebenprodukten
 von Geflügel der Nr. 0105
+1601.0031/0039
 Geflügelwurstwaren
+1602.3110/3990
 Geflügelzubereitungen und Konserven
+(ausgenommen Diät- und Kindernährmittel)
 
 15
 
