@@ -1,0 +1,473 @@
+---
+jurisdiction: "GL"
+number: "VI A/1/3"
+title: "Gesetz über den Finanzhaushalt der Gemeinden"
+lang: "de"
+version: "2003-07-01"
+source: "https://www.lexfind.ch/tolv/33295/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6797"
+format: "pdf"
+---
+
+VI A/1/3
+Gesetz über den Finanzhaushalt der
+Gemeinden
+(Gemeindehaushaltgesetz)
+(Vom 2. Mai 1993)
+
+Die Landsgemeinde,
+gestützt auf Artikel 52 der Kantonsverfassung1),
+beschliesst:
+
+1. Kapitel: Inhalt und Geltungsbereich
+Art. 1
+Inhalt
+
+Dieses Gesetz regelt den Finanzhaushalt, insbesondere die
+Führung von Voranschlag, Jahresrechnung und Finanzplan, die
+Gewährung und Verwendung der Kredite sowie die haushaltrechtliche Zusammenarbeit der Gemeinden untereinander.
+Art. 2
+
+Geltungsbereich
+
+Dieses Gesetz gilt für:
+a. die Ortsgemeinden, die Tagwen, die Schulgemeinden und
+die Fürsorgegemeinden;
+b. die Zweckverbände;
+c. die Anstalten der Gemeinden und Zweckverbände.
+
+Geltung für
+Kirchgemeinden
+
+1 Die
+
+Art. 3
+Haushaltführung der Kirchgemeinden muss den Grundsätzen der Kantonsverfassung (Art. 52–54) und dieses Gesetzes
+entsprechen; soweit die Landeskirchen keine abweichende Vorschriften über die Haushaltführung erlassen, gilt dieses Gesetz.
+2 Der Regierungsrat kann eine Aufsicht gegenüber Kirchgemeinden nur ausüben, wenn die kantonalen Kircheninstanzen
+diese nicht wahrnehmen oder wenn das staatliche Recht in
+schwerwiegender Weise verletzt wird.
+
+2. Kapitel: Haushaltrechtliche Zusammenarbeit
+der Gemeinden
+Art. 4 *
+Rechnungsführung von
+Ortsgemeinde
+und Tagwen
+
+1
+
+Ortsgemeinde und Tagwen führen in der Regel eigene Rechnungen.
+2 Sie können eine gemeinsame Rechnung führen, wenn beide
+Gemeindeordnungen dies zulassen.
+1)
+
+GS I A/1/1
+
+1. 7. 2003 – 28
+
+1
+
+VI A/1/3
+
+Gemeindehaushaltgesetz
+
+3 In diesem Fall müssen sowohl die Ortsgemeinde- als auch die
+
+Tagwensversammlung den Voranschlag festsetzen und die
+Rechnung genehmigen.
+Art. 5 *
+Vorsteherschaften von Orts-, Schul- und FürsorgeGegenseitige
+Information und gemeinde informieren sich gegenseitig über die finanzielle
+Abstimmung
+Situation ihrer Gemeinden.
+2 Sie verständigen sich mindestens einmal jährlich über die Verteilung der Gemeindesteuerzuschläge, welche sie nach Artikel
+202 des Steuergesetzes1) erheben dürfen.
+3
+Die Vorsteherschaften von Orts- und Schulgemeinde sprechen
+sich zudem über die zukünftige Entwicklung ihrer Haushalte ab
+und koordinieren ihre Finanzpläne. Sie stimmen insbesondere
+ihre Investitionsplanungen so aufeinander ab, dass die Investitionen der beiden Gemeinden zusammen einen möglichst
+gleichmässigen Verlauf nehmen.
+1 Die
+
+Art. 6 *
+1 Vermag
+
+ein Tagwen seine öffentlichen Aufgaben nicht aus
+Kraft vollständig zu erfüllen, so muss ihn die Ortsgemeinde, soweit erforderlich, unterstützen. Entsprechende
+Aufwendungen der Ortsgemeinde sind aus allfälligen Ertragsüberschüssen oder aus anderweitig erworbenem Vermögen
+des Tagwens zurückzuzahlen.
+2 Ist die Schul- oder Fürsorgegemeinde eine Defizitgemeinde
+im Sinne des kantonalen Finanzausgleichsrechts oder vermag
+eine Ortsgemeinde ihre öffentlichen Aufgaben nicht aus eigener
+Kraft vollständig zu erfüllen, so haben ihr die zugehörigen
+Gemeinden die nicht benötigten Steuerzuschlagsprozente
+abzutreten. Als nicht benötigt gelten Steuerzuschlagsprozente,
+die zu einem Vorschlag führen oder zusätzliche Abschreibungen im Sinne der kantonalen Finanzhaushaltverordnung ermöglichen, durch welche das Nettovermögen der Gemeinde einen
+nach Einwohnern abgestuften Grenzbetrag übersteigt. Der
+Landrat legt die Grenzbeträge durch Verordnung fest und regelt
+dabei die Anrechnung von Landreserven am Nettovermögen. Er
+bestimmt für Ortsgemeinde und Tagwen einen Gesamtbetrag;
+er trägt der besonderen Lage von zusammengelegten Gemeinden Rechnung.
+3
+Verbleibt einer Schul- oder Fürsorgegemeinde trotz Verteilung
+des Steuerertrages gemäss Absatz 2 ein Defizit im Sinne des
+kantonalen Finanzausgleichsrechts oder einer Ortsgemeinde
+ein Finanzbedarf zur Aufgabenerfüllung, so haben sie die zuge-
+
+Gegenseitige
+Unterstützungs- eigener
+pflicht
+
+1)
+
+2
+
+GS VI C/1/1
+
+Gemeindehaushaltgesetz
+
+VI A/1/3
+
+hörigen Gemeinden aus ihrem Vermögen zu unterstützen,
+soweit dieses den vom Landrat festgelegten Grenzbetrag
+gemäss Absatz 2 übersteigt.
+4 In Linthal sind die Absätze 1 und 3 auf die Tagwen Dorf, Matt
+und Ennetlinth im Verhältnis der Anzahl ihrer Tagwensbürgerinnen und Tagwensbürger anwendbar.
+5 Der Landrat legt durch Verordnung fest, an welche Gemeinde
+in erster Linie nicht benötigte Steuerzuschlagsprozente abzutreten oder Unterstützungen aus dem Vermögen zu leisten sind,
+wenn mehrere einander zugehörige Gemeinden Defizitgemeinden bzw. Gemeinden mit Finanzbedarf zur Aufgabenerfüllung
+sind.
+6 Unterbleiben in dieser Regelung vorgesehene Abtretungen
+von Steuerzuschlagsprozenten oder Unterstützungen aus dem
+Vermögen, so werden bei der Bestimmung des beitragsberechtigten Defizites gemäss dem kantonalen Finanzausgleichsrecht
+die entsprechenden Beträge in Abzug gebracht. Allfällige freie
+Beiträge des Kantons oder aus den Ausgleichsfonds zur Unterstützung der öffentlichen Aufgabenerfüllung, welche von der
+Finanzlage der Gemeinde abhängig sind, werden entsprechend
+gekürzt oder verweigert.
+
+3. Kapitel: Grundsätze der Haushaltführung
+Grundsätze
+
+Ausgabenbewilligung
+
+Art. 7
+Die Haushaltführung richtet sich nach den Grundsätzen der
+Gesetzmässigkeit, der Dringlichkeit, der Sparsamkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung und der Vorteilsabgeltung.
+2 Der Verbundenheit von Finanzhaushalt und Volkswirtschaft ist
+mittels einer konjunkturgerechten Finanzpolitik Rechnung zu
+tragen.
+3 Die Laufende Rechnung ist mittelfristig auszugleichen. Die
+Verschuldung ist so tief zu halten, dass der Aufwand für die
+Verzinsung und Abschreibung dieses Ziel nicht beeinträchtigt.
+1
+
+Art. 8
+Jede Ausgabe bedarf
+a. einer gesetzlichen Grundlage (Art. 9), und
+b. soweit sie nicht gesetzlich gebunden ist, einer Bewilligung
+des Organs, das nach Gemeindegesetz1) oder Gemeindeordnung für die entsprechende Ausgabe zuständig ist (Art. 10),
+sowie
+c. grundsätzlich eines Voranschlagskredits (Art. 11).
+1) GS II E/2
+
+1. 7. 2003 – 28
+
+3
+
+VI A/1/3
+
+Gemeindehaushaltgesetz
+
+Art. 9
+a. Gesetzliche
+Grundlage
+
+1 Jede Ausgabe bedarf grundsätzlich einer gesetzlichen Grund-
+
+lage.
+2 Eine solche liegt vor, wenn die Ausgabe die unmittelbare oder
+voraussehbare Anwendung eines Gesetzes, einer öffentlichrechtlichen Vereinbarung, einer gesetzmässigen Verordnung,
+eines Gerichtsurteils oder eines Beschlusses der Stimmberechtigten oder der Delegiertenversammlung ist.
+3 In örtlichen Angelegenheiten, für die weder der Kanton noch
+der Bund zuständig sind, können Ausgaben ohne gesetzliche
+Grundlage getätigt werden, sofern dadurch einzelne Private
+weder unmittelbar begünstigt noch belastet werden.
+Art. 10
+
+b. Ausgabenbeschluss
+
+1 Alle Ausgaben, die nicht gesetzlich gebunden sind, sind frei
+
+bestimmbare Ausgaben (Art. 12).
+2 Frei bestimmbare Ausgaben bedürfen einer Bewilligung der
+Stimmberechtigten oder der Delegiertenversammlung, sofern
+sie nicht nach Gemeindegesetz und Gemeindeordnung in die
+Zuständigkeit der Vorsteherschaft fallen.
+3 Gesetzlich gebundene Ausgaben beschliesst die Vorsteherschaft.
+Art. 11
+
+c. Voranschlagskredit
+
+Ausgaben erfolgen grundsätzlich im Rahmen bewilligter Voranschlagskredite oder Nachtragskredite nach Artikel 19.
+
+Gesetzlich
+gebundene
+Ausgaben
+
+1 Eine Ausgabe ist gesetzlich gebunden, wenn sie
+
+Art. 12
+a. durch Rechtssatz, Vertrag oder Gerichtsurteil nach Umfang,
+Zeitpunkt sowie der Art und Weise der Aufgabenerfüllung
+vorgeschrieben ist, so dass der Vorsteherschaft diesbezüglich kein erheblicher Ermessensspielraum mehr zukommt,
+oder
+b. zur Erfüllung einer gesetzlich oder vertraglich geordneten
+Verwaltungsaufgabe notwendig ist.
+2 Ersatzanschaffungen für technische Anlagen und Apparaturen
+(EDV-Anlagen, Spezialmaschinen, Fahrzeuge und dergleichen)
+sind gesetzlich gebundene Ausgaben, solange sie
+a. für eine zweckmässige Aufgabenerfüllung notwendig sind
+und
+b. im Rahmen des bisherigen Verwendungszwecks eingesetzt
+werden und
+4
+
+Gemeindehaushaltgesetz
+
+VI A/1/3
+
+c. weder mehr Bedienungspersonal, mehr Wartung noch einen
+Ausbau der Infrastruktur erfordern.
+3 Der ordentliche Unterhalt von Gebäuden umfasst ihre Wartung und die laufende Behebung oder Ausbesserung von Mängeln und Schäden; er stellt eine gesetzlich gebundene Ausgabe
+dar. Dagegen sind die Instandstellung von Gebäuden oder
+Gebäudeteilen, die Vornahme baulicher Veränderungen oder
+der Ersatz veralteter Einrichtungen (Sanierungsunterhalt) frei
+bestimmbare Ausgaben.
+Art. 13
+1 Bei
+
+Finanzielle
+Auswirkungen
+
+der Vorbereitung von Erlassen, Beschlüssen und Vereinbarungen sind die finanziellen Auswirkungen (Anlage- und
+Folgekosten) zu beurteilen und zuhanden der Stimmberechtigten oder der Delegiertenversammlung detailliert auszuweisen.
+2 Kann ein Vorhaben nicht aus allgemeinen Mitteln finanziert
+werden, ist zusätzliche oder besondere Deckung zu beschaffen.
+
+Verursacherfinanzierung
+und Vorteilsabgeltung
+
+1 Wenn Dritte aus bestimmten öffentlichen Leistungen beson-
+
+Art. 14
+deren Nutzen ziehen, sind ihnen in der Regel durch Rechtssatz
+die zumutbaren Kosten aufzuerlegen.
+2
+Soweit öffentliche Leistungen bestimmten Personen oder Personengruppen zukommen, ist zu prüfen, wieweit ihnen die
+zumutbaren Kosten auferlegt werden können.
+Art. 15
+Rechnungsführung
+a. Allgemeines
+
+1 Die Rechnungsführung vermittelt eine klare, vollständige und
+
+wahrheitsgetreue Uebersicht über den Haushalt, das Vermögen
+und die Schulden.
+2
+Zu diesem Zweck werden der Finanzplan, der Voranschlag, die
+Jahresrechnung und die Kontrolle der Verpflichtungskredite
+geführt.
+Art. 16
+1
+
+b. Spezialfinan- Spezialfinanzierungen sind durch Beschluss der Stimmbezierungen
+rechtigten oder der Delegiertenversammlung für einen bestimm-
+
+ten Zweck gebundene Mittel zur Erfüllung einer besonderen
+öffentlichen Aufgabe.
+2
+Verpflichtungen für Spezialfinanzierungen sind zu verzinsen,
+sofern ein Rechtssatz nichts anderes bestimmt.
+1. 7. 2003 – 28
+
+5
+
+VI A/1/3
+
+Gemeindehaushaltgesetz
+
+Art. 17
+c. Zahlungsaufschub und
+Forderungserlass
+
+1 Liegen
+
+besondere Verhältnisse vor, können Ratenzahlungen
+bewilligt oder Forderungen vorübergehend gestundet werden.
+Die Forderungen sind in der Regel zu verzinsen. Nach Möglichkeit ist Sicherheit zu verlangen.
+2 Forderungen dürfen nur erlassen werden, wenn feststeht,
+dass die Betreibung erfolglos sein wird oder deren Kosten in
+einem offensichtlichen Missverhältnis zur ausstehenden Summe
+stehen.
+
+4. Kapitel: Voranschlag (Budget)
+Art. 18
+Begriff
+
+1 Der Voranschlag
+
+enthält die Bewilligung der Ausgaben und
+des Aufwandes sowie die Schätzung der Einnahmen und des
+Ertrages des Budgetjahres.
+2 Er wird unter Berücksichtigung des Finanzplanes erstellt, mit
+einem Kommentar versehen und nach Bedarf mit statistischen
+Uebersichten ergänzt. Wesentliche Abweichungen zu Rechnung und Voranschlag des Vorjahres sowie zum Finanzplan
+sind zu begründen.
+Art. 19
+1 Der
+
+Voranschlagskredit ermächtigt die Vorsteherschaft, die
+Voranschlagsund Nachtrags- Verwaltungsrechnung für den bezeichneten Zweck bis zum
+kredit
+festgesetzten Betrag zu belasten.
+2
+Ausgaben, für die der Voranschlag keinen oder keinen ausreichenden Kredit enthält, bedürfen vorbehältlich der in der
+Gemeindeordnung geregelten Ausnahmen eines Nachtragskredites.
+Art. 20
+Kreditübertragung
+
+Die Vorsteherschaft kann im Rahmen eines Verpflichtungskredites einen für das Vorjahr bewilligten, aber nicht voll beanspruchten Voranschlagskredit auf das laufende Jahr übertragen, wenn bestimmte Werke, Arbeiten oder Aktionen fortgeführt oder abgeschlossen werden sollen.
+
+5. Kapitel: Jahresrechnung
+Art. 21
+Jahresrechnung
+
+1 Die Jahresrechnung besteht aus der Bestandesrechnung und
+
+der Verwaltungsrechnung. Letztere ist in die Laufende Rechnung und die Investitionsrechnung unterteilt.
+6
+
+Gemeindehaushaltgesetz
+
+VI A/1/3
+
+2 Die Verordnung bestimmt das Nähere, insbesondere über die
+
+Gliederung und Darstellung der Rechnung, über die Bewertung
+und Anlage des Vermögens sowie über die Abschreibungen.
+
+6. Kapitel: Verpflichtungskredit
+Art. 22
+Begriff
+
+1 Der Verpflichtungskredit gibt die Ermächtigung, bis zu einer
+
+bestimmten Summe für einen bestimmten Zweck finanzielle
+Verpflichtungen einzugehen.
+2 Der Verpflichtungskredit ist entweder Objekt-, Rahmen- oder
+Zusatzkredit.
+3 Er ist einzuholen, wenn über das laufende Voranschlagsjahr
+hinaus wirkende Verpflichtungen eingegangen werden sollen,
+namentlich für:
+a. eigene Investitionen,
+b. Investitions-, Betriebs- und Projektbeiträge sowie
+c. Eventualverpflichtungen wie Bürgschaften und sonstige
+Gewährleistungen.
+4 Die jährlichen Fälligkeiten sind brutto im Voranschlag einzustellen.
+Art. 23
+1 Der
+
+Objektkredit
+
+Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben, insbesondere ein Investitionsvorhaben.
+
+Rahmenkredit
+
+1
+
+Der Rahmenkredit ist ein Verpflichtungskredit für ein Programm.
+2
+Die Vorsteherschaft entscheidet über die Aufteilung des Rahmenkredites auf die einzelnen Vorhaben, soweit sie dazu von
+den Stimmberechtigten oder der Delegiertenversammlung
+ermächtigt worden ist.
+
+Zusatzkredit
+
+1
+
+Art. 24
+
+Art. 25
+Zeigt sich während der Ausführung des Vorhabens, dass der
+Verpflichtungskredit nicht ausreicht, muss vor dem Eingehen
+neuer Verpflichtungen bei den Stimmberechtigten bzw. der
+Delegiertenversammlung ein Zusatzkredit eingeholt werden.
+2
+Teuerungsbedingte Mehrkosten gelten nur dann als mit dem
+Verpflichtungskredit bewilligt, wenn dieser mit einer Preisstandsklausel versehen ist.
+1. 7. 2003 – 28
+
+7
+
+VI A/1/3
+
+Gemeindehaushaltgesetz
+
+3 Erträgt die Ausführung eines Vorhabens keinen Aufschub, so
+
+kann die Vorsteherschaft die Ermächtigung zur Inangriffnahme
+und Fortsetzung des Vorhabens schon vor der Bewilligung des
+erforderlichen Zusatzkredites erteilen.
+
+Verfall
+
+Art. 26
+Ein Verpflichtungskredit verfällt, wenn sein Zweck erreicht ist
+oder das Vorhaben aufgegeben wird.
+
+7. Kapitel: Finanzplan
+Finanzplan
+
+Art. 27
+Orts- und Schulgemeinden erstellen periodisch einen
+mehrjährigen Finanzplan und berichten der Gemeindeversammlung über dessen Verwirklichung und die erforderlichen
+Aenderungen.
+2 Der Finanzplan ist in dem Jahr, in dem er erstellt wird, zusammen mit dem Voranschlag der Gemeindeversammlung zur
+Kenntnis zu bringen.
+3
+Die Verordnung bestimmt das Nähere über das Verfahren und
+den Inhalt.
+1 Die
+
+8. Kapitel: Uebergangs- und Schlussbestimmungen
+Ausführungsbestimmungen
+
+Inkrafttreten
+
+Art. 28
+Der Landrat erlässt zu diesem Gesetz eine Vollzugsverordnung1).
+2 Er kann darin Massnahmen zur Unterstützung der Gemeinden
+bei der Anpassung ihrer Rechnungsführung an die Vorschriften
+dieses Gesetzes vorsehen.
+1
+
+Art. 29
+Dieses Gesetz tritt auf den 1. Juli 1994 in Kraft.
+2 Die Gemeinden haben bis Ende 1997 ihre Haushaltführung
+nach den Vorschriften dieses Gesetzes zu gestalten.
+1
+
+Aenderung des Gesetzes:
+LG 4. Mai 2003
+(SBE 8. Bd. Heft 8 S. 445)
+Art. 4 (neue Marginalie), 5, 6 in Kraft ab 1. Juli 2003
+Bei der gesetzlichen Defizitdeckung werden erstmals die Schul- und Fürsorgerechnungen 2004 nach
+Massgabe des neuen Rechts behandelt. Massgebend für die vermögensrechtlichen Verhältnisse der
+Gemeinden ist der Stand am 31. Dezember 2004.
+1)
+
+8
+
+GS VI A/1/3/1
