@@ -1,0 +1,49 @@
+---
+jurisdiction: "SG"
+number: "331.541"
+title: "Regierungsbeschluss zum Vertrag über den Taxpunktwert für die spitalexterne Behandlung durch Krankenschwestern und Krankenpfleger"
+lang: "de"
+version: "2002-01-01"
+source: "https://www.lexfind.ch/tolv/79986/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16148"
+format: "pdf"
+---
+
+331.541
+
+Regierungsbeschluss
+zum Vertrag über den Taxpunktwert für die spitalexterne
+Behandlung durch Krankenschwestern und Krankenpfleger
+vom 11. September 2001 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19942
+als Beschluss:
+
+Art. 1.
+1 Der zwischen dem Schweizer Berufsverband der Krankenschwestern und
+Krankenpfleger (SBK) Sektion St.Gallen, Thurgau und beider Appenzell und
+dem Verband Krankenversicherer St.Gallen-Thurgau (KST) am 27. Juli 2001
+abgeschlossene Vertrag über den Taxpunktwert für die spitalexterne
+Behandlung durch Krankenschwestern und Krankenpfleger3 wird genehmigt.
+Art. 2.
+1 Der Regierungsbeschluss zum Vertrag über den Taxpunktwert für die
+spitalexterne Behandlung durch Krankenschwestern und Krankenpfleger vom
+23. Februar 19994 wird aufgehoben.
+Art. 3.
+1 Dieser Beschluss wird ab 1. Januar 2002 angewendet.
+Art. 4.
+1 Gegen diesen Beschluss kann nach Art. 53 Abs. 1 des Bundesgesetzes über
+die Krankenversicherung5 Beschwerde an den Bundesrat erhoben werden.
+Die Präsidentin der Regierung:
+lic. phil. Kathrin Hilber
+Der Staatssekretär:
+lic. iur. Martin Gehrer
+
+1 Im Amtsblatt veröffentlicht am 8. Oktober 2001, ABl 2001, 2143; in
+Vollzug ab 1. Januar 2002.
+2 SR 832.10.
+3 ABl 2001, 2144.
+4 nGS 34–96 (sGS 331.541).
+5 SR 832.10.
