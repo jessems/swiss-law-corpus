@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/66"
 title: "Ordinanza del 13 dicembre 1999 sull'organizzazione del Dipartimento federale della difesa della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "Org-DDPS"
 lang: "it"
-version: "2002-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20020515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20020515-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,16 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 13 dicembre 1999 (Stato 25 giugno 2002)
+del 13 dicembre 1999 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 41 capoverso 1, 43 capoversi 2 e 4 e 47 capoverso 2 della legge del
 21 marzo 19971 sull’organizzazione del Governo e dell’Amministrazione (LOGA);
-visti gli articoli 21 capoerso 3, 22 capoverso 3, 23 capoverso 4 della legge federale
+visti gli articoli 21 capoverso 3, 22 capoverso 3, 23 capoverso 4 della legge federale
 militare del 3 febbraio 19952 (LM);
 e l’articolo 195 capoverso 3 del Codice penale militare3 (CPM);
-in applicazione dell’articolo 28 dell’ordinanza del 25 novembre 19984 sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
+in applicazione dell’articolo 28 dell’ordinanza del 25 novembre 19984
+sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
 ordina:
 
 Capitolo 1: Il dipartimento
@@ -99,6 +100,12 @@ Obiettivi delle unità amministrative
 
 Gli obiettivi di cui agli articoli 4, 6, 8, 10, 12 e 14-16 fungono, per le unità amministrative del Dipartimento, da linee direttive per l’esecuzione dei compiti e l’esercizio
 delle competenze stabilite dalla legislazione federale.
+Art. 3a5
+
+Competenze speciali
+
+Il Dipartimento esercita i diritti spettanti alla Confederazione quale azionista nella
+società di partecipazione alle imprese d’armamento della Confederazione.
 
 Capitolo 2:
 Aggruppamenti, uffici e altre unità amministrative
@@ -110,6 +117,11 @@ Obiettivi e funzioni
 
 La Segreteria generale esercita le proprie funzioni conformemente all’articolo 42
 LOGA e assume a livello dipartimentale le funzioni seguenti:
+
+5
+
+2
+
 a.
 
 assiste il capo del dipartimento nel suo ruolo di membro del Consiglio federale e nella direzione del dipartimento;
@@ -124,20 +136,16 @@ attua gli obiettivi strategici del Consiglio federale e del capodipartimento,
 formula le pertinenti opzioni politiche e ne dirige l’attuazione da parte degli
 aggruppamenti e degli uffici del Dipartimento;
 
-d.5 ...
-e.
-
-5
-
-2
-
-provvede alla raccolta di informazioni e di documentazione, alla pianificazione dell’informazione e alla comunicazione;
-
-Abrogata dal n. I dell’O del 1° mag. 2002 (RU 2002 1453).
+Introdotto dal n. I dell’O del 15 gen. 2003 (RU 2003 237).
 
 Organizzazione del DDPS
 
 172.214.1
+
+d.6 ...
+e.
+
+provvede alla raccolta di informazioni e di documentazione, alla pianificazione dell’informazione e alla comunicazione;
 
 f.
 
@@ -159,7 +167,7 @@ Unità amministrative subordinate e loro funzioni
 
 1 Alla Segreteria generale sono subordinati con le funzioni seguenti:
 
-a.6 la Direzione dell’informatica del DDPS:
+a.7 la Direzione dell’informatica del DDPS:
 fornisce prestazioni informatiche;
 b.
 
@@ -181,14 +189,16 @@ pubblico quando i media civili non sono più in grado di adempiere il loro
 compito in materia di informazione. Inoltre, su richiesta del Consiglio federale e dei suoi stati maggiori, fornisce consulenza su questioni concernenti la
 politica d’informazione e li assiste in occasione della raccolta di informazioni;
 
-e.7 la Direzione del Servizio informazioni strategico:
+e.8 la Direzione del Servizio informazioni strategico:
 assicura in permanenza il servizio informazioni concernente l’estero.
 2 Il coordinatore della raccolta di informazioni e l’Ufficio per l’analisi della situazione e l’individuazione tempestiva sono subordinati amministrativamente alla Segreteria generale e tecnicamente all’organo direttivo competente del Consiglio federale. Essi provvedono alla cooperazione tra i servizi d’informazione e all’ottimizzazione del supporto al Consiglio federale nella sua attività di condotta nell’ambito
 della sicurezza.
 
 6
 7
+8
 
+Abrogata dal n. I dell’O del 1° mag. 2002 (RU 2002 1453).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1453).
 Introdotta dall’art. 12 cpv. 1 dell’O del 4 dic. 2000 sul servizio informazioni
 (RS 510.291).
@@ -199,13 +209,14 @@ Introdotta dall’art. 12 cpv. 1 dell’O del 4 dic. 2000 sul servizio informazi
 
 Cancelleria federale e Dipartimenti federali
 
-Sezione 1a:8 Direzione della politica di sicurezza
+Sezione 1a:9 Direzione della politica di sicurezza
 Art. 5a
 1 La Direzione della politica di sicurezza è al servizio del capo del Dipartimento per
 
 la condotta degli affari principali nei settori della difesa, della protezione della popolazione e dell’armamento.
-2 Per il perseguimento di questo obiettivo la Direzione della politica di sicurezza assume per tali affari le funzioni seguenti:
+2 Per il perseguimento di questo obiettivo la Direzione della politica di sicurezza as-
 
+sume per tali affari le funzioni seguenti:
 a.
 
 definisce, sulla base degli obiettivi strategici del Consiglio federale e del capo del Dipartimento, le pertinenti opzioni politiche all’attenzione della Direzione del Dipartimento e ne dirige la concretizzazione dei contenuti da parte
@@ -218,6 +229,7 @@ civili e militari di competenza del Dipartimento per la sicurezza del Paese e
 la protezione della popolazione.
 
 3 La Direzione della politica di sicurezza assiste inoltre il capo del Dipartimento nel
+
 suo ruolo di membro del Consiglio federale negli affari rilevanti in materia di politica di sicurezza di altri Dipartimenti.
 
 Sezione 2: Stato maggiore generale
@@ -247,7 +259,7 @@ assicura l’ulteriore evoluzione dell’esercito in vista delle esigenze future
 
 guenti:
 
-8
+9
 
 4
 
@@ -263,15 +275,15 @@ c.
 
 definisce la dottrina d’impiego;
 
-d.
-
-dirige la pianificazione militare globale;
-
 Introdotta dal n. I dell’O del 1° mag. 2002 (RU 2002 1453).
 
 Organizzazione del DDPS
 
 172.214.1
+
+d.
+
+dirige la pianificazione militare globale;
 
 e.
 
@@ -286,17 +298,17 @@ Allo Stato maggiore generale sono subordinati con le funzioni e competenze segue
 a.
 
 il Gruppo del personale dell’esercito:
-1.9 amministra le risorse dell’esercito in materia di personale ed è responsabile per la gestione dell’intero processo dal reclutamento delle persone soggette all’obbligo di leva e delle persone che si annunciano volontariamente per prestare servizio militare fino al loro licenziamento
+1.10 amministra le risorse dell’esercito in materia di personale ed è responsabile per la gestione dell’intero processo dal reclutamento delle persone soggette all’obbligo di leva e delle persone che si annunciano volontariamente per prestare servizio militare fino al loro licenziamento
 dall’esercito,
 2. è competente per le decisioni concernenti le esclusioni dal servizio militare e le riammissioni secondo gli articoli 21-23 LM,
 3. esercita il potere disciplinare presso le truppe federali conformemente
 all’articolo 195 capoverso 2 CPM;
 
-b.10 il Servizio informazioni militare:
+b.11 il Servizio informazioni militare:
 assicura il servizio informazioni a livello operativo e tattico;
 
-9
 10
+11
 
 c.
 
@@ -465,11 +477,11 @@ Art. 11
 Unità amministrative subordinate e le loro funzioni
 
 Alle Forze aeree sono subordinati con le funzioni seguenti:
-a.11 il Gruppo operazioni delle Forze aeree:
+a.12 il Gruppo operazioni delle Forze aeree:
 assicura la prontezza e l’impiego delle Forze aeree nonché il relativo servizio informazioni;
 b.
 
-11
+12
 
 l’Ufficio federale dell’istruzione delle Forze aeree:
 assicura l’istruzione delle truppe delle Forze aeree e dei militari delle formazioni dei trasporti aerei e della difesa contraerea dei corpi d’armata;
@@ -510,7 +522,7 @@ c.
 
 appronta gli strumenti per la gestione economica del materiale e li gestisce;
 
-d.12 offre, in quanto centro di competenza per le questioni topografiche della
+d.13 offre, in quanto centro di competenza per le questioni topografiche della
 Confederazione, dati territoriali di riferimento.
 Art. 13
 
@@ -532,11 +544,11 @@ in quanto organi incaricati degli acquisti, assumono, nei settori assegnati, la
 gestione dei sistemi per l’intero ciclo di vita del materiale dell’esercito e
 delle costruzioni destinate alla difesa, all’esercizio e all’istruzione e assicurano la gestione economico-aziendale della fase di utilizzazione;
 
-c.13 l’Ufficio federale di topografia:
+c.14 l’Ufficio federale di topografia:
 esegue la misurazione geodetica e topografica nazionale, allestisce le carte
 nazionali, esercita la direzione generale e l’alta vigilanza sulla misurazione
-ufficiale e fornisce prestazioni commerciali nel suo ambito specifico. Coor12
-13
+ufficiale e fornisce prestazioni commerciali nel suo ambito specifico. Coor13
+14
 
 8
 
@@ -663,29 +675,29 @@ Diritto previgente: abrogazione e modifica
 
 1 Sono abrogati:
 
-14
 15
 16
 17
+18
 
 10
 
 a.
 
-l’ordinanza sull’organizzazione militare del 18 ottobre 199514 (OOM);
+l’ordinanza sull’organizzazione militare del 18 ottobre 199515 (OOM);
 
 b.
 
-l’ordinanza del DDPS sull’organizzazione militare del 27 ottobre 199515
+l’ordinanza del DDPS sull’organizzazione militare del 27 ottobre 199516
 (OOM-DDPS);
 
 c.
 
-l’ordinanza del 24 ottobre 199016 concernente l’Ufficio federale delle aziende d’armamento;
+l’ordinanza del 24 ottobre 199017 concernente l’Ufficio federale delle aziende d’armamento;
 
 d.
 
-il decreto del Consiglio federale del 3 marzo 195017 concernente il Foglio
+il decreto del Consiglio federale del 3 marzo 195018 concernente il Foglio
 ufficiale militare;
 
 [RU 1995 5275, 1999 1167 all. n. 4]
@@ -699,22 +711,22 @@ Organizzazione del DDPS
 
 e.
 
-l’ordinanza del 25 novembre 199118 concernente il cambiamento della denominazione «Direzione dell’amministrazione militare federale» in «Segreteria generale del DMF»;
+l’ordinanza del 25 novembre 199119 concernente il cambiamento della denominazione «Direzione dell’amministrazione militare federale» in «Segreteria generale del DMF»;
 
 f.
 
-l’ordinanza del 10 maggio 197219 sui compiti del Servizio topografico federale;
+l’ordinanza del 10 maggio 197220 sui compiti del Servizio topografico federale;
 
 g.
 
-l’ordinanza del DFI dell’11 gennaio 198920 concernente l’organizzazione e i
+l’ordinanza del DFI dell’11 gennaio 198921 concernente l’organizzazione e i
 compiti della Scuola federale dello sport di Macolin;
 
 h.
 
-l’ordinanza del 19 dicembre 199721 concernente la subordinazione dell’Ufficio centrale della difesa e della Centrale nazionale d’allarme.
+l’ordinanza del 19 dicembre 199722 concernente la subordinazione dell’Ufficio centrale della difesa e della Centrale nazionale d’allarme.
 
-2 L’ordinanza del 9 maggio 197922 sui compiti dei dipartimenti, dei gruppi e degli
+2 L’ordinanza del 9 maggio 197923 sui compiti dei dipartimenti, dei gruppi e degli
 uffici è modificata come segue:
 
 Art. 8 e 9
@@ -728,11 +740,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-18
 19
 20
 21
 22
+23
 
 [RU 1992 2]
 [RU 1972 721, 1991 920 art. 3]
@@ -749,9 +761,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 Cancelleria federale e Dipartimenti federali
 
 Allegato
-...23
+...24
 
-23
+24
 
 12
 
