@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Ordinanza del 18 ottobre 2000 concernente il registro automatizzato delle misure amministrative (Ordinanza sul registro ADMAS)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20010101-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ amministrative
 741.55
 
 (Ordinanza sul registro ADMAS)
-del 18 ottobre 2000 (Stato 12 dicembre 2000)
+del 18 ottobre 2000 (Stato 22 ottobre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 104b della legge federale del 19 dicembre 19581 sulla circolazione
@@ -63,8 +63,9 @@ Definizioni
 Nella presente ordinanza i seguenti termini significano:
 a.
 
-registrare: riportare i dati allo schermo (online) o trasmetterli e iscriverli in
-modo automatizzato nel registro (file-transfer);
+registrare:
+
+riportare i dati allo schermo (online) o trasmetterli e iscriverli in modo automatizzato nel registro (file-transfer);
 
 RU 2000 2800
 1
@@ -80,12 +81,18 @@ Circolazione stradale
 
 b.
 
-rimuovere: rendere invisibili tutti i dati relativi a una persona al termine
-dell’operazione di registrazione fino alla loro eliminazione definitiva in occasione della revisione semestrale di ADMAS;
+rimuovere:
+
+rendere invisibili tutti i dati relativi a una persona al termine
+dell’operazione di registrazione fino alla loro eliminazione
+definitiva in occasione della revisione semestrale di
+ADMAS;
 
 c.
 
-eliminare: sovrascrivere o distruggere singoli dati concernenti una persona.
+eliminare:
+
+sovrascrivere o distruggere singoli dati concernenti una persona.
 
 Sezione 2: Autorità abilitate
 Art. 4
@@ -100,8 +107,10 @@ l’Ufficio federale;
 
 b.
 
-le autorità cantonali e del Principato del Liechtenstein competenti per la revoca delle licenze per allievo conducente, delle licenze di condurre e delle
-licenze per maestro conducente (autorità competenti per la revoca delle licenze).
+le autorità cantonali e del Principato del Liechtenstein competenti per la
+revoca delle licenze per allievo conducente, delle licenze di condurre e delle
+licenze per maestro conducente (autorità competenti per la revoca delle
+licenze).
 
 2 Le autorità con diritto d’accesso designano le persone aventi diritto a trattare i dati.
 
@@ -113,7 +122,8 @@ Autorità abilitate a consultare dati
 
 a.
 
-le autorità cantonali e del Principato del Liechtenstein competenti per il rilascio delle licenze di allievo conducente, delle licenze di condurre e delle licenze per maestro conducente;
+le autorità cantonali e del Principato del Liechtenstein competenti per il rilascio delle licenze di allievo conducente, delle licenze di condurre e delle
+licenze per maestro conducente;
 
 b.
 
@@ -150,7 +160,8 @@ Art. 7
 
 Misure da registrare
 
-Devono essere registrate tutte le decisioni passate in giudicato riguardanti le seguenti misure amministrative:
+Devono essere registrate tutte le decisioni passate in giudicato riguardanti le
+seguenti misure amministrative:
 a.
 
 rifiuto e revoca di:
@@ -158,7 +169,7 @@ rifiuto e revoca di:
 art. 16 LCStr),
 2. licenze per maestro conducente (art. 61 dell’ordinanza del 27 ottobre
 19763 sull’ammissione alla circolazione di persone e veicoli, OAC),
-3. permessi per formare apprendisti conducenti di autocarri (art. 17 OAC);
+3.4 permessi per formare apprendisti conducenti di autocarri (art. 20 OAC);
 
 b.
 
@@ -177,21 +188,19 @@ e.
 
 ammonimento (art. 16 cpv. 2 LCStr e art. 31 cpv. 2 OAC);
 
-f.
+f.5
 
 prescrizione di un esame medico o psicologico in materia di circolazione
-stradale (art. 7 e 9 OAC) nell’ambito di un procedimento amministrativo;
+stradale (art. 7 cpv. 1, 9 cpv. 1, 11a, 11b cpv. 1 lett. a e b nonché 27 cpv. 1
+OAC) nell’ambito di un procedimento amministrativo;
 
 g.
 
 imposizione di condizioni speciali (art. 10 cpv. 3 LCStr) nell’ambito di un
 procedimento amministrativo;
 
-h.
-
-ordine di sottoporsi ad un nuovo esame di conducente (art. 14 cpv. 3 LCStr
-e art. 24 cpv. 1 OAC);
-
+h.6 ordine di sottoporsi ad un nuovo esame di conducente (art. 14 cpv. 3 LCStr
+e art. 28 cpv. 1 e 2 OAC);
 i.
 
 convocazione a partecipare ad un corso d’educazione stradale come formazione complementare (art. 40 OAC);
@@ -207,6 +216,9 @@ Dati
 In ADMAS sono raccolti i seguenti dati:
 
 3
+4
+5
+6
 
 a.
 
@@ -215,6 +227,20 @@ numero ADMAS;
 b.
 
 numero di riferimento cantonale;
+
+RS 741.51
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3320).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3320).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3320).
+
+3
+
+741.55
+
+Circolazione stradale
 
 c.
 
@@ -225,23 +251,10 @@ dati personali:
 4. sesso,
 5. data di nascita,
 6. attinenza/luogo di nascita,
-RS 741.51
-
-3
-
-741.55
-
-Circolazione stradale
-
-7.
-8.
-9.
-10.
-
-nazionalità,
-professione (facoltativo),
-lingua ufficiale da utilizzare,
-qualora sussista il rischio di confondere persone: indicazioni più precise in merito all’identità, ad esempio i cognomi dei genitori;
+7. nazionalità,
+8. professione (facoltativo),
+9. lingua ufficiale da utilizzare,
+10. qualora sussista il rischio di confondere persone: indicazioni più precise in merito all’identità, ad esempio i cognomi dei genitori;
 
 d.
 
@@ -259,7 +272,7 @@ dati relativi alle misure amministrative:
 1. tipo di misura(e),
 2. durata (in mesi) nonché inizio e fine della(e) misura(e),
 3. fino a tre motivi all’origine di una misura,
-4. menzione di un’eventuale incidente provocato dall'infrazione,
+4. menzione di un’eventuale incidente provocato dall’infrazione,
 5. menzione se trattasi di recidiva,
 6. menzione del tipo di veicolo con cui è stata commessa l’infrazione,
 7. data dell’infrazione,
@@ -280,7 +293,8 @@ nose, esse correggono, completano o eliminano i dati corrispondenti.
 4 In caso di registrazioni incomplete o inattendibili, esso incarica le autorità compe-
 
 tenti per la revoca delle licenze di procedere alla correzione, al completamento o
-all’eliminazione oppure, dopo aver consultato tali autorità, effettua esso stesso i necessari adeguamenti.
+all’eliminazione oppure, dopo aver consultato tali autorità, effettua esso stesso i
+necessari adeguamenti.
 Art. 10
 
 Rimozione di misure
@@ -288,6 +302,12 @@ Rimozione di misure
 1 Il rifiuto, la revoca e il divieto di fare uso della licenza per allievo conducente,
 
 della licenza di condurre o della licenza per maestro conducente nonché i divieti di
+4
+
+O sul registro ADMAS
+
+741.55
+
 circolare sono rimossi da ADMAS dieci anni dopo la loro scadenza o abrogazione,
 se sono stati decisi:
 a.
@@ -299,15 +319,9 @@ b.
 quale misura di ammonimento a seguito di guida in stato di ebrietà, elusione
 del prelievo del sangue o guida sotto l’effetto di stupefacenti o medicinali.
 
-2 Rifiuti, revoche e divieti di fare uso della licenza per allievo conducente, della licenza di condurre o della licenza per maestro conducente, diversi da quelli menzio-
+2 Rifiuti, revoche e divieti di fare uso della licenza per allievo conducente, della li-
 
-4
-
-O sul registro ADMAS
-
-741.55
-
-nati nel capoverso 1, nonché i divieti di circolare sono rimossi da ADMAS cinque
+cenza di condurre o della licenza per maestro conducente, diversi da quelli menzionati nel capoverso 1, nonché i divieti di circolare sono rimossi da ADMAS cinque
 anni dopo la loro abrogazione o scadenza.
 3 Le seguenti misure devono essere rimosse da ADMAS cinque anni dopo che sono
 
@@ -327,7 +341,8 @@ stradale nell’ambito di un procedimento amministrativo;
 
 d.
 
-imposizione di una condizione speciale nell’ambito di un procedimento amministrativo;
+imposizione di una condizione speciale nell’ambito di un procedimento
+amministrativo;
 
 e.
 
@@ -336,7 +351,7 @@ ammonimento.
 4 La rimozione delle misure registrate è sospesa quando viene registrata una nuova
 
 misura; in questo caso tutte le misure sono rimosse soltanto dopo la scadenza di tutti
-i periodi di attesa calcolati dal sistema conformemente ai capoversi 1-3.
+i periodi di attesa calcolati dal sistema conformemente ai capoversi 1–3.
 Art. 11
 
 Rimozione da ADMAS di tutti i dati concernenti una persona
@@ -370,28 +385,30 @@ b.
 il rilascio di informazioni alle autorità preposte al perseguimento penale e
 alle autorità giudiziarie penali in merito ai precedenti di un conducente.
 
-Sezione 4: Diritto all’informazione
-Art. 13
-
-Diritto degli interessati all’informazione e alla correzione dei dati
-
-1 Chiunque ha il diritto di chiedere all’autorità competente per la revoca delle li-
-
-cenze del suo luogo di domicilio informazioni sui dati concernenti la propria persona. Se l’interessato è incapace di discernimento, il diritto all’informazione può
-essere esercitato anche dal suo rappresentante legale, tuttavia esclusivamente in suo
-nome e nel suo interesse. La persona che richiede informazioni o il suo rappresentante legale deve provare la sua identità e presentare la richiesta per scritto.
 5
 
 741.55
 
 Circolazione stradale
 
+Sezione 4: Diritto all’informazione
+Art. 13
+
+Diritto degli interessati all’informazione e alla correzione dei dati
+
+1 Chiunque
+
+ha il diritto di chiedere all’autorità competente per la revoca delle
+licenze del suo luogo di domicilio informazioni sui dati concernenti la propria persona. Se l’interessato è incapace di discernimento, il diritto all’informazione può
+essere esercitato anche dal suo rappresentante legale, tuttavia esclusivamente in suo
+nome e nel suo interesse. La persona che richiede informazioni o il suo rappresentante legale deve provare la sua identità e presentare la richiesta per scritto.
 2 L’autorità comunica i dati in modo completo, gratuito e generalmente per scritto
 
 entro 30 giorni dalla ricezione della richiesta di informazioni.
 3 Le persone di cui al capoverso 1 possono chiedere che i dati che le riguardano
 vengano corretti, completati o rimossi dal registro. Esse devono presentare la richiesta per scritto all’autorità competente.
-4 Le richieste di informazione e di correzione presentate da privati domiciliati all’estero sono inoltrate dall’Ufficio federale all’autorità che ha deciso per ultima.
+4 Le richieste di informazione e di correzione presentate da privati domiciliati
+all’estero sono inoltrate dall’Ufficio federale all’autorità che ha deciso per ultima.
 
 Art. 14
 
@@ -410,7 +427,8 @@ Art. 16
 
 Comunicazione di dati ad autorità estere
 
-Se un accordo internazionale o un trattato internazionale lo prevede e lo Stato richiedente concede la reciprocità, l’Ufficio federale rilascia su richiesta delle competenti autorità estere informazioni relative ai dati contenuti in ADMAS.
+Se un accordo internazionale o un trattato internazionale lo prevede e lo Stato
+richiedente concede la reciprocità, l’Ufficio federale rilascia su richiesta delle competenti autorità estere informazioni relative ai dati contenuti in ADMAS.
 
 Sezione 5: Sorveglianza e sicurezza dei dati
 Art. 17
@@ -423,30 +441,31 @@ conformemente alle prescrizioni.
 2 Esse garantiscono in particolare che solo dati esatti e completamente aggiornati
 siano registrati in ADMAS o notificati all’organo competente.
 
-Art. 18
-
-Misure organizzative e tecniche
-
-1 Le autorità abilitate prendono le necessarie misure organizzative e tecniche se-
-
-condo le disposizioni in materia di protezione dei dati, affinché questi ultimi siano
-protetti contro la perdita, il trattamento, la consultazione o la sottrazione da parte di
-persone non autorizzate. Esse disciplinano in particolare l’accesso alle sedi in cui
-sono trattati i dati e controllano che i locali di lavoro non siano accessibili a persone
-non autorizzate.
-
 6
 
 O sul registro ADMAS
 
+Art. 18
+
 741.55
 
-2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 19934
+Misure organizzative e tecniche
 
-sulla protezione dei dati e gli articoli 14 e 15 dell’ordinanza del 23 febbraio 20005
+1 Le
+
+autorità abilitate prendono le necessarie misure organizzative e tecniche
+secondo le disposizioni in materia di protezione dei dati, affinché questi ultimi siano
+protetti contro la perdita, il trattamento, la consultazione o la sottrazione da parte di
+persone non autorizzate. Esse disciplinano in particolare l’accesso alle sedi in cui
+sono trattati i dati e controllano che i locali di lavoro non siano accessibili a persone
+non autorizzate.
+2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 19937
+
+sulla protezione dei dati e gli articoli 14 e 15 dell’ordinanza del 23 febbraio 20008
 sull’informatica nell’Amministrazione federale.
 3 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile per la
-manutenzione tecnica e per l’osservanza dei requisiti di sicurezza nonché per la gestione delle autorizzazioni di accesso.
+manutenzione tecnica e per l’osservanza dei requisiti di sicurezza nonché per la
+gestione delle autorizzazioni di accesso.
 
 Art. 19
 
@@ -467,22 +486,21 @@ Art. 21
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione dei dati raccolti nel registro ADMAS a fini statistici o di ricerca
-si basa sulle disposizioni della LPD, dell' ordinanza del 14 giugno 19936 sulla protezione dei dati e della legge federale del 9 ottobre 19927 sulla statistica federale.
+si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 19939 sulla protezione dei dati e della legge federale del 9 ottobre 199210 sulla statistica federale.
 
 Sezione 7: Disposizioni finali
 Art. 22
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 ottobre 19768 sull’ammissione alla circolazione di persone e veicoli è modificata come segue:
-Art. 118 e 129
-Abrogati
+L’ordinanza del 27 ottobre 197611 sull’ammissione alla circolazione di persone e
+veicoli è modificata come segue:
 
-4
-5
-6
 7
 8
+9
+10
+11
 
 RS 235.11
 RS 172.010.58
@@ -494,9 +512,11 @@ RS 741.51
 
 741.55
 
-Art. 23
-
 Circolazione stradale
+
+Art. 118 e 129
+Abrogati
+Art. 23
 
 Entrata in vigore
 
