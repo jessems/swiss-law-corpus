@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services (LSE)"
 short: "LSE"
 lang: "fr"
-version: "2002-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20021201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20021201-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service de l’emploi et la location de services
 823.11
 
 (LSE)
-du 6 octobre 1989 (Etat le 26 novembre 2002)
+du 6 octobre 1989 (Etat le 24 juin 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 34ter, al. 1, let. a et e, 64, al. 2, et 64bis de la constitution1,2
@@ -68,8 +68,8 @@ RO 1991 392
 les art. 95, 110, al. 1, let. a et c, 122, al. 1 et 123, al. 1 de la Constitution du 18 avril 1999
 (RS 101).
 2
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv.
-2001 (RO 2000 2744; FF 2000 219).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2744; FF 2000 219).
 3
 FF 1985 III 524
 
@@ -138,9 +138,6 @@ Durée et portée
 activités de placement dans l’ensemble de la Suisse.
 2 L’autorisation d’exercer une activité de placement intéressant l’étranger est limitée
 à certains pays.
-3 Les personnes responsables de la gestion sont nommément indiquées dans l’autori-
-
-sation.
 
 4
 
@@ -154,6 +151,9 @@ Service de l'emploi – LF
 
 823.11
 
+3 Les personnes responsables de la gestion sont nommément indiquées dans l’autori-
+
+sation.
 4 Le Conseil fédéral fixe les émoluments d’octroi de l’autorisation.
 
 Art. 5
@@ -213,19 +213,20 @@ Contrat de placement
 
 le demandeur d’emploi un contrat écrit. Ce contrat mentionnera les prestations du
 placeur et sa rémunération.
+
+3
+
+823.11
+
+Marché du travail et possibilités de travail
+
 2 Sont nuls et non avenus les arrangements qui:
 
 a.
 
 Interdisent au demandeur d’emploi de s’adresser à un autre placeur;
 
-3
-
-823.11
-
 b.
-
-Marché du travail et possibilités de travail
 
 Obligent le demandeur d’emploi à verser à nouveau une commission de placement s’il conclut ultérieurement un contrat avec le même employeur, sans
 l’aide du placeur.
@@ -256,10 +257,9 @@ Procédure5
 
 Art. 10
 1 ...6
-2 Les cantons sont tenus de soumettre à une procédure simple et rapide tous les
-litiges relevant du contrat de placement passé entre le placeur et le demandeur
-d’emploi dont la valeur litigieuse ne dépasse pas 30 000 francs. Le montant réclamé
-détermine la valeur litigieuse, sans égard aux conclusions reconventionnelles.7
+2 Les cantons sont tenus de soumettre à une procédure simple et rapide tous les litiges relevant du contrat de placement passé entre le placeur et le demandeur d’emploi
+dont la valeur litigieuse ne dépasse pas 30 000 francs. Le montant réclamé détermine
+la valeur litigieuse, sans égard aux conclusions reconventionnelles.7
 3 Le juge établit les faits d’office et apprécie librement les preuves.
 4 Dans les cas de litige dont traite l’al. 2, les parties n’ont à supporter ni émoluments
 ni frais judiciaires; toutefois, le juge peut infliger une amende à la partie téméraire et
@@ -271,8 +271,8 @@ mettre à sa charge tout ou partie des émoluments et frais judiciaires.
 
 4
 
-Nouvelle teneur selon le ch. 25 de l’annexe à la loi du 24 mars 2000 sur les fors, en
-vigueur depuis le 1er janv. 2001 (RS 272).
+Nouvelle teneur selon le ch. 25 de l’annexe à la loi du 24 mars 2000 sur les fors,
+en vigueur depuis le 1er janv. 2001 (RS 272).
 Abrogé par le ch. 25 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er déc. 2002 (RO 2002 3666 3667; FF 2002 1190).
@@ -304,9 +304,10 @@ c.
 Aux institutions collaborant à l’application d’arrangements bilatéraux ou
 multilatéraux, notamment en matière d’échanges de stagiaires.
 
-2 En règle générale, les contributions financières atteignent au maximum 30 pour
+2 En règle générale, les contributions financières atteignent au maximum 30 % des
 
-cent des frais d’exploitation a prendre en compte; elles ne peuvent dépasser le montant du déficit d’exploitation.
+frais d’exploitation a prendre en compte; elles ne peuvent dépasser le montant du
+déficit d’exploitation.
 3 Le Conseil fédéral règle les détails; il fixe notamment les frais d’exploitation à
 
 prendre en compte et désigne les institutions ayant droit aux contributions.
@@ -350,16 +351,17 @@ c.
 N’exerce pas d’autre activité professionnelle pouvant nuire aux intérêts des
 travailleurs ou des entreprises locataires de services.
 
-2 Les personnes responsables de la gestion doivent:
-
-a.
-
-Etre de nationalité suisse ou posséder un permis d’établissement;
 5
 
 823.11
 
 Marché du travail et possibilités de travail
+
+2 Les personnes responsables de la gestion doivent:
+
+a.
+
+Etre de nationalité suisse ou posséder un permis d’établissement;
 
 b.
 
@@ -369,9 +371,10 @@ c.
 
 Jouir d’une bonne réputation.
 
-3 En outre, l’autorisation de louer les services de travailleurs vers l’étranger n’est dé-
+3 En outre, l’autorisation de louer les services de travailleurs vers l’étranger n’est
 
-livrée que si les responsables de la gestion donnent l’assurance que l’entreprise dispose de personnel connaissant suffisamment les conditions régnant dans les pays
+délivrée que si les responsables de la gestion donnent l’assurance que l’entreprise
+dispose de personnel connaissant suffisamment les conditions régnant dans les pays
 concernés.
 4 Le Conseil fédéral règle les détails.
 
@@ -421,20 +424,20 @@ Ne remplit plus les conditions requises pour l’octroi de l’autorisation.
 
 l’octroi de l’autorisation, l’autorité qui l’a délivrée doit, avant d’en décider le retrait,
 impartir au bailleur de services un délai pour régulariser sa situation.
+
+6
+
+Service de l'emploi – LF
+
 Art. 17
+
+823.11
 
 Obligation de renseigner
 
 1 Sur requête de l’autorité qui délivre l’autorisation, le bailleur de services est tenu
 
 de fournir tous les renseignements nécessaires ainsi que les documents requis.
-
-6
-
-Service de l'emploi – LF
-
-823.11
-
 2 Lorsqu’il y a présomption sérieuse qu’une personne procure professionnellement
 les services de travailleurs à des tiers sans autorisation, l’autorité qui délivre les autorisations peut également exiger des renseignements de toutes les personnes et entreprises intéressées.
 
@@ -504,14 +507,14 @@ Les dates de paiement du salaire, des allocations et des autres prestations.
 tions de travail selon les usages locaux et professionnels ou les dispositions légales
 en la matière sont applicables, à moins que des conditions plus favorables aient été
 conclues verbalement.
-4 Lorsque l’engagement est d’une durée indéterminée, le contrat de travail peut, pendant les six premiers mois de service, être résilié par les deux parties moyennant un
-délai de congé de:
-
 7
 
 823.11
 
 Marché du travail et possibilités de travail
+
+4 Lorsque l’engagement est d’une durée indéterminée, le contrat de travail peut, pendant les six premiers mois de service, être résilié par les deux parties moyennant un
+délai de congé de:
 
 a.
 
@@ -557,6 +560,11 @@ Contrat de location de services
 1 Le bailleur de services doit conclure un contrat écrit avec l’entreprise locataire de
 
 services. Il y indiquera:
+
+8
+
+8
+
 a.
 
 Sa propre adresse et celle de l’autorité qui délivre l’autorisation;
@@ -581,24 +589,19 @@ f.
 
 Le coût de la location de services, y compris les prestations sociales, les allocations, les indemnités et les prestations accessoires.
 
-2 Sont nuls et non avenus les accords qui entravent ou empêchent l’entreprise locataire de services de conclure un contrat de travail avec le travailleur une fois que le
-contrat de location de services arrive à son terme.
-
-8
-
-8
-
 RS 220
 
 Service de l'emploi – LF
 
 823.11
 
+2 Sont nuls et non avenus les accords qui entravent ou empêchent l’entreprise locataire de services de conclure un contrat de travail avec le travailleur une fois que le
+contrat de location de services arrive à son terme.
 3 Sont toutefois admissibles les accords selon lesquels le bailleur de services peut
 
 exiger de l’entreprise locataire de services le versement d’une indemnité lorsque la
-location de services a duré moins de trois mois et que le travailleur a repris son activité au sein de l’entreprise locataire de services moins de trois mois après la fin de
-la location de ses services à cette entreprise.
+location de services a duré moins de trois mois et que le travailleur a repris son activité au sein de l’entreprise locataire de services moins de trois mois après la fin de la
+location de ses services à cette entreprise.
 4 L’indemnité atteindra au maximum le montant que l’entreprise locataire de services aurait eu à payer au bailleur de services à titre de frais d’administration et de bénéfice pour un engagement de trois mois. Le bailleur de services doit imputer sur
 l’indemnité le montant déjà versé au titre de frais d’administration et de bénéfice.
 5 Si le bailleur de services ne possède pas l’autorisation nécessaire, le contrat de lo-
@@ -612,13 +615,30 @@ Procédure10
 
 Art. 23
 1 ...11
-2 Les cantons sont tenus de soumettre à une procédure simple et rapide tous les
-litiges relevant du contrat de travail passé entre le bailleur de services et le travailleur dont la valeur litigieuse ne dépasse pas 30 000 francs. La créance réclamée
-détermine la valeur litigieuse, sans égard aux conclusions reconventionnelles.12
+2 Les cantons sont tenus de soumettre à une procédure simple et rapide tous les litiges relevant du contrat de travail passé entre le bailleur de services et le travailleur
+dont la valeur litigieuse ne dépasse pas 30 000 francs. La créance réclamée détermine la valeur litigieuse, sans égard aux conclusions reconventionnelles.12
 3 Le juge établit les faits d’office et apprécie librement les preuves.
 4 Dans les cas de litige dont traite l’al. 2, les parties n’ont à supporter ni émoluments
 ni frais judiciaires; toutefois, le juge peut infliger une amende à la partie téméraire et
 mettre à sa charge tout ou partie des émoluments et frais judiciaires.
+
+9
+10
+11
+12
+
+RS 220
+Nouvelle teneur selon le ch. 25 de l’annexe à la loi du 24 mars 2000 sur les fors,
+en vigueur depuis le 1er janv. 2001 (RS 272).
+Abrogé par le ch. 25 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
+1er déc. 2002 (RO 2002 3666 3667; FF 2002 1190).
+
+9
+
+823.11
+
+Marché du travail et possibilités de travail
 
 Chapitre 4
 
@@ -634,25 +654,6 @@ présentent et les places vacantes annoncées. Ils conseillent les demandeurs d�
 et les employeurs lors du choix de l’emploi à occuper ou de la personne à engager et
 s’efforcent de pourvoir les places vacantes et de placer la main-d’oeuvre de manière
 appropriée.
-
-9
-10
-11
-12
-
-RS 220
-Nouvelle teneur selon le ch. 25 de l’annexe à la loi du 24 mars 2000 sur les fors, en
-vigueur depuis le 1er janv. 2001 (RS 272).
-Abrogé par le ch. 25 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
-1er déc. 2002 (RO 2002 3666 3667; FF 2002 1190).
-
-9
-
-823.11
-
-Marché du travail et possibilités de travail
-
 2 En plaçant les demandeurs d’emploi, ils tiennent compte de leurs dispositions et
 goûts personnels, de leurs aptitudes professionnelles, des besoins de l’employeur et
 de la situation de l’entreprise ainsi que de la conjoncture sur le marché de travail.
@@ -686,6 +687,13 @@ Suisse, dont le permis les autorise à exercer une activité lucrative et à cha
 3 Les offices du travail ne sont pas autorisés à collaborer au placement lorsque l’em-
 
 ployeur:
+
+13
+14
+15
+
+10
+
 a.
 
 Offre des salaires et des conditions de travail sensiblement inférieurs aux
@@ -695,31 +703,24 @@ b.
 
 A contrevenu à plusieurs reprises ou de façon grave aux dispositions relatives à la protection des travailleurs.
 
+Actuellement «Office fédéral de l’immigration, de l’intégration et de l’émigration»
+(art. 4a de l’O du 15 juin 1998 sur les publications officielles – RS 170.512.1).
+Actuellement «Office fédéral de l’immigration, de l’intégration et de l’émigration»
+(art. 4a de l’O du 15 juin 1998 sur les publications officielles – RS 170.512.1).
+Actuellement «Office fédéral de l’immigration, de l’intégration et de l’émigration»
+(art. 4a de l’O du 15 juin 1998 sur les publications officielles – RS 170.512.1).
+
+Service de l'emploi – LF
+
 Art. 27
+
+823.11
 
 Gratuité
 
 Le service public de l’emploi est gratuit. Les personnes qui y recourent ne sont tenues de supporter que les frais causés par des démarches spéciales entreprises avec
 leur assentiment.
-
-13
-14
-15
-
-10
-
-Actuellement «Office fédéral des étrangers» (art. 13 al. 2 de l’O du 17 nov. 1999 sur
-l’organisation du DFJP - RS 172.213.1) (voir RO 1998 859 art. 1).
-Actuellement «Office fédéral des étrangers» (art. 13 al. 2 de l’O du 17 nov. 1999 sur
-l’organisation du DFJP - RS 172.213.1) (voir RO 1998 859 art. 1).
-Actuellement «Office fédéral des étrangers» (art. 13 al. 2 de l’O du 17 nov. 1999 sur
-l’organisation du DFJP - RS 172.213.1) (voir RO 1998 859 art. 1).
-
-Service de l'emploi – LF
-
 Art. 28
-
-823.11
 
 Mesures spéciales de lutte contre le chômage
 
@@ -758,6 +759,16 @@ Les annonces publiques, les manifestations ou autres procédés destinés ou pro
 induire en erreur les personnes désirant émigrer sur les conditions de travail et
 d’existence dans des pays étrangers sont interdits.
 
+16
+
+RS 837.0
+
+11
+
+823.11
+
+Marché du travail et possibilités de travail
+
 Chapitre 6
 
 Autorités
@@ -770,17 +781,6 @@ Autorité fédérale dont relève le marché du travail
 2 Il surveille l’exécution de la présente loi par les cantons et encourage la coordination intercantonale du service public de l’emploi.
 3 Il surveille le placement privé de personnel intéressant l’étranger et la location de
 services vers l’étranger.
-
-16
-
-RS 837.0
-
-11
-
-823.11
-
-Marché du travail et possibilités de travail
-
 4 Il peut organiser, avec la collaboration des cantons, des cours de formation et de
 perfectionnement pour le personnel des autorités dont relève le marché du travail.
 
@@ -816,6 +816,11 @@ Traitement de données personnelles
 l’exécution sont habilités à traiter ou à faire traiter les données personnelles et les
 profils de la personnalité qui leur sont nécessaires pour accomplir les tâches que leur
 assigne la présente loi, notamment pour:
+
+17
+
+12
+
 a.
 
 enregistrer, conseiller et placer les demandeurs d’emploi;
@@ -833,6 +838,11 @@ d.
 gérer l’exécution des prestations au titre des mesures relatives au marché du
 travail;
 
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2744; FF 2000 219).
+
+Service de l'emploi – LF
+
 e.
 
 surveiller l’exécution de la présente loi;
@@ -841,25 +851,16 @@ f.
 
 établir des statistiques.
 
+823.11
+
 2 Peuvent être traitées les données personnelles sensibles qui concernent:
 
 a.
 
-17
-
-12
-
 la santé et l’appartenance religieuse du demandeur d’emploi, lorsqu’elles
 sont nécessaires au placement;
 
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2744; FF 2000 219).
-
-Service de l'emploi – LF
-
 b.
-
-823.11
 
 les mesures prises ou prévues dans le cadre de l’exécution de la présente loi
 et de la loi du 25 juin 1982 sur l’assurance-chômage18, lorsqu’elles sont susceptibles d’influer directement sur les prestations de l’assurance-chômage.
@@ -884,7 +885,7 @@ communiquer en vertu de la loi fédérale du 19 juin 1959 sur l’assurance-inva
 b.
 
 aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur sont
-nécessaires pour fixer ou modifier des prestations, en exiger la restitition ou
+nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou
 prévenir des versements indus;
 
 c.
@@ -905,7 +906,6 @@ peuvent être communiquées:
 19
 20
 21
-22
 
 a.
 
@@ -917,6 +917,19 @@ b.
 
 aux organes d’une assurance sociale, lorsque l’obligation de les communiquer résulte d’une loi fédérale;
 
+RS 837.0
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2744; FF 2000 219).
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2744; FF 2000 219).
+RS 831.20
+
+13
+
+823.11
+
+Marché du travail et possibilités de travail
+
 c.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
@@ -926,21 +939,8 @@ d.
 
 aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir un crime.
 
-RS 837.0
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv.
-2001 (RO 2000 2744; FF 2000 219).
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2744; FF 2000 219).
-RS 831.20
-RS 431.01
-
-13
-
-823.11
-
-Marché du travail et possibilités de travail
-
 3 Les données d’intérêt général qui se rapportent à l’application de la présente loi
+
 peuvent être publiées. L’anonymat des demandeurs d’emploi et des employeurs doit
 être garanti.
 4 Dans les autres cas, des données peuvent être communiquées à des tiers:
@@ -963,9 +963,9 @@ quées.
 
 personne concernée.
 7 Les données sont communiquées en principe par écrit et gratuitement. Le Conseil
+
 fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux
 particulièrement importants.
-
 Art. 34b23
 
 Consultation du dossier
@@ -973,6 +973,12 @@ Consultation du dossier
 1 Ont le droit de consulter le dossier, dans la mesure où les intérêts privés prépondé-
 
 rants sont sauvegardés:
+
+22
+23
+
+14
+
 a.
 
 les demandeurs d’emploi et les employeurs, pour les données qui les concernent;
@@ -994,22 +1000,19 @@ les autorités habilitées à statuer sur des recours contre des décisions fond
 sur la présente loi, pour les données nécessaires à l’accomplissement de cette
 tâche.
 
-2 S’il s’agit de données sur la santé dont la communication pourrait entraîner une
-atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être
-tenue de désigner un médecin qui les lui communiquera.
-
-23
-
-14
-
+RS 431.01
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2744; FF 2000 219).
 
 Service de l'emploi – LF
 
-Art. 3524
-
 823.11
+
+2 S’il s’agit de données sur la santé dont la communication pourrait entraîner une
+atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être
+tenue de désigner un médecin qui les lui communiquera.
+
+Art. 3524
 
 Système d’information
 
@@ -1034,17 +1037,18 @@ l’assurance-chômage, de l’assurance-invalidité et les services d’orienta
 professionnelle.
 
 2 Ce système d’information peut contenir des données personnelles, y compris des
+
 données sensibles au sens de l’art. 33a, al. 2, et des profils de la personnalité.
 3 Les organes suivants peuvent accéder au système d’information par procédure
-d’appel, dans l’accomplissement de leurs tâches légales:
 
+d’appel, dans l’accomplissement de leurs tâches légales:
 a.
 
 le seco;
 
 b.
 
-l’Office fédéral des étrangers;
+l’Office fédéral de l’immigration, de l’intégration et de l’émigration26;
 
 c.
 
@@ -1081,6 +1085,7 @@ par l’accomplissement de tâches qui lui incombent.
 
 24
 25
+26
 
 a.
 
@@ -1094,7 +1099,19 @@ c.
 
 la durée de conservation des données;
 
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2744; FF 2000 219).
+RS 837.0
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1).
+
+15
+
+823.11
+
 d.
+
+Marché du travail et possibilités de travail
 
 l’accès aux données, notamment en déterminant les utilisateurs du système
 autorisés à traiter des données sensibles et des profils de la personnalité;
@@ -1111,35 +1128,76 @@ g.
 
 la sécurité des données.
 
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv.
-2001 (RO 2000 2744; FF 2000 219).
-RS 837.0
+Art. 35a27
 
-15
+Collaboration interinstitutionnelle et collaboration avec les placeurs
+privés28
+
+1 Aux fins de la collaboration interinstitutionnelle prévue à l’art. 85f de la loi du
+25 juin 1982 sur l’assurance-chômage29, les données nécessaires du système d'information peuvent être communiquées cas par cas aux services d’orientation professionnelle, aux services sociaux des cantons et des communes, aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs et de la législation sur l’asile,
+aux organes d’exécution de l’assurance-invalidité et de l’assurance-maladie, aux
+autorités cantonales responsables en matière de formation professionnelle, à la
+Caisse nationale suisse d’assurance en cas d’accidents ainsi qu’à d’autres institutions publiques ou privées importantes pour l’intégration des chômeurs, aux conditions suivantes:
+
+a.
+
+l’intéressé reçoit des prestations de l’organe concerné et donne son accord;
+
+b.
+
+l’organe concerné accorde la réciprocité aux organes d’exécution de
+l’assurance-chômage.30
+
+1bis Les organes d’exécution de l’assurance-chômage et les services de l’assuranceinvalidité sont mutuellement libérés de l’obligation de garder le secret dans le cadre
+de la collaboration interinstitutionnelle dans la mesure où:
+
+27
+28
+29
+30
+31
+
+16
+
+a.
+
+aucun intérêt privé prépondérant ne s’y oppose;
+
+b.
+
+les renseignements et documents transmis servent à déterminer, lorsqu’il
+n’est pas encore possible d’établir clairement quelle autorité doit prendre les
+frais à sa charge:
+1. la mesure d’intégration la mieux adaptée à la situation de l'intéressé;
+2. les droits de l’intéressé envers l’assurance-chômage et l’assurance-invalidité.31
+
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2744; FF 2000 219).
+Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juillet
+2003 (RO 2003 1728 1755; FF 2001 2123).
+RS 837.0
+Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juillet
+2003 (RO 2003 1728 1755; FF 2001 2123).
+Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+
+Service de l'emploi – LF
 
 823.11
 
-Art. 35a26
-
-Marché du travail et possibilités de travail
-
-Collaboration avec les organes d’aide aux chômeurs et
-les placeurs privés
-
-1 Les données du système d’information qui sont nécessaires à l’aide aux chômeurs
-peuvent être communiquées régulièrement aux organes cantonaux d’aide aux chômeurs.
+1ter Les données visées à l’al. 1bis peuvent aussi être communiquées sans le consentement de la personne concernée et, dans le cas particulier, oralement. La personne
+concernée sera ensuite informée de cette communication et de son contenu.32
 2 Les placeurs privés qui possèdent une autorisation peuvent accéder à des données
+
 du système d’information sur les demandeurs d’emploi par une procédure d’appel.
 Ces données doivent avoir été rendues anonymes. L’anonymat ne peut être levé que
 si le demandeur d’emploi y a consenti par écrit.
-
-Art. 35b27
+Art. 35b33
 
 Fichier des entreprises de placement et de location
 de services autorisées
 
 1 Avec l’aide des autorités cantonales compétentes, le seco gère, dans un système
-
 d’information approprié, un fichier des entreprises de placement et de location de
 services autorisées et de leurs responsables.
 2 Ce fichier peut contenir des données sensibles sur le retrait, l’annulation ou le refus
@@ -1151,14 +1209,14 @@ Observation du marché du travail
 
 1 Le Conseil fédéral ordonne les enquêtes nécessaires à l’observation du marché de
 
-l’emploi.28
+l’emploi.34
 2 Les offices du travail observent la situation et l’évolution du marché du travail
 
 dans leur canton. Ils font rapport au seco sur la situation du marché du travail ainsi
 que sur le service public de l’emploi, le placement privé et la location de services.
 3 Les résultats des observations sont diffusés sous une forme qui ne permette pas
 
-d’identifier les personnes concernées.29
+d’identifier les personnes concernées.35
 4 Les données recueillies au titre de l’observation du marché du travail ne peuvent
 être utilisées qu’à des fins statistiques.
 
@@ -1170,15 +1228,14 @@ du travail
 Le Conseil fédéral institue une commission consultative chargée d’examiner des
 questions fondamentales touchant le marché du travail. La Confédération, les cantons, les milieux scientifiques, les employeurs et les travailleurs sont représentés au
 sein de la commission.
-26
-27
-28
-29
 
-16
+32
+33
+34
+35
 
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2744; FF 2000 219).
+Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2744; FF 2000 219).
 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 9 oct. 1992 sur la statistique
@@ -1186,11 +1243,13 @@ fédérale, en vigueur depuis le 1er août 1993 (RS 431.01).
 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 9 oct. 1992 sur la statistique
 fédérale, en vigueur depuis le 1er août 1993 (RS 431.01).
 
-Service de l'emploi – LF
-
-Chapitre 7
+17
 
 823.11
+
+Marché du travail et possibilités de travail
+
+Chapitre 7
 
 Voies de recours
 
@@ -1205,7 +1264,7 @@ travail;
 
 b.
 
-La commission de recours du Département fédéral de l’économie30 (DFE)
+La commission de recours du Département fédéral de l’économie36 (DFE)
 pour les décisions du seco;
 
 c.
@@ -1221,8 +1280,7 @@ dernière instance ou du DFE, dans la mesure où le recours de droit administrat
 
 3 La procédure devant les autorités cantonales est régie par le droit cantonal, pour
 
-autant que le droit fédéral n’en dispose pas autrement. La procédure devant les autorités fédérales est régie par la loi fédérale du 20 décembre 1968 sur la procédure
-administrative31 et la loi fédérale d’organisation judiciaire du 16 décembre 194332.
+autant que le droit fédéral n’en dispose pas autrement. La procédure devant les autorités fédérales est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative37 et la loi fédérale d’organisation judiciaire du 16 décembre 194338.
 
 Chapitre 8
 
@@ -1240,17 +1298,19 @@ b.
 
 Aura placé des étrangers ou les aura engagés pour en louer les services sans
 observer les prescriptions légales en matière de main-d’oeuvre étrangère. Est
-réservée une sanction supplémentaire en application de l’art. 23 de la loi fédérale du 26 mars 193133 sur le séjour et l’établissement des étrangers.
+réservée une sanction supplémentaire en application de l’art. 23 de la loi fédérale du 26 mars 193139 sur le séjour et l’établissement des étrangers.
 
 2 Sera puni d’une amende de 40 000 francs au maximum celui qui, intentionnelle-
 
 ment,
 a.
 
-30
-31
-32
-33
+36
+37
+38
+39
+
+18
 
 Aura recouru en sa qualité d’employeur, aux services d’un placeur ou d’un
 bailleur de services qu’il savait ne pas posséder l’autorisation requise;
@@ -1260,11 +1320,9 @@ RS 172.021
 RS 173.110
 RS 142.20
 
-17
+Service de l'emploi – LF
 
 823.11
-
-Marché du travail et possibilités de travail
 
 b.
 
@@ -1297,8 +1355,7 @@ pourra être remise.
 4 Sera puni d’emprisonnement ou d’une amende de 40 000 francs au maximum celui
 qui aura obtenu une autorisation en donnant des indications inexactes ou fallacieuses
 ou en taisant des faits importants.
-5 Si des infractions sont commises dans la gestion d’entreprises ou d’autres établissements analogues, les art. 6 et 7 de la loi fédérale sur le droit pénal administratif34
-sont applicables.
+5 Si des infractions sont commises dans la gestion d’entreprises ou d’autres établissements analogues, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif40 sont applicables.
 6 La poursuite pénale incombe aux cantons.
 
 Chapitre 9
@@ -1311,6 +1368,7 @@ Exécution
 
 Les cantons exécutent la présente loi dans la mesure où son exécution n’incombe
 pas à la Confédération.
+
 Art. 41
 
 Dispositions d’exécution
@@ -1320,49 +1378,46 @@ Dispositions d’exécution
 tons et les organisations concernées.
 2 Les cantons édictent les dispositions d’exécution dans leur domaine de compétence.
 
+40
+
+RS 313.0
+
+19
+
+823.11
+
+Marché du travail et possibilités de travail
+
 Art. 42
 
 Modification et abrogation du droit en vigueur
 
-1 La loi fédérale du 25 juin 1982 sur l’assurance-chômage35 est modifiée comme il
-
-suit:
-34
-35
-
-18
-
-RS 313.0
-RS 837.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-
-823.11
-
-Service de l'emploi – LF
+1 La loi du 25 juin 1982 sur l’assurance-chômage41 est modifiée comme il suit:
 
 Art. 85a
 ...
-Art. 92, 6e al.
+Art. 92, al. 6
 ...
-Art. 96, 4e al.
+Art. 96, al. 4
 ...
 2 Sont abrogées:
 
 a.
 
-La loi fédérale du 22 juin 195136 sur le service de l’emploi;
+La loi fédérale du 22 juin 195142 sur le service de l’emploi;
 
 b.
 
-La loi fédérale du 22 mars 188837 concernant les opérations des agences
+La loi fédérale du 22 mars 188843 concernant les opérations des agences
 d’émigration.
 
 Art. 43
 
 Dispositions transitoires
 
-1 Les placeurs qui, lors de l’entrée en vigueur de la présente loi, se livrent à des ac-
+1 Les placeurs qui, lors de l’entrée en vigueur de la présente loi, se livrent à des acti-
 
-tivités de placement sans y être autorisés ainsi que les bailleurs de services, doivent
+vités de placement sans y être autorisés ainsi que les bailleurs de services, doivent
 présenter une demande d’autorisation dans un délai d’une année.
 2 Les autorisations de placement délivrées sous l’empire de l’ancien droit sont vala-
 
@@ -1371,33 +1426,41 @@ bles jusqu’à leur expiration, mais au moins jusqu’à l’expiration du dél
 
 avant l’entrée en vigueur de la présente loi doivent être adaptés dans un délai de six
 mois.
+
+41
+42
+43
+
+20
+
+RS 837.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1951 1217]
+[RS 10 226]
+
+Service de l'emploi – LF
+
 Art. 44
+
+823.11
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:
-Art. 42, al: 1
+Date de l’entrée en vigueur: 1er juillet 199144
+Art. 42, al. 1: 1er janv. 199245
 
-36
-37
-38
-39
+44
+45
 
-1er juillet 199138
-1er janv. 199239
-
-[RO 1951 1217]
-[RS 10 226]
 ACF du 16 janv. 1991 (RO 1991 407)
 O du 30 oct. 1991 (RS 823.110)
 
-19
+21
 
 823.11
 
-20
+22
 
 Marché du travail et possibilités de travail
