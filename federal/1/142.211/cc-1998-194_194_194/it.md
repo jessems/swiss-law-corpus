@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Ordinanza del 14 gennaio 1998 concernente l'entrata e la notificazione degli stranieri (OEnS)"
 short: "OEnS"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20040601-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’entrata e la notificazione degli stranieri
 (OEnS)
-del 14 gennaio 1998 (Stato 25 maggio 2004)
+del 14 gennaio 1998 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 3 capoverso 1, 22c capoverso 3 e 25 capoverso 1
@@ -45,7 +45,8 @@ giudiziaria;
 
 c.
 
-devono garantire che la partenza dalla Svizzera avvenga nei termini prescritti; e
+devono garantire che la partenza dalla Svizzera avvenga nei termini
+prescritti; e
 
 d.
 
@@ -65,14 +66,14 @@ bilaterali o multilaterali.
 
 a.
 
-1
-2
-
 da esso risultano l’identità del titolare e l’appartenenza allo Stato che lo ha
 rilasciato;
 
+RU 1998 194
+1
 RS 142.20
-Nuovo testo giusta il n. I dell'O del 12 mag. 2004 (RU 2004 2575).
+2
+Nuovo testo giusta il n. I dell’O del 12 mag. 2004 (RU 2004 2575).
 
 1
 
@@ -88,9 +89,9 @@ c.
 
 tale Stato garantisce in qualsiasi tempo il rientro dei suoi cittadini.
 
-3 Per l’entrata e l’uscita in gruppo sono riconosciuti passaporti collettivi o liste col-
+3 Per l’entrata e l’uscita in gruppo sono riconosciuti passaporti collettivi o liste
 
-lettive se:
+collettive se:
 a.
 
 tali documenti sono stati rilasciati per un minimo di cinque e un massimo di
@@ -106,9 +107,9 @@ c.
 
 il capogruppo è in possesso di un passaporto valido e riconosciuto.
 
-4 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione3 (Uffi-
+4 L’Ufficio federale della migrazione3 (Ufficio) può, in casi speciali, autorizzare
 
-cio) può, in casi speciali, autorizzare eccezioni all’obbligo del passaporto.
+eccezioni all’obbligo del passaporto.
 Art. 3
 
 Obbligo del visto
@@ -149,8 +150,8 @@ e.
 
 i passeggeri del traffico di linea aereo concessionato che si trovano in transito giusta l’articolo 5 capoversi 1 e 3;
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
 RS 0.748.0
 
@@ -354,7 +355,7 @@ Art. 8a
 quadro delle direttive dell’Ufficio, a rilevare le impronte digitali di stranieri:
 19
 
-Introdotta dal n. I dell'O del 12 mag. 2004 (RU 2004 2575).
+Introdotta dal n. I dell’O del 12 mag. 2004 (RU 2004 2575).
 
 5
 
@@ -426,8 +427,8 @@ per il transito in aeroporto, addurre la prova del possesso di un biglietto
 d’aereo valido sino al luogo di destinazione.
 
 RS 361.3
-Introdotto dal n. I dell’O del 28 apr. 1999 (RU 2000 661). Abrogato dal n. I dell'O del 12
-mag. 2004 (RU 2004 2575).
+Introdotto dal n. I dell’O del 28 apr. 1999 (RU 2000 661). Abrogato dal n. I dell’O del
+12 mag. 2004 (RU 2004 2575).
 
 Entrata e notificazione degli stranieri
 
@@ -454,8 +455,8 @@ e.24 cure mediche o soggiorno di cura;
 f.25 partecipazione a manifestazioni di carattere scientifico, economico, culturale, religioso o sportivo;
 g.26 attività di autista al servizio di un’impresa con sede all’estero, in occasione
 di trasporti di persone o merci in Svizzera o attraverso la Svizzera (transito);
-h.27 attività temporanea di corrispondente per media esteri (art. 2 cpv. 5 dell’ordinanza d’esecuzione del 1° marzo 194928 della legge federale concernente
-la dimora e il domicilio degli stranieri, ODDS);
+h.27 attività temporanea di corrispondente per media esteri (art. 2 cpv. 5 dell’O
+d’esecuzione del 1° mar. 194928 della LF concernente la dimora e il domicilio degli stranieri, ODDS);
 i.29 attività lucrativa senza assunzione d’impiego, purché non sia esercitata per
 oltre otto giorni per anno civile. Sono eccettuate le attività nei settori
 dell’edilizia, ivi compresi il genio civile e i rami accessori dell’edilizia, della
@@ -603,9 +604,8 @@ Competenze dell’Ufficio
 
 1 Il rilascio del visto compete all’Ufficio. Sono salve le competenze del DFAE di cui
 
-all’articolo 16, dell’Ufficio federale dei rifugiati di cui agli articoli 13b, 13c e 13d
-della legge sull’asilo del 5 ottobre 197932 e delle autorità cantonali di polizia degli
-stranieri se il soggiorno previsto necessita di un permesso di dimora.
+all’articolo 16 e delle autorità cantonali di polizia degli stranieri se il soggiorno
+previsto necessita di un permesso di dimora.32
 2 L’Ufficio è competente per tutti i compiti non assegnati a un’altra autorità federale,
 e in particolare per il disciplinamento dell’obbligo di consultazione nel caso singolo,
 dell’allestimento di rapporti sui visti rilasciati e rifiutati, nonché della statistica relativa ai visti.
@@ -626,9 +626,8 @@ mente il visto su incarico dell’Ufficio:
 
 RS 0.191.01
 RS 0.191.02
-[RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1
-2876, 1995 146 n. II 1126 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262
-art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31).
+Nuovo testo giusta il n. 3 dell'all. all'O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
 
 9
 
@@ -771,9 +770,9 @@ Cittadinanza. Domicilio. Dimora
 
 Collaborazione con imprese di trasporto di persone
 
-1 L’Ufficio collabora con le imprese di trasporto di persone del traffico di linea con-
+1 L’Ufficio collabora con le imprese di trasporto di persone del traffico di linea
 
-cessionato transfrontaliero, segnatamente:
+concessionato transfrontaliero, segnatamente:
 a.
 
 cooperando alla formazione e al perfezionamento nell’ambito delle pertinenti prescrizioni di diritto e dei metodi atti a impedire l’entrata di persone
