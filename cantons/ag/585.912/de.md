@@ -1,0 +1,34 @@
+---
+jurisdiction: "AG"
+number: "585.912"
+title: "Zusatz zur Verordnung über Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen"
+lang: "de"
+version: "1938-10-10"
+source: "https://www.lexfind.ch/tolv/1154/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/392"
+format: "pdf"
+---
+
+585.912
+
+Zusatz
+zur Verordnung über Aufstellung und Betrieb
+von Dampfkesseln und Dampfgefässen
+Vom 10. Oktober 1938
+
+Der Regierungsrat des Kantons Aargau,
+unter Bezugnahme auf die bundesrätliche Verordnung betreffend Aufstellung und Betrieb von Druckbehältern vom 19. März 1938 und gestützt
+auf § 64 des Gesetzes über die Gebäude- und Fahrnisversicherung vom
+15. Januar 1934 1),
+beschliesst:
+Die bundesrätliche Verordnung vom 19. März 1938 betreffend Aufstellung und Betrieb von Druckbehältern findet auch für Druckbehälter in
+Betrieben, die dem Bundesgesetz über die Kranken- und Unfallversicherung vom 13. Juni 1911 2), dem Bundesgesetz über die Arbeit in den
+Fabriken vom 18. Juni 1914 und andern bundesrechtlichen Bestimmungen
+nicht unterliegen, sachgemäss Anwendung im Sinne der kantonalen
+Verordnung vom 17. Juli 1925 über Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen 3).
+
+1) SAR 673.100
+2) SR 832.10
+3) SAR 585.911
+
+1
