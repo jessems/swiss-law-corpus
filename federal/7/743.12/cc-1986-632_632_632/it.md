@@ -4,8 +4,8 @@ sr: "743.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/632_632_632"
 title: "Ordinanza del 10 marzo 1986 sulla costruzione e sull'esercizio di funivie e funicolari con concessione federale (Ordinanza sugli impianti di trasporto a fune)"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/632_632_632/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-632_632_632-20001001-it-pdf-a.pdf"
+version: "2000-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/632_632_632/20001115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-632_632_632-20001115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di funivie e funicolari con concessione federale
 743.12
 
 (Ordinanza sugli impianti di trasporto a fune)
-del 10 marzo 1986 (Stato 29 agosto 2000)
+del 10 marzo 1986 (Stato 5 dicembre 2000)
 
 Il Consiglio federale svizzero,
 visto l’articolo 21 della legge federale del 18 giugno 19931 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada;2
@@ -59,7 +59,7 @@ RU 1986 632
 1
 RS 744.10
 2
-Nuovo testo giusta il n. II 26 dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
+Nuovo testo giusta il n. II 26 dell'O del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 704).
 3
 RS 742.101
@@ -101,8 +101,8 @@ d.10 l'ordinanza del 9 aprile 199711 sulla compatibilità elettromagnetica.
 2 Ai parallelismi e agli incroci con le linee elettriche si applica l'ordinanza del 30
 
 marzo 199412 sulle linee elettriche (OLE).13
-3 Per le funi, si applica l’ordinanza del 21 maggio 194614 concernente le funi delle
-ferrovie funicolari.
+3 Per le funi, si applicano le corrispondenti disposizioni del Dipartimento federale
+dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento).14
 
 4
 5
@@ -122,21 +122,17 @@ ferrovie funicolari.
 Nuovo testo giusta l’art. 34 n. 4 dell’O del 26 giu. 1991 sulla procedura d’approvazione
 dei progetti d'impianti a corrente forte, in vigore dal 1° ago. 1991 (RS 734.25).
 [RU 1991 1476, 1992 638 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
-1999 704 n. II 19 754 all. n. 2]. Vedi ora l'O del 2 feb. 2000 sulla procedura
-d'approvazione dei piani di impianti elettrici (RS 734.25).
-Nuovo testo giusta il n. 6 dell'all. all'O del 9 apr. 1997 sulla compatibilità
-elettromagnetica (RS 734.5).
+1999 704 n. II 19 754 all. n. 2]. Vedi ora l'O del 2 feb. 2000 sulla procedura d'approvazione dei piani di impianti elettrici (RS 734.25).
+Nuovo testo giusta il n. 6 dell'all. all'O del 9 apr. 1997 sulla compatibilità elettromagnetica (RS 734.5).
 RS 734.1
-Nuovo testo giusta il n. 6 dell'all. all'O del 9 apr. 1997 sulla compatibilità
-elettromagnetica (RS 734.5).
+Nuovo testo giusta il n. 6 dell'all. all'O del 9 apr. 1997 sulla compatibilità elettromagnetica (RS 734.5).
 RS 734.2
-Nuovo testo giusta il n. 6 dell'all. all'O del 9 apr. 1997 sulla compatibilità
-elettromagnetica (RS 734.5).
+Nuovo testo giusta il n. 6 dell'all. all'O del 9 apr. 1997 sulla compatibilità elettromagnetica (RS 734.5).
 RS 734.5
 RS 734.31
 Nuovo testo giusta l'art. 145 dell'O del 30 mar. 1994 sulle linee elettriche, in vigore dal
 1° giu. 1994 (RS 734.31).
-RS 743.122
+Nuovo testo giusta il n. I dell'O del 18 ott. 2000 (RU 2000 2538 2777).
 
 Costruzione ed esercizio – O
 
@@ -145,38 +141,36 @@ Costruzione ed esercizio – O
 4 Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 199815 sugli
 emolumenti dell’UFT.16
 
-Art. 6
+Art. 617
 
 Deroghe
 
-1 In casi eccezionali, l’Ufficio federale dei trasporti (Ufficio federale) può ordinare
-
-deroghe a prescrizioni della presente ordinanza per prevenire danni a persone, a cose
-o a importanti beni giuridici.
-2 In singoli casi, può autorizzare deroghe se condizioni semplici o nuove conoscenze
-tecniche lo consentono con lo stesso livello di sicurezza.
-
-Art. 7
+L’Ufficio federale dei trasporti (Ufficio federale) può, in singoli casi, autorizzare
+deroghe alle disposizioni della presente ordinanza, qualora sia dimostrato che si ottiene almeno lo stesso livello di sicurezza.
+Art. 718
 
 Vigilanza
 
-1 L’Ufficio federale sorveglia con controlli saltuari la costruzione, l’esercizio e la
+1 L’Ufficio federale sorveglia il rispetto delle esigenze di sicurezza nella costruzione
 
-manutenzione degli impianti. Ove occorra, ordina che sia ripristinato lo stato conforme alle prescrizioni.
-2 In caso di incidenti o di perturbazioni straordinarie dell’esercizio, l’Ufficio federale
+e l’esercizio di funivie e funicolari nel quadro dell’approvazione dei piani,
+dell’autorizzazione d’esercizio, del riconoscimento della direzione tecnica, del controllo delle funi nonché dell’annuncio all’autorità di vigilanza. Agisce in base al
+principio della proporzionalità.
+2 L’Ufficio federale può eseguire controlli d’esercizio e ordinare che sia ripristinato
+lo stato conforme alle prescrizioni, qualora la sicurezza sia compromessa.
+3 In caso di incidenti o di disfunzioni straordinarie dell’esercizio, si applicano le disposizioni dell’ordinanza del 28 giugno 200019 concernente le inchieste sugli infortuni.
+4
 
-sorveglia l’inchiesta tecnica.
-3 Le imprese di trasporto a fune devono fornire in ogni tempo ai funzionari dell’Uf-
-
-ficio federale ogni informazione utile, accordar loro libero accesso a tutte le parti
-degli impianti e assisterli gratuitamente nei controlli.
+Le imprese di trasporto a fune forniscono in ogni tempo ai rappresentanti
+dell’Ufficio federale ogni informazione utile, accordano loro libero accesso a tutte le
+parti degli impianti e li assistono gratuitamente nell’attività di vigilanza e di controllo.
 Art. 8
 
 Responsabilità delle imprese di trasporto a fune
 
-1 Le imprese di trasporto a fune curano affinché l’impianto sia costruito conforme-
+1 Le imprese di trasporto a fune provvedono affinché l’impianto sia costruito con-
 
-mente alle prescrizioni e provvedono per un esercizio e una manutenzione sicuri.
+formemente alle prescrizioni e sono responsabili della manutenzione e di un esercizio sicuro.20
 2 I terzi incaricati dalle imprese di trattare con l’Ufficio federale devono possedere
 
 una procura scritta.
@@ -186,32 +180,31 @@ Comunicazioni all’autorità di vigilanza
 
 1 Le imprese di trasporto a fune informano l’Ufficio federale sullo stato delle loro
 
-costruzioni, delle loro installazioni e dei loro veicoli. Il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni17 determina quali comunicazioni debbono essere trasmesse periodicamente all’Ufficio federale.
-2 Per il rimanente si applica l’ordinanza del 28 giugno 200018 concernente le inchie-
-
-ste sugli infortuni.19
+costruzioni, delle loro installazioni e dei loro veicoli. Il Dipartimento determina
+quali comunicazioni debbono essere trasmesse periodicamente all’Ufficio federale.
 15
 16
 
 17
 18
 19
+20
 
 RS 742.102
 Introdotto dall'art. 52 lett. f dell'O del 1° lug. 1987 sugli emolumenti dell'UFT [RU 1987
-1052]. Nuovo testo giusta il n. 5 dell'all. dell'O del 25 nov. 1998 sugli emolumenti
-dell'UFT, in vigore dal 1° gen. 1999 (RS 742.102).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+1052]. Nuovo testo giusta il n. 5 dell'all. dell'O del 25 nov. 1998 sugli emolumenti dell'UFT, in vigore dal 1° gen. 1999 (RS 742.102).
+Nuovo testo giusta il n. I dell'O del 18 ott. 2000 (RU 2000 2538 2777).
+Nuovo testo giusta il n. I dell'O del 18 ott. 2000 (RU 2000 2538 2777).
 RS 742.161
-Nuovo testo giusta il n. II 3 dell'all. all'O del 28 giu. 2000 concernente le inchieste sugli
-infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
+Nuovo testo giusta il n. I dell'O del 18 ott. 2000 (RU 2000 2538 2777).
 
 3
 
 743.12
 
 Funivie con concessione federale
+
+2 Per il rimanente si applica l’ordinanza del 28 giugno 200021 concernente le inchieste sugli infortuni.22
 
 Sezione 2: Prescrizioni di costruzione
 Art. 10
@@ -262,18 +255,24 @@ Velocità di marcia e distanza tra i veicoli
 1 La velocità di marcia ammissibile deve essere commisurata al tracciato e al profilo
 
 della linea, al tipo d’impianto e allo stato della tecnica.
-2 Per gli impianti a movimento continuo, la distanza fra i veicoli dev’essere ognora
-
-tale da garantire l’arrivo e la partenza sicuri dei veicoli, nonché l’imbarco e lo sbarco
-sicuri dei passeggeri.
+21
+22
 
 4
 
+RS 742.161
+Nuovo testo giusta il n. II 3 dell’all. all’O del 28 giu. 2000 concernente le inchieste sugli
+infortuni, in vigore dal 1° ott. 2000 (RS 742.161).
+
 Costruzione ed esercizio – O
 
-Art. 15
-
 743.12
+
+2 Per gli impianti a movimento continuo, la distanza fra i veicoli dev’essere ognora
+tale da garantire l’arrivo e la partenza sicuri dei veicoli, nonché l’imbarco e lo sbarco
+sicuri dei passeggeri.
+
+Art. 15
 
 Distanza dal suolo
 
@@ -300,13 +299,12 @@ Carichi potenziali
 1 Nel calcolo e nel dimensionamento delle costruzioni, degli impianti e dei veicoli
 
 dev’essere tenuto conto di tutte le combinazioni di carico determinanti.
-2 Nelle singole ipotesi di carico, dev’essere tenuto conto delle situazioni in servizio e
+2 Nelle singole ipotesi di carico, occorre tener conto delle situazioni in servizio e
 
-fuori servizio.
-3 Nei dispositivi meccanici, gli elementi importanti per la sicurezza dell’esercizio e
+fuori servizio, nonché degli influssi straordinari. 23
+3 Gli elementi di costruzione e i componenti meccanici importanti per la sicurezza
+devono presentare una sicurezza sufficiente contro la fatica. 24
 
-gli elementi portanti dei veicoli devono offrire una sicurezza sufficiente contro la
-fatica.
 Art. 18
 
 Funi
@@ -330,7 +328,19 @@ funi.
 2 Se necessario, i sostegni e i punti d’arrivo nelle stazioni delle funivie devono essere
 
 provvisti di dispositivi di guida per impedire l’oscillazione trasversale dei veicoli.
+23
+24
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+
+5
+
+743.12
+
 Art. 20
+
+Funivie con concessione federale
 
 Complesso motore e freni
 
@@ -338,12 +348,6 @@ Complesso motore e freni
 
 indipendenti e motori corrispondenti. Per il complesso motore principale deve di regola essere previsto un motore elettrico e per quello di riserva o di emergenza, di
 regola, un motore a combustione.
-5
-
-743.12
-
-Funivie con concessione federale
-
 2 Il complesso motore di un impianto di trasporto a fune deve garantire una corsa
 
 senza pericoli con ogni carico possibile durante l’esercizio.
@@ -397,15 +401,15 @@ Dispositivi di telecomunicazione
 
 sere collegati da un telefono di servizio. Di regola, almeno una stazione deve essere
 collegata alla rete telefonica pubblica.
-2 Le imprese funiviarie devono tenere a disposizione ricetrasmettitori portatili.
-
 6
 
 Costruzione ed esercizio – O
 
-Art. 24
-
 743.12
+
+2 Le imprese funiviarie devono tenere a disposizione ricetrasmettitori portatili.
+
+Art. 24
 
 Veicoli
 
@@ -452,25 +456,33 @@ sufficiente sicurezza contro il sollevamento, lo scorrimento e il rovesciamento.
 
 manutenzione e controlli adeguati.
 
-Sezione 3: Approvazione dei piani
-Art. 27
-
-Principio
-
-1 Un impianto di trasporto a fune può essere costruito o rinnovato soltanto in base a
-
-piani approvati dall’Ufficio federale.
-
 7
 
 743.12
 
 Funivie con concessione federale
 
-2 Per veicoli e elementi di costruzione che vengono riutilizzati esattamente nello
+Sezione 3: Approvazione dei piani
+Art. 2725
+
+Principio
+
+1 La costruzione e la trasformazione di un impianto richiedono l’approvazione dei
+
+piani da parte dell’Ufficio federale. I lavori di costruzione non possono iniziare prima che l’approvazione dei piani sia esecutiva.
+2 Con l’approvazione dei piani, l’Ufficio federale accerta che i piani approvati permettono di costruire un impianto di trasporto a fune sul terreno reale conformemente
+alle prescrizioni.
+3 Prima di eseguire eventuali modifiche dei piani approvati, occorre l’autorizzazione
+dell’Ufficio federale.
+4 Per veicoli ed elementi di costruzione che vengono riutilizzati esattamente nello
+
 stesso modo e per la stessa funzione, l’Ufficio federale può accordare l’omologazione del tipo.
-3 L’approvazione dei piani delle installazioni fisse delle funicolari è retta dall’articolo 18 della legge federale del 20 dicembre 195720 sulle ferrovie e dall’ordinanza
-del 23 dicembre 193221 sui progetti di costruzioni ferroviarie.
+5 L’ufficio federale procede unicamente alle verifiche previste nell’allegato 2.
+6 Rimangono salve le licenze di costruzione necessarie secondo il diritto cantonale o
+comunale.
+7 L’approvazione dei piani per le installazioni fisse di funicolari è retta dall’articolo
+18 della legge federale del 20 dicembre 195726 sulle ferrovie e dall’ordinanza del
+2 febbraio 200027 sulla procedura d’approvazione dei piani di impianti ferroviari.
 
 Art. 28
 
@@ -479,109 +491,105 @@ Procedura d’approvazione
 1 All’atto dell’apertura della procedura d’approvazione dei piani devono essere ac-
 
 quisiti o assicurati i diritti necessari alla costruzione e all’esercizio dell’impianto.
-2 I piani, i documenti e i calcoli relativi alle costruzioni, alle installazioni e ai veicoli
-
-devono essere presentati tempestivamente all’Ufficio federale.
-3 Prima di approvare i piani delle costruzioni e delle installazioni fisse, l’Ufficio fe-
-
-derale consulta le autorità federali e cantonali interessate. Spetta ai Cantoni di consultare i Comuni. La procedura di consultazione dev’essere scadenzata.
+Per effettuare la procedura di approvazione dei piani, occorre presentare all’Ufficio
+federale i documenti di cui all’allegato 1. 28
+3 Prima di approvare i piani delle costruzioni e delle installazioni fisse, l’Ufficio federale consulta le autorità federali e cantonali interessate. Spetta ai Cantoni di consultare i Comuni. La procedura di consultazione dev’essere scadenzata.
 4 L’Ufficio federale tiene conto delle proposte fondate sulla legislazione cantonale,
 segnatamente edilizia, antincendio, forestale e sanitaria, in quanto compatibili con le
 disposizioni federali sugli impianti di trasporto a fune e con le esigenze inerenti alla
 costruzione e alla sicurezza dell’esercizio dei medesimi.
 
-Art. 29
+Art. 29 a 3129
 
-Portata dell’approvazione
-
-1 Con l’approvazione dei piani si accerta che le prescrizioni della presente ordinanza
-
-e delle disposizioni d’esecuzione sono adempiute. Rimangono salve le licenze di costruzione necessarie secondo il diritto cantonale o comunale.
-2 L’approvazione dei piani può stabilire oneri.
-
-Art. 30
-
-Inizio dei lavori di costruzione
-
-L’inizio dei lavori di costruzione dev’essere annunciato per scritto all’Ufficio federale.
-Art. 31
-
-Rinnovo
-
-I nuovi piani o i piani modificati per la sostituzione, la trasformazione o la riparazione dell’impianto devono essere sottoposti per approvazione all’Ufficio federale.
-
-20
-21
+25
+26
+27
+28
+29
 
 8
 
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
 RS 742.101
-[CS 7 31; RU 1984 1436 art. 34 n. 2, 1999 689 art. 11, cpv. 2 704 n. II 24]. Vedi ora
-l’O del 2 feb. 2000 sulla procedura d’approvazione dei piani di impianti ferroviari
-(RS 742.142.1).
+RS 742.142.1
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+Abrogati dal n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
 
 Costruzione ed esercizio – O
 
 743.12
 
-Sezione 4: Autorizzazione di esercizio
-Art. 32
+Sezione 4: Autorizzazione di esercizio e attestato di sicurezza 30
+Art. 3231
 
 Principio
 
-Un impianto di trasporto a fune può essere messo in servizio solo previa autorizzazione scritta dell’Ufficio federale.
-Art. 33
+1 Un impianto di trasporto a fune può entrare in servizio solo previa autorizzazione
 
-Verifica da parte dell’Ufficio federale
+dell’Ufficio federale.
+2 L’esercizio dell’installazione deve essere sospeso spontaneamente dopo la scadenza
 
-1 L’Ufficio federale verifica l’impianto prima di rilasciare l’autorizzazione di eserci-
-
-zio.
-2 L’impresa di trasporto a fune annuncia tempestivamente all’Ufficio federale, di regola almeno due mesi prima della data prevista per la messa in servizio, che l’impianto è pronto per la verifica. Consultata l’impresa, l’Ufficio federale stabilisce il
-piano di verifica. Quest’ultimo tiene conto dello stato della procedura d’approvazione dei piani, del decorso dei lavori di costruzione e dei controlli effettuati dall’impresa o da suoi mandatari.
-3 L’Ufficio federale verifica l’impianto o parti di esso soltanto se sono in stato d’essere verificati.
-
-Art. 34
-
-Rilascio dell’autorizzazione di esercizio
-
-1 L’autorizzazione di esercizio per un impianto di trasporto a fune è rilasciata se:
+dell’autorizzazione d’esercizio.
+3 L’autorizzazione d’esercizio è rilasciata se:
 
 a.
 
-sono presentati piani approvati o, per le parti elettriche dell’impianto, verificati;
+l’attestato di sicurezza e le installazioni sono verificate conformemente
+all’art. 34;
 
 b.
 
-sono adempiuti gli oneri cui la concessione e l’approvazione dei piani subordinano l’apertura dell’esercizio;
+le condizioni importanti formulate nella concessione e nell’approvazione die
+piani che subordinano l’apertura dell’esercizio sono soddisfatte;
 
 c.
 
-sono concluse le verifiche da parte dell’Ufficio federale e sono state prodotte
-le prove previste nelle disposizioni di esecuzione;
+l’organizzazione dell’esercizio, della manutenzione e di recupero in linea sono pronti, e il personale é istruito;
 
 d.
 
-sono stati organizzati il servizio di esercizio e di manutenzione e il servizio
-di ricupero in linea e vi è a disposizione personale qualificato;
+L’attestato di un’assicurazione di responsabilità civile é presentato.
 
-e.
+Art. 3332
 
-sono state presentate le prescrizioni di esercizio.
+Attestato di sicurezza
 
-2 Nell’autorizzazione di esercizio l’Ufficio federale può stabilire oneri.
-3 In casi speciali, segnatamente quando sono controversi oneri irrilevanti per la sicu-
+1 L’impresa di trasporto a fune deve presentare all’Ufficio federale un attestato di
 
-rezza dell’esercizio, l’Ufficio federale può rilasciare un’autorizzazione di esercizio
-provvisoria.
-Art. 35
+sicurezza conformemente all’allegato 3.
+2 L’attestato di sicurezza deve essere allestito e firmato da specialisti.
+3 Gli elementi descritti alla cifra 4 dell’allegato 3 devono essere verificati da periti. I
+rapporti di perizia devono essere allegati all’attestato di sicurezza.
+
+Art. 3433
+
+Verifiche da parte dell’Ufficio federale
+
+1 L’Ufficio federale verifica se l’attestato di sicurezza è completo.
+2 Sulla scorta dell’attestato di sicurezza, esso verifica inoltre se sono state applicate
+le misure indicate nel rapporto di perizia.
+3 Esso può verificare singole parti dell’attestato di sicurezza, segnatamente la prova
+
+d’idoneità conformemente ala cifra 3 lettera j, dell’allegato 3 procedendo alle constatazioni del caso sull’installazione.
+Art. 3534
 
 Durata di validità e proroga dell’autorizzazione di esercizio
 
-1 L’autorizzazione di esercizio è valida 20 anni.
-2 L’impresa di trasporto a fune che intende continuare l’esercizio anche dopo la scadenza dell’autorizzazione deve presentare spontaneamente e tempestivamente una
-domanda di proroga. Simultaneamente devono essere presentati i piani per i rinnovi
-previsti.
+1 L’autorizzazione di esercizio è rilasciata per la durata della concessione, ma al mas-
+
+simo per 20 anni.
+
+30
+31
+32
+33
+34
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
 
 9
 
@@ -589,9 +597,12 @@ previsti.
 
 Funivie con concessione federale
 
-3 L’autorizzazione di esercizio è prorogata se l’impianto di trasporto a fune può essere considerato sicuro sotto il profilo dell’esercizio, tenuto conto dell’esperienza
-acquisita e dello stato della tecnica. L’Ufficio federale stabilisce la durata di validità
-della proroga; di regola, sarà di altri 20 anni.
+2 La domanda di proroga dell’autorizzazione di esercizio deve essere corredata da un
+attestato di sicurezza attualizzato.
+3 L’autorizzazione è prorogata di altri 20 anni se l’attestato di sicurezza presentato
+con la domanda attesta che l’installazione è sicura e che corrisponde allo stato della
+tecnica. È rilasciata una proroga per un periodo più breve se la concessione scade
+prima o se l’installazione deve essere previamente adeguata allo stato della tecnica.
 
 Art. 36
 
@@ -612,18 +623,16 @@ Sospensione dell’esercizio
 esercizio è revocata senza risarcimento se la sicurezza dell’esercizio non può essere garantita.
 2 L’Ufficio federale può sospendere provvisoriamente l’esercizio.
 
-Art. 38
+Art. 3835
 
-Impianti trasformati
+Trasformazione e modifiche degli impianti
 
-1 In caso di trasformazione di un impianto di trasporto a fune è necessaria una nuova
+1 Le trasformazioni e le modifiche apportate a un impianto di trasporto a fune che
 
-autorizzazione di esercizio se sono modificate essenzialmente le dimensioni delle
-costruzioni, sostituite parti importanti o aumentate notevolmente le capacità di trasporto. Rimane salva la modificazione della concessione.
-2 Le parti nuove o rinnovate, se di importanza essenziale per la sicurezza, devono
-
-essere verificate e ammesse all’esercizio dall’Ufficio federale. L’Ufficio federale
-dev’essere avvisato tempestivamente.
+comportano una modifica dei documenti approvati o delle prove inoltrate richiedono
+un adeguamento dell’autorizzazione di esercizio.
+2 Per le parti nuove o rinnovate di importanza essenziale per la sicurezza, occorre
+presentare un attestato di sicurezza conformemente all’articolo 32.
 
 Sezione 5: Organizzazione dell’esercizio
 Art. 39
@@ -639,15 +648,20 @@ Prescrizioni di esercizio
 1 Le imprese di trasporto a fune emanano le prescrizioni di esercizio necessarie per il
 
 servizio e la manutenzione e le sottopongono all’Ufficio federale.
-2 La descrizione delle funzioni e le indicazioni concernenti il servizio e la manuten-
 
-zione dell’impianto e delle sue parti devono costituire istruzioni d’esercizio appropriate.
+35
+
 10
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
 
 Costruzione ed esercizio – O
 
 743.12
 
+2 La descrizione delle funzioni e le indicazioni concernenti il servizio e la manuten-
+
+zione dell’impianto e delle sue parti devono costituire istruzioni d’esercizio appropriate.
 3 L’Ufficio federale provvede alla necessaria uniformità delle prescrizioni di esercizio.
 
 Art. 41
@@ -686,35 +700,36 @@ una manutenzione conforme alle prescrizioni.
 
 Art. 44
 
-Direttore tecnico
+Direzione tecnica36
 
 1 Ogni impresa di trasporto a fune designa un direttore tecnico e un sostituto che
 
 possiedano le conoscenze e l’esperienza necessarie in materia di servizio e manutenzione delle costruzioni, degli impianti e dei veicoli.
 2 L’impresa delega al direttore tecnico la responsabilità per l’esercizio e la manutenzione dell’impianto sotto il profilo della sicurezza e conferisce espressamente a lui e
-al suo sostituto le pertinenti competenze. In caso di perturbazioni o di incidenti, il
-direttore tecnico prende le disposizioni necessarie.
+
+36
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
 
 11
 
 743.12
 
-Art. 45
-
 Funivie con concessione federale
 
-Benestare riguardo al direttore tecnico
+al suo sostituto le pertinenti competenze. In caso di perturbazioni o di incidenti, il
+direttore tecnico prende le disposizioni necessarie.
+Riconoscimento riguardo alla direzione tecnica37
 
-1 Il direttore tecnico deve avere il benestare dell’Ufficio federale. Il benestare pre-
+Art. 45
 
-suppone la prova di una formazione professionale preliminare e di un’istruzione specifica sufficienti.
-2 Il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunica-
+1 Il direttore tecnico e il suo sostituto devono avere il riconoscimento dell’Ufficio
 
-zioni emana, dopo aver consultato l’Associazione svizzera delle imprese di trasporto
-a fune, prescrizioni sull’istruzione del direttore tecnico e del suo sostituto.
-3 Le funzioni di direttore tecnico e di capo esercizio possono essere svolte dalla me-
+federale. 38
+2 Il Dipartimento emana, dopo aver consultato l’Associazione svizzera delle imprese
 
-desima persona.
+di trasporto a fune, prescrizioni sull’istruzione del direttore tecnico e del suo sostituto.
+3 Le funzioni di direttore tecnico e di capo esercizio possono essere svolte dalla medesima persona.
 
 Sezione 7: Manutenzione
 Art. 46
@@ -758,19 +773,28 @@ Ricorso a terzi
 
 manutenzione, segnatamente controlli che esigono conoscenze e apparecchiature
 speciali.
-2 Se la sorveglianza interna della manutenzione non è sufficiente, l’Ufficio federale
 
-può ordinare che si faccia ricorso a terzi.
-3 L’Ufficio federale può ordinare controlli non distruttivi della fune. Questi controlli
-
-sono affidati al Laboratorio federale di prova dei materiali ed Istituto sperimentale
-per industria, genio civile, arti e mestieri (EMPA).
+37
+38
 
 12
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
 
 Costruzione ed esercizio – O
 
 743.12
+
+2 Se la sorveglianza interna della manutenzione non è sufficiente, l’Ufficio federale
+
+può ordinare che si faccia ricorso a terzi.
+3 L’Ufficio federale può ordinare controlli non distruttivi della fune. Tali controlli
+
+sono affidati a un apposito organo di controllo riconosciuto dall’Ufficio federale.39
+4 Il Dipartimento emana disposizioni in merito al riconoscimento degli organi addetti
+
+al controllo della fune.40
 
 Sezione 8: Controversie e infrazioni
 Art. 49
@@ -784,43 +808,238 @@ Disposizioni penali e provvedimenti amministrativi
 
 In caso di infrazioni alle prescrizioni della presente ordinanza, alle sue disposizioni
 di esecuzione e alle decisioni e istruzioni dell’Ufficio federale s’applicano gli articoli
-88 e 89 della legge del 20 dicembre 195722 sulle ferrovie.
+88 e 89 della legge del 20 dicembre 195741 sulle ferrovie.
 
 Sezione 9: Disposizioni finali
 Art. 51
 
 Disposizioni di esecuzione
 
-Il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni emana le disposizioni di esecuzione. Vi definisce in particolare le esigenze tecniche in materia di sicurezza cui devono soddisfare i singoli tipi di impianti di trasporto a fune.
+1 Il Dipartimento emana le disposizioni di esecuzione. Vi definisce in particolare le
+
+esigenze tecniche in materia di sicurezza cui devono soddisfare i singoli tipi di impianti di trasporto a fune.
+2 L’Ufficio federale emana direttive sul ricorso a periti.42
+
 Art. 52
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 settembre 196323 sulla costruzione e sull’esercizio di funivie e
+L’ordinanza del 23 settembre 196343 sulla costruzione e sull’esercizio di funivie e
 funicolari con concessione federale è abrogata.
 Art. 53
 
 Disposizione transitoria
 
-Entro un anno dall’entrata in vigore della presente ordinanza, l’Ufficio federale stabilisce, per tutti gli impianti di trasporto a fune esistenti, quando dovrà essere presentata la domanda di proroga dell’autorizzazione di esercizio. Il termine più breve
-sarà di due anni, il più lungo di 20. Per le nuove autorizzazioni di esercizio si applica
-l’articolo 35.
-Art. 54
+1 Entro un anno dall’entrata in vigore della presente ordinanza, l’Ufficio federale sta-
 
-Entrata in vigore
+bilisce, per tutti gli impianti di trasporto a fune esistenti, quando dovrà essere presentata la domanda di proroga dell’autorizzazione di esercizio. Il termine più breve
 
-La presente ordinanza entra in vigore il 1° maggio 1986.
+39
+40
+41
+42
+43
 
-22
-23
-
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
 RS 742.101
+Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
 [RU 1963 827]
 
 13
 
 743.12
 
+Funivie con concessione federale
+
+sarà di due anni, il più lungo di 20. Per le nuove autorizzazioni di esercizio si applica
+l’articolo 35.
+2 Le domande di approvazione dei piani e di autorizzazione di esercizio possono essere presentate e valutate fino al 1° luglio 2001 secondo il diritto previgente. 44
+
+Art. 54
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° maggio 1986.
+
+44
+
 14
 
+Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+
+Costruzione ed esercizio – O
+
+743.12
+
+Allegato 145
+(art. 28 cpv. 2)
+
+Per l’approvazione dei piani, le imprese di trasporto a fune presentano
+all’Ufficio federale i seguenti documenti:
+1.
+
+la situazione e la concezione globale dell’impianto, con le seguenti indicazioni:
+a. l’ubicazione, il tracciato, le dimensioni, la costruzione e
+l’organizzazione tecnica delle installazioni;
+b. il profilo longitudinale e i profili trasversali determinanti;
+c. i profili di spazio libero;
+d. gli spazi liberi per le oscillazioni longitudinali e trasversali sulla linea e
+nelle stazioni;
+e. i parallelismi e gli incroci con altri impianti di trasporto, strade e linee
+elettriche;
+
+2.
+
+il concetto per il piano di utilizzazione dell’installazione, compreso il
+concetto d’esercizio;
+
+3.
+
+il rapporto tecnico, che comprende l’organizzazione, la disposizione, la destinazione e le omologazioni già disponibili dei principali elementi del sistema (segnatamente le stazioni, i sostegni, la via di corsa, il sistema di tensione, i veicoli, il complesso motore e i freni);
+
+4.
+
+il concetto e lo schema elettrico globale dei dispositivi tecnici, segnatamente
+dei sistemi dei dispositivi di sicurezza elettrici e le omologazioni già disponibili;
+
+5.
+
+la presentazione dei fattori ambientali, in particolare le caratteristiche del
+suolo, del vento e della neve e la situazione delle valanghe;
+
+6.
+
+le prove delle tensioni minime e massime delle funi, il rispetto del prescritto
+coefficiente di sicurezza delle funi, il coefficiente di attrito alla puleggia motrice e le forze di appoggio minime delle funi sui sostegni e sui rulli;
+
+7.
+
+il concetto per il ricupero in linea dei passeggeri;
+
+8.
+
+il rapporto di sicurezza che mostra i rischi per le persone e l’ambiente risultanti dalla costruzione e dall’esercizio dell’impianto e che descrive le misure
+da adottare contro i rischi inaccettabili;
+
+9.
+
+l’organizzazione della costruzione e le responsabilità durante i lavori di costruzione, segnatamente per i costruttori delle parti meccaniche ed elettriche
+dell‘installazione, gli ingegneri civili nonché gli organi addetti alla verifica e
+alla valutazione della conformità;
+
+10. la lista dei documenti e delle prove.
+
+45
+
+Introdotto dal n. II dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+
+15
+
+743.12
+
 Funivie con concessione federale
+
+Allegato 246
+(art. 27 cpv. 5)
+
+Nell’ambito della procedura di approvazione dei piani,
+l’Ufficio federale procede ai seguenti controlli:
+
+46
+
+16
+
+1.
+
+Sulla base dei documenti presentati, l’Ufficio federale verifica la disposizione dei seguenti elementi, tenuto conto degli imperativi di sicurezza:
+a. il tracciato nel terreno;
+b. le strutture portanti di sostegni e stazioni;
+c. i veicoli e relativi componenti meccanici;
+d. i sistemi dei dispositivi elettrici di sicurezza;
+e. i posti di comando;
+f. la sala macchine;
+g. gli spazi riservati ai passeggeri;
+h. la protezione contro le intemperie.
+
+2.
+
+L’Ufficio federale verifica inoltre:
+a. il rispetto delle distanze prescritte in caso di parallelismi e di incroci
+con altri impianti di trasporto o strade e linee elettriche, delle distanze
+prescritte al di sopra del suolo e rispetto agli oggetti fissi non appartenenti all’impianto, nonché il rispetto degli spazi liberi prescritti per le
+oscillazioni longitudinali e trasversali dei veicoli sulla linea e nelle stazioni;
+b. se i sistemi dei dispositivi di sicurezza sono già in uso in altri impianti e
+se si dispone di esperienze in merito alla loro utilizzazione;
+c. la presa in considerazione dei rapporti relativi agli influssi ambientali,
+particolarmente le condizioni geologiche, del vento e della neve, il rischi di gelo, la situazione delle valanghe e i pericoli d’incendio;
+d. il rispetto delle prescrizioni per quanto concerne la prova delle tensioni
+minime e massime, il rispetto del prescritto coefficiente di sicurezza
+delle funi, il coefficiente di attrito alla puleggia motrice e delle forze di
+appoggio minime delle funi sui sostegni e sui rulli e il rispetto del tempo massimo previsto nel concetto di ricupero in linea dei passeggeri;
+e. l’importanza delle condizioni risultanti dalla licenza di costruzione secondo il diritto cantonale per la sicurezza dell’impianto.
+
+Introdotto dal n. II dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+
+Costruzione ed esercizio – O
+
+743.12
+
+Allegato 347
+(art. 33 cpv. 1)
+
+L’attestato di sicurezza
+
+47
+
+1.
+
+La prova di sicurezza si riferisce alla costruzione e all’esercizio. Deve dimostrare in modo chiaro che tutte le parti dell’installazione la cui esecuzione è
+disciplinata da prescrizioni sono conformi a queste ultime e che le esigenze
+di sicurezza sono soddisfatte. Deve inoltre provare che le misure presentate
+nel rapporto di sicurezza (allegato 1 n. 8) sono state applicate.
+
+2.
+
+Il rapporto di sicurezza deve segnalare le deroghe alle disposizioni e i rischi
+che sono apparsi inevitabili soltanto al momento del montaggio dell’installazione. Esso deve inoltre rilevare che, seppur con tali deroghe o rischi, si
+ottiene lo stesso grado di sicurezza come se l’installazione fosse costruita
+conformemente alle prescrizioni.
+
+3.
+
+Il rapporto di sicurezza comprende i seguenti elementi:
+a. l’analisi di sicurezza aggiornata;
+b. le prove richieste concernenti l’esecuzione delle varie parti conformemente alle prescrizioni;
+c. il concetto d’esercizio e il piano d’utilizzazione delle installazioni;
+d. le istruzioni d’esercizio complete e comprensibili per l’esercizio
+dell’impianto;
+e. il concetto di ricupero dei passeggeri con la prova che il tempo massimo
+prescritto è rispettato;
+f. la prova che il personale addetto all’impianto è stato sufficientemente
+istruito dai costruttori;
+g. il certificato di conformità degli elementi di costruzione con l’omologazione del tipo;
+h. l’attestato di riconoscimento di un organo di controllo, rilasciato dall’autorità competente, quando si utilizzano certificati di conformità di
+organi di controllo stranieri;
+i. la valutazione e l’attestato di conformità delle parti dell’impianto, che
+sulla base dell’approvazione dei piani devono provenire da esperti indipendenti;
+j. la valutazione di conformità e di idoneità dell’impianto e l’attestato, rilasciati sulla base dei controlli effettuati sull’impianto da coloro che
+hanno partecipato alla costruzione.
+
+Introdotto dal n. II dell’O del 18 ott. 2000 (RU 2000 2538 2777).
+
+17
+
+743.12
+
+4.
+
+18
+
+Funivie con concessione federale
+
+La verifica da parte dei periti comprende almeno:
+a. il piano di utilizzazione e di sicurezza;
+b. le prove della solidità e della resistenza alla fatica per gli elementi di costruzione il cui guasto potrebbe costituire un pericolo immediato per la
+vita è l’incolumità fisica;
+c. i nuovi sistemi dei dispositivi di sicurezza.
