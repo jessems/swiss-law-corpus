@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Verordnung vom 10. Januar 2001 über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV)"
 short: "DüV"
 lang: "de"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20030501-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-105-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,18 +16,18 @@ Verordnung
 916.171
 
 (Dünger-Verordnung, DüV)
-vom 10. Januar 2001 (Stand am 6. Mai 2003)
+vom 10. Januar 2001 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 158 Absatz 2, 160 Absätze 1–5, 161, 164 und 177 des
-Landwirtschaftsgesetzes vom 29. April 19981 (LwG),
-auf die Artikel 29 Absatz 1 und 29c Absatz 2 des Umweltschutzgesetzes
-vom 7. Oktober 19832,
-auf Artikel 10 des Tierseuchengesetzes vom 1. Juli 19663,
+gestützt auf die Artikel 148a Absatz 3, 158 Absatz 2, 159a, 160 Absätze 1–5, 161,
+164 und 177 des Landwirtschaftsgesetzes vom 29. April 19981 (LwG),
+auf Artikel 29 Absatz 1 des Umweltschutzgesetzes vom 7. Oktober 19832 (USG),
+auf Artikel 17 des Gentechnikgesetzes vom 21. März 20033 (GTG)
+auf Artikel 10 des Tierseuchengesetzes vom 1. Juli 19664 (TSG),
 und auf die Artikel 9 Absatz 2 Buchstabe c und 27 Absatz 2 des
-Gewässerschutzgesetzes vom 24. Januar 19914
-sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19955 über die
-technischen Handelshemmnisse,
+Gewässerschutzgesetzes vom 24. Januar 19915 (GSchG)
+sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19956 über die
+technischen Handelshemmnisse (THG),7
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -52,32 +52,35 @@ für Dünger, die ausschliesslich zur Ausfuhr bestimmt sind.
 
 3 Vorbehalten bleibt die Gesetzgebung über den Verkehr mit Giften.
 
-Art. 2
-
-Zulassungspflicht
-
-1 Dünger dürfen nur in Verkehr gebracht werden, wenn sie zugelassen sind und den
-
-entsprechenden Anforderungen genügen.
-
 AS 2001 522
 1
 SR 910.1
 2
 SR 814.01
 3
-SR 916.40
+SR 814.91
 4
-SR 814.20
+SR 916.40
 5
+SR 814.20
+6
 SR 946.51
+7
+Fassung gemäss Ziff. I 7 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
+im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
 
 1
 
 916.171
+Art. 2
 
 Landwirtschaft
 
+Zulassungspflicht
+
+1 Dünger dürfen nur in Verkehr gebracht werden, wenn sie zugelassen sind und den
+
+entsprechenden Anforderungen genügen.
 2 Ein Dünger ist zugelassen, wenn:
 
 a.
@@ -111,19 +114,61 @@ Art. 4
 
 Verwendungsverbot
 
-Das Eidgenössische Volkswirtschaftsdepartement (Departement) kann Produkte bestimmen, die nicht als Dünger verwendet werden dürfen, wenn das Inverkehrbringen
-dieser Produkte nicht zugelassen ist.
+1 Das
+
+Eidgenössische Volkswirtschaftsdepartement (Departement) kann Produkte
+bestimmen, die nicht als Dünger verwendet werden dürfen, wenn das Inverkehrbringen dieser Produkte nicht zugelassen ist.
+
+2 Wird ein Dünger aus der Liste nach Artikel 7 gestrichen oder die Bewilligung nach
+
+Artikel 11 widerrufen, kann das Bundesamt für Landwirtschaft (Bundesamt, BLW)
+ein unverzügliches Verwendungsverbot für das betreffende Produkt erlassen, wenn
+Nebenwirkungen mit schwerwiegenden Folgen zu erwarten sind.8
+Art. 4a9
+
+Vorsorgemassnahmen
+
+Soweit die Voraussetzungen nach Artikel 148a LwG erfüllt sind, kann das Bundesamt:
+
+8
+9
+
+2
+
+a.
+
+die Zulassung eines Düngers verweigern, mit Auflagen versehen oder an
+Bedingungen knüpfen;
+
+b.
+
+die Zulassung eines in der Liste nach Artikel 7 aufgeführten Düngers aufheben oder zusätzliche Anforderungen festlegen;
+
+c.
+
+die Bewilligung eines nach Artikel 10 zugelassenen Düngers widerrufen, mit
+Auflagen versehen oder an Bedingungen knüpfen.
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4923).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4923).
+
+Dünger-Verordnung
+
 Art. 5
+
+916.171
 
 Begriffe
 
-1 Dünger sind Stoffe, die der Pflanzenernährung dienen.6
+1 Dünger sind Stoffe, die der Pflanzenernährung dienen.10
 2 Als Dünger im Sinne dieser Verordnung gelten:
 
-6
-7
-
-2
+10
+11
+12
+13
+14
 
 a.
 
@@ -134,34 +179,21 @@ oder nicht aufbereiteter Form;
 b.
 
 Recyclingdünger pflanzlicher, tierischer, mikrobieller oder mineralischer
-Herkunft oder aus der Abwasserreinigung, wie:7
+Herkunft oder aus der Abwasserreinigung, wie:11
 1. Kompost: fachgerecht, unter Luftzutritt verrottetes pflanzliches und
 tierisches Material, das zu Düngezwecken, als Bodenverbesserer, als
 Substrat, als Erosionsschutz, in Rekultivierung oder für künstliche Kulturerden verwendet wird,
-
-Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS
-2003 940).
-Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS
-2003 940).
-
-Dünger-Verordnung
-
-916.171
-
-1bis.8 Gärgut: fachgerecht unter Luftabschluss vergärtes, nachbelüftetes
+1bis.12 Gärgut: fachgerecht unter Luftabschluss vergärtes, nachbelüftetes
 pflanzliches und tierisches Material, das zu Düngezwecken, als Bodenverbesserer, als Substrat, als Erosionsschutz, in Rekultivierungen oder
 für künstliche Kulturerden verwendet wird,
-1ter.9 Presswasser: bei der Vergärung von pflanzlichem und tierischem
+1ter.13 Presswasser: bei der Vergärung von pflanzlichem und tierischem
 Material anfallendes Wasser, das zu Düngezwecken verwendet wird,
-2. unverrottetes pflanzliches Material wie Gemüse-, Brennerei- und Mostereiabfälle oder Extraktionsschrot,
+2. unverrottetes pflanzliches Material wie Gemüse-, Brennerei- und
+Mostereiabfälle oder Extraktionsschrot,
 3. Erzeugnisse aus mineralischen Abfällen oder tierischen Abfällen wie
 Knochen-, Fleisch-, Blut-, Horn-, Klauen- oder Ledermehl,
-4.10 Klärschlamm: Schlamm in aufbereiteter oder nicht aufbereiteter Form
+4.14 Klärschlamm: Schlamm in aufbereiteter oder nicht aufbereiteter Form
 aus der kommunalen Abwasserreinigung, der zu Düngezwecken verwendet wird;
-
-8
-9
-10
 
 c.
 
@@ -172,7 +204,26 @@ werden, und Stoffe wie Cyanamid und Harnstoff, wie:
 3 Prozent, oder
 – nur ein Makronährelement enthalten und davon mindestens 3 Prozent, wobei das Element in Verbindung mit Kalium, Magnesium
 oder Schwefel als Begleition vorliegt,
-2. Mineralische Mehrnährstoffdünger (NPK-, NP-, NK-, PK-Dünger):
+
+Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003
+(AS 2003 940).
+Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003
+(AS 2003 940).
+Eingefügt durch Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003
+(AS 2003 940).
+Eingefügt durch Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003
+(AS 2003 940).
+Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003
+(AS 2003 940).
+
+3
+
+916.171
+2.
+
+Landwirtschaft
+
+Mineralische Mehrnährstoffdünger (NPK-, NP-, NK-, PK-Dünger):
 Dünger, die:
 – von mindestens zwei der Makronährelemente Stickstoff, Phosphor
 und Kalium insgesamt mindestens 3 Prozent enthalten, oder
@@ -189,19 +240,6 @@ Stoffe: Stickstoff, Phosphor, Kalium, Calcium, Magnesium oder
 Schwefel, und/oder
 – insgesamt mindestens 0,005 Prozent von zwei oder mehreren der Spurennährstoffe Bor, Kobalt, Kupfer, Eisen, Mangan, Molybdän und Zink
 oder mindestens 0,01 Prozent von einem dieser Stoffe;
-
-Eingefügt durch Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS
-2003 940).
-Eingefügt durch Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS
-2003 940).
-Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS
-2003 940).
-
-3
-
-916.171
-
-Landwirtschaft
 
 e.
 
@@ -229,7 +267,7 @@ Kulturen von Mikroorganismen zur Behandlung von Böden, Saatgut oder
 Pflanzen: Erzeugnisse, welche die Entwicklung landwirtschaftlicher Nutzpflanzen fördern, indem sie vermehrt Nährstoffe zur Verfügung stellen oder
 symbiotische Leistungen erbringen;
 
-j.11 sonstige Erzeugnisse pflanzlichen, tierischen, mikrobiellen oder mineralischen Ursprungs, sofern sie nicht andernorts in dieser Verordnung vorkommen, welche der Pflanzenernährung dienen (Algenprodukte, Nesselbrühe,
+j.15 sonstige Erzeugnisse pflanzlichen, tierischen, mikrobiellen oder mineralischen Ursprungs, sofern sie nicht andernorts in dieser Verordnung vorkommen, welche der Pflanzenernährung dienen (Algenprodukte, Nesselbrühe,
 Gesteinsmehl und ähnliche Erzeugnisse);
 k.
 
@@ -244,28 +282,29 @@ durch Bodenorganismen verändern.
 3 Im Sinne dieser Verordnung gilt als Inverkehrbringen jede entgeltliche oder un-
 
 entgeltliche Übertragung oder Überlassung eines Düngers.
-Art. 6
-
-Berechtigte Personen und Firmen
-
-1
-
-Nur Personen und Firmen mit Wohnsitz oder Geschäftsniederlassung in der
-Schweiz dürfen Dünger in Verkehr bringen.
-2 An Personen und Firmen mit Wohnsitz oder Geschäftsniederlassung im Ausland
-
-kann eine Bewilligung für das Inverkehrbringen erteilt werden, wenn diese Möglichkeit in einem Staatsvertrag vorgesehen ist.
-
-11
+15
 
 4
 
-Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS
-2003 940).
+Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003
+(AS 2003 940).
 
 Dünger-Verordnung
 
+Art. 6
+
 916.171
+
+Berechtigte Personen und Firmen
+
+Nur Personen und Firmen mit Wohnsitz oder Geschäftsniederlassung in der
+Schweiz dürfen Dünger in Verkehr bringen.
+
+1
+
+2 An Personen und Firmen mit Wohnsitz oder Geschäftsniederlassung im Ausland
+
+kann eine Bewilligung für das Inverkehrbringen erteilt werden, wenn diese Möglichkeit in einem Staatsvertrag vorgesehen ist.
 
 2. Kapitel: Zulassung von Düngern
 1. Abschnitt: Zulassung auf Grund der Aufnahme in die Düngerliste
@@ -296,7 +335,10 @@ e.
 
 Mineralische und organische Bodenverbesserungsmittel;
 
-f.12 Hof- und Recyclingdünger;
+f.16
+
+Hof- und Recyclingdünger;
+
 g.
 
 Zusätze zu Hofdüngern.
@@ -308,23 +350,31 @@ legt, welchen die einzelnen Dünger genügen müssen.
 
 auf Antrag von Personen oder Firmen mit Sitz oder Geschäftsniederlassung in der
 Schweiz hin auf.
-4 Das Bundesamt für Landwirtschaft (Bundesamt, BLW) kann Düngertypen proviso-
+4 Das Bundesamt kann Düngertypen provisorisch für längstens zwei Jahre zulassen,
 
-risch für längstens zwei Jahre zulassen, wenn sie die Anforderungen nach Artikel 8
-erfüllen.
+wenn sie die Anforderungen nach Artikel 8 erfüllen.
 5 Wenn
 
 neue Erkenntnisse zeigen, dass der vorschriftsgemässe Gebrauch eines Düngers der Düngerliste unannehmbare Nebenwirkungen zur Folge hat oder er die Umwelt oder mittelbar den Menschen gefährdet oder nicht Gewähr dafür bietet, dass
 damit behandelte Ausgangsprodukte Lebensmittel und Gebrauchsgegenstände ergeben, welche die Anforderungen der Lebensmittelgesetzgebung erfüllen, kann das
 Bundesamt zeitlich befristet für diesen Dünger zusätzliche Anforderungen festlegen
 oder die Zulassung für das Inverkehrbringen aufheben.
+
+16
+
+Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003
+(AS 2003 940).
+
+5
+
+916.171
 Art. 8
+
+Landwirtschaft
 
 Voraussetzungen für die Aufnahme
 
 1 Düngertypen werden in die Düngerliste aufgenommen, wenn sie:
-
-12
 
 a.
 
@@ -337,15 +387,6 @@ Wirkstoffe enthalten, deren Wirksamkeit und Sicherheit bekannt sind;
 c.
 
 nicht aus tierischen Produkten wie Fleisch-, Knochen- und Blutmehl hergestellt sind.
-
-Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS
-2003 940).
-
-5
-
-916.171
-
-Landwirtschaft
 
 2 In die Düngerliste aufgenommen werden auch Düngertypen, die in der Schweiz
 
@@ -383,6 +424,8 @@ Bewilligungspflicht
 
 1 Folgende Dünger bedürfen zur Zulassung einer Bewilligung des Bundesamtes:
 
+6
+
 a.
 
 Dünger, die keinem Düngertyp der Düngerliste entsprechen;
@@ -394,31 +437,31 @@ Dünger der folgenden Düngerkategorien:
 2. Kompostierungsmittel,
 3. Kulturen von Mikroorganismen zur Behandlung von Böden, Saatgut
 oder Pflanzen,
-4. Mittel zur Beeinflussung biologischer Vorgänge im Boden,
-5. Mischungen von Düngern der Kategorien nach den Ziffern 1–4 unter
+
+Dünger-Verordnung
+
+4.
+5.
+
+916.171
+
+Mittel zur Beeinflussung biologischer Vorgänge im Boden,
+Mischungen von Düngern der Kategorien nach den Ziffern 1–4 unter
 sich und mit Düngerkategorien nach Artikel 7.
 
 2 Eine Bewilligung für das Inverkehrbringen ist in jedem Falle erforderlich für Dün-
 
 ger, denen Mikroorganismen zugesetzt wurden oder die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten. Dies gilt auch für
 Dünger, die einem Düngertyp der Düngerliste entsprechen.
-6
-
-Dünger-Verordnung
-
 Art. 11
-
-916.171
 
 Bewilligung
 
 1 Die Bewilligung ist persönlich und unübertragbar.
-2 Das Bundesamt kann die Bewilligung befristen, mit Auflagen versehen und an Be-
-
-dingungen knüpfen sowie besondere Angaben bezüglich Kennzeichnung vorschreiben. Es bestimmt die Bezeichnung des Düngers.
+2 Das Bundesamt kann die Bewilligung befristen, mit Auflagen versehen und an Bedingungen knüpfen sowie besondere Angaben bezüglich Kennzeichnung vorschreiben. Es bestimmt die Bezeichnung des Düngers.
 3 Dünger, die aus gentechnisch veränderten oder pathogenen Organismen bestehen
 
-oder solche enthalten, werden nur bewilligt, wenn die Voraussetzungen nach Artikel 24 der Freisetzungsverordnung vom 25. August 199913 erfüllt sind.
+oder solche enthalten, werden nur bewilligt, wenn die Voraussetzungen nach Artikel 24 der Freisetzungsverordnung vom 25. August 199917 erfüllt sind.
 4 Dünger, die mit einer Bewilligung in Verkehr gebracht worden sind, brauchen auf
 
 den nachfolgenden Handelsstufen keine Bewilligung.
@@ -436,6 +479,9 @@ gungsinhaber dem Bundesamt laufend und unaufgefordert mitzuteilen.
 8 Das Bundesamt kann eine Bewilligung jederzeit mit einschränkenden Bedingun-
 
 gen und Auflagen versehen oder widerrufen, wenn:
+
+17
+
 a.
 
 die Bewilligung auf Grund falscher oder irreführender Angaben ausgestellt
@@ -454,7 +500,14 @@ festgelegten Eigenschaften entspricht oder wenn zusätzliche Angaben, die
 auf Grund neuer Erkenntnisse vom Bundesamt verlangt worden sind, nicht
 fristgerecht eingereicht wurden;
 
+SR 814.911
+
+7
+
+916.171
 d.
+
+Landwirtschaft
 
 neue Erkenntnisse zeigen, dass sich der Dünger zur vorgesehenen Verwendung nicht eignet oder der vorschriftsgemässe Gebrauch unannehmbare
 Nebenwirkungen zur Folge hat oder Umwelt oder mittelbar den Menschen
@@ -469,17 +522,6 @@ Provisorische Bewilligung
 fünf Jahren nach Einreichung des Gesuches für einen Dünger eine provisorische
 Bewilligung erteilen, wenn dieser geeignet erscheint und weder die Umwelt noch
 mittelbar den Menschen gefährden kann und wenn:
-
-13
-
-SR 814.911
-
-7
-
-916.171
-
-Landwirtschaft
-
 a.
 
 ein lange dauerndes Bewilligungsverfahren zu erwarten ist, aus Gründen, die
@@ -493,7 +535,7 @@ definitiven Bewilligung notwendig sind.
 2 Dünger, die aus gentechnisch veränderten oder pathogenen Organismen bestehen
 
 oder solche enthalten, werden nur provisorisch bewilligt, wenn die Anforderungen
-nach Artikel 24 der Freisetzungsverordnung vom 25. August 199914 erfüllt sind.
+nach Artikel 24 der Freisetzungsverordnung vom 25. August 199918 erfüllt sind.
 Art. 13
 
 Zweitbewilligung
@@ -502,9 +544,10 @@ Zweitbewilligung
 
 ligungsinhaberin oder Bewilligungsinhaber zu sein, muss ein Bewilligungsgesuch
 nach Artikel 16 einreichen.
-2 Das Bundesamt kann auf Angaben und Beweismittel des Zweitgesuchstellers verzichten und diejenigen des Inhabers der ersten Bewilligung zu Grunde legen, soweit
-der Zweitgesuchsteller nachweist:
+2 Das Bundesamt kann auf Angaben und Beweismittel des Zweitgesuchstellers ver-
 
+zichten und diejenigen des Inhabers der ersten Bewilligung zu Grunde legen, soweit
+der Zweitgesuchsteller nachweist:
 a.
 
 dass er vom Inhaber der Bewilligung ermächtigt worden ist, dessen Daten zu
@@ -512,33 +555,16 @@ benützen; oder
 
 b.
 
-dass seit der ersten Bewilligung zehn Jahre vergangen sind und es sich
-zweifelsfrei um das gleiche Produkt wie dasjenige des Erstgesuchstellers
-handelt.
+dass seit der ersten Bewilligung zehn Jahre vergangen sind und es sich zweifelsfrei um das gleiche Produkt wie dasjenige des Erstgesuchstellers handelt.
 
-3 Für die Dauer von fünf Jahren nach dem Entscheid, der auf nachgeforderten Unterlagen basiert, aber mindestens bis zum Ablauf der Frist nach Absatz 2 Buchstabe
+3 Für die Dauer von fünf Jahren nach dem Entscheid, der auf nachgeforderten Un-
+
+terlagen basiert, aber mindestens bis zum Ablauf der Frist nach Absatz 2 Buchstabe
 b, darf das Bundesamt ohne Zustimmung des Inhabers der ersten Bewilligung auch
 nicht auf die Daten zurückgreifen, die das Bundesamt von diesem auf Grund neuer
 Erkenntnisse für einen neuen Entscheid verlangt hatte.
 
-3. Abschnitt: Zulassungsverfahren
-Art. 14
-
-Verfahren
-
-1 Die vollständigen Gesuchsunterlagen sind dem Bundesamt einzureichen.
-2 Das Bundesamt unterbreitet das Zulassungsgesuch weiteren Bundesstellen, wenn
-deren Aufgabenbereich berührt ist.
-3 Das Departement kann weitere Einzelheiten des Zulassungsverfahrens regeln, insbesondere die Anforderungen an die Gesuchsunterlagen.
-
-Art. 15
-
-Gesuchsunterlagen für die Aufnahme in die Düngerliste
-
-Wo keine speziellen Anforderungen gestellt werden, müssen die Gesuchsunterlagen
-mindestens folgende Angaben enthalten:
-
-14
+18
 
 8
 
@@ -548,6 +574,24 @@ Dünger-Verordnung
 
 916.171
 
+3. Abschnitt: Zulassungsverfahren
+Art. 14
+
+Verfahren
+
+1 Die vollständigen Gesuchsunterlagen sind dem Bundesamt einzureichen.
+2 Das Bundesamt unterbreitet das Zulassungsgesuch weiteren Bundesstellen, wenn
+
+deren Aufgabenbereich berührt ist.
+3 Das Departement kann weitere Einzelheiten des Zulassungsverfahrens regeln, ins-
+
+besondere die Anforderungen an die Gesuchsunterlagen.
+Art. 15
+
+Gesuchsunterlagen für die Aufnahme in die Düngerliste
+
+Wo keine speziellen Anforderungen gestellt werden, müssen die Gesuchsunterlagen
+mindestens folgende Angaben enthalten:
 a.
 
 den Wohnsitz oder die Geschäftsniederlassung des Gesuchstellers in der
@@ -582,8 +626,7 @@ Schweiz;
 
 b.
 
-die Bezeichnung, unter welcher der Dünger in Verkehr gebracht werden
-soll;
+die Bezeichnung, unter welcher der Dünger in Verkehr gebracht werden soll;
 
 c.
 
@@ -608,6 +651,11 @@ g.
 
 den Nachweis, dass der Dünger bei vorgesehener Verwendung keine unannehmbaren Nebenwirkungen hat und weder die Umwelt noch mittelbar den
 Menschen gefährden kann.
+9
+
+916.171
+
+Landwirtschaft
 
 2 Für Zusätze zu Düngern, für Kompostierungsmittel, für Bodenverbesserungsmittel,
 
@@ -618,24 +666,15 @@ informieren, dass die Eignung im Rahmen des Bewilligungsverfahrens nicht geprüf
 wurde.
 3 Für Dünger, die aus gentechnisch veränderten oder pathogenen Organismen beste-
 
-hen oder solche enthalten, müssen die Gesuchsunterlagen zusätzlich die Anforderungen nach Artikel 14 der Freisetzungsverordnung vom 25. August 199915 erfüllen.
-
-15
-
-SR 814.911
-
-9
-
-916.171
-
-Landwirtschaft
-
+hen oder solche enthalten, müssen die Gesuchsunterlagen zusätzlich die Anforderungen nach Artikel 14 der Freisetzungsverordnung vom 25. August 199919 erfüllen.
 4 Der Gesuchsteller hat Beweismittel, insbesondere Berichte über wissenschaftliche
 
 Untersuchungen zur Eignung und Sicherheit eines Düngers, wissenschaftliche
 Publikationen, amtliche Veröffentlichungen, Versuchsprotokolle oder Gutachten im
 Gesuch zu nennen oder diesem beizulegen.
-5 Beweismittel aus einem anderen Land werden anerkannt, soweit die für die Anwendung des Düngers relevanten Bedingungen in den betreffenden Gebieten in Bezug auf Landwirtschaft, Düngung und Umwelt – einschliesslich der Witterungsverhältnisse – vergleichbar mit den schweizerischen Bedingungen sind.
+5 Beweismittel aus einem anderen Land werden anerkannt, soweit die für die An-
+
+wendung des Düngers relevanten Bedingungen in den betreffenden Gebieten in Bezug auf Landwirtschaft, Düngung und Umwelt – einschliesslich der Witterungsverhältnisse – vergleichbar mit den schweizerischen Bedingungen sind.
 6 Das Bundesamt kann bei Düngern, die nur in geringen Mengen und lokal in Ver-
 
 kehr gebracht werden, ausnahmsweise auf die Angaben nach Absatz 1 Buchstaben b, e und f ganz oder teilweise verzichten.
@@ -664,11 +703,20 @@ von sich aus zu ergänzen; es beschränkt sich in der Regel darauf, die Unterlag
 Gesuch aufgrund der vorhandenen Unterlagen, wenn der Gesuchsteller:
 a.
 
+19
+
+10
+
 bei den Versuchen und Erhebungen nicht mitwirkt, indem er beispielsweise
 den Dünger nicht in der benötigten Menge oder bei Versuchen, die über den
+SR 814.911
+
+Dünger-Verordnung
+
+916.171
+
 üblichen Rahmen hinausgehen, Personal, Geräte, Versuchseinrichtungen
 usw. nicht unentgeltlich zur Verfügung stellt;
-
 b.
 
 die Haftung für Schäden nicht übernimmt, die bei solchen Versuchen und
@@ -680,12 +728,6 @@ steht oder solche enthält, führt es die für die Erteilung der Bewilligung all
 notwendigen Freilandprüfungen nur durch, wenn dabei weder die Umwelt noch der
 Mensch gefährdet werden; dazu hört es vorgängig das Bundesamt für Umwelt, Wald
 und Landschaft (BUWAL) und das Bundesamt für Gesundheit (BAG) an.
-
-10
-
-Dünger-Verordnung
-
-916.171
 
 3. Kapitel: Anmeldung
 Art. 19
@@ -743,6 +785,12 @@ ten Angaben entspricht.
 
 die Anmeldung.
 
+11
+
+916.171
+
+Landwirtschaft
+
 4. Kapitel: Einfuhr
 Art. 22
 Dünger dürfen nur eingeführt werden, wenn sie nach Artikel 2 zugelassen sind.
@@ -753,14 +801,7 @@ Einfuhr von Düngern nach Artikel 160 LwG
 1 Das Bundesamt und das BAG erlassen gemeinsam die Liste derjenigen Dünger-
 
 typen, die nach Artikel 160 Absatz 7 LwG und Artikel 3a Absatz 1 des Giftgesetzes
-
-11
-
-916.171
-
-Landwirtschaft
-
-vom 21. März 196916 eingeführt werden dürfen (gemeinsame Düngerliste BLWBAG).
+vom 21. März 196920 eingeführt werden dürfen (gemeinsame Düngerliste BLWBAG).
 2 Dünger der gemeinsamen Düngerliste BLW-BAG dürfen nur in der Originalver-
 
 packung, wie sie der Hersteller oder Inverkehrbringer im Herkunftsland auf den
@@ -782,7 +823,12 @@ Allgemeine Kennzeichnungsvorschriften
 oder unvollständigen Angaben gemacht oder Tatsachen verschwiegen werden, so
 dass der Käufer oder der Verwender über die Eigenschaften, die Art der Zusammensetzung oder die Verwendbarkeit eines Düngers getäuscht werden kann.
 2 Auf allen Verpackungen oder daran angebrachten Etiketten, bei Loselieferungen
+
 auf den Begleitpapieren zur Lieferung, müssen mindestens folgende Angaben gemacht werden:
+
+20
+
+12
 
 a.
 
@@ -801,58 +847,37 @@ d.
 
 Name und Adresse der für das Inverkehrbringen oder den Import verantwortlichen Firma;
 
-e.17 Ausgangsmaterialien bei Recyclingdüngern oder Düngern, die solche enthalten.
+SR 813.0
+
+Dünger-Verordnung
+
+916.171
+
+e.21 Ausgangsmaterialien bei Recyclingdüngern oder Düngern, die solche enthalten.
 3 Gebrauchsanweisungen, Vorschriften über die Verwendbarkeit des Düngers und
 
 Auflagen zu seiner Verwendung können direkt auf der Verpackung angebracht werden oder auf einem separaten beigelegten Blatt aufgeführt sein.
 4 Die Angaben müssen gut lesbar, unverwischbar und in mindestens einer Amtsspra-
 
 che gemacht werden.
-
-16
-17
-
-12
-
-SR 813.0
-Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003 (AS
-2003 940).
-
-Dünger-Verordnung
-
-916.171
-
 5 Das Departement regelt die zusätzlichen spezifischen Angaben für die einzelnen
 
 Düngertypen.
 6 Vorbehalten bleiben die Kennzeichnungsvorschriften der Giftgesetzgebung.
 
-Art. 25
+Art. 2522
 
 Deklaration gentechnisch veränderter Dünger
 
 1 Dünger, die aus gentechnisch veränderten Organismen bestehen oder solche ent-
 
-halten, müssen mit einer entsprechenden Bezeichnung gekennzeichnet sein.
-2 Das Bundesamt kann im Einvernehmen mit den andern am Zulassungsverfahren
+halten, müssen mit dem Hinweis «aus gentechnisch verändertem X» oder «aus
+genetisch verändertem X» gekennzeichnet sein.
+2 Dünger,
 
-beteiligten Ämtern für Dünger, die aus weniger als einem Masseprozent an gentechnisch veränderten Organismen bestehen oder weniger als ein Masseprozent solcher
-Organismen enthalten, im Einzelfall eine Ausnahme von der Deklarationspflicht
-festlegen.
-3 Für gentechnisch veränderte Dünger sind folgende Bezeichnungen zu verwenden:
-
-a.
-
-«aus gentechnisch verändertem X»18;
-
-b.
-
-«aus genetisch verändertem X»; oder
-
-c.
-
-«X (GVO)»
-
+die unbeabsichtigte Spuren von bewilligten gentechnisch veränderten
+Organismen von weniger als einem Masseprozent enthalten, kann das Bundesamt im
+Einvernehmen mit den andern am Zulassungsverfahren beteiligten Ämtern im Einzelfall von der Deklarationspflicht befreien.
 Art. 26
 
 Anpreisungen
@@ -883,23 +908,27 @@ Information der Öffentlichkeit
 
 Das Bundesamt kann ein Verzeichnis der bewilligten Dünger herausgeben. Das
 Verzeichnis darf keine vertraulichen Angaben enthalten.
+
+21
+22
+
+Fassung gemäss Anhang Ziff. 3 der V vom 26. März 2003, in Kraft seit 1. Mai 2003
+(AS 2003 940).
+Fassung gemäss Ziff. I 7 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
+im Zusammenhang mit dem Gentechnikgesetz, in Kraft seit 1. Jan. 2004 (AS 2003 4793).
+
+13
+
+916.171
 Art. 28
+
+Landwirtschaft
 
 Umsatzstatistik
 
 Firmen und Personen, welche Dünger herstellen und/oder in Verkehr bringen, sind
 verpflichtet, auf Anfrage hin dem Bundesamt Angaben über ihre umgesetzten Produkte und Mengen zu machen. Die Umsatzstatistik unterliegt den Bestimmungen der
-18
-
-X = Name des Organismus
-
-13
-
-916.171
-
-Landwirtschaft
-
-Verordnung vom 30. Juni 199319 über die Durchführung von statistischen Erhebungen des Bundes.
+Verordnung vom 30. Juni 199323 über die Durchführung von statistischen Erhebungen des Bundes.
 
 7. Kapitel: Vollzug und Kontrolle
 Art. 29
@@ -909,10 +938,10 @@ Vollzug
 1 Soweit nicht anders geregelt, vollzieht das Bundesamt diese Verordnung und die
 
 hierauf erlassenen Vorschriften; es bewilligt insbesondere die Dünger und kontrolliert die Erfüllung der Anmeldepflicht.
-2 Die Kantone kontrollieren, ob inverkehrgebrachte Dünger die Vorschriften dieser
+2 Die Kantone kontrollieren, ob in Verkehr gebrachte Dünger die Vorschriften dieser
 
-Verordnung erfüllen (Marktüberwachung). Das Bundesamt nimmt diese Aufgabe
-subsidiär wahr und koordiniert die Vollzugsaufgaben der Kantone.
+Verordnung erfüllen und ob die auf diese Verordnung gestützten Verwendungsverbote eingehalten werden. Das Bundesamt nimmt diese Aufgaben subsidiär wahr und
+koordiniert die Vollzugsaufgaben der Kantone.24
 3 Die Vollzugsorgane können Proben nehmen, nehmen lassen oder einfordern und
 
 sie untersuchen oder untersuchen lassen.
@@ -932,32 +961,38 @@ Zusammenarbeit der Behörden
 1 Soweit deren Aufgabenbereiche berührt sind, holt das Bundesamt vor der Zulas-
 
 sung die Stellungnahme der betroffenen Bundesstellen ein.
-2 Bei der Zulassung von Düngern, die aus gentechnisch veränderten oder patho-
+2 Bei der Zulassung von Düngern, die aus gentechnisch veränderten oder pathogenen
 
-genen Organismen bestehen oder solche enthalten, leitet und koordiniert das Bundesamt das Verfahren unter Berücksichtigung der Freisetzungsverordnung vom
-25. August 199920.
+Organismen bestehen oder solche enthalten, leitet und koordiniert das Bundesamt
+das Verfahren unter Berücksichtigung der Freisetzungsverordnung vom 25. August
+199925.
+
+23
+24
+25
+
+14
+
+SR 431.012.1
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4923).
+SR 814.911
+
+Dünger-Verordnung
+
 Art. 31
+
+916.171
 
 Aufgaben der Zollorgane
 
 1 Die Zollorgane informieren das Bundesamt über die Einfuhr von Düngern.
-2
 
 Die Zollorgane können die vom Bundesamt bezeichneten Dünger, die in der
 Schweiz nicht zum Verkehr zugelassen sind, sowie Dünger, die von Personen eingeführt werden, welche die erforderliche Bewilligung nicht besitzen, zurückbehalten
 oder an der Grenze zurückweisen.
 
-19
-20
-
-14
-
-SR 431.012.1
-SR 814.911
-
-Dünger-Verordnung
-
-916.171
+2
 
 3 Gegen Verfügungen nach Absatz 2 kann innert zehn Tagen Einsprache erhoben
 
@@ -972,14 +1007,14 @@ Probenahme, Analyse, Toleranzen und Einschränkung
 1 Das Departement kann Probenahme- und Analysenvorschriften erlassen.
 2 Es legt die erlaubten Abweichungen des gemessenen Wertes vom Gehalt an wert-
 
-bestimmenden und wertvermindernden Stoffen (Toleranzen) fest. Davon ausgenommen sind die Grenzwerte nach der Stoffverordnung vom 9. Juni 198621.
+bestimmenden und wertvermindernden Stoffen (Toleranzen) fest. Davon ausgenommen sind die Grenzwerte nach der Stoffverordnung vom 9. Juni 198626.
 
 8. Kapitel: Schlussbestimmungen
 Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Dünger-Verordnung vom 26. Januar 199422 wird aufgehoben.
+Die Dünger-Verordnung vom 26. Januar 199427 wird aufgehoben.
 Art. 34
 
 Änderung bisherigen Rechts
@@ -1001,14 +1036,9 @@ ein Bewilligungsgesuch einreichen.
 3 Dünger, die bisher ohne Anmeldung in Verkehr gebracht wurden und mit Inkraft-
 
 treten dieser Verordnung anmeldepflichtig werden, dürfen noch bis zum 31. Dezember 2001 ohne Anmeldung abgegeben werden.
-Art. 36
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. März 2001 in Kraft.
-
-21
-22
+26
+27
 
 SR 814.013
 [AS 1994 700, 1999 303 Ziff. I 14 2748 Anhang 5 Ziff. 5]
@@ -1016,15 +1046,25 @@ SR 814.013
 15
 
 916.171
+Art. 36
 
 Landwirtschaft
 
+Inkrafttreten
+
+Diese Verordnung tritt am 1. März 2001 in Kraft.
+
+16
+
+Dünger-Verordnung
+
+916.171
 Anhang
 (Art. 34)
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Giftverordnung vom 19. September 1983 23
+1. Giftverordnung vom 19. September 1983 28
 Ersatz eines Ausdrucks
 In Artikel 17a Absatz 1 Buchstaben a, b, c sowie Absatz 2 und Artikel 17c und 17d
 wird der Ausdruck «landwirtschaftlicher Hilfsstoff» durch «...» ersetzt.
@@ -1047,15 +1087,15 @@ Art. 38a Abs. 3 Bst. b und c
 Art. 38b Abs. 1
 ...
 
-23
-
-16
+28
 
 SR 813.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-Dünger-Verordnung
+17
 
 916.171
+
+Landwirtschaft
 
 Art. 38c
 ...
@@ -1063,7 +1103,7 @@ Art. 48c Abs. 1
 ...
 Art. 74 Abs. 2 zweiter Satz
 ...
-2. Stoffverordnung vom 9. Juni 198624
+2. Stoffverordnung vom 9. Juni 198629
 Ersatz von Ausdrücken
 In den Artikeln 21 Absatz 1 Buchstabe c, 59 Buchstabe a und 60 Absätze 1 und 3
 Buchstabe a wird der Ausdruck «Dünger und diesen gleichgestellte Erzeugnisse»
@@ -1085,42 +1125,48 @@ Ziffer 25 Absatz 1 Buchstaben a und g
 Ziffer 3a
 ...
 
-24
+29
+
+18
 
 SR 814.013. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-17
+Dünger-Verordnung
 
 916.171
 
-Landwirtschaft
-
-3. Gewässerschutzverordnung vom 28. Oktober 1998 25
+3. Gewässerschutzverordnung vom 28. Oktober 1998 30
 Anhang 4
 Ersatz eines Ausdrucks
 In den Ziffern 212 Einleitungssatz und Buchstabe a, 221 Absatz 2 sowie 222 Absatz 2 wird der Ausdruck «Dünger und diesen gleichgestellte Erzeugnisse» durch
 «...» ersetzt.
-4. Freisetzungsverordnung vom 25. August 1999 26
+4. Freisetzungsverordnung vom 25. August 1999 31
 Ersatz eines Ausdrucks
 In Artikel 13 Absatz 2 Buchstabe f wird der Ausdruck «Dünger-Verordnung vom
 26. Januar 1994» durch «...» ersetzt.
-5. Verordnung vom 22. September 1997 27 über die biologische Landwirtschaft
+5. Verordnung vom 22. September 1997 32 über die biologische Landwirtschaft
 und die entsprechende Kennzeichnung der pflanzlichen Erzeugnisse
 und Lebensmittel
 Ersatz eines Ausdrucks
 In Artikel 12 Absatz 2 wird der Ausdruck «Dünger und diesen gleichgestellte Erzeugnisse» durch «...» ersetzt.
-6. Verordnung vom 30. November 1992 28 über den Wald
+6. Verordnung vom 30. November 1992 33 über den Wald
 Ersatz eines Ausdrucks
 In Artikel 27 Absatz 1 wird der Ausdruck «Dünger und diesen gleichgestellte Erzeugnisse» durch «...» ersetzt.
 
-25
-26
-27
-28
-
-18
+30
+31
+32
+33
 
 SR 814.201. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 814.911. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 910.18. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 921.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+
+19
+
+916.171
+
+20
+
+Landwirtschaft
