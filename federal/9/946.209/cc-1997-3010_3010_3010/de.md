@@ -4,8 +4,8 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Verordnung vom 8. Dezember 1997 über Massnahmen gegenüber Sierra Leone"
 lang: "de"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20000901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20000901-de-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20020301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209
 
-vom 8. Dezember 1997 (Stand am 29. August 2000)
+vom 8. Dezember 1997 (Stand am 26. März 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 102 Ziffer 8 der Bundesverfassung1,2
@@ -102,35 +102,35 @@ der ehemaligen Militärjunta und der Revolutionären Einheitsfront (FRU) untersa
 Das Bundesamt für Ausländerfragen kann Ausnahmen gewähren aus erwiesenen
 humanitären Gründen oder zum Zwecke der Wiedereinsetzung der demokratisch
 gewählten Regierung und der Rückkehr zur Verfassungsordnung Sierra Leones.
-Art. 4
+Art. 49
 
 Strafbestimmungen
 
-1
+1 Wer vorsätzlich gegen eine Bestimmung dieser Verordnung verstösst, wird mit
 
-Wer vorsätzlich einer Bestimmung dieser Verordnung oder einer gestützt darauf
-erlassenen Verfügung zuwiderhandelt, wird mit Busse bis zu 500 000 Franken bestraft.
+Haft oder Busse bis zu 500 000 Franken bestraft.
+2 Bei Fahrlässigkeit beträgt die Busse bis zu 50 000 Franken.
+3 Der Versuch ist strafbar.
+4 Die Strafverfolgung verjährt in fünf Jahren.
+5 Das Bundesgesetz vom 22. März 197410 über das Verwaltungsstrafrecht ist an-
 
-2
+wendbar. Verstösse werden vom seco verfolgt und beurteilt.
+6 Das seco kann Güter nach den Artikeln 1 und 2a sowie Transportmittel, mit denen
 
-Wer fahrlässig handelt, wird mit Busse bis zu 50 000 Franken bestraft.
+diese Güter befördert werden, beschlagnahmen oder einziehen.
+7 Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes vom
 
-3
+1. Oktober 192511, des Kriegsmaterialgesetzes vom 13. Dezember 199612 oder des
+Güterkontrollgesetzes vom 13. Dezember 199613 vor, so gelten ausschliesslich die
+Strafbestimmungen des betreffenden Gesetzes.
+Art. 514
 
-Der Versuch ist strafbar.
+Zusammenarbeit mit ausländischen Behörden
+und den Vereinten Nationen
 
-3bis
+1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
 
-Die Strafverfolgung verjährt in fünf Jahren.9
-
-4
-
-Im übrigen findet das Verwaltungsstrafrechtsgesetz10 Anwendung.11 Widerhandlungen werden vom Staatssekretariat für Wirtschaft (seco)12 verfolgt und beurteilt.
-Dieses kann namentlich Waren im Sinne von Artikel 1 sowie die diese Waren befördernden Transportmittel beschlagnahmen oder einziehen.
-5
-
-Liegt gleichzeitig eine Widerhandlung vor gegen die Bestimmungen des Zollgesetzes13, des Bundesgesetzes vom 30. Juni 197214 über das Kriegsmaterial oder des
-Güterkontrollgesetzes vom 13. Dezember 199615, so finden ausschliesslich die Strafbestimmungen des betreffenden Gesetzes Anwendung.
+können mit den ausländischen Behörden und den Vereinten Nationen zusammenarbeiten.
 
 8
 9
@@ -139,51 +139,34 @@ Güterkontrollgesetzes vom 13. Dezember 199615, so finden ausschliesslich die St
 12
 13
 14
-15
 
 2
 
 Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1118).
-Eingefügt durch Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998 (AS 1998
-1490).
+Fassung gemäss Ziff. I der V vom 27. Febr. 2002 (AS 2002 451).
 SR 313.0
-Fassung gemäss Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998 (AS 1998
-1490).
-Ausdruck gemäss Art. 21 Ziff. 16 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
-(AS 2000 187).
 SR 631.0
-[AS 1973 108. AS 1998 794 Art. 44]. Siehe heute das BG vom 13. Dez. 1996
-(SR 514.51).
+SR 514.51
 SR 946.202
+Fassung gemäss Ziff. I der V vom 27. Febr. 2002 (AS 2002 451).
 
 Massnahmen gegenüber Sierra Leone
 
-Art. 5
-
 946.209
 
-Zusammenarbeit mit ausländischen Behörden
-und den Vereinten Nationen
+2 Sie können die ausländischen Behörden und die Vereinten Nationen namentlich
 
-1
-
-Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
-des Bundes können mit den ausländischen Behörden und den Vereinten Nationen
-zusammenarbeiten.
-
-2
-
-Sie können die ausländischen Behörden und die Vereinten Nationen namentlich
-um Herausgabe der erforderlichen Daten ersuchen. Zu diesem Zweck können sie
-Daten bekanntgeben über Beschaffenheit, Menge, Bestimmungs- und Verwendungsort, Verwendungszweck, Empfänger der Waren, Bestandteile und Technologien sowie an deren Herstellung, Lieferung oder Vermittlung beteiligte Personen,
-wenn die ausländische Behörde:
+um Herausgabe der für den Vollzug dieser Verordnung erforderlichen Daten ersuchen. Zu diesem Zweck können sie ihnen Daten bekannt geben über Beschaffenheit,
+Menge, Bestimmungs- und Verwendungsort, Verwendungszweck, Empfänger der
+Güter, Bestandteile und Technologien sowie an deren Herstellung, Lieferung oder
+Vermittlung beteiligte Personen, sofern die ausländischen Behörden oder die Vereinten Nationen:
 a.
 
-an das Amtsgeheimnis gebunden ist; und
+an das Amtsgeheimnis gebunden sind;
 
 b.
 
-zusichert, dass die Daten ausschliesslich zur Beschaffung der gewünschten
+zusichern, dass die Daten ausschliesslich zur Beschaffung der gewünschten
 Informationen verwendet werden.
 
 Art. 6
@@ -191,11 +174,10 @@ Art. 6
 Amtshilfe zugunsten ausländischer Behörden
 und der Vereinten Nationen
 
-1
+1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
 
-Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
-des Bundes können den ausländischen Behörden und den Vereinten Nationen die
-Daten nach Artikel 5 Absatz 2 auch bekanntgeben, wenn die ersuchende Stelle:
+können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
+Artikel 5 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:15
 a.
 
 die Daten im Zusammenhang mit der Verhütung oder Verfolgung von strafbaren Handlungen in ihrem Land benötigt;
@@ -204,25 +186,20 @@ b.
 
 an das Amtsgeheimnis gebunden ist;
 
-c.
+c.16
 
-zusichert, dass die Daten ausschliesslich im Rahmen des Embargos der Vereinten Nationen gegenüber Sierra Leone verwendet und nicht weitergeleitet
-werden;
+bestätigt, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht wegen der Art der Straftat
+ausgeschlossen wäre; das seco entscheidet im Einvernehmen mit dem Bundesamt für Justiz;
 
-d.
-
-bestätigt, dass diese Daten in ihrem Land nur dann in einem Strafverfahren
-verwendet werden, wenn sie nachträglich nach den Bestimmungen über die
-internationale Rechtshilfe beschafft worden sind; und
-
+d.17 zusichert, dass die Daten ausschliesslich für Massnahmen nach dieser Verordnung verwendet und nicht weitergegeben werden; und
 e
 
 Gegenrecht hält.
 
-2
+2 Das Rechtshilfegesetz vom 20. März 198118 (IRSG) bleibt vorbehalten. Embargo-
 
-Die Bestimmungen des Rechtshilfegesetzes vom 20. März 198116 und der Rechtshilfeverordnung vom 24. Februar 198217 bleiben vorbehalten.
-
+verletzungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte
+im Sinne von Artikel 3 Absatz 3 IRSG.19
 Art. 7
 
 Verwendung der Daten
@@ -230,45 +207,59 @@ Verwendung der Daten
 Die schweizerischen Behörden dürfen die Daten nur zum Vollzug dieser Verordnung verwenden. Vorbehalten bleibt die Verwendung in einem anderen Strafverfahren, sofern konkrete Anhaltspunkte bestehen, dass die Daten in diesem Verfahren
 Aufschluss geben können.
 
+15
 16
 17
+18
+19
 
+Fassung gemäss Ziff. I der V vom 27. Febr. 2002 (AS 2002 451).
+Fassung gemäss Ziff. I der V vom 27. Febr. 2002 (AS 2002 451).
+Fassung gemäss Ziff. I der V vom 27. Febr. 2002 (AS 2002 451).
 SR 351.1
-SR 351.11
+Fassung gemäss Ziff. I der V vom 27. Febr. 2002 (AS 2002 451).
 
 3
 
 946.209
 
-Art. 8
-1
+Art. 7a20
 
 Aussenhandel
 
-Inkrafttreten und Geltungsdauer18
+Nachführung des Anhangs und Verlängerung der Geltungsdauer
+
+Das Eidgenössische Volkswirtschaftsdepartement kann den Anhang dieser Verordnung nach Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten nachführen und die Geltungsdauer dieser Verordnung um eine befristete Zeitspanne verlängern.
+Art. 8
+1
+
+Inkrafttreten und Geltungsdauer21
 
 Diese Verordnung tritt am 16. Dezember 1997 in Kraft.
 
-2 Sie gilt bis zum 28. Februar 2002.19
+2 Sie gilt bis zum 28. Februar 2003.22
 
-18
-19
+20
+21
+22
 
 4
 
+Eingefügt durch Ziff. I der V vom 27. Febr. 2002 (AS 2002 451).
 Fassung gemäss Ziff. I der V vom 23. Aug. 2000 (AS 2000 2120).
-Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2120).
+Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2120). Fassung gemäss Ziff. I
+der V vom 27. Febr. 2002 (AS 2002 451).
 
 Massnahmen gegenüber Sierra Leone
 
 946.209
 
-Anhang20
+Anhang23
 (Art. 1 Abs. 2)
 
 Einfuhrorte auf dem Gebiet von Sierra Leone
 
-20
+23
 
 –
 

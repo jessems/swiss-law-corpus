@@ -4,15 +4,15 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Ordinanza dell'8 dicembre 1997 che istituisce misure nei confronti della Sierra Leone"
 lang: "it"
-version: "2000-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20000901-it-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20020301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209
 Ordinanza
 che istituisce misure nei confronti della Sierra Leone
-dell’8 dicembre 1997 (Stato 29 agosto 2000)
+dell’8 dicembre 1997 (Stato 26 marzo 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 102 numero 8 della Costituzione federale1,2
@@ -61,18 +61,17 @@ RU 1997 3010
 [CS 1 3]. Questa disposizione corrisponde ora all’art. 184 cpv. 3 della Cost. federale del
 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. I dell'O del 23 ago. 2000 (RU 2000 2120).
+Nuovo testo giusta il n. I dell’O del 23 ago. 2000 (RU 2000 2120).
 3
-Nuovo testo giusta il n. I dell'O del 20 mar. 2000 (RU 2000 1118).
+Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1118).
 4
-[RU 1973 107. RU 1998 794 art. 44]. Vedi ora la LF del 13 dic. 1996 sul materiale
-bellico (RS 514.51).
+[RU 1973 107. RU 1998 794 art. 44]. Vedi ora la LF del 13 dic. 1996 sul materiale bellico (RS 514.51).
 5
 RS 732.0
 6
 RS 946.202
 7
-Introdotto dal n. I dell'O del 23 ago. 2000 (RU 2000 2120).
+Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2120).
 
 1
 
@@ -94,25 +93,33 @@ militare e del Fronte rivoluzionario unito (FRU) sono vietati.8
 2 L’entrata o il transito di una qualunque di queste persone in Svizzera possono tuttavia essere autorizzati dall’Ufficio federale degli stranieri per ragioni umanitarie
 comprovate o per fini compatibili con il reinsediamento del governo democraticamente eletto e il ritorno all’ordine in Sierra Leone.
 
-Art. 4
+Art. 49
 
 Disposizioni penali
 
-1 Chiunque, intenzionalmente, infrange una disposizione della presente ordinanza o
+1 Chiunque viola intenzionalmente una disposizione della presente ordinanza è pu-
 
-una decisione emanata in virtù della medesima è punito con la multa fino a 500 000
-franchi.
-2 In caso di infrazione colposa, la multa non supera 50 000 franchi.
+nito con l’arresto o con la multa fino a 500 000 franchi.
+2 In caso di infrazione colposa il massimo della multa è di 50 000 franchi.
 3 Il tentativo è punibile.
-3bis Il perseguimento penale si prescrive in cinque anni.9
-4 Per il rimanente è applicabile la legge federale sul diritto penale amministrativo10.11 Il Segretariato di Stato dell’economia (Seco)12 è incaricato di perseguire e
-giudicare le infrazioni. In particolare può sequestrare o confiscare le merci di cui
-all’articolo 1 nonché i veicoli o altri mezzi impiegati per il trasporto delle stesse.
-5 Se vi è violazione simultanea delle disposizioni della presente ordinanza e di
-quelle della legge federale sulle dogane13, della legge federale del 30 giugno 197214
-sul materiale bellico e della legge federale del 13 dicembre 199615 sul controllo dei
-beni utilizzabili a fini civili e militari, si applicano esclusivamente le disposizioni
-penali della legge in questione.
+4 L’azione penale si prescrive in cinque anni.
+5 La legge federale del 22 marzo 197410 sul diritto penale amministrativo è applicabile. Il Seco è incaricato di perseguire e giudicare le infrazioni.
+6 Il Seco può sequestrare o confiscare le merci di cui agli articoli 1 e 2a nonché i
+
+veicoli o gli altri mezzi impiegati per il trasporto delle stesse.
+7 Se vi è violazione simultanea delle disposizioni della presente ordinanza e di
+
+quelle della legge federale del 1° ottobre 192511 sulle dogane, della legge federale
+del 13 dicembre 199612 sul materiale bellico o della legge federale del 13 dicembre
+199613 sul controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni penali della legge in questione.
+Art. 514
+
+Collaborazione con autorità estere e con le Nazioni Unite
+
+1 Le autorità preposte all’esecuzione, al controllo, alla prevenzione e al persegui-
+
+mento penale possono collaborare con le autorità estere competenti e con le Nazioni
+Unite.
 
 8
 9
@@ -121,56 +128,42 @@ penali della legge in questione.
 12
 13
 14
-15
 
 2
 
 Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1118).
-Introdotto dal n. I dell’O del 27 apr. 1998, in vigore dal 1° giu. 1998 (RU 1998 1490).
+Nuovo testo giusta il n. I dell’O del 27 feb. 2002 (RU 2002 451).
 RS 313.0
-Nuovo testo giusta il n. I dell’O del 27 apr. 1998, in vigore dal 1° giu. 1998
-(RU 1998 1490).
-Nuova denominazione giusta l'art. 21 n. 16 dell'O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187).
 RS 631.0
-[RU 1973 107. RU 1998 794 art. 44]. Vedi ora la LF del 13 dic. 1996 sul materiale
-bellico (RS 514.51).
+RS 514.51
 RS 946.202
+Nuovo testo giusta il n. I dell’O del 27 feb. 2002 (RU 2002 451).
 
 Misure nei confronti della Sierra Leone
 
-Art. 5
-
 946.209
 
-Collaborazione con le autorità straniere e con le Nazioni Unite
+2 Esse possono in particolare chiedere alle autorità estere e alle Nazioni Unite di
 
-1 Le autorità federali competenti in materia di esecuzione, controllo, prevenzione e
-
-perseguimento penale possono collaborare con le autorità straniere competenti e con
-le Nazioni Unite.
-2 Esse possono in particolare chiedere alle autorità straniere e alle Nazioni Unite la
-
-trasmissione delle informazioni necessarie. A tale scopo possono fornire loro indicazioni concernenti la natura, la quantità, il luogo di destinazione e di utilizzazione, lo
-scopo dell’utilizzazione, i destinatari delle merci, degli elementi costitutivi e delle
-tecnologie, nonché le persone che hanno preso parte alla fabbricazione, alla fornitura o alle relative attività di mediazione se l’autorità straniera:
+mettere a loro disposizione i dati necessari per l’esecuzione della presente ordinanza. A tale scopo possono fornire loro informazioni concernenti la natura, la quantità,
+il luogo di destinazione e di utilizzazione, lo scopo dell’utilizzazione, i destinatari
+delle merci, degli elementi costitutivi e delle tecnologie, nonché indicazioni concernenti le persone che hanno preso parte alla loro fabbricazione, fornitura o mediazione, se l’autorità estera o le Nazioni Unite:
 a.
 
-è vincolata al segreto d’ufficio, e
+sono vincolate al segreto d’ufficio;
 
 b.
 
-garantisce che le informazioni saranno utilizzate unicamente per ottenere le
-indicazioni desiderate.
+garantiscono che i dati sono utilizzati esclusivamente per ottenere le informazioni desiderate.
 
 Art. 6
 
 Assistenza a favore delle autorità straniere e delle Nazioni Unite
 
-1 Le autorità federali competenti in materia di esecuzione, controllo, prevenzione e
+1 Le autorità preposte all’esecuzione, al controllo, alla prevenzione e al persegui-
 
-perseguimento penale possono parimenti fornire informazioni alle autorità straniere
-e alle Nazioni Unite, conformemente all’articolo 5 capoverso 2, se il servizio richiedente:
+mento penale possono parimenti fornire informazioni alle autorità estere competenti
+o alle Nazioni Unite, conformemente all’articolo 5 capoverso 2, se il servizio richiedente:15
 a.
 
 necessita di tali informazioni per la prevenzione e il perseguimento di reati
@@ -180,25 +173,24 @@ b.
 
 è vincolato al segreto d’ufficio;
 
-c.
+c.16
 
-garantisce che le informazioni ottenute saranno utilizzate unicamente in
-modo conforme all’embargo delle Nazioni Unite nei confronti della Sierra
-Leone e non saranno trasmesse a terzi;
+conferma che i dati ottenuti saranno utilizzati in un procedimento penale soltanto se l’assistenza giudiziaria internazionale in materia penale non è esclusa
+per il genere di reato in questione; il Seco decide d’intesa con l’Ufficio federale
+di giustizia;
 
-d.
-
-conferma che le informazioni ottenute saranno utilizzate in un procedimento
-penale nel suo Paese soltanto se saranno fornite successivamente giusta le
-disposizioni in materia di assistenza giudiziaria internazionale, e
-
+d.17 garantisce che i dati ottenuti saranno utilizzati esclusivamente per provvedimenti conformemente alla presente ordinanza e non saranno trasmessi a terzi; e
 e.
 
 garantisce la reciprocità.
 
-2 Sono fatte salve le disposizioni della legge federale del 20 marzo 198116 sull’assi-
+2 La legge del 20 marzo 198118 sull’assistenza internazionale in
 
-stenza internazionale in materia penale e dell’ordinanza di applicazione del 24 febbraio 198217.
+materia penale
+(AIMP) rimane salva. Le violazioni dell’embargo non costituiscono infrazioni a
+provvedimenti monetari, economici o commerciali ai sensi dell’articolo 3 capoverso
+3 AIMP.19
+
 Art. 7
 
 Utilizzazione delle informazioni
@@ -208,42 +200,57 @@ presente ordinanza. È fatta salva l’utilizzazione di tali informazioni nell�
 un altro procedimento penale, purché elementi concreti permettano di presumere che
 esse apportino chiarimenti in questo procedimento.
 
+15
 16
 17
+18
+19
 
+Nuovo testo giusta il n. I dell’O del 27 feb. 2002 (RU 2002 451).
+Nuovo testo giusta il n. I dell’O del 27 feb. 2002 (RU 2002 451).
+Nuovo testo giusta il n. I dell’O del 27 feb. 2002 (RU 2002 451).
 RS 351.1
-RS 351.11
+Nuovo testo giusta il n. I dell’O del 27 feb. 2002 (RU 2002 451).
 
 3
 
 946.209
-Art. 8
+Art. 7a20
 
 Commercio con l’estero
 
-Entrata in vigore e durata di validità18
+Aggiornamento dell’allegato e proroga della durata di validità
+
+Il Dipartimento federale dell’economia, consultato il Dipartimento federale degli
+affari esteri, può aggiornare l’allegato e prorogare la validità della presente ordinanza per un periodo limitato.
+Art. 8
+
+Entrata in vigore e durata di validità21
 
 1 La presente ordinanza entra in vigore il 16 dicembre 1997.
-2 Essa ha effetto fino al 28 febbraio 2002.19
+2 Essa ha effetto sino al 28 febbraio 2003.22
 
-18
-19
+20
+21
+22
 
 4
 
+Introdotto dal n. I dell’O del 27 feb. 2002 (RU 2002 451).
 Nuovo testo giusta il n. I dell’O del 23 ago. 2000 (RU 2000 2120).
-Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2120).
+Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2120). Nuovo testo giusta il n. I
+dell’O del 27 feb. 2002 (RU 2002 451).
 
 946.209
 
 Misure nei confronti della Sierra Leone
 
-Allegato20
+Allegato23
 (art. 1 cpv. 2)
 
 Punti d’entrata sul territorio della Sierra Leone
 
-20
+23
 
 –
 
