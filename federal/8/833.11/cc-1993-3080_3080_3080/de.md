@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20020501-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,15 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 7. Mai 2002)
+vom 10. November 1993 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 108 des Bundesgesetzes vom 19. Juni 19921 über die
+gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über
+den Allgemeinen Teil des Sozialversicherungsrechts (ATSG),
+auf Artikel 108 des Bundesgesetzes vom 19. Juni 19922 über die
 Militärversicherung (Gesetz)
-und Artikel 61 Absatz 1 des Verwaltungsorganisationsgesetzes (VwOG)2,3
+sowie auf Artikel 43 Absatz 3 des Regierungs- und
+Verwaltungsorganisationsgesetzes vom 21. März 19973,4
 verordnet:
 
 1. Abschnitt: Voraussetzungen der Bundeshaftung
@@ -29,40 +32,36 @@ Art. 1
 
 Militär- und Zivilschutzdienst
 
-1
+1 Im
 
-Im obligatorischen oder freiwilligen Militärdienst im Sinne von Artikel 1 Absatz 1
-Buchstabe a des Gesetzes steht, wer die Wehrpflicht nach dem Militärgesetz4, nach
-der Verordnung vom 31. August 19945 über die Ausbildungsdienste und nach der
-Verordnung vom 24. August 19946 über das Bestehen der Ausbildungsdienste erfüllt.7
+obligatorischen oder freiwilligen Militärdienst im Sinne von Artikel 1a
+Absatz 1 Buchstabe a des Gesetzes steht, wer die Wehrpflicht nach dem Militärgesetz vom 3. Februar 19955 und nach der Ausbildungsdienstverordnung vom
+20. September 19996 erfüllt.7
 2 ...8
-3
+3 Im obligatorischen oder freiwilligen Zivilschutzdienst im Sinne von Artikel 1a
+Absatz 1 Buchstabe a des Gesetzes steht, wer nach dem Zivilschutzgesetz vom
+17. Juni 19949 und nach der Zivilschutzverordnung vom 19. Oktober 199410 die
+Schutzdienstpflicht erfüllt.11
+4 Nicht als Militärdienst oder Zivilschutzdienst gelten namentlich die Erfüllung der
 
-Im obligatorischen oder freiwilligen Zivilschutzdienst im Sinne von Artikel 1 Absatz 1 Buchstabe a des Gesetzes steht, wer nach dem Zivilschutzgesetz9 und nach
-der Zivilschutzverordnung vom 19. Oktober 199410 die Schutzdienstpflicht erfüllt.11
-
+ausserdienstlichen Pflichten zur Instandhaltung der Bekleidung, der persönlichen
 AS 1993 3080
 1
-SR 833.1
+SR 830.1
 2
-[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
-2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
-Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
-Art. 1, 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1;
-AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz (SR 172.010).
+SR 833.1
 3
-Fassung gemäss Ziff. I der V vom 6. Juni 1994 (AS 1994 1400).
+SR 172.010
 4
-SR 510.10
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
 5
-[AS 1994 2907, 1996 1182, 1997 143, 1998 1587, 1999 1323. AS 1999 2903 Art. 120
-Bst. b]. Siehe heute die Ausbildungsdienstverordnung vom 20. Sept. 1999 (SR 512.21).
+SR 510.10
 6
-[AS 1994 2951, 1995 702 5338, 1997 244 2826, 1999 941 Art. 150 1295. AS 1999 2903
-Art. 120 Bst. c]
+SR 512.21
 7
-Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2751).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
 8
 Aufgehoben durch Ziff. I der V vom 19. Nov. 1997 (AS 1997 2751).
 9
@@ -70,8 +69,8 @@ SR 520.1
 10
 SR 520.11
 11
-Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2751).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
 
 1
 
@@ -79,90 +78,80 @@ Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 
 Militärversicherung
 
-4 Nicht als Militärdienst oder Zivilschutzdienst gelten namentlich die Erfüllung der
-
-ausserdienstlichen Pflichten zur Instandhaltung der Bekleidung, der persönlichen
 Ausrüstung und der Bewaffnung sowie die Vorbereitungsarbeiten für Militärdienst
 oder Zivilschutzdienst.
-Art. 2
+Art. 212
 
 Angehörige des Instruktionskorps der Armee, Instruktoren
-des Zivilschutzes und übriges Lehrpersonal der Armee12
+des Zivilschutzes und übriges Lehrpersonal der Armee
 
-1
+1 Als Angehörige des Instruktionskorps der Armee im Sinne von Artikel 1a Absatz 1
 
-Als Angehörige des Instruktionskorps der Armee im Sinne von Artikel 1 Absatz 1
-Buchstabe b Ziffer 1 des Gesetzes gelten das Lehrpersonal nach Artikel 47 Absatz 1
-Buchstabe a des Militärgesetzes13 und nach der Verordnung vom 21. November
-199014 über das Instruktionskorps sowie die Personen, die in der Rechtsstellungsverordnung vom 2. Dezember 199615 als dauernd im Militärdienst stehend bezeichnet werden.16
-2 Als Instruktoren des Zivilschutzes im Sinne von Artikel 1 Absatz 1 Buchstabe b
+Buchstabe b Ziffer 1 des Gesetzes gelten:
+a.
+
+die Berufsoffiziere und Berufsunteroffiziere nach Artikel 47 des Militärgesetzes vom 3. Februar 199513;
+
+b.
+
+die Anwärterinnen und Anwärter des Instruktionskorps, die in der Ausbildung zum Berufsoffizier oder Berufsunteroffizier stehen;
+
+c.
+
+die höheren Stabsoffiziere, die ihre Funktion oder ihr Kommando hauptamtlich ausüben und als dauernd im Militärdienst stehend gelten.
+
+2 Als Instruktoren des Zivilschutzes im Sinne von Artikel 1a Absatz 1 Buchstabe b
 
 Ziffer 7 des Gesetzes gelten:
 a.
 
-Chef der Abteilung Ausbildung;
+der Chef der Abteilung Ausbildung;
 
 b.
 
-Chefs der Ausbildungssektionen ohne den Chef der Sektion Planung, Ausbildungszentren und Lehrmittel;
+die Chefs der Ausbildungssektionen, ausgenommen der Chef der Sektion
+Planung, Ausbildungszentren und Lehrmittel;
 
 c.
 
-Chefinstruktoren;
+die Chefinstruktoren;
 
 d.
 
-Kursleiter;
+die Kursleiter;
 
 e.
 
-Instruktoren;
+die Instruktoren;
 
 f.
 
-Instruktorenanwärter;
+die Instruktorenanwärter;
 
 g.
 
-Beamte, die gleichzeitig als Instruktoren gewählt sind.
+die Bundesangestellten, die gleichzeitig als Instruktoren gewählt sind.
 
-3 Im Bundesdienst nach Artikel 1 Absatz 1 Buchstabe b Ziffer 1 des Gesetzes steht
+3 Im Bundesdienst nach Artikel 1a Absatz 1 Buchstabe b Ziffer 1 des Gesetzes steht
 auch, wer in Kaderfunktion an Schulen und Kursen der Armee teilnimmt oder andere Tätigkeiten für die Armee verrichtet und dafür in einem öffentlich-rechtlichen
-Dienstverhältnis zum Bund steht (Zeitsoldat).17
+Dienstverhältnis zum Bund steht (Zeitsoldat).
 
 Art. 3
 
 Militärtechnische Vorbildung
 
-Als Teilnehmer an der militärtechnischen Vorbildung im Sinne von Artikel 1 Absatz 1 Buchstabe g Ziffer 1 des Gesetzes gilt, wer bei folgenden Kursen zugelassen
-ist oder als Leiter, Funktionär oder Hilfsperson mitwirkt an:
-a.
+Als Teilnehmer an der militärtechnischen Vorbildung im Sinne von Artikel 1a
+Absatz 1 Buchstabe g Ziffer 1 des Gesetzes gilt, wer bei folgenden Kursen zugelassen ist oder als Leiter, Funktionär oder Hilfsperson mitwirkt an:14
 
 12
 13
 14
 
-15
-16
-17
-
 2
 
+a.
+
 Kursen für vordienstliche Schiessausbildung (Jungschützenkurse);
-
-Fassung gemäss Ziff. I der V vom 23. Juni 1999 (AS 1999 2172).
-SR 510.10
-[AS 1990 1943, 1992 388 Art. 14 Abs. 2 Bst. b, 1995 113, 1996 161, 1997 13, 1999
-2903 Art. 121 Ziff. 2, 2000 2429 Ziff. II 2, 2001 190 Ziff. I Art. 121 Ziff. 2. AS 2001
-2197 Anhang Ziff. I 29]
-[1997 171, 2000 2858. AS 2001 2197 Anhang Ziff. I 28]
-Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2751).
-Eingefügt durch Ziff. I der V vom 23. Juni 1999 (AS 1999 2172).
-
-833.11
-
-Verordnung
 
 b.
 
@@ -171,6 +160,15 @@ Kursen für die Flugzeugerkennung;
 c.
 
 Tambourenkursen;
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+SR 510.10
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+
+833.11
+
+Verordnung
 
 d.
 
@@ -196,11 +194,10 @@ Art. 4
 
 Ausserdienstliche Schiessübungen
 
-1 Als Teilnehmer an ausserdienstlichen Schiessübungen im Sinne von Artikel 1 Ab-
+1 Als Teilnehmer an ausserdienstlichen Schiessübungen im Sinne von Artikel 1a
 
-satz 1 Buchstabe g Ziffer 2 des Gesetzes gilt namentlich, wer als Schiesspflichtiger
-oder als Schiessberechtigter nach der Verordnung vom 27. Februar 199118 über das
-Schiesswesen ausser Dienst zugelassen ist an:
+Absatz 1 Buchstabe g Ziffer 2 des Gesetzes gilt namentlich, wer als Schiesspflichtiger oder als Schiessberechtigter nach der Verordnung vom 27. Februar 199115 über
+das Schiesswesen ausser Dienst zugelassen ist an:16
 a.
 
 Bundesübungen und Vorübungen dazu;
@@ -221,7 +218,8 @@ an Schützenmeisterkursen oder Jungschützenleiterkursen zugelassen ist;
 
 b.
 
-an ausserordentlichen Schiesskursen für das Schiesswesen ausser Dienst zugelassen ist;
+an ausserordentlichen Schiesskursen für das Schiesswesen ausser Dienst
+zugelassen ist;
 
 c.
 
@@ -239,11 +237,13 @@ Freiwillige militärische oder wehrsportliche Tätigkeit ausser Dienst
 
 1 Als Teilnehmer an einer freiwilligen militärischen oder wehrsportlichen Tätigkeit
 
-ausser Dienst im Sinne von Artikel 1 Absatz 1 Buchstabe g Ziffer 3 des Gesetzes gilt
-namentlich, wer vorschriftsgemäss zugelassen ist oder als Leiter, Funktionär oder
-Hilfsperson mitwirkt an:
+ausser Dienst im Sinne von Artikel 1a Absatz 1 Buchstabe g Ziffer 3 des Gesetzes
+gilt namentlich, wer vorschriftsgemäss zugelassen ist oder als Leiter, Funktionär
+oder Hilfsperson mitwirkt an:17
 
-18
+15
+16
+17
 
 a.
 
@@ -255,6 +255,10 @@ gesamtschweizerischen, regionalen, kantonalen und örtlichen Kursen, Übungen, P
 Organisationen;
 
 SR 512.31
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
 
 3
 
@@ -272,75 +276,76 @@ Katastrophendienst-Einsätzen der militärischen Vereine.
 
 2 Bei internationalen militärischen oder militärsportlichen Anlässen gelten nur die
 
-Mitglieder der Schweizerdelegation als Teilnehmer im Sinne von Artikel 1 Absatz 1
-Buchstabe g Ziffer 3 des Gesetzes.
+Mitglieder der Schweizerdelegation als Teilnehmer im Sinne von Artikel 1a
+Absatz 1 Buchstabe g Ziffer 3 des Gesetzes.18
 Art. 6
 
 Zivilpersonen im Einsatz für Armee und Zivilschutz
 
-1 Als Zivilperson im Sinne von Artikel 1 Absatz 1 Buchstabe g Ziffer 4 des Gesetzes
+1 Als Zivilperson im Sinne von Artikel 1a Absatz 1 Buchstabe g Ziffer 4 des Geset-
 
-gilt namentlich, wer an militärischen Übungen und an Instruktionsdiensten des Zivilschutzes mitwirkt:
+zes gilt namentlich, wer an militärischen Übungen und an Instruktionsdiensten des
+Zivilschutzes mitwirkt:19
 a.
 
 als Freiwilliger zugunsten der Armee oder des Zivilschutzes (Kadett, Pfadfinder);
 
-b.19 als Darsteller an Übungen des Sanitätsdienstes, des AC-Schutzdienstes, der
+b.20 als Darsteller an Übungen des Sanitätsdienstes, des AC-Schutzdienstes, der
 Rettungstruppen, des Betreuungsdienstes sowie des Zivilschutzes.
-2
+2 Als Zivilperson im Sinne von Artikel 1a Absatz 1 Buchstabe g Ziffer 4 des Geset-
 
-Als Zivilperson im Sinne von Artikel 1 Absatz 1 Buchstabe g Ziffer 4 des Gesetzes
-gilt auch, wer von Behörden der Kantone und Gemeinden für die Durchführung der
-Mobilmachung und entsprechender Übungen eingesetzt wird.20
-
-Art. 721
+zes gilt auch, wer von Behörden der Kantone und Gemeinden für die Durchführung
+der Mobilmachung und entsprechender Übungen eingesetzt wird.21
+Art. 722
 
 Jugend + Sport
 
 Als hängige Versicherungsfälle im Sinne von Artikel 114a des Gesetzes gelten auch
 diejenigen Fälle, bei denen die Gesundheitsschädigung vor dem 1. Juli 1994 eingetreten ist und die erst später bei der Militärversicherung angemeldet werden.
-Art. 7a22
+Art. 7a23
 
 Zivildienst
 
-1
+1 Im Zivildienst
 
-Im Zivildienst steht, wer zivilen Ersatzdienst nach dem Zivildienstgesetz vom
-6. Oktober 199523 und nach der Zivildienstverordnung vom 11. September 199624
+steht, wer zivilen Ersatzdienst nach dem Zivildienstgesetz vom
+6. Oktober 199524 und nach der Zivildienstverordnung vom 11. September 199625
 leistet.
-2
 
-Die Militärversicherung erstreckt sich auch auf Urlaube und Unterbrüche eines
-Einsatzes.25
-
+18
 19
 20
 21
 22
-
 23
+
 24
 25
 
 4
 
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
 Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2751).
-Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2751).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
 Fassung gemäss Ziff. I der V vom 6. Juni 1994 (AS 1994 1400).
 Eingefügt durch Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept 1996
 (SR 824.01). Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2751).
 SR 824.0
 SR 824.01
-Eingefügt durch Ziff. I der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3092).
 
 833.11
 
 Verordnung
 
+2 Die Militärversicherung erstreckt sich auch auf Urlaube und Unterbrüche eines
+
+Einsatzes.26
 Art. 8
 
 Freiwillige Versicherung
@@ -353,14 +358,12 @@ cherweise oder vorzeitig pensioniert wird.
 im letzten Dienstjahr, spätestens aber innert zweier Monate nach der Pensionierung
 erklärt werden. Die Aufnahme erfolgt ohne jeden Vorbehalt auf den Zeitpunkt der
 Pensionierung.
-3
+3 Der jährliche Beitrag der Versicherten beträgt 2 Prozent des Höchstbetrages des
 
-Der jährliche Beitrag der Versicherten beträgt 2 Prozent des Höchstbetrages des
-versicherten Jahresverdienstes nach Artikel 15.26
+versicherten Jahresverdienstes nach Artikel 15.27
+4 Ausgeschlossen ist der Versicherungsschutz für Zahnschäden, die nicht Folgen
 
-4 Ausgeschlossen ist der Versicherungsschutz für Zahnschäden, die nicht Folgen ei-
-
-nes Unfalles oder einer Krankheit sind oder die nicht durch die Behandlung einer
+eines Unfalles oder einer Krankheit sind oder die nicht durch die Behandlung einer
 Krankheit oder ihrer Folgen verursacht worden sind.
 5 Der Austritt aus der freiwilligen Versicherung ist jederzeit mit einer schriftlichen
 
@@ -370,14 +373,14 @@ Art. 9
 Ruhen der Versicherung
 
 Der Versicherungsunterbruch nach Artikel 3 Absatz 2 des Gesetzes beschränkt sich
-auf Berufsunfälle, die nach dem Unfallversicherungsgesetz27 obligatorisch versichert
+auf Berufsunfälle, die nach dem Unfallversicherungsgesetz28 obligatorisch versichert
 sind. Für den Hin- und Rückweg zur Arbeit bleibt der Schutz der Militärversicherung bestehen.
 
 2. Abschnitt: Versicherungsleistungen
 Art. 10
 
 Koordination mit Leistungen der Truppe, der Untergruppe Sanität,
-des Zivilschutzes, des Zivildienstes und der Erwerbsersatzordnung28
+des Zivilschutzes, des Zivildienstes und der Erwerbsersatzordnung29
 
 1 Während des Militärdienstes geht der Behandlungsanspruch gegenüber dem Trup-
 
@@ -385,20 +388,19 @@ penarztdienst dem Behandlungsanspruch gegenüber der Militärversicherung vor.
 2 Der Aufwand für Heilbehandlungen durch zivile Medizinalpersonen und Anstal-
 
 ten, welche durch den Truppenarztdienst, den verantwortlichen Arzt des Zivilschutzes oder die zuständige Stelle des Zivildienstes veranlasst oder die in Notfällen vom
-Versicherten direkt in Anspruch genommen werden, wird von der Militärversicherung vergütet.29
 
 26
 27
 28
 29
 
+Eingefügt durch Ziff. I der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3092).
 Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2751).
 SR 832.20
 Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2751).
-Fassung gemäss Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept 1996
-(SR 824.01).
 
 5
 
@@ -406,15 +408,16 @@ Fassung gemäss Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept 1996
 
 Militärversicherung
 
+Versicherten direkt in Anspruch genommen werden, wird von der Militärversicherung vergütet.30
 3 Der Aufwand für Abklärungsuntersuchungen sowie für prophylaktische Massnah-
 
 men während des Dienstes oder für medizinische Abklärungen zuhanden von Organen der sanitarischen Untersuchungskommissionen wird von der Militärversicherung vergütet.
-4 Solange ein Angehöriger der Armee, ein Zivilschutzdienstleistender oder ein Zi-
-
-vildienstleistender Anspruch auf Sold, auf Taschengeld oder auf Entschädigung
-nach dem Erwerbsersatzgesetz vom 25. September 195230 hat, ist der Anspruch auf
-Taggeld der Militärversicherung aufgeschoben.31 Die bei vorzeitiger Entlassung aus
+4 Solange ein Angehöriger der Armee, ein Zivilschutzdienstleistender oder ein
+Zivildienstleistender Anspruch auf Sold, auf Taschengeld oder auf Entschädigung
+nach dem Erwerbsersatzgesetz vom 25. September 195231 hat, ist der Anspruch auf
+Taggeld der Militärversicherung aufgeschoben.32 Die bei vorzeitiger Entlassung aus
 dem Dienst entgehende Entschädigung nach dem Bundesgesetz über die Erwerbsersatzordnung wird nicht vergütet.
+
 Art. 11
 
 Heil-, Kur- und Pflegeanstalten sowie Abklärungsstellen
@@ -422,27 +425,26 @@ Heil-, Kur- und Pflegeanstalten sowie Abklärungsstellen
 1 Als Heilanstalten nach Artikel 22 Absatz 3 des Gesetzes gelten inländische Anstal-
 
 ten oder deren Abteilungen, die der stationären oder teilstationären Behandlung von
-Gesundheitsschädigungen dienen, wenn sie unter dauernder ärztlicher Leitung stehen, über das erforderliche, fachgemäss ausgebildete Pflegepersonal und über zwekkentsprechende medizinische Einrichtungen verfügen.
-2 Als Kuranstalten gelten Institutionen, die stationär oder teilstationär der Nachbe-
+Gesundheitsschädigungen dienen, wenn sie unter dauernder ärztlicher Leitung stehen, über das erforderliche, fachgemäss ausgebildete Pflegepersonal und über
+zweckentsprechende medizinische Einrichtungen verfügen.
+2 Als Kuranstalten gelten Institutionen, die stationär oder teilstationär der Nach-
 
-handlung oder Rehabilitation dienen, unter ärztlicher Leitung stehen, über das erforderliche, fachgemäss ausgebildete Personal und über zweckentsprechende Einrichtungen verfügen.
-3 Als Pflegeanstalten gelten die nach den Absätzen 1 und 2 nicht erfassten öffentli-
+behandlung oder Rehabilitation dienen, unter ärztlicher Leitung stehen, über das
+erforderliche, fachgemäss ausgebildete Personal und über zweckentsprechende Einrichtungen verfügen.
+3 Als Pflegeanstalten gelten die nach den Absätzen 1 und 2 nicht erfassten öffent-
 
-chen oder anerkannten gemeinnützigen privaten Heime, die der Unterbringung,
+lichen oder anerkannten gemeinnützigen privaten Heime, die der Unterbringung,
 Pflege und Betreuung von Gebrechlichen und Betagten dienen.
 4 Als Abklärungsstellen gelten Institutionen wie jene der Invalidenversicherung und
-
 der obligatorischen Unfallversicherung, welche der Abklärung der für die Verbesserung oder Erhaltung der Erwerbsfähigkeit erforderlichen medizinischen und beruflichen Massnahmen dienen.
-Art. 1232
+
+Art. 1233
 
 Chiropraktoren, Chiropraktorinnen, Hebammen, medizinische
 Hilfspersonen und Laboratorien
 
 Chiropraktoren, Chiropraktorinnen, Hebammen sowie Personen, die auf ärztliche
 Anordnung hin Leistungen erbringen (medizinische Hilfspersonen), und Laboratorien, die nach den Artikeln 44, 45, 47–50, 53 und 54 der Verordnung vom 27. Juni
-199533 über die Krankenversicherung zur selbständigen Tätigkeit zugelassen sind,
-können auch für die Militärversicherung tätig sein. Das Eidgenössische Departement
-des Innern (Departement) kann weitere medizinische Hilfspersonen bezeichnen, die
 
 30
 31
@@ -451,17 +453,21 @@ des Innern (Departement) kann weitere medizinische Hilfspersonen bezeichnen, die
 
 6
 
+Fassung gemäss Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept 1996
+(SR 824.01).
 SR 834.1
 Fassung gemäss Anhang 3 Ziff. 8 der Zivildienstverordnung vom 11. Sept 1996
 (SR 824.01).
 Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung,
 in Kraft seit 1. Jan. 1996 (SR 832.102).
-SR 832.102
 
 833.11
 
 Verordnung
 
+199534 über die Krankenversicherung zur selbständigen Tätigkeit zugelassen sind,
+können auch für die Militärversicherung tätig sein. Das Eidgenössische Departement
+des Innern (Departement) kann weitere medizinische Hilfspersonen bezeichnen, die
 im Rahmen der kantonalen Bewilligung für die Militärversicherung tätig sein können.
 Art. 13
 
@@ -475,8 +481,9 @@ der Militärversicherung und den Ärzten, Zahnärzten, Chiropraktoren und medizi
 den Heil-, Kur- und Pflegeanstalten ist auch die zusätzliche Rechnungsstellung für
 die Behandlung von Versicherten zu regeln, die auf eigenen Wunsch oder auf
 Wunsch ihrer Angehörigen nicht in der allgemeinen Abteilung untergebracht werden.
-3 Die Frist zur Kündigung von Zusammenarbeits- und Tarifverträgen beträgt mindestens ein Jahr.
+3 Die Frist zur Kündigung von Zusammenarbeits- und Tarifverträgen beträgt min-
 
+destens ein Jahr.
 Art. 14
 
 Koordination der Tarife
@@ -485,7 +492,8 @@ Koordination der Tarife
 
 auch für andere Sozialversicherungszweige Anwendung finden können. Das Departement kann Richtlinien aufstellen.
 2 Die Militärversicherung vergütet Arzneimittel, pharmazeutische Spezialitäten und
-Laboranalysen nach den Listen, die aufgrund von Artikel 52 Absatz 1 des Bundesgesetzes über die Krankenversicherung34 aufgestellt sind.35
+
+Laboranalysen nach den Listen, die aufgrund von Artikel 52 Absatz 1 des Bundesgesetzes über die Krankenversicherung35 aufgestellt sind.36
 3 Das Departement kann für die Vergütung der zur Heilung dienlichen Mittel und
 
 Gegenstände einen Tarif aufstellen.
@@ -500,28 +508,31 @@ und bei der Invalidenrente
 1 Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des
 
 Gesetzes für die Ermittlung des Taggeldes und der Invalidenrente nach Artikel 40
-Absatz 3 des Gesetzes beträgt 125 634 Franken.36
-2 Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird
-
-nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 oder des Grades der Invalidität nach Artikel 40 Absatz 4 des Gesetzes.
+Absatz 3 des Gesetzes beträgt 130 534 Franken.37
 
 34
 35
 36
+37
 
+SR 832.102
 SR 832.10
 Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung,
 in Kraft seit 1. Jan. 1996 (SR 832.102).
-Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 8. Nov. 2000, in Kraft seit
-1. Jan. 2001 (SR 833.2).
+Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 23. Okt. 2002, in Kraft seit
+1. Jan. 2003 (SR 833.2).
 
 7
 
 833.11
 
-Art. 16
-
 Militärversicherung
+
+2 Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird
+
+nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität nach
+Artikel 16 ATSG.38
+Art. 16
 
 Versicherter Verdienst beim Taggeld
 
@@ -533,26 +544,24 @@ umgerechnet und durch 365 geteilt.
 
 der Arbeitnehmerbeiträge für die Sozialversicherungen. Die Arbeitgeberbeiträge
 werden nicht berücksichtigt.
-3 Bei Selbständigerwerbenden gilt als versicherter Verdienst das betriebliche Nettoeinkommen, das sich bei kaufmännischer Buchführung aus der Geschäftsbilanz und
+3 Bei Selbständigerwerbenden gilt als versicherter Verdienst das betriebliche Netto-
+
+einkommen, das sich bei kaufmännischer Buchführung aus der Geschäftsbilanz und
 in den übrigen Fällen aus dem Roheinkommen abzüglich der Gewinnungskosten
 und gegebenenfalls der Abschreibungen, Verluste und Rückstellungen ergibt. Ist das
 Nettoeinkommen, namentlich in der Aufbauphase eines Betriebs, unverhältnismässig gering, gilt als versicherter Verdienst der objektive Wert der vom Versicherten
 für den Betrieb erbrachten Arbeitsleistung.
-4 Regelmässige
-
-Nebenbezüge wie Vergütungen für Überzeit, Sonntags-, Nachtoder Schichtarbeit, Gefahrenzulagen, Ortszulagen, Familien- und Kinderzulagen
-werden berücksichtigt. Naturaleinkommen und Spesen werden nach den üblichen
-fiskalischen Ansätzen bewertet.
-
+4 Regelmässige Nebenbezüge wie Vergütungen für Überzeit, Sonntags-, Nacht- oder
+Schichtarbeit, Gefahrenzulagen, Ortszulagen, Familien- und Kinderzulagen werden
+berücksichtigt. Naturaleinkommen und Spesen werden nach den üblichen fiskalischen Ansätzen bewertet.
 5 Bei Hausfrauen, Hausmännern, Söhnen oder Töchtern, die im Haushalt oder im
 
 familieneigenen Betrieb ohne Normallohn mitarbeiten, gilt als versicherter Verdienst
 der Lohn, der einer fremden Arbeitskraft für die gleiche Tätigkeit in der betreffenden
 Familie bezahlt werden müsste.
-6 Bei selbständigen Landwirten wird der versicherte Verdienst in der Regel nach Er-
+6 Bei selbständigen Landwirten wird der versicherte Verdienst in der Regel nach
 
-fahrungswerten aufgrund der Nutzfläche sowie der Berg- und Tallage des Betriebes
-und des Viehbestandes festgesetzt.
+Erfahrungswerten aufgrund der Nutzfläche sowie der Berg- und Tallage des Betriebes und des Viehbestandes festgesetzt.
 Art. 17
 
 Versicherter Jahresverdienst bei der Invalidenrente
@@ -560,10 +569,23 @@ Versicherter Jahresverdienst bei der Invalidenrente
 Für die Ermittlung des mutmasslich entgehenden Jahresverdienstes für die Bestimmung der Invalidenrente gelten sinngemäss die Bestimmungen von Artikel 16.
 Art. 18
 
-Taggeldberechtigung an Sonn- und Feiertagen sowie während der
-Ferien
+Taggeldberechtigung an Sonn- und Feiertagen sowie während
+der Ferien
 
-Das Taggeld wird für alle Tage des Jahres, einschliesslich Sonn- und Feiertage sowie Ferientage, ausgerichtet, solange die Arbeitsunfähigkeit ausgewiesen ist.
+Das Taggeld wird für alle Tage des Jahres, einschliesslich Sonn- und Feiertage
+sowie Ferientage, ausgerichtet, solange die Arbeitsunfähigkeit ausgewiesen ist.
+
+38
+
+8
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+
+833.11
+
+Verordnung
+
 Art. 19
 
 Beiträge an Sozialversicherungen bei Unselbständigerwerbenden
@@ -572,65 +594,52 @@ Beiträge an Sozialversicherungen bei Unselbständigerwerbenden
 
 dem Lohn, so hat er darüber wie für einen Bestandteil des massgebenden Lohnes im
 Sinne der AHV mit seiner Ausgleichskasse abzurechnen. Die Militärversicherung
-vergütet dem Arbeitgeber zusammen mit dem Taggeld die darauf entfallenden Arbeitgeberbeiträge für die AHV, die Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung.
-
-8
-
-833.11
-
-Verordnung
-
+vergütet dem Arbeitgeber zusammen mit dem Taggeld die darauf entfallenden
+Arbeitgeberbeiträge für die AHV, die Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung.
 2 Vom Taggeld, welches die Militärversicherung ausnahmsweise einem Versicherten
 direkt auszahlt, zieht sie die Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung ab und übernimmt die Arbeitgeberbeiträge. Sie entrichtet die Beiträge der Eidgenössischen Ausgleichskasse und rechnet mit ihr darüber ab.
-3 Die Bestimmungen von Artikel 6quater und Artikel 8bis der Verordnung vom
-31. Oktober 194737 über die Alters- und Hinterlassenenversicherung (AHVV) betreffend Beiträge der erwerbstätigen Versicherten nach dem 63. beziehungsweise
-65. Altersjahr und geringfügige Entgelte aus Nebenerwerb sind nicht anwendbar.38
+3 Die
+
+Bestimmungen von Artikel 6quater und Artikel 8bis der Verordnung vom
+31. Oktober 194739 über die Alters- und Hinterlassenenversicherung (AHVV)
+betreffend Beiträge der erwerbstätigen Versicherten nach dem 63. beziehungsweise
+65. Altersjahr und geringfügige Entgelte aus Nebenerwerb sind nicht anwendbar.40
 
 Art. 20
 
 Beiträge an Sozialversicherungen bei Selbständigerwerbenden
 und Nichterwerbstätigen
 
-1 Vom Taggeld, welches die Militärversicherung einem Selbständigerwerbenden
+1 Vom
+
+Taggeld, welches die Militärversicherung einem Selbständigerwerbenden
 oder einem Nichterwerbstätigen ausrichtet, zieht sie die Beiträge für die AHV, die
 Invalidenversicherung und die Erwerbsersatzordnung zum gleichen Ansatz wie für
 einen Arbeitnehmer ab und übernimmt die Arbeitgeberbeiträge. Sie entrichtet diese
 Beiträge der Eidgenössischen Ausgleichskasse und rechnet mit ihr darüber ab.
-2 Die Bestimmungen von Artikel 6quater und Artikel 19 AHVV39 betreffend Beiträge
+2 Die Bestimmungen von Artikel 6quater und Artikel 19 AHVV41 betreffend Beiträge
 der erwerbstätigen Versicherten nach dem 63. beziehungsweise 65. Altersjahr und
-geringfügige Entgelte aus Nebenerwerb sind nicht anwendbar.40
+geringfügige Entgelte aus Nebenerwerb sind nicht anwendbar.42
 
 Art. 21
 
 Abzüge bei Unterkunft und Verpflegung auf Kosten der
 Militärversicherung
 
-1 Der Abzug bei vorübergehender Unterbringung in einer Heilanstalt, in einer Ab-
+1 Der
 
-klärungsstelle oder Eingliederungsstätte beträgt pro Aufenthaltstag (ohne Eintrittsund Austrittstag):
+Abzug bei vorübergehender Unterbringung in einer Heilanstalt, in einer
+Abklärungsstelle oder Eingliederungsstätte beträgt pro Aufenthaltstag (ohne Eintritts- und Austrittstag):
 a.
+
+39
+40
+41
+42
 
 20 Prozent des Taggeldes oder der ungekürzten Invalidenrente, höchstens
 aber 20 Franken bei Alleinstehenden ohne Unterhalts- oder Unterstützungspflichten;
 
-b.
-
-10 Prozent des Taggeldes oder der ungekürzten Invalidenrente, höchstens
-aber 10 Franken bei Verheirateten und bei unterhalts- oder unterstützungspflichtigen Alleinstehenden.
-
-2 Der Abzug bei dauernder Unterbringung in einer Heilanstalt, einer psychiatrischen
-
-Klinik, einem Alters- und Pflegeheim oder einer ähnlichen Institution beträgt pro
-Aufenthaltstag:
-a.
-
-37
-38
-39
-40
-
-40 Prozent des Taggeldes oder der ungekürzten Invalidenrente, höchstens
-aber 40 Franken bei Alleinstehenden ohne Unterhalts- oder Unterstützungspflichten;
 SR 831.101
 Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2637).
@@ -645,6 +654,20 @@ Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
 b.
 
 Militärversicherung
+
+10 Prozent des Taggeldes oder der ungekürzten Invalidenrente, höchstens
+aber 10 Franken bei Verheirateten und bei unterhalts- oder unterstützungspflichtigen Alleinstehenden.
+
+2 Der Abzug bei dauernder Unterbringung in einer Heilanstalt, einer psychiatrischen
+Klinik, einem Alters- und Pflegeheim oder einer ähnlichen Institution beträgt pro
+Aufenthaltstag:
+
+a.
+
+40 Prozent des Taggeldes oder der ungekürzten Invalidenrente, höchstens
+aber 40 Franken bei Alleinstehenden ohne Unterhalts- oder Unterstützungspflichten;
+
+b.
 
 30 Prozent des Taggeldes oder der ungekürzten Invalidenrente, höchstens
 aber 30 Franken bei Verheirateten und bei unterhalts- oder unterstützungspflichtigen Alleinstehenden.
@@ -661,13 +684,12 @@ Art. 23
 
 Renten auf bestimmte oder unbestimmte Zeit
 
-1 Invalidenrenten werden auf bestimmte Zeit festgesetzt, wenn das Ausmass der In-
+1 Invalidenrenten werden auf bestimmte Zeit festgesetzt, wenn das Ausmass der
 
-validität wegen nicht stabiler Gesundheitsschäden oder Erwerbsverhältnisse nicht
+Invalidität wegen nicht stabiler Gesundheitsschäden oder Erwerbsverhältnisse nicht
 zuverlässig für dauernd abgeschätzt werden kann.
-2 Liegt
+2 Liegt der Rentenbeginn nach Erreichen des AHV-Rentenalters, ist die Zusprechung einer Rente auf unbestimmte Zeit ausgeschlossen.
 
-der Rentenbeginn nach Erreichen des AHV-Rentenalters, ist die Zusprechung einer Rente auf unbestimmte Zeit ausgeschlossen.
 Art. 24
 
 Anpassung der Renten an die Lohn- und Preisentwicklung
@@ -675,7 +697,7 @@ Anpassung der Renten an die Lohn- und Preisentwicklung
 1 Für die Anpassung der Renten an die Lohn- und Preisentwicklung im Sinne von
 
 Artikel 43 des Gesetzes ist das Jahr massgebend, in dem die Renten mit Verfügung
-nach Artikel 98 des Gesetzes letztmals zugesprochen wurden (Spruchjahr).
+nach Artikel 49 ATSG letztmals zugesprochen wurden (Spruchjahr).43
 2 Bei der Rentenanpassung werden die unterschiedlichen prozentualen Auswirkun-
 
 gen der Entwicklung des Nominallohnindexes bzw. des Landesindexes der Konsumentenpreise für die Rentner je nach Spruchjahr berücksichtigt.
@@ -683,30 +705,36 @@ gen der Entwicklung des Nominallohnindexes bzw. des Landesindexes der Konsumente
 
 sicherten Jahresverdienstes berechnet worden sind, ist die Anpassung auf dem Verdienst vorzunehmen, der ohne Berücksichtigung des Höchstverdienstes massgebend
 wäre.
-4 Auf bestimmte Zeit festgesetzte Renten werden nicht angepasst.
-5 Alle nicht anpassungsberechtigten und bisher auf dem Höchstbetrag des versicher-
 
-ten Jahresverdienstes berechneten Renten werden neu auf dem Jahresverdienst berechnet, der ihnen bei der Festsetzung ohne die Berücksichtigung des Höchstverdienstes hätte zugrunde gelegt werden müssen.
-6 Bei allen Renten ist höchstens der neue Höchstbetrag des versicherten Jahresver-
-
-dienstes zu berücksichtigen.
-7 Die Mitteilung der Rentenanpassung erfolgt im formlosen Verfahren nach Arti-
-
-kel 96 des Gesetzes. Auf Verlangen des Versicherten erfolgt die Mitteilung im Verfahren nach den Artikeln 97–99 des Gesetzes.
+43
 
 10
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
 
 833.11
 
 Verordnung
 
+4 Auf bestimmte Zeit festgesetzte Renten werden nicht angepasst.
+5 Alle nicht anpassungsberechtigten und bisher auf dem Höchstbetrag des versicher-
+
+ten Jahresverdienstes berechneten Renten werden neu auf dem Jahresverdienst
+berechnet, der ihnen bei der Festsetzung ohne die Berücksichtigung des Höchstverdienstes hätte zugrunde gelegt werden müssen.
+6 Bei allen Renten ist höchstens der neue Höchstbetrag des versicherten Jahresver-
+
+dienstes zu berücksichtigen.
+7 Die Mitteilung der Rentenanpassung erfolgt im formlosen Verfahren nach Arti-
+
+kel 51 ATSG.44
 Art. 25
 
 Festsetzung der Integritätsschadenrenten
 
-1 Eine
+1 Eine erhebliche Beeinträchtigung der
 
-erhebliche Beeinträchtigung der körperlichen oder geistigen Integrität im
+körperlichen oder geistigen Integrität im
 Sinne von Artikel 48 Absatz 1 des Gesetzes liegt vor, wenn sie mindestens einem
 Zwanzigstel des vollständigen Verlustes einer Lebensfunktion wie des Gehörs oder
 des Sehvermögens entspricht.
@@ -724,7 +752,7 @@ Art. 26
 
 Jahresrentenansatz und Rentenbetreffnis
 
-1 Der Jahresrentenansatz für die Integritätsschadenrenten beträgt 31 586 Franken.41
+1 Der Jahresrentenansatz für die Integritätsschadenrenten beträgt 31 871 Franken.45
 
 Die Jahresrente ergibt sich aus dem Jahresrentenansatz, dem ermittelten Prozentsatz
 des Integritätsschadens und dem Prozentsatz der Bundeshaftung.
@@ -738,52 +766,48 @@ Auskauf der Integritätsschadenrente
 
 Der Barwert der Rente wird auf der Basis des Jahresrentenansatzes berechnet, der
 beim Erlass der Auskaufsverfügung gilt. Wird eine Rente rückwirkend zugesprochen, so sind die monatlichen Rentenbetreffnisse bis zu diesem Zeitpunkt nachzuzahlen.
+44
+45
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 23. Okt. 2002, in Kraft seit
+1. Jan. 2003 (SR 833.2).
+
+11
+
+833.11
+
 Art. 28
+
+Militärversicherung
 
 Medizinische Untersuchung vor der Aushebung
 
 1 Die zuständigen Militärorgane machen die Stellungspflichtigen bei der Vororien-
 
 tierung oder am Orientierungstag darauf aufmerksam, dass sie sich im Sinne von
-Artikel 63 des Gesetzes vor den Rekrutierungstagen zu Lasten der Militärversicherung medizinisch untersuchen lassen können.42
-2
+Artikel 63 des Gesetzes vor den Rekrutierungstagen zu Lasten der Militärversicherung medizinisch untersuchen lassen können.46
+2 Wer eine solche Untersuchung wünscht, muss bei der Untergruppe Sanität ein
 
-Wer eine solche Untersuchung wünscht, muss bei der Untergruppe Sanität ein
-schriftliches Gesuch einreichen.43
+schriftliches Gesuch einreichen.47
+3 Die
 
-41
-42
-43
-
-Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 8. Nov. 2000, in Kraft seit
-1. Jan. 2001 (SR 833.2).
-Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 (AS 2002 723).
-Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2751).
-
-11
-
-833.11
-
-Militärversicherung
-
-3
-
-Die Untergruppe Sanität entscheidet über das Gesuch und bestimmt Art und Umfang der medizinischen Untersuchung.44
+Untergruppe Sanität entscheidet über das Gesuch und bestimmt Art und
+Umfang der medizinischen Untersuchung.48
 
 3. Abschnitt: Verhältnis zu Dritten
-Art. 29
+Art. 2949
 
-Mehrkosten und Einkommenseinbussen von Angehörigen
+Koordination im Allgemeinen
 
-1 Die Kürzung wegen Überentschädigung nach Artikel 72 Absatz 3 des Gesetzes ist
+1 Bei der Berechnung der Überentschädigung nach Artikel 69 ATSG sind die durch
 
-um die durch den Versicherungsfall verursachten behandlungs- oder betreuungsbedingten Mehrkosten des Versicherten und um die Einkommenseinbussen von Angehörigen zu reduzieren, sofern diese Kosten und Einbussen nicht durch andere Militärversicherungsleistungen gedeckt werden.
-2 Die Militärversicherung berücksichtigt den geltend gemachten zusätzlichen Scha-
+den Versicherungsfall verursachten Mehrkosten und allfälligen Einkommenseinbussen von Angehörigen des Versicherten so weit zu berücksichtigen, als die Kosten
+und Einbussen nicht durch andere Militärversicherungsleistungen gedeckt werden.
+2 Die Militärversicherung kann das Mass ihrer Leistungen von der Anmeldung des
 
-den nach Absatz 1 je nach den Umständen durch einen Abzug vom ordentlichen
-Kürzungsbetreffnis oder durch direkte Abgeltung des Zusatzschadens bis zur Höhe
-des ordentlichen Kürzungsbetreffnisses eines Jahres.
+Falles bei anderen Sozialversicherungen abhängig machen.
 Art. 30
 
 Anpassung der Kürzungsberechnung
@@ -791,18 +815,39 @@ Anpassung der Kürzungsberechnung
 Ändert sich die Zusammensetzung der zusammenfallenden Leistungen durch eine
 Revision der Rente der Invalidenversicherung oder der Alters- und Hinterlassenenversicherung sowie durch die Gewährung oder den Wegfall von Zusatzrenten oder
 ändern sich die tatsächlichen Grundlagen der Überentschädigungsverfügung, so ist
-die Kürzungsberechnung als Grundlage für die Ausrichtung von Taggeldern oder einer Rente anzupassen.
+die Kürzungsberechnung als Grundlage für die Ausrichtung von Taggeldern oder
+einer Rente anzupassen.
 Art. 31
 
 Koordination mit der Unfallversicherung
 
-1 Unmittelbar leistungspflichtig nach Artikel 76 Absatz 1 des Gesetzes ist der Versi-
+1 Unmittelbar leistungspflichtig nach Artikel 76 Absatz 1 des Gesetzes ist der Ver-
 
-cherer, der für die aktuelle Verschlimmerung der Gesundheitsschädigung Leistungen
-zu erbringen hat.
+sicherer, der für die aktuelle Verschlimmerung der Gesundheitsschädigung Leistungen zu erbringen hat.
 2 Solange der Versicherer für die aktuelle Verschlimmerung der Gesundheitsschädi-
 
-gung leistungspflichtig ist, erbringt er auch die Leistungen für Spätfolgen und Rückfälle aus einem früheren Unfall. Nachher werden die Leistungen von jenem Versicherer erbracht, der für den früheren Unfall leistungspflichtig war.
+gung leistungspflichtig ist, erbringt er auch die Leistungen für Spätfolgen und Rück-
+
+46
+47
+48
+49
+
+12
+
+Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 (AS 2002 723).
+Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2751).
+Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2751).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+
+833.11
+
+Verordnung
+
+fälle aus einem früheren Unfall. Nachher werden die Leistungen von jenem Versicherer erbracht, der für den früheren Unfall leistungspflichtig war.
 3 Verunfallt ein aus einem früheren Unfall Rentenberechtigter erneut und führt der
 
 neue Unfall zu einer Änderung des Invaliditätsgrades, so muss der für den ersten
@@ -811,17 +856,6 @@ zweite Versicherer muss eine Rente entrichten, die der Differenz zwischen der
 Gesamtinvalidität und der vor dem zweiten Unfall bestehenden Invalidität entspricht. Richtet die Militärversicherung nach Artikel 4 Absatz 3 des Gesetzes die
 volle Rente für die Schädigung des zweiten paarigen Organes aus, so überweist ihr
 der Unfallversicherer, der für die zweite Schädigung eine Rente zu erbringen hätte,
-44
-
-12
-
-Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2751).
-
-833.11
-
-Verordnung
-
 den Barwert dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.
 4 Steht ein Unfall im Zusammenhang mit einer vorbestandenen Gesundheitsschädi-
 
@@ -831,20 +865,19 @@ ereignete, nur für die Folgen dieses Unfalles leistungspflichtig.
 
 die Militärversicherung, so meldet der Unfallversicherer seine Rente oder Komplementärrente der Militärversicherung. Beide Versicherer berechnen ihre Rente nach
 den für sie geltenden gesetzlichen Bestimmungen.
-6 Die gegenseitige Rechtshilfe, die Rückerstattung von zu Unrecht erbrachten Lei-
+6 ... 50
 
-stungen sowie das Meldewesen und die gegenseitige Information zwischen Unfallversicherung und Militärversicherung werden durch das Departement geregelt.
-Art. 32
+Art. 3251
 
-Anrechnung von Leistungen der AHV, der IV oder der UV
+Anrechnung von Leistungen der AHV, IV oder UV
 
 1 Treffen Leistungen der Militärversicherung mit solchen der Alters- und Hinterlas-
 
-senenversicherung, der Invalidenversicherung oder der Unfallversicherung zusammen, so werden unter Vorbehalt der Absätze 2 und 3 voll angerechnet:
+senenversicherung, der Invalidenversicherung oder der Unfallversicherung zusammen, so werden angerechnet:
 a.
 
 die mit den Renten der Militärversicherung zusammenfallenden Renten der
-Alters- und Hinterlassenenversicherung und der Invalidenversicherung (einschliesslich Zusatzrenten) und der Unfallversicherung; die Renten der Witwe oder Witwers und der Waisen werden zusammengerechnet;
+Alters- und Hinterlassenenversicherung, der Invalidenversicherung (einschliesslich Zusatzrenten) und der Unfallversicherung; die Renten der Witwe oder des Witwers und der Waisen werden zusammengerechnet;
 
 b.
 
@@ -855,20 +888,42 @@ c.
 Erwerbseinkünfte, die der teilweise erwerbsfähige Bezüger einer Rente der
 Militärversicherung und der Invalidenversicherung oder der Unfallversicherung erzielt oder zumutbarerweise noch erzielen könnte.
 
-2 ...45
-3 Hilflosenzuschüsse und -entschädigungen werden nicht angerechnet.
+2 Bei der Kürzungsberechnung ist auf den Jahresverdienst abzustellen, welcher der
 
-4. Abschnitt: Verwaltungsverfahren und Rechtspflege
+Rente der Militärversicherung zugrunde liegt oder bei Nichtberücksichtigung des
+nach Artikel 28 Absatz 4 des Gesetzes höchstanrechenbaren Jahresverdienstes
+zugrunde zu legen wäre. Diese Kürzungsgrenze folgt den Anpassungen nach Artikel 43 Absatz 3 des Gesetzes und ist nicht selbstständig revidierbar.
+3 Die Kürzungsbestimmungen für die Renten gelten sinngemäss auch für das Tag-
+
+geld.
+50
+51
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3937).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+
+13
+
+833.11
+
+Militärversicherung
+
+4. Abschnitt: Verwaltungsverfahren52
+Art. 32a53
+
+Vorbescheid
+
+Die Militärversicherung kann dem Gesuchsteller das Ergebnis der Abklärung vor
+Eröffnung des Entscheides schriftlich mitteilen und eine Frist ansetzen, innert derer
+er sich dazu äussern, Akteneinsicht verlangen oder ergänzende Abklärungen beantragen kann.
 Art. 33
 
 Unentgeltlicher Rechtsbeistand im Verwaltungsverfahren
 
-1 Anspruch auf unentgeltlichen Rechtsbeistand besteht im Verwaltungsverfahren ab
+1 Der Anspruch auf unentgeltlichen Rechtsbeistand besteht, wenn folgende Voraus-
 
-Zustellung des Vorbescheids, wenn folgende Voraussetzungen erfüllt sind:
-
-45
-
+setzungen erfüllt sind:54
 a.
 
 der Gesuchsteller muss bedürftig und rechtsunkundig sein,
@@ -882,14 +937,8 @@ c.
 der Versicherungsfall muss für den Gesuchsteller von erheblicher Tragweite
 sein und schwierige rechtliche oder tatsächliche Fragen betreffen.
 
-Aufgehoben durch Ziff. I der V vom 18. Sept. 2000 (AS 2000 2637).
-
-13
-
-833.11
-
-Militärversicherung
-
+1bis Wenn die Militärversicherung einen Vorbescheid nach Artikel 32a erlässt,
+besteht der Anspruch auf unentgeltlichen Rechtsbeistand ab Zustellung des Vorbescheids.55
 2 Die Militärversicherung entscheidet über Gesuche um unentgeltlichen Rechtsbei-
 
 stand durch Zwischenverfügung.
@@ -897,19 +946,36 @@ stand durch Zwischenverfügung.
 
 len. Macht er davon keinen Gebrauch, überträgt die Militärversicherung das Mandat
 einem Anwalt ihrer Wahl.
-4 Eine
+4 Eine Rückforderung der
 
-Rückforderung der Kosten eines rechtmässig anbegehrten unentgeltlichen
+Kosten eines rechtmässig anbegehrten unentgeltlichen
 Rechtsbeistandes beim Versicherten ist ausgeschlossen.
-Art. 3446
+Art. 3456
 
-Einsprachen
+52
+53
+54
+55
+56
 
-Einsprachen nach Artikel 99 des Gesetzes können schriftlich oder bei persönlicher
-Vorsprache mündlich erhoben werden. Sie sind zu begründen. Die Militärversicherung hält mündliche Einsprachen in einem Protokoll fest, das vom Einsprecher zu
-unterzeichnen ist.
+14
 
-4a. Abschnitt:47 Datenbekanntgabe
+Ursprünglich vor Art. 33. Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit
+1. Jan. 2003 (AS 2002 3937).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3937).
+Ursprünglich Art. 35. Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002
+3937).
+
+833.11
+
+Verordnung
+
+4a. Abschnitt:57 Datenbekanntgabe
 Art. 34a
 
 Kosten der Bekanntgabe und Publikation von Daten
@@ -918,7 +984,7 @@ Kosten der Bekanntgabe und Publikation von Daten
 
 wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder
 besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-Artikeln 14 und 16 der Verordnung vom 10. September 196948 über Kosten und
+Artikeln 14 und 16 der Verordnung vom 10. September 196958 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 95a Absatz 4 des Gesetzes wird eine kostendek-
 
@@ -931,112 +997,103 @@ Art. 34b
 Streitigkeiten
 
 Bei Streitigkeiten betreffend die Datenbekanntgabe entscheidet die Militärversicherung mit Zwischenverfügung.
-Art. 3549
+Art. 3559
 
-46
-47
-48
-49
-
-14
-
-Ursprünglich Art. 35.
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2919).
-SR 172.041.0
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2919).
-
-833.11
-
-Verordnung
-
-5. Abschnitt:50
+5. Abschnitt:60
 Aufgaben und Organisation des Bundesamtes für Militärversicherung
 Art. 35a
 
 Aufgaben
 
-1 Das Bundesamt für Militärversicherung (Bundesamt) führt die Militärversicherung.
-2
+1 Das Bundesamt für
 
-Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilpersonen, für die der Bund nach dem Militärgesetz51 haftet, klärt es für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt
-ab und nimmt gegebenenfalls die medizinische Beurteilung vor. Die Verfahrensvorschriften des Militärversicherungsrechts sind anwendbar.52
+Militärversicherung (Bundesamt) führt die Militärversiche-
 
+rung.
+2 Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilperso-
+
+nen, für die der Bund nach dem Militärgesetz61 haftet, klärt es für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt
+ab und nimmt gegebenenfalls die medizinische Beurteilung vor. Die Verfahrensvorschriften des Militärversicherungsrechts sind anwendbar.62
 3 Das Bundesamt führt in Novaggio ein Spital für Patienten der Militärversicherung
 
 und für Zivilpatienten zur Abklärung, Behandlung und Rehabilitation.
 4 Das Spital erbringt zudem Dienstleistungen aus seinem Aufgabenbereich für die
 
 Armee.
-Art. 35b
+57
+58
+59
+60
+61
+62
 
-Organisation
-
-1
-
-Das Bundesamt ist dezentral organisiert und führt Verwaltungseinheiten in Bern,
-Genf, St. Gallen und Bellinzona sowie die Eidgenössische Rehabilitationsklinik Novaggio.53
-
-2 Es regelt die interne Organisation seiner Verwaltungseinheiten und legt fest, wel-
-
-che Kompetenzen ihnen im Verwaltungsverfahren und im Verwaltungsgerichtsverfahren nach den Artikeln 85–107 des Gesetzes übertragen werden.
-
-6. Abschnitt:54 Schlussbestimmungen
-Art. 36
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 20. März 196455 über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 196856 betreffend die Unterstellung von Zivilpersonen
-unter die Militärversicherung werden aufgehoben.
-
-50
-51
-52
-53
-54
-55
-56
-
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2919).
+SR 172.041.0
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2919).
 Eingefügt durch Ziff. I der V vom 6. Juni 1994 (AS 1994 1400).
 SR 510.10
 Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2751).
-Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2751).
-Ursprünglich 5. Abschn.
-[AS 1964 265, 1971 994, 1983 1826, 1992 2100]
-[AS 1968 606, 1979 14]
 
 15
 
 833.11
 
-Art. 37
+Art. 35b
 
 Militärversicherung
 
+Organisation
+
+1 Das Bundesamt ist dezentral organisiert und führt Verwaltungseinheiten in Bern,
+
+Genf, St. Gallen und Bellinzona sowie die Eidgenössische Rehabilitationsklinik
+Novaggio.63
+2 ... 64
+
+6. Abschnitt:65 Schlussbestimmungen
+Art. 36
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 20. März 196466 über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 196867 betreffend die Unterstellung von Zivilpersonen
+unter die Militärversicherung werden aufgehoben.
+Art. 37
+
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 28. Oktober 199257 über die Anpassung der Leistungen der
+1. Die Verordnung vom 28. Oktober 199268 über die Anpassung der Leistungen der
 Militärversicherung an die Lohn- und Preisentwicklung wird wie folgt geändert:
 Art. 5 und 7
 Aufgehoben
-2. Die Verordnung vom 22. Februar 198958 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird wie folgt geändert:
+2. Die Verordnung vom 22. Februar 198969 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird wie folgt geändert:
 Art. 8 Abs. 1 und 3
 ...
-Art. 3859
+Art. 3870
 Art. 39
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-57
-58
-59
+63
+64
+65
+66
+67
+68
+69
+70
 
 16
 
+Fassung gemäss Ziff. I der V vom 19. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2751).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3937).
+Ursprünglich 5. Abschn.
+[AS 1964 265, 1971 994, 1983 1826, 1992 2100]
+[AS 1968 606, 1979 14]
 [AS 1992 2101. AS 1994 2485 Art. 6]
 [AS 1989 350. AS 1996 1343 Art. 25 Bst. a]
 Aufgehoben durch Ziff. I der V vom 19. Nov. 1997 (AS 1997 2751).
