@@ -4,15 +4,15 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Ordinanza dell'8 dicembre 1997 che istituisce misure nei confronti della Sierra Leone"
 lang: "it"
-version: "2004-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20040407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20040407-it-pdf-a.pdf"
+version: "2004-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20041115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20041115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209
 Ordinanza
 che istituisce misure nei confronti della Sierra Leone
-dell’8 dicembre 1997 (Stato 6 aprile 2004)
+dell’8 dicembre 1997 (Stato 9 novembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione
@@ -104,7 +104,7 @@ all’articolo 9 della legge sugli embarghi.12
 sono perseguite e giudicate dal Seco; esso può ordinare sequestri o confische.
 3 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-Art. 5–713
+Art. 5 a 713
 Art. 7a14
 
 7
@@ -186,8 +186,8 @@ Misure nei confronti della Sierra Leone
 Allegato 218
 (art. 3 cpv. 1)
 
-Elenco delle persone interessate dal divieto di entrata
-e transito in Svizzera
+Elenco delle persone interessate dal divieto di entrata e transito
+in Svizzera
 The Supreme Council of the Armed Forces Revolutionary Council
 Name
 
@@ -202,46 +202,48 @@ BRIMA, Alex Tamba/Staff Sergeant
 
 Arrested
 
-CATER-TARAWALLIE, J.B./Major
 COLLINS, Eldred/Lieutenant
-
-Principal Liaison Officer II, Works and
-Labour, Sierra Tel, Customs and Excise,
-SALPOST
-Secretary of State, Works, Energy &
-Power (RUF, Liberian)
-
 CONTEH, Franklyn/Warrant Officer II
 KABIA, Moses/Staff Sergeant
-Chief Security Officer
 KALLAY, K./Sergeant
 KALLON, David G./Mr.
 KALLON, Morris/Major
-KAMARA, Brima Bazzy/Staff Sergeant, Principal Liaison Officer III, Agriculture
+KAMARA, Brima Bazzy/Staff Sergeant,
 aka Ibraham Bazzy
-Forestry and Fisheries, Energy and
-Power, Lotto and Income Tax
 KAMARA, Mohamed Saidu/Mr.
 KARGBO, Samuel/Warrant Officer II
 KHANU, S.B./Sergeant
 KOROMA, Johnny Paul/Major
-Chairman of the Supreme Council of the
-Armed Forces Revolutionary Council
-(AFRC), Head of State & Commander-inChief
+
 KURRARY-BANGURA, Bai Hinga/Mr.
 LAMIN, Michael S./Colonel
-Member of the People’s Army Leadership
 MASSAQUOI, Gibril/Colonel
-Arrested
 MUNU, Abdulai Michael/Mr.
-SANKOH, Haroun S./Mr.
 SESAY, Abdul M./Lance Corporal
 SESAY, Ibrahim D./Lance Corporal
 SESAY, Issa H./Colonel
+
 18
 
+Principal Liaison Officer II, Works and
+Labour, Sierra Tel, Customs and Excise,
+SALPOST
+Secretary of State, Works, Energy & Power
+(RUF, Liberian)
+Chief Security Officer
+
+Principal Liaison Officer III, Agriculture
+Forestry and Fisheries, Energy and Power,
+Lotto and Income Tax
+
+Chairman of the Supreme Council of the
+Armed Forces Revolutionary Council
+(AFRC), Head of State & Commander-inChief
+Member of the People’s Army Leadership
+Arrested
+
 Introdotto dal n. II dell’O del 15 ott. 2003 (RU 2003 3767). Nuovo testo giusta il n. I
-dell'O del DFF del 31 mar. 2004 (RU 2004 1785).
+dell’O del DFE del 29 ott. 2004 (RU 2004 4555).
 
 5
 
@@ -256,65 +258,24 @@ Commercio con l’estero
 
 Title
 
-Secretary of State, Trade, Industry and
-State Enterprises
+Secretary of State, Trade, Industry and State
+Enterprises
 
 Secretaries of State
 Name
 
 Title
 
-BANGALI, Joe Amara/Mr.
-BANGURA, Alimamy Pallo/Mr.
-
-Secretary of State, Finance
-Secretary of State, Foreign Affairs &
-International Cooperation
-Secretary of State, Religious Affairs
-Secretary of State, Information, Tourism
-and Cultural Affairs
-Secretary of State, Development & Economic Planning
-Secretary of State, Northern Region
-Secretary of State, Education
-
 BANGURA, David/Reverend
 BANGURA, Kandeh S./Mr.
-BRANDON, Victor O.F./Mr.
-GOTTOR, Fatoma Sanoh/Major
-KAIGBANGA, Sahr Kondewa/Mr.,
-Aka J. K. Kaibanga
-KAMARA, Augustine F./Major
-KAMARA, Karefa I.S./Colonel
-LEIGH, Baila/Dr.
-MANLEY-SPAINE, Ajibola E./Mr.
 
-Secretary of State, Southern Region
-Secretary of State, Internal Affairs
-Secretary of State, Health and Sanitation
-Attorney General & Secretary of State,
-Judicial Matters
-MANSARAY, A.Y.K./Captain
+Secretary of State, Religious Affairs
+Secretary of State, Information, Tourism and
+Cultural Affairs
 Secretary of State, Eastern Region
-OSHO-WILLIAMS, Cecil Akindele/Mr. Secretary of State, Transport & Communications
-SESAY, UmaruDin/Mr.
-Secretary of State, Recreational Sports
-THOMAS, Paul/Captain
 Secretary of State, Marine Resources
 
-Others
-Name
-
-Title
-
-KAMARA, Allieu Badara/Mr.
-
-Under-Secretary of State, Information &
-Spokesman
-Under-Secretary of State, Foreign Affairs
-& International Cooperation
-Acting Director of Information
-
-TURAY, Gabriel/Major
-MILTON, John E./Major
+MANSARAY, A.Y.K./Captain
+THOMAS, Paul/Captain
 
 6
