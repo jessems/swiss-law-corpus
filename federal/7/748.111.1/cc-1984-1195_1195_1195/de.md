@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1195_1195_1195"
 title: "Verordnung vom 17. Oktober 1984 über die Wahrung der Lufthoheit (VWL)"
 short: "VWL"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1195_1195_1195/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1195_1195_1195-20010101-de-pdf-a.pdf"
+version: "2003-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1195_1195_1195/20030120/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1195_1195_1195-20030120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.111.1
 
 (VWL)1
-vom 17. Oktober 1984 (Stand am 6. März 2001)
+vom 17. Oktober 1984 (Stand am 4. Februar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 102 Ziffern 8–10 der Bundesverfassung2,
@@ -41,9 +41,7 @@ tion legt im Einvernehmen mit dem Eidgenössischen Departement für Verteidigung
 Bevölkerungsschutz und Sport fest, wie der Luftraum zu überwachen ist und welche
 Massnahmen zur Wahrung der Lufthoheit und gegen schwerwiegende Verletzungen
 der Luftverkehrsregeln zu treffen sind.
-2 Sie übertragen diese Aufgaben dem Bundesamt für Zivilluftfahrt und dem Kom-
-
-mando der Luftwaffe.
+2 Sie übertragen diese Aufgaben dem Bundesamt für Zivilluftfahrt und dem Kommando der Luftwaffe.
 
 AS 1984 1195
 1
@@ -85,11 +83,9 @@ Art. 3a7
 
 Ausländische Militär- und andere Staatsluftfahrzeuge
 
-1 Bei
+1 Bei nicht eingeschränktem Luftverkehr dürfen ausländische Militär- und andere
 
-nicht eingeschränktem Luftverkehr dürfen ausländische Militär- und andere
 ausländische Staatsluftfahrzeuge nur mit einer Bewilligung schweizerisches Hoheitsgebiet überfliegen oder auf schweizerischen Flugplätzen landen.
-
 2 Die Bewilligung wird vom Bundesamt für Zivilluftfahrt erteilt. Für einzelne Kate-
 
 gorien von Luftfahrzeugen erfolgt die Bewilligung in Absprache mit der Direktion
@@ -124,8 +120,8 @@ Einschränkungen
 2
 
 Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
-Eingefügt durch Ziff. I der V vom 12. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997
-814).
+Eingefügt durch Ziff. I der V vom 12. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 814).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
 
 Wahrung der Lufthoheit
@@ -153,7 +149,7 @@ Bewilligungsverfahren
 
 1 Ein Gesuch um Bewilligung (Art. 5 Abs. 2) ist dem Bundesamt für Zivilluftfahrt
 
-einzureichen. Dieses orientiert unverzüglich das Kommando der Luftwaffe.12
+einzureichen. Dieses orientiert unverzüglich das Kommando der Luftwaffe. Vorbehalten bleibt Absatz 5.12
 2 Für einen Durchflug ohne Landung sowie für Flüge vom und ins Ausland holt das
 
 Bundesamt für Zivilluftfahrt die Stellungnahme der Direktion für Völkerrecht ein.
@@ -163,6 +159,10 @@ Stellungnahme des Transportamtes ein.
 4 Das Bundesamt für Zivilluftfahrt gibt dem Gesuchsteller den Entscheid bekannt
 
 und unterrichtet die interessierten Bundesstellen.
+5 Betreffen die Einschränkungen nur einen Teil des schweizerischen Luftraums, so
+
+ist das Gesuch direkt beim Kommando der Luftwaffe einzureichen. Dieses hört das
+Bundesamt für Zivilluftfahrt an und teilt den Bewilligungsentscheid dem Gesuchsteller direkt mit.14
 
 4. Abschnitt: Luftpolizeiliche Massnahmen und Waffeneinsatz
 Art. 8
@@ -173,6 +173,27 @@ Luftpolizeiliche Massnahmen
 
 verkehrsregeln schwerwiegend missachten oder die Lufthoheit verletzen, zur Identifikation abgefangen. Sie werden gegebenenfalls zum Verlassen des Luftraumes oder
 zur Landung aufgefordert.
+
+9
+10
+11
+12
+13
+14
+
+Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
+Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
+Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
+Fassung gemäss Ziff. I der V vom 15. Jan. 2003 (AS 2003 253).
+Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
+Eingefügt durch Ziff. I der V vom 15. Jan. 2003 (AS 2003 253).
+
+3
+
+748.111.1
+
+Luftfahrt
+
 2 Bei eingeschränktem Luftverkehr können Luftfahrzeuge, die einer Aufforderung
 
 nicht nachkommen, zur Landung gezwungen werden.
@@ -182,48 +203,50 @@ nicht nachkommen, zur Landung gezwungen werden.
 4 Die straf- und verwaltungsrechtliche Ahndung von Widerhandlungen gegen Vor-
 
 schriften über die Lufthoheit bleibt vorbehalten.
-9
-10
-11
-12
-13
-
-Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
-Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
-Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
-Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
-
-3
-
-748.111.1
-
 Art. 9
-
-Luftfahrt
 
 Waffeneinsatz bei nicht eingeschränktem Luftverkehr
 
-1 Bei nicht
+1 Bei nicht eingeschränktem Luftverkehr dürfen gegen zivile Luftfahrzeuge keine
 
-eingeschränktem Luftverkehr dürfen gegen zivile Luftfahrzeuge keine
 Waffen eingesetzt werden, ausgenommen bei Notstand und Notwehr.
-
 2 Gegen Staatsluftfahrzeuge, namentlich Militärluftfahrzeuge, die ohne Bewilligung
 
 oder unter Missachtung der Bewilligungsauflagen den schweizerischen Luftraum
 benützen, dürfen Waffen eingesetzt werden, wenn sie den luftpolizeilichen Anordnungen nicht Folge leisten, andere verfügbare Mittel nicht ausreichen und bei Notstand und Notwehr. Der Kommandant der Luftwaffe erlässt darüber die notwendigen
-Dienstvorschriften.14
-Art. 10
+Dienstvorschriften.15
+Art. 1016
 
 Waffeneinsatz bei eingeschränktem Luftverkehr
 
-Wird im Beschluss über die Einschränkung des Luftverkehrs nichts anderes festgelegt, so dürfen Waffen eingesetzt werden, wenn den luftpolizeilichen Anordnungen
-nicht Folge geleistet wird, andere verfügbare Mittel nicht ausreichen und bei Notstand und Notwehr. Der Kommandant der Luftwaffe erlässt die notwendigen Dienstvorschriften.15
+1 Wird im Beschluss über die Einschränkung des Luftverkehrs nichts anderes fest-
+
+gelegt, so kann der Chef des Departements für Verteidigung, Bevölkerungsschutz
+und Sport im Einzelfall den Einsatz von Waffen anordnen, wenn den luftpolizeilichen Anordnungen nicht Folge geleistet wird und andere verfügbare Mittel nicht
+ausreichen. Vorbehalten bleiben Notstand und Notwehr.
+2 Er kann diesen Entscheid an den Kommandanten der Luftwaffe oder an einen die-
+
+sem direkt Unterstellten delegieren.
+3 Der Kommandant der Luftwaffe erlässt die notwendigen Dienstvorschriften. Diese
+
+sind vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und
+Sport nach Rücksprache mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation zu genehmigen.
 
 5. Abschnitt: Allgemeine Kriegsmobilmachung
 Art. 11
 Mit der allgemeinen Kriegsmobilmachung tritt das Verbot der Benützung des Luftraumes ohne weiteres in Kraft. Es ist sofort zu veröffentlichen.
+
+15
+16
+
+4
+
+Fassung des letzten Satzes gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
+Fassung gemäss Ziff. I der V vom 15. Jan. 2003 (AS 2003 253).
+
+Wahrung der Lufthoheit
+
+748.111.1
 
 6. Abschnitt: Meldepflicht und Information
 Art. 12
@@ -246,20 +269,8 @@ ausländischen Regierungen über Einschränkungen des Luftverkehrs.
 
 tementes.
 
-14
-15
-
-4
-
-Fassung des letzten Satzes gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
-Fassung des letzten Satzes gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
-
-Wahrung der Lufthoheit
-
-748.111.1
-
 7. Abschnitt: Schlussbestimmungen
-Art. 1416
+Art. 1417
 
 Vollzug
 
@@ -269,15 +280,15 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Der vorsorgliche Bundesratsbeschluss vom 13. Januar 197117 über die Einschränkungen des Luftverkehrs im aktiven Dienst wird aufgehoben.
+Der vorsorgliche Bundesratsbeschluss vom 13. Januar 197118 über die Einschränkungen des Luftverkehrs im aktiven Dienst wird aufgehoben.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1984 in Kraft.
 
-16
 17
+18
 
 Fassung gemäss Ziff. I der V vom 24. Jan. 2001 (AS 2001 509).
 In der AS nicht veröffentlicht.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1195_1195_1195"
 title: "Ordinanza del 17 ottobre 1984 concernente la salvaguardia della sovranità sullo spazio aereo (OSS)"
 short: "OSS"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1195_1195_1195/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1195_1195_1195-20010101-it-pdf-a.pdf"
+version: "2003-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1195_1195_1195/20030120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1195_1195_1195-20030120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,11 @@ della sovranità sullo spazio aereo
 748.111.1
 
 (OSS)1
-del 17 ottobre 1984 (Stato 6 marzo 2001)
+del 17 ottobre 1984 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 102 numeri 8 a 10 della Costituzione federale2;
-visti gli articoli 3, 7, 12, 21 e 40 della legge federale del 21 dicembre 19483 sulla
-navigazione aerea (LNA),
+visti gli articoli 3, 7, 12, 21 e 40 della legge federale del 21 dicembre 19483 sulla navigazione aerea (LNA),
 visti gli articoli 203 capoverso 4 e 208 dell’organizzazione militare della Confederazione svizzera4 (organizzazione militare),
 ordina:
 
@@ -45,7 +44,6 @@ della popolazione e dello sport, in che modo deve essere sorvegliato lo spazio a
 e quali misure occorre prendere per salvaguardare la sovranità su questo spazio ed
 evitare gravi violazioni delle norme sulla navigazione aerea.
 2 Affidano questi compiti all’Ufficio federale dell’aviazione civile e al Comando
-
 delle forze aeree.
 
 RU 1984 1195
@@ -63,7 +61,7 @@ I 2, 1993 901 all. n.5 3043 all. n.2, 1994 art. 22 cpv.2, 1997 2022 art. 72 lett
 4093 all. n.7]. Vedi ora la LF del 3 feb. 1995 sull’esercito e sull’amministrazione militare
 (RS 510.10).
 5
-Nuovo testo giusta il n. I dell'O del 24 gen. 2001 (RU 2001 509).
+Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
 
 1
 
@@ -99,9 +97,10 @@ Art. 4
 Violazioni delle norme sulla navigazione aerea e della sovranità
 sullo spazio aereo
 
-1 L’Ufficio federale dell’aviazione civile prende le misure necessarie in caso di violazioni delle norme della navigazione aerea o della sovranità sullo spazio aereo. Può
-far capo al Comando delle forze aeree allo scopo di eseguire provvedimenti concernenti la polizia aerea.8 In casi gravi informa la Direzione del diritto internazionale
-pubblico.
+1 L’Ufficio federale dell’aviazione civile prende le misure necessarie in caso di
+violazioni delle norme della navigazione aerea o della sovranità sullo spazio aereo.
+Può far capo al Comando delle forze aeree allo scopo di eseguire provvedimenti
+concernenti la polizia aerea.8 In casi gravi informa la Direzione del diritto internazionale pubblico.
 2 Gli uffici civili o militari che costatano o sospettano violazioni delle norme della
 
 navigazione aerea o della sovranità sullo spazio aereo avvisano l’Ufficio federale
@@ -115,7 +114,7 @@ dell’aviazione civile.
 
 Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
 Introdotto dal n. I dell’O del 12 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 814).
-Nuovo testo del per. giusta il n. I dell'O del 24 gen. 2001 (RU 2001 509).
+Nuovo testo del per. giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
 
 Salvaguardia della sovranità sullo spazio aereo
 
@@ -132,7 +131,6 @@ Limitazioni
 
 temporanee della navigazione aerea (art. 7 LNA) non sono applicabili agli aeromobili militari svizzeri.
 2 Gli altri aeromobili hanno bisogno di un’autorizzazione del Comando delle forze
-
 aeree.9
 3 Il Comando delle forze aeree fissa nell’autorizzazione i dettagli dell’uso dello spa-
 
@@ -148,25 +146,35 @@ Art. 7
 
 Procedura d’autorizzazione
 
-1 La domanda d’autorizzazione (art. 5 cpv. 2) è presentata all’Ufficio federale del-
+1 La
 
-l’aviazione civile. Quest’ultimo informa senza indugio il Comando delle forze aeree.12
-2 Per un sorvolo senza atterraggio, come pure per voli da e per l’estero, l’Ufficio federale dell’aviazione civile consulta la Direzione del diritto internazionale pubblico.
-Per voli nell’interesse dell’approvvigionamento economico del Paese consulta inoltre l’Ufficio dei trasporti.
+domanda d’autorizzazione (art. 5 cpv. 2) è presentata all’Ufficio federale
+dell’aviazione civile. Quest’ultimo informa senza indugio il Comando delle forze
+aeree. È fatto salvo il capoverso 5.12
+2 Per un sorvolo senza atterraggio, come pure per voli da e per l’estero, l’Ufficio
+federale dell’aviazione civile consulta la Direzione del diritto internazionale pubblico. Per voli nell’interesse dell’approvvigionamento economico del Paese consulta
+inoltre l’Ufficio dei trasporti.
 3 Il Comando delle forze aeree decide sulle domande.13
 4 L’Ufficio federale dell’aviazione civile notifica la decisione al richiedente e ne informa i servizi federali interessati.
+
+5 Se le limitazioni concernono soltanto una parte dello spazio aereo, la domanda è
+presentata direttamente al Comando delle forze aeree. Quest’ultimo, sentito il parere
+dell’Ufficio federale dell’aviazione civile, comunica direttamente al richiedente la
+decisione d’autorizzazione.14
 
 9
 10
 11
 12
 13
+14
 
-Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
+Nuovo testo giusta il n. I dell’O del 15 gen. 2003 (RU 2003 253).
 Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
 Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
 Nuovo testo del per. giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
 Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
+Introdotto dal n. I dell’O del 15 gen. 2003 (RU 2003 253).
 
 3
 
@@ -181,8 +189,9 @@ Provvedimenti di polizia aerea
 
 1 In caso di navigazione aerea non limitata, gli aeromobili che trasgrediscono grave-
 
-mente le norme sulla navigazione aerea o violano la sovranità sullo spazio aereo sono intercettati ai fini dell’identificazione. Eventualmente si ingiunge loro di lasciare
-lo spazio aereo svizzero o di atterrare.
+mente le norme sulla navigazione aerea o violano la sovranità sullo spazio aereo
+sono intercettati ai fini dell’identificazione. Eventualmente si ingiunge loro di
+lasciare lo spazio aereo svizzero o di atterrare.
 2 In caso di navigazione aerea limitata, gli aeromobili che non obbediscono all’ingiunzione possono essere costretti ad atterrare.
 3 Il modo di procedere deve essere conforme alle disposizioni della Pubblicazione
 
@@ -202,31 +211,44 @@ mobili civili; lo stato di emergenza o la legittima difesa sono riservati.
 tari che utilizzano lo spazio aereo svizzero senza autorizzazione o nel dispregio delle
 condizioni stabilite nell’autorizzazione, qualora non si conformino agli ordini della
 polizia aerea, gli altri mezzi disponibili non siano sufficienti o in caso di stato
-d’emergenza o di legittima difesa. Il comandante delle forze aeree emana le pertinenti prescrizioni di servizio.14
-Art. 10
+d’emergenza o di legittima difesa. Il comandante delle forze aeree emana le pertinenti prescrizioni di servizio.15
+Art. 1016
 
 Uso delle armi in caso di navigazione aerea limitata
 
-Se la decisione concernente la limitazione della navigazione aerea non contiene nessuna disposizione particolare in merito, la armi possono essere utilizzate qualora gli
-ordini della polizia aerea non siano osservati e gli altri mezzi disponibili non siano
-sufficienti e in caso di stato di emergenza o di legittima difesa. Il comandante delle
-forze aeree emana le pertinenti prescrizioni di servizio.15
+1 Se la decisione concernente la limitazione della navigazione aerea non contiene
 
-Sezione 5: Mobilitazione generale di guerra
-Art. 11
-Il divieto di utilizzare lo spazio aereo entra automaticamente in vigore in caso di mobilitazione generale di guerra. Deve essere immediatamente reso noto.
+nessuna disposizione particolare in merito, il capo del Dipartimento federale della
+difesa, della protezione della popolazione e dello sport può ordinare nei singoli casi
+l’uso delle armi se gli ordini della polizia aerea non sono osservati e gli altri mezzi
+disponibili non sono sufficienti. Sono fatti salvi lo stato di emergenza e la legittima
+difesa.
+2 Egli
 
-14
+può delegare questa decisione al comandante delle forze aeree o a un
+subordinato diretto di quest’ultimo.
+
+3 Il comandante delle forze aeree emana le pertinenti prescrizioni di servizio. Queste
+
+devono essere approvate dal Dipartimento federale della difesa, della protezione
+della popolazione e dello sport d’intesa con il Dipartimento federale dell’ambiente,
+dei trasporti, dell’energia e delle comunicazioni.
+
 15
+16
 
 4
 
 Nuovo testo del per. giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
-Nuovo testo del per. giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
+Nuovo testo giusta il n. I dell’O del 15 gen. 2003 (RU 2003 253).
 
 Salvaguardia della sovranità sullo spazio aereo
 
 748.111.1
+
+Sezione 5: Mobilitazione generale di guerra
+Art. 11
+Il divieto di utilizzare lo spazio aereo entra automaticamente in vigore in caso di mobilitazione generale di guerra. Deve essere immediatamente reso noto.
 
 Sezione 6: Obbligo di annunciare e informazione
 Art. 12
@@ -247,7 +269,7 @@ aerea ai governi esteri.
 3 Spetta al dipartimento competente informare la popolazione.
 
 Sezione 7: Disposizioni finali
-Art. 1416
+Art. 1417
 
 Esecuzione
 
@@ -257,7 +279,7 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-Il decreto precauzionale del Consiglio federale, del 13 gennaio 197117, concernente
+Il decreto precauzionale del Consiglio federale, del 13 gennaio 197118, concernente
 la limitazione del traffico aereo durante il servizio attivo è abrogato.
 Art. 16
 
@@ -265,8 +287,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1984.
 
-16
 17
+18
 
 Nuovo testo giusta il n. I dell’O del 24 gen. 2001 (RU 2001 509).
 Non pubblicato nella RU.
