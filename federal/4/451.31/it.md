@@ -4,8 +4,8 @@ sr: "451.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080"
 title: "Ordinanza del 28 ottobre 1992 concernente la protezione delle zone golenali d'importanza nazionale (Ordinanza sulle zone golenali)"
 lang: "it"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20010801-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’importanza nazionale
 451.31
 
 (Ordinanza sulle zone golenali)
-del 28 ottobre 1992 (Stato 14 agosto 2001)
+del 28 ottobre 1992 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
@@ -36,9 +36,10 @@ Descrizione degli oggetti
 1 La descrizione degli oggetti è pubblicata separatamente. Essa è parte integrante
 
 della presente ordinanza, quale allegato 2.
-2 La pubblicazione può essere consultata in ogni momento presso la Cancelleria fe-
+2 La pubblicazione può essere consultata in ogni momento presso l’Ufficio federale
 
-derale, l’Ufficio federale dell’ambiente, delle foreste e del paesaggio (Ufficio federale) e presso i Cantoni. Questi ultimi designano i servizi interessati.
+dell’ambiente, delle foreste e del paesaggio (Ufficio federale, UFAFP) e presso i
+Cantoni.2 Questi ultimi designano i servizi interessati.
 Art. 3
 
 Delimitazione degli oggetti
@@ -59,12 +60,14 @@ Scopo della protezione
 1 Gli oggetti devono essere conservati intatti. Nello scopo della protezione rientrano
 
 la conservazione e lo sviluppo della flora e della fauna indigene tipiche delle zone
-golenali e degli elementi ecologici indispensabili alla loro esistenza nonché la conservazione e, per quanto sia ragionevole e fattibile, il ristabilimento della dinamica
-naturale del regime delle acque e di quello dei detriti alluvionali.
-
+golenali e degli elementi ecologici indispensabili alla loro esistenza nonché la
 RU 1992 2080, 1993 708
 1
 RS 451
+2
+Nuovo testo giusta il n. I 1 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
+consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
+all’art. 18a LPN (RU 2003 249).
 
 1
 
@@ -72,6 +75,7 @@ RS 451
 
 Protezione della natura e del paesaggio
 
+conservazione e, per quanto sia ragionevole e fattibile, il ristabilimento della dinamica naturale del regime delle acque e di quello dei detriti alluvionali.
 2 Una deroga allo scopo della protezione è ammissibile soltanto per progetti diret-
 
 tamente legati all’ubicazione che sono utili alla protezione degli uomini dagli effetti
@@ -123,26 +127,32 @@ adottati entro tre anni.
 
 zone golenali costituisce un onere considerevole, il termine è di sei anni al massimo
 per gli oggetti la cui conservazione non sia minacciata. Il Dipartimento federale
-dell’interno designa questi Cantoni.
+dell’ambiente, dei trasporti, dell’energia e delle comunicazioni3 designa questi Cantoni.
+
+3
+
+2
+
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15
+giu. 1998 sulle pubblicazioni ufficali (RS 170.512.1).
+
+Protezione delle zone golenali d’importanza nazionale
+
 Art. 7
+
+451.31
 
 Protezione preventiva
 
 I Cantoni, fintanto che non avranno adottato provvedimenti di protezione e di manutenzione, provvedono con provvedimenti urgenti appropriati affinché lo stato degli
 oggetti non peggiori.
-
-2
-
-Protezione delle zone golenali d’importanza nazionale
-
 Art. 8
-
-451.31
 
 Eliminazione dei danni
 
 I Cantoni vigilano affinché i danni alla dinamica naturale del regime delle acque e
-dei detriti degli oggetti siano eliminati per quanto possibile non appena se ne presenti l’occasione.
+dei detriti degli oggetti siano eliminati per quanto possibile non appena se ne
+presenti l’occasione.
 Art. 9
 
 Obblighi della Confederazione
@@ -174,14 +184,14 @@ Prestazioni della Confederazione
 previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per i provvedimenti previsti agli articoli 3, 5 e 8
 
-della presente ordinanza sono rette dagli articoli 17 e 19 dell’ordinanza del 16 gennaio 19912 sulla protezione della natura e del paesaggio.
+della presente ordinanza sono rette dagli articoli 17 e 19 dell’ordinanza del 16 gennaio 19914 sulla protezione della natura e del paesaggio.
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 novembre 1992.
 
-2
+4
 
 RS 451.1
 
@@ -191,7 +201,7 @@ RS 451.1
 
 Protezione della natura e del paesaggio
 
-Allegato 13
+Allegato 15
 (art. 1)
 
 Elenco delle zone golenali d’importanza nazionale
@@ -208,12 +218,12 @@ Revisione
 Canton Zurigo
 1992
 Andelfingen, Flaach,
-Kleinandelfingen, Marthalen4
+Kleinandelfingen, Marthalen6
 92 Still Rüss - Rickenbach
-Ottenbach5
+Ottenbach7
 1992
 1992
-95 Ober Schachen - Rüssspitz Obfelden6
+95 Ober Schachen - Rüssspitz Obfelden8
 5 Eggrank - Thurspitz
 
 Canton Berna
@@ -237,7 +247,7 @@ Worben
 gen, Wileroltigen
 55 Senseauen
 Albligen, Guggisberg, Köniz, 1992
-Wahlern7
+Wahlern9
 58 Teuffengraben - Sackau
 Rüeggisberg, Rüschegg, Wah- 1992
 lern
@@ -266,11 +276,11 @@ Diemtigen, Erlenbach, Wimmis 1992
 76 Wilerau
 Diemtigen, Erlenbach
 1992
-3
-4
 5
 6
 7
+8
+9
 
 4
 
@@ -330,8 +340,8 @@ Grindelwald
 Brienz
 Meiringen
 Innertkirchen
-Gampelen, Ins8
-Arch9
+Gampelen, Ins10
+Arch11
 Erlach, Twann
 Hagneck, Lüscherz
 Lauenen
@@ -342,7 +352,7 @@ Innertkirchen
 Guttannen
 Schattenhalb
 Guttannen
-Kandersteg10
+Kandersteg12
 Reichenbach im Kandertal
 
 1992
@@ -407,9 +417,20 @@ Göschenen
 2001
 2001
 
-8
-9
+Canton Svitto
+104 Tristel
+110 Biber im Aegeriried
+
+Muotathal
+Rothenthurm13
+
+1992
+1992
+
 10
+11
+12
+13
 
 Revisione
 
@@ -418,6 +439,7 @@ Revisione
 L’oggetto è situato nei Comuni di Gampelen, Ins BE / Marin-Epagnier NE.
 L’oggetto è situato nei Comuni di Arch BE / Bettlach SO.
 L’oggetto è situato nei Comuni di Kandersteg BE/Leukerbad VS.
+L’oggetto è situato nei Comuni di Rothenthurm SZ / Oberägeri ZG.
 
 5
 
@@ -429,26 +451,14 @@ Protezione della natura e del paesaggio
 
 Località
 
-Canton Svitto
-104 Tristel
-110 Biber im Aegeriried
 225 Aahorn
-Canton Obvaldo
-99 Schlierenrüti
-100 Städerried
-101 Laui
-102 Steinibach
 
 Comune(i)
 
 Iscrizione
 
-Muotathal
-Rothenthurm11
 Lachen
 
-1992
-1992
 1992
 
 Alpnach
@@ -471,6 +481,11 @@ Linthal
 
 Revisione
 
+Canton Obvaldo
+99 Schlierenrüti
+100 Städerried
+101 Laui
+102 Steinibach
 Canton Nidvaldo
 Nessun oggetto
 Canton Glarona
@@ -478,11 +493,11 @@ Canton Glarona
 216 Chrauchbach: Haris
 1302 Oberstafelbach
 Canton Zugo
-95 Ober Schachen - Rüssspitz Hünenberg12
+95 Ober Schachen - Rüssspitz Hünenberg14
 97 Frauental
 Cham
 110 Biber im Aegeriried
-Oberägeri13
+Oberägeri15
 
 1992
 1992
@@ -490,10 +505,10 @@ Oberägeri13
 
 Canton Friburgo
 1992
-Villeneuve14
+Villeneuve16
 Heitenried, Plaffeien, St. Anto- 1992
 ni,
-Ueberstorf, Zumholz15
+Ueberstorf, Zumholz17
 60 Bois du Dévin
 Marly
 1992
@@ -505,23 +520,31 @@ lens, Posieux, Rossens,
 Treyvaux
 65 Les Auges d’Estavannens Enney, Estavannens, Grandvil- 1992
 lard, Gruyères
+66 Les Auges de Neirivue
+Albeuve, Grandvillard, Lessoc, 1992
+Neirivue, Villars-sous-Mont
+1992
+203 Les Grèves d’YvonandCheyres18
+Cheyres
 52 Les Iles de Villeneuve
 55 Senseauen
 
-11
-12
-13
 14
 15
+16
+17
+18
 
 6
 
-L’oggetto è situato nei Comuni di Rothenthurm SZ / Oberägeri ZG.
+2001
+
 L’oggetto è situato nei Comuni di Hünenberg ZG / Obfelden ZH / Merenschwand, Mühlau AG.
 L’oggetto è situato nei Comuni di Oberägeri ZG / Rothenthurm SZ.
 L’oggetto è situato nei Comuni di Villeneuve FR / Granges-près-Marnand VD.
 L’oggetto è situato nei Comuni di Heitenried, Plaffeier, St. Antoni, Ueberstorf, Zumholz
 FR / Albligen, Guggisberg, Köniz, Wahlern BE.
+L’oggetto è situato nei Comuni di Cheyres FR / Yvonand VD.
 
 451.31
 
@@ -531,8 +554,6 @@ N.
 
 Località
 
-66 Les Auges de Neirivue
-203 Les Grèves d’YvonandCheyres
 204 Les Grèves de CheyresFont
 205 Les Grèves d’Estavayerle-Lac - Chevroux
 206 Les Grèves de Chevroux Portalban
@@ -543,22 +564,15 @@ Comune(i)
 
 Iscrizione
 
-Albeuve, Grandvillard, Lessoc, 1992
-Neirivue, Villars-sous-Mont
-Cheyres16
-1992
-
 Revisione
-
-2001
 
 Cheyres, Font
 
 1992
 
 Autavaux, Estavayer-le-Lac
-Forel17
-Gletterens, Portalban18
+Forel19
+Gletterens, Portalban20
 
 1992
 
@@ -568,7 +582,7 @@ Gletterens, Portalban18
 
 2001
 
-Delley19
+Delley21
 
 1992
 
@@ -579,13 +593,13 @@ Autigny, Chavannes-sousOrsonnens, Estavayer-leGibloux,Orsonnens
 1992
 
 Luterbach
-Bettlach20
+Bettlach22
 
 1992
 1992
 
 Schleitheim
-Buchberg, Rüdlingen21
+Buchberg, Rüdlingen23
 
 1992
 1992
@@ -604,20 +618,31 @@ Canton Appenzello Esterno
 Nessun oggetto
 Canton Appenzello Interno
 Nessun oggetto
+Canton San Gallo
+12 Ghöggerhütte
+14 Glatt nordwestlich Flawil
+16 Gillhof - Glattbrugg
 
-16
-17
-18
 19
 20
 21
+22
+23
+24
 
-L’oggetto è situato nei Comuni di Cheyres FR / Yvonand VD.
+1992
+Niederbüren24
+Flawil, Oberbüren, Oberuzwil, 1992
+Uzwil
+Oberbüren, Uzwil, Zuzwil
+1992
+
 L’oggetto è situato nei Comuni di Autavaux, Estavayer-le-Lac, Forel FR / Chevroux VD.
 L’oggetto è situato nei Comuni di Gletterens, Portalban FR / Chevroux VD.
 L’oggetto è situato nei Comuni di Delley FR / Chabrey, Champmartin, Cudrefin VD.
 L’oggetto è situato nei Comuni di Bettlach SO / Arch BE.
 L’oggetto è situato nei Comuni di Buchberg, Rüdlingen SH / Andelfingen, Flaach, Kleinandelfingen, Marthalen ZH.
+L’oggetto è situato nei Comuni di Niederbüren SG / Bischofszell TG.
 
 7
 
@@ -631,27 +656,18 @@ Località
 
 Comune(i)
 
-Iscrizione
-
-Canton San Gallo
-1992
-Niederbüren22
-Flawil, Oberbüren, Oberuzwil, 1992
-Uzwil
-16 Gillhof - Glattbrugg
-Oberbüren, Uzwil, Zuzwil
-1992
 18 Thurauen Wil - Weieren
 Uzwil, Wil, Zuzwil
-1992
 19 Thur und Necker bei Lüti- Ganterschwil, Lütisburg
-1992
 sburg
 219 Altenrhein
 Thal
+
+Iscrizione
+
 1992
-12 Ghöggerhütte
-14 Glatt nordwestlich Flawil
+1992
+1992
 
 Canton Grigioni
 27 Rhäzünser Rheinauen
@@ -685,7 +701,7 @@ Breil/Brigels, Rueun, Walten- 1992
 sburg
 1992
 157 Isola
-S. Vittore23
+S. Vittore25
 158 Ai Fornas
 Roveredo, S. Vittore
 1992
@@ -735,12 +751,30 @@ Celerina, Samedan
 stertal, Valchava
 1006 Glatscher da Gavirolas
 Waltensburg/Vuorz, Andiast 2001
-22
-23
+1013 Vadret Vallorgia
+S-chanf
+2001
+1017 Vadret da Grialetsch
+Susch
+2001
+1020 Silvrettagletscher
+Klosters-Serneus
+2001
+1044 Vadrec da la Bondasca
+Bondo
+2001
+1046 Vadrec del Forno
+Stampa
+2001
+1057 Tambogletscher
+Splügen, Medels im Rheinwald 2001
+1061 Paradiesgletscher
+Hinterrhein
+2001
+25
 
 8
 
-L’oggetto è situato nei Comuni di Niederbüren SG / Bischofszell TG.
 L’oggetto è situato nei Comuni di S. Vittore GR / Lumino TI.
 
 Revisione
@@ -757,13 +791,6 @@ Comune(i)
 
 Iscrizione
 
-1013
-1017
-1020
-1044
-1046
-1057
-1061
 1063
 1066
 1231
@@ -787,13 +814,6 @@ Iscrizione
 1404
 1405
 
-Vadret Vallorgia
-Vadret da Grialetsch
-Silvrettagletscher
-Vadrec da la Bondasca
-Vadrec del Forno
-Tambogletscher
-Paradiesgletscher
 Canal Gletscher
 Fanellgletscher
 Vadrec da Fedoz
@@ -817,62 +837,50 @@ Plaun Vadret, Val Fex
 Aua da Fedoz
 Glatscher Davos la Buora
 
-S-chanf
-2001
-Susch
-2001
-Klosters-Serneus
-2001
-Bondo
-2001
-Stampa
-2001
-Splügen, Medels im Rheinwald 2001
-Hinterrhein
-2001
 Vals
-2001
 Vals
-2001
 Stampa
-2001
 Samedan
-2001
 Pontresina
-2001
 Medel (Lucmagn)
-2001
 Medel (Lucmagn)
-2001
 Bergün/Bravuogn, S-chanf
-2001
 Poschiavo
-2001
 Sent, Ramosch
-2001
 Flims
-2001
 Breil/Brigels
-2001
 Safien
-2001
 Tarasp
-2001
 Flims
-2001
 Vrin
-1992
 Vals
-2001
 Avers
-2001
 Tinizong
-2001
 Sils im Engadin/Segl
-2001
 Stampa
-2001
 Medel (Lucmagn)
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+1992
+2001
+2001
+2001
+2001
+2001
 2001
 
 Revisione
@@ -905,8 +913,23 @@ Wohlenschwil
 88 Tote Reuss - Alte Reuss
 Eggenwil, Fischbach-Göslikon, 1992
 Künten
+91 Rottenschwiler Moos
+Rottenschwil, Unterlunkhofen 1992
+92 Still Rüss - Rickenbach
+Aristau, Jonen, Merenschwand, 1992
+Rottenschwil26
+95 Ober Schachen - Rüssspitz Merenschwand, Mühlau27
+1992
+220 Rossgarten
+Schwaderloch
+1992
+26
+27
 
 2001
+
+L’oggetto è situato nei Comuni di Aristau, Jonen, Merenschwand, Rottenschwil AG / Ottenbach ZH.
+L’oggetto è situato nei Comuni di Merenschwand, Mühlau AG / Obfelden ZH / Hünenberg ZG.
 
 9
 
@@ -922,19 +945,22 @@ Comune(i)
 
 Iscrizione
 
+Niederneunforn
+Frauenfeld
+Frauenfeld
+Felben, Pfyn
+Bischofszell
+Bischofszell28
+
+1992
+1992
+1992
+1992
+1992
+1992
+
 Revisione
 
-91 Rottenschwiler Moos
-92 Still Rüss - Rickenbach
-
-Rottenschwil, Unterlunkhofen 1992
-Aristau, Jonen, Merenschwand, 1992
-Rottenschwil24
-95 Ober Schachen - Rüssspitz Merenschwand, Mühlau25
-1992
-220 Rossgarten
-Schwaderloch
-1992
 Canton Turgovia
 6 Schäffäuli
 7 Wuer
@@ -942,21 +968,6 @@ Canton Turgovia
 9 Wyden bei Pfyn
 11 Unteres Ghögg
 12 Ghöggerhütte
-
-Niederneunforn
-Frauenfeld
-Frauenfeld
-Felben, Pfyn
-Bischofszell
-Bischofszell26
-
-1992
-1992
-1992
-1992
-1992
-1992
-
 Canton Ticino
 146 Bosco dei Valloni
 147 Soria
@@ -980,7 +991,7 @@ Olivone
 156 Bassa
 Lumino
 157 Isola
-Lumino27
+Lumino29
 167 Boschetti
 Gudo, Sementina
 168 Ciossa Antognini
@@ -1002,12 +1013,6 @@ Ascona, Locarno
 229 Madonna del Piano
 Croglio, Monteggio
 1079 Ghiacciaio del Basòdino W Bignasco
-24
-25
-26
-27
-
-10
 
 1992
 1992
@@ -1030,10 +1035,32 @@ Croglio, Monteggio
 1992
 2001
 
-L’oggetto è situato nei Comuni di Aristau, Jonen, Merenschwand, Rottenschwil AG / Ottenbach ZH.
-L’oggetto è situato nei Comuni di Merenschwand, Mühlau AG / Obfelden ZH / Hünenberg ZG.
+Canton Vaud
+50 Sagnes de la Burtignière
+52 Les Iles de Villeneuve
+68 La Sarine près Châteaud’Oex
+
+28
+29
+30
+
+10
+
+Le Chenit
+Granges-près-Marnand30
+Château-d’Oex
+
+1992
+1992
+1992
+
 L’oggetto è situato nei Comuni di Bischofszell TG / Niederbüren SG.
 L’oggetto è situato nei Comuni di Lumino TI / S. Vittore GR.
+L’oggetto è situato nei Comuni di Granges-près-Marnand VD/Villeneuve FR.
+
+2001
+2001
+2001
 
 451.31
 
@@ -1047,19 +1074,7 @@ Comune(i)
 
 Iscrizione
 
-Revisione
-
-Le Chenit
-Granges-près-Marnand28
-Château-d’Oex
-
-1992
-1992
-1992
-
-2001
-2001
-2001
+118 Grand Bataillard
 
 Chavannes-de-Bogis, Chavan- 1992
 nes-des-Bois, Commugny
@@ -1091,18 +1106,18 @@ Yverdon, Yverdon-les-Bains
 202 Les Grèves d’YverdonChéseaux-Noréaz, Yverdon- 1992
 Yvonand
 les-Bains, Yvonand
-203 Les Grèves d’YvonandYvonand29
+203 Les Grèves d’YvonandYvonand31
 1992
 Cheyres
-205 Les Grèves d’Estavayer-le- Chevroux30
+205 Les Grèves d’Estavayer-le- Chevroux32
 1992
 Lac-Chevroux
-206 Les Grèves de Chevroux- Chevroux31
+206 Les Grèves de Chevroux- Chevroux33
 1992
 Portalban
 207 Les Grèves de Portalban- Chabrey, Champmartin, Cu1992
 Cudrefin
-drefin32
+drefin34
 208 Les Grèves du Chablais de Cudrefin
 1992
 Cudrefin
@@ -1114,38 +1129,61 @@ Montricher, Pampigny
 Château-d’Oex
 1992
 
+Revisione
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
 2001
 
-Canton Vaud
-50 Sagnes de la Burtignière
-52 Les Iles de Villeneuve
-68 La Sarine près Châteaud’Oex
-118 Grand Bataillard
-
-28
-29
-30
+Canton Vallese
+125 Source du Trient
+127 Lotrey
+128 Pramousse - Satarma
+129 La Borgne en amont
+d’Arolla
+130 Salay
+131 Ferpècle
+132 Derborence
+133 Pfynwald
 31
 32
+33
+34
 
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
+Trient
+Evolène
+Evolène
+Evolène
 
-L’oggetto è situato nei Comuni di Granges-près-Marnand VD/Villeneuve FR.
+1992
+1992
+1992
+1992
+
+Evolène
+Evolène
+Conthey
+Leuk, Salgesch, Sierre, Varen
+
+1992
+1992
+1992
+1992
+
 L’oggetto è situato nei Comuni di Yvonand VD/Cheyres FR.
 L’oggetto è situato nei Comuni di Chevroux VD/Autavaux, Estavayer-le-Lac, Forel FR.
 L’oggetto è situato nei Comuni di Chevroux VD/Gletterens, Portalban FR.
@@ -1163,28 +1201,6 @@ Località
 
 Comune(i)
 
-Iscrizione
-
-Revisione
-
-Canton Vallese
-125 Source du Trient
-Trient
-127 Lotrey
-Evolène
-128 Pramousse - Satarma
-Evolène
-129 La Borgne en amont
-Evolène
-d’Arolla
-130 Salay
-Evolène
-131 Ferpècle
-Evolène
-132 Derborence
-Conthey
-133 Pfynwald
-Leuk, Salgesch, Sierre, Varen
 134 Tännmattu
 Blatten, Wiler
 135 Chiemadmatte
@@ -1232,16 +1248,10 @@ Nendaz
 1215 Rhonegletscher
 Oberwald
 1354 Spittelmatte
-Leukerbad33
+Leukerbad35
 
-1992
-1992
-1992
-1992
-1992
-1992
-1992
-1992
+Iscrizione
+
 1992
 1992
 1992
@@ -1271,35 +1281,9 @@ Leukerbad33
 Canton Neuchâtel
 209 Seewald - Fanel
 
-33
-34
-
-12
-
-Marin-Epagnier34
+Marin-Epagnier36
 
 1992
-
-L’oggetto è situato nei Comuni di Leukerbad VS/Kandersteg BE.
-L’oggetto è situato nei Comuni di Marin-Epagnier NE / Gampelen, Ins BE.
-
-2001
-
-2001
-
-2001
-
-451.31
-
-Protezione delle zone golenali d’importanza nazionale
-
-N.
-
-Località
-
-Comune(i)
-
-Iscrizione
 
 Avusy, Chancy
 Dardagny, Russin, Satigny
@@ -1319,8 +1303,6 @@ Montmelon, Saint-Ursanne
 1992
 1992
 
-Revisione
-
 Canton Ginevra
 112 Vallon de la Laire
 113 Vallon de l’Allondon
@@ -1331,21 +1313,41 @@ Canton Giura
 144 La Récheresse
 145 La Lomenne
 
-13
+35
+36
+
+12
+
+L’oggetto è situato nei Comuni di Leukerbad VS/Kandersteg BE.
+L’oggetto è situato nei Comuni di Marin-Epagnier NE / Gampelen, Ins BE.
+
+Revisione
+
+2001
+
+2001
+
+2001
+
+Protezione delle zone golenali d’importanza nazionale
 
 451.31
 
-Protezione della natura e del paesaggio
-
-Allegato 235
+Allegato 237
 (art. 2)
 
 Descrizione delle zone golenali d’importanza nazionale
 
-35
-
-14
+37
 
 Il testo del presente allegato e le sue modifiche, non è pubblicato nella RU (vedi RU 1992
 2092, 2001 1850). Conformemente all’art. 2 cpv.2 può essere consultato in ogni momento
 presso la Cancelleria federale, l’Ufficio federale dell’ambiente, delle foreste e del paesaggio e presso i Cantoni.
+
+13
+
+451.31
+
+14
+
+Protezione della natura e del paesaggio

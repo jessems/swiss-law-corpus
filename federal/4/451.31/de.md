@@ -4,8 +4,8 @@ sr: "451.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080"
 title: "Verordnung vom 28. Oktober 1992 über den Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung)"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20010801-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von nationaler Bedeutung
 451.31
 
 (Auenverordnung)
-vom 28. Oktober 1992 (Stand am 14. August 2001)
+vom 28. Oktober 1992 (Stand am 4. Februar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -35,10 +35,10 @@ Umschreibung der Objekte
 1 Die Umschreibung der Objekte ist Gegenstand einer gesonderten Publikation. Sie
 
 bildet als Anhang 2 Bestandteil dieser Verordnung.
-2 Die Publikation kann jederzeit bei der Bundeskanzlei, beim Bundesamt für Um-
+2 Die Publikation kann jederzeit beim Bundesamt für Umwelt, Wald und Landschaft
+(Bundesamt) und bei den Kantonen eingesehen werden.2 Die Kantone bezeichnen
+die entsprechenden Stellen.
 
-welt, Wald und Landschaft (Bundesamt) und bei den Kantonen eingesehen werden.
-Die Kantone bezeichnen die entsprechenden Stellen.
 Art. 3
 
 Abgrenzung der Objekte
@@ -47,22 +47,23 @@ Abgrenzung der Objekte
 
 genauen Grenzverlauf der Objekte fest. Sie scheiden ökologisch ausreichende Pufferzonen aus und berücksichtigen dabei insbesondere weitere angrenzende Biotope.
 2 Ist der genaue Grenzverlauf noch nicht festgelegt, so trifft die zuständige kantonale
-
 Behörde auf Antrag eine Feststellungsverfügung über die Zugehörigkeit eines
 Grundstücks zu einem Objekt. Der Antragsteller muss ein schutzwürdiges Interesse
 an der Feststellung nachweisen können.
+
 Art. 4
 
 Schutzziel
 
 1 Die Objekte sollen ungeschmälert erhalten werden. Zum Schutzziel gehören insbe-
 
-sondere die Erhaltung und Förderung der auentypischen einheimischen Pflanzenund Tierwelt und ihrer ökologischen Voraussetzungen sowie die Erhaltung und, soweit es sinnvoll und machbar ist, die Wiederherstellung der natürlichen Dynamik des
-Gewässer- und Geschiebehaushalts.
+sondere die Erhaltung und Förderung der auentypischen einheimischen Pflanzenund Tierwelt und ihrer ökologischen Voraussetzungen sowie die Erhaltung und,
 
 AS 1992 2080
 1
 SR 451
+2
+Fassung gemäss Ziff. I 1 der V vom 15. Jan. 2003 über die Änderung der Einsichtnahmeregelung in den Biotopverordnungen nach Artikel 18a NHG (AS 2003 249).
 
 1
 
@@ -70,6 +71,8 @@ SR 451
 
 Natur- und Heimatschutz
 
+soweit es sinnvoll und machbar ist, die Wiederherstellung der natürlichen Dynamik
+des Gewässer- und Geschiebehaushalts.
 2 Ein Abweichen vom Schutzziel ist nur zulässig für unmittelbar standortgebundene
 
 Vorhaben, die dem Schutz des Menschen vor schädlichen Auswirkungen des Wassers oder einem andern überwiegenden öffentlichen Interesse von ebenfalls nationaler Bedeutung dienen. Ihr Verursacher ist zu bestmöglichen Schutz-, Wiederherstellungs- oder ansonst angemessenen Ersatzmassnahmen zu verpflichten.
@@ -118,20 +121,25 @@ Fristen
 getroffen werden.
 2 Für die finanzschwachen und mittelstarken Kantone, die durch den Auenschutz
 
-stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement des Innern bezeichnet diese Kantone.
+stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement für Umwelt,
+Verkehr, Energie und Kommunikation3 bezeichnet diese Kantone.
+
+3
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+
+451.31
+
+Auenverordnung
+
 Art. 7
 
 Vorsorglicher Schutz
 
 Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben,
 sorgen sie mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand der Objekte nicht verschlechtert.
-
-2
-
-451.31
-
-Auenverordnung
-
 Art. 8
 
 Beseitigung von Beeinträchtigungen
@@ -145,21 +153,18 @@ Pflichten des Bundes
 1 Die Behörden und Amtsstellen des Bundes sowie seiner Anstalten und Betriebe
 
 sind bei ihrer Tätigkeit zur schutzzielgerechten Erhaltung der Objekte verpflichtet.
-2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in de-
+2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in denen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
 
-nen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
 Art. 10
 
 Berichterstattung
 
-1 Solange die Kantone die nach Artikel
+1 Solange die Kantone die nach Artikel 3 Absatz 1 und Artikel 5 erforderlichen
 
-3 Absatz 1 und Artikel 5 erforderlichen
 Massnahmen nicht getroffen haben, erstatten sie dem Bundesamt jeweils am Jahresende Bericht über den Stand des Auenschutzes auf ihrem Gebiet.
-
 2 Sie geben dem Bundesamt spätestens mit ihrem letzten Bericht Kenntnis davon,
-
 welche Beeinträchtigungen nach Artikel 8 sie in welcher Frist beseitigen wollen.
+
 Art. 11
 
 Leistungen des Bundes
@@ -168,16 +173,16 @@ Leistungen des Bundes
 
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
-
 dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung vom
-16. Januar 19912 über den Natur- und Heimatschutz.
+16. Januar 19914 über den Natur- und Heimatschutz.
+
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. November 1992 in Kraft.
 
-2
+4
 
 SR 451.1
 
@@ -187,7 +192,7 @@ SR 451.1
 
 Natur- und Heimatschutz
 
-Anhang 13
+Anhang 15
 (Art. 1)
 
 Liste der Auengebiete von nationaler Bedeutung
@@ -205,10 +210,10 @@ Kanton Zürich
 5 Eggrank–Thurspitz
 
 Andelfingen, Flaach,
-Kleinandelfingen, Marthalen4
+Kleinandelfingen, Marthalen6
 92 Still Rüss–Rickenbach
-Ottenbach5
-95 Ober Schachen–Rüssspitz Obfelden6
+Ottenbach7
+95 Ober Schachen–Rüssspitz Obfelden8
 
 1992
 1992
@@ -239,7 +244,7 @@ Radelfingen, Wileroltigen
 1992
 55 Senseauen
 Albligen, Guggisberg, Köniz,
-Wahlern7
+Wahlern9
 58 Teuffengraben – Sackau
 Rüeggisberg, Rüschegg,
 1992
@@ -264,11 +269,11 @@ Kandersteg
 1992
 75 Brünnlisau
 Diemtigen, Erlenbach, Wimmis 1992
-3
-4
 5
 6
 7
+8
+9
 
 4
 
@@ -334,8 +339,8 @@ Grindelwald
 Brienz
 Meiringen
 Innertkirchen
-Gampelen, Ins8
-Arch9
+Gampelen, Ins10
+Arch11
 Erlach, Twann
 Hagneck, Lüscherz
 Lauenen
@@ -346,7 +351,7 @@ Innertkirchen
 Guttannen
 Schattenhalb
 Guttannen
-Kandersteg10
+Kandersteg12
 Reichenbach im Kandertal
 
 1992
@@ -431,9 +436,9 @@ Wallenburfirn
 
 Kanton Schwyz
 104 Tristel
-8
-9
 10
+11
+12
 
 Das Objekt liegt in den Gemeinden Gampelen, Ins BE/Marin-Epagnier NE
 Das Objekt liegt in den Gemeinden Arch BE/Bettlach SO
@@ -456,7 +461,7 @@ Gemeinde(n)
 
 Aufnahme
 
-Rothenthurm11
+Rothenthurm13
 Lachen
 
 1992
@@ -499,11 +504,11 @@ Kanton Glarus
 1302 Oberstafelbach
 Kanton Zug
 
-95 Ober Schachen – Rüssspitz Hünenberg12
+95 Ober Schachen – Rüssspitz Hünenberg14
 97 Frauental
 Cham
 110 Biber im Aegeriried
-Oberägeri13
+Oberägeri15
 
 1992
 1992
@@ -511,9 +516,9 @@ Oberägeri13
 
 Kanton Freiburg
 1992
-Villeneuve14
+Villeneuve16
 Heitenried, Plaffeien, St. Antoni, 1992
-Ueberstorf, Zumholz15
+Ueberstorf, Zumholz17
 Bois du Dévin
 Marly
 1992
@@ -523,7 +528,7 @@ La Sarine: Rossens–Haute- Arconciel, Corpataux, Ecuvil- 1992
 rive
 lens, Posieux, Rossens,
 Treyvaux
-Les Auges d'Estavannens Enney, Estavannens, Grandvil- 1992
+Les Auges d’Estavannens Enney, Estavannens, Grandvil- 1992
 lard, Gruyères
 Les Auges de Neirivue
 Albeuve, Grandvillard, Lessoc, 1992
@@ -537,11 +542,11 @@ Neirivue, Villars-sous-Mont
 65
 66
 
-11
-12
 13
 14
 15
+16
+17
 
 6
 
@@ -565,17 +570,17 @@ Lokalität
 
 Gemeinde(n)
 
-203 Les Grèves d'Yvonand–
-Cheyres16
+203 Les Grèves d’Yvonand–
+Cheyres18
 Cheyres
 204 Les Grèves de CheyresCheyres, Font
 Font
-205 Les Grèves d'Estavayer-le- Autavaux,
+205 Les Grèves d’Estavayer-le- Autavaux,
 Lac–Chevroux
-Estavayer-le-Lac Forel17
-206 Les Grèves de Chevroux– Gletterens, Portalban18
+Estavayer-le-Lac Forel19
+206 Les Grèves de Chevroux– Gletterens, Portalban20
 Portalban
-207 Les Grèves de Portalban– Delley19
+207 Les Grèves de Portalban– Delley21
 Cudrefin
 217 La Neirigue et la Glâne
 Autigny, Chavannes-sousOrsonnens, Estavayerle-Gibloux, Orsonnens
@@ -608,13 +613,13 @@ Kanton Solothurn
 221 Aare bei Altreu
 
 Luterbach
-Bettlach20
+Bettlach22
 
 1992
 1992
 
 Schleitheim
-Buchberg, Rüdlingen21
+Buchberg, Rüdlingen23
 
 1992
 1992
@@ -634,15 +639,15 @@ keine Objekte
 Kanton St. Gallen
 12 Ghöggerhütte
 
-16
-17
 18
 19
 20
 21
 22
+23
+24
 
-Niederbüren22
+Niederbüren24
 
 1992
 
@@ -728,7 +733,7 @@ Kanton Graubünden
 1017
 1020
 1044
-23
+25
 
 8
 
@@ -761,7 +766,7 @@ Breil/Brigels, Rueun,
 Waltensburg
 1992
 Isola
-S. Vittore23
+S. Vittore25
 Ai Fornas
 Roveredo, S. Vittore
 1992
@@ -889,7 +894,7 @@ Plaun Segnas Sut
 Plaun la Greina
 Lampertschalp
 Bergalga
-Ragn d'Err
+Ragn d’Err
 Plaun Vadret, Val Fex
 Aua da Fedoz
 Glatscher Davos la Buora
@@ -979,8 +984,8 @@ Künten
 Rottenschwil, Unterlunkhofen 1992
 92 Still Rüss–Rickenbach
 Aristau, Jonen, Merenschwand, 1992
-Rottenschwil24
-24
+Rottenschwil26
+26
 
 2001
 
@@ -999,7 +1004,7 @@ Lokalität
 
 Gemeinde(n)
 
-95 Ober Schachen–Rüssspitz Merenschwand, Mühlau25
+95 Ober Schachen–Rüssspitz Merenschwand, Mühlau27
 220 Rossgarten
 Schwaderloch
 
@@ -1030,7 +1035,7 @@ Frauenfeld
 Frauenfeld
 Felben, Pfyn
 Bischofszell
-Bischofszell26
+Bischofszell28
 
 1992
 1992
@@ -1083,7 +1088,7 @@ Olivone
 Bassa
 Lumino
 Isola
-Lumino27
+Lumino29
 Boschetti
 Gudo, Sementina
 Ciossa Antognini
@@ -1134,7 +1139,7 @@ Kanton Waadt
 10
 
 Le Chenit
-Granges-près-Marnand28
+Granges-près-Marnand30
 
 1992
 1992
@@ -1156,7 +1161,7 @@ Aufnahme
 
 Revision
 
-Château-d'Oex
+Château-d’Oex
 
 1992
 
@@ -1164,7 +1169,7 @@ Château-d'Oex
 
 Chavannes-de-Bogis, Chavan- 1992
 nes-des-Bois, Commugny
-Embouchure de l'Aubonne Allaman, Buchillon
+Embouchure de l’Aubonne Allaman, Buchillon
 1992
 Les Iles de Bussigny
 Aclens, Bremblens, Bussigny- 1992
@@ -1186,28 +1191,28 @@ Concise
 1992
 Les Grèves de Grandson- Bonvillars, Grandson, Onnens 1992
 Bonvillars–Onnens
-Les Grèves d'Yverdon–
+Les Grèves d’Yverdon–
 Grandson, Montagny-près1992
 Les Tuileries
 Yverdon, Yverdon-les-Bains
-Les Grèves d'Yverdon–
+Les Grèves d’Yverdon–
 Chéseaux-Noréaz, Yverdon-les- 1992
 Yvonand
 Bains, Yvonand
-Les Grèves d'Yvonand–
-Yvonand29
+Les Grèves d’Yvonand–
+Yvonand31
 1992
 Cheyres
-Les Grèves d'Estavayer-le- Chevroux30
+Les Grèves d’Estavayer-le- Chevroux32
 1992
 Lac–Chevroux
-Les Grèves de Chevroux– Chevroux31
+Les Grèves de Chevroux– Chevroux33
 1992
 Portalban
 Les Grèves de Portalban– Chabrey, Champmartin,
 1992
 Cudrefin
-Cudrefin32
+Cudrefin34
 Les Grèves du Chablais de Cudrefin
 1992
 Cudrefin
@@ -1215,13 +1220,13 @@ Les Monod
 Apples, Ballens, Mollens,
 1992
 Montricher, Pampigny
-La Torneresse à l'Etivaz
-Château-d'Oex
+La Torneresse à l’Etivaz
+Château-d’Oex
 1992
 
 2001
 
-68 La Sarine près Châteaud'Oex
+68 La Sarine près Châteaud’Oex
 118 Grand Bataillard
 119
 120
@@ -1262,14 +1267,14 @@ Kanton Wallis
 125 Source du Trient
 127 Lotrey
 128 Pramousse–Satarma
-25
-26
 27
 28
 29
 30
 31
 32
+33
+34
 
 Trient
 Evolène
@@ -1344,7 +1349,7 @@ Saas Fee
 St. Niklaus
 1161 Glacier de Valsorey
 Bourg-Saint-Pierre
-1163 Glacier d'Otemma
+1163 Glacier d’Otemma
 Bagnes
 1165 Glacier du Brenay
 Bagnes
@@ -1359,7 +1364,7 @@ Nendaz
 1215 Rhonegletscher
 Oberwald
 1354 Spittelmatte
-Leukerbad33
+Leukerbad35
 
 Aufnahme
 
@@ -1397,7 +1402,7 @@ Aufnahme
 Kanton Neuenburg
 209 Seewald–Fanel
 
-Marin-Epagnier34
+Marin-Epagnier36
 
 1992
 
@@ -1420,13 +1425,13 @@ Kanton Genf
 115
 218
 
-33
-34
+35
+36
 
 12
 
 Vallon de la Laire
-Vallon de l'Allondon
+Vallon de l’Allondon
 Moulin de Vert
 Les Gravines
 Vers Vaux
@@ -1472,12 +1477,12 @@ Kanton Jura
 
 Natur- und Heimatschutz
 
-Anhang 235
+Anhang 237
 (Art. 2)
 
 Umschreibung der Auengebiete von nationaler Bedeutung
 
-35
+37
 
 14
 
