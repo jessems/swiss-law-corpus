@@ -1,0 +1,118 @@
+---
+jurisdiction: "GR"
+number: "912.070"
+title: "Ausführungsbestimmungen über den Selbsthilfefonds zur Förderung des Rindviehabsatzes"
+lang: "de"
+version: "1997-09-01"
+source: "https://www.lexfind.ch/tolv/40441/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7817"
+format: "pdf"
+---
+
+912.070
+
+Ausführungsbestimmungen über den Selbsthilfefonds zur Förderung des Rindviehabsatzes
+Gestützt auf Artikel 17 und 36 des Gesetzes über die Erhaltung und Förderung der Landwirtschaft 1) und Artikel 29 der Tierzucht-, Tierabsatzund Viehversicherungsverordnung 2)
+von der Regierung erlassen am 12. August 1997
+
+I.
+
+Allgemeine Bestimmungen
+
+Art. 1
+Die Verwaltung des Selbsthilfefonds zur Förderung des Rindviehabsatzes Delegation an
+den
+wird an den Bündner Bauernverband delegiert.
+Bauernverband
+Art. 2
+Die Mittel aus dem Selbsthilfefonds können insbesondere für folgende Massnahmen
+Massnahmen eingesetzt werden:
+a) Werbung für das Bündner Braunvieh im In- und Ausland;
+b) Aufkauf von Tieren zur kurzfristigen Verhinderung von Preiseinbussen beim Nutz- und Schlachtvieh;
+c) Förderung des Aufkaufs und Sammlung von Tieren für den Export
+sowie zur Sichtbarmachung des Angebotes;
+d) Übernahme nicht gedeckter Kosten beim Ankauf sowie bei der Haltung und Fütterung von Tieren;
+e) Beiträge an die Transportkosten von Markttieren, sofern diese das
+übliche Mass überschreiten;
+f) Beiträge an die Kosten, die bei der Ausstellung von Bündner Vieh im
+Ausland entstehen;
+g) Förderung und Organisation von neuen Vermarktungsformen;
+h) Beiträge an Bauernvereine für die Erstellung von Vermarktungseinrichtungen.
+
+1) BR 910.000
+2) BR 912.010
+
+1.01.2007
+
+1
+
+912.070
+
+AB über den Selbsthilfefonds zur Förderung des Rindviehabsatzes
+
+II.
+
+Verwaltung
+
+Art. 3
+Einsatz der Mittel 1 Der Bündner Bauernverband entscheidet über den Einsatz der Mittel im
+Rahmen des Budgets.
+2
+Er kann diese Befugnis der Bündner Viehvermittlungs-AG übertragen.
+
+Ausserordentlich
+e Ausgaben
+
+Jahresbudget
+
+Art. 4
+Erfordert die Marktsituation den sofortigen Einsatz von Mitteln, welche
+die bewilligten Kredite gemäss Budget überschreiten, ist das schriftliche
+Einverständnis des zuständigen Departementes einzuholen.
+Art. 5
+Das Jahresbudget wird vom Bündner Bauernverband erstellt. Es ist bis
+spätestens am 1. Oktober dem zuständigen Departement zur Genehmigung einzureichen.
+Art.
+
+Einzug
+
+1
+
+6
+
+1)Das Amt für Lebensmittelsicherheit und Tiergesundheit besorgt den
+
+Einzug der von den Viehbesitzern zu leistenden Beiträge. Sie werden zusammen mit den Beiträgen zugunsten des kantonalen Tierseuchenfonds
+erhoben.
+2
+Der Kanton leistet jährlich den gleich hohen Totalbeitrag und überweist
+den Gesamtbetrag dem Selbsthilfefonds.
+
+Prüfung der
+Jahresrechnung
+
+Art. 7 2)
+Die Jahresrechnung ist dem Amt für Landwirtschaft und Geoinformation
+bis spätestens Ende Februar zur Prüfung einzureichen.
+
+III.
+Inkrafttreten
+
+Schlussbestimmungen
+
+Art. 8
+Diese Ausführungsbestimmungen treten auf den 1. September 1997 in
+Kraft und ersetzen die Ausführungsbestimmungen vom 27. Dezember
+1983 3).
+
+1) Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4303; am 1. Januar 2007 in
+
+Kraft getreten
+2) Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4303; am 1. Januar 2007 in
+
+Kraft getreten
+3) AGS 1983, 1197
+
+2
+
+1.01.2007
