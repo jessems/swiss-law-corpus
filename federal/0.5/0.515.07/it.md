@@ -1,0 +1,1124 @@
+---
+jurisdiction: "CH"
+sr: "0.515.07"
+eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
+title: "Convenzione del 10 aprile 1972 che vieta la messa a punto, la fabbricazione e lo stoccaggio delle armi batteriologiche (biologiche) o a tossine e che disciplina la loro distruzione"
+lang: "it"
+version: "2004-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20040123/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20040123-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Traduzione1
+
+0.515.07
+
+Convenzione
+che vieta la messa a punto, la fabbricazione
+e lo stoccaggio delle armi batteriologiche (biologiche)
+o a tossine e che disciplina la loro distruzione
+Conclusa a Londra, Mosca e Washington il 10 aprile 1972
+Approvata dall’Assemblea federale il 26 giugno 19732
+Istrumento di ratificazione depositato dalla Svizzera il 4 maggio 1976
+Entrata in vigore per la Svizzera il 4 maggio 1976
+
+(Stato 16 marzo 2004)
+
+Gli Stati partecipi della presente Convenzione,
+Decisi di operare per l’attuazione di progressi effettivi sulla via dei disarmo completo, compreso il divieto e la soppressione di tutti i tipi d’armi di distruzione di
+massa, e convinti che il divieto della messa in punto, della fabbricazione e della
+giacenza di armi chimiche e batteriologiche (biologiche), come anche la loro
+distruzione con provvedimenti efficaci contribuiranno all’attuazione del disarmo
+generale completo sotto uno stretto ed efficace controllo internazionale,
+Riconoscendo la grande importanza del Protocollo concernente la proibizione di
+usare in guerra gas asfissianti, tossici o simili e mezzi batteriologici firmato a Ginevra il 17 giugno 19253, come anche l’importanza che detto Protocollo ha avuto e
+continua a avere attenuando gli orrori della guerra,
+Riaffermando la loro fedeltà ai principi e agli scopi di detto Protocollo e invitando
+tutti gli Stati a conformarvisi strettamente,
+Ricordando che l’Assemblea generale dell’Organizzazione delle Nazioni Unite ha
+condannato più volte tutti gli atti contrari ai principi e agli scopi dei Protocollo di
+Ginevra del 17 giugno 1925,
+Desiderosi di contribuire ad accrescere la fiducia fra i popoli e a sanare in genere il
+clima internazionale,
+Desiderosi parimente di contribuire al conseguimento degli scopi e all’attuazione dei
+principi della Carta delle Nazioni Unite4,
+
+RU 1976 1439; FF 1973 I 285
+1
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
+2
+RU 1976 1429
+3
+RS 0.515.105
+4
+RS 0.120
+
+1
+
+0.515.07
+
+Prevenzione della guerra
+
+Convinti dell’importanza e dell’urgenza d’escludere dagli arsenali degli Stati, con
+provvedimenti efficaci, le armi di distruzione di massa pericolose come quelle
+implicanti l’impiego di agenti chimici o batteriologici (biologici),
+Riconoscendo che un’intesa sul divieto delle armi batteriologiche (biologiche) o a
+tossine rappresenta una prima tappa possibile verso l’attuazione di un accordo su
+efficaci provvedimenti intesi a vietare parimente la messa in punto, la fabbricazione
+e lo stoccaggio di armi chimiche, e essendo decisi a proseguire negoziati a tal fine,
+Decisi, nell’interesse di tutta l’umanità ad escludere totalmente la possibilità di veder
+utilizzati come armi agenti batteriologici (biologici) o tossine,
+Convinti che la coscienza dell’umanità riproverebbe l’impiego di tali metodi e che
+nessun sforzo dev’essere risparmiato per sminuire questo rischio,
+Hanno convenuto quanto segue:
+Art. I
+Ciascuno Stato partecipe della presente Convenzione s’impegna a mai e in nessuna
+circostanza mettere in punto, fabbricare, tenere in deposito o acquistare in un modo
+o nell’altro né conservare:
+1.
+
+agenti microbiologici e altri agenti biologici come anche tossine, qualunque
+ne sia l’origine o il modo di produzione, di tipo e in quantità non destinati a
+fini profilattici, di protezione o ad altri fini pacifici;
+
+2.
+
+armi, equipaggiamento e vettori destinati all’impiego di tali agenti o tossine
+a fini ostili e in conflitti armati.
+
+Art. II
+Ciascuno Stato partecipe della presente Convenzione s’impegna a distruggere o a
+destinare a fini pacifici, il più rapidamente possibile e in ogni caso non più tardi di
+nove mesi dopo l’entrata in vigore della Convenzione, tutti gli agenti, le tossine, le
+armi, gli equipaggiamenti e i vettori di cui all’articolo I della Convenzione che si
+trovassero in suo possesso, sotto la sua giurisdizione o il suo controllo. Nell’esecuzione delle disposizioni del presente articolo si dovranno prendere tutti i provvedimenti precauzionali necessari per proteggere le popolazioni e l’ambiente.
+Art. III
+Ciascuno Stato partecipe della presente Convenzione s’impegna a non trasferire, né
+direttamente né indirettamente, uno qualsiasi degli agenti, tossine, armi, equipaggiamenti o vettori di cui all’articolo I della Convenzione e a non aiutare, incoraggiare o incitare in qualsiasi modo uno Stato, un gruppo di Stati o un’organizzazione
+internazionale a fabbricare o a acquistare altrimenti uno qualsiasi di detti agenti,
+tossine, armi, equipaggiamenti o vettori.
+
+2
+
+Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
+
+0.515.07
+
+Art. IV
+Ciascuno Stato partecipe della presente Convenzione s’impegna a prendere, secondo
+le procedure previste nella sua costituzione, i provvedimenti necessari per vietare e
+impedire la messa in punto, la fabbricazione, lo stoccaggio, l’acquisto o la conservazione degli agenti, delle tossine, delle armi, degli equipaggiamenti e dei vettori di cui
+all’articolo I della Convenzione, sul territorio di un tale Stato, sotto la sua giurisdizione o sotto il suo controllo in qualsiasi luogo.
+Art. V
+Gli Stati partecipi della presente Convenzione s’impegnano a consultarsi e a cooperare reciprocamente per risolvere tutti i problemi che potrebbero sorgere quanto agli
+scopi della Convenzione o quanto all’applicazione delle sue disposizioni. La consultazione e la cooperazione previste dal presente articolo potranno parimente essere
+intraprese per mezzo di procedure internazionali appropriate nell’ambito dell’Organizzazione delle Nazioni Unite e conformemente alla sua Carta5.
+Art. VI
+1. Ciascuno Stato partecipe della presente Convenzione, se accerta che un’altra
+Parte agisce in violazione degli obblighi derivanti dalle disposizioni convenzionate,
+può muover querela presso il Consiglio di sicurezza dell’Organizzazione delle
+Nazioni Unite. La querela deve fornire tutte le prove possibili circa la sua fondatezza
+e implicare la domanda del suo esame da parte del Consiglio di sicurezza.
+2. Ciascuno Stato partecipe della presente Convenzione s’impegna a cooperare a
+qualsiasi inchiesta che il Consiglio di sicurezza intraprenda conformemente alle disposizioni della Carta delle Nazioni Unite6, per effetto d’una querela da lui ricevuta.
+Il Consiglio di sicurezza comunica agli Stati partecipi della Convenzione i risultati
+dell’inchiesta.
+Art. VII
+Ciascuno Stato partecipe della presente Convenzione s’impegna a fornire un’assistenza, conformemente alla Carta delle Nazioni Unite7, a ciascuna Parte che ne
+faccia domanda se il Consiglio di sicurezza decide che quest’ultima è stata esposta a
+pericolo per effetto di una violazione della Convenzione, ovvero a facilitare
+l’assistenza fornita a questa Parte.
+
+5
+6
+7
+
+RS 0.120
+RS 0.120
+RS 0.120
+
+3
+
+0.515.07
+
+Prevenzione della guerra
+
+Art. VIII
+Nessuna disposizione della presente Convenzione sarà interpretata come restringente
+o sminuente un impegno qualsiasi assunto da uno Stato in virtù del Protocollo concernente la proibizione di usare in guerra gas asfissianti, tossici o simili e mezzi
+batteriologici, firmato a Ginevra il 17 giugno 19258.
+Art. IX
+Ciascuno Stato partecipe della presente Convenzione afferma di riconoscere lo
+scopo di un divieto efficace delle armi chimiche e, a tal fine, s’impegna a proseguire,
+in spirito di buona volontà, negoziati per giungere prossimamente a un accordo su
+efficaci provvedimenti intesi a vietarne la messa in punto, la fabbricazione e lo
+stoccaggio nonché a disciplinarne la distruzione, e su appropriati provvedimenti
+concernenti l’equipaggiamento e i vettori specialmente destinati alla fabbricazione o
+all’impiego d’agenti chimici a scopi d’armamento.
+Art. X
+1. Gli Stati partecipi della presente Convenzione s’impegnano ad agevolare il
+massimo scambio possibile d’equipaggiamento, di materie e d’informazioni scientifiche e tecniche in rapporto con l’impiego di agenti batteriologici (biologici) e di
+tossine a fini pacifici e hanno il diritto di partecipare a questi scambi. Le parti che
+sono in grado di farlo coopereranno parimente fornendo, individualmente o in
+comune, con altri Stati o organizzazioni internazionali, il proprio concorso
+all’estensione futura e all’applicazione delle scoperte scientifiche nel settore della
+batteriologia (biologia), in considerazione della prevenzione delle malattie od altri
+fini pacifici.
+2. La presente Convenzione sarà applicata in modo da evitare qualsiasi intralcio allo
+sviluppo economico e tecnico delle Parti o alla cooperazione internazionale nel
+campo delle attività batteriologiche (biologiche) pacifiche, compreso lo scambio
+internazionale di agenti batteriologici (biologici) e di tossine, come anche di materiale per la messa in punto, l’impiego o la produzione di agenti batteriologici (biologici) o di tossine a fini pacifici conformemente alle disposizioni della Convenzione.
+Art. XI
+Ciascuna Parte può proporre emendamenti alla presente Convenzione. Questi emendamenti entreranno in vigore, per ciascuno Stato che li avrà accettati, alla loro
+accettazione da parte della maggioranza degli Stati partecipi della presente Convenzione e, successivamente, per ciascuna delle altre Parti, al momento in cui queste li
+avranno accettati.
+
+8
+
+4
+
+RS 0.515.105
+
+Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
+
+0.515.07
+
+Art. XII
+Cinque anni dopo l’entrata in vigore della presente Convenzione, o prima di questa
+data se una maggioranza delle Parti lo richieda facendone proposta ai governi depositari, si terrà a Ginevra (Svizzera) una conferenza degli Stati partecipi della
+Convenzione al fine di esaminarne il funzionamento e di accertare se gli obiettivi
+enunciati nel preambolo e le disposizioni della Convenzione, comprese quelle relative ai negoziati sulle armi chimiche, siano in via d’attuazione. Per questo esame sarà
+tenuto conto di tutte le nuove realizzazioni scientifiche e tecniche in rapporto con la
+Convenzione.
+Art. XIII
+1. La presente Convenzione è conclusa per una durata illimitata.
+2. Ciascuno Stato partecipe della presente Convenzione ha, nell’esercizio della sua
+sovranità nazionale, il diritto di recedere dalla Convenzione qualora ritenga che
+avvenimenti straordinari connessi col contenuto della medesima abbiano esposto a
+pericolo gli interessi supremi del paese. Notificherà questo recesso a tutti gli altri
+Stati partecipi della Convenzione e al Consiglio di sicurezza dell’Organizzazione
+delle Nazioni Unite, con preavviso di tre mesi. In questa notificazione indicherà gli
+avvenimenti straordinari considerati come pericolosi per i suoi interessi supremi.
+Art. XIV
+1. La presente Convenzione è aperta alla firma di tutti gli Stati. Ciascuno Stato che
+non avrà firmato la Convenzione prima dell’entrata in vigore conformemente al
+paragrafo 3 del presente articolo potrà aderirvi in ogni momento.
+2. La presente Convenzione è sottoposta alla ratificazione degli Stati firmatari. Gli
+strumenti di ratificazione e quelli di adesione sono depositati presso i Governi degli
+Stati Uniti d’America, del Regno Unito di Gran Bretagna e dell’Irlanda del Nord e
+dell’Unione delle Repubbliche socialiste sovietiche, quivi designati come governi
+depositari.
+3. La presente Convenzione entra in vigore allorché ventidue governi, compresi
+quelli designati come governi depositari, avranno depositato i loro strumenti di ratificazione.
+4. Per gli Stati i cui strumenti di ratificazione o di adesione saranno depositati dopo
+l’entrata in vigore della presente Convenzione, quest’ultima entrerà in vigore alla
+data del deposito dei rispettivi strumenti di ratificazione o di adesione.
+5. I governi depositari informeranno senza indugio tutti gli Stati firmatari o aderenti
+della data di ciascuna firma, della data del deposito di ciascuno strumento di ratificazione o di adesione, della data dell’entrata in vigore della Convenzione, come
+anche di qualsiasi altra comunicazione ricevuta.
+6. La presente Convenzione è registrata dai governi depositari conformemente
+all’art. 102 della Carta delle Nazioni Unite9.
+9
+
+RS 0.120
+
+5
+
+0.515.07
+
+Prevenzione della guerra
+
+Art. XV
+La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo fanno
+ugualmente fede, è depositata negli archivi dei governi depositari. Copie debitamente certificate della Convenzione saranno inviate dai governi depositari ai governi
+degli Stati firmatari o aderenti.
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente
+Convenzione.
+Fatto in tre esemplari, a Londra, Mosca e Washington, il dieci aprile millenovecentosettantadue.
+(Seguono le firme)
+
+6
+
+0.515.07
+
+Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
+
+Campo di applicazione della convenzione il 23 gennaio 2004
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Afghanistan
+Albania
+Algeria
+Antigua e Barbuda
+Arabia Saudita
+Argentina
+Armenia
+Australia
+Austria*
+Bahamas
+Bahrein
+Bangladesh
+Barbados
+Belarus
+Belgio
+Belize
+Benin
+Bhutan
+Bolivia
+Bosnia e Erzegovina
+Botswana
+Brasile
+Brunei
+Bulgaria
+Burkina Faso
+Cambogia
+Canada
+Capo Verde
+Cile
+Cina
+Hong Kong
+Cina (Taiwan)
+Cipro
+Colombia
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
+Costa Rica
+Croazia
+Cuba
+
+26 marzo
+3 giugno
+28 settembre
+29 gennaio
+24 maggio
+27 novembre
+7 giugno
+5 ottobre
+10 agosto
+26 novembre
+28 ottobre
+12 marzo
+16 febbraio
+26 marzo
+15 marzo
+20 ottobre
+25 aprile
+8 giugno
+30 ottobre
+15 agosto
+5 febbraio
+27 febbraio
+31 gennaio
+2 agosto
+17 aprile
+9 marzo
+18 settembre
+20 ottobre
+22 aprile
+15 novembre
+20 giugno
+9 febbraio
+6 novembre
+19 dicembre
+23 ottobre
+16 settembre
+13 marzo
+25 giugno
+17 dicembre
+28 aprile
+21 aprile
+
+Entrata in vigore
+
+1975
+1992 A
+2001 A
+2003
+1972
+1979
+1994 A
+1977
+1973
+1986 A
+1988 A
+1985 A
+1973
+1975
+1979
+1986 S
+1975
+1978 A
+1975
+1994 S
+1992
+1973
+1991 A
+1972
+1991 A
+1983
+1972
+1977 A
+1980
+1984 A
+1997
+1973
+1973
+1983
+1978 A
+1975
+1987 A
+1987
+1973
+1993 S
+1976
+
+26 marzo
+3 giugno
+28 settembre
+29 gennaio
+26 marzo
+27 novembre
+7 giugno
+5 ottobre
+26 marzo
+26 novembre
+28 ottobre
+13 marzo
+26 marzo
+26 marzo
+15 marzo
+21 settembre
+25 aprile
+8 giugno
+30 ottobre
+6 marzo
+5 febbraio
+26 marzo
+31 gennaio
+26 marzo
+17 aprile
+9 marzo
+26 marzo
+20 ottobre
+22 aprile
+15 novembre
+26 marzo
+26 marzo
+26 marzo
+19 dicembre
+23 ottobre
+16 settembre
+13 marzo
+25 giugno
+26 marzo
+8 ottobre
+21 aprile
+
+1975
+1992
+2001
+2003
+1975
+1979
+1994
+1977
+1975
+1986
+1988
+1985
+1975
+1975
+1979
+1981
+1975
+1978
+1975
+1992
+1992
+1975
+1991
+1975
+1991
+1983
+1975
+1977
+1980
+1984
+1975
+1975
+1975
+1983
+1978
+1975
+1987
+1987
+1975
+1991
+1976
+7
+
+0.515.07
+
+Prevenzione della guerra
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Danimarca
+Ecuador
+El Salvador
+Estonia
+Etiopia
+Figi
+Filippine
+Finlandia
+Francia
+Gambia
+Georgia
+Germania
+Ghana
+Giamaica
+Giappone
+Giordania
+Grecia
+Grenada
+Guatemala
+Guinea equatoriale
+Guinea-Bissau
+Honduras
+India
+Indonesia
+Iran
+Irlanda
+Islanda
+Italia
+Kenya
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Malaysia
+Maldive
+Mali
+Malta
+Marocco
+
+1° marzo
+12 marzo
+31 dicembre
+7 giugno
+26 maggio
+4 settembre
+21 maggio
+4 febbraio
+27 settembre
+7 maggio
+22 maggio
+7 aprile
+6 giugno
+13 agosto
+8 giugno
+30 maggio
+10 dicembre
+22 ottobre
+19 settembre
+16 gennaio
+20 agosto
+14 marzo
+15 luglio
+19 febbraio
+22 agosto
+27 ottobre
+15 febbraio
+30 maggio
+7 gennaio
+18 luglio
+20 marzo
+6 settembre
+6 febbraio
+26 marzo
+19 gennaio
+30 maggio
+10 febbraio
+23 marzo
+26 dicembre
+6 settembre
+1° luglio
+25 novembre
+7 aprile
+21 marzo
+
+8
+
+Entrata in vigore
+
+1973
+1975
+1991
+1993 A
+1975
+1973
+1973
+1974
+1984 A
+1997
+1996 A
+1983
+1975
+1975 A
+1982
+1975
+1975
+1986 A
+1973
+1989 A
+1976 A
+1979
+1974
+1992
+1973
+1972
+1973
+1975
+1976 A
+1972
+1973
+1977
+1997 A
+1975
+1982 A
+1991 A
+1998 A
+1976
+1996 S
+1991
+1993 A
+2002
+1975
+2002
+
+26 marzo
+12 marzo
+31 dicembre
+7 giugno
+26 maggio
+26 marzo
+26 marzo
+26 marzo
+27 settembre
+7 maggio
+22 maggio
+7 aprile
+6 giugno
+13 agosto
+8 giugno
+30 maggio
+10 dicembre
+22 ottobre
+26 marzo
+16 gennaio
+20 agosto
+14 marzo
+26 marzo
+19 febbraio
+26 marzo
+26 marzo
+26 marzo
+30 maggio
+7 gennaio
+26 marzo
+26 marzo
+6 settembre
+6 febbraio
+26 marzo
+19 gennaio
+30 maggio
+10 febbraio
+23 marzo
+17 settembre
+6 settembre
+1° luglio
+25 novembre
+7 aprile
+21 marzo
+
+1975
+1975
+1991
+1993
+1975
+1975
+1975
+1975
+1984
+1997
+1996
+1983
+1975
+1975
+1982
+1975
+1975
+1986
+1975
+1989
+1976
+1979
+1975
+1992
+1975
+1975
+1975
+1975
+1976
+1975
+1975
+1977
+1997
+1975
+1982
+1991
+1998
+1976
+1991
+1991
+1993
+2002
+1975
+2002
+
+0.515.07
+
+Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Maurizio
+7 agosto
+Messico
+8 aprile
+Monaco
+30 aprile
+Mongolia
+5 settembre
+Nicaragua
+7 agosto
+Niger
+23 giugno
+Nigeria
+3 luglio
+Norvegia
+1° agosto
+Nuova Zelanda
+13 dicembre
+Oman
+31 marzo
+Paesi Bassi
+22 giugno
+Pakistan
+25 settembre
+Panama
+20 marzo
+Papua Nuova Guinea
+27 ottobre
+Paraguay
+9 giugno
+Perù
+5 giugno
+Polonia
+25 gennaio
+Portogallo
+15 maggio
+Qatar
+17 aprile
+Regno Unito
+26 marzo
+Dominica
+26 marzo
+Nuove Ebridi (Condominio
+franco-britannico)
+26 marzo
+Territori sotto la sovranità
+territoriale del Regno Unito
+26 marzo
+Repubblica Ceca
+24 marzo
+Repubblica Dominicana
+23 febbraio
+Romania
+25 luglio
+Ruanda
+20 maggio
+Russia
+26 marzo
+Saint Kitts e Nevis
+2 aprile
+Saint Lucia
+26 novembre
+Saint Vincent e Grenadine
+13 maggio
+Salomone, Isole
+17 giugno
+San Marino
+11 marzo
+Santa Sede
+7 gennaio
+São Tomé e Príncipe
+24 agosto
+Seicelle
+11 ottobre
+Senegal
+26 marzo
+Serbia e Montenegro
+25 ottobre
+Sierra Leone
+29 giugno
+Singapore
+2 dicembre
+Slovacchia
+17 maggio
+
+Entrata in vigore
+
+1972
+1974
+1999 S
+1972
+1975
+1972
+1973
+1973
+1972
+1992 A
+1981
+1974
+1974
+1980 A
+1976 A
+1985
+1973
+1975
+1975
+1975
+1975 A
+
+26 marzo
+26 marzo
+30 aprile
+26 marzo
+7 agosto
+26 marzo
+26 marzo
+26 marzo
+26 marzo
+31 marzo
+22 giugno
+26 marzo
+26 marzo
+27 ottobre
+9 giugno
+5 giugno
+26 marzo
+15 maggio
+17 aprile
+26 marzo
+26 marzo
+
+1975
+1975
+1999
+1975
+1975
+1975
+1975
+1975
+1975
+1992
+1981
+1975
+1975
+1980
+1976
+1985
+1975
+1975
+1975
+1975
+1975
+
+1975 A
+
+26 marzo
+
+1975
+
+1975 A
+1993 S
+1973
+1979
+1975
+1975
+1991 A
+1986 S
+1999 S
+1981 S
+1975
+2002 A
+1979 A
+1979 A
+1975
+1973
+1976
+1975
+1993 S
+
+26 marzo
+1° gennaio
+26 marzo
+26 luglio
+20 maggio
+26 marzo
+2 aprile
+22 febbraio
+27 ottobre
+7 luglio
+26 marzo
+7 gennaio
+24 agosto
+11 ottobre
+26 marzo
+26 marzo
+29 giugno
+2 dicembre
+1° gennaio
+
+1975
+1993
+1975
+1979
+1975
+1975
+1991
+1979
+1979
+1978
+1975
+2002
+1979
+1979
+1975
+1975
+1976
+1975
+1993
+9
+
+0.515.07
+
+Prevenzione della guerra
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera*
+Swaziland
+Thailandia
+Timor-Leste
+Togo
+Tonga
+Tunisia
+Turchia
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Yemen
+Zimbabwe
+
+7 aprile
+20 giugno
+18 novembre
+26 marzo
+3 novembre
+17 ottobre
+6 gennaio
+5 febbraio
+4 maggio
+18 giugno
+28 maggio
+5 maggio
+10 novembre
+28 settembre
+18 maggio
+25 ottobre
+11 gennaio
+26 marzo
+12 maggio
+27 dicembre
+6 aprile
+2 gennaio
+18 ottobre
+20 giugno
+1° giugno
+5 novembre
+
+*
+
+Entrata in vigore
+
+1992 S
+1979
+1986
+1975
+1975
+2003 A
+1993 A
+1976
+1976
+1991 A
+1975
+2003 A
+1976
+1976 A
+1973
+1974
+1996 A
+1975
+1992 A
+1972
+1981 A
+1996 A
+1978
+1980 A
+1979
+1990 A
+
+25 giugno
+20 giugno
+18 novembre
+26 marzo
+3 novembre
+17 ottobre
+6 gennaio
+5 febbraio
+4 maggio
+18 giugno
+28 maggio
+5 maggio
+10 novembre
+28 settembre
+26 marzo
+26 marzo
+11 gennaio
+26 marzo
+12 maggio
+26 marzo
+6 aprile
+2 gennaio
+18 ottobre
+20 giugno
+1° giugno
+5 novembre
+
+1991
+1979
+1986
+1975
+1975
+2003
+1993
+1976
+1976
+1991
+1975
+2003
+1976
+1976
+1975
+1975
+1996
+1975
+1992
+1975
+1981
+1996
+1978
+1980
+1979
+1990
+
+Riserve e dichiarazioni vedi qui appresso
+
+Riserve e dichiarazioni
+Austria
+In ragione degli obblighi derivanti dal suo statuto di Stato permanentemente neutro,
+la Repubblica d’Austria ha formulato la riserva che la sua collaborazione nel quadro
+di questa convenzione non può andare oltre i limiti sanciti dallo statuto di neutralità
+permanente e dalla sua qualità di membro delle Nazione Unite.
+Tale riserva concerne specialmente l’articolo VII della convenzione nonché tutte le
+clausole analoghe che potrebbero sostituire o completare detta disposizione.
+
+10
+
+Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
+
+0.515.07
+
+Svizzera
+1. Siccome la convenzione s’applica parimenti alle armi, all’equipaggiamento o ai
+vettori destinati all’impiego di agenti biologici o di tossine, la delimitazione del suo
+campo d’applicazione può creare difficoltà, considerata la mancanza d’armi,
+d’equipaggiamento o di vettori tipici per tale impiego. La Svizzera si riserva quindi
+di decidere essa stessa quali mezzi ausiliari cadono sotto detta definizione.
+2. In ragione degli obblighi derivanti dal suo statuto di Stato permanentemente
+neutro, la Svizzera è tenuta di formulare la riserva di portata generale che la sua
+collaborazione nel quadro di detta convenzione non può andare oltre quanto le è imposto dal suo stesso statuto. Tale riserva concerne specialmente l’articolo VII della
+convenzione nonché qualsiasi clausola analoga che potrebbe sostituire o completare
+detta disposizione nella convenzione (o in un altro accordo).
+
+11
+
+0.515.07
+
+12
+
+Prevenzione della guerra
